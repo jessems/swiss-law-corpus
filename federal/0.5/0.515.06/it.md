@@ -4,12 +4,12 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Convenzione del 10 dicembre 1976 sul divieto dell'uso di tecnica di modifica dell'ambiente a fini militari e ad ogni altro scopo ostile (con All. e Acc. interpretativi)"
 lang: "it"
-version: "2013-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20130326/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20130326-it-pdf-a.pdf"
+version: "2018-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20180110/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20180110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.515.06
 
@@ -18,50 +18,47 @@ sul divieto dell’uso di tecniche di modifica
 dell’ambiente a fini militari
 e ad ogni altro scopo ostile
 Conclusa a Nuova York il 10 dicembre 1976
-Approvata dall’Assemblea federale il 18 marzo 19882
+Approvata dall’Assemblea federale il 18 marzo 19881
 Istrumento d’adesione depositato dalla Svizzera il 5 agosto 1988
 Entrata in vigore per la Svizzera il 5 agosto 1988
 
-(Stato 26 marzo 2013)
+(Stato 10 gennaio 2018)
 
 Gli Stati parti della presente Convenzione,
 guidati dall’interesse del rafforzamento della pace e desiderosi di contribuire ad
 arrestare la corsa agli armamenti, a realizzare un disarmo generale e completo sotto
 un controllo internazionale rigoroso ed efficace, nonché a preservare l’umanità dal
-pericolo di veder utilizzati nuovi metodi di guerra,
+pericolo di veder utilizzati nuovi metodi di guerra;
 risoluti a proseguire negoziati al fine di realizzare degli effettivi progressi verso
-nuove misure nel campo del disarmo,
+nuove misure nel campo del disarmo;
 riconoscendo che il progresso della scienza e della tecnica può aprire delle nuove
-possibilità per quanto riguarda la modificazione dell’ambiente,
+possibilità per quanto riguarda la modificazione dell’ambiente;
 ricordando la dichiarazione della Conferenza delle Nazioni Unite sull’ambiente,
-adottata a Stoccolma il 16 giugno 1972,
+adottata a Stoccolma il 16 giugno 1972;
 consci del fatto che l’utilizzazione delle tecniche di modifica dell’ambiente a fini
-pacifici potrebbe migliorare i rapporti fra l’uomo e la natura e contribuire a proteggere ed a migliorare l’ambiente per il bene delle generazioni presenti e future,
+pacifici potrebbe migliorare i rapporti fra l’uomo e la natura e contribuire a proteggere ed a migliorare l’ambiente per il bene delle generazioni presenti e future;
 riconoscendo, tuttavia, che l’utilizzazione di tali tecniche a fini militari o ad ogni
 altro scopo ostile potrebbe avere degli effetti estremamente pregiudizievoli per il
-benessere dell’uomo,
+benessere dell’uomo;
 desiderosi di vietare efficacemente l’utilizzazione di tecniche di modifica dell’ambiente a fini militari o ad ogni altro scopo ostile, al fine di eliminare i pericoli che
 tale utilizzazione presenta per l’umanità ed affermando la loro volontà di operare per
-la realizzazione di tale obiettivo,
+la realizzazione di tale obiettivo;
 desiderosi inoltre di contribuire al rafforzamento della fiducia tra le nazioni e ad un
 nuovo miglioramento della situazione internazionale, conformemente agli scopi ed
-ai principi della Carta delle Nazioni Unite3,
+ai principi della Carta delle Nazioni Unite2,
 hanno convenuto quanto segue:
 
 RU 1988 1888; FF 1987 III 685
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
-2
 RU 1988 1887
-3
+2
 RS 0.120
 
 1
 
 0.515.06
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Art. I
 1. Ogni Stato parte della presente Convenzione si impegna a non utilizzare a fini
@@ -96,7 +93,7 @@ presente articolo possono inoltre essere intraprese grazie ad adeguate procedure
 2
 
 Divieto dell’uso di tecniche di modifica dell’ambiente
-a fini militari e ad ogni altro scopo ostile
+a fini militari e ad ogni altro scopo ostile. Conv.
 
 0.515.06
 
@@ -136,7 +133,7 @@ La presente Convenzione ha una durata illimitata.
 
 0.515.06
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Art. VIII
 1. Cinque anni dopo l’entrata in vigore della presente Convenzione, il Depositario
@@ -171,7 +168,7 @@ ricezione di ogni altra comunicazione.
 4
 
 Divieto dell’uso di tecniche di modifica dell’ambiente
-a fini militari e ad ogni altro scopo ostile
+a fini militari e ad ogni altro scopo ostile. Conv.
 
 0.515.06
 
@@ -187,7 +184,7 @@ maggio millenovecentosettantasette.
 
 0.515.06
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Allegato alla Convenzione
 
@@ -225,17 +222,18 @@ altri beni.
 
 S’intende altresì che l’interpretazione di cui sopra riguarda esclusivamente la presente Convenzione e non intende pregiudicare in alcun modo l’interpretazione di
 detti termini o di termini analoghi qualora essi siano usati nell’ambito di un qualsivoglia altro accordo internazionale.
+
 Ad articolo II
 Il Comitato ha convenuto che gli esempi qui di seguito riportati sono esempi di
 fenomeni che potrebbero essere provocati dall’uso di tecniche di modifica dell’ambiente quali definite dall’articolo II della Convenzione: terremoti; tsunami; sconvolgimenti dell’equilibrio ecologico di una regione; alterazione delle condizioni
+atmosferiche (nubi, precipitazioni, cicloni di diversi tipi, tornadi); alterazione delle
 6
 
 Divieto dell’uso di tecniche di modifica dell’ambiente
-a fini militari e ad ogni altro scopo ostile
+a fini militari e ad ogni altro scopo ostile. Conv.
 
 0.515.06
 
-atmosferiche (nubi, precipitazioni, cicloni di diversi tipi, tornadi); alterazione delle
 condizioni climatiche, delle correnti oceaniche, dello strato ozonico o della ionosfera.
 S’intende altresì che tutti i fenomeni qui di seguito elencati, quando siano provocati
 mediante l’uso di tecniche di modifica dell’ambiente a fini militari o ad ogni altro
@@ -251,10 +249,12 @@ modifica dell’ambiente quali definite dall’articolo II. Il fatto che tali fe
 figurano nell’elenco non significa affatto che l’impegno assunto giusta l’articolo 1
 non è applicabile a detti fenomeni, sempreché questi ultimi corrispondano ai criteri
 enunciati nel presente articolo.
+
 Ad articolo III
 Il Comitato ha convenuto che la presente Convenzione non si occupa di stabilire se
 un dato uso di tecniche di modifica dell’ambiente a fini pacifici sia o no conforme ai
 principi generalmente riconosciuti e alle norme applicabili del diritto internazionale.
+
 Ad articolo VIII
 Il Comitato ha convenuto che, in occasione di una conferenza delle parti tenuta
 conformemente all’articolo VIII, si possono esaminare anche proposte volte ad
@@ -265,9 +265,9 @@ dell’inizio della conferenza.
 
 0.515.06
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d’applicazione il 26 marzo 20134
+Campo d’applicazione il 10 gennaio 20183
 Stati partecipanti
 
 Ratifica
@@ -353,7 +353,7 @@ India
 16 agosto
 15 dicembre
 
-4
+3
 
 8
 
@@ -467,14 +467,16 @@ Entrata in vigore
 2010
 15 dicembre 1978
 
-RU 1988 1888, 1990 1304, 2004 2989, 2005 4995, 2010 2263 e 2013 1077.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+RU 1988 1888, 1990 1304, 2004 2989, 2005 4995, 2010 2263, 2013 1077 e 2018 301.
+Una versione del campo di applicazione aggiornata è pubblicata sul Sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.515.06
 
 Divieto dell’uso di tecniche di modifica dell’ambiente
-a fini militari e ad ogni altro scopo ostile
+a fini militari e ad ogni altro scopo ostile. Conv.
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -483,11 +485,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
 Irlanda
 Italia
 Kazakstan
+Kirghizistan
 Kuwait*
 Laos
 Lituania
@@ -526,11 +527,11 @@ Slovacchia
 Slovenia
 Spagna
 Sri Lanka
-Stati Uniti
 
 16 dicembre
 27 novembre
 25 aprile
+15 giugno
 2 gennaio
 5 ottobre
 16 aprile
@@ -547,6 +548,7 @@ Stati Uniti
 1982
 1981
 2005 A
+2015 A
 1980 A
 1978
 2002 A
@@ -563,6 +565,7 @@ Stati Uniti
 16 dicembre
 27 novembre
 25 aprile
+15 giugno
 2 gennaio
 5 ottobre
 16 aprile
@@ -579,6 +582,7 @@ Stati Uniti
 1982
 1981
 2005
+2015
 1980
 1978
 2002
@@ -663,7 +667,6 @@ Stati Uniti
 20 aprile
 19 luglio
 25 aprile
-17 gennaio
 
 1978 A
 1983
@@ -676,7 +679,6 @@ Stati Uniti
 2005 A
 1978
 1978
-1980
 
 5 ottobre
 6 maggio
@@ -689,7 +691,6 @@ Stati Uniti
 20 aprile
 5 ottobre
 5 ottobre
-17 gennaio
 
 1978
 1983
@@ -702,12 +703,11 @@ Stati Uniti
 2005
 1978
 1978
-1980
 9
 
 0.515.06
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
@@ -716,6 +716,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Stati Uniti
 Svezia
 Svizzera*
 Tagikistan
@@ -727,6 +728,7 @@ Uzbekistan
 Vietnam
 Yemen
 
+17 gennaio
 27 aprile
 5 agosto
 12 ottobre
@@ -740,6 +742,7 @@ Yemen
 
 Entrata in vigore
 
+1980
 1984 A
 1988 A
 1999 A
@@ -751,6 +754,7 @@ Entrata in vigore
 1980 A
 1979 A
 
+17 gennaio
 27 aprile
 5 agosto
 12 ottobre
@@ -762,6 +766,7 @@ Entrata in vigore
 26 agosto
 12 giugno
 
+1980
 1984
 1988
 1999
@@ -773,66 +778,18 @@ Entrata in vigore
 1980
 1979
 
-* Riserve e dichiarazioni, vedi qui appresso.
+* Riserve e dichiarazioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, ad eccezione delle
+riserve e delle dichiarazioni della Svizzera. I testi francesi e inglesi si possono consultare
+sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 a Al Regno in Europa.
 
 Riserve e dichiarazioni
-Argentina
-La Repubblica di Argentina interpreta l’espressione «effetti diffusi, durevoli o
-gravi», di cui al paragrafo 1 dell’articolo I della Convenzione, secondo le definizioni
-convenute nelle disposizioni interpretative relative al detto articolo. Analogamente la
-Repubblica di Argentina interpreta gli articoli I, III e VIII secondo le disposizioni
-interpretative relative ai detti articoli.
-Il Governo argentino ha precisato che la dichiarazione interpretativa figurante nel
-proprio strumento si riferisce agli Accordi interpretativi adottati nel rapporto della
-Conferenza del Comitato per il disarmo, nella trentunesima sessione dell’Assemblea
-generale, pubblicato sotto la sigla A/31/27.
-Austria
-A motivo degli obblighi derivanti dal suo statuto di neutralità perpetua, la Repubblica d’Austria fa una riserva precisando che la sua cooperazione nel quadro della
-Convenzione non può andare oltre i limiti stabiliti dal detto statuto e dalla sua qualità
-di membro delle Nazioni Unite.
-Corea (Sud)
-Il Governo della Repubblica di Corea ritiene che qualsiasi tecnica intesa a modificare deliberatamente lo stato naturale dei corsi d’acqua è compresa nell’espressione
-«tecniche di modifica dell’ambiente» di cui all’articolo Il della Convenzione.
-Detto Governo ritiene inoltre che l’utilizzazione di queste tecniche a fini militari o
-ad ogni altro scopo ostile in grado di provocare inondazioni, abbassamento del
-livello d’acqua, prosciugamento dei corsi d’acqua, distruzione degli impianti idrau-
-
-10
-
-Divieto dell’uso di tecniche di modifica dell’ambiente
-a fini militari e ad ogni altro scopo ostile
-
-0.515.06
-
-lici o causare altri danni, rientra nel campo d’applicazione della Convenzione, se
-detta utilizzazione risponde ai criteri enunciati nell’articolo I di quest’ultima.
-Guatemala
-Il Guatemala accetta il testo dell’articolo III con la riserva che l’utilizzazione delle
-tecniche di modifica dell’ambiente a fini pacifici non rechi pregiudizio al proprio
-territorio o all’utilizzazione delle proprie risorse naturali.
-Kuwait
-La Convenzione vincola lo Stato del Kuwait solamente nei confronti degli Stati che
-ne sono partecipi. Il suo carattere vincolante decadrà ipso facto nei confronti di
-qualsiasi Stato ostile che non rispetti l’interdizione di cui è menzione.
-Nuova Zelanda
-Il Governo della Nuova Zelanda dichiara con le presenti che, a suo giudizio, le
-disposizioni della Convenzione non pregiudicano o limitano gli obblighi degli Stati
-dall’astenersi di utilizzare, a fini militari o ad altri scopi ostili, tecniche di modifica
-dell’ambiente contrarie al diritto internazionale.
-Paesi Bassi
-Il Regno dei Paesi Bassi accetta gli obblighi enunciati nell’articolo I della Convenzione come applicabili parimenti agli Stati che non sono partecipi della Convenzione
-e che agiscono conformemente all’articolo I di quest’ultima.
 Svizzera
 A motivo degli obblighi derivanti dal suo statuto di neutralità perpetua, la Svizzera è
 costretta a formulare una riserva generale precisando che la sua cooperazione nel
 quadro della presente Convenzione non può andare oltre i limiti stabiliti dal detto
 statuto. Tale riserva si riferisce in particolare all’articolo V paragrafo 5 della Convenzione come anche a tutte le clausole analoghe che potrebbero sostituire o completare questa disposizione nella Convenzione (o in un altro accordo).
 
-11
-
-0.515.06
-
-12
-
-Prevenzione della guerra
+10
