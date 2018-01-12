@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2017-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20171230/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20171230-it-pdf-a.pdf"
+version: "2018-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180113/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per prevenire l’introduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 18 dicembre 2017 (Stato 30 dicembre 2017)
+del 18 dicembre 2017 (Stato 13 gennaio 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -53,13 +53,6 @@ carni,
 4. carcasse intere e parti di esse, comprese quelle provenienti da selvaggina cacciata, e
 5. sottoprodotti di origine animale, compresi pelli e pelame.
 
-Art. 2
-
-Divieto di importazione da talune zone degli Stati membri interessati
-
-L’importazione di animali vivi e prodotti di origine animale di cui all’articolo 1
-capoverso 2 provenienti dalle seguenti zone degli Stati membri interessati è vietata:
-
 RU 2017 7647
 1
 RS 916.40
@@ -71,9 +64,14 @@ RS 817.190
 1
 
 916.443.107
+Art. 2
 
 Produzione agricola
 
+Divieto di importazione da talune zone degli Stati membri interessati
+
+L’importazione di animali vivi e prodotti di origine animale di cui all’articolo 1
+capoverso 2 provenienti dalle seguenti zone degli Stati membri interessati è vietata:
 a.
 
 zone con un rischio elevato riguardo all’introduzione della peste suina africana disciplinate nella decisione di esecuzione 2014/709/UE4;
@@ -88,8 +86,7 @@ Art. 36
 Stati membri e zone interessati
 
 Gli Stati membri interessati sono stabiliti nell’allegato. Nell’allegato sono inoltre
-inseriti i rimandi agli atti normativi UE in cui sono stabilite le zone secondo
-l’articolo 2 lettera a.
+inseriti i rimandi agli atti normativi UE in cui sono stabilite le zone secondo l’articolo 2 lettere a e b.
 Art. 4
 
 Importazione dalle zone disciplinate nella decisione di esecuzione
@@ -115,12 +112,8 @@ In deroga all’articolo 2 lettera b l’importazione di prodotti di origine ani
 zone infette ubicate al di fuori delle zone disciplinate nella decisione di esecuzione
 2014/709/UE8 è ammessa se i prodotti possono lasciare la zona infetta secondo la
 direttiva 2002/60/CE9 a fini di scambi intracomunitari.
-Art. 6
 
-Importazione dalle zone di protezione e dalle zone di sorveglianza
-
-In deroga all’articolo 2 lettera b l’importazione di prodotti di origine animale dalle
-zone di protezione e dalle zone di sorveglianza ubicate al di fuori delle zone disci4
+4
 
 5
 
@@ -141,8 +134,8 @@ per la lotta contro la peste suina africana e recante modifica della direttiva 9
 per quanto riguarda la malattia di Teschen e la peste suina africana, GU L 192 del
 20.7.2002, pag. 27; modificata da ultimo dalla direttiva 2008/73/CE, GU L 219 del
 14.8.2008, pag. 40.
-Nuovo testo giusta il n. I dell’O dell’USAV del 28 dic. 2017, in vigore dal 30 dic. 2017
-(RU 2017 7793).
+Nuovo testo giusta il n. I dell’O dell’USAV dell’11 gen. 2018, in vigore dal 13 gen. 2018
+(RU 2018 45).
 Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
@@ -150,9 +143,14 @@ Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 Provvedimenti per prevenire l’introduzione della peste suina africana
 da taluni Stati membri dell’UE. O dell’USA
 
+Art. 6
+
 916.443.107
 
-plinate nella decisione di esecuzione 2014/709/UE10 è ammessa se i prodotti possono lasciare la zona di protezione oppure la zona di sorveglianza secondo la direttiva
+Importazione dalle zone di protezione e dalle zone di sorveglianza
+
+In deroga all’articolo 2 lettera b l’importazione di prodotti di origine animale dalle
+zone di protezione e dalle zone di sorveglianza ubicate al di fuori delle zone disciplinate nella decisione di esecuzione 2014/709/UE10 è ammessa se i prodotti possono lasciare la zona di protezione oppure la zona di sorveglianza secondo la direttiva
 2002/60/CE11 a fini di scambi intracomunitari.
 Art. 7
 
@@ -233,8 +231,7 @@ Cechia
 
 4
 
-Nuovo testo giusta il n. II dell’O dell’USAV del 28 dic. 2017, in vigore dal 30 dic. 2017
-(RU 2017 7793).
+Nuovo testo giusta il n. II dell’O dell’USAV del 28 dic. 2017 (RU 2017 7793). Aggiornato dal n. II dell’O dell’USAV dell’11 gen. 2018, in vigore dal 13 gen. 2018 (RU 2018 45).
 
 Provvedimenti per prevenire l’introduzione della peste suina africana
 da taluni Stati membri dell’UE. O dell’USA
@@ -267,26 +264,44 @@ Italia
 
 Zone infette
 
-Non vi sono Stati membri dell’UE con zone infette secondo la direttiva
-2002/60/CE14 ubicate al di fuori delle zone di cui al numero 1.
+Gli Stati membri dell’UE e le zone infette secondo la direttiva 2002/60/CE14 ubicate
+al di fuori delle zone di cui al numero 1 sono stabiliti nella seguente decisione di
+esecuzione:
+Atto normativo di
+base UE
 
-3
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date
+di pubblicazione
 
-Zone di protezione e zone di sorveglianza
+Decisione di
+esecuzione (UE)
+2018/11
 
-Non vi sono Stati membri dell’UE con zone di protezione o zone di sorveglianza
-secondo la direttiva 2002/60/CE15 ubicate al di fuori delle zone di cui al numero 1.
+Decisione di esecuzione (UE) 2018/11 della Commissione, del
+5 gennaio 2018, relativa ad alcuni provvedimenti cautelari contro la peste
+suina africana in Polonia, versione della GU L 3 del 6.1.2018, pag. 24.
 
+Nel seguente Stato membro dell’UE sono state stabilite zone infette:
+Polonia
 14
-15
 
-Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 
 5
 
 916.443.107
 
-6
+3
 
 Produzione agricola
+
+Zone di protezione e zone di sorveglianza
+
+Non vi sono Stati membri dell’UE con zone di protezione o zone di sorveglianza
+secondo la direttiva 2002/60/CE15 ubicate al di fuori delle zone di cui al numero 1.
+
+15
+
+6
+
+Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
