@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2017-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20171230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20171230-de-pdf-a.pdf"
+version: "2018-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180113/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180113-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 18. Dezember 2017 (Stand am 30. Dezember 2017)
+vom 18. Dezember 2017 (Stand am 13. Januar 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -88,7 +88,7 @@ Betroffene Mitgliedstaaten und Gebiete
 
 Die betroffenen Mitgliedstaaten sind im Anhang festgelegt. Im Anhang werden
 zudem die Verweise auf die EU-Erlasse aufgeführt, in denen die Gebiete nach
-Artikel 2 Buchstabe a festgelegt sind.
+Artikel 2 Buchstaben a und b festgelegt sind.
 Art. 4
 
 Einfuhr aus im Durchführungsbeschluss 2014/709/EU7 geregelten
@@ -129,8 +129,8 @@ Vorschriften für die Bekämpfung der Afrikanischen Schweinepest sowie zur Ände
 der Richtlinie 92/119/EWG hinsichtlich der Teschener Krankheit und der Afrikanischen
 Schweinepest, ABl. L 192 vom 20.7.2002, S. 27; zuletzt geändert durch Richtlinie
 2008/73/EG, ABl. L 219 vom 14.8.2008, S. 40.
-Fassung gemäss Ziff. I der V des BLV vom 28. Dez. 2017, in Kraft seit 30. Dez. 2017
-(AS 2017 7793).
+Fassung gemäss Ziff. I der V des BLV vom 11. Jan. 2018, in Kraft seit 13. Jan. 2018
+(AS 2018 45).
 Siehe Fussnote zu Art. 2 Bst. a.
 Siehe Fussnote zu Art. 2 Bst. a.
 
@@ -224,20 +224,22 @@ In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang Teil I des
 Durchführungsbeschlusses 2014/709/EU:
 Estland
 Lettland
-Litauen
-Polen
+
 13
 
 4
 
-Fassung gemäss Ziff. II der V des BLV vom 28. Dez. 2017, in Kraft seit 30. Dez. 2017
-(AS 2017 7793).
+Fassung gemäss Ziff. II der V des BLV vom 28. Dez. 2017 (AS 2017 7793). Bereinigt
+gemäss Ziff. II der V des BLV vom 11. Jan. 2018, in Kraft seit 13. Jan. 2018
+(AS 2018 45).
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 916.443.107
 
+Litauen
+Polen
 Tschechien
 
 Mitgliedstaaten mit Gebieten in Teil II
@@ -266,8 +268,35 @@ Italien
 
 Seuchengebiete
 
-Es gibt keine Mitgliedstaaten der EU mit Seuchengebieten nach der Richtlinie
-2002/60/EG14, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+Die Mitgliedstaaten der EU sowie die Seuchengebiete nach der Richtlinie
+2002/60/EG14, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind in
+folgendem Durchführungsbeschluss festgelegt:
+
+14
+
+Siehe Fussnote zu Art. 2 Bst. b.
+
+5
+
+916.443.107
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
+mit Publikationsdaten
+
+Durchführungsbeschluss
+(EU) 2018/11
+
+Durchführungsbeschluss (EU) 2018/11 der Kommission vom
+5. Januar 2018 betreffend bestimmte vorläufige Massnahmen
+zum Schutz vor der Afrikanischen Schweinepest in Polen, Fassung
+gemäss ABl. L 3 vom 6.1.2018, S. 24.
+
+In folgendem Mitgliedstaat der EU wurden Seuchengebiete festgelegt:
+Polen
 
 3
 
@@ -275,16 +304,9 @@ Schutzzonen und Überwachungszonen
 
 Es gibt keine Mitgliedstaaten der EU mit Schutzzonen oder Überwachungszonen
 nach der Richtlinie 2002/60/EG15, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
-14
+
 15
-
-Siehe Fussnote zu Art. 2 Bst. b.
-Siehe Fussnote zu Art. 2 Bst. b.
-
-5
-
-916.443.107
 
 6
 
-Landwirtschaftliche Produktion
+Siehe Fussnote zu Art. 2 Bst. b.
