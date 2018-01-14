@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Verordnung 2 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen)"
 short: "ArGV 2"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20160901-de-pdf-a.pdf"
+version: "2018-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20180115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20180115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Arbeitsgesetz
 (ArGV 2)
 (Sonderbestimmungen für bestimmte Gruppen von Betrieben
 oder Arbeitnehmern und Arbeitnehmerinnen)
-vom 10. Mai 2000 (Stand am 1. September 2016)
+vom 10. Mai 2000 (Stand am 15. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 27 des Arbeitsgesetzes vom 13. März 19641 (Gesetz),
@@ -185,6 +185,51 @@ werden, so gilt die gesamte zur Verfügung gestellte Zeit als Arbeitszeit.
 
 einzelne Arbeitnehmerin in einem Zeitraum von vier Wochen an höchstens sieben
 Tagen Pikettdienst leisten.
+Art. 8b6
+
+Pikettplanung und -einteilung
+
+1 Die
+
+einzelnen Arbeitnehmer und Arbeitnehmerinnen dürfen im Zeitraum von
+4 Wochen an höchstens 7 Tagen auf Pikett sein oder Piketteinsätze leisten. Die
+
+4
+5
+6
+
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 15. Jan. 2018
+(AS 2018 13).
+
+3
+
+822.112
+
+Arbeitnehmerschutz
+
+pikettdienstfreie Zeit von 2 Wochen nach Artikel 14 Absatz 2 der Verordnung 1
+vom 10. Mai 20007 zum Arbeitsgesetz muss nicht gewährt werden.
+2 Die
+
+einzelnen Arbeitnehmer und Arbeitnehmerinnen dürfen im Zeitraum von
+4 Wochen an höchstens 10 Tagen auf Pikett sein oder Piketteinsätze leisten, wenn:
+a.
+
+dem Betrieb aufgrund seiner Lage in einer Randregion oder der fachlichen
+Spezialisierung keine genügenden Personalressourcen für einen Pikettdienst
+nach Absatz 1 zur Verfügung stehen; und
+
+b.
+
+sie im Durchschnitt eines Kalenderjahres pro Monat nicht mehr als 7 Pikettdienste mit tatsächlichem Einsatz leisten.
+
+3 In Pikettdienstnächten kann die tägliche Ruhezeit auf 9 Stunden verkürzt werden,
+
+sofern sie im Durchschnitt von 2 Wochen 12 Stunden beträgt.
 Art. 9
 
 Verkürzung der täglichen Ruhezeit
@@ -192,20 +237,7 @@ Verkürzung der täglichen Ruhezeit
 Die Ruhezeit darf für erwachsene Arbeitnehmer und Arbeitnehmerinnen bis auf
 9 Stunden herabgesetzt werden, sofern sie im Durchschnitt von zwei Wochen
 12 Stunden beträgt.
-4
-5
-
-Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-
-3
-
-822.112
 Art. 10
-
-Arbeitnehmerschutz
 
 Dauer der Nachtarbeit
 
@@ -224,7 +256,7 @@ die Arbeitszeit höchstens 10 Stunden beträgt und ein grosser Teil davon reine 
 
 b.
 
-während höchstens 8 Stunden tatsächlich gearbeitet wird, wobei die gesamten 12 Stunden als Arbeitszeit gelten.6
+während höchstens 8 Stunden tatsächlich gearbeitet wird, wobei die gesamten 12 Stunden als Arbeitszeit gelten.8
 
 3 Bei Nachtarbeit mit einem Arbeitsbeginn nach 4 Uhr oder einem Arbeitsschluss
 
@@ -233,6 +265,20 @@ liegen. Beginnt die tägliche Arbeitszeit vor 5 Uhr oder endet sie nach 24 Uhr, 
 im Durchschnitt einer Kalenderwoche eine tägliche Ruhezeit von mindestens
 12 Stunden zu gewähren. Die tägliche Ruhezeit zwischen zwei Arbeitseinsätzen
 muss dabei mindestens 8 Stunden betragen.
+
+7
+8
+
+4
+
+SR 822.111
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+
+V 2 zum Arbeitsgesetz
+
+822.112
+
 4 Bei Nachtarbeit darf die tägliche Arbeitszeit innert eines Zeitraumes von 13 Stun-
 
 den höchstens 11 Stunden betragen, sofern sie im Durchschnitt einer Kalenderwoche
@@ -258,19 +304,7 @@ unregelmässig auf das Jahr verteilt werden. Im Zeitraum eines Kalenderquartals 
 jedoch mindestens ein freier Sonntag zu gewähren.
 
 1bis Im Kalenderjahr sind mindestens 18 freie Sonntage zu gewähren, sofern mindestens zwölfmal pro Jahr die wöchentliche Ruhezeit mindestens 59 aufeinanderfolgende Stunden umfasst. Diese 59 Stunden umfassen die tägliche Ruhezeit sowie den
-
-6
-
-4
-
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-
-V 2 zum Arbeitsgesetz
-
-822.112
-
-ganzen Samstag und den ganzen Sonntag. Die freien Sonntage können unregelmässig auf das Jahr verteilt werden.7
+ganzen Samstag und den ganzen Sonntag. Die freien Sonntage können unregelmässig auf das Jahr verteilt werden.9
 2 Im Kalenderjahr sind mindestens zwölf freie Sonntage zu gewähren. Sie können
 
 unregelmässig auf das Jahr verteilt werden. In den Wochen ohne freien Sonntag ist
@@ -279,7 +313,7 @@ jedoch im Anschluss an die tägliche Ruhezeit eine wöchentliche Ruhezeit von
 2bis°Im Kalenderjahr sind mindestens zwölf freie Sonntage zu gewähren. Sie können
 unregelmässig auf das Jahr verteilt werden. In den Wochen ohne freien Sonntag ist
 eine wöchentliche Ruhezeit von 47 aufeinanderfolgenden Stunden oder von zweimal
-35 aufeinanderfolgenden Stunden zu gewähren.8
+35 aufeinanderfolgenden Stunden zu gewähren.10
 3 Wird im Durchschnitt des Kalenderjahres die Fünf-Tage-Woche gewährt, so kann
 
 die Anzahl freie Sonntage bis auf vier herabgesetzt werden. Die freien Sonntage
@@ -289,7 +323,21 @@ Art. 13
 Ersatzruhetag für Feiertagsarbeit
 
 Die Ersatzruhe für Feiertagsarbeit darf für ein Kalenderjahr zusammengefasst gewährt werden.
+
+9
+10
+
+Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2119).
+Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016
+(AS 2016 2949).
+
+5
+
+822.112
 Art. 14
+
+Arbeitnehmerschutz
 
 Wöchentlicher freier Halbtag
 
@@ -315,24 +363,7 @@ Krankenanstalten und Kliniken
 
 und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
 sowie die Artikel 5, 7 Absatz 2, 8 Absatz 2, 8a, 9, 10 Absatz 2 und 12 Absatz 2
-anwendbar.9
-7
-8
-9
-
-Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2119).
-Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016
-(AS 2016 2949).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-
-5
-
-822.112
-
-Arbeitnehmerschutz
-
+anwendbar.11
 2 Krankenanstalten und Kliniken sind ärztlich betreute Betriebe für Kranke, Wöch-
 
 nerinnen, Säuglinge, Verunfallte und Rekonvaleszente.
@@ -344,7 +375,7 @@ Heime und Internate
 
 tigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und
 den ganzen Sonntag sowie die Artikel 7 Absatz 2, 8 Absatz 1, 9, 10 Absatz 2,
-12 Absatz 2 und 14 Absatz 1 anwendbar.10
+12 Absatz 2 und 14 Absatz 1 anwendbar.12
 2 Heime und Internate sind Kinder-, Erziehungs-, Anlern-, Ausbildungs-, Beschäfti-
 
 gungs-, Alters-, Pflege-, Kranken-, Unterkunfts- und Versorgungsheime.
@@ -359,12 +390,27 @@ und den ganzen Sonntag anwendbar.
 2 Spitex-Betriebe sind Betriebe, die spitalexterne Aufgaben für pflege- und betreu-
 
 ungsbedürftige Personen erfüllen.
-Art. 18
 
-Arzt-, Zahnarzt- und Tierarztpraxen
+11
+12
 
-Auf Arzt-, Zahnarzt- und Tierarztpraxen und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag anwendbar, soweit die Aufrechterhaltung von Notfalldiensten zu gewährleisten
-ist.
+6
+
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+
+V 2 zum Arbeitsgesetz
+
+Art. 1813
+
+822.112
+
+Arzt- und Zahnarztpraxen
+
+Auf Arzt- und Zahnarztpraxen und die in ihnen beschäftigten Arbeitnehmer und
+Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag anwendbar, soweit die Aufrechterhaltung von Notfalldiensten zu gewährleisten ist.
 Art. 19
 
 Apotheken
@@ -372,50 +418,60 @@ Apotheken
 Auf Apotheken und die in ihnen mit der Bereitstellung und dem Verkauf von Medikamenten beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die
 ganze Nacht und den ganzen Sonntag anwendbar, soweit die Aufrechterhaltung von
 Notfalldiensten zu gewährleisten ist.
-Art. 19a11
+Art. 19a14
 
 Medizinische Labors
 
 Auf medizinische Labors und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie die
 Artikel 5, 8 Absatz 2, 9, 10 Absatz 2 Buchstabe a und 12 Absatz 2 anwendbar.
-
-10
-11
-
-6
-
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 3045). Fassung gemäss Ziff. I
-der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6549).
-
-V 2 zum Arbeitsgesetz
-
 Art. 20
-
-822.112
 
 Bestattungsbetriebe
 
 1 Auf Bestattungsbetriebe und die in ihnen beschäftigten Arbeitnehmer und Arbeit-
 
 nehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag und Artikel 8 Abs. 1 anwendbar, soweit Nacht- und Sonntagsarbeit für unaufschiebbare
-Tätigkeiten notwendig sind.12
+Tätigkeiten notwendig sind.15
 2 Bestattungsbetriebe sind Betriebe, die Formalitäten und Verrichtungen bei Todes-
 
 fällen besorgen.
-Art. 21
+Art. 2116
 
-Tierkliniken
+Tierarztpraxen und Tierkliniken
 
-1 Auf Tierkliniken und die in ihnen mit der Pflege und Betreuung der Tiere beschäf-
+Auf Tierarztpraxen und Tierkliniken und die in ihnen beschäftigten Arbeitnehmer
+und Arbeitnehmerinnen sind, soweit die Aufrechterhaltung von Notfalldiensten oder
+die Pflege und Betreuung von kranken, pflegebedürftigen oder verunfallten Tieren
+zu gewährleisten ist, die folgenden Bestimmungen anwendbar:
 
-tigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und
-den ganzen Sonntag anwendbar.
-2 Tierkliniken sind Tierspitäler und tierspitalähnliche Betriebe, die kranke, pflege-
+13
+14
+15
+16
 
-bedürftige und verunfallte Tiere medizinisch betreuen.
-Art. 2213
+a.
+
+Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie Artikel 8b Absätze 1 und 3;
+
+b.
+
+auf Tierarztpraxen mit höchstens 4 angestellten Tierärzten und Tierärztinnen: zusätzlich Artikel 8b Absatz 2.
+
+Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 15. Jan. 2018
+(AS 2018 13).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 3045). Fassung gemäss Ziff. I
+der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6549).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 15. Jan. 2018
+(AS 2018 13).
+
+7
+
+822.112
+Art. 2217
+
+Arbeitnehmerschutz
 
 Zoologische Gärten, Tiergärten und Tierheime
 
@@ -430,55 +486,62 @@ Gastbetriebe
 1 Auf Gastbetriebe und die in ihnen beschäftigten gastgewerblichen Arbeitnehmer
 
 und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
-sowie die Artikel 8 Absatz 1, 11, 12 Absatz 3, 13 und 14 Absätze 2 und 3 anwendbar.14
+sowie die Artikel 8 Absatz 1, 11, 12 Absatz 3, 13 und 14 Absätze 2 und 3 anwendbar.18
 2 Auf Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- und Betreuungspflich-
 
 ten nach Artikel 36 des Gesetzes ist anstelle von Artikel 12 Absatz 3 Artikel 12
 Absatz 2 anwendbar.
 3 Gastbetriebe sind Betriebe, die gegen Entgelt Personen beherbergen oder Speisen
 oder Getränke zum Genuss an Ort und Stelle abgeben. Gastbetrieben gleichgestellt
-sind Betriebe, die fertig zubereitete Speisen ausliefern.15
+sind Betriebe, die fertig zubereitete Speisen ausliefern.19
 
-12
-13
-14
-15
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2525).
-
-7
-
-822.112
 Art. 24
-
-Arbeitnehmerschutz
 
 Spielbanken
 
 1 Auf Spielbanken und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehme-
 
 rinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie Artikel 12
-Absatz 2, 13 und 14 Absätze 2 und 3 anwendbar.16
+Absatz 2, 13 und 14 Absätze 2 und 3 anwendbar.20
 2 Spielbanken sind Betriebe, die über eine Betriebskonzession gemäss Bundesgesetz
 
-vom 18. Dezember 199817 über die Spielbanken verfügen.
+vom 18. Dezember 199821 über die Spielbanken verfügen.
 Art. 25
 
 Betriebe in Fremdenverkehrsgebieten sowie Einkaufszentren
-für die Bedürfnisse des internationalen Fremdenverkehrs18
+für die Bedürfnisse des internationalen Fremdenverkehrs22
 
 1 Auf die Betriebe in Fremdenverkehrsgebieten, die der Befriedigung spezifischer
 
 Bedürfnisse der Touristen dienen, und auf die in ihnen mit der Bedienung der Kundschaft beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind während der Saison
+
+17
+18
+19
+20
+21
+22
+
+8
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2525).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+SR 935.52
+Fassung gemäss Ziff. I der V vom 18. Febr. 2015, in Kraft seit 1. April 2015
+(AS 2015 669).
+
+V 2 zum Arbeitsgesetz
+
+822.112
+
 die Artikel 4 Absatz 2 für den ganzen Sonntag sowie die Artikel 8 Absatz 1, 12
-Absatz 1 und 14 Absatz 1 anwendbar.19
+Absatz 1 und 14 Absatz 1 anwendbar.23
 2 Betriebe in Fremdenverkehrsgebieten sind Betriebe in Kur-, Sport-, Ausflugs- und
 
 Erholungsorten, in denen der Fremdenverkehr von wesentlicher Bedeutung ist und
@@ -486,20 +549,11 @@ erheblichen saisonmässigen Schwankungen unterliegt.
 3 Auf Einkaufszentren, die den Bedürfnissen des internationalen Fremdenverkehrs
 
 dienen, sind während des ganzen Jahres Artikel 4 Absatz 2 für den ganzen Sonntag
-und Artikel 12 Absatz 1 anwendbar.20
+und Artikel 12 Absatz 1 anwendbar.24
 4 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)
 
 legt auf Antrag der Kantone die Einkaufszentren nach Absatz 3 fest. Dabei müssen
 die folgenden Voraussetzungen erfüllt sein:
-
-16
-17
-18
-19
-20
-
-8
-
 a.
 
 Das Warenangebot des Einkaufszentrums ist auf den internationalen Fremdenverkehr ausgerichtet und umfasst in einer Mehrheit der sich im Einkaufszentrum befindenden Geschäfte überwiegend Luxusartikel insbesondere in
@@ -509,20 +563,6 @@ Parfum.
 b.
 
 Der im Einkaufszentrum gesamthaft erwirtschaftete Umsatz sowie der Umsatz der Mehrheit der sich im Einkaufszentrum befindenden Geschäfte werden zu einem wesentlichen Teil mit internationaler Kundschaft erwirtschaftet.
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-SR 935.52
-Fassung gemäss Ziff. I der V vom 18. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 669).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Eingefügt durch Ziff. I der V vom 18. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 669).
-
-V 2 zum Arbeitsgesetz
-
-822.112
 
 c.
 
@@ -534,26 +574,50 @@ und in der unmittelbaren Nähe eines Autobahnanschlusses oder Bahnhofs.
 d.
 
 Die Arbeitnehmer und Arbeitnehmerinnen erhalten für die Sonntagsarbeit
-Kompensationen, die über die gesetzlichen Vorgaben hinausgehen.21
+Kompensationen, die über die gesetzlichen Vorgaben hinausgehen.25
 
 Art. 26
 
-Kioske, Betriebe für Reisende und Tankstellenshops22
+Kioske, Betriebe für Reisende und Tankstellenshops26
 
 1 Auf Kioske an öffentlichen Strassen und Plätzen sind Artikel 4 Absatz 2 für den
 
-ganzen Sonntag sowie die Artikel 8 Absatz 1, 12 Absatz 1 und 14 Absatz 1 anwendbar.23
+ganzen Sonntag sowie die Artikel 8 Absatz 1, 12 Absatz 1 und 14 Absatz 1 anwendbar.27
+
+23
+24
+25
+26
+27
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Eingefügt durch Ziff. I der V vom 18. Febr. 2015, in Kraft seit 1. April 2015
+(AS 2015 669).
+Eingefügt durch Ziff. I der V vom 18. Febr. 2015, in Kraft seit 1. April 2015
+(AS 2015 669).
+Fassung gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 4083).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+
+9
+
+822.112
+
+Arbeitnehmerschutz
+
 2 Auf Kioske und Betriebe für Reisende und die in ihnen für die Bedienung der
 
 Durchreisenden beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4
 Absatz 1 für die Nacht bis 1 Uhr und Absatz 2 für den ganzen Sonntag sowie die
-Artikel 8 Absatz 1, 12 Absatz 2 und 14 Absatz 1 anwendbar.24
+Artikel 8 Absatz 1, 12 Absatz 2 und 14 Absatz 1 anwendbar.28
 2bis Auf Tankstellenshops auf Autobahnraststätten und an Hauptverkehrswegen mit
 starkem Reiseverkehr, die ein Waren- und Dienstleistungsangebot führen, das in
 erster Linie auf die Bedürfnisse der Reisenden ausgerichtet ist, und die in ihnen
 beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze
 Nacht und den ganzen Sonntag sowie die Artikel 8 Absatz 1, 12 Absatz 2 und 14
-Absatz 1 anwendbar.25
+Absatz 1 anwendbar.29
 3 Kioske
 
 sind kleinere Verkaufsstände oder Verkaufsstellen, die der Kundschaft
@@ -563,34 +627,8 @@ kleine Verpflegungsartikel zum Verzehr an Ort und Stelle oder für unterwegs anb
 4 Betriebe für Reisende sind Verkaufsstellen und Dienstleistungsbetriebe an Bahn-
 
 höfen, Flughäfen, an anderen Terminals des öffentlichen Verkehrs und in Grenzorten, die ein Waren- und Dienstleistungsangebot führen, das in erster Linie auf die
-Bedürfnisse der Reisenden ausgerichtet ist.26
-
-21
-22
-23
-24
-25
-26
-
-Eingefügt durch Ziff. I der V vom 18. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 669).
-Fassung gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 4083).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Eingefügt durch Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 4083).
-Fassung gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 4083).
-
-9
-
-822.112
-Art. 26a27
-
-Arbeitnehmerschutz
+Bedürfnisse der Reisenden ausgerichtet ist.30
+Art. 26a31
 
 Betriebe in Bahnhöfen und Flughäfen
 
@@ -598,7 +636,7 @@ Betriebe in Bahnhöfen und Flughäfen
 
 Gesetzes und die in ihnen für die Bedienung der Kundschaft beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 Absatz 2 für den ganzen Sonntag
 sowie die Artikel 8 Absatz 1, 12 Absatz 2 und 14 Absatz 1 anwendbar.
-2 Das WBF legt die Bahnhöfe und Flughäfen nach Absatz 1 fest. Dabei gilt:28
+2 Das WBF legt die Bahnhöfe und Flughäfen nach Absatz 1 fest. Dabei gilt:32
 
 a.
 
@@ -608,12 +646,38 @@ b.
 
 Die Flughäfen müssen Linienverkehr anbieten.
 
-3 Vor der Bezeichnung hört das WBF29 an:
+3 Vor der Bezeichnung hört das WBF33 an:
 
 a.
 
+28
+29
+30
+31
+32
+33
+
+10
+
 für Bahnhöfe, deren Umsatz mit dem Personenverkehr jährlich mindestens
 20 Millionen Franken beträgt: das Bahnunternehmen;
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Eingefügt durch Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 4083).
+Fassung gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 4083).
+Eingefügt durch Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006
+(AS 2006 963).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2015, in Kraft seit 1. April 2015
+(AS 2015 669).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+
+V 2 zum Arbeitsgesetz
+
+822.112
 
 b.
 
@@ -632,7 +696,7 @@ Bäckereien, Konditoreien, Confiserien
 
 von Bäckerei-, Konditorei- oder Confiseriewaren beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen sind die Artikel 4 an zwei Tagen pro Woche für die ganze
-Nacht, für die übrigen Tage ab 1 Uhr sowie für den ganzen Sonntag sowie die Artikel 10 Absätze 4 und 5, 11, 12 Absatz 2 und 13 anwendbar.30
+Nacht, für die übrigen Tage ab 1 Uhr sowie für den ganzen Sonntag sowie die Artikel 10 Absätze 4 und 5, 11, 12 Absatz 2 und 13 anwendbar.34
 2 Auf die Verkaufsgeschäfte in Bäckereien, Konditoreien, Confiserien und das in
 
 ihnen beschäftigte Verkaufspersonal sind Artikel 4 Absatz 2 für den ganzen Sonntag
@@ -640,37 +704,13 @@ sowie die Artikel 12 Absatz 2 und 13 anwendbar.
 3 Bäckereien, Konditoreien oder Confiserien sind Betriebe, die Bäckerei-, Kondito-
 
 rei- oder Confiseriewaren herstellen, einschliesslich der dazugehörigen Verkaufsgeschäfte, sofern diese überwiegend selbst hergestellte Produkte verkaufen.
-Art. 27a31
+Art. 27a35
 
 Fleischverarbeitende Betriebe
 
 1 Auf fleischverarbeitende Betriebe und die in ihnen mit der Verarbeitung des Flei-
 
 sches sowie dessen Verpackung und Lagerung beschäftigten Arbeitnehmer und
-27
-28
-29
-
-30
-31
-
-10
-
-Eingefügt durch Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006
-(AS 2006 963).
-Fassung gemäss Ziff. I der V vom 18. Febr. 2015, in Kraft seit 1. April 2015
-(AS 2015 669).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-
-V 2 zum Arbeitsgesetz
-
-822.112
-
 Arbeitnehmerinnen sind der Artikel 4 an zwei Tagen pro Woche ab 2 Uhr und an
 den übrigen Tagen ab 4 Uhr für die Nacht sowie für den Sonntag ab 17 Uhr sowie
 die Artikel 12 Absatz 1, 13 und 14 Absatz 1 anwendbar.
@@ -693,7 +733,21 @@ Blumenläden
 
 Auf Blumenläden des Detailhandels und die in ihnen beschäftigten Arbeitnehmer
 und Arbeitnehmerinnen ist Artikel 4 Absatz 2 für den ganzen Sonntag anwendbar.
+
+34
+35
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+
+11
+
+822.112
 Art. 30
+
+Arbeitnehmerschutz
 
 Zeitungs- und Zeitschriftenredaktionen sowie
 Nachrichten- und Bildagenturen
@@ -703,7 +757,7 @@ Nachrichten- und Bildagenturen
 und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4
 für die ganze Nacht und für den ganzen Sonntag sowie die Artikel 8 Absatz 1, 11, 12
 Absatz 1 und 13 anwendbar, soweit Nacht- und Sonntagsarbeit zur Wahrung der
-Aktualität notwendig sind.32
+Aktualität notwendig sind.36
 2 Auf Arbeitnehmer und Arbeitnehmerinnen, die in der Sportberichterstattung tätig
 
 sind, ist anstelle von Artikel 12 Absatz 1 Artikel 12 Absatz 2 anwendbar.
@@ -711,7 +765,7 @@ sind, ist anstelle von Artikel 12 Absatz 1 Artikel 12 Absatz 2 anwendbar.
 
 Betriebe, die Informationen oder Bildmaterial empfangen, verarbeiten, weiterleiten
 oder verbreiten.
-Art. 30a33
+Art. 30a37
 
 Anbieter von Postdiensten
 
@@ -720,23 +774,8 @@ Anbieter von Postdiensten
 sendungen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für
 die ganze Nacht und den ganzen Sonntag sowie Artikel 13 anwendbar. Dies gilt nur,
 soweit im Durchschnitt des Kalenderjahres die Mehrheit der Postsendungen, die
-
-32
-33
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 1. Juli 2015
-(AS 2015 977).
-
-11
-
-822.112
-
-Arbeitnehmerschutz
-
 nachts und sonntags verarbeitet werden, einem Angebot der Grundversorgung im
-Sinne von Artikel 29 der Postverordnung vom 29. August 201234 entspricht.
+Sinne von Artikel 29 der Postverordnung vom 29. August 201238 entspricht.
 2 Absatz
 
 1 ist nicht anwendbar auf Arbeitnehmer und Arbeitnehmerinnen, die
@@ -755,10 +794,30 @@ Radio- und Fernsehbetriebe
 tion, Aufnahme oder Ausstrahlung der Sendung beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
 sowie die Artikel 5, 6, 7 Absatz 1, 8 Absatz 1, 9, 10 Absatz 3, 11, 12 Absatz 1 und
-13 anwendbar.35
+13 anwendbar.39
+
+36
+37
+38
+39
+
+12
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 1. Juli 2015
+(AS 2015 977).
+SR 783.01
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+
+V 2 zum Arbeitsgesetz
+
+822.112
+
 2 Die Artikel 6, 7 Absatz 1 und 8 Absatz 1 sind nur anwendbar auf Arbeitnehmer
 
-und Arbeitnehmerinnen, die bei länger dauernden zusammenhängenden Produktionen zum Einsatz gelangen.36
+und Arbeitnehmerinnen, die bei länger dauernden zusammenhängenden Produktionen zum Einsatz gelangen.40
 3 Auf Arbeitnehmer und Arbeitnehmerinnen, die bei der Vorbereitung, Produktion,
 
 Aufnahme oder Ausstrahlung von Sportveranstaltungen zum Einsatz kommen, ist
@@ -786,29 +845,13 @@ Telefonzentralen
 
 nehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie für
 den ununterbrochenen Betrieb anwendbar.
-34
-35
-36
-
-12
-
-SR 783.01
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-
-V 2 zum Arbeitsgesetz
-
-822.112
-
 2 Absatz 1 ist nicht anwendbar auf Arbeitnehmer und Arbeitnehmerinnen, die aus-
 
 serhalb der Erbringung von reinen Telefondiensten mit kommerziellen Dienstleistungen wie namentlich Telefonmarketing und Verkauf von Waren sowie Dienstleistungen beschäftigt sind.
 3 Telefonzentralen sind Betriebe, die in Zentralen telefonisch Auskunft erteilen,
 Anrufe und Aufträge entgegennehmen und weiterleiten.
 
-Art. 3437
+Art. 3441
 
 Banken, Effektenhandel, Finanzmarktinfrastrukturen und deren
 Gemeinschaftswerke
@@ -816,7 +859,21 @@ Gemeinschaftswerke
 Auf Arbeitnehmer und Arbeitnehmerinnen in Banken, im Effektenhandel, in Finanzmarktinfrastrukturen sowie in deren Gemeinschaftswerken ist Artikel 4 für die
 ganze Nacht und für die auf einen Werktag fallenden gesetzlichen Feiertage anwendbar, soweit Nacht- und Feiertagsarbeit für die Aufrechterhaltung des ununterbrochenen Funktionierens internationaler Zahlungsverkehrs-, Effektenhandels- und
 Abwicklungssysteme notwendig sind.
-Art. 3538
+
+40
+41
+
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+Fassung gemäss Anhang 1 Ziff. 10 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+
+13
+
+822.112
+Art. 3542
+
+Arbeitnehmerschutz
 
 Berufstheater
 
@@ -845,21 +902,7 @@ Arbeitnehmer nach den Absätzen 1, 2 und 3 ist Artikel 4 Absatz 1 für die Nacht
 
 sind Betriebe, die Schauspiel-, Opern-, Operetten-, Ballett- und
 Musicalaufführungen durchführen.
-
-37
-38
-
-Fassung gemäss Anhang 1 Ziff. 10 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-
-13
-
-822.112
 Art. 36
-
-Arbeitnehmerschutz
 
 Berufsmusiker
 
@@ -879,7 +922,22 @@ Zirkusbetriebe
 
 1 Auf Zirkusbetriebe und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehme-
 
-rinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie die Artikel 8 Absatz 1, 9, 10 Absatz 3, 12 Absatz 2, 13 und 14 Absatz 1 anwendbar.39
+rinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie die Artikel 8 Absatz 1, 9, 10 Absatz 3, 12 Absatz 2, 13 und 14 Absatz 1 anwendbar.43
+
+42
+43
+
+14
+
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+
+V 2 zum Arbeitsgesetz
+
+822.112
+
 2 Die Artikel 4 Absatz 1 und 10 Absatz 3 sind nur anwendbar, soweit Nachtarbeit für
 
 den Auf- und Abbau der Zelte, für die Tierpflege und den Weitertransport notwendig ist.
@@ -905,26 +963,11 @@ Sport- und Freizeitanlagen
 
 der Kunden sowie mit dem Unterhalt der Anlagen beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
-sowie die Artikel 8 Absatz 1, 10 Absatz 3, 12 Absatz 2 und 14 Absatz 1 anwendbar.40
+sowie die Artikel 8 Absatz 1, 10 Absatz 3, 12 Absatz 2 und 14 Absatz 1 anwendbar.44
 2 Die Artikel 4 Absatz 1 und 10 Absatz 3 sind nur anwendbar, soweit Nachtarbeit für
 
 den Unterhalt der Anlagen notwendig ist.
-
-39
-40
-
-14
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-
-V 2 zum Arbeitsgesetz
-
 Art. 41
-
-822.112
 
 Skilifte und Luftseilbahnen
 
@@ -932,14 +975,28 @@ Skilifte und Luftseilbahnen
 
 beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze
 Nacht und den ganzen Sonntag sowie die Artikel 8 Absatz 1, 12 Absatz 2, 13 und 14
-Absatz 1 anwendbar.41
+Absatz 1 anwendbar.45
 2 Artikel 4 Absatz 1 ist nur anwendbar, soweit Nachtarbeit für den Unterhalt der
 
 Anlagen notwendig ist.
 3 Skilifte und Luftseilbahnen sind vom Bund nicht konzessionierte Betriebe, die
 
 Anlagen zum Transport von Personen betreiben.
-Art. 4242
+
+44
+45
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+
+15
+
+822.112
+Art. 4246
+
+Arbeitnehmerschutz
 
 Campingplätze
 
@@ -959,7 +1016,7 @@ Artikel 12 Absatz 1 und 13 anwendbar.
 
 der Stände und Eintrittskassen sowie mit dem Unterhalt beschäftigten Arbeitnehmer
 und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag,
-sowie die Artikel 7 Absatz 1, 12 Absatz 1 und Artikel 13 anwendbar.43
+sowie die Artikel 7 Absatz 1, 12 Absatz 1 und Artikel 13 anwendbar.47
 3 Artikel 4 Absatz 1 ist nur anwendbar, soweit Nachtarbeit für den Auf- und Abbau
 
 von Veranstaltungseinrichtungen und Ständen sowie für den Unterhalt notwendig
@@ -972,24 +1029,7 @@ wissenschaftliche Informationsveranstaltungen durchführen.
 5 Messebetriebe sind Betriebe, die für Aussteller Präsentations- und Verkaufsveran-
 
 staltungen durchführen.
-
-41
-42
-43
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-
-15
-
-822.112
-Art. 43a44
-
-Arbeitnehmerschutz
+Art. 43a48
 
 Veranstaltungsdienstleistungsbetriebe
 
@@ -1007,7 +1047,24 @@ Anspruch genommen werden.
 
 nisation und Durchführung von Veranstaltungen wie Tourneeproduktionen, Festivals, Konzerte, Musicals, Marketinganlässe, Versammlungen, Galaveranstaltungen
 oder Sportanlässe erbringen.
+46
+47
+48
+
+16
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 15. Sept. 2014
+(AS 2014 2765).
+
+V 2 zum Arbeitsgesetz
+
 Art. 44
+
+822.112
 
 Museen und Ausstellungsbetriebe
 
@@ -1020,7 +1077,7 @@ Arbeitnehmerinnen sind Artikel 4 Absatz 2 für den ganzen Sonntag sowie die Arti
 
 und Ausstellungsbetriebe sind Betriebe, die kulturelle Ausstellungen
 durchführen.
-Art. 4545
+Art. 4549
 
 Bewachungs- und Überwachungspersonal
 
@@ -1035,29 +1092,14 @@ Betriebe des Autogewerbes
 Auf Betriebe des Autogewerbes und die in ihnen beschäftigten Arbeitnehmer und
 Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht und den ganzen Sonntag anwendbar, soweit sie mit der Versorgung von Fahrzeugen mit Betriebsstoffen sowie
 für die Aufrechterhaltung eines Pannen-, Abschlepp- und damit verbundenen Reparaturdienstes beschäftigt sind.
-
-44
-45
-
-16
-
-Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 15. Sept. 2014
-(AS 2014 2765).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-
-V 2 zum Arbeitsgesetz
-
 Art. 47
-
-822.112
 
 Bodenpersonal der Luftfahrt
 
 1 Auf das Bodenpersonal der Luftfahrt sind Artikel 4 für die ganze Nacht, den gan-
 
 zen Sonntag und für den ununterbrochenen Betrieb sowie die Artikel 5, 10 Absatz 3,
-12 Absatz 1bis und 13 anwendbar.46
+12 Absatz 1bis und 13 anwendbar.50
 2 Die Artikel 5 und 10 Absatz 3 sind nur anwendbar für Tätigkeiten zur Vermeidung
 
 oder Behebung von Betriebsstörungen im Flugbetrieb.
@@ -1065,13 +1107,30 @@ oder Behebung von Betriebsstörungen im Flugbetrieb.
 
 der Luftfahrt sind Arbeitnehmer und Arbeitnehmerinnen, die
 Dienstleistungen erbringen, die der Aufrechterhaltung des ordentlichen Flugbetriebes dienen.
-Art. 4847
+Art. 4851
 
 Bau- und Unterhaltsbetriebe für Eisenbahnanlagen
 
 Auf Bau- und Unterhaltsbetriebe für Eisenbahnanlagen und die in ihnen mit Unterhalts- und Erneuerungsarbeiten an Eisenbahnanlagen beschäftigten Arbeitnehmer
 und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag
-sowie Artikel 12 Absatz 1 anwendbar, soweit Nacht- und Sonntagsarbeit, namentlich an Anlagen der Fahrbahn und der Stromversorgung sowie an Anlagen für die
+sowie Artikel 12 Absatz 1 anwendbar, soweit Nacht- und Sonntagsarbeit, nament49
+50
+51
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2119).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6009).
+
+17
+
+822.112
+
+Arbeitnehmerschutz
+
+lich an Anlagen der Fahrbahn und der Stromversorgung sowie an Anlagen für die
 Steuerung und Sicherung des Zugverkehrs, für die Aufrechterhaltung des Bahnbetriebes notwendig sind.
 Art. 49
 
@@ -1093,21 +1152,6 @@ Reinigungsbetriebe
 1 Auf
 
 Arbeitnehmer und Arbeitnehmerinnen von Reinigungsbetrieben, die ausschliesslich oder vorwiegend in einem Betrieb eingesetzt werden, der dieser Verordnung unterstellt ist, sind die für die betreffende Betriebsart geltenden Sonderbestimmungen anwendbar, sofern:
-
-46
-47
-
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2119).
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6009).
-
-17
-
-822.112
-
-Arbeitnehmerschutz
-
 a.
 
 der betreffende Einsatzbetrieb die entsprechenden Sonderbestimmungen tatsächlich in Anspruch nimmt; und
@@ -1120,7 +1164,7 @@ Betriebsablauf des Einsatzbetriebes notwendig ist.
 2 Reinigungsbetriebe sind Betriebe, die Reinigungs- und Aufräumarbeiten durchfüh-
 
 ren.
-Art. 5248
+Art. 5252
 
 Betriebe für die Verarbeitung landwirtschaftlicher Produkte
 
@@ -1136,28 +1180,42 @@ für die Verarbeitung landwirtschaftlicher Produkte sind Betriebe, die
 pflanzliche Erzeugnisse wie Früchte, Gemüse, Kartoffeln, Obst, Speisepilze oder
 Schnittblumen aufbereiten, lagern, verarbeiten, kommissionieren oder verteilen.
 
+52
+
+18
+
+Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016
+(AS 2016 2949).
+
+V 2 zum Arbeitsgesetz
+
+822.112
+
 4. Abschnitt: Schlussbestimmungen
 Art. 53
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen
-von Betrieben oder Arbeitnehmern) vom 14. Januar 196649 wird aufgehoben.
-Art. 5450
+von Betrieben oder Arbeitnehmern) vom 14. Januar 196653 wird aufgehoben.
+Art. 5454
 Art. 55
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-48
-49
-50
+53
+54
 
-18
-
-Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016
-(AS 2016 2949).
 [AS 1966 119]
 Aufgehoben durch Ziff. IV 38 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+19
+
+822.112
+
+20
+
+Arbeitnehmerschutz
