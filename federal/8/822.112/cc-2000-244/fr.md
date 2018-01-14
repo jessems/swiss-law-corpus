@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordonnance 2 du 10 mai 2000 relative à la loi sur le travail (OLT 2) (Dispositions spéciales pour certaines catégories d'entreprises ou de travailleurs)"
 short: "OLT 2"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20160901-fr-pdf-a.pdf"
+version: "2018-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20180115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20180115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la loi sur le travail
 (OLT 2)
 (Dispositions spéciales pour certaines catégories d’entreprises
 ou de travailleurs)
-du 10 mai 2000 (Etat le 1er septembre 2016)
+du 10 mai 2000 (Etat le 15 janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 27 de la loi du 13 mars 1964 sur le travail1 (loi),
@@ -184,6 +184,50 @@ dans l’entreprise, l’intégralité de ce service compte comme temps de trava
 4 Dans les cas visés aux al. 2 et 3, le travailleur peut assurer sept jours de piquet au
 
 maximum par période de quatre semaines.
+Art. 8b6
+
+Planification et répartition des services de piquet
+
+1 Le temps que le travailleur consacre au service de piquet ou aux interventions en
+
+résultant ne peut excéder sept jours par période de quatre semaines. Il n’est pas
+obligatoire de lui accorder le délai de deux semaines sans service de piquet prévu à
+l’art. 14, al. 2, de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail7.
+2 Le temps que le travailleur consacre au service de piquet ou aux interventions en
+
+résultant est de dix jours maximum par période de quatre semaines, pour autant que
+soient remplies les deux conditions suivantes:
+a.
+
+4
+5
+6
+7
+
+l’entreprise ne dispose pas des ressources suffisantes en personnel pour assurer un service de piquet qui soit conforme aux exigences de l’al. 1, parce
+qu’elle est géographiquement située dans une région périphérique ou en raison de sa spécialisation professionnelle, et
+Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+Introduit par le ch. I de l’O du 1er déc. 2017, en vigueur depuis le 15 janv. 2018
+(RO 2018 13).
+RS 822.111
+
+3
+
+822.112
+b.
+
+Protection des travailleurs
+
+le nombre de services de piquet impliquant une intervention effective
+n’excède pas sept par mois en moyenne par année civile.
+
+3 La durée du repos quotidien peut être réduite à neuf heures les nuits où le travail-
+
+leur effectue un service de piquet pour autant qu’elle atteigne douze heures en
+moyenne sur deux semaines.
 Art. 9
 
 Réduction de la durée du repos quotidien
@@ -205,25 +249,13 @@ d’une période de repos de douze heures au minimum, qu’un endroit pour s’a
 est à disposition et pour autant:
 a.
 
-4
-5
-
 que la durée du travail soit de dix heures au maximum et qu’elle soit en
 grande partie composée de temps de présence; ou
-Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
 
-3
-
-822.112
 b.
 
-Protection des travailleurs
-
 que le travail effectif soit de huit heures au maximum; l’intégralité des douze
-heures compte alors comme temps de travail.6
+heures compte alors comme temps de travail.8
 
 3 La
 
@@ -248,7 +280,19 @@ Déplacement de la période du dimanche
 
 La période du dimanche, selon l’art. 18, al. 1, de la loi, peut être avancée ou retardée
 de 3 heures au maximum.
+
+8
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+
+L sur le travail. O 2
+
 Art. 12
+
+822.112
 
 Nombre de dimanches de congé
 
@@ -258,7 +302,7 @@ peuvent être répartis de manière irrégulière au cours de l’année civile,
 qu’un dimanche libre au minimum soit garanti par trimestre civil.
 1bis Le travailleur bénéficie d’au moins 18 dimanches de congé par année civile pour
 autant qu’au minimum douze fois dans l’année civile le repos hebdomadaire comporte au moins 59 heures consécutives. Ces 59 heures comprennent le repos quotidien, le samedi et le dimanche complets. Les dimanches de congé peuvent être
-répartis de manière irrégulière au cours de l’année civile.7
+répartis de manière irrégulière au cours de l’année civile.9
 2 Le travailleur bénéficie d’au moins douze dimanches de congé par année civile. Ils
 
 peuvent être répartis de manière irrégulière au cours de l’année civile, pour autant
@@ -267,25 +311,7 @@ repos quotidien, un repos hebdomadaire de 36 heures consécutives.
 2bis Le travailleur bénéficie d’au moins douze dimanches de congé par année civile.
 Ils peuvent être répartis de manière irrégulière au cours de l’année civile. Dans les
 semaines sans dimanche de congé le repos hebdomadaire comporte soit une fois
-47 heures consécutives, soit deux fois 35 heures consécutives.8
-
-6
-7
-8
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013
-(RO 2013 2119).
-Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016
-(RO 2016 2949).
-
-L sur le travail. O 2
-
-822.112
-
+47 heures consécutives, soit deux fois 35 heures consécutives.10
 3 Le nombre de dimanches de congé peut être abaissé jusqu’à quatre, pour autant
 
 que la semaine de travail de cinq jours soit observée en moyenne sur l’année civile.
@@ -313,6 +339,20 @@ termine à 12 heures; accordée l’après-midi, elle débute à 14 heures. Sa d
 être abaissée à 6 heures consécutives, pour autant que la perte d’heures de repos qui
 en résulte soit cumulée et compensée en bloc dans un délai de six mois.
 
+9
+10
+
+Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013
+(RO 2013 2119).
+Introduit par le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016
+(RO 2016 2949).
+
+5
+
+822.112
+
+Protection des travailleurs
+
 Section 3
 
 Catégories d’entreprises et de travailleurs assujetties
@@ -325,7 +365,7 @@ Cliniques et hôpitaux
 
 applicables aux cliniques et hôpitaux et aux travailleurs qu’ils occupent
 l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 5, 7, al. 2, 8, al. 2, 8a,
-9, 10, al. 2, et 12, al. 2.9
+9, 10, al. 2, et 12, al. 2.11
 
 2 Sont réputés cliniques et hôpitaux les établissements pour malades, accidentés et
 
@@ -337,26 +377,12 @@ Maisons et internats
 1 Sont applicables aux maisons et internats et aux travailleurs qu’ils affectent à
 
 l’encadrement des pensionnaires l’art. 4 pour toute la nuit et tout le dimanche, ainsi
-que les art. 7, al. 2, 8, al. 1, 9, 10, al. 2, 12, al. 2 et 14, al. 1.10
+que les art. 7, al. 2, 8, al. 1, 9, 10, al. 2, 12, al. 2 et 14, al. 1.12
 2 Sont réputés maisons et internats les homes d’enfants, les maisons d’éducation,
 
 d’apprentissage, de formation et de travail, les maisons de retraite, établissements de
 soins, homes médicalisés, refuges et asiles.
-
-9
-10
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-
-5
-
-822.112
 Art. 17
-
-Protection des travailleurs
 
 Entreprises de soins à domicile
 
@@ -368,13 +394,13 @@ dimanche.
 à exercer des tâches extrahospitalières pour des personnes nécessitant une prise en
 charge et des soins médicaux.
 
-Art. 18
+Art. 1813
 
-Cabinets médicaux, dentaires et vétérinaires
+Cabinets médicaux et cabinets dentaires
 
-Est applicable aux cabinets médicaux, dentaires et vétérinaires et aux travailleurs
-qu’ils occupent l’art. 4 pour toute la nuit et tout le dimanche, pour autant qu’il
-s’agisse d’assurer la permanence du service d’urgence.
+Est applicable aux cabinets médicaux et aux cabinets dentaires et aux travailleurs
+qu’ils occupent l’art. 4, pour toute la nuit et tout le dimanche, pour autant qu’il
+s’agisse de maintenir le service d’urgence.
 Art. 19
 
 Pharmacies
@@ -382,7 +408,25 @@ Pharmacies
 Est applicable aux pharmacies et aux travailleurs qu’elles affectent à la préparation
 et à la vente des médicaments l’art. 4 pour toute la nuit et tout le dimanche, pour
 autant qu’il s’agisse d’assurer la permanence du service d’urgence.
-Art. 19a11
+
+11
+12
+13
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+Nouvelle teneur selon le ch. I de l’O du 1er déc. 2017, en vigueur depuis le 15 janv. 2018
+(RO 2018 13).
+
+L sur le travail. O 2
+
+Art. 19a14
+
+822.112
 
 Laboratoires médicaux
 
@@ -397,36 +441,28 @@ Pompes funèbres
 
 occupent l’art. 4 pour toute la nuit et tout le dimanche, ainsi que l’art. 8, al. 1, pour
 autant que le travail de nuit ou du dimanche soit indispensable pour faire face à des
-situations ne souffrant pas de délai.12
+situations ne souffrant pas de délai.15
 2 Sont réputées entreprises de pompes funèbres les entreprises dont l’activité con-
 
 siste à s’occuper des formalités et des opérations requises en cas de décès.
-Art. 21
+Art. 2116
 
-Cliniques pour animaux
+Cabinets vétérinaires et cliniques vétérinaires
 
-1 Est applicable aux cliniques pour animaux et aux travailleurs qu’elles affectent à la
+Lorsque cela est nécessaire pour assurer un service d’urgence ou pour soigner ou
+prendre en charge des animaux malades, nécessitant des soins ou accidentés, sont
+applicables aux cabinets vétérinaires, aux cliniques vétérinaires et aux travailleurs
+qu’ils occupent:
+a.
 
-prise en charge et aux soins des animaux l’art. 4 pour toute la nuit et tout le dimanche.
+l’art. 4 pour toute la nuit et tout le dimanche, ainsi que l’art. 8b, al. 1 et 3;
 
-11
-12
+b.
 
-6
+en outre, l’art. 8b, al. 2, s’il s’agit d’un cabinet vétérinaire n’occupant pas
+plus de quatre vétérinaires salariés.
 
-Introduit par le ch. I de l’O du 18 mai 2004 (RO 2004 3045). Nouvelle teneur selon le
-ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6549).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-
-L sur le travail. O 2
-
-822.112
-
-2 Sont réputés cliniques pour animaux les établissements vétérinaires ou apparentés
-dont l’activité réside dans la prise en charge médicale des animaux malades, accidentés ou nécessitant des soins.
-
-Art. 2213
+Art. 2217
 
 Jardins et parcs zoologiques ainsi que refuges pour animaux
 
@@ -442,52 +478,23 @@ Hôtels, restaurants et cafés
 1 Sont applicables aux hôtels, restaurants et cafés et aux travailleurs qu’ils affectent
 
 au service à la clientèle l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les
-art. 8, al. 1, 11, 12, al. 3, 13 et 14, al. 2 et 3.14
-2 Est applicable aux travailleurs assumant des tâches d’éducation ou de prise en
-
-charge selon l’art. 36 de la loi, l’art. 12, al. 2, en lieu et place de l’art. 12, al. 3.
-3 Sont réputées hôtels, restaurants et cafés les entreprises dont l’activité consiste à
-
-héberger des personnes contre rémunération ou à servir sur place des mets ou des
-boissons. Les entreprises livrant des mets prêts à être consommés sont assimilées
-aux restaurants et cafés.15
-Art. 24
-
-Maisons de jeu
-
-1 Sont applicables aux maisons de jeu et aux travailleurs qu’elles occupent l’art. 4
-
-pour toute la nuit et tout le dimanche, ainsi que les art. 12, al. 2, 13 et 14, al. 2 et 3.16
-2 Sont réputées maisons de jeu les entreprises titulaires d’une concession fédérale
-
-prévue par la loi du 18 décembre 1998 sur les maisons de jeu17.
-Art. 25
-
-Entreprises situées en région touristique et centres commerciaux
-répondant aux besoins du tourisme international18
-
-1 Pendant la saison touristique, sont applicables aux entreprises situées en région
-
-touristique et répondant aux besoins spécifiques des touristes, ainsi qu’aux travail-
-
-13
+art. 8, al. 1, 11, 12, al. 3, 13 et 14, al. 2 et 3.18
 14
 15
 16
 17
 18
 
+Introduit par le ch. I de l’O du 18 mai 2004 (RO 2004 3045). Nouvelle teneur selon le
+ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6549).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 1er déc. 2017, en vigueur depuis le 15 janv. 2018
+(RO 2018 13).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005
-(RO 2005 2525).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-RS 935.52
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 669).
 
 7
 
@@ -495,27 +502,79 @@ Nouvelle teneur selon le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1
 
 Protection des travailleurs
 
-leurs qu’elles affectent au service à la clientèle, l’art. 4, al. 2, pour tout le dimanche,
-de même que les art. 8, al. 1, 12, al. 1, et 14, al. 1.19
+2 Est applicable aux travailleurs assumant des tâches d’éducation ou de prise en
+
+charge selon l’art. 36 de la loi, l’art. 12, al. 2, en lieu et place de l’art. 12, al. 3.
+3 Sont réputées hôtels, restaurants et cafés les entreprises dont l’activité consiste à
+
+héberger des personnes contre rémunération ou à servir sur place des mets ou des
+boissons. Les entreprises livrant des mets prêts à être consommés sont assimilées
+aux restaurants et cafés.19
+Art. 24
+
+Maisons de jeu
+
+1 Sont applicables aux maisons de jeu et aux travailleurs qu’elles occupent l’art. 4
+
+pour toute la nuit et tout le dimanche, ainsi que les art. 12, al. 2, 13 et 14, al. 2 et 3.20
+2 Sont réputées maisons de jeu les entreprises titulaires d’une concession fédérale
+
+prévue par la loi du 18 décembre 1998 sur les maisons de jeu21.
+Art. 25
+
+Entreprises situées en région touristique et centres commerciaux
+répondant aux besoins du tourisme international22
+
+1 Pendant la saison touristique, sont applicables aux entreprises situées en région
+
+touristique et répondant aux besoins spécifiques des touristes, ainsi qu’aux travailleurs qu’elles affectent au service à la clientèle, l’art. 4, al. 2, pour tout le dimanche,
+de même que les art. 8, al. 1, 12, al. 1, et 14, al. 1.23
 2 Sont réputées entreprises situées en région touristique les entreprises situées dans
 
 des stations proposant cures, sports, excursions ou séjours de repos, pour lesquelles
-le tourisme joue un rôle essentiel, tout en étant sujet à de fortes variations saisonnières.20
+le tourisme joue un rôle essentiel, tout en étant sujet à de fortes variations saisonnières.24
 3 Pendant toute l’année, sont applicables aux centres commerciaux répondant aux
 
 besoins du tourisme international l’art. 4, al. 2, pour tout le dimanche, ainsi que
-l’art. 12, al. 1.21
+l’art. 12, al. 1.25
 4 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)
 
 détermine, à la demande des cantons, les centres commerciaux qui relèvent de
 l’al. 3. Les critères suivants doivent être remplis:
 a.
 
+19
+20
+21
+22
+23
+24
+25
+
+8
+
 l’offre de marchandises du centre commercial est axée sur le tourisme international et comprend principalement, dans la majorité des commerces se
 trouvant dans le centre commercial, des produits de luxe, en particulier dans
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005
+(RO 2005 2525).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+RS 935.52
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 669).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 669).
+Introduit par le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 669).
+
+L sur le travail. O 2
+
+822.112
+
 les domaines de l’habillement et des chaussures, des accessoires, des
 montres et bijoux ainsi que des parfums;
-
 b.
 
 le chiffre d’affaires global du centre commercial et le chiffre d’affaires de la
@@ -532,54 +591,27 @@ proximité immédiate d’une bretelle d’autoroute ou d’une gare;
 d.
 
 les travailleurs bénéficient de compensations pour le travail du dimanche qui
-vont au-delà des prescriptions légales.22
+vont au-delà des prescriptions légales.26
 
 Art. 26
 
 Kiosques, entreprises de services aux voyageurs et magasins de
-stations-service23
+stations-service27
 
 1 Sont applicables aux kiosques situés le long des routes et sur les places publiques
 
-l’art. 4, al. 2, pour tout le dimanche, ainsi que les art. 8, al. 1, 12, al. 1, et 14, al. 1.24
-
-19
-20
-21
-22
-23
-24
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 669).
-Introduit par le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 669).
-Introduit par le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 669).
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 4083).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-
-L sur le travail. O 2
-
-822.112
-
+l’art. 4, al. 2, pour tout le dimanche, ainsi que les art. 8, al. 1, 12, al. 1, et 14, al. 1.28
 2 Sont applicables aux kiosques et aux entreprises de services aux voyageurs, ainsi
 
 qu’aux travailleurs qu’ils affectent au service aux voyageurs, l’art. 4, al. 1, pour la
 nuit jusqu’à 1 heure et l’al. 2 pour tout le dimanche, ainsi que les art. 8, al. 1, 12,
-al. 2, et 14, al. 1.25
+al. 2, et 14, al. 1.29
 2bis Sont applicables aux magasins de stations de service qui sont situés sur les aires
 des autoroutes ou le long d’axes de circulation importants fortement fréquentés par
 les voyageurs et dont les marchandises et les prestations répondent principalement
 aux besoins des voyageurs, ainsi qu’aux travailleurs que ces magasins occupent,
 l’art. 4 pour toute la nuit et pour tout le dimanche et les art. 8, al. 1, 12, al. 2, et 14,
-al. 1.26
+al. 1.30
 3 Sont réputés kiosques les petits points de vente et stands de vente dont l’offre se
 
 compose principalement de publications de la presse écrite, sucreries, articles de
@@ -587,8 +619,33 @@ tabac et souvenirs ainsi que d’en-cas à consommer sur place ou en route.
 4 Sont réputés entreprises de services aux voyageurs les points de vente et entre-
 
 prises de prestations de services situés dans le périmètre de gares, aéroports, d’autres
-grands centres de transports publics et dans les localités frontalières, dont les marchandises et les prestations répondent principalement aux besoins des voyageurs.27
-Art. 26a28
+grands centres de transports publics et dans les localités frontalières, dont les marchandises et les prestations répondent principalement aux besoins des voyageurs.31
+26
+27
+28
+29
+30
+31
+
+Introduit par le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 669).
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er déc. 2013
+(RO 2013 4083).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er déc. 2013
+(RO 2013 4083).
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er déc. 2013
+(RO 2013 4083).
+
+9
+
+822.112
+Art. 26a32
+
+Protection des travailleurs
 
 Entreprises de services dans les gares et les aéroports
 
@@ -598,7 +655,7 @@ de l’art. 27, al. 1ter, de la loi et aux travailleurs qu’elles affectent au 
 clientèle l’art. 4, al. 2, pour tout le dimanche, et les art. 8, al. 1, 12, al. 2, et 14, al. 1.
 2 Le DEFR désigne les gares et les aéroports visés à l’al. 1. Il applique les critères
 
-suivants:29
+suivants:33
 a.
 
 les gares doivent réaliser un chiffre d’affaires annuel d’au moins 20 millions
@@ -609,38 +666,12 @@ b.
 
 les aéroports doivent être desservis par un trafic de ligne.
 
-3 Avant la désignation, le DEFR30 entend:
+3 Avant la désignation, le DEFR34 entend:
 
 a.
 
-25
-26
-27
-28
-29
-30
-
 pour les gares dont le chiffre d’affaires annuel du trafic de voyageurs est
 d’au moins 20 millions de francs: l’entreprise ferroviaire;
-
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 4083).
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 4083).
-Introduit par le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avr. 2006
-(RO 2006 963).
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 669).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-
-9
-
-822.112
-
-Protection des travailleurs
 
 b.
 
@@ -659,7 +690,7 @@ Boulangeries, pâtisseries et confiseries
 
 leurs qu’elles affectent à la confection d’articles de boulangerie, pâtisserie et confiserie, l’art. 4 pour toute la nuit pendant deux jours par semaine, pour la nuit à partir
 de 1 heure les autres jours, et pour tout le dimanche, ainsi que les art. 10, al. 4 et 5,
-11, 12, al. 2, et 13.31
+11, 12, al. 2, et 13.35
 2 Sont applicables aux magasins dans les boulangeries, pâtisseries et confiseries et
 
 aux travailleurs qu’ils affectent à la vente l’art. 4, al. 2, pour tout le dimanche, ainsi
@@ -668,7 +699,28 @@ que les art. 12, al. 2, et 13.
 
 consiste à confectionner des articles de boulangerie, de pâtisserie ou de confiserie,
 ainsi que leurs magasins, pour autant qu’y soient majoritairement vendus des produits de leur propre fabrication.
-Art. 27a32
+
+32
+33
+34
+35
+
+10
+
+Introduit par le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avr. 2006
+(RO 2006 963).
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 669).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+
+L sur le travail. O 2
+
+Art. 27a36
+
+822.112
 
 Entreprises de transformation de la viande
 
@@ -693,22 +745,7 @@ nécessaire pour prévenir toute altération des qualités du lait.
 2 Sont réputées entreprises de l’industrie laitière les entreprises dont l’activité con-
 
 siste à recueillir le lait aux fins de stockage et de traitement.
-
-31
-32
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-
-L sur le travail. O 2
-
 Art. 29
-
-822.112
 
 Magasins de fleurs
 
@@ -724,14 +761,28 @@ ou de photographie
 presse ou de photographie ainsi qu’aux travailleurs qu’elles occupent l’art. 4 pour
 toute la nuit et pour tout le dimanche, de même que les art. 8, al. 1, 11, 12, al. 1, et
 13, pour autant que le travail de nuit ou du dimanche soit nécessaire à la garantie
-d’actualité.33
+d’actualité.37
 2 L’art. 12, al. 2, est applicable, en lieu et place de l’art. 12, al. 1, aux travailleurs
 occupés dans le cadre de la rédaction sportive.
 3 Sont réputées rédactions de journaux ou de périodiques ou agences de presse ou de
 
 photographie les entreprises dont l’activité consiste à recevoir, traiter, transmettre ou
 diffuser des informations ou du matériel visuel.
-Art. 30a34
+
+36
+37
+
+Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+
+11
+
+822.112
+Art. 30a38
+
+Protection des travailleurs
 
 Prestataires de services postaux
 
@@ -740,7 +791,7 @@ Prestataires de services postaux
 occupent au traitement des envois postaux, l’art. 4, pour toute la nuit et tout le
 dimanche, et l’art. 13. Cependant, en moyenne au cours de l’année civile, les envois
 postaux correspondant à une offre de services postaux relevant du service universel
-au sens de l’art. 29 de l’ordonnance du 29 août 2012 sur la poste35 doivent représenter la partie principale des envois traités la nuit et le dimanche.
+au sens de l’art. 29 de l’ordonnance du 29 août 2012 sur la poste39 doivent représenter la partie principale des envois traités la nuit et le dimanche.
 2 L’al. 1 n’est pas applicable aux travailleurs occupés aux guichets ou qui fournis-
 
 sent des renseignements à la clientèle.
@@ -757,31 +808,11 @@ Entreprises de radiodiffusion et de télévision
 
 leurs qu’elles affectent à la préparation, à la production, à l’enregistrement ou à la
 diffusion de leurs émissions l’art. 4 pour toute la nuit et tout le dimanche, ainsi que
-les art. 5, 6, 7, al. 1, 8, al. 1, 9, 10, al. 3, 11, 12, al. 1, et 13.36
-33
-34
-35
-36
-
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 977).
-RS 783.01
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-
-11
-
-822.112
-
-Protection des travailleurs
-
+les art. 5, 6, 7, al. 1, 8, al. 1, 9, 10, al. 3, 11, 12, al. 1, et 13.40
 2 Les art. 6, 7, al. 1, et 8, al. 1, s’appliquent uniquement aux travailleurs intervenant
 
-dans le cadre de productions de longue durée sans interruption.37
+dans le cadre de productions de longue durée sans interruption.41
 3 L’art. 12, al. 2, est applicable, en lieu et place de l’art. 12, al. 1, aux travailleurs
-
 affectés à la préparation, à la production, à l’enregistrement ou à la diffusion
 d’émissions concernant des manifestations sportives.
 4 Sont réputées entreprises de radiodiffusion et de télévision les entreprises dont
@@ -801,7 +832,26 @@ proposés.
 concession, dont l’activité réside dans l’exploitation d’installations destinées à
 fournir des services de télécommunications.
 
+38
+39
+40
+41
+
+12
+
+Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 977).
+RS 783.01
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+
+L sur le travail. O 2
+
 Art. 33
+
+822.112
 
 Centraux téléphoniques
 
@@ -818,7 +868,7 @@ télémarketing ou télévente de marchandises ou de prestations.
 fournir des renseignements ou à recevoir et à transmettre des appels ou des ordres à
 partir d’un central.
 
-Art. 3438
+Art. 3442
 
 Banques, commerce des valeurs mobilières, infrastructures des
 marchés financiers, de même que leurs sociétés communes
@@ -829,22 +879,7 @@ l’art. 4 pour toute la nuit et pour les jours fériés légaux tombant un jour
 pour autant que le travail effectué de nuit ou un jour férié légal soit nécessaire pour
 prévenir toute interruption du fonctionnement des systèmes de trafic des paiements,
 de commerce des valeurs mobilières et de règlement internationaux.
-
-37
-38
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-Nouvelle teneur selon le ch. 10 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-
-L sur le travail. O 2
-
-Art. 3539
-
-822.112
+Art. 3543
 
 Théâtres professionnels
 
@@ -873,7 +908,21 @@ jusqu’à 3 heures.
 réputées théâtres professionnels les entreprises dont l’activité consiste à
 organiser des spectacles de théâtre, d’opéra, d’opérette, de ballet et des comédies
 musicales.
+
+42
+43
+
+Nouvelle teneur selon le ch. 10 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
+des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+
+13
+
+822.112
 Art. 36
+
+Protection des travailleurs
 
 Musiciens professionnels
 
@@ -894,25 +943,11 @@ Cirques
 1 Sont applicables aux cirques et aux travailleurs qu’ils occupent l’art. 4 pour toute
 
 la nuit et tout le dimanche, ainsi que les art. 8, al. 1, 9, 10, al. 3, 12, al. 2, 13 et 14,
-al. 1.40
+al. 1.44
 2 L’application des art. 4, al. 1, et 10, al. 3, se limite aux cas dans lesquels le travail
 
 de nuit est nécessaire pour monter et démonter les tentes, pour soigner les animaux
 et pour effectuer les déplacements.
-39
-40
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-
-13
-
-822.112
-
-Protection des travailleurs
-
 3 Sont réputées cirques les entreprises dont l’activité consiste, moyennant finance, à
 
 divertir le public par un programme artistique et à se déplacer, généralement en
@@ -937,35 +972,12 @@ Installations et équipements de sport
 1 Sont applicables aux travailleurs affectés à l’entretien des installations et équipe-
 
 ments de sports, ainsi qu’au service à la clientèle, à son assistance et à son instruction, l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 8, al. 1, 10, al. 3,
-12, al. 2, et 14, al. 1.41
+12, al. 2, et 14, al. 1.45
 2 L’application des art. 4, al. 1, et 10, al. 3, se limite aux cas où le travail de nuit est
 nécessaire pour entretenir les installations.
 
-Art. 41
-
-Remontées mécaniques
-
-1 Sont applicables aux remontées mécaniques et aux travailleurs qu’elles affectent à
-
-l’exploitation et à l’entretien technique l’art. 4 pour toute la nuit et tout le dimanche,
-ainsi que les art. 8, al. 1, 12, al. 2, 13 et 14, al. 1.42
-2 L’application de l’art. 4, al. 1, se limite aux cas dans lesquels le travail de nuit est
-nécessaire pour entretenir les installations.
-3 Sont réputées remontées mécaniques les entreprises non titulaires d’une concession
-
-fédérale, dont l’activité consiste à exploiter des installations de transport de personnes.
-Art. 4243
-
-Campings
-
-Sont applicables aux campings et aux travailleurs qu’ils affectent à l’exploitation, à
-l’entretien des équipements ainsi qu’au service et à l’assistance de la clientèle
-l’art. 4, al. 2, pour tout le dimanche, ainsi que les art. 8, al. 1, 9, 12, al. 2, 13 et 14,
-al. 1.
-
-41
-42
-43
+44
+45
 
 14
 
@@ -973,14 +985,33 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er
 (RO 2004 3045).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
 
 L sur le travail. O 2
 
-Art. 43
+Art. 41
 
 822.112
+
+Remontées mécaniques
+
+1 Sont applicables aux remontées mécaniques et aux travailleurs qu’elles affectent à
+
+l’exploitation et à l’entretien technique l’art. 4 pour toute la nuit et tout le dimanche,
+ainsi que les art. 8, al. 1, 12, al. 2, 13 et 14, al. 1.46
+2 L’application de l’art. 4, al. 1, se limite aux cas dans lesquels le travail de nuit est
+nécessaire pour entretenir les installations.
+3 Sont réputées remontées mécaniques les entreprises non titulaires d’une concession
+
+fédérale, dont l’activité consiste à exploiter des installations de transport de personnes.
+Art. 4247
+
+Campings
+
+Sont applicables aux campings et aux travailleurs qu’ils affectent à l’exploitation, à
+l’entretien des équipements ainsi qu’au service et à l’assistance de la clientèle
+l’art. 4, al. 2, pour tout le dimanche, ainsi que les art. 8, al. 1, 9, 12, al. 2, 13 et 14,
+al. 1.
+Art. 43
 
 Entreprises de conférences, de congrès et de foires
 
@@ -992,7 +1023,7 @@ l’art. 4 pour toute la nuit et pour tout le dimanche, ainsi que les art. 12, a
 
 montage et au démontage, au service aux stands et aux caisses, ainsi qu’à l’entretien,
 l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 7, al. 1, 12, al. 1, et
-13.44
+13.48
 3 L’application de l’art. 4, al. 1, se limite aux cas dans lesquels le travail de nuit est
 nécessaire pour le montage et le démontage des installations et des stands servant à
 la manifestation ainsi que pour l’entretien.
@@ -1005,7 +1036,24 @@ ou scientifique.
 5 Sont réputées entreprises de foires les entreprises dont l’activité consiste à organi-
 
 ser des manifestations pour des exposants qui présentent et vendent leurs produits.
-Art. 43a45
+
+46
+47
+48
+
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+
+15
+
+822.112
+Art. 43a49
+
+Protection des travailleurs
 
 Entreprises fournissant des services destinés à des manifestations
 
@@ -1035,24 +1083,10 @@ Musées et entreprises d’exposition
 
 affectent au service à la caisse, aux stands de vente et au vestiaire, aux visites guidées, à la surveillance et à l’entretien technique, l’art. 4, al. 2, pour tout le dimanche,
 ainsi que les art. 12, al. 2, et 13.
-44
-45
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 15 sept. 2014
-(RO 2014 2765).
-
-15
-
-822.112
-
-Protection des travailleurs
-
 2 Sont réputées musées et entreprises d’exposition les entreprises dont l’activité
 
 consiste à organiser des expositions culturelles.
-Art. 4546
+Art. 4550
 
 Personnel en charge de la surveillance et du gardiennage
 
@@ -1066,14 +1100,29 @@ Est applicable aux entreprises de la branche automobile et aux travailleurs qu�
 affectent à l’approvisionnement de véhicules en carburant, au service de dépannage
 et de remorquage et aux travaux de réparation subséquents l’art. 4 pour toute la nuit
 et tout le dimanche.
+
+49
+50
+
+16
+
+Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 15 sept. 2014
+(RO 2014 2765).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+
+L sur le travail. O 2
+
 Art. 47
+
+822.112
 
 Personnel au sol du secteur de la navigation aérienne
 
 1 Sont applicables au personnel au sol du secteur de la navigation aérienne l’art. 4
 
 pour toute la nuit, pour tout le dimanche et pour le travail continu, ainsi que les
-art. 5, 10, al. 3, 12, al. 1bis, et 13.47
+art. 5, 10, al. 3, 12, al. 1bis, et 13.51
 2 L’application des art. 5 et 10, al. 3, se limite aux cas où elle permet d’éviter des
 
 perturbations des services de vol ou d’y remédier.
@@ -1081,7 +1130,7 @@ perturbations des services de vol ou d’y remédier.
 
 qui fournissent des prestations servant à garantir la bonne marche des services de
 vol.
-Art. 4848
+Art. 4852
 
 Entreprises de construction et d’entretien d’installations ferroviaires
 
@@ -1097,24 +1146,7 @@ Est applicable aux entreprises qui assurent l’approvisionnement en électricit
 gaz, en chaleur ou en eau et aux travailleurs qu’elles affectent à la production et à la
 bonne marche de la distribution l’art. 4 pour toute la nuit et tout le dimanche ainsi
 que pour le travail continu.
-46
-47
-48
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013
-(RO 2013 2119).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6009).
-
-L sur le travail. O 2
-
 Art. 50
-
-822.112
 
 Entreprises de traitement des ordures ménagères et des eaux usées
 
@@ -1131,10 +1163,23 @@ exclusivement ou principalement, dans une entreprise assujettie à la présente 
 pour autant que:
 a.
 
+51
+52
+
 l’entreprise ayant recours à ces travailleurs fasse effectivement usage des
 dispositions spéciales correspondantes, et que
 
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013
+(RO 2013 2119).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6009).
+
+17
+
+822.112
 b.
+
+Protection des travailleurs
 
 l’intervention, de nuit ou le dimanche, des travailleurs affectés au nettoyage
 soit nécessaire à la bonne marche de l’entreprise ayant recours à leurs services.
@@ -1142,7 +1187,7 @@ soit nécessaire à la bonne marche de l’entreprise ayant recours à leurs ser
 2 Sont réputées entreprises de nettoyage les entreprises dont l’activité réside dans le
 
 nettoyage et le déblaiement.
-Art. 5249
+Art. 5253
 
 Entreprises de traitement de produits de l’agriculture
 
@@ -1166,31 +1211,22 @@ Abrogation de l’ancien droit
 
 L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le
 travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour
-certaines catégories d’entreprises ou de travailleurs)50 est abrogée.
-
-49
-50
-
-Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016
-(RO 2016 2949).
-[RO 1966 119 1587 ch. III]
-
-17
-
-822.112
-
-Protection des travailleurs
-
-Art. 5451
+certaines catégories d’entreprises ou de travailleurs)54 est abrogée.
+Art. 5455
 Art. 55
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-51
+53
+54
+55
 
 18
 
+Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016
+(RO 2016 2949).
+[RO 1966 119 1587 ch. III]
 Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
