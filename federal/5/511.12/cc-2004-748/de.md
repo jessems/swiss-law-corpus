@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Verordnung vom 24. November 2004 über die medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit (VMBM)"
 short: "VMBM"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20180101-de-pdf-a.pdf"
+version: "2018-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20180116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20180116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ und der Militärdienstfähigkeit
 511.12
 
 (VMBM)1
-vom 24. November 2004 (Stand am 1. Januar 2018)
+vom 24. November 2004 (Stand am 16. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
@@ -124,7 +124,9 @@ Beurteilung nach der Rekrutierung
 1 Wer nach der Rekrutierung medizinisch zu beurteilen ist, wird zu einem medizini-
 
 schen Untersuchungs- und Beurteilungstag (MUB) aufgeboten.
+2 Der Militärärztliche Dienst der Sanität in der Logistikbasis der Armee (Mil Az D)
 
+bezeichnet die zuständige UC.
 8
 9
 10
@@ -143,9 +145,6 @@ Militärdienstfähigkeit. V
 
 511.12
 
-2 Der Militärärztliche Dienst der Sanität in der Logistikbasis der Armee (Mil Az D)
-
-bezeichnet die zuständige UC.
 3 Mit dem Aufgebot ist die zu beurteilende Person bis zur medizinischen Beurteilung
 
 dispensiert:
@@ -200,7 +199,7 @@ net sowie allenfalls der Person oder Stelle, die das Gesuch gestellt hat, mitget
 Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6493).
 Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7397).
+(AS 2017 7397). Berichtigung vom 16. Jan. 2018 (AS 2018 85).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6493).
 
@@ -364,16 +363,6 @@ medizinischen Gründen keine persönliche Waffe bzw. muss diese abgeben.
 Die beurteilte Person genügt aus medizinischen Gründen den Anforderungen
 des Militärdienstes nicht.
 
-22
-
-6
-
-Fassung gemäss Ziff. II der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7397).
-
-Medizinische Beurteilung der Militärdiensttauglichkeit und der
-Militärdienstfähigkeit. V
-
 2.
 
 Stellungspflichtige
@@ -381,6 +370,16 @@ Stellungspflichtige
 2.1
 
 «Zurückgestellt bis zur Nachrekrutierung»:
+
+22
+
+6
+
+Fassung gemäss Ziff. II der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7397). Berichtigung vom 16. Jan. 2018 (AS 2018 85).
+
+Medizinische Beurteilung der Militärdiensttauglichkeit und der
+Militärdienstfähigkeit. V
 
 511.12
 
@@ -431,20 +430,20 @@ Ausnahme der Meldepflicht und der Pflicht zur Aufbewahrung und zum Unterhalt der
 Wie «dispensiert»: Die beurteilte Person wird vor Ablauf der Frist nochmals
 aufgeboten und von der UC beurteilt.
 
-7
-
-511.12
-
 4.
-
-Wehrpflicht
 
 Entscheid der Spezial UC
 «Militärdiensttauglich nur für besondere Funktionen, mit Auflagen, schiessuntauglich»:
 Die beurteilte Person müsste grundsätzlich aus medizinischen Gründen
 militär- und schutzdienstuntauglich erklärt werden. Falls sie ersatzpflichtig
 ist und ihren Dienstwillen ausdrücklich schriftlich bekundet hat, kann sie
-von einer speziell gebildeten UC als Betriebssoldat in eine Formation Ausbildung und Support Betriebssoldat (Betriebsdetachement [Betr Det]) eingeteilt werden. Die Anforderungen des Dienstes müssen auf die zivile Tätigkeit sowie die körperlichen und geistigen Fähigkeiten der betroffenen Person
+von einer speziell gebildeten UC als Betriebssoldat in eine Formation Aus7
+
+511.12
+
+Wehrpflicht
+
+bildung und Support Betriebssoldat (Betriebsdetachement [Betr Det]) eingeteilt werden. Die Anforderungen des Dienstes müssen auf die zivile Tätigkeit sowie die körperlichen und geistigen Fähigkeiten der betroffenen Person
 abgestimmt werden. Der vorsitzende Arzt oder die vorsitzende Ärztin der
 UC kann verbindliche Auflagen für die Dienstausübung machen. Als Auflagen immer zu prüfen sind folgende Punkte: Sportaktivitäten und die Notwendigkeit zu Hause zu übernachten. Die betroffene Person erhält keine persönliche Waffe bzw. muss diese abgeben.
 

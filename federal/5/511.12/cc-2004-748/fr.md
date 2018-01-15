@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordonnance du 24 novembre 2004 concernant l'appréciation médicale de l'aptitude au service militaire et de l'aptitude à faire du service militaire (OAMAS)"
 short: "OAMAS"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20180101-fr-pdf-a.pdf"
+version: "2018-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20180116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20180116-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’appréciation médicale de l’aptitude au service
 militaire et de l’aptitude à faire du service militaire
 (OAMAS)1
-du 24 novembre 2004 (Etat le 1er janvier 2018)
+du 24 novembre 2004 (Etat le 16 janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
@@ -206,7 +206,7 @@ il peut demander l’inscription de ses objections au dossier.
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6493).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7397).
+(RO 2017 7397). Erratum du 16 janv. 2018 (RO 2018 85).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6493).
 
@@ -531,7 +531,7 @@ Annexe 3
 (art. 17, al. 2)
 
 Modifications du droit en vigueur
-...25
+…25
 
 25
 
