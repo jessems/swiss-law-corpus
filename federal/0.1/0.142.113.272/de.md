@@ -4,190 +4,98 @@ sr: "0.142.113.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/239"
 title: "Abkommen vom 1. April 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ecuador über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten-, Sonder-, Dienst- oder offiziellen Passes"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/239/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-239-20160401-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/239/20180117/de/xml/fedlex-data-admin-ch-eli-cc-2016-239-20180117-de-xml-7.xml"
+format: "akn"
 ---
 
 0.142.113.272
 
-Originaltext
+<sup></sup>AS **2016** 1227
 
-Abkommen
-zwischen dem Schweizerischen Bundesrat und der Regierung der
-Republik Ecuador über die gegenseitige Aufhebung der Visumpflicht
-für Inhaberinnen und Inhaber eines Diplomaten-, Sonder-, Dienstoder offiziellen Passes
-Abgeschlossen am 1. April 2016
-Provisorisch angewendet ab 1. April 2016
+*Originaltext*
 
-(Stand am 1. April 2016)
+Abkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ecuador über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten-, Sonder-, Dienst- <br>oder offiziellen Passes
+
+Abgeschlossen am 1. April 2016<br>Provisorisch angewendet ab 1. April 2016<br>In Kraft getreten durch Notenaustausch am 17. Januar 2018[^1]
 
 Der Schweizerische Bundesrat
+
 und
+
 die Regierung der Republik Ecuador
+
 (nachstehend «die Vertragsparteien» genannt),
-veranlasst durch den gemeinsamen Wunsch, das Reisen zwischen der Schweiz und
-der Republik Ecuador (nachstehend «die Staaten» genannt) für Inhaberinnen und
-Inhaber eines Diplomaten-, Sonder-, Dienst- oder offiziellen Passes zu erleichtern,
-in der Absicht, die vertrauensvolle und solidarische Zusammenarbeit gegenseitig zu
-verstärken,
+
+veranlasst durch den gemeinsamen Wunsch, das Reisen zwischen der Schweiz und der Republik Ecuador (nachstehend «die Staaten» genannt) für Inhaberinnen und Inhaber eines Diplomaten-, Sonder-, Dienst- oder offiziellen Passes zu erleichtern,
+
+in der Absicht, die vertrauensvolle und solidarische Zusammenarbeit gegenseitig zu verstärken,
+
 haben Folgendes vereinbart:
 
-Art. 1
+###### Art. 1 Diplomatisches und Konsularisches Personal
 
-Diplomatisches und Konsularisches Personal
+<sup>1.</sup> Die Staatsangehörigen beider Staaten, die einen gültigen heimatlichen Diplomaten-, Sonder-, Dienst- oder offiziellen Pass besitzen und Mitglied einer diplomatischen Mission, eines konsularischen Postens oder einer ständigen Mission ihres Staates bei einer Organisation sind, mit der ein Sitzabkommen abgeschlossen wurde, können ohne Visum in das Hoheitsgebiet des anderen Staates einreisen und sich dort während der Dauer ihrer Tätigkeit aufhalten. Die Stelle und die Tätigkeit der oben genannten Personen werden dem Empfangsstaat durch den Entsendestaat im Voraus auf diplomatischem Weg notifiziert.
 
-1. Die Staatsangehörigen beider Staaten, die einen gültigen heimatlichen Diplomaten-, Sonder-, Dienst- oder offiziellen Pass besitzen und Mitglied einer diplomatischen Mission, eines konsularischen Postens oder einer ständigen Mission ihres
-Staates bei einer Organisation sind, mit der ein Sitzabkommen abgeschlossen wurde,
-können ohne Visum in das Hoheitsgebiet des anderen Staates einreisen und sich dort
-während der Dauer ihrer Tätigkeit aufhalten. Die Stelle und die Tätigkeit der oben
-genannten Personen werden dem Empfangsstaat durch den Entsendestaat im Voraus
-auf diplomatischem Weg notifiziert.
-2. Familienangehörige der in Absatz 1 bezeichneten Personen, die Staatsangehörige
-des Entsendestaates und Inhaberinnen und Inhaber eines gültigen heimatlichen
-Diplomaten-, Sonder-, Dienst- oder offiziellen Passes sind, profitieren von denselben Leistungen, sofern sie im gemeinsamen Haushalt leben und vom Empfangsstaat
-als Familienangehörige mit einem Recht auf den Aufenthalt bei den Personen nach
-Absatz 1 anerkannt werden.
-3. Nach der Einreise in das Hoheitsgebiet des Empfangsstaates und nach Erhalt
-einer Aufenthaltsbewilligung können die Familienangehörigen der in Absatz 1
-bezeichneten Personen, die Inhaberinnen und Inhaber eines gültigen heimatlichen
-AS 2016 1227
+<sup>2.</sup> Familienangehörige der in Absatz 1 bezeichneten Personen, die Staatsangehörige des Entsendestaates und Inhaberinnen und Inhaber eines gültigen heimatlichen Diplomaten-, Sonder-, Dienst- oder offiziellen Passes sind, profitieren von denselben Leistungen, sofern sie im gemeinsamen Haushalt leben und vom Empfangsstaat als Familienangehörige mit einem Recht auf den Aufenthalt bei den Personen nach Absatz 1 anerkannt werden.
 
-1
+<sup>3.</sup> Nach der Einreise in das Hoheitsgebiet des Empfangsstaates und nach Erhalt einer Aufenthaltsbewilligung können die Familienangehörigen der in Absatz 1 bezeichneten Personen, die Inhaberinnen und Inhaber eines gültigen heimatlichen Passes sind, während der Gültigkeitsdauer ihrer Aufenthaltsbewilligung ohne Visum in das Hoheitsgebiet des Empfangsstaates einreisen.
 
-0.142.113.272
+###### Art. 2 Andere Reisegründe
 
-Migration
+<sup>1.</sup> Die Staatsangehörigen beider Staaten, die einen gültigen heimatlichen Diplomaten-, Sonder-, Dienst- oder offiziellen Pass besitzen und nicht in Artikel 1 Absatz 1 erwähnt werden, benötigen für die Einreise in das Hoheitsgebiet des anderen Staates, für den dortigen Aufenthalt von bis zu 90 (neunzig) Tagen je Zeitraum von 180 (hundertachtzig) Tagen sowie für die Ausreise daraus kein Visum, sofern sie im anderen Staat keine selbstständige oder andere Erwerbstätigkeit aufnehmen.
 
-Passes sind, während der Gültigkeitsdauer ihrer Aufenthaltsbewilligung ohne Visum
-in das Hoheitsgebiet des Empfangsstaates einreisen.
-Art. 2
+<sup>2.</sup> Bei der Einreise in das Hoheitsgebiet der Schweiz nach der Durchreise durch das Hoheitsgebiet eines oder mehrerer Staaten, für welche die Bestimmungen über Grenzübertritt und Visa gemäss Schengen-Besitzstand vollumfänglich anwendbar sind, gilt das Datum, an dem die Aussengrenze des durch die genannten Staaten gebildeten Raums überschritten wird, als erster Tag des Aufenthalts (von höchstens 90 Tagen) in diesem Raum; der Ausreisetag gilt als letzter Tag des Aufenthalts in diesem Raum.
 
-Andere Reisegründe
+###### Art. 3 Einhaltung der innerstaatlichen Gesetzgebung
 
-1. Die Staatsangehörigen beider Staaten, die einen gültigen heimatlichen Diplomaten-, Sonder-, Dienst- oder offiziellen Pass besitzen und nicht in Artikel 1 Absatz 1
-erwähnt werden, benötigen für die Einreise in das Hoheitsgebiet des anderen Staates,
-für den dortigen Aufenthalt von bis zu 90 (neunzig) Tagen je Zeitraum von 180
-(hundertachtzig) Tagen sowie für die Ausreise daraus kein Visum, sofern sie im
-anderen Staat keine selbstständige oder andere Erwerbstätigkeit aufnehmen.
-2. Bei der Einreise in das Hoheitsgebiet der Schweiz nach der Durchreise durch das
-Hoheitsgebiet eines oder mehrerer Staaten, für welche die Bestimmungen über
-Grenzübertritt und Visa gemäss Schengen-Besitzstand vollumfänglich anwendbar
-sind, gilt das Datum, an dem die Aussengrenze des durch die genannten Staaten
-gebildeten Raums überschritten wird, als erster Tag des Aufenthalts (von höchstens
-90 Tagen) in diesem Raum; der Ausreisetag gilt als letzter Tag des Aufenthalts in
-diesem Raum.
-Art. 3
+<sup>1.</sup> Die Staatsangehörigen beider Staaten sind verpflichtet, sich während ihres Aufenthalts an die Gesetze in Bezug auf die Einreise und den Aufenthalt sowie an sämtliche im Hoheitsgebiet des anderen Staates geltenden Rechtsvorschriften zu halten.
 
-Einhaltung der innerstaatlichen Gesetzgebung
+<sup>2.</sup> Die in diesem Abkommen bezeichneten Pässe erfüllen die Gültigkeitskriterien gemäss dem innerstaatlichen Recht des Empfangsstaates.
 
-1. Die Staatsangehörigen beider Staaten sind verpflichtet, sich während ihres Aufenthalts an die Gesetze in Bezug auf die Einreise und den Aufenthalt sowie an
-sämtliche im Hoheitsgebiet des anderen Staates geltenden Rechtsvorschriften zu
-halten.
-2. Die in diesem Abkommen bezeichneten Pässe erfüllen die Gültigkeitskriterien
-gemäss dem innerstaatlichen Recht des Empfangsstaates.
-Art. 4
+###### Art. 4 Einreiseverweigerung
 
-Einreiseverweigerung
+Die zuständigen Behörden der beiden Vertragsparteien behalten sich das Recht vor, den Staatsangehörigen des anderen Staates die Einreise oder den Aufenthalt in ihr Hoheitsgebiet nach den Artikeln 1 und 2 aus Gründen der öffentlichen Ordnung oder der nationalen Sicherheit, der öffentlichen Gesundheit oder aus anderen schwerwiegenden Gründen zu verweigern.
 
-Die zuständigen Behörden der beiden Vertragsparteien behalten sich das Recht vor,
-den Staatsangehörigen des anderen Staates die Einreise oder den Aufenthalt in ihr
-Hoheitsgebiet nach den Artikeln 1 und 2 aus Gründen der öffentlichen Ordnung oder
-der nationalen Sicherheit, der öffentlichen Gesundheit oder aus anderen schwerwiegenden Gründen zu verweigern.
-Art. 5
+###### Art. 5 Notifikation der relevanten Dokumente
 
-Notifikation der relevanten Dokumente
+<sup>1.</sup> Die zuständigen Behörden der beiden Vertragsparteien tauschen innerhalb von 30 (dreissig) Tagen nach Unterzeichnung des vorliegenden Abkommens auf diplomatischem Weg personalisierte Muster ihrer Pässe aus.
 
-1. Die zuständigen Behörden der beiden Vertragsparteien tauschen innerhalb von 30
-(dreissig) Tagen nach Unterzeichnung des vorliegenden Abkommens auf diplomatischem Weg personalisierte Muster ihrer Pässe aus.
-2. Falls neue Diplomaten-, Sonder-, Dienst- oder offizielle Pässe eingeführt werden,
-oder falls die bisherigen Pässe geändert werden, stellt die betreffende Vertragspartei
-der anderen Vertragspartei spätestens 30 (dreissig) Tage vor deren Einführung auf
-diplomatischem Weg personalisierte Muster der neuen oder geänderten Pässe sowie
-detaillierte Angaben über deren Anwendbarkeit zur Verfügung.
+<sup>2.</sup> Falls neue Diplomaten-, Sonder-, Dienst- oder offizielle Pässe eingeführt werden, oder falls die bisherigen Pässe geändert werden, stellt die betreffende Vertragspartei der anderen Vertragspartei spätestens 30 (dreissig) Tage vor deren Einführung auf diplomatischem Weg personalisierte Muster der neuen oder geänderten Pässe sowie detaillierte Angaben über deren Anwendbarkeit zur Verfügung.
 
-2
+###### Art. 6 Beilegung von Meinungsverschiedenheiten
 
-0.142.113.272
-Gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber
-eines Diplomaten-, Sonder-, Dienst- oder offiziellen Passes. Abk. mit Ecuador
-Art. 6
+<sup>1.</sup> Die zuständigen Behörden der beiden Vertragsparteien klären in gegenseitigem Einvernehmen die Probleme, die sich aus der Anwendung oder der Auslegung des vorliegenden Abkommens ergeben.
 
-Beilegung von Meinungsverschiedenheiten
+<sup>2.</sup> Sämtliche Meinungsverschiedenheiten, die sich aus der Anwendung oder der Auslegung des vorliegenden Abkommens ergeben, werden von den Vertragsparteien auf diplomatischem Weg beigelegt.
 
-1. Die zuständigen Behörden der beiden Vertragsparteien klären in gegenseitigem
-Einvernehmen die Probleme, die sich aus der Anwendung oder der Auslegung des
-vorliegenden Abkommens ergeben.
-2. Sämtliche Meinungsverschiedenheiten, die sich aus der Anwendung oder der
-Auslegung des vorliegenden Abkommens ergeben, werden von den Vertragsparteien
-auf diplomatischem Weg beigelegt.
-Art. 7
+###### Art. 7 Änderungen
 
-Änderungen
+Jegliche zwischen den beiden Vertragsparteien vereinbarten Änderungen des vorliegenden Abkommens werden auf diplomatischem Weg notifiziert. Diese treten 30 (dreissig) Tage nach dem Datum in Kraft, an dem die letzte der Notifikationen eingegangen ist, durch die sich die Vertragsparteien gegenseitig über den Abschluss der dafür erforderlichen innerstaatlichen Verfahren unterrichten.
 
-Jegliche zwischen den beiden Vertragsparteien vereinbarten Änderungen des vorliegenden Abkommens werden auf diplomatischem Weg notifiziert. Diese treten 30
-(dreissig) Tage nach dem Datum in Kraft, an dem die letzte der Notifikationen
-eingegangen ist, durch die sich die Vertragsparteien gegenseitig über den Abschluss
-der dafür erforderlichen innerstaatlichen Verfahren unterrichten.
-Art. 8
+###### Art. 8 Unberührtheitsklausel
 
-Unberührtheitsklausel
+Vom vorliegenden Abkommen unberührt bleiben die Verpflichtungen der Vertragsparteien, die sich aus den internationalen Übereinkommen ergeben, die sie unterzeichnet haben, insbesondere aus dem Wiener Übereinkommen vom 18. April 1961[^2] über diplomatische Beziehungen und dem Wiener Übereinkommen vom 24. April 1963[^3] über konsularische Beziehungen.
 
-Vom vorliegenden Abkommen unberührt bleiben die Verpflichtungen der Vertragsparteien, die sich aus den internationalen Übereinkommen ergeben, die sie unterzeichnet haben, insbesondere aus dem Wiener Übereinkommen vom 18. April 19611
-über diplomatische Beziehungen und dem Wiener Übereinkommen vom 24. April
-19632 über konsularische Beziehungen.
-Art. 9
+###### Art. 9 Vorläufige Anwendung, Gültigkeitsdauer und Inkrafttreten
 
-Vorläufige Anwendung, Gültigkeitsdauer und Inkrafttreten
+<sup>1.</sup> Das vorliegende Abkommen wird auf unbestimmte Zeit abgeschlossen.
 
-1. Das vorliegende Abkommen wird auf unbestimmte Zeit abgeschlossen.
-2. Das vorliegende Abkommen ist ab dem Zeitpunkt der Unterzeichnung durch die
-Vertragsparteien vorläufig anwendbar. Es tritt 30 (dreissig) Tage nach Eingang der
-letzten schriftlichen Notifikation, durch die sich die Vertragsparteien gegenseitig
-über den Abschluss der dafür erforderlichen Formalitäten unterrichten, endgültig in
-Kraft.
-Art. 10
+<sup>2.</sup> Das vorliegende Abkommen ist ab dem Zeitpunkt der Unterzeichnung durch die Vertragsparteien vorläufig anwendbar. Es tritt 30 (dreissig) Tage nach Eingang der letzten schriftlichen Notifikation, durch die sich die Vertragsparteien gegenseitig über den Abschluss der dafür erforderlichen Formalitäten unterrichten, endgültig in Kraft.
 
-Suspendierung
+###### Art. 10 Suspendierung
 
-Jede Vertragspartei kann die Anwendung sämtlicher Bestimmungen des vorliegenden Abkommens oder eines Teils davon aus Gründen der öffentlichen Ordnung oder
-der nationalen Sicherheit, der öffentlichen Gesundheit oder aus anderen schwerwiegenden Gründen suspendieren. Der Entscheid über die Suspendierung ist der anderen Vertragspartei auf diplomatischem Weg spätestens 48 (achtundvierzig) Stunden
-vor deren Inkrafttreten mitzuteilen. Die Vertragspartei, welche die Anwendung des
-vorliegenden Abkommens suspendiert hat, benachrichtigt die andere Vertragspartei
+Jede Vertragspartei kann die Anwendung sämtlicher Bestimmungen des vorliegenden Abkommens oder eines Teils davon aus Gründen der öffentlichen Ordnung oder der nationalen Sicherheit, der öffentlichen Gesundheit oder aus anderen schwerwiegenden Gründen suspendieren. Der Entscheid über die Suspendierung ist der anderen Vertragspartei auf diplomatischem Weg spätestens 48 (achtundvierzig) Stunden vor deren Inkrafttreten mitzuteilen. Die Vertragspartei, welche die Anwendung des vorliegenden Abkommens suspendiert hat, benachrichtigt die andere Vertragspartei unverzüglich, sobald die Gründe für die Suspendierung wegfallen. Die Aussetzung endet am Datum des Eingangs dieser Notifikation.
 
-1
-2
+###### Art. 11 Kündigung
 
-SR 0.191.01
-SR 0.191.02
+Jede Vertragspartei kann der anderen Vertragspartei auf diplomatischem Weg jederzeit ihren Entscheid notifizieren, das vorliegende Abkommen zu kündigen. Das Abkommen endet 30 (dreissig) Tag nach Eingang der Notifikation bei der anderen Vertragspartei.
 
-3
+Geschehen zu Quito, am 1. April 2016, in zweifacher Ausführung in deutscher, spanischer und englischer Sprache, wobei jeder Text gleichermassen authentisch ist. Bei Meinungsverschiedenheiten über die Auslegung ist der englische Text massgebend.
 
-0.142.113.272
+| Für den <br>Schweizerischen Bundesrat: Pascal Décosterd | Für die <br>Regierung der Republik Ecuador: Fernando Yépez Lasso |
+|---|---|
 
-Migration
-
-unverzüglich, sobald die Gründe für die Suspendierung wegfallen. Die Aussetzung
-endet am Datum des Eingangs dieser Notifikation.
-Art. 11
-
-Kündigung
-
-Jede Vertragspartei kann der anderen Vertragspartei auf diplomatischem Weg jederzeit ihren Entscheid notifizieren, das vorliegende Abkommen zu kündigen. Das
-Abkommen endet 30 (dreissig) Tag nach Eingang der Notifikation bei der anderen
-Vertragspartei.
-Geschehen zu Quito, am 1. April 2016, in zweifacher Ausführung in deutscher,
-spanischer und englischer Sprache, wobei jeder Text gleichermassen authentisch ist.
-Bei Meinungsverschiedenheiten über die Auslegung ist der englische Text massgebend.
-
-Für den
-Schweizerischen Bundesrat:
-
-Für die
-Regierung der Republik Ecuador:
-
-Pascal Décosterd
-
-Fernando Yépez Lasso
-
-4
+[^1]: AS 2018 285
+[^2]: SR 0.191.01
+[^3]: SR 0.191.02
