@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.02"
 title: "Arrêté précisant le champ d'application de la LFinEC aux établissements autonomes de droit public relevant de l'Etat"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/56228/fr"
+version: "2018-01-18"
+source: "https://www.lexfind.ch/tolv/56229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10583"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ précisant le champ d'application de la LFinEC aux
 l'Etat
 
 Etat au
-er
-1 août 2017
+18 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 2, alinéas 2 à 4 de la loi sur les finances de l'Etat et des communes
@@ -39,30 +38,28 @@ LFinEC
 Article premier3) Les établissements autonomes de droit public suivants
 relevant de l'Etat sont tenus d'appliquer par analogie la loi sur les finances de
 l'Etat et des communes, du 24 juin 2014 (ci-après: LFinEC):
-– Université (UNINE);
-– abrogé;
-– Service cantonal des automobiles et de la navigation (SCAN);
-– Office des vins et des produits du terroir (OVPT);
-– Centre neuchâtelois d'intégration professionnelle (CNIP).
+-
 
 Etablissements
 partiellement
 soumis à la
 LFinEC
 
-Art. 2 1Les établissements autonomes de droit public suivants sont tenus
+Service cantonal des automobiles et de la navigation (SCAN),
+Neuchâtel Vins et Terroir (NVT),
+Centre neuchâtelois d'entretien des routes nationales (CNERN),
+Centre neuchâtelois d'intégration professionnelle (CNIP).
+
+Art. 24) 1Les établissements autonomes de droit public suivants sont tenus
 d'appliquer la LFinEC, mais à titre subsidiaire des dispositions financières et
 comptables régissant leurs activités, édictées sur le plan intercantonal ou
 fédéral:
-–
-–
-–
-–
+-
 
-Hôpital neuchâtelois (HNE);
-Centre neuchâtelois de psychiatrie (CNP);
-Neuchâtel organise le maintien à domicile (NOMAD);
-Centre neuchâtelois d'entretien des routes nationales (CNERN).
+Hôpital neuchâtelois (HNE),
+Centre neuchâtelois de psychiatrie (CNP),
+Neuchâtel organise le maintien à domicile (NOMAD),
+Université (UNINE).
 
 2
 
@@ -83,8 +80,9 @@ RSN 601
 2)
 RSN 601.0
 3)
-er
-Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
+Teneur selon A du 18 janvier 2017 (FO 2017 N° 51) avec effet immédiat
+4)
+Teneur selon A du 18 janvier 2017 (FO 2017 N° 51) avec effet immédiat
 
 1
 
@@ -92,8 +90,8 @@ Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
 4
 
 Le règlement financier de chaque établissement accompagné de l'attestation
-de l'organe de révision sont transmis au département de tutelle d'ici au 31
-décembre 2015.
+de l'organe de révision est transmis au département de tutelle d'ici au 31
+décembre 2017.
 Etablissements
 non soumis à la
 LFinEC
