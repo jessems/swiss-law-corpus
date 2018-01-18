@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de la Tunisie (O-Tunisie)"
 lang: "fr"
-version: "2017-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20170119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20170119-fr-pdf-a.pdf"
+version: "2018-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20180119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20180119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de la Tunisie
 (O-Tunisie)
-du 25 mai 2016 (Etat le 19 janvier 2017)
+du 25 mai 2016 (Etat le 19 janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -73,18 +73,24 @@ jusqu’au 18 janvier 2017.
 2 La durée de validité de la présente ordonnance est prolongée jusqu’au 18 janvier
 
 2018.2
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 18 janvier
+
+2019.3
 
 2
+3
 
 2
 
 Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 19 janv. 2017
 (RO 2016 4821).
+Introduit par le ch. I de l’O du 20 déc. 2017, en vigueur depuis le 19 janv. 2018
+(RO 2018 5).
 
 O-Tunisie
 
 196.127.58
-Annexe3
+Annexe4
 (art. 1)
 
 Personnes politiquement exposées à l’étranger et proches
@@ -173,7 +179,7 @@ Nefissa Bent Mohamed Ben Rhouma TRABELSI
 de nationalité tunisienne, née le 1er février 1960, fille de
 Saïda DHRIF, mariée à Habib ZAKIZ
 
-3
+4
 
 Mise à jour selon le ch. I de l’O du DFAE du 21 déc. 2016, en vigueur depuis le
 19 janv. 2017 (RO 2017 1).

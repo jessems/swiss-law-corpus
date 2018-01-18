@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit Tunesien (Tunesien-Verordnung)"
 lang: "de"
-version: "2017-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20170119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20170119-de-pdf-a.pdf"
+version: "2018-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20180119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20180119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit Tunesien
 196.127.58
 
 (Tunesien-Verordnung)
-vom 25. Mai 2016 (Stand am 19. Januar 2017)
+vom 25. Mai 2016 (Stand am 19. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151
@@ -50,6 +50,9 @@ politisch exponierten Personen oder ihnen nahestehenden Personen gemäss Anhang.
 miert das EDA unaufgefordert über die Eröffnung von Untersuchungen, die Anordnung und Aufhebung einer Beschlagnahmung von Vermögenswerten, die Einstellung von Verfahren und die Erhebung von Anklagen in Zusammenhang mit
 Strafuntersuchungen gegen ausländische politisch exponierte Personen oder ihnen
 nahestehenden Personen gemäss Anhang.
+3 Das Eidgenössische Finanzdepartement informiert das EDA unaufgefordert über
+
+die Eröffnung und die Einstellung von Verfahren, über die Verhängung von Sankti-
 
 AS 2016 1821
 1
@@ -61,9 +64,7 @@ SR 196.1
 
 Unrechtmässig erworbene Vermögenswerte
 
-3 Das Eidgenössische Finanzdepartement informiert das EDA unaufgefordert über
-
-die Eröffnung und die Einstellung von Verfahren, über die Verhängung von Sanktionen sowie über Überweisungen an das zuständige Gericht nach den Artikeln 25–29
+onen sowie über Überweisungen an das zuständige Gericht nach den Artikeln 25–29
 SRVG.
 Art. 4
 
@@ -71,24 +72,27 @@ Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 18. Januar 2017.
 2 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2018 verlängert.2
+3 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2019 verlängert.3
 
 2
+3
 
 2
 
 Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit. 19. Jan. 2017
 (AS 2016 4821).
-
-196.127.58
+Eingefügt durch Ziff. I der V vom 20. Dez. 2017, in Kraft seit. 19. Jan. 2018
+(AS 2018 5).
 
 Tunesien-Verordnung
 
-Anhang3
+196.127.58
+Anhang4
 (Art. 1)
 
-Ausländische politisch exponierte Personen und
-ihnen nahestehende Personen, deren Vermögenswerte
-nach Artikel 1 gesperrt sind
+Ausländische politisch exponierte Personen und ihnen
+nahestehende Personen, deren Vermögenswerte nach Artikel 1
+gesperrt sind
 Zine El Abidine ben Hadj Hamda
 ben Hadj Hassen BEN ALI
 
@@ -96,7 +100,8 @@ tunesischer Nationalität, geboren am 3. September 1936
 in Hammam-Sousse, ehemaliger Präsident, Sohn von
 Selma HASSEN, verheiratet mit Leïla TRABELSI
 
-Leïla Bent Mohamed ben Rhouma TRABELSI
+Leïla Bent Mohamed ben
+Rhouma TRABELSI
 
 tunesischer Nationalität, geboren am 24. Oktober 1956
 in Tunis, Tochter von Saïda DHRIF, verheiratet mit
@@ -127,9 +132,12 @@ Hadj Hamda BEN ALI
 tunesischer Nationalität, geboren am 17. Juli 1992,
 Tochter von Leïla TRABELSI
 
-Belhassen Ben Mohamed ben Rhoum- tunesischer Nationalität, geboren am 5. November 1962
-a TRABELSI
+Belhassen Ben Mohamed ben
+Rhouma TRABELSI
+
+tunesischer Nationalität, geboren am 5. November 1962
 in Tunis, Sohn von Saïda DHRlF
+
 Mohamed Ennacer Ben Mohamed
 ben Rhouma TRABELSI
 
@@ -157,18 +165,21 @@ tunesischer Nationalität, geboren am 25. September
 1955 in Tunis, Sohn von Saïda DHRlF, verheiratet mit
 Hela BELHAJ
 
-Samira Bent Mohamed Ben Rhoum- tunesischer Nationalität, geboren am 27. Dezember
-a TRABELSI
+Samira Bent Mohamed Ben
+Rhouma TRABELSI
+
+tunesischer Nationalität, geboren am 27. Dezember
 1958 in Tunis, Tochter von Saïda DHRlF, verheiratet
 mit Mohamed Montassar MEHREZI
+
 Mohamed Montassar Ben kebaier
 Ben Mohamed MEHREZI
-
-3
 
 tunesischer Nationalität, geboren am 5. September 1959
 in La Marsa, Sohn von Fatma SFAR, verheiratet mit
 Samira TRABELSI
+
+4
 
 Bereinigt gemäss Ziff. I der V des EDA vom 21. Dez. 2016, in Kraft seit 19. Jan. 2017
 (AS 2017 1).
@@ -179,10 +190,13 @@ Bereinigt gemäss Ziff. I der V des EDA vom 21. Dez. 2016, in Kraft seit 19. Jan
 
 Unrechtmässig erworbene Vermögenswerte
 
-Nefissa Bent Mohamed Ben Rhoum- tunesischer Nationalität, geboren am 1. Februar 1960,
-a TRABELSI
+Nefissa Bent Mohamed Ben
+Rhouma TRABELSI
+
+tunesischer Nationalität, geboren am 1. Februar 1960,
 Tochter von Saïda DHRlF, verheiratet mit Habib
 ZAKIZ
+
 Habib ben Gaddour ben Mustapha
 BEN ZAKIZ
 
