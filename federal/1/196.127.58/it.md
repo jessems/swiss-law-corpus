@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto della Tunisia (O-Tunisia)"
 lang: "it"
-version: "2017-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20170119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20170119-it-pdf-a.pdf"
+version: "2018-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20180119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20180119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto della Tunisia
 (O-Tunisia)
-del 25 maggio 2016 (Stato 19 gennaio 2017)
+del 25 maggio 2016 (Stato 19 gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -72,17 +72,20 @@ Entrata in vigore e validità
 
 18 gennaio 2017.
 2 La validità della presente ordinanza è prorogata fino al 18 gennaio 2018.2
+3 La validità della presente ordinanza è prorogata fino al 18 gennaio 2019.3
 
 2
+3
 
 2
 
 Introdotto dal n. I dell’O del 9 dic. 2016, in vigore il 19 gen. 2017 (RU 2016 4821).
+Introdotto dal n. I dell’O del 20 dic. 2017, in vigore il 19 gen. 2018 (RU 2018 5).
 
 O-Tunisia
 
 196.127.58
-Allegato3
+Allegato4
 (art. 1)
 
 Persone politicamente esposte all’estero e persone a loro vicine i
@@ -179,7 +182,7 @@ Rhouma TRABELSI
 di nazionalità tunisina, nata il 1° febbraio 1960, figlia
 di Saïda DHRIF, coniugata con Habib ZAKIZ
 
-3
+4
 
 Aggiornato dal n. I dell’O del DFAE del 21 dic. 2016, in vigore dal 19 gen. 2017
 (RU 2017 1).
