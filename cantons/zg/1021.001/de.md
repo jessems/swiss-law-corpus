@@ -1,0 +1,47 @@
+---
+jurisdiction: "ZG"
+number: "1021.001"
+title: "Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und Erweiterung des Ausbildungszentrums Schönau auf dem GS 2257, Lorzenstrasse 4, Cham"
+lang: "de"
+version: "2018-01-20"
+source: "https://bgs.zg.ch/api/de/texts_of_law/1021.001/versions/2747/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21644"
+format: "lexwork"
+---
+
+1021.001
+
+Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und Erweiterung des Ausbildungszentrums Schönau auf dem GS 2257, Lorzenstrasse 4, Cham
+
+Vom 26. Oktober 2017 (Stand 20. Januar 2018)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1] und auf § 28 Abs. 2 Bst. b des Finanzhaushaltgesetzes vom 31. August 2006[^2],
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Für die Realisierung der Instandsetzung und Erweiterung des Ausbildungszentrums Schönau auf dem GS 2257, Lorzenstrasse 4, Cham, für das Amt für Zivilschutz und Militär wird zu Lasten der Investitionsrechnung ein Objektkredit von 12,822 Millionen Franken (inkl. 7,7 % MWST) bewilligt (Preisbasis: Zürcher Baukostenindex 1. April 2015). Davon stammen 6 Millionen Franken aus der Spezialfinanzierung Zivilschutz.
+
+###### § 2
+
+<sup>1</sup> Der Regierungsrat wird ermächtigt, nach der zweiten Lesung und der Schlussabstimmung im Kantonsrat die Baudirektion mit den Vorbereitungsarbeiten betreffend Ausführungsplanung und Submissionen zu beauftragen.
+
+GS 2018/003
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 26.10.2017 | 20.01.2018 | Erlass | Erstfassung | GS 2018/003 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.10.2017 | 20.01.2018 | Erstfassung | GS 2018/003 |
+
+[^1]: BGS 111.1
+[^2]: BGS 611.1
