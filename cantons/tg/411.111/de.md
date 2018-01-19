@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/1267/show_as_json"
+version: "2018-01-20"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/1501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Volksschule
 
-vom 11.12.2007 (Stand 01.08.2016)
+vom 11.12.2007 (Stand 20.01.2018)
 
 # 1. Aufsicht und kantonale Leistungen
 
@@ -182,9 +182,9 @@ vom 11.12.2007 (Stand 01.08.2016)
 
 ###### § 18a \* Finanzielle Beiträge
 
-<sup>1</sup> Die Schulgemeinden können für obligatorische Lagerwochen von den Erziehungsberechtigten pauschal maximal 200 Franken erheben. Für Schneesportlager darf die Pauschale maximal 300 Franken pro Woche betragen.
+<sup>1</sup> Die Schulgemeinden können von den Erziehungsberechtigten Beiträge für die Verpflegung während obligatorischer Klassenverlegungen, Exkursionen und Lager sowie anderer Pflichtveranstaltungen im Umfang der zu Hause anfallenden durchschnittlichen Einsparungen erheben. \*
 
-<sup>2</sup> Für Sprachkurse kann eine Kostenbeteiligung auferlegt werden, wenn zumutbare Möglichkeiten bestanden hätten, die deutsche Sprache zu erlernen. Die Schulgemeinden informieren die Erziehungsberechtigten frühzeitig über entsprechende Angebote.
+<sup>2</sup> Der Beitrag der Erziehungsberechtigten darf je nach Alter des Kindes maximal zwischen Fr. 10.– und 16.– pro Verpflegungstag betragen. \*
 
 # 3. Schulleitung
 
@@ -496,6 +496,8 @@ ABl. 50/2007
 | § 17 Abs. 2 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
 | § 17 Abs. 3 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
 | § 18a | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
+| § 18a Abs. 1 | 15.01.2018 | 20.01.2018 | geändert | 3/2018 |
+| § 18a Abs. 2 | 15.01.2018 | 20.01.2018 | geändert | 3/2018 |
 | § 19 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 19 Abs. 1 | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 20 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
