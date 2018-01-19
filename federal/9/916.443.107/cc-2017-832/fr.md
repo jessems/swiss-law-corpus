@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2018-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180113-fr-pdf-a.pdf"
+version: "2018-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains États
 membres de l’Union européenne
-du 18 décembre 2017 (Etat le 13 janvier 2018)
+du 18 décembre 2017 (Etat le 20 janvier 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -51,20 +51,7 @@ produits ci-après des animaux visés aux let. a et b:
 4. carcasses et parties de carcasses, y compris de gibier de chasse,
 5. sous-produits animaux, y compris les cuirs et les peaux.
 
-RO 2017 7647
-1
-RS 916.40
-2
-RS 916.443.11
-3
-RS 817.190
-
-1
-
-916.443.107
 Art. 2
-
-Production agricole
 
 Interdiction d’importer en provenance de certaines zones des États
 membres concernés
@@ -76,13 +63,25 @@ a.
 zones réglementées dans la décision d’exécution 2014/709/UE4 considérées
 à risque élevé par rapport à l’introduction de la peste porcine africaine;
 
-b.
+RO 2017 7647
+1
+RS 916.40
+2
+RS 916.443.11
+3
+RS 817.190
 
-zones infectées, zones de protection et zones de surveillance définies sur la
-base de la directive 2002/60/CE5.
+1
+
+916.443.107
+b.
 
 Art. 36
 
+Production agricole
+
+zones infectées, zones de protection et zones de surveillance définies sur la
+base de la directive 2002/60/CE5.
 États membres et zones concernés
 
 Les États membres concernés sont définis dans l’annexe. L’annexe contient par
@@ -111,6 +110,13 @@ Importation en provenance des zones infectées
 En dérogation à l’art. 2, let. b, l’importation de produits animaux en provenance des
 zones infectées situées hors des zones réglementées dans la décision d’exécution 2014/709/UE8 est admise si la directive 2002/60/CE9 prévoit que ces produits
 peuvent quitter la zone infectée à des fins d’échanges intra-communautaires.
+Art. 6
+
+Importation en provenance des zones de protection et de surveillance
+
+En dérogation à l’art. 2, let. b, l’importation de produits animaux en provenance des
+zones de protection et de surveillance situées hors des zones réglementées dans la
+décision d’exécution 2014/709/UE10 est admise si la directive 2002/60/CE11 prévoit
 
 4
 
@@ -120,6 +126,8 @@ peuvent quitter la zone infectée à des fins d’échanges intra-communautaires
 7
 8
 9
+10
+11
 
 2
 
@@ -137,19 +145,14 @@ Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 janv. 2018, en vigueur
 Voir note de bas de page relative à l’art. 2, let. a.
 Voir note de bas de page relative à l’art. 2, let. a.
 Voir note de bas de page relative à l’art. 2, let. b.
+Voir note de bas de page relative à l’art. 2, let. a.
+Voir note de bas de page relative à l’art. 2, let. b.
 
 Mesures destinées à prévenir l’introduction de la peste porcine africaine
 présente dans certains États membres de l’UE. O de l’OSAV
 
-Art. 6
-
 916.443.107
 
-Importation en provenance des zones de protection et de surveillance
-
-En dérogation à l’art. 2, let. b, l’importation de produits animaux en provenance des
-zones de protection et de surveillance situées hors des zones réglementées dans la
-décision d’exécution 2014/709/UE10 est admise si la directive 2002/60/CE11 prévoit
 que ces produits peuvent quitter la zone de protection ou de surveillance à des fins
 d’échanges intra-communautaires.
 Art. 7
@@ -165,12 +168,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 décembre 2017.
 
-10
-11
 12
 
-Voir note de bas de page relative à l’art. 2, let. a.
-Voir note de bas de page relative à l’art. 2, let. b.
 [RO 2014 3355, 2016 7, 2017 5257]
 
 3
@@ -232,23 +231,21 @@ Des zones réglementées dans la partie I de l’annexe de la décision d’exé
 2014/709/UE ont été délimitées dans les États membres de l’UE suivants:
 Estonie
 Lettonie
-
+Lituanie
+Pologne
+République tchèque
 13
 
 4
 
 Nouvelle teneur selon le ch. II de l’O de l’OSAV du 28 déc. 2017 (RO 2017 7793). Mise
-à jour selon le ch. II de l’O de l’OSAV du 11 janv. 2018, en vigueur depuis le
-13 janv. 2018 (RO 2018 45).
+à jour selon le ch. II de l’O de l’OSAV du 11 janv. 2018 (RO 2018 45) et le ch. I de l’O
+de l’OSAV du 18 janv. 2018, in vigueur depuis le 20 janv. 2018 (RO 2018 87).
 
 Mesures destinées à prévenir l’introduction de la peste porcine africaine
 présente dans certains États membres de l’UE. O de l’OSAV
 
 916.443.107
-
-Lituanie
-Pologne
-République tchèque
 
 États membres dont certaines zones sont réglementées dans la partie II
 Des zones réglementées dans la partie II de l’annexe de la décision d’exécution
@@ -278,17 +275,6 @@ Zones infectées
 
 Les États membres de l’UE et les zones infectées selon la directive 2002/60/CE14
 situées hors des zones mentionnées au ch. 1 sont inscrits dans la décision d’exécution suivante:
-
-14
-
-Voir note de bas de page relative à l’art. 2, let. b.
-
-5
-
-916.443.107
-
-Production agricole
-
 Acte de l’UE
 
 Titre et date de publication de l’acte et dates de publication des actes modificateurs
@@ -303,14 +289,38 @@ contre la peste porcine africaine en Pologne, version du JO L 3 du
 
 Des zones infectées ont été délimitées dans l’État membre de l’UE suivant:
 Pologne
+14
+
+Voir note de bas de page relative à l’art. 2, let. b.
+
+5
+
+916.443.107
 
 3
 
-Zones de protection et de surveillance
+Production agricole
 
-Aucune zone de protection ou de surveillance selon la directive 2002/60/CE15 et
-située hors des zones mentionnées au ch. 1 n’a été délimitée dans les États membres
-de l’UE.
+Zones de protection et zones de surveillance
+
+Les États membres de l’UE et les zones de protection et de surveillance selon la
+directive 2002/60/CE15 situées hors des zones mentionnées au ch. 1 sont inscrits
+dans la décision d’exécution suivante:
+Acte de l’UE
+
+Titre et date de publication de l’acte et dates de publication des actes modificateurs
+
+Décision d’exécution
+(UE) 2018/60
+
+Décision d’exécution (UE) 2018/60 de la Commission du 12 janvier
+2018 concernant certaines mesures provisoires de protection contre la
+peste porcine africaine en Roumanie, version du JO L 10
+du 13.1.2018, p. 20.
+
+Des zones de protection et de surveillance ont été délimitées dans l’État membre de
+l’UE suivant:
+Roumanie
 
 15
 
