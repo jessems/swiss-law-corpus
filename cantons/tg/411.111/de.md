@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/90925/de"
+version: "2018-01-20"
+source: "https://www.lexfind.ch/tolv/90926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.111
 
 Verordnung des Regierungsrates über die Volksschule
-vom 11. Dezember 2007 (Stand 1. August 2016)
+vom 11. Dezember 2007 (Stand 20. Januar 2018)
 
 1. Aufsicht und kantonale Leistungen
 1.1. … *
@@ -218,11 +218,9 @@ der Schule anordnen oder bewilligen.
 RRV Volksschule (RRV VG)
 
 § 18a * Finanzielle Beiträge
-1 Die Schulgemeinden können für obligatorische Lagerwochen von den Erziehungsberechtigten pauschal maximal 200 Franken erheben. Für Schneesportlager darf die
-Pauschale maximal 300 Franken pro Woche betragen.
-2 Für Sprachkurse kann eine Kostenbeteiligung auferlegt werden, wenn zumutbare
-Möglichkeiten bestanden hätten, die deutsche Sprache zu erlernen. Die Schulge meinden informieren die Erziehungsberechtigten frühzeitig über entsprechende
-Angebote.
+1 Die Schulgemeinden können von den Erziehungsberechtigten Beiträge für die Verpflegung während obligatorischer Klassenverlegungen, Exkursionen und Lager sowie anderer Pflichtveranstaltungen im Umfang der zu Hause anfallenden durchschnittlichen Einsparungen erheben. *
+2 Der Beitrag der Erziehungsberechtigten darf je nach Alter des Kindes maximal
+zwischen Fr. 10.– und 16.– pro Verpflegungstag betragen. *
 
 3. Schulleitung
 § 19
@@ -611,6 +609,8 @@ Titel 1.3.
 § 17 Abs. 2
 § 17 Abs. 3
 § 18a
+§ 18a Abs. 1
+§ 18a Abs. 2
 § 19 Abs. 1
 § 19 Abs. 1
 § 20
@@ -621,8 +621,6 @@ Titel 1.3.
 § 24 Abs. 3
 § 26 Abs. 2
 § 28 Abs. 2
-§ 28 Abs. 2, 1.
-§ 28 Abs. 2, 1.
 § 28 Abs. 2, 1.
 
 Beschluss
@@ -656,6 +654,8 @@ Beschluss
 03.05.2016
 03.05.2016
 03.05.2016
+15.01.2018
+15.01.2018
 28.09.2010
 12.08.2014
 15.12.2009
@@ -667,8 +667,6 @@ Beschluss
 03.05.2016
 28.09.2010
 28.09.2010
-28.05.2013
-03.05.2016
 
 Inkrafttreten
 01.01.2008
@@ -701,6 +699,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+20.01.2018
+20.01.2018
 01.01.2011
 01.01.2015
 01.01.2010
@@ -712,8 +712,6 @@ Inkrafttreten
 01.08.2016
 01.01.2011
 01.01.2011
-01.01.2014
-01.08.2016
 
 Änderung
 Erstfassung
@@ -750,15 +748,15 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
 
 Amtsblatt
 ABl. 50/2007
@@ -791,6 +789,8 @@ ABl. 50/2007
 19/2016
 19/2016
 19/2016
+3/2018
+3/2018
 39/2010
 33/2014
 51/2009
@@ -802,13 +802,13 @@ ABl. 50/2007
 19/2016
 39/2010
 39/2010
-22/2013
-19/2016
 
 15
 
 411.111
 Element
+§ 28 Abs. 2, 1.
+§ 28 Abs. 2, 1.
 § 28 Abs. 2, 2.
 § 28 Abs. 2, 3.
 § 28 Abs. 2, 4.
@@ -850,6 +850,8 @@ Element
 RRV Volksschule (RRV VG)
 
 Beschluss
+28.05.2013
+03.05.2016
 28.09.2010
 28.09.2010
 28.09.2010
@@ -887,6 +889,8 @@ Beschluss
 28.09.2010
 
 Inkrafttreten
+01.01.2014
+01.08.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -924,6 +928,8 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -961,6 +967,8 @@ eingefügt
 geändert
 
 Amtsblatt
+22/2013
+19/2016
 39/2010
 39/2010
 39/2010
