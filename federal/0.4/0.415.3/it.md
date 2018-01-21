@@ -4,12 +4,12 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Convenzione europea del 19 agosto 1985 sulla violenza e i disordini degli spettatori durante le manifestazioni sportive, segnatamente nelle partite di calcio"
 lang: "it"
-version: "2016-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20160126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20160126-it-pdf-a.pdf"
+version: "2018-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20180122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20180122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.415.3
 
@@ -18,14 +18,14 @@ sulla violenza e i disordini degli spettatori
 durante le manifestazioni sportive,
 segnatamente nelle partite di calcio
 Conclusa a Strasburgo il 19 agosto 1985
-Approvata dall’Assemblea federale il 21 giugno 19902
+Approvata dall’Assemblea federale il 21 giugno 19901
 Istrumenti di ratificazione depositati dalla Svizzera il 24 settembre 1990
 Entrata in vigore per la Svizzera il 1° novembre 1990
 
-(Stato 26 gennaio 2016)
+(Stato 22 gennaio 2018)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati parte nella Convenzione
-culturale europea3, firmatari della presente Convenzione,
+culturale europea2, firmatari della presente Convenzione,
 Considerato che lo scopo del Consiglio d’Europa è di attuare una più stretta unione tra
 i suoi Membri;
 Preoccupati dalla violenza e dai disordini degli spettatori durante le manifestazioni
@@ -49,13 +49,10 @@ Risoluti a cooperare e a intraprendere azioni comuni allo scopo di prevenire e c
 hanno convenuto quanto segue:
 
 RU 1990 1749; FF 1990 I 1
-Dal testo originale francese.
-RU 1990 1748
-RS 0.440.1
-
 1
+RU 1990 1748
 2
-3
+RS 0.440.1
 
 1
 
@@ -373,7 +370,7 @@ deposito dello strumento di ratifica, d’accettazione o d’approvazione.
 Art. 14
 1. Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del
 Consiglio d’Europa può consultate le Parti, invitare ad aderire alla Convenzione
-qualsiasi Stato non membro del Consiglio d’Europa, con decisione presa a maggioranza, come previsto nell’articolo 20 lettera d dello Statuto del Consiglio d’Europa4 e
+qualsiasi Stato non membro del Consiglio d’Europa, con decisione presa a maggioranza, come previsto nell’articolo 20 lettera d dello Statuto del Consiglio d’Europa3 e
 all’unanimità dei rappresentanti degli Stati contraenti aventi il diritto di partecipare
 alle sedute del Comitato dei Ministri.
 2. Per qualsiasi Stato aderente, la Convenzione entra in vigore il primo giorno del
@@ -391,7 +388,7 @@ notifica indirizzata al Segretario Generale. Il ritiro ha effetto il primo giorn
 successivo allo scadere di un periodo di sei mesi dopo la data di ricevimento della
 notifica da parte del Segretario Generale.
 
-4
+3
 
 RS 0.192.030
 
@@ -463,7 +460,7 @@ alla presente Convenzione.
 Violenza e disordini degli spettatori durante le manifestazioni sportive,
 segnatamente nelle partite di calcio. Conv. europea
 
-Campo d’applicazione il 26 gennaio 20165
+Campo d’applicazione il 22 gennaio 20184
 Stati partecipanti
 
 Ratificazione
@@ -486,7 +483,6 @@ Croazia
 Danimarca
 Estonia
 Finlandia
-Francia*
 Germania
 Grecia*
 Islanda
@@ -497,18 +493,17 @@ Lituania*
 Lussemburgo*
 Macedonia
 Marocco
-Monaco
 Montenegro
-Norvegia
 Paesi Bassi*
-Polonia
 Portogallo
 Regno Unito
 Romania
-Russia
 Serbia
 Slovacchia
 Slovenia
+Spagna
+Svezia
+Svizzera
 
 28 settembre
 23 marzo
@@ -523,7 +518,6 @@ Slovenia
 19 agosto
 18 febbraio
 16 gennaio
-17 marzo
 30 marzo
 26 ottobre
 23 gennaio
@@ -534,20 +528,19 @@ Slovenia
 10 febbraio
 30 marzo
 17 gennaio
-28 novembre
 6 giugno
-14 aprile
 30 dicembre
-21 aprile
 26 giugno
 19 agosto
 19 maggio
-12 febbraio
 28 febbraio
 6 maggio
 2 luglio
+16 luglio
+13 settembre
+24 settembre
 
-5
+4
 
 Entrata in vigore
 
@@ -564,7 +557,6 @@ Entrata in vigore
 1985 F
 2003
 1987
-1987
 2005
 1988
 1986
@@ -575,18 +567,17 @@ Entrata in vigore
 1988
 1994 S
 2013 A
-2003
 2006 S
-1987 F
 1988
-1995
 1987
 1985 F
 1998
-1991 A
 2001 A
 1993 F
 1992 S
+1987
+1985 F
+1990
 
 1° novembre 1999
 1° maggio
@@ -611,8 +602,6 @@ Entrata in vigore
 1° marzo
 1987
 1° maggio
-1987
-1° maggio
 2005
 1° dicembre 1988
 1° marzo
@@ -628,28 +617,24 @@ Entrata in vigore
 1994
 1° marzo
 2013
-1° gennaio 2004
 6 giugno
 2006
-1° giugno
-1987
 1° febbraio 1989
-1° giugno
-1995
 1° agosto
 1987
 1° novembre 1985
 1° luglio
 1998
 1° aprile
-1991
-1° aprile
 2001
 1° luglio
 1993
 1° settembre 1992
+1° settembre 1987
+1° novembre 1985
+1° novembre 1990
 
-RU 1990 1749, 1991 946, 2005 1153, 2012 625 e 2016 497.
+RU 1990 1749, 1991 946, 2005 1153, 2012 625, 2016 497 e 2018 291.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -668,36 +653,26 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Spagna
-Svezia
-Svizzera
 Turchia
 Ucraina
 Ungheria
 
-16 luglio
-13 settembre
-24 settembre
 30 novembre
 13 marzo
 18 aprile
 
 Entrata in vigore
 
-1987
-1985 F
-1990
 1990
 2002
 1990 F
 
-1° settembre 1987
-1° novembre 1985
-1° novembre 1990
-1° gennaio 1991
+1° gennaio
 1° maggio
-2002
 1° giugno
+
+1991
+2002
 1990
 
 * Riserve e dichiarazioni.

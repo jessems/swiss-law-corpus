@@ -4,12 +4,12 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Europäisches Übereinkommen vom 19. August 1985 über Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen, insbesondere bei Fussballspielen"
 lang: "de"
-version: "2016-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20160126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20160126-de-pdf-a.pdf"
+version: "2018-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20180122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20180122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.415.3
 
@@ -18,14 +18,14 @@ Europäisches Übereinkommen
 von Zuschauern bei Sportanlässen, insbesondere
 bei Fussballspielen
 Abgeschlossen in Strassburg am 19. August 1985
-Von der Bundesversammlung genehmigt am 21. Juni 19902
+Von der Bundesversammlung genehmigt am 21. Juni 19901
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 1990
 In Kraft getreten für die Schweiz am 1. November 1990
 
-(Stand am 26. Januar 2016)
+(Stand am 22. Januar 2018)
 
 Die Mitgliedstaaten des Europarates sowie die übrigen Mitgliedstaaten des
-Europäischen Kulturabkommens3, welche dieses Übereinkommen unterzeichnen,
+Europäischen Kulturabkommens2, welche dieses Übereinkommen unterzeichnen,
 in der Erwägung, dass es das Ziel des Europarates ist, eine engere Verbindung
 zwischen seinen Mitgliedern herzustellen;
 besorgt über die Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen, insbesondere bei Fussballspielen, und deren Folgen;
@@ -46,25 +46,20 @@ Bedeutung ist, dessen Wurzeln zur Hauptsache ausserhalb des Sportes liegen, und
 dass es im Sport häufig zu Gewaltausbrüchen kommt;
 entschlossen, zusammenzuarbeiten und gemeinsam Schritte zu unternehmen, um
 Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen vorzubeugen und sie unter Kontrolle zu bekommen;
+sind wie folgt übereingekommen:
 
 AS 1990 1749; BBl 1990 I 1
 1
-Der französische Originaltext findet sich unter der gleichen Nummer
-in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1990 1748
-3
+2
 SR 0.440.1
 
 1
 
 0.415.3
+Art. 1
 
 Turnen und Sport
-
-sind wie folgt übereingekommen:
-
-Art. 1
 
 Ziel des Übereinkommens
 
@@ -106,15 +101,15 @@ Auswärtsspiele zu begleiten haben.
 3. Die Parteien fördern im Rahmen der gesetzlichen Möglichkeiten die Koordinierung der Organisation der Reisen ab dem Herkunftsort in Zusammenarbeit mit den
 Vereinen, organisierten Supportern und den Reisebüros, um zu verhindern, dass
 mögliche Unruhestifter zu den Spielen reisen.
-2
+4. Die Parteien sorgen dafür – durch den Erlass geeigneter Gesetzesbestimmungen,
+die Zuwiderhandlungen unter Strafe stellen, oder durch andere geeignete Massnahmen –, dass die Sportorganisationen, die Vereine sowie gegebenenfalls die Eigentümer der Stadien und die Gemeinwesen – falls Gewaltausbrüche und Zuschaueraus2
 
 Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen,
 insbesondere bei Fussballspielen. Europäisches Übereink.
 
 0.415.3
 
-4. Die Parteien sorgen dafür – durch den Erlass geeigneter Gesetzesbestimmungen,
-die Zuwiderhandlungen unter Strafe stellen, oder durch andere geeignete Massnahmen –, dass die Sportorganisationen, die Vereine sowie gegebenenfalls die Eigentümer der Stadien und die Gemeinwesen – falls Gewaltausbrüche und Zuschauerausschreitungen zu befürchten sind – auf die in der innerstaatlichen Gesetzgebung
+schreitungen zu befürchten sind – auf die in der innerstaatlichen Gesetzgebung
 festgelegten Befugnisse rund um die Stadien und in ihnen selbst konkrete Vorkehrungen treffen, um Gewalttätigkeiten oder Ausschreitungen vorzubeugen und sie
 unter Kontrolle zu bringen, insbesondere:
 a)
@@ -165,6 +160,7 @@ sind, zusammenarbeiten, damit die einschlägigen Vorschriften in konzertierter A
 Bedeutung sein können – geeignete soziale und erzieherische Massnahmen, um
 Gewalttätigkeit im Sport und bei Sportanlässen zu verhindern. Sie werben insbesondere durch Erziehungs- oder andere Kampagnen für das sportliche Ideal und verbreiten vor allem bei der Jugend den Begriff des «fair-play», um die gegenseitige Achtung unter Zuschauern und Sportlern zu fördern und auch zu vermehrter aktiver
 Teilnahme am Sport zu ermuntern.
+
 3
 
 0.415.3
@@ -344,7 +340,7 @@ Tag folgt, an dem, ab der Unterzeichnung oder der Hinterlegung der Ratifikations
 Annahme- oder Genehmigungsurkunde, die Frist eines Monats abgelaufen ist.
 Art. 14
 1. Nach Inkrafttreten des Übereinkommens kann das Ministerkomitee des Europarates nach Anhörung der Parteien durch Mehrheitsbeschluss gemäss Artikel 20 (d)
-der Satzung des Europarates4 jeden Staat, der nicht Mitglied des Europarates ist, zur
+der Satzung des Europarates3 jeden Staat, der nicht Mitglied des Europarates ist, zur
 Unterzeichnung des Übereinkommens einladen. Die Einladung bedarf der Zustimmung aller Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben.
 2. Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
 in Kraft, der auf den Tag folgt, an dem, ab der Hinterlegung der Beitrittsurkunde
@@ -353,7 +349,7 @@ Art. 15
 1. Jeder Staat kann bei der Unterzeichnung oder der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde das oder die Hoheitsgebiete
 bezeichnen, in denen dieses Übereinkommen angewendet wird.
 
-4
+3
 
 SR 0.192.030
 
@@ -436,7 +432,7 @@ Staat, der zum Beitritt zu diesem Übereinkommen eingeladen worden ist, beglaubi
 
 Turnen und Sport
 
-Geltungsbereich am 26. Januar 20165
+Geltungsbereich am 22. Januar 20184
 Vertragsstaaten
 
 Ratifikation
@@ -457,7 +453,6 @@ Dänemark
 Deutschland
 Estland
 Finnland
-Frankreich*
 Griechenland*
 Island
 Italien
@@ -468,21 +463,22 @@ Litauen*
 Luxemburg
 Marokko
 Mazedonien
-Monaco
 Montenegro
 Niederlande*
-Norwegen
 Österreich
-Polen
 Portugal
 Rumänien
-Russland
 Schweden
 Schweiz
 Serbien
 Slowakei
 Slowenien
 Spanien
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
+Vereinigtes Königreich
 
 28. September 1999
 23. März
@@ -502,8 +498,6 @@ Spanien
 2003
 16. Januar
 1987
-17. März
-1987
 26. Oktober
 1988
 23. Januar
@@ -522,22 +516,15 @@ Spanien
 2013 B
 30. März
 1994 N
-28. November 2003
 6. Juni
 2006 N
 30. Dezember 1988
-14. April
-1987 U
 4. Februar
 1988
-21. April
-1995
 26. Juni
 1987
 19. Mai
 1998
-12. Februar
-1991 B
 13. September 1985 U
 24. September 1990
 28. Februar
@@ -548,6 +535,15 @@ Spanien
 1992 N
 16. Juli
 1987
+28. April
+1995 U
+30. November 1990
+13. März
+2002
+18. April
+1990 U
+19. August
+1985 U
 
 1. November 1999
 1. Mai
@@ -565,8 +561,6 @@ Spanien
 1. April
 2003
 1. März
-1987
-1. Mai
 1987
 1. Dezember 1988
 1. März
@@ -586,24 +580,16 @@ Spanien
 2013
 1. Mai
 1994
-1. Januar
-2004
 6. Juni
 2006
 1. Februar
 1989
-1. Juni
-1987
 1. April
 1988
-1. Juni
-1995
 1. August
 1987
 1. Juli
 1998
-1. April
-1991
 1. November 1985
 1. November 1990
 1. April
@@ -612,12 +598,21 @@ Spanien
 1993
 1. September 1992
 1. September 1987
+1. Juni
+1995
+1. Januar
+1991
+1. Mai
+2002
+1. Juni
+1990
+1. November 1985
 
-5
+4
 
 10
 
-AS 1990 1749, 1991 946, 2005 1153, 2012 625 und 2016 497.
+AS 1990 1749, 1991 946, 2005 1153, 2012 625, 2016 497 und 2018 291.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -632,41 +627,18 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
-Vereinigtes Königreich
 Zypern
 
-28. April
-30. November
-13. März
-18. April
-19. August
 22. Juni
 
 0.415.3
 
 Inkrafttreten
 
-1995 U
-1990
-2002
-1990 U
-1985 U
 1987
 
-1. Juni
-1995
-1. Januar
-1991
-1. Mai
-2002
-1. Juni
-1990
-1. November 1985
 1. August
+
 1987
 
 * Vorbehalte und Erklärungen.

@@ -4,8 +4,8 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Convention européenne du 19 août 1985 sur la violence et les débordements de spectateurs lors de manifestations sportives et notamment de matches de football"
 lang: "fr"
-version: "2016-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20160126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20160126-fr-pdf-a.pdf"
+version: "2018-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20180122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20180122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Texte original
 
 Convention européenne
 sur la violence et les débordements de spectateurs
-lors de manifestations sportives
-et notamment de matches de football
+lors de manifestations sportives et notamment de
+matches de football
 Conclue à Strasbourg le 19 août 1985
 Approuvée par l’Assemblée fédérale le 21 juin 19901
 Instrument de ratification déposé par la Suisse le 24 septembre 1990
 Entrée en vigueur pour la Suisse le 1er novembre 1990
 
-(Etat le 26 janvier 2016)
+(Etat le 22 janvier 2018)
 
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la
 Convention culturelle européenne2, signataires de la présente Convention,
@@ -461,7 +461,7 @@ et notamment de matches de football. Conv. européenne
 
 0.415.3
 
-Champ d’application de la convention le 26 janvier 20164
+Champ d’application le 22 janvier 20184
 Etats parties
 
 Ratification
@@ -488,7 +488,6 @@ Danemark
 Espagne
 Estonie
 Finlande
-France*
 Grèce*
 Hongrie
 Islande
@@ -499,16 +498,17 @@ Lituanie*
 Luxembourg*
 Macédoine
 Maroc
-Monaco
 Monténégro
-Norvège
 Pays-Bas*
-Pologne
 Portugal
 République tchèque
 Roumanie
 Royaume-Uni
-Russie
+Serbie
+Slovaquie
+Slovénie
+Suède
+Suisse
 
 28 septembre
 30 mars
@@ -524,7 +524,6 @@ Russie
 16 juillet
 18 février
 16 janvier
-17 mars
 26 octobre
 18 avril
 23 janvier
@@ -535,16 +534,17 @@ Russie
 10 février
 30 mars
 17 janvier
-28 novembre
 6 juin
-14 avril
 30 décembre
-21 avril
 26 juin
 28 avril
 19 mai
 19 août
-12 février
+28 février
+6 mai
+2 juillet
+13 septembre
+24 septembre
 
 1er novembre
 1er mai
@@ -560,7 +560,6 @@ Russie
 1er septembre
 1er avril
 1er mars
-1er mai
 1er décembre
 1er juin
 1er mars
@@ -571,16 +570,17 @@ Russie
 1er avril
 1er mai
 1er mars
-1er janvier
 6 juin
-1er juin
 1er février
-1er juin
 1er août
 1er juin
 1er juillet
 1er novembre
 1er avril
+1er juillet
+1er septembre
+1er novembre
+1er novembre
 
 4
 
@@ -598,7 +598,6 @@ Russie
 1987
 2003
 1987
-1987
 1988
 1990 Si
 1986
@@ -609,16 +608,17 @@ Russie
 1988
 1994 S
 2013 A
-2003
 2006 S
-1987 Si
 1988
-1995
 1987
 1995 Si
 1998
 1985 Si
-1991 A
+2001 A
+1993 Si
+1992 S
+1985 Si
+1990
 
 1999
 2005
@@ -634,7 +634,6 @@ Russie
 1987
 2003
 1987
-1987
 1988
 1990
 1986
@@ -645,18 +644,19 @@ Russie
 1988
 1994
 2013
-2004
 2006
-1987
 1989
-1995
 1987
 1995
 1998
 1985
-1991
+2001
+1993
+1992
+1985
+1990
 
-RO 1990 1749, 1991 946, 2005 1153, 2012 625, 2016 497.
+RO 1990 1749, 1991 946, 2005 1153, 2012 625, 2016 497, 2018 291.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -676,45 +676,20 @@ Signature sans
 réserve de ratification
 (Si)
 
-Serbie
-Slovaquie
-Slovénie
-Suède
-Suisse
 Turquie
 Ukraine
 
-28 février
-6 mai
-2 juillet
-13 septembre
-24 septembre
 30 novembre
 13 mars
 
 Entrée en vigueur
 
-2001 A
-1993 Si
-1992 S
-1985 Si
-1990
 1990
 2002
 
-1er avril
-1er juillet
-1er septembre
-1er novembre
-1er novembre
 1er janvier
 1er mai
 
-2001
-1993
-1992
-1985
-1990
 1991
 2002
 
