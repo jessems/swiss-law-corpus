@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.701"
 title: "Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren"
 lang: "de"
-version: "2006-04-28"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.701/versions/2252/show_as_json"
+version: "2018-01-24"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.701/versions/2405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19100"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren
 
-vom 23.07.1980 (Stand 28.04.2006)
+vom 23.07.1980 (Stand 24.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -47,7 +47,7 @@ verfügt:
 
 <sup>3</sup> Wird die ausserordentliche Hilfe über den in Artikel 1 vorgesehenen Fonds finanziert, so sind die folgenden zusätzlichen Bedingungen und Modalitäten anwendbar: \*
 
-- a) die Hilfe ist pro Geschädigten auf 15 Prozent des Schadens und im Maximum auf 150'000 Franken begrenzt;
+- a) \* die Hilfe ist pro Geschädigten im Maximum auf 150'000 Franken begrenzt;
 - b) iIn Berücksichtigung der Gesamtheit aller Hilfen muss der Geschädigte mindestens zehn Prozent des Schadens selber tragen.
 
 ###### Art. 4
@@ -71,6 +71,7 @@ CSW RO/AGS 1980 f 279 | d 286
 | 08.03.2006 | 28.04.2006 | Art. 3 Abs. 2 | geändert | BO/Abl. 17/2006 |
 | 08.03.2006 | 28.04.2006 | Art. 3 Abs. 3 | eingefügt | BO/Abl. 17/2006 |
 | 08.03.2006 | 28.04.2006 | Art. 4 Abs. 1 | geändert | BO/Abl. 17/2006 |
+| 31.01.2018 | 24.01.2018 | Art. 3 Abs. 3, a) | geändert | BO/Abl. 6/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -80,4 +81,5 @@ CSW RO/AGS 1980 f 279 | d 286
 | Art. 3 Abs. 1 | 08.03.2006 | 28.04.2006 | geändert | BO/Abl. 17/2006 |
 | Art. 3 Abs. 2 | 08.03.2006 | 28.04.2006 | geändert | BO/Abl. 17/2006 |
 | Art. 3 Abs. 3 | 08.03.2006 | 28.04.2006 | eingefügt | BO/Abl. 17/2006 |
+| Art. 3 Abs. 3, a) | 31.01.2018 | 24.01.2018 | geändert | BO/Abl. 6/2018 |
 | Art. 4 Abs. 1 | 08.03.2006 | 28.04.2006 | geändert | BO/Abl. 17/2006 |
