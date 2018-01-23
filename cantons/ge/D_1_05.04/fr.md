@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2017-06-07"
-source: "https://www.lexfind.ch/tolv/180281/fr"
+version: "2018-01-24"
+source: "https://www.lexfind.ch/tolv/180282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -171,7 +171,8 @@ crédit supplémentaire, à savoir :
 a) le Conseil d’Etat, pour :
 1° les types de charges mentionnées à l’article 33, alinéa 3, de la loi, quel que soit leur montant,
 2° les autres charges, lorsqu’elles sont inférieures au seuil de matérialité fixé par l’article 34, alinéa 2, de la loi;
-b) la commission des finances, pour tous les autres crédits supplémentaires relatifs au budget de fonctionnement.
+b) le département des finances, pour les charges inférieures à 20 000 F. En cas de désaccord, le Conseil d'Etat tranche; (4)
+c) la commission des finances, pour tous les autres crédits supplémentaires relatifs au budget de fonctionnement. (4)
 3 Les demandes de crédits supplémentaires doivent être présentées par programme et par nature à 2 positions, à l’exception des demandes concernant des subventions, qui sont
 présentées selon la liste publiée dans les annexes au budget.
 4 Dans les états financiers, les crédits supplémentaires sont identifiés dans des natures à 2 positions ou plus, en fonction du type de charges qu’ils concernent et de l’autorité qui les a
@@ -180,8 +181,8 @@ octroyés.
 6 Les charges supplémentaires qui n’ont pas fait l’objet d’une demande de crédit supplémentaire sont autorisées a posteriori par le Grand Conseil dans le cadre de la loi approuvant les
 états financiers de l’Etat de Genève. Elles sont identifiées dans une liste spécifique.
 Art. 22 Reports de crédits en matière de dépenses générales
-1 En dérogation au principe de la spécialité temporelle, qui prévoit qu’un crédit est échu au terme de l’année concernée, le Conseil d’Etat peut décider de reporter sur l’exercice suivant
 
+1 En dérogation au principe de la spécialité temporelle, qui prévoit qu’un crédit est échu au terme de l’année concernée, le Conseil d’Etat peut décider de reporter sur l’exercice suivant
 une partie du solde des dépenses générales non utilisé, après le bouclement des comptes, à l’exception des diverses charges d’exploitation de nature non monétaire énumérées à
 l'article 33, alinéa 3, de la loi.(1)
 2 Ces reports de crédits sont autorisés selon la procédure de demande de crédit supplémentaire prévue aux articles 33 et 34 de la loi.
@@ -265,8 +266,8 @@ dispositions financières.
 Art. 31 Tableaux financiers
 1 Tout projet de loi ou de règlement susceptible d’avoir des conséquences financières doit être accompagné par des tableaux financiers établis par le département concerné
 conformément aux modèles édictés par la direction générale des finances de l’Etat.
-2 Les tableaux indiquent l’ensemble des conséquences financières du projet de loi ou de règlement. Les départements sont responsables de l’évaluation des éléments financiers
 
+2 Les tableaux indiquent l’ensemble des conséquences financières du projet de loi ou de règlement. Les départements sont responsables de l’évaluation des éléments financiers
 figurant dans ces tableaux.
 
 Chapitre VII Systèmes de contrôle interne
@@ -360,8 +361,8 @@ d) de la communication à la direction générale des finances de l’Etat et au
 d’information et de communication susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
 e) de l’inventaire des actifs corporels et incorporels des systèmes d’information et de communication;
 f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
-g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
 
+g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
 2 Pour le surplus, la direction générale des systèmes d’information exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes
 d’information et de communication, du 26 juin 2013.
 Art. 42 Départements et autres entités
@@ -456,8 +457,8 @@ H02 Sécurité publique
 H05 Admission à la circulation routière et à la navigation
 H06 Exécution des poursuites et faillites
 H07 Privation de liberté et mesures d’encadrement
-H09 Sécurité civile et armée
 
+H09 Sécurité civile et armée
 I Justice
 I01 Pouvoir judiciaire
 J Mobilité
@@ -515,12 +516,15 @@ Entrée en vigueur
 20.05.2015
 29.06.2016
 31.05.2017
+17.01.2018
 
 27.05.2015
 01.01.2016
 07.06.2017
+24.01.2018
 
 Modifications :
 1. n.t. : 22/1
 2. n. : 1°cons., 27A; n.t. : 25/1, 25/3
 3. n.t. : 22/3
+4. n. : (d. : 21/2b >> 21/2c) 21/2b
