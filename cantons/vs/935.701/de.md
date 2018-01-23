@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.701"
 title: "Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren"
 lang: "de"
-version: "2006-04-28"
-source: "https://www.lexfind.ch/tolv/97061/de"
+version: "2018-01-24"
+source: "https://www.lexfind.ch/tolv/97062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19100"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ gestellten Fonds, um den Betroffenen von
 nicht versicherbaren Schäden, hervorgerufen
 durch die Naturgewalten, eine Hilfe zu
 gewähren
-vom 23.07.1980 (Stand 28.04.2006)
+vom 23.07.1980 (Stand 24.01.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Postulat vom 7. Februar 1979, hinterlegt von Herrn Grossrat Albin Weger und Konsorten, betreffend die Schaffung eines kantonalen
@@ -75,14 +75,11 @@ finanziert, so sind die folgenden zusätzlichen Bedingungen und Modalitäten
 anwendbar: *
 3
 
-a)
+a) * die Hilfe ist pro Geschädigten im Maximum auf 150'000 Franken begrenzt;
 b)
+iIn Berücksichtigung der Gesamtheit aller Hilfen muss der Geschädigte mindestens zehn Prozent des Schadens selber tragen.
 
 2
-
-die Hilfe ist pro Geschädigten auf 15 Prozent des Schadens und im
-Maximum auf 150'000 Franken begrenzt;
-iIn Berücksichtigung der Gesamtheit aller Hilfen muss der Geschädigte mindestens zehn Prozent des Schadens selber tragen.
 
 935.701
 Art. 4
@@ -123,20 +120,24 @@ Erstfassung
 08.03.2006
 08.03.2006
 08.03.2006
+31.01.2018
 
 28.04.2006
 28.04.2006
 28.04.2006
 28.04.2006
+24.01.2018
 
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 4 Abs. 1
+Art. 3 Abs. 3, a)
 
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 4
@@ -148,6 +149,7 @@ BO/Abl. 17/2006
 BO/Abl. 17/2006
 BO/Abl. 17/2006
 BO/Abl. 17/2006
+BO/Abl. 6/2018
 
 935.701
 
@@ -167,21 +169,25 @@ Erstfassung
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 3
+Art. 3 Abs. 3, a)
 Art. 4 Abs. 1
 
 08.03.2006
 08.03.2006
 08.03.2006
+31.01.2018
 08.03.2006
 
 28.04.2006
 28.04.2006
 28.04.2006
+24.01.2018
 28.04.2006
 
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 Quelle Publikation
@@ -190,6 +196,7 @@ RO/AGS 1980 f 279 | d
 BO/Abl. 17/2006
 BO/Abl. 17/2006
 BO/Abl. 17/2006
+BO/Abl. 6/2018
 BO/Abl. 17/2006
 
 5
