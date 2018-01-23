@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/532/6"
 title: "Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth"
 lang: "de"
-version: "1989-06-28"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/532/6/versions/1228/show_as_json"
+version: "2018-01-24"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/532/6/versions/2005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6724"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ VII B/532/6
 
 Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth
 
-Vom 06.11.1946 (Stand 28.06.1989)
+Vom 06.11.1946 (Stand 24.01.2018)
 
 (Erlassen vom Landrat am 6. November 1946)
 
 ###### Art. 1 Erteilung der Konzession und des Enteignungsrechtes
 
-<sup>1</sup> Der Landrat des Kantons Glarus erteilt hiermit den NOK, im Folgenden mit Konzessionär bezeichnet, die Konzession für die Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze Uri bis zur Wasserrückgabe in die Linth, oberhalb der Wuhrtanne der Fabrik Bebié & Co. in Linthal, ca. Kote 670 m ü. M., zum Zwecke der Kraftgewinnung gemäss Planvorlage und technischem Bericht Nr. 3571 der NOK vom 31. Januar 1945.
+<sup>1</sup> Der Landrat des Kantons Glarus erteilt hiermit den NOK[^1], im Folgenden mit Konzessionär bezeichnet, die Konzession für die Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze Uri bis zur Wasserrückgabe in die Linth, oberhalb der Wuhrtanne der Fabrik Bebié & Co. in Linthal, ca. Kote 670 m ü. M., zum Zwecke der Kraftgewinnung gemäss Planvorlage und technischem Bericht Nr. 3571 der NOK vom 31. Januar 1945. \*
 
 <sup>2</sup> Dem Konzessionär werden die hiezu erforderlichen Enteignungsrechte nach Massgabe der hierfür geltenden Gesetzgebung erteilt.
 
@@ -70,7 +70,7 @@ Vom 06.11.1946 (Stand 28.06.1989)
 
 ###### Art. 9 Konzessionsgebühr
 
-<sup>1</sup> Der Konzessionär hat dem Kanton Glarus eine Konzessionsgebühr gemäss Artikel 176a des kantonalen Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^1] zu entrichten.
+<sup>1</sup> Der Konzessionär hat dem Kanton Glarus eine Konzessionsgebühr gemäss Artikel 176a des kantonalen Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^2] zu entrichten.
 
 ###### Art. 10 Steuerpflicht
 
@@ -122,7 +122,7 @@ Vom 06.11.1946 (Stand 28.06.1989)
 
 ###### Art. 19 \* Streitigkeiten
 
-<sup>1</sup> Streitigkeiten zwischen dem Kanton und dem Konzessionär über die aus dem Konzessionsverhältnis entspringenden Rechte und Pflichten werden, soweit in der vorliegenden Konzession nichts anderes bestimmt ist, in erster Instanz vom Verwaltungsgericht der Kantons Glarus und in zweiter Instanz vom Bundesgericht entschieden (Art. 71 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte). Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^2].
+<sup>1</sup> Streitigkeiten zwischen dem Kanton und dem Konzessionär über die aus dem Konzessionsverhältnis entspringenden Rechte und Pflichten werden, soweit in der vorliegenden Konzession nichts anderes bestimmt ist, in erster Instanz vom Verwaltungsgericht der Kantons Glarus und in zweiter Instanz vom Bundesgericht entschieden (Art. 71 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte). Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^3].
 
 <sup>2</sup> Über Streitigkeiten zwischen dem Konzessionär und anderen Nutzungsberechtigten in Bezug auf den Umfang der Nutzungsrechte entscheiden die ordentlichen Gerichte.
 
@@ -161,16 +161,19 @@ N 11 651
 | 28.06.1989 | 28.06.1989 | Art. 15 | totalrevidiert | SBE IV/1 113 |
 | 28.06.1989 | 28.06.1989 | Art. 19 | totalrevidiert | SBE IV/1 113 |
 | 28.06.1989 | 28.06.1989 | Art. 22 Abs. 2 | geändert | SBE IV/1 113 |
+| 24.01.2018 | 24.01.2018 | Art. 1 Abs. 1 | geändert | SBE 2018 03 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.11.1946 | 06.11.1946 | Erstfassung | N 11 651 |
+| Art. 1 Abs. 1 | 24.01.2018 | 24.01.2018 | geändert | SBE 2018 03 |
 | Art. 11 Abs. 1 | 28.06.1989 | 28.06.1989 | geändert | SBE IV/1 113 |
 | Art. 15 | 28.06.1989 | 28.06.1989 | totalrevidiert | SBE IV/1 113 |
 | Art. 19 | 28.06.1989 | 28.06.1989 | totalrevidiert | SBE IV/1 113 |
 | Art. 22 Abs. 2 | 28.06.1989 | 28.06.1989 | geändert | SBE IV/1 113 |
 
-[^1]: GS III B/1/1
-[^2]: GS III G/1
+[^1]: Neu: Kraftwerk Fätschbach AG (B LR 24. Januar 2018)
+[^2]: GS III B/1/1
+[^3]: GS III G/1
