@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2018-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180120-fr-pdf-a.pdf"
+version: "2018-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains États
 membres de l’Union européenne
-du 18 décembre 2017 (Etat le 20 janvier 2018)
+du 18 décembre 2017 (Etat le 26 janvier 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -233,19 +233,21 @@ Estonie
 Lettonie
 Lituanie
 Pologne
-République tchèque
 13
 
 4
 
 Nouvelle teneur selon le ch. II de l’O de l’OSAV du 28 déc. 2017 (RO 2017 7793). Mise
-à jour selon le ch. II de l’O de l’OSAV du 11 janv. 2018 (RO 2018 45) et le ch. I de l’O
-de l’OSAV du 18 janv. 2018, in vigueur depuis le 20 janv. 2018 (RO 2018 87).
+à jour selon le ch. II de l’O de l’OSAV du 11 janv. 2018 (RO 2018 45), le ch. I des O de
+l’OSAV du 18 janv. 2018 (RO 2018 87) et du 24 janv. 2018, in vigueur depuis le
+26 janv. 2018 (RO 2018 271).
 
 Mesures destinées à prévenir l’introduction de la peste porcine africaine
 présente dans certains États membres de l’UE. O de l’OSAV
 
 916.443.107
+
+République tchèque
 
 États membres dont certaines zones sont réglementées dans la partie II
 Des zones réglementées dans la partie II de l’annexe de la décision d’exécution
@@ -287,8 +289,6 @@ Décision d’exécution (UE) 2018/11 de la Commission du
 contre la peste porcine africaine en Pologne, version du JO L 3 du
 6.1.2018, p. 24.
 
-Des zones infectées ont été délimitées dans l’État membre de l’UE suivant:
-Pologne
 14
 
 Voir note de bas de page relative à l’art. 2, let. b.
@@ -297,9 +297,12 @@ Voir note de bas de page relative à l’art. 2, let. b.
 
 916.443.107
 
-3
-
 Production agricole
+
+Des zones infectées ont été délimitées dans l’État membre de l’UE suivant:
+Pologne
+
+3
 
 Zones de protection et zones de surveillance
 
@@ -311,12 +314,12 @@ Acte de l’UE
 Titre et date de publication de l’acte et dates de publication des actes modificateurs
 
 Décision d’exécution
-(UE) 2018/60
+(UE) 2018/86
 
-Décision d’exécution (UE) 2018/60 de la Commission du 12 janvier
-2018 concernant certaines mesures provisoires de protection contre la
-peste porcine africaine en Roumanie, version du JO L 10
-du 13.1.2018, p. 20.
+Décision d’exécution (UE) 2018/86 de la Commission du
+19 janvier 2018 concernant certaines mesures de protection contre
+la peste porcine africaine en Roumanie, version du JO L 16
+du 20.1.2018, p. 13.
 
 Des zones de protection et de surveillance ont été délimitées dans l’État membre de
 l’UE suivant:
