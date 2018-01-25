@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180120-it-pdf-a.pdf"
+version: "2018-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per prevenire l’introduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 18 dicembre 2017 (Stato 20 gennaio 2018)
+del 18 dicembre 2017 (Stato 26 gennaio 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -233,8 +233,9 @@ Cechia
 4
 
 Nuovo testo giusta il n. II dell’O dell’USAV del 28 dic. 2017 (RU 2017 7793).
-Aggiornato dal n. II dell’O dell’USAV dell’11 gen. 2018 (RU 2018 45) e dal n. I dell’O
-dell’USAV del 18 gen. 2018, in vigore dal 20 gen. 2018 (RU 2018 87).
+Aggiornato dal n. II dell’O dell’USAV dell’11 gen. 2018 (RU 2018 45), dai n. I delle O
+dell’USAV del 18 gen. 2018 (RU 2018 87) e del 24 gen. 2018, in vigore dal 26 gen. 2018
+(RU 2018 271).
 
 Provvedimenti per prevenire l’introduzione della peste suina africana
 da taluni Stati membri dell’UE. O dell’USA
@@ -301,19 +302,19 @@ Produzione agricola
 
 Zone di protezione e zone di sorveglianza
 
-Gli Stati membri dell’UE e le zone di protezione e zone di sorveglianza secondo la
-direttiva 2002/60/CE15 ubicate al di fuori delle zone di cui al numero 1 sono stabiliti
-nella seguente decisione di esecuzione:
+Gli Stati membri dell’UE nonché le zone di protezione e le zone di sorveglianza
+secondo la direttiva 2002/60/CE15 ubicate al di fuori delle zone di cui al numero 1
+sono stabiliti nella seguente decisione di esecuzione:
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione (UE) 2018/60 della Commissione, del
-(UE) 2018/60
-12 gennaio 2018, relativa ad alcuni provvedimenti cautelari contro
-la peste suina africana in Romania, versione della GU L 10 del
-13.1.2018, pag. 20.
+Decisione di esecuzione Decisione di esecuzione (UE) 2018/86 della Commissione, del
+(UE) 2018/86
+19 gennaio 2018, relativa ad alcuni provvedimenti cautelari contro
+la peste suina africana in Romania, versione della GU L 16 del
+20.1.2018, pag. 13.
 
 Nel seguente Stato membro dell’UE sono state stabilite zone di protezione e zone di
 sorveglianza:
@@ -323,4 +324,4 @@ Romania
 
 6
 
-Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
+Cfr. nota a piè di pagina relativa all’art. 2 lett. b

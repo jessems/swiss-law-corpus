@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2018-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180120-de-pdf-a.pdf"
+version: "2018-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 18. Dezember 2017 (Stand am 20. Januar 2018)
+vom 18. Dezember 2017 (Stand am 26. Januar 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -230,8 +230,9 @@ Lettland
 4
 
 Fassung gemäss Ziff. II der V des BLV vom 28. Dez. 2017 (AS 2017 7793). Bereinigt
-gemäss Ziff. II der V des BLV vom 11. Jan. 2018 (AS 2018 45) und Ziff. I der V des
-BLV vom 18. Jan. 2018, in Kraft seit 20. Jan. 2018 (AS 2018 87).
+gemäss Ziff. II der V des BLV vom 11. Jan. 2018 (AS 2018 45), Ziff. I der V des BLV
+vom 18. Jan. 2018 (AS 2018 87) und vom 24. Jan. 2018, in Kraft seit 26. Jan. 2018
+(AS 2018 271).
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
@@ -310,13 +311,16 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
 mit Publikationsdaten
 
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2018/60 der Kommission vom
-(EU) 2018/60
-12. Januar 2018 betreffend bestimmte vorläufige Massnahmen
-zum Schutz vor der Afrikanischen Schweinepest in Rumänien,
-Fassung gemäss ABl. L 10 vom 13.1.2018, S. 20.
+Durchführungsbeschluss
+(EU) 2018/86
 
-In folgendem Mitgliedstaat der EU wurden Seuchengebiete festgelegt:
+Durchführungsbeschluss (EU) 2018/86 der Kommission vom
+19. Januar 2018 betreffend bestimmte Massnahmen zum Schutz
+vor der Afrikanischen Schweinepest in Rumänien, Fassung gemäss
+ABl. L 16 vom 20.1.2018, S. 13.
+
+In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
+festgelegt:
 Rumänien
 
 15
