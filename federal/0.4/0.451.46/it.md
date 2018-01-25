@@ -4,12 +4,12 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convenzione del 23 giugno 1979 sulla conservazione delle specie migratrici della fauna selvatica (con. All.)"
 lang: "it"
-version: "2015-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20150208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20150208-it-pdf-a.pdf"
+version: "2018-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20180126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20180126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.451.46
 
@@ -17,11 +17,11 @@ Convenzione
 sulla conservazione delle specie migratrici
 della fauna selvatica
 Conclusa a Bonn il 23 giugno 1979
-Approvata dall’Assemblea federale il 14 dicembre 19942
+Approvata dall’Assemblea federale il 14 dicembre 19941
 Strumento d’adesione depositato dalla Svizzera il 7 aprile 1995
 Entrata in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 8 febbraio 2015)
+(Stato 26 gennaio 2018)
 
 Le Parti contraenti,
 Riconoscendo che la fauna selvatica, nelle sue innumerevoli forme, costituisce un
@@ -43,10 +43,8 @@ atto con soddisfazione nella ventisettesima sessione dell’Assemblea generale d
 Nazioni Unite,
 hanno convenuto quanto segue:
 
-RU 1996 2354; FF 1994 III 841
 1
-Dai testi originali francese e tedesco.
-2
+
 RU 1996 2353
 
 1
@@ -54,7 +52,7 @@ RU 1996 2353
 0.451.46
 Art. 1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Definizioni
 
@@ -179,7 +177,7 @@ Parti constata che:
 
 0.451.46
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 a)
 
@@ -306,7 +304,7 @@ dell’area di ripartizione della specie migratrice della quale trattasi.
 
 0.451.46
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 5. Per quanto possibile ed opportuno ogni Accordo dovrebbe anche prevedere,
 segnatamente:
@@ -439,7 +437,7 @@ permanente istituito nell’ambito di un Accordo;
 
 0.451.46
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 e)
 
@@ -560,7 +558,7 @@ Consiglio scientifico e fornire i servizi necessari a tale svolgimento;
 
 0.451.46
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 b)
 
@@ -684,7 +682,7 @@ degli Stati costieri e di bandiera.
 
 0.451.46
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2. Le disposizioni della presente Convenzione lasciano impregiudicati i diritti e gli
 obblighi contratti da qualsiasi Parte contraente in forza di trattati, convenzioni o
@@ -775,7 +773,7 @@ Nazioni Unite.
 
 0.451.46
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 In fede di che i sottoscritti, debitamente autorizzati a tal fine, hanno firmato la presente Convenzione.
 Fatto a Bonn il 23 giugno 1979.
@@ -787,7 +785,7 @@ Fatto a Bonn il 23 giugno 1979.
 
 Conservazione delle specie migratrici della fauna selvatica. Conv.
 
-Allegato I3
+Allegato I2
 
 Specie migratrici minacciate
 Nota esplicativa
@@ -802,8 +800,11 @@ con l’insieme delle specie migratrici comprese in un taxon superiore o in una
 parte determinata di esso.
 
 2. Altri riferimenti a taxon superiori alle specie sono dati soltanto a titolo d’informazione o a fini di classificazione.
-3. L’abbreviazione di sensu lato «(s. l.)» sta ad indicare che il nome scientifico è
-usato nella sua accezione più ampia.
+3. Salvo indicazione contraria, i taxon inclusi nel presente allegato corrispondono a
+quelli descritti nel riferimento tassonomico e di nomenclatura pertinente adottato
+dalla Conferenza delle Parti come figura nell’Allegato della risoluzione 12.27.
+Un’eventuale divergenza fra il nome tassonomico utilizzato e il riferimento adottato
+pertinente è indicata nelle note a piè di pagina.
 4. Un asterisco (*) posto dopo il nome di una specie significa che tale specie o una
 popolazione distinta di essa o un taxon superiore che la comprende sono incluse
 nell’Allegato II.
@@ -819,8 +820,9 @@ Trichechus senegalensis*
 Primates
 Hominidae
 
+Gorilla beringei3
 Gorilla gorilla
-Gorilla beringei4
+Pan troglodytes*
 
 Chiroptera
 Molossidae
@@ -830,39 +832,42 @@ Tadarida brasiliensis
 Carnivora
 Felidae
 
-Uncia uncia5
+2
+3
+
 Acinonyx jubatus (salvo le popolazioni in Botswana, Namibia
 e Zimbabwe)
-
-Mustelidae
-
-Lontra felina6
-Lontra provocax7
-
-3
-4
-5
-6
+Uncia uncia4
 
 Nuovo testo giusta gli emendamenti delle Conferenze delle Parti del 1997, 1999, 2002,
-2005, 2011 e 2014, in vigore dall’8 feb. 2015 (RU 2016 777).
-Finora inclusa in Gorilla gorilla.
-Designazione anteriore: Panthera uncia.
-Designazione anteriore: Lutra felina.
+2005, 2011, 2014 e 2017, in vigore dal 26 gen. 2018 (RU 2018 1725).
+Finora inclusa in Gorilla gorilla
 
 15
 
 0.451.46
 
+Protezione della natura, del paesaggio e degli animali
+
+Ursidae
+
+Ursus arctos isabellinus (popolazioni in Mongolia e Cina)
+
 Phocidae
 
-Protezione della natura e del paesaggio
-
 Monachus monachus*
+Pusa caspica*
+
+Mustelidae
+
+Lontra felina5
+Lontra provocax6
 
 Perissodactyla
 Equidae
 
+Equus africanus7
+Equus ferus przewalskii8
 Equus grevyi
 
 Artiodactyla
@@ -873,32 +878,60 @@ Vicugna vicugna* (salvo le popolazioni del Perù)
 
 Cervidae
 
-Cervus elaphus yarkandensis8* (popolazioni in Kazakistan,
-Kirghistan, Tagikistan, Turkmenistan, Uzbekistan e
-Afghanistan)
-Cervus elaphus barbarus
 Hippocamelus bisulcus
+Cervus elaphus barbarus
+Cervus elaphus yarkandensis9* (popolazioni in Kazakstan,
+Kirghizistan, Tagikistan, Turkmenistan, Uzbekistan e
+Afghanistan)
 
 Bovidae
 
 Eudorcas rufifrons
-Bos sauveli
-Bos grunniens
-Addax nasomaculatus
 Gazella cuvieri
-Nanger dama9
 Gazella dorcas (soltanto le popolazioni dell’Africa
 nord-occidentale)
 Gazella leptoceros
+Nanger dama10
+Bos grunniens
+Bos sauveli
+Addax nasomaculatus
 Oryx dammah*
 
 Cetacea
 Balaenidae
 
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+
+16
+
 Balaena mysticetus
-Eubalaena glacialis10 (Atlantico Nord)
-Eubalaena japonica11 (Pacifico Nord)
-Eubalaena australis12
+Eubalaena glacialis11 (Atlantico Nord)
+Eubalaena japonica12 (Pacifico Nord)
+Eubalaena australis13
+
+Designazione anteriore: Panthera uncia
+Designazione anteriore: Lutra felina
+Designazione anteriore: Lutra provocax
+Designazione anteriore: Equus asinus (soltanto le popolazioni selvatiche)
+Designazione anteriore: Equus caballus przewalskii
+Designazione anteriore: Cervus elaphus bactrianus
+Designazione anteriore: Gazella dama
+Finora inclusa in Balaena glacialis glacialis
+Finora inclusa in Balaena glacialis glacialis
+Designazione anteriore: Balaena glacialis australis
+
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
+0.451.46
 
 Balaenopteridae
 
@@ -918,26 +951,6 @@ Physeteridae
 
 Physeter macrocephalus*
 
-7
-8
-9
-10
-11
-12
-
-16
-
-Designazione anteriore: Lutra provocax.
-Designazione anteriore: Cervus elaphus bactrianus.
-Designazione anteriore: Gazella dama.
-Finora inclusa in Balaena glacialis glacialis.
-Finora inclusa in Balaena glacialis glacialis.
-Designazione anteriore: Balaena glacialis australis.
-
-Conservazione delle specie migratrici della fauna selvatica. Conv.
-
-0.451.46
-
 Platanistidae
 
 Platanista gangetica gangetica*
@@ -948,7 +961,7 @@ Pontoporia blainvillei*
 
 Ziphiidae
 
-Ziphius cavirostris (soltanto la popolazione del Mediterraneo)
+Ziphius cavirostris (soltanto la sottopopolazione del Mediterraneo)
 
 Aves
 Anseriformes
@@ -956,20 +969,36 @@ Anatidae
 
 Oxyura leucocephala*
 Branta ruficollis*
-Anser cygnoid13*
+Anser cygnoid14*
 Anser erythropus*
 Polysticta stelleri*
 Chloephaga rubidiceps*
 Marmaronetta angustirostris*
 Aythya baeri*
 Aythya nyroca*
-Sibirionetta formosa14*
+Sibirionetta formosa15*
 
 Phoenicopteriformes
 Phoenicopteridae
 
-Phoenicoparrus andinus15*
-Phoenicoparrus jamesi16*
+14
+15
+16
+17
+
+Phoenicoparrus andinus16*
+Phoenicoparrus jamesi17*
+
+Designazione anteriore: Anser cygnoides
+Designazione anteriore: Anas formosa
+Designazione anteriore: Phoenicopterus andinus
+Designazione anteriore: Phoenicopterus jamesi
+
+17
+
+0.451.46
+
+Protezione della natura, del paesaggio e degli animali
 
 Gruiformes
 Rallidae
@@ -978,8 +1007,8 @@ Sarothrura ayresi*
 
 Gruidae
 
-Leucogeranus leucogeranus17
-Antigone vipio18*
+Leucogeranus leucogeranus18*
+Antigone vipio19*
 Grus japonensis*
 Grus monacha*
 Grus nigricollis*
@@ -993,41 +1022,22 @@ nord-occidentale)
 
 Sphenisciformes
 Spheniscidae
-13
-14
-15
-16
-17
-18
 
 Spheniscus humboldti
-
-Designazione anteriore: Anser cygnoides.
-Designazione anteriore: Anas formosa.
-Designazione anteriore: Phoenicopterus andinus.
-Designazione anteriore: Phoenicopterus jamesi.
-Designazione anteriore: Grus leucogeranus.
-Designazione anteriore: Grus vipio.
-
-17
-
-0.451.46
-
-Protezione della natura e del paesaggio
 
 Procellariiformes
 Diomedeidae
 
 Diomedea amsterdamensis
+Phoebastria albatrus20
 
 Procellariidae
 
-Phoebastria albatrus19
 Pterodroma atrata
-Pterodroma sandwichensis20
+Pterodroma sandwichensis21
 Pterodroma phaeopygia
 Pterodroma cahow
-Ardenna creatopus21
+Ardenna creatopus22
 Puffinus mauretanicus
 Pelecanoides garnotii
 
@@ -1048,16 +1058,39 @@ Gorsachius goisagi
 Ardeola idae*
 Egretta eulophotes
 
+18
+19
+20
+21
+22
+
+18
+
+Designazione anteriore: Grus leucogeranus
+Designazione anteriore: Grus vipio
+Designazione anteriore: Diomedea albatrus
+Finora inclusa in Pterodroma phaeopygia (s.l.)
+Designazione anteriore: Puffinus creatopus
+
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
 Pelecanidae
+
+0.451.46
 
 Pelecanus crispus*
 Pelecanus onocrotalus* (soltanto le popolazioni del
 Paleartico)
 
+Suliformes
+Fregatidae
+
+Fregata andrewsi
+
 Charadriiformes
 Charadriidae
 
-Vanellus gregarius22*
+Vanellus gregarius23*
 
 Scolopacidae
 
@@ -1067,56 +1100,67 @@ Numenius tenuirostris*
 Numenius madagascariensis*
 Calidris tenuirostris*
 Calidris canutus rufa*
-Calidris pygmaea23*
-Calidris subruficollis24*
+Calidris pygmaea24*
+Calidris subruficollis25*
 Calidris pusilla*
 Tringa guttifer*
 
-19
-20
-21
-22
-23
-24
-
-18
-
-Designazione anteriore: Diomedea albatrus.
-Finora inclusa in Pterodroma phaeopygia (s.l.).
-Designazione anteriore: Puffinus creatopus.
-Designazione anteriore: Chettusia gregaria.
-Designazione anteriore: Eurynorhynchus pygmeus.
-Designazione anteriore: Tryngites subruficollis.
-
-Conservazione delle specie migratrici della fauna selvatica. Conv.
-
 Laridae
 
-Saundersilarus saundersi25
+Saundersilarus saundersi26
 Larus relictus
 Larus leucophthalmus*
 Larus audouinii*
 Larus atlanticus
-Sternula lorata26
-Thalasseus bernsteini27
+Sternula lorata27
+Thalasseus bernsteini28
 
 Alcidae
 
 Synthliboramphus wumizusume
 
-0.451.46
-
 Accipitriformes
 Accipitridae
 
+23
+24
+25
+26
+27
+28
+
 Neophron percnopterus*
-Clanga clanga28*
-Aquila adalberti29*
+Sarcogyps calvus*
+Trigonoceps occipitalis*
+Necrosyrtes monachus*
+Gyps bengalensis*
+Gyps africanus*
+Gyps indicus*
+Gyps tenuirostris*
+Gyps coprotheres*
+Gyps rueppelli*
+
+Designazione anteriore: Chettusia gregaria
+Designazione anteriore: Eurynorhynchus pygmeus
+Designazione anteriore: Tryngites subruficollis
+Designazione anteriore: Larus saundersi
+Designazione anteriore: Sterna lorata
+Designazione anteriore: Sterna bernsteini
+
+19
+
+0.451.46
+
+Protezione della natura, del paesaggio e degli animali
+
+Torgos tracheliotos*
+Clanga clanga29*
+Aquila nipalensis*
+Aquila adalberti30*
 Aquila heliaca*
 Haliaeetus leucoryphus*
 Haliaeetus albicilla*
 Haliaeetus pelagicus*
-
 Coraciiformes
 Coraciidae
 
@@ -1132,65 +1176,74 @@ Falco cherrug* (salvo le popolazioni della Mongolia)
 Psittaciformes
 Psittacidae
 
-Brotogeris pyrrhoptera30
+Brotogeris pyrrhoptera31
 
 Passeriformes
 Tyrannidae
 
-Alectrurus risora*
 Alectrurus tricolor*
+Alectrurus risora*
+
+Acrocephalidae
+
+Acrocephalus sorghophilus*
+Acrocephalus paludicola*
+Acrocephalus griseldis*
 
 Hirundinidae
 
 Hirundo atrocaerulea*
 
-Muscicapidae
+Turdidae
 
-Acrocephalus griseldis*
-Acrocephalus paludicola*
-Acrocephalus sorghophilus*
-Zoothera guttata*
-
-25
-26
-27
-28
-29
-30
-
-Designazione anteriore: Larus saundersi.
-Designazione anteriore: Sterna lorata.
-Designazione anteriore: Sterna bernsteini.
-Designazione anteriore: Aquila clanga.
-Finora inclusa in Aquila heliaca (s.l.).
-Designazione anteriore: Brotogeris pyrrhopterus.
-
-19
-
-0.451.46
-
-Protezione della natura e del paesaggio
-
-Emberizidae
-
-Emberiza aureola
-Sporophila zelichi*
-Sporophila cinnamomea*
-Sporophila hypochroma*
-Sporophila palustris*
-
-Parulidae
-
-Dendroica kirtlandii
-Dendroica cerulea
-
-Icteridae
-
-Agelaius flavus*
+Geokichla guttata32*
 
 Fringillidae
 
 Serinus syriacus
+
+Emberizidae
+
+Emberiza aureola
+
+Icteridae
+
+Xanthopsar flavus33*
+
+Parulidae
+
+Setophaga kirtlandii34
+Setophaga cerulea35
+
+Thraupidae
+
+Sporophila hypochroma*
+Sporophila cinnamomea*
+Sporophila palustris36*
+
+29
+30
+31
+32
+33
+34
+35
+36
+
+20
+
+Designazione anteriore: Aquila clanga
+Finora inclusa in Aquila heliaca (s.l.)
+Designazione anteriore: Brotogeris pyrrhopterus
+Designazione anteriore: Zoothera guttata
+Designazione anteriore: Agelaius flavus
+Designazione anteriore: Dendroica kirtlandii
+Designazione anteriore: Dendroica cerulea
+Include Sporophila zelichi
+
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
+0.451.46
 
 Reptilia
 Testudinata
@@ -1218,6 +1271,11 @@ Gavialis gangeticus
 
 Pisces
 Elasmobranchii
+Orectolobiformes
+Rhinocodontidae
+
+Rhincodon typus*
+
 Lamniformes
 Lamnidae
 
@@ -1227,32 +1285,41 @@ Cetorhinidae
 
 Cetorhinus maximus*
 
-Pristiformes
+Squatiniformes
+Squatinidae
+
+Squatina squatina*
+
+Rhinopristiformes
+Rhinobatidae
+
+Rhinobatos rhinobatos* (popolazione del Mediterraneo)
+
 Pristidae
-
-31
-
-20
 
 Anoxapristis cuspidata*
 Pristis clavata*
 Pristis pectinata*
 Pristis zijsron*
-Pristis pristis31*
+Pristis pristis37*
 
-Include Pristis microdon.
+37
 
-Conservazione delle specie migratrici della fauna selvatica. Conv.
+Include Pristis microdon
+
+21
 
 0.451.46
 
+Protezione della natura, del paesaggio e degli animali
+
 Myliobatiformes
-Myliobatidae
+Mobulidae
 
 Manta alfredi*
 Manta birostris*
-Mobula mobular32*
-Mobula japanica33*
+Mobula mobular38*
+Mobula japanica39*
 Mobula thurstoni*
 Mobula tarapacana*
 Mobula eregoodootenkee*
@@ -1270,21 +1337,20 @@ Acipenser sturio*
 Siluriformes
 Schilbeidae
 
-32
-33
+38
+39
+
+22
 
 Pangasianodon gigas
 
-Include Mobula diabolus.
-Include Mobula rancureli.
+Include Mobula diabolus
+Include Mobula rancureli
 
-21
+Conservazione delle specie migratrici della fauna selvatica. Conv.
 
 0.451.46
-
-Protezione della natura e del paesaggio
-
-Allegato II34
+Allegato II40
 
 Specie migratrici oggetto di Accordi
 Nota esplicativa
@@ -1304,8 +1370,11 @@ notevoli vantaggi dalla conclusione di Accordi.
 2. L’abbreviazione «spp.» dopo il nome di una famiglia o di un genere sta ad indicare tutte le specie migratrici appartenenti alla famiglia o al genere di cui trattasi.
 3. Altri riferimenti a taxon superiori alle specie vengono dati soltanto a titolo
 d’informazione o a fini di classificazione.
-4. L’abbreviazione «(s. l.)» sta ad indicare che il nome scientifico è usato nella sua
-accezione più ampia.
+4. Salvo indicazione contraria, i taxon inclusi nel presente allegato corrispondono a
+quelli descritti nel referimento tassonomico e di nomenclatura pertinente adottato
+dalla Conferenza delle Parti come figura nell’Allegato della risoluzione 12.27.
+Un’eventuale divergenza fra il nome tassonomico utilizzato e il riferimento adottato
+pertinente è indicata nelle note a piè di pagina.
 5. Un asterisco (*) posto dopo il nome di una specie o di un taxon superiore indica
 che tale specie o una distinta popolazione di essa ovvero una o più specie comprese
 nel taxon superiore sono incluse nell’Allegato I.
@@ -1315,7 +1384,7 @@ Proboscidea
 Elephantidae
 
 Loxodonta africana
-Loxodonta cyclotis35
+Loxodonta cyclotis41
 
 Sirenia
 Dugongidae
@@ -1324,9 +1393,27 @@ Dugong dugon
 
 Trichechidae
 
+Trichechus inunguis
 Trichechus manatus* (popolazioni tra l’Honduras e Panama)
 Trichechus senegalensis*
-Trichechus inunguis
+
+40
+41
+
+Nuovo testo giusta gli emendamenti delle Conferenze delle Parti del 1997, 1999, 2002,
+2005, 2011, 2014 e 2017, in vigore dal 26 gen. 2018 (RU 2018 1725).
+Finora inclusa in Loxodonta africana
+
+23
+
+0.451.46
+
+Protezione della natura, del paesaggio e degli animali
+
+Primates
+Hominidae
+
+Pan troglodytes*
 
 Chiroptera
 Pteropodidae
@@ -1337,36 +1424,32 @@ Rhinolophidae
 
 R. spp. (soltanto le popolazioni europee)
 
-34
-35
-
-22
-
-Nuovo testo giusta gli emendamenti delle Conferenze delle Parti del 1997, 1999, 2002,
-2005, 2011 e 2014, in vigore dall’8 feb. 2015 (RU 2016 777).
-Finora inclusa in Loxodonta africana.
-
-Conservazione delle specie migratrici della fauna selvatica. Conv.
-
-0.451.46
-
 Molossidae
 
+Otomops madagascariensis42
 Otomops martiensseni (soltanto le popolazioni africane)
-Otomops madagascariensis36
+Tadarida insignis43
+Tadarida latouchei44
 Tadarida teniotis
-Tadarida insignis37
-Tadarida latouchei38
 
 Vespertilionidae
 
 V. spp. (soltanto le popolazioni europee)
+Lasiurus blossevillii
+Lasiurus borealis
+Lasiurus cinereus
+Lasiurus ega
+Miniopterus majori45
+Miniopterus natalensis46 (soltanto le popolazioni africane)
 Miniopterus schreibersii (soltanto le popolazioni africane ed
 europee)
-Miniopterus majori39
-Miniopterus natalensis40 (soltanto le popolazioni africane)
 
 Carnivora
+Felidae
+
+Panthera leo
+Panthera pardus
+
 Canidae
 
 Lycaon pictus
@@ -1382,16 +1465,37 @@ Otaria flavescens
 
 Phocidae
 
-Phoca vitulina (soltanto le popolazioni del Baltico e del mare
-di Wadden)
 Halichoerus grypus (soltanto le popolazioni del Baltico)
 Monachus monachus*
+Phoca vitulina (soltanto le popolazioni del Baltico e del mare
+di Wadden)
+Pusa caspica*
 
 Perissodactyla
 Equidae
 
-Equus hemionus41
-Equus kiang42
+42
+43
+44
+45
+46
+47
+
+24
+
+Equus hemionus47
+Equus kiang48
+
+Finora inclusa in Otomops martiensseni
+Finora inclusa in Tadarida teniotis
+Finora inclusa in Tadarida teniotis
+Finora inclusa in Miniopterus schreibersii
+Finora inclusa in Miniopterus schreibersii
+Include Equus onager
+
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
+0.451.46
 
 Artiodactyla
 Camelidae
@@ -1400,45 +1504,25 @@ Vicugna vicugna*
 
 Cervidae
 
-Cervus elaphus yarkandensis43* (popolazioni in Kazakistan,
-Kirghistan, Tagikistan, Turkmenistan, Uzbekistan e
+Cervus elaphus yarkandensis49* (popolazioni in Kazakstan,
+Kirghizistan, Tagikistan, Turkmenistan, Uzbekistan e
 Afghanistan)
 
-36
-37
-38
-39
-40
-41
-42
-43
+Giraffidae
 
-Finora inclusa in Otomops martiensseni.
-Finora inclusa in Tadarida teniotis.
-Finora inclusa in Tadarida teniotis.
-Finora inclusa in Miniopterus schreibersii.
-Finora inclusa in Miniopterus schreibersii.
-Include Equus onager.
-Finora inclusa in Equus hemionus (s.l.).
-Designazione anteriore: Cervus elaphus bactrianus.
-
-23
-
-0.451.46
+Giraffa camelopardalis
 
 Bovidae
 
-Protezione della natura e del paesaggio
-
-Oryx dammah*
+Gazella erlangeri50
 Gazella gazella (soltanto le popolazioni asiatiche)
-Gazella erlangeri44
 Gazella subgutturosa
 Procapra gutturosa
-Saiga tatarica45
-Saiga borealis46
+Saiga borealis51
+Saiga tatarica52
 Ammotragus lervia
 Ovis ammon
+Oryx dammah*
 Kobus kob leucotis
 
 Cetacea
@@ -1447,7 +1531,7 @@ Balaenopteridae
 Balaenoptera bonaerensis
 Balaenoptera edeni
 Balaenoptera borealis*
-Balaenoptera omurai47
+Balaenoptera omurai53
 Balaenoptera physalus*
 
 Neobalaenidae
@@ -1459,7 +1543,7 @@ Delphinidae
 Sousa chinensis
 Sousa teuszii*
 Sotalia fluviatilis
-Sotalia guianensis48
+Sotalia guianensis54
 Lagenorhynchus albirostris (soltanto le popolazioni del mare
 del Nord e del Baltico)
 Lagenorhynchus acutus (soltanto le popolazioni del mare
@@ -1469,6 +1553,29 @@ Lagenorhynchus australis
 Grampus griseus (soltanto le popolazioni del mare del Nord,
 del Baltico e del Mediterraneo)
 Tursiops aduncus (popolazioni del mare degli Arafura /
+
+48
+49
+50
+51
+52
+53
+54
+
+Finora inclusa in Equus hemionus (s.l.)
+Designazione anteriore: Cervus elaphus bactrianus
+Finora inclusa in Gazella gazella
+Finora inclusa in Saiga tatarica, sensu Wilson & Reeder 1993
+Finora inclusa in Saiga tatarica, sensu Wilson & Reeder 1993
+Finora inclusa in Balaenoptera edeni
+Finora inclusa in Sotalia fluviatilis
+
+25
+
+0.451.46
+
+Protezione della natura, del paesaggio e degli animali
+
 di Timor)
 Tursiops truncatus* (popolazioni del mare del Nord,
 del Baltico, del Mediterraneo e del mar Nero)
@@ -1479,38 +1586,19 @@ del Pacifico orientale e dell’Asia sud-orientale)
 Stenella coeruleoalba (popolazioni delle regioni tropicali
 del Pacifico orientale e del Mediterraneo)
 Stenella clymene (popolazione dell’Africa occidentale)
-
-44
-45
-46
-47
-48
-
-24
-
-Finora inclusa in Gazella gazella.
-Finora inclusa in Saiga tatarica, sensu Wilson & Reeder 1993.
-Finora inclusa in Saiga tatarica, sensu Wilson & Reeder 1993.
-Finora inclusa in Balaenoptera edeni.
-Finora inclusa in Sotalia fluviatilis.
-
-Conservazione delle specie migratrici della fauna selvatica. Conv.
-
-0.451.46
-
 Delphinus delphis* (popolazioni del mare del Nord e
 del Baltico, del Mediterraneo, del mar Nero e delle regioni
 tropicali del Pacifico orientale)
 Lagenodelphis hosei (popolazioni dell’Asia sud-orientale)
 Orcaella brevirostris*
-Orcaella heinsohni49
+Orcaella heinsohni55
 Cephalorhynchus commersonii (popolazione dell’America
 del Sud)
 Cephalorhynchus eutropia
 Cephalorhynchus heavisidii
 Orcinus orca
 Globicephala melas (soltanto le popolazioni del mare
-del Nord e del Baltico)
+del Nord e del Baltico)56
 Monodontidae
 
 Delphinapterus leucas
@@ -1524,7 +1612,7 @@ Nero e della parte occidentale dell’Africa settentrionale)
 Phocoena spinipinnis
 Phocoena dioptrica
 Neophocaena phocaenoides
-Neophocaena asiaeorientalis50
+Neophocaena asiaeorientalis57
 Phocoenoides dalli
 
 Physeteridae
@@ -1533,7 +1621,7 @@ Physeter macrocephalus*
 
 Platanistidae
 
-Platanista gangetica gangetica51*
+Platanista gangetica gangetica58*
 
 Iniidae
 
@@ -1548,6 +1636,22 @@ Ziphiidae
 Berardius bairdii
 Hyperoodon ampullatus
 
+55
+56
+57
+58
+
+26
+
+Finora inclusa in Orcaella brevirostris
+Designazione anteriore: Globicephala melaena
+Finora inclusa in Neophocaena phocaenoides
+Designazione anteriore: Platanista gangetica
+
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
+0.451.46
+
 Aves
 Galliformes
 Phasianidae
@@ -1555,23 +1659,13 @@ Phasianidae
 Coturnix coturnix coturnix
 
 Anseriformes
+Anseranatidae
+
+A. spp.59*
+
 Anatidae
 
-49
-50
-51
-
 A. spp.*
-
-Finora inclusa in Orcaella brevirostris.
-Finora inclusa in Neophocaena phocaenoides.
-Designazione anteriore: Platanista gangetica.
-
-25
-
-0.451.46
-
-Protezione della natura e del paesaggio
 
 Podicipediformes
 Podicipedidae
@@ -1597,57 +1691,57 @@ Sarothrura ayresi*
 Crex crex
 Porzana porzana (popolazioni che si riproducono nel
 Paleartico occidentale)
-Zapornia parva52 (popolazione dell’Eurasia/Africa
+Zapornia parva60 (popolazione dell’Eurasia/Africa
 occidentale)
-Zapornia pusilla intermedia53
-Amauronis marginalis54
+Zapornia pusilla intermedia61
+Amauronis marginalis62
 Fulica atra atra (popolazioni del Mediterraneo e del mar
 Nero)
 
 Gruidae
 
-Leucogeranus leucogeranus55*
-Antigone spp.56*
-Bugeranus carunculatus57
-Anthropoides spp.58
+Leucogeranus leucogeranus63*
+Antigone spp.64*
+Bugeranus carunculatus65
+Anthropoides spp.66
 Grus spp.*
 
-Otifidormes
-Otididae
-
-52
-53
-54
-55
-56
-57
-58
 59
+60
+61
+62
+63
+64
+65
+66
 
-26
+Finora inclusa in Anatidae
+Designazione anteriore: Porzana parva parva
+Designazione anteriore: Porzana pusilla intermedia
+Designazione anteriore: Aenigmatolimnas marginalis
+Finora inclusa in Grus spp
+Finora inclusa in Grus spp
+Finora inclusa in Grus spp
+Finora inclusa in Grus spp
 
-Otis tarda*
-Chlamydotis macqueenii59
-
-Designazione anteriore: Porzana parva parva.
-Designazione anteriore: Porzana pusilla intermedia.
-Designazione anteriore: Aenigmatolimnas marginalis.
-Finora inclusa in Grus spp.
-Finora inclusa in Grus spp.
-Finora inclusa in Grus spp.
-Finora inclusa in Grus spp.
-Finora inclusa in Chlamydotis undulata.
-
-Conservazione delle specie migratrici della fauna selvatica. Conv.
+27
 
 0.451.46
+
+Protezione della natura, del paesaggio e degli animali
+
+Otidiformes
+Otididae
+
+Otis tarda*
+Chlamydotis macqueenii67
 
 Gaviiformes
 Gavidae
 
 Gavia stellata (popolazioni del Paleartico occidentale)
-Gavia arctica arctica60
-Gavia immer61 (popolazione dell’Europa nord-occidentale)
+Gavia arctica arctica68
+Gavia immer69 (popolazione dell’Europa nord-occidentale)
 Gavia adamsii (popolazione del Paleartico occidentale)
 
 Sphenisciformes
@@ -1658,13 +1752,6 @@ Spheniscus demersus
 Procellariiformes
 Diomedeidae
 
-60
-61
-62
-63
-64
-65
-66
 67
 68
 69
@@ -1676,60 +1763,63 @@ Diomedeidae
 75
 76
 77
+78
+79
+80
+81
+82
 
-Diomedea sanfordi62
+28
+
+Diomedea sanfordi70
 Diomedea epomophora
 Diomedea exulans
-Diomedea antipodensis63
-Diomedea dabbenena64
+Diomedea antipodensis71
+Diomedea dabbenena72
 Phoebetria fusca
 Phoebetria palpebrata
-Phoebastria irrorata65
-Phoebastria nigripes66
-Phoebastria immutabilis67
-Thalassarche chlororhynchos68
-Thalassarche carteri69
-Thalassarche chrysostoma70
-Thalassarche melanophris71
-Thalassarche impavida72
-Thalassarche bulleri73
-Thalassarche cauta74
-Thalassarche steadi75
-Thalassarche eremita76
-Thalassarche salvini77
+Phoebastria irrorata73
+Phoebastria nigripes74
+Phoebastria immutabilis75
+Thalassarche chlororhynchos76
+Thalassarche carteri77
+Thalassarche chrysostoma78
+Thalassarche melanophris79
+Thalassarche impavida80
+Thalassarche bulleri81
+Thalassarche cauta82
 
-Include Gavia arctica suschkini.
-Designazione anteriore: Gavia immer immer.
-Finora inclusa in Diomedea epomophora.
-Finora inclusa in Diomedea exulans.
-Finora inclusa in Diomedea exulans.
-Designazione anteriore: Diomedea irrorata.
-Designazione anteriore: Diomedea nigripes.
-Designazione anteriore: Diomeda immutabilis.
-Designazione anteriore: Diomedea chlororhynchos.
-Finora inclusa in Diomedea chlororhynchos.
-Designazione anteriore: Diomedea chrysostoma.
-Designazione anteriore: Diomedea melanophris.
-Finora inclusa in Diomedea melanophris.
-Designazione anteriore: Diomedea bulleri.
-Designazione anteriore: Diomedea cauta.
-Finora inclusa in Diomedea cauta.
-Finora inclusa in Diomedea cauta.
-Finora inclusa in Diomedea cauta.
+Finora inclusa in Chlamydotis undulata
+Include Gavia arctica suschkini
+Designazione anteriore: Gavia immer immer
+Finora inclusa in Diomedea epomophora
+Finora inclusa in Diomedea exulans
+Finora inclusa in Diomedea exulans
+Designazione anteriore: Diomedea irrorata
+Designazione anteriore: Diomedea nigripes
+Designazione anteriore: Diomeda immutabilis
+Designazione anteriore: Diomedea chlororhynchos
+Finora inclusa in Diomedea chlororhynchos
+Designazione anteriore: Diomedea chrysostoma
+Designazione anteriore: Diomedea melanophris
+Finora inclusa in Diomedea melanophris
+Designazione anteriore: Diomedea bulleri
+Designazione anteriore: Diomedea cauta
 
-27
+Conservazione delle specie migratrici della fauna selvatica. Conv.
 
 0.451.46
 
+Thalassarche steadi83
+Thalassarche eremita84
+Thalassarche salvini85
 Procellariidae
-
-Protezione della natura e del paesaggio
 
 Macronectes halli
 Macronectes giganteus
 Procellaria cinerea
 Procellaria aequinoctialis
-Procellaria conspicillata78
+Procellaria conspicillata86
 Procellaria westlandica
 Procellaria parkinsoni
 
@@ -1738,7 +1828,7 @@ Ciconiidae
 
 Mycteria ibis
 Ciconia nigra
-Ciconia microscelis79
+Ciconia microscelis87
 Ciconia ciconia
 
 Pelecaniformes
@@ -1746,7 +1836,7 @@ Threskiornithidae
 
 Platalea alba (salvo la popolazione del Madagascar)
 Platalea leucorodia
-Threskiornis aethiopicus80 (popolazioni dell’Africa SubSahariana e dell’Asia sud-occidentale [Iran/Iraq])
+Threskiornis aethiopicus88 (popolazioni dell’Africa SubSahariana e dell’Asia sud-occidentale [Iran/Iraq])
 Geronticus eremita*
 Plegadis falcinellus
 
@@ -1761,7 +1851,7 @@ Ardeola idae*
 Ardeola rufiventris
 Ardea purpurea purpurea (popolazioni che si riproducono nel
 Paleartico occidentale)
-Ardea alba alba81 (popolazioni del Paleartico occidentale)
+Ardea alba alba89 (popolazioni del Paleartico occidentale)
 Egretta vinaceigula
 
 Pelecanidae
@@ -1770,35 +1860,46 @@ Pelecanus crispus*
 Pelecanus onocrotalus* (popolazioni del Paleartico
 occidentale)
 
+83
+84
+85
+86
+87
+88
+89
+
+Finora inclusa in Diomedea cauta
+Finora inclusa in Diomedea cauta
+Finora inclusa in Diomedea cauta
+Finora inclusa in Procellaria aequinoctialis
+Designazione anteriore: Ciconia episcopus microscelis
+Designazione anteriore: Threskiornis aethiopicus aethiopicus
+Designazione anteriore: Casmerodius albus albus (popolazioni del Paleartico occidentale)
+
+29
+
+0.451.46
+
+Protezione della natura, del paesaggio e degli animali
+
 Suliformes
 Phalacrocoracidae
 
-78
-79
-80
-81
-82
-
-28
-
-Microcarbo pygmaeus82
+Microcarbo pygmaeus90
 Phalacrocorax nigrogularis
-
-Finora inclusa in Procellaria aequinoctialis.
-Designazione anteriore: Ciconia episcopus microscelis.
-Designazione anteriore: Threskiornis aethiopicus aethiopicus.
-Designazione anteriore: Casmerodius albus albus (popolazioni del Paleartico
-occidentale).
-Designazione anteriore: Phalacrocorax pygmaeus.
-
-Conservazione delle specie migratrici della fauna selvatica. Conv.
-
-0.451.46
 
 Charadriiformes
 Burhinidae
 
-Burhinus oedicnernus
+Burhinus oedicnemus
+
+Haematopodidae
+
+H. spp.91
+
+Ibidorshynchidae
+
+I. spp.92
 
 Recurvirostridae
 
@@ -1810,7 +1911,11 @@ C. spp.*
 
 Scolopacidae
 
-S. spp.83*
+S. spp.93*
+
+Pluvianellidae
+
+P. spp.94
 
 Dromadidae
 
@@ -1824,6 +1929,7 @@ Glareola nuchalis
 
 Laridae
 
+Anous minutus worcesteri
 Rynchops flavirostris
 Larus genei
 Larus ichthyaetus (popolazione dell’Eurasia occidentale e
@@ -1833,12 +1939,40 @@ Larus hemprichii
 Larus leucophthalmus*
 Larus audouinii*
 Larus armenicus
-Sternula albifrons84
-Sternula saundersi85
-Sternula balaenarum86
-Gelochelidon nilotica nilotica87 (popolazione dell’Eurasia
+Sternula albifrons95
+Sternula saundersi96
+Sternula balaenarum97
+Gelochelidon nilotica nilotica98 (popolazione dell’Eurasia
 occidentale e dell’Africa)
-Hydroprogne caspia88 (popolazione dell’Eurasia occidentale e
+
+90
+91
+92
+93
+94
+95
+96
+97
+98
+
+30
+
+Designazione anteriore: Phalacrocorax pygmaeus
+Finora inclusa in Recurvirostridae
+Finora inclusa in Recurvirostridae
+Include la sottofamiglia Phalaropodinae, finora menzionata nella lista come famiglia
+Phalaropodidae
+Finora inclusa in Scolopacidae
+Designazione anteriore: Sterna albifrons
+Designazione anteriore: Sterna saundersi
+Designazione anteriore: Sterna balaenarum
+Designazione anteriore: Sterna nilotica nilotica
+
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
+0.451.46
+
+Hydroprogne caspia99 (popolazione dell’Eurasia occidentale e
 dell’Africa)
 Chlidonias leucopterus (popolazione dell’Eurasia occidentale
 e dell’Africa)
@@ -1848,35 +1982,11 @@ Sterna hirundo hirundo (popolazioni che si riproducono nel
 Paleartico occidentale)
 Sterna repressa
 Sterna paradisaea (popolazioni dell’Atlantico)
-Thalasseus bengalensis89 (popolazioni dell’Afica e dell’Asia
+Thalasseus bengalensis100 (popolazioni dell’Afica e dell’Asia
 sud-occidentale)
-
-83
-84
-85
-86
-87
-88
-89
-
-Include la sottofamiglia Phalaropodinae, finora menzionata nella lista come famiglia
-Phalaropodidae.
-Designazione anteriore: Sterna albifrons.
-Designazione anteriore: Sterna saundersi.
-Designazione anteriore: Sterna balaenarum.
-Designazione anteriore: Sterna nilotica nilotica.
-Designazione anteriore: Sterna caspia.
-Designazione anteriore: Sterna bengalensis.
-
-29
-
-0.451.46
-
-Protezione della natura e del paesaggio
-
-Thalasseus sandvicensis sandvicensis90
-Thalasseus maximus albididorsalis91
-Thalasseus bergii92 (popolazioni dell’Africa e dell’Asia
+Thalasseus sandvicensis sandvicensis101
+Thalasseus maximus albididorsalis102
+Thalasseus bergii103 (popolazioni dell’Africa e dell’Asia
 sud-occidentale)
 Cathartiformes
 Cathartidae
@@ -1912,53 +2022,282 @@ Psittacidae
 Amazona tucumana
 
 Passeriformes
-Muscicapidae
+Tyrannidae
 
-M. (s. l.) spp.93 *
+99
+100
+101
+102
+103
+
+Polystictus pectoralis pectoralis
+Pseudocolopteryx dinelliana
+Alectrurus tricolor*
+Alectrurus risora*
+
+Designazione anteriore: Sterna caspia
+Designazione anteriore: Sterna bengalensis
+Designazione anteriore: Sterna sandvicensis sandvicensis
+Designazione anteriore: Sterna maxima albididorsalis
+Designazione anteriore: Sterna bergii
+
+31
+
+0.451.46
+
+Protezione della natura, del paesaggio e degli animali
+
+Maluridae
+
+M. spp.104
+
+Dasyornithidae
+
+D. spp.104
+
+Meliphagidae
+
+M. spp.104
+
+Acanthizidae
+
+A. spp.104
+
+Orthonychidae
+
+O. spp.104
+
+Pomatostomidae
+
+P. spp.104
+
+Mohouidae
+
+M. spp.104
+
+Eulacestomidae
+
+E. spp.104
+
+Oriolidae
+
+O. spp.104
+
+Oreoicidae
+
+O. spp.104
+
+Cinclosomatidae
+
+C. spp.104
+
+Falcunculidae
+
+F. spp.104
+
+Pachycephalidae
+
+P. spp.104
+
+Psophodidae
+
+P. spp.104
+
+Vireonidae
+
+V. spp.104
+
+Rhagologidae
+
+R. spp.104
+
+Artamidae
+
+A. spp.104
+
+Machaerirhynchidae M. spp.104
+Vangidae
+
+V. spp.104
+
+Platysteiridae
+
+P. spp.104
+
+Rhipiduridae
+
+R. spp.104
+
+Ifritidae
+
+I. spp.104
+
+Monarchidae
+
+M. spp.104
+
+Laniidae
+
+Lanius minor (popolazione europea)
+Lanius excubitor excubitor
+
+Melampittidae
+
+M. spp.104
+
+Picathartidae
+
+P. spp.104
+
+Eupetidae
+
+E. spp.104
+
+Chaetopidae
+
+C. spp.104
+
+Petroicidae
+
+P. spp.104
+
+Hyliotidae
+
+H. spp.104
+
+Stenostiridae
+
+S. spp.104
+
+Panuridae
+
+P. spp.104
+
+104
+
+32
+
+Finora inclusa in Muscicapidae
+
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
+Macrosphenidae
+
+M. spp.104
+
+Cisticolidae
+
+C. spp.104
+
+Acrocephalidae
+
+A. spp.104
+
+Pnoepygidae
+
+P. spp.104
+
+Locustellidae
+
+L. spp.104
 
 Hirundinidae
 
 Hirundo atrocaerulea*
 
-Tyrannidae
+Bernieridae
 
-Alectrurus risora*
-Alectrurus tricolor*
-Pseudocolopteryx dinellianus
-Polystictus pectoralis pectoralis
+B. spp.104
+
+Phylloscopidae
+
+P. spp.104
+
+Scotocercidae
+
+S. spp.104
+
+Aegithalidae
+
+D. spp.104
+
+Sylviidae
+
+S. spp.104
+
+Zosteropidae
+
+Z. spp.104
+
+Timaliidae
+
+T. spp.104
+
+Pellorneidae
+
+P. spp.104
+
+Leiotrichidae
+
+L. spp.104
+
+Polioptilidae
+
+P. spp.104
+
+Turdidae
+
+T. spp.104
+
+Muscicapidae
+
+M. spp.104
+
+Regulidae
+
+R. spp.104
+
+Hylocitreidae
+
+H. spp.104
+
+Motacillidae
+
+M. spp.104
 
 Emberizidae
 
-Sporophila ruficollis
-Sporophila zelichi*
-Sporophila cinnamomea*
-Sporophila hypochroma*
-Sporophila palustris*
+Emberiza sulphurata
+
+Icteridae
+
+Xanthopsar flavus105*
+Dolichonyx oryzivorus
 
 Parulidae
 
 Cardellina canadensis
-Agelaius flavus*
 
-Icteridae
+Thraupidae
 
-Dolichonyx oryzivorus
+Sporophila ruficollis
+Sporophila hypochroma*
+Sporophila cinnamomea*
+Sporophila palustris106
 
-90
-91
-92
-93
-
-30
-
-Designazione anteriore: Sterna sandvicensis sandvicensis.
-Designazione anteriore: Sterna maxima albididorsalis.
-Designazione anteriore: Sterna bergii.
-Include la sottofamiglia Sylviinae, finora menzionata nella lista come famiglia Sylviidae.
-
-Conservazione delle specie migratrici della fauna selvatica. Conv.
+105
+106
 
 0.451.46
+
+Designazione anteriore: Agelaius flavus
+Include Sporophila zelichi
+
+33
+
+0.451.46
+
+Protezione della natura, del paesaggio e degli animali
 
 Reptilia
 Testudinata
@@ -1982,21 +2321,21 @@ Crocodylus porosus
 Pisces
 Elasmobranchii
 Orectolobiformes
-Rhinocodontidae
+Rhincodontidae
 
-Rhincodon typus
+Rhincodon typus*
 
 Lamniformes
-Cetorhinidae
-
-Cetorhinus maximus*
-
 Lamnidae
 
 Carcharodon carcharias*
 Isurus oxyrinchus
 Isurus paucus
 Lamna nasus
+
+Cetorhinidae
+
+Cetorhinus maximus*
 
 Alopiidae
 
@@ -2008,6 +2347,8 @@ Carcharhiniformes
 Carcharhinidae
 
 Carcharhinus falciformis
+Carcharhinus oscurus
+Prionace glauca
 
 Sphyrnidae
 
@@ -2019,32 +2360,41 @@ Squalidae
 
 Squalus acanthias (popolazioni dell’emisfero nord)
 
-Pristiformes
+Squatiniformes
+Squatinidae
+
+Squatina squatina*
+
+Rhinopristiformes
+Rhinobatidae
+
+Rhinobatos rhinobatos*
+
+Rhinidae
+
+Rhynchobatus australiae
+
+34
+
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
 Pristidae
 
-94
+0.451.46
 
 Anoxypristis cuspidata*
 Pristis clavata*
 Pristis pectinata*
 Pristis zijsron*
-Pristis pristis94*
-
-Include Pristis microdon.
-
-31
-
-0.451.46
-
-Protezione della natura e del paesaggio
+Pristis pristis107*
 
 Myliobatiformes
-Myliobatidae
+Mobulidae
 
 Manta alfredi*
 Manta birostris*
-Mobula mobular95*
-Mobula japanica96*
+Mobula mobular108*
+Mobula japanica109*
 Mobula thurstoni*
 Mobula tarapacana*
 Mobula eregoodootenkee*
@@ -2056,6 +2406,10 @@ Mobula munkiana*
 Actinopterygii
 Acipenseriformes
 Acipenseridae
+
+107
+108
+109
 
 Huso huso
 Huso dauricus
@@ -2077,36 +2431,36 @@ Pseudoscaphirhynchus hermanni
 Pseudoscaphirhynchus fedtschenkoi
 Psephurus gladius
 
+Include Pristis microdon
+Include Mobula diabolus
+Include Mobula rancureli
+
+35
+
+0.451.46
+
+Protezione della natura, del paesaggio e degli animali
+
 Anguilliformes
 Anguillidae
 
-95
-96
-
-32
-
 Anguilla anguilla
-
-Include Mobula diabolus.
-Include Mobula rancureli.
-
-Conservazione delle specie migratrici della fauna selvatica. Conv.
-
-0.451.46
 
 Insecta
 Lepidoptera
 Danaidae
 
-Danaus plexippus
+36
 
-33
+Danaus plexippus
 
 0.451.46
 
-Protezione della natura e del paesaggio
+Conservazione delle specie migratrici della fauna selvatica. Conv.
 
-Campo d’applicazione il 25 febbraio 201697
+Campo d’applicazione il 16 aprile 2018110
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -2129,6 +2483,7 @@ Belarus
 Belgio
 Benin
 Bolivia*
+Bosnia e Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
@@ -2150,8 +2505,6 @@ Cuba
 Danimarca a *
 Ecuador
 Egitto
-Eritrea
-Estonia
 
 19 maggio
 25 maggio
@@ -2168,6 +2521,7 @@ Estonia
 11 luglio
 14 gennaio
 16 dicembre
+8 settembre
 2 luglio
 30 agosto
 9 ottobre
@@ -2193,6 +2547,7 @@ Estonia
 1990 A
 1986 A
 2002 A
+2017 B
 2015 A
 1999 A
 1989 A
@@ -2226,6 +2581,7 @@ Estonia
 1986
 1° marzo
 2003
+1° dicembre 2017
 1° ottobre
 2015
 1° novembre 1999
@@ -2251,8 +2607,6 @@ Estonia
 5 agosto
 21 novembre
 11 febbraio
-24 novembre
-9 luglio
 
 1997
 2001 A
@@ -2265,8 +2619,6 @@ Estonia
 1982
 2003
 1982
-2004 A
-2008 A
 
 1° luglio
 1997
@@ -2283,23 +2635,19 @@ Estonia
 1° novembre 1983
 1° febbraio 2004
 1° novembre 1983
-1° febbraio 2005
-1° ottobre
-2008
 
-97
+110
 
-34
-
-Entrata in vigore
-
-RU 1996 2354, 2003 3265, 2004 1039, 2007 4395, 2008 2177, 2013 1271 e 2016 777.
+RU 1996 2354, 2003 3265, 2004 1039, 2007 4395, 2008 2177, 2013 1271, 2016 777 e
+2018 1725.
 Una versione aggiornata del campo di applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
+37
+
 0.451.46
 
-Conservazione delle specie migratrici della fauna selvatica. Conv.
+Protezione della natura, del paesaggio e degli animali
 
 Stati partecipanti
 
@@ -2308,6 +2656,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Emirati Arabi Uniti
+Eritrea
+Estonia
 Etiopia
 Figi
 Filippine
@@ -2326,6 +2677,7 @@ Guinea Equatoriale
 Guinea-Bissau
 Honduras
 India
+Irak
 Iran
 Irlanda
 Isole Cook
@@ -2348,11 +2700,10 @@ Marocco*
 Mauritania
 Maurizio
 Moldova
-Monaco
-Mongolia
-Montenegro
-Mozambico
 
+1° febbraio
+24 novembre
+9 luglio
 23 ottobre
 4 gennaio
 15 novembre
@@ -2371,6 +2722,7 @@ Mozambico
 19 giugno
 9 gennaio
 4 maggio
+11 maggio
 13 novembre
 5 agosto
 8 maggio
@@ -2393,13 +2745,14 @@ Mozambico
 7 aprile
 22 marzo
 8 gennaio
-1° marzo
-29 luglio
-9 dicembre
-18 maggio
+
+38
 
 Entrata in vigore
 
+2016 B
+2004 A
+2008 A
 2009 A
 2013 A
 1993
@@ -2418,6 +2771,7 @@ Entrata in vigore
 1995 A
 2007 A
 1982
+2016 B
 2007 A
 1983
 2006 A
@@ -2440,11 +2794,12 @@ Entrata in vigore
 1998
 2004 A
 2001 A
-1993 A
-1999 A
-2008 A
-2009 A
 
+1° maggio
+2016
+1° febbraio 2005
+1° ottobre
+2008
 1° gennaio 2010
 1° aprile
 2013
@@ -2475,6 +2830,8 @@ Entrata in vigore
 1° aprile
 2007
 1° novembre 1983
+1° agosto
+2016
 1° febbraio 2008
 1° novembre 1983
 1° agosto
@@ -2507,18 +2864,12 @@ Entrata in vigore
 2004
 1° aprile
 2001
-1° giugno
-1993
-1° novembre 1999
-1° marzo
-2009
-1° agosto
-2009
-35
 
 0.451.46
 
-Protezione della natura e del paesaggio
+Conservazione delle specie migratrici della fauna selvatica. Conv.
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -2527,6 +2878,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Monaco
+Mongolia
+Montenegro
+Mozambico
 Niger
 Nigeria
 Norvegia
@@ -2545,6 +2900,7 @@ Polonia
 Portogallo
 Regno Unito*
 Isola di Man
+Repubblica dominicana
 Romania
 Ruanda
 Samoa
@@ -2566,12 +2922,11 @@ Tagikistan
 Tanzania
 Togo
 Tunisia
-Ucraina
-Uganda
-Ungheria
-Unione europea
-Uruguay
 
+1° marzo
+29 luglio
+9 dicembre
+18 maggio
 3 luglio
 15 ottobre
 30 maggio
@@ -2579,6 +2934,10 @@ Uruguay
 5 giugno
 5 giugno
 
+1993 A
+1999 A
+2008 A
+2009 A
 1980
 1986 A
 1985
@@ -2586,6 +2945,13 @@ Uruguay
 1981
 1981
 
+1° giugno
+1993
+1° novembre 1999
+1° marzo
+2009
+1° agosto
+2009
 1° novembre 1983
 1° gennaio 1987
 1° agosto
@@ -2606,6 +2972,7 @@ Uruguay
 21 gennaio
 23 luglio
 20 agosto
+23 agosto
 14 aprile
 18 ottobre
 31 agosto
@@ -2627,11 +2994,6 @@ Uruguay
 23 aprile
 9 novembre
 27 maggio
-2 agosto
-16 maggio
-12 luglio
-1° agosto
-1° febbraio
 
 1981
 1981
@@ -2644,6 +3006,7 @@ Uruguay
 1981
 1985
 1992
+2017 B
 1998 A
 2004 A
 2005 A
@@ -2665,11 +3028,6 @@ Uruguay
 1999 A
 1995
 1987 A
-1999 A
-2000
-1983 A
-1983 S
-1990 A
 
 1° novembre 1983
 1° novembre 1983
@@ -2686,6 +3044,7 @@ Uruguay
 1° ottobre
 1985
 1° novembre 1992
+1° novembre 2017
 1° luglio
 1998
 1° giugno
@@ -2718,21 +3077,11 @@ Uruguay
 1° febbraio 1996
 1° agosto
 1987
-1° novembre 1999
-1° agosto
-2000
-1° novembre 1983
-1° novembre 1983
-1° maggio
-1990
-
-36
-
-Entrata in vigore
+39
 
 0.451.46
 
-Conservazione delle specie migratrici della fauna selvatica. Conv.
+Protezione della natura, del paesaggio e degli animali
 
 Stati partecipanti
 
@@ -2741,20 +3090,42 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ucraina
+Uganda
+Ungheria
+Unione europea
+Uruguay
 Uzbekistan
 Yemen
 Zimbabwe
 
+2 agosto
+16 maggio
+12 luglio
+1° agosto
+1° febbraio
 12 giugno
 30 settembre
 1° marzo
 
 Entrata in vigore
 
+1999 A
+2000
+1983 A
+1983 S
+1990 A
 1998 A
 2006 A
 2012 A
 
+1° novembre 1999
+1° agosto
+2000
+1° novembre 1983
+1° novembre 1983
+1° maggio
+1990
 1° settembre 1998
 1° dicembre 2006
 1° giugno
@@ -2766,10 +3137,4 @@ ottenibili presso la Direzione del diritto internazionale pubblico, Sezione Trat
 internazionali, 3003 Berna.
 a La Conv. non vale né per la Groenlandia né per le Isole Färöer.
 
-37
-
-0.451.46
-
-38
-
-Protezione della natura e del paesaggio
+40
