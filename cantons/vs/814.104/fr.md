@@ -1,101 +1,220 @@
 ---
 jurisdiction: "VS"
 number: "814.104"
-title: "Beschluss über die Kosten und Gebühren für Verrichtungen im Umweltbereich"
+title: "Beschluss über die Kostentarife für behördliche Leistungen im Umwelt- und Gewässerschutz"
 lang: "fr"
-version: "1991-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/814.104/versions/2086/show_as_json"
+version: "2018-01-26"
+source: "https://lex.vs.ch/api/fr/texts_of_law/814.104/versions/2401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18804"
 format: "lexwork"
 ---
 
 814.104
 
-Arrêté<br>fixant les frais et émoluments pour les interventions en matière d'environnement
+Arrêté<br>fixant les frais pour les prestations en matière d'environnement et des eaux
 
-du 28.11.1990 (état 01.04.1991)
+du 17.01.2018 (état 26.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
-vu l'article 48 de la loi fédérale sur la protection de l'environnement (LPE);
+vu les articles 2, 48 et 59 de la loi fédérale sur la protection de l'environnement du 7 octobre 1983 (LPE);
 
-vu l'article 38 alinéa 1 du décret concernant l'application de la législation fédérale sur la protection de l'environnement du 21 juin 1990 (DALPE);
+vu les articles 10 et 11 de la loi sur la protection de l'environnement du 18 novembre 2010 (LcPE);
 
-vu l'article 88 de la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA);
+vu l'article 3a et 54 de la loi fédérale sur la protection des eaux du 24 janvier 1991 (LEaux);
 
-sur la proposition du Département de l'environnement et de l'aménagement du territoire,
+vu les articles 15 et 16 de la loi cantonale sur la protection des eaux du 16 mai 2013 (LcEaux);
+
+vu l'article 1 alinéa 3 de la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA);
+
+vu l'article 1 alinéa 3 lettre a de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 11 février 2009 (LTar);
+
+sur la proposition du département en charge de la protection de l'environnement et des eaux,
 
 arrête:
 
+# 1 Dispositions générales
+
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> Le présent arrêté régit les frais et émoluments perçus par les autorités cantonales pour les prestations de services, décisions, mesures de contrôle et autres interventions prévues par la législation fédérale sur l'environnement et son décret cantonal d'application.
+<sup>1</sup> Le présent arrêté régit les frais perçus par l'autorité administrative en charge de la protection de l'environnement et des eaux (ci-après: autorité) et par des organisations et personnes de droit public ou privé chargées par l'autorité de l'exécution (ci-après: autres organes d'exécution) pour les prestations prévues par la législation fédérale et cantonale sur la protection de l'environnement et des eaux (ci-après: prestation), notamment les décisions, ordonnances pénales, autorisations, examens de dossiers, prises de position, expertises, prélèvements, interventions en cas de pollution, analyses, mesures techniques et contrôles d'installations.
 
-<sup>2</sup> Ne donnent en principe pas lieu à perception l'exécution des tâches habituelles des services et les prestations effectuées vis-à-vis d'autorités qui accordent au canton la gratuité pour leurs propres prestations.
+<sup>2</sup> Pour le surplus, la loi sur la procédure et la juridiction administratives (LPJA) et la loi fixant le tarif des frais et dépens devant les autorités judiciaires et administratives (LTar) sont applicables.
 
-###### Art. 2 Débiteur, décision
+<sup>3</sup> Toute désignation dans la présente loi de personne, de statut ou de fonction ou de profession s'entend indifféremment au féminin et au masculin.
 
-<sup>1</sup> Est tenu d'acquitter les frais et émoluments celui qui tombe dans le champ d'application des articles 2 LPE, 37 DALPE et 88 LPJA.
+###### Art. 2 Perception de frais par d'autres organes d'exécution
 
-<sup>2</sup> Les frais et émoluments sont en principe tranchés dans la décision finale. A défaut, ils sont arrêtés dans une facture puis, en cas de désaccord, fixés par décision séparée conformément à l'article 38 alinéa 1 lettre a LPJA.
+<sup>1</sup> Si l'autorité transfère une tâche à un autre organe d'exécution, ce dernier facture lui-même les frais, décide dans les cas de contestations relatifs aux coûts et se charge de l'encaissement. L'autorité peut décider, au moment du transfert d'une tâche d'exécution, qu'elle facture elle-même les frais, notamment lorsque l'autre organe d'exécution n'est pas en mesure de les percevoir.
 
-###### Art. 3 Principe
+<sup>2</sup> L'autorité et l'autre organe d'exécution conviennent de la part des frais que l'autre organe d'exécution peut utiliser pour couvrir ses propres investissements.
 
-<sup>1</sup> Le débiteur doit en règle générale supporter la totalité de la charge occasionnée, y compris les frais imputables aux prestations.
+###### Art. 3 Débiteurs
 
-<sup>2</sup> Les réductions ou remises seront indiquées comme telles et consenties uniquement sur requête d'un assujetti dans le besoin ou pour d'autres justes motifs.
+<sup>1</sup> Est tenu d'acquitter la totalité des frais celui qui provoque, rend nécessaire ou sollicite une prestation de l'autorité.
 
-###### Art. 4 Calcul
+###### Art. 4 Frais
 
-<sup>1</sup> Les frais et émoluments pour les prestations sont en principe calculés selon les taux fixés à cet effet.
+<sup>1</sup> Les frais comprennent les débours et l'émolument de l'autorité.
 
-<sup>2</sup> A défaut de taux, les émoluments sont calculés en fonction du temps consacré et du matériel utilisé.
+<sup>2</sup> Les débours comprennent les coûts engendrés par des prestations confiées à des tiers par l'autorité, tels que les honoraires des experts, interprètes et traducteurs et autres dépenses nécessaires.
 
-###### Art. 5 Renvois
+<sup>3</sup> L'émolument est la taxe perçue en contrepartie de l'intervention de l'autorité, couvrant les coûts de personnel, d'appareillage, d'analyse, de secrétariat et autres coûts analogues.
 
-<sup>1</sup> Les prescriptions générales, définitions et tarifs de la loi fixant le tarif des frais et dépens devant les autorités judiciaires et administratives (LTar) sont applicables.
+# 2 Débours
 
-<sup>2</sup> Lorsqu'une opération est déjà prévue dans un texte légal valaisan, l'autorité utilisera ce texte par analogie.
+###### Art. 5 Calcul des débours
 
-<sup>3</sup> Pour les analyses de substances, les évaluations et autres examens techniques, l'autorité pourra utiliser la tarification existant au plan fédéral.
+<sup>1</sup> Les honoraires des experts, interprètes et traducteurs sont calculés selon leur coût effectif.
 
-###### Art. 6 Tarif au temps
+<sup>2</sup> L'indemnité de présence pour un témoin est de 50 francs, et de 120 francs par nuit s'ils ne peuvent regagner leur domicile.
 
-<sup>1</sup> Les frais du personnel sont calculés sur la base suivante:
+<sup>3</sup> L'indemnité de déplacement est calculée à 0.70 franc par kilomètre effectif parcouru.
 
-- a) responsables et formations universitaire: 50 à 80 francs l'heure;
-- b) laborant ou formation commerciale: 30 à 50 francs;
-- c) secrétariat: 20 à 30 francs ou de 15 à 35 francs la page.
+<sup>4</sup> Les autres débours nécessités par la prestation sont portés en compte à leur montant effectif. Dans la mesure où ils n'excèdent pas le montant de 200 francs, ils peuvent être remplacés par un montant forfaitaire.
 
-<sup>2</sup> Les frais journaliers d'appareillage sont les suivants:
+# 3 Emolument
 
-- a) véhicule de mesure d'immissions
-- b) équipement, selon volume engagé
+###### Art. 6 Calcul de l'émolument
 
-<sup>3</sup> Les montants ci-dessus correspondent à l'indice suisse des prix à la consommation de 118.4 points; ils pourront être indexés lors de chaque variation de dix points de l'indice.
+<sup>1</sup> L'émolument est déterminé conformément aux principes de la couverture des coûts et de l'équivalence.
 
-###### Art. 7 Majoration
+<sup>2</sup> Pour les prestations d'une ampleur extraordinaire, présentant des difficultés particulières, ayant un caractère urgent ou devant être accomplies en dehors des heures de travail de l'autorité, les tarifs ci-dessous fixés peuvent être majorés jusqu'à concurrence de 50 pour cent.
 
-<sup>1</sup> Pour les prestations qui sont accomplies en urgence ou en dehors des heures de travail les tarifs peuvent être majorés jusqu'à concurrence de 50 pour cent.
+###### Art. 7 Coûts de personnel
 
-###### Art. 8
+<sup>1</sup> Les coûts de personnel de l'autorité sont facturés selon le temps effectif consacré et sur les taux horaires définis comme suit:
 
-<sup>1</sup> L'échéance, l'encaissement et la prescription suivent les règles habituelles de l'Etat du Valais.
+- a) chef de service ou adjoint: 175 francs l'heure;
+- b) chef de section: 135 francs l'heure;
+- c) collaborateur interne de formation universitaire (scientifique et juridique): 115 francs l'heure;
+- d) mandat externe adjugé selon les dispositions des marchés publiques (scientifique ou juridique): coût effectif;
+- e) ingénieur HES: 100 francs l'heure;
+- f) technicien, laborant spécialisé: 85 francs l'heure;
+- g) laborant, dessinateur: 75 francs l'heure;
+- h) secrétariat: 60 francs l'heure.
 
-###### Art. 9
+###### Art. 8 Frais de déplacement
 
-<sup>1</sup> Les départements sont chargés de l'exécution du présent arrêté. Celui-ci entre en vigueur en même temps que le décret d'application de la LPE.
+<sup>1</sup> Les frais de déplacement sont fixés à 0.70 franc par kilomètre effectif parcouru.
 
-RCV RO/AGS 1991 f 97 | d 106
+###### Art. 9 Coûts d'appareillage et d'analyse
+
+<sup>1</sup> Les coûts d'appareillage sont calculés sur la base des coûts d'entretien et d'amortissement de l'appareillage utilisé.
+
+<sup>2</sup> Les coûts d'analyses courantes sont calculés sur la base des coûts d'appareillage et du temps moyen nécessaire par analyse. Ils ne doivent pas dépasser les tarifs usuels des laboratoires privés en Suisse. L'autorité publie annuellement sur son site internet une liste de prix pour les analyses courantes.
+
+###### Art. 10 Coûts de secrétariat
+
+<sup>1</sup> Les coûts de secrétariat sont fixés comme suit:
+
+- a) photocopie: 1 par page;
+- b) frais d'expédition: au prix coûtant;
+- c) matériel et autres: au prix coûtant.
+
+###### Art. 11 Forfaits pour les cas simples
+
+<sup>1</sup> Les cas simples sont ceux ne demandant pas de mesure d'instruction particulière et dont la situation aussi bien technique que juridique est claire. Les prestations répétitives standardisées sont considérées comme des cas simples pouvant être facturés sous forme de forfait.
+
+<sup>2</sup> Pour les cas simples sont applicables les forfaits suivants:
+
+- a) décisions et ordonnances pénales avec voies de recours: 120 francs par page;
+- b) installations de téléphonie mobile:
+  -  préavis (autorisation de construire ou rapport de mesure): 300 francs par installation,
+  -  contrôle sur site: 300 francs par installation,
+  -  contrôle qualité chez les opérateurs: 300 francs par installation,
+  -  contrôle de fiches de données (modifications mineures): 200 francs par installation,
+  -  contrôle de fiches de données (NIS shift): 100 francs par installation;
+- c) chauffages:
+  -  contrôle périodique chauffage mazout et gaz > 1 MW: 500 francs par installation,
+  -  contrôle périodique chauffages à bois > 1 MW: 2'000 francs par installation,
+  -  contrôle périodique chauffages à bois 70 kW à 1 MW: 1'000 francs par installation,
+  -  saisie manuelle d'un formulaire papier: 10 francs par pièce,
+  -  importation formulaire électronique: gratuit,
+  -  vignettes de contrôle: 20 francs par pièce;
+- d) citernes:
+  -  vignettes au sens de l'article 35 alinéa 2 LcEaux: 50 francs par pièce,
+  -  saisie manuelle d'un formulaire papier: 10 francs par pièce,
+  -  importation formulaire électronique: gratuit;
+- e) contrôle des exploitations agricoles:
+  -  attestation de conformité: 120 francs par exploitation,
+  -  contrôle du SEN suite au constat de lacunes ou d'assainissement: 100 francs par exploitation;
+- f) sites pollués, décharges, installations de valorisation de déchets minéraux et installations soumises à l'OMoD:
+  -  attestation d'inscription ou de non-inscription au cadastre des sites pollués: 120 francs par parcelle,
+  -  contrôle de décharge sur site: 500 francs par contrôle,
+  -  contrôle d'installation de valorisation de déchets minéraux: 300 francs par contrôle,
+  -  contrôle d'installation soumise à l'OMoD: 300 francs par contrôle;
+- g) eaux:
+  -  décision de forage: 400 francs pour 1 à 5 forages,
+  -  décision d'autorisation de prélèvement d'eau: 120 francs par page,
+  -  bilan annuel STEP (forfait de base): 250 francs par STEP,
+  -  contrôles sur le terrain des prescriptions en zones de protection, S1, S2 et Sh (forfait de base): 250 francs par contrôle,
+  -  contrôles d'exécution des travaux de forage en zone à bâtir: 250 francs par contrôle.
+
+###### Art. 12 Adaptation au renchérissement
+
+<sup>1</sup> Les tarifs mentionnés aux articles 7 à 10 correspondent à l'indice suisse des prix à la consommation de 100 points au 31 décembre 2016. Ils pourront être adaptés chaque année à l'évolution de l'indice des prix à la consommation, à la condition que cet indice ait subi une modification d'au moins 5 points. Les montants adaptés sont arrondis aux 5 francs supérieurs ou inférieurs.
+
+# 4 Dispositions communes
+
+###### Art. 13 Répétition de prestation
+
+<sup>1</sup> Lorsque la prestation doit être répétée, notamment en cas de contestation, cette dernière est en principe également facturée.
+
+###### Art. 14 Avance des frais
+
+<sup>1</sup> L'autorité peut, lorsque les circonstances le justifient, exiger de la personne assujettie une avance appropriée.
+
+###### Art. 15 Facturation des prestations
+
+<sup>1</sup> L'autorité peut facturer les frais dès qu'elle a fourni sa prestation.
+
+###### Art. 16 Echéance
+
+<sup>1</sup> L'émolument et les débours sont échus:
+
+- a) dès l'entrée en force pour les décisions;
+- b) dès la facturation pour les prestations;
+- c) dès l'entrée en force de la décision sur les frais en cas de différend portant sur la facture.
+
+<sup>2</sup> Le délai de paiement est de trente jours à compter de l'échéance. L'autorité peut le prolonger dans des cas particuliers.
+
+###### Art. 17 Renonciation, remise, réduction et sursis de paiement
+
+<sup>1</sup> A titre exceptionnel, il peut être renoncé partiellement ou totalement à percevoir les frais de l'autorité, notamment lorsque la prestation engendre des coûts insignifiants.
+
+<sup>2</sup> L'autorité peut, si la personne assujettie est dans le besoin ou pour d'autres motifs importants, accorder un délai de paiement, réduire ou renoncer à percevoir les frais.
+
+###### Art. 18 Prescription
+
+<sup>1</sup> Les créances se prescrivent par cinq ans à partir de leur échéance.
+
+<sup>2</sup> La prescription est interrompue par tout acte de procédure faisant valoir la créance auprès de la personne assujettie.
+
+<sup>3</sup> Un nouveau délai de prescription commence à courir à partir de l'interruption.
+
+# 5 Disposition finale
+
+###### Art. 19 Exécution
+
+<sup>1</sup> L'autorité administrative en charge de la protection de l'environnement et des eaux veille à l'exécution du présent arrêté.
+
+# T1 Disposition transitoire
+
+###### Art. T1-1
+
+<sup>1</sup> Les prestations débutées selon l'ancien droit et non encore facturées à l'entrée en vigueur du présent arrêté sont régies par le nouveau droit.
+
+RCV BO/Abl. 4/2018
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 28.11.1990 | 01.04.1991 | Acte législatif | première version | RO/AGS 1991 f 97 \| d 106 |
+| 17.01.2018 | 26.01.2018 | Acte législatif | première version | BO/Abl. 4/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 28.11.1990 | 01.04.1991 | première version | RO/AGS 1991 f 97 \| d 106 |
+| Acte législatif | 17.01.2018 | 26.01.2018 | première version | BO/Abl. 4/2018 |
