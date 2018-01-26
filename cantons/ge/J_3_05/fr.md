@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/178398/fr"
+version: "2018-01-27"
+source: "https://www.lexfind.ch/tolv/178399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -238,29 +238,56 @@ situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montan
 a) les assurés majeurs dont le revenu déterminant n'atteint pas la limite fixée par le Conseil d'Etat, mais qui ne sont pas au bénéfice de prestations d'aide sociale;
 b) les assurés ayant atteint leur majorité avant le 1 er janvier de l'année civile et jusqu'à 25 ans révolus. (17)
 4 Le Conseil d'Etat détermine les conditions d'application des alinéas 2 et 3. (17)
-Art. 21 Limites de revenu
-1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil
-d’Etat.(10)
-2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005. (29)
-3 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple. (16)
-4 Le Conseil d’Etat peut prévoir des limites de revenus permettant aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 de bénéficier de subsides pour réduire la
-prime de leurs enfants à charge.(18)
-Art. 22 Montant des subsides
-1 Le montant des subsides est fixé par le Conseil d’Etat.
-2 Le montant des subsides dépend du revenu au sens de l’article 21 et des charges de famille assumées par l’assuré. Il peut être différent pour les enfants et les adultes.
-3 L’état civil de l’assuré ne peut être un critère d’attribution.
-4 Plusieurs paliers progressifs sont constitués. (18)
-5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins.
+Art. 21(32) Limites de revenu
+1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les montants suivants :
+a) Groupe A :
+1° assuré seul, sans charge légale : 18 000 F,
+2° couple, sans charge légale : 29 000 F;
+b) Groupe B :
+1° assuré seul, sans charge légale : 29 000 F,
+2° couple, sans charge légale : 47 000 F;
+c) Groupe C :
+1° assuré seul, sans charge légale : 38 000 F,
+2° couple, sans charge légale : 61 000 F.
+2 Ces limites sont majorées de 6 000 F par charge légale.
+3 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005.
+4 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple.
+5 Des subsides destinés à la réduction des primes des enfants mineurs à charge sont accordés aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 si le revenu
+déterminant ne dépasse pas les montants figurant à l’alinéa 7.
+6 Des subsides destinés à la réduction des primes des enfants majeurs à charge jusqu’à 25 ans révolus sont accordés aux assurés n’ayant pas droit aux subsides en application de
+l’alinéa 1 si le revenu déterminant ne dépasse pas les montants figurant à l’alinéa 7. Dans ce cas, le revenu déterminant est composé du revenu déterminant des parents, additionné à
+celui du jeune adulte. Est considéré comme étant à charge le jeune adulte qui vit avec ses parents ou celui dont le revenu déterminant est inférieur à 15 000 F.
+7 Les montants à ne pas dépasser sont les suivants :
+a) Groupe D1 :
+assuré seul ou couple, avec une charge légale : 72 000 F;
+b) Groupe D2 :
+assuré seul ou couple, avec une charge légale : 77 000 F;
+c) Groupe D3 :
+assuré seul ou couple, avec une charge légale : 82 000 F.
+8 Ces limites sont majorées de 6 000 F par charge légale supplémentaire.
+
+Art. 22(32) Montant des subsides
+1 Le montant des subsides est de :
+– Groupe A : 90 F par mois;
+– Groupe B : 70 F par mois;
+– Groupe C : 30 F par mois.
+2 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
+– Groupes A, B, C ou D1 : il couvre le montant de la prime mensuelle, mais s’élève au maximum à : 100 F par mois;
+– Groupe D2 : 75 F par mois;
+– Groupe D3 : il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, arrondie au franc supérieur, mais s’élève au minimum à 50 F
+par mois.
+3 Pour les jeunes assurés majeurs visés par l’article 20, alinéa 3, lettre b, de la loi, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le
+Département fédéral de l’intérieur, arrondie au franc supérieur.
+4 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
+départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
+5 Le versement des subsides cesse le jour du départ de Suisse de l’assuré bénéficiaire.
 6 Les bénéficiaires d’une prestation annuelle, fédérale et/ou cantonale, complémentaire à l’AVS/AI versée par le service ont droit à un subside égal au montant de leur prime
 d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. Les personnes qui ont un
-excédent de ressources inférieur à la prime moyenne cantonale ont droit à un subside équivalent à la différence entre la prime moyenne cantonale et l’excédent de ressources. (30)
-7 Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l'excédent des dépenses, mais au
-maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.(25)
-8 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
-départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.(25)
-9 Le Conseil d’Etat détermine par règlement les conditions d’application de l’alinéa 6. (30)
+excédent de ressources inférieur à la prime moyenne cantonale ont droit à un subside équivalent à la différence entre la prime moyenne cantonale et l’excédent de ressources.
+7 Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l’excédent des dépenses, mais au
+maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.
+8 Le Conseil d’Etat détermine par règlement les conditions d’application des alinéas 6 et 7.
 Art. 23(7) Procédure d'attribution des subsides et attestation
-
 1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les
 limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation.
 2 Le droit aux subsides est ouvert pour l'année civile à venir. (14)
@@ -322,6 +349,7 @@ Art. 29 Paiement des subsides
 2 Le Conseil d'Etat fixe par règlement les modalités de paiement. (7)
 Art. 30(7)
 Art. 31(27) Conditions de paiement
+
 1 Pour recevoir les subsides, les assureurs doivent exécuter leurs tâches conformément au droit fédéral.
 2 Le Conseil d’Etat fixe par règlement :
 a) les délais concernant les différentes annonces à effectuer en application du droit fédéral dans le cadre de l’attribution des subsides;
@@ -341,7 +369,6 @@ Art. 34(7) Incitation
 Les assurés, en particulier ceux recevant des subsides, sont incités à choisir les assureurs proposant dans le canton les primes les plus modiques.
 
 Chapitre VII Voies de droit
-
 Section 1(9) Opposition, recours, révision et reconsidération
 Art. 35(5) Opposition
 1 Les décisions prises par les organes d'exécution de la LAMal et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès
@@ -406,6 +433,7 @@ r) 3 représentants des logopédistes-orthophonistes;
 s) 3 représentants de l'assurance-invalidité; (28)
 t) 3 représentants des techniciens ou d'autres professionnels des métiers du domaine médical en fonction des besoins de la cause; (28)
 u) 3 représentants de l'assurance militaire. (28)
+
 2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. (23)
 Art. 41 Conciliation
 Le tribunal ne peut entrer en matière avant que le cas ait été soumis à un organisme de conciliation prévu par convention ou à une tentative de conciliation conformément aux
@@ -425,7 +453,6 @@ Art. 45 Procédure
 à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves.
 4 Les règles générales de procédure de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des
 membres du tribunal et l’établissement des faits.
-
 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à
 l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
 Art. 46 Frais
@@ -568,11 +595,13 @@ Entrée en vigueur
 05.06.2014
 18.12.2014
 15.10.2015
+23.11.2017
 
 08.12.2012
 06.09.2014
 01.07.2015
 19.12.2015
+27.01.2018
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -618,3 +647,4 @@ a. : 23A/5
 29. n.t. : 21/2
 30. n. : 22/9; n.t. : 22/6
 31. n.t. : 39/1
+32. n.t. : 21, 22
