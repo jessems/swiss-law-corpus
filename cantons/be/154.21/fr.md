@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/125126/fr"
+version: "2018-01-29"
+source: "https://www.lexfind.ch/tolv/125135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2018)
+du 22.02.1995 (état au 29.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -2538,6 +2538,7 @@ Décision
 15.02.2017
 20.09.2017
 13.12.2017
+17.01.2018
 
 154.21
 Entrée en vigueur
@@ -2573,6 +2574,7 @@ Entrée en vigueur
 01.04.2017
 01.01.2018
 01.01.2018
+29.01.2018
 
 Elément
 
@@ -2612,7 +2614,9 @@ Annexe 09
 Annexe 10
 Annexe 05A
 Annexe 03
+Annexe 03
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2678,6 +2682,7 @@ Contenu modifié
 17-011
 17-046
 17-071
+18-010
 
 154.21
 
@@ -3536,7 +3541,7 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
-Annexe 04A
+Annexe 03
 Annexe 04A
 Annexe 04A
 Annexe 04A
@@ -3581,11 +3586,11 @@ Annexe 04A
 09.11.2011
 04.11.2015
 13.12.2017
+17.01.2018
 25.10.1995
 20.10.1999
 25.10.2000
 18.09.2002
-25.06.2003
 
 Entrée en vigueur
 01.01.1997
@@ -3627,11 +3632,11 @@ Entrée en vigueur
 01.01.2012
 01.01.2016
 01.01.2018
+29.01.2018
 01.01.1996
 01.01.2000
 01.01.2001
 22.08.2002
-01.09.2003
 
 Modification
 
@@ -3721,11 +3726,11 @@ Contenu modifié
 11-134
 15-91
 17-071
+18-010
 95-102
 99-90
 00-110
 02-58
-03-70
 
 31
 
@@ -3742,6 +3747,7 @@ Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
+Annexe 04A
 Annexe 04B
 Annexe 04B
 Annexe 04B
@@ -3765,7 +3771,6 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 Annexe 05A
-Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
@@ -3780,6 +3785,7 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 
+25.06.2003
 17.09.2008
 24.06.2009
 21.10.2009
@@ -3823,9 +3829,9 @@ Annexe 05B
 20.08.2008
 12.08.2009
 11.01.2012
-19.02.2014
 
 Entrée en vigueur
+01.09.2003
 01.01.2009
 01.09.2009
 01.01.2010
@@ -3869,7 +3875,6 @@ Entrée en vigueur
 01.11.2008
 01.11.2009
 01.04.2012
-01.05.2014
 
 Modification
 
@@ -3920,6 +3925,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+03-70
 08-107
 09-71
 09-127
@@ -3963,7 +3969,6 @@ Contenu modifié
 08-94
 09-91
 12-15
-14-29
 
 154.21
 
@@ -3975,6 +3980,7 @@ Décision
 
 Annexe 05B
 Annexe 05B
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -4008,7 +4014,6 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4018,6 +4023,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 
+19.02.2014
 03.12.2014
 10.02.2016
 26.02.1997
@@ -4061,9 +4067,9 @@ Annexe 08
 20.10.2004
 26.01.2005
 24.08.2005
-26.10.2005
 
 Entrée en vigueur
+01.05.2014
 01.02.2015
 01.04.2016
 01.05.1997
@@ -4107,12 +4113,12 @@ Entrée en vigueur
 01.01.2005
 01.04.2005
 01.11.2005
-01.01.2006
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Titre modifié
@@ -4156,8 +4162,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
+14-29
 15-4
 16-016
 97-28
@@ -4201,7 +4207,6 @@ Contenu modifié
 04-86
 05-11
 05-104
-05-129
 
 33
 
@@ -4230,6 +4235,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4244,6 +4250,7 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+26.10.2005
 16.08.2006
 20.06.2007
 29.10.2008
@@ -4278,6 +4285,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.01.2006
 01.11.2006
 01.09.2007
 01.01.2009
@@ -4334,6 +4342,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4348,6 +4357,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+05-129
 06-91
 07-75
 08-124
@@ -6011,7 +6021,7 @@ selon les charges
 
 Annexe 3: Emoluments de la Direction de la santé publique et de la
 prévoyance sociale
-(état au 01.01.2018)
+(état au 29.01.2018)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -6099,7 +6109,7 @@ gratuit
 50 à 200
 300 à 700
 300 à 700
-200
+20
 
 300 à 600
 5
