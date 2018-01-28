@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/125126/de"
+version: "2018-01-29"
+source: "https://www.lexfind.ch/tolv/125135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2018)
+vom 22.02.1995 (Stand 29.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2444,6 +2444,7 @@ Beschluss
 15.02.2017
 20.09.2017
 13.12.2017
+17.01.2018
 
 154.21
 Inkrafttreten
@@ -2484,6 +2485,7 @@ Inkrafttreten
 01.04.2017
 01.01.2018
 01.01.2018
+29.01.2018
 
 Element
 Anhang 02C
@@ -2523,8 +2525,10 @@ Anhang 09
 Anhang 10
 Anhang 05A
 Anhang 03
+Anhang 03
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2601,6 +2605,7 @@ BAG-Fundstelle
 17-011
 17-046
 17-071
+18-010
 
 154.21
 
@@ -3591,6 +3596,7 @@ BAG-Fundstelle
 Element
 Anhang 03
 Anhang 03
+Anhang 03
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -3626,7 +3632,6 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -3639,6 +3644,7 @@ Anhang 05B
 Beschluss
 04.11.2015
 13.12.2017
+17.01.2018
 25.10.1995
 20.10.1999
 25.10.2000
@@ -3681,11 +3687,11 @@ Beschluss
 24.10.2001
 22.01.2003
 26.02.2003
-20.10.2004
 
 Inkrafttreten
 01.01.2016
 01.01.2018
+29.01.2018
 01.01.1996
 01.01.2000
 01.01.2001
@@ -3728,7 +3734,6 @@ Inkrafttreten
 01.01.2002
 01.04.2003
 01.05.2003
-01.01.2005
 
 Änderung
 Inhalt geändert
@@ -3780,6 +3785,7 @@ Inhalt geändert
 BAG-Fundstelle
 15-91
 17-071
+18-010
 95-102
 99-90
 00-110
@@ -3822,7 +3828,6 @@ BAG-Fundstelle
 01-81
 03-19
 03-31
-04-84
 
 154.21
 Element
@@ -3834,6 +3839,7 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3867,13 +3873,13 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
 
 32
 Beschluss
+20.10.2004
 17.05.2006
 25.10.2006
 20.08.2008
@@ -3918,9 +3924,9 @@ Beschluss
 17.09.1997
 21.01.1998
 24.06.1998
-14.10.1998
 
 Inkrafttreten
+01.01.2005
 01.01.2007
 01.11.2006
 01.11.2008
@@ -3965,9 +3971,9 @@ Inkrafttreten
 01.01.1998
 01.04.1998
 01.10.1998
-28.12.1998
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4012,9 +4018,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+04-84
 06-66
 06-114
 08-94
@@ -4059,10 +4065,10 @@ BAG-Fundstelle
 97-75
 98-7
 98-45
-98-74
 
 33
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4103,6 +4109,7 @@ Anhang 10
 
 154.21
 Beschluss
+14.10.1998
 17.03.2004
 20.10.2004
 26.01.2005
@@ -4142,6 +4149,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+28.12.1998
 01.07.2004
 01.01.2005
 01.04.2005
@@ -4205,6 +4213,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4220,6 +4229,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+98-74
 04-24
 04-86
 05-11
@@ -5815,7 +5825,7 @@ nach Aufwand
 154.21-A3
 
 Anhang 3: Gebührentarif der Gesundheits- und Fürsorgedirektion
-(Stand 01.01.2018)
+(Stand 29.01.2018)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -5902,7 +5912,7 @@ gebührenfrei
 50 bis 200
 300 bis 700
 300 bis 700
-200
+20
 300 bis 600
 5
 20
