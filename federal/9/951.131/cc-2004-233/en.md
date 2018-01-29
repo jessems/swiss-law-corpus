@@ -4,8 +4,8 @@ sr: "951.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180101-en-pdf-a.pdf"
+version: "2018-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180130/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180130-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ provided for information purposes only and has no legal force.
 Ordinance
 to the Federal Act on the Swiss National Bank
 (National Bank Ordinance, NBO)
-of 18 March 2004 (Status as of 1 January 2016)
+of 18 March 2004 (Status as of 30 January 2018)
 
 The Swiss National Bank (SNB),
-based on Articles 15 paragraph 3, 17 paragraph 2, 18 paragraph 5, 20 paragraph 3
+based on Articles 15 paragraph 3, 17 paragraph 2, 18 paragraph 5, 20 paragraph 31
 and 23 paragraph 1 of the Federal Act on the Swiss National Bank of
-3 October 20031 (NBA),
+3 October 20032 (NBA),
 ordains:
 
 Chapter 1
@@ -41,7 +41,10 @@ b.
 
 the obligation of the banks to hold minimum reserves;
 
-c.2 the oversight of systemically important financial market infrastructures.
+c.3
+
+the oversight of systemically important financial market infrastructures.
+
 Art. 2
 
 Definitions
@@ -52,23 +55,25 @@ a.
 
 Bank means any person or company in possession of a licence pursuant to
 Article 3 of the Federal Act on Banks and Savings Banks of 8 November
-19343;
+19344;
 
 b.
 
 Securities dealer means any person or company in possession of a licence
 pursuant to Article 10 of the Federal Act on Stock Exchanges and Securities
-Trading of 24 March 19954;
+Trading of 24 March 19955;
 
 AS 2004 2033
 1
-SR 951.11
+Since 1 Jan. 2016: Art. 20 para. 5.
 2
+SR 951.11
+3
 Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 (AS 2015 5307).
-3
-SR 952.0
 4
+SR 952.0
+5
 SR 954.1
 
 1
@@ -77,16 +82,16 @@ SR 954.1
 
 Credit Institutions
 
-c.5 Management of an investment fund means any company pursuant to Article
-28 of the Collective Investment Schemes Act of 23 June 20066;
-d.7 Representative of a foreign investment fund means any person or company
+c.6 Management of an investment fund means any company pursuant to Article
+28 of the Collective Investment Schemes Act of 23 June 20067;
+d.8 Representative of a foreign investment fund means any person or company
 pursuant to Article 123 of the Collective Investment Schemes Act of 23 June
 2006;
-e.8 Insurance company means any institution pursuant to Article 2 of the Federal Act of 17 December 20049 on the Oversight of Insurance Companies;
+e.9 Insurance company means any institution pursuant to Article 2 of the Federal Act of 17 December 200410 on the Oversight of Insurance Companies;
 f.
 
 Occupational pension scheme means any pension scheme that is inscribed,
-pursuant to Article 48 of the Federal Act of 25 June 198210 on Occupational
+pursuant to Article 48 of the Federal Act of 25 June 198211 on Occupational
 Old Age, Survivors» and Invalidity Insurance, in the occupational pensions
 register held by the supervisory authority;
 
@@ -96,16 +101,15 @@ Investment and holding company means any legal entity, company or public
 law institution, whose principal object is the ongoing administration of participations, and which meets the requirements laid down in the Annex to this
 Ordinance;
 
-h.11 Systemically important financial market infrastructure means a payment
+h.12 Systemically important financial market infrastructure means a payment
 system, a central securities depository or a central counterparty pursuant to
 Article 22 paragraph 1 of the Financial Market Infrastructure Act of 19 June
-201512 (FMIA);
-i.13 Payment system means an entity pursuant to Article 81 FMIA;
-j.14 …
-k.15 Central securities depository means an entity pursuant to Article 61 paragraph 1 FMIA;
-l.16 Central counterparty means an entity pursuant to Article 48 FMIA;
+201513 (FMIA);
+i.14 Payment system means an entity pursuant to Article 81 FMIA;
+j.15 …
+k.16 Central securities depository means an entity pursuant to Article 61 paragraph 1 FMIA;
+l.17 Central counterparty means an entity pursuant to Article 48 FMIA;
 
-5
 6
 7
 8
@@ -117,6 +121,7 @@ l.16 Central counterparty means an entity pursuant to Article 48 FMIA;
 14
 15
 16
+17
 
 2
 
@@ -145,30 +150,28 @@ National Bank Ordinance
 
 951.131
 
-m.17 Operator means a central securities depository as well as any person or
+m.18 Operator means a central securities depository as well as any person or
 company operating a payment system or central counterparty;
-n.18 Indirect participant means any person pursuant to Article 2 letter e FMIA;
-o.19 Operational risk means the risk that, as a result of inadequate or failed internal procedures or systems, human error or external events, the functioning of
+n.19 Indirect participant means any person pursuant to Article 2 letter e FMIA;
+o.20 Operational risk means the risk that, as a result of inadequate or failed internal procedures or systems, human error or external events, the functioning of
 the financial market infrastructure is impaired or financial losses are incurred;
-p.20 General business risk means the risk that the operator of a financial market
+p.21 General business risk means the risk that the operator of a financial market
 infrastructure will incur losses that are not directly linked to the default of a
 participant or to other credit and liquidity risks. General business risk also
 includes the risk of financial losses arising from operational or strategic
 risks;
-q.21 Capital means Common Equity Tier 1 (CET1) capital pursuant to Articles
-21–26 of the Capital Adequacy Ordinance of 1 June 201222;
-r.23 Net liquidity means readily available assets, minus short-term liabilities;
-s.24 Extreme but plausible market conditions are determined on the basis of the
+q.22 Capital means Common Equity Tier 1 (CET1) capital pursuant to Articles
+21–26 of the Capital Adequacy Ordinance of 1 June 201223;
+r.24 Net liquidity means readily available assets, minus short-term liabilities;
+s.25 Extreme but plausible market conditions are determined on the basis of the
 largest price fluctuations which have been observed over the last 30 years, or
 which are considered possible in the future.
 2 The National Bank shall define further terms in the Annex to this Ordinance and in
 
 the reporting forms.
 3 The definitions used in the regulations of the Swiss Financial Market Supervisory
+Authority (FINMA) on bank accounting26 shall also apply.27
 
-Authority (FINMA) on bank accounting25 shall also apply.26
-
-17
 18
 19
 20
@@ -178,6 +181,7 @@ Authority (FINMA) on bank accounting25 shall also apply.26
 24
 25
 26
+27
 
 Inserted by No I of the SNB Ordinance of 10 June 2013 (AS 2013 1987). Amended by
 No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5307).
@@ -220,7 +224,7 @@ a.
 
 to fulfil its monetary policy tasks;
 
-b.27
+b.28
 
 to fulfil its oversight tasks with respect to systemically important financial
 market infrastructures;
@@ -252,18 +256,21 @@ provide information for the collection of statistical data is kept to a minimum.
 
 sample survey) if the data that can be gained by conducting a survey among a part of
 these institutions (partial sample survey) are not representative or pertinent.
-3 It shall not collect statistical data in cases where it can draw on existing, sufficiently pertinent, statistics or if it can procure data of a comparable quality by other
+
+3 It shall not collect statistical data in cases where it can draw on existing, sufficient-
+
+ly pertinent, statistics or if it can procure data of a comparable quality by other
 means within the available time.
 4 It can totally or partially release certain groups of institutions required to provide
-
 statistical information from their obligation.
+
 Art. 5
 
 Statistical surveys
 
 1 The Annex to this Ordinance lays down the following for each survey:
 
-27
+28
 
 4
 
@@ -288,9 +295,9 @@ Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 
 National Bank Ordinance
 
-951.131
-
 e.
+
+951.131
 
 whether, in the case of an institution divided into several organisationally
 independent units, the survey covers the domestic office (including domestic
@@ -312,7 +319,7 @@ any other procedures.
 
 a particular survey, it shall fix, for a limited period of time, a submission deadline
 and frequency deviating from the Annex for such survey.
-3 …28
+3 …29
 
 Art. 6
 
@@ -322,6 +329,7 @@ Supplementary surveys
 
 data, it shall conduct supplementary surveys or, within the context of existing surveys, solicit data not provided for in the Annex to this Ordinance. The supplementary surveys must be limited to what is strictly necessary in terms of content and
 time.
+
 2 The National Bank advises the respective reporting institutions of:
 
 a.
@@ -350,7 +358,7 @@ Consultation of the reporting institutions
 The National Bank shall give the reporting institutions and their associations an
 opportunity to express an opinion before amending this Ordinance with a view to:
 
-28
+29
 
 a.
 
@@ -380,6 +388,7 @@ Participation of the reporting institutions
 1 The reporting institutions are invited by the National Bank to participate in the
 
 survey.
+
 2 They are required to provide the information truthfully, within the deadline, free of
 
 charge and in the prescribed form.
@@ -408,10 +417,12 @@ and to delete electronically saved data.
 2 Any exception from these obligations shall require the written permission of the
 
 National Bank.
+
 3 Third persons must provide evidence of the fact that they have taken the necessary
 
 technical and organisational measures for the processing of these data according to
-the Ordinance of 14 June 199329 on the Federal Act on Data Protection.
+the Ordinance of 14 June 199330 on the Federal Act on Data Protection.
+
 Art. 10
 
 Form of reporting
@@ -430,10 +441,10 @@ collected data confidentially. They shall take all due care that the data collec
 stored in a safe place.
 2 The information provided by the reporting institutions is stored in accordance with
 
-the Federal Act on Archiving of 26 June 199830.
+the Federal Act on Archiving of 26 June 199831.
 
-29
 30
+31
 
 6
 
@@ -481,7 +492,7 @@ sight deposits at the National Bank
 
 100 percent
 
-Art. 1431
+Art. 1432
 
 Relevant liabilities
 
@@ -517,13 +528,14 @@ liabilities arising from securities-funding operations maturing within three
 months.
 
 1bis Not counted towards the calculation are liabilities vis-à-vis banks which are
+
 themselves subject to minimum reserve requirements based on Articles 17 and 18
 NBA.
 2 Not counted towards the calculation are monetary liabilities arising from repo
 
 transactions with banks and the National Bank.
 
-31
+32
 
 Amended by No I of the SNB Ordinance of 7 May 2014, in force since 1 Jan. 2015
 (AS 2014 3023).
@@ -541,9 +553,8 @@ requirement
 1 The required minimum reserve amounts to 2.5 percent of the average of the liabili-
 
 ties at the end of the three months preceding the reporting period.
-2 The minimum reserve requirement must be fulfilled, on an average of the respec-
 
-tive reporting period, from the 20th of one month until the 19th of the following
+2 The minimum reserve requirement must be fulfilled, on an average of the respective reporting period, from the 20th of one month until the 19th of the following
 month.
 3 The average according to paragraph 2 will be calculated based on the relation
 
@@ -567,13 +578,13 @@ has ended, it shall pay interest on the shortfall to the National Bank for the n
 of days of the respective reporting period. The interest rate shall exceed by four
 percentage points the overnight rate for Swiss franc deposits payable on average in
 the respective reporting period. The SARON (fixing at close of trading) serves as the
-basis. In the event of non-fulfilment, an amount of at least CHF 500 is payable.32
+basis. In the event of non-fulfilment, an amount of at least CHF 500 is payable.33
 2 The National Bank shall order the bank to pay the interest amount by the end of the
 
 second month following the end of the reporting period. Should the bank disagree
 with the payment of interest it may, within 30 days, demand the issuance of a contestable order pursuant to the terms of Article 52 NBA.
 
-32
+33
 
 8
 
@@ -586,8 +597,8 @@ National Bank Ordinance
 
 Chapter 4
 Oversight of Systemically Important Financial
-Market Infrastructures33
-Section 134
+Market Infrastructures34
+Section 135
 Determination of Systemically Important Financial Market
 Infrastructures and Business Processes
 Art. 18
@@ -621,10 +632,11 @@ Procedure
 1 The National Bank shall issue an order designating systemically important finan-
 
 cial market infrastructures and their systemically important business processes
-pursuant to Article 22 FMIA35.
+pursuant to Article 22 FMIA36.
 2 The National Bank shall request from the operator the necessary information and
 
 documentation, and set the deadline and the format for their submission.
+
 3 Before designating a financial market infrastructure as systemically important and
 
 determining its systemically important business processes, the National Bank shall
@@ -638,9 +650,9 @@ Criteria for systemically important financial market infrastructures
 In determining whether a payment system, central securities depository or central
 counterparty is important for the stability of the Swiss financial system in accord-
 
-33
 34
 35
+36
 
 Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 (AS 2015 5307).
@@ -654,7 +666,7 @@ SR 958.1
 
 Credit Institutions
 
-ance with Article 22 paragraph 1 FMIA36, the National Bank shall, in particular,
+ance with Article 22 paragraph 1 FMIA37, the National Bank shall, in particular,
 take the following factors into account:
 a.
 
@@ -698,7 +710,7 @@ market infrastructure.
 Art. 20a and 21
 Repealed
 
-36
+37
 
 10
 
@@ -708,16 +720,16 @@ National Bank Ordinance
 
 951.131
 
-Section 237
+Section 238
 Special Requirements for Systemically Important Financial Market
-Infrastructures38
-Art. 21a39
+Infrastructures39
+Art. 21a40
 
 Applicability of special requirements
 
 1 For systemically important financial market infrastructures which are not subject to
 
-FINMA authorisation and supervision pursuant to Article 4 FMIA40, the following
+FINMA authorisation and supervision pursuant to Article 4 FMIA41, the following
 special requirements shall apply.
 2 For systemically important financial market infrastructures which are subject to
 
@@ -751,13 +763,13 @@ function).
 2 The operator shall have mechanisms in place that allow participants’ needs with
 
 regard to services provided by the financial market infrastructure to be surveyed.
-3 and 4 …41
+3 and 4 …42
 
-37
 38
 39
 40
 41
+42
 
 Amended by No I of the SNB Ordinance of 10 June 2013, in force since 1 July 2013
 (AS 2013 1987).
@@ -782,16 +794,18 @@ Board of directors, senior management and internal audit
 
 peccable reputation and shall possess the experience and skills to perform their
 mandate. The board of directors shall have its performance regularly assessed.
+
 2 The board of directors shall also contain non-executive directors.
 3 The board of directors shall specify the basic risk management principles. It shall
 
 approve the plans specified in Article 26 and Article 31 paragraph 4, as well as the
 business continuity strategy and plans specified in Article 32b paragraph 4.
+
 4 The internal audit function shall be independent of the senior management and
 
 shall report to the board of directors or one of its committees. It shall be equipped
 with sufficient resources and shall have unlimited right of review as well as unrestricted access to all documentation, data carriers and information processing systems.
-5 …42
+5 …43
 
 Art. 22b
 
@@ -800,7 +814,7 @@ Documentation and retention
 1 The operator shall keep records on the main services provided and activities per-
 
 formed and shall retain all records for a period of ten years.
-2 and 3 …43
+2 and 3 …44
 
 Art. 23
 
@@ -810,8 +824,8 @@ Contractual framework
 
 particular:
 
-42
 43
+44
 
 12
 
@@ -882,12 +896,12 @@ e.
 
 the rules and procedures in the event of a participant’s default;
 
-f.44 …
+f.45 …
 g.
 
 the aggregate transaction volumes and amounts;
 
-h.45 …
+h.46 …
 i.
 
 the prices and fees charged by the financial market infrastructure for the services it offers, including its conditions for discounts.
@@ -904,6 +918,7 @@ Access and exclusion
 
 cy of the financial market infrastructure, and that such an effect cannot be brought
 about by any other means. In particular, the operator may make participation conditional upon fulfilment of operational, technical, financial and legal requirements.
+
 3 If an operator restricts access for reasons of efficiency, the National Bank shall
 
 consult the Competition Commission as part of its assessment.
@@ -914,8 +929,8 @@ ongoing basis.
 
 sion of participants that no longer fulfil the participation requirements.
 
-44
 45
+46
 
 Repealed by No I of the SNB Ordinance of 26 Nov. 2015, with effect from 1 Jan. 2016
 (AS 2015 5307).
@@ -931,6 +946,7 @@ Credit Institutions
 6 The operator shall immediately notify the participant of its suspension or exclu-
 
 sion.
+
 Art. 24a
 
 Default of a participant
@@ -939,6 +955,7 @@ Default of a participant
 
 of a participant and for minimising credit and liquidity risks for the financial market
 infrastructure and its participants. These rules and procedures shall enable the operator to meet its obligations when due.
+
 2 In particular, the rules and procedures shall define:
 
 a.
@@ -962,7 +979,7 @@ default of a participant.
 
 3 The operator shall review and test these rules and procedures at least annually.
 
-Art. 24b46
+Art. 24b47
 Art. 25
 
 Means of payment
@@ -970,6 +987,7 @@ Means of payment
 1 Where possible and practicable, the financial market infrastructure shall settle
 
 payments by transferring sight deposits at a central bank.
+
 2 Alternatively, the financial market infrastructure shall use a means of payment
 
 with no or only low credit and liquidity risks. The operator shall minimise and
@@ -987,13 +1005,13 @@ a participant’s payment order is unconditional and irrevocable;
 
 b.
 
-a payment is settled.47
+a payment is settled.48
 
 2 The financial market infrastructure shall settle payments and securities transfers in
 
 real time, but at the latest by the end of the value day.
-46
 47
+48
 
 14
 
@@ -1004,7 +1022,7 @@ Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 
 National Bank Ordinance
 
-Art. 25b48
+Art. 25b49
 
 951.131
 
@@ -1013,7 +1031,7 @@ Exchange-of-value settlement
 The operator of a financial market infrastructure shall enable the participants to
 eliminate their principal risk by ensuring that for transactions involving the settlement of two linked obligations, the settlement of one obligation occurs if and only if
 the settlement of the other obligation is guaranteed.
-Art. 25c49
+Art. 25c50
 
 Central securities depositories
 
@@ -1021,8 +1039,8 @@ Central securities depositories
 
 trols for minimising the risks associated with the safekeeping and transfer of securities.
 2 A central securities depository shall enable its participants to hold the securities in
-
 an immobilised or dematerialised form by recording them in a securities account.
+
 Art. 26
 
 Recovery and orderly wind-down of systemically important business
@@ -1053,15 +1071,16 @@ Risk management principles
 1 The operator shall have a concept for the integrated identification, measurement,
 
 management and monitoring of key risks, especially legal, credit, liquidity, business
-and operational risks.50
+and operational risks.51
+
 2 In defining the procedures and tools to manage credit and liquidity risks, the opera-
 
 tor shall take into account their impact on the participants and the financial system.
 In particular, it shall aim to prevent procyclical effects.
 
-48
 49
 50
+51
 
 Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 (AS 2015 5307).
@@ -1097,17 +1116,18 @@ Collateral
 1 To cover risk exposures, the operator shall only accept liquid collateral with low
 
 credit and market risks.
+
 2 The operator shall value collateral prudently. It shall apply haircuts which are also
 
 appropriate under extreme but plausible market conditions and validate them regularly.
-3 The operator shall avoid concentration risk in the collateral. In order to diversify
 
+3 The operator shall avoid concentration risk in the collateral. In order to diversify
 the collateral, it shall define concentration limits and monitor compliance with these
 limits. The operator shall also ensure that no participants post collateral whose value
-will be substantially reduced in the event of their default.51
+will be substantially reduced in the event of their default.52
 4 The operator shall ensure that it can access the collateral in a timely manner. This
-applies, in particular, to collateral which is:
 
+applies, in particular, to collateral which is:
 a.
 
 held in custody abroad;
@@ -1128,17 +1148,17 @@ Financial resources and default waterfall of central counterparties
 
 ing collateral as specified in Article 28a in the form of initial margin, variation
 margin and default fund contributions.
+
 2A
 
 central counterparty shall mark the participants’ collateral and positions to
 market, and shall collect margin (initial and variation margin) at least once daily
 when predefined thresholds are exceeded. In addition, it shall have the authority and
 capability to make intraday margin calls.
-
 3 The margin and the default fund contributions shall cover current and potential
-
 credit exposures under a wide range of scenarios. These scenarios shall include, but
-51
+
+52
 
 16
 
@@ -1155,8 +1175,8 @@ counterparty has the largest potential credit exposure under extreme but plausib
 market conditions. A group of participants consists of all participants affiliated to the
 same parent company.
 4 In order to cover any losses from a participant’s default, a central counterparty
-shall use collateral and capital in the following sequence:
 
+shall use collateral and capital in the following sequence:
 a.
 
 margin of the defaulting participant;
@@ -1183,14 +1203,14 @@ Calculating a central counterparty’s margin
 from its default for a central counterparty due to expected price movements over an
 appropriate time horizon with a confidence level of at least 99%. The confidence
 level for over-the-counter derivatives must be at least 99.5% unless they show the
-same risk characteristics as exchange-traded derivatives.52
+same risk characteristics as exchange-traded derivatives.53
 2 The appropriate time horizon pursuant to paragraph 1 corresponds to the period
 
 from the last variation margin payment up to the expected close-out or hedging of
 positions in the event of a participant’s default. This horizon shall be at least two
 business days. For over-the-counter derivatives, the horizon shall be at least five
 business days, unless they show the same risk characteristics as exchange-traded
-derivatives.53
+derivatives.54
 3 A central counterparty shall base its initial margin calculation on price movements
 
 in the financial instruments underlying the positions over at least the previous 12
@@ -1201,11 +1221,10 @@ margin.
 participant’s initial margin, then the assumptions applied with regard to the correlations in the financial instruments underlying these positions shall also be appropriate
 under extreme but plausible market conditions.
 5 The variation margin shall cover the current credit exposure arising from realised
-
 price movements, taking into account the predefined thresholds.
 
-52
 53
+54
 
 Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 (AS 2015 5307).
@@ -1256,11 +1275,13 @@ Management of liquidity risk
 1 The operator shall identify, measure, manage and monitor its liquidity risk through
 
 the use of appropriate procedures and tools.
+
 2 The operator shall have sufficient liquid resources to effect its payment obligations
 
 in all currencies when due, under a wide range of stress scenarios. As regards these
 liquid resources, the operator shall apply haircuts which are also appropriate under
 extreme but plausible market conditions.
+
 3 When selecting stress scenarios, the operator shall, in particular, take into account
 
 the following stress events under extreme but plausible market conditions:
@@ -1289,11 +1310,12 @@ National Bank Ordinance
 
 951.131
 
-graph 1 of the Financial Market Infrastructure Ordinance of 25 November 201554
-(FMIO).55
+graph 1 of the Financial Market Infrastructure Ordinance of 25 November 201555
+(FMIO).56
 5 The operator shall diversify its liquidity providers and avoid concentration risk for
+
 collateral and assets in accordance with Article 50 paragraph 1 letters d and e FMIO
-as well as Article 58 paragraph 1 letters d and e FMIO.56
+as well as Article 58 paragraph 1 letters d and e FMIO.57
 6 The operator shall assess:
 
 a.
@@ -1312,6 +1334,7 @@ Management of custody and investment risks
 1 The operator shall identify, measure, manage and monitor its custody and invest-
 
 ment risks through the use of appropriate procedures and tools.
+
 2 If the operator places own assets or collateral and assets of participants in the
 
 custody of a third party, it shall minimise the associated risks. In particular, it shall
@@ -1330,18 +1353,20 @@ Management of general business risk
 1 The operator shall identify, measure, manage and monitor its general business risk
 
 through the use of appropriate procedures and tools.
+
 2 In order to cover losses from general business risk, the operator shall hold capital
 
 and net liquidity. Such capital and net liquidity shall be sufficient to ensure the
 implementation of the plan specified in Article 26, and shall in any case be sufficient
 to cover current operating expenses for at least six months.
+
 3 Collateral and other dedicated financial resources which are used to cover losses
 
 from participant defaults or from other credit or liquidity risks in accordance with
 
-54
 55
 56
+57
 
 SR 958.11
 Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
@@ -1356,7 +1381,7 @@ Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 Credit Institutions
 
 Articles 28 and 29 must not be used to satisfy the requirement specified in paragraph
-2.57
+2.58
 4 The operator shall have a plan to raise additional capital in case the requirement
 
 specified in paragraph 2 is no longer fulfilled.
@@ -1376,6 +1401,7 @@ Information security
 organisational structure with regard to planning, implementing, monitoring and
 improving the management of tasks and activities relating to information security
 (information security management).
+
 2 The operator shall set appropriate targets with regard to the availability, integrity,
 
 confidentiality, auditability, authenticity, accountability and non-repudiation of
@@ -1386,7 +1412,7 @@ settled via the financial market infrastructure (information security objectives
 information security objectives are met during normal operations, during development and maintenance activities, and in times of increased transaction volumes. In
 particular, it shall take precautions enabling it to:
 
-57
+58
 
 20
 
@@ -1438,7 +1464,7 @@ i.
 record and monitor interventions in the data processing system, such as
 software and parameter changes;
 
-j.58 record, evaluate and rectify processing errors and system disruptions
+j.59 record, evaluate and rectify processing errors and system disruptions
 promptly and in standardised form and prevent them from recurring.
 4 The operator shall regularly monitor the appropriateness of, and compliance with,
 
@@ -1451,9 +1477,8 @@ Business continuity
 
 business processes, in particular those business processes which are systemically
 important, in a timely manner in the event of damage or disruption.
-2 The operator shall define the necessary resources (premises, staff, technical facili-
 
-ties, data, external service providers) for the individual business areas and assess the
+2 The operator shall define the necessary resources (premises, staff, technical facilities, data, external service providers) for the individual business areas and assess the
 impact of any complete or partial loss or disruption of each of these resources with
 regard to business processes, in particular systemically important business processes
 (business impact analysis). The assessment shall include any interdependency
@@ -1469,10 +1494,10 @@ business processes, even in the event of major damage or disruption (e.g. nonava
 objectives specified in paragraph 3 (business continuity strategy), and shall draw up
 plans that describe in detail the action to be taken and the persons responsible (business continuity plans).
 5 Subsequent to any major modifications but at least once a year, the operator shall
+
 review and test the business continuity plans with regard to their implementation and
 effectiveness, and to ensure that they are up to date. Such tests shall, if necessary,
 also involve participants and important service providers.
-
 Art. 32c
 
 Data centres
@@ -1485,7 +1510,7 @@ and telecommunications infrastructure.
 
 sis, and ensure that the data centres have different risk profiles and provide protec-
 
-58
+59
 
 Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 (AS 2015 5307).
@@ -1505,7 +1530,7 @@ Articles 32a and 32b. If one of the data centres becomes inoperable, the operato
 shall ensure that, in particular, systemically important business processes can be
 continued within two hours at another data centre without the loss of any processing
 steps confirmed to participants.
-Art. 32d59
+Art. 32d60
 
 Outsourcing
 
@@ -1543,14 +1568,13 @@ Management of risk from links between financial market
 infrastructures
 
 1 The operator shall identify, measure, manage and monitor risks arising from links
-
 to other financial market infrastructures.
 2 If a central securities depository establishes a link with another central securities
 
 depository:
 a.
 
-59
+60
 
 22
 
@@ -1585,7 +1609,7 @@ custodians;
 e.
 
 the central securities depository shall make the settlement of transactions between the participants of linked central securities depositories possible on a
-«delivery versus payment» basis where practicable.60
+«delivery versus payment» basis where practicable.61
 
 3 If a central counterparty enters into a link with another central counterparty, it shall
 
@@ -1595,29 +1619,28 @@ counterparty.
 
 Section 3
 
-Assessment of Compliance with Special Requirements61
+Assessment of Compliance with Special Requirements62
 
-Art. 3562
+Art. 3563
 
 Obligation to provide information
 
 The operator shall provide the National Bank or any third party designated by the
 latter with all the information and documentation that it requires for the assessment
 of compliance with the special requirements specified in this chapter.
-Art. 3663
+Art. 3664
 
 Reporting obligations
 
 1 The operator shall submit the following documentation and information to the
 
 National Bank:
+a.
 
-60
 61
 62
 63
-
-a.
+64
 
 the annual report;
 
@@ -1685,10 +1708,10 @@ the results of the tests of the business continuity plans specified in Article 3
 
 m. a report on the course of the exclusion procedure in the case of default of a
 participant;
-n.64 a report on compliance with the special requirements specified in this chapter.
+n.65 a report on compliance with the special requirements specified in this chapter.
 2 The operator shall inform the National Bank in good time about any significant
-planned changes with regard to:
 
+planned changes with regard to:
 a.
 
 the ownership structure;
@@ -1729,7 +1752,7 @@ of the financial market infrastructure.
 
 a.
 
-64
+65
 
 24
 
@@ -1742,7 +1765,7 @@ National Bank Ordinance
 
 951.131
 
-b.65 events that significantly impair the achievement of the information security
+b.66 events that significantly impair the achievement of the information security
 objectives specified in Article 32a and the business continuity objectives
 specified in Article 32b;
 c.
@@ -1754,18 +1777,20 @@ credit and liquidity risks in accordance with Articles 28, 28b, 28c, 28d and
 4 The operator shall inform the National Bank, FINMA and other responsible super-
 
 visory authorities immediately of any suspension or exclusion of a participant.
+
 5 The National Bank shall, in consultation with the operator, define the frequency,
 
 deadlines and formats for the submission of the documents and the provision of the
 information specified in paragraphs 1–4.
-Art. 3766
+Art. 3767
 
 On-site assessments
 
 1 In order to assess compliance with the special requirements specified in this chap-
 
 ter, the National Bank may undertake on-site assessments of the financial market
-infrastructure or charge a third party with the performance of such assessments.67
+infrastructure or charge a third party with the performance of such assessments.68
+
 2 The operator shall have the adequacy and effectiveness of its risk management
 
 reviewed regularly by a qualified internal or external body. The National Bank may
@@ -1774,7 +1799,7 @@ set requirements regarding the scope and depth of the assessments.
 
 used for the management of operational risk reviewed annually by a qualified external body. The National Bank shall, in consultation with the operator, define the
 scope and depth of the assessments.
-Art. 3868
+Art. 3869
 
 Procedure in cases of non-compliance with the special requirements
 
@@ -1789,10 +1814,10 @@ sponding recommendation as specified in paragraph 1.
 in paragraph 2, the National Bank shall provide the operator with the opportunity to
 express an opinion. If the financial market infrastructure is subject to authorisation
 
-65
 66
 67
 68
+69
 
 Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 (AS 2015 5307).
@@ -1809,22 +1834,22 @@ Amended by No I of the SNB Ordinance of 26 Nov. 2015, in force since 1 Jan. 2016
 
 Credit Institutions
 
-and supervision by FINMA pursuant to Article 4 FMIA69, the National Bank shall
+and supervision by FINMA pursuant to Article 4 FMIA70, the National Bank shall
 first consult FINMA.
-Art. 3970
+Art. 3971
 
 Chapter 5
 
 Audit
 
-Art. 4071
+Art. 4072
 1 The audit companies shall check whether the statistical reporting obligations and
 
 the minimum reserve requirements are fulfilled and shall submit a separate report to
 the National Bank.
-2 The audit shall, as a rule, be conducted at the same time as the audit specified in
 
-Article 24 of the Financial Market Supervision Act of 22 June 200772. Duplication
+2 The audit shall, as a rule, be conducted at the same time as the audit specified in
+Article 24 of the Financial Market Supervision Act of 22 June 200773. Duplication
 should be avoided as far as possible. However, the report should be submitted to the
 National Bank no later than six months after the annual accounts have been drawn
 up.
@@ -1833,7 +1858,7 @@ Chapter 6
 
 Final Provisions
 
-Art. 4173
+Art. 4174
 
 Transitional provisions
 
@@ -1841,7 +1866,7 @@ Transitional provisions
 
 supervision, the special requirements in accordance with Articles 21a–34 and the
 obligations in accordance with Article 36 shall apply only after the licence granted
-in accordance with Article 25 FMIA74 has entered into force. Until such time, the
+in accordance with Article 25 FMIA75 has entered into force. Until such time, the
 relevant requirements and obligations as laid out in the existing legislation shall
 apply.
 2 For financial market infrastructures which are not subject to FINMA authorisation
@@ -1849,12 +1874,12 @@ apply.
 and supervision, the special requirements in accordance with Articles 22–34 and the
 obligations in accordance with Article 36 shall apply as soon as the amended National Bank Ordinance of 26 November 2015 enters into force.
 
-69
 70
 71
 72
 73
 74
+75
 
 26
 
@@ -1884,7 +1909,7 @@ This Ordinance comes into force on 1 May 2004.
 
 Credit Institutions
 
-Annex75
+Annex76
 
 Surveys
 Name of survey:
@@ -1895,7 +1920,7 @@ Coverage:
 
 Balance sheet positions and fiduciary business based
 on the bank accounting guidelines of the Federal
-Council76 and FINMA77; breakdown by residual
+Council77 and FINMA78; breakdown by residual
 maturity, by currency (Swiss francs, US dollars,
 euros, yen), by domicile or residence of customers in
 Switzerland or abroad, and by economic sector; onbalance-sheet monetary claims and liabilities arising
@@ -1926,32 +1951,27 @@ Monthly
 Submission deadline after
 survey date:
 
-15 days
+17 days
 
 Special provisions:
 
 –
 
-75
-
 76
+
 77
+78
 
 28
 
-17 days (banks that submit data as part of the survey
-of selected balance sheet positions for monetary
-aggregate statistics)
-
-Amended by No II of the SNB Ordinance of 3 September 2009 (AS 2009 6373). Revised
-in accordance with No I of the SNB Ordinance of 23 June 2011 (AS 2011 5043), No II of
-the SNB Ordinance of 10 June 2013 (AS 2013 1987) and of 7 May 2014 (AS 2014 3023),
-in force since 1 Jan. 2015, in accordance with the corrections of 24 Feb. 2015
-(AS 2015 643) and of 10 March 2015 (AS 2015 767) and by No II of the SNB Ordinance
-of 26 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5307).
-Chapter 4, Arts. 25–42 of the Ordinance of 30 April 2014 on Banks and Savings Banks
-(SR 952.02).
-FINMA circular RS 2015/1 of 27 March 2014 on bank accounting.
+Amended by No II of the SNB O of 3 Sept. 2009 (AS 2009 6373). Revised in accordance
+with No I of the SNB O of 23 June 2011 (AS 2011 5043), No II of the SNB O of
+10 June 2013 (AS 2013 1987) and of 7 May 2014 (AS 2014 3023), the corrections of
+24 Feb. 2015 (AS 2015 643) and of 10 March 2015 (AS 2015 767) and by No I of the
+SNB O of 8 June 2017, in force since 1 Jan. 2018 (AS 2017 6495). Correction of 30 Jan.
+2018 (AS 2018 527).
+Chapter 4, Art. 25–42 of the Banking Ordinance of 30 April 2014 (SR 952.02)
+FINMA Circular RS 2015/1 of 27 March 2014 on Accounting - Banks
 
 951.131
 
@@ -2005,7 +2025,7 @@ Comprehensive year-end statistics
 Coverage:
 
 Balance sheet positions and off-balance sheet business based on the bank accounting guidelines of the
-Federal Council78 and FINMA79; breakdown by
+Federal Council79 and FINMA80; breakdown by
 residual maturity, by currency (Swiss francs, US
 dollars, euros, yen), and by domicile or residence of
 customers in Switzerland or abroad; profit and loss
@@ -2043,8 +2063,8 @@ Special provisions:
 
 –
 
-78
 79
+80
 
 30
 
@@ -2240,14 +2260,19 @@ National Bank Ordinance
 
 Name of survey:
 
-Interest rate statistics
+New mortgages
 
 Coverage:
 
-Published end-of-month interest rates for new transactions; interest rates for variable mortgages, fixed
-mortgages and mortgages tied to the Libor; interest
-rates for savings, sight deposits, time deposits and
-medium-term bank-issued notes
+Newly approved mortgage loans financing real estate
+in Switzerland for the three following business transactions:
+(i) financing the purchase of real estate, (ii) refinancing a loan with another lender or (iii) financing the
+construction of real estate. Information on a loan’s
+general characteristics (e.g. borrower, type of business transaction, credit limit, usage, collateral, income), the characteristics of the individual tranches
+(e.g. interest rate product, interest rate, interest rate
+and capital commitment) and the characteristics of
+the individual property (e.g. type, location, value, net
+rent)
 
 Type of survey:
 
@@ -2255,10 +2280,51 @@ Partial sample survey
 
 Reporting institutions:
 
-Banks whose total Swiss-franc denominated customer deposits and medium-term bank-issued notes in
-Switzerland exceed CHF 500 million (excluding
-private bankers who do not actively seek deposits
-from the public)
+Banks whose domestic mortgage lending volume exceeds CHF 6 billion
+
+Reporting entity:
+
+Bank office
+
+Frequency:
+
+Quarterly
+
+Submission deadline after
+survey date:
+
+40 days
+
+Special provisions:
+
+–
+
+35
+
+951.131
+
+Credit Institutions
+
+Name of survey:
+
+Interest rate statistics
+
+Coverage:
+
+Published end-of-month interest rates for new transactions; interest rates for variable mortgages, fixed
+mortgages, mortgages tied to the Libor and consumer
+credits; interest rates for customer deposits (breakdown by product characteristic), time deposits and
+cash bonds
+
+Type of survey:
+
+Partial sample survey
+
+Reporting institutions:
+
+Banks whose total Swiss-franc denominated customer deposits and cash bonds in Switzerland exceed
+CHF 500 million (excluding private bankers who do
+not ac-tively seek deposits from the public)
 
 Reporting entity:
 
@@ -2277,11 +2343,11 @@ Special provisions:
 
 –
 
-35
+36
 
 951.131
 
-Credit Institutions
+National Bank Ordinance
 
 Name of survey:
 
@@ -2327,13 +2393,13 @@ Special provisions:
 
 –
 
-36
-
 Annual reporting: 3 months
+
+37
 
 951.131
 
-National Bank Ordinance
+Credit Institutions
 
 Name of survey:
 
@@ -2377,11 +2443,11 @@ Special provisions:
 
 –
 
-37
+38
 
 951.131
 
-Credit Institutions
+National Bank Ordinance
 
 Name of survey:
 
@@ -2410,7 +2476,7 @@ Reporting institutions:
 Investment fund managers of Swiss funds, Swiss
 companies offering collective investment schemes in
 accordance with the Collective Investment Schemes
-Act of 23 June 200680
+Act of 23 June 200681
 
 Reporting entity:
 
@@ -2429,15 +2495,15 @@ Special provisions:
 
 –
 
-80
-
-38
+81
 
 SR 951.31
 
+39
+
 951.131
 
-National Bank Ordinance
+Credit Institutions
 
 Name of survey:
 
@@ -2477,11 +2543,11 @@ If the conditions set forth in Article 5 paragraph 2
 NBO are fulfilled, the deadline may be shortened to
 24 hours
 
-39
+40
 
 951.131
 
-Credit Institutions
+National Bank Ordinance
 
 Name of survey:
 
@@ -2523,15 +2589,15 @@ Special provisions:
 
 –
 
-40
+41
 
 951.131
 
-National Bank Ordinance
+Credit Institutions
 
 Name of survey:
 
-BIS consolidated banking statistics
+BIS Locational Banking Statistics
 
 Coverage:
 
@@ -2565,11 +2631,11 @@ Special provisions:
 
 –
 
-41
+42
 
 951.131
 
-Credit Institutions
+National Bank Ordinance
 
 Name of survey:
 
@@ -2608,11 +2674,11 @@ Special provisions:
 
 –
 
-42
+43
 
 951.131
 
-National Bank Ordinance
+Credit Institutions
 
 Name of survey:
 
@@ -2653,11 +2719,11 @@ Special provisions:
 
 –
 
-43
+44
 
 951.131
 
-Credit Institutions
+National Bank Ordinance
 
 Name of survey:
 
@@ -2673,7 +2739,7 @@ and production abroad, cross-border labour income
 and investment income, and transfers according to
 the guidelines of the International Monetary Fund
 and the European Union (EU) requirements under the
-Agreement of 26 October 200481 between the Swiss
+Agreement of 26 October 200482 between the Swiss
 Confederation and the European Community on
 Cooperation in the Field of Statistics. Breakdown by
 country, type of transaction and economic sector
@@ -2699,6 +2765,7 @@ Submission deadline after
 survey date:
 
 Quarterly reporting: 1 month
+Annual reporting: 3 months
 
 Special provisions:
 
@@ -2706,17 +2773,15 @@ The reporting obligation is also fulfilled if the bank
 involved in the payment transactions reports the
 transaction
 
-81
-
-44
+82
 
 SR 0.431.026.81
 
-Annual reporting: 3 months
+45
 
 951.131
 
-National Bank Ordinance
+Credit Institutions
 
 Name of survey:
 
@@ -2728,7 +2793,7 @@ Cross-border capital flows (transactions), capital
 stocks (foreign assets and liabilities) and investment
 income according to the guidelines of the International Monetary Fund (IMF) and the European
 Union (EU) requirements under the Agreement of
-26 October 200482 between the Swiss Confederation
+26 October 200483 between the Swiss Confederation
 and the European Community on Cooperation in the
 Field of Statistics. Breakdown by country, size of
 stocks and economic sector. The survey covers both
@@ -2758,23 +2823,22 @@ Submission deadline after
 survey date:
 
 Quarterly reporting: 1 month
+Annual reporting: 3 months
 
 Special provisions:
 
 The reporting obligation is also fulfilled if the bank
 entrusted with the payment transactions or the custody of the foreign assets reports the item
 
-82
+83
 
-Annual reporting: 3 months
+46
 
 SR 0.431.026.81
 
-45
-
 951.131
 
-Credit Institutions
+National Bank Ordinance
 
 Name of survey:
 
@@ -2812,11 +2876,11 @@ Special provisions:
 
 –
 
-46
+47
 
 951.131
 
-National Bank Ordinance
+Credit Institutions
 
 Name of survey:
 
@@ -2869,11 +2933,11 @@ Special provisions:
 
 –
 
-47
+48
 
 951.131
 
-Credit Institutions
+National Bank Ordinance
 
 Name of survey:
 
@@ -2911,11 +2975,11 @@ Special provisions:
 
 –
 
-48
+49
 
 951.131
 
-National Bank Ordinance
+Credit Institutions
 
 Name of survey:
 
@@ -2950,10 +3014,4 @@ Special provisions:
 
 –
 
-49
-
-951.131
-
 50
-
-Credit Institutions
