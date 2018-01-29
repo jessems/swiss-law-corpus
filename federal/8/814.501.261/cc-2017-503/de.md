@@ -4,8 +4,8 @@ sr: "814.501.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/503"
 title: "Verordnung des EDI vom 26. April 2017 über die Aus- und Fortbildungen und die erlaubten Tätigkeiten im Strahlenschutz (Strahlenschutz-Ausbildungsverordnung)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/503/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-503-20180101-de-pdf-a.pdf"
+version: "2018-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/503/20180130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-503-20180130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über die Aus- und Fortbildungen
 und die erlaubten Tätigkeiten im Strahlenschutz
 (Strahlenschutz-Ausbildungsverordnung)
-vom 26. April 2017 (Stand am 1. Januar 2018)
+vom 26. April 2017 (Stand am 30. Januar 2018)
 
 Das Eidgenössische Departement des Innern (EDI), im Einvernehmen mit dem
 Eidgenössischen Nuklearsicherheitsinspektorat (ENSI) und dem Eidgenössischen
@@ -6194,7 +6194,7 @@ Schutz des ökologischen Gleichgewichts
 
 Strahlenschutz-Ausbildungsverordnung
 
-Anhang 2
+Anhang 218
 (Art. 1 Abs. 2 Bst. b)
 
 Tätigkeiten im Bereich medizinische Berufe (ausser Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte,
@@ -6205,6 +6205,8 @@ Anwendungsbereich
 MP 1
 – Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
+
+18
 
 33
 
@@ -6234,6 +6236,8 @@ des Personals beeinflussen können
 – Durchführen von Tätigkeiten nach Art. 36 StSV
 – Ausübung der Funktion als Strahlenschutz-Sachverständige in der
 Radiologie, Radio-Onkologie und Nuklearmedizin
+
+Die Berichtigung vom 30. Jan. 2018 betrifft nur den französischen Text (AS 2018 523).
 
 814.501.261
 
@@ -6305,11 +6309,12 @@ Notwendige Ausbildung / Praktikum
 Erlaubte Tätigkeiten
 
 MP 4
-– Fachleute für medizinisch-technische
-Radiologie mit einem Abschluss einer höheren Fachschule (HF)
+– Diplomierte Radiologiefachfrauen
+und -fachmänner19 mit einem Abschluss einer höheren Fachschule
+(HF)
 
-– Diplomierte Fachfrauen und Fachmänner für medizinisch-technische
-Radiologie HF
+– Dipl. Radiologiefachfrau HF oder
+dipl. Radiologiefachmann HF
 
 – Die folgenden Tätigkeiten sind nach Anweisung einer im entsprechenden Tätigkeitsbereich sachverständigen Ärztin oder eines sachverständigen Arztes nach Art. 2 Abs. 1 Bst. f bzw. einer sachverständigen Chiropraktorin oder eines sachverständigen Chiropraktors nach
 Art. 2 Abs. 1 Bst. f erlaubt:
@@ -6331,7 +6336,12 @@ erlaubt:
 – Bedienung therapeutischer Röntgenanlagen, medizinischer Teilchenbeschleuniger, Bestrahlungseinheiten und Anwendung geschlossener radioaktiver Quellen
 – Durchführung der Qualitätssicherung von therapeutischer Röntgenanlagen, medizinischer Teilchenbeschleuniger, Bestrahlungseinheiten und Anwendung geschlossener radioaktiver Quellen
 
+19
+
 35
+
+Der Berufstitel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst. Diese
+Anpassung wurde im ganzen Text vorgenommen.
 
 814.501.261
 
@@ -6343,8 +6353,8 @@ Notwendige Ausbildung / Praktikum
 
 Erlaubte Tätigkeiten
 
-– Diplomierte Fachfrauen und Fachmänner für medizinisch-technische
-Radiologie HF
+– Dipl. Radiologiefachfrau HF oder
+dipl. Radiologiefachmann HF
 – Eine anerkannte Strahlenschutzausbildung für den Umgang mit offenen
 radioaktiven Quellen in Arbeitsbereichen B und C (siehe Anhang 4 Berufsnummer I1)
 
@@ -6352,8 +6362,8 @@ radioaktiven Quellen in Arbeitsbereichen B und C (siehe Anhang 4 Berufsnummer I1
 – Ausübung der Funktion als Strahlenschutz-Sachverständige in der
 Nuklearmedizin
 
-– Diplomierte Fachfrau oder Fachmann
-für medizinisch-technischer Radiologie FH
+– Dipl. Radiologiefachfrau FH oder
+dipl. Radiologiefachmann FH
 
 – Alle in MP 5 erwähnten erlaubten Tätigkeiten
 
@@ -6370,12 +6380,13 @@ und Untersuchungen mit durchleuchtungsgestützten Anlagen
 der Mammografie
 
 MP 5
-– Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher Funktion als Strahlenschutz-Sachverständige in der Nuklearmedizin
+– Diplomierte Radiologiefachfrauen
+und -fachmänner HF mit zusätzlicher
+Funktion als Strahlenschutz-Sachverständige in der Nuklearmedizin
 
 MP 6
-– Fachleute für medizinisch-technische
-Radiologie mit einem Bachelorabschluss der Fachhochschule (FH)
+– Diplomierte Radiologiefachfrauen
+und -fachmänner mit einem Bachelorabschluss der Fachhochschule (FH)
 MP 7
 – Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
@@ -6402,7 +6413,7 @@ Erlaubte Tätigkeiten
 
 – Abgeschlossene berufliche Grundbildung als medizinische Praxisassistentin EFZ oder medizinischer Praxisassistent EFZ mit Röntgenberechtigung
 oder eine abgeschlossene berufliche
-Grundbildung im medizinischen Bereich mit einer anerkannten Strahlenschutzausbildung nach MP . Ebenfalls zugelassen sind Arztgehilfinnen
+Grundbildung im medizinischen Bereich mit einer anerkannten Strahlenschutzausbildung nach MP 9. Ebenfalls zugelassen sind Arztgehilfinnen
 DVSA mit einer Röntgenberechtigung Thorax/Extremitäten oder
 Arztgehilfinnen mit einem Schuldiplom und mit einer Röntgenberechtigung
 – Nachweis eines Praktikumsplatzes
@@ -6576,13 +6587,6 @@ und C (siehe Anhang 4 Berufsnummer I 1) verlangt
 und Anlagen nach Art. 9 Abs. 1 Bst. g StSV
 – Ausübung der Funktion als Strahlenschutz-Sachverständige
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
@@ -6642,9 +6646,10 @@ x
 x
 
 41
-MP 2
-MP 4
-MP 5
+MP 3
+a)
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -6660,13 +6665,19 @@ MP 17
 b)
 MP 18
 
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 3
-a)
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+MP 2
 
 Radiopharmazie
 
@@ -6689,16 +6700,9 @@ Tabelle 2: Kompetenzen
 Die anerkannten Ausbildungslehrgänge stellen sicher, dass die Personen folgende Kompetenzen, Fähigkeiten und Kenntnisse besitzen:
 a): Die Kompetenzen sind in Anhang 4 Berufsnummer I 1 definiert.
 b): Die Kompetenzen sind in Anhang 4 Berufsnummer I 19 definiert.
+MP 5
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
+42
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 erweiterten Aufnahmetechniken
@@ -6711,9 +6715,6 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Kompetenzen / Berufsnummer
-
-42
 MP 1
 MP 2
 
@@ -6794,7 +6795,8 @@ x
 –
 x
 
-Qualitätskontrollen von medizinischen Anlagen bzw.
+Qualitätskontrollen von
+medizinischen Anlagen bzw.
 Radiopharmazeutika durchführen
 x
 x
@@ -6815,7 +6817,8 @@ x
 
 MP 3
 a)
-MP 5
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -6827,16 +6830,18 @@ MP 13
 MP 14
 MP 15
 MP 16
-MP 17
-b)
-MP 18
 
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
 
-MP 4
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+Kompetenzen / Berufsnummer
 
 Radiopharmazie
 
@@ -6847,25 +6852,22 @@ Operationeller Strahlenschutz
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
+MP 17
+b)
+MP 18
+
+Handel, Wartung und Installation
+von medizinischen Röntgenanlagen
+
+MP 5
+
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
 Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
+43
 Übriges medizinisches Personal
 Dentalhygienikerinnen und Dentalhygieniker
 Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
@@ -6874,12 +6876,6 @@ Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
 Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-Kompetenzen / Berufsnummer
-
-43
-MP 1
-MP 2
 
 Radioaktives Material gesetzeskonform lagern
 x
@@ -6961,8 +6957,10 @@ x
 –
 –
 
-MP 4
-MP 5
+MP 3
+a)
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -6981,9 +6979,31 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 3
-a)
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+
+MP 2
+
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Kompetenzen / Berufsnummer
 
 Radiopharmazie
 
@@ -6994,15 +7014,9 @@ Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
+MP 5
+
+44
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 erweiterten Aufnahmetechniken
@@ -7015,9 +7029,6 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Kompetenzen / Berufsnummer
-
-44
 MP 1
 MP 2
 
@@ -7081,7 +7092,8 @@ x
 
 MP 3
 a)
-MP 5
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -7093,16 +7105,18 @@ MP 13
 MP 14
 MP 15
 MP 16
-MP 17
-b)
-MP 18
 
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
 
-MP 4
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+Kompetenzen / Berufsnummer
 
 Radiopharmazie
 
@@ -7113,17 +7127,21 @@ Strahlenmessung
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
+MP 17
+b)
+MP 18
+
+Handel, Wartung und Installation
+von medizinischen Röntgenanlagen
+
+MP 5
+
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
 Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
@@ -7140,7 +7158,8 @@ Diplomiertes Operationsfachpersonal
 Aufnahmetechniken und Untersuchungen
 
 Strahlenschutzkonforme
-Arbeitsmethoden mit radioaktivem Material unter Berücksichtigung des Optimierungsprinzips festlegen und überwachen
+Arbeitsmethoden mit radioaktivem Material unter Berücksichtigung des Optimierungsprinzips festlegen und
+überwachen
 x
 x
 x
@@ -7159,8 +7178,7 @@ x
 Strahlenschutzkonforme
 Arbeitsmethoden mit geschlossenen radioaktiven Quellen
 unter Berücksichtigung des
-Optimierungsprinzips festlegen
-und überwachen
+Optimierungsprinzips festlegen und überwachen
 x
 x
 x
@@ -7177,9 +7195,10 @@ x
 –
 
 45
-MP 2
-MP 4
-MP 5
+MP 3
+a)
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -7195,13 +7214,20 @@ MP 17
 b)
 MP 18
 
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 3
-a)
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
+MP 2
 
 Radiopharmazie
 
@@ -7219,21 +7245,14 @@ Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
 
+MP 5
+
 x
 
 –
 x
 
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
+46
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
@@ -7248,17 +7267,13 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Kompetenzen / Berufsnummer
-
-46
 MP 1
 MP 2
 
 Strahlenschutzkonforme
 Arbeitsmethoden mit Anlagen
 unter Berücksichtigung des
-Optimierungsprinzips festlegen
-und überwachen
+Optimierungsprinzips festlegen und überwachen
 x
 x
 x
@@ -7337,7 +7352,8 @@ x
 
 MP 3
 a)
-MP 5
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -7349,45 +7365,47 @@ MP 13
 MP 14
 MP 15
 MP 16
-MP 17
-b)
-MP 18
 
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
 
-MP 4
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
 
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+Kompetenzen / Berufsnummer
 
 Radiopharmazie
 
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
+MP 17
+b)
+MP 18
+
+Handel, Wartung und Installation
+von medizinischen Röntgenanlagen
+
+MP 5
+
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
 Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
 47
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-Übriges medizinisches Personal
-Dentalhygienikerinnen und Dentalhygieniker
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
 Dentalassistentinnen und Dentalassistenten
 Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
 Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-MP 1
-MP 2
-
-x
 –
 –
 –
@@ -7421,8 +7439,8 @@ x
 –
 x
 
-MP 4
-MP 5
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -7441,25 +7459,42 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+
+x
+
 MP 3
 a)
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 
+Dentalhygienikerinnen und Dentalhygieniker
+
+MP 2
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+MP 1
+
 Radiopharmazie
 
-Fachleute für medizinisch-technische
-Radiologie (FH)
+Übriges medizinisches Personal
 
 Das Bewilligungswesen
 organisieren und die Korrespondenz mit den zuständigen
 Behörden sicherstellen
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
 
 Rechtliche Grundlagen
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
 
 Datenintegrität gewährleisten
 und Datenverfälschungen
@@ -7476,16 +7511,9 @@ Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
 
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
+MP 5
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
+48
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
@@ -7500,9 +7528,6 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Kompetenzen / Berufsnummer
-
-48
 MP 1
 MP 2
 
@@ -7572,7 +7597,8 @@ x
 
 MP 3
 a)
-MP 5
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -7584,6 +7610,25 @@ MP 13
 MP 14
 MP 15
 MP 16
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Kompetenzen / Berufsnummer
+
+Radiopharmazie
+
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
 MP 17
 b)
 MP 18
@@ -7591,26 +7636,14 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 4
+MP 5
 
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
 
 Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
@@ -7704,9 +7737,10 @@ x
 –
 
 49
-MP 2
-MP 4
-MP 5
+MP 3
+a)
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -7722,12 +7756,19 @@ MP 17
 b)
 MP 18
 
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 3
-a)
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+MP 2
 
 Radiopharmazie
 
@@ -7745,16 +7786,9 @@ Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
 
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
+MP 5
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
+50
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
@@ -7769,9 +7803,6 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Kompetenzen / Berufsnummer
-
-50
 MP 1
 MP 2
 
@@ -7816,7 +7847,8 @@ x
 
 MP 3
 a)
-MP 5
+MP
+4
 MP 6
 MP 7
 MP 8
@@ -7828,6 +7860,25 @@ MP 13
 MP 14
 MP 15
 MP 16
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Kompetenzen / Berufsnummer
+
+Radiopharmazie
+
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
 MP 17
 b)
 MP 18
@@ -7835,21 +7886,16 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 4
+MP 5
 
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
 
 Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
-Fachleute für medizinisch-technische
-Radiologie (FH)
+Diplomierte Radiologiefachfrauen F
+Hund Radiologiefachmänner FH
 Medizinische Praxisassistentinnen und
 medizinische Praxisassistenten
 Medizinische Praxisassistentinnen und
@@ -7867,14 +7913,14 @@ und tiermedizinische Praxisassistenten
 
 Berufsnummer
 
-18
-19
+20
+21
 
 51
 MP 1
 MP 2
 
-Empfohlene Anzahl Unterrichtseinheiten der Ausbildung a)
+Empfohlene Anzahl Unterrichtseinheiten der Ausbildung
 120
 80
 560
@@ -7885,9 +7931,9 @@ Empfohlene Anzahl Unterrichtseinheiten der Ausbildung a)
 120
 16
 64
-4018
+4020
 16
-2419
+2421
 72
 40
 
@@ -7924,50 +7970,12 @@ Fortbildung in Jahren
 5
 5
 5
-5
-5
-
-Empfohlene Anzahl Unterrichtseinheiten einer Fortbildung a)
-8
-8
-8
-8
-8
-8
-8
-8
-8
-4
-4
-8
-8
-8
-8
-8
-
-MP 4
-MP 5
-b)
-
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
 
 MP 3
 b)
-
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Aus- und Fortbildungsumfang
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
-
+MP 4
+MP 5
+b)
 MP 6
 MP 7
 MP 8
@@ -7993,128 +8001,129 @@ MP 10
 Tiermedizinische Praxisassistent/innen
 tätig mit offenen radioaktiven Quellen
 
+Radiopharmazie
+Diplomierte Radiologiefachfrauen HF
+und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen HF
+und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+a)
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Aus- und Fortbildungsumfang
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
 Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
 
 Tabelle 3: Aus- und Fortbildungsumfang
 
-814.501.261
-
-Handel, Wartung und Installation von
-medizinischen Röntgenanlagen
-
-nein
-
-Tiermedizinische Praxisassistent/innen
-tätig mit offenen radioaktiven Quellen
-
-nein
-
-Tiermedizinische Praxisassistentinnen
-und tiermedizinische Praxisassistenten
-
-nein
-
-MP 14
-
-Diplomiertes Operationsfachpersonal
-
-nein
-
-MP 13
-
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen
-(inklusive DVT)
-
-ja j)
-
-MP 12
-
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-
-Dentalhygienikerinnen und Dentalhygieniker
-
-MP 10
-
-Dentalassistentinnen und Dentalassistenten
-
-Übriges medizinisches Personal
-
-MP 9
-
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-
-MP 8
-
-Medizinische Praxisassistentinnen und
-medizinische Praxisassistenten erweiterten Aufnahmetechniken
-
-MP 6
-
-nein
-
-MP 7
-
-Medizinische Praxisassistentinnen und
-medizinische Praxisassistenten
-
-MP 5
-b)
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-ja
-
-MP 4
-
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-ja
-
-MP 3
-b)
-
-Radiopharmazie
-
-MP 2
-
-Fachleute für medizinisch-technische
-Radiologie (FH)
-
-Anerkennungspflichtige Fortbildung notwendig
-
-MP 1
+5
+5
 
 Medizinphysik mit der Fachrichtung
 medizinische Bildgebung
 
+Diplomierte Radiologiefachfrauen HF
+und Radiologiefachmänner HF
+Diplomierte Radiologiefachfrauen HF
+und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+Diplomierte Radiologiefachfrauen F
+Hund Radiologiefachmänner FH
+Medizinische Praxisassistentinnen und
+medizinische Praxisassistenten
+Medizinische Praxisassistentinnen und
+medizinische Praxisassistenten erweiterten Aufnahmetechniken
+Übriges medizinisches Personal
+Dentalhygienikerinnen und Dentalhygieniker
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+Dentalassistentinnen und Dentalassistenten
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen
+(inklusive DVT)
+Diplomiertes Operationsfachpersonal
+Tiermedizinische Praxisassistentinnen
+und tiermedizinische Praxisassistenten
+Tiermedizinische Praxisassistent/innen
+tätig mit offenen radioaktiven Quellen
+Handel, Wartung und Installation von
+medizinischen Röntgenanlagen
+
 Berufsnummer
+
+52
+MP 1
+MP 2
+
+Empfohlene Anzahl Unterrichtseinheiten einer Fortbildung a)
+8
+8
+8
+8
+8
+8
+8
+8
+8
+4
+4
+8
+8
+8
+8
+8
+
+Anerkennungspflichtige Fortbildung notwendig
+ja
+ja
+nein
+ja j)
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+
+Radiopharmazie
 
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
 Schutz des ökologischen Gleichgewichts
 
+814.501.261
+
+MP 3
+b)
+MP 4
+MP 5
+b)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
 MP 11
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+c)
+MP 18
 
 Es bedeuten:
 a): Unterrichtseinheiten von mindestens 45 Minuten Dauer.
@@ -8125,56 +8134,28 @@ e): Die praktische Ausbildung erfolgt im Rahmen des formalen Bildungsgangs.
 f): 50 testierte Untersuchungen aus dem Bereich Achsenskelett innerhalb 18 Monate.
 g): In der Ausbildung ist ein praktischer Teil von mindestens 100 Unterrichtseinheiten enthalten.
 h): 30 testierte Orthopantomografien (OPT) und 20 Schädel Untersuchungen innerhalb 6 Monate.
+
+Strahlenschutz-Ausbildungsverordnung
+
 i): 20 testierte DVT Untersuchungen innerhalb 6 Monate.
 j): Anerkannte Fortbildung nur nötig, wenn Funktion als Strahlenschutz-Sachverständiger ausgeübt wird.
 
-52
-
-MP 15
-
-MP 16
-
-MP 17
-c)
-
-MP 18
-
-Ausbildungsinhalte
-
-Strahlenphysik
-
-Aufbau der Atome/ Nuklidkarte
+Tabelle 4: Aus- und Fortbildungsinhalte
+Es bedeuten:
+1: Kenntnisse: aufzählen, skizzieren, benennen, beschreiben, darstellen
+2: Verständnis: interpretieren, erklären, erläutern, formulieren, präsentieren
+3: Anwendung: anwenden, erstellen, lösen, durchführen, berechnen, gestalten, konfigurieren
+4: Analyse: auswählen, einteilen, analysieren, vergleichen
+5: Bewertung: beurteilen, entscheiden, urteilen, klassifizieren, evaluieren
+(Der Vergleich der Gewichtung ist nur innerhalb der Berufsnummer möglich)
+a): Die Ausbildungsdauer, Lerninhalte und Fortbildungsanforderungen sind in Anhang 4 Berufsnummer I 1 gegeben.
+b): Die Ausbildungsdauer, Lerninhalte und Fortbildungsanforderungen sind in Anhang 4 Berufsnummer I 19 gegeben.
 
 53
-MP 2
 
-3
-3
-MP 4
-MP 5
-a)
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
+814.501.261
 
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
+54
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 erweiterten Aufnahmetechniken
@@ -8186,44 +8167,13 @@ Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
 Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
 
-MP 3
-a)
+MP 2
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
-
-MP 1
-
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Berufsnummer
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
-
-Strahlenschutz-Ausbildungsverordnung
-
-814.501.261
-
-Tabelle 4: Aus- und Fortbildungsinhalte
-
-Es bedeuten:
-1: Kenntnisse: aufzählen, skizzieren, benennen, beschreiben, darstellen
-2: Verständnis: interpretieren, erklären, erläutern, formulieren, präsentieren
-3: Anwendung: anwenden, erstellen, lösen, durchführen, berechnen, gestalten, konfigurieren
-4: Analyse: auswählen, einteilen, analysieren, vergleichen
-5: Bewertung: beurteilen, entscheiden, urteilen, klassifizieren, evaluieren
-(Der Vergleich der Gewichtung ist nur innerhalb der Berufsnummer möglich)
-
-a): Die Ausbildungsdauer, Lerninhalte und Fortbildungsanforderungen sind in Anhang 4 Berufsnummer I 1 gegeben.
-b): Die Ausbildungsdauer, Lerninhalte und Fortbildungsanforderungen sind in Anhang 4 Berufsnummer I 19 gegeben.
-
+Aufbau der Atome/ Nuklidkarte
+3
+3
+2
 3
 2
 –
@@ -8235,34 +8185,7 @@ b): Die Ausbildungsdauer, Lerninhalte und Fortbildungsanforderungen sind in Anha
 –
 1
 2
-
-2
 3
-
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-Übriges medizinisches Personal
-Dentalhygienikerinnen und Dentalhygieniker
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-Dentalassistentinnen und Dentalassistenten
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-Diplomiertes Operationsfachpersonal
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-Berufsnummer
-
-54
-MP 1
-MP 2
 
 Radioaktive Zerfälle und
 Strahlenarten
@@ -8352,7 +8275,75 @@ Material
 –
 –
 
-Funktionsweise eines Beschleunigers
+MP 5 a)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Handel, Wartung und Installation
+von medizinischen Röntgenanlagen
+
+MP
+4
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+MP 3
+a)
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+
+Berufsnummer
+
+Radiopharmazie
+
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Strahlenphysik
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Ausbildungsinhalte
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
+Schutz des ökologischen Gleichgewichts
+
+814.501.261
+
+55
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+Übriges medizinisches Personal
+Dentalhygienikerinnen und Dentalhygieniker
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+Dentalassistentinnen und Dentalassistenten
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
+Diplomiertes Operationsfachpersonal
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
+
 5
 2
 2
@@ -8386,65 +8377,7 @@ Funktionsweise einer Röntgenröhre
 2
 5
 
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
-
-MP 5
-a)
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-MP 4
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-MP 3
-a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
-
-Schutz des ökologischen Gleichgewichts
-
-814.501.261
-
-55
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-Übriges medizinisches Personal
-Dentalhygienikerinnen und Dentalhygieniker
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-Dentalassistentinnen und Dentalassistenten
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-Diplomiertes Operationsfachpersonal
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-MP 1
-MP 2
-
+Streustrahlung am Patienten
 4
 4
 3
@@ -8461,9 +8394,9 @@ MP 2
 3
 2
 
-MP 4
-MP 5
-a)
+MP
+4
+MP 5 a)
 MP 6
 MP 7
 MP 8
@@ -8479,29 +8412,38 @@ MP 17
 b)
 MP 18
 
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+
+Funktionsweise eines Beschleunigers
 MP 3
 a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 
-Radiopharmazie
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
 
-Fachleute für medizinisch-technische
-Radiologie (FH)
+MP 2
 
-Streustrahlung am Patienten
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
 Medizinphysik mit der Fachrichtung
 medizinische Bildgebung
 
 Berufsnummer
+
+Radiopharmazie
+
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
@@ -8565,6 +8507,25 @@ Effektive biologische Wirkung
 2
 1
 
+56
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+
+Dentalhygienikerinnen und Dentalhygieniker
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+Dentalassistentinnen und Dentalassistenten
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
+Diplomiertes Operationsfachpersonal
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
+
+MP 2
+
 Strahlenempfindlichkeit von
 Organen (wT)
 3
@@ -8618,103 +8579,65 @@ Dosis – Wirkung/Risiko
 1
 
 Strahlenexposition der Bevölkerung
-
-56
-MP 2
-
 1
 1
+1
+1
+1
+–
+1
+1
+–
+1
+–
+–
+1
+1
+1
 
-MP 15
+MP
+4
+MP 5 a)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
 MP 16
-
-1
-1
-–
-1
-1
-–
-1
-–
-–
-1
-1
-1
-
+MP 17
+b)
 MP 18
 
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-1
-
-MP 17
-b)
-
+MP 15
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-MP 14
-Diplomiertes Operationsfachpersonal
-
-MP 13
-
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-
-MP 12
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-
-MP 11
-
-Dentalassistentinnen und Dentalassistenten
-
-MP 10
-
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-
-MP 9
-
-Dentalhygienikerinnen und Dentalhygieniker
-
-MP 8
 
 Übriges medizinisches Personal
 
-MP 7
-
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-
-MP 6
-
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-
-MP 5
-a)
-Fachleute für medizinisch-technische
-Radiologie (FH)
-
-MP 4
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
 MP 3
 a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
 
 MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
 
 Medizinphysik mit der Fachrichtung
 medizinische Bildgebung
 
 Berufsnummer
+
+Radiopharmazie
+
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
@@ -8759,8 +8682,19 @@ sowie individuelle Anwendungen nach Art. 28 und 29 StSV
 –
 –
 
-Information des Patienten oder
-Tierhalter über das strahlenbedingte Risiko
+57
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+Übriges medizinisches Personal
+Dentalhygienikerinnen und Dentalhygieniker
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+Dentalassistentinnen und Dentalassistenten
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
+Diplomiertes Operationsfachpersonal
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
+
 2
 2
 3
@@ -8793,28 +8727,6 @@ Indikationsstellung (ionisierende Strahlung versus Alternativen)
 –
 –
 –
-
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-Übriges medizinisches Personal
-Dentalhygienikerinnen und Dentalhygieniker
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-Dentalassistentinnen und Dentalassistenten
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-Diplomiertes Operationsfachpersonal
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-Berufsnummer
-
-57
-MP 1
-MP 2
 
 Überwachung von Untersuchungen
 1
@@ -8889,6 +8801,81 @@ Technik
 1
 3
 
+MP
+4
+MP 5 a)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Handel, Wartung und Installation
+von medizinischen Röntgenanlagen
+
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+
+Information des Patienten oder
+Tierhalter über das strahlenbedingte Risiko
+MP 3
+a)
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+MP 2
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Berufsnummer
+
+Radiopharmazie
+
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
+Strahlenschutz-Ausbildungsverordnung
+
+814.501.261
+
+58
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+Übriges medizinisches Personal
+Dentalhygienikerinnen und Dentalhygieniker
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+Dentalassistentinnen und Dentalassistenten
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
+Diplomiertes Operationsfachpersonal
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
+
+MP 2
+
 Anwendung des Optimierungsprinzips
 5
 5
@@ -8923,72 +8910,6 @@ Strahlenmessgeräte
 –
 –
 2
-
-MP 4
-MP 5
-a)
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
-
-MP 3
-a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Operationeller Strahlenschutz
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
-
-Strahlenschutz-Ausbildungsverordnung
-
-814.501.261
-
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-Übriges medizinisches Personal
-Dentalhygienikerinnen und Dentalhygieniker
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-Dentalassistentinnen und Dentalassistenten
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-Diplomiertes Operationsfachpersonal
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-Berufsnummer
-
-58
-MP 1
-MP 2
 
 Kontroll- und Überwachungsbereiche
 3
@@ -9059,40 +8980,7 @@ Material
 –
 –
 
-Sicherung von radioaktivem
-Material
-3
-3
-1
-3
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-5
-5
-5
-5
-4
-4
-4
-4
-4
-4
-4
-4
-4
-4
-4
-
+MP 5 a)
 MP 6
 MP 7
 MP 8
@@ -9111,29 +8999,32 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 5
-a)
+MP
+4
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-MP 4
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
 
 MP 3
 a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Berufsnummer
 
 Radiopharmazie
 
 Medizinphysik mit der Fachrichtung
 medizinische Bildgebung
 
-Strahlenschutzmassnahmen für
-Patient und Personal (insbesondere bei Personen mit erhöhtem
-Risiko) gegen:
-– äussere Bestrahlung
+Operationeller Strahlenschutz
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
@@ -9141,16 +9032,7 @@ Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
+59
 Übriges medizinisches Personal
 Dentalhygienikerinnen und Dentalhygieniker
 Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
@@ -9160,11 +9042,40 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Berufsnummer
+3
+1
+3
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-59
-MP 1
-MP 2
+Strahlenschutzmassnahmen für
+Patient und Personal (insbesondere bei Personen mit
+erhöhtem Risiko) gegen:
+– äussere Bestrahlung
+5
+5
+5
+5
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
 
 – innere Bestrahlung
 5
@@ -9217,8 +9128,7 @@ MP 2
 –
 –
 
-Persönliche Schutzausrüstung/Patientenschutz in Theorie
-und Praxis
+Persönliche Schutzausrüstung/Patientenschutz in Theorie und Praxis
 5
 5
 5
@@ -9252,6 +9162,89 @@ und Arbeitsplätzen
 –
 –
 –
+
+MP
+4
+MP 5 a)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Handel, Wartung und Installation
+von medizinischen Röntgenanlagen
+
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+
+3
+
+MP 3
+a)
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+
+MP 2
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Berufsnummer
+
+Radiopharmazie
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Sicherung von radioaktivem
+Material
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
+Strahlenschutz-Ausbildungsverordnung
+
+814.501.261
+
+60
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+Übriges medizinisches Personal
+Dentalhygienikerinnen und Dentalhygieniker
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+Dentalassistentinnen und Dentalassistenten
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
+Diplomiertes Operationsfachpersonal
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
+
+MP 2
 
 Personendekontamination
 3
@@ -9304,68 +9297,6 @@ an die Umwelt
 –
 –
 –
-
-MP 4
-MP 5
-a)
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
-
-MP 3
-a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
-
-Strahlenschutz-Ausbildungsverordnung
-
-814.501.261
-
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-Übriges medizinisches Personal
-Dentalhygienikerinnen und Dentalhygieniker
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-Dentalassistentinnen und Dentalassistenten
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-Diplomiertes Operationsfachpersonal
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-Berufsnummer
-
-60
-MP 1
-MP 2
 
 Dichtheitsprüfung von geschlossenen radioaktiven
 Quellen
@@ -9439,7 +9370,64 @@ in Kontrollbereichen
 3
 3
 
-Grundlagen der Strahlenmesstechnik
+MP 5 a)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Handel, Wartung und Installation
+von medizinischen Röntgenanlagen
+
+MP
+4
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+MP 3
+a)
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Berufsnummer
+
+Radiopharmazie
+
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
+Schutz des ökologischen Gleichgewichts
+
+814.501.261
+
+61
+Übriges medizinisches Personal
+Dentalhygienikerinnen und Dentalhygieniker
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+Dentalassistentinnen und Dentalassistenten
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
+Diplomiertes Operationsfachpersonal
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
+
 5
 5
 2
@@ -9472,71 +9460,6 @@ Messgerätekunde
 –
 –
 2
-
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
-
-MP 5
-a)
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-MP 4
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-MP 3
-a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Strahlenmessung
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
-
-Schutz des ökologischen Gleichgewichts
-
-814.501.261
-
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-Übriges medizinisches Personal
-Dentalhygienikerinnen und Dentalhygieniker
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-Dentalassistentinnen und Dentalassistenten
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-Diplomiertes Operationsfachpersonal
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-Berufsnummer
-
-61
-MP 1
-MP 2
 
 Dosisleistungs- und Ortsdosismessung
 3
@@ -9589,8 +9512,7 @@ Inkorporationsüberwachung
 –
 –
 
-Personendosismessung (externe
-Bestrahlung)
+Personendosismessung (externe Bestrahlung)
 3
 3
 3
@@ -9642,26 +9564,9 @@ der effektiven Dosis
 –
 –
 
-5
+MP
 4
-4
-4
-4
-4
-4
-4
-4
-4
-4
-4
-4
-5
-
-5
-
-MP 4
-MP 5
-a)
+MP 5 a)
 MP 6
 MP 7
 MP 8
@@ -9677,29 +9582,43 @@ MP 17
 b)
 MP 18
 
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+
+Grundlagen der Strahlenmesstechnik
 MP 3
 a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+
+MP 2
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+Berufsnummer
 
 Radiopharmazie
 
-Fachleute für medizinisch-technische
-Radiologie (FH)
-
-Röntgengerätekunde berufsspezifische Aspekte
 Medizinphysik mit der Fachrichtung
 medizinische Bildgebung
 
-Aufnahmetechnik und Untersuchungen
+Strahlenmessung
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
@@ -9707,34 +9626,47 @@ Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
 
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+erweiterten Aufnahmetechniken
+Übriges medizinisches Personal
+Dentalhygienikerinnen und Dentalhygieniker
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+Dentalassistentinnen und Dentalassistenten
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
+Diplomiertes Operationsfachpersonal
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Berufsnummer
+Aufnahmetechnik und Untersuchungen
 
-62
-MP 1
-MP 2
+Röntgengerätekunde berufsspezifische Aspekte
+5
+5
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+5
 
 Berufsspezifische Aufnahmetechniken im Niedrigdosisbereich nach Art. 26 StSV in der
 Radiologie
 5
 5
 4
-
-Berufsspezifische Aufnahmetechniken im Niedrigdosisbereich nach Art. 26 im intraoralen Zahnbereich
-–
-–
-–
-
-Berufsspezifische Aufnahmetechniken im Niedrigdosisbereich nach Art. 26 im extraoralen Zahnbereich (Orthopantomografie und Fernröntgen)
-–
-–
-–
-
-MP 15
-MP 16
-
+4
 4
 –
 4
@@ -9747,6 +9679,10 @@ MP 16
 –
 3
 
+Berufsspezifische Aufnahmetechniken im Niedrigdosisbereich nach Art. 26 im intraoralen Zahnbereich
+–
+–
+–
 –
 –
 –
@@ -9761,6 +9697,10 @@ MP 16
 –
 2
 
+Berufsspezifische Aufnahmetechniken im Niedrigdosisbereich nach Art. 26 im extraoralen Zahnbereich (Orthopantomografie und Fernröntgen)
+–
+–
+–
 –
 –
 –
@@ -9775,74 +9715,50 @@ MP 16
 –
 2
 
+62
+MP 5 a)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 17
+b)
 MP 18
 
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
+MP
 4
-
-MP 17
-b)
-
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
-
-MP 14
-Diplomiertes Operationsfachpersonal
-
-MP 13
-
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-
-MP 12
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-
-MP 11
-
-Dentalassistentinnen und Dentalassistenten
-
-MP 10
-
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-
-MP 9
-
-Dentalhygienikerinnen und Dentalhygieniker
-
-MP 8
-
-Übriges medizinisches Personal
-
-MP 7
-
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-erweiterten Aufnahmetechniken
-
-MP 6
-
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
-
-MP 5
-a)
-Fachleute für medizinisch-technische
-Radiologie (FH)
-
-MP 4
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
 
 MP 3
 a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+MP 2
 
 Radiopharmazie
 
+MP 1
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Berufsnummer
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
 
@@ -9850,12 +9766,9 @@ Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
-– Ohne CT und Mammografie
+5
 
 63
-MP 1
-MP 2
-
 –
 3
 –
@@ -9900,7 +9813,6 @@ MP 2
 3
 
 5
-5
 4
 4
 –
@@ -9915,15 +9827,11 @@ MP 2
 –
 –
 
-5
-5
-4
-4
-–
-
-MP 4
-MP 5
+MP 3
 a)
+MP
+4
+MP 5 a)
 MP 6
 MP 7
 MP 8
@@ -9942,9 +9850,11 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 3
-a)
+MP 2
+
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+MP 1
 
 Radiopharmazie
 
@@ -9990,21 +9900,22 @@ erweiterten Aufnahmetechniken
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
 
 Berufsspezifische Aufnahmetechniken im Niedrigdosisbereich nach Art. 26 im extraoralen Zahnbereich (digitale
 Volumentomografie)
-Fachleute für medizinisch-technische
-Radiologie (FH)
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
 
 Medizinphysik mit der Fachrichtung
 medizinische Bildgebung
 
 Berufsnummer
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
 
 Medizinphysik mit der Fachrichtung
 medizinische Strahlenphysik
@@ -10013,47 +9924,26 @@ Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
 
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-–
-
-–
-
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Fachleute für medizinisch-technische
-Radiologie (FH)
+64
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 erweiterten Aufnahmetechniken
-Übriges medizinisches Personal
-Dentalhygienikerinnen und Dentalhygieniker
-Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
-Dentalassistentinnen und Dentalassistenten
-Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
-Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
-Diplomiertes Operationsfachpersonal
-Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Berufsnummer
-
-64
-MP 1
 MP 2
 
-Umgang mit berufsspezifischen
-therapeutischen Anlagen
+– Ohne CT und Mammografie
+5
+5
+4
+4
+–
+–
+
+Umgang mit berufsspezifischen therapeutischen Anlagen
 5
 2
 3
@@ -10087,7 +9977,8 @@ Medizinische Teilchenbeschleuniger, Bestrahlungseinheiten
 –
 3
 
-Umgang mit offenen radioaktiven Quellen in der Nuklearmedizin (Human- oder Veterinärmedizin)
+Umgang mit offenen radioaktiven Quellen in der Nuklearmedizin (Human- oder
+Veterinärmedizin)
 3
 3
 3
@@ -10141,17 +10032,25 @@ Einstelltechnik
 3
 3
 
+MP
+4
+MP 5 a)
 MP 6
 MP 7
 MP 8
 MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
+
+–
+Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DVT)
+
+–
+–
+–
+
+–
+–
+–
+
 MP 17
 b)
 MP 18
@@ -10159,19 +10058,50 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 5
-a)
+MP 16
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 
-MP 4
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
+MP 15
+Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
+
+MP 14
+Diplomiertes Operationsfachpersonal
+
+MP 13
+
+Dentalassistentinnen und Dentalassistenten für die erweiterten Anwendungen
+
+–
+
+MP 12
+
+Dentalassistentinnen und Dentalassistenten
+
+MP 11
+
+Dentalhygienikerinnen und Dentalhygieniker (inklusive DVT)
+
+MP 10
+
+Dentalhygienikerinnen und Dentalhygieniker
+
+Übriges medizinisches Personal
 
 MP 3
 a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Berufsnummer
 
 Radiopharmazie
 
@@ -10182,13 +10112,9 @@ Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
+–
 
-Fachleute für medizinisch-technische
-Radiologie (FH)
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
+65
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 erweiterten Aufnahmetechniken
@@ -10201,14 +10127,6 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Berufsnummer
-
-65
-MP 1
-MP 2
-
-Bildqualitätsparameter unter
-Berücksichtigung der Patientenoder Personaldosen
 5
 5
 3
@@ -10244,8 +10162,7 @@ Bildverarbeitungstechnik
 
 Datenintegrität gewährleisten
 und Datenverfälschungen
-verhindern für den Datentransfer bei der Bestrahlungsplanung
-und Simulation.
+verhindern für den Datentransfer bei der Bestrahlungsplanung und Simulation.
 5
 2
 1
@@ -10262,8 +10179,8 @@ und Simulation.
 –
 –
 
-Archivierung und Lagerung von
-Bildern
+Archivierung und Lagerung
+von Bildern
 3
 3
 3
@@ -10298,9 +10215,9 @@ diagnostische Aufnahmetechniken
 4
 1
 
-MP 4
-MP 5
-a)
+MP
+4
+MP 5 a)
 MP 6
 MP 7
 MP 8
@@ -10316,18 +10233,36 @@ MP 17
 b)
 MP 18
 
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+
+Bildqualitätsparameter unter
+Berücksichtigung der Patienten- oder Personaldosen
 MP 3
 a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
+
+MP 2
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Berufsnummer
 
 Radiopharmazie
 
@@ -10338,8 +10273,7 @@ Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
 
-Medizinische Praxisassistentinnen
-und medizinische Praxisassistenten
+66
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 erweiterten Aufnahmetechniken
@@ -10352,10 +10286,6 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Berufsnummer
-
-66
-MP 1
 MP 2
 
 –
@@ -10462,6 +10392,7 @@ Wegleitungen
 3
 3
 
+MP 5 a)
 MP 6
 MP 7
 MP 8
@@ -10480,24 +10411,30 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 5
-a)
+MP
+4
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-MP 4
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
 
 MP 3
 a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Medizinische Praxisassistentinnen
+und medizinische Praxisassistenten
+
+Berufsnummer
 
 Radiopharmazie
 
-Fachleute für medizinisch-technische
-Radiologie (FH)
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
 
 Rechtliche Grundlagen
 Medizinphysik mit der Fachrichtung
@@ -10512,8 +10449,9 @@ Schutz des ökologischen Gleichgewichts
 
 814.501.261
 
-Fachleute für medizinisch-technische
-Radiologie (FH)
+67
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
@@ -10528,10 +10466,6 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Berufsnummer
-
-67
-MP 1
 MP 2
 
 Transportvorschriften
@@ -10586,6 +10520,56 @@ Internationale Empfehlungen
 –
 –
 3
+
+MP 5 a)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Handel, Wartung und Installation
+von medizinischen Röntgenanlagen
+
+MP
+4
+Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
+
+MP 3
+a)
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Berufsnummer
+
+Radiopharmazie
+
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
+Strahlenschutz-Ausbildungsverordnung
+
+814.501.261
+
+Koordination und Administration
 
 Rechtsstellung, Verantwortlichkeiten in Betrieben
 2
@@ -10657,55 +10641,9 @@ betroffenen Personen
 3
 5
 
-MP 4
-MP 5
-a)
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-Handel, Wartung und Installation
-von medizinischen Röntgenanlagen
-
-MP 3
-a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Koordination und Administration
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
-
-Strahlenschutz-Ausbildungsverordnung
-
-814.501.261
-
-Medizinphysik mit der Fachrichtung
-medizinische Bildgebung
-
-Fachleute für medizinisch-technische
-Radiologie (FH)
+68
+Diplomierte Radiologiefachfrauen
+FH und Radiologiefachmänner FH
 Medizinische Praxisassistentinnen
 und medizinische Praxisassistenten
 Medizinische Praxisassistentinnen
@@ -10720,13 +10658,10 @@ Dentalassistentinnen und Dentalassistenten erweiterten Anwendungen (inklusive DV
 Diplomiertes Operationsfachpersonal
 Tiermedizinische Praxisassistentinnen und tiermedizinische Praxisassistenten
 
-Berufsnummer
-
-68
-MP 1
 MP 2
 
-Strahlenschutz Aus- und Fortbildung des ausbildungspflichtigen Personals
+Strahlenschutz Aus- und
+Fortbildung des ausbildungspflichtigen Personals
 5
 5
 3
@@ -10796,10 +10731,34 @@ und Meldewesen
 3
 4
 
+MP 3
+a)
+MP
+4
+MP 5 a)
 MP 6
 MP 7
 MP 8
-MP 9
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+mit zusätzlicher Funktion als Sachverständige
+
+MP 1
+
+Diplomierte Radiologiefachfrauen
+HF und Radiologiefachmänner HF
+
+Medizinphysik mit der Fachrichtung
+medizinische Bildgebung
+
+Berufsnummer
+
+Radiopharmazie
+
+Medizinphysik mit der Fachrichtung
+medizinische Strahlenphysik
+
 MP 10
 MP 11
 MP 12
@@ -10814,24 +10773,8 @@ MP 18
 Handel, Wartung und Installation
 von medizinischen Röntgenanlagen
 
-MP 5
-a)
+MP 9
 Tiermedizinische Praxisassistent/innen tätig mit offenen radioaktiven Quellen
-
-MP 4
-Fachleute für medizinisch-technische
-Radiologie HF mit zusätzlicher
-Funktion als Sachverständige
-
-MP 3
-a)
-Fachleute für medizinisch-technische
-Radiologie (HF)
-
-Radiopharmazie
-
-Medizinphysik mit der Fachrichtung
-medizinische Strahlenphysik
 
 Schutz des ökologischen Gleichgewichts
 
@@ -12543,7 +12486,7 @@ oben genannten Tätigkeiten
 I 11
 – Strahlenschutz-Sachverständige
 beim Transport von radioaktivem
-Material20
+Material22
 
 – Eine anerkannte Strahlenschutzausbildung nach Tabelle 3
 
@@ -12575,7 +12518,7 @@ Radionukliden (NORM) nach Art. 9 Abs. 1 Bst. i StSV
 – Ausübung der Funktion als Strahlenschutz-Sachverständige für die
 oben genannten Tätigkeiten
 
-20
+22
 
 91
 
