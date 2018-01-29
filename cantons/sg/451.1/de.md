@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/72887/de"
+version: "2018-01-30"
+source: "https://www.lexfind.ch/tolv/185217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 451.1
 
 Polizeigesetz
-vom 10. April 1980 (Stand 1. September 2015)
+vom 10. April 1980 (Stand 30. Januar 2018)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 22. Mai 19791 Kenntnis genommen
@@ -42,8 +42,8 @@ Eingriffe in Freiheit und Eigentum bedürfen einer besonderen gesetzlichen
 Grundlage.
 1
 
-Ohne besondere gesetzliche Grundlage darf in Freiheit und Eigentum nur eingegriffen werden, wenn eine schwere und unmittelbare Gefährdung oder Störung der
-öffentlichen Sicherheit und Ordnung nicht anders abgewehrt werden kann.
+Ohne besondere gesetzliche Grundlage darf in Freiheit und Eigentum nur eingegriffen werden, wenn eine schwere und unmittelbare Gefährdung oder Störung
+der öffentlichen Sicherheit und Ordnung nicht anders abgewehrt werden kann.
 2
 
 1
@@ -70,7 +70,7 @@ Sie dürfen nicht über das hinausgehen, was zur Erreichung des verfolgten
 Zweckes erforderlich ist.
 2
 
-Sie dürfen nicht zu einem Nachteil führen, der in einem Missverhältnis zum verfolgten Zweck steht.
+Sie dürfen nicht zu einem Nachteil führen, der in einem Missverhältnis zum ver folgten Zweck steht.
 3
 
 II. Polizeibehörden
@@ -84,8 +84,8 @@ Polizeiliche Anordnungen
 a) im allgemeinen
 
 Die Regierung erlässt polizeiliche Anordnungen, wenn eine Gefährdung oder
-Störung der öffentlichen Sicherheit und Ordnung mehrere Gemeinden erfasst oder
-die Anordnungen des Gemeinderates nicht ausreichen.*
+Störung der öffentlichen Sicherheit und Ordnung mehrere Gemeinden erfasst
+oder die Anordnungen des Gemeinderates nicht ausreichen.*
 1
 
 2
@@ -96,7 +96,9 @@ Art. 5*
 
 b) Notverordnungen
 
-Die Regierung kann für beschränkte Zeit die zur Abwehr einer schweren und unmittelbaren Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung erforderlichen Notverordnungen erlassen und für Widerhandlungen Busse oder Verweis androhen.
+Die Regierung kann für beschränkte Zeit die zur Abwehr einer schweren und unmittelbaren Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung
+erforderlichen Notverordnungen erlassen und für Widerhandlungen Busse oder
+Verweis androhen.
 1
 
 2
@@ -185,9 +187,9 @@ Massnahmen;
 451.1
 b) führen Ermittlungen gemäss der Gesetzgebung über die Strafrechtspflege 5
 durch;
-c) überwachen und regeln den Verkehr auf öffentlichen Strassen gemäss der Gesetzgebung über den Strassenverkehr; 6
+c) überwachen und regeln den Verkehr auf öffentlichen Strassen gemäss der Gesetzgebung über den Strassenverkehr;6
 d) führen Aufträge von Verwaltungsorganen und Gerichten aus, soweit die polizeiliche Mithilfe in Gesetzen oder Verordnungen vorgesehen oder zum
-Vollzug von Gesetzen und Verordnungen unerlässlich ist; 7
+Vollzug von Gesetzen und Verordnungen unerlässlich ist;7
 e) unterstützen die Unfall- und Verbrechensverhütung;
 f) leisten Hilfe bei Unglücksfällen und suchen nach vermissten Personen.
 Art. 13*
@@ -275,8 +277,8 @@ Art. 18ter*
 
 b) Einsatz
 
-Die Kantonspolizei kann Sicherheitsassistentinnen und Sicherheitsassistenten zur
-Erfüllung folgender Aufgaben einsetzen:
+Die Kantonspolizei kann Sicherheitsassistentinnen und Sicherheitsassistenten
+zur Erfüllung folgender Aufgaben einsetzen:
 a) Aufnahme von Gefangenen;
 b) Zutrittskontrollen und Objektschutz von Gefängnissen;
 c) Durchführung von Polizeitransporten;8
@@ -296,8 +298,11 @@ Art. 20*
 
 Hilfskräfte
 
-Das zuständige Departement 9 kann in besonderen Fällen Privaten verkehrspolizeiliche Aufgaben übertragen.
+Das zuständige Departement9 kann in besonderen Fällen Privaten verkehrspolizeiliche Aufgaben übertragen.
 1
+
+Es kann Vereinbarungen über die Zusammenarbeit mit Privaten für den Transport von Häftlingen abschliessen.
+2
 
 8
 9
@@ -308,9 +313,6 @@ Sicherheits- und Justizdepartement; Art. 26 lit. d GeschR, sGS 141.3.
 5
 
 451.1
-Es kann Vereinbarungen über die Zusammenarbeit mit Privaten für den Transport von Häftlingen abschliessen.
-2
-
 3
 
 Das Polizeikommando regelt den Einsatz der Privaten.
@@ -366,12 +368,12 @@ Die Regierung erlässt durch Verordnung ergänzende Vorschriften über:
 a) die Organisation der Kantonspolizei;
 b) …
 c) das Personalrecht;
+d) Bekleidung und Ausrüstung.
 1
 
 6
 
 451.1
-d) Bekleidung und Ausrüstung.
 3. Polizeikräfte der Gemeinde
 Art. 23
 
@@ -499,8 +501,9 @@ schriftliche Verfügung verlangt werden.
 8
 
 451.1
-Der Rechtsschutz gegen schriftliche Verfügungen über Wegweisung und Fernhaltung richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai
-196510. Die Rechtsmittelfrist beginnt mit der schriftlichen Eröffnung der Verfügung. Das Rechtsmittel hat keine aufschiebende Wirkung.
+Der Rechtsschutz gegen schriftliche Verfügungen über Wegweisung und Fernhaltung richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom
+16. Mai 196510. Die Rechtsmittelfrist beginnt mit der schriftlichen Eröffnung der
+Verfügung. Das Rechtsmittel hat keine aufschiebende Wirkung.
 2
 
 Ist das Rechtsmittel begründet, stellt die Rechtsmittelinstanz die Rechtswidrigkeit
@@ -514,9 +517,9 @@ Kontrolle von Behältnissen
 Die Polizei kann im Rahmen fahndungspolizeilicher Kontrollen Personen verpflichten, mitgeführte Behältnisse zu öffnen und den Inhalt vorzuzeigen.
 1
 
-Sie kann die Behältnisse durchsuchen, wenn der dringende Verdacht besteht, dass
-sich darin Gegenstände befinden, die der Beschlagnahme 11 unterliegen. Vorbehalten bleiben die Bestimmungen des Gesetzes über die Strafrechtspflege über die
-Durchsuchung von Papieren.12
+Sie kann die Behältnisse durchsuchen, wenn der dringende Verdacht besteht,
+dass sich darin Gegenstände befinden, die der Beschlagnahme 11 unterliegen. Vorbehalten bleiben die Bestimmungen des Gesetzes über die Strafrechtspflege über
+die Durchsuchung von Papieren.12
 2
 
 Art. 31
@@ -634,7 +637,8 @@ a) zum Schutz wichtiger Polizeigüter, namentlich zur Gefahrenabwehr;
 b) um eine strafbare Handlung zu verhindern oder aufzuklären.
 1
 
-Unter den gleichen Voraussetzungen kann die Funkübermittlung für andere Polizeikorps und das Grenzwachtkorps gegenseitig zugänglich gemacht werden.*
+Unter den gleichen Voraussetzungen kann die Funkübermittlung für andere
+Polizeikorps und das Grenzwachtkorps gegenseitig zugänglich gemacht werden.*
 1bis
 
 Die Informationen dürfen in einer elektronischen Datensammlung bearbeitet
@@ -745,7 +749,8 @@ e) Überprüfung und Entschädigung
 Die in Gewahrsam genommene Person kann durch die Anklagekammer überprüfen lassen, ob die Anordnung des Gewahrsams rechtmässig und ob dieser aufgrund der Sachlage zum Zeitpunkt der Überprüfung begründet war.
 1
 
-Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf Schadenersatz und Genugtuung gegenüber dem Staat. Wer den Entschädigungsfall vorsätzlich oder grobfahrlässig verursacht hat, kann gegenüber dem Staat ersatzpflichtig erklärt werden. Vorbehalten bleiben Ansprüche nach dem Verantwortlichkeitsgesetz.16
+Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf Schadenersatz und Genugtuung gegenüber dem Staat. Wer den Entschädigungsfall
+vorsätzlich oder grobfahrlässig verursacht hat, kann gegenüber dem Staat ersatzpflichtig erklärt werden. Vorbehalten bleiben Ansprüche nach dem Verantwortlichkeitsgesetz.16
 2
 
 Das Gesuch um Überprüfung oder Entschädigung ist der Anklagekammer innert
@@ -797,7 +802,8 @@ hin, dass sie die Übermittlung ablehnen kann;
 die Möglichkeit zur Anrufung des Zivilrichters.
 
 Kommen Kindes- oder Erwachsenenschutzmassnahmen in Betracht, meldet die
-Polizei die Wegweisung so bald als möglich der Kindes- und Erwachsenenschutz behörde des Wohnorts oder, bei Gefahr im Verzug, des Aufenthaltsorts der betroffenen Personen oder des betroffenen Kindes.
+Polizei die Wegweisung so bald als möglich der Kindes- und Erwachsenenschutzbehörde des Wohnorts oder, bei Gefahr im Verzug, des Aufenthaltsorts der
+betroffenen Personen oder des betroffenen Kindes.
 3
 
 Art. 43ter*
@@ -883,9 +889,10 @@ Art. 48*
 b) Zuführung von Minderjährigen und Personen unter umfassender
 Beistandschaft
 
-Die Kindes- und Erwachsenenschutzbehörde kann auf Antrag verfügen, dass eine
-minderjährige Person oder eine Person unter umfassender Beistandschaft, die sich
-der elterlichen oder behördlichen Aufsicht entzieht, polizeilich zugeführt wird.
+Die Kindes- und Erwachsenenschutzbehörde kann auf Antrag verfügen, dass
+eine minderjährige Person oder eine Person unter umfassender Beistandschaft, die
+sich der elterlichen oder behördlichen Aufsicht entzieht, polizeilich zugeführt
+wird.
 1
 
 2
@@ -913,26 +920,34 @@ Hilfeleistung Privater
 Bei einem Unglücksfall oder bei Gemeingefahr kann die Polizei jedermann zu einer zumutbaren Hilfeleistung verpflichten.
 1
 
-Der Staat oder die Gemeinde haftet ohne Rücksicht auf ein Verschulden ihrer Organe für den Schaden, den Private bei der Hilfeleistung erleiden. Die Vorschriften
-des Verantwortlichkeitsgesetzes18 werden sachgemäss angewendet.
+Der Staat oder die Gemeinde haftet ohne Rücksicht auf ein Verschulden ihrer
+Organe für den Schaden, den Private bei der Hilfeleistung erleiden. Die Vorschriften des Verantwortlichkeitsgesetzes18 werden sachgemäss angewendet.
 2
 
 Art. 50bis*
 
 Überwachung des Fernmeldeverkehrs
 
-Der Kommandant der Kantonspolizei kann im Rahmen von Art. 3 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 200019 eine Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden.20*
+Eine Überwachung des Fernmeldeverkehrs kann im Rahmen von Art. 1 des
+Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs
+vom 18. März 201619 anordnen:*
+a)* um vermisste Person zu finden:20
+1. der Kommandant der Kantonspolizei;
+2. der Kommandant der Stadtpolizei St.Gallen, wenn die Person ab dem Gebiet der Stadt St.Gallen vermisst wird;
+b)* um eine Person zu finden, die zu einer Freiheitsstrafe verurteilt wurde oder
+gegen die eine freiheitsentziehende Massnahme angeordnet wurde 21: der
+Kommandant der Kantonspolizei auf Antrag der zuständigen Justizvollzugsbehörde.
 1
 
-Für Personen, die ab der Stadt St.Gallen vermisst werden, steht diese Befugnis
-dem Kommandanten der Stadtpolizei St.Gallen zu.
 2
 
-Die Anordnung bedarf der Genehmigung durch das Zwangsmassnahmengericht.21*
+…*
+
+Die Anordnung bedarf der Genehmigung durch das kantonale Zwangsmassnahmengericht.*
 3
 
 Gegen die Überwachung kann Beschwerde bei der Anklagekammer erhoben
-werden.22*
+werden.*
 4
 
 Art. 50ter*
@@ -944,38 +959,35 @@ Art. 51
 Privatdetektive
 
 Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer Bewilligung des
-zuständigen Departementes.23
+zuständigen Departementes.22
 1
-
-Die Bewilligung wird natürlichen Personen erteilt, die handlungsfähig sind und
-nach Vorleben und Ausbildung für eine einwandfreie Berufsausübung hinreichend
-Gewähr bieten.
-2
-
-Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung nicht
-mehr bestehen.
-3
 
 18
 19
 20
 21
 22
-23
 
 16
 
 sGS 161.1.
-SR 780.1.
-Art. 12 Bst. f dieses Erlasses.
-Art. 3 Abs. 3 und 4 BÜPF, SR 780.1.
-Art. 3 Abs. 3 und 4 BÜPF, SR 780.1.
+SR 780.1 ; abgekürzt BÜPF.
+Art. 12 Bst. f dieses Erlasses; Art. 35 und 37 BÜPF, SR 780.1.
+Art. 36 f. BÜPF, SR 780.1.
 Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
 
 451.1
+Die Bewilligung wird natürlichen Personen erteilt, die handlungsfähig sind und
+nach Vorleben und Ausbildung für eine einwandfreie Berufsausübung hinreichend Gewähr bieten.
+2
+
+Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung nicht
+mehr bestehen.
+3
+
 4
 
-Die Regierung regelt die Einzelheiten durch Verordnung. 24*
+Die Regierung regelt die Einzelheiten durch Verordnung. 23*
 
 Art. 51bis*
 
@@ -1000,14 +1012,14 @@ oder wiederholt verletzt werden.
 Die Regierung regelt die Einzelheiten durch Verordnung.
 
 Art. 51quater* Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
-Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 200725 sind:
+Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 200724 sind:
 a) für das Gebiet der Stadt St.Gallen die von der politischen Gemeinde St.Gallen
 bezeichnete Stelle;
 b) für das übrige Kantonsgebiet das Polizeikommando der Kantonspolizei.
 1
 
 Über die Rechtmässigkeit des Polizeigewahrsams nach Art. 8 Abs. 5 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom
-15. November 200726 entscheidet die Anklagekammer.
+15. November 200725 entscheidet die Anklagekammer.
 2
 
 Art. 52
@@ -1017,15 +1029,9 @@ Kostenersatz
 Wer polizeiliche Massnahmen verursacht, kann zum Ersatz der Kosten verpflichtet werden.
 1
 
-Die Regierung regelt durch Verordnung die Vergütung für Einsätze der Kantonspolizei, insbesondere für:*
-a) den Ordnungsdienst bei privaten Veranstaltungen,
-b) den besonderen Schutz Privater,
-c) Tatbestandsaufnahme und Ermittlung im Strafverfahren,
-2
-
+23
 24
 25
-26
 
 Privatdetektivverordnung, sGS 451.13.
 sGS 451.51.
@@ -1034,7 +1040,13 @@ sGS 451.51.
 17
 
 451.1
+Die Regierung regelt durch Verordnung die Vergütung für Einsätze der Kantonspolizei, insbesondere für:*
+a) den Ordnungsdienst bei privaten Veranstaltungen,
+b) den besonderen Schutz Privater,
+c) Tatbestandsaufnahme und Ermittlung im Strafverfahren,
 d) die Suche nach vermissten Personen.
+2
+
 Art. 52bis*
 
 Gästekontrolle
@@ -1046,14 +1058,14 @@ wahrheitsgetreuen Ausfüllen des Hotelmeldescheins aufzufordern. Für Gästegrup
 Hotelmeldeschein und Listen von Gästegruppen sind während fünf Jahren aufzubewahren und der Polizei auf Verlangen herauszugeben.
 2
 
-IVbis. Observation, verdeckte Fahndung und verdeckte Ermittlung* (4bis.)
+IVbis. Observation, verdeckte Fahndung und verdeckte Ermittlung*(4bis.)
 Art. 52ter*
 
 Observation
 
 Die Kantonspolizei kann Personen und Sachen an allgemein zugänglichen Orten
 verdeckt beobachten und dabei Bild- und Tonaufzeichnungen machen, wenn:
-a) Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen. 27 kommen
+a) Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen. 26 kommen
 könnte und
 b) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder
 unverhältnismässig erschwert würden.
@@ -1062,33 +1074,31 @@ unverhältnismässig erschwert würden.
 Hat eine Observation einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Kommandanten der Kantonspolizei.
 2
 
-Art. 283 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 28 über
+Art. 283 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 27 über
 die Mitteilung an die von einer Observation betroffenen Personen wird sachgemäss angewendet.
 3
 
-Art. 52quater* Verdeckte Fahndung
-a) Begriff
-Verdeckte Fahndung nach diesem Gesetz hat zum Zweck, mit Angehörigen der
-Kantonspolizei und der Stadtpolizei St.Gallen, deren wahre Identität und Funktion
-nicht erkennbar ist, im Rahmen kurzer Einsätze ohne Verwendung einer Legende
-nach Art. 52septies dieses Gesetzes die Vorbereitung von Verbrechen und Vergehen.29 zu erkennen oder solche Straftaten zu verhindern.
-1
-
+26
 27
-28
-29
 
 18
 
 Art. 10 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, (SR 311.0;abgekürzt
 StGB).
 SR 312.0.
-Art. 10 StGB, SR 311.0.
 
 451.1
+Art. 52quater* Verdeckte Fahndung
+a) Begriff
+Verdeckte Fahndung nach diesem Gesetz hat zum Zweck, mit Angehörigen der
+Kantonspolizei und der Stadtpolizei St.Gallen, deren wahre Identität und Funktion
+nicht erkennbar ist, im Rahmen kurzer Einsätze ohne Verwendung einer Legende
+nach Art. 52septies dieses Gesetzes die Vorbereitung von Verbrechen und Vergehen.28 zu erkennen oder solche Straftaten zu verhindern.
+1
+
 Art. 52quinquies* b) Voraussetzungen
 Die Kantonspolizei kann eine verdeckte Fahndung anordnen, wenn:
-a) hinreichende Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.30 kommen könnte und
+a) hinreichende Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.29 kommen könnte und
 b andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder
 unverhältnismässig erschwert würden.
 1
@@ -1098,7 +1108,7 @@ Genehmigung durch den Kommandanten der Kantonspolizei.
 2
 
 Art. 52sexies* c) Durchführung
-Es werden sachgemäss die folgenden Bestimmungender Schweizerischen Strafprozessordung vom 5. Oktober 200731 angewendet:
+Es werden sachgemäss die folgenden Bestimmungender Schweizerischen Strafprozessordung vom 5. Oktober 200730 angewendet:
 a) für die Anforderungen an die eingesetzten Polizeibeamten Art. 287;
 b) für die Aufgaben der verdeckten Fahnder und Führungspersonen Art.291 bis
 294;
@@ -1116,33 +1126,33 @@ die Vorbereitung von besonders schweren Straftaten zu erkennen oder besonders
 schwere Straftaten zu verhindern.
 1
 
+28
+29
+30
+
+Art. 10 StGB, SR 311.0.
+Art. 10 StGB, SR 311.0.
+SR 312.0.
+
+19
+
+451.1
 Art. 52octies* b) Voraussetzungen und Genehmigung
 Die Kantonspolizei kann eine verdeckte Ermittlunganordnen, wenn:
 a) hinreichende Anzeichen bestehen, dass es zu einer in Art. 286 Abs. 2 der
-Schweizerischen Strafprozessordnung vom 5. Oktober 200732 genannten
+Schweizerischen Strafprozessordnung vom 5. Oktober 2007 31 genannten
 Straftat kommen könnte;
 b) die Schwere der Straftat die verdeckte Ermittlung rechtfertigt und
 c) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder
 unverhältnismässig erschwert würden.
 1
 
-30
-31
-32
-
-Art. 10 StGB, SR 311.0.
-SR 312.0.
-SR 312.0.
-
-19
-
-451.1
 Der Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers bedarf
 der vorgängigen Genehmigung durch das Zwangsmassnahmengericht.
 2
 
 Art. 52novies* Durchführung
-Es werden sachgemäss die folgenden Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 200733 angewendet:
+Es werden sachgemäss die folgenden Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 200732 angewendet:
 a) für die Anforderungen an die eingesetzten Personen Art. 287;
 b) für Legende und Zusicherung der Anonymität Art. 288 und 151;
 c) für Stellung, Aufgaben und Pflichten der verdeckten Ermittler und Führungspersonen Art. 290 bis 294;
@@ -1153,56 +1163,54 @@ e) für Beendigung und Mitteilung des Einsatzes Art. 297 und 298.
 V. Schlussbestimmungen
 Art. 53
 
-34
+33
 
 Art. 54
 
-35
+34
 
 Art. 55
 
-36
+35
 
 Art. 56
 
-37
+36
 
 Art. 57
 
-38
+37
 
-Art. 58
-
-Aufhebung bisherigen Rechts
-
-(V.)
-
-Es werden aufgehoben:
-a) das Gesetz über die Kantonspolizei vom 9. August 1954;39
-b)* Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29. Dezember 1947;40
-1
-
+31
+32
 33
 34
 35
 36
 37
-38
-39
-40
 
 20
 
+SR 312.0.
 SR 312.0.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 12–39 (sGS 451.1).
-nGS 16–52 (sGS 151.1).
+
+(V.)
 
 451.1
+Art. 58
+
+Aufhebung bisherigen Rechts
+
+Es werden aufgehoben:
+a) das Gesetz über die Kantonspolizei vom 9. August 1954;38
+b)* Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29. Dezember 1947;39
+1
+
 Art. 59
 
 Übergangsbestimmung
@@ -1217,6 +1225,12 @@ Art. 60
 Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.*
+
+38
+39
+
+nGS 12–39 (sGS 451.1).
+nGS 16–52 (sGS 151.1).
 
 21
 
@@ -1262,6 +1276,7 @@ Art. 39
 Art. 39bis
 Art. 39bis
 Art. 39bis, Abs. 1
+Art. 39bis, Abs. 1bis
 
 22
 
@@ -1304,6 +1319,7 @@ geändert
 eingefügt
 Artikeltitel geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 37–61
@@ -1423,14 +1439,16 @@ keine Angabe
 01.09.2015
 
 2015-068
+2015-068
 
 04.08.2015
+04.08.2015
 
+01.09.2015
 01.09.2015
 
 451.1
 Bestimmung
-Art. 39bis, Abs. 1bis
 Art. 39ter
 Art. 40
 Art. 41
@@ -1448,7 +1466,13 @@ Art. 43quinquies
 Art. 48
 Art. 50bis
 Art. 50bis, Abs. 1
+Art. 50bis, Abs. 1
+Art. 50bis, Abs. 1, a)
+Art. 50bis, Abs. 1, b)
+Art. 50bis, Abs. 2
 Art. 50bis, Abs. 3
+Art. 50bis, Abs. 3
+Art. 50bis, Abs. 4
 Art. 50bis, Abs. 4
 Art. 50ter
 Art. 51, Abs. 4
@@ -1469,7 +1493,6 @@ Art. 60, Abs. 1
 
 Änderungstyp
 eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -1486,8 +1509,14 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1506,7 +1535,6 @@ geändert
 geändert
 
 nGS-Fundstelle
-2015-068
 47–17
 45–102
 45–102
@@ -1524,8 +1552,14 @@ nGS-Fundstelle
 47–149
 44–16
 2014-016
+2018-028
+2018-028
+2018-028
+2018-028
 2014-016
+2018-028
 2014-016
+2018-028
 44–46
 33–106
 39–118
@@ -1544,7 +1578,6 @@ nGS-Fundstelle
 33–106
 
 Erlassdatum
-04.08.2015
 29.11.2011
 03.08.2010
 03.08.2010
@@ -1562,8 +1595,14 @@ Erlassdatum
 24.04.2012
 18.09.2008
 19.11.2013
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
 19.11.2013
+30.01.2018
 19.11.2013
+30.01.2018
 18.09.2008
 18.09.1998
 03.08.2004
@@ -1582,7 +1621,6 @@ Erlassdatum
 18.06.1998
 
 Vollzugsbeginn
-01.09.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1600,8 +1638,14 @@ keine Angabe
 01.01.2013
 keine Angabe
 01.01.2014
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
 01.01.2014
+30.01.2018
 01.01.2014
+30.01.2018
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1618,30 +1662,14 @@ keine Angabe
 01.01.2014
 01.01.2014
 keine Angabe
-
-Änderungstyp
-Grunderlass
-aufgehoben
-
-nGS-Fundstelle
-37–61
-31–27
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-10.04.1980
-01.01.1981
-09.11.1995
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 38
 
 23
 
 451.1
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+10.04.1980
+09.11.1995
 18.06.1998
 18.06.1998
 18.06.1998
@@ -1682,15 +1710,11 @@ Erlassdatum
 03.08.2010
 03.08.2010
 03.08.2010
-03.08.2010
-03.08.2010
-25.01.2011
 
 24
 
 Vollzugsbeginn
-keine Angabe
-keine Angabe
+01.01.1981
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1734,6 +1758,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Erlass
+Art. 38
 Gliederungstitel 2.1.
 Art. 4, Abs. 1
 Art. 6, Abs. 1
@@ -1774,11 +1800,10 @@ Art. 34
 Art. 35
 Art. 40
 Art. 41
-Art. 42bis
-Art. 43quater
-Art. 14
 
 Änderungstyp
+Grunderlass
+aufgehoben
 geändert
 geändert
 geändert
@@ -1817,13 +1842,12 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+37–61
+31–27
 33–106
 33–106
 33–106
@@ -1864,12 +1888,12 @@ nGS-Fundstelle
 45–102
 45–102
 45–102
-45–102
-45–102
-47–31
 
 451.1
 Erlassdatum
+03.08.2010
+03.08.2010
+25.01.2011
 25.01.2011
 25.01.2011
 25.01.2011
@@ -1906,6 +1930,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1928,6 +1955,9 @@ keine Angabe
 01.09.2015
 
 Bestimmung
+Art. 42bis
+Art. 43quater
+Art. 14
 Art. 16
 Art. 17
 Art. 18
@@ -1958,14 +1988,35 @@ Art. 39bis
 
 04.08.2015
 04.08.2015
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
 
 01.09.2015
 01.09.2015
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
 
 Art. 39bis, Abs. 1
 Art. 39bis, Abs. 1bis
+Art. 50bis, Abs. 1
+Art. 50bis, Abs. 1, a)
+Art. 50bis, Abs. 1, b)
+Art. 50bis, Abs. 2
+Art. 50bis, Abs. 3
+Art. 50bis, Abs. 4
 
 Änderungstyp
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -1995,8 +2046,17 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
 
 nGS-Fundstelle
+45–102
+45–102
+47–31
 47–31
 47–31
 47–31
@@ -2026,5 +2086,11 @@ nGS-Fundstelle
 2015-068
 2015-068
 2015-068
+2018-028
+2018-028
+2018-028
+2018-028
+2018-028
+2018-028
 
 25
