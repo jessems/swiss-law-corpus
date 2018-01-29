@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180101-fr-pdf-a.pdf"
+version: "2018-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la Banque nationale suisse
 (Ordonnance de la Banque nationale, OBN)
-du 18 mars 2004 (Etat le 1er janvier 2018)
+du 18 mars 2004 (Etat le 30 janvier 2018)
 
 La Banque nationale suisse,
 vu les art. 15, al. 3, 17, al. 2, 18, al. 5, 20, al. 31, et 23, al. 1, de la loi du
@@ -1961,23 +1961,24 @@ mensuelle
 Délai de remise des données
 à compter de la date
 de référence de l’enquête:
+
+17 jours
+
 Dispositions particulières:
+
+–
 
 77
 
 78
 79
 
-17 jours
-les banques établies dans la Principauté de Liechtenstein sont tenues de renseigner, indépendamment des
-valeurs seuils indiquées ci-dessus
-
 Nouvelle teneur selon le ch. II de l’O de la BNS du 3 sept. 2009 (RO 2009 6373). Mise à
 jour selon le ch. I de l’O de la BNS du 23 juin 2011 (RO 2011 5043), le ch. II des O de la
 BNS du 10 juin 2013 (RO 2013 1987), du 7 mai 2014 (RO 2014 3023), les errata du
 24 fév. 2015 (RO 2015 643), du 10 mars 2015 (RO 2015 767), le ch. II de l’O de la BNS
 du 26 nov. 2015 (RO 2015 5307) et le ch. I de l’O de la BNS du 8 juin 2017, en vigueur
-depuis le 1er janv. 2018 (RO 2017 6495).
+depuis le 1er janv. 2018 (RO 2017 6495). Erratum du 30 janv. 2018 (RO 2018 527).
 Chap. 4, art 25 à 42, de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne
 (RS 952.02).
 Circ.-FINMA 2015/1 Comptabilité banques, du 27 mars 2014.
@@ -1995,9 +1996,7 @@ monétaire
 
 Objet de l’enquête:
 
-collecte de données sur les postes du bilan
-permettant une première estimation des masses
-monétaires
+collecte de données sur les postes du bilan permettant une première estimation des agrégats monétaires
 
 Type d’enquête:
 
@@ -2011,7 +2010,7 @@ dépassent 1,5 milliard de francs
 
 Niveau de consolidation:
 
-comptoirs
+comptoir
 
 Fréquence:
 
@@ -2023,13 +2022,7 @@ référence de l’enquête:
 10 jours
 Dispositions particulières:
 
-28
-
 –
-
-951.131
-
-O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -2071,20 +2064,26 @@ Fréquence:
 
 annuelle
 
+80
+81
+
+28
+
+Chap. 4, art. 25 à 42 de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne
+(RS 952.02).
+Circ.-FINMA 2015/1 Comptabilité banques, du 27 mars 2014.
+
+951.131
+
+O de la Banque nationale
+
 Délai de remise des données à
 compter de la date de
 référence de l’enquête:
 3 mois
 Dispositions particulières:
 
-80
-81
-
 –
-
-Chap. 4, art. 25 à 42 de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne
-(RS 952.02).
-Circ.-FINMA 2015/1 Comptabilité banques, du 27 mars 2014.
 
 29
 
