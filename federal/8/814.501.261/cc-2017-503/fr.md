@@ -4,8 +4,8 @@ sr: "814.501.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/503"
 title: "Ordonnance du DFI du 26 avril 2017 sur les formations, les formations continues et les activités autorisées en matière de radioprotection (Ordonnance sur la formation en radioprotection)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/503/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-503-20180101-fr-pdf-a.pdf"
+version: "2018-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/503/20180130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-503-20180130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du DFI
 sur les formations, les formations continues et les activités
 autorisées en matière de radioprotection
 (Ordonnance sur la formation en radioprotection)
-du 26 avril 2017 (Etat le 1er janvier 2018)
+du 26 avril 2017 (Etat le 30 janvier 2018)
 
 Le Département fédéral de l’intérieur (DFI), en accord avec l’Inspection fédérale
 de la sécurité nucléaire (IFSN) et le Département fédéral de la défense,
@@ -1247,40 +1247,6 @@ x
 
 x
 
-Stocker des matières radioactives
-conformément aux dispositions
-légales
-
-x
-
-–
-
-x
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Radioprotection opérationnelle
 
 16
@@ -1362,6 +1328,40 @@ de sources radioactives non
 scellées
 
 O sur la formation en radioprotection
+
+Stocker des matières radioactives
+conformément aux dispositions
+légales
+
+x
+
+–
+
+x
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 Éliminer les déchets radioactifs et
 gérer les rejets dans les eaux usées
@@ -1465,41 +1465,6 @@ x
 
 –
 
-Garantir le fonctionnement des
-instruments de mesure nécessaires
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-–
-
-x
-
-x
-
-x
-
-x
-
-Effectuer la mesure des rayonnements et interpréter les résultats
-
 x
 
 x
@@ -1531,83 +1496,104 @@ x
 x
 
 Mesure des radiations
+Garantir le fonctionnement des
+instruments de mesure nécessaires
 
 17
 
-814.501.261
-
-MA 14
-
-MA 15
-a)
-
-MA 16
-
-Médecine vétérinaire: installations pour applications élargies
-
-Médecine vétérinaire: installations pour applications diagnostiques
-
-MA 13
-
-Médecine dentaire: applications
-diagnostiques élargies
-
-MA 12
-
-Médecine dentaire
-
-MA 11
-
-Tous les médecins
-
-MA 10
+Anesthésiologie, Angiologie,
+Chirurgie, Gastroentérologie
+Médecine interne générale,
+Pédiatrie,
+Chiropratique
+Médecine interne générale,
+pédiatrie,
+Oto-rhino-laryngologie
 
 Chirurgie orale et maxillo-faciale
 
-MA 9
+Tous les médecins
 
-Oto-rhino-laryngologie
+Médecine dentaire
 
-MA 8
+Médecine dentaire: applications
+diagnostiques élargies
+Médecine vétérinaire: installations pour applications diagnostiques
 
-Médecine interne générale,
-pédiatrie,
-
-MA 7
-
-Chiropratique
-
-MA 6
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 5
-
-Anesthésiologie, Angiologie,
-Chirurgie, Gastroentérologie
-
-MA 4
-
-Radiologie
-
-MA 3
-
-Médecine nucléaire
-
-MA 2
-
-Dermatologie
-Vénéréologie
+Effectuer la mesure des rayonnements et interpréter les résultats
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+–
+x
+x
+x
+x
 
 Effectuer les mesures des matières
 ou des secteurs de libérations pour
 conformément à l’art. 83 et 106
 ORaP
+–
+–
+x
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+–
+x
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+18
 MA 1
+MA 2
+MA 3
+MA 4
+MA 5
+MA 6
+MA 7
+MA 8
+MA 9
+MA 10
+MA 11
+MA 12
+MA 13
+MA 14
+MA 15
+a)
+MA 16
 
-Radio-oncologie/radiothérapie
+Médecine vétérinaire: installations pour applications élargies
+
+Radiologie
 
 Compétences/n° de profession
 
@@ -1615,109 +1601,22 @@ Médecine vétérinaire: utilisation
 de sources radioactives non
 scellées
 
-Protection de l’équilibre écologique
+Médecine nucléaire
 
-–
-
-–
-
-x
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Techniques et examens radiologiques
 Définir des méthodes de travail
 conformes aux règles de radioprotection pour les matières radioactives en tenant compte du principe
 d’optimisation et les surveiller
+Dermatologie
+Vénéréologie
+
+Techniques et examens radiologiques
+Radio-oncologie/radiothérapie
+
+Protection de l’équilibre écologique
+
+814.501.261
 
 x
-
-–
-
-x
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Définir des méthodes de travail
-conformes aux règles de radioprotection pour les sources radioactives scellées en tenant compte du
-principe d’optimisation et les
-surveiller
-
-x
-
-–
-
-x
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-18
 
 814.501.261
 
@@ -1796,6 +1695,41 @@ de sources radioactives non
 scellées
 
 O sur la formation en radioprotection
+
+Définir des méthodes de travail
+conformes aux règles de radioprotection pour les sources radioactives scellées en tenant compte du
+principe d’optimisation et les
+surveiller
+
+x
+
+–
+
+x
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 Définir des méthodes de travail
 conformes aux règles de radioprotection pour les installations en
@@ -1898,6 +1832,19 @@ x
 
 –
 
+19
+
+814.501.261
+
+MA 14
+
+MA 15
+a)
+
+MA 16
+
+Médecine vétérinaire: installations pour applications élargies
+
 Appliquer des méthodes de travail
 conformes aux règles de radioprotection pour les installations
 
@@ -1915,11 +1862,23 @@ x
 
 x
 
-x
+Assurer l’intégrité des données et
+éviter leur falsification lors de leur
+transfert dans la planification des
+traitements avec des rayonnements
+ionisants et la simulation
 
 x
 
-x
+–
+
+–
+
+–
+
+–
+
+–
 
 –
 
@@ -1931,99 +1890,34 @@ x
 
 x
 
-19
-
-814.501.261
-
-Organiser la procédure
-d’autorisation et assurer
-la correspondance avec les autorités compétentes
-
 x
 
 x
 
 x
-
-x
-
-x
-
-x
-
-x
-
-Organiser l’administration et
-assurer la dosimétrie individuelle
-des personnes professionnellement
-exposées aux radiations, en analyser les résultats et prendre le cas
-échéant les mesures utiles
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-MA 15
-a)
-
-MA 16
-
-Médecine vétérinaire: installations pour applications élargies
-
-–
-
-MA 14
 
 Médecine vétérinaire: installations pour applications diagnostiques
-
-–
 
 MA 13
 
 Médecine dentaire: applications
 diagnostiques élargies
 
-–
-
 MA 12
 
 Médecine dentaire
-
-–
 
 MA 11
 
 Tous les médecins
 
-–
-
 MA 10
 
 Chirurgie orale et maxillo-faciale
 
-–
-
 MA 9
 
 Oto-rhino-laryngologie
-
-x
-
-Assurer l’intégrité des données et
-éviter leur falsification lors de leur
-transfert dans la planification des
-traitements avec des rayonnements
-ionisants et la simulation
 
 MA 8
 
@@ -2069,22 +1963,6 @@ scellées
 
 Protection de l’équilibre écologique
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 x
 
 x
@@ -2101,7 +1979,19 @@ x
 
 x
 
-x
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 x
 
@@ -2116,10 +2006,17 @@ x
 x
 
 x
+
+–
 
 Bases juridiques
+Organiser la procédure
+d’autorisation et assurer
+la correspondance avec les autorités compétentes
 
 20
+
+x
 
 814.501.261
 
@@ -2199,6 +2096,42 @@ scellées
 
 O sur la formation en radioprotection
 
+Organiser l’administration et
+assurer la dosimétrie individuelle
+des personnes professionnellement
+exposées aux radiations, en analyser les résultats et prendre le cas
+échéant les mesures utiles
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+–
+
+x
+
+x
+
+x
+
+x
+
 Établir des directives internes pour
 l’entreprise et contrôler leur
 application
@@ -2267,44 +2200,6 @@ x
 
 x
 
-Assurer la formation et la formation continue d’autres personnes à
-un comportement qui respecte les
-règles de radioprotection
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-–
-
-x
-
-x
-
-x
-
-x
-
-Instruire d’autres personnes à un
-comportement qui respecte les
-règles de radioprotection
-
 x
 
 x
@@ -2336,6 +2231,9 @@ x
 x
 
 Coordination et administration
+Assurer la formation et la formation continue d’autres personnes à
+un comportement qui respecte les
+règles de radioprotection
 
 21
 
@@ -2416,6 +2314,40 @@ de sources radioactives non
 scellées
 
 Protection de l’équilibre écologique
+
+Instruire d’autres personnes à un
+comportement qui respecte les
+règles de radioprotection
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+–
+
+x
+
+x
+
+x
+
+x
 
 Connaître les limites de ses
 propres compétences, connaissances et aptitudes en radioprotection et, si nécessaire, faire appel à
@@ -2821,7 +2753,39 @@ Signification:
 4: Analyse: choisir, répartir, analyser, comparer
 5: Évaluation: estimer, décider, juger, classer, évaluer
 (La comparaison des pondérations n’est possible qu’au sein du numéro de profession)
-a): La durée de la formation, les contenus de l’enseignement et les exigences posées à la formation continue figurent à l’annexe 4, n° de profession I 1.
+
+MA 3
+
+MA 4
+
+MA 5
+
+MA 6
+
+MA 7
+
+MA 8
+
+Médecine nucléaire
+
+Radiologie
+
+Anesthésiologie, Angiologie,
+Chirurgie, Gastroentérologie,
+
+Médecine interne générale,
+Pédiatrie,
+
+Chiropratique
+
+Médecine interne générale,
+Pédiatrie,
+
+Oto-rhino-laryngologie
+
+Chirurgie orale et maxillofaciale
+
+Tous les médecins
 
 Médecine dentaire
 
@@ -2830,7 +2794,10 @@ diagnostiques élargies
 
 Médecine vétérinaire: installations pour applications diagnostiques
 
-Constitution de la matière et carte des nucléides
+MA 9 MA 10
+
+MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
+a)
 
 2
 
@@ -2860,7 +2827,42 @@ Constitution de la matière et carte des nucléides
 
 2
 
+Médecine vétérinaire: installations pour applications élargies
+
+MA 2
+
+Médecine vétérinaire: utilisation de sources radioactives non
+scellées
+
+MA 1
+
+Dermatologie
+Vénéréologie
+
+N° de profession
+
+Radio-oncologie /radiothérapie
+
+a): La durée de la formation, les contenus de l’enseignement et les exigences posées à la formation continue figurent à l’annexe 4, n° de profession I 1.
+
+Contenus de la formation
+Radiophysique
+Constitution de la matière et carte des nucléides
+
+25
+
 2
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+Médecine dentaire
+
+Médecine dentaire: applications
+diagnostiques élargies
+
+Médecine vétérinaire: installations pour applications diagnostiques
 
 Radioactivité et types de rayonnements
 
@@ -2893,76 +2895,6 @@ Radioactivité et types de rayonnements
 1
 
 1
-
-Médecine vétérinaire: installations pour applications élargies
-
-Tous les médecins
-
-Médecine vétérinaire: utilisation de sources radioactives non
-scellées
-
-MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
-a)
-
-Chirurgie orale et maxillofaciale
-
-MA 9 MA 10
-
-Oto-rhino-laryngologie
-
-MA 8
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 7
-
-Chiropratique
-
-MA 6
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 5
-
-Anesthésiologie, Angiologie,
-Chirurgie, Gastroentérologie,
-
-MA 4
-
-Radiologie
-
-MA 3
-
-Médecine nucléaire
-
-MA 2
-
-Dermatologie
-Vénéréologie
-
-MA 1
-
-Radio-oncologie /radiothérapie
-
-N° de profession
-
-Contenus de la formation
-Radiophysique
-
-25
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-Médecine dentaire
-
-Médecine dentaire: applications
-diagnostiques élargies
-
-Médecine vétérinaire: installations pour applications diagnostiques
 
 Interaction du rayonnement avec la matière
 
@@ -3027,60 +2959,6 @@ Notions de dose (pour la radiobiologie)
 4
 
 4
-
-Médecine vétérinaire: installations pour applications élargies
-
-Tous les médecins
-
-Médecine vétérinaire: utilisation de sources radioactives non
-scellées
-
-MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
-a)
-
-Chirurgie orale et maxillofaciale
-
-MA 9 MA 10
-
-Oto-rhino-laryngologie
-
-MA 8
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 7
-
-Chiropratique
-
-MA 6
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 5
-
-Anesthésiologie, Angiologie,
-Chirurgie, Gastroentérologie,
-
-MA 4
-
-Radiologie
-
-MA 3
-
-Médecine nucléaire
-
-MA 2
-
-Dermatologie
-Vénéréologie
-
-MA 1
-
-Radio-oncologie /radiothérapie
-
-N° de profession
 
 Blindage et atténuation du rayonnement
 
@@ -3177,6 +3055,60 @@ Fonctionnement d’un accélérateur
 –
 
 2
+
+Médecine vétérinaire: installations pour applications élargies
+
+Tous les médecins
+
+Médecine vétérinaire: utilisation de sources radioactives non
+scellées
+
+MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
+a)
+
+Chirurgie orale et maxillofaciale
+
+MA 9 MA 10
+
+Oto-rhino-laryngologie
+
+MA 8
+
+Médecine interne générale,
+Pédiatrie,
+
+MA 7
+
+Chiropratique
+
+MA 6
+
+Médecine interne générale,
+Pédiatrie,
+
+MA 5
+
+Anesthésiologie, Angiologie,
+Chirurgie, Gastroentérologie,
+
+MA 4
+
+Radiologie
+
+MA 3
+
+Médecine nucléaire
+
+MA 2
+
+Dermatologie
+Vénéréologie
+
+MA 1
+
+Radio-oncologie /radiothérapie
+
+N° de profession
 
 Fonctionnement d’un tube à rayons X
 
@@ -3308,6 +3240,19 @@ de moins de 16 ans, femmes enceintes)
 
 3
 
+26
+
+814.501.261
+
+O sur la formation en radioprotection
+
+Médecine dentaire
+
+Médecine dentaire: applications
+diagnostiques élargies
+
+Médecine vétérinaire: installations pour applications diagnostiques
+
 Facteurs de pondération de la radiation (wR)
 
 3
@@ -3340,19 +3285,6 @@ Facteurs de pondération de la radiation (wR)
 
 3
 
-26
-
-814.501.261
-
-O sur la formation en radioprotection
-
-Médecine dentaire
-
-Médecine dentaire: applications
-diagnostiques élargies
-
-Médecine vétérinaire: installations pour applications diagnostiques
-
 Facteurs de pondération des tissus (wT)
 
 3
@@ -3384,6 +3316,60 @@ Facteurs de pondération des tissus (wT)
 3
 
 3
+
+Médecine vétérinaire: installations pour applications élargies
+
+Tous les médecins
+
+Médecine vétérinaire: utilisation de sources radioactives non
+scellées
+
+MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
+a)
+
+Chirurgie orale et maxillofaciale
+
+MA 9 MA 10
+
+Oto-rhino-laryngologie
+
+MA 8
+
+Médecine interne générale,
+Pédiatrie,
+
+MA 7
+
+Chiropratique
+
+MA 6
+
+Médecine interne générale,
+Pédiatrie,
+
+MA 5
+
+Anesthésiologie, Angiologie,
+Chirurgie, Gastroentérologie,
+
+MA 4
+
+Radiologie
+
+MA 3
+
+Médecine nucléaire
+
+MA 2
+
+Dermatologie
+Vénéréologie
+
+MA 1
+
+Radio-oncologie /radiothérapie
+
+N° de profession
 
 Effets déterministes et stochastiques
 
@@ -3580,6 +3566,21 @@ spécifiques des patients
 
 –
 
+Radioprotection et aspects médicaux
+
+27
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+Médecine dentaire
+
+Médecine dentaire: applications
+diagnostiques élargies
+
+Médecine vétérinaire: installations pour applications diagnostiques
+
 Information du patient ou du détenteur d’un
 animal sur le risque induit par le rayonnement
 
@@ -3612,75 +3613,6 @@ animal sur le risque induit par le rayonnement
 1
 
 1
-
-Médecine vétérinaire: installations pour applications élargies
-
-Tous les médecins
-
-Médecine vétérinaire: utilisation de sources radioactives non
-scellées
-
-MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
-a)
-
-Chirurgie orale et maxillofaciale
-
-MA 9 MA 10
-
-Oto-rhino-laryngologie
-
-MA 8
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 7
-
-Chiropratique
-
-MA 6
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 5
-
-Anesthésiologie, Angiologie,
-Chirurgie, Gastroentérologie,
-
-MA 4
-
-Radiologie
-
-MA 3
-
-Médecine nucléaire
-
-MA 2
-
-Dermatologie
-Vénéréologie
-
-MA 1
-
-Radio-oncologie /radiothérapie
-
-N° de profession
-
-Radioprotection et aspects médicaux
-
-27
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-Médecine dentaire
-
-Médecine dentaire: applications
-diagnostiques élargies
-
-Médecine vétérinaire: installations pour applications diagnostiques
 
 Indications (rayonnement ionisant vs modalités alternatives)
 
@@ -3908,71 +3840,6 @@ Secteurs contrôlés et surveillés
 
 3
 
-Planification du travail, méthodes de travail
-et recours aux moyens de protection
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-–
-
-5
-
-5
-
-5
-
-5
-
-Contrôle de qualité
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-–
-
-3
-
-3
-
-3
-
-3
-
 Médecine vétérinaire: installations pour applications élargies
 
 Tous les médecins
@@ -4041,6 +3908,71 @@ Médecine dentaire: applications
 diagnostiques élargies
 
 Médecine vétérinaire: installations pour applications diagnostiques
+
+Planification du travail, méthodes de travail
+et recours aux moyens de protection
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+–
+
+5
+
+5
+
+5
+
+5
+
+Contrôle de qualité
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+–
+
+3
+
+3
+
+3
+
+3
 
 Entreposage de matières radioactives
 
@@ -4323,6 +4255,19 @@ des patients en théorie et en pratique
 
 4
 
+29
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+Médecine dentaire
+
+Médecine dentaire: applications
+diagnostiques élargies
+
+Médecine vétérinaire: installations pour applications diagnostiques
+
 Décontamination du matériel et de secteurs
 contrôlés
 
@@ -4387,19 +4332,6 @@ Décontamination des personnes
 –
 
 –
-
-29
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-Médecine dentaire
-
-Médecine dentaire: applications
-diagnostiques élargies
-
-Médecine vétérinaire: installations pour applications diagnostiques
 
 Gestion des déchets radioactifs
 
@@ -4597,6 +4529,73 @@ dans les secteurs contrôlés
 
 4
 
+30
+
+Médecine vétérinaire: installations pour applications élargies
+
+Tous les médecins
+
+Médecine vétérinaire: utilisation de sources radioactives non
+scellées
+
+MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
+a)
+
+Chirurgie orale et maxillofaciale
+
+MA 9 MA 10
+
+Oto-rhino-laryngologie
+
+MA 8
+
+Médecine interne générale,
+Pédiatrie,
+
+MA 7
+
+Chiropratique
+
+MA 6
+
+Médecine interne générale,
+Pédiatrie,
+
+MA 5
+
+Anesthésiologie, Angiologie,
+Chirurgie, Gastroentérologie,
+
+MA 4
+
+Radiologie
+
+MA 3
+
+Médecine nucléaire
+
+MA 2
+
+Dermatologie
+Vénéréologie
+
+MA 1
+
+Radio-oncologie /radiothérapie
+
+N° de profession
+
+814.501.261
+
+O sur la formation en radioprotection
+
+Médecine dentaire
+
+Médecine dentaire: applications
+diagnostiques élargies
+
+Médecine vétérinaire: installations pour applications diagnostiques
+
 Principes de mesure des radiations
 
 2
@@ -4660,75 +4659,6 @@ Connaissance des instruments de mesure
 1
 
 1
-
-Médecine vétérinaire: installations pour applications élargies
-
-Tous les médecins
-
-Médecine vétérinaire: utilisation de sources radioactives non
-scellées
-
-MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
-a)
-
-Chirurgie orale et maxillofaciale
-
-MA 9 MA 10
-
-Oto-rhino-laryngologie
-
-MA 8
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 7
-
-Chiropratique
-
-MA 6
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 5
-
-Anesthésiologie, Angiologie,
-Chirurgie, Gastroentérologie,
-
-MA 4
-
-Radiologie
-
-MA 3
-
-Médecine nucléaire
-
-MA 2
-
-Dermatologie
-Vénéréologie
-
-MA 1
-
-Radio-oncologie /radiothérapie
-
-N° de profession
-
-Mesure des radiations
-
-30
-
-814.501.261
-
-O sur la formation en radioprotection
-
-Médecine dentaire
-
-Médecine dentaire: applications
-diagnostiques élargies
-
-Médecine vétérinaire: installations pour applications diagnostiques
 
 Mesure de la radiation ambiante et du débit
 de dose
@@ -4925,36 +4855,6 @@ la dose efficace
 
 2
 
-3
-
-3
-
-2
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-1
-
-3
-
-3
-
-3
-
-3
-
 Médecine vétérinaire: installations pour applications élargies
 
 Tous les médecins
@@ -5009,8 +4909,7 @@ Radio-oncologie /radiothérapie
 
 N° de profession
 
-Techniques et examens radiologiques
-Connaissances professionnelles des installations à rayons X
+Mesure des radiations
 
 31
 
@@ -5024,6 +4923,38 @@ Médecine dentaire: applications
 diagnostiques élargies
 
 Médecine vétérinaire: installations pour applications diagnostiques
+
+Connaissances professionnelles des installations à rayons X
+
+3
+
+3
+
+2
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+1
+
+3
+
+3
+
+3
+
+3
 
 Techniques radiologiques spécifiques à la
 catégorie professionnelle dans le domaine des
@@ -5127,43 +5058,6 @@ doses faibles visé à l’art. 26 ORaP en radiologie dentaire extraorale (Ortho
 
 –
 
-Techniques radiologiques spécifiques à la
-catégorie professionnelle dans le domaine des
-doses faibles visé à l’art. 26 ORaP en radiologie dentaire extraorale (tomographie
-volumique numérisée)
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-4
-
-4
-
-–
-
-1
-
-4
-
-–
-
-–
-
-32
-
 Médecine vétérinaire: installations pour applications élargies
 
 Tous les médecins
@@ -5218,6 +5112,10 @@ Radio-oncologie /radiothérapie
 
 N° de profession
 
+Techniques et examens radiologiques
+
+32
+
 814.501.261
 
 O sur la formation en radioprotection
@@ -5229,166 +5127,136 @@ diagnostiques élargies
 
 Médecine vétérinaire: installations pour applications diagnostiques
 
-3
-
-2
-
-3
-
-4
-
-4
-
-4
-
-4
-
-2
+Techniques radiologiques spécifiques à la
+catégorie professionnelle dans le domaine des
+doses faibles visé à l’art. 26 ORaP en radiologie dentaire extraorale (tomographie
+volumique numérisée)
 
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+4
+
+4
 
 –
 
 1
 
-–
-
-–
-
-3
-
-3
-
-2
-2
-3
-
-–
-–
-2
-
-2
-–
-3
-
-4
-4
 4
 
 –
-–
-4
 
 –
-–
-2
-
-–
-–
-2
-
-–
-–
-2
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-1
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-3
-
-3
-–
-3
-
-Utilisation d’installations thérapeutiques
-spécifiques à la catégorie professionnelle
-
-5
-
-5
-
-1
-
-1
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-3
-
-Accélérateurs médicaux et unités
-d’irradiation
-
-3
-
-–
-
-1
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-3
 
 Techniques radiologiques spécifiques à la
 catégorie professionnelle dans le domaine des
 doses modérées visé à l’art. 26 ORaP en
 radiologie
+
+3
+
+2
+
+3
+
+4
+
+4
+
+4
+
+4
+
+2
+
+–
+
+–
+
+1
+
+–
+
+–
+
+3
+
+3
+
+2
+2
+3
+
+–
+–
+2
+
+2
+–
+3
+
+4
+4
+4
+
+–
+–
+4
+
+–
+–
+2
+
+–
+–
+2
+
+–
+–
+2
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+1
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+3
+
+3
+–
+3
+
 Techniques radiologiques spécifiques à la
 catégorie professionnelle dans le domaine des
 doses élevées visé à l’art. 26 ORaP en radiologie:
@@ -5463,6 +5331,72 @@ Médecine dentaire: applications
 diagnostiques élargies
 
 Médecine vétérinaire: installations pour applications diagnostiques
+
+Utilisation d’installations thérapeutiques
+spécifiques à la catégorie professionnelle
+
+5
+
+5
+
+1
+
+1
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+3
+
+Accélérateurs médicaux et unités
+d’irradiation
+
+3
+
+–
+
+1
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+3
 
 Utilisation de sources radioactives non
 scellées en médecine nucléaire (médecine
@@ -5630,72 +5564,6 @@ Techniques de développement
 
 2
 
-Assurer l’intégrité des données et éviter leur
-falsification lors de leur transfert dans la
-planification des traitements avec des rayonnements ionisants et la simulation
-
-3
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Archivage et entreposage des images
-
-3
-
-1
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-1
-
-3
-
-3
-
-2
-
-2
-
 34
 
 Médecine vétérinaire: installations pour applications élargies
@@ -5762,6 +5630,72 @@ Médecine dentaire: applications
 diagnostiques élargies
 
 Médecine vétérinaire: installations pour applications diagnostiques
+
+Assurer l’intégrité des données et éviter leur
+falsification lors de leur transfert dans la
+planification des traitements avec des rayonnements ionisants et la simulation
+
+3
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Archivage et entreposage des images
+
+3
+
+1
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+1
+
+3
+
+3
+
+2
+
+2
 
 Techniques radiologiques en médecine
 vétérinaire
@@ -5957,6 +5891,75 @@ Valeurs limites et niveaux de référence
 
 3
 
+Médecine vétérinaire: installations pour applications élargies
+
+Tous les médecins
+
+Médecine vétérinaire: utilisation de sources radioactives non
+scellées
+
+MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
+a)
+
+Chirurgie orale et maxillofaciale
+
+MA 9 MA 10
+
+Oto-rhino-laryngologie
+
+MA 8
+
+Médecine interne générale,
+Pédiatrie,
+
+MA 7
+
+Chiropratique
+
+MA 6
+
+Médecine interne générale,
+Pédiatrie,
+
+MA 5
+
+Anesthésiologie, Angiologie,
+Chirurgie, Gastroentérologie,
+
+MA 4
+
+Radiologie
+
+MA 3
+
+Médecine nucléaire
+
+MA 2
+
+Dermatologie
+Vénéréologie
+
+MA 1
+
+Radio-oncologie /radiothérapie
+
+N° de profession
+
+Bases juridiques
+
+35
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+Médecine dentaire
+
+Médecine dentaire: applications
+diagnostiques élargies
+
+Médecine vétérinaire: installations pour applications diagnostiques
+
 Directives, règlements, recommandations,
 normes et notices
 
@@ -6054,74 +6057,8 @@ Procédure d’autorisation
 
 4
 
-Médecine vétérinaire: installations pour applications élargies
-
-Tous les médecins
-
-Médecine vétérinaire: utilisation de sources radioactives non
-scellées
-
-MA 11 MA 12 MA 13 MA 14 MA 15 MA 16
-a)
-
-Chirurgie orale et maxillofaciale
-
-MA 9 MA 10
-
-Oto-rhino-laryngologie
-
-MA 8
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 7
-
-Chiropratique
-
-MA 6
-
-Médecine interne générale,
-Pédiatrie,
-
-MA 5
-
-Anesthésiologie, Angiologie,
-Chirurgie, Gastroentérologie,
-
-MA 4
-
-Radiologie
-
-MA 3
-
-Médecine nucléaire
-
-MA 2
-
-Dermatologie
-Vénéréologie
-
-MA 1
-
-Radio-oncologie /radiothérapie
-
-N° de profession
-
-Bases juridiques
-
-35
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-Médecine dentaire
-
-Médecine dentaire: applications
-diagnostiques élargies
-
-Médecine vétérinaire: installations pour applications diagnostiques
+Recommandations internationales
+(CIPR, AIEA)
 
 1
 
@@ -6283,76 +6220,6 @@ en radioprotection
 
 3
 
-Formation et formation continue en radioprotection pour le personnel soumis à
-l’obligation de formation
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-–
-
-3
-
-3
-
-3
-
-3
-
-Désignation, classification et surveillance des
-personnes professionnellement exposées aux
-radiations
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-–
-
-3
-
-3
-
-3
-
-3
-
-Recommandations internationales
-(CIPR, AIEA)
-
 Médecine vétérinaire: installations pour applications élargies
 
 Tous les médecins
@@ -6442,6 +6309,43 @@ MA 7
 MA 8
 MA 9 MA 10
 
+Formation et formation continue en radioprotection pour le personnel soumis à
+l’obligation de formation
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+–
+3
+3
+3
+3
+
+Désignation, classification et surveillance des
+personnes professionnellement exposées aux
+radiations
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+–
+3
+3
+3
+3
+
 Prévention des défaillances
 3
 3
@@ -6495,7 +6399,7 @@ a)
 
 Protection de l’équilibre écologique
 
-Annexe 2
+Annexe 218
 (art. 1, al. 2, let. b)
 
 Activités dans le domaine des professions médicales (sauf médecins, médecins-dentistes, chiropraticiens et
@@ -6505,6 +6409,8 @@ Domaine d’application
 
 MP 1
 – Physique médicale avec spécialisation en radiophysique médicale
+
+18
 
 38
 
@@ -6536,6 +6442,8 @@ dose administrée aux patients et au personnel
 – Réalisation des activités conformément à l’art. 36 ORaP
 – Exercice de la fonction d’expert en radioprotection dans les domaines
 de la radiologie, de la radio-oncologie et de la médecine nucléaire
+
+Erratum du 30 janvier 2018 (RO 2018 523).
 
 814.501.261
 
@@ -6597,16 +6505,21 @@ Protection de l’équilibre écologique
 
 Domaine d’application
 
-Formation/pratique nécessaire
-
-Activités autorisées
-
 MP 4
 – Techniciens en radiologie médicale
 diplômés d’une école supérieure (ES)
 
-– Diplôme ES de technicien en
-radiologie médicale
+19
+
+40
+
+Formation/pratique nécessaire
+
+Activités autorisées
+
+– Technicienne en radiologie médicale
+diplômée ES ou technicien en
+radiologie médicale diplômé ES19
 
 – Les activités suivantes sont autorisées sur prescription d’un médecin
 ou d’un chiropraticien ayant qualité d’expert au sens de l’art. 2, al. 1,
@@ -6631,7 +6544,8 @@ de sources radioactives scellées
 usage médical, des unités d’irradiation et de l’application de
 sources radioactives scellées
 
-40
+La désignation été adapté au 1er nov. 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+Il a été tenu compte de cette adaptation dans tout le texte.
 
 814.501.261
 
@@ -6660,7 +6574,9 @@ Formation/pratique nécessaire
 
 Activités autorisées
 
-– Diplôme ES de technicien en radiologie médicale
+– Technicienne en radiologie médicale
+diplômée ES ou technicien en
+radiologie médicale diplômé ES
 – Formation reconnue en radioprotection pour l’utilisation de sources radioactives non scellées dans les secteurs de travail de type B et C (voir
 l’annexe 4, n° de profession: I 1)
 
@@ -6668,8 +6584,9 @@ l’annexe 4, n° de profession: I 1)
 – Exercice de la fonction d’expert en radioprotection dans le domaine de
 la médecine nucléaire
 
-– Diplôme HES de technicien en
-radiologie médicale
+– Technicienne en radiologie médicale
+diplômée HES ou technicien en
+radiologie médicale diplômé HES
 
 – Toutes les activités autorisées citées sous MP 5
 
@@ -6896,7 +6813,7 @@ Activités autorisées
 la médecine nucléaire, une formation
 en radioprotection reconnue pour
 l’utilisation de sources radioactives
-non scellées dans les secteurs de travail B et C (voir annexe 4, n° de profession I 1) est en outre exigée
+non scellées dans les secteurs de travail B et C (voir annexe 4, no de profession I 1) est en outre exigée
 
 – Commerce, révision et montage des installations radiologiques à
 usage médical et des installations selon l’art. 9, al. 1, let. g, ORaP
@@ -6966,6 +6883,8 @@ x
 
 46
 MP 2
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -6981,6 +6900,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -6992,13 +6918,7 @@ MP 3
 a)
 
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -7018,8 +6938,6 @@ Tableau 2: compétences
 Les cours de formation reconnus garantissent que les personnes disposent des compétences, connaissances et aptitudes suivantes:
 a): Les compétences sont définies à l’annexe 4, n° de profession I 1.
 b): Les compétences sont définies à l’annexe 4, n° de profession I 19.
-MP 4
-MP 5
 
 Assistants médicaux
 Assistants médicaux pour la prise
@@ -7108,6 +7026,7 @@ x
 x
 x
 
+MP 8
 MP 9
 MP 10
 MP 11
@@ -7120,45 +7039,42 @@ MP 17
 b)
 MP 18
 
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
 Commerce, révision et montage des
 installations radiologiques à usage
 médical
 
 Assistants en médecine vétérinaire
 
-MP 8
+MP 7
 
 Techniciens en salle d'opérations
 diplômés
 
-MP 7
-
-MP 5
+MP 6
 Assistants dentaires pour les
 applications diagnostiques élargies
 (y c. la TVN)
 
-MP 4
+MP 5
 Assistants dentaires pour les
 applications diagnostiques élargies
 dans le domaine médico-dentaire
 
-MP 6
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
+MP 4
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
 
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -7312,6 +7228,8 @@ x
 –
 –
 
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -7327,6 +7245,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -7337,13 +7262,7 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -7352,9 +7271,6 @@ Physique médicale avec spécialisation en radiophysique médicale
 Protection de l’équilibre écologique
 
 814.501.261
-
-MP 4
-MP 5
 
 Assistants médicaux
 Assistants médicaux pour la prise
@@ -7441,6 +7357,8 @@ x
 –
 –
 
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -7456,6 +7374,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -7466,13 +7391,7 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -7485,9 +7404,6 @@ O sur la formation en radioprotection
 
 814.501.261
 
-MP 4
-MP 5
-
 Assistants médicaux
 Assistants médicaux pour la prise
 de clichés en radiologie conventionnelle élargie
@@ -7499,7 +7415,11 @@ Hygiénistes dentaires (y c. la TVN)
 
 Assistants dentaires
 
-Techniques et examens radiologiques
+Compétences/n° de profession
+
+50
+MP 1
+MP 2
 
 Définir des méthodes de travail
 conformes aux règles de
@@ -7536,8 +7456,7 @@ x
 –
 –
 
-50
-MP 2
+MP 7
 MP 8
 MP 9
 MP 10
@@ -7553,6 +7472,10 @@ MP 18
 
 –
 
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -7562,41 +7485,35 @@ médical
 
 Assistants en médecine vétérinaire
 
-MP 7
-
-MP 5
+MP 6
 
 Techniciens en salle d'opérations
 diplômés
 
-MP 4
+MP 5
 Assistants dentaires pour les
 applications diagnostiques élargies
 (y c. la TVN)
 
-MP 6
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
+MP 4
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
 
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
-MP 1
-
 Physique médicale avec spécialisation en imagerie médicale
 
-Compétences/n° de profession
+Techniques et examens
+radiologiques
 Physique médicale avec spécialisation en radiophysique médicale
 
 Protection de l’équilibre écologique
@@ -7726,6 +7643,8 @@ x
 x
 x
 
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -7741,6 +7660,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -7751,13 +7677,7 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -7766,9 +7686,6 @@ Physique médicale avec spécialisation en radiophysique médicale
 O sur la formation en radioprotection
 
 814.501.261
-
-MP 4
-MP 5
 
 Assistants médicaux pour la prise
 de clichés en radiologie conventionnelle élargie
@@ -7854,6 +7771,8 @@ x
 –
 x
 
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -7869,6 +7788,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -7879,13 +7805,7 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -7904,9 +7824,6 @@ Physique médicale avec spécialisation en radiophysique médicale
 Protection de l’équilibre écologique
 
 814.501.261
-
-MP 4
-MP 5
 
 Assistants médicaux
 Assistants médicaux pour la prise
@@ -7984,6 +7901,7 @@ x
 x
 x
 
+MP 7
 MP 8
 MP 9
 MP 10
@@ -7997,6 +7915,10 @@ MP 17
 b)
 MP 18
 
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -8006,33 +7928,28 @@ médical
 
 Assistants en médecine vétérinaire
 
-MP 7
-
-MP 5
+MP 6
 
 Techniciens en salle d'opérations
 diplômés
 
-MP 4
+MP 5
 Assistants dentaires pour les
 applications diagnostiques élargies
 (y c. la TVN)
 
-MP 6
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
+MP 4
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
 
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -8149,6 +8066,7 @@ x
 –
 –
 
+MP 8
 MP 9
 MP 10
 MP 11
@@ -8161,45 +8079,42 @@ MP 17
 b)
 MP 18
 
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
 Commerce, révision et montage des
 installations radiologiques à usage
 médical
 
 Assistants en médecine vétérinaire
 
-MP 8
+MP 7
 
 Techniciens en salle d'opérations
 diplômés
 
-MP 7
-
-MP 5
+MP 6
 Assistants dentaires pour les
 applications diagnostiques élargies
 (y c. la TVN)
 
-MP 4
+MP 5
 Assistants dentaires pour les
 applications diagnostiques élargies
 dans le domaine médico-dentaire
 
-MP 6
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
+MP 4
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
 
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école
-spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -8232,13 +8147,6 @@ x
 –
 x
 
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
 Assistants médicaux
 Assistants médicaux pour la prise
 de clichés en radiologie conventionnelle élargie
@@ -8273,9 +8181,9 @@ a)
 120
 16
 64
-4018
+4020
 16
-2419
+2421
 72
 40
 
@@ -8312,39 +8220,38 @@ continue en années
 5
 5
 5
-5
-5
 
-Nombre recommandé d’unités
-d’enseignement de la formation
-continue a)
-8
-8
-8
-8
-8
-8
-8
-8
-8
-4
-4
-8
-8
-8
-8
-8
-
-18
-19
+20
+21
 
 55
 MP 2
-MP 3
-b)
 MP 4
 MP 5
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+MP 3
 b)
+
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+MP 1
+
+Physique médicale avec spécialisation en imagerie médicale
+
+Compétences/n° de profession
+
+Physique médicale avec spécialisation en radiophysique médicale
+
 MP 6
 MP 7
 MP 8
@@ -8372,37 +8279,18 @@ Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
 
-Radiopharmacie
-
-MP 1
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Compétences/n° de profession
-
-Physique médicale avec spécialisation en radiophysique médicale
-
 O sur la formation en radioprotection
 
 814.501.261
 
 Tableau 3: étendue de la formation et de la formation continue
 
+5
+5
+
 814.501.261
 
-non
-
-MP 13
-
-MP 14
-
-non
-
-non
-
-non
-
-non
+MP 15
 
 MP 16
 
@@ -8411,112 +8299,161 @@ c)
 
 MP 18
 
+Nombre recommandé d’unités
+d’enseignement de la formation
+continue a)
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+4
+
+4
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Obligation de reconnaissance de
+la formation continue
+
+oui
+
+oui
+
+non
+
+oui
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+Radiopharmacie
+
 Commerce, révision et montage des
 installations radiologiques à usage
 médical
 
-non
-
-MP 12
+MP 14
 
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
 
-non
-
-MP 11
+MP 13
 
 Assistants en médecine vétérinaire
 
-non
-
-j)
-
-MP 10
+MP 12
 
 Techniciens en salle d'opérations
 diplômés
 
-non
-
-oui
-
-MP 9
+MP 11
 
 Assistants dentaires pour les
 applications diagnostiques élargies
 (y c. la TVN)
 
-MP 6
+MP 10
 
 Assistants dentaires pour les
 applications diagnostiques élargies
 dans le domaine médico-dentaire
 
-Hygiénistes dentaires
-
-MP 5
-b)
+MP 9
 
 Assistants dentaires
 
-Autre personnel médical
-
-MP 4
+MP 8
 
 Hygiénistes dentaires (y c. la TVN)
 
-MP 8
+MP 7
+
+Hygiénistes dentaires
+
+MP 6
+
+Autre personnel médical
+
+MP 5
 
 Assistants médicaux pour la prise
 de clichés en radiologie conventionnelle élargie
 
-oui
-
-MP 7
+MP 4
 
 Assistants médicaux
-
-oui
 
 MP 3
 b)
 
-Radiopharmacie
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
 
 MP 2
 
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Obligation de reconnaissance de
-la formation continue
+Physique médicale avec spécialisation en imagerie médicale
 
 MP 1
 
-Physique médicale avec spécialisation en imagerie médicale
+Physique médicale avec spécialisation en radiophysique médicale
 
 Compétences/n° de profession
 
-Physique médicale avec spécialisation en radiophysique médicale
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
 
 Protection de l’équilibre écologique
 
-MP 15
-
-non
-
-non
-
-non
-
-non
+j)
 
 Signification:
 a): Unités d’enseignement d’au moins 45 minutes.
@@ -8527,14 +8464,21 @@ e): La formation pratique est dispensée dans le cadre du cursus de formation fo
 f): 50 examens attestés en 18 mois dans le domaine de la colonne vertébrale.
 g): La formation comprend une partie pratique d’au moins 100 unités d’enseignement.
 h): 30 orthopantomographies (OPT) et 20 examens du crâne attestés en 6 mois.
-i): 20 examens attestés TVN en 6 mois.
-j): Obligation de reconnaissance de la formation continue uniquement en cas d’exercice de la fonction d’expert en radioprotection.
 
 56
 
+O sur la formation en radioprotection
+
+i): 20 examens attestés TVN en 6 mois.
+j): Obligation de reconnaissance de la formation continue uniquement en cas d’exercice de la fonction d’expert en radioprotection.
+
+57
+
 814.501.261
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
+
+814.501.261
 
 Tableau 4: contenus de la formation et de la formation continue
 Signification:
@@ -8544,138 +8488,11 @@ Signification:
 4: Analyse: choisir, répartir, analyser, comparer
 5: Évaluation: estimer, décider, juger, classer, évaluer
 (La comparaison des pondérations n’est possible qu’au sein du numéro de profession)
-
-MP 7
-
-MP 8
-
-MP 9
-
-MP 10
-
-MP 11
-
-MP 12
-
-MP 13
-
-MP 14
-
-MP 15
-
-MP 16
-
-MP 17
-b)
-
-MP 18
-
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-
-Autre personnel médical
-
-Hygiénistes dentaires
-
-Hygiénistes dentaires (y c. la TVN)
-
-Assistants dentaires
-
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-
-Techniciens en salle d'opérations
-diplômés
-
-Assistants en médecine vétérinaire
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-3
-
-MP 6
-
-Assistants médicaux
-
-3
-
-MP 3
-a)
-
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-MP 2
-
-Radiopharmacie
-
-MP 1
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Compétences/n° de profession
-
-Physique médicale avec spécialisation en radiophysique médicale
-
 a): La durée de la formation, les contenus de l’enseignement et les exigences concernant la formation continue figurent à l’annexe 4, n° de profession I 1.
 b): La durée de la formation, les contenus de l’enseignement et les exigences concernant la formation continue figurent à l’annexe 4, n° de profession I 19.
-MP 4
 
-MP 5
-a)
+58
 
-2
-
-–
-
-2
-
-2
-
-–
-
-2
-
-–
-
-–
-
-1
-
-2
-
-Contenus de la formation
-Radiophysique
-Constitution de la matière et
-carte des nucléides
-
-57
-
-2
-
-3
-
-3
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Assistants médicaux
 Assistants médicaux pour la prise
 de clichés en radiologie conventionnelle élargie
 Autre personnel médical
@@ -8696,9 +8513,27 @@ Assistants en médecine vétérinaire
 
 Compétences/n° de profession
 
-58
+59
 MP 1
 MP 2
+
+Constitution de la matière et
+carte des nucléides
+3
+3
+2
+3
+2
+–
+2
+2
+–
+2
+–
+–
+1
+2
+3
 
 Radioactivité et types de
 rayonnements
@@ -8771,6 +8606,83 @@ rayonnement
 2
 5
 
+MP 4
+MP 5
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Assistants médicaux
+
+Radiophysique
+Physique médicale avec spécialisation en imagerie médicale
+
+Contenus de la formation
+Physique médicale avec spécialisation en radiophysique médicale
+
+O sur la formation en radioprotection
+
+814.501.261
+
+Physique médicale avec spécialisation en imagerie médicale
+
+Assistants médicaux
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
+Assistants en médecine vétérinaire
+
+Compétences/n° de profession
+
+60
+MP 1
+MP 2
+
 Production de matière radioactive
 3
 3
@@ -8823,146 +8735,10 @@ rayons X
 2
 5
 
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-Physique médicale avec spécialisation en radiophysique médicale
-
-Protection de l’équilibre écologique
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
 Rayonnement diffusé produit
 par le patient
-
-59
-MP 2
-
 4
 4
-
-MP 16
-MP 17
-b)
-MP 18
-
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-Assistants en médecine vétérinaire
-
-MP 15
-
-Techniciens en salle d'opérations
-diplômés
-
-MP 14
-
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-
-MP 13
-
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-
-MP 12
-
-Assistants dentaires
-
-MP 11
-
-Hygiénistes dentaires (y c. la TVN)
-
-MP 10
-
-Hygiénistes dentaires
-
-MP 9
-
-Autre personnel médical
-
-MP 8
-
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-
-MP 7
-
-Assistants médicaux
-
-MP 6
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-MP 1
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Compétences/n° de profession
-
-Physique médicale avec spécialisation en radiophysique médicale
-
-O sur la formation en radioprotection
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
 3
 3
 2
@@ -8976,6 +8752,50 @@ a)
 3
 3
 2
+
+MP 4
+MP 5
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Physique médicale avec spécialisation en radiophysique médicale
+
+Protection de l’équilibre écologique
+
+814.501.261
 
 Radiobiologie/effets des radiations sur l’organisme
 
@@ -9014,6 +8834,30 @@ ans, femmes enceintes)
 3
 1
 3
+
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
+Assistants en médecine vétérinaire
+
+Compétences/n° de profession
+
+61
+MP 1
+MP 2
 
 Facteurs de pondération de la
 radiation (wR)
@@ -9069,33 +8913,6 @@ stochastiques
 2
 1
 
-Physique médicale avec spécialisation en imagerie médicale
-
-Assistants médicaux
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-Autre personnel médical
-Hygiénistes dentaires
-
-Hygiénistes dentaires (y c. la TVN)
-
-Assistants dentaires
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-Techniciens en salle d'opérations
-diplômés
-Assistants en médecine vétérinaire
-
-Compétences/n° de profession
-
-60
-MP 1
-MP 2
-
 Relation dose-effet, notion de
 risque
 5
@@ -9132,6 +8949,25 @@ population
 1
 1
 
+4
+2
+2
+1
+–
+1
+1
+1
+1
+1
+1
+1
+1
+–
+
+4
+
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -9147,6 +8983,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -9157,44 +9000,49 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
-Physique médicale avec spécialisation en radiophysique médicale
-
-Protection de l’équilibre écologique
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
-Radioprotection et aspects médicaux
+Assistants médicaux
 
 Considérations sur le rapport
 risque-bénéfice
-4
-4
-2
-2
-1
-–
-1
-1
-1
-1
-1
-1
-1
-1
-–
+Physique médicale avec spécialisation en imagerie médicale
+
+Radioprotection et aspects médicaux
+Physique médicale avec spécialisation en radiophysique médicale
+
+O sur la formation en radioprotection
+
+814.501.261
+
+Physique médicale avec spécialisation en imagerie médicale
+
+Assistants médicaux
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
+Assistants en médecine vétérinaire
+
+Compétences/n° de profession
+
+62
+MP 1
+MP 2
 
 Justification des procédures
 d’examen ou des traitements et
@@ -9236,20 +9084,24 @@ risque induit par le rayonnement
 1
 –
 
-Application du principe
-d’optimisation
-
-Compétences/n° de profession
-
-61
-MP 1
-MP 2
-
 Indications (rayonnement
 ionisant vs modalités
 alternatives)
 1
 1
+1
+1
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 Surveillance des examens
 1
@@ -9288,6 +9140,75 @@ spécifiques des patients
 –
 –
 
+MP 4
+MP 5
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Physique médicale avec spécialisation en radiophysique médicale
+
+Protection de l’équilibre écologique
+
+814.501.261
+
+Assistants médicaux
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
+Assistants en médecine vétérinaire
+
+Compétences/n° de profession
+
+63
+MP 1
+MP 2
+
 Niveaux de référence diagnostiques pour les patients
 5
 5
@@ -9323,6 +9244,8 @@ technique
 1
 3
 
+Application du principe
+d’optimisation
 5
 5
 5
@@ -9339,113 +9262,7 @@ technique
 2
 2
 
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Assistants médicaux
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-Autre personnel médical
-Hygiénistes dentaires
-
-Hygiénistes dentaires (y c. la TVN)
-
-Assistants dentaires
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-Techniciens en salle d'opérations
-diplômés
-Assistants en médecine vétérinaire
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Radioprotection opérationnelle
-Physique médicale avec spécialisation en radiophysique médicale
-
-O sur la formation en radioprotection
-
-814.501.261
-
-MP 4
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-1
-
-MP 5
-a)
-
-1
-–
-
-Assistants médicaux
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-Autre personnel médical
-Hygiénistes dentaires
-
-Hygiénistes dentaires (y c. la TVN)
-
-Assistants dentaires
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-Techniciens en salle d'opérations
-diplômés
-Assistants en médecine vétérinaire
-
-Compétences/n° de profession
-
-62
-MP 1
-MP 2
-
+Application pratique des instruments de mesure des radiations
 5
 5
 3
@@ -9514,6 +9331,78 @@ Contrôle de qualité
 3
 5
 
+MP 4
+MP 5
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Physique médicale avec spécialisation en imagerie médicale
+
+Radioprotection opérationnelle
+Physique médicale avec spécialisation en radiophysique médicale
+
+O sur la formation en radioprotection
+
+814.501.261
+
+Assistants médicaux
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
+Assistants en médecine vétérinaire
+
+Compétences/n° de profession
+
+64
+MP 1
+MP 2
+
 Entreposage de matières radioactives
 3
 3
@@ -9548,6 +9437,92 @@ Sûreté des matières radioactives
 –
 –
 
+Mesures de protection personnelles et techniques
+(en particulier pour les personnes présentant un risque
+accru) contre
+– l’irradiation externe
+– l’irradiation interne
+– l’incorporation
+– la contamination
+5
+5
+5
+5
+5
+5
+5
+5
+5
+3
+3
+3
+5
+5
+5
+5
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+4
+–
+–
+–
+
+5
+5
+5
+5
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -9563,6 +9538,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -9573,28 +9555,52 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
 Physique médicale avec spécialisation en imagerie médicale
 
-Application pratique des instruments de mesure des radiations
+Moyens de protection personnelle/protection des patients en
+théorie et en pratique
 Physique médicale avec spécialisation en radiophysique médicale
 
 Protection de l’équilibre écologique
 
 814.501.261
 
+Décontamination du matériel et
+des postes de travail
+
+65
+MP 2
+
+3
+3
+
 MP 4
 MP 5
-a)
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
 Assistants médicaux
 Assistants médicaux pour la prise
 de clichés en radiologie conventionnelle élargie
@@ -9613,108 +9619,45 @@ applications diagnostiques élargies
 Techniciens en salle d'opérations
 diplômés
 Assistants en médecine vétérinaire
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+MP 1
+
+Physique médicale avec spécialisation en imagerie médicale
 
 Compétences/n° de profession
 
-63
-MP 1
-MP 2
+Physique médicale avec spécialisation en radiophysique médicale
 
-5
-5
-5
-5
-5
-5
-5
-5
-5
-3
-3
-3
-5
-5
-5
-5
-4
+O sur la formation en radioprotection
+
+814.501.261
+
 –
 –
 –
-4
 –
 –
 –
-4
 –
-–
-–
-4
-–
-–
-–
-4
-–
-–
-–
-4
-–
-–
-–
-4
-–
-–
-–
-4
-–
-–
-–
-4
-–
-–
-–
-4
-–
-–
-–
-4
 –
 –
 –
 
-Moyens de protection personnelle/protection des patients en
-théorie et en pratique
-5
-5
-5
-5
-4
-4
-4
-4
-4
-4
-4
-4
-4
-4
-4
-
-Décontamination du matériel et
-des postes de travail
-3
-3
 1
 3
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 
 Décontamination des personnes
@@ -9733,86 +9676,6 @@ Décontamination des personnes
 –
 –
 –
-
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Mesures de protection personnelles et techniques
-(en particulier pour les personnes présentant un risque
-accru) contre
-– l’irradiation externe
-– l’irradiation interne
-– l’incorporation
-– la contamination
-Physique médicale avec spécialisation en radiophysique médicale
-
-O sur la formation en radioprotection
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Assistants médicaux
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-Autre personnel médical
-Hygiénistes dentaires
-
-Hygiénistes dentaires (y c. la TVN)
-
-Assistants dentaires
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-Techniciens en salle d'opérations
-diplômés
-Assistants en médecine vétérinaire
-
-Compétences/n° de profession
-
-64
-MP 1
-MP 2
 
 Gestion des déchets radioactifs
 3
@@ -9903,69 +9766,6 @@ médical, communication
 –
 –
 
-Travaux pratiques: comportement et travaux dans les secteurs
-contrôlés
-3
-3
-3
-3
-3
-–
-3
-3
-3
-3
-3
-3
-3
-3
-3
-
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-Physique médicale avec spécialisation en radiophysique médicale
-
-Protection de l’équilibre écologique
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
-Assistants médicaux
 Assistants médicaux pour la prise
 de clichés en radiologie conventionnelle élargie
 Autre personnel médical
@@ -9986,9 +9786,25 @@ Assistants en médecine vétérinaire
 
 Compétences/n° de profession
 
-65
+66
 MP 1
 MP 2
+
+3
+3
+3
+3
+3
+–
+3
+3
+3
+3
+3
+3
+3
+3
+3
 
 Principes de mesure des radiations
 5
@@ -10043,6 +9859,8 @@ et du débit de dose
 –
 2
 
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -10058,6 +9876,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -10068,27 +9893,22 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
-Physique médicale avec spécialisation en imagerie médicale
+Assistants médicaux
 
 Mesure des radiations
+Physique médicale avec spécialisation en imagerie médicale
+
+Travaux pratiques: comportement et travaux dans les secteurs
+contrôlés
 Physique médicale avec spécialisation en radiophysique médicale
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 814.501.261
-
-MP 4
-MP 5
-a)
 
 Mesure de la contamination
 3
@@ -10142,6 +9962,33 @@ Mesure de la dose des personnes
 3
 1
 
+Physique médicale avec spécialisation en imagerie médicale
+
+Assistants médicaux
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
+Assistants en médecine vétérinaire
+
+Compétences/n° de profession
+
+67
+MP 1
+MP 2
+
 Identification des radionucléides
 5
 5
@@ -10176,24 +10023,49 @@ Détermination de la dose équivalente et de la dose efficace
 –
 –
 
-Assistants médicaux
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-Autre personnel médical
-Hygiénistes dentaires
+MP 4
+MP 5
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
 
-Hygiénistes dentaires (y c. la TVN)
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
 
-Assistants dentaires
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-Techniciens en salle d'opérations
-diplômés
 Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Physique médicale avec spécialisation en radiophysique médicale
+
+O sur la formation en radioprotection
+
+814.501.261
 
 Techniques et examens radiologiques
 
@@ -10235,81 +10107,6 @@ ORaP en radiologie
 –
 3
 
-Techniques radiologiques
-spécifiques à la catégorie professionnelle dans le domaine des
-doses faibles visé à l’art. 26
-ORaP en radiologie dentaire
-intraorale
-–
-–
-–
-–
-–
-–
-–
-4
-–
-4
-–
-–
-–
-–
-2
-
-66
-MP 2
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-MP 1
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Compétences/n° de profession
-
-Physique médicale avec spécialisation en radiophysique médicale
-
-Protection de l’équilibre écologique
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
-–
-
 Physique médicale avec spécialisation en imagerie médicale
 
 Assistants médicaux
@@ -10333,9 +10130,31 @@ Assistants en médecine vétérinaire
 
 Compétences/n° de profession
 
-67
+68
 MP 1
 MP 2
+
+Techniques radiologiques
+spécifiques à la catégorie professionnelle dans le domaine des
+doses faibles visé à l’art. 26
+ORaP en radiologie dentaire
+intraorale
+–
+–
+–
+–
+–
+–
+–
+–
+4
+–
+4
+–
+–
+–
+–
+2
 
 Techniques radiologiques
 spécifiques à la catégorie professionnelle dans le domaine des
@@ -10359,6 +10178,56 @@ extraorale (Orthopantomographie et téléradiographie)
 –
 2
 
+MP 4
+MP 5
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Physique médicale avec spécialisation en radiophysique médicale
+
+Protection de l’équilibre écologique
+
+814.501.261
+
+Compétences/n° de profession
+
+69
+MP 1
+MP 2
+
 Techniques radiologiques
 spécifiques à la catégorie professionnelle dans le domaine des
 doses faibles visé à l’art. 26
@@ -10367,7 +10236,107 @@ extraorale (tomographie volumique numérisée)
 –
 –
 3
-–
+
+Techniques radiologiques
+spécifiques à la catégorie professionnelle dans le domaine des
+doses modérées visé à l’art. 26
+ORaP
+5
+5
+
+5
+5
+5
+5
+
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+Assistants en médecine vétérinaire
+
+MP 13
+
+Techniciens en salle d'opérations
+diplômés
+
+MP 12
+
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+
+MP 11
+
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+
+MP 10
+
+Assistants dentaires
+
+MP 9
+
+Hygiénistes dentaires (y c. la TVN)
+
+MP 8
+
+Hygiénistes dentaires
+
+MP 7
+
+Autre personnel médical
+
+MP 6
+
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+
+MP 5
+
+Assistants médicaux
+
+MP 4
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Physique médicale avec spécialisation en imagerie médicale
+
+Techniques radiologiques
+professionnelles dans
+le domaine des doses élevées
+visé à l’art. 26 ORaP:
+– en tomodensitométrie
+– en mammographie
+Physique médicale avec spécialisation en radiophysique médicale
+
+O sur la formation en radioprotection
+
+814.501.261
+
 3
 –
 –
@@ -10381,12 +10350,6 @@ extraorale (tomographie volumique numérisée)
 –
 2
 
-Techniques radiologiques
-spécifiques à la catégorie professionnelle dans le domaine des
-doses modérées visé à l’art. 26
-ORaP
-5
-5
 4
 4
 –
@@ -10401,68 +10364,82 @@ ORaP
 –
 3
 
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
+4
+4
+4
+4
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+3
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+Physique médicale avec spécialisation en imagerie médicale
+
+Assistants médicaux
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
 Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-Physique médicale avec spécialisation en radiophysique médicale
-
-O sur la formation en radioprotection
-
-814.501.261
-
-MP 4
-MP 5
-a)
 
 Compétences/n° de profession
 
-68
+70
 MP 1
 MP 2
 
-5
-5
-5
-5
+– sans les examens de tomodensitométrie et de mammographie
 5
 5
 4
 4
-4
-4
-4
-4
+–
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
 
 Utilisation d’installations
 thérapeutiques spécifiques à la
@@ -10470,143 +10447,24 @@ catégorie professionnelle
 5
 2
 3
+3
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+3
 
 Accélérateurs médicaux et
 unités d’irradiation
 5
 2
 3
-
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-Assistants en médecine vétérinaire
-
-MP 14
-
-Techniciens en salle d'opérations
-diplômés
-
-MP 13
-
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-
-MP 12
-
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-
-MP 11
-
-Assistants dentaires
-
-MP 10
-
-Hygiénistes dentaires (y c. la TVN)
-
-MP 9
-
-Hygiénistes dentaires
-
-MP 8
-
-Autre personnel médical
-
-MP 7
-
-MP 5
-a)
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-
-MP 4
-
-Assistants médicaux
-
-MP 6
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Techniques radiologiques
-professionnelles dans
-le domaine des doses élevées
-visé à l’art. 26 ORaP:
-– en tomodensitométrie
-– en mammographie
-– sans les examens de tomodensitométrie et de mammographie
-Physique médicale avec spécialisation en radiophysique médicale
-
-Protection de l’équilibre écologique
-
-814.501.261
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-3
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-–
-–
-
-–
-
-–
-–
-
-–
-
-–
-–
-–
-–
-
-–
-
 3
 –
 –
@@ -10619,48 +10477,6 @@ Protection de l’équilibre écologique
 –
 –
 3
-
-3
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-3
-
-–
-
-Physique médicale avec spécialisation en imagerie médicale
-
-Assistants médicaux
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-Autre personnel médical
-Hygiénistes dentaires
-
-Hygiénistes dentaires (y c. la TVN)
-
-Assistants dentaires
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-Techniciens en salle d'opérations
-diplômés
-Assistants en médecine vétérinaire
-
-Compétences/n° de profession
-
-69
-MP 1
-MP 2
 
 Utilisation de sources radioactives non scellées en médecine
 nucléaire (humaine et vétérinaire)
@@ -10716,25 +10532,64 @@ technique de positionnement
 3
 3
 
+MP 4
+MP 5
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Physique médicale avec spécialisation en radiophysique médicale
+
+Protection de l’équilibre écologique
+
+814.501.261
+
+Physique médicale avec spécialisation en imagerie médicale
+
+Compétences/n° de profession
+
+71
+MP 1
+MP 2
+
 Paramètres de qualité de l’image
 en tenant compte des doses
 administrées aux patients et au
 personnel
 5
 5
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
 
 Techniques de développement
 5
@@ -10752,74 +10607,6 @@ Techniques de développement
 –
 3
 3
-
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-Physique médicale avec spécialisation en radiophysique médicale
-
-O sur la formation en radioprotection
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-Autre personnel médical
-Hygiénistes dentaires
-
-Hygiénistes dentaires (y c. la TVN)
-
-Assistants dentaires
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-Techniciens en salle d'opérations
-diplômés
-Assistants en médecine vétérinaire
-
-Compétences/n° de profession
-
-70
-MP 1
-MP 2
 
 Assurer l’intégrité des données
 et éviter leur falsification lors de
@@ -10878,41 +10665,8 @@ médecine vétérinaire
 4
 1
 
-Techniques radiologiques en
-médecine vétérinaire avec
-tomodensitomètre
-–
-–
-4
-4
-–
-–
-–
-–
-–
-–
-–
-–
-–
-1
-1
-
-3
-3
-3
-3
-2
-–
-2
-2
-–
-2
-–
-–
-1
-2
-3
-
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -10928,6 +10682,30 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+Assistants médicaux
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
+Assistants en médecine vétérinaire
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -10938,34 +10716,31 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
-Assistants médicaux
-
-Loi et ordonnance sur la radioprotection
-Physique médicale avec spécialisation en imagerie médicale
-
-Bases juridiques
 Physique médicale avec spécialisation en radiophysique médicale
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 814.501.261
 
-MP 4
-MP 5
-a)
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
 
-Physique médicale avec spécialisation en imagerie médicale
+3
+3
+3
 
-Assistants médicaux
 Assistants médicaux pour la prise
 de clichés en radiologie conventionnelle élargie
 Autre personnel médical
@@ -10986,9 +10761,42 @@ Assistants en médecine vétérinaire
 
 Compétences/n° de profession
 
-71
+72
 MP 1
 MP 2
+
+–
+–
+4
+4
+–
+–
+–
+–
+–
+–
+–
+–
+–
+1
+1
+
+Loi et ordonnance sur la radioprotection
+3
+3
+3
+3
+2
+–
+2
+2
+–
+2
+–
+–
+1
+2
+3
 
 Ordonnances techniques
 spécifiques
@@ -11061,6 +10869,83 @@ Directives, règlements, recommandations, normes et notices
 3
 3
 
+MP 4
+MP 5
+MP 6
+MP 7
+MP 8
+MP 9
+MP 10
+MP 11
+MP 12
+MP 13
+MP 14
+MP 15
+MP 16
+MP 17
+b)
+MP 18
+
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
+Assistants en médecine vétérinaire
+qui exercent une activité avec des
+sources radioactives non scellées
+Commerce, révision et montage des
+installations radiologiques à usage
+médical
+
+MP 3
+a)
+Techniciens en radiologie médicale
+diplômés d’une école supérieure ES
+
+Radiopharmacie
+
+Assistants médicaux
+
+Bases juridiques
+Physique médicale avec spécialisation en imagerie médicale
+
+Techniques radiologiques en
+médecine vétérinaire avec
+tomodensitomètre
+Physique médicale avec spécialisation en radiophysique médicale
+
+Protection de l’équilibre écologique
+
+814.501.261
+
+Assistants médicaux
+Assistants médicaux pour la prise
+de clichés en radiologie conventionnelle élargie
+Autre personnel médical
+Hygiénistes dentaires
+
+Hygiénistes dentaires (y c. la TVN)
+
+Assistants dentaires
+Assistants dentaires pour les
+applications diagnostiques élargies
+dans le domaine médico-dentaire
+Assistants dentaires pour les
+applications diagnostiques élargies
+(y c. la TVN)
+Techniciens en salle d'opérations
+diplômés
+Assistants en médecine vétérinaire
+
+Compétences/n° de profession
+
+73
+MP 1
+MP 2
+
 Prescriptions de transport
 (SDR/ADR)
 2
@@ -11112,75 +10997,6 @@ Recommandations internationales (CIPR, AIEA)
 –
 –
 3
-
-MP 6
-MP 7
-MP 8
-MP 9
-MP 10
-MP 11
-MP 12
-MP 13
-MP 14
-MP 15
-MP 16
-MP 17
-b)
-MP 18
-
-Assistants en médecine vétérinaire
-qui exercent une activité avec des
-sources radioactives non scellées
-Commerce, révision et montage des
-installations radiologiques à usage
-médical
-
-MP 3
-a)
-Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
-
-Radiopharmacie
-
-Physique médicale avec spécialisation en radiophysique médicale
-
-O sur la formation en radioprotection
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
-Assistants médicaux
-Assistants médicaux pour la prise
-de clichés en radiologie conventionnelle élargie
-Autre personnel médical
-Hygiénistes dentaires
-
-Hygiénistes dentaires (y c. la TVN)
-
-Assistants dentaires
-Assistants dentaires pour les
-applications diagnostiques élargies
-dans le domaine médico-dentaire
-Assistants dentaires pour les
-applications diagnostiques élargies
-(y c. la TVN)
-Techniciens en salle d'opérations
-diplômés
-Assistants en médecine vétérinaire
-
-Compétences/n° de profession
-
-72
-MP 1
-MP 2
 
 Situation juridique, responsabilité dans les entreprises
 2
@@ -11252,26 +11068,8 @@ concernées en radioprotection
 3
 5
 
-Formation et formation continue
-en radioprotection pour le
-personnel soumis à l’obligation
-de formation
-5
-5
-3
-3
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -11287,6 +11085,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -11297,12 +11102,7 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
@@ -11311,13 +11111,9 @@ Physique médicale avec spécialisation en imagerie médicale
 Coordination et administration
 Physique médicale avec spécialisation en radiophysique médicale
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 814.501.261
-
-MP 4
-MP 5
-a)
 
 Physique médicale avec spécialisation en imagerie médicale
 
@@ -11342,9 +11138,29 @@ Assistants en médecine vétérinaire
 
 Compétences/n° de profession
 
-73
+74
 MP 1
 MP 2
+
+Formation et formation continue
+en radioprotection pour le
+personnel soumis à l’obligation
+de formation
+5
+5
+3
+3
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 Désignation, classification et
 surveillance des personnes
@@ -11400,6 +11216,8 @@ Enregistrement, tenue de registres et modalités d’annonce
 3
 4
 
+MP 4
+MP 5
 MP 6
 MP 7
 MP 8
@@ -11415,6 +11233,13 @@ MP 17
 b)
 MP 18
 
+Techniciens en radiologie médicale
+ES avec la fonction supplémentaire
+d’expert en radioprotection
+Techniciens en radiologie médicale
+diplômés d’une Haute école
+spécialisée HES
+
 Assistants en médecine vétérinaire
 qui exercent une activité avec des
 sources radioactives non scellées
@@ -11425,28 +11250,19 @@ médical
 MP 3
 a)
 Techniciens en radiologie médicale
-diplômés d'une Haute école spécialisée (HES)
-Techniciens en radiologie médicale
-(HES) avec la fonction supplémentaire d'expert en radioprotection
-Techniciens en radiologie médicale
-diplômés d'une Ecole supérieure
-(ES)
+diplômés d’une école supérieure ES
 
 Radiopharmacie
 
 Physique médicale avec spécialisation en radiophysique médicale
 
-O sur la formation en radioprotection
-
-814.501.261
-
-MP 4
-MP 5
-a)
-
-814.501.261
-
 Protection de l’équilibre écologique
+
+814.501.261
+
+814.501.261
+
+O sur la formation en radioprotection
 
 Annexe 3
 (art. 1, al. 2, let. c)
@@ -11461,7 +11277,7 @@ K1
 – Experts en radioprotection dans les
 installations nucléaires
 
-74
+75
 
 Formation/pratique nécessaire
 
@@ -11490,14 +11306,17 @@ périodique de leur application et de leur efficacité
 
 814.501.261
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 Domaine d’application
 
 K2
 – Techniciens en radioprotection
 
-75
+K3
+– Agents de radioprotection
+
+76
 
 Formation/pratique nécessaire
 
@@ -11513,21 +11332,6 @@ décider de la nécessité d'élaboration de plans de radioprotection et
 respectivement de leur approbation.
 – Approbation des plans de radioprotection aux conditions fixées par
 l’expert en radioprotection
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-Domaine d’application
-
-K3
-– Agents de radioprotection
-
-76
-
-Formation/pratique nécessaire
-
-Activités autorisées
 
 – Formation professionnelle sanctionnée par un diplôme dans une profession technique et six mois
 d’expérience en radioprotection, dont
@@ -11557,10 +11361,6 @@ radioactives à des fins de test et d’étalonnage
 – Surveillance radiologique des récipients de transport et des véhicules à
 la réception et à l’expédition de substances radioactives
 – Intervention si des écarts sont constatés
-– Suivi des forces d’intervention en matière de radioprotection en cas de
-défaillance ou d’urgence
-– Autorisation, aux conditions fixées par l’expert en radioprotection,
-d’activités dans le cadre des mesures immédiates suite à une défaillance
 
 814.501.261
 
@@ -11568,6 +11368,14 @@ O sur la formation en radioprotection
 
 Domaine d’application
 
+Formation/pratique nécessaire
+
+Activités autorisées
+
+– Suivi des forces d’intervention en matière de radioprotection en cas de
+défaillance ou d’urgence
+– Autorisation, aux conditions fixées par l’expert en radioprotection,
+d’activités dans le cadre des mesures immédiates suite à une défaillance
 K4
 – Préposés en radioprotection
 
@@ -11581,10 +11389,6 @@ K7
 – Conducteurs de véhicules transportant des matières radioactives
 
 77
-
-Formation/pratique nécessaire
-
-Activités autorisées
 
 – Formation en radioprotection reconnue au sens de l’annexe 4,
 n° de profession I 1
@@ -11628,7 +11432,8 @@ les installations nucléaires
 
 Compétences/n° de profession
 
-Garantir le respect des valeurs limites en radioprotection en établissant des directives générales pour l’entreprise, en particulier par la définition de valeurs d’intervention (seuils d’alerte), documenter la répartition des tâches en radioprotection
+Garantir le respect des valeurs limites en radioprotection en établissant des directives générales pour l’entreprise, en particulier par la
+définition de valeurs d’intervention (seuils d’alerte), documenter la répartition des tâches en radioprotection
 
 x
 
@@ -11655,17 +11460,6 @@ x
 
 x
 
-Définir des secteurs contrôlés ou surveillés, classer les types de zones et secteurs et édicter des mesures correspondantes
-
-x
-
-x
-
-x
-
-Se comporter conformément aux règles de radioprotection dans les secteurs contrôlés, préparer des mesures de protection et de surveillance
-spécifiques aux activités, utiliser correctement les moyens de protection, respecter les directives
-
 x
 
 x
@@ -11675,6 +11469,7 @@ x
 Aspects de la radioprotection
 
 Radioprotection opérationnelle
+Définir des secteurs contrôlés ou surveillés, classer les types de zones et secteurs et édicter des mesures correspondantes
 
 78
 
@@ -11695,6 +11490,15 @@ Experts en radioprotection dans
 les installations nucléaires
 
 Compétences/n° de profession
+
+Se comporter conformément aux règles de radioprotection dans les secteurs contrôlés, préparer des mesures de protection et de surveillance
+spécifiques aux activités, utiliser correctement les moyens de protection, respecter les directives
+
+x
+
+x
+
+x
 
 Utiliser et entreposer des matières radioactives conformément aux dispositions légales
 
@@ -11728,8 +11532,8 @@ x
 
 x
 
-Effectuer la mesure des rayonnements dans le cadre de la surveillance des secteurs contrôlés (enceinte, installations, systèmes, locaux) ainsi
-que de celle des personnes et interpréter les résultats
+Effectuer la mesure des rayonnements dans le cadre de la surveillance des secteurs contrôlés (enceinte, installations, systèmes, locaux)
+ainsi que de celle des personnes et interpréter les résultats
 
 x
 
@@ -11753,26 +11557,7 @@ x
 
 x
 
-Définir les mesures de prévention des défaillances visant en particulier à éviter, maîtriser, contenir ou réduire les conséquences radiologiques
-en collaboration avec les autres domaines de l’installation nucléaire
-
-x
-
-–
-
-–
-
-Organiser préventivement les procédures de communication et leur contenu en cas de défaillance
-
-x
-
-–
-
-–
-
 Mesure des radiations
-
-Défaillances
 
 79
 
@@ -11793,6 +11578,22 @@ Experts en radioprotection dans
 les installations nucléaires
 
 Compétences/n° de profession
+
+Définir les mesures de prévention des défaillances visant en particulier à éviter, maîtriser, contenir ou réduire les conséquences radiologiques en collaboration avec les autres domaines de l’installation nucléaire
+
+x
+
+–
+
+–
+
+Organiser préventivement les procédures de communication et leur contenu en cas de défaillance
+
+x
+
+–
+
+–
 
 Identifier les écarts par rapport aux conditions normales, intervenir et les annoncer au sein de l’entreprise
 
@@ -11835,34 +11636,16 @@ x
 
 –
 
-Répartir le personnel et les visiteurs selon la catégorie d’exposition (non professionnel, professionnel A/B)
-
 x
 
 x
 
 –
 
-Organiser l’administration et assurer la dosimétrie individuelle des personnes professionnellement exposées aux radiations, en analyser les
-résultats et prendre le cas échéant les mesures utiles
-
-x
-
-x
-
-x
-
-x
-
-x
-
-–
+Défaillances
 
 Bases juridiques
-
-Coordination et administration
-Assurer la correspondance avec les autorités compétentes, assumer en particulier les autorisations de libération, d’annonce et de rapport à
-l’intention de l’IFSN
+Répartir le personnel et les visiteurs selon la catégorie d’exposition (non professionnel, professionnel A/B)
 
 80
 
@@ -11883,6 +11666,21 @@ Experts en radioprotection dans
 les installations nucléaires
 
 Compétences/n° de profession
+
+x
+
+x
+
+x
+
+Assurer la correspondance avec les autorités compétentes, assumer en particulier les autorisations de libération, d’annonce et de rapport à
+l’intention de l’IFSN
+
+x
+
+x
+
+–
 
 Conseiller le titulaire de l’autorisation et le personnel des installations nucléaires en cas de questions sur la radioprotection
 
@@ -11918,6 +11716,10 @@ x
 
 x
 
+Organiser l’administration et assurer la dosimétrie individuelle des personnes professionnellement exposées aux radiations, en analyser les
+résultats et prendre le cas échéant les mesures utiles
+Coordination et administration
+
 81
 
 814.501.261
@@ -11927,7 +11729,18 @@ Protection de l’équilibre écologique
 Tableau 3: étendue de la formation et de la formation continue
 K 1b)
 
+Agents de radioprotection
+
 K3
+
+Techniciens en radioprotection
+
+K2
+
+Experts en radioprotection
+dans les installations nucléaires
+
+N° de profession
 
 Nombre recommandé d’unités d’enseignement, y c. stage durant le coursa)
 
@@ -11953,21 +11766,6 @@ Périodicité exigée de la formation continue reconnue en années
 
 3
 
-Agents de radioprotection
-
-Techniciens en radioprotection
-
-K2
-
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
-
-Étendue de la formation et de la formation continue
-
-a)
-
 Nombre recommandé d’unités d’enseignement d’une formation continue
 
 16
@@ -11984,6 +11782,10 @@ oui
 
 oui
 
+Étendue de la formation et de la formation continue
+
+a)
+
 Signification:
 a): Unités d’enseignement d’au moins 45 minutes.
 b): 12 mois d’expérience professionnelle en radioprotection (y c. celle qui est exigée comme condition pour suivre le cours), dont 6 mois dans l’installation nucléaire
@@ -11991,9 +11793,9 @@ où les candidats doivent exercer la fonction d’expert en radioprotection.
 
 82
 
-814.501.261
-
 O sur la formation en radioprotection
+
+814.501.261
 
 Tableau 4: contenus de la formation et de la formation continue
 Signification:
@@ -12005,6 +11807,13 @@ Signification:
 (La comparaison des pondérations n’est possible qu’au sein du numéro de profession)
 a): 12 mois d’expérience professionnelle en radioprotection (y c. celle qui est exigée comme condition pour suivre le cours), dont 6 mois dans l’installation nucléaire
 où les candidats doivent exercer la fonction d’expert en radioprotection.
+
+83
+
+814.501.261
+
+Protection de l’équilibre écologique
+
 K3
 
 Agents de radioprotection
@@ -12046,27 +11855,6 @@ Bases sur la matière: états physiques, matériaux, aérosols
 
 Contenus de la formation
 Bases scientifiques, radiophysique, matière radioactive
-
-83
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-K3
-
-Agents de radioprotection
-
-K2
-
-Techniciens en radioprotection
-
-K1
-a)
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
 
 Bases chimiques: tableau périodique, liaisons, réactions chimiques, corrosion, adsorption, échange d’ions
 
@@ -12116,7 +11904,29 @@ Grandeurs, unités, calculs: activité, concentration, contamination
 
 3
 
+84
+
+814.501.261
+
+K2
+
+K3
+
+Agents de radioprotection
+
 Types de sources radioactives: non scellées, scellées, facilement volatiles, matrice solide, enveloppe inactive
+
+K1
+a)
+
+Techniciens en radioprotection
+
+N° de profession
+
+Experts en radioprotection
+dans les installations nucléaires
+
+O sur la formation en radioprotection
 
 5
 
@@ -12156,27 +11966,6 @@ Comportement du matériel sous irradiation
 
 2
 
-84
-
-814.501.261
-
-O sur la formation en radioprotection
-
-K3
-
-Agents de radioprotection
-
-K2
-
-Techniciens en radioprotection
-
-K1
-a)
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
-
 Rayonnement direct, rayonnement diffusé, facteur d’accumulation (build-up), calcul du débit de dose à partir de la répartition de l’activité,
 submersion, rayonnements provenant du sol
 
@@ -12202,16 +11991,6 @@ Incorporation, ingestion, inhalation, contamination d’une plaie, contamination
 
 2
 
-Constitution et fonctionnement des cellules
-
-2
-
-1
-
-1
-
-Action biologique des rayonnements ionisants
-
 2
 
 1
@@ -12221,6 +12000,37 @@ Action biologique des rayonnements ionisants
 Voies d’exposition
 
 Radiobiologie/effets des radiations sur l’organisme
+Constitution et fonctionnement des cellules
+
+85
+
+814.501.261
+
+K2
+
+K3
+
+Agents de radioprotection
+
+Action biologique des rayonnements ionisants
+
+K1
+a)
+
+Techniciens en radioprotection
+
+N° de profession
+
+Experts en radioprotection
+dans les installations nucléaires
+
+Protection de l’équilibre écologique
+
+2
+
+1
+
+1
 
 Effets déterministes et stochastiques
 
@@ -12254,27 +12064,6 @@ Facteurs de pondération des tissus (wT)
 
 1
 
-85
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-K3
-
-Agents de radioprotection
-
-K2
-
-Techniciens en radioprotection
-
-K1
-a)
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
-
 Notions de dose: équivalent de dose individuel en profondeur, équivalent de dose individuel en surface, équivalent de dose équivalente,
 dose efficace, dose efficace engagée
 
@@ -12300,7 +12089,6 @@ Exposition aux radiations de la population
 
 1
 
-Principes de radioprotection et leur application
 Principes de justification et d’optimisation
 
 5
@@ -12316,6 +12104,29 @@ Valeurs limites et niveaux de référence pour la protection du personnel
 5
 
 3
+
+Principes de radioprotection et leur application
+
+86
+
+814.501.261
+
+O sur la formation en radioprotection
+
+K3
+
+Agents de radioprotection
+
+K2
+
+Techniciens en radioprotection
+
+K1
+a)
+Experts en radioprotection
+dans les installations nucléaires
+
+N° de profession
 
 Valeurs limites et niveaux de référence pour la protection de la population
 
@@ -12365,27 +12176,6 @@ Gestion des déchets radioactifs
 
 3
 
-86
-
-814.501.261
-
-O sur la formation en radioprotection
-
-K3
-
-Agents de radioprotection
-
-K2
-
-Techniciens en radioprotection
-
-K1
-a)
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
-
 Rejet de matières radioactives dans l’environnement
 
 5
@@ -12426,6 +12216,27 @@ Assurance de qualité en radioprotection
 
 3
 
+87
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+K3
+
+Agents de radioprotection
+
+K2
+
+Techniciens en radioprotection
+
+K1
+a)
+Experts en radioprotection
+dans les installations nucléaires
+
+N° de profession
+
 Planification de la radioprotection: but, structure et contenu
 
 5
@@ -12449,29 +12260,6 @@ Mesures de protection techniques
 4
 
 4
-
-Radioprotection opérationnelle
-
-87
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-K3
-
-Agents de radioprotection
-
-K2
-
-Techniciens en radioprotection
-
-K1
-a)
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
 
 5
 5
@@ -12504,15 +12292,46 @@ Interfaces avec la sécurité au travail, la protection-incendie, la protection 
 
 3
 
+Radioprotection opérationnelle
+
+Moyens de protection personnelle
+– contre l’irradiation externe (tabliers de protection, lunettes, etc.)
+– contre l’incorporation (masque, masque respiratoire avec filtre, équipement respiratoire à air comprimé, systèmes avec apport d’air
+externe, etc.)
+– contre la contamination des personnes (gants, combinaisons entières, …)
+Mesures de protection administratives
+
+88
+
+814.501.261
+
+K1
+a)
+
+K2
+
+K3
+
+Techniciens en radioprotection
+
+Agents de radioprotection
+
+N° de profession
+
+Experts en radioprotection
+dans les installations nucléaires
+
+O sur la formation en radioprotection
+
+5
+
+5
+
+5
+
+Mesures de surveillance opérationnelles
 Choix et application pratique des instruments de mesure des radiations pour l’autorisation et la surveillance des postes de travail de secteurs
 contrôlés
-
-5
-
-5
-
-5
-
 Choix et application pratique des procédés de mesure pour la surveillance des doses individuelles
 
 5
@@ -12537,37 +12356,7 @@ Objectifs de planification des doses, seuils d’alerte ou d’intervention
 
 3
 
-Moyens de protection personnelle
-– contre l’irradiation externe (tabliers de protection, lunettes, etc.)
-– contre l’incorporation (masque, masque respiratoire avec filtre, équipement respiratoire à air comprimé, systèmes avec apport d’air externe, etc.)
-– contre la contamination des personnes (gants, combinaisons entières, …)
-Mesures de protection administratives
-
-Mesures de surveillance opérationnelles
-
-88
-
-814.501.261
-
-K2
-
-K3
-
-Agents de radioprotection
-
 Emballage et entreposage de matières radioactives
-
-K1
-a)
-
-Techniciens en radioprotection
-
-N° de profession
-
-Experts en radioprotection
-dans les installations nucléaires
-
-O sur la formation en radioprotection
 
 4
 
@@ -12607,6 +12396,29 @@ Connaissance des instruments de mesure
 
 3
 
+Mesure des radiations
+
+89
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+K3
+
+Agents de radioprotection
+
+K2
+
+Techniciens en radioprotection
+
+K1
+a)
+Experts en radioprotection
+dans les installations nucléaires
+
+N° de profession
+
 Procédé de mesure, réponse, erreur de mesure, correction du bruit de fond, limite de détection, facteurs d’étalonnage
 
 5
@@ -12622,8 +12434,6 @@ Transmission du signal, seuils d’alarme et d’alerte, signalisation acoustiqu
 4
 
 2
-
-Mesure des radiations
 
 Mesure de la radiation ambiante et du débit de dose
 
@@ -12656,27 +12466,6 @@ Identification des radionucléides
 3
 
 2
-
-89
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-K3
-
-Agents de radioprotection
-
-K2
-
-Techniciens en radioprotection
-
-K1
-a)
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
 
 Surveillance d’incorporation
 
@@ -12717,6 +12506,27 @@ Maintenance des instruments de mesure, contrôle du fonctionnement
 3
 
 2
+
+90
+
+814.501.261
+
+O sur la formation en radioprotection
+
+K3
+
+Agents de radioprotection
+
+K2
+
+Techniciens en radioprotection
+
+K1
+a)
+Experts en radioprotection
+dans les installations nucléaires
+
+N° de profession
 
 Structure et fonctionnement des centrales nucléaires, principaux types, avantages et inconvénients, particularités
 
@@ -12766,37 +12576,16 @@ Structure et fonctionnement d’un accélérateur
 
 2
 
-Technique des installations et exploitation
-
-90
-
-814.501.261
-
-O sur la formation en radioprotection
-
-K3
-
-Agents de radioprotection
-
-K2
-
-Techniciens en radioprotection
-
-K1
-a)
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
-
-Prévention des défaillances
-
 4
 
 3
 
 2
 
+Technique des installations et exploitation
+
+Défaillances
+Prévention des défaillances
 Gestion des défaillances
 
 4
@@ -12813,7 +12602,26 @@ Conséquences des défaillances dans la centrale nucléaire
 
 2
 
-Défaillances
+91
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+K3
+
+Agents de radioprotection
+
+K2
+
+Techniciens en radioprotection
+
+K1
+a)
+Experts en radioprotection
+dans les installations nucléaires
+
+N° de profession
 
 Mesures d’urgence
 
@@ -12831,14 +12639,14 @@ Conséquences des défaillances en dehors de la centrale nucléaire, voies de di
 
 2
 
+Loi et ordonnance sur la radioprotection
+
 4
 
 3
 
 2
 
-Bases juridiques
-Loi et ordonnance sur la radioprotection
 Loi et ordonnance sur l’énergie atomique
 
 4
@@ -12846,6 +12654,8 @@ Loi et ordonnance sur l’énergie atomique
 2
 
 1
+
+Bases juridiques
 
 Ordonnances techniques spécifiques (ordonnance sur la dosimétrie, ordonnance sur les instruments de mesure, etc.)
 
@@ -12871,11 +12681,28 @@ Prescriptions de transport (SDR/ADR)
 
 2
 
-91
+Conventions et recommandations internationales (CIPR, AIEA, WANO, OSPAR, ISOE, VGB, Fachverband für Strahlenschutz, etc.)
+
+4
+
+3
+
+1
+
+5
+
+2
+
+2
+
+Coordination et administration
+Situation juridique, responsabilité dans les entreprises
+
+92
 
 814.501.261
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 K3
 
@@ -12891,20 +12718,6 @@ Experts en radioprotection
 dans les installations nucléaires
 
 N° de profession
-
-4
-
-3
-
-1
-
-Situation juridique, responsabilité dans les entreprises
-
-5
-
-2
-
-2
 
 Tâches, devoirs et droits de l’expert en radioprotection, du technicien de radioprotection et de l’agent de radioprotection
 
@@ -12969,30 +12782,6 @@ Enregistrement, tenue de registres et modalités d’annonce
 5
 
 3
-
-Conventions et recommandations internationales (CIPR, AIEA, WANO, OSPAR, ISOE, VGB, Fachverband für Strahlenschutz, etc.)
-Coordination et administration
-
-92
-
-814.501.261
-
-O sur la formation en radioprotection
-
-K3
-
-Agents de radioprotection
-
-K2
-
-Techniciens en radioprotection
-
-K1
-a)
-Experts en radioprotection
-dans les installations nucléaires
-
-N° de profession
 
 Gestion de personnel et de groupes de travail
 
@@ -13198,7 +12987,7 @@ citées
 
 I 11
 – Experts en radioprotection dans le
-transport de matières radioactives20
+transport de matières radioactives22
 
 – Formation en radioprotection reconnue au sens du tableau 3
 
@@ -13233,7 +13022,7 @@ en présence de NORM
 – Exercice de la fonction d’expert en radioprotection pour les activités
 citées
 
-20
+22
 
 97
 
@@ -15000,130 +14789,11 @@ a): Unités d’enseignement d’au moins 45 minutes.
 b): Les exigences relatives à la durée de la formation, aux contenus de l’enseignement et à la formation continue fixées dans l’ADR doivent être prises en compte.
 c): Obligation de reconnaissance de la formation continue uniquement en cas d’exercice de la fonction d’expert en radioprotection.
 
-N° de profession
-
-Constitution de la matière et
-carte des nucléides
-
-111
-I1
-
-2
-1
-I6
-
-1
-1
-1
-1
-
-I7
-
-–
-
-I 13
-I 14
-I 15
-I 16
-I 17
-a)
-
-Experts en radioprotection dans le placement
-de personnel externe
-Experts en radioprotection dans l'utilisation de
-NORM
-Experts en radioprotection en cas d'exposition
-accrue au radon
-Experts en radioprotection dans les activités
-d'enseignement dans un établissement scolaire
-Conducteurs de véhicules transportant des
-matières radioactives selon SDR
-Conducteurs de véhicules transportant des
-matières radioactives selon ADR
-
-1
-1
-1
-1
-1
-1
-1
-1
-
-I 18
-I 19
-I 20
-
-Consultants en radon
-
-I 12
-
-Personnel de laboratoire
-
-I 11
-
-Chefs de laboratoire
-
-I 10
-
-Experts en radioprotection dans le transport
-de matières radioactives
-
-1
-
-I9
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées présentant un
-faible danger
-
-I8
-
-Experts en radioprotection dans l'utilisation
-d'installations à protection totale ou partielle
-
-Experts en radioprotection dans l'utilisation
-d'installations sans protection totale ou
-partielle
-Experts en radioprotection dans l'utilisation
-d'installations radiologiques portatives de
-faible puissance
-
-I5
-
-Experts en radioprotection pour le contrôle de
-la présence de matière radioactive
-
-Radiophysique
-I4
-
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
-
-Contenus de la formation
-I3
-
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-
-I2
-
-Experts en radioprotection pour l'analyse du
-matériel
-
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée dans un
-secteur de travail B/C
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée présentant un
-faible danger
-
 O sur la formation en radioprotection
 
 814.501.261
 
 Tableau 4: contenus de la formation et de la formation continue
-
 Signification:
 1: Connaissances: énumérer, esquisser, désigner, décrire, représenter
 2: Compréhension: interpréter, expliquer, commenter, formuler, présenter
@@ -15133,15 +14803,8 @@ Signification:
 (La comparaison des pondérations n’est possible qu’au sein du numéro de profession)
 a): Les exigences relatives à la durée de la formation, aux contenus de l’enseignement et à la formation continue fixées dans l’ADR doivent être prises en compte.
 
-1
-1
-1
+111
 
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
 Experts en radioprotection pour le contrôle de
 la présence de matière radioactive
 
@@ -15176,6 +14839,28 @@ I3
 I4
 I5
 I6
+
+Constitution de la matière et
+carte des nucléides
+2
+1
+1
+1
+1
+1
+–
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
 Radioactivité et types
 de rayonnements
@@ -15242,6 +14927,96 @@ la radiobiologie)
 1
 1
 2
+
+I7
+I8
+I9
+I 10
+I 11
+I 12
+I 13
+I 14
+I 15
+I 16
+I 17
+a)
+
+Conducteurs de véhicules transportant des
+matières radioactives selon ADR
+
+Experts en radioprotection dans l'utilisation
+d'installations sans protection totale ou
+partielle
+Experts en radioprotection dans l'utilisation
+d'installations radiologiques portatives de
+faible puissance
+
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+
+Radiophysique
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+
+Contenus de la formation
+Experts en radioprotection pour l'analyse du
+matériel
+
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée dans un
+secteur de travail B/C
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée présentant un
+faible danger
+
+Protection de l’équilibre écologique
+
+814.501.261
+
+I 18
+I 19
+I 20
+
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+Experts en radioprotection pour le contrôle de
+la présence de matière radioactive
+
+Experts en radioprotection dans l'utilisation
+d'installations à protection totale ou partielle
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées présentant un
+faible danger
+Experts en radioprotection dans le transport
+de matières radioactives
+Experts en radioprotection dans le placement
+de personnel externe
+Experts en radioprotection dans l'utilisation de
+NORM
+Experts en radioprotection en cas d'exposition
+accrue au radon
+Experts en radioprotection dans les activités
+d'enseignement dans un établissement scolaire
+Conducteurs de véhicules transportant des
+matières radioactives selon SDR
+
+Chefs de laboratoire
+Personnel de laboratoire
+Consultants en radon
+
+N° de profession
+
+113
+I1
+I2
+I3
+I4
+I5
+I6
 
 Blindage et atténuation
 du rayonnement
@@ -15341,7 +15116,7 @@ Experts en radioprotection dans l'utilisation de
 matière radioactive non scellée présentant un
 faible danger
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 814.501.261
 
@@ -15349,29 +15124,7 @@ I 18
 I 19
 I 20
 
-113
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées présentant un
-faible danger
-Experts en radioprotection dans le transport
-de matières radioactives
-Experts en radioprotection dans le placement
-de personnel externe
-Experts en radioprotection dans l'utilisation de
-NORM
-Experts en radioprotection en cas d'exposition
-accrue au radon
-Experts en radioprotection dans les activités
-d'enseignement dans un établissement scolaire
-Conducteurs de véhicules transportant des
-matières radioactives selon SDR
-
-Chefs de laboratoire
-Personnel de laboratoire
-Consultants en radon
-
-I1
-I2
+Radiobiologie/effets des radiations sur l’organisme
 
 Action biologique des rayonnements ionisants
 1
@@ -15415,6 +15168,46 @@ stochastiques
 2
 2
 2
+
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+Experts en radioprotection pour le contrôle de
+la présence de matière radioactive
+
+Experts en radioprotection dans l'utilisation
+d'installations à protection totale ou partielle
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées présentant un
+faible danger
+Experts en radioprotection dans le transport
+de matières radioactives
+Experts en radioprotection dans le placement
+de personnel externe
+Experts en radioprotection dans l'utilisation de
+NORM
+Experts en radioprotection en cas d'exposition
+accrue au radon
+Experts en radioprotection dans les activités
+d'enseignement dans un établissement scolaire
+Conducteurs de véhicules transportant des
+matières radioactives selon SDR
+
+Chefs de laboratoire
+Personnel de laboratoire
+Consultants en radon
+
+N° de profession
+
+114
+I1
+I2
+I3
+I4
+I5
+I6
 
 Personnes présentant un risque
 accru (enfants de moins de 16
@@ -15461,8 +15254,8 @@ risque
 –
 1
 
-Exposition aux radiations de la
-population
+Exposition aux radiations de
+la population
 2
 2
 2
@@ -15483,9 +15276,30 @@ population
 2
 2
 
-I4
-I5
-I6
+Problématique du radon
+et protection dans le cadre des
+nouvelles constructions et des
+transformations
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+5
+
 I7
 I8
 I9
@@ -15509,26 +15323,8 @@ Experts en radioprotection dans l'utilisation
 d'installations radiologiques portatives de
 faible puissance
 
-I3
-
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-
-Experts en radioprotection dans l'utilisation
-d'installations à protection totale ou partielle
-
-N° de profession
-
 Experts en radioprotection pour l'analyse du
 matériel
-
-Experts en radioprotection pour le contrôle de
-la présence de matière radioactive
-
-Radiobiologie/effets des radiations sur l’organisme
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
 
 Experts en radioprotection dans l'utilisation de
 matière radioactive non scellée dans un
@@ -15537,7 +15333,7 @@ Experts en radioprotection dans l'utilisation de
 matière radioactive non scellée présentant un
 faible danger
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 814.501.261
 
@@ -15545,6 +15341,8 @@ I 18
 I 19
 I 20
 
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
 Experts en radioprotection pour le contrôle de
 la présence de matière radioactive
 
@@ -15572,33 +15370,13 @@ Consultants en radon
 
 N° de profession
 
-114
+115
 I1
 I2
 I3
 I4
 I5
 I6
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-5
 
 Application du principe
 d’optimisation
@@ -15666,99 +15444,6 @@ Secteurs contrôlés et surveillés
 1
 1
 
-I7
-I8
-I9
-I 10
-I 11
-I 12
-I 13
-I 14
-I 15
-I 16
-I 17
-a)
-
-Conducteurs de véhicules transportant des
-matières radioactives selon ADR
-
-Experts en radioprotection dans l'utilisation
-d'installations sans protection totale ou
-partielle
-Experts en radioprotection dans l'utilisation
-d'installations radiologiques portatives de
-faible puissance
-
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
-
-Radioprotection opérationnelle
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-
-Problématique du radon
-et protection dans le cadre des
-nouvelles constructions et des
-transformations
-Experts en radioprotection pour l'analyse du
-matériel
-
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée dans un
-secteur de travail B/C
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée présentant un
-faible danger
-
-Protection de l’équilibre écologique
-
-814.501.261
-
-I 18
-I 19
-I 20
-
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
-Experts en radioprotection pour le contrôle de
-la présence de matière radioactive
-
-Experts en radioprotection dans l'utilisation
-d'installations à protection totale ou partielle
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées présentant un
-faible danger
-Experts en radioprotection dans le transport
-de matières radioactives
-Experts en radioprotection dans le placement
-de personnel externe
-Experts en radioprotection dans l'utilisation de
-NORM
-Experts en radioprotection en cas d'exposition
-accrue au radon
-Experts en radioprotection dans les activités
-d'enseignement dans un établissement scolaire
-Conducteurs de véhicules transportant des
-matières radioactives selon SDR
-
-Chefs de laboratoire
-Personnel de laboratoire
-Consultants en radon
-
-N° de profession
-
-115
-I1
-I2
-I3
-I4
-I5
-I6
-
 Planification du travail,
 méthodes de travail et recours
 aux moyens de protection
@@ -15803,6 +15488,92 @@ radioactives
 3
 3
 –
+
+I7
+I8
+I9
+I 10
+I 11
+I 12
+I 13
+I 14
+I 15
+I 16
+I 17
+a)
+
+Conducteurs de véhicules transportant des
+matières radioactives selon ADR
+
+Experts en radioprotection dans l'utilisation
+d'installations sans protection totale ou
+partielle
+Experts en radioprotection dans l'utilisation
+d'installations radiologiques portatives de
+faible puissance
+
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+
+Radioprotection opérationnelle
+Experts en radioprotection pour l'analyse du
+matériel
+
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée dans un
+secteur de travail B/C
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée présentant un
+faible danger
+
+O sur la formation en radioprotection
+
+814.501.261
+
+I 18
+I 19
+I 20
+
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+Experts en radioprotection pour le contrôle de
+la présence de matière radioactive
+
+Experts en radioprotection dans l'utilisation
+d'installations à protection totale ou partielle
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées présentant un
+faible danger
+Experts en radioprotection dans le transport
+de matières radioactives
+Experts en radioprotection dans le placement
+de personnel externe
+Experts en radioprotection dans l'utilisation de
+NORM
+Experts en radioprotection en cas d'exposition
+accrue au radon
+Experts en radioprotection dans les activités
+d'enseignement dans un établissement scolaire
+Conducteurs de véhicules transportant des
+matières radioactives selon SDR
+
+Chefs de laboratoire
+Personnel de laboratoire
+Consultants en radon
+
+N° de profession
+
+116
+I1
+I2
+I3
+I4
+I5
+I6
 
 Entreposage de matières
 radioactives
@@ -15869,87 +15640,6 @@ personnelle
 3
 1
 
-I7
-I8
-I9
-I 10
-I 11
-I 12
-I 13
-I 14
-I 15
-I 16
-I 17
-a)
-
-Conducteurs de véhicules transportant des
-matières radioactives selon ADR
-
-Experts en radioprotection dans l'utilisation
-d'installations sans protection totale ou
-partielle
-Experts en radioprotection dans l'utilisation
-d'installations radiologiques portatives de
-faible puissance
-
-Experts en radioprotection pour l'analyse du
-matériel
-
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée dans un
-secteur de travail B/C
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée présentant un
-faible danger
-
-O sur la formation en radioprotection
-
-814.501.261
-
-I 18
-I 19
-I 20
-
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
-Experts en radioprotection pour le contrôle de
-la présence de matière radioactive
-
-Experts en radioprotection dans l'utilisation
-d'installations à protection totale ou partielle
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées présentant un
-faible danger
-Experts en radioprotection dans le transport
-de matières radioactives
-Experts en radioprotection dans le placement
-de personnel externe
-Experts en radioprotection dans l'utilisation de
-NORM
-Experts en radioprotection en cas d'exposition
-accrue au radon
-Experts en radioprotection dans les activités
-d'enseignement dans un établissement scolaire
-Conducteurs de véhicules transportant des
-matières radioactives selon SDR
-
-Chefs de laboratoire
-Personnel de laboratoire
-Consultants en radon
-
-N° de profession
-
-116
-I1
-I2
-I3
-I4
-I5
-I6
-
 Mesures de protection techniques
 4
 1
@@ -16012,71 +15702,6 @@ Décontamination des personnes
 –
 3
 3
-–
-
-Gestion des déchets radioactifs
-4
-4
-3
-3
-3
-3
-–
-–
-–
-3
-–
-–
-3
-1
-2
-–
-3
-3
-–
-
-Rejet de matières radioactives
-dans l’environnement
-4
-4
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-3
-–
-–
-–
-3
-3
-–
-
-Contrôle de l’étanchéité des
-sources scellées
-3
-–
-1
-3
-3
-–
-–
-–
-–
-–
-–
-–
-–
-–
-3
-–
-–
-–
 –
 
 I7
@@ -16160,6 +15785,71 @@ I4
 I5
 I6
 
+Gestion des déchets radioactifs
+4
+4
+3
+3
+3
+3
+–
+–
+–
+3
+–
+–
+3
+1
+2
+–
+3
+3
+–
+
+Rejet de matières radioactives
+dans l’environnement
+4
+4
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+3
+–
+–
+–
+3
+3
+–
+
+Contrôle de l’étanchéité des
+sources scellées
+3
+–
+1
+3
+3
+–
+–
+–
+–
+–
+–
+–
+–
+–
+3
+–
+–
+–
+–
+
 Maintenance, contrôle des
 dispositifs de sécurité
 3
@@ -16226,50 +15916,6 @@ secteurs contrôlés
 3
 –
 
-Emballage et transport de
-matières radioactives
-1
-1
-–
-1
-3
-1
-–
-–
-–
-–
-4
-–
-1
-–
-–
-3
-–
-–
-–
-
-Pratique: Mesures de protection contre le radon dans les
-nouveaux bâtiments et lors de
-rénovations
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-5
-
 I7
 I8
 I9
@@ -16311,6 +15957,195 @@ I 18
 I 19
 I 20
 
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+Experts en radioprotection pour le contrôle de
+la présence de matière radioactive
+
+Experts en radioprotection dans l'utilisation
+d'installations à protection totale ou partielle
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées présentant un
+faible danger
+Experts en radioprotection dans le transport
+de matières radioactives
+
+N° de profession
+
+118
+I1
+I2
+I3
+I4
+I5
+I6
+
+Emballage et transport de
+matières radioactives
+1
+1
+–
+1
+3
+1
+–
+–
+–
+–
+4
+
+Pratique: Mesures de protection contre le radon dans les
+nouveaux bâtiments et lors de
+rénovations
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+État des lieux de la situation
+du radon pour un bâtiment
+pollué et élaboration d’une
+stratégie d’assainissement
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+Visiter de bâtiments assainis
+en lien avec le radon
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+I7
+I8
+I 17
+a)
+
+Consultants en radon
+
+I 16
+
+Personnel de laboratoire
+
+I 15
+
+Chefs de laboratoire
+
+I 14
+
+Conducteurs de véhicules transportant des
+matières radioactives selon SDR
+
+I 13
+
+Experts en radioprotection dans les activités
+d'enseignement dans un établissement scolaire
+
+I 12
+
+Experts en radioprotection en cas d'exposition
+accrue au radon
+
+I 11
+Experts en radioprotection dans l'utilisation de
+NORM
+
+I 10
+
+Experts en radioprotection dans le placement
+de personnel externe
+
+I9
+
+Conducteurs de véhicules transportant des
+matières radioactives selon ADR
+
+Experts en radioprotection dans l'utilisation
+d'installations sans protection totale ou
+partielle
+Experts en radioprotection dans l'utilisation
+d'installations radiologiques portatives de
+faible puissance
+
+Experts en radioprotection pour l'analyse du
+matériel
+
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée dans un
+secteur de travail B/C
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée présentant un
+faible danger
+
+Protection de l’équilibre écologique
+
+814.501.261
+
+I 18
+I 19
+I 20
+
+–
+1
+–
+–
+3
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+5
+
+–
+–
+–
+–
+–
+–
+–
+5
+
+–
+–
+–
+–
+–
+–
+–
+5
+
 Experts en radioprotection dans le commerce
 et l'expédition de sources radioactives
 Experts en radioprotection pour le contrôle de
@@ -16340,59 +16175,13 @@ Consultants en radon
 
 N° de profession
 
-118
+119
 I1
 I2
 I3
 I4
 I5
 I6
-
-État des lieux de la situation
-du radon pour un bâtiment
-pollué et élaboration d’une
-stratégie d’assainissement
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-5
-
-Visiter de bâtiments assainis
-en lien avec le radon
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-5
 
 Principes de mesure
 des radiations
@@ -16439,6 +16228,27 @@ de mesure (dépendance
 1
 1
 
+Mesure de la radiation ambiante et du débit de dose
+1
+1
+1
+1
+1
+1
+1
+–
+–
+–
+1
+–
+1
+–
+1
+1
+1
+1
+1
+
 I7
 I8
 I9
@@ -16477,74 +16287,13 @@ Experts en radioprotection dans l'utilisation de
 matière radioactive non scellée présentant un
 faible danger
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 814.501.261
 
 I 18
 I 19
 I 20
-
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
-Experts en radioprotection pour le contrôle de
-la présence de matière radioactive
-
-Experts en radioprotection dans l'utilisation
-d'installations à protection totale ou partielle
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées présentant un
-faible danger
-Experts en radioprotection dans le transport
-de matières radioactives
-Experts en radioprotection dans le placement
-de personnel externe
-Experts en radioprotection dans l'utilisation de
-NORM
-Experts en radioprotection en cas d'exposition
-accrue au radon
-Experts en radioprotection dans les activités
-d'enseignement dans un établissement scolaire
-Conducteurs de véhicules transportant des
-matières radioactives selon SDR
-
-Chefs de laboratoire
-Personnel de laboratoire
-Consultants en radon
-
-N° de profession
-
-119
-I1
-I2
-I3
-I4
-I5
-I6
-
-Mesure de la radiation ambiante et du débit de dose
-1
-1
-1
-1
-1
-1
-1
-–
-–
-–
-1
-–
-1
-–
-1
-1
-1
-1
-1
 
 Mesure de la contamination
 1
@@ -16587,6 +16336,43 @@ Surveillance d’incorporation
 1
 1
 1
+
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+Experts en radioprotection pour le contrôle de
+la présence de matière radioactive
+
+Experts en radioprotection dans l'utilisation
+d'installations à protection totale ou partielle
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées présentant un
+faible danger
+Experts en radioprotection dans le transport
+de matières radioactives
+Experts en radioprotection dans le placement
+de personnel externe
+Experts en radioprotection dans l'utilisation de
+NORM
+Experts en radioprotection en cas d'exposition
+accrue au radon
+Experts en radioprotection dans les activités
+d'enseignement dans un établissement scolaire
+Conducteurs de véhicules transportant des
+matières radioactives selon SDR
+
+Chefs de laboratoire
+Personnel de laboratoire
+Consultants en radon
+
+N° de profession
+
+120
+I1
+I2
+I3
+I4
+I5
+I6
 
 Mesure de la dose des personnes (irradiation externe)
 1
@@ -16652,84 +16438,6 @@ efficace
 –
 1
 
-I7
-I8
-I9
-I 10
-I 11
-I 12
-I 13
-I 14
-I 15
-I 16
-I 17
-a)
-
-Conducteurs de véhicules transportant des
-matières radioactives selon ADR
-
-Experts en radioprotection dans l'utilisation
-d'installations sans protection totale ou
-partielle
-Experts en radioprotection dans l'utilisation
-d'installations radiologiques portatives de
-faible puissance
-
-Experts en radioprotection pour l'analyse du
-matériel
-
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée dans un
-secteur de travail B/C
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée présentant un
-faible danger
-
-O sur la formation en radioprotection
-
-814.501.261
-
-I 18
-I 19
-I 20
-
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
-Experts en radioprotection pour le contrôle de
-la présence de matière radioactive
-
-Experts en radioprotection dans l'utilisation
-d'installations à protection totale ou partielle
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées présentant un
-faible danger
-Experts en radioprotection dans le transport
-de matières radioactives
-Experts en radioprotection dans le placement
-de personnel externe
-Experts en radioprotection dans l'utilisation de
-NORM
-Experts en radioprotection en cas d'exposition
-accrue au radon
-Experts en radioprotection dans les activités
-d'enseignement dans un établissement scolaire
-Conducteurs de véhicules transportant des
-matières radioactives selon SDR
-
-Chefs de laboratoire
-Personnel de laboratoire
-Consultants en radon
-
-N° de profession
-
-120
-I1
-I2
-I3
-I4
-I5
-I6
-
 Loi et ordonnance sur
 la radioprotection
 3
@@ -16773,6 +16481,92 @@ spécifiques
 3
 1
 –
+
+I7
+I8
+I9
+I 10
+I 11
+I 12
+I 13
+I 14
+I 15
+I 16
+I 17
+a)
+
+Conducteurs de véhicules transportant des
+matières radioactives selon ADR
+
+Experts en radioprotection dans l'utilisation
+d'installations sans protection totale ou
+partielle
+Experts en radioprotection dans l'utilisation
+d'installations radiologiques portatives de
+faible puissance
+
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+
+Bases juridiques
+Experts en radioprotection pour l'analyse du
+matériel
+
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée dans un
+secteur de travail B/C
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée présentant un
+faible danger
+
+Protection de l’équilibre écologique
+
+814.501.261
+
+I 18
+I 19
+I 20
+
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+Experts en radioprotection pour le contrôle de
+la présence de matière radioactive
+
+Experts en radioprotection dans l'utilisation
+d'installations à protection totale ou partielle
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées présentant un
+faible danger
+Experts en radioprotection dans le transport
+de matières radioactives
+Experts en radioprotection dans le placement
+de personnel externe
+Experts en radioprotection dans l'utilisation de
+NORM
+Experts en radioprotection en cas d'exposition
+accrue au radon
+Experts en radioprotection dans les activités
+d'enseignement dans un établissement scolaire
+Conducteurs de véhicules transportant des
+matières radioactives selon SDR
+
+Chefs de laboratoire
+Personnel de laboratoire
+Consultants en radon
+
+N° de profession
+
+121
+I1
+I2
+I3
+I4
+I5
+I6
 
 Principes de justification
 et d’optimisation
@@ -16840,89 +16634,6 @@ notices
 –
 3
 
-I7
-I8
-I9
-I 10
-I 11
-I 12
-I 13
-I 14
-I 15
-I 16
-I 17
-a)
-
-Conducteurs de véhicules transportant des
-matières radioactives selon ADR
-
-Experts en radioprotection dans l'utilisation
-d'installations sans protection totale ou
-partielle
-Experts en radioprotection dans l'utilisation
-d'installations radiologiques portatives de
-faible puissance
-
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-
-Bases juridiques
-Experts en radioprotection pour l'analyse du
-matériel
-
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée dans un
-secteur de travail B/C
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée présentant un
-faible danger
-
-Protection de l’équilibre écologique
-
-814.501.261
-
-I 18
-I 19
-I 20
-
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
-Experts en radioprotection pour le contrôle de
-la présence de matière radioactive
-
-Experts en radioprotection dans l'utilisation
-d'installations à protection totale ou partielle
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées présentant un
-faible danger
-Experts en radioprotection dans le transport
-de matières radioactives
-Experts en radioprotection dans le placement
-de personnel externe
-Experts en radioprotection dans l'utilisation de
-NORM
-Experts en radioprotection en cas d'exposition
-accrue au radon
-Experts en radioprotection dans les activités
-d'enseignement dans un établissement scolaire
-Conducteurs de véhicules transportant des
-matières radioactives selon SDR
-
-Chefs de laboratoire
-Personnel de laboratoire
-Consultants en radon
-
-N° de profession
-
-121
-I1
-I2
-I3
-I4
-I5
-I6
-
 Prescriptions de transport
 (SDR/ADR)
 1
@@ -16986,6 +16697,84 @@ Recommandations internationales (CIPR, AIEA)
 1
 –
 1
+
+I7
+I8
+I9
+I 10
+I 11
+I 12
+I 13
+I 14
+I 15
+I 16
+I 17
+a)
+
+Conducteurs de véhicules transportant des
+matières radioactives selon ADR
+
+Experts en radioprotection dans l'utilisation
+d'installations sans protection totale ou
+partielle
+Experts en radioprotection dans l'utilisation
+d'installations radiologiques portatives de
+faible puissance
+
+Experts en radioprotection pour l'analyse du
+matériel
+
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée dans un
+secteur de travail B/C
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée présentant un
+faible danger
+
+O sur la formation en radioprotection
+
+814.501.261
+
+I 18
+I 19
+I 20
+
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+Experts en radioprotection pour le contrôle de
+la présence de matière radioactive
+
+Experts en radioprotection dans l'utilisation
+d'installations à protection totale ou partielle
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées présentant un
+faible danger
+Experts en radioprotection dans le transport
+de matières radioactives
+Experts en radioprotection dans le placement
+de personnel externe
+Experts en radioprotection dans l'utilisation de
+NORM
+Experts en radioprotection en cas d'exposition
+accrue au radon
+Experts en radioprotection dans les activités
+d'enseignement dans un établissement scolaire
+Conducteurs de véhicules transportant des
+matières radioactives selon SDR
+
+Chefs de laboratoire
+Personnel de laboratoire
+Consultants en radon
+
+N° de profession
+
+122
+I1
+I2
+I3
+I4
+I5
+I6
 
 Situation juridique, responsabilité dans les entreprises
 3
@@ -17051,92 +16840,6 @@ Directives internes
 –
 –
 
-I7
-I8
-I9
-I 10
-I 11
-I 12
-I 13
-I 14
-I 15
-I 16
-I 17
-a)
-
-Conducteurs de véhicules transportant des
-matières radioactives selon ADR
-
-Experts en radioprotection dans l'utilisation
-d'installations sans protection totale ou
-partielle
-Experts en radioprotection dans l'utilisation
-d'installations radiologiques portatives de
-faible puissance
-
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-
-Coordination et administration
-Experts en radioprotection pour l'analyse du
-matériel
-
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée dans un
-secteur de travail B/C
-Experts en radioprotection dans l'utilisation de
-matière radioactive non scellée présentant un
-faible danger
-
-O sur la formation en radioprotection
-
-814.501.261
-
-I 18
-I 19
-I 20
-
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées et d'installations
-sans protection totale ou partielle
-Experts en radioprotection dans le commerce
-et l'expédition de sources radioactives
-Experts en radioprotection pour le contrôle de
-la présence de matière radioactive
-
-Experts en radioprotection dans l'utilisation
-d'installations à protection totale ou partielle
-Experts en radioprotection dans l'utilisation de
-sources radioactives scellées présentant un
-faible danger
-Experts en radioprotection dans le transport
-de matières radioactives
-Experts en radioprotection dans le placement
-de personnel externe
-Experts en radioprotection dans l'utilisation de
-NORM
-Experts en radioprotection en cas d'exposition
-accrue au radon
-Experts en radioprotection dans les activités
-d'enseignement dans un établissement scolaire
-Conducteurs de véhicules transportant des
-matières radioactives selon SDR
-
-Chefs de laboratoire
-Personnel de laboratoire
-Consultants en radon
-
-N° de profession
-
-122
-I1
-I2
-I3
-I4
-I5
-I6
-
 Instruction des personnes
 concernées en radioprotection
 5
@@ -17182,6 +16885,92 @@ l’obligation de formation
 –
 –
 –
+
+I7
+I8
+I9
+I 10
+I 11
+I 12
+I 13
+I 14
+I 15
+I 16
+I 17
+a)
+
+Conducteurs de véhicules transportant des
+matières radioactives selon ADR
+
+Experts en radioprotection dans l'utilisation
+d'installations sans protection totale ou
+partielle
+Experts en radioprotection dans l'utilisation
+d'installations radiologiques portatives de
+faible puissance
+
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+
+Coordination et administration
+Experts en radioprotection pour l'analyse du
+matériel
+
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée dans un
+secteur de travail B/C
+Experts en radioprotection dans l'utilisation de
+matière radioactive non scellée présentant un
+faible danger
+
+Protection de l’équilibre écologique
+
+814.501.261
+
+I 18
+I 19
+I 20
+
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées et d'installations
+sans protection totale ou partielle
+Experts en radioprotection dans le commerce
+et l'expédition de sources radioactives
+Experts en radioprotection pour le contrôle de
+la présence de matière radioactive
+
+Experts en radioprotection dans l'utilisation
+d'installations à protection totale ou partielle
+Experts en radioprotection dans l'utilisation de
+sources radioactives scellées présentant un
+faible danger
+Experts en radioprotection dans le transport
+de matières radioactives
+Experts en radioprotection dans le placement
+de personnel externe
+Experts en radioprotection dans l'utilisation de
+NORM
+Experts en radioprotection en cas d'exposition
+accrue au radon
+Experts en radioprotection dans les activités
+d'enseignement dans un établissement scolaire
+Conducteurs de véhicules transportant des
+matières radioactives selon SDR
+
+Chefs de laboratoire
+Personnel de laboratoire
+Consultants en radon
+
+N° de profession
+
+123
+I1
+I2
+I3
+I4
+I5
+I6
 
 Désignation, classification et
 surveillance des personnes
@@ -17284,7 +17073,7 @@ Experts en radioprotection dans l'utilisation de
 matière radioactive non scellée présentant un
 faible danger
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 814.501.261
 
@@ -17292,7 +17081,7 @@ I 18
 I 19
 I 20
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 814.501.261
 Annexe 5
@@ -17312,11 +17101,11 @@ f. de la protection civile;
 g. de l’armée;
 h. d’organisations et d’entreprises
 
-123
+124
 
 814.501.261
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 Tableau 1: formation nécessaire et activités autorisées
 Domaine d’application
@@ -17340,7 +17129,7 @@ N3
 d’intervention et des personnes astreintes
 (p. ex., instructeurs en radioprotection, etc.)
 
-124
+125
 
 Formation/pratique nécessaire
 
@@ -17374,7 +17163,7 @@ en lien avec une menace due aux rayonnements ionisants
 
 814.501.261
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 Domaine d’application
 
@@ -17424,11 +17213,11 @@ troupes de défense NBC, spécialistes
 des équipes d’intervention du DDPS,
 etc.)
 
-125
+126
 
 814.501.261
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 Tableau 2: compétences
 Les cours de formation reconnus pour N1 à N4, la formation pour N5 et l’instruction pour N6 garantissent que les personnes disposent des compétences, connaissances et aptitudes suivantes:
@@ -17516,29 +17305,15 @@ x
 
 –
 
-Définir des secteurs contrôlés ou surveillés et édicter des mesures correspondantes
-
-x
-
-x
-
-–
-
-–
-
-–
-
-–
-
 Aspects de la radioprotection
 
 Radioprotection opérationnelle
 
-126
+127
 
 814.501.261
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 N 6 a)
 
@@ -17565,6 +17340,20 @@ Personnes chargées de la radioprotection dans les domaines de la conduite et
 de l’aide à la conduite
 
 Compétences/n° de profession
+
+Définir des secteurs contrôlés ou surveillés et édicter des mesures correspondantes
+
+x
+
+x
+
+–
+
+–
+
+–
+
+–
 
 Maîtriser les principes de la prise en charge des blessés et en particulier de la gestion d’un afflux massif
 de blessés suite à une défaillance radioactive
@@ -17666,51 +17455,54 @@ x
 
 –
 
-Éliminer les déchets radioactifs et gérer les rejets dans les eaux usées et dans l’atmosphère conformément aux dispositions légales
-
-x
-
-x
-
-–
-
-–
-
-–
-
-–
-
-127
+128
 
 814.501.261
 
-Protection de l’équilibre écologique
+N2
 
-N 6 a)
+N3
 
-Personnes astreintes
+N4
 
 N5
 
-Forces d'intervention
+N 6 a)
 
-N4
+Personnes chargées de la radioprotection dans les domaines de la formation
+et de l'instruction des forces d'intervention et des personnes astreintes
 
 Forces d'intervention spécialisées en
 radioprotection
 
-N3
-Personnes chargées de la radioprotection dans les domaines de la formation
-et de l'instruction des forces d'intervention et des personnes astreintes
+Forces d'intervention
 
-N2
-Personnes chargées de la radioprotection dans le domaine de l'engagement
+Personnes astreintes
+
+Éliminer les déchets radioactifs et gérer les rejets dans les eaux usées et dans l’atmosphère conformément aux dispositions légales
 
 N1
+
+Personnes chargées de la radioprotection dans le domaine de l'engagement
+
+Compétences/n° de profession
+
 Personnes chargées de la radioprotection dans les domaines de la conduite et
 de l’aide à la conduite
 
-Compétences/n° de profession
+O sur la formation en radioprotection
+
+x
+
+x
+
+–
+
+–
+
+–
+
+–
 
 Gérer les défaillances et évaluer s’il est nécessaire de faire appel à des spécialistes
 
@@ -17783,28 +17575,11 @@ x
 
 –
 
-Organiser l’administration et assurer la dosimétrie individuelle des personnes professionnellement
-exposées aux radiations, en analyser les résultats et prendre le cas échéant les mesures utiles
-
 x
 
 x
 
 –
-
-–
-
-–
-
-–
-
-Établir des directives internes pour l’entreprise, les appliquer et en contrôler le respect
-
-x
-
-x
-
-x
 
 –
 
@@ -17815,12 +17590,14 @@ x
 Mesure des radiations
 
 Bases juridiques
+Organiser l’administration et assurer la dosimétrie individuelle des personnes professionnellement
+exposées aux radiations, en analyser les résultats et prendre le cas échéant les mesures utiles
 
-128
+129
 
 814.501.261
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 N 6 a)
 
@@ -17847,6 +17624,23 @@ Personnes chargées de la radioprotection dans les domaines de la conduite et
 de l’aide à la conduite
 
 Compétences/n° de profession
+
+Établir des directives internes pour l’entreprise, les appliquer et en contrôler le respect
+
+x
+
+x
+
+x
+
+–
+
+–
+
+–
+
+Conseiller les services/personnes responsables et les tiers en cas de questions sur la radioprotection et
+proposer des mesures appropriées
 
 x
 
@@ -17946,15 +17740,13 @@ x
 
 –
 
-Conseiller les services/personnes responsables et les tiers en cas de questions sur la radioprotection et
-proposer des mesures appropriées
 Coordination et administration
 
-129
+130
 
 814.501.261
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 Tableau 3: étendue de la formation et de la formation continue
 N 6 b)
@@ -18029,7 +17821,7 @@ Périodicité exigée de la formation continue en années
 
 –
 
-Nombre recommandé d’unités d’enseignement d’une formation continue
+Nombre recommandé d’unités d’enseignement d’une formation continuea)
 
 8
 
@@ -18059,17 +17851,13 @@ non
 
 Étendue de la formation et de la formation continue
 
-a)
-
 Signification:
 a): Unités d’enseignement d’au moins 45 minutes.
 b): Pour les groupes professionnels N 6, les contenus sont transmis, en cas d’urgence, sous la forme d’une instruction.
 
-130
+131
 
-814.501.261
-
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 Tableau 4: contenus de la formation et de la formation continue
 Signification:
@@ -18079,40 +17867,42 @@ Signification:
 4: Analyse: choisir, répartir, analyser, comparer
 5: Évaluation: estimer, décider, juger, classer, évaluer
 (La comparaison des pondérations n’est possible qu’au sein du numéro de profession)
+a): Pour les groupes professionnels N 6, les contenus sont transmis, en cas d’urgence, sous la forme d’une instruction.
 
-N1
+132
 
-N2
+814.501.261
 
-N3
+814.501.261
 
-N4
-
-N5
+O sur la formation en radioprotection
 
 N 6 a)
 
-Personnes chargées de la radioprotection dans le domaine de l'engagement
+Personnes astreintes
 
-Personnes chargées de la radioprotection dans les domaines de la formation
-et de l'instruction des forces d'intervention et des personnes astreintes
+N5
+
+Forces d'intervention
+
+N4
 
 Forces d'intervention spécialisées en
 radioprotection
 
-Forces d'intervention
+N3
+Personnes chargées de la radioprotection dans les domaines de la formation
+et de l'instruction des forces d'intervention et des personnes astreintes
 
-Personnes astreintes
+N2
+Personnes chargées de la radioprotection dans le domaine de l'engagement
 
-N° de profession
-
+N1
 Personnes chargées de la radioprotection dans les domaines de la conduite
 et de l'aide à la conduite
 
-a): Pour les groupes professionnels N 6, les contenus sont transmis, en cas d’urgence, sous la forme d’une instruction.
+N° de profession
 
-Contenus de la formation
-Radiophysique
 Constitution de la matière et carte des nucléides
 
 2
@@ -18140,38 +17930,6 @@ Radioactivité et types de rayonnements
 1
 
 –
-
-131
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-N 6 a)
-
-Personnes astreintes
-
-N5
-
-Forces d'intervention
-
-N4
-
-Forces d'intervention spécialisées en
-radioprotection
-
-N3
-Personnes chargées de la radioprotection dans les domaines de la formation
-et de l'instruction des forces d'intervention et des personnes astreintes
-
-N2
-Personnes chargées de la radioprotection dans le domaine de l'engagement
-
-N1
-Personnes chargées de la radioprotection dans les domaines de la conduite
-et de l'aide à la conduite
-
-N° de profession
 
 Interaction des rayonnements avec la matière
 
@@ -18243,7 +18001,42 @@ Exposition de l’être humain aux rayonnements d’origine naturelle
 
 –
 
+Contenus de la formation
+Radiophysique
+
 Radiobiologie/effets des radiations sur l’organisme
+
+133
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+N 6 a)
+
+Personnes astreintes
+
+N5
+
+Forces d'intervention
+
+N4
+
+Forces d'intervention spécialisées en
+radioprotection
+
+N3
+Personnes chargées de la radioprotection dans les domaines de la formation
+et de l'instruction des forces d'intervention et des personnes astreintes
+
+N2
+Personnes chargées de la radioprotection dans le domaine de l'engagement
+
+N1
+Personnes chargées de la radioprotection dans les domaines de la conduite
+et de l'aide à la conduite
+
+N° de profession
 
 Facteurs de pondération des tissus (wT)
 
@@ -18300,41 +18093,6 @@ Relation dose-effet, notion de risque
 –
 
 1
-
-132
-
-814.501.261
-
-N1
-
-N2
-
-N3
-
-N4
-
-N5
-
-N 6 a)
-
-Personnes chargées de la radioprotection dans le domaine de l'engagement
-
-Personnes chargées de la radioprotection dans les domaines de la formation
-et de l'instruction des forces d'intervention et des personnes astreintes
-
-Forces d'intervention spécialisées en
-radioprotection
-
-Forces d'intervention
-
-Personnes astreintes
-
-N° de profession
-
-Personnes chargées de la radioprotection dans les domaines de la conduite
-et de l'aide à la conduite
-
-O sur la formation en radioprotection
 
 3
 
@@ -18420,6 +18178,38 @@ Comportement en cas de défaillance; communication
 
 2
 
+134
+
+814.501.261
+
+O sur la formation en radioprotection
+
+N 6 a)
+
+Personnes astreintes
+
+N5
+
+Forces d'intervention
+
+N4
+
+Forces d'intervention spécialisées en
+radioprotection
+
+N3
+Personnes chargées de la radioprotection dans les domaines de la formation
+et de l'instruction des forces d'intervention et des personnes astreintes
+
+N2
+Personnes chargées de la radioprotection dans le domaine de l'engagement
+
+N1
+Personnes chargées de la radioprotection dans les domaines de la conduite
+et de l'aide à la conduite
+
+N° de profession
+
 Mesures de protection personnelle; moyens de protection personnelle
 
 4
@@ -18475,38 +18265,6 @@ Décontamination des personnes
 1
 
 1
-
-133
-
-814.501.261
-
-Protection de l’équilibre écologique
-
-N 6 a)
-
-Personnes astreintes
-
-N5
-
-Forces d'intervention
-
-N4
-
-Forces d'intervention spécialisées en
-radioprotection
-
-N3
-Personnes chargées de la radioprotection dans les domaines de la formation
-et de l'instruction des forces d'intervention et des personnes astreintes
-
-N2
-Personnes chargées de la radioprotection dans le domaine de l'engagement
-
-N1
-Personnes chargées de la radioprotection dans les domaines de la conduite
-et de l'aide à la conduite
-
-N° de profession
 
 Sûreté des matières radioactives
 
@@ -18578,8 +18336,6 @@ Emballage et transport de matières radioactives
 
 –
 
-Principes de mesure des radiations
-
 3
 
 4
@@ -18591,6 +18347,41 @@ Principes de mesure des radiations
 –
 
 –
+
+Mesure des radiations
+Principes de mesure des radiations
+
+135
+
+814.501.261
+
+Protection de l’équilibre écologique
+
+N 6 a)
+
+Personnes astreintes
+
+N5
+
+Forces d'intervention
+
+N4
+
+Forces d'intervention spécialisées en
+radioprotection
+
+N3
+Personnes chargées de la radioprotection dans les domaines de la formation
+et de l'instruction des forces d'intervention et des personnes astreintes
+
+N2
+Personnes chargées de la radioprotection dans le domaine de l'engagement
+
+N1
+Personnes chargées de la radioprotection dans les domaines de la conduite
+et de l'aide à la conduite
+
+N° de profession
 
 Connaissance des instruments de mesure
 
@@ -18620,8 +18411,6 @@ Mesure de la radiation ambiante et du débit de dose
 
 3
 
-Mesure des radiations
-
 Mesure de la contamination
 
 4
@@ -18649,38 +18438,6 @@ Mesure de la dose des personnes (irradiation externe)
 –
 
 –
-
-134
-
-814.501.261
-
-O sur la formation en radioprotection
-
-N 6 a)
-
-Personnes astreintes
-
-N5
-
-Forces d'intervention
-
-N4
-
-Forces d'intervention spécialisées en
-radioprotection
-
-N3
-Personnes chargées de la radioprotection dans les domaines de la formation
-et de l'instruction des forces d'intervention et des personnes astreintes
-
-N2
-Personnes chargées de la radioprotection dans le domaine de l'engagement
-
-N1
-Personnes chargées de la radioprotection dans les domaines de la conduite
-et de l'aide à la conduite
-
-N° de profession
 
 Surveillance d’incorporation
 
@@ -18752,8 +18509,6 @@ Principes de justification et d’optimisation
 
 –
 
-Bases juridiques
-
 Valeurs limites et niveaux de référence
 
 3
@@ -18767,6 +18522,40 @@ Valeurs limites et niveaux de référence
 1
 
 2
+
+Bases juridiques
+
+136
+
+814.501.261
+
+O sur la formation en radioprotection
+
+N 6 a)
+
+Personnes astreintes
+
+N5
+
+Forces d'intervention
+
+N4
+
+Forces d'intervention spécialisées en
+radioprotection
+
+N3
+Personnes chargées de la radioprotection dans les domaines de la formation
+et de l'instruction des forces d'intervention et des personnes astreintes
+
+N2
+Personnes chargées de la radioprotection dans le domaine de l'engagement
+
+N1
+Personnes chargées de la radioprotection dans les domaines de la conduite
+et de l'aide à la conduite
+
+N° de profession
 
 Ordonnances techniques spécifiques, directives, règlements, recommandations, normes et notices
 
@@ -18810,40 +18599,7 @@ Recommandations internationales (CIPR, AIEA)
 
 –
 
-135
-
-814.501.261
-
-N1
-
-N2
-
-N3
-
-N4
-
-N5
-
-N 6 a)
-
-Personnes chargées de la radioprotection dans le domaine de l'engagement
-
-Personnes chargées de la radioprotection dans les domaines de la formation
-et de l'instruction des forces d'intervention et des personnes astreintes
-
-Forces d'intervention spécialisées en
-radioprotection
-
-Forces d'intervention
-
-Personnes astreintes
-
-N° de profession
-
-Personnes chargées de la radioprotection dans les domaines de la conduite
-et de l'aide à la conduite
-
-Protection de l’équilibre écologique
+Directives internes
 
 5
 
@@ -18857,8 +18613,6 @@ Protection de l’équilibre écologique
 
 1
 
-Coordination et administration
-Directives internes
 Radioprotection, formation et formation continue du personnel
 
 5
@@ -18943,11 +18697,13 @@ Organisations d’intervention en cas d’urgence et leur environnement
 
 1
 
-136
+Coordination et administration
+
+137
 
 814.501.261
 
-O sur la formation en radioprotection
+Protection de l’équilibre écologique
 
 Tableau 5: Liste et devoirs des services responsables de la formation
 Liste des services responsables
@@ -19021,11 +18777,11 @@ entreprises de télécommunications
 
 Direction du groupe et/ou de l’entreprise
 
-137
+138
 
 814.501.261
 
-Protection de l’équilibre écologique
+O sur la formation en radioprotection
 
 Provenance des services responsables
 
@@ -19049,4 +18805,10 @@ périodique du niveau de formation par le biais d’exercices.
 4 Ils assurent par ailleurs les contrôles et la mise en œuvre des mesures d’amélioration.
 5 Ils garantissent qu’ils disposent d’un nombre de personnes suffisant des groupes professionnels N1 à N4 conformément à leur grandeur et à leur structure.
 
-138
+139
+
+Protection de l’équilibre écologique
+
+140
+
+814.501.261
