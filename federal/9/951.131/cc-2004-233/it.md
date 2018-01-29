@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinanza del 18 marzo 2004 relativa alla legge federale sulla Banca nazionale svizzera (Ordinanza sulla Banca nazionale, OBN)"
 short: "OBN"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180101-it-pdf-a.pdf"
+version: "2018-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 relativa alla legge federale sulla Banca nazionale svizzera
 (Ordinanza sulla Banca nazionale, OBN)
-del 18 marzo 2004 (Stato 1° gennaio 2018)
+del 18 marzo 2004 (Stato 30 gennaio 2018)
 
 La Banca nazionale svizzera,
 visti gli articoli 15 capoverso 3, 17 capoverso 2, 18 capoverso 5, 20 capoverso 31 e
@@ -557,7 +557,7 @@ secondo mese successivo alla chiusura del periodo di riferimento. La banca che n
 è d’accordo di pagare l’interesse può chiedere entro 30 giorni una decisione impugnabile ai sensi dell’articolo 52 della legge sulla Banca nazionale.
 
 Capitolo 4:
-Sorveglianza sulle strutture del mercato finanziario di rilevanza
+Sorveglianza sulle infrastrutture del mercato finanziario di rilevanza
 sistemica34
 Sezione 1:35
 Designazione delle infrastrutture del mercato finanziario e dei processi
@@ -1898,6 +1898,8 @@ il giorno di riferimento:
 
 Disposizioni speciali:
 
+–
+
 76
 
 77
@@ -1905,16 +1907,12 @@ Disposizioni speciali:
 
 26
 
-Le banche nel Principato del Liechtenstein sono
-tenute a informare indipendentemente dai valori
-soglia sopraindicati
-
 Nuovo testo giusta il n. II dell’O della BNS del 3 set. 2009 (RU 2009 6373). Aggiornato
 dal n. I dell’O della BNS del 23 giu. 2011 (RU 2011 5043), dal n. II dell’O della BNS del
 10 giu. 2013 (RU 2013 1987), dal n. II dell’O della BNS del 7 mag. 2014 (RU 2014
 3023), correzioni del 24 feb. 2015 (RU 2015 643), del 10 mar. 2015 (RU 2015 765), dal
-n. II dell’O della BNS del 26 nov. 2015 (RU 2015 5307) e dal n. I dell’O della BNS
-dell’8 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6495).
+n. II dell’O della BNS del 26 nov. 2015 (RU 2015 5307), dal n. I dell’O della BNS dell’8
+giu. 2017 (RU 2017 6495). Correzione del 30 gen. 2018 (RU 2018 527).
 Cap. 4 art. 25–42 dell’O del 30 apr. 2014 sulle banche (RS 952.02).
 Circolare FINMA 2015/1 del 27 mar. 2014 Direttive contabili-banche.
 

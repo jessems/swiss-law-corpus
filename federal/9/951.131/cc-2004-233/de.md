@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180101-de-pdf-a.pdf"
+version: "2018-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schweizerische Nationalbank
 951.131
 
 (Nationalbankverordnung, NBV)
-vom 18. März 2004 (Stand am 1. Januar 2018)
+vom 18. März 2004 (Stand am 30. Januar 2018)
 
 Die Schweizerische Nationalbank (SNB),
 gestützt auf die Artikel 15 Absatz 3, 17 Absatz 2, 18 Absatz 5, 20 Absatz 31
@@ -1895,7 +1895,7 @@ Einreichefrist nach Stichtag:
 
 Besondere Bestimmungen:
 
-Banken im Fürstentum Liechtenstein sind unabhängig vom Erreichen der oben genannten Schwellenwerte auskunftspflichtig
+–
 
 76
 
@@ -1906,7 +1906,8 @@ Fassung gemäss Ziff. II der V der SNB vom 3. Sept. 2009 (AS 2009 6373). Bereini
 vom 10. Juni 2013 (AS 2013 1987), vom 7. Mai 2014 (AS 2014 3023), Berichtigungen
 vom 24. Febr. 2015 (AS 2015 643) und vom 10. März 2015 (AS 2015 767), Ziff. II der V
 der SNB vom 26. Nov. 2015 (AS 2015 5307) und Ziff. I der V der SNB vom
-8. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6495).
+8. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6495). Berichtigung vom 30. Jan. 2018
+(AS 2018 527).
 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02)
 FINMA-Rundschreiben RS 2015/1 vom 27. März 2014 betreffend Rechnungslegung
 Banken
