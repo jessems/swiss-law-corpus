@@ -4,8 +4,8 @@ sr: "814.501.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/503"
 title: "Ordinanza del DFI del 26 aprile 2017 concernente le formazioni, gli aggiornamenti e le attività permesse in materia di radioprotezione (Ordinanza sulla formazione in radioprotezione)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/503/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-503-20180101-it-pdf-a.pdf"
+version: "2018-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/503/20180130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-503-20180130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFI
 concernente le formazioni, gli aggiornamenti
 e le attività permesse in materia di radioprotezione
 (Ordinanza sulla formazione in radioprotezione)
-del 26 aprile 2017 (Stato 1° gennaio 2018)
+del 26 aprile 2017 (Stato 30 gennaio 2018)
 
 Il Dipartimento federale dell’interno (DFI), d’intesa con l’Ispettorato federale della
 sicurezza nucleare (IFSN) e con il Dipartimento federale della difesa, della
@@ -6860,7 +6860,7 @@ Registrazioni, contabilità, notifiche
 
 Protezione dell'equilibrio ecologico
 
-Allegato 2
+Allegato 218
 (art. 1 cpv. 2 lett. b)
 
 Attività nel settore delle professioni mediche (esclusi medici, dentisti, chiropratici e veterinari)
@@ -6871,6 +6871,8 @@ Ambito d’applicazione
 MP 1
 – Fisica medica con specializzazione in
 fisica medica delle radiazioni
+
+18
 
 40
 
@@ -6897,6 +6899,8 @@ personale
 ambito fisico-tecnico
 – Svolgimento di attività secondo l’art. 36 ORaP
 – Esercizio della funzione di perito in radioprotezione in radiologia, radio-oncologia e medicina nucleare
+
+La correzione del 30 gen. 2018 concerne soltanto il testo francese (RU 2018 523).
 
 814.501.261
 
@@ -6956,18 +6960,15 @@ nucleare
 
 Protezione dell'equilibrio ecologico
 
-Ambito d’applicazione
-
-Formazione necessaria/periodo di pratica
-
-Attività permesse
-
 MP4
 – Tecnico di radiologia medica con un
 titolo di una scuola specializzata superiore (SSS)
 
-– Diploma di tecnico di radiologia
-medica SSS
+42
+
+– Tecnica di radiologia medica dipl. SSS
+o tecnico di radiologia medica dipl.
+SSS19
 
 – Le seguenti attività sono permesse su istruzione di un medico
 perito secondo l’art. 2 cpv. 1 lett. f o un chiropratico perito secondo l’art. 2 cpv. 1 lett. f:
@@ -6992,8 +6993,6 @@ e sorgenti radioattive sigillate
 medicina e unità di irradiazione, e applicazione di sorgenti
 radioattive sigillate
 
-42
-
 814.501.261
 
 O sulla formazione in radioprotezione
@@ -7008,8 +7007,9 @@ Formazione necessaria/periodo di pratica
 
 Attività permesse
 
-– Diploma di tecnico di radiologia
-medica SSS
+– Tecnica di radiologia medica dipl. SSS
+o tecnico di radiologia medica dipl.
+SSS
 – Formazione riconosciuta in radioprotezione per la manipolazione di sorgenti
 radioattive non sigillate nelle aree di
 lavoro di tipo B e C (cfr. allegato 4,
@@ -7019,8 +7019,9 @@ numero della professione I 1)
 – Esercizio della funzione di perito in radioprotezione in medicina
 nucleare
 
-– Diploma di tecnico di radiologia
-medica SUP
+– Tecnica di radiologia medica dipl. SUP
+o tecnico di radiologia medica dipl.
+SUP
 
 – Tutte le attività permesse menzionate in MP5
 
@@ -7046,7 +7047,12 @@ bachelor di una scuola universitaria professionale (SUP)
 MP 7
 – Assistente di studio medico
 
+19
+
 43
+
+La denominazione è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal
+1° nov. 2017. Di detto adeguamento è tenuto conto in tutto il presente testo.
 
 814.501.261
 
@@ -7254,10 +7260,11 @@ inoltre richiesta una formazione riconosciuta in radioprotezione per la manipola
 ORaP
 – Esercizio della funzione di perito in radioprotezione
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -7327,8 +7334,8 @@ MP
 6
 
 Radiofarmacia
-Tecnico di radiologia medica
-(SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 Radioprotezione e aspetti medici
 
@@ -7385,8 +7392,8 @@ I corsi di formazione riconosciuti garantiscono che le persone dispongano delle 
 a): Le competenze sono definite all’allegato 4, numero di professione I 1.
 b): Le competenze sono definite all’allegato 4, numero di professione I 19.
 
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -7499,13 +7506,14 @@ MP
 
 Radiofarmacia
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
 Definire aree controllate
 o sorvegliate e i rispettivi provvedimenti
-Tecnico di radiologia medica
-(SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 Radioprotezione operativa
 Fisica medica con specializzazione in immaginografia medica
@@ -7552,12 +7560,13 @@ O sulla formazione in radioprotezione
 
 Fisica medica con specializzazione in immaginografia medica
 
-Tecnico di radiologia medica
-(SSS)
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -7713,10 +7722,11 @@ Protezione dell'equilibrio ecologico
 814.501.261
 
 51
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -7765,8 +7775,8 @@ MP
 6
 
 Radiofarmacia
-Tecnico di radiologia medica
-(SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 Valutare gli incidenti e i
 quasi incidenti e adottare
@@ -7873,10 +7883,11 @@ x
 –
 –
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -7945,8 +7956,8 @@ MP
 6
 
 Radiofarmacia
-Tecnico di radiologia medica
-(SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 Tecnica radiografica ed esami
 
@@ -7999,12 +8010,13 @@ Protezione dell'equilibrio ecologico
 
 Fisica medica con specializzazione in immaginografia medica
 
-Tecnico di radiologia medica
-(SSS)
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -8142,10 +8154,11 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -8242,8 +8255,8 @@ MP
 6
 
 Radiofarmacia
-Tecnico di radiologia medica
-(SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 Organizzare la gestione
 della licenza e curare la
@@ -8289,12 +8302,13 @@ Protezione dell'equilibrio ecologico
 
 814.501.261
 
-Tecnico di radiologia medica
-(SSS)
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -8435,10 +8449,11 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -8526,8 +8541,8 @@ MP
 6
 
 Radiofarmacia
-Tecnico di radiologia medica
-(SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 Coordinamento e amministrazione
 
@@ -8578,12 +8593,13 @@ Protezione dell'equilibrio ecologico
 
 814.501.261
 
-Tecnico di radiologia medica
-(SSS)
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-Tecnico di radiologia medica
-(SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -8720,11 +8736,10 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-16
 64
-4018
+4020
 16
-2419
+2421
 72
 40
 
@@ -8763,12 +8778,10 @@ dell’aggiornamento in anni
 5
 5
 
-18
-19
+20
+21
 
 58
-MP
-10
 MP
 11
 MP
@@ -8789,6 +8802,14 @@ MP
 Commercio, manutenzione e installazione di impianti radiologici per
 uso medico
 
+16
+
+MP
+10
+Assistente di studio veterinario che
+lavora sugli animali con sorgenti
+radioattive non sigillate
+
 Assistente dentale per applicazioni
 estese (inclusa TVD)
 
@@ -8796,9 +8817,8 @@ estese (inclusa TVD)
 
 MP
 9
-Assistente di studio veterinario che
-lavora sugli animali con sorgenti
-radioattive non sigillate
+
+Assistente di studio veterinario
 
 Assistente dentale per applicazioni
 estese
@@ -8807,8 +8827,7 @@ estese
 
 MP
 8
-
-Assistente di studio veterinario
+Tecnico di sala operatoria diplomato
 
 Igienista dentale
 
@@ -8816,7 +8835,8 @@ Igienista dentale
 
 MP
 7
-Tecnico di sala operatoria diplomato
+
+Assistente dentale
 
 Altro personale medico
 
@@ -8825,34 +8845,36 @@ Altro personale medico
 MP
 6
 
-Assistente dentale
+Igienista dentale (inclusa TVD)
 
 Assistente di studio medico per
 tecniche radiografiche estese
 
-640
+64
+0
 
-MP
-5 b))
+MP 5
+b))
 
-Igienista dentale (inclusa TVD)
-
-Assistente di studio medico
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 
 560
 
 MP
 4
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
 80
 
 MP
 3 b)
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 120
 
@@ -8861,7 +8883,7 @@ MP
 
 Radiofarmacia
 
-Tecnico di radiologia medica (SUP)
+Assistente di studio medico
 
 Portata della formazione e dell’aggiornamento
 
@@ -8904,10 +8926,12 @@ MP
 MP
 18
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
 Commercio, manutenzione e installazione di impianti radiologici per
 uso medico
@@ -8961,8 +8985,8 @@ MP
 
 Altro personale medico
 
-MP
-5 b))
+MP 5
+b))
 
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -8975,7 +8999,8 @@ Assistente di studio medico
 MP
 3 b)
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 
 MP
 2
@@ -9102,6 +9127,11 @@ Legenda:
 
 2
 
+2
+
+MP
+14
+
 –
 
 2
@@ -9123,92 +9153,90 @@ Commercio, manutenzione e
 installazione di impianti radiologici
 per uso medico
 
-2
-
-MP
-14
-
-Assistente di studio veterinario che
-lavora sugli animali con sorgenti
-radioattive non sigillate
-
 –
 
 MP
 13
 
-Assistente di studio veterinario
+Assistente di studio veterinario che
+lavora sugli animali con sorgenti
+radioattive non sigillate
 
 2
+
+MP
+12
+
+Assistente di studio veterinario
+
+3
 
 MP
 11
 
 Tecnico di sala operatoria diplomato
 
-3
-
-MP
-12
-
-Assistente dentale per applicazioni
-diagnostiche estese (inclusa TVD)
-
 MP
 10
 
 Assistente dentale per applicazioni
-estese
+diagnostiche estese (inclusa TVD)
 
-Igienista dentale
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
 MP
 9
 
-Assistente dentale
+Assistente dentale per applicazioni
+estese
 
-MP
-8
-
-Altro personale medico
-
-MP
-6
-
-Igienista dentale (inclusa TVD)
-
-MP
-7
-
-Assistente di studio medico per
-tecniche radiografiche estese
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 3
 
 MP
-5 a)
+8
 
-Assistente di studio medico
+Assistente dentale
 
 Radiofarmacia
 
 3
 
 MP
+7
+
+Igienista dentale (inclusa TVD)
+
+MP
+6
+
+Igienista dentale
+
+MP
+5 a)
+
+Altro personale medico
+
+MP
 4
 
-Tecnico di radiologia medica (SUP)
+Assistente di studio medico per
+tecniche radiografiche estese
 
 MP
 3 a)
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
+Assistente di studio medico
 
 MP
 2
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 
 MP
 1
@@ -9242,10 +9270,8 @@ nuclidi
 
 3
 
-Fisica medica con specializzazione
-in immaginografia medica
-
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -9264,10 +9290,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Decadimenti radioattivi e
-tipi di radiazioni
 3
 3
 2
@@ -9375,30 +9397,38 @@ acceleratore
 
 62
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Decadimenti radioattivi e
+tipi di radiazioni
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Fisica medica con specializzazione
+in immaginografia medica
+
+Competenze / n. professione
 
 Radiofarmacia
 
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -9437,10 +9467,8 @@ Protezione dell'equilibrio ecologico
 
 814.501.261
 
-Fisica medica con specializzazione
-in immaginografia medica
-
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -9459,10 +9487,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Funzionamento di un tubo
-a raggi X
 5
 5
 3
@@ -9499,30 +9523,38 @@ paziente
 
 63
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Funzionamento di un tubo
+a raggi X
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Fisica medica con specializzazione
+in immaginografia medica
+
+Competenze / n. professione
 
 Radiofarmacia
 
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -9635,7 +9667,8 @@ alle radiazioni ionizzanti
 3
 1
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -9654,10 +9687,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Danni precoci e tardivi
-causati dalle radiazioni
 3
 3
 3
@@ -9710,22 +9739,29 @@ Esposizione della popolazione alle radiazioni
 
 64
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Danni precoci e tardivi
+causati dalle radiazioni
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -9736,8 +9772,6 @@ in immaginografia medica
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -9813,7 +9847,8 @@ medici/terapie e applica2
 –
 –
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -9832,12 +9867,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Informazione del paziente
-o del detentore di animali
-sui rischi dovuti alle
-radiazioni
 2
 2
 3
@@ -9912,22 +9941,31 @@ quest’ultimo
 
 65
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Informazione del paziente
+o del detentore di animali
+sui rischi dovuti alle
+radiazioni
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -9939,8 +9977,6 @@ degli art. 28 e 29 ORaP
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -9979,7 +10015,8 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -9998,10 +10035,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Valori diagnostici di
-riferimento per pazienti
 5
 5
 3
@@ -10091,22 +10124,29 @@ Aree controllate e sorvegliate
 
 66
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Valori diagnostici di
+riferimento per pazienti
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -10117,8 +10157,6 @@ Radioprotezione operativa
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -10175,10 +10213,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Pianificazione del lavoro,
-metodi di lavoro e impiego dei mezzi di protezione
 5
 5
 5
@@ -10266,26 +10300,34 @@ materiale radioattivo
 
 67
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Pianificazione del lavoro,
+metodi di lavoro e impiego dei mezzi di protezione
 MP
 1
 
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
+
 Radiofarmacia
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 
 – irradiazioni esterne
 Fisica medica con specializzazione
@@ -10298,8 +10340,6 @@ rischio) contro:
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -10338,10 +10378,8 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Fisica medica con specializzazione
-in immaginografia medica
-
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -10353,9 +10391,6 @@ Igienista dentale (inclusa TVD)
 
 Assistente dentale
 
-Competenze / n. professione
-
-– irradiazioni interne
 5
 5
 3
@@ -10463,30 +10498,37 @@ persone
 
 68
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+– irradiazioni interne
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Fisica medica con specializzazione
+in immaginografia medica
+
+Competenze / n. professione
 
 Radiofarmacia
 
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -10536,10 +10578,8 @@ Protezione dell'equilibrio ecologico
 
 814.501.261
 
-Fisica medica con specializzazione
-in immaginografia medica
-
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -10558,9 +10598,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Trattamento delle scorie
 3
 3
 1
@@ -10672,30 +10709,37 @@ e lavorare in aree controllate
 
 69
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Trattamento delle scorie
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Fisica medica con specializzazione
+in immaginografia medica
+
+Competenze / n. professione
 
 Radiofarmacia
 
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -10734,7 +10778,8 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -10753,10 +10798,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Principi di tecnica di
-misurazione delle radiazioni
 5
 5
 2
@@ -10845,22 +10886,29 @@ Sorveglianza
 
 70
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Principi di tecnica di
+misurazione delle radiazioni
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -10871,8 +10919,6 @@ Misurazione delle radiazioni
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -10928,11 +10974,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Misurazione della dose
-individuale (irradiazione
-esterna)
 3
 3
 3
@@ -11002,25 +11043,30 @@ dose efficace
 
 71
 MP
+2
+MP
 3 a)
-
-5
-
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Misurazione della dose
+individuale (irradiazione
+esterna)
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -11029,7 +11075,8 @@ Assistente di studio medico
 Apparecchi radiologici:
 aspetti specifici della
 professione
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 
 Tecnica radiografica ed esami
 Fisica medica con specializzazione
@@ -11039,8 +11086,8 @@ dell’incorporazione
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
+5
+
 MP
 7
 MP
@@ -11079,15 +11126,6 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Fisica medica con specializzazione
-in immaginografia medica
-
-Competenze / n. professione
-
-Tecniche radiografiche
-specifiche della professione in ambito di dose
-debole secondo l’art. 26
-ORaP in radiologia
 5
 5
 4
@@ -11109,15 +11147,6 @@ debole secondo l’art. 26
 –
 
 72
-MP
-3 a)
-
-Altro personale medico
-
-Igienista dentale
-
-Igienista dentale (inclusa TVD)
-
 Assistente dentale
 Assistente dentale per applicazioni
 estese
@@ -11127,8 +11156,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-MP
-7
 MP
 8
 MP
@@ -11198,36 +11225,60 @@ Commercio, manutenzione e
 installazione di impianti radiologici
 per uso medico
 
-Assistente di studio medico per
-tecniche radiografiche estese
+Igienista dentale (inclusa TVD)
 
 MP
-6
+7
 
 Assistente di studio veterinario che
 lavora sugli animali con sorgenti
 radioattive non sigillate
 
-Assistente di studio medico
+Igienista dentale
+
+MP
+6
+
+Altro personale medico
 
 MP
 5 a)
 
-Tecnico di radiologia medica (SUP)
+Assistente di studio medico per
+tecniche radiografiche estese
 
 MP
 4
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
+Assistente di studio medico
+
+MP
+3 a)
+
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 
 MP
 2
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Tecniche radiografiche
+specifiche della professione in ambito di dose
+debole secondo l’art. 26
+ORaP in radiologia
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Fisica medica con specializzazione
+in immaginografia medica
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -11238,7 +11289,8 @@ Protezione dell'equilibrio ecologico
 
 814.501.261
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS
 
 Competenze / n. professione
 
@@ -11264,12 +11316,6 @@ Tecniche radiografiche
 specifiche della professione in ambito di dose forte
 
 73
-Altro personale medico
-
-Igienista dentale
-
-Igienista dentale (inclusa TVD)
-
 Assistente dentale
 Assistente dentale per applicazioni
 estese
@@ -11279,12 +11325,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-MP
-5 a)
-MP
-6
-MP
-7
 MP
 8
 MP
@@ -11340,28 +11380,45 @@ Commercio, manutenzione e
 installazione di impianti radiologici
 per uso medico
 
+Igienista dentale (inclusa TVD)
+
+MP
+7
+
+Assistente di studio veterinario che
+lavora sugli animali con sorgenti
+radioattive non sigillate
+
+Igienista dentale
+
+MP
+6
+
+Altro personale medico
+
+MP
+5 a)
+
 Assistente di studio medico per
 tecniche radiografiche estese
 
 MP
 4
 
-Assistente di studio veterinario che
-lavora sugli animali con sorgenti
-radioattive non sigillate
-
 Assistente di studio medico
 
 MP
 3 a)
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 
 MP
 2
 
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
 MP
 1
@@ -11380,7 +11437,8 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -11399,9 +11457,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-– con TC
 5
 5
 4
@@ -11495,22 +11550,28 @@ unità di irradiazione
 
 74
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+– con TC
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -11522,8 +11583,6 @@ radiologia:
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -11562,10 +11621,8 @@ Protezione dell'equilibrio ecologico
 
 814.501.261
 
-Fisica medica con specializzazione
-in immaginografia medica
-
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -11584,11 +11641,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Manipolazione di sorgenti
-radioattive non sigillate in
-medicina nucleare (medicina umana o veterinaria)
 3
 3
 3
@@ -11681,30 +11733,39 @@ delle immagini
 
 75
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Manipolazione di sorgenti
+radioattive non sigillate in
+medicina nucleare (medicina umana o veterinaria)
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Fisica medica con specializzazione
+in immaginografia medica
+
+Competenze / n. professione
 
 Radiofarmacia
 
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -11743,10 +11804,8 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Fisica medica con specializzazione
-in immaginografia medica
-
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -11765,11 +11824,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Garantire l’integrità dei
-dati e impedirne la falsificazione per il trasferimento dei dati nella pianificazione dell’irradiazione e
-nella simulazione
 5
 2
 1
@@ -11842,30 +11896,39 @@ con TC
 
 76
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Garantire l’integrità dei
+dati e impedirne la falsificazione per il trasferimento dei dati nella pianificazione dell’irradiazione e
+nella simulazione
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Fisica medica con specializzazione
+in immaginografia medica
+
+Competenze / n. professione
 
 Radiofarmacia
 
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -11904,7 +11967,8 @@ Protezione dell'equilibrio ecologico
 
 814.501.261
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -11923,10 +11987,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Legge/ordinanza sulla
-radioprotezione
 3
 3
 3
@@ -12034,22 +12094,29 @@ Prescrizioni di trasporto
 
 77
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Legge/ordinanza sulla
+radioprotezione
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -12060,8 +12127,6 @@ Basi legali
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -12100,10 +12165,8 @@ O sulla formazione in radioprotezione
 
 814.501.261
 
-Fisica medica con specializzazione
-in immaginografia medica
-
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -12122,9 +12185,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Licenze
 4
 4
 4
@@ -12160,30 +12220,37 @@ Raccomandazioni internazionali (ICRP, IAEA)
 
 78
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Licenze
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Fisica medica con specializzazione
+in immaginografia medica
+
+Competenze / n. professione
 
 Radiofarmacia
 
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -12294,7 +12361,8 @@ radioprotezione delle
 3
 5
 
-Tecnico di radiologia medica (SUP)
+Tecnici e tecniche di radiologia
+medica dipl. SUP
 Assistente di studio medico
 Assistente di studio medico per
 tecniche radiografiche estese
@@ -12313,11 +12381,6 @@ Tecnico di sala operatoria diplomato
 
 Assistente di studio veterinario
 
-Competenze / n. professione
-
-Formazione e aggiornamento in radioprotezione
-del personale con obbligo
-di formazione
 5
 5
 3
@@ -12390,22 +12453,30 @@ notifiche
 
 79
 MP
+2
+MP
 3 a)
 MP
 4
 MP
 5 a)
-
-Tecnico di radiologia medica SSS
-con ulteriore funzione di perito
-
 MP
-2
+6
 
-Tecnico di radiologia medica (SSS)
+Tecnici e tecniche di radiologia
+medica dipl. SSS con ulteriore
+funzione di perito
 
+Formazione e aggiornamento in radioprotezione
+del personale con obbligo
+di formazione
 MP
 1
+
+Tecnici e tecniche di radiologia
+medica dipl. SSS
+
+Competenze / n. professione
 
 Radiofarmacia
 
@@ -12416,8 +12487,6 @@ persone interessate
 Fisica medica con specializzazione
 in fisica medica delle radiazioni
 
-MP
-6
 MP
 7
 MP
@@ -14172,7 +14241,7 @@ attività
 
 I 11
 – Perito in radioprotezione per il
-trasporto di materiale radioattivo20
+trasporto di materiale radioattivo22
 
 – Formazione riconosciuta in radioprotezione secondo la tabella 3
 
@@ -14195,7 +14264,7 @@ aziende terze
 – Esercizio della funzione di perito in radioprotezione per le succitate
 attività
 
-20
+22
 
 102
 
