@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.14"
 title: "Verordnung über die Gefängnisse und Vollzugsanstalten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/77913/de"
+version: "2018-01-30"
+source: "https://www.lexfind.ch/tolv/238132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15654"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Gefängnisse und Vollzugsanstalten
-vom 13. Juni 2000 (Stand 1. Januar 2013)
+vom 13. Juni 2000 (Stand 30. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -45,8 +45,9 @@ a) Gefängnisse
 
 Das Regionalgefängnis Altstätten, das kantonale Untersuchungsgefängnis sowie
 die Gefängnisse in St.Gallen, Widnau, Flums, Uznach, Bazenheid und Gossau dienen der Unterbringung von Personen:
-a) in Untersuchungs- und Auslieferungshaft;
+a)* in Untersuchungs-, Sicherheits- und Auslieferungshaft;
 b) in ausländerrechtlicher Haft;
+c) im Straf- und Massnahmenvollzug bis zur Überführung in eine Vollzugsanstalt;
 1
 
 1
@@ -59,13 +60,12 @@ Juli 2000.
 nGS 35–46
 
 962.14
-c)
-
-im Straf- und Massnahmenvollzug bis zur Überführung in eine Vollzugsanstalt;
 d) die aus zeitlichen oder persönlichen Gründen nicht in eine Vollzugsanstalt
 eingewiesen werden können.
-Personen in ausländerrechtlicher Haft werden getrennt von Untersuchungs- und
-Strafgefangenen untergebracht. Sie erhalten im Rahmen der Hausordnung Gelegenheit für soziale Kontakte und gemeinschaftliche Aktivitäten. Im Übrigen werden die Vorschriften dieser Verordnung sachgemäss angewendet.
+Personen in ausländerrechtlicher Haft werden getrennt von Gefangenen anderer
+Haftarten untergebracht. Sie erhalten im Rahmen der Hausordnung Gelegenheit
+für soziale Kontakte und gemeinschaftliche Aktivitäten. Im Übrigen werden die
+Vorschriften dieser Verordnung sachgemäss angewendet.*
 2
 
 Die Zellenplätze in den Gefängnissen werden von der Kantonspolizei nach Weisung des Amtes für Justizvollzug verwaltet.
@@ -98,9 +98,6 @@ d) in Untersuchungshaft;
 e) zum Vollzug von Einschliessungsstrafen.
 1
 
-2
-
-962.14
 II. Organisation
 Art. 5*
 
@@ -109,9 +106,13 @@ Art. 5*
 Gefängnisse
 a) Unterstellung und Leitung
 
-Das Regionalgefängnis Altstätten untersteht dem Amt für Justizvollzug des Sicherheits- und Justizdepartementes. Die übrigen Gefängnisse unterstehen dem Polizeikommando.
+Das Regionalgefängnis Altstätten untersteht dem Amt für Justizvollzug des Sicherheits- und Justizdepartementes. Die übrigen Gefängnisse unterstehen dem
+Polizeikommando.
 1
 
+2
+
+962.14
 Die Gefängnisleitung sorgt dafür, dass die Menschenwürde des Gefangenen geachtet und seine Rechte nur so weit beschränkt werden, als der Freiheitsentzug
 und das Zusammenleben im Gefängnis es erfordern. Sie wacht über die Einhaltung besonderer Anordnungen der einweisenden Stelle oder des Gefängnisarztes
 und ist für die Sicherheit und einen geordneten Gefängnisbetrieb verantwortlich.
@@ -144,23 +145,21 @@ b) Leitung
 1. Strafanstalt Saxerriet
 
 Der Direktor leitet die Anstalt und vertritt sie nach aussen. Er sorgt für:
-a) den gesetzmässigen Strafvollzug in der Anstalt unter Berücksichtigung der Erkenntnisse der Sozialpädagogik und erstellt die erforderlichen Pflichtenhefte;
+a)* den gesetzmässigen Strafvollzug in der Anstalt unter Berücksichtigung der Erkenntnisse der Sozialpädagogik und der forensischen Psychiatrie. Er erstellt
+die erforderlichen Pflichtenhefte;
 b) die Sicherheit und einen geordneten Anstaltsbetrieb;
 c) die Führung der Anstaltsbetriebe unter Berücksichtigung von wirtschaftlichen
 und ökologischen Grundsätzen.
 1
 
-Die Anstalt gliedert sich in die Abteilungen Vollzug, Anstaltsverwaltung und
-Betriebe.
+Die Anstalt gliedert sich in die Abteilungen Vollzug, Anstaltsverwaltung,
+Betriebe und Geschlossene Übergangsabteilung.*
 2
 
 Die Abteilungsleiter unterstützen den Direktor in der Leitung der Anstalt. Das
 Amt für Justizvollzug bezeichnet den Stellvertreter des Direktors.
 3
 
-3
-
-962.14
 Art. 9*
 
 2. Massnahmenzentrum Bitzi
@@ -174,6 +173,9 @@ c) die Führung der Gewerbe- und Gutsbetriebe unter Berücksichtigung von
 wirtschaftlichen und ökologischen Grundsätzen.
 1
 
+3
+
+962.14
 Das Massnahmenzentrum gliedert sich in die Abteilungen soziale und berufliche
 Integration sowie Sicherheit. Für die forensische Therapie werden Fachkräfte beigezogen.
 2
@@ -209,28 +211,31 @@ und Urlaub;
 e) die Wiedergutmachung;
 f) die medizinische Versorgung, die Therapie, die Seelsorge und den Sozialdienst;
 g) die Freizeitgestaltung;
+gbis)* besondere Rechte und Pflichten der Gefangenen;
+gter) besondere Vollzugsformen;
+h) die Entlassungsvorbereitung.
 1
+
+Es erlässt nach Anhören der Heimleitung für das Jugendheim Platanenhof nähere Vorschriften, insbesondere über:
+1. die Organisation des Heims;
+2. die Aufnahmevoraussetzungen;
+3. die erzieherischen Massnahmen;
+2
 
 4
 
 962.14
-gbis) besondere Rechte und Pflichten der Insassen;
-gter) besondere Vollzugsformen;
-h) die Entlassungsvorbereitung.
-Es erlässt nach Anhören der Heimleitung für das Jugendheim Platanenhof nähere
-Vorschriften, insbesondere über:
-1. die Organisation des Heims;
-2. die Aufnahmevoraussetzungen;
-3. die erzieherischen Massnahmen;
-4. den Verkehr mit der Aussenwelt, insbesondere die Gewährung von Ausgang
-und Urlaub;
-5. die Entlöhnung der Arbeit und die Verwendung des Lehrlingslohns extern Beschäftigter.
-2
+4.
+5.
 
-Es erlässt nähere Vorschriften über die Unterstützungskassen der Anstalten für
-besondere Zwecke, insbesondere für die Hilfeleistung an mittellose Insassen und
-ihre Angehörigen sowie die Förderung von Bemühungen zur Wiedereingliederung
-und zur Versöhnung der Insassen mit ihren Opfern.
+den Verkehr mit der Aussenwelt, insbesondere die Gewährung von Ausgang
+und Urlaub;
+die Entlöhnung der Arbeit und die Verwendung des Lehrlingslohns extern
+Beschäftigter.
+
+Das Amt für Justizvollzug erlässt Vorschriften über die Unterstützungskassen der
+Anstalten für besondere Zwecke, insbesondere für die Hilfeleistung an mittellose Gefangene und ihre Angehörigen sowie die Förderung von Bemühungen zur
+Wiedereingliederung und zur Versöhnung der Gefangenen mit ihren Opfern.*
 3
 
 III. Kosten
@@ -266,9 +271,6 @@ Die Einweisung des Gefangenen erfolgt aufgrund eines Festnahmebefehls von
 Polizei oder Staatsanwaltschaft, einer Verfügung des Migrationsamtes, eines Entscheids des Zwangsmassnahmengerichtes oder eines Vollzugsauftrags der zuständigen Vollzugsbehörde.
 1
 
-5
-
-962.14
 Die einweisende Stelle übermittelt dem Gefängnis so bald als möglich eine Abschrift des Einweisungsdokuments und wenn vorhanden den Festnahmerapport
 der Polizei.
 2
@@ -278,6 +280,9 @@ a) besondere Gefahren wie Flucht- oder Kollusionsgefahr oder Gemeingefährlichke
 b) gesundheitliche Einschränkungen.
 3
 
+5
+
+962.14
 Art. 14*
 
 Personenverzeichnis
@@ -285,12 +290,17 @@ Personenverzeichnis
 Das Gefängnis führt ein Personenverzeichnis. Dieses enthält wenigstens die Personalien des Gefangenen, die einweisende Stelle, den Einweisungsgrund, Anordnungen des Gefängnisarztes sowie Tag und Stunde des Ein- und Austritts.
 1
 
+Der Gefangene wird beim Eintritt fotografiert, sofern keine aktuelle Fotografie
+zur Verfügung steht. Im Lauf des Aufenthalts können vom Gefangenen neue Fotografien erstellt werden.*
+2
+
 Art. 15*
 
 Durchsuchung der Gefangenen
 
 Der Gefangene hat bei seinem Eintritt alle mitgeführten Gegenstände vorzulegen.
 Er wird von einer Person gleichen Geschlechts einer Leibesvisitation unterzogen.
+Ist eine Entkleidung erforderlich, erfolgt diese in Abwesenheit der anderen Gefangenen und in zwei Phasen.*
 1
 
 Besteht Verdacht, dass der Gefangene Gegenstände einschmuggeln will, können
@@ -304,7 +314,7 @@ Persönlicher Besitz
 Der Besitz der Uhr, von kleineren persönlichen Andenken und von Gegenständen zur Selbstbeschäftigung ist gestattet, wenn davon keine Gefahr ausgeht.
 1
 
-Andere Gegenstände, insbesondere Geld und Wertsachen, nimmt der Gefangenenbetreuer in Verwahrung. Ausweisschriften werden hinterlegt. Die Gefängnisleitung sorgt für die nötigen Meldungen. 3
+Andere Gegenstände, insbesondere Geld und Wertsachen, nimmt der Gefangenenbetreuer in Verwahrung. Ausweisschriften werden hinterlegt. Die Gefängnisleitung sorgt für die nötigen Meldungen.3
 2
 
 Art. 17*
@@ -334,15 +344,25 @@ Art. 18*
 
 Einführung
 
-Der Gefangenenbetreuer weist dem Gefangenen die Zelle zu und orientiert ihn
-über den Tagesablauf.
+Mit dem Gefangenen wird ein Eintrittsgespräch geführt. Die persönliche Situation und die Anliegen des Gefangenen sowie die allenfalls nötige medizinische und
+soziale Unterstützung werden geklärt. Dem Gefangenen wird die Zelle zugewiesen
+und er wird über den Tagesablauf orientiert.*
 1
 
-Er macht auf die Gefängnisordnung und besondere Anordnungen der einweisenden Stelle oder des Gefängnisarztes aufmerksam. Auf Wunsch händigt er dem Gefangenen diese Verordnung und das Merkblatt der Bewährungshilfe aus.
+Der Gefangene wird auf die Gefängnisordnung und besondere Anordnungen der
+einweisenden Stelle oder des Gefängnisarztes aufmerksam gemacht. Auf Wunsch
+wird dem Gefangenen diese Verordnung und das Merkblatt der Bewährungshilfe
+ausgehändigt.*
 2
 
-Der Gefangene hat die Vorschriften des Gefängnisses einzuhalten und den Anordnungen der Gefangenenbetreuer Folge zu leisten. Er hat alles zu unterlassen,
-was die Sicherheit und Ordnung im Gefängnis gefährdet.
+Der Gefangene hat die Vorschriften des Gefängnisses einzuhalten und den Anordnungen der Gefangenenbetreuer Folge zu leisten. Er hat sich den angeordneten
+Kontrollen zu unterziehen und alles zu unterlassen, was die Sicherheit und Ordnung im Gefängnis gefährdet. Insbesondere verboten sind:*
+a)* lautes Sprechen oder Rufen aus den Zellenfenstern;
+b)* nicht bewilligte Kontaktaufnahme mit Personen ausserhalb des Gefängnisses;
+c)* Rechtsgeschäfte mit Mitgefangenen;
+d)* Missbrauch der Zellenrufanlagen;
+e)* alle Handlungen, die nach Art. 64c des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 20104 als
+Disziplinarfehler gelten.
 3
 
 Art. 18bis*
@@ -362,6 +382,13 @@ Die mit dem Transport beauftragten Personen werden informiert, sofern während d
 Medikamente abzugeben sind.
 3
 
+4
+
+sGS 962.1.
+
+7
+
+962.14
 Art. 19
 
 Entlassung
@@ -382,18 +409,21 @@ Der Gefangenenbetreuer bescheinigt der einweisenden Stelle und auf Wunsch
 dem Gefangenen Datum und Zeitpunkt des Ein- und Austritts.
 1
 
-7
-
-962.14
 II. Ausrüstung des Gefangenen
 Art. 21
-1
 
 (2.2.)
 
 Kleidung
 
-Der Gefangene trägt seine eigenen Kleider.
+Der Gefangene trägt seine eigenen Kleider. Kleidung mit herabwürdigenden,
+pornografischen oder gewaltverherrlichenden Bildern, Symbolen oder Schriften ist
+verboten.*
+1
+
+Bei Bedarf wird dem Gefangenen eine einfache Grundausstattung an Kleidern
+leihweise zur Verfügung gestellt.*
+1bis
 
 Der Gefangenenbetreuer gibt dem Gefangenen die Möglichkeit, seine Kleider waschen zu lassen.
 2
@@ -417,14 +447,16 @@ Die Mitnahme eigener Ton- und Bildwiedergabegeräte wie Radio, Tonband,
 Fernseher, Video oder Computer ist verboten.
 1
 
-Dem Gefangenen wird nach einer Woche Aufenthalt auf Wunsch ein plombiertes
-Fernsehgerät mietweise zur Verfügung gestellt.
+Dem Gefangenen wird nach einer Woche Aufenthalt auf Wunsch ein plombiertes Fernsehgerät mietweise zur Verfügung gestellt.
 2
 
 3
 
+8
+
 Der Gefangene schiesst die Kosten für Miete und Transport vor.
 
+962.14
 Art. 24
 
 Lesestoff
@@ -451,13 +483,26 @@ Der Gefangene hat die Zelle und deren Einrichtung sowie die überlassenen Gegens
 
 2
 
-8
-
 Er haftet für schuldhafte Beschädigungen.
 
-962.14
 Bei Verdacht auf vorsätzliche Sachbeschädigung kann der Gefangenenbetreuer
 Strafantrag einreichen.
+3
+
+Art. 25bis*
+
+Kontrollen
+
+Die persönlichen Effekten oder Behältnisse des Gefangenen und die Zelle können
+zum Schutz von Sicherheit und Ordnung des Gefängnisses durchsucht werden.
+1
+
+Ist der Gefangene bei der Zellenkontrolle nicht anwesend, wird er nachträglich
+orientiert.
+2
+
+Die Durchsuchung des Gefangenen richtet sich sachgemäss nach Art. 15 dieses
+Erlasses.
 3
 
 III. Tagesablauf
@@ -479,6 +524,9 @@ Dem arbeitswilligen Gefangenen wird nach Möglichkeit eine geeignete Arbeit
 verschafft.
 1
 
+9
+
+962.14
 Der Gefangene kann sich selber Arbeit beschaffen. Arbeiten, welche die Sicherheit des Gefängnisses gefährden oder den Gefängnisbetrieb stören, werden nicht
 zugelassen.
 2
@@ -517,9 +565,6 @@ Ist die Gewährung des Spaziergangs aus betrieblichen Gründen nicht möglich,
 wird der Gefangene auf sein Gesuch hin sobald als möglich versetzt.
 2
 
-9
-
-962.14
 Art. 30
 
 Körperpflege
@@ -537,13 +582,15 @@ Mahlzeiten
 
 Der Gefangene erhält täglich drei Mahlzeiten.
 
-Besondere Wünsche, die der Gefangene mit seiner Weltanschauung oder Religion
-begründet, werden soweit wie möglich berücksichtigt.
+Besondere Wünsche, die der Gefangene mit seiner Weltanschauung oder Religion begründet, werden soweit wie möglich berücksichtigt.
 2
 
 Diätkost und zusätzliche Verpflegung werden auf Verschreibung des Gefängnisarztes abgegeben.
 3
 
+10
+
+962.14
 Art. 31bis*
 
 Hungerstreik
@@ -553,13 +600,13 @@ Protest fastet oder die Aufnahme von Essen und Trinken verweigert.
 1
 
 Der Gefängnisarzt klärt den Gefangenen über die Risiken von längerem Fasten
-auf. Können sich Arzt und Gefangener nicht klar und sicher verständigen, wird ein
-Übersetzer oder eine andere geeignete Hilfsperson beigezogen.
+auf. Können sich Arzt und Gefangener nicht klar und sicher verständigen, wird
+ein Übersetzer oder eine andere geeignete Hilfsperson beigezogen.
 2
 
-Wenn der Gefangene unterschriftlich bestätigt, dass er medizinische Zwangsmassnahmen, namentlich eine zwangsweise künstliche Ernährung auch bei Verlust
-des Bewusstseins ablehnt, wird dieser Wunsch respektiert, solange von einer freien
-Willensbestimmung und Urteilsfähigkeit ausgegangen werden kann. Die Einweisung in ein Spital richtet sich nach Art. 36 dieses Erlasses.
+Wenn der Gefangene unterschriftlich bestätigt, dass er medizinische Zwangsmassnahmen, namentlich eine zwangsweise künstliche Ernährung auch bei Verlust des Bewusstseins ablehnt, wird dieser Wunsch respektiert, solange von einer
+freien Willensbestimmung und Urteilsfähigkeit ausgegangen werden kann. Die
+Einweisung in ein Spital richtet sich nach Art. 36 dieses Erlasses.
 3
 
 Trotz der geäusserten Verweigerung der Nahrungsaufnahme werden dem Gefangenen dreimal täglich die Mahlzeiten angeboten und der jederzeitige Zugang zu
@@ -579,16 +626,15 @@ Kosten in beschränktem Umfang Ess- und Rauchwaren, Toilettenartikel und Lesesto
 Dem mittellosen Gefangenen wird das Nötige zur Verfügung gestellt.
 
 Art. 33
-1
 
 Genussmittel
 
-Besitz und Konsum von Alkohol und Drogen sind verboten.
+Besitz und Konsum von Alkohol und Drogen sind verboten. Urin- und Atemalkoholkontrollen werden nach Weisung der Gefängnisleitung durchgeführt. Die
+Verweigerung der Kontrolle wird einem positiven Resultat gleichgestellt.*
+1
 
-10
-
-962.14
-Der Gefangenenbetreuer kann das Rauchen im Interesse eines geordneten Gefängnisbetriebs und zum Schutz vor unerwünschtem Passivrauchen einschränken.
+Die Gefängnisleitung kann das Rauchen im Interesse eines geordneten Gefängnisbetriebs und zum Schutz vor unerwünschtem Passivrauchen einschränken oder
+ganz verbieten, namentlich in Gemeinschaftsräumen und an den Arbeitsplätzen.*
 2
 
 Art. 34*
@@ -604,8 +650,11 @@ Genussmittel enthalten. Ess- und Rauchwaren, Toilettenartikel und dergleichen
 sind über den Einkauf zu beziehen. Zugunsten des Gefangenen kann Geld abgegeben oder überwiesen werden.
 2
 
-Unzulässige Geschenke werden auf Kosten des Gefangenen zurückgeschickt oder,
-wenn dies nicht möglich ist, verwertet. Der Gefangene wird orientiert.
+11
+
+962.14
+Unzulässige Geschenke werden auf Kosten des Gefangenen zurückgeschickt
+oder, wenn dies nicht möglich ist, verwertet. Der Gefangene wird orientiert.
 3
 
 V. Medizinische und soziale Betreuung
@@ -624,8 +673,9 @@ die einwandfreie Betreuung nicht mehr gewährleistet ist. Gefangene haben keinen
 Anspruch auf freie Wahl der Leistungserbringenden oder der Behandlungsmethode.
 2
 
-Besitz und Konsum von nicht vom Gefängnisarzt verschriebenen oder zugelassenen Medikamenten sind verboten. Die Gefängnisleitung stellt sicher, dass die Abgabe der Medikamente an die einzelnen Gefangenen jederzeit nachvollzogen werden kann.
 3
+
+…*
 
 Art. 36
 
@@ -639,9 +689,6 @@ Im Notfall, wenn die einweisende Stelle nicht erreichbar ist, entscheidet der Ge
 entscheidet über die Aufrechterhaltung oder Aufhebung der Anordnung.
 2
 
-11
-
-962.14
 Zahnärztliche Behandlungen erfolgen, soweit sie unaufschiebbar und notwendig
 sind. Für die Kosten kommt der Gefangene selbst auf oder, wenn er dazu nicht in
 der Lage ist, das für die Sozialhilfe zuständige Gemeinwesen.
@@ -663,16 +710,42 @@ b) er von der Aufsichtsbehörde von der Schweigepflicht entbunden wurde;
 c) der Gefangene selbst oder Dritte akut und ernsthaft gefährdet sind.
 2
 
+12
+
+962.14
 Der Arzt stellt sicher, dass Unberechtigte nicht Einsicht in die Krankengeschichte
 des Gefangenen nehmen können.
+3
+
+Art. 36ter*
+
+Medikamente
+
+Besitz und Konsum von nicht vom Gefängnisarzt verschriebenen oder zugelassenen Medikamenten sind verboten.
+1
+
+Medikamente dürfen nur auf Anordnung und nach Weisung des Gefängnisarztes
+abgegeben werden. Die Einnahme der Medikamente erfolgt unter Aufsicht, sofern
+der Gefängnisarzt nicht eine andere Weisung erteilt hat. Die Gefängnisleitung
+stellt sicher, dass die Abgabe der Medikamente an die einzelnen Gefangenen jederzeit nachvollzogen werden kann.
+2
+
+Bei Verweigerung der Medikamenteneinnahme klärt der Gefängnisarzt den Gefangenen über die Risiken auf. Lehnt der Gefangene die Einnahme der Medikamente weiter ab, wird dieser Wunsch respektiert, solange von einer freien Willensbestimmung und Urteilsfähigkeit ausgegangen werden kann. Vorbehalten bleibt
+eine Zwangsbehandlung nach Art. 61 Abs. 2 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 20105. Die Einweisung in ein Spital richtet sich nach Art. 36 dieses Erlasses.
 3
 
 Art. 37
 
 Seelsorge
 
-Die seelsorgerische Betreuung von Angehörigen der öffentlich-rechtlich anerkannten Kirchen obliegt den von diesen Kirchen bezeichneten Seelsorgern. Der
-Beizug eines anderen Seelsorgers bedarf der Zustimmung der einweisenden Stelle.
+Die seelsorgerische Betreuung der Gefangenen obliegt den von der katholischen
+und der evangelischen Kirche nach Anhörung der Gefängnisleitung bezeichneten
+Seelsorgern. Die Gefängnisleitung kann auf Gesuch des Gefangenen einen anderen
+Seelsorger zulassen, wenn dieser Gewähr bietet, dass er die Vertrauensstellung als
+Seelsorger nicht missbraucht, und die einweisende Stelle zustimmt sowie:*
+a)* der Gefangene einer anderen Religion angehört und seine seelsorgerischen
+Bedürfnisse durch die von der katholischen und der evangelischen Kirche bezeichneten Seelsorger nicht abgedeckt werden können oder
+b)* das Vertrauensverhältnis zwischen Seelsorger und Gefangenem nachhaltig gestört ist.
 1
 
 Der Gefangene kann beim Gefangenenbetreuer den Besuch eines Seelsorgers verlangen.
@@ -681,6 +754,13 @@ Der Gefangene kann beim Gefangenenbetreuer den Besuch eines Seelsorgers verlange
 Der Seelsorger leitet keine Mitteilungen und Gaben von Dritten für den Gefangenen oder vom Gefangenen weiter.
 3
 
+5
+
+sGS 962.1.
+
+13
+
+962.14
 Art. 38*
 
 Soziale Betreuung
@@ -696,9 +776,6 @@ der Bewährungshilfe St.Gallen verlangen. Bei Untersuchungsgefangenen ist der
 Besuch mit dem Untersuchungsrichter abzusprechen.
 2
 
-12
-
-962.14
 VI. Verkehr mit der Aussenwelt
 Art. 39*
 
@@ -712,7 +789,7 @@ Haft wird durch den Gefangenenbetreuer kontrolliert.
 1
 
 Der Postverkehr mit Amtsstellen und dem Verteidiger wird inhaltlich nicht überprüft. Art. 235 Abs. 3 und 4 der Schweizerischen Strafprozessordnung (StPO) vom
-5. Oktober 20074 bleibt vorbehalten.
+5. Oktober 20076 bleibt vorbehalten.
 2
 
 Bei umfangreicher, nicht in deutscher Sprache abgefasster Korrespondenz kann
@@ -735,27 +812,27 @@ Funkrufempfänger sind verboten. Der Gefangene wird nicht ans Telefon gerufen.
 Die einweisende Stelle oder, wenn sie nicht erreichbar ist, der Gefangenenbetreuer kann dem Gefangenen in besonderen Fällen die Benützung des Telefons erlauben. Das Gespräch kann aus Sicherheitsgründen überwacht werden.
 2
 
+6
+
+14
+
+SR 312.0.
+
+962.14
 Art. 41*
 
 Besuch
 a) allgemein
 
 Besuche von Gefangenen in Untersuchungs-, Sicherheits- und Auslieferungshaft
-bedürfen der Bewilligung der Verfahrensleitung, Besuche von Strafgefangenen und
-Personen in ausländerrechtlicher Haft der Bewilligung der Gefängnisleitung. Die
-Bewilligung kann mit Auflagen verbunden werden.
+bedürfen der Bewilligung der Verfahrensleitung, Besuche von Strafgefangenen
+und Personen in ausländerrechtlicher Haft der Bewilligung der Gefängnisleitung.
+Die Bewilligung kann mit Auflagen verbunden werden.
 1
 
-Nach einer Woche kann der Gefangene wöchentlich einen Besuch von einer halben Stunde Dauer empfangen, nach einem Monat beträgt die wöchentliche Besuchszeit wenigstens eine Stunde.
+Nach einer Woche kann der Gefangene wöchentlich einen Besuch von wenigstens einer Stunde Dauer empfangen.*
 2
 
-4
-
-SR 312.0.
-
-13
-
-962.14
 Besprechungen mit dem Verteidiger, Gefängnisarzt, Seelsorger, Mitarbeiter der
 Bewährungshilfe, Beistand, Behördenvertreter oder konsularischen Vertreter des
 Heimatstaates werden nicht angerechnet. Sie können von der Verfahrensleitung
@@ -767,8 +844,8 @@ Art. 42*
 
 b) Abwicklung
 
-Besuche sind in der Regel an Werktagen von 8.30 bis 11.00 Uhr und von 14.00 bis
-17.00 Uhr möglich. Zeitpunkt und Dauer des Besuchs sind rechtzeitig mit dem
+Besuche sind in der Regel an Werktagen von 8.30 bis 11.00 Uhr und von 14.00
+bis 17.00 Uhr möglich. Zeitpunkt und Dauer des Besuchs sind rechtzeitig mit dem
 Gefängnis abzusprechen. Der Gefangenenbetreuer bestimmt die Anzahl Besucher,
 die zusammen zugelassen werden.
 1
@@ -777,11 +854,10 @@ Der Besucher weist sich auf Verlangen aus. Er darf dem Gefangenen nichts direkt
 übergeben oder von ihm entgegennehmen.
 2
 
-Besuche werden grundsätzlich in Räumen mit Trennscheibe durchgeführt. Vorbehalten bleiben Besuche durch die in Art. 41 Abs. 3 dieser Verordnung genannten
-Personen und besondere Regelungen für Personen in ausländerrechtlicher Haft.
-Die Gefängnisleitung kann bei längeren Gefängnisaufenthalten oder in besonderen
-Fällen Ausnahmen gestatten. Sie kann die Zulassung von Besuchen in Räumen
-ohne Trennscheibe davon abhängig machen, dass sich die Besucher einer Durchsuchung der Kleider und der mitgebrachten Gegenstände unterziehen.
+Besuche werden grundsätzlich in Räumen mit Trennscheibe durchgeführt. Vorbehalten bleiben Besuche durch die in Art. 41 Abs. 3 dieser Verordnung genannten Personen und besondere Regelungen für Personen in ausländerrechtlicher
+Haft. Die Gefängnisleitung kann bei längeren Gefängnisaufenthalten oder in besonderen Fällen Ausnahmen gestatten. Sie kann die Zulassung von Besuchen in
+Räumen ohne Trennscheibe davon abhängig machen, dass sich die Besucher einer
+Durchsuchung der Kleider und der mitgebrachten Gegenstände unterziehen.
 3
 
 Die einweisende Stelle kann in begründeten Fällen die Überwachung des Besuchs
@@ -799,15 +875,15 @@ Die einweisende Stelle kann dem Strafgefangenen im Rahmen der Richtlinien der
 Ostschweizerischen Strafvollzugskommission Urlaube gewähren.
 1
 
+15
+
+962.14
 Urlaubsgesuche sind der Gefängnisleitung schriftlich unter Angabe des Grundes
 einzureichen. Diese leitet das Gesuch mit ihrer Stellungnahme an die einweisende
 Stelle weiter.
 2
 
-14
-
-962.14
-VII. Halbgefangenschaf
+VII. Halbgefangenschaft
 Art. 44*
 
 (2.7.)
@@ -826,231 +902,163 @@ An Arbeitstagen werden keine Mahlzeiten abgegeben.
 Dritter Teil: Sicherungs- und Disziplinarmassnahmen
 Art. 45*
 
-(3.)
-
-Besondere Sicherungsmassnahmen
-a) Voraussetzungen
-
-Besondere Sicherungsmassnahmen können getroffen werden bei:
-a) erhöhter Fluchtgefahr;
-b) Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst oder Sachen;
-c) Gefahr einer anderweitigen, schweren Störung der Gefängnis-, Anstalts- oder
-Heimordnung.
-1
+…
 
 Art. 46*
 
-b) Massnahmen
-
-Als besondere Sicherungsmassnahmen können insbesondere angeordnet werden:
-a) der Entzug von Gegenständen, deren missbräuchliche Verwendung zu befürchten ist;
-b) die vorübergehende Beschränkung des Spazierrechts;
-c) die Beschränkung des Verkehrs mit der Aussenwelt, insbesondere des Besuchsrechts und des Postverkehrs;
-d) die Unterbringung in einer besonderen Zelle.
-1
+…
 
 Art. 47*
 
-c) Zuständigkeit
+Zuständigkeit*
 
-Besondere Sicherungsmassnahmen ordnen an:
-a) der Leiter im Regionalgefängnis Altstätten;
+(3.)
+
+Besondere Sicherungsmassnahmen und Disziplinarmassnahmen ordnen an:*
+a)* die Leitung im Regionalgefängnis Altstätten;
 b) das Polizeikommando in den übrigen Gefängnissen;
 c) …
-d) der Direktor in der Strafanstalt Saxerriet und im Massnahmenzentrum Bitzi;
-e) der Heimleiter im Jugendheim Platanenhof.
+d)* die Direktion in der Strafanstalt Saxerriet und im Massnahmenzentrum Bitzi;
+e)* die Heimleitung im Jugendheim Platanenhof.
 1
+
+Die Disziplinargewalt kann in der Hausordnung an andere Leitungspersonen
+delegiert werden, wenn der Verstoss in deren Zuständigkeitsbereich erfolgt ist.*
+1bis
 
 2
 
-Die einweisende Stelle wird orientiert.
+…*
 
-15
-
-962.14
-In dringenden Fällen kann auch der Gefangenenbetreuer oder ein Anstaltsmitarbeiter besondere Sicherungsmassnahmen anordnen. Er orientiert den Leiter, das
-Polizeikommando, den Anstaltsdirektor oder den Heimleiter sofort. Diese entscheiden unverzüglich über die Aufrechterhaltung oder Aufhebung der Massnahme.
 3
+
+…*
 
 Art. 47bis*
 
-Disziplinarrecht
-a) Disziplinarfehler
-
-Disziplinarfehler sind vorsätzliche oder grobfahrlässige Verletzungen der
-Vollzugsvorschriften, der Hausordnung oder anderer Regelungen der Vollzugseinrichtung sowie Verstösse gegen den Vollzugsplan.
-1
-
-Als Disziplinarfehler gelten insbesondere:
-a) Flucht, Fluchtversuch und Fluchthilfe;
-b) Tätlichkeit oder Drohung gegen Anstaltspersonal, Mitinsassen oder Drittpersonen;
-c) Arbeitsverweigerung und Aufwiegelung dazu sowie Nichtrückkehr von einer
-externen Beschäftigung;
-d) Missbrauch des Urlaubs-, Ausgangs- oder Besuchsrechts;
-e) unerlaubter Verkehr mit Personen ausserhalb der Anstalt;
-f) Ein- und Ausführen, Herstellung, Besitz und Weitergabe von verbotenen Gegenständen, insbesondere von Waffen oder waffenähnlichen Gegenständen,
-oder von Schriftstücken und nicht bewilligtem Geld unter Umgehung der
-Kontrolle;
-g) Beschädigung von Gebäuden und Gegenständen, Verschleuderung von Material oder mangelnde Sorgfalt im Umgang mit Tieren;
-h) Einführen, Besitz, Herstellung, Konsum von oder Handel mit Drogen oder Alkohol sowie Missbrauch von Medikamenten;
-i) ungebührliches Verhalten gegenüber dem Anstaltspersonal, Mitinsassen oder
-Drittpersonen;
-j) Missachtung von ausdrücklichen Anordnungen.
-2
-
-3
-
-Die Anstiftung gilt als Disziplinarfehler.
+…
 
 Art. 48*
 
-Disziplinarmassnahmen
-a) allgemein
-
-Disziplinarmassnahmen gegenüber Insassen des Regionalgefängnisses Altstätten,
-der übrigen Gefängnisse, der Strafanstalt Saxerriet und des Massnahmenzentrums
-Bitzi sind:
-a) Verweis;
-b) zeitweiser Entzug oder Beschränkung der Verfügung über Geldmittel;
-1
+…
 
 16
 
 962.14
-c)
-
-zeitweiser Entzug oder Beschränkung von Freizeitbeschäftigungen, insbesondere der Benützung von Ton- und Bildwiedergabegeräten sowie der Teilnahme an Veranstaltungen, Kursen oder an gemeinschaftlichen Aktivitäten;
-d) zeitweiser Entzug oder Beschränkung der Aussenkontakte, insbesondere Besuchs-, Ausgangs- und Urlaubssperre; ausgenommen ist der Verkehr mit den
-in Art. 41 Abs. 3 dieser Verordnung genannten Personen;
-e) Busse bis zu Fr. 200.–;
-f) Zellen- oder Zimmereinschluss bis zu 14 Tagen;
-g) Arrest bis zu 20 Tagen.
-Disziplinarmassnahmen gegenüber Insassen des Jugendheims Platanenhof sind:
-1. Verweis;
-2. Geldleistung;
-3. Nachholen versäumter Schul- oder Arbeitszeit;
-4. Besuchs-, Ausgangs- und Urlaubssperre;
-5. Einschliessung bis zu sieben Tagen.
-2
-
-Mehrere Disziplinarmassnahmen können miteinander verbunden werden. Der
-Verkehr mit der Aussenwelt wird nur beschränkt oder verboten, wenn der Disziplinarfehler bei Ausübung dieses Rechts begangen wurde.
-3
-
 Art. 48bis*
 
-2. Arrest
+Arrest und Unterbringung in einer besonderen Zelle*
 
-Bei schweren oder wiederholten Disziplinarfehlern kann der Insasse in den Arrest in einer besonderen Zelle eingewiesen werden. Die Zelle darf nur für das Spazieren verlassen werden. Die ärztliche und soziale Betreuung sind gewährleistet.
+Arrest kann bei schweren oder wiederholten Disziplinarfehlern angeordnet werden.*
 1
 
-Der Insasse bleibt von Arbeit, Freizeitmöglichkeiten, Veranstaltungen, Einkauf
-und Aussenkontakten ausgeschlossen. Vorbehalten bleibt der Verkehr mit Behörden und dem Rechtsvertreter.
+Der Arrest und die besondere Sicherungsmassnahme nach Art. 64b Abs. 2 Bst. e
+des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 20107 werden in einer besonderen Zelle mit reduzierter Ausstattung vollzogen. Der Gefangene bleibt von Arbeit, Freizeitmöglichkeiten, Veranstaltungen, Einkauf und Aussenkontakten ausgeschlossen. Vorbehalten bleibt
+der Verkehr mit Behörden und dem Rechtsvertreter. Die ärztliche und soziale
+Betreuung sind gewährleistet.*
 2
 
-Besteht in der Vollzugseinrichtung keine Möglichkeit für den Vollzug des Arrests,
-kann der Insasse von der einweisenden Stelle auf Antrag der Leitung in eine andere
-Vollzugseinrichtung versetzt werden. In dringenden Fällen kann die Disziplinarbehörde die Versetzung anordnen. Die einweisende Stelle wird so bald als möglich
-orientiert.
+Die besondere Zelle kann mit einer Anlage visuell überwacht werden. Die
+Überwachung muss erkennbar sein. Der Gefangene wird über die Überwachung
+informiert. Seine Intimsphäre wird angemessen geschützt.*
+2bis
+
+Besteht in der Vollzugseinrichtung keine Möglichkeit für den Vollzug des Arrests
+oder der besonderen Sicherungsmassnahme, kann der Gefangene von der einweisenden Stelle auf Antrag der Leitung in eine andere Vollzugseinrichtung versetzt
+werden. In dringenden Fällen kann die Leitung der Vollzugseinrichtung die Versetzung anordnen. Die einweisende Stelle wird so bald als möglich orientiert.*
 3
 
 Art. 48ter*
-
-3. Leichter Fall und bedingter Vollzug
-
-In leichten Fällen kann von Disziplinarmassnahmen abgesehen werden, wenn der
-Disziplinarfehler auf andere Weise erledigt werden kann. Das Disziplinarverfahren
-wird schriftlich eingestellt und allfällige Vereinbarungen mit dem Insassen werden
-festgehalten.
 1
+
+Nichtbewährung bei bedingtem Vollzug*
+
+…*
+
+Begeht der Gefangene während der Probezeit nach Art. 64c Abs. 4 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom
+3. August 20108 einen neuen Disziplinarfehler oder hält er besondere Vereinbarungen nicht ein, wird die Disziplinarmassnahme vollzogen.*
+2
+
+In leichten Fällen kann der Gefangene verwarnt und die Probezeit höchstens um
+die Hälfte der ursprünglichen Dauer verlängert werden.*
+3
+
+Art. 49*
+
+…
+
+Art. 49bis*
+
+Verfahren
+a) allgemein*
+
+Richtet sich der Disziplinarfehler oder die Gefährdung gegen die Person, der die
+Verfügungsgewalt zukommt, tritt diese in den Ausstand.*
+1
+
+7
+8
+
+sGS 962.1.
+sGS 962.1.
 
 17
 
 962.14
-Wenn das bisherige Verhalten des Insassen es rechtfertigt, kann der Vollzug der
-Disziplinarmassnahme unter Ansetzung einer Probezeit bis zu drei Monaten bedingt aufgeschoben werden. Begeht der Insasse während der Probezeit einen
-neuen Disziplinarfehler oder hält er besondere Vereinbarungen nicht ein, wird die
-Disziplinarmassnahme vollzogen.
-2
-
-Art. 49*
-
-Disziplinarbehörde
-
-Die Disziplinargewalt üben aus:
-a) der Leiter im Regionalgefängnis Altstätten;
-b) das Polizeikommando in den übrigen Gefängnissen;
-c) das Migrationsamt bei Gefangenen in ausländerrechtlicher Haft;
-d) der Direktor in der Strafanstalt Saxerriet und im Massnahmenzentrum Bitzi;
-e) der Heimleiter im Jugendheim Platanenhof.
-1
-
-Die Disziplinarbefugnis kann in den Anstaltsvorschriften an Leiter von
-Dienstzweigen delegiert werden.
+Die Mitarbeiter melden Disziplinarfehler und Feststellungen, die auf eine Gefährdung der Sicherheit und Ordnung hinweisen.*
 2
 
 3
 
-Der Gefangenenbetreuer oder der Anstaltsmitarbeiter melden Disziplinarfehler.
-
-Art. 49bis*
-
-Disziplinarverfahren
-a) allgemein
-
-Richtet sich der Disziplinarfehler gegen den Inhaber der Disziplinargewalt, tritt er
-in den Ausstand.
-1
-
-2
-
-Der Inhaber der Disziplinargewalt sorgt für die Abklärung des Sachverhalts.
-
-Der Insasse erhält vor Erlass der Disziplinarverfügung Gelegenheit zur Stellungnahme.
-3
+…*
 
 Art. 49ter*
 
-b) Vorsorgliche Massnahmen und Sicherstellung
+b) vorsorgliche Massnahmen und Sicherstellung*
 
-Der Inhaber der Disziplinargewalt kann zur Sicherung der Ordnung in der Vollzugseinrichtung vorsorgliche Massnahmen treffen. Diese dauern längstens bis zum
-Erlass des Disziplinarentscheids.
+Der Inhaber der Disziplinargewalt oder die Leitungsperson, die Pikettdienst leistet, kann zur Sicherung der Ordnung in der Vollzugseinrichtung vorsorgliche
+Massnahmen treffen. Diese dauern längstens bis zum Erlass des Disziplinarentscheids.*
 1
 
-Gegenstände, die bei der Begehung von Disziplinarverstössen verwendet wurden,
-werden sichergestellt. Sie werden dem Eigentümer zurückgegeben, wenn keine Gefahr von ihnen ausgeht. Kann das Eigentum nicht festgestellt werden oder gefährden die Gegenstände die Sicherheit und Ordnung, werden sie verwertet oder vernichtet. Ein Verwertungserlös fliesst der Unterstützungskasse zu.
+Gegenstände, von denen eine Gefahr ausgeht oder die bei der Begehung von
+Disziplinarverstössen verwendet wurden, werden sichergestellt. Sie werden dem
+Eigentümer nach Abschluss des Verfahrens zurückgegeben. Kann das Eigentum
+nicht festgestellt werden oder gefährden die Gegenstände die Sicherheit und Ordnung weiter, werden sie verwertet oder vernichtet. Ein Verwertungserlös fliesst der
+Unterstützungskasse zu.*
 2
 
-18
-
-962.14
 Art. 50
 
-Disziplinarverfügung
+c) Verfügung*
 
-Die Disziplinarverfügung wird unverzüglich nach Abschluss der Untersuchung
-aufgrund einer umfassenden Würdigung erlassen, insbesondere der objektiven
-Schwere des Disziplinarfehlers, des bisherigen Verhaltens während des Freiheitsentzugs und der Beweggründe.
+Die Beteiligung an einem Disziplinarfehler, namentlich die Anstiftung oder Aufwiegelung dazu, und der Versuch werden gleich geahndet wie der Disziplinarfehler selbst.*
 1
 
-Die Disziplinarmassnahme soll zum begangenen Disziplinarfehler in Beziehung
+Eine Disziplinarmassnahme soll zum begangenen Disziplinarfehler in Beziehung
 stehen und geeignet sein, künftige Verstösse gegen die Gefängnis-, Anstalts- oder
-Heimordnung zu verhindern. Kollektive Disziplinarmassnahmen sind nicht zulässig.
+Heimordnung zu verhindern. Kollektive Disziplinarmassnahmen sind nicht zulässig.*
 2
 
-Die Disziplinarverfügung wird dem Insassen mit kurzer Begründung und
+Der Verkehr mit der Aussenwelt wird nur beschränkt oder verboten, wenn der
+Disziplinarfehler in Ausübung dieses Rechts begangen wurde.*
+2bis
+
+Die Disziplinarverfügung wird dem Gefangenen mit kurzer Begründung und
 Rechtsmittelbelehrung schriftlich gegen Empfangsbescheinigung ausgehändigt
-und wenn nötig erläutert. Bei zeitlicher Dringlichkeit wird die Verfügung mündlich eröffnet und so bald als möglich schriftlich bestätigt. Die einweisende Stelle erhält eine Abschrift der Verfügung.
+und wenn nötig erläutert. Bei zeitlicher Dringlichkeit wird die Verfügung mündlich eröffnet und so bald als möglich schriftlich bestätigt. Die einweisende Stelle erhält eine Abschrift der Verfügung.*
 3
 
 Art. 50bis*
 
 Verjährung
 
-Die Verfolgung eines Disziplinarfehlers verjährt sechs Monate nach der Begehung. Die Verjährung ruht während einer Entweichung. Ist vor Ablauf der Verjährung eine Disziplinarverfügung erlassen worden, tritt die Verjährung nicht mehr
-ein.
+Die Verfolgung eines Disziplinarfehlers verjährt sechs Monate nach der Begehung. Die Verjährung ruht während einer Entweichung. Ist vor Ablauf der Verjährung eine Disziplinarverfügung erlassen worden, tritt die Verjährung nicht
+mehr ein.
 1
 
+18
+
+962.14
 Eine Disziplinarmassnahme verjährt sechs Monate nach Vollstreckbarkeit der
 Disziplinarverfügung.
 2
@@ -1058,7 +1066,7 @@ Disziplinarverfügung.
 Vierter Teil: Schlussbestimmungen
 Art. 51
 
-5
+9
 
 Art. 52
 
@@ -1066,20 +1074,19 @@ Aufhebung bisherigen Rechts
 
 1
 
-(4.)
-
-Die Gefängnisverordnung vom 7. November 19956 wird aufgehoben.
+Die Gefängnisverordnung vom 7. November 199510 wird aufgehoben.
 
 Art. 53
+1
+
+(4.)
 
 Vollzugsbeginn
 
-1
-
 Diese Verordnung wird ab 1. Juli 2000 angewendet.
 
-5
-6
+9
+10
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 sGS 962.14.
@@ -1093,6 +1100,8 @@ Bestimmung
 Erlass
 Art. 1
 Art. 2
+Art. 2, Abs. 1, a)
+Art. 2, Abs. 2
 Art. 3
 Art. 3
 Art. 4
@@ -1100,35 +1109,34 @@ Art. 5
 Art. 6
 Art. 7
 Art. 8
+Art. 8, Abs. 1, a)
+Art. 8, Abs. 2
 Art. 9
 Art. 11
+Art. 11, Abs. 1, gbis)
+Art. 11, Abs. 3
 Art. 12
 Art. 13
 Art. 14
+Art. 14, Abs. 2
 Art. 15
+Art. 15, Abs. 1
 Art. 16
 Art. 17
 Art. 18
+Art. 18, Abs. 1
+Art. 18, Abs. 2
+Art. 18, Abs. 3
+Art. 18, Abs. 3, a)
+Art. 18, Abs. 3, b)
+Art. 18, Abs. 3, c)
+Art. 18, Abs. 3, d)
+Art. 18, Abs. 3, e)
 Art. 18bis
+Art. 21, Abs. 1
+Art. 21, Abs. 1bis
+Art. 25bis
 Art. 28
-Art. 31bis
-Art. 34
-Art. 35
-Art. 36bis
-Art. 38
-Art. 39
-Art. 41
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 47bis
-Art. 48
-Art. 48bis
-Art. 48ter
 
 20
 
@@ -1152,9 +1160,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 eingefügt
@@ -1166,17 +1171,23 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 
 nGS-Fundstelle
 35–46
 37–34
 42–101
+2018-030
+2018-030
 42–33
 48–47
 48–47
@@ -1184,40 +1195,41 @@ nGS-Fundstelle
 42–101
 42–101
 46–46
+2018-030
+2018-030
 42–101
 42–101
+2018-030
+2018-030
 42–101
 46–60
 42–33
+2018-030
 46–46
+2018-030
 42–33
 46–46
 46–46
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
 46–46
+2018-030
+2018-030
+2018-030
 42–101
-46–46
-42–33
-46–46
-46–46
-42–33
-46–46
-46–46
-48–47
-42–33
-42–33
-42–33
-37–34
-42–33
-42–33
-42–33
-42–33
-42–33
-42–33
 
 Erlassdatum
 13.06.2000
 12.03.2002
 30.10.2007
+06.02.2018
+06.02.2018
 12.12.2006
 11.12.2012
 11.12.2012
@@ -1225,40 +1237,41 @@ Erlassdatum
 30.10.2007
 30.10.2007
 23.11.2010
+06.02.2018
+06.02.2018
 30.10.2007
 30.10.2007
+06.02.2018
+06.02.2018
 30.10.2007
 11.01.2011
 12.12.2006
+06.02.2018
 23.11.2010
+06.02.2018
 12.12.2006
 23.11.2010
 23.11.2010
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
 23.11.2010
+06.02.2018
+06.02.2018
+06.02.2018
 30.10.2007
-23.11.2010
-12.12.2006
-23.10.2010
-23.10.2010
-12.12.2006
-23.10.2010
-23.10.2010
-11.12.2012
-12.12.2006
-12.12.2006
-12.12.2006
-12.03.2002
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
 
 Vollzugsbeginn
 01.07.2000
 keine Angabe
 keine Angabe
+30.01.2018
+30.01.2018
 keine Angabe
 01.01.2013
 01.01.2013
@@ -1266,65 +1279,393 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+30.01.2018
+30.01.2018
+keine Angabe
+keine Angabe
+30.01.2018
+30.01.2018
 keine Angabe
 keine Angabe
 keine Angabe
+30.01.2018
+keine Angabe
+30.01.2018
 keine Angabe
 keine Angabe
 keine Angabe
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+30.01.2018
+30.01.2018
+30.01.2018
 keine Angabe
 
 962.14
 Bestimmung
-Art. 49
-Art. 49bis
-Art. 49ter
-Art. 50bis
+Art. 31bis
+Art. 33, Abs. 1
+Art. 33, Abs. 2
+Art. 34
+Art. 35
+Art. 35, Abs. 3
+Art. 36bis
+Art. 36ter
+Art. 37, Abs. 1
+Art. 37, Abs. 1, a)
+Art. 37, Abs. 1, b)
+Art. 38
+Art. 39
+Art. 41
+Art. 41
+Art. 41, Abs. 2
+Art. 42
+Art. 43
+Art. 44
+Art. 45
+Art. 45
+Art. 46
+Art. 46
+Art. 47
+Art. 47
+Art. 47, Abs. 1
+Art. 47, Abs. 1, a)
+Art. 47, Abs. 1, d)
+Art. 47, Abs. 1, e)
+Art. 47, Abs. 1bis
+Art. 47, Abs. 2
+Art. 47, Abs. 3
+Art. 47bis
+Art. 47bis
+Art. 48
+Art. 48
+Art. 48bis
+Art. 48bis
+Art. 48bis, Abs. 1
+Art. 48bis, Abs. 2
+Art. 48bis, Abs. 2bis
+Art. 48bis, Abs. 3
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
 
 nGS-Fundstelle
-46–60
+46–46
+2018-030
+2018-030
+42–33
+46–46
+2018-030
+46–46
+2018-030
+2018-030
+2018-030
+2018-030
+42–33
+46–46
+46–46
+48–47
+2018-030
 42–33
 42–33
 42–33
+37–34
+2018-030
+42–33
+2018-030
+42–33
+2018-030
 
 Erlassdatum
-11.01.2011
+23.11.2010
+06.02.2018
+06.02.2018
+12.12.2006
+23.10.2010
+06.02.2018
+23.10.2010
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+12.12.2006
+23.10.2010
+23.10.2010
+11.12.2012
+06.02.2018
 12.12.2006
 12.12.2006
 12.12.2006
+12.03.2002
+06.02.2018
+12.12.2006
+06.02.2018
+12.12.2006
+06.02.2018
 
 Vollzugsbeginn
 keine Angabe
+30.01.2018
+30.01.2018
 keine Angabe
 keine Angabe
+30.01.2018
+keine Angabe
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+30.01.2018
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+30.01.2018
+keine Angabe
+30.01.2018
+keine Angabe
+30.01.2018
+
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+42–33
+2018-030
+42–33
+2018-030
+42–33
+2018-030
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+12.12.2006
+06.02.2018
+12.12.2006
+06.02.2018
+12.12.2006
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+keine Angabe
+30.01.2018
+keine Angabe
+30.01.2018
+keine Angabe
+30.01.2018
+
+2018-030
+2018-030
+2018-030
+2018-030
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+21
+
+962.14
+Bestimmung
+Art. 48ter
+Art. 48ter
+Art. 48ter, Abs. 1
+Art. 48ter, Abs. 2
+Art. 48ter, Abs. 3
+Art. 49
+Art. 49
+Art. 49bis
+Art. 49bis
+Art. 49bis, Abs. 1
+Art. 49bis, Abs. 2
+Art. 49bis, Abs. 3
+Art. 49ter
+Art. 49ter
+Art. 49ter, Abs. 1
+Art. 49ter, Abs. 2
+Art. 50
+Art. 50, Abs. 1
+Art. 50, Abs. 2
+Art. 50, Abs. 2bis
+Art. 50, Abs. 3
+Art. 50bis
+
+Änderungstyp
+eingefügt
+Artikeltitel geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+nGS-Fundstelle
+42–33
+2018-030
+
+Erlassdatum Vollzugsbeginn
+12.12.2006
+keine Angabe
+06.02.2018
+30.01.2018
+
+2018-030
+2018-030
+2018-030
+46–60
+2018-030
+42–33
+2018-030
+
+06.02.2018
+06.02.2018
+06.02.2018
+11.01.2011
+06.02.2018
+12.12.2006
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+keine Angabe
+30.01.2018
+keine Angabe
+30.01.2018
+
+2018-030
+2018-030
+2018-030
+42–33
+2018-030
+
+06.02.2018
+06.02.2018
+06.02.2018
+12.12.2006
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+keine Angabe
+30.01.2018
+
+2018-030
+2018-030
+2018-030
+
+06.02.2018
+06.02.2018
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+
+2018-030
+2018-030
+2018-030
+2018-030
+42–33
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+12.12.2006
+
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
 keine Angabe
 
 Änderungstyp
@@ -1342,26 +1683,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 35–46
@@ -1378,26 +1699,6 @@ nGS-Fundstelle
 42–33
 42–33
 42–33
-42–33
-42–33
-42–33
-42–33
-42–33
-42–33
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-46–46
-46–46
-46–46
-46–46
-46–46
-46–46
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1415,49 +1716,11 @@ Erlassdatum
 12.12.2006
 12.12.2006
 12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-23.10.2010
-23.10.2010
-23.10.2010
-23.10.2010
-23.11.2010
-23.11.2010
+
+22
 
 Vollzugsbeginn
 01.07.2000
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1487,6 +1750,99 @@ Art. 44
 Art. 46
 Art. 47
 Art. 47bis
+
+962.14
+Erlassdatum
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+23.10.2010
+23.10.2010
+23.10.2010
+23.10.2010
+23.11.2010
+23.11.2010
+23.11.2010
+23.11.2010
+23.11.2010
+23.11.2010
+11.01.2011
+11.01.2011
+11.12.2012
+11.12.2012
+11.12.2012
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2013
+01.01.2013
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+Bestimmung
 Art. 48
 Art. 48bis
 Art. 48ter
@@ -1507,35 +1863,6 @@ Art. 39
 Art. 41
 Art. 8
 Art. 15
-
-21
-
-962.14
-Erlassdatum
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-11.01.2011
-11.01.2011
-11.12.2012
-11.12.2012
-11.12.2012
-
-22
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-
-Bestimmung
 Art. 17
 Art. 18
 Art. 18bis
@@ -1545,25 +1872,385 @@ Art. 49
 Art. 3
 Art. 4
 Art. 41
+Art. 2, Abs. 1, a)
+Art. 2, Abs. 2
+Art. 8, Abs. 1, a)
+Art. 8, Abs. 2
+Art. 11, Abs. 1, gbis)
+Art. 11, Abs. 3
+Art. 14, Abs. 2
+Art. 15, Abs. 1
+Art. 18, Abs. 1
+Art. 18, Abs. 2
+Art. 18, Abs. 3
+Art. 18, Abs. 3, a)
+Art. 18, Abs. 3, b)
+Art. 18, Abs. 3, c)
+
+Änderungstyp
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+42–33
+42–33
+42–33
+42–33
+42–33
+42–33
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+46–46
+46–46
+46–46
+46–46
+46–46
+46–46
+46–46
+46–46
+46–46
+46–46
+46–60
+46–60
+48–47
+48–47
+48–47
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+
+23
+
+962.14
+Erlassdatum
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+Vollzugsbeginn
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+Bestimmung
+Art. 18, Abs. 3, d)
+Art. 18, Abs. 3, e)
+Art. 21, Abs. 1
+Art. 21, Abs. 1bis
+Art. 25bis
+Art. 33, Abs. 1
+Art. 33, Abs. 2
+Art. 35, Abs. 3
+Art. 36ter
+Art. 37, Abs. 1
+Art. 37, Abs. 1, a)
+Art. 37, Abs. 1, b)
+Art. 41, Abs. 2
+Art. 45
+Art. 46
+Art. 47
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+Art. 47, Abs. 1
+Art. 47, Abs. 1, a)
+Art. 47, Abs. 1, d)
+Art. 47, Abs. 1, e)
+Art. 47, Abs. 1bis
+Art. 47, Abs. 2
+Art. 47, Abs. 3
+Art. 47bis
+Art. 48
+Art. 48bis
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+Art. 48bis, Abs. 1
+Art. 48bis, Abs. 2
+Art. 48bis, Abs. 2bis
+Art. 48bis, Abs. 3
+Art. 48ter
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+Art. 48ter, Abs. 1
+Art. 48ter, Abs. 2
+Art. 48ter, Abs. 3
+Art. 49
+Art. 49bis
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+Art. 49bis, Abs. 1
+Art. 49bis, Abs. 2
+Art. 49bis, Abs. 3
+Art. 49ter
+
+24
+
+Änderungstyp
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+
+nGS-Fundstelle
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+
+962.14
+Erlassdatum
+06.02.2018
+06.02.2018
+06.02.2018
+
+Vollzugsbeginn
+30.01.2018
+30.01.2018
+30.01.2018
+
+Bestimmung
+Art. 49ter, Abs. 1
+Art. 49ter, Abs. 2
+Art. 50
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+Art. 50, Abs. 1
+Art. 50, Abs. 2
+Art. 50, Abs. 2bis
+Art. 50, Abs. 3
 
 Änderungstyp
 geändert
 geändert
+Artikeltitel geändert
+geändert
+geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
-46–46
-46–46
-46–46
-46–46
-46–60
-46–60
-48–47
-48–47
-48–47
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+2018-030
+
+25
