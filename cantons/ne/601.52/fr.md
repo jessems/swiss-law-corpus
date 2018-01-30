@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.52"
 title: "Arrêté désignant les entités sur lesquelles l’activité du CCF peut s’exercer, au sens de l’article 12 LCCF"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/64802/fr"
+version: "2018-01-31"
+source: "https://www.lexfind.ch/tolv/226141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12491"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ désignant les entités sur lesquelles l’activité du CCF peut
 s’exercer, au sens de l’article 12 LCCF
 
 État au
-er
-1 avril 2017
+31 janvier 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur le contrôle des finances (LCCF), du 3 octobre 20061) ;
@@ -41,16 +40,18 @@ sont les suivants :
 Structures et
 personnes privées
 
-Art. 2 Les structures et les personnes privées bénéficiant de subventions
+Art. 22) Les structures et les personnes privées bénéficiant de subventions
 cantonales sur lesquelles l’activité du CCF peut s’exercer en vertu de l'article
 12, alinéa 2, lettre c LCCF sont les suivantes :
-– Latitude 21, Fédération neuchâteloise de coopération au développement.
+– Latitude 21, Fédération neuchâteloise de coopération au développement ;
+– Association « Structure porteuse de la Communauté de référence Dossier
+électronique du patient Neuchâtel ».
 
 Organismes
 intercantonaux et
 interrégionaux
 
-Art. 3 Les organismes intercantonaux et interrégionaux sur lesquels l’activité
+Art. 33) Les organismes intercantonaux et interrégionaux sur lesquels l’activité
 du CCF peut s’exercer en vertu de l'article 12, alinéa 2, lettre f LCCF sont les
 suivants :
 – Glossaire des patois de la Suisse romande ;
@@ -58,27 +59,26 @@ suivants :
 – Conférence latine des affaires sanitaires et sociales ;
 – Conférence intercantonale de l'Instruction publique de la Suisse romande et
 du Tessin ;
-– Arcjurassien.ch.
+– Arcjurassien.ch ;
+– Centre interrégional de formation de police.
 
 Abrogation
 
-Art. 4 Les arrêtés2) suivants sont abrogés :
-– Arrêté désignant les entités soumises au contrôle du CCF au sens de
-l’article 12 LCCF, du 20 décembre 2006 ;
-– Arrêté autorisant le CCF à fonctionner comme organe de révision de la
-Commission LoRo-Sport NE, du 23 novembre 2016 ;
+Art. 4 Les arrêtés4) suivants sont abrogés :
 
-o
-
-FO 2017 N 26
-1)
-RSN 601.3
-2)
-Non publiés au RSN
+FO 2017 No 26
+1) RSN 601.3
+2) Teneur selon A du 22 janvier 2018 (FO 2018 N° 4) avec effet au 31 janvier 2018
+3) Teneur selon A du 22 janvier 2018 (FO 2018 N° 4) avec effet au 31 janvier 2018
+4) Non publiés au RSN
 
 1
 
 601.52
+– Arrêté désignant les entités soumises au contrôle du CCF au sens de
+l’article 12 LCCF, du 20 décembre 2006 ;
+– Arrêté autorisant le CCF à fonctionner comme organe de révision de la
+Commission LoRo-Sport NE, du 23 novembre 2016 ;
 – Arrêté désignant l’organe de révision du SCAN pour les années 2017 et
 2018, du 23 janvier 2017 ;
 – Arrêté autorisant le CCF à fonctionner comme organe de révision de
