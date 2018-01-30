@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2017-10-21"
-source: "https://www.lexfind.ch/tolv/172985/fr"
+version: "2018-01-31"
+source: "https://www.lexfind.ch/tolv/172986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -591,7 +591,10 @@ Céligny
 
 Pregny-Chambésy
 
-Chêne-Bougeries Presinge
+Chêne-Bougeries
+
+Presinge
+
 Chêne-Bourg
 
 Puplinge
@@ -604,7 +607,10 @@ Collex-Bossy
 
 Satigny
 
-Collonge-Bellerive Soral
+Collonge-Bellerive
+
+Soral
+
 Cologny
 
 Thônex
@@ -631,41 +637,41 @@ Veyrier
 
 Grand-Saconnex
 
-ANNEXE 5(27)
+ANNEXE 5(28)
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1. Initiative populaire constitutionnelle cantonale
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2016 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2017 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-256 586
+261 353
 
 3%
 
-7 697
+7 840
 
 2. Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2016 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2017 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-256 586
+261 353
 
 2%
 
-5 131
+5 227
 
 3. Référendum cantonal
 (art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2016 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2017 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-256 586
+261 353
 
 2%
 
-5 131
+5 227
 
 4. Initiative populaire communale ou référendum communal
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2016 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont
+Le nombre des électrices et électeurs au 31 décembre 2017 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont
 les suivants :
 Communes
 
@@ -677,7 +683,7 @@ Nombre de signatures
 
 Aire-la-Ville
 
-819
+824
 
 16%
 
@@ -685,15 +691,15 @@ Aire-la-Ville
 
 Anières
 
-1 556
+1 567
 
 16%
 
-248
+250
 
 Avully
 
-1 301
+1 305
 
 16%
 
@@ -701,301 +707,13 @@ Avully
 
 Avusy
 
-1 061
+1 068
 
 16%
 
-169
+170
 
 Bardonnex
-
-1 648
-
-16%
-
-263
-
-Bellevue
-
-1 952
-
-16%
-
-312
-
-Bernex
-
-7 298
-
-8%, mais au minimum 800
-
-800
-
-Carouge
-
-14 742
-
-8%, mais au minimum 800
-
-1 179
-
-Cartigny
-
-628
-
-16%
-
-100
-
-Céligny
-
-509
-
-16%
-
-81
-
-Chancy
-
-1 082
-
-16%
-
-173
-
-Chêne-Bougeries
-
-7 699
-
-8%, mais au minimum 800
-
-800
-
-Chêne-Bourg
-
-5 888
-
-8%, mais au minimum 800
-
-800
-
-Choulex
-
-790
-
-16%
-
-126
-
-Collex-Bossy
-
-1 033
-
-16%
-
-165
-
-Collonge-Bellerive
-
-5 536
-
-8%, mais au minimum 800
-
-800
-
-Cologny
-
-3 681
-
-16%
-
-588
-
-Confignon
-
-3 264
-
-16%
-
-522
-
-Corsier
-
-1 423
-
-16%
-
-227
-
-Dardagny
-
-1 218
-
-16%
-
-194
-
-Genève
-
-121 685
-
-4%, mais au minimum 2 400 et au maximum 3 200
-
-3 200
-
-Genthod
-
-1 713
-
-16%
-
-274
-
-Grand-Saconnex
-
-6 987
-
-8%, mais au minimum 800
-
-800
-
-Gy
-
-341
-
-16%
-
-54
-
-Hermance
-
-690
-
-16%
-
-110
-
-Jussy
-
-924
-
-16%
-
-147
-
-Laconnex
-
-506
-
-16%
-
-80
-
-Lancy
-
-21 687
-
-8%, mais au minimum 800
-
-1 734
-
-Meinier
-
-1 544
-
-16%
-
-247
-
-Meyrin
-
-14 851
-
-8%, mais au minimum 800
-
-1 188
-
-Onex
-
-13 211
-
-8%, mais au minimum 800
-
-1 056
-
-Perly-Certoux
-
-2 181
-
-16%
-
-348
-
-Plan-les-Ouates
-
-7 374
-
-8%, mais au minimum 800
-
-800
-
-Pregny-Chambésy
-
-1 920
-
-16%
-
-307
-
-Presinge
-
-469
-
-16%
-
-75
-
-Puplinge
-
-1 722
-
-16%
-
-275
-
-Russin
-
-402
-
-16%
-
-64
-
-Satigny
-
-2 703
-
-16%
-
-432
-
-Soral
-
-563
-
-16%
-
-90
-
-Thônex
-
-9 894
-
-8%, mais au minimum 800
-
-800
-
-Troinex
 
 1 627
 
@@ -1003,25 +721,313 @@ Troinex
 
 260
 
-Vandœuvres
+Bellevue
 
-1 744
+1 956
 
 16%
 
-279
+312
 
-Vernier
+Bernex
 
-23 440
+7 321
 
 8%, mais au minimum 800
 
-1 875
+800
+
+Carouge
+
+15 086
+
+8%, mais au minimum 800
+
+1 206
+
+Cartigny
+
+662
+
+16%
+
+105
+
+Céligny
+
+510
+
+16%
+
+81
+
+Chancy
+
+1 103
+
+16%
+
+176
+
+Chêne-Bougeries
+
+7 950
+
+8%, mais au minimum 800
+
+800
+
+Chêne-Bourg
+
+5 934
+
+8%, mais au minimum 800
+
+800
+
+Choulex
+
+827
+
+16%
+
+132
+
+Collex-Bossy
+
+1 053
+
+16%
+
+168
+
+Collonge-Bellerive
+
+5 555
+
+8%, mais au minimum 800
+
+800
+
+Cologny
+
+3 704
+
+16%
+
+592
+
+Confignon
+
+3 299
+
+16%
+
+527
+
+Corsier
+
+1 463
+
+16%
+
+234
+
+Dardagny
+
+1 285
+
+16%
+
+205
+
+Genève
+
+122 715
+
+4%, mais au minimum 2 400 et au maximum 3 200
+
+3 200
+
+Genthod
+
+1 759
+
+16%
+
+281
+
+Grand-Saconnex
+
+7 018
+
+8%, mais au minimum 800
+
+800
+
+Gy
+
+337
+
+16%
+
+53
+
+Hermance
+
+706
+
+16%
+
+112
+
+Jussy
+
+938
+
+16%
+
+150
+
+Laconnex
+
+525
+
+16%
+
+84
+
+Lancy
+
+21 991
+
+8%, mais au minimum 800
+
+1 759
+
+Meinier
+
+1 526
+
+16%
+
+244
+
+Meyrin
+
+15 389
+
+8%, mais au minimum 800
+
+1 231
+
+Onex
+
+13 396
+
+8%, mais au minimum 800
+
+1 071
+
+Perly-Certoux
+
+2 216
+
+16%
+
+354
+
+Plan-les-Ouates
+
+7 534
+
+8%, mais au minimum 800
+
+800
+
+Pregny-Chambésy
+
+1 938
+
+16%
+
+310
+
+Presinge
+
+492
+
+16%
+
+78
+
+Puplinge
+
+1 770
+
+16%
+
+283
+
+Russin
+
+396
+
+16%
+
+63
+
+Satigny
+
+2 722
+
+16%
+
+435
+
+Soral
+
+605
+
+16%
+
+96
+
+Thônex
+
+9 983
+
+8%, mais au minimum 800
+
+800
+
+Troinex
+
+1 704
+
+16%
+
+272
+
+Vandœuvres
+
+1 735
+
+16%
+
+277
+
+Vernier
+
+23 555
+
+8%, mais au minimum 800
+
+1 884
 
 Versoix
 
-8 088
+8 207
 
 8%, mais au minimum 800
 
@@ -1029,7 +1035,7 @@ Versoix
 
 Veyrier
 
-7 888
+7 963
 
 8%, mais au minimum 800
 
@@ -1588,8 +1594,10 @@ R d’application de la loi sur l’exercice des droits politiques
 20.09.2017
 
 18.10.2017
+24.01.2018
 
 21.10.2017
+31.01.2018
 
 Modifications :
 1. n.t. : 8
@@ -1633,6 +1641,7 @@ a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d, 4D/2e, 18, 28
 n.t. : 4B/6, 4D, 4E/4, 9, 10 phr. 1, annexe 4;
 a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
 27. n.t. : annexe 5
+28. n.t. : annexe 5
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
