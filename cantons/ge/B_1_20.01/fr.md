@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 20.01"
 title: "Règlement concernant la retraite des conseillers d’Etat et du chancelier d’Etat"
 lang: "fr"
-version: "2017-08-05"
-source: "https://www.lexfind.ch/tolv/177211/fr"
+version: "2018-01-31"
+source: "https://www.lexfind.ch/tolv/177212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31580"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 Art. 1 Principe
 Sous la dénomination « caisse de prévoyance des conseillers d’Etat et du chancelier d’Etat » (ci-après : la caisse de prévoyance), il est constitué une corporation de droit public
 possédant la personnalité juridique et régie par les présents statuts.
-Art. 2 Siège et durée
-1 Le siège de la caisse de prévoyance est à Genève, à l’office du personnel de l’Etat.
+Art. 2 (3) Siège et durée
+1 Le siège de la caisse de prévoyance est dans le canton de Genève.
 2 Sa durée est indéterminée.
 Art. 3 But et bénéficiaires – Prestations
 1 La caisse de prévoyance a pour but d’assurer les conseillers d’Etat et le chancelier d’Etat contre les risques économiques de la vieillesse, de l’invalidité et de la mort, conformément
@@ -43,10 +43,13 @@ b) restructuration de la caisse;
 c) résiliation de conventions d’affiliation.
 3 Lors de la réalisation de l’une de ces conditions, les assurés sortants ne peuvent prétendre à aucune répartition de fortune libre, ni subir une éventuelle retenue proportionnelle du
 découvert sur leur prestation de sortie.
-Art. 5 Administration
-L’office du personnel de l’Etat assure l’administration de la caisse de prévoyance.
-Art. 6 Comptes
-La caisse de prévoyance tient à jour les comptes de vieillesse conformément aux dispositions de la loi fédérale. Aucun bilan actuariel ou comptable n’est établi.
+Art. 5 (3) Administration
+1 Le comité de la caisse de prévoyance (ci-après : comité) est valablement constitué d'un conseiller d'Etat en exercice, désigné par le Conseil d'Etat, et d'un magistrat de la Cour des
+comptes en exercice, désigné par la Cour des comptes. Chacun préside alternativement le comité pour une année civile.
+2 Le comité exerce les compétences qui lui sont confiées par l'article 51a de la loi fédérale.
+3 Le comité est convoqué dans un délai minimum de 15 jours sauf cas d'urgence.
+Art. 6 (3) Comptes
+La caisse de prévoyance tient à jour les comptes de vieillesse conformément aux dispositions de la loi fédérale.
 Art. 7 (2) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1985.
 
@@ -68,10 +71,13 @@ Entrée en vigueur
 
 22.07.2009
 26.07.2017
+24.01.2018
 
 30.07.2009
 05.08.2017
+31.01.2018
 
 Modifications :
 1. n. : 4A
 2. a. : 7 ( d. : 8 >> 7)
+3. n.t. : 2, 5, 6
