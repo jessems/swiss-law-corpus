@@ -3,223 +3,82 @@ jurisdiction: "NE"
 number: "461.102"
 title: "Arrêté concernant la protection des escargots"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53959/fr"
+version: "2018-01-31"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.102.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10147"
-format: "pdf"
+format: "portal-html"
 ---
 
-461.102
-16
-février
-1968
+31 janvier 2018
 
 Arrêté
+
 concernant la protection des escargots
 
-Etat au
-er
-1 août 2013
+[^1]
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi cantonale sur la protection de la faune et de la flore, du 24 février
-19641);
-sur la proposition du conseiller d'Etat, chef du département de Police,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-1. permis
-a) principe
+vu l’article 13, alinéa 2, lettre *d* de la loi sur la faune sauvage, du 7 février 1995[^2] ;
 
-Article premier 1Nul ne peut ramasser des escargots vivant sur territoire
-neuchâtelois sans être au bénéfice d'un permis.
-2
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l’environnement,
 
-Le permis est valable pour une année civile.
+arrête :
 
-3
+###### Article premier Autorisation – a) principe
 
-Il est personnel et incessible.
+La capture d’escargots sur le territoire neuchâtelois est soumise à autorisation.
 
-b) conditions pour
-l'obtention du
-permis
+###### Art. 2 b) validité
 
-Art. 2
+L’autorisation est valable pour une année civile. Elle est personnelle et intransmissible.
 
-1
+###### Art. 3 c) délivrance et prix
 
-Ne peuvent obtenir de permis:
+L’autorisation est délivrée par le service de la faune, des forêts et de la nature (ci-après : le service), sur la base d’une demande écrite et contre le paiement d’un émolument de 60 francs.
 
-a) les personnes privées des droits civiques par un jugement pénal;
-b) les personnes qui, pendant les trois années précédant la date à laquelle la
-demande est présentée, ont été condamnées pour infraction intentionnelle à
-la législation sur la protection de la faune et de la flore, ou plus d'une fois à
-une amende de cinquante francs au moins pour infraction par négligence à
-cette législation;
-c) les personnes qui, pendant les trois années précédant la date à laquelle la
-demande est présentée, ont été condamnées pour dommage à la propriété
-foncière dans l'exercice de la chasse, de la pêche ou d'une activité
-analogue;
-d) les personnes débitrices de l'Etat ou d'une commune neuchâteloise pour
-impôts arriérés, amendes, frais de justice ou autres créances de droit
-public.
-2
+###### Art. 4 d) port de l’autorisation et d’un anneau
 
-Lorsque le requérant est l'objet d'une poursuite pénale pour infraction
-intentionnelle à la législation sur la protection de la faune et de la flore, la
-décision sur l'octroi du permis est différée jusqu'au prononcé de l'autorité
-administrative ou judiciaire compétente.
-c) délivrance du
-permis
+<sup>1</sup> Toute personne s’adonnant à la capture d’escargots est tenue de porter sur elle et de présenter sur réquisition des agents de la police de la faune :
 
-Art. 32)
+- a) son autorisation ;
+- b) un anneau métallique de diamètre intérieur de 35 mm servant à mesurer les escargots.
 
-1
+<sup>2</sup> L’anneau est remis par le service contre le paiement d’un émolument de deux francs.
 
-Le permis est délivré:
+###### Art. 5 Conditions de capture
 
-a) par le chef de brigade compétent si le requérant est domicilié dans le
-canton;
-b) par le chef de brigade auquel le requérant s'adresse, si ce dernier est
-domicilié hors du canton.
-RLN IV 26
-1)
-RSN 461.10; actuellement L du 22 juin 1994
-2)
-Teneur selon A du 8 octobre 1990 (RLN XV 184) et A du 10 décembre 1990
+Les escargots doivent être mesurés au moyen de l’anneau mentionné ci-dessus. Les individus dont la coquille passe à travers cet anneau sont protégés et ne peuvent être capturés.
 
-1
+###### Art. 6 Retrait de l’autorisation
 
-461.102
-2
+<sup>1</sup> L’autorisation est retirée si son titulaire s’adonne à la capture d’escargots sans porter sur lui ce document et l’anneau mentionné ci-dessus et/ou s’il ne respecte pas les conditions de capture.
 
-Le permis est signé par son titulaire et doit être accompagné d'une pièce
-d'identité munie d'une photographie récente de l'intéressé.
-3
+<sup>2</sup> Dans les cas de peu de gravité, le retrait de l'autorisation peut être remplacé par un avertissement.
 
-Chaque titulaire de permis reçoit un exemplaire du présent arrêté.
+###### Art. 7 Dérogations
 
-d) prix
+Le service peut déroger aux dispositions du présent arrêté pour des motifs scientifiques ou pour les besoins de l’enseignement.
 
-Art. 43)
+###### Art. 8 Modification du droit en vigueur
 
-1
+Le règlement d’exécution de la loi sur la faune sauvage (RLFS), du 7 novembre 1996[^3], est complété comme suit :
 
-Le prix du permis est de 60 francs.
+> Art. 15a
 
-2
+> La capture des escargots est régie par un arrêté spécifique.
 
-Il est doublé pour les personnes qui n'ont pas leur domicile civil dans le
-canton au moment où la demande de permis est présentée.
-e) retrait
+###### Art. 9 Abrogation
 
-Art. 54) 1Le permis est immédiatement retiré par le service de la faune, des
-forêts et de la nature (ci-après: le service), lorsqu’un fait excluant son octroi se
-produit ou parvient après-coup à la connaissance des personnes chargées de
-son exécution, au sens de l’article 10, alinéa 1, du présent arrêté.
-2
+L’arrêté concernant la protection des escargots, du 16 février 1968[^4], est abrogé.
 
-Il peut être retiré aux personnes qui sont l'objet d'une poursuite pénale pour
-infraction intentionnelle à la législation sur la protection de la faune et de la
-flore ou pour dommage à la propriété foncière dans l'exercice de la chasse, de
-la pêche ou d'une activité analogue, cela jusqu'à la clôture de la procédure.
-f) ramassage
-interdit
+###### Art. 10 Entrée en vigueur et publication
 
-Art. 6 En cas de retrait d'un permis ou d'impossibilité de pratiquer le
-ramassage des escargots pour une raison quelconque, même par suite d'une
-interdiction officielle, l'Etat n'est tenu ni de verser une indemnité ni de
-rembourser tout ou partie du prix.
+<sup>1</sup> Le présent arrêté entre en vigueur à la date de sa signature par le Conseil d’État.
 
-g) port du permis
-et d'un anneau
-métallique
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la législation neuchâteloise.
 
-Art. 7 1Chaque titulaire de permis est tenu de porter sur lui et de présenter
-sur réquisition des agents chargés de l'application du présent arrêté:
-a) son permis;
-b) un anneau métallique de 35 mm de diamètre intérieur.
-2
-
-Les services chargé de délivrer le permis remettent un anneau aux
-ramasseurs qui le désirent, moyennant versement d'un émolument de deux
-francs.
-3
-
-L'article 4, alinéa 3, est applicable.
-
-h) escargots
-protégés
-
-Art. 8 1Tout escargot dont la coquille passe à travers l'anneau métallique
-prévu à l'article 7 doit être laissé sur place, sans avoir été mutilé.
-2
-
-Toute personne se trouvant en possession d'escargots dont la coquille passe
-à travers ledit anneau métallique est réputée avoir contrevenu aux dispositions
-du présent arrêté, à moins qu'elle puisse établir qu'il s'agit d'animaux élevés ou
-importés sur territoire neuchâtelois.
-2. Dérogations
-
-Art. 95) Dans un but scientifique ou pour les besoins de l'enseignement, le
-Département de développement territorial et de l'environnement (ci-après: le
-département) peut déroger aux dispositions du présent arrêté.
-
-3)
-4)
-
-5)
-
-2
-
-Teneur selon A du 7 mars 1983 (RLN IX 222) et A du 15 mars 1985 (RLN XI 15)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N°
-52)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-
-461.102
-3. Exécution
-
-Art. 10 1Les agents de la police neuchâteloise, les chefs des sections du
-service, les gardes-faune permanents et auxiliaires, les collaborateurs
-scientifiques du service, ainsi que les ingénieurs forestiers d'arrondissement et
-les forestiers de cantonnement sont chargés de l’application du présent arrêté.
-2
-
-Ils sont tenus de prendre toutes mesures utiles pour établir les faits constitutifs
-d'un délit, identifier les délinquants et les dénoncer par la voie de service au
-département et au ministère public.
-3
-
-Ils ont notamment le droit en tout temps et à toute heure:
-
-a) d'examiner le contenu des sacs, des gibecières, des sacoches et autres
-objets semblables, ainsi que celui des véhicules;
-b) de séquestrer les escargots qui ont donné lieu à une infraction aux
-dispositions du présent arrêté;
-c) de séquestrer le matériel et les véhicules qui ont servi à commettre une
-infraction aux dispositions du présent arrêté.
-4
-
-Le matériel et les véhicules séquestrés en vertu du présent article, lettre c, ne
-sont restitués qu'après le versement des sûretés fixées par le département en
-garantie de l'exécution du futur jugement, à défaut après l'exécution de la
-peine prononcée par le juge.
-4. Dispositions
-pénales
-
-Art. 11 Les dispositions générales du code pénal neuchâtelois et les
-dispositions pénales de l'article 3 de la loi concernant la protection de la faune
-et de la flore, du 24 février 19646), sont au surplus applicables.
-Art. 12 Le département est chargé de veiller à l'application du présent arrêté,
-qui entre immédiatement en vigueur, sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
-
-6)
-
-RSN 453.10
-
-3
+[^1]: FO 2018 No 5
+[^2]: RSN 922.10
+[^3]: RSN 922.101
+[^4]: RLN IV 26
