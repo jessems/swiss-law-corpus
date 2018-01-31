@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/59744/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/59747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 755
 Strassengesetz
 (StrG)
-vom 21. März 1995 (Stand 1. März 2017)
+vom 21. März 1995 (Stand 1. Februar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 12. April 1994 1,
@@ -386,14 +386,12 @@ Die Gemeinden können im Rahmen dieses Gesetzes weitere Bestimmungen in das Regl
 § 20 *
 
 Vorprüfung und Genehmigung von Strassenreglementen
-Die Strassenreglemente der Gemeinden sind dem zuständigen Departement zur Vorprüfung einzureichen.
+Die Strassenreglemente der Gemeinden können dem zuständigen Departement vor ihrem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig. *
 1
 
 2
 
-Nach ihrem Erlass durch die Stimmberechtigten oder das Gemeindeparlament sind sie
-dem Regierungsrat zur Genehmigung einzureichen. Die Verwaltungsgerichtsbeschwerde
-ist ausgeschlossen. *
+…*
 
 2 Benützung der Strasse
 § 21
@@ -424,15 +422,15 @@ Der gesteigerte Gemeingebrauch der Strasse bedarf der Bewilligung. Bewilligungsb
 Zuständig für die Erteilung der Bewilligung ist die Strassenverwaltungsbehörde. Bei
 Kantonsstrassen kann das zuständige Departement die Bewilligungskompetenz der
 Gemeinde delegieren. *
+3
+
+Die Bewilligungskompetenz kann an eine untergeordnete Stelle oder die Polizeiorgane
+delegiert werden.
 
 8
 
 Nr. 755
 
-3
-
-Die Bewilligungskompetenz kann an eine untergeordnete Stelle oder die Polizeiorgane
-delegiert werden.
 4
 
 Die Bewilligung wird erteilt, wenn keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Sie kann befristet und mit Auflagen und Bedingungen versehen
@@ -487,10 +485,6 @@ Gebühren für den gesteigerten Gemeingebrauch und die Sondernutzung
 Für den gesteigerten Gemeingebrauch und die Sondernutzung kann die Bewilligungsoder Konzessionsbehörde vom Berechtigten Gebühren erheben.
 1
 
-Nr. 755
-
-9
-
 2
 
 Für die Bemessung der Gebühr ist insbesondere auf folgende Kriterien abzustellen:
@@ -498,6 +492,11 @@ a.
 Nutzungsintensität,
 b.
 Nutzungsdauer,
+
+Nr. 755
+
+9
+
 c.
 wirtschaftlicher Vorteil für den Berechtigten.
 3
@@ -556,15 +555,13 @@ c.
 das Ausmass und die Dauer der Beanspruchung,
 d.
 der wirtschaftliche Sondervorteil für die Parkierenden und die allfälligen Nachteile für das Gemeinwesen.
+3
+Die Höhe der Gebühren, die Art der Erhebung und die Verwendung sind von der
+Gemeinde in einem Reglement festzulegen.
 
 10
 
 Nr. 755
-
-3
-
-Die Höhe der Gebühren, die Art der Erhebung und die Verwendung sind von der
-Gemeinde in einem Reglement festzulegen.
 
 § 28
 
@@ -614,10 +611,6 @@ die Umleitung zu dulden.
 Wird die durch die Umleitung beanspruchte Strasse beschädigt, hat derjenige den Schaden zu ersetzen, in dessen Interesse die Umleitung erfolgte. Er hat auch die durch die
 Umleitung entstehenden Mehrkosten zu tragen.
 
-Nr. 755
-
-11
-
 § 32
 
 Zufahrten und Zugänge
@@ -628,7 +621,10 @@ Strassenverwaltungsbehörde. Bei Kantonsstrassen kann das zuständige Departemen
 Bewilligungskompetenz der Gemeinde delegieren. *
 1
 
+Nr. 755
 2
+
+11
 
 Die Bewilligung ist zu erteilen, wenn die Verkehrssicherheit gewährleistet ist.
 
@@ -662,18 +658,15 @@ oder andersartigen Verkehr als bisher dienen soll.
 § 34
 1
 2
-3
 
 Begriffsbestimmung
 Als Strassenbau gelten Neubau und Änderung von Strassen.
 Der Strassenbau umfasst Planung, Projektierung und Ausführung.
 
+3
+
 Zu den Baukosten zählen alle Aufwendungen für Planung, Projektierung, Landerwerb,
 Bauarbeiten, Bauleitung, Vermarkung und Vermessung der Strasse.
-
-12
-
-Nr. 755
 
 § 35
 
@@ -682,6 +675,10 @@ Die Auswirkungen des Verkehrs sind insbesondere in Wohnquartieren gering zu halt
 Durch planerische, bauliche und gestalterische Massnahmen ist auf eine angepasste
 Fahrweise hinzuwirken.
 1
+
+12
+
+Nr. 755
 
 § 36
 
@@ -732,6 +729,10 @@ Strassen sind so auszugestalten, dass die Planungsziele des öffentlichen Person
 Bestehende Strassen sind den Bedürfnissen des öffentlichen Personenverkehrs anzupassen, soweit dies möglich und für die Erreichung der Planungsziele des öffentlichen
 Personenverkehrs erforderlich ist.
 4
+
+Zugunsten des öffentlichen Personenverkehrs sind flankierende Massnahmen zu treffen.
+
+4
 5
 
 SRL Nr. 709a
@@ -740,10 +741,6 @@ SRL Nr. 775
 Nr. 755
 
 13
-
-4
-
-Zugunsten des öffentlichen Personenverkehrs sind flankierende Massnahmen zu treffen.
 
 § 40
 
@@ -1950,13 +1947,10 @@ Zonenreglement oder in einem besonderen Reglement zu erlassen.
 
 2
 
-Die Gemeindevorschriften sind vor ihrem Erlass dem zuständigen Departement zur
-Vorprüfung einzureichen.
+Die Gemeindevorschriften können dem zuständigen Departement vor ihrem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig. *
 3
 
-Nach ihrem Erlass durch die Stimmberechtigten oder das Gemeindeparlament sind sie
-dem Regierungsrat zur Genehmigung einzureichen. Die Verwaltungsgerichtsbeschwerde
-ist ausgeschlossen. *
+…*
 
 § 97
 
@@ -1986,7 +1980,8 @@ gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. *
 
 2
 
-Im Übrigen können alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
+Im Übrigen können alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht
+angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 
 § 99 *
 
@@ -2242,6 +2237,8 @@ Erlass
 § 19 Abs. 1, d .
 § 19 Abs. 1, i.
 § 20
+§ 20 Abs. 1
+§ 20 Abs. 2
 § 20 Abs. 2
 § 22 Abs. 2
 § 23 Abs. 2
@@ -2279,8 +2276,6 @@ Erlass
 § 65 Abs. 5
 § 66
 § 66 Abs. 1
-§ 66 Abs. 2
-§ 66a
 
 Beschlussdatum
 21.03.1995
@@ -2304,7 +2299,9 @@ Beschlussdatum
 19.01.2004
 19.01.2004
 19.01.2004
+30.10.2017
 19.03.2007
+30.10.2017
 19.03.2007
 19.03.2007
 19.03.2007
@@ -2341,8 +2338,6 @@ Beschlussdatum
 19.03.2007
 19.01.2004
 19.03.2007
-19.03.2007
-19.01.2004
 
 Inkrafttreten
 01.01.1996
@@ -2366,7 +2361,9 @@ Inkrafttreten
 01.04.2004
 01.04.2004
 01.04.2004
+01.02.2018
 01.01.2008
+01.02.2018
 01.01.2008
 01.01.2008
 01.01.2008
@@ -2403,8 +2400,6 @@ Inkrafttreten
 01.01.2008
 01.04.2004
 01.01.2008
-01.01.2008
-01.04.2004
 
 Änderung
 Erstfassung
@@ -2430,6 +2425,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2465,8 +2462,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 Fundstelle G
 K 1995 949 | G 1995 207
@@ -2490,7 +2485,9 @@ G 2007 108
 G 2004 107
 G 2004 107
 G 2004 107
+G 2018-005
 G 2007 108
+G 2018-005
 G 2007 108
 G 2007 108
 G 2007 108
@@ -2527,11 +2524,11 @@ G 2007 108
 G 2007 108
 G 2004 107
 G 2007 108
-G 2007 108
-G 2004 107
 
 Nr. 755
 Element
+§ 66 Abs. 2
+§ 66a
 § 66a Abs. 2, a.
 § 66a Abs. 4
 Titel 4.2.1
@@ -2575,6 +2572,8 @@ Titel 4.2.4
 § 94 Abs. 1
 § 95 Abs. 3
 § 96
+§ 96 Abs. 2
+§ 96 Abs. 3
 § 96 Abs. 3
 § 98
 § 98 Abs. 1
@@ -2589,6 +2588,8 @@ Titel 4.2.4
 39
 Beschlussdatum
 19.03.2007
+19.01.2004
+19.03.2007
 19.03.2007
 19.01.2004
 19.01.2004
@@ -2631,7 +2632,9 @@ Beschlussdatum
 19.03.2007
 19.03.2007
 19.01.2004
+30.10.2017
 19.03.2007
+30.10.2017
 19.01.2004
 19.03.2007
 19.01.2004
@@ -2644,6 +2647,8 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.2008
+01.04.2004
+01.01.2008
 01.01.2008
 01.04.2004
 01.04.2004
@@ -2686,7 +2691,9 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.04.2004
+01.02.2018
 01.01.2008
+01.02.2018
 01.04.2004
 01.01.2008
 01.04.2004
@@ -2698,6 +2705,8 @@ Inkrafttreten
 01.01.2008
 
 Änderung
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2743,6 +2752,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2754,6 +2765,8 @@ geändert
 
 Fundstelle G
 G 2007 108
+G 2004 107
+G 2007 108
 G 2007 108
 G 2004 107
 G 2004 107
@@ -2796,7 +2809,9 @@ G 2007 108
 G 2007 108
 G 2007 108
 G 2004 107
+G 2018-005
 G 2007 108
+G 2018-005
 G 2004 107
 G 2007 108
 G 2004 107
@@ -3177,6 +3192,10 @@ Beschlussdatum
 03.11.2014
 12.12.2016
 12.12.2016
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
 
 41
 Inkrafttreten
@@ -3233,6 +3252,10 @@ Inkrafttreten
 01.06.2015
 01.03.2017
 01.03.2017
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 § 55 Abs. 4
@@ -3288,6 +3311,10 @@ Element
 § 103 Abs. 1
 § 83 Abs. 1, b.
 § 83 Abs. 1, d.
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 96 Abs. 2
+§ 96 Abs. 3
 
 Änderung
 geändert
@@ -3343,6 +3370,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 
 Fundstelle G
 G 2007 108
@@ -3398,3 +3429,7 @@ G 2013 490
 G 2015 1
 G 2017-027
 G 2017-027
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
