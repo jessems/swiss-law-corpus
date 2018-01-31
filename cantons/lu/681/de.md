@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/681/versions/2936/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/681/versions/3229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11591"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif und Kostenverordnung<br>für die Staatsverwaltung \*
 
-vom 28.05.1982 (Stand 01.01.2017)
+vom 28.05.1982 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -55,6 +55,7 @@ beschliesst:
 - 4. Rechtskraftbescheinigungen: Fr. 35.–
 - 5. Vermittlung von Erbbetreffnissen aus dem Ausland – vom Wert: 1 %, mindestens Fr. 50.–, höchstens Fr. 2500.–
 - 6. Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 55.– bis Fr. 275.–
+- 6<sup>bis</sup>. \* Vorprüfung von kommunalen Reglementen und Statuten von öffentlich-rechtlichen Genossenschaften des kantonalen Rechts, nach Zeitaufwand, pro Stunde: Fr. 55.– bis Fr. 275.–
 - 7. Versenden eines Telefax, je Seite: Fr. 2.30. Dazu kommt die Telekommunikations-Übertragungsgebühr.
 
 # 3 Staatsarchiv
@@ -164,6 +165,7 @@ G 1982 158
 | Titel 1 | 16.12.2003 | 01.01.2004 | geändert | G 2003 421 |
 | § 1 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
 | § 2 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
+| § 2 Abs. 1, 6<sup>bis</sup>. | 09.01.2018 | 01.02.2018 | eingefügt | G 2018-006 |
 | § 3 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
 | § 3 Abs. 1, 3. | 29.11.2016 | 01.01.2017 | geändert | G 2016-56 |
 | § 3 Abs. 1, 3., a. | 29.11.2016 | 01.01.2017 | eingefügt | G 2016-56 |
@@ -229,6 +231,7 @@ G 1982 158
 | 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 7. | eingefügt | G 2016-56 |
 | 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 8. | eingefügt | G 2016-56 |
 | 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 9. | eingefügt | G 2016-56 |
+| 09.01.2018 | 01.02.2018 | § 2 Abs. 1, 6<sup>bis</sup>. | eingefügt | G 2018-006 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 40
