@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "751.12"
 title: "Verordnung über Nutzungsentschädigungen und Gebühren für Bewilligungen nach dem Gesetz über die Gewässernutzung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/76544/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/185274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15314"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Gesetzessammlung des Kantons St.Gallen
 751.12
 
 Verordnung
-über Nutzungsentschädigungen und Gebühren für
-Bewilligungen nach dem Gesetz über die Gewässernutzung
-vom 2. Juli 1996 (Stand 1. Januar 2002)
+über Nutzungsentschädigungen und Gebühren für Bewilligungen
+nach dem Gesetz über die Gewässernutzung
+vom 2. Juli 1996 (Stand 1. Februar 2018)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -57,6 +57,7 @@ dem für die Öffentlichkeit entstehenden Nachteil.
 
 Er wird bemessen nach:
 a) dem kommerziellen Zweck einer Nutzung;
+b) der Grösse der Nutzungsanlagen;
 2
 
 1
@@ -69,13 +70,11 @@ nGS 31–90. Im Amtsblatt veröffentlicht am 29. Juli 1996, ABl 1996, 1701; in V
 nGS 34–14
 
 751.12
-b)
 c)
 d)
 e)
 f)
 
-der Grösse der Nutzungsanlagen;
 der Intensität der Nutzung;
 den Erstellungs- und Betriebskosten;
 den Auswirkungen der Nutzung auf die Umwelt;
@@ -92,8 +91,8 @@ Art. 4bis*
 
 Anpassung an die Teuerung
 
-Nach dieser Verordnung errechnete Nutzungsentschädigungen werden der Teuerung angepasst (Basis: Landesindex der Konsumentenpreise, Jahresdurchschnitt
-1996).
+Nach dieser Verordnung errechnete Nutzungsentschädigungen werden der
+Teuerung angepasst (Basis: Landesindex der Konsumentenpreise, Jahresdurchschnitt 1996).
 1
 
 II. Inanspruchnahme von Strand- oder Seeboden
@@ -221,9 +220,10 @@ e) für die Fortleitung von Quell- oder Grundwasser über die Kantonsgrenze:
 Fr. 100.– bis 5000.–
 f) für die Grundwasserabsenkung in Baugruben: Fr. 100.– bis 5000.–
 g) für Grosspumpversuche: Fr. 100.– bis 5000.–
-h) für die Änderung der Nutzungsart oder für den Umbau oder für die Erweiterung der Nutzungsanlagen: Fr. 300.– bis 5000.–
+h) für die Änderung der Nutzungsart oder für den Umbau oder für die Erweite rung der Nutzungsanlagen: Fr. 300.– bis 5000.–
 i) für das Betreten fremder Grundstücke für Projektierungsarbeiten und Sondierungen: Fr. 100.– bis 1000.–
 k) für Grab- oder Bohrarbeiten oder für Sprengungen an einer Heil- oder Mineralquelle oder in deren Nähe: Fr. 500.– bis 5000.–
+l)* für Bauten und Anlagen über, in oder unter Gewässern Fr. 150.– bis 5000.–
 1
 
 IV. Schlussbestimmungen
@@ -247,6 +247,7 @@ Art. 4bis
 Art. 5
 Art. 9
 Art. 11, Abs. 1, b)
+Art. 11, Abs. 1, l)
 
 Änderungstyp
 Grunderlass
@@ -254,6 +255,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 34–14
@@ -261,6 +263,7 @@ nGS-Fundstelle
 36–90
 32–23
 32–23
+2018-025
 
 Erlassdatum
 02.07.1996
@@ -268,6 +271,7 @@ Erlassdatum
 21.08.2001
 21.01.1997
 21.01.1997
+16.01.2018
 
 Vollzugsbeginn
 01.08.1996
@@ -275,6 +279,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.02.2018
 
 Änderungstyp
 Grunderlass
@@ -282,6 +287,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 
 nGS-Fundstelle
 34–14
@@ -289,6 +295,7 @@ nGS-Fundstelle
 32–23
 33–115
 36–90
+2018-025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -297,6 +304,7 @@ Erlassdatum
 21.01.1997
 03.11.1998
 21.08.2001
+16.01.2018
 
 Vollzugsbeginn
 01.08.1996
@@ -304,6 +312,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.02.2018
 
 Bestimmung
 Erlass
@@ -311,5 +320,6 @@ Art. 9
 Art. 11, Abs. 1, b)
 Art. 4bis
 Art. 5
+Art. 11, Abs. 1, l)
 
 5
