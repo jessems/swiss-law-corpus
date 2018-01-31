@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/134214/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/134215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "pdf"
 ---
@@ -28,10 +28,9 @@ Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
 der ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang International Business.
 § 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
 genden Modulen, werden in einem Anhang geregelt.
-§ 3. 1 Der Masterstudiengang wird als Vollzeitstudium angeboten. Studium und
+§ 3.5 1 Der Masterstudiengang wird als Vollzeitstudium angeboten. Studium und
 Umfang
-2 Die Regelstudiendauer beträgt drei Semester.
-3 Der Studiengang umfasst Studienleistungen von 90 Credits.
+2 Der Studiengang umfasst Studienleistungen von 90 Credits.
 § 4. An der ZHAW oder andernorts auf konsekutiver Master- Anrechnung
 ebene erworbene Credits werden während sechs Jahren ab dem Semes- von Credits
 ter ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet
@@ -39,10 +38,11 @@ ter ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet
 
 B. Zulassung zum Studium
 § 5. 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen Voraussetzungen
-werden zum Studium zugelassen:
-a. Bachelorabschluss in Business Administration von 180 Credits,
-b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
-1. 4. 17 - 96
+werden zum Studium zugelassen:5
+a. Bachelorabschluss in Business Administration von 180 Credits mit
+mindestens guten Leistungen,
+b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits mit mindestens guten Leistungen.
+1. 4. 18 - 100
 
 1
 
@@ -137,7 +137,9 @@ OS 71, 120; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 
 3 LS 414.252.3.
 4 Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
-1. 4. 17 - 96
+5 Fassung gemäss B vom 24. Oktober 2017 (OS 73, 58; ABl 2017-11-17). In Kraft
+seit 1. Februar 2018.
+1. 4. 18 - 100
 
 3
 
