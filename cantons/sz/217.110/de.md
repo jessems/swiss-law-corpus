@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "217.110"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83709/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/83715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16949"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Das vom Regierungsrat bezeichnete Departement ist zuständig für:
 Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich
 nach dem Justizgesetz und der Schweizerischen Zivilprozessordnung, soweit
 nichts anderes bestimmt ist.
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 1
 
@@ -78,7 +78,6 @@ November 1911);
 d) Bewilligung der Selbsthilfeveräusserung (namentlich Art. 93 Abs. 1, 204
 Abs. 3, 427 Abs. 3, 435, 444 Abs. 2, 445, 453 Abs. 1 OR);
 e) Ernennung von Sachverständigen (Art. 204 Abs. 2, 445 Abs. 1 OR);
-f) Ausweisung von Mietern und Pächtern;
 g) Kraftloserklärung von Wertpapieren (namentlich Art. 971, 977 Abs. 1, 1072
 OR; Art. 13 des Bundesgesetzes über den Versicherungsvertrag);
 h) Widerruf der Vollmachten des Vertreters der Anleihensgläubiger (Art. 1162
@@ -109,26 +108,24 @@ Der Versteigerer bestimmt die Steigerungsbedingungen, bezeichnet den Ausrufer un
 2. Bei Grundstücken
 a) Ausschreibung und Bedingungen
 
-Die freiwillige öffentliche Grundstückversteigerung ist durch den Gemeindepräsidenten des Ortes der gelegenen Sache mindestens acht Tage vor dem Steige-
-
 1
+Die freiwillige öffentliche Grundstückversteigerung ist durch den Gemeindepräsidenten des Ortes der gelegenen Sache mindestens acht Tage vor dem Steigerungstag im Amtsblatt zu veröffentlichen. Der Versteigerer kann die Veröffentlichung in weiteren Publikationsorganen verlangen.
 
 2
 
 217.110
-rungstag im Amtsblatt zu veröffentlichen. Der Versteigerer kann die Veröffentlichung in weiteren Publikationsorganen verlangen.
-2
 Die Steigerungsbedingungen werden vom Notar des Ortes der gelegenen Sache
 aufgestellt. Sie enthalten einen genauen Auszug aus dem Grundbuch und die
 Bedingungen, unter welchen der Ausruf stattfindet.
 3
 Die Steigerungsbedingungen sind mindestens acht Tage vor dem Steigerungstag beim zuständigen Notar oder auf der Gemeindekanzlei des Ortes der
 gelegenen Sache öffentlich aufzulegen.
+2
+
 §9
 
 b) Verfahren
 
-1
 Der Gemeindepräsident oder ein von ihm bestimmtes Mitglied des Gemeinderates leitet die Versteigerung und ernennt den Ausrufer.
 2
 Der Notar oder an seiner Stelle der zuständige Gemeindeschreiber führt das
@@ -142,6 +139,7 @@ Die Steigerungsbedingungen sind vor der Versteigerung zu verlesen.
 5
 Nach dem erfolgten dritten und letzten Ausruf schlägt der Ausrufer dem Bieter,
 der das höchste Angebot gemacht hat, den Steigerungsgegenstand zu.
+1
 
 Ill. Miete und Pacht 11
 § 10
@@ -175,11 +173,6 @@ Vizepräsidenten mit je einem Vertreter der Vermieter und der Mieter.
 Der Sekretär kann mit beratender Stimme an den Verhandlungen teilnehmen.
 1
 
-SRSZ 1.1.2015
-
-3
-
-217.110
 § 13 12
 
 d) Zuständigkeit
@@ -189,6 +182,11 @@ Die Schlichtungsstelle ist in den vom Bundesrecht bezeichneten Fällen zuständi
 Sie ist Hinterlegungsstelle für Mietzinse (Art. 259g Abs. 1 OR).
 1
 
+SRSZ 1.2.2018
+
+3
+
+217.110
 § 14
 
 e) Aufsicht
@@ -224,21 +222,23 @@ VMWG).
 § 18 14
 § 18a 15
 § 18b 16
-4
-
-217.110
 § 18c 17
 § 18d 18
 § 18e 19
+4
 
+217.110
 IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen 20
 § 19 21
 
 1. Zuständigkeit
 a) Kantonsgericht als einzige Instanz
-
+1
 Das Kantonsgericht ist einzige kantonale Instanz gemäss Art. 5 der Schweizerischen Zivilprozessordnung.
+2
+Die summarischen Verfahren können präsidial behandelt werden.
 § 20 22
+
 § 20a 23
 
 c) Verwaltungsgericht
@@ -262,15 +262,10 @@ Bund als zuständig erklärt.
 
 Marktaufsicht
 
+1
 Der Gemeinderat beaufsichtigt das Marktgewerbe. Die Polizeiorgane vollziehen
 die Aufsicht.
-1
-
-SRSZ 1.1.2015
-
-5
-
-217.110
+2
 Er bewilligt die Ansetzung von Jahr-, Monats- und Wochenmärkten und legt
 unter Vorbehalt der Zustimmung der Strassenträger und Grundeigentümer das
 Marktgelände fest.
@@ -282,8 +277,12 @@ b) die Standplatzbenutzung;
 c) die Betriebszeiten;
 d) die Benutzungsgebühren;
 e) die Verwaltungsmassnahmen.
-2
 
+SRSZ 1.2.2018
+
+5
+
+217.110
 VI. Schlussbestimmungen 31
 § 23 32
 § 24 33
@@ -299,6 +298,7 @@ Der Regierungsrat holt die Genehmigung des Bundesrates ein.
 
 3. Veröffentlichung, Aufhebung bisherigen Rechts
 
+1
 Dieses Gesetz wird im Amtsblatt veröffentlicht und nach Inkraftsetzung durch
 den Regierungsrat in die Gesetzsammlung aufgenommen. 36
 2
@@ -311,7 +311,6 @@ a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, de
 Kartelle vom 10. September 1970; 38
 b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die
 Anlagefonds vom 24. April 1967. 39
-1
 
 § 26 40
 
@@ -325,99 +324,140 @@ Bis zur Neuwahl der Schlichtungsbehörden gemäss § 14, längstens jedoch bis
 Schlichtungsbehörden wahr.
 1
 
-6
-
-217.110
-
 Übergangsbestimmung zur Änderung vom 4. September 1996
-1
 Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der
 Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt
 des Inkrafttretens 41 dieser Änderung einzusetzen.
 2
 Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren werden von den nach bisherigem Recht zuständigen Behörden in Anwendung des
 neuen Rechts erledigt.
-
 1
 
+1
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983
-(GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober
+(GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezem-
+
+6
+
+217.110
+ber 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober
 1999 (GS 19-447), vom 18. September 2001 (GS 20-179), vom 12. März 2008 (GS 22-4), vom
-22. Dezember 2009 (GS 22-88), vom 18. November 2009 (Justizverordnung, GS 22-82u) und
-vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+22. Dezember 2009 (GS 22-88), vom 18. November 2009 (Justizverordnung, GS 22-82u), vom
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25.
+Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der
+Strafverfolgungsbehörden, GS 25-9h).
 2
 Überschrift in der Fassung vom 27. Oktober 1999; Ziffer 1 aufgehoben am 10. Juli 1990; Ziffer
 10 in der Fassung vom 22. Dezember 2009 und Ziffer 11 neu eingefügt am 4. September 1996.
 3
 SR 211.213.15.
 4
+
 Fassung vom 18. September 2001.
+
 5
-6
-7
-8
 
 Fassung vom 18. November 2009.
-Fassung vom 18. November 2009.
+
+6
+
+Fassung vom 18. November 2009; Bst. f aufgehoben am 25. Oktober 2017, bisherige Bst. g
+und h werden zu Bst. f und g.
+7
 Aufgehoben am 18. November 2009.
+8
+
 Aufgehoben am 18. November 2009.
 
 9
 
 Aufgehoben am 27. Oktober 1999.
-Abs. 1 am 9. Dezember 1992 aufgehoben.
-11
-Abschnitt III. in der Fassung vom 4. September 1996.
-12
-Abs. 1 in der Fassung vom 18. November 2009.
-13
-SR 221.213.11.
+
 10
+
+Abs. 1 am 9. Dezember 1992 aufgehoben.
+
+11
+
+Abschnitt III. in der Fassung vom 4. September 1996.
+
+12
+
+Abs. 1 in der Fassung vom 18. November 2009.
+
+13
+
+SR 221.213.11.
 
 14
 
 Aufgehoben am 18. November 2009.
-Aufgehoben am 18. November 2009.
-16
-Aufgehoben am 18. November 2009.
-17
-Aufgehoben am 18. November 2009.
-18
-Aufgehoben am 18. November 2009.
-19
-Aufgehoben am 18. November 2009.
-20
-Abschnitt IV. neu eingefügt am 4. September 1996.
-21
-Fassung vom 18. November 2009.
-22
-Aufgehoben am 18. November 2009.
-23
-Neu eingefügt am 22. Dezember 2009.
-24
-Aufgehoben am 18. November 2009.
-25
-Aufgehoben am 18. November 2009.
-26
-Neu eingefügt am 12. März 2008.
-27
-Neu eingefügt am 12. März 2008.
-28
-SR 943.1.
-29
-Neu eingefügt am 12. März 2008.
-30
-SR 943.02.
-31
-Fassung vom 12. März 2008.
+
 15
 
-SRSZ 1.1.2015
+Aufgehoben am 18. November 2009.
 
-7
+16
 
-217.110
+Aufgehoben am 18. November 2009.
+
+17
+
+Aufgehoben am 18. November 2009.
+Aufgehoben am 18. November 2009.
+
+18
+19
+
+Aufgehoben am 18. November 2009.
+
+20
+
+Abschnitt IV. neu eingefügt am 4. September 1996.
+
+21
+
+Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 neu eingefügt am 25. Oktober 2017.
+
+22
+
+Aufgehoben am 18. November 2009.
+
+23
+
+Neu eingefügt am 22. Dezember 2009.
+
+24
+
+Aufgehoben am 18. November 2009.
+
+25
+
+Aufgehoben am 18. November 2009.
+
+26
+
+Neu eingefügt am 12. März 2008.
+
+27
+
+Neu eingefügt am 12. März 2008.
+
+28
+
+SR 943.1.
+
+29
+
+Neu eingefügt am 12. März 2008.
+SR 943.02.
+
+30
+31
+
+Fassung vom 12. März 2008.
+
 32
 
 Aufgehoben am 17. Dezember 2013.
@@ -437,19 +477,29 @@ Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 
 Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar
 2004 (Abl 2003 1666), vom 12. März 2008 am 22. April 2008 (Abl 2008 1058), vom 22.
 Dezember 2009 am 1. Januar 2010 (Abl 2010 4), vom 18. November 2009 am 1. Januar 2011
-(Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
-getreten.
+
+SRSZ 1.2.2018
+
+7
+
+217.110
+(Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25.
+Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
 37
 GS 16-63, 108.
 38
 
 GS 15-781.
+
+39
+
 GS 15-398.
+
 40
+
 IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
 (Änderung vom 4. September 1996).
 41
 Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
-39
 
 8
