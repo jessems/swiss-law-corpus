@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/414.253.855-096.html"
+version: "2018-02-01"
+source: "https://zh.odat.ch/cc/414.253.855-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,13 +30,11 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
 
 Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden in einem Anhang geregelt.
 
-###### § 3 Studium und Umfang
+###### § 3[^4] Studium und Umfang
 
 <sup>1</sup> Der Masterstudiengang wird als Vollzeitstudium angeboten.
 
-<sup>2</sup> Die Regelstudiendauer beträgt drei Semester.
-
-<sup>3</sup> Der Studiengang umfasst Studienleistungen von 90 Credits.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 Credits.
 
 ###### § 4 Anrechnung von Credits
 
@@ -46,10 +44,10 @@ An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits werde
 
 ###### § 5 Voraussetzungen
 
-<sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen werden zum Studium zugelassen:
+<sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen werden zum Studium zugelassen:[^4]
 
-- a. Bachelorabschluss in Business Administration von 180 Credits,
-- b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
+- a. Bachelorabschluss in Business Administration von 180 Credits mit mindestens guten Leistungen,
+- b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits mit mindestens guten Leistungen.
 
 <sup>2</sup> Die Studiengangleitung entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
 
@@ -72,7 +70,7 @@ An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits werde
 
 <sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
 
-###### § 6a[^4] Endgültige Abweisung an einer anderen Hochschule
+###### § 6a[^5] Endgültige Abweisung an einer anderen Hochschule
 
 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
 
@@ -145,4 +143,5 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 71, 120; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 [^2]: Inkrafttreten: 1. Mai 2016.
 [^3]: LS 414.252.3.
-[^4]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^4]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 58; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
+[^5]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
