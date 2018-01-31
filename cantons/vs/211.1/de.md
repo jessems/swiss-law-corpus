@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/96227/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/96228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Einführungsgesetz zum Schweizerischen
 Zivilgesetzbuch
 (EGZGB)
-vom 24.03.1998 (Stand 01.10.2016)
+vom 24.03.1998 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 52 des Schlusstitels des Zivilgesetzbuches;
@@ -702,15 +702,19 @@ Kosten nicht dem Vermögen der betroffenen Person belastet werden können:
 4
 
 a)
-b)
 
 erhält der Beistand zusätzlich zum Spesenersatz 70 Prozent der regulären Entschädigung;
-übernimmt die Wohnsitzgemeinde der betroffenen Person die Kosten
-für die Mandatsführung.
-
+b) * übernimmt die Wohnsitzgemeinde der betroffenen Person die Kosten
+für die Mandatsführung. Diese ist verpflichtet, den von der Gemeinde
+geleisteten Vorschuss zurückzuzahlen, sobald sie zu neuem Vermögen kommt.
 Die Entschädigung des Berufsbeistandes fällt an den Arbeitgeber, sofern
 er die Tätigkeit vollamtlich ausführt (Art. 404 Abs. 1 ZGB).
 5
+
+Die Ausführungsbestimmungen des vorliegenden Gesetzes sind in der
+Verordnung über den Kindes- und Erwachsenenschutz vom 22. August
+2012 festgelegt. *
+6
 
 13
 
@@ -2218,26 +2222,19 @@ der Regel durch das Kollegium der Schutzbehörde angehört (Art. 447 Abs.
 
 5
 
-40
-
 Die Anhörung des Kindes richtet sich nach Artikel 314a ZGB.
 
-211.1
-Art. 118f * f) Begutachtung
-Unter Vorbehalt von dringlichen vorsorglichen Massnahmen wird eine medizinisch-psychiatrische Begutachtung angeordnet:
+Art. 118f * f) Arztzeugnis *
 1
 
-a)
+40
 
-b)
+…*
 
-wenn Zweifel bestehen bezüglich der geistigen Fähigkeiten oder bezüglich der psychischen Stabilität der betroffenen Person und wenn
-der Entscheid, der zu treffen ist, dadurch beeinflusst werden kann;
-bei jedem Entscheid über eine unfreiwillige Unterbringung oder Behandlung aufgrund einer psychischen Störung.
-
-Eine Person darf gegen ihren Willen nur unter den Voraussetzungen von
-Artikel 449 ZGB zur Begutachtung in einer Einrichtung untergebracht werden.
+211.1
 2
+
+…*
 
 Die Feststellung der Urteilsunfähigkeit als Voraussetzung für die Wirksamkeit der eigenen Vorsorge (Art. 360 ff. ZGB) oder von Massnahmen von
 Gesetzes wegen (Art. 374 ZGB) geschieht in der Regel durch ein Arztzeugnis.
@@ -2269,9 +2266,6 @@ das Gesetz erlaubt. Das Gesuch enthält eine summarische Darstellung des
 Sachverhalts sowie die Gründe der Hinterlegung.
 1
 
-41
-
-211.1
 Angeordnet wird sie im laufenden Gerichtsverfahren durch den mit der
 Sache betrauten Richter, allenfalls durch den gemäss Spezialbestimmungen zuständigen Richter. In den anderen Fällen wird die Hinterlegung durch
 das Bezirksgericht angeordnet. *
@@ -2288,6 +2282,9 @@ mitgeteilt. Der Richter bestimmt den Ort und die Modalitäten der Hinterlegung. 
 Der Richter ordnet von Amtes wegen sämtliche notwendigen Sicherungsmassnahmen zur Aufbewahrung von wertvollen oder zerbrechlichen Gegen-ständen an sicherem Ort an.
 2
 
+41
+
+211.1
 Art. 122
 
 Verkauf
@@ -2310,9 +2307,6 @@ Die kantonale Hinterlegungsstelle für Mieten ist die Walliser Kantonalbank.
 1.3.2.2.10 … *
 Art. 123a * …
 
-42
-
-211.1
 2 Ergänzendes und organisatorisches kantonales Recht
 2.1 Bestimmungen des ergänzenden kantonalen Rechts
 2.1.1 Allgemeine Bestimmungen
@@ -2337,6 +2331,9 @@ das in den verschiedenen Kantonsteilen bestehende Gewohnheitsrecht und
 der Ortsgebrauch ihre Gültigkeit.
 1
 
+42
+
+211.1
 Das Gewohnheitsrecht und der örtliche Gebrauch wird vom Richter von
 Amtes wegen angewandt. Wenn ein Ortsgebrauch nicht offenkundig ist, so
 kann er die diesbezügliche Beweislast jenem auferlegen, welcher diesen
@@ -2361,14 +2358,10 @@ Zivilrecht unterstellt, soweit sie nicht aus dem Gesetz über die Landwirtschaft
 Diese Körperschaften werden geregelt:
 
 a)
-
-durch ihre vom Staatsrat genehmigten Statuten und Reglemente, unter Vorbehalt zwingender gesetzlicher Vorschriften;
-43
-
-211.1
 b)
 c)
 
+durch ihre vom Staatsrat genehmigten Statuten und Reglemente, unter Vorbehalt zwingender gesetzlicher Vorschriften;
 durch das vorliegende Gesetz, allenfalls durch den Ortsgebrauch;
 subsidiär, durch die Bestimmungen der Genossenschaft, welche als
 ergänzendes kantonales Recht angewandt werden.
@@ -2392,6 +2385,9 @@ Die Zustimmung kann erteilt werden, unter Vorbehalt der Änderung von
 einer oder mehreren Bestimmungen innert einer bestimmten Frist.
 4
 
+43
+
+211.1
 Art. 128
 
 Ende der juristischen Persönlichkeit
@@ -2415,9 +2411,6 @@ Grundsätzen; es erfolgt nur ein einziger Gläubigeraufruf. Der Saldo der Aktive
 nicht durch die Statuten oder Reglemente anders bestimmt worden ist.
 2
 
-44
-
-211.1
 Art. 129
 
 Schutz des Gesellschaftszwecks
@@ -2454,6 +2447,9 @@ Die Rechtsstellung eines Gesellschafters, ob er Geteile ist oder nicht,
 kann nicht durch einen Gesellschaftsentscheid beeinträchtigt werden.
 5
 
+44
+
+211.1
 Jeder Geteile oder Nicht-Geteile hat das Recht, gesetzes-, gebrauchsoder statutenwidrige Beschlüsse der Gesellschaft innert zwei Monaten
 nach deren Mitteilung gerichtlich anzufechten.
 6
@@ -2474,9 +2470,6 @@ veräusserte Teil zu einem Landwirtschaftsbetrieb gehört (Art. 5 Bst. b des
 Bundesgesetzes über das bäuerliche Bodenrecht).
 3
 
-45
-
-211.1
 2.1.3 Verantwortlichkeit der öffentlichen Körperschaften in bezug auf
 die Aufgaben des Bundeszivilrechts
 Art. 132
@@ -2499,6 +2492,10 @@ Der Kanton haftet direkt für unrechtmässige Handlungen und Unterlassungen der 
 1
 
 Art. 134 * …
+
+45
+
+211.1
 2.1.4 Familiengemeinschaft
 Art. 135
 
@@ -2519,9 +2516,6 @@ Hälfte dem Kanton und zur Hälfte der Gemeinde des letzten Wohnsitzes
 des Erblassers zu.
 1
 
-46
-
-211.1
 Art. 138
 
 Erbteilung
@@ -2537,6 +2531,10 @@ viel es sich tun lässt, die nämliche Anzahl Fahrnisse, Liegenschaften, Rechte 
 Art. 863:
 Die Ungleichheit der Lose in Natura wird durch Zugabe von Schuldtiteln
 oder an Geld vergütet.
+
+46
+
+211.1
 2.1.6 Eigentum im Allgemeinen
 Art. 139
 
@@ -2560,9 +2558,6 @@ Fenster, Vorfenster, Fensterläden, Schlüssel, Bewässerungseinrichtungen, Brun
 auf industriellem Grund die mit dem Gebäude verbundenen Gegenstände, wie Wasserräder, Turbinen, Maschinen, Dynamos, Aufzüge,
 Dampfkessel, Ventilatoren usw.
 
-47
-
-211.1
 Art. 140
 
 Zugehör
@@ -2587,6 +2582,9 @@ der auf einem landwirtschaftlichen Gute vorhandene und zu dessen
 Bebauung bestimmte Dünger sowie die Baum- und Rebpfähle, sobald
 sie einmal benutzt worden sind, nicht aber das zu einem landwirtschaftlichen Betriebe gehörende Vieh.
 
+47
+
+211.1
 2.1.7 Nachbarrecht im Allgemeinen
 Art. 141
 
@@ -2615,9 +2613,6 @@ hat bis zur Grenze des Nachbargrundstückes einen Abstand zu lassen,
 welcher der Tiefe der Ausgrabung entspricht, es sei denn, dass der Grundbesitzer die nötigen Vorkehren trifft, um jeden Schaden von der Nachbarschaft abzuwenden.
 2
 
-48
-
-211.1
 Vorbehalten bleiben die Verwaltungsvorschriften der Feuer- und Baupolizei sowie der Gesetzgebung über den Umweltschutz.
 3
 
@@ -2642,6 +2637,10 @@ folgenden Wortlaut haben:
 Art. 493 Abs. 2:
 Sind die Grundgüter von ungleicher Höhe, und unterstützt eine Mauer das
 höhere Erdreich, so wird die Mauer als ausschliessliches Eigentum desjenigen angesehen, dessen Grundstück sie unterstützt.
+48
+
+211.1
+
 Art. 494:
 Es ist ein Merkmal, dass die Mauer nicht gemeinschaftlich sei:
 a) wenn wirklich bestehende Öffnungen, wie Türen und Fenster, oder
@@ -2654,10 +2653,6 @@ In diesen Fällen wird die Mauer als ausschliesslich dem Eigentümer zugehörig 
 auf dessen Seite die Traufe, die Mauerkappe oder die Leisten und Kragsteine sich befinden.
 Die Verzahnungssteine stehen nicht als Beweis einer Mittelmauer.
 Art. 506:
-
-49
-
-211.1
 Ein Merkmal der Nichtgemeinschaft ist, wenn der Erdwall oder der Auswurf
 der Erde sich nur auf einer Seite des Grabens befindet und seit drei Jahren
 daselbst angehäuft ist.
@@ -2676,6 +2671,10 @@ Dieselben lauten:
 Art. 495:
 Die Ausbesserung und Wiedereinführung einer gemeinschaftlichen Mauer
 liegen allen jenen zur Last, welche ein Recht daran haben, und nach Verhältnis der Rechte eines jeden.
+49
+
+211.1
+
 Art. 496:
 Jedoch kann jeder Miteigentümer einer Mittelmauer sich des Beitrags zur
 Ausbesserung und Wiederaufbauung überheben, wenn er der
@@ -2685,10 +2684,6 @@ Gemeinschaft entsagt hat, zu den Ausbesserungen, die er durch seine
 Handlung veranlasst hat, gehalten werden.
 Art. 497:
 Jeder Miteigentümer kann an eine Mittelmauer bauen und bis zur Hälfte ihrer Dicke Balken oder Durchzüge einlegen.
-
-50
-
-211.1
 Jedoch kann er in derselben keine Einbrechungen machen, weder irgend
 ein Werk daran anlegen oder darauf stützen, ohne vorher die Einwilligung
 des Miteigentümers einzuholen, oder, auf dessen Verweigerung, vor dem
@@ -2705,16 +2700,16 @@ Ist die Mittelmauer nicht stark genug, um die Erhöhung zu ertragen, so
 muss derjenige, der sie erhöhen will, selber auf eigene Kosten von Neuem
 aufführen lassen, und der Zusatz, um den sie dicker wird, muss auf seine
 Seite genommen werden.
+
+50
+
+211.1
 In den Fällen des gegenwärtigen und vorhergehenden Artikels ist der Miteigentümer überdies gehalten, den Schaden, welchen sein Nachbar aus der
 Erhöhung oder der neuen Aufführung, wenn gleich nur temporär erlitten hätte, zu vergüten.
 Art. 500:
 Der Nachbar, welcher zur Erhöhung nichts beigetragen hat, kann die
 Gemeinschaft desselben erwerben, wenn er die Hälfte der Erhöhungskosten und den Wert der Hälfte des Bodens ersetzt, der für den allfälligen Zusatz an Dicke angewendet worden ist.
 Art. 501:
-
-51
-
-211.1
 Jeder Eigentümer dessen Grundstück unmittelbar an die Mauer des Nachbars anstösst, hat ebenfalls das Recht, sie ganz oder zum Teil
 gemeinschaftlich zu machen, wenn er dem Eigentümer der Mauer die Hälfte ihres Werts, oder die Hälfte des Werts desjenigen Teils, welchen er
 gemeinschaftlich machen will, und die Hälfte des Werts des Bodens, worauf die Mauer gebaut ist, bezahlt, mit der fernen Verbindlichkeit, die erforderlich erachteten Arbeiten, um dem Nachbarn nicht zu schaden, auszuführen.
@@ -2744,6 +2739,9 @@ berechnen sich vom Zentrum des Fusses der Pflanze rechtwinklig zum
 nächstgelegenen Grenzpunkt des Nachbargrundstückes.
 1
 
+51
+
+211.1
 Die durch die nachfolgenden Bestimmungen vorgeschriebenen Höhen berechnen sich ab der Mitte des Pflanzenfusses. Wenn der Fuss der Pflanzung höher ist als der Boden an der Grenze, wird die gesetzlich erlaubte
 Höhe ab dem natürlich gewachsenen Terrain am Fusse der Pflanze berechnet.
 2
@@ -2757,9 +2755,6 @@ Gemeinwesens nur bei Fehlen eines gegenteiligen öffentlichen Interesses
 anwendbar.
 4
 
-52
-
-211.1
 Art. 146
 
 b) Abstände und Höhen
@@ -2799,6 +2794,9 @@ Die Abstände zwischen den Weinbergen werden durch die Gesetzgebung
 über den Rebbau geregelt.
 1
 
+52
+
+211.1
 Waldpflanzungen im Sinne des Bundesrechts sind den Abständen und
 Grenzen des vorliegenden Gesetzes nicht unterworfen.
 2
@@ -2819,9 +2817,6 @@ Sie verwirkt fünf Jahre nach der unrechtmässigen Pflanzung oder ab
 Ende des Jahres, wo die Pflanzung die gesetzliche Höhe übersteigt.
 2
 
-53
-
-211.1
 Wenn zwischen aneinanderliegenden Grundstücken ein Zaun besteht,
 kann die Klage nur für Pflanzungen, die diesen übersteigen eingereicht
 werden und zwar nur in diesem Ausmass.
@@ -2858,6 +2853,9 @@ Zur Förderung des Sports im allgemeinen Interesse kann die Gemeinde
 verlangen, dass alle oder ein Teil der Umzäunungen auf ihrem Gebiet vorübergehend entfernt werden.
 3
 
+53
+
+211.1
 Dieser Entscheid erlaubt den Durchgang für Sportler auf dem betreffenden Territorium im festgesetzten Rahmen.
 4
 
@@ -2881,9 +2879,6 @@ Gewohn-heitsrechte und den Ortsgebrauch in den verschiedenen Regionen
 des Kantons geregelt.
 3
 
-54
-
-211.1
 Die Umzäunung von Weiden und Alpweiden muss gemäss Ortsgebrauch
 den freien Durchgang auf den Pfaden und üblichen Durchgängen
 gewährleisten (Art. 699 Abs. 1 ZGB).
@@ -2916,8 +2911,11 @@ Die Entfernungsklage verwirkt in fünf Jahren seit Erstellung der widerrechtlich
 
 3
 
+54
+
 Die Bestimmungen des öffentlichen Rechts sind vorbehalten.
 
+211.1
 Art. 154
 
 e) Grenzgemeinschaft der anderen Umzäunungen und Pflanzungen
@@ -2940,9 +2938,6 @@ Zuständigkeit des Bezirksrichters. Die Klage zur Entfernung verwirkt in fünf
 Jahren seit Eintritt der widerrechtlichen Situation.
 3
 
-55
-
-211.1
 2.1.8 Wegrechte
 Art. 155
 
@@ -2964,6 +2959,9 @@ Vorauszahlung einer Entschädigung zur Ausübung des Rechts und auf Verlangen de
 Deckung möglicher Schäden.
 3
 
+55
+
+211.1
 Art. 156
 
 Landwirtschaftliche und forstwirtschaftliche Wegrechte
@@ -2978,13 +2976,6 @@ In allen Fällen sind folgende Bestimmungen auf dem ganzen Kantonsgebiet zu beac
 
 a)
 
-56
-
-wenn es zur Bearbeitung seines Grundstückes unerlässlich ist, ist der
-Landwirt berechtigt, auf das Land des Nachbars soweit notwendig
-hinauszufahren; für den verursachten Schaden hat er einen angemessenen Ersatz zu leisten;
-
-211.1
 b)
 
 c)
@@ -2993,6 +2984,11 @@ d)
 
 e)
 
+56
+
+wenn es zur Bearbeitung seines Grundstückes unerlässlich ist, ist der
+Landwirt berechtigt, auf das Land des Nachbars soweit notwendig
+hinauszufahren; für den verursachten Schaden hat er einen angemessenen Ersatz zu leisten;
 der Eigentümer eines Privatwaldes, der keinen genügenden Ausgang
 zum Abtransport seines Holzes hat, ist befugt, vom Eigentümer des
 unterhalb gelegenen Grundstückes an geeigneter Stelle den Durchlass des Holzes mittels Ziehen und nötigenfalls mittels Reistes zu ver langen. Das Ziehenoder Reisten darf nur nach vorheriger Anzeige erfolgen und wenn der überquerte Boden gefroren und schneebedeckt
@@ -3012,6 +3008,7 @@ Grundstückes seine gewöhnliche Tränke nicht benutzen kann, so ist
 er befugt, gegen angemessene Entschädigung sein Vieh auf dem für
 den Nachbarn unschädlichsten Weg zur Tränke zu treiben.
 
+211.1
 Art. 157
 
 Freies Zutrittsrecht
@@ -3029,9 +3026,6 @@ Das gleiche Recht gilt für Fahrten mit Skiern und Schlitten, sofern genügend S
 wird.
 3
 
-57
-
-211.1
 Art. 158
 
 Jagd und Fischerei
@@ -3069,6 +3063,9 @@ die Verpflichtung, den Leinpfad namentlich für die Bedürfnisse der Schiffahrt 
 Der Ortsgebrauch und die Gewohnheitsrechte regeln überdies den Zugang zum Ufer zum Flössen, zum Unterhalt oder zur Reinigung von privaten sowie öffentlichen Gewässern.
 2
 
+57
+
+211.1
 Der Kanton und die Gemeinden schützen und fördern, nötigenfalls durch
 Enteignung, den Zutritt zu Orten wo sich Altertümer, Naturdenkmäler, Naturschönheiten und Aussichtspunkte befinden.
 3
@@ -3084,9 +3081,6 @@ Gemeinde, wo die Quelle entspringt, welche vom Wasserlauf durchquert
 oder von diesen versorgt wird.
 1
 
-58
-
-211.1
 2
 
 Die Bewilligung wird erteilt, gegebenenfalls durch Enteignung, ausser:
@@ -3120,6 +3114,9 @@ Dritter, zu häuslichen, landwirtschaftlichen oder forstwirtschaftlichen
 Zwecken.
 3
 
+58
+
+211.1
 2.1.10 Öffentliches Eigentum und herrenlose Grundstücke
 Art. 162
 
@@ -3139,9 +3136,6 @@ Bewilligung kann aus Gründen der öffentlichen Sicherheit verweigert oder
 an bestimmte Bedingungen zur Gewährleistung derselben geknüpft werden. *
 3
 
-59
-
-211.1
 Der letzte Eigentümer des Grundstücks vor der Dereliktion bleibt für einen
 Schaden, der vor der Aufgabe des Grundstücks aus einem Bau- oder Unterhaltsmangel entstandenen ist, verantwortlich. *
 4
@@ -3169,6 +3163,9 @@ als 300 Liter/Minute, unter Vorbehalt bestehender privater Nutzungen, welche ber
 Minute.
 4
 
+59
+
+211.1
 Vorbehalten bleiben ausserdem alle gültig geschaffenen Privatrechte auf
 ein ganzes oder teilweises Grundstück, das dem öffentlichen Eigentum zugehört, sowie die vor dem 9. April 1935 durch den Staat geschaffenen
 Rechte zugunsten Dritter an Grundstücken, die dem öffentlichen Eigentum
@@ -3194,9 +3191,6 @@ Die Anlieger des öffentlichen Eigentums haben die Rechte und Pflichten,
 welche die Gesetzgebung über die Strassen und Wasserläufe festlegt.
 1
 
-60
-
-211.1
 Der vom öffentlichen Gemeinwesen anerkannte oder angelegte Zugang
 der Anlieger kann nicht aufgehoben werden ohne Zahlung einer angemessenen Entschädigung oder Ersatz durch einen Zugang, der sich für die gleiche Nutzung eignet.
 2
@@ -3221,6 +3215,10 @@ Wallis bleiben zudem in Kraft:
 2
 
 Art. 399:
+
+60
+
+211.1
 Gleiche Bewandtnis hat es mit den Ansätzen, welche das fliessende
 Wasser bildet, das sich allmählich von einem seiner Ufer wegzieht, indem
 es auf das andere übertritt; die Anschwemmung kommt alsdann dem
@@ -3234,10 +3232,6 @@ Die Anschwemmung kommt den Ufereigentümern nicht zu Gute, wenn die
 Eigentume längs dem Strome oder Flusse abgemarkt sind; in diesem Falle
 gehört die Anschwemmung der Gemeinde zu, auf deren Gebiete sich solche gebildet hat.
 Art. 402:
-
-61
-
-211.1
 Die Anschwemmung hat in Betreff der Teiche nicht statt, deren Eigentümer
 den Boden immer behält, den das Wasser bedeckt, wenn es zur Höhe des
 Abflusses des Teiches angestiegen ist; wenn auch schon die Masse des
@@ -3250,6 +3244,9 @@ Gewalt fortgerissen und einem an oder unter dem entgegengesetzten Ufer
 befindlichen Grundstücke zugeführt, so kann der Eigentümer des abgerissenen Stückes sein Eigentum in Anspruch nehmen, jedoch muss er seine
 Klage innerhalb eines Jahres einlegen; nach Verlauf dieser Frist wird er damit nicht mehr zugelassen.
 Art. 405:
+61
+
+211.1
 Die Inseln und Anschwemmungen, welche sich in der Rhone, den Flüssen
 und Bächen bilden, gehören den Ufereigentümern derjenigen Seite zu, auf
 der die Insel sich gebildet hat; ist die Insel, nicht auf einer Seite allein gebildet, so gehört sie den Ufereigentümern der beiden Seiten zu, nach Massgabe der Linie, die man als mitten in dem Strome, Flusse oder Bache gezogen annimmt, ausgenommen die am Ufer gelegenen Grundgüter seien
@@ -3258,10 +3255,6 @@ Art. 406:
 Wenn die Rhone, ein Fluss oder ein Bach, durch Bildung eines neuen Armes, das Grundstück eines Eigentümers durchschneidet, und solcher Gestalt umfasst, dass dadurch eine Insel gebildet wird, so behält dieser das
 Eigentum seines Grundstücks.
 Art. 407:
-
-62
-
-211.1
 Wenn die Rhone, ein Fluss oder Bach, sein altes Bett verlässt und sich
 einen neuen Lauf bahnt, so haben die Eigentümer des neu eingenommenen Grundstückes das Recht auf dem verlassenen Bette einen dem Werte
 der eingenommenen Grundstücke entsprechenden Bodenteil zu erhalten.
@@ -3274,6 +3267,9 @@ halten oder zurück zu versetzen.
 Art. 167 * …
 Art. 168 * …
 Art. 169 * …
+62
+
+211.1
 2.1.12 Dienstbarkeiten und Grundlasten
 Art. 170
 
@@ -3297,9 +3293,6 @@ Recht, den Weg mit einem Pferd zu benützen, eine Herde durchzuführen
 oder mit jedem anderen Fahrzeug durchzufahren.
 1
 
-63
-
-211.1
 Die Breite des Durchgangsrechts für ein Fuhrwerk wird ausser gegenteiliger Verurkundung auf drei Meter festgelegt.
 2
 
@@ -3327,6 +3320,9 @@ Auf Antrag der zuständigen Behörde können sie im Grundbuch angemerkt
 werden.
 2
 
+63
+
+211.1
 2.1.13 Grundpfandrechte im Allgemeinen
 Art. 174
 
@@ -3352,9 +3348,6 @@ Die Verpfändung von Finanz- und Verwaltungsvermögen des Kantons ist
 nur mit der Zustimmung des Grossen Rates gültig.
 2
 
-64
-
-211.1
 Die Verpfändung der Güter von Allmendgenossenschaften, Geteilschaften
 und anderen Körperschaften des kantonalen Privatrechts wird durch Artikel
 129 des vorliegenden Gesetzes geregelt. Der Anteil des Gesellschafters
@@ -3384,6 +3377,9 @@ Die Gläubiger, die das Ablösungsangebot ablehnen, müssen im folgenden
 Monat dem Grundbuchverwalter davon Mitteilung machen und den Kostenvorschuss für die amtliche Schätzung leisten.
 4
 
+64
+
+211.1
 Der durch den Käufer gebotene Preis oder der durch die amtliche Schätzung bestimmte Preis, wenn eine solche vorgenommen wurde, muss unverzüglich beim Gemeinderichter hinterlegt werden.
 5
 
@@ -3399,9 +3395,6 @@ Bei Erhalt des angebotenen Preises und nach Erledigung der Einsprachen, von welc
 Wenn die öffentliche Versteigerung durch den belasteten Eigentümer verlangt wird, so erfolgt sie unter der Amtsgewalt des Gemeinderichters gemäss Artikel 189 des vorliegenden Gesetzes. Die Aufteilung und die Bezahlung erfolgen gemäss den Absätzen 6 und 7.
 8
 
-65
-
-211.1
 2.1.14 Gesetzliche Grundpfandrechte des öffentlichen Rechts
 Art. 177
 
@@ -3428,6 +3421,9 @@ das es schafft, dies vorsieht; es hat diesfalls Vorrang vor allen andern Belastu
 Artikel 808 und 810 ZGB vom Eintrag ausgenommen sind.
 1
 
+65
+
+211.1
 Ausser gegenteiligen Bestimmungen des Gesetzes gelten die privilegierten gesetzlichen Grundpfandrechte als gleichrangig.
 2
 
@@ -3450,9 +3446,6 @@ Betrag der Forderung festsetzt; es bleibt weiterhin bestehen bis zum Abschluss d
 Das Recht die Vorausverwertung allfälliger Pfänder zu verlangen (Beneficium excussionis realis), kann im Bereich des gesetzlichen Grundpfandrechts des öffentlichen Rechts nicht geltend gemacht werden.
 3
 
-66
-
-211.1
 2.1.15 Gült und Schuldbrief
 Art. 180
 
@@ -3478,6 +3471,9 @@ Der Staatsrat legt in einem Reglement die Einzelheiten des Verfahrens
 sowie den Gebührentarif fest.
 5
 
+66
+
+211.1
 Art. 181
 1
 
@@ -3506,9 +3502,6 @@ Auf jeden Fall kann die Kündigung durch den Schuldner nach 6 Jahren
 nach Ausgabe des Titels nicht ausgeschlossen werden.
 2
 
-67
-
-211.1
 2.1.16 Grundbuch
 Art. 184
 
@@ -3538,6 +3531,9 @@ Diese Eintragung erfolgt in den Nebenregistern, welche einen integrierenden Best
 wie dem Grundbuch selber der öffentliche Glaube zu.
 2
 
+67
+
+211.1
 Der Staatsrat legt das Verfahren in einem Reglement fest; bei Fehlen von
 kantonalen Bestimmungen sind die Bestimmungen des Bundesrechts über
 die Eintragung von Grundstücken analog anwendbar.
@@ -3562,9 +3558,6 @@ Das Gesuch um Eintragung muss gemeinsam für sämtliche Anteile am
 Stockwerkeigentum gestellt werden.
 3
 
-68
-
-211.1
 Die in den Artikeln 33b und 33c der eidgenössischen Grundbuchverordnung vorgesehene Bestätigung wird vom Registerhalter der Gemeinde, in
 der sich das Grundstück befindet, ausgestellt.
 4
@@ -3589,6 +3582,9 @@ Die Eintreibung der aus dem Detailverkauf von alkoholischen Getränken
 resultierenden Schuld, inbegriffen die Wirtschaftsschuld, ist nicht begrenzt.
 1
 
+68
+
+211.1
 Art. 188
 
 Form der öffentlichen Versteigerung
@@ -3615,9 +3611,6 @@ Der Richter oder Notar errichtet ein Protokoll der Versteigerungshandlungen in d
 Das Protokoll wird vom Verkäufer und Erwerber unterzeichnet. Die Bestimmungen des Gesetzes über das Notariat sind nicht anwendbar.
 2
 
-69
-
-211.1
 Bei Liegenschaften enthält das Protokoll alle notwendigen Angaben zur
 Eintragung im Grundbuch. Die Versteigerungsbedingungen, der Grundbuchauszug oder der Katasterauszug mit Lastenverzeichnis sind vor dem
 Beginn der Versteigerung öffentlich zu verlesen; dies wird im Protokoll
@@ -3652,6 +3645,9 @@ Vorbehalten bleiben die Bestimmungen des BG über die Schuldbetreibung
 und den Konkurs.
 4
 
+69
+
+211.1
 2.1.18 Miete
 Art. 191
 
@@ -3666,9 +3662,6 @@ vorgesehene Herausgabe einzig mit Zustimmung des gegenwärtig vermietenden Eigen
 Mietgegenstand nur teilweise veräussert wurde.
 2
 
-70
-
-211.1
 Art. 192
 
 Amtliches Formular zum Abschluss von Mietverträgen
@@ -3695,6 +3688,9 @@ bestreiten und vom Versicherer die Auszahlung des Restbetrages bis zur
 Höhe seines Anspruchs und gemäss seinem Rang verlangen.
 3
 
+70
+
+211.1
 2.2 Organisatorische Vorschriften des kantonalen Rechts
 2.2.1 Veröffentlichungen
 Art. 194
@@ -3706,9 +3702,6 @@ im gegenwärtigen Gesetz vorgeschriebenen öffentlichen Bekanntmachungen erfolge
 Kantons Wallis.
 1
 
-71
-
-211.1
 In folgenden Fällen erfolgt die Bekanntmachung in drei Nummern des
 Amtsblattes:
 2
@@ -3744,6 +3737,9 @@ oder im Schweizerischen Handelsamtsblatt.
 
 …*
 
+71
+
+211.1
 2.2.2 Beglaubigung
 Art. 195
 
@@ -3765,9 +3761,6 @@ die Referenz-Unterschrift in einer öffentlichen Urkunde oder einem amtlichen Sc
 Die beglaubigende Person muss angeben, wie sie die Identität des Unterzeichners und wie sie die Echtheit der Unterschrift festgestellt hat. Die Bestätigung muss den Ort und das Datum der Abgabe enthalten.
 4
 
-72
-
-211.1
 Die vorangehenden Bestimmungen sind für die Beglaubigung von Handzeichen von Personen, die nicht unterzeichnen können, anwendbar; die
 Verhinderung wird mit dem Handzeichen beurkundet.
 5
@@ -3795,14 +3788,18 @@ dem Verordnungsweg, ein vereinfachtes öffentliches Beurkundungsverfahren vor:
 a)
 b)
 
-c)
-d)
+72
 
 freiwillige Grenzverbesserungen gestützt auf Artikel 57 des Bundesgesetzes über das bäuerliche Bodenrecht;
 Übertragungen in der Folge von freiwilligen Güterzusammenlegungen
 im Sinne von Artikel 82 des eidgenössischen Landwirtschaftsgesetzes
 und von Artikel 21 des kantonalen Dekretes über die Landumlegung
 und Grenzregulierung;
+
+211.1
+c)
+d)
+
 Anpassung der Grenzen ans Nachbarrecht;
 Verkauf oder Liegenschaftstausch und Grundpfandbestellung, deren
 Vertrags- oder Tauschwert 5'000 Franken nicht übersteigt.
@@ -3816,9 +3813,6 @@ Anwendbares Recht
 Die Bestimmungen des Schlusstitels des Schweizerischen Zivilgesetzbuches sind auf das kantonale Übergangsrecht anwendbar soweit das gegenwärtige Gesetz nichts anderes bestimmt.
 1
 
-73
-
-211.1
 Art. 199
 
 Beibehaltung des früheren Übergangsrechts
@@ -3851,6 +3845,9 @@ Anteil des Gesellschafters gebundenen dinglichen Rechte bleiben gemäss
 den erwiesenen Gebräuchen und den früheren Gewohnheitsrechten erhalten.
 3
 
+73
+
+211.1
 Innert einer Frist von fünf Jahren seit Inkrafttreten des vorliegenden Gesetzes erstellen, gegebenenfalls erneuern die Geteilschaften das Register
 der Gesellschafter. Die Rechte, welche innert dieser Frist nicht im Register
 aufgenommen werden, behalten ihre Gültigkeit, müssen jedoch auf andere
@@ -3864,9 +3861,6 @@ gegenwärtigen Gesetzes abgeändert werden, gegenteiligenfalls können
 diese nicht mehr angewendet werden.
 5
 
-74
-
-211.1
 Art. 201
 
 Nachbarrecht
@@ -3905,6 +3899,9 @@ Eintragungen im Grundbuch entsprechend den Artikeln 204 bis 207 des
 vorliegenden Gesetzes abgeändert sind.
 2
 
+74
+
+211.1
 Art. 204
 
 2. Anpassung der Eintragungen
@@ -3918,9 +3915,6 @@ Diese berechtigt nicht zum Bezug der verhältnismässigen Stempelgebühr
 und der Grundbuchgebühren.
 2
 
-75
-
-211.1
 Art. 205
 
 2.2. Anlässlich der Einführung des Grundbuches
@@ -3952,6 +3946,9 @@ Derjenige, der die Pflicht zur Anpassung der ihn betreffenden Rechte innert 30 T
 Wird keine Klage eingereicht oder wird diese abgewiesen, so wird bei fehlendem Einvernehmen gemäss den Bestimmungen von Artikel 207 verfahren.
 2
 
+75
+
+211.1
 Art. 207
 
 c) Anpassung von Amtes wegen
@@ -3967,9 +3964,6 @@ kann er einen Sachverständigen beiziehen.
 Soweit notwendig werden die Rechte, welche nicht in ein Sonderrecht integriert werden können, als Dienstbarkeiten, Grundlasten oder Benutzungsregeln ausgestaltet.
 2
 
-76
-
-211.1
 Der Grundbuchverwalter stellt jedem Berechtigten mit eingeschriebenem
 Brief den Verteilungsplan mit dem Vermerk zu, dass er innert 30 Tagen Klage einreichen könne, ansonsten der Verteilungsplan rechtskräftig werde. *
 3
@@ -3993,6 +3987,9 @@ weiterhin anwendbar.
 Der Artikel 179 ist anwendbar ab Inkrafttreten des Gesetzes auf bestehende Forderungen und welche bereits durch das gesetzliche Grundpfandrecht gesichert sind.
 2
 
+76
+
+211.1
 3.2 Einführung des Grundbuches
 Art. 209
 
@@ -4017,9 +4014,6 @@ Der Staatsrat erlässt auf dem Verordnungsweg die notwendigen Bestimmungen zur F
 Das kantonale System entfaltet Grundbuchwirkung mit Ausnahme der Bestimmungen, welche den Erwerb durch gutgläubige Dritte schützen.
 3
 
-77
-
-211.1
 Art. 210
 
 Formelle Einführung des Grundbuches
@@ -4044,6 +4038,9 @@ Art. 211
 Der definitiven Einführung des Grundbuches geht ein Verfahren zur Aufbewahrung von Dokumenten voraus.
 1
 
+77
+
+211.1
 Diese öffentliche Aufbewahrung wird begleitet von einer Aufforderung, mit
 welcher alle Personen eingeladen werden, innert einer Frist von 30 Tagen
 seit der letzten Publikation im Amtsblatt, die behaupteten dinglichen oder
@@ -4074,9 +4071,6 @@ Der Staatsrat regelt mittels Verordnung das entsprechende Verfahren und
 die Kosten.
 2
 
-78
-
-211.1
 Nach der Gutheissung oder Ablehnung der Einsprachen beschliesst der
 Staatsrat das Inkrafttreten des Grundbuches. Dieses Inkrafttreten wird im
 Amtsblatt publiziert.
@@ -4099,10 +4093,13 @@ des Zivilgesetzbuches, nicht entgegengehalten werden.
 Art. 214
 1
 
+78
+
 Abänderung des geltenden Rechts
 
 Das Gesetz über das Notariat vom 15. Mai 1942 wird abgeändert.
 
+211.1
 Das Stempelgesetz vom 14. November 1953 wird durch einen neuen Artikel 16bis ersetzt.
 2
 
@@ -4126,9 +4123,6 @@ Fürsorgerische Freiheitsentziehung entspricht der Fürsorgerischen
 Unterbringung;
 Entmündigung entspricht dem Entzug der Handlungsfähigkeit.
 
-79
-
-211.1
 Art. 215
 
 Aufhebungen
@@ -4151,34 +4145,41 @@ e)
 das Gesetz betreffend Bezeichnung des Appells- und Kassationsgerichtshofes als Gerichtsstelle für die Erkenntnis über zivilrechtliche
 Streitigkeiten wegen Nachahmung patentierter Gegenstände vom 25.
 Wintermonat 1889;
-f)
-das Gesetz betreffend die zuständige Gerichtsstelle in zivilrechtlichen
-Streitigkeiten, welche nach den Bestimmungen von Bundesgesetzen
-einer einzigen kantonalen Instanz zugewiesen werden vom 19. November 1902;
-g)
-das Gesetz betreffend die Zuständigkeit des Kantonsgerichtes in Sachen zivilrechtlicher Streitigkeiten über das Urheberrecht an Werken
-der Literatur und Kunst vom 13. November 1923;
-h)
-das Dekret vom 22. Mai 1985 über die Vollziehung des Bundesgesetzes vom 16. Dezember 1983 über die Änderung des Schweizerischen
-Zivilgesetzbuches (Persönlichkeitsschutz);
-i)
-das Dekret zu Artikel 6 § 3 der Europäischen Menschenrechtskonvention im Zivilbereich vom 12. November 1993;
-k)
-das Dekret betreffend die Bezeichnung der zuständigen Behörde für
-die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom
-25. März 1988;
-l)
-die Ausführungsverordnung vom 7. Oktober 1987 betreffend die Anwendung des Bundesgesetzes vom 5. Oktober 1984 über die Änderung des Schweizerischen Zivilgesetzbuches (Wirkungen der Ehe im
-Allgemeinen, Ehegüterrecht und Erbrecht);
-m) die Vollzugsverordnung betreffend die Einführung des neuen Kindesrechts vom 15. Juni 1978 ;
-80
+
+79
 
 211.1
+f)
+
+g)
+
+h)
+
+i)
+k)
+
+l)
+
+m)
 n)
 o)
 
 p)
 
+das Gesetz betreffend die zuständige Gerichtsstelle in zivilrechtlichen
+Streitigkeiten, welche nach den Bestimmungen von Bundesgesetzen
+einer einzigen kantonalen Instanz zugewiesen werden vom 19. November 1902;
+das Gesetz betreffend die Zuständigkeit des Kantonsgerichtes in Sachen zivilrechtlicher Streitigkeiten über das Urheberrecht an Werken
+der Literatur und Kunst vom 13. November 1923;
+das Dekret vom 22. Mai 1985 über die Vollziehung des Bundesgesetzes vom 16. Dezember 1983 über die Änderung des Schweizerischen
+Zivilgesetzbuches (Persönlichkeitsschutz);
+das Dekret zu Artikel 6 § 3 der Europäischen Menschenrechtskonvention im Zivilbereich vom 12. November 1993;
+das Dekret betreffend die Bezeichnung der zuständigen Behörde für
+die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom
+25. März 1988;
+die Ausführungsverordnung vom 7. Oktober 1987 betreffend die Anwendung des Bundesgesetzes vom 5. Oktober 1984 über die Änderung des Schweizerischen Zivilgesetzbuches (Wirkungen der Ehe im
+Allgemeinen, Ehegüterrecht und Erbrecht);
+die Vollzugsverordnung betreffend die Einführung des neuen Kindesrechts vom 15. Juni 1978 ;
 die Verordnung über die Adoption vom 29. März 1973;
 die Vollziehungsverordnung vom 7. Oktober 1981 zum Bundesgesetz
 vom 6. Oktober 1978 über die Änderung des Schweizerischen Zivilgesetzbuches (fürsorgliche Freiheitsentziehung);
@@ -4194,11 +4195,14 @@ a)
 b)
 c)
 
+80
+
 in Ausführung des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 15. Mai 1912;
 aufgrund von Artikel 52 Schlusstitel des Zivilgesetzbuches;
 in Ausführung von Bundesgesetzen, welche das Zivilgesetzbuch und
 das Obligationenrecht abänderten.
 
+211.1
 Art. 216
 1
 
@@ -6364,6 +6368,30 @@ Art. 10 Abs. 1, j)
 
 aufgehoben
 
+14.12.2017
+14.12.2017
+14.12.2017
+14.12.2017
+14.12.2017
+
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+
+Art. 31 Abs. 4, b)
+Art. 31 Abs. 6
+Art. 118f
+Art. 118f Abs. 1
+Art. 118f Abs. 2
+
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+
 Quelle Publikation
 BO/Abl. 13/2009,
 26/2010
@@ -6401,6 +6429,11 @@ BO/Abl. 22/2014,
 23/2014
 BO/Abl. 23/2016,
 39/2016
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
 
 89
 
@@ -6841,12 +6874,20 @@ Art. 31
 
 totalrevidiert
 
+Art. 31 Abs. 4, b)
+Art. 31 Abs. 6
 Titel 1.2.2.4a
 
+14.12.2017
+14.12.2017
 11.02.2009
 
+01.02.2018
+01.02.2018
 01.01.2013
 
+geändert
+eingefügt
 eingefügt
 
 Art. 32
@@ -6882,14 +6923,6 @@ Art. 35
 totalrevidiert
 
 Art. 36
-
-11.02.2009
-
-01.01.2013
-
-totalrevidiert
-
-Art. 37
 
 11.02.2009
 
@@ -6939,8 +6972,8 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-BO/Abl. 13/2009,
-26/2010
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -6958,7 +6991,7 @@ BO/Abl. 13/2009,
 
 211.1
 Element
-Art. 38
+Art. 37
 
 Beschluss
 11.02.2009
@@ -6967,6 +7000,14 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+totalrevidiert
+
+Art. 38
+
+11.02.2009
+
+01.01.2013
+
 aufgehoben
 
 Art. 39
@@ -7177,17 +7218,11 @@ Art. 59
 
 totalrevidiert
 
-Art. 59 Abs. 2
-
-14.09.2006
-
-01.01.2008
-
-geändert
-
 92
 
 Quelle Publikation
+BO/Abl. 13/2009,
+26/2010
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -7242,12 +7277,10 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-BO/Abl. 38/2006,
-44/2007
 
 211.1
 Element
-Art. 59 Abs. 3
+Art. 59 Abs. 2
 
 Beschluss
 14.09.2006
@@ -7256,6 +7289,14 @@ Inkrafttreten
 01.01.2008
 
 Änderung
+geändert
+
+Art. 59 Abs. 3
+
+14.09.2006
+
+01.01.2008
+
 eingefügt
 
 Art. 59 Abs. 4
@@ -7462,15 +7503,9 @@ Art. 83 Abs. 4
 
 geändert
 
-Art. 83 Abs. 5
-
-11.02.2009
-
-01.01.2011
-
-geändert
-
 Quelle Publikation
+BO/Abl. 38/2006,
+44/2007
 BO/Abl. 38/2006,
 44/2007
 BO/Abl. 38/2006,
@@ -7524,14 +7559,12 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-BO/Abl. 13/2009,
-26/2010
 
 93
 
 211.1
 Element
-Art. 83 Abs. 6
+Art. 83 Abs. 5
 
 Beschluss
 11.02.2009
@@ -7540,6 +7573,14 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+geändert
+
+Art. 83 Abs. 6
+
+11.02.2009
+
+01.01.2011
+
 geändert
 
 Art. 83 Abs. 7
@@ -7750,14 +7791,6 @@ Titel 1.3.2.2.1b
 
 eingefügt
 
-Art. 96c
-
-22.09.1999
-
-01.01.2000
-
-eingefügt
-
 94
 
 Quelle Publikation
@@ -7777,6 +7810,8 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
+BO/Abl. 13/2009,
+26/2010
 RO/AGS 1999 f 46, 395
 | d 47, 401
 RO/AGS 1999 f 46, 395
@@ -7813,22 +7848,28 @@ RO/AGS 1999 f 46, 395
 | d 47, 401
 BO/Abl. 13/2009,
 26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
 RO/AGS 1999 f 46, 395
 | d 47, 401
 
 211.1
 Element
-Art. 96c Abs. 1
+Art. 96c
 
 Beschluss
-11.02.2009
+22.09.1999
 
 Inkrafttreten
-01.01.2011
+01.01.2000
 
 Änderung
+eingefügt
+
+Art. 96c Abs. 1
+
+11.02.2009
+
+01.01.2011
+
 geändert
 
 Art. 96c Abs. 2
@@ -8035,23 +8076,9 @@ Art. 116
 
 totalrevidiert
 
-Art. 116
-
-11.02.2009
-
-01.01.2013
-
-totalrevidiert
-
-Art. 116
-
-06.05.2010
-
-01.01.2011
-
-totalrevidiert
-
 Quelle Publikation
+RO/AGS 1999 f 46, 395
+| d 47, 401
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -8105,15 +8132,12 @@ RO/AGS 2003 f 13, 292
 | d 13, 298
 RO/AGS 2003 f 13, 292
 | d 13, 298
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
 
 95
 
 211.1
 Element
-Art. 116a
+Art. 116
 
 Beschluss
 11.02.2009
@@ -8122,6 +8146,18 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+totalrevidiert
+
+Art. 116
+Art. 116a
+
+06.05.2010
+11.02.2009
+
+01.01.2011
+01.01.2013
+
+totalrevidiert
 eingefügt
 
 Art. 116b
@@ -8268,12 +8304,24 @@ Art. 118f
 
 eingefügt
 
+Art. 118f
+Art. 118f Abs. 1
+Art. 118f Abs. 2
 Art. 120 Abs. 2
 
+14.12.2017
+14.12.2017
+14.12.2017
 11.02.2009
 
+01.02.2018
+01.02.2018
+01.02.2018
 01.01.2011
 
+Titel geändert
+aufgehoben
+aufgehoben
 geändert
 
 Art. 121 Abs. 1
@@ -8316,12 +8364,77 @@ Art. 123a
 
 aufgehoben
 
+96
+
+Quelle Publikation
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+RO/AGS 2003 f 13, 292
+| d 13, 298
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 26/2010
+BO/Abl. 26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 13/2009,
+26/2010
+
+211.1
+Element
 Art. 124 Abs. 2
 
+Beschluss
 11.02.2009
 
+Inkrafttreten
 01.01.2011
 
+Änderung
 aufgehoben
 
 Art. 134
@@ -8340,77 +8453,12 @@ Art. 136
 
 aufgehoben
 
-96
-
-Quelle Publikation
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-RO/AGS 2003 f 13, 292
-| d 13, 298
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 26/2010
-BO/Abl. 26/2010
-BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-
-211.1
-Element
 Art. 162 Abs. 1
 
-Beschluss
 16.06.2011
 
-Inkrafttreten
 01.11.2011
 
-Änderung
 geändert
 
 Art. 162 Abs. 2
@@ -8558,6 +8606,12 @@ Art. 215 Abs. 1, a)
 geändert
 
 Quelle Publikation
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
 BO/Abl. 28/2011,
 41/2011
 BO/Abl. 28/2011,

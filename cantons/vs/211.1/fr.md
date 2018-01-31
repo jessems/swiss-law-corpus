@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/96227/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/96228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 d'application du code civil suisse
 (LACC)
-du 24.03.1998 (état 01.10.2016)
+du 24.03.1998 (état 01.02.2018)
 
 Le Grand Conseil du canton du Valais
 vu l'article 52 du Titre final du code civil suisse;
@@ -715,14 +715,16 @@ des frais ne peuvent être prélevées sur les biens de la personne concernée:
 4
 
 a)
-b)
 
 le curateur perçoit, en sus du remboursement de ses frais, une indemnité correspondant au 70 pour cent de la rémunération ordinaire;
-les coûts du mandat sont à la charge de la commune de domicile de
-la personne concernée.
-
+b) * les coûts du mandat sont à la charge de la commune de domicile de
+la personne concernée. Cette dernière est tenue de rembourser
+l'avance effectuée par la commune dès son retour à meilleure fortune.
 Les prétentions du curateur échoient à son employeur lorsqu'il exerce l'activité à titre professionnel (art. 404 al. 1 CC).
 5
+
+Les dispositions d'exécution de la présente loi sont arrêtées dans l'ordonnance sur la protection de l'enfant et de l'adulte du 22 août 2012. *
+6
 
 1.2.2.4a Exercice de la curatelle *
 Art. 32 *
@@ -740,6 +742,9 @@ L'exercice de la curatelle est soumis au même régime juridique, que la
 mesure concerne la protection de l'enfant ou celle de l'adulte.
 3
 
+13
+
+211.1
 Art. 33 *
 
 Inventaire
@@ -753,9 +758,6 @@ Si l'autorité de protection ordonne un inventaire public (art. 405 al. 3 CC),
 les articles 106 et 108 de la présente loi sont applicables par analogie.
 2
 
-13
-
-211.1
 Lorsque l'établissement de l'inventaire représente une charge importante,
 l'autorité de protection peut solliciter le concours du service officiel de la curatelle.
 3
@@ -806,6 +808,9 @@ les immeubles dont la valeur apparaît supérieure à 50'000 francs.
 Une publication indiquant le lieu, le jour et l'heure des enchères doit précéder la vente. Elle doit paraître deux fois s'il s'agit de ventes immobilières.
 4
 
+14
+
+211.1
 Art. 36 *
 
 Comptes et rapports d'activité
@@ -819,9 +824,6 @@ Le curateur doit tenir à disposition de l'autorité de protection toutes les
 pièces justificatives des écritures comptables.
 2
 
-14
-
-211.1
 Pour le surplus, les exigences formelles des comptes et des rapports que
 le curateur doit soumettre périodiquement à l'autorité de protection (art.
 410 et 411 CC) sont arrêtées par le Conseil d'Etat.
@@ -872,6 +874,9 @@ Art. 45 *
 
 …
 
+15
+
+211.1
 Art. 46 *
 
 …
@@ -883,9 +888,7 @@ Art. 47 *
 Art. 48 *
 
 …
-15
 
-211.1
 Art. 49 *
 
 …
@@ -2232,22 +2235,14 @@ al. 2 CC).
 
 L'audition de l'enfant est régie par l'article 314a CC.
 
-Art. 118f * f) Expertises
-Sous réserve des mesures provisionnelles dictées par l'urgence, une expertise médico-psychiatrique est ordonnée:
+Art. 118f * f) Certificat médical *
 1
 
-a)
+…*
 
-b)
-
-lorsqu'il existe des doutes quant aux facultés mentales ou à l'équilibre
-psychique de la personne concernée et que la décision à prendre
-peut en être influencée;
-pour toute décision relative à un placement ou à un traitement involontaire lié à un trouble psychique.
-
-L'expertise ne peut donner lieu à un placement institutionnel involontaire
-qu'aux conditions prévues par l'article 449 CC.
 2
+
+…*
 
 Dans la règle, le constat de l'état d'incapacité de discernement qui conditionne la mise en œuvre des mesures personnelles anticipées (art. 360 ss
 CC) ou des mesures appliquées de plein droit (art. 374 CC) est établi par la
@@ -2271,9 +2266,6 @@ l'ouverture des dispositions à cause de mort contenant une reconnaissance
 de paternité.
 2
 
-39
-
-211.1
 1.3.2.2.9 Consignation judiciaire
 Art. 120
 
@@ -2287,6 +2279,9 @@ juge compétent à teneur de dispositions spéciales. Dans les autres cas, la
 consignation est prononcée par le tribunal de district. *
 2
 
+39
+
+211.1
 Art. 121
 
 Procédure
@@ -2321,9 +2316,6 @@ Valais.
 1.3.2.2.10 … *
 Art. 123a * …
 
-40
-
-211.1
 2 Droit cantonal complémentaire et organique
 2.1 Dispositions de droit cantonal complémentaire
 2.1.1 Dispositions générales
@@ -2337,8 +2329,11 @@ droit civil valaisan supplétif, à moins que la présente loi n'en dispose diff
 
 2
 
+40
+
 …*
 
+211.1
 Art. 125
 
 Coutumes et usages locaux
@@ -2371,15 +2366,11 @@ Ces corporations sont régies:
 
 a)
 b)
+c)
 
 par leurs statuts et règlements tels qu'approuvés par le Conseil
 d'Etat, sous réserve des dispositions légales impératives;
 par la présente loi, à défaut par l'usage local;
-41
-
-211.1
-c)
-
 subsidiairement, par les dispositions de la société coopérative appliquées à titre de droit cantonal supplétif.
 
 Art. 127
@@ -2396,6 +2387,9 @@ Il en va de même pour les nouvelles sociétés ou consortages résultant de
 fusion ou d'absorption.
 2
 
+41
+
+211.1
 L'approbation ne peut être refusée que pour des motifs importants, notamment parce que les statuts ou règlements ne contiennent pas les dispositions nécessaires au fonctionnement de la corporation. Le refus d'approbation ne peut être entrepris par la voie civile ou administrative.
 3
 
@@ -2435,9 +2429,6 @@ Les biens sociaux objets de cette exploitation ne peuvent être aliénés ou
 engagés de façon à l'entraver ou à la rendre difficile à l'excès.
 2
 
-42
-
-211.1
 Art. 130
 
 Droit des consorts
@@ -2455,6 +2446,9 @@ le droit de vote à l'assemblée générale est proportion de l'importance des
 parts.
 3
 
+42
+
+211.1
 Les statuts peuvent ne conférer le droit de participer à l'assemblée générale et d'autres droits sociaux qu'à certains consorts (allodiateurs). Les nonallodiateurs conservent alors le droit à être renseignés sur la gestion.
 4
 
@@ -2494,9 +2488,6 @@ La responsabilité des établissements et des corporations de droit public
 cantonal et communal est régie par la loi sur la responsabilité des collectivités publiques et de leurs agents.
 1
 
-43
-
-211.1
 Elle trouve également application à l'exécution des tâches pour lesquelles
 le droit fédéral a prescrit un régime particulier de responsabilité, dans les limites de ce droit.
 2
@@ -2511,6 +2502,9 @@ fonctionnaire responsable en vertu du droit fédéral.
 1
 
 Art. 134 * …
+43
+
+211.1
 2.1.4 De la famille
 Art. 135
 
@@ -2539,16 +2533,16 @@ valaisan restent en vigueur à titre d'usage local dont la teneur est la suivant
 1
 
 Art. 862:
-
-44
-
-211.1
 Dans la formation et composition des lots, on doit éviter autant que possible de morceler les fonds; et il convient de faire entrer dans chaque lot,
 s'il se peut, la même quantité de meubles, d'immeubles, de droits ou de
 créances de même nature et valeur.
 Art. 863:
 L'inégalité des lots en nature se compense par un retour, soit en créances,
 soit en argent.
+
+44
+
+211.1
 2.1.6 De la propriété en général
 Art. 139
 
@@ -2585,6 +2579,8 @@ a)
 b)
 c)
 
+d)
+
 les effets mobiliers attachés à un fonds à perpétuelle demeure, tels
 que clés, glaces, tableaux et autres ornements d'une habitation;
 les statues, même non fixées, lorsqu'elles sont placées dans une
@@ -2592,14 +2588,12 @@ niche pratiquée exprès pour les recevoir;
 dans les fonds industriels, les objets servant à l'exploitation, tels que
 mobilier d'hôtel, moteurs et autres machines, s'ils ne sont pas déjà
 partie intégrante de l'immeuble;
-45
-
-211.1
-d)
-
 le fumier se trouvant sur un fonds agricole et destiné à sa culture, ainsi que les échalas et tuteurs, dès qu'ils ont été employés une fois,
 mais non pas le bétail appartenant à l'exploitation agricole.
 
+45
+
+211.1
 2.1.7 Des rapports de voisinage en général
 Art. 141
 
@@ -2648,14 +2642,13 @@ Cette présomption est renversée lorsque trouvent application les articles
 3
 
 Art. 493 al. 2:
-
-46
-
-211.1
 Si les fonds ne sont pas de niveau, et qu'un mur soutienne le terrain le plus
 élevé, le mur est censé appartenir exclusivement au propriétaire du fonds
 que le mur soutient.
 Art. 494:
+46
+
+211.1
 Il y a marque de non-mitoyenneté:
 a) lorsqu'il y a des ouvertures existantes, telles que portes et fenêtres, ou
 des signes de ces anciennes ouvertures, comme tablettes, cadres et corniches;
@@ -2684,15 +2677,15 @@ du code civil valaisan, dans la teneur qui suit:
 Art. 495:
 La réparation et la reconstruction du mur mitoyen sont à la charge de tous
 ceux qui y ont droit, et proportionnellement au droit de chacun.
-
-47
-
-211.1
 Art. 496:
 Cependant, tout copropriétaire d'un mur mitoyen peut se dispenser de
 contribuer aux réparations et reconstructions, en abandonnant le droit de
 mitoyenneté, pourvu que le mur mitoyen ne soutienne pas un bâtiment qui
 lui appartienne, et pourvu qu'il n'y ait pas obligation de clore.
+
+47
+
+211.1
 Cet abandon ne peut empêcher que celui qui a renoncé à la mitoyenneté
 ne soit tenu aux réparations auxquelles il aurait donné lieu par son fait.
 Art. 497:
@@ -2714,12 +2707,12 @@ Dans les cas prévus par le présent article et par l'article précédent, le co
 qu'il souffrirait, même temporairement, à l'occasion de l'exhaussement ou
 de la nouvelle construction.
 Art. 500:
-48
-
-211.1
 Le voisin qui n'a pas contribué à l'exhaussement peut en acquérir la mitoyenneté, en payant la moitié de la dépense qu'il a coûté et la valeur utile
 de la moitié du sol fourni pour l'excédent d'épaisseur, s'il y en a.
 Art. 501:
+48
+
+211.1
 Tout propriétaire, dont le fonds joint immédiatement le mur du voisin, a de
 même la faculté de le rendre mitoyen, en tout ou partie, en remboursant au
 maître du mur la moitié de sa valeur, ou la moitié de la valeur de la portion
@@ -6437,6 +6430,30 @@ Art. 10 al. 1, j)
 
 abrogé
 
+14.12.2017
+14.12.2017
+14.12.2017
+14.12.2017
+14.12.2017
+
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+
+Art. 31 al. 4, b)
+Art. 31 al. 6
+Art. 118f
+Art. 118f al. 1
+Art. 118f al. 2
+
+modifié
+introduit
+titre modifié
+abrogé
+abrogé
+
 84
 
 BO/Abl. 26/2010
@@ -6465,6 +6482,11 @@ BO/Abl. 22/2014,
 23/2014
 BO/Abl. 23/2016,
 39/2016
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
 
 211.1
 
@@ -6903,10 +6925,16 @@ Art. 31
 
 01.01.2013
 
+Art. 31 al. 4, b)
+Art. 31 al. 6
 Titre 1.2.2.4a
 
+14.12.2017
+14.12.2017
 11.02.2009
 
+01.02.2018
+01.02.2018
 01.01.2013
 
 révisé
@@ -6917,6 +6945,8 @@ révisé
 totalement
 révisé
 totalement
+modifié
+introduit
 introduit
 
 Art. 32
@@ -6944,12 +6974,6 @@ Art. 35
 01.01.2013
 
 Art. 36
-
-11.02.2009
-
-01.01.2013
-
-Art. 37
 
 11.02.2009
 
@@ -6996,8 +7020,8 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-BO/Abl. 13/2009,
-26/2010
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -7026,17 +7050,13 @@ révisé
 totalement
 révisé
 totalement
-révisé
-totalement
 
 211.1
 Elément
 
 Décision
 
-Modification
-
-Source publication
+Art. 37
 
 11.02.2009
 
@@ -7044,9 +7064,18 @@ Entrée en
 vigueur
 01.01.2013
 
-Art. 38
-Art. 39
+Modification
 
+Source publication
+
+Art. 38
+
+11.02.2009
+
+01.01.2013
+
+révisé
+totalement
 abrogé
 
 11.02.2009
@@ -7247,15 +7276,8 @@ Titre 1.2.2.7
 
 modifié
 
-Art. 59
-
-11.02.2009
-
-01.01.2013
-
-révisé
-totalement
-
+BO/Abl. 13/2009,
+26/2010
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -7308,8 +7330,8 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-BO/Abl. 13/2009,
-26/2010
+
+Art. 39
 
 87
 
@@ -7318,19 +7340,26 @@ Elément
 
 Décision
 
+Art. 59
+
+11.02.2009
+
+Entrée en
+vigueur
+01.01.2013
+
 Modification
 
 Source publication
 
+Art. 59 al. 2
+
 14.09.2006
 
-Entrée en
-vigueur
 01.01.2008
 
-Art. 59 al. 2
-Art. 59 al. 3
-
+révisé
+totalement
 modifié
 
 14.09.2006
@@ -7535,14 +7564,8 @@ Art. 83 al. 3
 
 modifié
 
-Art. 83 al. 4
-
-11.02.2009
-
-01.01.2011
-
-modifié
-
+BO/Abl. 13/2009,
+26/2010
 BO/Abl. 38/2006,
 44/2007
 BO/Abl. 38/2006,
@@ -7596,8 +7619,8 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-BO/Abl. 13/2009,
-26/2010
+
+Art. 59 al. 3
 
 88
 
@@ -7618,10 +7641,18 @@ Entrée en
 vigueur
 01.01.2011
 
+Art. 83 al. 4
 Art. 83 al. 5
-Art. 83 al. 6
 
 modifié
+
+11.02.2009
+
+01.01.2011
+
+modifié
+
+Art. 83 al. 6
 
 11.02.2009
 
@@ -7821,14 +7852,8 @@ Art. 96b
 
 introduit
 
-Art. 96b
-
-11.02.2009
-
-01.01.2011
-
-abrogé
-
+BO/Abl. 13/2009,
+26/2010
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -7881,8 +7906,6 @@ BO/Abl. 13/2009,
 26/2010
 RO/AGS 1999 f 46, 395
 | d 47, 401
-BO/Abl. 13/2009,
-26/2010
 
 89
 
@@ -7895,16 +7918,24 @@ Modification
 
 Source publication
 
-22.09.1999
+11.02.2009
 
 Entrée en
 vigueur
+01.01.2011
+
+Art. 96b
+Titre 1.3.2.2.1b
+
+abrogé
+
+22.09.1999
+
 01.01.2000
 
-Titre 1.3.2.2.1b
-Art. 96c
-
 introduit
+
+Art. 96c
 
 22.09.1999
 
@@ -8105,17 +8136,15 @@ Art. 115 al. 1
 modifié
 
 Art. 115 al. 1
-Art. 115 al. 2
 
 06.05.2010
-06.03.2003
 
 01.01.2011
-01.09.2003
 
 modifié
-introduit
 
+BO/Abl. 13/2009,
+26/2010
 RO/AGS 1999 f 46, 395
 | d 47, 401
 RO/AGS 1999 f 46, 395
@@ -8169,8 +8198,6 @@ BO/Abl. 13/2009,
 RO/AGS 2003 f 13, 292
 | d 13, 298
 BO/Abl. 26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
 
 90
 
@@ -8179,7 +8206,9 @@ Elément
 
 Décision
 
-Art. 116
+Modification
+
+Source publication
 
 06.03.2003
 
@@ -8187,9 +8216,14 @@ Entrée en
 vigueur
 01.09.2003
 
-Modification
+Art. 115 al. 2
+Art. 116
 
-Source publication
+introduit
+
+06.03.2003
+
+01.09.2003
 
 Art. 116
 
@@ -8197,11 +8231,23 @@ Art. 116
 
 01.01.2013
 
+Art. 116
+
+06.05.2010
+
+01.01.2011
+
+RO/AGS 2003 f 13, 292
+| d 13, 298
 RO/AGS 2003 f 13, 292
 | d 13, 298
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 26/2010
+
+Art. 116a
+
+11.02.2009
 
 01.01.2013
 
@@ -8212,16 +8258,6 @@ totalement
 révisé
 totalement
 introduit
-
-Art. 116
-
-06.05.2010
-
-01.01.2011
-
-Art. 116a
-
-11.02.2009
 
 Art. 116b
 
@@ -8367,12 +8403,24 @@ Art. 118f
 
 introduit
 
+Art. 118f
+Art. 118f al. 1
+Art. 118f al. 2
 Art. 120 al. 2
 
+14.12.2017
+14.12.2017
+14.12.2017
 11.02.2009
 
+01.02.2018
+01.02.2018
+01.02.2018
 01.01.2011
 
+titre modifié
+abrogé
+abrogé
 modifié
 
 Art. 121 al. 1
@@ -8391,22 +8439,6 @@ Titre 1.3.2.2.10
 
 introduit
 
-Titre 1.3.2.2.10
-
-11.02.2009
-
-01.01.2011
-
-abrogé
-
-Art. 123a
-
-09.11.2006
-
-01.07.2007
-
-introduit
-
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -8445,14 +8477,13 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
 BO/Abl. 13/2009,
 26/2010
 RO/AGS 1999 f 46, 395
 | d 47, 401
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 13/2009,
-26/2010
 BO/Abl. 48/2006,
 22/2007
 
@@ -8473,10 +8504,26 @@ Entrée en
 vigueur
 01.01.2011
 
+Titre 1.3.2.2.10
 Art. 123a
-Art. 124 al. 2
 
 abrogé
+
+09.11.2006
+
+01.07.2007
+
+introduit
+
+Art. 123a
+
+11.02.2009
+
+01.01.2011
+
+abrogé
+
+Art. 124 al. 2
 
 11.02.2009
 
@@ -8652,6 +8699,10 @@ Art. 215 al. 1, a)
 
 modifié
 
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 48/2006,
+22/2007
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
