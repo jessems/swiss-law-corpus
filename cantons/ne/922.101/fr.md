@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.101"
 title: "Règlement d'exécution de la loi sur la faune sauvage"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54473/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/54474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10237"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur la faune sauvage (RLFS)
 
 Etat au
 er
-1 août 2013
+1 février 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la faune sauvage, du 7 février 19951);
@@ -270,7 +270,7 @@ Régime de
 l'autorisation
 a) conditions
 
-Art 12 L'autorisation requise pour la capture, l'accueil en vue de détention, la
+Art. 12 L'autorisation requise pour la capture, l'accueil en vue de détention, la
 détention et l'élevage d'animaux appartenant à la faune sauvage, selon l'article
 13 de la loi, n'est accordée que pour autant:
 a) qu'elle soit justifiée par des circonstances particulières, telles qu'un intérêt
@@ -306,6 +306,7 @@ détention des
 
 Art. 15 Les dispositions qui précèdent s'appliquent par analogie au
 ramassage et à la détention des oeufs.
+Art. 15a10) La capture des escargots est régie par un arrêté spécifique.
 Section 2 : Naturalisation d'animaux protégés
 
 Régime de
@@ -329,7 +330,15 @@ Section 3 : Animaux domestiques
 Chiens
 a) saisie et mise
 en fourrière
+10)
 
+4
+
+er
+
+Introduit par A du 31 janvier 2018 (FO 2018 N° 5) avec effet au 1 février 2018
+
+922.101
 Art. 18 1Les chiens surpris à errer, quêter, poursuivre ou chasser des
 animaux sauvages peuvent être saisis par les agents de la police de la faune
 et mis en fourrière aux frais de leur détenteur.
@@ -337,9 +346,6 @@ et mis en fourrière aux frais de leur détenteur.
 
 Celui-ci en est immédiatement informé.
 
-4
-
-922.101
 3
 
 Le service dispose du chien si, après avoir été formellement invité à en
@@ -361,7 +367,7 @@ Section 4 : Dommage causés par la faune
 Annonce
 immédiate
 
-Art. 2110) 1Pour être indemnisés aux conditions prévues par les articles 55 et
+Art. 2111) 1Pour être indemnisés aux conditions prévues par les articles 55 et
 56 de la loi, les dommages causés à la forêt, aux pâturages, aux cultures et
 aux animaux de rente par les différentes espèces de gibier, ainsi que par le
 lynx et le castor, doivent être annoncés par écrit au service dès leur
@@ -373,7 +379,7 @@ l’avoir rempli, daté et signé, l’adresse à l’expert désigné.
 Instruction de la
 demande
 
-Art. 2211) 1Le chef de la section faune fait immédiatement constater et estimer
+Art. 2212) 1Le chef de la section faune fait immédiatement constater et estimer
 les dégâts par un des experts désignés par le département.
 2
 
@@ -396,9 +402,24 @@ Il transmet ensuite le dossier au département avec ses propositions.
 Montant de
 l'indemnité
 
-Art. 2312) 1L'indemnité, qui ne dépasse pas 90% du dommage, est fixée selon
+Art. 2313) 1L'indemnité, qui ne dépasse pas 90% du dommage, est fixée selon
 un barème adopté par le département, après consultation du service de
 l'agriculture.
+
+11)
+
+o
+
+Teneur selon A du 20 février 2006 (FO 2006 N 15)
+Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 12 novembre 2008 (FO 2008 N°
+52) et A du 24 avril 2013 (FO 2013 N° 17) avec effet immédiat
+13)
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) et R du 22 juin 2009 (FO 2009 N° 25)
+12)
+
+5
+
+922.101
 2
 
 Elle est réduite ou supprimée:
@@ -406,20 +427,6 @@ Elle est réduite ou supprimée:
 a) aux conditions prévues par l'article 56 de la loi;
 b) dans la mesure où l'avis tardif des dommages empêche le service soit
 d'ordonner les mesures de prévention ou de contrôle nécessaires en vue
-10)
-
-o
-
-Teneur selon A du 20 février 2006 (FO 2006 N 15)
-Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 12 novembre 2008 (FO 2008 N°
-52) et A du 24 avril 2013 (FO 2013 N° 17) avec effet immédiat
-12)
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) et R du 22 juin 2009 (FO 2009 N° 25)
-11)
-
-5
-
-922.101
 d'éviter une aggravation des dégâts constatés, soit de faire évaluer avec
 exactitude le montant des dégâts par l'expert;
 c) lorsque les travaux de remise en état n’ont pas été exécutés, bien que le
@@ -428,7 +435,7 @@ restitué; la poursuite pénale est réservée.
 Versement de
 l’indemnité.
 
-Art. 23a13) 1En cas d’indemnisation de travaux de remise en état, l’indemnité
+Art. 23a14) 1En cas d’indemnisation de travaux de remise en état, l’indemnité
 n’est versée qu’après que le service a reçu du lésé le formulaire, daté et signé,
 attestant que ces travaux ont été exécutés. Toutefois, le lésé peut renoncer à
 exécuter ces travaux et être indemnisé uniquement sur les dommages
@@ -439,7 +446,7 @@ Sous réserve du premier alinéa, l’indemnité est versée au plus tard à la 
 l’année civile au cours de laquelle le dommage a été constaté.
 Frais
 
-Art. 2414)
+Art. 2415)
 
 1
 
@@ -459,7 +466,7 @@ Indemnités
 versées aux
 experts
 
-Art. 2515) 1Pour leur vacation, les experts mandatés par le service reçoivent
+Art. 2516) 1Pour leur vacation, les experts mandatés par le service reçoivent
 une indemnité identique à celle versée aux membres du Grand Conseil.
 2
 
@@ -485,9 +492,21 @@ gestion ordinaire
 Art. 27 Indépendamment des mesures temporaires visant à la régulation des
 populations d'animaux protégés (art. 17) et des autres mesures à prendre
 contre les espèces d'animaux sauvages qui causent des dommages
+
+14)
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15)
+o
+Teneur selon A du 7 mai 2003 (FO 2003 N 36)
+16)
+Teneur selon A du 29 octobre 2003 (FO 2003 N° 84)
+15)
+
+6
+
+922.101
 importants (art. 54), qui sont du ressort du département, le service est autorisé
 à accomplir tous les actes nécessités par la gestion ordinaire de la faune.
-
 Animaux tués sans Art. 28
 autorisation
 
@@ -495,19 +514,6 @@ autorisation
 
 Le gibier et les animaux protégés tués sans autorisation sont acquis
 à l'Etat. Il en est de même des animaux blessés qui doivent être abattus.
-
-13)
-
-Introduit par A du 20 février 2006 (FO 2006 N° 15)
-o
-Teneur selon A du 7 mai 2003 (FO 2003 N 36)
-15)
-Teneur selon A du 29 octobre 2003 (FO 2003 N° 84)
-14)
-
-6
-
-922.101
 2
 
 La viande peut être vendue par les soins de la gendarmerie ou du service, au
@@ -542,9 +548,9 @@ Abrogation
 
 Art. 31 Sont abrogés:
 a) le règlement d'exécution de la loi cantonale sur la chasse, du 6 juillet
-197916);
+197917);
 b) l'arrêté concernant la durée journalière de la chasse et de la pêche en cas
-d'introduction de l'heure d'été en Suisse, du 23 décembre 198117).
+d'introduction de l'heure d'été en Suisse, du 23 décembre 198118).
 
 Entrée en vigueur
 
@@ -559,8 +565,8 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-16)
 17)
+18)
 
 RLN VII 400
 RLN VIII 141
