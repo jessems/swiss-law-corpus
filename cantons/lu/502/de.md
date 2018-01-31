@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/53386/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/53388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 502
 Verordnung
 zum Gesetz über die Gymnasialbildung
 (GymBV)
-vom 19. Juni 2001 (Stand 1. August 2017)
+vom 19. Juni 2001 (Stand 1. Februar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 20011,
@@ -75,7 +75,8 @@ Die einzelnen Kantonsschulen sind Abteilungen der Dienststelle Gymnasialbildung.
 § 2
 
 Ausbildungsgänge
-Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule führen zur schweizerisch anerkannten Maturität.
+Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule für Erwachsene führen
+zur schweizerisch anerkannten Maturität. *
 1
 
 2
@@ -106,9 +107,9 @@ oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Ph
 
 2
 
-Zusatzfächer sind Wirtschaft und Recht, Informatik, Turnen und Sport, Religionskunde
-und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft,
-die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
+Zusatzfächer sind Wirtschaft und Recht, Informatik, Sport, Religionskunde und Ethik,
+Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel
+genehmigt worden sind. *
 
 § 5
 
@@ -227,16 +228,10 @@ In der Regel nehmen die Schulleitung und, sofern dies von der Schulkommission an
 
 Aufgaben
 Die Schulkommission
-a.
-überprüft die Umsetzung der kantonalen Strategie sowie des Konzeptes für die
-Qualitätssicherung und -entwicklung an der Schule,
+a. * überprüft die Umsetzung der Massnahmen aus der kantonalen Strategie, die Erreichung der Jahresziele der Schule und die Umsetzung der Massnahmen der Qualitätssicherung und -entwicklung an der Schule,
+abis. * nimmt den jährlichen Bericht der Schulleitung zur Kenntnis,
 b.
 sorgt im Rahmen der kantonalen Mittelschulpolitik zusammen mit der Schulleitung für die Verankerung der Schule in der Region,
-c.
-arbeitet mit der Schulleitung zusammen und wird von ihr regelmässig über das
-Angebot, die Organisation und den Schulbetrieb informiert,
-d.
-pflegt den Kontakt zu den Lehrpersonen,
 1
 
 4
@@ -250,6 +245,12 @@ Nr. 502
 
 5
 
+c. *
+
+arbeitet mit der Schulleitung und der Dienststelle Gymnasialbildung zusammen
+und wird von ihnen regelmässig über das Angebot, die Organisation, den Schulbetrieb und übergeordnete Themen aus dem Bildungsbereich informiert,
+d.
+pflegt den Kontakt zu den Lehrpersonen,
 e.
 gibt sich ein Geschäftsreglement.
 2
@@ -297,10 +298,6 @@ c.
 entscheidet über Gesuche um den Wechsel eines Schwerpunkt- oder eines Ergänzungsfachs,
 d.
 entscheidet über die Gewährung von Förderangeboten,
-e.
-entscheidet in allen übrigen Fragen des Angebots, der Organisation und des
-Betriebs, soweit die Entscheidungskompetenz nicht einer andern Stelle zugeordnet
-ist.
 1
 
 6
@@ -310,6 +307,12 @@ SRL Nr. 73a
 6
 
 Nr. 502
+
+e.
+
+entscheidet in allen übrigen Fragen des Angebots, der Organisation und des
+Betriebs, soweit die Entscheidungskompetenz nicht einer andern Stelle zugeordnet
+ist.
 
 § 15
 1
@@ -362,10 +365,6 @@ und/oder eine schulpsychologische Eignungsabklärung anordnen.
 Wer von einem Gymnasium des Kantons Luzern in den gleichen Ausbildungsgang eines anderen Gymnasiums des Kantons Luzern übertritt, behält den bisherigen Promotionsstatus.
 1
 
-2
-
-Der Übertritt von einem Langzeitgymnasium des Kantons Luzern in ein Kurzzeitgymnasium des Kantons Luzern ist in begründeten Fällen möglich. Voraussetzung ist in jedem Fall die Promotion an der bisherigen Schule. Die Schulleitung entscheidet über die
-Aufnahme.
 7
 
 SRL Nr. 405b
@@ -374,6 +373,10 @@ Nr. 502
 
 7
 
+2
+
+Der Übertritt von einem Langzeitgymnasium des Kantons Luzern in ein Kurzzeitgymnasium des Kantons Luzern ist in begründeten Fällen möglich. Voraussetzung ist in jedem Fall die Promotion an der bisherigen Schule. Die Schulleitung entscheidet über die
+Aufnahme.
 3
 
 Die Aufnahme von Lernenden aus nichtgymnasialen Mittelschulen, ausserkantonalen
@@ -430,6 +433,10 @@ ordentlichen Übertrittsverfahrens abgewiesen wurden, können nicht als Gäste a
 
 Die Schulleitung kann Gäste als ordentliche Lernende aufnehmen, sofern sie die Promotionsbedingungen gemäss § 33 oder § 33a erfüllen. *
 
+8
+
+Nr. 502
+
 § 22
 
 Hospitierende
@@ -437,10 +444,6 @@ Die Schulleitung kann Kandidatinnen und Kandidaten, die ein begründetes Interes
 und genügende Vorkenntnisse nachweisen, den Besuch einzelner Fächer in Klassen der
 Oberstufe des Langzeitgymnasiums sowie in Klassen des Kurzzeitgymnasiums gestatten.
 1
-
-8
-
-Nr. 502
 
 3.2 Maturitätsschule für Erwachsene
 § 23
@@ -488,6 +491,10 @@ Die Fachlehrpersonen und die Schulleitung legen die Aufnahmebedingungen entsprec
 
 Die Schulleitung entscheidet aufgrund einer individuellen Abklärung über die Aufnahme.
 
+Nr. 502
+
+9
+
 4 Zeugnisse und Notengebung
 § 26
 1
@@ -503,11 +510,6 @@ und allfällige Bemerkungen der Klassenkonferenz.
 3
 
 Massgebend für die Promotion ist das Zeugnis am Ende jedes Schuljahres. Das Zeugnis am Ende des ersten Semesters jedes Schuljahres hat nur informativen Charakter. *
-
-Nr. 502
-
-9
-
 4
 
 In den Promotionsfächern gelten die Noten im Jahreszeugnis als Jahresnoten, unabhängig davon, ob sie ein Semester oder ein Jahr unterrichtet wurden. *
@@ -564,6 +566,10 @@ halbe Pluspunkte.
 Die Leistungsbeurteilung durch Noten kann durch einen Lernbericht ergänzt werden.
 Die Schulleitung entscheidet über die Ergänzung der Noten mit Lernberichten.
 
+10
+
+Nr. 502
+
 § 29
 
 Verhaltensbeurteilungen
@@ -582,10 +588,6 @@ III
 gut
 mangelhaft
 ungenügend
-
-10
-
-Nr. 502
 
 § 30
 
@@ -632,6 +634,10 @@ An den Langzeit- und Kurzzeitgymnasien entscheidet die Klassenkonferenz am Ende
 des Schuljahres über die Promotion der Lernenden in das nächste Schuljahr.
 1
 
+Nr. 502
+
+11
+
 2
 
 Bei schuljahrübergreifenden Auszeiten entscheidet die Klassenkonferenz über die Promotion nach der Rückkehr der Lernenden auf der Basis der Noten aus den beiden TeilSchuljahren.
@@ -642,13 +648,7 @@ a.
 einen Durchschnitt gemäss § 34 Absatz 1 von mindestens 4,00 und in den Promotionsfächern gemäss § 34 Absatz 2 höchstens eineinhalb Mangelpunkte oder
 b.
 einen Durchschnitt von mindestens 4,30 und höchstens zwei Mangelpunkte aufweist.
-
-Nr. 502
-
-11
-
 4
-
 Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
 
 § 33a *
@@ -668,8 +668,7 @@ Mangelpunkte nicht grösser ist als die einfache Summe ihrer Pluspunkte.
 Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
 4
 
-Die Promotion kann Lernenden verweigert werden, wenn sie mehr als einen Sechstel
-der erteilten Unterrichtsstunden nicht besucht haben.
+Die Promotion und die Zulassung zu den Abschlussprüfungen kann Lernenden verweigert werden, wenn sie nicht mindestens 85 Prozent des Präsenzunterrichts und 85 Prozent der Unterrichtstunden in den einzelnen Fächer besucht haben. *
 
 § 34
 1
@@ -701,6 +700,10 @@ Lernende, welche die Promotionsbedingungen nicht erfüllen, haben das Schuljahr 
 wiederholen.
 1
 
+12
+
+Nr. 502
+
 2
 
 Lernende dürfen in der Regel nur einmal ein Schuljahr wiederholen. Eine zweite Wiederholung ist nur möglich, wenn dafür eine schulpsychologische Empfehlung vorliegt.
@@ -709,17 +712,13 @@ Lernende dürfen in der Regel nur einmal ein Schuljahr wiederholen. Eine zweite 
 Eine Wiederholung des ersten Schuljahres an Langzeit- und Kurzzeitgymnasien ist in
 der Regel nicht möglich.
 4
-5
 
 Das gleiche Schuljahr kann nur einmal wiederholt werden.
 
+5
+
 Für Lernende, welche die Maturitätsprüfung nicht bestanden haben, gelten die Absätze
 2 und 4 nicht.
-
-12
-
-Nr. 502
-
 6
 
 An der Maturitätsschule für Erwachsene können der Vorkurs sowie ein weiteres Schuljahr wiederholt werden.
@@ -760,10 +759,15 @@ Die Beziehung zwischen der Organisation und der Schulleitung ist in Statuten zu 
 
 § 42
 1
-2
 
 Urlaub
 Die Schulleitung kann Lernenden auf begründetes Gesuch hin Urlaub erteilen.
+
+Nr. 502
+2
+
+13
+
 Die Schulleitung regelt das Nähere in Richtlinien.
 
 § 43
@@ -776,10 +780,6 @@ Fächer dispensieren.
 2
 
 Die Schulleitung regelt das Nähere in Richtlinien.
-
-Nr. 502
-
-13
 
 § 44
 
@@ -832,13 +832,12 @@ Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherhe
 
 ... *
 
+14
 3
 
-... *
-
-14
-
 Nr. 502
+
+... *
 
 7 Erziehungsberechtigte
 § 46
@@ -896,15 +895,15 @@ Lernende, welche die obligatorische Schulpflicht noch nicht erfüllt haben, werd
 der Regel nicht ausgeschlossen.
 1
 
+Nr. 502
+
+15
+
 4
 
 Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme
 das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1d–f sind
 die Erziehungsberechtigten unmündiger Lernender ebenfalls anzuhören.
-
-Nr. 502
-
-15
 
 § 49
 
@@ -960,12 +959,14 @@ den Leistungsauftrag erfüllt,
 c.
 während mindestens vier Jahren nach Erteilen des Leistungsauftrags erfolgreich
 tätig war.
-4
-Gemeindebeiträge an Privatschulen für Lernende während der obligatorischen Schulzeit sind erst bei der Ausrichtung von Beiträgen des Kantons geschuldet.
 
 16
 
 Nr. 502
+
+4
+
+Gemeindebeiträge an Privatschulen für Lernende während der obligatorischen Schulzeit sind erst bei der Ausrichtung von Beiträgen des Kantons geschuldet.
 
 10 Förderangebote
 § 52
@@ -1036,6 +1037,14 @@ Die Inanspruchnahme der kantonalen Schulberatung richtet sich nach der Verordnun
 über die Schuldienste vom 21. Dezember 19998.
 1
 
+8
+
+SRL Nr. 408
+
+18
+
+Nr. 502
+
 11 Schlussbestimmungen
 § 57
 
@@ -1056,34 +1065,15 @@ Aufnahme- und Promotionsreglement der Gymnasien des Kantons Luzern vom
 1. Juli 199811,
 b.
 Schulordnung für die Luzerner Kantonsschulen vom 24. Oktober 197312,
-1
-
-8
-9
-10
-11
-12
-
-SRL Nr. 408
-SRL Nr. 501
-SRL Nr. 40
-G 1998 205 (SRL Nr. 505)
-V XVIII 727 (SRL Nr. 508)
-
-18
-
-Nr. 502
-
 c.
-
 Aufnahme- und Promotionsreglement der Maturitätsschule für Erwachsene vom
 7. Januar 199913,
+d.
 Reglement über die Freifächer an den Gymnasien des Kantons Luzern vom 5. November 199814,
+e.
 Reglement für die Aufsichtskommissionen der Kantonsschulen und der Seminare
 vom 24. Februar 197215, soweit es die Kantonsschulen betrifft.
-
-d.
-e.
+1
 
 § 58a *
 
@@ -1092,6 +1082,10 @@ e.
 § 59
 1
 
+9
+10
+11
+12
 13
 14
 15
@@ -1099,6 +1093,10 @@ e.
 Inkrafttreten
 Die Verordnung tritt am 1. August 2001 in Kraft. Sie ist zu veröffentlichen.
 
+SRL Nr. 501
+SRL Nr. 40
+G 1998 205 (SRL Nr. 505)
+V XVIII 727 (SRL Nr. 508)
 G 1999 5 (SRL Nr. 510)
 G 1998 431 (SRL Nr. 508a)
 G 1997 332 (SRL Nr. 504)
@@ -1114,8 +1112,10 @@ Erlass
 § 1 Abs. 1
 § 1 Abs. 2
 § 1 Abs. 3
+§ 2 Abs. 1
 § 2 Abs. 2
 §4
+§ 4 Abs. 2
 § 5 Abs. 2
 § 8 Abs. 1
 § 8 Abs. 3
@@ -1124,6 +1124,9 @@ Titel 2.1
 § 9a
 § 10 Abs. 3
 § 11
+§ 11 Abs. 1, a.
+§ 11 Abs. 1, abis.
+§ 11 Abs. 1, c.
 § 12 Abs. 2
 § 13
 § 18
@@ -1139,6 +1142,7 @@ Titel 2.1
 § 31
 § 33
 § 33a
+§ 33a Abs. 4
 § 35
 § 36
 § 37
@@ -1161,8 +1165,10 @@ Beschlussdatum
 03.07.2012
 27.06.2017
 27.06.2017
+16.01.2018
 27.10.2009
 15.04.2008
+16.01.2018
 15.01.2008
 03.07.2012
 03.07.2012
@@ -1171,6 +1177,9 @@ Beschlussdatum
 15.01.2008
 15.01.2008
 15.01.2008
+16.01.2018
+16.01.2018
+16.01.2018
 15.01.2008
 15.01.2008
 15.01.2008
@@ -1186,6 +1195,7 @@ Beschlussdatum
 27.10.2009
 27.10.2009
 27.10.2009
+16.01.2018
 27.10.2009
 27.10.2009
 27.10.2009
@@ -1208,8 +1218,10 @@ Inkrafttreten
 01.08.2012
 01.08.2017
 01.08.2017
+01.02.2018
 01.08.2010
 01.08.2008
+01.02.2018
 20.01.2008
 01.08.2012
 01.08.2012
@@ -1218,6 +1230,9 @@ Inkrafttreten
 20.01.2008
 20.01.2008
 20.01.2008
+01.02.2018
+01.02.2018
+01.02.2018
 20.01.2008
 20.01.2008
 20.01.2008
@@ -1233,6 +1248,7 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.02.2018
 01.08.2010
 01.08.2010
 01.08.2010
@@ -1261,25 +1277,31 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1302,8 +1324,10 @@ G 2008 13
 G 2012 180
 G 2017-072
 G 2017-072
+G 2018-008
 G 2009 341
 G 2008 162
+G 2018-008
 G 2008 13
 G 2012 180
 G 2012 180
@@ -1312,6 +1336,9 @@ G 2008 13
 G 2008 13
 G 2008 13
 G 2008 13
+G 2018-008
+G 2018-008
+G 2018-008
 G 2008 13
 G 2008 13
 G 2008 13
@@ -1327,6 +1354,7 @@ G 2009 341
 G 2009 341
 G 2009 341
 G 2009 341
+G 2018-008
 G 2009 341
 G 2009 341
 G 2009 341
@@ -1394,6 +1422,12 @@ Beschlussdatum
 18.12.2012
 27.06.2017
 27.06.2017
+16.01.2018
+16.01.2018
+16.01.2018
+16.01.2018
+16.01.2018
+16.01.2018
 
 Inkrafttreten
 01.08.2001
@@ -1441,6 +1475,12 @@ Inkrafttreten
 01.08.2013
 01.08.2017
 01.08.2017
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 Erlass
@@ -1488,6 +1528,12 @@ Titel 2.1
 § 39 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 3
+§ 2 Abs. 1
+§ 4 Abs. 2
+§ 11 Abs. 1, a.
+§ 11 Abs. 1, abis.
+§ 11 Abs. 1, c.
+§ 33a Abs. 4
 
 Änderung
 Erstfassung
@@ -1535,6 +1581,12 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2001 170
@@ -1582,3 +1634,9 @@ G 2012 180
 G 2012 419
 G 2017-072
 G 2017-072
+G 2018-008
+G 2018-008
+G 2018-008
+G 2018-008
+G 2018-008
+G 2018-008
