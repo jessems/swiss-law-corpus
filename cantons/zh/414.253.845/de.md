@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.845"
 title: "Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/134076/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/134077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23965"
 format: "pdf"
 ---
@@ -28,16 +28,19 @@ Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
 ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang Management and Law.
 § 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
 genden Modulen, werden in einem Anhang geregelt.
-§ 3. 1 Der Masterstudiengang kann als Vollzeit- oder Teilzeitstu- Studium und
+§ 3.5 1 Der Masterstudiengang kann als Vollzeit- oder Teilzeitstu- Studium und
 Umfang
 dium angeboten werden.
-2 Die Regelstudiendauer im Teilzeitstudium beträgt vier Semester.
-3 Der Studiengang umfasst Studienleistungen im Umfang von 90 Credits.
+2 Der Studiengang umfasst Studienleistungen im Umfang von 90 Credits.
 § 4. An der ZHAW oder andernorts erworbene Credits werden Anrechnung
 während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
 Die Studiengangleitung entscheidet über Ausnahmen.
 
-1. 4. 17 - 96
+B. Zulassung zum Studium
+§ 5. 1 Zum Studium zugelassen werden können Bewerberinnen Vorausund Bewerber mit einem Bachelorabschluss von mindestens 180 Cre- setzungen
+dits:
+a. in Wirtschaftsrecht oder in einem gleichwertigen rechts- und wirtschaftswissenschaftlichen Studiengang,
+1. 4. 18 - 100
 
 1
 
@@ -45,12 +48,6 @@ Die Studiengangleitung entscheidet über Ausnahmen.
 
 Masterstudiengang Management and Law – ZHAW
 
-B. Zulassung zum Studium
-Voraussetzungen
-
-§ 5. 1 Zum Studium zugelassen werden können Bewerberinnen
-und Bewerber mit einem Bachelorabschluss von mindestens 180 Credits:
-a. in Wirtschaftsrecht oder in einem gleichwertigen rechts- und wirtschaftswissenschaftlichen Studiengang,
 b. in Business Administration mit Studienrichtung Management and
 Law (mit Auflagen zur Nachqualifikation im rechtswissenschaftlichen Bereich),
 c. in Business Administration (mit Auflagen zur Nachqualifikation
@@ -66,7 +63,6 @@ erbracht werden müssen, sind im Anhang geregelt.
 a. in der Lage sein, dem Unterricht in deutscher und englischer
 Sprache zu folgen,
 b. die Eignungsabklärung erfolgreich absolvieren.
-
 Eignungsabklärung
 
 § 6. 1 Die ZHAW führt für sämtliche Bewerberinnen und Bewerber ein Verfahren zur Eignungsabklärung durch.
@@ -87,6 +83,7 @@ Hochschule
 § 6 a.4 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
 wird die Zulassung zum Studium verweigert. Die Entscheidung liegt
 bei der Studienleitung.
+
 2
 
 Masterstudiengang Management and Law – ZHAW
@@ -121,12 +118,12 @@ projekte eingesetzt werden.
 2 Expertinnen und Experten haben bei der Bewertung eine beratende Funktion.
 § 12. 1 Die Studiengangleitung kann für einzelne Leistungsnach- Nachbesserung
 weise oder Module, die mit Noten zwischen 3,5 und 3,99 bewertet wurden, eine Nachbesserung anbieten.
-2 Die Nachbesserung von Gruppenarbeiten und unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
+2 Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.5
 3 Die Studiengangleitung entscheidet über Art, Umfang, Form und
 Zeitpunkt der Nachbesserung.
 4 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 3
 
@@ -171,6 +168,8 @@ OS 69, 46; Begründung siehe ABl 2013-12-20. Vom Fachhochschulrat genehmigt am 1
 3 LS 414.252.3.
 4 Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
+5 Fassung gemäss B vom 24. Oktober 2017 (OS 73, 57; ABl 2017-11-17). In Kraft
+seit 1. Februar 2018.
 
 4
 
@@ -191,6 +190,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 5
