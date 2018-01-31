@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/56219/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/56221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 200
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
 (EGZGB)
-vom 20. November 2000 (Stand 1. Juli 2017)
+vom 20. November 2000 (Stand 1. Februar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 1, *
@@ -516,7 +516,8 @@ Die Gemeindeschreiberin oder der Gemeindeschreiber leitet das Zivilstandsamt.
 
 2
 
-Der Gemeinderat kann die Führung des Zivilstandsamtes einem oder einer andern Angestellten der Gemeindeverwaltung übertragen.
+Der Gemeinderat kann die Führung des Zivilstandsamtes einem oder einer andern
+Angestellten der Gemeindeverwaltung übertragen.
 3
 
 Der Gemeinderat regelt die Stellvertretung.
@@ -628,8 +629,8 @@ Vorbehalten bleiben besondere Vorschriften über den Rechtsschutz.
 
 Rechtspersönlichkeit
 Allmendgenossenschaften und ähnliche Körperschaften gemäss Artikel 59 Absatz 3
-ZGB erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch das
-zuständige Departement.
+ZGB erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch die
+Gemeinde. *
 1
 
 § 24
@@ -644,7 +645,7 @@ Nr. 200
 
 2
 
-Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
+Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung der Gemeinde. *
 3
 
 Soweit die Statuten keine Regelungen enthalten, sind die Bestimmungen des Vereinsrechts (Art. 60 ff. ZGB) sinngemäss anwendbar.
@@ -652,7 +653,7 @@ Soweit die Statuten keine Regelungen enthalten, sind die Bestimmungen des Verein
 § 25
 
 Rechtsschutz
-Der Rechtsschutz gegen Entscheide des Departements richtet sich nach den Rechtsmittelvorschriften des VRG.
+Der Rechtsschutz gegen Entscheide der Gemeinde richtet sich nach den Rechtsmittelvorschriften des VRG. *
 1
 
 4.4 Stiftungswesen und berufliche Vorsorge
@@ -2108,6 +2109,9 @@ Titel 4.1
 § 13i Abs. 1
 § 16 Abs. 1
 § 16 Abs. 2
+§ 23 Abs. 1
+§ 24 Abs. 2
+§ 25 Abs. 1
 § 26 Abs. 1
 Titel 5.1
 § 27
@@ -2131,9 +2135,6 @@ Titel 5.2.3
 Titel 5.2.4
 § 40
 Titel 5.2.5
-§ 41
-§ 42
-§ 43
 
 Beschlussdatum
 20.11.2000
@@ -2170,6 +2171,9 @@ Beschlussdatum
 13.12.2011
 17.06.2013
 17.06.2013
+30.10.2017
+30.10.2017
+30.10.2017
 19.03.2007
 11.09.2006
 10.05.2010
@@ -2189,9 +2193,6 @@ Beschlussdatum
 13.12.2011
 13.12.2011
 12.12.2016
-13.12.2011
-13.12.2011
-13.12.2011
 13.12.2011
 13.12.2011
 13.12.2011
@@ -2232,6 +2233,9 @@ Inkrafttreten
 01.01.2013
 01.07.2014
 01.07.2014
+01.02.2018
+01.02.2018
+01.02.2018
 01.01.2008
 01.01.2007
 01.01.2011
@@ -2251,9 +2255,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.07.2017
-01.01.2013
-01.01.2013
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2299,27 +2300,27 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 K 2000 2916 | G 2001 1
@@ -2356,6 +2357,9 @@ G 2010 178
 G 2012 45
 G 2014 41
 G 2014 41
+G 2018-005
+G 2018-005
+G 2018-005
 G 2007 108
 G 2006 316
 G 2010 129
@@ -2379,12 +2383,12 @@ G 2012 45
 G 2012 45
 G 2012 45
 G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
 
 Nr. 200
 Element
+§ 41
+§ 42
+§ 43
 § 44
 § 45
 Titel 5.2.6
@@ -2447,9 +2451,6 @@ Titel 5.2.9
 § 57
 § 57 Abs. 3
 § 57a
-§ 57b
-§ 58
-§ 59
 
 37
 Beschlussdatum
@@ -2460,6 +2461,9 @@ Beschlussdatum
 13.12.2011
 13.12.2011
 13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
 12.12.2016
 12.12.2016
 12.12.2016
@@ -2515,9 +2519,6 @@ Beschlussdatum
 13.12.2011
 12.12.2016
 12.12.2016
-12.12.2016
-13.12.2011
-13.12.2011
 
 Inkrafttreten
 01.01.2013
@@ -2527,6 +2528,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.07.2017
 01.07.2017
 01.07.2017
@@ -2582,66 +2586,66 @@ Inkrafttreten
 01.01.2013
 01.07.2017
 01.07.2017
-01.07.2017
-01.01.2013
-01.01.2013
 
 Änderung
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -2649,9 +2653,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
 
 Fundstelle G
 G 2012 45
@@ -2661,6 +2662,9 @@ G 2012 45
 G 2012 45
 G 2012 45
 G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
 G 2017-017
 G 2017-017
 G 2017-017
@@ -2716,12 +2720,12 @@ G 2012 45
 G 2012 45
 G 2017-017
 G 2017-017
-G 2017-017
-G 2012 45
-G 2012 45
 
 38
 Element
+§ 57b
+§ 58
+§ 59
 § 60
 § 60
 § 60 Abs. 2
@@ -2777,6 +2781,9 @@ Titel 7.5.4
 
 Nr. 200
 Beschlussdatum
+12.12.2016
+13.12.2011
+13.12.2011
 13.12.2011
 16.03.2015
 16.03.2015
@@ -2831,6 +2838,9 @@ Beschlussdatum
 19.05.2015
 
 Inkrafttreten
+01.07.2017
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2016
 01.01.2016
@@ -2885,6 +2895,9 @@ Inkrafttreten
 01.06.2015
 
 Änderung
+eingefügt
+geändert
+geändert
 geändert
 Titel geändert
 eingefügt
@@ -2939,6 +2952,9 @@ aufgehoben
 aufgehoben
 
 Fundstelle G
+G 2017-017
+G 2012 45
+G 2012 45
 G 2012 45
 G 2015 253
 G 2015 253
@@ -3698,6 +3714,9 @@ Beschlussdatum
 14.03.2017
 14.03.2017
 14.03.2017
+30.10.2017
+30.10.2017
+30.10.2017
 
 41
 Inkrafttreten
@@ -3753,6 +3772,9 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 § 107
@@ -3807,6 +3829,9 @@ Element
 § 29 Abs. 1
 § 96 Abs. 1
 § 97 Abs. 1
+§ 23 Abs. 1
+§ 24 Abs. 2
+§ 25 Abs. 1
 
 Änderung
 aufgehoben
@@ -3858,6 +3883,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3915,3 +3943,6 @@ G 2017-017
 G 2017-049
 G 2017-049
 G 2017-049
+G 2018-005
+G 2018-005
+G 2018-005
