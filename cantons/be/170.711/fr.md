@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.711"
 title: "Direktionsverordnung über die Verwaltung und Archivierung der Unterlagen von öffentlich-rechtlichen Körperschaften nach Gemeindegesetz und deren Anstalten"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/133749/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/133751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23860"
 format: "pdf"
 ---
@@ -17,10 +17,9 @@ Ordonnance de Direction
 sur la gestion et l'archivage des documents des collectivités de droit
 public au sens de la loi sur les communes et de leurs établissements
 (ODArch communes)
-du 20.10.2014 (état au 01.07.2016)
+du 20.10.2014 (état au 01.02.2018)
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques du canton de Berne,
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques du canton de Berne,
 vu l'article 11, alinéas 1, lettre b et 2 de la loi du 31 mars 2009 sur l'archivage
 (LArch)1) et l'article 1, alinéa 2, lettre b de l'ordonnance du 4 novembre 2009
 sur l'archivage (OArch)2), *
@@ -30,20 +29,16 @@ arrête:
 Art. 1
 Objet et champ d'application
 1
-La présente ordonnance de Direction règle la gestion et l'archivage des
-documents des collectivités de droit public au sens de l'article 2, alinéa 1 de la
-loi du 16 mars 1998 sur les communes (LCo) 3) et de leurs établissements au
-sens de l'article 65 LCo (ci-après «communes»).
+La présente ordonnance de Direction règle la gestion et l'archivage des documents des collectivités de droit public au sens de l'article 2, alinéa 1 de la loi du
+16 mars 1998 sur les communes (LCo) 3) et de leurs établissements au sens de
+l'article 65 LCo (ci-après «communes»).
 2
 
-Elle s'applique aux documents sur support papier ainsi qu'aux documents
-issus de systèmes électroniques (ci-après «documents électroniques»). Les
-dispositions sont différenciées en fonction du support.
+Elle s'applique aux documents sur support papier ainsi qu'aux documents issus de systèmes électroniques (ci-après «documents électroniques»). Les dispositions sont différenciées en fonction du support.
 3
 
-La gestion et l'archivage de documents d'organisations et de personnes
-privées accomplissant des tâches de droit public pour une commune sont
-réglés par l'article 3, alinéa 4, lettre c LArch.
+La gestion et l'archivage de documents d'organisations et de personnes privées accomplissant des tâches de droit public pour une commune sont réglés
+par l'article 3, alinéa 4, lettre c LArch.
 Art. 2
 Archives communales
 1
@@ -68,22 +63,17 @@ RSB 170.11
 Art. 3
 Documents
 1
-Par documents sont entendus toute information enregistrée sur quelque
-support que ce soit, ainsi que tous les outils et toutes les données
-complémentaires qui sont nécessaires à la compréhension et à l'utilisation de
-ces informations.
+Par documents sont entendus toute information enregistrée sur quelque support que ce soit, ainsi que tous les outils et toutes les données complémen taires qui sont nécessaires à la compréhension et à l'utilisation de ces informa tions.
 2
 
 Par documents issus de systèmes électroniques sont entendus
 
 a
 
-les sous-produits, les produits dérivés ou les produits finis issus de
-processus de traitement électroniques, dont le support peut être
-numérique ou analogique;
+les sous-produits, les produits dérivés ou les produits finis issus de processus de traitement électroniques, dont le support peut être numérique
+ou analogique;
 b
-les documents accessibles exclusivement sous forme numérique et
-lisibles uniquement à l'aide d'outils électroniques.
+les documents accessibles exclusivement sous forme numérique et lisibles uniquement à l'aide d'outils électroniques.
 3
 Par documents pertinents pour une affaire sont entendus les documents qui
 renferment des informations nécessaires à la compréhension, au traitement et
@@ -113,9 +103,8 @@ pour la science et la recherche.
 Art. 4
 Cycle de vie des documents
 1
-Le cycle de vie des documents comprend, répartis en trois phases, la
-création, l'exploitation, le classement et la conservation ainsi que le tri selon un
-plan de conservation (système de classement) conformément à l'article 5.
+Le cycle de vie des documents comprend, répartis en trois phases, la création, l'exploitation, le classement et la conservation ainsi que le tri selon un plan
+de conservation (système de classement) conformément à l'article 5.
 2
 
 Les trois phases qui, dans l'ordre, constituent le cycle de vie des documents
@@ -134,18 +123,16 @@ preuves, pour un éventuel réexamen ou pour la réouverture de l'affaire et
 
 c
 
-les archives définitives: documents considérés, dans le cadre de
-l'évaluation, comme importants pour la sauvegarde des intérêts de la
-commune et du public, pour la traçabilité à long terme de l'activité de la
-commune et pour la recherche scientifique (archives).
+les archives définitives: documents considérés, dans le cadre de l'évaluation, comme importants pour la sauvegarde des intérêts de la commune
+et du public, pour la traçabilité à long terme de l'activité de la commune et
+pour la recherche scientifique (archives).
 3
 Tout au long de leur cycle de vie, les documents doivent être accessibles en
 tout temps aux personnes autorisées.
 Art. 5
 Système de classement
 1
-La commune établit un système de classement qui sert de base pour le
-traitement, le classement et la conservation des documents.
+La commune établit un système de classement qui sert de base pour le traitement, le classement et la conservation des documents.
 2
 
 Elle range ses documents d'après son système de classement.
@@ -170,35 +157,28 @@ La commune l'adapte aux nouvelles réalités.
 Art. 6
 Délais de conservation minimaux et évaluation
 1
-Les délais de conservation minimaux ainsi qu'une recommandation
-d'évaluation pour certains types de documents figurent dans les annexes1 à
-4. *
+Les délais de conservation minimaux ainsi qu'une recommandation d'évaluation pour certains types de documents figurent dans les annexes1 à 4. *
 2
 
 Les communes peuvent évaluer les documents à l'expiration du délai de
 conservation minimal conformément à l'alinéa 1 et prévoir des délais de
-conservation plus longs. Ceux-ci doivent être inscrits dans le système de
-classement conformément à l'article 5, alinéa 3, lettre b.
+conservation plus longs. Ceux-ci doivent être inscrits dans le système de classement conformément à l'article 5, alinéa 3, lettre b.
 3
 
 Les communes évaluent la valeur archivistique des documents qui ne sont
-pas mentionnés dans l'annexe correspondante conformément à l'article 3,
-alinéa 4. Les délais de conservation et l'évaluation doivent être inscrits dans le
+pas mentionnés dans l'annexe correspondante conformément à l'article 3, alinéa 4. Les délais de conservation et l'évaluation doivent être inscrits dans le
 système de classement conformément à l'article 5, alinéa 3, lettres b et c. *
 4
 
-La conservation en vertu des alinéas 2 et 3 de documents contenant des
-données personnelles conformément à l'article 30 n'est admissible que sous
-réserve de l'article 21, alinéa 2.
+La conservation en vertu des alinéas 2 et 3 de documents contenant des données personnelles conformément à l'article 30 n'est admissible que sous réserve de l'article 21, alinéa 2.
+5
+
+Les documents qui sont considérés comme étant dépourvus de valeur archivistique doivent être éliminés à l'expiration du délai de conservation. *
 
 170.711
 
 4
 
-5
-
-Les documents qui sont considérés comme étant dépourvus de valeur
-archivistique doivent être éliminés à l'expiration du délai de conservation. *
 6
 
 Les délais de conservation légaux spéciaux prévus par le droit fédéral ou le
@@ -225,8 +205,7 @@ mêmes services (autorité ou personne).
 Art. 9
 Compétence pour la gestion des documents et surveillance
 1
-La commune désigne l'organe responsable de la surveillance de la gestion
-régulière des documents ainsi que les services compétents pour la gestion des
+La commune désigne l'organe responsable de la surveillance de la gestion régulière des documents ainsi que les services compétents pour la gestion des
 documents.
 2
 
@@ -239,8 +218,7 @@ dans un inventaire sur support papier ou sous forme électronique.
 4
 
 Ils veillent à ce que toutes les personnes chargées de l'accomplissement des
-tâches mettent en oeuvre les prescriptions relatives à la gestion des
-documents.
+tâches mettent en oeuvre les prescriptions relatives à la gestion des documents.
 Art. 10
 Compétence pour la gestion des archives et surveillance
 1
@@ -249,34 +227,27 @@ des archives et les services compétents pour l'archivage des documents.
 2
 
 Les services compétents pour l'archivage des documents garantissent que
-les documents sont archivés de manière systématique, traçable et
-transparente.
-
-5
-
-170.711
-
+les documents sont archivés de manière systématique, traçable et transparente.
 3
 
-Ils sont responsables de décrire complètement les archives dans un
-instrument de recherche.
+Ils sont responsables de décrire complètement les archives dans un instrument de recherche.
 4
 
 Ils sont compétents pour l'utilisation des archives.
 
 5
+5
 
+170.711
 Ils veillent à la mise en oeuvre de la législation sur l'archivage.
 
 Art. 11
 Archivage par des tiers
 1
-Les communes peuvent charger des tiers d'archiver des documents et de
-gérer des archives définitives.
+Les communes peuvent charger des tiers d'archiver des documents et de gérer des archives définitives.
 2
 
-Les tiers garantissent que les documents seront conservés et gérés de
-manière sûre, conformément à la législation sur l'archivage. Les communes
+Les tiers garantissent que les documents seront conservés et gérés de manière sûre, conformément à la législation sur l'archivage. Les communes
 conservent la responsabilité de la gestion régulière des archives.
 3
 
@@ -304,28 +275,25 @@ Chaque affaire donne naissance à un dossier. S'agissant des documents sur
 support papier, les communes peuvent consentir des exceptions.
 2
 
-Un dossier réunit tous les documents pertinents pour une affaire
-conformément à l'article 3, alinéa 3.
+Un dossier réunit tous les documents pertinents pour une affaire conformé ment à l'article 3, alinéa 3.
 3
 
 Les dossiers sont rangés selon le système de classement conformément à
 l'article 5 et inscrits dans un inventaire.
+Art. 14
+Clôture du dossier
+1
+Lorsqu'une affaire est liquidée ou interrompue, la personne qui en est chargée nettoie le dossier correspondant, c'est-à-dire qu'elle vérifie que le dossier
+est complet et traçable, et supprime les documents qui ne sont pas pertinents.
+2
+
+La personne chargée du dossier remet ce dernier aux services compétents
+pour la gestion des documents afin qu'ils le conservent.
 
 170.711
 
 6
 
-Art. 14
-Clôture du dossier
-1
-Lorsqu'une affaire est liquidée ou interrompue, la personne qui en est
-chargée nettoie le dossier correspondant, c'est-à-dire qu'elle vérifie que le
-dossier est complet et traçable, et supprime les documents qui ne sont pas
-pertinents.
-2
-
-La personne chargée du dossier remet ce dernier aux services compétents
-pour la gestion des documents afin qu'ils le conservent.
 3
 
 Les services compétents pour la gestion des documents contrôlent que le
@@ -366,25 +334,26 @@ a
 b
 c
 d
-1)
 
 le classement des documents est structuré en fonction d'un système de
 classement;
 les documents sont classés par ordre chronologique;
 les documents sont munis d'une inscription et
 les documents sont inscrits dans un inventaire.
+
+Art. 17
+Conservation de procès-verbaux sur support papier
+1
+Lorsque les procès-verbaux de l'assemblée communale, du conseil communal et du parlement communal sont conservés et archivés sur support papier,
+ils doivent être reliés. *
+
+1)
+
 RSB 152.04
 
 7
 
 170.711
-
-Art. 17
-Conservation de procès-verbaux sur support papier
-1
-Lorsque les procès-verbaux de l'assemblée communale, du conseil
-communal et du parlement communal sont conservés et archivés sur support
-papier, ils doivent être reliés. *
 
 3.3 Traitement et conservation des documents électroniques
 Art. 18
@@ -395,8 +364,7 @@ sous-dossiers.
 2
 
 Le dossier est inscrit avec ses métadonnées dans le système de gestion des
-affaires, et une position dans le système de classement lui est attribuée
-conformément à l'article 13, alinéa 3.
+affaires, et une position dans le système de classement lui est attribuée conformément à l'article 13, alinéa 3.
 Art. 19
 Clôture du dossier en cas d'archivage électronique
 1
@@ -415,47 +383,38 @@ adapté à l'archivage (conversion de documents).
 4
 
 S'agissant du choix de formats adaptés à l'archivage, il convient de satisfaire
-aux exigences du Centre de coordination pour l'archivage à long terme de
-documents électroniques (CECO).
+aux exigences du Centre de coordination pour l'archivage à long terme de documents électroniques (CECO).
 
 4 Tri
 Art. 20
 Evaluation
 1
-A l'expiration du délai de conservation minimal prévu par l'annexe
-correspondante, la décision d'évaluation conformément à l'article 6, alinéas 2 à
-6 est appliquée. *
+A l'expiration du délai de conservation minimal prévu par l'annexe correspondante, la décision d'évaluation conformément à l'article 6, alinéas 2 à 6 est appliquée. *
 2
 
-Les documents ayant une valeur archivistique sont conservés de manière
-définitive.
+Les documents ayant une valeur archivistique sont conservés de manière définitive.
+3
+
+Dans le cas où l'annexe ne contient pas d'évaluation, les services compétents
+pour la gestion des documents décident, d'entente avec les services compétents pour l'archivage des documents, de l'élimination ou de l'archivage des documents.
+Art. 21
+Elimination
+1
+Les documents dépourvus de valeur archivistique sont éliminés. *
 
 170.711
 
 8
 
-3
-
-Dans le cas où l'annexe ne contient pas d'évaluation, les services compétents
-pour la gestion des documents décident, d'entente avec les services
-compétents pour l'archivage des documents, de l'élimination ou de l'archivage
-des documents.
-Art. 21
-Elimination
-1
-Les documents dépourvus de valeur archivistique sont éliminés. *
 2
 
 Les documents dépourvus de valeur archivistique contenant des données
 personnelles doivent être éliminés s'ils ne sont plus utilisés (art. 19 LCPD).
-Cela vaut également pour les fonds comprenant une part importante de
-données personnelles, lorsque seuls quelques-uns ont une valeur
-archivistique. L'obligation d'éliminer ces documents est mentionnée
-explicitement dans l'annexe correspondante. *
+Cela vaut également pour les fonds comprenant une part importante de données personnelles, lorsque seuls quelques-uns ont une valeur archivistique.
+L'obligation d'éliminer ces documents est mentionnée explicitement dans l'annexe correspondante. *
 3
 
-Les services compétents pour la gestion des documents établissent un
-procès-verbal de l'élimination des documents.
+Les services compétents pour la gestion des documents établissent un procès-verbal de l'élimination des documents.
 4
 
 Le procès-verbal contient des indications sur
@@ -468,8 +427,7 @@ le volume des documents éliminés (indication du nombre de pages ou de
 boîtes, du poids, etc.) et
 c
 le contenu des documents éliminés (indication du domaine, des services
-de la commune chargés de l'affaire et de la période de traitement des
-documents).
+de la commune chargés de l'affaire et de la période de traitement des documents).
 5
 Le procès-verbal empêche la reconstitution de données personnelles.
 
@@ -478,26 +436,17 @@ Le procès-verbal empêche la reconstitution de données personnelles.
 Art. 22
 Fond d'archives
 1
-Le plan d'archivage reflète le classement des archives, qui s'effectue en
-fonction des tâches de la commune et par ordre chronologique. *
+Le plan d'archivage reflète le classement des archives, qui s'effectue en fonction des tâches de la commune et par ordre chronologique. *
 2
 
-Les archives peuvent être organisées chronologiquement en plusieurs
-sections comme suit:
+Les archives peuvent être organisées chronologiquement en plusieurs sections comme suit:
 a
 b
 
 la section I (section historique) réunit les documents des siècles passés et
 les autres sections du plan d'archivage correspondent à chaque nouveau
-système de classement utilisé pour les documents dans la phase de
-classement courante.
-
-9
-
-170.711
-
+système de classement utilisé pour les documents dans la phase de classement courante.
 3
-
 Les archives qui ne sont pas liées aux tâches, à l'activité ou à l'administration
 de la commune sont attribuées à une section spéciale.
 Art. 23
@@ -505,12 +454,15 @@ Instruments de recherche
 1
 Des instruments de recherche doivent être élaborés et tenus à jour pour les
 archives de la commune.
+
+9
 2
 
 a
 b
 c
 
+170.711
 L'instrument de recherche contient au minimum les informations suivantes:
 la position des documents dans le plan d'archivage,
 l'identification des documents (service responsable et indications relatives
@@ -549,30 +501,24 @@ Les archives sont conservées séparément pour chaque commune.
 Art. 26
 Reprise des documents électroniques
 1
-Les documents issus de domaines d'activité qui font l'objet d'un traitement
-exclusivement électronique peuvent être archivés durablement sur un support
-électronique dans la mesure où les systèmes utilisés pour la gestion des
-affaires et l'archivage électroniques répondent aux exigences techniques du
+Les documents issus de domaines d'activité qui font l'objet d'un traitement exclusivement électronique peuvent être archivés durablement sur un support
+électronique dans la mesure où les systèmes utilisés pour la gestion des affaires et l'archivage électroniques répondent aux exigences techniques du
 CECO, qui font office de normes minimales. *
+2
+
+Les services compétents pour la gestion des documents gardent les documents électroniques ayant une valeur archivistique dans le système de gestion
+des affaires (archives intermédiaires conformément à l'art. 15) jusqu'à ce que le
+succès de la reprise dans les archives électroniques leur soit confirmé.
 
 170.711
 
 10
 
-2
-
-Les services compétents pour la gestion des documents gardent les
-documents électroniques ayant une valeur archivistique dans le système de
-gestion des affaires (archives intermédiaires conformément à l'art. 15) jusqu'à
-ce que le succès de la reprise dans les archives électroniques leur soit
-confirmé.
 3
 
-Une fois la reprise des documents confirmée, les documents qui ont été
-versés sont effacés du système de gestion des affaires ou signalés comme
-ayant été archivés. Les documents contenant des données personnelles
-doivent en outre être signalés comme tels, et l'accès à de tels documents doit
-être restreint conformément à l'article 31.
+Une fois la reprise des documents confirmée, les documents qui ont été versés sont effacés du système de gestion des affaires ou signalés comme ayant
+été archivés. Les documents contenant des données personnelles doivent en
+outre être signalés comme tels, et l'accès à de tels documents doit être restreint conformément à l'article 31.
 4
 
 Si la commune a confié l'archivage électronique à un tiers, ce dernier lui
@@ -590,8 +536,7 @@ Des exceptions en raison d'impossibilité technique sont admissibles.
 6 Archivage en cas de fusion ou de suppression de communes
 Art. 28
 
-Archivage des documents des communes agrandies et des
-communes créées
+Archivage des documents des communes agrandies et des communes créées
 1
 Les communes agrandies et les communes créées suite à une fusion
 a
@@ -604,9 +549,7 @@ garantissent que l'instrument de recherche de la commune agrandie ou
 de la commune créée renvoie à l'instrument de recherche de la commune
 supprimée, lequel est géré de manière séparée, et
 d
-désignent les locaux d'archives dans lesquels les documents des
-communes supprimées du fait de la fusion seront conservés de manière
-définitive.
+désignent les locaux d'archives dans lesquels les documents des communes supprimées du fait de la fusion seront conservés de manière définitive.
 2
 Les locaux d'archives doivent satisfaire aux exigences de l'article 25, alinéa 1.
 Art. 29
@@ -615,20 +558,18 @@ Archivage des documents des communes supprimées
 Les communes devant être supprimées sans succession juridique veillent,
 avant leur suppression, à ce que leurs documents soient archivés de manière
 sûre et durable conformément à la législation sur l'archivage.
-
-11
 2
-
-170.711
+3
 
 Elles ferment leurs archives et les décrivent dans un instrument de recherche.
 
-3
-
 Elles confient leurs archives à une autre commune ou organisation, et les
-placent dans les archives définitives de celle-ci. Si aucune commune ou
-organisation ne se déclare prête à reprendre leurs archives, ces dernières sont
+placent dans les archives définitives de celle-ci. Si aucune commune ou organisation ne se déclare prête à reprendre leurs archives, ces dernières sont
 transmises aux Archives de l'Etat.
+
+11
+
+170.711
 
 7 Archivage des documents contenant des données personnelles
 Art. 30
@@ -639,17 +580,14 @@ l'article 14 LArch.
 Art. 31
 Accès
 1
-Les services compétents pour l'archivage des documents ont accès aux
-données personnelles archivées.
+Les services compétents pour l'archivage des documents ont accès aux données personnelles archivées.
 2
 
-Les services compétents pour la gestion des documents n'ont accès aux
-données personnelles archivées que si celles-ci sont conservées comme
-moyen de preuve ou de sécurité conformément à l'article 19, alinéa 2 LCPD.
+Les services compétents pour la gestion des documents n'ont accès aux données personnelles archivées que si celles-ci sont conservées comme moyen
+de preuve ou de sécurité conformément à l'article 19, alinéa 2 LCPD.
 3
 
-L'article 14, alinéa 3 LArch détermine si l'accès aux autres documents
-contenant des données personnelles est admissible.
+L'article 14, alinéa 3 LArch détermine si l'accès aux autres documents contenant des données personnelles est admissible.
 Art. 32
 Modification
 1
@@ -657,9 +595,7 @@ Toute personne contestant la véracité des données personnelles archivées la
 concernant peut faire joindre une contestation aux documents.
 2
 
-La contestation doit être adressée par écrit aux services compétents pour
-l'archivage des documents, être explicitement désignée comme telle et
-mentionner le nom de la personne concernée.
+La contestation doit être adressée par écrit aux services compétents pour l'archivage des documents, être explicitement désignée comme telle et mentionner le nom de la personne concernée.
 3
 
 Elle est jointe, datée, aux documents à l'endroit correspondant. Les archives
@@ -673,29 +609,25 @@ Les archives sont accessibles au public.
 2
 
 La consultation des archives communales est garantie conformément à la loi
-sur l'information du public et à la législation sur la protection des données.
-L'accès est régi par les articles 16 à 25 LArch.
+sur l'information du public et à la législation sur la protection des données. L'accès est régi par les articles 16 à 25 LArch.
+3
+
+Les demandes de consultation de documents contenant des données personnelles dans un but qui est sans relation directe avec les personnes intéressées
+sont présentées par écrit et accompagnées d'une justification conformément à
+l'article 20 LArch.
+4
+
+Les services compétents pour l'archivage des documents statuent sur ces demandes.
 
 170.711
 
 12
 
-3
-
-Les demandes de consultation de documents contenant des données
-personnelles dans un but qui est sans relation directe avec les personnes
-intéressées sont présentées par écrit et accompagnées d'une justification
-conformément à l'article 20 LArch.
-4
-
-Les services compétents pour l'archivage des documents statuent sur ces
-demandes.
 Art. 34
 Restriction d'accès
 1
 Les services compétents pour l'archivage des documents peuvent restreindre
-ou refuser la consultation de certaines catégories d'archives ou de certains
-documents
+ou refuser la consultation de certaines catégories d'archives ou de certains documents
 a
 b
 
@@ -706,14 +638,11 @@ commune.
 Art. 35
 Prêt
 1
-Les communes peuvent, à des fins de recherche scientifique, prêter des
-archives au canton, à d'autres communes ou à d'autres Archives, dans la
-mesure où ceux-ci offrent la garantie d'un traitement approprié de ces
-documents.
+Les communes peuvent, à des fins de recherche scientifique, prêter des archives au canton, à d'autres communes ou à d'autres Archives, dans la mesure
+où ceux-ci offrent la garantie d'un traitement approprié de ces documents.
 2
 
-Elles peuvent, sur demande, mettre à disposition des archives pour des
-expositions
+Elles peuvent, sur demande, mettre à disposition des archives pour des expositions
 a
 b
 c
@@ -723,9 +652,7 @@ si le lieu d'exposition présente toutes garanties en matière de sécurité et
 si le but visé ne peut être atteint par d'autres moyens.
 3
 Les documents présentant une valeur historique particulière sont exclus du
-prêt. Des exceptions peuvent être consenties pour des expositions d'une
-importance considérable, pour autant que les conditions de l'alinéa 2 soient
-remplies.
+prêt. Des exceptions peuvent être consenties pour des expositions d'une importance considérable, pour autant que les conditions de l'alinéa 2 soient remplies.
 4
 
 L'utilisation à des fins commerciales et l'inaliénabilité des archives sont régies
@@ -734,13 +661,7 @@ par les articles 23 et 24 LArch.
 9 Surveillance
 Art. 36
 1
-Les dispositions des articles 87 ss LCo s'appliquent à la surveillance
-cantonale des archives communales.
-
-13
-
-170.711
-
+Les dispositions des articles 87 ss LCo s'appliquent à la surveillance cantonale des archives communales.
 2
 
 Les Archives de l'Etat sont l'autorité cantonale de surveillance pour la section
@@ -748,9 +669,12 @@ historique des archives communales et peuvent édicter des instructions en la
 matière.
 3
 
-Les Archives de l'Etat, en leur qualité d'organe cantonal spécialisé dans le
-domaine de la surveillance des archives communales, sont à la disposition des
+Les Archives de l'Etat, en leur qualité d'organe cantonal spécialisé dans le domaine de la surveillance des archives communales, sont à la disposition des
 communes pour leur donner des conseils.
+
+13
+
+170.711
 
 10 Entrée en vigueur
 Art. 37
@@ -759,8 +683,7 @@ La présente ordonnance de Direction entre en vigueur le 1 er janvier 2015.
 
 Berne, le 20 octobre 2014
 
-Le directeur de la justice, des affaires
-communales et des affaires ecclésiastiques:
+Le directeur de la justice, des affaires communales et des affaires ecclésiastiques:
 Neuhaus
 
 170.711
@@ -787,9 +710,10 @@ Décision
 08.06.2016
 08.06.2016
 08.06.2016
+22.12.2017
+22.12.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2015
 01.07.2016
 01.07.2016
@@ -808,6 +732,8 @@ vigueur
 01.07.2016
 01.07.2016
 01.07.2016
+01.02.2018
+01.02.2018
 
 Elément
 
@@ -833,6 +759,8 @@ Annexe 1
 Annexe 2
 Annexe 3
 Annexe 4
+Annexe 1
+Annexe 2
 
 première version
 modifié
@@ -852,6 +780,8 @@ Contenu modifié
 introduit
 introduit
 introduit
+Contenu modifié
+Contenu modifié
 
 14-94
 16-040
@@ -871,6 +801,8 @@ introduit
 16-040
 16-040
 16-040
+18-006
+18-006
 
 15
 
@@ -896,6 +828,8 @@ Art. 21 al. 2
 Art. 22 al. 1
 Art. 26 al. 1
 Annexe 1
+Annexe 1
+Annexe 2
 Annexe 2
 Annexe 3
 Annexe 4
@@ -915,12 +849,13 @@ Annexe 4
 08.06.2016
 08.06.2016
 08.06.2016
+22.12.2017
 08.06.2016
+22.12.2017
 08.06.2016
 08.06.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2015
 01.07.2016
 01.07.2016
@@ -936,7 +871,9 @@ vigueur
 01.07.2016
 01.07.2016
 01.07.2016
+01.02.2018
 01.07.2016
+01.02.2018
 01.07.2016
 01.07.2016
 
@@ -959,7 +896,9 @@ modifié
 modifié
 modifié
 Contenu modifié
+Contenu modifié
 introduit
+Contenu modifié
 introduit
 introduit
 
@@ -978,7 +917,9 @@ introduit
 16-040
 16-040
 16-040
+18-006
 16-040
+18-006
 16-040
 16-040
 
@@ -987,7 +928,7 @@ introduit
 170.711-A1
 
 Annexe 1 à l’article 6, alinéa 1
-(état au 01.07.2016)
+(état au 01.02.2018)
 
 Délais de conservation minimaux destinés aux communes
 municipales, aux communes mixtes, aux syndicats de communes,
@@ -1293,25 +1234,31 @@ civil.
 170.711-A1
 Objet
 
-3.2
-
-3.3
-
 Délai de conservation minimal
 
-Début
+3.2
 
-Actes de naturalisation 50 ans
-ou d’admission au droit (art. 19, al. 2 de
-de cité
+Actes de naturalisation
+ou d’admission au droit
+de cité, pour les demandes qui ont été
+déposées avant le
+1er janvier 2018
+
+50 ans
+(art. 19, al. 2 de
 l’ordonnance sur la
 naturalisation,
 ONat 1)
+
+3.3
+
 Registre des habitants Définitivement
 et contrôle des étrangers (p. ex. registre des
 cartes d'inscription ou
 extraits du registre
 électronique des habitants)
+
+Début
 
 Prescriptions
 relatives à
@@ -1382,9 +1329,9 @@ l’ancien droit:
 valeur archivistique
 
 Elimination selon Curatelle et
-conseil légal
-l’article 21, aliselon l’ancien
+l’article 21, aliconseil légal
 néas 2 à 5
+selon l’ancien
 droit: valeur
 archivistique
 partielle
@@ -2654,7 +2601,7 @@ concernant.
 170.711-A2
 
 Annexe 2 à l’article 6, alinéa 1
-(état au 01.07.2016)
+(état au 01.02.2018)
 
 Délais de conservation minimaux destinés aux communes et
 corporations bourgeoises
@@ -2850,22 +2797,6 @@ Registres des ressortis- Définitivement
 sants contenant des
 données postérieures
 au 31 décembre 1928
-
-IMPORTANT: les Valeur archivisregistres des
-tique
-ressortissants qui
-contiennent des
-données antérieures au 1er
-janvier 1929 et
-qui ne sont plus
-tenus à jour par la
-commune doivent
-être transmis à
-l’office de l’état
-civil.
-Elimination selon Valeur archivisl’article 21, alitique
-néas 2 à 5
-
 (Il est possible de
 Définitivement
 transmettre ces registres à l’office de l’état
@@ -2873,15 +2804,21 @@ civil. Dans ce cas, il
 convient de conserver
 le procès-verbal de
 transmission.)
+
 3.2
 
-Actes de naturalisation 50 ans
-ou d’admission au droit (art. 19, al. 2 de
-de cité
+Actes de naturalisation
+ou d’admission au droit
+de cité, pour les demandes qui ont été
+déposées avant le
+er
+1 janvier 2018
+
+50 ans
+(art. 19, al. 2 de
 l’ordonnance sur la
 naturalisation,
-1
-ONat )
+ONat 1)
 
 4.
 
@@ -2905,9 +2842,6 @@ tutelle, de curatelle et
 aux conseils
 de conseil légal
 légaux: 30 ans
-
-4.2
-
 Clôture des
 (Les prescriptions
 comptes annuels
@@ -2916,37 +2850,35 @@ de l’exercice
 justificatives sont
 réservées; conservation concerné
 selon le ch. 8.2)
-Documents relatifs à
-30 ans
-l’état des tutelles,
-contrôles effectués
-avant le 31 décembre
-2012
-Contrôle des enfants
-placés, contrôles des
-titres des pupilles
 
 1
+
+IMPORTANT: les Valeur archivisregistres des
+tique
+ressortissants qui
+contiennent des
+données antérieures au 1er
+janvier 1929 et
+qui ne sont plus
+tenus à jour par la
+commune doivent
+être transmis à
+l’office de l’état
+civil.
+Elimination selon Valeur archivisl’article 21, alitique
+néas 2 à 5
 
 Tutelle selon
 l’ancien droit:
 valeur archivistique
 
 Elimination selon Curatelle et
-l’article 21, aliconseil légal
+conseil légal
+l’article 21, aliselon l’ancien
 néas 2 à 5
-selon l’ancien
 droit: valeur
 archivistique
 partielle
-
-Levée de la tutelle ou Elimination selon Valeur archivisfin du placement
-l’article 21, alitique
-néas 2 à 5
-Exception pour
-les registres en
-vigueur: élimination seulement
-sur demande
 
 Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission au droit de cité
 (Ordonnance sur la naturalisation, ONat; RSB 121.111).
@@ -2955,10 +2887,23 @@ Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission
 
 170.711-A2
 
+4.2
+
 4.3
 
 4.4
 
+Documents relatifs à
+l’état des tutelles,
+contrôles effectués
+avant le 31 décembre
+2012
+
+30 ans
+
+Contrôle des enfants
+placés, contrôles des
+titres des pupilles
 Documents relatifs à
 Définitivement
 des mesures de protection de l’enfant levées
@@ -2984,6 +2929,13 @@ tiers qui ne sont
 prouver le statut juriplus nécessaires
 dique
 
+Levée de la tutelle ou Elimination selon Valeur archivistique
+fin du placement
+l’article 21, alinéas 2 à 5
+Exception pour
+les registres en
+vigueur: élimination seulement
+sur demande
 Valeur archivistique
 
 Conclusion de la
@@ -3045,17 +2997,13 @@ nant les fondations
 
 5.3
 
+1
+
 Documents / charges
 relatifs aux fondations
 dépendantes affectées
 à un but déterminé
 (legs)
-
-6.
-
-Aide sociale
-
-1
 
 10 ans
 
@@ -3083,6 +3031,7 @@ Valeur archivistique
 
 170.711-A2
 
+6.
 6.1
 
 6.2
@@ -3091,6 +3040,7 @@ Valeur archivistique
 
 6.4
 
+Aide sociale
 Aide sociale, généralités (documents sans
 relation directe avec
 des personnes concernant des décisions de
