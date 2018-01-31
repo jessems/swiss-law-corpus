@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "39"
 title: "Gesetz über die Videoüberwachung"
 lang: "de"
-version: "2012-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/39/versions/3053/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/39/versions/3221/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Videoüberwachung
 
-vom 20.06.2011 (Stand 01.01.2012)
+vom 20.06.2011 (Stand 01.02.2018)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -41,6 +41,7 @@ beschliesst:
 
 - a. durch private Personen,
 - b. zur Beschattung von bestimmten tatverdächtigen Personen im Dienste der Strafverfolgung,
+- b<sup>bis</sup>. \* im Rahmen der Observation im Vorfeld von Strafverfahren gemäss § 15c des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^3],
 - c. bei denen keine Personen identifizierbar sind.
 
 ###### § 3 Einsatz
@@ -71,11 +72,11 @@ beschliesst:
 
 ###### § 6 Rechtsverweis
 
-<sup>1</sup> Soweit das Gesetz nichts anderes vorschreibt, kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^3] zur Anwendung.
+<sup>1</sup> Soweit das Gesetz nichts anderes vorschreibt, kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^4] zur Anwendung.
 
 # 2 Schlussbestimmungen
 
-###### § 7 Änderung eines Gesetzes[^4]
+###### § 7 Änderung eines Gesetzes[^5]
 
 ###### § 8 Übergangsbestimmung
 
@@ -83,7 +84,7 @@ beschliesst:
 
 ###### § 9 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2012 in Kraft. Es unterliegt dem fakultativen Referendum[^5].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2012 in Kraft. Es unterliegt dem fakultativen Referendum[^6].
 
 K 2011 1745, 1804 | G 2011 229
 
@@ -92,15 +93,18 @@ K 2011 1745, 1804 | G 2011 229
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.06.2011 | 01.01.2012 | Erstfassung | K 2011 1745, 1804 \| G 2011 229 |
+| § 2 Abs. 2, b<sup>bis</sup>. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-003 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 20.06.2011 | 01.01.2012 | Erlass | Erstfassung | K 2011 1745, 1804 \| G 2011 229 |
+| 30.10.2017 | 01.02.2018 | § 2 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2018-003 |
 
 [^1]: KR 2011 431
 [^2]: SRL Nr. 40
-[^3]: SRL Nr. 38
-[^4]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^5]: Die Referendumsfrist lief am 24. August 2011 unbenützt ab (K 2011 2249).
+[^3]: SRL Nr. 350
+[^4]: SRL Nr. 38
+[^5]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^6]: Die Referendumsfrist lief am 24. August 2011 unbenützt ab (K 2011 2249).
