@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/53266/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/53268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 51
 Gesetz
 über das öffentlich-rechtliche Arbeitsverhältnis
 (Personalgesetz, PG)
-vom 26. Juni 2001 (Stand 1. März 2017)
+vom 26. Juni 2001 (Stand 1. Februar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000 1,
@@ -141,7 +141,9 @@ das Entwickeln und Umsetzen von zweckmässigen Organisationsstrukturen, flexible
 f.
 die Chancengleichheit von Frauen und Männern gewährleisten,
 g.
-sicherstellen, dass die persönliche Integrität gewahrt und die Gesundheit der Angestellten geschützt wird und Entscheidungen im Arbeitsverhältnis frei von Diskriminierungen zustande kommen,
+sicherstellen, dass die persönliche Integrität gewahrt und die Gesundheit der
+Angestellten geschützt wird und Entscheidungen im Arbeitsverhältnis frei von
+Diskriminierungen zustande kommen,
 h.
 die Beschäftigung und Eingliederung von Personen mit reduzierter Leistungsfähigkeit und geringen Arbeitsmarktchancen fördern,
 i.
@@ -467,8 +469,8 @@ Die zuständige Behörde kann Angestellte beschäftigen, die das 65. Altersjahr 
 erfüllt haben. Der Regierungsrat regelt das Nähere. *
 4
 
-Der Regierungsrat kann unter besonderen Umständen für bestimmte Gruppen von Angestellten die Beendigung des Arbeitsverhältnisses aus Altersgründen vor der Erfüllung
-des 65. Altersjahres regeln.
+Der Regierungsrat kann unter besonderen Umständen für bestimmte Gruppen von
+Angestellten die Beendigung des Arbeitsverhältnisses aus Altersgründen vor der Erfüllung des 65. Altersjahres regeln.
 
 § 23
 
@@ -1103,7 +1105,8 @@ Die Luzerner Pensionskasse versichert die Angestellten des Kantons und seiner re
 schulischen Dienste der luzernischen Gemeinden im Sinn der beruflichen Vorsorge gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
 Es gelten folgende Abweichungen:
 a.
-Der Regierungsrat kann in besonderen Fällen klar umschriebene Gruppen von Angestellten bei einer anderen Vorsorgeeinrichtung versichern.
+Der Regierungsrat kann in besonderen Fällen klar umschriebene Gruppen von
+Angestellten bei einer anderen Vorsorgeeinrichtung versichern.
 b.
 Der Vorstand kann Arbeitgeber, die öffentliche Aufgaben erfüllen, durch Anschlussvertrag der Kasse anschliessen und dadurch deren Personal bei der Kasse
 versichern.
@@ -1211,9 +1214,9 @@ die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und f�
 die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
 d. * die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste
 und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen
-Schulen der Gemeinden; die Schulkommissionen beziehungsweise andere vom
-Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen
-des Kantons.
+Schulen der Gemeinden; der Vorsteher oder die Vorsteherin der zuständigen
+Dienststelle beziehungsweise andere vom Regierungsrat bezeichnete Organe für
+die Lehrpersonen der öffentlichen Schulen des Kantons.
 1
 
 § 67
@@ -1557,6 +1560,7 @@ Erlass
 § 66 Abs. 1, b.
 § 66 Abs. 1, d.
 § 66 Abs. 1, d.
+§ 66 Abs. 1, d.
 § 67 Abs. 3
 § 68
 § 70
@@ -1588,6 +1592,7 @@ Beschlussdatum
 14.05.2012
 19.03.2007
 14.03.2016
+30.10.2017
 10.05.2010
 16.06.2008
 14.05.2012
@@ -1619,6 +1624,7 @@ Inkrafttreten
 01.06.2013
 01.01.2008
 01.08.2016
+01.02.2018
 01.01.2011
 01.01.2009
 01.06.2013
@@ -1654,6 +1660,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 
@@ -1681,6 +1688,7 @@ G 2013 582
 G 2012 189
 G 2007 108
 G 2016 73
+G 2018-004
 G 2010 129
 G 2008 333
 G 2012 189
@@ -1723,6 +1731,7 @@ Beschlussdatum
 02.05.2016
 07.11.2016
 07.11.2016
+30.10.2017
 
 Inkrafttreten
 01.01.2003
@@ -1754,6 +1763,7 @@ Inkrafttreten
 01.08.2016
 01.03.2017
 01.03.2017
+01.02.2018
 
 Element
 Erlass
@@ -1785,6 +1795,7 @@ Erlass
 § 22 Abs. 3
 § 46a
 § 52 Abs. 4
+§ 66 Abs. 1, d.
 
 Änderung
 Erstfassung
@@ -1816,6 +1827,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 K 2001 1707 | G 2002 305
@@ -1847,3 +1859,4 @@ G 2016 73
 G 2016 117
 G 2017-001
 G 2017-001
+G 2018-004
