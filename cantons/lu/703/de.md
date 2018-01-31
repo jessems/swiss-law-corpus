@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/61064/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/61066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11550"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Einführungsgesetz zum Bundesgesetz über den
 Schutz der Gewässer
 (Kantonale Gewässerschutzverordnung, KGSchV)
-vom 23. September 1997 (Stand 1. August 2017)
+vom 23. September 1997 (Stand 1. Februar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz
@@ -482,13 +482,11 @@ Das Pflichtenheft zur Erstellung oder zur Nachführung des GEP, die Teilprojekte
 der Massnahmenplan sind der Dienststelle Umwelt und Energie zur Genehmigung einzureichen.
 
 § 30
+1
+2
 
 Reglement über die Siedlungsentwässerung
-Die Gemeinden haben ein Reglement über die Siedlungsentwässerung zu erlassen. Es
-bedarf der Genehmigung durch den Regierungsrat.
-1
-
-2
+Die Gemeinden haben ein Reglement über die Siedlungsentwässerung zu erlassen. *
 
 Das Reglement über die Siedlungsentwässerung enthält mindestens
 a.
@@ -496,28 +494,27 @@ Angaben über die Rechtsverhältnisse an den Abwasseranlagen,
 b.
 die Regelung des Baus, des Betriebs und des Unterhalts der Abwasseranlagen und
 der Abwasserreinigungsanlagen,
+c.
+das Verfahren zur Erteilung von Anschlussbewilligungen,
 
 Nr. 703
-c.
 d.
 e.
 
 9
 
-das Verfahren zur Erteilung von Anschlussbewilligungen,
 eine Liste der Stoffe, die nicht in die Kanalisation eingeleitet werden dürfen,
 die Regelung der Finanzierung der Siedlungsentwässerung nach dem Verursacherprinzip durch Erhebung von Gebühren und Beiträgen.
 
 § 31 *
 
 Projektgenehmigungen und Sanierungsverfügungen
-Die Dienststelle Umwelt und Energie genehmigt Projekte
-a. * für Abwasserreinigungsanlagen, Spezialbauwerke und Verbandsleitungen,
-b.
-für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen; in
-diesen Fällen kann die Dienststelle die Genehmigungsbefugnis Gemeinden übertragen.
+Die Dienststelle Umwelt und Energie genehmigt Projekte für Abwasserreinigungsanlagen, Spezialbauwerke und Verbandsleitungen. *
+a. * …
+b. * …
 2
-Die Gemeinde genehmigt Projekte für Hausanschlüsse.
+Die Gemeinde genehmigt Projekte für kommunale Anlagen und Leitungen, für private
+Abwasserleitungen sowie für Hausanschlüsse. *
 1
 
 3
@@ -877,8 +874,13 @@ Titel 4
 § 26
 § 28 Abs. 3
 § 29
+§ 30 Abs. 1
 § 31
+§ 31 Abs. 1
 § 31 Abs. 1, a.
+§ 31 Abs. 1, a.
+§ 31 Abs. 1, b.
+§ 31 Abs. 2
 § 31 Abs. 3
 § 33
 § 33 Abs. 1, a.
@@ -929,8 +931,13 @@ Beschlussdatum
 23.03.2004
 23.03.2004
 12.04.2011
+09.01.2018
 23.03.2004
+09.01.2018
 12.04.2011
+09.01.2018
+09.01.2018
+09.01.2018
 12.04.2011
 23.03.2004
 11.12.2007
@@ -981,8 +988,13 @@ Inkrafttreten
 01.04.2004
 01.04.2004
 01.05.2011
+01.02.2018
 01.04.2004
+01.02.2018
 01.05.2011
+01.02.2018
+01.02.2018
+01.02.2018
 01.05.2011
 01.04.2004
 01.01.2008
@@ -1037,6 +1049,11 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1085,8 +1102,13 @@ G 2007 445
 G 2004 166
 G 2004 166
 G 2011 148
+G 2018-006
 G 2004 166
+G 2018-006
 G 2011 148
+G 2018-006
+G 2018-006
+G 2018-006
 G 2011 148
 G 2004 166
 G 2007 445
@@ -1159,6 +1181,11 @@ Beschlussdatum
 01.09.2015
 04.07.2017
 04.07.2017
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
 
 Inkrafttreten
 01.01.1998
@@ -1211,6 +1238,11 @@ Inkrafttreten
 01.01.2016
 01.08.2017
 01.08.2017
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 Erlass
@@ -1263,6 +1295,11 @@ Titel 4
 § 41 Abs. 4
 § 11c Abs. 1, a.
 § 11c Abs. 1bis
+§ 30 Abs. 1
+§ 31 Abs. 1
+§ 31 Abs. 1, a.
+§ 31 Abs. 1, b.
+§ 31 Abs. 2
 
 Änderung
 Erstfassung
@@ -1315,6 +1352,11 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 Fundstelle G
 G 1997 311
@@ -1367,3 +1409,8 @@ G 2015 226
 G 2015 226
 G 2017-082
 G 2017-082
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
