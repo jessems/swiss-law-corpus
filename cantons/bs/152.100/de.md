@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/4079/show_as_json"
+version: "2018-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/4340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 26. Februar 2017)
+Vom 29. Juni 2006 (Stand 1. Februar 2018)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -127,6 +127,8 @@ erlässt folgendes Gesetz:
 ###### § 14 Vertretung nach Fraktionsstärke
 
 <sup>1</sup> Bei der Bestellung der ständigen und der besonderen Kommissionen sind die Fraktionen im Verhältnis ihrer Stärke zu berücksichtigen. Diese Zusammensetzung bleibt während der gesamten Amtsperiode unverändert. Massgebend ist die Fraktionsstärke am 31. Dezember vor Beginn der Amtsperiode, vorbehältlich § 63 Abs. 3. \*
+
+<sup>1<sup>bis</sup></sup> Die Vertretung in staatsvertraglichen Gremien richtet sich nach Kommissionsmitgliedschaft. Wer aus einer Kommission ausscheidet, verliert automatisch den Sitz im jeweiligen staatsvertraglichen Gremium. \*
 
 <sup>2</sup> … \*
 
@@ -274,7 +276,7 @@ erlässt folgendes Gesetz:
 
 ###### § 31 Wahlverfahren
 
-<sup>1</sup> Wahlen, die nicht dem Ratsbüro übertragen sind, erfolgen geheim. Vor der Wahl werden die Namen der kandidierenden Personen bekannt gegeben; eine Diskussion findet nicht statt.
+<sup>1</sup> Wahlen, die nicht dem Ratsbüro übertragen sind, erfolgen geheim. Vor der Wahl werden die Namen der kandidierenden Personen bekannt gegeben; eine inhaltliche Diskussion über kandidierende oder vorgeschlagene Personen findet nicht statt. \*
 
 <sup>2</sup> Die Präsidentin oder der Präsident ist bei Wahlen stimmberechtigt.
 
@@ -362,9 +364,11 @@ erlässt folgendes Gesetz:
 
 <sup>3</sup> Überwiesene Motionen, die keine Frist enthalten, sind vom Regierungsrat sobald als möglich zu erfüllen. Er gibt innert vier Jahren nach der Überweisung in einem Zwischenbericht Auskunft, wo er in der Bearbeitung steht und wann er sie abschliessen wird.
 
-<sup>4</sup> Der Grosse Rat kann jederzeit bei der Beratung eines Zwischenberichtes des Regierungsrates entscheiden, ob die Motion zur weiteren Bearbeitung an eine Grossratskommission zu überweisen oder ob sie abzuschreiben sei.
+<sup>4</sup> Der Grosse Rat kann jederzeit bei der Beratung eines Zwischenberichtes des Regierungsrates entscheiden, ob die Motion stehen zu lassen oder ob sie abzuschreiben sei. \*
 
-<sup>5</sup> Die Motion ist erfüllt, wenn der Regierungsrat dem Grossen Rat die darin verlangte Vorlage unterbreitet oder die Massnahme trifft. Mit dem Eintreten auf die Vorlage oder den Bericht über die Umsetzung der Massnahme entscheidet der Grosse Rat gleichzeitig über die Abschreibung der Motion. \*
+<sup>4<sup>bis</sup></sup> Beschliesst der Grosse Rat, die Motion stehen zu lassen, so entscheidet er, wer sie zu behandeln hat und gegebenenfalls in welcher Frist. Er kann die Motion zur weiteren Bearbeitung dem Regierungsrat oder, wenn keine Motion gemäss § 42 Abs. 1<sup>bis</sup> vorliegt, an das Ratsbüro oder eine Grossratskommission überweisen. \*
+
+<sup>5</sup> Die Motion ist erfüllt, wenn der Regierungsrat dem Grossen Rat die darin verlangte Vorlage unterbreitet oder die Massnahme ergriffen hat. Mit dem Entscheid über Eintreten auf die Vorlage ist die Motion abgeschrieben. Bei bereits ergriffenen Massnahmen entscheidet der Grosse Rat über die Abschreibung der Motion anhand des Berichts des Regierungsrates. \*
 
 ## (3.)II. Anzug
 
@@ -500,7 +504,7 @@ erlässt folgendes Gesetz:
 
 ###### § 62 Verletzung der Vertraulichkeit oder der Geheimhaltung
 
-<sup>1</sup> Bei Verletzung der Vertraulichkeit oder der Geheimhaltung sorgt das Ratsbüro für die Abklärung des Sachverhaltes. Es kann diese Aufgabe selber übernehmen oder eine geeignete bestehende Grossratskommission, insbesondere die Disziplinarkommission für die Gerichte und die Staatsanwaltschaft, damit betrauen. Die Präsidentin oder der Präsident des Grossen Rates hat dem fehlbaren Ratsmitglied einen Verweis zu erteilen und den Grossen Rat zu orientieren. Sie oder er kann zudem Anträge stellen.
+<sup>1</sup> Bei Verletzung der Vertraulichkeit oder der Geheimhaltung sorgt das Ratsbüro für die Abklärung des Sachverhaltes. Es kann diese Aufgabe selber übernehmen oder eine geeignete bestehende Grossratskommission, insbesondere die Disziplinarkommission für die Gerichte und die Staatsanwaltschaft, damit betrauen oder aber die Untersuchung den Strafverfolgungsbehörden überlassen. Es erteilt die nötigen Aussageermächtigungen. Die Präsidentin oder der Präsident des Grossen Rates hat dem fehlbaren Ratsmitglied einen Verweis zu erteilen und den Grossen Rat zu orientieren. Sie oder er kann zudem Anträge stellen. \*
 
 ###### § 63 Amtsdauer
 
@@ -522,6 +526,8 @@ erlässt folgendes Gesetz:
 ###### § 64 Stellvertretung
 
 <sup>1</sup> Falls ein Mitglied einer ständigen oder einer besonderen Kommission aus persönlichen oder beruflichen Gründen länger als zwei Monate verhindert ist, an der Ratstätigkeit teilzunehmen, kann die Fraktion eine Stellvertretung bezeichnen.
+
+<sup>1<sup>bis</sup></sup> Bei staatsvertraglichen Gremien bezeichnet das Ratsbüro die Stellvertretung auf Antrag der betreffenden Kommission. \*
 
 <sup>2</sup> Dauert die Stellvertretung länger als sechs Monate, so muss der Grosse Rat die Stellvertretung genehmigen.
 
@@ -562,7 +568,7 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Zu diesem Zweck führt sie gemäss Auftrag des Grossen Rates oder aufgrund ihres eigenen Beschlusses Erhebungen durch und berichtet dem Grossen Rat über ihre Feststellungen.
 
-<sup>3</sup> Sie prüft die Verwaltungsberichte des Regierungsrates, die Berichte des Gerichtsrates und der Gerichte sowie der oder des Beauftragten für das Beschwerdewesen (Ombudsmann) und erstattet dem Grossen Rat darüber ihren Bericht. \*
+<sup>3</sup> Sie prüft die Jahresberichte des Regierungsrates sowie die Berichte des Gerichtsrates und der Gerichte und erstattet dem Grossen Rat darüber ihren Bericht. Sie bringt dem Grossen Rat die Berichte der oder des Beauftragten für das Beschwerdewesen (Ombudsfrau/Ombudsmann) sowie der oder des Datenschutzbeauftragten separat zur Kenntnis. \*
 
 <sup>4</sup> Die Geschäftsprüfungskommission hat das Recht zur Einsicht in sämtliche staatlichen Akten, wenn nicht schwerwiegende private oder öffentliche Interessen entgegenstehen.
 
@@ -621,7 +627,7 @@ erlässt folgendes Gesetz:
 
 ###### § 77 Bestand
 
-<sup>1</sup> Besondere Kommissionen sind die Parlamentarische Untersuchungskommission und die Spezialkommissionen.
+<sup>1</sup> Besondere Kommissionen sind die Parlamentarische Untersuchungskommission, die Spezialkommissionen und die staatsvertraglichen Gremien. \*
 
 ### (4.III.)a) Parlamentarische Untersuchungskommission
 
@@ -683,6 +689,12 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Ersatzwahlen werden von der gleichen Instanz vorgenommen, welche die Kommission gewählt hat.
 
+#### 4.III.c) Vertretung in staatsvertraglichen Gremien \*
+
+###### § 84a \* Bestellung und Zusammensetzung
+
+<sup>1</sup> Die Zahl baselstädtischer Ratsmitglieder in staatsvertraglichen Gremien richtet sich nach Staatsvertrag. Das Ratsbüro bestimmt die Zusammensetzung der jeweiligen Vertretung nach Kommissionen.
+
 ## (4.)IV. Ratsexterne Gremien \*
 
 ###### § 85 \*
@@ -723,7 +735,7 @@ erlässt folgendes Gesetz:
 
 ###### § 89 Schlussbestimmung
 
-<sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft am 9. September 2006 (Kunigundentag) wirksam. Die Änderung des Gesetzes über Strafvollzug und Begnadigung wird am 1. Februar 2009 wirksam.
+<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft am 9. September 2006 (Kunigundentag) wirksam. Die Änderung des Gesetzes über Strafvollzug und Begnadigung wird am 1. Februar 2009 wirksam. \*
 
 KB 05.07.2006
 
@@ -775,7 +787,6 @@ KB 05.07.2006
 | 03.06.2015 | 01.07.2016 | § 18 Abs. 2, lit. j) | eingefügt | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 27a | eingefügt | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 60 Abs. 2 | geändert | KB 06.06.2015 |
-| 03.06.2015 | 01.07.2016 | § 69 Abs. 3 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 79 Abs. 1 | geändert | KB 06.06.2015 |
 | 09.09.2015 | 25.10.2015 | § 21 Abs. 2 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 29 | Titel geändert | KB 12.09.2015 |
@@ -793,6 +804,18 @@ KB 05.07.2006
 | 09.12.2015 | 06.06.2016 | § 85 Abs. 1, lit. c) | aufgehoben | KB 12.12.2015 |
 | 09.12.2015 | 06.06.2016 | § 85 Abs. 1, lit. e) | aufgehoben | KB 19.12.2015 |
 | 11.01.2017 | 26.02.2017 | § 85 Abs. 1, lit. d) | aufgehoben | KB 14.01.2017 |
+| 06.12.2017 | 01.02.2018 | § 14 Abs. 1<sup>bis</sup> | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 31 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 43 Abs. 4 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 43 Abs. 4<sup>bis</sup> | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 43 Abs. 5 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 62 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 64 Abs. 1<sup>bis</sup> | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 69 Abs. 3 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 77 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | Titel 4.III.c) | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 84a | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.02.2018 | § 89 Abs. 1 | geändert | KB 09.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -806,6 +829,7 @@ KB 05.07.2006
 | § 10 | 05.12.2007 | 01.02.2009 | eingefügt | - |
 | § 11 | 05.12.2007 | 01.02.2009 | aufgehoben | - |
 | § 14 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
+| § 14 Abs. 1<sup>bis</sup> | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
 | § 14 Abs. 2 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
 | § 14 Abs. 3 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
 | § 18 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
@@ -820,6 +844,7 @@ KB 05.07.2006
 | § 29 Abs. 1<sup>bis</sup> | 09.09.2015 | 25.10.2015 | eingefügt | KB 12.09.2015 |
 | § 29 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 30 | 07.12.2011 | 06.06.2012 | aufgehoben | - |
+| § 31 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 35 | 07.01.2009 | 17.05.2009 | totalrevidiert | - |
 | § 37 | 14.03.2012 | 01.04.2012 | totalrevidiert | - |
 | § 38 Abs. 1<sup>bis</sup> | 09.09.2015 | 25.10.2015 | eingefügt | KB 12.09.2015 |
@@ -828,7 +853,10 @@ KB 05.07.2006
 | § 41 Abs. 1 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 42 Abs. 1<sup>bis</sup> | 09.09.2015 | 24.04.2016 | eingefügt | KB 12.03.2016 |
 | § 42 Abs. 2 | 09.09.2015 | 24.04.2016 | geändert | KB 12.03.2016 |
+| § 43 Abs. 4 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
+| § 43 Abs. 4<sup>bis</sup> | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
 | § 43 Abs. 5 | 09.09.2015 | 24.04.2016 | geändert | KB 12.03.2016 |
+| § 43 Abs. 5 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 46 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 46 Abs. 2 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 47 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
@@ -841,25 +869,31 @@ KB 05.07.2006
 | § 55 | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 60 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 60 Abs. 3 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
+| § 62 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 63 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 63 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 63a | 11.05.2011 | 01.02.2013 | eingefügt | - |
+| § 64 Abs. 1<sup>bis</sup> | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
 | § 67 | 11.05.2011 | 01.02.2013 | totalrevidiert | - |
 | § 68 | 14.03.2012 | 01.04.2012 | totalrevidiert | - |
-| § 69 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 69 Abs. 3 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 70 | 11.05.2011 | 01.02.2013 | totalrevidiert | - |
 | § 71 Abs. 1, lit. b) | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 72 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 72 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 74 Abs. 1 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
+| § 77 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 | § 79 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 82 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
+| Titel 4.III.c) | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
+| § 84a | 06.12.2017 | 01.02.2018 | eingefügt | KB 09.12.2017 |
 | Titel (4.)IV. | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 85 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
 | § 85 Abs. 1, lit. c) | 09.12.2015 | 06.06.2016 | aufgehoben | KB 12.12.2015 |
 | § 85 Abs. 1, lit. d) | 11.01.2017 | 26.02.2017 | aufgehoben | KB 14.01.2017 |
 | § 85 Abs. 1, lit. e) | 09.12.2015 | 06.06.2016 | aufgehoben | KB 19.12.2015 |
 | § 88 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
+| § 89 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
