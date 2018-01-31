@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/120044/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/120054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Macht beruhen auf dem Grundsatz der Gewaltenteilung.
 ausüben.
 Art. 4 Der Kanton arbeitet mit den Gemeinden, den anderen ZusammenKantonen, dem Bund und, in seinem Zuständigkeitsbereich, mit dem arbeit
 Ausland zusammen.
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 1
 
@@ -149,7 +149,7 @@ mit Rechtsmittelbelehrung.
 Art. 19 1 Die Sozialziele der Bundesverfassung4 sind auch Sozial- Sozialziele
 ziele des Kantons und der Gemeinden.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 3
 
@@ -200,6 +200,7 @@ Art. 22 Das Stimm- und Wahlrecht und die weiteren politischen Stimm- und
 Rechte in Kantons- und Gemeindeangelegenheiten stehen allen Schwei- Wahlrecht
 zerinnen und Schweizern zu, die im Kanton wohnen, das 18. Lebensjahr zurückgelegt haben und in eidgenössischen Angelegenheiten
 stimmberechtigt sind.
+
 B. Initiativrecht
 Art. 23 Mit einer Initiative kann jederzeit verlangt werden:
 Gegenstand der
@@ -230,7 +231,7 @@ allgemeine Anregung behandelt.
 4 Hat sie die Form der allgemeinen Anregung, so bestimmt der
 Kantonsrat, in welcher Rechtsform sie umgesetzt wird.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 5
 
@@ -331,7 +332,7 @@ a. 3000 Stimmberechtigte (Volksreferendum);
 b. 12 politische Gemeinden, die Stadt Zürich oder die Stadt Winterthur (Gemeindereferendum);
 c. 45 Mitglieder des Kantonsrates (Kantonsratsreferendum).
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 7
 
@@ -419,7 +420,7 @@ Art. 41 1 Die Amtsdauer der Behördenmitglieder beträgt vier Amtsdauer
 Jahre.
 2 Für die Richterinnen und Richter beträgt sie sechs Jahre.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 9
 
@@ -533,7 +534,7 @@ die Genehmigung der Staatsrechnung;
 die Veräusserung von Vermögenswerten über 3 Millionen Franken,
 die öffentlichen Zwecken dienen.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 11
 
@@ -627,7 +628,7 @@ der Rechtsetzung. Er weist in seinen Berichten auf die langfristigen der Rechtse
 Art. 68 1 Der Regierungsrat erarbeitet den Budgetentwurf und Finanzbefugnisse
 die Staatsrechnung.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 13
 
@@ -725,7 +726,7 @@ sieht in begründeten Fällen Ausnahmen vor.
 2 In besonderen Fällen kann das Gesetz vorsehen, dass öffentlichrechtliche Ansprüche in einem gerichtlichen Verfahren geltend gemacht
 werden müssen.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 15
 
@@ -815,7 +816,7 @@ Art. 86 1 Das Gesetz regelt die Volksrechte in der Gemeinde. Es Volksrechte in
 sieht insbesondere ein Initiativrecht, ein Referendumsrecht und ein der Gemeinde
 Anfragerecht vor.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 17
 
@@ -909,7 +910,7 @@ Art. 96 1 Zur dezentralen Erfüllung kantonaler Aufgaben ist der Dezentrale Aufg
 Kanton in Bezirke eingeteilt. Das Gesetz bezeichnet ihre Gebiete.
 2 Das Gesetz kann aus wichtigen Gründen für einzelne Aufgaben
 eine andere Gebietseinteilung vorsehen.
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 19
 
@@ -950,8 +951,8 @@ Rechts, die im Rahmen eines Leistungsauftrages öffentliche Aufgaben
 erfüllen, müssen ein fachlich ausgewiesenes, von der operativen Führung unabhängiges Aufsichtsorgan haben.
 2 Dieses prüft regelmässig die Qualität und die Wirtschaftlichkeit
 der Auftragserfüllung.
-C. Die Aufgaben
 
+C. Die Aufgaben
 Öffentliche
 Ordnung und
 Sicherheit
@@ -985,6 +986,8 @@ Art. 104 1 Kanton und Gemeinden sorgen für eine sichere, wirt- Verkehr
 schaftliche und umweltgerechte Ordnung des gesamten Verkehrs und
 für ein leistungsfähiges Verkehrsnetz.
 2 Der Kanton übt die Hoheit über die Staatsstrassen aus.
+2bis Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für
+den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.7
 3 Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 Art. 105 1 Der Kanton übt die Hoheit über die Gewässer aus.
 Wasser
@@ -994,12 +997,8 @@ Art. 106 1 Der Kanton schafft günstige Rahmenbedingungen für Energie
 eine ausreichende, umweltschonende, wirtschaftliche und sichere Energieversorgung.
 2 Er schafft Anreize für die Nutzung einheimischer und erneuerbarer Energie und für den rationellen Energieverbrauch.
 3 Er sorgt für eine sichere und wirtschaftliche Elektrizitätsversorgung.
-Art. 107 1 Kanton und Gemeinden schaffen günstige Rahmen- Wirtschaft und
-bedingungen für eine vielseitige, wettbewerbsfähige, soziale und Arbeit
-freiheitliche Wirtschaft. Sie berücksichtigen dabei insbesondere die
-Entwicklung kleiner und mittlerer Unternehmen sowie die Sozialpartnerschaft.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 21
 
@@ -1007,6 +1006,11 @@ Entwicklung kleiner und mittlerer Unternehmen sowie die Sozialpartnerschaft.
 
 Kantonsverfassung
 
+Wirtschaft und
+Arbeit
+
+Art. 107 1 Kanton und Gemeinden schaffen günstige Rahmenbedingungen für eine vielseitige, wettbewerbsfähige, soziale und freiheitliche Wirtschaft. Sie berücksichtigen dabei insbesondere die Entwicklung
+kleiner und mittlerer Unternehmen sowie die Sozialpartnerschaft.
 2 Sie fördern in Zusammenarbeit mit Privaten die Vereinbarkeit
 von Erwerbsarbeit und Betreuungsaufgaben.
 3 Sie schaffen günstige Rahmenbedingungen für ein vielfältiges
@@ -1061,18 +1065,16 @@ und Toleranz sowie ihre Beteiligung am öffentlichen Leben.
 2 Sie treffen Massnahmen zur Unterstützung der Integration der im
 Kanton wohnhaften Ausländerinnen und Ausländer.
 
-Bildungswesen
-
-Art. 115 Kanton und Gemeinden sorgen für ein Bildungswesen,
-das die geistigen, seelischen, sozialen und körperlichen Fähigkeiten
-des einzelnen Menschen berücksichtigt und fördert, seine Verantwortung und seinen Gemeinsinn stärkt und auf seine persönliche und
-berufliche Entwicklung ausgerichtet ist.
 22
 
 Kantonsverfassung
 
 101
 
+Art. 115 Kanton und Gemeinden sorgen für ein Bildungswesen, Bildungswesen
+das die geistigen, seelischen, sozialen und körperlichen Fähigkeiten
+des einzelnen Menschen berücksichtigt und fördert, seine Verantwortung und seinen Gemeinsinn stärkt und auf seine persönliche und
+berufliche Entwicklung ausgerichtet ist.
 Art. 116 1 Kanton und Gemeinden führen qualitativ hoch ste- Öffentliche
 Schulen
 hende öffentliche Schulen.
@@ -1107,17 +1109,21 @@ Transparenz, Vergleichbarkeit und Öffentlichkeit.
 4 Bei der Festlegung der Bemessungsgrundlagen von Abgaben und
 Staatsbeiträgen wird der Förderung von umweltgerechtem Verhalten
 besondere Beachtung geschenkt.
-Art. 123 1 Kanton und Gemeinden gleichen ihre Finanzhaushalte Haushaltsmittelfristig aus. Für die Gemeinden kann das Gesetz den kurzfristigen gleichgewicht
-Ausgleich vorsehen.
-2 Bilanzfehlbeträge werden innerhalb von fünf Jahren getilgt.
 
-1. 1. 15 - 87
+1. 1. 19 - 103
 
 23
 
 101
 
 Kantonsverfassung
+
+Haushaltsgleichgewicht
+
+Art. 123 1 Kanton und Gemeinden gleichen ihre Finanzhaushalte
+mittelfristig aus. Für die Gemeinden kann das Gesetz den kurzfristigen
+Ausgleich vorsehen.
+2 Bilanzfehlbeträge werden innerhalb von fünf Jahren getilgt.
 
 Aufgaben- und
 Finanzplanung
@@ -1153,22 +1159,27 @@ weiterer Abgaben fest.
 a. die Art und den Gegenstand der Abgabe;
 b. die Grundsätze der Bemessung;
 c. den Kreis der abgabepflichtigen Personen.
+Art. 127
 
 Finanzausgleich
 
-Art. 127 1 Der Kanton stellt den Finanzausgleich sicher.
-2 Der Finanzausgleich:
-a. ermöglicht den Gemeinden die Erfüllung ihrer notwendigen Aufgaben;
-b. sorgt dafür, dass die Gemeindesteuerfüsse nicht erheblich voneinander abweichen.
-3 Der Finanzausgleich wird vom Kanton und den Gemeinden
-getragen.
-
 24
+
+1
+
+Der Kanton stellt den Finanzausgleich sicher.
 
 Kantonsverfassung
 
 101
 
+2
+
+Der Finanzausgleich:
+a. ermöglicht den Gemeinden die Erfüllung ihrer notwendigen Aufgaben;
+b. sorgt dafür, dass die Gemeindesteuerfüsse nicht erheblich voneinander abweichen.
+3 Der Finanzausgleich wird vom Kanton und den Gemeinden
+getragen.
 Art. 128 1 Erbringt eine Gemeinde besondere Leistungen für ein Lastenausgleich
 grösseres Gebiet oder trägt sie besondere Lasten, so kann das Gesetz
 dafür unter Berücksichtigung ihrer Leistungsfähigkeit eine angemessene Abgeltung vom Kanton oder von anderen Gemeinden vorsehen.
@@ -1192,6 +1203,15 @@ c. die christkatholische Kirchgemeinde.
 Körperschaft und die christkatholische Kirchgemeinde sind im Rahmen des kantonalen Rechts autonom. Sie regeln:
 a. das Stimm- und Wahlrecht in ihren eigenen Angelegenheiten nach
 rechtsstaatlichen und demokratischen Grundsätzen in einem Erlass, welcher dem obligatorischen Referendum untersteht;
+
+1. 1. 19 - 103
+
+25
+
+101
+
+Kantonsverfassung
+
 b. die Zuständigkeit für die Neubildung, den Zusammenschluss und
 die Auflösung von Kirchgemeinden.
 3 Das Gesetz regelt:
@@ -1200,19 +1220,9 @@ b. die Befugnis zur Erhebung von Steuern;
 c. die staatlichen Leistungen;
 d. die Zuständigkeit und das Verfahren für die Wahl der Pfarrerinnen
 und Pfarrer sowie deren Amtsdauer.
-
-1. 1. 15 - 87
-
-25
-
-101
-
-Kantonsverfassung
-
 4 Es kann vorsehen, dass ein Teil der Steuererträge einer negativen
 Zweckbindung unterstellt wird.
 5 Der Kanton hat die Oberaufsicht über die kirchlichen Körperschaften.
-
 Weitere
 Religionsgemeinschaften
 
@@ -1246,23 +1256,20 @@ Verfassung einzuleiten sei.
 2 Es entscheidet gleichzeitig, ob der Kantonsrat oder ein vom Volk
 gewählter Verfassungsrat die Vorlage ausarbeiten soll.
 
-12. Kapitel: Übergangsbestimmungen
-Inkrafttreten
-
-Art. 135 1 Diese Verfassung tritt am 1. Januar 2006 in Kraft.
-2 Die Verfassung des eidgenössischen Standes Zürich vom 18. April
-1869 ist aufgehoben.
-
-Umsetzung der
-Verfassung
-
-Art. 136 Die rechtsetzenden und die rechtsanwendenden Behörden setzen diese Verfassung ohne Verzug um.
 26
 
 Kantonsverfassung
 
 101
 
+12. Kapitel: Übergangsbestimmungen
+Art. 135 1 Diese Verfassung tritt am 1. Januar 2006 in Kraft.
+Inkrafttreten
+2 Die Verfassung des eidgenössischen Standes Zürich vom 18. April
+1869 ist aufgehoben.
+Art. 136 Die rechtsetzenden und die rechtsanwendenden Behör- Umsetzung der
+Verfassung
+den setzen diese Verfassung ohne Verzug um.
 Art. 137 Erlasse und Anordnungen, die in einem nach der frü- Weitergeltung
 heren Verfassung gültigen Verfahren beschlossen worden sind, bleiben bisheriger
 in Kraft. Ihre Änderung richtet sich nach den Bestimmungen dieser Rechtsakte
@@ -1291,20 +1298,25 @@ ten nur dann, wenn das schädigende Ereignis später als ein Jahr nach von Priva
 Inkrafttreten dieser Verfassung eingetreten ist.
 Art. 142 1 Mitglieder von Behörden bleiben bis zum Ablauf der Behörden
 Amtsdauer nach bisherigem Recht im Amt.
-2 Findet eine Erneuerungswahl innert zwei Jahren nach Inkrafttreten dieser Verfassung statt, erfolgt sie nach bisherigem Recht auf
-eine volle Amtsdauer.
-Art. 143 1 Die Zivilgemeinden unterstehen dem bisherigen Recht Gemeinden
-und werden nach dessen Vorschriften innert vier Jahren nach Inkrafttreten dieser Verfassung mit ihrer politischen Gemeinde vereinigt.
-2 Die Gemeinden legen innert vier Jahren nach Inkrafttreten dieser
-Verfassung fest, ab welchem Betrag ein Ausgabenbeschluss der
-Urnenabstimmung unterliegt (Art. 86 Abs. 2).
-1. 1. 15 - 87
+
+1. 1. 19 - 103
 
 27
 
 101
 
 Kantonsverfassung
+
+2 Findet eine Erneuerungswahl innert zwei Jahren nach Inkrafttreten dieser Verfassung statt, erfolgt sie nach bisherigem Recht auf
+eine volle Amtsdauer.
+
+Gemeinden
+
+Art. 143 1 Die Zivilgemeinden unterstehen dem bisherigen Recht
+und werden nach dessen Vorschriften innert vier Jahren nach Inkrafttreten dieser Verfassung mit ihrer politischen Gemeinde vereinigt.
+2 Die Gemeinden legen innert vier Jahren nach Inkrafttreten dieser
+Verfassung fest, ab welchem Betrag ein Ausgabenbeschluss der
+Urnenabstimmung unterliegt (Art. 86 Abs. 2).
 
 Zweckverbände
 
@@ -1334,9 +1346,22 @@ Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005
 5 Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In
 Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss
 vom 29. September 2011 (BBl 2011, 7619).
-6 Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157).
-In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss
-vom 24. September 2014 (BBl 2014, 7859).
 2
 
 28
+
+Kantonsverfassung
+
+101
+
+6
+
+Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157).
+In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss
+vom 24. September 2014 (BBl 2014, 7859).
+7 Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In
+Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss
+vom 17. September 2018 (BBl 2018, 6287).
+1. 1. 19 - 103
+
+29
