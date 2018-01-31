@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2017-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/2291/show_as_json"
+version: "2018-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/2404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Kindes- und Erwachsenenschutz
 
 (VKES)
 
-vom 22.08.2012 (Stand 01.02.2017)
+vom 22.08.2012 (Stand 01.02.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -299,7 +299,7 @@ verordnet:[^1]
 
 <sup>3</sup> Die Forderung der Gemeinde wird nicht als Sozialhilfeleistung anerkannt. Unter Vorbehalt der Rückerstattung durch die betroffene Person, bleibt sie vollständig zu Lasten der Gemeinde.
 
-<sup>4</sup> Ansonsten gelten sinngemäss die Bestimmungen des Gesetzes über die Eingliederung und die Sozialhilfe.
+<sup>4</sup> Ansonsten gilt sinngemäss das Gesetz über die unentgeltliche Rechtspflege. \*
 
 ###### Art. 32d \* Entscheid der KESB
 
@@ -417,6 +417,7 @@ CSW BO/Abl 39/2012
 | 25.01.2017 | 01.02.2017 | Art. 19 | aufgehoben | BO/Abl 5/2017 |
 | 25.01.2017 | 01.02.2017 | Art. 20 | aufgehoben | BO/Abl 5/2017 |
 | 25.01.2017 | 01.02.2017 | Art. 26 Abs. 2 | geändert | BO/Abl 5/2017 |
+| 17.01.2018 | 01.02.2018 | Art. 32c Abs. 4 | geändert | BO/Abl 4/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -443,6 +444,7 @@ CSW BO/Abl 39/2012
 | Art. 32a | 27.05.2015 | 01.07.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 32b | 27.05.2015 | 01.07.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 32c | 27.05.2015 | 01.07.2015 | eingefügt | BO/Abl. 23/2015 |
+| Art. 32c Abs. 4 | 17.01.2018 | 01.02.2018 | geändert | BO/Abl 4/2018 |
 | Art. 32d | 27.05.2015 | 01.07.2015 | eingefügt | BO/Abl. 23/2015 |
 
 [^1]: Jede in der vorliegenden Verordnung benutzte Bezeichnung einer Person, eines Statuts, einer Funktion oder eines Berufes wird für Frau und Mann im gleichen Sinne verwendet.

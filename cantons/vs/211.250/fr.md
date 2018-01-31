@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2017-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/2291/show_as_json"
+version: "2018-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/2404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la protection de l'enfant et de l'adulte
 
 (OPEA)
 
-du 22.08.2012 (état 01.02.2017)
+du 22.08.2012 (état 01.02.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -299,7 +299,7 @@ ordonne:[^1]
 
 <sup>3</sup> La créance de la commune n'est pas reconnue comme prestation d'assistance sociale. Sous réserve de son remboursement par la personne concernée, elle reste donc à l'entière charge de la commune.
 
-<sup>4</sup> Pour le reste, les dispositions de la loi sur l'intégration et l'aide sociale s'appliquent par analogie.
+<sup>4</sup> Pour le reste, la législation sur l'assistance judiciaire s'applique par analogie. \*
 
 ###### Art. 32d \* Décision de l'APEA
 
@@ -417,6 +417,7 @@ RCV BO/Abl 39/2012
 | 25.01.2017 | 01.02.2017 | Art. 19 | abrogé | BO/Abl 5/2017 |
 | 25.01.2017 | 01.02.2017 | Art. 20 | abrogé | BO/Abl 5/2017 |
 | 25.01.2017 | 01.02.2017 | Art. 26 al. 2 | modifié | BO/Abl 5/2017 |
+| 17.01.2018 | 01.02.2018 | Art. 32c al. 4 | modifié | BO/Abl 4/2018 |
 
 # Tableau des modifications par disposition
 
@@ -443,6 +444,7 @@ RCV BO/Abl 39/2012
 | Art. 32a | 27.05.2015 | 01.07.2015 | introduit | BO/Abl. 23/2015 |
 | Art. 32b | 27.05.2015 | 01.07.2015 | introduit | BO/Abl. 23/2015 |
 | Art. 32c | 27.05.2015 | 01.07.2015 | introduit | BO/Abl. 23/2015 |
+| Art. 32c al. 4 | 17.01.2018 | 01.02.2018 | modifié | BO/Abl 4/2018 |
 | Art. 32d | 27.05.2015 | 01.07.2015 | introduit | BO/Abl. 23/2015 |
 
 [^1]: Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente ordonnance s'applique indifféremment aux hommes et aux femmes.
