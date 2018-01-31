@@ -1,170 +1,172 @@
 ---
 jurisdiction: "JU"
 number: "173.52"
-title: "Décret sur la Caisse de pensions des membres du Gouvernement"
+title: "Loi concernant la prévoyance des membres du Gouvernement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45587/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/206764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8506"
 format: "pdf"
 ---
 
 173.52
 
-Décret
-sur la Caisse de pensions des membres du Gouvernement
-du 12 février 1981
+Loi
+concernant la prévoyance des membres du
+Gouvernement
+du 22 novembre 2017
 
-Le Parlement de la République et Canton du Jura,
-vu l'article 38 de la loi du 26 octobre 1978 sur le statut des magistrats et
-fonctionnaires de la République et Canton du Jura1),
+Le Parlement de la République et Canton du Jura
 arrête :
 
-Généralités
+Objet
 
-Article premier Les ministres sont affiliés à la Caisse de pensions de la
-République et Canton du Jura et soumis aux dispositions du présent
-décret.
+Article premier La présente loi détermine la prévoyance en faveur des
+membres du Gouvernement.
 
 Terminologie
 
-Art. 1a3) Les termes utilisés dans le présent décret pour désigner des
+Art. 2 1 Les termes utilisés dans la présente loi pour désigner des
 personnes s'appliquent indifféremment aux femmes et aux hommes.
+2 Dans la présente loi, le terme :
 
-Pension de
-retraite
+a) "ministre" désigne un membre du Gouvernement;
+b) "loi sur la Caisse de pensions" désigne la loi du 2 octobre 2013 sur
+la Caisse de pensions de la République et Canton du Jura1);
+c) "Caisse de pensions" désigne la Caisse de pensions de la
+République et Canton du Jura;
+d) "décret" désigne le décret du 12 février 1981 sur la Caisse de
+pensions des membres du Gouvernement.
+Régime
+applicable
 
-Art. 2 1 Les ministres qui quittent le Gouvernement après quatre années
-complètes de fonction ont droit à une pension égale à 20 % du dernier
-traitement assuré.
-2 La pension est majorée d'un montant égal à :
+Art. 3 1 Les ministres sont soumis à la loi sur la Caisse de pensions.
+2 Ils sont affiliés à la Caisse de pensions.
 
-a) 5 % du dernier traitement assuré par année supplémentaire passée
-au Gouvernement;
-b) 0,8 % par année complète d'affiliation à un autre titre;
-c) 0,6 % par année complète de rachat effectué par versement
-volontaire ou en vertu du libre passage.
-3 La pension ne peut dépasser 60 % du traitement assuré.
+Indemnité de
+prévoyance
 
-Non-réélection
+Art. 4 1 Au terme de son mandat, le ministre a droit à une indemnité de
+prévoyance correspondant à 55 000 francs nets par année de mandat.
+Ce montant suit l'indexation des salaires des employés de l'Etat.
+2 L’indemnité de prévoyance est versée par l’Etat, à choix du ministre,
 
-Art. 3 Le ministre non réélu a droit, durant les six mois qui suivent la fin
-de son mandat, à une pension équivalant à son traitement antérieur.
+soit en une fois, soit annuellement à parts égales, ce sur cinq ans ou
+jusqu’à l’âge terme AVS.
+3 En cas de décès de l’ancien ministre durant la période de versement
 
-Pension de
-survivants
-
-Art. 44) Pour calculer la pension de survivants (veuve, veuf, partenaire
-enregistré survivant, orphelins), la retraite est présumée égale à 60 % du
-dernier traitement assuré.
+de l’indemnité de prévoyance, le solde est payé en une fois à la
+succession.
 
 1
 
 173.52
 
-Pont AVS
+Autorités
+d’application
 
-Art. 5 Les ministres sortants ont droit, le cas échéant, à un supplément
-temporaire égal au montant des prestations en espèces qu'ils pourraient
-prétendre de l'AI ou de l'AVS fédérales; ce supplément est versé
-jusqu'au jour où le bénéficiaire reçoit une pension AVS/AI.
+Art. 5 1 Le conseil d’administration de la Caisse de pensions exerce ses
+compétences en application de la loi sur la Caisse de pensions.
+2 Il reste en outre compétent pour rendre les décisions en application du
 
-Cumul
+décret. Il prélève à cette fin un émolument, à la charge de l'Etat, qu’il
+fixe par voie de règlement. Il notifie ses décisions aux parties et, pour
+exécution, au Service des ressources humaines.
+3 Le Service des ressources humaines est compétent pour les aspects
 
-Art. 6 1 Si le total constitué :
-a) par les pensions,
-b) par les prestations de l'AVS et de l'AI fédérales ou la contribution qui
-en tient lieu,
-c) par les prestations de la Caisse nationale suisse d'assurance en cas
-d'accidents,
-d) par les prestations de l'assurance militaire fédérale,
-e) par les prestations d'autres institutions d'assurance au financement
-desquelles l'Etat a participé,
-f) par les revenus provenant de toute activité lucrative du pensionné ou
-de l'invalide, jusqu'à la fin du mois au cours duquel le bénéficiaire
-atteint l'âge de 65 ans et la bénéficiaire celui de 62 ans révolus,
-excède 100 % du traitement, la Caisse réduit ses prestations à due
-concurrence, et toutes dans la même proportion.
-2 Le montant de la réduction sera revu chaque année, compte tenu de
+liés à l’indemnité de prévoyance (art. 4) et pour l’exécution des décisions
+du conseil en application de l’alinéa 2. Il renseigne annuellement le
+Gouvernement en la matière.
+Droit transitoire
+a) Ancien
+ministre
 
-l'évolution du traitement, des prestations et des revenus, voire de la perte
-ou de l'obtention du droit à une prestation.
-3 Si une institution d'assurance mentionnée à l'alinéa 1 verse un capital,
+Art. 6 1 La prévoyance d'un ancien ministre qui n'est plus en fonction
+au moment de l'entrée en vigueur de la présente loi reste régie par le
+décret.
+2 Toutefois, les prestations sont versées par l'Etat et non plus par le biais
 
-ce dernier est transformé, pour la détermination du cumul, en rentes
-calculées selon les bases techniques de la Caisse.
-4 Dans des cas de particulière rigueur, notamment lorsqu'un invalide ou
+du fonds de réserve (art. 9).
+3
 
-les survivants d'un ministre doivent faire face à des charges
-extraordinaires, le comité peut décider de ne faire qu'une application
-partielle des dispositions qui précèdent, voire de ne pas les appliquer.
-Contribution de
-l'Etat
+A cet effet, un montant maximum de 41 millions de francs est
+provisionné dans les comptes de l’Etat.
+4 Il est imputé sur les fonds propres de l’Etat sans incidence sur son
 
-Art. 7 1 L'Etat verse chaque année à la Caisse une cotisation égale à
-quatre fois la somme des cotisations versées par les ministres.
-2 Un fonds de réserve est constitué afin de garantir les pensions prévues
+compte de résultat.
+b) Ministre en
+fonction
+1. Avant le début
+de la législature
 
-aux articles 2, 3 et 5; il est alimenté par :
-a) les cotisations de l'Etat et celles des ministres sous déduction, à titre
-de prime de risque, de 4 % des traitements assurés;
-b) la réserve mathématique correspondant aux années d'affiliation;
-c) le transfert d'un fonds de prévoyance;
-d) le rachat d'années d'assurance.
+Art. 7 1 La prévoyance d’un ministre déjà en fonction avant le début de
+la présente législature reste régie par le Décret.
+2 Toutefois, dès l’entrée en vigueur de la présente loi, les cotisations à
+
+charge du ministre sont versées à l’Etat (art. 9).
+3 Au surplus, l’article 6, alinéa 2, s’applique.
+
+2. Depuis le
+début de la
+législature
+
+Art. 8 1 La prévoyance d’un ministre en fonction seulement depuis le
+début de la présente législature est régie par la présente loi dès ce
+moment.
 
 2
 
 173.52
 
+2 Les cotisations à charge du ministre depuis le début de la législature,
+
+ainsi que les montants versés sur le fonds de réserve en vertu d'une
+affiliation du ministre à la Caisse de pensions à un autre titre, d'un rachat
+ou en vertu d'un libre passage au sens de l'article 2, alinéa 2, lettres b
+et c, du décret, sont versés sur le compte-épargne du ministre auprès
+de la Caisse de pensions.
+La part des cotisations à charge de l’Etat depuis le début de la
+législature et qui correspond aux cotisations de l’employeur au sens de
+la loi sur la Caisse de pensions est également versée sur le compteépargne du ministre. Le solde des cotisations de l’Etat est acquis à celuici en application de l’article 9.
 3
 
-L'Etat prend en charge le déficit éventuel du fonds constitué selon
-l'alinéa 2, le montant à verser étant porté au budget sous compte "Caisse
-de pensions, fonds de réserve en faveur des ministres".
-Démission avant
-le droit aux
-prestations
+c) Fonds de
+réserve
 
-Art. 8 Le ministre qui quitte ses fonctions pour une raison autre que
-l'invalidité, et avant d'avoir atteint quatre années complètes de fonction,
-acquiert une créance calculée selon les dispositions prévues à l'article 42
-du décret du 12 février 1981 sur la Caisse de pensions de la République
-et Canton du Jura2).
-
-Dispositions
-subsidiaires
-
-Art. 9 Pour le surplus sont applicables les dispositions du décret sur la
-Caisse de pensions de la République et Canton du Jura, à l'exception
-notamment des articles 8, 15, 18, 19, 20, 21, 41 et 58.
+Art. 9 A l'entrée en vigueur de la présente loi, la Caisse de pensions
+verse à l'Etat le solde du fonds de réserve au sens de l'article 7 du
+décret. Ce solde est porté en déduction de la provision mentionnée à
+l’article 6, alinéa 3.
 
 Abrogation
 
-Art. 10 Le décret du 6 décembre 1978 fixant les mesures de prévoyance
-en faveur des membres du Gouvernement est abrogé.
+Art. 10 Le décret du 12 février 1981 sur la Caisse de pensions des
+membres du Gouvernement est abrogé.
+
+Référendum
+facultatif
+
+Art. 11 La présente loi est soumise au référendum facultatif.
 
 Entrée en
 vigueur
 
-Art. 11 Le présent décret prend effet le 1er janvier 1979.
+Art. 12 Le Gouvernement fixe l'entrée en vigueur2) de la présente loi.
+Delémont, le 22 novembre 2017
+
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Auguste Hoffmeyer
-Le secrétaire : Jean-Claude Montavon
+Le président : Frédéric Lovis
+Le secrétaire : Jean-Baptiste Maître
 
 1)
 2)
-3)
 
-4)
-
-RSJU 173.11
 RSJU 173.51
-Introduit par le ch. Vll de l'annexe à la loi du 22 novembre 2006 portant application
-de la loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU
-211.2), en vigueur depuis le 1er janvier 2007
-Nouvelle teneur selon le ch. Vll de l'annexe à la loi du 22 novembre 2006 portant
-application de la loi fédérale sur le partenariat enregistré entre personnes du même
-sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
+1er février 2018
 
 3
+
+173.52
+
+4
