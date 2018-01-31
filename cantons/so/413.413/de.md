@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.413"
 title: "Reglement über die kantonalen Schulleistungsprüfungen (Leistungschecks)"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/81274/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/81275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16461"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement über die kantonalen
 Schulleistungsprüfungen
 (Leistungschecks)
-Vom 8. Juli 2013 (Stand 1. August 2013)
+Vom 8. Juli 2013 (Stand 1. Februar 2018)
 
 Das Volksschulamt
 gestützt auf die §§ 25 Absatz 1, 30 Absatz 2 und 80 Absatz 2 des Volksschulgesetzes vom 14. September 19691)
@@ -37,8 +37,7 @@ Geltungsbereich
 Dieses Reglement gilt für sämtliche kantonalen Schulleistungsprüfungen
 ab der dritten Klasse der Primarschule.
 2
-Für die Orientierungsarbeit (OA5) und die Vergleichsarbeit (VA6) gelten
-zusätzlich die Bestimmungen des Reglements zum Übertritt von der Primarstufe in die Sekundarstufe I vom 19. Dezember 2008 2).
+…*
 § 3
 Kantonale Schulleistungsprüfungen
 1
@@ -49,18 +48,15 @@ und nutzbar gemacht werden können.
 Sie erfüllen folgende Funktionen:
 a)
 Schülerrückmeldung zum Stand der Leistungen und des individuellen Lernfortschritts;
-b)
-Entscheidung (Standortbestimmung und Selektion);
+b)* Entscheidung für weitere Lernschritte (Standortbestimmung);
 c)
 Unterrichtsoptimierung (Instrument der Planung und Steuerung).
 3
 Die individuellen Ergebnisse in der Sekundarschule sind Teil des Abschlusszertifikats.
 
 1)
-2)
 
 BGS 413.111.
-BGS 413.451.
 
 GS 2013, 30
 
@@ -91,12 +87,12 @@ Korrektur und Auswertungen
 1
 Grundsätzlich werden kantonalen Schulleistungsprüfungen durch die externe Fachstelle korrigiert; die ausgefüllten Testbögen sind zentral von der
 Schulleitung an die externe Fachstelle weiterzuleiten.
-Die Orientierungsarbeit (OA5) und die Vergleichsarbeit (VA6) werden von
-der Schule selber korrigiert. Die Ergebnisse sind gemäss Durchführungsanweisung zur Auswertung via Volksschulamt der externen Fachstelle zuzustellen.
-4
+2
+
+…*
 Die Auswertungen der Ergebnisse erfolgt anonymisiert für sämtliche
 kantonalen Schulleistungsprüfungen zentral durch die externe Fachstelle.
-2
+4
 
 § 7
 Ergebnisse
@@ -114,20 +110,19 @@ Klassen desselben Schuljahres.
 c)
 Der Schulleitung: Testergebnisse der Klassen ihres Schulträgers bzw.
 Sekundarschulkreises, das Gesamtergebnis ihrers Schulträgers bzw.
-Sekundarschulkreises und die anonymisierten Testergebnisse der anderen teilnehmenden Schulen. Sie kann Einsicht in die individuellen
-Testergebnisse einzelner Schüler und Schülerinnen nehmen, soweit
-dies für die Aufgabenerfüllung erforderlich ist.
+Sekundarschulkreises und die anonymisierten Testergebnisse der
+anderen teilnehmenden Schulen. Sie kann Einsicht in die individuellen Testergebnisse einzelner Schüler und Schülerinnen nehmen, soweit dies für die Aufgabenerfüllung erforderlich ist.
 d)
 Den kommunalen Aufsichtsbehörden: Gesamtergebnis ihrer Schule
 und die anonymisierten Gesamtergebnisse aller teilnehmenden
 Schulen.
+e)
+Das Departement erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen sowie aller teilnehmenden Schulen.
 2
 
 413.413
-e)
-
-Das Departement erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen sowie aller teilnehmenden Schulen.
 2
+
 Die Ergebnisse der Schule werden im Rahmen des ordentlichen Leistungsund Qualitätsreportings der kantonalen Aufsichtsbehörde mit der kommunalen Aufsichtsbehörde besprochen.
 § 8
 Veröffentlichung
@@ -143,3 +138,61 @@ Inkrafttreten am 1. August 2013.
 Publiziert im Amtsblatt vom 19. Juli 2013.
 
 3
+
+413.413
+* Änderungstabelle - Nach Beschluss
+Beschluss
+18.01.2018
+18.01.2018
+18.01.2018
+
+4
+
+Inkrafttreten
+01.02.2018
+01.02.2018
+01.02.2018
+
+Element
+§ 2 Abs. 2
+§ 3 Abs. 2, b)
+§ 6 Abs. 2
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2018, 1
+GS 2018, 1
+GS 2018, 1
+
+413.413
+* Änderungstabelle - Nach Artikel
+Element
+§ 2 Abs. 2
+§ 3 Abs. 2, b)
+§ 6 Abs. 2
+
+Beschluss
+18.01.2018
+18.01.2018
+18.01.2018
+
+Inkrafttreten
+01.02.2018
+01.02.2018
+01.02.2018
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2018, 1
+GS 2018, 1
+GS 2018, 1
+
+5
