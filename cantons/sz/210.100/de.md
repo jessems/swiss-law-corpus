@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84125/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/84127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf"
 ---
@@ -52,15 +52,15 @@ c) Erbrecht:
 5. Anordnung des öffentlichen Inventars (Art. 580 ZGB);
 6. Sicherstellung der Ansprüche von Miterben bei Fortsetzung des Geschäftes
 des Erblassers (Art. 585 Abs. 2 ZGB);
+7. Aufforderung zur Erklärung über den Erwerb der Erbschaft und Einräumung
+einer weiteren Frist (Art. 587 ZGB);
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 1
 
 210.100
-7. Aufforderung zur Erklärung über den Erwerb der Erbschaft und Einräumung
-einer weiteren Frist (Art. 587 ZGB);
 8. Anordnung der amtlichen Liquidation (Art. 593 und 594 ZGB) und Feststellung der Überschuldung (Art. 597 ZGB);
 9. Bestellung eines Vertreters für die Erbengemeinschaft (Art. 602 Abs. 3
 ZGB);
@@ -104,14 +104,14 @@ IV. Verwaltungsgericht
 
 Das Verwaltungsgericht beurteilt:
 a) Beschwerden gegen Verfügungen und Entscheide der Kindes- und Erwachsenenschutzbehörde (Art. 450 ZGB);
+b) Beschwerden gegen die Anordnung einer fürsorgerischen Unterbringung,
+gegen die Zurückbehaltung in einer Einrichtung und die Abweisung von Entlassungsgesuchen, gegen die Behandlung einer psychischen Störung ohne
 
 1
 
 2
 
 210.100
-b) Beschwerden gegen die Anordnung einer fürsorgerischen Unterbringung,
-gegen die Zurückbehaltung in einer Einrichtung und die Abweisung von Entlassungsgesuchen, gegen die Behandlung einer psychischen Störung ohne
 Zustimmung sowie gegen Massnahmen zur Einschränkung der Bewegungsfreiheit (Art. 439 ZGB).
 2
 Das Verwaltungsgericht beurteilt die Beschwerden nach Massgabe der gesetzlichen Bestimmungen als Gesamtgericht, in einer Kammer oder als Einzelrichter.
@@ -119,6 +119,7 @@ Ergänzend zu den §§ 28 und 60 des Verwaltungsrechtspflegegesetzes 9 kann eine
 Beurteilung durch den Einzelrichter auch dann erfolgen, wenn das Gericht in
 kurzem zeitlichem Abstand erneut oder innert Jahresfrist wiederholt angerufen
 wird, ohne dass ein geänderter Sachverhalt glaubhaft gemacht wird.
+
 2. Abschnitt: Verwaltungsbehörden 10
 § 3 11
 
@@ -158,17 +159,17 @@ IV. Departement
 
 Das vom Regierungsrat bezeichnete Departement ist die Aufsichtsbehörde über
 die Kindes- und Erwachsenenschutzbehörden (Art. 441 ZGB).
-
+2
+Es ist überdies zuständig in folgenden Fällen:
+a) Namensänderung (Art. 30 ZGB);
+b) Erhebung der Eheungültigkeitsklage (Art. 106 Abs. 1 ZGB);
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 3
 
 210.100
-Es ist überdies zuständig in folgenden Fällen:
-a) Namensänderung (Art. 30 ZGB);
-b) Erhebung der Eheungültigkeitsklage (Art. 106 Abs. 1 ZGB);
 c) Erhebung der Klage auf Ungültigkeit der eingetragenen Partnerschaft (Art. 9
 Abs. 2 PartG).
 3
@@ -181,8 +182,6 @@ b) Bewilligung zur Aufnahme von Pflegekindern zwecks späterer Adoption sowie
 Aufsicht über diese Pflegeverhältnisse (Art. 316 Abs. 1bis ZGB);
 c) beratende Unterstützung der Adoptierten bei Nachforschungen über die
 Personalien ihrer leiblichen Eltern (Art. 268c ZGB).
-2
-
 § 7 16
 
 V. Regierungsrat
@@ -203,7 +202,6 @@ Viehverpfändung (Art. 885 ZGB).
 1
 
 § 8 17
-
 § 8a 18
 
 VII. Zentralschweizer BVG- und Stiftungsaufsicht
@@ -213,13 +211,12 @@ a) Aufsicht über Stiftungen, die ihrer Bestimmung nach dem Kanton oder
 mehreren Gemeinden angehören (Art. 84 Abs. 1 ZGB);
 b) Abänderung der Organisation oder des Zweckes einer Stiftung (Art. 85, 86
 Abs. 1, 86a und 86b ZGB).
+
 4
 
 210.100
 Il. Titel:
-
 Organisatorische Bestimmungen und kantonales Zivilrecht
-
 1. Abschnitt: Allgemeine Bestimmungen
 
 a) Öffentliche Beurkundung
@@ -236,13 +233,14 @@ fallen die Beurkundung individueller Erklärungen, die Protokollierung veranstal
 II. Zuständigkeit
 
 Für die öffentliche Beurkundung sind zuständig:
-a) der Notar, wobei für die Beurkundung von Verträgen über dingliche Rechte an
-schwyzerischen Grundstücken die eingesetzten Amtsnotare des Kreises ausschliesslich zuständig sind, in welchem das Grundstück ganz oder der grösste Teil desselben liegt;
-b) die im Kanton Schwyz wohnhaften und beim Kantonsgericht als Urkundspersonen registrierten Inhaber des schwyzerischen Anwaltspatents und des
-schwyzerischen Wahlfähigkeitszeugnisses für Notare für alle Rechtsgeschäfte, die nicht gemäss Buchst. a den Notaren vorbehalten sind, wobei der
-Regierungsrat für die Anerkennung ausserkantonaler Patente Gegenrechtserklärungen abgeben kann;
-c) Gemeindeschreiber und deren Stellvertreter für öffentliche letztwillige
-Verfügungen und Vorsorgeaufträge.
+a) der Notar, wobei für die Beurkundung von Verträgen über dingliche Rechte
+an schwyzerischen Grundstücken die eingesetzten Amtsnotare des Kreises
+ausschliesslich zuständig sind, in welchem das Grundstück ganz oder der
+grösste Teil desselben liegt;
+b) die beim Kantonsgericht als Urkundspersonen registrierten Inhaber des
+schwyzerischen Anwaltspatents und Inhaber des schwyzerischen Wahlfähigkeitszeugnisses für Notare, welche Wohnsitz oder eine Geschäftsadresse im
+Kanton haben, für alle Rechtsgeschäfte, die nicht gemäss Bst. a den Notaren vorbehalten sind, wobei der Regierungsrat für die Anerkennung ausserkantonaler Patente Gegenrechtserklärungen abgeben kann;
+c) Gemeindeschreiber und deren Stellvertreter für öffentliche letztwillige Verfügungen und Vorsorgeaufträge.
 
 b) Amtliche Beglaubigung
 § 11 21
@@ -251,36 +249,68 @@ I. Begriff
 
 Die amtliche Beglaubigung besteht in der Bescheinigung der Beglaubigungsperson über die Echtheit einer Unterschrift oder eines Handzeichens, die Übereinstimmung einer Abschrift, eines Auszuges oder einer andern Wiedergabe
 mit dem vorgelegten Schriftstück sowie die korrekte Vornahme einer Übersetzung.
-SRSZ 1.1.2015
-
-5
-
-210.100
 § 12 22
 
 II. Zuständigkeit
 
-Für die Vornahme von Beglaubigungen sind die Urkundspersonen gemäss § 10,
-der Staatsschreiber und die vom Regierungsrat bezeichneten Mitarbeiter der
-Staatskanzlei, der Staatsarchivar, die Gerichtsschreiber der schwyzerischen
-Gerichte sowie die Staatsanwälte zuständig.
+Für die Vornahme von Beglaubigungen sind zuständig:
+a) die Urkundspersonen gemäss § 10;
+SRSZ 1.2.2018
+
+5
+
+210.100
+b) der Staatsschreiber und die vom Regierungsrat bezeichneten Mitarbeiter der
+Staatskanzlei;
+c) der Staatsarchivar;
+d) die Gerichtsschreiber der schwyzerischen Gerichte;
+e) die Staatsanwälte;
+f) die vom Bezirksrat bezeichneten Mitarbeiter des Notariats, welche die Wahlvoraussetzungen eines Gemeindeschreibers erfüllen.
 
 c) Gemeinsame Vorschriften für Beurkundung und Beglaubigung
-§ 13
+§ 13 23
 
 I. Aufsicht
 
 Personen mit der Befähigung der Beurkundung und Beglaubigung stehen bezüglich dieser Tätigkeit unter der Aufsicht des Kantonsgerichtes.
-2
-Der Kantonsrat ordnet das Verfahren.
-1
-
-§ 14 23
+§ 14 24
 
 II. Ausstand
+1. Beurkundung
+a) Beurkundung individueller Erklärungen und bestehender Tatsachen
 
-Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgrund gemäss den Bestimmungen der Schweizerischen Zivilprozessordnung vorliegt.
-§ 15 24
+Die Urkundsperson ist von der Ausübung ihres Amtes ausgeschlossen, wenn an
+der Beurkundung beteiligt sind:
+a) die Urkundsperson selber;
+b) eine Person, als deren Vertreter die Urkundsperson im Rahmen der Beurkundung handelt;
+c) eine Person, mit der die Urkundsperson verheiratet ist oder war, in eingetragener Partnerschaft lebt oder gelebt hat, verlobt ist oder in faktischer Lebensgemeinschaft lebt;
+d) eine Person, welche mit der Urkundsperson in gerader Linie oder bis zum
+3. Grad der Seitenlinie durch Abstammung oder Adoption verwandt oder verschwägert ist, die Stiefeltern und -kinder sowie die Pflegeeltern und -kinder
+der Urkundsperson;
+e) der Arbeitgeber der Urkundsperson gemäss § 10 Bst. b dieses Gesetzes;
+f) eine juristische Person, deren leitendem Organ eine der in diesem Absatz
+genannten Personen angehört;
+g) eine Kollektiv- oder Kommanditgesellschaft, welcher eine der in diesem
+Absatz genannten Personen angehört.
+§ 15 25
+
+b) Beurkundung von veranstaltungsgebundenen Erklärungen
+
+Die Urkundsperson ist von der Ausübung ihres Amtes ausgeschlossen, wenn:
+a) sie selber an der Beurkundung beteiligt ist;
+b) eine Person, als deren Vertreter die Urkundsperson im Rahmen der Beurkundung handelt, an der Beurkundung beteiligt ist;
+c) der Veranstalter oder die Gesellschaft der Arbeitgeber der Urkundsperson ist;
+d) eine der in § 14 genannten Personen dem leitenden Organ des Veranstalters
+oder der Gesellschaft angehört.
+6
+
+210.100
+§ 15a 26
+
+2. Beglaubigung
+
+Die Beglaubigungsperson ist von der Ausübung ihres Amtes ausgeschlossen,
+wenn sie selber an der Beglaubigung beteiligt ist.
 
 d) Veröffentlichung
 § 16
@@ -294,29 +324,25 @@ Der Gemeinderat bestimmt Art und Umfang der ortsüblichen Veröffentlichungen.
 2
 
 2. Abschnitt: Personenrecht
-§ 17 25
+§ 17 27
 
 I. Zivilstandswesen
 
 Der Regierungsrat ordnet das Zivilstandswesen.
-§ 17a 26
+§ 17a 28
 
 II. Wohnsitz
 
 Als Sitz der Kindes- und Erwachsenenschutzbehörde und damit als Wohnsitz des
 bevormundeten Kindes und der unter umfassender Beistandschaft stehenden
 Volljährigen gilt die Gemeinde (Art. 25, 26 ZGB),
-6
-
-210.100
 a) in welcher die betroffene Person bei Errichtung der Vormundschaft oder der
 umfassenden Beistandschaft ihren Wohnsitz hat,
 b) in welche sie mit Zustimmung der Kindes- und Erwachsenenschutzbehörde
 innerhalb deren Zuständigkeitskreises ihren gewöhnlichen Aufenthalt verlegt,
 oder
 c) in welcher sie bei Übertragung der Massnahme von einer anderen Kindesund Erwachsenenschutzbehörde ihren gewöhnlichen Aufenthalt hat.
-
-§ 18 27
+§ 18 29
 
 III. Juristische Personen nach kantonalem Recht
 1. Bestand
@@ -324,7 +350,6 @@ III. Juristische Personen nach kantonalem Recht
 Bestehende Allmendgenossenschaften und ähnliche Körperschaften im Sinne
 von Art. 59 Abs. 3 ZGB sind Genossenschaften des kantonalen öffentlichen
 Rechtes.
-
 § 19
 
 2. Statuten
@@ -335,39 +360,41 @@ b) Zweck;
 c) Mitgliedschaft;
 d) Organe und Vertretung;
 e) Mittel und Haftung.
-2
-Die Änderung der Statuten unterliegt der Genehmigung durch den Regierungsrat.
+
 1
 
-§ 20 28
+SRSZ 1.2.2018
+
+7
+
+210.100
+Die Änderung der Statuten unterliegt der Genehmigung durch den Regierungsrat.
+
+2
+
+§ 20 30
 
 3. Anfechtung von Beschlüssen
 
 Jedes Mitglied kann Beschlüsse der Genossenversammlung, die Gesetze oder
 Statuten verletzen oder ein wohlerworbenes Recht aufheben oder beeinträchtigen, innert zehn Tagen seit der Beschlussfassung nach den Vorschriften über die
 Verwaltungsrechtspflege beim Verwaltungsgericht anfechten.
-
 § 21
 
 4. Subsidiäres Recht
 
 Enthalten dieses Gesetz oder die Statuten keine Regel, so ist das Gemeindeorganisationsgesetz sinngemäss anzuwenden.
-
-§ 22 29
+§ 22 31
 
 IV. Stiftungsaufsicht
 
 Der Regierungsrat ordnet die Stiftungsaufsicht.
-SRSZ 1.1.2015
 
-7
-
-210.100
 3. Abschnitt: Familienrecht
 
-a) Eherecht 30
-§ 22a 31
-§ 22b 32
+a) Eherecht 32
+§ 22a 33
+§ 22b 34
 
 II. Inkassohilfe
 
@@ -379,15 +406,15 @@ geeigneter Weise und in der Regel unentgeltlich Inkassohilfe (Art. 131 ZGB).
 Die Gemeinden können diese Aufgabe gemeinsam durchführen oder geeigneten
 privaten Stellen übertragen.
 
-§ 23 33
+§ 23 35
 
 III. Ehe- und Familienberatungsstellen
 
 Die Ehe- und Familienberatung wird den besonderen Spezialdiensten gemäss
 § 13 des Gesetzes über die Sozialhilfe übertragen.
 
-b) Kindes- und Erwachsenenschutz 34
-§ 24 35
+b) Kindes- und Erwachsenenschutz 36
+§ 24 37
 
 I. Organisation
 1. Ämter
@@ -399,12 +426,15 @@ Der Regierungsrat erlässt weitere Bestimmungen über die Organisation der
 Kindes- und Erwachsenenschutzbehörden.
 1
 
-§ 25 36
+8
+
+210.100
+§ 25 38
 
 2. Anstellung
 
-Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter der Behördensekretariate und der Amtsbeistandschaften werden nach Massgabe der Personal- und Besoldungsverordnung 37 angestellt.
-§ 26 38
+Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter der Behördensekretariate und der Amtsbeistandschaften werden nach Massgabe der Personal- und Besoldungsverordnung 39 angestellt.
+§ 26 40
 
 3. Zuständigkeit
 
@@ -412,11 +442,6 @@ Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter 
 2
 Sie ist sachlich zuständig, wo ihr das Zivilgesetzbuch oder ein anderes Gesetz
 eine Aufgabe zuweist. Insbesondere ist dies:
-1
-
-8
-
-210.100
 a) die Regelung des persönlichen Verkehrs zwischen Eltern und Kindern (Art.
 273 – 275a ZGB) sowie die Anordnung von Massnahmen zum Schutze des
 Kindes und des Kindesvermögens (Art. 307 – 325 ZGB);
@@ -425,7 +450,9 @@ c) die Abklärung und Anordnung von Massnahmen von Gesetzes wegen für
 urteilsunfähige Personen (Art. 374 – 387 ZGB);
 d) die Errichtung und Aufhebung von Beistandschaften (Art. 390 – 399 ZGB);
 e) die fürsorgerische Unterbringung (Art. 426 ZGB).
-§ 27 39
+1
+
+§ 27 41
 
 4. Besetzung und Vertretung
 
@@ -436,7 +463,7 @@ mit drei Mitgliedern.
 Der Regierungsrat regelt die Vertretung.
 1
 
-§ 28 40
+§ 28 42
 
 5. Einzelzuständigkeit
 
@@ -447,37 +474,37 @@ In die Einzelzuständigkeit jedes Mitgliedes fallen folgende Geschäfte des Kind
 a) Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder
 Trennungsgericht (Art. 134 Abs. 1 ZGB);
 b) Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen
-Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und 287 ZGB);
+Sorge, der Obhut, des persönlichen Verkehrs und der Betreuungsanteile bei
+Einigkeit der Eltern (Art. 134 Abs. 3 und 4 sowie 287 ZGB);
 c) Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder
 Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
-d) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3
-ZGB);
-e) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
-f) Zuteilung der elterlichen Sorge an den Vater (Art. 298 Abs. 2 ZGB);
-g) Übertragung der elterlichen Sorge an den anderen Elternteil (Art. 298 Abs. 3
-ZGB);
-h) Übertragung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1 ZGB);
-i) Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309 Abs. 1 ZGB);
-j) Erteilung der Bewilligung zur Aufnahme eines Pflegekindes und Ausübung
-der Pflegekinderaufsicht (Art. 316 Abs. 1 ZGB);
-k) Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung
-und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322
+d) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265
 Abs. 2 ZGB);
-l) Entgegennahme des Kindsvermögensinventars nach Tod eines Elternteils
-(Art. 318 Abs. 2 ZGB);
-m) Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
-n) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur
-Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB);
+e) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 9
 
 210.100
-o) Mitteilung an das zuständige Einwohneramt über Zuteilung der elterlichen
+f) Genehmigung des persönlichen Verkehrs des Adoptivkindes mit den leiblichen Eltern (Art. 268e Abs. 1 ZGB);
+g) Entgegennahme der Erklärung über die gemeinsame elterliche Sorge
+(Art. 298a Abs. 4 ZGB);
+h) Zuweisung der elterlichen Sorge an den Vater (Art. 298b Abs. 4 ZGB);
+i) Erteilung der Bewilligung zur Aufnahme eines Pflegekindes und Ausübung
+der Pflegekinderaufsicht (Art. 316 Abs. 1 ZGB);
+j) Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung
+und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322
+Abs. 2 ZGB);
+k) Entgegennahme des Kindsvermögensinventars nach Tod eines Elternteils
+(Art. 318 Abs. 2 ZGB);
+l) Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
+m) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur
+Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB);
+n) Mitteilung an das zuständige Einwohneramt über Zuteilung der elterlichen
 Sorge und Bevormundung von Kindern;
-p) Mitteilung der Ernennung des Beistandes an das Betreibungsamt (Art. 68c
+o) Mitteilung der Ernennung des Beistandes an das Betreibungsamt (Art. 68c
 SchKG).
 3
 In die Einzelzuständigkeit jedes Mitgliedes fallen folgende Geschäfte des Erwachsenenschutzes:
@@ -502,7 +529,11 @@ l) Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 ZGB);
 m) Einleitung der Übertragung der bestehenden Massnahme an die Behörde des
 neuen Wohnsitzes (Art. 442 und 444 ZGB);
 n) Mitteilung der Vermögensverwaltung durch einen Beistand oder eine vorsorgebeauftragte Person an das Betreibungsamt (Art. 68d SchKG).
-§ 29 41
+
+10
+
+210.100
+§ 29 43
 
 II. Melderecht und Meldepflicht
 
@@ -515,24 +546,20 @@ erhalten, sind zur Meldung verpflichtet, sofern mit anderen Massnahmen keine
 Abhilfe geschaffen werden kann.
 1
 
-§ 30 42
+§ 30 44
 
 III. Mandatsführung
 1. Beistand
 
-1
 Als Beistand ist jede natürliche Person ernennbar, welche die für die vorgesehenen Aufgaben notwendigen persönlichen und fachlichen Voraussetzungen
 vorweisen kann (Art. 400 ZGB).
-
-10
-
-210.100
+2
 Die Berufsbeistände der zuständigen Amtsbeistandschaft übernehmen die
 Betreuungs- und Verwaltungsmandate, welche die Kindes- und Erwachsenenschutzbehörde nicht einem Mitarbeiter einer Fachstelle oder einer Privatperson
 überträgt.
-2
+1
 
-§ 31 43
+§ 31 45
 
 2. Entschädigung und Spesen
 
@@ -544,12 +571,12 @@ Spesenersatz.
 Der Regierungsrat erlässt die weiteren Ausführungsbestimmungen.
 1
 
-§ 32 44
+§ 32 46
 
 3. Aufsicht
 
 Die Kindes- und Erwachsenenschutzbehörde nimmt die Aufsicht über die Beistände wahr und kann ihnen Weisungen erteilen.
-§ 33 45
+§ 33 47
 
 IV. Amtsbeistandschaft
 
@@ -560,26 +587,34 @@ Massnahmen verantwortlich ist.
 Der Regierungsrat ordnet die Amtsbeistandschaften.
 1
 
-§ 34 46
+§ 34 48
 
 V. Fürsorgerische Unterbringung
 1. Zuständigkeit zur Anordnung
 
 Die Kindes- und Erwachsenenschutzbehörde ist befugt, die fürsorgerische
 Unterbringung anzuordnen (Art. 428 ZGB).
+
+1
+
 2
 Liegt Gefahr im Verzug, ist nebst der Kindes- und Erwachsenenschutzbehörde
 auch jeder in der Schweiz zur selbstständigen Berufsausübung zugelassene Arzt
 befugt, die fürsorgerische Unterbringung anzuordnen (Art. 429 ZGB).
-3
+
+SRSZ 1.2.2018
+
+11
+
+210.100
 Der ärztliche Unterbringungsentscheid ist der Kindes- und Erwachsenenschutzbehörde zur Kenntnis zu bringen.
 4
 Dauert eine vom Arzt angeordnete Unterbringung länger als sechs Wochen, hat
 die Kindes- und Erwachsenenschutzbehörde über die weitere Unterbringung zu
 entscheiden.
-1
+3
 
-§ 35 47
+§ 35 49
 
 2. Nachbetreuung
 
@@ -588,19 +623,12 @@ bei der Kindes- und Erwachsenenschutzbehörde eine geeignete Nachbetreuung.
 2
 Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig,
 so holt sie die Meinung des behandelnden Arztes ein.
-1
-
-SRSZ 1.1.2015
-
-11
-
-210.100
+3
 Die Kindes- und Erwachsenenschutzbehörde kann der betroffenen Person einen
 Beistand bestellen mit der Aufgabe, sie zu begleiten und durch geeignete Kontrollen die Einhaltung der Anweisungen zu überwachen.
+1
 
-3
-
-§ 35a 48
+§ 35a 50
 
 3. Ambulante Massnahmen
 a) Gegenstand
@@ -620,7 +648,7 @@ enthalten.
 Ambulante Massnahmen können Teil der Nachbetreuung sein.
 1
 
-§ 35b 49
+§ 35b 51
 
 b) Kontrolle
 
@@ -632,30 +660,32 @@ Die Kindes- und Erwachsenenschutzbehörde kann den Beistand oder andere
 Beauftragte ermächtigen, die Wohnung der betroffenen Person in deren Anwesenheit zu betreten und die Befolgung der ambulanten Massnahmen zu kontrollieren.
 1
 
-§ 36 50
+§ 36 52
 
 VI. Verantwortlichkeit
 
 Der Kanton haftet für den Schaden, der einer Person im Rahmen der behördlichen Massnahmen des Kindes- und Erwachsenenschutzes durch widerrechtliches Handeln oder Unterlassen entstanden ist (Art. 454 ZGB).
-2
-Für den Rückgriff auf die Person, die den Schaden verursacht hat, ist das
-kantonale Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit
-seiner Funktionäre 51 anwendbar.
+
 1
 
-§ 36a 52
+12
+
+210.100
+Für den Rückgriff auf die Person, die den Schaden verursacht hat, ist das
+kantonale Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit
+seiner Funktionäre 53 anwendbar.
+
+2
+
+§ 36a 54
 
 VII. Anwendbares Recht
 
 Auf das Verfahren vor den Kindes- und Erwachsenenschutzbehörden und vor
 Verwaltungsgericht ist, unter Vorbehalt abweichender Bestimmungen dieses
 Gesetzes und des Bundesrechts, das Verwaltungsrechtspflegegesetz anwendbar.
-
-12
-
-210.100
-§ 36b 53
-§ 36c 54
+§ 36b 55
+§ 36c 56
 
 4. Abschnitt: Erbrecht
 
@@ -669,7 +699,7 @@ unter Vorbehalt der in Art. 466 ZGB erwähnten Nutzniessungsrechte an die
 Gemeinde seines letzten schwyzerischen Wohnsitzes.
 
 b) Erbgang
-§ 38 55
+§ 38 57
 
 I. Sicherung des Erbganges
 1. Erbschaftsamt
@@ -681,7 +711,7 @@ Das Erbschaftsamt trifft die zur Sicherung des Erbganges erforderlichen Massnahm
 Der Regierungsrat ordnet das Verfahren zur Sicherung des Erbganges.
 1
 
-§ 38a 56
+§ 38a 58
 
 2. Mitteilung von Todesfall
 
@@ -693,32 +723,30 @@ Das Erbschaftsamt nimmt das Inventar auf (Art. 553 ZGB).
 Das Inventar enthält ein möglichst genaues Verzeichnis des Erbschaftsvermögens.
 1
 
-§ 39 57
+§ 39 59
 
 3. Siegelung
 
 Das Erbschaftsamt ordnet die Siegelung an, wenn es diese als notwendig erachtet oder wenn ein Erbe sie verlangt.
-§ 40 58
+SRSZ 1.2.2018
+
+13
+
+210.100
+§ 40 60
 
 4. Verfügungen von Todes wegen und Eheverträge
 a) Hinterlegung
 
 Das Einwohneramt ist die Hinterlegungsstelle für Verfügungen von Todes wegen (Art. 504 und 505 Abs. 2 ZGB).
-
-1
-
-SRSZ 1.1.2015
-
-13
-
-210.100
+2
 Es registriert die eingereichten Verfügungen von Todes wegen und bewahrt sie
 an einem sicheren Orte auf.
 3
 Bei einem Wegzug händigt es die Verfügungen von Todes wegen der wegziehenden Person aus oder sendet sie ihr per Post nach.
-2
+1
 
-§ 41 59
+§ 41 61
 
 b) Eröffnung
 
@@ -728,7 +756,7 @@ die Eheverträge (Art. 557 ZGB).
 Er teilt dem Willensvollstrecker den Auftrag mit.
 1
 
-§ 41a 60
+§ 41a 62
 
 5. Erbbescheinigung
 
@@ -746,8 +774,7 @@ II. Öffentliches Inventar
 
 Der Einzelrichter beauftragt mit der Errichtung des öffentlichen Inventars den
 Notar (Art. 580-584 ZGB).
-
-§ 43 61
+§ 43 63
 
 2. Verfahren
 
@@ -756,7 +783,7 @@ Der Notar hat sich vom Erbschaftsamt die Erbschaft mit der amtlichen Inventarauf
 Liegt die amtliche Inventaraufnahme nicht vor, hat der Notar bei ihr mitzuwirken.
 1
 
-§ 44 62
+§ 44 64
 
 3. Verwaltung der Erbschaft
 
@@ -793,6 +820,7 @@ weiteren Publikationsorganen anordnen, durch welche die mutmasslichen Gläubiger
 Der Notar übergibt das Inventar mit dem Schlussbericht dem Einzelrichter.
 Der Einzelrichter trifft die weiteren vom Gesetz vorgesehenen Massnahmen
 (Art. 587 Abs. 1 und 2 ZGB).
+
 1
 2
 
@@ -801,15 +829,13 @@ Der Einzelrichter trifft die weiteren vom Gesetz vorgesehenen Massnahmen
 6. Andere Fälle
 
 Fällt die Erbschaft an das Gemeinwesen (Art. 592 ZGB), finden die Bestimmungen über das öffentliche Inventar sinngemäss Anwendung.
-
 § 48
 
 III. Amtliche Liquidation
 
 Der Einzelrichter beauftragt den Notar mit der amtlichen Liquidation (Art. 595
 ZGB).
-
-§ 49 63
+§ 49 65
 
 IV. Teilung der Erbschaft
 1. Erbschaftsamt
@@ -834,17 +860,17 @@ Die kantonale Güterschätzungskommission setzt im Streitfall den Anrechnungswer
 Der Schätzungsentscheid kann beim Verwaltungsgericht angefochten werden.
 1
 
-SRSZ 1.1.2015
-
-15
-
-210.100
 § 51
 
 3. Verfahren
 
 Über die Zuweisung, Veräusserung oder Teilung eines landwirtschaftlichen Gewerbes (Art. 621, 621quater, 625 und 625bis ZGB) entscheidet der Richter im
 ordentlichen Verfahren.
+SRSZ 1.2.2018
+
+15
+
+210.100
 5. Abschnitt: Sachenrecht
 
 a) Nachbarrecht
@@ -900,9 +926,6 @@ Eigentümer die Einfriedungen (Zäune, Mauern und dergleichen) längs der gemein
 Grünhecken sind alljährlich zurückzuschneiden.
 1
 
-16
-
-210.100
 § 57
 
 2. Abstände
@@ -916,6 +939,9 @@ halben Meter an die Grenze gestellt werden.
 Für höhere Einfriedungen gilt der Grenzabstand des kantonalen Baugesetzes.
 1
 
+16
+
+210.100
 § 58
 
 3. Gefährliche Einfriedungen
@@ -971,11 +997,6 @@ reiten oder Vieh zu treiben.
 Die Breite des Fussweges beträgt 90 cm.
 1
 
-SRSZ 1.1.2015
-
-17
-
-210.100
 § 63
 
 II. Viehfahrweg
@@ -989,6 +1010,11 @@ zu treiben.
 Die Breite des Viehfahrweges beträgt zwei Meter.
 1
 
+SRSZ 1.2.2018
+
+17
+
+210.100
 § 64
 
 III. Fahrweg
@@ -1011,7 +1037,7 @@ V. Reistweg
 Das Reistwegrecht gestattet das Reisten von Holz von Martini bis Mitte März.
 
 c) Natur- und Heimatschutz
-§ 67 64
+§ 67 66
 
 Zuständigkeit
 
@@ -1035,10 +1061,6 @@ zum Beitritt verpflichtet.
 Im Übrigen ordnet der Kantonsrat das Verfahren.
 1
 
-18
-
-210.100
-
 e) Wasserrecht
 § 69
 
@@ -1050,12 +1072,17 @@ Bäche private Gewässer.
 
 II. Nutzung
 
-1
 Wer private Gewässer nutzt, hat auf die benachbarten Grundstücke Rücksicht
 zu nehmen.
-2
+1
+
+18
+
+210.100
 Der Benützer hat namentlich Rückstau, künstlichen Entzug, Zuleitung oder
 Verunreinigung zu unterlassen.
+
+2
 
 § 71
 
@@ -1064,8 +1091,8 @@ III. Wassermangel
 Wassermangel trifft zuerst die jüngste oder, wenn das Alter nicht feststeht, die
 unterste Anlage.
 
-f) Bergregal und Untergrund 65
-§ 72 66
+f) Bergregal und Untergrund 67
+§ 72 68
 
 Hoheit
 
@@ -1084,27 +1111,20 @@ g) Grundpfandrecht
 I. Üblicher Zinstag
 
 Üblicher Zinstag ist der 11. November (St. Martinstag).
-§§ 74 - 76 67
-§ 77 68
+§§ 74 - 76 69
+§ 77 70
 
 II. Versicherung
 
+1
 Die Gebäude und andere Anlagen des Hochbaus sind bei einer gemäss Versicherungsaufsicht zum Geschäftsbetrieb zugelassenen Versicherungsgesellschaft
 wertgerecht gegen Feuer- und versicherbare Elementarschäden zu versichern.
-1
-
-SRSZ 1.1.2015
-
-19
-
-210.100
+2
 Der Kantonsrat erlässt darüber eine Verordnung. Darin hat er den Regierungsrat
 zu ermächtigen, mit den im Kanton arbeitenden Versicherungsgesellschaften
 entsprechende Vereinbarungen abzuschliessen.
 
-2
-
-§ 77a 69
+§ 77a 71
 
 III. Kantonale gesetzliche Grundpfandrechte
 
@@ -1117,30 +1137,36 @@ gleichen Rang.
 3
 Gesetzliche Pfandrechte im Betrag von über Fr. 1000.-- erlöschen, wenn sie
 nicht innert vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung,
+1
+
+SRSZ 1.2.2018
+
+19
+
+210.100
 spätestens jedoch innert zwei Jahren seit der Entstehung der Forderung im
 Grundbuch eingetragen werden.
 4
 Vorbehalten bleiben abweichende Regelungen betreffend Entstehung und Erlöschen.
-1
 
 h) Fahrnispfandrecht
-§ 78 70
+§ 78 72
 
 I. Viehverpfändung
 
-1
 Der Regierungsrat erteilt die Ermächtigung zur Annahme von Viehverpfändungen (Art. 885 ZGB).
 2
 Das Betreibungsamt am Ort der Pfandsache führt das Verschreibungsprotokoll.
+1
 
-§ 78a 71
+§ 78a 73
 
 II. Pfandleihgewerbe
 1. Bewilligungspflicht
 
 Wer das Pfandleihgewerbe im Sinne der Art. 907 ff. ZGB betreiben will, bedarf
 einer Bewilligung des Regierungsrates.
-§ 78b 72
+§ 78b 74
 
 2. Bewilligungsvoraussetzungen
 
@@ -1152,31 +1178,26 @@ c) eine ausreichende Versicherungsdeckung für die Pfandgegenstände nachweist.
 Der Regierungsrat regelt die Einzelheiten.
 1
 
-§ 78c 73
+§ 78c 75
 
 3. Bewilligungserteilung
 
 Die Bewilligung wird in der Regel auf fünf Jahre befristet. Sie wird verlängert,
 wenn die Bewilligungsvoraussetzungen nach wie vor erfüllt sind.
 2
-Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz. 74
+Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz. 76
+3
+Es wird eine Gebühr nach der Gebührenordnung für die Verwaltung und die
+Rechtspflege im Kanton Schwyz 77 erhoben.
 1
 
-20
-
-210.100
-Es wird eine Gebühr nach der Gebührenordnung für die Verwaltung und die
-Rechtspflege im Kanton Schwyz 75 erhoben.
-
-3
-
-§ 78d 76
+§ 78d 78
 
 4. Höchstzinssatz
 
 Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoch
 12 % nicht überschreiten.
-§ 78e 77
+§ 78e 79
 
 5. Zustimmung des gesetzlichen Vertreters
 
@@ -1187,7 +1208,10 @@ des gesetzlichen Vertreters.
 Die Zustimmung muss spätestens beim Vertragsabschluss vorliegen.
 1
 
-§ 78f 78
+20
+
+210.100
+§ 78f 80
 
 6. Kosten
 
@@ -1199,7 +1223,7 @@ Der Verpfänder ist davon beim Vertragsschluss in Kenntnis zu setzen.
 Der Regierungsrat regelt die Einzelheiten.
 1
 
-§ 78g 79
+§ 78g 81
 
 7. Amtlicher Verkauf
 
@@ -1218,7 +1242,7 @@ beanspruchen.
 Der Regierungsrat regelt das Verfahren.
 1
 
-§ 78h 80
+§ 78h 82
 
 8. Aufsicht
 
@@ -1231,12 +1255,7 @@ Verwaltung und die Rechtspflege im Kanton Schwyz vom Bewilligungsinhaber zu
 tragen.
 1
 
-SRSZ 1.1.2015
-
-21
-
-210.100
-§ 78i 81
+§ 78i 83
 
 9. Übergangsbestimmung
 
@@ -1249,13 +1268,20 @@ Die §§ 78f, 78g und 78h gelten auch für diese Bewilligungen.
 1
 
 i) Grundbuch
-§ 79 82
+§ 79 84
+1
+2
 
 I. Allgemeines
 
 Das Grundbuch wird nach politischen Gemeinden angelegt.
 Der Notar ist der Grundbuchverwalter.
-3
+
+SRSZ 1.2.2018
+
+21
+
+210.100
 Das Grundbuch kann in elektronischer Form (informatisiertes Grundbuch)
 geführt werden. Die Kosten für die Einführung und den Betrieb des informatisierten Grundbuches tragen die Bezirke nach verhältnismässigen Anteilen.
 4
@@ -1263,18 +1289,17 @@ Der elektronische Geschäftsverkehr für die Grundbuchämter ist nach Massgabe
 des Bundesrechts zugelassen.
 5
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-1
-2
+3
 
 § 80
 
 II. Aufnahme des öffentlichen Gutes
 
+1
 Das allgemeine öffentliche Gut ist entweder Eigentum des Kantons, des Bezirkes oder der Gemeinde und muss als solches in das Grundbuch aufgenommen
 werden.
 2
 Der Kantonsrat ordnet das Verfahren.
-1
 
 § 81
 
@@ -1303,27 +1328,22 @@ Der Kantonsrat kann die Einteilung der Notariatskreise ändern oder neue Kreise 
 1
 2
 
-§ 82 83
+§ 82 85
 
 IV. Notar
 
 Als Notar ist wählbar, wer das schwyzerische Rechtsanwaltspatent besitzt oder
 die Prüfung für Notare bestanden hat. Das Kantonsgericht erlässt das Prüfungsreglement.
-
-1
-
-22
-
-210.100
+2
 Die Anwaltsprüfungskommission unter Zuzug des Grundbuchinspektorats prüft
 den Kandidaten und stellt ihm ein Wahlfähigkeitszeugnis aus.
 3
 Der Bezirksrat wählt den Notar. Fehlt es an einer gesetzlichen Regelung des
 Bezirkes, so setzt der Bezirksrat die Art der Entlöhnung fest und regelt die
 gegenseitigen Rechte und Pflichten im Verhältnis zwischen Bezirk und Notar.
-2
+1
 
-§ 83 84
+§ 83 86
 
 V. Stellvertretung
 
@@ -1331,20 +1351,25 @@ Der zuständige Bezirksrat bezeichnet für jeden Notariatskreis einen oder mehre
 2
 Jeder Notar ist verpflichtet, die Wahl zum Stellvertreter für einen benachbarten
 Notariatskreis anzunehmen.
-3
-Ist auch der Stellvertreter verhindert, so bestimmt der Bezirksammann für
-besondere Fälle eine andere, als Notar wahlfähige Person.
 1
 
-§ 84 85
+22
+
+210.100
+Ist auch der Stellvertreter verhindert, so bestimmt der Bezirksammann für
+besondere Fälle eine andere, als Notar wahlfähige Person.
+
+3
+
+§ 84 87
 
 VI. Versicherung
 
 Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars
 und seiner Hilfspersonen erleiden und für die der Bezirk einstehen muss, eine
 angemessene Haftpflichtversicherung abzuschliessen.
-§ 85 86
-§ 86 87
+§ 85 88
+§ 86 89
 
 VII. Aufsicht
 
@@ -1360,34 +1385,26 @@ Das Kantonsgericht erstattet im Rechenschaftsbericht dem Kantonsrat Bericht
 
 III. Titel:
 Schluss- und Übergangsbestimmungen
-§ 87 88
+§ 87 90
 § 88
 
 II. Vollzugsverordnung des Regierungsrates
 
 Soweit das Gesetz nicht ausdrücklich eine andere Behörde bezeichnet, erlässt
 der Regierungsrat die erforderlichen Vollzugsvorschriften.
-
-1
-
-SRSZ 1.1.2015
-
-23
-
-210.100
 2
-
 Der Regierungsrat erlässt die Gebührenordnung.
+1
 
 § 89
 
 III. Abänderung geltender Erlasse
 
 Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes
-ist, abgeändert. 89
+ist, abgeändert. 91
 2
 Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze
-an. 90
+an. 92
 1
 
 § 90
@@ -1396,32 +1413,39 @@ IV. Aufhebung geltenden Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Bestimmungen aufgehoben.
-2
-Insbesondere werden aufgehoben:
-a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches
-im Kanton Schwyz, vom 29. November 1910, 91
-b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910
-betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9.
-September 1911, 92
-c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911, 93
-d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember
-1977. 94
+
 1
 
-§ 91 95
+SRSZ 1.2.2018
+
+23
+
+210.100
+Insbesondere werden aufgehoben:
+a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches
+im Kanton Schwyz, vom 29. November 1910, 93
+b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910
+betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9.
+September 1911, 94
+c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911, 95
+d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember
+1977. 96
+2
+
+§ 91 97
 
 V. Beschränkte dingliche Rechte des bisherigen Privatrechtes
 1. Zehnten, Grundzinse und Grunddienstbarkeiten
 
+1
 Zehnten und Grundzinse des kantonalen Privatrechtes bleiben bis zu ihrer
 Ablösung in Kraft.
 2
 Die Ablösung richtet sich nach den Bestimmungen über die Grundlast.
 3
 Der Kantonsrat regelt die Ablösung der Grunddienstbarkeiten alten Rechts.
-1
 
-§ 92 96
+§ 92 98
 
 2. Grundpfandrechte
 
@@ -1437,30 +1461,28 @@ VI. Grundbuchrecht
 
 Die bisherige Grundbuchordnung ist unter Vorbehalt von Art. 44 Abs. 1
 Schlusstitel ZGB dem neuen Grundbuch gleichgestellt.
-
-1
-
-24
-
-210.100
+2
 Das Konzeptprotokoll und das Handänderungsprotokoll für die Handänderungen und das Konzeptprotokoll sowie das Hypothekenprotokoll für das Hypothekarwesen der bisherigen Grundbuchordnung sind dem Tagebuch des neuen
 Rechtes gleichgestellt, ebenso das bisherige Grundbuch für die Handänderungen
 und für das Hypothekarwesen dem Hauptbuch des neuen Rechtes.
+1
 
-2
-
-§ 94 97
+§ 94 99
 
 VII. Eidgenössisches Grundbuch
 
 Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten
 die in den §§ 91-93 enthaltenen Übergangsbestimmungen ausser Kraft.
-§ 95 98
+§ 95 100
 
 VIII. Güterrechtsregister
 
 Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt.
-§ 96 99
+
+24
+
+210.100
+§ 96 101
 
 IX. Verfahrensregelung
 
@@ -1472,24 +1494,18 @@ Verfügungen und Entscheide, die nach Inkrafttreten dieses Gesetzes eröffnet
 werden, können an die nach neuem Recht zuständige Rechtsmittelinstanz weitergezogen werden.
 1
 
-§ 97 100
+§ 97 102
 
 X. Referendum, Publikation, Inkrafttreten
 
 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung
-durch den Bundesrat 101 in die Gesetzsammlung aufgenommen.
+durch den Bundesrat 103 in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 102
+des Inkrafttretens. 104
 1
-
-SRSZ 1.1.2015
-
-25
-
-210.100
 
 Übergangsbestimmung zur Änderung vom 24. Mai 2000
 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
@@ -1502,12 +1518,12 @@ Der Regierungsrat erlässt weitere Regelungen.
 1
 
 Übergangsbestimmung zur Änderung vom 14. September 2011
+1
 Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren zum
 Erbgang werden nach neuem Recht weitergeführt.
 2
 Die nach neuem Recht zuständige Behörde entscheidet darüber, in welchem
 Umfang das bisherige Verfahren ergänzt werden muss.
-1
 
 Besondere Übergangsbestimmung zur fürsorgerischen Freiheitsentziehung zur
 Änderung vom 14. September 2011
@@ -1517,11 +1533,19 @@ Das Einführungsgesetz zum schweizerischen Zivilgesetzbuch vom 14. September 197
 3
 Kann die Vormundschaftsbehörde nicht rechtzeitig einberufen werden, so
 entscheidet der Vormundschaftspräsident oder bei dessen Abwesenheit oder
+SRSZ 1.2.2018
+
+25
+
+210.100
+
 Verhinderung der Vizepräsident. Solche Verfügungen sind innert 20 Tagen der
 Vormundschaftsbehörde zur Genehmigung zu unterbreiten.
 Mit Inkrafttreten der vollständigen Änderung vom 14. September 2011 wird
 § 36a Abs. 3 aufgehoben.
 
+Übergangsbestimmung zur Änderung vom 25. Oktober 2017
+Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 1
 
 GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS
@@ -1531,14 +1555,11 @@ Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS
 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom
 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18.
 November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14), vom 23.
-November 2011 (GS 23-18a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80i) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS
-23-97).
+November 2011 (GS 23-18a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80i), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der
+Organisation der Strafverfolgungsbehörden, GS 25-9f).
 2
 Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein
 (Abl 1978 1075); Änderungen vom 4. Februar 1998 in der Volksabstimmung vom 7. Juni 1998
-26
-
-210.100
 mit 18 117 Ja gegen 7100 Nein (Abl 1998 784), vom 28. Juni 2007 in der Volksabstimmung
 vom 24. Februar 2008 mit 25 360 Ja gegen 7965 Nein (Abl 2008 485).
 3
@@ -1552,7 +1573,9 @@ eingefügt am 23. November 2011.
 5
 SR 211.231, Partnerschaftsgesetz, PartG.
 6
+
 Neu eingefügt am 14. September 2011.
+
 7
 
 SR 211.222.32.
@@ -1560,23 +1583,28 @@ SR 211.222.32.
 8
 
 Neu eingefügt am 14. September 2011.
-SRSZ 234.110.
 
 9
 
+SRSZ 234.110.
+
 10
-11
 
 Überschrift in der Fassung vom 14. September 2011.
+
+11
+
 Fassung vom 23. November 2011.
+Fassung vom 14. September 2011.
 
 12
+13
 
 Fassung vom 14. September 2011.
-Fassung vom 14. September 2011.
+
 14
+
 Fassung vom 14. September 2011.
-13
 
 15
 
@@ -1589,77 +1617,119 @@ September 2011.
 17
 Aufgehoben am 14. September 2011.
 18
+
 Neu eingefügt am 16. Februar 2005.
+
 19
 
 Fassung vom 24. Mai 2000.
-Bst. b in der Fassung vom 26. Oktober 1994; Bst. a in der Fassung vom 24. Mai 2000; Bst. c
-in der Fassung vom 14. September 2011.
-21
-Fassung vom 24. Mai 2000.
-22
-Fassung vom 18. November 2009.
-23
-Fassung vom 18. November 2009.
-24
-Aufgehoben am 26. Oktober 1994.
-25
-Abs. 2 aufgehoben am 27. Oktober 1999.
-26
-Neu eingefügt am 14. September 2011.
+
 20
+
+Bst. a in der Fassung vom 24. Mai 2000; Bst. c in der Fassung vom 14. September 2011; Bst.
+b in der Fassung vom 25. Oktober 2017.
+
+26
+
+210.100
+21
+
+Fassung vom 24. Mai 2000.
+
+22
+
+Fassung vom 25. Oktober 2017.
+
+23
+
+Abs. 2 aufgehoben am 25. Oktober 2017.
+
+24
+
+Überschrift und Abs. 1 in der Fassung vom 25. Oktober 2017.
+
+25
+
+Neu eingefügt am 25. Oktober 2017.
+
+26
+
+Neu eingefügt am 25. Oktober 2017.
 
 27
 
-Überschrift in der Fassung vom 14. September 2011.
-Fassung vom 14. Mai 1987.
-29
-Überschrift in der Fassung vom 14. September 2011.
-30
-Fassung vom 27. Oktober 1999.
-31
-Aufgehoben am 14. September 2011.
+Abs. 2 aufgehoben am 27. Oktober 1999.
+
 28
 
+Neu eingefügt am 14. September 2011.
+
+29
+
+Überschrift in der Fassung vom 14. September 2011.
+
+30
+
+Fassung vom 14. Mai 1987.
+
+31
+
+Überschrift in der Fassung vom 14. September 2011.
+Fassung vom 27. Oktober 1999.
+
 32
+33
+
+Aufgehoben am 14. September 2011.
+
+34
 
 Neu eingefügt am 27. Oktober 1999.
-Fassung vom 14. Mai 1987 und Überschrift Fassung vom 27. Oktober 1999.
-34
-Überschrift in der Fassung vom 14. September 2011.
-33
 
 35
 
-Fassung vom 14. September 2011.
-Fassung vom 14. September 2011.
+Fassung vom 14. Mai 1987 und Überschrift Fassung vom 27. Oktober 1999.
+
+36
+
+Überschrift in der Fassung vom 14. September 2011.
+
 37
-SRSZ 145.110.
+
+Fassung vom 14. September 2011.
+
 38
+
 Fassung vom 14. September 2011.
+
 39
-Fassung vom und Überschrift vor § 27 aufgehoben am 14. September 2011.
+
+SRSZ 145.110.
+
 40
+
 Fassung vom 14. September 2011.
+
 41
-Fassung vom 14. September 2011.
+
+Fassung vom und Überschrift vor § 27 aufgehoben am 14. September 2011.
+
 42
-Fassung vom 14. September 2011.
+
+Fassung vom 14. September 2011; Abs. 2 Bst. b, d, f bis p in der Fassung vom 25. Oktober
+2107, bisherige Bst. g bis i werden aufgehoben und bisherige Bst. j bis p zu Bst. i bis o.
 43
 Fassung vom 14. September 2011.
 44
+
 Fassung vom 14. September 2011.
-36
 
-SRSZ 1.1.2015
-
-27
-
-210.100
 45
+
+Fassung vom 14. September 2011.
+
 46
 
-Fassung vom 14. September 2011.
 Fassung vom 14. September 2011.
 
 47
@@ -1668,149 +1738,224 @@ Fassung vom 14. September 2011.
 
 48
 
-Neu eingefügt am 14. September 2011.
+Fassung vom 14. September 2011.
 
 49
 
-Neu eingefügt am 14. September 2011.
 Fassung vom 14. September 2011.
-51
-SRSZ 140.100.
+
 50
 
+Neu eingefügt am 14. September 2011.
+
+51
+
+Neu eingefügt am 14. September 2011.
+
 52
+
+Fassung vom 14. September 2011.
+
+53
+
+SRSZ 140.100.
+
+54
 
 Abs. 1 in der Fassung vom 14. September 2011. Überschrift vor § 36 a und Abs. 2 aufgehoben
 am 14. September 2011. Abs. 3 neu eingefügt am 14. September 2011 (in Kraft getreten am 1.
 November 2011) als besondere Übergangsbestimmung gemäss Ziff. IV und mit dem Inkrafttreten
 der vollständigen Änderung vom 14. September 2011 wieder aufgehoben.
-53
-Aufgehoben am 14. September 2011.
-54
-Aufgehoben am 14. September 2011.
 55
-
-Fassung vom 11. September 2011.
-Neu eingefügt am 14. September 2011.
-57
-Fassung vom und Abs. 2, 3 und 4 aufgehoben am 14. September 2011.
+Aufgehoben am 14. September 2011.
 56
-
-58
-59
+Aufgehoben am 14. September 2011.
+57
 
 Fassung vom 14. September 2011.
-Abs. 1 und 2 in der Fassung vom 14. September 2011.
+
+58
+
+Neu eingefügt am 14. September 2011.
+
+59
+
+Fassung vom und Abs. 2, 3 und 4 aufgehoben am 14. September 2011.
 
 60
 
-Neu eingefügt am 14. September 2011.
-Abs. 1 in der Fassung vom 14. September 2011.
-62
-Abs. 1 und 4 in der Fassung vom 14. September 2011.
+Fassung vom 14. September 2011.
+
 61
+
+Abs. 1 und 2 in der Fassung vom 14. September 2011.
+
+62
+
+Neu eingefügt am 14. September 2011.
 
 63
 
 Abs. 1 in der Fassung vom 14. September 2011.
-Fassung vom 25. September 2013.
-65
-Fassung vom 4. Februar 1998.
-66
-Fassung vom 4. Februar 1998; Abs. 3 neu.
-67
-Aufgehoben am 23. November 2011.
-68
-Überschrift in der Fassung vom 23. November 2011.
-69
-Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 23. November 2011. Bisheriger Abs. 3
-wird zu Abs. 4.
-70
-Randtitel in der Fassung vom 28. Juni 2007.
-71
-Neu eingefügt am 28. Juni 2007.
-72
-Neu eingefügt am 28. Juni 2007.
+
 64
 
+Abs. 1 und 4 in der Fassung vom 14. September 2011.
+
+SRSZ 1.2.2018
+
+27
+
+210.100
+65
+
+Abs. 1 in der Fassung vom 14. September 2011.
+
+66
+
+Fassung vom 25. September 2013.
+
+67
+
+Fassung vom 4. Februar 1998.
+
+68
+
+Fassung vom 4. Februar 1998; Abs. 3 neu.
+
+69
+
+Aufgehoben am 23. November 2011.
+
+70
+
+Überschrift in der Fassung vom 23. November 2011.
+
+71
+
+Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 23. November 2011. Bisheriger Abs. 3
+wird zu Abs. 4.
+72
+Randtitel in der Fassung vom 28. Juni 2007.
 73
 
 Neu eingefügt am 28. Juni 2007.
-SRSZ 234.110.
-75
-SRSZ 173.111.
+
 74
+
+Neu eingefügt am 28. Juni 2007.
+
+75
+
+Neu eingefügt am 28. Juni 2007.
 
 76
 
-Neu eingefügt am 28. Juni 2007.
-Neu eingefügt am 28. Juni 2007.
-78
-Neu eingefügt am 28. Juni 2007.
-79
-Neu eingefügt am 28. Juni 2007.
-80
-Neu eingefügt am 28. Juni 2007.
-81
-Neu eingefügt am 28. Juni 2007.
-82
-Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 23. November 2011.
-83
-Abs. 3 in der Fassung vom 24. Mai 2000.
-84
-Abs. 1 in der Fassung vom 24. Mai 2000.
-85
-Neu eingefügt am 24. Mai 2000.
-86
-Aufgehoben am 23. November 2011.
-87
-Abs. 1 und 2 in der Fassung vom 14. Mai 1987; Überschrift in der Fassung vom 23. November
-2011.
-88
-Aufgehoben am 25. September 2013.
+SRSZ 234.110.
+
 77
 
-28
+SRSZ 173.111.
 
-210.100
+78
+
+Neu eingefügt am 28. Juni 2007.
+
+79
+
+Neu eingefügt am 28. Juni 2007.
+
+80
+
+Neu eingefügt am 28. Juni 2007.
+
+81
+
+Neu eingefügt am 28. Juni 2007.
+
+82
+
+Neu eingefügt am 28. Juni 2007.
+
+83
+
+Neu eingefügt am 28. Juni 2007.
+
+84
+
+Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 23. November 2011.
+
+85
+
+Abs. 3 in der Fassung vom 24. Mai 2000.
+
+86
+
+Abs. 1 in der Fassung vom 24. Mai 2000.
+Neu eingefügt am 24. Mai 2000.
+
+87
+88
+
+Aufgehoben am 23. November 2011.
+
 89
 
-In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
+Abs. 1 und 2 in der Fassung vom 14. Mai 1987; Überschrift in der Fassung vom 23. November
+2011.
 90
-Abl 1979 741.
+Aufgehoben am 25. September 2013.
 91
-GS 7-16.
+In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
 92
-GS 7-160.
+Abl 1979 741.
 93
+
+GS 7-16.
+
 94
+
+GS 7-160.
+
+95
 
 GS 7-203.
 GS 16-871.
 
-95
+96
+97
 
 Abs. 3 in der Fassung vom 25. September 2013.
-Abs. 1 in der Fassung vom 23. November 2011.
-97
-§ 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
-96
 
 98
+
+Abs. 1 in der Fassung vom 23. November 2011.
+
+99
+
+§ 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
+
+100
+
 § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre
 Randtitel VIII. und IX. zu IX. und X.
-99
+101
 § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre
 Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
-100
+102
 § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre
 Randtitel VIII. und IX. zu IX. und X; Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember
 2013.
-101
+103
 Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg.
 Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli
 2003.
-102
+
+28
+
+210.100
+104
+
 Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November
 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984
 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987
@@ -1825,9 +1970,9 @@ September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 201
 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236), vom 14.
 November 2011 (mit Ausnahme von § 36a Abs. 3) am 1. Januar 2013 (Abl 2012 2962), vom 23.
 November 2011 am 1. Januar 2012 (Abl 2012 238), vom 25. September 2013 am 1. Januar
-2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
-Kraft getreten.
+2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom
+25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 29
