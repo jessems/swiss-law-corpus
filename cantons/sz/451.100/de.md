@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.100"
 title: "Wasserrechtsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82347/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/82354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16702"
 format: "pdf"
 ---
@@ -20,6 +20,7 @@ Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag einer Spezialkommission,
 
 beschliesst:
+
 1. Allgemeine Bestimmungen
 §1
 
@@ -62,7 +63,7 @@ dem Kanton zu.
 Die Hoheitsträger sind Eigentümer der öffentlichen Gewässer, soweit diese
 vermessen und als selbständige Grundstücke ins Grundbuch aufgenommen sind.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 1
 
@@ -168,18 +169,15 @@ und die Leistung der zur Wassernutzung geplanten Anlagen, Bauten und Einrichtung
 
 bb) Öffentliche Auflage, Einspracheverfahren
 
+1
 Die Verleihungsbehörde legt die Konzessionsgesuche öffentlich auf und veröffentlicht die Auflage im Amtsblatt.
 2
 Innerhalb von 20 Tagen nach der Veröffentlichung der Auflage im Amtsblatt
-kann wegen Verletzung öffentlicher oder privater Rechte gegen die nachgesuchte
-Konzession Einsprache erhoben werden.
+kann wegen Verletzung öffentlicher Rechte gegen die nachgesuchte Konzession
+beim Regierungsrat Einsprache erhoben werden. Der Regierungsrat entscheidet
+über die Einsprachen.
 3
-Der Regierungsrat entscheidet über öffentlichrechtliche Einsprachen.
-4
-Zivilrechtliche Einsprachen und Schadenersatzansprüche werden durch die
-Zivilgerichte beurteilt. Der Regierungsrat setzt dem Einsprecher eine Frist von
-60 Tagen, innert welcher die Klage beim Zivilgericht anhängig zu machen ist.
-1
+Zivilrechtliche Ansprüche sind nach Massgabe der Schweizerischen Zivilprozessordnung 5 geltend zu machen.
 
 § 14
 
@@ -191,7 +189,7 @@ Dem Konzessionär wird eine Konzessionsurkunde ausgestellt, welche Art und
 Umfang der Nutzungsrechte, das zu nutzende Gewässer, den Ort der Wasserentnahme und -Rückgabe, die nutzbare Wassermenge, Bestimmungen über Dauer,
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 3
 
@@ -255,7 +253,6 @@ hh) Beginn und Ende der Konzession
 Die Verleihungsbehörde setzt den Beginn und die Dauer der Konzession fest.
 Die Konzession erlischt:
 a) nach Ablauf ihrer Dauer;
-b) durch Verzicht des Konzessionärs;
 
 1
 2
@@ -263,6 +260,7 @@ b) durch Verzicht des Konzessionärs;
 4
 
 451.100
+b) durch Verzicht des Konzessionärs;
 c) durch Verwirkung, wenn die in der Konzessionsurkunde oder in Rechtssätzen
 aufgestellten Vorschriften in wesentlichen Punkten trotz Mahnung gröblich
 verletzt werden, oder wenn das verliehene Gewässer nach Erteilung der Konzession während fünf aufeinanderfolgenden Jahren nicht genutzt wird.
@@ -315,19 +313,20 @@ der Bestrebungen aller interessierten öffentlichen und privaten Körperschaften
 die ausreichende Wasserversorgung der Bevölkerung. Der Regierungsrat ist befugt, die Leistung von Beiträgen an öffentliche und private Wasserversorgungen,
 unabhängig vom Rechtstitel, unter welchem sie erfolgen, von der Ausrichtung
 auf eine langfristige kantonale Planung abhängig zu machen.
-2
-Der Regierungsrat kann Wasserversorgungen, die öffentliche Zwecke erfüllen,
-zur Errichtung oder Erweiterungen ihrer Anlagen das Enteignungsrecht gewähren.
+
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 5
 
 451.100
+Der Regierungsrat kann Wasserversorgungen, die öffentliche Zwecke erfüllen,
+zur Errichtung oder Erweiterungen ihrer Anlagen das Enteignungsrecht gewähren.
+3
 Wasserversorgungen gemäss Abs. 2 entrichten für die Nutzung öffentlicher
 Gewässer einen Fünftel der in § 22 dieses Gesetzes festgelegten Gebühren.
-3
+2
 
 § 25
 
@@ -379,6 +378,9 @@ Nutzung der Wasserkraft der in § 2 Buchstaben b und c dieses Gesetzes aufgefüh
 Dieses Recht wird von den Stimmberechtigten der Bezirke ausgeübt.
 1
 
+6
+
+451.100
 § 29
 
 b) Übrige öffentliche Gewässer
@@ -386,14 +388,9 @@ b) Übrige öffentliche Gewässer
 1
 Für die Nutzung der Wasserkraft der übrigen öffentlichen Gewässer erteilt der
 Kantonsrat die Konzession.
-
-6
-
-451.100
+2
 Wird durch eine neue Konzession für ein Pumpspeicherwerk (§ 25) eine geltende Konzession abgeändert, so ist die Zustimmung des früheren Verleihers
 erforderlich.
-
-2
 
 § 30
 
@@ -437,29 +434,28 @@ Die Ausübung des Vorzugs- oder des Mitbeteiligungsrechts ist dem Konzessionsbew
 3
 Längstens innert einem Jahr nach Abschluss des Auflageverfahrens haben
 sodann die berechtigten Gemeinwesen definitiv zu erklären, ob sie das Vorzugsoder das Mitbeteiligungsrecht beanspruchen. Während dieser Frist bleibt gegebenenfalls der Entscheid über die Verleihung aufgeschoben.
-4
+1
+
+SRSZ 1.2.2018
+
+7
+
+451.100
 Sofern mehrere der in Abs. 1 genannten Gemeinwesen das Vorzugs- oder das
 Mitbeteiligungsrecht ausüben, erfolgt die Beteiligung, wenn auf dem Verhandlungsweg keine andere Regelung getroffen wird, zu gleichen Teilen.
-1
+4
 
 § 33
 
 6. Mitbenützung von Einrichtungen
 
 Die Eigentümer elektrischer Starkstromanlagen auf Kantonsgebiet haben dem
-Kanton und seinen Gemeinwesen sowie privaten Unternehmungen mit vorwie-
-
-1
-
-SRSZ 1.1.2015
-
-7
-
-451.100
-gend öffentlicher Beteiligung die Mitbenützung ihrer Einrichtungen zur Übertragung elektrischer Energie auf Kantonsgebiet gegen billige Entschädigung zu
+Kanton und seinen Gemeinwesen sowie privaten Unternehmungen mit vorwiegend öffentlicher Beteiligung die Mitbenützung ihrer Einrichtungen zur Übertragung elektrischer Energie auf Kantonsgebiet gegen billige Entschädigung zu
 gestatten, soweit sie über freie Transportkapazität verfügen.
 2
 Über Anstände entscheidet das Kantonsgericht als einzige Instanz.
+1
+
 § 34
 
 7. Genehmigung der Bezirkskonzessionen
@@ -491,7 +487,6 @@ anstelle der Bezirke erteilen. Dasselbe gilt für interkantonale Gewässerstreck
 
 9. Heimfall
 
-1
 Jede Konzession hat dafür Gewähr zu bieten, dass das konzedierende Gemeinwesen befugt ist, soweit das Bundesrecht dies zulässt, nach Ablauf der Konzessionsdauer oder bei Erlöschen der Konzession die gesamten im Kanton sich
 befindlichen Anlagen unentgeltlich an sich zuziehen.
 2
@@ -500,6 +495,7 @@ Hälfte an den Bezirk und den Kanton. Dasselbe gilt für eine gemäss § 35 dies
 Gesetzes erteilte Konzession.
 3
 Findet kein Heimfall statt, so gilt § 20 Abs. 1 dieses Gesetzes.
+1
 
 § 37
 
@@ -507,10 +503,16 @@ Findet kein Heimfall statt, so gilt § 20 Abs. 1 dieses Gesetzes.
 
 Wo das Bundesrecht eine Enteignung vorsieht, ist der Regierungsrat befugt,
 das Enteignungsrecht zu erteilen.
-2
+
+1
+
+8
+
+451.100
 Soweit nicht das Bundesrecht etwas anderes vorschreibt, richtet sich das
 Enteignungsverfahren nach dem kantonalen Recht.
-1
+
+2
 
 § 38
 
@@ -518,16 +520,13 @@ Enteignungsverfahren nach dem kantonalen Recht.
 a) Konzessionsgebühr
 
 Die Verleihungsbehörde setzt für jede Konzessionserteilung eine einmalige Konzessionsgebühr fest, deren Höhe nach der Bedeutung des zu erstellenden Werkes bemessen wird.
-8
-
-451.100
-§ 39 5
+§ 39 6
 
 b) Wasserzins
 
 Der Wasserzins wird entsprechend dem Maximum nach Bundesgesetzgebung
 erhoben.
-§ 40 6
+§ 40 7
 
 c) Anteile
 
@@ -542,7 +541,7 @@ erleiden. Der Regierungsrat entscheidet endgültig über die Höhe der Gemeindea
 1
 
 4. Gewässerverbauung
-§ 41 7
+§ 41 8
 
 1. Zuständigkeit
 a) Bezirksrat
@@ -556,7 +555,7 @@ und Flüssen das Verfahren nach den Bestimmungen des Planungs- und Baugesetzes.
 Er bestellt zur Vorbereitung und zum Vollzug der Geschäfte eine Wasserbauoder Perimeterkommission.
 1
 
-§ 42 8
+§ 42 9
 
 b) Regierungsrat
 
@@ -566,42 +565,41 @@ aus.
 Sofern die Bezirke ihre Aufgaben nicht oder ungenügend erfüllen, ordnet der
 Regierungsrat die erforderlichen Massnahmen von sich aus an, gegebenenfalls
 unter Kostenfolge für die Säumigen.
-3
-Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem
-Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991 9
-zuständig.
 1
 
-§ 43 10
+SRSZ 1.2.2018
+
+9
+
+451.100
+Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem
+Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991 10
+zuständig.
+3
+
+§ 43 11
 
 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
 
 Behörden und Amtsstellen des Kantons, der Bezirke und Gemeinden sorgen
 dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische
-
-1
-
-SRSZ 1.1.2015
-
-9
-
-451.100
 Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
 2
 Kanton und Bezirke unterstützen und fördern Massnahmen, die der Revitalisierung eines Fliessgewässers dienen oder einen naturnahen Hochwasserschutz
 darstellen.
+1
 
 § 44
 
 3. Sicherungsmassnahmen
 
-1
 Wo die Beibehaltung des natürlichen Zustandes von privaten und öffentlichen
 Gewässern die Gefahr von Überschwemmungen, Erdrutschen oder andern Schäden für die Allgemeinheit mit sich bringt, sind sie durch Korrektion, Verbauung
 oder Aufforstung zu sichern.
 2
 Dabei ist dem öffentlichen Interesse an der Erhaltung der natürlichen Wasservorräte und des Gleichgewichts des Wasserhaushaltes sowie dem Schutz des
 Landschaftsbildes und des Fischbestandes angemessen Rechnung zu tragen.
+1
 
 § 45
 
@@ -611,7 +609,6 @@ a) Grundsatz
 Die Ausführung von Massnahmen im Sinne von § 44 dieses Gesetzes und der
 Unterhalt obliegen bei öffentlichen und privaten Gewässern grundsätzlich den
 bisher pflichtigen Grundeigentümern oder Belasteten.
-
 § 46
 
 b) Ausdehnung des Pflichtenkreises
@@ -634,13 +631,13 @@ belasteten Sache, die bestehenden Wuhrpflichten, die Gefahren sowie die Vorteile
 2
 Für ein Grundstück, das in mehrere Bachperimeter einbezogen ist und deshalb
 im Verhältnis zu seinem Wert oder Ertrag unzumutbar belastet wird, ist die
-Schatzung in jedem Perimeter angemessen, jedoch höchstens auf die Hälfte,
-herabzusetzen.
 1
 
 10
 
 451.100
+Schatzung in jedem Perimeter angemessen, jedoch höchstens auf die Hälfte,
+herabzusetzen.
 § 48
 
 5. Verfahren
@@ -648,7 +645,7 @@ a) Technische Voruntersuchung
 
 Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des
 Pflichtenkreises ordnet der Regierungsrat auf Antrag des Bezirksrates eine technische Voruntersuchung an. Die Kosten trägt der Kanton.
-§ 49 11
+§ 49 12
 
 b) Entscheid über die Verbauung
 
@@ -671,17 +668,17 @@ auch gegen die Veranlagung bei der verfügenden Behörde Einsprache erheben.
 Der Einspracheentscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes durch Beschwerde an den Regierungsrat weitergezogen werden.
 1
 
-§ 51 12
+§ 51 13
 
 6. Wuhrkorporationen
 a) Errichtung
 
+1
 Die Perimeterpflichtigen eines Verbauungsprojektes bilden eine Wuhrkorporation.
 2
 Die Gründung der Wuhrkorporation wird vom Bezirksrat eingeleitet. Im übrigen
 gelten für die Errichtung, den Betrieb und den Unterhalt sinngemäss die Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch über die Flurgenossenschaften. Die Gründung kommt ohne Rücksicht auf das Ausmass des einbezogenen Bodens zustande, wenn ihr mehr als die Hälfte der an der Beschlussfassung
 mitwirkenden Perimeterpflichtigen zustimmt.
-1
 
 § 52
 
@@ -692,12 +689,12 @@ Sie führen unter Aufsicht der Bezirksräte die notwendigen Bau- und Unterhaltsa
 1
 2
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 11
 
 451.100
-§ 53 13
+§ 53 14
 
 c) Ersatzvornahme
 
@@ -725,7 +722,7 @@ Die gleichen Befugnisse hat der Bezirksrat im Einvernehmen mit dem Regierungsrat
 Die auf Grund einer Wasserrechtskonzession oder eines ähnlichen Rechtstitels
 einem Unternehmen zufallenden Verbauungs- oder Unterhaltspflichten werden
 durch die Bildung eines Perimeters nicht aufgehoben oder eingeschränkt.
-§ 56 14
+§ 56 15
 
 8. Enteignung
 
@@ -735,7 +732,7 @@ Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
 Das Verfahren richtet sich nach den kantonalen Vorschriften über die Enteignung.
 1
 
-§ 57 15
+§ 57 16
 
 9. Bundes- und Kantonsbeiträge
 a) an Wasserverbauungen und Behebung von Unwetterschäden
@@ -758,7 +755,7 @@ Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Na
 
 4
 
-§ 58 16
+§ 58 17
 
 b) an Renaturierungen
 
@@ -780,30 +777,31 @@ Der Kantonsrat regelt durch Verordnung die Nutzung des öffentlichen Strandboden
 2. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere:
-a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen; 17
-b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes; 18
-c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte; 19
-d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung; 20
+a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen; 18
+b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes; 19
+c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte; 20
+d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung; 21
 e) die schwyzerische Vollziehungsverordnung vom 28. November 1879 zum
-eidgenössischen Wasserbaupolizeigesetz; 21
-f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879; 22
+eidgenössischen Wasserbaupolizeigesetz; 22
+f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879; 23
 g) das Gesetz vom 1. Dezember 1909 über die Fortleitung von Quellen ausser
-den Kanton; 23
-h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen; 24
+den Kanton; 24
+h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen; 25
 i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für
-die Erstellung von grösseren Wasserwerken. 25
-SRSZ 1.1.2015
+die Erstellung von grösseren Wasserwerken. 26
+
+SRSZ 1.2.2018
 
 13
 
 451.100
-§ 61 26
+§ 61 27
 
 3. Delegation
 
 Der Regierungsrat ordnet, soweit erforderlich, die Einzelheiten der in diesem
 Gesetz vorgeschriebenen Verfahren. Er ist insbesondere ermächtigt, die Schatzung von Grundstücken im Perimeterverfahren zu regeln.
-§ 62 27
+§ 62 28
 
 4. Referendum, Publikation, Inkrafttreten
 
@@ -812,15 +810,17 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 28
+des Inkrafttretens. 29
 1
 
 1
 
 GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April
 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591),
-vom 28. März 2007 (Umsetzung NFA, GS 21-121c), vom 19. September 2007 (PBG, GS 21146i), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80al) und
-vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+vom 28. März 2007 (Umsetzung NFA, GS 21-121c), vom 19. September 2007 (PBG, GS 21146i), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80al), vom
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25.
+Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der
+Strafverfolgungsbehörden, GS 25-9l).
 2
 Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997 Nein
 (Abl 1973 1173); Änderungen vom 28. April 1989 in der Volksabstimmung vom 26. November
@@ -830,75 +830,112 @@ Nein (Abl 2007 2188).
 3
 Abs. 3 aufgehoben am 19. April 2000.
 4
-Abs. 2 in der Fassung vom 19. April 2000.
+
+Abs. 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 25. Oktober 2017.
+
 5
-Fassung vom 26. April 1989.
+
+SR 272.
+
 6
+
 Fassung vom 26. April 1989.
+Fassung vom 26. April 1989.
+
 7
-Abs. 2 in der Fassung vom 19. September 2007.
 8
-Abs. 3 neu eingefügt am 28. März 2007.
+
+Abs. 2 in der Fassung vom 19. September 2007.
+
 9
 
-SR 721.100.
-Fassung vom 19. April 2000.
+Abs. 3 neu eingefügt am 28. März 2007.
 
 10
+
+SR 721.100.
+
 11
+
+Fassung vom 19. April 2000.
+
 12
-13
-14
 
 Abs. 1 und 2 in der Fassung vom 28. März 2007.
+
+13
+
 Abs. 2 in der Fassung vom 14. September 1978.
+
+14
+
 Abs. 3 neu eingefügt am 28. März 2007.
-Abs. 1 in der Fassung vom 19. April 2000.
 
 15
 
-Fassung vom 28. März 2007; Abs. 3 und 4 neu.
+Abs. 1 in der Fassung vom 19. April 2000.
 
 16
 
-Fassung vom 28. März 2007.
-GS 5-594, 9-131, 14-480.
+Fassung vom 28. März 2007; Abs. 3 und 4 neu.
 
 17
+
+Fassung vom 28. März 2007.
+
 18
+
+GS 5-594, 9-131, 14-480.
+GS 13-116.
+
 19
 20
-21
-22
-23
-24
 
-GS 13-116.
 GS 9-272.
+
+21
+
 GS 14-351.
+
+22
+
 RGS II 323, GS 2-432.
+
+23
+
 GS 3-51, 11-272.
-GS 6-335.
-GS 5-603.
 
 14
 
 451.100
+24
+
+GS 6-335.
+
 25
+
+GS 5-603.
+
 26
 
 GS 10-251.
-Abs. 1 aufgehoben am 25. September 2013.
 
 27
 
-Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28.
-März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl
-2008 1314), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17.
-Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+Abs. 1 aufgehoben am 25. September 2013.
+
 28
 
-SRSZ 1.1.2015
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+
+29
+
+In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28.
+März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl
+2008 1314), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl
+2018 83) in Kraft getreten.
+
+SRSZ 1.2.2018
 
 15
