@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.02"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/56757/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/56758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10749"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les normes pour le calcul de l'aide matérielle
 
 Etat au
 er
-1 mars 2017
+1 février 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 38 de la loi sur l'action sociale (LASoc), du 25 juin 19961);
@@ -47,8 +47,8 @@ d'enfants.
 2
 
 Les personnes de 35 ans ou plus, les personnes de moins de 35 ans avec
-enfants à charge, ainsi que les personnes mineures reçoivent les montants
-forfaitaires suivants:
+enfants à charge, ainsi que les enfants de moins de 16 ans reçoivent les
+montants forfaitaires suivants :
 Nombre de personnes dans le
 ménage
 
@@ -87,21 +87,14 @@ Montant total
 
 2.365.–
 
-6
-
-440.–
-
-2.640.–
-
-7
-
-416.–
-
-2.912.–
-
 Par personne supplémentaire
 
-274.–
+200.–
+
+3
+
+Les personnes âgées de 16 ans ou plus mais de moins de 35 ans, sans
+enfants à charge mais exerçant une activité lucrative, suivant une formation ou
 
 o
 
@@ -110,24 +103,20 @@ FO 2011 N 49
 RSN 831.0
 2)
 er
-Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012, A du 7
+Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014, A du 18
 er
-janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014 et A du 18 janvier 2017 (FO 2017
+janvier 2017 (FO 2017 N° 3) avec effet au 1 mars 2017 et A du 14 novembre 2017 (FO
 er
-N° 3) avec effet au 1 mars 2017
+2017 N° 46) avec effet au 1 février 2018
 
 1
 
 831.02
-3
-
-Les personnes âgées de 18 ans ou plus mais de moins de 35 ans, sans
-enfants à charge mais exerçant une activité lucrative, suivant une formation ou
 fournissant une prestation d’intégration sociale et/ou professionnelle reçoivent
 le forfait déterminé selon l'alinéa 2 diminué de 15%.
 4
 
-Les personnes âgées de 18 ans ou plus mais de moins de 35 ans, sans
+Les personnes âgées de 16 ans ou plus mais de moins de 35 ans, sans
 enfants à charge mais n’exerçant pas d’activité lucrative, ne suivant pas une
 formation ou ne fournissant pas une prestation d’intégration sociale et/ou
 professionnelle reçoivent le forfait déterminé selon l'alinéa 2 diminué de 20%.
@@ -183,6 +172,7 @@ forfait calculé selon l'article 2, alinéas 2 à 4, diminué en principe de 15%
 
 En cas de manquement grave et/ou répété, le forfait calculé selon l'article 2,
 alinéas 2 à 4, peut être diminuée de 30%.
+
 3)
 
 4)
@@ -338,24 +328,25 @@ exceptionnels dûment motivés et acceptés par le service de l'action sociale.
 
 Ces principes sont également applicables lorsque les intérêts hypothécaires
 sont considérés comme trop élevés.
+c) jeunes adultes
+vivant chez
+leurs parents
+
+Art. 8a16) Si la personne bénéficiaire est âgée de moins de 35 ans et qu’elle
+vit dans le logement de ses parents ou de l’un d’eux, les autorités d’aide
+sociale ne versent aucune contribution pour le loyer, à moins que l’on ne
+puisse pas raisonnablement exiger du parent ou des parents qu’ils assument
+l’intégralité des frais de logement, compte tenu des circonstances.
+
 Charges
 
-Art. 916) 1Lorsque les charges ne sont pas comprises dans le loyer, elles sont
+Art. 917) 1Lorsque les charges ne sont pas comprises dans le loyer, elles sont
 garanties sur la base des frais effectifs.
 2
 
 La taxe de base pour l’enlèvement des déchets est garantie, à l’exclusion des
 autres frais liés au traitement des déchets, notamment de la taxe au sac et de
 celle au poids.
-
-Section 4: Frais médicaux de base
-Assurancemaladie
-a) prime de base
-
-Art. 10 Pour l'assurance obligatoire des soins, les bénéficiaires de l'aide
-sociale ont droit au subside fixé par la loi d'introduction de la loi fédérale sur
-l'assurance-maladie (LILAMal), du 4 octobre 199517), et ses dispositions
-d'exécution.
 
 12)
 
@@ -372,15 +363,25 @@ er
 Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
 16)
 er
-Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012
+Introduit par A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 février 2018
 17)
-RSN 821.10
+er
+Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012
 13)
 
 4
 
 831.02
-b) participations et Art. 1118) 1L'aide sociale prend en charge les participations et la franchise
+Section 4: Frais médicaux de base
+Assurancemaladie
+a) prime de base
+
+Art. 10 Pour l'assurance obligatoire des soins, les bénéficiaires de l'aide
+sociale ont droit au subside fixé par la loi d'introduction de la loi fédérale sur
+l'assurance-maladie (LILAMal), du 4 octobre 199518), et ses dispositions
+d'exécution.
+
+b) participations et Art. 1119) 1L'aide sociale prend en charge les participations et la franchise
 franchise
 facturées aux bénéficiaires par l'assurance obligatoire des soins.
 2
@@ -402,8 +403,8 @@ prises en charge par l'aide sociale.
 Frais pour soins
 dentaires
 
-Art. 13 1En principe, seuls sont pris en charge les frais dentaires résultant de
-soins d'urgence ou nécessaires à la conservation de la mastication.
+Art. 1320) 1En principe, seuls sont pris en charge les frais dentaires résultant
+de soins d'urgence ou nécessaires à la conservation de la mastication.
 2
 
 A l'exception des cas d'urgence, les traitements dentaires doivent faire l'objet
@@ -413,6 +414,10 @@ pour décision.
 
 Lorsque le montant total du devis dépasse 1.500 francs, il doit être soumis
 pour contrôle au médecin-dentiste conseil désigné par le département.
+4
+
+La proportion et les conditions de la prise en charge des soins dentaires
+précités sont fixées dans une directive émise par le service de l’action sociale.
 
 CHAPITRE 2
 Prestations circonstancielles
@@ -426,20 +431,39 @@ démontré la nécessité.
 Frais pour repas
 pris à l'extérieur
 
-Art. 1519) Le montant supplémentaire alloué pour les repas qui ne peuvent
+Art. 1521) Le montant supplémentaire alloué pour les repas qui ne peuvent
 être pris à domicile est de 10 francs par repas, mais au maximum de
 200 francs par mois.
 
 Frais d'acquisition
 du revenu
 
-Art. 1620)
+Art. 1622)
 
+18)
+
+RSN 821.10
+er
+Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014 et A du 18
+er
+janvier 2017 (FO 2017 N° 3) avec effet au 1 mars 2017
+20)
+er
+Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 février 2018
+21)
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
+22)
+Abrogé par A du 31 octobre 2005 (FO 2005 N° 85)
+19)
+
+5
+
+831.02
 CHAPITRE 3
 Ressources
 Principe
 
-Art. 1721) A l'exception de la franchise prévue à l'article 3b, l'ensemble des
+Art. 1723) A l'exception de la franchise prévue à l'article 3b, l'ensemble des
 revenus et de la fortune du bénéficiaire sont pris en considération dans le
 calcul du budget de l'aide matérielle.
 
@@ -447,24 +471,6 @@ Fortune
 
 Art. 18 1L'aide matérielle est en principe accordée après épuisement de la
 fortune.
-
-18)
-
-er
-
-Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014 et A du 18
-er
-janvier 2017 (FO 2017 N° 3) avec effet au 1 mars 2017
-19)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-20)
-Abrogé par A du 31 octobre 2005 (FO 2005 N° 85)
-21)
-Teneur selon A du 14 mars 2001 (FO 2001 N° 21) et A du 31 octobre 2005 (FO 2005 N° 85)
-
-5
-
-831.02
 2
 
 Il est toutefois laissé à disposition du bénéficiaire un montant de:
@@ -496,7 +502,7 @@ personnes vivant
 dans le ménage
 du bénéficiaire
 
-Art. 1922) 1Lorsqu'une personne vit dans le même ménage que le bénéficiaire,
+Art. 1924) 1Lorsqu'une personne vit dans le même ménage que le bénéficiaire,
 le montant du forfait mensuel pour l'entretien est réduit de la part qui la
 concerne.
 2
@@ -518,7 +524,7 @@ CHAPITRE 4
 Contribution alimentaire
 Limites de revenu
 
-Art. 2023) 1Une contribution alimentaire en vertu des articles 328 et 329 CC
+Art. 2025) 1Une contribution alimentaire en vertu des articles 328 et 329 CC
 est demandée aux parents ascendants ou descendants du bénéficiaire,
 lorsque ceux-ci disposent de revenus et de fortune qui dépassent les montants
 admis par les concepts et normes pour le calcul de l'aide sociale de la
@@ -531,9 +537,22 @@ Abrogé.
 
 Abrogé.
 
+23)
+
+Teneur selon A du 14 mars 2001 (FO 2001 N° 21) et A du 31 octobre 2005 (FO 2005 N° 85)
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85)
+25)
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014 N°
+er
+2) avec effet au 1 mars 2014
+24)
+
+6
+
+831.02
 Montant
 
-Art. 2124) 1La contribution consiste en la prise en charge d'un montant
+Art. 2126) 1La contribution consiste en la prise en charge d'un montant
 mensuel fixe de 100 francs au minimum, calculé en fonction de l'aide accordée
 et de la situation du débiteur.
 2
@@ -544,22 +563,6 @@ Elle est déterminée par l'autorité d'aide sociale d'entente avec le débiteur
 
 En cas de désaccord, le litige est porté devant l'Autorité de protection de
 l'enfant et de l'adulte.
-
-22)
-
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014 N°
-er
-2) avec effet au 1 mars 2014
-24)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014
-er
-N° 2) avec effet au 1 mars 2014
-23)
-
-6
-
-831.02
 Contribution
 volontaire
 
@@ -587,7 +590,7 @@ surplus.
 Abrogation
 
 Art. 25 L'arrêté fixant les normes pour le calcul de l'aide matérielle, du
-27 novembre 199625), est abrogé dès l'entrée en vigueur du présent arrêté.
+27 novembre 199627), est abrogé dès l'entrée en vigueur du présent arrêté.
 
 Entrée en vigueur
 
@@ -595,16 +598,19 @@ Art. 26 Le présent arrêté entre en vigueur le 1er janvier 1999.
 
 Publication
 
-Art. 2726) Le Département de l'économie et de l'action sociale est chargé de
+Art. 2728) Le Département de l'économie et de l'action sociale est chargé de
 l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
-25)
 26)
 
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014
+er
+N° 2) avec effet au 1 mars 2014
+27)
 o
-
 FO 1996 N 91
+28)
 Teneur selon A du 31 octobre 2005 (FO 2005 N° 85). La désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
