@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.825"
 title: "Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/132490/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/132492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23599"
 format: "pdf"
 ---
@@ -30,10 +30,8 @@ and Finance.
 § 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
 genden Modulen, werden in einem Anhang geregelt.
 §§ 3 und 4.6
-§ 5. 1 Der Masterstudiengang wird als Teilzeitstudium angeboten. Teilzeitstudium
-und Umfang
-2 Die Regelstudiendauer beträgt vier Semester.
-3 Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits.
+§ 5.9 1 Der Masterstudiengang wird als Teilzeitstudium angeboten. Teilzeitstudium
+2 Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits. und Umfang
 § 6. An der ZHAW oder andernorts erworbene ECTS-Credits Anrechnung
 sind ab dem Zeitpunkt ihrer Vergabe sechs Jahre anrechenbar. Die von ECTSStudiengangleitung entscheidet über die Anrechnung sowie über all- Credits
 fällige Ausnahmen von der Befristung.
@@ -42,7 +40,7 @@ B. Zulassung zum Studium
 § 7.8 1 Bewerberinnen und Bewerber mit folgendem Abschluss Voraussetzungen
 werden zum Studium zugelassen:
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 1
 
@@ -76,19 +74,16 @@ Durchführung
 § 9.5 1 Module werden in der Regel einmal jährlich angeboten.
 2 Es besteht kein Anspruch auf einen Platz in einem bestimmten
 Wahlpflichtmodul.8
-
-Modulsprachen
-
-§ 10. Die Module werden in deutscher oder englischer Sprache
-durchgeführt.
+§ 10.10
 
 D. Prüfungen und andere Leistungsnachweise
-Noten
+§ 11.10
+Expertinnen
+und Experten
 
-§ 11. 1 Die Bewertung einzelner Leistungsnachweise erfolgt grundsätzlich in Zehntelsnotenschritten. Abweichend hiervon kann in der
-Modulbeschreibung eine Bewertung in Viertelsnotenschritten oder als
-«bestanden» beziehungsweise «nicht bestanden» festgelegt werden.
-2 Die Bewertung von Modulen erfolgt gerundet auf halbe Notenschritte oder als «bestanden» beziehungsweise «nicht bestanden».
+§ 12. 1 Expertinnen und Experten können zur Beurteilung von
+Leistungsnachweisen, insbesondere von Masterarbeiten und Praxisprojekten, herangezogen werden.
+2 Expertinnen und Experten haben eine beratende Funktion.
 
 2
 
@@ -96,23 +91,15 @@ Masterstudiengang Banking and Finance an der ZHAW
 
 414.253.825
 
-§ 12. 1 Expertinnen und Experten können zur Beurteilung von Expertinnen
-Leistungsnachweisen, insbesondere von Masterarbeiten und Praxis- und Experten
-projekten, herangezogen werden.
-2 Expertinnen und Experten haben eine beratende Funktion.
 § 13. Ein Modul ist bestanden, wenn
 Bestehen von
 a. alle erforderlichen Leistungsnachweise des Moduls gemäss Modul- Modulen
 beschrieb bestanden sind und
 b. bei Modulen mit Notenbewertung die Modulnote mindestens 4,0
 beträgt.
-§ 14. 1 Ist ein Modul nicht bestanden, dürfen die nicht bestandenen Wiederholung
-Leistungsnachweise einmal wiederholt werden. Termin und Modalitä- von Modulen
-ten legt die Studiengangleitung fest.
-2 Die Leistungsnachweise von nicht bestandenen Modulen sind
-grundsätzlich am nächsten regulären Termin zu wiederholen.
-3 Diese Wiederholung gilt als Modulwiederholung. Eine Wiederholung weiterer nicht bestandener Leistungsnachweise des Moduls ist
-nicht möglich.
+§ 14.9 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
+Leistungsnachweise des Moduls wiederholen. Die Studienleitung legt von Modulen
+Termine und Modalitäten fest.
 § 15. 1 In der Modulbeschreibung kann vorgesehen werden, dass Nachbesserung
 bestimmte nicht bestandene Leistungsnachweise nachgebessert werden können. Eine Nachbesserung kann nur erfolgen, wenn der Leistungsnachweis mindestens mit 3,5 bewertet wurde.
 2 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
@@ -131,7 +118,14 @@ Studiums
 sämtlicher Modulnoten. Die Modulnoten werden nach ECTS-Credits
 gewichtet.
 
-1. 4. 17 - 96
+F. Schlussbestimmung
+§ 19. Diese Studienordnung ersetzt die Studienordnung für den Aufhebung bisMasterstudiengang Banking and Finance an der Zürcher Hochschule herigen Rechts
+für Angewandte Wissenschaften vom 18. September 2008.
+
+G. Übergangsbestimmung
+§ 20. 1 Studierende, die ihr Studium unter der Studienordnung Übergangsvom 18. September 2008 aufgenommen haben, werden für das weitere bestimmung
+Studium dieser Studienordnung unterstellt.
+1. 4. 18 - 100
 
 3
 
@@ -139,19 +133,6 @@ gewichtet.
 
 Masterstudiengang Banking and Finance an der ZHAW
 
-F. Schlussbestimmung
-Aufhebung bisherigen Rechts
-
-§ 19. Diese Studienordnung ersetzt die Studienordnung für den
-Masterstudiengang Banking and Finance an der Zürcher Hochschule
-für Angewandte Wissenschaften vom 18. September 2008.
-
-G. Übergangsbestimmung
-Übergangsbestimmung
-
-§ 20. 1 Studierende, die ihr Studium unter der Studienordnung
-vom 18. September 2008 aufgenommen haben, werden für das weitere
-Studium dieser Studienordnung unterstellt.
 2 Die Bewertung und Gewichtung von bereits abgeschlossenen
 Modulen ändert sich dadurch nicht. Die Studiengangleitung regelt die
 Berücksichtigung von bereits erbrachten Leistungsnachweisen aus
@@ -181,6 +162,10 @@ seit 1. August 2016.
 Kraft seit 1. April 2017.
 8 Fassung gemäss B vom 3. November 2016 (OS 72, 117; )ABl 2017-01-13. In
 Kraft seit 1. April 2017.
+9 Fassung gemäss B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In Kraft
+seit 1. Februar 2018.
+10 Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In
+Kraft seit 1. Februar 2018.
 
 4
 
@@ -202,6 +187,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 5
