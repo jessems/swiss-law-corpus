@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/113814/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/113817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berner Fachhochschule (Fachhochschulverordnung, FaV)
-vom 05.05.2004 (Stand 01.08.2017)
+vom 05.05.2004 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 57 Absatz 2 und 3 des Gesetzes vom 19. Juni 2003 über
@@ -1302,6 +1302,12 @@ Studiengebühren für das Bachelor- und Masterstudium *
 1
 Die Studiengebühr für das Bachelor- und Masterstudium beträgt 750 Franken
 pro Semester. *
+1a
+
+Ausländische Studierende bezahlen neben der Studiengebühr gemäss Absatz 1 eine zusätzliche Studiengebühr von 200 Franken pro Semester, wenn
+sie zum Zeitpunkt des Erlangens des Zulassungsausweises zum Studium auf
+der Bachelorstufe ihren zivilrechtlichen Wohnsitz weder in der Schweiz noch im
+Fürstentum Liechtenstein hatten. *
 2
 
 Für Studierende aus Kantonen, mit denen keine interkantonale Vereinbarung
@@ -1325,12 +1331,7 @@ Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
 Beurlaubte Studierende, die der Vereinigung der Studierenden der Berner
 Fachhochschule angehören, bezahlen zudem die Gebühr gemäss Artikel 28
 Absatz 3 FaG.
-Art. 73 *
-Gebührenbefreiung
-1
-Studierende, die an einer anderen Fachhochschule oder universitären Hochschule immatrikuliert sind und aufgrund einer Vereinbarung vorübergehend an
-der Berner Fachhochschule studieren, sind von der Studiengebühr sowie der
-Abgabe für soziale, kulturelle und Sporteinrichtungen befreit.
+
 1)
 
 2)
@@ -1342,6 +1343,12 @@ bisheriger Artikel 72a, geändert am 6.05.2015
 
 26
 
+Art. 73 *
+Gebührenbefreiung
+1
+Studierende, die an einer anderen Fachhochschule oder universitären Hochschule immatrikuliert sind und aufgrund einer Vereinbarung vorübergehend an
+der Berner Fachhochschule studieren, sind von der Studiengebühr sowie der
+Abgabe für soziale, kulturelle und Sporteinrichtungen befreit.
 Art. 74
 Prüfungsgebühren *
 1
@@ -1378,14 +1385,15 @@ Art. 77
 Fachhörerinnen und Fachhörer
 1
 Fachhörerinnen und Fachhörer sind interessierte Personen, die einzelne Veranstaltungen besuchen. Sie entrichten 150 Franken pro Semesterwochenstunde, jedoch höchstens 1200 Franken pro Semester. *
-Art. 78
-Gebühren für öffentlich-rechtliche Dienstleistungen *
-1
-Der Schulrat regelt die Gebühren für die öffentlich-rechtlichen Dienstleistungen. *
 
 27
 
 436.811
+
+Art. 78
+Gebühren für öffentlich-rechtliche Dienstleistungen *
+1
+Der Schulrat regelt die Gebühren für die öffentlich-rechtlichen Dienstleistungen. *
 
 5.3 Lohnpromille
 Art. 79 *
@@ -1426,9 +1434,6 @@ einer Studentin oder einem Studenten.
 3
 Der Schulrat wählt die Mitglieder und die Präsidentin oder den Präsidenten
 der Rekurskommission auf drei Jahre. Wiederwahl ist möglich.
-4
-
-Die Rekurskommission kann bei Bedarf Fachreferentinnen oder Fachreferenten ohne Stimmrecht beiziehen. Die Fachhochschulleitung schlägt eine Auswahl von Fachreferentinnen und Fachreferenten unter angemessener Berücksichtigung der verschiedenen Departemente vor.
 1)
 
 BSG 435.411
@@ -1437,6 +1442,9 @@ BSG 435.411
 
 28
 
+4
+
+Die Rekurskommission kann bei Bedarf Fachreferentinnen oder Fachreferenten ohne Stimmrecht beiziehen. Die Fachhochschulleitung schlägt eine Auswahl von Fachreferentinnen und Fachreferenten unter angemessener Berücksichtigung der verschiedenen Departemente vor.
 5
 
 Sie ist gegenüber den Organen der Berner Fachhochschule nicht weisungsgebunden.
@@ -1625,6 +1633,13 @@ Art. T5-1 *
 1
 Die Dauer der nach bisherigem Recht abgeschlossenen Arbeitsverhältnisse
 ist an die Anstellungsdauer gemäss Artikel 14a Absatz 2 FaV anrechenbar.
+
+T6 Übergangsbestimmung der Änderung vom 20.12.2017 *
+Art. T6-1 *
+1
+Die zusätzliche Studiengebühr für ausländische Studierende gemäss Artikel
+72 Absatz 1a wird erstmals für das Herbstsemester des Studienjahrs
+2018/2019 erhoben.
 
 436.811
 
@@ -2609,6 +2624,9 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+20.12.2017
+20.12.2017
+20.12.2017
 
 436.811
 Inkrafttreten
@@ -2645,6 +2663,9 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 Art. T3-1
@@ -2680,6 +2701,9 @@ Art. 15 Abs. 2
 Art. 15 Abs. 3
 Titel T5
 Art. T5-1
+Art. 72 Abs. 1a
+Titel T6
+Art. T6-1
 
 Änderung
 eingefügt
@@ -2712,6 +2736,9 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2750,6 +2777,9 @@ BAG-Fundstelle
 16-045
 16-045
 16-045
+18-004
+18-004
+18-004
 
 436.811
 
@@ -3161,8 +3191,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 aufgehoben
 eingefügt
 
@@ -3384,8 +3414,8 @@ Titel geändert
 geändert
 Titel geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -3492,10 +3522,10 @@ Art. 71a Abs. 1, b
 Art. 72
 Art. 72 Abs. 1
 Art. 72 Abs. 1
+Art. 72 Abs. 1a
 Art. 72 Abs. 3
 Art. 72a
 Art. 72a
-Art. 72b
 Art. 72b
 
 436.811
@@ -3540,11 +3570,11 @@ Beschluss
 28.06.2006
 28.06.2006
 09.11.2011
+20.12.2017
 28.06.2006
 06.05.2015
 06.05.2015
 12.03.2008
-06.05.2015
 
 Inkrafttreten
 01.01.2014
@@ -3587,11 +3617,11 @@ Inkrafttreten
 01.09.2006
 01.09.2006
 01.01.2012
+01.02.2018
 01.09.2006
 01.08.2015
 01.08.2015
 01.06.2008
-01.08.2015
 
 Änderung
 geändert
@@ -3610,34 +3640,34 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
 Titel geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
 eingefügt
 
 BAG-Fundstelle
@@ -3681,14 +3711,15 @@ BAG-Fundstelle
 06-78
 06-78
 11-134
+18-004
 06-78
 15-41
 15-41
 08-36
-15-41
 
 436.811
 Element
+Art. 72b
 Art. 73
 Art. 74
 Art. 74 Abs. 1
@@ -3719,12 +3750,15 @@ Titel T4
 Art. T4-1
 Titel T5
 Art. T5-1
+Titel T6
+Art. T6-1
 Titel A1
 Titel A1
 Titel A2
 
 42
 Beschluss
+06.05.2015
 28.06.2006
 30.10.2013
 28.06.2006
@@ -3755,11 +3789,14 @@ Beschluss
 06.05.2015
 22.06.2016
 22.06.2016
+20.12.2017
+20.12.2017
 28.06.2006
 12.03.2008
 12.03.2008
 
 Inkrafttreten
+01.08.2015
 01.09.2006
 01.01.2014
 01.09.2006
@@ -3790,11 +3827,14 @@ Inkrafttreten
 01.08.2015
 01.09.2016
 01.09.2016
+01.02.2018
+01.02.2018
 01.09.2006
 01.06.2008
 01.06.2008
 
 Änderung
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -3811,6 +3851,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3830,6 +3872,7 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+15-41
 06-78
 13-94
 06-78
@@ -3860,6 +3903,8 @@ BAG-Fundstelle
 15-41
 16-045
 16-045
+18-004
+18-004
 06-78
 08-36
 08-36
