@@ -1,66 +1,74 @@
 ---
 jurisdiction: "NE"
 number: "414.110.23"
-title: "Règlement des études des personnes en formation au CIFOM-ET (admission, promotion, procédure de qualification)"
+title: "Règlement des filières de formation initiale des écoles techniques"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/63959/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/63961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
 
 414.110.23
-30
-juin
-2009
+19
+octobre
+2017
 
 Règlement
-des études des personnes en formation au CIFOM-ET
-(admission, promotion, procédure de qualification)
+des filières de formation initiale des écoles techniques
 
-Etat en
-août 2015
+État au
+er
+1 février 2018
 
-Le Département de l'éducation, de la culture et des sports de la République et
-Canton de Neuchâtel,
+La conseillère d'État, cheffe du département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
-20021);
-vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052);
-vu le règlement d'application de la loi sur la formation professionnelle, du 16
-août 20063);
+20021) ;
+vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052) ;
+vu le règlement d’application de la loi sur la formation professionnelle, du 16
+août 20063) ;
 vu le décret portant sur les établissements scolaires de la formation
-professionnelle, du 22 février 20054);
+professionnelle, du 22 février 20054) ;
 vu le règlement général des établissements de la formation professionnelle, du
-5 juillet 20075);
+5 juillet 20075) ;
 vu le règlement organique du Centre interrégional de formation des Montagnes
-neuchâteloises (CIFOM), du 7 septembre 20076);
-vu le règlement des écoles du CIFOM, du 30 septembre 2008,
-sur la proposition du service de la formation professionnelle et des lycées,
-arrête:
+neuchâteloises (CIFOM), du 7 septembre 20076) ;
+vu le règlement organique du Centre cantonal de formation professionnelle du
+Littoral neuchâtelois (CPLN), du 20 août 20077) ;
+vu le règlement des écoles du CIFOM, du 30 septembre 2008 ;
+vu le règlement scolaire du CPLN, du 16 juin 2017 ;
+sur la proposition du service des formations postobligatoires et de l’orientation,
+arrête :
 
 TITRE PREMIER
 Dispositions générales
 Objet
 
-Article premier 1Le présent règlement s'applique à l'Ecole technique du
-CIFOM (ci-après: ET). Il définit les formations initiales qui y sont dispensées, le
-système de notation, les conditions d'admission, de promotion et d'obtention
-des titres.
+Article premier
+dispensées :
+
+1
+
+Le présent règlement régit les filières de formation initiale
+
+a) à l’École technique du CIFOM (CIFOM-ET) ;
+b) à l’École technique du CPLN (CPLN-ET).
 2
 
-Les formations ou cours de préparation qui conduisent à la maturité
-professionnelle technique, au diplôme de technicienne ou technicien dipl. ES,
-au brevet et à la maîtrise fédérale font l'objet de règlements particuliers.
-Orientation
+Il définit le système de notation, les conditions d’admission, de promotion et
+d’obtention des titres.
+3
 
-Art. 2 La formation professionnelle initiale peut être acquise dans les métiers
-de l'automatisation, de l'électronique, de l'électroplastie, de l'horlogerie, de
-l'informatique, de la microtechnique, de la mécanique, de la mécanique
-automobile et de la carrosserie automobile.
+La direction de l’école est responsable de son application.
 
+But
+
+Art. 2 La formation professionnelle initiale, assurée à travers l’apprentissage,
+procure l’habileté et les connaissances qu’exige l’exercice d’une profession.
+Elle élargit la culture générale, favorise l’épanouissement de la personnalité et
 o
 
-FO 2009 N 49
+FO 2017 N 49
 1)
 RS 412.10
 2)
@@ -73,445 +81,496 @@ RSN 414.11
 RSN 414.110.01
 6)
 RSN 414.110.14
+7)
+RSN 414.110.26
 
 1
 
 414.110.23
+développe le sens des responsabilités. Elle constitue, en outre, le fondement
+du perfectionnement professionnel.
+L’apprentissage peut se dérouler pour les personnes en formation par
+le biais :
+
+Voies de formation Art. 3
+
+a) d’un contrat d’apprentissage avec une entreprise formatrice (mode dual) ;
+b) d’un contrat de formation en école à plein temps.
 Nature de la
 formation
 
-Art. 3 L'apprentissage se compose de deux volets:
-a) une formation pratique acquise en entreprise ou dans les ateliers de l'ET;
-b) un enseignement théorique comprenant les branches de culture générale,
-d'éducation physique et sportive, les branches scientifiques et les branches
-techniques.
+Art. 4
 
-Plan de formation
+1
 
-Art. 4 1Pour l'apprentissage à plein temps, la répartition entre la formation
-pratique et théorique est définie par les programmes d'enseignement soumis à
-la sanction de l'autorité cantonale et à l'approbation de l'Office fédéral de la
-formation professionnelle et de la technologie (ci-après: OFFT).
+L’apprentissage se compose de deux volets :
+
+a) une formation pratique acquise dans les ateliers de l’école ou en
+entreprise ;
+b) un enseignement comprenant les branches de culture générale, d’éducation
+physique et sportive, et de connaissances professionnelles.
 2
 
-Des cours d'appui peuvent être organisés durant l'apprentissage à plein
-temps ou en entreprise. Ces cours s'ajoutent à ceux qui figurent au programme
-de formation.
+Des branches supplémentaires obligatoires peuvent être mises à l’horaire des
+formations en école à plein temps.
+Plan de formation
+
+Art. 5 1La répartition des objectifs de formation entre la formation pratique et
+l’enseignement est définie dans les plans de formation soumis à l’approbation
+du Secrétariat d’État à la formation, à la recherche et à l’innovation (ci-après :
+SEFRI).
+2
+
+Des cours d’appui peuvent être organisés durant la formation. Ces cours
+s’ajoutent à ceux qui figurent au plan de formation.
+Règlement
+d’établissement
+
+Art. 6 Pour le surplus, les personnes en formation sont soumises au
+règlement interne de l’établissement qu’elles fréquentent.
 
 TITRE II
 Admission et fréquentation des cours
-Inscription
+Principe
 
-Art. 5 Les candidats doivent être âgés de quinze ans révolus et avoir terminé
-la scolarité obligatoire.
-
-Admission d'office
-
-Art. 6 L'admission a lieu en principe sans examen pour les candidats promus
-des sections "maturité" et "moderne" à la fin de la dernière année de la
-scolarité obligatoire.
-
-Examen
-d'admission
-
-Art. 7 1Les candidats qui ne satisfont pas à la condition de l'article 6 du
-présent règlement doivent passer un examen d'admission.
+Art. 7 1Pour suivre une formation initiale technique, les candidat-e-s doivent
+être âgé-e-s de 15 ans révolus et être libéré-e-s de la scolarité obligatoire.
 2
 
-L'examen d'admission porte sur l'évaluation des connaissances générales
-nécessaires pour l'apprentissage envisagé. Il peut être complété par des
-épreuves d'aptitudes, tant intellectuelles que manuelles.
-Capacité d'accueil
+En-dessous de 15 ans, ils ou elles doivent bénéficier d’une autorisation de
+l’office de l’inspection du travail.
+Conditions
+d’admission
 
-Art. 8 Si le nombre de candidats remplissant les conditions d'admission ne
-correspond pas à la capacité d'accueil, la direction de l'ET décide des mesures
-jugées adéquates.
-
-Contrat
-
-Art. 9 1L'inscription ne devient définitive qu'après la signature d'un contrat
-d'apprentissage ou de formation établi conformément aux dispositions légales
-fédérales et cantonales en la matière.
+Art. 8 1Les apprenti-e-s en formation duale doivent être au bénéfice d’un
+contrat d’apprentissage.
 2
 
-Le contrat doit être signé avant la rentrée scolaire. Il ne peut être modifié ou
-résilié que par écrit aux conditions prévues par la législation fédérale.
-Période probatoire
+Les conditions d’admission en filière de formation professionnelle à plein
+temps sont les suivantes :
+a) être promu-e en fin de 11ème année ;
+b) avoir obtenu à la fin du premier semestre et en fin d’année au moins 16
+points calculés dans les 4 disciplines suivantes : français (FRA),
+mathématiques (MAT), allemand (ALL) et sciences de la nature (SCN).
+3
 
-Art. 107) 1Au terme des six premiers mois de formation, l'admission devient
-définitive si les conditions de promotion prévues à l'article 22 du présent
-règlement sont remplies.
-2
-
-Si, au terme de la période probatoire, la personne en formation ne remplit pas
-les conditions de promotion prévues à l'article 22 du présent règlement, la
-direction de l'ET statue sur la poursuite de l'apprentissage en prenant en
-7)
+Pour calculer le nombre de points requis, les moyennes du premier semestre
+et de fin d’année sont pondérées comme suit :
 
 2
-
-Teneur selon A du 16 février 2012 (FO 2012 N° 8) avec effet immédiat
 
 414.110.23
-considération le préavis du conseil des maîtres, ainsi que les notes obtenues
-dans les différents domaines figurant au programme d'enseignement.
+Niveau
+
+Facteur de pondération
+
+1
+
+1
+
+2
+
+1,5
+
+4
+
+Les élèves provenant d’une école officielle d’un autre canton sont admis en
+qualité d’élèves réguliers s’ils satisfont aux conditions de leur canton.
+5
+
+L’admission des élèves issus d’une école non reconnue est traitée dans une
+directive séparée du département.
+6
+
+Les conditions d’admission en filière maturité sont régies par le règlement
+général des filières de maturité professionnelle.
+Examen
+d’admission
+
+Art. 9 Dans des cas exceptionnels, les candidat-e-s qui ne satisfont pas aux
+conditions définies à l’article 8 peuvent, sur décision de la direction de l’école
+être soumis-e-s à un examen d’admission ou être admis-e-s sur dossier.
+
+Capacité d’accueil
+
+Art. 10 Si le nombre de candidat-e-s à la formation en école remplissant les
+conditions d’admission est supérieur à la capacité d’accueil, la direction de
+l’école décide des mesures jugées adéquates et peut organiser un concours
+d’entrée pour les filières en école à plein temps.
+
+Inscription
+
+Art. 11 1L’inscription n’est définitive qu’après la signature d’un contrat de
+formation ou d’apprentissage établi conformément aux dispositions légales en
+la matière.
+2
+
+Le contrat est signé avant la rentrée scolaire. Il ne peut être modifié ou résilié
+que par écrit.
+3
+
+Les apprenti-e-s ayant signé un contrat d’apprentissage tardivement peuvent
+être accepté-e-s jusqu’au 30 septembre, sous réserve des places disponibles.
+4
+
+Le contrat est validé par le service des formations postobligatoires et de
+l’orientation (ci-après : SFPO).
+Période probatoire
+
+Art. 12 1Le premier semestre de la formation en école à plein temps constitue
+une période probatoire au terme de laquelle les conditions de promotion
+prévues par le présent règlement doivent être remplies.
+2
+
+Si au terme de la période probatoire, cette condition n’est pas réalisée, la
+personne en formation ne peut en principe pas poursuivre en école à plein
+temps.
+3
+
+La direction de l’école statue sur chaque dossier en fonction des résultats des
+personnes en formation et de leur investissement. Le préavis du conseil de
+classe peut être requis.
 Changement
-d'orientation
+d’orientation
 
-Art. 11 Le passage en cours de formation dans un autre apprentissage à
-plein temps relevant d'un domaine apparenté est possible. Les conditions de
-transfert sont fixées par la direction de l'ET. Le transfert dans la nouvelle
-profession fait l'objet d'un nouveau contrat d'apprentissage.
+Art. 13 1Le passage en cours de formation dans une autre profession à plein
+temps en école est possible. Les conditions de transfert sont fixées par la
+direction de l’école. Le transfert dans la nouvelle profession fait l’objet d’un
+nouveau contrat de formation.
+2
 
-Obligations
-spéciales
+En cas de changement de profession en mode dual, un nouveau contrat
+d’apprentissage doit être conclu.
 
-Art. 12 1La personne
-l'apprentissage.
+3
 
-en
-
+414.110.23
+Engagement de la
+personne en
 formation
 
-s'efforce
-
-d'atteindre
-
-le
-
-but
-
-de
-
+Art. 14 1La personne en formation met tout en œuvre pour atteindre le but de
+l’apprentissage.
 2
 
-Le représentant légal de la personne en formation appuie de son mieux l'ET
-dans sa tâche et favorise la bonne entente entre celle-ci et la personne en
+Son représentant légal ou sa représentante légale appuie de son mieux
+l’école dans sa tâche et favorise la bonne entente entre les parties au contrat.
+Fréquentation des
+cours
+
+Art. 15 1La personne en formation a l’obligation de suivre tous les cours
+prévus à l’horaire.
+2
+
+Elle peut être mise au bénéfice de dispenses de cours accordées par la
+direction de l’école ou de procédures de qualification accordées par le SFPO,
+si elle peut justifier de connaissances étendues dans une ou plusieurs
+branches figurant au plan de formation.
+1
+
+En cas d’absences trop fréquentes, de manque d’assiduité manifeste
+ou de problèmes disciplinaires, la direction de l’école peut rompre le contrat de
 formation.
-Fréquentation
 
-Art. 13 1La personne en formation a l'obligation de suivre tous les cours
-prévus au programme d'enseignement.
+Rupture du contrat Art. 16
+ou exclusion
+
 2
 
-La personne en formation pouvant justifier de connaissances étendues dans
-une ou plusieurs branches figurant au plan de formation pourra être mise au
-bénéfice de dispenses accordées par la direction de l'école ou par l'autorité
-cantonale, sur proposition de la direction de l'ET, si la branche concernée fait
-l'objet d'un examen.
-Exclusion
-
-Art. 14 En cas d'absences trop fréquentes ou de manque d'assiduité
-manifeste, la direction de l'ET peut adresser un avertissement à la personne
-en formation et, en cas de récidive, prononcer son exclusion.
+Dans l’apprentissage en mode dual, l’exclusion ne peut être prononcée
+qu’avec l’accord du SFPO.
 
 TITRE III
 Système de notation
-Evaluation
+Évaluations
 
-Art. 15 1Le travail de la personne en formation est évalué de manière
-continue pour chaque branche figurant au programme d'enseignement par des
-épreuves écrites, des interrogations orales ou par des travaux pratiques.
+Art. 17 1Les compétences de la personne en formation sont évaluées de
+manière continue pour chaque branche figurant au programme
+d’enseignement par des épreuves écrites, des interrogations orales ou par des
+travaux pratiques.
 2
 
 Les épreuves ont un caractère obligatoire. Les personnes absentes sont
 astreintes à une épreuve de rattrapage qui peut se dérouler en dehors de
-l'horaire régulier des cours. Pour toute absence injustifiée à une évaluation
-annoncée, la note de 1.0 sera attribuée. Cette note sera remplacée par la note
-de l'évaluation de rattrapage.
+l’horaire régulier des cours.
 3
 
-En cas d'absences trop fréquentes aux épreuves d'évaluation, les
-enseignants en informent la direction de l'ET qui adressera un avertissement
-aux intéressés et, en cas de récidive, prononcera leur exclusion.
-Notation
+Pour toute absence non justifiée à une évaluation annoncée, la note de 1.0
+est attribuée. Cette note est remplacée par la note de l’épreuve de rattrapage,
+le cas échéant.
+4
 
-Art. 168) 1Les résultats obtenus aux épreuves écrites ou orales et à des
-travaux pratiques sont exprimés selon l'échelle fédérale des notes:
+La personne en formation qui se soustrait aux épreuves de rattrapage peut
+être exclue par la direction de l’école. En mode dual, l’exclusion doit être
+validée au préalable par le SFPO.
+Échelle de notes
+
+Art. 18 1Les résultats obtenus aux évaluations sont exprimés selon l’échelle
+fédérale des notes :
 6 = très bien, qualitativement et quantitativement
-5 = bien, correspondant au but fixé
+5 = bien, correspond au but fixé
 4 = travail satisfaisant aux exigences
 3 = faible, incomplet
-8)
-
-Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
-2015-2016
-
-3
-
-414.110.23
 2 = très faible
 1 = inutilisable ou non exécuté.
 2
 
-Seules les demi-notes sont admises.
-
-3
-
-Toutes les moyennes sont calculées au centième de points et sont arrondies
-à la demie supérieure à partir de vingt-cinq centièmes ou à l'entier supérieur à
-partir de septante-cinq centièmes.
-Bulletin périodique
-
-Art. 179) 1Les résultats sont consignés dans un bulletin périodique qui est
-communiqué:
-– à la personne en formation si elle est majeure;
-– à son représentant légal si elle est mineure.
-2
-
-Si la personne en formation se trouve en formation alternée école-entreprise,
-ses bulletins périodiques sont également communiqués à l'entreprise.
-Bulletin semestriel
-
-Art. 18
-
-1
-
-L'année scolaire comporte deux semestres.
-
-2
-
-Au terme du premier semestre, le conseil des maîtres donne une appréciation
-du travail de chaque personne en formation. Cette appréciation est
-communiquée par écrit:
-– à la personne en formation si elle est majeure;
-– à son représentant légal si elle est mineure.
-3
-
-Si la personne en formation se trouve en formation alternée école-entreprise,
-l'appréciation est également adressée à l'entreprise.
-Bulletin annuel
-
-Art. 19 Les résultats obtenus au cours de l'année d'étude sont consignés
-dans un bulletin remis à la personne en formation à la fin de l'année scolaire.
-
-Moyenne de
-branche
-
-Art. 2010) 1Toutes les branches figurant au programme d'enseignement font
-l'objet d'une moyenne semestrielle et annuelle.
-2
-
-La moyenne semestrielle de branche est calculée sur un minimum de deux
-notes.
-3
-
-La moyenne annuelle de branche est calculée sur la base des moyennes des
-deux semestres précédents et arrondie au demi-point.
-Moyenne générale Art. 2111)
-
-1
-
-Une moyenne générale est calculée sur la base des moyennes
-annuelles de branche, la moyenne de pratique étant affectée du coefficient 5.
-2
-
-La moyenne générale est calculée au centième de point et arrondie au
-dixième supérieur à partir de cinq centièmes.
-
-9)
-
-Teneur selon A du 19 juin 2014 (FO 2014 N° 26) avec effet au début de l'année scolaire
-2014-2015
-10)
-Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
-2015-2016
-11)
-Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
-2015-2016
+Seules les notes et demi-notes sont admises.
 
 4
 
 414.110.23
-TITRE IV
-Promotion
-Conditions de
-promotion
-
-Art. 2212) 1Pour être promue, la personne en formation doit remplir les
-conditions cumulatives suivantes:
-a) une moyenne générale annuelle de 4.0 au moins;
-b) une moyenne de 4.0 au moins dans toutes les branches pratiques;
-c) pas plus de trois notes de branches inférieures à 4.0;
-d) aucune note de branches inférieure à 3.0.
-2
-
-En dérogation à l'alinéa 1, les conditions de promotion des informaticiens en
-formation modulaire sont définies par une directive interne.
-Promotion
-conditionnelle
-
-Art. 23 1Dans des cas particuliers indépendants de la volonté de la personne
-en formation (maladie, accident ou autres circonstances exceptionnelles), le
-conseil des maîtres peut accorder une promotion conditionnelle à une
-personne en formation qui ne remplit pas les conditions requises à l'article 22
-du présent règlement.
-2
-
-La promotion devient définitive si la personne en formation satisfait aux
-conditions de promotion au terme du premier semestre de l'année dans
-laquelle elle a été admise conditionnellement.
 3
 
-Si les conditions de promotion ne sont pas remplies au terme de ce premier
-semestre, la personne en formation doit retourner au degré inférieur ou rompre
-son contrat d'apprentissage ou de formation.
+Toutes les moyennes sont calculées au centième de point et arrondies au
+demi supérieur à partir de vingt-cinq centièmes ou à l’entier supérieur à partir
+de septante-cinq centièmes.
+Résultats
+
+Art. 19 1Les résultats sont consignés dans une liste de notes détaillées
+consultable en tout temps sur le guichet sécurisé unique cantonal par la
+personne en formation, son représentant légal ou sa représentante légale et
+ses parents si elle est mineure.
+2
+
+Conformément à l’arrêté concernant l’accès aux prestations du service de
+l’enseignement obligatoire et du service des formations postobligatoires et de
+l’orientation, du 30 octobre 20138), l’accès à cette liste peut être accordé à
+certaines conditions :
+a) aux parents de la personne majeure en formation ;
+b) au formateur ou à la formatrice en entreprise.
+Bulletin semestriel
+et annuel
+
+Art. 20 1L’année scolaire comprend deux semestres, au terme desquels la
+direction de l’école délivre un bulletin scolaire publié sur le guichet sécurisé
+unique et accessible aux conditions mentionnées à l’article 19 ci-dessus.
+2
+
+Ces bulletins présentent une appréciation des performances scolaires de la
+personne en formation, et, en fin d’année scolaire, une décision de promotion,
+ou de non-promotion impliquant la répétition de l’année ou l’exclusion pour la
+formation en école à plein temps.
+3
+
+En mode dual, le statut de la promotion est indicatif.
+
+Notation
+
+Art. 21 1Tous les domaines ou branches qui figurent au plan de formation font
+l’objet d’une évaluation continue au moyen de notes.
+2
+
+Lorsque des notes sont attribuées dans des branches complémentaires
+(activités facultatives, …) celles-ci peuvent figurer en tant que telles sur les
+bulletins, sans intervenir dans les conditions de promotion.
+3
+
+Le nombre de notes par branche et par semestre est défini dans une directive
+interne de l’école.
+Calcul des
+moyennes
+
+Art. 22 1Les moyennes de branches se calculent au centième de point et sont
+arrondies au demi-point supérieur.
+2
+
+Certaines branches peuvent être regroupées, selon les plans de formation
+spécifiques aux professions, pour le calcul de la moyenne.
+3
+
+Le calcul de la moyenne d’un regroupement de branches correspond à la
+moyenne arithmétique avec ou sans pondération de toutes les notes des
+branches qui composent ce regroupement.
 4
 
-La promotion conditionnelle est exclue lors du passage en dernière année
-d'apprentissage.
-Répétition d'une
-année
+La moyenne annuelle de branche ou de regroupement de branches est
+calculée sur la base des moyennes semestrielles de l’année scolaire et
+arrondie au demi-point.
+5
 
-Art. 2413) 1Une personne non promue peut recommencer l'année ou rompre
-son contrat d'apprentissage ou de formation.
-2
+Pour les branches de l’enseignement de la culture générale (« société » et
+« langue et communication »), en dernière année de formation la note
+semestrielle équivaut à la note annuelle.
 
-Elle ne peut répéter qu'une seule fois la même année et ne peut être en
-situation d'échec en fin d'année plus de deux fois au cours de son
-apprentissage.
-3
+8)
 
-La répétition d'une année peut être refusée lorsque l'échec est dû à des
-absences fréquentes ou délibérées, ou à des résultats très nettement
-insuffisants. La direction du CIFOM-ET se prononce dans chaque cas.
-
-TITRE V
-Procédure de qualification
-Procédure de
-qualification
-
-Art. 25 1Au terme de leur apprentissage, les personnes en formation passent
-les procédures de qualification pour l'obtention du CFC ou de l'AFP.
-2
-
-Les conditions de réussite sont fixées par les ordonnances de formation
-édictées par l'OFFT.
-
-12)
-
-Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
-2015-2016
-13)
-Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
-2015-2016
+RSN 410.194
 
 5
 
 414.110.23
+6
+
+La moyenne générale est calculée sur la base des moyennes annuelles de
+branches et de regroupements, elle est calculée au dixième de point.
+
+TITRE IV
+Promotion
+Promotion
+
+Art. 23 1Pour être promue, la personne en formation en école à plein temps
+doit remplir les conditions cumulatives suivantes :
+a) une moyenne générale annuelle de 4.0 au moins ;
+b) une moyenne de 4.0 au moins dans toutes les branches pratiques ;
+c) pas plus de trois notes de branches inférieures à 4.0 ;
+d) aucune note de branches inférieure à 3.0.
+2
+
+En dérogation à l’alinéa 1, les conditions de promotion des informaticiens et
+informaticiennes en formation modulaire sont définies par une directive interne
+du SFPO.
 3
 
-Une personne en formation qui ne dépose pas de travail personnel
-d'approfondissement dans les délais fixés n'est pas admise à l'examen final de
-culture générale. Elle ne peut donc obtenir de CFC.
-4
+Pour l’apprenti-e en mode dual, si les conditions des lettres a), c) et d) de
+l’alinéa 1, ne sont pas remplies, l’entreprise formatrice et le SFPO en sont
+informés.
+Promotion
+exceptionnelle
 
-Pour qu'un travail personnel d'approfondissement soit considéré comme
-déposé, il doit être conforme aux consignes du guide méthodique. Un travail
-personnel d'approfondissement manifestement tiré d'un livre, d'Internet ou d'un
-autre travail, est considéré comme travail non déposé.
+Art. 24 Dans des cas exceptionnels (accident, maladie, évènement familial
+grave), la direction de l’école peut accorder une promotion exceptionnelle si les
+conditions de promotion fixées par le présent règlement ne sont pas remplies.
+
+Non-promotion
+
+Art. 25 1En cas de non-promotion, la direction de l’école rend une décision
+pour les élèves en école à plein temps :
+a) de non-promotion avec répétition de l’année scolaire ;
+b) de non-promotion avec exclusion de la formation.
+2
+
+En mode dual, il appartient à l’entreprise formatrice de prendre une décision.
+
+Répétition d’une
+année
+
+Art. 26 1En cas de non-promotion en école à plein temps, une année scolaire
+ne peut être répétée qu’une seule fois.
+2
+
+La répétition de deux années successives n’est pas autorisée.
+
+3
+
+En mode dual, un avenant au contrat doit être transmis par l’entreprise tant au
+SFPO qu’à l’école.
+Rupture du contrat Art. 27 Si les résultats d’un élève en école à plein temps sont très
+en cas de résultats
+insuffisants, la direction de l’école peut rompre le contrat de formation en tout
+très insuffisants
+
+temps.
+
+TITRE V
+Procédure de qualification - titres
+Procédures de
+qualification
+
+Art. 28 1Au terme de leur apprentissage, les personnes en formation se
+présentent aux procédures de qualification pour l’obtention du certificat fédéral
+de capacité (CFC) ou de l’attestation fédérale de formation professionnelle
+(AFP).
+2
+
+Les conditions de réussite sont définies par les ordonnances de formation
+professionnelle initiale édictées par le SEFRI.
+6
+
+414.110.23
+Admission à
+l’examen de
+culture générale
+
+Art. 29 1Pour être admis-e-s à l’examen final de culture générale, les
+candidat-e-s doivent avoir déposé leur travail personnel d’approfondissement
+(TPA) dans les délais fixés. Le CFC n’est délivré qu’aux candidat-e-s qui se
+sont présenté-e-s à la procédure de qualification complète.
+2
+
+Pour qu’un TPA soit considéré déposé, il doit être conforme aux consignes du
+guide méthodique. Un travail manifestement tiré d’un livre, d’internet ou d’un
+autre travail (plagiat), est considéré comme travail non déposé.
 Répétition de la
 procédure de
 qualification
 
-Art. 26 Les conditions de répétition de la procédure de qualification sont
-régies par l'article 33 OFPr, ainsi que par les ordonnances sur la formation
+Art. 30 Les conditions de répétition de la procédure de qualification sont
+régies par l’article 33 de l’ordonnance fédérale sur la formation professionnelle
+(OFPr), du 19 novembre 20039), ainsi que par les ordonnances sur la formation
 professionnelle initiale.
 
-Titre
+Titre délivré
 
-Art. 27 La personne en formation qui a réussi la procédure de qualification et
-achevé son apprentissage conformément au contrat signé reçoit un CFC ou
-une AFP.
-
-Absence à la
-procédure de
-qualification
-
-Art. 28 La personne dans l'impossibilité de se présenter à une procédure de
-qualification pour des raisons indépendantes de sa volonté doit fournir une
-excuse valable et dûment motivée. Sur décision de la commission d'examen,
-elle peut se présenter à la prochaine session de la procédure de qualification.
-
-Exclusion de la
-procédure de
-qualification
-
-Art. 29 1La personne en formation qui utilise des moyens non autorisés lors
-du déroulement d'une épreuve est exclue de la session de la procédure de
-qualification sur décision de la commission d'examen.
-2
-
-La personne en formation exclue peut se représenter selon les dispositions
-fixées à l'article 28 du présent règlement. Elle ne peut, en revanche, se
-prévaloir d'aucune note finale acquise.
-Diplôme de l'école
-
-Art. 3014) 1L'ET peut délivrer un diplôme aux personnes ayant suivi une
-formation à plein temps amenant au CFC. Le diplôme récompense l'élève
-ayant suivi l'enseignement avec assiduité et obtenu de très bons résultats au
-terme de sa formation. Pour l'obtention du diplôme d'école, l'élève doit
-satisfaire aux conditions cumulatives suivantes:
-a) ne pas avoir répété une année et obtenir son certificat fédéral de capacité;
-b) la moyenne des notes semestrielles des branches professionnelles à partir
-du premier semestre doit être de 5.0 au moins;
-c) la moyenne des notes semestrielles de pratique à partir du premier
-semestre doit être de 5.0 au moins.
-2
-
-Abrogé.
+Art. 31 La personne en formation qui a réussi la procédure de qualification et
+achevé son apprentissage conformément au contrat signé se voit décerner un
+CFC ou une AFP.
 
 TITRE VI
-Dispositions finales
+Voie de recours
 Voies de recours
 
-Art. 3115) 1Les décisions prises en application du présent règlement, hormis
-celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un
-14)
-15)
-
-6
-
-Teneur selon A du 10 décembre 2009 (FO 2009 N°50)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-
-414.110.23
-recours auprès de la direction générale du CIFOM, Serre 62, 2300 La Chauxde-Fonds.
+Art. 32 1Les décisions rendues par la direction de l’école en application du
+présent règlement peuvent faire l’objet d’un recours auprès de la direction
+générale de l’établissement, sous réserve de l’alinéa 2. Les décisions ainsi
+rendues par la direction de l’établissement peuvent faire l’objet d’un recours
+auprès du Département de l’éducation et de la famille (DEF).
 2
 
-Les décisions prises dans le cadre de l'examen de fin de formation peuvent
-faire l'objet d'un recours auprès du Département de l'éducation et de la famille.
+Les décisions prises dans le cadre de la promotion ou des procédures de
+qualification peuvent faire l’objet d’un recours auprès du Département de
+l’éducation et de la famille (DEF).
 3
 
-Le recours doit être adressé par écrit, dans les trente jours dès la réception de
-la décision, selon la loi sur la procédure et la juridiction administratives, du 27
-juin 197916).
+Le recours doit être adressé par écrit, dans les trente jours dès la
+communication de la décision, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 197910).
+
+TITRE VII
+Dispositions transitoires et finales
+Disposition
+transitoire
+
+Art. 33 Pour les élèves qui ont terminé leur scolarité obligatoire avant 2018,
+sont admis en filière de formation professionnelle en école à plein temps, les
+candidat-e-s promu-e-s des sections maturité ou moderne en fin de 11ème
+année, sous réserve de la réussite du concours d’entrée en cas d’inscriptions
+supérieures à la capacité d’accueil.
+
 Abrogation
 
-Art. 32 Le présent règlement abroge le règlement des études relatif à la
-formation des apprentis et apprenties adopté par les Conseils généraux du
-Locle et de La Chaux-de-Fonds le 29 mars 2000 et par le Conseil d'Etat le
-31 mai 2000.
+Art. 34 Le présent règlement abroge :
+a) le règlement des études des personnes en formation au CIFOM-ET
+(admission, promotion, procédure de qualification), du 30 juin 200911) ;
 
+9)
+
+RS 412.101
+RSN 152.130
+11)
+FO 2009 N° 49
+10)
+
+7
+
+414.110.23
+b) le règlement de l’École technique du CPLN, filière de formation initiale en
+école à plein temps, du 10 août 200912).
 Entrée en vigueur
 
-Art. 33
-2010.
+Art. 35
 
 1
 
-Le présent règlement entre en vigueur dès l'année scolaire 2009-
+Le présent règlement entre en vigueur le 1er février 2018.
 
 2
 
-Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
-Recueil systématique de la législation neuchâteloise.
+Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
+législation neuchâteloise.
 
-16)
+12)
 
-RSN 152.130
+8
 
-7
+FO 2009 N° 33
