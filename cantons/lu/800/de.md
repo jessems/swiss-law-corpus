@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/59139/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/59141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 800
 Gesundheitsgesetz
 (GesG)
-vom 13. September 2005 (Stand 1. Februar 2017)
+vom 13. September 2005 (Stand 1. Februar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004 1,
@@ -412,8 +412,8 @@ Bewilligungsinhaberinnen und -inhaber haben aussergewöhnliche Todesfälle umgeh
 2
 
 Sie sind berechtigt, der Strafverfolgungsbehörde Wahrnehmungen zu melden, die auf
-ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder
-die sexuelle Integrität schliessen lassen.
+ein begangenes oder bevorstehendes Verbrechen oder Vergehen gegen Leib und Leben,
+die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen. *
 
 § 28
 
@@ -1178,6 +1178,7 @@ Erlass
 §7
 §8
 § 22 Abs. 1
+§ 27 Abs. 2
 § 39 Abs. 1
 Titel 4.3
 § 44
@@ -1207,6 +1208,7 @@ Beschlussdatum
 08.11.2010
 08.11.2010
 16.06.2008
+30.10.2017
 16.06.2008
 07.11.2016
 07.11.2016
@@ -1236,6 +1238,7 @@ Inkrafttreten
 01.02.2011
 01.02.2011
 01.01.2009
+01.02.2018
 01.01.2009
 01.02.2017
 01.02.2017
@@ -1262,6 +1265,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1294,6 +1298,7 @@ G 2011 290
 G 2011 25
 G 2011 25
 G 2008 333
+G 2018-003
 G 2008 333
 G 2017-008
 G 2017-008
@@ -1350,6 +1355,7 @@ Beschlussdatum
 16.03.2015
 07.11.2016
 07.11.2016
+30.10.2017
 
 Inkrafttreten
 01.01.2006
@@ -1379,6 +1385,7 @@ Inkrafttreten
 01.01.2016
 01.02.2017
 01.02.2017
+01.02.2018
 
 Element
 Erlass
@@ -1408,6 +1415,7 @@ Titel 6.2
 § 46 Abs. 3
 Titel 4.3
 § 44
+§ 27 Abs. 2
 
 Änderung
 Erstfassung
@@ -1437,6 +1445,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 Fundstelle G
 K 2005 2263 | G 2005 445
@@ -1466,3 +1475,4 @@ G 2014 25
 G 2015 253
 G 2017-008
 G 2017-008
+G 2018-003
