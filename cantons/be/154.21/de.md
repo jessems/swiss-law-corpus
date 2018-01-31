@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2018-01-29"
-source: "https://www.lexfind.ch/tolv/125135/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/125144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 29.01.2018)
+vom 22.02.1995 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2443,6 +2443,7 @@ Beschluss
 08.02.2017
 15.02.2017
 20.09.2017
+20.09.2017
 13.12.2017
 17.01.2018
 
@@ -2463,8 +2464,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2483,6 +2484,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.02.2018
 01.01.2018
 01.01.2018
 29.01.2018
@@ -2523,11 +2525,13 @@ Anhang 04A
 Anhang 07
 Anhang 09
 Anhang 10
+Anhang 07
 Anhang 05A
 Anhang 03
 Anhang 03
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2603,6 +2607,7 @@ BAG-Fundstelle
 17-006
 17-006
 17-011
+17-044
 17-046
 17-071
 18-010
@@ -3228,9 +3233,9 @@ Inkrafttreten
 01.01.2000
 01.08.2000
 01.01.2001
-01.08.2001
-01.01.2001
 01.01.2002
+01.01.2001
+01.08.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3247,8 +3252,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2014
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.1996
@@ -3873,7 +3878,7 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
+Anhang 07
 Anhang 08
 Anhang 08
 
@@ -3921,9 +3926,9 @@ Beschluss
 21.05.2014
 26.10.2016
 08.02.2017
+20.09.2017
 17.09.1997
 21.01.1998
-24.06.1998
 
 Inkrafttreten
 01.01.2005
@@ -3968,9 +3973,9 @@ Inkrafttreten
 01.08.2014
 01.01.2017
 01.04.2017
+01.02.2018
 01.01.1998
 01.04.1998
-01.10.1998
 
 Änderung
 Inhalt geändert
@@ -4062,12 +4067,13 @@ BAG-Fundstelle
 14-52
 16-069
 17-006
+17-044
 97-75
 98-7
-98-45
 
 33
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4109,6 +4115,7 @@ Anhang 10
 
 154.21
 Beschluss
+24.06.1998
 14.10.1998
 17.03.2004
 20.10.2004
@@ -4149,6 +4156,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.10.1998
 28.12.1998
 01.07.2004
 01.01.2005
@@ -4214,6 +4222,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4229,6 +4238,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+98-45
 98-74
 04-24
 04-86
@@ -8138,7 +8148,7 @@ nach Zeitaufwand
 154.21-A7
 
 Anhang 7: Gebührentarif der Erziehungsdirektion
-(Stand 01.04.2017)
+(Stand 01.02.2018)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -8244,104 +8254,36 @@ Taxpunkte
 Passerelle Berufsmaturität – universitäre Hochschule
 3.9.1 Einschreibung
 3.9.2 Abschlussprüfung
-Einschreibung in Vorbereitungskurse auf Fachhochschulstudiengänge in den Berei3.10
-chen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen
+Einschreibung in Vorbereitungskurse auf Fachhochschulstudiengänge in den
+3.10 Bereichen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen
 3.11 Berufs-, Studien- und Laufbahnberatung; Berufsinformationszentren, Mahnungen
 4.
-Amt für Hochschulen
-In den Gebühren unter Ziff. 4.1 und 4.2 sind die Kosten für die Ausfertigung des
-Diploms oder des Patents sowie der Äquivalenz- oder Anerkennungserklärung
-inbegriffen
-4.1
-Patent Sekundarlehrerinnen und –lehrer
-4.1.1 Wissenschaftliche Prüfungen für das Sekundarlehrerpatent, pro Fach
-4.1.2 Wissenschaftliche Prüfungen für das Ergänzungspatent
-4.1.3 Wissenschaftliche Prüfungen für das Fachpatent
-4.1.4 Wissenschaftliche Prüfungen für das Fachzeugnis
-Erziehungswissenschaftlich-berufspraktische Prüfungen für das Sekundarlehrerpa4.1.5
-tent
-4.1.6 Erziehungswissenschaftlich-berufspraktische Prüfungen für das Fachpatent
-4.1.7 Wiederholung, pro Fach
-4.1.8 Propädeutische Prüfung
-4.1.9 Probelektion
-4.2
-Diplom Lehrkräfte für Wirtschaft und Recht
-4.2.1 Schlussprüfung
-4.2.2 Wiederholung eines Prüfungsfachs
-4.3
-Lehrerinnen- und Lehrerfortbildung
-4.3.1 Bearbeitungsgebühr bei Kursabmeldung
-4.3.2 Bearbeitungsgebühr bei Abmeldung nach erfolgter Kursbestätigung
-4.3.3 Nichterfüllen eines Kurses ohne vorherige schriftliche Abmeldung
-4.4
-Medienzentrum Schulwarte Bern
-Jahresabonnement für Lehrkräfte anderer Kantone (ohne Kanton Solothurn), private
-4.4.1
-Bildungsinstitutionen und Privatpersonen
-Einzelausleihe an Lehrkräfte anderer Kantone (ohne Kanton Solothurn), private
-4.4.2
-Bildungsinstitutionen und Privatpersonen, pro Medium
-4.4.3 Mahnungen
-4.4.4 Externe Beratungen, Kurse und Projektbegleitungen
-4.4.5 Abgabe von Geräten und Apparaten der Medienwerkstatt
-4.4.6 Benützung von Arbeitsplätzen der Medienwerkstatt durch Privatpersonen
-4.4.7 Benützung von Räumlichkeiten und Einrichtungen
+Aufgehoben.
 5.
 Amt für Kultur
 Abtretungen von Reprographierechten für nicht wissenschaftliche Zwecke pro
 5.1
 Aufnahme
-Inanspruchnahme der Dokumentationsstelle für nicht wissenschaftliche Zwecke pro
+Inanspruchnahme der Dokumentationsstelle für nicht wissenschaftliche Zwecke
 5.2
-Std.
+pro Std.
 5.3
 Mahnungen und Rückrufe ab 2. Mal
 Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilligungen in den
 5.4
 Bereichen Archäologie oder Denkmalpflege
+Aufwändige Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilli5.5
+gungen in den Bereichen Archäologie oder Denkmalpflege (mehr als ½ Arbeitstag)
 
 150
 250
 150
 20 bis 50
 
-75
-100
-100
-100
-100
-100
-100
-75
-75
-600
-100
-30
-50
-200
-
-100
-6 bis 15
-10 bis 50
-Nach Zeitaufwand
-Nach Mietvertrag
-Nach Mietvertrag
-Nach Mietvertrag
-
 150
 80
 40
 100 bis 500
-
-3
-
-154.21-A7
-Taxpunkte
-
-5.5
-
-Aufwändige Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilligungen in den Bereichen Archäologie oder Denkmalpflege (mehr als ½ Arbeitstag)
-
 500 bis 2000
 
 1

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2018-01-29"
-source: "https://www.lexfind.ch/tolv/125135/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/125144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 29.01.2018)
+du 22.02.1995 (état au 01.02.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -2537,6 +2537,7 @@ Décision
 08.02.2017
 15.02.2017
 20.09.2017
+20.09.2017
 13.12.2017
 17.01.2018
 
@@ -2552,8 +2553,8 @@ Entrée en vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2572,6 +2573,7 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.02.2018
 01.01.2018
 01.01.2018
 29.01.2018
@@ -2612,10 +2614,12 @@ Annexe 04A
 Annexe 07
 Annexe 09
 Annexe 10
+Annexe 07
 Annexe 05A
 Annexe 03
 Annexe 03
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2680,6 +2684,7 @@ Contenu modifié
 17-006
 17-006
 17-011
+17-044
 17-046
 17-071
 18-010
@@ -3359,9 +3364,9 @@ Entrée en vigueur
 01.01.2000
 01.08.2000
 01.01.2001
-01.08.2001
-01.01.2001
 01.01.2002
+01.01.2001
+01.08.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3378,8 +3383,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2014
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.1996
@@ -4014,7 +4019,7 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
+Annexe 07
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4059,6 +4064,7 @@ Annexe 08
 21.05.2014
 26.10.2016
 08.02.2017
+20.09.2017
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4066,7 +4072,6 @@ Annexe 08
 17.03.2004
 20.10.2004
 26.01.2005
-24.08.2005
 
 Entrée en vigueur
 01.05.2014
@@ -4105,6 +4110,7 @@ Entrée en vigueur
 01.08.2014
 01.01.2017
 01.04.2017
+01.02.2018
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4112,7 +4118,6 @@ Entrée en vigueur
 01.07.2004
 01.01.2005
 01.04.2005
-01.11.2005
 
 Modification
 
@@ -4199,6 +4204,7 @@ Contenu modifié
 14-52
 16-069
 17-006
+17-044
 97-75
 98-7
 98-45
@@ -4206,7 +4212,6 @@ Contenu modifié
 04-24
 04-86
 05-11
-05-104
 
 33
 
@@ -4236,6 +4241,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4250,6 +4256,7 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+24.08.2005
 26.10.2005
 16.08.2006
 20.06.2007
@@ -4285,6 +4292,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.11.2005
 01.01.2006
 01.11.2006
 01.09.2007
@@ -4343,6 +4351,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4357,6 +4366,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+05-104
 05-129
 06-91
 07-75
@@ -8435,7 +8445,7 @@ selon le temps requis
 154.21-A7
 
 Annexe 7: Emoluments de la Direction de l'instruction publique
-(état au 01.04.2017)
+(état au 01.02.2018)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -8542,31 +8552,16 @@ Points
 3.9.1
 3.9.2
 3.10
+
 3.11
 4.
+5.
+5.1
+5.2
+5.3
+5.4
 
-4.1
-4.1.1
-4.1.2
-4.1.3
-4.1.4
-4.1.5
-4.1.6
-4.1.7
-4.1.8
-4.1.9
-4.2
-4.2.1
-4.2.2
-4.3
-4.3.1
-4.3.2
-4.3.3
-4.4
-4.4.1
-
-4.4.2
-4.4.3
+5.5
 
 Filières de formation professionnelle supérieure
 Inscription
@@ -8575,100 +8570,30 @@ Passerelle maturité professionnelle – haute école universitaire
 Inscription
 Examen final
 Inscription aux cours préparatoires donnant accès aux filières de hautes
-écoles spécialisées dans les domaines de la technique et des technologies de
-l'information, de l'architecture ainsi que de la construction et de la planification
+écoles spécialisées dans les domaines de la technique et des technologies
+de l'information, de l'architecture ainsi que de la construction et de la planification
 Orientation scolaire et professionnelle; centres d'orientation professionnelle,
 rappels
-Office de l'enseignement supérieur
-Les émoluments indiqués aux chiffres 4.1 et 4.2 comprennent les frais d'établissement des diplômes et des brevets ainsi que des certificats d'équivalence
-ou de reconnaissance.
-Brevet d'enseignant secondaire/enseignante secondaire
-Examens théoriques pour l'obtention du brevet d'enseignement secondaire,
-par branche
-Examens théoriques pour l'obtention d'un complément de brevet
-Examens théoriques pour l'obtention d'un brevet de branche
-Examens théoriques pour l'obtention d'un certificat de branche
-Examens en sciences de l'éducation et examens pratiques pour le brevet
-d'enseignement secondaire
-Examens en sciences de l'éducation et examens pratiques pour l'obtention
-d'un brevet de branche
-Répétition, par branche
-Examen propédeutique
-Leçon probatoire
-Diplôme d'enseignement des sciences économiques et du droit
-Examen final
-Répétition d'une branche d'examen
-Formation continue des enseignants et des enseignantes
-Frais d'annulation après inscription à un cours
-Frais d'annulation après confirmation de l'inscription
-Non fréquentation d'un cours sans notification écrite préalable
-Centre media Schulwarte Berne
-Abonnement mensuel pour les enseignants et enseignantes d'autres cantons
-(sauf canton de Soleure), les institutions de formation privées et les particuliers
-Taxes appliquées aux enseignants et enseignantes d'autres cantons (sauf
-canton de Soleure), aux institutions de formation privées et aux particuliers
-par article emprunté
-Rappels
-
-4.4.4 Conseils externes, cours et suivi de projets
-4.4.5 Location d'appareils de l'atelier médias
-4.4.6 Utilisation des postes de travail de l'atelier médias par des particuliers
+Abrogé.
+Office de la culture
+Cession de droits de reproduction à des fins non scientifiques, par photo
+Consultation du service de documentation à des fins non scientifiques (tarif
+horaire)
+e
+Sommations et rappels à partir de la 2 fois
+Traitement des demandes préalables, rapports techniques, rapports officiels, autorisations dans les domaines de l’archéologie et de la conservation
+des monuments historiques
+Traitement des demandes préalables, rapports techniques, rapports officiels, autorisations dans les domaines de l’archéologie et de la conservation
+des monuments historiques lorsqu’ils nécessitent un investissement important (plus d’une demi-journée de travail)
 
 150
 300
 150
 250
 150
+
 20 à 50
 
-75
-100
-100
-100
-100
-100
-100
-75
-75
-600
-100
-30
-50
-200
-
-100
-
-de 6 à 15
-de 10 à 50
-en fonction du temps
-requis
-selon contrat de location
-selon contrat de location
-
-3
-4.4.7 Utilisation des locaux et des équipements
-5.
-Office de la culture
-5.1
-Cession de droits de reproduction à des fins non scientifiques, par photo
-Consultation du service de documentation à des fins non scientifiques (tarif
-5.2
-horaire)
-5.3
-Sommations et rappels à partir de la 2e fois
-Traitement des demandes préalables, rapports techniques, rapports officiels,
-5.4
-autorisations dans les domaines de l’archéologie et de la conservation des
-monuments historiques
-Traitement des demandes préalables, rapports techniques, rapports officiels,
-autorisations dans les domaines de l’archéologie et de la conservation des
-5.5
-monuments historiques lorsqu’ils nécessitent un investissement important
-(plus d’une demi-journée de travail)
-
-154.21-A7
-Points
-selon contrat de location
 150
 80
 40
