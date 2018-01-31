@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.711"
 title: "Direktionsverordnung über die Verwaltung und Archivierung der Unterlagen von öffentlich-rechtlichen Körperschaften nach Gemeindegesetz und deren Anstalten"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/133749/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/133751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23860"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Verwaltung und Archivierung der Unterlagen von öffentlichrechtlichen Körperschaften nach Gemeindegesetz und deren Anstalten
 (ArchDV Gemeinden)
-vom 20.10.2014 (Stand 01.07.2016)
+vom 20.10.2014 (Stand 01.02.2018)
 
 Die Justiz-, Gemeinde- und Kirchendirektion des Kantons Bern,
 gestützt auf Artikel 11 Absatz 1 Buchstabe b und Absatz 2 des Gesetzes vom
@@ -690,6 +690,8 @@ Beschluss
 08.06.2016
 08.06.2016
 08.06.2016
+22.12.2017
+22.12.2017
 
 Inkrafttreten
 01.01.2015
@@ -710,6 +712,8 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.07.2016
+01.02.2018
+01.02.2018
 
 Element
 Erlass
@@ -730,6 +734,8 @@ Anhang 1
 Anhang 2
 Anhang 3
 Anhang 4
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -750,6 +756,8 @@ Inhalt geändert
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 14-94
@@ -770,6 +778,8 @@ BAG-Fundstelle
 16-040
 16-040
 16-040
+18-006
+18-006
 
 15
 
@@ -792,6 +802,8 @@ Art. 21 Abs. 2
 Art. 22 Abs. 1
 Art. 26 Abs. 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 3
 Anhang 4
@@ -812,7 +824,9 @@ Beschluss
 08.06.2016
 08.06.2016
 08.06.2016
+22.12.2017
 08.06.2016
+22.12.2017
 08.06.2016
 08.06.2016
 
@@ -832,7 +846,9 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.07.2016
+01.02.2018
 01.07.2016
+01.02.2018
 01.07.2016
 01.07.2016
 
@@ -852,7 +868,9 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 eingefügt
+Inhalt geändert
 eingefügt
 eingefügt
 
@@ -872,7 +890,9 @@ BAG-Fundstelle
 16-040
 16-040
 16-040
+18-006
 16-040
+18-006
 16-040
 16-040
 
@@ -881,7 +901,7 @@ BAG-Fundstelle
 170.711-A1
 
 Anhang 1 zu Artikel 6 Absatz 1
-(Stand 01.07.2016)
+(Stand 01.02.2018)
 
 Mindestaufbewahrungsfristen für die Einwohnergemeinden,
 gemischten Gemeinden, Gemeindeverbände, Unterabteilungen,
@@ -973,7 +993,8 @@ mit Zusatz oder
 Anonymisierung
 auf Gesuch hin)
 
-laufendes Register
+laufendes
+Register
 
 Gemeindegesetz vom 16. März 1998 (GG); BSG 170.11.
 Gemeindeverordnung vom 16. Dezember 1998 (GV); BSG 170.111.
@@ -993,23 +1014,11 @@ Abstimmungen und Wahlen
 
 2.1
 
-Abstimmungs- und Wahl- dauernd
-protokolle von kommunalen Abstimmungen und
-Wahlen
+Abstimmungs- und
+Wahlprotokolle von
+kommunalen Abstimmungen und Wahlen
 Übriges Stimmmaterial
-bis zur amtlichen
-von kommunalen AbFeststellung des
-stimmungen und Wahlen Ergebnisses
-(Art. 18 der Verordnung über die politischen Rechte, PRV) 1
-Stimmmaterial von eidbis zur Information
-genössischen und kanto- der Staatskanzlei
-nalen Abstimmungen und (nach der amtlichen
-Wahlen (Wahl- und
-Feststellung der
-Stimmzettel sowie
-Ergebnisse gemäss
-Stimmrechtsausweise)
-Art. 18 Abs. 3 PRV)
+von kommunalen Abstimmungen und Wahlen
 
 2.2
 
@@ -1021,19 +1030,39 @@ Art. 18 Abs. 3 PRV)
 
 1
 
+Stimmmaterial von
+eidgenössischen und
+kantonalen Abstimmungen und Wahlen (Wahlund Stimmzettel sowie
+Stimmrechtsausweise)
 Das gilt auch für Stimmzettel der Nationalratswahlen
-Ergebnisprotokolle Nr. 1 bis zur Information
+Ergebnisprotokolle Nr. 1
 und Nr. 2 (telefonische
-der Staatskanzlei
-Meldung und Gemeinde- (nach der amtlichen
-protokoll) für eidgenössi- Feststellung der
-sche und kantonale
-Ergebnisse)
-Abstimmungen und Wahlen
+Meldung und Gemeindeprotokoll) für eidgenössische und kantonale
+Abstimmungen und
+Wahlen
 
 Schriftstück über die
 genaue Zahl der Stimmberechtigten bei eidgenössischen und kantonalen Abstimmungen und
 Wahlen (Stimmregisterabschluss)
+
+dauernd
+
+bis zur amtlichen
+Feststellung des
+Ergebnisses
+(Art. 18 der Verordnung über die politischen Rechte, PRV) 1
+bis zur Information
+der Staatskanzlei
+(nach der amtlichen
+Feststellung der
+Ergebnisse gemäss
+Art. 18 Abs. 3 PRV)
+
+bis zur Information
+der Staatskanzlei
+(nach der amtlichen
+Feststellung der
+Ergebnisse)
 
 bis zur Information
 der Staatskanzlei
@@ -1061,13 +1090,14 @@ Art. 21 Abs. 2 - 5
 Ergebnisprotokolle müssen nach
 der amtlichen
 Feststellung der
-Ergebnisse vernichtet werden,
-wenn sie Teilergebnisse (ohne
-E-Voting) beinhalten. Soweit die
-Protokolle Gesamtergebnisse
-enthalten, kann
-sie die Gemeinde
-weiter aufbewahren.
+Ergebnisse
+vernichtet werden, wenn sie
+Teilergebnisse
+(ohne E-Voting)
+beinhalten.
+Soweit die Protokolle Gesamtergebnisse enthalten, kann sie die
+Gemeinde weiter
+aufbewahren.
 Vernichtung nach nicht archivwürdig
 Art. 21 Abs. 2 - 5
 
@@ -1105,19 +1135,24 @@ Bürgerregister, die Daten dauernd
 ab 31. Dezember 1928
 enthalten
 (Ablieferung an das
-Zivilstandsamt ist möglich; für diesen Fall: Aufbewahrung des Übergabeprotokolls)
+Zivilstandsamt ist möglich; für diesen Fall:
+Aufbewahrung des
+Übergabeprotokolls)
 
 dauernd
 
 3.2
 
-Einbürgerungsakten
+Einbürgerungsakten von
+Gesuchen, die vor dem
+1. Januar 2018 eingereicht wurden
 
 3.3
 
 Einwohnerregister und
 Fremdenkontrollen (z. B.
-Kartenregister oder Ausdruck aus der elektronischen Einwohnerkontrolle)
+Kartenregister oder
+Ausdruck aus der elektronischen Einwohnerkontrolle)
 
 50 Jahre
 (Art. 19 Abs. 2 der
@@ -1189,21 +1224,20 @@ Mindestaufbewahrungsfrist
 Unterlagen aus bis am
 31. Dezember 2012
 abgeschlossenen Vormundschaftskontrollen
+
+30 Jahre
+
 Pflegekinderkontrollen,
 vormundschaftliche
 Wertschriftenkontrollen
 Unterlagen aus bis am
+dauernd
 31. Dezember 2012
 abgeschlossenen Kindesschutzmassnahmen
-Unterhaltsverträge, Unterlagen betr. elterliche
+Unterhaltsverträge,
+30 Jahre
+Unterlagen betr. elterliche
 Sorge
-
-30 Jahre
-
-dauernd
-
-30 Jahre
-
 Adoptionsakten
 dauernd
 Vaterschaftsakten, soweit dauernd
@@ -1249,11 +1283,13 @@ Beistandschafts- und ab Erlöschen
 schafts-, BeiratschaftsBeiratschaftsunterla- der Massnahme Art. 21 Abs. 2 - 5 Beiratschaft nach
 rechnungen, Berichte,
 gen: 30 Jahre
-altem Recht: teilKorrespondenzen, Proweise archivwürdig
-zess- und andere Akten
+altem Recht:
+Korrespondenzen, Proteilweise archivzess- und andere Akten
+würdig
 betr. Vormund-, Beistandund Beiratschaften
 (Vorbehalten bleiben
-Rechnungsbelege; Aufbewahrung nach Ziffer
+Rechnungsbelege;
+Aufbewahrung nach Ziffer
 12.2)
 
 4.2
@@ -1280,9 +1316,10 @@ Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
 
 archivwürdig
 archivwürdig
-nicht mehr benötigte Personendaten von Dritten:
-vernichten nach
-Art. 21 Abs. 2 - 5
+nicht mehr
+benötigte Personendaten von
+Dritten: vernichten nach Art. 21
+Abs. 2 - 5
 ab Abschluss
 Vernichtung nach nicht archivwürdig
 des betreffenden Art. 21 Abs. 2 - 5
@@ -1466,7 +1503,8 @@ schen Erstinformation
 gemäss Art. 5 des Integrationsgesetzes [IntG] 1,
 Dokumentation betr.
 Weiterleitung an die
-Ansprechstellen für Integration)
+Ansprechstellen für
+Integration)
 Bei den Ansprechstellen
 für Integration: Unterlagen aus Integrationsbegleitungen gemäss Art. 7
 ff. IntG)
@@ -1481,7 +1519,8 @@ Vorfälle, Handlungen
 FILAG) 3
 usw., soweit diese keiner
 andern Stelle weitergeleitet wurden, wie an z. B.
-Kindes- und Erwachsenenschutzbehörde, Disziplinarbehörden der
+Kindes- und Erwachsenenschutzbehörde,
+Disziplinarbehörden der
 Schule, Erziehungsberatung, Jugendgericht,
 kantonale Sozialamt
 Abteilung Familie)
@@ -1536,7 +1575,8 @@ Unterlagen aus den
 Kindertagesstätten
 (Art. 32 Abs. 2 und 3
 FILAG)
-(Unterlagen für Tarifberechnungen für die subventionierten Plätze,
+(Unterlagen für Tarifberechnungen für die
+subventionierten Plätze,
 Anmeldedossiers usw.)
 Unterlagen von Tagesel- 5 Jahre
 (Art. 32 Abs. 2 und 3
@@ -1752,7 +1792,8 @@ zialarbeit (dokumentierte
 Vorfälle, Handlungen
 usw., soweit diese keiner
 andern Stelle weitergeleitet wurden, wie an z. B.
-Kindes- und Erwachsenenschutzbehörde, Disziplinarbehörden der
+Kindes- und Erwachsenenschutzbehörde,
+Disziplinarbehörden der
 Schule, Erziehungsberatung, Jugendgericht)
 Unterlagen aus den
 5 Jahre
@@ -1768,20 +1809,24 @@ Polizeiwesen
 
 9.1
 
-Berichte und Personen- 5 Jahre
-daten, soweit nicht nachfolgend separat geregelt
+Berichte und Personendaten, soweit nicht
+nachfolgend separat
+geregelt
 Aufträge polizeiliche
-5 Jahre
 Vorführung
 Bussenverfügungen
-5 Jahre
 
 9.2
 9.3
 
 1
 
+5 Jahre
+
 ab Eintrag
+
+5 Jahre
+5 Jahre
 
 ab Erlass
 
@@ -1799,6 +1844,7 @@ Art. 21 Abs. 2 - 5
 
 Vernichtung nach nicht archivwürdig
 Art. 21 Abs. 2 - 5
+
 Vernichtung nach nicht archivwürdig
 Art. 21 Abs. 2 - 5
 Vernichtung nach nicht archivwürdig
@@ -1875,8 +1921,10 @@ Bestattungskontrollen
 
 50 Jahre
 
-ab letztem Eintrag
-ab letztem Eintrag
+ab letztem
+Eintrag
+ab letztem
+Eintrag
 
 9.8
 
@@ -1946,15 +1994,15 @@ ausserordentliche Gemeindesteuern
 11.4
 
 10 Jahre
-(sofern die a.o. Gemeindesteuern über
-ein gemeindeeigenes
-Fakturierungssystem
-erhoben werden)
+(sofern die a.o.
+Gemeindesteuern
+über ein gemeindeeigenes Fakturierungssystem erhoben
+werden)
 10 Jahre
-(sofern die a.o. Gemeindesteuern über
-ein gemeindeeigenes
-Fakturierungssystem
-erhoben werden)
+(sofern die a.o.
+Gemeindesteuern
+über ein gemeindeeigenes Fakturierungssystem erhoben
+werden)
 10 Jahre
 
 Persönliche Meldungen
@@ -1983,7 +2031,8 @@ Art. 21 Abs. 2 - 5
 Vernichtung nach nicht archivwürdig
 Art. 21 Abs. 2 - 5
 
-ab letztem Eintrag
+ab letztem
+Eintrag
 
 Vernichtung nach nicht archivwürdig
 Art. 21 Abs. 2 - 5
@@ -2000,8 +2049,10 @@ Finanzverwaltung
 Originale von eingebun- dauernd
 denen Jahresrechnungen
 mit allen Bestandteilen
-gemäss Art. 30 der Direktionsverordnung über den
-Finanzhaushalt der Gemeinden, FHDV 1
+gemäss Art. 30 der
+Direktionsverordnung
+über den Finanzhaushalt
+der Gemeinden, FHDV 1
 Buchhaltungsunterlagen 10 Jahre
 Rechnungsbelege
 Kontenblätter
@@ -2039,19 +2090,21 @@ Mindestaufbewahrungsfrist
 Rechnungsbelege von
 20 Jahre
 mehrwertsteuerpflichtigen (Art. 70 Abs. 3 des
-Geschäften, die im ZuMehrwertsteuergesammenhang mit der
-setzes, MWSTG) 1
+Geschäften, die im
+MehrwertsteuergeZusammenhang mit der setzes, MWSTG) 1
 Berechnung der Einlageentsteuerung und des
 Eigenverbrauchs von
 unbeweglichen Gegenständigen benötigt werden (z. B. von unbeweglichen Sachen [Immobilien], subventionierten
 Geschäften oder der
 Parkplatzbewirtschaftung)
 12.4 Allgemeine Rechnungs- 10 Jahre
-prüfungsunterlagen (Bestätigungsbericht des
+prüfungsunterlagen
+(Bestätigungsbericht des
 Rechnungsprüfungsorgans)
 12.5 Korrespondenzen betr.
 10 Jahre
-das Finanz- und Rechnungswesen (z. B. Korrespondenz mit dem
+das Finanz- und Rechnungswesen (z. B.
+Korrespondenz mit dem
 AGR bei fehlendem
 Budget, Mitberichte,
 Mahnwesen, Briefverkehrs betr. Gebühren,
@@ -2164,14 +2217,17 @@ Art. 21 Abs. 2 - 5
 
 Gemeindebetriebe (selbständige Gemeindeunternehmen/Anstalten)
 Vgl. die übrigen
-Rechtlich verselbständig- Vgl. die übrigen Ziffern dieses Anhanges Ziffern dieses
+Rechtlich verselbständig- Vgl. die übrigen
+Ziffern dieses Anhan- Ziffern dieses
 te und mit eigener
+ges
 Anhanges
 Rechtspersönlichkeit
 ausgestattete Gemeindeunternehmen nach Art.
 65 GG sind selber archivpflichtig. Sie haben
 ein zentrales Archiv zu
-führen. Sie wenden Anhang 1 an.
+führen. Sie wenden
+Anhang 1 an.
 Mögliche Aufgabenbereiche in solcher Organisationsform sind z. B.:
 Forstwesen
 Wasserversorgung
@@ -2205,7 +2261,8 @@ Aufgabe muss
 das Archiv der
 Gemeinde zur
 Übernahme
-angeboten werden.
+angeboten
+werden.
 
 14
 
@@ -2220,10 +2277,11 @@ Amtliche Anzeigerakten
 Die Einwohnergemeinden dauernd
 und gemischten Gemein- (Art. 49g Abs. 3 GG)
 den bezeichnen die
-Stellen, welche die amtlichen Teile der von ihnen
-bezeichneten amtlichen
-Anzeiger aufzubewahren
-haben.
+Stellen, welche die
+amtlichen Teile der von
+ihnen bezeichneten
+amtlichen Anzeiger
+aufzubewahren haben.
 
 Beginn
 
@@ -2237,7 +2295,7 @@ Bewertungsempfehlung
 170.711-A2
 
 Anhang 2 zu Artikel 6 Absatz 1
-(Stand 01.07.2016)
+(Stand 01.02.2018)
 
 Mindestaufbewahrungsfristen für die Burgergemeinden und
 burgerlichen Korporationen
@@ -2391,7 +2449,9 @@ dauernd
 
 3.2
 
-Einburgerungsakten
+Einburgerungsakten von
+Gesuchen, die vor dem
+1. Januar 2018 eingereicht wurden
 
 50 Jahre
 (Art. 19 Abs. 2 der
