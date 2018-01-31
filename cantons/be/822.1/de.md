@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "822.1"
 title: "Gesetz über die Abfälle"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/104515/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/104522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20048"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Abfälle (Abfallgesetz, AbfG)
-vom 18.06.2003 (Stand 01.01.2018)
+vom 18.06.2003 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 36 Absatz 2 der Kantonsverfassung 1), gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz
@@ -376,7 +376,7 @@ Die Sicherheitsleistung darf die voraussichtlichen Entsorgungskosten nicht
 Art. 25
 Abfallabgabe
 1
-Die Betreiberinnen und Betreiber von Anlagen zur Behandlung von Siedlungsabfällen und von Deponien des Typs E bezahlen dem Kanton eine Abfallabgabe. *
+Die Betreiberinnen und Betreiber von Anlagen zur Behandlung von Siedlungsabfällen und von Deponien der Typen D und E bezahlen dem Kanton eine Abfallabgabe. *
 
 1)
 
@@ -935,27 +935,32 @@ Beschluss
 22.03.2017
 22.03.2017
 22.03.2017
+19.01.2018
 
 822.1
 Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.02.2018
 
 Element
 Art. 36 Abs. 1, c
 Art. 36 Abs. 2
 Art. 37 Abs. 1, a1
+Art. 25 Abs. 1
 
 Änderung
 geändert
 geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 17-049
 17-049
 17-049
+18-008
 
 822.1
 
@@ -992,6 +997,7 @@ Art. 23 Abs. 1
 Art. 23a
 Art. 23b
 Art. 25 Abs. 1
+Art. 25 Abs. 1
 Art. 25 Abs. 2
 Art. 25 Abs. 2
 Art. 25 Abs. 3
@@ -1004,7 +1010,6 @@ Art. 27 Abs. 1, e
 Art. 27 Abs. 1, f
 Art. 29 Abs. 2, d
 Art. 30 Abs. 2, a
-Art. 35 Abs. 2, a
 
 Beschluss
 18.06.2003
@@ -1036,6 +1041,7 @@ Beschluss
 22.03.2017
 22.03.2017
 22.03.2017
+19.01.2018
 03.09.2007
 22.03.2017
 22.03.2017
@@ -1048,7 +1054,6 @@ Beschluss
 22.03.2017
 22.03.2017
 03.09.2007
-22.03.2017
 
 Inkrafttreten
 01.06.2004
@@ -1080,6 +1085,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.02.2018
 01.07.2008
 01.01.2018
 01.01.2018
@@ -1092,7 +1098,6 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.07.2008
-01.01.2018
 
 Änderung
 Erstfassung
@@ -1128,13 +1133,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 
@@ -1168,6 +1173,7 @@ BAG-Fundstelle
 17-049
 17-049
 17-049
+18-008
 08-50
 17-049
 17-049
@@ -1180,10 +1186,10 @@ BAG-Fundstelle
 17-049
 17-049
 08-50
-17-049
 
 17
 Element
+Art. 35 Abs. 2, a
 Art. 36 Abs. 1, c
 Art. 36 Abs. 2
 Art. 37 Abs. 1, a1
@@ -1193,8 +1199,10 @@ Beschluss
 22.03.2017
 22.03.2017
 22.03.2017
+22.03.2017
 
 Inkrafttreten
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1202,9 +1210,11 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
+17-049
 17-049
 17-049
 17-049
