@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/314"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire de carburants et combustibles liquides"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-314-20170601-fr-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-314-20180201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et combustibles liquides
 
 531.215.41
 
-du 10 mai 2017 (Etat le 1er juin 2017)
+du 10 mai 2017 (Etat le 1er février 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 7, al. 1, 8, al. 2, 57, al. 1, et 60, al. 2, de la loi du 17 juin 2016
@@ -211,16 +211,24 @@ annexe 3 ch. 3]
 
 Approvisionnement économique
 
-Annexe
+Annexe3
 (art. 1 et 5, let. a)
 
-Produits pétroliers
+Carburants et combustibles liquides
 1
 
-Types de produits pétroliers soumis au stockage obligatoire
+Carburants et combustibles liquides soumis au stockage
+obligatoire
 
-Numéro du tarif douanier3
+Numéro du tarif douanier4
 
+2207.
+
+ex
+ex
+
+1000
+2000
 2707.
 
 1010
@@ -242,11 +250,62 @@ ex
 9190
 9990
 2709.
+2710.
+
+3
+4
+
+4
 
 0010
 0090
 
-2710.
+Désignation de la marchandise
+
+Alcool éthylique, non dénaturé, avec une teneur en alcool de 80 % ou
+plus de son volume; alcool éthylique et eau-de-vie, dénaturés, quelle
+que soit leur teneur en alcool:
+– destinés à servir de carburant:
+– – bioéthanol
+– – bioéthanol
+Huiles et autres produits provenant de la distillation des goudrons
+de houille à haute température; produits analogues dans lesquels
+les constituants aromatiques pèsent plus que les non aromatiques:
+– destinés à servir de carburant:
+– – benzol (benzène)
+– – toluol (toluène)
+– – xylol (xylènes)
+– – naphtalène
+– – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou
+plus de leur volume (pertes inclues) à 250 °C, d’après la méthode
+ASTM D 86
+– – huiles de créosote
+– – autres
+– pour le chauffage:
+– – naphtalène
+– – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou
+plus de leur volume (pertes inclues) à 250 °C, d’après la méthode
+ASTM D 86
+– – huiles de créosote
+– – autres
+Huiles brutes de pétrole brut ou de minéraux bitumineux:
+– destinées à servir de carburant
+– autres
+Huiles de pétrole ou de minéraux bitumineux, autres que les huiles
+brutes; préparations non dénommées ni comprises ailleurs, contenant
+en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux,
+ces huiles constituant l’élément de base; déchets d’huile:
+– huiles de pétrole ou de minéraux bitumineux (autres que les huiles
+brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux, ces huiles constituant l’élément de base, autres que celles
+contenant du biodiesel et autres que les déchets d’huiles:
+
+Mise à jour selon le ch. I de l’O du DEFR du 13 nov. 2017, en vigueur depuis le
+1er fév. 2018 (RO 2018 7).
+RS 632.10, annexe
+
+Stockage obligatoire de carburants et combustibles liquides. O
+
+Numéro du tarif douanier
 
 1211
 1212
@@ -255,60 +314,6 @@ ex
 
 1291
 1292
-
-3
-
-4
-
-RS 632.10, annexe
-
-Désignation de la marchandise
-
-Huiles et autres produits provenant de la distillation des goudrons
-de houille à haute température; produits analogues dans lesquels les
-constituants aromatiques pèsent plus que les non aromatiques:
-– destinés à être utilisés comme carburant:
-– – benzol (benzène)
-– – toluol (toluène)
-– – xylol (xylènes)
-– – naphtalène
-– – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou
-plus de leur volume (pertes inclues) à 250 °C d’après la méthode
-ASTM D 86
-– – huiles de créosote
-– – autres
-– pour le chauffage:
-– – naphtalène
-– – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou
-plus de leur volume (pertes inclues) à 250 °C d’après la méthode
-ASTM D 86
-– – huiles de créosote
-– – autres
-Huiles brutes de pétrole ou de minéraux bitumineux:
-– destinées à être utilisées comme carburant:
-– autres
-Huiles de pétrole ou de minéraux bitumineux, autres que les huiles
-brutes; préparations non dénommées ni comprises ailleurs, contenant
-en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux,
-ces huiles constituant l’élément de base; déchets d’huile:
-– huiles de pétrole ou de minéraux bitumineux (autres que les huiles
-brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux
-bitumineux, ces huiles constituant l’élément de base, autres que
-celles contenant du biodiesel et autres que les déchets d’huiles:
-– – huiles légères et préparations:
-– – – destinées à être utilisées comme carburant:
-– – – – essence et ses fractions
-– – – – white spirit
-– – – – autres
-– – – destinées à d’autres usages:
-– – – – essence et ses fractions, pour la production de gaz et la
-transformation pétrochimique ainsi que pour le chauffage industriel
-– – – – white spirit
-
-Stockage obligatoire de carburants et combustibles liquides. O
-
-Numéro du tarif douanier
-
 1911
 1912
 1919
@@ -320,7 +325,6 @@ ex
 
 2010
 2090
-2901. 2902
 2901.
 1091
 2421
@@ -343,39 +347,44 @@ ex
 1210
 1410
 1610
-1920
-2210
-2910
 
 531.215.41
 
 Désignation de la marchandise
 
+– – huiles légères et préparations:
+– – – destinées à servir de carburant:
+– – – – essence et ses fractions
+– – – – white spirit
+– – – – autres
+– – – destinées à d’autres usages:
+– – – – essence et ses fractions, pour la production de gaz et la
+transformation pétrochimique ainsi que pour le chauffage industriel
+– – – – white spirit
 – – autres:
-– – – destinées à être utilisées comme carburant:
+– – – destinées à servir de carburant:
 – – – – pétrole
 – – – – diesel
 – – – – autres
 – – – destinées à d’autres usages:
 – – – – pétrole
-– – – – huiles de chauffage (mazout):
-– – – – gas-oil pour le lavage de gaz bruts; spikes de gas-oil
+– – – – huiles de chauffage (mazout)
+– – – – gas-oil pour laver des gaz bruts; spikes de gas-oil
 – huiles de pétrole ou de minéraux bitumineux (autres que les huiles
 brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux
 bitumineux et dont ces huiles constituent l’élément de base, contenant du biodiesel, autres que les déchets d’huiles:
-– – destinées à être utilisées comme carburant:
+– – destinées à servir de carburants
 – – destinées à d’autres usages
-Hydrocarbures et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
 Hydrocarbures acycliques:
-– destinés à être utilisés comme carburant:
+– destinés à servir de carburant:
 – – saturés:
 – – – autres qu’à l’état gazeux
 – – non saturés:
 – – – isoprène
 – – – autres qu’à l’état gazeux
 Hydrocarbures cycliques:
-– destinés à être utilisés comme carburant:
-– – cyclohexane, cyclanique, cyclénique ou cycloterpénique
+– destinés à servir de carburant:
+– – cyclohexane
 – – autres hydrocarbures cyclaniques, cycléniques ou cycloterpéniques
 – – benzol (benzène)
 – – toluol (toluène)
@@ -388,17 +397,13 @@ Hydrocarbures cycliques:
 – – autres
 Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou
 nitrosés:
-– destinés à être utilisés comme carburant:
+– destinés à servir de carburant:
 – – monoalcools saturés:
 – – – méthanol (alcool méthylique)
 – – – propane-1-ol (alcool propylique) et propane-2-ol (alcool
 isopropylique)
-– – autres butanols:
+– – – autres butanols
 – – – octanol (alcool octylique) et ses isomères
-– – autres
-– – monoalcools non saturés:
-– – – alcools terpéniques acycliques
-– – – autres
 
 5
 
@@ -406,6 +411,9 @@ isopropylique)
 
 Numéro du tarif douanier
 
+1920
+2210
+2910
 2909.
 
 1910
@@ -431,55 +439,65 @@ ex
 0010
 3824.
 
-9030
+9920
 3826.
 0010
 0090
 
-2
+6
 
 Approvisionnement économique
 
 Désignation de la marchandise
 
+– – – autres
+– – monoalcools non saturés:
+– – – alcools terpéniques acycliques
+– – – autres
 Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols,
 peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones
 (de constitution chimique définie ou non), et leurs dérivés halogénés,
 nitrés ou nitrosés:
-– destinés à être utilisés comme carburant:
-– – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés ou
-nitrosés, autres que l’éther diéthylique
+– destinés à servir de carburant:
+– – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés
+ou nitrosés, autres que l’éther diéthylique
 – – éthers cyclaniques, cycléniques, cycloterpéniques et leurs dérivés
 halogénés, sulfonés, nitrés ou nitrosés
-– – éthers internes aromatiques et leurs dérivés halogénés, sulfonés,
-nitrés ou nitrosés
+– – éthers aromatiques et leurs dérivés halogénés, sulfonés, nitrés
+ou nitrosés
 – – éthers monobutyliques de l’éthylène glycol ou du diéthylène
 glycol
-– – autres éthers monoalkyliques de l’éthylène glycol ou du diéthylène glycol
+– – autres éthers monoalkyliques de l’éthylène glycol ou du diéthylène glycol:
 – – autres
 – – éthers-phénols, éthers-alcools, phénols et leurs dérivés halogénés,
-sulfonés, nitrés ou nitrosés
-– – peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones, et
-leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
-Huiles de goudron de bois
+sulfonés, nitrés ou nitrosés:
+– – peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones,
+et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
+Huiles de goudron de bois:
 – pour le chauffage
 Préparations antidétonantes, inhibiteurs d’oxydation, additifs peptisants, améliorants de viscosité, additifs anticorrosifs et autres additifs
 préparés, pour huiles minérales (essence comprise) ou pour autres
 liquides utilisés aux mêmes fins que les huiles minérales:
-– destinés à être utilisés comme carburant
+– destinés à servir de carburant:
 Solvants et diluants organiques composites, non dénommés ni compris
 ailleurs; préparations conçues pour enlever les peintures ou les vernis:
-– destinés à être utilisés comme carburant
+– destinés à servir de carburant:
 Alkylbenzènes en mélanges et alkylnaphtalènes en mélanges, autres
 que ceux des nos 2707 ou 2902:
-– destinés à être utilisés comme carburant
+– destinés à servir de carburant:
 Liants préparés pour moules ou noyaux de fonderie; produits chimiques et préparations des industries chimiques ou des industries
 connexes (y compris celles consistant en mélanges de produits naturels), non dénommés ni compris ailleurs; déchets de l’industrie chimique ou des industries connexes, non dénommés ni compris ailleurs:
-– produits destinés à être utilisés comme carburant
+– produits destinés à servir de carburant:
 Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni de
 minéraux bitumineux ou en contenant moins de 70 % en poids:
-– destinés à être utilisés comme carburant
+– destinés à servir de carburant
 – autres
+
+531.215.41
+
+Stockage obligatoire de carburants et combustibles liquides. O
+
+2
 
 Quantité-seuil impliquant l’obligation de contracter
 
@@ -491,4 +509,10 @@ diesel, essence, mazout extra-léger ou kérosène
 
 < 3000 m3
 
-6
+7
+
+531.215.41
+
+8
+
+Approvisionnement économique

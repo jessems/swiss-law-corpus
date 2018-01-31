@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/314"
 title: "Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-314-20170601-it-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-314-20180201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di carburanti e combustibili liquidi
 
 531.215.41
 
-del 10 maggio 2017 (Stato 1° giugno 2017)
+del 10 maggio 2017 (Stato 1° febbraio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 7 capoverso 1, 8 capoverso 2, 57 capoverso 1 e 60 capoverso 2
@@ -217,17 +217,23 @@ all. n. 6, 2006 2995 all. 4 n. II 4, 2011 3331 all. 3 n. 5, 2016 2445 all. 3 n. 
 
 Approvvigionamento economico
 
-Allegato
+Allegato3
 (art. 1 e 5 lett. a)
 
-Oli minerali
+Carburanti e combustibili liquidi
 1
 
-Tipi di oli minerali che sottostanno all’obbligo di costituire
-scorte
+Carburanti e combustibili liquidi che sottostanno all’obbligo
+di costituire scorte obbligatorie
 
-Voce di tariffa doganale3
+Voce di tariffa doganale4
 
+2207.
+ex
+ex
+
+1000
+2000
 2707.
 
 1010
@@ -249,41 +255,38 @@ ex
 9190
 9990
 2709.
+2710.
+
+3
+4
+
+4
 
 0010
 0090
 
-2710.
-
-1211
-1212
-1219
-ex
-
-1291
-1292
-
-3
-
-4
-
 Designazione della merce
 
+Alcole etilico non denaturato con titolo alcolometrico volumico di
+80 % vol o più; alcole etilico e acquaviti, denaturati, di qualsiasi titolo:
+– destinati a essere utilizzati come carburante:
+– – bioetanolo
+– – bioetanolo
 Oli ed altri prodotti provenienti dalla distillazione dei catrami di
-carbon fossile ottenuti ad alta temperatura; prodotti analoghi nei quali
-i costituenti aromatici predominano in peso rispetto ai costituenti non
+carbon fossile ottenuti ad alta temperatura; prodotti analoghi nei quali i
+costituenti aromatici predominano in peso rispetto ai costituenti non
 aromatici:
 – destinati a essere utilizzati come carburante:
 – – benzolo
 – – toluolo
 – – xilolo
 – – naftalene
-– – altre miscele d’idrocarburi aromatici nei quali 65 per cento o più
-del loro volume (comprese le perdite) distilla a 250 °C, secondo
-il metodo ASTM D 86
+– – altre miscele d’idrocarburi aromatici nei quali 65 % o più del loro
+volume (comprese le perdite) distilla a 250 °C, secondo il metodo
+ASTM D 86
 – – oli di creosoto
 – – altri
-– per il riscaldamento:
+– zu per il riscaldamento:
 – – naftalene
 – – altre miscele d’idrocarburi aromatici nei quali 65 % o più del loro
 volume (comprese le perdite) distilla a 250 °C, secondo il metodo
@@ -297,26 +300,22 @@ Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi;
 preparazioni non nominate né comprese altrove, contenenti in peso
 70 % o più di oli di petrolio o di minerali bituminosi e delle quali
 questi oli costituiscono l’elemento base; residui di oli:
-– oli di petrolio o di minerali bituminosi diversi dagli oli greggi e
-preparazioni non nominate né comprese altrove, contenenti in peso
-70 % o più di oli di petrolio o di minerali bituminosi e delle quali
-questi oli costituiscono l’elemento base, diversi da quelli contenenti
-biodiesel e diversi dai residui di oli:
-– – oli leggeri e preparazioni:
-– – – destinati a essere utilizzati come carburante:
-– – – – benzina e sue frazioni
-– – – – white Spirit
-– – – – altri
-– – – destinati ad altri usi:
-– – – – benzina e sue frazioni, per la produzione di gas e la trasformazione petrochimica nonché per il riscaldamento industriale
-– – – – white Spirit
 
+Aggiornato dal n. I dell’O del DEFR del 13 nov. 2017, in vigore dal 1° feb. 2018
+(RU 2018 7).
 RS 632.10, allegato
 
 Costituzione di scorte obbligatorie di carburanti e combustibili liquidi. O
 
 Voce di tariffa doganale
 
+1211
+1212
+1219
+ex
+
+1291
+1292
 1911
 1912
 1919
@@ -328,7 +327,6 @@ ex
 
 2010
 2090
-2901. 2902
 2901.
 1091
 2421
@@ -347,20 +345,24 @@ ex
 9010
 2905.
 1110
-1210
-1410
-1610
-1920
-2210
-2910
-2909.
-
-1910
 
 531.215.41
 
 Designazione della merce
 
+– oli di petrolio o di minerali bituminosi diversi dagli oli greggi e
+preparazioni non nominate né comprese altrove, contenenti in peso
+70 % o più di oli di petrolio o di minerali bituminosi e delle quali
+questi oli costituiscono l’elemento base, diversi da quelli contenenti
+biodiesel e diversi dai residui di oli:
+– – oli leggeri e preparazioni:
+– – – destinati a essere utilizzati come carburante:
+– – – – benzina e sue frazioni
+– – – – white spirit
+– – – – altri
+– – – destinati ad altri usi:
+– – – – benzina e sue frazioni, per la produzione di gas e la trasformazione petrochimica nonché per il riscaldamento industriale
+– – – – white spirit
 – – altri:
 – – – destinati a essere utilizzati come carburante:
 – – – – petrolio
@@ -370,14 +372,13 @@ Designazione della merce
 – – – – petrolio
 – – – – oli per il riscaldamento
 – – – – gasolio per la lavatura di gas greggi; «spikes» di gasolio
-– oli di petrolio o di minerali bituminosi (diversi dagli oli greggi) e
+– oli di petrolio o di minerali bituminosi diversi dagli oli greggi e
 preparazioni non nominate né comprese altrove, contenenti in peso
 70 % o più di oli di petrolio o di minerali bituminosi e delle quali
 questi oli costituiscono l’elemento base, contenenti biodiesel, diversi
 dai residui di oli:
 – – destinati a essere utilizzati come carburante
 – – destinati ad altri usi
-Idrocarburi e loro derivati alogenati, solfonati, nitrati o nitrosi
 Idrocarburi aciclici:
 – destinati ad essere utilizzati come carburante:
 – – saturi:
@@ -386,8 +387,8 @@ Idrocarburi aciclici:
 – – – isoprene
 – – – diversi da quelli gassosi
 Idrocarburi ciclici:
-– destinati a essere utilizzati come carburante:
-– – cicloesano, cicloparaffinico, cicloolefinico o cicloterpenico
+– destinati ad essere utilizzati come carburante:
+– – cicloesano
 – – altri idrocarburi cicloparaffinici, cicloolefinici o cicloterpenici
 – – benzolo
 – – toluolo
@@ -399,22 +400,9 @@ Idrocarburi ciclici:
 – – cumene
 – – altri
 Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi:
-– destinati a essere utilizzati come carburante:
+– destinati a essere usati come carburanti:
 – – monoalcoli saturi:
 – – – metanolo (alcole metilico)
-– – – propan-1-olo (alcole propilico) e propan-2-olo (alcole isopropilico)
-– – altri butanoli:
-– – – ottanolo (alcole ottilico) e suoi isomeri
-– – altri
-– – monoalcoli non saturi:
-– – – alcoli terpenici aciclici
-– – – altri
-Eteri, eteri-alcoli, eteri-fenoli, eteri-alcoli-fenoli, perossidi di alcoli,
-perossidi di eteri, perossidi di chetoni (di costituzione chimica definita
-o no) e loro derivati alogenati, solfonati, nitrati o nitrosi:
-– destinati ad essere utilizzati come carburante:
-– – eteri aciclici e loro derivati alogenati, solfonati, nitrati e nitrosi,
-diversi dall’etere dietilico
 
 5
 
@@ -422,6 +410,15 @@ diversi dall’etere dietilico
 
 Voce di tariffa doganale
 
+1210
+1410
+1610
+1920
+2210
+2910
+2909.
+
+1910
 2010
 3010
 4310
@@ -444,22 +441,35 @@ ex
 0010
 3824.
 
-9030
+9920
 3826.
 0010
 0090
 
-2
+6
 
 Approvvigionamento economico
 
 Designazione della merce
 
+– – – propan-1-olo (alcole propilico) e propan-2-olo (alcole isopropilico)
+– – – altri butanoli
+– – – ottanolo (alcole ottilico) e suoi isomeri
+– – – altri
+– – monoalcoli non saturi:
+– – – alcoli terpenici aciclici
+– – – altri
+Eteri, eteri-alcoli, eteri-fenoli, eteri-alcoli-fenoli, perossidi di alcoli,
+perossidi di eteri, perossidi di chetoni (di costituzione chimica definita
+o no) e loro derivati alogenati, solfonati, nitrati o nitrosi:
+– destinati ad essere utilizzati come carburante:
+– – eteri aciclici e loro derivati alogenati, solfonati, nitrati e nitrosi,
+diversi dall’etere dietilico
 – – eteri cicloparaffinici, cicloolefinici, cicloterpenici e loro derivati
 alogenati, solfonati, nitrati o nitrosi
 – – eteri aromatici e loro derivati alogenati, solfonati, nitrati o nitrosi
 – – eteri monobulitici dell’etilenglicole o del dietilenglicole
-– – altri eteri monoalchilici dell’etilenglicole o del dietilenglicole
+– – altri eteri monoalchilici dell’etilenglicole o del dietilenglicole:
 – – altri
 – – eteri-fenoli, eteri-alcoli-fenoli e loro derivati alogenati, solfonati,
 nitrati o nitrosi
@@ -467,9 +477,10 @@ nitrati o nitrosi
 derivati alogenati, solfonati, nitrati o nitrosi
 Catrami di legno, oli di catrame di legno:
 – per il riscaldamento
-Preparazioni antidetonanti, inibitori di ossidazione, additivi peptizzanti, preparazioni per migliorare la viscosità, additivi contro la corrosione
-ed altri additivi preparati, per oli minerali (compresa la benzina) o per
-altri liquidi adoperati per gli stessi scopi degli oli minerali:
+Preparazioni antidetonanti, inibitori di ossidazione, additivi peptizzanti, preparazioni per migliorare la viscosità, additivi contro la
+corrosione ed altri additivi preparati, per oli minerali (compresa la
+benzina) o per altri liquidi adoperati per gli stessi scopi degli oli
+minerali:
 – destinati a essere utilizzati come carburante
 Solventi e diluenti organici compositi, non nominati né compresi
 altrove: preparazioni per togliere pitture e vernici:
@@ -486,6 +497,12 @@ bituminosi o contenenti, in peso, meno del 70 %:
 – destinati a essere utilizzati come carburante
 – altri
 
+Costituzione di scorte obbligatorie di carburanti e combustibili liquidi. O
+
+2
+
+531.215.41
+
 Quantitativi soglia per la conclusione di un contratto
 per la costituzione di scorte obbligatorie
 
@@ -497,4 +514,10 @@ Olio Diesel, benzina, olio per il riscaldamento extra leggero o cherosene
 
 < 3000 m3
 
-6
+7
+
+531.215.41
+
+8
+
+Approvvigionamento economico
