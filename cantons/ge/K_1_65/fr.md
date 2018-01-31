@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65"
 title: "Loi sur les cimetières"
 lang: "fr"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/175108/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/175110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31386"
 format: "pdf"
 ---
@@ -80,8 +80,7 @@ vue de nouvelles inhumations, ne puisse avoir lieu que tous les vingt ans au moi
 3 Le choix de l’emplacement d’un nouveau cimetière est toujours soumis à l’approbation du Conseil d’Etat.
 4 Le Conseil d’Etat peut ordonner la fermeture d’un cimetière dont l’existence est reconnue dangereuse pour la salubrité publique.
 Art. 6 (9) Incinérations(9)
-1 L'incinération ne peut avoir lieu que dans un crématoire officiel.
-2 L'incinération d'un corps exhumé avant l'échéance du délai légal prévu à l'article 4, alinéa 4, ne peut avoir lieu sans l'autorisation du Ministère public.
+L'incinération ne peut avoir lieu que dans un crématoire officiel.
 Art. 7 Cérémonies, offices et discours (9)
 Toute personne, et notamment les ministres des cultes, sont libres de faire, dans l’enceinte des cimetières ou à sa proximité immédiate, lors de l’inhumation d’un corps, les cérémonies,
 offices ou discours qui leur sont demandés par les parents ou amis du défunt dans le cadre des prescriptions légales relatives à l’ordre public.
@@ -89,9 +88,9 @@ Art. 8 Inhumations (9)
 1 Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre régulier et déterminé d’avance, sans aucune distinction de culte ou autre.
 2 Ne sont pas compris dans cette règle :
 a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par l’autorité municipale;
-
 b) les systèmes de sépulture, tels que caveaux, monuments ou tombeaux, (1) qui peuvent être autorisés par le Conseil d’Etat;
 c) les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différent, qui peuvent être autorisés par le Conseil d’Etat, à l’initiative de la commune
+
 concernée, dans un ou plusieurs quartiers réservés aux concessions.(6)
 3 Les cimetières, y compris les quartiers visés à l’alinéa 2, lettre c, sont aménagés sans aucune délimitation particulière entre les différents quartiers qui doivent rester libres d’accès à
 tous les visiteurs et ne comporter aucune construction ou signe distinctif autre que les décorations usuellement admises par l’autorité municipale.(6)
@@ -176,13 +175,15 @@ L sur les cimetières
 
 15.05.2014
 04.11.2016
+03.11.2017
 
 15.05.2014
 01.02.2017
+01.02.2018
 
 Modifications :
 1. n.t. : 8/2b
-Création du RSG
+Création du rs/GE
 2. n.t. : dénomination du département (2)
 3. n. : 4A; n.t. : 4; a. : 7
 4. n. : 3A-3C, 11
@@ -195,3 +196,4 @@ Création du RSG
 n.t. : 3A, 3B, 3C, 6
 10. n.t. : rectification selon 7C/1, B 2 05 (2)
 11. n. : 12; n.t. : 9A
+12. a. : 6/2
