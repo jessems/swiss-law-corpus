@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/56261/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/184649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10588"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Organisation von Regierung und
 Verwaltung
 (Organisationsgesetz, OG)
-vom 13. März 1995 (Stand 1. September 2017)
+vom 13. März 1995 (Stand 1. Februar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994 1, *
@@ -55,7 +55,7 @@ K 1995 739 | G 1995 263
 
 Nr. 20
 
-Der Regierungspräsident oder die Regierungspräsidentin 2 kann weitere Sitzungen anberaumen.
+Der Regierungspräsident oder die Regierungspräsidentin2 kann weitere Sitzungen anberaumen.
 2
 
 § 3
@@ -364,9 +364,10 @@ festlegen und Prioritäten setzen,
 1
 
 Nr. 20
-c.
 
 7
+
+c.
 
 für eine zweckmässige Delegation von Aufgaben, Kompetenzen und Verantwortlichkeiten sorgen,
 d.
@@ -424,7 +425,6 @@ weist der Regierungsrat den einzelnen Departementen und der Staatskanzlei die Au
 
 Die Zuweisung hat so zu erfolgen, dass die Sachzusammenhänge soweit möglich gewahrt bleiben, die Arbeitsabläufe erleichtert und die Aufgaben möglichst gleichmässig
 auf die Departemente verteilt werden.
-
 5
 6
 
@@ -851,8 +851,6 @@ Jede öffentlich-rechtliche Anstalt verfügt über ein strategisches und ein ope
 Das strategische Leitungsorgan nimmt die folgenden Aufgaben wahr:
 a.
 Oberleitung der Anstalt im Rahmen der gesetzlichen Vorgaben und der Eignerstrategie des Regierungsrates,
-b.
-Wahl des operativen Leitungsorgans und dessen Überwachung,
 11
 
 SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -861,8 +859,10 @@ Nr. 20
 
 15
 
+b.
 c.
 
+Wahl des operativen Leitungsorgans und dessen Überwachung,
 Abschluss von Leistungsvereinbarungen nach § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen,
 d.
 Verabschiedung des Geschäftsberichtes zuhanden des Regierungsrates,
@@ -895,6 +895,14 @@ Der Regierungsrat bestimmt die Entschädigung für die Mitglieder des strategisc
 Leitungsorgans der Anstalt oder genehmigt diese.
 1
 
+2
+
+Die Anstalt gibt im Geschäftsbericht Auskunft über die Grundzüge der Entschädigungen für das strategische und für das operative Leitungsorgan. *
+3
+
+Auszuweisen sind die Gesamtsummen der Entschädigungen aller Mitglieder der einzelnen Leitungsorgane sowie zusätzlich die Entschädigungen für die Leiterinnen und
+Leiter dieser Organe. *
+
 § 55 *
 
 Beteiligung an weiteren Organisationen
@@ -907,6 +915,10 @@ Rechnungslegung und internes Kontrollsystem
 Die Rechnungslegung und das interne Kontrollsystem der Anstalten richten sich sinngemäss nach den §§ 20 und 31 ff. des Gesetzes über die Steuerung der Finanzen und
 Leistungen, soweit der Regierungsrat in begründeten Fällen nicht Abweichungen zulässt.
 1
+
+16
+
+Nr. 20
 
 § 57 *
 1
@@ -921,10 +933,6 @@ Der Regierungsrat teilt durch Verordnung jede Anstalt einem Departement zu.
 § 59 *
 
 …
-
-16
-
-Nr. 20
 
 § 60 *
 
@@ -970,6 +978,10 @@ Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung und der
 Kontrolle der Verwaltung sowie die Information der Öffentlichkeit und das Vernehmlassungsverfahren durch Verordnung. *
 1
 
+Nr. 20
+
+17
+
 § 70 *
 
 Neue Departementsbezeichnungen
@@ -988,47 +1000,22 @@ a.
 in den Kulturgüterschutz- und Kulturförderungserlassen, ausgenommen die Erlasse über das Archivwesen, sowie in den Erlassen über das Jugendförderungswesen
 die Bezeichnung Justiz-, Gemeinde- und Kulturdepartement durch Bildungs- und
 Kulturdepartement,
-
-Nr. 20
 b.
-
-17
 in den Erlassen über das Vermessungswesen die Bezeichnung Justiz-, Gemeindeund Kulturdepartement durch Bau-, Umwelt- und Wirtschaftsdepartement,
-in den Erlassen über die Niederlassung und den Aufenthalt sowie die Zwangsmassnahmen im Ausländerrecht, über das Handelsregisterwesen und das Gastgewerbewesen die Bezeichnung Wirtschaftsdepartement durch Justiz- und Sicherheitsdepartement.
-
 c.
+in den Erlassen über die Niederlassung und den Aufenthalt sowie die Zwangsmassnahmen im Ausländerrecht, über das Handelsregisterwesen und das Gastgewerbewesen die Bezeichnung Wirtschaftsdepartement durch Justiz- und Sicherheitsdepartement.
 
 § 71
 
 Gesetzesänderungen
 
-Das Grossratsgesetz12, das Behördengesetz13, das Personalgesetz14, das Gemeindegesetz15, das Gesetz über die Gerichtsorganisation 16, das Gesetz über die Strafprozessordnung17 und das Finanzhaushaltgesetz18 werden gemäss Anhang19 geändert.
+Das Grossratsgesetz12, das Behördengesetz13, das Personalgesetz14, das Gemeindegesetz15, das Gesetz über die Gerichtsorganisation16, das Gesetz über die Strafprozessordnung17 und das Finanzhaushaltgesetz18 werden gemäss Anhang19 geändert.
 1
 
 § 72
 1
 
-Aufhebung eines Erlasses
-
-Das Organisations-Gesetz des Kantons Luzern vom 8. März 189920 wird aufgehoben.
-
 § 73 *
-
-…
-
-§ 73a *
-
-…
-
-§ 74
-
-Inkrafttreten
-Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der
-Neuorganisation des Regierungsrates und der kantonalen Verwaltung 21, frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum 22.
-1
-
-2
-
 12
 13
 14
@@ -1039,12 +1026,12 @@ Neuorganisation des Regierungsrates und der kantonalen Verwaltung 21, frühesten
 19
 
 20
-21
 
-22
-23
+Aufhebung eines Erlasses
 
-Der Regierungsrat bestimmt das Inkrafttreten 23.
+Das Organisations-Gesetz des Kantons Luzern vom 8. März 189920 wird aufgehoben.
+…
+
 SRL Nr. 30
 SRL Nr. 50
 SRL Nr. 51
@@ -1059,14 +1046,39 @@ Organisation von Regierung und Verwaltung (Organisationsgesetz) beschlossen hat,
 Luzern 1995 (G 1995 281–289) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die
 Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
 G VIII 71 (SRL Nr. 20)
-Die Verfassungsänderungen wurden in der Volksabstimmung vom 25. Juni 1995 angenommen
-(K 1995 1913).
-Die Referendumsfrist lief am 19. Mai 1995 unbenützt ab (K 1995 1565).
-Der Regierungsrat setzte das Gesetz über die Organisation von Regierung und Verwaltung (Organi-
 
 18
 
 Nr. 20
+
+§ 73a *
+
+…
+
+§ 74
+
+Inkrafttreten
+Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der
+Neuorganisation des Regierungsrates und der kantonalen Verwaltung 21, frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum 22.
+1
+
+2
+
+21
+
+22
+23
+
+Der Regierungsrat bestimmt das Inkrafttreten23.
+
+Die Verfassungsänderungen wurden in der Volksabstimmung vom 25. Juni 1995 angenommen
+(K 1995 1913).
+Die Referendumsfrist lief am 19. Mai 1995 unbenützt ab (K 1995 1565).
+Der Regierungsrat setzte das Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) auf den 1. Juli 1995 in Kraft (K 1995 1895).
+
+Nr. 20
+
+19
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1127,6 +1139,9 @@ Ingress
 § 35 Abs. 3
 § 35 Abs. 4
 Titel 2.6
+§ 39
+§ 40
+§ 40a
 
 Beschlussdatum
 13.03.1995
@@ -1185,6 +1200,9 @@ Beschlussdatum
 15.05.2017
 15.05.2017
 15.05.2017
+13.09.2010
+13.09.2010
+13.09.2010
 13.09.2010
 
 Inkrafttreten
@@ -1245,8 +1263,9 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.01.2011
-
-sationsgesetz) auf den 1. Juli 1995 in Kraft (K 1995 1895).
+01.01.2011
+01.01.2011
+01.01.2011
 
 Änderung
 Erstfassung
@@ -1305,6 +1324,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 
 Fundstelle G
@@ -1365,12 +1387,12 @@ G 2017-085
 G 2017-085
 G 2017-085
 G 2010 252
+G 2010 252
+G 2010 252
+G 2010 252
 
-Nr. 20
+20
 Element
-§ 39
-§ 40
-§ 40a
 Titel 3
 § 42
 § 43
@@ -1390,6 +1412,8 @@ Titel 5.2
 § 52
 § 53
 § 54
+§ 54 Abs. 2
+§ 54 Abs. 3
 § 55
 § 56
 § 57
@@ -1411,11 +1435,8 @@ Titel 5.2
 § 73a
 § 73a
 
-19
+Nr. 20
 Beschlussdatum
-13.09.2010
-13.09.2010
-13.09.2010
 17.06.2013
 17.06.2013
 17.06.2013
@@ -1435,6 +1456,8 @@ Beschlussdatum
 10.09.2012
 10.09.2012
 10.09.2012
+30.10.2017
+30.10.2017
 10.09.2012
 10.09.2012
 10.09.2012
@@ -1457,9 +1480,6 @@ Beschlussdatum
 15.05.2017
 
 Inkrafttreten
-01.01.2011
-01.01.2011
-01.01.2011
 01.07.2014
 01.07.2014
 01.07.2014
@@ -1479,6 +1499,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.02.2018
+01.02.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1505,9 +1527,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1518,6 +1537,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1545,9 +1566,6 @@ eingefügt
 aufgehoben
 
 Fundstelle G
-G 2010 252
-G 2010 252
-G 2010 252
 G 2014 41
 G 2014 41
 G 2014 41
@@ -1567,6 +1585,8 @@ G 2012 247
 G 2012 247
 G 2012 247
 G 2012 247
+G 2018-001
+G 2018-001
 G 2012 247
 G 2012 247
 G 2012 247
@@ -1588,9 +1608,9 @@ G 2017-085
 G 2015 159
 G 2017-085
 
-20
-
 Nr. 20
+
+21
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1903,7 +1923,7 @@ G 2017-085
 G 2017-085
 G 2017-085
 
-Nr. 20
+22
 Beschlussdatum
 15.05.2017
 15.05.2017
@@ -1944,8 +1964,10 @@ Beschlussdatum
 15.05.2017
 15.05.2017
 15.05.2017
+30.10.2017
+30.10.2017
 
-21
+Nr. 20
 Inkrafttreten
 01.09.2017
 01.09.2017
@@ -1986,6 +2008,8 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+01.02.2018
+01.02.2018
 
 Element
 § 21 Abs. 1, d.
@@ -2027,6 +2051,8 @@ Element
 § 69 Abs. 1
 § 73
 § 73a
+§ 54 Abs. 2
+§ 54 Abs. 3
 
 Änderung
 aufgehoben
@@ -2068,6 +2094,8 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2017-085
@@ -2109,3 +2137,5 @@ G 2017-085
 G 2017-085
 G 2017-085
 G 2017-085
+G 2018-001
+G 2018-001
