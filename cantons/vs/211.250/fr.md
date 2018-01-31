@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/95540/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/95542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la protection de l'enfant et de l'adulte
 (OPEA)
-du 22.08.2012 (état 01.02.2017)
+du 22.08.2012 (état 01.02.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 2 de la Constitution cantonale;
@@ -583,8 +583,7 @@ La créance de la commune n'est pas reconnue comme prestation d'assistance socia
 concernée, elle reste donc à l'entière charge de la commune.
 3
 
-Pour le reste, les dispositions de la loi sur l'intégration et l'aide sociale
-s'appliquent par analogie.
+Pour le reste, la législation sur l'assistance judiciaire s'applique par analogie. *
 4
 
 10
@@ -824,6 +823,7 @@ BO/Abl 39/2012
 25.01.2017
 25.01.2017
 25.01.2017
+17.01.2018
 
 01.07.2015
 01.07.2015
@@ -846,6 +846,7 @@ BO/Abl 39/2012
 01.02.2017
 01.02.2017
 01.02.2017
+01.02.2018
 
 Titre 5a
 Art. 32a
@@ -868,6 +869,7 @@ Art. 18 al. 1, c)
 Art. 19
 Art. 20
 Art. 26 al. 2
+Art. 32c al. 4
 
 première
 version
@@ -892,6 +894,7 @@ abrogé
 abrogé
 abrogé
 modifié
+modifié
 
 BO/Abl. 23/2015
 BO/Abl. 23/2015
@@ -914,6 +917,7 @@ BO/Abl 5/2017
 BO/Abl 5/2017
 BO/Abl 5/2017
 BO/Abl 5/2017
+BO/Abl 4/2018
 
 15
 
@@ -952,6 +956,7 @@ Titre 5a
 Art. 32a
 Art. 32b
 Art. 32c
+Art. 32c al. 4
 Art. 32d
 
 13.04.2016
@@ -974,6 +979,7 @@ Art. 32d
 27.05.2015
 27.05.2015
 27.05.2015
+17.01.2018
 27.05.2015
 
 01.01.2016
@@ -996,6 +1002,7 @@ Art. 32d
 01.07.2015
 01.07.2015
 01.07.2015
+01.02.2018
 01.07.2015
 
 16
@@ -1026,6 +1033,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 introduit
 
 BO/Abl 39/2012
@@ -1049,4 +1057,5 @@ BO/Abl. 23/2015
 BO/Abl. 23/2015
 BO/Abl. 23/2015
 BO/Abl. 23/2015
+BO/Abl 4/2018
 BO/Abl. 23/2015

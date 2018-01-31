@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/95540/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/95542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Kindes- und Erwachsenenschutz
 (VKES)
-vom 22.08.2012 (Stand 01.02.2017)
+vom 22.08.2012 (Stand 01.02.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -588,8 +588,7 @@ Unter Vorbehalt der Rückerstattung durch die betroffene Person, bleibt sie
 vollständig zu Lasten der Gemeinde.
 3
 
-Ansonsten gelten sinngemäss die Bestimmungen des Gesetzes über die
-Eingliederung und die Sozialhilfe.
+Ansonsten gilt sinngemäss das Gesetz über die unentgeltliche Rechtspflege. *
 4
 
 11
@@ -813,6 +812,7 @@ Beschluss
 25.01.2017
 25.01.2017
 25.01.2017
+17.01.2018
 
 16
 
@@ -839,6 +839,7 @@ Inkrafttreten
 01.02.2017
 01.02.2017
 01.02.2017
+01.02.2018
 
 Element
 Erlass
@@ -863,6 +864,7 @@ Art. 18 Abs. 1, c)
 Art. 19
 Art. 20
 Art. 26 Abs. 2
+Art. 32c Abs. 4
 
 Änderung
 Erstfassung
@@ -886,6 +888,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 Quelle Publikation
@@ -911,6 +914,7 @@ BO/Abl 5/2017
 BO/Abl 5/2017
 BO/Abl 5/2017
 BO/Abl 5/2017
+BO/Abl 4/2018
 
 211.250
 
@@ -937,6 +941,7 @@ Titel 5a
 Art. 32a
 Art. 32b
 Art. 32c
+Art. 32c Abs. 4
 Art. 32d
 
 Beschluss
@@ -961,6 +966,7 @@ Beschluss
 27.05.2015
 27.05.2015
 27.05.2015
+17.01.2018
 27.05.2015
 
 Inkrafttreten
@@ -985,6 +991,7 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.02.2018
 01.07.2015
 
 Änderung
@@ -1009,6 +1016,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 
 Quelle Publikation
@@ -1033,6 +1041,7 @@ BO/Abl. 23/2015
 BO/Abl. 23/2015
 BO/Abl. 23/2015
 BO/Abl. 23/2015
+BO/Abl 4/2018
 BO/Abl. 23/2015
 
 17
