@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "705"
 title: "Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/61007/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/237083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11541"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ Nr. 705
 Verordnung
 über die Gebühren im Bereich des Umweltschutzes
 und des Gewässerschutzes
-vom 6. Juli 1999 (Stand 1. März 2017)
+vom 6. Juli 1999 (Stand 1. Februar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 48 des Bundesgesetzes über den Umweltschutz vom 7. Oktober
 19831, Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar
-19912, die §§ 44 und 44a des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)3, § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG) 4, § 13 Absatz
-1 des Gebührengesetzes vom 14. September 19935, § 194 Absatz 1 des Gesetzes über
-die Verwaltungsrechtspflege vom 3. Juli 19726,
+19912, die §§ 44 und 44a des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)3, § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG)4, § 13 Absatz 1 des Gebührengesetzes vom 14. September 19935, § 194 Absatz 1 des Gesetzes
+über die Verwaltungsrechtspflege vom 3. Juli 19726,
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, *
 beschliesst:
 
@@ -141,7 +140,8 @@ Die Behörden geben in ihren Amtsberichten oder Stellungnahmen zuhanden der in d
 Sache zuständigen Behörde den ihnen daraus erwachsenen Aufwand bekannt.
 3
 
-Ist die Gemeinde in der Sache zuständig, stellen die kantonalen Behörden ihre Aufwendungen für die Amtsberichte und Stellungnahmen den Gebührenpflichtigen unter Mitteilung an die Gemeinde direkt in Rechnung. *
+Ist die Gemeinde in der Sache zuständig, stellen die kantonalen Behörden ihre Aufwendungen für die Amtsberichte und Stellungnahmen den Gebührenpflichtigen unter
+Mitteilung an die Gemeinde direkt in Rechnung. *
 
 § 8*
 
@@ -233,8 +233,7 @@ Fr. 70.–
 Holzfeuerungen bis 1 MW Feuerungswärmeleistung, Grundgebühr:
 Fr. 115.–
 3.
-Messzeit (Vorbereitung, Messung, Abbrechen, Reisezeit):
-nach Aufwand
+Messzeit (Vorbereitung, Messung, Abbrechen, Reisezeit): nach Aufwand
 1
 
 14
@@ -268,7 +267,8 @@ In den Gebühren gemäss den Absätzen 1–3 sind die Auslagen gemäss § 6 des 
 
 Die Festlegung der Entschädigung der Kontrolleurinnen und Kontrolleure ist Sache der
 Gemeinden.
-Für die Anordnung von Massnahmen gemäss § 10 Absatz 2 EGUSG16 wird von der zuständigen Behörde eine Gebühr nach Zeitaufwand erhoben.
+Für die Anordnung von Massnahmen gemäss § 10 Absatz 2 EGUSG16 wird von der
+zuständigen Behörde eine Gebühr nach Zeitaufwand erhoben.
 6
 
 § 11 *
@@ -303,11 +303,11 @@ Nr. 705
 § 13
 
 Kontrolle von Einrichtungen und Veranstaltungen
-Die Gebühr der zuständigen Behörde für die Begrenzung und Überprüfung von Schalleinwirkungen und für die Überprüfung von Lasereinrichtungen wird nach Aufwand erhoben. Dies gilt bei deren Beizug auch für den Aufwand der Luzerner Polizei 17. Die
+Die Gebühr der zuständigen Behörde für die Begrenzung und Überprüfung von Schalleinwirkungen und für die Überprüfung von Lasereinrichtungen wird nach Aufwand erhoben. Dies gilt bei deren Beizug auch für den Aufwand der Luzerner Polizei17. Die
 Rechnung wird durch die zuständige Behörde gestellt.
 1
 
-5…*
+5… *
 § 14 *
 
 …
@@ -330,8 +330,7 @@ wird folgende Gebühr erhoben: *
 a.
 Tanks in Gebäude- oder Anbaukellern für Heizöl:
 1.
-450–2 000 l (Kleintanks):
-Fr. 170.– (jeder zusätzliche Kleintank Fr. 40.–)
+450–2 000 l (Kleintanks): Fr. 170.– (jeder zusätzliche Kleintank Fr. 40.–)
 2.
 2 001–10 000 l:
 Fr. 250.–
@@ -350,8 +349,7 @@ Fr. 850.–
 b.
 Treibstoff-, Chemikalien- und erdverlegte Tanks:
 1.
-450–2 000 l (Kleintanks):
-Fr. 220.– (jeder zusätzliche Kleintank Fr. 60.–)
+450–2 000 l (Kleintanks): Fr. 220.– (jeder zusätzliche Kleintank Fr. 60.–)
 2.
 2 001–10 000 l:
 Fr. 320.–
@@ -434,7 +432,8 @@ dem Kanton beziehungsweise der mit der Verarbeitung beauftragten Organisation zu
 
 Nr. 705
 
-7 Gebühren für die Überwachung von Kläranlagen *
+7 Gebühren für die Überwachung von
+Kläranlagen *
 § 21 *
 1
 
@@ -453,7 +452,7 @@ Fr. 60.–
 organischer Kohlenstoff (TOC, DOC) pro Analyse
 Fr. 50.–
 4.
-weitere mittels Photometer durchgeführte Analysen (CSB, NH 4-N, NO3-N,
+weitere mittels Photometer durchgeführte Analysen (CSB, NH4-N, NO3-N,
 NO2-N, Ges.-N, Ges.-P, Chlorid) pro Analyse
 Fr. 30.–
 5.
@@ -708,32 +707,36 @@ die finanziellen Aufwendungen für eine angemessene Verpflegung der eingesetzten
 oder der Einsatzleiterin.
 1
 
-§ 30
-
-Rechnungsstellung
-Nach jedem Einsatz stellen die Stützpunkte der Öl-, Chemie- und Strahlenwehr, die
-Fachberaterinnen und -berater sowie zugezogene Dritte der Dienststelle Umwelt und
-Energie nach deren Weisungen Rechnung für die Kosten des Einsatzes.
-1
-
 12
 
 Nr. 705
 
+§ 30
+
+Rechnungsstellung
+Nach jedem Einsatz stellen die Stützpunkte der ABC-Wehren (Strahlen-, Bio-, Chemie- und Ölwehr), die Fachberaterinnen und -berater sowie zugezogene Dritte der
+Dienststelle Umwelt und Energie nach deren Weisungen Rechnung für die Kosten des
+Einsatzes. *
+1
+
 2
 
-Die Dienststelle Umwelt und Energie stellt den Verursacherinnen und den Verursachern
-die Kosten des Öl-, Chemie- und Strahlenwehreinsatzes in Rechnung.
+Die Dienststelle Umwelt und Energie stellt den Verursacherinnen und den Verursachern die Kosten des Einsatzes der ABC-Wehren in Rechnung. *
 3
 
-Sie vergütet den Stützpunkten der Öl-, Chemie- und Strahlenwehr, den Fachberaterinnen und -beratern sowie Dritten die Aufwendungen.
+Sie vergütet den Stützpunkten der ABC-Wehren, den Fachberaterinnen und -beratern
+sowie Dritten die Aufwendungen. *
+4
+
+Die Dienststelle Umwelt und Energie kann die Aufgaben gemäss den Absätzen 2 und 3
+im Rahmen einer Leistungsvereinbarung an das kantonale Feuerwehrinspektorat delegieren. *
 
 § 31 *
 
 Kostenerlass
 In besondern Fällen kann die Dienststelle Umwelt und Energie auf Gesuch hin den
-Verursacherinnen und Verursachern die Kosten des Öl-, Chemie- und Strahlenwehreinsatzes ganz oder teilweise, höchstens jedoch bis zu einem Betrag von 5000 Franken, erlassen. Zuständig für weiter gehende Kostenerlasse ist das Bau-, Umwelt- und
-Wirtschaftsdepartement.
+Verursacherinnen und Verursachern die Kosten des Einsatzes der ABC-Wehren ganz
+oder teilweise, höchstens jedoch bis zu einem Betrag von 5000 Franken, erlassen. Zuständig für weiter gehende Kostenerlasse ist das Bau-, Umwelt- und Wirtschaftsdepartement. *
 1
 
 11 Übergangs- und Schlussbestimmungen
@@ -752,7 +755,7 @@ Die Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewäss
 
 § 34
 
-Änderung der Energieverordnung 20
+Änderung der Energieverordnung20
 
 § 35
 1
@@ -762,7 +765,6 @@ Die Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewäss
 
 Inkrafttreten
 Die Verordnung tritt am 1. August 1999 in Kraft. Sie ist zu veröffentlichen.
-
 G 1998 157 (SRL Nr. 705)
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
 betreffend Fremdänderungen aus dem Erlass entfernt.
@@ -796,7 +798,12 @@ Titel 7
 § 26 Abs. 2
 § 27 Abs. 1, a.
 § 27 Abs. 2
+§ 30 Abs. 1
+§ 30 Abs. 2
+§ 30 Abs. 3
+§ 30 Abs. 4
 § 31
+§ 31 Abs. 1
 
 Beschlussdatum
 06.07.1999
@@ -822,7 +829,12 @@ Beschlussdatum
 23.03.2004
 24.11.2009
 23.03.2004
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
 23.03.2004
+09.01.2018
 
 Inkrafttreten
 01.08.1999
@@ -848,7 +860,12 @@ Inkrafttreten
 01.04.2004
 01.01.2010
 01.04.2004
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 01.04.2004
+01.02.2018
 
 Änderung
 Erstfassung
@@ -873,6 +890,11 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 
@@ -900,7 +922,12 @@ G 2017-045
 G 2004 166
 G 2009 414
 G 2004 166
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
 G 2004 166
+G 2018-006
 
 14
 
@@ -932,6 +959,11 @@ Beschlussdatum
 03.07.2012
 17.02.2017
 17.02.2017
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
 
 Inkrafttreten
 01.08.1999
@@ -958,6 +990,11 @@ Inkrafttreten
 01.01.2013
 01.03.2017
 01.03.2017
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 Erlass
@@ -984,6 +1021,11 @@ Titel 7
 § 21
 Ingress
 § 24a
+§ 30 Abs. 1
+§ 30 Abs. 2
+§ 30 Abs. 3
+§ 30 Abs. 4
+§ 31 Abs. 1
 
 Änderung
 Erstfassung
@@ -1010,6 +1052,11 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Fundstelle G
 G 1999 232
@@ -1036,3 +1083,8 @@ G 2012 182
 G 2012 182
 G 2017-045
 G 2017-045
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
