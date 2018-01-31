@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2017-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/200/versions/3064/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/200/versions/3225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 01.07.2017)
+vom 20.11.2000 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -334,19 +334,19 @@ beschliesst:
 
 ###### § 23 Rechtspersönlichkeit
 
-<sup>1</sup> Allmendgenossenschaften und ähnliche Körperschaften gemäss Artikel 59 Absatz 3 ZGB erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch das zuständige Departement.
+<sup>1</sup> Allmendgenossenschaften und ähnliche Körperschaften gemäss Artikel 59 Absatz 3 ZGB erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch die Gemeinde. \*
 
 ###### § 24 Statuten, subsidiäres Recht
 
 <sup>1</sup> Der Inhalt der Statuten richtet sich nach § 18 Absatz 1.
 
-<sup>2</sup> Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
+<sup>2</sup> Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung der Gemeinde. \*
 
 <sup>3</sup> Soweit die Statuten keine Regelungen enthalten, sind die Bestimmungen des Vereinsrechts (Art. 60 ff. ZGB) sinngemäss anwendbar.
 
 ###### § 25 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz gegen Entscheide des Departements richtet sich nach den Rechtsmittelvorschriften des VRG.
+<sup>1</sup> Der Rechtsschutz gegen Entscheide der Gemeinde richtet sich nach den Rechtsmittelvorschriften des VRG. \*
 
 ## 4.4 Stiftungswesen und berufliche Vorsorge
 
@@ -1113,6 +1113,9 @@ K 2000 2916 | G 2001 1
 | § 13i Abs. 1 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 16 Abs. 1 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 16 Abs. 2 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
+| § 23 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 24 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 25 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
 | § 26 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | Titel 5.1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 316 |
 | § 27 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
@@ -1438,6 +1441,9 @@ K 2000 2916 | G 2001 1
 | 14.03.2017 | 01.04.2017 | § 29 Abs. 1 | geändert | G 2017-049 |
 | 14.03.2017 | 01.04.2017 | § 96 Abs. 1 | geändert | G 2017-049 |
 | 14.03.2017 | 01.04.2017 | § 97 Abs. 1 | geändert | G 2017-049 |
+| 30.10.2017 | 01.02.2018 | § 23 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 24 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 25 Abs. 1 | geändert | G 2018-005 |
 
 [^1]: GR 2000 1179
 [^2]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
