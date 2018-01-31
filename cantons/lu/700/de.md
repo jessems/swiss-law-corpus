@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2017-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/700/versions/2980/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/700/versions/3226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11565"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über den Umweltschutz
 
 (EGUSG)
 
-vom 30.03.1998 (Stand 01.03.2017)
+vom 30.03.1998 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -225,7 +225,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden entsorgen die Siedlungsabfälle und sorgen für die Errichtung und den Betrieb der erforderlichen Anlagen zu deren Verwertung und Behandlung.
 
-<sup>2</sup> Jede Gemeinde erlässt ein Reglement über die Abfallentsorgung. Die Reglemente der Gemeinden bedürfen der Genehmigung des Regierungsrates.
+<sup>2</sup> Jede Gemeinde erlässt ein Reglement über die Abfallentsorgung. Das Reglement kann dem zuständigen Departement vor seinem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig. \*
 
 <sup>3</sup> Die Gemeinden können die Inhaberinnen und Inhaber von Siedlungsabfällen verpflichten, diese einer bestimmten Sammelstelle oder Anlage zur Verwertung oder Behandlung zuzuführen.
 
@@ -253,11 +253,11 @@ beschliesst:
 
 <sup>3</sup> Nach unbenutztem Ablauf dieser Frist befindet der Regierungsrat anstelle der Gemeinde über das Baugesuch.
 
-###### § 27 Betriebsbewilligung für Deponien, Abfallanlagen und Materialabbaustellen
+###### § 27 Betriebsbewilligung für Abfallanlagen und Deponien \*
 
-<sup>1</sup> Bevor Abfallanlagen, die eine Umweltverträglichkeitsprüfung erfordern, sowie Deponien ihren Betrieb aufnehmen und Materialabbaustellen aufgefüllt werden, muss dafür eine Betriebsbewilligung von der zuständigen kantonalen Behörde eingeholt werden. Alle andern Abfallanlagen bedürfen einer Betriebsbewilligung der Gemeinde.
+<sup>1</sup> Bevor Abfallanlagen, in denen jährlich mehr als 100 Tonnen Abfälle entsorgt werden, sowie Deponien ihren Betrieb aufnehmen, muss dafür eine Betriebsbewilligung von der zuständigen kantonalen Behörde eingeholt werden. \*
 
-<sup>2</sup> Die Betriebsbewilligung ist in der Regel auf fünf Jahre befristet. Sie kann auf Gesuch verlängert werden.
+<sup>2</sup> Die Betriebsbewilligung ist auf höchstens fünf Jahre befristet. Sie kann auf Gesuch verlängert werden. \*
 
 ###### § 28 Kontrolle
 
@@ -327,33 +327,37 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt das Verfahren bei der Ergreifung von Massnahmen, die für den Schutz der Menschen und der Umwelt vor schweren Schädigungen durch ausserordentliche Ereignisse notwendig sind, soweit dieses nicht durch Bundesrecht geordnet ist.
 
-<sup>2</sup> Er erlässt Vorschriften über Organisation, Ausrüstung, Ausbildung, Einsatz und Kosten der Öl- sowie der Chemie- und Strahlenwehr.
+<sup>2</sup> Er erlässt Vorschriften über Organisation, Ausrüstung, Ausbildung, Einsatz und Kosten der Strahlen-, Bio-, Chemie- und Ölwehren (ABC-Wehren). \*
 
 <sup>3</sup> Er regelt in der Verordnung die notwendige Koordination und bezeichnet die Meldestelle.
 
 ###### § 37 Aufgaben
 
-<sup>1</sup> Die Ölwehr ergreift bei Gefährdung oder Schädigung der Umwelt durch Mineralöl oder Treibstoffe in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde die nötigen Massnahmen.
+<sup>1</sup> Die nötigen Massnahmen in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde ​trifft: \*
 
-<sup>2</sup> Die Chemie- und Strahlenwehr ergreift bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch chemische Stoffe oder Strahlen in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde die nötigen Massnahmen.
+- a. \* bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch atomare Strahlen die A-Wehr (Strahlenwehr),
+- b. \* bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch biologische Agenzien die B-Wehr (Biowehr),
+- c. \* bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch chemische Stoffe, Mineralöl oder Treibstoffe die C-Wehr (Chemie- und Ölwehr).
+
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Gemeinden übernehmen den Ersteinsatz und kleinere Ölwehreinsätze.
 
-<sup>4</sup> Untersuchungs- und Sanierungsmassnahmen, welche die Ölwehr oder die Chemie- und Strahlenwehr nicht durchführen können, sind Dritten zu übertragen.
+<sup>4</sup> Untersuchungs- und Sanierungsmassnahmen, welche die ABC-Wehren nicht durchführen können, sind Dritten zu übertragen. \*
 
 ###### § 38 Finanzierung
 
-<sup>1</sup> Die Kosten für Ausrüstung, Ausbildung und Unterhalt der kantonalen Öl-, Chemie- und Strahlenwehrstützpunkte trägt der Kanton.
+<sup>1</sup> Die Kosten für Ausrüstung, Ausbildung und Unterhalt der kantonalen Stützpunkte der ABC-Wehren trägt der Kanton. \*
 
 <sup>2</sup> Die Kosten für die Erstausrüstung der Ölwehren der Ortsfeuerwehren trägt der Kanton. Die Ausbildung und den Unterhalt bei Ölwehren und die Ausbildung bei Chemie- und Strahlenwehren der Ortsfeuerwehren tragen die Gemeinden.
 
 ###### § 39 Einsatzkosten
 
-<sup>1</sup> Die Verursacherin oder der Verursacher trägt die Kosten des Öl-, Chemie- oder Strahlenwehreinsatzes und leistet als Beitrag an die Ausrüstungs-, Unterhalts- und Ausbildungskosten eine Gebühr, deren Höhe vom Regierungsrat aufgrund der tatsächlichen Aufwendungen festgelegt wird.
+<sup>1</sup> Die Verursacherin oder der Verursacher trägt die Kosten des Einsatzes der ABC-Wehren und leistet als Beitrag an die Ausrüstungs-, Unterhalts- und Ausbildungskosten eine Gebühr, deren Höhe vom Regierungsrat aufgrund der tatsächlichen Aufwendungen festgelegt wird. \*
 
 <sup>2</sup> Kann die Verursacherin oder der Verursacher nicht ermittelt werden oder ist sie oder er zahlungsunfähig, tragen die Gemeinden ihre Kosten und der Kanton seine Kosten, sofern ein Stützpunkt im Einsatz war.
 
-<sup>3</sup> Die Kosten von Öl-, Chemie- oder Strahlenwehreinsätzen auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet.
+<sup>3</sup> Die Kosten von Einsätzen der ABC-Wehren auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet. \*
 
 # 9 Lenkungsabgaben
 
@@ -457,8 +461,22 @@ K 1998 894 | G 1998 521
 | § 19 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 20 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 20 Abs. 3 | 10.09.2007 | 01.01.2008 | eingefügt | G 2007 342 |
+| § 23 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 27 | 30.10.2017 | 01.02.2018 | Titel geändert | G 2018-005 |
+| § 27 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 27 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
 | § 32 Abs. 1, b. | 12.12.2016 | 01.03.2017 | aufgehoben | G 2017-018 |
 | § 32a | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-018 |
+| § 36 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 37 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 37 Abs. 1, a. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-005 |
+| § 37 Abs. 1, b. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-005 |
+| § 37 Abs. 1, c. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-005 |
+| § 37 Abs. 2 | 30.10.2017 | 01.02.2018 | aufgehoben | G 2018-005 |
+| § 37 Abs. 4 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 38 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 39 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 39 Abs. 3 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
 | § 44a | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-033 |
 | § 45 | 03.11.2014 | 01.06.2015 | geändert | G 2015 1 |
 | § 46 Abs. 2 | 20.11.2000 | 01.01.2002 | geändert | G 2001 1 |
@@ -480,6 +498,20 @@ K 1998 894 | G 1998 521
 | 12.12.2016 | 01.03.2017 | § 32 Abs. 1, b. | aufgehoben | G 2017-018 |
 | 12.12.2016 | 01.03.2017 | § 32a | eingefügt | G 2017-018 |
 | 12.12.2016 | 01.03.2017 | § 44a | eingefügt | G 2017-033 |
+| 30.10.2017 | 01.02.2018 | § 23 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 27 | Titel geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 36 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 1, a. | eingefügt | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 1, b. | eingefügt | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 1, c. | eingefügt | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 2 | aufgehoben | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 4 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 38 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 39 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 39 Abs. 3 | geändert | G 2018-005 |
 
 [^1]: SR 814.01
 [^2]: GR 1997 912
