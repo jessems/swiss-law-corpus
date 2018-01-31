@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.100"
 title: "Wasserrechtsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82347/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/82354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16702"
 format: "pdf-layout"
 ---
@@ -105,11 +105,9 @@ Jede andere Nutzung eines öffentlichen Gewässers bedarf einer Konzession.
 
 <sup>1</sup> Die Verleihungsbehörde legt die Konzessionsgesuche öffentlich auf und veröffentlicht die Auflage im Amtsblatt.
 
-<sup>2</sup> Innerhalb von 20 Tagen nach der Veröffentlichung der Auflage im Amtsblatt kann wegen Verletzung öffentlicher oder privater Rechte gegen die nachgesuchte Konzession Einsprache erhoben werden.
+<sup>2</sup> Innerhalb von 20 Tagen nach der Veröffentlichung der Auflage im Amtsblatt kann wegen Verletzung öffentlicher Rechte gegen die nachgesuchte Konzession beim Regierungsrat Einsprache erhoben werden. Der Regierungsrat entscheidet über die Einsprachen.
 
-<sup>3</sup> Der Regierungsrat entscheidet über öffentlichrechtliche Einsprachen.
-
-<sup>4</sup> Zivilrechtliche Einsprachen und Schadenersatzansprüche werden durch die Zivilgerichte beurteilt. Der Regierungsrat setzt dem Einsprecher eine Frist von 60 Tagen, innert welcher die Klage beim Zivilgericht anhängig zu machen ist.
+<sup>3</sup> Zivilrechtliche Ansprüche sind nach Massgabe der Schweizerischen Zivilprozessordnung[^5] geltend zu machen.
 
 ###### § 14 cc) Konzessionsurkunde, Veröffentlichung
 
@@ -281,11 +279,11 @@ Die Nutzung der Wasserkräfte zur Energieerzeugung richtet sich nach dem Bundesr
 
 Die Verleihungsbehörde setzt für jede Konzessionserteilung eine einmalige Konzessionsgebühr fest, deren Höhe nach der Bedeutung des zu erstellenden Werkes bemessen wird.
 
-###### § 39[^5] b) Wasserzins
+###### § 39[^6] b) Wasserzins
 
 Der Wasserzins wird entsprechend dem Maximum nach Bundesgesetzgebung erhoben.
 
-###### § 40[^6] c) Anteile
+###### § 40[^7] c) Anteile
 
 <sup>1</sup> Vom Wasserzins, den ein Bezirk erhebt, steht ein Drittel dem Kanton zu. Zwei Neuntel fallen an die Gemeinden, in denen die Gewässer von einem Kraftwerk genutzt werden. Vier Neuntel verbleiben dem Bezirk.
 
@@ -293,7 +291,7 @@ Der Wasserzins wird entsprechend dem Maximum nach Bundesgesetzgebung erhoben.
 
 # 4. Gewässerverbauung
 
-###### § 41[^7] 1. Zuständigkeit – a) Bezirksrat
+###### § 41[^8] 1. Zuständigkeit – a) Bezirksrat
 
 <sup>1</sup> Die Aufsicht über die Wasserbaupolizei an Bächen und Flüssen ist nach Massgabe der nachfolgenden Bestimmungen Sache des Bezirksrates.
 
@@ -301,15 +299,15 @@ Der Wasserzins wird entsprechend dem Maximum nach Bundesgesetzgebung erhoben.
 
 <sup>3</sup> Er bestellt zur Vorbereitung und zum Vollzug der Geschäfte eine Wasserbau- oder Perimeterkommission.
 
-###### § 42[^8] b) Regierungsrat
+###### § 42[^9] b) Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Oberaufsicht über das gesamte Wasserbauwesen aus.
 
 <sup>2</sup> Sofern die Bezirke ihre Aufgaben nicht oder ungenügend erfüllen, ordnet der Regierungsrat die erforderlichen Massnahmen von sich aus an, gegebenenfalls unter Kostenfolge für die Säumigen.
 
-<sup>3</sup> Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^9] zuständig.
+<sup>3</sup> Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^10] zuständig.
 
-###### § 43[^10] 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
+###### § 43[^11] 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
 
 <sup>1</sup> Behörden und Amtsstellen des Kantons, der Bezirke und Gemeinden sorgen dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
 
@@ -341,7 +339,7 @@ Die Ausführung von Massnahmen im Sinne von § 44 dieses Gesetzes und der Unterh
 
 Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflichtenkreises ordnet der Regierungsrat auf Antrag des Bezirksrates eine technische Voruntersuchung an. Die Kosten trägt der Kanton.
 
-###### § 49[^11] b) Entscheid über die Verbauung
+###### § 49[^12] b) Entscheid über die Verbauung
 
 <sup>1</sup> Der Regierungsrat entscheidet nach Vorlage eines Bauprojektes über die Ausführung von Verbauungen, welche in der Programmvereinbarung mit dem Bund enthalten sind, und sichert den finanziellen Beitrag zu.
 
@@ -353,7 +351,7 @@ Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflich
 
 <sup>2</sup> Der als pflichtig Erklärte kann sowohl gegen den Einbezug in den Perimeter als auch gegen die Veranlagung bei der verfügenden Behörde Einsprache erheben. Der Einspracheentscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes durch Beschwerde an den Regierungsrat weitergezogen werden.
 
-###### § 51[^12] 6. Wuhrkorporationen – a) Errichtung
+###### § 51[^13] 6. Wuhrkorporationen – a) Errichtung
 
 <sup>1</sup> Die Perimeterpflichtigen eines Verbauungsprojektes bilden eine Wuhrkorporation.
 
@@ -365,7 +363,7 @@ Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflich
 
 <sup>2</sup> Sie führen unter Aufsicht der Bezirksräte die notwendigen Bau- und Unterhaltsarbeiten durch. Für die Vergebung und Ausführung von Arbeits- und Lieferungsaufträgen gelten die kantonalen Submissionsvorschriften.
 
-###### § 53[^13] c) Ersatzvornahme
+###### § 53[^14] c) Ersatzvornahme
 
 <sup>1</sup> Kommt die Gründung einer Wuhrkorporation nicht zustande, oder verweigern die Organe einer Wuhrkorporation die ordnungsgemässe Erfüllung ihrer Pflichten, so übernimmt der Bezirksrat alle den Perimeterpflichtigen zufallenden Aufgaben, namentlich die Projektierung, die Krediterteilung, die Bauausführung und die Abrechnung.
 
@@ -381,13 +379,13 @@ Die gleichen Befugnisse hat der Bezirksrat im Einvernehmen mit dem Regierungsrat
 
 Die auf Grund einer Wasserrechtskonzession oder eines ähnlichen Rechtstitels einem Unternehmen zufallenden Verbauungs- oder Unterhaltspflichten werden durch die Bildung eines Perimeters nicht aufgehoben oder eingeschränkt.
 
-###### § 56[^14] 8. Enteignung
+###### § 56[^15] 8. Enteignung
 
 <sup>1</sup> Muss zur Ausführung von Verbauungs-, Renaturierungs- oder Unterhaltsarbeiten an Gewässern privater Grund und Boden vorübergehend oder dauernd in Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
 
 <sup>2</sup> Das Verfahren richtet sich nach den kantonalen Vorschriften über die Enteignung.
 
-###### § 57[^15] 9. Bundes- und Kantonsbeiträge – a) an Wasserverbauungen und Behebung von Unwetterschäden
+###### § 57[^16] 9. Bundes- und Kantonsbeiträge – a) an Wasserverbauungen und Behebung von Unwetterschäden
 
 <sup>1</sup> Die Bundesbeiträge fallen an den Kanton.
 
@@ -397,7 +395,7 @@ Die auf Grund einer Wasserrechtskonzession oder eines ähnlichen Rechtstitels ei
 
 <sup>4</sup> Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Naturereignissen einen Kantonsbeitrag bewilligen.
 
-###### § 58[^16] b) an Renaturierungen
+###### § 58[^17] b) an Renaturierungen
 
 <sup>1</sup> Allfällige Bundesbeiträge werden an die Subventionsberechtigten weitergeleitet.
 
@@ -413,53 +411,54 @@ Der Kantonsrat regelt durch Verordnung die Nutzung des öffentlichen Strandboden
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere:
 
-- a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen;[^17]
-- b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes;[^18]
-- c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte;[^19]
-- d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung;[^20]
-- e) die schwyzerische Vollziehungsverordnung vom 28. November 1879 zum eidgenössischen Wasserbaupolizeigesetz;[^21]
-- f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879;[^22]
-- g) das Gesetz vom 1. Dezember 1909 über die Fortleitung von Quellen ausser den Kanton;[^23]
-- h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen;[^24]
-- i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für die Erstellung von grösseren Wasserwerken.[^25]
+- a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen;[^18]
+- b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes;[^19]
+- c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte;[^20]
+- d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung;[^21]
+- e) die schwyzerische Vollziehungsverordnung vom 28. November 1879 zum eidgenössischen Wasserbaupolizeigesetz;[^22]
+- f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879;[^23]
+- g) das Gesetz vom 1. Dezember 1909 über die Fortleitung von Quellen ausser den Kanton;[^24]
+- h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen;[^25]
+- i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für die Erstellung von grösseren Wasserwerken.[^26]
 
-###### § 61[^26] 3. Delegation
+###### § 61[^27] 3. Delegation
 
 Der Regierungsrat ordnet, soweit erforderlich, die Einzelheiten der in diesem Gesetz vorgeschriebenen Verfahren. Er ist insbesondere ermächtigt, die Schatzung von Grundstücken im Perimeterverfahren zu regeln.
 
-###### § 62[^27] 4. Referendum, Publikation, Inkrafttreten
+###### § 62[^28] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^28]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^29]
 
-[^1]: GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591), vom 28. März 2007 (Umsetzung NFA, GS 21-121c), vom 19. September 2007 (PBG, GS 21-146i), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80al) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591), vom 28. März 2007 (Umsetzung NFA, GS 21-121c), vom 19. September 2007 (PBG, GS 21-146i), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80al), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9l).
 [^2]: Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997 Nein (Abl 1973 1173); Änderungen vom 28. April 1989 in der Volksabstimmung vom 26. November 1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4429 Nein (Abl 2007 2188).
 [^3]: Abs. 3 aufgehoben am 19. April 2000.
-[^4]: Abs. 2 in der Fassung vom 19. April 2000.
-[^5]: Fassung vom 26. April 1989.
+[^4]: Abs. 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 25. Oktober 2017.
+[^5]: SR 272.
 [^6]: Fassung vom 26. April 1989.
-[^7]: Abs. 2 in der Fassung vom 19. September 2007.
-[^8]: Abs. 3 neu eingefügt am 28. März 2007.
-[^9]: SR 721.100.
-[^10]: Fassung vom 19. April 2000.
-[^11]: Abs. 1 und 2 in der Fassung vom 28. März 2007.
-[^12]: Abs. 2 in der Fassung vom 14. September 1978.
-[^13]: Abs. 3 neu eingefügt am 28. März 2007.
-[^14]: Abs. 1 in der Fassung vom 19. April 2000.
-[^15]: Fassung vom 28. März 2007; Abs. 3 und 4 neu.
-[^16]: Fassung vom 28. März 2007.
-[^17]: GS 5-594, 9-131, 14-480.
-[^18]: GS 13-116.
-[^19]: GS 9-272.
-[^20]: GS 14-351.
-[^21]: RGS II 323, GS 2-432.
-[^22]: GS 3-51, 11-272.
-[^23]: GS 6-335.
-[^24]: GS 5-603.
-[^25]: GS 10-251.
-[^26]: Abs. 1 aufgehoben am 25. September 2013.
-[^27]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^28]: In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^7]: Fassung vom 26. April 1989.
+[^8]: Abs. 2 in der Fassung vom 19. September 2007.
+[^9]: Abs. 3 neu eingefügt am 28. März 2007.
+[^10]: SR 721.100.
+[^11]: Fassung vom 19. April 2000.
+[^12]: Abs. 1 und 2 in der Fassung vom 28. März 2007.
+[^13]: Abs. 2 in der Fassung vom 14. September 1978.
+[^14]: Abs. 3 neu eingefügt am 28. März 2007.
+[^15]: Abs. 1 in der Fassung vom 19. April 2000.
+[^16]: Fassung vom 28. März 2007; Abs. 3 und 4 neu.
+[^17]: Fassung vom 28. März 2007.
+[^18]: GS 5-594, 9-131, 14-480.
+[^19]: GS 13-116.
+[^20]: GS 9-272.
+[^21]: GS 14-351.
+[^22]: RGS II 323, GS 2-432.
+[^23]: GS 3-51, 11-272.
+[^24]: GS 6-335.
+[^25]: GS 5-603.
+[^26]: GS 10-251.
+[^27]: Abs. 1 aufgehoben am 25. September 2013.
+[^28]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^29]: In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
