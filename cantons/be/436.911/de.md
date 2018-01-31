@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/113568/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/113570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die deutschsprachige Pädagogische Hochschule (PHV)
-vom 13.04.2005 (Stand 01.08.2017)
+vom 13.04.2005 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 Absatz 4, 19 Absatz 2, 20 Absatz 6, 21 Absatz 2, 22 Ab satz 4, 23 Absatz 4, 24 Absatz 2, 25 Absatz 2, 26 Absatz 2, 27 Absatz 2, 30 Ab satz 4, 31 Absatz 4, 41 Absatz 3, 42 Absatz 4, 53 Absatz 4, 54 Absatz 3, 56 Ab satz 3, 57 Absatz 4, 61 Absatz 1 Buchstabe b und Absätze 2 und 4 des Geset zes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG1)),
@@ -741,22 +741,16 @@ muss dieses weitere Fach im Fachstudium als Nebenfach bzw. Minor im Umfang von m
 entscheidet die Rektorin oder der Rektor. *
 
 15
+Art. 37 *
+1
+…*
 
 436.911
-
-Art. 37 *
 Schulische Heilpädagogik *
-1
-Zum Studium der Schulischen Heilpädagogik wird zugelassen, wer *
-a*
 
-über ein schweizerisch anerkanntes Lehrdiplom für die Vorschulstufe, die
-Primarstufe, die Sekundarstufe l oder II verfügt und
-b
-den Nachweis über mindestens zwei Jahre unterrichtspraktische Erfahrung im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad
-nach Erhalt des Lehrdiploms gemäss Buchstaben a erbringt.
 2
-Über die Anerkennung der Gleichwertigkeit ausländischer Vorbildungsausweise gemäss Absatz 1 Buchstabe a entscheidet die Rektorin oder der Rektor.
+
+Über die Anerkennung der Gleichwertigkeit ausländischer Vorbildungsausweise gemäss Artikel 27 Absatz 1 PHG entscheidet die Rektorin oder der Rektor. *
 Art. 38 *
 
 …
@@ -790,16 +784,15 @@ Der Regierungsrat kann auf Antrag des Schulrats unter den Voraussetzungen
 von Absatz 1 sowie Artikel 30 Absatz 2 PHG die Anzahl Studienplätze für den
 entsprechenden Studiengang festlegen und beschliessen, dass Studienanwärterinnen und Studienanwärter für die Zulassung zu jenem Studiengang eine
 Eignungsabklärung absolvieren müssen.
-
-436.911
-
-16
-
 Art. 40
 Eignungsabklärung
 1
 Der Schulrat erlässt auf Antrag der Schulleitung ein Reglement, welches Inhalt und Verfahren der Eignungsabklärung regelt. Das Reglement bedarf der
 Genehmigung der Erziehungsdirektion.
+
+436.911
+
+16
 
 5 Entschädigung der Mitglieder des Schulrats
 Art. 41
@@ -840,23 +833,24 @@ Die Rekurskommission setzt sich zusammen aus
 a
 b
 c
-1)
 
 drei Dozentinnen oder Dozenten,
 einer weiteren Mitarbeiterin oder einem weiteren Mitarbeiter,
 einer Studentin oder einem Studenten.
-BSG 152.256
-
-17
-
-436.911
 
 Art. 44
 Beschlussfähigkeit und Beschlussfassung
 1
 Die Rekurskommission ist beschlussfähig, wenn mindestens drei Mitglieder
 anwesend sind.
+1)
+
+BSG 152.256
+
+17
 2
+
+436.911
 
 Sie entscheidet mit der Mehrheit der Stimmen der Anwesenden.
 
@@ -898,15 +892,15 @@ mit der Pädagogischen Hochschule.
 
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 48e
 Absätze 2 und 3 bestimmt.
+4
+
+Zur Beurteilung der Zielerreichung werden im Leistungsauftrag Indikatoren
+und Sollwerte festgelegt.
 
 436.911
 
 18
 
-4
-
-Zur Beurteilung der Zielerreichung werden im Leistungsauftrag Indikatoren
-und Sollwerte festgelegt.
 5
 
 Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen
@@ -943,14 +937,14 @@ Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit d
 Art. 48a * Tätigkeitsschwerpunkte
 1
 Die Tätigkeitsschwerpunkte im Geschäftsbericht der Pädagogischen Hochschule umfassen eine Übersicht über generelle Entwicklungen sowie über prägende Ereignisse im Berichtsjahr.
+Art. 48b * Jahresrechnung
+1
+Die Jahresrechnung der Pädagogischen Hochschule besteht aus Bilanz, Erfolgsrechnung, Geldflussrechnung und einem Anhang.
 
 19
 
 436.911
 
-Art. 48b * Jahresrechnung
-1
-Die Jahresrechnung der Pädagogischen Hochschule besteht aus Bilanz, Erfolgsrechnung, Geldflussrechnung und einem Anhang.
 2
 
 Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel
@@ -992,14 +986,13 @@ Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung de
 5
 
 Der Regierungsrat führt mit der Pädagogischen Hochschule in der Regel jährlich ein Gespräch über bildungspolitische Herausforderungen und Schwerpunkte.
+6
+
+Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
 
 436.911
 
 20
-
-6
-
-Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
 
 8.1d Finanzierung *
 Art. 48e * Jährlicher Kantonsbeitrag
@@ -1044,15 +1037,19 @@ Art. 48g * Grundsätze der Rechnungslegung
 1
 Die Pädagogische Hochschule führt eine eigene Rechnung. Diese beinhaltet
 eine Finanzbuchhaltung und eine Betriebsbuchhaltung.
+2
+
+Die Finanzbuchhaltung entspricht dem Rechnungslegungsstandard SWISS
+GAAP FER1).
+1)
+
+Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
+SWISS GAAP FER; zu beziehen bei: http://www.verlagskv.ch/ (Webshop).
 
 21
 
 436.911
 
-2
-
-Die Finanzbuchhaltung entspricht dem Rechnungslegungsstandard SWISS
-GAAP FER1).
 3
 
 Die Betriebsbuchhaltung entspricht dem Leitfaden der Schweizerischen Konferenz der Rektorinnen und Rektoren der Pädagogischen Hochschulen zur Erstellung der Kostenrechnung für Pädagogische Hochschulen. 2)
@@ -1096,12 +1093,9 @@ Die Gehaltsadministration der Pädagogischen Hochschule erfolgt mittels Personal
 
 Der Kanton und die Pädagogische Hochschule schliessen einen Vertrag über
 die zu erbringenden Leistungen sowie über ihre Rechte und Pflichten ab.
-1)
 
 2)
 
-Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
-SWISS GAAP FER; zu beziehen bei: http://www.verlagskv.ch/ (Webshop).
 Zu beziehen bei der Schweizerischen Konferenz der Rektorinnen und Rektoren der Pädagogischen Hochschulen (COHEP), Thunstrasse 43a, 3005 Bern; http://www.cohep.ch/.
 
 436.911
@@ -1886,8 +1880,8 @@ geändert
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2198,6 +2192,8 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+20.09.2017
+20.09.2017
 
 436.911
 Inkrafttreten
@@ -2221,6 +2217,8 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.02.2018
+01.02.2018
 
 Element
 Art. 37 Abs. 1
@@ -2243,6 +2241,8 @@ Art. 15b Abs. 6
 Art. 30a Abs. 1
 Titel T5
 Art. T5-1
+Art. 37 Abs. 1
+Art. 37 Abs. 2
 
 Änderung
 geändert
@@ -2265,6 +2265,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
+geändert
 
 BAG-Fundstelle
 15-42
@@ -2287,6 +2289,8 @@ BAG-Fundstelle
 16-045
 16-045
 16-045
+17-044
+17-044
 
 436.911
 
@@ -2557,9 +2561,9 @@ Art. 36 Abs. 6
 Art. 37
 Art. 37
 Art. 37 Abs. 1
+Art. 37 Abs. 1
 Art. 37 Abs. 1, a
 Art. 37 Abs. 1, a
-Art. 38
 
 436.911
 Beschluss
@@ -2605,9 +2609,9 @@ Beschluss
 12.03.2008
 06.05.2015
 06.05.2015
+20.09.2017
 10.01.2013
 10.01.2013
-06.05.2015
 
 Inkrafttreten
 01.08.2011
@@ -2652,9 +2656,9 @@ Inkrafttreten
 01.06.2008
 01.08.2015
 01.08.2015
+01.02.2018
 01.08.2013
 01.01.2014
-01.08.2015
 
 Änderung
 geändert
@@ -2699,9 +2703,9 @@ geändert
 geändert
 Titel geändert
 geändert
-geändert
-geändert
 aufgehoben
+geändert
+geändert
 
 BAG-Fundstelle
 11-50
@@ -2746,12 +2750,14 @@ BAG-Fundstelle
 08-37
 15-42
 15-42
+17-044
 13-9
 13-95
-15-42
 
 436.911
 Element
+Art. 37 Abs. 2
+Art. 38
 Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1, a
@@ -2795,11 +2801,11 @@ Art. 52 Abs. 2
 Art. 52 Abs. 3
 Art. 53
 Art. 53 Abs. 1
-Art. 53 Abs. 2
-Art. 55 Abs. 1
 
 36
 Beschluss
+20.09.2017
+06.05.2015
 10.01.2013
 10.01.2013
 25.05.2011
@@ -2843,10 +2849,10 @@ Beschluss
 25.05.2011
 06.05.2015
 06.05.2015
-06.05.2015
-09.11.2011
 
 Inkrafttreten
+01.02.2018
+01.08.2015
 01.08.2013
 01.01.2014
 01.08.2011
@@ -2890,11 +2896,11 @@ Inkrafttreten
 01.08.2011
 01.08.2015
 01.08.2015
-01.08.2015
-01.01.2012
 
 Änderung
 geändert
+aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
@@ -2936,11 +2942,11 @@ geändert
 geändert
 eingefügt
 Titel geändert
-geändert
-eingefügt
 geändert
 
 BAG-Fundstelle
+17-044
+15-42
 13-9
 13-95
 11-50
@@ -2984,11 +2990,11 @@ BAG-Fundstelle
 11-50
 15-42
 15-42
-15-42
-11-134
 
 37
 Element
+Art. 53 Abs. 2
+Art. 55 Abs. 1
 Art. 56a
 Art. 58 Abs. 1
 Art. 58a
@@ -3012,6 +3018,8 @@ Art. T5-1
 
 436.911
 Beschluss
+06.05.2015
+09.11.2011
 25.05.2011
 25.05.2011
 12.03.2008
@@ -3034,6 +3042,8 @@ Beschluss
 22.06.2016
 
 Inkrafttreten
+01.08.2015
+01.01.2012
 01.08.2011
 01.08.2011
 01.06.2008
@@ -3059,6 +3069,8 @@ Inkrafttreten
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3078,6 +3090,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+15-42
+11-134
 11-50
 11-50
 08-37
