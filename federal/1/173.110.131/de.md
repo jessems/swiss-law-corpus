@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Reglement vom 20. November 2006 für das Bundesgericht (BGerR)"
 short: "BGerR"
 lang: "de"
-version: "2014-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20140317/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20140317-de-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20180201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20180201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesgericht
 173.110.131
 
 (BGerR)
-vom 20. November 2006 (Stand am 17. März 2014)
+vom 20. November 2006 (Stand am 1. Februar 2018)
 
 Das Bundesgericht,
 gestützt auf die Artikel 13 und 15 Absatz 1 Buchstabe a des Bundesgerichtsgesetzes
@@ -61,10 +61,14 @@ Aufgaben
 (Art. 15 Abs. 1 BGG)
 
 1 Das Gesamtgericht nimmt die Aufgaben gemäss Artikel 15 Absatz 1 BGG wahr.
+2 …2
 
 AS 2006 5635
 1
 SR 173.110
+2
+Aufgehoben durch Ziff. I der V des BGer vom 17. März 2014, in Kraft seit 17. März 2014
+(AS 2014 955).
 
 1
 
@@ -72,7 +76,6 @@ SR 173.110
 
 Eidgenössische richterliche Behörden
 
-2 …2
 3 Es wählt das dritte Mitglied der Verwaltungskommission.
 4 Es bestellt auf Antrag der Verwaltungskommission die Abteilungen und wählt deren
 
@@ -117,26 +120,16 @@ Wahlzettel nicht gezählt. Im Übrigen gilt Artikel 131 des Parlamentsgesetzes v
 4 Bei mehr als zwei Kandidaten scheidet nach jedem Wahlgang der Kandidat oder die
 
 Kandidatin mit der geringsten Stimmenzahl aus.
-
-2
-3
-
-2
-
-Aufgehoben durch Ziff. I der V des BGer vom 17. März 2014, in Kraft seit 17. März 2014
-(AS 2014 955).
-SR 171.10
-
-R für das Bundesgericht
-
 Art. 6
-
-173.110.131
 
 Einberufung
 (Art. 15 BGG)
 
 1 Die Einberufung des Gesamtgerichts können verlangen:
+
+3
+
+2
 
 a.
 
@@ -149,6 +142,11 @@ eine Abteilung;
 c.
 
 mindestens fünf Mitglieder des Gesamtgerichts.
+SR 171.10
+
+Bundesgericht. Reglement
+
+173.110.131
 
 2 Das Gesamtgericht wird vom Präsidenten oder von der Präsidentin des Bundes-
 
@@ -193,13 +191,7 @@ Reglements).
 
 ordentlichen Richter und Richterinnen melden als koordinationsbedürftig
 erkannte Rechtsfragen der Präsidentenkonferenz.
-
-3
-
-173.110.131
 Art. 10
-
-Eidgenössische richterliche Behörden
 
 Zusammenarbeit mit anderen Organen
 (Art. 16 Abs. 2 und 17 Abs. 4 BGG)
@@ -211,6 +203,17 @@ Generalsekretariat die gemeinsamen Bedürfnisse der Abteilungen.
 
 2 Der Präsident oder die Präsidentin des Bundesgerichts wirkt an den Sitzungen und
 Beschlüssen der Präsidentenkonferenz mit beratender Stimme mit.4
+
+4
+
+Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6415).
+
+3
+
+173.110.131
+
+Eidgenössische richterliche Behörden
 
 4. Abschnitt: Verwaltungskommission
 Art. 11
@@ -256,8 +259,14 @@ ausserhalb der ordentlichen zweijährigen Organisationsperiode;
 
 c.6 die Umteilung von Sachgebieten oder von Gruppen von Geschäften zur
 Ausgleichung der Geschäftslast zwischen den Abteilungen.
+2 Bevor die Verwaltungskommission Entscheide gemäss Absatz 1 trifft, hört sie die
 
-4
+Präsidentenkonferenz an. Vor einem Entscheid gemäss Absatz 1 Buchstabe a und b
+hört sie zusätzlich die betroffene Person an.
+3 Die Verwaltungskommission bereitet den Geschäftsbericht zuhanden des Gesamt-
+
+gerichts vor.
+
 5
 6
 
@@ -267,20 +276,10 @@ Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 
 (AS 2008 6415).
 Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
 
-R für das Bundesgericht
+Bundesgericht. Reglement
 
 173.110.131
-
-2 Bevor die Verwaltungskommission Entscheide gemäss Absatz 1 trifft, hört sie die
-
-Präsidentenkonferenz an. Vor einem Entscheid gemäss Absatz 1 Buchstabe a und b
-hört sie zusätzlich die betroffene Person an.
-3 Die Verwaltungskommission bereitet den Geschäftsbericht zuhanden des Gesamt-
-
-gerichts vor.
 
 5. Abschnitt: Stab der Leitungsorgane
 Art. 13
@@ -326,12 +325,6 @@ Protokolle
 Die Protokolle der Sitzungen des Gesamtgerichts, der Verwaltungskommission und
 der Präsidentenkonferenz stehen den ordentlichen Richtern und Richterinnen jederzeit zur Einsicht offen.
 
-5
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
 2. Kapitel: Nebenamtliche Richter und Richterinnen
 Art. 16
 
@@ -342,6 +335,12 @@ Zuteilung und Einsatz
 
 richtet sich nach ihren besonderen Kenntnissen, ihrer Amtssprache sowie nach der
 Arbeitsbelastung und den Bedürfnissen der Abteilungen.
+5
+
+173.110.131
+
+Eidgenössische richterliche Behörden
+
 2 Bei der Zuteilung sind die Vertretung der Geschlechter und die Verfügbarkeit der
 
 nebenamtlichen Richter und Richterinnen angemessen zu berücksichtigen.
@@ -384,20 +383,8 @@ Bewilligungspflicht
 
 a.
 
-7
-
-6
-
 Mitwirkung in Schiedsgerichten, Rechtsprechungsorganen und Expertenkommissionen sowie Mandate für Mediationen und Gutachten, soweit ein
 öffentliches Interesse besteht;
-Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der
-nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
-Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen
-(BBl 2007 187)
-
-R für das Bundesgericht
-
-173.110.131
 
 b.
 
@@ -412,7 +399,21 @@ wirtschaftlichen Organisationen.
 2 Keine Bewilligung benötigt, wer Bücher oder Aufsätze verfassen, Vorträge halten
 
 oder an Kongressen und Fachtagungen teilnehmen will.
+
+7
+
+6
+
+Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der
+nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
+Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen
+(BBl 2007 187)
+
+Bundesgericht. Reglement
+
 Art. 20
+
+173.110.131
 
 Bewilligungsverfahren
 (Art. 17 Abs. 4 Bst. h BGG)
@@ -535,7 +536,7 @@ Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 
 Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6415).
 
-R für das Bundesgericht
+Bundesgericht. Reglement
 
 173.110.131
 
@@ -702,7 +703,7 @@ SR 101
 Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6977).
 
-R für das Bundesgericht
+Bundesgericht. Reglement
 
 1.
 2.
@@ -878,7 +879,7 @@ SR 272
 Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6387).
 
-R für das Bundesgericht
+Bundesgericht. Reglement
 
 4.
 b.
@@ -1038,7 +1039,7 @@ SR 831.40
 Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6415).
 
-R für das Bundesgericht
+Bundesgericht. Reglement
 
 173.110.131
 
@@ -1194,7 +1195,7 @@ b.
 Sprache; dabei soll soweit möglich die Muttersprache des Referenten oder der
 Referentin der Verfahrenssprache entsprechen;
 
-R für das Bundesgericht
+Bundesgericht. Reglement
 
 173.110.131
 
@@ -1244,8 +1245,8 @@ Kenntnis gebracht.
 Art. 43
 
 Vorbereitung der Sitzungen
-(Art. 58 BGG)
 
+(Art. 58 BGG)
 1 Die Präsidenten und Präsidentinnen der Abteilungen laden zu den Sitzungen mit
 
 einer Traktandenliste ein.
@@ -1335,7 +1336,7 @@ unterschrieben.
 
 18
 
-R für das Bundesgericht
+Bundesgericht. Reglement
 
 173.110.131
 
@@ -1349,6 +1350,11 @@ sidiums oder des Instruktionsrichters bzw. der Instruktionsrichterin vom Kanzlei
 6 Bei Verhinderung unterzeichnen das anwesende amtsälteste Mitglied des Spruch-
 
 körpers und der vertretungsberechtigte Gerichtsschreiber oder die vertretungsberechtigte Gerichtsschreiberin.41
+7 Zählt ein Fall mindestens zwanzig Verfahrensbeteiligte, so können Urteile, Urteils-
+
+dispositive und die Verfügungen, die vom Gerichtsschreiber oder von der Gerichtsschreiberin mitzuunterzeichnen sind, in Form einer vom Gerichtsschreiber oder von
+der Gerichtsschreiberin beglaubigten Ausfertigung zugestellt werden. Das Original
+wird gemäss den Absätzen 2, 3 und 6 unterschrieben und am Bundesgericht archiviert.42
 Art. 48
 
 Kleidung
@@ -1375,6 +1381,7 @@ einschliesslich der wissenschaftlichen Dienste vor.
 39
 40
 41
+42
 
 a.
 
@@ -1384,6 +1391,20 @@ b.
 
 die Koordination und Kontrolle der wissenschaftlichen und administrativen
 Dienste;
+
+Eingefügt durch Ziff. I der V des BGer vom 9. Dez. 2010 (AS 2010 6387). Fassung gemäss
+Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
+Eingefügt durch Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012
+(AS 2012 3945).
+Ursprünglich Abs. 4.
+Eingefügt durch Ziff. I der V des BGer vom 27. Nov. 2017, in Kraft seit 1. Febr. 2018
+(AS 2018 47).
+
+19
+
+173.110.131
+
+Eidgenössische richterliche Behörden
 
 c.
 
@@ -1402,21 +1423,10 @@ f.
 
 das Publikationswesen, die Information und die Öffentlichkeitsarbeit gemäss
 dem Informationsreglement sowie gesellschaftliche Anlässe;
-Eingefügt durch Ziff. I der V des BGer vom 9. Dez. 2010 (AS 2010 6387). Fassung gemäss
-Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
-Eingefügt durch Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012
-(AS 2012 3945).
-Ursprünglich Abs. 4.
-
-19
-
-173.110.131
-
-Eidgenössische richterliche Behörden
 
 g.
 
-die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 200142 sowie für die Vorbereitung der in die Kompetenz der Verwaltungskommission fallenden Personalentscheidungen;
+die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 200143 sowie für die Vorbereitung der in die Kompetenz der Verwaltungskommission fallenden Personalentscheidungen;
 
 h.
 
@@ -1457,7 +1467,18 @@ tragen sind, zeichnet der Generalsekretär oder die Generalsekretärin allein.
 2 Er oder sie kann die Unterschriftenberechtigung für bestimmte Geschäfte an andere
 
 Personen delegieren.
+
+43
+
+20
+
+SR 172.220.114
+
+Bundesgericht. Reglement
+
 Art. 53
+
+173.110.131
 
 Personalaufsicht
 (Art. 26 BGG)
@@ -1466,57 +1487,25 @@ Der Generalsekretär oder die Generalsekretärin und die leitenden Angestellten 
 verantwortlich für die Aufsicht über das Personal, soweit die Aufsicht nicht von den
 Abteilungspräsidien wahrgenommen wird.
 
-42
-
-20
-
-SR 172.220.114
-
-R für das Bundesgericht
-
-173.110.131
-
 2. Kapitel: Rekurskommission
 Art. 54
 
 Zusammensetzung
-(Art. 28 Abs. 2 BGG)43
+(Art. 28 Abs. 2 BGG)44
 
 1 Die Rekurskommission besteht aus drei ordentlichen Richtern oder Richterinnen.
-2 …44
+2 …45
 3 Den Vorsitz führt der Richter oder die Richterin mit dem höchsten Amtsalter.
 
 Art. 55
 
 Zuständigkeit
-(Art. 13 und 28 Abs. 2 BGG)45
+(Art. 13 und 28 Abs. 2 BGG)46
 
 Die Rekurskommission beurteilt Streitigkeiten nach folgenden Bestimmungen:
-a.46 Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 200647 über
+a.47 Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 200648 über
 die Verwaltungsgebühren des Bundesgerichts; sie beurteilt auch Streitigkeiten betreffend andere Verfügungen des Generalsekretariats über den Kosteneinzug;
-b.
 
-Artikel 28 BGG und Artikel 64 dieses Reglements betreffend das Öffentlichkeitsprinzip in der Verwaltung;
-
-c.
-
-Artikel 16 der Verordnung des Bundesgerichts vom 27. September 199748
-zum Archivierungsgesetz;
-
-d.
-
-Artikel 15 49 der Richtlinien vom 6. November 2006 50 betreffend die Gerichtsberichterstattung am Bundesgericht.
-
-Art. 56
-
-Verfahren
-(Art. 13 BGG)
-
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes
-vom 20. Dezember 196851 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
-Art. 44 ff.).
-
-43
 44
 45
 46
@@ -1525,6 +1514,19 @@ Art. 44 ff.).
 49
 50
 51
+
+b.
+
+Artikel 28 BGG und Artikel 64 dieses Reglements betreffend das Öffentlichkeitsprinzip in der Verwaltung;
+
+c.
+
+Artikel 16 der Verordnung des Bundesgerichts vom 27. September 199749
+zum Archivierungsgesetz;
+
+d.
+
+Artikel 1550 der Richtlinien vom 6. November 200651 betreffend die Gerichtsberichterstattung am Bundesgericht.
 
 Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 2461).
@@ -1539,13 +1541,20 @@ SR 152.21
 Der Verweis wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom
 18. Juni 2004 (SR 170.512) angepasst.
 SR 173.110.133
-SR 172.021
 
 21
 
 173.110.131
+Art. 56
 
 Eidgenössische richterliche Behörden
+
+Verfahren
+(Art. 13 BGG)
+
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes
+vom 20. Dezember 196852 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
+Art. 44 ff.).
 
 4. Titel: Information
 Art. 57
@@ -1606,7 +1615,18 @@ alle End- und Teilentscheide sowie die vom Abteilungspräsidium bezeichneten Vor
 2 Das Abteilungspräsidium trifft die geeigneten Massnahmen zum Persönlichkeits-
 
 schutz der Parteien.
+
+52
+
+22
+
+SR 172.021
+
+Bundesgericht. Reglement
+
 Art. 60
+
+173.110.131
 
 Öffentliche Auflage
 (Art. 59 Abs. 3 BGG)
@@ -1614,14 +1634,7 @@ Art. 60
 Rubrum und Dispositiv aller Urteile werden am Sitz des Bundesgerichts während
 30 Tagen öffentlich und in nicht anonymisierter Form aufgelegt, soweit das Gesetz
 nicht eine Anonymisierung verlangt.
-
-22
-
-R für das Bundesgericht
-
 Art. 61
-
-173.110.131
 
 Medienarbeit
 (Art. 27 BGG)
@@ -1665,25 +1678,16 @@ Art. 64
 
 1 Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses
 
-Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004 52
-gewähren.
+Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 200453 gewähren.
 2 In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich
 
 beantwortet.
 3 Soll der Zugang beschränkt, aufgeschoben oder verweigert werden, so wird das
 
 Gesuch unverzüglich dem Generalsekretariat übermittelt.
-4 Es wird kein Schlichtungsverfahren durchgeführt.
-5 Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in
-
-Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom
-20. Dezember 196853 über das Verwaltungsverfahren.
-
-52
 53
 
 SR 152.3
-SR 172.021
 
 23
 
@@ -1691,16 +1695,21 @@ SR 172.021
 
 Eidgenössische richterliche Behörden
 
+4 Es wird kein Schlichtungsverfahren durchgeführt.
+5 Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in
+
+Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom
+20. Dezember 196854 über das Verwaltungsverfahren.
 6 Beschwerdeinstanz ist die Rekurskommission des Bundesgerichts. Ihr Entscheid ist
 
 endgültig.
 7 Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom
 
-24. Mai 2006 54 ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der
+24. Mai 2006 55 ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der
 Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
 8 Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März
 
-2006 55 über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine
+2006 56 über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine
 Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1
 der Öffentlichkeitsverordnung vom 24. Mai 2006.
 9 Im
@@ -1716,19 +1725,19 @@ Aufhebung bisherigen Rechts
 Folgende Reglemente werden aufgehoben:
 1.
 
-Reglement vom 14. Dezember 197856 für das Schweizerische Bundesgericht;
+Reglement vom 14. Dezember 197857 für das Schweizerische Bundesgericht;
 
 2.
 
-Reglement vom 16. November 1999 57 für das Eidgenössische Versicherungsgericht;
+Reglement vom 16. November 1999 58 für das Eidgenössische Versicherungsgericht;
 
 3.
 
-Reglement vom 22. Februar 199358 über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
+Reglement vom 22. Februar 199359 über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
 
 4.
 
-Reglement vom 16. März 199359 über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
+Reglement vom 16. März 199360 über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
 
 Art. 66
 
@@ -1742,21 +1751,17 @@ Inkrafttreten dieses Reglements erteilt worden sind, bleiben gültig.
 2 Bewilligte Nebenbeschäftigungen, die dem neuen Recht nicht mehr entsprechen,
 
 sind bis spätestens ein Jahr nach Inkrafttreten dieses Reglements zu beenden.
-Art. 67
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2007 in Kraft.
-
 54
 55
 56
 57
 58
 59
+60
 
 24
 
+SR 172.021
 SR 152.31
 SR 173.110.210.2
 [AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1,
@@ -1764,3 +1769,21 @@ SR 173.110.210.2
 [AS 1999 3019, 2001 965 3287 Art. 13]
 [AS 1993 1352]
 [AS 1993 1355]
+
+Bundesgericht. Reglement
+
+Art. 67
+
+173.110.131
+
+Inkrafttreten
+
+Dieses Reglement tritt am 1. Januar 2007 in Kraft.
+
+25
+
+173.110.131
+
+26
+
+Eidgenössische richterliche Behörden
