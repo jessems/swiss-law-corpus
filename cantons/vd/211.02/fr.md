@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.02"
 title: "CODE de droit privé judiciaire vaudois"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b87b9704-ce2d-4b47-82d0-a2fc0e538aea/html"
+version: "2018-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/17e4c0d6-f766-4596-b6a4-bd3edc25dd35/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24246"
 format: "portal-html"
 ---
@@ -415,7 +415,7 @@ décrète
 
 <sup>2</sup> En règle générale, la partie qui succombe est tenue de rembourser à la partie qui a obtenu gain de cause, selon le Tarif du Tribunal cantonal, tous les frais nécessaires causés par le litige.
 
-<sup>3</sup> Il n'est pas perçu de frais judiciaires pour les procédures de mesures protectrices de l'union conjugale.
+<sup>3</sup> Il n'est pas perçu de frais judiciaires pour les procédures de mesures protectrices de l'union conjugale, ni pour celles portant sur des contrats conclus avec des consommateurs au sens de l'article 32 CPC jusqu'aux affaires dont la valeur litigieuse ne dépasse pas CHF 10'000.-.
 
 ###### Art. 38 Langue officielle
 
