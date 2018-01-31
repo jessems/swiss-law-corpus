@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.1"
 title: "Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/181087/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/181088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32121"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Kirch- und Kapellgemeinden öffentlichrechtlich anerkannter Kirchen;
 für den Kanton.
 1
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 1
 
@@ -143,7 +143,7 @@ einer Arbeitgeberin oder einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Si
 beruflichen Vorsorge oder aus anerkannten Formen der gebundenen
 Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton erhalten;
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 3
 
@@ -226,7 +226,7 @@ im Kanton steuerbare Werte erwirbt.
 2 Die Steuerpflicht endet mit dem Tode oder dem Wegzug der steuerpflichtigen Person aus dem Kanton oder mit dem Wegfall der im Kanton
 steuerbaren Werte.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 5
 
@@ -236,7 +236,7 @@ Steuergesetz, StG
 
 3 Die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund persönlicher und wirtschaftlicher Zugehörigkeit werden
 im Übrigen im interkantonalen Verhältnis durch das Bundesgesetz über
-die Harmonisierung der direkten Steuern der Kantone und Gemeinden2
+die Harmonisierung der direkten Steuern der Kantone und Gemeinden 2
 sowie durch die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung bestimmt.
 
 3.
@@ -314,7 +314,7 @@ bis zum Betrag ihrer Gesellschaftsanteile für die Steuern der im Ausland wohnen
 
 1.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 7
 
@@ -401,7 +401,7 @@ nach allen aufgrund des betreffenden Doppelbesteuerungsabkommens
 der Schweiz zugewiesenen Einkommensbestandteilen aus dem Quellenstaat bemessen.
 6
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 9
 
@@ -499,7 +499,7 @@ Jahre.
 Leistung entspricht dem Verkehrswert der Aktie bei Ausübung vermindert
 um den Ausübungspreis.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 11
 
@@ -588,7 +588,7 @@ Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere:
 Zinsen aus Guthaben, einschliesslich ausbezahlten Erträgen aus
 rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im Erlebensfall oder bei Rückkauf, ausser wenn diese Kapitalversicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 13
 
@@ -665,7 +665,7 @@ vor Beginn der Steuerperiode derart festzulegen, dass Marktmietwerte
 erreicht werden.
 4 Der steuerbare Eigenmietwert von Grundstücken, die von der steuerpflichtigen Person an ihrem Wohnsitz dauernd selbst bewohnt werden,
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 15
 
@@ -742,7 +742,7 @@ allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenom
 für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 9. die Zahlung von Genugtuungssummen;
 10. die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 17
 
@@ -848,7 +848,7 @@ Art. 32
 
 1 Werden Gegenstände des betriebsnotwendigen Anlagevermögens ersetzt, so können die stillen Reserven auf die als Ersatz erworbenen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 19
 
@@ -927,7 +927,7 @@ Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung
 berufliche Alters-, Hinterlassenen- und Invalidenvorsorge;
 6. die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 21
 
@@ -946,7 +946,7 @@ b) für die übrigen Steuerpflichtigen im jeweils geltenden Umfang
 von Art. 212 Abs. 1 DBG4.
 Für Steuerpflichtige ohne Beiträge gemäss den Ziff. 4 und 5 erhöhen
 sich diese Abzüge um die Hälfte. Diese Abzüge erhöhen sich für jedes Kind, für das ein Abzug nach Art. 39 Abs. 1 Ziff. 1 gewährt wird
-im jeweils geltenden Umfang von Art. 212 Abs. 1 DBG4.
+im jeweils geltenden Umfang von Art. 212 Abs. 1 DBG 4.
 8.41 die nachgewiesenen Kosten, jedoch höchstens Fr. 7 900.-, für die
 Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem
 kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder
@@ -1005,7 +1005,7 @@ und ihrer Familie sowie der durch die berufliche Stellung der steuerpflichtigen 
 4. die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung von Vermögensgegenständen;
 5. sämtliche Steuern und Steuerbussen, die aufgrund dieses Gesetzes, des Bundesgesetzes über die direkte Bundessteuer sowie aufgrund gleichartiger ausländischer Erlasse erhoben werden.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 23
 
@@ -1113,7 +1113,7 @@ Haftung, Genossenschaftsanteilen, und Partizipationsscheinen (einschliesslich Gr
 sowie Beteiligungen an Körperschaften gemäss Art. 65 Abs. 1 Ziff. 2, ermässigt sich die Steuer gemäss Abs. 1 beziehungsweise Abs. 2 auf der
 Grundlage des Steuersatzes, der dem gesamten steuerbaren Einkommen entspricht, um die Hälfte, wenn diese Beteiligungsrechte mindestens
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 25
 
@@ -1189,7 +1189,7 @@ natürlichen Personen werden vom Regierungsrat durch gleichmässige
 Anpassung der Stufen des Einkommenssteuertarifs gemäss Art. 40, der
 Sozialabzüge gemäss Art. 39 sowie der Abzüge und Einkommensgrenzen gemäss Art. 35 und 36 ausgeglichen. Die Beträge sind auf Fr. 100.auf- oder abzurunden.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 27
 
@@ -1286,7 +1286,7 @@ der Bauzone werden zum Realwert geschätzt.
 4 Sind am Ende der Steuerperiode oder am Ende der Steuerpflicht wertvermehrende Investitionen in der massgebenden Güterschatzung noch
 nicht berücksichtigt, so sind 80 Prozent dieser Investitionen zur bestehenden Güterschatzung hinzuzurechnen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 29
 
@@ -1402,7 +1402,7 @@ Steuerertrag
 Der Ertrag der Kopfsteuer wird der politischen Gemeinde am Wohnsitz
 der steuerpflichtigen Person zugewiesen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 31
 
@@ -1504,9 +1504,9 @@ des kantonalen Rechts;
 1.
 
 2 Den übrigen juristischen Personen gleichgestellt sind die kollektiven
-Kapitalanlagen mit direktem Grundbesitz gemäss Art. 58 KAG 33. Die Investmentgesellschaften mit festem Kapital gemäss Art. 110 KAG 33 werden wie Kapitalgesellschaften besteuert.32
+Kapitalanlagen mit direktem Grundbesitz gemäss Art. 58 KAG 33. Die Investmentgesellschaften mit festem Kapital gemäss Art. 110 KAG 33 werden wie Kapitalgesellschaften besteuert. 32
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 33
 
@@ -1594,7 +1594,7 @@ Grundsätze
 der Verlegung ihres Sitzes oder ihrer tatsächlichen Verwaltung in den
 Kanton oder mit dem Erwerb von im Kanton steuerbaren Werten.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 35
 
@@ -1684,7 +1684,7 @@ Steuerpflicht befreiten institutionellen Begünstigten gemäss Art. 2
 2.
 3.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 37
 
@@ -1780,7 +1780,7 @@ tätige Unternehmen überwiegend an nahestehende Personen erbringen,
 sind zum jeweiligen Marktpreis, zu den jeweiligen Gestehungskosten zuzüglich eines angemessenen Aufschlages oder zum jeweiligen Endverkaufspreis abzüglich einer angemessenen Gewinnmarge zu bewerten.
 Das Ergebnis eines jeden Unternehmens ist entsprechend zu berichtigen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 39
 
@@ -1870,7 +1870,7 @@ direkt oder indirekt gehaltene Beteiligungen von mindestens 20 Prozent
 am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder
 Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Die Übertragung auf eine Tochter-
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 41
 
@@ -1957,7 +1957,7 @@ Kapitalanlagen32
 2 Von den steuerbaren Erträgen der Vereine können die zur Erzielung
 dieser Erträge erforderlichen Aufwendungen in vollem Umfang abgezogen werden, andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 43
 
@@ -2046,7 +2046,7 @@ Ziff. 2 war; fällt die Beteiligungsquote infolge Teilveräusserung unter
 am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert von
 mindestens einer Million Franken hatten.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 45
 
@@ -2137,7 +2137,7 @@ stillen Reserven.
 2 Steuerbar ist mindestens das einbezahlte Aktien-, Grund- oder
 Stammkapital, einschliesslich des einbezahlten Partizipationskapitals.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 47
 
@@ -2242,7 +2242,7 @@ Juristische Personen haben für ihre im Kanton gelegenen Grundstücke
 eine Minimalsteuer zu entrichten, sofern deren Ertrag höher ausfällt als
 die Leistung der juristischen Person aufgrund der Gewinn- und Kapitalsteuer.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 49
 
@@ -2342,7 +2342,7 @@ der Anzahl ihrer Kirchenmitglieder.
 
 Die interne Verteilung innerhalb der Kirchen regeln diese selbst.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 51
 
@@ -2438,7 +2438,7 @@ den Steuerabzug auszustellen;
 3. die zurückbehaltenen oder eingeforderten Quellensteuern periodisch dem Kantonalen Steueramt abzuliefern, mit ihm darüber abzurechnen und ihm zur Kontrolle der Steuererhebung Einblick in alle
 Unterlagen zu gewähren.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 53
 
@@ -2534,7 +2534,7 @@ Art. 122
 1 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung
 im Kanton sowie von ausländischen Unternehmen, die im Kanton Be-
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 55
 
@@ -2641,7 +2641,7 @@ Bezugsprovision
 für ihre oder seine Mitwirkung eine Bezugsprovision. Der Regierungsrat
 legt den Ansatz fest, höchstens aber auf vier Prozent.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 57
 
@@ -2739,7 +2739,7 @@ Gegenstand
 
 Der Veräusserung von Grundstücken sind gleichgestellt:
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 59
 
@@ -2814,7 +2814,7 @@ Von der Steuerpflicht sind befreit:
 6. Handänderungen bei Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder drohender Enteignungen;
 7. Handänderungen, an denen der Kanton und seine Anstalten sowie
 seine Gemeinden und deren Anstalten als Veräusserer oder Erwerber beteiligt sind, sofern die Grundstücke unmittelbar öffentlichen oder gemeinnützigen Zwecken oder Kultuszwecken gedient haben oder dienen werden;
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 61
 
@@ -2904,7 +2904,7 @@ Steuersubjekt, Steuerpflicht
 haften für die Grundstückgewinnsteuer während fünf Jahren seit der Handänderung solidarisch.41
 4 Die Steuerpflicht und Solidarhaftung bestehen unabhängig anderslautender Parteivereinbarungen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 63
 
@@ -2991,7 +2991,7 @@ der Wert der eigenen Arbeit, der nicht als Einkommen oder Ertrag
 
 1.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 65
 
@@ -3157,7 +3157,7 @@ Erbfolge, von Erbvertrag oder letztwilliger Verfügung, namentlich durch
 Erbeneinsetzung oder Vermächtnis, Schenkung auf den Todesfall, Errichtung einer Stiftung auf den Todesfall oder Nacherbeneinsetzung.
 2
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 67
 
@@ -3247,7 +3247,7 @@ oder der Erbgang im Kanton eröffnet wurde;
 2. die Schenkerin oder der Schenker im Zeitpunkt der Zuwendung seinen Wohnsitz im Kanton hatte;
 3. im Kanton gelegene Grundstücke oder Rechte an solchen übergehen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 69
 
@@ -3334,7 +3334,7 @@ Urgrosseltern;
 welchen Voraussetzungen und wie bei Zuwendungen an und aus Stiftungen das Verhältnis zwischen Destinatärin oder Destinatär und Stifterin
 oder Stifter berücksichtigt wird.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 71
 
@@ -3438,7 +3438,7 @@ Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)5;
 2.
 3.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 73
 
@@ -3447,10 +3447,10 @@ Stand: 1. August 2017
 Steuergesetz, StG
 
 7.35 die Festlegung des Mehrwertes gemäss Art. 7 des Einführungsgesetzes zum Bundesgesetz über den Wald11;
-35
-8. die Schatzungen gemäss § 3 der Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht12;
-35
-9. die Durchführung von Verkehrswert- und Ertragswertschatzungen.
+47
+8. die Schatzungen der durch die Bundesgesetzgebung vorgesehenen
+Werte landwirtschaftlicher Gewerbe und Grundstücke;
+9.35 die Durchführung von Verkehrswert- und Ertragswertschatzungen.
 Art. 172
 
 …35
@@ -3469,7 +3469,7 @@ Gemeindesteueramt
 
 1 Jede politische Gemeinde kann zur Mitwirkung beim Vollzug der Steuergesetzgebung ein Gemeindesteueramt führen; mehrere Gemeinden
 können gemeinsam ein Steueramt führen.25
-2 Besteht ein Gemeindesteueramt, erfolgt die Veranlagung der Selbständigerwerbenden sowie der übrigen natürlichen Personen unter Vorbehalt von Art. 169 Abs. 2 Ziff. 1 in der entsprechenden Gemeinde.25
+2 Besteht ein Gemeindesteueramt, erfolgt die Veranlagung der Selbständigerwerbenden sowie der übrigen natürlichen Personen unter Vorbehalt von Art. 169 Abs. 2 Ziff. 1 in der entsprechenden Gemeinde. 25
 3 Den für die Veranlagung verantwortlichen Personen obliegt die Durchführung von Steuerstrafverfahren und die Festsetzung von Steuerbussen
 in leichten Fällen gemäss Art. 247.
 
@@ -3531,7 +3531,7 @@ wenn sie vermuten, dass eine Veranlagung unvollständig ist.
 3 Die gleiche Pflicht zur Amtshilfe haben Organe von Körperschaften
 und Anstalten, soweit sie Aufgaben der öffentlichen Verwaltung wahrnehmen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 75
 
@@ -3609,7 +3609,7 @@ oder von ihr unterzeichneten Akten Einsicht zu nehmen.
 3 Wird einer steuerpflichtigen Person die Einsichtnahme in ein Aktenstück verweigert, darf darauf zum Nachteil der steuerpflichtigen Person
 nur abgestellt werden, wenn ihr die Behörde von dem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis und ausserdem Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel zu bezeichnen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 77
 
@@ -3720,7 +3720,7 @@ Die Verjährung beginnt neu mit:
 jeder auf Feststellung oder Geltendmachung der Steuerforderung
 gerichteten Amtshandlung, die einer steuerpflichtigen oder mithaftenden Person zur Kenntnis gebracht wird;
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 79
 
@@ -3761,7 +3761,9 @@ Art. 191
 
 Aufgaben der Veranlagungsinstanzen
 
-1 Die Veranlagungsinstanzen stellen zusammen mit der steuerpflichtigen Person die für eine vollständige und richtige Besteuerung massgebenden tatsächlichen und rechtlichen Verhältnisse fest.
+Die Veranlagungsinstanzen stellen zusammen mit der steuerpflichtigen Person die für eine vollständige und richtige Besteuerung massgebenden tatsächlichen und rechtlichen Verhältnisse fest.
+1
+
 2 Sie können insbesondere Sachverständige beiziehen, Augenscheine
 durchführen und Geschäftsbücher und Belege an Ort und Stelle einsehen
 und mit deren Einverständnis Zeugen einvernehmen.
@@ -3808,7 +3810,7 @@ und Weise der Führung und der Aufbewahrung richtet sich nach dem Obligationenre
 3 Zudem haben Kapitalgesellschaften und Genossenschaften sowie
 Körperschaften gemäss Art. 65 Abs. 1 Ziff. 2 das ihrer Veranlagung dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 81
 
@@ -3877,7 +3879,7 @@ Art. 198
 
 3. Meldepflicht
 
-1 Den Veranlagungsbehörden müssen für jede Steuerperiode eine Bescheinigung einreichen:
+Den Veranlagungsbehörden müssen für jede Steuerperiode eine Bescheinigung einreichen:
 1. juristische Personen über die den Mitgliedern der Verwaltung und
 anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten
 Leistungen ein;
@@ -3888,9 +3890,11 @@ von Bedeutung sind, insbesondere über ihren Anteil an Einkommen
 und Vermögen der Gesellschaft;
 4.32 kollektive Kapitalanlagen mit direktem Grundbesitz über alle Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind.
 5.41 Arbeitgeberinnen und Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben; die Einzelheiten regelt der Regierungsrat in einer Verordnung.
+1
+
 2 Der steuerpflichtigen Person ist ein Doppel der Bescheinigung zuzustellen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 83
 
@@ -3989,7 +3993,7 @@ Voraussetzungen
 1 Gegen den Einspracheentscheid kann die steuerpflichtige Person binnen 30 Tagen nach erfolgter Zustellung beim Verwaltungsgericht schriftlich Beschwerde erheben.
 2 Mit der Beschwerde können alle Mängel des angefochtenen Entscheides und des vorangegangenen Verfahrens gerügt werden.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 85
 
@@ -4076,7 +4080,7 @@ die nicht durch Eintrag im Grundbuch erfolgt, binnen 30 Tagen der zuständigen V
 4 Die Bestimmungen über die Veranlagung im ordentlichen Verfahren
 finden sinngemäss Anwendung.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 87
 
@@ -4183,7 +4187,7 @@ Art. 220
 Die Nidwaldner Sachversicherung ist verpflichtet, den mit dem Vollzug
 dieses Gesetzes betrauten Behörden und Instanzen die für die Schätzung oder deren Überprüfung nötigen Auskünfte zu erteilen.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 89
 
@@ -4275,7 +4279,7 @@ Art. 8 oder 70 zu Unrecht mit steuerbaren Einkünften oder Gewinnen
 verrechnet wurden;
 2. dass bei einer internationalen Steuerausscheidung Verluste aus einer ausländischen Betriebsstätte gemäss Art. 8 oder 70 zu Unrecht
 mit inländischen Einkünften oder Gewinnen verrechnet wurden.
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 91
 
@@ -4361,7 +4365,7 @@ Auskunft zu erteilen;
 3. alle Räumlichkeiten und Behältnisse zu öffnen, die der verstorbenen
 Person zur Verfügung gestanden haben.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 93
 
@@ -4450,7 +4454,7 @@ Veranlagung zugestellt werden.
 3 Die Erbschaftssteuer wird für jede Erbin und jeden Erben sowie für
 jede Vermächtnisnehmerin und jeden Vermächtnisnehmer einzeln berechnet, jedoch gesamthaft für alle Steuerpflichtigen in Rechnung gestellt.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 95
 
@@ -4536,7 +4540,7 @@ absehbarer Zeit nicht vollumfänglich beglichen werden kann.
 
 Ein Erlass ist ausgeschlossen wenn:
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 97
 
@@ -4621,7 +4625,7 @@ Art. 246
 Arrest
 
 1 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des
-Bundesgesetzes über Schuldbetreibung und Konkurs 16.
+Bundesgesetzes über Schuldbetreibung und Konkurs16.
 2 Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs 16 ist nicht zulässig.
 
 IX.
@@ -4640,7 +4644,7 @@ Wer eine Pflicht, die ihm nach den Bestimmungen dieses Gesetzes oder
 nach einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt,
 trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt, wird mit
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 99
 
@@ -4710,7 +4714,7 @@ Nachlasswerten im Inventarverfahren
 
 1 Wer Nachlasswerte, zu deren Bekanntgabe sie beziehungsweise er im
 Inventarverfahren verpflichtet ist, verheimlicht oder beiseite schafft in der
-Absicht, sie der Inventaraufnahme zu entziehen sowie wer zu einer solchen Handlung anstiftet oder dazu Hilfe leistet, wird mit Busse bestraft. 35
+Absicht, sie der Inventaraufnahme zu entziehen sowie wer zu einer solchen Handlung anstiftet oder dazu Hilfe leistet, wird mit Busse bestraft.35
 2 Die Busse beträgt bis zu Fr. 10 000.-, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 50 000.-.
 3 Der Versuch einer Verheimlichung oder Beiseiteschaffen von Nachlasswerten ist strafbar.
 4 Zeigt sich eine Person gemäss Abs. 1 erstmals selbst an, so wird von
@@ -4728,7 +4732,7 @@ Art. 252
 1 Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren
 gebüsst. Vorbehalten bleibt Art. 250.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 101
 
@@ -4816,7 +4820,7 @@ der steuerpflichtigen Person oder gegenüber einer der in Art. 250 genannten Per
 Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu
 laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben werden.
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 103
 
@@ -4875,7 +4879,7 @@ Bestimmungen über die Verfahrensrechte der steuerpflichtigen Person
 
 Steuergesetz, StG
 
-und die Mitwirkungspflichten von Drittpersonen und Amtsstellen sinngemäss. Vorbehalten bleiben Art. 255 Abs. 2 Satz 2 und Abs. 4. 32
+und die Mitwirkungspflichten von Drittpersonen und Amtsstellen sinngemäss. Vorbehalten bleiben Art. 255 Abs. 2 Satz 2 und Abs. 4.32
 3 Über die wesentlichen Verhandlungen und die Verfügungen werden
 Protokolle geführt, welche über Inhalt, Ort und Zeit der Handlungen und
 die Namen der anwesenden Personen Auskunft geben.
@@ -4914,7 +4918,7 @@ Art. 261-266
 
 ...32
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 105
 
@@ -5019,7 +5023,7 @@ Grundsatz
 1 Für die zeitliche Abgrenzung des Geltungsbereichs dieses Gesetzes
 ist unter Vorbehalt der nachstehenden Bestimmungen für die periodi-
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 107
 
@@ -5124,7 +5128,7 @@ Art. 283
 
 Das Gesetz vom 30. April 1995 über die Ausbildungsbeiträge (Stipendiengesetz)20 lautet neu: ...
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 109
 
@@ -5259,8 +5263,11 @@ Fassung gemäss Landratsbeschluss vom 12. April 2017, A 2017, 588, 1263; in Kraf
 1. August 2017
 46
 SR 700
+47
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2017, A 2017, 1816; A 2018, 134;
+in Kraft seit 1. Februar 2018
 28
 
-Stand: 1. August 2017
+Stand: 1. Februar 2018
 
 111
