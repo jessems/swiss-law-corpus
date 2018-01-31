@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2016-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2363/show_as_json"
+version: "2018-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code civil suisse
 
 (LACC)
 
-du 24.03.1998 (état 01.10.2016)
+du 24.03.1998 (état 01.02.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -362,9 +362,11 @@ ordonne:
 <sup>4</sup> Lorsque les sommes afférentes à la rémunération et au remboursement des frais ne peuvent être prélevées sur les biens de la personne concernée:
 
 - a) le curateur perçoit, en sus du remboursement de ses frais, une indemnité correspondant au 70 pour cent de la rémunération ordinaire;
-- b) les coûts du mandat sont à la charge de la commune de domicile de la personne concernée.
+- b) \* les coûts du mandat sont à la charge de la commune de domicile de la personne concernée. Cette dernière est tenue de rembourser l'avance effectuée par la commune dès son retour à meilleure fortune.
 
 <sup>5</sup> Les prétentions du curateur échoient à son employeur lorsqu'il exerce l'activité à titre professionnel (art. 404 al. 1 CC).
+
+<sup>6</sup> Les dispositions d'exécution de la présente loi sont arrêtées dans l'ordonnance sur la protection de l'enfant et de l'adulte du 22 août 2012. \*
 
 #### 1.2.2.4a Exercice de la curatelle \*
 
@@ -1096,14 +1098,11 @@ ordonne:
 
 <sup>5</sup> L'audition de l'enfant est régie par l'article 314a CC.
 
-###### Art. 118f \* f) Expertises
+###### Art. 118f \* f) Certificat médical \*
 
-<sup>1</sup> Sous réserve des mesures provisionnelles dictées par l'urgence, une expertise médico-psychiatrique est ordonnée:
+<sup>1</sup> … \*
 
-- a) lorsqu'il existe des doutes quant aux facultés mentales ou à l'équilibre psychique de la personne concernée et que la décision à prendre peut en être influencée;
-- b) pour toute décision relative à un placement ou à un traitement involontaire lié à un trouble psychique.
-
-<sup>2</sup> L'expertise ne peut donner lieu à un placement institutionnel involontaire qu'aux conditions prévues par l'article 449 CC.
+<sup>2</sup> … \*
 
 <sup>3</sup> Dans la règle, le constat de l'état d'incapacité de discernement qui conditionne la mise en œuvre des mesures personnelles anticipées (art. 360 ss CC) ou des mesures appliquées de plein droit (art. 374 CC) est établi par la voie du certificat médical.
 
@@ -2292,6 +2291,11 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | 08.05.2014 | 01.07.2014 | Art. 112 al. 1, e) | modifié | BO/Abl. 22/2014, 23/2014 |
 | 08.05.2014 | 01.07.2014 | Art. 112 al. 3, b) | modifié | BO/Abl. 22/2014, 23/2014 |
 | 12.05.2016 | 01.10.2016 | Art. 10 al. 1, j) | abrogé | BO/Abl. 23/2016, 39/2016 |
+| 14.12.2017 | 01.02.2018 | Art. 31 al. 4, b) | modifié | BO/Abl. 2/2018, 4/2018 |
+| 14.12.2017 | 01.02.2018 | Art. 31 al. 6 | introduit | BO/Abl. 2/2018, 4/2018 |
+| 14.12.2017 | 01.02.2018 | Art. 118f | titre modifié | BO/Abl. 2/2018, 4/2018 |
+| 14.12.2017 | 01.02.2018 | Art. 118f al. 1 | abrogé | BO/Abl. 2/2018, 4/2018 |
+| 14.12.2017 | 01.02.2018 | Art. 118f al. 2 | abrogé | BO/Abl. 2/2018, 4/2018 |
 
 # Tableau des modifications par disposition
 
@@ -2345,6 +2349,8 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | Art. 29 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 30 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 31 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
+| Art. 31 al. 4, b) | 14.12.2017 | 01.02.2018 | modifié | BO/Abl. 2/2018, 4/2018 |
+| Art. 31 al. 6 | 14.12.2017 | 01.02.2018 | introduit | BO/Abl. 2/2018, 4/2018 |
 | Titre 1.2.2.4a | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
 | Art. 32 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 33 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
@@ -2488,6 +2494,9 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | Art. 118d | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
 | Art. 118e | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
 | Art. 118f | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
+| Art. 118f | 14.12.2017 | 01.02.2018 | titre modifié | BO/Abl. 2/2018, 4/2018 |
+| Art. 118f al. 1 | 14.12.2017 | 01.02.2018 | abrogé | BO/Abl. 2/2018, 4/2018 |
+| Art. 118f al. 2 | 14.12.2017 | 01.02.2018 | abrogé | BO/Abl. 2/2018, 4/2018 |
 | Art. 120 al. 2 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 121 al. 1 | 22.09.1999 | 01.01.2000 | modifié | RO/AGS 1999 f 46, 395 \| d 47, 401 |
 | Titre 1.3.2.2.10 | 09.11.2006 | 01.07.2007 | introduit | BO/Abl. 48/2006, 22/2007 |

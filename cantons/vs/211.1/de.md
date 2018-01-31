@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2016-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2363/show_as_json"
+version: "2018-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 24.03.1998 (Stand 01.10.2016)
+vom 24.03.1998 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -364,9 +364,11 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 <sup>4</sup> Wenn die mit der Entschädigung und dem Spesenersatz verbundenen Kosten nicht dem Vermögen der betroffenen Person belastet werden können:
 
 - a) erhält der Beistand zusätzlich zum Spesenersatz 70 Prozent der regulären Entschädigung;
-- b) übernimmt die Wohnsitzgemeinde der betroffenen Person die Kosten für die Mandatsführung.
+- b) \* übernimmt die Wohnsitzgemeinde der betroffenen Person die Kosten für die Mandatsführung. Diese ist verpflichtet, den von der Gemeinde geleisteten Vorschuss zurückzuzahlen, sobald sie zu neuem Vermögen kommt.
 
 <sup>5</sup> Die Entschädigung des Berufsbeistandes fällt an den Arbeitgeber, sofern er die Tätigkeit vollamtlich ausführt (Art. 404 Abs. 1 ZGB).
+
+<sup>6</sup> Die Ausführungsbestimmungen des vorliegenden Gesetzes sind in der Verordnung über den Kindes- und Erwachsenenschutz vom 22. August 2012 festgelegt. \*
 
 #### 1.2.2.4a Führung der Beistandschaft \*
 
@@ -1098,14 +1100,11 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 <sup>5</sup> Die Anhörung des Kindes richtet sich nach Artikel 314a ZGB.
 
-###### Art. 118f \* f) Begutachtung
+###### Art. 118f \* f) Arztzeugnis \*
 
-<sup>1</sup> Unter Vorbehalt von dringlichen vorsorglichen Massnahmen wird eine medizinisch-psychiatrische Begutachtung angeordnet:
+<sup>1</sup> … \*
 
-- a) wenn Zweifel bestehen bezüglich der geistigen Fähigkeiten oder bezüglich der psychischen Stabilität der betroffenen Person und wenn der Entscheid, der zu treffen ist, dadurch beeinflusst werden kann;
-- b) bei jedem Entscheid über eine unfreiwillige Unterbringung oder Behandlung aufgrund einer psychischen Störung.
-
-<sup>2</sup> Eine Person darf gegen ihren Willen nur unter den Voraussetzungen von Artikel 449 ZGB zur Begutachtung in einer Einrichtung untergebracht werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Feststellung der Urteilsunfähigkeit als Voraussetzung für die Wirksamkeit der eigenen Vorsorge (Art. 360 ff. ZGB) oder von Massnahmen von Gesetzes wegen (Art. 374 ZGB) geschieht in der Regel durch ein Arztzeugnis.
 
@@ -2294,6 +2293,11 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | 08.05.2014 | 01.07.2014 | Art. 112 Abs. 1, e) | geändert | BO/Abl. 22/2014, 23/2014 |
 | 08.05.2014 | 01.07.2014 | Art. 112 Abs. 3, b) | geändert | BO/Abl. 22/2014, 23/2014 |
 | 12.05.2016 | 01.10.2016 | Art. 10 Abs. 1, j) | aufgehoben | BO/Abl. 23/2016, 39/2016 |
+| 14.12.2017 | 01.02.2018 | Art. 31 Abs. 4, b) | geändert | BO/Abl. 2/2018, 4/2018 |
+| 14.12.2017 | 01.02.2018 | Art. 31 Abs. 6 | eingefügt | BO/Abl. 2/2018, 4/2018 |
+| 14.12.2017 | 01.02.2018 | Art. 118f | Titel geändert | BO/Abl. 2/2018, 4/2018 |
+| 14.12.2017 | 01.02.2018 | Art. 118f Abs. 1 | aufgehoben | BO/Abl. 2/2018, 4/2018 |
+| 14.12.2017 | 01.02.2018 | Art. 118f Abs. 2 | aufgehoben | BO/Abl. 2/2018, 4/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2347,6 +2351,8 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | Art. 29 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 30 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 31 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
+| Art. 31 Abs. 4, b) | 14.12.2017 | 01.02.2018 | geändert | BO/Abl. 2/2018, 4/2018 |
+| Art. 31 Abs. 6 | 14.12.2017 | 01.02.2018 | eingefügt | BO/Abl. 2/2018, 4/2018 |
 | Titel 1.2.2.4a | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
 | Art. 32 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 33 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
@@ -2490,6 +2496,9 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | Art. 118d | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
 | Art. 118e | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
 | Art. 118f | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
+| Art. 118f | 14.12.2017 | 01.02.2018 | Titel geändert | BO/Abl. 2/2018, 4/2018 |
+| Art. 118f Abs. 1 | 14.12.2017 | 01.02.2018 | aufgehoben | BO/Abl. 2/2018, 4/2018 |
+| Art. 118f Abs. 2 | 14.12.2017 | 01.02.2018 | aufgehoben | BO/Abl. 2/2018, 4/2018 |
 | Art. 120 Abs. 2 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 121 Abs. 1 | 22.09.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 46, 395 \| d 47, 401 |
 | Titel 1.3.2.2.10 | 09.11.2006 | 01.07.2007 | eingefügt | BO/Abl. 48/2006, 22/2007 |
