@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/175915/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/175916/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -129,33 +129,19 @@ Art. 6 Cour de justice
 enfants et la coopération en matière d’adoption internationale, du 29 mai 1993.
 2 De même, la Cour de justice est le tribunal compétent au sens de la loi fédérale sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et
 des adultes, du 21 décembre 2007.
+[Art. 7, 8] (10)
 
-Sous-section 4 Ministère public
-Art. 7 Ministère public
-1 Le Ministère public est l’autorité compétente pour intenter action dans les cas suivants :
-a) demande en dissolution d’une association (art. 78 CC);
-b) action en annulation de mariage (art. 106 CC).
-2 Le Ministère public transmet d’office les avis de reconnaissance d’un enfant qu’il reçoit de l’état civil aux communes du canton compétentes pour attaquer la reconnaissance (art. 259,
-al. 2, ch. 3, et 260a CC).
-3 Le Ministère public est l’autorité compétente pour défendre à l’action en paternité (art. 261, al. 2, CC).
-
-Section 2 Code des obligations
-Art. 8 Ministère public
-Le Ministère public est l’autorité compétente pour intenter l’action en exécution d’une charge imposée dans l’intérêt public (art. 246, al. 2, CO).
-
-Section 3 Autres lois fédérales
+Section 2(10) Autres lois fédérales
 Art. 9 Accès aux données personnelles
 Le Tribunal de première instance, siégeant à huis clos, statue sur les actions en exécution du droit d’accès aux données personnelles (art. 15, al. 4, de la loi fédérale sur la protection
 des données, du 19 juin 1992).
 Art. 10 Partenariat enregistré
 1 Le Tribunal de protection est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir des relations personnelles avec l’enfant d’un autre partenaire (art. 27,
 al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004).
-2 Le Ministère public est l’autorité compétente pour intenter l’action en annulation du partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes
-du même sexe, du 18 juin 2004).
-3 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en
-dispose autrement.
-4 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des conjoints, les dispositions de la législation cantonale relatives aux
-personnes mariées s’appliquent par analogie aux partenaires enregistrés.
+2 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en
+dispose autrement.(10)
+3 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des conjoints, les dispositions de la législation cantonale relatives aux
+personnes mariées s’appliquent par analogie aux partenaires enregistrés.(10)
 Art. 11 Egalité entre femmes et hommes – Voies de droit
 Les litiges en matière d’égalité au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont régis par la loi sur le Tribunal des prud’hommes, du 11 février
 2010.
@@ -167,6 +153,17 @@ hommes, du 24 mars 1995, peut saisir l’autorité de conciliation instaurée pa
 4 Lorsque la tentative de conciliation aboutit, l’autorité de conciliation consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en
 reçoit une copie. La transaction a les effets d’une décision entrée en force.
 5 La procédure est gratuite.
+
+Chapitre III(10) Autorités administratives
+Art. 12A(10) Autorités administratives
+1 Le département chargé de la sécurité est l’autorité compétente dans les cas suivants :
+a) intenter l’action en dissolution d’une association (art. 78 CC);
+b) intenter l’action en exécution d’une charge imposée dans l’intérêt public (art. 246, al. 2, du code des obligations).
+2 Le département chargé de la population est l’autorité compétente dans les cas suivants :
+a) intenter l’action en annulation de mariage (art. 106 CC);
+b) défendre à l’action en paternité (art. 261, al. 2, CC);
+c) intenter l’action en annulation de partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004).
+3 Le département compétent désigne l’office ou le service habilité à le représenter dans les procédures.
 
 Titre II Application du code de procédure civile
 Art. 13 Récusations
@@ -187,9 +184,9 @@ Art. 17 Médiation
 1 L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et
 peuvent les inciter à y recourir.
 2 Lorsque la médiation résulte d’une exhortation faite par le Tribunal de protection (art. 314, al. 2, CC), 3 séances de médiation sont à la charge du pouvoir judiciaire.
-
 Art. 18 Mesures provisionnelles
 1 La juridiction compétente pour statuer au fond l’est également pour ordonner les mesures provisionnelles.
+
 2 Lorsque cette juridiction est collégiale, elle peut déléguer cette compétence à l’un de ses magistrats siégeant comme juge unique.
 Art. 19 Frais de justice
 1 Dans les procédures dont la gratuité n'est pas prévue par la loi, les juridictions prélèvent des frais de justice, lesquels comprennent des frais et des émoluments forfaitaires en
@@ -269,8 +266,8 @@ des sommes qu’il a payées.
 
 Titre III Procédure devant le Tribunal de protection de l’adulte et de l’enfant
 Chapitre I Principes – Règles de procédure
-
 Section 1 Droit applicable
+
 Art. 31 Droit fédéral et droit cantonal
 1 Sont applicables en matière de procédure devant le Tribunal de protection :
 a) les règles de procédure fixées par le code civil, notamment aux articles 443 à 450g CC;
@@ -356,8 +353,8 @@ par un avocat de la personne concernée dans la procédure et désigne un curate
 informée de ses droits à cet égard lors du prononcé du placement.
 3 Même si l’assistance juridique n’a pas été sollicitée ou accordée, l’Etat rembourse ses frais au représentant commis d’office et lui verse l’indemnité prévue par le règlement si
 l’intéressé refuse de l’en défrayer. L’Etat peut recouvrer auprès de l’intéressé le montant ainsi payé.
-
 4 La présente disposition s’applique en matière de mainlevée des mesures précitées.
+
 Art. 41 Suspension des délais
 1 La suspension des délais légaux ou fixés judiciairement ne s’applique pas aux procédures devant le Tribunal de protection.
 2 Les parties sont rendues attentives à cette disposition.
@@ -433,9 +430,9 @@ Art. 54 Compétences du Tribunal de protection
 concernée.
 Art. 55(7)
 Art. 56 Exécution des décisions
-
 1 L'exécution des décisions est assurée par le département de la sécurité et de l’économie (4).
 2 En cas de nécessité, le Tribunal de protection peut requérir l'assistance de la force publique.
+
 Art. 57 Sursis et prescription
 1 Le Tribunal de protection peut surseoir pendant 2 ans au plus à l’exécution d’une mesure de placement et imposer des conditions. Le sursis est révoqué lorsque les conditions ne
 sont pas observées.
@@ -514,9 +511,9 @@ Art. 72 Recours
 protection auprès de la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification de la décision. La chambre de surveillance a accès aux éléments pertinents
 du dossier médical de la personne concernée.
 2 Elle doit convoquer les parties dans les 3 jours et statuer dans les 5 jours ouvrables suivant le dépôt du recours.
-
 3 Le recours n'a pas d'effet suspensif, sauf décision contraire de la chambre de surveillance de la Cour de justice. En cas de demande d'effet suspensif, elle doit statuer dans les
 3 jours ouvrables sur cette requête.
+
 Art. 73 Placement des mineurs
 1 Conformément à l’article 314b CC, les dispositions de la protection de l’adulte sur le placement à des fins d’assistance s’appliquent par analogie aux enfants placés dans une
 institution fermée ou dans un établissement psychiatrique.
@@ -592,8 +589,8 @@ Art. 89 Contrôle du rapport et des comptes
 rectifier le compte qui serait incomplet ou confus, et lui fixe un délai à cet effet.
 2 S’il approuve la gestion, le Tribunal de protection rend une décision et arrête la rémunération du curateur et le remboursement de ses frais justifiés. Il communique sa décision au
 curateur et à la personne concernée.
-
 3 Si le Tribunal de protection refuse son approbation, il en avise directement le curateur par décision écrite indiquant les motifs de son refus.
+
 Art. 90 Tarif de rémunération du curateur
 1 Le Tribunal de protection arrête la rémunération du curateur et le remboursement de ses frais, dans les limites fixées par le règlement du Conseil d’Etat.
 2 Le règlement du Conseil d’Etat définit également les principes de la rémunération et du remboursement des frais du curateur des personnes protégées indigentes.
@@ -630,10 +627,9 @@ a) par tous ceux qui prétendent à un droit dans une succession ou des biens ma
 b) par tous les créanciers du défunt porteurs d'un jugement exécutoire, d'un commandement de payer non frappé d'opposition ou d'un acte de défaut de biens.
 2 Sauf circonstances particulières, la requête doit être formée dans le mois qui suit le décès.
 Art. 96 Intervention d'office
-1 Les scellés peuvent être apposés d'office :
+Les scellés peuvent être apposés d'office :
 a) s'il y a, parmi les créanciers ou prétendants à un droit dans la succession, des mineurs ou des interdits non représentés légalement ou dont le représentant légal est absent;
 b) en cas d'absence du conjoint, du partenaire enregistré, ou d’un autre héritier.
-2 Ils doivent être apposés si le Ministère public le requiert.
 Art. 97 Procès-verbal
 Le procès-verbal d'apposition contient :
 a) la date et l'heure;
@@ -674,11 +670,11 @@ Art. 104 Procès-verbal
 Le procès-verbal de levée contient :
 a) la date;
 b) les noms, prénoms, demeure et élection de domicile du requérant;
-
 c) la date de l'envoi des convocations;
 d) les comparutions et dires des parties;
 e) l'état des scellés;
 f) le résultat des recherches d'éventuelles dispositions testamentaires;
+
 g) la mention de l'éventuel inventaire.
 Art. 105 Testament, pli ou paquet cachetés
 L'article 99 est applicable.
@@ -754,11 +750,11 @@ Le registre foncier établit la liste des cas de mentions n'entrant pas dans les
 2011, et la communique à l'Office fédéral du registre foncier.
 
 Section 2 Accessoires
-
 Art. 120 Définition
 1 Sont considérés comme accessoires de l'immeuble auquel elles sont attachées les conduites de desserte et d'évacuation. L'exception prévue à l'article 676 CC demeure réservée.
 2 Sont considérés comme accessoires d'un fonds les objets que le propriétaire y a placés pour le service et l'exploitation de ce fonds, notamment :
 a) les pressoirs, chaudières, alambics, cuves et tonnes;
+
 b) les échalas des vignes;
 c) les engrais destinés à l'amélioration du fonds, ainsi que les fourrages, pailles et litières appartenant au propriétaire ou qui doivent être restitués par le fermier à la fin du bail;
 d) les installations, machines et autres objets mobiliers servant d'une manière permanente à l'exploitation des fabriques, usines, hôtels et autres établissements industriels ou
@@ -847,6 +843,7 @@ fixées d'accord entre les parties, sinon par le juge.
 
 Section 5 Droit de passage
 Art. 136 Utilisation du fonds voisin
+
 1 Le propriétaire d'une clôture ou d'une construction élevée à front de la ligne séparative peut, dans la mesure où cela est nécessaire pour l'édifier, la réparer ou la reconstruire,
 emprunter le fonds voisin pour ces constructions et réparations, moyennant avis préalable et indemnité pour le dommage causé. Il peut être tenu de fournir des sûretés avant le
 commencement des travaux (art. 695 CC).
@@ -931,11 +928,11 @@ d) les créances résultant, au profit de l'Etat, des communes et des particulie
 8° de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61),
 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82),
 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979,
-
 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25),
 12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),
 13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25),
 14° de la loi sur la gestion des déchets, du 20 mai 1999,
+
 15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,
 16° de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24);
 e) les émoluments et débours du registre foncier et de la direction de la mensuration officielle (5);
@@ -1016,10 +1013,10 @@ effet, il est habilité à faire usage de toutes les facultés réservées aux c
 copies de manière électronique.
 
 Sous-section 2 Introduction du feuillet fédéral
-
 Art. 160 Epuration des droits
 1 L'opération d'introduction du feuillet fédéral est précédée d'une épuration des droits inscrits dans le registre foncier cantonal.
 2 Chaque droit est examiné et réinscrit d'office :
+
 a) s'il est compatible avec le droit civil;
 b) s'il n'est pas impossible à exercer par suite d'une modification de l'état des lieux;
 c) s'il n'est pas éteint par suite de l'échéance du terme convenu ou du décès du titulaire d'un droit viager;
@@ -1099,9 +1096,9 @@ Art. 171 (3) Géomètre cantonal
 est porteur du brevet fédéral et inscrit au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008.
 2 Le géomètre cantonal statue sur les réclamations formulées, en cas d'opérations effectuées d'office par les ingénieurs géomètres officiels, lors des enquêtes publiques portant sur les
 premiers relevés et sur les renouvellements de mensuration.
-
 Art. 172 (3) Ingénieurs géomètres officiels
 1 Les ingénieurs géomètres officiels sont porteurs du brevet fédéral et inscrits au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du
+
 21 mai 2008.
 2 Ils sont seuls habilités à exécuter les tâches prévues à l'article 44, alinéa 2, de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992.
 Art. 173 (3) Spécialistes en mensuration
@@ -1178,11 +1175,12 @@ la détermination des frontières du canton.
 Sous-section 5(3) Dispositions spéciales
 Art. 185 (3) Accès aux immeubles
 1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et autres
-
 objets, dans la mesure nécessaire à l'exécution de leur activité.
 2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de
 pénétrer dans des immeubles ou d'enlever des choses.
-3 Au besoin, à la demande de la direction (5), le Ministère public requiert l'assistance de la force publique.
+
+3 Au besoin, si le propriétaire, le locataire ou l’occupant n’obtempère pas malgré une mise en demeure, la direction de la mensuration officielle peut requérir l’assistance de la force
+publique.(10)
 [Art. 186, 187, 188, 189, 190](3)
 
 Sous-section 6(3)
@@ -1257,8 +1255,8 @@ jugée par voie de procédure sommaire et à huis clos.
 Art. 217 Publication dans la Feuille d'avis officielle
 La vente est annoncée par des avis insérés 3 fois dans la Feuille d'avis officielle, à une semaine d'intervalle, indiquant le jugement en vertu duquel elle a lieu, les qualités des parties, la
 désignation des biens à vendre, conformes au cahier des charges, les lots et mises à prix, les lieu, jour et heure de l'adjudication et la date du cahier des charges.
-
 Art. 218 Affiches
+
 1 Il est, en outre, imprimé des affiches contenant les mêmes indications et qui sont apposées 2 fois, à 10 jours au moins d'intervalle, dans la ville de Genève et dans les communes de
 la situation des fonds à vendre.
 2 Ces appositions d'affiches ont lieu sans frais, par les soins de l'autorité municipale et l'accomplissement de cette formalité est constaté par une déclaration de ladite autorité.
@@ -1336,9 +1334,9 @@ partenariat pour des personnes venant de l'étranger (art. 406c, al. 1, du code 
 4 Le Conseil d'Etat édicte un règlement applicable à cette activité.
 Art. 235 Caisse de consignation
 1 La caisse de consignation est compétente pour recevoir les consignations (art. 851 CC).
-
 2 Le Conseil d'Etat édicte un règlement désignant le ou les offices compétents pour recevoir les loyers consignés conformément aux articles 259g à 259i du code des obligations, ainsi
 que les modalités de leur versement et de leur affectation.
+
 Art. 236 Notaires
 Seuls les notaires agréés au sens de la loi sur le notariat, du 25 novembre 1988, sont autorisés à exercer les tâches qui leur sont dévolues par la présente loi.
 
@@ -1412,12 +1410,16 @@ a) la loi d’application du code civil suisse et autres lois fédérales en mat
 b) la loi concernant la privation de liberté à des fins d’assistance, du 7 avril 2006;
 c) la loi sur les repères de la mensuration cadastrale, du 16 mars 1912; (3)
 d) la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979. (3)
-Art. 252 (6) Disposition transitoire
-Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière
+Art. 252 (6) Dispositions transitoires(10)
+1 Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière
 civile, du 28 novembre 2010, mentionnés à l’article 230, alinéa 2, lettre f, de la constitution de la République et canton de Genève, du 14 octobre 2012. Toute modification de ceux-ci est
 soumise à référendum en application de l’article 67, alinéa 2, lettre b, de la constitution de la République et canton de Genève, du 14 octobre 2012.
-Art. 253 Entrée en vigueur
+Modifications du 3 novembre 2017
 
+2 Le Ministère public reste compétent, jusqu’au jugement définitif et exécutoire, pour les procédures fondées sur les articles 7, 8 et 10, alinéa 2, encore pendantes à l’entrée en vigueur
+de la modification du 3 novembre 2017. (10)
+
+Art. 253 Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 2013.
 
 RSG
@@ -1459,3 +1461,8 @@ a. : 5/1e, 5/2i, 5/3i, 55
 24.11.2016 28.01.2017
 9. n.t. : rectification selon 7C/1, B 2 05 (34/3, 94/2)
 15.04.2017 15.04.2017
+10. n. : chap. III du titre I, 12A, 252/2;
+03.11.2017 01.02.2018
+n.t. : 185/3, 252 (note);
+a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap. II du titre I ( d. : section 3 du chap. II du titre I >> section 2 du chap. II du titre I), 8, 10/2 ( d. : 10/3-4
+>> 10/2-3), 96/2
