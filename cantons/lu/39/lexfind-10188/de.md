@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "39"
 title: "Gesetz über die Videoüberwachung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/54196/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/54198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10188"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 39
 Gesetz
 über die Videoüberwachung
-vom 20. Juni 2011 (Stand 1. Januar 2012)
+vom 20. Juni 2011 (Stand 1. Februar 2018)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Ergänzungsbotschaft des Regierungsrates vom 4. Januar 2011 1,
@@ -28,20 +28,7 @@ Geräte bei bestimmten Veranstaltungen (Videoüberwachung).
 
 2
 
-1
-
-*
-
 Videoüberwachungen sind zurückhaltend anzuordnen.
-
-KR 2011 431
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-K 2011 1745, 1804 | G 2011 229
-
-2
-
-Nr. 39
 
 § 2
 
@@ -60,9 +47,26 @@ a.
 durch private Personen,
 b.
 zur Beschattung von bestimmten tatverdächtigen Personen im Dienste der Strafverfolgung,
+1
+
+1
+2
+
+*
+
+KR 2011 431
+SRL Nr. 40
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 2011 1745, 1804 | G 2011 229
+
+2
+
+Nr. 39
+
+bbis. * im Rahmen der Observation im Vorfeld von Strafverfahren gemäss § 15c des Gesetzes über die Luzerner Polizei vom 27. Januar 19983,
 c.
 bei denen keine Personen identifizierbar sind.
-1
 
 § 3
 
@@ -95,14 +99,6 @@ Die Gemeinden können zum Schutz der Personendaten strengere Vorschriften erlass
 Das Organ, welches die Geräte betreibt, ist für deren vorschriftsgemässen Betrieb und
 die Einhaltung der Vorschriften des Datenschutzes verantwortlich.
 
-2
-
-SRL Nr. 40
-
-Nr. 39
-
-3
-
 § 5
 
 Aufgaben des verantwortlichen Organs
@@ -118,6 +114,14 @@ Verwaltungsverfahren Einsicht in die Aufzeichnungen.
 Das verantwortliche Organ hat den Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten unter Hinweis auf das verantwortliche Organ vor Ort ausreichend zu kennzeichnen.
 3
 
+SRL Nr. 350
+
+Nr. 39
+
+3
+
+3
+
 Es vernichtet Aufzeichnungen spätestens nach 100 Tagen, soweit sie nicht für ein
 Straf-, Zivil- oder Verwaltungsverfahren beigezogen wurden.
 4
@@ -127,13 +131,13 @@ Der Regierungsrat regelt das Nähere.
 § 6
 
 Rechtsverweis
-Soweit das Gesetz nichts anderes vorschreibt, kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 3 zur Anwendung.
+Soweit das Gesetz nichts anderes vorschreibt, kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 4 zur Anwendung.
 1
 
 2 Schlussbestimmungen
 § 7
 
-Änderung eines Gesetzes4
+Änderung eines Gesetzes5
 
 § 8
 
@@ -145,13 +149,13 @@ Jahres seit dessen Inkrafttreten die Voraussetzungen dieses Gesetzes erfüllen.
 § 9
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 2012 in Kraft. Es unterliegt dem fakultativen Referendum5.
+Das Gesetz tritt am 1. Januar 2012 in Kraft. Es unterliegt dem fakultativen Referendum6.
 1
 
-3
 4
-
 5
+
+6
 
 SRL Nr. 38
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
@@ -175,9 +179,18 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+§ 2 Abs. 2, bbis.
+
+30.10.2017
+
+01.02.2018
+
+eingefügt
+
 Fundstelle G
 K 2011 1745, 1804 | G
 2011 229
+G 2018-003
 
 Nr. 39
 
@@ -196,6 +209,15 @@ Erlass
 Änderung
 Erstfassung
 
+30.10.2017
+
+01.02.2018
+
+§ 2 Abs. 2, bbis.
+
+eingefügt
+
 Fundstelle G
 K 2011 1745, 1804 | G
 2011 229
+G 2018-003
