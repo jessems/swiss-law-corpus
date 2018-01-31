@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Verordnung des WBF vom 15. November 2016 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV-WBF)"
 short: "HasLV-WBF"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180101-de-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Herkunftsangaben für Lebensmittel
 232.112.11
 
 (HasLV-WBF)
-vom 15. November 2016 (Stand am 1. Januar 2018)
+vom 15. November 2016 (Stand am 1. Februar 2018)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 gestützt auf die Artikel 8 und 9 Absatz 1 der Verordnung vom 2. September 20151
@@ -71,6 +71,12 @@ Beurre noisette
 Für die Verwendung in Mürbeteig
 
 31.12.2018
+
+Bio-Industrieäpfel
+
+Für die Verwendung in Frühstückscerealien
+
+30.9.2018
 
 Bio-Weisszucker Bio-Kristallzucker aus Zuckerrüben, für die Verwendung in
 aus Zuckerrüben Bio-Produkten
@@ -131,15 +137,31 @@ Hart- und Weichbonbons, Gelée-Zuckerwaren und InstantGetränken.
 
 31.12.2018
 
-Fruchtpulver
-0,5–1,5 mm
-Partikelgrösse
-
 2
 
 2
 
 31.12.2018
+
+Bereinigt gemäss Ziff. I 1 der V des WBF vom 7. Juni 2017 (AS 2017 3403), Ziff. I der V
+des WBF vom 13. Nov. 2017 (AS 2017 6557) und vom 8. Jan. 2018, in Kraft seit
+1. Febr. 2018 (AS 2018 49).
+
+Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
+V des WBF
+
+232.112.11
+
+Naturprodukte
+
+Spezifikation
+
+Befristung
+der Ausnahme
+
+Fruchtpulver
+0,5–1,5 mm
+Partikelgrösse
 
 Walzen-, vakuum- oder sprühgetrocknetes Fruchtpulver.
 31.12.2018
@@ -150,21 +172,6 @@ Maltodextrin oder Stärke. Zur Färbung und Aromatisierung
 von Instant-Getränken, Traubenzuckern, Sorbittabletten,
 Xylittabletten und weiteren Süsswaren.
 
-Bereinigt gemäss Ziff. I 1 der V des WBF vom 7. Juni 2017 (AS 2017 3403) und Ziff. I
-der V des WBF vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6557).
-
-Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
-V des WBF
-
-232.112.11
-
-Naturprodukte
-
-Befristung
-der Ausnahme
-
-Spezifikation
-
 FruchtsaftVerhältnis Konzentrat : Frucht = ca. 1 : 7
 konzentrat aus
 Brix-Wert 50°–70°.
@@ -173,9 +180,10 @@ nisbeeren
 
 31.12.2018
 
-FruchtzubereiBrix-Wert: 40°, Stückchen: 45 %.
 31.12.2018
-tung aus schwar- Für die Verwendung in Speiseeis gemäss 4. Kap. der Verordzen Johannisbee- nung des EDI vom 16. Dezember 20163 über Lebensmittel
+FruchtzubereiBrix-Wert: 40°, Stückchen: 45 %.
+tung aus schwar- Für die Verwendung in Speiseeis gemäss 4. Kap. der Verord3
+zen Johannisbee- nung des EDI vom 16. Dezember 2016 über Lebensmittel
 ren mit Stückchen pflanzlicher Herkunft, Pilze und Speisesalz (VLpH).
 Fructose
 
@@ -236,23 +244,8 @@ von Essig
 Industriewein rot und weiss zur Herstellung von Essig, der bei 31.12.2018
 der Produktion von Essiggemüse eingesetzt wird.
 
-Industriewein
-zur Herstellung
-von Fonduezubereitungen
-
-Industriewein in gleichbleibender Qualität für die Verwendung in Fonduezubereitungen gemäss Art. 56, 58, 59 und 60
-VLtH.
-
-IndustrieIndustriell gefertigte Waffeln für Speiseeis-Cornets.
-Waffeln für
-Speiseeis-Cornets
-
 3
 4
-
-31.12.2018
-
-31.12.2018
 
 31.12.2018
 
@@ -270,6 +263,24 @@ Gewerblicher Rechtsschutz
 Naturprodukte
 
 Spezifikation
+
+Befristung
+der Ausnahme
+
+Industriewein
+zur Herstellung
+von Fonduezubereitungen
+
+Industriewein in gleichbleibender Qualität für die Verwendung in Fonduezubereitungen gemäss Art. 56, 58, 59 und 60
+VLtH.
+
+31.12.2018
+
+IndustrieIndustriell gefertigte Waffeln für Speiseeis-Cornets.
+Waffeln für
+Speiseeis-Cornets
+
+31.12.2018
 
 Isomaltulose
 
@@ -289,9 +300,6 @@ und typischem Geruch nach karamellisiertem Zucker. Trockensubstanz 99 %, pH-Wert
 hellen Milchschokolademassen.
 
 Kartoffelprotein Eiweissgehalt min. 92 %, für die Verwendung in vegetarischen Lebensmitteln.
-
-Befristung
-der Ausnahme
 
 31.12.2018
 
@@ -331,8 +339,8 @@ Schokoladeprodukten.
 
 31.12.2018
 
-MilchproteinProteingehalt: 48–52 %; Laktosegehalt: 30–38 %; Fettgeh31.12.2018
-pulver als Milch- alt: 13 %, für die Verwendung in Mager-Joghurt und anderen
+Proteingehalt: 48–52 %; Laktosegehalt: 30–38 %; Fettgeh31.12.2018
+Milchproteinpulver als Milch- alt: 13 %, für die Verwendung in Mager-Joghurt und anderen
 proteinfermentierten Milchprodukten.
 stabilisator
 Molkenprotein
@@ -340,10 +348,24 @@ Pulver, 35 %
 Proteingehalt,
 52 % Laktosegehalt
 
+4
+
 Molkenprotein in Pulverform
 31.12.2018
 Trockensubstanz 96 %, Protein 35 %, Laktose 52 %.
 Für die Verwendung in Schmelzkäse, Schmelzkäsezubereitungen, Füllmassen für Backwaren, Käsezubereitungen.
+
+Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
+V des WBF
+
+232.112.11
+
+Naturprodukte
+
+Spezifikation
+
+Befristung
+der Ausnahme
 
 Molkenprotein
 Pulver, 50 %
@@ -355,28 +377,14 @@ Trockensubstanz max. 85 %,
 Protein 50 %,
 Laktose 35 %. Für die Verwendung in Füllmassen für Backwaren und Käsezubereitungen.
 
+31.12.2018
+
 NatriumKaseinat Pulver
 
 Natrium-Kaseinat sprühgetrocknet min. 93 % Protein.
 31.12.2018
 Für die Verwendung in Pulverprodukten (sog. Butterpulver aus
 Milchfett/Magermilch-Emulsionen), Butterzopfmischungen.
-
-4
-
-31.12.2018
-
-Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
-V des WBF
-
-232.112.11
-
-Naturprodukte
-
-Befristung
-der Ausnahme
-
-Spezifikation
 
 Schwarze Johan- Püree aus schwarzen Johannisbeeren mit max. 10 % Saccha- 31.12.2018
 nisbeerpüree
@@ -465,8 +473,8 @@ der Ausnahme
 
 Galactooligosaccharide
 
-Galactooligosaccharide > 57 % TS; 31.12.2018
 Säuglingsanfangs- und
+Galactooligosaccharide > 57 % TS; 31.12.2018
 Folgenahrung und diäteti- Gehalt an Rückständen gemäss den
 sche Lebensmittel für
 Anh. 2, 3 und 4 der Verordnung des
@@ -477,7 +485,8 @@ EDI vom 16. Dezember pflanzlicher und tierischer Herkunft
 20166 über Lebensmittel (VPRH) und gemäss Art. 22 VLBE;
 für Personen
 mikrobiologische Parameter gemäss
-mit besonderem Ernährungsbedarf (VLBE) bzw. Anh. 1 der Hygieneverordnung EDI
+mit besonderem ErnähEDI
+rungsbedarf (VLBE) bzw. Anh. 1 der Hygieneverordnung
 8
 gemäss entsprechendem vom 16. Dezember 2016 (HyV).
 ausländischem Recht.
@@ -491,8 +500,8 @@ nung des EDI vom 16. Dezember
 Herkunft. Homogen in der Konsistenz und im Geschmack. Industrielle
 Verarbeitbarkeit (z. B. Pumpfähigkeit).
 
-31.12.2018
 Kaliumcaseinat Speziallebensmittel, ins- Protein (N x 6,38) min. 88 %;
+31.12.2018
 besondere Säuglingsan- Laktose < 0,3 %;
 fangs- und Folgenahrung
 und diätetische Lebens- Gehalt an Rückständen gemäss den
@@ -559,9 +568,9 @@ Fett < 9 % Mineralien < 3,5 %;
 
 31.12.2018
 
-31.12.2018
 Molkenprotein- Säuglingsanfangs- und
 Protein min. 82,5 %;
+31.12.2018
 hydrolysat,
 Folgenahrung auf Basis Laktose < 2,0 %;
 hypoallergen
@@ -574,6 +583,13 @@ ausländischem Recht.
 Art. 22 VLBE;
 mikrobiologische Parameter gemäss
 Anh. 1 HyV.
+Molkenprotein- Speziallebensmittel,
+isolat mind.
+insbesondere Säuglings92 % Protein- anfangs- und Folgenahgehalt
+rung gemäss Kap.
+3VLBE bzw. gemäss
+entsprechendem ausländischem Recht.
+
 Protein (N x 6,38) min. 92 % in
 der Trockenmasse;
 Laktose < 0,2 %.
@@ -593,13 +609,6 @@ gemäss Kap. 3 VLBE.
 
 31.12.2018
 
-Molkenprotein- Speziallebensmittel,
-isolat mind.
-insbesondere Säuglings92 % Protein- anfangs- und Folgenahgehalt
-rung gemäss Kap.
-3VLBE bzw. gemäss
-entsprechendem ausländischem Recht.
-
 Molkenprotein- Säuglingsanfangs- und
 konzentrat
 Folgenahrung und diätmind. 43 %
@@ -609,8 +618,8 @@ Kap. 2 und 3 VLBE bzw.
 gemäss entsprechendem
 ausländischem Recht.
 
-31.12.2018
 Protein (N x 6,38) min. 43 %;
+31.12.2018
 Laktose < 45,5 %;
 Fett < 4 %;
 Gehalt an Rückständen gemäss den
@@ -627,8 +636,8 @@ Kap. 2 und 3 VLBE bzw.
 Proteingehalt gemäss entsprechendem
 ausländischem Recht.
 
-31.12.2018
 Protein (N x 6,38) min. 48 %;
+31.12.2018
 Laktose 35 %;
 Fett < 6 %;
 Gehalt an Rückständen gemäss den
@@ -708,8 +717,8 @@ Kap. 2 Abschnitte 1 und
 2 VLBE bzw. gemäss
 entsprechendem ausländischem Recht.
 
-31.12.2018
 Protein (N x 6,38) min. 10,5 %;
+31.12.2018
 Laktose 80 %;
 Fett < 1,5 %;
 Gehalt an Rückständen gemäss den
