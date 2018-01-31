@@ -1,244 +1,147 @@
 ---
 jurisdiction: "NW"
 number: "825.1"
-title: "Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
+title: "Einführungsgesetz zur Bundesgesetzgebung über den bäuerlichen Grundbesitz"
 lang: "de"
-version: "2013-03-11"
-source: "https://www.lexfind.ch/tolv/63849/de"
+version: "2018-02-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/825.1/versions/699/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12197"
-format: "pdf"
+format: "lexwork"
 ---
 
 825.1
-Einführungsgesetz
-zum Bundesgesetz über das bäuerliche Bodenrecht
-(EG BGBB)9
-vom 23. Oktober 19941
 
-Di e Lands geme in de,
-gestützt auf Art. 31 und 52 der Kantonsverfassung, in Ausführung des
-Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht
-(BGBB)2,
-b e sch li e s st:
-Art. 1
+Einführungsgesetz<br>zur Bundesgesetzgebung über den bäuerlichen Grundbesitz
 
-Grundsatz
+(Bäuerliches Grundbesitzgesetz, BGBG)
 
-Der Kanton fördert die Bestrebungen des Bundes zur Erhaltung einer
-leistungsfähigen Landwirtschaft gemäss der Bundesgesetzgebung über
-das bäuerliche Bodenrecht und trifft die zur Durchführung notwendigen
-Massnahmen.
-Art. 2
+vom 25.10.2017 (Stand 01.02.2018)
 
-...7
+Der Landrat von Nidwalden,
 
-Art. 3
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)[^1] sowie des Bundesgesetzes vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)[^2],
 
-Geltungsbereich7
+beschliesst:
 
-Das Bundesgesetz über das bäuerliche Bodenrecht findet gestützt auf
-Art. 5 Buchstabe b BGBB2 keine Anwendung auf Anteils- und Nutzungsrechte an Alpen, Wald und Weiden, die im Eigentum von Alpgenossenschaften, Waldkorporationen oder ähnlichen Körperschaften stehen,
-sofern diese Rechte nicht tatsächlich dem Betrieb eines landwirtschaftlichen Gewerbes dienen.
-Art. 3a
+# 1 Bäuerliches Bodenrecht
 
-Übertragung von Alptiteln8
-1. Pflichten der Organe der Alpgenossenschaften
+###### Art. 1 Landwirtschaftliches Gewerbe
 
-Die Organe der Alpgenossenschaften erteilen auf Anfrage hin der
-zuständigen Direktion und dem Grundbuchamt schriftlich die für die
-korrekte Abwicklung der Übertragung von Alptiteln nötigen Auskünfte.
-1
+<sup>1</sup> Als landwirtschaftliches Gewerbe im Sinne von Art. 5 lit. a BGBB[^3] gelten landwirtschaftliche Betriebe, die mindestens ein Arbeitsaufkommen von 0.8 Standardarbeitskraft (SAK) aufweisen.
 
-Sie dürfen die Eigentumsübertragung an Alptiteln nur in ihren Registern eintragen, wenn der Eigentumsübergang offensichtlich bewilli2
+###### Art. 2 Ausschluss vom Geltungsbereich des BGBB
 
-Stand: 1. Januar 2014
+<sup>1</sup> Das Bundesgesetz über das bäuerliche Bodenrecht findet keine Anwendung auf Anteils- und Nutzungsrechte an Alpen, Wald und Weiden, die im Eigentum von Alpgenossenschaften, Waldkorporationen oder ähnlichen Körperschaften stehen, sofern diese Rechte nicht zum Betrieb eines landwirtschaftlichen Gewerbes gehören.
 
-1
+###### Art. 3 Übertragung von Alptiteln 1. Pflichten der Organe der Alpgenossenschaften
 
-825.1
+<sup>1</sup> Die Organe der Alpgenossenschaften erteilen auf Anfrage hin der Bewilligungsbehörde gemäss Art. 90 Abs. 1 lit. a BGBB[^4] und dem Grundbuchamt schriftlich die für die korrekte Abwicklung der Übertragung von Alptiteln nötigen Auskünfte.
 
-EG BGBB
+<sup>2</sup> Sie dürfen die Eigentumsübertragung an Alptiteln nur in ihren Registern eintragen, wenn der Eigentumsübergang offensichtlich bewilligungsfrei ist oder wenn die Zustimmung der Bewilligungsbehörde vorliegt.
 
-gungsfrei ist oder wenn die Bewilligung der zuständigen Direktion vorliegt.
-Bei bewilligungsfreien Betriebsübergaben dürfen sie die Eigentumsübertragung an Alptiteln erst nach erfolgter Anmeldung des Übertragungsgeschäfts beim Grundbuchamt eintragen.
-3
+<sup>3</sup> Bei bewilligungsfreien Betriebsübergaben dürfen sie die Eigentumsübertragung an Alptiteln erst nach erfolgter Anmeldung des Übertragungsgeschäfts beim Grundbuchamt eintragen.
 
-Art. 3b
+###### Art. 4 2. Pflicht des Grundbuchamts
 
-2. Pflicht des Grundbuchamts8
+<sup>1</sup> Das Grundbuchamt darf bei Betriebsübergaben die Eintragung der Übertragung von Grundstücken, die ein landwirtschaftliches Gewerbe bilden, im Grundbuch erst vornehmen, wenn:
 
-Das Grundbuchamt darf bei Betriebsübergaben die Eintragung der
-Übertragung von Grundstücken, die ein landwirtschaftliches Gewerbe
-bilden, im Grundbuch erst vornehmen, wenn der Nachweis erbracht ist,
-dass die zum Gewerbe gehörenden Alptitel auf die Erwerberin beziehungsweise den Erwerber übertragen worden sind oder wenn in Bezug
-auf alle oder einzelne Alptitel eine Ausnahmebewilligung der zuständigen Direktion gemäss Art. 60 BGBB2 vorliegt.
-Art. 3c
+- 1. der Nachweis erbracht ist, dass die zum Gewerbe gehörenden Alptitel auf die Erwerberin beziehungsweise den Erwerber übertragen worden sind; oder
+- 2. in Bezug auf alle oder einzelne Alptitel eine Ausnahmebewilligung gemäss Art. 60 BGBB[^5] vorliegt.
 
-3. Kontrolle8
+###### Art. 5 3. Kontrolle
 
-Die Aufsichtsbehörde über das Bäuerliche Bodenrecht ist berechtigt, zur
-Überwachung des Vollzugs der Übertragungsvorschriften in die Unterlagen der Alpgenossenschaften Einsicht zu nehmen.
-Art. 3d
+<sup>1</sup> Die Bewilligungsbehörde ist berechtigt, zur Überwachung des Vollzugs der Übertragungsvorschriften in die Unterlagen der Alpgenossenschaften Einsicht zu nehmen.
 
-4. nichtige Rechtsgeschäfte8
+###### Art. 6 4. nichtige Rechtsgeschäfte
 
-Die zuständige Direktion macht von Amtes wegen auf dem Zivilrechtsweg die Nichtigkeit des Rechtsgeschäfts und die Wiederherstellung des
-ursprünglichen Zustandes geltend, wenn ein nichtiges Rechtsgeschäft
-in den Registern der Alpgenossenschaften eingetragen worden ist.
-Art. 4
+<sup>1</sup> Die Bewilligungsbehörde macht von Amtes wegen auf dem Zivilrechtsweg die Nichtigkeit des Rechtsgeschäfts und die Wiederherstellung des ursprünglichen Zustandes geltend, wenn ein nichtiges Rechtsgeschäft in den Registern der Alpgenossenschaften eingetragen worden ist.
 
-Kantonale Vorkaufsrechte
-1. Alpen und Weiden
+###### Art. 7 Kantonale Vorkaufsrechte 1. landwirtschaftliche Grundstücke
 
-Bei Veräusserung und jedem anderen Rechtsgeschäft, das wirtschaftlich einem Verkauf gleichkommt, haben Alpgenossenschaften und
-Korporationen an privaten Alpen und Weiden ein Vorkaufsrecht gemäss
-Art. 56 Abs. 1 Buchstabe b BGBB2, sofern diese innerhalb ihres Gebietes liegen und sie bereits Alpen besitzen.
-1
+<sup>1</sup> Körperschaften, die zum Zwecke von Bodenverbesserungen gegründet worden sind, haben an landwirtschaftlichen Grundstücken ein Vorkaufsrecht, sofern das Grundstück in ihrem Beizugsgebiet liegt und der Erwerb dem Zweck der Körperschaft dient.
 
-Bei mehreren Bewerbern bestimmt sich deren Rangfolge nach der
-Nähe zur Alp oder Weide und nach der sinnvollen wirtschaftlichen Nutzung, die ein Kauf dem Bewerber ermöglicht.
-2
+###### Art. 8 2. Alpen und Weiden
 
-2
+<sup>1</sup> Alpgenossenschaften und Korporationen haben an privaten Alpen und Weiden ein Vorkaufsrecht, sofern diese innerhalb ihres Gebietes liegen und sie bereits Alpen besitzen.
 
-825.1
+<sup>2</sup> Bewerben sich mehrere Alpgenossenschaften oder Korporationen, bestimmt sich deren Rangfolge nach der Nähe zur Alp oder Weide und nach der sinnvollen wirtschaftlichen Nutzung, die ein Kauf ermöglicht.
 
-EG BGBB
+###### Art. 9 3. Hüttenrechte
 
-Art. 5
+<sup>1</sup> Alpgenossenschaften und Korporationen besitzen ein Vorkaufsrecht an Hüttenrechten, wenn sich das durch das Hüttenrecht belastete Grundstück in ihrem Eigentum befindet.
 
-2. Hüttenrechte
+###### Art. 10 Zerstückelungsverbot
 
-Alpgenossenschaften beziehungsweise Korporationen besitzen ein
-Vorkaufsrecht an Hüttenrechten, wenn sich das durch das Hüttenrecht
-belastete Grundstück in ihrem Eigentum befindet (Art. 56 Buchstabe c
-BGBB2).
-Art. 5a
+<sup>1</sup> Landwirtschaftliche Grundstücke dürfen nicht in Teilstücke unter 100 Aren aufgeteilt werden.
 
-3. Landwirtschaftliche Grundstücke11
+# 2 Landwirtschaftliche Pacht
 
-Körperschaften, die zum Zwecke von Bodenverbesserungen gegründet
-worden sind, haben an landwirtschaftlichen Grundstücken ein Vorkaufsrecht, sofern das Grundstück in ihrem Beizugsgebiet liegt und der Erwerb dem Zweck der Körperschaft dient.
-Art. 6
+###### Art. 11 Nutzung von Korporations- und Gemeinalpen
 
-Kantonsgericht7
+<sup>1</sup> Die bundesrechtlichen Bestimmungen über die Pachtdauer gelten für die landwirtschaftliche Nutzung von Korporations- und Gemeinalpen sowie von Nutzungs- und Anteilsrechten nicht.
 
-Das Kantonsgericht entscheidet über die Zuweisung eines landwirtschaftlichen Gewerbes oder Grundstückes, Betriebsinventars und nichtlandwirtschaftlichen Nebengewerbes gemäss Art. 11 ff. BGBB2, wenn
-sich die Berechtigten nicht einigen können.
-1
+# 3 Rechtsschutz, Vollzugs- und Schlussbestimmungen
 
-Das Verfahren und die Rechtsmittel richten sich nach den Bestimmungen der Schweizerischen Zivilprozessordnung (ZPO10).9
-2
+###### Art. 12 Rechtsschutzverfahren
 
-Art. 6a
+<sup>1</sup> Die Beschwerdefrist beträgt gemäss Art. 88 BGBB[^6] beziehungsweise gemäss Art. 50 LPG[^7] 30 Tage.
 
-Beschwerde7
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^8].
 
-Verfügungen des zuständigen Amtes können binnen 30 Tagen nach
-erfolgter Zustellung mit Beschwerde bei der zuständigen Direktion angefochten werden.
-1
+<sup>3</sup> Bei Schätzungen richtet sich der Rechtsschutz nach dem Steuergesetz[^9].
 
-Verfügungen und Entscheide der zuständigen Direktion können binnen 30 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
-2
+###### Art. 13 Vollzug
 
-Art. 6b
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 
-Vollzug7
+###### Art. 14 Änderung bisherigen Rechts 1. Steuergesetz
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-1
+<sup>1</sup> Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz, StG)[^10] wird wie folgt geändert: …
 
-Er ordnet insbesondere die Organisation und Zuständigkeit der Behörden und Amtsstellen sowie das Verfahren.
-2
+###### Art. 15 2. Landwirtschaftsgesetz
 
-Art. 7
+<sup>1</sup> Das Einführungsgesetz vom 24. Oktober 2001 zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz, kLwG)[^11] wird wie folgt geändert: …
 
-Änderung bisherigen Rechtes
+###### Art. 16 Aufhebung bisherigen Rechts
 
-Das Einführungsgesetz zum Zivilgesetzbuch5 vom 24. April 1988 lautet
-neu: ...
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Stand: 1. Januar 2014
+- 1. Einführungsgesetz vom 23. Oktober 1994 zum Bundesgesetz über das bäuerliche Bodenrecht (EG BGBB)[^12];
+- 2. Einführungsverordnung vom 24. Juni 1987 zum Bundesgesetz über die landwirtschaftliche Pacht (Pachtverordnung kLPV)[^13].
 
-3
+###### Art. 17 Inkrafttreten
 
-825.1
-Art. 7a
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-EG BGBB
+<sup>2</sup> Es ist dem Bund zur Kenntnis zu bringen.
 
-Übergangsbestimmungen zur Änderung vom 24. Oktober 20017
+<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^14].
 
-Die Erbteilung richtet sich nach dem Recht, das bei der Eröffnung des
-Erbgangs gegolten hat; wird das Teilungsbegehren nicht binnen Jahresfrist seit Inkrafttreten dieser Änderung gestellt, so gilt in jedem Fall das
-neue Recht.
-1
+A 2017, 1816; 2018, 134
 
-Für das Vorkaufsrecht an landwirtschaftlichen Gewerben und
-Grundstücken gilt das neue Recht, wenn der Vorkaufsfall nach dem
-Inkrafttreten dieser Änderung eingetreten ist.
-2
+# Änderungstabelle - Nach Beschluss
 
-Für alle Rechtsgeschäfte, die nach Inkrafttreten dieser Änderung
-beim Grundbuchamt angemeldet werden, gilt für das Realteilungsverbot, das Zerstückelungsverbot, das Bewilligungsverfahren und die Belastungsgrenze das neue Recht.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.10.2017 | 01.02.2018 | Erlass | Erstfassung | A 2017, 1816; 2018, 134 |
 
-Bewilligungs- und Beschwerdeverfahren, die beim Inkrafttreten hängig sind, werden nach dem neuen Recht beurteilt, wenn das Rechtsgeschäft beim Inkrafttreten dieser Änderung noch nicht beim Grundbuchamt angemeldet war.
-4
+# Änderungstabelle - Nach Artikel
 
-Art. 8
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2017 | 01.02.2018 | Erstfassung | A 2017, 1816; 2018, 134 |
 
-Rechtskraft
-
-Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung durch den
-Bund mit der Annahme durch die Landsgemeinde in Kraft.
-1
-
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
-aufzunehmen.
-2
-
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Einführungsgesetz vom 27. April 1952 zum
-Bundesgesetz über die Erhaltung des bäuerlichen Grundbesitzes6.
-_____________________
-3
-
-1
-
-A 1994, 1727; vom Bundesrat genehmigt am 30. Januar 1995
-SR 211.412.11
-3
-NG 261.1
-4
-NG 262.1
-5
-NG 211.1
-6
-A 1952, 345
-7
-Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001, 1459, A 2002, 6; in
-Kraft seit 1. Januar 2002; vom Bund genehmigt am 28. Januar 2002
-8
-Fassung gemäss Landratsbeschluss vom 10. Mai 2006, A 2006, 781, 1217; in Kraft seit
-1. August 2006
-9
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit
-1. Januar 2011
-10
-SR 272
-2
-
-4
-
-EG BGBB
-
-11
-
-825.1
-
-Fassung gemäss Landratsbeschluss vom 19. Dezember 2012, A 2013, 5, 521; in Kraft
-seit 11. März 2013
-
-Stand: 1. Januar 2014
-
-5
+[^1]: SR 211.412.11
+[^2]: SR 221.213.2
+[^3]: SR 211.412.11
+[^4]: SR 211.412.11
+[^5]: SR 211.412.11
+[^6]: SR 211.412.11
+[^7]: SR 221.213.2
+[^8]: NG 265.1
+[^9]: NG 521.1
+[^10]: NG 521.1
+[^11]: NG 821.1
+[^12]: A 1994, 1727
+[^13]: A 1987, 924, 1235
+[^14]: In Kraft seit 1. Februar 2018
