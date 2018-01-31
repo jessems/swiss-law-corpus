@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180101-it-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2018)
+del 4 aprile 2007 (Stato 1° febbraio 2018)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -779,9 +779,9 @@ peso lordo
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
 dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2016
 4031), del 28 ott. 2016 (RU 2016 4033), della DGD dell’11 nov. 2016 (RU 2016 4035),
-del 21 giu. 2017 (RU 2017 3573), del DFF dell’11 ago. 2017 (RU 2017 4889), della DGD
-del 23 ott. 2017 (RU 2017 5585), dell’O del DFF del 1° nov. 2017 (RU 2017 6665) e
-della DGD del 21 dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7659).
+del 21 giu. 2017 (RU 2017 3573), del DFF dell’11 ago. 2017 (RU 2017 4889), delle O del
+DFF del 1° nov. 2017 (RU 2017 6665), della DGD del 21 dic. 2017 (RU 2017 7659) e del
+26 gen. 2018, in vigore dal 1° feb. 2018 (RU 2018 273).
 
 11
 
@@ -1298,13 +1298,13 @@ esente
 
 1.50
 
-6.––
+5.50
 
-6.––
+5.50
 
 9.––
 
-6.––
+5.50
 
 20.—
 20.—
@@ -1491,6 +1491,10 @@ foraggiamento
 
 40.—
 
+Altri cereali lavorati, di orzo
+
+10.—
+
 1104.
 1104.
 1104.
@@ -1532,8 +1536,6 @@ foraggiamento
 
 10 12
 10 93
-
-Altri cereali lavorati, di orzo
 
 Altri cereali lavorati di altri cereali
 
@@ -1584,9 +1586,7 @@ peso lordo
 —.35
 
 10.—
-12. —
-
-10.—
+10.80
 
 10.—
 28.80
