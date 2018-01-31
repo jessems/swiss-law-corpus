@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.835"
 title: "Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/133835/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/133838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23891"
 format: "pdf"
 ---
@@ -34,23 +34,21 @@ einem Anhang geregelt.
 § 4. Jede Partnerhochschule ernennt je ein Mitglied des Steue- Gremien des
 rungsausschusses und der Studiengangleitung. Der Steuerungsausschuss Studiengangs
 erlässt ein Organisationsreglement.
-§ 5. 1 Der Masterstudiengang wird als Teilzeitstudium angeboten. Teilzeitstudium
-und Umfang
-2 Die Regelstudiendauer beträgt vier Semester.
-3 Der Studiengang umfasst Studienleistungen im Umfang von 90 Credits.
+§ 5.7 1 Der Masterstudiengang wird als Teilzeitstudium angeboten. Teilzeitstudium
+2 Der Studiengang umfasst Studienleistungen im Umfang von 90 Cre- und Umfang
+dits.
+§ 6.7 An der ZHAW oder andernorts auf konsekutiver Master- Anrechnung
+ebene erworbene Credits werden während sechs Jahren ab dem Semes- von Credits
+ter ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über
+Ausnahmen.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 1
 
 414.253.835
-Anrechnung
-von Credits
 
 Masterstudiengang Wirtschaftsinformatik – ZHAW
-
-§ 6. An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits sind anrechenbar. Die Studiengangleitung
-entscheidet über die Anrechnung.
 
 B. Zulassung zum Studium
 Voraussetzungen
@@ -58,13 +56,13 @@ Voraussetzungen
 § 7. 1 Die Studiengangleitung führt das Zulassungsverfahren durch
 und vergibt die Studienplätze. Sie kann eine Aufnahmekommission einsetzen, in der jede Partnerhochschule paritätisch vertreten sein muss.
 2 Bewerberinnen und Bewerber mit folgendem Abschluss werden
-zum Studium zugelassen:
-a. Bachelor of Science in Wirtschaftsinformatik im Umfang von
-180 Credits,
+zum Studium zugelassen:7
+a. Bachelor of Science in Wirtschaftsinformatik im Umfang von 180 Credits mit mindestens guten Leistungen,
 b. Bachelor of Science in Business Administration, Studienrichtung
-Wirtschaftsinformatik im Umfang von 180 Credits, wovon mindestens 40 Credits aus dem Fachgebiet «Wirtschaftsinformatik» stammen müssen,
-c. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang im Umfang von 180 Credits, wovon mindestens 40 Credits aus
-dem Fachgebiet «Wirtschaftsinformatik» stammen müssen.
+Wirtschaftsinformatik im Umfang von 180 Credits mit mindestens
+guten Leistungen. Von den 180 Credits müssen mindestens 40 Credits aus dem Fachgebiet «Wirtschaftsinformatik» stammen,
+c. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang im Umfang von 180 Credits mit mindestens guten Leistungen.
+Von den 180 Credits müssen mindestens 40 Credits aus dem Fachgebiet «Wirtschaftsinformatik» stammen.
 3 Die Studiengangleitung entscheidet über die Gleichwertigkeit der
 Abschlüsse gemäss Abs. 2 lit. c.
 4 Die Bewerberinnen und Bewerber müssen ausserdem
@@ -80,18 +78,20 @@ an Partnerhochschule
 
 § 8. Bewerberinnen und Bewerber, die von den Partnerhochschulen nicht für den Studiengang zugelassen wurden, können im gleichen Studienjahrgang nicht von der ZHAW zugelassen werden.
 
+Endgültige
+Abweisung an
+einer anderen
+Hochschule
+
+§ 8 a.6 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
+wird die Zulassung zum Studium verweigert. Die Entscheidung liegt
+bei der Studienleitung.
+
 2
 
 Masterstudiengang Wirtschaftsinformatik – ZHAW
 
 414.253.835
-
-§ 8 a.6 Personen, die an einer anderen Hochschule in einem inhalt- Endgültige
-lich entsprechenden Masterstudiengang endgültig abgewiesen wurden, Abweisung an
-anderen
-wird die Zulassung zum Studium verweigert. Die Entscheidung liegt einer
-Hochschule
-bei der Studienleitung.
 
 C. Module
 § 9. 1 Die Module werden in deutscher oder englischer Sprache Modulsprachen
@@ -117,18 +117,17 @@ D. Prüfungen und andere Leistungsnachweise
 Notenskala. 4 und höhere Noten bezeichnen bestandene Leistungsnachweise; Noten unter 4 bezeichnen nicht bestandene Leistungsnachweise. Sämtliche Module sind zu benoten.5
 2 Für einzelne Leistungsnachweise kann auch die Bewertung «bestanden» und «nicht bestanden» vergeben werden. Werden mehrere Leistungsnachweise im Modul eingefordert, so werden die Modalitäten der
 Notenermittlung auf Modulebene im Modulbeschrieb festgehalten.
+3 Eine allfällige Nachbesserungsmöglichkeit ist nur für Projektarbeiten und die Masterarbeit möglich (Note 3,5 mit Prädikat «Nachbesserung möglich») und muss im Modulbeschrieb festgehalten werden.
+Nach erfolgter Nachbesserung kann höchstens die Note 4,0 vergeben
+werden.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 3
 
 414.253.835
 
 Masterstudiengang Wirtschaftsinformatik – ZHAW
-
-3 Eine allfällige Nachbesserungsmöglichkeit ist nur für Projektarbeiten und die Masterarbeit möglich (Note 3,5 mit Prädikat «Nachbesserung möglich») und muss im Modulbeschrieb festgehalten werden.
-Nach erfolgter Nachbesserung kann höchstens die Note 4,0 vergeben
-werden.
 
 Expertinnen
 und Experten
@@ -142,7 +141,7 @@ Wiederholung
 von Modulen
 
 § 13. 1 Ein Modul ist bestanden, wenn
-a. bei benoteten Leistungsnachweisen die Modulnote mindestens 4,0
+a.5 bei benoteten Leistungsnachweisen die Modulnote mindestens 4,0
 ist und
 b. bei nicht benoteten Leistungsnachweisen alle Leistungsnachweise
 mit «bestanden» bewertet sind.
@@ -151,7 +150,6 @@ mit «bestanden» bewertet sind.
 Termin zu wiederholen.
 4 Nicht bestandene Module können höchstens einmal wiederholt
 werden.
-5
 
 E. Studienabschluss und Masterdiplom
 Abschluss des
@@ -173,16 +171,16 @@ die Absolventin oder der Absolvent zur Zeit des Studienabschlusses
 immatrikuliert war. Es wird der Titel «Master of Science ZFH in Wirtschaftsinformatik» vergeben.
 3 Die Gesamtnote des Masterstudiums errechnet sich aus dem nach
 Credits gewichteten Durchschnitt aller Modulnoten.
+4 Unter Voraussetzung einer repräsentativen Anzahl Studierender
+des Studiengangs enthält das Diplomzeugnis eine gesamthafte ECTSBewertung, die auf der Grundlage der Gesamtnoten bestimmt wird.
+Die prozentuale Verteilung der vergebenen Noten wird im Diploma
+Supplement festgehalten.
+
 4
 
 Masterstudiengang Wirtschaftsinformatik – ZHAW
 
 414.253.835
-
-4 Unter Voraussetzung einer repräsentativen Anzahl Studierender
-des Studiengangs enthält das Diplomzeugnis eine gesamthafte ECTSBewertung, die auf der Grundlage der Gesamtnoten bestimmt wird.
-Die prozentuale Verteilung der vergebenen Noten wird im Diploma
-Supplement festgehalten.
 
 F. Übergangsbestimmungen zur Änderung vom 23. Januar 20144
 § 16.4 1 Studierende mit Studienstart im Herbstsemester 2012/13 Übergangsschliessen ihr Studium nach der Notenskala gemäss Fassung vom 14. Juni bestimmungen
@@ -203,7 +201,9 @@ seit 1. August 2014.
 seit 1. August 2014.
 6 Eingefügt durch B vom 3. November 2016 (OS 72, 119; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
-1. 4. 17 - 96
+7 Fassung gemäss B vom 24. Oktober 2017 (OS 73, 55; ABl 2017-11-17). In Kraft
+seit 1. Februar 2018.
+1. 4. 18 - 100
 
 5
 
