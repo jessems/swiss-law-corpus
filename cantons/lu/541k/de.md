@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "541k"
-title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Fakultät I für Römisch-katholische Theologie der Universität Luzern"
+title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/541k/versions/2158/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/541k/versions/3238/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11841"
 format: "lexwork"
 ---
 
 541k
 
-Studien- und Prüfungsordnung<br>Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Fakultät I für Römisch-katholische Theologie der Universität Luzern
+Studien- und Prüfungsordnung<br>Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Theologischen Fakultät der Universität Luzern \*
 
-vom 26.06.2013 (Stand 01.08.2013)
+vom 26.06.2013 (Stand 01.02.2018)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -72,7 +72,7 @@ beschliesst:
 
 <sup>1</sup> Im Studiengang wird zwischen benoteten Prüfungen, schriftlichen Seminararbeiten sowie unbenoteten Leistungsnachweisen unterschieden.
 
-<sup>2</sup> Die benoteten Prüfungen erfolgen mündlich. Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung umschrieben.
+<sup>2</sup> Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung umschrieben. \*
 
 <sup>3</sup> Die unbenoteten Leistungsnachweise können mündlich oder schriftlich verlangt werden. Die zur Wahl stehenden Modi und das Vorgehen sind in der Wegleitung zur vorliegenden Studien- und Prüfungsordnung näher beschrieben.
 
@@ -367,12 +367,16 @@ G 2013 321
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.06.2013 | 01.08.2013 | Erstfassung | G 2013 321 |
+| Erlasstitel | 24.01.2018 | 01.02.2018 | geändert | G 2018-010 |
+| § 7 Abs. 2 | 24.01.2018 | 01.02.2018 | geändert | G 2018-010 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.06.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 321 |
+| 24.01.2018 | 01.02.2018 | Erlasstitel | geändert | G 2018-010 |
+| 24.01.2018 | 01.02.2018 | § 7 Abs. 2 | geändert | G 2018-010 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 541i
