@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "de"
-version: "2008-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/1569/show_as_json"
+version: "2018-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/2365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung<br>des Kantons Wallis
 
 (KV)
 
-vom 08.03.1907 (Stand 01.04.2008)
+vom 08.03.1907 (Stand 01.02.2018)
 
 Im Namen Gottes des Allmächtigen!
 
@@ -343,7 +343,7 @@ Im Namen Gottes des Allmächtigen!
 
 <sup>1</sup> Der Grosse Rat entscheidet über die Gültigkeit der Wahl seiner Mitglieder.
 
-<sup>2</sup> Er wählt das Kantonsgericht, dessen Präsidenten und Vizepräsidenten sowie die Staatsanwaltschaft.
+<sup>2</sup> Er wählt das Kantonsgericht, dessen Präsidenten und Vizepräsidenten sowie die Mitglieder des Büros des Staatsanwaltschaft. \*
 
 ###### Art. 40 \*
 
@@ -583,6 +583,23 @@ Im Namen Gottes des Allmächtigen!
 <sup>1</sup> Es besteht ein Verwaltungsgericht sowie ein Gericht das über Kompetenzstreitigkeiten zwischen der vollziehenden und der richterlichen Gewalt zu erkennen hat.
 
 <sup>2</sup> Diese Gerichte werden durch eigene Gesetze organisiert.
+
+###### Art. 65a \*
+
+<sup>1</sup> Der Justizrat ist eine unabhängige Justizaufsichtsbehörde.
+
+<sup>2</sup> Er übt über die kantonalen Gerichtsbehörden und die Magistraten der Staatsanwaltschaft die administrative und disziplinarische Aufsicht aus. Die ausschliessliche Kompetenz des Grossen Rates, die von ihm gewählten Magistraten aus wichtigen Gründen ihres Amtes zu entheben, bleibt vorbehalten.
+
+<sup>3</sup> Er ist der Oberaufsicht des Grossen Rates unterstellt.
+
+<sup>4</sup> Der Grosse Rat wählt die Mitglieder des Justizrates, die nicht vom Gesetz bestimmt werden.
+
+<sup>5</sup> Ausserdem legt das Gesetz Folgendes fest:
+
+- a) die Zusammensetzung, die Ernennungsweise und die Organisation des Justizrates;
+- b) den Rechtsmittelweg gegen die Entscheide des Justizrates;
+- c) die Beziehungen zwischen dem Justizrat und dem Grossen Rat, dem Kantonsgericht und der Staatsanwaltschaft;
+- d) die Mitarbeit des Justizrates bei den richterlichen Wahlen.
 
 # 6 Bezirks- und Gemeindeverwaltung
 
@@ -1080,6 +1097,8 @@ CSW RO/AGS 1907 f 215, 249 | d 173, 206
 | 14.12.2006 | 01.01.2008 | Art. 28 | totalrevidiert | BO/Abl. 3/2007, 26/2009 |
 | 14.12.2006 | 01.01.2008 | Art. 29 Abs. 1 | geändert | BO/Abl. 3/2007, 26/2009 |
 | 14.06.2007 | 01.04.2008 | Art. 87 | totalrevidiert | BO/Abl. 34/2007, 13/2008 |
+| 10.03.2016 | 01.02.2018 | Art. 39 Abs. 2 | geändert | BO/Abl. 24/2016, 5/2018 |
+| 10.03.2016 | 01.02.2018 | Art. 65a | eingefügt | BO/Abl. 24/2016, 5/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1111,6 +1130,7 @@ CSW RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 37 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 38 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 39 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
+| Art. 39 Abs. 2 | 10.03.2016 | 01.02.2018 | geändert | BO/Abl. 24/2016, 5/2018 |
 | Art. 40 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 41 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 42 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
@@ -1154,6 +1174,7 @@ CSW RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 59 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 60 Abs. 2 | 24.10.1993 | 01.07.1998 | aufgehoben | RO/AGS 1994 f 1, 81 \| d 1, 96, 1998 f 1, 337 \| d 1, 365 |
 | Art. 60 Abs. 3 | 20.10.1993 | 01.07.1998 | aufgehoben | RO/AGS 1994 f 1, 81 \| d 1, 96, 1998 f 1, 337 \| d 1, 365 |
+| Art. 65a | 10.03.2016 | 01.02.2018 | eingefügt | BO/Abl. 24/2016, 5/2018 |
 | Titel 6.2.1 | 28.09.1975 | 01.01.1981 | eingefügt | RO/AGS 1981 f 218, 221 \| 228, 231 |
 | Art. 69 Abs. 1 | 28.09.1975 | 01.01.1981 | geändert | RO/AGS 1981 f 218, 221 \| 228, 231 |
 | Art. 70 | 28.09.1975 | 01.01.1981 | totalrevidiert | RO/AGS 1981 f 218, 221 \| 228, 231 |
