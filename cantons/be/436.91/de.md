@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/113675/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/113678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die deutschsprachige Pädagogische Hochschule (PHG)
-vom 08.09.2004 (Stand 01.08.2015)
+vom 08.09.2004 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -416,11 +416,27 @@ Der Regierungsrat regelt das Nähere durch Verordnung.
 Art. 27
 Ausbildung der Lehrkräfte für Schulische Heilpädagogik
 1
-Zum Studium wird zugelassen, wer über ein kantonales oder ein vom Kanton
-anerkanntes Lehrdiplom und über Unterrichtspraxis verfügt.
+Zum Studium wird zugelassen, wer die Voraussetzungen gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+(EDK) vom 12. Juni 2008 über die Anerkennung der Diplome im Bereich der
+Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und
+Vertiefungsrichtung Schulische Heilpädagogik)2) sowie den Richtlinien des Vorstands der EDK vom 11. September 2008 für den Vollzug dieses Reglements 3)
+erfüllt. *
 2
 
+1)
+2)
+
+3)
+
 Der Regierungsrat regelt das Nähere durch Verordnung.
+
+SR 414.20
+Zu beziehen beim Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, Speichergasse 6, Postfach 660, 3000 Bern 7, oder im Internet unter http://edudoc.ch/record/29973/files/Regl_Sonderpaed_d.pdf.
+Zu beziehen beim Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, Speichergasse 6, Postfach 660, 3000 Bern 7, oder im Internet unter http://edudoc.ch/record/38133/files/Richtl_d.pdf.
+
+9
+
+436.91
 
 Art. 27a * Nichtzulassung
 1
@@ -435,13 +451,6 @@ Verfahren
 1
 Das Statut regelt das Verfahren der Anmeldung und der Immatrikulation sowie
 das Verfahren der Exmatrikulation.
-1)
-
-SR 414.20
-
-9
-
-436.91
 
 3.3.2 Zulassungsbeschränkungen
 Art. 30
@@ -483,6 +492,10 @@ verlangt werden.
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
 
+436.91
+
+10
+
 Art. 31a * Ausländische Studienanwärterinnen und Studienanwärter
 1
 Bei Zulassungsbeschränkungen können für ausländische Studienanwärterinnen und Studienanwärter ohne Niederlassungsbewilligung besondere Zulassungsbedingungen festgelegt werden, insbesondere betreffend Wohnsitz, Ausländerstatus und Vorbildungsausweis.
@@ -497,11 +510,6 @@ Grundsatz
 Die immatrikulierten Studierenden der Pädagogischen Hochschule bilden die
 Vereinigung der Studierenden. Wer dieser nicht angehören will, teilt dies der
 Rektorin oder dem Rektor schriftlich mit.
-
-436.91
-
-10
-
 2
 
 Die Vereinigung der Studierenden ist eine öffentlich-rechtliche Körperschaft
@@ -538,12 +546,18 @@ Organe
 1
 Die Organe der Pädagogischen Hochschule sind
 a
+
+der Schulrat,
+
+11
+
+436.91
+
 b
 c
 d
 e
 
-der Schulrat,
 die Rektorin oder der Rektor,
 die Schulleitung,
 die Institutsleiterinnen und Institutsleiter,
@@ -557,11 +571,7 @@ Art. 36
 Stellung, Zusammensetzung und Wahl
 1
 Der Schulrat ist das strategische Führungsorgan der Pädagogischen Hochschule. *
-
-11
 2
-
-436.91
 
 Er setzt sich zusammen aus
 
@@ -569,7 +579,8 @@ a
 
 der Präsidentin oder dem Präsidenten, die oder der nicht der Pädagogischen Hochschule angehört,
 b
-weiteren sechs Mitgliedern, die nicht der Pädagogischen Hochschule angehören,
+weiteren sechs Mitgliedern, die nicht der Pädagogischen Hochschule
+angehören,
 c
 der Rektorin oder dem Rektor von Amtes wegen,
 d
@@ -590,16 +601,24 @@ Zuständigkeit
 Der Schulrat
 a
 b*
+c*
 
 erlässt das Statut,
 erlässt die Reglemente über Bereiche, welche die Pädagogische Hochschule als Gesamtheit betreffen, insbesondere über die Finanzen und die
 Organisation,
-c * erlässt die Studienreglemente,
+erlässt die Studienreglemente,
+
+436.91
+
+12
+
 d
-genehmigt das Reglement der Schulleitung,
 e
+f*
+
+genehmigt das Reglement der Schulleitung,
 beschliesst das Leitbild,
-f * ist gegenüber dem Regierungsrat für die Erfüllung des Leistungsauftrags
+ist gegenüber dem Regierungsrat für die Erfüllung des Leistungsauftrags
 verantwortlich,
 g * beschliesst aufgrund des Leistungsauftrags des Regierungsrates die Strategie der Pädagogischen Hochschule,
 h * beschliesst den Mehrjahresplan der Pädagogischen Hochschule,
@@ -608,14 +627,7 @@ k * beschliesst die weiteren Berichte gemäss Artikel 47,
 l * entscheidet über die Errichtung, Zusammenlegung und Aufhebung von Instituten,
 m* …
 n* …
-
-436.91
-
-12
-
-o*
-
-stellt die Institutsleiterinnen und Institutsleiter auf Antrag der Rektorin oder
+o * stellt die Institutsleiterinnen und Institutsleiter auf Antrag der Rektorin oder
 des Rektors an,
 p
 verabschiedet das Qualitätsentwicklungskonzept,
@@ -645,6 +657,11 @@ Sie oder er ist dem Schulrat gegenüber für die Geschäftsführung verantwortli
 
 Sie oder er steht der Verwaltungsleiterin oder dem Verwaltungsleiter der
 Pädagogischen Hochschule vor.
+
+13
+
+436.91
+
 Art. 39
 Zuständigkeit
 1
@@ -653,31 +670,21 @@ a
 b
 c
 d
-e*
-f*
-g
-h
-i*
 
 vertritt die Pädagogische Hochschule gegen innen und aussen,
 führt den Vorsitz in der Schulleitung,
 setzt die Beschlüsse der kantonalen Behörden und des Schulrates um,
 beschliesst auf Antrag der Schulleitung über die Zuteilung der kantonalen
 Forschungsmittel,
-führt den Finanzhaushalt der Pädagogischen Hochschule,
-stellt auf Antrag der diesen jeweils vorgesetzten Stelle die Mitarbeiterinnen und Mitarbeiter mit Ausnahme der Institutsleiterinnen und Institutsleiter an,
+e * führt den Finanzhaushalt der Pädagogischen Hochschule,
+f * stellt auf Antrag der diesen jeweils vorgesetzten Stelle die Mitarbeiterinnen und Mitarbeiter mit Ausnahme der Institutsleiterinnen und Institutsleiter an,
+g
 beschliesst über die Schaffung, Veränderung und Aufhebung von Stellen
 mit Ausnahme derjenigen der Institutsleiterinnen und Institutsleiter,
+h
 genehmigt die Studienpläne,
-stellt Antrag für die Anstellung der Institutsleiterinnen und Institutsleiter,
-
-13
-
-436.91
-
-k*
-
-verleiht und entzieht Bachelor- und Mastertitel sowie Diplome der Grundausbildung,
+i * stellt Antrag für die Anstellung der Institutsleiterinnen und Institutsleiter,
+k * verleiht und entzieht Bachelor- und Mastertitel sowie Diplome der Grundausbildung,
 l * verleiht und entzieht Diplome im Bereich Weiterbildung, Zertifikate und
 weitere Bescheinigungen,
 m ist Zulassungsbehörde,
@@ -699,7 +706,11 @@ der Verwaltungsleiterin oder dem Verwaltungsleiter.
 2
 
 Werden der Pädagogischen Hochschule Lehrerbildungsinstitutionen mit privater Trägerschaft angegliedert, so gilt Artikel 73.
+
+436.91
 3
+
+14
 
 Die Schulleitung
 
@@ -727,19 +738,15 @@ interne
 
 Verwaltungsjustizbehörde
 
-2
-
 der
+
+2
 
 Sie ist gegenüber den anderen Organen der Pädagogischen Hochschule
 nicht weisungsgebunden.
 3
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
-
-436.91
-
-14
 
 Art. 42
 Zusammensetzung und Wahl
@@ -773,7 +780,11 @@ oder welcher das Institut gegen aussen vertritt.
 Die Institutsleiterinnen und Institutsleiter unterstehen der Rektorin oder dem
 Rektor. Sie entscheiden in allen Angelegenheiten, die das Institut betreffen und
 keinem andern Organ übertragen sind.
+
+15
 3
+
+436.91
 
 Das Statut regelt das Nähere.
 
@@ -798,10 +809,6 @@ Die Steuerung erfolgt durch Leistungsauftrag des Regierungsrates. *
 5
 
 …*
-
-15
-
-436.91
 
 Art. 46 *
 Leistungsauftrag des Regierungsrates *
@@ -833,12 +840,18 @@ Art. 47 *
 1
 Die Pädagogische Hochschule legt der Erziehungsdirektion vor:
 a
+b
 
 jährlich den Geschäftsbericht (Tätigkeitsschwerpunkte, Jahresrechnung,
 Bericht der Revisionsstelle),
-b
 periodisch den Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags des Regierungsrates,
+
+436.91
+
+16
+
 c
+
 im Jahr vor Ablauf des Leistungsauftrags des Regierungsrates den Leistungsbericht über dessen Erfüllung.
 2
 Der periodische Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags ist nicht öffentlich.
@@ -854,11 +867,6 @@ Sie beurteilt die jährliche und periodische Berichterstattung der Pädagogische
 Sie erstattet der Pädagogischen Hochschule Bericht über das Ergebnis der
 Beurteilung und schlägt gegebenenfalls Massnahmen zur Verbesserung der
 Auftragserfüllung vor. Aufsichtsrechtliche Massnahmen bleiben vorbehalten.
-
-436.91
-
-16
-
 Art. 49 *
 Finanzierung *
 1
@@ -867,7 +875,8 @@ Grundlage des vom Regierungsrat beschlossenen Leistungsauftrags. Die Beiträge s
 2
 
 Mit dem Kantonsbeitrag wird die Leistungserbringung der Pädagogischen
-Hochschule in Lehre, Forschung und Entwicklung sowie Dienstleistung pauschal abgegolten.
+Hochschule in Lehre, Forschung und Entwicklung sowie Dienstleistung
+pauschal abgegolten.
 3
 
 Bei der Festlegung des Kantonsbeitrags für die Erfüllung des Leistungsauftrags des Regierungsrates werden insbesondere die interkantonalen Vergleichsgrössen, die allgemeine Finanzsituation der Pädagogischen Hochschule
@@ -892,6 +901,11 @@ Art. 50a * Tresorerie
 1
 Die Verwaltung der finanziellen Mittel der Pädagogischen Hochschule kann
 durch den Kanton erfolgen.
+
+17
+
+436.91
+
 Art. 50b * Prüfung und Genehmigung der Rechnung
 1
 Die Finanzkontrolle des Kantons ist die Revisionsstelle.
@@ -907,17 +921,13 @@ Art. 50c * Liegenschaften
 Der Kanton ist Eigentümer oder Mieter der Liegenschaften, die durch die
 Pädagogische Hochschule benutzt werden.
 2
-3
 
 Er stellt die Liegenschaften rechtzeitig und bedürfnisgerecht zur Verfügung.
 
+3
+
 Die Pädagogische Hochschule kann Eigentümerin von Liegenschaften sein,
 die ihr durch Legate oder Schenkungen übertragen worden sind.
-
-17
-
-436.91
-
 4
 
 Sie kann für die Erfüllung von Aufträgen Dritter und zu Lasten der entsprechenden Mittel ein befristetes Mietverhältnis begründen.
@@ -951,6 +961,10 @@ Die Studiengebühren für die Vorbereitungskurse decken höchstens 50 Prozent de
 
 Die Prüfungsgebühren betragen 150 bis 500 Franken.
 
+436.91
+
+18
+
 5
 
 Bei ausserkantonalen Studierenden, deren Wohnsitzkanton keine Studiengebühren gemäss der Interkantonalen Fachhochschulvereinbarung ab 2005 vom
@@ -966,15 +980,6 @@ für Lehrkräfte Gebühren von den Teilnehmenden.
 2
 
 Die Studien- oder Kursgebühren sowie die Prüfungsgebühren decken die gesamten Kosten nach Abzug allfälliger Beiträge des Kantons oder Dritter.
-
-1)
-
-BSG 439.21
-
-436.91
-
-18
-
 3
 
 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion oder dem Schulrat übertragen. *
@@ -1001,6 +1006,14 @@ Art. 56
 Gebühren für Dienstleistungen im Bereich Bildungsmedien
 1
 Die Pädagogische Hochschule erhebt für Dienstleistungen im Bereich Bildungsmedien Gebühren von den Nachfragenden.
+1)
+
+BSG 439.21
+
+19
+
+436.91
+
 2
 
 Die Gebühren decken in der Regel die gesamten Kosten nach Abzug allfälliger Beiträge des Kantons oder Dritter.
@@ -1018,11 +1031,6 @@ Die Pädagogische Hochschule kann für die sozialen, kulturellen und sportlichen
 
 Für Mitarbeiterinnen und Mitarbeiter beträgt die Abgabe maximal ein Promille
 des Jahresgehalts.
-
-19
-
-436.91
-
 3
 
 Für Studierende beträgt die Abgabe pro Semester zusätzlich zu den Studiengebühren maximal vier Prozent der Studiengebühren.
@@ -1056,6 +1064,10 @@ Fällen von Absatz 3 die Zweckbestimmung von Legaten und unselbstständigen
 Stiftungen ändern oder ergänzen, wenn eine Zusammenlegung nach Absatz 3
 nicht möglich ist. *
 
+436.91
+
+20
+
 6 Kantonale Behörden
 Art. 60
 Grosser Rat
@@ -1079,16 +1091,8 @@ b
 entscheidet über die Errichtung, Zusammenlegung und Aufhebung von
 Studiengängen der Grundausbildungen sowie Vorbereitungskursen für
 Grundausbildungen,
-
-436.91
-
-20
-
-c*
-d*
-
-…
-beschliesst den jährlichen Kantonsbeitrag an die Pädagogische Hochschule.
+c* …
+d * beschliesst den jährlichen Kantonsbeitrag an die Pädagogische Hochschule.
 2
 Er kann die Befugnis gemäss Absatz 1 Buchstabe d durch Verordnung an die
 Erziehungsdirektion übertragen. *
@@ -1116,6 +1120,10 @@ Grundzüge der Qualitätssicherung und -entwicklung,
 die Anstellung und die berufliche Vorsorge der Mitarbeiterinnen und Mitarbeiter,
 die Entschädigung der Mitglieder des Schulrats.
 
+21
+
+436.91
+
 Art. 62
 Erziehungsdirektion
 1
@@ -1124,10 +1132,10 @@ den Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen,
 soweit dies für die Wahrnehmung der Aufsicht erforderlich ist. *
 2
 
+Die Erziehungsdirektion *
+
 a
 b
-
-Die Erziehungsdirektion *
 
 genehmigt die Studienreglemente,
 übt die direkte Aufsicht über die angegliederten Lehrerbildungsinstitutionen aus, unter Vorbehalt der Befugnisse der Pädagogischen Hochschule
@@ -1139,10 +1147,6 @@ d
 erfüllt die weiteren Aufgaben, die ihr durch Gesetz und Ausführungsbestimmungen übertragen sind.
 3
 Sie ist für alle Angelegenheiten zuständig, die nicht der Pädagogischen Hochschule oder einer anderen kantonalen oder eidgenössischen Behörde übertragen sind.
-
-21
-
-436.91
 
 7 Verfahren, Rechtspflege, Straf- und Disziplinarrecht
 Art. 63
@@ -1165,6 +1169,14 @@ Absatz 4. *
 
 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde
 beim Verwaltungsgericht geführt werden. *
+1)
+
+BSG 155.21
+
+436.91
+
+22
+
 4
 
 Die Rechtsmittel gegen Verfügungen in personalrechtlichen Angelegenheiten
@@ -1187,19 +1199,11 @@ Zur Gewährleistung eines geordneten Hochschulbetriebs regelt der Regierungsrat 
 Die Rektorin oder der Rektor kann gegen Studierende, die schwer oder wiederholt gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit
 der Wissenschaft verstossen, folgende Sanktionen ergreifen:
 a
-
-1)
+b
 
 Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung
 einzelner Einrichtungen der Pädagogischen Hochschule für die Dauer von
 einem oder mehreren Semestern,
-BSG 155.21
-
-436.91
-b
-
-22
-
 vorübergehender oder dauerhafter Ausschluss vom Studium an der
 Pädagogischen Hochschule.
 
@@ -1214,6 +1218,11 @@ Art. 68
 Finanzhilfen
 1
 Der Kanton entrichtet Finanzhilfen an angegliederte Lehrerbildungsinstitutionen.
+
+23
+
+436.91
+
 2
 
 Die Finanzhilfen pro Studierenden entsprechen grundsätzlich den Beiträgen,
@@ -1241,15 +1250,7 @@ Rahmen eines ein- oder mehrjährigen Vertrags geregelt.
 Der Vertrag über die Leistungen wird zwischen der angegliederten Lehrerbildungsinstitution und der Pädagogischen Hochschule abgeschlossen.
 3
 
-1)
-
 Er wird von der Erziehungsdirektion genehmigt.
-
-Nicht mehr gültig; jetzt GRB vom 12. Juni 2003 über den Beitritt des Kantons Bern zur Interkan tonalen Fachhochschulvereinbarung (FHV) ;BSG 439.21
-
-23
-
-436.91
 
 4
 
@@ -1260,6 +1261,15 @@ Anwendbare Bestimmungen
 1
 Für die vereinbarten Leistungen der angegliederten Lehrerbildungsinstitutionen gelten die Bestimmungen der Artikel 25 bis 27a und 30 bis 31a. Die Bestimmungen der Artikel 2 bis 4, 6 bis 9, 12 bis 18, 32, 33, 63, 64 Absätze 2 bis
 4 und 65 gelten sinngemäss. *
+
+1)
+
+Nicht mehr gültig; jetzt GRB vom 12. Juni 2003 über den Beitritt des Kantons Bern zur Interkan tonalen Fachhochschulvereinbarung (FHV) ;BSG 439.21
+
+436.91
+
+24
+
 2
 
 Folgende Erlasse und Vorgaben des Schulrates gelten für die vereinbarten
@@ -1292,13 +1302,9 @@ Sie oder er ist stimmberechtigt in sämtlichen Angelegenheiten gemäss Artikel
 Art. 74
 Mitarbeiterinnen und Mitarbeiter
 1
-Die Qualifikationserfordernisse für die Mitarbeiterinnen und Mitarbeiter der angegliederten Lehrerbildungsinstitutionen sind im Vertrag über die Leistungen
+Die Qualifikationserfordernisse für die Mitarbeiterinnen und Mitarbeiter der
+angegliederten Lehrerbildungsinstitutionen sind im Vertrag über die Leistungen
 zwischen der Pädagogischen Hochschule und den angegliederten Lehrerbildungsinstitutionen zu regeln.
-
-436.91
-
-24
-
 2
 
 Im Übrigen finden die für die Mitarbeiterinnen und Mitarbeiter geltenden Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen keine Anwendung auf die Mitarbeiterinnen und Mitarbeiter der angegliederten Lehrerbildungsinstitutionen.
@@ -1310,6 +1316,11 @@ Art. 75
 Alle Rechte und Pflichten des Kantons sowie der Universität Bern, die diese
 für den Aufgabenbereich der Lehrerinnen- und Lehrerbildung bis zum 31. August 2005 eingegangen sind, gehen auf den 1. September 2005 an die
 Pädagogische Hochschule über.
+
+25
+
+436.91
+
 Art. 76
 Personal
 1
@@ -1331,10 +1342,10 @@ Der Regierungsrat ernennt den ersten Schulrat sowie die erste Rektorin oder
 den ersten Rektor nach diesem Gesetz auf den 1. September 2005.
 3
 
+Bis 31. August 2005 trifft der Regierungsrat die folgenden Massnahmen:
+
 a
 b
-
-Bis 31. August 2005 trifft der Regierungsrat die folgenden Massnahmen:
 
 er beschliesst die Ziele und Vorgaben,
 er bewilligt die für den Betrieb der Pädagogischen Hochschule notwendigen Mittel,
@@ -1343,11 +1354,6 @@ er genehmigt das Statut.
 4
 Im Übrigen treffen der Regierungsrat und die zuständigen Stellen der Erziehungsdirektion alle Massnahmen, die für die Gründung der Pädagogischen
 Hochschule notwendig sind.
-
-25
-
-436.91
-
 Art. 78
 Erziehungsdirektion
 1
@@ -1366,6 +1372,11 @@ Pädagogischen Ausbildungszentrums NMS
 1
 Das Institut für Lehrerinnen- und Lehrerbildung des Pädagogischen Ausbildungszentrums NMS wird der Pädagogischen Hochschule per 1. September
 2005 angegliedert.
+
+436.91
+
+26
+
 Art. 80
 Patentprüfungen für Sekundarlehrerinnen und Sekundarlehrer
 1
@@ -1389,12 +1400,6 @@ Folgende Erlasse werden geändert:
 4.
 5.
 
-1)
-2)
-3)
-4)
-5)
-
 Volksschulgesetz vom 19. März 1992 (VSG1)):
 Gesetz vom 5. September 1996 über die Universität (UniG 2)):
 Gesetz vom 7. Februar 1954 über die Universität 3):
@@ -1402,31 +1407,43 @@ Gesetz vom 19. Juni 2003 über die Berner Fachhochschule (FaG 4)):
 Gesetz vom 23. November 2000 über den Beitritt des Kantons Bern zum
 interkantonalen Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg (HEP-BEJUNE5)):
 
+Art. 82
+Aufhebung von Erlassen
+1
+Folgende Erlasse werden aufgehoben:
+1.
+2.
+3.
+4.
+5.
+
+1)
+2)
+3)
+4)
+5)
+
+Gesetz vom 9. Mai 1995 über die Lehrerinnen- und Lehrerbildung (LLBG)
+(BSG 430.210.1),
+Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen (BSG 430.210.1),
+Dekret vom 17. November 1998 über die Dauer der Stufenausbildungen
+in der Lehrerinnen- und Lehrerbildung (LLBDD) (BSG 430.210.11),
+Dekret vom 23. November 2000 über die deutschsprachige Lehrerinnenund Lehrerbildung (LLBD) (BSG 430.210.13),
+Dekret vom 4. Februar 1980 über die Ausbildung von Sekundarlehrern im
+deutschsprachigen Teil des Kantons Bern (BSG 430.213.111),
 BSG 432.210
 BSG 436.11
 Aufgehoben durch Änderung Gesetz über die Universität, BSG 436.11; BAG 11–11
 BSG 435.411
 BSG 439.28
 
+27
+
 436.91
 
-26
+6.
 
-Art. 82
-Aufhebung von Erlassen
-1
-Folgende Erlasse werden aufgehoben:
-1.
-
-Gesetz vom 9. Mai 1995 über die Lehrerinnen- und Lehrerbildung (LLBG)
-(BSG 430.210.1),
-2. Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen (BSG 430.210.1),
-3. Dekret vom 17. November 1998 über die Dauer der Stufenausbildungen
-in der Lehrerinnen- und Lehrerbildung (LLBDD) (BSG 430.210.11),
-4. Dekret vom 23. November 2000 über die deutschsprachige Lehrerinnenund Lehrerbildung (LLBD) (BSG 430.210.13),
-5. Dekret vom 4. Februar 1980 über die Ausbildung von Sekundarlehrern im
-deutschsprachigen Teil des Kantons Bern (BSG 430.213.111),
-6. Dekret vom 19. November 1969 über die Ausbildung von Sekundarlehrern
+Dekret vom 19. November 1969 über die Ausbildung von Sekundarlehrern
 und -lehrerinnen des französischsprachigen Kantonsteils (BSG
 430.213.121),
 7. Grossratsbeschluss vom 14. August 1990 über die Grundsätze zur Gesamtkonzeption der Lehrerbildung (BSG 430.103.12),
@@ -1454,9 +1471,9 @@ Im Namen des Grossen Rates
 Der Präsident: Dätwyler
 Der Staatsschreiber: Nuspliger
 
-27
-
 436.91
+
+28
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1679,7 +1696,7 @@ BAG-Fundstelle
 11-11 | 11-52
 11-11 | 11-52
 
-436.91
+29
 Beschluss
 03.06.2010
 03.06.2010
@@ -1727,7 +1744,7 @@ Beschluss
 21.01.2015
 21.01.2015
 
-28
+436.91
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -1842,8 +1859,8 @@ aufgehoben
 Titel geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 Titel geändert
 geändert
 Titel geändert
@@ -1916,7 +1933,7 @@ BAG-Fundstelle
 15-46
 15-46
 
-29
+436.91
 Beschluss
 21.01.2015
 21.01.2015
@@ -1930,8 +1947,9 @@ Beschluss
 21.01.2015
 21.01.2015
 21.01.2015
+07.06.2017
 
-436.91
+30
 Inkrafttreten
 01.08.2015
 01.08.2015
@@ -1945,6 +1963,7 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.02.2018
 
 Element
 Art. 19 Abs. 2, d
@@ -1959,6 +1978,7 @@ Art. 64 Abs. 1
 Art. 64 Abs. 2
 Art. 64 Abs. 4
 Art. 71 Abs. 2, a
+Art. 27 Abs. 1
 
 Änderung
 eingefügt
@@ -1972,6 +1992,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -1987,10 +2008,11 @@ BAG-Fundstelle
 15-46
 15-46
 15-46
+17-059
+
+31
 
 436.91
-
-30
 
 Änderungstabelle - nach Artikel
 Element
@@ -2015,6 +2037,7 @@ Art. 19 Abs. 2, f
 Art. 22 Abs. 3
 Art. 25 Abs. 1
 Art. 25 Abs. 2
+Art. 27 Abs. 1
 Art. 27a
 Art. 29
 Art. 30 Abs. 2, b
@@ -2035,7 +2058,6 @@ Art. 37 Abs. 1, o
 Art. 37 Abs. 1, q
 Art. 39 Abs. 1, e
 Art. 39 Abs. 1, f
-Art. 39 Abs. 1, i
 
 Beschluss
 08.09.2004
@@ -2059,6 +2081,7 @@ Beschluss
 03.06.2010
 21.01.2015
 21.01.2015
+07.06.2017
 03.06.2010
 03.06.2010
 03.06.2010
@@ -2078,7 +2101,6 @@ Beschluss
 02.04.2008
 02.04.2008
 03.06.2010
-02.04.2008
 02.04.2008
 
 Inkrafttreten
@@ -2103,6 +2125,7 @@ Inkrafttreten
 01.08.2011
 01.08.2015
 01.08.2015
+01.02.2018
 01.08.2011
 01.08.2011
 01.08.2011
@@ -2122,7 +2145,6 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2014
-01.01.2009
 01.01.2009
 
 Änderung
@@ -2147,6 +2169,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -2163,7 +2186,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -2191,6 +2213,7 @@ BAG-Fundstelle
 11-11 | 11-52
 15-46
 15-46
+17-059
 11-11 | 11-52
 11-11 | 11-52
 11-11 | 11-52
@@ -2211,10 +2234,10 @@ BAG-Fundstelle
 08-108
 11-11 | 13-93
 08-108
-08-108
 
-31
+436.91
 Element
+Art. 39 Abs. 1, i
 Art. 39 Abs. 1, k
 Art. 39 Abs. 1, k
 Art. 39 Abs. 1, l
@@ -2259,10 +2282,10 @@ Art. 61 Abs. 1, c
 Art. 61 Abs. 1, d
 Art. 61 Abs. 2
 Art. 61 Abs. 4
-Art. 61a
 
-436.91
+32
 Beschluss
+02.04.2008
 03.06.2010
 21.01.2015
 21.01.2015
@@ -2288,7 +2311,6 @@ Beschluss
 03.06.2010
 27.03.2007
 27.03.2007
-03.06.2010
 03.06.2010
 03.06.2010
 03.06.2010
@@ -2310,6 +2332,7 @@ Beschluss
 03.06.2010
 
 Inkrafttreten
+01.01.2009
 01.08.2011
 01.08.2015
 01.08.2015
@@ -2351,7 +2374,6 @@ Inkrafttreten
 01.08.2011
 01.02.2011
 01.02.2011
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2359,6 +2381,7 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2401,9 +2424,9 @@ aufgehoben
 geändert
 geändert
 aufgehoben
-eingefügt
 
 BAG-Fundstelle
+08-108
 11-11 | 11-52
 15-46
 15-46
@@ -2445,13 +2468,13 @@ BAG-Fundstelle
 11-11 | 11-52
 11-11
 11-11
-11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
 
-436.91
+33
 Element
+Art. 61a
 Art. 62 Abs. 1
 Art. 62 Abs. 2
 Art. 64 Abs. 1
@@ -2465,8 +2488,9 @@ Art. 71 Abs. 2, a
 Art. 71 Abs. 2, b
 Art. 71 Abs. 2, d
 
-32
+436.91
 Beschluss
+03.06.2010
 03.06.2010
 03.06.2010
 21.01.2015
@@ -2481,6 +2505,7 @@ Beschluss
 03.06.2010
 
 Inkrafttreten
+01.01.2014
 01.08.2011
 01.08.2011
 01.08.2015
@@ -2495,6 +2520,7 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2509,6 +2535,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+11-11 | 13-93
 11-11 | 11-52
 11-11 | 11-52
 15-46
