@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/53323/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/53324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10028"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 506
 Reglement
 für die Maturitätsprüfungen im Kanton Luzern
-vom 15. April 2008 (Stand 1. August 2017)
+vom 15. April 2008 (Stand 1. Februar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5 Absatz 1, 25 Unterabsatz a und 31 Absatz 2 des Gesetzes über die
@@ -389,8 +389,7 @@ e.
 die Noten der Maturitätsfächer nach § 7 Unterabsätze a–d und den Durchschnitt,
 f.
 das Thema der Maturaarbeit,
-g.
-die Maturitätsnote in den Fächern Turnen und Sport sowie Wirtschaft und Recht,
+g. * die Maturitätsnote in den Fächern Sport sowie Wirtschaft und Recht,
 h.
 die Freifachnoten mit Angabe der besuchten Semesterstunden,
 i.
@@ -500,6 +499,7 @@ Nr. 506
 Element
 Erlass
 § 3 Abs. 4
+§ 23 Abs. 2, g.
 § 25 Abs. 1
 § 25 Abs. 1bis
 § 25 Abs. 2
@@ -508,6 +508,7 @@ Erlass
 Beschlussdatum
 15.04.2008
 21.03.2017
+16.01.2018
 21.03.2017
 21.03.2017
 21.03.2017
@@ -516,6 +517,7 @@ Beschlussdatum
 Inkrafttreten
 01.08.2008
 01.08.2017
+01.02.2018
 01.08.2017
 01.08.2017
 01.08.2017
@@ -525,6 +527,7 @@ Inkrafttreten
 Erstfassung
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -532,6 +535,7 @@ eingefügt
 Fundstelle G
 G 2008 164
 G 2017-052
+G 2018-008
 G 2017-052
 G 2017-052
 G 2017-052
@@ -549,6 +553,7 @@ Beschlussdatum
 21.03.2017
 21.03.2017
 21.03.2017
+16.01.2018
 
 Inkrafttreten
 01.08.2008
@@ -557,6 +562,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.02.2018
 
 Element
 Erlass
@@ -565,6 +571,7 @@ Erlass
 § 25 Abs. 1bis
 § 25 Abs. 2
 § 25 Abs. 5
+§ 23 Abs. 2, g.
 
 Änderung
 Erstfassung
@@ -573,6 +580,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2008 164
@@ -581,3 +589,4 @@ G 2017-052
 G 2017-052
 G 2017-052
 G 2017-052
+G 2018-008
