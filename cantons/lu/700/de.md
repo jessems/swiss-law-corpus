@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/61177/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/184776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11565"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 700
 Einführungsgesetz
 zum Bundesgesetz über den Umweltschutz
 (EGUSG)
-vom 30. März 1998 (Stand 1. März 2017)
+vom 30. März 1998 (Stand 1. Februar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf die Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz
@@ -361,7 +361,6 @@ Die Gemeinden melden sanierungsbedürftige Gemeindestrassen oder Abschnitte davo
 Die Erarbeitung und Bewilligung der Projekte zur Sanierung von Strassen oder
 Strassenabschnitten richtet sich nach der für den Strassenbau und -unterhalt geltenden
 Zuständigkeitsordnung.
-
 4
 
 SRL Nr. 755
@@ -409,8 +408,9 @@ Betrieb der erforderlichen Anlagen zu deren Verwertung und Behandlung.
 
 2
 
-Jede Gemeinde erlässt ein Reglement über die Abfallentsorgung. Die Reglemente der
-Gemeinden bedürfen der Genehmigung des Regierungsrates.
+Jede Gemeinde erlässt ein Reglement über die Abfallentsorgung. Das Reglement kann
+dem zuständigen Departement vor seinem Erlass freiwillig zur Vorprüfung eingereicht
+werden. Die Vorprüfung ist gebührenpflichtig. *
 3
 
 Die Gemeinden können die Inhaberinnen und Inhaber von Siedlungsabfällen verpflichten, diese einer bestimmten Sammelstelle oder Anlage zur Verwertung oder Behandlung
@@ -419,7 +419,6 @@ zuzuführen.
 
 Kann die Inhaberin oder der Inhaber von Abfällen nicht ermittelt werden oder ist sie
 oder er zahlungsunfähig, tragen die Gemeinden die Entsorgungskosten.
-
 5
 
 SRL Nr. 755
@@ -472,15 +471,23 @@ Nach unbenutztem Ablauf dieser Frist befindet der Regierungsrat anstelle der Gem
 
 § 27
 
-Betriebsbewilligung für Deponien, Abfallanlagen und Materialabbaustellen
+Betriebsbewilligung für Abfallanlagen und Deponien *
+Bevor Abfallanlagen, in denen jährlich mehr als 100 Tonnen Abfälle entsorgt werden,
+sowie Deponien ihren Betrieb aufnehmen, muss dafür eine Betriebsbewilligung von der
+zuständigen kantonalen Behörde eingeholt werden. *
 1
-Bevor Abfallanlagen, die eine Umweltverträglichkeitsprüfung erfordern, sowie Deponien ihren Betrieb aufnehmen und Materialabbaustellen aufgefüllt werden, muss dafür
-eine Betriebsbewilligung von der zuständigen kantonalen Behörde eingeholt werden.
-Alle andern Abfallanlagen bedürfen einer Betriebsbewilligung der Gemeinde.
+
 2
 
-Die Betriebsbewilligung ist in der Regel auf fünf Jahre befristet. Sie kann auf Gesuch
-verlängert werden.
+Die Betriebsbewilligung ist auf höchstens fünf Jahre befristet. Sie kann auf Gesuch
+verlängert werden. *
+
+§ 28
+
+Kontrolle
+Die zuständige kantonale Behörde beaufsichtigt die Entsorgung der Abfälle und den
+Betrieb der Abfallanlagen.
+1
 
 6
 
@@ -489,13 +496,6 @@ SRL Nr. 730
 Nr. 700
 
 9
-
-§ 28
-
-Kontrolle
-Die zuständige kantonale Behörde beaufsichtigt die Entsorgung der Abfälle und den
-Betrieb der Abfallanlagen.
-1
 
 § 29
 
@@ -539,18 +539,16 @@ a.
 die Verursacherinnen oder die Verursacher nach Bundesrecht keine Kosten der
 Untersuchung und Sanierung übernehmen müssen oder
 b. * …
+c.
+eine Deponie oder ein Standort zu sanieren ist, wo zu einem wesentlichen Teil
+Siedlungsabfälle abgelagert worden sind.
+2
+Der Regierungsrat regelt das Verfahren und die Höhe der Beiträge sowie die anrechenbaren Sanierungskosten.
 1
 
 10
 
 Nr. 700
-
-c.
-
-eine Deponie oder ein Standort zu sanieren ist, wo zu einem wesentlichen Teil
-Siedlungsabfälle abgelagert worden sind.
-2
-Der Regierungsrat regelt das Verfahren und die Höhe der Beiträge sowie die anrechenbaren Sanierungskosten.
 
 § 32a *
 
@@ -593,16 +591,15 @@ Er kann den Vollzug einzelner Massnahmen den Gemeinden übertragen.
 7 Umweltgefährdende Stoffe und Organismen
 § 35
 1
+2
 
 Der Regierungsrat regelt den Vollzug im Bereich der umweltgefährdenden Stoffe.
+
+Er regelt die notwendige Organisation und den Vollzug im Bereich der umweltgefährdenden Organismen. Er kann eine beratende Kommission einsetzen.
 
 Nr. 700
 
 11
-
-2
-
-Er regelt die notwendige Organisation und den Vollzug im Bereich der umweltgefährdenden Organismen. Er kann eine beratende Kommission einsetzen.
 
 8 Katastrophenschutz
 § 36
@@ -615,7 +612,7 @@ den Schutz der Menschen und der Umwelt vor schweren Schädigungen durch ausseror
 2
 
 Er erlässt Vorschriften über Organisation, Ausrüstung, Ausbildung, Einsatz und Kosten
-der Öl- sowie der Chemie- und Strahlenwehr.
+der Strahlen-, Bio-, Chemie- und Ölwehren (ABC-Wehren). *
 3
 
 Er regelt in der Verordnung die notwendige Koordination und bezeichnet die Meldestelle.
@@ -623,27 +620,29 @@ Er regelt in der Verordnung die notwendige Koordination und bezeichnet die Melde
 § 37
 
 Aufgaben
-Die Ölwehr ergreift bei Gefährdung oder Schädigung der Umwelt durch Mineralöl
-oder Treibstoffe in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde die nötigen Massnahmen.
+Die nötigen Massnahmen in Zusammenarbeit mit der Polizei und der zuständigen
+kantonalen Behörde trifft: *
+a. * bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch atomare
+Strahlen die A-Wehr (Strahlenwehr),
+b. * bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch biologische Agenzien die B-Wehr (Biowehr),
+c. * bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch chemische Stoffe, Mineralöl oder Treibstoffe die C-Wehr (Chemie- und Ölwehr).
+2
+…*
 1
 
-2
-
-Die Chemie- und Strahlenwehr ergreift bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch chemische Stoffe oder Strahlen in Zusammenarbeit mit
-der Polizei und der zuständigen kantonalen Behörde die nötigen Massnahmen.
 3
 
 Die Gemeinden übernehmen den Ersteinsatz und kleinere Ölwehreinsätze.
 
 4
 
-Untersuchungs- und Sanierungsmassnahmen, welche die Ölwehr oder die Chemie- und
-Strahlenwehr nicht durchführen können, sind Dritten zu übertragen.
+Untersuchungs- und Sanierungsmassnahmen, welche die ABC-Wehren nicht durchführen können, sind Dritten zu übertragen. *
 
 § 38
 
 Finanzierung
-Die Kosten für Ausrüstung, Ausbildung und Unterhalt der kantonalen Öl-, Chemieund Strahlenwehrstützpunkte trägt der Kanton.
+Die Kosten für Ausrüstung, Ausbildung und Unterhalt der kantonalen Stützpunkte der
+ABC-Wehren trägt der Kanton. *
 1
 
 2
@@ -655,8 +654,8 @@ Strahlenwehren der Ortsfeuerwehren tragen die Gemeinden.
 § 39
 
 Einsatzkosten
-Die Verursacherin oder der Verursacher trägt die Kosten des Öl-, Chemie- oder Strahlenwehreinsatzes und leistet als Beitrag an die Ausrüstungs-, Unterhalts- und Ausbildungskosten eine Gebühr, deren Höhe vom Regierungsrat aufgrund der tatsächlichen
-Aufwendungen festgelegt wird.
+Die Verursacherin oder der Verursacher trägt die Kosten des Einsatzes der ABC-Wehren und leistet als Beitrag an die Ausrüstungs-, Unterhalts- und Ausbildungskosten eine
+Gebühr, deren Höhe vom Regierungsrat aufgrund der tatsächlichen Aufwendungen festgelegt wird. *
 1
 
 12
@@ -669,8 +668,7 @@ Kann die Verursacherin oder der Verursacher nicht ermittelt werden oder ist sie 
 zahlungsunfähig, tragen die Gemeinden ihre Kosten und der Kanton seine Kosten, sofern ein Stützpunkt im Einsatz war.
 3
 
-Die Kosten von Öl-, Chemie- oder Strahlenwehreinsätzen auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden
-kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet.
+Die Kosten von Einsätzen der ABC-Wehren auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet. *
 
 9 Lenkungsabgaben
 § 40
@@ -849,7 +847,7 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten 13.
+Der Regierungsrat bestimmt das Inkrafttreten13.
 
 2
 
@@ -877,8 +875,22 @@ Erlass
 § 19
 § 20 Abs. 1
 § 20 Abs. 3
+§ 23 Abs. 2
+§ 27
+§ 27 Abs. 1
+§ 27 Abs. 2
 § 32 Abs. 1, b.
 § 32a
+§ 36 Abs. 2
+§ 37 Abs. 1
+§ 37 Abs. 1, a.
+§ 37 Abs. 1, b.
+§ 37 Abs. 1, c.
+§ 37 Abs. 2
+§ 37 Abs. 4
+§ 38 Abs. 1
+§ 39 Abs. 1
+§ 39 Abs. 3
 § 44a
 § 45
 § 46 Abs. 2
@@ -891,8 +903,22 @@ Beschlussdatum
 10.09.2007
 10.09.2007
 10.09.2007
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
 12.12.2016
 12.12.2016
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
 12.12.2016
 03.11.2014
 20.11.2000
@@ -905,8 +931,22 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 01.03.2017
 01.03.2017
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 01.03.2017
 01.06.2015
 01.01.2002
@@ -919,8 +959,22 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+Titel geändert
+geändert
+geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -933,8 +987,22 @@ G 2007 108
 G 2007 342
 G 2007 342
 G 2007 342
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
 G 2017-018
 G 2017-018
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
 G 2017-033
 G 2015 1
 G 2001 1
@@ -958,6 +1026,20 @@ Beschlussdatum
 12.12.2016
 12.12.2016
 12.12.2016
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
 
 Inkrafttreten
 01.01.1999
@@ -972,6 +1054,20 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.03.2017
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 Erlass
@@ -986,6 +1082,20 @@ Erlass
 § 32 Abs. 1, b.
 § 32a
 § 44a
+§ 23 Abs. 2
+§ 27
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 36 Abs. 2
+§ 37 Abs. 1
+§ 37 Abs. 1, a.
+§ 37 Abs. 1, b.
+§ 37 Abs. 1, c.
+§ 37 Abs. 2
+§ 37 Abs. 4
+§ 38 Abs. 1
+§ 39 Abs. 1
+§ 39 Abs. 3
 
 Änderung
 Erstfassung
@@ -1000,6 +1110,20 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 K 1998 894 | G 1998 521
@@ -1014,3 +1138,17 @@ G 2015 1
 G 2017-018
 G 2017-018
 G 2017-033
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
+G 2018-005
