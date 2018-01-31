@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "751.12"
 title: "Verordnung über Nutzungsentschädigungen und Gebühren für Bewilligungen nach dem Gesetz über die Gewässernutzung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.12/versions/1217/show_as_json"
+version: "2018-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.12/versions/2383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15314"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Nutzungsentschädigungen und Gebühren für Bewilligungen nach dem Gesetz über die Gewässernutzung
 
-vom 02.07.1996 (Stand 01.01.2002)
+vom 02.07.1996 (Stand 01.02.2018)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -129,6 +129,7 @@ als Verordnung:[^2]
 - h) für die Änderung der Nutzungsart oder für den Umbau oder für die Erweiterung der Nutzungsanlagen: Fr. 300.– bis 5000.–
 - i) für das Betreten fremder Grundstücke für Projektierungsarbeiten und Sondierungen: Fr. 100.– bis 1000.–
 - k) für Grab- oder Bohrarbeiten oder für Sprengungen an einer Heil- oder Mineralquelle oder in deren Nähe: Fr. 500.– bis 5000.–
+- l)\* für Bauten und Anlagen über, in oder unter Gewässern Fr. 150.– bis 5000.–
 
 # (4.) IV. Schlussbestimmungen
 
@@ -147,6 +148,7 @@ nGS 34–14
 | Art. 5 | geändert | 36–90 | 21.08.2001 | *keine Angabe* |
 | Art. 9 | geändert | 32–23 | 21.01.1997 | *keine Angabe* |
 | Art. 11, Abs. 1, b) | geändert | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 11, Abs. 1, l) | eingefügt | 2018-025 | 16.01.2018 | 01.02.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -157,6 +159,7 @@ nGS 34–14
 | 21.01.1997 | *keine Angabe* | Art. 11, Abs. 1, b) | geändert | 32–23 |
 | 03.11.1998 | *keine Angabe* | Art. 4<sup>bis</sup> | eingefügt | 33–115 |
 | 21.08.2001 | *keine Angabe* | Art. 5 | geändert | 36–90 |
+| 16.01.2018 | 01.02.2018 | Art. 11, Abs. 1, l) | eingefügt | 2018-025 |
 
 [^1]: sGS 751.1.
 [^2]: nGS 31–90. Im Amtsblatt veröffentlicht am 29. Juli 1996, ABl 1996, 1701; in Vollzug ab 1. August 1996.
