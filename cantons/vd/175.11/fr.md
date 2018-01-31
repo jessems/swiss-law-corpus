@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/118219/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/118231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "pdf"
 ---
 
-Adopté le 28.02.1956, entrée en vigueur le 01.07.1956 - Etat au 01.07.2013 (en vigueur)
+Adopté le 28.02.1956, entrée en vigueur le 01.07.1956 - Etat au 01.02.2018 (en vigueur)
 
 LOI
 sur les communes
@@ -665,6 +665,9 @@ d) Fonctionnement33, 34
 
 Le règlement du conseil définit le mode de désignation des membres des commissions et de leur président.
 Les commissions délibèrent à huis clos.
+3
+Les commissions ne peuvent valablement délibérer que si la majorité de leurs membres sont présents. Les décisions sont
+prises à la majorité simple ; le président prend part au vote. En cas d’égalité des voix, son vote est prépondérant.
 4
 Elles peuvent édicter un règlement d'organisation.
 5
@@ -738,15 +741,15 @@ services publics ;
 3. la nomination des collaborateurs et employés de la commune, la fixation de leur traitement et l'exercice du pouvoir
 disciplinaire (voir art. 4, ch. 9) ;
 4. les tâches qui leur sont directement attribuées par la législation cantonale.
-Art. 43 22
-1
-
-Dans les limites des compétences de la commune, la police a pour objet :
 
 Communes
 
 175.11
 
+Art. 43 22
+1
+
+Dans les limites des compétences de la commune, la police a pour objet :
 1. la sécurité, l'ordre et le repos publics, savoir, entre autres :
 a. la protection des personnes et des biens,
 b. la police des spectacles, divertissements et fêtes,
@@ -778,6 +781,7 @@ des électeurs ;
 9. la police rurale ;
 10. les mesures à prendre en cas de sinistres causés par les forces naturelles ;
 11. la délivrance des déclarations, attestations et permis.
+
 Art. 44 15
 1
 
@@ -803,16 +807,15 @@ Banque nationale suisse ou encore de tout autre établissement agréé par le co
 3. les dépenses relatives à l'administration de la commune, à la gestion du domaine public et privé et à celle des biens
 affectés aux services publics, dans le cadre du budget et des autres autorisations données par le conseil.
 
+175.11
+
+L. communes
+
 Art. 45 3, 27
 1
 
 La municipalité est chargée de réprimer par des amendes l'inobservation des règlements de police et des autres
 contraventions dans la compétence des autorités communales. La procédure est réglée par la loi sur les contraventions A.
-
-175.11
-
-L. communes
-
 Art. 46
 1
 
@@ -2612,7 +2615,7 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi qui entrera en
 L. communes
 
 en vigueur
-Etat au 01.07.2013
+Etat au 01.02.2018
 
 Tableau des modifications ( LC )
 
@@ -5526,11 +5529,11 @@ historique
 175.11-34
 
 modif. en
-bloc le 20.12.2017
+bloc le 03.10.2017
 
 (RA/FAO 31.10.2017)
 
-ev le 01.01.2018
+ev le 01.02.2018
 
 (RA/FAO 26.01.2018)
 Actes liés
@@ -5541,10 +5544,40 @@ Art.
 Alinéa(s)
 3
 
+175.11-35
+
 En vigueur le
+01.01.2018
 
 Etat
 Modification
+
+modif. en
+bloc le 22.05.2018
+
+(RA/FAO 05.06.2018)
+
+historique
+
+ev le 01.09.2018
+
+(RA/FAO 28.08.2018)
+Actes liés
+
+Art.
+2a
+2b
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+Introduction
 
 historique
 
