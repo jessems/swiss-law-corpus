@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/2964/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/3222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.02.2017)
+vom 13.09.2005 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -220,7 +220,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>1</sup> Bewilligungsinhaberinnen und -inhaber haben aussergewöhnliche Todesfälle umgehend der Strafverfolgungsbehörde zu melden.
 
-<sup>2</sup> Sie sind berechtigt, der Strafverfolgungsbehörde Wahrnehmungen zu melden, die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
+<sup>2</sup> Sie sind berechtigt, der Strafverfolgungsbehörde Wahrnehmungen zu melden, die auf ein begangenes oder bevorstehendes Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen. \*
 
 ###### § 28 Tarife
 
@@ -614,6 +614,7 @@ K 2005 2263 | G 2005 445
 | § 7 | 08.11.2010 | 01.02.2011 | geändert | G 2011 25 |
 | § 8 | 08.11.2010 | 01.02.2011 | geändert | G 2011 25 |
 | § 22 Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 27 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-003 |
 | § 39 Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | Titel 4.3 | 07.11.2016 | 01.02.2017 | aufgehoben | G 2017-008 |
 | § 44 | 07.11.2016 | 01.02.2017 | aufgehoben | G 2017-008 |
@@ -668,6 +669,7 @@ K 2005 2263 | G 2005 445
 | 16.03.2015 | 01.01.2016 | § 46 Abs. 3 | geändert | G 2015 253 |
 | 07.11.2016 | 01.02.2017 | Titel 4.3 | aufgehoben | G 2017-008 |
 | 07.11.2016 | 01.02.2017 | § 44 | aufgehoben | G 2017-008 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 2 | geändert | G 2018-003 |
 
 [^1]: GR 2005 1069
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
