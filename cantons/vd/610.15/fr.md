@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.15"
 title: "LOI sur les subventions"
 lang: "fr"
-version: "2013-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bebbff53-9263-4641-9d35-e79f1aff0da7/html"
+version: "2018-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/610.15?id=83269e93-101d-4436-b84c-6232d5f7c73f"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18761"
 format: "portal-html"
 ---
@@ -40,6 +40,8 @@ décrète
 ###### Art. 3 b) Principes généraux[^1]
 
 <sup>1</sup> Les subventions doivent notamment répondre aux principes de légalité, d'opportunité et de subsidiarité.
+
+<sup>2</sup> Les entités subventionnées doivent également respecter le principe d'égalité entre les femmes et les hommes.
 
 ###### Art. 4 Principe de la légalité
 
@@ -81,7 +83,7 @@ décrète
 - e. les exonérations fiscales ;
 - f. les parties d'impôts, taxes, amendes revenant aux communes ;
 - g. les montants versés dans le cadre de péréquation financière intercantonale ou intracantonale ;
-- h. les exonérations accordées en application de la loi sur la facturation des prestations matérielles fournies par les services de l'Etat lors de manifestations.
+- h. les exonérations accordées en application de la loi sur la facturation des prestations matérielles fournies par les services de l'Etat lors de manifestations[^3].
 
 ###### Art. 9 Inventaire
 
@@ -125,7 +127,7 @@ décrète
 
 <sup>1</sup> Une subvention peut être octroyée ou révoquée par une décision ou par une convention.
 
-<sup>2</sup> Toutefois, lorsque l'autorité compétente jouit d'une grande marge d'appréciation, ou qu'il y a lieu d'exclure que le bénéficiaire renonce unilatéralement à l'accomplissement de sa tâche, les subventions peuvent faire l'objet d'un contrat de droit public. Les conventions sont conclues par écrit et contiennent des clauses de résiliation. Le Conseil d'Etat en fixe les éléments essentiels dans le règlement[^3] .
+<sup>2</sup> Toutefois, lorsque l'autorité compétente jouit d'une grande marge d'appréciation, ou qu'il y a lieu d'exclure que le bénéficiaire renonce unilatéralement à l'accomplissement de sa tâche, les subventions peuvent faire l'objet d'un contrat de droit public. Les conventions sont conclues par écrit et contiennent des clauses de résiliation. Le Conseil d'Etat en fixe les éléments essentiels dans le règlement[^4] .
 
 <sup>3</sup> Sous réserve de la bonne foi, les modifications législatives ultérieures à la signature de la convention priment lesdites conventions. Les dispositions légales contraires sont réservées.
 
@@ -260,13 +262,13 @@ décrète
 
 <sup>3</sup> La réduction des subventions prévue à l'article 33 est expressément réservée.
 
-###### Art. 30 Désaffectation et aliénation[^4]
+###### Art. 30 Désaffectation et aliénation[^5]
 
 <sup>1</sup> Lorsque les biens mobiliers ou immobiliers pour lesquels les subventions ont été accordées sont aliénés ou désaffectés, l'autorité compétente exige la restitution totale ou partielle des subventions. Le montant à restituer tient compte, d'une part, de la durée pendant laquelle le bénéficiaire a effectivement utilisé le bien conformément à l'affectation prévue et, d'autre part, de la durée qui avait été fixée lors de l'octroi de la subvention.
 
 <sup>2</sup> Le bénéficiaire informe sans tarder et par écrit l'autorité compétente de toute désaffectation ou aliénation.
 
-<sup>3</sup> La créance en restitution est garantie par une hypothèque légale privilégiée, conformément code de droit privé judiciaire vaudois[^5] .
+<sup>3</sup> La créance en restitution est garantie par une hypothèque légale privilégiée, conformément code de droit privé judiciaire vaudois[^6] .
 
 ###### Art. 31 Renonciation à la restitution
 
@@ -316,7 +318,7 @@ décrète
 
 # Chapitre V Dispositions transitoires
 
-###### Art. 36 Dispositions transitoires[^6]
+###### Art. 36 Dispositions transitoires[^7]
 
 <sup>1</sup> Dès son entrée en vigueur, la présente loi est applicable à toutes les demandes de subventions, y compris celles qui sont déjà en cours et n'ont pas encore fait l'objet d'une décision ou d'une convention.
 
@@ -330,8 +332,8 @@ décrète
 
 [^1]: Historique: Modif. 4 du 24.10.2017 (Introduction Al. 2; entrée en vigueur au 01.02.2018)
 [^2]: Historique: Modif. 3 du 19.03.2013 (Introduction Al. 1 h; entrée en vigueur au 01.07.2013)
-[^3]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
-[^4]: Historique: Modif. 1 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^5]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^6]: Historique: Modif. 2 du 09.03.2010 (Modification Al. 3; entrée en vigueur au 01.06.2010)
-[^7]: Loi du 19.03.2013 sur la facturation des prestations matérielles fournies par les services de l'Etat lors de manifestations (BLV 172.56))
+[^3]: Loi du 19.03.2013 sur la facturation des prestations matérielles fournies par les services de l'Etat lors de manifestations (BLV 172.56))
+[^4]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
+[^5]: Historique: Modif. 1 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^6]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^7]: Historique: Modif. 2 du 09.03.2010 (Modification Al. 3; entrée en vigueur au 01.06.2010)
