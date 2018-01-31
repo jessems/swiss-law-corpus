@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2013-05-01"
-source: "https://zh.odat.ch/cc/101-087.html"
+version: "2018-02-01"
+source: "https://zh.odat.ch/cc/101-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -854,6 +854,8 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^6]
+
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 
 ###### Art. 105 Wasser
@@ -1156,7 +1158,7 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 <sup>2</sup> Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 
-<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^6].
+<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^7].
 
 # Übergangsbestimmung zur Änderung vom 23. April 2012
 
@@ -1169,4 +1171,5 @@ Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage b
 [^3]: SR 101.
 [^4]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
 [^5]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
-[^6]: LS 131.1.
+[^6]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
+[^7]: LS 131.1.
