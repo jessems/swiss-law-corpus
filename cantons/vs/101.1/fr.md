@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "fr"
-version: "2008-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/1569/show_as_json"
+version: "2018-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/2365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Constitution<br>du canton du Valais
 
 (Cst. cant.)
 
-du 08.03.1907 (état 01.04.2008)
+du 08.03.1907 (état 01.02.2018)
 
 Au nom de Dieu tout-puissant!
 
@@ -343,7 +343,7 @@ Au nom de Dieu tout-puissant!
 
 <sup>1</sup> Le Grand Conseil statue sur la validité des élections de ses membres.
 
-<sup>2</sup> Il élit le Tribunal cantonal, son président et son vice-président, ainsi que le ministère public.
+<sup>2</sup> Il élit le Tribunal cantonal, son président et son vice-président ainsi que les membres du Bureau du Ministère public. \*
 
 ###### Art. 40 \*
 
@@ -583,6 +583,23 @@ Au nom de Dieu tout-puissant!
 <sup>1</sup> Il y a un tribunal du contentieux de l'administration et une cour chargée de statuer sur les conflits de compétence entre le pouvoir administratif et le pouvoir judiciaire.
 
 <sup>2</sup> Cette cour et ce tribunal sont organisés par des lois spéciales.
+
+###### Art. 65a \*
+
+<sup>1</sup> Le Conseil de la magistrature est une autorité indépendante de surveillance de la Justice.
+
+<sup>2</sup> Il exerce la surveillance administrative et disciplinaire sur les autorités judiciaires cantonales et les magistrats du ministère public. Est réservée la compétence exclusive du Grand Conseil de révoquer, pour de justes motifs, les magistrats qu'il a élus.
+
+<sup>3</sup> Il est soumis à la haute surveillance du Grand Conseil.
+
+<sup>4</sup> Le Grand Conseil élit les membres du Conseil de la magistrature qui ne sont pas désignés par la loi.
+
+<sup>5</sup> Pour le surplus, la loi fixe:
+
+- a) la composition, le mode de désignation et l'organisation du Conseil de la magistrature;
+- b) la voie de recours contre les décisions du Conseil de la magistrature;
+- c) les rapports du Conseil de la magistrature avec le Grand Conseil, le Tribunal cantonal et le Ministère public;
+- d) la collaboration du Conseil de la magistrature aux élections judiciaires.
 
 # 6 Régime de district et de commune
 
@@ -1080,6 +1097,8 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | 14.12.2006 | 01.01.2008 | Art. 28 | révisé totalement | BO/Abl. 3/2007, 26/2009 |
 | 14.12.2006 | 01.01.2008 | Art. 29 al. 1 | modifié | BO/Abl. 3/2007, 26/2009 |
 | 14.06.2007 | 01.04.2008 | Art. 87 | révisé totalement | BO/Abl. 34/2007, 13/2008 |
+| 10.03.2016 | 01.02.2018 | Art. 39 al. 2 | modifié | BO/Abl. 24/2016, 5/2018 |
+| 10.03.2016 | 01.02.2018 | Art. 65a | introduit | BO/Abl. 24/2016, 5/2018 |
 
 # Tableau des modifications par disposition
 
@@ -1111,6 +1130,7 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 37 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 38 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 39 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
+| Art. 39 al. 2 | 10.03.2016 | 01.02.2018 | modifié | BO/Abl. 24/2016, 5/2018 |
 | Art. 40 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 41 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 42 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
@@ -1154,6 +1174,7 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 59 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 60 al. 2 | 24.10.1993 | 01.07.1998 | abrogé | RO/AGS 1994 f 1, 81 \| d 1, 96, 1998 f 1, 337 \| d 1, 365 |
 | Art. 60 al. 3 | 20.10.1993 | 01.07.1998 | abrogé | RO/AGS 1994 f 1, 81 \| d 1, 96, 1998 f 1, 337 \| d 1, 365 |
+| Art. 65a | 10.03.2016 | 01.02.2018 | introduit | BO/Abl. 24/2016, 5/2018 |
 | Titre 6.2.1 | 28.09.1975 | 01.01.1981 | introduit | RO/AGS 1981 f 218, 221 \| 228, 231 |
 | Art. 69 al. 1 | 28.09.1975 | 01.01.1981 | modifié | RO/AGS 1981 f 218, 221 \| 228, 231 |
 | Art. 70 | 28.09.1975 | 01.01.1981 | révisé totalement | RO/AGS 1981 f 218, 221 \| 228, 231 |
