@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2017-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/51/versions/2974/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/51/versions/3224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentlich-rechtliche Arbeitsverhältnis
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.03.2017)
+vom 26.06.2001 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -640,7 +640,7 @@ Es gelten folgende Abweichungen:
 - a. der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Vorsteherin oder der Vorsteher der Dienststellen für die übrigen Angestellten,
 - b. \* das Kantonsgericht für seine Angestellten und für die Angestellten der dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten; das Kantonsgericht legt durch Verordnung fest, welche personalrechtlichen Entscheide die ihm unterstellten Gerichte und Organisationseinheiten selber vornehmen,
 - c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
-- d. \* die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen Schulen der Gemeinden; die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons.
+- d. \* die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen Schulen der Gemeinden; der Vorsteher oder die Vorsteherin der zuständigen Dienststelle beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons.
 
 ###### § 67 Zuständige Behörde für die übrigen personalrechtlichen Entscheide
 
@@ -795,6 +795,7 @@ K 2001 1707 | G 2002 305
 | § 66 Abs. 1, b. | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 66 Abs. 1, d. | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 66 Abs. 1, d. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
+| § 66 Abs. 1, d. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 67 Abs. 3 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 68 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | § 70 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
@@ -835,6 +836,7 @@ K 2001 1707 | G 2002 305
 | 02.05.2016 | 01.08.2016 | § 22 Abs. 3 | geändert | G 2016 117 |
 | 07.11.2016 | 01.03.2017 | § 46a | eingefügt | G 2017-001 |
 | 07.11.2016 | 01.03.2017 | § 52 Abs. 4 | eingefügt | G 2017-001 |
+| 30.10.2017 | 01.02.2018 | § 66 Abs. 1, d. | geändert | G 2018-004 |
 
 [^1]: GR 2001 429
 [^2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 1, 67 und 75 die Bezeichnungen «Obergericht» und «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
