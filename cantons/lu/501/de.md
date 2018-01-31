@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/501/versions/2873/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/501/versions/3223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gymnasialbildung
 
 (GymBG)
 
-vom 12.02.2001 (Stand 01.08.2016)
+vom 12.02.2001 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -244,6 +244,8 @@ Grafik gemäss Anhang 2
 
 <sup>2</sup> Jede Kantonsschule gibt sich ein Leitbild und nimmt ihre Aufgaben nach Massgabe dieses Gesetzes wahr.
 
+<sup>3</sup> Die Maturitätsschule für Erwachsene ist einer Kantonsschule als Abteilung angegliedert. Sie gibt sich ein eigenes Leitbild. \*
+
 # 8 Organe
 
 ###### § 25 Regierungsrat
@@ -281,7 +283,8 @@ Grafik gemäss Anhang 2
 - f. berät das Bildungs- und Kulturdepartement in allen Fragen der Gymnasialbildung,
 - g. informiert die Öffentlichkeit über das kantonale Gymnasialangebot,
 - h. nimmt bei Bedarf Schulortszuweisungen vor,
-- i. wählt auf Antrag der Schulkommission eine Schulleitung.
+- i. \* wählt den Rektor oder die Rektorin unter Mitwirkung der Schulkommission, der Schulleitung und einer Vertretung der Lehrpersonen,
+- j. \* wählt den Schulleiter oder die Schulleiterin der Maturitätsschule für Erwachsene unter Mitwirkung der Schulkommission und des Rektors oder der Rektorin derjenigen Kantonsschule, welcher die Maturitätsschule für Erwachsene angegliedert ist, sowie einer Vertretung der Lehrpersonen der Maturitätsschule für Erwachsene.
 
 <sup>2</sup> Sie arbeitet mit den Schulleitungen und den Schulkommissionen zusammen.
 
@@ -291,13 +294,13 @@ Grafik gemäss Anhang 2
 
 <sup>2</sup> Die Schulkommission
 
-- a. begleitet und unterstützt die Kantonsschule und deren Leitung in der Wahrnehmung ihrer Aufgaben,
+- a. \* unterstützt die Kantonsschule beziehungsweise die Maturitätsschule für Erwachsene und deren Leitung in der Wahrnehmung ihrer Aufgaben,
 - b. überprüft im Auftrag des Bildungs- und Kulturdepartementes[^4] die Tätigkeit der Schulleitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der Schule,
-- c. genehmigt das Leitbild der Kantonsschule,
-- d. wählt die Lehrpersonen auf Antrag der Schulleitung,
+- c. \* genehmigt das Leitbild der Schule,
+- d. \* wirkt bei der Wahl des Rektors oder der Rektorin beziehungsweise des Schulleiters oder der Schulleiterin der Maturitätsschule für Erwachsene, der übrigen Schulleitungsmitglieder und der Lehrpersonen mit,
 - e. prüft Anliegen der Schule und der Behörden und berät beide,
 - f. erstattet dem Bildungs- und Kulturdepartement periodisch Bericht,
-- g. sorgt für ihre Aus- und Weiterbildung.
+- g. \* sorgt für ihre eigene Aus- und Weiterbildung.
 
 <sup>3</sup> In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der Schulkommission teil.
 
@@ -307,18 +310,23 @@ Grafik gemäss Anhang 2
 
 <sup>1</sup> Jede Kantonsschule hat eine Schulleitung, die für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule im Rahmen der Gesetzgebung, des Leitbilds und des Leistungsauftrags verantwortlich ist.
 
+<sup>1<sup>bis</sup></sup> Die Schulleitung besteht aus dem Rektor oder der Rektorin und weiteren Schulleitungsmitgliedern. Der Schulleiter oder die Schulleiterin der Maturitätsschule für Erwachsene gehört der Schulleitung derjenigen Kantonsschule an, der sie angegliedert ist. \*
+
+<sup>1<sup>ter</sup></sup> Der Rektor oder die Rektorin ist den übrigen Schulleitungsmitgliedern vorgesetzt und wählt diese – mit Ausnahme des Schulleiters oder der Schulleiterin der Maturitätsschule für Erwachsene – unter Mitwirkung der Schulkommission, der zuständigen Dienststelle und einer Vertretung der Lehrpersonen. \*
+
 <sup>2</sup> Die Schulleitung
 
 - a. legt die Angebote und die Organisation der Schule im Rahmen der kantonalen Vorgaben fest und fördert deren Entwicklung,
 - b. fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Schule,
+- b<sup>bis</sup>. \* wählt die Lehrpersonen unter Mitwirkung der Schulkommission,
 - c. unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen in schulischen und persönlichen Belangen und stellt die Beratung der Erziehungsberechtigten in Fragen der Ausbildung und Erziehung sicher,
 - d. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
 - e. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen,
-- f. ist verantwortlich für die Beurteilung der Lehrpersonen,
+- f. \* beurteilt die Lehrpersonen und sorgt für ihre berufliche Entwicklung,
 - g. \* berät die Schulkommission in sämtlichen Belangen der Schule,
 - h. vertritt die Schule gegen aussen,
 - i. bildet sich aus und weiter,
-- k. erstattet der Schulkommission periodisch Bericht.
+- k. \* erstattet der Schulkommission und der zuständigen Dienststelle periodisch Bericht.
 
 <sup>3</sup> Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteiligten Personen, Gremien und Behörden angemessen mit ein.
 
@@ -423,8 +431,8 @@ K 2001 367 | G 2001 153
 
 # Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/314)
-- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/315)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/1165)
+- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/1166)
 
 # Änderungstabelle - nach Paragraf
 
@@ -439,12 +447,24 @@ K 2001 367 | G 2001 153
 | § 20a | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
 | § 21 Abs. 1 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 23 Abs. 2 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 24 Abs. 3 | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
 | § 25 Abs. 1, d. | 06.11.2007 | 20.01.2008 | aufgehoben | G 2008 3 |
 | § 25 Abs. 1, e. | 06.11.2007 | 20.01.2008 | aufgehoben | G 2008 3 |
 | § 25 Abs. 1, g. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 26 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 26a | 06.11.2007 | 20.01.2008 | eingefügt | G 2008 3 |
+| § 26a Abs. 1, i. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
+| § 26a Abs. 1, j. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
+| § 27 Abs. 2, a. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
+| § 27 Abs. 2, c. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
+| § 27 Abs. 2, d. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
+| § 27 Abs. 2, g. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
+| § 28 Abs. 1<sup>bis</sup> | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
+| § 28 Abs. 1<sup>ter</sup> | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
+| § 28 Abs. 2, b<sup>bis</sup>. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-004 |
+| § 28 Abs. 2, f. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 28 Abs. 2, g. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 28 Abs. 2, k. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
 | § 29 | 10.05.2010 | 01.01.2011 | aufgehoben | G 2010 188 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -467,6 +487,18 @@ K 2001 367 | G 2001 153
 | 10.05.2010 | 01.01.2011 | § 29 | aufgehoben | G 2010 188 |
 | 10.12.2012 | 01.08.2013 | § 3 Abs. 3 | geändert | G 2013 133 |
 | 14.03.2016 | 01.08.2016 | § 20a | eingefügt | G 2016 73 |
+| 30.10.2017 | 01.02.2018 | § 24 Abs. 3 | eingefügt | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 26a Abs. 1, i. | geändert | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 26a Abs. 1, j. | eingefügt | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 2, a. | geändert | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 2, c. | geändert | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 2, d. | geändert | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 2, g. | geändert | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 28 Abs. 1<sup>bis</sup> | eingefügt | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 28 Abs. 1<sup>ter</sup> | eingefügt | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 28 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 28 Abs. 2, f. | geändert | G 2018-004 |
+| 30.10.2017 | 01.02.2018 | § 28 Abs. 2, k. | geändert | G 2018-004 |
 
 [^1]: GR 1997 1383
 [^2]: SRL Nr. 800
