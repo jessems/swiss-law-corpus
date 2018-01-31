@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20180101-de-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20180201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20180201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Januar 2018)
+vom 9. Januar 2012 (Stand am 1. Februar 2018)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -145,17 +145,17 @@ MMP
 VMP
 BUT
 
-230.45
-267.45
-366.60
+235.95
+294.10
+461.80
 
-15
-15
-15
+30
+30
+30
 
-195.90
-227.35
-311.60
+165.20
+205.90
+323.25
 
 201.10
 323.65
@@ -163,9 +163,9 @@ BUT
 
  
 
-195.90
-227.35
-311.60
+165.20
+205.90
+323.25
 
 2.2 Ausfuhren in andere Länder
 Kurzbezeichnung
@@ -188,13 +188,13 @@ Fr./100 kg
 Kürzungs- Preisunterschied
 faktor in % nach Kürzung
 
-229.40
-298.90
-418.30
+238.00
+315.80
+488.35
 
-15
-15
-15
+30
+30
+30
 
 Massgebender Preisunterschied Schweiz –
 andere Länder
@@ -203,18 +203,18 @@ andere Länder
 
 Fr./100 kg cWelt
 
-195.00
-254.05
-355.55
+166.60
+221.05
+341.85
 
-195.00
-254.05
-355.55
+166.60
+221.05
+341.85
 
-Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 17. Jan. 2018, in Kraft seit 1. Jan. 2018 (AS 2018 275).
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 9. Febr. 2018, in Kraft seit 1. Febr. 2018 (AS 2018 793).
 SR 632.10 Anhang
-Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom
-22. Juli 1972 (SR 0.632.401.2).
+Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse
+vom 22. Juli 1972 (SR 0.632.401.2).
 
 632.111.723.1
 
@@ -249,11 +249,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-326.90
+330.70
 
 =
 
-569.50
+479.70
 
 3.2 Ausfuhren in andere Länder, unter Vorbehalt von Artikel 2 Absatz 2
 Ansatz in
@@ -282,11 +282,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-433.10
+385.60
 
 =
 
-565.70
+483.20
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -317,11 +317,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-373.60
+389.10
 
 =
 
-520.80
+418.90
 
 3
 
@@ -354,11 +354,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-426.60
+411.30
 
 =
 
-572.50
+456.40
 
 5. Abweichend von den Ziffern 3 und 4 gelten für die nachstehend genannten
 Milchgrundstoffe folgende Ansatz-Kürzungen, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozent aufweist:
@@ -385,7 +385,7 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-34 %
+40 %
 15 %
 
 35 %
@@ -428,33 +428,33 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-34.10a
-34.10a
-34.10a
-34.10a
-34.10a
-34.10a
-34.10a
-34.10a
-18.70c
+41.85a
+41.85a
+41.85a
+41.85a
+41.85a
+41.85a
+41.85a
+41.85a
+23.05c
 
-32.75b
-32.75b
-32.75b
-32.75b
-32.75b
-32.75b
-32.75b
-32.75b
-18.70c
+40.55b
+40.55b
+40.55b
+40.55b
+40.55b
+40.55b
+40.55b
+40.55b
+23.05c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
 Schweiz – EU für Weichweizenmehl gemäss Prot. Nr. 2 vom
-22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 35 % gekürzt.
+22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 20 % gekürzt.
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
-Schweiz – Weltmarkt für Weichweizenmehl. Er ist um 35 % gekürzt.
+Schweiz – Weltmarkt für Weichweizenmehl. Er ist um 20 % gekürzt.
 Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für Weizenkeime zur Teilentfettung für die menschliche Ernährung. Er ist um
-35 % gekürzt.
+20 % gekürzt.
 
 SR 632.10 Anhang
 
