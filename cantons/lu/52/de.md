@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/53032/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/53033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. August 2017)
+vom 24. September 2002 (Stand 1. Februar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -495,7 +495,8 @@ Die Kosten für die Untersuchung werden vom Gemeinwesen getragen.
 § 23
 
 Fortzahlung der Besoldung bei Arbeitsunfähigkeit
-Bei Arbeitsunfähigkeit wird der oder dem Angestellten ab dem ersten Tag der Arbeitsunfähigkeit während maximal 730 Kalendertagen die Besoldung inklusive allfälliger Sozialzulagen fortbezahlt.
+Bei Arbeitsunfähigkeit wird der oder dem Angestellten ab dem ersten Tag der Arbeitsunfähigkeit während maximal 730 Kalendertagen die Besoldung inklusive allfälliger
+Sozialzulagen fortbezahlt.
 1
 
 2
@@ -558,7 +559,8 @@ diese Voraussetzungen nicht erfüllt, reduziert sich der Anspruch auf Fortzahlun
 § 27
 
 Abtretung Leistungen Dritter
-Während der Dauer der Fortzahlung der Besoldung sowie der Ausrichtung einer Entschädigung gemäss § 24 fallen Taggeld- und Rentenleistungen in- und ausländischer Sozialversicherer an das Gemeinwesen und werden, sofern sie bereits ausbezahlt worden
+Während der Dauer der Fortzahlung der Besoldung sowie der Ausrichtung einer Entschädigung gemäss § 24 fallen Taggeld- und Rentenleistungen in- und ausländischer
+Sozialversicherer an das Gemeinwesen und werden, sofern sie bereits ausbezahlt worden
 sind, mit dem Lohn verrechnet. Die Angestellten sind verpflichtet, entsprechende Ansprüche geltend zu machen und die Dienststelle Personal oder gegebenenfalls die Stelle
 gemäss § 61 umgehend darüber zu informieren.
 1
@@ -1391,13 +1393,12 @@ der Funktionsgruppe Ia zuständig. *
 
 Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen
 Dienste der kantonalen Schulen sind: *
-a.
-die Vorsteherin oder der Vorsteher der Dienststelle für die Schulleitungen,
-b.
-die Schulkommissionen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der Kantonsschulen,
-c.
-die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen
-Dienste der heilpädagogischen Zentren, der Berufsfachschulen, der Fachmittelschulen, der Wirtschaftsmittelschulen, der höheren Fachschulen und der Fachhochschulen.
+a. * die Vorsteherin oder der Vorsteher der zuständigen Dienststelle für die Rektorinnen und Rektoren der Kantonsschulen, für die Schulleiterin oder den Schulleiter
+der Maturitätsschule für Erwachsene und für die Schulleitungen der weiteren
+kantonalen Schulen,
+b. * die Rektorinnen und Rektoren der Kantonsschulen für die weiteren Schulleitungsmitglieder,
+c. * die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen
+Dienste.
 3
 Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 199510 intern regeln oder übertragen.
 
@@ -1869,6 +1870,9 @@ Titel 9
 § 63 Abs. 2
 § 66 Abs. 1
 § 66 Abs. 2
+§ 66 Abs. 2, a.
+§ 66 Abs. 2, b.
+§ 66 Abs. 2, c.
 § 67 Abs. 4
 § 72 Abs. 4
 § 75 Abs. 1
@@ -1876,9 +1880,6 @@ Titel 9
 § 77 Abs. 2
 § 77 Abs. 4
 § 77 Abs. 5
-§ 78 Abs. 2
-§ 79 Abs. 2
-§ 79 Abs. 3
 
 Beschlussdatum
 24.09.2002
@@ -2033,6 +2034,9 @@ G 2017-010
 31.03.2015
 22.11.2011
 10.06.2008
+16.01.2018
+16.01.2018
+16.01.2018
 13.02.2009
 14.12.2010
 11.04.2006
@@ -2040,9 +2044,6 @@ G 2017-010
 05.03.2013
 17.06.2005
 10.06.2008
-12.04.2016
-22.11.2005
-22.11.2005
 
 01.01.2007
 01.01.2007
@@ -2061,6 +2062,9 @@ G 2017-010
 01.07.2015
 01.01.2012
 01.08.2008
+01.02.2018
+01.02.2018
+01.02.2018
 01.03.2009
 01.01.2011
 01.08.2006
@@ -2068,9 +2072,6 @@ G 2017-010
 01.04.2013
 01.08.2006
 01.08.2008
-01.08.2016
-01.01.2006
-01.01.2006
 
 geändert
 geändert
@@ -2093,10 +2094,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
+geändert
 geändert
 eingefügt
-geändert
 geändert
 eingefügt
 
@@ -2117,6 +2118,9 @@ G 2011 316
 G 2015 115
 G 2011 316
 G 2008 225
+G 2018-008
+G 2018-008
+G 2018-008
 G 2009 55
 G 2010 358
 G 2006 91
@@ -2124,12 +2128,12 @@ G 2008 225
 G 2013 57
 G 2005 148
 G 2008 225
-G 2016 89
-G 2005 412
-G 2005 412
 
 Nr. 52
 Element
+§ 78 Abs. 2
+§ 79 Abs. 2
+§ 79 Abs. 3
 § 79 Abs. 4
 § 79 Abs. 4
 § 81
@@ -2146,6 +2150,9 @@ Anhang 2
 
 33
 Beschlussdatum
+12.04.2016
+22.11.2005
+22.11.2005
 22.11.2005
 29.05.2007
 04.12.2012
@@ -2161,6 +2168,9 @@ Beschlussdatum
 24.05.2016
 
 Inkrafttreten
+01.08.2016
+01.01.2006
+01.01.2006
 01.01.2006
 01.08.2007
 01.08.2013
@@ -2176,6 +2186,9 @@ Inkrafttreten
 01.01.2017
 
 Änderung
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -2191,6 +2204,9 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2016 89
+G 2005 412
+G 2005 412
 G 2005 412
 G 2007 173
 G 2012 377
@@ -2319,8 +2335,8 @@ Inkrafttreten
 01.07.2015
 01.08.2016
 12.06.2016
-01.01.2017
 01.08.2016
+01.01.2017
 01.08.2016
 01.08.2016
 01.08.2016
@@ -2547,12 +2563,18 @@ Inkrafttreten
 14.02.2017
 14.02.2017
 04.04.2017
+16.01.2018
+16.01.2018
+16.01.2018
 
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
 01.05.2017
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 § 34 Abs. 1, Tabelle, "bis
@@ -2568,6 +2590,9 @@ Element
 § 83 Abs. 1
 § 83 Abs. 2
 § 44 Abs. 6
+§ 66 Abs. 2, a.
+§ 66 Abs. 2, b.
+§ 66 Abs. 2, c.
 
 Änderung
 geändert
@@ -2592,12 +2617,18 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 G 2017-010
 G 2017-037
 G 2017-037
 G 2017-037
 G 2017-053
+G 2018-008
+G 2018-008
+G 2018-008
 
 Nr. 52-A1
 
