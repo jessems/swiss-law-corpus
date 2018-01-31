@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "822.1"
 title: "Gesetz über die Abfälle"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/104515/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/104522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20048"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les déchets (LD)
-du 18.06.2003 (état au 01.01.2018)
+du 18.06.2003 (état au 01.02.2018)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 36, alinéa 2 de la Constitution cantonale 1), vu l'article
@@ -403,7 +403,8 @@ Art. 25
 Taxe sur les déchets
 1
 Une taxe sur les déchets est due au canton par les exploitants et exploitantes
-d'installations de traitement des déchets urbains ou de décharges de type E. *
+d'installations de traitement des déchets urbains ou de décharges de types D
+et E. *
 2
 
 La taxe sur les déchets s'élève au minimum à cinq francs et au maximum à
@@ -967,6 +968,7 @@ Décision
 22.03.2017
 22.03.2017
 22.03.2017
+19.01.2018
 
 16
 Entrée en vigueur
@@ -974,6 +976,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.02.2018
 
 Elément
 
@@ -985,16 +988,19 @@ Art. 35 al. 2, a
 Art. 36 al. 1, c
 Art. 36 al. 2
 Art. 37 al. 1, a1
+Art. 25 al. 1
 
 modifié
 modifié
 modifié
 introduit
+modifié
 
 17-049
 17-049
 17-049
 17-049
+18-008
 
 17
 
@@ -1034,6 +1040,7 @@ Art. 23 al. 1
 Art. 23a
 Art. 23b
 Art. 25 al. 1
+Art. 25 al. 1
 Art. 25 al. 2
 Art. 25 al. 2
 Art. 25 al. 3
@@ -1045,7 +1052,6 @@ Art. 27 al. 1, d
 Art. 27 al. 1, e
 Art. 27 al. 1, f
 Art. 29 al. 2, d
-Art. 30 al. 2, a
 
 18.06.2003
 22.03.2017
@@ -1076,6 +1082,7 @@ Art. 30 al. 2, a
 22.03.2017
 22.03.2017
 22.03.2017
+19.01.2018
 03.09.2007
 22.03.2017
 22.03.2017
@@ -1087,7 +1094,6 @@ Art. 30 al. 2, a
 22.03.2017
 22.03.2017
 22.03.2017
-03.09.2007
 
 Entrée en vigueur
 01.06.2004
@@ -1119,6 +1125,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.02.2018
 01.07.2008
 01.01.2018
 01.01.2018
@@ -1130,7 +1137,6 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
-01.07.2008
 
 Modification
 
@@ -1169,13 +1175,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
 modifié
 introduit
 introduit
-modifié
 modifié
 
 04-14
@@ -1207,6 +1213,7 @@ modifié
 17-049
 17-049
 17-049
+18-008
 08-50
 17-049
 17-049
@@ -1218,7 +1225,6 @@ modifié
 17-049
 17-049
 17-049
-08-50
 
 822.1
 
@@ -1228,17 +1234,20 @@ Elément
 
 Décision
 
+Art. 30 al. 2, a
 Art. 35 al. 2, a
 Art. 36 al. 1, c
 Art. 36 al. 2
 Art. 37 al. 1, a1
 
+03.09.2007
 22.03.2017
 22.03.2017
 22.03.2017
 22.03.2017
 
 Entrée en vigueur
+01.07.2008
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1251,8 +1260,10 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
 introduit
 
+08-50
 17-049
 17-049
 17-049
