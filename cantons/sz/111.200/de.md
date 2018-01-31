@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.200"
 title: "Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86029/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/86031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17501"
 format: "pdf-layout"
 ---
@@ -173,6 +173,12 @@ Personen, auf deren Asylgesuch nicht eingetreten oder deren Wegweisung verfügt 
 
 <sup>2</sup> Das zuständige Amt richtet das dafür nötige Angebot ein.
 
+###### § 22a[^8] d) Personen mit einer rechtskräftigen Landesverweisung
+
+<sup>1</sup> Personen mit einer rechtskräftigen Landesverweisung haben Anspruch auf Nothilfe. Vorbehalten bleiben weitergehende Ansprüche gemäss übergeordnetem Recht.
+
+<sup>2</sup> Im Übrigen gelten die §§ 19 ff. sinngemäss.
+
 ###### § 23 3. Finanzierung
 
 <sup>1</sup> Der Kanton trägt die Kosten, die im Zusammenhang mit der Erstunterbringung von bedürftigen Personen in einem Durchgangszentrum sowie für die Nothilfe entstehen.
@@ -195,7 +201,7 @@ Personen, auf deren Asylgesuch nicht eingetreten oder deren Wegweisung verfügt 
 
 <sup>2</sup> Der Regierungsrat kann weitere Verfahrensvorschriften erlassen, die insbesondere die Verfahrensabläufe und Verfahrensgarantien sowie die Haftbedingungen bei Zwangsmassnahmen regeln.
 
-###### § 26[^8] 2. Richterliche Überprüfung
+###### § 26[^9] 2. Richterliche Überprüfung
 
 <sup>1</sup> Das Zwangsmassnahmengericht beurteilt einzelrichterlich die Anordnung und Verlängerung von Zwangsmassnahmen gemäss Bundesrecht.
 
@@ -230,26 +236,37 @@ Verfügungen und Entscheide kantonaler Ämter und des Departementes können gem�
 
 <sup>3</sup> Die angefragten Stellen sind ermächtigt und verpflichtet, dem zuständigen Amt die Auskünfte zu erteilen.
 
+###### § 30[^10] 6. Anwendbarkeit des Justizgesetzes[^11]
+
+<sup>1</sup> Die Bestimmungen über die Rechte und Pflichten der inhaftierten Person, der medizinischen Zwangsmassnahmen und des Hungerstreiks gemäss §§ 122 ff. JG finden auch im Vollzug von Freiheitsentzügen gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer sowie das Asylgesetz Anwendung.
+
+<sup>2</sup> Beim Verwaltungsgericht können mit Beschwerde angefochten werden:
+
+- a) Verfügungen gemäss § 122 JG innert 20 Tagen;
+- b) Verfügung gemäss §§ 122a Abs. 2 Bst. a und b JG oder 122c JG innert 10 Tagen.
+
+<sup>3</sup> In den Fällen von Abs. 2 Bst. b kommt der Beschwerde keine aufschiebende Wirkung zu. Die Rechtsmittelinstanz kann die aufschiebende Wirkung auf Antrag gewähren.
+
 # VII. Schlussbestimmungen
 
-###### § 30[^9]
-
-###### § 31[^10] Referendum, Publikation, Inkrafttreten
+###### § 31[^12] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt auf den 1. Januar 2009 in Kraft.[^11]
+<sup>3</sup> Es tritt auf den 1. Januar 2009 in Kraft.[^13]
 
-[^1]: GS 22-8 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54c), vom 18. November 2009 (Justizverordnung, GS 22-82k) vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80y) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 22-8 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54c), vom 18. November 2009 (Justizverordnung, GS 22-82k) vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80y), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9c).
 [^2]: Angenommen in der Volksabstimmung vom 28. September 2008 mit 20 412 Ja gegen 9798 Nein (Abl 2008 2035).
 [^3]: SR 142.20.
 [^4]: SR 142.31.
 [^5]: Abs. 1 und 2 in der Fassung vom 18. November 2009.
 [^6]: Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2008.
 [^7]: Gesetz über die Sozialhilfe vom 18. Mai 1983, SRSZ 380.100; Vollziehungsverordnung zum Gesetz über die Sozialhilfe vom 30. Oktober 1984, SRSZ 380.111.
-[^8]: Abs. 1, 3 und 4 (neu) in der Fassung vom 18. November 2009.
-[^9]: Aufgehoben am 25. September 2013.
-[^10]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^11]: Abl 2008 1096; Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^8]: Neu eingefügt am 25. Oktober 2017.
+[^9]: Abs. 1, 3 und 4 (neu) in der Fassung vom 18. November 2009.
+[^10]: Neu eingefügt am 25. Oktober 2017.
+[^11]: SRSZ 231.110.
+[^12]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^13]: Abl 2008 1096; Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83 in Kraft getreten.
