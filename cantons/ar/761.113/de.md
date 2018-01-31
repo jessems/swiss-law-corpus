@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.113"
 title: "Verordnung über die Versteigerung von Kontrollschildern"
 lang: "de"
-version: "2016-03-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.113/versions/945/show_as_json"
+version: "2018-02-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.113/versions/1218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2697"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Versteigerung von Kontrollschildern
 
-vom 16.02.2016 (Stand 01.03.2016)
+vom 16.02.2016 (Stand 01.02.2018)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -67,6 +67,12 @@ verordnet:
 
 <sup>3</sup> Für den Nichtbezug ist eine Umtriebsentschädigung von zehn Prozent des Steigerungsbetrags, mindestens Fr. 100.- und höchstens Fr. 500.- zu entrichten.
 
+###### Art. 6a \* Direktverkauf
+
+<sup>1</sup> Kontrollschilder, die nicht für die Versteigerung vorgemerkt sind, können zum Erwerb gegen einen festen Preis angeboten werden.
+
+<sup>2</sup> Der Preis umfasst einen vom Strassenverkehrsamt bestimmten Gebührenzuschlag von maximal Fr. 500.-.
+
 ###### Art. 7 Aufgehobenes Recht; Inkrafttreten
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird Art. 2 lit. d des Gebührentarifs zum EG SVG[^3] aufgehoben.
@@ -80,13 +86,15 @@ Lf. Nr. / Abl. 1302 / 2016, S. 262
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 16.02.2016 | 01.03.2016 | Erlass | Erstfassung | 1302 / 2016, S. 262 |
+| 23.01.2018 | 01.02.2018 | Art. 6a | eingefügt | 1353 / 2018, S. 116 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.02.2016 | 01.03.2016 | Erstfassung | 1302 / 2016, S. 262 |
+| Art. 6a | 23.01.2018 | 01.02.2018 | eingefügt | 1353 / 2018, S. 116 |
 
 [^1]: bGS 761.111
 [^2]: Art. 87 Abs. 5 Verkehrszulassungsverordnung (VZV; SR 741.51)
-[^3]: bGS 761.32
+[^3]: In der Fassung vom 28. November 1995. Inzwischen überholt durch Fassung vom 12. April 2016 (bGS 761.32)
