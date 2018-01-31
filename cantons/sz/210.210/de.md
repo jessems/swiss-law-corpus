@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.210"
 title: "Gesetz über die Beurkundung und Beglaubigung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82730/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/82734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16767"
 format: "pdf-layout"
 ---
@@ -15,15 +15,15 @@ format: "pdf-layout"
 
 Der Kantonsrat des Kantons Schwyz
 
-gestützt auf § 13 Abs. 2 des Einführungsgesetzes vom 14. September 1978 zum schweizerischen Zivilgesetzbuch,
+in Ausführung von Art. 55 Schlusstitel des schweizerischen Zivilgesetzbuches (SchlT ZGB)[^2],[^3]
 
 beschliesst:
 
 # I. Geltungsbereich
 
-###### § 1[^2] Grundsatz
+###### § 1[^4] Grundsatz
 
-<sup>1</sup> Dieses Gesetz regelt die öffentliche Beurkundung und die amtliche Beglaubigung im Sinne der §§ 9 bis 14 des Einführungsgesetzes zum Zivilgesetzbuch.
+<sup>1</sup> Dieses Gesetz regelt die öffentliche Beurkundung und die amtliche Beglaubigung im Sinne der §§ 9 ff. des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch (EGzZGB) vom 14. September 1978[^5].
 
 <sup>2</sup> Es gilt dagegen nicht für die übrigen Beurkundungen und Beglaubigungen, namentlich nicht im öffentlichen Bereich.
 
@@ -33,13 +33,13 @@ beschliesst:
 
 ## 1. Allgemeine Bestimmungen
 
-###### § 2[^3] 1. Beurkundungspflicht
+###### § 2[^6] 1. Beurkundungspflicht
 
 <sup>1</sup> Begehren um Vornahme einer Beurkundung haben die zuständigen Amtsnotare innert angemessener Frist zu entsprechen, ausser
 
 - a) wenn sie daran aus wichtigen Gründen verhindert sind;
 - b) wenn das, was beurkundet werden soll, rechtlich unmöglich oder offensichtlich rechts- oder sittenwidrig ist;
-- c) wenn ein Ausstandsgrund gemäss der Schweizerischen Zivilprozessordnung vorliegt.
+- c) wenn ein Ausstandsgrund gemäss §§ 14 f. EGzZGB vorliegt.
 
 <sup>2</sup> Die freiberuflich tätigen Urkundspersonen sowie die Gemeindeschreiber und ihre Stellvertreter können ein Beurkundungsmandat ablehnen.
 
@@ -67,24 +67,25 @@ Die Urkundsperson ist bei der urkundlichen Bezeugung an die Wahrheitspflicht geb
 
 <sup>2</sup> Von der Urkundsperson erstellte Urkunden sowie Wiedergaben aller Art dürfen nur den dazu Berechtigten herausgegeben werden.
 
-###### § 7[^4] 6. Form der Urkunde
+###### § 7[^7] 6. Form der Urkunde
 
 <sup>1</sup> Die Urkunde soll zusammenhängend, in gut lesbarer und dauerhafter Schrift abgefasst werden. Die erforderlichen Unterschriften müssen auf jeden Fall eigenhändig hingesetzt werden.
 
 <sup>2</sup> Die Urkundsperson ist befugt, elektronische Ausfertigungen der von ihr errichteten öffentlichen Urkunde zu erstellen. Der Regierungsrat regelt die Einzelheiten.
 
-###### § 8 7. Nichtigkeit
+###### § 8[^8] 7. Rechtsfolgen
 
 <sup>1</sup> Eine öffentliche Urkunde ist nichtig:
 
 - a) wenn die Urkundsperson nicht zuständig ist;
-- b) wenn die Urkundsperson Ausschlussgründe gemäss § 14 des Einführungsgesetzes zum Zivilgesetzbuch verletzt;
-- c) wenn die Urkundsperson bei der Beurkundung einer individuellen Erklärung oder bei einer Protokollierung nicht persönlich anwesend war oder wenn deren Anwesenheit in der Urkunde nicht notariell bezeugt ist;
-- d) wenn die Identität der Urkundsperson aufgrund der Angaben in der Urkunde nicht eindeutig bestimmbar ist;
-- e) wenn die Urkunde in einer oder mehreren Sprachen abgefasst ist, von denen die Urkundsperson eine nicht versteht und diese nicht übersetzt ist;
-- f) wenn das Datum oder die Unterschrift der Urkundsperson fehlt.
+- b) wenn die Urkundsperson bei der Beurkundung einer individuellen Erklärung oder bei einer Protokollierung nicht persönlich anwesend war;
+- c) wenn die Identität der Urkundsperson aufgrund der Angaben in der Urkunde nicht eindeutig bestimmbar ist;
+- d) wenn die Urkunde in einer oder mehreren Sprachen abgefasst ist, von denen die Urkundsperson eine nicht versteht und diese nicht übersetzt ist;
+- e) wenn das Datum oder die Unterschrift der Urkundsperson fehlt.
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften des Bundes über die öffentliche Beurkundung.
+<sup>2</sup> Eine öffentliche Urkunde, welche in Verletzung der Ausstandsvorschriften gemäss §§ 14 f. EGzZGB erfolgt ist, kann angefochten und vom Gericht, wenn nicht überwiegende Gründe die Aufrechterhaltung empfehlen, ganz oder teilweise ungültig erklärt werden. Die Klage verjährt mit Ablauf eines Jahres von dem Zeitpunkt an gerechnet, da die klagende Partei von dem Anfechtungsgrund Kenntnis erhalten hat.
+
+<sup>3</sup> Vorbehalten bleiben die Vorschriften des Bundes über die öffentliche Beurkundung.
 
 ###### § 9 8. Aufbewahrungspflicht
 
@@ -120,17 +121,17 @@ Die Urkundsperson ist bei der urkundlichen Bezeugung an die Wahrheitspflicht geb
 
 <sup>4</sup> Können von mehreren Parteien ausnahmsweise nicht alle gleichzeitig vor der Urkundsperson erscheinen, muss dieser Vorgang mit jeder Partei wiederholt werden. Dabei ist anzugeben, an welchem Tag die einzelnen Personen unterzeichnet haben. Bei der Beurkundung von Verpfründungs-, Ehe- und Erbverträgen ist dieses Vorgehen nicht zulässig.
 
-###### § 12[^5] b) Schreibunfähige, gebrechliche oder fremdsprachige Personen
+###### § 12[^9] b) Schreibunfähige, gebrechliche oder fremdsprachige Personen
 
 <sup>1</sup> Erklärt eine Partei, nicht unterschreiben zu können, so hat ein Zeuge am Beurkundungsvorgang teilzunehmen und an deren Stelle unterschriftlich zu bestätigen, dass die Urkunde den Willen dieser Person enthält.
 
-<sup>2</sup> Ist eine Partei wegen eines Gebrechens nicht fähig, dem Beurkundungsvorgang zu folgen oder zu erklären, dass die Urkunde ihrem Willen entspricht, muss ein Sachverständiger beigezogen werden. Dieser hat am Beurkundungsvorgang teil-zunehmen, der betreffenden Partei den Inhalt der Urkunde zur Kenntnis zu bringen und anschliessend unterschriftlich zu bestätigen, dass ihm die Partei erklärt hat, die Urkunde enthalte ihren Willen.
+<sup>2</sup> Ist eine Partei wegen eines Gebrechens nicht fähig, dem Beurkundungsvorgang zu folgen oder zu erklären, dass die Urkunde ihrem Willen entspricht, muss ein Sachverständiger beigezogen werden. Dieser hat am Beurkundungsvorgang teilzunehmen, der betreffenden Partei den Inhalt der Urkunde zur Kenntnis zu bringen und anschliessend unterschriftlich zu bestätigen, dass ihm die Partei erklärt hat, die Urkunde enthalte ihren Willen.
 
 <sup>3</sup> Nach dem Verfahren gemäss Absatz 2 ist sinngemäss auch dann vorzugehen, wenn ein Beteiligter die deutsche Sprache nicht versteht oder eine fremdsprachige Urkunde zu beurkunden ist.
 
 <sup>4</sup> Der Grund zum Beizug eines Zeugen oder Sachverständigen ist in der Urkunde festzuhalten.
 
-<sup>5</sup> Für den Beizug von Zeugen und Sachverständigen sind die entsprechenden Vorschriften der Schweizerischen Zivilprozessordnung, und bezüglich deren Ausstand § 14 des Einführungsgesetzes zum Zivilgesetzbuch sinngemäss anzuwenden. Vorbehalten bleiben die Vorschriften des Bundesrechts.
+<sup>5</sup> Für den Beizug von Zeugen und Sachverständigen sind die entsprechenden Vorschriften der Schweizerischen Zivilprozessordnung und bezüglich deren Ausstand §§ 14 f. EGzZGB sinngemäss anzuwenden. Vorbehalten bleiben die Vorschriften des Bundesrechts.
 
 ###### § 13 c) Bei einseitigen Verträgen
 
@@ -169,9 +170,9 @@ Die Urkunde über die Beurkundung bestehender Tatsachen hat zu enthalten:
 - b) die genaue Beschreibung der festgestellten Tatsachen;
 - c) die Beurkundungserklärung, das Datum sowie Unterschrift und Siegel oder Stempel der Urkundsperson.
 
-###### § 16a[^6] Vorsorgeauftrag
+###### § 16a[^10] Vorsorgeauftrag
 
-<sup>1</sup> Die Beurkundung des Vorsorgeauftrages richtet sich nach § 10 Abs. 1 und 3 dieser Verordnung.
+<sup>1</sup> Die Beurkundung des Vorsorgeauftrages richtet sich nach § 10 Abs. 1 und 3 dieses Gesetzes.
 
 <sup>2</sup> Die Urkunde muss insbesondere die Aufgaben umschreiben, die der beauftragten Person übertragen werden. Sie kann Weisungen für die Erfüllung der Aufgaben und Ersatzverfügungen enthalten (Art. 360 ZGB).
 
@@ -201,7 +202,7 @@ Die Urkunde über die Beurkundung bestehender Tatsachen hat zu enthalten:
 
 <sup>2</sup> Zur Beglaubigung einer Übersetzung hat die Beglaubigungsperson einen Sachverständigen beizuziehen, wenn sie die Fremdsprache nicht zureichend kennt.
 
-###### § 21[^7] 5. Form
+###### § 21[^11] 5. Form
 
 <sup>1</sup> Die Beglaubigung wird durch einen entsprechenden Vermerk vorgenommen, der von der Beglaubigungsperson unter Angabe von Ort und Datum zu unterzeichnen und mit dem Siegel oder Stempel zu versehen ist.
 
@@ -215,28 +216,32 @@ Die Urkunde über die Beurkundung bestehender Tatsachen hat zu enthalten:
 
 ###### § 22 1. Aufhebung geltenden Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 1979[^8] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 1979[^12] aufgehoben.
 
-###### § 23[^9] 2. Referendum, Publikation, Inkrafttreten
+###### § 23[^13] 2. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er holt die Genehmigung des Bundes[^10] ein und bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er holt die Genehmigung des Bundes[^14] ein und bestimmt den Zeitpunkt des Inkrafttretens.[^15]
 
-## Übergangsbestimmung zur Änderung vom 24. Mai 2000
+Übergangsbestimmung zur Änderung vom 24. Mai 2000 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
+Übergangsbestimmung zur Änderung vom 25. Oktober 2017 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-597 mit Änderungen vom 18. November 2009 (Justizverordnung, GS 22-82r), vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18b), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14d), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80j) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
-[^2]: Abs.1 und 2 in der Fassung vom 25. September 2013.
-[^3]: Abs. 1 Bst. c in der Fassung vom 18. November 2009.
-[^4]: Abs. 2 neu eingefügt am 23. November 2011.
-[^5]: Abs. 5 in der Fassung vom 18. November 2009.
-[^6]: Neu eingefügt am 14. September 2011.
-[^7]: Abs. 3 neu eingefügt am 23. November 2011; bisheriger Abs. 3 wird zu Abs. 4.
-[^8]: GS 17-133.
-[^9]: Abs. 1 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
-[^10]: Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
-[^11]: In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderungen vom 18. November 2009 am 1. Januar 2010 (Abl 2010 1508), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974 ) in Kraft getreten.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-597 mit Änderungen vom 18. November 2009 (Justizverordnung, GS 22-82r), vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18b), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14d), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80j), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9g).
+[^2]: SR 210.
+[^3]: Ingress in der Fassung vom 25. Oktober 2017.
+[^4]: Abs. 2 in der Fassung vom 25. September 2013; Abs. 1 in der Fassung vom 25. Oktober 2017.
+[^5]: SRSZ 210.100.
+[^6]: Abs. 1 Bst. c in der Fassung vom 25. Oktober 2017.
+[^7]: Abs. 2 neu eingefügt am 23. November 2011.
+[^8]: Überschrift, Abs. 1 Bst. b in der Fassung vom und Bst. c aufgehoben am 25. Oktober 2017, bisherige Bst. d bis f werden zu Bst. c bis e, Abs. 2 neu eingefügt am 25. Oktober 2017, bisheriger Abs. 2 wird zu Abs. 3.
+[^9]: Abs. 5 in der Fassung vom 25. Oktober 2017.
+[^10]: Neu eingefügt am 14. September 2011; Abs. 1 in der Fassung vom 25. Oktober 2017.
+[^11]: Abs. 3 neu eingefügt am 23. November 2011; bisheriger Abs. 3 wird zu Abs. 4.
+[^12]: GS 17-133.
+[^13]: Abs. 1 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^14]: Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
+[^15]: In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderungen vom 18. November 2009 am 1. Januar 2010 (Abl 2010 1508), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
