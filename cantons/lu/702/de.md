@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/702/versions/2360/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/702/versions/3227/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11554"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über den Schutz der Gewässer
 
 (EGGSchG)
 
-vom 27.01.1997 (Stand 01.06.2015)
+vom 27.01.1997 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -164,7 +164,7 @@ beschliesst:
 
 <sup>1</sup> Das Reglement über die Siedlungsentwässerung, das von der Gemeinde zu erstellen ist, regelt die vom Regierungsrat in der Gewässerschutzverordnung bezeichneten Bereiche.
 
-<sup>2</sup> Das Reglement bedarf der Genehmigung durch die zuständige kantonale Behörde.
+<sup>2</sup> Das Reglement kann dem zuständigen Departement vor seinem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig. \*
 
 ###### § 18 Private Abwasseranlagen
 
@@ -187,8 +187,8 @@ beschliesst:
 <sup>2</sup> Zuständige Behörde für die Projektgenehmigung ist
 
 - a. für Abwasserreinigungsanlagen, Regenbecken (Spezialbauwerke) und Verbandsleitungen: die zuständige kantonale Behörde,
-- b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen: die zuständige kantonale Behörde; sie kann Gemeinden, die über die nötigen Voraussetzungen verfügen, diese Befugnis übertragen,
-- c. für Hausanschlüsse: die Gemeinde.
+- b. \* für kommunale Anlagen und Leitungen, für private Abwasserleitungen, sowie für Hausanschlüsse: die Gemeinde.
+- c. \* …
 
 <sup>3</sup> Muss für die Erstellung einer Abwasseranlage die Enteignung beantragt werden, so ist in Abweichung von Absatz 2b das Projekt in jedem Fall durch den Regierungsrat zu genehmigen.
 
@@ -395,8 +395,11 @@ K 1997 294 | G 1997 297
 | § 5 Abs. 1, b. | 20.01.2003 | 01.07.2003 | geändert | G 2003 163 |
 | § 7 Abs. 2 | 20.01.2003 | 01.07.2003 | geändert | G 2003 163 |
 | § 8 | 20.01.2003 | 01.07.2003 | aufgehoben | G 2003 163 |
+| § 17 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
 | § 18 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 18 Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 20 Abs. 2, b. | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 20 Abs. 2, c. | 30.10.2017 | 01.02.2018 | aufgehoben | G 2018-005 |
 | § 21 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 25 Abs. 1 | 20.01.2003 | 01.07.2003 | geändert | G 2003 163 |
 | § 34a | 20.11.2000 | 01.01.2002 | eingefügt | G 2001 1 |
@@ -425,6 +428,9 @@ K 1997 294 | G 1997 297
 | 19.03.2007 | 01.01.2008 | § 39 Abs. 2 | aufgehoben | G 2007 108 |
 | 19.03.2007 | 01.01.2008 | § 39 Abs. 4 | geändert | G 2007 108 |
 | 03.11.2014 | 01.06.2015 | § 35 | geändert | G 2015 1 |
+| 30.10.2017 | 01.02.2018 | § 17 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 20 Abs. 2, b. | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 20 Abs. 2, c. | aufgehoben | G 2018-005 |
 
 [^1]: SR 814.20
 [^2]: GR 1996 404
