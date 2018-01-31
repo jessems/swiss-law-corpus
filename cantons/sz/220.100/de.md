@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "220.100"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84964/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/84968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17220"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ gestützt auf Art. 335 des Schweizerischen Strafgesetzbuches, auf Antrag des
 Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §13
 
@@ -42,6 +43,7 @@ Die Übertretungen des kantonalen Strafrechts sind auch strafbar, wenn sie
 fahrlässig begangen werden, sofern nicht nach dem Wortlaut oder dem Sinn der
 Vorschrift nur die vorsätzliche Begehung mit Strafe bedroht ist.
 §45
+
 II. Einzelne Strafbestimmungen
 §56
 §67
@@ -52,12 +54,12 @@ Wer in Notwehr oder im Notstand einen Menschen getötet oder schwer verletzt
 hat und es unterlässt, dies sofort einer Polizeibehörde anzuzeigen, wird mit
 Busse bestraft.
 §78
-§89
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 1
 
 220.100
+§89
 § 9 10
 § 10 11
 
@@ -83,8 +85,7 @@ Unbefugtes Herstellen und Missbrauch von Schlüsseln und
 Stempeln
 
 Wer vorsätzlich Schlüssel, behördliche, private oder Firmenstempel unbefugt
-anfertigt, missbraucht oder einem Unbefugten liefert, wird mit Haft oder Busse
-bestraft.
+anfertigt, missbraucht oder einem Unbefugten liefert, wird mit Busse bestraft.
 § 17 18
 
 4. Gegen den öffentlichen Frieden
@@ -100,16 +101,15 @@ Wer andere grob belästigt, wer ungebührlich Lärm verursacht, namentlich die
 Nachtruhe stört,
 wer durch sein Benehmen in der Öffentlichkeit Sitte und Anstand grob verletzt,
 wird mit Busse bestraft.
-2
-
-220.100
 § 19 20
 
 c) Beunruhigung der Bevölkerung, falscher Alarm
 
 Wer durch falsche Nachrichten oder falschen Alarm Angst und Schrecken verbreitet,
-wer vorsätzlich durch falsche Meldung Behörden, Beamte oder Organe der
-öffentlichen oder gemeinnützigen Dienste (wie Polizei, Feuerwehr, Rettungsstationen, Ärzte, Hebammen oder Geistliche) alarmiert,
+2
+
+220.100
+wer vorsätzlich durch falsche Meldung Behörden, Beamte oder Organe der öffentlichen oder gemeinnützigen Dienste (wie Polizei, Feuerwehr, Rettungsstationen, Ärzte, Hebammen oder Geistliche) alarmiert,
 wird mit Busse bestraft.
 § 20 21
 
@@ -124,7 +124,6 @@ Verhalten nicht nach einer anderen Norm strafbar ist, mit Busse bestraft.
 b) Andere Verunreinigungen
 
 1
-
 Wer innerhalb bewohnter Gebiete seine Notdurft ausserhalb sanitärer Einrichtungen verrichtet, wird mit Busse bestraft.
 2
 Wer unbefugt Gebäude und Anlagen verunreinigt oder verunstaltet und sie
@@ -132,6 +131,7 @@ dadurch in ihrem Aussehen oder dem bestimmungsgemässen Gebrauch beeinträchtigt
 mit Busse bestraft.
 3
 Wer unbefugt an Gebäuden, Anlagen oder Bäumen Werbe- oder Informationsmaterial anbringt oder anbringen lässt, wird mit Busse bestraft.
+
 § 22 23
 § 23 24
 
@@ -139,8 +139,8 @@ Wer unbefugt an Gebäuden, Anlagen oder Bäumen Werbe- oder Informationsmaterial
 a) Unerlaubte Selbsthilfe
 
 Wer unter Umgehung amtlicher Hilfe widerrechtlich eigenmächtige Handlungen
-vornimmt, um ein wirkliches oder vermeintliches Recht geltend zu machen,
-wird mit Busse bestraft.
+vornimmt, um ein wirkliches oder vermeintliches Recht geltend zu machen, wird
+mit Busse bestraft.
 § 24 25
 
 b) Beschädigungen von Bekanntmachungen
@@ -150,16 +150,20 @@ Wer öffentlich angeschlagene amtliche Bekanntmachungen vorsätzlich wegnimmt, a
 
 c) Titelanmassung und unbefugte Berufsausübung
 
-Wer sich ohne Berechtigung als Inhaber eines akademischen Grades bezeichnet, oder wer den akademischen Grad einer Anstalt führt, deren Grade denen
-der schweizerischen Hochschulen nicht gleichwertig sind,
-SRSZ 1.1.2015
+Wer sich ohne Berechtigung als Inhaber eines akademischen Grades bezeichnet,
+oder wer den akademischen Grad einer Anstalt führt, deren Grade denen der
+schweizerischen Hochschulen nicht gleichwertig sind,
+wer ohne Berechtigung sich öffentlich als Inhaber eines Diploms über genossene
+Ausbildung oder besondere Befähigung ausgibt,
+
+SRSZ 1.2.2018
 
 3
 
 220.100
-wer ohne Berechtigung sich öffentlich als Inhaber eines Diploms über genossene Ausbildung oder besondere Befähigung ausgibt,
-wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder
-ein Handelsgeschäft betreibt oder die in der Bewilligung enthaltenen Befugnisse überschreitet,
+wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder ein
+Handelsgeschäft betreibt oder die in der Bewilligung enthaltenen Befugnisse
+überschreitet,
 wird mit Busse bestraft.
 § 26 27
 
@@ -171,11 +175,11 @@ mit Busse bestraft.
 
 e) Störung des Polizeidienstes
 
-Wer sich in dienstliche Funktionen eines Polizeiorgans einmischt oder sich ihm
-gegenüber ungebührlich benimmt,
-wer der Anordnung, die ein Polizeiorgan innerhalb seiner durch Gesetz oder
-Verordnung umschriebenen Befugnisse erlässt, nicht nachkommt,
-wird mit Haft oder Busse bestraft.
+Mit Busse wird bestraft:
+a) wer sich in dienstliche Funktionen eines Polizeiorgans einmischt oder sich
+ihm gegenüber ungebührlich benimmt;
+b) wer der Anordnung, die ein Polizeiorgan innerhalb seiner durch Gesetz oder
+Verordnung umschriebenen Befugnisse erlässt, nicht nachkommt.
 § 28 29
 
 7. Amtsübertretungen
@@ -198,24 +202,27 @@ Kanton Schwyz, vom 21. Juli 1941, 31
 
 Der Regierungsrat erlässt die zum Vollzug des schweizerischen Strafgesetzbuches und dieses Gesetzes erforderlichen Vollzugsvorschriften.
 § 32 34
-1
 
 4. Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung. Es bedarf der Genehmigung des Bundesrates.35
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung. Es bedarf der Genehmigung des Bundesrates. 35
+
+1
+
 4
 
 220.100
-2
-
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.36
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 36
+2
+
 1
 
 GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e), vom 18. Februar 2009 (KOBV, GS 22-60a), vom 25. September 2013
-(KRB Anpassung an neue Kantonsverfassung, GS 23-80aa) und vom 17. Dezember 2013 (RRB
-Anpassung an neue Kantonsverfassung, GS 23-97).
+(KRB Anpassung an neue Kantonsverfassung, GS 23-80aa), vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung
+der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 259i).
 2
 Angenommen in der Volksabstimmung vom 5. März 1972 mit 7311 Ja gegen 4657 Nein (Abl
 1972 265).
@@ -236,11 +243,9 @@ Aufgehoben am 25. März 1992.
 7
 
 Fassung vom 15. Februar 2006.
-
-8
-
 Aufgehoben am 25. März 1992.
 
+8
 9
 
 Aufgehoben am 25. März 1992.
@@ -260,11 +265,9 @@ Aufgehoben am 25. März 1992.
 13
 
 Aufgehoben am 25. März 1992.
-
-14
-
 Aufgehoben am 25. März 1992.
 
+14
 15
 
 Fassung vom 15. Februar 2006.
@@ -275,7 +278,7 @@ Aufgehoben am 25. März 1992.
 
 17
 
-Fassung vom 25. März 1992.
+Fassung vom 25. Oktober 2017.
 
 18
 
@@ -312,14 +315,12 @@ Fassung vom 15. Februar 2006.
 26
 
 Fassung vom 15. Februar 2006.
-
-27
-
 Fassung vom 15. Februar 2006.
 
+27
 28
 
-Fassung vom 25. März 1992.
+Fassung vom 25. Oktober 2017.
 
 29
 
@@ -349,13 +350,17 @@ Abs. 1 aufgehoben am 25. September 2013.
 
 Vom Bundesrat am 26. September 1972 genehmigt.
 
+SRSZ 1.2.2018
+
+5
+
+220.100
 36
 
 Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992 am
 1. Juli 1992 (Abl 1992 770), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom
 18. Februar 2009 am 1. September 2009 (Abl 2009 1986), vom 25. September 2013 am
-1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
-2974) in Kraft getreten.
-SRSZ 1.1.2015
+1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
+und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
 
-5
+6
