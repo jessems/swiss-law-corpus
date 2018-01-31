@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.825"
 title: "Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/414.253.825-096.html"
+version: "2018-02-01"
+source: "https://zh.odat.ch/cc/414.253.825-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23599"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,13 +32,11 @@ Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden 
 
 §§ 3 und 4.[^4]
 
-###### § 5 Teilzeitstudium und Umfang
+###### § 5[^5] Teilzeitstudium und Umfang
 
 <sup>1</sup> Der Masterstudiengang wird als Teilzeitstudium angeboten.
 
-<sup>2</sup> Die Regelstudiendauer beträgt vier Semester.
-
-<sup>3</sup> Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits.
 
 ###### § 6 Anrechnung von ECTS-Credits
 
@@ -46,7 +44,7 @@ An der ZHAW oder andernorts erworbene ECTS-Credits sind ab dem Zeitpunkt ihrer V
 
 # B. Zulassung zum Studium
 
-###### § 7[^5] Voraussetzungen
+###### § 7[^6] Voraussetzungen
 
 <sup>1</sup> Bewerberinnen und Bewerber mit folgendem Abschluss werden zum Studium zugelassen:
 
@@ -64,29 +62,23 @@ An der ZHAW oder andernorts erworbene ECTS-Credits sind ab dem Zeitpunkt ihrer V
 
 <sup>5</sup> Die Eignungsabklärung gemäss Abs. 4 lit. b erfolgt durch die Studiengangleitung auf der Grundlage des Bewerbungsdossiers und eines standardisierten Interviews.
 
-###### § 8[^6] Endgültige Abweisung an einer anderen Hochschule
+###### § 8[^7] Endgültige Abweisung an einer anderen Hochschule
 
 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
 
 # C. Module
 
-###### § 9[^7] Durchführung
+###### § 9[^8] Durchführung
 
 <sup>1</sup> Module werden in der Regel einmal jährlich angeboten.
 
-<sup>2</sup> Es besteht kein Anspruch auf einen Platz in einem bestimmten Wahlpflichtmodul.[^5]
+<sup>2</sup> Es besteht kein Anspruch auf einen Platz in einem bestimmten Wahlpflichtmodul.[^6]
 
-###### § 10 Modulsprachen
-
-Die Module werden in deutscher oder englischer Sprache durchgeführt.
+###### § 10[^9]
 
 # D. Prüfungen und andere Leistungsnachweise
 
-###### § 11 Noten
-
-<sup>1</sup> Die Bewertung einzelner Leistungsnachweise erfolgt grundsätzlich in Zehntelsnotenschritten. Abweichend hiervon kann in der Modulbeschreibung eine Bewertung in Viertelsnotenschritten oder als «bestanden» beziehungsweise «nicht bestanden» festgelegt werden.
-
-<sup>2</sup> Die Bewertung von Modulen erfolgt gerundet auf halbe Notenschritte oder als «bestanden» beziehungsweise «nicht bestanden».
+###### § 11[^9]
 
 ###### § 12 Expertinnen und Experten
 
@@ -101,13 +93,9 @@ Ein Modul ist bestanden, wenn
 - a. alle erforderlichen Leistungsnachweise des Moduls gemäss Modulbeschrieb bestanden sind und
 - b. bei Modulen mit Notenbewertung die Modulnote mindestens 4,0 beträgt.
 
-###### § 14 Wiederholung von Modulen
+###### § 14[^5] Wiederholung von Modulen
 
-<sup>1</sup> Ist ein Modul nicht bestanden, dürfen die nicht bestandenen Leistungsnachweise einmal wiederholt werden. Termin und Modalitäten legt die Studiengangleitung fest.
-
-<sup>2</sup> Die Leistungsnachweise von nicht bestandenen Modulen sind grundsätzlich am nächsten regulären Termin zu wiederholen.
-
-<sup>3</sup> Diese Wiederholung gilt als Modulwiederholung. Eine Wiederholung weiterer nicht bestandener Leistungsnachweise des Moduls ist nicht möglich.
+Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen. Die Studienleitung legt Termine und Modalitäten fest.
 
 ###### § 15 Nachbesserung
 
@@ -121,7 +109,7 @@ Ein Modul ist bestanden, wenn
 
 Das Masterstudium wird mit dem Titel «Master of Science ZFH in Banking and Finance» abgeschlossen.
 
-###### § 17[^7] Abschluss des Studiums
+###### § 17[^8] Abschluss des Studiums
 
 Der Mastertitel wird vergeben, wenn
 
@@ -146,13 +134,13 @@ Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang Banki
 
 <sup>2</sup> Die Bewertung und Gewichtung von bereits abgeschlossenen Modulen ändert sich dadurch nicht. Die Studiengangleitung regelt die Berücksichtigung von bereits erbrachten Leistungsnachweisen aus noch nicht abgeschlossenen Modulen bei Bedarf durch individuelle Transferregelungen.
 
-# H. Übergangsbestimmung vom 7. April 2016[^8]
+# H. Übergangsbestimmung vom 7. April 2016[^10]
 
-###### § 21[^8] Übergangsbestimmung
+###### § 21[^10] Übergangsbestimmung
 
 Studierende, die ihr Studium vor dem Herbstsemester 2016/ 2017 aufgenommen haben, schliessen dieses nach der vor der Änderung vom 7. April 2016 geltenden Regelung ab.
 
-# Anhang[^6] zur Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^7] zur Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -174,7 +162,9 @@ www.zhaw.ch ) eingesehen werden.
 [^2]: Inkrafttreten: 1. Februar 2012.
 [^3]: LS 414.252.3.
 [^4]: Aufgehoben durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
-[^5]: Fassung gemäss B vom 3. November 2016 (OS 72, 117;) ABl 2017-01-13. In Kraft seit 1. April 2017.
-[^6]: Eingefügt durch B vom 3. November 2016 (OS 72, 117; ABl 2017-01-13). In Kraft seit 1. April 2017.
-[^7]: Fassung gemäss B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
-[^8]: Eingefügt durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
+[^5]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
+[^6]: Fassung gemäss B vom 3. November 2016 (OS 72, 117;) ABl 2017-01-13. In Kraft seit 1. April 2017.
+[^7]: Eingefügt durch B vom 3. November 2016 (OS 72, 117; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^8]: Fassung gemäss B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
+[^9]: Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
+[^10]: Eingefügt durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
