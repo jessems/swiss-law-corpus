@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "217.110"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83709/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/83715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16949"
 format: "pdf-layout"
 ---
@@ -53,7 +53,6 @@ Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrun
 - c) Leitung des Vorverfahrens (Art. 202 OR und Art. 5 Abs. 1 der Verordnung betreffend das Verfahren bei der Gewährleistung im Viehhandel, vom 14. November 1911);
 - d) Bewilligung der Selbsthilfeveräusserung (namentlich Art. 93 Abs. 1, 204 Abs. 3, 427 Abs. 3, 435, 444 Abs. 2, 445, 453 Abs. 1 OR);
 - e) Ernennung von Sachverständigen (Art. 204 Abs. 2, 445 Abs. 1 OR);
-- f) Ausweisung von Mietern und Pächtern;
 - g) Kraftloserklärung von Wertpapieren (namentlich Art. 971, 977 Abs. 1, 1072 OR; Art. 13 des Bundesgesetzes über den Versicherungsvertrag);
 - h) Widerruf der Vollmachten des Vertreters der Anleihensgläubiger (Art. 1162 Abs. 3 OR).
 
@@ -160,7 +159,9 @@ Die richterlichen Behörden lassen dem eidgenössischen und dem kantonalen Volks
 
 ###### § 19[^21] 1. Zuständigkeit – a) Kantonsgericht als einzige Instanz
 
-Das Kantonsgericht ist einzige kantonale Instanz gemäss Art. 5 der Schweizerischen Zivilprozessordnung.
+<sup>1</sup> Das Kantonsgericht ist einzige kantonale Instanz gemäss Art. 5 der Schweizerischen Zivilprozessordnung.
+
+<sup>2</sup> Die summarischen Verfahren können präsidial behandelt werden.
 
 ###### § 20[^22]
 
@@ -222,18 +223,18 @@ Die vom Regierungsrat bezeichnete Amtsstelle
 
 <sup>2</sup> Bis zur Neuwahl der Schlichtungsbehörden gemäss § 14, längstens jedoch bis 31. Oktober 1990, nehmen die bisherigen Schlichtungsstellen die Aufgaben der Schlichtungsbehörden wahr.
 
-## Übergangsbestimmung zur Änderung vom 4. September 1996
+Übergangsbestimmung zur Änderung vom 4. September 1996
 
 <sup>1</sup> Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt des Inkrafttretens[^41] dieser Änderung einzusetzen.
 
 <sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren werden von den nach bisherigem Recht zuständigen Behörden in Anwendung des neuen Rechts erledigt.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober 1999 (GS 19-447), vom 18. September 2001 (GS 20-179), vom 12. März 2008 (GS 22-4), vom 22. Dezember 2009 (GS 22-88), vom 18. November 2009 (Justizverordnung, GS 22-82u) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober 1999 (GS 19-447), vom 18. September 2001 (GS 20-179), vom 12. März 2008 (GS 22-4), vom 22. Dezember 2009 (GS 22-88), vom 18. November 2009 (Justizverordnung, GS 22-82u), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9h).
 [^2]: Überschrift in der Fassung vom 27. Oktober 1999; Ziffer 1 aufgehoben am 10. Juli 1990; Ziffer 10 in der Fassung vom 22. Dezember 2009 und Ziffer 11 neu eingefügt am 4. September 1996.
 [^3]: SR 211.213.15.
 [^4]: Fassung vom 18. September 2001.
 [^5]: Fassung vom 18. November 2009.
-[^6]: Fassung vom 18. November 2009.
+[^6]: Fassung vom 18. November 2009; Bst. f aufgehoben am 25. Oktober 2017, bisherige Bst. g und h werden zu Bst. f und g.
 [^7]: Aufgehoben am 18. November 2009.
 [^8]: Aufgehoben am 18. November 2009.
 [^9]: Aufgehoben am 27. Oktober 1999.
@@ -248,7 +249,7 @@ Die vom Regierungsrat bezeichnete Amtsstelle
 [^18]: Aufgehoben am 18. November 2009.
 [^19]: Aufgehoben am 18. November 2009.
 [^20]: Abschnitt IV. neu eingefügt am 4. September 1996.
-[^21]: Fassung vom 18. November 2009.
+[^21]: Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 neu eingefügt am 25. Oktober 2017.
 [^22]: Aufgehoben am 18. November 2009.
 [^23]: Neu eingefügt am 22. Dezember 2009.
 [^24]: Aufgehoben am 18. November 2009.
@@ -263,7 +264,7 @@ Die vom Regierungsrat bezeichnete Amtsstelle
 [^33]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996); Abs. 1 in der Fassung vom 17. Dezember 2013.
 [^34]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
 [^35]: Abs. 3 neu eingefügt am 4. September 1996; Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^36]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Februar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar 2004 (Abl 2003 1666), vom 12. März 2008 am 22. April 2008 (Abl 2008 1058), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2010 4), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^36]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Februar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar 2004 (Abl 2003 1666), vom 12. März 2008 am 22. April 2008 (Abl 2008 1058), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2010 4), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
 [^37]: GS 16-63, 108.
 [^38]: GS 15-781.
 [^39]: GS 15-398.
