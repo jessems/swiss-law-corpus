@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Règlement du 20 novembre 2006 du Tribunal fédéral (RTF)"
 short: "RTF"
 lang: "fr"
-version: "2014-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20140317/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20140317-fr-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20180201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal fédéral
 173.110.131
 
 (RTF)
-du 20 novembre 2006 (Etat le 17 mars 2014
+du 20 novembre 2006 (Etat le 1er février 2018)
 
 Le Tribunal fédéral,
 vu les art. 13 et 15, al. 1, let. a de la loi du 17 juin 2005 sur le Tribunal fédéral
@@ -26,11 +26,13 @@ arrête le règlement suivant:
 Titre 1
 Chapitre 1
 Section 1
-Art. 1
 
 Dispositions générales d’organisation
 Organes de direction
 Présidence
+
+Art. 1
+
 Présidence
 (art. 10, al. 2 et 14, al. 3, LTF)
 
@@ -56,14 +58,17 @@ Vice-président
 Le vice-président représente et assiste le président.
 
 Section 2
-Art. 3
 
 Cour plénière
+
+Art. 3
+
 Tâches
 (art. 15, al. 1, LTF)
 
 1 La Cour plénière remplit les tâches énumérées à l’art. 15, al. 1, LTF.
 2 …3
+3 Elle nomme le troisième membre de la Commission administrative.
 
 RO 2006 5635
 1
@@ -80,7 +85,6 @@ Abrogé par le ch. I de l’O du TF du 17 mars 2014, avec effet au 17 mars 2014
 
 Autorités judiciaires fédérales
 
-3 Elle nomme le troisième membre de la Commission administrative.
 4 Sur proposition de la Commission administrative, elle compose les cours et nomme
 
 leurs présidents. Ceux-ci ne peuvent pas être simultanément membres de la Commission administrative.
@@ -143,15 +147,15 @@ b.
 
 une cour;
 
+c.
+
+cinq membres au moins de la Cour plénière.
+
 RS 171.10
 
 Tribunal fédéral. R
 
-c.
-
 173.110.131
-
-cinq membres au moins de la Cour plénière.
 
 2 La Cour plénière est convoquée par le président du Tribunal fédéral.
 3 Les membres de la Cour plénière sont convoqués à la séance par écrit.
@@ -178,9 +182,11 @@ secret à la demande de la Commission administrative ou d’au moins cinq membre
 de la Cour plénière.
 
 Section 3
-Art. 9
 
 Conférence des présidents
+
+Art. 9
+
 Tâches
 (art. 16 LTF)
 
@@ -200,9 +206,9 @@ Collaboration avec d’autres organes
 1 La Conférence des présidents fait part à la Commission administrative et au secré-
 
 tariat général des besoins communs des cours.
-2 Le président du Tribunal fédéral participe aux séances et aux décisions de la
+2 Le président du Tribunal fédéral participe aux séances et aux décisions de la Con-
 
-Conférence des présidents avec voix consultative.5
+férence des présidents avec voix consultative.5
 
 5
 
@@ -307,9 +313,11 @@ nistrative et promettent de remplir fidèlement leurs tâches. Le serment peut �
 remplacé par une promesse solennelle.
 
 Section 6
-Art. 14
 
 Signature et procès-verbaux
+
+Art. 14
+
 Signature
 (art. 13 LTF)
 
@@ -333,13 +341,16 @@ Conférence des présidents sont en tout temps à la disposition des juges ordin
 pour consultation.
 
 Chapitre 2
-Art. 16
 
 Juges suppléants
+
+Art. 16
+
 Attribution et mise en œuvre
 (art. 22 LTF)
 
 1 Les juges suppléants sont attribués aux cours en fonction de leurs connaissances
+
 particulières, de leur langue ainsi que de la charge de travail et des besoins des
 cours.
 2 Lors de l’attribution, la représentation des sexes dans les cours et la disponibilité
@@ -424,8 +435,7 @@ l’activité accessoire ainsi que sur le temps prévisible qu’elle nécessite
 6
 
 Message du CF du 8 déc. 2006 relatif à l’O de l’Ass. féd. concernant les indemnités
-journalières des juges suppléants du TF et les indemnités de déplacement des juges
-ordinaires et des juges suppléants du TF (FF 2007 189).
+journalières des juges suppléants du TF et les indemnités de déplacement des juges ordinaires et des juges suppléants du TF (FF 2007 189).
 
 Tribunal fédéral. R
 
@@ -465,9 +475,11 @@ Lorsque le total des rétributions, défraiement compris, provenant d’activit�
 l’excédent doit être versé à la caisse du Tribunal fédéral.
 
 Chapitre 4
-Art. 24
 
 Règlement des conflits
+
+Art. 24
+
 Résolution interne
 (art. 15, al. 1, let. a, LTF)
 
@@ -578,9 +590,11 @@ possible qu’en cas de vacance ou pour des motifs importants.
 vacant peut être occupé par un transfert interne. Elle informe la Commission judiciaire du résultat de son examen.
 
 Section 2
-Art. 29
 
 Les sept cours
+
+Art. 29
+
 Première Cour de droit public
 (art. 22 LTF)
 
@@ -1024,16 +1038,6 @@ vote; si tel n’est pas le cas, il lui appartient de trancher.
 
 réunies.
 
-Chapitre 2
-
-Greffiers
-
-Art. 38
-
-Position et tâches
-(art. 24 LTF)
-
-1 Chaque juge ordinaire a droit à ce qu’un greffier lui soit attribué à titre personnel.
 34
 35
 36
@@ -1041,15 +1045,25 @@ Position et tâches
 14
 
 RS 831.40
-Introduite par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6415).
+Introduite par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6415).
 Abrogé par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
 (RO 2008 6415).
 
 Tribunal fédéral. R
 
+Chapitre 2
+
+Greffiers
+
+Art. 38
+
+Position et tâches
+
 173.110.131
 
+(art. 24 LTF)
+1 Chaque juge ordinaire a droit à ce qu’un greffier lui soit attribué à titre personnel.
 2 Les greffiers prêtent serment devant la cour de remplir fidèlement leurs devoirs. Le
 
 serment peut être remplacé par une promesse solennelle.
@@ -1116,13 +1130,18 @@ dans les procédures par voie de circulation par des remarques dans le projet
 de rapport lors de son élaboration ou, s’ils n’y ont pas participé, après que
 celui-ci a circulé auprès des juges.
 
+15
+
+173.110.131
+
+Autorités judiciaires fédérales
+
 Chapitre 3
+Cours appelées à statuer, procédure et fonctionnement du Tribunal
 Section 1
+Cours appelées à statuer
 Art. 40
 
-Cours appelées à statuer, procédure et fonctionnement
-du Tribunal
-Cours appelées à statuer
 Composition des cours appelées à statuer
 (art. 20 et 22 LTF)
 
@@ -1130,13 +1149,6 @@ Composition des cours appelées à statuer
 2 Il tient compte, en plus des dispositions légales impératives, notamment des critè-
 
 res et circonstances suivants:
-
-15
-
-173.110.131
-
-Autorités judiciaires fédérales
-
 a.
 
 équilibre de la charge de travail des juges; à cet égard, le surcroît de travail
@@ -1173,8 +1185,8 @@ il appartient.
 Art. 4138
 Art. 4239
 
-Transparence et contrôle de la composition de la cour appelée
-à statuer
+Transparence et contrôle de la composition de la cour
+appelée à statuer
 
 1 Chaque année, la Commission administrative établit, sur la base des indications
 
@@ -1183,20 +1195,6 @@ de l’art. 40 du présent règlement.
 2 Le secrétaire général récolte des données statistiques qui facilitent l’établissement
 
 du rapport.
-3 Les données statistiques peuvent être consultées par tous les juges ordinaires.
-
-Celles qui se rapportent à leur cour sont portées à leur connaissance chaque trimestre.
-
-Section 2
-
-Procédure et fonctionnement du Tribunal
-
-Art. 43
-
-Préparation des séances
-(art. 58 LTF)
-
-1 Les présidents des cours convoquent les séances en fixant l’ordre du jour.
 
 37
 38
@@ -1215,6 +1213,20 @@ Tribunal fédéral. R
 
 173.110.131
 
+3 Les données statistiques peuvent être consultées par tous les juges ordinaires.
+
+Celles qui se rapportent à leur cour sont portées à leur connaissance chaque trimestre.
+
+Section 2
+
+Procédure et fonctionnement du Tribunal
+
+Art. 43
+
+Préparation des séances
+(art. 58 LTF)
+
+1 Les présidents des cours convoquent les séances en fixant l’ordre du jour.
 2 En règle générale, l’ordre du jour est envoyé au moins six jours ouvrables avant la
 
 séance.
@@ -1258,7 +1270,13 @@ juge rapporteur et du président suffit.
 3 Sur requête d’un membre ou du greffier, la cour appelée à statuer se prononce sur
 
 les modifications demandées.
+
+17
+
+173.110.131
 Art. 47
+
+Autorités judiciaires fédérales
 
 Notification de l’arrêt, signature et représentation
 (art. 60 LTF)
@@ -1277,13 +1295,6 @@ b.
 du greffier.
 
 3 Les dispositifs portent la signature du greffier.
-
-17
-
-173.110.131
-
-Autorités judiciaires fédérales
-
 4
 
 En cas de notification électronique, les arrêts et les dispositifs ainsi que les ordonnances qui sont cosignés par le greffier portent la signature électronique du greffier.40
@@ -1294,7 +1305,11 @@ la cour ou du juge instructeur peuvent porter la signature manuscrite et électr
 du personnel de la chancellerie.41
 6 En cas d’empêchement d’un juge, le doyen de fonction de la cour qui est présent
 signe; en cas d’empêchement du greffier, son remplaçant signe.42
+7 Lorsqu’une affaire compte au moins 20 parties à la procédure, les arrêts, les dispo-
 
+sitifs et les ordonnances qui doivent être cosignés par le greffier peuvent être notifiés
+au moyen d’une copie légalisée par lui. L’original est signé conformément aux al. 2,
+3 et 6 et archivé au Tribunal fédéral.43
 Art. 48
 
 Tenue
@@ -1302,6 +1317,25 @@ Tenue
 
 Lors des audiences publiques du Tribunal, les juges et les greffiers et, en cas de
 débats, les représentants des parties portent des vêtements noirs.
+
+40
+41
+42
+43
+
+18
+
+Introduit par le ch. I de l’O du TF du 9 déc. 2010 (RO 2010 6387). Nouvelle teneur selon
+le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
+Introduit par le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012
+(RO 2012 3945).
+Anciennement al. 4.
+Introduit par le ch. I de l’O du TF du 27 nov. 2017, en vigueur depuis le 1er fév. 2018
+(RO 2018 47).
+
+Tribunal fédéral. R
+
+173.110.131
 
 Titre 3
 Chapitre 1
@@ -1318,13 +1352,6 @@ Secrétaire général
 
 scientifiques.
 2 Relèvent notamment de sa compétence:
-
-40
-41
-42
-43
-
-18
 
 a.
 
@@ -1355,21 +1382,9 @@ les publications du Tribunal, l’information et les relations avec le public se
 g.
 
 les décisions relatives au personnel prévues dans l’ordonnance du 27 août
-2001 sur le personnel du Tribunal fédéral43, ainsi que la préparation des dé-
-
-Introduit par le ch. I de l’O du TF du 9 déc. 2010 (RO 2010 6387). Nouvelle teneur selon
-le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
-Introduit par le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012
-(RO 2012 3945).
-Anciennement al. 4.
-RS 172.220.114
-
-Tribunal fédéral. R
-
-173.110.131
-
-cisions relatives au personnel relevant de la compétence de la Commission
+2001 sur le personnel du Tribunal fédéral44, ainsi que la préparation des décisions relatives au personnel relevant de la compétence de la Commission
 administrative;
+
 h.
 
 la légalisation des signatures, des arrêts et des copies, ainsi que des extraits
@@ -1398,7 +1413,16 @@ Services
 deux lieux où siègent les cours.
 2 Les services sont dirigés de manière centralisée depuis le siège du Tribunal fédéral.
 
+44
+
+RS 172.220.114
+
+19
+
+173.110.131
 Art. 52
+
+Autorités judiciaires fédérales
 
 Signature
 (art. 13 et 26 LTF)
@@ -1418,39 +1442,36 @@ Le secrétaire général et les cadres sont responsables de la surveillance du p
 pour autant que celle-ci ne relève pas de la compétence des présidents des cours.
 
 Chapitre 2
-Art. 54
 
 Commission de recours
+
+Art. 54
+
 Composition
-(art. 28, al. 2, LTF)44
+(art. 28, al. 2, LTF)45
 
 1 La Commission de recours se compose de trois juges ordinaires.
-2 …45
-
-44
-45
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2461).
-Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
-(RO 2013 2461).
-
-19
-
-173.110.131
-
-Autorités judiciaires fédérales
-
+2 …46
 3 Le juge le plus ancien dans la fonction préside la Commission.
 
 Art. 55
 
 Compétence
-(art. 13 et 28, al. 2, LTF)46
+(art. 13 et 28, al. 2, LTF)47
 
 La Commission de recours statue sur les litiges prévus aux dispositions suivantes:
-a.47 art. 10, al. 2, 2e phrase du règlement du 31 mars 2006 sur les émoluments
-administratifs du Tribunal fédéral48 et contre les autres décisions du Secrétariat général en matière de recouvrement.
+a.48 art. 10, al. 2, 2e phrase du règlement du 31 mars 2006 sur les émoluments
+administratifs du Tribunal fédéral49 et contre les autres décisions du Secrétariat général en matière de recouvrement.
+
+45
+46
+47
+48
+49
+50
+
+20
+
 b.
 
 art. 28 LTF et art. 64 du présent règlement relatif à la transparence dans
@@ -1459,19 +1480,34 @@ l’administration;
 c.
 
 art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant
-application de la loi fédérale sur l’archivage49;
+application de la loi fédérale sur l’archivage50;
 
 d.
 
-art. 1550 des directives du 6 novembre 2006 concernant la chronique de
-l’activité judiciaire du Tribunal fédéral51.
+art. 1551 des directives du 6 novembre 2006 concernant la chronique de
+l’activité judiciaire du Tribunal fédéral52.
+
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2461).
+Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
+(RO 2013 2461).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2461).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2461).
+RS 173.110.210.2
+RS 152.21
+
+Tribunal fédéral. R
 
 Art. 56
+
+173.110.131
 
 Procédure
 (art. 13 LTF)
 
-La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative52 (art. 1, al. 2, let. b, et 44 ss).
+La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative53 (art. 1, al. 2, let. b, et 44 ss).
 
 Titre 4
 
@@ -1503,32 +1539,7 @@ communications aux médias.
 2 Il informe les médias sur les affaires en cours et sur les événements spéciaux de
 
 manière appropriée.
-46
-47
-48
-49
-50
-51
-52
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2461).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2461).
-RS 173.110.210.2
-RS 152.21
-Le renvoi a été adapté en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur les
-publications officielles (RS 170.512).
-RS 173.110.133
-RS 172.021
-
-Tribunal fédéral. R
-
 Art. 58
-
-173.110.131
 
 Recueil officiel
 (art. 27 LTF)
@@ -1555,7 +1566,22 @@ tous les arrêts finaux et partiels, ainsi que les décisions préjudicielles et
 2 Le président de la cour prend les mesures appropriées pour la protection de la
 
 personnalité des parties.
+
+51
+52
+53
+
+Le renvoi a été adapté en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur les
+publications officielles (RS 170.512).
+RS 173.110.133
+RS 172.021
+
+21
+
+173.110.131
 Art. 60
+
+Autorités judiciaires fédérales
 
 Mise à disposition du public
 (art. 59, al. 3, LTF)
@@ -1588,13 +1614,7 @@ Prises de vue et de son
 2 Le président peut autoriser les prises de vue et de son au début de l’audience ou au
 
 moment du prononcé de l’arrêt.
-
-21
-
-173.110.131
 Art. 63
-
-Autorités judiciaires fédérales
 
 Communication et personne chargée des relations avec les médias
 (art. 27 LTF)
@@ -1608,7 +1628,7 @@ Principe de la transparence
 
 1 Le service compétent pour établir un document officiel administratif peut en auto-
 
-riser l’accès conformément à la loi du 17 décembre 2004 sur la transparence53.
+riser l’accès conformément à la loi du 17 décembre 2004 sur la transparence54.
 2 En règle générale, il est répondu oralement aux demandes orales et par écrit aux
 
 demandes écrites.
@@ -1616,20 +1636,31 @@ demandes écrites.
 
 transmise sans délai au secrétariat général.
 4 Il n’y a pas de procédure de conciliation.
+
+54
+
+22
+
+RS 152.3
+
+Tribunal fédéral. R
+
+173.110.131
+
 5 Le secrétariat général se prononce sur une demande écrite par une décision sou-
 
 mise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative54.
+procédure administrative55.
 6 L’autorité de recours est la Commission de recours du Tribunal fédéral. Sa déci-
 
 sion est définitive.
 7 Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transpa-
 
-rence55 est la personne chargée de la protection des données du Tribunal fédéral.
+rence56 est la personne chargée de la protection des données du Tribunal fédéral.
 Elle est également compétente pour la rédaction du rapport.
 8 Les émoluments sont fixés conformément au règlement du 31 mars 2006 sur les
 
-émoluments administratifs du Tribunal fédéral 56. Lorsque celui-ci ne contient pas de
+émoluments administratifs du Tribunal fédéral 57. Lorsque celui-ci ne contient pas de
 dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de
 l’annexe 1 de l’ordonnance sur la transparence.
 9 Pour le surplus, l’ordonnance du 24 mai 2006 sur la transparence est applicable par
@@ -1647,40 +1678,21 @@ Abrogation du droit en vigueur
 Les règlements suivants sont abrogés:
 1.
 
-53
-54
-55
-56
-57
-
-22
-
-Règlement du 14 décembre 1978 du Tribunal fédéral57;
-
-RS 152.3
-RS 172.021
-RS 152.31
-RS 173.110.210.2
-[RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1,
-2004 2343, 2005 483, 2006 2343]
-
-173.110.131
-
-Tribunal fédéral. R
+Règlement du 14 décembre 1978 du Tribunal fédéral58;
 
 2.
 
-Règlement du 16 novembre 1999 du Tribunal fédéral des assurances58;
+Règlement du 16 novembre 1999 du Tribunal fédéral des assurances59;
 
 3.
 
 Règlement du 22 février 1993 sur les activités accessoires des membres du
-Tribunal fédéral59;
+Tribunal fédéral60;
 
 4.
 
 Règlement du 16 mars 1993 sur les activités accessoires des membres du
-Tribunal fédéral des assurances60.
+Tribunal fédéral des assurances61.
 
 Art. 66
 
@@ -1692,16 +1704,20 @@ avant l’entrée en vigueur du présent règlement demeurent valables.
 2 Les activités accessoires qui ne sont plus compatibles avec le nouveau droit doi-
 
 vent prendre fin au plus tard une année après l’entrée en vigueur du présent règlement.
-Art. 67
 
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er janvier 2007.
-
+55
+56
+57
 58
 59
 60
+61
 
+RS 172.021
+RS 152.31
+RS 173.110.210.2
+[RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1,
+2004 2343, 2005 483, 2006 2343]
 [RO 1999 3019, 2001 965 3287 art. 13]
 [RO 1993 1352]
 [RO 1993 1355]
@@ -1709,7 +1725,12 @@ Le présent règlement entre en vigueur le 1er janvier 2007.
 23
 
 173.110.131
-
-24
+Art. 67
 
 Autorités judiciaires fédérales
+
+Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er janvier 2007.
+
+24

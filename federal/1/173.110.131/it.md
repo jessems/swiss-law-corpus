@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Regolamento del 20 novembre 2006 del Tribunale federale (RTF)"
 short: "RTF"
 lang: "it"
-version: "2014-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20140317/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20140317-it-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20180201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale federale
 173.110.131
 
 (RTF)
-del 20 novembre 2006 (Stato 17 marzo 2014)
+del 20 novembre 2006 (Stato 1° febbraio 2018)
 
 il Tribunale federale,
 fondandosi sull’articolo 13 e sull’articolo 15 capoverso 1 lettera a
@@ -53,6 +53,14 @@ Vicepresidente
 
 Il vicepresidente rappresenta e aiuta il presidente.
 
+Capo 2: Corte plenaria
+Art. 3
+
+Compiti
+(art. 15 cpv. 1 LTF)
+
+1 La Corte plenaria svolge i compiti previsti dall’articolo 15 capoverso 1 LTF.
+
 RU 2006 5635
 1
 RS 173.110
@@ -66,13 +74,6 @@ persone dei due sessi.
 
 Autorità giudiziarie federali
 
-Capo 2: Corte plenaria
-Art. 3
-
-Compiti
-(art. 15 cpv. 1 LTF)
-
-1 La Corte plenaria svolge i compiti previsti dall’articolo 15 capoverso 1 LTF.
 2 ...3
 3 Essa nomina il terzo membro della Commissione amministrativa.
 4 Su proposta della Commissione amministrativa, essa designa le corti e nomina i
@@ -116,20 +117,7 @@ della legge del 13 dicembre 20024 sul Parlamento.
 4 Se vi sono più di due candidati, colui che ha ottenuto il minor numero di voti viene
 eliminato dopo ogni turno di scrutinio.
 
-3
-4
-
-2
-
-Abrogato dal n. I del R del TF del 17 mar. 2014, con effetto dal 17 mar. 2014
-(RU 2014 955).
-RS 171.10
-
-Tribunale federale. R
-
 Art. 6
-
-173.110.131
 
 Convocazione
 (art. 15 LTF)
@@ -137,8 +125,17 @@ Convocazione
 1 Possono esigere la convocazione della Corte plenaria:
 
 a.
+3
+4
+
+2
 
 la Commissione amministrativa;
+Abrogato dal n. I del R del TF del 17 mar. 2014, con effetto dal 17 mar. 2014
+(RU 2014 955).
+RS 171.10
+
+Tribunale federale. R
 
 b.
 
@@ -147,6 +144,8 @@ una corte;
 c.
 
 almeno cinque membri della Corte plenaria;
+
+173.110.131
 
 2 La Corte plenaria viene convocata dal presidente del Tribunale federale.
 3 I membri della Corte plenaria vengono convocati per iscritto alle sedute.
@@ -186,13 +185,7 @@ alle corti riunite in virtù dell’art. 23 LTF (art. 37 di questo regolamento).
 3 I giudici ordinari segnalano alla Conferenza dei presidenti le questioni giuridiche
 
 che necessitano di coordinazione.
-
-3
-
-173.110.131
 Art. 10
-
-Autorità giudiziarie federali
 
 Collaborazione con altri organi
 (art. 16 cpv. 2, 17 cpv. 4 LTF)
@@ -205,6 +198,16 @@ segretariato generale le esigenze comuni delle corti.
 2 Il presidente del Tribunale federale partecipa alle sedute e alle decisioni della
 
 Conferenza dei presidenti con voto consultivo5
+5
+
+Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6415).
+
+3
+
+173.110.131
+
+Autorità giudiziarie federali
 
 Capo 4: Commissione amministrativa
 Art. 11
@@ -257,22 +260,6 @@ di prendere una decisione secondo il capoverso 1 lettere a e b.
 3 La Commissione amministrativa prepara il rapporto di gestione destinato alla Corte
 
 plenaria.
-5
-6
-7
-
-4
-
-Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6415).
-Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6415).
-Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6415).
-
-Tribunale federale. R
-
-173.110.131
 
 Capo 5: Assistenza agli organi direttivi
 Art. 13
@@ -284,6 +271,21 @@ Segretario generale
 
 presidenti e della Commissione amministrativa.
 2 Egli partecipa alle sedute di questi tre organi direttivi con voto consultivo.
+
+6
+7
+
+4
+
+Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6415).
+Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6415).
+
+Tribunale federale. R
+
+173.110.131
+
 3 Egli prepara le decisioni degli organi direttivi e le esegue nella misura in cui ciò
 
 non competa alle corti.
@@ -328,16 +330,16 @@ scenze, alla loro lingua ufficiale, al carico di lavoro e alle esigenze delle co
 2 Nell’assegnazione viene tenuto adeguatamente conto della presenza dei sessi nelle
 
 corti e della disponibilità dei giudici non di carriera.
-5
-
-173.110.131
-
-Autorità giudiziarie federali
-
 3 L’impiego dei giudici non di carriera nelle singole corti viene stabilito dal presi-
 
 dente della corte.
+
+5
+
+173.110.131
 Art. 17
+
+Autorità giudiziarie federali
 
 Retribuzione
 (art. 13 LTF)
@@ -393,6 +395,10 @@ Procedura di autorizzazione
 1 Il giudice che intende svolgere un’attività accessoria che soggiace ad autorizza-
 
 zione inoltra al presidente della corte una domanda di autorizzazione.
+2 La domanda deve contenere tutte le indicazioni necessarie sul tipo e l’oggetto
+
+dell’attività accessoria come pure sul dispendio di tempo che sarà presumibilmente
+con questa connesso.
 
 8
 
@@ -406,10 +412,6 @@ Tribunale federale. R
 
 173.110.131
 
-2 La domanda deve contenere tutte le indicazioni necessarie sul tipo e l’oggetto
-
-dell’attività accessoria come pure sul dispendio di tempo che sarà presumibilmente
-con questa connesso.
 3 Il presidente della corte trasmette la domanda per preavviso alla Conferenza dei
 
 presidenti e per decisione alla Commissione amministrativa.
@@ -463,6 +465,7 @@ Alta vigilanza
 
 Se falliscono tutti i tentativi di composizione interna della controversia, la Commissione amministrativa informa l’Assemblea federale se si tratta di una questione
 importante, che può essere rilevante nell’ambito dell’alta vigilanza.
+
 7
 
 173.110.131
@@ -1247,6 +1250,10 @@ giudice dell’istruzione.39
 6 In caso di impedimento firmano il membro del collegio giudicante con la maggiore
 
 anzianità di servizio e il cancelliere con diritto di rappresentanza.40
+7 In presenza di venti o più partecipanti alla procedura, le sentenze, i dispositivi e i
+
+decreti che devono essere firmati anche dal cancelliere possono essere notificati
+tramite invio di una copia da questi legalizzata. L’originale è firmato conformemente ai capoversi 2, 3 e 6 e archiviato presso il Tribunale federale.41
 Art. 48
 
 Tenuta
@@ -1299,20 +1306,21 @@ f.
 le pubblicazioni del Tribunale, l’informazione e le relazioni pubbliche in
 base al regolamento sulle informazioni nonché l’organizzazione di manifestazioni;
 
-g.
-
-l’emanazione di decisioni relative al personale secondo l’ordinanza del
-27 agosto 200141 sul personale del Tribunale federale e la preparazione delle
-decisioni relative al personale di competenza della Commissione amministrativa;
-
 Introdotto dal n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012
 (RU 2012 3945).
 Originario cpv. 4.
-RS 172.220.114
+Introdotto dal n. I del R del TF del 27 nov. 2017, in vigore dal 1° feb. 2018
+(RU 2018 47).
 
 Tribunale federale. R
 
 173.110.131
+
+g.
+
+l’emanazione di decisioni relative al personale secondo l’ordinanza del
+27 agosto 200142 sul personale del Tribunale federale e la preparazione delle
+decisioni relative al personale di competenza della Commissione amministrativa;
 
 h.
 
@@ -1363,33 +1371,34 @@ Capitolo 2: Commissione di ricorso
 Art. 54
 
 Composizione
-(art. 28 cpv. 2 LTF)42
+(art. 28 cpv. 2 LTF)43
 
 1 La Commissione di ricorso è composta di tre giudici ordinari.
-2 ...43
-3 È presieduta dal giudice con la maggiore anzianità di servizio.
 
 42
 43
 
+RS 172.220.114
 Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 2461).
-Abrogato dal n. I del R del TF del 24 giu. 2013, con effetto dal 1° lug. 2013
 (RU 2013 2461).
 
 19
 
 173.110.131
-Art. 55
 
 Autorità giudiziarie federali
 
+2 ...44
+3 È presieduta dal giudice con la maggiore anzianità di servizio.
+
+Art. 55
+
 Competenza
-(art. 13 e 28 cpv. 2 LTF) 44
+(art. 13 e 28 cpv. 2 LTF) 45
 
 La Commissione di ricorso decide sulle controversie previste dalle seguenti norme:
-a.45 articolo 10 capoverso 2 secondo periodo del regolamento del 31 marzo
-200646 sulle tasse amministrative del Tribunale federale; essa decide anche
+a.46 articolo 10 capoverso 2 secondo periodo del regolamento del 31 marzo
+200647 sulle tasse amministrative del Tribunale federale; essa decide anche
 sulle controversie concernenti altre decisioni del segretariato generale in
 materia di riscossione delle spese;
 b.
@@ -1399,12 +1408,12 @@ della trasparenza nell’amministrazione;
 
 c.
 
-articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 199747
+articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 199748
 relativa all’applicazione della legge sull’archiviazione;
 
 d.
 
-articolo 1548 delle direttive del 6 novembre 200649 concernenti la cronaca
+articolo 1549 delle direttive del 6 novembre 200650 concernenti la cronaca
 giudiziaria presso il Tribunale federale.
 
 Art. 56
@@ -1412,7 +1421,7 @@ Art. 56
 Procedura
 (art. 13 LTF)
 
-La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 196850 sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
+La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 196851 sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
 
 Titolo 4: Informazione
 Art. 57
@@ -1423,6 +1432,18 @@ Principio
 1 Il Tribunale federale informa il pubblico sulla sua giurisprudenza con i seguenti
 
 mezzi:
+
+44
+45
+46
+47
+48
+49
+50
+51
+
+20
+
 a.
 
 raccolta ufficiale delle decisioni del Tribunale federale svizzero (raccolta
@@ -1432,25 +1453,8 @@ b.
 
 internet;
 
-c.
-
-messa a disposizione del pubblico delle sentenze;
-
-d.
-
-comunicazioni ai media.
-
-2 Informa i media in modo appropriato sugli affari correnti e su avvenimenti particolari.
-44
-45
-46
-47
-48
-49
-50
-
-20
-
+Abrogato dal n. I del R del TF del 24 giu. 2013, con effetto dal 1° lug. 2013
+(RU 2013 2461).
 Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 2461).
 Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
@@ -1464,9 +1468,19 @@ RS 172.021
 
 Tribunale federale. R
 
-Art. 58
+c.
+
+messa a disposizione del pubblico delle sentenze;
+
+d.
+
+comunicazioni ai media.
 
 173.110.131
+
+2 Informa i media in modo appropriato sugli affari correnti e su avvenimenti particolari.
+
+Art. 58
 
 Raccolta ufficiale
 (art. 27 LTF)
@@ -1523,16 +1537,17 @@ Riprese e registrazioni
 (art. 59, 60 LTF)
 
 1 Riprese e registrazioni sono vietate durante le udienze e le deliberazioni.
-2 Chi presiede può permettere riprese e registrazioni all’inizio dell’udienza e al
-
-momento della pronunzia della sentenza.
 
 21
 
 173.110.131
-Art. 63
 
 Autorità giudiziarie federali
+
+2 Chi presiede può permettere riprese e registrazioni all’inizio dell’udienza e al
+
+momento della pronunzia della sentenza.
+Art. 63
 
 Incaricato della comunicazione e dei contatti con i media
 (art. 27 LTF)
@@ -1547,7 +1562,7 @@ Principio di trasparenza
 1 Il servizio competente per l’emanazione di un documento ufficiale amministrativo
 
 può garantire l’accesso al medesimo conformemente alla legge del 17 dicembre
-200451 sulla trasparenza.
+200452 sulla trasparenza.
 2 Di regola viene risposto oralmente a domande orali e per iscritto a domande scritte.
 3 Se l’accesso a un documento dev’essere limitato, differito o negato, la domanda è
 
@@ -1556,16 +1571,16 @@ trasmessa senza indugio al segretariato generale.
 5 Il segretariato generale prende posizione sulle domande scritte tramite una deci-
 
 sione impugnabile ai sensi dell’articolo 5 della legge federale del 20 dicembre
-196852 sulla procedura amministrativa.
+196853 sulla procedura amministrativa.
 6 Autorità di ricorso è la Commissione di ricorso del Tribunale federale. La sua
 
 decisione è definitiva.
 7 Consulente e responsabile per l’esecuzione della legge 17 dicembre 2004 sulla
 
-trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 200653 sulla
+trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 200654 sulla
 trasparenza è la persona incaricata della protezione dei dati del Tribunale federale. È
 pure di sua competenza la redazione del rapporto.
-8 La riscossione degli emolumenti è retta dal regolamento del 31 marzo 200654 sulle
+8 La riscossione degli emolumenti è retta dal regolamento del 31 marzo 200655 sulle
 tasse amministrative del Tribunale federale. Nella misura in cui quest’ultima non
 preveda alcuna disposizione, gli emolumenti vengono fissati secondo la tariffa degli
 emolumenti nell’allegato 1 dell’ordinanza 24 maggio 2006 sulla trasparenza.
@@ -1577,9 +1592,6 @@ Art. 65
 Abrogazione del diritto previgente
 
 I seguenti regolamenti sono abrogati:
-1.
-
-51
 52
 53
 54
@@ -1587,31 +1599,31 @@ I seguenti regolamenti sono abrogati:
 
 22
 
-Regolamento del 14 dicembre 197855 del Tribunale federale;
-
 RS 152.3
 RS 172.021
 RS 152.31
 RS 173.110.210.2
-[RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1, 2004
-2343, 2005 483]
 
 Tribunale federale. R
 
 173.110.131
 
+1.
+
+Regolamento del 14 dicembre 197856 del Tribunale federale;
+
 2.
 
-Regolamento del 16 novembre 199956 del Tribunale federale delle assicurazioni;
+Regolamento del 16 novembre 199957 del Tribunale federale delle assicurazioni;
 
 3.
 
-Regolamento del 22 febbraio 199357 delle attività accessorie dei membri del
+Regolamento del 22 febbraio 199358 delle attività accessorie dei membri del
 Tribunale federale;
 
 4.
 
-Regolamento del 16 marzo 199358 delle attività accessorie dei membri del
+Regolamento del 16 marzo 199359 delle attività accessorie dei membri del
 Tribunale federale delle assicurazioni.
 
 Art. 66
@@ -1635,7 +1647,10 @@ Questo regolamento entra in vigore il 1° gennaio 2007.
 56
 57
 58
+59
 
+[RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1, 2004
+2343, 2005 483]
 [RU 1999 3019, 2001 965 3287 art. 13]
 [RU 1993 1352]
 [RU 1993 1355]
