@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.845"
 title: "Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/414.253.845-096.html"
+version: "2018-02-01"
+source: "https://zh.odat.ch/cc/414.253.845-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23965"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,13 +30,11 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
 
 Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden in einem Anhang geregelt.
 
-###### § 3 Studium und Umfang
+###### § 3[^4] Studium und Umfang
 
 <sup>1</sup> Der Masterstudiengang kann als Vollzeit- oder Teilzeitstudium angeboten werden.
 
-<sup>2</sup> Die Regelstudiendauer im Teilzeitstudium beträgt vier Semester.
-
-<sup>3</sup> Der Studiengang umfasst Studienleistungen im Umfang von 90 Credits.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen im Umfang von 90 Credits.
 
 ###### § 4 Anrechnung von Credits
 
@@ -77,7 +75,7 @@ An der ZHAW oder andernorts erworbene Credits werden während sechs Jahren ab de
 
 <sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
 
-###### § 6a[^4] Endgültige Abweisung an einer anderen Hochschule
+###### § 6a[^5] Endgültige Abweisung an einer anderen Hochschule
 
 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
 
@@ -120,7 +118,7 @@ Ein Modul ist bestanden, wenn
 
 <sup>1</sup> Die Studiengangleitung kann für einzelne Leistungsnachweise oder Module, die mit Noten zwischen 3,5 und 3,99 bewertet wurden, eine Nachbesserung anbieten.
 
-<sup>2</sup> Die Nachbesserung von Gruppenarbeiten und unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
+<sup>2</sup> Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.[^4]
 
 <sup>3</sup> Die Studiengangleitung entscheidet über Art, Umfang, Form und Zeitpunkt der Nachbesserung.
 
@@ -170,4 +168,5 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 69, 46; Begründung siehe ABl 2013-12-20. Vom Fachhochschulrat genehmigt am 10. Dezember 2013.
 [^2]: Inkrafttreten: 1. März 2014.
 [^3]: LS 414.252.3.
-[^4]: Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^4]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 57; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
+[^5]: Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In Kraft seit 1. April 2017.
