@@ -4,25 +4,25 @@ sr: "412.101.221.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/421"
 title: "Ordonnance du SEFRI du 21 avril 2009 sur la formation professionnelle initiale de doreuse-encadreuse/doreur-encadreur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-421-20130101-fr-xml.xml"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20180201/fr/xml/fedlex-data-admin-ch-eli-cc-2009-421-20180201-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.221.05
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Doreuse-encadreuse/Doreur-encadreur <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale de doreuse‑encadreuse/doreur-encadreur avec certificat fédéral de capacité (CFC)[^1]*
 
-du 21 avril 2009 (Etat le 1<sup>er</sup> janvier 2013)
+du 21 avril 2009 (État le 1<sup>er</sup> février 2018)
 
 | 31604 | Doreuse-encadreuse CFC/Doreur-encadreur CFC Vergolderin-Einrahmerin EFZ/Vergolder-Einrahmer EFZ Doratrice corniciaia AFC/Doratore corniciaio AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)<sup>[^4]</sup>,
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -83,19 +83,21 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - e. comportement écologique;
 - f. apprentissage tout au long de la vie.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, à des travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques élevés d’accident pour des personnes ayant une conscience insuffisante des risques ou manquant d’expérience ou de formation.
+<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-# Section 4 Parts assumées par les différents lieux de formation <br>et langue d’enseignement
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
 ###### Art. 8 Parts assumées par les différents lieux de formation
 
@@ -115,38 +117,30 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 10 Plan de formation
+###### Art. 10[^7] Plan de formation
 
-<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
-Le plan de formation détaille les compétences opérationnelles décrites aux art. 4 à 6 de la manière suivante:
+Le plan de formation:
 
-- a. il justifie l’importance de ces compétences pour la formation professionnelle initiale;
-- b. il détermine les comportements attendus sur le lieu de travail dans des situations données;
-- c. il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
-- d. il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+- a. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
+- b. contient le tableau des périodes d’enseignement à l’école professionnelle;
+- c. désigne l’organe responsable des cours interentreprises et définit l’organisation des cours ainsi que leur répartition sur la durée de la formation professionnelle initiale;
+- d. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup>
-
-En outre, le plan de formation fixe:
-
-- a. la structure curriculaire de la formation professionnelle initiale;
-- b. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
-- c. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
-
-<sup>4</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale avec indication des titres, des dates et des organes de diffusion.
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, avec indication des sources.
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 12 Exigences minimales posées aux formateurs
+###### Art. 12 Exigences posées aux formateurs[^10]
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^11]
 
 - a. les doreurs-encadreurs CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les doreurs-apprêteurs qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
@@ -155,32 +149,35 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 13 Nombre maximal de personnes en formation
 
-<sup>1</sup>
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.[^12]
 
-Une personne peut être formée dans une entreprise si:
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^13]
 
-- a. un formateur qualifié à cette fin est occupé à 100 %, ou
-- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.[^14]
 
-<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
-
-<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
-
-<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le domaine de la personne en formation ou d’une qualification équivalente.
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^15]
 
 <sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation et dossier des prestations
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^16]
 
-###### Art. 14 Entreprise formatrice
+###### Art. 14[^17] Dossier de formation
 
-<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
+<sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
-<sup>2</sup> Une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+<sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+###### Art. 14a[^18] Rapport de formation
 
-###### Art. 15 Formation scolaire et formation initiale en école
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+
+<sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
+
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+
+<sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
+
+###### Art. 15 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^19]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -195,14 +192,14 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des doreurs-encadreurs CFC,
-  - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 18).
+  - 2.[^20] a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des doreurs-encadreurs CFC, et
+  - 3.[^21] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 17 Objet des procédures de qualification
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -210,7 +207,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique d’une durée de 36 à 48 heures sous la forme d’un travail pratique individuel (TPI). Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum.
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^22].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -225,7 +222,7 @@ La procédure de qualification avec examen final est réussie si:
 
 <sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^23]
 
 <sup>4</sup>
 
@@ -269,28 +266,38 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 21, al. 1, la note d’expérience.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité
+# Section 10 Développement de la qualité et organisation[^24]
 
 ###### Art. 23
 
 <sup>1</sup>
 
-La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
+La Commission suisse pour le développement de la profession et la qualité de la formation des doreurs-encadreurs CFC (commission) comprend:[^25]
 
 - a. quatre à six représentants de l’Association Suisse Image et Cadre (SVBR);
 - b. un à deux représentants du corps des enseignants spécialisés;
 - c. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
-<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+<sup>2</sup>
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^7]. Elle s’auto-constitue.
+La composition de la commission doit également:
+
+- a. tendre à une représentation paritaire des sexes;
+- b. garantir une représentation équitable des régions linguistiques.[^26]
+
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^27]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
-La commission est chargée des tâches suivantes:
+Elle est notamment chargée des tâches suivantes:
 
-- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
-- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites aux art. 4 à 6.
+- a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
+- c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
+- d.
+  prendre position sur:
+  - 1. les instruments de validation des acquis de l’expérience,
+  - 2. les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives aux procédures de qualification avec examen final.[^28]
 
 # Section 11 Dispositions finales
 
@@ -300,8 +307,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 30 octobre 1987 concernant l’apprentissage et l’examen de fin d’apprentissage de doreur-apprêteur[^8];
-- b. le programme d’enseignement professionnel du 30 octobre 1987 pour les doreurs-apprêteurs[^9].
+- a. le règlement du 30 octobre 1987 concernant l’apprentissage et l’examen de fin d’apprentissage de doreur-apprêteur[^29];
+- b. le programme d’enseignement professionnel du 30 octobre 1987 pour les doreurs-apprêteurs[^30].
 
 <sup>2</sup> L’approbation du règlement du 21 novembre 1988 concernant les cours d’introduction pour les doreurs-apprêteurs est révoquée.
 
@@ -317,12 +324,33 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 22) entrent en vigueur le 1<sup>er</sup> janvier 2014.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 822.115
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RS 172.31
-[^8]: FF 1988 I 254
-[^9]: FF 1988 I 254
+[^5]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^8]: Le plan de formation est disponible sur le site Internet du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: RS 412.101.241
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^18]: Introduit par le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^22]: RS 412.101.241
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^27]: RS 172.31
+[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^29]: FF 1988 I 254
+[^30]: FF 1988 I 254
