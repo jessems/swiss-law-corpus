@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.4113"
 title: "REGLEMENT über die Förderung des Sports"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/90400/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/90401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18204"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.4113
 REGLEMENT
 über die Förderung des Sports (Sportreglement)
-(vom 7. Februar 2012 1 ; Stand am 1. Februar 2015)
+(vom 7. Februar 2012 1 ; Stand am 1. Februar 2018)
 
 Der Regierungsrat des Kantons Uri
 gestützt auf Artikel 23 der Verordnung vom 20. September 2006 über die
@@ -304,6 +304,15 @@ ein Beitrag von 10 bis 20 Prozent der anrechenbaren Bruttobausumme ausgerichtet,
 4 Nicht beitragsberechtigt sind die Erstellung und Sanierung von Sportanlagen oder Anlageteilen, die aufgrund eines gesetzlichen Auftrags durchzuführen sind, vorwiegend kommerziellen Zwecken dienen oder aus Überlegungen des Umweltschutzes abzulehnen sind. Nicht beitragsberechtigt sind
 zudem bauliche Massnahmen und Sanierungen, die aufgrund der Umweltgesetzgebung ausgeführt werden müssen.
 5 Gesuche um Beiträge sind vor Baubeginn einzureichen.
+Artikel 12a 10 aa) Beiträge an Fussballfelder mit Kunstrasen
+1 An die Umrüstung bestehender Naturrasenfussballfelder auf Kunstrasen
+
+oder an die Erstellung neuer Kunstrasenfussballfelder wird ein Beitrag von
+50 Prozent der anrechenbaren Bruttobausumme, höchstens jedoch 500 000
+Franken gewährt.
+2 Ein Beitrag ist mit der Auflage verbunden, das entsprechende Fussballfeld
+auch nichtortsansässigen Fussballvereinen zu gleichen Bedingungen wie
+den ortsansässigen Vereinen zur Verfügung zu stellen, sofern es die Belegung zulässt.
 Artikel 13
 
 b) zinslose Darlehen
@@ -314,7 +323,18 @@ für die Anschaffung von Sportgeräten können die Beträge in Form von zinslose
 2 Der Darlehensanteil beträgt maximal 40 Prozent der Differenz aus den
 anrechenbaren Bruttobaukosten abzüglich der Beiträge der öffentlichen
 Hand, höchstens jedoch 100 000 Franken.
-3 Private Organisationen, die sich der Sportförderung widmen, die für dasselbe Vorhaben Darlehen des Bundes auslösen können, erhalten kein Darlehen nach dieser Bestimmung.
+___________
+10
+
+Eingefügt durch RRB vom 23. Januar 2018, in Kraft gesetzt auf den 1. Februar 2018
+(AB vom 2. Februar 2018). Er gilt bis zum 31. Dezember 2020.
+
+6
+
+10.4113
+3 Private Organisationen, die sich der Sportförderung widmen, die für das-
+
+selbe Vorhaben Darlehen des Bundes auslösen können, erhalten kein Darlehen nach dieser Bestimmung.
 4 Die Rückzahlung wird in einem besonderen Darlehensvertrag geregelt.
 Artikel 14
 
@@ -326,9 +346,6 @@ anlagen, werden ihnen Pauschalbeiträge ausgerichtet.
 2 Entstehen Sportvereinen überdurchschnittlich hohe Kosten durch die Mie-
 
 te von Sportanlagen, können ihnen Beiträge von bis zu 50 Prozent der ausgewiesenen Mietkosten ausgerichtet werden. Keine Beiträge werden ausgerichtet an die Miete von Sportanlagen, die sich im Besitz der öffentlichen
-6
-
-10.4113
 Hand befinden oder die mit wesentlichen Beiträgen der öffentlichen Hand
 finanziert werden.
 3 Private Organisationen, die Sportanlagen unterhalten, die in erster Linie
@@ -363,15 +380,14 @@ Beiträge an Sportverbände
 
 Sportverbände erhalten einen aktivitätsbezogenen Beitrag. Die
 Bildungs- und Kulturdirektion schliesst mit den entsprechenden privaten
+7
+
+10.4113
 Sportverbänden Leistungsvereinbarungen ab. Die Leistungsvereinbarungen
 regeln die Art der Leistung und deren Abgeltung.
 2 In Abweichung zu Artikel 1 Absatz 1 Buchstabe a können auch Vereinbarungen mit Zentralschweizer Sportorganisationen abgeschlossen werden,
 die ihren Sitz nicht im Kanton Uri haben, sofern sie eigene Nachwuchskader
 führen, an welchen Sportlerinnen und Sportler aus dem Kanton Uri angemessen beteiligt sind.
-
-7
-
-10.4113
 Artikel 17
 
 Beiträge an Sportanlässe
@@ -408,19 +424,17 @@ Artikel 19
 Auszahlung und Rückforderung von Beiträgen
 
 1 Beiträge an private Organisationen nach Artikel 5, Artikel 9 Absatz 2, Artikel 11, Artikel 14 Absatz 1 und 2 und Artikel 15 werden einmal jährlich auf
+
+8
+
+10.4113
 entsprechendes Gesuch hin ausbezahlt. Die Abteilung Sport stellt die entsprechenden Unterlagen zur Verfügung, prüft die Eingaben und stellt der
 Bildungs- und Kulturdirektion einen Auszahlungsantrag.
 2 Gesuche nach Artikel 7, Artikel 12, Artikel 13 und Artikel 17 können im
 Einzelfall bei der Abteilung Sport eingereicht werden. Gesuche sind in der
 Regel einzureichen, bevor die entsprechenden Massnahmen umgesetzt
 werden.
-
-8
-
-10.4113
-3 Für nicht fristgerecht eingereichte Gesuche werden keine Beiträge ausge-
-
-richtet. Beiträge, die zu Unrecht bezogen wurden, werden zurückgefordert.
+3 Für nicht fristgerecht eingereichte Gesuche werden keine Beiträge ausgerichtet. Beiträge, die zu Unrecht bezogen wurden, werden zurückgefordert.
 Artikel 20
 
 Vollzug
@@ -458,6 +472,10 @@ rektion und die Abteilung Sport in allen Fragen des Sports und der Sportförderu
 2 Zudem hat sie:
 a) der Bildungs- und Kulturdirektion Anträge für die Ausrichtung von Beiträgen zu unterbreiten;
 b) periodisch Ehrungen von Sportlerinnen und Sportlern zu organisieren.
+
+9
+
+10.4113
 5. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -466,23 +484,21 @@ Artikel 23
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 14. August 2007 über die Förderung des Sports 10 wird
+Das Reglement vom 14. August 2007 über die Förderung des Sports 11 wird
 aufgehoben.
 Artikel 24
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2012 in Kraft.
-___________
-10
 
-RB 10.4113
-
-9
-
-10.4113
 Im Namen des Regierungsrats
 Der Landammann: Markus Züst
 Der Kanzleidirektor: Roman Balli
+
+___________
+11
+
+RB 10.4113
 
 10
