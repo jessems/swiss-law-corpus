@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/61351/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/237072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11591"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 Nr. 681
 Gebührentarif und Kostenverordnung
 für die Staatsverwaltung *
-vom 28. Mai 1982 (Stand 1. Januar 2017)
+vom 28. Mai 1982 (Stand 1. Februar 2018)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1 sowie § 194
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 19931 sowie § 194
 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19722,
 auf Antrag des Finanzdepartementes, *
 beschliesst:
@@ -58,20 +58,17 @@ Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 G 1982 158
 
 2
-
-Nr. 681
-
 6.
 7.
 8.
+9.
 
+Nr. 681
 Übrige Legalisationen: Fr. 30.–
 Apostillen und Legalisationen in Adoptions- und Alimentenverfahren: Fr. 10.–
 Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand,
 wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 55.– bis Fr. 275.–
-Versenden eines Telefax, je Seite: Fr. 2.30. Dazu kommt die TelekommunikationsÜbertragungsgebühr.
-
-9.
+Versenden eines Telefax, je Seite: Fr. 2.30. Dazu kommt die Telekommunikations-Übertragungsgebühr.
 
 2 Departemente und Dienststellen
 § 2*
@@ -97,8 +94,10 @@ Fr. 50.–, höchstens Fr. 2500.–
 6.
 Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand,
 wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 55.– bis Fr. 275.–
+6bis. * Vorprüfung von kommunalen Reglementen und Statuten von öffentlich-rechtlichen Genossenschaften des kantonalen Rechts, nach Zeitaufwand, pro Stunde:
+Fr. 55.– bis Fr. 275.–
 7.
-Versenden eines Telefax, je Seite: Fr. 2.30. Dazu kommt die TelekommunikationsÜbertragungsgebühr.
+Versenden eines Telefax, je Seite: Fr. 2.30. Dazu kommt die Telekommunikations-Übertragungsgebühr.
 1
 
 3 Staatsarchiv
@@ -109,12 +108,10 @@ Das Staatsarchiv bezieht folgende Gebühren:
 1.
 Nachschlagen in Protokollen oder Akten, nach Zeitaufwand, pro Stunde Fr. 60.–
 bis Fr. 175.–
-2.
-Transkriptionen, Abschriften, Auszüge, nach Zeitaufwand, pro Stunde Fr. 60.– bis
-Fr. 175.–
 1
 
 Nr. 681
+2.
 3. *
 
 4. *
@@ -127,6 +124,8 @@ Nr. 681
 
 3
 
+Transkriptionen, Abschriften, Auszüge, nach Zeitaufwand, pro Stunde Fr. 60.– bis
+Fr. 175.–
 Herstellen von Fotokopien und Scans
 a. * Fotokopien von Archivunterlagen, Lieferformat Papier, s/w, pro Kopie
 Fr. 2.10
@@ -147,9 +146,10 @@ Bearbeitungsgebühren für
 a.
 Versand (per Mail oder per Post) bei Barzahlung: effektive Kosten, mindestens Fr. 5.–
 b.
-Versand (per Mail oder Post) mit Rechnungsstellung: effektive Kosten, mindestens Fr. 25.–
+Versand (per Mail oder Post) mit Rechnungsstellung: effektive Kosten,
+mindestens Fr. 25.–
 
-4…*
+4… *
 § 4*
 
 …
@@ -170,7 +170,6 @@ a.
 wenn sie die Sache selbst vertritt,
 b.
 wenn sie zum persönlichen Erscheinen verhalten ist.
-
 4
 
 SRL Nr. 265
@@ -183,7 +182,7 @@ Nr. 681
 
 Entschädigung für Kosten der berufsmässigen Vertretung
 Die Kosten der berufsmässigen Vertretung, für die gemäss § 201 des Gesetzes über die
-Verwaltungsrechtspflege 5 der obsiegenden Partei eine angemessene Entschädigung oder
+Verwaltungsrechtspflege5 der obsiegenden Partei eine angemessene Entschädigung oder
 Vergütung zuzusprechen ist, umfassen das Honorar und die Auslagen.
 1
 
@@ -201,7 +200,8 @@ ausserordentlichen Fällen setzt die Behörde das Honorar ohne Bindung an die ob
 
 Der Parteivertreter hat Anspruch auf Ersatz seiner Barauslagen. Reiseauslagen sind zu
 vergüten, soweit die Reise notwendig und die Wahl des Verkehrsmittels zweckmässig
-ist. Bei Benützung des Autos hat der berufsmässige Vertreter Anspruch auf eine Kilometerentschädigung, wie sie den Mitgliedern staatlicher Kommissionen ausgerichtet wird.
+ist. Bei Benützung des Autos hat der berufsmässige Vertreter Anspruch auf eine Kilometerentschädigung, wie sie den Mitgliedern staatlicher Kommissionen ausgerichtet
+wird.
 
 § 4c *
 
@@ -220,14 +220,6 @@ Besondere Gebührenregelungen für einzelne Bereiche der Staatsverwaltung werden
 vorbehalten.
 1
 
-§ 5a *
-
-Minimal- und Maximalansätze *
-Ist für eine Gebühr in diesem Tarif ein Minimal- und Maximalansatz festgelegt, so bemisst sie sich nach dem Zeit- und Arbeitsaufwand der Behörde, der Wichtigkeit und
-Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen Interessen der
-Parteien beziehungsweise Gesuchsteller an der Beurteilung der Angelegenheit.
-1
-
 5
 
 SRL Nr. 40
@@ -235,6 +227,14 @@ SRL Nr. 40
 Nr. 681
 
 5
+
+§ 5a *
+
+Minimal- und Maximalansätze *
+Ist für eine Gebühr in diesem Tarif ein Minimal- und Maximalansatz festgelegt, so bemisst sie sich nach dem Zeit- und Arbeitsaufwand der Behörde, der Wichtigkeit und
+Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen Interessen der
+Parteien beziehungsweise Gesuchsteller an der Beurteilung der Angelegenheit.
+1
 
 § 5b *
 
@@ -278,19 +278,23 @@ insbesondere die Verordnung über die Gebühren der Staatsverwaltung (Gebührent
 vom 23. August 19656.
 1
 
-§ 8
-1
-
 6
-
-Inkrafttreten
-Dieser Gebührentarif tritt am 1. Juli 1982 in Kraft. Er ist zu veröffentlichen.
 
 V XVI 1116
 
 6
 
 Nr. 681
+
+§ 8
+1
+
+Inkrafttreten
+Dieser Gebührentarif tritt am 1. Juli 1982 in Kraft. Er ist zu veröffentlichen.
+
+Nr. 681
+
+7
 
 Änderungstabelle - nach Paragraf
 Element
@@ -300,6 +304,7 @@ Ingress
 Titel 1
 §1
 §2
+§ 2 Abs. 1, 6bis.
 §3
 § 3 Abs. 1, 3.
 § 3 Abs. 1, 3., a.
@@ -335,6 +340,7 @@ Beschlussdatum
 16.12.2003
 27.11.2009
 27.11.2009
+09.01.2018
 27.11.2009
 29.11.2016
 29.11.2016
@@ -370,6 +376,7 @@ Inkrafttreten
 01.01.2004
 01.01.2010
 01.01.2010
+01.02.2018
 01.01.2010
 01.01.2017
 01.01.2017
@@ -405,6 +412,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -440,6 +448,7 @@ G 1994 117
 G 2003 421
 G 2009 444
 G 2009 444
+G 2018-006
 G 2009 444
 G 2016-56
 G 2016-56
@@ -468,9 +477,9 @@ G 1992 187
 G 2009 444
 G 2009 444
 
-Nr. 681
+8
 
-7
+Nr. 681
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -507,6 +516,7 @@ Beschlussdatum
 29.11.2016
 29.11.2016
 29.11.2016
+09.01.2018
 
 Inkrafttreten
 01.07.1982
@@ -542,6 +552,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.02.2018
 
 Element
 Erlass
@@ -577,6 +588,7 @@ Titel 4
 § 3 Abs. 1, 7.
 § 3 Abs. 1, 8.
 § 3 Abs. 1, 9.
+§ 2 Abs. 1, 6bis.
 
 Änderung
 Erstfassung
@@ -609,6 +621,7 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -647,3 +660,4 @@ G 2016-56
 G 2016-56
 G 2016-56
 G 2016-56
+G 2018-006
