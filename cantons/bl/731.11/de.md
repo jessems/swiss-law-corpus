@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "731.11"
 title: "Verordnung zum Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Basel-Landschaft"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/15316/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/212896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3610"
 format: "pdf"
 ---
@@ -16,7 +16,8 @@ format: "pdf"
 Verordnung
 zum Gesetz über den Bevölkerungsschutz und den
 Zivilschutz im Kanton Basel-Landschaft
-Vom 24. August 2004 (Stand 1. März 2013)
+Vom 24. August 2004 (Stand 1. Februar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -40,7 +41,7 @@ ein.
 2
 Die Koordinationskommission Bevölkerungsschutz setzt sich zusammen aus:
 a.
-dem Leiter oder der Leiterin des AMB sowie der Abteilung Bevölkerungsschutz;
+dem Leiter oder der Leiterin des AMB sowie der Abteilung Bevölkerungs schutz;
 b.
 Fachpersonen des Bevölkerungsschutzes aus den Direktionen, Gemeinden, Partnerorganisationen und Institutionen.
 3
@@ -105,9 +106,9 @@ Der Regierungsrat wählt die Mitglieder der Stabsleitung, die Dienstchefs und
 Dienstchefinnen sowie die Schadenplatzkommandanten und Schadenplatzkommandantinnen.
 6
 Die Dienstchefs und die Dienstchefinnen können im Einverständnis mit dem
-Leiter oder der Leiterin des Kantonalen Krisenstabs weitere Personen zur Mit arbeit in ihren Diensten beiziehen.
+Leiter oder der Leiterin des Kantonalen Krisenstabs weitere Personen zur Mitarbeit in ihren Diensten beiziehen.
 7
-Das AMB ist zuständig für die Einsatzbereitschaft des Kantonalen Krisen stabs.
+Das AMB ist zuständig für die Einsatzbereitschaft des Kantonalen Krisenstabs.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -172,6 +173,7 @@ c.
 legt den Einsatzschwerpunkt fest,
 d.
 stellt das Aufgebot weiterer Mittel sicher und
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0217
@@ -210,8 +212,7 @@ während Übungen, Kursen, Rapporten und Einsätzen ausreichend deckt.
 3 Alarmierung und Information
 § 10
 
-Alarmierung der Stäbe, Einsatzdienste und
-Spezialisten/Spezialistinnen
+Alarmierung der Stäbe, Einsatzdienste und Spezialisten/Spezialistinnen
 1
 Der Kanton stellt die Auslösung der Alarmierung der Leitungen der Stäbe und
 der Zivilschutzkompanien sowie die Alarmierung der Einsatzdienste, der Partnerorganisationen und der Spezialisten und Spezialistinnen sicher.
@@ -231,10 +232,10 @@ GS 35.0217
 
 731.11
 
-Die Gemeinden werden durch die Alarmzentrale der Polizei Basel-Landschaft
-gewarnt und alarmiert.
 2
 
+Die Gemeinden werden durch die Alarmzentrale der Polizei Basel-Landschaft
+gewarnt und alarmiert.
 § 12
 Alarmierung der Bevölkerung
 1
@@ -257,7 +258,7 @@ Die Alarmzentrale beauftragt die Medien, unmittelbar nach Auslösung des Sirenen
 2
 Die im Kanton tätigen Medien veröffentlichen behördliche Meldungen unverzüglich und unverändert.
 3
-Liegt die Verantwortung für die Bewältigung von Schadenlagen bei einer ein zelnen Gemeinde oder einem Unternehmen, ist diese respektive dieses für die
+Liegt die Verantwortung für die Bewältigung von Schadenlagen bei einer einzelnen Gemeinde oder einem Unternehmen, ist diese respektive dieses für die
 Information verantwortlich. In allen anderen Fällen und bei Auswirkungen von
 regionalem Interesse ist der Kanton für die Informationsführung zuständig.
 § 14
@@ -337,14 +338,14 @@ GS 35.0217
 
 731.11
 
+3
+
 Das AMB kann ausnahmsweise die Übernahme bestimmter Funktionen durch
 Schutzdienstpflichtige bewilligen, welche die entsprechende Ausbildung noch
 nicht absolviert haben.
 4
 Die Gemeinden oder Gemeindeverbünde regeln das Verfahren der Auswahl
 und der Vorschlagserteilung zur funktionsbezogenen Ausbildung von Schutzdienstpflichtigen.
-3
-
 4.3 Aufgebot und Kontrollführung
 § 22
 Vororientierung über Dienstleistungen
@@ -398,6 +399,13 @@ Die Bau- und Umweltschutzdirektion ist für die Projektgenehmigung und die
 Bauabnahme der neuen Schutzräume zuständig.
 2
 Die Gemeinden reichen die Projekte für Neuerrichtungen, Erneuerungen, wesentliche Änderungen und Umnutzungen von Schutzanlagen und Kulturgüterschutzräumen dem AMB zuhanden der zuständigen Stelle des Bundes zur Genehmigung ein.
+§ 27a * Schutzraumkataster
+1
+Der Kanton führt einen Schutzraumkataster.
+2
+Der Schutzraumkataster zeigt Lage, Eigentümer und Kontaktdaten der einzelnen Schutzräume, Anzahl Schutzplätze, Datum der letzten Kontrolle und Zustand auf.
+3
+Der Schutzraumkataster wird über das kantonale Geoportal dem Amt für Militär und Bevölkerungsschutz, dem Bauinspektorat, den Zivilschutzorganisationen und Zivilschutzorganen zur Erfüllung ihrer gesetzlichen Aufgaben zugänglich gemacht.
 § 28
 Periodische Schutzbautenkontrolle
 1
@@ -424,6 +432,14 @@ nach den Vorgaben des Bundes bewilligen.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0217
+
+9
+
+731.11
+
 § 31
 Zuweisung der Bevölkerung
 1
@@ -436,14 +452,6 @@ Geschützte Patientenplätze
 Das AMB legt in Absprache mit dem Kantonsarzt oder der Kantonsärztin und
 mit den Gemeinden fest, welche Spitäler und welche Gemeinden geschützte
 Patientenplätze und Behandlungsmöglichkeiten bereitzustellen haben.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0217
-
-9
-
-731.11
-
 4.5 Ersatzbeiträge *
 § 32a * Beitragshöhe, Ausrichtung
 1
@@ -454,8 +462,7 @@ CHF 800 pro Schutzplatz;
 b.
 in Schutzräumen mit 25 bis 50 Schutzplätzen CHF 500 pro Schutzplatz;
 c.
-in Schutzräumen mit 51 oder mehr Schutzplätzen
-CHF 400 pro Schutzplatz.
+in Schutzräumen mit 51 oder mehr Schutzplätzen CHF 400 pro Schutzplatz.
 2
 Die Ersatzbeiträge sind dem Kanton zu entrichten.
 3
@@ -480,7 +487,17 @@ Es besteht kein Rechtsanspruch auf Beiträge.
 § 32c * Kommunale Fonds Schutzraumbauten
 1
 Entnahmen der Gemeinden aus ihrem Fonds für Ersatzbeiträge für Schutzraumbauten bedürfen der Bewilligung des AMB.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0217
+
+10
+
+731.11
+
 2
+
 Entnahmen sind zulässig für:
 a.
 Erstellung, Ausrüstung, Betrieb, Unterhalt und Erneuerung von öffentlichen Schutzräumen;
@@ -497,13 +514,6 @@ b.
 Alarmierungs- und Telematikeinrichtungen;
 c.
 Zivilschutzmaterial und Fahrzeuge.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0217
-
-10
-
-731.11
 
 5 Kulturgüterschutz
 § 33
@@ -529,6 +539,14 @@ Planungsunterlagen
 Der Zivilschutz stellt den Partnerorganisationen die Planungsunterlagen
 betreffend den Schutz und die Evakuation der Kulturgüter zur Verfügung.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0217
+
+11
+
+731.11
+
 6 Wirtschaftliche Landesversorgung
 § 35
 Wirtschaftliche Landesversorgung
@@ -546,15 +564,6 @@ Die Gemeinden tragen die Kosten des Vollzugs.
 Haftung
 1
 Für Schäden im Sinne der Bundesgesetzgebung über den Bevölkerungsschutz und den Zivilschutz, die nicht vom Bund oder von der kantonalen Haftpflichtversicherung übernommen werden, haftet die aufbietende Stelle.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0217
-
-11
-
-731.11
-
 § 37
 Zuständigkeiten im Strafwesen
 1
@@ -568,7 +577,7 @@ Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Verordnung vom 2. Dezember 1997 1) zum Gesetz über den zivilen
+die Verordnung vom 2. Dezember 19971) zum Gesetz über den zivilen
 Schutz der Bevölkerung und der Kulturgüter;
 b.
 das Reglement vom 18. Februar 1986 2) über die ärztliche Beurteilung der
@@ -670,6 +679,16 @@ geändert
 
 wg. GS 38.12
 
+30.01.2018
+
+01.02.2018
+
+§ 27a
+
+eingefügt
+
+GS 2018.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0217
@@ -708,6 +727,16 @@ GS 35.0217
 geändert
 
 wg. GS 38.12
+
+§ 27a
+
+30.01.2018
+
+01.02.2018
+
+eingefügt
+
+GS 2018.007
 
 § 30
 
