@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.100"
 title: "Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84864/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/84865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17202"
 format: "pdf-layout"
 ---
@@ -104,17 +104,15 @@ Vermögensrechtliche Ansprüche werden geltend gemacht:
 
 <sup>2</sup> Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Verwaltungsgerichts beziehen, beurteilt das Kantonsgericht.
 
-###### § 15 c) örtliche Zuständigkeit
+###### § 15[^6]
 
-Klagen gegen einen Funktionär sind an dessen Wohnsitz oder, sofern er seinen Wohnsitz nicht im Kanton hat oder wenn sich die Klage gegen mehrere Funktionäre richtet, am Sitz des klagenden Gemeinwesens einzureichen.
-
-###### § 16 d) Prüfungsbefugnis
+###### § 16[^7] c) Prüfungsbefugnis
 
 Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf in einem Verantwortlichkeitsverfahren nicht überprüft werden.
 
 # III. Strafrechtliche Verantwortlichkeit
 
-###### § 17[^6] Verweis auf andere Erlasse
+###### § 17[^8] Verweis auf andere Erlasse
 
 <sup>1</sup> Verbrechen, Vergehen oder Übertretungen, welche Funktionäre in Ausübung ihrer amtlichen Tätigkeit begehen, werden nach den Vorschriften des Schweizerischen Strafgesetzbuches und des kantonalen Einführungsrechts bestraft.
 
@@ -122,7 +120,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf i
 
 # IV. Disziplinarische Verantwortlichkeit
 
-###### § 18[^7] Grundsatz
+###### § 18[^9] Grundsatz
 
 <sup>1</sup> Funktionäre können disziplinarisch zur Verantwortung gezogen werden, wenn sie ihre Amts- oder Dienstpflicht verletzen. Ausgenommen sind die Angestellten nach § 1 Abs. 2 Buchstabe c.
 
@@ -160,7 +158,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf i
 
 Mit Inkrafttreten dieses Gesetzes werden nachfolgende Vorschriften abgeändert:
 
-- 1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch:[^8]
+- 1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch:[^10]
 
 § 37 Abs. 2 Für Schaden, der durch den Zivilstandsbeamten rechtswidrig verursacht wird, haftet zunächst die beteiligte Gemeinde und erst nachher der Kanton. Für die Aufsichtsbehörde haftet der Kanton.
 
@@ -172,7 +170,7 @@ Mit Inkrafttreten dieses Gesetzes werden nachfolgende Vorschriften abgeändert:
 
 Die §§ 234-239 werden aufgehoben.
 
-- 2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz:[^9]
+- 2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz:[^11]
 
 Die §§ 43-47 werden aufgehoben und durch folgenden § 43 ersetzt:
 
@@ -180,37 +178,39 @@ Die §§ 43-47 werden aufgehoben und durch folgenden § 43 ersetzt:
 
 <sup>2</sup> Ordnungsstrafen können durch Beschwerde angefochten werden.
 
-- 3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch:[^10]
+- 3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch:[^12]
 
 § 49 Mitglieder einer Behörde, Beamte oder andere Personen mit einer öffentlichrechtlichen Aufgabe, die ihre Amts- oder Dienstpflicht vorsätzlich oder grobfahrlässig verletzen, werden, sofern nicht ein Tatbestand der Art. 312 ff. StGB vorliegt, mit Haft oder Busse bestraft.
 
 ###### § 23 Aufhebung früheren Rechts
 
-Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals werden aufgehoben.[^11]
+Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals[^13] werden aufgehoben.
 
 ###### § 24 Genehmigung
 
-§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.[^12]
+§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.[^14]
 
-###### § 25[^13] Referendum, Publikation, Inkrafttreten
+###### § 25[^15] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^14]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^16]
 
-[^1]: GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18-538), vom 22. März 2000 (PBV, GS 19-567), vom 24. Oktober 2007 (VRP, GS 21-148a), vom 18. November 2009 (Justizverordnung, GS 22-82l) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18-538), vom 22. März 2000 (PBV, GS 19-567), vom 24. Oktober 2007 (VRP, GS 21-148a), vom 18. November 2009 (Justizverordnung, GS 22-82l), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9d).
 [^2]: Angenommen in der Volksabstimmung von 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI 1970 486).
 [^3]: Abs. 3 neu eingefügt am 26. Oktober 1994 und Abs. 2 Bst. c in der Fassung vom 22. März 2000.
 [^4]: Buchstabe a in der Fassung vom 6. Juni 1974.
 [^5]: Abs. 1 in der Fassung vom 6. Juni 1974 und Abs. 2 in der Fassung vom 24. Oktober 2007.
-[^6]: Abs. 1 und 2 in der Fassung vom 18. November 2009.
-[^7]: Abs. 1 in der Fassung vom 22. März 2000.
-[^8]: GS 7-16.
-[^9]: GS 13-422.
-[^10]: GS 12-204.
-[^11]: GS 15-737.
-[^12]: Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
-[^13]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 17. Dezember 2013.
-[^14]: Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^6]: Aufgehoben am 25. Oktober 2017.
+[^7]: Überschrift in der Fassung vom 25. Oktober 2017.
+[^8]: Abs. 1 und 2 in der Fassung vom 18. November 2009.
+[^9]: Abs. 1 in der Fassung vom 22. März 2000.
+[^10]: GS 7-16.
+[^11]: GS 13-422.
+[^12]: GS 12-204.
+[^13]: GS 15-737.
+[^14]: Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
+[^15]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 17. Dezember 2013.
+[^16]: Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
