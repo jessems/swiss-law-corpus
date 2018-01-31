@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "234.110"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/84639/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/84645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17147"
 format: "pdf"
 ---
@@ -55,22 +55,23 @@ b) die Gewährung und Verweigerung von Zahlungserleichterungen für öffentliche
 c) ….
 d) Weisungen und Dienstbefehle an untergeordnete Behörden und Funktionäre;
 e) Verfügungen und Entscheide, für welche das Bundesrecht oder das kantonale Recht abweichende Verfahrensvorschriften vorsieht.
-
-SRSZ 1.2.2017
-
-1
-
-234.110
 §44
 
 d) Anwendung des Justizgesetzes
 
-Die Bestimmungen über den Ausstand, über Vorladungen und andere Zustellungen, Fristen, Erläuterung und Berichtigung sowie die allgemeinen Bestimmungen des kantonalen Prozessrechts im Justizgesetz gelten sinngemäss auch
+Die Bestimmungen über den Ausstand, über Vorladungen und andere Zustellungen, Fristen, Erläuterung und Berichtigung sowie die allgemeinen Bestim-
+
+1
+
+SRSZ 1.2.2018
+
+1
+
+234.110
+mungen des kantonalen Prozessrechts im Justizgesetz gelten sinngemäss auch
 für das Verfahren vor den Verwaltungsbehörden und den selbständigen Rekursbehörden.
 2
 Auf das Verfahren vor dem Verwaltungsgericht sind die Vorschriften des Justizgesetzes anwendbar, soweit dieses Gesetz das Verfahren nicht selbst regelt.
-1
-
 §5
 
 2. Begriffe
@@ -167,7 +168,7 @@ handeln oder einen Vertreter bestellen kann.
 Die Vorschriften der Schweizerischen Zivilprozessordnung über die Streitgenossenschaft und den Parteiwechsel sind für das Verfahren vor den Verwaltungsbehörden, den selbständigen Rekurskommissionen und dem Verwaltungsgericht
 sinngemäss anwendbar.
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 3
 
@@ -293,7 +294,7 @@ a) bei Zwischenbescheiden, die nicht selbständig anfechtbar sind;
 b) bei Verfügungen, die durch Einsprache angefochten werden;
 1
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 5
 
@@ -417,7 +418,7 @@ widerruft,
 d) ein Vergleich abgeschlossen wird, oder das Verfahren aus andern Gründen
 gegenstandslos geworden ist.
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 7
 
@@ -452,9 +453,10 @@ f) den Rechtsspruch und die Kostenauflage,
 g) die Rechtsmittelbelehrung,
 h) die Unterschrift.
 2
-Bei Allgemeinverfügungen, Veranlagungsverfügungen im öffentlichen Abgaberecht, Verfügungen im Sozialversicherungsrecht sowie bei Verfügungen, womit
-dem Begehren einer Partei voll entsprochen wird und dadurch nicht Interessen
-Dritter betroffen werden, sind Begründung und Unterschrift nicht erforderlich.
+Bei Allgemeinverfügungen, Veranlagungsverfügungen im öffentlichen Abgaberecht, Verfügungen im Sozialversicherungsrecht sowie bei Verfügungen, mit
+welchen dem Begehren einer Partei voll entsprochen wird und dadurch nicht
+Interessen Dritter betroffen werden, sind Begründung und Unterschrift nicht
+erforderlich. Bei Bussen wegen Verletzung von Verfahrensvorschriften im öffentlichen Abgaberecht ist die Unterschrift nicht erforderlich.
 3
 Bei Entscheiden, die der Beschwerde an das Bundesgericht unterliegen, bestimmt sich der erforderliche Inhalt nach Art. 112 Abs. 1 des Bundesgerichtsgesetzes.
 1
@@ -463,12 +465,12 @@ Bei Entscheiden, die der Beschwerde an das Bundesgericht unterliegen, bestimmt s
 
 f) Rechtsmittelbelehrung
 
+1
 Verfügungen, Entscheide und Zwischenbescheide, welche schriftlich zuzustellen und nicht endgültig sind, müssen mit einer Rechtsmittelbelehrung versehen
 werden, womit auf das zulässige Rechtsmittel, die zuständige kantonale
 Rechtsmittelinstanz und die Rechtsmittelfrist hingewiesen wird.
 2
 Vorbehalten bleiben die durch Bundesrecht vorgeschriebenen Rechtsmittelbelehrungen.
-1
 
 § 33
 
@@ -487,7 +489,6 @@ Sie werden im Dispositiv im kantonalen Amtsblatt veröffentlicht, wenn der
 Aufenthaltsort des Zustellungsempfängers unbekannt oder die Zustellung aus
 andern Gründen nicht möglich ist, oder wenn es sich um Allgemeinverfügungen
 handelt.
-
 2
 
 § 34
@@ -532,7 +533,7 @@ a) die Verwaltungsbeschwerde,
 b) die Verwaltungsgerichtsbeschwerde,
 c) die Revision.
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 9
 
@@ -655,7 +656,7 @@ Wird ein Wahl- oder Abstimmungsergebnis aufgehoben, gelten die Abs. 1 und
 2 nicht.
 1
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 11
 
@@ -759,7 +760,7 @@ Zweckverbände;
 g) Vollstreckungsandrohungen und Vollstreckungsverfügungen, wenn sie selbständig angefochten werden;
 h) letztinstanzliche Entscheide der kantonalkirchlichen Behörden.
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 13
 
@@ -850,13 +851,7 @@ Rechtsverweigerungs- und Rechtsverzögerungsbeschwerden, die das Verwaltungsgeri
 
 f) Neue Tatsachen und Beweismittel
 
-Neue Tatsachen und Beweismittel sind zulässig, soweit der angefochtene
-Entscheid dazu Anlass gibt.
-2
-Steht dem Verwaltungsgericht die Ermessensüberprüfung zu (§ 55 Abs. 2), ist
-§ 48 anwendbar.
-1
-
+Im Verwaltungsgerichtsverfahren können die Parteien neue Tatsachen und Beweismittel geltend machen.
 § 58 30
 
 g) Bindung an Parteianträge
@@ -871,7 +866,7 @@ bb) Ausnahmen
 Legt ein Rechtssatz etwas Abweichendes fest oder steht dem Verwaltungsgericht
 die Ermessensüberprüfung zu, ist § 49 anwendbar.
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 15
 
@@ -932,12 +927,7 @@ a) gegen den Entwurf eines Rechtssetzungserlasses oder gegen die Vorlage von
 Planungsmassnahmen;
 b) gegen einen von der Verwaltungsbehörde zu treffenden Verwaltungsakt;
 c) gegen eine erlassene Verfügung zum Zwecke der Wiederprüfung.
-§ 65
-
-2. Einsprachebefugnis
-
-Zur Einsprache ist befugt, wer ein eigenes, unmittelbares und schützenswertes
-Interesse dartut.
+§ 65 35
 § 66
 
 3. Verfahren
@@ -945,7 +935,7 @@ Interesse dartut.
 Die §§ 9 bis 43 sind sinngemäss anwendbar, soweit der die Einsprache vorsehende Erlass keine abweichende Regelung trifft.
 
 V. Verwaltungsgerichtliche Klage
-§ 67 35
+§ 67 36
 
 1. Gegenstand der Klage
 
@@ -964,18 +954,21 @@ f) öffentlich-rechtliche Streitigkeiten zwischen Gemeinwesen, Anstalten und
 anderen Körperschaften des öffentlichen Rechts;
 g) andere Streitigkeiten, für welche eine besondere Vorschrift die verwaltungsgerichtliche Klage vorsieht.
 2
-In den unter Abs. 1 Buchstaben a bis f erwähnten Streitigkeiten bleiben besondere Vorschriften, welche eine andere Behörde als zuständig bezeichnen,
+In den unter Abs. 1 Bst. a bis f erwähnten Streitigkeiten bleiben besondere
+Vorschriften, welche eine andere Behörde als zuständig bezeichnen, vorbehalten.
+Haftungsklagen gegen den Kanton im Sinne von Art. 46, 454 und 955 ZGB
+sowie Art. 5 SchKG beurteilen die Zivilgerichte.
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 17
 
 234.110
-vorbehalten. Haftungsklagen gegen den Kanton im Sinne von Art. 46 ZGB, 429a
-ZGB und 955 ZGB sowie Art. 5 SchKG beurteilen die Zivilgerichte.
-3
 Widerklagen im Sinne der Schweizerischen Zivilprozessordnung sind zulässig,
 sofern der Gegenstand der Widerklage auch Gegenstand einer verwaltungsgerichtlichen Klage sein könnte.
+
+3
+
 § 68
 
 2. Vorverfahren
@@ -992,31 +985,31 @@ darauf bei der Kostenauflage Rücksicht nehmen.
 3. Anhängigmachung
 
 Die Klage wird durch eine schriftliche Eingabe beim Verwaltungsgericht anhängig gemacht.
-§ 70 36
+§ 70 37
 
 4. Verfahren
 
-1
 Für das Verfahren sind die §§ 9 bis 33 sowie 60 dieses Gesetzes und im Übrigen die Bestimmungen der Schweizerischen Zivilprozessordnung, insbesondere
 jene über die Widerklage, die Rechtshängigkeit der Klage und die Säumnis,
 sinngemäss anwendbar.
 2
 Das Verwaltungsgericht beurteilt die ihm vorgelegten Anträge in tatsächlicher
 und rechtlicher Hinsicht frei.
+1
 
 VI. Kosten
 § 71
 
 1. Erhebung von Kosten
 
+1
 Die Behörden erheben für den Erlass von Verfügungen, Entscheiden und Zwischenbescheiden die in der Gebührenordnung und den dazu gehörenden Tarifen
 vorgesehenen Gebühren und Entschädigungen für Barauslagen.
 2
 Ist das Verfahren nach Bundesrecht oder kantonalem Recht unentgeltlich,
 werden keine Kosten erhoben.
-1
 
-§ 72 37
+§ 72 38
 
 2. Kostenauflage
 
@@ -1026,18 +1019,17 @@ den Erlass verlangt hat.
 Die Kosten für den Erlass eines Entscheides oder Zwischenbescheides werden
 in der Regel der unterliegenden Partei überbunden. Unterliegt sie nur teilweise,
 werden die Kosten auf die Parteien anteilsmässig verteilt.
+3
+Die obsiegende Partei kommt für die Kosten auf, die sie durch ein pflichtwidriges Verhalten im Verfahren verursacht hat.
+4
+Wird ein Verfahren gegenstandslos, so liegt der Entscheid über die Kostenfolge
+im Ermessen der Behörde.
 1
 
 18
 
 234.110
-Die obsiegende Partei kommt für die Kosten auf, die sie durch ein pflichtwidriges Verhalten im Verfahren verursacht hat.
-4
-Wird ein Verfahren gegenstandslos, so liegt der Entscheid über die Kostenfolge
-im Ermessen der Behörde.
-3
-
-§ 73 38
+§ 73 39
 
 3. Kostenvorschuss
 
@@ -1052,7 +1044,7 @@ Kommt die Partei trotz Ansetzung einer angemessenen Nachfrist ihrer Kostenvorsch
 Beweisanträge nicht ein.
 1
 
-§ 74 39
+§ 74 40
 
 4. Parteientschädigung
 
@@ -1065,7 +1057,7 @@ Bezirke, Gemeinden und Körperschaften des kantonalen öffentlichen Rechts
 sich im Verfahren anwaltschaftlich vertreten lassen, findet Abs. 1 Anwendung.
 1
 
-§ 75 40
+§ 75 41
 
 5. Unentgeltliche Rechtspflege
 
@@ -1074,8 +1066,8 @@ befreit sie die Behörde auf Antrag ganz oder teilweise von der Kostentragung un
 der Kostenvorschusspflicht.
 2
 Sie kann der bedürftigen Partei einen berufsmässigen Vertreter im Sinne von
-§ 15 Abs. 3 bzw. 4 beigeben. Die Vertretungskosten trägt das Gemeinwesen,
-soweit sie nicht eine andere Partei tragen muss.
+§ 15 Abs. 3 dieses Gesetzes und § 2 des Kantonalen Anwaltsgesetzes 42 beigeben. Die Vertretungskosten trägt das Gemeinwesen, soweit sie nicht eine andere
+Partei tragen muss.
 3
 Vermag eine Partei, der die unentgeltliche Prozessführung oder Vertretung
 bewilligt wurde, die Kosten und die Entschädigung zu decken, so ist sie zur
@@ -1090,26 +1082,28 @@ VII. Vollstreckung
 
 Verfügungen und Entscheide sind vollstreckbar:
 a) wenn sie nicht mehr durch Einsprache, Verwaltungsbeschwerde oder Verwaltungsgerichtsbeschwerde angefochten werden können.
-
-SRSZ 1.2.2017
-
-19
-
-234.110
 b) wenn diesen Rechtsmitteln keine aufschiebende Wirkung zukommt, oder
 wenn ihnen die aufschiebende Wirkung entzogen wurde.
-§ 77 41
+§ 77 43
 
 2. Zuständigkeit
 
 Die Vollstreckung obliegt der Behörde, welche die Verfügung oder den Entscheid erstinstanzlich getroffen hat.
-2
+
+1
+
+SRSZ 1.2.2018
+
+19
+
+234.110
 Urteile des Verwaltungsgerichtes in Klagefällen werden nach den Vorschriften
 der Schweizerischen Zivilprozessordnung vollstreckt, soweit sich aus der Natur
 der Sache nichts anderes ergibt.
-1
 
-§ 78 42
+2
+
+§ 78 44
 
 3. Vollstreckungsmassnahmen
 
@@ -1133,10 +1127,11 @@ nach Massgabe des öffentlichen Interesses an der Durchsetzung eines Entscheides
 Pflichtigen angedroht und festgesetzt.
 1
 
-§ 79 43
+§ 79 45
 
 4. Verfahren
 
+1
 Vor Anordnung der in § 78 Abs. 1 Buchstaben b, c und d bezeichneten Vollstreckungsmassnahmen wird der Pflichtige unter Ansetzung einer Frist zur Erfüllung aufgefordert, wenn nicht Gefahr in Verzug ist.
 2
 Die Vollstreckungsandrohung kann mit der Verfügung oder selbständig erlassen
@@ -1145,39 +1140,38 @@ werden.
 Die angedrohte Ordnungsbusse für jeden Tag der Nichterfüllung ist periodisch,
 längstens in Zeitabständen von 30 Tagen festzusetzen und einzutreiben. Zeigt
 sich spätestens nach 90 Tagen, dass ein Fortbestand der Ordnungsbussenandrohung den Pflichtigen nicht zur Erfüllung anzuhalten vermag, so sind vollstreckbare Entscheide und Verfügungen mittels Ersatzvornahme oder unmittelbarem Zwang durchzusetzen.
-1
 
-20
-
-234.110
-§ 79a 44
+§ 79a 46
 
 5. Sicherstellung der Vollstreckungskosten
 
 Dem für die Vollstreckung zuständigen Gemeinwesen steht für die Kosten von
 Vollstreckungsmassnahmen an Grundstücken, für die der Grundeigentümer
 haftet, ein gesetzliches Grundpfandrecht gemäss § 77a des Einführungsgesetzes
-zum schweizerischen Zivilgesetzbuch 45 zu.
+zum schweizerischen Zivilgesetzbuch 47 zu.
 
+20
+
+234.110
 VIII. Schlussbestimmungen
 § 80
 
 1. Anwendung des Gesetzes auf bisherige Erlasse
 
-Soweit in früheren Erlassen auf die Vorschriften der Verordnung über das Verfahren in Administrativrechtsstreitigkeiten vom 7. Oktober 1858 46 oder des Gesetzes über die Verwaltungsrechtspflege im Kanton Schwyz vom 18. Juli 1951 47
+Soweit in früheren Erlassen auf die Vorschriften der Verordnung über das Verfahren in Administrativrechtsstreitigkeiten vom 7. Oktober 1858 48 oder des Gesetzes über die Verwaltungsrechtspflege im Kanton Schwyz vom 18. Juli 1951 49
 verwiesen wird, sind die Bestimmungen dieses Gesetzes massgebend.
-§ 81 48
-§ 82 49
+§ 81 50
+§ 82 51
 
 3. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-a) Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre 50
+a) Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre 52
 
 § 14 Abs. 2
 2
 Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Verwaltungsgerichts beziehen, beurteilt das Kantonsgericht.
-b) Steuergesetz vom 9. Februar 2000 51
+b) Steuergesetz vom 9. Februar 2000 53
 
 § 125 Abs. 2 und 3
 2
@@ -1191,25 +1185,23 @@ Das Erlassgesuch muss schriftlich begründet und mit den nötigen Beweismitteln 
 Gegen den Entscheid der kantonalen Steuerverwaltung kann Beschwerde beim
 Regierungsrat gemäss der Verordnung über die Verwaltungsrechtspflege erhoben
 werden.
-
-SRSZ 1.2.2017
-
-21
-
-234.110
-
+4
 Die Einreichung eines Steuererlassgesuches hemmt den Bezug nicht.
+5
 Bei offensichtlich unbegründeten Gesuchen können Verfahrenskosten erhoben
 werden.
-4
-5
-
-c) Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977 52
+c) Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977 54
 
 § 20 Abs. 2
 2
 Gegen Entscheide über Steuererlassgesuche kann Beschwerde beim Regierungsrat gemäss der Verordnung über die Verwaltungsrechtspflege erhoben werden.
-d) Gerichtsordnung vom 10. Mai 1974 53
+
+SRSZ 1.2.2018
+
+21
+
+234.110
+d) Gerichtsordnung vom 10. Mai 1974 55
 
 § 124 Abs. 1
 1
@@ -1218,37 +1210,33 @@ die Bestimmungsstelle gelangen oder für sie der Schweizerischen Post übergeben
 Bestimmungsstelle der Schweizerischen Post übergeben oder einem Post- oder
 Bankkonto in der Schweiz belastet worden sein.
 e) Verordnung über die Landumlegung und die Grenzbereinigung vom
-30. November 1989 54
+30. November 1989 56
 
 § 25 Abs. 2
 2
 Seine Verfügung kann mit Beschwerde beim Regierungsrat angefochten werden.
 f) Kantonale Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche
-Stoffe vom 9. Dezember 1981 55
+Stoffe vom 9. Dezember 1981 57
 
 § 8 Abs. 1
 1
 Verfügungen über Spreng- und andere Verwendungsausweise unterliegen der
 Beschwerde an das zuständige Bundesamt.
-g) Gesetz über das Halten von Hunden vom 23. Juni 1983 56
+g) Gesetz über das Halten von Hunden vom 23. Juni 1983 58
 
 § 11 Abs. 3
 3
 Wer ein Interesse dartut, kann dagegen innert 20 Tagen seit der Veröffentlichung Einsprache an den Gemeinderat und gegen dessen Entscheid Beschwerde
 an den Regierungsrat erheben.
-
-22
-
-234.110
 h) Kantonale Verordnung zum Bundesgesetz über den Umweltschutz vom
-24. Mai 2000 57
+24. Mai 2000 59
 
 § 35 Abs. 3 Satz 2
 wird aufgehoben.
 i)
 
 Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom
-19. April 2000 58
+19. April 2000 60
 
 § 46 Abs. 3 Satz 2
 wird aufgehoben.
@@ -1257,21 +1245,25 @@ wird aufgehoben.
 4. Übergangsbestimmungen
 
 Verfahren, die im Zeitpunkt des Inkrafttretens dieses Erlasses bei einer Behörde, welche aufgehoben und durch das Verwaltungsgericht ersetzt wird, anhängig
+
+1
+
+22
+
+234.110
 sind, bringt das Verwaltungsgericht nach den Vorschriften dieses Erlasses zum
 Abschluss.
 2
 Im Übrigen werden die Verfahren nach bisherigem Recht beendigt. Für Verfügungen und Entscheide, welche nach Inkrafttreten dieses Erlasses eröffnet
 werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der
 Rechtsmittelinstanz nach neuem Recht.
-1
-
 § 84
 
 5. Genehmigung durch Bundesbehörden
 
 Der Regierungsrat holt die vom Bundesrecht vorgeschriebenen Genehmigungen
 dieses Gesetzes durch die Bundesbehörden ein.
-§ 85 59
+§ 85 61
 
 6. Referendum, Publikation, Inkrafttreten
 
@@ -1280,24 +1272,18 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 60
+des Inkrafttretens. 62
 1
 
 Übergangsbestimmung zur Änderung vom 17. März 1988
-1
 Die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren sind
 nach den Vorschriften der bisherigen Verordnung über die Verwaltungsrechtspflege zu Ende zu führen.
 2
 Personen, die seit mindestens fünf Jahren vor der Revision dieses Erlasses
 selbständig und gewerbsmässig als Steuerberater im Kanton Schwyz tätig sind,
-
-SRSZ 1.2.2017
-
-23
-
-234.110
 werden auch weiterhin zur berufsmässigen Vertretung in Sozialversicherungsund Steuersachen zugelassen, sofern sie sich über einen untadeligen Leumund
 ausweisen können und innert Jahresfrist beim Verwaltungsgericht ein Registrierungsgesuch stellen.
+1
 
 Übergangsbestimmung zur Änderung vom 14. Dezember 1995
 Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden
@@ -1313,7 +1299,13 @@ Verordnung eröffnet werden, bestimmen sich die Weiterziehbarkeit und das
 Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 1
 
+SRSZ 1.2.2018
+
+23
+
+234.110
 1
+
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 16-455 mit Änderungen vom 4. Dezember 1975 (GS 16-727), vom 14. Mai 1987 (GS 17-704),
 vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezember 1995
@@ -1321,42 +1313,54 @@ vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezembe
 1999 (GS 19-382), vom 22. März 2000 (GS 19-567), vom 29. Mai 2002 (AnwV; Abl 2002 923),
 vom 24. Oktober 2007 (GS 21-148), vom 18. November 2009 (Justizverordnung, GS 22-82v),
 vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai
-2014 (Pensionskassengesetz, GS 24-7c) und vom 25. März 2015 (WAG, GS 24-29a).
+2014 (Pensionskassengesetz, GS 24-7c), vom 25. März 2015 (WAG, GS 24-29a) und vom 25.
+Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der
+Strafverfolgungsbehörden, GS 25-9j).
 2
 Abs. 1 Ingress in der Verfassung vom 17. März 1988.
 3
+
 Bst. a in der Fassung vom 14. Dezember 1995, Bst. b in der Fassung vom und Bst. c aufgehoben am 24. Oktober 2007.
 4
 Fassung vom 18. November 2009.
 5
 
 Abs. 2 (neu) in der Fassung vom 17. März 1988; der bisherige Abs. 2 wird zu Abs. 3.
+
+6
+
 Fassung vom 18. November 2009.
-7
 Abs. 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 29. Mai 2002.
+
+7
 8
+
 Neu eingefügt am 14. Dezember 1995.
+
 9
+
 Abs. 2 neu eingefügt am 18. November 2009; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
+
 10
+
 Abs. 3 in der Fassung gemäss § 241 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16601) und Abs. 2 in der Fassung vom 17. März 1988.
 11
 Abs. 3 in der Fassung vom 18. November 2009.
 12
+
 Abs. 4 in der Fassung vom 17. Dezember 2013.
+
 13
+
 Ingress und Bst. c in der Fassung vom 17. März 1988.
+
 14
-Abs. 1 Bst. b in der Fassung vom 14. Dezember 1995 und Abs. 3 neu eingefügt am 24. Oktober 2007.
-6
 
-24
-
-234.110
+Abs. 1 Bst. b in der Fassung vom 14. Dezember 1995 und Abs. 3 neu eingefügt am 24. Oktober 2007; Abs. 2 in der Fassung vom 25. Oktober 2017.
 15
+Neu eingefügt am 24. Oktober 2007.
 16
 
-Neu eingefügt am 24. Oktober 2007.
 Neu eingefügt am 24. Oktober 2007.
 
 17
@@ -1373,6 +1377,7 @@ Abs. 2 in der Fassung vom 17. März 1988; Abs. 3 und 4 (neu) in der Fassung vom 
 20
 Abs. 2 und 3 (neu) in der Fassung vom 14. Mai 1987. Vergleiche auch Abl 1988 324.
 21
+
 Abs. 1 in der Fassung vom 17. März 1988; Abs. 2 aufgehoben am 25. März 2015, bisheriger
 Abs. 3 wird zu Abs. 2.
 22
@@ -1381,12 +1386,15 @@ Bst. c, f und g (neu) in der Fassung vom 14. Dezember 1995; Bst. h neu eingefüg
 23
 Abs. 1 und 2 (neu) in der Fassung vom 17. März 1988.
 24
+
 Überschrift und Abs. 1 Bst. b in der Fassung vom sowie Abs. 2 und 3 neu eingefügt am 24.
 Oktober 2007.
 25
 Aufgehoben am 24. Oktober 2007.
 26
+
 Aufgehoben am 24. Oktober 2007.
+
 27
 
 Abs. 2 Bst. b in der Fassung vom 17. März 1988 und Bst. d neu eingefügt am 8. Mai 1996
@@ -1395,95 +1403,141 @@ sowie Abs. 4 neu eingefügt am 26. Juni 1997.
 Abs. 1 in der Fassung vom 17. März 1988; Abs. 2 in der Fassung vom 27. Januar 1993; Abs. 2
 Bst. a und b in der Fassung vom 25. März 2015.
 29
-Fassung vom 4. Dezember 1975.
+Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 25. Oktober 2017.
 30
+
 Fassung vom 4. Dezember 1975.
+
 31
 
 Fassung vom 4. Dezember 1975.
-Fassung vom 14. Dezember 1995.
-33
-Neu eingefügt am 17. März 1988.
-34
-Fassung vom 18. November 2009.
+
 32
+
+Fassung vom 14. Dezember 1995.
+
+24
+
+234.110
+33
+
+Neu eingefügt am 17. März 1988.
+
+34
+
+Fassung vom 18. November 2009.
 
 35
 
-Abs. 2 und 3 in der Fassung vom 18. November 2009; Abs. 1 Bst. d in der Fassung vom 21.
-Mai 2014.
+Aufgehoben am 25. Oktober 2017.
+
 36
+
+Abs. 3 in der Fassung vom 18. November 2009; Abs. 1 Bst. d in der Fassung vom 21. Mai
+2014; Abs. 2 in der Fassung vom 25. Oktober 2017.
+37
 Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 neu eingefügt am 24. Oktober
 2007.
-37
-Abs. 4 neu eingefügt am 17. März 1988.
 38
-Abs. 3 in der Fassung vom 17. März 1988.
+Abs. 4 neu eingefügt am 17. März 1988.
 39
 
-Fassung vom 17. März 1988.
-Fassung vom 17. März 1988.
-41
-Abs. 2 in der Fassung vom 18. November 2009.
-42
-Abs. 1 Bst. c und d (neu) und Abs. 3 in der Fassung vom 14. Dezember 1995; Abs. 5 neu
-eingefügt am 14. Dezember 1995.
-43
-Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 14. Dezember 1995.
-44
-Neu eingefügt am 14. Dezember 1995.
-45
-SRSZ 210.100.
-46
-RGS I 142, GS 1-395, 8-457, 9-453.
-47
-GS 13-422, 15-737.
-48
-Aufgehoben am 17. März 1988.
-49
-Fassung vom 24. Oktober 2008.
-50
-SRSZ 140.100; GS 15-733.
-51
-SRSZ 172.200; GS 19-492.
-52
-SRSZ 172.500; GS 16-863.
-53
-SRSZ 231.110; GS 16-427.
+Abs. 3 in der Fassung vom 17. März 1988.
+
 40
 
-SRSZ 1.2.2017
+Fassung vom 17. März 1988.
 
-25
+41
 
-234.110
+Abs. 1 und 3 in der Fassung vom 17. März 1988; Abs. 2 in der Fassung vom 25. Oktober
+2017.
+42
+SRSZ 280.110.
+43
+
+Abs. 2 in der Fassung vom 18. November 2009.
+
+44
+
+Abs. 1 Bst. c und d (neu) und Abs. 3 in der Fassung vom 14. Dezember 1995; Abs. 5 neu
+eingefügt am 14. Dezember 1995.
+45
+Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 14. Dezember 1995.
+46
+
+Neu eingefügt am 14. Dezember 1995.
+
+47
+
+SRSZ 210.100.
+
+48
+
+RGS I 142, GS 1-395, 8-457, 9-453.
+
+49
+
+GS 13-422, 15-737.
+
+50
+
+Aufgehoben am 17. März 1988.
+
+51
+
+Fassung vom 24. Oktober 2008.
+
+52
+
+SRSZ 140.100; GS 15-733.
+
+53
+
+SRSZ 172.200; GS 19-492.
+
 54
+
+SRSZ 172.500; GS 16-863.
+
 55
 
+SRSZ 231.110; GS 16-427.
 SRSZ 400.210; GS 17-861.
-SRSZ 541.320; GS 17-326.
 
 56
-
-SRSZ 546.100; GS 17-445.
-
 57
 
-SRSZ 711.110; GS 19-603.
+SRSZ 541.320; GS 17-326.
 
 58
 
-SRSZ 712.110; GS 19-580.
-Fassung vom 17. Dezember 2013.
+SRSZ 546.100; GS 17-445.
+
+59
+
+SRSZ 711.110; GS 19-603.
+
 60
+
+SRSZ 712.110; GS 19-580.
+
+61
+
+Fassung vom 17. Dezember 2013.
+
+62
+
 Am 1. Januar 1975 in Kraft getreten; Änderungen vom 14. Mai 1987 am 1. September 1988
 (Abl 1988 673), vom 17. März 1988 am 1. Februar 1989 (GS 17-777), vom 14. Dezember 1995
 am 1. Januar 1997 (Abl 1996 899), vom 8. Mai 1996 am 1. Juli 1996 (Abl 1996 900), vom 26.
 Juni 1997 am 1. Januar 1999 (Abl 1998 1774), vom 10. Februar 1999 am 1. Juli 2000 (Abl
 2000 845), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 29. Mai 2002 am 1. September 2002 (GS 20-224), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18.
 November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar
-2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) und vom 25.
-März 2015 am 1. Januar 2017 (Abl 2016 2674) in Kraft getreten.
-59
+2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906), vom 25. März
+2015 am 1. Januar 2017 (Abl 2016 2674) und vom 25. Oktober 2017 am 1. Februar 2018 in
+Kraft getreten.
 
-26
+SRSZ 1.2.2018
+
+25
