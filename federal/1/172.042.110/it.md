@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20170701-it-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20180201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti in materia di stato civile
 172.042.110
 
 (OESC)
-del 27 ottobre 1999 (Stato 1° luglio 2017)
+del 27 ottobre 1999 (Stato 1° febbraio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 4 del Codice civile1 (CC);2
@@ -215,16 +215,17 @@ le spese per l’acquisizione delle informazioni e dei documenti necessari;
 e.11 le spese per l’uso del locale dove celebrare il matrimonio o costituire
 l’unione domestica registrata, se non si tratta del locale ufficiale dello stato
 civile (art. 1a cpv. 4 OSC12);
-f.13 le spese per la cartellina degli atti di stato civile.
-2 Le autorità e le istituzioni esentate dal pagamento degli emolumenti secondo l’articolo 3 pagano i disborsi. Sono fatti salvi gli importi minimi e le spese di cui al capoverso 1 lettera a causate da una comunicazione diretta tra il fornitore e il beneficiario
-della prestazione.
-
+f.13 le spese per la cartellina degli atti di stato civile;
+g.14 gli emolumenti per il rilascio della conferma di ammissione secondo l’articolo 21 capoverso 1 dell’ordinanza del 8 dicembre 201715 sulla realizzazione
+di atti pubblici e autenticazioni in forma elettronica.
 8
 9
 10
 11
 12
 13
+14
+15
 
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
@@ -237,6 +238,9 @@ Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 RS 211.112.2
 Introdotta dal n. I dell’O del 28 apr. 2004 (RU 2004 2903). Nuovo testo giusta il n. I
 dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
+Introdotta dal n. II 1 dell’all. all’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e
+autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+RS 211.435.1
 
 3
 
@@ -244,11 +248,13 @@ dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
 
 Consiglio federale e Amministrazione federale
 
-3 I disborsi dovuti all’applicazione della legge federale del 13 dicembre 200214
+2 Le autorità e le istituzioni esentate dal pagamento degli emolumenti secondo l’articolo 3 pagano i disborsi. Sono fatti salvi gli importi minimi e le spese di cui al capoverso 1 lettera a causate da una comunicazione diretta tra il fornitore e il beneficiario
+della prestazione.
+3 I disborsi dovuti all’applicazione della legge federale del 13 dicembre 200216
 sull’eliminazione di svantaggi nei confronti dei disabili sono a carico dell’ufficio
-dello stato civile.15
+dello stato civile.17
 
-Art. 816
+Art. 818
 Art. 9
 
 Anticipo e fattura intermedia
@@ -262,11 +268,11 @@ Decisione sull’emolumento e rimedi giuridici
 1 L’emolumento è deciso non appena la prestazione è stata fornita.
 2 La decisione può essere impugnata presso l’unità amministrativa superiore. Sono
 
-applicabili gli articoli 89 e 90 OSC17.18
+applicabili gli articoli 89 e 90 OSC19.20
 3 Le decisioni relative agli emolumenti riscossi per il rilascio di informazioni sul
 
 registro dei donatori di sperma sono impugnabili conformemente alla legge del
-18 dicembre 199819 sulla medicina della procreazione.20
+18 dicembre 199821 sulla medicina della procreazione.22
 Art. 11
 
 Termine di pagamento
@@ -283,18 +289,14 @@ sente o le circostanze lo giustificano.
 2 All’estero gli emolumenti devono essere pagati nella moneta locale. Il corso del
 
 cambio è fissato dalle rappresentanze in base alle istruzioni del Dipartimento federale degli affari esteri.
-3 Gli emolumenti riscossi per i solleciti sono retti dal diritto cantonale, sempre che
 
-non riguardino un’autorità federale.21
-
-14
-15
 16
 17
 18
 19
 20
 21
+22
 
 4
 
@@ -307,13 +309,15 @@ Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 RS 810.11
 Introdotto dall’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreazione, in vigore
 dal 1° gen. 2001 (RU 2000 3068).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
 
 Emolumenti in materia di stato civile. O
 
-Art. 1322
-
 172.042.110
+
+3 Gli emolumenti riscossi per i solleciti sono retti dal diritto cantonale, sempre che
+
+non riguardino un’autorità federale.23
+Art. 1324
 
 Condono o riduzione di emolumenti e disborsi
 
@@ -329,7 +333,7 @@ b.
 allorché la prestazione risponde a un interesse pubblico o a uno scopo
 d’utilità pubblica;
 
-c.23 per informazioni semplici e disbrighi di lieve entità.
+c.25 per informazioni semplici e disbrighi di lieve entità.
 2 Se non possono essere addebitati alla persona tenuta a versare un emolumento in
 
 virtù dell’articolo 2 capoverso 1 o se non possono essere riscossi, i disborsi connessi
@@ -344,7 +348,7 @@ Art. 14
 Esecuzione forzata
 
 Le decisioni sugli emolumenti sono assimilate in tutta la Svizzera alle sentenze ai
-sensi dell’articolo 80 della legge federale dell’11 aprile 188924 sull’esecuzione e sul
+sensi dell’articolo 80 della legge federale dell’11 aprile 188926 sull’esecuzione e sul
 fallimento.
 Art. 15
 
@@ -366,11 +370,12 @@ generale dei prezzi, di norma ogni quattro anni per l’inizio dell’anno civil
 allorché l’indice svizzero dei prezzi al consumo è variato di oltre il 5 per cento
 rispetto all’ultima indicizzazione.
 3 Gli emolumenti sono arrotondati ai 5 franchi superiori o inferiori.
-
-22
 23
 24
+25
+26
 
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
 Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017
@@ -386,29 +391,28 @@ Consiglio federale e Amministrazione federale
 
 Modifica del diritto vigente
 
-…25
+…27
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-25
+27
 
 6
 
 Le mod. possono essere consultate alla RU 1999 3480.
 
-172.042.110
-
 Emolumenti in materia di stato civile. O
 
-Allegato 126
+172.042.110
+Allegato 128
 (art. 4 lett. a)
 
 Prestazioni degli uffici dello stato civile
 Il trasferimento dei dati personali dal registro delle famiglie al registro dello stato
-civile (art. 93 OSC27) e il rilevamento obbligatorio di dati (art. 7 e 8 OSC) e di
+civile (art. 93 OSC29) e il rilevamento obbligatorio di dati (art. 7 e 8 OSC) e di
 persone (art. 15a cpv. 1 e 2 OSC) nel registro dello stato civile non sono soggetti a
 emolumenti.
 Fr.
@@ -423,6 +427,7 @@ vigilanza
 1.
 
 Allestimento di documenti sulla base del registro dello stato civile
+secondo gli articoli 47–47b OSC
 
 1.1
 
@@ -432,10 +437,14 @@ persona, salvo i documenti di cui ai numeri 1.2 e 1.3
 
 30
 
+1.2
+
 Certificato di famiglia o certificato di unione domestica, rilascio del
 primo esemplare o sostituzione senza procedura di documentazione
 
 40
+
+1.3
 
 Certificato relativo allo stato di famiglia registrato
 – Emolumento di base, comprendente anche la registrazione dei dati
@@ -445,13 +454,10 @@ concernenti il titolare e i suoi genitori
 40
 10
 
-1.2
-1.3
-
 2.
 
 Allestimento di documenti sulla base dei registri dello stato civile
-cartacei
+cartacei secondo l’articolo 47–47b OSC
 
 2.1
 
@@ -461,8 +467,6 @@ persona, salvo i documenti di cui ai numeri 2.2 e 2.3
 
 30
 
-2.2
-
 Atto di famiglia
 – Emolumento di base comprendente anche la registrazione dei dati
 concernenti il titolare e i suoi genitori
@@ -471,23 +475,23 @@ concernenti il titolare e i suoi genitori
 40
 10
 
-Allestimento di una copia o di una fotocopia compresa
-l’autenticazione (art. 47 cpv. 2 lett. b OSC):
-– di un foglio nel registro delle famiglie, se non va allestito un atto
-di famiglia
-
-50
+2.2
 
 2.3
 
-26
+Allestimento di una copia o di una fotocopia compresa
+l’autenticazione (art. 47 cpv. 2 lett. b OSC):
 
-27
+28
 
 Nuovo testo giusta il n. II dell’O del 4 giu. 2010 (RU 2010 3037). Aggiornato dal n. II
-dell’O del 7 nov. 2012 (RU 2012 6451), dal n. I dell’O del 14 mag. 2014 (RU 2014 1325)
-e dal n. II dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3919 5109).
+dell’O del 7 nov. 2012 (RU 2012 6451), dal n. I dell’O del 14 mag. 2014 (RU 2014
+1325), dal n. II dell’O del 26 ott. 2016 (RU 2016 3919 5109) e dal n. II 1 dell’all. all’O
+dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in
+vigore dal 1° feb. 2018 (RU 2018 89).
 RS 211.112.2
+
+29
 
 7
 
@@ -499,10 +503,14 @@ Fr.
 
 –
 –
+–
 
+di un foglio nel registro delle famiglie, se non va allestito un atto
+di famiglia
 di un’iscrizione nel registro delle nascite, delle morti o dei matrimoni, se non va allestito un atto di nascita, di morte o di matrimonio
 di un’iscrizione nel registro delle legittimazioni o dei riconoscimenti
 
+50
 40
 30
 
@@ -524,17 +532,19 @@ da parte degli interessati (art. 92b cpv. 4 OSC), per mezz’ora
 
 75
 
-Copia o fotocopia di un documento giustificativo archiviato:
-– per pagina
-– autenticazione (art. 47 cpv. 2 lett. c OSC)
-
-2
-30
-
 3.2
 3.3
 
 II.
+
+Allestimento di una copia o trascrizione di un documento giustificativo
+archiviato:
+– per pagina
+– autenticazione (art. 18a cpv. 2 in combinato disposto con l’art. 47
+cpv. 2 lett. c OSC)
+
+2
+30
 
 Ricevimento di dichiarazioni
 L’emolumento comprende la consulenza e le informazioni concernenti
@@ -574,19 +584,10 @@ Dichiarazione concernente il cognome prima della registrazione
 dell’unione domestica (art. 12a OSC), fatta al di fuori della procedura
 preliminare:
 – se la dichiarazione è fatta congiuntamente
-– se la dichiarazione è fatta singolarmente, per dichiarante
-
-75
-60
-
-Dichiarazione concernente il cognome dopo lo scioglimento
-dell’unione domestica registrata (art. 13a OSC)
 
 75
 
 4.2
-
-4.5
 
 8
 
@@ -595,6 +596,17 @@ Emolumenti in materia di stato civile. O
 172.042.110
 
 Fr.
+
+– se la dichiarazione è fatta singolarmente, per dichiarante
+
+60
+
+4.5
+
+Dichiarazione concernente il cognome dopo lo scioglimento
+dell’unione domestica registrata (art. 13a OSC)
+
+75
 
 4.6
 
@@ -637,13 +649,15 @@ Per la consulenza è competente l’autorità di protezione dei minori
 (art. 298a cpv. 3 CC)
 6.
 
+7.
+
+8.
+
 Dichiarazione concernente l’adempimento delle condizioni per la
 celebrazione del matrimonio (art. 98 cpv. 3 CC) resa presso un ufficio
 dello stato civile chiamato a collaborare (art. 69 cpv. 1 OSC)
 
 75
-
-7.
 
 Dichiarazione concernente l’adempimento delle condizioni per la
 costituzione di un’unione domestica registrata (art. 5 cpv. 3 LUD),
@@ -651,8 +665,6 @@ fatta presso un ufficio dello stato civile chiamato a collaborare (art.
 75h cpv. 1 OSC)
 
 75
-
-8.
 
 Dichiarazione concernente i dati non controversi sullo stato civile (art.
 41 CC; art. 17 cpv. 1 OSC), per mezz’ora
@@ -677,10 +689,8 @@ oppure 14 cpv. 1 OSC), nonché comunicazione concernente la
 chiusura della procedura (art. 67 cpv. 2 OSC):
 – se l’ufficio dello stato civile a cui è stata presentata la domanda, riceve ambedue le dichiarazioni concernenti l’adempimento delle
 condizioni
-– se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 69 cpv. 1 o 2 OSC)
 
 150
-125
 
 9
 
@@ -691,9 +701,11 @@ Consiglio federale e Amministrazione federale
 Fr.
 
 –
+–
 
 9.2
 
+se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 69 cpv. 1 o 2 OSC)
 se ambedue le dichiarazioni concernenti l’adempimento delle condizioni sono presentate assieme ad una domanda scritta (art. 69
 cpv. 2 OSC)
 
@@ -709,6 +721,7 @@ riceve ambedue le dichiarazioni concernenti l’adempimento delle
 condizioni
 – se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 75h cpv. 1 o 2 OSC)
 
+125
 100
 
 150
@@ -762,13 +775,9 @@ registrata (art. 70 cpv. 1 e art. 75i cpv. 1 OSC):
 – supplemento per l’esecuzione basato sull’autorizzazione
 dell’ufficio dello stato civile che ha eseguito la procedura preparatoria (art. 70 cpv. 3 OSC) oppure la procedura preliminare (art. 75i
 cpv. 3 OSC)
-– supplemento per l’esecuzione in una lingua diversa dalla lingua
-ufficiale del circondario dello stato civile senza ricorrere a un
-interprete (art. 3 cpv. 1 OSC)
 
 75
 
-50
 50
 
 Emolumenti in materia di stato civile. O
@@ -779,7 +788,11 @@ Fr.
 
 –
 –
+–
 
+supplemento per l’esecuzione in una lingua diversa dalla lingua
+ufficiale del circondario dello stato civile senza ricorrere a un
+interprete (art. 3 cpv. 1 OSC)
 supplemento in caso di celebrazione del matrimonio o di costituzione dell’unione domestica registrata in un locale diverso da
 quello ufficiale
 supplemento in caso di assenza dei testimoni scelti dai fidanzati,
@@ -798,6 +811,7 @@ del giudice, se dovuti a colpa dell’interessato, per mezz’ora
 
 50
 50
+50
 
 75
 
@@ -812,14 +826,10 @@ emolumento, per mezz’ora
 
 50
 
-14.
-
 Esame di casi in cui il cognome è o potrebbe essere retto dal diritto
 estero, per mezz’ora e per dossier
 
 75
-
-15.
 
 Esame di documenti esteri, se l’onere di lavoro è superiore a un quarto
 d’ora, per mezz’ora e per dossier
@@ -839,10 +849,14 @@ della Svizzera (art. 3 cpv. 4 OSC)
 
 20
 
+18.
+
 Messa a disposizione di un’interprete comprese le istruzioni e il
 conferimento del mandato
 
 20
+
+19.
 
 Audizione di una persona o della coppia al fine di accertare fatti che
 indicano che l’interessato manifestamente non intende costituire
@@ -852,40 +866,31 @@ diritto, per mezz’ora
 
 75
 
+20.
+
 Trasmissione di una copia per fax o per e-mail, oltre all’emolumento e
 ai disborsi per l’allestimento e per la trasmissione del documento
 
 20
 
-Allestimento di una copia di un documento su richiesta:
-– per pagina
-– autenticazione (art. 18a cpv. 2 OSC)
+14.
+15.
 
-2
-30
-
-18.
-19.
-
-20.
 21.
 
 22.
 
+Allestimento di una copia o trascrizione di un documento su
+richiesta:
+– per pagina
+– autenticazione (art. 18a cpv. 2 in combinato disposto con
+l’art. 47 cpv. 2 lett. c OSC)
+
+2
+30
+
 Allestimento di una copia di un documento di identità ad uso amministrativo (p.es. passaporto, carta d’identità, libretto per stranieri)
 gratuito
-
-23.
-
-Mandato precauzionale (art. 23a OSC):
-– Iscrizione della costituzione di un mandato precauzionale e del
-luogo in cui lo stesso è depositato
-– modifica dell’iscrizione
-– cancellazione dell’iscrizione
-
-75
-75
-75
 11
 
 172.042.110
@@ -894,8 +899,15 @@ Consiglio federale e Amministrazione federale
 
 Fr.
 
+23.
+
 VI.
 
+Mandato precauzionale (art. 23a OSC):
+– Iscrizione della costituzione di un mandato precauzionale e del
+luogo in cui lo stesso è depositato
+– modifica dell’iscrizione
+– cancellazione dell’iscrizione
 Prestazioni fornite in base a una delega di competenza
 dell’autorità cantonale di vigilanza in materia di stato civile
 Gli emolumenti riscossi per le prestazioni fornite in base a una delega
@@ -904,17 +916,21 @@ civile sono retti dall’allegato 2
 
 12
 
+75
+75
+75
+
 Emolumenti in materia di stato civile. O
 
 172.042.110
-Allegato 228
+Allegato 230
 (art. 4 lett. b)
 
 Prestazioni delle autorità cantonali di vigilanza in materia di
 stato civile
 Il riconoscimento di una decisione o un atto estero concernenti lo stato civile in
-virtù dell’articolo 32 capoverso 1 della legge federale del 18 dicembre 198729 sul
-diritto internazionale privato (LDIP)(art. 45 cpv. 2 n. 4 CC; art. 23 cpv. 1–2 OSC30)
+virtù dell’articolo 32 capoverso 1 della legge federale del 18 dicembre 198731 sul
+diritto internazionale privato (LDIP)(art. 45 cpv. 2 n. 4 CC; art. 23 cpv. 1–2 OSC32)
 e l’ammissione del ricorso interposto contro la decisione di un ufficiale dello stato
 civile (art. 90 cpv. 1 OSC) non sono soggetti a emolumenti.
 Fr.
@@ -986,9 +1002,9 @@ III. Prestazioni fornite in rappresentanza dell’ufficio dello stato civile
 Gli emolumenti riscossi per le prestazioni fornite in rappresentanza di
 un ufficio di stato civile sono retti dall’allegato 1.
 
-28
-29
 30
+31
+32
 
 Nuovo testo giusta il n. II dell’O del 4 giu. 2010 (RU 2010 3037). Aggiornato dal n. II
 dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3919 5109).
@@ -1001,7 +1017,7 @@ RS 211.112.2
 
 Consiglio federale e Amministrazione federale
 
-Allegato 331
+Allegato 333
 (art. 4 lett. c)
 
 Prestazioni delle rappresentanze svizzere all’estero
@@ -1044,7 +1060,7 @@ II.
 
 Ricevimento di dichiarazioni
 L’emolumento comprende la consulenza e le informazioni concernenti
-le condizioni e gli effetti giuridici (art. 5 cpv. 1 lett. a OSC32)
+le condizioni e gli effetti giuridici (art. 5 cpv. 1 lett. a OSC34)
 
 3.
 
@@ -1070,8 +1086,8 @@ matrimonio (art. 13 OSC)
 
 3.2
 
-31
-32
+33
+34
 
 14
 
@@ -1235,7 +1251,7 @@ genitori biologici (art. 268c CC) nonché cooperazione negli accertamenti necess
 Emolumenti in materia di stato civile. O
 
 172.042.110
-Allegato 433
+Allegato 435
 (art. 4 lett. d)
 
 Prestazioni dell’Ufficio federale dello stato civile
@@ -1299,7 +1315,7 @@ Disbrigo della domanda d’informazioni
 4.1
 
 Informazioni sulle generalità del donatore di sperma conformemente
-all’articolo 27 della legge federale del 18 dicembre 199834 concernente
+all’articolo 27 della legge federale del 18 dicembre 199836 concernente
 la procreazione con assistenza medica, per mezz’ora
 
 75
@@ -1313,11 +1329,11 @@ all’articolo. 268c CC, per mezz’ora
 
 5.
 
-Preparazione di fotocopie:
+Allestimento di una copia o trascrizione di un documento su richiesta:
 – per pagina
-– autenticazione
+– autenticazione (art. 18a cpv. 2 in combinato disposto con l’art. 47
+cpv. 2 lett. c OSC)
 
-2
 30
 
 Recupero di emolumenti non pagati
@@ -1328,13 +1344,17 @@ Diffida scritta all’assoggettato alla scadenza del termine di pagamento
 
 6.
 
-33
-34
+35
+
+36
 
 100
 
-Nuovo testo giusta il n. II dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3037).
+2
+
+Nuovo testo giusta il n. II dell’O del 4 giu. 2010 (RU 2010 3037). Aggiornato dal n. II 1
+dell’all. all’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma
+elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
 RS 810.11
 
 17

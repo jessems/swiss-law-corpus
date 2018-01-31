@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20170701-fr-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20180201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les émoluments en matière d’état civil
 172.042.110
 
 (OEEC)
-du 27 octobre 1999 (Etat le 1er juillet 2017)
+du 27 octobre 1999 (Etat le 1er février 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 4 du code civil (CC)1,2
@@ -167,11 +167,11 @@ Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2
 
 Emoluments en matière d’état civil. O
 
+Art. 68
+
 172.042.110
 
 Supplément
-
-Art. 68
 
 1 L’émolument est majoré:
 
@@ -217,19 +217,19 @@ e.11
 les frais d’utilisation d’un autre local que la salle officielle pour la célébration du mariage ou la conclusion d’un partenariat enregistré (art. 1a, al. 4,
 OEC12);
 
-f.13 le coût de l’étui de documents d’état civil.
-2 Les autorités
-
-et les institutions exemptées du paiement des émoluments selon
-l’art. 3 paient les débours. Font exception les sommes minimes et les frais énumérés
-à l’al. 1, let. a, lorsqu’ils sont causés par une communication directe entre fournisseur et bénéficiaire de la prestation.
-
+f.13 le coût de l’étui de documents d’état civil;
+g.14 les émoluments perçus pour la délivrance de la confirmation d’admission au
+sens de l’art. 21, al. 1, de l’ordonnance du 8 décembre 2017 sur
+l’établissement d’actes authentiques électroniques et les légalisations électroniques15.
 8
 9
 10
 11
 12
 13
+14
+
+15
 
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037).
@@ -242,6 +242,10 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 RS 211.112.2
 Introduite par le ch. I de l’O du 28 avr. 2004 (RO 2004 2903). Nouvelle teneur selon le
 ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037).
+Introduite par le ch. II 1 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes
+authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
+RS 211.435.1
 
 3
 
@@ -249,10 +253,13 @@ ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037
 
 Conseil fédéral et administration fédérale
 
+2 Les autorités et les institutions exemptées du paiement des émoluments selon
+l’art. 3 paient les débours. Font exception les sommes minimes et les frais énumérés
+à l’al. 1, let. a, lorsqu’ils sont causés par une communication directe entre fournisseur et bénéficiaire de la prestation.
 3 Les débours découlant de l’application de la loi fédérale du 13 décembre 2002 sur
 
-l’égalité pour les handicapés14 sont supportés par l’office de l’état civil.15
-Art. 816
+l’égalité pour les handicapés16 sont supportés par l’office de l’état civil.17
+Art. 818
 Art. 9
 
 Avance et facture intermédiaire
@@ -266,11 +273,11 @@ Décision d’émolument et voies de droit
 1 L’émolument est fixé sitôt la prestation fournie.
 2 Cette décision peut être déférée à l’unité administrative supérieure. Les art. 89 et
 
-90 OEC17 sont applicables.18
+90 OEC19 sont applicables.20
 3 Les décisions relatives aux émoluments perçus pour la communication des données
 
 contenues dans le registre des donneurs de sperme peuvent faire l’objet d’un recours
-conformément à la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée19.20
+conformément à la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée21.22
 Art. 11
 
 Délai de paiement
@@ -288,18 +295,14 @@ consent ou que les circonstances le justifient.
 
 change est fixé par les représentations selon les instructions du Département fédéral
 des affaires étrangères.
-3 Les émoluments perçus pour les rappels sont régis par le droit cantonal, sauf s’ils
 
-relèvent d’une autorité fédérale.21
-
-14
-15
 16
 17
 18
 19
 20
 21
+22
 
 4
 
@@ -313,14 +316,15 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 RS 810.11
 Introduit par l’art. 27 de l’O du 4 déc. 2000 sur la procréation médicalement assistée
 (RO 2000 3068).
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3037).
 
 Emoluments en matière d’état civil. O
 
-Art. 1322
-
 172.042.110
+
+3 Les émoluments perçus pour les rappels sont régis par le droit cantonal, sauf s’ils
+
+relèvent d’une autorité fédérale.23
+Art. 1324
 
 Réduction ou remise d’émoluments et de débours
 
@@ -335,7 +339,7 @@ b.
 
 lorsque la prestation sert l’intérêt public ou un but d’utilité publique;
 
-c.23 pour les simples renseignements et les travaux de peu d’importance.
+c.25 pour les simples renseignements et les travaux de peu d’importance.
 2 Les débours qui résultent d’une prestation ou d’une activité d’intérêt public sont
 
 supportés par l’office de l’état civil s’ils ne peuvent être mis à la charge d’un assujetti en vertu de l’art. 2, al. 1, ou s’ils sont irrécouvrables.
@@ -348,7 +352,7 @@ Exécution
 
 Les décisions d’émolument sont assimilées dans toute la Suisse à des jugements au
 sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite24.
+faillite26.
 Art. 15
 
 Prescription
@@ -369,47 +373,51 @@ des prix, en règle générale tous les quatre ans pour le début de l’année 
 la consommation a varié de plus de 5 % par rapport à la dernière indexation.
 3 Les émoluments sont arrondis aux 5 francs supérieurs ou inférieurs.
 
-Art. 17
-
-Modification du droit en vigueur
-
-…25
-
-22
 23
 24
 25
+26
 
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3037).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
 (RO 2016 3919 5109).
 RS 281.1
-Les mod. peuvent être consultées au RO 1999 3480.
 
 5
 
 172.042.110
-Art. 18
+Art. 17
 
 Conseil fédéral et administration fédérale
+
+Modification du droit en vigueur
+
+…27
+Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
+27
+
 6
+
+Les mod. peuvent être consultées au RO 1999 3480.
 
 172.042.110
 
 Emoluments en matière d’état civil. O
 
-Annexe 126
+Annexe 128
 (art. 4, al. 1, let. a)
 
 Prestations des offices de l’état civil
 Aucun émolument n’est perçu pour le transfert des données du registre des familles
-au registre de l’état civil (art. 93 OEC27) et pour la saisie obligatoire de données
+au registre de l’état civil (art. 93 OEC29) et pour la saisie obligatoire de données
 (art. 7 et 8 OEC) et de personnes (art. 15a, al. 1 et 2, OEC) dans le registre de l’état
 civil.
 Fr.
@@ -422,7 +430,8 @@ l’autorité de surveillance est comprise dans l’émolument.
 
 1.
 
-Etablissement de documents sur la base du registre de l’état civil
+Etablissement de documents sur la base du registre de l’état civil au
+sens des art. 47 à 47b OEC
 
 1.1
 
@@ -441,14 +450,19 @@ d’enregistrement
 
 40
 
-1.3
-
 Certificat relatif à l’état de famille enregistré
 – émolument de base, couvrant également l’inscription des données du titulaire et celles de ses parents
 – supplément pour toute autre personne inscrite sur le document
 
 40
 10
+
+1.3
+
+2.
+
+Etablissement de documents tirés des registres de l’état civil tenus
+sur papier au sens des art. 47 à 47b OEC
 
 2.
 
@@ -462,25 +476,17 @@ concernant un fait d’état civil, un fait, l’état civil ou le droit de cit�
 d’une personne, à l’exception des documents mentionnés aux
 ch. 2.2 et 2.3
 
+28
+
+29
+
 30
-
-2.2
-
-Acte de famille
-– émolument de base, couvrant également l’inscription des données du titulaire et celles de ses parents
-– supplément pour toute autre personne inscrite sur le document
-
-40
-10
-
-26
-
-27
 
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010 (RO 2010 3037). Mise à jour selon le
 ch. II de l’O du 7 nov. 2012 (RO 2012 6451), le ch. I de l’O du 14 mai 2014
-(RO 2014 1325) et le ch. II de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3919 5109).
+(RO 2014 1325) et le ch. II de l’O du 26 oct. 2016 (RO 2016 3919 5109) et le ch. II 1 de
+l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et
+la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
 RS 211.112.2
 
 7
@@ -491,8 +497,13 @@ Conseil fédéral et administration fédérale
 
 Fr.
 
+2.2
+
 2.3
 
+Acte de famille
+– émolument de base, couvrant également l’inscription des données du titulaire et celles de ses parents
+– supplément pour toute autre personne inscrite sur le document
 Etablissement d’une copie ou d’une photocopie, y compris le
 certificat de conformité à l’original (art. 47, al. 2, let. b, OEC)
 – d’un feuillet du registre des familles sans établissement d’un
@@ -501,6 +512,9 @@ acte de famille
 décès ou des mariages sans établissement de l’acte correspondant
 – d’une inscription figurant dans le registre des légitimations ou
 des reconnaissances
+
+40
+10
 
 50
 40
@@ -527,13 +541,14 @@ registres tenus sur papier (art. 92b, al. 4, OEC), par demi-heure
 
 Etablissement d’une copie ou d’une photocopie d’une pièce
 justificative archivée
-– par page du document
-– certificat de conformité à l’original (art. 47, al. 2, let. c, OEC)
+– par page
+– légalisation (art. 18a, al. 2, en relation avec l’art. 47, al. 2,
+let. c, OEC)
+
+II.
 
 2
 30
-
-II.
 
 Réception de déclarations d’état civil
 Les conseils et les informations sur les conditions et les conséquences légales des déclarations et la demande d’autorisation de
@@ -555,19 +570,20 @@ indépendamment de la procédure préparatoire du mariage:
 75
 60
 
+4.2
+
 Déclaration concernant le nom après dissolution du mariage (art. 13
 OEC)
 
 75
+
+4.3
 
 Déclaration de soumission du nom au droit national faite indépendamment de l’annonce d’une naissance ou avant la clôture de la
 procédure préparatoire du mariage ou de la procédure préliminaire
 à l’enregistrement du partenariat (art. 14, al. 1, OEC)
 
 75
-
-4.2
-4.3
 
 8
 
@@ -675,8 +691,8 @@ l’office de l’état civil auprès duquel la demande a été déposée
 – si seule une des deux déclarations relatives aux conditions est
 remise (art. 69, al. 1 ou 2, OEC)
 – si les deux déclarations relatives aux conditions sont remises
-avec une demande d’exécution en la forme écrite (art. 69,
-al. 2, OEC)
+avec une demande d’exécution en la forme écrite
+(art. 69, al. 2, OEC)
 
 9.2
 
@@ -720,8 +736,8 @@ enregistré
 
 30
 
-10.3 Autorisation de conclure le partenariat enregistré (art. 75i, al. 3,
-OEC)
+10.3 Autorisation de conclure le partenariat enregistré
+(art. 75i, al. 3, OEC)
 
 30
 
@@ -848,35 +864,36 @@ Fr.
 
 21.
 
-Etablissement d’une copie ou d’une photocopie d’un document sur
-demande
-– par page
-– légalisation (art. 18a, al. 2, OEC)
-
-2
-30
-
 22.
+
+23.
+
+VI.
+
+Etablissement d’une copie ou d’une photocopie d’un document sur
+demande:
+– par page
+– légalisation (art. 18a, al. 2, en relation avec l’art. 47, al. 2,
+let. c, OEC)
+
+30
 
 Etablissement d’une copie d’une pièce d’identité à des fins administratives (par ex. passeport, carte d’identité ou permis pour étrangers)
 
 gratuit
-
-23.
 
 Mandat pour cause d’inaptitude (art. 23a OEC):
 – Inscription de la constitution d’un mandat pour cause
 d’inaptitude et inscription du lieu de dépôt
 – Modification de l’inscription
 – Radiation de l’inscription
-
-VI.
-
 Prestations effectuées sur la base d’une délégation de compétence de l’autorité cantonale de surveillance de l’état civil
 Les émoluments perçus pour des prestations effectuées sur la base
 d’une délégation de compétence de l’autorité cantonale de surveillance de l’état civil sont régis par l’annexe 2.
 
 12
+
+2
 
 75
 75
@@ -887,14 +904,14 @@ d’une délégation de compétence de l’autorité cantonale de surveillance d
 
 Emoluments en matière d’état civil. O
 
-Annexe 228
+Annexe 230
 (art. 4, al. 1, let. b)
 
 Prestations des autorités cantonales de surveillance de l’état civil
 Aucun émolument n’est perçu pour la reconnaissance d’une décision ou d’un acte
 étranger concernant l’état civil selon l’art. 32, al. 1, de la loi fédérale du
-18 décembre 1987 sur le droit international privé (LDIP)29 (art. 45, al. 2, ch. 4, CC
-et 23, al. 1 et 2, OEC30) et l’admission du recours contre une décision d’un officier
+18 décembre 1987 sur le droit international privé (LDIP)31 (art. 45, al. 2, ch. 4, CC
+et 23, al. 1 et 2, OEC32) et l’admission du recours contre une décision d’un officier
 de l’état civil (art. 90, al. 1, OEC).
 Fr.
 
@@ -961,10 +978,10 @@ Vérification de l’état civil en cas de naturalisation, par demi-heure
 III. Prestations en suppléance d’un office de l’état civil
 Les émoluments perçus pour des prestations effectuées en suppléance d’un office de l’état civil sont régis par l’annexe 1.
 
-28
-
-29
 30
+
+31
+32
 
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037). Mise à jour selon le ch. II de l’O du 26 oct. 2016, en vigueur depuis le
@@ -978,7 +995,7 @@ RS 211.112.2
 
 Conseil fédéral et administration fédérale
 
-Annexe 331
+Annexe 333
 (art. 4, let. c)
 
 Prestations des représentations de la Suisse à l’étranger
@@ -1023,7 +1040,7 @@ II.
 Réception de déclarations
 Les conseils et les informations sur les conditions et conséquences
 légales des déclarations sont compris dans l’émolument (art. 5,
-al. 1, let. a, OEC32)
+al. 1, let. a, OEC34)
 
 3.
 
@@ -1055,9 +1072,9 @@ Déclaration de soumission du nom au droit national faite indépendamment de la 
 
 75
 
-31
+33
 
-32
+34
 
 14
 
@@ -1207,7 +1224,7 @@ parents biologiques (art. 268c CC) et collaboration lors des investigations néc
 Emoluments en matière d’état civil. O
 
 172.042.110
-Annexe 433
+Annexe 435
 (art. 4, let. d)
 
 Prestations de l’Office fédéral de l’état civil
@@ -1272,7 +1289,7 @@ Traitement de demandes de renseignements
 4.1
 
 Renseignements sur l’identité du donneur de sperme selon l’art. 27
-de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée34, par demi-heure
+de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée36, par demi-heure
 
 75
 
@@ -1285,34 +1302,40 @@ l’art. 268c CC, par demi-heure
 
 5.
 
-Etablissement de photocopies
+Etablissement d’une copie ou d’une photocopie d’un document sur
+demande:
 – par page
-– légalisation
+– légalisation (art. 18a, al. 2, en relation avec l’art. 47, al. 2,
+let. c, OEC)
+
+35
+
+36
+
+100
 
 2
 30
 
-Recouvrement d’émoluments impayés
-Mise en demeure écrite de l’assujetti au terme du délai de paiement
-(au plus tard après trois rappels)
-
-20
-
-6.
-
-33
-34
-
-100
-
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3037).
+(RO 2010 3037). Mise à jour selon le ch. II 1 de l’annexe à l’O du 8 déc. 2017 sur
+l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
 RS 810.11
 
 17
 
 172.042.110
 
+Conseil fédéral et administration fédérale
+
+Fr.
+
+6.
+
 18
 
-Conseil fédéral et administration fédérale
+Recouvrement d’émoluments impayés
+Mise en demeure écrite de l’assujetti au terme du délai de paiement
+(au plus tard après trois rappels)
+
+20
