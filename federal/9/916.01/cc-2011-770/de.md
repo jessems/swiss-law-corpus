@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20180101-de-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20180201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20180201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Januar 2018)
+vom 26. Oktober 2011 (Stand am 1. Februar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -50,6 +50,11 @@ Angabe der GEB in der Zollanmeldung
 
 Die anmeldepflichtige Person muss in der Zollanmeldung die Nummer der GEB des
 Importeurs, des Empfängers oder des Zwischenhändlers angeben.
+Art. 3
+
+Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
+
+1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
 
 AS 2011 5325
 1
@@ -64,13 +69,9 @@ SR 632.10
 1
 
 916.01
-Art. 3
 
 Landwirtschaftliche Produktion
 
-Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
-
-1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
 2 Als Zeitpunkt des Eingangs der Telefax- oder der Internet-Eingabe gilt der Auf-
 
 druck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der
@@ -7990,28 +7991,28 @@ brutto
 0.70
 3.70
 0.00
-1.20 *
-1.20 *
-1.20 *
-2.75 *
+1.10 *
+1.10 *
+1.20
+2.30 *
 42.00
 0.00
-13.00 *
+11.00 *
 18.00
 18.00
 0.20
 18.00
 3.00
-0.35 *
+0.35
 57.00
 18.00
-23.00 *
-18.00 *
 22.00 *
-21.00 *
-20.00 *
 18.00
-23.95 *
+21.00 *
+21.00
+19.00 *
+18.00
+23.30 *
 9.00
 
 Tarifnummer Zollansatz
@@ -8043,7 +8044,7 @@ brutto
 18.00 1003.9059
 0.00 1004.9031
 43.00 1005.9021
-1.30 * 1006.1021
+1.10 * 1006.1021
 0.00 1006.3021
 0.00 1007.9031
 18.00 1008.1039
@@ -8051,18 +8052,18 @@ brutto
 0.10 1008.4031
 18.00 1008.5039
 18.00 1008.6049
-12.00 * 1008.9040
-24.65 * 1102.2020
-16.00 * 1102.9052
-20.00 * 1103.1320
+11.00 * 1008.9040
+23.95 * 1102.2020
+16.00 1102.9052
+19.00 * 1103.1320
 17.00 1103.1929
-19.00 * 1103.2022
+18.00 * 1103.2022
 20.00 1104.1912
-20.00 * 1104.2220
-29.05 * 1104.2912
+19.00 * 1104.2220
+27.65 * 1104.2912
 
 0.00
-13.00 *
+11.00 *
 8.00
 9.00
 0.90
@@ -8080,27 +8081,27 @@ brutto
 18.00
 18.00
 18.00
-6.00 *
-12.00 *
+5.00 *
+10.00 *
 18.00
-3.25 *
+2.75 *
 18.00
 18.00
 18.00
 3.00
 0.00
 18.00
-12.00 *
+11.00 *
 18.00
-0.35 *
-19.00 *
+0.35
+17.00 *
 1.70
-20.00 *
-20.00
 18.00 *
-20.00 *
 20.00
-20.00 *
+18.00
+19.00 *
+20.00
+19.00 *
 
 Tarifnummer Zollansatz
 je 100 kg
@@ -8150,7 +8151,7 @@ brutto
 1104.2923
 
 3.70
-13.00 *
+11.00 *
 8.00
 0.90
 9.00
@@ -8165,11 +8166,11 @@ brutto
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
-12.00 *
-0.35 *
-1.80 *
+11.00 *
+11.00 *
+12.00
+0.30 *
+1.50 *
 0.00
 18.00
 0.00
@@ -8177,21 +8178,21 @@ brutto
 7.00
 0.10
 18.00
-12.00 *
-0.35 *
+11.00 *
+0.35
 1.80
-19.00 *
+18.00 *
 29.00
-23.00 *
-26.50 *
+22.00 *
+25.50 *
 0.00
+18.00 *
 19.00 *
-21.00 *
 17.00
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 20. Okt. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5683).
+Fassung gemäss Ziff. I der V des BLW vom 22. Jan. 2018, in Kraft seit 1. Febr. 2018
+(AS 2018 281).
 
 59
 
@@ -8445,7 +8446,7 @@ brutto
 
 60
 
-23.95 *
+23.30 *
 2.70
 11.00
 1.70
@@ -8500,7 +8501,7 @@ brutto
 0.00
 0.00
 
-20.00 *
+18.00 *
 0.00
 0.00
 1.70
@@ -8513,10 +8514,10 @@ brutto
 6.70
 0.10
 50.05
-6.00 *
+6.00
 0.10
 60.00
-6.00 *
+6.00
 0.10
 60.00
 0.00
@@ -8541,7 +8542,7 @@ brutto
 0.65
 2.70
 9.70
-2.00 *
+1.00 *
 0.00
 0.00
 0.00
@@ -8555,7 +8556,7 @@ brutto
 0.00
 0.00
 
-18.00 *
+17.00 *
 8.70
 19.70
 1.70
@@ -8596,7 +8597,7 @@ brutto
 13.70
 5.70
 0.00
-5.00
+2.00 *
 0.00
 0.00
 0.00
@@ -8613,7 +8614,7 @@ brutto
 2.70
 10.70
 1.70
-0.00 *
+0.00
 3.70
 0.10
 0.10
@@ -8624,10 +8625,10 @@ brutto
 0.00
 0.10
 52.90
-6.00 *
+6.00
 0.10
 52.90
-6.00 *
+6.00
 0.10
 58.30
 1.70
@@ -8651,7 +8652,7 @@ brutto
 1.35
 0.00
 0.00
-2.00
+1.00 *
 0.00
 0.00
 0.00
@@ -8779,7 +8780,7 @@ brutto
 15.00
 0.00
 0.00
-4.00 *
+2.00 *
 11.70
 8.70
 0.00
@@ -8798,10 +8799,10 @@ brutto
 0.00
 8.00
 0.00
-4.00 *
+2.00 *
 0.00
 6.00
-161.45
+161.35 *
 11.70
 0.00
 
@@ -8820,7 +8821,7 @@ brutto
 0.00
 2.70
 0.00
-8.35 *
+7.15 *
 17.70
 
 0.00
@@ -8835,10 +8836,10 @@ brutto
 3.00
 0.00
 0.00
-0.00 *
 0.00
-8.35 *
-8.35 *
+0.00
+7.15 *
+7.15 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
