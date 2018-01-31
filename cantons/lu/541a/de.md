@@ -1,10 +1,10 @@
 ---
 jurisdiction: "LU"
 number: "541a"
-title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Vollstudium der Fakultät I für Römischkatholische Theologie der Universität Luzern"
+title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Vollstudium der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/52608/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/184740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9886"
 format: "pdf"
 ---
@@ -12,27 +12,14 @@ format: "pdf"
 Nr. 541a
 Studien- und Prüfungsordnung
 Bachelor- und Masterstudiengang Theologie als
-Vollstudium der Fakultät I für Römisch-katholische
-Theologie der Universität Luzern
-vom 24. April 2013 (Stand 1. August 2013)
+Vollstudium der Theologischen Fakultät der
+Universität Luzern *
+vom 24. April 2013 (Stand 1. Februar 2018)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
 auf Antrag des Senats,
 beschliesst:
-
-1
-
-*
-
-SRL Nr. 539
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-G 2013 233
-
-2
-
-Nr. 541a
 
 1 Allgemeine Bestimmungen
 § 1
@@ -51,6 +38,21 @@ gehörende Kreditpunkte- und Fächerverteilung» der Schweizer Bischofskonferenz
 
 Die vorliegende Studien- und Prüfungsordnung bezieht sich auf die Rahmenstudienordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom
 24. April 20132.
+
+1
+2
+
+*
+
+SRL Nr. 539
+SRL Nr. 541i (G 2013 244)
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2013 233
+
+2
+
+Nr. 541a
 
 § 2
 
@@ -81,14 +83,6 @@ d.
 Fächergruppe 3 (Praktischer Schwerpunkt): Kirchenrecht/Staatskirchenrecht, Liturgiewissenschaft, Pastoraltheologie/Homiletik, Religionspädagogik/Katechetik.
 1
 
-2
-
-SRL Nr. 541i (G 2013 244)
-
-Nr. 541a
-
-3
-
 2 Zulassungsvoraussetzungen
 § 5
 
@@ -107,6 +101,10 @@ Studium und Studienabschluss richten sich in diesem Fall nach den Vorschriften d
 oder des betreffenden Oberen, im Einvernehmen mit der Fakultät. Die Bestätigung der
 absolvierten Studien erfolgt durch ein kirchliches Abschlusszeugnis, das Dekanin oder
 Dekan und Obere unterzeichnen.
+
+Nr. 541a
+
+3
 
 § 6
 
@@ -138,13 +136,8 @@ Im Studiengang wird zwischen benoteten Prüfungen, schriftlichen Seminararbeiten
 
 2
 
-Die benoteten Prüfungen erfolgen mündlich. Dauer und Zeitpunkt der Prüfungen sind
-in der Wegleitung zur Rahmenstudienordnung umschrieben.
-
-4
-
-Nr. 541a
-
+Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung
+umschrieben. *
 3
 
 Die unbenoteten Leistungsnachweise können mündlich oder schriftlich verlangt werden. Die zur Wahl stehenden Modi und das Vorgehen sind in der Wegleitung zur vorliegenden Studien- und Prüfungsordnung näher beschrieben.
@@ -160,6 +153,10 @@ Bei mündlichen Prüfungen können kirchliche Expertinnen und Experten Einsitz n
 Gemäss der Vereinbarung zwischen dem Bischof von Basel und dem Regierungsrat des
 Kantons Luzern vom 8. November 2005 werden kirchliche Expertinnen und Experten
 durch den Bischof von Basel oder die Kantone des Basler Bistumskonkordats ernannt.
+
+4
+
+Nr. 541a
 
 4 Studieninhalte
 § 9
@@ -209,23 +206,9 @@ Exegese des NT:
 2.1. Synoptische Evangelien
 2.2. Paulusbriefe
 2.3. Johanneische und weitere neutestamentliche Schriften
-
-Nr. 541a
 d.
-e.
-
-f.
-g.
-
-h.
-
-i.
-
-k.
-
-l.
-
 Judaistik: Einführung in die Judaistik
+e.
 Kirchengeschichte
 1.
 Einführung in die «alte» Kirchengeschichte
@@ -239,7 +222,9 @@ Reformation
 Frühe Neuzeit
 6.
 Zeitgeschichte
+f.
 Patrologie: Einführung in die Patrologie (inkl. Theologie der Patrologie)
+g.
 Fundamentaltheologie
 1.
 Begriff der Religion, Religionskritik,
@@ -249,6 +234,23 @@ Theologie der Religionen
 Theologie der Offenbarung
 4.
 Kirche als Ort der Glaubensvermittlung
+
+Nr. 541a
+
+h.
+
+i.
+
+k.
+
+l.
+
+m.
+
+n.
+
+o.
+
 5.
 Theologische Erkenntnislehre (Glaube und Vernunft)
 Dogmatik
@@ -296,15 +298,6 @@ Initiation und andere Sakramente, Sakramentalien
 Kirchenjahr
 4.
 Tagzeitenliturgie, der Wortgottesdienst
-
-5
-
-6
-
-Nr. 541a
-
-m.
-
 Pastoraltheologie
 1.
 Einführung in die Pastoraltheologie
@@ -318,7 +311,6 @@ Verkündigung und Evangelisierung
 Kirchliche Diakonie
 6.
 Homiletik
-n.
 Religionspädagogik
 1.
 Theorie und Didaktik religiöser Lernprozesse
@@ -326,13 +318,20 @@ Theorie und Didaktik religiöser Lernprozesse
 Einführung in Felder religiösen Lernens
 3.
 Einübung in die Praxis religiöser Lernprozesse
-o.
 Humanwissenschaften
 1.
 (Religions-)Psychologie
 2.
 (Religions-)Soziologie
+
+5
+
+6
+
+Nr. 541a
+
 3
+
 Innerhalb des Bachelor- und Masterstudienganges Theologie müssen mindestens zwei
 Praxisseminare absolviert werden. Deren Kriterien und Kreditierung sind in der Wegleitung beschrieben.
 
@@ -352,10 +351,6 @@ Umfang
 Das Bachelorstudium umfasst Studienleistungen im Umfang von 180 Credits. Es ist
 aufgegliedert in ein Einführungsjahr und weitere Studienleistungen.
 1
-
-Nr. 541a
-
-7
 
 5.2 Studienleistungen Bachelorstudium
 § 12
@@ -390,9 +385,14 @@ Einführung in die Pastoraltheologie
 f.
 Einführung in die Philosophie
 2 Cr
-2
-Die Credits werden für das Bachelorstudium gemäss § 14 angerechnet.
 1
+
+Nr. 541a
+2
+
+7
+
+Die Credits werden für das Bachelorstudium gemäss § 14 angerechnet.
 
 3
 
@@ -432,24 +432,19 @@ k.
 9 Cr: in Liturgiewissenschaft
 l.
 9 Cr: in Pastoraltheologie
-m.
-9 Cr: in Religionspädagogik/Katechetik
+m. 9 Cr: in Religionspädagogik/Katechetik
 n.
 2 Cr: in Religionswissenschaft
 o.
 2 Cr: in Theologie der Spiritualität
-1
-
-8
-
-Nr. 541a
-
 p.
 1 Cr: in (Religions-)Psychologie
 q.
 16 Cr: im Wahlbereich
 2
 Die ersten 2 Credits in den Fächern gemäss Absatz 1b–m müssen jeweils in Vorlesungen oder Proseminaren erworben werden.
+1
+
 3
 
 In den Fächern gemäss Absatz 1b–m muss mindestens je eine benotete Prüfung in einer
@@ -468,6 +463,10 @@ Lehrveranstaltungen, Prüfungen und schriftliche Arbeiten
 In den Fächern «Altes Testament» und «Neues Testament» muss das biblische Proseminar «Einführung in die Methoden der Exegese» belegt werden. Der Anrechnungsmodus ist in der Wegleitung geregelt.
 1
 
+8
+
+Nr. 541a
+
 2
 
 Es müssen mindestens zwei Hauptseminare belegt und mit schriftlicher Arbeit abgeschlossen werden. Diese Arbeiten müssen in verschiedenen Fächergruppen gemäss § 4
@@ -483,13 +482,8 @@ Abschlusssemester und während mindestens eines weiteren Semesters für das Bach
 
 2
 
-Die Gesamtnote des Bachelorabschlusses berechnet sich als Durchschnitt aus allen
-Fächernoten, den Noten der Proseminararbeiten und den doppelt gewichteten Noten der
+Die Gesamtnote des Bachelorabschlusses berechnet sich als Durchschnitt aus allen Fächernoten, den Noten der Proseminararbeiten und den doppelt gewichteten Noten der
 Hauptseminararbeiten.
-
-Nr. 541a
-
-9
 
 6 Masterstudium als Vollstudium
 6.1 Allgemeines
@@ -514,6 +508,12 @@ Im Masterstudiengang müssen folgende Fächer belegt und die angegebene Zahl von
 Credits erworben werden:
 a.
 5 Cr: in Altem Testament
+1
+
+Nr. 541a
+
+9
+
 b.
 5 Cr: in Neuem Testament
 c.
@@ -536,8 +536,7 @@ k.
 5 Cr: in Religionspädagogik/Katechetik
 l.
 5 Cr: in Pastoraltheologie
-m.
-1 Cr: in Ökumenischer Theologie
+m. 1 Cr: in Ökumenischer Theologie
 n.
 1 Cr: in Missionswissenschaft
 o.
@@ -548,12 +547,6 @@ q.
 20 Cr: durch die Masterarbeit
 r.
 5 Cr: durch die Masterprüfung
-1
-
-10
-
-Nr. 541a
-
 s.
 21 Cr: im Wahlbereich
 2
@@ -586,6 +579,10 @@ wählbar.
 Die Masterprüfung ist im letzten Jahr des Masterstudienganges abzulegen. Die vorherige Fertigstellung der Masterarbeit ist keine Bedingung dafür. Mit der Masterprüfung
 weist sich die Studentin oder der Student über die Fähigkeit aus, ein Thema fächerübergreifend und vernetzt argumentativ zu bearbeiten. Ausführende Bestimmungen zur Masterprüfung finden sich in der Wegleitung zur vorliegenden Studien- und Prüfungsordnung.
 
+10
+
+Nr. 541a
+
 § 21
 
 Abschluss
@@ -595,8 +592,7 @@ Das Masterstudium kann abschliessen, wer alle Anforderungen gemäss den §§ 19 
 
 2
 
-Die Gesamtnote des Masterabschlusses berechnet sich als Durchschnitt aus allen
-Fächernoten, den doppelt gewichteten Noten der Hauptseminararbeiten und der fünffach
+Die Gesamtnote des Masterabschlusses berechnet sich als Durchschnitt aus allen Fächernoten, den doppelt gewichteten Noten der Hauptseminararbeiten und der fünffach
 gewichteten Note der Masterarbeit.
 
 7 Schlussbestimmungen
@@ -606,14 +602,6 @@ Aufhebung bisherigen Rechts
 Die Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie
 der Universität Luzern vom 4. Dezember 20023 wird aufgehoben.
 1
-
-3
-
-G 2002 593 (SRL Nr. 541a)
-
-Nr. 541a
-
-11
 
 § 23
 
@@ -641,49 +629,71 @@ Für die übrigen Studierenden gilt das neue Recht vollumfänglich.
 § 24
 1
 
+3
 4
 
 Inkrafttreten
 Die Studien- und Prüfungsordnung tritt am 1. August 2013 in Kraft.
 
 G 2002 593 (SRL Nr. 541a)
+G 2002 593 (SRL Nr. 541a)
+
+Nr. 541a
+
+11
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Erlasstitel
+§ 7 Abs. 2
+
+Beschlussdatum
+24.04.2013
+24.01.2018
+24.01.2018
+
+Inkrafttreten
+01.08.2013
+01.02.2018
+01.02.2018
+
+Änderung
+Erstfassung
+geändert
+geändert
+
+Fundstelle G
+G 2013 233
+G 2018-009
+G 2018-009
 
 12
 
 Nr. 541a
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-24.04.2013
-
-Inkrafttreten
-01.08.2013
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2013 233
-
-Nr. 541a
-
-13
-
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 24.04.2013
+24.01.2018
+24.01.2018
 
 Inkrafttreten
 01.08.2013
+01.02.2018
+01.02.2018
 
 Element
 Erlass
+Erlasstitel
+§ 7 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 233
+G 2018-009
+G 2018-009
