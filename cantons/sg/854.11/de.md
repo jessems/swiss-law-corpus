@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.11"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/79605/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/238140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16057"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 854.11
 
 Fischereiverordnung
-vom 2. Dezember 2008 (Stand 20. Dezember 2011)
+vom 2. Dezember 2008 (Stand 1. Februar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -36,8 +36,7 @@ Art. 2
 
 Zuständige Stelle
 
-Das Amt für Natur, Jagd und Fischerei vollzieht die Fischereigesetzgebung, soweit
-nichts anderes bestimmt ist.
+Das Amt für Natur, Jagd und Fischerei vollzieht die Fischereigesetzgebung, soweit nichts anderes bestimmt ist.
 1
 
 II. Schutz und Förderung
@@ -83,7 +82,7 @@ c) Schonzeiten
 
 Die Schonzeiten richten sich nach Anhang 1 dieses Erlasses.
 
-Das Amt für Natur, Jagd und Fischerei kann für einzelne Gewässer die Schonzei ten ändern und zusätzliche Schonzeiten einführen.
+Das Amt für Natur, Jagd und Fischerei kann für einzelne Gewässer die Schonzeiten ändern und zusätzliche Schonzeiten einführen.
 2
 
 Art. 6
@@ -134,15 +133,16 @@ b) in stehenden Gewässern zwei Angelruten;
 SR 923.01.
 
 854.11
-c) je Angelrute höchstens drei einfache Haken oder zwei Mehrfachhaken;
+c)* je Angelrute höchstens drei einfache Haken oder zwei Mehrfachhaken. In
+fliessenden Gewässern dürfen keine Mehrfachhaken verwendet werden, ausgenommen im Alpenrhein;
 d) ein Feumer zur Anlandung der gefangenen Fische.
 Art. 9
 
 b) Einschränkungen
 
 Untersagt ist:
-a) in fliessenden Gewässern vom 1. Oktober bis 31. Januar Löffel, Spinner, künstliche und natürliche Köderfische zu verwenden;
-b) in fliessenden Gewässern vom 1. Oktober bis 31. Januar das Setzen auf Grund;
+a)* in fliessenden Gewässern während der Forellenschonzeit nach Anhang 1 dieses Erlasses Löffel, Spinner, künstliche und natürliche Köderfische zu verwenden;
+b)* in fliessenden Gewässern während der Forellenschonzeit nach Anhang 1 dieses Erlasses das Setzen auf Grund;
 c) den Fisch absichtlich an einem anderen Körperteil als dem Maul zu fangen;
 d) ferngesteuerte Geräte zum Ausbringen von Angel oder Köder zu verwenden.
 1
@@ -155,8 +155,7 @@ c) Widerhaken
 Das Verwenden von Widerhaken ist verboten.
 
 Wer über einen Sachkundenachweis nach der eidgenössischen Verordnung zum
-Bundesgesetz über die Fischerei4 verfügt, darf Widerhaken für die Hegenen- und
-Schleppangelfischerei verwenden.
+Bundesgesetz über die Fischerei4 verfügt, darf in Seen und Stauhaltungen Widerhaken für die Hegenen- und Schleppangelfischerei verwenden.*
 2
 
 Das Amt für Natur, Jagd und Fischerei kann das Verwenden von Widerhaken in
@@ -171,9 +170,8 @@ Das Verwenden von lebenden Köderfischen ist verboten. Geschonte Fische und
 standortfremde Fischarten dürfen nicht als Köderfische verwendet werden.
 1
 
-Zum Köderfischfang darf eine Köderflasche für den eigenen Bedarf verwendet
-werden. Wer eine Köderflasche auslegt, hat diese mit dem Namen zu versehen.
-Reusen dürfen nicht verwendet werden.
+Zum Köderfischfang darf ein Köderfischfanggerät für den eigenen Bedarf verwendet werden. Wer eine Köderflasche oder Köderfischreuse auslegt, hat diese mit
+dem Namen zu versehen und zu beaufsichtigen.*
 2
 
 3
@@ -193,7 +191,6 @@ beschränkt.
 4
 
 Als Edelfische gelten Äschen, Felchen, Forellen und Saiblinge.
-
 SR 923.01.
 
 3
@@ -283,7 +280,9 @@ Art. 19
 
 Besondere Fangmethoden
 
-Das Amt für Natur, Jagd und Fischerei kann für fischereiwirtschaftliche und wissenschaftliche Zwecke besondere Geräte und Fangmethoden bewilligen oder anwenden.
+Das Amt für Natur, Jagd und Fischerei kann für fischereiwirtschaftliche und
+wissenschaftliche Zwecke besondere Geräte und Fangmethoden bewilligen oder
+anwenden.
 1
 
 2
@@ -297,7 +296,7 @@ a) Grundsatz
 
 Nicht der Bewilligungspflicht nach der Fischereigesetzgebung unterliegen:
 a) Veranstaltungen, die nach der Einführungsgesetzgebung zum eidgenössischen
-Waldgesetz5 oder der eidgenössischen Gesetzgebung über die Schifffahrt 6 bewilligungspflichtig sind;
+Waldgesetz5 oder der eidgenössischen Gesetzgebung über die Schifffahrt6 bewilligungspflichtig sind;
 b) Veranstaltungen innerhalb von Bauzonen;
 c) Angelveranstaltungen.
 1
@@ -369,7 +368,7 @@ b) Nachweis fischereilicher Kenntnisse
 Die Erteilung des Patents setzt genügende fischereiliche Kenntnisse voraus.
 
 Über genügende fischereiliche Kenntnisse verfügt, wer den Nachweis nach der
-eidgenössischen Verordnung zum Bundesgesetz über die Fischerei 7 erbringt.
+eidgenössischen Verordnung zum Bundesgesetz über die Fischerei7 erbringt.
 2
 
 Art. 26
@@ -379,15 +378,14 @@ c) Patent
 
 1
 
-Das Patent wird als Ufer- oder als Bootspatent erteilt werden.
+Das Patent wird als Ufer- oder als Bootspatent erteilt.*
 
 2
 
 Das Bootspatent berechtigt auch zur Angelfischerei vom Ufer aus.
 
-Wer über das Bootspatent verfügt, kann ein Gastpatent erwerben. Das Gastpatent
-berechtigt den Bootsfischer dazu, unter seiner Aufsicht einen Gast vom Boot aus,
-ohne zusätzliches Gerät und bei gleich bleibender Tagesfangzahl mitfischen zu lassen.
+Wer über das Bootspatent für ein Kalenderjahr verfügt, kann ein Gastpatent erwerben. Das Gastpatent berechtigt den Bootsfischer dazu, unter seiner Aufsicht
+einen Gast vom Boot aus, ohne zusätzliches Gerät und bei gleich bleibender Tagesfangzahl mitfischen zu lassen.*
 3
 
 Art. 27
@@ -401,8 +399,7 @@ Art. 28
 
 3. Ausgabestellen
 
-Das Amt für Natur, Jagd und Fischerei bezeichnet die für die Ausgabe der Patente
-zuständigen Stellen.
+Das Amt für Natur, Jagd und Fischerei bezeichnet die für die Ausgabe der Patente zuständigen Stellen.
 1
 
 7
@@ -486,47 +483,142 @@ nGS 30–106 (sGS 854.331).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 8, Abs. 2, c)
+Art. 9, Abs. 1, a)
+Art. 9, Abs. 1, b)
+Art. 10, Abs. 2
+Art. 11, Abs. 2
 Art. 13
+Art. 26, Abs. 1
+Art. 26, Abs. 3
+Anhang 1
+Anhang 2
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+44–32
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+47–28
+2018-027
+2018-027
+2018-027
+2018-027
+
+Erlassdatum
+02.12.2008
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+20.12.2011
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+
+Vollzugsbeginn
+01.01.2009
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+keine Angabe
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 44–32
 47–28
-
-Erlassdatum Vollzugsbeginn
-02.12.2008
-01.01.2009
-20.12.2011
-keine Angabe
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 02.12.2008
-01.01.2009
 20.12.2011
-keine Angabe
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 
 8
+
+Vollzugsbeginn
+01.01.2009
+keine Angabe
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 
 Bestimmung
 Erlass
 Art. 13
-
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-44–32
-47–28
+Art. 8, Abs. 2, c)
+Art. 9, Abs. 1, a)
+Art. 9, Abs. 1, b)
+Art. 10, Abs. 2
+Art. 11, Abs. 2
+Art. 26, Abs. 1
+Art. 26, Abs. 3
+Anhang 1
+Anhang 2
 
 854.11
-Anhang 1
-Schonzeiten
-Bach- und Seeforelle
+Anhang 1: Schonzeiten1
+Generelle Schonzeiten
+Bachforelle
+Seeforelle
 Regenbogenforelle
 (in den Talgewässern des Rheintals)
 Seesaibling
@@ -535,18 +627,41 @@ Felchen
 Hecht
 Edelkrebs
 
+1. Oktober bis 28. bzw. 29. Februar
+1. Oktober bis 28. bzw. 29. Februar
+1. Oktober bis 28. bzw. 29. Februar
 1. Oktober bis 31. Januar
-1. Oktober bis 31. Januar
-1. Oktober bis 31. Dezember
 1. Februar bis 30. April
-1. November bis 15. Dezember
+1. November bis 10. Januar
 1. März bis 30. April
 1. Oktober bis 31. Juli
 
+Schonzeiten im Alpenrhein
+Bachforelle
+Seeforelle
+Regenbogenforelle
+Seesaibling
+Äsche
+Felchen
+Hecht
+
+1. Oktober bis 31. Januar2
+1. Oktober bis 31. Januar2
+1. Oktober bis 31. Januar
+1. Oktober bis 31. Januar
+1. Februar bis 30. April
+1. November bis 10. Januar
+keine Schonzeit
+
+1
+Fassung gemäss II. Nachtrag vom 23. Januar 2018, nGS 2018-027.
+2	Für Bach- und Seeforellen ab 50 cm gilt im Alpenrhein zusätzlich auch der Zeitraum vom
+15. Juli bis 30. September als Schonzeit.
+
 854.11
-Anhang 2
-Fangmasse
-Bach- und Seeforelle
+Anhang 2: Fangmasse1
+Bachforelle
+Seeforelle
 Regenbogenforelle
 (in den Talgewässern des Rheintals)
 Seesaibling
@@ -557,12 +672,17 @@ Zander
 Aal
 Edelkrebs
 
+1
+
 25 cm
+50 cm
 25 cm
 22 cm
 35 cm
-25 cm
-50 cm
+30 cm
+50 cm (im Alpenrhein kein Fangmass)
 40 cm
 50 cm
 12 cm
+
+Fassung gemäss II. Nachtrag vom 23. Januar 2018, nGS 2018-027.
