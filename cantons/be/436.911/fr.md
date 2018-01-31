@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/113568/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/113570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la Haute école pédagogique germanophone (OHEP)
-du 13.04.2005 (état au 01.08.2017)
+du 13.04.2005 (état au 01.02.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 5, alinéa 4, 19, alinéa 2, 20, alinéa 6, 21, alinéa 2, 22, alinéa 4,
@@ -760,21 +760,16 @@ ECTS. *
 
 Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence d’un diplôme au sens de l’alinéa 2. *
 Art. 37 *
-Pédagogie curative scolaire *
 1
-Est admis aux études de pédagogie curative scolaire quiconque *
-a*
+…*
 
-possède un diplôme d’enseignement reconnu en Suisse pour le degré
-préscolaire, le degré primaire, le degré secondaire I ou II et
-b
-justifie d’une expérience pratique de l’enseignement d’au moins deux ans
-à un degré d’occupation annuel d’au moins 50% après avoir obtenu l’un
-des diplômes d’enseignement visés à la lettre a.
+Pédagogie curative scolaire *
+
 2
+
 Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence des
-formations préalables, visées à l’alinéa 1, lettre a, sanctionnées par un diplôme
-étranger.
+formations préalables, visées à l'article 27, alinéa 1 LHEP, sanctionnées par un
+diplôme étranger. *
 Art. 38 *
 
 …
@@ -794,10 +789,6 @@ pas proposé dans la filière correspondante de la Haute école pédagogique ger
 
 Les autres conditions d’admission sont réservées.
 
-436.911
-
-16
-
 4.2 Restrictions d’admission
 Art. 39
 Principe
@@ -806,6 +797,11 @@ Tous les moyens permettant aux candidats et aux candidates d’accéder à des
 filières d’études menacées de restrictions d’admission doivent être mis en
 œuvre, pour autant que le financement puisse être assuré et que la qualité de
 l’enseignement reste acceptable.
+
+436.911
+
+16
+
 2
 
 Le Conseil-exécutif peut, sur proposition du conseil de l’école et aux conditions de l’alinéa 1 et de l’article 30, alinéa 2 LHEP 1), fixer le nombre de places
@@ -839,6 +835,14 @@ Les indemnités journalières et annuelles sont imputées aux ressources financi
 4
 
 Au surplus, l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des membres des commissions cantonales 2) est applicable.
+
+6 Administration de la Haute école pédagogique
+Art. 42
+1
+Le ou la responsable de l’administration dirige l’administration.
+2
+
+La Haute école pédagogique fixe les modalités de détail concernant l’administration, en particulier ses tâches et son organisation, dans les statuts.
 1)
 2)
 
@@ -848,14 +852,6 @@ RSB 152.256
 17
 
 436.911
-
-6 Administration de la Haute école pédagogique
-Art. 42
-1
-Le ou la responsable de l’administration dirige l’administration.
-2
-
-La Haute école pédagogique fixe les modalités de détail concernant l’administration, en particulier ses tâches et son organisation, dans les statuts.
 
 7 Commission de recours
 Art. 43
@@ -894,11 +890,6 @@ Le plan de développement de la Haute école pédagogique tient compte du
 programme de législature et du plan financier du canton ainsi que des objectifs
 et évolutions de la politique scientifique et financière dans le domaine des
 hautes écoles à l’échelle suisse.
-
-436.911
-
-18
-
 2
 
 Il contribue à coordonner la politique cantonale de l’enseignement supérieur
@@ -907,6 +898,10 @@ et constitue la base de la participation du canton de Berne au plan de développ
 
 La Direction de l’instruction publique assure la collaboration des Directions
 concernées, la direction de la Haute école pédagogique celle des unités administratives concernées.
+
+436.911
+
+18
 
 8.1a Mandat de prestations *
 Art. 47 *
@@ -947,10 +942,6 @@ fixées conformément à l’article 48e, alinéa 2, lettre b et alinéa 3.
 
 Les dispositions de l’article 47, alinéas 2, 4 et 5 sont applicables par analogie.
 
-19
-
-436.911
-
 8.1b Rapports *
 8.1b.1 Rapport de gestion *
 Art. 48 *
@@ -961,6 +952,11 @@ l’état des comptes annuels.
 2
 
 La Direction de l’instruction publique détermine la date de la remise du rapport de gestion en tenant compte des processus cantonaux.
+
+19
+
+436.911
+
 3
 
 Le rapport de gestion est porté à la connaissance du Grand Conseil en même
@@ -988,10 +984,6 @@ dans le délai fixé par la Direction de l’instruction publique sur la base de
 La Direction de l’instruction publique présente les comptes annuels au
 Conseil-exécutif pour approbation accompagnés du rapport du Contrôle des finances.
 
-436.911
-
-20
-
 8.1b.2 Rapport sur l’exécution des prestations et rapports
 intermédiaires *
 Art. 48c *
@@ -1006,6 +998,11 @@ durant l’année de parution du rapport sur l’exécution des prestations.
 Art. 48d *
 1
 Au moins un entretien de controlling est organisé chaque année entre la Direction de l’instruction publique et la Haute école pédagogique.
+
+436.911
+
+20
+
 2
 
 L’entretien de controlling permet d’évaluer le niveau de réalisation des objectifs contenus dans le mandat de prestations.
@@ -1032,11 +1029,7 @@ concernées.
 Art. 48e * Subvention cantonale annuelle
 1
 Le Conseil-exécutif arrête le montant de la subvention cantonale annuelle accordée à la Haute école pédagogique.
-
-21
 2
-
-436.911
 
 La subvention cantonale annuelle comprend
 
@@ -1063,6 +1056,11 @@ les comptes annuels de la Haute école pédagogique.
 4
 Le remboursement d’une subvention cantonale arrêtée ou son augmentation
 sont exclus en cas d’excédents ou de découverts.
+
+21
+
+436.911
+
 Art. 48f * Autres moyens financiers
 1
 La Haute école pédagogique se finance au travers de la subvention cantonale
@@ -1084,16 +1082,6 @@ une comptabilité financière et une comptabilité analytique d’exploitation.
 
 La comptabilité financière est établie selon les normes de présentation des
 comptes SWISS GAAP RPC1).
-
-1)
-
-Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation
-des comptes SWISS GAAP RPC, disponibles sur http://www.verlagskv.ch/ (Webshop).
-
-436.911
-
-22
-
 3
 
 La comptabilité analytique d’exploitation se fonde sur le manuel de la Conférence suisse des rectrices et recteurs des hautes écoles pédagogiques sur le
@@ -1120,6 +1108,19 @@ prestations à fournir ainsi que leurs droits et obligations.
 Art. 48i * Gestion des assurances
 1
 Le canton assure la gestion des assurances de la Haute école pédagogique.
+
+1)
+
+2)
+
+Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation
+des comptes SWISS GAAP RPC, disponibles sur http://www.verlagskv.ch/ (Webshop).
+Disponible auprès de la Conférence suisse des rectrices et recteurs des hautes écoles pédago giques (COHEP), Thunstrasse 43a, 3005 Berne, http://www.cohep.ch/
+
+436.911
+
+22
+
 2
 
 La gestion des assurances de la Haute école pédagogique s’effectue via la
@@ -1140,14 +1141,6 @@ au moyen du système d’information sur le personnel du canton de Berne.
 
 Le canton et la Haute école pédagogique concluent un contrat stipulant les
 prestations à fournir ainsi que leurs droits et obligations.
-
-2)
-
-Disponible auprès de la Conférence suisse des rectrices et recteurs des hautes écoles pédago giques (COHEP), Thunstrasse 43a, 3005 Berne, http://www.cohep.ch/
-
-23
-
-436.911
 
 8.1e Immeubles *
 Art. 48l *
@@ -1173,6 +1166,10 @@ propriété lui a été transférée par legs ou donation.
 Si, dans le cadre de l’exécution de mandats de tiers, la Haute école pédago gique loue des immeubles pour une durée limitée à la charge des moyens correspondants, le contrat de location applicable doit être porté à la connaissance
 de la Direction de l’instruction publique et de la Direction des travaux publics,
 des transports et de l’énergie.
+
+23
+
+436.911
 
 8.2 Taxes et redevances
 Art. 49
@@ -1202,11 +1199,6 @@ Art. 51
 1
 Les taxes d’examen perçues pour une filière d’études achevée sans répétition
 d’examen ne doivent pas excéder un montant total de 500 francs.
-
-436.911
-
-24
-
 2
 
 Les taxes perçues pour les différents examens sont fixées dans les règlements d’études.
@@ -1232,6 +1224,11 @@ La taxe perçue pour le cours préparatoire aux formations de base s’élève �
 La taxe perçue pour le cours préparatoire aux formations de base s’élève à 3
 500 francs par semestre pour les personnes dont le domicile légal en matière
 de subsides de formation se situe dans un autre canton ou un autre pays. *
+
+436.911
+
+24
+
 Art. 53
 Procédure d’admission *
 1
@@ -1252,17 +1249,6 @@ Procédure servant à déterminer les aptitudes
 1
 La taxe perçue pour la procédure servant à déterminer les aptitudes s’élève à
 200 francs.
-
-1)
-2)
-
-Recueil des bases légales de la CDIP, ch. 4.2.2.3
-Recueil des bases légales de la CDIP, ch. 4.2.2.4
-
-25
-
-436.911
-
 Art. 55
 Auditeurs et auditrices
 1
@@ -1281,6 +1267,17 @@ tiers
 1
 Le conseil de l’école fixe les taxes pour les prestations de service fournies à
 des tiers et les cours de formation continue dispensés à des tiers.
+
+1)
+2)
+
+Recueil des bases légales de la CDIP, ch. 4.2.2.3
+Recueil des bases légales de la CDIP, ch. 4.2.2.4
+
+25
+
+436.911
+
 Art. 57
 
 Prestations de services fournies dans le domaine des médias didactiques
@@ -1302,11 +1299,6 @@ statuts de l’école.
 Art. 58a * Taxe de mise en congé
 1
 La taxe de mise en congé s’élève à 100 francs par semestre.
-
-436.911
-
-26
-
 2
 
 Les étudiants et étudiantes qui bénéficient d’une mise en congé et font partie
@@ -1326,6 +1318,13 @@ Les étudiants et les étudiantes immatriculés dans une autre haute école et q
 étudient en même temps à la Haute école pédagogique dans le cadre d’une
 convention sont exemptés des taxes d’inscription et d’immatriculation, de la
 taxe d’études et de la redevance pour les institutions sociales et culturelles.
+1)
+
+RSB 436.91
+
+436.911
+
+26
 
 8.3 Legs et fondations non autonomes *
 Art. 59a *
@@ -1346,20 +1345,9 @@ Il y a infraction au principe d’intégrité de la science lorsque des étudian
 des étudiantes *
 a
 
-1)
-2)
-
 utilisent les résultats de recherche de tiers sans en citer la source et les
 font passer ainsi pour les leurs;
-RSB 436.91
-RSB 436.91
-
-27
-
-436.911
-
 b
-
 falsifient des résultats de recherche en présentant intentionnellement de
 manière erronée le processus de recherche ou
 c
@@ -1373,14 +1361,25 @@ En cas d’infractions graves ou répétées au règlement disciplinaire ou au p
 a
 b
 
+c
+
+2)
+
 de donner un avertissement à la personne fautive;
 d’exclure de certains cours la personne fautive et lui interdire d’utiliser certaines installations de la Haute école pédagogique germanophone pour
 une durée d’un ou plusieurs semestres, ces deux sanctions pouvant être
 cumulées;
-c
 d’exclure temporairement ou définitivement la personne fautive de la
 Haute école pédagogique germanophone.
+
+RSB 436.91
+
+27
+
+436.911
+
 5
+
 Si les circonstances l’exigent, le recteur ou la rectrice peut décider, en complément ou en remplacement de la sanction prévue à l’alinéa 4, de prendre
 d’autres mesures administratives ou organisationnelles propres à maintenir la
 bonne marche de la haute école. *
@@ -1398,15 +1397,6 @@ instituts de formation du corps enseignant, à la section du «Höheres Lehramt�
 de l’Université de Berne ou à la «Zentralstelle für Lehrerinnen- und Lehrerfortbildung» et au Centre média Schulwarte Berne ainsi que les animateurs et les
 animatrices de cours peuvent être engagés comme enseignants et enseignantes à la Haute école pédagogique, par dérogation aux conditions fixées à
 l’article 13 de la présente ordonnance et à l’article 21, alinéa 1 LHEP 1).
-
-1)
-
-RSB 436.91
-
-436.911
-
-28
-
 Art. 61
 Etudiants et étudiantes soumis à l’ancien droit
 1
@@ -1423,6 +1413,15 @@ Premiers examens d’admission
 Le conseil de l’école fondateur/premier conseil de l’école édicte le règlement
 visé à l’article 38, alinéa 4 dans un délai permettant l’organisation des premiers
 examens d’admission avant le début du semestre d’hiver 2005/2006.
+
+1)
+
+RSB 436.91
+
+436.911
+
+28
+
 Art. 63
 Modification d’actes législatifs
 1
@@ -1445,11 +1444,9 @@ Les actes législatifs suivants sont abrogés:
 2.
 
 3.
-
-1)
-
-2)
-3)
+4.
+5.
+6.
 
 Verordnung vom 15. August 2001 über die deutschsprachige Lehrerinnenund Lehrerbildung (LLBV) (RSB 430.210.131, seulement en allemand),
 Ordonnance du 7 janvier 1976 concernant les commissions chargées du
@@ -1458,6 +1455,29 @@ du corps enseignant de langue allemande (Zentralstelle für die Lehrerinnen- und
 Ordonnance du 21 août 1985 concernant l’Ecole normale de pédagogie
 spécialisée pour la partie germanophone du canton de Berne (RSB
 430.210.511),
+Verordnung vom 26. Juni 2002 über die Ausbildung der Lehrkräfte für
+Schulische Heilpädagogik (RSB 430.210.71, seulement en allemand),
+Ordonnance du 22 novembre 1977 sur la formation, les examens et le
+brevet de maître de l’enseignement secondaire supérieur (RSB
+430.214.11),
+Ordonnance du 16 septembre 1992 concernant la formation, les examens
+et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum) (RSB 430.215.1).
+
+Art. 65
+Abrogation d’arrêtés du Conseil-exécutif
+1
+Les arrêtés du Conseil-exécutif suivants sont abrogés:
+1.
+2.
+
+1)
+
+2)
+3)
+
+Regierungsratsbeschluss 1499 vom 25. Juni 1997 über die Universität;
+Abteilung für das Höhere Lehramt, Vergütungen für Lehrpraktika,
+Regierungsratsbeschluss 2570 vom 29. August 2001 über die Genehmigung der Aufsichtskommission des Institutes für Lehrerinnen- und Lehrerbildung Pädagogisches Ausbildungszentrum NMS,
 Abrogée par O du 28.3.2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–
 57
 Abrogée par O du 12.9.2012 sur l'Université (OUni); RSB 436.111.1
@@ -1467,36 +1487,8 @@ RSB 436.811
 
 436.911
 
-4.
-
-Verordnung vom 26. Juni 2002 über die Ausbildung der Lehrkräfte für
-Schulische Heilpädagogik (RSB 430.210.71, seulement en allemand),
-Ordonnance du 22 novembre 1977 sur la formation, les examens et le
-brevet de maître de l’enseignement secondaire supérieur (RSB
-430.214.11),
-Ordonnance du 16 septembre 1992 concernant la formation, les examens
-et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum) (RSB 430.215.1).
-
-5.
-6.
-
-Art. 65
-Abrogation d’arrêtés du Conseil-exécutif
-1
-Les arrêtés du Conseil-exécutif suivants sont abrogés:
-1.
-2.
 3.
-4.
-5.
-6.
-7.
-8.
-9.
 
-Regierungsratsbeschluss 1499 vom 25. Juni 1997 über die Universität;
-Abteilung für das Höhere Lehramt, Vergütungen für Lehrpraktika,
-Regierungsratsbeschluss 2570 vom 29. August 2001 über die Genehmigung der Aufsichtskommission des Institutes für Lehrerinnen- und Lehrerbildung Pädagogisches Ausbildungszentrum NMS,
 Regierungsratsbeschluss 1558 vom 8. Mai 2002 über die Aufsichtskommission des Institutes für Schulische Heilpädagogik; Wahl der Kommissionsmitglieder,
 Regierungsratsbeschluss 2546 vom 3. Juli 2002 über das Amt für Lehrerinnen-, Lehrer- und Erwachsenenbildung: Aufsichtskommission des Institutes für Allgemeinbildende Studien (ASFB),
 Regierungsratsbeschluss 3087 vom 28. August 2002 über die Aufsichtskommission des Institutes für die Grundausbildung der Lehrpersonen für
@@ -1509,14 +1501,17 @@ Regierungsratsbeschluss 0438 vom 11. Februar 2004 über den Stellenplan der Inst
 Regierungsratsbeschluss 0769 vom 10. März 2004 über die Kantonale
 Konferenz der Lehrerinnen- und Lehrerbildung (KKLLB); Rücktritt Präsident und Vizepräsident; Neuwahl Präsidium und Vizepräsidium.
 
+4.
+5.
+6.
+7.
+8.
+9.
+
 Art. 66
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er septembre 2005.
-
-436.911
-
-30
 
 T1 Dispositions transitoires de la modification du 12.03.2008 *
 Art. T1-1 *
@@ -1534,6 +1529,10 @@ L'article 38a est applicable à partir de l'année d'études 2011/2012.
 2
 
 Les taxes sont applicables à partir du semestre de printemps 2012 conformément aux dispositions de la présente modification.
+
+436.911
+
+30
 
 T3 Dispositions transitoires de la modification du 09.11.2011 *
 Art. T3-1 *
@@ -1555,10 +1554,6 @@ disciplines spécialisées avant le 1er janvier 2016 et qui démarrent leur form
 tard lors du semestre de printemps 2020, peuvent accomplir leur formation sur
 la base des dispositions de l’ancien droit.
 
-31
-
-436.911
-
 T5 Dispositions transitoires de la modification du 22.06.2016 *
 Art. T5-1 *
 1
@@ -1571,9 +1566,9 @@ Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 
-436.911
+31
 
-32
+436.911
 
 Tableau des modifications par date de décision
 Décision
@@ -1794,7 +1789,7 @@ modifié
 11-50
 11-50
 
-33
+436.911
 Décision
 25.05.2011
 25.05.2011
@@ -1841,7 +1836,7 @@ Décision
 30.10.2013
 30.10.2013
 
-436.911
+32
 Entrée en vigueur
 01.08.2011
 01.08.2011
@@ -1980,8 +1975,8 @@ modifié
 modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 introduit
 
 11-50
@@ -2029,7 +2024,7 @@ introduit
 13-95
 13-95
 
-436.911
+33
 Décision
 30.10.2013
 30.10.2013
@@ -2076,7 +2071,7 @@ Décision
 06.05.2015
 06.05.2015
 
-34
+436.911
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -2264,7 +2259,7 @@ modifié
 15-42
 15-42
 
-35
+436.911
 Décision
 06.05.2015
 06.05.2015
@@ -2289,8 +2284,10 @@ Décision
 22.06.2016
 22.06.2016
 22.06.2016
+20.09.2017
+20.09.2017
 
-436.911
+34
 Entrée en vigueur
 01.08.2015
 01.08.2015
@@ -2315,6 +2312,8 @@ Entrée en vigueur
 01.09.2016
 01.09.2016
 01.09.2016
+01.02.2018
+01.02.2018
 
 Elément
 
@@ -2345,6 +2344,8 @@ Art. 15b al. 6
 Art. 30a al. 1
 Titre T5
 Art. T5-1
+Art. 37 al. 1
+Art. 37 al. 2
 
 modifié
 modifié
@@ -2369,6 +2370,8 @@ introduit
 modifié
 introduit
 introduit
+abrogé
+modifié
 
 15-42
 15-42
@@ -2393,10 +2396,12 @@ introduit
 16-045
 16-045
 16-045
+17-044
+17-044
+
+35
 
 436.911
-
-36
 
 Tableau des modifications par disposition
 Elément
@@ -2618,9 +2623,9 @@ modifié
 08-114
 08-114
 
-37
-
 436.911
+
+36
 
 Elément
 
@@ -2669,7 +2674,7 @@ Art. 36 al. 6
 Art. 37
 Art. 37
 Art. 37 al. 1
-Art. 37 al. 1, a
+Art. 37 al. 1
 
 30.10.2013
 25.05.2011
@@ -2714,7 +2719,7 @@ Art. 37 al. 1, a
 12.03.2008
 06.05.2015
 06.05.2015
-10.01.2013
+20.09.2017
 
 Entrée en vigueur
 01.01.2014
@@ -2760,7 +2765,7 @@ Entrée en vigueur
 01.06.2008
 01.08.2015
 01.08.2015
-01.08.2013
+01.02.2018
 
 Modification
 
@@ -2809,7 +2814,7 @@ modifié
 modifié
 titre modifié
 modifié
-modifié
+abrogé
 
 13-95
 11-50
@@ -2854,17 +2859,19 @@ modifié
 08-37
 15-42
 15-42
-13-9
+17-044
+
+37
 
 436.911
-
-38
 
 Elément
 
 Décision
 
 Art. 37 al. 1, a
+Art. 37 al. 1, a
+Art. 37 al. 2
 Art. 38
 Art. 38 al. 1
 Art. 38 al. 1
@@ -2906,10 +2913,10 @@ Art. 50 al. 1
 Art. 50 al. 2
 Art. 52
 Art. 52 al. 2
-Art. 52 al. 3
-Art. 53
 
 10.01.2013
+10.01.2013
+20.09.2017
 06.05.2015
 10.01.2013
 10.01.2013
@@ -2951,11 +2958,11 @@ Art. 53
 24.02.2016
 12.03.2008
 09.11.2011
-25.05.2011
-06.05.2015
 
 Entrée en vigueur
+01.08.2013
 01.01.2014
+01.02.2018
 01.08.2015
 01.08.2013
 01.01.2014
@@ -2997,14 +3004,14 @@ Entrée en vigueur
 01.08.2016
 01.06.2008
 01.01.2012
-01.08.2011
-01.08.2015
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -3046,10 +3053,10 @@ modifié
 abrogé
 modifié
 modifié
-introduit
-titre modifié
 
+13-9
 13-95
+17-044
 15-42
 13-9
 13-95
@@ -3091,17 +3098,17 @@ titre modifié
 16-020
 08-37
 11-134
-11-50
-15-42
-
-39
 
 436.911
+
+38
 
 Elément
 
 Décision
 
+Art. 52 al. 3
+Art. 53
 Art. 53 al. 1
 Art. 53 al. 2
 Art. 55 al. 1
@@ -3126,6 +3133,8 @@ Art. T4-1
 Titre T5
 Art. T5-1
 
+25.05.2011
+06.05.2015
 06.05.2015
 06.05.2015
 09.11.2011
@@ -3151,6 +3160,8 @@ Art. T5-1
 22.06.2016
 
 Entrée en vigueur
+01.08.2011
+01.08.2015
 01.08.2015
 01.08.2015
 01.01.2012
@@ -3179,6 +3190,8 @@ Modification
 
 Référence ROB
 
+introduit
+titre modifié
 modifié
 introduit
 modifié
@@ -3203,6 +3216,8 @@ introduit
 introduit
 introduit
 
+11-50
+15-42
 15-42
 15-42
 11-134
