@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.310"
 title: "Kantonales Gleichstellungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84571/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/84576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17133"
 format: "pdf-layout"
 ---
@@ -61,13 +61,13 @@ Dieses Gesetz regelt die Organisation und das Verfahren für die Ausführung des
 
 <sup>3</sup> Führen die durch Gesamtarbeitsvertrag eingesetzten Organe das Schlichtungsverfahren durch, so ist der Klage eine von den Schlichtungsorganen ausgestellte Bescheinigung über den Abschluss und das Ergebnis des Schlichtungsverfahrens beizulegen.
 
-###### § 7 Aufsicht
+###### § 7[^8] Aufsicht
 
-Die Schlichtungsstelle steht unter der Aufsicht des Regierungsrates.
+Die Schlichtungsstelle steht unter der Aufsicht des Kantonsgerichtes.
 
 # III. Gerichtliche Verfahren
 
-###### § 8[^8] Privatrechtliche Arbeitsverhältnisse
+###### § 8[^9] Privatrechtliche Arbeitsverhältnisse
 
 Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten Verfahren nach der Schweizerischen Zivilprozessordnung beurteilt.
 
@@ -75,7 +75,7 @@ Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten V
 
 <sup>1</sup> Die Verwaltungsbehörden und die Gerichte des Kantons und der Bezirke befinden mittels Verfügungen über die Unterlassung, die Beseitigung und die Feststellung von Diskriminierungen im Erwerbsleben.
 
-<sup>2</sup> Für den Erlass dieser Verfügungen ist das Verwaltungsrechtspflegegesetz[^9] anwendbar.
+<sup>2</sup> Für den Erlass dieser Verfügungen ist das Verwaltungsrechtspflegegesetz[^10] anwendbar.
 
 ###### § 10 Verwaltungsrechtspflege
 
@@ -85,7 +85,7 @@ Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten V
 
 <sup>3</sup> Kommt keine Einigung zustande, ist innert 20 Tagen seit Eröffnung der Schlichtungsbescheinigung Beschwerde einzureichen.
 
-# IV. Gleichstellungskommission[^10]
+# IV. Gleichstellungskommission[^11]
 
 ###### § 11 Wahl
 
@@ -133,26 +133,27 @@ Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten V
 
 Die Kommission kann mit Förderungsbeiträgen Programme und Tätigkeiten unterstützen, die neuartig sind und vom Bund nicht unterstützt werden.
 
-# V. Schlussbestimmungen[^11]
+# V. Schlussbestimmungen[^12]
 
-###### § 17[^12] Referendum, Publikation, Inkrafttreten
+###### § 17[^13] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^13]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^14]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-116 mit Änderungen vom 10. September 1997 (GS 19-208), vom 18. November 2009 (Justizverordnung, GS 22-82m) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-116 mit Änderungen vom 10. September 1997 (GS 19-208), vom 18. November 2009 (Justizverordnung, GS 22-82m), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9e).
 [^2]: Fassung vom 10. September 1997.
 [^3]: BbI 1995 S. 382 ff.
 [^4]: Fassung vom 10. September 1997.
 [^5]: Abs. 2 neu eingefügt am 10. September 1997.
 [^6]: Abs. 1 in der Fassung vom 18. November 2009.
 [^7]: Abs. 2 in der Fassung vom 18. November 2009.
-[^8]: Fassung vom 18. November 2009.
-[^9]: SRSZ 234.110.
-[^10]: Abschnitt IV., §§ 11 bis 16, neu eingefügt am 10. September 1997.
-[^11]: Fassung vom 10. September 1997.
-[^12]: Bisheriger § 12 in der Nummerierung vom 10. September 1997; Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^13]: Am 1. Juli 1996 in Kraft getreten (AbI 1996 900). Inkrafttreten der Änderungen vom 10. September 1997 am 1. Januar 1998 (Abl 1997 1640), vom 18. November 2009 am 1. Ja-nuar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974.
+[^8]: Fassung vom 25. Oktober 2017.
+[^9]: Fassung vom 18. November 2009.
+[^10]: SRSZ 234.110.
+[^11]: Abschnitt IV., §§ 11 bis 16, neu eingefügt am 10. September 1997.
+[^12]: Fassung vom 10. September 1997.
+[^13]: Bisheriger § 12 in der Nummerierung vom 10. September 1997; Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^14]: Am 1. Juli 1996 in Kraft getreten (AbI 1996 900). Inkrafttreten der Änderungen vom 10. September 1997 am 1. Januar 1998 (Abl 1997 1640), vom 18. November 2009 am 1. Ja-nuar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83).
