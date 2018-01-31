@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/667"
 title: "Ordinanza del 23 settembre 2011 sul registro fondiario (ORF)"
 short: "ORF"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-667-20170101-it-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-667-20180201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul registro fondiario
 211.432.1
 
 (ORF)
-del 23 settembre 2011 (Stato 1° gennaio 2017)
+del 23 settembre 2011 (Stato 1° febbraio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 943 capoverso 2, 945 capoverso 2, 949 capoverso 1,
@@ -121,6 +121,7 @@ ed elettroniche sono considerate equivalenti:
 4
 5
 6
+7
 
 2
 
@@ -135,8 +136,8 @@ b.
 
 atto pubblico:
 1. documento cartaceo redatto secondo il diritto cantonale,
-2. documento elettronico redatto secondo l’articolo 3 dell’ordinanza del
-23 settembre 20116 sugli atti pubblici in forma elettronica (OAPuE);
+2.6 documento elettronico redatto secondo l’ordinanza del 8 dicembre
+20177 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE);
 
 c.
 
@@ -148,15 +149,20 @@ d.
 
 notificazione:
 1. consegna di un documento cartaceo,
-2. trasmissione di un documento elettronico mediante un’apposita piattaforma secondo le disposizioni dell’articolo 40.
 
 RS 211.432.2
 RS 220
-RS 943.033
+Nuovo testo giusta il n. II 3 dell’all. all’O dell’8 dic. 2017 sulla realizzazione di atti
+pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+RS 211.435.1
 
 Registro fondiario. O
 
+2.
+
 211.432.1
+
+trasmissione di un documento elettronico mediante un’apposita piattaforma secondo le disposizioni dell’articolo 40.
 
 2 L’uso
 
@@ -215,15 +221,15 @@ b.
 
 procedere a ispezioni degli uffici del registro fondiario;
 
-c.
-
-controllare progetti e strategie dei Cantoni per la tenuta del registro fondiario, verificare l’idoneità e la conformità dei sistemi al diritto federale;
-
 3
 
 211.432.1
 
 Disposizioni di complemento e d’applicazione del CC
+
+c.
+
+controllare progetti e strategie dei Cantoni per la tenuta del registro fondiario, verificare l’idoneità e la conformità dei sistemi al diritto federale;
 
 d.
 
@@ -292,8 +298,9 @@ Suddivisione del foglio del libro mastro
 1 I dati del foglio del libro mastro, assieme alle rispettive osservazioni giuridica-
 
 mente rilevanti (art. 130), devono essere suddivisi nelle seguenti rubriche:
-
 4
+
+Registro fondiario. O
 
 a.
 
@@ -302,8 +309,6 @@ proprietà;
 b.
 
 servitù;
-
-Registro fondiario. O
 
 c.
 
@@ -519,7 +524,7 @@ Intavolazione di diritti per sé stanti e permanenti e di miniere
 
 scritta dell’avente diritto:
 
-7
+8
 
 a.
 
@@ -528,7 +533,7 @@ diritti per sé stanti e permanenti relativi a fondi:
 trent’anni almeno o per un tempo indeterminato e trasferibili (art. 943
 cpv. 1 n. 2 CC),
 2. diritti d’acqua sopra acque pubbliche concessi per trent’anni almeno
-(art. 59 della L del 22 dic. 19167 sulle forze idriche);
+(art. 59 della L del 22 dic. 19168 sulle forze idriche);
 
 b.
 
@@ -653,7 +658,7 @@ le menzioni, eccezion fatta per:
 1. i blocchi del registro fondiario di cui agli articoli 55 capoverso 1 e 56,
 2. le restrizioni del diritto di alienazione destinate a garantire lo scopo di
 previdenza di cui all’articolo 30e capoverso 2 della legge federale del
-25 giugno 19828 sulla previdenza professionale per la vecchiaia, i
+25 giugno 19829 sulla previdenza professionale per la vecchiaia, i
 superstiti e l’invalidità (LPP),
 3. le restrizioni della proprietà miranti a conservare la destinazione previste dalle norme federali e cantonali che promuovono la costruzione di
 abitazioni e le abitazioni in proprietà,
@@ -681,7 +686,7 @@ in serie.
 
 esso designata può allestire un indice svizzero dei fondi che consenta, mediante reti
 di dati pubbliche, l’accesso ai dati consultabili anche senza far valere un interesse.
-8
+9
 
 RS 831.40
 
@@ -712,7 +717,7 @@ compiti legali;
 b.
 
 le banche, la Posta Svizzera, le casse pensioni, le assicurazioni e le istituzioni riconosciute dalla Confederazione ai sensi dell’articolo 76 capoverso 1
-lettera a della legge federale del 4 ottobre 19919 sul diritto fondiario rurale
+lettera a della legge federale del 4 ottobre 199110 sul diritto fondiario rurale
 (LDFR), ai dati necessari per l’adempimento dei loro compiti in materia di
 ipoteche;
 
@@ -768,7 +773,7 @@ Accesso ampliato: procedura
 
 una procedura elettronica di richiamo dei dati.
 
-9
+10
 
 10
 
@@ -834,23 +839,23 @@ un’apposita indicazione se si tratta di un’istituzione secondo il diritto ca
 5 Possono essere allestiti estratti anche dal libro giornale, dai registri ausiliari e dai
 
 documenti giustificativi.
-Art. 32
+Art. 3211
 
-Allestimento di estratti
+Allestimento di estratti ufficiali
 
-1 Gli estratti elettronici del registro fondiario informatizzato sono firmati conforme-
-
-mente all’articolo 44 capoverso 1.
-2 Gli
+1 Gli
 
 estratti cartacei del registro fondiario informatizzato sono stampe dei dati
 presenti nel sistema e sono autenticati dalla persona competente dell’ufficio del
 registro fondiario mediante l’apposizione di data e firma.
 
-3 Gli estratti dal registro fondiario cartaceo sono allestiti sotto forma di copie o
+2 Gli estratti cartacei dal registro fondiario cartaceo sono allestiti sotto forma di
 
-trascrizioni e sono autenticati dalla persona competente dell’ufficio del registro
-fondiario mediante l’apposizione di data e firma. Se la situazione non richiede
+copie o trascrizioni e sono autenticati dalla persona competente dell’ufficio del
+registro fondiario mediante l’apposizione di data e firma. Se la situazione non ri11
+
+Nuovo testo giusta il n. II 3 dell’all. all’O dell’8 dic. 2017 sulla realizzazione di atti
+pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
 
 11
 
@@ -858,11 +863,13 @@ fondiario mediante l’apposizione di data e firma. Se la situazione non richied
 
 Disposizioni di complemento e d’applicazione del CC
 
-altrimenti, gli estratti allestiti come copie di un foglio del libro mastro possono
-riportare anche dati cancellati.
-4 I Cantoni possono offrire estratti elettronici del registro fondiario cartaceo. In tal
+chiede altrimenti, gli estratti allestiti come copie di un foglio del libro mastro possono riportare anche dati cancellati.
+3 L’allestimento di estratti ufficiali elettronici del registro fondiario informatizzato è
 
-caso essi sono firmati conformemente all’articolo 44 capoverso 1.
+retto dall’OAPuE12.
+4 I Cantoni possono offrire estratti ufficiali elettronici del registro fondiario cartaceo.
+
+L’allestimento è retto dall’OAPuE.
 Art. 33
 
 Copie e stampe non autenticate
@@ -909,17 +916,21 @@ Conservazione dei documenti giustificativi cartacei
 1 I documenti giustificativi cartacei sono numerati in modo progressivo o secondo il
 
 numero d’ordine del libro giornale.
-2 I documenti giustificativi determinanti per l’iscrizione nel libro mastro sono con-
-
-servati ordinatamente, a tempo indeterminato e in modo sicuro.
+12
 
 12
+
+RS 211.435.1
 
 Registro fondiario. O
 
 211.432.1
 
+2 I documenti giustificativi determinanti per l’iscrizione nel libro mastro sono con-
+
+servati ordinatamente, a tempo indeterminato e in modo sicuro.
 3 I documenti giustificativi vengono consegnati unicamente a tribunali e soltanto
+
 contro ricevuta. Una trascrizione o una copia autenticata dall’ufficio del registro
 fondiario rimane negli atti del registro fondiario. Al termine del procedimento giudiziario i documenti sono restituiti all’ufficio del registro fondiario.
 4 I documenti giustificativi possono essere conservati in un luogo sicuro al di fuori
@@ -961,7 +972,6 @@ Ammissibilità richieste in forma elettronica e diritto applicabile
 1 I Cantoni possono autorizzare la comunicazione elettronica per i propri uffici del
 
 registro fondiario.
-
 13
 
 211.432.1
@@ -971,7 +981,7 @@ Disposizioni di complemento e d’applicazione del CC
 2 Se
 
 non previsto altrimenti dal diritto del registro fondiario, la comunicazione
-elettronica è disciplinata per analogia dall’ordinanza del 18 giugno 201010 sulla
+elettronica è disciplinata per analogia dall’ordinanza del 18 giugno 201013 sulla
 comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché
 di procedure di esecuzione e fallimento.
 Art. 40
@@ -981,7 +991,7 @@ Trasmissione
 1 Le richieste in forma elettronica possono essere fatte pervenire agli uffici del
 
 registro fondiario mediante le piattaforme di trasmissione di cui agli articoli 2 e 4
-dell’ordinanza del 18 giugno 201011 sulla comunicazione per via elettronica
+dell’ordinanza del 18 giugno 201014 sulla comunicazione per via elettronica
 nell’ambito di procedimenti civili e penali nonché di procedure di esecuzione e
 fallimento oppure mediante le pagine Internet della Confederazione o dei Cantoni,
 se queste ultime:
@@ -989,9 +999,9 @@ a.
 
 garantiscono la riservatezza (criptaggio) dei dati; e
 
-b.12 rilasciano una ricevuta munita di sigillo elettronico regolamentato e di una
+b.15 rilasciano una ricevuta munita di sigillo elettronico regolamentato e di una
 marca temporale elettronica ai sensi dell’articolo 2 lettera d e i della legge
-del 18 marzo 201613 sulla firma elettronica (FiEle).
+del 18 marzo 201616 sulla firma elettronica (FiEle).
 2 Il DFGP può disciplinare lo svolgimento e l’automazione della comunicazione
 
 elettronica, segnatamente in riferimento a moduli, formato e struttura dei dati, processi operativi e procedure di trasmissione alternative.
@@ -1018,10 +1028,10 @@ Momento della ricezione
 Le richieste risultano consegnate all’ufficio del registro fondiario nel momento
 indicato sulla ricevuta della piattaforma di trasmissione come momento della ricezione.
 
-10
-11
-12
 13
+14
+15
+16
 
 14
 
@@ -1041,8 +1051,11 @@ Notifiche dell’ufficio del registro fondiario
 
 1 Le notifiche dell’ufficio del registro fondiario devono essere provviste di una firma
 
-elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle14.15
-2 I certificati devono contenere i seguenti attributi:16
+elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle17.18
+1bis Se il documento da notificare è un atto pubblico o un’autenticazione in forma
+
+elettronica secondo l’OAPuE19, si applicano le corrispondenti disposizioni.20
+2 I certificati devono contenere i seguenti attributi:21
 
 a.
 
@@ -1083,26 +1096,31 @@ Principio della notificazione
 1 L’ufficio del registro fondiario può eseguire iscrizioni nel registro fondiario sol-
 
 tanto su notificazione.
-2 Sono fatti salvi i casi in cui il Codice civile e la presente ordinanza prevedano la
-
-procedura d’ufficio.
-
-14
-15
-16
+17
+18
+19
+20
+21
 
 RS 943.03
 Nuovo testo giusta il n. II 3 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
 vigore dal 1° gen. 2017 (RU 2016 4667).
+RS 211.435.1
+Introdotto dal n. II 3 dell’all. all’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e
+autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
 Nuovo testo giusta il n. II 3 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
 vigore dal 1° gen. 2017 (RU 2016 4667).
 
 15
 
 211.432.1
-Art. 47
 
 Disposizioni di complemento e d’applicazione del CC
+
+2 Sono fatti salvi i casi in cui il Codice civile e la presente ordinanza prevedano la
+
+procedura d’ufficio.
+Art. 47
 
 Contenuto della notificazione
 
@@ -1305,10 +1323,10 @@ lavori sul fondo interessato (art. 841 cpv. 3 CC).
 zione di una rappresentanza secondo l’articolo 962a CC.
 5 I discendenti di un locatore di un’azienda agricola possono notificare la menzione
 
-di un diritto preferenziale di affitto (art. 5 della LF del 4 ott. 198517 sull’affitto
+di un diritto preferenziale di affitto (art. 5 della LF del 4 ott. 198522 sull’affitto
 agricolo).
 
-17
+22
 
 18
 
@@ -1326,14 +1344,14 @@ Restrizioni della facoltà di disporre in virtù del diritto federale
 
 tiva, il coniuge o il partner registrato possono notificare la menzione della restrizione
 della facoltà di disporre su un fondo come previsto dall’articolo 178 capoverso 3 CC
-o dall’articolo 22 capoverso 2 della legge del 18 giugno 200418 sull’unione domestica registrata.
+o dall’articolo 22 capoverso 2 della legge del 18 giugno 200423 sull’unione domestica registrata.
 2 Gli istituti di previdenza possono notificare la menzione di una restrizione del
-diritto di alienazione destinata a garantire lo scopo di previdenza secondo l’articolo 30e capoverso 2 LPP19 soltanto con il consenso del proprietario.
+diritto di alienazione destinata a garantire lo scopo di previdenza secondo l’articolo 30e capoverso 2 LPP24 soltanto con il consenso del proprietario.
 3 Il giudice del fallimento o del concordato e l’ufficio d’esecuzione e fallimenti
 
 competente possono notificare l’iscrizione delle menzioni previste dagli articoli 176
-capoverso 2, 296, 319 e 345 della legge federale dell’11 aprile 188920 sulla esecuzione e sul fallimento e dall’articolo 23a del regolamento del Tribunale federale del
-23 aprile 192021 concernente la realizzazione forzata di fondi.
+capoverso 2, 296, 319 e 345 della legge federale dell’11 aprile 188925 sulla esecuzione e sul fallimento e dall’articolo 23a del regolamento del Tribunale federale del
+23 aprile 192026 concernente la realizzazione forzata di fondi.
 Art. 56
 
 Blocco del registro fondiario
@@ -1341,31 +1359,31 @@ Blocco del registro fondiario
 Il proprietario o l’autorità competente può notificare la menzione di un blocco del
 registro fondiario se è stata pronunciata una decisione esecutiva riguardante:
 
-18
-19
-20
-21
-22
 23
 24
 25
+26
+27
+28
+29
+30
 
 a.
 
 un sequestro nell’ambito della procedura penale (art. 266 cpv. 3 Codice di
-procedura penale22) e della procedura penale amministrativa (art. 46 della
-LF del 22 mar. 197423 sul diritto penale amministrativo);
+procedura penale27) e della procedura penale amministrativa (art. 46 della
+LF del 22 mar. 197428 sul diritto penale amministrativo);
 
 b.
 
 un provvedimento cautelare in un processo civile (art. 262 lett. c Codice di
-procedura civile24), fatti salvi i casi per cui il Codice civile prevede
+procedura civile29), fatti salvi i casi per cui il Codice civile prevede
 un’annotazione (art. 960 e 961 CC);
 
 c.
 
 provvedimenti cautelari ordinati dall’autorità competente in applicazione
-della legge federale del 16 dicembre 198325 sull’acquisto di fondi da parte di
+della legge federale del 16 dicembre 198330 sull’acquisto di fondi da parte di
 persone all’estero;
 
 d.
@@ -1391,15 +1409,15 @@ Disposizioni di complemento e d’applicazione del CC
 
 Diritto fondiario rurale
 
-L’autorità competente secondo l’articolo 80 LDFR26 notifica la menzione
+L’autorità competente secondo l’articolo 80 LDFR31 notifica la menzione
 dell’assoggettamento o dell’esenzione dall’assoggettamento di un fondo al diritto
-fondiario rurale (art. 86 LDFR, art. 3 dell’O del 4 ott. 199327 sul diritto fondiario
+fondiario rurale (art. 86 LDFR, art. 3 dell’O del 4 ott. 199332 sul diritto fondiario
 rurale).
 Art. 58
 
 Rapporto di trust
 
-La menzione di un rapporto di trust (art. 149d della LF del 18 dic. 198728 sul diritto
+La menzione di un rapporto di trust (art. 149d della LF del 18 dic. 198733 sul diritto
 internazionale privato) è iscritta sulla base di:
 a.
 
@@ -1435,7 +1453,7 @@ Modifiche dei confini nazionali
 
 1 Se i confini nazionali devono essere modificati, il servizio cantonale di vigilanza
 
-sulle misurazioni giusta l’articolo 42 capoverso 1 OMU29 notifica per la menzione la
+sulle misurazioni giusta l’articolo 42 capoverso 1 OMU34 notifica per la menzione la
 modifica all’ufficio del registro fondiario del circondario interessato.
 2 L’ufficio del registro fondiario iscrive la menzione nei fogli del libro mastro dei
 
@@ -1451,10 +1469,10 @@ Diritti legali di passo
 Il diritto cantonale può prevedere che per i diritti legali di passo di carattere permanente (art. 696 cpv. 2 CC) la menzione sia apposta d’ufficio; esso designa in tal caso
 le autorità competenti e la procedura da seguire.
 
-26
-27
-28
-29
+31
+32
+33
+34
 
 20
 
@@ -1508,7 +1526,7 @@ Acquisto mediante iscrizione
 prietà (art. 656 cpv. 1 CC), l’attestazione del titolo giuridico da produrre per il
 trasferimento della proprietà è fornita mediante i seguenti documenti giustificativi:
 
-30
+35
 
 a.
 
@@ -1529,7 +1547,7 @@ d.
 
 in caso d’esercizio di un diritto di prelazione: il contratto d’acquisto e la
 dichiarazione con cui il titolare del diritto di prelazione esercita il proprio
-diritto; in caso di diritto di prelazione contrattuale che non sia già stato annotato, anche il patto di prelazione (art. 216 cpv. 2 e 3 CO30);
+diritto; in caso di diritto di prelazione contrattuale che non sia già stato annotato, anche il patto di prelazione (art. 216 cpv. 2 e 3 CO35);
 
 RS 220
 
@@ -1930,7 +1948,7 @@ diritti di acquisto e di ricupera;
 
 b.
 
-diritti di prelazione con prezzo fissato anticipatamente (art. 216 cpv. 2 CO31,
+diritti di prelazione con prezzo fissato anticipatamente (art. 216 cpv. 2 CO36,
 art. 712c cpv. 1 CC);
 
 c.
@@ -1944,7 +1962,7 @@ scioglimento della comproprietà (art. 650 cpv. 2 CC);
 e.
 
 soppressione o modifica del diritto all’attribuzione nel diritto fondiario
-rurale (art. 39 LDFR32);
+rurale (art. 39 LDFR37);
 
 f.
 
@@ -1963,8 +1981,8 @@ annotazioni connesse a servitù (art. 740a, 779a cpv. 2 CC).
 
 quali con l’alienazione del fondo la qualità di socio passa all’acquirente (art. 850
 cpv. 3 CO) è sufficiente una copia autenticata dello statuto.
-31
-32
+36
+37
 
 RS 220
 RS 211.412.11
@@ -2122,7 +2140,7 @@ diario verifica se il richiedente e la persona iscritta coincidono.
 2 Se la notificazione è presentata da una persona che ha acquisito un diritto già prima
 
 dell’iscrizione (art. 656 cpv. 2, 665 cpv. 2 e 3, 836, 963 cpv. 2 CC, art. 34 cpv. 3
-LDFR33, art. 22 cpv. 1, 52 e 73 cpv. 2 LFus), l’ufficio del registro fondiario verifica
+LDFR38, art. 22 cpv. 1, 52 e 73 cpv. 2 LFus), l’ufficio del registro fondiario verifica
 se il richiedente e l’avente diritto coincidono.
 3 Se la notificazione è presentata dall’avente diritto in base all’iscrizione (art. 964
 
@@ -2135,7 +2153,7 @@ Verifica in caso di notificazione da parte di un’autorità
 Se la notificazione è presentata da un’autorità o da una persona con compiti pubblici
 (ufficio del registro fondiario, pubblico ufficiale, autorità giudiziaria, delle esecuzioni o dei fallimenti), l’ufficio del registro fondiario ne verifica la competenza per
 la notificazione.
-33
+38
 
 RS 211.412.11
 
@@ -2156,9 +2174,9 @@ ne richiede l’autenticazione.
 non è necessaria.
 3 L’autenticazione
 
-elettronica di una firma elettronica è retta dall’articolo 14
+elettronica di una firma elettronica è retta dall’OAPuE39, in
+particolare dall’articolo 16 OAPuE.40
 
-OAPuE34.
 Art. 87
 
 Richieste incomplete
@@ -2198,11 +2216,14 @@ o se l’autorizzazione è negata, l’ufficio del registro fondiario respinge l
 guita nel libro mastro o se la relativa richiesta è stata respinta con decisione passata
 in giudicato.
 
-34
+39
+40
 
 30
 
-RS 943.033
+RS 211.435.1
+Nuovo testo giusta il n. II 3 dell’all. all’O dell’8 dic. 2017 sulla realizzazione di atti
+pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
 
 Registro fondiario. O
 
@@ -2844,7 +2865,7 @@ Trasferimento per legge dei diritti del creditore di un credito parziale
 
 1 Se i diritti del creditore di un credito parziale sono trasferiti per legge a un nuovo
 
-creditore (art. 110 CO35), su richiesta dei creditori interessati e adeguatamente
+creditore (art. 110 CO41), su richiesta dei creditori interessati e adeguatamente
 ridotto del pegno precedente, è iscritto un pegno parziale per tale importo e con lo
 stesso posto del pegno.
 2 Se il pegno parziale è di rango posteriore rispetto al pegno attuale, il posto del
@@ -2872,7 +2893,7 @@ Se sono iscritti diritti di pegno immobiliare oppure oneri fondiari nei fogli de
 mastro di quote di comproprietà o di unità di piano, una menzione al riguardo è
 inserita d’ufficio nel foglio del fondo di base.
 
-35
+41
 
 RS 220
 
@@ -3769,9 +3790,9 @@ queste devono ancora essere approvate.
 3 Per
 
 il rimanente la procedura è retta dagli articoli 27k–27n dell’ordinanza del
-25 novembre 199836 sull’organizzazione del Governo e dell’Amministrazione.
+25 novembre 199842 sull’organizzazione del Governo e dell’Amministrazione.
 
-36
+42
 
 RS 172.010.1
 
@@ -3790,7 +3811,7 @@ Art. 161
 
 Diritto previgente: abrogazione
 
-Il regolamento del 22 febbraio 191037 per il registro fondiario è abrogato.
+Il regolamento del 22 febbraio 191043 per il registro fondiario è abrogato.
 Art. 162
 
 Modifica del diritto vigente
@@ -3814,7 +3835,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-37
+43
 
 52
 
@@ -3829,9 +3850,9 @@ Allegato
 (art. 162)
 
 Modifica del diritto vigente
-…38
+…44
 
-38
+44
 
 Le mod. possono essere consultate alla RU 2011 4659.
 
