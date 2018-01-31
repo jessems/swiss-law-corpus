@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/3104/show_as_json"
+version: "2018-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/3233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Gymnasialbildung
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2017)
+vom 19.06.2001 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -48,7 +48,7 @@ beschliesst:
 
 ###### § 2 Ausbildungsgänge
 
-<sup>1</sup> Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule führen zur schweizerisch anerkannten Maturität.
+<sup>1</sup> Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule für Erwachsene führen zur schweizerisch anerkannten Maturität. \*
 
 <sup>2</sup> Die Maturitätsprüfungen richten sich nach dem Reglement über die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^2]. \*
 
@@ -64,7 +64,7 @@ beschliesst:
 
 <sup>1</sup> Grundlagenfächer sind Deutsch, Französisch oder Italienisch, Englisch oder Latein oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Philosophie, Bildnerisches Gestalten und/oder Musik.
 
-<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik, Turnen und Sport, Religionskunde und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
+<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik, Sport, Religionskunde und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind. \*
 
 ###### § 5 Schwerpunkt- und Ergänzungsfächer
 
@@ -128,9 +128,10 @@ beschliesst:
 
 <sup>1</sup> Die Schulkommission
 
-- a. überprüft die Umsetzung der kantonalen Strategie sowie des Konzeptes für die Qualitätssicherung und -entwicklung an der Schule,
+- a. \* überprüft die Umsetzung der Massnahmen aus der kantonalen Strategie, die Erreichung der Jahresziele der Schule und die Umsetzung der Massnahmen der Qualitätssicherung und -entwicklung an der Schule,
+- a<sup>bis</sup>. \* nimmt den jährlichen Bericht der Schulleitung zur Kenntnis,
 - b. sorgt im Rahmen der kantonalen Mittelschulpolitik zusammen mit der Schulleitung für die Verankerung der Schule in der Region,
-- c. arbeitet mit der Schulleitung zusammen und wird von ihr regelmässig über das Angebot, die Organisation und den Schulbetrieb informiert,
+- c. \* arbeitet mit der Schulleitung und der Dienststelle Gymnasialbildung zusammen und wird von ihnen regelmässig über das Angebot, die Organisation, den Schulbetrieb und übergeordnete Themen aus dem Bildungsbereich informiert,
 - d. pflegt den Kontakt zu den Lehrpersonen,
 - e. gibt sich ein Geschäftsreglement.
 
@@ -354,7 +355,7 @@ beschliesst:
 
 <sup>3</sup> Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
 
-<sup>4</sup> Die Promotion kann Lernenden verweigert werden, wenn sie mehr als einen Sechstel der erteilten Unterrichtsstunden nicht besucht haben.
+<sup>4</sup> Die Promotion und die Zulassung zu den Abschlussprüfungen kann Lernenden verweigert werden, wenn sie nicht mindestens 85 Prozent des Präsenzunterrichts und 85 Prozent der Unterrichtstunden in den einzelnen Fächer besucht haben. \*
 
 ###### § 34 Notendurchschnitt und Mangelpunkte
 
@@ -595,8 +596,10 @@ G 2001 170
 | § 1 Abs. 1 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
 | § 1 Abs. 2 | 27.06.2017 | 01.08.2017 | geändert | G 2017-072 |
 | § 1 Abs. 3 | 27.06.2017 | 01.08.2017 | aufgehoben | G 2017-072 |
+| § 2 Abs. 1 | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
 | § 2 Abs. 2 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
 | § 4 | 15.04.2008 | 01.08.2008 | geändert | G 2008 162 |
+| § 4 Abs. 2 | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
 | § 5 Abs. 2 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
 | § 8 Abs. 1 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
 | § 8 Abs. 3 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
@@ -605,6 +608,9 @@ G 2001 170
 | § 9a | 15.01.2008 | 20.01.2008 | eingefügt | G 2008 13 |
 | § 10 Abs. 3 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
 | § 11 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
+| § 11 Abs. 1, a. | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
+| § 11 Abs. 1, a<sup>bis</sup>. | 16.01.2018 | 01.02.2018 | eingefügt | G 2018-008 |
+| § 11 Abs. 1, c. | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
 | § 12 Abs. 2 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
 | § 13 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
 | § 18 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
@@ -620,6 +626,7 @@ G 2001 170
 | § 31 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
 | § 33 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
 | § 33a | 27.10.2009 | 01.08.2010 | eingefügt | G 2009 341 |
+| § 33a Abs. 4 | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
 | § 35 | 27.10.2009 | 01.08.2010 | aufgehoben | G 2009 341 |
 | § 36 | 27.10.2009 | 01.08.2010 | aufgehoben | G 2009 341 |
 | § 37 | 27.10.2009 | 01.08.2010 | aufgehoben | G 2009 341 |
@@ -685,6 +692,12 @@ G 2001 170
 | 18.12.2012 | 01.08.2013 | § 39 Abs. 2 | eingefügt | G 2012 419 |
 | 27.06.2017 | 01.08.2017 | § 1 Abs. 2 | geändert | G 2017-072 |
 | 27.06.2017 | 01.08.2017 | § 1 Abs. 3 | aufgehoben | G 2017-072 |
+| 16.01.2018 | 01.02.2018 | § 2 Abs. 1 | geändert | G 2018-008 |
+| 16.01.2018 | 01.02.2018 | § 4 Abs. 2 | geändert | G 2018-008 |
+| 16.01.2018 | 01.02.2018 | § 11 Abs. 1, a. | geändert | G 2018-008 |
+| 16.01.2018 | 01.02.2018 | § 11 Abs. 1, a<sup>bis</sup>. | eingefügt | G 2018-008 |
+| 16.01.2018 | 01.02.2018 | § 11 Abs. 1, c. | geändert | G 2018-008 |
+| 16.01.2018 | 01.02.2018 | § 33a Abs. 4 | geändert | G 2018-008 |
 
 [^1]: SRL Nr. 501
 [^2]: SRL Nr. 506. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
