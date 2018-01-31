@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordinanza del DEFR del 15 novembre 2016 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA-DEFR)"
 short: "OIPSDA-DEFR"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180101-it-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DEFR
 sull’utilizzo di indicazioni di provenienza svizzere
 per le derrate alimentari
 (OIPSDA-DEFR)
-del 15 novembre 2016 (Stato 1° gennaio 2018)
+del 15 novembre 2016 (Stato 1° febbraio 2018)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 visti gli articoli 8 e 9 capoverso 1 dell’ordinanza del 2 settembre 20151 sull’utilizzo
@@ -116,8 +116,7 @@ per treccia al burro.
 
 Cialde
 Cialde prodotte industrialmente per cornetti da gelato
-industriali per
-commestibile.
+industriali per commestibile.
 cornetti da gelato commestibile
 
 31.12.2018
@@ -160,12 +159,14 @@ Per l’utilizzo in caramelle.
 31.12.2018
 
 2
+
 3
 
 2
 
-Aggiornato dal n. I cpv. 1 dell’O del DEFR del 7 giu. 2017 (RU 2017 3403) e dal n. I
-dell’O del DEFR del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6557).
+Aggiornato dal n. I cpv. 1 dell’O del DEFR del 7 giu. 2017 (RU 2017 3403), dai n. I delle
+O del DEFR del 13 nov. 2017 (RU 2017 6557) e dell’8 gen. 2018, in vigore dal
+1° feb. 2018 (RU 2018 49).
 RS 817.022.17
 
 Utilizzo di indicazioni di provenienza svizzere
@@ -194,17 +195,18 @@ di lamponi
 Concentrato di succo di lamponi evaporato sottovuoto.
 Valore Brix 50°–70°. Per l’utilizzo in caramelle.
 
+31.12.2018
+
 Fagioli bianchi
 
 Per l’utilizzo in prodotti di panetteria.
+
+31.12.2018
 
 Fecola di patate Fecola di patate, qualità alimentare. Per l’utilizzo in prodotti
 di panetteria fine e per la produzione di prodotti da spalmare
 sul pane.
 
-31.12.2018
-
-31.12.2018
 31.12.2018
 
 Fibre di
@@ -340,6 +342,13 @@ fuso, miglioratori di panetteria a base di latte, prodotti di
 confetteria e farce in prodotti di panetteria.
 
 31.12.2018
+
+Mele biologiche Per l’utilizzo nei cereali per la prima colazione
+destinate alla
+trasformazione
+industriale
+
+30.9.2018
 
 Miscela di fibre Di frumento, carote e psyllium. Contenuto di fibre: min. 85 %, 31.12.2018
 per l’utilizzo in derrate alimentari vegetariane.
@@ -545,8 +554,8 @@ dell’esclusione
 Caseinato
 di potassio
 
-31.12.2018
 Alimenti speciali, in par- Proteine (N x 6,38) min. 88 %;
+31.12.2018
 ticolare alimenti per lat- Lattosio < 0,3 %;
 tanti e di proseguimento
 e alimenti dietetici a fini Tenore di residui conformemente
@@ -579,9 +588,9 @@ te diritto estero.
 all’articolo 22 dell’ODPPE;
 Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
 del DFI sui requisiti igienici.
-31.12.2018
 Concentrato
 Alimenti per lattanti e di Proteine (N x 6,38) min. 48 %;
+31.12.2018
 di proteine
 proseguimento conforme- Lattosio 35 %;
 di siero di latte, mente ai capitoli 2 e 3
@@ -621,8 +630,8 @@ Termine
 dell’esclusione
 
 Galattoligosac- Alimenti per lattanti e di
-caridi
 proseguimento e alimenti
+caridi
 dietetici a fini medici
 speciali conformemente
 ai capitoli 2 e 3
@@ -681,8 +690,8 @@ di latte, tenore
 di proteine
 min. 92 %
 
-Proteine (N x 6,38) min. 92 %
 Alimenti speciali, in
+Proteine (N x 6,38) min. 92 %
 particolare alimenti per
 nella sostanza secca;
 lattanti e di proseguiLattosio < 0,2 %.
@@ -711,8 +720,8 @@ Lattosio
 per alimenti
 speciali
 
-31.12.2018
 Alimenti per lattanti e di Min. 99 % m/m lattosio anidro
+31.12.2018
 proseguimento e alimenti nella sostanza secca;
 dietetici a fini medici
 Tenore di residui conformemente
@@ -857,8 +866,8 @@ dell’ODPPE o secondo il
 corrispondente diritto
 estero.
 
-31.12.2018
 Proteine (N x 6,38) min. 10,5 %;
+31.12.2018
 Lattosio 80 %;
 Grasso < 1,5 %;
 Tenore di residui conformemente
