@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/61136/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/61138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 701
 Umweltschutzverordnung
 (USV)
-vom 15. Dezember 1998 (Stand 1. Januar 2018)
+vom 15. Dezember 1998 (Stand 1. Februar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz
@@ -653,7 +653,7 @@ Dienststellen fallen und in dieser Verordnung keine anderslautenden Bestimmungen
 
 2
 
-Es unterhält einen Pikettdienst für Öl- und Chemieunfälle.
+Sie unterhält einen Pikettdienst für ABC-Ereignisse. *
 
 § 38
 
@@ -705,12 +705,13 @@ Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) v
 15. Juni 200118.
 1
 
-8.2 Öl-, Chemie- und Strahlenwehr
+8.2 ABC-Wehren (Strahlen-, Bio-, Chemie- und Ölwehr) *
 § 42
 
 Kantonale Stützpunkte und kantonale Strassenrettung
-Einen Ölwehrstützpunkt führen die Feuerwehren von Luzern und Sursee, einen Chemiewehrstützpunkt führt die Feuerwehr von Emmen und einen Strahlenwehrstützpunkt
-die Feuerwehr von Luzern.
+Einen Strahlenwehrstützpunkt (A) führt die Feuerwehr Luzern, einen Bio- und einen
+Chemiewehrstützpunkt (B,C) führt die Feuerwehr Emmen und einen Ölwehrstützpunkt
+(C) führen die Feuerwehren von Luzern und Sursee. *
 1
 
 2
@@ -727,14 +728,15 @@ Das Justiz- und Sicherheitsdepartement 19 kann mit ausserkantonalen Stützpunkte
 § 43
 
 Kantonsexpertinnen und -experten
-Der Regierungsrat ernennt Kantonsexpertinnen und -experten für die Öl-, die Chemieund die Strahlenwehr. Sie sind dem kantonalen Feuerwehrinspektorat unterstellt.
+Der Regierungsrat ernennt Kantonsexpertinnen und -experten für die Strahlenwehr, die
+Biowehr sowie die Chemie- und Ölwehr. Sie sind dem kantonalen Feuerwehrinspektorat
+unterstellt. *
 1
 
 2
 
 Ihre Aufgaben werden in einem Pflichtenheft festgelegt, das vom Justiz- und Sicherheitsdepartement genehmigt werden muss. *
 3
-
 18
 19
 
@@ -751,7 +753,7 @@ Nr. 701
 § 44
 
 Aufgaben des Feuerwehrinspektorats
-Das kantonale Feuerwehrinspektorat leitet in Zusammenarbeit mit den Kantonsexpertinnen und -experten die Ausbildung und sorgt für die nötige Ausrüstung.
+Das kantonale Feuerwehrinspektorat leitet in Zusammenarbeit mit den Kantonsexpertinnen und -experten die Ausbildung und sorgt für die nötige Ausrüstung und deren Beschaffung. *
 1
 
 2
@@ -773,7 +775,7 @@ auf Begehren der Orts- oder der Betriebsfeuerwehr oder der Polizei.
 § 46
 
 Rechnungsführung
-Die Kosten für einen Einsatz der Orts- oder der Betriebsfeuerwehr stellen die Gemeinden direkt der Verursacherin oder dem Verursacher in Rechnung.
+Die Kosten für einen Einsatz der Orts- oder der Betriebsfeuerwehr stellen die Gemeinden gemäss den Weisungen des kantonalen Feuerwehrinspektorats direkt der Verursacherin oder dem Verursacher in Rechnung. *
 1
 
 2
@@ -782,6 +784,11 @@ Die Kosten für einen Einsatz des Stützpunkts stellt die Dienststelle Umwelt un
 3
 
 Die Rechnung für die Stützpunkte führt die Dienststelle Umwelt und Energie.
+
+4
+
+Die Dienststelle Umwelt und Energie kann die Aufgaben gemäss den Absätzen 2 und 3
+im Rahmen einer Leistungsvereinbarung an das kantonale Feuerwehrinspektorat delegieren. *
 
 9 Umweltverträglichkeitsprüfung
 § 47
@@ -802,15 +809,14 @@ Verfahrensvorschriften
 Projekte, die der Umweltverträglichkeitsprüfung unterliegen, müssen gemäss den Bestimmungen des massgeblichen Verfahrens öffentlich aufgelegt werden.
 1
 
-2
-
-Die Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innert einem
-Monat Stellung. *
-
 Nr. 701
 
 15
 
+2
+
+Die Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innert einem
+Monat Stellung. *
 3
 
 Sie beurteilt den Umweltverträglichkeitsbericht nach dem Eingang der Auflageergebnisse in der Regel innert zwei Monaten und nach dem Eingang der Stellungnahmen des
@@ -859,7 +865,6 @@ Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbl
 Aufhebung eines Erlasses
 
 Die Umweltschutzverordnung vom 29. September 198922 wird aufgehoben.
-
 SRL Nr. 736
 K 1989 1865 und G 1990 1 (SRL Nr. 701)
 K 1989 1865 und G 1990 1 (SRL Nr. 701)
@@ -912,10 +917,17 @@ Erlass
 § 35 Abs. 1
 § 35 Abs. 2
 § 36 Abs. 3
+§ 37 Abs. 2
 § 41a
+Titel 8.2
+§ 42 Abs. 1
 § 42 Abs. 4
+§ 43 Abs. 1
 § 43 Abs. 2
+§ 44 Abs. 1
 § 44 Abs. 2
+§ 46 Abs. 1
+§ 46 Abs. 4
 § 47 Abs. 1
 § 48 Abs. 2
 § 48 Abs. 3
@@ -952,10 +964,17 @@ Beschlussdatum
 29.01.2016
 29.01.2016
 29.01.2016
+09.01.2018
 28.01.2003
+09.01.2018
+09.01.2018
 17.11.2000
+09.01.2018
 17.11.2000
+09.01.2018
 17.11.2000
+09.01.2018
+09.01.2018
 18.11.2008
 18.11.2008
 23.03.2004
@@ -992,10 +1011,17 @@ Inkrafttreten
 01.03.2016
 01.03.2016
 01.03.2016
+01.02.2018
 01.02.2003
+01.02.2018
+01.02.2018
 01.01.2001
+01.02.2018
 01.01.2001
+01.02.2018
 01.01.2001
+01.02.2018
+01.02.2018
 01.12.2008
 01.12.2008
 01.04.2004
@@ -1040,6 +1066,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1072,10 +1105,17 @@ G 2017-073
 G 2016 3
 G 2016 3
 G 2016 3
+G 2018-006
 G 2003 8
+G 2018-006
+G 2018-006
 G 2000 346
+G 2018-006
 G 2000 346
+G 2018-006
 G 2000 346
+G 2018-006
+G 2018-006
 G 2008 411
 G 2008 411
 G 2004 166
@@ -1128,6 +1168,13 @@ Beschlussdatum
 27.06.2017
 26.09.2017
 26.09.2017
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
 
 Inkrafttreten
 01.01.1999
@@ -1168,6 +1215,13 @@ Inkrafttreten
 01.03.2017
 01.01.2018
 01.01.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 Erlass
@@ -1208,6 +1262,13 @@ Anhang 1
 § 32a Abs. 4
 § 19 Abs. 1
 § 19a Abs. 1
+§ 37 Abs. 2
+Titel 8.2
+§ 42 Abs. 1
+§ 43 Abs. 1
+§ 44 Abs. 1
+§ 46 Abs. 1
+§ 46 Abs. 4
 
 Änderung
 Erstfassung
@@ -1248,6 +1309,13 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 1998 553
@@ -1288,6 +1356,13 @@ G 2017-073
 G 2017-073
 G 2017-097
 G 2017-097
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
+G 2018-006
 
 Nr. 701-A1
 
