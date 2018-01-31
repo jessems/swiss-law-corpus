@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug und die Bewährungshilfe"
 lang: "de"
-version: "2016-10-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/341.11/versions/959/show_as_json"
+version: "2018-02-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/341.11/versions/1217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2690"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Straf- und Massnahmenvollzug und die Bewährungshilfe
 
-vom 16.12.2014 (Stand 01.10.2016)
+vom 16.12.2014 (Stand 01.02.2018)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -52,7 +52,7 @@ verordnet:
 - a) den Vollzugszeitpunkt strafrechtlicher Sanktionen;
 - b) die Vollzugseinrichtung oder die Massnahmeinstitution;
 - c) Vollzugsöffnungen betreffend nicht gemeingefährliche Personen;
-- d) die Rahmenbedingungen zur Durchführung der gemeinnützigen Arbeit, der Halbgefangenschaft, des Arbeits- und Wohnexternats sowie des tageweisen Vollzugs;
+- d) \* die Rahmenbedingungen zur Durchführung der gemeinnützigen Arbeit, der Halbgefangenschaft, des Arbeits- und Wohnexternats sowie der elektronischen Überwachung;
 - e) die Anordnung der Bewährungshilfe und die Erteilung von Weisungen während der Probezeit.
 
 <sup>4</sup> Die Vollzugsbehörde überwacht die ambulanten Massnahmen sowie die richterlichen Weisungen. Die Vollzugsbehörde kann die Überwachung der Weisungen an die mit der Bewährungshilfe betraute Stelle delegieren, wenn neben der Weisung auch eine Bewährungshilfe angeordnet worden ist.
@@ -67,9 +67,9 @@ verordnet:
 
 <sup>1</sup> Für den Vollzug von Strafen und Schutzmassnahmen gegenüber Jugendlichen ist die Jugendanwaltschaft zuständig[^6].
 
-<sup>2</sup> Im Auftrag der Jugendanwaltschaft vollzieht das Justizsekretariat persönliche Leistungen nach Art. 23 des Jugendstrafgesetzes[^7]. Die Jugendanwaltschaft kann dem Justizsekretariat zudem Freiheitsentzüge nach Art. 25 JStG an volljährig gewordenen Verurteilten zum Vollzug zuweisen.
+<sup>2</sup> Im Auftrag der Jugendanwaltschaft vollzieht das Justizsekretariat persönliche Leistungen nach Art. 23 des Jugendstrafgesetzes[^7]. Die Jugendanwaltschaft kann dem Justizsekretariat zudem Freiheitsentzüge nach Art. 25 des Jugendstrafgesetzes[^8] an volljährig gewordenen Verurteilten zum Vollzug zuweisen.
 
-<sup>3</sup> Kommt eine Kostenbeteiligung nach Art. 45 Abs. 5 und 6 JStPO in Betracht, klärt die Jugendanwaltschaft die finanziellen Verhältnisse der Unterhaltspflichtigen und der oder des Jugendlichen ab. Die Unterhaltspflichtigen und die oder der Jugendliche haben ihre finanziellen Verhältnisse offenzulegen.
+<sup>3</sup> Kommt eine Kostenbeteiligung nach Art. 45 Abs. 5 und 6 der Jugendstrafprozessordnung[^9] in Betracht, klärt die Jugendanwaltschaft die finanziellen Verhältnisse der Unterhaltspflichtigen und der oder des Jugendlichen ab. Die Unterhaltspflichtigen und die oder der Jugendliche haben ihre finanziellen Verhältnisse offenzulegen.
 
 <sup>4</sup> Die Jugendanwaltschaft verfügt die Kostenbeteiligung der Unterhaltspflichtigen und des oder der Jugendlichen.
 
@@ -77,13 +77,13 @@ verordnet:
 
 <sup>1</sup> Die Gerichtskasse ist zuständig für:
 
-- a) die Einziehung von Geldstrafen nach Art. 35 StGB und von Bussen nach Art. 106 StGB;
+- a) die Einziehung von Geldstrafen nach Art. 35 StGB[^10] und von Bussen nach Art. 106 StGB;
 - b) die Mahnung und Einleitung des Betreibungsverfahrens bei Nichtbezahlung der Geldstrafe oder Busse, falls Aussicht auf Erfolg besteht;
 - c) die Mitteilung der Uneinbringlichkeit der Geldstrafe oder der Busse an die Vollzugsbehörde.
 
 ###### Art. 7 Vorzeitiger Sanktionenvollzug a) Erwachsene
 
-<sup>1</sup> Bewilligt die Verfahrensleitung den vorzeitigen Vollzugsantritt nach Art. 236 StPO, trifft die Vollzugsbehörde die erforderlichen Massnahmen.
+<sup>1</sup> Bewilligt die Verfahrensleitung den vorzeitigen Vollzugsantritt nach Art. 236 der Strafprozessordnung[^11], trifft die Vollzugsbehörde die erforderlichen Massnahmen.
 
 <sup>2</sup> Befindet sich eine Person im vorzeitigen Straf- oder Massnahmenvollzug, so können Vollzugsöffnungen durch die Vollzugsbehörde nur ausnahmsweise und mit Zustimmung der Verfahrensleitung angeordnet werden.
 
@@ -99,9 +99,9 @@ verordnet:
 
 ###### Art. 9 Informationsrechte von Privaten
 
-<sup>1</sup> Opfern und anderen Personen gemäss Art. 7 Abs. 1 des Gesetzes[^8], soweit diese der Vollzugsbehörde bekannt sind, werden zu Beginn des Vollzugsverfahrens ihre Informationsrechte schriftlich mitgeteilt.
+<sup>1</sup> Opfern und anderen Personen gemäss Art. 7 Abs. 1 des Gesetzes, soweit diese der Vollzugsbehörde bekannt sind, werden zu Beginn des Vollzugsverfahrens ihre Informationsrechte schriftlich mitgeteilt.
 
-<sup>2</sup> Verurteilte Personen werden zu Beginn des Vollzugsverfahrens nach Art. 7 des Gesetzes[^9] schriftlich angehört.
+<sup>2</sup> Verurteilte Personen werden zu Beginn des Vollzugsverfahrens nach Art. 7 des Gesetzes schriftlich angehört.
 
 # (II.) II. Vollzugsstufen und Vollzugsformen
 
@@ -117,49 +117,78 @@ verordnet:
 
 ###### Art. 11 Arbeits- und Wohnexternat
 
-<sup>1</sup> Die Vollzugsbehörde kann der verurteilten Person das Arbeits- und Wohnexternat bewilligen.
+<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 77a StGB[^12] das Arbeitsexternat oder das Arbeits- und Wohnexternat bewilligen. \*
 
-<sup>2</sup> Das Arbeits- und Wohnexternat sind die Vorstufen der Entlassung aus einer Freiheitsstrafe, freiheitsentziehenden Massnahme oder Verwahrung. Sie dienen der schrittweisen Eingliederung der verurteilten Person durch Zulassung zu auswärtiger Arbeit oder Ausbildung sowie durch auswärtiges Wohnen.
+<sup>2</sup> Das Arbeitsexternat und das Arbeits- und Wohnexternat sind die Vorstufen der Entlassung aus einer Freiheitsstrafe, freiheitsentziehenden Massnahme oder Verwahrung. Sie dienen der schrittweisen Eingliederung der verurteilten Person durch Zulassung zu auswärtiger Arbeit oder Ausbildung sowie durch auswärtiges Wohnen. \*
 
-<sup>3</sup> Fallen die Voraussetzungen für die Gewährung weg oder hält die verurteilte Person die Auflagen oder Bedingungen nicht ein, wird das Arbeits- und Wohnexternat abgebrochen.
+<sup>3</sup> Fallen die Voraussetzungen für die Gewährung weg oder hält die verurteilte Person die Auflagen oder Bedingungen nicht ein, wird das Arbeitsexternat oder das Arbeits- und Wohnexternat abgebrochen. \*
+
+<sup>4</sup> Anstelle des Arbeitsexternats oder des Arbeits- und Wohnexternats für die Dauer von 3 bis 12 Monaten kann die Vollzugsbehörde die elektronische Überwachung anordnen. \*
 
 ###### Art. 12 Vollzugsformen für Freiheitsstrafen
 
 <sup>1</sup> Als Vollzugsformen für Freiheitsstrafen gelten:
 
 - a) die Halbgefangenschaft;
-- b) der tageweise Vollzug;
-- c) der Normalvollzug.
+- b) \* die elektronische Überwachung;
+- c) \* der Normalvollzug;
+- d) \* die gemeinnützige Arbeit.
+
+<sup>2</sup> Die Vollzugsbehörde setzt der verurteilten Person spätestens mit der Aufforderung zum Strafantritt eine Frist zur Einreichung eines begründeten Gesuchs um Bewilligung einer besonderen Vollzugsform. \*
+
+<sup>3</sup> Wird innert der angesetzten Frist kein Gesuch gestellt, wird die Freiheitsstrafe im Normalvollzug verbüsst. \*
 
 ###### Art. 13 Halbgefangenschaft
 
-<sup>1</sup> Die Vollzugsbehörde kann Personen mit Freiheitsstrafen bis zu einer Gesamtdauer von einem Jahr die Vollzugsform der Halbgefangenschaft bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
+<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 77b Abs. 1 StGB[^13] die Vollzugsform der Halbgefangenschaft bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
 
-<sup>2</sup> Die verurteilte Person hat innert der von der Vollzugsbehörde gesetzten Frist ein Gesuch um Bewilligung der Halbgefangenschaft sowie eine Bestätigung des Arbeitgebers, einen Ausweis für eine selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort bzw. Ausbildungsstätte und Arbeits- bzw. Unterrichtszeiten einzureichen.
+<sup>2</sup> Erfüllt die verurteilte Person die Voraussetzungen bei Strafantritt oder während des Strafvollzugs nicht mehr, insbesondere, wenn sie die Zeit ausserhalb der Vollzugseinrichtung missbraucht, nicht oder trotz Ermahnung verspätet einrückt, in alkoholisiertem Zustand oder unter Drogeneinfluss einrückt oder in der Vollzugseinrichtung Alkohol oder Drogen besitzt, konsumiert oder weitergibt, wird die Halbgefangenschaft abgebrochen und die Strafe im Normalvollzug verbüsst. \*
 
-<sup>3</sup> Die Halbgefangenschaft wird abgebrochen und die Strafe ist im Normalvollzug zu verbüssen, wenn die verurteilte Person die Voraussetzungen bei Strafantritt oder während des Strafvollzugs nicht mehr erfüllt, insbesondere, wenn sie die Zeit ausserhalb der Vollzugseinrichtung missbraucht, nicht oder trotz Ermahnung verspätet einrückt, in alkoholisiertem Zustand oder unter Drogeneinfluss einrückt oder in der Vollzugseinrichtung Alkohol oder Drogen besitzt, konsumiert oder weitergibt. Bei leichtem Verschulden kann auf einen Widerruf der Bewilligung verzichtet werden.
+<sup>3</sup> Bei leichtem Verschulden kann auf den Abbruch der Halbgefangenschaft verzichtet werden. \*
 
-###### Art. 14 Tageweiser Vollzug
+###### Art. 14 Elektronische Überwachung a) Bewilligung \*
 
-<sup>1</sup> Freiheitsstrafen von nicht mehr als vier Wochen können auf Gesuch hin tageweise vollzogen werden.
+<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 79b Abs. 1 und 2 StGB[^14] die Vollzugsform der elektronischen Überwachung bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
 
-<sup>2</sup> Der tageweise Vollzug setzt voraus, dass die verurteilte Person bei ununterbrochenem Vollzug einen unverhältnismässigen Nachteil erleiden müsste, insbesondere ihre Arbeits- oder Lehrstelle verlieren würde.
+<sup>2</sup> Die Bewilligung setzt zusätzlich voraus: \*
 
-<sup>3</sup> Die Strafe wird in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder Ferientage der verurteilten Person fallen. Der zulässige Zeitrahmen für die Vollziehung der ganzen Strafe beträgt drei Monate.
+- a) \* einen Mobilfunkempfang oder Festnetzanschluss in der Unterkunft;
+- b) \* den Nachweis einer Privathaftpflichtversicherung der verurteilten Person;
+- c) \* das Einverständnis der verurteilten Person und der mit ihr in derselben Unterkunft lebenden erwachsenen Personen, dass die Vollzugsbehörde während der elektronischen Überwachung jederzeit auch ohne Voranmeldung die Unterkunft betreten darf.
 
-<sup>4</sup> Wer eine Freiheitsstrafe im tageweisen Vollzug verbüsst, erhält weder Urlaub noch Ausgang.
+<sup>3</sup> Die verurteilte Person behält den Verdienst aus ihrem Arbeitserwerb. Sie entrichtet davon einen Beitrag an die Vollzugskosten. \*
 
-###### Art. 15 Abbruch
+<sup>4</sup> Die Vollzugsbehörde legt den Kostenbeitrag der verurteilten Person fest, der mit regelmässigen Vorschüssen sicherzustellen ist. Sie kann auf den Kostenbeitrag ganz oder teilweise verzichten. \*
 
-<sup>1</sup> Der tageweise Vollzug wird abgebrochen, wenn:
+###### Art. 15 b) Vollzug \*
 
-- a) die Voraussetzungen für deren Gewährung wegfallen;
-- b) die verurteilte Person die Vergünstigung missbraucht, namentlich indem sie die in der Bewilligung enthaltenen Bedingungen und Auflagen verletzt, oder
-- c) die verurteilte Person auf die Weiterführung verzichtet.
+<sup>1</sup> Die Vollzugsbehörde erstellt gemeinsam mit der verurteilten Person den Vollzugsplan. Dieser regelt insbesondere: \*
 
-<sup>2</sup> Die verurteilte Person ist vor dem Entscheid anzuhören.
+- a) \* den Vollzugsbeginn;
+- b) \* die Vollzugsziele mit allfälligen Massnahmen zur Wiedergutmachung und Tataufarbeitung;
+- c) \* die Umsetzung von Weisungen und Auflagen;
+- d) \* den Umfang und Inhalt der psychosozialen Begleitung;
+- e) \* das Wochenprogramm.
 
-<sup>3</sup> In leichten Fällen kann eine Verwarnung ausgesprochen werden.
+<sup>2</sup> Pro Arbeitstag steht der verurteilten Person ein Zeitfenster von maximal 14 Stunden ausserhalb der Unterkunft zur Verfügung für Arbeit oder Ausbildung, Freizeit, Einkäufe, Arztbesuche und Behördengänge sowie für die Teilnahme an Therapien ausserhalb der Vollzugseinrichtung. \*
+
+<sup>3</sup> Das Wochenprogramm wird von der Vollzugsbehörde periodisch überprüft und bei Bedarf angepasst. \*
+
+<sup>4</sup> Die Vollzugsbehörde kann die Durchführung der elektronischen Überwachung an andere staatliche Einrichtungen delegieren. \*
+
+###### Art. 15a \* c) Abbruch
+
+<sup>1</sup> Die elektronische Überwachung wird abgebrochen, wenn:
+
+- a) die Bewilligungsvoraussetzungen nicht mehr erfüllt sind;
+- b) die verurteilte Person die besondere Vollzugsform missbraucht, insbesondere das Wochenprogramm missachtet, Drogen besitzt, konsumiert oder weitergibt, gegen allfällige Auflagen verstösst oder die Überwachungsgeräte manipuliert oder zu manipulieren versucht;
+- c) die Leistung des Kostenvorschusses verweigert wird.
+
+<sup>2</sup> Bei leichtem Verschulden kann von einem Abbruch Umgang genommen werden. Stattdessen kann die eingeräumte freie Zeit eingeschränkt werden.
+
+<sup>3</sup> Nach unverschuldetem Verlust der Beschäftigung kann von einem Abbruch Umgang genommen werden, wenn die verurteilte Person während der elektronischen Überwachung innerhalb von vierzehn Tagen eine andere geeignete Arbeit findet und die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind.
+
+<sup>4</sup> Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der elektronischen Überwachung unterbrochen und bei einer Verurteilung abgebrochen werden.
 
 ###### Art. 16 Normalvollzug a) Offener Vollzug
 
@@ -174,63 +203,57 @@ verordnet:
 
 <sup>1</sup> Als geschlossen werden Vollzugseinrichtungen oder Abteilungen von Vollzugseinrichtungen bezeichnet, die auf Grund ihrer Beschaffenheit und ihres Betriebs geeignet sind, Fluchten oder Gefahren für Dritte zu verhindern. Kommen andere Vollzugsformen nicht in Frage, werden Freiheitsstrafen und Verwahrungen geschlossen vollzogen.
 
-###### Art. 18 Massnahmenvollzug
+###### Art. 18 \* …
 
-<sup>1</sup> Die Bestimmungen über den offenen und geschlossenen Normalvollzug gelten sinngemäss für freiheitsentziehende Massnahmen.
+# (III.) … \*
 
-# (III.) III. Abschnitt: Gemeinnützige Arbeit
+###### Art. 19 Gemeinnützige Arbeit a) Bewilligung \*
 
-###### Art. 19 Einsatzinstitution
+<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 79a Abs. 1 und 2 StGB[^15] die Vollzugsform der gemeinnützigen Arbeit bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
 
-<sup>1</sup> Die Vollzugsbehörde überwacht die gemeinnützige Arbeit und führt Kontrollen bei der arbeitgebenden Einsatzinstitution durch.
+<sup>2–3</sup> … \*
 
-<sup>2</sup> Die Vollzugsbehörde führt eine Liste der Einsatzinstitutionen, die zur Durchführung der gemeinnützigen Arbeit bereit und geeignet sind.
+###### Art. 20 b) Einsatzvereinbarung \*
 
-<sup>3</sup> Die Listen der Einsatzinstitutionen der Vollzugsbehörden der angrenzenden Kantone werden anerkannt.
+<sup>1</sup> Die Vollzugsbehörde führt eine Liste der Einsatzinstitutionen, die zur Durchführung der gemeinnützigen Arbeit bereit und geeignet sind. Die Listen der Einsatzinstitutionen der Vollzugsbehörden der angrenzenden Kantone werden anerkannt. \*
 
-###### Art. 20 Verfahren a) Vereinbarung
-
-<sup>1</sup> Die Vollzugsbehörde übergibt der verurteilten Person:
-
-- a) die Liste der Einsatzinstitutionen und
-- b) das Formular zur Vereinbarung des gerichtlich angeordneten gemeinnützigen Arbeitseinsatzes.
-
-<sup>2</sup> Die verurteilte Person wählt aus der erhaltenen Liste innert der angesetzten Frist eine Einsatzinstitution aus. Die verurteilte Person und die Einsatzinstitution schliessen über den Arbeitseinsatz eine gegenseitig unterzeichnete Vereinbarung ab und reichen diese der Vollzugsbehörde ein.
+<sup>2</sup> Nach Bewilligung der Vollzugsform der gemeinnützigen Arbeit schliesst die verurteilte Person innert angesetzter Frist mit einer der aufgelisteten Einsatzinstitutionen eine Vereinbarung über den Arbeitseinsatz ab. Die unterzeichnete Vereinbarung ist der Vollzugsbehörde einzureichen. \*
 
 <sup>3</sup> Wird eine ausserkantonale Einsatzinstitution ausgewählt, wird in die Vereinbarung eine Erklärung der Einsatzinstitution aufgenommen, die Melde- und Bescheinigungspflichten nach Art. 23 wahrzunehmen.
 
-###### Art. 21 b) Bewilligung
+###### Art. 21 c) Bewilligung des Arbeitseinsatzes \*
 
 <sup>1</sup> Die Vollzugsbehörde überprüft die Vereinbarung und bewilligt den gemeinnützigen Arbeitseinsatz.
 
-<sup>2</sup> Die Vollzugsbewilligung enthält im Wesentlichen die Rahmenbedingungen der gemeinnützigen Arbeit, insbesondere Art und Form sowie den Zeitraum, innert welchem der Arbeitseinsatz zu leisten ist, die Personalien der verurteilten Person sowie die Adresse der arbeitgebenden Einsatzinstitution mit der verantwortlichen Bezugsperson.
+<sup>2</sup> Die Vollzugsbewilligung enthält namentlich die Rahmenbedingungen der gemeinnützigen Arbeit, insbesondere Art und Form sowie den Zeitraum, innert welchem der Arbeitseinsatz zu leisten ist, die Personalien der verurteilten Person sowie die Adresse der arbeitgebenden Einsatzinstitution mit der verantwortlichen Bezugsperson. \*
 
-###### Art. 22 c) Arbeitseinsatz
+###### Art. 22 d) Arbeitseinsatz \*
 
 <sup>1</sup> Die gemeinnützige Arbeit wird neben der ordentlichen Arbeits- und Ausbildungszeit, in der Freizeit oder während der Ferien geleistet.
 
-###### Art. 23 d) Pflichten der Einsatzinstitution
+<sup>2</sup> Die Vollzugsbehörde überwacht die gemeinnützige Arbeit und führt Kontrollen bei der arbeitgebenden Einsatzinstitution durch. \*
+
+###### Art. 23 e) Pflichten der Einsatzinstitution \*
 
 <sup>1</sup> Die verantwortliche Bezugsperson der arbeitgebenden Einsatzinstitution ist verpflichtet, der Vollzugsbehörde Verletzungen der Rahmenbedingungen, insbesondere wenn vereinbarte Arbeitseinsätze oder Abmachungen bezüglich der Arbeitspflicht nicht eingehalten werden, umgehend zu melden.
 
 <sup>2</sup> Die arbeitgebende Institution bescheinigt der Vollzugsbehörde den erfolgreichen Abschluss der gemeinnützigen Arbeit.
 
-###### Art. 24 e) Abbruch
+###### Art. 24 f) Widerruf der Bewilligung \*
 
-<sup>1</sup> Die gemeinnützige Arbeit wird namentlich abgebrochen, wenn die verurteilte Person trotz schriftlicher Mahnung der Vollzugsbehörde:
+<sup>1</sup> Die Vollzugsbehörde widerruft die Bewilligung zum Vollzug der Freiheitsstrafe in Form der gemeinnützigen Arbeit, wenn: \*
 
-- a) innert Nachfrist keine Einsatzvereinbarung einreicht;
-- b) den in der Vollzugsbewilligung festgelegten Arbeitseinsatz unentschuldigt nicht antritt;
-- c) die mit der Einsatzinstitution vereinbarten Arbeitseinsätze und Abmachungen nicht einhält;
-- d) die in der Vollzugsbewilligung festgelegten Auflagen und Bedingungen nicht einhält;
-- e) zu Arbeitseinsätzen in alkoholisiertem Zustand, unter Drogeneinfluss oder sonst in nicht arbeitsfähigem Zustand erscheint. Vorbehalten bleibt die ärztlich verordnete Medikation;
-- f) grobfahrlässig Schäden verursacht oder Material der arbeitgebenden Institution verschleudert;
-- g) sich ungebührlich benimmt oder das Personal der Einsatzinstitution beleidigt oder dessen Anweisungen nicht befolgt;
-- h) die Zustimmung zurückzieht und auf eine Fortsetzung der gemeinnützigen Arbeit verzichtet.
+- a) \* die Bewilligungsvoraussetzungen nicht mehr erfüllt sind;
+- b) \* die verurteilte Person innert Nachfrist keine Einsatzvereinbarung einreicht;
+- c) \* die verurteilte Person auf die Weiterführung verzichtet oder den Einsatzplan trotz Mahnung nicht einhält;
+- d) \* die verurteilte Person die festgelegten Bedingungen und Auflagen trotz Mahnung nicht einhält, namentlich wenn sie zu Einsätzen unter Alkohol- oder Drogeneinfluss erscheint, anvertraute Gegenstände nicht sorgfältig behandelt, Sachen mutwillig beschädigt, Anordnungen missachtet oder sich gegenüber dem Personal der Einsatzinstitution oder Drittpersonen ungebührlich verhält, sodass eine weitere Zusammenarbeit nicht mehr zumutbar ist.
+- e)–h) \* …
 
-<sup>2</sup> Nach einem Abbruch entscheidet die zuständige Gerichtsinstanz auf Antrag der Vollzugsbehörde über die nachträgliche Sanktion.
+<sup>2</sup> Auf die Mahnung nach Abs. 1 lit. c und d kann bei Dringlichkeit oder aus wichtigen Gründen verzichtet werden, namentlich wenn der ordnungsgemässe Betrieb der Einsatzinstitution gefährdet ist oder aufgrund des Verhaltens der verurteilten Person ein ordentlicher Abschluss des Vollzugs der gemeinnützigen Arbeit nicht erwartet werden kann. \*
 
-# (IV.) IV. Ambulante Massnahmen und richterliche Weisungen
+<sup>3</sup> Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der gemeinnützigen Arbeit unterbrochen und bei einer Verurteilung die Bewilligung widerrufen werden. \*
+
+# (IV.) IV. Massnahmen und richterliche Weisungen \*
 
 ###### Art. 25
 
@@ -238,18 +261,20 @@ verordnet:
 
 <sup>2</sup> Die Vollzugsbehörde beauftragt eine geeignete Fachperson mit der Durchführung der Therapie. Ziele, Art, Form und Ablauf der Behandlung werden in einer Vereinbarung festgelegt. Die Fachperson ist verpflichtet, über den Therapieverlauf zu berichten und die Vollzugsbehörde bei besonderen Vorkommnissen unverzüglich zu orientieren
 
-<sup>3</sup> Die Vollzugsbehörde:
+<sup>3</sup> Im ambulanten Massnahmenvollzug: \*
 
-- a) entscheidet über die vorübergehende stationäre Behandlung der verurteilten Person zur Einleitung der ambulanten Behandlung;
-- b) klärt in regelmässigen Abständen ab, ob die verurteilte Person die ambulante Behandlung oder die Weisung einhält;
-- c) prüft, ob die ambulante Behandlung fortzusetzen oder aufzuheben ist;
-- d) beantragt dem Gericht die Verlängerung der Behandlung, den Vollzug aufgeschobener Strafen oder die Anordnung einer stationären therapeutischen Massnahme.
+- a) \* entscheidet die Vollzugsbehörde über die vorübergehende stationäre Behandlung der verurteilten Person zur Einleitung der ambulanten Behandlung;
+- b) \* klärt die Vollzugsbehörde in regelmässigen Abständen ab, ob die verurteilte Person die ambulante Behandlung oder die Weisung einhält;
+- c) \* prüft die Vollzugsbehörde, ob die ambulante Behandlung fortzusetzen oder aufzuheben ist;
+- d) \* beantragt die Vollzugsbehörde dem Gericht die Verlängerung der Behandlung, den Vollzug aufgeschobener Strafen oder die Anordnung einer stationären therapeutischen Massnahme.
+
+<sup>4</sup> Für stationäre Massnahmen gelten die Bestimmungen über den offenen und geschlossenen Normalvollzug sinngemäss. \*
 
 # (V.) V. Bewährungshilfe, soziale Betreuung sowie Tätigkeits-, Kontakt- und Rayonverbot
 
 ###### Art. 26 Meldepflicht
 
-<sup>1</sup> Die Staatsanwaltschaft, die Gerichtsinstanzen und die Vollzugsbehörden melden der zuständigen Stelle für Bewährungshilfe die Personen, bei denen eine Bewährungshilfe, eine soziale Betreuung oder ein Tätigkeits-, Kontakt- und Rayonverbot nach Art. 67 ff. StGB angeordnet wurde.
+<sup>1</sup> Die Staatsanwaltschaft, die Gerichtsinstanzen und die Vollzugsbehörden melden der zuständigen Stelle für Bewährungshilfe die Personen, bei denen eine Bewährungshilfe, eine soziale Betreuung oder ein Tätigkeits-, Kontakt- und Rayonverbot nach Art. 67 ff. StGB[^16] angeordnet wurde.
 
 <sup>2</sup> Die zuständige Stelle für Bewährungshilfe macht der anordnenden Behörde Mitteilung, wenn:
 
@@ -264,7 +289,7 @@ verordnet:
 
 ###### Art. 28 Aufenthaltsnachforschung und Zuführung
 
-<sup>1</sup> Die zuständige Stelle für Bewährungshilfe kann verurteilte Personen, die sich einer angeordneten Bewährungshilfe entziehen oder ein Tätigkeits-, Kontakt- oder Rayonverbot nach Art. 67 ff. StGB missachten, polizeilich zur Aufenthaltsnachforschung ausschreiben lassen oder deren Zuführung verlangen.
+<sup>1</sup> Die zuständige Stelle für Bewährungshilfe kann verurteilte Personen, die sich einer angeordneten Bewährungshilfe entziehen oder ein Tätigkeits-, Kontakt- oder Rayonverbot nach Art. 67 ff. StGB[^17] missachten, polizeilich zur Aufenthaltsnachforschung ausschreiben lassen oder deren Zuführung verlangen.
 
 Lf. Nr. / Abl. 1279 / 2014, S. 1413
 
@@ -274,20 +299,162 @@ Lf. Nr. / Abl. 1279 / 2014, S. 1413
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | 1279 / 2014, S. 1413 |
 | 13.09.2016 | 01.10.2016 | Art. 4a | eingefügt | 1313 / 2016, S. 1204 |
+| 23.01.2018 | 01.02.2018 | Art. 4 Abs. 3, d) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 11 Abs. 1 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 11 Abs. 2 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 11 Abs. 3 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 11 Abs. 4 | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 12 Abs. 1, b) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 12 Abs. 1, c) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 12 Abs. 1, d) | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 12 Abs. 2 | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 12 Abs. 3 | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 13 Abs. 1 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 13 Abs. 2 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 13 Abs. 3 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 14 | Titel geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 14 Abs. 1 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 14 Abs. 2 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 14 Abs. 2, a) | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 14 Abs. 2, b) | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 14 Abs. 2, c) | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 14 Abs. 3 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 14 Abs. 4 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 | Titel geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 1 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 1, a) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 1, b) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 1, c) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 1, d) | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 1, e) | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 2 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 3 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15 Abs. 4 | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 15a | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 18 | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Titel III. | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 19 | Titel geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 19 Abs. 1 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 19 Abs. 2 | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 19 Abs. 3 | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 20 | Titel geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 20 Abs. 1 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 20 Abs. 1, a) | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 20 Abs. 1, b) | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 20 Abs. 2 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 21 | Titel geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 21 Abs. 2 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 22 | Titel geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 22 Abs. 2 | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 23 | Titel geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 | Titel geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1, a) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1, b) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1, c) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1, d) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1, e) | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1, f) | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1, g) | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 1, h) | aufgehoben | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 2 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 24 Abs. 3 | eingefügt | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Titel IV. | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 25 Abs. 3 | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 25 Abs. 3, a) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 25 Abs. 3, b) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 25 Abs. 3, c) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 25 Abs. 3, d) | geändert | 1352 / 2018, S. 109 |
+| 23.01.2018 | 01.02.2018 | Art. 25 Abs. 4 | eingefügt | 1352 / 2018, S. 109 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | 1279 / 2014, S. 1413 |
+| Art. 4 Abs. 3, d) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
 | Art. 4a | 13.09.2016 | 01.10.2016 | eingefügt | 1313 / 2016, S. 1204 |
+| Art. 11 Abs. 1 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 11 Abs. 2 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 11 Abs. 3 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 11 Abs. 4 | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 12 Abs. 1, b) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 12 Abs. 1, c) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 12 Abs. 1, d) | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 12 Abs. 2 | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 12 Abs. 3 | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 13 Abs. 1 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 13 Abs. 2 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 13 Abs. 3 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 14 | 23.01.2018 | 01.02.2018 | Titel geändert | 1352 / 2018, S. 109 |
+| Art. 14 Abs. 1 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 14 Abs. 2 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 14 Abs. 2, a) | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 14 Abs. 2, b) | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 14 Abs. 2, c) | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 14 Abs. 3 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 14 Abs. 4 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 15 | 23.01.2018 | 01.02.2018 | Titel geändert | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 1 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 1, a) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 1, b) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 1, c) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 1, d) | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 1, e) | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 2 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 3 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 15 Abs. 4 | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 15a | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 18 | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Titel III. | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 19 | 23.01.2018 | 01.02.2018 | Titel geändert | 1352 / 2018, S. 109 |
+| Art. 19 Abs. 1 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 19 Abs. 2 | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 19 Abs. 3 | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 20 | 23.01.2018 | 01.02.2018 | Titel geändert | 1352 / 2018, S. 109 |
+| Art. 20 Abs. 1 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 20 Abs. 1, a) | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 20 Abs. 1, b) | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 20 Abs. 2 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 21 | 23.01.2018 | 01.02.2018 | Titel geändert | 1352 / 2018, S. 109 |
+| Art. 21 Abs. 2 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 22 | 23.01.2018 | 01.02.2018 | Titel geändert | 1352 / 2018, S. 109 |
+| Art. 22 Abs. 2 | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Art. 23 | 23.01.2018 | 01.02.2018 | Titel geändert | 1352 / 2018, S. 109 |
+| Art. 24 | 23.01.2018 | 01.02.2018 | Titel geändert | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1, a) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1, b) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1, c) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1, d) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1, e) | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1, f) | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1, g) | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 1, h) | 23.01.2018 | 01.02.2018 | aufgehoben | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 2 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 24 Abs. 3 | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
+| Titel IV. | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 25 Abs. 3 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 25 Abs. 3, a) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 25 Abs. 3, b) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 25 Abs. 3, c) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 25 Abs. 3, d) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 25 Abs. 4 | 23.01.2018 | 01.02.2018 | eingefügt | 1352 / 2018, S. 109 |
 
 [^1]: JVG (bGS 341.1)
 [^2]: Ostschweizer Strafvollzugskonkordat (bGS 341.2)
-[^3]: Art. 439 der Schweizerischen Strafprozessordnung (StPO; SR 312.0)
-[^4]: Art. 93 des Strafgesetzbuchs (StGB; SR 311.0)
-[^5]: Art. 67 ff. StGB (SR 311.0)
-[^6]: Art. 42 der Schweizerischen Jugendstrafprozessordnung (JStPO; SR 312.1)
-[^7]: Jugendstrafgesetz (JStG; SR 311.1)
-[^8]: JVG (bGS 341.1)
-[^9]: JVG (bGS 341.1)
+[^3]: Art. 439 der Strafprozessordnung (StPO; SR 312.0)
+[^4]: Art. 93 StGB (SR 311.0)
+[^5]: Art. 67 ff. StGB
+[^6]: Art. 42 der Jugendstrafprozessordnung (JStPO; SR 312.1)
+[^7]: JStG (SR 311.1)
+[^8]: JStG
+[^9]: JStPO
+[^10]: SR 311.0
+[^11]: StPO (SR 312.0)
+[^12]: SR 311.0
+[^13]: SR 311.0
+[^14]: SR 311.0
+[^15]: SR 311.0
+[^16]: SR 311.0
+[^17]: SR 311.0
