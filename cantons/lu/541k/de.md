@@ -1,10 +1,10 @@
 ---
 jurisdiction: "LU"
 number: "541k"
-title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Fakultät I für Römisch-katholische Theologie der Universität Luzern"
+title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62593/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/184869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11841"
 format: "pdf"
 ---
@@ -12,10 +12,9 @@ format: "pdf"
 Nr. 541k
 Studien- und Prüfungsordnung
 Bachelor- und Masterstudiengang Theologie als
-Hauptfach-Nebenfach-Studium der Fakultät I für
-Römisch-katholische Theologie der Universität
-Luzern
-vom 26. Juni 2013 (Stand 1. August 2013)
+Hauptfach-Nebenfach-Studium der Theologischen
+Fakultät der Universität Luzern *
+vom 26. Juni 2013 (Stand 1. Februar 2018)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -125,8 +124,8 @@ Im Studiengang wird zwischen benoteten Prüfungen, schriftlichen Seminararbeiten
 
 2
 
-Die benoteten Prüfungen erfolgen mündlich. Dauer und Zeitpunkt der Prüfungen sind
-in der Wegleitung zur Rahmenstudienordnung umschrieben.
+Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung
+umschrieben. *
 3
 
 Die unbenoteten Leistungsnachweise können mündlich oder schriftlich verlangt werden. Die zur Wahl stehenden Modi und das Vorgehen sind in der Wegleitung zur vorliegenden Studien- und Prüfungsordnung näher beschrieben.
@@ -153,7 +152,8 @@ Nr. 541k
 
 Studienziel
 Das Bachelorstudium vermittelt eine solide Grundlage im Bereich der wissenschaftlichen Theologie. Das Bachelordiplom bildet sowohl die notwendige Voraussetzung für
-ein Masterstudium in Theologie als auch eine Basis für die Weiterbildung in einem anderen Hochschulfach oder für eine Berufsausbildung.
+ein Masterstudium in Theologie als auch eine Basis für die Weiterbildung in einem
+anderen Hochschulfach oder für eine Berufsausbildung.
 1
 
 § 10
@@ -244,8 +244,7 @@ k.
 3 Cr: in gesamter Fächergruppe 2
 l.
 5 Cr: in Kirchenrecht / Staatskirchenrecht
-m.
-5 Cr: in Liturgiewissenschaft
+m. 5 Cr: in Liturgiewissenschaft
 n.
 5 Cr: in Pastoraltheologie
 o.
@@ -383,8 +382,7 @@ k.
 2 Cr: in Pastoraltheologie
 l.
 2 Cr: in Religionspädagogik / Katechetik
-m.
-1 Cr: in Ökumenischer Theologie
+m. 1 Cr: in Ökumenischer Theologie
 n.
 1 Cr: in Missionswissenschaft
 o.
@@ -541,8 +539,7 @@ k.
 2 Cr: in Kirchenrecht / Staatskirchenrecht
 l.
 2 Cr: in Liturgiewissenschaft
-m.
-2 Cr: in Pastoraltheologie
+m. 2 Cr: in Pastoraltheologie
 n.
 2 Cr: in Religionspädagogik / Katechetik
 o.
@@ -553,8 +550,7 @@ p.
 Studierende, deren Hauptfach nicht Theologie ist und die keine entsprechenden Vorkenntnisse in Theologie nachweisen können, müssen in jeder Fächergruppe mindestens
 eine einleitende Veranstaltung belegen und qualifiziert abschliessen. Zur Wahl stehen
 Einleitung Exegese AT, Einleitung Exegese NT und Einführung in die Judaistik (Fächergruppe 1), Grundkurs Theologische Propädeutik (Fächergruppe 2) sowie Einführung in
-das Kirchenrecht und Staatskirchenrecht und Einführung in die Pastoraltheologie
-(Fächergruppe 3).
+das Kirchenrecht und Staatskirchenrecht und Einführung in die Pastoraltheologie (Fächergruppe 3).
 1
 
 3
@@ -636,8 +632,7 @@ d.
 im Fachbereich Judaistik: 36 Cr
 2
 Für Studierende, die in ihrem aktuellen Studium oder in einem vorangegangenen Studium, das die Zulassungsbasis für ihr aktuelles Studium bildet, bereits einen Sprachkurs
-gemäss den Anforderungen von Absatz 1b mit Credits angerechnet erhalten haben, entfällt diese Verpflichtung zugunsten von 6 Credits in zusätzlichen Studienleistungen
-gemäss Absatz 1d.
+gemäss den Anforderungen von Absatz 1b mit Credits angerechnet erhalten haben, entfällt diese Verpflichtung zugunsten von 6 Credits in zusätzlichen Studienleistungen gemäss Absatz 1d.
 1
 
 3
@@ -703,18 +698,28 @@ Nr. 541k
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
+§ 7 Abs. 2
 
 Beschlussdatum
 26.06.2013
+24.01.2018
+24.01.2018
 
 Inkrafttreten
 01.08.2013
+01.02.2018
+01.02.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 321
+G 2018-010
+G 2018-010
 
 Nr. 541k
 
@@ -723,15 +728,25 @@ Nr. 541k
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 26.06.2013
+24.01.2018
+24.01.2018
 
 Inkrafttreten
 01.08.2013
+01.02.2018
+01.02.2018
 
 Element
 Erlass
+Erlasstitel
+§ 7 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 321
+G 2018-010
+G 2018-010
