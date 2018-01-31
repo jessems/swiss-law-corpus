@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/314"
 title: "Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen (Mineralölpflichtlagerverordnung)"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-314-20170601-de-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20180201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-314-20180201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ flüssigen Treib- und Brennstoffen
 531.215.41
 
 (Mineralölpflichtlagerverordnung)
-vom 10. Mai 2017 (Stand am 1. Juni 2017)
+vom 10. Mai 2017 (Stand am 1. Februar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 7 Absatz 1, 8 Absatz 2, 57 Absatz 1 und 60 Absatz 2
@@ -209,16 +209,23 @@ Diese Verordnung tritt am 1. Juni 2017 in Kraft.
 
 Wirtschaftliche Landesversorgung
 
-Anhang
+Anhang3
 (Art. 1 und 5 Bst. a)
 
-Mineralöl
+Flüssige Treib- und Brennstoffe
 1
 
 Mineralölarten, die der Pflichtlagerhaltung unterstellt sind
 
-Zolltarifnummer3
+Zolltarifnummer4
 
+2207.
+
+ex
+ex
+
+1000
+2000
 2707.
 
 1010
@@ -240,18 +247,23 @@ ex
 9190
 9990
 2709.
+2710.
+
+3
+4
+
+4
 
 0010
 0090
 
-2710.
-
-1211
-1212
-1219
-
 Warenbezeichnung
 
+Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 %
+Vol oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt:
+– zur Verwendung als Treibstoff:
+– – Bioethanol
+– – Bioethanol
 Öle und andere Erzeugnisse der Destillation des HochtemperaturSteinkohlenteers; ähnliche Erzeugnisse, in denen die aromatischen
 Bestandteile im Gewicht gegenüber den nichtaromatischen Bestandteilen überwiegen:
 – zur Verwendung als Treibstoff:
@@ -280,35 +292,26 @@ Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von
 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil
 bilden; Ölabfälle:
 – Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle)
-und anderweit weder genannte noch inbegriffenen Zubereitungen
-mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen
-Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden, andere als solche, die Biodiesel enthalten
-und andere als Abfälle:
+und anderweit weder genannte noch inbegriffene Zubereitungen mit
+einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen
+Bestandteil bilden, andere als solche, die Biodiesel enthalten, und
+andere als Abfälle:
 – – Leichtöle und Zubereitungen:
-– – – zur Verwendung als Treibstoff:
-– – – – Benzin und seine Fraktionen
-– – – – White Spirit
-– – – – andere
-– – – zu anderen Zwecken:
-– – – – Benzin und seine Fraktionen, für die Gaserzeugung und
-petrochemische Umwandlung sowie zur industriellen Feuerung
 
-ex
-
-1291
-
-3
-
+Bereinigt gemäss Ziff. I der V des WBF vom 13. Nov. 2017, in Kraft seit 1. Febr. 2018
+(AS 2018 7).
 SR 632.10 Anhang
-
-4
 
 Mineralölpflichtlagerverordnung
 
-Tarifnummer
+Zolltarifnummer4
 
-Warenbezeichnung
+1211
+1212
+1219
+ex
 
+1291
 1292
 1911
 1912
@@ -319,11 +322,8 @@ Warenbezeichnung
 
 ex
 
-531.215.41
-
 2010
 2090
-2901. 2902
 2901.
 1091
 2421
@@ -347,9 +347,18 @@ ex
 1410
 1610
 1920
-2210
-2910
 
+531.215.41
+
+Warenbezeichnung
+
+– – – zur Verwendung als Treibstoff:
+– – – – Benzin und seine Fraktionen
+– – – – White Spirit
+– – – – andere
+– – – zu anderen Zwecken:
+– – – – Benzin und seine Fraktionen, für die Gaserzeugung und
+petrochemische Umwandlung sowie zur industriellen Feuerung
 – – – – White Spirit
 – – andere:
 – – – zur Verwendung als Treibstoff:
@@ -361,12 +370,11 @@ ex
 – – – – Heizöle zu Feuerungszwecken
 – – – – Gasöl zum Waschen von Rohgasen; Gasölspikes
 – Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle)
-und anderweit weder genannte noch inbegriffenen Zubereitungen
-mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen
-Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden, Biodiesel enthaltend, andere als Abfälle:
+und anderweit weder genannte noch inbegriffene Zubereitungen mit
+einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen
+Bestandteil bilden, Biodiesel enthaltend, andere als Abfälle:
 – – zur Verwendung als Treibstoff
 – – zu anderen Zwecken
-Kohlenwasserstoffe und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate
 Acyclische Kohlenwasserstoffe:
 – zur Verwendung als Treibstoff:
 – – gesättigte:
@@ -376,7 +384,7 @@ Acyclische Kohlenwasserstoffe:
 – – – andere als gasförmige
 Cyclische Kohlenwasserstoffe:
 – zur Verwendung als Treibstoff:
-– – Cyclohexan, alicyclisches
+– – Cyclohexan
 – – andere alicyclische
 – – Benzol
 – – Toluol
@@ -392,21 +400,19 @@ Acyclische Alkohole und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate:
 – – gesättigte einwertige Alkohole:
 – – – Methanol (Methylalkohol)
 – – – Propan-1-ol (Propylalkohol) und Propan-2-ol (Isopropylalkohol)
-– – andere Butanole:
+– – – andere Butanole
 – – – Octanol (Octylalkohol) und seine Isomere
-– – andere
-– – ungesättigte einwertige Alkohole:
-– – – acyclische Terpenalkohole
 – – – andere
+– – ungesättigte einwertige Alkohole:
 
 5
 
 531.215.41
 
-Tarifnummer
+Zolltarifnummer4
 
-Warenbezeichnung
-
+2210
+2910
 2909.
 
 1910
@@ -432,7 +438,7 @@ ex
 0010
 3824.
 
-9030
+9920
 3826.
 0010
 0090
@@ -441,11 +447,14 @@ ex
 
 Wirtschaftliche Landesversorgung
 
-Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Ketonperoxide (auch chemisch nicht einheitlich)
-und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate:
+Warenbezeichnung
+
+– – – acyclische Terpenalkohole
+– – – andere
+Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Ketonperoxide (auch chemisch nicht einheitlich) und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate:
 – zur Verwendung als Treibstoff:
 – – acyclische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate, andere als Diethylether
-– – allcyclische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate
+– – alicyclische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate
 – – aromatische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate
 – – Monobutylether des Ethylenglycols oder des Diethylenglycols
 – – andere Monoalkylether des Ethylenglycols oder des Diethylenglycols
@@ -465,7 +474,7 @@ anderweit weder genannt noch inbegriffen; Zubereitungen zum Entfernen von Farben
 – zur Verwendung als Treibstoff
 Alkylbenzol-Gemische und Alkylnaphthalin-Gemische, ausgenommen
 solche der Nrn. 2707 oder 2902:
-– zur Verwendung als Treibstoff:
+– zur Verwendung als Treibstoff
 Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische
 Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter Industrien (einschliesslich Mischungen von Naturprodukten),
 anderweit weder genannt noch inbegriffen; Rückstände der chemischen Industrie oder verwandter Industrien, anderweit weder genannt
