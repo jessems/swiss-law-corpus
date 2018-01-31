@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/96526/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/96529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verfassung
 des Kantons Wallis
 (KV)
-vom 08.03.1907 (Stand 01.04.2008)
+vom 08.03.1907 (Stand 01.02.2018)
 Im Namen Gottes des Allmächtigen!
 
 1 Allgemeine Grundsätze
@@ -573,7 +573,7 @@ Art. 39 *
 
 Der Grosse Rat entscheidet über die Gültigkeit der Wahl seiner Mitglieder.
 
-Er wählt das Kantonsgericht, dessen Präsidenten und Vizepräsidenten sowie die Staatsanwaltschaft.
+Er wählt das Kantonsgericht, dessen Präsidenten und Vizepräsidenten sowie die Mitglieder des Büros des Staatsanwaltschaft. *
 2
 
 11
@@ -992,6 +992,41 @@ Diese Gerichte werden durch eigene Gesetze organisiert.
 19
 
 101.1
+Art. 65a *
+1
+
+Der Justizrat ist eine unabhängige Justizaufsichtsbehörde.
+
+Er übt über die kantonalen Gerichtsbehörden und die Magistraten der
+Staatsanwaltschaft die administrative und disziplinarische Aufsicht aus. Die
+ausschliessliche Kompetenz des Grossen Rates, die von ihm gewählten
+Magistraten aus wichtigen Gründen ihres Amtes zu entheben, bleibt vorbehalten.
+2
+
+3
+
+Er ist der Oberaufsicht des Grossen Rates unterstellt.
+
+Der Grosse Rat wählt die Mitglieder des Justizrates, die nicht vom Gesetz
+bestimmt werden.
+4
+
+5
+
+Ausserdem legt das Gesetz Folgendes fest:
+
+a)
+b)
+c)
+d)
+
+die Zusammensetzung, die Ernennungsweise und die Organisation
+des Justizrates;
+den Rechtsmittelweg gegen die Entscheide des Justizrates;
+die Beziehungen zwischen dem Justizrat und dem Grossen Rat, dem
+Kantonsgericht und der Staatsanwaltschaft;
+die Mitarbeit des Justizrates bei den richterlichen Wahlen.
+
 6 Bezirks- und Gemeindeverwaltung
 6.1 Bezirksrat
 Art. 66
@@ -1014,6 +1049,9 @@ Der Regierungsstatthalter oder dessen Substitut führt beim Bezirksrate
 den Vorsitz.
 5
 
+20
+
+101.1
 Art. 67
 Der Bezirksrat schliesst die Rechnungen des Bezirkes ab und verteilt die
 demselben zufallenden Lasten unter die Gemeinden, unter Vorbehalt des
@@ -1033,9 +1071,6 @@ Das Gesetz bestimmt die Organisation und die weiteren Amtsbefugnisse
 dieses Rates.
 1
 
-20
-
-101.1
 6.2 Gemeindeordnung
 6.2.1 Allgemeine Bestimmungen *
 Art. 69
@@ -1056,6 +1091,9 @@ Das Gemeindevermögen muss zweckmässig verwendet und sorgfältig
 verwaltet werden.
 3
 
+21
+
+101.1
 Art. 71 *
 Die Gemeinden können sich zur gemeinsamen Lösung öffentlicher Aufgaben zusammenschliessen. Sie bilden zu diesem Zwecke öffentlich-rechtliche mit Rechtspersönlichkeit ausgestattete Verbände. Die Gemeinden können auch auf jede andere Art zusammenarbeiten. Die Grundsätze bezüglich dieser Zusammenarbeit, sowie der Gründung und der Tätigkeit dieser
 Gemeindeverbände werden durch das Gesetz bestimmt.
@@ -1079,9 +1117,6 @@ Die Gemeindeversammlung wählt aus der Mitte der Gemeinderäte einen
 Präsidenten und einen Vize-Präsidenten.
 2
 
-21
-
-101.1
 Im weiteren bestimmt das Gesetz die Grundsätze der Gemeindeorganisation.
 3
 
@@ -1105,6 +1140,9 @@ den Erlass oder die Abänderung von Reglementen, die in die Zuständigkeit
 der Gemeindeversammlung fallen.
 1
 
+22
+
+101.1
 2
 
 Das Gesetz regelt die Einführung und die Ausübung dieses Rechtes.
@@ -1126,11 +1164,8 @@ Homologation oder der Genehmigung des Staatsrats unterliegen. *
 
 4
 
-22
-
 Das Genehmigungsverfahren wird durch das Gesetz geregelt.
 
-101.1
 Art. 76 *
 1
 
@@ -1158,6 +1193,9 @@ stimmberechtigten Einwohnern.
 Sie wählt einen Gemeinderat von drei bis fünfzehn Mitgliedern, den Präsidenten und Vize-Präsidenten und gegebenenfalls den Generalrat.
 2
 
+23
+
+101.1
 In den Gemeinden ohne Generalrat entscheidet die Urversammlung insbesondere über:
 3
 
@@ -1170,9 +1208,6 @@ d) * den Voranschlag und die Rechnung.
 In den Gemeinden mit Generalrat tritt dieser an die Stelle der Urversammlung und übt mindestens deren Rechte aus, ausgenommen in Wahlangelegenheiten.
 4
 
-23
-
-101.1
 Das Gesetz bestimmt in beiden Fällen die weitern Zuständigkeiten sowie
 die Ausübung dieser Rechte.
 5
@@ -1206,6 +1241,9 @@ Die Burgergemeinde ist eine Körperschaft des öffentlichen Rechtes und
 hat als solche die ihr von der Gesetzgebung übertragenen Aufgaben im öffentlichen Interesse zu erfüllen.
 1
 
+24
+
+101.1
 Art. 81 *
 Die Burgerversammlung besteht aus den Burgern, welche im Gebiet der
 Burgergemeinde ihren Wohnsitz haben. Die Gesetzgebung kann die Ausübung bestimmter Rechte auf die im Kanton wohnsässigen Burger ausdehnen.
@@ -1219,9 +1257,6 @@ Die Burgerversammlung ist berechtigt, die Bildung eines getrennten Burgerrates z
 Vorschriften am Ende einer Verwaltungsperiode gestellt werden.
 1
 
-24
-
-101.1
 Der Burgerrat besteht aus mindestens drei und höchstens neun Mitgliedern.
 2
 
@@ -1245,6 +1280,9 @@ und Befugnissen zusammensetzt, bildet zwei Wahlkreise. *
 
 Die Sitze werden wie folgt unter die Bezirke und Halb-Bezirke verteilt:
 
+25
+
+101.1
 Die Gesamtzahl der schweizerischen Wohnbevölkerung wird durch 130 geteilt. Der so erhaltene Quotient wird auf die nächsthöhere Zahl aufgerundet
 und bildet dann die Verteilungszahl. Jeder Bezirk oder Halb-Bezirk erhält
 sovielmal einen Abgeordneten und einen Ersatzmann zugeteilt, als die Verteilungszahl in der Zahl seiner schweizerischen Wohnbevölkerung enthalten
@@ -1271,9 +1309,6 @@ durch das Gesetz bestimmt. *
 
 …*
 
-25
-
-101.1
 Art. 85
 Der Grosse Rat, der Staatsrat, die Gerichtsbeamten, die Gemeinderäte
 und die Burgerräte sind für eine Amtsdauer von vier Jahren gewählt.
@@ -1293,6 +1328,9 @@ Die Wahl des Ständerates findet mittels des gleichen Listenskrutiniums
 statt. Werden die Wahlen am bestimmten Tag nicht vollendet, so sind dieselben am darauffolgenden zweiten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. *
 2
 
+26
+
+101.1
 Hat sich im ersten Wahlgang die absolute Mehrheit nicht auf soviele Abgeordnete vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt.
 In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die
 meisten Stimmen, und wäre es auch nicht die absolute Mehrheit derselben,
@@ -1316,9 +1354,6 @@ für jede neue Amtsperiode am ersten Sonntag März statt.
 Der neugewählte Grosse Rat tritt mit der Eröffnung der konstituierten Session in Amtstätigkeit.
 2
 
-26
-
-101.1
 Art. 87 *
 Die Mitglieder des Generalrates werden vom Wahlvolk nach dem Proporzsystem gewählt.
 1
@@ -1338,6 +1373,9 @@ vom Wahlvolk nach dem Majorzsystem gewählt.
 Das Gesetz bestimmt die Modalitäten der Wahl und das Datum des Urnengangs.
 4
 
+27
+
+101.1
 Art. 88 *
 Die Bürger und Bürgerinnen üben ihre politischen Rechte mit der Erfüllung
 des achtzehnten Altersjahres aus. *
@@ -1368,16 +1406,11 @@ Es sucht namentlich zu verhindern, dass:
 a)
 b)
 c)
+d)
 
 ein Bürger gleichzeitig Funktionen von mehreren öffentlichen Gewalten ausübt;
 die gleiche Person zwei einander untergeordneten Organen angehört;
 die Mitglieder derselben Familie in der gleichen Behörde sitzen;
-
-27
-
-101.1
-d)
-
 der Bürger, der eine öffentliche Beamtung inne hat, noch andere Tätigkeiten ausübt, die sich bei der Erfüllung seiner Funktion nachteilig
 auswirken könnten.
 
@@ -1400,6 +1433,9 @@ Die Fälle des Ausschlusses vom Stimm- und Wahlrecht sind durch die
 Kantons- und Bundesgesetzgebung bestimmt.
 1
 
+28
+
+101.1
 Art. 93 *
 
 …
@@ -1428,9 +1464,6 @@ Art. 99 *
 
 …
 
-28
-
-101.1
 8 Revision der Verfassung
 Art. 100 *
 Sechstausend Stimmberechtigte können die Total- oder Teilrevision der
@@ -1461,6 +1494,9 @@ Art. 101 *
 Die Initiative in Form der allgemeinen Anregung wird mit einer Stellungnahme des Grossen Rates dem Volk zur Abstimmung unterbreitet.
 1
 
+29
+
+101.1
 2
 
 Verwirft das Volk die Initiative, wird sie abgeschrieben.
@@ -1484,9 +1520,6 @@ Der Grosse Rat kann die Ablehnung oder die Annahme empfehlen oder
 einen Gegenentwurf ausarbeiten.
 2
 
-29
-
-101.1
 Arbeitet der Grosse Rat einen Gegenentwurf aus, berät er darüber in zwei
 ordentlichen Sessionen. Er kann eine zusätzliche Lesung beschliessen.
 3
@@ -1517,6 +1550,9 @@ Wahl der Abgeordneten auf den Grossen Rat. Auf dieselben ist keiner der
 für die letztere vorgesehenen Unverträglichkeitsfälle anwendbar.
 3
 
+30
+
+101.1
 Art. 104
 Der Grosse Rat kann auch von sich aus eine Verfassungsrevision durchführen.
 1
@@ -1535,9 +1571,6 @@ Die durch den Grossen Rat oder durch einen Verfassungsrat revidierte
 Verfassung wird dem Volke zur Annahme oder Verwerfung unterbreitet.
 1
 
-30
-
-101.1
 Art. 106
 Bei den in Vollziehung der Artikel 102 und 105 angeordneten Abstimmungen entscheidet die absolute Mehrheit der an der Abstimmung teilnehmenden Bürger.
 1
@@ -1559,6 +1592,9 @@ Die vom Grossen Rat vor dem Datum der Inkraftsetzung der neuen Verfassungsbestim
 bisherigen Artikel 30 der Kantonsverfassung dem obligatorischen Referendum.
 1
 
+31
+
+101.1
 Die bei der Staatskanzlei vor diesem Datum eingereichten Volksinitiativen
 unterliegen den alten Artikeln 31 bis 35 oder den bisherigen Artikeln 101 bis
 107 der Kantonsverfassung.
@@ -1575,10 +1611,6 @@ vorgesehenen Gesetzes in Kraft. Bis zu diesem Datum ist der Grosse Rat
 jedoch befugt, die Reihenfolge und die Numerierung der Artikel soweit als
 notwendig zu ändern.
 1
-
-31
-
-101.1
 
 32
 
@@ -3075,6 +3107,22 @@ Art. 87
 
 totalrevidiert
 
+10.03.2016
+
+01.02.2018
+
+Art. 39 Abs. 2
+
+geändert
+
+10.03.2016
+
+01.02.2018
+
+Art. 65a
+
+eingefügt
+
 38
 
 Quelle Publikation
@@ -3119,6 +3167,10 @@ BO/Abl. 3/2007,
 26/2009
 BO/Abl. 34/2007,
 13/2008
+BO/Abl. 24/2016,
+5/2018
+BO/Abl. 24/2016,
+5/2018
 
 101.1
 
@@ -3393,15 +3445,23 @@ RO/AGS 1994 f 1, 81 | d
 
 101.1
 Element
-Art. 40
+Art. 39 Abs. 2
 
 Beschluss
-24.10.1993
+10.03.2016
 
 Inkrafttreten
-01.06.1994
+01.02.2018
 
 Änderung
+geändert
+
+Art. 40
+
+24.10.1993
+
+01.06.1994
+
 totalrevidiert
 
 Art. 41
@@ -3604,17 +3664,11 @@ Art. 52 Abs. 5
 
 eingefügt
 
-Art. 52 Abs. 6
-
-11.11.1920
-
-07.01.1921
-
-eingefügt
-
 40
 
 Quelle Publikation
+BO/Abl. 24/2016,
+5/2018
 RO/AGS 1994 f 1, 81 | d
 1, 96
 RO/AGS 1994 f 1, 81 | d
@@ -3661,8 +3715,6 @@ RO/AGS 1994 f 1, 81 | d
 1, 96
 RO/AGS 1994 f 1, 81 | d
 1, 96
-RO/AGS 1920-1923 f
-119 | d 110
 RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1920-1923 f
@@ -3677,12 +3729,20 @@ Element
 Art. 52 Abs. 6
 
 Beschluss
-21.01.1996
+11.11.1920
 
 Inkrafttreten
-01.02.1997
+07.01.1921
 
 Änderung
+eingefügt
+
+Art. 52 Abs. 6
+
+21.01.1996
+
+01.02.1997
+
 geändert
 
 Art. 52 Abs. 7
@@ -3805,6 +3865,14 @@ Art. 60 Abs. 3
 
 aufgehoben
 
+Art. 65a
+
+10.03.2016
+
+01.02.2018
+
+eingefügt
+
 Titel 6.2.1
 
 28.09.1975
@@ -3861,12 +3929,76 @@ Art. 74
 
 totalrevidiert
 
+Quelle Publikation
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1997 f 1, 267 |
+d 1, 277
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1997 f 1, 267 |
+d 1, 277
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+BO/Abl. 24/2016,
+5/2018
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+
+41
+
+101.1
+Element
 Art. 75
 
+Beschluss
 28.09.1975
 
+Inkrafttreten
 01.01.1981
 
+Änderung
 totalrevidiert
 
 Art. 75 Abs. 3
@@ -3877,76 +4009,12 @@ Art. 75 Abs. 3
 
 geändert
 
-Quelle Publikation
-RO/AGS 1997 f 1, 267 |
-d 1, 277
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1997 f 1, 267 |
-d 1, 277
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-BO/Abl. 30/2004,
-3/2006
-
-41
-
-101.1
-Element
 Art. 76
 
-Beschluss
 28.09.1975
 
-Inkrafttreten
 01.01.1981
 
-Änderung
 totalrevidiert
 
 Art. 76 Abs. 1, c)
@@ -4141,25 +4209,13 @@ Art. 84 Abs. 4
 
 geändert
 
-Art. 84 Abs. 4
-
-21.12.1952
-
-23.01.1953
-
-geändert
-
-Art. 84 Abs. 5
-
-20.11.1919
-
-13.03.1920
-
-geändert
-
 42
 
 Quelle Publikation
+RO/AGS 1981 f 218,
+221 | 228, 231
+BO/Abl. 30/2004,
+3/2006
 RO/AGS 1981 f 218,
 221 | 228, 231
 RO/AGS 1993 f 1, 102 |
@@ -4211,15 +4267,10 @@ RO/AGS 1952 f 242 | d
 RO/AGS 1917-1920 f
 413 | d 413, 1920-1923
 f 15 | d 15
-RO/AGS 1952 f 242 | d
-242
-RO/AGS 1917-1920 f
-413 | d 413, 1920-1923
-f 15 | d 15
 
 101.1
 Element
-Art. 84 Abs. 5
+Art. 84 Abs. 4
 
 Beschluss
 21.12.1952
@@ -4228,6 +4279,22 @@ Inkrafttreten
 23.01.1953
 
 Änderung
+geändert
+
+Art. 84 Abs. 5
+
+20.11.1919
+
+13.03.1920
+
+geändert
+
+Art. 84 Abs. 5
+
+21.12.1952
+
+23.01.1953
+
 aufgehoben
 
 Art. 84 Abs. 6
@@ -4406,23 +4473,12 @@ Art. 91 Abs. 1, e)
 
 aufgehoben
 
-Art. 91 Abs. 1, f)
-
-12.04.1970
-
-01.11.1970
-
-aufgehoben
-
-Art. 91 Abs. 2
-
-12.04.1970
-
-01.11.1970
-
-geändert
-
 Quelle Publikation
+RO/AGS 1952 f 242 | d
+242
+RO/AGS 1917-1920 f
+413 | d 413, 1920-1923
+f 15 | d 15
 RO/AGS 1952 f 242 | d
 242
 RO/AGS 1917-1920 f
@@ -4474,16 +4530,12 @@ RO/AGS 1970 f 15, 138
 | d 18,141
 RO/AGS 1970 f 15, 138
 | d 18,141
-RO/AGS 1970 f 15, 138
-| d 18,141
-RO/AGS 1970 f 15, 138
-| d 18,141
 
 43
 
 101.1
 Element
-Art. 91 Abs. 3
+Art. 91 Abs. 1, f)
 
 Beschluss
 12.04.1970
@@ -4492,6 +4544,22 @@ Inkrafttreten
 01.11.1970
 
 Änderung
+aufgehoben
+
+Art. 91 Abs. 2
+
+12.04.1970
+
+01.11.1970
+
+geändert
+
+Art. 91 Abs. 3
+
+12.04.1970
+
+01.11.1970
+
 geändert
 
 Art. 93
@@ -4617,6 +4685,10 @@ totalrevidiert
 44
 
 Quelle Publikation
+RO/AGS 1970 f 15, 138
+| d 18,141
+RO/AGS 1970 f 15, 138
+| d 18,141
 RO/AGS 1970 f 15, 138
 | d 18,141
 RO/AGS 1994 f 1, 81 | d

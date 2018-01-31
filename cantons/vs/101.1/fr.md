@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/96526/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/96529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Constitution
 du canton du Valais
 (Cst. cant.)
-du 08.03.1907 (état 01.04.2008)
+du 08.03.1907 (état 01.02.2018)
 Au nom de Dieu tout-puissant!
 
 1 Principes généraux
@@ -574,8 +574,8 @@ Art. 39 *
 
 Le Grand Conseil statue sur la validité des élections de ses membres.
 
-Il élit le Tribunal cantonal, son président et son vice-président, ainsi que le
-ministère public.
+Il élit le Tribunal cantonal, son président et son vice-président ainsi que les
+membres du Bureau du Ministère public. *
 2
 
 Art. 40 *
@@ -994,6 +994,41 @@ pouvoir judiciaire.
 
 Cette cour et ce tribunal sont organisés par des lois spéciales.
 
+Art. 65a *
+Le Conseil de la magistrature est une autorité indépendante de surveillance de la Justice.
+1
+
+Il exerce la surveillance administrative et disciplinaire sur les autorités judiciaires cantonales et les magistrats du ministère public. Est réservée la
+compétence exclusive du Grand Conseil de révoquer, pour de justes mo tifs, les magistrats qu'il a élus.
+2
+
+3
+
+Il est soumis à la haute surveillance du Grand Conseil.
+
+Le Grand Conseil élit les membres du Conseil de la magistrature qui ne
+sont pas désignés par la loi.
+4
+
+5
+
+Pour le surplus, la loi fixe:
+
+a)
+b)
+c)
+d)
+
+la composition, le mode de désignation et l'organisation du Conseil de
+la magistrature;
+la voie de recours contre les décisions du Conseil de la magistrature;
+les rapports du Conseil de la magistrature avec le Grand Conseil, le
+Tribunal cantonal et le Ministère public;
+la collaboration du Conseil de la magistrature aux élections judiciaires.
+
+19
+
+101.1
 6 Régime de district et de commune
 6.1 Conseil de district
 Art. 66
@@ -1027,9 +1062,6 @@ Il prend annuellement connaissance du compte rendu de l'administration
 financière de l'Etat.
 2
 
-19
-
-101.1
 Il représente le district et veille spécialement à son développement économique et à l'écoulement de ses produits agricoles.
 3
 
@@ -1046,6 +1078,9 @@ lois. Elles sont compétentes pour accomplir les tâches locales et celles
 qu'elles peuvent assumer seules ou en s'associant avec d'autres communes. *
 1
 
+20
+
+101.1
 Art. 70 *
 Les communes jouissent de leur autonomie en respectant le bien commun et l'intérêt des autres collectivités publiques.
 1
@@ -1067,9 +1102,6 @@ Sous certaines conditions précisées par la loi, le Conseil d'Etat peut
 contraindre des communes à collaborer ou à s'associer.
 2
 
-20
-
-101.1
 Art. 72 *
 1
 
@@ -1103,6 +1135,9 @@ règle l'exercice de ce droit.
 
 Ces dispositions ne sont pas applicables à la commune bourgeoisiale.
 
+21
+
+101.1
 Art. 74 *
 Les communes ont la faculté d'introduire le droit d'initiative. Dans les communes connaissant ce droit, les citoyens peuvent adresser au conseil communal des initiatives conçues en termes généraux, portant sur l'adoption ou
 la modification de règlements qui sont de la compétence de l'assemblée
@@ -1127,9 +1162,6 @@ le Conseil d'Etat.
 La loi peut prévoir que des projets importants des communes soient soumis à l'homologation ou à l'approbation du Conseil d'Etat. *
 3
 
-21
-
-101.1
 4
 
 La loi fixe les modalités de l'homologation.
@@ -1153,6 +1185,9 @@ Sous réserve de l'article 26, le territoire des communes municipales est
 garanti.
 2
 
+22
+
+101.1
 Art. 78 *
 L'assemblée primaire est composée des citoyens habiles à voter dans la
 commune.
@@ -1176,9 +1211,6 @@ d) * du budget et des comptes.
 Dans les autres communes, le conseil général remplace l'assemblée primaire dont il a au moins les mêmes compétences, sauf en matière électorale.
 4
 
-22
-
-101.1
 Dans les deux cas la loi fixe les autres compétences et règle l'exercice de
 ces droits.
 5
@@ -1206,6 +1238,9 @@ Dans les communes sans conseil bourgeoisial, le conseil municipal en
 remplit les fonctions.
 2
 
+23
+
+101.1
 6.2.3 Communes bourgeoisiales *
 Art. 80 *
 La commune bourgeoisiale est une collectivité de droit public chargée de
@@ -1232,9 +1267,6 @@ Le conseil bourgeoisial se compose de trois membres au moins et de
 neuf au plus.
 2
 
-23
-
-101.1
 6.2.4 … *
 Art. 83 *
 
@@ -1252,6 +1284,9 @@ de ses propres organes et compétences, forme deux arrondissements
 électoraux. *
 2
 
+24
+
+101.1
 Le mode de répartition des sièges entre les districts et demi-districts est le
 suivant:
 3
@@ -1281,9 +1316,6 @@ L'élection se fait par district et demi-district, d'après le système de la re
 
 …*
 
-24
-
-101.1
 Art. 85
 Le Grand Conseil, le Conseil d'Etat, les fonctionnaires de l'ordre judiciaire,
 les conseils communaux et les conseils bourgeoisiaux sont nommés pour
@@ -1305,6 +1337,9 @@ La nomination des députés au Conseil des Etats a lieu par un même scrutin de 
 le résultat de la première opération et l'avis de reprise des opérations seront publiés immédiatement. *
 2
 
+25
+
+101.1
 Si tous les députés ne réunissent pas la majorité absolue au premier tour
 de scrutin, il est procédé à un second tour. Sont élus au second tour ceux
 qui ont réuni le plus grand nombre de voix, alors même qu'ils n'auraient pas
@@ -1331,9 +1366,6 @@ Le Grand Conseil nouvellement élu entre en fonctions à l'ouverture de la
 session constitutive.
 2
 
-25
-
-101.1
 Art. 87 *
 Les membres du conseil général sont élus par le corps électoral selon le
 système proportionnel.
@@ -1360,6 +1392,9 @@ Les citoyens et citoyennes exercent leurs droits politiques à l'âge de 18
 ans révolus. *
 1
 
+26
+
+101.1
 2
 
 Tout électeur et toute électrice est éligible aux fonctions publiques.
@@ -1386,7 +1421,6 @@ a)
 b)
 c)
 d)
-26
 
 le même citoyen occupe simultanément des fonctions qui relèvent de
 plusieurs pouvoirs publics;
@@ -1395,7 +1429,6 @@ les membres de la même famille siègent dans la même autorité;
 le citoyen investi d'une fonction publique exerce d'autres activités qui
 porteraient préjudice à l'accomplissement de sa fonction.
 
-101.1
 Sauf exception prévue par la loi, les incompatibilités sont applicables aux
 suppléants et aux substituts.
 3
@@ -1424,6 +1457,9 @@ Art. 94 *
 
 …
 
+27
+
+101.1
 Art. 95 *
 
 …
@@ -1450,9 +1486,6 @@ Six mille citoyens actifs peuvent demander la révision totale ou partielle
 de la Constitution.
 1
 
-27
-
-101.1
 Toute initiative populaire doit être soumise au vote du peuple dans les
 trois ans qui suivent son dépôt. Ce délai peut être prolongé d'un an au plus
 par une décision du Grand Conseil.
@@ -1486,6 +1519,9 @@ Si le peuple la rejette, elle est classée.
 Si le peuple l'accepte, le Grand Conseil est tenu d'y donner suite sans retard. *
 3
 
+28
+
+101.1
 En rédigeant les règles demandées par l'initiative non formulée, le Grand
 Conseil respecte les intentions de ses auteurs.
 4
@@ -1512,14 +1548,11 @@ a)
 b)
 c)
 
-28
-
 Acceptez-vous l'initiative populaire?
 Acceptez-vous le contre-projet?
 Au cas où les deux textes obtiennent la majorité absolue des votants,
 est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
 
-101.1
 Art. 103
 Si, par suite du vote populaire, la révision doit se faire par le Grand
 Conseil, elle est discutée en deux sessions ordinaires.
@@ -1542,6 +1575,9 @@ Les révisions font d'abord l'objet d'un débat sur l'opportunité, puis de deux
 débats sur le texte, dans des sessions ordinaires. *
 2
 
+29
+
+101.1
 Dans tous les cas, le Grand Conseil peut décider une lecture supplémentaire. Il peut également demander au peuple de se prononcer sur des variantes. *
 3
 
@@ -1566,9 +1602,6 @@ commune. Celle-ci doit également s'assurer de l'authenticité des signatures
 qui lui paraîtraient suspectes.
 2
 
-29
-
-101.1
 9 Dispositions transitoires
 Art. 108 *
 Les actes adoptés par le Grand Conseil avant la date de la mise en vigueur des nouvelles dispositions constitutionnelles sont soumis au référendum obligatoire, conformément à l'ancien article 30 de la Constitution can tonale.
@@ -1583,6 +1616,9 @@ Le Grand Conseil est habilité à modifier l'ordre et la numérotation des ancie
 régissant les incompatibilités n'est pas agréé par le peuple.
 3
 
+30
+
+101.1
 Art. 109 *
 Les anciens articles 49, 50, 55, 56, 57, 60 alinéas 2 et 3, 89 alinéa 1, 91,
 93 à 99 demeurent en vigueur jusqu'à l'adoption de la loi prévue par le nouvel article 90 alinéa 1. Toutefois, jusqu'à cette date, le Grand Conseil est
@@ -1590,7 +1626,7 @@ habilité à modifier l'ordre et la numérotation de ces articles dans la mesure
 utile.
 1
 
-30
+31
 
 101.1
 
@@ -1841,7 +1877,7 @@ RO/AGS 1920-1923 f
 RO/AGS 1920-1923 f
 119 | d 110
 
-31
+32
 
 101.1
 Décision
@@ -2126,7 +2162,7 @@ RO/AGS 1981 f 218,
 RO/AGS 1981 f 218,
 221 | 228, 231
 
-32
+33
 
 101.1
 Décision
@@ -2398,20 +2434,20 @@ RO/AGS 1994 f 1, 81 | d
 RO/AGS 1994 f 1, 81 | d
 1, 96
 
-révisé
-totalement
-révisé
-totalement
-introduit
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-introduit
+34
 
-33
+révisé
+totalement
+révisé
+totalement
+introduit
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+introduit
 
 101.1
 Décision
@@ -2660,41 +2696,41 @@ RO/AGS 1994 f 1, 81 | d
 RO/AGS 1994 f 1, 81 | d
 1, 96
 
-34
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+introduit
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+introduit
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+introduit
 
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-introduit
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-introduit
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-introduit
+35
 
 101.1
 Décision
@@ -2926,7 +2962,7 @@ RO/AGS 1994 f 1, 81 | d
 1, 96, 1998 f 1, 337 | d
 1, 365
 
-35
+36
 
 101.1
 Décision
@@ -3114,6 +3150,24 @@ modifié
 
 Art. 87
 
+10.03.2016
+
+01.02.2018
+
+Art. 39 al. 2
+
+révisé
+totalement
+modifié
+
+10.03.2016
+
+01.02.2018
+
+Art. 65a
+
+introduit
+
 RO/AGS 1994 f 1, 81 | d
 1, 96, 1998 f 1, 337 | d
 1, 365
@@ -3161,11 +3215,12 @@ BO/Abl. 3/2007,
 26/2009
 BO/Abl. 34/2007,
 13/2008
+BO/Abl. 24/2016,
+5/2018
+BO/Abl. 24/2016,
+5/2018
 
-36
-
-révisé
-totalement
+37
 
 101.1
 
@@ -3181,69 +3236,6 @@ Acte législatif
 Entrée en
 vigueur
 02.06.1907
-
-Modification
-
-Source publication
-
-première
-version
-révisé
-totalement
-révisé
-totalement
-introduit
-
-RO/AGS 1907 f 215,
-249 | d 173, 206
-RO/AGS 1974 f 4 | d 1,
-1993 f 1, 102 | d 1, 116
-RO/AGS 1993 f 1, 102 |
-d 1, 116
-BO/Abl. 20/1999,
-40/2000
-RO/AGS 1976 f 51, 52 |
-d 105, 106
-RO/AGS 1920-1923 f
-119 | d 110
-BO/Abl. 31/2002,
-51/2004
-BO/Abl. 3/2007,
-26/2009
-BO/Abl. 3/2007,
-26/2009
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1973 f 60, 72 |
-d 60, 74
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1972 f 136 | d
-136, 1973 f 46 | d 49
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
 
 Art. 2
 
@@ -3405,6 +3397,71 @@ Art. 38
 
 01.06.1994
 
+38
+
+Modification
+
+Source publication
+
+première
+version
+révisé
+totalement
+révisé
+totalement
+introduit
+
+RO/AGS 1907 f 215,
+249 | d 173, 206
+RO/AGS 1974 f 4 | d 1,
+1993 f 1, 102 | d 1, 116
+RO/AGS 1993 f 1, 102 |
+d 1, 116
+BO/Abl. 20/1999,
+40/2000
+RO/AGS 1976 f 51, 52 |
+d 105, 106
+RO/AGS 1920-1923 f
+119 | d 110
+BO/Abl. 31/2002,
+51/2004
+BO/Abl. 3/2007,
+26/2009
+BO/Abl. 3/2007,
+26/2009
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1973 f 60, 72 |
+d 60, 74
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1972 f 136 | d
+136, 1973 f 46 | d 49
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+
 révisé
 totalement
 modifié
@@ -3428,8 +3485,6 @@ révisé
 totalement
 révisé
 totalement
-
-37
 
 101.1
 Elément
@@ -3443,6 +3498,75 @@ Art. 39
 Entrée en
 vigueur
 01.06.1994
+
+Modification
+
+Source publication
+
+Art. 39 al. 2
+
+10.03.2016
+
+01.02.2018
+
+révisé
+totalement
+modifié
+
+RO/AGS 1994 f 1, 81 | d
+1, 96
+BO/Abl. 24/2016,
+5/2018
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1994 f 1, 81 | d
+1, 96
+BO/Abl. 31/2000,
+11/2002
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1994 f 1, 81 | d
+1, 96
+BO/Abl. 31/2000,
+11/2002
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+BO/Abl. 31/2000,
+11/2002
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
 
 Art. 40
 
@@ -3622,22 +3746,6 @@ Art. 52 al. 3
 
 introduit
 
-Art. 52 al. 4
-
-11.11.1920
-
-07.01.1921
-
-introduit
-
-38
-
-Modification
-
-Source publication
-
-révisé
-totalement
 révisé
 totalement
 révisé
@@ -3645,62 +3753,6 @@ totalement
 révisé
 totalement
 introduit
-
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1994 f 1, 81 | d
-1, 96
-BO/Abl. 31/2000,
-11/2002
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1994 f 1, 81 | d
-1, 96
-BO/Abl. 31/2000,
-11/2002
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-BO/Abl. 31/2000,
-11/2002
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-
 révisé
 totalement
 modifié
@@ -3708,6 +3760,8 @@ modifié
 révisé
 totalement
 introduit
+
+39
 
 101.1
 Elément
@@ -3724,10 +3778,18 @@ Entrée en
 vigueur
 07.01.1921
 
+Art. 52 al. 4
 Art. 52 al. 5
-Art. 52 al. 6
 
 introduit
+
+11.11.1920
+
+07.01.1921
+
+introduit
+
+Art. 52 al. 6
 
 11.11.1920
 
@@ -3866,6 +3928,14 @@ Art. 60 al. 3
 
 abrogé
 
+Art. 65a
+
+10.03.2016
+
+01.02.2018
+
+introduit
+
 Titre 6.2.1
 
 28.09.1975
@@ -3900,11 +3970,87 @@ Art. 72
 
 01.01.1981
 
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1997 f 1, 267 |
+d 1, 277
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1997 f 1, 267 |
+d 1, 277
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+BO/Abl. 24/2016,
+5/2018
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+
+40
+
+101.1
+Elément
+
+Décision
+
 Art. 73
 
 28.09.1975
 
+Entrée en
+vigueur
 01.01.1981
+
+Modification
+
+Source publication
 
 Art. 74
 
@@ -3918,52 +4064,38 @@ révisé
 totalement
 révisé
 totalement
-révisé
-totalement
-révisé
-totalement
+modifié
 
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1997 f 1, 267 |
-d 1, 277
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1997 f 1, 267 |
-d 1, 277
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+BO/Abl. 30/2004,
+3/2006
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1993 f 1, 102 |
+d 1, 116
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+BO/Abl. 30/2004,
+3/2006
+BO/Abl. 30/2004,
+3/2006
+BO/Abl. 30/2004,
+3/2006
+BO/Abl. 30/2004,
+3/2006
+RO/AGS 1981 f 218,
+221 | d 228, 231
+BO/Abl. 30/2004,
+3/2006
 RO/AGS 1981 f 218,
 221 | 228, 231
 RO/AGS 1981 f 218,
@@ -3974,24 +4106,25 @@ RO/AGS 1981 f 218,
 221 | 228, 231
 RO/AGS 1981 f 218,
 221 | 228, 231
+RO/AGS 1993 f 1, 102 |
+d 1, 116
 RO/AGS 1981 f 218,
 221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-
-39
-
-101.1
-Elément
-
-Décision
+RO/AGS 1993 f 1, 102 |
+d 1, 116
+RO/AGS 1985 f 1, 139 |
+d 1, 148
+RO/AGS 1911-1913 f
+199 | d 125
+RO/AGS 1952 f 242 | d
+242
+RO/AGS 1911-1913 f
+199 | d 125
 
 Art. 75
 
 28.09.1975
 
-Entrée en
-vigueur
 01.01.1981
 
 Art. 75 al. 3
@@ -4184,87 +4317,7 @@ Art. 84 al. 2
 
 modifié
 
-Art. 84 al. 2
-
-21.12.1952
-
-23.01.1953
-
-modifié
-
-Art. 84 al. 4
-
-20.11.1919
-
-13.03.1920
-
-modifié
-
-40
-
-Modification
-
-Source publication
-
-révisé
-totalement
-modifié
-
-RO/AGS 1981 f 218,
-221 | 228, 231
-BO/Abl. 30/2004,
-3/2006
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1993 f 1, 102 |
-d 1, 116
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-BO/Abl. 30/2004,
-3/2006
-BO/Abl. 30/2004,
-3/2006
-BO/Abl. 30/2004,
-3/2006
-BO/Abl. 30/2004,
-3/2006
-RO/AGS 1981 f 218,
-221 | d 228, 231
-BO/Abl. 30/2004,
-3/2006
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1993 f 1, 102 |
-d 1, 116
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1993 f 1, 102 |
-d 1, 116
-RO/AGS 1985 f 1, 139 |
-d 1, 148
-RO/AGS 1911-1913 f
-199 | d 125
-RO/AGS 1952 f 242 | d
-242
-RO/AGS 1911-1913 f
-199 | d 125
-RO/AGS 1952 f 242 | d
-242
-RO/AGS 1917-1920 f
-413 | d 413, 1920-1923
-f 15 | d 15
+41
 
 101.1
 Elément
@@ -4281,10 +4334,26 @@ Entrée en
 vigueur
 23.01.1953
 
+Art. 84 al. 2
 Art. 84 al. 4
-Art. 84 al. 5
 
 modifié
+
+20.11.1919
+
+13.03.1920
+
+modifié
+
+Art. 84 al. 4
+
+21.12.1952
+
+23.01.1953
+
+modifié
+
+Art. 84 al. 5
 
 20.11.1919
 
@@ -4452,22 +4521,11 @@ Art. 91 al. 1, b)
 
 modifié
 
-Art. 91 al. 1, c)
-
-12.04.1970
-
-01.11.1970
-
-modifié
-
-Art. 91 al. 1, d)
-
-12.04.1970
-
-01.11.1970
-
-modifié
-
+RO/AGS 1952 f 242 | d
+242
+RO/AGS 1917-1920 f
+413 | d 413, 1920-1923
+f 15 | d 15
 RO/AGS 1952 f 242 | d
 242
 RO/AGS 1917-1920 f
@@ -4518,12 +4576,8 @@ RO/AGS 1970 f 15, 138
 | d 18,141
 RO/AGS 1970 f 15, 138
 | d 18,141
-RO/AGS 1970 f 15, 138
-| d 18,141
-RO/AGS 1970 f 15, 138
-| d 18,141
 
-41
+42
 
 101.1
 Elément
@@ -4540,10 +4594,26 @@ Entrée en
 vigueur
 01.11.1970
 
+Art. 91 al. 1, c)
+Art. 91 al. 1, d)
+
+modifié
+
+12.04.1970
+
+01.11.1970
+
+modifié
+
 Art. 91 al. 1, e)
-Art. 91 al. 1, f)
+
+12.04.1970
+
+01.11.1970
 
 abrogé
+
+Art. 91 al. 1, f)
 
 12.04.1970
 
@@ -4696,6 +4766,10 @@ RO/AGS 1970 f 15, 138
 | d 18,141
 RO/AGS 1970 f 15, 138
 | d 18,141
+RO/AGS 1970 f 15, 138
+| d 18,141
+RO/AGS 1970 f 15, 138
+| d 18,141
 RO/AGS 1994 f 1, 81 | d
 1, 96, 1998 f 1, 337 | d
 1, 365
@@ -4735,4 +4809,4 @@ RO/AGS 1994 f 1, 81 | d
 1, 96, 1998 f 1, 337 | d
 1, 365
 
-42
+43
