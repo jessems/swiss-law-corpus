@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.02"
 title: "CODE de droit privé judiciaire vaudois"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/135749/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/135751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24246"
 format: "pdf"
 ---
 
-entrée en vigueur le 01.01.2011 - Etat au 01.01.2013 (en vigueur)
+entrée en vigueur le 01.01.2011 - Etat au 01.02.2018 (en vigueur)
 
 CODE
 de droit privé judiciaire vaudois
@@ -674,14 +674,16 @@ représenter les parties devant les tribunaux de prud'hommes.
 La représentation professionnelle des parties par des mandataires non autorisés par le droit fédéral ou cantonal est punie
 d'une amende et poursuivie selon la loi sur les contraventions C.
 Art. 37
-Frais et dépens
+Frais et dépens4
 1
 Le tarif des frais Aest arrêté par le Tribunal cantonal.
 2
 En règle générale, la partie qui succombe est tenue de rembourser à la partie qui a obtenu gain de cause, selon le Tarif du
 Tribunal cantonal, tous les frais nécessaires causés par le litige.
 3
-Il n'est pas perçu de frais judiciaires pour les procédures de mesures protectrices de l'union conjugale.
+Il n'est pas perçu de frais judiciaires pour les procédures de mesures protectrices de l'union conjugale, ni pour celles
+portant sur des contrats conclus avec des consommateurs au sens de l'article 32 CPC jusqu'aux affaires dont la valeur
+litigieuse ne dépasse pas CHF 10'000.-.
 Art. 38
 Langue officielle
 1
@@ -720,14 +722,15 @@ sans exercer sur les personnes en litige une quelconque pression destinée à ob
 pas librement consentie et à respecter la confidentialité de la médiation.
 5
 En cas de manquement aux dispositions qui précèdent, le Tribunal cantonal peut radier le médiateur du tableau.
-6
-Le Tribunal cantonal règle la procédure d'accréditation et les conditions d'exercice de l'activité de médiateur agréé.
-7
-Le Tribunal cantonal fixe le tarif des honoraires des médiateurs agréés en matière civile.
 
 211.02
+6
+7
 
 Code de droit privé
+
+Le Tribunal cantonal règle la procédure d'accréditation et les conditions d'exercice de l'activité de médiateur agréé.
+Le Tribunal cantonal fixe le tarif des honoraires des médiateurs agréés en matière civile.
 
 Art. 41
 Tentative de conciliation
@@ -803,19 +806,19 @@ Le président du tribunal d'arrondissement statue toutefois sur le caractère ex
 3
 La décision qui admet définitivement le caractère exécutoire d'une décision étrangère à la Suisse est transmise au juge de
 paix afin qu'il en assure l'exécution.
-Art. 46
-Titre authentique exécutoire
-1
-Les notaires sont compétents pour établir les titres authentiques exécutoires aux conditions du Code de procédure civile
-suisse Aet dans les formes de la loi sur le notariat B.
 
 Dispositions complémentaires et d'exécution du Code civil
 
 211.02
 
+Art. 46
+Titre authentique exécutoire
+1
+Les notaires sont compétents pour établir les titres authentiques exécutoires aux conditions du Code de procédure civile
+suisse Aet dans les formes de la loi sur le notariat B.
 2
-
 Le caractère authentique du titre est défini par la loi sur le notariat.
+3
 Les notaires notifient conformément à l'article 350 CPC les expéditions des actes exécutoires qu'ils ont
 eux-mêmes instrumentés en la forme authentique. Après cessation de fonction, ou pendant la suspension de celles-ci, le
 notaire successeur ou le notaire suppléant au sens de loi sur le notariat ont cette compétence. En cas d'autre empêchement,
@@ -823,8 +826,6 @@ le département désigne un notaire apte à intervenir.
 4
 Les expéditions sont délivrées conformément à la loi sur le notariat, la notification du droit fédéral devant être consignée
 dans un registre spécial.
-3
-
 Art. 47
 Arbitrage
 1
@@ -892,6 +893,11 @@ Le président rend la victime attentive au fait que la mesure d'expulsion, le ca
 l'ordonnance et que la victime doit déposer une requête pour en obtenir une éventuelle prolongation ; il attirera son
 attention sur le fait, cas échéant, que le juge compétent selon l'article 20, lettre a) CPC Bou l'article 129 LDIP Cne
 correspondra pas nécessairement au for de l'intervention.
+
+211.02
+
+Code de droit privé
+
 Art. 51
 1
 
@@ -899,13 +905,7 @@ A l'audience fixée par l'ordonnance de validation, le président entend les par
 l'audience, il constate, le cas échéant, la caducité des mesures prises.
 2
 Le président renseigne les parties sur les offres de soutien existantes.
-
-211.02
-
-Code de droit privé
-
 3
-
 Sous réserve de ce qui précède, le président statue selon les formes de la procédure sommaire de l'article 109 de la
 présente loi.
 Art. 52
@@ -971,10 +971,9 @@ a) Objets mobiliers
 L'acquisition d'une propriété civile sur des animaux sauvages sans maître, vivants ou morts, est soumise à la législation
 sur la chasse et sur la pêche A.
 Art. 62
+1
 
 b) Immeubles
-
-1
 
 Le conservateur du registre foncier avise la municipalité de la commune du lieu de situation et le département en charge
 de la gestion des zones à risques de l'abandon d'un droit de propriété sur un immeuble.
@@ -986,11 +985,17 @@ préavis favorable de la municipalité du lieu de situation de l'immeuble.
 4
 L'autorisation peut être refusée pour des motifs de sécurité publique, ou être accordée à certaines conditions destinées à
 l'assurer.
+
+Dispositions complémentaires et d'exécution du Code civil
+
 Art. 63
-1
+
+211.02
 
 Domaine public
 a) Définition générale
+
+1
 
 Sont considérés comme dépendant du domaine public, sous réserve des droits privés valablement constitués avant ou
 après l'entrée en vigueur de la présente loi :
@@ -998,13 +1003,7 @@ après l'entrée en vigueur de la présente loi :
 2. les eaux et leurs lits, tels que définis à l'article 64 ;
 3. les régions impropres à la culture, rochers, éboulis, névés, glaciers et les sources en jaillissant ;
 4. l'espace aérien et le sous-sol au-delà de la propriété privée.
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 2
-
 Le domaine public est insaisissable et imprescriptible ; il n'est aliénable que dans les formes instituées par des dispositions
 spéciales. Les contestations relatives à l'étendue du domaine public sont portées devant le juge civil.
 3
@@ -1078,10 +1077,9 @@ enlevé.
 3
 Les îles nées par alluvions dans un cours d'eau appartiennent au domaine public.
 Art. 70
+1
 
 d) Alluvions le long des lacs
-
-1
 
 Dans la mesure où ils ne constituent pas des rivages ou des grèves, les atterrissements et accroissements qui se forment
 naturellement par alluvions au fond riverain d'un lac ou de l'embouchure d'un cours d'eau soumise au reflux d'un lac
@@ -1089,7 +1087,13 @@ deviennent parties intégrantes desdits fonds.
 2
 Sur les terres nouvelles ainsi acquises, ou sur un espace de deux mètres à compter du domaine public, là où ces terres ont
 une largeur supérieure, chaque propriétaire est tenu, dès son acquisition, de laisser passer librement le public.
+
+211.02
+
+Code de droit privé
+
 3
+
 Les atterrissements et accroissements qui se forment au bord d'un lac et à l'embouchure d'un cours d'eau dans un lac, à
 l'abri d'un ouvrage construit par l'Etat, une commune ou personne physique ou morale ainsi que les accroissements
 artificiels (dépôts, remblais, etc.) ne peuvent être revendiqués par les propriétaires des fonds riverains. Ils font partie
@@ -1103,10 +1107,7 @@ e) Régions impropres à la culture
 
 L'article 66 est applicable par analogie au retrait des régions impropres à la culture dépendant du domaine public.
 
-211.02
 Art. 72
-
-Code de droit privé
 
 Terrains en mouvement permanent
 a) Fixation sur requête d'un particulier
@@ -1194,7 +1195,13 @@ d) Restitution et contestation
 
 Lorsque quelqu'un réclame la propriété de l'objet perdu, le juge de paix le convoque à une audience et dresse
 procès-verbal de sa revendication. L'inventeur peut être cité à l'audition, et reçoit en tout cas le procès-verbal.
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
+
 2
+
 Avis est donné à celui qui allègue un droit litigieux sur l'objet qu'il peut procéder conformément au Code de procédure
 civile suisse Adevant le même magistrat si l'affaire relève de la compétence du juge de paix.
 3
@@ -1204,12 +1211,7 @@ devant le juge de paix en suivant les formes du Code de procédure civile suisse
 4
 A défaut de conciliation, de jugement ou de transaction en tenant lieu, l'objet déposé selon l'article 74 le demeure, les frais
 supplémentaires de dépôt étant à charge de la partie qui a soulevé à tort la contestation.
-
-Dispositions complémentaires et d'exécution du Code civil
-
 Art. 80
-
-211.02
 
 e) Enchères publiques
 
@@ -1291,7 +1293,14 @@ En cas d'estimation officielle, le propriétaire doit en acquitter le montant d�
 6
 Le prix payé par l'adjudicataire ou par le propriétaire est consigné sous l'autorité du juge de paix selon l'article 165 de la
 présente loi.
+2
+
+211.02
+
+Code de droit privé
+
 7
+
 S'il y a plusieurs créanciers, le juge de paix fait établir un tableau de répartition par le conservateur du registre foncier et le
 communique aux intéressés, avec avis que la répartition aura lieu conformément au tableau à l'échéance d'un délai de dix
 jours, si aucune opposition n'y est faite. En cas d'opposition, le juge de paix renvoie les intéressés à se pourvoir en justice
@@ -1301,12 +1310,7 @@ supplétivement, et le prix demeure consigné en tout ou en partie.
 La radiation a lieu par le conservateur du registre foncier, moyennant le consentement écrit des créanciers. A défaut de ce
 consentement écrit, elle a lieu sur le vu d'une décision du juge de paix constatant que la répartition est effectuée ou que le
 prix en a été consigné sous son autorité.
-2
-
-211.02
 Art. 87
-
-Code de droit privé
 
 Hypothèques légales et charges foncières du droit public
 a) Principe
@@ -1383,7 +1387,12 @@ Prêt sur gage
 Les dispositions cantonales complémentaires relatives au prêt sur gages et aux opérations qui lui sont assimilées
 (art. 914 CC A) sont contenues dans la loi sur l'exercice des activités économiques Bet dans la loi d'application de la loi
 fédérale sur la poursuite pour dettes et la faillite C.
+
+Dispositions complémentaires et d'exécution du Code civil
+
 Art. 93
+
+211.02
 
 Registre foncier
 a) Propriété par étages
@@ -1393,9 +1402,10 @@ a) Propriété par étages
 Le Conseil d'Etat fixe Ales dispositions complémentaires applicables aux écritures liées à la propriété par étages et à son
 droit transitoire.
 Art. 94
-1
 
 b) Epuration publique
+
+1
 
 L'épuration publique d'un grand nombre de droits réels immobiliers devenus en tout ou partie caducs ou incertains
 (art. 976c CC A) a lieu sur indication de la municipalité du lieu de situation des immeubles, saisie par une majorité des
@@ -1403,13 +1413,7 @@ propriétaires concernés.
 2
 Faute d'entente entre les propriétaires et les titulaires des droits inscrits ou annotés, la municipalité transmet le dossier au
 département en charge du registre foncier B ; ce faisant, elle préavise sur l'intérêt général à procéder à l'épuration.
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 3
-
 Le département instruit le dossier, en règle générale avec le concours d'un ingénieur géomètre breveté inscrit au registre
 suisse des géomètres. Après avoir entendu les titulaires des droits litigieux, il statue sur le maintien, la radiation ou
 l'adaptation des écritures.
@@ -1481,27 +1485,12 @@ Il est signé par le vendeur ou son représentant et par l'adjudicataire.
 Il porte en outre, dans les cas où la vente est faite sous l'autorité d'un fonctionnaire public, la signature de ce fonctionnaire
 et dans les cas où il est tenu par un notaire, la signature du notaire.
 Art. 100
+1
 
 e) Vente soumise à ratification
 
-1
-
 Lorsque l'adjudication doit être soumise à la ratification d'une autorité administrative ou judiciaire, la vente demeure
 conditionnelle et n'est inscrite au registre foncier qu'après sa ratification.
-2
-L'autorité appelée à statuer sur la ratification d'une vente immobilière délivre un extrait de sa décision au notaire qui a
-dressé le procès-verbal des enchères.
-3
-Le notaire annexe cet extrait à la minute du procès-verbal et si la vente est ratifiée, il en transcrit la teneur sur la copie
-qu'il présente au bureau du registre foncier.
-Art. 101
-1
-
-f) Communication au registre foncier
-
-Dans les enchères non soumises à la ratification d'une autorité administrative ou judiciaire, le notaire est tenu de
-communiquer l'adjudication immédiatement au conservateur du registre foncier. Cette communication est faite par l'envoi
-d'une copie du procès-verbal de vente avec une réquisition d'inscription.
 
 211.02
 
@@ -1509,6 +1498,21 @@ Code de droit privé
 
 2
 
+L'autorité appelée à statuer sur la ratification d'une vente immobilière délivre un extrait de sa décision au notaire qui a
+dressé le procès-verbal des enchères.
+3
+Le notaire annexe cet extrait à la minute du procès-verbal et si la vente est ratifiée, il en transcrit la teneur sur la copie
+qu'il présente au bureau du registre foncier.
+Art. 101
+
+f) Communication au registre foncier
+
+1
+
+Dans les enchères non soumises à la ratification d'une autorité administrative ou judiciaire, le notaire est tenu de
+communiquer l'adjudication immédiatement au conservateur du registre foncier. Cette communication est faite par l'envoi
+d'une copie du procès-verbal de vente avec une réquisition d'inscription.
+2
 Lorsque les conditions de vente accordent à l'adjudicataire un terme pour le paiement du prix, il peut être stipulé que
 l'inscription au registre foncier n'aura lieu qu'au moment du paiement du prix. En pareil cas, le notaire ne requiert
 l'inscription que sur le vu d'une déclaration écrite du vendeur ou de son représentant portant quittance du prix de vente.
@@ -1586,6 +1590,11 @@ Code de procédure civile suisse A.
 2
 En cas de concours entre action de droit fédéral et de droit cantonal, la procédure prescrite par le droit fédéral est seule
 applicable à l'instance.
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
+
 Art. 109
 Règles cantonales de procédure
 1
@@ -1598,11 +1607,6 @@ d'instruction que dans les cas où le recours au Tribunal fédéral est ouvert.
 3
 Lorsque la procédure sommaire est applicable, seul le recours limité au droit est recevable contre le jugement de fond, le
 recours-joint étant admis.
-
-Dispositions complémentaires et d'exécution du Code civil
-
-211.02
-
 Art. 110
 Arbitrage du droit public
 1
@@ -1672,21 +1676,21 @@ maison sont considérés comme leur propriété et ne sont pas portés dans l'in
 Art. 115
 1
 
-Le procès-verbal d'inventaire est daté et signé par le juge, par le greffier et par les personnes qui ont assisté à l'opération.
-
 Art. 116
 1
 
-d) Procès-verbal
 e) Experts
 
 Pour fixer la valeur vénale des biens inventoriés, le juge peut requérir l'avis d'un ou de plusieurs experts.
 
 Art. 117
+1
+
+d) Procès-verbal
+
+Le procès-verbal d'inventaire est daté et signé par le juge, par le greffier et par les personnes qui ont assisté à l'opération.
 
 f) Cas d'inventaire successoral
-
-1
 
 Dans les cas prévus à l'article 553, chiffres 2 et 3 CC A, et en outre lorsque les héritiers ne sont pas tous connus, le juge de
 paix dresse l'inventaire aux frais de la succession.
@@ -1698,10 +1702,15 @@ Les frais de l'inventaire sont toutefois mis à la charge de l'Etat si le défun
 tenu des dégrèvements légaux, l'actif de la succession ne peut pas donner lieu à perception de l'impôt sur les successions.
 4
 Les articles 111 et suivants sont au surplus applicables.
+
+211.02
 Art. 118
-1
+
+Code de droit privé
 
 g) Délai et clôture en cas de décès
+
+1
 
 L'inventaire est dressé au plus tôt et, en règle générale, dans les deux mois à compter du décès.
 Tout inventaire successoral doit mentionner la date à laquelle il a été clôturé.
@@ -1713,10 +1722,7 @@ L'avis rappelle le délai de répudiation fixé aux articles 567, alinéa 1 et 5
 Mention est faite au pied de l'inventaire de la date de cette communication.
 2
 
-211.02
 Art. 119
-
-Code de droit privé
 
 Scellés
 a) Principe
@@ -1804,6 +1810,11 @@ tous ceux qui se prétendraient habiles à succéder à faire leur déclaration 
 3
 Cette publication a lieu par sommation affichée au pilier public du chef-lieu du district et insérée trois fois à un mois
 d'intervalle dans la Feuille des avis officiels. Le juge peut ordonner de plus amples publications hors du canton.
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
+
 Art. 127
 Dévolution à la corporation publique
 1
@@ -1811,10 +1822,11 @@ Si, dans le délai fixé par la sommation, le juge ne reçoit aucune déclaratio
 en matière fiscale et la commune du dernier domicile du défunt et procède d'office comme en cas de demande de bénéfice
 d'inventaire (art. 592 CC A).
 Art. 128
-1
 
 Ouverture des actes à cause de mort
 a) Objet
+
+1
 
 Sont homologués les testaments, quelle qu'en soit la forme, et les pactes successoraux.
 Sont également homologuées les dispositions à cause de mort contenues dans un contrat de mariage.
@@ -1822,11 +1834,7 @@ Sont également homologuées les dispositions à cause de mort contenues dans un
 Ces opérations interviennent dans le mois qui suit la remise de l'acte.
 2
 
-Dispositions complémentaires et d'exécution du Code civil
-
 Art. 129
-
-211.02
 
 b) Forme
 
@@ -1899,10 +1907,9 @@ L'exécuteur testamentaire qui a accepté sa mission est indiqué sur le certifi
 4
 Les héritiers réservataires entièrement écartés de la succession n'ont pas à y être mentionnés.
 Art. 134
+1
 
 b) En cas d'opposition
-
-1
 
 Les héritiers institués dont les droits auront été expressément contestés par une déclaration faite lors de l'homologation ou
 adressée au juge dans le délai institué par l'article 559 CC Adoivent en être informés par le juge de paix.
@@ -1912,11 +1919,16 @@ Cet avis n'est pas nécessaire si la contestation a été faite en leur présenc
 Les héritiers institués dont les droits sont ainsi contestés ne peuvent obtenir l'attestation de leur qualité (certificat
 d'héritier) qu'autant que les contestations auront été retirées, que les opposants y auront renoncé ou qu'elles auront été
 déclarées mal fondées par jugement.
+
+211.02
 Art. 135
-1
+
+Code de droit privé
 
 Acceptation et répudiation
 a) Forme de l'acceptation
+
+1
 
 La succession peut être acceptée expressément par déclaration signée de l'héritier au juge de paix.
 La déclaration doit être faite ou déposée soit par l'héritier en personne ou par son représentant légal muni des autorisations
@@ -1928,10 +1940,7 @@ La déclaration de l'héritier qui est au bénéfice d'un droit d'option précis
 d'option.
 2
 
-211.02
 Art. 136
-
-Code de droit privé
 
 b) Certificat d'héritier après acceptation
 
@@ -2022,33 +2031,33 @@ produire en temps utile ne pourront rechercher les héritiers ni personnellement
 qui omettraient de produire sans être en faute ne pourront rechercher les héritiers que dans la limite de l'enrichissement de
 ces derniers, les créanciers garantis par gages demeurant toutefois au bénéfice des droits résultant du gage.
 Art. 144
+1
 
 d) Publication
 
-1
-
 L'ordonnance de bénéfice d'inventaire est rendue public par trois insertions au moins dans la Feuille des avis officiels.
-Le juge de paix peut lui donner une publicité plus étendue s'il est à présumer que le défunt laisse des créanciers hors du
-canton.
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
+
 2
 
+Le juge de paix peut lui donner une publicité plus étendue s'il est à présumer que le défunt laisse des créanciers hors du
+canton.
 Art. 145
-1
 
 e) Inventaire
 
+1
+
 Le juge de paix dresse l'inventaire de la succession.
+2
 D'office ou sur demande d'un héritier, il peut commettre un expert, notamment un notaire, avec mission de dresser cet
 inventaire. Les articles 112 et suivants de la présente loi sont applicables.
 3
 Le juge de paix adresse l'avis prévu par l'article 583 CC A.
-2
-
-Dispositions complémentaires et d'exécution du Code civil
-
 Art. 146
-
-211.02
 
 f) Actifs
 
@@ -2138,33 +2147,31 @@ de paix, par déclaration écrite ou verbale de la part de l'héritier, par déc
 2
 Le juge de paix inscrit la demande au procès-verbal.
 Art. 153
+1
 
 b) Décision
-
-1
 
 Le juge de paix statue à bref délai sur la demande de liquidation officielle, les intéressés ayant été entendus ou dûment
 cités, s'il y a lieu, pour être entendus.
 2
 Si la demande est admissible, mais qu'il appert d'emblée que la succession est insolvable, le juge de paix transmet d'office
 la demande au président du tribunal, qui ordonne la liquidation par l'office des faillites selon les règles de la faillite.
+
+211.02
 Art. 154
-1
+
+Code de droit privé
 
 c) Sommation
+
+1
 
 Dans les autres cas, si le juge de paix admet la demande, il rend une ordonnance de liquidation officielle, qui porte
 sommation :
 1. aux créanciers du défunt de produire leurs créances au greffe de la justice de paix dans un délai qui ne peut être
 inférieur à un mois à compter de la première publication ;
 2. aux débiteurs du défunt de déclarer leurs dettes dans le même délai au greffe de la justice de paix.
-
-211.02
-
-Code de droit privé
-
 2
-
 Lorsque l'ordonnance est rendue après bénéfice d'inventaire, le délai peut être réduit à dix jours. Les créanciers et les
 débiteurs qui ont déjà fait leur déclaration sont dispensés de s'annoncer à nouveau.
 3
@@ -2249,15 +2256,18 @@ de la surveillance des notaires Ben application analogique de l'article 50, alin
 4
 Les frais d'intervention sont des dettes de la succession.
 Art. 162
+1
 
 b) En cas de procès en partage
-
-1
 
 Si un procès en partage successoral est ouvert, un notaire peut être requis aux mêmes conditions.
 La mission conciliatrice du notaire est menée sous l'autorité du président du tribunal, les dispositions relatives à l'expertise
 étant applicable par analogie.
 2
+
+Dispositions complémentaires et d'exécution du Code civil
+
+211.02
 
 Art. 163
 Mise à ban selon la procédure cantonale
@@ -2269,12 +2279,7 @@ Les défenses administratives relevant de la législation forestière sont rése
 3
 La mise à ban de portions du domaine public ou d'ouvrages concessionnés sur ce domaine relève exclusivement de la
 législation cantonale sur l'utilisation des lacs et cours d'eau dépendant du domaine public C.
-
-Dispositions complémentaires et d'exécution du Code civil
-
 Art. 164
-
-211.02
 
 Consignation
 a) Extrajudiciaire
@@ -2291,13 +2296,13 @@ b) Judiciaire
 1
 
 L'autorité de consignation est le juge de paix.
-2
 Le juge saisi par une conclusion portant sur une prestation dont l'objet doit être consigné peut également statuer sur cette
 consignation, alternativement avec le juge de paix.
 3
 Le juge dresse procès-verbal de la consignation opérée, avec désignation précise de l'objet consigné. Il en informe le
 créancier par lettre recommandée ou, si celui-ci n'a pas de résidence connue par publication dans la Feuille des avis
 officiels.
+2
 
 TITRE IV
 
@@ -2350,6 +2355,11 @@ Autorisations administratives et mises à ban
 Les autorisations administratives et les mises à ban délivrées selon l'ancien droit demeurent efficaces sans limite dans le
 temps sous l'empire du nouveau droit, jusqu'à leur modification ou leur retrait, le contrôle de l'activité relevant toutefois de
 la loi nouvelle dès son entrée en vigueur.
+
+211.02
+
+Code de droit privé
+
 Art. 172
 Arbitrage de droit public
 1
@@ -2359,10 +2369,7 @@ compétent pour l'application des articles 12, 16, 21, 23, 27, 38 et 43 du Conco
 notifie la sentence et y appose la mention de son caractère exécutoire (art. 35 et 44 du Concordat). L'interprétation et la
 révision relèvent du Code de procédure civile suisse B.
 
-211.02
 Chapitre II
-
-Code de droit privé
 
 Abrogations et entrée en vigueur
 
@@ -2402,7 +2409,7 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 en vigueur
-Etat au 01.01.2013
+Etat au 01.02.2018
 
 Tableau des modifications ( CDPJ )
 
@@ -2418,7 +2425,7 @@ du 12.01.2010
 
 ev le 01.01.2011
 
-(RA/FAO 27.04.2011)
+(RA/FAO 27.04.2010)
 
 modif. en
 bloc le 09.11.2010
