@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/53421/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/53423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 501
 Gesetz
 über die Gymnasialbildung
 (GymBG)
-vom 12. Februar 2001 (Stand 1. August 2016)
+vom 12. Februar 2001 (Stand 1. Februar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
@@ -450,6 +450,9 @@ die Lernenden und das Betriebspersonal umfasst.
 
 Jede Kantonsschule gibt sich ein Leitbild und nimmt ihre Aufgaben nach Massgabe
 dieses Gesetzes wahr.
+3
+
+Die Maturitätsschule für Erwachsene ist einer Kantonsschule als Abteilung angegliedert. Sie gibt sich ein eigenes Leitbild. *
 
 8 Organe
 § 25
@@ -513,8 +516,11 @@ g.
 informiert die Öffentlichkeit über das kantonale Gymnasialangebot,
 h.
 nimmt bei Bedarf Schulortszuweisungen vor,
-i.
-wählt auf Antrag der Schulkommission eine Schulleitung.
+i. * wählt den Rektor oder die Rektorin unter Mitwirkung der Schulkommission, der
+Schulleitung und einer Vertretung der Lehrpersonen,
+j. * wählt den Schulleiter oder die Schulleiterin der Maturitätsschule für Erwachsene
+unter Mitwirkung der Schulkommission und des Rektors oder der Rektorin derjenigen Kantonsschule, welcher die Maturitätsschule für Erwachsene angegliedert
+ist, sowie einer Vertretung der Lehrpersonen der Maturitätsschule für Erwachsene.
 2
 Sie arbeitet mit den Schulleitungen und den Schulkommissionen zusammen.
 1
@@ -528,36 +534,25 @@ Jede Kantonsschule hat eine Schulkommission.
 2
 
 Die Schulkommission
-a.
-begleitet und unterstützt die Kantonsschule und deren Leitung in der Wahrnehmung ihrer Aufgaben,
+a. * unterstützt die Kantonsschule beziehungsweise die Maturitätsschule für Erwachsene und deren Leitung in der Wahrnehmung ihrer Aufgaben,
 b.
 überprüft im Auftrag des Bildungs- und Kulturdepartementes 4 die Tätigkeit der
 Schulleitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der
 Schule,
-c.
-genehmigt das Leitbild der Kantonsschule,
-d.
-wählt die Lehrpersonen auf Antrag der Schulleitung,
+c. * genehmigt das Leitbild der Schule,
+d. * wirkt bei der Wahl des Rektors oder der Rektorin beziehungsweise des Schulleiters oder der Schulleiterin der Maturitätsschule für Erwachsene, der übrigen
+Schulleitungsmitglieder und der Lehrpersonen mit,
 e.
 prüft Anliegen der Schule und der Behörden und berät beide,
 f.
 erstattet dem Bildungs- und Kulturdepartement periodisch Bericht,
-g.
-sorgt für ihre Aus- und Weiterbildung.
+g. * sorgt für ihre eigene Aus- und Weiterbildung.
 3
 In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der
 Schulkommission teil.
 4
 
 Die Aufgaben und Zuständigkeiten der Schulkommission und des Schulkommissionspräsidiums werden vom Regierungsrat in einer Verordnung geregelt.
-
-§ 28
-
-Schulleitung
-Jede Kantonsschule hat eine Schulleitung, die für die pädagogische und betriebliche
-Leitung, Führung und Entwicklung der Schule im Rahmen der Gesetzgebung, des Leitbilds und des Leistungsauftrags verantwortlich ist.
-1
-
 4
 
 Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes
@@ -567,6 +562,23 @@ vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
 Nr. 501
 
+§ 28
+
+Schulleitung
+Jede Kantonsschule hat eine Schulleitung, die für die pädagogische und betriebliche
+Leitung, Führung und Entwicklung der Schule im Rahmen der Gesetzgebung, des Leitbilds und des Leistungsauftrags verantwortlich ist.
+1
+
+1bis
+
+Die Schulleitung besteht aus dem Rektor oder der Rektorin und weiteren Schulleitungsmitgliedern. Der Schulleiter oder die Schulleiterin der Maturitätsschule für Erwachsene gehört der Schulleitung derjenigen Kantonsschule an, der sie angegliedert
+ist. *
+1ter
+
+Der Rektor oder die Rektorin ist den übrigen Schulleitungsmitgliedern vorgesetzt und
+wählt diese – mit Ausnahme des Schulleiters oder der Schulleiterin der Maturitätsschule
+für Erwachsene – unter Mitwirkung der Schulkommission, der zuständigen Dienststelle
+und einer Vertretung der Lehrpersonen. *
 2
 
 Die Schulleitung
@@ -575,6 +587,7 @@ legt die Angebote und die Organisation der Schule im Rahmen der kantonalen
 Vorgaben fest und fördert deren Entwicklung,
 b.
 fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Schule,
+bbis. * wählt die Lehrpersonen unter Mitwirkung der Schulkommission,
 c.
 unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen
 in schulischen und persönlichen Belangen und stellt die Beratung der Erziehungsberechtigten in Fragen der Ausbildung und Erziehung sicher,
@@ -582,15 +595,13 @@ d.
 informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
 e.
 sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen,
-f.
-ist verantwortlich für die Beurteilung der Lehrpersonen,
+f. * beurteilt die Lehrpersonen und sorgt für ihre berufliche Entwicklung,
 g. * berät die Schulkommission in sämtlichen Belangen der Schule,
 h.
 vertritt die Schule gegen aussen,
 i.
 bildet sich aus und weiter,
-k.
-erstattet der Schulkommission periodisch Bericht.
+k. * erstattet der Schulkommission und der zuständigen Dienststelle periodisch Bericht.
 3
 Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteiligten Personen, Gremien und Behörden angemessen mit ein.
 
@@ -604,6 +615,10 @@ Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteilig
 
 Begriff
 Private Anbieterinnen sind Schulen und Institutionen mit einer privaten Trägerschaft.
+
+Nr. 501
+
+11
 
 § 31
 
@@ -629,10 +644,6 @@ a.
 eine angemessene Vertretung in den Trägerschaftsorganen beanspruchen,
 b.
 die Trägerschaft zur Beteiligung an der staatlichen Planung und Weiterentwicklung der Gymnasialbildung verpflichten.
-
-Nr. 501
-
-11
 
 10 Finanzen
 § 33
@@ -673,6 +684,10 @@ Die Lernenden entrichten Gebühren für Prüfungen und Diplome sowie für die Be
 
 Der Regierungsrat legt die Arten und die Höhe der Gebühren in einer Verordnung fest.
 
+12
+
+Nr. 501
+
 § 36
 
 Gemeindebeiträge
@@ -700,10 +715,6 @@ Er kann Beiträge an private Anbieterinnen ausrichten.
 
 Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-12
-
-Nr. 501
-
 11 Disziplinar- und Rechtsmittelbestimmungen
 § 38
 1
@@ -730,6 +741,16 @@ Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerich
 
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege6.
 
+5
+6
+
+SRL Nr. 40
+SRL Nr. 40
+
+Nr. 501
+
+13
+
 12 Schlussbestimmungen
 § 40
 
@@ -754,19 +775,8 @@ gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz
 widersprechen.
 1
 
-5
-6
-7
-
-SRL Nr. 40
-SRL Nr. 40
-G XIV 361 (SRL Nr. 400)
-
-Nr. 501
-
 § 42
 
-13
 Inkrafttreten
 
 1
@@ -777,9 +787,11 @@ Das Gesetz unterliegt dem fakultativen Referendum. 8
 
 Der Regierungsrat bestimmt das Inkrafttreten. 9
 
+7
 8
 9
 
+G XIV 361 (SRL Nr. 400)
 Die Referendumsfrist lief am 18. April 2001 unbenützt ab (K 2001 1031).
 Der Regierungsrat setzte das Gesetz am 19. Juni 2001 auf den 1. August 2001 in Kraft
 (K 2001 1649).
@@ -799,12 +811,24 @@ Erlass
 § 20a
 § 21 Abs. 1
 § 23 Abs. 2
+§ 24 Abs. 3
 § 25 Abs. 1, d.
 § 25 Abs. 1, e.
 § 25 Abs. 1, g.
 § 26
 § 26a
+§ 26a Abs. 1, i.
+§ 26a Abs. 1, j.
+§ 27 Abs. 2, a.
+§ 27 Abs. 2, c.
+§ 27 Abs. 2, d.
+§ 27 Abs. 2, g.
+§ 28 Abs. 1bis
+§ 28 Abs. 1ter
+§ 28 Abs. 2, bbis.
+§ 28 Abs. 2, f.
 § 28 Abs. 2, g.
+§ 28 Abs. 2, k.
 § 29
 
 Beschlussdatum
@@ -817,12 +841,24 @@ Beschlussdatum
 14.03.2016
 06.11.2007
 06.11.2007
+30.10.2017
 06.11.2007
 06.11.2007
 06.11.2007
 06.11.2007
 06.11.2007
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
 06.11.2007
+30.10.2017
 10.05.2010
 
 Inkrafttreten
@@ -835,12 +871,24 @@ Inkrafttreten
 01.08.2016
 20.01.2008
 20.01.2008
+01.02.2018
 20.01.2008
 20.01.2008
 20.01.2008
 20.01.2008
 20.01.2008
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 20.01.2008
+01.02.2018
 01.01.2011
 
 Änderung
@@ -853,11 +901,23 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 aufgehoben
 
@@ -871,12 +931,24 @@ G 2005 445
 G 2016 73
 G 2008 3
 G 2008 3
+G 2018-004
 G 2008 3
 G 2008 3
 G 2008 3
 G 2008 3
 G 2008 3
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
 G 2008 3
+G 2018-004
 G 2010 188
 
 Nr. 501
@@ -901,6 +973,18 @@ Beschlussdatum
 10.05.2010
 10.12.2012
 14.03.2016
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
 
 Inkrafttreten
 01.08.2001
@@ -919,6 +1003,18 @@ Inkrafttreten
 01.01.2011
 01.08.2013
 01.08.2016
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
+01.02.2018
 
 Element
 Erlass
@@ -937,6 +1033,18 @@ Erlass
 § 29
 § 3 Abs. 3
 § 20a
+§ 24 Abs. 3
+§ 26a Abs. 1, i.
+§ 26a Abs. 1, j.
+§ 27 Abs. 2, a.
+§ 27 Abs. 2, c.
+§ 27 Abs. 2, d.
+§ 27 Abs. 2, g.
+§ 28 Abs. 1bis
+§ 28 Abs. 1ter
+§ 28 Abs. 2, bbis.
+§ 28 Abs. 2, f.
+§ 28 Abs. 2, k.
 
 Änderung
 Erstfassung
@@ -955,6 +1063,18 @@ geändert
 aufgehoben
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 K 2001 367 | G 2001 153
@@ -973,6 +1093,18 @@ G 2008 3
 G 2010 188
 G 2013 133
 G 2016 73
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
+G 2018-004
 
 Nr. 501-A1
 
