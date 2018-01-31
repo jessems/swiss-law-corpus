@@ -4,25 +4,25 @@ sr: "412.101.221.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/421"
 title: "Ordinanza della SEFRI del 21 aprile 2009 sulla formazione professionale di base Doratrice corniciaia/Doratore corniciaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2009-421-20130101-it-xml.xml"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20180201/it/xml/fedlex-data-admin-ch-eli-cc-2009-421-20180201-it-xml-5.xml"
 format: "akn"
 ---
 
 412.101.221.05
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Doratrice corniciaia/Doratore corniciaio <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Doratrice corniciaia/Doratore corniciaio <br>con attestato federale di capacità (AFC)
 
-del 21 aprile 2009 (Stato 1° gennaio 2013)
+del 21 aprile 2009 (Stato 1° febbraio 2018)
 
 | 31604 | Doratrice corniciaia AFC/Doratore corniciaio AFC Vergolderin-Einrahmerin EFZ/Vergolder-Einrahmer EFZ Doreuse-Encadreuse CFC/Doreur-Encadreur CFC |
 |---|---|
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007<sup>[^4]</sup> sulla <br>protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:[^4]
 
 # Sezione 1: Oggetto e durata
 
@@ -85,15 +85,17 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup> In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità al loro stato di formazione per attività con macchinari, attrezzature e strumenti che presentano elevati rischi di incidenti per persone che mancano di sicurezza o hanno scarsa esperienza o formazione.
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -115,38 +117,30 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 10 Piano di formazione
+###### Art. 10[^6] Piano di formazione
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
 <sup>2</sup>
 
-Il piano di formazione specifica le competenze operative di cui agli articoli 4–6 come segue:
+Il piano di formazione:
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
+- a. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione;
+- b. riporta la griglia delle lezioni della scuola professionale;
+- c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
 - d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup>
-
-Il piano di formazione stabilisce inoltre:
-
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione professionale di base;
-- c. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
-
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente l’attuazione della formazione professionale di base con indicazione di titolo, data e centro di distribuzione.
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione delle fonti.
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+###### Art. 12 Requisiti professionali richiesti ai formatori[^9]
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^10]
 
 - a. attestato federale di capacità di doratore corniciaio con almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di doratore qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento;
@@ -155,32 +149,35 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 ###### Art. 13 Numero massimo di persone in formazione
 
-<sup>1</sup>
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^11]
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^12]
 
-- a. vi è occupato al 100 per cento un formatore qualificato; oppure
-- b. vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^13]
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
-
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
-
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.[^14]
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni<sup>[^15]</sup>
 
-###### Art. 14 Formazione in azienda
+###### Art. 14[^16] Documentazione dell’apprendimento
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+<sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+<sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
+###### Art. 14a[^17] Rapporto di formazione
 
-###### Art. 15 Formazione scolastica e formazione di base organizzata dalla scuola
+<sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
+
+<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le decisioni prese e le misure concordate sono annotate per iscritto.
+
+<sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e ne riporta l’esito nel successivo rapporto di formazione.
+
+<sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
+
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^18]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -193,9 +190,9 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 - a. secondo le disposizioni della presente ordinanza;
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
-  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del doratore corniciaio AFC;
-  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 18).
+  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+  - 2.[^19] ha svolto almeno tre anni di tale esperienza professionale nel campo del doratore corniciaio AFC, e
+  - 3.[^20] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 17 Oggetto
 
@@ -209,7 +206,7 @@ L’esame finale della procedura di qualificazione valuta i campi di qualificazi
 
 - a. «lavoro pratico», sotto forma di lavoro pratico individuale della durata da 36 a 48 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^21] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -224,7 +221,7 @@ La procedura di qualificazione con esame finale è superata se:
 
 <sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali relative all’insegnamento professionale.
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali relative all’insegnamento professionale.[^22]
 
 <sup>4</sup>
 
@@ -268,28 +265,38 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
+# Sezione 10: Sviluppo della qualità e organizzazione[^23]
 
 ###### Art. 23
 
 <sup>1</sup>
 
-La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei doratori corniciai AFC è composta da:[^24]
 
 - a. da quattro a sei rappresentanti dell’associazione *Schweizerischer Verband Bild und Rahmen (SVBR)*;
 - b. da uno a due rappresentanti dei docenti di materie professionali;
 - c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+<sup>2</sup>
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^7] sulle commissioni. Essa si autocostituisce.
+Per la composizione vale inoltre quanto segue:
+
+- a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+- b. le regioni linguistiche sono adeguatamente rappresentate.[^25]
+
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^26] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
-La Commissione ha i seguenti compiti:
+Essa svolge in particolare i compiti seguenti:
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui agli articoli 4–6.
+- a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+- b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
+- c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
+- d.
+  esprime un parere:
+  - 1. riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
+  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^27]
 
 # Sezione 11: Disposizioni finali
 
@@ -299,8 +306,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 30 ottobre 1987[^8] concernente il tirocinio e l’esame finale di tirocinio per doratori;
-- b. il programma del 30 ottobre 1987[^9] per l’insegnamento professionale dei doratori.
+- a. il regolamento del 30 ottobre 1987[^28] concernente il tirocinio e l’esame finale di tirocinio per doratori;
+- b. il programma del 30 ottobre 1987[^29] per l’insegnamento professionale dei doratori.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 21 novembre 1988 concernente i corsi d’introduzione per doratori.
 
@@ -316,12 +323,32 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 16–22) entrano in vigore il 1° gennaio 2014.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RS 172.31
-[^8]: FF 1988 I 244
-[^9]: FF 1988 I 244
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^7]: Il piano è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^8]: RS 412.101.241
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^17]: Introdotto dal n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^21]: RS 412.101.241
+[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^26]: RS 172.31
+[^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^28]: FF 1988 I 244
+[^29]: FF 1988 I 244
