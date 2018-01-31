@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "220.100"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84964/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/84968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17220"
 format: "pdf-layout"
 ---
@@ -67,7 +67,7 @@ Wer ein Tier so hält, dass andere Menschen gefährdet werden, wer vorsätzlich 
 
 ###### § 16[^17] Unbefugtes Herstellen und Missbrauch von Schlüsseln und Stempeln
 
-Wer vorsätzlich Schlüssel, behördliche, private oder Firmenstempel unbefugt anfertigt, missbraucht oder einem Unbefugten liefert, wird mit Haft oder Busse bestraft.
+Wer vorsätzlich Schlüssel, behördliche, private oder Firmenstempel unbefugt anfertigt, missbraucht oder einem Unbefugten liefert, wird mit Busse bestraft.
 
 ###### § 17[^18] 4. Gegen den öffentlichen Frieden – a) Betteln
 
@@ -113,7 +113,10 @@ Wer einer Behörde oder einem Beamten auf berechtigte Aufforderung hin Angaben �
 
 ###### § 27[^28] e) Störung des Polizeidienstes
 
-Wer sich in dienstliche Funktionen eines Polizeiorgans einmischt oder sich ihm gegenüber ungebührlich benimmt, wer der Anordnung, die ein Polizeiorgan innerhalb seiner durch Gesetz oder Verordnung umschriebenen Befugnisse erlässt, nicht nachkommt, wird mit Haft oder Busse bestraft.
+Mit Busse wird bestraft:
+
+- a) wer sich in dienstliche Funktionen eines Polizeiorgans einmischt oder sich ihm gegenüber ungebührlich benimmt;
+- b) wer der Anordnung, die ein Polizeiorgan innerhalb seiner durch Gesetz oder Verordnung umschriebenen Befugnisse erlässt, nicht nachkommt.
 
 ###### § 28[^29] 7. Amtsübertretungen
 
@@ -141,7 +144,7 @@ Der Regierungsrat erlässt die zum Vollzug des schweizerischen Strafgesetzbuches
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^36]
 
-[^1]: GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e), vom 18. Februar 2009 (KOBV, GS 22-60a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aa) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e), vom 18. Februar 2009 (KOBV, GS 22-60a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aa), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9i).
 [^2]: Angenommen in der Volksabstimmung vom 5. März 1972 mit 7311 Ja gegen 4657 Nein (Abl 1972 265).
 [^3]: Fassung vom 15. Februar 2006.
 [^4]: Fassung vom 15. Februar 2006.
@@ -157,7 +160,7 @@ Der Regierungsrat erlässt die zum Vollzug des schweizerischen Strafgesetzbuches
 [^14]: Aufgehoben am 25. März 1992.
 [^15]: Fassung vom 15. Februar 2006.
 [^16]: Aufgehoben am 25. März 1992.
-[^17]: Fassung vom 25. März 1992.
+[^17]: Fassung vom 25. Oktober 2017.
 [^18]: Neu eingefügt am 18. Februar 2009.
 [^19]: Fassung vom 15. Februar 2006; Überschrift in der Fassung vom 18. Februar 2009.
 [^20]: Fassung vom 15. Februar 2006; Überschrift in der Fassung vom 18. Februar 2009.
@@ -168,7 +171,7 @@ Der Regierungsrat erlässt die zum Vollzug des schweizerischen Strafgesetzbuches
 [^25]: Fassung vom 15. Februar 2006.
 [^26]: Fassung vom 15. Februar 2006.
 [^27]: Fassung vom 15. Februar 2006.
-[^28]: Fassung vom 25. März 1992.
+[^28]: Fassung vom 25. Oktober 2017.
 [^29]: Fassung vom 15. Februar 2006.
 [^30]: Buchstabe b aufgehoben am 25. März 1992.
 [^31]: GS 12-204.
@@ -176,4 +179,4 @@ Der Regierungsrat erlässt die zum Vollzug des schweizerischen Strafgesetzbuches
 [^33]: Abs. 1 aufgehoben am 25. September 2013.
 [^34]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
 [^35]: Vom Bundesrat am 26. September 1972 genehmigt.
-[^36]: Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992 am 1. Juli 1992 (Abl 1992 770), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^36]: Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992 am 1. Juli 1992 (Abl 1992 770), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
