@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/175204/fr"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/175205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31399"
 format: "pdf"
 ---
@@ -118,9 +118,8 @@ transmettent au Ministère public.
 Art. 18 Sanctions en cas de non comparution
 1 Les offices et l’autorité de surveillance peuvent contraindre le débiteur ou le failli à se présenter devant eux lorsqu'ils estiment sa présence nécessaire. Ils peuvent le menacer de la
 peine prévue à l'article 292 du code pénal.
-2 Si le débiteur ou le failli n'obtempère pas, les offices et l’autorité de surveillance peuvent requérir le Ministère public de le contraindre à se présenter.
-3 Le Ministère public, sur cette réquisition, prend les mesures nécessaires. Il poursuit s'il y a lieu devant les tribunaux compétents ceux qui ne se sont pas conformés aux décisions des
-offices et de l’autorité de surveillance.
+2 Si le débiteur ou le failli n’obtempère pas malgré une mise en demeure, les offices et l’autorité de surveillance peuvent requérir l’assistance de la force publique pour le contraindre à
+se présenter.(4)
 
 Chapitre V Dispositions finales et transitoires
 Art. 19 Disposition transitoire
@@ -149,12 +148,15 @@ Entrée en vigueur
 27.05.2011
 04.10.2013
 13.03.2014
+03.11.2017
 
 27.09.2011
 01.01.2014
 01.06.2014
+01.02.2018
 
 Modifications :
 1. n.t. : 6/1; a. : 8/1i
 2. n.t. : 5
 3. n.t. : 2/3
+4. n.t. : 18/2; a. : 18/3
