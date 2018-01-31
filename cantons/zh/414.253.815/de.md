@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.815"
 title: "Studienordnung für den Masterstudiengang Business Administration (Marketing, Public and Nonprofit Management und Health Economics and Healthcare Management) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/132476/de"
+version: "2018-02-01"
+source: "https://www.lexfind.ch/tolv/132479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "pdf"
 ---
@@ -29,10 +29,9 @@ Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
 der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang Business Administration.
 § 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
 genden Modulen, werden in einem Anhang geregelt.
-§ 3. 1 Der Masterstudiengang wird als Teilzeitstudium angeboten. Teilzeitstudium
+§ 3.10 1 Der Masterstudiengang wird als Teilzeitstudium angeboten. Teilzeitstudium
 und Umfang
-2 Die Regelstudiendauer beträgt vier Semester.
-3 Der Studiengang umfasst Studienleistungen von 90 Credits.
+2 Der Studiengang umfasst Studienleistungen von 90 Credits.
 § 4. Der Masterstudiengang kann in den folgenden Vertiefungen Vertiefungen
 durchgeführt werden:
 a. Marketing,
@@ -41,29 +40,27 @@ c.5 Health Economics and Healthcare Management.
 § 5. An der ZHAW oder andernorts erworbene Credits werden Anrechnung
 während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
 Die Studienleitung entscheidet über Ausnahmen.
+§ 6. Ein Wechsel der Vertiefung richtet sich sinngemäss nach § 18 Wechsel der
+Vertiefung
+RPO.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 1
 
 414.253.815
-Wechsel der
-Vertiefung
 
 Masterstudiengang Business Administration an der ZHAW
-
-§ 6. Ein Wechsel der Vertiefung richtet sich sinngemäss nach § 18
-RPO.
 
 B. Zulassung zum Studium
 Voraussetzungen
 
 § 7.3 1 Bewerberinnen und Bewerber mit folgendem Abschluss
-werden zum Aufnahmeverfahren zugelassen:
+werden zum Aufnahmeverfahren zugelassen:10
 a. Bachelorabschluss einer staatlich anerkannten Universität oder
 Fachhochschule in Business Administration von 180 Credits mit
-mindestens guten Noten,
-b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
+mindestens guten Leistungen,
+b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits mit mindestens guten Leistungen.
 2 Die Studienleitung entscheidet über die Gleichwertigkeit der
 Abschlüsse gemäss Abs. 1 lit. b.8
 3 Falls Studierende mit Vertiefung «Marketing» bei Studienbeginn
@@ -88,15 +85,14 @@ a. Allgemeine Fachkompetenz,
 b. Vertiefungsrelevante Fachkompetenz,
 c. Hohe Motivation und Leistungsfähigkeit,
 d. Kommunikative Kompetenz in Englisch und Deutsch.
+3 Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn zwei Kriterien gemäss Abs. 2 lit. a–d mit mindestens
+«gut» und ein weiteres Kriterium mit «sehr gut» bewertet werden.
 
 2
 
 Masterstudiengang Business Administration an der ZHAW
 
 414.253.815
-
-3 Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn zwei Kriterien gemäss Abs. 2 lit. a–d mit mindestens
-«gut» und ein weiteres Kriterium mit «sehr gut» bewertet werden.
 
 § 9.7 Personen, die an einer anderen Hochschule in einem inhalt- Endgültige
 lich entsprechenden Masterstudiengang endgültig abgewiesen wurden, Abweisung an
@@ -133,22 +129,22 @@ projekte herangezogen werden.
 § 14. 1 Die Studienleitung kann für einzelne Leistungsnachweise Nachbesserung
 oder Module, die mit Noten zwischen 3,5 und 3,99 bewertet wurden,
 eine Nachbesserung anbieten.
-2 Die Nachbesserung von Gruppenarbeiten und unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
+2 Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.10
 3 Die Studienleitung entscheidet über Art, Umfang, Form und
 Zeitpunkt der Nachbesserung.
 § 15. Von nicht bestandenen Modulen sind die nicht bestandenen Wiederholung
 von Modulen
 Leistungsnachweise zu wiederholen.
-1. 4. 17 - 96
+§ 16. Mit der Masterarbeit kann begonnen werden, wenn 50 Cre- Masterarbeit
+dits erreicht sind.
+
+1. 4. 18 - 100
 
 3
 
 414.253.815
-Masterarbeit
 
 Masterstudiengang Business Administration an der ZHAW
-
-§ 16. Mit der Masterarbeit kann begonnen werden, wenn 50 Credits erreicht sind.
 
 E. Studienabschluss und Masterdiplom
 Titel
@@ -167,8 +163,8 @@ Abschlussnote
 
 § 19. Die Abschlussnote errechnet sich aus dem Durchschnitt
 sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
-F. Schlussbestimmungen
 
+F. Schlussbestimmungen
 Genehmigung
 und
 Inkrafttreten
@@ -197,6 +193,32 @@ seit 1. November 2015.
 Kraft seit 1. April 2017.
 8 Fassung gemäss B vom 3. November 2016 (OS 72, 115; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
+9 Eingefügt durch B vom 24. Oktober 2017 (OS 73, 52; ABl 2017-11-17). In Kraft
+seit 1. Februar 2018.
+10 Fassung gemäss B vom 24. Oktober 2017 (OS 73, 52; ABl 2017-11-17). In Kraft
+seit 1. Februar 2018.
 2
 
 4
+
+Masterstudiengang Business Administration an der ZHAW
+
+414.253.815
+
+Anhang9
+zur Studienordnung für den Masterstudiengang Business
+Administration (Marketing, Public and Nonprofit Management und Health Economics and Healthcare Management)
+an der Zürcher Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für den Masterstudiengang Business
+Administration (Marketing, Public and Nonprofit Management und
+Health Economics and Healthcare Management) an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+1. 4. 18 - 100
+
+5
