@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/667"
 title: "Ordonnance du 23 septembre 2011 sur le registre foncier (ORF)"
 short: "ORF"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-667-20170101-fr-pdf-a.pdf"
+version: "2018-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-667-20180201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le registre foncier
 211.432.1
 
 (ORF)
-du 23 septembre 2011 (Etat le 1er janvier 2017)
+du 23 septembre 2011 (Etat le 1er février 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 943, al. 2, 945, al. 2, 949, al. 1, 949a, al. 2, 962, al. 3, 967, al. 3, 970, al. 3,
@@ -130,6 +130,8 @@ pour:
 5
 6
 
+7
+
 2
 
 a.
@@ -143,32 +145,30 @@ b.
 
 l’acte authentique:
 1. le document sur support papier dressé conformément au droit cantonal,
-2. le document électronique établi conformément à l’art. 3 de l’ordonnance du 23 septembre 2011 sur l’acte authentique électronique
-(OAAE)6;
+2.6 le document électronique établi conformément à l’ordonnance du 8 décembre 2017 sur l’établissement d’actes authentiques électroniques et la
+légalisation électronique (OAAE)7;
 
 c.
 
 la légalisation:
 1. la légalisation effectuée sur support papier conformément au droit cantonal,
 2. la légalisation effectuée par voie électronique conformément à l’OAAE;
-
-d.
-
-la réquisition:
-
 RS 211.432.2
 RS 220
-RS 943.033
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
+d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
+RS 211.435.1
 
 Registre foncier. O
 
-1.
-2.
+d.
 
 211.432.1
 
-la remise d’un document sur support papier,
-la transmission d’un document électronique sur la plateforme de messagerie conformément à l’art. 40.
+la réquisition:
+1. la remise d’un document sur support papier,
+2. la transmission d’un document électronique sur la plateforme de messagerie conformément à l’art. 40.
 
 2 L’utilisation de documents électroniques présuppose que le canton ait autorisé
 
@@ -227,7 +227,6 @@ a.
 
 édicter des directives concernant l’application de la présente ordonnance et
 des dispositions d’exécution du Département fédéral de justice et police
-
 3
 
 211.432.1
@@ -564,7 +563,7 @@ les servitudes cessibles constituées pour 30 ans au moins ou pour une
 durée indéterminée telles que les droits de superficie et les droits à une
 source (art. 943, al. 1, ch. 2, CC),
 les concessions de droits d’eau octroyées pour 30 ans au moins (art. 59
-de la loi du 22 déc. 1916 sur les forces hydrauliques7);
+de la loi du 22 déc. 1916 sur les forces hydrauliques8);
 
 2.
 b.
@@ -623,7 +622,7 @@ son état descriptif.
 
 5 Le feuillet du grand livre de la part à immatriculer indique:
 
-7
+8
 
 8
 
@@ -695,7 +694,7 @@ c.
 les mentions, à l’exception:
 1. des blocages du registre foncier prévus par les art. 55, al. 1, et 56,
 2. des restrictions du droit d’aliéner destinées à garantir le but de la prévoyance prévues à l’art. 30e, al. 2, de la loi fédérale du 25 juin 1982 sur
-la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)8,
+la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)9,
 3. des restrictions de la propriété ayant pour but de garantir le maintien de
 la destination selon les dispositions fédérales et cantonales encourageant la construction et la propriété du logement,
 4. des restrictions de la propriété basées sur le droit cantonal comparables
@@ -705,7 +704,7 @@ aux droits de gage.
 
 meuble déterminé.
 
-8
+9
 
 RS 831.40
 
@@ -750,9 +749,9 @@ b.
 
 les banques, la Poste suisse, les caisses de pensions, les assurances et les
 institutions reconnues par la Confédération conformément à l’art. 76, al. 1,
-let. a, de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)9,
-s’agissant des données dont elles ont besoin pour accomplir leurs tâches
-dans le domaine hypothécaire;
+let. a, de la loi fédérale du 4 octobre 1991 sur le droit foncier rural
+(LDFR)10, s’agissant des données dont elles ont besoin pour accomplir leurs
+tâches dans le domaine hypothécaire;
 
 c.
 
@@ -769,14 +768,8 @@ défense de leurs intérêts.
 2 Un accès également aux pièces justificatives peut être donné aux personnes habili-
 
 tées à dresser des actes authentiques.
-Art. 29
 
-Accès étendu: règlement des détails
-
-Les cantons ou les organismes responsables concluent avec les utilisateurs des
-conventions conformes aux modèles de l’OFRF. Ces conventions règlent au moins:
-
-9
+10
 
 10
 
@@ -784,6 +777,14 @@ RS 211.412.11
 
 Registre foncier. O
 
+Art. 29
+
+211.432.1
+
+Accès étendu: règlement des détails
+
+Les cantons ou les organismes responsables concluent avec les utilisateurs des
+conventions conformes aux modèles de l’OFRF. Ces conventions règlent au moins:
 a.
 
 le type et le mode d’accès;
@@ -799,8 +800,6 @@ la finalité des données obtenues;
 d.
 
 la protection contre l’accès non autorisé aux données;
-
-211.432.1
 
 e.
 
@@ -864,41 +863,41 @@ e.
 
 la référence aux réquisitions portées au journal, mais qui ne sont pas encore
 inscrites au grand livre;
+11
 
+211.432.1
 f.
+
+Dispositions complémentaires et d’exécution du CC
 
 l’indication, le cas échéant, qu’il s’agit d’une institution du registre foncier
 régie par le droit cantonal.
 
-11
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 2 Des extraits du journal, des registres accessoires et des pièces justificatives sont
 
 également délivrés.
-Art. 32
+Art. 3211
 
-Délivrance des extraits
+Etablissement d’extraits officiels
 
-1 Les extraits électroniques du registre foncier informatisé sont signés conformément
+1 Les extraits sur papier du registre foncier informatisé sont établis par impression
 
-à l’art. 44, al. 1.
-2 Les extraits sur papier du registre foncier informatisé sont délivrés par impression
-
-des données figurant dans le système et légalisés par la personne compétente de
+des données figurant dans le système et délivrés par la personne compétente de
 l’office du registre foncier, munis de la date ainsi que de sa signature.
-3 Les extraits du registre foncier tenu sur papier sont délivrés sous la forme d’une
+2 Les extraits sur papier du registre foncier tenu sur papier sont établis sous la forme
 
-copie ou d’une transcription et légalisés par la personne compétente de l’office du
+de copies ou de transcriptions et délivrés par la personne compétente de l’office du
 registre foncier, munis de la date ainsi que de sa signature. Lorsque rien ne s’y
 oppose, les extraits délivrés sous forme de copie du feuillet du grand livre peuvent
 contenir des données radiées.
-4 Les cantons peuvent proposer des extraits électroniques du registre foncier tenu sur
+3 Les
 
-papier. Dans un tel cas, la signature obéit à l’art. 44, al. 1.
+extraits officiels électroniques du registre foncier informatisé sont établis
+conformément à l’OAAE12.
+
+4 Les cantons peuvent proposer des extraits officiels électroniques du registre foncier
+tenu sur papier. Dans un tel cas, leur établissement obéit à l’OAAE.
+
 Art. 33
 
 Copies et tirages imprimés sans légalisation
@@ -926,20 +925,29 @@ Sécurité des données
 électroniques, sont maintenues et sauvegardées de telle manière que leur existence et
 leur qualité soient préservées. La sauvegarde des données s’effectue selon un concept cantonal répondant à des normes reconnues et correspondant à l’état actuel de la
 technique.
+
+11
+
+12
+
+12
+
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
+d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
+RS 211.435.1
+
+Registre foncier. O
+
+211.432.1
+
 2 La Confédération effectue périodiquement une sauvegarde à long terme des don-
 
 nées du grand livre informatisé sous forme numérique.
 3 Les cantons remettent les données destinées à la sauvegarde à long terme par
 
 l’intermédiaire d’interface prévue à cet effet en application de l’art. 949a, al. 3, CC.
-
-12
-
-Registre foncier. O
-
 Art. 36
-
-211.432.1
 
 Conservation du grand livre et des registres accessoires
 
@@ -984,27 +992,21 @@ les requêtes transmises à l’office du registre foncier, notamment:
 2. la demande de délivrance d’un certificat,
 3. la demande de délivrance d’un extrait du registre foncier;
 
+13
+
+211.432.1
 b.
+
+Dispositions complémentaires et d’exécution du CC
 
 la notification aux parties par l’office du registre foncier, notamment:
 1. du certificat de l’inscription portée au journal,
 2. du certificat de l’écriture effectuée au grand livre,
 3. de la fixation d’un délai pour introduire une procédure d’autorisation,
 4. de la fixation d’un délai supplémentaire pour compléter une réquisition,
-
-13
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
-5.
-6.
-7.
-
-de la décision de rejet,
-de la délivrance d’un extrait du registre foncier,
-de l’avis obligatoire aux intéressés des opérations effectuées au registre
+5. de la décision de rejet,
+6. de la délivrance d’un extrait du registre foncier,
+7. de l’avis obligatoire aux intéressés des opérations effectuées au registre
 foncier sans que ceux-ci aient été prévenus (art. 969 CC).
 
 Chapitre 2
@@ -1022,7 +1024,7 @@ conduire des transactions par voie électronique.
 
 munications et les transactions électroniques avec les offices du registre foncier sont
 régies, par analogie, par l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière
-de poursuite pour dettes et de faillite10.
+de poursuite pour dettes et de faillite13.
 Art. 40
 
 Transmission
@@ -1032,33 +1034,25 @@ Transmission
 par l’intermédiaire de plateformes de messagerie conformément aux art. 2 et 4 de
 l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de
 procédures civiles et pénales et de procédures en matière de poursuite pour dettes et
-de faillite11, ou par l’intermédiaire des pages Internet de la Confédération ou des
+de faillite14, ou par l’intermédiaire des pages Internet de la Confédération ou des
 cantons pour autant que celles-ci:
 a.
 
 garantissent la confidentialité (cryptage), et
 
-b.12
+b.15
 
 délivrent une quittance de réception munie d’un cachet électronique réglementé et d’un horodatage électronique au sens de l’art. 2, let. d et i, de la loi
-du 18 mars 2016 sur la signature électronique (SCSE)13.
+du 18 mars 2016 sur la signature électronique (SCSE)16.
 
 2 Le DFJP peut réglementer le déroulement et l’automatisation des communications
 
 et des transactions électroniques, notamment au moyen de formulaires, de formats
 de données, de structures des données, de processus et de procédures de transmission d’autre nature.
-Art. 41
-
-Formats de données et modèles
-
-1 Le DFJP détermine les formats de données autorisés pour les communications et
-
-les transactions électroniques.
-
-10
-11
-12
 13
+14
+15
+16
 
 14
 
@@ -1070,8 +1064,15 @@ RS 943.03
 
 Registre foncier. O
 
+Art. 41
+
 211.432.1
 
+Formats de données et modèles
+
+1 Le DFJP détermine les formats de données autorisés pour les communications et
+
+les transactions électroniques.
 2 L’OFRF publie des modèles qui peuvent être utilisés pour la transmission électro-
 
 nique des requêtes.
@@ -1096,8 +1097,10 @@ Notification par l’office du registre foncier
 1 La notification par l’office du registre foncier doit être munie d’une signature
 
 électronique qualifiée avec horodatage électronique qualifié au sens de l’art. 2, let. e
-et j, SCSE14.15
-2 Les certificats doivent contenir les éléments suivants:16
+et j, SCSE17.18
+1bis Lorsque le document à notifier consiste en un acte authentique électronique ou
+une légalisation électronique conformément à l’OAAE19, les dispositions correspondantes sont applicables.20
+2 Les certificats doivent contenir les éléments suivants:21
 
 a.
 
@@ -1114,6 +1117,30 @@ la désignation de l’organisation.
 4 La notification a lieu dans une boîte postale électronique ouverte à l’intention de la
 partie concernée sur une plateforme de messagerie, après identification personnelle
 de son détenteur.
+
+17
+18
+19
+20
+
+21
+
+RS 943.03
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+RS 211.435.1
+Introduit par le ch. II 3 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes
+authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+
+15
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 5 La notification par voie électronique peut avoir lieu lorsque la partie concernée
 
 s’est fait enregistrer sur une plateforme de messagerie et qu’elle a déclaré à l’office
@@ -1126,21 +1153,6 @@ La notification par l’office du registre foncier est réputée intervenir au m
 téléchargement par la partie concernée tel qu’il apparaît sur la quittance délivrée par
 la plateforme de messagerie, mais au plus tard le septième jour de l’arrivée de
 l’envoi dans la boîte postale électronique.
-14
-15
-16
-
-RS 943.03
-Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2016 sur la signature
-électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2016 sur la signature
-électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-
-15
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
 
 Titre 3
 Chapitre 1
@@ -1182,6 +1194,9 @@ Forme
 2 En cas d’urgence, les autorités et les tribunaux peuvent requérir sans forme les
 
 écritures suivantes:
+
+16
+
 a.
 
 l’annotation d’une restriction du droit d’aliéner conformément à l’art. 960,
@@ -1196,6 +1211,10 @@ c.
 
 la mention d’une interdiction du droit de disposer conformément à l’art. 55,
 al. 1, prévue par le droit matrimonial;
+
+Registre foncier. O
+
+211.432.1
 
 d.
 
@@ -1213,14 +1232,7 @@ mission initiale.
 
 Lorsque la réquisition ne parvient pas à l’office du registre foncier dans le délai
 usuel de délivrance du courrier postal, l’office du registre foncier la rejette.
-
-16
-
-Registre foncier. O
-
 Art. 49
-
-211.432.1
 
 Réquisition par un représentant
 
@@ -1280,9 +1292,14 @@ b.
 
 pour les personnes morales ainsi que pour les sociétés en nom collectif et en
 commandite: la raison sociale ou le nom, le siège, la forme juridique lorsque
+17
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 la raison sociale ou le nom n’en font pas état, ainsi que le numéro
 d’identification des entreprises (IDE);
-
 c.
 
 pour les autres sociétés et communautés dont les membres sont liés entre eux
@@ -1291,13 +1308,6 @@ par une disposition légale ou un contrat et sont propriétaires en main commune
 2 Elles doivent en outre contenir les indications permettant d’apprécier si l’autorisa-
 
 tion d’une autorité ou le consentement de tiers (par ex. celui du conjoint) est nécessaire pour disposer de l’immeuble.
-
-17
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 3 En cas d’acquisition en régime de propriété collective, elles doivent comporter les
 
 indications nécessaires à la présentation de ce rapport de propriété collective conformément à l’art. 96.
@@ -1345,6 +1355,9 @@ tout titulaire d’un droit réel affecté par la mention.
 
 public liées à un immeuble ou à un droit sur un immeuble sont mentionnées sur
 réquisition:
+
+18
+
 a.
 
 de l’autorité compétente pour sa constitution prévue par le droit cantonal;
@@ -1357,7 +1370,11 @@ c.
 
 tout titulaire d’un droit réel affecté par la restriction.
 
+Registre foncier. O
+
 Art. 54
+
+211.432.1
 
 Rapports de droit privé
 
@@ -1372,20 +1389,13 @@ immeuble appartient à un territoire en mouvement permanent (art. 660a, al. 3, C
 3 Tout artisan ou entrepreneur est légitimé à requérir la mention du début des travaux
 
 sur l’immeuble sur lequel il travaille (art. 841, al. 3, CC).
-
-18
-
-Registre foncier. O
-
-211.432.1
-
 4 Les représentants ou les autorités peuvent requérir la mention de la représentation
 
 prévue à l’art. 962a CC.
 5 Un descendant du bailleur d’une entreprise agricole est légitimé à requérir la
 
 mention de son droit de préaffermage (art. 5 de la LF du 4 oct. 1985 sur le bail à
-ferme agricole17).
+ferme agricole22).
 Art. 55
 
 Restrictions du droit de disposer prévues par le droit fédéral
@@ -1394,50 +1404,35 @@ Restrictions du droit de disposer prévues par le droit fédéral
 
 décision exécutoire est légitimé à requérir la mention de la restriction du droit de
 disposer d’un immeuble prévue à l’art. 178, al. 3, CC ou à l’art. 22, al. 2, de la loi
-fédérale du 18 juin 2004 sur le partenariat enregistré18.
+fédérale du 18 juin 2004 sur le partenariat enregistré23.
 2 Les institutions de prévoyance ne peuvent requérir la mention d’une restriction du
 
 droit d’aliéner destinée à garantir le but de la prévoyance en cas d’encouragement à
-la propriété du logement conformément à l’art. 30e, al. 2, LPP19 qu’avec le consentement du propriétaire.
+la propriété du logement conformément à l’art. 30e, al. 2, LPP24 qu’avec le consentement du propriétaire.
 3 Le tribunal de la faillite ou du concordat ainsi que l’office des poursuites ou des
 
 faillites compétent sont légitimés à requérir les mentions prévues par les art. 176,
 al. 2, 296, 319 et 345 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes
-et la faillite20 ainsi que par l’art. 23a de l’ordonnance du 23 avril 1920 sur la réalisation forcée des immeubles21.
+et la faillite25 ainsi que par l’art. 23a de l’ordonnance du 23 avril 1920 sur la réalisation forcée des immeubles26.
 Art. 56
 
 Blocage du registre foncier
 
 Le propriétaire ou l’autorité compétente peut requérir la mention de blocage du
 registre foncier lorsqu’une décision exécutoire a été rendue concernant:
+a.
 
-17
-18
-19
-20
-21
 22
 23
 24
 25
-
-a.
+26
+27
+28
 
 un séquestre dans une procédure pénale (art. 266, al. 3, du code de procédure
-pénale22) et dans une procédure de droit pénal administratif (art. 46 de la LF
-du 22 mars 1974 sur le droit pénal administratif23);
-
-b.
-
-une mesure provisionnelle dans une procédure civile (art. 262, let. c, du code
-de procédure civile24), sous réserve des cas où le CC prévoit une annotation
-(art. 960, 961 CC);
-
-c.
-
-les mesures provisionnelles ordonnées par l’autorité compétente en application de la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles
-par des personnes à l’étranger25;
-
+pénale27) et dans une procédure de droit pénal administratif (art. 46 de la LF
+du 22 mars 1974 sur le droit pénal administratif28);
 RS 221.213.2
 RS 211.231
 RS 831.40
@@ -1445,15 +1440,25 @@ RS 281.1
 RS 281.42
 RS 312.0
 RS 313.0
-RS 272
-RS 211.412.41
 
 19
 
 211.432.1
-d.
 
 Dispositions complémentaires et d’exécution du CC
+
+b.
+
+une mesure provisionnelle dans une procédure civile (art. 262, let. c, du code
+de procédure civile29), sous réserve des cas où le CC prévoit une annotation
+(art. 960, 961 CC);
+
+c.
+
+les mesures provisionnelles ordonnées par l’autorité compétente en application de la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles
+par des personnes à l’étranger30;
+
+d.
 
 les mesures provisionnelles ordonnées par l’autorité compétente en application du droit cantonal dans la mesure où la procédure suit les règles du droit
 cantonal.
@@ -1462,16 +1467,16 @@ Art. 57
 
 Droit foncier rural
 
-L’autorité compétente prévue par l’art. 80 de la LDFR26 est légitimée à requérir la
+L’autorité compétente prévue par l’art. 80 de la LDFR31 est légitimée à requérir la
 mention de l’assujettissement ou du non-assujettissement de l’immeuble à cette
 législation (art. 86 LDFR, art. 3 de l’ordonnance du 4 octobre 1993 sur le droit
-foncier rural27).
+foncier rural32).
 Art. 58
 
 Lien avec un trust
 
 La mention d’un lien avec un trust (art. 149d de la LF du 18 déc. 1987 sur le droit
-international privé28) a lieu:
+international privé33) a lieu:
 a.
 
 sur réquisition du constituant inscrit au registre foncier dans le cadre de
@@ -1505,8 +1510,28 @@ Modification des frontières nationales
 
 1 Lorsque la frontière nationale doit être modifiée, le service cantonal du cadastre
 
-visé à l’art. 42, al. 1, OMO29 en requiert la mention auprès de l’office du registre
+visé à l’art. 42, al. 1, OMO34 en requiert la mention auprès de l’office du registre
 foncier de l’arrondissement concerné.
+29
+30
+31
+32
+33
+34
+
+20
+
+RS 272
+RS 211.412.41
+RS 211.412.11
+RS 211.412.110
+RS 291
+RS 211.432.2
+
+Registre foncier. O
+
+211.432.1
+
 2 L’office
 
 du registre foncier porte la mention aux feuillets du grand livre des
@@ -1515,23 +1540,7 @@ immeubles désignés.
 3 Une fois la modification de frontière nationale en vigueur et le registre foncier mis
 à jour, l’office du registre foncier radie les mentions d’office.
 
-26
-27
-28
-29
-
-20
-
-RS 211.412.11
-RS 211.412.110
-RS 291
-RS 211.432.2
-
-Registre foncier. O
-
 Art. 61
-
-211.432.1
 
 Droits de passage établis par la loi
 
@@ -1585,6 +1594,13 @@ Acquisition par l’inscription
 
 la propriété (art. 656, al. 1, CC), le justificatif relatif au titre pour le transfert de la
 propriété consiste:
+
+21
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 a.
 
 en cas de convention de droit privé: dans un acte authentique ou dans un
@@ -1595,12 +1611,6 @@ b.
 en cas de partage successoral: dans une déclaration écrite constatant le consentement unanime des héritiers ou dans un acte de partage dressé en la
 forme écrite;
 
-21
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 c.
 
 en cas d’exécution d’un legs: dans une copie légalisée de la disposition pour
@@ -1610,7 +1620,7 @@ d.
 
 en cas d’exercice d’un droit de préemption: dans le contrat de vente et dans
 la déclaration d’exercice du titulaire du droit de préemption; lorsqu’il s’agit
-d’un droit de préemption contractuel qui n’est pas annoté, le pacte de préemption (art. 216, al. 2 et 3, CO30) doit en outre être produit;
+d’un droit de préemption contractuel qui n’est pas annoté, le pacte de préemption (art. 216, al. 2 et 3, CO35) doit en outre être produit;
 
 e.
 
@@ -1651,7 +1661,7 @@ Acquisition avant l’inscription
 l’acquisition de la propriété intervient avant l’inscription au registre
 foncier (art. 656, al. 2, CC), le justificatif relatif au titre pour le transfert de la propriété consiste:
 
-30
+35
 
 22
 
@@ -1669,6 +1679,12 @@ c.
 en cas de remaniement ou de réunion parcellaire dans une procédure de droit
 public: dans un justificatif conforme à la législation de procédure appliquée;
 
+RS 220
+
+Registre foncier. O
+
+211.432.1
+
 d.
 
 en cas d’exécution forcée: dans un certificat de l’office des poursuites ou de
@@ -1678,12 +1694,6 @@ e.
 
 en cas de jugement formateur: dans le jugement accompagné de l’attestation
 d’entrée en force.
-
-RS 220
-
-Registre foncier. O
-
-211.432.1
 
 2 Dans les autres cas, le justificatif relatif au titre de l’acquisition de la propriété
 
@@ -1745,7 +1755,13 @@ formation de tels instituts en sujets de droit privé ou de transfert de patrimo
 impliquant un institut de droit public, le justificatif relatif au titre consiste dans un
 extrait légalisé du registre du commerce du sujet reprenant ou transformé et dans un
 extrait légalisé de l’inventaire relatif aux immeubles.
+
+23
+
+211.432.1
 Art. 67
+
+Dispositions complémentaires et d’exécution du CC
 
 Acquisition en relation avec un trust
 
@@ -1755,28 +1771,15 @@ relatif au titre consiste:
 a.
 
 dans un contrat en la forme authentique:
-
-23
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
-1.
-
-lorsque l’immeuble est transféré du constituant au trustee et que le trust
+1. lorsque l’immeuble est transféré du constituant au trustee et que le trust
 est constitué par acte entre vifs,
-lorsque l’immeuble est transféré ultérieurement des ayants droit intermédiaires (administrateur officiel de la succession, exécuteur testamentaire) ou des héritiers du constituant au trustee,
-lorsque l’immeuble faisant partie d’un trust est transféré d’un trustee
+2. lorsque l’immeuble est transféré ultérieurement des ayants droit intermédiaires (administrateur officiel de la succession, exécuteur testamentaire) ou des héritiers du constituant au trustee,
+3. lorsque l’immeuble faisant partie d’un trust est transféré d’un trustee
 inscrit comme propriétaire unique à un autre,
-lorsque l’immeuble est transféré ultérieurement des ayants droit intermédiaires ou des héritiers d’un trustee décédé au trustee suivant,
-lorsqu’un immeuble faisant partie d’un trust est transféré d’un trustee
+4. lorsque l’immeuble est transféré ultérieurement des ayants droit intermédiaires ou des héritiers d’un trustee décédé au trustee suivant,
+5. lorsqu’un immeuble faisant partie d’un trust est transféré d’un trustee
 aux bénéficiaires;
 
-2.
-3.
-4.
-5.
 b.
 
 dans un certificat d’héritier ou dans une attestation de l’autorité successorale
@@ -1811,7 +1814,14 @@ mention au registre foncier, par la production de l’acte constitutif du trust,
 de transfert ou d’une décision du tribunal. En l’absence d’une telle preuve, l’office
 du registre foncier n’examine pas d’office si l’immeuble en question fait partie d’un
 trust.
+
+24
+
+Registre foncier. O
+
 Art. 68
+
+211.432.1
 
 Plan de répartition dans la propriété par étages
 
@@ -1822,12 +1832,6 @@ mitation et la composition des étages.
 
 production d’un plan de répartition signé par tous les propriétaires et, au besoin,
 d’une attestation officielle conforme aux prescriptions cantonales aux termes de
-24
-
-Registre foncier. O
-
-211.432.1
-
 laquelle les locaux objets d’un droit exclusif sont des appartements ou des locaux
 commerciaux ou autres formant un tout et disposant d’un accès propre.
 3 Pour l’inscription de propriétés par étages régies par l’ancien droit, l’art. 20bis
@@ -1877,18 +1881,19 @@ justificatif relatif au titre, il suffit que ce dernier revête la forme écrite
 3 Lorsqu’un extrait de plan du registre foncier doit être joint au justificatif relatif au
 
 titre (art. 732, al. 2, CC), la localisation de la servitude ou de la charge foncière doit
+
+25
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 être effectuée par les parties sur cet extrait de telle manière qu’elle ne donne lieu à
 aucune ambiguïté du point de vue géométrique.
 4 La constitution d’un usufruit par transfert de patrimoine est régie par l’art. 66, al. 1,
 
 let. e.
-
-25
-
-211.432.1
 Art. 71
-
-Dispositions complémentaires et d’exécution du CC
 
 Droits sur des concessions de droits d’eau et sur des mines
 
@@ -1945,17 +1950,16 @@ Droits de gage en cas d’améliorations du sol
 
 rations du sol exécutées avec le concours d’autorités publiques ou sous leur surveillance, consiste dans une attestation de l’autorité compétente constatant le montant de
 la part des frais incombant à l’immeuble.
-2 Lorsque l’amélioration du sol a été exécutée sans subside de l’Etat, il faut le con-
-
-sentement unanime de tous les titulaires de droits réels sur l’immeuble ou une décision du tribunal.
-
 26
 
 Registre foncier. O
 
-Art. 76
-
 211.432.1
+
+2 Lorsque l’amélioration du sol a été exécutée sans subside de l’Etat, il faut le con-
+
+sentement unanime de tous les titulaires de droits réels sur l’immeuble ou une décision du tribunal.
+Art. 76
 
 Hypothèques légales
 
@@ -2017,29 +2021,23 @@ Annotation de droits personnels
 
 l’annotation des droits personnels conventionnels suivants, le justificatif
 relatif au titre doit revêtir la forme authentique:
-
-31
-
 a.
 
 droits d’emption et de réméré;
 
+27
+
+211.432.1
 b.
 
-droits de préemption à un prix fixé à l’avance (art. 216, al. 2, CO31,
+Dispositions complémentaires et d’exécution du CC
+
+droits de préemption à un prix fixé à l’avance (art. 216, al. 2, CO36,
 art. 712c, al. 1, CC);
 
 c.
 
 droits de retour du donateur (art. 247 CO);
-
-RS 220
-
-27
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
 
 d.
 
@@ -2048,7 +2046,7 @@ interdiction du partage (art. 650, al. 2, CC);
 e.
 
 suppression ou modification du droit d’attribution dans le droit foncier rural
-(art. 39 LDFR32);
+(art. 39 LDFR37);
 
 f.
 
@@ -2108,10 +2106,12 @@ taires d’étages. Le procès-verbal constatant la décision de la communauté 
 
 autorité consiste dans la décision exécutoire.
 
-32
+36
+37
 
 28
 
+RS 220
 RS 211.412.11
 
 Registre foncier. O
@@ -2204,14 +2204,15 @@ f.
 l’inscription requise, pour s’assurer qu’elle est susceptible de faire l’objet
 d’une inscription au registre foncier;
 
-g.
-
-le justificatif relatif au titre, en particulier sa forme;
 29
 
 211.432.1
 
 Dispositions complémentaires et d’exécution du CC
+
+g.
+
+le justificatif relatif au titre, en particulier sa forme;
 
 h.
 
@@ -2233,7 +2234,7 @@ s’assure que la personne qui présente la réquisition et la personne inscrite
 identiques.
 2 Lorsque la réquisition émane d’une personne ayant acquis le droit avant l’inscrip-
 
-tion (art. 656, al. 2, 665, al. 2 et 3, 836, 963, al. 2, CC, art. 34, al. 3, LDFR33, art. 22,
+tion (art. 656, al. 2, 665, al. 2 et 3, 836, 963, al. 2, CC, art. 34, al. 3, LDFR38, art. 22,
 al. 1, 52 et 73, al. 2, LFus), l’office du registre foncier s’assure que la personne qui
 présente la réquisition et l’ayant droit sont identiques.
 3 Lorsque la réquisition émane de l’ayant droit résultant de l’écriture (art. 964, al. 1,
@@ -2259,8 +2260,9 @@ de la signature, il exige sa légalisation.
 2 La signature de la personne qui présente la réquisition n’a pas besoin d’être légali-
 
 sée lorsque la légalisation figure déjà dans un acte authentique.
-3 La légalisation électronique des signatures électroniques obéit à l’art. 14 OAAE34.
+3 La légalisation électronique d’une signature électronique obéit à l’OAAE39, en
 
+particulier à son art. 16.40
 Art. 87
 
 Requêtes imparfaites
@@ -2268,23 +2270,26 @@ Requêtes imparfaites
 1 Lorsque les conditions de l’inscription au grand livre ne sont pas remplies, l’office
 
 du registre foncier rejette la requête.
-2 L’office du registre foncier peut fixer à la personne qui présente la réquisition un
-
-bref délai pour apporter les pièces justificatives manquantes. Lorsque le défaut n’est
-pas réparé dans le délai fixé, la requête est rejetée.
-
-33
-34
+38
+39
+40
 
 30
 
 RS 211.412.11
-RS 943.033
+RS 211.435.1
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
+d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
 
 Registre foncier. O
 
 211.432.1
 
+2 L’office du registre foncier peut fixer à la personne qui présente la réquisition un
+
+bref délai pour apporter les pièces justificatives manquantes. Lorsque le défaut n’est
+pas réparé dans le délai fixé, la requête est rejetée.
 3 Les motifs du rejet doivent être communiqués par écrit à la personne qui présente
 
 la réquisition ainsi qu’à quiconque touché par la décision, avec l’indication des voies
@@ -2341,16 +2346,17 @@ Désignation des personnes
 
 désigner le propriétaire ou une personne titulaire d’un autre droit sur
 l’immeuble (art. 958 à 961 CC), il faut indiquer:
-a.
-
-pour les personnes physiques: le nom, les prénoms, la date de naissance, le
-sexe, le lieu d’origine ou la nationalité;
 
 31
 
 211.432.1
 
 Dispositions complémentaires et d’exécution du CC
+
+a.
+
+pour les personnes physiques: le nom, les prénoms, la date de naissance, le
+sexe, le lieu d’origine ou la nationalité;
 
 b.
 
@@ -2984,7 +2990,7 @@ Transfert légal des droits du créancier d’une créance partielle
 
 1 Lorsque les droits du créancier d’une créance partielle passent de par la loi à un
 
-nouveau créancier (art. 110 CO35), un droit de gage partiel de même montant et de
+nouveau créancier (art. 110 CO41), un droit de gage partiel de même montant et de
 même case hypothécaire est inscrit à la requête des créanciers qui y sont partie sous
 réduction correspondante du droit de gage actuel.
 2 Dans la mesure où le droit de gage partiel est de rang postérieur au droit de gage
@@ -3029,7 +3035,7 @@ Hypothèques légales
 
 a.
 
-35
+41
 
 40
 
@@ -3951,8 +3957,8 @@ le système satisfait aux conditions légales.
 d’exécution lorsque celles-ci doivent encore être approuvées.
 3 Pour le surplus, la procédure est régie par les art. 27k à 27n de l’ordonnance du
 
-25 novembre 1998 sur l’organisation du gouvernement et de l’administration36.
-36
+25 novembre 1998 sur l’organisation du gouvernement et de l’administration42.
+42
 
 52
 
@@ -3970,7 +3976,7 @@ Art. 161
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 22 février 1910 sur le registre foncier37 est abrogée.
+L’ordonnance du 22 février 1910 sur le registre foncier43 est abrogée.
 Art. 162
 
 Modification du droit en vigueur
@@ -3995,7 +4001,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-37
+43
 
 [RS 2 514; RO 1964 409, 1965 471 1268, 1987 1600, 1988 876, 1993 2904 art. 7 ch. 1,
 1995 14, 1996 3106, 2004 2669 annexe ch. II, 2005 1343, 2006 2923 annexe 2 ch. 3
@@ -4012,9 +4018,9 @@ Annexe
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…38
+…44
 
-38
+44
 
 54
 
