@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Verordnung des EDI vom 16. Dezember 2016 über den Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen in Lebensmitteln (VZVM)"
 short: "VZVM"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20170501-de-pdf-a.pdf"
+version: "2018-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über den Zusatz von Vitaminen, Mineralstoffen und
 sonstigen Stoffen in Lebensmitteln
 (VZVM)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 6. Februar 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Art. 10 Abs. 4 Bst. a, 25 Absatz 2, 26 Absatz 3 und 36 Absätze 3
@@ -294,18 +294,18 @@ Vitamin B12
 Biotin
 Pantothensäure
 
-800 g
-15 g
+800 µg
+15 µg
 12 mg
 100 mg
-75 g
+75 µg
 1,1 mg
 1,4 mg
 16 mg
 1,4 mg
-300 g
-3.0 g
-50 g
+300 µg
+3.0 µg
+50 µg
 6 mg
 
 2 Mineralstoffe
@@ -329,12 +329,12 @@ Chlorid
 14 mg
 375 mg
 10 mg
-150 g
-60 g
+150 µg
+60 µg
 1 mg
 2 mg
-40 g
-50 g
+40 µg
+50 µg
 3,5 mg
 2000 mg
 800 mg
@@ -785,13 +785,13 @@ molekularbiologisches Fingerprintverfahren PFGE oder RAPD.
 Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen
 in Lebensmitteln. V des EDI
 
-Anhang 7
+Anhang 714
 (Art. 4 Abs. 1–3 und 5)
 
 Tagesrationen
 Lebensmittel
 
-Tagesration in g14
+Tagesration in g15
 
 Milch und Milchgetränke aller Fettgehaltsstufen
 Sauermilcharten
@@ -826,6 +826,7 @@ Tee, Kräuter- oder Früchtetee und ähnliche warme Getränke
 10
 
 14
+15
 
 30
 100
@@ -845,6 +846,7 @@ Tee, Kräuter- oder Früchtetee und ähnliche warme Getränke
 25
 500
 
+Die Berichtigung vom 6. Febr. 2018 betrifft nur den französischen Text (AS 2018 551).
 Abweichungen sind möglich, wenn der Hersteller diese ernährungsphysiologisch begründen kann.
 
 15
