@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'adjonction de vitamines, de sels minéraux et de certaines autres substances aux denrées alimentaires (OASM)"
 short: "OASM"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20170501-fr-pdf-a.pdf"
+version: "2018-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur l’adjonction de vitamines, de sels minéraux et de
 certaines autres substances aux denrées alimentaires
 (OASM)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 6 février 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4, let. a, 25, al. 2, 26, al. 3, et 36, al. 3 et 4, de l’ordonnance du 16
@@ -288,18 +288,18 @@ Vitamine B12
 Biotine
 Acide pantothénique
 
-800 μg
-15 μg
+800 µg
+15 µg
 12 mg
 100 mg
-75 μg
+75 µg
 1,1 mg
 1,4 mg
 16 mg
 1,4 mg
-300 μg
-3,0 μg
-50 μg
+300 µg
+3,0 µg
+50 µg
 6 mg
 
 2 Sels minéraux
@@ -323,12 +323,12 @@ Chlore
 14 mg
 375 mg
 10 mg
-150 μg
-60 μg
+150 µg
+60 µg
 1 mg
 2 mg
-40 μg
-50 μg
+40 µg
+50 µg
 3,5 mg
 2000 mg
 800 mg
@@ -773,7 +773,7 @@ telle que les techniques de l’empreinte digitale PFGE ou RAPD.
 Adjonction de vitamines, de sels minéraux et de certaines autres substances
 aux denrées alimentaires. O du DFI
 
-Annexe 7
+Annexe 714
 (art. 4, al. 1 à 3 et 5)
 
 Rations quotidiennes
@@ -783,7 +783,7 @@ Lait et boissons laitières de toutes les catégories de teneur
 en matière grasse
 Laits acidulés, toutes catégories
 Fromage, produits à base de fromage
-Beurre, margarine, minarine
+Beurre, margarine, minarine, matières graisses tartinables
 Huiles et graisses comestibles
 Extraits de levure, levure sèche
 Céréales, produits de mouture
@@ -800,7 +800,7 @@ Jus de fruits et jus de légumes
 Jus de citron
 Limonades, thé froid, boissons de table, boissons contenant
 de la caféine, etc.
-Boissons énergétiques
+Energy shot
 Confitures, gelées, produits à tartiner
 Produits à base de viande et de poisson
 Articles de confiserie
@@ -808,9 +808,10 @@ Thé, infusions de plantes ou de fruits et boissons chaudes
 analogues
 
 14
+15
 
 Ration quotidienne
-en g14
+en g15
 
 500
 250
@@ -836,6 +837,7 @@ en g14
 25
 500
 
+Erratum du 6 fév. 2018 (RU 2018 551).
 Des écarts sont possibles si le fabricant peut les justifier sous l’angle nutritionnel et
 physiologique.
 
