@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Ordinanza del DFI del 16 dicembre 2016 sull'aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari (OAVM)"
 short: "OAVM"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20170501-it-pdf-a.pdf"
+version: "2018-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sull’aggiunta di vitamine, sali minerali e altre sostanze alle
 derrate alimentari
 (OAVM)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 6 febbraio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera a, 25 capoverso 2, 26 capoverso 3 e 36
@@ -288,18 +288,18 @@ Vitamina B12
 Biotina
 Acido pantotenico
 
-800 g
-15 g
+800 µg
+15 µg
 12 mg
 100 mg
-75 g
+75 µg
 1,1 mg
 1,4 mg
 16 mg
 1,4 mg
-300 g
-3,0 g
-50 g
+300 µg
+3,0 µg
+50 µg
 6 mg
 
 2 Sali minerali
@@ -323,12 +323,12 @@ Cloruro
 14 mg
 375 mg
 10 mg
-150 g
-60 g
+150 µg
+60 µg
 1 mg
 2 mg
-40 g
-50 g
+40 µg
+50 µg
 3,5 mg
 2000 mg
 800 mg
@@ -346,34 +346,28 @@ Altre sostanze che possono essere aggiunte alle derrate
 alimentari
 Sostanza
 
-Quantità massima per
-dose giornaliera
-
 Colina
-550
 Betaina
-1,5
 Licopina
-15
 Acidi grassi:
 acidi grassi polinsaturi (n-6)
-10
 Acido alfalinoleico
-2
 Somma dell’acido eicosapentaenoico e
-500
 dell’acido docosaesaenoico (EPA + DHA)
 (n-3)
 Colture batteriche vive
 
 6
 
-mg
-g
-mg
-g
-g
-mg
+Quantità massima per
+dose giornaliera
+
+550 mg
+1.5 g
+15 mg
+10 g
+2g
+500 mg
 
 Aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari
 O del DFI
@@ -777,14 +771,15 @@ le procedure di fingerprint PFGE o RAPD.
 Aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari
 O del DFI
 
-Allegato 7
+Allegato 714
 (art. 4 cpv. 1–3 e 5)
 
 Razioni giornaliere
 Derrate alimentari
 
-Latte e bevande a base di latte di tutte le categorie di tenori
-di grasso
+Razione giornaliera in g15
+
+Latte e bevande a base di latte di tutte le categorie di tenori di grasso
 Latti aciduli
 Formaggi, preparazioni di formaggi
 Burro, margarina, minarina, grassi da spalmare
@@ -809,17 +804,16 @@ Carne e prodotti a base di carne
 Dolciumi
 Tè, tè di erbe e tè di frutti nonché bevande calde simili
 
-14
-
-Razione giornaliera
-in g14
-
 500
 250
 100
 20
 30
 10
+
+14
+15
+
 30
 100
 40
@@ -838,6 +832,7 @@ in g14
 25
 500
 
+La correzione del 6 feb. 2018 concerne soltanto il testo francese (RU 2018 551).
 Sono possibili divergenze, se il fabbricante può motivarle sul piano nutritivo-fisiologico.
 
 15
