@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 31.01"
 title: "Règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/180461/fr"
+version: "2018-02-07"
+source: "https://www.lexfind.ch/tolv/180462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32029"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ taxis et les voitures de transport avec
 chauffeur
 (RTVTC)
 
-H 1 31 01
+H 1 31.01
 
 du 21 juin 2017
 (Entrée en vigueur : 1er juillet 2017)
@@ -289,8 +289,8 @@ délivrance de l'attestation d'annonce doit être communiqué au service sans d�
 l'article 18, alinéa 2, respectivement 3, du présent règlement.
 
 Section 4 Limitation du nombre de taxis
-Art. 21 Nombre maximal d'autorisations d'usage accru du domaine public
-Le nombre maximal d'autorisations d'usage accru du domaine public est fixé à 1 300.
+Art. 21(1) Nombre maximal d'autorisations d'usage accru du domaine public
+Le nombre maximal d'autorisations d'usage accru du domaine public est fixé à 1 100.
 Art. 22 Requête en autorisation d'usage accru du domaine public
 1 La requête en autorisation d'usage accru du domaine public est valablement déposée lorsqu'elle est formée au moyen de
 la formule officielle établie par le service.
@@ -348,8 +348,8 @@ autorisation d'usage accru du domaine public si elle ne dépose pas de nouvelle 
 Art. 26 Taxe annuelle
 1 La taxe annuelle pour l'usage accru du domaine public s'élève à 1 400 F. Elle est destinée notamment au financement des
 effectifs supplémentaires nécessaires au sein des services de l'Etat chargés de garantir le respect et la bonne application de
-la loi et du présent règlement.
 
+la loi et du présent règlement.
 2 La taxe est due le premier trimestre de chaque année, soit le 31 mars au plus tard. Le montant dû pro rata temporis pour
 l'année en cours doit être versé dans les 30 jours qui suivent la délivrance de l'autorisation.
 3 Le titulaire de l'autorisation d'usage accru du domaine public ayant installé dans son véhicule un dispositif de prise en
@@ -533,7 +533,6 @@ quel que soit le lieu de destination, sous réserve de l'alinéa 2.
 2 Une course peut être refusée si :
 
 a) elle est susceptible de mettre en danger la sécurité du chauffeur ou d'endommager sa voiture;
-
 b) le client présente une impécuniosité manifeste;
 c) le chauffeur ne peut l'accomplir sans dépasser la durée maximale de travail autorisée par l'ordonnance fédérale sur
 la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes
@@ -616,7 +615,6 @@ avec lesquels il collabore.
 pendant une durée de 5 ans.
 
 Art. 45 Disponibilité des taxis
-
 Le service peut prévoir, par directive, des modalités de coordination entre diffuseurs de courses de taxis, afin de garantir une
 disponibilité des taxis sur tout le territoire du canton, tous les jours de l'année et à toute heure.
 
@@ -699,6 +697,9 @@ Examens professionnels
 6 Les émoluments perçus par le service pour l'admission aux examens professionnels, selon le nombre et la
 durée des épreuves :
 
+100 à
+1 200 F
+
 Décisions de la commission d'examens
 
 7 Les émoluments perçus pour les décisions de la commission d'examens sont les suivants :
@@ -720,15 +721,12 @@ a) décisions sur réclamation donnant droit aux conclusions du réclamant;
 b) reconnaissances de permis ou d'autorisations délivrées par d'autres cantons.
 Sanctions
 
-100 à
-1 200 F
-
 9 Les émoluments perçus par le service pour le prononcé des mesures prévues aux articles 36 et 37 de la loi
-s'élèvent à :
 
 150 à
 500 F
 
+s'élèvent à :
 10 Les émoluments perçus par le service des contraventions pour le prononcé des contraventions pénales prévues à l'article
 38 de la loi sont régis par le règlement fixant le tarif des frais en matière pénale, du 22 décembre 2010.
 Autres émoluments
@@ -801,11 +799,11 @@ règlement, dans les 12 mois à compter de l'entrée en vigueur de la loi.
 
 Art. 59 Attestations d'annonce
 1 Les personnes visées à l'article 43, alinéa 3, de la loi doivent procéder à l'annonce prévue à l'article 18 du présent
+
 règlement dans les 6 mois à compter de l'entrée en vigueur de la loi.
-
 2 Les personnes visées à l'article 44, de la loi se voient délivrer une attestation d'annonce au sens de l'article 18, alinéa 4, du
-présent règlement. La délivrance de celle-ci n'est pas soumise à émolument.
 
+présent règlement. La délivrance de celle-ci n'est pas soumise à émolument.
 Art. 60 Cartes professionnelles et autorisations d'usage accru du domaine public
 1 Le service communique aux personnes visées aux articles 43, alinéas 1 et 2, et 46, alinéa 1, de la loi les instructions utiles
 à l'obtention de nouvelles cartes et/ou autorisations. La délivrance de celles-ci n'est pas soumise à émolument.
@@ -871,7 +869,7 @@ compétentes sous l'empire de ce droit. L'article 48 de la loi sur les taxis et 
 2 Est en outre réservée l'application du nouveau droit si ce dernier est plus favorable à l'auteur de l'infraction.
 Art. 67 Directive relative aux mesures et sanctions
 Le service établit la directive visée à l'article 49 dans un délai de 6 mois à compter de l'entrée en vigueur de la loi.
-Annexe
+Annexe(1)
 Logo officiel – voitures de taxis (art. 31, al. 1)
 A. Charte graphique et de positionnement
 Le logo officiel doit être imprimé et placé sur les voitures de taxis selon la charte graphique et de positionnement fournie par
@@ -889,8 +887,6 @@ Intitulé
 R d'exécution de la loi sur les taxis et les voitures de
 transport avec chauffeur
 
-Modification : néant
-
 Date
 d'adoption
 
@@ -900,3 +896,11 @@ vigueur
 21.06.2017
 
 01.07.2017
+
+31.01.2018
+
+07.02.2018
+
+Modifications :
+
+1. n.t. : 21, annexe
