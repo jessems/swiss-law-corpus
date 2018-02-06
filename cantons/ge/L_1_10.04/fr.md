@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.04"
 title: "Règlement portant sur l'organisation du réseau routier"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170207/fr"
+version: "2018-02-07"
+source: "https://www.lexfind.ch/tolv/170208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30921"
 format: "pdf"
 ---
@@ -78,9 +78,8 @@ d) sont réservées les mesures visées par l’article 3, alinéa 4, de la loi 
 
 Section 3 Transports publics
 Art. 13 Objectifs
-1 L’organisation du réseau des routes utilisées par les transports collectifsvise à atteindre les objectifs définis aux articles 1 et 2 de la loi sur le réseau des transports publics, du 17
-mars 1988.
-2 Le plan d’organisation du réseau des transports collectifs est représenté sur une carte annexée au plan directeur du réseau routier.
+L’organisation du réseau des routes utilisées par les transports collectifsvise à atteindre les objectifs définis aux articles 1 et 2 de la loi sur le réseau des transports publics, du 17 mars
+1988.
 
 Section 4 Transports professionnels
 Art. 14 Définition
@@ -145,14 +144,17 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+31.01.2018
 
 28.02.2006
 18.05.2010
 03.09.2012
 15.05.2014
+07.02.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
 4. n.t. : rectification selon 7C/1, B 2 05 (2)
+5. a. : 13/2
