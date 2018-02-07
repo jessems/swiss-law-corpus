@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "415.170"
 title: "Richtlinie betreffend die Tätigkeit und Organisation des Jungen Rates"
 lang: "de"
-version: "2010-05-20"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/415.170/versions/3294/show_as_json"
+version: "2018-02-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/415.170/versions/4342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3115"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Richtlinie betreffend die Tätigkeit und Organisation des Jungen Rates
 
-Vom 14. April 2010 (Stand 20. Mai 2010)
+Vom 14. April 2010 (Stand 8. Februar 2018)
 
 Das Erziehungsdepartement des Kantons Basel-Stadt,
 
-gestützt auf das Gesetz betreffend kantonale Jugendhilfe vom 17. Oktober 1984[^1],
+gestützt auf das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014[^1], \*
 
 beschliesst:
 
@@ -62,9 +62,9 @@ beschliesst:
 
 <sup>4</sup> Der Junge Rat regelt seine Arbeitsweise selbst.
 
-###### § 5 Zusammenarbeit mit der Kommission für Jugendfragen
+###### § 5 Zusammenarbeit mit der Kommission für Kinder- und Jugendfragen \*
 
-<sup>1</sup> Der Regierungsrat wählt zwei Personen aus dem Jungen Rat in die Kommission für Jugendfragen, wobei beide Geschlechter vertreten sein müssen.
+<sup>1</sup> Der Junge Rat delegiert zwei Mitglieder mit beratender Stimme in die Kommission für Kinder- und Jugendfragen, wobei beide Geschlechter vertreten sein müssen. \*
 
 ###### § 6 Finanzen
 
@@ -85,12 +85,18 @@ KB 19.05.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.04.2010 | 20.05.2010 | Erlass | Erstfassung | KB 19.05.2010 |
+| 25.01.2018 | 08.02.2018 | Ingress | geändert | KB 03.02.2018 |
+| 25.01.2018 | 08.02.2018 | § 5 | Titel geändert | KB 03.02.2018 |
+| 25.01.2018 | 08.02.2018 | § 5 Abs. 1 | geändert | KB 03.02.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.04.2010 | 20.05.2010 | Erstfassung | KB 19.05.2010 |
+| Ingress | 25.01.2018 | 08.02.2018 | geändert | KB 03.02.2018 |
+| § 5 | 25.01.2018 | 08.02.2018 | Titel geändert | KB 03.02.2018 |
+| § 5 Abs. 1 | 25.01.2018 | 08.02.2018 | geändert | KB 03.02.2018 |
 
-[^1]: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. 12. 2014 (SG 415.100).
+[^1]: SG 415.100.
 [^2]: Wirksam seit 20. 5. 2010.
