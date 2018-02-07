@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 750.100"
 title: "Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser"
 lang: "de"
-version: "2015-06-07"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20750.100/versions/3487/show_as_json"
+version: "2018-02-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20750.100/versions/4344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5207"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die
 
 (Strassen- und Kanalisationsordnung)
 
-Vom 30. September 2014 (Stand 7. Juni 2015)
+Vom 30. September 2014 (Stand 8. Februar 2018)
 
-Die Gemeindeversammlung Bettingen,
+Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 
-auf Antrag des Gemeinderates sowie gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999[^1], auf die Kantonale Gewässerschutzverordnung vom 12. Dezember 2000[^2], auf das Gesetz über die Verwaltungsgebühren vom 9. März 1972[^3] und auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985[^4]
+gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999[^1], auf das Gesetz über die Verwaltungsgebühren vom 9. März 1972[^2], auf die Kantonale Gewässerschutzverordnung vom 12. Dezember 2000[^3], und auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016[^4], auf Antrag des Gemeinderates, \*
 
 beschliesst:
 
@@ -166,7 +166,7 @@ beschliesst:
 
 ###### § 19 Rekursverfahren
 
-<sup>1</sup> Das Rekursverfahren richtet sich nach § 60 der Gemeindeordnung und nach den Bestimmungen des kantonalen Rechts.
+<sup>1</sup> Das Rekursverfahren richtet sich nach § 48 der Gemeindeordnung und nach den Bestimmungen des kantonalen Rechts. \*
 
 ###### § 20 Übergangsbestimmung
 
@@ -187,20 +187,24 @@ KB 10.01.2015
 | 28.04.2015 | 07.06.2015 | § 16 | Titel geändert | KB 06.06.2015 |
 | 28.04.2015 | 07.06.2015 | § 16 Abs. 1 | eingefügt | KB 06.06.2015 |
 | 28.04.2015 | 07.06.2015 | § 16 Abs. 2 | eingefügt | KB 06.06.2015 |
+| 05.12.2017 | 08.02.2018 | Ingress | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 19 Abs. 1 | geändert | KB 03.02.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.09.2014 | 01.01.2015 | Erstfassung | KB 10.01.2015 |
+| Ingress | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | § 15 Abs. 3 | 28.04.2015 | 07.06.2015 | geändert | KB 06.06.2015 |
 | § 16 | 28.04.2015 | 07.06.2015 | Titel geändert | KB 06.06.2015 |
 | § 16 Abs. 1 | 28.04.2015 | 07.06.2015 | eingefügt | KB 06.06.2015 |
 | § 16 Abs. 2 | 28.04.2015 | 07.06.2015 | eingefügt | KB 06.06.2015 |
+| § 19 Abs. 1 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 
 [^1]: SG 730.100.
-[^2]: SG 783.200.
-[^3]: SG 153.800.
+[^2]: SG 153.800.
+[^3]: SG 783.200.
 [^4]: BeE 111.100.
 [^5]: Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 16. 12. 2014 mit Ausnahme von § 15 Abs. 3, 1. Satz und § 16).
 [^6]: Publiziert am 10. 1. 2015.
