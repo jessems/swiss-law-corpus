@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 640.100"
 title: "Steuerordnung der Gemeinde Riehen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/21110/de"
+version: "2018-02-08"
+source: "https://www.lexfind.ch/tolv/21112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4815"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ RiE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Riehen 1)
-Vom 26. März 2003 (Stand 1. Januar 2018)
+Vom 26. März 2003 (Stand 8. Februar 2018)
 Der Einwohnerrat Riehen,
 beschliesst auf Antrag des Gemeinderats und gestützt auf § 2 Abs. 1
 und 2 des Gesetzes über die direkten Steuern (Steuergesetz) vom 12.
@@ -498,10 +498,6 @@ Den definitiven Steuerfuss für die periodischen Steuern der Steuerperiode
 
 3. Fussnote zu § 9 Abs. 2, Steuerfuss
 § 9 Abs. 2: Der Steuerfuss der Einkommenssteuer wurde wie folgt festgelegt:
-– für das Fälligkeits- und Veranlagungsjahr 2016 (= Steuerperiode 2015)
-für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
-43% der vollen Kantonssteuer (ERB vom 17. 12. 2014, KtBl 2014 II
-2254);
 – für das Fälligkeits- und Veranlagungsjahr 2017 (= Steuerperiode 2016)
 für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
 43% der vollen Kantonssteuer (ERB vom 16. 12. 2015, KtBl 2015 II
@@ -510,6 +506,10 @@ für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
 für die Einkommenssteuer auf 40% und für die Vermögenssteuer auf
 47% der vollen Kantonssteuer (ERB vom 21. 12. 2016, KtBl 2016 II
 2440).
+– für das Fälligkeits- und Veranlagungsjahr 2019 (= Steuerperiode 2018)
+für die Einkommenssteuer auf 40% und für die Vermögenssteuer auf
+47% der vollen Kantonssteuer (ERB vom 20. 12. 2017, KtBl 2017 II
+2479).
 
 1
 
