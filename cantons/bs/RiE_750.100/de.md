@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 750.100"
 title: "Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20750.100/versions/3076/show_as_json"
+version: "2018-02-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20750.100/versions/4341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4963"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die
 
 (Strassen- und Kanalisationsordnung)
 
-Vom 30. Oktober 2008 (Stand 1. Januar 2009)
+Vom 30. Oktober 2008 (Stand 8. Februar 2018)
 
 Der Einwohnerrat Riehen
 
@@ -82,9 +82,9 @@ beschliesst auf Antrag des Gemeinderats und der Sachkommission für Siedlungsent
 
 <sup>2</sup> Zu den Baukosten zählen neben den Kosten für die Strassenentwässerung auch die Kosten für die Gestaltung des Strassenraums sowie die Vermarkungs- und Vermessungskosten. Nicht zu den für die Berechnung massgeblichen Erstellungskosten gehören die Baukosten für Werkleitungen, Kabelnetz, öffentliche Beleuchtung und Kanalisation.
 
-<sup>3</sup> Grundlage für die Berechnung der Kosten für den Landerwerb ist die für die Strasse benötigte Fläche.
+<sup>3</sup> Für den Anteil Landerwerb ist die gesamte für die Strasse benötigte Fläche massgeblich. Es werden die effektiv für den Landerwerb angefallenen Kosten berücksichtigt. \*
 
-<sup>4</sup> Wird für die Anlage der Strasse Allmend benötigt, so wird auch diese Grundstücksfläche mit berechnet. Der Landpreis richtet sich nach den ortsüblichen durchschnittlichen Preisen für unerschlossenes Bauland zum Zeitpunkt der Entstehung der Beitragspflicht.
+<sup>4</sup> Können die Erwerbskosten für bestehende Allmend nicht mehr zweifelsfrei ermittelt werden, so wird die Allmend mit einem vom Gemeinderat im Reglement festzusetzenden Landpreis in die Berechnung der Strassenbeiträge miteinbezogen. Der Gemeinderat orientiert sich dabei an der Praxis der Stadt Basel. \*
 
 ###### § 7 Bemessung der Beiträge
 
@@ -213,12 +213,16 @@ KB 06.12.2008
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 30.10.2008 | 01.01.2009 | Erlass | Erstfassung | KB 06.12.2008 |
+| 28.09.2017 | 08.02.2018 | § 6 Abs. 3 | geändert | KB 11.10.2017 |
+| 28.09.2017 | 08.02.2018 | § 6 Abs. 4 | geändert | KB 11.10.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.10.2008 | 01.01.2009 | Erstfassung | KB 06.12.2008 |
+| § 6 Abs. 3 | 28.09.2017 | 08.02.2018 | geändert | KB 11.10.2017 |
+| § 6 Abs. 4 | 28.09.2017 | 08.02.2018 | geändert | KB 11.10.2017 |
 
 [^1]: Vom Regierungsrat genehmigt am 25. 11. 2008.
 [^2]: SG 730.100.
