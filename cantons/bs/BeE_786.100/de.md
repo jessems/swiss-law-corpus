@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 786.100"
 title: "Ordnung der Abfallbehandlung in der Gemeinde Bettingen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20786.100/versions/2518/show_as_json"
+version: "2018-02-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20786.100/versions/4382/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5133"
 format: "lexwork"
 ---
@@ -15,11 +15,13 @@ Ordnung der Abfallbehandlung in der Gemeinde Bettingen[^1]
 
 (Abfallordnung)
 
-Vom 8. Dezember 1992 (Stand 1. Juli 2008)
+Vom 8. Dezember 1992 (Stand 8. Februar 2018)
 
-Die Gemeindeversammlung Bettingen,
+Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 
-auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes des Kantons Basel-Stadt vom 17. Oktober 1984[^2] und § 6 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985[^3], erlässt folgende Ordnung über die Behandlung der Abfälle in der Gemeinde Bettingen, wobei Personen- und Funktionsbezeichnungen, soweit erforderlich, beide Geschlechter einschliessen:
+gestützt auf § 9 des Gemeindegesetzes des Kantons Basel-Stadt vom 17. Oktober 1984[^2] und § 12 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016[^3], \*
+
+beschliesst:
 
 # I. Allgemeines
 
@@ -37,11 +39,11 @@ auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes des Kan
 
 ###### § 3 Geltungsbereich
 
-<sup>1</sup> Siedlungsabfälle und Sonderabfälle von Kleinverbrauchern auf Gemeindegebiet sind nach dieser Ordnung zu behandeln, soweit dem keine eidgenössischen oder kantonalen Vorschriften entgegen stehen.
+<sup>1</sup> Siedlungsabfälle und Sonderabfälle von Kleinverbraucherinnen und Kleinverbrauchern auf Gemeindegebiet sind nach dieser Ordnung zu behandeln, soweit dem keine eidgenössischen oder kantonalen Vorschriften entgegenstehen. \*
 
-<sup>2</sup> Als Siedlungsabfälle gelten Kehricht und Sperrgut sowie Gartenabfälle und andere wiederverwertbare Abfälle aus Haushaltungen, sowie in Menge und Zusammensetzung gleichartige Abfälle aus Industrie, Handel, Gewerbe und Dienstleistungsbetrieben.
+<sup>2</sup> Als Siedlungsabfälle gelten Kehricht und Sperrgut sowie Gartenabfälle und andere wiederverwertbare Abfälle aus Haushaltungen, sowie in Menge und Zusammensetzung gleichartige Abfälle aus Industrie, Handel, Gewerbe und Dienstleistungsbetrieben mit weniger als 250 Vollzeitstellen. \*
 
-<sup>3</sup> Die Entsorgung der übrigen Abfälle, insbesondere betriebsspezifischer Abfälle aus Industrie und Gewerbe, obliegt dem Inhaber gemäss der eidgenössischen und kantonalen Gesetzgebung.
+<sup>3</sup> Die Entsorgung der übrigen Abfälle, insbesondere betriebsspezifischer Abfälle aus Industrie und Gewerbe, obliegt deren Inhaberinnen und Inhabern gemäss der eidgenössischen und kantonalen Gesetzgebung. \*
 
 ###### § 4 Benützungspflicht
 
@@ -67,9 +69,9 @@ auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes des Kan
 
 ###### § 8 Bereitstellung
 
-<sup>1</sup> Die Abfälle sind auf oder unmittelbar an der für die Kehrichtfahrzeuge befahrbaren Allmend so bereitzustellen, dass weder Fussgänger noch der Verkehr behindert oder gefährdet werden.
+<sup>1</sup> Die Abfälle sind auf oder unmittelbar an der für die Kehrichtfahrzeuge befahrbaren Allmend so bereitzustellen, dass sämtliche Verkehrsteilnehmenden weder behindert noch gefährdet werden. \*
 
-<sup>2</sup> Das Abfuhrgut ist frühestens am Vorabend des Abfuhrtages bei der Herkunftsadresse oder an der zugewiesenen Stelle bereitzustellen.
+<sup>2</sup> Das Abfuhrgut darf erst am Tag der Abholung bei der Herkunftsadresse oder an der zugewiesenen Stelle bereitgestellt werden. \*
 
 <sup>3</sup> Abfallbehälter sind nach der Entleerung von der Allmend zu entfernen. \*
 
@@ -154,7 +156,7 @@ auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes des Kan
 
 ###### § 17 Unterhalt
 
-<sup>1</sup> Die Gemeinde unterhält öffentliche Sammelstellen für verwertbare oder andere Abfälle von Kleinverbrauchern. Die Benützung der Sammelstellen für wiederverwertbare Abfälle ist kostenlos.
+<sup>1</sup> Die Gemeinde unterhält öffentliche Sammelstellen für verwertbare oder andere Abfälle von Kleinverbraucherinnen und Kleinverbrauchern. Die Benützung der Sammelstellen für wiederverwertbare Abfälle ist kostenlos. \*
 
 ###### § 18 Abgabe der bezeichneten Abfälle
 
@@ -208,17 +210,17 @@ auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes des Kan
 
 ###### § 22 Annahmestelle der Gemeinde
 
-<sup>1</sup> Die Gemeinde Riehen betreibt eine beaufsichtigte Annahmestelle für Kleinmengen von Sonderabfällen von Kleinverbrauchern, die nicht einer Verkaufsstelle zurückgegeben werden können.
+<sup>1</sup> Die Gemeinde Riehen betreibt eine beaufsichtigte Annahmestelle für Kleinmengen von Sonderabfällen von Kleinverbraucherinnen und Kleinverbrauchern, die nicht einer Verkaufsstelle zurückgegeben werden können. Bettinger Haushalte sind berechtigt diese zu nutzen. \*
 
 # V. Gebühren und Ausführungsbestimmungen \*
 
-###### § 23 \* Gebühren
+###### § 23 Gebühren \*
 
-<sup>1</sup> Für die Abfuhr des Hauskehrichts und des Sperrguts werden Gebühren erhoben. Die Abfuhr oder das Sammeln von wieder verwertbaren Abfällen und von Sonderabfällen ist kostenlos.
+<sup>1</sup> Für die Abfuhr des Hauskehrichts und des Sperrguts werden Gebühren erhoben. Die Abfuhr oder das Sammeln von wieder verwertbaren Abfällen und von Sonderabfällen ist kostenlos. \*
 
-<sup>2</sup> Die Höhe der Gebühren wird vom Gemeinderat festgelegt und richtet sich nach der bereitgestellten Abfallmenge und den Kosten der kommunalen Abfallbewirtschaftung. Die Gebühren werden in der Regel mittels Gebührenmarken erhoben.
+<sup>2</sup> Die Höhe der Gebühren wird vom Gemeinderat festgelegt und richtet sich nach der bereitgestellten Abfallmenge und den Kosten der kommunalen Abfallbewirtschaftung. \*
 
-<sup>3</sup> Die Kosten für eine besonders aufwändige oder speziell bestellte Sammlung und Entsorgung von Abfällen werden den Verursachern in Rechnung gestellt.
+<sup>3</sup> Die Kosten für eine besonders aufwändige oder speziell bestellte Sammlung und Entsorgung von Abfällen werden nach dem Verursacherprinzip in Rechnung gestellt. \*
 
 # VI. Aufsicht
 
@@ -228,7 +230,7 @@ auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes des Kan
 
 <sup>2</sup> Abfallsäcke und andere Gebinde, deren Bereitstellung gegen die Abfallordnung oder das Gebührenreglement verstösst, dürfen zur Ermittlung der Verantwortlichen geöffnet werden.
 
-<sup>3</sup> Die Auskunftspflicht gegenüber den Behörden und den Mitarbeitern der Gemeindeverwaltung sowie deren Schweigepflicht richten sich nach Art. 46 und 47 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983.
+<sup>3</sup> Die Auskunftspflicht gegenüber den Behörden und Mitarbeitenden der Gemeindeverwaltung sowie deren Schweigepflicht richten sich nach Art. 46 und 47 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983. \*
 
 # VII. Schlussbestimmungen
 
@@ -273,16 +275,34 @@ KB 30.04.1993
 | 22.04.2008 | 01.07.2008 | § 18 Abs. 2 | geändert | - |
 | 22.04.2008 | 01.07.2008 | § 19 | totalrevidiert | - |
 | 22.04.2008 | 01.07.2008 | Titel V. | geändert | - |
-| 22.04.2008 | 01.07.2008 | § 23 | totalrevidiert | - |
+| 22.04.2008 | 01.07.2008 | § 23 | Titel geändert | - |
+| 22.04.2008 | 01.07.2008 | § 23 Abs. 1 | geändert | - |
+| 05.12.2017 | 08.02.2018 | Ingress | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 3 Abs. 1 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 3 Abs. 2 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 3 Abs. 3 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 8 Abs. 1 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 8 Abs. 2 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 17 Abs. 1 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 22 Abs. 1 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 23 Abs. 2 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 23 Abs. 3 | geändert | KB 03.02.2018 |
+| 05.12.2017 | 08.02.2018 | § 24 Abs. 3 | geändert | KB 03.02.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.12.1992 | 01.07.1993 | Erstfassung | KB 30.04.1993 |
+| Ingress | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
+| § 3 Abs. 1 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
+| § 3 Abs. 2 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
+| § 3 Abs. 3 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | § 5 | 22.04.2008 | 01.07.2008 | aufgehoben | - |
 | § 6 Abs. 1 | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 7 Abs. 1 | 22.04.2008 | 01.07.2008 | geändert | - |
+| § 8 Abs. 1 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
+| § 8 Abs. 2 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | § 8 Abs. 3 | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 8 Abs. 4 | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 8 Abs. 5 | 22.04.2008 | 01.07.2008 | aufgehoben | - |
@@ -292,11 +312,17 @@ KB 30.04.1993
 | § 12 Abs. 1, lit. a) | 22.04.2008 | 01.07.2008 | aufgehoben | - |
 | § 13 | 22.04.2008 | 01.07.2008 | totalrevidiert | - |
 | § 16 Abs. 2 | 22.04.2008 | 01.07.2008 | aufgehoben | - |
+| § 17 Abs. 1 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | § 18 Abs. 1 | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 18 Abs. 2 | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 19 | 22.04.2008 | 01.07.2008 | totalrevidiert | - |
+| § 22 Abs. 1 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | Titel V. | 22.04.2008 | 01.07.2008 | geändert | - |
-| § 23 | 22.04.2008 | 01.07.2008 | totalrevidiert | - |
+| § 23 | 22.04.2008 | 01.07.2008 | Titel geändert | - |
+| § 23 Abs. 1 | 22.04.2008 | 01.07.2008 | geändert | - |
+| § 23 Abs. 2 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
+| § 23 Abs. 3 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
+| § 24 Abs. 3 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 
 [^1]: Vom Regierungsrat genehmigt am 30. 3. 1993.
 [^2]: SG 170.100.
