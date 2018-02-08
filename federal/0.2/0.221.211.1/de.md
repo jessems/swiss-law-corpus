@@ -4,23 +4,23 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Übereinkommen der Vereinten Nationen vom 11. April 1980 über Verträge über den internationalen Warenkauf"
 lang: "de"
-version: "2016-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20160804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20160804-de-pdf-a.pdf"
+version: "2018-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20180209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20180209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.221.211.1
 
 Übereinkommen der Vereinten Nationen
 über Verträge über den internationalen Warenkauf
 Abgeschlossen in Wien am 11. April 1980
-Von der Bundesversammlung genehmigt am 6. Oktober 19892
+Von der Bundesversammlung genehmigt am 6. Oktober 19891
 Schweizerische Beitrittsurkunde hinterlegt am 21. Februar 1990
 In Kraft getreten für die Schweiz am 1. März 1991
 
-(Stand am 4. August 2016)
+(Stand am 9. Februar 2018)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Hinblick auf die allgemeinen Ziele der Entschliessungen, die von der Sechsten
@@ -52,11 +52,12 @@ b)
 wenn die Regeln des internationalen Privatrechts zur Anwendung des Rechts
 eines Vertragsstaates führen.
 
+2 Die Tatsache, dass die Parteien ihre Niederlassung in verschiedenen Staaten haben,
+
+wird nicht berücksichtigt, wenn sie sich nicht aus dem Vertrag, aus früheren Geschäftsbeziehungen oder aus Verhandlungen oder Auskünften ergibt, die vor oder
+
 AS 1991 307; BBl 1989 I 745
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung
-2
 AS 1991 306
 
 1
@@ -65,9 +66,6 @@ AS 1991 306
 
 Obligationenrecht
 
-2 Die Tatsache, dass die Parteien ihre Niederlassung in verschiedenen Staaten haben,
-
-wird nicht berücksichtigt, wenn sie sich nicht aus dem Vertrag, aus früheren Geschäftsbeziehungen oder aus Verhandlungen oder Auskünften ergibt, die vor oder
 bei Vertragsabschluss zwischen den Parteien geführt oder von ihnen erteilt worden
 sind.
 3 Bei
@@ -116,9 +114,6 @@ Dieses Übereinkommen regelt ausschliesslich den Abschluss des Kaufvertrages und
 die aus ihm erwachsenden Rechte und Pflichten des Verkäufers und des Käufers.
 Soweit in diesem Übereinkommen nicht ausdrücklich etwas anderes bestimmt ist,
 betrifft es insbesondere nicht
-
-2
-
 a)
 
 die Gültigkeit des Vertrages oder einzelner Vertragsbestimmungen oder die
@@ -129,14 +124,16 @@ b)
 die Wirkungen, die der Vertrag auf das Eigentum an der verkauften Ware
 haben kann.
 
+Art. 5
+Dieses Übereinkommen findet keine Anwendung auf die Haftung des Verkäufers für
+den durch die Ware verursachten Tod oder die Körperverletzung einer Person.
+2
+
 Verträge über den internationalen Warenkauf. Übereink. der
 Vereinten Nationen
 
 0.221.211.1
 
-Art. 5
-Dieses Übereinkommen findet keine Anwendung auf die Haftung des Verkäufers für
-den durch die Ware verursachten Tod oder die Körperverletzung einer Person.
 Art. 6
 Die Parteien können die Anwendung dieses Übereinkommens ausschliessen oder,
 vorbehaltlich des Artikels 12, von seinen Bestimmungen abweichen oder deren
@@ -172,14 +169,15 @@ Art. 9
 haben, und an die Gepflogenheiten gebunden, die zwischen ihnen entstanden sind.
 2 Haben die Parteien nichts anderes vereinbart, so wird angenommen, dass sie sich in
 
-ihrem Vertrag oder bei seinem Abschluss stillschweigend auf Handelsbräuche bezogen haben, die sie kannten oder kennen mussten und die im internationalen Han3
+ihrem Vertrag oder bei seinem Abschluss stillschweigend auf Handelsbräuche bezogen haben, die sie kannten oder kennen mussten und die im internationalen Handel den Parteien von Verträgen dieser Art in dem betreffenden Geschäftszweig
+weithin bekannt sind und von ihnen regelmässig beachtet werden.
+
+3
 
 0.221.211.1
 
 Obligationenrecht
 
-del den Parteien von Verträgen dieser Art in dem betreffenden Geschäftszweig
-weithin bekannt sind und von ihnen regelmässig beachtet werden.
 Art. 10
 Für die Zwecke dieses Übereinkommens ist,
 a)
@@ -216,6 +214,10 @@ eines Vertrages stellt ein Angebot dar, wenn er bestimmt genug ist und den Wille
 des Anbietenden zum Ausdruck bringt, im Falle der Annahme gebunden zu sein. Ein
 Vorschlag ist bestimmt genug, wenn er die Ware bezeichnet und ausdrücklich oder
 stillschweigend die Menge und den Preis festsetzt oder deren Festsetzung ermöglicht.
+2 Ein Vorschlag, der nicht an eine oder mehrere bestimmte Personen gerichtet ist,
+
+gilt nur als Einladung zu einem Angebot, wenn nicht die Person, die den Vorschlag
+macht, das Gegenteil deutlich zum Ausdruck bringt.
 
 4
 
@@ -224,10 +226,6 @@ Vereinten Nationen
 
 0.221.211.1
 
-2 Ein Vorschlag, der nicht an eine oder mehrere bestimmte Personen gerichtet ist,
-
-gilt nur als Einladung zu einem Angebot, wenn nicht die Person, die den Vorschlag
-macht, das Gegenteil deutlich zum Ausdruck bringt.
 Art. 15
 1 Ein Angebot wird wirksam, sobald es dem Empfänger zugeht.
 2 Ein Angebot kann, selbst wenn es unwiderruflich ist, zurückgenommen werden,
@@ -271,6 +269,8 @@ sofort angenommen werden, wenn sich aus den Umständen nichts anderes ergibt.
 
 entstandenen Gepflogenheiten oder der Handelsbräuche seine Zustimmung durch
 eine Handlung, die sich zum Beispiel auf die Absendung der Ware oder die Bezahlung des Preises bezieht, ohne den Anbietenden davon zu unterrichten, so ist die
+Annahme zum Zeitpunkt der Handlung wirksam, sofern diese innerhalb der in
+Absatz 2 vorgeschriebenen Frist vorgenommen wird.
 
 5
 
@@ -278,8 +278,6 @@ eine Handlung, die sich zum Beispiel auf die Absendung der Ware oder die Bezahlu
 
 Obligationenrecht
 
-Annahme zum Zeitpunkt der Handlung wirksam, sofern diese innerhalb der in
-Absatz 2 vorgeschriebenen Frist vorgenommen wird.
 Art. 19
 1 Eine Antwort auf ein Angebot, die eine Annahme darstellen soll, aber Ergänzun-
 
@@ -317,6 +315,8 @@ Schriftstück, dass die Mitteilung nach den Umständen, unter denen sie abgesand
 worden ist, bei normaler Beförderung dem Anbietenden rechtzeitig zugegangen
 wäre, so ist die verspätete Annahme als Annahme wirksam, wenn der Anbietende
 nicht unverzüglich den Annehmenden mündlich davon unterrichtet, dass er sein
+Angebot als erloschen betrachtet, oder eine entsprechende schriftliche Mitteilung
+absendet.
 
 6
 
@@ -325,8 +325,6 @@ Vereinten Nationen
 
 0.221.211.1
 
-Angebot als erloschen betrachtet, oder eine entsprechende schriftliche Mitteilung
-absendet.
 Art. 22
 Eine Annahme kann zurückgenommen werden, wenn die Rücknahmeerklärung dem
 Anbietenden vor oder in dem Zeitpunkt zugeht, in dem die Annahme wirksam
@@ -357,13 +355,14 @@ Art. 27
 Soweit in diesem Teil des Übereinkommens nicht ausdrücklich etwas anderes bestimmt wird, nimmt bei einer Anzeige, Aufforderung oder sonstigen Mitteilung, die
 eine Partei gemäss diesem Teil mit den nach den Umständen geeigneten Mitteln
 macht, eine Verzögerung oder ein Irrtum bei der Übermittlung der Mitteilung oder
+deren Nichteintreffen dieser Partei nicht das Recht, sich auf die Mitteilung zu berufen.
+
 7
 
 0.221.211.1
 
 Obligationenrecht
 
-deren Nichteintreffen dieser Partei nicht das Recht, sich auf die Mitteilung zu berufen.
 Art. 28
 Ist eine Partei nach diesem Übereinkommen berechtigt, von der anderen Partei die
 Erfüllung einer Verpflichtung zu verlangen, so braucht ein Gericht eine Entscheidung auf Erfüllung in Natur nur zu fällen, wenn es dies auch nach seinem eigenen
@@ -401,15 +400,14 @@ Erfordert der Kaufvertrag eine Beförderung der Ware, so hat sie der Verkäufer 
 b)
 
 bezieht sich der Vertrag in Fällen, die nicht unter Buchstabe a fallen, auf bestimmte Ware oder auf gattungsmässig bezeichnete Ware, die aus einem bestimmten Bestand zu entnehmen ist, oder auf herzustellende oder zu erzeugende Ware und wussten die Parteien bei Vertragsabschluss, dass die Ware
-sich an einem bestimmten Ort befand oder dort herzustellen oder zu erzeu-
+sich an einem bestimmten Ort befand oder dort herzustellen oder zu erzeugen war, so hat der Verkäufer die Ware dem Käufer an diesem Ort zur Verfügung zu stellen;
 
 Verträge über den internationalen Warenkauf. Übereink. der
 Vereinten Nationen
 
-0.221.211.1
-
-gen war, so hat der Verkäufer die Ware dem Käufer an diesem Ort zur Verfügung zu stellen;
 c)
+
+0.221.211.1
 
 in den anderen Fällen hat der Verkäufer die Ware dem Käufer an dem Ort
 zur Verfügung zu stellen, an dem der Verkäufer bei Vertragsabschluss seine
@@ -1445,7 +1443,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Obligationenrecht
 
-Geltungsbereich am 4. August 20163
+Geltungsbereich am 9. Februar 20182
 Vertragsstaaten
 
 Ratifikation
@@ -1506,6 +1504,9 @@ Chile*
 1990
 China*
 11. Dezember 1986
+Costa Rica
+12. Juli
+2017 B
 Dänemark*
 14. Februar
 1989
@@ -1521,6 +1522,9 @@ El Salvador
 27. November 2006 B
 Estland*
 20. September 1993 B
+Fidschi
+7. Juni
+2017 B
 Finnland*
 15. Dezember 1987
 Frankreich
@@ -1537,12 +1541,7 @@ Griechenland
 Guinea
 23. Januar
 1991 B
-Guyana
-25. September 2014 B
-Honduras
-10. Oktober
-2002 B
-3
+2
 
 30
 
@@ -1586,6 +1585,8 @@ Inkrafttreten
 1991
 1. Januar
 1988
+1. August
+2018
 1. März
 1990
 1. Januar
@@ -1597,6 +1598,8 @@ Inkrafttreten
 1. Dezember 2007
 1. Oktober
 1994
+1. Juli
+2018
 1. Januar
 1989
 1. Januar
@@ -1608,13 +1611,10 @@ Inkrafttreten
 1999
 1. Februar
 1992
-1. Oktober
-2015
-1. November 2003
 
 AS 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553,
-2014 2153 und 2016 2891. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2014 2153, 2016 2891 und 2018 877. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.221.211.1
 
@@ -1629,11 +1629,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Guyana
+Honduras
 Irak
 Island*
 Israel
 Italien
 Japan
+Kamerun
 Kanada*
 Kirgisistan
 Kolumbien
@@ -1659,6 +1662,7 @@ Niederlande
 Aruba
 Norwegen*
 Österreich
+Palästina
 Paraguay*
 Peru
 Polen
@@ -1668,11 +1672,10 @@ Sambia
 San Marino
 Schweden*
 Schweiz
-Serbien
-Singapur*
-Slowakei*
-Slowenien
 
+25. September 2014 B
+10. Oktober
+2002 B
 5. März
 1990 B
 10. Mai
@@ -1682,6 +1685,8 @@ Slowenien
 11. Dezember 1986
 1. Juli
 2008 B
+11. Oktober
+2017 B
 23. April
 1991 B
 11. Mai
@@ -1721,6 +1726,7 @@ Slowenien
 20. Juli
 1988
 29. Dezember 1987
+29. Dezember 2017 B
 13. Januar
 2006 B
 25. März
@@ -1738,15 +1744,10 @@ Slowenien
 15. Dezember 1987
 21. Februar
 1990 B
-12. März
-2001 N
-16. Februar
-1995
-28. Mai
-1993 N
-7. Januar
-1994 N
 
+1. Oktober
+2015
+1. November 2003
 1. April
 1991
 1. Juni
@@ -1757,6 +1758,7 @@ Slowenien
 1988
 1. August
 2009
+1. November 2018
 1. Mai
 1992
 1. Juni
@@ -1802,6 +1804,8 @@ Slowenien
 1989
 1. Januar
 1989
+1. Januar
+2019
 1. Februar
 2007
 1. April
@@ -1819,14 +1823,6 @@ Slowenien
 1989
 1. März
 1991
-27. April
-1992
-1. März
-1996
-1. Januar
-1993
-25. Juni
-1991
 31
 
 0.221.211.1
@@ -1841,10 +1837,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Serbien
+Singapur*
+Slowakei*
+Slowenien
 Spanien
 St. Vincent und die Grenadinen*
 Syrien
-Tschechische Republik*
+Tschechische Republik
 Türkei
 Uganda
 Ukraine*
@@ -1855,6 +1855,14 @@ Vereinigte Staaten*
 Vietnam*
 Zypern
 
+12. März
+2001 N
+16. Februar
+1995
+28. Mai
+1993 N
+7. Januar
+1994 N
 24. Juli
 1990 B
 12. September 2000 B
@@ -1877,6 +1885,14 @@ Zypern
 7. März
 2005 B
 
+27. April
+1992
+1. März
+1996
+1. Januar
+1993
+25. Juni
+1991
 1. August
 1991
 1. Oktober

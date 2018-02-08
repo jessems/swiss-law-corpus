@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convention des Nations Unies du 11 avril 1980 sur les contrats de vente internationale de marchandises"
 lang: "fr"
-version: "2016-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20160804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20160804-fr-pdf-a.pdf"
+version: "2018-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20180209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20180209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19891
 Instrument d’adhésion déposé par la suisse le 21 février 1990
 Entrée en vigueur pour la Suisse le 1er mars 1991
 
-(Etat le 4 août 2016)
+(Etat le 9 février 2018)
 
 Les Etats parties à la présente Convention
 ayant présent à l’esprit les objectifs généraux inscrits dans les résolutions relatives à
@@ -43,7 +43,7 @@ Art. 1
 parties ayant leur établissement dans des Etats différents:
 a)
 
-lorsque ces Etats sont des Etats contractants; ou
+lorsque ces Etats sont des Etats contractants, ou
 
 b)
 
@@ -1405,7 +1405,9 @@ Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
-Champ d’application le 4 août 20162
+Champ d’application le 9 février 20182
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -1436,6 +1438,7 @@ Bosnie et Herzégovine
 Brésil
 Bulgarie
 Burundi
+Cameroun
 Canada*
 Chili*
 Chine*
@@ -1443,13 +1446,12 @@ Chypre
 Colombie
 Congo (Kinshasa)
 Corée (Sud)
+Costa Rica
 Croatie
 Cuba
 Danemark*
 Egypte
 El Salvador
-Equateur
-Espagne
 
 13 mai
 21 décembre
@@ -1494,6 +1496,7 @@ Espagne
 4 mars
 9 juillet
 4 septembre
+11 octobre
 23 avril
 7 février
 11 décembre
@@ -1501,13 +1504,12 @@ Espagne
 10 juillet
 11 juin
 17 février
+12 juillet
 8 juin
 2 novembre
 14 février
 6 décembre
 27 novembre
-27 janvier
-24 juillet
 
 1988
 1987
@@ -1520,6 +1522,7 @@ Espagne
 2013 A
 1990 A
 1998 A
+2017 A
 1991 A
 1990
 1986
@@ -1527,13 +1530,12 @@ Espagne
 2001 A
 2014 A
 2004 A
+2017 A
 1998 S
 1994 A
 1989
 1982 A
 2006 A
-1992 A
-1990 A
 
 1er avril
 1er janvier
@@ -1546,6 +1548,7 @@ Espagne
 1er avril
 1er août
 1er octobre
+1er novembre
 1er mai
 1er mars
 1er janvier
@@ -1553,13 +1556,12 @@ Espagne
 1er août
 1er juillet
 1er mars
+1er août
 8 octobre
 1er décembre
 1er mars
 1er janvier
 1er décembre
-1er février
-1er août
 
 1989
 1989
@@ -1572,6 +1574,7 @@ Espagne
 2014
 1991
 1999
+2018
 1992
 1991
 1988
@@ -1579,20 +1582,17 @@ Espagne
 2002
 2015
 2005
+2018
 1991
 1995
 1990
 1988
 2007
-1993
-1991
 
 2
 
-Entrée en vigueur
-
 RO 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553,
-2014 2153, 2016 2891.
+2014 2153, 2016 2891, 2018 877.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1609,8 +1609,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Equateur
+Espagne
 Estonie*
 Etats-Unis*
+Fidji
 Finlande*
 France
 Gabon
@@ -1643,19 +1646,19 @@ Norvège*
 Nouvelle-Zélande*
 Ouganda
 Ouzbékistan
+Palestine
 Paraguay*
 Pays-Bas
 Aruba
 Pérou
 Pologne
 République dominicaine
-République tchèque*
-Roumanie
-Russie*
-Saint-Marin
 
+27 janvier
+24 juillet
 20 septembre
 11 décembre
+7 juin
 15 décembre
 6 août
 15 décembre
@@ -1688,23 +1691,23 @@ Saint-Marin
 22 septembre
 12 février
 27 novembre
+29 décembre
 13 janvier
 13 décembre
 13 décembre
 25 mars
 19 mai
 7 juin
-30 septembre
-22 mai
-16 août
-22 février
 
 30
 
 Entrée en vigueur
 
+1992 A
+1990 A
 1993 A
 1986
+2017 A
 1987
 1982
 2004 A
@@ -1737,19 +1740,19 @@ Entrée en vigueur
 1994 A
 1992 A
 1996 A
+2017 A
 2006 A
 1990
 1990
 1999 A
 1995
 2010 A
-1993 S
-1991 A
-1990 A
-2012 A
 
+1er février
+1er août
 1er octobre
 1er janvier
+1er juillet
 1er janvier
 1er janvier
 1er janvier
@@ -1782,19 +1785,19 @@ Entrée en vigueur
 1er octobre
 1er mars
 1er décembre
+1er janvier
 1er février
 1er janvier
 1er janvier
 1er avril
 1er juin
 1er juillet
-1er janvier
-1er juin
-1er septembre
-1er mars
 
+1993
+1991
 1994
 1988
+2018
 1989
 1988
 2006
@@ -1827,16 +1830,13 @@ Entrée en vigueur
 1995
 1993
 1997
+2019
 2007
 1992
 1992
 2000
 1996
 2011
-1993
-1992
-1991
-2013
 
 Contrats de vente internationale de marchandises. Conv. des Nations Unies
 
@@ -1847,6 +1847,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République tchèque
+Roumanie
+Russie*
+Saint-Marin
 Saint-Vincent-et-les Grenadines*
 Serbie
 Singapour*
@@ -1861,6 +1865,10 @@ Uruguay
 Vietnam*
 Zambie
 
+30 septembre
+22 mai
+16 août
+22 février
 12 septembre
 12 mars
 16 février
@@ -1879,6 +1887,10 @@ Zambie
 
 Entrée en vigueur
 
+1993 S
+1991 A
+1990 A
+2012 A
 2000 A
 2001 S
 1995
@@ -1893,6 +1905,10 @@ Entrée en vigueur
 2015 A
 1986 A
 
+1er janvier
+1er juin
+1er septembre
+1er mars
 1er octobre
 27 avril
 1er mars
@@ -1907,6 +1923,10 @@ Entrée en vigueur
 1er janvier
 1er janvier
 
+1993
+1992
+1991
+2013
 2001
 1992
 1996
