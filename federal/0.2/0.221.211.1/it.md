@@ -4,12 +4,12 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci"
 lang: "it"
-version: "2016-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20160804/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20160804-it-pdf-a.pdf"
+version: "2018-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20180209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20180209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.221.211.1
 
@@ -17,11 +17,11 @@ Convenzione delle Nazioni Unite
 sui contratti di compravendita internazionale
 di merci
 Conclusa a Vienna l’11 aprile 1980
-Approvata dall’Assemblea federale il 6 ottobre 19892
+Approvata dall’Assemblea federale il 6 ottobre 19891
 Strumento di adesione depositato dalla Svizzera il 21 febbraio 1990
 Entrata in vigore per la Svizzera il 1° marzo 1991
 
-(Stato 4 agosto 2016)
+(Stato 9 febbraio 2018)
 
 Gli Stati partecipi della presente Convenzione,
 visti gli obiettivi generali iscritti nelle risoluzioni relative all’instaurazione di un
@@ -51,10 +51,12 @@ b)
 se le norme di diritto internazionale privato sfociano nell’applicazione della
 legge di uno Stato contraente.
 
+2 Non si tiene conto del fatto che le parti hanno stabile organizzazione in Stati diversi se tale fatto non risulta né dal contratto, né da transazioni anteriori tra le parti, né
+da informazioni fornite dalle stesse in un momento qualsiasi prima della conclusione
+o in occasione della conclusione del contratto.
+
 RU 1991 307; FF 1989 I 601
 1
-Dal testo originale francese.
-2
 RU 1991 306
 
 1
@@ -63,9 +65,6 @@ RU 1991 306
 
 Diritto delle obbligazioni
 
-2 Non si tiene conto del fatto che le parti hanno stabile organizzazione in Stati diversi se tale fatto non risulta né dal contratto, né da transazioni anteriori tra le parti, né
-da informazioni fornite dalle stesse in un momento qualsiasi prima della conclusione
-o in occasione della conclusione del contratto.
 3 Né la cittadinanza delle parti né il carattere civile o commerciale delle parti o del
 
 contratto sono presi in considerazione per l’applicazione della presente Convenzione.
@@ -123,6 +122,7 @@ gli effetti che il contratto può avere sulla proprietà delle merci vendute.
 Art. 5
 La presente Convenzione non si applica alla responsabilità del venditore per morte o
 lesioni corporali causate dalla merce a una persona.
+
 2
 
 Contratti di compravendita internazionale di merci.
@@ -364,7 +364,7 @@ Art. 30
 Il venditore si impegna, nelle condizioni previste dal contratto e dalla presente Convenzione, a fornire le merci, a trasferirne la proprietà e, se del caso, a consegnare i
 documenti relativi.
 
-Sezione I
+Sezione I:
 Fornitura delle merci e consegna dei documenti
 Art. 31
 Se il venditore non è tenuto a fornire le merci in un altro luogo particolare, il suo
@@ -436,7 +436,7 @@ accantonare tutti i vizi di conformità dei documenti, a condizione che l’eser
 tale diritto non causi al compratore inconvenienti o spese sproporzionati. Il compratore ha tuttavia il diritto di chiedere risarcimento conformemente alla presente
 Convenzione.
 
-Sezione II
+Sezione II:
 Conformità delle merci e diritti o pretese di terzi
 Art. 35
 1 Il venditore deve fornire merci la cui quantità, qualità e tipo corrispondono a quelli
@@ -577,7 +577,7 @@ Nonostante le disposizioni degli articoli 39 capoverso 1 e 43 capoverso 1, il co
 fatta eccezione per il lucro cessante se ha una scusa ragionevole per aver omesso la
 denuncia richiesta.
 
-Sezione III
+Sezione III:
 Diritti del compratore in caso di violazione del contratto da parte del
 venditore
 Art. 45
@@ -729,7 +729,7 @@ Conv. delle Nazioni Unite
 
 0.221.211.1
 
-Sezione I
+Sezione I:
 Pagamento del prezzo
 Art. 54
 L’obbligo del compratore di pagare il prezzo comprende quello di prendere le misure e di compiere le formalità destinate a permettere il pagamento del prezzo che sono
@@ -785,7 +785,7 @@ Il compratore deve pagare il prezzo alla data fissata nel contratto o risultante
 contratto e dalla presente Convenzione, senza che occorra alcuna domanda o altra
 formalità da parte del venditore.
 
-Sezione II
+Sezione II:
 Accettazione
 Art. 60
 L’obbligo del compratore di accettare la fornitura consiste:
@@ -798,7 +798,7 @@ b)
 
 nel ritirare la merce.
 
-Sezione III
+Sezione III:
 Diritti del venditore in caso di violazione del contratto da parte del
 compratore
 Art. 61
@@ -944,7 +944,7 @@ tale violazione.
 
 Capitolo V:
 Disposizioni comuni agli obblighi del venditore e del compratore
-Sezione I
+Sezione I:
 Violazione anticipata del contratto e contratti relativi a forniture
 successive
 Art. 71
@@ -1001,7 +1001,7 @@ può, contemporaneamente, dichiararlo sciolto per le forniture già ricevute o p
 forniture future se, in ragione della implicazione reciproca, tali forniture non possono essere utilizzate per gli scopi previsti dalle parti al momento della conclusione del
 contratto.
 
-Sezione II
+Sezione II:
 Risarcimento
 Art. 74
 Il risarcimento per una violazione del contratto commessa da una parte è uguale alla
@@ -1043,14 +1043,14 @@ violazione della Convenzione. Se essa si astiene dal farlo, la parte inadempient
 chiedere una riduzione del risarcimento uguale all’ammontare della perdita che
 avrebbe dovuto essere evitata.
 
-Sezione III
+Sezione III:
 Interessi
 Art. 78
 Se una parte non paga il prezzo o un’altra somma dovuta, l’altra parte ha diritto agli
 interessi su tale somma, senza pregiudizio del risarcimento che avrebbe avuto il
 diritto di chiedere in virtù dell’articolo 74.
 
-Sezione IV
+Sezione IV:
 Liberazione
 Art. 79
 1 Una parte non è responsabile dell’inadempienza di uno dei suoi obblighi se prova
@@ -1093,7 +1093,7 @@ Art. 80
 Una parte non può invocare un’inadempienza dell’altra parte nella misura in cui tale
 inadempienza sia dovuta a un suo atto o a una sua omissione.
 
-Sezione V
+Sezione V:
 Effetti dello scioglimento
 Art. 81
 1 Lo scioglimento del contratto libera le due parti dai loro obblighi, ad eccezione del
@@ -1406,7 +1406,9 @@ la presente Convenzione.
 Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
-Campo d’applicazione il 4 agosto 20163
+Campo d’applicazione il 9 febbraio 20182
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1418,7 +1420,8 @@ Albania
 Argentina*
 Armenia*
 Australia*
-Stati australiani e territori continentali australiani
+Stati australiani e territori
+continentali australiani
 Territori australiani esteri, ad
 eccezione dell’Isola Christmas,
 delle Isole Cocos (Keeling) e
@@ -1433,22 +1436,22 @@ Bosnia e Erzegovina
 Brasile
 Bulgaria
 Burundi
+Camerun
 Canada*
-Ceca, Repubblica*
+Ceca, Repubblica
 Cile*
 Cina*
 Cipro
 Colombia
 Congo (Kinshasa)
 Corea (Sud)
+Costa Rica
 Croazia
 Cuba
 Danimarca*
 Dominicana, Repubblica
 Ecuador
 Egitto
-El Salvador
-Estonia*
 
 13 maggio
 19 luglio
@@ -1489,6 +1492,7 @@ Estonia*
 4 marzo
 9 luglio
 4 settembre
+11 ottobre
 23 aprile
 30 settembre
 7 febbraio
@@ -1497,14 +1501,13 @@ Estonia*
 10 luglio
 11 giugno
 17 febbraio
+12 luglio
 8 giugno
 2 novembre
 14 febbraio
 7 giugno
 27 gennaio
 6 dicembre
-27 novembre
-20 settembre
 
 1988
 1987
@@ -1517,6 +1520,7 @@ Estonia*
 2013 A
 1990 A
 1998 A
+2017 A
 1991 A
 1993 S
 1990
@@ -1525,14 +1529,13 @@ Estonia*
 2001 A
 2014 A
 2004 A
+2017 A
 1998 S
 1994 A
 1989
 2010 A
 1992 A
 1982 A
-2006 A
-1993 A
 
 1° aprile
 1989
@@ -1553,6 +1556,7 @@ Estonia*
 1991
 1° ottobre
 1999
+1° novembre 2018
 1° maggio
 1992
 1° gennaio 1993
@@ -1567,6 +1571,8 @@ Estonia*
 2015
 1° marzo
 2005
+1° agosto
+2018
 8 ottobre
 1991
 1° dicembre 1995
@@ -1576,16 +1582,11 @@ Estonia*
 2011
 1° febbraio 1993
 1° gennaio 1988
-1° dicembre 2007
-1° ottobre
-1994
 
-3
-
-Entrata in vigore
+2
 
 RU 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553,
-2014 2153 e 2016 2891.
+2014 2153, 2016 2891, 2018 877.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1602,6 +1603,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+El Salvador
+Estonia*
+Figi
 Finlandia*
 Francia
 Gabon
@@ -1634,6 +1638,7 @@ Norvegia*
 Nuova Zelanda*
 Paesi Bassi
 Aruba
+Palestina
 Paraguay*
 Perù
 Polonia
@@ -1642,11 +1647,10 @@ Russia*
 Saint Vincent e Grenadine*
 San Marino
 Serbia
-Singapore*
-Siria
-Slovacchia*
-Slovenia
 
+27 novembre
+20 settembre
+7 giugno
 15 dicembre
 6 agosto
 15 dicembre
@@ -1679,6 +1683,7 @@ Slovenia
 22 settembre
 13 dicembre
 13 dicembre
+29 dicembre
 13 gennaio
 25 marzo
 19 maggio
@@ -1687,15 +1692,14 @@ Slovenia
 12 settembre
 22 febbraio
 12 marzo
-16 febbraio
-19 ottobre
-28 maggio
-7 gennaio
 
 30
 
 Entrata in vigore
 
+2006 A
+1993 A
+2017 A
 1987
 1982
 2004 A
@@ -1728,6 +1732,7 @@ Entrata in vigore
 1994 A
 1990
 1990
+2017 A
 2006 A
 1999 A
 1995
@@ -1736,11 +1741,12 @@ Entrata in vigore
 2000 A
 2012 A
 2001 S
-1995
-1982 A
-1993 S
-1994 S
 
+1° dicembre 2007
+1° ottobre
+1994
+1° luglio
+2018
 1° gennaio 1989
 1° gennaio 1988
 1° gennaio 2006
@@ -1784,6 +1790,7 @@ Entrata in vigore
 1995
 1° gennaio 1992
 1° gennaio 1992
+1° gennaio 2019
 1° febbraio 2007
 1° aprile
 2000
@@ -1798,12 +1805,6 @@ Entrata in vigore
 2013
 27 aprile
 1992
-1° marzo
-1996
-1° gennaio 1988
-1° gennaio 1993
-25 giugno
-1991
 
 0.221.211.1
 
@@ -1817,6 +1818,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Singapore*
+Siria
+Slovacchia*
+Slovenia
 Spagna
 Stati Uniti*
 Svezia*
@@ -1830,6 +1835,10 @@ Uzbekistan
 Vietnam*
 Zambia
 
+16 febbraio
+19 ottobre
+28 maggio
+7 gennaio
 24 luglio
 11 dicembre
 15 dicembre
@@ -1845,6 +1854,10 @@ Zambia
 
 Entrata in vigore
 
+1995
+1982 A
+1993 S
+1994 S
 1990 A
 1986
 1987
@@ -1858,6 +1871,10 @@ Entrata in vigore
 2015 A
 1986 A
 
+1° marzo
+1° gennaio
+1° gennaio
+25 giugno
 1° agosto
 1° gennaio
 1° gennaio
@@ -1871,6 +1888,10 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 
+1996
+1988
+1993
+1991
 1991
 1988
 1989
