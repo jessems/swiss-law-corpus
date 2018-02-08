@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2018-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180126-de-pdf-a.pdf"
+version: "2018-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 18. Dezember 2017 (Stand am 26. Januar 2018)
+vom 18. Dezember 2017 (Stand am 9. Februar 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -197,8 +197,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/2411, ABl. L 342 vom
-21.12.2017, S. 17.
+durch Durchführungsbeschluss (EU) 2018/169, ABl. L 31 vom
+3.2.2018, S. 88.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -224,24 +224,20 @@ In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang Teil I des
 Durchführungsbeschlusses 2014/709/EU:
 Estland
 Lettland
-
+Litauen
+Polen
+Tschechien
 13
 
 4
 
-Fassung gemäss Ziff. II der V des BLV vom 28. Dez. 2017 (AS 2017 7793). Bereinigt
-gemäss Ziff. II der V des BLV vom 11. Jan. 2018 (AS 2018 45), Ziff. I der V des BLV
-vom 18. Jan. 2018 (AS 2018 87) und vom 24. Jan. 2018, in Kraft seit 26. Jan. 2018
-(AS 2018 271).
+Fassung gemäss Ziff. I der V des BLV vom 7. Febr. 2018, in Kraft seit 9. Febr. 2018
+(AS 2018 553).
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 916.443.107
-
-Litauen
-Polen
-Tschechien
 
 Mitgliedstaaten mit Gebieten in Teil II
 In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang Teil II des
@@ -269,9 +265,8 @@ Italien
 
 Seuchengebiete
 
-Die Mitgliedstaaten der EU sowie die Seuchengebiete nach der Richtlinie
-2002/60/EG14, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind in
-folgendem Durchführungsbeschluss festgelegt:
+Es gibt keine Mitgliedstaaten der EU mit Seuchengebieten nach der Richtlinie
+2002/60/EG14, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
 
 14
 
@@ -281,25 +276,9 @@ Siehe Fussnote zu Art. 2 Bst. b.
 
 916.443.107
 
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
-mit Publikationsdaten
-
-Durchführungsbeschluss
-(EU) 2018/11
-
-Durchführungsbeschluss (EU) 2018/11 der Kommission vom
-5. Januar 2018 betreffend bestimmte vorläufige Massnahmen
-zum Schutz vor der Afrikanischen Schweinepest in Polen, Fassung
-gemäss ABl. L 3 vom 6.1.2018, S. 24.
-
-In folgendem Mitgliedstaat der EU wurden Seuchengebiete festgelegt:
-Polen
-
 3
+
+Landwirtschaftliche Produktion
 
 Schutzzonen und Überwachungszonen
 
@@ -311,12 +290,10 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
 mit Publikationsdaten
 
-Durchführungsbeschluss
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2018/86 der Kommission vom
 (EU) 2018/86
-
-Durchführungsbeschluss (EU) 2018/86 der Kommission vom
-19. Januar 2018 betreffend bestimmte Massnahmen zum Schutz
-vor der Afrikanischen Schweinepest in Rumänien, Fassung gemäss
+19. Januar 2018 betreffend bestimmte Massnahmen zum Schutz vor
+der Afrikanischen Schweinepest in Rumänien, Fassung gemäss
 ABl. L 16 vom 20.1.2018, S. 13.
 
 In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen

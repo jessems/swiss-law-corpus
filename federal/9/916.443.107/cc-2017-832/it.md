@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180126-it-pdf-a.pdf"
+version: "2018-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per prevenire l’introduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 18 dicembre 2017 (Stato 26 gennaio 2018)
+del 18 dicembre 2017 (Stato 9 febbraio 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -200,7 +200,7 @@ del 9 ottobre 2014, recante misure di protezione contro la peste suina
 africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE della Commissione, GU L 295
 dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione
-di esecuzione (UE) 2017/2411, GU L 342 del 21.12.2017, pag. 17.
+di esecuzione (UE) 2018/169, GU L 31 del 3.2.2018, pag. 88.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -226,16 +226,14 @@ Estonia
 Lettonia
 Lituania
 Polonia
-Cechia
+Repubblica Ceca
 
 13
 
 4
 
-Nuovo testo giusta il n. II dell’O dell’USAV del 28 dic. 2017 (RU 2017 7793).
-Aggiornato dal n. II dell’O dell’USAV dell’11 gen. 2018 (RU 2018 45), dai n. I delle O
-dell’USAV del 18 gen. 2018 (RU 2018 87) e del 24 gen. 2018, in vigore dal 26 gen. 2018
-(RU 2018 271).
+Nuovo testo giusta il n. I dell’O dell’USAV del 7 feb. 2018, in vigore dal 9 feb. 2018
+(RU 2018 553).
 
 Provvedimenti per prevenire l’introduzione della peste suina africana
 da taluni Stati membri dell’UE. O dell’USA
@@ -249,7 +247,7 @@ Estonia
 Lettonia
 Lituania
 Polonia
-Cechia
+Repubblica Ceca
 
 Stati membri con zone figuranti nella parte III
 Nei seguenti Stati membri dell’UE vi sono zone di cui all’allegato parte III della
@@ -268,25 +266,8 @@ Italia
 
 Zone infette
 
-Gli Stati membri dell’UE e le zone infette secondo la direttiva 2002/60/CE14 ubicate
-al di fuori delle zone di cui al numero 1 sono stabiliti nella seguente decisione di
-esecuzione:
-Atto normativo di
-base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date
-di pubblicazione
-
-Decisione di
-esecuzione (UE)
-2018/11
-
-Decisione di esecuzione (UE) 2018/11 della Commissione, del
-5 gennaio 2018, relativa ad alcuni provvedimenti cautelari contro la peste
-suina africana in Polonia, versione della GU L 3 del 6.1.2018, pag. 24.
-
-Nel seguente Stato membro dell’UE sono state stabilite zone infette:
-Polonia
+Non vi sono Stati membri dell’UE con zone infette secondo la direttiva
+2002/60/CE14 ubicate al di fuori delle zone di cui al numero 1.
 
 14
 
@@ -324,4 +305,4 @@ Romania
 
 6
 
-Cfr. nota a piè di pagina relativa all’art. 2 lett. b
+Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
