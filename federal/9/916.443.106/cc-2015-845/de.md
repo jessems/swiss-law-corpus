@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180104-de-pdf-a.pdf"
+version: "2018-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180210/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180210-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 4. Januar 2018)
+vom 18. November 2015 (Stand am 10. Februar 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -263,7 +263,8 @@ vom 24. März 2017 (AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265), vom
 30. Mai 2017 (AS 2017 3269), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017
 (AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039), vom 17. Okt. 2017
 (AS 2017 5247), vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017
-(AS 2017 6507) und vom 29. Dez. 2017, in Kraft seit 4. Jan. 2018 (AS 2018 1).
+(AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1) und vom 8. Febr. 2018, in Kraft seit
+10. Febr. 2018 (AS 2018 557).
 
 4
 
@@ -823,7 +824,7 @@ der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
 (EU)2017/731, ABl. L 108 vom 26.4.2017, S. 7.
 
-60. Verordnung (EU)
+60. Verordnung (EG)
 Nr. 605/2010
 
 Verordnung (EU) Nr. 605/2010 der Kommission vom 2. Juli 2010 zur
@@ -831,7 +832,7 @@ Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
 für das Verbringen von Milcherzeugnissen und Rohmilch zum
 menschlichen Verzehr in die Europäische Union, ABl. L 175 vom
 10.7.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) Nr. 209/2014, ABl. L 66 vom 6.3.2014, S. 11.
+(EU) Nr. 2018/83, ABl. L 16 vom 20.1.2018, S. 6.
 
 61. Beschluss
 2010/381/EU
