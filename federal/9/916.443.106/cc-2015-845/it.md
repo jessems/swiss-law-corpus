@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180104-it-pdf-a.pdf"
+version: "2018-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180210-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 4 gennaio 2018)
+del 18 novembre 2015 (Stato 10 febbraio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -260,7 +260,8 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 (RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del 30 mag. 2017 (RU 2017 3269),
 del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago. 2017
 (RU 2017 4039), del 17 ott. 2017 (RU 2017 5247), del 28 nov. 2017 (RU 2017 6511), del
-27 nov. 2017 (RU 2017 6507) e del 29 dic. 2017, in vigore dal 4 gen. 2018 (RU 2018 1).
+27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1) e dell’8 feb. 2018, in vigore
+dal 10 feb. 2018 (RU 2018 557).
 
 4
 
@@ -770,11 +771,11 @@ e carni fresche e che definisce le condizioni di certificazione
 veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
 regolamento di esecuzione (UE) 2017/731, GU L 108 del 26.4.2017,
 pag. 7.
-60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
+60. Regolamento (CE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
 crudo e prodotti a base di latte destinati al consumo umano, GU L 175
-del 10.7.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) n. 209/2014, GU L 66 del 6.3.2014, pag. 11.
+del 10.7.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) n. 2018/83, GU L 16 del 20.1.2018, pag. 6.
 61. Decisione
 2010/381/UE
 
