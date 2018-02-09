@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180104-fr-pdf-a.pdf"
+version: "2018-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180210-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,9 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 4 janvier 2018)
+du 18 novembre 2015 (Etat le 10
+
+février 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -268,8 +270,8 @@ du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 du 24 mars 2017 (RO 2017 1679), du 29 mai 2017 (RO 2017 3265), du 30 mai 2017
 (RO 2017 3269), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
 16 août 2017 (RO 2017 4039), du 17 oct. 2017 (RO 2017 5247), du 28 nov. 2017
-(RO 2017 6511), du 27 nov. 2017 (RO 2017 6507) et du 29 déc. 2017, en vigueur depuis
-le 4 janv. 2018 (RO 2018 1).
+(RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1) et du
+8 févr. 2018, en vigueur depuis le 10 févr. 2018 (RO 2018 557).
 
 4
 
@@ -823,8 +825,8 @@ arrêtant les conditions sanitaires et de police sanitaire ainsi que les
 exigences en matière de certification vétérinaire pour l’introduction
 dans l’Union européenne de lait cru et de produits laitiers destinés à la
 consommation humaine, JO L 175 du 10.7.2010, p. 1; modifié en
-dernier lieu par le règlement d’exécution (UE) no 209/2014, JO L 66
-du 6.3.2014, p. 11
+dernier lieu par le règlement d’exécution (UE) no 2018/83, JO L 16 du
+20.1.2018, p. 6.
 
 61. Décision
 2010/381/UE
