@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convention du 17 octobre 2003 pour la sauvegarde du patrimoine culturel immatériel"
 lang: "fr"
-version: "2016-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20161206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20161206-fr-pdf-a.pdf"
+version: "2018-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20180213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20180213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l'Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 6
+(Etat le 13
 
-décembre 2016)
+février 2018)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
 science et la culture,
@@ -854,7 +854,7 @@ RS 0.120
 
 Arts. Culture
 
-Champ d’application le 6 décembre 20166
+Champ d’application le 13 février 20186
 Etats parties
 
 Ratification
@@ -898,7 +898,6 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Chypre
 Colombie*
-Corée (Nord)
 
 30 mars
 4 juin
@@ -939,7 +938,6 @@ Corée (Nord)
 28 septembre
 24 février
 19 mars
-21 novembre
 
 6
 
@@ -986,7 +984,6 @@ Entrée en vigueur
 2010
 2006
 2008
-2008
 
 30 septembre
 4 juillet
@@ -1027,7 +1024,6 @@ Entrée en vigueur
 28 décembre
 24 mai
 19 juin
-21 février
 
 2009
 2006
@@ -1068,9 +1064,9 @@ Entrée en vigueur
 2010
 2006
 2008
-2009
 
-RO 2008 4816, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533, 2017 37.
+RO 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533, 2017 37,
+2018 879.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1082,6 +1078,7 @@ Etats parties
 
 Ratification
 
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -1127,8 +1124,8 @@ Islande
 Italie
 Japon
 Jamaïque
-Jordanie
 
+21 novembre
 9 février
 23 février
 13 juillet
@@ -1174,10 +1171,10 @@ Jordanie
 30 octobre
 15 juin
 27 septembre
-24 mars
 
 Entrée en vigueur
 
+2008
 2005
 2007
 2006
@@ -1223,8 +1220,8 @@ Entrée en vigueur
 2007
 2004
 2010
-2006
 
+21 février
 20 avril
 23 mai
 13 octobre
@@ -1270,8 +1267,8 @@ Entrée en vigueur
 30 janvier
 20 avril
 27 décembre
-24 juin
 
+2009
 2006
 2007
 2006
@@ -1317,7 +1314,6 @@ Entrée en vigueur
 2008
 2006
 2010
-2006
 17
 
 0.440.6
@@ -1328,9 +1324,11 @@ Etats parties
 
 Ratification
 
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
 Koweït
 Laos
 Lesotho
@@ -1343,6 +1341,7 @@ Madagascar
 Malaisie*
 Malawi
 Mali
+Malte
 Maroc
 Maurice
 Mauritanie
@@ -1371,13 +1370,12 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Aruba
-Curaçao
-Partie caraïbe (Bonaire,
 
+24 mars
 28 décembre
 24 octobre
 6 novembre
+2 janvier
 9 avril
 26 novembre
 29 juillet
@@ -1390,6 +1388,7 @@ Partie caraïbe (Bonaire,
 23 juillet
 16 mars
 3 juin
+13 avril
 6 juillet
 4 juin
 15 novembre
@@ -1418,17 +1417,16 @@ Partie caraïbe (Bonaire,
 12 septembre
 14 septembre
 15 mai
-15 mai
-29 juillet
-15 mai
 
 18
 
 Entrée en vigueur
 
+2006
 2011
 2007
 2006
+2018
 2015
 2009
 2008
@@ -1441,6 +1439,7 @@ Entrée en vigueur
 2013
 2010
 2005
+2017
 2006
 2004
 2006
@@ -1469,13 +1468,12 @@ Entrée en vigueur
 2008
 2006
 2012
-2012
-2016
-2012
 
+24 juin
 28 mars
 24 janvier
 6 février
+2 avril
 9 juillet
 26 février
 29 octobre
@@ -1488,6 +1486,7 @@ Entrée en vigueur
 23 octobre
 16 juin
 20 avril
+13 juillet
 6 octobre
 20 avril
 15 février
@@ -1516,13 +1515,12 @@ Entrée en vigueur
 12 décembre
 14 décembre
 15 août
-15 août
-29 juillet
-15 août
 
+2006
 2012
 2008
 2007
+2018
 2015
 2010
 2008
@@ -1535,6 +1533,7 @@ Entrée en vigueur
 2013
 2010
 2006
+2017
 2006
 2006
 2007
@@ -1563,9 +1562,6 @@ Entrée en vigueur
 2008
 2006
 2012
-2012
-2016
-2012
 
 0.440.6
 
@@ -1575,7 +1571,13 @@ Etats parties
 
 Ratification
 
+Aruba
+15 mai
+Curaçao
+29 juillet
+Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
+15 mai
 Sint Maarten
 21 mai
 Pérou
@@ -1627,6 +1629,8 @@ Suède
 26 janvier
 Suisse
 16 juillet
+Suriname
+5 septembre
 Swaziland
 30 décembre
 Syrie*
@@ -1639,6 +1643,8 @@ Tchad
 17 juin
 Thaïlande
 10 juin
+Timor-Leste
+31 octobre
 Togo
 5 février
 Tonga
@@ -1651,23 +1657,23 @@ Turkménistan
 25 novembre
 Turquie
 27 mars
+Tuvalu
+12 mai
 Ukraine
 27 mai
-Uruguay
-18 janvier
-Vanuatu
-22 septembre
-Venezuela
-12 avril
-Vietnam
-20 septembre
-Yémen
-8 octobre
-Zambie
-10 mai
 
 Entrée en vigueur
 
+2012
+2016
+
+15 août
+29 juillet
+
+2012
+2016
+
+2012
 2014
 2005
 2006
@@ -1694,11 +1700,13 @@ Entrée en vigueur
 2008
 2011
 2008
+2017
 2012
 2005
 2010
 2011
 2008
+2016
 2016
 2009
 2010
@@ -1706,14 +1714,10 @@ Entrée en vigueur
 2006
 2011
 2006
+2017
 2008
-2007
-2010
-2007
-2005
-2007
-2006
 
+15 août
 21 mai
 20 avril
 18 novembre
@@ -1740,26 +1744,24 @@ Entrée en vigueur
 21 juillet
 26 avril
 16 octobre
+5 décembre
 30 janvier
 20 avril
 17 novembre
 18 janvier
 17 septembre
 10 septembre
+31 janvier
 5 mai
 26 avril
 22 octobre
 24 octobre
 25 février
 27 juin
+12 août
 27 août
-18 avril
-22 décembre
-12 juillet
-20 avril
-8 janvier
-10 août
 
+2012
 2014
 2006
 2006
@@ -1786,25 +1788,22 @@ Entrée en vigueur
 2008
 2011
 2008
+2017
 2013
 2006
 2010
 2012
 2008
 2016
+2017
 2009
 2010
 2010
 2006
 2012
 2006
+2017
 2008
-2007
-2010
-2007
-2006
-2008
-2006
 19
 
 0.440.6
@@ -1815,16 +1814,46 @@ Etats parties
 
 Ratification
 
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
+Zambie
 Zimbabwe
 
+18 janvier
+22 septembre
+12 avril
+20 septembre
+8 octobre
+10 mai
 30 mai
 
 Entrée en vigueur
 
+2007
+2010
+2007
+2005
+2007
+2006
 2006
 
+18 avril
+22 décembre
+12 juillet
+20 avril
+8 janvier
+10 août
 30 août
 
+2007
+2010
+2007
+2006
+2008
+2006
 2006
 
 * Réserves et déclarations.

@@ -4,23 +4,23 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convenzione del 17 ottobre 2003 per la salvaguardia del patrimonio culturale immateriale"
 lang: "it"
-version: "2016-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20161206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20161206-it-pdf-a.pdf"
+version: "2018-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20180213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20180213-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.440.6
 
 Convenzione
 per la salvaguardia del patrimonio culturale immateriale
 Conclusa a Parigi il 17 ottobre 2003
-Approvata dall’Assemblea federale il 20 marzo 20082
+Approvata dall’Assemblea federale il 20 marzo 20081
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 6 dicembre 2016)
+(Stato 13 febbraio 2018)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -28,7 +28,7 @@ denominata qui di seguito «UNESCO»,
 riunitasi a Parigi dal 29 settembre al 17 ottobre 2003 nella sua trentaduesima sessione,
 con riferimento agli strumenti internazionali esistenti in materia di diritti umani, in
 particolare alla Dichiarazione universale dei diritti dell’uomo del 1948, al Patto
-internazionale sui diritti economici, sociali e culturali del 19663 e al Patto internazionale sui diritti civili e politici del 19664;
+internazionale sui diritti economici, sociali e culturali del 19662 e al Patto internazionale sui diritti civili e politici del 19663;
 considerando l’importanza del patrimonio culturale immateriale in quanto fattore
 principale della diversità culturale e garanzia di uno sviluppo sostenibile, come
 sottolineato nella Raccomandazione dell’UNESCO sulla salvaguardia della cultura
@@ -49,12 +49,10 @@ modo ad arricchire la diversità culturale e la creatività umana;
 
 RU 2008 4801; FF 2007 6571
 1
-Dal testo originale francese.
-2
 RU 2008 4799
-3
+2
 RS 0.103.1
-4
+3
 RS 0.103.2
 
 1
@@ -64,7 +62,7 @@ RS 0.103.2
 Arti. Cultura
 
 notando il considerevole impatto delle attività dell’UNESCO nello stabilire strumenti legislativi per la tutela del patrimonio culturale, in particolare la Convenzione per
-la protezione del patrimonio mondiale culturale e naturale del 19725;
+la protezione del patrimonio mondiale culturale e naturale del 19724;
 notando inoltre che tuttora non esiste alcuno strumento multilaterale vincolante per
 la salvaguardia del patrimonio culturale immateriale;
 considerando che gli accordi, le raccomandazioni e le risoluzioni esistenti relative ai
@@ -90,7 +88,7 @@ Scopi della Convenzione
 
 Gli scopi della presente Convenzione sono di:
 
-5
+4
 
 2
 
@@ -824,11 +822,11 @@ Art. 40
 
 Registrazione
 
-In conformità all’articolo 102 dello Statuto delle Nazioni Unite6, la presente Convenzione sarà registrata presso il Segretariato delle Nazioni Unite su richiesta del
+In conformità all’articolo 102 dello Statuto delle Nazioni Unite5, la presente Convenzione sarà registrata presso il Segretariato delle Nazioni Unite su richiesta del
 Direttore generale dell’UNESCO.
 (Seguono le firme)
 
-6
+5
 
 RS 0.120
 
@@ -838,7 +836,7 @@ RS 0.120
 
 Arti. Cultura
 
-Campo d’applicazione il 6 dicembre 20167
+Campo d’applicazione il 13 febbraio 20186
 Stati partecipanti
 
 Ratifica
@@ -878,8 +876,6 @@ Ciad
 Cile
 Cina
 Hong Kong
-Cipro
-Colombia*
 
 30 marzo
 4 giugno
@@ -916,10 +912,8 @@ Colombia*
 10 dicembre
 2 dicembre
 6 gennaio
-24 febbraio
-19 marzo
 
-7
+6
 
 16
 
@@ -960,8 +954,6 @@ Entrata in vigore
 2008
 2004
 2005
-2006
-2008
 
 30 settembre
 4 luglio
@@ -998,8 +990,6 @@ Entrata in vigore
 10 marzo
 20 aprile
 20 aprile
-24 maggio
-19 giugno
 
 2009
 2006
@@ -1036,10 +1026,9 @@ Entrata in vigore
 2009
 2006
 2006
-2006
-2008
 
-RU 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533 e 2017 37.
+RU 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533, 2017 37,
+2018 879.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1051,6 +1040,8 @@ Stati partecipanti
 
 Ratifica
 
+Cipro
+Colombia*
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1093,10 +1084,9 @@ Guinea
 Guinea Equatoriale
 Guinea-Bissau
 Haiti
-Honduras
-India
-Indonesia*
 
+24 febbraio
+19 marzo
 20 novembre
 16 luglio
 28 settembre
@@ -1139,12 +1129,11 @@ Indonesia*
 17 giugno
 7 marzo
 17 settembre
-24 luglio
-9 settembre
-15 ottobre
 
 Entrata in vigore
 
+2006
+2008
 2013
 2012
 2010
@@ -1187,10 +1176,9 @@ Entrata in vigore
 2010
 2016
 2009
-2006
-2005
-2007
 
+24 maggio
+19 giugno
 20 febbraio
 16 ottobre
 28 dicembre
@@ -1233,10 +1221,9 @@ Entrata in vigore
 17 settembre
 7 giugno
 17 dicembre
-24 ottobre
-20 aprile
-15 gennaio
 
+2006
+2008
 2013
 2012
 2010
@@ -1279,9 +1266,7 @@ Entrata in vigore
 2010
 2016
 2009
-2006
-2006
-2008
+
 17
 
 0.440.6
@@ -1292,6 +1277,9 @@ Stati partecipanti
 
 Ratifica
 
+Honduras
+India
+Indonesia*
 Iran
 Iraq
 Irlanda
@@ -1300,6 +1288,7 @@ Italia
 Kazakistan
 Kenya
 Kirghizistan
+Kiribati
 Kuwait
 Laos
 Lesotho
@@ -1312,6 +1301,7 @@ Madagascar
 Malawi
 Malaysia*
 Mali
+Malta
 Marocco
 Marshall, Isole
 Mauritania
@@ -1331,13 +1321,10 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Oman
-Paesi Bassi
-Aruba
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
 
+24 luglio
+9 settembre
+15 ottobre
 23 marzo
 6 gennaio
 22 dicembre
@@ -1346,6 +1333,7 @@ Sant’Eustachio e Saba)
 28 dicembre
 24 ottobre
 6 novembre
+2 gennaio
 9 aprile
 26 novembre
 29 luglio
@@ -1358,6 +1346,7 @@ Sant’Eustachio e Saba)
 16 marzo
 23 luglio
 3 giugno
+13 aprile
 6 luglio
 14 aprile
 15 novembre
@@ -1377,11 +1366,14 @@ Sant’Eustachio e Saba)
 27 aprile
 21 ottobre
 17 gennaio
-4 agosto
-15 maggio
-15 maggio
-29 luglio
 
+18
+
+Entrata in vigore
+
+2006
+2005
+2007
 2006
 2010
 2015
@@ -1390,6 +1382,7 @@ Sant’Eustachio e Saba)
 2011
 2007
 2006
+2018
 2015
 2009
 2008
@@ -1402,6 +1395,7 @@ Sant’Eustachio e Saba)
 2010
 2013
 2005
+2017
 2006
 2015
 2006
@@ -1421,11 +1415,10 @@ Sant’Eustachio e Saba)
 2007
 2005
 2007
-2005
-2012
-2012
-2016
 
+24 ottobre
+20 aprile
+15 gennaio
 23 giugno
 6 aprile
 22 marzo
@@ -1434,6 +1427,7 @@ Sant’Eustachio e Saba)
 28 marzo
 24 gennaio
 6 febbraio
+2 aprile
 9 luglio
 26 febbraio
 29 ottobre
@@ -1446,6 +1440,7 @@ Sant’Eustachio e Saba)
 16 giugno
 23 ottobre
 20 aprile
+13 luglio
 6 ottobre
 14 luglio
 15 febbraio
@@ -1465,11 +1460,10 @@ Sant’Eustachio e Saba)
 27 maggio
 20 aprile
 17 aprile
-20 aprile
-15 agosto
-15 agosto
-29 luglio
 
+2006
+2006
+2008
 2006
 2010
 2016
@@ -1478,6 +1472,7 @@ Sant’Eustachio e Saba)
 2012
 2008
 2007
+2018
 2015
 2010
 2008
@@ -1490,6 +1485,7 @@ Sant’Eustachio e Saba)
 2010
 2013
 2006
+2017
 2006
 2015
 2007
@@ -1509,22 +1505,6 @@ Sant’Eustachio e Saba)
 2007
 2006
 2007
-2006
-2012
-2012
-2016
-
-15 maggio
-
-2012
-
-15 agosto
-
-2012
-
-18
-
-Entrata in vigore
 
 0.440.6
 
@@ -1534,6 +1514,14 @@ Stati partecipanti
 
 Ratifica
 
+Entrata in vigore
+
+Oman
+Paesi Bassi
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan
 Palau
@@ -1563,23 +1551,37 @@ Spagna
 Sri Lanka
 Sudan
 Sudan del Sud
+Suriname
 Svezia
 Svizzera
 Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor Est
 Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
 
+4 agosto
+15 maggio
+15 maggio
+29 luglio
+
+2005
+2012
+2012
+2016
+
+20 aprile
+15 agosto
+15 agosto
+29 luglio
+
+2006
+2012
+2012
+2016
+
+15 maggio
 21 maggio
 7 ottobre
 2 novembre
@@ -1609,25 +1611,17 @@ Uruguay
 21 aprile
 19 giugno
 9 marzo
+5 settembre
 26 gennaio
 16 luglio
 30 dicembre
 17 agosto
 18 ottobre
 10 giugno
+31 ottobre
 5 febbraio
-26 gennaio
-22 luglio
-24 luglio
-27 marzo
-25 novembre
-27 maggio
-13 maggio
-17 marzo
-18 gennaio
 
-Entrata in vigore
-
+2012
 2014
 2005
 2011
@@ -1657,23 +1651,17 @@ Entrata in vigore
 2008
 2008
 2016
+2017
 2011
 2008
 2012
 2010
 2011
 2016
+2016
 2009
-2010
-2010
-2006
-2006
-2011
-2008
-2009
-2006
-2007
 
+15 agosto
 21 maggio
 20 aprile
 2 febbraio
@@ -1703,23 +1691,17 @@ Entrata in vigore
 21 luglio
 19 settembre
 9 giugno
+5 dicembre
 26 aprile
 16 ottobre
 30 gennaio
 17 novembre
 18 gennaio
 10 settembre
+31 gennaio
 5 maggio
-26 aprile
-22 ottobre
-24 ottobre
-27 giugno
-25 febbraio
-27 agosto
-13 agosto
-17 giugno
-18 aprile
 
+2012
 2014
 2006
 2012
@@ -1749,22 +1731,16 @@ Entrata in vigore
 2008
 2008
 2016
+2017
 2011
 2008
 2013
 2010
 2012
 2016
+2017
 2009
-2010
-2010
-2006
-2006
-2012
-2008
-2009
-2006
-2007
+
 19
 
 0.440.6
@@ -1775,6 +1751,16 @@ Stati partecipanti
 
 Ratifica
 
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
+Ungheria
+Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
@@ -1783,6 +1769,16 @@ Yemen
 Zambia
 Zimbabwe
 
+26 gennaio
+22 luglio
+24 luglio
+27 marzo
+25 novembre
+12 maggio
+27 maggio
+13 maggio
+17 marzo
+18 gennaio
 29 gennaio
 22 settembre
 12 aprile
@@ -1793,6 +1789,16 @@ Zimbabwe
 
 Entrata in vigore
 
+2010
+2010
+2006
+2006
+2011
+2017
+2008
+2009
+2006
+2007
 2008
 2010
 2007
@@ -1801,6 +1807,16 @@ Entrata in vigore
 2006
 2006
 
+26 aprile
+22 ottobre
+24 ottobre
+27 giugno
+25 febbraio
+12 agosto
+27 agosto
+13 agosto
+17 giugno
+18 aprile
 29 aprile
 22 dicembre
 12 luglio
@@ -1809,6 +1825,16 @@ Entrata in vigore
 10 agosto
 30 agosto
 
+2010
+2010
+2006
+2006
+2012
+2017
+2008
+2009
+2006
+2007
 2008
 2010
 2007
