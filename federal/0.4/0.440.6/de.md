@@ -4,23 +4,23 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2016-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20161206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20161206-de-pdf-a.pdf"
+version: "2018-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20180213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20180213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.440.6
 
 Übereinkommen
 zur Bewahrung des immateriellen Kulturerbes
 Abgeschlossen in Paris am 17. Oktober 2003
-Von der Bundesversammlung genehmigt am 20. März 20082
+Von der Bundesversammlung genehmigt am 20. März 20081
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 6. Dezember 2016)
+(Stand am 13. Februar 2018)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung,
 Wissenschaft und Kultur,
@@ -29,8 +29,8 @@ die vom 29. September bis 17. Oktober 2003 in Paris zu ihrer 32. Tagung zusammen
 unter Bezugnahme auf die bestehenden internationalen Rechtsinstrumente zu den
 Menschenrechten, insbesondere auf die Allgemeine Erklärung der Menschenrechte
 von 1948, auf den Internationalen Pakt über wirtschaftliche, soziale und kulturelle
-Rechte von 19663 und auf den Internationalen Pakt über bürgerliche und politische
-Rechte von 19664;
+Rechte von 19662 und auf den Internationalen Pakt über bürgerliche und politische
+Rechte von 19663;
 angesichts der Bedeutung des immateriellen Kulturerbes als Triebfeder kultureller
 Vielfalt und Garant der nachhaltigen Entwicklung, wie hervorgehoben in der Empfehlung der UNESCO zur Bewahrung traditioneller Kultur und Folklore von 1989,
 der Allgemeinen Erklärung der UNESCO zur kulturellen Vielfalt von 2001 und der
@@ -45,14 +45,12 @@ im Bewusstsein des allgemeinen Willens und des gemeinsamen Anliegens, das
 immaterielle Kulturerbe der Menschheit zu bewahren;
 in Anerkennung der Tatsache, dass Gemeinschaften, insbesondere autochthone
 Gemeinschaften, Gruppen und gegebenenfalls Individuen eine wichtige Rolle bei
-AS 2008 4801; BBl 2007 7251
+der Schaffung, bei der Bewahrung, bei der Pflege und bei der fortwährenden Neuerschaffung des immateriellen Kulturerbes spielen und auf diese Weise einen BeiAS 2008 4801; BBl 2007 7251
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 2008 4799
-3
+2
 SR 0.103.1
-4
+3
 SR 0.103.2
 
 1
@@ -61,9 +59,9 @@ SR 0.103.2
 
 Kunst. Kultur
 
-der Schaffung, bei der Bewahrung, bei der Pflege und bei der fortwährenden Neuerschaffung des immateriellen Kulturerbes spielen und auf diese Weise einen Beitrag zur Bereicherung der kulturellen Vielfalt und der menschlichen Kreativität
+trag zur Bereicherung der kulturellen Vielfalt und der menschlichen Kreativität
 leisten;
-eingedenk der grossen Wirkung der Aktivitäten der UNESCO zur Schaffung normativer Instrumente für den Schutz des Kulturerbes, insbesondere des Übereinkommens zum Schutz des Kultur- und Naturerbes der Welt von 19725;
+eingedenk der grossen Wirkung der Aktivitäten der UNESCO zur Schaffung normativer Instrumente für den Schutz des Kulturerbes, insbesondere des Übereinkommens zum Schutz des Kultur- und Naturerbes der Welt von 19724;
 weiterhin eingedenk der Tatsache, dass bis anhin kein verbindliches multilaterales
 Instrument zur Bewahrung des immateriellen Kulturerbes besteht;
 von der Erwägung geleitet, dass die bestehenden internationalen Übereinkünfte,
@@ -87,7 +85,7 @@ Ziele des Übereinkommens
 
 Die Ziele dieses Übereinkommens sind:
 
-5
+4
 
 2
 
@@ -836,11 +834,11 @@ Art. 40
 Registrierung
 
 Auf Ersuchen des Generaldirektors der UNESCO wird dieses Übereinkommen nach
-Artikel 102 der Charta der Vereinten Nationen6 beim Sekretariat der Organisation
+Artikel 102 der Charta der Vereinten Nationen5 beim Sekretariat der Organisation
 der Vereinten Nationen registriert.
 (Es folgen die Unterschriften)
 
-6
+5
 
 16
 
@@ -850,7 +848,7 @@ SR 0.120
 
 Bewahrung des immateriellen Kulturerbes. Übereink.
 
-Geltungsbereich am 6. Dezember 20167
+Geltungsbereich am 13. Februar 20186
 Vertragsstaaten
 
 Ratifikation
@@ -1045,11 +1043,10 @@ Dominikanische Republik
 2. Januar
 2007
 
-7
+6
 
-AS 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533 und 2017 37.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533, 2017 37 und
+2018 879. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -1100,6 +1097,7 @@ Kasachstan
 Katar
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien*
 Komoren
 Kongo (Brazzaville)
@@ -1174,6 +1172,8 @@ Kuba
 24. Oktober
 2007
 6. November 2006
+2. Januar
+2018
 19. März
 2008
 20. November 2013
@@ -1256,6 +1256,8 @@ Kuba
 2008
 6. Februar
 2007
+2. April
+2018
 19. Juni
 2008
 20. Februar
@@ -1295,6 +1297,7 @@ Madagaskar
 Malawi
 Malaysia*
 Mali
+Malta
 Marokko
 Marshallinseln
 Mauretanien
@@ -1351,6 +1354,8 @@ Paraguay
 2013
 3. Juni
 2005
+13. April
+2017
 6. Juli
 2006
 14. April
@@ -1410,6 +1415,8 @@ Paraguay
 2013
 20. April
 2006
+13. Juli
+2017
 6. Oktober
 2006
 14. Juli
@@ -1530,11 +1537,13 @@ St. Lucia
 St. Vincent und die Grenadinen
 Sudan
 Südsudan
+Suriname
 Swasiland
 Syrien*
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
@@ -1543,13 +1552,12 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
+Tuvalu
 Uganda
 Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vanuatu
-Venezuela
 
 23. September 2005
 18. August
@@ -1597,6 +1605,7 @@ Venezuela
 2008
 9. März
 2016
+5. September 2017
 30. Dezember 2012
 11. März
 2005
@@ -1605,6 +1614,8 @@ Venezuela
 18. Oktober
 2011
 10. Juni
+2016
+31. Oktober
 2016
 5. Februar
 2009
@@ -1621,6 +1632,8 @@ Venezuela
 27. März
 2006
 25. November 2011
+12. Mai
+2017
 13. Mai
 2009
 27. Mai
@@ -1631,9 +1644,6 @@ Venezuela
 2007
 29. Januar
 2008
-22. September 2010
-12. April
-2007
 
 20. April
 2006
@@ -1680,6 +1690,7 @@ Venezuela
 19. September 2008
 9. Juni
 2016
+5. Dezember 2017
 30. Januar
 2013
 20. April
@@ -1688,6 +1699,8 @@ Venezuela
 18. Januar
 2012
 10. September 2016
+31. Januar
+2017
 5. Mai
 2009
 26. April
@@ -1703,6 +1716,8 @@ Venezuela
 2006
 25. Februar
 2012
+12. August
+2017
 13. August
 2009
 27. August
@@ -1713,9 +1728,6 @@ Venezuela
 2007
 29. April
 2008
-22. Dezember 2010
-12. Juli
-2007
 
 20
 
@@ -1729,11 +1741,16 @@ Ratifikation
 
 Inkrafttreten
 
+Vanuatu
+Venezuela
 Vereinigte Arabische Emirate
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+22. September 2010
+12. April
+2007
 2. Mai
 2005
 20. September 2005
@@ -1741,14 +1758,16 @@ Zypern
 24. Februar
 2006
 
+22. Dezember 2010
+12. Juli
+2007
 20. April
+2006
 20. April
+2006
 20. April
+2006
 24. Mai
-
-2006
-2006
-2006
 2006
 
 * Vorbehalte und Erklärungen.
