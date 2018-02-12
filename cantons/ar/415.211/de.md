@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AR"
 number: "415.211"
-title: "Verordnung zum Stipendiengesetz vom 24. April 1988"
+title: "Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/7804/de"
+version: "2018-02-13"
+source: "https://www.lexfind.ch/tolv/244433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2136"
 format: "pdf"
 ---
@@ -12,47 +12,44 @@ format: "pdf"
 415.211
 
 Verordnung
-zum Stipendiengesetz vom 24. April 1988
-vom 24. Oktober 1988 (Stand 1. Oktober 2009)
+über Ausbildungsbeiträge
+(Stipendienverordnung)
+vom 13. Februar 2018 (Stand 13. Februar 2018)
 
-Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 14 Abs. 1 des Stipendiengesetzes vom 24. April 19881),
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 25 des Gesetzes über Ausbildungsbeiträge vom 20. März
+20171),
 verordnet:
 
-A. Allgemeine Bestimmungen
+1. Abschnitt: Beitragsberechtigung
 Art. 1
 
 (1.)
 
-Berechnung von Stipendien, Eigenleistungen und Leistungen
-Dritter
+Ausbildungen in der Schweiz
 
 1
 
-Dem Bewerber, seinem Ehegatten, seinen Eltern und anderen Personen,
-die gesetzlich verpflichtet sind, die Ausbildungskosten zu tragen oder sich
-daran zu beteiligen, wird eine den Verhältnissen entsprechende Leistung zugemutet.
+Ausbildungen privater und öffentlich-rechtlicher Anbieter sind beitragsberechtigt, wenn sie zu einem vom Bund, von der Schweizerischen Konferenz
+der kantonalen Erziehungsdirektorinnen und -direktoren oder von der
+Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und direktoren anerkannten Ausbildungsabschluss führen.
 2
 
-Bei Weiter- und Zweitausbildungen wird die finanzielle Leistungsfähigkeit
-der Eltern auch dann mitberücksichtigt, wenn der Bewerber das 25. Altersjahr erfüllt hat.
-3
-
-Befinden sich beide Ehegatten in Ausbildung, wird die Beitragsberechtigung für jeden Gatten getrennt festgestellt.
+Beitragsberechtigt sind zudem Ausbildungen, an die der Kanton Schulgeldbeiträge leistet. Das Departement Bildung und Kultur kann weitere Ausbildungen als beitragsberechtigt anerkennen.
 Art. 2
 
-Stipendienrechtlicher Wohnsitz
+Ausbildungen im Ausland
 
 1
 
-Als stipendienrechtlicher Wohnsitz gilt grundsätzlich der zivilrechtliche
-Wohnsitz der Eltern eines Bewerbers.
+Ausbildungen im Ausland sind beitragsberechtigt, wenn die gesuchstellende Person die Gleichwertigkeit mit entsprechenden Ausbildungen in der
+Schweiz nachweist. Die Gleichwertigkeit ist in der Regel durch die zuständige Anerkennungsstelle in der Schweiz bestätigen zu lassen.
 
 1)
 
-bGS 415.21
+Stipendiengesetz (bGS 415.21)
 * vgl. Änderungstabelle am Schluss des Erlasses
-289
+Lf. Nr. / Abl. 1354 / 2018, S. 215
 
 1
 
@@ -62,439 +59,679 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-Volljährige Bewerber begründen einen eigenen stipendienrechtlichen
-Wohnsitz im Kanton Appenzell A.Rh., wenn sie nach Abschluss einer ersten
-anerkannten Ausbildung während mindestens zwei Jahren im Kanton niedergelassen und auf Grund eigener, geregelter Erwerbstätigkeit finanziell
-unabhängig waren. Der stipendienrechtliche Wohnsitz Volljähriger im Kanton
-Appenzell A.Rh. erlischt, wenn sie vor Beginn der Ausbildung, für die Stipendien beansprucht werden, während mindestens zwei Jahren in einem anderen Kanton oder im Ausland niedergelassen waren.
-3
-
-Gleich behandelt wie Schweizer Bürger werden: *
-
-a) * Ausländer mit Niederlassungsbewilligung;
-b) * Ausländer aus Mitgliedstaaten der EU oder EFTA mit Aufenthaltsbewilligung und Ausländer aus anderen Staaten mit fünf Jahren Aufenthaltsbewilligung;
-c) * Flüchtlinge und Staatenlose, denen in der Schweiz Asyl gewährt worden ist.
-4
-
-…*
-
-5
-
-Aufenthalt vorwiegend zu Ausbildungszwecken begründet keinen stipendienrechtlichen Wohnsitz im Kanton.
+Die Gewährung von Ausbildungsbeiträgen setzt voraus, dass die gesuchstellende Person die Aufnahmebedingungen für eine entsprechende Ausbildung in der Schweiz erfüllt.
 Art. 3
 
-Sprachkurse im Ausland
+Erst- und Zweitausbildung
 
 1
 
-An sprachliche Weiterbildungskurse im Ausland werden in der Regel nur
-dann Ausbildungsbeiträge ausgerichtet, wenn sie an einer Tagesschule und
-während mindestens sechs Monaten besucht werden.
+Die Erstausbildung umfasst den Erwerb einer ersten berufsbefähigenden
+Ausbildung bis zum Abschluss auf der Tertiärstufe.
+2
 
-B. Verfahrensbestimmungen
+Mit einer Zweitausbildung beginnt, wer bereits eine berufsbefähigende
+Ausbildung erworben hat und eine neue Ausbildung aufnimmt, die nicht darauf aufbaut.
 Art. 4
+
+Stipendien nach dem 40. Lebensjahr
+
+1
+
+Für die Erstausbildung auf der Sekundarstufe II werden über die gesetzliche Alterslimite hinaus Stipendien gewährt, sofern damit vor der Vollendung
+des 50. Lebensjahrs begonnen wird.
+Art. 5
+
+Stipendien für die Zweitausbildung
+
+1
+
+Stipendien für die Zweitausbildung werden gewährt, wenn der erlernte
+Beruf infolge technologischen Wandels nicht mehr ausgeübt werden kann.
+Art. 6
+
+Ausbildungsunterbruch
+
+1
+
+Eine Ausbildung kann höchstens zwei Jahre unterbrochen werden. Wird
+sie innert Frist nicht wieder aufgenommen, gilt dies als Abbruch der Ausbildung.
+2
+
+Während des Ausbildungsunterbruchs werden keine Ausbildungsbeiträge
+ausgerichtet.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
+415.211
+
+2. Abschnitt: Finanzieller Bedarf
 
 (2.)
 
-Anmeldungen
+I. Grundlagen
+
+(I.)
+
+Art. 7
+
+Bedarfsnachweis
 
 1
 
-Gesuche um Ausrichtung von Stipendien und Ausbildungsdarlehen sind
-auf amtlichem Formular der kantonalen Fachstelle für Ausbildungs- und Studienbeiträge einzureichen. *
+Zur Bestimmung des finanziellen Bedarfs werden die finanziellen Verhältnisse der gesuchstellenden Person und ihrer Eltern erhoben.
 2
 
-Die Fachstelle für Ausbildungs- und Studienbeiträge kann weitere Unterlagen oder Auskünfte einholen. *
+Ist die gesuchstellende Person verheiratet oder lebt sie in eingetragener
+Partnerschaft, werden die finanziellen Verhältnisse des Partners mitberücksichtigt.
+3
 
+Ein finanzieller Bedarf ist ausgewiesen, wenn die zumutbaren Eigen- und
+Fremdleistungen nicht ausreichen, um die anerkannten Ausbildungs- und
+Lebenshaltungskosten zu decken.
+Art. 8
+
+Massgebende Verhältnisse
+
+1
+
+Soweit keine besondere Regelung besteht, sind die tatsächlichen Verhältnisse zu Beginn der Ausbildungsperiode massgebend, für die Ausbildungsbeiträge beantragt werden. Als Stichtag gilt der erste Tag des Kalendermonats.
 2
+
+Liegt keine rechtskräftige Steuerveranlagung nach schweizerischem Recht
+vor oder haben sich die tatsächlichen Verhältnisse erheblich geändert, werden Einkommen und Vermögen aufgrund der konkreten Umstände eingeschätzt.
+II. Ausbildungskosten
+Art. 9
+
+(II.)
+
+Begriff
+
+1
+
+Als Ausbildungskosten gelten Schul- und Studiengebühren, Prüfungsgebühren, Diplomgebühren, Auslagen für Schulmaterial, obligatorische Lehrmittel und dergleichen.
+2
+
+Die Ausbildungskosten umfassen ferner die Fahrkosten für die günstigste
+Verkehrsverbindung zwischen Wohn- und Ausbildungsort.
+
+3
+
+415.211
+Art. 10
 
 Ausserrhodische Gesetzessammlung
 
-Art. 5
+Pauschalen
+
+1
+
+Pro Jahr und Ausbildungsstufe sind als Ausbildungskosten pauschal anrechenbar:
+a)
+b)
+
+c)
+
+Brückenangebote
+Sekundarstufe II:
+1.
+Berufslehren
+2.
+Berufslehren mit begleitender Berufsmatura
+3.
+Teilzeitliche Schulangebote
+4.
+Vollschulische Angebote
+Tertiärstufe A
+
+Art. 11
+
+800 Franken
+500 Franken
+1'100 Franken
+1'000 Franken
+2'000 Franken
+4'400 Franken
+
+Tatsächliche Kosten
+
+1
+
+Auf der Tertiärstufe B sowie für Passerellen sind die tatsächlichen Ausbildungskosten anrechenbar, pro Jahr aber höchstens:
+a)
+b)
+
+Tertiärstufe B
+Passarellen
+
+Art. 12
+
+18'000 Franken
+5'000 Franken
+
+Fahrkosten
+
+1
+
+Als Fahrkosten für die günstigste Verkehrsverbindung werden maximal die
+Kosten für ein Generalabonnement zweiter Klasse der Schweizerischen
+Bundesbahnen anerkannt.
+2
+
+Die Fahrkosten werden zusätzlich zu den Kosten nach Art. 10 oder 11
+angerechnet.
+Art. 13
+1
+
+Ausland- und Austauschsemester
+
+Ausland- und Austauschsemester werden mit einer zusätzlichen Kostenpauschale von 150 Franken pro Monat berücksichtigt.
+
+4
+
+Ausserrhodische Gesetzessammlung
+
+III. Lebenshaltungskosten
+Art. 14
+
+415.211
+(III.)
+
+Grundsatz
+
+1
+
+Als Lebenshaltungskosten der gesuchstellenden Person werden alternativ
+anerkannt:
+a)
+b)
+c)
+
+die Kosten für den eigenen Haushalt;
+die Kosten für den Mehrpersonenhaushalt;
+die Kosten im elterlichen Haushalt.
+
+Art. 15
+1
+
+Eigener Haushalt
+
+Die Kosten für den eigenen Haushalt werden anerkannt, wenn:
+
+a)
+b)
+c)
+
+die gesuchstellende Person das 25. Altersjahr vollendet hat;
+die einfache Fahrt mit öffentlichen Verkehrsmitteln zwischen Elternhaus und Ausbildungsstätte mehr als eine Stunde beträgt;
+andere achtenswerte Gründe vorliegen, welche es der gesuchstellenden Person unzumutbar machen, bei den Eltern zu wohnen.
+
+2
+
+Für den eigenen Haushalt wird eine Kostenpauschale von 17'000 Franken
+pro Jahr angerechnet.
+3
+
+Als Lebenshaltungskosten werden ferner die vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämien der obligatorischen
+Krankenpflegeversicherung (inkl. Unfalldeckung) für den Kanton Appenzell
+Ausserrhoden berücksichtigt.
+Art. 16
+
+Mehrpersonenhaushalt
+
+1
+
+Die Kosten für einen Mehrpersonenhaushalt werden anerkannt, wenn die
+gesuchstellende Person mit ihrem ehelichen oder eingetragenen Partner
+oder mit eigenen Kindern in einem gemeinsamen Haushalt lebt.
+2
+
+Für die Kosten im Mehrpersonenhaushalt werden die Ausgaben nach Art.
+20 angerechnet.
+3
+
+Sind beide Partner in Ausbildung, werden die Ausgaben bei jedem Partner
+anteilmässig berücksichtigt.
+
+5
+
+415.211
+Art. 17
+
+Ausserrhodische Gesetzessammlung
+
+Im elterlichen Haushalt
+
+1
+
+Als Lebenshaltungskosten im elterlichen Haushalt werden die ungedeckten
+Ausgaben nach Art. 22 anerkannt, pro Jahr aber höchstens:
+a)
+b)
+
+wenn beide Eltern einen gemeinsamen Haushalt führen 6'000 Franken
+im Haushalt eines alleinstehenden Elternteils
+12'000 Franken
+
+2
+
+Als notwendige Mehrkosten können darüber hinaus im Jahr 600 Franken
+pro Wochentag für auswärtige Verpflegung angerechnet werden.
+IV. Finanzielle Verhältnisse der Eltern
+Art. 18
+
+(IV.)
+
+Massgebender Haushalt
+
+1
+
+Im elterlichen Haushalt werden die finanziellen Verhältnisse der Eltern,
+Stiefeltern und ihrer im gleichen Haushalt lebenden Kinder erfasst.
+Wirtschaftlich selbständige Kinder werden nicht berücksichtigt.
+2
+
+Leben die Eltern nicht im gleichen Haushalt, werden ihre finanziellen Verhältnisse getrennt erfasst.
+3
+
+Leistet ein Elternteil gerichtlich oder behördlich festgelegte Unterhaltsbeiträge für die gesuchstellende Person, wird in der Regel auf die Erhebung
+seiner Einkommens- und Vermögensverhältnisse verzichtet.
+Art. 19
+
+Finanzielle Mittel
+
+1
+
+Die finanziellen Mittel des elterlichen Haushalts bemessen sich nach der
+Veranlagung für die Staats- und Gemeindesteuern.
+2
+
+Zum Reineinkommen werden hinzugerechnet:
+
+a)
+b)
+c)
+
+d)
+e)
+6
+
+Unterhalts- und Verwaltungskosten für Liegenschaften, soweit sie 20
+Prozent des Liegenschaftenertrags übersteigen;
+Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge (2. Säule);
+Beiträge an die gebundene Vorsorge (Säule 3a); bei Personen ohne
+berufliche Vorsorge (2. Säule): soweit die Beiträge den Betrag von
+10'000 Franken pro Jahr übersteigen;
+Ergänzungsleistungen;
+11 Prozent des Reinvermögens.
+
+Ausserrhodische Gesetzessammlung
+
+3
 
 415.211
 
-Bewilligungsdauer
+Vom Reineinkommen werden abgezogen:
+
+a)
+b)
+c)
+
+Waisen- und Kinderrenten aus Sozialversicherungen;
+Unterhaltsbeiträge für minderjährige Kinder;
+die Einkünfte des Stiefelternteils, höchstens aber 20'000 Franken.
+
+Art. 20
+
+Anrechenbare Ausgaben
+a) Grundbedarf
 
 1
 
-Stipendien und Ausbildungsdarlehen werden grundsätzlich für ein Jahr bewilligt. Für weitere Ausbildungsjahre sind Erneuerungsanmeldungen einzureichen. Über Ausnahmeregelungen (z.B. dreisemestrige Ausbildungen,
-Lehrverhältnisse) entscheidet die Stipendienkommission.
-Art. 6
+Für den Grundbedarf einschliesslich Wohnkosten wird im elterlichen Haushalt eine Pauschale nach Haushaltsgrösse gemäss Anhang angerechnet.
+2
 
-Auszahlung der Ausbildungsbeiträge
+Zusätzlich werden berücksichtigt:
+
+a)
+
+b)
+
+die vom Eidgenössischen Departement des Innern festgelegten
+Durchschnittsprämien der obligatorischen Krankenpflegeversicherung (inkl. Unfalldeckung) für den Kanton Appenzell Ausserrhoden;
+ein Steueranteil gemäss Anhang.
+
+Art. 21
+
+b) Freibeträge
 
 1
 
-Stipendien und Ausbildungsdarlehen werden gegen Einreichung von Ausbildungsausweisen in halbjährlichen Raten ausbezahlt. Ausbildungsdarlehen
-können in voller Höhe jährlich ausbezahlt werden.
-Art. 7
+Für weitere Ausgaben werden pro Jahr ein pauschaler Freibetrag von
+12'800 Franken und ein Zuschlag von 3'000 Franken für jedes unterhaltsberechtigte Kind angerechnet.
+2
 
-Verfall von Ausbildungsbeiträgen
+Werden die finanziellen Verhältnisse der Eltern getrennt erfasst, sind der
+pauschale Freibetrag und die Zuschläge für unterhaltsberechtigte Kinder in
+beiden Haushalten voll anzurechnen. Halb- und Stiefgeschwister werden nur
+beim entsprechenden Elternteil berücksichtigt.
+Art. 22
+
+Ungedeckte Ausgaben
 
 1
 
-Bewilligte Ausbildungsbeiträge, die nicht während des Ausbildungsjahres,
-für das sie bestimmt sind, durch Vorlage der erforderlichen Unterlagen abgerufen werden, verfallen.
+Ergibt sich aus der Gegenüberstellung von finanziellen Mitteln und anrechenbaren Ausgaben ein Fehlbetrag, wird dieser durch die Zahl der im gleichen Haushalt lebenden Personen geteilt. Das Ergebnis wird im Rahmen
+von Art. 17 als Lebenshaltungskosten der gesuchstellenden Person berücksichtigt.
 
-C. Darlehen
-Art. 8
+7
+
+415.211
+Art. 23
+
+Ausserrhodische Gesetzessammlung
+
+Zumutbare Elternleistung
+
+1
+
+Ergibt sich aus der Gegenüberstellung von finanziellen Mitteln und anrechenbaren Ausgaben ein Überschuss, wird dieser durch die Zahl der in der
+nachobligatorischen Ausbildung stehenden und wirtschaftlich unselbständigen Kinder geteilt. Das Ergebnis entspricht der zumutbaren Elternleistung.
+2
+
+Die zumutbare Elternleistung wird unter den Voraussetzungen von Art. 13
+Abs. 2 des Stipendiengesetzes nur zur Hälfte angerechnet.
+V. Zumutbare Eigenleistung
+Art. 24
+
+(V.)
+
+Grundsatz
+
+1
+
+Die zumutbare Eigenleistung der gesuchstellenden Person bemisst sich
+nach den mutmasslichen Einkünften während der massgebenden Ausbildungsperiode und dem anrechenbaren Vermögen.
+2
+
+Die finanziellen Verhältnisse des ehelichen oder eingetragenen Partners
+werden sinngemäss nach denselben Regeln mitberücksichtigt, sofern der
+Partner sich nicht selbst in Ausbildung befindet.
+Art. 25
+
+Erwerbseinkommen
+
+1
+
+Erwerbseinkommen wird mit 75 Prozent des mutmasslichen Bruttobetrages
+angerechnet.
+2
+
+Bei Teilzeitausbildung kann ein hypothetisch erzielbares Erwerbseinkommen angerechnet werden, wenn es die gesuchstellende Person unterlässt,
+einer nach den Umständen zumutbaren Erwerbstätigkeit nachzugehen.
+3
+
+Als minimale Eigenleistung aus Erwerb wird der gesuchstellenden Person
+pro Jahr in jedem Fall angerechnet:
+a)
+b)
+
+Sekundarstufe II und Passerellen
+Hochschulen und höhere Berufsbildung
+
+Art. 26
+1
+
+Weitere Einkünfte
+
+Als weitere Einkünfte werden angerechnet:
+
+a)
+
+8
+
+600 Franken
+4'000 Franken
+
+zu 100 Prozent: Ersatzeinkommen, Taggelder, Renten zugunsten der
+gesuchstellenden Person und ihrer Kinder, Ergänzungsleistungen;
+
+Ausserrhodische Gesetzessammlung
+
+b)
+
+415.211
+
+zu 75 Prozent: Unterhaltsbeiträge zugunsten der gesuchstellenden
+Person und ihrer Kinder.
+
+Art. 27
+
+Abzüge
+
+1
+
+Von den angerechneten Einkünften werden die voraussichtlichen Unterhaltsbeiträge abgezogen, welche die gesuchstellende Person und ihr Partner während der massgebenden Ausbildungsperiode zu leisten haben.
+Art. 28
+
+Vermögen
+
+1
+
+Als zumutbare Eigenleistung werden 15 Prozent des Vermögens angerechnet, das folgende Freibeträge übersteigt:
+a)
+b)
+c)
+
+5'000 Franken für Alleinstehende;
+10'000 Franken für Verheiratete und eingetragene Partner;
+5'000 Franken für jedes unterstützungsberechtigte Kind der gesuchstellenden Person oder ihres Partners.
+
+3. Abschnitt: Ausbildungsbeiträge
+Art. 29
 
 (3.)
 
-Darlehensbedingungen
+Mindestbedarf
 
 1
 
-Ausbildungsdarlehen sind für die Empfänger zinsfrei bis zum ordentlichen
-Abschluss der Ausbildung, für die sie gewährt werden. Sie werden durch
-den Kanton zu Lasten der Fachstelle für Ausbildungs- und Studienbeiträge
-verzinst.
+Ausbildungsbeiträge werden gewährt, wenn die gesuchstellende Person
+einen finanziellen Bedarf von mindestens 500 Franken ausweist.
+Art. 30
+
+Beitragshöhe
+
+1
+
+Innerhalb des gesetzlichen Höchstrahmens entspricht die Höhe des Ausbildungsbeitrags dem ausgewiesenen und auf die nächsten hundert Franken
+auf- oder abgerundeten Bedarf.
+Art. 31
+
+Beitragsperiode
+
+1
+
+Ausbildungsbeiträge werden in der Regel für ein Ausbildungsjahr von zwölf
+Monaten gesprochen.
 2
 
-Nach Abschluss der Ausbildung sind die bis zu diesem Zeitpunkt aufgelaufenen Darlehensbeträge durch die Empfänger zum BVG-Mindestzinssatz zu
-verzinsen. Die Zinsen sind alljährlich zu entrichten.
-3
+Die Beitragsperiode beginnt mit dem Kalendermonat, in dem die Ausbildung aufgenommen wird. Sie dauert bis zum Ende des Kalendermonats,
+nach dem ein neues Ausbildungsjahr beginnt.
 
-Die Darlehensrückzahlung hat ab dem sechsten Kalenderjahr nach Abschluss der Ausbildung mit jährlichen Raten von mindestens 20% des Darlehensbetrages zu beginnen und muss auf Ende des zehnten Kalenderjahres
-nach Abschluss der Ausbildung abgeschlossen sein.
-Art. 9
-
-Verfahren
-
-1
-
-Der Darlehensnehmer und – im Falle von minderjährigen Bewerbern – sein
-gesetzlicher Vertreter hat sich vor Auszahlung des ersten Darlehensbetrages mit den Darlehensbedingungen schriftlich einverstanden zu erklären.
-3
+9
 
 415.211
 
 Ausserrhodische Gesetzessammlung
 
-2
-
-Der Darlehensnehmer ist verpflichtet, der Fachstelle für Ausbildungs- und
-Studienbeiträge schriftlich mitzuteilen, *
-a) * den Abschluss der Ausbildung oder die allfällige Änderung oder Aufgabe der Ausbildung,
-b) * alle Adressänderungen bis zur vollständigen Rückzahlung der Darlehen und der aufgelaufenen Zinsen.
 3
 
-Die Stipendienkommission setzt den massgebenden Zeitpunkt des Abschlusses der Ausbildung fest.
-4
+Bei abweichender Ausbildungsperiode wird die Beitragsperiode entsprechend angepasst.
+Art. 32
 
-Wird der ganze Darlehensbetrag innerhalb eines Jahres nach Abschluss
-der Ausbildung zurückbezahlt, so wird auf die Berechnung des Zinses verzichtet.
-5
+Härtefälle
 
-In Härtefällen kann die Stipendienkommission auf schriftliches Gesuch hin
-die Rückzahlungs- und Verzinsungsbedingungen zugunsten des Darlehensempfängers abändern.
-6
+1
 
-Bei Tod oder Erwerbsunfähigkeit des Darlehensempfängers oder aus anderen wichtigen Gründen kann die Stipendienkommission auf die Rückerstattung und Verzinsung von Darlehen ganz oder teilweise verzichten oder
-die Darlehen nachträglich in Stipendien umwandeln.
+In Härtefällen können auf begründetes Gesuch hin Darlehen in Abweichung von der Berechnung des finanziellen Bedarfs ausgerichtet werden.
+Art. 33
 
-D. Fachstelle für Ausbildungs- und Studienbeiträge
-Art. 10
+Stipendien
+
+1
+
+Stipendien werden in der Regel semesterweise gegen Vorlage einer Ausbildungsbestätigung ausbezahlt.
+2
+
+Nicht abgerufene Stipendien verfallen mit Ablauf der Beitragsperiode.
+
+Art. 34
+
+Darlehen
+
+1
+
+Darlehen werden auf Abruf ausbezahlt. Der Abruf von Teilbeträgen ist
+möglich.
+2
+
+Nicht abgerufene Darlehen verfallen bei Ausbildungsende.
+
+Art. 35
+
+Abzahlungspläne
+
+1
+
+Die Abteilung Ausbildungs- und Studienbeiträge kann für ausstehende Darlehen und Zinsen jederzeit Abzahlungspläne vorschlagen.
+2
+
+Abzahlungspläne werden mit der gegenseitigen Unterzeichnung verbindlich.
+Art. 36
+
+Verzinsung
+
+1
+
+Die Zinspflicht für ausstehende Darlehen beginnt nach Ablauf der zinsfreien Frist mit dem ersten Tag des darauffolgenden Monats.
+2
+
+Der Zinssatz entspricht dem aktuellen Mindestzinssatz in der beruflichen
+Vorsorge. Er beträgt höchstens aber 5 Prozent.
+3
+
+Der Zins wird jährlich fällig und in Rechnung gestellt.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+415.211
+
+4. Abschnitt: Verfahren
+Art. 37
 
 (4.)
 
-Aufgaben
+Gesuchseingabe
 
 1
 
-Die Fachstelle für Ausbildungs- und Studienbeiträge hat insbesondere folgende Aufgaben: *
-a) * Beratung von Stipendien- und Darlehensbewerbern oder ihrer gesetzlichen Vertreter,
-b)
-Vorbereitung der Geschäfte der Stipendienkommission,
-c)
-Beratung der Stipendienkommission und Protokollführung,
-d)
-Ausfertigung der Entscheide der Stipendienkommission,
-e)
-Ausstellung der Zahlungsaufträge zuhanden der Landesbuchhaltung,
-f)
-Erstellung der Abrechnung gegenüber dem Bund.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
-E. Schluss- und Übergangsbestimmungen
-Art. 11
-
-415.211
-(5.)
-
-Anpassung an übergeordnetes Recht
-
-1
-
-Der Regierungsrat ist ermächtigt, die Bestimmungen über den stipendienrechtlichen Wohnsitz (Art. 2) abweichenden Vorschriften des Bundes oder
-interkantonaler Vereinbarungen anzupassen.
-Art. 12
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt mit ihrer Annahme durch den Kantonsrat1) in Kraft.
-
+Gesuche um Ausbildungsbeiträge sind mit dem amtlichen Formular und
+den erforderlichen Unterlagen spätestens drei Monate nach Beginn der
+massgebenden Ausbildungsperiode der Abteilung Ausbildungs- und Studienbeiträge einzureichen.
 2
 
-Gleichzeitig wird die Verordnung vom 21. Februar 1966 zum Stipendiengesetz vom 25. April 19652) aufgehoben.
+Das Gesuch ist in der Regel für jedes Ausbildungsjahr zu erneuern.
 
-1)
-2)
+3
 
-24. Oktober 1988
-bGS 415.211 (aGS III/438)
+Auf verspätete oder unvollständige Gesuche wird nicht eingetreten.
 
-5
+Art. 38
+
+Beitragsverfügung
+
+1
+
+Über die Gewährung von Ausbildungsbeiträgen entscheidet das Amt für
+Mittel- und Hochschulen und Berufsbildung. Das Departement Bildung und
+Kultur kann die Befugnis ganz oder teilweise an die Abteilung Ausbildungsund Studienbeiträge delegieren.
+2
+
+Gegen die Beitragsverfügung steht der Rekurs an das Departement Bildung und Kultur offen.
+Art. 39
+
+Zahlungsverbindung
+
+1
+
+Die Auszahlung von Ausbildungsbeiträgen erfolgt auf ein Bank- oder Postkonto in der Schweiz.
+Art. 40
+
+Meldepflicht
+
+1
+
+Wesentliche Veränderungen der nach Gesetz und Verordnung massgebenden Verhältnisse sind unaufgefordert und mit den erforderlichen Unterlagen umgehend der Abteilung Ausbildungs- und Studienbeiträge zu melden.
+2
+
+Meldepflichtig sind insbesondere:
+
+a)
+b)
+c)
+d)
+
+Adressänderungen;
+Änderungen in den Einkommens- und Vermögensverhältnissen;
+Ausbildungsänderungen;
+Beendigung, Abbruch oder Unterbruch der Ausbildung.
+
+11
 
 415.211
+Art. 41
+1
 
 Ausserrhodische Gesetzessammlung
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-29.03.2004
+Übergangsbestimmung
 
-Inkrafttreten
-01.04.2004
+Diese Verordnung ist auf alle Gesuche anwendbar, die nach dem Inkrafttreten des Stipendiengesetzes eingereicht werden.
 
-Element
-Art. 2 Abs. 3
+12
 
-29.03.2004
-
-01.04.2004
-
-Art. 2 Abs. 3, a) eingefügt
-
-29.03.2004
-
-01.04.2004
-
-Art. 2 Abs. 3, b) eingefügt
-
-29.03.2004
-
-01.04.2004
-
-Art. 2 Abs. 3, c) eingefügt
-
-29.03.2004
-
-01.04.2004
-
-Art. 2 Abs. 4
-
-aufgehoben
-
-29.03.2004
-
-01.04.2004
-
-Art. 4 Abs. 1
-
-geändert
-
-29.03.2004
-
-01.04.2004
-
-Art. 4 Abs. 2
-
-geändert
-
-29.03.2004
-
-01.04.2004
-
-Art. 9 Abs. 2
-
-geändert
-
-29.03.2004
-
-01.04.2004
-
-Art. 9 Abs. 2, a) geändert
-
-29.03.2004
-
-01.04.2004
-
-Art. 9 Abs. 2, b) geändert
-
-29.03.2004
-
-01.04.2004
-
-Art. 10 Abs. 1
-
-geändert
-
-29.03.2004
-
-01.04.2004
-
-Art. 10 Abs. 1,
-a)
-
-geändert
-
-6
-
-Änderung
-geändert
-
-Lf. Nr. / Abl.
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-
-Ausserrhodische Gesetzessammlung
+Anhang
 
 415.211
 
-Änderungstabelle - Nach Artikel
-Element
-Art. 2 Abs. 3
+Anhang: Pauschalen im Grundbedarf
+A. Pauschale nach Haushaltsgrösse, pro Jahr
+1-Personen-Haushalt
+2-Personen-Haushalt
+3-Personen-Haushalt
+4-Personen-Haushalt
+Zuschlag je weitere Person
 
-Beschluss
-29.03.2004
+27'000 Franken
+38'000 Franken
+43'000 Franken
+47'000 Franken
+4'000 Franken
 
-Inkrafttreten
-01.04.2004
+B. Anrechenbare Steueranteile
+Der anrechenbare Steueranteil bemisst sich in Prozenten des in der
+Steuerveranlagung für die Staats- und Gemeindesteuern ausgewiesenen Reineinkommens.
+Reineinkommen bis 60'000 Franken
+Reineinkommen bis 90'000 Franken
+Reineinkommen über 90'000 Franken
 
-Änderung
-geändert
+5 Prozent
+8 Prozent
+9 Prozent
 
-Art. 2 Abs. 3, a) 29.03.2004
-
-01.04.2004
-
-eingefügt
-
-Art. 2 Abs. 3, b) 29.03.2004
-
-01.04.2004
-
-eingefügt
-
-Art. 2 Abs. 3, c) 29.03.2004
-
-01.04.2004
-
-eingefügt
-
-Art. 2 Abs. 4
-
-29.03.2004
-
-01.04.2004
-
-aufgehoben
-
-Art. 4 Abs. 1
-
-29.03.2004
-
-01.04.2004
-
-geändert
-
-Art. 4 Abs. 2
-
-29.03.2004
-
-01.04.2004
-
-geändert
-
-Art. 9 Abs. 2
-
-29.03.2004
-
-01.04.2004
-
-geändert
-
-Art. 9 Abs. 2, a) 29.03.2004
-
-01.04.2004
-
-geändert
-
-Art. 9 Abs. 2, b) 29.03.2004
-
-01.04.2004
-
-geändert
-
-Art. 10 Abs. 1
-
-29.03.2004
-
-01.04.2004
-
-geändert
-
-Art. 10 Abs. 1,
-a)
-
-29.03.2004
-
-01.04.2004
-
-geändert
-
-Lf. Nr. / Abl.
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-863 / 2004, S.
-251
-
-7
+1
