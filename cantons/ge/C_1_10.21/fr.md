@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2017-06-21"
-source: "https://www.lexfind.ch/tolv/174883/fr"
+version: "2018-02-14"
+source: "https://www.lexfind.ch/tolv/174885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -288,7 +288,16 @@ c) si nécessaire, une évaluation psychologique complémentaire de l'élève.
 5 Il ne peut être dérogé à l'accomplissement de la première année primaire lorsqu'elle correspond à la classe d'âge de l'élève.
 Art. 22(23) Dispense d’âge
 Des dispenses d’âge sont accordées, conformément au règlement relatif aux dispenses d’âge, du 21 décembre 2011.
-Art. 23(21) Elèves domiciliés hors du canton
+Art. 23(36) Elèves domiciliés hors canton
+1 Sont admis dans l'enseignement primaire public genevois :
+a) les élèves domiciliés en France voisine et déjà scolarisés dans l’enseignement public genevois, pour autant que l'un de leurs parents au moins soit assujetti à Genève à l'impôt
+sur le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton;
+b) les frères et sœurs ainsi que les demi-frères et les demi-sœurs des enfants scolarisés au sein d'établissements scolaires publics genevois.
+2 Les enfants domiciliés hors canton peuvent être scolarisés très exceptionnellement à Genève, selon les termes fixés par la convention intercantonale réglant la fréquentation d'une
+école située dans un autre canton que celui de domicile.
+3 La demande d’admission au sens de l’alinéa 1 doit être déposée auprès de la direction générale de l’enseignement obligatoire dans le délai fixé chaque année par le département et
+publié sur le site Internet de ce dernier.
+Art. 23A(36) Elèves admis à l'enseignement primaire – Années scolaires 2017-2018 et 2018-2019
 1 Peuvent être admis dans l’enseignement primaire public genevois dans la limite des places disponibles et pour autant qu'ils aient déposé leur demande d'admission dans le délai fixé
 par le département :(32)
 a) les élèves genevois domiciliés hors canton; (32)
@@ -347,6 +356,7 @@ Art. 28 Absences de courte durée
 1 En principe, aucun élève n’est autorisé à s’absenter de l’école ou à quitter sa classe avant l’heure réglementaire. Des dérogations sont admises pour des traitements médicaux ou des
 mesures de soutien.
 2 Sauf en cas de force majeure, notamment par suite d’accident ou de maladie, aucun enfant ne peut sortir ou être envoyé hors du périmètre de l’école pendant l’horaire scolaire.
+
 Art. 29 Arrivées tardives
 1 Les élèves sont tenus de se présenter à l’école aux heures fixées à l’horaire.
 2 Des arrivées tardives répétées et non motivées ou dont le motif n’est pas reconnu valable peuvent faire l'objet d'interventions pédagogiques et/ou d'une sanction. (32)
@@ -354,7 +364,6 @@ Art. 29 Arrivées tardives
 Art. 32 Dispenses de certaines leçons
 1 Pour des motifs reconnus valables, la direction d’établissement peut accorder des dispenses de certaines leçons. (21)
 2 Le département peut exiger des attestations médicales et, le cas échéant, le service de santé de l'enfance et de la jeunesse (25) peut ordonner des examens complémentaires.
-
 Art. 32A(32) Infractions aux dispositions sur la scolarité obligatoire
 En cas d'infraction aux dispositions de la présente section, un rapport d'infraction peut être adressé par la direction de l'établissement à la direction générale de l’enseignement
 obligatoire, compétente pour prononcer les amendes selon l'article 39 de la loi sur l'instruction publique, du 17 septembre 2015.
@@ -431,6 +440,7 @@ assorti d'un encadrement adéquat.
 2 Toute sanction est assortie d'un travail scolaire à effectuer par l'élève, selon les cas à l'école ou à domicile sous la responsabilité de ses parents. (32)
 3 Toute sanction peut au besoin être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève avec l'accord des parents. Les services de l’office de l'enfance et
 de la jeunesse, l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet. (32)
+
 4 Les parents sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève. (32)
 Art. 38C(18) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction de l'établissement scolaire, à compter du jour où elle apprend les
@@ -439,7 +449,6 @@ faits, dans l'attente du prononcé d'une sanction disciplinaire.
 3 Elle est assortie :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou, le cas échéant, au sein de l'établissement scolaire;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique avec l'accord des parents. (32)
-
 4 La direction de l'établissement scolaire peut demander la contribution des services de l’office de l'enfance et de la jeunesse (25), de l'office médico‑pédagogique ou d'autres
 institutions.
 
@@ -522,6 +531,7 @@ Bilan certificatif annuel
 12 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les appréciations dans les autres disciplines, et les résultats aux épreuves
 cantonales.
 13 La moyenne annuelle de l'élève dans les disciplines notées est obtenue par la moyenne des 3 trimestres, arrondie au dixième.
+
 14 Il n'y a pas de moyenne générale.
 15 Le bilan certificatif annuel dans les disciplines faisant l'objet d'appréciations est établi sur la base des travaux de l'élève.
 Art. 43(32) Epreuves cantonales
@@ -529,7 +539,6 @@ Des épreuves cantonales sont organisées par le département à la fin de la 4 
 concernées par les épreuves cantonales.
 
 Section 3(10) Apprentissages dans la vie scolaire
-
 Art. 44(21) Modalités d'évaluation
 Au cycle élémentaire, dès le 2 e trimestre de la 1 re année primaire, et au cycle moyen, l'évaluation des apprentissages dans la vie scolaire fait l'objet d'appréciations exprimées selon
 les termes de l'article 41, alinéa 3. Elle repose sur les composantes suivantes :
@@ -602,6 +611,7 @@ e) si nécessaire, une évaluation pédagogique complémentaire de l'élève con
 3 Le redoublement d'un élève à la fin du degré primaire est exclu si celui-ci satisfait aux conditions de promotion ou de promotion par tolérance, conformément à l'article 51, alinéas 1 et
 2, du présent règlement, ou s'il répond aux conditions d'admission au cycle d'orientation, conformément au règlement du cycle d'orientation, du 9 juin 2010.(32)
 4 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement. (27)
+
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (production orale et écrite, lecture et compréhension orale), français II
 (grammaire, vocabulaire, conjugaison, orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont il remplit les conditions définies par
@@ -610,7 +620,6 @@ le règlement du cycle d'orientation, du 9 juin 2010.(21)
 parents, d'un redoublement ou non de la 8e année primaire. Si la décision ne donne pas lieu à un redoublement, l'orientation de l'élève est faite de cas en cas en concertation avec le
 cycle d'orientation et les écoles pré-professionnelles.(32)
 3 L'orientation de l'élève, admis ou admis par dérogation au cycle d'orientation, est de la responsabilité de ce dernier.
-
 Art. 54(32) Admission au cycle d'orientation
 Pour le surplus, l'admission au cycle d'orientation de l'enseignement secondaire est déterminée par le règlement du cycle d'orientation, du 9 juin 2010.
 Art. 55(10) Livret de scolarité obligatoire (21)
@@ -676,6 +685,7 @@ Art. 70(32) Prescriptions sanitaires
 1 En cas de doute sur la santé d'un élève, la direction de l'établissement se réfère aux prescriptions sanitaires indispensables édictées par le service de santé de l'enfance et de la
 jeunesse.
 2 En cas de maladies transmissibles, la direction de l'établissement se réfère également aux modalités d’information, de durée de renvoi et de retour en classe de l’enfant mises en
+
 place par le service de santé de l'enfance et de la jeunesse.
 3 En cas d’accident ou de malaise, la direction de l’établissement se réfère aux mesures à prendre préconisées par le service de santé de l'enfance et de la jeunesse.
 Art. 71(32) Service dentaire scolaire – Mesures préventives, dépistage
@@ -683,7 +693,6 @@ Le corps enseignant collabore dans le domaine de la santé bucco-dentaire des mi
 élèves, tels les cours théoriques et pratiques, contrôles et dépistages périodiques.
 
 Chapitre IX(18) Rôle et charges des communes
-
 Art. 72(10) Rôle et charges
 Dans le cadre de l’enseignement primaire, les autorités communales ont les compétences et charges suivantes :
 Application des lois et règlements
@@ -730,11 +739,15 @@ représentatives du personnel, les associations de parents et l'Association des 
 directement.(18)
 2 Au niveau de l'établissement scolaire, le directeur établit et précise les délégations de responsabilité ainsi que les directives complémentaires nécessaires en liaison avec le corps
 enseignant ou ses représentants. (32)
-Art. 74(30)
-Art. 75(26) Clause abrogatoire
+Art. 74(36) Clause abrogatoire
 Sont abrogés :
 a) le règlement de l’enseignement primaire, du 12 juin 1974;
 b) le règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l’enseignement primaire, du 9 février 1983.
+Art. 75(36) Disposition transitoire
+Modification du 7 février 2018
+
+Les enfants domiciliés hors canton et scolarisés dans l'enseignement primaire public genevois pendant l'année scolaire 2018-2019 peuvent poursuivre leur scolarisation au sein de
+celui-ci, pour autant qu'ils remplissent, sans interruption, les conditions prévues à l'article 23A.
 
 RSG
 
@@ -839,6 +852,8 @@ a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 33. n.t. : 13
 34. a. : 10/3 (d. : 10/4-5 >> 10/3-4)
 35. n.t. : 12B
+36. n. : (d. : 23 >> 23A) 23, ( d. : 75 >> 74) 75;
+n.t. : 23A (note)
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
@@ -851,3 +866,4 @@ a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 27.07.2016 29.08.2016
 26.04.2017 03.05.2017
 14.06.2017 21.06.2017
+07.02.2018 14.02.2018
