@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2017-01-18"
-source: "https://www.lexfind.ch/tolv/179818/fr"
+version: "2018-02-14"
+source: "https://www.lexfind.ch/tolv/179820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -219,7 +219,17 @@ d) regroupement 3 et section LS : 24 élèves;
 e) classes sport-art-études : 20 élèves. (6)
 
 Chapitre VII Admission et inscription
-Art. 25 Elèves admis au cycle d’orientation
+Art. 25(11) Elèves admis au cycle d’orientation
+1 Sont admis au cycle d'orientation public genevois :
+a) les élèves domiciliés dans le canton;
+b) les élèves domiciliés en France voisine et déjà scolarisés dans l’enseignement public genevois, pour autant que l'un de leurs parents au moins soit assujetti à Genève à l'impôt
+sur le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton;
+c) les frères et sœurs ainsi que les demi-frères et les demi-sœurs des enfants scolarisés au sein d'établissements scolaires publics genevois.
+2 L'admission des élèves domiciliés dans le canton mais qui ne sont pas issus d'une école publique genevoise doit être demandée auprès de la direction générale qui statue.
+3 Pour les élèves visés à l’alinéa 1, lettres b et c, la demande d'admission doit être déposée auprès de la direction générale dans le délai fixé chaque année par le département et
+publié sur le site Internet de ce dernier.
+4 Les inscriptions des élèves sont effectuées par les directions des établissements.
+Art. 25A(11) Elèves admis au cycle d’orientation – Année scolaire 2017-2018
 1 Sont admis au cycle d'orientation :
 a) les élèves domiciliés dans le canton;
 b) les élèves genevois domiciliés hors canton; (8)
@@ -229,7 +239,17 @@ dans le canton.
 3 Pour les élèves visés à l’alinéa 1, lettres b et c, la demande d'admission doit être déposée auprès de la direction générale dans le délai fixé chaque année par le département et
 publié sur le site Internet de ce dernier.(8)
 4 Les inscriptions des élèves sont effectuées par les directions des établissements. (8)
-Art. 25A(8) Lieu de scolarisation
+Art. 25B(11) Elèves admis au cycle d’orientation – Année scolaire 2018-2019
+1 Sont admis au cycle d'orientation les élèves domiciliés dans le canton.
+2 Peuvent être admis au cycle d'orientation, dans la limite des places disponibles et pour autant qu'ils aient déposé leur demande d'admission dans le délai fixé par le département :
+a) les élèves genevois domiciliés hors canton;
+b) les élèves habitant en France voisine dont l'un des parents au moins est assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée qu'il exerce de manière permanente
+dans le canton.
+3 La demande d’admission au sens de l’alinéa 2 doit être déposée auprès de la direction générale, dans le délai fixé chaque année par le département et publié sur le site Internet de ce
+dernier.
+4 L'admission des élèves domiciliés dans le canton mais qui ne sont pas issus d'une école publique genevoise doit être demandée auprès de la direction générale, qui statue.
+5 Les inscriptions des élèves sont effectuées par les directions des établissements.
+Art. 26(11) Lieu de scolarisation
 1 Sous réserve des alinéas 2 à 7, les élèves sont scolarisés dans l'établissement correspondant au secteur de recrutement, défini par la direction générale, du lieu de domicile ou, à
 défaut, du lieu de résidence des parents.
 2 Les élèves dont les parents ne partagent pas le même lieu de domicile ou de résidence sont scolarisés à leur lieu de domicile ou de résidence principal.
@@ -238,12 +258,12 @@ dans une autre école. Cette décision n’est pas sujette à recours.
 4 La direction de l’établissement peut placer un élève dans une autre classe, en cours d'année ou pour l'année scolaire suivante, après avoir entendu les parents concernés, lorsque le
 bon déroulement de la scolarité de l’élève et/ou le bon fonctionnement de la classe le commande.
 5 La direction de l’établissement peut placer un élève dans un autre établissement, en cours d'année ou pour l'année scolaire suivante, après avoir entendu les parents concernés,
+
 lorsque le bon déroulement de la scolarité de l’élève et/ou le bon fonctionnement de l'établissement le commande.
 6 Pour les élèves qui fréquentent un dispositif spécifique, tel que les classes et institutions de l'enseignement spécialisé ou les classes sport-art-études, notamment, des exceptions au
 lieu de scolarisation peuvent être prévues par la direction générale. Cette décision n’est pas sujette à recours.
 7 Enfin, la direction de l’établissement peut, à titre exceptionnel, accorder des dérogations, notamment en cas de changement de domicile, de manière à permettre à l'élève de terminer
 l'année scolaire dans la classe où il l'a commencée.
-Art. 26(8)
 Art. 27 Assurances
 Les enfants domiciliés dans le canton et qui fréquentent le cycle d'orientation doivent être assurés pour les soins en cas de maladie auprès d'un assureur autorisé par l'Office fédéral
 des assurances sociales à pratiquer l'assurance-maladie sociale conformément à la loi fédérale sur l'assurance-maladie, du 18 mars 1994.
@@ -257,7 +277,6 @@ Art. 29 Admission en 9 e
 3 Les normes d'accès aux 3 regroupements sont les suivantes :
 a) accèdent au regroupement 1 les élèves qui ont obtenu une note égale ou supérieure à 3,0 dans chacune des disciplines de passage;
 b) accèdent au regroupement 2 les élèves qui ont obtenu un total minimal de 11,5 avec chacune des 3 notes de passage égale ou supérieure à 3,5;
-
 c) accèdent au regroupement 3 les élèves qui ont obtenu un total minimal de 14,0 avec chacune des 3 notes de passage égale ou supérieure à 4,0.
 Art. 30 Admissions particulières
 1 L'admission au cycle d'orientation des élèves qui n'ont pas obtenu au moins la note de 3,0 dans l'une des 3 disciplines de passage à l'issue de l'enseignement primaire est examinée
@@ -321,6 +340,7 @@ Art. 37 Notes périodiques
 1 Toutes les disciplines enseignées font l'objet d'une évaluation chiffrée, à l'exception de certaines disciplines du domaine de la formation générale. (8)
 2 A la fin de chaque période, une moyenne des notes est établie pour chaque discipline sur la base de l'ensemble des divers travaux effectués.
 3 Les moyennes annuelles sont établies sur la base des moyennes périodiques.
+
 4 Les moyennes périodiques ou annuelles sont arrondies au dixième. Tout degré de précision supérieur n'est pas autorisé.
 5 Lors d'un transfert dans un autre regroupement ou dans une autre section en cours d'année, les notes antérieures ne sont pas maintenues.
 Art. 38(8) Travaux écrits
@@ -338,7 +358,6 @@ Art. 40 Epreuves communes
 classe à un moment donné, par rapport aux objectifs d'apprentissage et aux attentes définies dans le plan d'études romand et ses spécificités cantonales et par rapport aux autres
 élèves du canton.(8)
 2 L'évaluation commune prend la forme des épreuves communes qui portent notamment sur les disciplines principales.
-
 3 Les épreuves communes sont élaborées par des commissions de travail auxquelles participent des enseignants, sous la responsabilité de la direction générale. (8)
 4 Elles sont passées par l'ensemble des élèves des classes régulières d'une année. Le calendrier et le champ des épreuves communes sont communiqués préalablement aux élèves
 et à leurs parents.(8)
@@ -408,6 +427,7 @@ tutorat scolaire et études surveillées.
 4 Il est attendu que les élèves bénéficiant de ces dispositifs complémentaires manifestent un engagement particulier.
 Art. 47 Passerelles
 1 Les passerelles doivent permettre aux élèves qui en montrent les capacités et qui sont prêts à fournir les efforts nécessaires de préparer et/ou d'accompagner leur changement
+
 d'orientation.
 2 Elles facilitent les transferts en cours ou en fin d'année et soutiennent l'élève dans son nouveau regroupement ou sa nouvelle section.
 3 Les passerelles visent prioritairement la mise à niveau dans les disciplines dont les niveaux d'attente varient d'un regroupement ou d'une section à l'autre ou dans celles qui
@@ -426,7 +446,6 @@ niveau d'attentes immédiatement supérieur dans l'une de ces disciplines peuven
 l'engagement de l'élève.
 Art. 49 Elèves en grandes difficultés scolaires de regroupement 1 et des classes de CT
 1 La prise en charge des élèves en grandes difficultés scolaires concerne l’ensemble de la communauté scolaire. Elle doit être envisagée d’abord du point de vue pédagogique.
-
 2 Les enseignants d’une classe accueillant des élèves en grandes difficultés scolaires bénéficient de temps de concertation pour mettre en place objectifs et modalités de prise en
 charge et discuter des difficultés rencontrées. Ils peuvent suivre des formations spécifiques pour l’enseignement à ce type d’élèves. Lorsque c’est nécessaire, ils bénéficient de
 l’accompagnement régulier par le psychologue de l’établissement qui peut être invité à participer aux séances de concertation.(8)
@@ -517,7 +536,6 @@ de l’école qui le connaissent.
 Art. 57 Certificat
 1 Le certificat est décerné par la direction, sur proposition du conseil de classe, à l’élève qui remplit simultanément les 3 critères suivants :
 a) une moyenne générale de travail au moins égale à 5,0; (5)
-
 b) une moyenne annuelle au moins égale à 4,0 dans chaque discipline;
 c) un comportement satisfaisant.
 2 La direction, en particulier sur proposition du conseil de classe, peut accorder un certificat par dérogation, si des circonstances ou si les efforts particuliers fournis par l'élève méritent
@@ -580,6 +598,7 @@ directive « congés spéciaux » publiée par le département.
 5 Sont notamment considérés comme des motifs valables :
 a) la maladie ou l'accident de l'élève;
 b) une obligation familiale (décès, mariage, maladie ou accident d'un membre de la famille);
+
 c) une convocation officielle;
 d) un stage professionnel.
 6 En principe, un certificat médical est exigé :
@@ -599,7 +618,6 @@ Art. 65B(8) Absences aux leçons d’éducation physique
 de la part de son enseignant d'éducation physique, se présenter au cours, et ce même s’il est au bénéfice d’un certificat médical.
 2 Lorsqu’une absence au cours d’éducation physique dure plus de 2 semaines, l’élève présente sans délai à son maître d’éducation physique un certificat médical qui précise si
 l'incapacité est totale ou partielle et le cas échéant les exercices adaptés à son état.
-
 3 Un certificat médical portant la mention « durée indéterminée » ou « jusqu'à nouvel avis » est valable au maximum pendant 1 mois. Le cas échéant, l'élève concerné doit présenter
 personnellement un nouveau certificat médical à son maître d'éducation physique.
 Art. 66(8) Demandes de congé
@@ -660,6 +678,7 @@ commission des faits ou la prise de connaissance de ceux-ci par la direction du 
 4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du conseil et de remboursement de leurs frais sont fixées par un arrêté du
 Conseil d'Etat.
 Art. 75(1) Suspension provisoire
+
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction du collège, à compter du jour où elle apprend les faits, dans l'attente
 du prononcé d'une sanction disciplinaire.
 2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
@@ -679,7 +698,6 @@ Art. 76(1) Recours hiérarchique
 a) d'une orientation scolaire;
 b) d'une promotion à l'année de scolarité suivante; (8)
 c) de l'obtention du certificat.
-
 6 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 77(1) Recours à la chambre administrative de la Cour de justice (2)
 1 Les décisions de la direction générale et celles du conseil de discipline peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice. (5)
@@ -693,6 +711,10 @@ Art. 79(1) Dispositions transitoires
 1 Pendant l'année scolaire 2010-2011, le présent règlement ne s'applique qu'aux conditions d'admission en première année du cycle d'orientation pour l'année 2011-2012.
 2 Pendant l'année scolaire 2011-2012, les élèves des 10 e et 11e années sont encore soumis aux dispositions du règlement du cycle d'orientation 2001, du 10 octobre 2001.
 3 Pendant l'année scolaire 2012-2013, les élèves de 11 e année sont encore soumis aux dispositions du règlement du cycle d'orientation 2001, du 10 octobre 2001.
+Modification du 7 février 2018
+
+4 Les enfants domiciliés hors canton et scolarisés dans l'enseignement obligatoire public genevois pendant l'année scolaire 2018-2019 peuvent poursuivre leur scolarisation au sein de
+celui-ci, pour autant qu'ils remplissent, sans interruption, les conditions prévues à l'article 25B.(11)
 Art. 80(1) Entrée en vigueur
 Le présent règlement entre en vigueur le 30 août 2010.
 
@@ -737,3 +759,6 @@ a. : 18, 26, 33, 67/3
 29.06.2016 29.08.2016
 10. n. : 4/3
 11.01.2017 18.01.2017
+11. n. : (d. : 25-25A >> 25A-26) 25, 25B, 79/4;
+07.02.2018 14.02.2018
+n.t. : 25A (note)
