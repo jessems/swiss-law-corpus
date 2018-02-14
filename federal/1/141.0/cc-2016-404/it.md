@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
 title: "Legge federale del 20 giugno 2014 sulla cittadinanza svizzera (Legge sulla cittadinanza, LCit)"
 short: "LCit"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-404-20180101-it-pdf-a.pdf"
+version: "2018-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20180215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-404-20180215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cittadinanza svizzera
 141.0
 
 (Legge sulla cittadinanza, LCit)
-del 20 giugno 2014 (Stato 1° gennaio 2018)
+del 20 giugno 2014 (Stato 15 febbraio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 38 della Costituzione federale1;
@@ -462,6 +462,37 @@ agevolata prima del compimento del ventiduesimo anno d’età, se dimostra un so
 il deposito della domanda.
 2 Il figlio naturalizzato acquisisce la cittadinanza del genitore svizzero.
 
+Art. 24a3
+
+Stranieri della terza generazione
+
+1 Il figlio di genitori stranieri può, su domanda, ottenere la naturalizzazione agevo-
+
+lata se sono adempiute le seguenti condizioni:
+a.
+
+almeno uno dei nonni è nato in Svizzera o si può rendere verosimile che ha
+acquisito un diritto di dimora in Svizzera;
+
+b.
+
+almeno uno dei genitori ha acquisito un permesso di domicilio, ha soggiornato in Svizzera per almeno dieci anni e ha frequentato la scuola dell’obbligo in Svizzera per almeno cinque anni;
+
+c.
+
+è nato in Svizzera;
+
+d.
+
+è titolare di un permesso di domicilio e ha frequentato la scuola dell’obbligo
+in Svizzera per almeno cinque anni.
+
+2 La domanda deve essere presentata prima del compimento del venticinquesimo
+
+anno d’età.
+3 Il figlio naturalizzato acquisisce la cittadinanza del Comune e del Cantone in cui è
+
+domiciliato quando acquisisce la cittadinanza svizzera.
 Art. 25
 
 Competenza e procedura
@@ -470,6 +501,16 @@ Competenza e procedura
 
 domanda sente il Cantone.
 2 Il Consiglio federale disciplina l’iter procedurale.
+3
+
+Introdotto dal n. I della LF del 30 set. 2016(Naturalizzazione agevolata degli stranieri
+della terza generazione), in vigore dal 15 feb. 2018 (RU 2018 531; FF 2015 717 1201).
+
+7
+
+141.0
+
+Cittadinanza svizzera
 
 Sezione 3: Reintegrazione
 Art. 26
@@ -509,12 +550,6 @@ cittadinanza
 1 Chiunque ha perduto la cittadinanza svizzera può, entro un termine di dieci anni,
 
 presentare una domanda di reintegrazione.
-7
-
-141.0
-
-Cittadinanza svizzera
-
 2 Il richiedente che risiede in Svizzera da tre anni può presentare la domanda di
 
 reintegrazione anche dopo la scadenza del termine di cui al capoverso 1.
@@ -542,7 +577,14 @@ Di norma i figli minorenni del richiedente che vivono con lui sono compresi nell
 sua naturalizzazione o reintegrazione. Per i figli che hanno già compiuto i 12 anni
 d’età, le condizioni di cui agli articoli 11 e 12 sono esaminate separatamente e
 conformemente all’età.
+
+8
+
+L sulla cittadinanza
+
 Art. 31
+
+141.0
 
 Minorenni
 
@@ -557,7 +599,7 @@ Art. 32
 Maggiore età
 
 Per maggiore e minore età nel senso della presente legge si intendono quelle previste
-dall’articolo 14 del Codice civile3.
+dall’articolo 14 del Codice civile4.
 Art. 33
 
 Soggiorno
@@ -565,11 +607,6 @@ Soggiorno
 1 È computato nella durata del soggiorno qualsiasi soggiorno effettuato in Svizzera
 
 in virtù di:
-
-3
-
-8
-
 a.
 
 un permesso di dimora o di domicilio;
@@ -579,13 +616,7 @@ b.
 un’ammissione provvisoria; in tal caso la durata del soggiorno è computata
 soltanto per metà; o
 
-RS 210
-
-L sulla cittadinanza
-
 c.
-
-141.0
 
 una carta di legittimazione rilasciata dal Dipartimento federale degli affari
 esteri o un titolo di soggiorno equivalente.
@@ -614,7 +645,17 @@ agevolata, la reintegrazione, l’annullamento della naturalizzazione o della re
 
 stesura dei rapporti d’indagine e prevedere termini ordinatori per lo svolgimento
 delle indagini di cui al capoverso 2.
+
+4
+
+RS 210
+
+9
+
+141.0
 Art. 35
+
+Cittadinanza svizzera
 
 Emolumenti
 
@@ -644,13 +685,6 @@ sospesi.
 3 Alle stesse condizioni, la naturalizzazione concessa conformemente agli articoli
 
 9–19 può essere annullata anche dall’autorità cantonale.
-
-9
-
-141.0
-
-Cittadinanza svizzera
-
 4 L’annullamento implica la perdita della cittadinanza svizzera anche per i figli che
 
 l’hanno acquisita in virtù della decisione annullata. Sono eccettuati i figli che:
@@ -683,6 +717,13 @@ Domanda di svincolo e decisione
 
 risiede in Svizzera e possiede o gli è stata assicurata la cittadinanza di un altro Stato.
 L’articolo 31 si applica per analogia.
+
+10
+
+L sulla cittadinanza
+
+141.0
+
 2 Lo svincolo è pronunciato dall’autorità del Cantone d’origine.
 3 La perdita della cittadinanza cantonale e dell’attinenza comunale, e con ciò la
 
@@ -719,12 +760,6 @@ persone svincolate.
 2 La SEM provvede alla notificazione dell’atto e informa il Cantone dell’avvenuta
 
 notificazione.
-10
-
-L sulla cittadinanza
-
-141.0
-
 3 La SEM differisce la notificazione fino a quando non appaia certo che la persona
 
 svincolata otterrà la cittadinanza straniera che le è stata assicurata.
@@ -750,6 +785,12 @@ implica la perdita della cittadinanza svizzera e di tutte le cittadinanze canton
 attinenze comunali.
 3 Il Cantone che pronuncia lo svincolo informa d’ufficio gli altri Cantoni d’origine.
 
+11
+
+141.0
+
+Cittadinanza svizzera
+
 Sezione 2: Revoca
 Art. 42
 La SEM può, con il consenso dell’autorità del Cantone d’origine, revocare la cittadinanza svizzera, la cittadinanza cantonale e l’attinenza comunale a una persona che
@@ -764,12 +805,6 @@ l’autorità del Cantone del quale la persona ha la cittadinanza che è messa i
 
 2 La domanda può essere presentata anche dalla SEM.
 
-11
-
-141.0
-
-Cittadinanza svizzera
-
 Titolo quarto:
 Trattamento di dati personali e assistenza amministrativa
 Art. 44
@@ -779,7 +814,7 @@ Trattamento dei dati
 Per adempiere i suoi compiti conformemente alla presente legge, la SEM può trattare dati personali, compresi profili della personalità e dati degni di particolare protezione relativi alle opinioni religiose, alle attività politiche, alla salute, a misure di
 assistenza sociale e a perseguimenti e sanzioni amministrativi e penali. A tale scopo
 gestisce un sistema d’informazione elettronico in virtù della legge federale del
-20 giugno 20034 sul sistema d’informazione per il settore degli stranieri e dell’asilo.
+20 giugno 20035 sul sistema d’informazione per il settore degli stranieri e dell’asilo.
 Art. 45
 
 Assistenza amministrativa
@@ -787,6 +822,11 @@ Assistenza amministrativa
 1 Le autorità incaricate dell’esecuzione della presente legge si comunicano, in singo-
 
 li casi e su domanda scritta e motivata, i dati di cui necessitano per:
+
+5
+
+12
+
 a.
 
 statuire in merito a una domanda di naturalizzazione o di reintegrazione;
@@ -807,6 +847,12 @@ e.
 
 emanare una decisione di accertamento in merito alla cittadinanza svizzera
 di una persona.
+
+RS 142.51
+
+L sulla cittadinanza
+
+141.0
 
 2 Le altre autorità federali, cantonali e comunali sono tenute, in singoli casi e su
 
@@ -829,16 +875,6 @@ Ricorsi a livello federale
 autorità amministrative della Confederazione sono disciplinati dalle disposizioni
 generali sull’amministrazione della giustizia federale.
 2 Sono parimenti legittimati a ricorrere i Cantoni e i Comuni direttamente interessati.
-
-4
-
-12
-
-RS 142.51
-
-L sulla cittadinanza
-
-141.0
 
 Titolo sesto: Disposizioni finali
 Capitolo 1:
@@ -874,6 +910,12 @@ Acquisizione della cittadinanza svizzera secondo il diritto transitorio
 1 Il figlio straniero nato dal matrimonio di una cittadina svizzera con un cittadino
 
 straniero e la cui madre possedeva la cittadinanza svizzera al momento o prima del
+13
+
+141.0
+
+Cittadinanza svizzera
+
 parto può, se ha stretti vincoli con la Svizzera, presentare una domanda di naturalizzazione agevolata.
 2 Il figlio straniero nato da padre svizzero prima del 1° gennaio 2006 può presentare
 
@@ -885,24 +927,29 @@ si uniscono in matrimonio acquisisce la cittadinanza svizzera dalla nascita se a
 svizzero ha o aveva da ultimo, e con ciò la cittadinanza svizzera.
 5 Le condizioni di cui all’articolo 20 si applicano per analogia.
 
-13
+Art. 51a6
 
-141.0
+Disposizione transitoria della modifica del 30 settembre 2016
+
+Gli stranieri della terza generazione che, al momento dell’entrata in vigore della
+modifica del 30 settembre 2016 della presente legge, hanno tra 26 e 35 anni compiuti e adempiono le condizioni di cui all’articolo 24a capoverso 1, possono presentare una domanda di naturalizzazione agevolata entro cinque anni dall’entrata in
+vigore della presente legge.
 
 Capitolo 3: Referendum ed entrata in vigore
 Art. 52
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 20185
+Data dell’entrata in vigore: 1° gennaio 20187
 
-5
+6
+7
 
 14
 
+Introdotto dal n. I della LF del 30 set. 2016(Naturalizzazione agevolata degli stranieri
+della terza generazione), in vigore dal 15 feb. 2018 (RU 2018 531; FF 2015 717 1201).
 DCF del 17 giu. 2016.
-
-Cittadinanza svizzera
 
 L sulla cittadinanza
 
@@ -912,14 +959,14 @@ Allegato
 
 Abrogazione e modifica di altri atti normativi
 I
-La legge del 29 settembre 19526 sulla cittadinanza è abrogata.
+La legge del 29 settembre 19528 sulla cittadinanza è abrogata.
 II
 Gli atti normativi qui appresso sono modificati come segue:
-...7
+...9
 
-6
+8
 
-7
+9
 
 [RU 1952 1115, 1972 2873 n. II 2, 1977 237 n. II 2, 1985 420, 1991 1034, 2000 1891 n.
 IV 1, 2003 187 all. n. II 1, 2005 5233 5685 all. n. 1, 2006 2197 all. n. 2, 2008 3437 n. II 2

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
 title: "Bundesgesetz vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG)"
 short: "BüG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-404-20180101-de-pdf-a.pdf"
+version: "2018-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20180215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-404-20180215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 141.0
 
 (Bürgerrechtsgesetz, BüG)
-vom 20. Juni 2014 (Stand am 1. Januar 2018)
+vom 20. Juni 2014 (Stand am 15. Februar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 38 der Bundesverfassung1,
@@ -472,7 +472,51 @@ Einbürgerung stellen, wenn es einen Aufenthalt von insgesamt fünf Jahren in de
 Schweiz nachweist, wovon drei Jahre unmittelbar vor der Gesuchstellung.
 2 Das eingebürgerte Kind erwirbt das Bürgerrecht des schweizerischen Elternteils.
 
+Art. 24a4
+
+Personen der dritten Ausländergeneration
+
+1 Das Kind ausländischer Eltern kann auf Gesuch hin erleichtert eingebürgert wer-
+
+den, wenn die folgenden Voraussetzungen erfüllt sind:
+a.
+
+Mindestens ein Grosselternteil ist in der Schweiz geboren worden oder es
+wird glaubhaft gemacht, dass er ein Aufenthaltsrecht erworben hat.
+
+b.
+
+Mindestens ein Elternteil hat eine Niederlassungsbewilligung erworben, hat
+sich mindestens zehn Jahre in der Schweiz aufgehalten und hat mindestens
+fünf Jahre die obligatorische Schule in der Schweiz besucht.
+
+c.
+
+Das Kind wurde in der Schweiz geboren.
+
+d.
+
+Das Kind besitzt eine Niederlassungsbewilligung und hat mindestens fünf
+Jahre die obligatorische Schule in der Schweiz besucht.
+
+2 Das Gesuch ist bis zum vollendeten 25. Altersjahr einzureichen.
+3 Das
+
+eingebürgerte Kind erwirbt das Bürgerrecht der Wohngemeinde und des
+Wohnkantons zum Zeitpunkt des Bürgerrechtserwerbs.
+
+4
+
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2016 (Erleichterte Einbürgerung von
+Personen der dritten Ausländergeneration), in Kraft seit 15. Febr. 2018 (AS 2018 531;
+BBl 2015 769 1327).
+
+7
+
+141.0
 Art. 25
+
+Schweizer Bürgerrecht
 
 Zuständigkeit und Verfahren
 
@@ -511,13 +555,7 @@ keine Gefährdung der inneren oder äusseren Sicherheit der Schweiz darstellt.
 2 Für Bewerberinnen und Bewerber, die sich nicht in der Schweiz aufhalten, gelten
 
 die Voraussetzungen von Absatz 1 Buchstaben c–e sinngemäss.
-
-7
-
-141.0
 Art. 27
-
-Schweizer Bürgerrecht
 
 Wiedereinbürgerung nach Verwirkung, Entlassung und Verlust des
 Bürgerrechts
@@ -543,6 +581,12 @@ Zuständigkeit und Verfahren
 Gesuches hört es den Kanton an.
 2 Der Bundesrat regelt das Verfahren.
 
+8
+
+Bürgerrechtsgesetz
+
+141.0
+
 4. Abschnitt: Gemeinsame Bestimmungen
 Art. 30
 
@@ -567,25 +611,15 @@ Art. 32
 Volljährigkeit
 
 Volljährigkeit und Minderjährigkeit im Sinne dieses Gesetzes richten sich nach
-Artikel 14 des Zivilgesetzbuches4.
+Artikel 14 des Zivilgesetzbuches5.
 Art. 33
-1 An
 
 Aufenthalt
 
+1 An
+
 die Aufenthaltsdauer angerechnet wird der Aufenthalt in der Schweiz mit
 Aufenthaltstitel in Form:
-
-4
-
-8
-
-SR 210
-
-Bürgerrechtsgesetz
-
-141.0
-
 a.
 
 einer Aufenthalts- oder Niederlassungsbewilligung;
@@ -616,6 +650,16 @@ Voraussetzungen von Artikel 11 Buchstaben a und b erfüllt sind.
 2 Das SEM beauftragt die kantonale Einbürgerungsbehörde mit den Erhebungen, die
 
 für die Beurteilung der Voraussetzungen einer erleichterten Einbürgerung, einer
+5
+
+SR 210
+
+9
+
+141.0
+
+Schweizer Bürgerrecht
+
 Wiedereinbürgerung oder für die Nichtigerklärung einer Einbürgerung oder den
 Entzug des Schweizer Bürgerrechts nötig sind.
 3 Der Bundesrat regelt das Verfahren. Er kann einheitliche Richtlinien für die Erstel-
@@ -645,13 +689,6 @@ Angaben oder Verheimlichung erheblicher Tatsachen erschlichen worden ist.
 lichen Sachverhalt Kenntnis erhalten hat, spätestens aber innert acht Jahren nach
 dem Erwerb des Schweizer Bürgerrechts nichtig erklärt werden. Nach jeder Untersuchungshandlung, die der eingebürgerten Person mitgeteilt wird, beginnt eine neue
 zweijährige Verjährungsfrist zu laufen. Die Fristen stehen während eines Beschwerdeverfahrens still.
-
-9
-
-141.0
-
-Schweizer Bürgerrecht
-
 3 Unter den gleichen Voraussetzungen kann die Einbürgerung nach den Artikeln 9–
 
 19 auch von der kantonalen Behörde nichtig erklärt werden.
@@ -675,6 +712,12 @@ bürgerungsgesuch erst nach Ablauf von zwei Jahren gestellt werden.
 
 Kinder.
 7 Zusammen mit der Nichtigerklärung wird der Entzug der Ausweise verfügt.
+
+10
+
+Bürgerrechtsgesetz
+
+141.0
 
 2. Kapitel: Verlust durch behördlichen Beschluss
 1. Abschnitt: Entlassung
@@ -717,13 +760,6 @@ Entlassungsurkunde
 1 Der Heimatkanton stellt eine Entlassungsurkunde aus, in der alle Personen, auf die
 
 sich die Entlassung erstreckt, aufgeführt sind.
-
-10
-
-Bürgerrechtsgesetz
-
-141.0
-
 2 Das SEM veranlasst die Zustellung der Entlassungsurkunde und unterrichtet den
 
 Kanton von der erfolgten Zustellung.
@@ -747,6 +783,12 @@ Mehrfaches kantonales Bürgerrecht
 1 Bei Schweizerinnen und Schweizern mit Bürgerrecht mehrerer Kantone kann das
 
 Gesuch bei einem der Heimatkantone eingereicht werden.
+11
+
+141.0
+
+Schweizer Bürgerrecht
+
 2 Entscheidet ein Heimatkanton über die Entlassung, so bewirkt die Zustellung des
 
 Entscheides den Verlust des Schweizer Bürgerrechts sowie aller Kantons- und
@@ -767,12 +809,6 @@ Art. 43
 det, auf Antrag oder von Amtes wegen, die Behörde des Kantons, dessen Bürgerrecht mit in Frage steht.
 2 Antragsberechtigt ist auch das SEM.
 
-11
-
-141.0
-
-Schweizer Bürgerrecht
-
 4. Titel: Bearbeitung von Personendaten und Amtshilfe
 Art. 44
 
@@ -780,7 +816,7 @@ Datenbearbeitung
 
 Das SEM kann zur Erfüllung seiner Aufgaben nach diesem Gesetz Personendaten
 bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders schützenswerten Daten über die religiösen Ansichten, die politischen Tätigkeiten, die Gesundheit, über Massnahmen der sozialen Hilfe und über administrative oder strafrechtliche Verfolgungen und Sanktionen. Dazu betreibt es ein elektronisches
-Informationssystem gestützt auf das Bundesgesetz vom 20. Juni 20035 über das
+Informationssystem gestützt auf das Bundesgesetz vom 20. Juni 20036 über das
 Informationssystem für den Ausländer- und den Asylbereich.
 Art. 45
 
@@ -790,6 +826,17 @@ Amtshilfe
 
 untereinander auf schriftliches und begründetes Gesuch die Daten bekannt, die sie
 benötigen, um:
+
+6
+
+12
+
+SR 142.51
+
+Bürgerrechtsgesetz
+
+141.0
+
 a.
 
 über ein Gesuch um ordentliche Einbürgerung, erleichterte Einbürgerung
@@ -830,16 +877,6 @@ Beschwerde auf Bundesebene
 
 scheide der Verwaltungsbehörden des Bundes richten sich nach den allgemeinen
 Bestimmungen über die Bundesrechtspflege.
-5
-
-12
-
-SR 142.51
-
-Bürgerrechtsgesetz
-
-141.0
-
 2 Zur Beschwerde berechtigt sind auch die betroffenen Kantone und Gemeinden.
 
 6. Titel: Schlussbestimmungen
@@ -854,6 +891,12 @@ Art. 49
 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und Änderung anderer Erlasse werden im Anhang geregelt.
+
+13
+
+141.0
+
+Schweizer Bürgerrecht
 
 2. Kapitel: Übergangsbestimmungen
 Art. 50
@@ -887,7 +930,23 @@ Artikel 1 Absatz 2 erfüllt.
 Elternteil besitzt oder zuletzt besass, und somit das Schweizer Bürgerrecht.
 5 Die Voraussetzungen von Artikel 20 gelten sinngemäss.
 
-13
+Art. 51a7
+
+Übergangsbestimmung zur Änderung vom 30. September 2016
+
+Personen der dritten Ausländergeneration, die bei Inkrafttreten der Änderung vom
+30. September 2016 dieses Gesetzes das 26. Altersjahr erreicht und das 35. Altersjahr noch nicht vollendet haben sowie die Voraussetzungen von Artikel 24a Absatz 1 erfüllen, können nach dem Inkrafttreten während fünf Jahren ein Gesuch um
+erleichterte Einbürgerung stellen.
+
+7
+
+14
+
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2016 (Erleichterte Einbürgerung von
+Personen der dritten Ausländergeneration), in Kraft seit 15. Febr. 2018 (AS 2018 531;
+BBl 2015 769 1327).
+
+Bürgerrechtsgesetz
 
 141.0
 
@@ -896,44 +955,37 @@ Art. 52
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 20186
+Inkrafttreten: 1. Januar 20188
 
-6
-
-14
+8
 
 BRB vom 17. Juni 2016
 
-Schweizer Bürgerrecht
-
-Bürgerrechtsgesetz
+15
 
 141.0
+
+Schweizer Bürgerrecht
+
 Anhang
 (Art. 49)
 
 Aufhebung und Änderung anderer Erlasse
 I
-Das Bürgerrechtsgesetz vom 29. September 19527 wird aufgehoben.
+Das Bürgerrechtsgesetz vom 29. September 19529 wird aufgehoben.
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…8
+…10
 
-7
+9
 
-8
+10
+
+16
 
 [AS 1952 1087, 1972 2819 Ziff.II 2, 1977 237 Ziff. II 2, 1985 420, 1991 1034,
 2000 1891 Ziff. IV 1, 2003 187 Anhang Ziff. II 1, 2005 5233 5685 Anhang Ziff. 1,
 2006 2197 Anhang Ziff. 2, 2008 3437 Ziff. II 2 5911, 2011 347 725 Anhang Ziff. 1,
 2012 2569 Ziff. II 1]
 Die Änderungen können unter AS 2016 2561 konsultiert werden.
-
-15
-
-141.0
-
-16
-
-Schweizer Bürgerrecht
