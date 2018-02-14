@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
 title: "Loi du 20 juin 2014 sur la nationalité suisse (LN)"
 short: "LN"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-404-20180101-fr-pdf-a.pdf"
+version: "2018-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20180215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-404-20180215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la nationalité suisse
 141.0
 
 (LN)
-du 20 juin 2014 (Etat le 1er janvier 2018)
+du 20 juin 2014 (Etat le 15 février 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 38 de la Constitution1,
@@ -369,6 +369,12 @@ Droit de cité d’honneur
 L’octroi par un canton ou une commune du droit de cité d’honneur à un étranger,
 sans l’autorisation fédérale, n’a pas les effets d’une naturalisation.
 
+5
+
+141.0
+
+Droit de cité suisse
+
 Section 2
 
 Naturalisation facilitée
@@ -380,13 +386,6 @@ Conditions matérielles
 1 Les critères d’intégration fixés à l’art. 12, al. 1 et 2, doivent être respectés dans le
 
 cas d’une naturalisation facilitée.
-
-5
-
-141.0
-
-Droit de cité suisse
-
 2 La naturalisation facilitée suppose en outre que le requérant ne compromet pas la
 
 sûreté intérieure ou extérieure de la Suisse.
@@ -433,8 +432,8 @@ b.
 naturalisation facilitée en raison d’un lien de filiation avec un parent suisse.
 
 4 La personne naturalisée acquiert le droit de cité cantonal et communal de son
-
 conjoint suisse. Si ce dernier possède plusieurs droits de cité cantonaux et communaux, elle peut décider d’acquérir un seul droit de cité cantonal et communal.
+
 Art. 22
 
 Nationalité suisse admise par erreur
@@ -446,7 +445,14 @@ autorité cantonale ou communale peut former une demande de naturalisation facil
 2 La personne naturalisée acquiert le droit de cité du canton responsable de l’erreur.
 
 Elle acquiert simultanément le droit de cité communal que détermine ce canton.
+
+6
+
+Nationalité suisse. L
+
 Art. 23
+
+141.0
 
 Enfant apatride
 
@@ -457,13 +463,6 @@ la demande.
 2 Tout séjour en Suisse conforme aux dispositions légales sur les étrangers est pris
 
 en compte.
-
-6
-
-Nationalité suisse. L
-
-141.0
-
 3 L’enfant naturalisé acquiert le droit de cité cantonal et communal de son lieu de
 
 résidence.
@@ -478,6 +477,37 @@ demande de naturalisation facilitée s’il a séjourné pendant cinq ans en tou
 Suisse, dont les trois ans ayant précédé le dépôt de la demande.
 2 L’enfant naturalisé acquiert le droit de cité du parent suisse.
 
+Art. 24a3
+
+Etrangers de la troisième génération
+
+1 L’enfant de parents étrangers peut, sur demande, obtenir la naturalisation facilitée
+
+lorsque les conditions suivantes sont remplies:
+a.
+
+l’un de ses grands-parents au moins est né en Suisse ou il peut être établi de
+manière vraisemblable que celui-ci a acquis un droit de séjour en Suisse;
+
+b.
+
+l’un de ses parents au moins a acquis une autorisation d’établissement, a
+séjourné en Suisse pendant au moins 10 ans et a accompli au moins 5 ans de
+scolarité obligatoire en Suisse;
+
+c.
+
+il est né en Suisse;
+
+d.
+
+il est titulaire d’une autorisation d’établissement et a accompli au moins
+5 ans de scolarité obligatoire en Suisse.
+
+2 La demande doit être déposée jusqu’à l’âge de 25 ans révolus.
+3 L’enfant naturalisé acquiert le droit de cité de la commune de domicile et du can-
+
+ton de résidence qui sont les siens à ce moment-là.
 Art. 25
 
 Compétence et procédure
@@ -486,6 +516,18 @@ Compétence et procédure
 
 ver la demande.
 2 Le Conseil fédéral règle la procédure.
+
+3
+
+Introduit par le ch. I de la L du 30 sept. 2016 (Naturalisation facilitée des étrangers de la
+troisième génération), en vigueur depuis le 15 fév. 2018 (RO 2018 531;
+FF 2015 739 1253).
+
+7
+
+141.0
+
+Droit de cité suisse
 
 Section 3
 
@@ -537,13 +579,6 @@ Effet
 
 Par la réintégration, le requérant acquiert le droit de cité cantonal et communal qu’il
 possédait en dernier lieu.
-
-7
-
-141.0
-
-Droit de cité suisse
-
 Art. 29
 
 Compétence et procédure
@@ -564,7 +599,14 @@ Enfants compris dans la naturalisation ou la réintégration
 Les enfants mineurs du requérant sont en règle générale compris dans sa naturalisation ou sa réintégration pour autant qu’ils vivent avec lui. Lorsque l’enfant atteint
 l’âge de 12 ans, les conditions prévues aux art. 11 et 12 sont examinées séparément
 en fonction de son âge.
+
+8
+
+Nationalité suisse. L
+
 Art. 31
+
+141.0
 
 Enfants mineurs
 
@@ -578,7 +620,7 @@ Art. 32
 
 Majorité
 
-La majorité et la minorité sont régies par l’art. 14 du code civil3.
+La majorité et la minorité sont régies par l’art. 14 du code civil4.
 Art. 33
 
 Séjour
@@ -607,18 +649,7 @@ durée avec l’intention d’y revenir.
 
 l’autorité compétente ou s’il a effectivement vécu pendant plus de six mois hors de
 Suisse.
-
-3
-
-8
-
-RS 210
-
-Nationalité suisse. L
-
 Art. 34
-
-141.0
 
 Enquêtes cantonales
 
@@ -637,6 +668,16 @@ de la nationalité suisse sont remplies.
 3 Le Conseil fédéral règle la procédure. Il peut émettre des directives uniformes pour
 l’établissement des rapports d’enquête et prévoir des délais d’ordre relatifs aux
 enquêtes prévues à l’al. 2.
+
+4
+
+RS 210
+
+9
+
+141.0
+
+Droit de cité suisse
 
 Art. 35
 
@@ -682,13 +723,6 @@ les enfants qui deviendraient apatrides ensuite de l’annulation.
 
 après un délai d’attente de deux ans.
 6 Le délai prévu à l’al. 5 ne s’applique pas aux enfants compris dans l’annulation.
-
-9
-
-141.0
-
-Droit de cité suisse
-
 7 Le retrait des documents d’identité est prononcé lors de l’annulation.
 
 Chapitre 2
@@ -706,6 +740,13 @@ Demande de libération et décision
 pas en Suisse et s’il a une nationalité étrangère ou l’assurance d’en obtenir une.
 L’art. 31 s’applique par analogie.
 2 La libération est prononcée par l’autorité du canton d’origine.
+
+10
+
+Nationalité suisse. L
+
+141.0
+
 3 Le droit de cité cantonal et communal, de même que la nationalité suisse, se per-
 
 dent lors de la notification de l’acte de libération.
@@ -757,12 +798,6 @@ Droits de cité multiples
 1 Le citoyen suisse qui possède le droit de cité de plusieurs cantons peut présenter la
 
 demande dans le canton d’origine de son choix.
-10
-
-Nationalité suisse. L
-
-141.0
-
 2 Lorsqu’un canton d’origine donne une suite favorable à la demande, la notification
 
 de la décision entraîne la perte de la nationalité suisse et de tous les droits de cité
@@ -770,6 +805,12 @@ cantonaux et communaux.
 3 Le canton qui a statué sur la libération en informe d’office les autres cantons
 
 d’origine.
+
+11
+
+141.0
+
+Droit de cité suisse
 
 Section 2
 
@@ -804,7 +845,7 @@ données sensibles sur les opinions religieuses, les activités politiques, la s
 mesures d’aide sociale et les poursuites ou sanctions pénales et administratives. Pour
 ce faire, il exploite un système d’information électronique conformément à la loi
 fédérale du 20 juin 2003 sur le système d’information commun aux domaines des
-étrangers et de l’asile4.
+étrangers et de l’asile5.
 Art. 45
 
 Assistance administrative
@@ -813,17 +854,14 @@ Assistance administrative
 
 cas d’espèce et sur demande écrite et motivée, les données qui leur sont nécessaires
 pour:
+
+5
+
+12
+
 a.
-4
 
 statuer sur une demande de naturalisation ou de réintégration;
-RS 142.51
-
-11
-
-141.0
-
-Droit de cité suisse
 
 b.
 
@@ -840,6 +878,12 @@ prononcer le retrait de la nationalité suisse;
 e.
 
 rendre une décision en constatation relative à la nationalité suisse d’une personne.
+
+RS 142.51
+
+Nationalité suisse. L
+
+141.0
 
 2 Les autres autorités fédérales, cantonales et communales sont tenues de communi-
 
@@ -894,17 +938,17 @@ Non-rétroactivité
 1 L’acquisition et la perte de la nationalité suisse sont régies par le droit en vigueur
 
 au moment où le fait déterminant s’est produit.
-12
-
-Nationalité suisse. L
-
-141.0
-
 2 Les demandes déposées avant l’entrée en vigueur de la présente loi sont traitées
 
 conformément aux dispositions de l’ancien droit jusqu’à ce qu’une décision soit
 rendue.
+
+13
+
+141.0
 Art. 51
+
+Droit de cité suisse
 
 Acquisition de la nationalité suisse en vertu du droit transitoire
 
@@ -925,6 +969,16 @@ suisse ou le droit de cité cantonal et communal que possédait son père ou sa 
 suisse en dernier lieu et obtient ainsi la nationalité suisse.
 5 Les conditions prévues à l’art. 20 sont applicables par analogie.
 
+Art. 51a6
+
+Disposition transitoire relative à la modification
+du 30 septembre 2016
+
+Les étrangers de la troisième génération qui, au moment de l’entrée en vigueur de la
+modification du 30 septembre 2016 de la présente loi, ont entre 26 ans et 35 ans
+révolus et remplissent les conditions fixées à l’art. 24a, disposent de cinq ans après
+l’entrée en vigueur pour déposer une demande de naturalisation facilitée.
+
 Chapitre 3
 
 Référendum et entrée en vigueur
@@ -933,27 +987,7 @@ Art. 52
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 20185
-
-5
-
-ACF du 17 juin 2016
-
-13
-
-141.0
-
-Droit de cité suisse
-
-Annexe
-(art. 49)
-
-Abrogation et modification d’autres actes
-I
-La loi du 29 septembre 1952 sur la nationalité6 est abrogée.
-II
-Les actes mentionnés ci-après sont modifiés comme suit:
-…7
+Date de l’entrée en vigueur: 1er janvier 20187
 
 6
 
@@ -961,7 +995,37 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 14
 
+Introduit par le ch. I de la L du 30 sept. 2016 (Naturalisation facilitée des étrangers de la
+troisième génération), en vigueur depuis le 15 fév. 2018 (RO 2018 531;
+FF 2015 739 1253).
+ACF du 17 juin 2016
+
+Nationalité suisse. L
+
+141.0
+Annexe
+(art. 49)
+
+Abrogation et modification d’autres actes
+I
+La loi du 29 septembre 1952 sur la nationalité8 est abrogée.
+II
+Les actes mentionnés ci-après sont modifiés comme suit:
+…9
+
+8
+
+9
+
 [RO 1952 1115, 1972 2873 ch. II 2, 1977 237 ch. II 2, 1985 420, 1991 1034, 2000 1891
 ch. IV 1, 2003 187 annexe ch. II 1, 2005 5233 5685 annexe ch. 1, 2006 2197 annexe
 ch. 2, 2008 3437 ch. II 2 5911, 2011 347 725 annexe ch. 1, 2012 2569 ch. II 1]
 Les mod. peuvent être consultées au RO 2016 2561.
+
+15
+
+141.0
+
+16
+
+Droit de cité suisse
