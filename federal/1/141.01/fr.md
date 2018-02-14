@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/405"
 title: "Ordonnance du 17 juin 2016 sur la nationalité suisse (Ordonnance sur la nationalité, OLN)"
 short: "OLN"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20180101-fr-pdf-a.pdf"
+version: "2018-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20180215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20180215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la nationalité suisse
 141.01
 
 (Ordonnance sur la nationalité, OLN)
-du 17 juin 2016 (Etat le 1er janvier 2018)
+du 17 juin 2016 (Etat le 15 février 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 2014 sur la nationalité suisse (LN)1,
@@ -75,7 +75,7 @@ RS 141.0
 
 141.01
 
-Droit de cité. Etablissement. Séjour
+Droit de cité suisse
 
 2 L’autorité cantonale compétente peut soumettre le requérant à un test de connais-
 
@@ -241,7 +241,7 @@ dans une langue nationale, ou
 141.01
 d.
 
-Droit de cité. Etablissement. Séjour
+Droit de cité suisse
 
 dispose d’une attestation des compétences linguistiques qui confirme ses
 compétences linguistiques aux termes de l’al. 1 et repose sur un test linguistique conforme aux normes de qualité généralement reconnues.
@@ -381,7 +381,7 @@ compte de la situation personnelle du requérant.
 
 141.01
 
-Droit de cité. Etablissement. Séjour
+Droit de cité suisse
 
 Chapitre 3
 Procédures de naturalisation ordinaire, de naturalisation facilitée et
@@ -466,6 +466,87 @@ d’enquête au SEM.
 suisse d’effectuer des enquêtes supplémentaires.
 5 Le SEM désigne les documents à joindre au formulaire de demande.
 
+Art. 15a2
+
+Droit de séjour des étrangers de la première génération
+(art. 24a LN)
+
+Est considéré comme un droit de séjour au sens de l’art. 24a, al. 1, let. a, LN
+notamment un titre de séjour sous forme:
+a.
+
+d’une autorisation de séjour ou d’établissement;
+
+b.
+
+d’une admission provisoire, ou
+
+c.
+
+d’une carte de légitimation établie par le Département fédéral des affaires
+étrangères (DFAE) ou d’une autorisation de séjour avec activité lucrative.
+
+Art. 15b3
+
+Documents propres à établir de manière crédible l’existence
+d’un titre de séjour
+(art. 24a LN)
+
+1 Les documents suivants peuvent servir à établir de manière crédible qu’un étranger
+
+de la première génération était titulaire d’un droit de séjour:
+a.
+
+extrait des registres des habitants des communes et des cantons;
+
+b.
+
+extrait du système d’information central sur la migration (SYMIC) du SEM,
+ou des systèmes précédents: registre central des étrangers (RCE) et système
+d’enregistrement automatisé des personnes (AUPER);
+
+c.
+
+extrait des systèmes d’information sur la migration des communes et des
+cantons, ou
+
+d.
+
+extrait du système d’information Ordipro du DFAE.
+
+2 Si le titre de séjour exigé ne ressort pas clairement d’un extrait selon l’al. 1, la
+
+demande est accompagnée d’autres documents susceptibles de démontrer l’existence
+2
+3
+
+Introduit par le ch. I de l’O du 17 janv. 2018, en vigueur depuis le 15 fév. 2018
+(RO 2018 533).
+Introduit par le ch. I de l’O du 17 janv. 2018, en vigueur depuis le 15 fév. 2018
+(RO 2018 533).
+
+7
+
+141.01
+
+Droit de cité suisse
+
+d’un droit de séjour de l’étranger de la première génération. Entrent notamment en
+ligne de compte les documents suivants:
+a.
+
+dossiers d’autorités communales ou cantonales compétentes en matière de
+migration ou d’autorités scolaires;
+
+b.
+
+extraits ou confirmations du registre suisse de l’état civil;
+
+c.
+
+confirmations d’une autorité fiscale qu’un des grands-parents a été imposé
+suite à un séjour en Suisse.
+
 Chapitre 4
 Section 1
 
@@ -524,12 +605,6 @@ g.
 l’encouragement et le soutien de l’intégration des membres de la famille
 (art. 8).
 
-7
-
-141.01
-
-Droit de cité. Etablissement. Séjour
-
 2 Le rapport d’enquête renseigne sur le degré de familiarisation avec les conditions
 
 de vie en Suisse (art. 2).
@@ -538,6 +613,12 @@ de vie en Suisse (art. 2).
 les remplit difficilement, du fait d’une maladie, d’un handicap ou pour d’autres
 raisons personnelles majeures (art. 9), il en est fait mention dans le rapport
 d’enquête.
+8
+
+O sur la nationalité
+
+141.01
+
 4 Lorsque des conjoints déposent une demande de naturalisation ensemble ou que la
 
 demande de naturalisation comprend des enfants mineurs, le rapport d’enquête
@@ -594,14 +675,7 @@ rapport d’enquête.
 4 Lorsque la demande de naturalisation comprend des enfants mineurs, le rapport
 
 d’enquête fournit des renseignements sur chacun des requérants.
-
-8
-
-O sur la nationalité
-
 Art. 20
-
-141.01
 
 Enquêtes relatives à une annulation
 (art. 34, al. 3, LN)
@@ -612,6 +686,12 @@ une réintégration, il peut charger l’autorité cantonale compétente ou la r
 2 En cas de procédure d’annulation contre une naturalisation facilitée acquise ensuite
 
 d’une union avec un citoyen suisse (art. 21 LN), il peut charger l’autorité cantonale
+9
+
+141.01
+
+Droit de cité suisse
+
 compétente ou la représentation suisse d’interroger le conjoint de l’intéressé. Il peut,
 au besoin, prévoir l’audition d’autres personnes.
 3 Lors de l’audition, l’autorité cantonale compétente ou la représentation suisse se
@@ -659,17 +739,14 @@ Délais de traitement pour le SEM
 
 générale dans un délai de huit mois à compter de la réception du dossier de la
 demande complet.
-
-9
-
-141.01
-
-Droit de cité. Etablissement. Séjour
-
 2 Il statue sur une naturalisation facilitée ou une réintégration, en règle générale,
 
 dans un délai de douze mois à compter de la réception du rapport d’enquête de
 l’autorité cantonale compétente ou de la représentation suisse à l’étranger.
+
+10
+
+O sur la nationalité
 
 Section 5
 
@@ -679,7 +756,9 @@ Art. 24
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments2
+141.01
+
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments4
 sont applicables, pour autant que la présente ordonnance ne prévoie pas de réglementation particulière.
 Art. 25
 
@@ -687,10 +766,9 @@ Emoluments perçus
 (art. 35, al. 1 et 2, LN)
 
 1 Le SEM perçoit les émoluments suivants:
+Francs
 
 a.
-
-Francs
 
 pour l’octroi d’une autorisation fédérale de naturalisation:
 1. aux personnes qui sont majeures au moment du dépôt de la demande
@@ -716,10 +794,6 @@ réintégration aux personnes qui sont:
 500
 250
 
-50
-
-d.
-
 pour le refus d’octroyer une autorisation fédérale de naturalisation
 
 300
@@ -736,18 +810,19 @@ pour la remise d’une attestation relative à la nationalité suisse
 
 60
 
+d.
+
+50
+
 2 Il ne perçoit aucun émolument pour les enfants mineurs qui sont compris dans la
 
 naturalisation de l’un de leurs parents.
 3 Outre les émoluments prévus à l’al. 1, let. b et c, il perçoit les émoluments suivants
 
 en faveur de l’autorité cantonale compétente pour les prestations qu’elle fournit:
-
 Francs
 
-2
-
-10
+4
 
 a.
 
@@ -765,17 +840,18 @@ pour la vérification des faits d’état civil des personnes domiciliées
 
 RS 172.041.1
 
-O sur la nationalité
-
-Art. 26
+11
 
 141.01
+Art. 26
+
+Droit de cité suisse
 
 Emoluments des représentations suisses à l’étranger
 
 Pour leurs prestations en lien avec les naturalisations, les représentations suisses à
 l’étranger perçoivent les émoluments selon l’ordonnance du 7 octobre 2015 sur les
-émoluments du Département fédéral des affaires étrangères3.
+émoluments du Département fédéral des affaires étrangères5.
 Art. 27
 
 Encaissement
@@ -804,8 +880,7 @@ l’al. 2. Il n’entre pas en matière sur une demande de naturalisation si le 
 n’est pas effectué dans les délais prescrits.
 4 A l’étranger, les émoluments sont payables dans la monnaie locale. Dans les pays
 
-dont la devise n’est pas convertible, la représentation suisse peut percevoir les émoluments dans une autre monnaie après consultation du Département fédéral des
-affaires étrangères (DFAE).
+dont la devise n’est pas convertible, la représentation suisse peut percevoir les émoluments dans une autre monnaie après consultation du DFAE.6
 5 Les cours de change au titre de l’al. 4 sont fixés par les représentations diploma-
 
 tiques ou consulaires de la Suisse selon les instructions du DFAE.
@@ -829,15 +904,16 @@ Encaissement en cas de libération de la nationalité suisse
 Si l’autorité cantonale compétente prélève un émolument pour l’examen d’une
 demande de libération, elle est responsable de l’encaissement.
 
-3
+5
+6
+
+12
 
 RS 191.11
+Nouvelle teneur selon le ch. I de l’O du 17 janv. 2018, en vigueur depuis le 15 fév. 2018
+(RO 2018 533).
 
-11
-
-141.01
-
-Droit de cité. Etablissement. Séjour
+O sur la nationalité
 
 Section 6
 
@@ -846,14 +922,16 @@ Retrait
 Art. 30
 
 Retrait de la nationalité
-(art. 42 LN)
 
+141.01
+
+(art. 42 LN)
 1 Porte gravement atteinte aux intérêts ou au renom de la Suisse quiconque:
 
 a.
 
 commet un crime ou un délit visés aux art. 266, 266bis, 272 à 274, 275,
-275bis et 275ter du code pénal (CP)4;
+275bis et 275ter du code pénal (CP)7;
 
 b.
 
@@ -894,15 +972,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2018.
 
-4
-
-12
+7
 
 RS 311.0
 
-O sur la nationalité
+13
 
 141.01
+
+Droit de cité suisse
+
 Annexe
 (art. 31)
 
@@ -911,28 +990,22 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 23 novembre 2005 sur les émoluments perçus en application de la loi sur la nationalité5;
+l’ordonnance du 23 novembre 2005 sur les émoluments perçus en application de la loi sur la nationalité8;
 
 2.
 
-l’ordonnance du 20 décembre 2000 relative à l’introduction du passeport 20036.
+l’ordonnance du 20 décembre 2000 relative à l’introduction du passeport 20039.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…7
+…10
 
-5
-6
-7
+8
+9
+10
+
+14
 
 [RO 2005 5239]
 [RO 2001 187, 2003 553]
 Les mod. peuvent être consultées au RO 2016 2577.
-
-13
-
-141.01
-
-14
-
-Droit de cité. Etablissement. Séjour
