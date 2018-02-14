@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/405"
 title: "Ordinanza del 17 giugno 2016 sulla cittadinanza svizzera (Ordinanza sulla cittadinanza, OCit)"
 short: "OCit"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20180101-it-pdf-a.pdf"
+version: "2018-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20180215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20180215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cittadinanza svizzera
 141.01
 
 (Ordinanza sulla cittadinanza, OCit)
-del 17 giugno 2016 (Stato 1° gennaio 2018)
+del 17 giugno 2016 (Stato 15 febbraio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 20141 sulla cittadinanza (LCit),
@@ -437,15 +437,16 @@ lata o di reintegrazione alla SEM.
 2 La SEM verifica che la domanda sia completa e incarica l’autorità cantonale com-
 
 petente di effettuare le indagini necessarie per stabilire se sono adempiute le condizioni di naturalizzazione.
-3 Dopo aver ottenuto il rapporto d’indagine la SEM può, all’occorrenza, incaricare
 
-l’autorità cantonale competente di svolgere ulteriori indagini oppure svolgere proprie indagini complementari.
 6
 
 O sulla cittadinanza
 
 141.01
 
+3 Dopo aver ottenuto il rapporto d’indagine la SEM può, all’occorrenza, incaricare
+
+l’autorità cantonale competente di svolgere ulteriori indagini oppure svolgere proprie indagini complementari.
 4 La SEM determina gli atti da allegare al modulo di domanda.
 
 Art. 15
@@ -468,6 +469,80 @@ d’indagine alla SEM.
 
 sentanza svizzera di svolgere ulteriori indagini.
 5 La SEM definisce gli atti da allegare al modulo di domanda.
+
+Art. 15a2
+
+Diritto di dimora degli stranieri della prima generazione
+(art. 24a LCit)
+
+Il diritto di dimora è considerato acquisito ai sensi dell’articolo 24a capoverso 1
+lettera a LCit in particolare mediante uno dei seguenti titoli di soggiorno:
+a.
+
+permesso di dimora o di domicilio;
+
+b.
+
+ammissione provvisoria; oppure
+
+c.
+
+carta di legittimazione rilasciata dal Dipartimento federale degli affari esteri
+(DFAE) o permesso di dimora con attività lucrativa.
+
+Art. 15b3
+
+Documenti per rendere verosimile il diritto di dimora
+(art. 24a LCit)
+
+1 I seguenti documenti sono atti a rendere verosimile il diritto di dimora di uno
+
+straniero della prima generazione:
+
+2
+3
+
+a.
+
+estratto del registro degli abitanti dei Comuni e dei Cantoni;
+
+b.
+
+estratto del sistema d’informazione centrale sulla migrazione (SIMIC) della
+SEM o dei sistemi precedenti: registro centrale degli stranieri (RCS) e sistema automatizzato di registrazione delle persone (AUPER);
+
+c.
+
+estratto dei sistemi d’informazione sulla migrazione dei Comuni e dei Cantoni; oppure
+Introdotto dal n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
+Introdotto dal n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
+
+7
+
+141.01
+d.
+
+Cittadinanza svizzera
+
+estratto del sistema d’informazione Ordipro del DFAE.
+
+2 Se il titolo di soggiorno richiesto non è comprovato chiaramente da un estratto di
+
+cui al capoverso 1, alla domanda occorre allegare altri documenti atti a dimostrare il
+diritto di dimora dello straniero della prima generazione. Entrano in particolare in
+linea di conto i documenti seguenti:
+a.
+
+atti di autorità comunali e cantonali preposte alla migrazione o di autorità
+scolastiche;
+
+b.
+
+estratti o attestazioni del registro svizzero dello stato civile;
+
+c.
+
+attestazioni di autorità fiscali che uno dei nonni è stato assoggettato all’imposta in seguito a un soggiorno in Svizzera.
 
 Capitolo 4: Disposizioni comuni
 Sezione 1: Soggiorno
@@ -511,12 +586,6 @@ e.
 
 le competenze linguistiche (art. 6);
 
-7
-
-141.01
-
-Cittadinanza svizzera
-
 f.
 
 la partecipazione alla vita economica o l’acquisizione di una formazione
@@ -530,6 +599,12 @@ l’incoraggiamento e il sostegno all’integrazione dei membri della famiglia
 2 Il rapporto d’indagine contiene altresì informazioni sulla familiarità con le condi-
 
 zioni di vita svizzere (art. 2).
+8
+
+O sulla cittadinanza
+
+141.01
+
 3 Qualora il richiedente non possa soddisfare o soddisfi a malapena i criteri di cui
 
 agli articoli 6 e 7 in quanto malato, disabile o per altre gravi circostanze personali
@@ -585,17 +660,16 @@ la Svizzera (art. 11) e all’adempimento delle altre condizioni specifiche per 
 3 Qualora il richiedente non soddisfi o soddisfi a malapena i criteri d’integrazione di
 cui agli articoli 7 e 11 capoverso 1 lettera b in quanto malato, disabile o per altre
 gravi circostanze personali (art. 9), occorre farne menzione nel rapporto d’indagine.
-
-8
-
-O sulla cittadinanza
-
-141.01
-
 4 Se i figli minorenni sono inclusi nella domanda di naturalizzazione, il rapporto
 
 d’indagine riferisce in merito a ciascun richiedente.
+
+9
+
+141.01
 Art. 20
+
+Cittadinanza svizzera
 
 Indagini in vista dell’annullamento
 (art. 34 cpv. 3 LCit)
@@ -639,13 +713,7 @@ Termine per lo svolgimento delle indagini
 
 Se è incaricata di effettuare indagini per valutare se sono adempiute le condizioni di
 naturalizzazione, l’autorità cantonale di naturalizzazione o la rappresentanza svizzera all’estero invia di norma il proprio rapporto d’indagine entro 12 mesi alla SEM.
-
-9
-
-141.01
 Art. 23
-
-Cittadinanza svizzera
 
 Termini per il trattamento presso la SEM
 
@@ -653,6 +721,13 @@ Termini per il trattamento presso la SEM
 
 naturalizzazione entro otto mesi dalla ricezione dei documenti completi inerenti alla
 domanda.
+
+10
+
+O sulla cittadinanza
+
+141.01
+
 2 Di norma decide in merito alla naturalizzazione agevolata o alla reintegrazione
 entro 12 mesi dalla ricezione del rapporto d’indagine dell’autorità cantonale competente o della rappresentanza svizzera all’estero.
 
@@ -661,7 +736,7 @@ Art. 24
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20042 sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20044 sugli emolumenti.
 Art. 25
 
 Emolumenti riscossi
@@ -687,8 +762,8 @@ l’articolo 21 LCit
 
 500
 
-per le decisioni inerenti alle restanti naturalizzazioni agevolate e
-per le decisioni di reintegrazione di persone che:
+per le decisioni inerenti alle restanti naturalizzazioni agevolate e per le
+decisioni di reintegrazione di persone che:
 1. al momento della domanda sono maggiorenni
 2. al momento della domanda sono minorenni
 
@@ -723,16 +798,6 @@ SEM non riscuote alcun emolumento.
 
 emolumenti seguenti a favore delle competenti autorità cantonali per le loro attività
 qui appresso:
-
-2
-
-10
-
-RS 172.041.1
-
-O sulla cittadinanza
-
-141.01
 Fr.
 
 a.
@@ -747,12 +812,22 @@ il controllo dei dati di stato civile delle persone residenti all’estero
 al massimo 400
 100
 
+4
+
+RS 172.041.1
+
+11
+
+141.01
+
+Cittadinanza svizzera
+
 Art. 26
 
 Emolumenti delle rappresentanze svizzere all’estero
 
 Per le loro prestazioni nel contesto delle naturalizzazioni le rappresentanze all’estero
-riscuotono emolumenti secondo l’ordinanza del 7 ottobre 20153 sugli emolumenti
+riscuotono emolumenti secondo l’ordinanza del 7 ottobre 20155 sugli emolumenti
 del DFAE.
 Art. 27
 
@@ -780,10 +855,10 @@ gli emolumenti destinati all’autorità cantonale competente.
 
 di cui al capoverso 2. Se il versamento anticipato non è effettuato entro tale termine,
 la SEM non entra nel merito della domanda di naturalizzazione.
-4 All’estero gli emolumenti devono essere versati nella valuta del rispettivo Paese.
+4 All’estero gli emolumenti devono essere versati nella valuta locale. Nei Paesi
 
-Nei Paesi senza valuta convertibile, previa intesa con il Dipartimento federale degli
-affari esteri (DFAE) gli emolumenti possono essere riscossi in un’altra valuta.
+senza valuta convertibile gli emolumenti possono essere riscossi in un’altra valuta
+previa intesa con il DFAE.6
 5 Il tasso di cambio delle valute di cui al capoverso 4 è fissato dalle rappresentanze
 diplomatiche e consolari svizzere secondo le istruzioni del DFAE.
 
@@ -799,17 +874,6 @@ dispendio notevolmente superiore o inferiore alla media.
 
 interviene un aumento o una riduzione degli emolumenti, la SEM fattura o rimborsa
 la differenza al richiedente.
-
-3
-
-RS 191.11
-
-11
-
-141.01
-
-Cittadinanza svizzera
-
 Art. 29
 
 Incasso in caso di svincolo dalla cittadinanza svizzera
@@ -817,6 +881,19 @@ Incasso in caso di svincolo dalla cittadinanza svizzera
 
 Se l’autorità cantonale riscuote un emolumento per il trattamento di una domanda di
 svincolo, l’incasso è di sua competenza.
+
+5
+6
+
+12
+
+RS 191.11
+Nuovo testo giusta il n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018
+(RU 2018 533).
+
+O sulla cittadinanza
+
+141.01
 
 Sezione 6: Revoca
 Art. 30
@@ -829,7 +906,7 @@ Revoca della cittadinanza
 a.
 
 commette un crimine o un delitto secondo gli articoli 266, 266bis, 272–274,
-275, 275bis e 275ter del Codice penale (CP)4;
+275, 275bis e 275ter del Codice penale (CP)7;
 
 b.
 
@@ -859,22 +936,15 @@ Art. 31
 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato.
-
-4
-
-12
-
-RS 311.0
-
-O sulla cittadinanza
-
 Art. 32
-
-141.01
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
+
+7
+
+RS 311.0
 
 13
 
@@ -890,19 +960,19 @@ I
 Sono abrogate:
 1.
 
-l’ordinanza del 23 novembre 20055 sulle tasse LCit;
+l’ordinanza del 23 novembre 20058 sulle tasse LCit;
 
 2.
 
-l’ordinanza del 20 dicembre 20006 relativa all’introduzione del passaporto 2003.
+l’ordinanza del 20 dicembre 20009 relativa all’introduzione del passaporto 2003.
 
 II
 Gli atti normativi qui appresso sono modificati come segue:
-…7
+…10
 
-5
-6
-7
+8
+9
+10
 
 14
 
