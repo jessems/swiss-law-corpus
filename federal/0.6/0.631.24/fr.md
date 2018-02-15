@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes)"
 lang: "fr"
-version: "2017-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20170511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20170511-fr-pdf-a.pdf"
+version: "2018-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20180216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20180216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 septembre 19941
 Instrument de ratification déposé par la Suisse le 11 mai 1995
 Entrée en vigueur pour la Suisse le 1er août 1995
 
-(Etat le 11 mai 2017)
+(Etat le 16 février 2018)
 
 Préambule
 Les Parties contractantes à la présente Convention, élaborée sous les auspices du
@@ -3348,7 +3348,7 @@ Annexe, en ce qui concerne la suspension partielle des taxes à l’importation.
 
 Régime général douanier
 
-Champ d’application de la convention le 12 août 201525
+Champ d’application de la Convention le 16 février 201825
 Etats parties
 
 Ratification
@@ -3382,17 +3382,17 @@ Géorgie
 Grèce*
 Hong Kong* a
 Hongrie*
+Indonésie
+Iran
 Irlande*
 Italie*
 Jordanie*
 Kazakhstan
+Koweït
 Lettonie*
 Liechtenstein*
 Lituanie*
 Luxembourg*
-Macédoine*
-Madagascar
-Mali*
 
 18 mai
 28 mai
@@ -3422,17 +3422,17 @@ Mali*
 18 juin
 15 février
 31 janvier
+17 novembre
+20 septembre
 18 juin
 18 juin
 24 juin
 21 août
+12 mars
 16 juillet
 11 mai
 26 février
 18 juin
-21 avril
-2 juin
-8 octobre
 
 25
 
@@ -3468,17 +3468,17 @@ Entrée en vigueur
 1997 A
 1995 A
 2005
+2014 A
+2016 A
 1997
 1997
 1992 A
 2013 A
+2017 A
 1999 A
 1995
 1998 A
 1997
-2006 A
-2008
-2004 A
 
 18 août
 28 août
@@ -3508,17 +3508,17 @@ Entrée en vigueur
 18 septembre
 15 mai
 30 avril
+17 février
+20 décembre
 18 septembre
 18 septembre
 27 novembre
 21 novembre
+12 juin
 16 octobre
 11 août
 26 mai
 18 septembre
-21 juillet
-2 septembre
-8 janvier
 
 2004
 2009
@@ -3548,19 +3548,19 @@ Entrée en vigueur
 1997
 1995
 2005
+2015
+2016
 1997
 1997
 1993
 2013
+2017
 1999
 1995
 1998
 1997
-2006
-2008
-2005
 
-RO 2005 2622, 2006 2121, 2007 1901, 2012 413, 2015 2929.
+RO 1995 4685, 2006 2121, 2007 1901, 2012 413, 2015 2929, 2018 969.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -3573,6 +3573,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Macédoine*
+Madagascar
+Mali*
 Malte*
 Maurice*
 Moldova
@@ -3602,6 +3605,9 @@ Ukraine*
 Union européenne (UE)*
 Zimbabwe*
 
+21 avril
+2 juin
+8 octobre
 8 janvier
 7 juin
 2 février
@@ -3633,6 +3639,9 @@ Zimbabwe*
 
 Entrée en vigueur
 
+2006 A
+2008
+2004 A
 2001 A
 1995 A
 2009
@@ -3662,6 +3671,9 @@ Entrée en vigueur
 1997
 1992
 
+21 juillet
+2 septembre
+8 janvier
 8 avril
 7 septembre
 2 mai
@@ -3691,6 +3703,9 @@ Entrée en vigueur
 18 septembre
 27 novembre
 
+2006
+2008
+2005
 2001
 1995
 2009
@@ -3721,9 +3736,10 @@ Entrée en vigueur
 1993
 
 * Réserves et déclarations.
-Le texte des réserves à l’égard de certaines dispositions des annexes peut être consulté
-auprès de la Direction générale des douanes, section des affaires internationales,
-3003 Berne.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du Site Internet
+de l’Organisation mondiale des douanes: http://wcoomdpublications.org ou obtenu auprès
+de la Direction générale des douanes, section des affaires internationales, 3003 Berne.
 a Administration des douanes
 
 75

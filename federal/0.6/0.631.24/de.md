@@ -4,23 +4,23 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen)"
 lang: "de"
-version: "2017-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20170511/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20170511-de-pdf-a.pdf"
+version: "2018-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20180216/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20180216-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung 1
+Übersetzung
 
 0.631.24
 
 Übereinkommen
 über die vorübergehende Verwendung
 Abgeschlossen in Istanbul am 26. Juni 1990
-Von der Bundesversammlung genehmigt am 21. September 19942
+Von der Bundesversammlung genehmigt am 21. September 19941
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1995
 In Kraft getreten für die Schweiz am 11. August 1995
 
-(Stand am 11. Mai 2017)
+(Stand am 16. Februar 2018)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens, das im Rahmen des Rates für die
@@ -44,10 +44,9 @@ und touristischer Belange zu erleichtern, in der Erwägung, dass die Einführung
 standardisierter Muster der Papiere für die vorübergehende Verwendung als internationale Zollpapiere mit internationaler Sicherheit zur Erleichterung der Verfahren
 der vorübergehenden Verwendung in den Fällen beiträgt, in denen ein Zollpapier
 und Sicherheitsleistung erforderlich sind,
+sind wie folgt übereingekommen:
 AS 1995 4685; BBl 1994 II 1
 1
-Übersetzung des französischen Originaltextes.
-2
 AS 1995 4683
 
 1
@@ -55,8 +54,6 @@ AS 1995 4683
 0.631.24
 
 Zollordnung im Allgemeinen
-
-sind wie folgt übereingekommen:
 
 Kapitel I
 Allgemeine Bestimmungen
@@ -117,7 +114,7 @@ Vorübergehende Verwendung. Übereink.
 g)
 
 «Rat»
-die Organisation, die durch das am 15. Dezember 19503 in Brüssel geschlossene Abkommen über die Gründung eines Rates für die Zusammenarbeit auf
+die Organisation, die durch das am 15. Dezember 19502 in Brüssel geschlossene Abkommen über die Gründung eines Rates für die Zusammenarbeit auf
 dem Gebiete des Zollwesens geschaffen worden ist;
 
 h)
@@ -151,7 +148,7 @@ Art. 4
 (1) Wird in einer Anlage nichts anderes bestimmt, so ist jede Vertragspartei berechtigt, für die vorübergehende Verwendung von Waren (einschliesslich Beförderungsmittel) die Vorlage eines Zollpapiers und die Leistung einer Sicherheit zu
 verlangen.
 
-3
+2
 
 SR 0.631.121.2
 
@@ -320,8 +317,8 @@ Austausch von Auskünften
 Art. 21
 Auf Ersuchen und im Rahmen der nationalen Rechtsvorschriften erteilen die Vertragsparteien einander die für die Durchführung dieses Übereinkommens erforderlichen Auskünfte.
 
-Elektronische Datenverarbeitungstechniken4
-Art. 21a5
+Elektronische Datenverarbeitungstechniken3
+Art. 21a4
 Alle für die Durchführung dieses Übereinkommens erforderlichen Formalitäten
 können elektronisch mittels von den Vertragsparteien genehmigter elektronischer
 Datenverarbeitungstechniken vorgenommen werden.
@@ -333,8 +330,8 @@ Art. 22
 (1) Um die Durchführung dieses Übereinkommens, die zu seiner einheitlichen
 Auslegung und Anwendung geeigneten Massnahmen und etwaige Änderungsvorschläge zu prüfen, wird ein Verwaltungsausschuss eingesetzt. Der Verwaltungsausschuss beschliesst über die Einbeziehung neuer Anlagen in dieses Übereinkommen.
 (2) Die Vertragsparteien sind Mitglieder des Verwaltungsausschusses. Der Ausschuss kann beschliessen, die zuständigen Verwaltungen der in Artikel 24 bezeichneten Mitglieder, Staaten oder Zollgebiete, die keine Vertragsparteien sind, oder die
+3
 4
-5
 
 8
 
@@ -606,7 +603,7 @@ angenommen.
 
 Registrierung und verbindlicher Wortlaut
 Art. 34
-Nach Artikel 102 der Charta der Vereinten Nationen6 wird dieses Übereinkommen
+Nach Artikel 102 der Charta der Vereinten Nationen5 wird dieses Übereinkommen
 auf Antrag des Depositars beim Sekretariat der Vereinten Nationen registriert.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Istanbul am 26. Juni 1990 in einer Urschrift in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist. Der Depositar
@@ -614,7 +611,7 @@ wird ersucht, verbindliche Übersetzungen in arabischer, chinesischer, russische
 spanischer Sprache anzufertigen und zu verteilen.
 (Es folgen die Unterschriften)
 
-6
+5
 
 SR 0.120
 
@@ -917,14 +914,14 @@ Art. 18
 (2) Andere Vorbehalte zu dieser Anlage sind nicht zulässig.
 Art. 19
 (1) Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens das Zollabkommen über das Carnet A.T.A. für die vorübergehende Einfuhr
-von Waren (A.T.A.-Abkommen), Brüssel, 6. Dezember 19617, in den Beziehungen
+von Waren (A.T.A.-Abkommen), Brüssel, 6. Dezember 19616, in den Beziehungen
 zwischen den Vertragsparteien, die diese Anlage angenommen haben und die Vertragsparteien des genannten Übereinkommens sind, ausser Kraft und tritt an dessen
 Stelle.
 (2) Unbeschadet der Bestimmungen des Absatzes 1 sind Carnets ATA, die vor
 Inkrafttreten dieser Anlage nach dem A.T.A.-Abkommen ausgestellt worden sind,
 anzuerkennen, bis die Vorgänge, für die sie ausgestellt wurden, abgeschlossen sind.
 
-7
+6
 
 SR 0.631.244.57
 
@@ -954,7 +951,7 @@ The size of the ATA carnet shall be 396  210 mm and that of the vouchers
 Vorübergehende Verwendung. Übereink.
 
 0.631.24
-Anhang II zu Anlage A8
+Anhang II zu Anlage A7
 Appendix Il to Annex A
 
 Vordruck des Carnets CPD
@@ -972,7 +969,7 @@ The size of the CPD carnet shall be 21 × 29,7 cm.
 The issuing association shall insert its name on each voucher and shall include the
 initials of the international guaranteeing chain to which it belongs.
 
-8
+7
 
 Fassung gemäss der vom Verwaltungsausschuss am 16. Okt. 2015 und vom EFD am
 2. Dez. 2016 angenommenene Änd., in Kraft getreten für die Schweiz am 11. Mai 2017
@@ -1028,14 +1025,14 @@ Art. 2
 (1) Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
 zugelassen:
 
-9
+8
 
 26
 
 a)
 
 Waren, die auf einer Veranstaltung ausgestellt oder vorgeführt werden sollen, einschliesslich der in den Anlagen zum Abkommen über die Einfuhr
-von Gegenständen erzieherischen, wissenschaftlichen oder kulturellen Charakters, UNESCO, New York, 22. November 19509 und dem dazugehörigen
+von Gegenständen erzieherischen, wissenschaftlichen oder kulturellen Charakters, UNESCO, New York, 22. November 19508 und dem dazugehörigen
 Protokoll, Nairobi, 26. November 1976, genannten Gegenstände;
 
 b)
@@ -1176,11 +1173,11 @@ Bezug auf die Bestimmungen des Artikels 5 Absatz 1 Buchstabe a) dieser Anlage
 einlegen.
 Art. 9
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
-das Zollabkommen über Erleichterungen für die Einfuhr von Waren, die auf Ausstellungen, Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet werden sollen, Brüssel, 8. Juni 196110, in den Beziehungen zwischen den
+das Zollabkommen über Erleichterungen für die Einfuhr von Waren, die auf Ausstellungen, Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet werden sollen, Brüssel, 8. Juni 19619, in den Beziehungen zwischen den
 Vertragsparteien, die diese Anlage angenommen haben und die Vertragsparteien des
 genannten Zollabkommens sind, ausser Kraft und tritt an dessen Stelle.
 
-10
+9
 
 SR 0.631.244.56
 
@@ -1190,7 +1187,7 @@ SR 0.631.244.56
 
 Zollordnung im Allgemeinen
 
-Anlage B.2.11
+Anlage B.2.10
 
 Anlage über Berufsausrüstung
 Kapitel I
@@ -1225,7 +1222,7 @@ Art. 2
 Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
 zugelassen:
 
-11
+10
 
 30
 
@@ -1302,11 +1299,11 @@ Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
 Art. 8
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
 das Zollabkommen über die vorübergehende Einfuhr von Berufsausrüstung, Brüssel,
-8. Juni 196112, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage
+8. Juni 196111, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage
 angenommen haben und die Vertragsparteien des genannten Zollabkommens sind,
 ausser Kraft und tritt an dessen Stelle.
 
-12
+11
 
 32
 
@@ -1608,7 +1605,7 @@ Wartung erfordert besondere Techniken sowie Fähigkeiten oder Kenntnisse.
 
 Zollordnung im Allgemeinen
 
-Anlage B.3.13
+Anlage B.3.12
 
 Anlage über Behälter, Paletten, Umschliessungen, Muster und
 andere im Rahmen eines Handelsgeschäfts eingeführte Waren
@@ -1650,7 +1647,7 @@ zusammen befördert werden.
 Der Begriff «Behälter» schliesst weder Fahrzeuge noch deren Zubehör oder
 Ersatzteile noch Umschliessungen oder Paletten ein. Abnehmbare Karosserien gelten als Behälter;
 
-13
+12
 
 38
 
@@ -1829,30 +1826,30 @@ die folgenden Abkommen und Bestimmungen in den Beziehungen zwischen den
 Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der
 genannten Abkommen sind, ausser Kraft und tritt an deren Stelle:
 
+13
 14
 15
 16
-17
 
 42
 
 –
 
-Europäisches Abkommen über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden, Genf, 9. Dezember 196014;
+Europäisches Abkommen über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden, Genf, 9. Dezember 196013;
 
 –
 
 Zollabkommen über die vorübergehende Einfuhr von Umschliessungen,
-Brüssel, 6. Oktober 196015;
+Brüssel, 6. Oktober 196014;
 
 –
 
 Artikel 2 bis 11 und Anlagen 1 (Absätze 1 und 2) bis 3 des Zollabkommens
-über Behälter, Genf, 2. Dezember 197216;
+über Behälter, Genf, 2. Dezember 197215;
 
 –
 
-Artikel 3, 5 und 6 (1.b und 2) des Internationalen Abkommens zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, Genf, 7. November 195217.
+Artikel 3, 5 und 6 (1.b und 2) des Internationalen Abkommens zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, Genf, 7. November 195216.
 
 SR 0.631.250.12
 SR 0.631.244.53
@@ -2081,15 +2078,15 @@ Art. 7
 Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
 Art. 8
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
-das Zollabkommen über Betreuungsgut für Seeleute, Brüssel, 1. Dezember 196418,
+das Zollabkommen über Betreuungsgut für Seeleute, Brüssel, 1. Dezember 196417,
 das Zollübereinkommen über die vorübergehende Einfuhr von wissenschaftlichem
-Gerät, Brüssel, 11. Juni 196819, und das Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material, Brüssel, 8. Juni 197020, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und
+Gerät, Brüssel, 11. Juni 196818, und das Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material, Brüssel, 8. Juni 197019, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und
 Vertragsparteien der genannten Zollabkommen sind, ausser Kraft und tritt an deren
 Stelle.
 
+17
 18
 19
-20
 
 SR 0.631.145.273
 SR 0.631.242.011
@@ -2296,11 +2293,11 @@ Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
 Art. 7
 Diese Anlage setzt mit ihrem Inkrafttreten nach Artikel 27 des Übereinkommens die
 Artikel 2 und 5 des Abkommens über die Zollerleichterungen im Reiseverkehr, New
-York, 4. Juni 195421, in den Beziehungen zwischen den Vertragsparteien, die diese
+York, 4. Juni 195420, in den Beziehungen zwischen den Vertragsparteien, die diese
 Anlage angenommen haben und Vertragsparteien des genannten Abkommens sind,
 ausser Kraft und tritt an deren Stelle.
 
-21
+20
 
 54
 
@@ -2553,11 +2550,11 @@ Der Anhang dieser Anlage ist Bestandteil dieser Anlage.
 Art. 7
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
 das Zusatzprotokoll zum Abkommen über die Zollerleichterungen im Reiseverkehr,
-betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, New York, 4. Juni 195422, in den Beziehungen zwischen den Vertragsparteien,
+betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, New York, 4. Juni 195421, in den Beziehungen zwischen den Vertragsparteien,
 die diese Anlage angenommen haben und Vertragsparteien des genannten Protokolls
 sind, ausser Kraft und tritt an dessen Stelle.
 
-22
+21
 
 SR 0.631.250.211
 
@@ -2923,14 +2920,14 @@ einlegen.
 Art. 11
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
 das Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge,
-New York, 4. Juni 195423, das Zollabkommen über die vorübergehende Einfuhr
-gewerblicher Strassenfahrzeuge, Genf, 18. Mai 195624 und das Zollabkommen über
-die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch, Genf, 18. Mai 195625, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der genannten
+New York, 4. Juni 195422, das Zollabkommen über die vorübergehende Einfuhr
+gewerblicher Strassenfahrzeuge, Genf, 18. Mai 195623 und das Zollabkommen über
+die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch, Genf, 18. Mai 195624, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der genannten
 Zollabkommen sind, ausser Kraft und tritt an deren Stelle.
 
+22
 23
 24
-25
 
 68
 
@@ -3144,7 +3141,7 @@ Artikel 2 dieser Anlage in Bezug auf die teilweise Befreiung von den Eingangsabg
 
 Zollordnung im Allgemeinen
 
-Geltungsbereich am 12. August 201526
+Geltungsbereich am 16. Februar 201825
 Vertragsstaaten
 
 Ratifikation
@@ -3173,12 +3170,15 @@ Frankreich*
 Georgien
 Griechenland*
 Hongkong* a
+Indonesien
+Iran
 Irland*
 Italien*
 Jordanien*
 Kasachstan
 Katar*
 Kroatien*
+Kuwait
 Lettland*
 Liechtenstein*
 Litauen*
@@ -3189,9 +3189,6 @@ Malta*
 Mauritius*
 Mazedonien*
 Moldau
-Mongolei*
-Montenegro
-Niederlande*
 
 28. Mai
 2009
@@ -3234,6 +3231,8 @@ Niederlande*
 1997 B
 15. Februar
 1995 B
+17. November 2014 B
+20. September 2016 B
 18. Juni
 1997
 18. Juni
@@ -3245,6 +3244,8 @@ Niederlande*
 10. September 2014 B
 1. März
 1999 B
+12. März
+2017 B
 16. Juli
 1999 B
 11. Mai
@@ -3265,12 +3266,6 @@ Niederlande*
 2006 B
 2. Februar
 2009
-5. Juni
-2003 B
-23. Juni
-2008
-18. Juni
-1997
 
 28. August
 2009
@@ -3304,6 +3299,9 @@ Niederlande*
 18. September 1997
 15. Mai
 1995
+17. Februar
+2015
+20. Dezember 2016
 18. September 1997
 18. September 1997
 27. November 1993
@@ -3311,6 +3309,8 @@ Niederlande*
 10. Dezember 2014
 1. Juni
 1999
+12. Juni
+2017
 16. Oktober
 1999
 11. August
@@ -3328,15 +3328,12 @@ Niederlande*
 2006
 2. Mai
 2009
-5. September 2003
-23. September 2008
-18. September 1997
 
-26
+25
 
 74
 
-AS 2005 2622, 2006 2121, 2007 1901, 2012 413 und 2015 2929.
+AS 1995 4685, 2006 2121, 2007 1901, 2012 413, 2015 2929 und 2018 969.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -3351,6 +3348,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mongolei*
+Montenegro
+Niederlande*
 Nigeria*
 Oman
 Österreich*
@@ -3379,6 +3379,12 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Zypern*
 
+5. Juni
+2003 B
+23. Juni
+2008
+18. Juni
+1997
 10. Juni
 1993
 11. Januar
@@ -3426,6 +3432,9 @@ Zypern*
 25. Oktober
 2004 B
 
+5. September 2003
+23. September 2008
+18. September 1997
 27. November 1993
 11. April
 2013
@@ -3482,7 +3491,7 @@ a Zollverwaltung
 Zollordnung im Allgemeinen
 
 Vorbehalte und Erklärungen
-Schweiz27
+Schweiz26
 Die Schweiz hat folgende Anlagen mit Vorbehalten angenommen:
 Anlage A
 
@@ -3535,13 +3544,13 @@ Anlage D
 über Tiere.
 
 Das Übereinkommen gilt für das Fürstentum Liechtenstein, solange dieses durch
-einen Zollanschlussvertrag28 an die Schweizerische Eidgenossenschaft gebunden ist.
+einen Zollanschlussvertrag27 an die Schweizerische Eidgenossenschaft gebunden ist.
 
-Geltungsbereich der Anlagen am 10. April 200629
+Geltungsbereich der Anlagen am 10. April 200628
 
+26
 27
 28
-29
 
 76
 

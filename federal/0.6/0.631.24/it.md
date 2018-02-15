@@ -4,26 +4,26 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2017-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20170511/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20170511-it-pdf-a.pdf"
+version: "2018-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20180216/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20180216-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.631.24
 
 Convenzione
 relativa all’ammissione temporanea
 Conclusa a Istanbul il 26 giugno 1990
-Approvata dall’Assemblea federale il 21 settembre 19942
+Approvata dall’Assemblea federale il 21 settembre 19941
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 11 maggio 2017)
+(Stato 16 febbraio 2018)
 
 Preambolo
-Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
+Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale
 constatando l’attuale insoddisfacente situazione dovuta al moltiplicarsi e alla
 dispersione delle convenzioni doganali internazionali relative all’ammissione temporanea;
 considerando che questa situazione potrebbe ulteriormente aggravarsi se altri casi di
@@ -43,12 +43,9 @@ doganali, che costituisce uno dei principali obiettivi del Consiglio di cooperaz
 doganale;
 decise a facilitare l’ammissione temporanea semplificando e armonizzando le relative procedure, perseguendo obiettivi di carattere economico, umanitario, culturale,
 sociale o turistico;
-considerando che l’adozione di modelli standardizzati di titoli di ammissione temporanea, in quanto documenti doganali internazionali corredati di una garanzia
 
 RU 1995 4685; FF 1994 II 1
 1
-Dal testo originale francese.
-2
 RU 1995 4683
 
 1
@@ -57,6 +54,7 @@ RU 1995 4683
 
 Ordinamento generale delle dogane
 
+considerando che l’adozione di modelli standardizzati di titoli di ammissione temporanea, in quanto documenti doganali internazionali corredati di una garanzia
 internazionale, contribuisce a facilitare la procedura di ammissione temporanea
 quando siano richiesti un documento doganale e una garanzia,
 hanno convenuto quanto segue:
@@ -122,7 +120,7 @@ g)
 
 «Consiglio»:
 l’organizzazione istituita dalla convenzione sull’istituzione di un Consiglio
-di cooperazione doganale, adottata a Bruxelles il 15 dicembre 19503;
+di cooperazione doganale, adottata a Bruxelles il 15 dicembre 19502;
 
 h)
 
@@ -160,7 +158,7 @@ trasporto) alla presentazione di un documento doganale e alla costituzione di un
 garanzia.
 2. Quando, in applicazione delle disposizioni del paragrafo 1, venga richiesta una
 garanzia, le persone che effettuano abitualmente operazioni di ammissione temporanea possono essere autorizzate a costituire una garanzia globale.
-3
+2
 
 RS 0.631.121.2
 
@@ -338,8 +336,8 @@ Art. 21
 Le Parti contraenti si comunicano mutualmente, a richiesta e nella misura autorizzata
 dalla normativa nazionale, le informazioni necessarie all’applicazione delle disposizioni della presente convenzione.
 
-Tecniche di trattamento elettronico dei dati4
-Art. 21a5
+Tecniche di trattamento elettronico dei dati3
+Art. 21a4
 Tutte le formalità necessarie all’attuazione delle disposizioni della presente Convenzione possono essere svolte elettronicamente mediante tecniche di trattamento
 elettronico dei dati approvate dalle Parti contraenti.
 
@@ -349,8 +347,8 @@ Comitato di gestione
 Art. 22
 1. Viene costituito un comitato di gestione incaricato di esaminare l’applicazione
 della presente convenzione e di predisporre qualsiasi misura atta a garantire l’interpretazione e l’applicazione uniforme e di esaminare qualsiasi emendamento proposto. Esso decide l’incorporazione nella presente convenzione di nuovi allegati.
-2. Le Parti contraenti sono membri del comitato di gestione. Il comitato può decidere che l’amministrazione competente di qualsiasi membro, Stato o territorio doga4
-5
+2. Le Parti contraenti sono membri del comitato di gestione. Il comitato può decidere che l’amministrazione competente di qualsiasi membro, Stato o territorio doga3
+4
 
 8
 
@@ -624,8 +622,10 @@ Art. 33
 strumento di ratifica o di adesione.
 2. Si reputa che ogni Parte contraente che accetti un allegato abbia accettato gli
 emendamenti di tale allegato entrati in vigore alla data in cui ha notificato al depositario la propria accettazione, salvo il caso in cui abbia formulato riserve conformemente alle disposizioni dell’articolo 29.
+
+Registrazione e testi autentici
 Art. 34
-Conformemente all’articolo 102 dello Statuto delle Nazioni Unite6 la presente convenzione è registrata presso il Segretariato delle Nazioni Unite, a richiesta del depositario.
+Conformemente all’articolo 102 dello Statuto delle Nazioni Unite5 la presente convenzione è registrata presso il Segretariato delle Nazioni Unite, a richiesta del depositario.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
 Fatto a Istanbul, il ventisei giugno millenovecentonovanta in un solo esemplare in
 inglese e in francese, i due testi facenti ugualmente fede. Il depositario è invitato a
@@ -633,7 +633,7 @@ predisporre e a trasmettere traduzioni ufficiali della presente convenzione in a
 cinese, spagnolo e russo.
 (Seguono le firme)
 
-6
+5
 
 RS 0.120
 
@@ -970,10 +970,10 @@ cui all’articolo 29 della presente convenzione, in merito all’accettazione d
 ATA per il traffico postale.
 2. Sul presente allegato non possono essere formulate altre riserve.
 Art. 19
-1. Al momento dell’entrata in vigore il presente allegato, conformemente alle disposizioni dell’articolo 27 della presente convenzione, abroga e sostituisce la convenzione doganale sul «carnet ATA» per l’ammissione temporanea delle merci (Bruxelles, 6 dicembre 19617 negli scambi tra le Parti contraenti che hanno accettato tale
+1. Al momento dell’entrata in vigore il presente allegato, conformemente alle disposizioni dell’articolo 27 della presente convenzione, abroga e sostituisce la convenzione doganale sul «carnet ATA» per l’ammissione temporanea delle merci (Bruxelles, 6 dicembre 19616 negli scambi tra le Parti contraenti che hanno accettato tale
 allegato e che sono Parti contraenti della predetta convenzione.
 
-7
+6
 
 22
 
@@ -1013,7 +1013,7 @@ The size of the ATA carnet shall be 396 × 210 mm and that of the vouchers 297 �
 Ammissione temporanea. Conv.
 
 0.631.24
-Appendice II all’Allegato A8
+Appendice II all’Allegato A7
 
 Modello di Carnet CPD
 Il carnet utilizzato per le operazioni CPD in una regione specifica può essere stampato in una combinazione di altre lingue ufficiali delle Nazioni Unite, purché una di
@@ -1029,7 +1029,7 @@ The size of the CPD carnet shall be 21 × 29,7 cm.
 The issuing association shall insert its name on each voucher and shall include the
 initials of the international guaranteeing chain to which it belongs.
 
-8
+7
 
 Nuovo testo giusta la mod. approvata dal Comitato di gestione della Conv. il 16 ott. 2015
 e dal DFF il 2 dic. 2016, in vigore per la Svizzera dall’11 mag. 2017 (RU 2017 451).
@@ -1081,14 +1081,14 @@ Art. 2
 presente convenzione:
 a)
 
-9
+8
 
 26
 
 le merci destinate ad essere esposte o a formare oggetto di dimostrazione nel
 corso di una manifestazione, compreso il materiale di cui agli allegati
 dell’accordo per l’importazione di oggetti a carattere educativo, scientifico o
-culturale (UNESCO, Nuova York, 22 novembre 19509 e relativo protocollo
+culturale (UNESCO, Nuova York, 22 novembre 19508 e relativo protocollo
 (Nairobi, 26 novembre 1976);
 
 RS 0.631.145.141
@@ -1231,10 +1231,10 @@ Art. 9
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 per l’importazione di merci destinate a esposizioni, fiere e congressi (Bruxelles, 8
-giugno 196110 negli scambi tra le Parti contraenti che hanno accettato il presente
+giugno 19619 negli scambi tra le Parti contraenti che hanno accettato il presente
 allegato e che sono Parti contraenti della predetta convenzione.
 
-10
+9
 
 RS 0.631.244.56
 
@@ -1244,7 +1244,7 @@ RS 0.631.244.56
 
 Ordinamento generale delle dogane
 
-Allegato B. 2.11
+Allegato B. 2.10
 
 Allegato relativo al materiale professionale
 Capitolo I:
@@ -1283,7 +1283,7 @@ Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione:
 
-11
+10
 
 30
 
@@ -1363,10 +1363,10 @@ Art. 8
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 relativa all’importazione temporanea di materiale professionale (Bruxelles, 8 giugno
-196112, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
+196111, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
 che sono Parti contraenti della predetta convenzione.
 
-12
+11
 
 32
 
@@ -1681,7 +1681,7 @@ K. Attrazioni da fiera, per quanto il funzionamento o la manutenzione di tale ma
 
 Ordinamento generale delle dogane
 
-Allegato B.3.13
+Allegato B.3.12
 
 Allegato relativo ai contenitori, alle palette, agli imballaggi, ai
 campioni e alle altre merci importate nel quadro di
@@ -1720,7 +1720,7 @@ v) che è progettato in modo da essere facilmente riempito e vuotato, e
 vi) che ha un volume interno di almeno un metro cubo;
 il termine «contenitore» comprende gli accessori e l’attrezzatura del contenitore in base alla sua categoria, a condizione che siano trasportati con il contenitore. Il termine «contenitore» non comprende i veicoli, gli accessori o i
 
-13
+12
 
 38
 
@@ -1913,28 +1913,28 @@ conformemente all’articolo 27 della presente convenzione, le convenzioni e dis
 –
 
 convenzione europea relativa al regime doganale delle palette utilizzate per
-trasporti internazionali, Ginevra, 9 dicembre 196014;
+trasporti internazionali, Ginevra, 9 dicembre 196013;
 
 –
 
-convenzione doganale relativa all’importazione temporanea degli imballaggi, Bruxelles, 6 ottobre 196015;
+convenzione doganale relativa all’importazione temporanea degli imballaggi, Bruxelles, 6 ottobre 196014;
 
 –
 
-articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale relativa ai contenitori, Ginevra, 2 dicembre 197216;
+articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale relativa ai contenitori, Ginevra, 2 dicembre 197215;
 
 –
 
 articoli 3, 5 e 6 (1.b e 2) della convenzione internazionale per facilitare
 l’importazione dei campioni commerciali e del materiale pubblicitario,
-Ginevra, 7 novembre 195217,
+Ginevra, 7 novembre 195216,
 negli scambi tra le Parti contraenti che hanno accettato il presente allegato e che
 sono Parti contraenti delle predette convenzioni.
 
+13
 14
 15
 16
-17
 
 42
 
@@ -2179,15 +2179,15 @@ Art. 8
 Al momento della sua entrata in vigore il presente allegato, conformemente
 all’articolo 27 della presente convenzione, abroga e sostituisce la convenzione
 doganale relativa al materiale ricreativo destinato alla gente di mare (Bruxelles,
-1° dicembre 196418, la convenzione doganale relativa all’importazione temporanea
-di materiale scientifico (Bruxelles, Il giugno 196819, e la convenzione doganale
+1° dicembre 196417, la convenzione doganale relativa all’importazione temporanea
+di materiale scientifico (Bruxelles, Il giugno 196818, e la convenzione doganale
 relativa all’importazione temporanea di materiale pedagogico (Bruxelles, 8 giugno
-197020, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
+197019, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
 che sono Parti contraenti delle predette convenzioni.
 
+17
 18
 19
-20
 
 RS 0.631.145.273
 RS 0.631.242.011
@@ -2399,9 +2399,9 @@ Art. 7
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, le disposizioni degli
 articoli da 2 a 5 della convenzione sulle facilitazioni doganali a favore del turismo,
-(Nuova York, 4 giugno 195421, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
+(Nuova York, 4 giugno 195420, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
 
-21
+20
 
 54
 
@@ -2643,10 +2643,10 @@ Al momento della sua entrata in vigore il presente allegato abroga e sostituisce
 conformemente all’articolo 27 della presente convenzione, il Protocollo aggiuntivo
 alla convenzione sulle facilitazioni doganali a favore del turismo, relativo
 all’importazione di documenti e di materiale di propaganda turistica, (Nuova York, 4
-giugno 195422, negli scambi tra le Parti contraenti che hanno accettato il presente
+giugno 195421, negli scambi tra le Parti contraenti che hanno accettato il presente
 allegato e che sono Parti contraenti del predetto Protocollo.
 
-22
+21
 
 RS 0.631.250.211
 
@@ -3017,15 +3017,15 @@ Art. 11
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 relativa all’importazione temporanea dei veicoli stradali privati (Nuova York,
-4 giugno 195423), la convenzione doganale relativa all’importazione temporanea dei
-veicoli stradali commerciali (Ginevra, 18 maggio 195624) e la convenzione doganale
+4 giugno 195422), la convenzione doganale relativa all’importazione temporanea dei
+veicoli stradali commerciali (Ginevra, 18 maggio 195623) e la convenzione doganale
 relativa alla temporanea importazione per uso privato di aerei e delle imbarcazioni
-da diporto (Ginevra, 18 maggio 195625), negli scambi tra le Parti contraenti che
+da diporto (Ginevra, 18 maggio 195624), negli scambi tra le Parti contraenti che
 hanno accettato il presente allegato e che sono Parti contraenti delle predette convenzioni.
 
+22
 23
 24
-25
 
 68
 
@@ -3217,7 +3217,7 @@ allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
 Ordinamento generale delle dogane
 
-Campo d’applicazione il 12 agosto 201526
+Campo d’applicazione il 16 febbraio 201825
 Stati partecipanti
 
 Ratifica
@@ -3250,18 +3250,18 @@ Germania*
 Giordania*
 Grecia*
 Hong Kong* a
+Indonesia
+Iran
 Irlanda*
 Italia*
 Kazakistan
+Kuwait
 Lettonia*
 Liechtenstein*
 Lituania*
 Lussemburgo*
 Macedonia*
 Madagascar
-Mali*
-Malta*
-Maurizio*
 
 28 maggio
 8 maggio
@@ -3290,20 +3290,20 @@ Maurizio*
 24 giugno
 18 giugno
 15 febbraio
+17 novembre
+20 settembre
 18 giugno
 18 giugno
 21 agosto
+12 marzo
 16 luglio
 11 maggio
 26 febbraio
 18 giugno
 21 aprile
 2 giugno
-8 ottobre
-8 gennaio
-7 giugno
 
-26
+25
 
 74
 
@@ -3336,18 +3336,18 @@ Entrata in vigore
 1992 A
 1997 A
 1995 A
+2014 A
+2016 A
 1997
 1997
 2013 A
+2017 A
 1999 A
 1995
 1998 A
 1997
 2006 A
 2008
-2004 A
-2001 A
-1995 A
 
 28 agosto
 8 agosto
@@ -3376,22 +3376,22 @@ Entrata in vigore
 27 novembre
 18 settembre
 15 maggio
+17 febbraio
+20 dicembre
 18 settembre
 18 settembre
 21 novembre
+12 giugno
 16 ottobre
 11 agosto
 26 maggio
 18 settembre
 21 luglio
 2 settembre
-8 gennaio
-8 aprile
-7 settembre
 
-RU 2006 2121, 2007 1901, 2012 413 e 2015 2929.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 1995 4685, 2006 2121, 2007 1901, 2012 413, 2015 2929 e 2018 969.
+Una versione aggiornata del campo d’applicazione e pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2009
 1998
@@ -3420,18 +3420,18 @@ del DFAE (www.dfae.admin.ch/trattati).
 1993
 1997
 1995
+2015
+2016
 1997
 1997
 2013
+2017
 1999
 1995
 1998
 1997
 2006
 2008
-2005
-2001
-1995
 
 0.631.24
 
@@ -3442,6 +3442,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Mali*
+Malta*
+Maurizio*
 Moldova
 Mongolia*
 Montenegro
@@ -3471,6 +3474,9 @@ Ungheria*
 Unione europea (UE)*
 Zimbabwe*
 
+8 ottobre
+8 gennaio
+7 giugno
 2 febbraio
 5 giugno
 23 giugno
@@ -3502,6 +3508,9 @@ Zimbabwe*
 
 Entrata in vigore
 
+2004 A
+2001 A
+1995 A
 2009
 2003 A
 2008
@@ -3531,6 +3540,9 @@ Entrata in vigore
 1997
 1992
 
+8 gennaio
+8 aprile
+7 settembre
 2 maggio
 5 settembre
 23 settembre
@@ -3560,6 +3572,9 @@ Entrata in vigore
 18 settembre
 27 novembre
 
+2005
+2001
+1995
 2009
 2003
 2008
@@ -3590,8 +3605,9 @@ Entrata in vigore
 1993
 
 * Riserve e dichiarazioni.
-Il testo delle riserve circa talune disposizioni degli all. può essere consultato presso la
-Direzione generale delle dogane, Sezione degli affari internazionali, 3003 Berna.
+Il testo delle riserve circa talune disposizioni degli all. non è pubblicato nella RU, ad
+eccezione di quello della Svizzera. Può essere consultato presso la Direzione generale delle
+dogane, Sezione degli affari internazionali, 3003 Berna.
 a Amministrazione doganale.
 
 75
@@ -3601,7 +3617,7 @@ a Amministrazione doganale.
 Ordinamento generale delle dogane
 
 Riserve e dichiarazioni
-Svizzera27
+Svizzera26
 La Svizzera ha accettato i seguenti allegati con riserve:
 Allegato A
 
@@ -3636,13 +3652,13 @@ concernente i mezzi di trasporto.
 relativo agli animali.
 
 La Convenzione si applica anche al Principato del Liechtenstein, finché esso rimane
-vincolato alla Confederazione Svizzera da un Trattato di unione doganale28.
+vincolato alla Confederazione Svizzera da un Trattato di unione doganale27.
 
-Campo d’applicazione degli allegati il 10 aprile 200629
+Campo d’applicazione degli allegati il 10 aprile 200628
 
+26
 27
 28
-29
 
 76
 
