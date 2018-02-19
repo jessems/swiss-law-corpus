@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/170815/fr"
+version: "2018-02-20"
+source: "https://www.lexfind.ch/tolv/170817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ Données personnelles
 données personnelles, du 5 octobre 2001.(14)
 3 La police peut traiter des données personnelles sensibles et établir des profils de personnalité dans la mesure où la prévention des crimes et délits ou la répression des infractions
 l’imposent. (14)
-4 Sur demande motivée d'une des autorités citées à l'alinéa 1, le service de police compétent en matière de renseignements (28) fournit un rapport portant sur les affaires mentionnées
-dans une fiche de renseignements, indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
+4 Sur demande motivée d'une des autorités citées à l'article 4, alinéa 1, (31) le service de police compétent en matière de renseignements (28) fournit un rapport portant sur les affaires
+mentionnées dans une fiche de renseignements, indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
 Art. 1A (2) Secret
 Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou fichiers de police ne peut être communiqué à des tiers, à l’exception des
 autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal).
@@ -90,11 +90,10 @@ g) l’office cantonal de la protection de la population et des affaires militai
 h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des
 institutions publiques;
 i) les communes genevoises pour les naturalisations;
-j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse (25) et le service de protection de l’adulte (25), en vue de l’application du code civil, de la
-loi sur l’office de l’enfance et de la jeunesse(25), du 28 juin 1958, de la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les
-violences domestiques, du 16 septembre 2005;(23)
-
+j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et le service de protection de l’adulte, en vue de l’application du code civil suisse, de la
+loi sur l’enfance et la jeunesse, du 1 er mars 2018, et de la loi sur les violences domestiques, du 16 septembre 2005; (32)
 k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
+
 l) le service de la consommation et des affaires vétérinaires. (20)
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2)
 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
@@ -228,6 +227,7 @@ Entrée en vigueur
 15.11.2014
 01.01.2017
 15.04.2017
+20.02.2018
 
 11.11.2008
 18.05.2010
@@ -245,6 +245,7 @@ Entrée en vigueur
 15.11.2014
 01.01.2017
 15.04.2017
+20.02.2018
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -280,3 +281,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 28. n.t. : rectification selon 7C/1, B 2 05 (1/4, 4/1 phr. 1)
 29. n.t. : rectification selon 7C/1, B 2 05 (7/2)
 30. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 3A/3, 3B/1, 3B/2, 3B/4, 3C/1, 5/1, 6/1, 15)
+31. n.t. : rectification selon 7C/1, B 2 05 (1/4)
