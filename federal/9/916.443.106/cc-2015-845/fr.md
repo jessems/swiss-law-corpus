@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180222-fr-pdf-a.pdf"
+version: "2018-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 22
-
-février 2018)
+du 18 novembre 2015 (Etat le 24 février 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -270,8 +268,8 @@ du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 du 24 mars 2017 (RO 2017 1679), du 30 mai 2017 (RO 2017 3269), du 27 juin 2017
 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017 (RO 2017 4039),
 du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017
-(RO 2018 1), du 8 févr. 2018 (RO 2018 557) et du 20 fév. 2018, en vigueur depuis
-le 22 fév. 2018 (RO 2018 861).
+(RO 2018 1), du 8 févr. 2018 (RO 2018 557), du 20 fév. 2018 (RO 2018 861) et du
+22 fév. 2018, en vigueur depuis le 24 fév. 2018 (RO 2018 867).
 
 4
 
@@ -882,10 +880,10 @@ règlement (UE) 2017/893, JO L 138 du 25.5.2017, p. 92.
 2011/163/UE
 
 Décision 2011/163/UE de la Commission du 16 mars 2011 relative
-à l’approbation des plans soumis par les pays tiers conformément à
-l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
+à l’approbation des plans soumis par les pays tiers conformément
+à l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
 p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2017/903, JO L 138 du 25.5.2017, p. 189.
+2018/233, JO L 45 du 17.2.2018, p. 33.
 
 66. Décision
 d’exécution
