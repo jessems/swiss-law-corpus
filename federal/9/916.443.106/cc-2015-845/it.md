@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180222-it-pdf-a.pdf"
+version: "2018-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 22 febbraio 2018)
+del 18 novembre 2015 (Stato 24 febbraio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -260,7 +260,8 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 (RU 2017 1679), del 30 mag. 2017 (RU 2017 3269), del 27 giu. 2017 (RU 2017 3635),
 dell’8 ago. 2017 (RU 2017 3969), del 16 ago. 2017 (RU 2017 4039), del 28 nov. 2017
 (RU 2017 6511), del 27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1), dell’8
-feb. 2018 (RU 2018 557) e del 20 feb. 2018, in vigore dal 22 feb. 2018 (RU 2018 861).
+feb. 2018 (RU 2018 557), del 20 feb. 2018 (RU 2018 861) e del 22 feb. 2018, in vigore
+dal 24 feb. 2018 (RU 2018 867).
 
 4
 
@@ -811,7 +812,7 @@ Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
 relativa all’approvazione dei piani presentati da paesi terzi a norma
 dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
-(UE) 2017/903, GU L 138 del 25.5.2017, pag. 189.
+(UE) 2018/233, GU L 45 del 17.2.2018, pag. 33.
 
 11
 
