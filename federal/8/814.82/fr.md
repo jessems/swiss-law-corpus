@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20170501-fr-pdf-a.pdf"
+version: "2018-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180227-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la Convention de Rotterdam sur la procédure de
 consentement préalable en connaissance de cause applicable à certains
 produits chimiques qui font l’objet d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er avril 2017)
+du 10 novembre 2004 (Etat le 27 février 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -689,7 +689,8 @@ Composés de 2-(2,4,5-trichlorophénoxy)propionyle
 38
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 22 mars 2017, en vigueur depuis le
-1er mai 2017 (RO 2017 2593).
+1er mai 2017 (RO 2017 2593). Erratum du 27 fév. 2018, ne concerne que le texte italien
+(RO 2018 941).
 
 9
 

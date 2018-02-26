@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20170501-it-pdf-a.pdf"
+version: "2018-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180227-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla Convenzione di Rotterdam sulla procedura
 di assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 1° maggio 2017)
+del 10 novembre 2004 (Stato 27 febbraio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
@@ -667,7 +667,7 @@ Pesticida
 35
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
-(RU 2017 2593).
+(RU 2017 2593 2018 941).
 
 9
 
@@ -1267,7 +1267,7 @@ C10HnX8-n in cui X=alogeno e 0 ≤ n ≤ 7)
 Prodotto chimico
 industriale
 
-Aloni: tutti i clorofluorocarburi bromati
+Aloni: tutti i fluorocarburi bromati
 completamente alogenati con fino a 3 atomi
 di C
 
@@ -1357,36 +1357,28 @@ Esaconazolo
 
 Pesticida
 
-HCFC: tutti i clorofluorocarburi bromati
+HBFC: tutti i fluorocarburi bromati
 parzialmente alogenati con fino a 3 atomi
 di C
+Idrametilnon
 
 Prodotto chimico
 industriale
+67485-29-4
 
+Pesticida
 13
 
 814.82
 
-Sostanza
-
 Protezione dell’equilibrio ecologico
+
+Sostanza
 
 Numero/i CAS
 rilevante/i
 
-HCFC: tutti i clorofluorocarburi parzialmente alogenati con fino a 3 atomi di C
-
 Categoria
-
-Prodotto chimico
-industriale
-
-Idrametilnon
-
-67485-29-4
-
-Pesticida
 
 Isodrina
 
@@ -1469,10 +1461,12 @@ Prodotto chimico
 industriale
 
 Monometildiclordifenilmetano
-Monometiltetraclorodifenilmetano
 
 Prodotto chimico
 industriale
+
+Monometiltetraclorodifenilmetano
+
 76253-60-6
 
 Prodotto chimico
@@ -1524,19 +1518,6 @@ Ottilfenolo etossilato
 Pesticida, prodotto
 chimico industriale
 
-14
-
-814.82
-
-O PIC
-
-Sostanza
-
-Numero/i CAS
-rilevante/i
-
-Categoria
-
 Ometoato
 
 1113-02-6
@@ -1554,6 +1535,19 @@ Ossidemeton-metile
 301-12-2
 
 Pesticida
+
+14
+
+814.82
+
+O PIC
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Paraquat
 
@@ -1687,19 +1681,6 @@ Propanil
 
 Pesticida
 
-15
-
-814.82
-
-Protezione dell’equilibrio ecologico
-
-Sostanza
-
-Numero/i CAS
-rilevante/i
-
-Categoria
-
 Propargite
 
 2312-35-8
@@ -1717,6 +1698,19 @@ Profam
 122-42-9
 
 Pesticida
+
+15
+
+814.82
+
+Protezione dell’equilibrio ecologico
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Propoxur
 
@@ -1825,8 +1819,6 @@ Tetracloruro di carbonio
 Prodotto chimico
 industriale
 
-Tetraclorofenolo e i suoi sali nonché
-i composti di pentaclorofenossici
 Tetraclorvinfos
 
 22248-79-9
@@ -1836,6 +1828,27 @@ Pesticida
 Tetradifon
 
 116-29-0
+
+Pesticida
+
+Tetrametrina
+
+7696-12-0
+
+Pesticida
+
+Tetraclorofenolo e i suoi sali nonché
+i composti di tetraclorofenossici
+
+Tiociclam idrogenossalato
+
+31895-22-4
+
+Pesticida
+
+Tiodicarb
+
+59669-26-0
 
 Pesticida
 
@@ -1851,24 +1864,6 @@ Numero/i CAS
 rilevante/i
 
 Categoria
-
-Tetrametrina
-
-7696-12-0
-
-Pesticida
-
-Tiociclam idrogenossalato
-
-31895-22-4
-
-Pesticida
-
-Tiodicarb
-
-59669-26-0
-
-Pesticida
 
 Tiometon
 
