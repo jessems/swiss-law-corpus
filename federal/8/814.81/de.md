@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180101-de-pdf-a.pdf"
+version: "2018-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Januar 2018)
+vom 18. Mai 2005 (Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -158,14 +158,12 @@ Anwendung
 
 Bewilligungsbehörde
 
-a.
-
 die berufliche oder gewerbliche kantonale Behörde; für regionale und
-Anwendung von Mitteln zum
-überregionale Anwendungen im EinverSchutz von Pflanzen gegen Nage- nehmen mit dem Bundesamt für Letiere (Rodentizide) bei überbebensmittelsicherheit und Veterinärwesen
-trieblichem oder maschinellem
-(BLV), dem Bundesamt für LandwirtEinsatz
+überregionale Anwendungen im EinverAnwendung von Mitteln zum
+Schutz von Pflanzen gegen Nage- nehmen mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen
+tiere (Rodentizide) bei überbe(BLV), dem Bundesamt für Landwirttrieblichem oder maschinellem
 schaft (BLW) und dem Bundesamt für
+Einsatz
 Umwelt (BAFU)
 b.15 das Versprühen und Ausstreuen Bundesamt für Zivilluftfahrt im Einvervon Pflanzenschutzmitteln, Bio- nehmen mit dem Bundesamt für Gezidprodukten und Düngern aus
 sundheit (BAG), dem BLV, dem BLW,
@@ -177,6 +175,7 @@ c. die Anwendung von Pflanzenschutzmitteln und Düngern im
 Wald, soweit sie nicht in eine
 Bewilligung nach Buchstabe a
 oder b eingeschlossen ist
+a.
 
 14
 15
@@ -206,8 +205,8 @@ Bewilligungsvoraussetzungen
 bei der geplanten Anwendung keine Gefährdung der Umwelt zu befürchten ist. Sie
 wird zeitlich befristet und geografisch begrenzt.17
 1bis Eine Anwendungsbewilligung nach Artikel 4 Buchstabe b wird zeitlich befristet,
-
 geografisch begrenzt und nur erteilt, wenn bei der geplanten Anwendung:
+
 a.
 
 ein Ausbringen vom Boden aus nicht praktikabel oder das Ausbringen aus
@@ -331,10 +330,7 @@ Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
 
 Schutz des ökologischen Gleichgewichts
 
-4 Das zuständige Departement legt fest, welche Stelle unter welchen Voraussetzun-
-
-gen Berufserfahrung als einer Fachbewilligung gleichwertig anerkennt.
-
+4 Das zuständige Departement legt fest, welche Stelle unter welchen Voraussetzungen Berufserfahrung als einer Fachbewilligung gleichwertig anerkennt.
 5 Die Artikel 9–11 gelten sinngemäss für:
 
 a.
@@ -388,7 +384,9 @@ Zuständigkeiten
 1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
 
 kation (UVEK) ist zuständig für Fachbewilligungen nach Artikel 7 Absatz 1 Buchstabe a Ziffern 1 und 4 sowie Buchstabe b.
-2 Das Eidgenössische Departement des Innern (EDI) ist zuständig für Fachbewilligungen nach Artikel 7 Absatz 1 Buchstabe a Ziffern 2 und 3 sowie Absatz 2.
+2 Das Eidgenössische Departement des Innern (EDI) ist zuständig für Fachbewilli-
+
+gungen nach Artikel 7 Absatz 1 Buchstabe a Ziffern 2 und 3 sowie Absatz 2.
 3 Das Departement legt fest:
 
 a.
@@ -410,6 +408,7 @@ Chemikalien-Risikoreduktions-Verordnung
 814.81
 
 5 Das UVEK sorgt für Vorbereitungsmöglichkeiten für die Fachprüfungen in seinem
+
 Zuständigkeitsbereich.
 
 3. Kapitel: Vollzug
@@ -482,6 +481,7 @@ Schutz des ökologischen Gleichgewichts
 
 Dünger gelten die Vollzugsvorschriften der Dünger-Verordnung vom
 10. Januar 200125 zusätzlich.
+
 Art. 17
 
 Überwachung der Ein- und Ausfuhr
@@ -490,11 +490,10 @@ Art. 17
 
 Stoffe, Zubereitungen oder Gegenstände den Bestimmungen dieser Verordnung
 entsprechen.26
-
 2 Bei Verdacht auf eine Widerhandlung sind sie berechtigt, die Ware an der Grenze
+
 zurückzuhalten und die übrigen Vollzugsbehörden nach dieser Verordnung beizuziehen. Diese nehmen die weiteren Abklärungen vor und treffen die erforderlichen
 Massnahmen.
-
 Art. 18
 
 Kontrollen
@@ -505,11 +504,9 @@ stände, die sich auf dem Markt befinden, bei Herstellerinnen, Händlerinnen und
 beruflichen oder gewerblichen Verwenderinnen anhand von Stichproben oder auf
 Ersuchen des BAG, des BLW, des BAFU oder des SECO. Sie überprüfen, ob die
 Stoffe, Zubereitungen und Gegenstände den Bestimmungen der Anhänge entsprechen, namentlich was ihre Zusammensetzung, ihre Kennzeichnung und die Information der Abnehmerinnen über sie betrifft.27
-
 2 Sie kontrollieren zudem, ob der Umgang mit Stoffen, Zubereitungen und Gegen-
 
 ständen den Vorschriften dieser Verordnung entspricht.
-
 3 Geben die kontrollierten Stoffe, Zubereitungen oder Gegenstände selbst oder der
 
 Umgang mit ihnen Anlass zu Beanstandungen, so informiert die kontrollierende
@@ -553,7 +550,6 @@ und Pflanzenschutzmitteln
 1 Die Kantone sorgen dafür, dass für die Verwendung von Düngern und Pflanzen-
 
 schutzmitteln eine Fachberatung angeboten wird; sie sichern deren Finanzierung.
-
 2 Sie können bestimmen, dass Personen, die Dünger oder Pflanzenschutzmittel in
 
 belasteten Gebieten beruflich oder gewerblich verwenden:
@@ -587,7 +583,6 @@ Art. 23
 1 Die Übergangsbestimmungen zu den Fachbewilligungen nach den Artikeln 7–12
 
 werden vom zuständigen Departement erlassen.
-
 2 Ausnahmebewilligungen, die auf Grund der Stoffverordnung vom 9. Juni 198632
 
 erteilt worden sind, bleiben bis zum Ablauf ihrer Befristung gültig.
@@ -851,7 +846,6 @@ jeweils nicht mehr als 0,001 Prozent (10 mg/kg) beträgt.
 
 für Zubereitungen und Gegenstände, die teilweise oder vollständig aus verwerteten
 Materialien oder aus Materialien aus zur Wiederverwendung aufbereiteten Abfällen
-
 35
 
 12
@@ -902,7 +896,7 @@ c.
 Halogenierte Biphenyle und Naphthaline
 – Polychlorierte Biphenyle (CAS-Nr. 1336-36-3 und andere);
 – Hexabrombiphenyl (CAS-Nr. 36355-01-8);
-– Polychlorierte Naphthaline der Formel C10HnCl8–n mit 0 ≤ n ≤ 7.
+– Polychlorierte Naphthaline der Formel C10HnCl8–n mit 0  n  7.
 
 d.
 
@@ -944,11 +938,9 @@ c.
 das erstmalige Inverkehrbringen von Dämmplatten aus extrudiertem Polystyrol, das HBCDD enthält, für die Verwendung in und an Gebäuden.
 
 2 Das Verbot nach Ziffer 1 Absatz 2 gilt nicht für Dämmplatten aus expandiertem
-
 oder extrudiertem Polystyrol für die Verwendung in und an Gebäuden, wenn die
 Dämmplatten mit HBCDD enthaltenden Abschnitten hergestellt worden sind, die bei
 der Verarbeitung von neuen Dämmplatten in und an Gebäuden anfallen.
-
 3 Das
 
 Bundesamt für Umwelt (BAFU) kann auf begründetes Gesuch befristete
@@ -985,6 +977,7 @@ Stoffen und Zubereitungen, die halogenierte organische Stoffe nach Ziffer 3
 nicht nur als unvermeidliche Verunreinigung enthalten.
 
 2 Neue Textilien und neue Lederwaren dürfen nicht in Verkehr gebracht werden,
+
 wenn sie oder ihre Bestandteile Stoffe nach Ziffer 3 Buchstaben a–e nicht nur als
 unvermeidliche Verunreinigung enthalten.
 3 Neue Gegenstände dürfen nicht in Verkehr gebracht werden, wenn sie oder ihre
@@ -994,6 +987,7 @@ Verunreinigung enthalten.
 4 Für
 
 chlorierte Biphenyle und Naphthaline sowie Hexabrombiphenyl gilt Anhang 1.1.
+
 5 Für
 
 Elektro- und Elektronikgeräte, die Octabromdiphenylether enthalten, gilt
@@ -1096,11 +1090,11 @@ e.
 
 Halogenierte Biphenyle, Terphenyle und Naphthaline
 – halogenierte Biphenyle der Formel C12HnX10-n;
-X = Halogen, 0 ≤ n ≤ 9,
+X = Halogen, 0  n  9,
 – halogenierte Terphenyle der Formel C18HnX14–n;
-X = Halogen, 0 ≤ n ≤ 13,
+X = Halogen, 0  n  13,
 – halogenierte Naphthaline der Formel C10HnX8–n;
-X = Halogen, 0 ≤ n ≤ 7;
+X = Halogen, 0  n  7;
 
 f.
 
@@ -1178,8 +1172,9 @@ f.
 
 Zubereitungen mit einem Massengehalt von 0,1 Prozent oder mehr an den Stoffen
 nach Absatz 1.
+3 Verboten
 
-3 Verboten ist die Verwendung von Hexachlorethan (CAS-Nr. 67-72-1) für die
+ist die Verwendung von Hexachlorethan (CAS-Nr. 67-72-1) für die
 Herstellung oder Verarbeitung von Nichteisenmetallen.
 
 2
@@ -1241,7 +1236,6 @@ Besondere Kennzeichnung
 1 Die Verpackung von Stoffen und Zubereitungen nach Ziffer 2 Buchstabe c muss
 
 mit folgender Aufschrift versehen sein: «Nur zur Verwendung in Industrieanlagen».
-
 2 Die Aufschrift muss in mindestens zwei Amtssprachen abgefasst, gut lesbar und
 
 dauerhaft sein.
@@ -1320,13 +1314,14 @@ nach Absatz 1, sofern sie sich in Behältern befinden, die ausschliesslich dem T
 20
 
 Bereinigt gemäss Anhang 4 Ziff. 45 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
+1. Mai 2007 (AS 2007 1469). Die Berichtigung vom 27. Febr. 2018 betrifft nur den italienischen Text (AS 2018 939).
 
 Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
 3 Als regenerierte ozonschichtabbauende Stoffe gelten Stoffe, die durch Verwertung
+
 gebrauchter ozonschichtabbauender Stoffe ohne deren chemische Veränderung
 hergestellt worden sind.
 4 Als Einfuhr gilt auch die Einlagerung in ein offenes Zolllager, in ein Lager für
@@ -1400,15 +1395,17 @@ Schutz des ökologischen Gleichgewichts
 3.1.3 Generaleinfuhrbewilligung
 3.1.3.1 Grundsätze
 1 Wer ozonschichtabbauende Stoffe nach Ziffer 3.1.2 einführen will, braucht eine
-
 Bewilligung des BAFU.
 2 Sie wird als Generaleinfuhrbewilligung für bestimmte Stoffe für eine Dauer von
 
 höchstens 18 Monaten erteilt, jeweils auf das Ende eines Kalenderjahres befristet
 und mit einer Nummer versehen.
-3 Eine Generaleinfuhrbewilligung berechtigt deren Inhaberin, von bestimmten
+3 Eine
+
+Generaleinfuhrbewilligung berechtigt deren Inhaberin, von bestimmten
 ausländischen Exporteurinnen bestimmte Mengen ozonschichtabbauender Stoffe
 einzuführen. Sie ist persönlich und nicht übertragbar.
+
 4 Die Zollveranlagung richtet sich nach der Zollgesetzgebung.
 5 Die nach der Zollgesetzgebung anmeldepflichtige Person muss:
 
@@ -1430,7 +1427,6 @@ bis fünf Jahre nach der Zollveranlagung verlangen.
 7 Das BAFU entzieht die Generaleinfuhrbewilligung, wenn deren Bestimmungen
 
 durch die Inhaberin verletzt werden oder nicht mehr erfüllt sind.
-
 8 Es informiert die Kantone über die Erteilung und den Entzug von Generaleinfuhr-
 
 bewilligungen.
@@ -1439,7 +1435,6 @@ bewilligungen.
 1 Wer eine Generaleinfuhrbewilligung erhalten will, muss beim BAFU ein Gesuch
 
 einreichen.
-
 2 Das Gesuch muss enthalten:
 
 45
@@ -1470,6 +1465,7 @@ Chemikalien-Risikoreduktions-Verordnung
 814.81
 
 3 Das BAFU kann weitere Angaben über Herkunft und Bestimmung der Stoffe
+
 verlangen.
 4 Gesuche, welche Stoffe nach Ziffer 1 Absatz 1 Buchstaben a und c–h betreffen,
 
@@ -1552,18 +1548,26 @@ Importeurin in einem Staat, der sich an die von der Schweiz genehmigten Bestimmu
 4 Stoffe, die ausgeführt werden, müssen mit einer Herkunftsbezeichnung versehen
 
 sein.
+5 Die nach der Zollgesetzgebung anmeldepflichtige Person muss die Ausfuhrbewil-
 
-5 Die nach der Zollgesetzgebung anmeldepflichtige Person muss die Ausfuhrbewilligung anlässlich der Zollanmeldung vorweisen.
+ligung anlässlich der Zollanmeldung vorweisen.
 6 Auf Verlangen des BAFU muss mit entsprechenden Unterlagen jederzeit nachge-
 
 wiesen werden, dass die Ausfuhr zu Recht erfolgt ist. Die Nachweispflicht erlischt
 fünf Jahre nach der Zollveranlagung.
-7 Das BAFU entzieht die Ausfuhrbewilligung, wenn deren Bestimmungen nicht
+7 Das
+
+BAFU entzieht die Ausfuhrbewilligung, wenn deren Bestimmungen nicht
 mehr erfüllt sind.
-8 Es informiert die Kantone über die Erteilung und den Entzug von Ausfuhrbewilligungen.
+
+8 Es informiert die Kantone über die Erteilung und den Entzug von Ausfuhrbewilli-
+
+gungen.
 
 4.3.2 Gesuch
-1 Wer eine Ausfuhrbewilligung erhalten will, muss beim BAFU ein Gesuch einreichen.
+1 Wer eine Ausfuhrbewilligung erhalten will, muss beim BAFU ein Gesuch einrei-
+
+chen.
 2 Das Gesuch muss enthalten:
 
 a.
@@ -1583,6 +1587,7 @@ zu jedem Stoff, der ausgeführt werden soll:
 4. die vorgesehene Menge in Kilogramm.
 
 3 Das BAFU kann weitere Angaben über Herkunft und Bestimmung der Stoffe
+
 verlangen.
 4 Es entscheidet über das vollständige Gesuch innerhalb von zwei Monaten.
 
@@ -1749,6 +1754,7 @@ Grundsatz
 Importeurinnen und Exporteurinnen müssen dem BAFU jährlich bis zum
 31. März die Mengen der in der Luft stabilen Stoffe und Zubereitungen nach Ziffer 1
 Absätze 1 und 3, die im Vorjahr ein- oder ausgeführt worden sind, melden.
+
 2 Die Meldungen müssen nach Stoffen und nach Verwendungszwecken aufgeschlüs-
 
 selt sein.
@@ -1852,9 +1858,10 @@ ein funktionsfähiges System die umweltgerechte Entsorgung von Abfällen
 von in der Luft stabilen Stoffen gewährleistet.
 
 4…
-5 Das BAFU kann auf begründetes Gesuch befristete Ausnahmen gestatten für
-weitere Verwendungen von in der Luft stabilen Stoffen, wenn:
+5 Das
 
+BAFU kann auf begründetes Gesuch befristete Ausnahmen gestatten für
+weitere Verwendungen von in der Luft stabilen Stoffen, wenn:
 a.
 
 nach dem Stand der Technik ein Ersatz für die in der Luft stabilen Stoffe oder für die Zubereitungen und Gegenstände fehlt, welche mit solchen Stoffen hergestellt werden oder solche Stoffe enthalten;
@@ -1873,6 +1880,7 @@ werden.
 Meldepflicht für Schwefelhexafluorid
 4.3.1 Grundsatz
 1 Wer ein Gerät oder eine Anlage mit mehr als 1 kg Schwefelhexafluorid in Betrieb
+
 oder ausser Betrieb nimmt, muss dies dem BAFU melden.
 2 Die Meldung muss folgende Angaben enthalten:
 
@@ -1908,7 +1916,6 @@ bei der Ausserbetriebnahme: den Empfänger des Schwefelhexafluorids.
 
 Branchenvereinbarung im Sinne von Artikel 41a USG über Schwefelhexafluorid,
 wenn durch die Branchenvereinbarung die Information des BAFU sichergestellt ist.
-
 2 Von der Meldepflicht nach Ziffer 4.3.1 ausgenommen sind zudem die Inhaberin-
 
 nen von Geräten oder Anlagen mit mehr als 1 kg Schwefelhexafluorid in hermetisch
@@ -1999,7 +2006,6 @@ Tremolit (CAS-Nr. 77536-68-6).
 2 Als asbesthaltige Zubereitungen gelten Zubereitungen, die Asbest nicht nur als
 
 unvermeidliche Verunreinigung enthalten.
-
 3 Als asbesthaltige Gegenstände gelten Gegenstände, die Asbest nicht nur als un-
 
 vermeidliche Verunreinigung enthalten, sowie Geräte und Einrichtungen wie Fahrzeuge, Maschinen, Apparate, die asbesthaltige Bestandteile aufweisen.
@@ -2038,9 +2044,10 @@ b.
 
 auf Grund besonderer Konstruktionsverhältnisse nur asbesthaltige Ersatzteile verwendet werden können.
 
-2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Ausnahmen vom Verbot nach Ziffer 2 Buchstabe b für Geräte und Einrichtungen, die
-asbesthaltige Bestandteile aufweisen, zulassen, wenn sie:
+2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
 
+nahmen vom Verbot nach Ziffer 2 Buchstabe b für Geräte und Einrichtungen, die
+asbesthaltige Bestandteile aufweisen, zulassen, wenn sie:
 a.
 30
 
@@ -2098,12 +2105,11 @@ Gegenstände versehen sein. Werden die Angaben direkt auf die Zubereitung oder
 den Gegenstand aufgedruckt, so genügt für Kopf und Feld eine einzige Farbe, die
 sich deutlich von der Unterlage abhebt. Die Textfelder können in diesem Fall auch
 unter einem einzigen Kopf direkt neben- oder untereinander angebracht werden.
-3 Bei Zubereitungen
+3 Bei Zubereitungen und Gegenständen, die asbesthaltige Bestandteile enthalten,
 
-und Gegenständen, die asbesthaltige Bestandteile enthalten,
 sind diese Bestandteile gut sichtbar mit den Angaben nach Absatz 1 zu versehen.
-
 4 Kann eine Zubereitung oder ein Gegenstand aus wichtigen Gründen nicht nach den
+
 Bestimmungen der Absätze 1–3 gekennzeichnet werden, so gewährt das BAFU im
 Einvernehmen mit dem BAG auf begründeten Antrag eine befristete Ausnahme. Es
 verlangt, dass der Abnehmerin die erforderlichen Angaben in einer gleichwertigen
@@ -2195,8 +2201,6 @@ sie für die Herstellung von Polyurethanen bestimmt sind.
 
 2 Verboten ist das Inverkehrbringen von:
 
-51
-
 a.
 
 Fieberthermometern und anderen Messinstrumenten, die Quecksilber (CASNr. 7439-97-6) enthalten und die für die breite Öffentlichkeit bestimmt sind;
@@ -2215,17 +2219,18 @@ für die berufliche oder gewerbliche Anwendung bestimmt sind:
 8. Pyknometer,
 9. Instrumente zur Bestimmung des Erweichungspunktes;
 
-c.
-
-Schaltern und Relais, die Quecksilber (CAS-Nr. 7439-97-6) enthalten;
-
+c.52 …
 d.
+
+51
+52
 
 folgenden Produktarten, die Quecksilberverbindungen enthalten:
 1. Pflanzenschutzmittel,
 
-Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018, Ziff. 2.2 und
-4.2 in Kraft seit 1. Juli 2018, Ziff. 1.1 Abs. 2 Bst. c seit 1 Jan. 2021 (AS 2017 5963).
+Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5963).
+Tritt am 1. Jan. 2021 in Kraft.
 
 33
 
@@ -2241,11 +2246,11 @@ Schutz des ökologischen Gleichgewichts
 e.
 
 Biozidprodukte gemäss Artikel 1a der Biozidprodukteverordnung vom
-18. Mai 200552 (VBP),
+18. Mai 200553 (VBP),
 Anstrichfarben und Lacke,
 kosmetische Mittel, soweit sie nicht gestützt auf Artikel 54 Absätze 4
 und 7 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
-16. Dezember 201653 Quecksilberverbindungen als Konservierungsstoffe in Augenmitteln enthalten dürfen,
+16. Dezember 201654 Quecksilberverbindungen als Konservierungsstoffe in Augenmitteln enthalten dürfen,
 topische Antiseptika;
 
 Zubereitungen und Gegenständen, die Quecksilber (CAS-Nr. 7439-97-6)
@@ -2275,11 +2280,13 @@ Verbot des Inverkehrbringens von Messgeräten nach Ziffer 1.1 Absatz 2
 Buchstabe a gilt nicht für Geräte, die am 1. September 2015 älter als 50 Jahre waren
 und die als Antiquitäten oder Kulturgüter angesehen werden.
 
-3 Die Verbote des Inverkehrbringens von Messgeräten nach Ziffer 1.1 Absatz 2
+3 Die
+
+Verbote des Inverkehrbringens von Messgeräten nach Ziffer 1.1 Absatz 2
 Buchstabe b gelten nicht für:
 
-52
 53
+54
 
 34
 
@@ -2407,8 +2414,8 @@ eine Beschreibung der durchgeführten Forschungs- und Entwicklungstätigkeiten, 
 Einfuhr
 1.4.1 Bewilligungspflicht
 1 Einer Bewilligung des BAFU bedarf, wer für berufliche oder gewerbliche Zwecke
-einführen will:
 
+einführen will:
 a.
 
 Quecksilber (CAS-Nr. 7439-97-6);
@@ -2436,14 +2443,14 @@ einlagern will.
 Keine Einfuhrbewilligung benötigt, wer:
 a.
 
-54
-
 55
+
+56
 
 36
 
 Quecksilber (CAS-Nr. 7439-97-6) oder eine Zubereitung mit einem Massengehalt an Quecksilber von 95 Prozent und mehr aus einem Staat einführt,
-der Vertragspartei54 des Übereinkommens vom 10. Oktober 201355 über
+der Vertragspartei55 des Übereinkommens vom 10. Oktober 201356 über
 Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch >
 Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
 SR 0.814.82
@@ -2495,7 +2502,7 @@ c.
 
 zu jedem Stoff und jeder Zubereitung, der oder die eingeführt werden soll:
 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-2. die Zolltarifnummer gemäss den Anhängen des ZTG56,
+2. die Zolltarifnummer gemäss den Anhängen des ZTG57,
 3. den Verwendungszweck,
 4. die vorgesehene Einfuhrmenge in Kilogramm,
 5. die Bestätigung nach Ziffer 1.4.3 Buchstabe b;
@@ -2509,7 +2516,7 @@ eine Bescheinigung nach Ziffer 1.4.3 Buchstabe c.
 
 Unterlagen vorliegen. Es versieht die Einfuhrbewilligung mit einer Nummer.
 
-56
+57
 
 SR 632.10
 
@@ -2524,9 +2531,9 @@ Schutz des ökologischen Gleichgewichts
 erteilt.
 
 1.4.6 Pflichten bei der Einfuhr und bei der Einlagerung
-1 Die nach Artikel 26 des Zollgesetzes vom 18. März 200557 (ZG) anmeldepflichtige
-Person muss in der Zollanmeldung angeben:
+1 Die nach Artikel 26 des Zollgesetzes vom 18. März 200558 (ZG) anmeldepflichtige
 
+Person muss in der Zollanmeldung angeben:
 a.
 
 dass die Einfuhr von Quecksilber (CAS-Nr. 7439-97-6), einer Zubereitung
@@ -2540,7 +2547,6 @@ die Nummer der Einfuhrbewilligung.
 2 Auf Verlangen der Zollstelle muss die anmeldepflichtige Person eine Kopie der
 
 Einfuhrbewilligung nach diesem Anhang vorlegen.
-
 3 Bei der Einlagerung in ein offenes Zolllager, in ein Lager für Massengüter oder in
 
 ein Zollfreilager muss die Lagerhalterin oder die Einlagererin die Nummer der
@@ -2575,7 +2581,7 @@ Verbote
 Verboten ist die Ausfuhr von Messinstrumenten, Schaltern und Relais, sofern sie
 nicht in Verkehr gebracht werden dürfen.
 
-57
+58
 
 38
 
@@ -2583,104 +2589,17 @@ SR 631.0
 
 Chemikalien-Risikoreduktions-Verordnung
 
-814.81
-
 2.2
-Ausfuhrbewilligung
-2.2.1 Bewilligungspflicht
-Wer Quecksilber (CAS-Nr. 7439-97-6) oder Zubereitungen mit einem Massengehalt
-an Quecksilber von 95 Prozent und mehr für berufliche oder gewerbliche Zwecke
-ausführen oder aus einem offenen Zolllager, einem Zolllager für Massengüter oder
-einem Zollfreilager in einen anderen Staat verbringen will, bedarf einer Ausfuhrbewilligung des BAFU.
 
-2.2.2 Bewilligungsvoraussetzungen
-1 Eine Ausfuhrbewilligung wird auf Gesuch hin erteilt, wenn Quecksilber (CAS-
-
-Nr. 7439-97-6) oder Zubereitungen mit einem Massengehalt an Quecksilber von
-95 Prozent und mehr im Einfuhrstaat für Analyse- und Forschungszwecke bestimmt
-sind und dem BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass dieser der
-Einfuhr zustimmt.
-2 Soll die Ausfuhr in einen Staat erfolgen, der nicht Vertragspartei58 des MinamataÜbereinkommens ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem
-BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass er Massnahmen zum
-Schutz der menschlichen Gesundheit und der Umwelt im Umgang mit Quecksilber
-festgelegt hat.
-
-2.2.3 Gesuch
-Ein Gesuch muss mindestens enthalten:
-a.
-
-den Namen und die Adresse der Gesuchstellerin;
-
-b.
-
-die Namen und die Adressen der ausländischen Importeurinnen, aufgeschlüsselt nach Empfängerstaaten;
-
-c.
-
-die voraussichtliche Ausfuhrmenge in Kilogramm pro Importeurin und
-Empfängerstaat;
-
-d.
-
-den voraussichtlichen Termin der ersten Ausfuhr pro Empfängerstaat;
-
-e.
-
-eine Bestätigung, dass das Quecksilber (CAS-Nr. 7439-97-6) oder die Zubereitungen mit einem Massengehalt an Quecksilber von 95 Prozent und mehr
-für Analyse- und Forschungszwecke ausgeführt werden;
-
-f.
-
-Bescheinigungen nach Ziffer 2.2.2 Absätze 1 und 2.
-
-2.2.4 Entscheid
-1 Das BAFU entscheidet innerhalb von 30 Tagen, nachdem ihm alle erforderlichen
-
-Unterlagen vorliegen. Es versieht die Ausfuhrbewilligung mit einer Nummer.
-2 Eine Ausfuhrbewilligung wird für eine Dauer von höchstens 12 Monaten und
-jeweils befristet auf das Ende eines Kalenderjahres erteilt.
-
-58
-
-Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch >
-Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
-
-39
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
-2.2.5 Pflichten bei der Ausfuhr
-1 Die nach Artikel 26 des ZG anmeldepflichtige Person muss in der Zollanmeldung
-
-angeben:
-a.
-
-dass die Ausfuhr von Quecksilber (CAS-Nr. 7439-97-6) oder einer Zubereitung mit einem Massengehalt an Quecksilber von 95 Prozent und mehr nach
-diesem Anhang bewilligungspflichtig ist;
-
-b.
-
-die Nummer der Ausfuhrbewilligung.
-
-2 Auf Verlangen der Zollstelle muss die anmeldepflichtige Person eine Kopie der
-
-Ausfuhrbewilligung nach diesem Anhang vorlegen.
-
-3 Bei der Auslagerung aus einem offenen Zolllager, einem Lager für Massengüter
-
-oder einem Zollfreilager muss die Lagerhalterin oder die Einlagererin die Nummer
-der Ausfuhrbewilligung in einer Bestandesaufzeichnung vermerken.
-
-2.2.6 Aufbewahrungspflicht
-Die Exporteurin muss die Ausfuhrbewilligung fünf Jahre aufbewahren.
+…59
 
 3
 3.1
 
 Verwendung
 Verbote
+
+814.81
 
 Verboten ist die Verwendung von:
 a.
@@ -2708,20 +2627,17 @@ Ausnahmebewilligungen
 nahmen vom Verbot nach Ziffer 3.1 Buchstabe c bewilligen, falls das Quecksilber
 (CAS-Nr. 7439-97-6), die Quecksilberverbindung oder die quecksilberhaltige Zubereitung nicht bei der Chlor-Alkali-Elektrolyse oder bei der Herstellung von Acetaldehyd, Vinylchlorid, Natrium- oder Kalium-Methylat oder -Ethylat verwendet
 werden soll.
-
-40
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
-
 2 Als erteilte Bewilligung im Sinne von Absatz 1 gilt eine Bewilligung, die gestützt
 
-auf Ziffer 2.2 Absatz 1 dieses Anhangs in der Fassung vom 1. Juli 201559 erteilt
+auf Ziffer 2.2 Absatz 1 dieses Anhangs in der Fassung vom 1. Juli 201560 erteilt
 wurde.
 
 3.2.2 Bewilligungsvoraussetzungen
 Eine Ausnahmebewilligung wird erteilt, wenn:
+
+59
+60
+
 a.
 
 quecksilberfreie Hilfsstoffe aus technischen Gründen nicht eingesetzt werden können oder die Verwendung dieser Hilfsstoffe für einen mittleren und
@@ -2730,6 +2646,15 @@ wirtschaftlich gesunden Betrieb der Branche finanziell nicht tragbar ist; und
 b.
 
 die Menge der Quecksilberemissionen in die Umwelt auf ein Minimum reduziert wird und die zum Schutz der menschlichen Gesundheit und der Umwelt erforderlichen Massnahmen getroffen werden.
+
+Tritt am 1. Juli 2018 in Kraft.
+AS 2015 2367
+
+39
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 3.2.3 Gesuch
 Ein Gesuch muss mindestens enthalten:
@@ -2768,6 +2693,7 @@ Inverkehrbringen
 Verbote nach Ziffer 1.1 Absätze 1 Buchstaben a–e und 3 gelten nicht für
 Quecksilberverbindungen sowie für Zubereitungen und Gegenstände, die Quecksilberverbindungen nach Ziffer 1.1 Absatz 1 Buchstaben a–e enthalten, die vor dem
 10. Oktober 2017 erstmals in Verkehr gebracht worden sind.
+
 2 Die Verbote nach Ziffer 1.1 Absätze 1 Buchstabe f und 3 gelten nicht für Queck-
 
 silberverbindungen sowie für Zubereitungen und Gegenstände, welche Quecksilberverbindungen nach Ziffer 1.1 Absatz 1 Buchstabe f enthalten, die vor dem 1. Januar
@@ -2775,96 +2701,12 @@ silberverbindungen sowie für Zubereitungen und Gegenstände, welche Quecksilber
 3 Das Verbot nach Ziffer 1.1 Absatz 2 Buchstabe b gilt nicht für das Inverkehrbrin-
 
 gen von Sphygmomanometern, die für die Verwendung bei epidemiologischen
-
-59
-
-AS 2015 2367
-
-41
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Untersuchungen bestimmt sind, die am 1. September 2015 noch nicht abgeschlossen
 gewesen sind.
 
 4.2
 
-Ausfuhr
-
-1 Abweichend von den Ziffern 2.2.1–2.2.2 bewilligt das BAFU auf Gesuch hin die
-
-Ausfuhr von Quecksilber (CAS-Nr. 7439-97-6), das vor dem 1. Januar 2018 eingeführt wurde oder im Inland aus quecksilberhaltigen Abfällen gewonnen wurde, für
-die nachstehenden Verwendungen bis zu den dort genannten Daten, sofern ihm eine
-Bescheinigung des Einfuhrstaates vorliegt, dass dieser der Einfuhr zustimmt:
-Verwendung
-
-Datum
-
-Herstellung von Entladungslampen
-
-31. Dezember 2020
-
-Unterhalt von Rollnahtschweissmaschinen,
-die mit quecksilberhaltigen Rollenköpfen arbeiten
-
-31. Dezember 2020
-
-Herstellung von Dentalamalgamkapseln
-
-31. Dezember 2027
-
-2 Soll die Ausfuhr in einen Staat erfolgen, der nicht Vertragspartei60 des MinamataÜbereinkommens ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem
-BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass er Massnahmen zum
-Schutz der menschlichen Gesundheit und der Umwelt im Umgang mit Quecksilber
-festgelegt hat.
-3 Ein Gesuch muss mindestens enthalten:
-
-a.
-
-den Namen und die Adresse der Gesuchstellerin;
-
-b.
-
-den Namen und die Adresse der ausländischen Importeurin;
-
-c.
-
-den Verwendungszweck;
-
-c.
-
-die Ausfuhrmenge in Kilogramm;
-
-e.
-
-eine schriftliche Erklärung der Empfängerin, in welcher sich diese verpflichtet, Quecksilber (CAS-Nr. 7439-97-6) für eine in Absatz 1 genannte Verwendung zu nutzen;
-
-f.
-
-Bescheinigungen nach den Absätzen 1 und 2.
-
-4 Für die Entscheidung, die Pflichten bei der Ausfuhr und die Aufbewahrungspflicht
-
-gelten die Ziffern 2.2.4–2.2.6.
-
-5 Das UVEK kann die in Absatz 1 genannte Frist für die Herstellung von Dental-
-
-amalgamkapseln verlängern. Es berücksichtigt dabei die Nachfrage von Quecksilber
-zur Verwendung in Dentalamalgam in den Vertragsparteien des Minamata-Übereinkommens, die von den Vertragsparteien getroffenen Massnahmen zur Verringerung der Freisetzung von Quecksilber bei der Verwendung von Dentalamalgam
-60
-
-42
-
-Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch >
-Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
-
-sowie den Stand der Umsetzung des Ausstiegs aus der Verwendung von Dentalamalgam in der Europäischen Union.
+…61
 
 4.3
 
@@ -2873,13 +2715,16 @@ Verwendung
 Ein nach bisherigem Recht auf Ziffer 2.2 Absatz 1 gestützter Antrag wird nach
 bisherigem Recht beurteilt.
 
-43
+61
+
+40
+
+Tritt am 1. Juli 2018 in Kraft.
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 1.861
+Anhang 1.862
 (Art. 3)
 
 Octylphenol, Nonylphenol und deren Ethoxylate
@@ -2901,7 +2746,7 @@ Reinigungsmittel nach Anhang 2.2;
 
 c.
 
-kosmetische Mittel nach Artikel 53 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 201662;
+kosmetische Mittel nach Artikel 53 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 201663;
 
 d.
 
@@ -2937,11 +2782,9 @@ Ausnahmen
 
 Die Verbote nach Ziffer 1 gelten nicht für:
 
-61
-
 62
 
-44
+63
 
 a.
 
@@ -2963,11 +2806,13 @@ Bereinigt gemäss Anhang 2 Ziff. II 2 der Lebensmittel- und Gebrauchsgegenständ
 Kraft seit 1. Jan. 2018 (AS 2017 5963).
 SR 817.02
 
-Chemikalien-Risikoreduktions-Verordnung
+41
+
+814.81
 
 3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmungen
 
@@ -2982,7 +2827,9 @@ b.
 
 ab dem 1. August 2008, wenn sie Octylphenol oder seine Ethoxylate enthalten.
 
-2 Octyl- und Nonylphenolethoxylate dürfen als Formulierungshilfsstoffe in Biozidprodukten oder Pflanzenschutzmitteln, deren Inverkehrbringen vor dem 1. August
+2 Octyl- und Nonylphenolethoxylate dürfen als Formulierungshilfsstoffe in Biozid-
+
+produkten oder Pflanzenschutzmitteln, deren Inverkehrbringen vor dem 1. August
 2005 bewilligt worden ist, noch bis zum Ablauf der Geltungsdauer dieser Bewilligung in Verkehr gebracht werden.
 3 Nonylphenol und seine Ethoxylate dürfen noch bis zum 31. Juli 2006 zu Zwecken
 
@@ -2992,15 +2839,16 @@ dienen.
 
 verwendet werden, denen die Produktarten nach Ziffer 1 Absatz 1 Buchstaben b–h
 dienen.
-5 Octyl- und Nonylphenolethoxylate dürfen als Formulierungshilfsstoffe für Biozidprodukte oder Pflanzenschutzmittel gemäss Absatz 2 verwendet werden.
+5 Octyl- und Nonylphenolethoxylate dürfen als Formulierungshilfsstoffe für Biozid-
 
-45
+produkte oder Pflanzenschutzmittel gemäss Absatz 2 verwendet werden.
+
+42
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 1.963
+Anhang 1.964
 (Art. 3)
 
 Stoffe mit flammhemmender Wirkung
@@ -3030,9 +2878,7 @@ durch die Herstellerin nicht in Verkehr gebracht werden.
 
 2.
 
-63
-
-46
+64
 
 ...
 
@@ -3040,10 +2886,13 @@ Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs.
 vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft
 seit 1. Sept. 2015 (AS 2015 2367).
 
-Chemikalien-Risikoreduktions-Verordnung
+43
 
 814.81
-Anhang 1.1064
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 1.1065
 (Art. 3)
 
 Krebserzeugende, erbgutverändernde und
@@ -3054,10 +2903,10 @@ Verbot
 
 1 Krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe nach
 
-Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/200665 sowie Stoffe und
-Zubereitungen, die solche Stoffe enthalten, dürfen nicht an die breite Öffentlichkeit
-abgegeben werden, wenn ihr Massengehalt den massgebenden Grenzwert nach
-Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/200866 übersteigt.
+Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 (EU-REACHVerordnung)66 sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen
+nicht an die breite Öffentlichkeit abgegeben werden, wenn ihr Massengehalt den
+massgebenden Grenzwert nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG)
+Nr. 1272/2008 (EU-CLP-Verordnung)67 übersteigt.
 2 Das Bundesamt für Gesundheit (BAG) passt im Einvernehmen mit dem Bundes-
 
 amt für Umwelt (BAFU) sowie dem SECO Absatz 1 an Änderungen von Anhang
@@ -3069,15 +2918,15 @@ Ausnahmen
 
 1 Das Verbot nach Ziffer 1 gilt nicht für:
 
-a.
-
-64
-
 65
 
 66
 
 67
+
+44
+
+a.
 
 Arzneimittel;
 
@@ -3093,45 +2942,42 @@ d.
 
 Mineralölerzeugnisse als Brennstoffe in beweglichen oder ortsfesten Feuerungsanlagen sowie Brennstoffe in geschlossenen Systemen.
 
-e.
-
-in Anhang XVII Anlage 11 Spalte 1 der Verordnung (EG) Nr. 1907/200667
-aufgeführte Stoffe mit den dort in Spalte 2 aufgeführten Anwendungen und
-etwaigen Befristungen.
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. I der V des BAG vom 17. Nov. 2014 (AS 2014 3891), Ziff. II Abs. 2 der V
-vom 1. Juli 2015 (AS 2015 2367) und Ziff. I der V vom 25. Okt. 2017, in Kraft seit
-1. Jan. 2018 (AS 2017 5963).
+vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V vom 25. Okt. 2017 (AS 2017 5963) und
+Ziff. I der V des BAG vom 5. Febr. 2018, in Kraft seit 1. März 2018 (AS 2018 715).
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
 Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
-Verordnung (EU) Nr. 317/2014, ABl. L 93 vom 28.3.2014, S. 24.
+Verordnung (EU) 2017/1510, ABl. L 224 vom 31.8.2017, S. 110.
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
 und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom
-31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2015/491, ABl. L 78 vom
-24.3.2015, S. 12.
-Siehe Fussnote zu Ziffer 1 Absatz 1.
+31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2017/776, ABl. L 116 vom
+5.5.2017, S. 1.
 
-47
+Chemikalien-Risikoreduktions-Verordnung
+
+e.
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+in Anhang XVII Anlage 11 Spalte 1 der Verordnung (EG) Nr. 1907/200668
+aufgeführte Stoffe mit den dort in Spalte 2 aufgeführten Anwendungen und
+etwaigen Befristungen.
 
 2 Das BAG passt im Einvernehmen mit dem BAFU sowie dem SECO Absatz 1
 
 Buchstabe e an Änderungen von Anhang XVII Anlage 11 der Verordnung (EG)
 Nr. 1907/2006 an.
-
 3 Für krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe in
 
 kosmetischen Mitteln gilt die Lebensmittel- und Gebrauchsgegenständeverordnung
-vom 16. Dezember 201668.
+vom 16. Dezember 201669.
 
 3
 
@@ -3147,25 +2993,29 @@ leserlich und unverwischbar sein.
 
 4
 
-Übergangsbestimmung zur Änderung vom 17. November 2014
+Übergangsbestimmung zur Änderung vom 5. Februar 2018
 
-Stoffe, die in den Anhängen I und II der Verordnung (EU) Nr. 317/201469 aufgeführt sind, sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen bis
-zum 31. Mai 2015 an die breite Öffentlichkeit abgegeben werden.
+Stoffe, die durch die Verordnung (EU) 2017/151070 neu in Anhang XVII Anlagen
+1–6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und
+Zubereitungen, die solche Stoffe enthalten, dürfen bis zum 31. August 2018 an die
+breite Öffentlichkeit abgegeben werden.
 
 68
 69
+70
 
-48
-
+Siehe Fussnote zu Ziffer 1 Absatz 1.
 SR 817.02
-Verordnung (EU) Nr. 317/2014 der Kommission vom 27. März 2014 zur Änderung der
-Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH)
-in Bezug auf Anhang XVII (CMR-Stoffe), ABl. L 93 vom 28.3.2014, S. 24.
+Verordnung (EU) 2017/1510 der Kommission vom 30. August 2017 zur Änderung der
+Anlagen zu Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) betreffend CMR-Stoffe, ABl. L 224 vom 31.8.2017, S. 110.
 
-Chemikalien-Risikoreduktions-Verordnung
+45
 
 814.81
-Anhang 1.1170
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 1.1171
 (Art. 3)
 
 Gefährliche flüssige Stoffe
@@ -3174,9 +3024,9 @@ Gefährliche flüssige Stoffe
 Begriff
 
 Als gefährliche flüssige Stoffe und Zubereitungen gelten flüssige Zubereitungen mit
-einer der Eigenschaften nach Artikel 2 Absatz 2 der Richtlinie 1999/45/EG71 oder
+einer der Eigenschaften nach Artikel 2 Absatz 2 der Richtlinie 1999/45/EG72 oder
 flüssige Stoffe und Zubereitungen, welche die Kriterien für eine der folgenden in
-Anhang I der Verordnung (EG) Nr. 1272/200872 aufgeführten Gefahrenklassen oder
+Anhang I der Verordnung (EG) Nr. 1272/200873 aufgeführten Gefahrenklassen oder
 -kategorien erfüllen:
 a.
 
@@ -3222,10 +3072,12 @@ Spielen oder Gegenständen, die zur Verwendung als solche, auch zur Dekoration, 
 Farbstoffe, ausser aus steuerlichen Gründen, noch Duftstoffe enthalten
 dürfen gefährliche flüssige Stoffe und Zubereitungen:
 
-70
 71
-
 72
+
+73
+
+46
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6161).
@@ -3241,18 +3093,16 @@ und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
 S. 1; zuletzt geändert durch Verordnung (EU) Nr.618/2012, ABl. L 179 vom 11.7.2012,
 S. 3.
 
-49
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 3
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 a.
 
 deren Aspiration als gefährlich eingestuft ist und die mit R65 gemäss Anlage
-III der Richtlinie 67/548/EWG73 oder H304 gemäss Anhang III der Verordnung (EG) Nr. 1272/200874 gekennzeichnet sind; und
+III der Richtlinie 67/548/EWG74 oder H304 gemäss Anhang III der Verordnung (EG) Nr. 1272/200875 gekennzeichnet sind; und
 
 b.
 
@@ -3269,6 +3119,7 @@ aufzubewahren. Bereits ein kleiner Schluck Lampenöl, oder auch nur das Saugen a
 einem Lampendocht, kann zu einer lebensbedrohlichen Schädigung der Lunge
 führen».
 2 Die Verpackung von mit R65 oder H304 gekennzeichneten und für die Abgabe an
+
 die breite Öffentlichkeit bestimmten flüssigen Grillanzündern muss mit folgender
 Aufschrift versehen sein: «Bereits ein kleiner Schluck Grillanzünder kann zu einer
 lebensbedrohlichen Schädigung der Lunge führen».
@@ -3283,17 +3134,14 @@ Besondere Verpackung
 1 Mit R65 oder H304 gekennzeichnete und für die Abgabe an die breite Öffentlich-
 
 keit bestimmte Lampenöle und flüssige Grillanzünder müssen in schwarzen, undurchsichtigen Behältern mit höchstens 1 Liter Füllmenge abgepackt sein.
-
 2 Für die Abgabe an die breite Öffentlichkeit bestimmte dekorative Öllampen dürfen
 
-nur in Verkehr gebracht werden, wenn sie die Norm SN EN 14059:200275 erfüllen.
-
-73
+nur in Verkehr gebracht werden, wenn sie die Norm SN EN 14059:200276 erfüllen.
 
 74
-75
 
-50
+75
+76
 
 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch Richtlinie
@@ -3302,11 +3150,13 @@ Siehe Fussnote zu Ziffer 1.
 Die Norm kann bei der Schweizerischen Normenvereinigung (SNV), Bürglistr. 29,
 8400 Winterthur (www.snv.ch) bezogen werden. Sie kann beim BAFU, Worblenthalstr. 68, 3063 Ittigen, gratis eingesehen werden.
 
+47
+
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 1.1276
+Anhang 1.1277
 (Art. 3)
 
 Benzol und Homologe
@@ -3316,8 +3166,11 @@ Benzol und Homologe
 Benzol
 Verbote
 
-1 Verboten sind das Inverkehrbringen und die Verwendung von Benzol
+1 Verboten
+
+sind das Inverkehrbringen und die Verwendung von Benzol
 (CAS-Nr. 71-43-2).
+
 2 Verboten sind auch das Inverkehrbringen und die Verwendung von Stoffen und
 
 Zubereitungen mit einem Massengehalt von 0,1 Prozent oder mehr Benzol.
@@ -3340,9 +3193,9 @@ zu Analyse- und Forschungszwecken.
 2 Für
 
 Benzine bleiben die Bestimmungen der Luftreinhalte-Verordnung vom
-16. Dezember 198577 vorbehalten.
+16. Dezember 198578 vorbehalten.
 
-278
+279
 
 Toluol
 
@@ -3351,22 +3204,22 @@ Verboten sind das Inverkehrbringen und die Verwendung von Toluol
 oder mehr Toluol in Klebstoffen und Sprühfarben, die für die Abgabe an die breite
 Öffentlichkeit bestimmt sind.
 
-76
 77
 78
+79
+
+48
 
 Fassung gemäss Ziff. I 2 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 SR 814.318.142.1
 In Kraft ab 1. Sept. 2008.
 
-51
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 1.1379
+Anhang 1.1380
 (Art. 3)
 
 Nitroaromaten, aromatische Amine und Azofarbstoffe
@@ -3411,8 +3264,8 @@ d.
 
 Zubereitungen mit einem Massengehalt von 0,1 Prozent oder mehr an den Stoffen
 nach Absatz 1.
-
 3 Der blaue Farbstoff sowie Stoffe und Zubereitungen mit einem Massengehalt von
+
 0,1 Prozent oder mehr des blauen Farbstoffs dürfen nicht zum Färben von Textilien
 oder Lederwaren in Verkehr gebracht oder verwendet werden.
 
@@ -3427,7 +3280,7 @@ und die Verwendung zu Analyse- und Forschungszwecken.
 
 nach Ziffer 2 Absatz 1 oder weitere aromatische Amine freisetzen können, gilt
 Artikel 64 Absatz 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
-16. Dezember 201680.
+16. Dezember 201681.
 
 4
 
@@ -3435,20 +3288,21 @@ Artikel 64 Absatz 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
 
 Die Verbote nach Ziffer 2 Absatz 3 treten am 1. August 2006 in Kraft.
 
-79
-
 80
 
-52
+81
 
 Bereinigt gemäss Anhang 2 Ziff. II 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (AS 2005 5451) und Ziff. I der V vom 25. Okt. 2017, in
 Kraft seit 1. Jan. 2018 (AS 2017 5963).
 SR 817.02
 
-Chemikalien-Risikoreduktions-Verordnung
+49
 
 814.81
-Anhang 1.1481
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 1.1482
 (Art. 3)
 
 Zinnorganische Verbindungen
@@ -3461,8 +3315,9 @@ Begriffe
 1 Als Dibutylzinnverbindungen oder Dioctylzinnverbindungen enthaltende Zuberei-
 
 tungen gelten Zubereitungen, die Dibutylzinnverbindungen oder Dioctylzinnverbindungen enthalten, und deren Massengehalt an Zinn 0,1 Prozent oder mehr beträgt.
+2 Als Dibutylzinnverbindungen oder Dioctylzinnverbindungen enthaltende Gegen-
 
-2 Als Dibutylzinnverbindungen oder Dioctylzinnverbindungen enthaltende Gegenstände gelten Gegenstände, die Dibutylzinnverbindungen oder Dioctylzinnverbindungen enthalten und deren Massengehalt an Zinn in den Gegenständen oder in
+stände gelten Gegenstände, die Dibutylzinnverbindungen oder Dioctylzinnverbindungen enthalten und deren Massengehalt an Zinn in den Gegenständen oder in
 Teilen davon 0,1 Prozent oder mehr beträgt.
 
 1.2
@@ -3486,7 +3341,7 @@ und die für die Abgabe an die breite Öffentlichkeit für folgende Anwendungen 
 1.3
 
 Verhältnis zur Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 16. Dezember 201682
+Gebrauchsgegenständeverordnung vom 16. Dezember 201683
 
 Für Dioctylzinnverbindungen enthaltende textile Materialien, Ledererzeugnisse und
 andere Gegenstände für den Humankontakt sowie für Dibutylzinnverbindungen
@@ -3501,20 +3356,20 @@ Begriffe
 
 1 Als Schutzmittel gelten:
 
-81
-
 82
+
+83
+
+50
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367) und Ziff. I der V vom
 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5963).
 SR 817.02
 
-53
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -3522,7 +3377,7 @@ Biozidprodukte zum Schutz von Brauchwasser gegen Befall durch Schadorganismen im
 
 b.
 
-Biozidprodukte der Produktart 6 (Topf-Konservierungsmittel) nach Anhang 10 der VBP83;
+Biozidprodukte der Produktart 6 (Topf-Konservierungsmittel) nach Anhang 10 der VBP84;
 
 c.
 
@@ -3559,7 +3414,6 @@ Ausnahmen
 1 Die Verbote nach Ziffer 2.2 Buchstaben a und b gelten nicht für Forschungs- und
 
 Entwicklungszwecke.
-
 2 Die Verbote nach Ziffer 2.2 Buchstabe a gelten nicht für Anstrichfarben und La-
 
 cke, in denen Trialkylzinn- oder Triarylzinnverbindungen chemisch gebunden sind.
@@ -3567,12 +3421,12 @@ cke, in denen Trialkylzinn- oder Triarylzinnverbindungen chemisch gebunden sind.
 3
 3.1
 
-Di-μ-oxo-di-n-butyl-stannylhydroxoboran (DBB)
+Di--oxo-di-n-butyl-stannylhydroxoboran (DBB)
 Verbote
 
 1 Verboten
 
-sind das Inverkehrbringen und die Verwendung von Di-μ-oxo-di-nbutyl-stannylhydroxoboran (DBB, CAS-Nr. 75113-37-0).
+sind das Inverkehrbringen und die Verwendung von Di--oxo-di-nbutyl-stannylhydroxoboran (DBB, CAS-Nr. 75113-37-0).
 
 2 Verboten sind auch das Inverkehrbringen und die Verwendung von Stoffen und
 
@@ -3585,21 +3439,20 @@ Ausnahmen
 Die Verbote nach Ziffer 3.1 gelten nicht:
 a.
 
-83
-
-54
+84
 
 für das Inverkehrbringen und die Verwendung zu Analyse- und Forschungszwecken;
 
 SR 813.12
 
-Chemikalien-Risikoreduktions-Verordnung
+51
 
+814.81
 b.
 
 4
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 wenn durch einen Verarbeitungsprozess Gegenstände mit einem Massengehalt von weniger als 0,1 Prozent DBB entstehen.
 
@@ -3649,13 +3502,12 @@ enthaltende RTV-2-Abform-Sets und Wand- und Bodenverkleidungen, die vor dem
 trisubstituierte zinnorganische Verbindungen enthaltende Gegenstände, die vor dem
 1. Juni 2013 erstmals in Verkehr gebracht worden sind.
 
-55
+52
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 1.1584
+Anhang 1.1585
 (Art. 3)
 
 Teere
@@ -3668,7 +3520,7 @@ Begriffe
 Teerbestandteilen folgende Grenzwerte für polycyclische aromatische Kohlenwasserstoffe (PAK) überschreiten:
 Zubereitungen
 
-Grenzwert85
+Grenzwert86
 
 Bindemittel zur Herstellung von Belägen wie Fundations-,
 Trag-, Binder- und Deckschichten
@@ -3689,21 +3541,20 @@ Anstrichfarben und Lacke
 
 2 Als teerhaltige Tontauben gelten Gegenstände, die beim Schiessen als Zielobjekt in
 
-der Luft dienen und mehr als 30 mg PAK je Kilogramm86 enthalten.
+der Luft dienen und mehr als 30 mg PAK je Kilogramm87 enthalten.
 
 2
 
 Verbote
 
 Verboten ist:
-a.
 
-84
 85
-
 86
 
-56
+87
+
+a.
 
 das Inverkehrbringen von teerhaltigen Zubereitungen für Oberflächenbehandlungen von Belägen;
 
@@ -3732,7 +3583,11 @@ Benzo[b]fluoranthen (205-99-2), Benzo[k]fluoranthen (207-08-9), Benzo[a]pyren
 (50-32-8), Indeno[1,2,3-cd]pyren (193-39-5), Dibenzo[a,h]anthracen (53-70-3) und
 Benzo[g,h,i]perylen (191-24-2).
 
-Chemikalien-Risikoreduktions-Verordnung
+53
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -3744,20 +3599,20 @@ das Inverkehrbringen von teerhaltigen Anstrichfarben und Lacken.
 
 3
 
-814.81
-
 Ausnahmen
 
 1 Die Verbote nach Ziffer 2 gelten nicht, soweit die Europäische Kommission ge-
 
-stützt auf Artikel 60 Absatz 1 der Verordnung (EG) Nr. 1907/200687 Zulassungen
+stützt auf Artikel 60 Absatz 1 der Verordnung (EG) Nr. 1907/200688 Zulassungen
 erteilt hat.
-
 2 Das BAFU kann im Einvernehmen mit dem BAG und dem SECO auf begründetes
+
 Gesuch weitere Ausnahmen, die befristet werden können, von den Verboten nach
 Ziffer 2 Buchstaben a–c und e zulassen, wenn:
 
-87
+88
+
+54
 
 a.
 
@@ -3782,13 +3637,10 @@ Verordnung (EU) Nr. 453/2010 der Kommission vom 20. Mai 2010, ABl. L 133 vom
 31. Mai 2010, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind
 unter www.cheminfo.ch abrufbar.
 
-57
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 1.1688
+Anhang 1.1689
 (Art. 3)
 
 Perfluoroctansulfonate
@@ -3818,7 +3670,7 @@ zur Masse der strukturell oder mikrostrukturell verschiedenartigen Bestandteile,
 b.
 
 im Falle von Textilien oder anderen beschichteten Werkstoffen: mehr als
-1 μg PFOS pro Quadratmeter des beschichteten Materials.
+1 g PFOS pro Quadratmeter des beschichteten Materials.
 
 3
 
@@ -3831,9 +3683,7 @@ und die Verwendung zu Analyse- und Forschungszwecken.
 
 deren Herstellung erforderlichen Stoffe und Zubereitungen:
 
-88
-
-58
+89
 
 a.
 
@@ -3856,11 +3706,13 @@ Hydraulikflüssigkeiten für die Luftfahrt.
 Eingefügt durch Ziff. I 4 der V vom 10. Dez. 2010 (AS 2011 113). Bereinigt gemäss
 Ziff. II Abs. 3 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6161)
 
-Chemikalien-Risikoreduktions-Verordnung
+55
+
+814.81
 
 4
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Meldepflicht
 
@@ -3921,16 +3773,15 @@ Netzmittel für überwachte Galvanotechniksysteme und die für deren Herstellung
 erforderlichen Stoffe und Zubereitungen, wenn die Menge der PFOS-Emissionen in
 die Umwelt auf ein Minimum reduziert wird.
 
-59
+56
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 1.1789
+Anhang 1.1790
 (Art. 3)
 
-Stoffe nach Anhang XIV der Verordnung (EG) Nr. 1907/200690
+Stoffe nach Anhang XIV der Verordnung (EG) Nr. 1907/200691
 1
 
 Verbote
@@ -3946,17 +3797,15 @@ Ausnahmen
 
 1 Die Verbote nach Ziffer 1 gelten nicht für die Verwendung:
 
-89
-
 90
 
 91
 
-60
+92
 
 a.
 
-als Zwischenprodukt nach Artikel 2 Absatz 2 Buchstabe j Chemikalienverordnung vom 5. Juni 201591 (ChemV);
+als Zwischenprodukt nach Artikel 2 Absatz 2 Buchstabe j Chemikalienverordnung vom 5. Juni 201592 (ChemV);
 
 b.
 
@@ -4004,9 +3853,11 @@ Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtl
 Verordnung (EU) Nr. 895/2014, ABl. L 244 vom 19.8.2014, S. 6.
 SR 813.11
 
-Chemikalien-Risikoreduktions-Verordnung
+57
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 härenten Eigenschaften «krebserzeugend», «erbgutverändernd», «fortpflanzungsgefährdend» oder «andere schwerwiegende Wirkungen auf die
 menschliche Gesundheit» in die Liste nach Ziffer 5 aufgenommen worden
@@ -4019,11 +3870,11 @@ k.
 
 von Stoffen in Zubereitungen, deren Konzentration unter 0,1 Massenprozent
 liegt und die aufgrund von Artikel 57 Buchstaben d, e oder f der Verordnung
-(EG) Nr. 1907/200692 in die Liste nach Ziffer 5 aufgenommen worden sind;
+(EG) Nr. 1907/200693 in die Liste nach Ziffer 5 aufgenommen worden sind;
 
 l.
 
-von Stoffen in Zubereitungen, deren Konzentration unterhalb der Grenzwerte nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/200893 liegt,
+von Stoffen in Zubereitungen, deren Konzentration unterhalb der Grenzwerte nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/200894 liegt,
 nach denen die Zubereitung als gefährlich eingestuft wird, und die nicht aufgrund von Artikel 57 Buchstaben d, e oder f der Verordnung (EG)
 Nr. 1907/2006 in die Liste nach Ziffer 5 aufgenommen worden sind.
 
@@ -4040,13 +3891,12 @@ für jene Verwendungen des betreffenden Stoffes, für die fristgerecht ein Zulas
 worden ist, über den bislang nicht entschieden worden ist.
 
 3 Auf Verlangen der Anmeldestelle gemäss Artikel 77 ChemV hat die Importeurin
-
 das bei der Europäischen Chemikalienagentur eingereichte Zulassungsdossier vorzulegen, soweit dieses mit zumutbarem Aufwand beschafft werden kann.
+4 Die
 
-4 Die Anmeldestelle kann im Einvernehmen mit dem Bundesamt für Umwelt
+Anmeldestelle kann im Einvernehmen mit dem Bundesamt für Umwelt
 (BAFU), dem Bundesamt für Gesundheit (BAG) und dem SECO auf begründetes
 Gesuch weitere, befristete Ausnahmen von den Verboten nach Ziffer 1 unter Vergabe einer Nummer bewilligen (Bewilligungsnummer), wenn:
-
 a.
 
 der Antragsteller die Informationen gemäss Artikel 62 Absätze 4–6 der Verordnung (EG) Nr. 1907/2006 zur Verfügung stellt, wobei die sozioökonomische Analyse auf die Schweizer Verhältnisse zugeschnitten sein muss; und
@@ -4056,14 +3906,14 @@ b.
 die Voraussetzungen für eine Zulassungserteilung nach Artikel 60 Absätze
 2–10 der Verordnung (EG) Nr. 1907/2006 sinngemäss erfüllt sind.
 
-4bis Die
-
-Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen des
+4bis Die Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen des
 BAFU, des BAG und des SECO, soweit angemessen, auf die Vorlage bestimmter
 Informationen im Sinne von Absatz 4 verzichten.
 
-92
 93
+94
+
+58
 
 Siehe Fussnote zum Titel dieses Anhangs.
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
@@ -4073,17 +3923,14 @@ und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2015/491, ABl. L 78 vom
 24.3.2015, S. 12.
 
-61
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 5 Gesuche nach Absatz 4 sind spätestens 18 Monate vor Ablauf der Übergangsfrist
 
 gemäss Ziffer 5 Absatz 1 einzureichen. Die Anmeldestelle gewährt eine angemessene Fristerstreckung, wenn spätestens 18 Monate vor Ablauf der Übergangsfrist
 glaubhaft gemacht wird, dass die erforderlichen Unterlagen nicht fristgerecht beigebracht werden können.
-
 6 Für Verwendungen, deren Zulassung die Europäische Kommission gestützt auf
 
 Artikel 60 Absatz 1 der Verordnung (EG) Nr. 1907/2006 abgelehnt hat, kann ein
@@ -4103,10 +3950,8 @@ die ablehnende Entscheidung der Europäischen Kommission.
 abweichend von Ziffer 1 die beantragten Verwendungen des betreffenden Stoffs
 sowie Zubereitungen, die diesen Stoff enthalten, zulässig.
 8 Die Anmeldestelle veröffentlicht unter Beachtung von Artikel 73 ChemV auf ihrer
-
 Website Informationen über die beantragten Verwendungen der Stoffe und setzt den
 interessierten Kreisen eine Frist, innerhalb welcher sie Informationen über Alternativstoffe oder -technologien übermitteln können.
-
 9 Sie führt in elektronischer Form ein öffentlich zugängliches Verzeichnis über die
 
 Bewilligungen nach Absatz 4. Das Verzeichnis enthält die folgenden Angaben:
@@ -4149,13 +3994,13 @@ EU-Zulassungsnummer dieses Stoffs zu melden.
 
 nach Absatz 1.
 
-62
+59
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
-
 4
+
+Schutz des ökologischen Gleichgewichts
 
 Besondere Kennzeichnung
 
@@ -4246,17 +4091,19 @@ Fortpflanzungsgefährdend
 Verwendungen in
 der Primärverpackung von Arzneimitteln, die unter die
 Verordnung (EG)
-Nr. 726/200494,
+Nr. 726/200495,
 die Richtlinie
-2001/82/EG95 und/
+2001/82/EG96 und/
 oder die Richtlinie
-2001/83/EG96 fallen
-
-94
+2001/83/EG97 fallen
 
 95
 
 96
+
+97
+
+60
 
 Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom
 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und
@@ -4271,11 +4118,9 @@ Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November
 28.11.2001, S. 67; zuletzt geändert durch Richtlinie 2011/62/EU, ABl. L 174 vom
 1.7.2011, S. 74.
 
-63
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Eintrag
 Nr.
@@ -4290,15 +4135,14 @@ Ausgenommene
 Verwendungen
 oder Verwendungskategorien
 
+Überprüfungszeiträume
+
 5.
 
-Benzylbutylphtalat
-(BBP)
-EG-Nr.: 201-622-7
+Benzylbutylphthalat Fortpflanzungs(BBP)
+gefährdend
+EG-Nr.: 201-622-7 (Kategorie 1B)
 CAS Nr.: 85-68-7
-
-Fortpflanzungsgefährdend
-(Kategorie 1B)
 
 21. Februar
 2015
@@ -4326,7 +4170,7 @@ Fortpflanzungsgefährdend
 2015
 
 Verwendungen in
-der Primärverpakkung von Arzneimitteln, die unter die
+der Primärverpackung von Arzneimitteln, die unter die
 Verordnung (EG)
 Nr. 726/2004, die
 Richtlinie 2001/82/
@@ -4336,7 +4180,7 @@ Richtlinie
 
 7.
 
-Diisobutylphtalat
+Diisobutylphthalat
 (DIBP)
 EG-Nr.: 201-553-2
 CAS Nr.: 84-69-5
@@ -4405,15 +4249,13 @@ gefährdend
 EG-Nr.: 235-759-9 (Kategorie 1A)
 CAS Nr.: 12656-85-8
 
-64
-
 21. Mai 2015
 
-Überprüfungszeiträume
+61
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 Eintrag
 Nr.
@@ -4423,10 +4265,6 @@ Stoff
 VerbotsÜbergangsfrist
 begründende inhärente
 Eigenschaften
-
-Ausgenommene
-Verwendungen
-oder Verwendungskategorien
 
 13.
 
@@ -4503,6 +4341,12 @@ CAS-Nr.: 7789-12-0 Erbgutverändernd
 (Kategorie 1B)
 Fortpflanzungsgefährdend (Kategorie 1B)
 
+62
+
+Ausgenommene
+Verwendungen
+oder Verwendungskategorien
+
 Überprüfungszeiträume
 
 –
@@ -4515,27 +4359,25 @@ Chrom nicht in
 sechswertiger Form
 vorliegt
 
+–
 1. Juni 2021 Verwendung in
-–
 Prozessen, in deren
 Endprodukten
 Chrom nicht in
 sechswertiger Form
 vorliegt
 
+–
 Verwendung in
-–
 Prozessen, in deren
 Endprodukten
 Chrom nicht in
 sechswertiger Form
 vorliegt
-
-65
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Eintrag
 Nr.
@@ -4600,22 +4442,23 @@ Fortpflanzungsgefährdend (Kategorie 1B)
 2 Das BAFU passt im Einvernehmen mit dem BAG und dem SECO die Bestimmun-
 
 gen nach Absatz 1 an. Es berücksichtigt dabei die Änderungen des Anhangs XIV der
-Verordnung (EG) Nr. 1907/200697 und die Einträge in Anhang 3 ChemV.
+Verordnung (EG) Nr. 1907/200698 und die Einträge in Anhang 3 ChemV.
 
-97
-
-66
+98
 
 Siehe Fussnote zum Titel dieses Anhangs.
 
-Chemikalien-Risikoreduktions-Verordnung
+63
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 2
 
 Bestimmungen für Gruppen von Zubereitungen
 und Gegenständen
-Anhang 2.198
+Anhang 2.199
 (Art. 3)
 
 Textilwaschmittel
@@ -4668,7 +4511,9 @@ Verbote
 
 gebracht werden, wenn sie enthalten:
 
-98
+99
+
+64
 
 a.
 
@@ -4686,11 +4531,9 @@ Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I der V
 13. Febr. 2008 (AS 2008 561), Anhang Ziff. 2 der V vom 14. Jan. 2009 (AS 2009 401)
 und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
 
-67
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 d.
 
@@ -4713,8 +4556,8 @@ h.
 
 Tenside, die im Verzeichnis von Anhang VI der Verordnung (EG)
 Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März
-200499 über Detergenzien aufgeführt sind:
-Name (IUPAC100
+2004100 über Detergenzien aufgeführt sind:
+Name (IUPAC101
 Nomenklatur)
 
 EINECS- oder
@@ -4739,9 +4582,6 @@ Besondere Kennzeichnung
 
 Textilwaschmitteln müssen die folgenden Inhaltsstoffe angegeben werden,
 wenn ihr Massengehalt mehr als 0,2 Prozent beträgt:
-
-99
-
 a.
 
 Phosphonate;
@@ -4774,16 +4614,20 @@ h.
 
 aromatische Kohlenwasserstoffe;
 
+100
+
 ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 907/2006
 der Kommission vom 20. Juni 2006 (ABl. L 168 vom 21.6.2006, S. 5). Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für
 Chemikalien, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter
 der Internetadresse www.cheminfo.ch abgerufen werden.
-100 International Union of Pure and Applied Chemistry
+101 International Union of Pure and Applied Chemistry
 
-68
+65
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 i.
 
@@ -4800,8 +4644,6 @@ Nitrilotriessigsäure (NTA, CAS-Nr. 139-13-9) und deren Salze;
 l.
 
 Seife;
-
-814.81
 
 m. Zeolithe;
 n.
@@ -4851,43 +4693,42 @@ e.
 
 Duftstoffe.
 
-3bis Soweit eine INCI-Bezeichnung101 existiert, sind Konservierungsmittel entspre-
+3bis Soweit eine INCI-Bezeichnung102 existiert, sind Konservierungsmittel entspre-
 
 chend dieser anzugeben.
-
 4 Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III der Verord-
 
-nung (EG) Nr. 1223/2009102 in Spalte a mit den Referenznummern 45, 67, oder 69
+nung (EG) Nr. 1223/2009103 in Spalte a mit den Referenznummern 45, 67, oder 69
 bis 92 aufgeführt sind, in einer Konzentration von mehr als 0,01 Gewichtsprozent
 beigefügt, so sind sie nach der in dieser Verordnung verwendeten Nomenklatur
 anzugeben.
-
 4bis Bei Textilwaschmitteln müssen der Name des Produktes sowie der Name, die
-
 Adresse und die Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr
 des Textilwaschmittels aus einem EWR-Mitgliedstaat können Name, Adresse und
 Telefonnummer des für das erstmalige Inverkehrbringen im EWR verantwortlichen
 Wirtschaftsteilnehmers angegeben werden. Dies gilt nicht für die Einfuhr von gefährlichen Textilwaschmitteln im Sinne von Artikel 3 der Chemikalienverordnung
-vom 5. Juni 2015103 (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
-101
+vom 5. Juni 2015104 (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
+
 102
+103
 
 International Nomenclature of Cosmetic Ingredients.
 Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom
 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt
 geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
-103 SR 813.11
+104 SR 813.11
 
-69
+66
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 5 Bei Textilwaschmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und
 
 Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben werden.
 6 Die Angaben sind auf der Verpackung anzubringen. Wird das Textilwaschmittel
+
 zur beruflichen oder gewerblichen Verwendung abgegeben, so dürfen die Angaben
 in einer anderen zweckmässigen Form (z. B. technische Datenblätter, Sicherheitsdatenblätter) vermittelt werden.
 7 Die Aufschrift muss in mindestens einer Amtssprache abgefasst, gut lesbar und
@@ -4901,7 +4742,6 @@ Gebrauchsanweisung
 1 In der Gebrauchsanweisung für Textilwaschmittel, die an die breite Öffentlichkeit
 
 abgegeben werden, muss die Dosierung in SI-Einheiten (Milliliter, Gramm) angegeben werden.
-
 2 Eine wasserhärteabhängige Dosierung ist auf die Gesamthärtegrade weich, mittel
 
 (25° fH = 2.5 mmol CaCO3/l) und hart abzustimmen.
@@ -4918,13 +4758,11 @@ kantonalen Behörde auf Anfrage ein Datenblatt über Inhaltsstoffe zur Verfügun
 
 züglich und kostenlos Ärzten sowie ihren Hilfspersonen, die an die berufliche
 Schweigepflicht gebunden sind, für medizinische Zwecke zur Verfügung zu stellen.
-
 3 Ärzte sowie deren Hilfspersonen nach Absatz 2 müssen die ihnen zur Verfügung
+
 gestellten Daten vertraulich behandeln und dürfen sie nur für medizinische Zwecke
 verwenden.
 4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
-
-70
 
 a.
 
@@ -4944,16 +4782,17 @@ alle Inhaltsstoffe in absteigender Reihenfolge entsprechend ihrem Gewichtsanteil
 – 0,1 % oder darüber jedoch weniger als 1 %
 – unter 0,1 %;
 
+67
+
 814.81
-
-Chemikalien-Risikoreduktions-Verordnung
-
 d.
 
 6
 
+Schutz des ökologischen Gleichgewichts
+
 Für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die
-CAS-Nummer und, falls verfügbar, die INCI104-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
+CAS-Nummer und, falls verfügbar, die INCI105-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
 
 Ausnahmen
 
@@ -4963,7 +4802,7 @@ waschmitteln, wenn sie im Inland nur veredelt oder anders verpackt und in vollem
 Umfang wieder ausgeführt werden.
 2 Ziffer 2 Absatz 1 Buchstaben e–h gelten nicht für Tenside, die Wirkstoffe von
 
-Desinfektionsmitteln sind, welche nach der VBP105 zugelassen sind. Für solche
+Desinfektionsmitteln sind, welche nach der VBP106 zugelassen sind. Für solche
 Desinfektionsmittel gelten zudem die Ziffern 4 und 5 nicht.
 3 Das Verbot von Ziffer 2 Absatz 1 Buchstabe g gilt nicht für folgende Tenside, die
 
@@ -4981,7 +4820,6 @@ Beschränkungen
 4 Das BAFU passt die Bestimmungen nach Absatz 3 den Änderungen der Verord-
 
 nung (EG) Nr. 648/2004 an.
-
 5 Es kann auf begründeten Antrag weitere Ausnahmen vom Verbot nach Ziffer 2
 
 Absatz 1 Buchstabe g zulassen für Tenside, die nicht in den Anhängen V oder VI
@@ -4996,8 +4834,10 @@ Nr. 648/2004 festgelegten Kriterien.
 
 1 Folgende Bestimmungen treten am 8. Oktober 2005 in Kraft:
 
-104
 105
+106
+
+68
 
 a.
 
@@ -5014,17 +4854,14 @@ die Bestimmungen über das Datenblatt nach Ziffer 5.
 International Nomenclature of Cosmetic Ingredients.
 SR 813.12
 
-71
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 2 Textilwaschmittel, die Tenside nach Ziffer 2 Absatz 1 Buchstabe g enthalten und
 
 die vor dem 8. Oktober 2005 bereits auf dem Markt waren, dürfen längstens bis zum
 7. Oktober 2007 für den Eigengebrauch hergestellt oder in Verkehr gebracht werden.
-
 3 Ab dem 8. Oktober 2007 dürfen Textilwaschmittel nach Absatz 2 nur noch für den
 
 Eigengebrauch hergestellt oder in Verkehr gebracht werden, wenn dem BAFU:
@@ -5041,15 +4878,16 @@ ein Gesuch um eine Ausnahme nach Ziffer 6 Absatz 5 gestellt wurde.
 
 Behörde über den Antrag auf Genehmigung einer Ausnahme.
 
-72
-
-Chemikalien-Risikoreduktions-Verordnung
+69
 
 814.81
-Anhang 2.2106
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 2.2107
 (Art. 3)
 
-Reinigungs- und Desodorierungsmittelmittel
+Reinigungs- und Desodorierungsmittel
 1
 
 Begriff
@@ -5124,7 +4962,9 @@ Verbote
 1 Reinigungsmittel dürfen nicht für den Eigengebrauch hergestellt oder in Verkehr
 
 gebracht werden, wenn sie enthalten:
-106
+107
+
+70
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I der V vom
 13. Febr. 2008 (AS 2008 561), Anhang Ziff. 2 der V vom 14. Jan. 2009 (AS 2009 401),
@@ -5134,11 +4974,9 @@ und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2016 (AS 2015
 Die Berichtigung vom 20. Juni 2017 betrifft nur den französischen und italienischen Text
 (AS 2017 3541).
 
-73
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 a.
 
@@ -5166,8 +5004,8 @@ f.
 
 Tenside, die im Verzeichnis von Anhang VI der Verordnung (EG)
 Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März
-2004107 über Detergenzien aufgeführt sind:
-Name (IUPAC108
+2004108 über Detergenzien aufgeführt sind:
+Name (IUPAC109
 Nomenklatur)
 
 EINECS- oder
@@ -5181,32 +5019,31 @@ Beschränkungen
 nicht in Verkehr gebracht werden, wenn ihr Gesamtphosphorgehalt 0.3 Gramm oder
 mehr in der Standarddosierung gemäss Ziffer 4 Absatz 1 beträgt.
 2 Das BAFU passt die Bestimmungen nach Absatz 1 Buchstabe f den Änderungen
+
 der Verordnung (EG) Nr. 648/2004 an.
 3 Die Prüf- und Analysemethoden richten sich nach den Anhängen II, III und VIII
 
 der Verordnung (EG) Nr. 648/2004.
-4 Desodorierungsmittel
+4 Desodorierungsmittel und Lufterfrischer, die für die Verwendung in Toiletten,
 
-und Lufterfrischer, die für die Verwendung in Toiletten,
 Privathaushalten, Büros oder anderen öffentlich zugänglichen Innenräumen bestimmt sind, dürfen nicht in Verkehr gebracht werden, wenn ihr Massengehalt an
 1,4-Dichlorbenzol (CAS-Nr. 106-46-7) 1 Prozent oder mehr beträgt.
-
 5 Die Verwendung von 1,4-Dichlorbenzol für Zwecke nach Absatz 4 ist verboten.
 
-107
+108
 
 ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 551/2009
 der Kommission vom 25. Juni 2009 (ABl. L 164 vom 26.6.2009, S. 3). Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Berngegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
-108 International Union of Pure and Applied Chemistry.
+109 International Union of Pure and Applied Chemistry.
 
-74
+71
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Besondere Kennzeichnung
 
@@ -5321,30 +5158,29 @@ d.
 
 Duftstoffe.
 
-3bis Soweit eine INCI-Bezeichnung109 existiert, sind Konservierungsmittel entspre-
+3bis Soweit eine INCI-Bezeichnung110 existiert, sind Konservierungsmittel entspre-
 
 chend dieser anzugeben.
-109
+110
+
+72
 
 International Nomenclature of Cosmetic Ingredients.
 
-75
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
-
 4 Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III der Verord-
 
-nung (EG) Nr. 1223/2009110 in Spalte a mit den Referenznummern 45, 67, oder 69
+nung (EG) Nr. 1223/2009111 in Spalte a mit den Referenznummern 45, 67, oder 69
 bis 92 aufgeführt sind, in einer Konzentration von mehr als 0,01 Gewichtsprozent
 beigefügt, so sind sie nach der in dieser Verordnung verwendeten Nomenklatur
 anzugeben.
-
 4bis Bei Reinigungsmitteln müssen Name sowie der Name, die Adresse und die
 Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr des Reinigungsmittels aus einem EWR-Mitgliedstaat können Name, Adresse und Telefonnummer des
 für das erstmalige Inverkehrbringen im EWR verantwortlichen Wirtschaftsteilnehmers angegeben werden. Dies gilt nicht für die Einfuhr von gefährlichen Reinigungsmitteln im Sinne von Artikel 3 der Chemikalienverordnung vom 5. Juni
-2015111 (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
+2015112 (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
 5 Bei Reinigungsmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und
 
 Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben sein.
@@ -5352,7 +5188,6 @@ Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erh�
 
 beruflichen oder gewerblichen Verwendung abgegeben, so dürfen die Angaben in
 einer anderen zweckmässigen Form (z.B. technische Datenblätter, Sicherheitsdatenblätter) vermittelt werden.
-
 7 Die Aufschrift muss in mindestens einer Amtssprache abgefasst, gut lesbar und
 
 dauerhaft sein.
@@ -5381,25 +5216,25 @@ Datenblatt über Inhaltsstoffe
 destelle (Art. 77 ChemV) und der für den Vollzug nach Artikel 13 zuständigen
 kantonalen Behörde auf Anfrage ein Datenblatt über Inhaltsstoffe zur Verfügung.
 
-110
+111
 
 Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom
 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt
 geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
-111 SR 813.11
+112 SR 813.11
 
-76
-
-Chemikalien-Risikoreduktions-Verordnung
+73
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Herstellerinnen haben zudem das Datenblatt über Inhaltsstoffe auf Anfrage unver-
 
 züglich und kostenlos Ärzten sowie ihren Hilfspersonen, die an die berufliche
 Schweigepflicht gebunden sind, für medizinische Zwecke zur Verfügung zu stellen.
-
 3 Ärzte sowie deren Hilfspersonen nach Absatz 2 müssen die ihnen zur Verfügung
+
 gestellten Daten vertraulich behandeln und dürfen sie nur für medizinische Zwecke
 verwenden.
 4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
@@ -5425,7 +5260,7 @@ alle Inhaltsstoffe in absteigender Reihenfolge entsprechend ihrem Gewichtsanteil
 d.
 
 Für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die
-CAS-Nummer und, falls verfügbar, die INCI112-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
+CAS-Nummer und, falls verfügbar, die INCI113-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
 
 6
 
@@ -5435,7 +5270,6 @@ Ausnahmen
 
 gungsmitteln, wenn sie im Inland nur veredelt oder anders verpackt und in vollem
 Umfang wieder ausgeführt werden.
-
 2 Das BAFU kann auf begründeten Antrag Ausnahmen von den Verboten nach
 
 Ziffer 2 Absatz 1 Buchstabe a gewähren, wenn:
@@ -5450,24 +5284,24 @@ Zweck nötig ist.
 
 3 Ziffer 2 Absatz 1 Buchstaben c–f gelten nicht für Tenside, die Wirkstoffe von
 
-Desinfektionsmitteln sind, welche nach der VBP113 zugelassen sind oder die Anforderungen der Medizinprodukteverordnung vom 17. Oktober 2001114 erfüllen. Für
+Desinfektionsmitteln sind, welche nach der VBP114 zugelassen sind oder die Anforderungen der Medizinprodukteverordnung vom 17. Oktober 2001115 erfüllen. Für
 solche Desinfektionsmittel gelten zudem die Ziffern 4 und 5 nicht.
 4 Das Verbot von Ziffer 2 Absatz 1 Buchstabe e gilt nicht für folgende Tenside, die
 
 im Verzeichnis von Anhang V der Verordnung (EG) Nr. 648/2004 aufgeführt sind:
-112
 113
 114
+115
+
+74
 
 International Nomenclature of Cosmetic Ingredients
 SR 813.12
 SR 812.213
 
-77
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Name (IUPAC
 Nomenklatur)
@@ -5497,7 +5331,6 @@ industrielle Anwendungen bis zum
 5 Das BAFU passt die Bestimmungen nach Absatz 4 den Änderungen der Verord-
 
 nung (EG) Nr. 648/2004 an.
-
 6 Es kann auf begründeten Antrag weitere Ausnahmen vom Verbot nach Ziffer 2
 
 Absatz 1 Buchstabe e zulassen für Tenside, die nicht in den Anhängen V oder VI der
@@ -5541,32 +5374,28 @@ ein Gesuch um eine Ausnahme nach Ziffer 6 Absatz 6 gestellt wurde.
 4 Die Bestimmungen der Absätze 2 und 3 gelten bis zum Entscheid der zuständigen
 
 Behörde über den Antrag auf Genehmigung einer Ausnahme.
-
 5 Das Verbot nach Ziffer 2 Absatz 1bis und die Pflichten nach Ziffer 4 Absatz 1
 
 gelten nicht für Geschirrspülmittel für Maschinen, die im Haushalt verwendet werden, die vor dem 1. Januar 2017 erstmals in Verkehr gebracht worden sind.
-
 6 Bei
 
 Geschirrspülmitteln für Maschinen, die im Haushalt verwendet und nach
 Absatz 5 in Verkehr gebracht werden, muss in der Gebrauchsanweisung für das
-
-78
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
-
-Geschirrspülmittel die Dosierung so angegeben werden, dass bei ihrer Einhaltung
-pro Waschgang nicht mehr als 2,5 g Phosphor verbraucht werden.
-
-79
+75
 
 814.81
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.3115
+Geschirrspülmittel die Dosierung so angegeben werden, dass bei ihrer Einhaltung
+pro Waschgang nicht mehr als 2,5 g Phosphor verbraucht werden.
+
+76
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
+Anhang 2.3116
 (Art. 3)
 
 Lösungsmittel
@@ -5600,7 +5429,6 @@ Besondere Kennzeichnung
 1 Farben mit einem Massengehalt von 3 Prozent oder mehr DEGBE, die nicht zum
 
 Verspritzen und die für die breite Öffentlichkeit bestimmt sind, müssen mit folgender Aufschrift versehen sein: «Darf nicht in Farbspritzausrüstung verwendet werden».
-
 2 Die Aufschrift nach Absatz 1 muss in mindestens zwei Amtssprachen abgefasst,
 
 gut sichtbar, leserlich und unverwischbar sein.
@@ -5616,23 +5444,22 @@ Besondere Kennzeichnung
 mehr Cyclohexan (CAS-Nr. 110-82-7), die für die breite Öffentlichkeit bestimmt
 sind, müssen mit folgender Aufschrift versehen sein: «Dieses Produkt darf nicht bei
 ungenügender Lüftung verarbeitet werden. – Dieses Produkt darf nicht zum Verlegen von Teppichböden verwendet werden».
-
 2 Die Aufschrift nach Absatz 1 muss in mindestens zwei Amtssprachen abgefasst,
 
 gut sichtbar, leserlich und unverwischbar sein.
-115
-
-80
+116
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012,
 Ziff. 1.1 und 3.1 Abs. 1 Bst. a seit 1. Juni 2013, Ziff. 1.2 und 2 seit 1. Dez. 2013, Ziff. 3.1
 Abs. 1 Bst. b, Abs. 2 und Ziff. 3.2 seit 1. Dez. 2014 (AS 2012 6161).
 
-Chemikalien-Risikoreduktions-Verordnung
+77
+
+814.81
 
 2.2
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Besondere Verpackung
 
@@ -5669,7 +5496,9 @@ Besondere Kennzeichnung
 1 Farbabbeizer mit einem Massengehalt von 0,1 Prozent oder mehr Dichlormethan
 
 müssen mit folgender Aufschrift versehen sein: «Nur für die industrielle Verwendung und für gewerbliche Verwender, die über eine Zulassung in bestimmten EUMitgliedsstaaten verfügen. Überprüfen Sie, in welchem Mitgliedsstaat die Verwendung genehmigt ist».
-2 Für die Verwendung in der Schweiz bestimmte Farbabbeizer dürfen in Abweichung von Absatz 1 mit folgender Aufschrift versehen sein: «Nur für die industrielle
+2 Für die Verwendung in der Schweiz bestimmte Farbabbeizer dürfen in Abwei-
+
+chung von Absatz 1 mit folgender Aufschrift versehen sein: «Nur für die industrielle
 Verwendung».
 3 Die Aufschrift nach den Absätzen 1 und 2 muss in mindestens zwei Amtssprachen
 
@@ -5682,6 +5511,9 @@ Ozonschichtabbauende und in der Luft stabile Stoffe
 Verbote
 
 Verboten sind:
+
+78
+
 a.
 
 die Herstellung, das Inverkehrbringen, die Einfuhr zu privaten Zwecken und
@@ -5693,20 +5525,19 @@ b.
 die Herstellung, das Inverkehrbringen und die Einfuhr zu privaten Zwecken
 von Gegenständen, die ozonschichtabbauende Stoffe (Anhang 1.4) oder in
 der Luft stabile Stoffe (Anhang 1.5) für Reinigungs-, Lösungs-, Emulgieroder Suspendierzwecke enthalten.
-81
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 4.2
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Ausnahmen
 
 1 Das Verbot nach Ziffer 4.1 Buchstabe a gilt nicht für in der Luft stabile Stoffe und
 
 Zubereitungen, die in der Luft stabile Stoffe enthalten, die in Anlagen zur Oberflächenbehandlung nach Anhang 2 Ziffer 87 der Luftreinhalte-Verordnung vom
-16. Dezember 1985116 verwendet werden.
+16. Dezember 1985117 verwendet werden.
 2 Das BAFU kann auf begründetes Gesuch für weitere Verwendungen befristete
 
 Ausnahmen von den Verboten nach Ziffer 4.1 gewähren, wenn:
@@ -5757,11 +5588,10 @@ Begriffe
 
 Als halogenierte Lösungsmittel gelten Lösungsmittel, bei denen die Massengehalte
 der folgenden Stoffe zusammengerechnet 1 Prozent übersteigen:
+
+117
+
 a.
-
-116
-
-82
 
 Dichlormethan (CAS-Nr. 75-09-2);
 
@@ -5786,7 +5616,11 @@ f.
 Tetrachlorethylen (CAS-Nr. 127-18-4);
 SR 814.318.142.1
 
-Chemikalien-Risikoreduktions-Verordnung
+79
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 g.
 
@@ -5797,8 +5631,6 @@ h.
 in der Luft stabile Stoffe (Anhang 1.5).
 
 5.2
-
-814.81
 
 Vermischungsverbot
 
@@ -5820,8 +5652,9 @@ mit anderen Abfällen, Stoffen, Zubereitungen oder Gegenständen.
 2 Vom Verbot nach Absatz 1 Buchstabe b ausgenommen ist, wer pro Jahr nicht mehr
 
 als 20 Liter von einem Stoff nach Ziffer 5.1 verwendet.
+3 Von den Verboten nach Absatz 1 ausgenommen ist, wer die halogenierten Lö-
 
-3 Von den Verboten nach Absatz 1 ausgenommen ist, wer die halogenierten Lösungsmittelabfälle selber sachgerecht verwertet oder verbrennt.
+sungsmittelabfälle selber sachgerecht verwertet oder verbrennt.
 
 5.3
 
@@ -5838,6 +5671,9 @@ Verwertung
 
 Der Kanton kann von Inhaberinnen halogenierter Lösungsmittelabfälle und von
 Betrieben, die solche Abfälle zur Entsorgung entgegennehmen, verlangen, dass sie:
+
+80
+
 a.
 
 abklären, ob Möglichkeiten zur Verwertung bestehen oder geschaffen werden können;
@@ -5852,13 +5688,11 @@ für die Verwertung dieser Abfälle sorgen, wenn dies technisch möglich und
 wirtschaftlich tragbar ist und keinen unverhältnismässigen Energieverbrauch
 verursacht.
 
-83
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.4117
+Anhang 2.4118
 (Art. 3)
 
 Biozidprodukte
@@ -5868,8 +5702,11 @@ Biozidprodukte
 Holzschutzmittel
 Begriffe
 
-1 Holzschutzmittel sind Biozidprodukte der Produktart 8 nach Anhang 10 der
-VBP118.
+1 Holzschutzmittel
+
+sind Biozidprodukte der Produktart 8 nach Anhang 10 der
+
+VBP119.
 2 Als Teeröle gelten insbesondere:
 
 a.
@@ -5931,9 +5768,6 @@ Holzschutzmitteln behandelt worden ist.
 solches Holz enthalten, dürfen zu beruflichen oder gewerblichen Zwecken nur
 eingeführt werden, wenn jeder Wirkstoff, der in dem Holzschutzmittel enthalten ist,
 zur Verwendung in der Produktart 8 aufgeführt ist:
-
-117
-
 a.
 
 in der Liste der notifizierten Wirkstoffe nach Artikel 9 Absatz 1 Buchstabe d
@@ -5944,19 +5778,21 @@ b.
 in Anhang 1 Liste I oder Anhang 2 Liste IA VBP und die dort festgelegten
 Bedingungen einhält.
 
+118
+
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V
 vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015
 (AS 2015 2367) und Anhang Ziff. 2 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4791).
-118 SR 813.12
+119 SR 813.12
 
-84
+81
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 1.3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Ausnahmen
 
@@ -5996,8 +5832,7 @@ verwendet wird für:
 4 Das Verbot nach Ziffer 1.2 Absatz 3 gilt nicht für die Einfuhr von Holz, wenn es
 
 im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt wird.
-5 Die Anmeldestelle (Art. 77 der Chemikalienverordnung vom 5. Juni 2015119) kann
-
+5 Die Anmeldestelle (Art. 77 der Chemikalienverordnung vom 5. Juni 2015120) kann
 Ausnahmen vom Verbot nach Ziffer 1.2 Absatz 3 gewähren. Sie trifft ihren Entscheid im Einvernehmen mit den nach Artikel 52 VBP fachlich zuständigen Beurteilungsstellen.
 
 1.4
@@ -6018,15 +5853,15 @@ die Lagerung von Holz, das mit Holzschutzmitteln behandelt worden ist.
 
 Gewässern Holzschutzmittel verwenden oder damit behandeltes Holz lagern will,
 
-119
+120
+
+82
 
 SR 813.11
 
-85
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 muss bauliche Massnahmen gegen das Versickern und das Abschwemmen der
 Mittel treffen.
@@ -6060,7 +5895,6 @@ Verbote
 
 enthaltenden Schutzmitteln in Anstrichfarben und Lacken sowie für Brauchwasser
 sind verboten.
-
 2 Für Trialkyl- oder Triarylzinnverbindungen enthaltende Schutzmittel in Anstrich-
 
 farben und Lacken sowie für Brauchwasser gelten die Bestimmungen von Anhang
@@ -6104,20 +5938,19 @@ Begriff
 
 Antifouling-Produkte sind Biozidprodukte der Produktart 21 nach Anhang 10 VBP.
 
-86
+83
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 4.2
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Verbot
 
 1 Das Inverkehrbringen und die Verwendung von Arsenverbindungen enthaltenden
 
 Antifoulings sind verboten.
-
 2 Für Trialkyl- oder Triarylzinnverbindungen enthaltende Antifoulings gelten die
 
 Bestimmungen von Anhang 1.14.
@@ -6146,7 +5979,6 @@ Die Verbote dieses Anhangs gelten nicht für das Inverkehrbringen von Biozidprod
 
 31. Dezember 2001 abgegeben worden ist und bis zum 31. Dezember 2011 einer
 Verwendung zugeführt wird.
-
 2 Holz, das mit Holzschutzmitteln behandelt worden ist, die nicht die in Ziffer 1.3
 
 Absatz 1 Buchstabe a genannten Anforderungen erfüllen, darf für die in Ziffer 1.3
@@ -6154,13 +5986,12 @@ Absatz 3 Buchstabe b genannten Einsatzbereiche verwendet werden, wenn es bis
 zum 30. Juni 2005 abgegeben worden ist und bis zum 31. Dezember 2011 einer
 Verwendung zugeführt wird.
 
-87
+84
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 2.5120
+Anhang 2.5121
 (Art. 3)
 
 Pflanzenschutzmittel
@@ -6194,10 +6025,10 @@ im Wald sowie in einem Streifen von drei Metern Breite entlang der Bestockung.
 e.
 
 in oberirdischen Gewässern und in einem Streifen von drei Metern Breite
-entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41a GSchV121 festgelegt wurde
+entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41a GSchV122 festgelegt wurde
 oder bei denen nach Artikel 41a Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie und bei den
 übrigen Fliessgewässern sowie bei stehenden Gewässern ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und
-bewirtschaften», KIP/PIOCH 2009,122 gemessen wird;
+bewirtschaften», KIP/PIOCH 2009,123 gemessen wird;
 
 f.
 
@@ -6209,8 +6040,6 @@ auf und an Gleisanlagen in den Zonen S2 und Sh von Grundwasserschutzzonen.
 
 2 Pflanzenschutzmittel, die dazu bestimmt sind, unerwünschte Pflanzen oder Pflanzenteile zu vernichten oder auf ein unerwünschtes Pflanzenwachstum Einfluss zu
 nehmen, dürfen zudem nicht verwendet werden:
-
-120
 
 a.
 
@@ -6228,24 +6057,24 @@ d.
 
 auf Böschungen und Grünstreifen entlang von Strassen und Gleisanlagen.
 
+121
+
 Bereinigt gemäss Ziff. I 3 der V vom 29. Juni 2011 (AS 2011 3379), Ziff. II Abs. 3 der V
 vom 7. Nov. 2012 (AS 2012 6161) und Anhang 9 Ziff. 1 der Direktzahlungsverordnung
 vom 23. Okt. 2013 (AS 2013 4145) und Anhang Ziff. 2 der V vom 4. Nov. 2015, in Kraft
 seit 1. Jan. 2016 (AS 2015 4791).
-121 SR 814.201
-122 Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
+122 SR 814.201
+123 Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
 
-88
-
-Chemikalien-Risikoreduktions-Verordnung
+85
 
 814.81
 
-3 Für die Verwendung von Pflanzenschutzmitteln in den Zonen S2 und Sh
+Schutz des ökologischen Gleichgewichts
 
-von
+3 Für die Verwendung von Pflanzenschutzmitteln in den Zonen S2 und Sh von
 Grundwasserschutzzonen gilt die Pflanzenschutzmittelverordnung vom 12. Mai
-2010123.
+2010124.
 4 Für die Verwendung von Pflanzenschutzmitteln in den Zuströmbereichen Zu und
 Zo legen die Kantone, unter Berücksichtigung der Ausnahmen nach Ziffer 1.2 Absätze 2, 4 und 5, über die Absätze 1 und 2 hinausgehende Einschränkungen fest,
 soweit dies zum Schutz der Gewässer erforderlich ist. Insbesondere schränken sie
@@ -6276,7 +6105,9 @@ welche die Umwelt weniger belasten, erteilt die zuständige kantonale Behörde i
 Abweichung vom Verbot nach Ziffer 1.1 Absatz 1 Buchstabe d eine Bewilligung
 nach den Artikeln 4–6 für die Anwendung von Pflanzenschutzmitteln:
 
-123
+124
+
+86
 
 a.
 
@@ -6297,21 +6128,20 @@ in forstlichen Pflanzgärten ausserhalb der Zonen S1, S2, S3 und Sh von
 Grundwasserschutzzonen;
 SR 916.161
 
-89
+Chemikalien-Risikoreduktions-Verordnung
 
-814.81
 d.
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 zur Behebung von Wildschäden in natürlichen Verjüngungen sowie bei
 Wieder- oder Neuanpflanzungen, wenn dies für die Erhaltung des Waldes
 unerlässlich ist.
 
 3bis Das Bundesamt für Verkehr erteilt im Einzelfall im Einvernehmen mit dem
-
 BAFU in Abweichung vom Verbot nach Ziffer 1.1 Absatz 1 Buchstabe g eine Bewilligung für die Anwendung von Pflanzenschutzmitteln in den Zonen S2 und Sh
 von Grundwasserschutzzonen, wenn:
+
 a.
 
 die Gleisanlage in einer dichten Wanne liegt;
@@ -6329,7 +6159,6 @@ Umwelt weniger belasten, unverhältnismässig wäre.
 
 stockbehandlungen von Problempflanzen bei National- und Kantonsstrassen, sofern
 diese mit anderen Massnahmen, wie regelmässiges Mähen, nicht erfolgreich bekämpft werden können.
-
 5 Vom Verbot nach Ziffer 1.1 Absatz 2 Buchstabe d ausgenommen sind Einzel-
 
 stockbehandlungen von Problempflanzen, sofern diese mit anderen Massnahmen,
@@ -6345,7 +6174,6 @@ dazu bestimmt sind, unerwünschte Pflanzen oder Pflanzenteile zu vernichten oder
 auf ein unerwünschtes Pflanzenwachstum Einfluss zu nehmen, müssen Inhaberinnen
 der Bewilligungen die Abnehmerinnen in einer Aufschrift oder in anderer gleichwertiger schriftlicher Form über die Verbote nach Ziffer 1.1 Absatz 2 informieren.
 2 Wer ein Pflanzenschutzmittel einführt, das in der Liste nach Artikel 36 Absatz 1
-
 PSMV aufgeführt ist, und das dazu bestimmt ist, unerwünschte Pflanzen oder Pflanzenteile zu vernichten oder auf ein unerwünschtes Pflanzenwachstum Einfluss zu
 nehmen, muss die Abnehmerinnen in einer Aufschrift oder in anderer gleichwertiger
 schriftlicher Form über die Verbote nach Ziffer 1.1 Absatz 2 informieren.
@@ -6366,13 +6194,13 @@ vorgesehenen Sammelstelle übergeben.
 2 Kleinmengen von Pflanzenschutzmitteln müssen unentgeltlich zurückgenommen
 
 werden.
-90
+87
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 2.6124
+Anhang 2.6125
 (Art. 3)
 
 Dünger
@@ -6382,8 +6210,7 @@ Begriffe
 
 1 In diesem Anhang gelten die Begriffe der Dünger-Verordnung vom 10. Januar
 
-2001125 (DüV).
-
+2001126 (DüV).
 2 Futterflächen sind Wiesen und Weiden sowie bewachsene Ackerflächen, deren
 
 Ertrag ganz oder teilweise zu Futterzwecken verwendet wird. Davon ausgenommen
@@ -6404,6 +6231,7 @@ DüV auch jene nach der Ziffer 2.2 erfüllt sind.
 Qualitätsanforderungen
 2.2.1 Organische Dünger, Recyclingdünger und Hofdünger
 1 Der Schadstoffgehalt von organischen Düngern, Recycling- und Hofdüngern darf
+
 die folgenden Grenzwerte nicht übersteigen:
 Schadstoff
 
@@ -6435,6 +6263,8 @@ die
 **
 die
 
+125
+
 400**
 
 ab einem Anteil von mehr als 50 % Exkrementen von Schweinen bezogen auf
@@ -6442,24 +6272,21 @@ Trockensubstanz 150 g/t TS
 ab einem Anteil von mehr als 50 % Exkrementen von Schweinen bezogen auf
 Trockensubstanz 600 g/t TS
 
-124
-
 Bereinigt gemäss Anhang der V vom 14. Nov. 2007 (AS 2007 6295), Anhang 9
 Ziff. 1 der Direktzahlungsverordnung vom 23. Okt. 2013 (AS 2013 4145), Anhang Ziff. 2
 der V vom 4. Nov. 2015 (AS 2015 4791) und Anhang 6 Ziff. 11 der Abfallverordnung
 vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
-125 SR 916.171
+126 SR 916.171
 
-91
+88
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 2 Für Kompost und Gärgut gelten zusätzlich folgende Anforderungen für Fremdstof-
 
 fe:
-
 a.
 
 Fremdstoffe (Metall, Glas, Altpapier, Karton usw.) dürfen höchstens
@@ -6509,6 +6336,8 @@ Trockensubstanz
 Cadmium (Cd) in Phosphordüngern mit
 einem Phosphorgehalt von mehr als 1 Prozent
 
+Phosphor (P)
+
 50
 
 Chrom (Cr)
@@ -6519,13 +6348,11 @@ Vanadium (V)
 
 4000
 
-92
-
-Phosphor (P)
-
-Chemikalien-Risikoreduktions-Verordnung
+89
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2.2.3 Organisch-mineralische Dünger
 Der Schadstoffgehalt von organisch-mineralischen Düngern darf die Grenzwerte der
@@ -6588,11 +6415,11 @@ verwendet werden, wenn dadurch der Bedarf der Pflanzen an Stickstoff und Phospho
 
 organisch-mineralische Bodenverbesserungsmittel, Kompost oder festes Gärgut als
 
-93
+90
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 Bodenverbesserer, als Substrat, als Erosionsschutz, für Rekultivierungen oder für
 künstliche Kulturerden verwendet werden.
@@ -6632,10 +6459,10 @@ entlang von Hecken und Feldgehölzen;
 d.
 
 in oberirdischen Gewässern und in einem Streifen von drei Metern Breite
-entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41a GSchV126 festgelegt wurde
+entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41a GSchV127 festgelegt wurde
 oder bei denen nach Artikel 41a Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie und bei den
 übrigen Fliessgewässern sowie bei stehenden Gewässern ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und
-bewirtschaften», KIP/PIOCH 2009,127 gemessen wird;
+bewirtschaften», KIP/PIOCH 2009,128 gemessen wird;
 
 e.
 
@@ -6646,23 +6473,26 @@ in der Zone S1 von Grundwasserschutzzonen.
 wasserschutzzonen nicht verwendet werden.
 
 3 Für die Verwendung von Düngern in den Zuströmbereichen Zu und Zo legt die
+
 kantonale Behörde über die Absätze 1 und 2 hinausgehende Einschränkungen fest,
 soweit dies zum Schutz der Gewässer erforderlich ist.
+
 4 Klärschlamm darf nicht verwendet werden.
 
-126
 127
-
-94
+128
 
 SR 814.201
 Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
 
-Chemikalien-Risikoreduktions-Verordnung
+91
 
 814.81
 
+Schutz des ökologischen Gleichgewichts
+
 5 Die Verwendung von Düngern im Wald sowie in einem Streifen von drei Metern
+
 Breite entlang der Bestockung ist verboten.
 
 3.3.2 Ausnahmen
@@ -6699,19 +6529,20 @@ Untersuchungen durch die Behörden
 BAFU untersucht in den fachlich gebotenen Zeitabständen Kompost und
 Gärgut auf den PAK-, Dioxin- und Furangehalt. Es veröffentlicht eine Zusammenfassung der ausgewerteten Ergebnisse und teilt sie vorher der kantonalen Behörde,
 dem BLW und den Inhabern der untersuchten Anlagen mit.
+
 2 Die kantonalen Behörden ermitteln die Ursachen der Überschreitung von Richt-
 
 werten nach Ziffer 2.2.1 Absatz 3 und sorgen dafür, dass Kompost und Gärgut nicht
 abgegeben werden, wenn durch deren Verwendung die Fruchtbarkeit des Bodens
 gefährdet werden kann.
 
-95
+92
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.7128
+Anhang 2.7129
 (Art. 3)
 
 Auftaumittel
@@ -6772,9 +6603,7 @@ plätzen und auf Fusswegen, die an Grünflächen angrenzen, verwendet werden.
 sätze und nur verwendet werden:
 a.
 
-128
-
-96
+129
 
 auf Nationalstrassen, wenn:
 1. die Ausbringung der Sole maschinell mit der Sole- oder mit der Feuchtsalztechnik erfolgt, und
@@ -6784,9 +6613,11 @@ ist und dessen Massengehalt bei Verwendung der Soletechnik
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015
 (AS 2015 2367).
 
-Chemikalien-Risikoreduktions-Verordnung
+93
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 20 Gramm je Kilogramm Sole und bei Verwendung der Feuchtsalztechnik 10 Gramm je Kilogramm Feuchtsalz nicht übersteigt;
 b.
@@ -6813,7 +6644,6 @@ Verwendung im öffentlichen Winterdienst
 1 Soweit zweckmässig, sind schneebedeckte Strassen mechanisch zu räumen, bevor
 
 Auftaumittel eingesetzt werden.
-
 2 Auftaumittel dürfen im öffentlichen Winterdienst:
 
 a.
@@ -6828,13 +6658,13 @@ nur bei kritischen Wetterlagen und nur auf Nationalstrassen sowie an exponierten
 
 gelegt wird, wann, wo und wie Auftaumittel verwendet werden oder andere Verfahren zur Bekämpfung von Glatteis und Schneeglätte zum Einsatz kommen.
 
-97
+94
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.8129
+Anhang 2.8130
 (Art. 3)
 
 Anstrichfarben und Lacke
@@ -6864,6 +6694,7 @@ verboten.
 Inverkehrbringen von bleihaltigen Anstrichfarben und Lacken sowie das
 Inverkehrbringen von damit behandelten Gegenständen durch die Herstellerin sind
 verboten.
+
 3 Für das Inverkehrbringen von mit cadmium- oder bleihaltigen Anstrichfarben oder
 
 Lacken behandelten Verpackungen oder Verpackungsbestandteilen gilt Anhang 2.16
@@ -6886,9 +6717,7 @@ Gegenständen, die mit Anstrichfarben oder Lacken nach Buchstabe a behandelt sin
 
 2 Das Verbot nach Ziffer 2 Absatz 2 gilt vorbehältlich Anhang 1.17 nicht für:
 
-129
-
-98
+130
 
 a.
 
@@ -6902,16 +6731,18 @@ Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. II Abs.
 vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft
 seit 1. Sept. 2015 (AS 2015 2367).
 
-Chemikalien-Risikoreduktions-Verordnung
-
-c.
+95
 
 814.81
+c.
+
+Schutz des ökologischen Gleichgewichts
 
 das Inverkehrbringen von Anstrichfarben und Lacken für die Behandlung
 der in Absatz 3 genannten Gegenstände.
 
 3 Das Verbot nach Ziffer 2 Absatz 2 gilt vorbehältlich Anhang 2.16 Ziffern 5 und 7
+
 Absätze 2 und 3 sowie Anhang 2.18 Ziffern 3 und 8 auch nicht für das Inverkehrbringen von mit Anstrichfarben oder Lacken behandelten Fahrzeugen, Elektro- und
 Elektronikgeräten sowie Bauteilen solcher Geräte und Fahrzeuge.
 
@@ -6922,13 +6753,12 @@ Elektronikgeräten sowie Bauteilen solcher Geräte und Fahrzeuge.
 Bleihaltige Anstrichfarben und Lacke sowie damit behandelte Gegenstände dürfen
 durch die Herstellerin noch bis zum 31. Juli 2006 in Verkehr gebracht werden.
 
-99
+96
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 2.9130
+Anhang 2.9131
 (Art. 3)
 
 Kunststoffe, deren Monomere und Additive
@@ -6948,17 +6778,17 @@ solchen Kunststoffen bestehen, oder diese in Form von Zubereitungen enthalten.
 a.
 
 Klasse M, N oder O gemäss Anhang II Abschnitt A der Richtlinie
-2007/46/EG131;
+2007/46/EG132;
 
 b.
 
 Klasse T, R oder S gemäss Anhang II Kapitel A der Richtlinie
-2003/37/EG132;
+2003/37/EG133;
 
 c.
 
 Klassen L1e–L7e gemäss Artikel 1 Absätze 2 und 3 der Richtlinie
-2002/24/EG133.
+2002/24/EG134.
 
 2
 
@@ -6968,33 +6798,33 @@ Verbote
 
 a.
 
-130
-
 die Herstellung und das Inverkehrbringen durch die Herstellerin von cadmiumhaltigen Kunststoffen, wenn ihr Cadmium-Gehalt 0,01 Massenprozent
 des Kunststoffs oder mehr beträgt;
+
+131
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I 6 der V vom
 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161),
 Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367), Anhang Ziff. 3 der Lebensmittelund Gebrauchsgegenständeverordnung vom 16. Dez. 2016 (AS 2017 283) und Ziff. I der
 V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5963).
-131 Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September
+132 Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September
 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S.1;
 zuletzt geändert durch Verordnung (EU) Nr. 65/2012, ABl. L 28 vom 31.1.2012, S. 24.
 Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind
 unter http://eur-lex.europa.eu/ abrufbar.
-132 Richtlinie 2003/37/EG des Europäischen Parlaments und des Rates vom 26. Mai 2003
+133 Richtlinie 2003/37/EG des Europäischen Parlaments und des Rates vom 26. Mai 2003
 über die Typgenehmigung für land- oder forstwirtschaftliche Zugmaschinen, ihre Anhänger und die von ihnen gezogenen auswechselbaren Maschinen sowie für Systeme, Bauteile und selbstständige technische Einheiten dieser Fahrzeuge und zur Aufhebung der
 Richtlinie 74/150/EWG, ABl. L 171 vom 9.7.2003, S. 1; zuletzt geändert durch Richtlinie
 2010/62/EU, ABl. L 238 vom 9.9.2010, S. 7.
-133 Richtlinie 2002/24/EG des Europäischen Parlaments und des Rates vom 18. März 2002
+134 Richtlinie 2002/24/EG des Europäischen Parlaments und des Rates vom 18. März 2002
 über die Typgenehmigung für zweirädrige oder dreirädrige Kraftfahrzeuge und zur Aufhebung der Richtlinie 92/61/EWG des Rates, ABl. L 124 vom 9.5.2002, S. 1; zuletzt
 geändert durch Verordnung (EG) Nr. 1137/2008, ABl. L 311 vom 21.11.2008, S. 1.
 
-100
-
-Chemikalien-Risikoreduktions-Verordnung
+97
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -7039,26 +6869,23 @@ kommt. Dies gilt insbesondere für:
 – Uhrenarmbänder, Armbänder, Masken, Stirnbänder;
 f.
 
+98
+
 das Inverkehrbringen und die Verwendung von Acrylamid (CAS-Nr. 79-06-1)
 sowie von Stoffen und Zubereitungen mit einem Massengehalt von 0,1 Prozent
 oder mehr Acrylamid für Abdichtungsanwendungen wie Injektion, Verpressung, Verfugung oder Verguss.
 
-101
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
-
-1bis Die
-
-Prüf- und Analysemethoden für die Bestimmung der Grenzwerte nach
-Absatz 1 Buchstaben d und e richten sich nach Anhang XVII Eintrag 50 der Verordnung (EG) Nr. 1907/2006134.
-
+1bis Die Prüf- und Analysemethoden für die Bestimmung der Grenzwerte nach
+Absatz 1 Buchstaben d und e richten sich nach Anhang XVII Eintrag 50 der Verordnung (EG) Nr. 1907/2006135.
 2 Für Aerosolpackungen zur Herstellung von Schaumstoffen gilt Anhang 2.12.
 3 Für cadmiumhaltige Kunststoffverpackungen gilt Anhang 2.16 Ziffer 4.
 4 Für Spielzeuge und für Gegenstände für Säuglinge und Kleinkinder, die polyzykli-
 
-sche aromatische Kohlenwasserstoffe nach Absatz 1 Buchstabe d Nummer 2 enthalten, gilt die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016135.
+sche aromatische Kohlenwasserstoffe nach Absatz 1 Buchstabe d Nummer 2 enthalten, gilt die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016136.
 
 3
 
@@ -7086,9 +6913,9 @@ wird und vollständig mit einer Schicht von neu hergestelltem PVC
 
 a.
 
-134
-
 nach dem Stand der Technik die nötige Wärmedämmung mit anderen Materialien nicht möglich ist;
+
+135
 
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
@@ -7097,13 +6924,13 @@ Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtl
 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
 Verordnung (EU) 2015/326, ABl. L 58 vom 3.3.2015, S. 43.
-135 SR 817.02
+136 SR 817.02
 
-102
-
-Chemikalien-Risikoreduktions-Verordnung
+99
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -7116,10 +6943,13 @@ die Emissionen von in der Luft stabilen Stoffen während des ganzen Lebenszyklus
 werden, insbesondere bei der Entsorgung von Abfällen von Schaumstoffen
 und von darin enthaltenen in der Luft stabilen Stoffen.
 
-3 Das Bundesamt für Umwelt (BAFU) erlässt für die Vollzugsbehörden nach Anhörung der betroffenen Kreise und der Kantone Empfehlungen zum Stand der Technik
-und zur Entsorgung von Abfällen im Sinne von Absatz 2.
-4 Das BAFU kann auf begründeten Antrag eine befristete Ausnahme von den Verboten nach Ziffer 2 Absatz 1 Buchstabe c gewähren, wenn:
+3 Das Bundesamt für Umwelt (BAFU) erlässt für die Vollzugsbehörden nach Anhö-
 
+rung der betroffenen Kreise und der Kantone Empfehlungen zum Stand der Technik
+und zur Entsorgung von Abfällen im Sinne von Absatz 2.
+4 Das BAFU kann auf begründeten Antrag eine befristete Ausnahme von den Verbo-
+
+ten nach Ziffer 2 Absatz 1 Buchstabe c gewähren, wenn:
 a.
 
 nach dem Stand der Technik ein Ersatz für die in der Luft stabilen Stoffe oder für die mit solchen Stoffen hergestellten Zubereitungen und Gegenstände
@@ -7157,11 +6987,11 @@ sein:
 
 oder mehr beträgt, und die für die Abgabe an die breite Öffentlichkeit bestimmt sind,
 müssen mit folgender Aufschrift versehen sein: «Bei Personen, die bereits für Diisocyanate sensibilisiert sind, kann der Umgang mit diesem Produkt allergische Reaktionen auslösen. – Bei Asthma, ekzematösen Hauterkrankungen oder Hautproblemen
-103
+100
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 Kontakt, einschließlich Hautkontakt, mit dem Produkt vermeiden. – Das Produkt
 nicht bei ungenügender Lüftung verwenden oder Schutzmaske mit entsprechendem
@@ -7175,7 +7005,7 @@ sen in mindestens zwei Amtssprachen abgefasst, gut sichtbar, leserlich und unver
 Besondere Verpackung
 
 Die Verpackung einer Zubereitung, deren Massengehalt an MethylendiphenylDiisocyanat 0,1 Prozent oder mehr beträgt, und die für die Abgabe an die breite
-Öffentlichkeit bestimmt ist, muss Schutzhandschuhe enthalten, die den Anforderungen der Artikel 13 Absatz 2 in Verbindung mit 12 Absatz 2 der Produktesicherheitsverordnung vom 19. Mai 2010136 genügen. Dies gilt nicht für Verpackungen von
+Öffentlichkeit bestimmt ist, muss Schutzhandschuhe enthalten, die den Anforderungen der Artikel 13 Absatz 2 in Verbindung mit 12 Absatz 2 der Produktesicherheitsverordnung vom 19. Mai 2010137 genügen. Dies gilt nicht für Verpackungen von
 Heissklebstoffen.
 
 5
@@ -7201,6 +7031,9 @@ Schaumstoffen enthalten sind.
 1 Das Einfuhrverbot nach Ziffer 2 Absatz 1 Buchstabe b gilt nicht für die Einfuhr
 
 von:
+
+137
+
 a.
 
 Kühlgeräten, Wassererwärmern und Warmwasserspeichern mit Schaumstoffen, die teilweise halogenierte Fluorchlorkohlenwasserstoffe (Anhang 1.4)
@@ -7217,15 +7050,13 @@ c.
 Integralschaumstoffen, die mit teilweise halogenierten Fluorchlorkohlenwasserstoffen hergestellt worden sind und Sicherheitszwecken dienen, wenn
 sie vor dem 1. Januar 2000 hergestellt worden sind.
 
-136
-
-104
-
 SR 930.111
 
-Chemikalien-Risikoreduktions-Verordnung
+101
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Das Verwendungsverbot nach Ziffer 2 Absatz 1 Buchstabe c gilt nicht für die
 
@@ -7236,23 +7067,20 @@ vor dem 1. Januar 2004 abgegeben worden sind.
 
 und die Verwendung von Weichmacherölen für die Herstellung von Reifen oder
 Reifenbestandteilen ab dem 1. Januar 2010.
-
 4 Das Verbot nach Ziffer 2 Absatz 1 Buchstabe e gilt nicht für das Inverkehrbringen
 
 von Reifen und Laufflächen für die Runderneuerung, die vor dem 1. Januar 2010
 hergestellt worden sind.
-5 Das Verbot nach Ziffer 2 Absatz 1 Buchstabe ebis gilt nicht für das Inverkehrbrin-
-
-gen von Gegenständen, die vor dem 1. September 2016 erstmals in Verkehr gebracht
+5 Das Verbot nach Ziffer 2 Absatz 1 Buchstabe ebis gilt nicht für das Inverkehrbringen von Gegenständen, die vor dem 1. September 2016 erstmals in Verkehr gebracht
 worden sind.
 
-105
+102
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.10137
+Anhang 2.10138
 (Art. 3)
 
 Kältemittel
@@ -7263,29 +7091,28 @@ Begriffe
 1 Als Kältemittel gelten Stoffe oder Zubereitungen, die in Geräten oder Anlagen
 
 Wärme von einer tieferen auf eine höhere Temperatur transportieren.
-
 2 Als ozonschichtabbauende Kältemittel gelten Kältemittel, die ozonschichtabbau-
 
 ende Stoffe (Anhang 1.4) enthalten.
-
 3 Als in der Luft stabile Kältemittel gelten Kältemittel, die in der Luft stabile Stoffe
 
 (Anhang 1.5) enthalten.
-
 4 Eine Anlage besteht aus sämtlichen Kühlkreisläufen, die ein und derselben Ver-
 
 wendung dienen; sie kann eine oder mehrere Kältemaschinen umfassen. Der Begriff
 «Kältemaschine» bezeichnet ein kompaktes System zur Kälteerzeugung mit einem
 oder mehreren Kühlkreisläufen.
+5 Der Umbau des Kälte erzeugenden Teils bestehender Anlagen ist dem Inverkehr-
 
-5 Der Umbau des Kälte erzeugenden Teils bestehender Anlagen ist dem Inverkehrbringen von Anlagen gleichgestellt.
+bringen von Anlagen gleichgestellt.
 6 Ein Gerät ist ein steckerfertiges System zur Kälteerzeugung, das mit keiner Kälte-
 
 oder Wärmeverteilrohrleitung fest verbunden ist. Fest eingebaute Geräte gelten als
 Geräte und nicht als Anlagen.
-
 7 Pluskühlung ist die Kühlung mit einer Verdampfungstemperatur (t0) nicht tiefer als
+
 –10 °C und eine Kondensationstemperatur (tc) nicht höher als +45 °C.
+
 8 Minuskühlung ist die Kühlung mit einer Verdampfungstemperatur (t0) nicht tiefer
 
 als –33 °C und eine Kondensationstemperatur (tc) nicht höher als +40 °C.
@@ -7309,17 +7136,20 @@ b.
 Geräten und Anlagen, die mit ozonschichtabbauenden Kältemitteln betrieben werden.
 
 2 Verboten sind die Herstellung und das Inverkehrbringen sowie die Einfuhr zu
+
 privaten Zwecken folgender Geräte und mobiler Anlagen, die mit in der Luft stabilen Kältemitteln betrieben werden:
 
-137
-
-106
+138
 
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V
 vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft
 seit 1. Sept. 2015 (AS 2015 2367).
 
-Chemikalien-Risikoreduktions-Verordnung
+103
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -7336,8 +7166,6 @@ Klimageräte;
 d.
 
 Klimaanlagen, die in Motorfahrzeugen verwendet werden.
-
-814.81
 
 3 Verboten ist das Inverkehrbringen folgender stationärer Anlagen, die mit in der
 
@@ -7377,11 +7205,9 @@ Ausnahmen
 1 Die Verbote nach Ziffer 2.1 Absatz 1 Buchstabe b gelten nicht für die Abgabe, die
 
 Einfuhr und die Ausfuhr von Geräten, die zu einem privaten Haushalt gehören.
-
 2 Die Verbote nach Ziffer 2.1 Absatz 2 Buchstaben a–c gelten nicht für die Abgabe
 
 und die Einfuhr von Geräten, die zu einem privaten Haushalt gehören.
-
 3 Die Verbote nach Ziffer 2.1 Absatz 2 Buchstaben b–d gelten nicht, wenn:
 
 a.
@@ -7394,8 +7220,8 @@ die nach dem Stand der Technik verfügbaren Massnahmen zur Vermeidung
 von Emissionen des Kältemittels getroffen worden sind.
 
 3bis Die Verbote nach Ziffer 2.1 Absatz 3 gelten nicht für Kaskadenanlagen mit
-
 Verdampfungstemperaturen unter – 50°C, wenn:
+
 a.
 
 nach dem Stand der Technik ein Ersatz fehlt; und
@@ -7403,11 +7229,12 @@ nach dem Stand der Technik ein Ersatz fehlt; und
 b.
 
 die nach dem Stand der Technik verfügbaren Massnahmen zur Verminderung von Auswirkungen auf das Klima getroffen worden sind.
-107
+
+104
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 4 Das BAFU kann auf begründetes Gesuch befristete Ausnahmen von den Verboten
 
@@ -7431,7 +7258,7 @@ me vom Verbot nach Ziffer 2.1 Absatz 3 gewähren, wenn:
 a.
 
 nach dem Stand der Technik die Normen SN EN 378-1:2008+A2:2012, SN
-EN 378-2:2008+A2:2012 und SN EN 378-3:2008+A1:2012138 nicht eingehalten werden können ohne die Anwendung eines in der Luft stabilen Kältemittels;
+EN 378-2:2008+A2:2012 und SN EN 378-3:2008+A1:2012139 nicht eingehalten werden können ohne die Anwendung eines in der Luft stabilen Kältemittels;
 
 b.
 
@@ -7455,7 +7282,6 @@ Ausnahmebewilligungen
 mebewilligung gemäss Ziffer 2.2 Absatz 5 erteilt worden ist, darf nur betrieben
 werden, wenn sich der Betreiber dieser Anlage zuvor vergewissert hat, dass diese
 Bewilligung vorliegt.
-
 2 Wer eine solche Anlage in Verkehr bringt, hat dem Betreiber dieser Anlage unent-
 
 geltlich eine Kopie der Ausnahmebewilligung zur Verfügung zu stellen.
@@ -7470,6 +7296,8 @@ mindestens drei Luftkühler sowie eine Kälteleistung von mehr als 80 kW aufweis
 müssen mit einem Kälteträgerkreislauf ausgestattet sein.
 2 Luftgekühlte Verflüssiger dürfen nicht eingesetzt werden in:
 
+139
+
 a.
 
 Anlagen, die ein in der Luft stabiles Kältemittel mit einem Treibhauspotenzial von mehr als 4000 enthalten;
@@ -7479,19 +7307,17 @@ b.
 Anlagen mit einer Kälteleistung von mehr als 100 kW, wenn sie pro kW
 Kälteleistung enthalten:
 
-138
-
-108
-
 Die Normen können bei der Schweizerischen Normenvereinigung (SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), bezogen werden. Sie können beim BAFU,
 Worblentalstr. 68, 3063 Ittigen, eingesehen werden.
 
-Chemikalien-Risikoreduktions-Verordnung
+105
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 1.
 2.
-
-814.81
 
 mehr als 0,18 kg eines in der Luft stabilen Kältemittels mit einem
 Treibhauspotenzial von mehr als 1900,
@@ -7516,7 +7342,6 @@ mehr als 1900 enthalten.
 1 Herstellerinnen von Geräten und Anlagen müssen die Arten und Mengen der
 
 verwendeten Kältemittel unmissverständlich auf dem Gerät oder der Anlage angeben.
-
 2 Für Geräte und Anlagen, die in der Luft stabile Kältemittel enthalten oder enthalten
 
 werden, die in Anhang A des Kyoto-Protokolls aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
@@ -7549,15 +7374,17 @@ vor ihrem Inverkehrbringen mit Schaum isoliert wurden, der mittels in der
 Luft stabiler Stoffe, die in Anhang A des Kyoto-Protokolls aufgeführt sind,
 ausgetrieben wurde.
 
-4 Die Aufschriften nach den Absätzen 2 und 3 müssen in mindestens zwei Amtssprachen abgefasst, sichtbar, leicht lesbar und dauerhaft sein.
+4 Die Aufschriften nach den Absätzen 2 und 3 müssen in mindestens zwei Amts-
 
-109
+sprachen abgefasst, sichtbar, leicht lesbar und dauerhaft sein.
 
-814.81
+106
+
+Chemikalien-Risikoreduktions-Verordnung
 
 2.4
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Vorschriften für die Abgabe von Kältemitteln
 
@@ -7595,9 +7422,9 @@ verboten.
 
 3.2.2 Ausnahmen
 1 Das BAFU kann auf begründetes Gesuch befristete Ausnahmen vom Verbot nach
+
 Ziffer 3.2.1 für regenerierte teilweise halogenierte Fluorchlorkohlenwasserstoffe
 gewähren, wenn:
-
 a.
 
 technische, betriebliche und wirtschaftliche Gründe die fristgerechte Einhaltung des Verbots verunmöglichen;
@@ -7625,11 +7452,11 @@ Dichtigkeitskontrolle
 
 mindestens aber bei jedem Eingriff und bei jeder Wartung, auf ihre Dichtigkeit
 überprüfen lassen:
-110
-
-Chemikalien-Risikoreduktions-Verordnung
+107
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -7652,13 +7479,14 @@ Wartungsheft
 1 Die Inhaberinnen von Geräten und Anlagen, welche mehr als 3 kg Kältemittel
 
 enthalten, müssen dafür sorgen, dass ein Wartungsheft geführt wird.
-
 2 Auf dem Wartungsheft muss der Name der Inhaberin des Gerätes oder der Anlage
+
 stehen.
-3 Im Wartungsheft muss die Fachperson, welche die Arbeiten durchführt, nach
+3 Im
+
+Wartungsheft muss die Fachperson, welche die Arbeiten durchführt, nach
 jedem Eingriff oder jeder Wartung am Gerät oder an der Anlage folgende Angaben
 eintragen:
-
 a.
 
 das Datum des Eingriffs oder der Wartung;
@@ -7718,16 +7546,19 @@ bei der Ausserbetriebnahme: den Empfänger des Kältemittels.
 3 Die Fachfirmen machen ihre Kunden in geeigneter Weise auf die Meldepflicht
 
 aufmerksam.
-111
+108
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+4 Das BAFU legt für jede Anlage eine Nummer fest und teilt diese der meldepflich-
 
-4 Das BAFU legt für jede Anlage eine Nummer fest und teilt diese der meldepflichtigen Person, die eine stationäre Anlage mit mehr als 3 kg ozonschichtabbauenden
+tigen Person, die eine stationäre Anlage mit mehr als 3 kg ozonschichtabbauenden
 oder in der Luft stabilen Kältemitteln in Betrieb genommen hat oder in Betrieb
 nimmt, mit.
 5 Die meldepflichtige Person hat die vom BAFU mitgeteilte Nummer umgehend
+
 sichtbar, leicht lesbar und dauerhaft auf der Anlage anzubringen.
 
 6
@@ -7735,6 +7566,9 @@ sichtbar, leicht lesbar und dauerhaft auf der Anlage anzubringen.
 Empfehlungen
 
 Das BAFU erlässt Empfehlungen:
+
+7
+
 a.
 
 zum Stand der Technik nach Ziffer 2.2 Absatz 5;
@@ -7747,8 +7581,6 @@ c.
 
 zum Wartungsheft nach Ziffer 3.5.
 
-7
-
 Übergangsbestimmungen
 
 1 Die Verbote des Inverkehrbringens und der Einfuhr zu privaten Zwecken nach
@@ -7756,24 +7588,23 @@ zum Wartungsheft nach Ziffer 3.5.
 Ziffer 2.1 Absatz 2 gelten nicht für Kühl- und Gefriergeräte für den Haushalt, Geräte
 zum Entfeuchten und Klimageräte, die vor dem 1. Januar 2005 hergestellt worden
 sind.
-
 2 Wurde eine Bewilligung für das Erstellen einer stationären Anlagen mit mehr als
 
 3 kg in der Luft stabilen Kältemitteln vor dem 1. Dezember 2013 gemäss Ziffer 3.3
-in der Fassung vom 18. Mai 2005139 erteilt, so darf die betreffende Anlage nur noch
+in der Fassung vom 18. Mai 2005140 erteilt, so darf die betreffende Anlage nur noch
 bis zum 31. Dezember 2016 erstellt werden.
 
-139
-
-112
+140
 
 AS 2005 2917
 
+109
+
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 2.11140
+Anhang 2.11141
 (Art. 3)
 
 Löschmittel
@@ -7784,10 +7615,10 @@ Begriffe
 1 Als
 
 ozonschichtabbauende Löschmittel gelten Löschmittel, die ozonschichtabbauende Stoffe (Anhang 1.4) enthalten.
+
 2 Als in der Luft stabile Löschmittel gelten Löschmittel, die in der Luft stabile Stoffe
 
 (Anhang 1.5) enthalten.
-
 3 Der Umbau bestehender Anlagen ist dem Inverkehrbringen von Anlagen gleichge-
 
 stellt.
@@ -7838,16 +7669,16 @@ Ausfuhr
 Verbote
 
 Verboten ist die Ausfuhr von:
-140
+141
+
+110
 
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113) und Ziff. II Abs. 2 der
 V vom 1. Juli 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2367).
 
-113
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -7885,7 +7716,6 @@ Ausfuhrbewilligung
 
 20 kg ausführen will, muss beim BAFU ein Gesuch für eine Ausfuhrbewilligung
 einreichen.
-
 2 Das Gesuch muss enthalten:
 
 a.
@@ -7900,7 +7730,7 @@ c.
 
 zu jedem ozonschichtabbauenden Löschmittel, das ausgeführt werden soll:
 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-2. die Zolltarifnummer gemäss den Anhängen des ZTB141,
+2. die Zolltarifnummer gemäss den Anhängen des ZTB142,
 3. den Namen und die Adresse der vorherigen Inhaberin,
 4. die vorgesehene Ausfuhrmenge in Kilogramm,
 5. die Bestätigung nach Absatz 3 Buchstabe b.
@@ -7909,21 +7739,19 @@ zu jedem ozonschichtabbauenden Löschmittel, das ausgeführt werden soll:
 
 a.
 
-141
 142
 143
 144
 145
 146
 147
-
-114
+148
 
 die Ausfuhr in Staaten erfolgt, die sich an die von der Schweiz genehmigten
-Bestimmungen des Montrealer Protokolls vom 16. September 1987142 über
+Bestimmungen des Montrealer Protokolls vom 16. September 1987143 über
 Stoffe, die zu einem Abbau der Ozonschicht führen, und seiner Änderungen
-vom 29. Juni 1990143, 25. November 1992144, 17. September 1997145 und
-3. Dezember 1999146 (Montrealer Protokoll) halten147; und
+vom 29. Juni 1990144, 25. November 1992145, 17. September 1997146 und
+3. Dezember 1999147 (Montrealer Protokoll) halten148; und
 
 SR 632.10
 SR 0.814.021
@@ -7933,11 +7761,12 @@ SR 0.814.021.3
 SR 0.814.021.4
 Die Liste der Staaten kann im Internet beim BAFU unter www.bafu.admin.ch > Chemikalien > Bestimmungen und Verfahren abgerufen werden.
 
-Chemikalien-Risikoreduktions-Verordnung
-
-b.
+111
 
 814.81
+b.
+
+Schutz des ökologischen Gleichgewichts
 
 wenn die Empfängerin der Exporteurin bestätigt hat, dass sie die Löschmittel
 ausschliesslich für eine in Ziffer 3.2 Absatz 1 genannte Verwendung einsetzt, für die im Empfängerstaat nach dem Stand der Technik der Brandverhütung kein Ersatz verfügbar ist. Die Bestätigung muss Angaben enthalten
@@ -7947,7 +7776,9 @@ ausschliesslich für eine in Ziffer 3.2 Absatz 1 genannte Verwendung einsetzt, f
 
 tabbauenden Löschmittel verlangen. Es entscheidet über das vollständige Gesuch
 innerhalb von zwei Monaten.
-5 Die nach der Zollgesetzgebung anmeldepflichtige Person muss die Ausfuhrbewilligung anlässlich der Zollanmeldung vorweisen.
+5 Die nach der Zollgesetzgebung anmeldepflichtige Person muss die Ausfuhrbewil-
+
+ligung anlässlich der Zollanmeldung vorweisen.
 6 Die
 
 Exporteurin muss die Ausfuhrbewilligung über einen Zeitpunkt von fünf
@@ -8004,12 +7835,11 @@ Wartung
 1 Die Inhaberinnen von Geräten, die ozonschichtabbauende oder in der Luft stabile
 
 Löschmittel enthalten, müssen ihre Geräte alle drei Jahre fachgerecht warten.
+112
 
-115
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 2 Die Inhaberinnen von Anlagen, die ozonschichtabbauende oder in der Luft stabile
 
@@ -8093,12 +7923,13 @@ Menge der in der Luft stabilen Löschmittel, in kg.
 
 fasst, sichtbar, gut lesbar und dauerhaft sein.
 
-116
-
-Chemikalien-Risikoreduktions-Verordnung
+113
 
 814.81
-Anhang 2.12148
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 2.12149
 (Art. 3)
 
 Aerosolpackungen
@@ -8117,7 +7948,6 @@ mehreren Kammern bestehen.
 2 Als Unterhaltungs- oder Dekorationszwecke gelten insbesondere die Erzeugung
 
 von:
-
 a.
 
 metallischen Glanzeffekten;
@@ -8167,21 +7997,22 @@ sind die Herstellung, das Inverkehrbringen, die Einfuhr zu privaten
 Zwecken und die Verwendung von Aerosolpackungen, wenn sie:
 a.
 
-148
+149
+
+114
 
 Vinylchlorid enthalten; oder
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6161). Bereinigt gemäss Anhang Ziff. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
 
-117
+Chemikalien-Risikoreduktions-Verordnung
 
-814.81
 b.
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
-Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG149 oder Anhang III der Verordnung (EG) Nr. 1272/2008150 wie folgt gekennzeichnet werden müssen:
+Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG150 oder Anhang III der Verordnung (EG) Nr. 1272/2008151 wie folgt gekennzeichnet werden müssen:
 1. R23, R26, oder
 2. H330, H331.
 
@@ -8235,27 +8066,28 @@ b.
 die Menge und das Treibhauspotential der eingesetzten in der Luft stabilen
 Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten Zweck nötig ist.
 
-149
+150
 
 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch Richtlinie
 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
-150 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
+151 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
 Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
 und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
 S. 1; in der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015 (ChemV)
 genannten Fassung.
 
-118
-
-Chemikalien-Risikoreduktions-Verordnung
+115
 
 814.81
 
-2 Das BAFU kann im Einvernehmen mit dem BAG einer Herstellerin auf begründetes Gesuch eine andere befristete Ausnahme von dem Verbot nach Ziffer 2 Absatz 1
-Buchstabe b gestatten, wenn:
+Schutz des ökologischen Gleichgewichts
 
+2 Das BAFU kann im Einvernehmen mit dem BAG einer Herstellerin auf begründe-
+
+tes Gesuch eine andere befristete Ausnahme von dem Verbot nach Ziffer 2 Absatz 1
+Buchstabe b gestatten, wenn:
 a.
 
 nach dem Stand der Technik ein Ersatz für die in der Luft stabilen Stoffe oder für die solche Stoffe enthaltenden Zubereitungen und Gegenstände fehlt;
@@ -8269,7 +8101,7 @@ Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten
 3 Das Verbot der Abgabe an die breite Öffentlichkeit nach Ziffer 2 Absatz 3 gilt
 
 nicht für Aerosolpackungen, die in Artikel 8 Absatz 1a der Richtlinie
-75/324/EWG151 genannt sind und die den dort aufgeführten Anforderungen entsprechen.
+75/324/EWG152 genannt sind und die den dort aufgeführten Anforderungen entsprechen.
 
 4
 
@@ -8290,17 +8122,16 @@ Wer Aerosolpackungen mit in der Luft stabilen Stoffen selber abfüllt oder impor
 einzelnen Stoffe melden; die Angaben sind aufzuschlüsseln nach Einfuhr, Verbrauch
 im Inland und Ausfuhr sowie nach Verwendungszwecken.
 
-151
+152
+
+116
 
 Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40;
 zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
 
-119
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.13
 (Art. 3)
 
@@ -8337,19 +8168,19 @@ dauerhaft sein.
 Beigabe zu Brennstoffen
 
 Für die Beigabe von Brennstoffzusätzen zu Brennstoffen gelten die Anforderungen
-nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985152.
+nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985153.
 
-152
-
-120
+153
 
 SR 814.318.142.1
 
+117
+
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 2.14153
+Anhang 2.14154
 (Art. 3)
 
 Kondensatoren und Transformatoren
@@ -8382,8 +8213,6 @@ Verbote
 gebracht noch zu privaten Zwecken eingeführt werden.
 2 Verboten ist zudem die Verwendung von:
 
-3
-
 a.
 
 schadstoffhaltigen Kondensatoren mit mehr als 1 kg Gesamtgewicht;
@@ -8392,9 +8221,11 @@ b.
 
 schadstoffhaltigen Transformatoren.
 
+3
+
 Überwachung
 
-1 Die in Artikel 26 Absatz 1 der Verordnung vom 7. November 2001154 über elektri-
+1 Die in Artikel 26 Absatz 1 der Verordnung vom 7. November 2001155 über elektri-
 
 sche Niederspannungsinstallationen bezeichneten Kontrollorgane überprüfen im
 Rahmen der ihnen zugewiesenen Vollzugsaufgaben auch, ob schadstoffhaltige
@@ -8408,21 +8239,20 @@ die Behörde des Kantons, auf dessen Gebiet sich die Installation befindet.
 triebnahme oder den Ersatz der in Absatz 1 genannten Kondensatoren und deren
 Entsorgung an.
 4 Die Kosten der in Absatz 1 genannten Überprüfung sind vom Eigentümer der
-Installation zu tragen.
 
-153
+Installation zu tragen.
+154
 
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 (AS 2011 113).
-154 SR 734.27
+155 SR 734.27
 
-121
+118
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 2.15155
+Anhang 2.15156
 (Art. 3)
 
 Batterien
@@ -8437,7 +8267,6 @@ Energie umwandeln und aus einer oder mehreren nicht wieder aufladbaren Zellen
 2 Als Fahrzeugbatterien gelten Batterien für den Anlasser, die Beleuchtung oder die
 
 Zündung von Fahrzeugen.
-
 3 Als Gerätebatterien gelten Batterien, die:
 
 a.
@@ -8466,10 +8295,9 @@ die Reservestromversorgung bestimmt sind.
 gewerbliche Zwecke oder für den Antrieb von Elektrofahrzeugen jeder Art bestimmt
 sind sowie andere Batterien, die nicht als Gerätebatterien oder als Fahrzeugbatterien
 gelten.
-
 6 Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3
 
-Buchstabe a der Richtlinie 2002/96/EG156, die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
+Buchstabe a der Richtlinie 2002/96/EG157, die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
 
 2
 
@@ -8479,20 +8307,20 @@ Verbote
 
 Verkehr gebracht werden, wenn sie mehr als 5 mg Quecksilber pro kg enthalten.
 
-155
+156
 
 Fassung gemäss Ziff. I 5 der V vom 10. Dez. 2010 (AS 2011 113). Bereinigt gemäss Ziff.
 II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli
 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
-156 Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003
+157 Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003
 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
 
-122
-
-Chemikalien-Risikoreduktions-Verordnung
+119
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Gerätebatterien einschliesslich derjenigen, die in Geräten enthalten sind, dürfen
 
@@ -8521,18 +8349,18 @@ Information
 Besondere Kennzeichnung
 
 1 Herstellerinnen von Batterien und von Fahrzeugen oder Geräten, die Batterien
+
 enthalten, müssen sicherstellen, dass auf den Batterien ein Hinweis zum Entsorgungsweg über eine getrennte Sammlung sichtbar, gut lesbar und dauerhaft angebracht ist. Auf Batterien, die mehr als 5 mg Quecksilber, mehr als 20 mg Cadmium
 oder mehr als 40 mg Blei pro kg enthalten, muss zusätzlich das chemische Zeichen
 Hg, Cd oder Pb für das betreffende Metall angegeben sein.
 2 Wie die Angaben nach Absatz 1 gemacht werden müssen, richtet sich nach Arti-
 
-kel 21 der Richtlinie 2006/66/EG157.
-
+kel 21 der Richtlinie 2006/66/EG158.
 3 Herstellerinnen von Fahrzeugbatterien und von wiederaufladbaren Gerätebatterien
 
 sowie von Fahrzeugen und Geräten, die solche Batterien enthalten, müssen sicherstellen, dass auf den Fahrzeug- und Gerätebatterien deren Kapazität sichtbar, gut
 lesbar und dauerhaft angegeben ist.
-4 Absatz 3 gilt nicht für die in Anhang I der Verordnung (EU) Nr. 1103/2010158
+4 Absatz 3 gilt nicht für die in Anhang I der Verordnung (EU) Nr. 1103/2010159
 
 aufgeführten wiederaufladbaren Gerätebatterien.
 5 Die Bestimmung der Kapazität nach Absatz 3 und die Gestaltung des Kennzei-
@@ -8540,24 +8368,24 @@ aufgeführten wiederaufladbaren Gerätebatterien.
 chens zur Angabe der Kapazität richten sich nach den Artikeln 2–4 der Verordnung
 (EU) Nr. 1103/2010.
 
-157
+158
 
 Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates vom 6. Sept. 2006
 über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur
 Aufhebung der Richtlinie 91/157/EWG, ABl. L 266 vom 26.9.2006, S. 1; zuletzt geändert
 durch Richtlinie 2008/103/EG, ABl. L 327 vom 5.12.2008, S. 7.
-158 Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates –
+159 Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates –
 von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbaren)
 Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren,
 ABl. L 313 vom 30.11.2010, S. 3.
 
-123
+120
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 4.2
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Verkaufsstellen und Werbung
 
@@ -8589,7 +8417,7 @@ Rückgabepflicht
 Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen
 Händlerin oder Herstellerin oder einer für Batterien vorgesehenen Sammlung oder
 Sammelstelle übergeben. Fahrzeugbatterien dürfen auch an Entsorgungsunternehmen, die aufgrund einer Bewilligung nach Artikel 10 der Verordnung vom 22. Juni
-2005159 über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt
+2005160 über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt
 sind, übergeben werden, sofern diese Entsorgungsunternehmen der Annahme zustimmen.
 
 5.2
@@ -8599,10 +8427,13 @@ Rücknahmepflicht
 1 Händlerinnen, die Gerätebatterien abgeben, müssen Gerätebatterien in jeder Ver-
 
 kaufsstelle von Verbraucherinnen unentgeltlich zurücknehmen.
+2 Händlerinnen,
 
-2 Händlerinnen, die Fahrzeug- oder Industriebatterien abgeben, müssen in jeder
+die Fahrzeug- oder Industriebatterien abgeben, müssen in jeder
 Verkaufsstelle die Arten von Batterien, die sie dort im Sortiment führen, von Verbraucherinnen unentgeltlich zurücknehmen.
+
 3 Für die Herstellerin gelten die Pflichten nach den Absätzen 1 und 2 gegenüber
+
 Verbraucherinnen, Händlerinnen und Betreiberinnen von Sammlungen oder Sammelstellen.
 
 6
@@ -8617,19 +8448,18 @@ tion) müssen eine vorgezogene Entsorgungsgebühr (Gebühr) für die in Verkehr
 gebrachten Batterien (gebührenbelastete Batterien) entrichten:
 a.
 
-159
-
-124
+160
 
 Herstellerinnen von Batterien;
 
 SR 814.610
 
-Chemikalien-Risikoreduktions-Verordnung
-
-b.
+121
 
 814.81
+b.
+
+Schutz des ökologischen Gleichgewichts
 
 Herstellerinnen von Fahrzeugen oder Geräten, die Batterien enthalten, wenn
 diese Batterien nicht bereits mit der Gebühr belastet sind.
@@ -8658,7 +8488,6 @@ Höhe der Gebühr
 1 Die Höhe der Gebühr richtet sich nach den voraussichtlichen Kosten der Tätigkei-
 
 ten nach Ziffer 6.5. Sie beträgt mindestens 0,1 und höchstens 7 Franken je Kilogramm gebührenbelasteter Batterien, mindestens aber 0,03 Franken pro Batterie.
-
 2 Das UVEK legt die Höhe der Gebühr fest, überprüft sie jährlich und passt sie
 
 gegebenenfalls an.
@@ -8695,11 +8524,11 @@ Gebühr wird fällig mit Eintreffen der Rechnung bei den Gebührenpflichtigen od
 bei bestrittener Rechnung, mit Rechtskraft der Gebührenverfügung nach Ziffer 6.9
 Absatz 2.
 
-125
+122
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 2 Die Zahlungsfrist beträgt 30 Tage ab Fälligkeit. Bei verspäteter Zahlung ist ein
 
@@ -8737,7 +8566,6 @@ Zahlungen an Dritte
 
 chen, müssen dieser bis spätestens 31. März des auf die Tätigkeiten folgenden Jahres
 ein begründetes Gesuch einreichen. Die Organisation stellt Formulare für die Gesuche in schriftlicher oder elektronischer Form zur Verfügung.
-
 2 Die Organisation leistet Zahlungen an Dritte nur, soweit diese die Tätigkeiten
 
 sachgemäss und wirtschaftlich ausführen. Sie kann die zur Prüfung dieser Voraussetzungen notwendigen Massnahmen treffen.
@@ -8759,28 +8587,25 @@ Batterien ausüben.
 Vertrag ab. Dieser regelt insbesondere den Anteil der Gebühr, den die Organisation
 für ihre eigenen Tätigkeiten beanspruchen darf, sowie die Voraussetzungen und
 Folgen einer vorzeitigen Vertragsauflösung.
-
 3 Die Organisation muss unabhängige Dritte mit der Revision betrauen. Sie muss
 
 ihnen alle erforderlichen Auskünfte erteilen und Akteneinsicht gewähren.
-
 4 Die Organisation hat das Geschäftsgeheimnis der Gebührenpflichtigen und der
 
 Entsorger zu wahren.
+5 Die Eidgenössische Zollverwaltung darf der Organisation die Angaben in den
 
-5 Die Eidgenössische Zollverwaltung
-
-darf der Organisation die Angaben in den
 Zollanmeldungen sowie weitere Feststellungen im Zusammenhang mit der Ein- oder
 Ausfuhr von Batterien mitteilen.
 
-126
-
-Chemikalien-Risikoreduktions-Verordnung
+123
 
 814.81
 
+Schutz des ökologischen Gleichgewichts
+
 6 Die Organisation kann mit der Eidgenössischen Zollverwaltung die Erhebung der
+
 Gebühr bei der Einfuhr vereinbaren. In diesem Fall gilt für die Erhebung, die Fälligkeit und die Zinsen die Zollgesetzgebung.
 
 6.8
@@ -8790,11 +8615,9 @@ Aufsicht über die Organisation
 1 Das BAFU beaufsichtigt die Organisation. Es kann der Organisation auch Weisun-
 
 gen erteilen, insbesondere zur Verwendung der Gebühr.
-
 2 Die Organisation muss dem BAFU die erforderlichen Auskünfte erteilen sowie
 
 Akteneinsicht gewähren.
-
 3 Sie muss dem BAFU jährlich bis spätestens am 30. Juni einen Bericht über ihre
 
 Tätigkeiten im Vorjahr einreichen. Dieser Bericht muss insbesondere enthalten:
@@ -8831,6 +8654,7 @@ Verfahren
 
 Gesuche um Zahlungen an Dritte durch Verfügung.
 2 Sie erlässt bei Streitigkeiten über die Rechnung gemäss Ziffer 6.4 Absatz 1 Satz 1
+
 eine Gebührenverfügung.
 3 Die Verfahren richten sich nach den Bestimmungen über die Bundesverwaltungs-
 
@@ -8856,11 +8680,11 @@ worden sind.
 
 1bis Das Verbot nach Ziffer 2 Absatz 2 gilt nicht für:
 
-127
+124
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -8891,21 +8715,20 @@ Batterien, die in Fahrzeugen oder Geräten enthalten sind und die vor dem
 1. Oktober 2011 erstmals in Verkehr gebracht worden sind.
 
 2bis Die Anforderungen nach Ziffer 4.1 Absatz 3 gelten nicht für Fahrzeugbatterien
-
 und wiederaufladbare Gerätebatterien sowie für Fahrzeuge und Geräte, die solche
 Batterien enthalten, wenn sie vor dem 1. Juli 2013 erstmals in Verkehr gebracht
 worden sind.
-
 3 Die Gebührenpflicht nach Ziffer 6.1 gilt nicht für die vor dem 1. Januar 2012 in
 
 Verkehr gebrachten Batterien mit einem Gewicht über 5 kg.
 
-128
-
-Chemikalien-Risikoreduktions-Verordnung
+125
 
 814.81
-Anhang 2.16160
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 2.16161
 (Art. 3)
 
 Besondere Bestimmungen zu Metallen
@@ -8939,7 +8762,9 @@ Zements bezogenen Massengehalt von mehr als 0,0002 Prozent an löslichem
 Chrom(VI) enthalten, müssen mit folgender Aufschrift versehen sein: «Enthält
 Chrom(VI). Kann allergische Reaktionen hervorrufen.».
 
-160
+161
+
+126
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I 6 der V vom
 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161),
@@ -8947,17 +8772,15 @@ Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V des BAFU vo
 27. Okt. 2016 (AS 2016 4051) und Ziff. I der V vom 25. Okt. 2017, in Kraft seit
 1. Jan. 2018 (AS 2017 5963). Die Berichtigung vom 20. Juni 2017 betrifft nur den französischen text (AS 2017 3541).
 
-129
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
-
 2 Absatz 1 gilt nicht für Zement und zementhaltige Zubereitungen, die nach den
 
-Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008161 oder nach den Kriterien in Anhang II Teil A der Richtlinie 1999/45/EG162 als sensibilisierend eingestuft
+Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008162 oder nach den Kriterien in Anhang II Teil A der Richtlinie 1999/45/EG163 als sensibilisierend eingestuft
 und mit H317 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008 oder mit R43
-gemäss Anlage III der Richtlinie 67/548/EWG163 zu kennzeichnen sind.
+gemäss Anlage III der Richtlinie 67/548/EWG164 zu kennzeichnen sind.
 3 Bei Zementen und zementhaltigen Zubereitungen, die Reduktionsmittel enthalten,
 
 ist auf der Verpackung anzugeben:
@@ -8994,7 +8817,7 @@ Cadmierte Gegenstände
 Begriff
 
 Cadmierte Gegenstände sind:
-161
+162
 
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
@@ -9002,19 +8825,19 @@ Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
 und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
 S. 1; zuletzt geändert durch Verordnung (EU) Nr. 618/2012, ABl. L 179 vom 11.7.2012,
 S. 3.
-162 Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur
+163 Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur
 Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom
 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom
 31.12.2008, S. 1.
-163 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
+164 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie
 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
 
-130
-
-Chemikalien-Risikoreduktions-Verordnung
+127
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -9032,6 +8855,7 @@ Verbote
 
 Herstellung und das Inverkehrbringen cadmierter Gegenstände durch eine
 Herstellerin sind verboten.
+
 2 Für das Inverkehrbringen von Elektro- und Elektronikgeräten gilt Anhang 2.18.
 
 2.3
@@ -9050,7 +8874,6 @@ die Einfuhr von Gegenständen, wenn sie im Inland nur veredelt oder anders
 verpackt und in vollem Umfang wieder ausgeführt werden.
 
 1bis Die Verbote der Herstellung und des Inverkehrbringens nach Ziffer 2.2 gelten
-
 nicht für Bauteile für Elektro- und Elektronikgeräte, für die Anhang 2.18 Ziffern 3
 und 8 festlegt, dass sie Cadmium enthalten dürfen.
 2 Fehlt nach dem Stand der Technik ein nicht cadmierter Ersatz und ist die aufge-
@@ -9073,9 +8896,6 @@ Ersatzteile für cadmierte Gegenstände.
 3 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
 
 nahmen für weitere Gegenstände zulassen, wenn:
-
-3
-
 a.
 
 nach dem Stand der Technik ein nicht cadmierter Ersatz fehlt; und
@@ -9083,6 +8903,8 @@ nach dem Stand der Technik ein nicht cadmierter Ersatz fehlt; und
 b.
 
 die aufgebrachte Menge Cadmium nicht höher ist als für die bestimmungsgemässe Verwendung des Gegenstandes nötig.
+
+3
 
 Cadmium in verzinkten Gegenständen
 
@@ -9096,18 +8918,18 @@ der beim Verzinken verwendeten Lösung oder Schmelze nicht überschritten wird.
 
 eingeführt werden, wenn der Cadmiumgehalt des aufgebrachten Zinks den Höchstwert nach Absatz 1 überschreitet.
 
-131
+128
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 4 Absatz 3 gilt nicht für die Einfuhr von verzinkten Gegenständen, wenn sie im
 
 Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt
 werden.
-
 5 Für das Inverkehrbringen von Fahrzeugwerkstoffen und -bauteilen, Fahrzeugen
+
 sowie Elektro- und Elektronikgeräten und deren Ersatzteilen, die verzinkte Bestandteile enthalten, gelten die Ziffern 5, 7 Absätze 2 und 3 sowie Anhang 2.18.
 
 3bis
@@ -9129,7 +8951,6 @@ werden.
 Blei und seine Verbindungen in Gegenständen
 für die breite Öffentlichkeit
 3ter.1 Begriffe
-
 1 Ein Gegenstand, der Blei (CAS-Nr. 7439-92-1) oder eine Bleiverbindung enthält,
 
 gilt als bleihaltig, wenn er oder ein zugänglicher Teil davon einen Massengehalt an
@@ -9143,7 +8964,6 @@ zugänglicher Teil davon, wenn die Höhe, Länge oder Breite weniger als 5 cm be
 
 Öffentlichkeit bestimmt sind, ist verboten, wenn die Gegenstände oder zugängliche
 Teile davon unter normalen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen von Kindern in den Mund genommen werden können.
-
 2 Für
 
 das Inverkehrbringen von Verpackungen, mit Anstrichfarben und Lacken
@@ -9151,14 +8971,14 @@ behandelten Gegenständen, Holzwerkstoffen sowie Elektro- und Elektronikgeräten
 die Blei oder Bleiverbindungen enthalten, gelten Ziffer 4 sowie die Anhänge 2.8,
 2.17 und 2.18.
 
-132
-
-Chemikalien-Risikoreduktions-Verordnung
+129
 
 814.81
 
+Schutz des ökologischen Gleichgewichts
+
 3ter.3 Verhältnis zur Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 16. Dezember 2016164
+Gebrauchsgegenständeverordnung vom 16. Dezember 2016165
 (LGV)
 Für das Inverkehrbringen von Blei oder Bleiverbindungen enthaltenden Bedarfsgegenständen, Spielzeugen, Schmuckwaren und Kerzendochten, die zur Abgabe an die
 breite Öffentlichkeit bestimmt sind und die oder deren zugängliche Teile unter
@@ -9171,7 +8991,7 @@ Kindern in den Mund genommen werden können, gilt die LGV.
 a.
 
 Kristallglas gemäss Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie
-69/493/ EWG165;
+69/493/ EWG166;
 
 b.
 
@@ -9209,9 +9029,6 @@ Zink-Kohle-Gerätebatterien und Knopfzellen.
 
 2 Zusätzlich ausgenommen vom Verbot nach Ziffer 3ter.2 Absatz 1 sind:
 
-164
-165
-
 a.
 
 nicht beschichtete bleihaltige Gegenstände, wenn die Freisetzungsrate von
@@ -9224,22 +9041,26 @@ beschichtete bleihaltige Gegenstände, wenn sie die Freisetzungsrate nach
 Buchstabe a nachweislich nicht überschreiten und die Beschichtung ausreicht, damit diese Rate für einen Zeitraum von mindestens zwei Jahren bei
 normalen oder vernünftigerweise vorhersehbaren Bedingungen der Verwendung des Gegenstandes nicht überschritten wird.
 
+165
+166
+
+130
+
 SR 817.02
 Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas, ABl. L 326 vom 29.12.1969, S. 36; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
 
-133
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 4
 4.1
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Schwermetalle in Verpackungen
 Begriffe
 
 1 Schwermetalle sind Blei, Cadmium, Quecksilber und deren Verbindungen sowie
+
 Chrom(VI).
 2 Verpackungen
 
@@ -9283,31 +9104,33 @@ Recycling der Kunststoffkästen und -paletten zurückzuführen ist,
 Stoffen sich auf das technisch notwendige Mindestmass, höchstens jedoch auf einen Massengehalt von 20 % beschränkt, und
 4. während des Recyclings Schwermetalle nicht bewusst zugegeben worden sind.
 
-2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Ausnahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel
+2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
+
+nahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel
 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates
-vom 20. Dezember 1994166 über Verpackungen und Verpackungsabfälle gestützten
+vom 20. Dezember 1994167 über Verpackungen und Verpackungsabfälle gestützten
 Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 
-166
-
-134
+167
 
 ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten
 Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
 
-Chemikalien-Risikoreduktions-Verordnung
+131
+
+814.81
 
 5
 5.1
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Schwermetalle in Fahrzeugen
 Begriffe
 
 Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie
-2000/53/EG167, die unter die Klassen M1 oder N1 von Anhang II Teil A Ziffer 1 der
-Richtlinie 2007/46/EG168 fallen.
+2000/53/EG168, die unter die Klassen M1 oder N1 von Anhang II Teil A Ziffer 1 der
+Richtlinie 2007/46/EG169 fallen.
 
 5.2
 
@@ -9329,7 +9152,7 @@ Ausnahmen
 
 a.
 
-in Anhang II der Richtlinie 2000/53/EG169 ohne Befristung aufgeführte
+in Anhang II der Richtlinie 2000/53/EG170 ohne Befristung aufgeführte
 Fahrzeugwerkstoffe und -bauteile unter den dort genannten Bedingungen;
 
 b.
@@ -9349,7 +9172,7 @@ dürfen.
 
 Besondere Kennzeichnung
 
-Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG170
+Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG171
 zu kennzeichnen oder auf andere Weise kenntlich zu machen.
 
 5.5
@@ -9358,15 +9181,16 @@ Anpassung der Ausnahmen und Kennzeichnung
 
 1 Das BAFU kann im Einvernehmen mit dem BAG Ziffer 5.3 Absatz 1, Ziffer 5.4
 
-und Ziffer 7 Absatz 2 an die jeweils geltende Fassung von Anhang II der Richtlinie 2000/53/EG171 anpassen.
-
-167
+und Ziffer 7 Absatz 2 an die jeweils geltende Fassung von Anhang II der Richtlinie 2000/53/EG172 anpassen.
 168
-
 169
 
 170
+
 171
+172
+
+132
 
 Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 34.
 Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen
@@ -9377,11 +9201,9 @@ Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. Septemb
 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 
-135
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 2 Liegt
 
@@ -9399,14 +9221,13 @@ Fahrzeugwerkstoffs oder -bauteils vor dem 1. August 2006, so gilt für deren Inv
 1 Das Verbot nach Ziffer 1bis.2 gilt nicht für das Inverkehrbringen von chromathalti-
 
 gen Lederwaren, die vor dem 1. September 2016 erstmals an Endverbraucher abgegeben worden sind.
-
 1bis Das Verbot nach Ziffer 3ter.2 Absatz 1 gilt nicht für Gegenstände, die vor dem
 
 1. Januar 2019 erstmals in Verkehr gebracht worden sind.
 2 Das
 
 Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für Fahrzeugwerkstoffe und
--bauteile, wenn diese in Anhang II der Richtlinie 2000/53/EG172 aufgeführt sind und
+-bauteile, wenn diese in Anhang II der Richtlinie 2000/53/EG173 aufgeführt sind und
 innerhalb der in diesem Anhang genannten Fristen und unter den dort genannten
 Bedingungen erstmals in Verkehr gebracht werden.
 3 Das Verbot nach Ziffer 5.2 Absatz 2 gilt nicht für in der Schweiz oder in einem
@@ -9415,17 +9236,17 @@ Mitgliedstaat der EU oder EFTA erstmals in Verkehr gebrachte Fahrzeuge, die
 Werkstoffe oder Bauteile enthalten, die nach Absatz 2 in Verkehr gebracht werden
 dürfen.
 
-172
-
-136
+173
 
 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 
+133
+
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 2.17173
+Anhang 2.17174
 (Art. 3)
 
 Holzwerkstoffe
@@ -9436,8 +9257,8 @@ Begriffe
 1 Holzwerkstoffe sind aus Holzspänen oder -fasern geformte Gegenstände, insbe-
 
 sondere Spanplatten und Faserplatten in roher oder beschichteter Form.
-
 2 Sekundärrohstoff ist gebrauchtes Holz (Altholz), welches bei der Herstellung von
+
 Holzwerkstoffen verwendet wird.
 
 2
@@ -9482,10 +9303,9 @@ Ausnahmen
 1 Die Verbote nach Ziffer 2 gelten nicht für die Einfuhr von Holzwerkstoffen, wenn
 
 sie im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt werden.
-2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Ausnahmen von den Verboten nach Ziffer 2 zulassen, wenn:
+2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
 
-4
-
+nahmen von den Verboten nach Ziffer 2 zulassen, wenn:
 a.
 
 Grenzwertüberschreitungen nicht auf den Sekundärrohstoff zurückzuführen
@@ -9496,21 +9316,22 @@ b.
 Holzwerkstoffe nicht mehr der aufgeführten Stoffe enthalten, als für die
 Herstellung aus technischen Gründen erforderlich oder für die bestimmungsgemässe Verwendung nötig ist.
 
+4
+
 Übergangsbestimmung
 
 Die Verbote nach Ziffer 2 treten am 1. August 2006 in Kraft.
-173
+174
+
+134
 
 Bereinigt gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 561).
 
-137
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 2.18174
+Anhang 2.18175
 (Art. 3)
 
 Elektro- und Elektronikgeräte
@@ -9520,9 +9341,10 @@ Begriffe
 
 1 Elektro- und Elektronikgeräte sind Geräte nach Artikel 3 Nummer 1 in Verbindung
 
-mit Nummer 2 der Richtlinie 2011/65/EU175, wenn sie unter die in Anhang I dieser
+mit Nummer 2 der Richtlinie 2011/65/EU176, wenn sie unter die in Anhang I dieser
 Richtlinie aufgeführten Kategorien fallen.
 2 Kabel sind alle Kabel mit einer Nennspannung von weniger als 250 Volt, die als
+
 Verbindungs- oder Verlängerungskabel zum Anschluss von Elektro- oder Elektronikgeräten an eine Steckdose oder zur Verbindung von zwei oder mehr Elektro- oder
 Elektronikgeräten dienen.
 3 Ein Ersatzteil ist ein Einzelteil eines Elektro- oder Elektronikgeräts, das einen
@@ -9530,11 +9352,13 @@ Elektronikgeräten dienen.
 Bestandteil eines Elektro- oder Elektronikgeräts ersetzen kann. Das Elektro- oder
 Elektronikgerät kann ohne diesen Bestandteil nicht bestimmungsgemäss funktionieren. Ein Ersatzteil dient dazu, die Funktionstüchtigkeit des Elektro- oder Elektronikgeräts wiederherzustellen oder zu verbessern, das Leistungsvermögen des Geräts zu
 erweitern oder dessen Funktionen zu aktualisieren.
+4 Homogener Werkstoff ist ein Werkstoff von durchgehend gleichförmiger Zusam-
 
-4 Homogener Werkstoff ist ein Werkstoff von durchgehend gleichförmiger Zusammensetzung oder ein aus verschiedenen Werkstoffen bestehender Werkstoff, der
+mensetzung oder ein aus verschiedenen Werkstoffen bestehender Werkstoff, der
 nicht durch mechanische Vorgänge wie Abschrauben, Schneiden, Zerkleinern,
 Mahlen oder Schleifen in einzelne Werkstoffe zerlegt oder getrennt werden kann.
 5 In diesem Anhang bedeutet Herstellerin: jede natürliche oder juristische Person,
+
 die ein Elektro- oder Elektronikgerät herstellt bzw. entwickeln oder herstellen lässt
 und unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet.
 6 Die Importeurin, die Elektro- oder Elektronikgeräte unter ihrem eigenen Namen
@@ -9553,21 +9377,21 @@ Verbote
 und Elektronikgeräte, Kabel und Ersatzteile dürfen nicht in Verkehr
 gebracht werden, wenn der Massengehalt folgender in Anhang II der Richtlinie
 
-174
+175
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367) und Ziff. I der V des
 BAFU vom 27. Okt. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 4051).
-175 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
+176 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, Fassung gemäss ABl. L 174 vom 1.7.2011, S. 88.
 
-138
+135
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-2011/65/EU176 aufgelisteten Stoffe die nachstehend aufgeführten Konzentrationshöchstwerte im homogenen Werkstoff übersteigt:
+2011/65/EU177 aufgelisteten Stoffe die nachstehend aufgeführten Konzentrationshöchstwerte im homogenen Werkstoff übersteigt:
 Nr.
 
 Stoffe
@@ -9606,7 +9430,6 @@ Benzylbutylphthalat (BBP)
 0,1 Prozent
 
 CAS-Nr. 85-68-7
-
 9.
 
 Dibutylphthalat (DBP)
@@ -9618,10 +9441,9 @@ CAS-Nr. 84-74-2
 
 Diisobutylphthalat (DIBP)
 
-CAS-Nr. 84-69-5
-
 0,1 Prozent
 
+CAS-Nr. 84-69-5
 2 Für die Einhaltung der Konzentrationshöchstwerte nach Absatz 1 gelten die techni-
 
 schen Vorschriften gemäss Artikel 4 Absatz 2 Satz 2 der Richtlinie 2011/65/EU.
@@ -9639,30 +9461,30 @@ Schweiz erforderlich sind, einschliesslich Waffen, Munition und Kriegsmaterial f
 
 b.
 
-in Artikel 2 Absatz 4 Buchstaben b bis j der Richtlinie 2011/65/EU177 genannte Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen und Photovoltaikmodule gemäss der Definitionen nach Artikel 3 dieser Richtlinie;
+in Artikel 2 Absatz 4 Buchstaben b bis j der Richtlinie 2011/65/EU178 genannte Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen und Photovoltaikmodule gemäss der Definitionen nach Artikel 3 dieser Richtlinie;
 
 c.
 
-Elektro- und Elektronikgeräte, Kabel und Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU178 aufgeführte Stoffe für die dort
+Elektro- und Elektronikgeräte, Kabel und Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU179 aufgeführte Stoffe für die dort
 genannten Verwendungen enthalten.
 
 2 Absatz 1 Buchstaben a und b gelten nicht für Gegenstände, Geräte, Grosswerkzeu-
 
 ge, Grossanlagen, Verkehrsmittel, Maschinen und Photovoltaikmodule, die Hexa-
 
-176
+177
 
 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie
 (EU) 2016/1029, ABl. L 168 vom 25.6.2016, S. 15.
-177 Siehe Fussnote zu Ziffer 1 Absatz 1.
-178 Siehe Fussnote zu Ziffer 2 Absatz 1.
+178 Siehe Fussnote zu Ziffer 1 Absatz 1.
+179 Siehe Fussnote zu Ziffer 2 Absatz 1.
 
-139
+136
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 brombiphenyl oder polybromierte Diphenylether mit Ausnahme von Decabromdiphenylether enthalten.
 
@@ -9679,7 +9501,7 @@ vorbehältlich der Ziffern 3 und 8, zu gewährleisten, dass dieses gemäss den A
 
 2 Die Herstellerin muss die erforderlichen technischen Unterlagen erstellen; sie muss
 
-eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG179 durchführen oder sie durchführen
+eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG180 durchführen oder sie durchführen
 lassen.
 3 Wurde mit dem in Absatz 2 genannten Verfahren nachgewiesen, dass das Elektro-
 
@@ -9689,7 +9511,7 @@ Rahmen dieses Verfahrens nachgewiesen werden. Es können einheitliche technische
 Unterlagen erstellt werden.
 4 Die Konformitätserklärung muss in ihrem Aufbau dem Muster nach Anhang VI
 
-der Richtlinie 2011/65/EU180 entsprechen, hat die in diesem Anhang VI angegebenen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
+der Richtlinie 2011/65/EU181 entsprechen, hat die in diesem Anhang VI angegebenen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
 5 Die Herstellerin hat zu gewährleisten, dass Verfahren existieren, die sicherstellen,
 
 dass bei Serienfertigung die Anforderungen nach diesem Anhang eingehalten werden. Änderungen an der Gestaltung des Geräts oder an seinen Merkmalen sowie
@@ -9697,28 +9519,29 @@ dass bei Serienfertigung die Anforderungen nach diesem Anhang eingehalten werden
 die bei Erklärung der Konformität des Elektro- oder Elektronikgeräts verwiesen
 wird, sind angemessen zu berücksichtigen.
 6 Die Herstellerin muss die technischen Unterlagen und die Konformitätserklärung
+
 über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder
 Elektronikgeräts aufbewahren.
 7 Die Herstellerin eines Elektro- oder Elektronikgeräts muss zudem gewährleisten,
+
 dass:
-
 a.
-
-179
 
 das Gerät eine Typen-, Chargen- oder Seriennummer oder ein anderes
 Kennzeichen zu seiner Identifikation trägt, oder, falls dies aufgrund der
 Größe oder Art eines Geräts nicht möglich ist, dass die erforderlichen In-
 
+180
+
 Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008
 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
-180 Siehe Fussnote zu Ziffer 1 Absatz 1.
+181 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
-140
-
-Chemikalien-Risikoreduktions-Verordnung
+137
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 formationen auf der Verpackung oder in den dem Gerät beigefügten Unterlagen angegeben werden;
 b.
@@ -9747,7 +9570,6 @@ Pflichten der Importeurin
 1 Die Importeurin darf nur Elektro- und Elektronikgeräte in Verkehr bringen, die
 
 vorbehältlich der Ziffern 3 und 8 die Anforderungen von Ziffer 2 erfüllen.
-
 2 Bevor die Importeurin ein Elektro- oder Elektronikgerät in Verkehr bringt, muss
 
 sie gewährleisten, dass:
@@ -9771,16 +9593,17 @@ oder in den dem Gerät beigefügten Unterlagen anzugeben. Bei Einfuhr des Gerät
 aus einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen
 Freihandelsassoziation (EFTA) können Namen, Handelsnamen oder Handelsmarke
 und Kontaktanschrift der für das Inverkehrbringen in der EU oder EFTA verantwortlichen Wirtschaftsteilnehmerin angegeben werden.
-4 Die Importeurin muss über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder Elektronikgeräts eine Abschrift der EU-Konformitätserklärung
+4 Die Importeurin muss über einen Zeitraum von zehn Jahren ab dem Inverkehrbrin-
+
+gen des Elektro- oder Elektronikgeräts eine Abschrift der EU-Konformitätserklärung
 gemäss Artikel 13 der Richtlinie 2011/65/EU für die zuständige kantonale Behörde
 bereithalten und dafür sorgen, dass dieser Behörde auf Verlangen die technischen
 Unterlagen vorgelegt werden können.
+138
 
-141
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 5 Die Importeurin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
 
@@ -9788,13 +9611,11 @@ Elektro- oder Elektronikgerät vorbehältlich der Ziffern 3 und 8 die Anforderun
 von Ziffer 2 nicht erfüllt, darf dieses Gerät nicht in Verkehr bringen, bevor das Gerät
 diese Anforderungen erfüllt; sie hat die Herstellerin und die zuständige kantonale
 Behörde darüber zu unterrichten.
-
 6 Die Importeurin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
 
 von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss unverzüglich die erforderlichen Korrekturmassnahmen ergreifen, um die Konformität dieses Geräts herzustellen, es gegebenenfalls vom Markt zu nehmen oder zurückzurufen; sie hat unverzüglich die zuständige
 kantonale Behörde darüber zu unterrichten, wobei sie ausführliche Angaben macht,
 insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
-
 7 Die Pflichten der Importeurin nach den Absätzen 1–6 beziehen sich nicht auf
 
 Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen
@@ -9815,7 +9636,6 @@ erfüllt haben.
 Elektro- oder Elektronikgerät vorbehältlich der Ziffern 3 und 8 die Anforderungen
 von Ziffer 2 nicht erfüllt, darf dieses Gerät erst auf dem Markt bereitstellen, nachdem sichergestellt worden ist, dass dieses Gerät diese Anforderungen erfüllt; sie hat
 die Herstellerin oder die Importeurin sowie die zuständige kantonale Behörde darüber zu unterrichten.
-
 3 Die Händlerin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
 
 von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss sicher stellen, dass die erforderlichen Korrekturmassnahmen ergriffen werden, um sicherzustellen, dass dieses Gerät die Anforderungen nach diesem Anhang erfüllt, es gegebenenfalls vom Markt zu nehmen oder
@@ -9830,15 +9650,14 @@ Konformitätsvermutung
 
 aus, dass ein Elektro- und Elektronikgerät, für das eine Konformitätserklärung
 vorgelegt werden kann, den Anforderungen dieses Anhangs entspricht.
-
 2 Bei Werkstoffen, Bauteilen und Elektro- und Elektronikgeräten wird davon ausge-
 
 gangen, dass sie den Anforderungen dieses Anhangs entsprechen, wenn:
-142
+139
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -9859,7 +9678,7 @@ und dem SECO die Bestimmungen dieses Anhangs wie folgt an:
 a.
 
 Ziffer 2 gemäss
-2011/65/EU181;
+2011/65/EU182;
 
 den
 
@@ -9895,6 +9714,9 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 
 a.
 
+182
+183
+
 für folgende Geräte, die in der Schweiz oder einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA)
 vor den genannten Daten erstmals in Verkehr gebracht worden sind:
 Gerät
@@ -9906,8 +9728,8 @@ medizinische Geräte
 In-vitro-Diagnostika
 industrielle Überwachungs- und Kontrollinstrumente
 Geräte, die nicht unter den Geltungsbereich der Richtlinie
-2002/95/EG182 gefallen sind und die den Anforderungen
-der Richtlinie 2011/65/EU183 nicht entsprechen würden
+2002/95/EG183 gefallen sind und die den Anforderungen
+der Richtlinie 2011/65/EU184 nicht entsprechen würden
 (Art. 2 Abs. 2 der Richtlinie 2011/65/EU)
 
 22. Juli 2014
@@ -9916,22 +9738,20 @@ der Richtlinie 2011/65/EU183 nicht entsprechen würden
 22. Juli 2017
 22. Juli 2019
 
-181
-182
-
 Siehe Fussnote zu Ziffer 1 Absatz 1.
 Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003
 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss
 2011/534/EU, ABl. L 234 vom 10.9.2011, S. 44; aufgehoben durch Richtlinie
 2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
-183 Siehe Fussnote zu Ziffer 1 Absatz 1.
+184 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
-143
+140
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
+
 b.
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 für die übrigen Elektro- und Elektronikgeräte, die in der Schweiz oder einem
 Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) vor dem 1. Juli 2006 erstmals in Verkehr gebracht worden sind.
@@ -9964,7 +9784,9 @@ Ausnahme in der Schweiz oder einem Mitgliedsstaat der Europäischen Union (EU) o
 Verkehr gebracht worden sind, wenn bei diesen Geräten die Bestandteile,
 die von der Ausnahme betroffen waren, ersetzt werden.
 
-4 Die Verbote nach Ziffer 2 gelten auch nicht für die Wiederverwendung von Ersatzteilen, die aus Elektro- und Elektronikgeräten ausgebaut werden, die vor dem 1. Juli
+4 Die Verbote nach Ziffer 2 gelten auch nicht für die Wiederverwendung von Ersatz-
+
+teilen, die aus Elektro- und Elektronikgeräten ausgebaut werden, die vor dem 1. Juli
 2006 in Verkehr gebracht wurden und in Geräten verwendet werden, die in der
 Schweiz oder einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) vor dem 1. Juli 2016 erstmals in Verkehr
 gebracht werden, sofern die Wiederverwendung in einem überprüfbaren geschlossenen zwischenbetrieblichen System erfolgt und den Verbrauchern mitgeteilt wird,
@@ -9974,4 +9796,10 @@ dass Teile wiederverwendet wurden.
 oder polybromierte Diphenylether, mit Ausnahme von Decabromdiphenylether,
 enthalten, gelten die Absätze 1 Buchstabe a, 3 und 4 nicht.
 
-144
+141
+
+814.81
+
+142
+
+Schutz des ökologischen Gleichgewichts
