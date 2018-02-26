@@ -4,8 +4,8 @@ sr: "814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 lang: "en"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20170501-en-pdf-a.pdf"
+version: "2018-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180227/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180227-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ on the Rotterdam Convention on the Prior Informed
 Consent Procedure for Certain Chemicals in
 International Trade
 (PIC Ordinance, ChemPICO)
-of 10 November 2004 (Status as of 1 May 2017)
+of 10 November 2004 (Status as of 27 February 2018)
 
 The Swiss Federal Council,
 based on Article 19 paragraph 2 letters a and d and Art. 38 of the Chemicals Act of
@@ -42,6 +42,7 @@ Aim
 
 and export of certain substances and preparations, the use of which is banned or
 subject to severe restrictions owing to their effects on human health or on the environment.
+
 2 It enables Switzerland to participate in the international notification procedure and
 
 the international prior informed consent procedure (PIC procedure) for certain
@@ -149,12 +150,9 @@ Annex 1 in a concentration that means that the preparation is deemed
 hazardous in terms of Article 3 ChemO.
 
 SR 813.11
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Inserted by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 SR 813.11
 
 814.82
@@ -209,10 +207,7 @@ i.
 
 the likely export date;
 
-j. 11
-
-the safety data sheet in accordance with Article 20 ChemO 12.
-
+j. 11 the safety data sheet in accordance with Article 20 ChemO 12.
 2 …13
 
 Art. 4
@@ -220,11 +215,11 @@ Art. 4
 Export restrictions
 
 1 The exporters must comply with the import decisions of the Parties.
-2 They must not export any chemical under Annex 2 to a PIC Party that, in excep-
-
-tional circumstances, has failed to transmit an import decision or has transmitted an
+2 They must not export any chemical under Annex 2 to a PIC Party that, in exceptional circumstances, has failed to transmit an import decision or has transmitted an
 interim response that does not contain an interim decision.14
 3 The ban under paragraph 2 does not apply if:
+
+a.
 
 9
 10
@@ -233,28 +228,22 @@ interim response that does not contain an interim decision.14
 13
 14
 
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
+the chemical concerned is registered or authorised at the time of import by
+the importing PIC Party;
+
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 SR 813.11
-Repealed by No I of the Ordinance of 22 March 2017, with effect from 1 May 2017
+Repealed by No I of the O of 22 March 2017, with effect from 1 May 2017
 (AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 
 3
 
 814.82
 
 Protection of the Ecological Balance
-
-a.
-
-the chemical concerned is registered or authorised at the time of import by
-the importing PIC Party;
 
 b.
 
@@ -294,10 +283,15 @@ least one official language of the importing country if this can be achieved at 
 
 under Annex 2 must state in the customs declaration that the chemical falls within
 the scope of this Ordinance.20
+
 5 Any person who exports a chemical under Annex 1 or 2 must also indicate in the
 
 customs declaration the identification number allocated by the FOEN in accordance
 with Article 8a.21
+6 Any person who exports or imports a chemical under Annex 2 must indicate in the
+
+shipping documents the customs tariff number, insofar as such exists for the chemical under Annex 2, that contains the code assigned to the chemical under Annex 2
+by the World Customs Organisation under the harmonised systems (HS-Code).22
 
 15
 16
@@ -306,31 +300,24 @@ with Article 8a.21
 19
 20
 21
+22
 
 4
 
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 SR 813.11
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Repealed by No I of the O of 22 March 2017, with effect from 1 May 2017
 (AS 2017 2593).
-Repealed by No I of the Ordinance of 22 March 2017, with effect from 1 May 2017
-(AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 
 814.82
 
 PIC Ordinance
 
-6 Any person who exports or imports a chemical under Annex 2 must indicate in the
-
-shipping documents the customs tariff number, insofar as such exists for the chemical under Annex 2, that contains the code assigned to the chemical under Annex 2
-by the World Customs Organisation under the harmonised systems (HS-Code).22
 Art. 623
 Art. 7
 
@@ -363,9 +350,9 @@ b.
 for each chemical under Annex 2, provided the export restrictions are likely
 to be met.
 
-2 The FOEN shall inform the Federal Customs Admininstration of the export notifi-
+2 The FOEN shall inform the Federal Customs Administration of the export notifica-
 
-cations under Article 3 and of the identification numbers issued under paragraph 1.
+tions under Article 3 and of the identification numbers issued under paragraph 1.
 Art. 9
 
 Cooperation between authorities
@@ -375,35 +362,33 @@ Cooperation between authorities
 Ordinance, the FOEN shall obtain the opinions of those federal agencies whose
 areas of responsibility are affected.
 2 The federal agencies shall keep one another informed about facts and knowledge
-
 relating to implementation of the PIC Convention.
-22
-23
-24
-
-25
-
-Inserted by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Repealed by No I of the Ordinance of 22 March 2017, with effect from 1 May 2017
-(AS 2017 2593).
-The name of this administrative unit has been modified pursuant to Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). This amendment has been
-made throughout the text.
-Inserted by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-
-5
-
-814.82
-
-Protection of the Ecological Balance
-
 3 The FOEN may request from the Swiss Federal Customs Administration the de-
 
 tails needed to enforce this Ordinance contained in customs declarations relating to
 imported and exported substances and preparations.26
+
+23
+24
+
+25
+26
+
+Repealed by No I of the O of 22 March 2017, with effect from 1 May 2017
+(AS 2017 2593).
+The name of this administrative unit has been modified pursuant to Art. 16 para. 3 of the
+Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). This amendment has been
+made throughout the text.
+Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006, in force
+since 1 May 2007 (AS 2007 1469).
+
+5
+
+814.82
 Art. 10
+
+Protection of the Ecological Balance
 
 Swiss representation in the Chemical Review Committee
 
@@ -417,6 +402,7 @@ Notification of regulatory actions
 1 The FOEN shall notify the PIC Secretariat in writing of any Swiss regulatory
 
 action that bans certain substances or puts them under severe restrictions (Annex 1).27
+
 2 This notification shall be submitted no later than 90 days after the relevant regula-
 
 tory action has come into force. It shall also contain, if available, the information
@@ -429,9 +415,11 @@ Export notification
 
 notify the authority designated by this Party of the export. The export notification
 must contain the information set out in Annex V of the PIC Convention.28
+
 2 The export notification for a chemical under Annex 1 must be submitted no later
 
 than 15 days before the first export in each calendar year.29
+
 3 If no acknowledgement is received from the designated authority of the importing
 
 PIC Party within 30 days of dispatch of the export notification, the FOEN shall
@@ -449,31 +437,28 @@ Import decision, interim response
 
 entry in Annex III of the PIC Convention, the FOEN shall send the import decision
 or the interim response (both referred to hereinafter as response) from Switzerland to
-26
-27
-28
-29
-
-6
-
-Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006, in force
-since 1 May 2007 (AS 2007 1469).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-
-814.82
-
-PIC Ordinance
-
 the PIC Secretariat no later than nine months after receipt of the decision guidance
 document in accordance with Article 7 of the PIC Convention.30
 2 The response shall be sent in agreement with the federal agencies whose areas of
 
 responsibility are affected.
+
+27
+28
+29
+30
+
+6
+
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+
+814.82
+
+PIC Ordinance
+
 Art. 15
 
 Publications and amending of lists
@@ -503,8 +488,8 @@ Order-issuing powers and delegation of enforcement duties
 
 1 The FOEN may issue the orders required to enforce this Ordinance.
 2 It may transfer the duties and powers assigned to it by way of this Ordinance in
-whole or in part to suitable public bodies or private persons.
 
+whole or in part to suitable public bodies or private persons.
 Art. 1734
 
 Enforcement by the customs offices and calling-in of the FOEN
@@ -513,52 +498,46 @@ Enforcement by the customs offices and calling-in of the FOEN
 
 shall monitor whether the obligations under Articles 3, 4, 5 and 7 are being met in
 respect of the import and export of substances and preparations.
-2 If there is any suspicion of a violation, they have the right to detain the goods. In
 
+2 If there is any suspicion of a violation, they have the right to detain the goods. In
 this case, they shall call in the FOEN. The FOEN shall carry out further investigations and take the necessary action.
 
-30
-31
-32
-33
-34
-
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
-Amended by No I of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
-The list can be obtained against payment from the FOEN, 3003 Bern, or accessed free of
-charge on the Internet at www.umwelt-schweiz.ch.
-Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006, in force
-since 1 May 2007 (AS 2007 1469).
-
-7
-
-814.82
 Art. 18
-
-Protection of the Ecological Balance
 
 Charges
 
 The obligation to pay fees and the calculation of fees for administrative acts by the
 FOEN in accordance with this Ordinance is governed by the Chemicals Fees Ordinance of 18 May 200535.36
+
+31
+32
+33
+34
+35
+36
+
+www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
+Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+The list can be obtained against payment from the FOEN, 3003 Bern, or accessed free of
+charge on the Internet at www.umwelt-schweiz.ch.
+Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006, in force
+since 1 May 2007 (AS 2007 1469).
+SR 813.153.1
+Amended by No II 7 of the O of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act, in force since
+1 August 2005 (AS 2005 2695).
+
+7
+
+814.82
 Art. 19
+
+Protection of the Ecological Balance
 
 Commencement
 
 This Ordinance comes into force on 1 January 2005.
 
-35
-36
-
 8
-
-SR 813.153.1
-Amended by No II 7 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
-1 August 2005 (AS 2005 2695).
 
 814.82
 
@@ -620,12 +599,6 @@ Industrial chemical
 
 Industrial chemical
 
-2,4,5-trichlorophenoxy acetyl compounds
-2-(2,4,5-trichlorophenoxy) propionic acid
-and its salts
-2-(2,4,5-trichlorophenoxy) propionyl
-compounds
-
 4-aminobiphenyl and its salts
 
 92-67-1
@@ -675,29 +648,36 @@ Alkane C10-C13, Chlor
 
 Industrial chemical
 
-Allethrin
-
-584-79-2
-
-Pesticide
+2,4,5-trichlorophenoxy acetyl compounds
+2-(2,4,5-trichlorophenoxy) propionic acid
+and its salts
+2-(2,4,5-trichlorophenoxy) propionyl
+compounds
 
 37
 
-Amended by No II para. 1 of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
+Amended by No II para. 1 of the O of 22 March 2017, in force since 1 May 2017
+(AS 2017 2593). The correction of 27 Feb. 2018 relates to the Italian text only
+(AS 2018 941).
 
 9
 
 814.82
 
-Substance/preparation
-
 Protection of the Ecological Balance
+
+Substance/preparation
 
 Relevant
 CAS number(s)
 
 Category
+
+Allethrin
+
+584-79-2
+
+Pesticide
 
 Ametryn
 
@@ -732,18 +712,19 @@ Asbestos:
 - Tremolite #
 - Chrysotile
 
-Industrial chemical
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
 77536-68-6
-12001-29-5
 
 Atrazine
 
 1912-24-9
 
+Industrial chemical
+
+12001-29-5
 Pesticide
 
 Azinphos-methyl #
@@ -849,12 +830,6 @@ others
 
 Industrial chemical
 
-Cadusafos
-
-95465-99-9
-
-Pesticide
-
 38
 
 10
@@ -872,6 +847,12 @@ Relevant
 CAS number(s)
 
 Category
+
+Cadusafos
+
+95465-99-9
+
+Pesticide
 
 Carbaryl
 
@@ -944,10 +925,6 @@ Cholinchlorid
 
 Pesticide
 
-Cinidon-ethyl
-
-Pesticide
-
 Creosote oil
 
 8001-58-9,
@@ -1008,6 +985,10 @@ DDT #
 
 Pesticide
 
+Cinidon-ethyl
+
+Pesticide
+
 Decabromodiphenyl ether
 
 1163-19-5
@@ -1025,24 +1006,24 @@ Diazinon
 333-41-5
 
 Pesticide
+11
+
+814.82
+
+Protection of the Ecological Balance
+
+Substance/preparation
+
+Relevant
+CAS number(s)
+
+Category
 
 Dichlobenil
 
 1194-65-6
 
 Pesticide
-11
-
-814.82
-
-Substance/preparation
-
-Protection of the Ecological Balance
-
-Relevant
-CAS number(s)
-
-Category
 
 Dichlorvos
 
@@ -1109,7 +1090,7 @@ Dinocap
 
 Pesticide
 
-Di--oxo-di-n-butyl-stannylhydroxoborane
+Di-μ-oxo-di-n-butyl-stannylhydroxoborane
 (DBB)
 
 75113-37-0
@@ -1218,12 +1199,6 @@ Furathiocarb
 
 Pesticide
 
-Guazatine
-
-108173-90-6
-
-Pesticide
-
 12
 
 814.82
@@ -1235,7 +1210,13 @@ Substance/preparation
 Relevant
 CAS number(s)
 
+Guazatine
+
+108173-90-6
+
 Category
+
+Pesticide
 
 Halogenated naphthalenes (C10HnX8-n where
 X = halogen and 0 ≤ n ≤ 7)
@@ -1374,28 +1355,28 @@ Lindane #
 58-89-9
 
 Pesticide
+13
+
+814.82
+
+Protection of the Ecological Balance
+
+Substance/preparation
+
+Relevant
+CAS number(s)
+
+Category
 
 Malathion
 
 121-75-5
 
 Pesticide
-13
-
-814.82
-
-Substance/preparation
-
-Protection of the Ecological Balance
-
-Relevant
-CAS number(s)
 
 Mercury compounds, including inorganic
 mercury compounds, alkyl mercury compounds and alkyloxyalkyl and aryl mercury
 compounds #
-
-Category
 
 Pesticide
 
@@ -1450,14 +1431,14 @@ Monomethyl-dibromo-diphenyl methane
 
 99688-47-8
 
+Monomethyl-dichloro-diphenyl methane
+
 Industrial chemical
+Industrial chemical
+
+Monomethyl-tetrachloro-diphenyl methane
 
 76253-60-6
-
-Industrial chemical
-
-Monomethyl-dichloro-diphenyl methane
-Monomethyl-tetrachloro-diphenyl methane
 
 Industrial chemical
 
@@ -1527,12 +1508,6 @@ Paraquat
 
 Pesticide
 
-Parathion #
-
-56-38-2
-
-Pesticide
-
 14
 
 814.82
@@ -1545,6 +1520,12 @@ Relevant
 CAS number(s)
 
 Category
+
+Parathion #
+
+56-38-2
+
+Pesticide
 
 Pebulate
 
@@ -1695,12 +1676,6 @@ Resmethrin
 10453-86-8
 
 Pesticide
-
-Rotenone
-
-83-79-4
-
-Pesticide
 15
 
 814.82
@@ -1713,6 +1688,12 @@ Relevant
 CAS number(s)
 
 Category
+
+Rotenone
+
+83-79-4
+
+Pesticide
 
 Siduron
 
@@ -1769,8 +1750,6 @@ C12H6Br4O #
 
 Industrial chemical
 
-Tetrachlorophenol and its salts as well as
-tetrachlorophenoxy compounds
 Tetrachlorvinphos
 
 22248-79-9
@@ -1788,6 +1767,9 @@ Tetramethrin
 7696-12-0
 
 Pesticide
+
+Tetrachlorophenol and its salts as well as
+tetrachlorophenoxy compounds
 
 Thiocyclam hydrogen oxalate
 
@@ -1970,11 +1952,11 @@ Dieldrin
 
 Pesticide
 
-534-52-1
 Dinitro-ortho-cresol (DNOC) and its salts
+534-52-1
 (such as ammonium salt, potassium salt and 2980-64-5
-5787-96-2
 sodium salt)
+5787-96-2
 2312-76-7
 
 Pesticide
@@ -2033,28 +2015,29 @@ Hexachlorobenzene
 
 Pesticide
 
+Lindane
+
+58-89-9
+
+Pesticide
+
 39
 
 Amended by No I of the FOEN Ordinance of 11 April 2016 (AS 2016 1405). Revised by
-No II para. 2 of the Ordinance of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593).
+No II para. 2 of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 
 17
 
 814.82
 
-Protection of the Ecological Balance
-
 Substance/severely hazardous pesticide formulation
+
+Protection of the Ecological Balance
 
 Relevant
 CAS number(s)
 
 Category
-
-Lindane
-
-58-89-9
 
 Pesticide
 
@@ -2062,9 +2045,6 @@ Mercury compounds, including inorganic
 mercury compounds, alkyl mercury
 compounds and alkyloxyalkyl and aryl
 mercury compounds
-
-Pesticide
-
 Methamidophos
 
 10265-92-6
@@ -2112,15 +2092,8 @@ All Tributyltin compounds including:
 24124-25-2
 85409-17-2
 
-Pesticide
-
 Dustable powder formulations (DP)
 containing a combination of:
-
-Severely hazardous
-pesticide
-formulation
-
 – Benomyl at or above 7 per cent,
 – Carbofuran at or above 10 per cent, and
 – Thiram at or above 15 per cent
@@ -2142,6 +2115,12 @@ isomers)
 297-99-4
 ([E]-isomer)
 
+Pesticide
+
+Severely hazardous
+pesticide
+formulation
+
 Severely hazardous
 pesticide
 formulation
@@ -2159,6 +2138,7 @@ Asbestos:
 – Anthophyllite
 – Amosite
 – Crocidolite
+– Tremolite
 
 Industrial
 
@@ -2168,19 +2148,13 @@ Industrial
 77536-67-5
 12172-73-5
 12001-28-4
+77536-68-6
 
 814.82
 
 PIC Ordinance
 
 Substance/severely hazardous pesticide formulation
-
-Relevant
-CAS number(s)
-
-– Tremolite
-
-77536-68-6
 
 Commercial Octabromodiphenyl ether
 including:
@@ -2190,16 +2164,6 @@ Commercial Pentabromodiphenyl ether
 including:
 – Tetrabromodiphenyl ether
 – Pentabromodiphenyl ether
-
-Category
-
-Industrial
-36483-60-0
-68928-80-3
-Industrial
-40088-47-9
-32534-81-9
-
 Perfluorooctane sulfonic acid,
 Perfluorooctane sulfonate, Perfluorooctane
 sulfonamide and Perfluorooctane sulfonyl,
@@ -2219,7 +2183,32 @@ perfluorooctane sulfonate
 – N-(2-hydroxyethyl)-N-methylperfluorooctane sulfonamide
 – Perfluorooctane sulfonyl fluoride
 
+Relevant
+CAS number(s)
+
+Category
+
+Industrial
+36483-60-0
+68928-80-3
+Industrial
+40088-47-9
+32534-81-9
 1763-23-1
+
+Industrial
+
+2795-39-3
+29457-72-5
+29081-56-9
+70225-14-8
+56773-42-3
+251099-16-8
+4151-50-2
+31506-32-8
+1691-99-2
+24448-09-7
+307-35-7
 
 Polybrominated biphenyls
 
@@ -2237,20 +2226,6 @@ Polychlorinated biphenyls (PCB)
 1336-36-3
 
 Industrial
-
-Industrial
-
-2795-39-3
-29457-72-5
-29081-56-9
-70225-14-8
-56773-42-3
-251099-16-8
-4151-50-2
-31506-32-8
-1691-99-2
-24448-09-7
-307-35-7
 
 Polychlorinated terphenyls (PCT)
 

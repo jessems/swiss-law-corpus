@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20170501-de-pdf-a.pdf"
+version: "2018-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 1. Mai 2017)
+vom 10. November 2004 (Stand am 27. Februar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -566,8 +566,6 @@ unterliegende Stoffe
 Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 Stoffe oder Bestandteile von sehr gefährlichen Pestizidformulierungen, die dem
 PIC-Verfahren unterliegen (Anhang 2).
-Stoff
-
 Relevante CASNummer(n)
 
 Kategorie
@@ -583,6 +581,8 @@ Industriechemikalie
 106-93-4
 
 Pestizid
+
+Stoff
 
 1,2-Dichlorethan (Ethylendichlorid) #
 
@@ -680,7 +680,8 @@ Pestizid
 37
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 22. März 2017, in Kraft seit 1. Mai 2017
-(AS 2017 2593).
+(AS 2017 2593). Die Berichtigung vom 27. Febr. 2018 betrifft nur den italienischen Text
+(AS 2018 941).
 
 9
 
@@ -1053,7 +1054,7 @@ Dieldrin #
 
 Pestizid
 
-Diisobutylphtalat (DIBP)
+Diisobutylphthalat (DIBP)
 
 84-69-5
 
@@ -1648,10 +1649,7 @@ Propoxur
 Pestizid
 Pestizid, Industriechemikalie
 
-Quecksilberverbindungen, einschliesslich
-anorganischer Quecksilberverbindungen,
-Alkyl-Quecksilberverbindungen und Alkyloxyalkyl- und Arylquecksilberverbindungen
-#
+Quecksilberverbindungen, einschliesslich anorganischer Quecksilberverbindungen, AlkylQuecksilberverbindungen und Alkyloxyalkylund Arylquecksilberverbindungen #
 Quintozen
 
 82-68-8
@@ -1688,18 +1686,6 @@ Stroban
 
 Pestizid
 
-15
-
-814.82
-
-Schutz des ökologischen Gleichgewichts
-
-Stoff
-
-Relevante CASNummer(n)
-
-Kategorie
-
 Teeröle
 
 8001-58-9,
@@ -1710,10 +1696,22 @@ Teeröle
 90640-80-5,
 65996-85-2,
 8021-39-4,
-122384-78-5
 
 Industriechemikalie
 
+15
+
+814.82
+
+Stoff
+
+Schutz des ökologischen Gleichgewichts
+
+Relevante CASNummer(n)
+
+Kategorie
+
+122384-78-5
 Telodrin
 
 297-78-9
@@ -1856,18 +1854,6 @@ Vamidothion
 
 Pestizid
 
-16
-
-814.82
-
-PIC-Verordnung
-
-Stoff
-
-Relevante CASNummer(n)
-
-Kategorie
-
 Vinclozolin
 
 50471-44-8
@@ -1885,11 +1871,11 @@ schliesslich alle Tributylzinn-Verbindungen # und weitere
 
 Pestizid
 
-17
+16
 
 814.82
 
-Schutz des ökologischen Gleichgewichts
+PIC-Verordnung
 
 Anhang 239
 (Art. 2 Abs. 1 Bst. b)
@@ -2035,17 +2021,17 @@ Pestizid
 
 39
 
-18
-
 Fassung gemäss Ziff. I der V des BAFU vom 11. April 2016 (AS 2016 1405). Bereinigt
 gemäss Ziff. II Abs. 2 der V vom 22. März 2017, in Kraft seit 1. Mai 2017
 (AS 2017 2593).
 
+17
+
 814.82
 
-PIC-Verordnung
-
 Stoff/sehr gefährliche Pestizidformulierung
+
+Schutz des ökologischen Gleichgewichts
 
 Relevante
 CAS-Nummer(n)
@@ -2155,9 +2141,11 @@ Stäube mit einem Wirkstoffgehalt von
 sehr gefährliche
 Pestizidformulierung
 
-19
+18
 
 814.82
+
+PIC-Verordnung
 
 Stoff/sehr gefährliche Pestizidformulierung
 
@@ -2189,8 +2177,6 @@ Perfluoroctansulfonyle, einschliesslich:
 – N-Ethyl-N-(2-hydroxyethyl)Perfluoroctansulfonamid
 – N-(2-hydroxyethyl)-N-MethylPerfluoroctansulfonamid
 – Perfluoroctansulfonylfluorid
-
-Schutz des ökologischen Gleichgewichts
 
 Relevante
 CAS-Nummer(n)
@@ -2246,13 +2232,13 @@ Polychlorierte Terphenyle (PCT)
 
 Industriechemikalie
 
-20
+19
 
 814.82
 
-PIC-Verordnung
-
 Stoff/sehr gefährliche Pestizidformulierung
+
+Schutz des ökologischen Gleichgewichts
 
 Relevante
 CAS-Nummer(n)
@@ -2283,14 +2269,8 @@ zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document, DGD)4
 
 40
 
+20
+
 Die Texte dieser Dokumente können beim BAFU, 3003 Bern,
 gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse
 www.pic.int > The Convention > Chemicals abgerufen werden.
-
-21
-
-814.82
-
-22
-
-Schutz des ökologischen Gleichgewichts
