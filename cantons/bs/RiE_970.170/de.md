@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 970.170"
 title: "Gebührenreglement für die Gemeinschaftsantennenanlage für Fernsehen und Radio der Gemeinde Riehen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20970.170/versions/3096/show_as_json"
+version: "2018-02-27"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20970.170/versions/4359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4906"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 970.170
 
 Gebührenreglement für die Gemeinschaftsantennenanlage für Fernsehen und Radio der Gemeinde Riehen \*
 
-Vom 16. April 1975 (Stand 1. Januar 2001)
+Vom 16. April 1975 (Stand 27. Februar 2018)
 
 Der Gemeinderat,
 
@@ -65,7 +65,7 @@ erlässt folgendes Reglement:
 
 ###### § 10 \*
 
-<sup>1</sup> Für das Plombieren der Teilnehmerdose wird eine Gebühr von Fr. 50.– pro Gang erhoben. Erstmalige Plombierungen bei Neuanschlüssen sind gebührenfrei.
+<sup>1</sup> … \*
 
 Dieses Reglement tritt am 16. April 1975 in Kraft und Wirksamkeit.
 
@@ -81,6 +81,7 @@ XX 16.04.1975
 | 15.01.1986 | *keine Angabe* | Erlasstitel | geändert | - |
 | 28.11.2000 | 01.01.2001 | § 3 | totalrevidiert | - |
 | 28.11.2000 | 01.01.2001 | § 7 | totalrevidiert | - |
+| 30.01.2018 | 27.02.2018 | § 10 Abs. 1 | aufgehoben | KB 22.02.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -92,5 +93,6 @@ XX 16.04.1975
 | § 7 | 28.11.2000 | 01.01.2001 | totalrevidiert | - |
 | § 8 | 24.11.1982 | 01.04.1983 | totalrevidiert | - |
 | § 10 | 24.11.1982 | 01.04.1983 | totalrevidiert | - |
+| § 10 Abs. 1 | 30.01.2018 | 27.02.2018 | aufgehoben | KB 22.02.2018 |
 
 [^1]: RiE 970.120.
