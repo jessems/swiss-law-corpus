@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2014-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20140312/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20140312-de-pdf-a.pdf"
+version: "2018-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20180227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20180227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 12. März 2014)
+vom 19. März 2002 (Stand am 27. Februar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
 über die Durchsetzung von internationalen Sanktionen (Embargogesetz),2
 verordnet:
+
 Art. 1
 
 Verbot der Lieferung von Rüstungsmaterial
@@ -55,7 +56,6 @@ werten können zum Schutze schweizerischer Interessen ausnahmsweise bewilligt
 werden. Das Staatssekretariat für Wirtschaft (SECO) entscheidet nach Rücksprache
 mit der Politischen Direktion des Eidgenössischen Departementes für auswärtige
 Angelegenheiten und der Eidgenössischen Finanzverwaltung über solche Ausnahmen.
-
 AS 2002 875
 1
 SR 946.231
@@ -90,11 +90,10 @@ Einreise in die Schweiz und Durchreise
 1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz sind den Perso-
 
 nen nach Anhang 2 verboten.
-2 Das Bundesamt für Migration5 kann Ausnahmen gewähren aus erwiesenen huma-
+2 Das Staatssekretariat für Migration5 kann Ausnahmen gewähren aus erwiesenen
 
-nitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien oder an
-einem politischen Dialog betreffend Simbabwe oder zur Wahrung schweizerischer
-Interessen.
+humanitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien oder
+an einem politischen Dialog betreffend Simbabwe oder zur Wahrung schweizerischer Interessen.
 Art. 5
 
 Begriffsbestimmungen
@@ -123,16 +122,18 @@ Kontrolle
 2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 
 5
+
 6
 
 2
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst.
 Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3976).
 
-Massnahmen gegenüber Simbabwe
+Massnahmen gegenüber Simbabwe. V
 
 Art. 67
 
@@ -189,47 +190,41 @@ Anhang 111
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199812 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199713 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199812 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 201613 (GKV)14 erfasst werden.
 
 2
 
 Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
 Fahrzeuge, wie folgt:
-2.1
-mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
-konstruiert oder geändert für die Bekämpfung von Ausschreitungen
-und Unruhen;
-2.2
-Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
+2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
+konstruiert oder geändert für die Bekämpfung von Ausschreitungen und
+Unruhen;
+2.2 Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
 Stromstössen zur Abwehr von Angreifern;
-2.3
-Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung
-von Barrikaden;
-2.4
-Fahrzeuge, besonders konstruiert für den Transport oder die Überstellung von Strafgefangenen und/oder inhaftierten Personen;
-2.5
-Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung
-mobiler Absperrungen;
-2.6
-Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge,
-besonders konstruiert für die Bekämpfung von Ausschreitungen und
-Unruhen.
+2.3 Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung von
+Barrikaden;
+2.4 Fahrzeuge, besonders konstruiert für den Transport oder die Überstellung von Strafgefangenen und/oder inhaftierten Personen;
+2.5 Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung mobiler Absperrungen;
+2.6 Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge, besonders konstruiert für die Bekämpfung von Ausschreitungen und Unruhen.
 
 3
 
 Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV
 und nicht von Anhang 3 GKV erfasst werden, wie folgt:
-3.1
-Geräte und Ausrüstung, besonders konstruiert zum Auslösen von
-Explosionen durch elektrische oder nichtelektrische Mittel, einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
-Ausgenommen sind Geräte und Ausrüstung, die in industriellen
-Produkten zur Anwendung kommen, zum Beispiel Anzünder für
-Airbags.
+3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen durch elektrische oder nichtelektrische Mittel, einschliesslich
+Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
+Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten
+zur Anwendung kommen, zum Beispiel Anzünder für Airbags.
+3.2 Andere Explosivstoffe und dazugehörige Stoffe wie folgt:
+a) Amatol;
+b) Nitrocellulose (mit mehr als 12,5 % Stickstoff);
 
 11
 
 12
 13
+
+14
 
 4
 
@@ -238,37 +233,38 @@ gemäss Ziff. I Abs. 1 der V vom 23. Febr. 2010, in Kraft seit 26. Febr. 2010
 (AS 2010 739).
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse des SECO:
-www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
 
-Massnahmen gegenüber Simbabwe
+Massnahmen gegenüber Simbabwe. V
 
-3.2
+c)
+d)
+e)
+f)
 
 946.209.2
 
-Andere Explosivstoffe und dazugehörige Stoffe wie folgt:
-a) Amatol;
-b) Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-c) Nitroglykol;
-d) Pentaerythrittetranitrat (PETN);
-e) Pikrylchlorid;
-f) 2,4,6-Trinitrotoluol (TNT).
+Nitroglykol;
+Pentaerythrittetranitrat (PETN);
+Pikrylchlorid;
+2,4,6-Trinitrotoluol (TNT).
 
 4
 
 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
 noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
 wie folgt:
-4.1
-Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
-4.2
-Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme, Schutzschilde und ballistische Schutzschilde.
+4.1 Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
+4.2 Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme,
+Schutzschilde und ballistische Schutzschilde.
 
 5
 
 Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten,
-für das Training im Gebrauch von Feuerwaffen, und besonders
-entwickelte Software hierfür.
+für das Training im Gebrauch von Feuerwaffen, und besonders entwickelte
+Software hierfür.
 
 6
 
@@ -287,64 +283,47 @@ mehr als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 9
 
 Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
-9.1
-Galgen und Fallbeile;
-9.2
-elektrische Stühle;
-9.3
-hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus
-Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch
-Verabreichung von tödlichen Gasen oder Substanzen;
-9.4
-automatische Injektionssysteme, konstruiert zur Hinrichtung von
-Menschen durch Verabreichung einer letalen chemischen Substanz;
+9.1 Galgen und Fallbeile;
+9.2 elektrische Stühle;
+9.3 hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus
+Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch Verabreichung von tödlichen Gasen oder Substanzen;
+9.4 automatische Injektionssysteme, konstruiert zur Hinrichtung von Menschen durch Verabreichung einer letalen chemischen Substanz;
 
 10
 
 Elektroschock-Gürtel, konstruiert, um durch Abgabe von Elektroschocks mit
-einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang
-auszuüben.
+einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang auszuüben.
 
 11
 
 Güter, konstruiert zur Fesselung von Menschen, wie folgt:
-11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die
-für behinderte Personen konstruiert sind.
+11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die für
+behinderte Personen konstruiert sind.
+11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle, zwischen 150
+und 280 mm beträgt und die nicht verändert wurden, um körperliche
+Schmerzen oder Leiden zu verursachen.
+11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter Daumenschellen.
 
 5
 
 946.209.2
-
-11.2
-
-11.3
 12
 
 Aussenhandel
 
-Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder
-Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand
-vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
-zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
-um körperliche Schmerzen oder Leiden zu verursachen.
-Daumenschellen und Daumenschrauben, einschliesslich gezackter
-Daumenschellen.
-
 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
 Elektroschock-Schilden, Elektroschockern (Paralyser) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum
-persönlichen Schutz mitgeführt werden.
+Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
 
 13
 
 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
-Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
-wie folgt:
+Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung, wie
+folgt:
 13.1 Tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen
 oder zum Selbstschutz durch Verabreichung oder Verbreitung einer
-handlungsunfähig machenden chemischen Substanz, die nicht von
-Ziffer 1 des Anhangs 5 GKV erfasst werden.
+handlungsunfähig machenden chemischen Substanz, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische
 Substanz, wenn diese zum persönlichen Schutz mitgeführt werden;
 13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA)
@@ -358,16 +337,16 @@ aufgeführten Güter.
 
 15
 
-Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der
-in dieser Liste aufgeführten Güter.
+Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung
+der in dieser Liste aufgeführten Güter.
 
 6
 
 946.209.2
 
-Massnahmen gegenüber Simbabwe
+Massnahmen gegenüber Simbabwe. V
 
-Anhang 214
+Anhang 215
 (Art. 2 Abs. 1 und 2 sowie 4 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen
@@ -375,10 +354,11 @@ und das Ein- und Durchreiseverbot richten, sowie
 juristische Personen, gegen die sich die Finanzsanktionen
 richten
 
-14
+15
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 757 1219 3283, 2014 633). Der Inhalt
-des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 757 1219 3283,
+2014 633, 2018 947). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 7
 
