@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 970.170"
 title: "Gebührenreglement für die Gemeinschaftsantennenanlage für Fernsehen und Radio der Gemeinde Riehen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/21490/de"
+version: "2018-02-27"
+source: "https://www.lexfind.ch/tolv/21493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4906"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ RiE 970.170
 
 Gebührenreglement für die Gemeinschaftsantennenanlage für
 Fernsehen und Radio der Gemeinde Riehen 1)
-Vom 16. April 1975 (Stand 1. Januar 2001)
+Vom 16. April 1975 (Stand 27. Februar 2018)
 Der Gemeinderat,
-gestützt auf § 9 lit. c des vom Weiteren Gemeinderat erlassenen Reglementes über die Gemeinschaftsantennenanlage für Fernsehen und
-Radio der Gemeinde Riehen vom 30. Januar 1974 2),
+gestützt auf § 9 lit. c des vom Weiteren Gemeinderat erlassenen
+Reglementes über die Gemeinschaftsantennenanlage für Fernsehen
+und Radio der Gemeinde Riehen vom 30. Januar 1974 2),
 erlässt folgendes Reglement:
 
 I. Anschlussberechtigung
@@ -46,14 +47,12 @@ Ausserdem hat jeder Liegenschaftseigentümer oder jede Stockwerkeigentümergemei
 Teilnehmerdose zu entrichten.
 1
 
-1)
-2)
-3)
-
 Titel geändert durch GB vom 15. 1. 1986.
 RiE 970.120.
-§ 3 in der Fassung des GB vom 28. 11. 2000 (wirksam seit 1. 1. 2001, publiziert
-am 17. 1. 2001).
+3)
+§ 3 in der Fassung des GB vom 28. 11. 2000 (wirksam seit 1. 1. 2001, publiziert am 17. 1. 2001).
+1)
+2)
 
 1
 
@@ -72,8 +71,8 @@ oder von der Stockwerkeigentümergemeinschaft geschuldet. Sie werden mit Anschlu
 1
 
 § 7 4)
-Zur Deckung der laufenden Kosten wird pro Wohnung eine monatliche Benützungsgebühr von Fr. 17.– inkl. Mehrwertsteuer (Basis: 7,5%)
-und Urheberrechtsgebühr erhoben.
+Zur Deckung der laufenden Kosten wird pro Wohnung eine monatliche Benützungsgebühr von Fr. 17.– inkl. Mehrwertsteuer (Basis:
+7,5%) und Urheberrechtsgebühr erhoben.
 1
 
 § 8 5)
@@ -86,17 +85,19 @@ Bei Aufhebung des Anschlusses durch den Abonnenten können weder Beiträge noch 
 1
 
 § 10 6)
-Für das Plombieren der Teilnehmerdose wird eine Gebühr von
-Fr. 50.– pro Gang erhoben. Erstmalige Plombierungen bei Neuanschlüssen sind gebührenfrei.
 1
+
+… 7)
 
 Dieses Reglement tritt am 16. April 1975 in Kraft und Wirksamkeit.
 
-§ 7 in der Fassung des GB vom 28. 11, 2000 (wirksam seit 1. 1. 2001, publiziert
-am 17. 1. 2001).
+§ 7 in der Fassung des GB vom 28. 11, 2000 (wirksam seit 1. 1. 2001, publiziert am 17. 1. 2001).
 § 8 in der Fassung des GB vom 24. 11. 1982 (wirksam seit 1. 4. 1983).
 6)
 § 10 eingefügt durch GB vom 24. 11. 1982 (wirksam seit 1. 4. 1983).
+7)
+Aufgehoben am 30. Januar 2018, in Kraft seit 27. Februar 2018 (KB
+22.02.2018)
 4)
 
 5)
