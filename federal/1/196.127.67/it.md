@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina)"
 lang: "it"
-version: "2017-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20170228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20170228-it-pdf-a.pdf"
+version: "2018-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20180228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20180228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto dell’Ucraina
 (O-Ucraina)
-del 25 maggio 2016 (Stato 28 febbraio 2017)
+del 25 maggio 2016 (Stato 28 febbraio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -72,22 +72,24 @@ Entrata in vigore e validità
 
 27 febbraio 2017.
 2 La validità della presente ordinanza è prorogata fino al 27 febbraio 2018.2
+3 La validità della presente ordinanza è prorogata fino al 27 febbraio 2019.3
 
 2
+3
 
 2
 
 Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 28 feb. 2017 (RU 2016 4823).
+Introdotto dal n. I dell’O del 20 dic. 2017, in vigore dal 28 feb. 2018 (RU 2018 563).
 
 O-Ucraina
 
 196.127.67
-Allegato3
+Allegato4
 (art. 1)
 
 Persone politicamente esposte all’estero e persone loro vicine i
 cui valori patrimoniali sono oggetto di blocco secondo l’articolo 1
-Serhiy Hennadiyovych ARBUZOV, nato il 24 marzo 1976, ex primo ministro
 Mykola (Nikolai) Yanovych AZAROV (nato Nikolai Yanovich Pakhlo), nato il
 17 dicembre 1947, primo ministro fino a gennaio 2014
 Yuriy IVANYUSHCHENKO, nato il 21 febbraio 1959, parlamentare, persona vicina a
@@ -97,7 +99,6 @@ entrate e delle imposte
 Andriy (Andrey) Petrovych KLYUYEV (KLUEV/KLYUEV), nato il 12 agosto 1964,
 ex capo dell’amministrazione presidenziale
 Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), nato il 19 agosto 1969, imprenditore, fratello di Andriy Klyuyev
-Borys Viktorovych KOLESNIKOV, nato il 25 ottobre 1962, ex ministro delle infrastrutture durante il Campionato europeo di calcio EURO 2012
 Volodymyr Vasylovych KOZAK, nato il 9 agosto 1959, ex ministro delle infrastrutture
 Olena Leonidivna LUKASH, nata il 12 novembre 1976, ex ministra della giustizia
 Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex procuratore generale
@@ -112,12 +113,16 @@ Vitaliy Yuriyovych ZAKHARCHENKO, nato il 20 gennaio 1963, ex ministro
 dell’interno
 Oleksii Mykolayovych AZAROV, figlio dell’ex primo ministro Azarov
 Serhiy Vitaliyovych KURCHENKO, nato il 21 settembre 1985, imprenditore
-
-3
+Artem Viktorovych PSHONKA, nato il 19 marzo 1976, figlio dell’ex procuratore
+generale, vice capo del gruppo del Partito delle regioni alla Verkhovna Rada (Consiglio supremo)
+Viktor Ivanovych RATUSHNIAK, nato il 16 ottobre 1959, ex vice ministro
+dell’interno
+4
 
 Aggiornato dai n. I delle O del DFAE del 27 lug. 2016 (RU 2016 2929), la correzione del
-22 nov. 2016 concerne soltanto il testo francese e tedesco (RU 2016 4141) e dal n. I
-dell'O del DFAE del 21 dic. 2016, in vigore dal 28 feb. 2017 (RU 2017 603).
+22 nov. 2016 concerne soltanto il testo francese e tedesco (RU 2016 4141) e dai n. I delle
+O del DFAE del 21 dic. 2016 (RU 2017 603) e del 16 gen. 2018, in vigore dal
+28 feb. 2018 (RU 2018 565).
 
 3
 
@@ -125,10 +130,6 @@ dell'O del DFAE del 21 dic. 2016, in vigore dal 28 feb. 2017 (RU 2017 603).
 
 Averi di provenienza illecita
 
-Artem Viktorovych PSHONKA, nato il 19 marzo 1976, figlio dell’ex procuratore
-generale, vice capo del gruppo del Partito delle regioni alla Verkhovna Rada (Consiglio supremo)
-Viktor Ivanovych RATUSHNIAK, nato il 16 ottobre 1959, ex vice ministro
-dell’interno
 Dmytro Volodymyrovych TABACHNYK, nato il 28 novembre 1963, ex ministro
 dell’istruzione e della scienza
 
