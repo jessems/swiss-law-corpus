@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2017-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20170228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20170228-de-pdf-a.pdf"
+version: "2018-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20180228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20180228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit der Ukraine
 196.127.67
 
 (Ukraine-Verordnung)
-vom 25. Mai 2016 (Stand am 28. Februar 2017)
+vom 25. Mai 2016 (Stand am 28. Februar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151 über
@@ -71,24 +71,27 @@ Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 27. Februar 2017.
 2 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2018 verlängert.2
+3 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2019 verlängert.3
 
 2
+3
 
 2
 
 Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 28. Febr. 2017
 (AS 2016 4823).
+Eingefügt durch Ziff. I der V vom 20. Dez. 2017, in Kraft seit 28. Febr. 2018
+(AS 2018 563).
 
 Ukraine-Verordnung
 
 196.127.67
-Anhang3
+Anhang4
 (Art. 1)
 
 Ausländische politisch exponierte Personen und
 ihnen nahestehende Personen, deren Vermögenswerte
 nach Artikel 1 gesperrt sind
-Serhiy Hennadiyovych ARBUZOV, geboren am 24. März 1976, ehemaliger Premierminister
 Mykola (Nikolai) Yanovych AZAROV (geboren als Nikolai Yanovich Pakhlo), geboren am 17. Dezember 1947, Premierminister bis Januar 2014
 Yuriy IVANYUSHCHENKO, geboren am 21. Februar 1959, Mitglied des Parlaments,
 enger Vertrauter von Viktor Yanukovych
@@ -98,7 +101,6 @@ Andriy (Andrey) Petrovych KLYUYEV (KLUEV/KLYUEV), geboren am 12. August
 1964, ehemaliger Chef der Präsidialabteilung
 Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), geboren am 19. August 1969,
 Geschäftsmann, Bruder von Andriy Klyuyev
-Borys Viktorovych KOLESNIKOV, geboren am 25. Oktober 1962, ehemaliger Infrastrukturminister zur Zeit der Fussballeuropameisterschaft EURO 2012
 Volodymyr Vasylovych KOZAK, geboren am 9. August 1959, ehemaliger Infrastrukturminister
 Olena Leonidivna LUKASH, geboren am 12. November 1976, ehemalige Justizministerin
 Viktor Pavlovych PSHONKA, geboren am 6. Februar 1954, ehemaliger Generalstaatsanwalt
@@ -112,10 +114,12 @@ Fraktionschef der Partei der Regionen
 Vitaliy Yuriyovych ZAKHARCHENKO, geboren am 20. Januar 1963, ehemaliger
 Innenminister
 Oleksii Mykolayovych AZAROV, Sohn des ehemaligen Premierministers Azarov
-3
+Serhiy Vitaliyovych KURCHENKO, geboren am 21. September 1985, Geschäftsmann
 
-Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016 (AS 2016 2929), der Berichtigung vom 22. Nov. 2016 (AS 2016 4141) und Ziff. I der V des EDA vom 21. Dez. 2016,
-in Kraft seit 28. Febr. 2017 (AS 2017 603).
+4
+
+Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016 (AS 2016 2929), der Berichtigung vom 22. Nov. 2016 (AS 2016 4141), Ziff. I der V des EDA vom 21. Dez. 2016
+(AS 2017 603) und vom 16. Jan. 2018, in Kraft seit 28. Febr. 2018 (AS 2018 565).
 
 3
 
@@ -123,7 +127,6 @@ in Kraft seit 28. Febr. 2017 (AS 2017 603).
 
 Unrechtmässig erworbene Vermögenswerte
 
-Serhiy Vitaliyovych KURCHENKO, geboren am 21. September 1985, Geschäftsmann
 Artem Viktorovych PSHONKA, geboren am 19. März 1976, Sohn des ehemaligen
 Generalstaatsanwalts, stellvertretender Fraktionschef der Partei der Regionen im
 Werchowna Rada (ukrainisches Parlament)
