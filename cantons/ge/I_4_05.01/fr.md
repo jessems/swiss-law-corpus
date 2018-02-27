@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/176428/fr"
+version: "2018-02-28"
+source: "https://www.lexfind.ch/tolv/176429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -26,94 +26,207 @@ vu l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat
 arrête :
 
 Chapitre I Conditions relatives aux immeubles
-Art. 1(12) Constructions
+Art. 1(36) Constructions
 1 Sont réputés immeubles, au sens de la loi, les bâtiments destinés essentiellement à l’habitation, composés de plusieurs
-logements, érigés selon les règles de l’art et conformes aux dispositions légales en vigueur.
-2 (13)
-
-3 En principe, les immeubles doivent comporter des logements avec des nombres différents de pièces. Les chambres
+logements, érigés selon les règles de l’art et conformes aux dispositions légales en vigueur. Par bâtiment, il faut entendre
+toute construction ayant son propre accès depuis l'extérieur et séparée des autres par un mur mitoyen porteur vertical
+allant du rez-de-chaussée au toit.
+2 En principe, les immeubles doivent comporter des logements avec des nombres différents de pièces. Les chambres
 individuelles ne sont agréées qu’au sens de l’article 26, lettre c, de la loi.
-4 Tous les logements doivent être dotés d’une cuisine ou d’un laboratoire.
+3 Tous les logements doivent être dotés d’une cuisine ou d’un laboratoire.
 
-5 Pour le calcul du nombre de pièces des logements, il est tenu compte de la surface nette, telle que définie à l’article 4 du
+4 Pour le calcul du nombre de pièces des logements, il est tenu compte de la surface nette, telle que définie à l'article 4 du
+
 présent règlement.
+5 La détermination du nombre de pièces d'un logement implique l'observation des critères fixés dans le tableau ci-dessous
+ainsi que l'assurance d'un usage confortable du logement, démontrée au moyen d'un plan meublé, pour le nombre
+d'occupants visé ci-après :
+Nombre de pièces du logement, cuisine comprise 1,5 2 2,5 3 3,5
+Surface nette minimum (m2)
+Nombre minimum de pièces habitables distinctes
+
+Nombre d'occupants moyen
+
+20 26 33 39 46
+
+1
+
+1
+
+1,5
+
+2
+
+2,5
+
+1
+
+1
+
+2
+
+2
+
+3
+
+Nombre de pièces du logement, cuisine comprise
+
+4
+
+4,5
+
+5
+
+5,5
+
+6
+
+Surface nette minimum (m2)
+
+49
+
+56
+
+59
+
+66
+
+69
+
+3
+
+3,5
+
+4
+
+4,5
+
+5
+
+3
+
+4
+
+4
+
+5
+
+5
+
+Nombre minimum de pièces habitables distinctes
+Nombre d'occupants moyen
+
+6 Pour les logements de plus de 6 pièces, la surface minimum de 69 m2 est augmentée de 10 m2 par pièce supplémentaire
+
+ou de 7 m2 par demi-pièce supplémentaire. Le nombre minimum de pièces habitables distinctes, ainsi que le nombre
+d'occupants moyen, augmentent de façon régulière.
+7 Les dispositions suivantes sont par ailleurs applicables :
+a) par pièces distinctes, il faut entendre les pièces pouvant être fermées l'une de l'autre par un dispositif fourni;
+b) la surface d'une demi-pièce est inférieure à 9 m2 mais au moins égale à 6 m2;
+
+c) s'agissant du plan meublé, le mobilier doit être adapté au type d'appartement considéré et comprendre le nombre
+de lits, de places assises pour le séjour et de places à table correspondant au nombre d'occupants visé dans le tableau
+ci-dessus. S'agissant des logements de 3 pièces et plus, ils doivent comporter au moins 1 pièce permettant d'accueillir
+un lit double, distincte de la cuisine et du laboratoire.
+Art. 2(36) Equipement
+1 Chaque bâtiment doit comprendre :
+
+a) soit au minimum une machine à laver le linge pour 20 logements ainsi que les installations de séchage nécessaires à
+son utilisation normale, soit un espace par logement prévu, alimentations et écoulements compris, pour installer des
+appareils et étendages privés;
+b) au moins un local fermé, dimensionné à 0,5 m2 par logement, et destiné, pour un usage quotidien, à accueillir
+
+notamment des poussettes.
+2 L’équipement des logements doit être adapté au type d’appartement considéré et comprendre :
+
+a) en matière d'équipement sanitaire, un nombre minimum d'appareils, ainsi que les dispositifs permettant un nombre
+
+minimum d'usages simultanés, conformes à ceux figurant dans le tableau ci-dessous :
+Type de logement
+
+Nombre min. d’appareils
+WC
+
+baignoire
+
+Nombre min. de locaux distincts
+
+douche
+
+3 pièces et moins
+
+1
+
+1
+
+1
+
+3,5 et 4 pièces
+
+1
+
+1
+
+–
+
+2
+
+4,5 et 5 pièces
+
+1
+
+1
+
+1
+
+2
+
+5,5 et 6 pièces
+
+2
+
+1
+
+1
+
+2
+
+6,5 pièces et plus
+
+2
+
+1
+
+1
+
+3
+
 Les dispositions suivantes sont par ailleurs applicables :
-a) toute chambre d’une surface inférieure à 9 m2 compte pour demi-pièce;
+1° chaque local doit comprendre un lavabo,
+2° la douche doit être prévue de plain-pied,
+3° il peut être prévu une douche à la place de la baignoire lorsque la cohérence avec la destination du logement est
+démontrée pour des programmes spécifiques, notamment pour des foyers d’étudiants, de personnes âgées ou en
+situation de handicap,
+4° pour autant que l'espace à disposition permette une réversibilité ultérieure aisée, il peut également être prévu
+une douche à la place de la baignoire dans les cas suivants :
+– pour les logements de 3 pièces et moins,
+– lorsqu'il s'agit d'un choix effectué par le futur occupant;
+b) en matière d'équipement des cuisines ou des laboratoires :
+1° un volume d’armoire respectant au minimum les exigences les plus basses en matière d'équipement de base
+selon le système fédéral d'évaluation de logements (SEL) en vigueur,
+2° un espace suffisant prévu, hotte, alimentations et écoulements compris, pour permettre l'installation d'une
+cuisinière, d'un réfrigérateur et d'un lave-vaisselle;
+c) en matière d'espaces de rangement, des surfaces de rangement fermées (armoire, réduit) minima, conformes aux
+équipements de base du système fédéral d'évaluation de logements (SEL) en vigueur pour le nombre de pièces du
+logement, cuisine déduite.
+Art. 2A(36) Dérogations
+1 Le département chargé du logement (ci-après : département) peut déroger aux articles 1 et 2 pour des immeubles
 
-b) les studios sont assimilés aux appartements de 2 pièces si leur surface est d’au moins 25 m2;
-c) l’espace communautaire compte pour 2 pièces lorsque sa surface est supérieure ou égale à celle visée à l’alinéa 6; il
-compte pour 1,5 pièce lorsque sa surface est inférieure;
-d) les surfaces annexes telles que jardins, balcons, loggias, terrasses, galeries ou mezzanines ne sont pas assimilées à
-des pièces.
+existants transformés ou rénovés.
+2 Le département peut déroger aux dispositions de l'article 2 pour des constructions nouvelles, dans les cas où la solution
+proposée apporte tant une qualité d'usage équivalente qu'une qualité spatiale supplémentaire ou innovante.
+3 Le département statue après consultation de la commission d'architecture.
 
-6 Les surfaces nettes des logements ne devraient pas être inférieures à celles figurant sur le tableau ci-dessous.
-Surface nette minimum des logements :(13)
-Nombre de pièces avec cuisine
-
-2 2,5/3 3,5/4 4,5/5 5,5/6
-
-Espaces individuels – chambres (m2 )
-
-12
-
-21
-
-30
-
-39
-
-Espaces communautaires
-
-25
-
-27
-
-28
-
-29
-
-37
-
-48
-
-58
-
-68
-
-(séjour – coin à manger – cuisine) (m2 )
-Surface nette totale minimum (m2)
-
-25
-
-Pour les logements de plus de 6 pièces, la surface minimum de 68 m2 est augmentée de 10 m2 par pièce supplémentaire et
-l’espace communautaire séjour-cuisine doit totaliser au moins 30 m2.
-
-7 La surface libre au sol des pièces doit être dans un rapport maximum largeur-longueur de 1 à 2,2, à l’exception de l’espace
-communautaire séjour-cuisine, dont la largeur en façade doit être d’au moins 3,5 mètres.
-8 Des dérogations ne peuvent être accordées que pour des immeubles existants transformés ou rénovés.
-9 Chaque bâtiment doit également comprendre :
-
-a) au minimum une machine à laver le linge pour 20 logements ainsi que les installations de séchage nécessaires à son
-utilisation normale;
-b) un local fermé pour poussettes;
-c) un local fermé pour bicyclettes de dimensions suffisantes, avec accès aisé sur l’extérieur;
-d) un local fermé réservé aux poubelles ou conteneurs;
-e) dans la mesure du possible, un emplacement pour motos et vélomoteurs dans le garage.
-
-Art. 2(12) Equipement
-L’équipement des logements doit être adapté au type d’appartement considéré et comprendre :
-a) équipement sanitaire :
-
-b) équipement des cuisines ou laboratoires :
-1° un volume d’armoire d’un m3 au minimum (non compris l’armoire à balais et l’emplacement de la poubelle),
-
-2° un espace suffisant doit être prévu pour permettre l’installation d’une cuisinière, d’un réfrigérateur et d’un lavevaisselle;
-c) espaces de rangements d’une surface minimum par habitant de 80 cm × 60 cm de profondeur intérieure et d’une
-hauteur de 200 cm.
-Art. 2A(27) Dérogations
-Le service compétent peut déroger aux dispositions des articles 1, alinéa 9, et 2 du présent règlement pour permettre
-d'abaisser le coût de construction des logements sociaux. Ces dérogations ne doivent pas affecter la sécurité et la salubrité
-des constructions ni les qualités minimales des logements fixées à l'article 25 de la loi.
 Art. 3(12) Entretien
 1 Les mesures nécessaires doivent être prises pour garantir le bon état général des immeubles et de leur équipement, ainsi
 que pour éviter, en particulier, toute dégradation anormale des constructions et assurer la sécurité du public.
@@ -125,29 +238,44 @@ appartements, doivent être préalablement soumis pour approbation au service co
 4 Le propriétaire doit constituer des réserves pour travaux d’entretien et les déposer en banque sur un compte spécial. Il
 
 doit pouvoir en tout temps justifier l’utilisation des réserves qui restent attachées à l’immeuble en cas de transfert de celui-ci.
-Art. 4(12) Définition des surfaces et du volume
-1 Par surface nette du logement, on entend l’addition des surfaces des pièces habitables du logement et de la cuisine ou du
-laboratoire, à l’exclusion des gaines techniques, dégagements, couloirs, réduits et locaux sanitaires, galeries ou mezzanines,
-loggias, balcons, terrasses, jardins. La surface nette se calcule entre les murs intérieurs. Pour les logements de plus de 2
-pièces, lorsque l’accès à une chambre se fait par une autre pièce, il est déduit la surface de passage théorique de 1 mètre de
-large. Pour les pièces dont le plafond suit la pente de la toiture, la surface nette est comptée en plein lorsque le vide d’étage
-est égal ou supérieur à 2,40 m et pour moitié lorsqu’il est situé entre 1,80 m et 2,40 m. Pour les logements comportant 2
-pièces au plus, la surface des halls et dégagements est prise en considération.(13)
-2 La surface moyenne nette par pièce s’obtient en divisant les surfaces nettes des logements d’un immeuble par le nombre
+Art. 4(36) Définitions des surfaces et du volume
+Surface nette
+
+1 Par surface nette du logement, il faut entendre l’addition des surfaces des pièces, d'au moins 9 m2, et des demi-pièces,
+d'au moins 6 m2, habitables du logement et de la cuisine, ainsi que du laboratoire.
+2 La surface nette se calcule entre les murs intérieurs. Elle est en principe prise en compte dans un rapport maximum
+
+largeur-longueur de 1 à 2,2. La surface des armoires et des aménagements des cuisines n'est pas déduite.
+3 Ne sont pas pris en compte les gaines techniques, halls, dégagements, couloirs, réduits et locaux sanitaires, loggias,
+balcons, terrasses, jardins, ni les trémies des escaliers des duplex.
+4 Pour les logements comportant 2 pièces au plus, la surface nette du logement comprend la surface des halls et
+
+dégagements. Pour les autres logements, lorsque l’accès à une chambre se fait par une autre pièce, il est en principe déduit
+la surface de passage théorique de 1 m de large.
+5 La surface moyenne nette par pièce s’obtient en divisant les surfaces nettes des logements d’un immeuble par le nombre
 total des pièces.
 
-3 La surface moyenne brute par pièce se calcule en divisant la surface totale des étages – mesurée au nu extérieur des
+Surface brute de plancher
 
-façades et à l’axe des mitoyens – par le nombre total de pièces. Le calcul fait abstraction des locaux commerciaux et
-s’effectue séparément pour les logements en attique ou en combles.
-4 Par surface locative du logement, on entend l’addition des surfaces des pièces habitables du logement et de la cuisine ou
+6 La surface moyenne brute de plancher par pièce se calcule en divisant la surface brute de plancher attribuée aux logements
+par le nombre total de pièces.
 
-du laboratoire, des dégagements, couloirs, réduits et locaux sanitaires; elle est comptée en plein lorsque le vide d’étage est
-égal ou supérieur à 2,40 m et pour moitié lorsqu’il est situé entre 1,80 m et 2,40 m. La surface des galeries, mezzanines,
-loggias, balcons, terrasses et jardins est prise en compte avec pondération adéquate.
-5 Par surface de vente, on entend la surface totale des locaux calculée selon le cahier de répartition établi par un géomètre
+Surface locative
+
+7 Par surface locative du logement, il faut entendre l’addition des surfaces des pièces et des demi-pièces habitables du
+
+logement et de la cuisine ou du laboratoire, des halls, dégagements, couloirs, réduits et locaux sanitaires. La surface des
+loggias, balcons, terrasses et jardins est prise en compte avec pondération adéquate; il en va de même, pour les pièces
+dont le plafond suit la pente de la toiture, de la surface lorsque le vide d’étage est inférieur à 1,80 m.
+Surface de vente
+
+8 Par surface de vente, on entend la surface totale des locaux calculée selon le cahier de répartition établi par un géomètre
+
 officiel (surface PPE).
-6 Le cube SIA moyen brut par pièce se calcule en divisant le cube total hors sol, auquel on ajoute le cube du premier soussol sous assiette, déduction faite des locaux commerciaux dessous ou pénétrant dans l’immeuble par le nombre total de
+
+Cube SIA
+
+9 Le cube SIA moyen brut par pièce se calcule en divisant le cube total hors sol, auquel on ajoute le cube du premier soussol sous assiette, déduction faite des locaux commerciaux dessous ou pénétrant dans l’immeuble, par le nombre total de
 pièces de l’immeuble.
 
 Chapitre II Conditions relatives aux locataires
@@ -230,7 +358,6 @@ Sur-occupation
 Sous-occupation, congé
 
 4 Lorsque la sous-occupation (non-respect du taux d’occupation) intervient en cours de bail, le bailleur est tenu, sur simple
-
 réquisition du service compétent, de résilier le bail; il en est de même lorsque le locataire n’habite pas ou plus le logement
 loué tout en y conservant son domicile légal; reste en outre réservée l’application d’une surtaxe accrue.(10)
 Changement de situation
@@ -261,6 +388,22 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 3,5
 
+4
+
+4,5
+
+21%
+
+23%
+
+23%
+
+29%
+
+19%
+
+19%
+
 21%
 
 23%
@@ -283,25 +426,9 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 3 pers.
 4 pers.
-
-4
-
-4,5
-
-23%
-
-29%
-
-21%
-
-23%
-
-19%
-
-19%
-
 5 pers.
 etc.
+
 Nombre de personnes occupant le logement Grandeur du logement en nombre de pièces
 5
 
@@ -367,10 +494,9 @@ tout changement dans la composition du groupe de personnes occupant le logement,
 3 En cours de bail, à défaut d'annonce de modification de situation par le locataire, le service compétent peut tenir compte
 des revenus pris en considération pour l'impôt des années précédentes.
 4 (31)
-
 Rente AVS, AI ou prestations complémentaires(20)
-5 Sur demande adressée au service compétent, auquel le locataire doit présenter tous les justificatifs requis, lorsqu'un
 
+5 Sur demande adressée au service compétent, auquel le locataire doit présenter tous les justificatifs requis, lorsqu'un
 locataire accueille dans son logement une personne au bénéfice d'une rente AVS, AI ou de prestations
 complémentaires(20), celles-ci peuvent alors être déduites du revenu (au sens de l'art. 31C de la loi).
 Art. 9A(15) Prise en compte de la fortune
@@ -393,8 +519,8 @@ Art. 10 Justificatifs
 1 Il appartient au locataire de justifier à première réquisition qu’il remplit les conditions lui permettant d’occuper un logement
 dans un immeuble soumis à la loi.
 2 En particulier, le locataire et toutes les personnes occupant le logement doivent remettre au service compétent avant la
-signature du bail une déclaration écrite :
 
+signature du bail une déclaration écrite :
 a) autorisant l’administration fiscale à communiquer en tout temps aux services compétents le montant de leur revenu
 et de leur fortune tels qu’ils ressortent du dossier fiscal;
 b) certifiant qu’ils ne sont titulaires d’aucun bail pour un logement situé dans le canton, autre que celui de leur domicile
@@ -481,6 +607,7 @@ règlement.
 
 Art. 20B(10) Montant de la subvention personnalisée
 1 (14)
+
 2 La subvention personnalisée n’est pas versée lorsque son montant annuel n’atteint pas 300 F par pièce.(29)
 Art. 20C(10) Décision
 Le service compétent vérifie les indications contenues dans le dossier du candidat-locataire et lui notifie sa décision
@@ -551,9 +678,11 @@ Tableau des taux d’effort pour l’allocation
 Nombre de personnes occupant le logement
 
 Grandeur du logement en nombre de pièces
-
 1,5
+
 1 pers.
+2 pers.
+3 pers.
 
 2
 
@@ -568,13 +697,7 @@ Grandeur du logement en nombre de pièces
 4,5
 
 24,7% 27,3% 29,9% 29,9%
-
-2 pers.
-
 24,7% 24,7% 27,3% 29,9% 29,9%
-
-3 pers.
-
 24,7% 24,7% 27,3% 29,9%
 
 4 pers.
@@ -668,12 +791,12 @@ réception du dossier complet.
 
 Art. 27 Attestation
 Sur demande, le service compétent établit une attestation indiquant le montant de l’allocation auquel le demandeur peut
-
 prétendre.
 Art. 28 Période d’application et versement
 1 La période d’application s’étend du 1er avril au 31 mars de l’année suivante.
 
 2 L’allocation prend effet le premier jour du mois suivant la décision et est versée mensuellement.(8)
+
 3 Lors de chaque nouvelle période, l’allocataire doit présenter une nouvelle demande au service compétent.
 
 4 Lorsqu’un locataire au bénéfice d’une allocation quitte son logement, l’allocation n’est due que pour la période où il a
@@ -751,7 +874,6 @@ Art. 34D(35) Taux d'effort pour les prêts à terme consentis aux coopérateurs
 1 L'acquisition des parts sociales représente une charge manifestement trop lourde au sens de l'article 39E de la loi, lorsque
 
 le taux d'effort effectif du groupe de personnes désirant occuper le logement est supérieur de plus de 30% aux taux d'effort
-
 fixés à l'article 30 de la loi, soit :
 a) pour une occupation d’une pièce de plus que le nombre de personnes
 
@@ -866,12 +988,12 @@ Art. 36 Procédure de demande d’homologation des logements(13)
 1 Le locataire d’un immeuble non soumis à la loi doit joindre à sa demande d’allocation :
 a) une copie du bail et de ses annexes;
 b) tous documents indiquant le montant du loyer actuel;
-
 c) un descriptif sommaire du logement, comportant notamment le nombre de pièces et la surface de celui-ci;
 d) tous les autres documents utiles, sur demande du service compétent.
 Visite du logement
 
 2 Le locataire doit laisser visiter le logement, sur simple demande du service compétent, qui effectue la visite.
+
 Art. 37(15) Décision d’homologation
 1 En cas d'homologation du logement, le service compétent procède à l'examen de la demande d'allocation, conformément
 à la section 4 du chapitre II.
@@ -943,11 +1065,11 @@ Il doit être stipulé dans la convention de cautionnement :
 a) que le créancier doit veiller à la sauvegarde des intérêts de l’Etat, caution simple, comme s’il s’agissait de ses
 propres intérêts;
 b) que le créancier s’engage à aviser l’Etat de tout retard dans le paiement par le débiteur des intérêts et de
-
 l’amortissement;
 c) qu’aucune modification aux conditions de la convention de prêt hypothécaire ne peut intervenir sans l’assentiment
 préalable de l’Etat et qu’en cas de transfert de propriété de l’immeuble hypothéqué, l’Etat et le créancier doivent
 préalablement donner leur accord, le tout à peine d’exigibilité du prêt;
+
 d) que l’Etat ne peut être recherché qu’après la réalisation du gage par le créancier et toutes poursuites exercées
 préalablement contre le débiteur même si le débiteur a été déclaré en faillite ou a obtenu un sursis concordataire;
 e) que l’Etat n’est tenu, dans la limite du montant total maximum, que des sommes effectivement dues en capital,
@@ -1019,7 +1141,6 @@ frais d’entretien prévues à l’article 3, alinéa 5;
 Baux
 
 b) la défense qui lui est faite de louer des appartements, studios, chambres individuelles et locaux à des conditions
-
 contraires à la loi, au présent règlement et aux décisions de l’autorité compétente ou à des personnes ne remplissant
 pas ou plus les conditions légales et réglementaires;
 c) (13)
@@ -1105,6 +1226,7 @@ conditions ou des dispositions légales et réglementaires.
 Art. 70 Nature
 L’accord de principe est strictement personnel et incessible.
 Art. 71 Examen intermédiaire
+
 L’Etat peut faire examiner par un ou plusieurs agents ou mandataires de son choix, pendant la durée de l’accord de principe,
 le développement des travaux de construction et d’équipement.
 Art. 72 Cautionnement des crédits de construction – Naissance
@@ -1184,7 +1306,6 @@ Art. 79 Octroi des prestations
 1 La subvention, l'exonération fiscale de l'impôt immobilier complémentaire et le taux d'imposition réduit prennent naissance
 dans les termes et délais fixés par la décision définitive du département.(25)
 2 Les prêts consentis par l’Etat sont versés au requérant contre remise de garanties hypothécaires.
-
 3 Le cautionnement de l’Etat devient effectif dès la signature de la convention de cautionnement.
 
 4 Les actes de prêts hypothécaires fournis ou cautionnés par l'Etat, y compris les conventions de cautionnement, doivent
@@ -1260,11 +1381,11 @@ c) le règlement concernant les comptes de chauffage et d’eau chaude, du 29 ma
 Art. 87 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er octobre 1992.
-
 Art. 88 Dispositions transitoires
 Le présent règlement est applicable aux immeubles admis au bénéfice de la loi du 28 juin 1974 ainsi que l’une des lois
 abrogées en application de l’article 33 de ladite loi, sous réserve des dispositions particulières fixées par le Conseil d’Etat pour
 chacun de ces immeubles.
+
 Art. 89(13) Dispositions transitoires de la modification du 20 décembre 2000 portant sur les conditions relatives
 aux locataires
 1 Pour les locataires bénéficiant le 31 mars 2001 d’une surtaxe réduite en application des dispositions des articles 13 et 20,
@@ -1323,6 +1444,16 @@ survivants et invalidité est, sur demande, possible jusqu'au 31 mars 2016 pour 
 appartement proposé par l'office du logement entre le 19 mai 2005 et le 1er avril 2013, et étant au bénéfice de prestations
 complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité ne couvrant pas l'intégralité de leur
 loyer lors de la conclusion du bail.
+Art. 92(36) Dispositions transitoires concernant les conditions relatives au logement
+Modifications du 21 février 2018
+
+1 Les articles 1, 2, 2A et 4 dans leur teneur issue de la modification du 21 février 2018 ne s’appliquent pas aux immeubles
+
+au bénéfice d’une autorisation de construire, ceux-ci restant régis par les anciennes dispositions réglementaires et par les
+dispositions particulières fixées par le Conseil d'Etat dans le cadre de ses décisions définitives portant sur chaque immeuble
+concerné.
+2 Restent réservées les transformations et rénovations de ces immeubles postérieures à l'entrée en vigueur de la
+modification du 21 février 2018, lesquelles sont régies par cette dernière.
 Annexes :
 Annexe
 1
@@ -3086,3 +3217,9 @@ a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
 02.03.2016
 
 01.04.2016
+
+36. n. : 92; n.t. : 1, 2, 2A, 4
+
+21.02.2018
+
+28.02.2018
