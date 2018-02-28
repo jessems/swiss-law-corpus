@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/132400/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/132403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ tiefungen
 2 Der Masterstudiengang Soziale Arbeit kann in den folgenden
 Vertiefungen durchgeführt werden:
 a.5 Soziale Probleme und Lebensführung: Theorien – Analysen – Interventionen,
-b. Professions- und Methodenentwicklung,
+b.6 Professionalität weiterentwickeln,
 c.5 Soziale Arbeit im Kontext Sozialpolitik, Recht und Ökonomie,
 d. Gesellschaftlicher Wandel und die Organisation Sozialer Arbeit.
 § 4. 1 Das Masterstudium kann als Vollzeit- und als Teilzeitstu- Vollzeit- und
@@ -43,7 +43,7 @@ dium angeboten werden.
 2 Die Regelstudiendauer beträgt drei Semester im Vollzeitstudium
 und vier bis acht Semester im Teilzeitstudium.
 
-1. 1. 16 - 91
+1. 4. 18 - 100
 
 1
 
@@ -119,16 +119,15 @@ den ist und insgesamt 90 Credits erreicht sind, und zwar:
 a. 30 Credits im Basisstudium,
 b.5 42 Credits im Vertiefungsstudium,
 c.5 18 Credits im Abschlussstudium.
-§ 14. Die Abschlussnote errechnet sich aus dem Durchschnitt Abschlussnote
-sämtlicher Modulnoten. Die Modulnoten werden einfach gewichtet.
-Eine Ausnahme bildet die Note des Moduls «Master-Thesis-Modul 2»,
-die für das Master-Gesamtprädikat dreifach gewichtet wird.
+§ 14.6 1 Die Abschlussnote setzt sich aus allen promotionsrelevan- Abschlussnote
+ten Modulnoten zusammen.
+2 Die Modulnoten werden nach Credits gewichtet.
 
 E. Schlussbestimmung
 § 15. Diese Studienordnung ersetzt die Studienordnung für den Aufhebung bisMasterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für herigen Rechts
 Angewandte Wissenschaften vom 8. August 2008.
 
-1. 1. 16 - 91
+1. 4. 18 - 100
 
 3
 
@@ -153,6 +152,8 @@ OS 69, 347; Begründung siehe ABl 2014-06-13. Vom Fachhochschulrat genehmigt am 
 seit 1. Februar 2016.
 5 Fassung gemäss B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft
 seit 1. Februar 2016.
+6 Fassung gemäss B vom 16. November 2017 (OS 73, 88; ABl 2017-12-22). In
+Kraft seit 1. März 2018.
 
 4
 
@@ -172,6 +173,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 16 - 91
+1. 4. 18 - 100
 
 5
