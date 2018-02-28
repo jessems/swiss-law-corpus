@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50858/rm"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/50870/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la regenza e da
 l'administraziun (OORA)
-dals 24-10-2006 (versiun dals 01-01-2018)
+dals 24-10-2006 (versiun dals 01-03-2018)
 
 sa basond sin l'art. 49 da la constituziun chantunala 1) e sin l'art. 24 da la lescha davart
 l'organisaziun da la regenza e da l'administraziun 2)
@@ -232,14 +232,17 @@ Conclus
 24-10-2006
 30-06-2015
 26-09-2017
+27-02-2018
 
 Entrada en vigur
 01-01-2007
 01-01-2016
 01-01-2018
+01-03-2018
 
 Element
 relasch
+Agiunta 1
 Agiunta 1
 Agiunta 1
 
@@ -247,10 +250,12 @@ Modificaziun
 emprima versiun
 midada dal cuntegn
 midada dal cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2015-021
 2017-035
+2018-004
 
 5
 
@@ -261,6 +266,7 @@ Element
 relasch
 Agiunta 1
 Agiunta 1
+Agiunta 1
 
 6
 
@@ -268,26 +274,30 @@ Conclus
 24-10-2006
 30-06-2015
 26-09-2017
+27-02-2018
 
 Entrada en vigur
 01-01-2007
 01-01-2016
 01-01-2018
+01-03-2018
 
 Modificaziun
 emprima versiun
+midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 
 Publicaziun en la CUL
 2015-021
 2017-035
+2018-004
 
 170.310-A1
 
 Agiunta 1: Champs d'incumbensa e structuraziun dals
 departaments (art. 10 ed 11)
-(versiun dals 01-01-2018)
+(versiun dals 01-03-2018)
 
 1.
 
@@ -305,7 +315,7 @@ b) agricultura
 – cussegliaziun da manaschis
 – meglieraziuns da structura e mesiraziuns
 – segirezza da victualias e sanadad d'animals
-– Plantahof (center da furmaziun e cussegliaziun agricula)
+– Plantahof
 c) industria, mastergn e lavur
 – surveglianza da l'industria, dal mastergn e da la lavur
 – provediment economic dal pajais
@@ -474,7 +484,6 @@ museums chantunals
 a) natira e cuntrada
 b) ecologia
 c) aua ed aua persa
-
 4
 
 170.310-A1
@@ -528,7 +537,7 @@ c) construcziun auta
 170.310-A1
 1.5.2. Aua ed energia
 a) utilisaziun da la forza idraulica
-b) utilisaziun d'energia e cussegliaziun davart l'energia 1)
+b) utilisaziun d'energia e cussegliaziun davart l'energia1)
 c) provediment d'energia
 
 1.5.3. Traffic
@@ -611,7 +620,7 @@ SOCIALS
 Il departament d'economia publica e fatgs socials è structurà sco suonda:
 a) secretariat dal departament
 b) inspecturat dal register funsil e register da commerzi
-c) center da furmaziun e cussegliaziun agricula Plantahof
+c) Plantahof
 d) uffizi d'agricultura e da geoinfurmaziun
 e) uffizi per la segirezza da victualias e per la sanadad d'animals
 f) uffizi per industria, mastergn e lavur
@@ -637,7 +646,6 @@ g) uffizi da sanadad
 h) procura publica
 i) autoritads per la protecziun d'uffants e da creschids
 Al departament da giustia, segirezza e sanadad èn attribuids:
-
 7
 
 170.310-A1
@@ -658,7 +666,7 @@ f) uffizi per la natira e l'ambient
 Al departament d'educaziun, cultura e protecziun da l'ambient èn attribuids:
 a) il center da furmaziun per la sanadad ed ils fatgs socials
 b) la scola auta da pedagogia
-c) la scola auta da tecnica ed economia
+c) la scola auta spezialisada dal Grischun
 
 2.4.
 
@@ -673,14 +681,18 @@ e) administraziun da taglia
 f) uffizi d'informatica
 g) uffizi da vischnancas
 h) controlla da finanzas
+Al departament da finanzas e vischnancas èn attribuids:
+a) la cassa da pensiun dal Grischun1
+b) la banca chantunala grischun2
+1
+2
 
 8
 
-170.310-A1
-Al departament da finanzas e vischnancas èn attribuids:
-a) la cassa da pensiun dal Grischun 1
-b) la banca chantunala grischun 2
+Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 180.100)
+Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 180.100)
 
+170.310-A1
 2.5.
 
 DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC
@@ -707,11 +719,5 @@ c) secretariat da la direcziun da la chanzlia
 d) secretariat dal cussegl grond
 A la chanzlia chantunala è attribuì:
 – il post da surveglianza da la protecziun da datas
-
-1
-2
-
-Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 180.100)
-Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 180.100)
 
 9

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50858/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/50870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. Januar 2018)
+Vom 24. Oktober 2006 (Stand 1. März 2018)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -37,7 +37,7 @@ abzufassen, in welcher sie nach der Beschlussfassung durch die Regierung ausgefe
 2
 Anträge und Berichte grösseren Umfanges oder grösserer Tragweite, insbesondere
 Entwürfe von Botschaften an den Grossen Rat und von Regierungsverordnungen,
-sind spätestens eine Woche vor der Sitzung je in einer Ausfertigung den Regierungs mitgliedern und der Kanzleidirektorin oder dem Kanzleidirektor zuzustellen.
+sind spätestens eine Woche vor der Sitzung je in einer Ausfertigung den Regierungsmitgliedern und der Kanzleidirektorin oder dem Kanzleidirektor zuzustellen.
 
 1)
 2)
@@ -133,7 +133,7 @@ Die Departementsvorsteherinnen oder Departementsvorsteher sind für den Aufgaben
 2
 Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen festlegen.
 3
-Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein anderes Mitglied der Regie rung.
+Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein anderes Mitglied der Regierung.
 Art. 13
 2. In den Ämtern
 1
@@ -205,14 +205,17 @@ Beschluss
 24.10.2006
 30.06.2015
 26.09.2017
+27.02.2018
 
 Inkrafttreten
 01.01.2007
 01.01.2016
 01.01.2018
+01.03.2018
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -220,10 +223,12 @@ Anhang 1
 Erstfassung
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2015-021
 2017-035
+2018-004
 
 5
 
@@ -234,6 +239,7 @@ Element
 Erlass
 Anhang 1
 Anhang 1
+Anhang 1
 
 6
 
@@ -241,26 +247,30 @@ Beschluss
 24.10.2006
 30.06.2015
 26.09.2017
+27.02.2018
 
 Inkrafttreten
 01.01.2007
 01.01.2016
 01.01.2018
+01.03.2018
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
 2015-021
 2017-035
+2018-004
 
 170.310-A1
 
 Anhang 1: Aufgabenbereiche und Gliederung der
 Departemente (Art. 10 und 11)
-(Stand 1. Januar 2018)
+(Stand 1. März 2018)
 
 1. Aufgabenbereiche der Departemente und der Standeskanzlei
 
@@ -275,7 +285,7 @@ b) Landwirtschaft
 – Betriebsberatung
 – Strukturverbesserungen und Vermessungen
 – Lebensmittelsicherheit und Tiergesundheit
-– Plantahof (Landw. Bildungs- und Beratungszentrum)
+– Plantahof
 c) Industrie, Gewerbe und Arbeit
 – Aufsicht über die Industrie, Gewerbe und Arbeit
 – Wirtschaftliche Landesversorgung
@@ -445,7 +455,6 @@ b)
 c)
 d)
 e)
-
 4
 
 Natur und Landschaft
@@ -583,7 +592,7 @@ SOZIALES
 Das Departement für Volkswirtschaft und Soziales gliedert sich wie folgt:
 a) Departementssekretariat
 b) Grundbuchinspektorat und Handelsregister
-c) Landwirtschaftliches Bildungs- und Beratungszentrum Plantahof
+c) Plantahof
 d) Amt für Landwirtschaft und Geoinformation
 e) Amt für Lebensmittelsicherheit und Tiergesundheit
 f) Amt für Industrie, Gewerbe und Arbeit
@@ -610,7 +619,6 @@ h) Staatsanwaltschaft
 i) Kindes- und Erwachsenenschutzbehörden
 Dem Departement für Justiz, Sicherheit und Gesundheit sind zugewiesen:
 a) Psychiatrische Dienste Graubünden
-
 7
 
 170.310-A1
@@ -631,7 +639,7 @@ f) Amt für Natur und Umwelt
 Dem Erziehungs-, Kultur- und Umweltschutzdepartement sind zugewiesen:
 a) Bildungszentrum Gesundheit und Soziales
 b) Pädagogische Hochschule
-c) Hochschule für Technik und Wirtschaft
+c) Fachhochschule Graubünden
 
 2.4.
 
@@ -647,16 +655,16 @@ f) Amt für Informatik
 g) Amt für Gemeinden
 h) Finanzkontrolle
 Dem Departement für Finanzen und Gemeinden sind zugewiesen:
-a) Pensionskasse Graubünden 1
+a) Pensionskasse Graubünden1
 b) Graubündner Kantonalbank2
 
 1
 2
 
-8
+Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
+Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
 
-Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
-Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
+8
 
 170.310-A1
 2.5.
