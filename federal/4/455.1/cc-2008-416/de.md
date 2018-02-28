@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2018-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20180206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20180206-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierschutzverordnung
 455.1
 
 (TSchV)
-vom 23. April 2008 (Stand am 6. Februar 2018)
+vom 23. April 2008 (Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Tierschutzgesetz vom 16. Dezember 20051 (TSchG)
@@ -37,9 +37,9 @@ Begriffe
 
 a.
 
-Haustiere: domestizierte Tiere der Pferde-, Rinder-, Schweine-, Schaf- und
-Ziegengattung, ausgenommen der exotischen Arten; domestizierte Yaks und
-Wasserbüffel; Lamas und Alpakas; Hauskaninchen, Haushunde und Hauskatzen; Haustauben sowie Hausgeflügel wie Haushühner, Truthühner,
+Haustiere: domestizierte Tiere der Equiden-4, Rinder-, Schweine-, Schafund Ziegengattung, ausgenommen der exotischen Arten; domestizierte Yaks
+und Wasserbüffel; Lamas und Alpakas; Hauskaninchen, Haushunde und
+Hauskatzen; Haustauben sowie Hausgeflügel wie Haushühner, Truthühner,
 Perlhühner, Hausgänse und Hausenten;
 
 b.
@@ -62,8 +62,6 @@ c.
 
 Versuchstiere: Tiere, die in Tierversuchen eingesetzt werden oder zur Verwendung in Tierversuchen vorgesehen sind.
 
-3 Im Sinne dieser Verordnung gelten als:
-
 AS 2008 2985
 1
 SR 455
@@ -72,12 +70,17 @@ SR 814.91
 3
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
+4
+Ausdruck gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 
 1
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
+
+3 Im Sinne dieser Verordnung gelten als:
 
 a.
 
@@ -143,41 +146,28 @@ belastete Linie oder belasteter Stamm: Zuchtlinien oder Stämme, die belastete M
 
 m. Versuchstierhaltung: Tierhaltung, die Versuchstiere hält, züchtet oder mit
 ihnen handelt;
+n.
 
 2
 
-n.
-
 Schlachten: Töten von Tieren zum Zwecke der Lebensmittelgewinnung;
-
-o.
-
-Nutzung:
-1. von Pferden: die Arbeit unter dem Sattel, an der Hand oder im Geschirr
-sowie die Bewegung durch die Führmaschine,
 
 Tierschutzverordnung
 
-2.
-3.
+o.
 
 455.1
 
-von Hunden: der Einsatz zu einem anderen Zweck als die Begleitung
+Nutzung:
+1. von Equiden: die Arbeit unter dem Sattel, an der Hand oder im Geschirr
+sowie die Bewegung durch die Führmaschine,
+2. von Hunden: der Einsatz zu einem anderen Zweck als die Begleitung
 von Personen,
-von anderen Tieren: der gewerbsmässige Einsatz eines Produkts oder
+3. von anderen Tieren: der gewerbsmässige Einsatz eines Produkts oder
 einer Verhaltenseigenschaft des Tieres;
 
-p.
-
-Pferde: die domestizierten Tiere der Pferdegattung, das heisst Pferde, Ponys,
-Esel, Maultiere, Maulesel;
-
-q.
-
-Jungpferde: abgesetzte Fohlen bis zum Beginn der regelmässigen Nutzung,
-aber längstens bis zum Alter von 30 Monaten;
-
+p.5 Equiden: die domestizierten Tiere der Pferdegattung, das heisst Pferde, Ponys, Esel, Maultiere und Maulesel;
+q.6 …
 r.
 
 Rinder: domestizierte Tiere der Rindergattung einschliesslich Yaks und
@@ -187,12 +177,18 @@ s.
 
 Tierheim: Tierhaltung, in der Tiere in Pension genommen werden oder Verzichttiere und herrenlose Tiere betreut werden;
 
-t.4
+t.7
 
-Informationssystem E-Tierversuche: Informationssystem nach der Verordnung vom 1. September 20105 über das elektronische Informationssystem
+Informationssystem E-Tierversuche: Informationssystem nach der Verordnung vom 1. September 20108 über das elektronische Informationssystem
 zur Verwaltung der Tierversuche;
 
-u.6 BLV: Bundesamt für Lebensmittelsicherheit und Veterinärwesen.
+u.9 BLV: Bundesamt für Lebensmittelsicherheit und Veterinärwesen;
+v.10 gentechnisch veränderte Tiere: Tiere, deren genetisches Material in den
+Keimzellen durch gentechnische Verfahren nach Anhang 1 der Einschliessungsverordnung vom 9. Mai 201211 so verändert worden ist, wie dies unter
+natürlichen Bedingungen durch Kreuzen oder natürliche Rekombination
+nicht vorkommt;
+w.12 Panzerkrebse: Krebstiere der Unterordnung Pleocyemata, ausgenommen der
+Teilordnungen Stenopodidea und Caridea.
 4 Die
 
 Begriffe Sömmerungsgebiet, Berggebiet und Standardarbeitskraft sind im
@@ -204,42 +200,46 @@ oder Gebäude, die eine Nutzungsänderung erfahren haben, sowie
 Anbauten, die neu gebaut oder erweitert werden, gelten in dieser Verordnung als neu
 eingerichtet.
 
-2. Kapitel: Tierhaltung und Umgang mit Tieren
-1. Abschnitt: Allgemeine Bestimmungen7
-Art. 3
-
-Grundsätze8
-
-1 Tiere sind so zu halten und mit ihnen ist so umzugehen, dass ihre Körperfunktio-
-
-nen und ihr Verhalten nicht gestört werden und ihre Anpassungsfähigkeit nicht
-überfordert wird.9
-
-4
 5
 6
 7
 8
 9
+10
+11
+12
 
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 573).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 SR 455.61
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+SR 814.912
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 
 3
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
+2. Kapitel: Tierhaltung und Umgang mit Tieren
+1. Abschnitt: Allgemeine Bestimmungen13
+Art. 3
+
+Grundsätze14
+
+1 Tiere sind so zu halten und mit ihnen ist so umzugehen, dass ihre Körperfunktio-
+
+nen und ihr Verhalten nicht gestört werden und ihre Anpassungsfähigkeit nicht
+überfordert wird.15
 2 Unterkünfte und Gehege müssen mit geeigneten Futter-, Tränke-, Kot- und Harn-
 
 plätzen, Ruhe- und Rückzugsorten mit Deckung, Beschäftigungsmöglichkeiten,
@@ -284,6 +284,24 @@ Pflege
 der Einrichtungen so oft wie nötig überprüfen. Sie oder er muss Mängel an den
 Einrichtungen, die das Befinden der Tiere beeinträchtigen, unverzüglich beheben
 oder geeignete Massnahmen zum Schutz der Tiere treffen.
+
+13
+14
+15
+
+4
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
+455.1
+
 2 Die Pflege soll Krankheiten und Verletzungen vorbeugen. Die Tierhalterin oder
 
 der Tierhalter ist dafür verantwortlich, dass kranke oder verletzte Tiere unverzüglich
@@ -297,14 +315,7 @@ werden.
 4 Hufe, Klauen, Nägel und Krallen sind soweit nötig regelmässig und fachgerecht zu
 
 pflegen und zu beschneiden. Hufe sind soweit nötig fachgerecht zu beschlagen.
-
-4
-
-Tierschutzverordnung
-
 Art. 6
-
-455.1
 
 Schutz vor Witterung
 
@@ -359,6 +370,12 @@ a.
 
 dem Verhalten der einzelnen Arten und der Gruppe Rechnung tragen;
 
+5
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 b.
 
 soweit nötig für Ausweich- und Rückzugsmöglichkeiten sorgen; und
@@ -380,11 +397,6 @@ und Gehege müssen den Mindestanforderungen nach den Anhängen 1–3 entsprechen
 an Haltungssystemen Instandhaltungsmassnahmen vorgenommen, die
 über den Ersatz einzelner Elemente der Stalleinrichtung hinausgehen, so ist zu
 prüfen, ob sich der Raum so aufteilen lässt, dass für Standplätze, Liegeboxen, Liegebereiche, Laufgänge, Fressplätze und Fressplatzbereiche die in Anhang 1 genannten Mindestanforderungen für neu eingerichtete Ställe eingehalten werden.
-5
-
-455.1
-
-Natur- und Heimatschutz
 
 3 Die kantonale Fachstelle kann in den in Absatz 2 genannten Fällen Abweichungen
 
@@ -405,19 +417,33 @@ Lärm
 2 Lärm gilt als übermässig, wenn er beim Tier Flucht-, Meide-, Aggressionsverhal-
 
 ten oder Erstarren hervorruft und sich das Tier der Lärmquelle nicht entziehen
-kann.10
+kann.16
 Art. 13
 
 Soziallebende Arten
 
 Tieren soziallebender Arten sind angemessene Sozialkontakte mit Artgenossen zu
 ermöglichen.
-Art. 1411
+Art. 1417
 
 Abweichungen von Vorschriften
 
 Abweichungen von Vorschriften zur Tierhaltung und zum Umgang mit Tieren sind
 zulässig, soweit sie aus medizinischen Gründen erforderlich sind oder um die Einhaltung seuchenpolizeilicher Vorschriften sicherzustellen.
+
+16
+17
+
+6
+
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4245).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
+455.1
 
 2. Abschnitt:
 Ausnahmen von der Pflicht zur Schmerzausschaltung nach
@@ -433,23 +459,10 @@ Personen dürfen folgende Eingriffe ohne Schmerzausschaltung
 vornehmen:
 a.
 
-10
-11
-
-6
-
 das Kürzen des Schwanzes bei Lämmern bis zum Alter von sieben Tagen;
 der Schwanzstummel muss After und Zucht bedecken;
-Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
-(AS 2015 4245).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
 
 b.
-
-455.1
 
 das Absetzen der Afterkrallen an den Hinterläufen bei Welpen bis zum Alter
 von vier Tagen;
@@ -504,6 +517,12 @@ d.
 das Veranstalten von Kämpfen zwischen oder mit Tieren, bei denen Tiere
 gequält oder getötet werden;
 
+7
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 e.
 
 das Verwenden von Tieren zur Schaustellung, zur Werbung, zu Filmaufnahmen oder zu ähnlichen Zwecken, wenn damit für das Tier offensichtlich
@@ -519,20 +538,9 @@ g.
 das Verabreichen von Stoffen und Erzeugnissen zum Zweck der Leistungsbeeinflussung oder der Änderung der äusseren Erscheinung, wenn dadurch
 die Gesundheit oder das Wohlergehen der Tiere beeinträchtigt werden;
 
-h.12 das Teilnehmen an Wettbewerben und sportlichen Anlässen mit Tieren, bei
+h.18 das Teilnehmen an Wettbewerben und sportlichen Anlässen mit Tieren, bei
 denen Stoffe oder Erzeugnisse eingesetzt werden, die nach den für die
 Sportverbände massgebenden Listen oder nach der vom BLV in einer Verordnung festgelegten Liste verboten sind;
-12
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-7
-
-455.1
-
-Natur- und Heimatschutz
-
 i.
 
 das Vornehmen oder Unterlassen von Handlungen am Tier im Hinblick auf
@@ -552,7 +560,7 @@ l.
 die vorübergehende Ausfuhr von Tieren zur Vornahme von verbotenen
 Handlungen und ihre Wiedereinfuhr;
 
-m.13 das Verwenden von Zaunsystemen, die über ein Empfängergerät am Körper
+m.19 das Verwenden von Zaunsystemen, die über ein Empfängergerät am Körper
 des Tieres elektrisierend wirken.
 3 Die kantonale Behörde kann die Veranstalterinnen und Veranstalter von Wett-
 
@@ -565,6 +573,12 @@ Art. 17
 Verbotene Handlungen bei Rindern
 
 Bei Rindern sind zudem verboten:
+
+18
+19
+
+8
+
 a.
 
 das Coupieren des Schwanzes;
@@ -582,52 +596,78 @@ d.
 das Beeinflussen der Hornstellung durch Gewichte, die einen Zug auf die
 Hörner ausüben;
 
-e.
-
-invasive Eingriffe an der Zunge, am Zungenbändchen oder am Flotzmaul
-zur Verhinderung von Verhaltensabweichungen, wie gegenseitiges Besaugen oder Zungenrollen;
-
-f.14 das Kennzeichnen mit Heiss- und Kaltbrand;
-g.15 das Verabreichen von Stoffen und Erzeugnissen, die das natürliche Temperament und das Verhalten des Tieres ändern;
-h.16 mechanische, physikalische oder elektrische Eingriffe am Euter und lange
-Zwischenmelkzeiten, welche die natürliche Form des Euters verändern oder
-zu einem unnatürlichen Füllungszustand führen;
-
-13
-14
-15
-16
-
-8
-
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 
 Tierschutzverordnung
 
 455.1
 
-i.17 das Einsetzen von Fremdkörpern zu Präsentationszwecken;
-j.18 das enge Einbinden der Sprunggelenke und der Entzug von Gewebeflüssigkeit im Bereich der Sprunggelenke zu Präsentationszwecken;
-k.19 das Verabreichen von Stoffen und Erzeugnissen in den Pansen mittels Sonde
+e.20 invasive Eingriffe an der Zunge, am Zungenbändchen, an der Nasenscheidewand oder am Flotzmaul zur Verhinderung von Verhaltensabweichungen
+wie gegenseitigem Besaugen oder Zungenrollen;
+f.21 das Kennzeichnen mit Heiss- und Kaltbrand;
+g.22 das Verabreichen von Stoffen und Erzeugnissen, die das natürliche Temperament und das Verhalten des Tieres ändern;
+h.23 mechanische, physikalische oder elektrische Eingriffe am Euter und lange
+Zwischenmelkzeiten, welche die natürliche Form des Euters verändern oder
+zu einem unnatürlichen Füllungszustand führen;
+i.24 das Einsetzen von Fremdkörpern zu Präsentationszwecken;
+j.25 das enge Einbinden der Sprunggelenke und der Entzug von Gewebeflüssigkeit im Bereich der Sprunggelenke zu Präsentationszwecken;
+k.26 das Verabreichen von Stoffen und Erzeugnissen in den Pansen mittels Sonde
 zu Präsentationszwecken;
-l.20 das Anbinden von Stieren am Nasenring;
-m.21 Eingriffe am Penis von Such-Stieren;
-n.22 das Enthornen von Wasserbüffeln und Yaks.
+kbis.27 das Anwenden von elektrisierenden Geräten, um das Tier vorübergehend
+ruhigzustellen;
+l.28 das Anbinden von Stieren am Nasenring;
+m.29 Eingriffe am Penis von Such-Stieren;
+n.30 das Enthornen von Wasserbüffeln und Yaks.
 Art. 18
 
 Verbotene Handlungen bei Schweinen
 
 Bei Schweinen sind zudem verboten:
 a.
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
 
 das Coupieren des Schwanzes;
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+9
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 b.
 
@@ -655,14 +695,6 @@ Art. 20
 Verbotene Handlungen beim Hausgeflügel
 
 Beim Hausgeflügel sind zudem verboten:
-
-17
-18
-19
-20
-21
-22
-
 a.
 
 das Coupieren der Schnäbel;
@@ -680,25 +712,6 @@ d.
 
 das Entziehen von Wasser zum Herbeiführen der Mauser;
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-9
-
-455.1
-
-Natur- und Heimatschutz
-
 e.
 
 das Stopfen;
@@ -709,9 +722,9 @@ das Rupfen am lebenden Tier.
 
 Art. 21
 
-Verbotene Handlungen bei Pferden
+Verbotene Handlungen bei Equiden
 
-Bei Pferden sind zudem verboten:
+Bei Equiden sind zudem verboten:
 a.
 
 das Coupieren der Schwanzrübe;
@@ -727,7 +740,7 @@ das Antreiben oder Bestrafen mit elektrisierenden Geräten, wie stromführenden 
 
 d.
 
-der sportliche Einsatz von Pferden mit durchtrennten oder unempfindlich
+der sportliche Einsatz von Equiden mit durchtrennten oder unempfindlich
 gemachten Beinnerven, mit überempfindlich gemachter Haut an den Gliedmassen oder mit an den Gliedmassen angebrachten schmerzverursachenden
 Hilfsmitteln;
 
@@ -739,11 +752,25 @@ f.
 
 das Anbinden der Zunge;
 
-g.23 das Barren;
-h.24 Methoden, mit denen eine Überdehnung des Pferdehalses oder -rückens bewirkt wird (Rollkur).
+g.31 das Barren;
+
+31
+
+10
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
+455.1
+
+h.32 Methoden, mit denen eine Überdehnung des Equidenhalses oder -rückens
+bewirkt wird (Rollkur).
 Art. 22
 
-Verbotene Handlungen bei Hunden
+Verbotene Handlungen bei Hunden und Meldepflicht
+bei Ausnahmen vom Verbot des Coupierens33
 
 1 Bei Hunden sind zudem verboten:
 
@@ -755,34 +782,11 @@ b.
 
 die Einfuhr von Hunden mit coupierten Ohren oder Ruten;
 
-bbis.25 die Ein- und Durchfuhr von Welpen, die weniger als 56 Tage alt sind, ohne
+bbis.34 die Ein- und Durchfuhr von Welpen, die weniger als 56 Tage alt sind, ohne
 Begleitung durch ihre Mutter oder eine Amme;
-c.26 das Zerstören der Stimmorgane;
-d.27 das Verwenden lebender Tiere, um Hunde auszubilden oder zu prüfen, ausser für die Ausbildung und Prüfung von Jagdhunden nach Artikel 75 Absatz 1 sowie für die Ausbildung von Herdenschutz- und Treibhunden;
-23
-24
-25
-26
-27
-
-10
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Anhang 6 Ziff. II 1 der V vom 28. Nov. 2014 über die Ein-, Durch- und
-Ausfuhr von Heimtieren, in Kraft seit 29. Dez. 2014 (AS 2014 4521).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
+c.35 das Zerstören der Stimmorgane;
+d.36 das Verwenden lebender Tiere, um Hunde auszubilden oder zu prüfen, ausser für die Ausbildung und Prüfung von Jagdhunden nach Artikel 75 Absatz 1 sowie für die Ausbildung von Herdenschutz- und Treibhunden;
 e.
-
-455.1
 
 das Anpreisen, Verkaufen, Verschenken oder Ausstellen von Hunden mit
 coupierten Ohren oder Ruten, sofern diese den Eingriff unter Verletzung der
@@ -794,6 +798,53 @@ Haltern für Ferien oder andere Kurzaufenthalte vorübergehend in die Schweiz
 verbracht sowie als Übersiedlungsgut eingeführt werden. Solche Hunde dürfen in
 der Schweiz nicht angepriesen, verkauft, verschenkt oder an Ausstellungen gezeigt
 werden.
+3 Die
+
+Hundehalterinnen und Hundehalter müssen der kantonalen Fachstelle die
+folgenden Merkmale von Hunden melden:
+
+32
+33
+34
+35
+36
+37
+
+a.
+
+coupierte Ohren oder Ruten bei Hunden, die als Übersiedlungsgut eingeführt
+wurden;
+
+b.
+
+aus medizinischen Gründen coupierte Ohren oder Ruten;
+
+c.
+
+von Geburt an verkürzte Ruten.37
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Eingefügt durch Anhang 6 Ziff. II 1 der V vom 28. Nov. 2014 über die Ein-, Durch- und
+Ausfuhr von Heimtieren, in Kraft seit 29. Dez. 2014 (AS 2014 4521).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+11
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+4 Die kantonale Fachstelle erfasst die Merkmale in der Datenbank nach Artikel 30
+
+Absatz 2 des Tierseuchengesetzes vom 1. Juli 196638 (TSG).39
 Art. 23
 
 Verbotene Handlungen bei Fischen und Panzerkrebsen
@@ -818,18 +869,29 @@ der Lebendtransport von Fischen auf Eis oder in Eiswasser;
 
 e.
 
-das Einsetzen von Hilfsmitteln, die die Weichteile von Panzerkrebsen verletzen.
+das Einsetzen von Hilfsmitteln, die die Weichteile von Panzerkrebsen verletzen;
 
+f.40 der Lebendtransport von Panzerkrebsen direkt auf Eis oder in Eiswasser;
+g.41 die Haltung von aquatischen Panzerkrebsen ausserhalb des Wassers.
 2 Die Ausnahmen vom Verbot der Verwendung lebender Köderfische, der Verwen-
 
 dung von Angeln mit Widerhaken und des Lebendtransports von Fischen auf Eis
 oder in Eiswasser sind in den Artikeln 3 und 5b der Verordnung vom 24. November
-199328 zum Bundesgesetz über die Fischerei geregelt.
+199342 zum Bundesgesetz über die Fischerei geregelt.
 Art. 24
 
 Weitere verbotene Handlungen
 
 Verboten sind zudem:
+
+38
+39
+40
+41
+42
+
+12
+
 a.
 
 das Amputieren der Krallen von Hauskatzen und anderen Katzenartigen (Felidae);
@@ -847,20 +909,22 @@ d.
 
 die Verwendung von Sandhülsen als Überzug von Sitzstangen für Vögel;
 
-e.29 bei Laufvögeln das Coupieren des Schnabels und das Anbringen von Hilfsmitteln, die das Schliessen des Schnabels verhindern, sowie die Federgewinnung von lebenden Laufvögeln.
-
-28
-29
-
+SR 916.40
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 SR 923.01
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
 
-11
+Tierschutzverordnung
 
 455.1
 
-Natur- und Heimatschutz
+e.43 bei Laufvögeln das Coupieren des Schnabels und das Anbringen von Hilfsmitteln, die das Schliessen des Schnabels verhindern, sowie die Federgewinnung von lebenden Laufvögeln;
+f.44 das Einrichten und Betreiben von für das Publikum zugänglichen Gehegen
+mit Kaninchen, Kleinnagern und Küken an Veranstaltungen.
 
 4. Abschnitt: Züchten von Tieren
 Art. 25
@@ -869,7 +933,7 @@ Grundsätze
 
 1 Das Züchten ist darauf auszurichten, gesunde Tiere zu erhalten, die frei von Eigen-
 
-schaften und Merkmalen sind, mit denen ihre Würde missachtet wird.30
+schaften und Merkmalen sind, mit denen ihre Würde missachtet wird.45
 2 Zuchtziele, die eingeschränkte Organ- und Sinnesfunktionen und Abweichungen
 
 vom arttypischen Verhalten zur Folge haben, sind nur dann zulässig, wenn sie ohne
@@ -878,7 +942,7 @@ am Tier und ohne regelmässige medizinische Pflegemassnahmen kompensiert
 werden können.
 3 Verboten sind:
 
-a.31 das Züchten von Tieren, bei denen damit gerechnet werden muss, dass erblich bedingt Körperteile oder Organe für den arttypischen Gebrauch fehlen
+a.46 das Züchten von Tieren, bei denen damit gerechnet werden muss, dass erblich bedingt Körperteile oder Organe für den arttypischen Gebrauch fehlen
 oder umgestaltet sind und dem Tier hierdurch Schmerzen, Leiden oder
 Schäden entstehen;
 b.
@@ -896,45 +960,45 @@ Reproduktionsmethoden
 1 Reproduktionsmethoden dürfen nicht dazu angewandt werden, um einen Mangel
 
 im natürlichen Fortpflanzungsverhalten einer Population zu überbrücken.
-2 Absatz 1 gilt nicht für die Besatz- und die Speisefischzucht.32
+2 Absatz 1 gilt nicht für die Besatz- und die Speisefischzucht.47
 
-Art. 27
+43
+44
+45
+46
+47
 
-Anwendung künstlicher Reproduktionsmethoden
-
-1 Wer
-
-künstliche Reproduktionsmethoden anwendet, muss über ein Diplom als
-Tierärztin oder Tierarzt oder über den Fähigkeitsausweis des BLV33 nach Artikel 51
-Absatz 1 Buchstabe c der Tierseuchenverordnung vom 27. Juni 199534 (TSV) als
-Besamungstechnikerin oder Besamungstechniker verfügen.
-
-2 Wer
-
-ausschliesslich im eigenen Bestand besamt, muss über einen Fähigkeitsausweis als Eigenbestandsbesamer nach Artikel 51 Absatz 1 Buchstabe a TSV
-verfügen.
-
-30
-31
-32
-33
-34
-
-12
-
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 Die Berichtigung vom 23. Sept. 2014 betrifft nur den französischen Text (AS 2014 3039).
 Die Berichtigung vom 9. April 2015 betrifft nur den italienischen Text (AS 2015 1023).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709). Die Änd. wurde im ganzen Text vorgenommen.
-SR 916.401
 
-Tierschutzverordnung
+13
 
 455.1
+Art. 27
+
+Schutz von Natur, Landschaft und Tieren
+
+Anwendung künstlicher Reproduktionsmethoden
+
+1 Wer
+
+künstliche Reproduktionsmethoden anwendet, muss über ein Diplom als
+Tierärztin oder Tierarzt oder über den Fähigkeitsausweis des BLV48 nach Artikel 51
+Absatz 1 Buchstabe c der Tierseuchenverordnung vom 27. Juni 199549 (TSV) als
+Besamungstechnikerin oder Besamungstechniker verfügen.
+
+2 Wer
+
+ausschliesslich im eigenen Bestand besamt, muss über einen Fähigkeitsausweis als Eigenbestandsbesamer nach Artikel 51 Absatz 1 Buchstabe a TSV
+verfügen.
 
 3 In der Speise- und Besatzfischzucht müssen Personen, die künstliche Reproduk-
 
@@ -969,6 +1033,11 @@ Bestandeskontrolle führen.
 
 2 Es sind anzugeben:
 
+48
+49
+
+14
+
 a.
 
 für Hunde, Katzen und Grosspapageien: Name, Identifikation und Geburtsoder Schlüpfdatum sämtlicher Zuchttiere und Nachkommen; Abgänge soweit bekannt mit Ursache;
@@ -978,6 +1047,92 @@ b.
 für die übrigen Tierarten: Anzahl und Herkunft der Zuchttiere, Geburts- oder
 Schlüpfdatum und, soweit bekannt, Anzahl der Jungtiere; Abgänge soweit
 bekannt mit Ursache.
+
+Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709). Die Änd. wurde im ganzen Text vorgenommen.
+SR 916.401
+
+Tierschutzverordnung
+
+455.1
+
+5. Abschnitt:50 Umgang mit Tieren an Veranstaltungen
+Art. 30a
+
+Pflichten der beteiligten Personen
+
+1 Veranstaltungen müssen so geplant und durchgeführt werden, dass die betroffenen
+
+Tiere keinen Risiken ausgesetzt werden, die über die in der Natur der Veranstaltung
+liegenden Risiken hinausgehen, und dass Schmerzen, Leiden, Schäden oder eine
+Überanstrengung vermieden werden.
+2 Die Veranstalterin muss insbesondere dafür sorgen, dass:
+
+a.
+
+eine aktuelle Liste vorhanden ist, in der für jede teilnehmende Person die
+Adresse, die mitgeführten Tierarten sowie Anzahl und, wenn vorhanden,
+Identifikation der Tiere festgehalten sind;
+
+b.
+
+der Ablauf der Veranstaltung den Tieren angemessene Ruhe- und Erholungsphasen ermöglicht; und
+
+c.
+
+mit der Situation überforderte Tiere geeignet untergebracht und entsprechend versorgt werden.
+
+3 Werden die Tiere von der Veranstalterin betreut, so muss sie eine ausreichend
+
+grosse Anzahl von geeigneten Betreuungspersonen und eine für die Betreuung der
+Tiere verantwortliche Person bezeichnen. Diese muss fachkundig und während der
+Dauer der Veranstaltung jederzeit erreichbar sein.
+4 Die teilnehmenden Personen müssen insbesondere dafür sorgen, dass:
+
+a.
+
+nur gesunde Tiere an der Veranstaltung teilnehmen und deren Wohlergehen
+sichergestellt ist;
+
+b.
+
+keine Tiere an der Veranstaltung teilnehmen, die aufgrund unzulässiger
+Zuchtziele (Art. 25 Abs. 2) gezüchtet wurden; und
+
+c.
+
+Jungtiere, die noch gesäugt werden, nur gemeinsam mit dem Muttertier ausgestellt werden.
+
+5 Erfährt die Veranstalterin, dass Teilnehmende den Pflichten nach Absatz 4 nicht
+
+nachkommen, so muss sie die erforderlichen Massnahmen ergreifen.
+6 Die Liste nach Absatz 2 Buchstabe a ist der zuständigen Behörde auf Verlangen
+
+vorzuweisen.
+Art. 30b
+
+Unterschreitung der Mindestabmessungen für kurze Zeit
+
+1 An Veranstaltungen können Tiere für die Dauer von höchstens vier Tagen in
+
+Unterkünften und Gehegen gehalten werden, die geringfügig von den Mindestabmessungen nach den Anhängen 1 und 2 abweichen. Werden die Tiere täglich ausreichend bewegt oder trainiert, so können sie für die Dauer von höchstens acht Tagen
+in solchen Unterkünften und Gehegen gehalten werden.
+
+50
+
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+15
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+2 Die Anforderungen an die Einrichtung und die Beleuchtung der Unterkünfte und
+
+Gehege müssen dabei jedoch eingehalten werden und das Klima muss den Tieren
+angepasst sein.
 
 3. Kapitel: Haustiere
 1. Abschnitt: Allgemeine Bestimmungen
@@ -997,25 +1152,20 @@ Absatz 1 befreit. Sie müssen die Anforderungen nach Absatz 4 erfüllen.
 
 die Person, welche Tiere auf einem Sömmerungsbetrieb betreut, über
 keine Ausbildung nach Absatz 1, so ist die Bewirtschafterin oder der Bewirtschafter
-13
-
-455.1
-
-Natur- und Heimatschutz
-
 des Sömmerungsbetriebes dafür verantwortlich, dass das Betreuungspersonal von
 einer Person beaufsichtigt wird, die über eine Ausbildung nach Absatz 1 verfügt.
+
 4 In kleineren Tierhaltungen mit höchstens zehn Grossvieheinheiten muss die für die
 
 Haltung und Betreuung verantwortliche Person einen Sachkundenachweis nach
-Artikel 198 erbringen für die Haltung von:35
+Artikel 198 erbringen für die Haltung von:51
 a.
 
 mehr als drei Schweinen oder mehr als zehn Schafen oder zehn Ziegen, wobei vom Muttertier abhängige Jungtiere nicht mitzuzählen sind;
 
 b.
 
-mehr als fünf Pferden, wobei Saugfohlen nicht mitzuzählen sind;
+mehr als fünf Equiden, wobei Saugfohlen nicht mitzuzählen sind;
 
 c.
 
@@ -1029,7 +1179,7 @@ e.
 
 Hausgeflügel, wenn mehr als 150 Legehennen gehalten oder 200 Junghennen bzw. 500 Mastpoulets pro Jahr produziert werden.
 
-5 Wer mehr als elf Pferde gewerbsmässig hält, muss eine Ausbildung nach Arti-
+5 Wer mehr als elf Equiden gewerbsmässig hält, muss eine Ausbildung nach Arti-
 
 kel 197 nachweisen.
 Art. 32
@@ -1043,6 +1193,17 @@ Lebenswochen des betreffenden Tieres und nur im eigenen Bestand durchführen.
 2 Die Tierhalterinnen und Tierhalter müssen einen vom Bundesamt für Landwirt-
 
 schaft und vom BLV anerkannten Sachkundenachweis erbringen und die Eingriffe
+51
+
+16
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
+455.1
+
 unter der Anleitung und Aufsicht der Bestandestierärztin oder des Bestandestierarztes ausüben. Können sie einen Eingriff unter Schmerzausschaltung selbstständig
 durchführen, so meldet sie die Bestandestierärztin oder der Bestandestierarzt bei der
 zuständigen kantonalen Behörde zur Überprüfung der praktischen Fähigkeiten an.
@@ -1063,18 +1224,7 @@ anderen, ausreichend hellen Standort aufsuchen können; die Beleuchtungsstärke 
 Hausgeflügel richtet sich nach Artikel 67.
 4 Wird mit Tageslicht die Beleuchtungsstärke in am 1. September 2008 bestehenden
 
-Räumen mit zumutbarem Aufwand an Kosten oder Arbeit für den Einbau von Fens35
-
-14
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
-455.1
-
-tern oder lichtdurchlässigen Flächen nicht erreicht, so sind zusätzlich geeignete
+Räumen mit zumutbarem Aufwand an Kosten oder Arbeit für den Einbau von Fenstern oder lichtdurchlässigen Flächen nicht erreicht, so sind zusätzlich geeignete
 künstliche Lichtquellen einzusetzen.
 5 Die Lichtphase darf nicht künstlich über 16 Stunden pro Tag ausgedehnt werden,
 
@@ -1095,7 +1245,7 @@ genügen.
 Sie müssen eben und die Elemente müssen unverschiebbar verlegt sein.
 Art. 35
 
-Steuervorrichtungen in Ställen und auf Auslaufflächen36
+Steuervorrichtungen in Ställen und auf Auslaufflächen52
 
 1 Scharfkantige, spitze oder elektrisierende Vorrichtungen, die das Verhalten der
 
@@ -1104,21 +1254,30 @@ Absätzen geregelt.
 2 Bei Rindern sind für das Verrichten von Stallarbeiten vorübergehende, nicht trei-
 
 bende elektrische Abschrankungen in Laufställen zulässig.
+52
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+17
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 3 Für Rinder dürfen keine neuen Standplätze mit Elektrobügeln eingerichtet wer-
 
-den.37
+den.53
 4 Bei Verwendung von Elektrobügeln gelten folgende Bestimmungen:
-
-36
-37
 
 a.
 
 Es sind nur auf das einzelne Tier einstellbare Elektrobügel zulässig.
 
-b.
+b.54
 
-Die Elektrobügel dürfen nur bei Kühen sowie bei über 18 Monate alten Tieren eingesetzt werden.
+Die Elektrobügel dürfen nur bei Kühen sowie bei über 18 Monate alten
+weiblichen Rindern eingesetzt werden.
 
 c.
 
@@ -1138,17 +1297,6 @@ f.
 Die Netzgeräte dürfen höchstens an zwei Tagen pro Woche eingeschaltet
 sein.
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-15
-
-455.1
-
-Natur- und Heimatschutz
-
 g.
 
 Einige Tage vor der Geburt bis sieben Tage danach ist der Elektrobügel bis
@@ -1156,7 +1304,7 @@ zum oberen Anschlag zu verschieben.
 
 5 Auslaufflächen dürfen mit stromführenden Zäunen begrenzt werden, wenn die
 
-Auslauffläche ausreichend gross und so gestaltet ist, dass die Tiere genügend Distanz zum Zaun halten und einander ausweichen können.38
+Auslauffläche ausreichend gross und so gestaltet ist, dass die Tiere genügend Distanz zum Zaun halten und einander ausweichen können.55
 Art. 36
 
 Dauernde Haltung im Freien
@@ -1173,6 +1321,23 @@ Schutzbedarf der Tiere entsprochen wird.
 3 Das Futterangebot der Weide muss der Gruppengrösse angepasst sein oder es muss
 
 geeignetes zusätzliches Futter zur Verfügung gestellt werden.
+
+53
+54
+55
+
+18
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
+455.1
 
 2. Abschnitt: Rinder
 Art. 37
@@ -1201,17 +1366,6 @@ Haltung von Kälbern
 3 Kälber im Alter von zwei Wochen bis vier Monaten müssen in Gruppen gehalten
 
 werden, sofern mehr als ein Kalb auf dem Betrieb vorhanden ist. Ausgenommen
-38
-
-16
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
-455.1
-
 sind Kälber, die einzeln in Hütten mit dauerndem Zugang zu einem Gehege im
 Freien gehalten werden.
 4 Einzeln gehaltene Kälber müssen Sichtkontakt zu Artgenossen haben.
@@ -1227,9 +1381,11 @@ Einstreu versehen werden.
 2 Für übrige Rinder muss ein Liegebereich vorhanden sein, der mit ausreichend
 
 geeigneter Einstreu oder mit einem weichen, verformbaren Material versehen ist.
-3 Rinder zur Grossviehmast im Alter von über fünf Monaten dürfen nicht in Ein-
+3 Rinder
 
-flächenbuchten mit Tiefstreu gehalten werden.39
+zur Grossviehmast im Alter von über fünf Monaten dürfen nicht ausschliesslich in Einflächenbuchten mit Tiefstreu gehalten werden. Die Haltung muss
+den Klauenabrieb gewährleisten.56
+
 Art. 40
 
 Anbindehaltung
@@ -1237,6 +1393,17 @@ Anbindehaltung
 1 Rinder, die angebunden gehalten werden, müssen regelmässig, mindestens jedoch
 
 an 60 Tagen während der Vegetationsperiode und an 30 Tagen während der Winterfütterungsperiode, Auslauf erhalten. Sie dürfen höchstens zwei Wochen ohne Auslauf bleiben. Der Auslauf ist in einem Auslaufjournal einzutragen.
+56
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+19
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 2 Für Zuchtstiere kann das BLV Ausnahmen beim Auslauf vorsehen.
 3 Kälber von angebunden gehaltenen Mutter- und Ammenkühen dürfen im Stall nur
 
@@ -1262,18 +1429,7 @@ Zeitpunkt stattfindet.
 4 Für die Aufnahme des Grundfutters muss pro Tier ein genügend breiter Fressplatz
 
 vorhanden sein, ausser bei geeigneten Formen der Vorratsfütterung.
-
-39
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-17
-
-455.1
 Art. 42
-
-Natur- und Heimatschutz
 
 Abkühlungsmöglichkeiten für Wasserbüffel und Yaks
 
@@ -1305,6 +1461,12 @@ haltung, wenn sie mehrmals täglich mit Wasser getränkt werden.
 2 Bei der Gruppenhaltung muss bei Trockenfütterung pro zwölf Tiere und bei Flüs-
 
 sigfütterung pro 24 Tiere eine Tränkestelle vorhanden sein.
+20
+
+Tierschutzverordnung
+
+455.1
+
 3 Rationiert gefütterten Zuchtsauen, Zuchtremonten und Ebern muss in Ergänzung
 
 zum Kraftfutter ausreichend Futter mit hohem Rohfaseranteil zur Verfügung stehen.
@@ -1332,13 +1494,6 @@ Haltung
 
 rend der Säuge- und Deckzeit sowie Eber ab der Geschlechtsreife.
 2 Schweine dürfen nicht angebunden gehalten werden.
-
-18
-
-Tierschutzverordnung
-
-455.1
-
 3 Zuchteber und Mastschweine dürfen nicht in Kastenständen gehalten werden.
 4 Kastenstände für Sauen dürfen nur während der Deckzeit und höchstens während
 
@@ -1371,7 +1526,12 @@ Bucht zu geben.
 3 Der Liegebereich der Ferkel muss ein ihren Temperaturansprüchen entsprechendes
 
 Mikroklima aufweisen.
+21
+
+455.1
 Art. 51
+
+Schutz von Natur, Landschaft und Tieren
 
 Ferkelkäfige
 
@@ -1390,12 +1550,7 @@ Haltung
 Einstreu versehen ist.
 4 Einzeln gehaltene Schafe müssen Sichtkontakt zu Artgenossen haben.
 
-19
-
-455.1
 Art. 53
-
-Natur- und Heimatschutz
 
 Fütterung
 
@@ -1429,6 +1584,13 @@ sind Standplätze in Ställen, die im Sömmerungsgebiet nur saisonal genutzt wer
 
 Einstreu versehen ist. Erhöht angebrachte Liegenischen müssen nicht eingestreut
 sein.
+
+22
+
+Tierschutzverordnung
+
+455.1
+
 4 Einzeln gehaltene Ziegen müssen Sichtkontakt zu Artgenossen haben.
 5 Zicklein bis zum Alter von vier Monaten müssen in Gruppen gehalten werden,
 
@@ -1445,12 +1607,6 @@ im Sömmerungsgebiet nicht gewährleistet werden, so ist durch geeignete Massnah
 freien Aufnahme zur Verfügung stehen. Stroh darf nicht als alleiniges Raufutter
 verwendet werden.
 
-20
-
-Tierschutzverordnung
-
-455.1
-
 6. Abschnitt: Lamas und Alpakas
 Art. 57
 
@@ -1459,7 +1615,7 @@ Haltung
 1 Lamas und Alpakas müssen in Gruppen gehalten werden. Ausgenommen sind
 
 Hengste ab der Geschlechtsreife. Einzeln gehaltene Hengste müssen Sichtkontakt zu
-Artgenossen haben.40
+Artgenossen haben.57
 2 Lamas und Alpakas dürfen nicht angebunden gehalten werden.
 3 Für Lamas und Alpakas muss ein Liegebereich vorhanden sein, der mit ausrei-
 
@@ -1470,7 +1626,7 @@ isoliert ist.
 im Freien haben. In diesem muss eine Scheuermöglichkeit oder ein Wälzplatz vorhanden sein.
 5 Entspricht die Fläche des Geheges nur den Mindestvorgaben nach Anhang 1 Ta-
 
-belle 6, so muss der Boden befestigt sein.41
+belle 6, so muss der Boden befestigt sein.58
 6 Das Verwenden von Stacheldraht für Zäune von Gehegen ist verboten.
 
 Art. 58
@@ -1482,57 +1638,63 @@ Fütterung
 
 haben.
 
-7. Abschnitt: Pferde
-Art. 59
-
-Haltung
-
-1 Pferde dürfen nicht angebunden gehalten werden. Das kurzzeitige Anbinden wäh-
-
-rend der Futteraufnahme, der Pflege, dem Transport, der Übernachtung auf Wanderritten, während Anlässen oder in vergleichbaren Situationen fällt nicht unter dieses
-Verbot. Pferde, die neu in einem Betrieb eingestallt werden oder die sich im Militäreinsatz befinden, dürfen während maximal drei Wochen angebunden gehalten werden.
-2 Liegeplätze
-
-in Unterkünften müssen ausreichend mit geeigneter, sauberer und
-trockener Einstreu versehen sein.
-
-3 Pferde müssen Sicht-, Hör- und Geruchkontakt zu einem anderen Pferd haben. Die
-
-kantonale Behörde kann in begründeten Fällen eine befristete Ausnahmebewilligung
-für ein einzeln gehaltenes, altes Pferd erteilen.
-4 Jungpferde müssen in Gruppen gehalten werden.
-40
-41
+57
+58
 
 Die Berichtigung vom 9. April 2015 betrifft nur den französischen Text (AS 2015 1023).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 
-21
+23
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
-5 Werden Pferde in Gruppen gehalten, so müssen Ausweich- und Rückzugsmöglich-
+7. Abschnitt: Equiden
+Art. 59
 
-keiten vorhanden sein, ausgenommen für Jungpferde. Es dürfen keine Sackgassen
-vorhanden sein.
+Haltung
+
+1 Equiden
+
+dürfen nicht angebunden gehalten werden. Das kurzzeitige Anbinden
+während der Futteraufnahme, der Pflege, dem Transport, der Übernachtung auf
+Wanderritten, während Anlässen oder in vergleichbaren Situationen fällt nicht unter
+dieses Verbot. Equiden, die neu in einem Betrieb eingestallt werden oder die sich im
+Militäreinsatz befinden, dürfen während maximal drei Wochen angebunden gehalten
+werden.
+
+2 Liegeplätze
+
+in Unterkünften müssen ausreichend mit geeigneter, sauberer und
+trockener Einstreu versehen sein.
+
+3 Equiden müssen Sicht-, Hör- und Geruchkontakt zu einem anderen Equide haben.
+
+Die kantonale Behörde kann in begründeten Fällen eine befristete Ausnahmebewilligung für ein einzeln gehaltenes, altes Tier erteilen.
+4 Equiden müssen nach dem Absetzen vom Muttertier bis zum Alter von 30 Mona-
+
+ten oder bis zum Beginn der regelmässigen Nutzung in Gruppen gehalten werden.59
+5 Werden Equiden in Gruppen gehalten, so müssen Ausweich- und Rückzugsmög-
+
+lichkeiten vorhanden sein; keine Ausweich- und Rückzugsmöglichkeiten sind erforderlich für abgesetzte Fohlen sowie Jungtiere bis zum Beginn der regelmässigen
+Nutzung, längstens jedoch bis zum Alter von 30 Monaten. Es dürfen keine Sackgassen vorhanden sein.60
 Art. 60
 
 Futter und Pflege
 
-1 Pferden muss zur arttypischen Beschäftigung ausreichend Raufutter wie Futter-
+1 Equiden muss zur arttypischen Beschäftigung ausreichend Raufutter wie Futter-
 
 stroh zur Verfügung stehen, ausgenommen während des Weidegangs.
-2 Hufe sind so zu pflegen, dass die Pferde anatomisch richtig stehen können, ihre
+2 Hufe sind so zu pflegen, dass die Equiden anatomisch richtig stehen können, ihre
 
 Bewegung nicht beeinträchtigt ist und dem Auftreten von Hufkrankheiten vorgebeugt wird.
 Art. 61
 
 Bewegung
 
-1 Pferden ist täglich ausreichend Bewegung zu gewähren. Zur Bewegung zählen die
+1 Equiden ist täglich ausreichend Bewegung zu gewähren. Zur Bewegung zählen die
 
 Nutzung und der Auslauf.
 2 Die Auslauffläche muss die Mindestabmessungen nach Anhang 1 Tabelle 7 Zif-
@@ -1542,18 +1704,34 @@ zur Verfügung zu stellen.
 3 Bei extremen Witterungs- und Bodenverhältnissen kann der Auslauf ausnahms-
 
 weise auf einer überdachten Fläche gewährt werden.
-4 Zuchtstuten mit Fohlen, Jungpferde sowie andere Pferde, die nicht genutzt werden,
 
-müssen täglich mindestens zwei Stunden Auslauf erhalten.
-5 Genutzte Pferde müssen an mindestens zwei Tagen pro Woche je mindestens zwei
+59
+60
 
-Stunden Auslauf erhalten.
+24
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
+
+455.1
+
+4 Equiden, die nicht genutzt werden, müssen täglich mindestens zwei Stunden Aus-
+
+lauf erhalten.61
+5 Genutzte Equiden müssen an mindestens zwei Tagen pro Woche je mindestens
+
+zwei Stunden Auslauf erhalten.
 6 Auf den Auslauf kann in den folgenden Situationen während maximal vier Wo-
 
-chen verzichtet werden, sofern die Pferde während dieser Zeit täglich genutzt werden:
+chen verzichtet werden, sofern die Equiden während dieser Zeit täglich genutzt
+werden:
 a.
 
-für neu in einem Betrieb eingestallte Pferde;
+für neu in einem Betrieb eingestallte Equiden;
 
 b.
 
@@ -1569,14 +1747,8 @@ auf Tournee zu Show- oder Sportzwecken oder während Ausstellungen.
 
 7 Der Auslauf ist in einem Journal einzutragen.
 
-22
-
-Tierschutzverordnung
-
-455.1
-
-Art. 6242
-Art. 6343
+Art. 6262
+Art. 6363
 
 Stacheldrahtverbot
 
@@ -1604,7 +1776,24 @@ Gehege
 
 1 Gehege müssen:
 
-a.44 eine Grundfläche nach Anhang 1 Tabelle 8 Ziffer 1 aufweisen oder, wenn
+61
+62
+63
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+25
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+a.64 eine Grundfläche nach Anhang 1 Tabelle 8 Ziffer 1 aufweisen oder, wenn
 die Grundfläche kleiner ist, mit einer um mindestens 20 cm erhöhten Fläche
 ausgestattet sein, auf der die Tiere ausgestreckt liegen können;
 b.
@@ -1620,22 +1809,6 @@ Tiere zurückziehen können.
 Tiere müssen die Nestkammern mit Stroh oder anderem geeignetem Nestmaterial
 auspolstern können. Zibben müssen sich von ihren Jungen in ein anderes Abteil oder
 auf eine erhöhte Fläche zurückziehen können.
-
-42
-43
-44
-
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Berichtigung vom 9. April 2015 (AS 2015 1023).
-
-23
-
-455.1
-
-Natur- und Heimatschutz
 
 9. Abschnitt: Hausgeflügel und Haustauben
 Art. 66
@@ -1670,14 +1843,24 @@ d.
 
 für Enten und Gänse: eine Schwimmgelegenheit;
 
-e.
-
-für Haustauben ohne permanenten Freiflug: wöchentlich mindestens eine
-Badegelegenheit mit frischem Wasser.
-
+e.65 für Haustauben: wöchentlich mindestens eine Badegelegenheit mit frischem
+Wasser.
 4 Die Einrichtungen müssen für die Tiere leicht erreichbar sein.
 
+64
+65
+
+26
+
+Berichtigung vom 9. April 2015 (AS 2015 1023).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
+
 Art. 67
+
+455.1
 
 Beleuchtung
 
@@ -1693,14 +1876,8 @@ Auftreten von Kannibalismus darf die Beleuchtungsstärke vorübergehend
 unter 5 Lux gesenkt und auf Tageslicht verzichtet werden. Die Reduktion der Beleuchtungsstärke sowie der Verzicht auf Tageslicht sind umgehend der kantonalen
 Behörde zu melden.
 
-24
-
-Tierschutzverordnung
-
-455.1
-
 10. Abschnitt: Haushunde
-Art. 6845
+Art. 6866
 Art. 69
 
 Einsatz von Hunden
@@ -1759,11 +1936,23 @@ Sozialkontakt
 1 Hunde müssen täglich ausreichend Kontakt mit Menschen und, soweit möglich,
 
 mit anderen Hunden haben.
+
+66
+
+Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017
+(AS 2016 4871).
+
+27
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 2 Werden Hunde für mehr als drei Monate in Boxen oder Zwingern gehalten, so
 
 müssen sie Sicht-, Hör- und Geruchkontakt zu einem anderen Hund in einem angrenzenden Gehege haben. Davon ausgenommen sind Hunde, die tagsüber während
 mindestens fünf Stunden ausserhalb des Geheges Kontakt mit Menschen oder mit
-anderen Hunden haben.46
+anderen Hunden haben.67
 3 Für Nutzhunde sind die Kontakte mit Menschen und anderen Hunden dem Ein-
 
 satzzweck anzupassen.
@@ -1775,20 +1964,6 @@ getrennt werden.
 oder Ammenhündinnen müssen sich von ihren Welpen zurückziehen
 
 können.
-45
-46
-
-Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017
-(AS 2016 4871).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-25
-
-455.1
-
-Natur- und Heimatschutz
-
 Art. 71
 
 Bewegung
@@ -1816,15 +1991,32 @@ sie eine Herde bewachen.
 3 Hunde dürfen nicht auf perforierten Böden gehalten werden.
 4 Bei Boxenhaltung und bei Zwingerhaltung müssen die Gehege den Anforderungen
 
-nach Anhang 1 Tabelle 10 entsprechen.47
+nach Anhang 1 Tabelle 10 entsprechen.68
 4bis Bei Boxenhaltung und bei Zwingerhaltung müssen für jeden Hund eine erhöhte
 
 Liegefläche und eine Rückzugsmöglichkeit vorhanden sein. In begründeten Fällen,
-namentlich bei kranken oder alten Tieren, kann auf die Rückzugsmöglichkeit verzichtet werden.48
+namentlich bei kranken oder alten Tieren, kann auf die Rückzugsmöglichkeit verzichtet werden.69
 5 Nebeneinander liegende Zwinger oder Boxen müssen mit geeigneten Sichtblenden
 
 versehen sein.
+67
+68
+69
+
+28
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4245).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
 Art. 73
+
+455.1
 
 Umgang mit Hunden
 
@@ -1837,12 +2029,6 @@ anzupassen.
 
 zur Korrektur des Verhaltens von Hunden müssen der Situation
 angepasst erfolgen. Verboten sind:
-
-47
-48
-
-26
-
 a.
 
 Strafschüsse;
@@ -1852,28 +2038,17 @@ b.
 das Verwenden von:
 1. Zughalsbändern ohne Stopp,
 2. Stachelhalsbändern,
+3. anderen Führhilfen mit nach innen vorstehenden Elementen;
 
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
-(AS 2015 4245).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
-3.
 c.
 
-455.1
-
-anderen Führhilfen mit nach innen vorstehenden Elementen;
-
-übermässige Härte, wie das Schlagen mit harten Gegenständen.49
+übermässige Härte, wie das Schlagen mit harten Gegenständen.70
 
 3 Zum
 
 Ziehen dürfen nur geeignete Hunde verwendet werden. Ungeeignet sind
 insbesondere kranke, hochträchtige oder säugende Tiere. Die Hunde sind in geeignete Geschirre einzuspannen.
-Art. 7450
+Art. 7471
 
 Ausbildung im Schutzdienst
 
@@ -1915,20 +2090,35 @@ stöcke eingesetzt werden.
 4 Die Schutzdienstausbildung von Sporthunden darf nur von Organisationen durch-
 
 geführt werden, die vom BLV dafür anerkannt sind. Die Ausbildung darf nur unter
+70
+71
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+29
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Aufsicht und im Beisein von ausgebildeten Helferinnen und Helfern erfolgen. Das
 Ausbildungs- und Prüfungsreglement ist vom BLV zu genehmigen.
-Art. 7551
+5 Die Hundehalterin oder der Hundehalter muss der zuständigen Stelle nach Arti-
+
+kel 16 Absatz 1 TSV72 den Beginn der Schutzdienstausbildung melden.73
+6 Die zuständige Stelle erfasst den Beginn der Schutzdienstausbildung in der Daten-
+
+bank nach Artikel 30 Absatz 2 TSG74.75
+Art. 7576
 
 Ausbildung von Jagdhunden
 
 1 Das Verwenden lebender Tiere ist zulässig für die Ausbildung und Prüfung von
 
 Jagdhunden:
-
-49
-50
-51
-
 a.
 
 am Kunstbau für den Einsatz bei der Baujagd;
@@ -1940,19 +2130,6 @@ in Schwarzwildgattern für die Schwarzwildjagd;
 c.
 
 im Bereich des Apportierens.
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-27
-
-455.1
-
-Natur- und Heimatschutz
 
 2 Der direkte Kontakt zwischen Jagdhund und Wildtier ist verboten, ausser wenn er
 
@@ -1997,7 +2174,28 @@ die Jagdhunde einzeln ausgebildet und geprüft werden.
 
 6 Jede Veranstaltung, bei der Jagdhunde am lebenden Wildtier ausgebildet oder
 
-geprüft werden, ist der kantonalen Behörde zu melden. Diese sorgt für die Überwachung der Veranstaltung. Sie kann die Zahl der Anlagen und der Veranstaltungen
+geprüft werden, ist der kantonalen Behörde zu melden. Diese sorgt für die Überwa72
+73
+74
+75
+76
+
+30
+
+SR 916.401
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+SR 916.40
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
+455.1
+
+chung der Veranstaltung. Sie kann die Zahl der Anlagen und der Veranstaltungen
 begrenzen.
 Art. 76
 
@@ -2014,21 +2212,14 @@ akustische Signale aussenden oder mittels chemischer Stoffe wirken, ist verboten
 
 gen Fähigkeiten ausweisen, die Verwendung von Geräten, die elektrisieren oder für
 den Hund sehr unangenehme akustische Signale aussenden, ausnahmsweise zu
-therapeutischen Zwecken bewilligen. Die Befähigung ist durch die kantonale Behörde zu prüfen. Das Eidgenössische Departement des Innern (EDI) legt nach Anhörung der Kantone Inhalt und Form der Ausbildung und Prüfung fest.52
+therapeutischen Zwecken bewilligen. Die Befähigung ist durch die kantonale Behörde zu prüfen. Das Eidgenössische Departement des Innern (EDI) legt nach Anhörung der Kantone Inhalt und Form der Ausbildung und Prüfung fest.77
 4 Wer bewilligungspflichtige Geräte einsetzt, muss jeden Geräteeinsatz dokumentie-
 
 ren und auf Ende Kalenderjahr der kantonalen Behörde eine Zusammenstellung aller
 Einsätze einreichen. Anzugeben sind:
 a.
-52
-
-28
 
 Datum jedes Einsatzes;
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
 
 b.
 
@@ -2038,30 +2229,65 @@ c.
 
 Auftraggeberin oder Auftraggeber;
 
-d.53
-
-Signalement und Kennzeichnung des Hundes;
-
+d.78 Signalement und Kennzeichnung des Hundes;
 e.
 
 Ergebnis des Geräteeinsatzes.
-
-455.1
 
 5 Hilfsmittel, die zur Verhinderung von Bissen um den Fang des Hundes platziert
 
 sind, müssen anatomisch richtig geformt sein und ausreichendes Hecheln ermöglichen.
 6 Das Anwenden von Mitteln zur Verhinderung von Laut- und Schmerzensäusserun-
 
-gen ist verboten. Ausgenommen sind am Halsband befestigte Geräte, die auf das
-Bellen hin ausschliesslich Wasser oder Druckluft ausstossen.54
-Art. 7755
+gen ist verboten.79
+Art. 76a80
+
+Anbieten von Hunden
+
+1 Wer Hunde öffentlich anbietet, muss folgende Informationen schriftlich angeben:
+
+77
+78
+79
+80
+
+a.
+
+Vorname, Name und Adresse der Anbieterin oder des Anbieters;
+
+b.
+
+Herkunftsland des Hundes;
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013(AS 2013 3709). Fassung gemäss Ziff. I
+der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+31
+
+455.1
+c.
+
+Schutz von Natur, Landschaft und Tieren
+
+Zuchtland.
+
+2 Die Betreiberinnen und Betreiber der Internetplattformen und die Verlegerinnen
+
+und Verleger der Zeitschriften sorgen für die Vollständigkeit der Angaben.
+Art. 7781
 
 Verantwortung der Personen, die Hunde halten oder ausbilden
 
 Wer einen Hund hält oder ausbildet, hat Vorkehrungen zu treffen, damit der Hund
 Menschen und Tiere nicht gefährdet. Bei der Beurteilung der Verantwortlichkeit für
-Herdenschutzhunde wird deren Einsatzzweck zur Abwehr fremder Tiere berücksichtigt.
+Herdenschutzhunde nach Artikel 10quater der Jagdverordnung vom 29. Februar
+198882 wird deren Einsatzzweck zur Abwehr fremder Tiere berücksichtigt.
 Art. 78
 
 Meldung von Vorfällen
@@ -2086,50 +2312,51 @@ Art. 79
 1 Die zuständige kantonale Stelle überprüft nach Eingang einer Meldung den Sach-
 
 verhalt. Dazu kann sie Sachverständige beiziehen.
-2 …56
+2 …83
 3 Ergibt die Überprüfung, dass ein Hund eine Verhaltensauffälligkeit, insbesondere
 
 ein übermässiges Aggressionsverhalten, zeigt, so ordnet die zuständige kantonale
 Stelle die erforderlichen Massnahmen an.
-53
-54
-
-55
-56
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709). Die Berichtigung vom 10. März 2015 betrifft nur den französischen
-Text (AS 2015 765).
-Fassung gemäss Ziff. II 1 der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4315).
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3709).
-
-29
-
-455.1
-
-Natur- und Heimatschutz
-
 4 Die
 
 zuständige kantonale Stelle erfasst die Meldungen und die angeordneten
-Massnahmen im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 201457 über die Informationssysteme für den öffentlichen Veterinärdienst.58
+Massnahmen im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 201484 über die Informationssysteme für den öffentlichen Veterinärdienst.85
+
+81
+82
+83
+84
+85
+
+32
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+SR 922.01
+Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 3709).
+SR 916.408
+Eingefügt durch Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+
+Tierschutzverordnung
+
+455.1
 
 11. Abschnitt: Hauskatzen
-Art. 80
+Art. 8086
 1 Einzeln gehaltene Katzen müssen täglich Umgang mit Menschen oder Sichtkontakt
 
 mit Artgenossen haben.
 2 Gehege müssen den Anforderungen von Anhang 1 Tabelle 11 entsprechen.
-3 In Gehegen dürfen Katzen nur vorübergehend einzeln gehalten werden. Einzeln
+3 Katzen dürfen während maximal drei Wochen in Käfigen zur Einzelhaltung nach
 
-gehaltene Katzen müssen sich wenn möglich täglich, mindestens jedoch an fünf
-Tagen in der Woche zeitweilig ausserhalb des Geheges bewegen können.59
-4 …60
-5 Zuchtkater dürfen zwischen den Deckeinsätzen nicht in Gehegen gehalten werden.
+Anhang 1 Tabelle 11 Ziffer 2 gehalten werden.
+4 In solchen Käfigen gehaltene Katzen müssen sich mindestens an fünf Tagen in der
+
+Woche zeitweilig ausserhalb des Käfigs bewegen können. Dabei muss ihnen mindestens eine Haltungseinheit nach Anhang 1 Tabelle 11 Ziffer 1 zur Verfügung
+stehen.
+5 Zuchtkater dürfen zwischen den Deckeinsätzen nicht in Käfigen nach Absatz 3
+gehalten werden.
 
 12. Abschnitt:
 Bewilligung von Aufstallungssystemen und Stalleinrichtungen
@@ -2142,13 +2369,6 @@ Bewilligungspflicht
 hergestellte Aufstallungssysteme und Stalleinrichtungen für Rinder, Schafe, Ziegen,
 Schweine, Hauskaninchen und Hausgeflügel.
 2 Bewilligt werden müssen folgende Stalleinrichtungen:
-
-57
-58
-59
-60
-
-30
 
 a.
 
@@ -2178,17 +2398,6 @@ g.
 
 andere Einrichtungen, mit denen die Tiere häufig in Berührung kommen.
 
-SR 916.408
-Eingefügt durch Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
-455.1
-
 3 Aufstallungssysteme müssen als Ganzes bewilligt werden, auch wenn ihre einzel-
 
 nen Bestandteile schon bewilligt sind.
@@ -2196,7 +2405,18 @@ nen Bestandteile schon bewilligt sind.
 
 welche die Anforderungen der schweizerischen Tierschutzgesetzgebung erfüllen,
 werden bewilligt.
+
+86
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+33
+
+455.1
 Art. 82
+
+Schutz von Natur, Landschaft und Tieren
 
 Bewilligungsverfahren
 
@@ -2229,33 +2449,34 @@ Kommission für Stalleinrichtungen
 
 glieder und setzt sich namentlich aus Vertreterinnen und Vertretern des Bundes und
 der Kantone sowie aus Wissenschaftlerinnen und Wissenschaftlern und Fachleuten
-für Tierschutzfragen, Tierhaltung und Stallbau zusammen.61
+für Tierschutzfragen, Tierhaltung und Stallbau zusammen.87
 2 Der Bundesrat bestimmt die Präsidentin oder den Präsidenten. Im Übrigen konsti-
 
 tuiert sich die Kommission selbst. Sie erstellt eine Geschäftsordnung. Das BLV führt
-das Sekretariat.62
+das Sekretariat.88
 3 Das BLV kann die Kommission in allen mit der Bewilligung von Aufstallungssys-
 
 temen und Stalleinrichtungen zusammenhängenden Fragen beiziehen. Die Kommission nimmt Stellung zu den Gesuchen und den Ergebnissen der praktischen Prüfungen, die das BLV ihr vorlegt.
-
-61
-62
-
-Fassung gemäss Ziff. I 6.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-Fassung gemäss Ziff. I 6.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-
-31
-
-455.1
 Art. 84
-
-Natur- und Heimatschutz
 
 Bekanntgabe und Veröffentlichung
 
 1 Die Herstellerin oder der Hersteller, die Importeurin oder der Importeur, die Ver-
 
 käuferin oder der Verkäufer muss die mit der Bewilligung verbundenen Bedingungen und Auflagen der Tierhalterin oder dem Tierhalter spätestens bei Auftragsannahme schriftlich bekannt geben.
+
+87
+88
+
+34
+
+Fassung gemäss Ziff. I 6.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Fassung gemäss Ziff. I 6.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+
+Tierschutzverordnung
+
+455.1
+
 2 Das BLV führt eine Liste der hängigen Gesuche sowie der erteilten Bewilligungen
 
 und der damit verbundenen Bedingungen und Auflagen.
@@ -2302,9 +2523,6 @@ Art. 86
 Wildtierhybriden
 
 Den Wildtieren gleichgestellt sind:
-
-32
-
 a.
 
 die Nachkommen aus der Verkreuzung von Wild- und Haustieren sowie deren Rückkreuzung an die Wildform;
@@ -2317,17 +2535,19 @@ c.
 
 die Nachkommen aus der ersten Kreuzungsgeneration zwischen Nachkommen nach Buchstabe a und Haustieren.
 
-Tierschutzverordnung
-
 Art. 87
-
-455.1
 
 Fütterungsverbot
 
 In öffentlich zugänglichen Wildtierhaltungen ist den Besucherinnen und Besuchern
 das unkontrollierte Füttern zu verbieten.
+
+35
+
+455.1
 Art. 88
+
+Schutz von Natur, Landschaft und Tieren
 
 Einfangen und Einsetzen von Wildtieren
 
@@ -2350,7 +2570,7 @@ Art. 89
 Privates Halten von Wildtieren
 
 Das private Halten folgender Wildtiere ist bewilligungspflichtig:
-a.63 Säugetiere, ausgenommen Kleinnager und einheimische Insektenfresser;
+a.89 Säugetiere, ausgenommen Kleinnager und einheimische Insektenfresser;
 b.
 
 alle Beutelsäuger;
@@ -2370,32 +2590,32 @@ e.
 
 Fische, die in Freiheit mehr als 1 m lang werden, ausgenommen einheimische Arten nach der Fischereigesetzgebung; Haie und Rochen;
 
-f.64 Meeresschildkröten (Chelonoiidae, Dermochelyidae); Galapagos- und Seychellen-Riesenschildkröten (Dipsochelys spp., Chelonoidis nigra ssp.),
-Spornschildkröte (Geochelone [Centrochelys] sulcata), Alligatorschildkröten (Chelydridae), Schlangenhalsschildkröten (Chelidae), Pelomedusen63
-64
+f.90 Meeresschildkröten (Cheloniidae, Dermochelyidae); Galapagos- und Seychellen-Riesenschildkröten (Chelonoidis nigra, Dipsochelys spp.); Spornschildkröte (Geochelone [Centrochelys] sulcata); Alligatorschildkröten
+(Chelydridae), Schlangenhalsschildkröten (Chelidae), Pelomedusenschildkröten (Pelomedusiae); grosse Weichschildkröten (Amyda cartilaginea, Aspideretes nigricans, Chitra spp., Pelochelys spp., Rafetus spp., Trionyx
+triunguis); grosse Schienenschildkröten (Podocnemis expansa); grosse asiatische Flussschildkröten (Batagur borneensis, Orlitia borneensis); alle Kro89
+90
+
+36
 
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Berichtigung vom
-9. April 2015 (AS 2015 1023).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 
-33
+Tierschutzverordnung
 
 455.1
 
-Natur- und Heimatschutz
-
-schildkröten (Pelomedusidae); alle Krokodilartigen (Crocodilia); Brückenechsen (Sphenodon); Leguane, die erwachsen eine Gesamtlänge von mehr
-als 1 m erreichen, Fidji-Leguan, Drusenköpfe (Conolophus), Meerechsen
-(Amblyrhynchus cristatus); Tejus und Warane, die erwachsen eine Gesamtlänge von mehr als 1 m erreichen, Varanus mitchelli, Varanus semiremex;
-Krustenechsen (Heloderma); alle Chamäleons; Segelechsen (Hydrosaurus),
-Flugdrachen (Draco); Riesenschlangen, die erwachsen mehr als 3 m lang
-werden, ausgenommen Boa constrictor;
+kodilartigen (Crocodylia); Brückenechsen (Sphenodon spp.); Drusenköpfe
+(Conolophus spp.), Meerechsen (Amblyrhynchus cristatus); Leguane, Tejus
+und Warane, die erwachsen eine Gesamtlänge von mehr als 1 m erreichen,
+Mitchells Waran (Varanus mitchelli), Rostkopfwaran (Varanus semiremex);
+Krustenechsen (Heloderma); alle Chamäleons (Chamaeleonidae); Segelechsen (Hydrosaurus spp.); Flugdrachen (Draco spp), Dornteufel (Moloch horridus); Riesenschlangen, die erwachsen mehr als 3 m lang werden, ausgenommen Königsboa (Boa constrictor);
 g.
 
 Goliathfrosch; Riesensalamander;
 
-h.65 Schlangen, die über einen Giftapparat verfügen und das Gift einsetzen können (Giftschlangen), ausgenommen die vom BLV in einer Verordnung festgelegten ungefährlichen Giftschlangen.
+h.91 Schlangen, die über einen Giftapparat verfügen und das Gift einsetzen können (Giftschlangen), ausgenommen die vom BLV in einer Verordnung festgelegten ungefährlichen Giftschlangen.
 Art. 90
 
 Gewerbsmässige Wildtierhaltungen
@@ -2420,14 +2640,11 @@ Betriebe, in denen Wildtiere für die Jagd oder die Fischerei gezüchtet werden.
 
 3 Nicht als gewerbsmässige Wildtierhaltungen gelten:
 
-65
-66
+a.92 Haltungsbecken für Süsswasser-Speisefische in der Gastronomie;
 
-34
-
-a.
-
-Haltungsbecken in der Gastronomie;
+91
+92
+93
 
 b.
 
@@ -2436,18 +2653,22 @@ einzelne Aquarien zu Zierzwecken, auch wenn sie in Verbindung mit gewerblichen E
 c.
 
 Haltungen von Wachteln der Art Coturnix japonica, sofern höchstens 50
-adulte Tiere gehalten werden.66
+adulte Tiere gehalten werden.93
 
 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 
-Tierschutzverordnung
-
-Art. 91
+37
 
 455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Art. 91
 
 Beizug von Fachpersonen
 
@@ -2462,7 +2683,7 @@ eine Fachperson mit Kenntnissen in Tiergartenbiologie die Betriebsleitung
 vor der Anschaffung neuer Tierarten, bei der Tierhaltung, der Tierpflege, der
 Bestandesplanung sowie bei Bau und Gestaltung von Gehegen beraten.
 
-Art. 9267
+Art. 9294
 
 Wildtiere mit besonderen Ansprüchen an Haltung und Pflege
 
@@ -2470,9 +2691,6 @@ Wildtiere mit besonderen Ansprüchen an Haltung und Pflege
 
 wenn das Gutachten einer unabhängigen und anerkannten Fachperson nachweist,
 dass die vorgesehenen Gehege und Einrichtungen eine tiergerechte Haltung ermöglichen:
-
-67
-
 a.
 
 alle Walartigen (Cetacea), Seekühe, Seeotter, Hundsrobben, Ohrenrobben
@@ -2508,24 +2726,24 @@ g.
 
 alle Haie und Rochen;
 
-h.
+h.95 Meeresschildkröten (Cheloniidae, Dermochelyidae); Galapagos- und Seychellen-Riesenschildkröten (Chelonoidis nigra, Dipsochelys spp.), Spornschildkröte (Geochelone [Centrochelys] sulcata); alle Krokodilartigen
+94
+95
 
-Meeresschildkröten (Chelonoiidae, Dermochelyidae); Galapagos- und Seychellen-Riesenschildkröten (Dipsochelys spp., Chelonoidis nigra ssp.),
-Spornschildkröte (Geochelone [Centrochelys] sulcata); alle Krokodilartigen
-(Crocodilia); Brückenechsen (Sphenodon); Drusenköpfe (Conolophus),
+38
 
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 
-35
+Tierschutzverordnung
 
 455.1
 
-Natur- und Heimatschutz
-
-Meerechsen (Amblyrhynchus cristatus), Wirtelschwanzleguane (Cyclura);
-Chamäleons, ausgenommen Chamaeleo calyptratus; Dornteufel (Moloch
-horridus), Flugdrachen (Draco); Morelia boeleni, Seeschlangen (Hydrophiinae);
+(Crocodylia); Brückenechsen (Sphenodon spp.); Drusenköpfe (Conolophus
+spp.), Meerechsen (Amblyrhynchus cristatus), Wirtelschwanzleguane (Cyclura spp.); Chamäleons, ausgenommen Chamaeleo calyptratus; Flugdrachen
+(Draco spp.), Dornteufel (Moloch horridus); Seeschlangen (Hydrophiinae);
 i.
 
 Goliathfrosch; Riesensalamander.
@@ -2540,7 +2758,7 @@ Tierbestandeskontrolle
 
 1 Wildtierhaltungen sowie Futtertierhaltungen und -zuchten müssen eine Tierbestan-
 
-deskontrolle führen, wenn sie bewilligungspflichtig sind.68
+deskontrolle führen, wenn sie bewilligungspflichtig sind.96
 2 Die Tierbestandeskontrolle muss, ausser für Fischhaltungsbetriebe, nach Tierarten
 
 Angaben enthalten über:
@@ -2548,20 +2766,20 @@ a.
 
 den Zuwachs (Datum, Geburt oder Herkunft, Anzahl);
 
-b.69 den Abgang (Datum, Name und Adresse des Abnehmers oder Tod, Ursache
+b.97 den Abgang (Datum, Name und Adresse des Abnehmers oder Tod, Ursache
 des Todes wenn bekannt, Art der Tötung, Anzahl).
 3 Die Tierbestandeskontrolle für Aquakulturbetriebe ist nach Artikel 22 Absätze 1
 
-und 2 TSV70 zu führen.71
+und 2 TSV98 zu führen.99
 
 3. Abschnitt: Bewilligungen
 Art. 94
 
 Bewilligungsverfahren
 
-1 Für das Gesuch ist die Formularvorlage des BLV nach Artikel 209 Absatz 4 zu
+1 Für das Gesuch ist die Formularvorlage des BLV nach Artikel 209a Absatz 2 zu
 
-verwenden.
+verwenden.100
 2 Das Gesuch ist an die Behörde des Kantons, in dem die Tiere gehalten werden
 
 sollen, zu richten.
@@ -2571,25 +2789,26 @@ Winterquartier oder die festen Einrichtungen für die Tiere befinden. Befinden s
 sich im Ausland, so erteilt der Kanton, in dem der Zirkus oder die fahrende Tierschau erstmals gastieren will, die Bewilligung, soweit nötig unter Berücksichtigung
 der Einfuhrbewilligung des BLV.
 
-68
-69
-70
-71
-
-36
+96
 
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
+97
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
+98
 SR 916.401
+99
 Berichtigung vom 9. April 2015 (AS 2015 1023).
+100 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 
-Tierschutzverordnung
-
-Art. 95
+39
 
 455.1
+Art. 95
+
+Schutz von Natur, Landschaft und Tieren
 
 Bewilligungsvoraussetzungen
 
@@ -2600,13 +2819,13 @@ a.
 Räume, Gehege und Einrichtungen der Art und Zahl der Tiere sowie dem
 Zweck des Betriebes entsprechen und die Tiere nicht entweichen können;
 
-b.72 in Betrieben nach Artikel 90 Absatz 2 Buchstabe b die Anzahl Tiere pro Flächeneinheit dem Futterangebot und der Beanspruchung des Bodens angepasst ist;
+b.101 in Betrieben nach Artikel 90 Absatz 2 Buchstabe b die Anzahl Tiere pro Flächeneinheit dem Futterangebot und der Beanspruchung des Bodens angepasst ist;
 c.
 
 die Tiere, soweit nötig, durch bauliche oder andere Massnahmen gegen Witterung, Störung durch Personen, übermässigen Lärm und Abgase geschützt
 sind;
 
-d.73 die personellen Anforderungen nach Artikel 85 erfüllt sind;
+d.102 die personellen Anforderungen nach Artikel 85 erfüllt sind;
 e.
 
 die regelmässige tierärztliche Überwachung nachgewiesen werden kann,
@@ -2617,16 +2836,19 @@ f.
 für befristete Tierschauen und Ausstellungen der Nachweis vorliegt, dass die
 Tiere danach anderweitig geeignet untergebracht werden können.
 
-2 Den Mindestanforderungen nach Anhang 2 nicht voll entsprechen müssen:
+2 Von
 
+den Mindestanforderungen nach Anhang 2 kann geringfügig abgewichen
+werden:
 a.
 
-Gehege für Tiere, die häufig und regelmässig in der Manege ausgebildet,
-trainiert oder vorgeführt werden, sofern die räumlichen Verhältnisse an einzelnen Gastspielorten dies nicht zulassen;
+während einer Tournee: bei Gehegen für Tiere, die häufig und regelmässig
+in der Manege ausgebildet, trainiert oder vorgeführt werden, sofern die
+räumlichen Verhältnisse an einzelnen Gastspielorten dies nicht zulassen;
 
 b.
 
-Gehege, in denen Tiere nur kurze Zeit gehalten werden.
+bei Gehegen, in denen Tiere nur kurze Zeit gehalten werden.103
 
 Art. 96
 
@@ -2644,22 +2866,23 @@ zehn Jahre für gewerbsmässige Tierhaltungen.
 
 2 Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
 
-72
-73
+101
 
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 565).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+102 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
+103 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 
-37
+40
+
+Tierschutzverordnung
 
 455.1
 
-Natur- und Heimatschutz
-
 4. Abschnitt: Fische und Panzerkrebse
-Art. 9774
+Art. 97104
 
 Anforderungen an Personen im Umgang mit Fischen und
 Panzerkrebsen
@@ -2674,7 +2897,7 @@ hält, muss über eine Ausbildung nach Artikel 197 verfügen.
 
 nicht gewerbsmässig Speisefische, Besatzfische oder Panzerkrebse fängt,
 markiert, hält, züchtet oder tötet, muss einen Sachkundenachweis nach Artikel 5a
-der Verordnung vom 24. November 199375 zum Bundesgesetz über die Fischerei
+der Verordnung vom 24. November 1993105 zum Bundesgesetz über die Fischerei
 oder nach Artikel 198 der vorliegenden Verordnung erbringen. Das Fangen und
 Töten ist ohne Sachkundenachweis gestattet, wenn im betreffenden Kanton zum
 Angeln in öffentlichen Gewässern kein Patent oder ein Kurzpatent bis zu einem
@@ -2709,20 +2932,19 @@ Kenntnissen und mit dazu geeigneten Einrichtungen und Methoden durchzuführen.
 3 Fische und Panzerkrebse müssen während des Sortierens immer im Wasser oder
 
 mindestens ausreichend befeuchtet sein.
-74
-75
-
-38
+104
 
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-SR 923.01
+105 SR 923.01
 
-Tierschutzverordnung
-
-Art. 100
+41
 
 455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Art. 100
 
 Fang
 
@@ -2731,7 +2953,7 @@ Fang
 thoden und -geräte dürfen den Tieren keine unnötigen Schäden zufügen.
 2 Zum Verzehr bestimmte Fische sind unverzüglich zu töten. Die Artikel 3 und 5b
 
-der Verordnung vom 24. November 199376 zum Bundesgesetz über die Fischerei
+der Verordnung vom 24. November 1993106 zum Bundesgesetz über die Fischerei
 regeln die Ausnahmen.
 3 Wer
 
@@ -2743,18 +2965,13 @@ eingesetzt werden, muss die Anglerinnen und Angler betreuen und über die einsch
 ser eingesetzt, so darf die Befischung erst nach einer Schonfrist von mindestens
 einem Tag erfolgen.
 
-5. Kapitel:77 Gewerbsmässiger Umgang mit Tieren
+5. Kapitel:107 Gewerbsmässiger Umgang mit Tieren
 1. Abschnitt: Betreuung, Pflege, Zucht und Haltung von Tieren
 Art. 101
 
 Bewilligungspflicht
 
-Eine kantonale Bewilligung benötigt, wer:78
-
-76
-77
-78
-
+Eine kantonale Bewilligung benötigt, wer:108
 a.
 
 ein Tierheim mit mehr als fünf Pflegeplätzen betreibt;
@@ -2775,27 +2992,30 @@ mehr als folgende Anzahl Tiere pro Jahr abgibt:
 7. die Nachzucht von mehr als fünfundzwanzig Vogelpaaren bis zur Grösse eines Nymphensittichs, von mehr als zehn Vogelpaaren, die grösser
 als Nymphensittiche sind, oder von mehr als fünf Ara- oder Kakadupaaren;
 
-d.
+d.109 …
 
-gewerbsmässig Heimtiere oder Nutzhunde züchtet oder hält;
-
-e.
-
-gewerbsmässig Klauenpflege für Rinder oder Hufpflege für Pferde durchführt, ohne über eine Ausbildung nach Artikel 192 Absatz 1 Buchstabe a zu
-verfügen.
+106
+107
 
 SR 923.01
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-Die Berichtigung vom 9. April 2015 betrifft nur den französischen Text (AS 2015 1023).
+108 Die Berichtigung vom 9. April 2015 betrifft nur den französischen Text (AS 2015 1023).
+109 Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 573).
 
-39
+42
+
+Tierschutzverordnung
+
+e.
 
 455.1
 
-Natur- und Heimatschutz
+gewerbsmässig Klauenpflege für Rinder oder Hufpflege für Equiden durchführt, ohne über eine Ausbildung nach Artikel 192 Absatz 1 Buchstabe a zu
+verfügen.
 
-Art. 101a
+Art. 101a110
 
 Bewilligungsvoraussetzungen
 
@@ -2803,9 +3023,13 @@ Die Bewilligung darf nur erteilt werden, wenn:
 a.
 
 Räume, Gehege und Einrichtungen der Art und Zahl der Tiere sowie dem
-Zweck des Betriebes entsprechen und die Tiere nicht entweichen können;
+Zweck der Tätigkeit entsprechen und die Tiere nicht entweichen können;
 
 b.
+
+die Tätigkeit zweckmässig organisiert ist und in geeigneter Weise dokumentiert wird;
+
+c.
 
 die personellen Anforderungen nach Artikel 102 erfüllt sind.
 
@@ -2813,9 +3037,9 @@ Art. 101b
 
 Gesuch und Bewilligung
 
-1 Für das Gesuch ist die Formularvorlage des BLV nach Artikel 209 Absatz 4 bezie-
+1 Für das Gesuch ist die Formularvorlage des BLV nach Artikel 209a Absatz 2
 
-hungsweise Absatz 5 zu verwenden.
+beziehungsweise Absatz 3 zu verwenden.111
 2 Die maximale Dauer der Bewilligung beträgt zehn Jahre.
 3 Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden hinsicht-
 
@@ -2832,24 +3056,48 @@ c.
 
 Umgang mit den Tieren;
 
-d.
-
-personeller Verantwortlichkeiten;
-
+d.112 personeller Anforderungen und Verantwortlichkeiten;
 e.
 
 Tierbestandeskontrolle und Dokumentation der Tätigkeit.
+
+Art. 101c113
+
+Bewilligung für gewerbsmässige Klauen- oder Hufpflege
+
+1 Die Bewilligung für die gewerbsmässige Klauenpflege für Rinder oder die ge-
+
+werbsmässige Hufpflege für Equiden gilt für die ganze Schweiz.
+2 Das Gesuch ist der Behörde im Wohnsitzkanton der Gesuchstellerin oder des
+
+Gesuchstellers einzureichen.
+
+110
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+111 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+112 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+113 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+43
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 Art. 102
 
 Personelle Anforderungen für die Betreuung, Pflege,
 Zucht und Haltung von Tieren
 
-1 In Tierheimen, bei anderer gewerbsmässiger Betreuung von Tieren sowie in ge-
+1 In Tierheimen und bei anderer gewerbsmässiger Betreuung von Tieren müssen die
 
-werbsmässigen Zuchten oder Haltungen von Heimtieren und Nutzhunden müssen
-die Tiere unter der Verantwortung einer Tierpflegerin oder eines Tierpflegers betreut
-werden.
+Tiere unter der Verantwortung einer Tierpflegerin oder eines Tierpflegers betreut
+werden.114
 2 In den folgenden Fällen genügt es, wenn die für die Tierbetreuung verantwortliche
 
 Person über eine Ausbildung nach Artikel 197 verfügt:
@@ -2857,34 +3105,18 @@ a.
 
 in Tierheimen mit maximal 19 Pflegeplätzen;
 
-b.79 bei anderer gewerbsmässiger Betreuung von höchstens 19 Tieren;
-c.
+b.115 bei anderer gewerbsmässiger Betreuung von höchstens 19 Tieren;
+c. und d.116
 
-bei gewerbsmässigen Zuchten oder Haltungen von Heimtieren und Nutzhunden, in denen nur eine Tiergruppe mit ähnlichen Haltungsansprüchen
-vorhanden ist;
-
-d.
-
-für die Abgabe von Tieren nach Artikel 101 Buchstabe c.
+…
 
 3 In Tierheimen mit maximal 5 Pflegeplätzen oder bei anderer gewerbsmässiger
 
 Betreuung von höchstens 5 Tieren genügt es, wenn die für die Tierbetreuung verantwortliche Person über die für die Haltung der betreuten Tierarten verlangte Ausbildung verfügt.
+4 Wer Tiere nach Artikel 101 Buchstabe c abgibt, muss über eine Ausbildung nach
 
-79
-
-40
-
-Die Berichtigung vom 6. Febr. 2018 betrifft nur den französischen Text (AS 2018 547).
-
-Tierschutzverordnung
-
-455.1
-
-4 Die für die Tierbetreuung verantwortliche Person in gewerbsmässigen Zuchten
-
-oder Haltungen von Wildtieren muss die Anforderungen nach Artikel 85 erfüllen.
-5 Wer gewerbsmässig Klauenpflege für Rinder oder Hufpflege für Pferde durch-
+Artikel 197 verfügen.117
+5 Wer gewerbsmässig Klauenpflege für Rinder oder Hufpflege für Equiden durch-
 
 führt, muss über eine Ausbildung nach Artikel 192 Absatz 1 Buchstabe a oder b
 verfügen.
@@ -2900,19 +3132,38 @@ a.
 in Betrieben, die gewerbsmässig mit Tieren handeln: Tierpflegerin oder
 Tierpfleger sein;
 
-b.
+b.118 im Zoofachhandel: Tierpflegerin oder Tierpfleger sein oder über ein eidgenössisches Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes
+vom 13. Dezember 2002119 (BBG) als Detailhandelsfachfrau oder Detailhandelsfachmann mit Fachrichtung Zoofachhandel verfügen, ergänzt durch
+eine Ausbildung nach Artikel 197;
+114
+115
+116
+117
+118
+119
 
-im Zoofachhandel: Tierpflegerin oder Tierpfleger sein oder über ein eidgenössisches Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes
-vom 13. Dezember 200280 (BBG) als Detailhandelsfachfrau oder Detailhandelsfachmann mit Fachrichtung Zoofachhandel verfügen, ergänzt durch eine
-vom BLV anerkannte fachspezifische Weiterbildung;
+44
 
-c.81 in Unternehmen, die Viehhandel nach Artikel 20 Absatz 2 des Tierseuchengesetzes vom 1. Juli 196682 (TSG) betreiben: über ein Viehhandelspatent
-verfügen;
-d.
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Die Berichtigung vom 6. Febr. 2018 betrifft nur den französischen Text (AS 2018 547).
+Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+SR 412.10
 
-bei zeitlich befristeten Veranstaltungen und bei der Werbung: einen Sachkundenachweis erbringen;
+Tierschutzverordnung
 
-e.83 in Betrieben, die ausschliesslich mit Speise-, Köder- oder Besatzfischen oder
+455.1
+
+c.120 in Unternehmen, die Viehhandel nach Artikel 20 Absatz 2 TSG121 betreiben:
+über ein Viehhandelspatent verfügen;
+d.122 bei Handelsveranstaltungen und in der Werbung: einen Sachkundenachweis
+erbringen;
+e.123 in Betrieben, die ausschliesslich mit Speise-, Köder- oder Besatzfischen oder
 Panzerkrebsen handeln: über eine Ausbildung nach Artikel 197 verfügen.
 Art. 104
 
@@ -2921,34 +3172,14 @@ Bewilligungspflicht
 1 Bewilligungsgesuche für den Handel oder die Werbung mit Tieren sind nach der
 
 Formularvorlage des BLV an die kantonale Behörde zu richten.
-2 Für den Viehhandel gilt das Viehhandelspatent (Art. 34 TSV84) als Bewilligung.85
+2 Für
+
+den Viehhandel gilt das Viehhandelspatent (Art. 34 TSV124) als Bewilligung.125
+
 3 Für Tierbörsen, Kleintiermärkte sowie für Tierausstellungen, bei denen mit Tieren
 
 gehandelt wird, ist eine Bewilligung nach Artikel 13 TSchG nötig. Diese ist von der
 Veranstalterin oder vom Veranstalter zu beantragen.
-80
-81
-82
-83
-84
-85
-
-SR 412.10
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 565).
-SR 916.40
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-SR 916.401
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-41
-
-455.1
-
-Natur- und Heimatschutz
-
 4 Die kantonale Behörde entscheidet, ob zusätzliche Unterlagen eingereicht werden
 
 müssen.
@@ -2972,11 +3203,39 @@ c.
 beim Handel die verantwortliche Person ihren Wohn- oder Geschäftssitz in
 der Schweiz hat;
 
-d.86 bei der Werbung gesichert ist, dass die Tiere nicht leiden, Schaden nehmen
+d.126 bei der Werbung gesichert ist, dass die Tiere nicht leiden, Schaden nehmen
 oder ihre Würde anderweitig missachtet wird sowie die Transportbedingungen erfüllt sind.
 2 Die für die Betreuung der Tiere verantwortliche Person muss eine Ausbildung nach
 
 Artikel 103 nachweisen.
+
+120
+121
+122
+123
+124
+125
+126
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+SR 916.40
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+SR 916.401
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+45
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Art. 106
 
 Bewilligung
@@ -3026,33 +3285,34 @@ personeller Anforderungen betreffend Tierpflege.
 Tieren gehandelt wird, muss die verantwortliche Person eine Liste führen, in der für
 jede ausstellende Person deren Adresse, die mitgeführten Tierarten und die Anzahl
 Tiere festgehalten sind. Die Liste ist der Behörde auf Verlangen vorzuweisen.
-86
-
-42
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
 Art. 107
-
-455.1
 
 Meldung wesentlicher Änderungen
 
 Wesentliche Änderungen betreffend die Zahl oder Art der Tiere, die Art ihres Einsatzes, die Räume, Gehege oder Einrichtungen oder die Voraussetzungen betreffend
 Tierpflege sind im Voraus zu melden. Die kantonale Behörde entscheidet, ob eine
 neue Bewilligung notwendig ist.
-Art. 108
+Art. 108127
 
 Tierbestandeskontrolle
 
-Tierhandlungen müssen für alle Wildtierarten nach den Artikeln 89 und 92 Absatz 2
-sowie für Hauskaninchen, Haushunde und Hauskatzen eine Tierbestandeskontrolle
-führen, die nach Tierarten Angaben enthält über Zugänge und Abgänge. Anzugeben
-sind Datum, Anzahl, Grund des Zuganges, Herkunft und Grund des Abganges.
-Art. 10987
+Betriebe, die mit Tieren handeln, müssen für alle Wildtierarten nach den Artikeln 89
+und 92 Absatz 1 sowie für Hauskaninchen, Haushunde und Hauskatzen eine Tierbestandeskontrolle führen, die nach Tierarten Angaben enthält über Zugänge und
+Abgänge. Anzugeben sind Datum, Anzahl, Grund des Zuganges, Herkunft und
+Grund des Abganges.
+
+127
+
+46
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
+
+Art. 109128
+
+455.1
 
 Haltebewilligung der erwerbenden Person
 
@@ -3065,14 +3325,20 @@ Altersgrenze für erwerbende Personen
 
 Tiere dürfen nicht ohne ausdrückliche Zustimmung der Inhaber der elterlichen
 Gewalt an Personen unter 16 Jahren verkauft werden.
-Art. 11188
+Art. 111129
 
 Informationspflicht
 
-Wer Heim- und Wildtiere gewerbsmässig verkauft, hat schriftlich über die Bedürfnisse, die angemessene Betreuung und die tiergerechte Haltung der betroffenen
+1 Wer Heim- und Wildtiere gewerbsmässig verkauft, hat schriftlich über die Bedürf-
+
+nisse, die angemessene Betreuung und die tiergerechte Haltung der betroffenen
 Tierart sowie über die entsprechenden rechtlichen Grundlagen zu informieren. Nicht
 informiert werden müssen Personen, die über eine Bewilligung nach Artikel 13
 TSchG oder nach Artikel 89 oder 90 dieser Verordnung verfügen.
+2 Wer Gehege für Heim- oder Wildtiere gewerbsmässig verkauft, hat schriftlich über
+
+die tiergerechte Haltung der betroffenen Tierart sowie über die entsprechenden
+rechtlichen Grundlagen zu informieren.130
 
 6. Kapitel:
 Tierversuche, gentechnisch veränderte Tiere und belastete Mutanten
@@ -3082,10 +3348,6 @@ Art. 112
 Geltungsbereich
 
 Die Vorschriften dieses Kapitels gelten für:
-
-87
-88
-
 a.
 
 Wirbeltiere;
@@ -3093,17 +3355,6 @@ Wirbeltiere;
 b.
 
 Panzerkrebse und Kopffüsser;
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-43
-
-455.1
-
-Natur- und Heimatschutz
 
 c.
 
@@ -3119,7 +3370,22 @@ Art. 113
 Zulässige Abweichungen von den Bestimmungen dieser Verordnung
 
 Abweichungen von den Bestimmungen dieser Verordnung zu Tierhaltung, Umgang,
-Zucht, Raumanforderungen, Transport, Herkunft und Markierung sind bei Versuchstieren zulässig, soweit sie zum Erreichen des Versuchsziels nötig und bewilligt sind.
+Zucht, Raumanforderungen, Transport, Herkunft und Markierung sind bei Versuchs128
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+129 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+130 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+47
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+tieren zulässig, soweit sie zum Erreichen des Versuchsziels nötig und bewilligt sind.
 Sie sind im Einzelfall zu begründen und sollen so kurz wie möglich dauern.
 
 2. Abschnitt:
@@ -3167,21 +3433,28 @@ Versuchstierhaltungen
 nach Artikel 197 in Versuchstierkunde verfügen. Davon ausgenommen sind:
 a.
 
-44
-
 Personen mit einer Ausbildung als Versuchsleiterin oder -leiter;
 
-Tierschutzverordnung
-
-455.1
-
-b.89 in Versuchstierhaltungen ohne belastete Linien oder Stämme und ohne andere Tiere, die einer speziellen Betreuung und Pflege bedürfen: Tierpflegerinnen und Tierpfleger sowie Personen, die nachweislich über die verlangten
+b.131 in Versuchstierhaltungen ohne belastete Linien oder Stämme und ohne andere Tiere, die einer speziellen Betreuung und Pflege bedürfen: Tierpflegerinnen und Tierpfleger sowie Personen, die nachweislich über die verlangten
 Kenntnisse und Fähigkeiten zur fachgerechten Betreuung der Tiere verfügen.
 2 Die kantonale Behörde verordnet eine zusätzliche Ausbildung, wenn Umfang der
 
 Tierhaltung, Tierart, Tiermodell oder andere Gründe besondere Kenntnisse und
-Fähigkeiten voraussetzen.90
+Fähigkeiten voraussetzen.132
+131
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+132 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+48
+
+Tierschutzverordnung
+
 Art. 116
+
+455.1
 
 Anforderungen an Personen, die Versuchstiere betreuen
 
@@ -3191,8 +3464,8 @@ Person Tierpflegerin oder Tierpfleger sein.
 2 Die Zahl der Tierpflegerinnen und Tierpfleger muss eine geregelte Stellvertretung
 
 erlauben, insbesondere bei der Überwachung von gentechnisch veränderten Tieren
-nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 9. Mai 201291 und
-belasteten Mutanten sowie für die vorgeschriebenen Dokumentationsarbeiten.92
+nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 9. Mai 2012133 und
+belasteten Mutanten sowie für die vorgeschriebenen Dokumentationsarbeiten.134
 Art. 117
 
 Anforderungen an Räume und Gehege
@@ -3209,36 +3482,14 @@ sen den Bedürfnissen der Tiere angepasst werden können.
 3 Die Räume und Gehege müssen den Anforderungen in Anhang 3 entsprechen und
 
 es erlauben, das Befinden aller Tiere zu überprüfen, ohne sie erheblich zu stören.
-Für Tierarten, die nicht in Anhang 3 aufgeführt sind, gelten die Mindestanforderungen nach den Anhängen 1 und 2.93
+Für Tierarten, die nicht in Anhang 3 aufgeführt sind, gelten die Mindestanforderungen nach den Anhängen 1 und 2.135
 4 Versuchstierhaltungen müssen über ausreichend Räume und Einrichtungen verfü-
 
 gen oder solche nutzen können, damit:
 a.
 
-89
-90
-91
-92
-93
-
 kranke Tiere und Tiere mit unklarem Hygienestatus abgesondert werden
 können;
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-SR 814.912
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 9. Mai 2012, in
-Kraft seit 1. Juni 2012 (AS 2012 2777).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-45
-
-455.1
-
-Natur- und Heimatschutz
 
 b.
 
@@ -3257,6 +3508,22 @@ bewilligten Versuchstierhaltungen oder gleichwertigen ausländischen Versuchstie
 3 Wildtiere dürfen zur Verwendung in Tierversuchen nur gefangen werden, wenn sie
 
 einer Art angehören, die schwierig in genügender Zahl zu züchten ist.
+
+133
+134
+
+SR 814.912
+Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 9. Mai 2012, in
+Kraft seit 1. Juni 2012 (AS 2012 2777).
+135 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+49
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 4 Primaten dürfen nur in Tierversuchen eingesetzt werden, wenn sie gezüchtet wor-
 
 den sind.
@@ -3300,22 +3567,19 @@ Bewilligung für Versuchstierhaltungen
 1 Wer Versuchstiere hält, züchtet oder mit ihnen handelt, benötigt eine kantonale
 
 Bewilligung.
+2 Für das Gesuch ist die Formularvorlage des BLV nach Artikel 209a Absatz 2 zu
 
-46
-
-455.1
-
-Tierschutzverordnung
-
-2 Das Gesuch ist über das Informationssystem E-Tierversuche einzureichen. Die
-
-kantonale Behörde kann in begründeten Fällen Gesuche nach der Formularvorlage
-des BLV in Papierform zulassen.
+verwenden.136
 3 Versuchstierhaltungen
 
 werden bewilligt, wenn die folgenden Voraussetzungen
 
 erfüllt sind:
+
+136
+
+50
+
 a.
 
 die Anforderungen an die Haltung, den Umgang, die Räumlichkeiten und
@@ -3332,6 +3596,13 @@ die personellen Anforderungen;
 d.
 
 die Führung einer geeigneten Tierbestandeskontrolle.
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
+
+455.1
 
 4 Die Bewilligung wird auf den Namen der Leiterin oder des Leiters der Versuchs-
 
@@ -3370,28 +3641,21 @@ Heimtierhaltungen, in denen vereinzelt oder vorübergehend Tiere zu Versuchszwec
 3. Abschnitt:
 Haltung und Zucht von gentechnisch veränderten Tieren und
 belasteten Mutanten sowie Handel mit ihnen
-Art. 12394
+Art. 123137
 
-Nachweis der gentechnischen Veränderung
+Gentechnisch veränderte Tiere
 
-Nachkommen aus Linien oder Stämmen mit gentechnisch veränderten Tieren nach
-Artikel 3 Buchstabe d der Einschliessungsverordnung vom 9. Mai 201295 gelten als
-gentechnisch verändert, bis nachgewiesen ist, dass sie die genetische Veränderung
-des Elterntieres nicht tragen.
+1 Nachkommen
 
-94
-95
+aus Linien oder Stämmen mit gentechnisch veränderten Tieren
+gelten als gentechnisch verändert, bis nachgewiesen ist, dass sie die genetische
+Veränderung des Elterntieres nicht tragen.
 
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 9. Mai 2012, in
-Kraft seit 1. Juni 2012 (AS 2012 2777).
-SR 814.912
+2 Tiere,
 
-47
-
-455.1
-
-Natur- und Heimatschutz
-
+deren genetisches Material in den Keimzellen durch NukleinsäurenRekombinationstechniken verändert wurde, unterstehen denselben Bestimmungen
+wie gentechnisch veränderte Tiere, auch wenn keine ausserhalb der Zelle erzeugten
+Nukleinsäuresequenzen eingefügt wurden.
 Art. 124
 
 Belastungserfassung
@@ -3407,6 +3671,18 @@ der Bestandeskontrolle.
 veränderten Tieren und belasteten Mutanten fest. Die Belastungserfassung ist nach
 Tierart, Alter der Tiere, bestehenden Kenntnissen zur Linie oder zum Stamm sowie
 nach dem Umfang der geplanten Verwendung zu differenzieren.
+
+137
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+51
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 3 Bei der Abgabe von gentechnisch veränderten Tieren oder belasteten Mutanten an
 
 Dritte muss eine Zusammenfassung der Dokumentation zur Belastungserfassung
@@ -3461,13 +3737,6 @@ nach Artikel 137 die Schwere der Belastung gegenüber dem Nutzen abzuwägen.
 Dabei ist insbesondere zu berücksichtigen, ob die Tiere zusätzlich zur genetisch
 bedingten Beeinträchtigung des Wohlergehens künftig versuchsbedingt weitere
 Beeinträchtigungen erfahren.
-
-48
-
-Tierschutzverordnung
-
-455.1
-
 2 Die Behörde überweist die Meldung über belastete Linien oder Stämme an die
 
 kantonale Tierversuchskommission und entscheidet auf Grund des Antrags der
@@ -3478,9 +3747,15 @@ des Stamms.
 haltung ausgestellt und kann mit Bedingungen und Auflagen verbunden werden.
 4 Verfügte
 
+integrieren.
+
+52
+
 Bedingungen und Auflagen sind in die Belastungsdokumentation zu
 
-integrieren.
+Tierschutzverordnung
+
+455.1
 
 4. Abschnitt: Durchführung von Tierversuchen
 Art. 128
@@ -3515,18 +3790,60 @@ die gleichzeitige Durchführung mehrerer Versuche.
 2 Werden die Tiere nicht im Institut oder Laboratorium gehalten, so muss die Ver-
 
 suchstierhaltung örtlich nahe gelegen sein.
-Art. 129
+Art. 129138
 
 Bezeichnung der verantwortlichen Personen
 
-1 In Instituten und Laboratorien ist für den Tierversuchsbereich eine Bereichsleiterin
+1 In jedem Institut oder Laboratorium ist eine Tierschutzbeauftragte oder ein Tier-
 
-oder ein Bereichsleiter zu bezeichnen.
-2 Für jeden Tierversuch ist eine Versuchsleiterin oder ein Versuchsleiter zu bezeich-
+schutzbeauftragter zu bezeichnen; die Stellvertretung ist zu regeln.
+2 In jedem Institut oder Laboratorium ist für den Tierversuchsbereich eine Bereichs-
+
+leiterin oder ein Bereichsleiter zu bezeichnen.
+3 Für jeden Tierversuch ist eine Versuchsleiterin oder ein Versuchsleiter zu bezeich-
 
 nen; die Stellvertretung ist zu regeln. Werden mehrere Versuchsleiterinnen und
 Versuchsleiter bezeichnet, so muss ihr Verantwortungsbereich eindeutig festgelegt
 sein.
+Art. 129a139
+
+Zuständigkeit der oder des Tierschutzbeauftragten
+
+Die oder der Tierschutzbeauftragte stellt sicher, dass:
+a.
+
+die Bewilligungsgesuche für Tierversuche vollständig sind;
+
+b.
+
+in den Bewilligungsgesuchen insbesondere die Angaben für die Beurteilung
+des unerlässlichen Masses nach Artikel 137 ausgeführt werden.
+
+138
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+139 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+53
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Art. 129b140
+
+Anforderungen an Tierschutzbeauftragte
+
+1 Tierschutzbeauftragte müssen über einen Hochschulabschluss, der Grundwissen in
+
+den Fächern Anatomie, Physiologie, Zoologie und Verhaltenskunde, Genetik und
+Molekularbiologie sowie Hygiene und Biostatistik umfasst, und über eine Ausbildung nach Artikel 197 in der Leitung von Tierversuchen verfügen.
+2 Voraussetzungen für die Zulassung zur Ausbildung nach Artikel 197 sind die
+
+absolvierte Ausbildung als versuchsdurchführende Person sowie eine dreijährige
+praktische Erfahrung mit Tierversuchen.
 Art. 130
 
 Zuständigkeit der Bereichsleiterin oder des Bereichsleiters
@@ -3541,11 +3858,6 @@ b.
 
 das Einhalten der Vorschriften der Tierschutzgesetzgebung und der mit der
 Bewilligung verbundenen Bedingungen und Auflagen;
-49
-
-455.1
-
-Natur- und Heimatschutz
 
 c.
 
@@ -3579,15 +3891,26 @@ Art. 132
 
 Anforderungen an Versuchsleiterinnen und Versuchsleiter
 
-1 Versuchsleiterinnen und Versuchsleiter müssen über einen Hochschulabschluss,
+1 Versuchsleiterinnen und Versuchsleiter müssen die Anforderungen nach Artikel
 
-der Grundwissen in den Fächern Anatomie, Physiologie, Zoologie und Verhaltenskunde, Genetik und Molekularbiologie sowie Hygiene und Biostatistik umfasst, und
-über eine tierversuchsorientierte Weiterbildung verfügen. Voraussetzung für die
-Zulassung zur Weiterbildung ist die absolvierte Ausbildung als versuchsdurchführende Person sowie eine dreijährige praktische Erfahrung mit Tierversuchen.
+129b erfüllen.141
 2 Für die Leitung von Tierversuchen mit wenig verwendeten Tierarten oder mit nicht
 
 standardmässigen experimentellen Methoden ist zusätzlich der Nachweis der speziellen Kenntnis zu erbringen.
+140
+
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+141 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+54
+
+Tierschutzverordnung
+
 Art. 133
+
+455.1
 
 Zuständigkeit der versuchsdurchführenden Person
 
@@ -3611,19 +3934,13 @@ Art. 134
 
 Anforderungen an die versuchsdurchführenden Personen
 
-1 Die versuchsdurchführenden Personen müssen über eine Ausbildung nach Arti-
+1 Die versuchsdurchführenden Personen müssen über eine Ausbildung nach Artikel
 
-kel 197 verfügen.
+197 in der Durchführung von Tierversuchen verfügen.142
 2 Für die Durchführung von Tierversuchen mit wenig verwendeten Tierarten oder
 
 mit nicht standardmässigen experimentellen Methoden ist zusätzlich der Nachweis
 der speziellen Kenntnis zu erbringen.
-50
-
-Tierschutzverordnung
-
-455.1
-
 3 Die Zahl der versuchsdurchführenden Personen richtet sich nach der Anzahl und
 
 der Aufwändigkeit der durchzuführenden Eingriffe und Massnahmen; sie muss eine
@@ -3657,6 +3974,17 @@ sind sie aus dem Versuch zu nehmen und allenfalls zu töten.
 fügige Schmerzen, so dürfen sie, soweit es die Zielsetzung des Versuches zulässt,
 nur unter lokaler oder allgemeiner Schmerzausschaltung und mit anschliessender
 ausreichender Schmerzbekämpfung vorgenommen werden.
+142
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+55
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 6 Technisch schwierig durchzuführende Eingriffe oder Massnahmen dürfen nur von
 
 dafür ausgebildeten Personen vorgenommen werden.
@@ -3673,19 +4001,7 @@ wird.
 
 Schäden oder Angst zur Folge haben, dürfen nicht in Räumen durchgeführt werden,
 in denen Tiere gehalten werden. Das BLV kann Ausnahmen festlegen für Massnahmen und Eingriffe, die für die Tiere im gleichen Raum keine übermässige Belastung
-darstellen, wie insbesondere Markieren, Verabreichungen und Probenahmen.96
-
-96
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-51
-
-455.1
-
-Natur- und Heimatschutz
-
+darstellen, wie insbesondere Markieren, Verabreichungen und Probenahmen.143
 Art. 136
 
 Belastende Tierversuche
@@ -3743,7 +4059,19 @@ ist oder bei denen die Zucht nur mittels In-vitro-Fertilisation möglich ist.
 2 Das BLV legt für die Beurteilung der Verhältnismässigkeit eines Versuchs Belas-
 
 tungskategorien nach der Schwere der Belastung fest.
+
+143
+
+56
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
 Art. 137
+
+455.1
 
 Kriterien für die Beurteilung des unerlässlichen Masses von
 belastenden Tierversuchen
@@ -3773,14 +4101,8 @@ geeignet sein, das Versuchsziel zu erreichen.
 
 a.
 
-52
-
 die kleinste notwendige Anzahl Tiere eingesetzt und die geringstmögliche
 Belastung der Tiere angestrebt wird;
-
-Tierschutzverordnung
-
-455.1
 
 b.
 
@@ -3823,7 +4145,19 @@ zu militärischen Zwecken.
 
 2 Die Erzeugung von gentechnisch veränderten Tieren ist nur zulässig für Zwecke
 
-nach Artikel 9 des Gentechnikgesetzes vom 21. März 200397.98
+nach Artikel 9 des Gentechnikgesetzes vom 21. März 2003144.145
+144
+145
+
+SR 814.91
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+57
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 5. Abschnitt: Bewilligung von Tierversuchen
 Art. 139
@@ -3835,10 +4169,6 @@ Bewilligungsverfahren
 tem E-Tierversuche einzureichen. Die kantonale Behörde kann in begründeten
 Fällen Gesuche nach der Formularvorlage des BLV in Papierform zulassen.
 1bis Das Gesuch muss für jeden Tierversuch enthalten:
-
-97
-98
-99
 
 a.
 
@@ -3858,18 +4188,7 @@ die geplante Anzahl Tiere pro Tierart; und
 
 e.
 
-den voraussichtlichen Schweregrad der Belastung.99
-SR 814.91
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014
-(AS 2013 3709).
-
-53
-
-455.1
-
-Natur- und Heimatschutz
+den voraussichtlichen Schweregrad der Belastung.146
 
 2 Betrifft ein Tierversuch, durch Änderung des Aufenthaltsorts der Tiere während
 
@@ -3891,6 +4210,10 @@ Art. 140
 Bewilligungsvoraussetzungen für Tierversuche
 
 1 Ein belastender Tierversuch wird bewilligt, wenn:
+
+146
+
+58
 
 a.
 
@@ -3917,6 +4240,13 @@ f.
 
 die Anforderungen an die Haltung, den Umgang, die Räumlichkeiten und
 Gehege, die Herkunft und die Markierung erfüllt sind;
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014
+(AS 2013 3709).
+
+Tierschutzverordnung
+
+455.1
 
 g.
 
@@ -3947,12 +4277,6 @@ ausgestellt.
 schlossener Fragestellung oder mit fest umrissener Zielsetzung. Sie wird auf höchstens drei Jahre befristet.
 3 Notwendige Abweichungen von folgenden Bestimmungen sind in der Bewilligung
 festzuhalten:
-
-54
-
-Tierschutzverordnung
-
-455.1
 
 a.
 
@@ -4007,6 +4331,12 @@ h.
 
 Aufzeichnung der Versuchsdurchführung.
 
+59
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Art. 142
 
 Vereinfachte Bewilligung zum Erzeugen gentechnisch veränderter
@@ -4020,7 +4350,7 @@ a.
 
 nur anerkannte gentechnische Methoden eingesetzt werden;
 
-b.100 keine unzulässigen Zwecke verfolgt werden und die Würde des Tieres geachtet wird;
+b.147 keine unzulässigen Zwecke verfolgt werden und die Würde des Tieres geachtet wird;
 c.
 
 die Durchführungsbestimmungen für Tierversuche eingehalten sind;
@@ -4029,10 +4359,8 @@ d.
 
 die Voraussetzungen, die Institute und Laboratorien für Tierversuche erfüllen müssen, eingehalten sind;
 
-e.
-
-die Anforderungen betreffend Versuchsleiterin oder -leiter und versuchsdurchführende Personen erfüllt sind; und
-
+e.148 die Anforderungen an die Tierschutzbeauftragte oder den Tierschutzbeauftragten, die Leiterin oder den Leiter der Versuchstierhaltung, die Versuchsleiterin oder den Versuchsleiter und die versuchsdurchführenden Personen
+erfüllt sind; und
 f.
 
 Aufzeichnungen nach Artikel 144 geführt werden.
@@ -4041,17 +4369,6 @@ Aufzeichnungen nach Artikel 144 geführt werden.
 3 Die Artikel 136, 137, 139 und 140 finden keine Anwendung. Das Bewilligungs-
 
 verfahren richtet sich nach Artikel 122.
-100
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-55
-
-455.1
-
-Natur- und Heimatschutz
-
 4 Das BLV bestimmt nach Anhörung der interessierten Kreise, welche gentech-
 
 nischen Methoden als anerkannt gelten.
@@ -4082,7 +4399,21 @@ deskontrolle nach Linie oder Stamm getrennt zu erfassen.
 3 Die Aufzeichnungen sind leicht verständlich zu gestalten und den Vollzugsbehör-
 
 den zur Verfügung zu halten. Sie müssen während drei Jahren aufbewahrt werden.
+
+147
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+148 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+60
+
+Tierschutzverordnung
+
 Art. 144
+
+455.1
 
 Aufzeichnungen zum Tierversuch
 
@@ -4123,8 +4454,6 @@ Versuchsende (Datum).
 
 2 Die Aufzeichnungen müssen:
 
-56
-
 a.
 
 anhand der Käfigbeschriftung oder der Markierung der Tiere nachvollziehbar sein;
@@ -4137,11 +4466,7 @@ c.
 
 während drei Jahren nach Ablauf der Bewilligung aufbewahrt werden.
 
-Tierschutzverordnung
-
 Art. 145
-
-455.1
 
 Meldungen
 
@@ -4161,12 +4486,23 @@ Tiere, jeweils bis Ende Februar des folgenden Jahres.
 2 Die Bereichsleiterin oder der Bereichsleiter muss der kantonalen Behörde über das
 Informationssystem E-Tierversuche für jeden Tierversuch melden:
 
-a.101 den Abschluss eines Versuchs oder einer Versuchsreihe, die Angaben über
+a.149 den Abschluss eines Versuchs oder einer Versuchsreihe, die Angaben über
 die Versuchstätigkeit im laufenden Kalenderjahr, die endgültigen Angaben
 zur Anzahl Tiere pro Tierart und zum Schweregrad der Belastung sowie die
 Bestätigung der Richtigkeit der Angaben nach Artikel 139 Absatz 1bis Buchstaben a–c: innerhalb von zwei Monaten nach Beendigung des Versuchs oder
 der Versuchsreihe, spätestens aber innerhalb von zwei Monaten nach Ablauf
 der Bewilligung;
+149
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014
+(AS 2013 3709).
+
+61
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 b.
 
 bei Versuchen, die sich über mehrere Jahre erstrecken, jeweils bis Ende Februar die Angaben über die Versuchstätigkeit im abgelaufenen Kalenderjahr.
@@ -4189,24 +4525,12 @@ Tiere mit anerkannten Methoden nach Artikel 142 mit den entsprechenden Gesuchsun
 b.
 
 jeweils bis Ende April: die Meldungen nach Absatz 1 Buchstabe b und nach
-Absatz 2 Buchstabe b.102
+Absatz 2 Buchstabe b.150
 
 5 Das BLV kann nach Anhören der kantonalen Behörden festlegen, welche Angaben
 
 in anderer als der elektronischen Form übermittelt werden können.
-101
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014
-(AS 2013 3709).
-102 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014,
-Bst. a Ziff. 3 in Kraft seit 1. Mai 2014 (AS 2013 3709).
-
-57
-
-455.1
-Art. 145a103
-
-Natur- und Heimatschutz
+Art. 145a151
 
 Information der Öffentlichkeit
 
@@ -4228,6 +4552,20 @@ Statistik
 Angaben enthalten, mit denen die Anwendung der Tierschutzgesetzgebung in den
 Bereichen Tierversuche, Versuchstiere und gentechnisch veränderte Tiere beurteilt
 werden kann.
+
+150
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014,
+Bst. a Ziff. 3 in Kraft seit 1. Mai 2014 (AS 2013 3709).
+151 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+62
+
+Tierschutzverordnung
+
+455.1
+
 2 Das
 
 BLV berücksichtigt bei der Erstellung und Veröffentlichung der Statistik
@@ -4260,17 +4598,6 @@ beiziehen.
 für die Biotechnologie im Ausserhumanbereich zusammen und tauscht mindestens
 einmal jährlich den Stand der Arbeiten betreffend gentechnisch veränderter Tiere
 mit ihr aus.
-103
-
-58
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
-455.1
-
 5 Beanspruchen Kantone die Dienste der Kommission, so werden ihnen die Kosten
 
 nach den Ansätzen des Bundes belastet.
@@ -4284,16 +4611,26 @@ arbeiterinnen und Mitarbeiter der kantonalen Bewilligungsbehörden sein. Die kan
 2 Die Mitglieder der kantonalen Kommissionen für Tierversuche müssen nach der
 
 Wahl einen eintägigen, durch das BLV veranstalteten Einführungskurs absolvieren.
-3 Die Mitglieder müssen sich innerhalb von vier Jahren über vier Tage Fortbildung
+3 Die Mitglieder müssen innerhalb von vier Jahren vier Tage Weiterbildung zu
 
-zu Themen im Bereich der theoretischen Ausbildung nach Artikel 132 oder 134
-ausweisen.104
+Themen im Bereich der theoretischen Ausbildung nach Artikel 132 oder 134 nachweisen.152
+
+152
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+63
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 7. Kapitel: Tiertransporte
 1. Abschnitt: Ausbildung und Verantwortlichkeiten beim Tiertransport
-Art. 150
+Art. 150153
 
-Aus- und Fortbildung des Viehhandels- und Transportpersonals
+Aus- und Weiterbildung des Viehhandels- und Transportpersonals
 
 1 In
 
@@ -4302,7 +4639,7 @@ Betreuerinnen und Betreuer von Tieren sowie eine weitere Person in leitender Fun
 oder ein Mitglied der Geschäftsleitung, über eine Ausbildung nach Artikel 197
 verfügen. Die Ausbildung muss aufgabenspezifisch erfolgen.
 
-2 Wer Tiere gewerbsmässig transportiert, muss für die Aus- und Fortbildung der
+2 Wer Tiere gewerbsmässig transportiert, muss für die Aus- und Weiterbildung der
 
 Mitarbeiterinnen und Mitarbeiter sorgen.
 Art. 151
@@ -4330,17 +4667,8 @@ Verantwortlichkeit der Fahrerinnen und Fahrer
 1 Die Fahrerin oder der Fahrer muss:
 
 a.
-104
 
 sich vergewissern, dass die notwendigen Dokumente vorhanden sind;
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-59
-
-455.1
-
-Natur- und Heimatschutz
 
 b.
 
@@ -4356,13 +4684,27 @@ d.
 der Empfängerin oder dem Empfänger die Ankunft der Tiere umgehend
 melden;
 
-e.105 bei der Übergabe von Klauentieren sowie von Tieren, die zur Schlachtung
-transportiert werden, die Fahrzeit schriftlich festhalten.
+e.154 bei der Übergabe von Klauentieren sowie von Tieren, die zur Schlachtung
+transportiert werden, die Fahrzeit und die Dauer des Transports schriftlich
+festhalten.
 2 Die Fahrerin oder der Fahrer ist von der Übernahme bis zur Ablieferung an die
 
 Empfängerin oder den Empfänger für die Unterbringung und Betreuung der Tiere
 verantwortlich.
-Art. 152a106
+153
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+154 Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I
+der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+
+64
+
+Tierschutzverordnung
+
+Art. 152a155
+
+455.1
 
 Zulässige Dauer des Transports
 
@@ -4403,18 +4745,6 @@ sein, die für das Wohlergehen der Tiere während des Transportes verantwortlich
 2 Die verantwortliche Person muss den Vollzugsorganen jederzeit Auskunft über
 
 Organisation und Durchführung des Transports geben können.
-105
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I
-der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4245).
-106 Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I
-der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4245).
-
-60
-
-Tierschutzverordnung
-
-455.1
 
 2. Abschnitt: Umgang mit den Tieren
 Art. 155
@@ -4429,7 +4759,18 @@ ohne Schaden überstehen.
 ihren Eltern abhängig sind, und geschwächte Tiere dürfen nur unter besonderen
 Vorsichtsmassnahmen transportiert werden. Verletzte und kranke Tiere dürfen nur
 zwecks Behandlung oder Schlachtung so weit als nötig, unter besonderen Vorsichtsmassnahmen transportiert werden.
+
+155
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I
+der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4245).
+
+65
+
+455.1
 Art. 156
+
+Schutz von Natur, Landschaft und Tieren
 
 Vorbereitung der Tiere
 
@@ -4474,20 +4815,28 @@ Ein- und Ausladen der Tiere
 
 gleitsichere Rampen ein- und ausgeladen werden, wenn der Abstand vom Boden zur
 Oberkante der Ladebrücke 25 cm oder mehr misst. Misst der Abstand weniger als
-
-61
-
-455.1
-
-Natur- und Heimatschutz
-
-25 cm, so müssen keine Rampen verwendet werden, wenn die Tiere vorwärts einund aussteigen können.107
+25 cm, so müssen keine Rampen verwendet werden, wenn die Tiere vorwärts einund aussteigen können.156
 1bis Die Rampen dürfen nicht zu steil und die Spalten nicht so weit sein, dass die
-Tiere sich verletzen können.108
+Tiere sich verletzen können.157
 1ter Die Rampen müssen mit geeigneten Querleisten versehen sein, wenn das Gefälle
 
 10 Grad überschreitet, und mit einem der Grösse und dem Gewicht der Tiere angepassten Seitenschutz versehen sein, ausser wenn die Tiere von Hand geführt werden,
-an den Transport gewöhnt sind und die Höhe der Ladebrücke 50 cm nicht übersteigt.109
+an den Transport gewöhnt sind und die Höhe der Ladebrücke 50 cm nicht übersteigt.158
+156
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+157 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+158 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+66
+
+Tierschutzverordnung
+
+455.1
+
 2 Das Innere der Transporteinheit ist beim Verladen gut zu beleuchten, ohne dass die
 
 Tiere geblendet werden.
@@ -4497,11 +4846,11 @@ Art. 160
 
 Umgang mit bestimmten Tierarten
 
-1 Pferde,
+1 Equiden müssen während des Transports angebunden werden; davon ausgenom-
 
-ausgenommen Jungtiere, müssen während des Transports angebunden
-werden. Das Anbinden an Strick- oder Knotenhalftern oder am Zaumzeug ist verboten.110
-
+men sind Jungtiere bis zum Beginn der regelmässigen Nutzung, längstens jedoch bis
+zum Alter von 30 Monaten. Das Anbinden an Strick- oder Knotenhalftern oder am
+Zaumzeug ist verboten.159
 2 Rinder dürfen nicht an den Hörnern oder am Nasenring und nicht mit Schnüren
 
 angebunden werden.
@@ -4528,25 +4877,8 @@ nicht vorgängig an den Transport gewöhnt worden ist.
 7 Lebende Frösche dürfen nicht aufeinander geschichtet transportiert werden. Kann
 
 die Haufenbildung während des Transports nicht verhindert werden, so sind die
-107
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-108 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-109 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-110 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-62
-
-Tierschutzverordnung
-
-455.1
-
 Tiere am Bestimmungsort unverzüglich aus den Transportbehältern herauszunehmen
-und in eine geeignete Umgebung zu verbringen.111
+und in eine geeignete Umgebung zu verbringen.160
 8 Werden Tiere während eines Versuchs oder belastete Mutanten transportiert, so
 
 sind die notwendigen Massnahmen zu treffen, damit ihr Wohlergehen möglichst
@@ -4559,6 +4891,19 @@ Art. 161
 Fahrweise
 
 1 Die Fahrweise muss die Tiere schonen.
+159
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+160 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+67
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 2 Bahnwagen sind beim Zusammenstellen der Züge möglichst wenig und stossfrei
 
 zu verschieben.
@@ -4592,20 +4937,11 @@ Transportmittel
 
 1 Transportmittel müssen folgenden Anforderungen genügen:
 
+68
+
 a.
 
-111
-
 Alle Teile, mit denen Tiere in Kontakt kommen, müssen aus gesundheitsunschädlichem Material hergestellt und so beschaffen sein, dass die Verletzungsgefahr gering ist.
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-63
-
-455.1
-
-Natur- und Heimatschutz
 
 b.
 
@@ -4629,9 +4965,13 @@ f.
 
 Die Tiere müssen genügend Raum haben. Für Nutztiere müssen die in Anhang 4 aufgeführten Mindestanforderungen erfüllt sein. Wenn die Tiere
 mehr als das Doppelte der Mindestladefläche nach Anhang 4 zur Verfügung
+
+Tierschutzverordnung
+
+455.1
+
 haben, müssen Trennwände eingesetzt werden. Den je nach Tierart unterschiedlichen Bedürfnissen, den klimatischen Verhältnissen und namentlich
 dem Schurzustand ist Rechnung zu tragen.
-
 g.
 
 Die Transportmittel müssen geeignet platzierte Öffnungen aufweisen, die
@@ -4661,23 +5001,11 @@ Bedeutung gut sichtbar angebracht sein.
 
 Aufenthaltsort dienen, wenn die Tiere über die in Anhang 1 aufgeführten Mindestmasse für die Haltung verfügen, Zugang zu Wasser und nötigenfalls zu Milch haben
 sowie in den der Tierart entsprechenden Zeitintervallen gefüttert werden. Ausserdem
-müssen die Anforderungen an ein den Tieren angepasstes Klima erfüllt sein.112
-
-112
-
-64
-
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
-(AS 2015 4245).
-
-Tierschutzverordnung
-
-455.1
-
+müssen die Anforderungen an ein den Tieren angepasstes Klima erfüllt sein.161
 3 Das BLV kann für die gelegentliche Nutzung von Transportmitteln als temporäre
 
 Unterkunft Ausnahmen von den in Anhang 1 aufgeführten Mindestmassen vorsehen,
-insbesondere für Diensteinsätze, Sport- oder Showanlässe und Ausstellungen.113
+insbesondere für Diensteinsätze, Sport- oder Showanlässe und Ausstellungen.162
 Art. 166
 
 Beigeladene Waren
@@ -4697,6 +5025,19 @@ a.
 
 aus gesundheitsunschädlichem Material hergestellt und so beschaffen sein,
 dass die Verletzungsgefahr gering ist;
+
+161
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4245).
+162 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+69
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 b.
 
@@ -4744,17 +5085,7 @@ Fahrzeugen ohne Umlad transportiert werden.
 4 Stapelbehälter müssen so gebaut sein, dass sie sich standfest stapeln lassen, die
 
 Lüftungsöffnungen beim Stapeln nicht verschlossen werden und keine Ausscheidungen in die unteren Behälter gelangen können.
-113
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-65
-
-455.1
 Art. 168
-
-Natur- und Heimatschutz
 
 Ausnahmen
 
@@ -4775,7 +5106,13 @@ notwendig ist.
 3 Kontrollstellen, an denen Ein- und Durchfuhrformalitäten erledigt werden müssen,
 
 sind so früh wie möglich über das Eintreffen von Tiersendungen zu benachrichtigen.
+70
+
+Tierschutzverordnung
+
 Art. 170
+
+455.1
 
 Bewilligung
 
@@ -4799,25 +5136,15 @@ Meldung von Verstössen
 
 Das BLV übermittelt dem Staat, in dem das betreffende Unternehmen registriert ist,
 detaillierte Informationen über Verletzungen von Vorschriften oder Widerhandlungen, wenn der Staat Vertragspartei des Europäischen Übereinkommens vom
-6. November 2003114 über den Schutz von Tieren beim internationalen Transport ist.
+6. November 2003163 über den Schutz von Tieren beim internationalen Transport ist.
 Art. 172
 
 Transportplan und Fahrtenbuch
 
-1 Für den gewerbsmässigen Transport von Rindern, Pferden, Schafen, Ziegen und
+1 Für den gewerbsmässigen Transport von Rindern, Equiden, Schafen, Ziegen und
 
 Schweinen ins oder aus dem Ausland ist ein Transportplan nach der Vorlage des
 BLV zu erstellen, sofern der Transport vom Verladen bis zum Ausladen am Bestimmungsort der Tiere länger als acht Stunden dauert.
-114
-
-66
-
-SR 0.452
-
-Tierschutzverordnung
-
-455.1
-
 2 Die für das Wohlergehen der Tiere verantwortliche Person trägt in das Fahrtenbuch
 
 die Zeiten und Orte ein, an denen die transportierten Tiere gefüttert und getränkt
@@ -4842,12 +5169,22 @@ verheilt ist.
 3 Bevor Tiere für internationale Transporte verladen werden, sind sie von einer
 
 amtlichen Tierärztin oder einem amtlichen Tierarzt auf ihre Transportfähigkeit zu
-untersuchen. Davon ausgenommen sind Pferde mit Pferdepass, die vorübergehend
+163
+
+SR 0.452
+
+71
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+untersuchen. Davon ausgenommen sind Equiden mit Pferdepass, die vorübergehend
 ins Ausland transportiert werden.
 4 Für Tiertransporte im Verkehr mit Sömmerungsbetrieben im angrenzenden Aus-
 
 land gilt Absatz 1 nicht.
-Art. 175115
+Art. 175164
 
 Durchfuhr von Tieren
 
@@ -4858,119 +5195,78 @@ Art. 176
 Transport mit Flugzeugen
 
 Für den Transport von Tieren mit Flugzeugen sind die anerkannten Regeln der
-Technik, wie sie insbesondere in der Norm der IATA116 festgehalten sind, zu berücksichtigen.
+Technik, wie sie insbesondere in der Norm der IATA165 festgehalten sind, zu berücksichtigen.
 
 8. Kapitel: Töten und Schlachten von Tieren
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 177
+1 Wirbeltiere
 
 Anforderungen an Personen beim Töten und Schlachten
+und Panzerkrebse dürfen nur von fachkundigen Personen getötet
 
-1 Ein Wirbeltier töten darf nur, wer die dazu notwendigen Kenntnisse und Fähig-
+werden.166
+1bis Als fachkundig gelten Personen, die sich unter kundiger Anleitung und Aufsicht
+die notwendigen Kenntnisse und die praktische Erfahrung mit der Tötung eines
+Tieres aneignen konnten und regelmässig Tiere töten.167
+2 Das Personal der Schlachtbetriebe muss über eine Ausbildung nach Artikel 197
 
-keiten hat.
-115
+verfügen. Die Ausbildung muss aufgabenspezifisch erfolgen für:168
 
-Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1071).
-116 Die Informationen können bezogen werden beim grenztierärztlichen Dienst an den
-Flughäfen Genf und Zürich oder beim BLV.
+164
+165
+166
+167
+168
+169
 
-67
+72
 
-455.1
-
-Natur- und Heimatschutz
-
-2 Schlachthofpersonal muss über eine Ausbildung nach Artikel 197 verfügen. Die
-
-Ausbildung muss aufgabenspezifisch erfolgen für:
 a.
 
 das Ausladen, das Treiben, die Aufstallung und die Betreuung von Tieren in
-Schlachtanlagen;
+Schlachtbetrieben169;
 
 b.
 
-die Betäubung und das Entbluten der Tiere in Schlachtanlagen.
+die Betäubung und das Entbluten der Tiere in Schlachtbetrieben.
 
-3 Personen mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG117 als
+Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1071).
+Die Informationen können bezogen werden beim grenztierärztlichen Dienst an den
+Flughäfen Genf und Zürich oder beim BLV.
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Ausdruck gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+
+Tierschutzverordnung
+
+455.1
+
+3 Personen mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG170 als
 
 Metzgerin oder Metzger sowie als Fleischfachfrau oder Fleischfachmann mit Wahlbereich Gewinnung sind von der Ausbildung nach Absatz 2 befreit.
 4 Personen mit einer landwirtschaftlichen Ausbildung nach Artikel 194 sind von der
 
 Ausbildung nach Absatz 2 Buchstabe a befreit.
-Art. 177a118
-
-Verantwortlichkeiten im Schlachtbetrieb
-
-1 Die Betreiberin der Schlachtanlage ist verantwortlich für das Einhalten der Vor-
-
-schriften der Tierschutzgesetzgebung. Sie erlässt insbesondere Arbeitsanweisungen
-für:
-a.
-
-den Umgang mit Tieren in den Wartestallungen;
-
-b.
-
-das Betäuben der Tiere;
-
-c.
-
-das Entbluten der Tiere;
-
-d.
-
-die Instruktion des Schlachthofpersonals.
-
-2 Die Betreiberin der Schlachtanlage stellt die Arbeitsanweisungen den Vollzugsor-
-
-ganen auf Verlangen zur Verfügung.
-3 In Schlachtbetrieben, in denen jährlich mehr als 1000 Grossvieheinheiten Säugetie-
-
-re oder mehr als 150 000 Stück Geflügel oder Kaninchen geschlachtet werden, muss
-eine Tierschutzbeauftragte oder ein Tierschutzbeauftragter bezeichnet werden.
-4 Die oder der Tierschutzbeauftragte ist weisungsbefugt. Sie oder er kontrolliert das
-
-Einhalten der Vorschriften der Tierschutzgesetzgebung und ist insbesondere verantwortlich für:
-
-117
-118
-
-68
-
-a.
-
-die Berichterstattung über Tierschutzbelange gegenüber der Betreiberin der
-Schlachtanlage;
-
-b.
-
-die Anweisung des Schlachthofpersonals, Massnahmen zur Sicherstellung
-des tiergerechten Umgangs zu ergreifen;
-
-c.
-
-die Aufzeichnung der in der Schlachtanlage zur Verbesserung des Tierschutzes getroffenen Massnahmen.
-
-SR 412.10
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
-Art. 178
-
-455.1
+Art. 177a171
+Art. 178172
 
 Betäubungspflicht
 
-1 Ein Wirbeltier darf nur unter Betäubung getötet werden. Ist die Betäubung nicht
+Wirbeltiere und Panzerkrebse dürfen nur unter Betäubung getötet werden. Ist die
+Betäubung nicht möglich, so muss alles Notwendige unternommen werden, um
+Schmerzen, Leiden und Angst auf ein Minimum zu reduzieren.
+Art. 178a173
 
-möglich, so muss alles Notwendige unternommen werden, um Schmerzen, Leiden
-und Angst auf ein Minimum zu reduzieren.
-2 Die Tötung eines Wirbeltiers ist ohne Betäubung zulässig:
+Ausnahmen von der Betäubungspflicht
+
+1 Die Tötung von Wirbeltieren oder Panzerkrebsen ist ohne Betäubung zulässig:
 
 a.
 
@@ -4980,119 +5276,52 @@ b.
 
 im Rahmen zulässiger Schädlingsbekämpfungsmassnahmen;
 
-c.119 wenn die angewendete Tötungsmethode das Tier unverzüglich und ohne
+c.
+
+wenn die angewendete Tötungsmethode das Tier unverzüglich und ohne
 Schmerzen oder Leiden in einen Zustand der Empfindungs- und Wahrnehmungslosigkeit versetzt.
-3 Die Tötung von Fröschen ist zudem ohne Betäubung zulässig, wenn die Frösche
+
+2 Die Tötung von Fröschen ist zudem ohne Betäubung zulässig, wenn die Frösche
 
 bei der Schlachtung in gekühltem Zustand geköpft werden und der Kopf sofort
-vernichtet wird.120
-Art. 179
+vernichtet wird.
+3 Föten in Brutrückständen und Küken dürfen nur mit rasch wirkenden Methoden,
 
-Tötungsmethoden
+wie Homogenisieren oder Einsatz einer geeigneten Gasmischung, getötet werden.
+Die lebenden Küken dürfen nicht aufeinandergeschichtet werden.
+Art. 179174
 
-Das BLV kann nach Anhörung der kantonalen Behörden die zulässigen Tötungsmethoden für bestimmte Tierarten oder für besondere Zwecke festlegen.
+Fachgerechte Tötung
 
-2. Abschnitt: Umgang mit den Tieren
-Art. 180
+1 Die ausführende Person muss die notwendigen Vorkehrungen treffen, um einen
 
-Anlieferung
+schonenden Umgang mit dem Tier und einen verzögerungsfreien Ablauf der Tötung
+sicherzustellen. Sie muss den Vorgang des Tötens bis zum Eintritt des Todes überwachen.
+2 Die gewählte Tötungsmethode muss sicher zum Tod des Tieres führen.
 
-1 Wird die Schlachttieruntersuchung in der Schlachtanlage durchgeführt, so unter-
+170
+171
 
-sucht die amtliche Tierärztin oder der amtliche Tierarzt bei der Anlieferung den
-Pflege- und Gesundheitszustand der Tiere. Dabei sind auch die Besatzdichten in den
-Transportfahrzeugen und deren Ausstattung zu kontrollieren.
-2 In Betrieben, in denen während der Anlieferungszeiten in der Regel keine amtliche
+SR 412.10
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch
+Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+172 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+173 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+174 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 
-Tierärztin oder kein amtlicher Tierarzt anwesend ist, erfolgen die Untersuchung und
-die Kontrolle durch die vom Schlachtbetrieb für die Tierannahme beauftragte Person.
-3 Die mit der Untersuchung und der Kontrolle betrauten Personen melden Wider-
-
-handlungen gegen die Tierschutzgesetzgebung der kantonalen Behörde.
-
-119
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-120 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-69
+73
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
-4 Können die Tiere nach ihrer Ankunft in der Schlachtanlage nicht ohne Verzug
+3 Das BLV kann nach Anhörung der kantonalen Behörden die zulässigen Tötungs-
 
-ausgeladen werden, so sind die Fahrzeuge bei hohen Temperaturen oder schwülem
-Wetter ausreichend zu belüften.
-5 Nicht gehfähige Tiere müssen an Ort und Stelle betäubt und entblutet werden.
-
-Art. 181
-
-Unterbringung
-
-1 Bei
-
-hohen Temperaturen oder schwülem Wetter ist in der Schlachtanlage für
-Abkühlung der Tiere zu sorgen.
-
-2 Tiere, die nicht unmittelbar nach ihrer Ankunft geschlachtet werden, sind auf einer
-
-ausreichend grossen Fläche und geschützt vor extremer Witterung unterzubringen
-und mit Wasser zu versorgen.
-3 Transportmittel können für die kurzfristige Unterbringung von Tieren nach Ab-
-
-satz 2 verwendet werden. Sie müssen die Anforderungen an ein den Tieren angepasstes Klima erfüllen.
-4 Tiere, die erst mehrere Stunden nach ihrer Ankunft geschlachtet werden, sind nach
-
-den in Anhang 1 aufgeführten Mindestanforderungen für die Tierhaltung und geschützt vor extremer Witterung unterzubringen sowie regelmässig mit Wasser zu
-versorgen und gegebenenfalls zu füttern.
-5 Tiere, die sich auf Grund der Art oder des Geschlechts, des Alters oder der Her-
-
-kunft nicht vertragen, müssen getrennt gehalten werden.
-6 Tiere in Laktation müssen am Tag der Anlieferung geschlachtet werden, ansonsten
-
-sind sie täglich mindestens zweimal zu melken.
-7 Werden zur Schlachtung bestimmte Tiere über Nacht in der Schlachtanlage gehal-
-
-ten, so müssen ihr Befinden und ihr Gesundheitszustand abends und morgens von
-einer vom Schlachtbetrieb bezeichneten Person überprüft werden.
-8 Pferde sind unmittelbar nach der Anlieferung zu schlachten, wenn keine geeigne-
-
-ten Infrastrukturen zur schonenden Unterbringung vorhanden sind.
-Art. 182
-
-Treiben
-
-1 Die Tiere sind unter Berücksichtigung ihres arttypischen Verhaltens schonend zu
-
-treiben. Treibhilfen dürfen nur eingesetzt werden, wenn das getriebene Tier ausweichen kann.
-2 Der Einsatz von Elektrotreibern ist auf das absolut Notwendige zu beschränken.
-3 Treibgänge müssen ein schonendes Treiben der Tiere ermöglichen.
-4 Förderanlagen müssen so gestaltet sein und so betrieben werden, dass Schmerzen
-
-und Verletzungen vermieden werden.
-
-70
-
-455.1
-
-Tierschutzverordnung
-
-Art. 183
-
-Töten von Küken
-
-1 Küken und Embryonen in Brutrückständen dürfen nur mit rasch wirkenden Me-
-
-thoden, wie Homogenisieren oder Einsatz einer geeigneten Gasmischung, getötet
-werden.
-2 Lebende Küken dürfen nicht aufeinander geschichtet werden.
-
-3. Abschnitt: Betäubung und Entblutung der Tiere
-Art. 184
+methoden für bestimmte Tierarten oder für besondere Zwecke festlegen.
+Art. 179a175
 
 Zulässige Betäubungsmethoden
 
@@ -5100,7 +5329,7 @@ Zulässige Betäubungsmethoden
 
 a.
 
-Pferde:
+Equiden:
 
 – Bolzen- oder Kugelschuss ins Gehirn;
 
@@ -5189,12 +5418,18 @@ mechanische Zerstörung des Gehirns;
 
 bungsmethoden vorsehen.
 
-71
+175
+
+74
+
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
+
+Art. 179b176
 
 455.1
-Art. 185
-
-Natur- und Heimatschutz
 
 Betäubung
 
@@ -5207,12 +5442,12 @@ Tiere in eine solche Stellung zu bringen, dass das Gerät ohne Schwierigkeiten,
 präzise und so lange wie nötig angesetzt und bedient werden kann.
 3 Fixationseinrichtungen dürfen nicht zu vermeidbaren Schmerzen oder Verletzun-
 
-gen führen und müssen gewährleisten, dass die zur Schlachtung bestimmten Tiere
-im Stehen oder in aufrechter Haltung betäubt werden, ausgenommen Geflügel.
+gen führen und müssen gewährleisten, dass die zur Schlachtung bestimmten Tiere,
+ausgenommen Geflügel, im Stehen oder in aufrechter Haltung betäubt werden.
 4 Geflügel muss vor dem Entbluten betäubt werden, ausgenommen beim rituellen
 
 Schlachten.
-Art. 186
+Art. 179c177
 
 Betäubungsgeräte und -anlagen
 
@@ -5223,14 +5458,14 @@ täglich zu reinigen. Ersatzgeräte sind einsatzbereit zu halten.
 2 Während
 
 des Betriebs ist die Funktionsfähigkeit der Betäubungsgeräte und
--anlagen durch die Überprüfung des Betäubungserfolges zu kontrollieren, so dass
+-anlagen durch die Überprüfung des Betäubungserfolges zu kontrollieren, sodass
 technische Mängel, die zu Fehlbetäubungen führen können, unverzüglich erkannt
 und behoben werden.
 
 3 Die Wartung der Betäubungsgeräte und -anlagen und die Prüfung ihrer Funktions-
 
 fähigkeit sowie die Behebung der Mängel sind zu dokumentieren.
-Art. 187
+Art. 179d178
 
 Entblutung
 
@@ -5248,74 +5483,237 @@ unverzüglich einzustellen.
 
 durchgeführt werden, wenn es tot ist.
 5 Fische können nach der Betäubung ausgenommen statt entblutet werden.
+176
 
-72
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+177 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+178 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+75
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+2. Abschnitt:
+Verantwortlichkeiten bei der Schlachtung und Umgang mit den Tieren
+in den Schlachtbetrieben179
+Art. 179e180
+
+Verantwortlichkeiten im Schlachtbetrieb
+
+1 Die Betreiberin des Schlachtbetriebs ist verantwortlich für das Einhalten der Tier-
+
+schutzgesetzgebung. Sie erlässt insbesondere Arbeitsanweisungen für:
+a.
+
+den Umgang mit Tieren in den Wartestallungen;
+
+b.
+
+das Betäuben der Tiere;
+
+c.
+
+das Entbluten der Tiere;
+
+d.
+
+die Instruktion des Personals des Schlachtbetriebs.
+
+2 Sie stellt die Arbeitsanweisungen den Vollzugsorganen auf Verlangen zur Verfü-
+
+gung.
+3 In Schlachtbetrieben, in denen jährlich mehr als 1500 Schlachteinheiten Rinder,
+
+Schafe, Ziegen, Schweine oder Equiden oder mehr als 150 000 Stück Geflügel oder
+Kaninchen geschlachtet werden, muss eine Tierschutzbeauftragte oder ein Tierschutzbeauftragter bezeichnet werden.
+4 Die oder der Tierschutzbeauftragte ist weisungsbefugt. Sie oder er kontrolliert das
+
+Einhalten der Tierschutzgesetzgebung und ist insbesondere verantwortlich für:
+a.
+
+die Berichterstattung über Tierschutzbelange gegenüber der Betreiberin des
+Schlachtbetriebs;
+
+b.
+
+die Anweisung des Personals des Schlachtbetriebs, Massnahmen zur Sicherstellung des tiergerechten Umgangs zu ergreifen;
+
+c.
+
+die Aufzeichnung der im Schlachtbetrieb zur Verbesserung des Tierschutzes
+getroffenen Massnahmen.
+
+Art. 180
+
+Anlieferung
+
+1 Wird die Schlachttieruntersuchung im Schlachtbetrieb durchgeführt, so untersucht
+
+die amtliche Tierärztin oder der amtliche Tierarzt bei der Anlieferung den Pflege- und Gesundheitszustand der Tiere. Dabei sind auch die Besatzdichten in den
+Transportfahrzeugen und deren Ausstattung zu kontrollieren.
+2 In Betrieben, in denen während der Anlieferungszeiten in der Regel keine amtliche
+
+Tierärztin oder kein amtlicher Tierarzt anwesend ist, erfolgen die Untersuchung und
+die Kontrolle durch die vom Schlachtbetrieb für die Tierannahme beauftragte Person.
+
+179
+
+Ursprünglich: vor Art. 180. Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit
+1. März 2018 (AS 2018 573).
+180 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+76
 
 Tierschutzverordnung
 
 455.1
 
-4. Abschnitt: Koordination der Kontrollaufgaben in Schlachtbetrieben
+3 Die mit der Untersuchung und der Kontrolle betrauten Personen melden Wider-
+
+handlungen gegen die Tierschutzgesetzgebung der kantonalen Behörde.
+4 Können die Tiere nach ihrer Ankunft im Schlachtbetrieb nicht ohne Verzug ausge-
+
+laden werden, so sind die Fahrzeuge bei hohen Temperaturen oder schwülem Wetter
+ausreichend zu belüften.
+5 Nicht gehfähige Tiere müssen an Ort und Stelle betäubt und entblutet werden.
+
+Art. 181
+
+Unterbringung
+
+1 Bei hohen Temperaturen oder schwülem Wetter ist im Schlachtbetrieb für Abküh-
+
+lung der Tiere zu sorgen.
+2 Tiere, die nicht unmittelbar nach ihrer Ankunft geschlachtet werden, sind auf einer
+
+ausreichend grossen Fläche und geschützt vor extremer Witterung unterzubringen
+und mit Wasser zu versorgen.
+3 Transportmittel können für die kurzfristige Unterbringung von Tieren nach Ab-
+
+satz 2 verwendet werden. Sie müssen die Anforderungen an ein den Tieren angepasstes Klima erfüllen.
+4 Tiere, die erst mehrere Stunden nach ihrer Ankunft geschlachtet werden, sind nach
+
+den in Anhang 1 aufgeführten Mindestanforderungen für die Tierhaltung und geschützt vor extremer Witterung unterzubringen sowie regelmässig mit Wasser zu
+versorgen und gegebenenfalls zu füttern.
+5 Tiere, die sich auf Grund der Art oder des Geschlechts, des Alters oder der Her-
+
+kunft nicht vertragen, müssen getrennt gehalten werden.
+6 Tiere in Laktation müssen am Tag der Anlieferung geschlachtet werden, ansonsten
+
+sind sie täglich mindestens zweimal zu melken.
+7 Werden zur Schlachtung bestimmte Tiere über Nacht im Schlachtbetrieb gehalten,
+
+so müssen ihr Befinden und ihr Gesundheitszustand abends und morgens von einer
+vom Schlachtbetrieb bezeichneten Person überprüft werden.
+8 Equiden sind unmittelbar nach der Anlieferung zu schlachten, wenn keine geeigne-
+
+ten Infrastrukturen zur schonenden Unterbringung vorhanden sind.
+Art. 182
+
+Treiben
+
+1 Die Tiere sind unter Berücksichtigung ihres arttypischen Verhaltens schonend zu
+
+treiben. Treibhilfen dürfen nur eingesetzt werden, wenn das getriebene Tier ausweichen kann.
+2 Der Einsatz von Elektrotreibern ist auf das absolut Notwendige zu beschränken.
+3 Treibgänge müssen ein schonendes Treiben der Tiere ermöglichen.
+4 Förderanlagen müssen so gestaltet sein und so betrieben werden, dass Schmerzen
+
+und Verletzungen vermieden werden.
+
+77
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Art. 183–187181
+
+3. Abschnitt: Koordination der Kontrollaufgaben in
+Schlachtbetrieben182
 Art. 188
 1 Die Kantone regeln die Aufgaben und Befugnisse der amtlichen Tierärztinnen und
 
 Tierärzte beim Vollzug der Tierschutzgesetzgebung in den Schlachtbetrieben.
 2 Die Untersuchungen und Kontrollen sind koordiniert mit der Schlachttier- und der
 
-Fleischuntersuchung nach der Verordnung vom 23. November 2005121 über das
+Fleischuntersuchung nach der Verordnung vom 23. November 2005183 über das
 Schlachten und die Fleischkontrolle durchzuführen.
 3 Für die amtliche Überwachung des Vollzugs der Tierschutzgesetzgebung im Rah-
 
 men des Schlachtens werden keine Gebühren erhoben.
 
-9. Kapitel: Aus-, Weiter- und Fortbildung in der Tierhaltung
+9. Kapitel: Kapitel: Aus- und Weiterbildung in der Tierhaltung184
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 189
+Art. 189185
 
-Zweck der Aus-, Weiter- und Fortbildung
+Zweck der Aus- und Weiterbildung
 
-1 Die Aus-, Weiter- und Fortbildung gewährleistet, dass die notwendigen Fach-
+1 Die Aus- und Weiterbildung gewährleistet, dass die notwendigen Fachkenntnisse
 
-kenntnisse über die tiergerechte Haltung von Tieren und den verantwortungsbewussten und schonenden Umgang mit ihnen vorhanden sind.
-2 Die Aus-, Weiter- und Fortbildung wird fachspezifisch nach Tierart oder Tiergrup-
+über die tiergerechte Haltung von Tieren und den verantwortungsbewussten und
+schonenden Umgang mit ihnen vorhanden sind.
+2 Die Aus- und Weiterbildung wird fachspezifisch nach Tierart oder Tiergruppe mit
 
-pe mit ähnlichen Ansprüchen an Haltung und Umgang vermittelt.
-Art. 190
+ähnlichen Ansprüchen an Haltung und Umgang vermittelt.
+Art. 190186
 
-Fortbildungspflicht, Weiterbildung
+Weiterbildungspflicht
 
-1 An mindestens vier Tagen innerhalb von vier Jahren müssen sich fortbilden:
+1 An mindestens vier Tagen innerhalb von vier Jahren müssen sich weiterbilden:
+
+181
+182
+183
+
+184
+185
+186
+
+78
 
 a.
 
 Tierpflegerinnen und Tierpfleger;
 
-b.122 Versuchsleiterinnen und -leiter, versuchsdurchführende Personen sowie Leiterinnen und Leiter von Versuchstierhaltungen;
+b.
+
+Tierschutzbeauftragte, Versuchsleiterinnen und -leiter, versuchsdurchführende Personen sowie Leiterinnen und Leiter von Versuchstierhaltungen;
+
+Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 573).
+Ursprünglich: 4. Abschn.
+[AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169,
+2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691
+Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1].
+Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
+
+455.1
+
 c.
 
 Personen, die vom BLV anerkannte Ausbildungen für Tierhalterinnen und
 Tierhalter anbieten;
 
-d.123 Detailhandelsfachleute mit Fachrichtung Zoofachhandel mit einer vom BLV
-anerkannten fachspezifischen Weiterbildung.
-2 An mindestens einem Tag innerhalb von drei Jahren müssen sich fortbilden:
+d.
 
-121
+Detailhandelsfachleute im Zoofachhandel.
 
-[AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169,
-2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691
-Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1].
-Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
-122 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-123 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-73
-
-455.1
-
-Natur- und Heimatschutz
+2 An mindestens einem Tag innerhalb von drei Jahren müssen sich weiterbilden:
 
 a.
 
@@ -5326,29 +5724,34 @@ Disponent oder ein Mitglied der Geschäftsleitung;
 
 b.
 
-das Schlachthofpersonal, das Umgang mit lebenden Tieren in der Schlachtanlage hat.
+das Personal der Schlachtbetriebe, das Umgang mit lebenden Tieren im
+Schlachtbetrieb hat;
 
-3 Das EDI regelt Lernziele, Form, Umfang und Inhalt der Fortbildung.
-4 Es regelt Lernziele, Form, Umfang und Inhalt der tierversuchsorientierten Weiter-
+c.
 
-bildung zur Versuchsleiterin oder zum Versuchsleiter sowie die Weiterbildung der
-Detailhandelsfachleute im Zoofachhandel.
+Personen, die gewerbsmässig Klauenpflege für Rinder oder Hufpflege für
+Equiden durchführen.
+
+3 Das EDI regelt Lernziele, Form, Inhalt und Umfang der Weiterbildung.
+
 Art. 191
 
-Ausbildungsmassnahmen auf Anordnung der kantonalen Behörde124
+Aus- und Weiterbildungsmassnahmen auf Anordnung
+der kantonalen Behörde187
 
 1 Die kantonale Behörde kann für Tierhalterinnen und Tierhalter, betreuende Perso-
 
-nen oder Betriebe Ausbildungsmassnahmen anordnen, wenn Mängel betreffend die
-Fütterung, die Betreuung oder die Pflege der Tiere oder andere Verstösse gegen die
-Bestimmungen der Tierschutzgesetzgebung festgestellt worden sind.125
+nen oder Betriebe Aus- oder Weiterbildungsmassnahmen anordnen, wenn Mängel
+betreffend die Fütterung, die Betreuung oder die Pflege der Tiere oder andere
+Verstösse gegen die Bestimmungen der Tierschutzgesetzgebung festgestellt worden
+sind.188
 2 Die kantonale Behörde kann Hundehalterinnen und Hundehalter dazu verpflichten,
 
 Hundeerziehungskurse zu besuchen oder die erworbenen Fähigkeiten überprüfen zu
 lassen, wenn sie Mängel im Umgang mit Hunden festgestellt hat.
-3 Die Kosten für die zusätzliche Ausbildung gehen zu Lasten der Betriebe oder der
+3 Die Kosten für die zusätzliche Aus- oder Weiterbildung gehen zu Lasten der
 
-Tierhalterinnen und Tierhalter.126
+Betriebe oder der Tierhalterinnen und Tierhalter.189
 
 2. Abschnitt: Ausbildungstypen und Berufsrichtungen
 Art. 192
@@ -5357,13 +5760,27 @@ Ausbildungstypen
 
 1 Als anerkannte Ausbildungen im Sinne dieser Verordnung gelten:
 
-a.
-
-eine fachspezifische Berufs- oder Hochschulausbildung oder eine Berufsoder Hochschulausbildung mit einer fachspezifischen Weiterbildung;
-
+a.190 eine fachspezifische Berufs- oder Hochschulausbildung;
 b.
 
 eine vom BLV anerkannte fachspezifische berufsunabhängige Ausbildung;
+
+187
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+188 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+189 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+190 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+79
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 c.
 
@@ -5373,23 +5790,7 @@ eine vom BLV anerkannte fachspezifische Vermittlung von Kenntnissen oder Fähigk
 
 dige Wissen über die Bedürfnisse und das Verhalten der gehaltenen Tiere und den
 Umgang mit ihnen vermittelt.
-
-124
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-125 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-126 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-74
-
-Tierschutzverordnung
-
 Art. 193
-
-455.1
 
 Ausbildungsnachweis
 
@@ -5412,13 +5813,13 @@ für eine Ausbildung nach Artikel 192 Absatz 1 Buchstabe c: Sachkundenachweis.
 2 Die fachspezifische Berufs- oder Hochschulausbildung befreit von der fachspezi-
 
 fischen berufsunabhängigen Ausbildung, die fachspezifische berufsunabhängige
-Ausbildung befreit vom Sachkundenachweis.127
+Ausbildung befreit vom Sachkundenachweis.191
 3 Dem Sachkundenachweis nach Absatz 1 Buchstabe c gleichgestellt ist eine amtliche Bestätigung einer mindestens dreijährigen Erfahrung im Umgang mit der
 betreffenden Tierart.
 4 Das BLV kann ein Formular für den Nachweis der verlangten Ausbildung vor-
 
 schreiben.
-Art. 194
+Art. 194192
 
 Landwirtschaftliche Berufe
 
@@ -5426,31 +5827,49 @@ Landwirtschaftliche Berufe
 
 a.
 
-die Ausbildung als Landwirtin oder Landwirt mit eidgenössischem Berufsattest nach Artikel 37 oder mit eidgenössischem Fähigkeitszeugnis nach Artikel 38 BBG128;
+eine berufliche Grundbildung aus dem Berufsfeld «Landwirtschaft und deren Berufe» mit einem eidgenössischen Berufsattest nach Artikel 37 BBG193
+oder einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG;
 
 b.
 
-die Ausbildung als Bäuerin oder Bauer mit einem Fachausweis nach Artikel 42 BBG;
+eine höhere Berufsausbildung in den Berufen nach Buchstabe a;
 
 c.
 
-eine Ausbildung in Agronomie mit Fachhochschulabschluss;
+eine Fachhochschul- oder Hochschulausbildung in den Berufen nach Buchstabe a;
 
 d.
 
 eine gleichwertige Ausbildung in einem landwirtschaftlichen Spezialberuf.
 
-2 Der landwirtschaftlichen Ausbildung nach Absatz 1 gleichgestellt ist eine andere
+2 Der beruflichen Grundbildung nach Absatz 1 Buchstabe a gleichgestellt ist eine
 
-Berufsausbildung nach Artikel 37 oder 38 BBG ergänzt mit:
+andere berufliche Grundbildung mit einem eidgenössischen Berufsattest oder einem
+eidgenössischen Fähigkeitszeugnis, ergänzt mit:
+
+191
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+192 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+193 SR 412.10
+
+80
+
+Tierschutzverordnung
+
+455.1
+
 a.
 
-einer innerhalb von zwei Jahren nach der Übernahme der Tierhaltung erfolgreich abgeschlossenen landwirtschaftlichen Weiterbildung; oder
+einer abgeschlossenen, von den Kantonen in Zusammenarbeit mit der massgebenden Organisation der Arbeitswelt einheitlich geregelten landwirtschaftlichen Ausbildung; oder
 
 b.
 
-einer während mindestens drei Jahren ausgewiesenen praktischen Tätigkeit
-auf einem Landwirtschaftsbetrieb.
+einer ausgewiesenen praktischen Tätigkeit während mindestens drei Jahren
+als Bewirtschafterin, Bewirtschafter, Mitbewirtschafterin, Mitbewirtschafter,
+Angestellte oder Angestellter auf einem Landwirtschaftsbetrieb.
 
 Art. 195
 
@@ -5458,30 +5877,18 @@ Tierpflegeberufe
 
 Als Tierpflegerinnen und Tierpfleger im Sinne dieser Verordnung gelten Personen
 mit:
-127
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-128 SR 412.10
-
-75
-
-455.1
-
-Natur- und Heimatschutz
-
 a.
 
-einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG129;
+einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG194;
 
 b.
 
 einem Fähigkeitsausweis nach der Verordnung des EDI vom 22. August
-1986130 über den Erwerb des Fähigkeitsausweises für Tierpfleger;
+1986195 über den Erwerb des Fähigkeitsausweises für Tierpfleger;
 
 c.
 
-einem Fähigkeitsausweis des BLV, der vor 1998 ausgestellt wurde131.
+einem Fähigkeitsausweis des BLV, der vor 1998 ausgestellt wurde196.
 
 Art. 196
 
@@ -5491,7 +5898,7 @@ Als Ausbildung in einem Fischereiberuf gelten:
 a.
 
 die Ausbildung als Berufsfischerin oder Berufsfischer mit eidgenössischem
-Fachausweis nach Artikel 42 BBG132;
+Fachausweis nach Artikel 42 BBG197;
 
 b.
 
@@ -5516,7 +5923,24 @@ tische Teil muss genügend Übungen beinhalten.
 3 Das EDI regelt Lernziele, Form, Inhalt und Umfang des theoretischen und des
 
 praktischen Teils der Ausbildung.
+
+194
+195
+196
+197
+
+SR 412.10
+[AS 1986 1511. AS 2008 4303 Art. 70]. Siehe heute: die V des EDI vom 5. Sept. 2008
+über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (SR 455.109.1).
+Art. 75 Abs. 2 der Tierschutzverordnung vom 27. Mai 1981 (AS 1981 572).
+SR 412.10
+
+81
+
+455.1
 Art. 198
+
+Schutz von Natur, Landschaft und Tieren
 
 Ausbildung mit Sachkundenachweis
 
@@ -5527,34 +5951,15 @@ schonenden Umgang mit ihm erforderlich sind.
 2 Sie kann in Form eines Kurses oder Praktikums absolviert werden.
 3 Das EDI regelt Lernziele, Form, Inhalt und Umfang der Ausbildung.
 
-129
-130
-131
-132
-
-76
-
-SR 412.10
-[AS 1986 1511. AS 2008 4303 Art. 70]. Siehe heute: die V des EDI vom 5. Sept. 2008
-über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (SR 455.109.1).
-Art. 75 Abs. 2 der Tierschutzverordnung vom 27. Mai 1981 (AS 1981 572).
-SR 412.10
-
-Tierschutzverordnung
-
-455.1
-
-3. Abschnitt: Anerkennung und Organisation der Ausbildungen
+3. Abschnitt:
+Anerkennung und Organisation der Aus- und Weiterbildungen198
 Art. 199
 
 Anerkennung durch das BLV und die kantonale Behörde
 
-1 Das
+1 Das BLV anerkennt Ausbildungen nach Artikel 197 und Kurse nach Artikel 198
 
-BLV anerkennt Ausbildungen nach Artikel 197, Kurse nach Artikel 198
-Absatz 2 sowie die fachspezifische Weiterbildung für Detailhandelsfachleute im
-Zoofachhandel nach Artikel 103 Buchstabe b. Es veröffentlicht die Liste der anerkannten Aus- und Weiterbildungen. Es bestimmt über die Gleichwertigkeit ausländischer Ausbildungen nach den Artikeln 197 und 198.133
-
+Absatz 2. Es veröffentlicht die Liste der anerkannten Ausbildungen.199
 2 Es kann Organisationen mit der Durchführung oder der Qualitätskontrolle von
 
 Aus- und Weiterbildungen beauftragen. Pflichtenheft und Qualitätskriterien sind im
@@ -5563,71 +5968,140 @@ Leistungsauftrag zu umschreiben.
 
 anerkennen, wenn die betreffende Person nachweislich über vergleichbare Kenntnisse und Fähigkeiten oder über einen Beruf mit vergleichbaren Voraussetzungen
 verfügt. Sie kann bei Bedarf diese Personen verpflichten, eine ergänzende Ausbildung zu absolvieren.
-4 Die kantonale Behörde anerkennt im Tierversuchsbereich die Aus- und Weiterbil-
+4 Die kantonale Behörde anerkennt die Weiterbildung im Tierversuchsbereich.200
 
-dung sowie die Fortbildung.
 Art. 200
 
 Anerkennungskriterien und Anerkennungsverfahren
 
-1 Das Gesuch um Anerkennung einer Ausbildung nach Artikel 197, eines Kurses
+1 Das Gesuch um Anerkennung einer Ausbildung nach Artikel 197 oder eines Kur-
 
-nach Artikel 198 Absatz 2 oder einer fachspezifischen Weiterbildung für Detailhandelsfachleute im Zoofachhandel muss dem BLV zusammen mit der Dokumentation
-und dem Stundenplan in elektronischer Form zugestellt werden.134
-2 Die Dokumentation muss Angaben über Lernziele, Form, Umfang und Inhalt der
+ses nach Artikel 198 Absatz 2 muss dem BLV zusammen mit der Dokumentation
+und dem Stundenplan in elektronischer Form zugestellt werden.201
+2 Die Dokumentation muss Angaben über Lernziele, Form, Inhalt und Umfang der
 
-Ausbildung sowie über die Ausbildung und Berufserfahrung der Lehrkräfte enthalten.
+Ausbildung sowie über die Ausbildung und Berufserfahrung der Lehrkräfte enthalten. Für Ausbildungen nach Artikel 197 muss sie zudem Angaben über die Prüfung
+enthalten.202
 3 Die Anerkennung wird auf fünf Jahre befristet.
-4 Die Anerkennung kann vom BLV widerrufen werden, wenn die Durchführung
 
-nicht dieser Verordnung entspricht oder erheblich von der mit dem Gesuch um
-Anerkennung eingereichten Dokumentation abweicht.135
-5 Das BLV kann Anbieterinnen und Anbietern von Ausbildungen nach Artikel 197,
+198
+199
+200
+201
+202
 
-Kursen nach Artikel 198 Absatz 2 oder fachspezifischen Weiterbildungen für Detailhandelsfachleute im Zoofachhandel die Ausstellung von Ausbildungsnachweisen
-nach Artikel 193 Absatz 1 Buchstaben b und c untersagen, wenn die Durchführung
+82
 
-133
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-134 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-135 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-77
+Tierschutzverordnung
 
 455.1
 
-Natur- und Heimatschutz
+4 Die Anerkennung kann vom BLV widerrufen werden, wenn die Durchführung
 
 nicht dieser Verordnung entspricht oder erheblich von der mit dem Gesuch um
-Anerkennung eingereichten Dokumentation abweicht.136
-Art. 201
+Anerkennung eingereichten Dokumentation abweicht.203
+5 Beim Gesuch um Erneuerung der Anerkennung muss die Dokumentation nach
 
-Organisation der fachspezifischen Ausbildungen
+Absatz 2 eingereicht sowie der Besuch der Weiterbildung nach Artikel 190 Absatz 1
+nachgewiesen werden.204
+6 Das BLV kann Anbieterinnen und Anbietern von Ausbildungen nach Artikel 197
+
+oder Kursen nach Artikel 198 Absatz 2 die Ausstellung von Ausbildungsnachweisen
+nach Artikel 193 Absatz 1 Buchstaben b und c untersagen, wenn die Durchführung
+der Tierschutzgesetzgebung widerspricht oder erheblich von der mit dem Gesuch
+um Anerkennung eingereichten Dokumentation abweicht.205
+Art. 200a206
+
+Anerkennung ausländischer Qualifikationen
+
+1 Das BLV bestimmt über die Gleichwertigkeit ausländischer Ausbildungen nach
+
+den Artikeln 197 und 198.
+2 Personen mit einer ausländischen Berufsqualifikation müssen ihren Abschluss vor
+
+der Ausübung einer Tätigkeit, für die diese Verordnung eine Ausbildung nach
+Artikel 192 Absatz 1 oder einen spezifischen Abschluss vorsieht, anerkennen lassen:
+a.
+
+vom Staatssekretariat für Bildung, Forschung und Innovation für einen eidgenössischen Abschluss gemäss BBG207 oder einen Abschluss gemäss dem
+Hochschulförderungs- und Koordinationsgesetz vom 30. September 2011208;
+
+b.
+
+von der zuständigen Behörde für andere Abschlüsse.209
+
+3 Für Personen, die sich auf Anhang III des Abkommens vom 21. Juni 1999210
+
+zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen
+Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder
+Anhang K des Übereinkommens vom 4. Januar 1960211 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) berufen können, bleiben die Bestimmungen
+des Bundesgesetzes vom 14. Dezember 2012212 über die Meldepflicht und die
+Nachprüfung der Berufsqualifikation von Dienstleistungserbringerinnen und erbringern in reglementierten Berufen vorbehalten.
+
+203
+204
+205
+206
+207
+208
+209
+210
+211
+212
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I
+der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+SR 412.10
+SR 414.20
+Die Liste der zuständigen Behörden findet sich unter: www.sbfi.admin.ch > Bildung >
+Anerkennung ausländischer Diplome.
+SR 0.142.112.681
+SR 0.632.31
+SR 935.01
+
+83
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Art. 201213
+
+Organisation der fachspezifischen Aus- und Weiterbildungen
 
 1 Die Unternehmen, die Tiere gewerbsmässig transportieren, organisieren in Zu-
 
-sammenarbeit mit den Fachverbänden Aus- und Fortbildungskurse für den Transport
-von Tieren.
-2 Betriebe, die Tiere schlachten, organisieren in Zusammenarbeit mit den Fachver-
+sammenarbeit mit den Fachverbänden Aus- und Weiterbildungskurse für den Transport von Tieren.
+2 Schlachtbetriebe organisieren in Zusammenarbeit mit den Fachverbänden Aus-
 
-bänden Aus- und Fortbildungskurse für den Umgang mit Schlachttieren.
+und Weiterbildungskurse für den Umgang mit Schlachttieren.
 3 Institute und Laboratorien, die Tierversuche durchführen, organisieren in Zusam-
 
-menarbeit mit den Fachvereinigungen Aus-, Weiter- und Fortbildungskurse für den
-Umgang mit Versuchstieren und die Durchführung von Tierversuchen.
+menarbeit mit den Fachvereinigungen Aus- und Weiterbildungskurse für den Umgang mit Versuchstieren sowie die Durchführung und die Leitung von Tierversuchen.
 4 Die kantonale Fachstelle stellt die Aus- und Weiterbildung der für den Strassenverkehr zuständigen Vollzugsorgane sicher.
 
 Art. 202
 
 Prüfung
 
-1 Die Ausbildung von Tiertransport- und von Schlachthofpersonal sowie die vom
-
-BLV anerkannte fachspezifische Weiterbildung für Detailhandelsfachleute im Zoofachhandel sind mit einer Prüfung abzuschliessen.137
+1 Die Ausbildungen nach Artikel 197 sind mit einer Prüfung abzuschliessen.214
 2 Das EDI erlässt die Prüfungsvorschriften.
 
 4. Abschnitt:
@@ -5645,9 +6119,6 @@ einer Prüfung abzuschliessen. Das EDI erlässt die Prüfungsvorschriften.
 2 Das BLV anerkennt Kurse für die Ausbildung von Ausbilderinnen und Ausbildern,
 
 wenn sie zusätzlich zu den Anforderungen nach Artikel 197 folgende Inhalte vermitteln:
-
-136
-
 a.
 
 didaktisches und rechtliches Grundwissen;
@@ -5656,24 +6127,26 @@ b.
 
 Grundlagen der Erwachsenenbildung;
 
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-137 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-78
-
-Tierschutzverordnung
-
 c.
-
-455.1
 
 Kursorganisation.
 
 3 Die Ausbildung muss bei einer Organisation nach Artikel 205 absolviert werden.
 
+213
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+214 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+84
+
+Tierschutzverordnung
+
 Art. 204
+
+455.1
 
 Ausbilderinnen und Ausbilder für Eingriffe unter
 Schmerzausschaltung
@@ -5681,11 +6154,12 @@ Schmerzausschaltung
 Wer Tierhalterinnen und Tierhaltern eine Ausbildung nach Artikel 32 zur Vornahme
 von Eingriffen unter Schmerzausschaltung vermittelt, muss über ein tierärztliches
 Diplom verfügen.
-Art. 205
+Art. 205215
 
 Anforderungen an Ausbildungsstätten
 
-Ausbildungen nach Artikel 203 können angeboten werden von:
+1 Ausbildungen nach Artikel 203 können angeboten werden von:
+
 a.
 
 einer öffentlich-rechtlichen Institution;
@@ -5697,8 +6171,11 @@ einer von der kantonalen Fachstelle beauftragten Organisation;
 c.
 
 einer anderen Organisation, die den Nachweis erbringt, dass sie über die für
-die Ausbildung qualifizierten Lehrkräfte verfügt und dass eine nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996138 akkreditierte Organisation eine externe Qualitätskontrolle durchführt.
+die Ausbildung qualifizierten Lehrkräfte verfügt und über ein gültiges Zertifikat ISO 29990:2010216 oder eduQua:2012217 oder eine gleichwertige Zertifizierung für Institutionen in der Erwachsenenbildung verfügt.
 
+2 Die Zertifizierung nach Absatz 1 Buchstabe c muss von einer nach der Akkreditie-
+
+rungs- und Bezeichnungsverordnung vom 17. Juni 1996218 akkreditierten Zertifizierungsstelle für Managementsysteme erteilt worden sein.
 Art. 206
 
 Anforderungen an Praktikumsbetriebe
@@ -5708,12 +6185,34 @@ Anforderungen an Praktikumsbetriebe
 nach dieser Verordnung absolviert wird, muss über einen Tierbestand verfügen, der
 in Grösse und Art mindestens demjenigen entspricht, den die Praktikantin oder der
 Praktikant zu betreuen beabsichtigt. Die für den Betrieb verantwortliche Person
-muss über die erforderliche Qualifikation zur Betreuung des Bestandes verfügen.139
+muss über die erforderliche Qualifikation zur Betreuung des Bestandes verfügen.219
 2 Der Praktikant oder die Praktikantin muss direkt durch die für die Betreuung der
 
 Tiere verantwortliche Person angewiesen werden.
 
-9a. Kapitel:140 Widerhandlungen
+215
+216
+217
+218
+219
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Die aufgeführte Norm kann eingesehen und bezogen werden bei der Schweizerischen
+Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die aufgeführte Norm kann eingesehen und bezogen werden bei der Geschäftsstelle
+eduQua, Oerlikonerstrasse 38, 8057 Zürich.
+SR 946.512
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+85
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+9a. Kapitel:220 Widerhandlungen
 Art. 206a
 Nach Artikel 28 Absatz 3 TSchG wird bestraft, sofern nicht Artikel 26 TSchG
 anwendbar ist, wer vorsätzlich oder fahrlässig:
@@ -5726,21 +6225,6 @@ b.
 gegen die Vorschriften über die Schutzdienstausbildung mit Hunden
 verstösst (Art. 74);
 
-138
-139
-
-SR 946.512
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-140 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-79
-
-455.1
-
-Natur- und Heimatschutz
-
 c.
 
 gegen die Vorschriften über die Ausbildung von Jagd-, Herdenschutz- und
@@ -5751,6 +6235,11 @@ d.
 ohne Bewilligung Geräte, die elektrisieren oder für Hunde sehr unangenehme akustische Signale aussenden, zu therapeutischen Zwecken einsetzt oder
 die entsprechenden Dokumentationspflichten nicht einhält (Art. 76 Abs. 3
 und 4);
+
+dbis.221
+kommt;
+
+den Informationspflichten nach Artikel 76a Absatz 1 nicht nach-
 
 e.
 
@@ -5766,8 +6255,8 @@ die Tätigkeiten nach Artikel 101 Buchstabe b, c oder e ausübt und über keine 
 
 h.
 
-als Betreiberin einer Schlachtanlage den Verpflichtungen nach Artikel 177a
-nicht nachkommt;
+als Betreiberin eines Schlachtbetriebs den Verpflichtungen nach Artikel
+177a nicht nachkommt;
 
 i.
 
@@ -5782,7 +6271,21 @@ Forschung
 
 Das BLV beschafft die wissenschaftlichen Grundlagen für die Vorgaben und Empfehlungen zur tiergerechten Haltung und zum schonenden Umgang mit Tieren. Es
 kann externe Fachleute und Institute damit betrauen.
+
+220
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+221 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+86
+
+Tierschutzverordnung
+
 Art. 208
+
+455.1
 
 Aufsicht, Ausbildung und Information
 
@@ -5801,18 +6304,22 @@ Amtsverordnungen und zentrales Informationssystem
 
 Ergebnisse der amtlichen Kontrollen in das Informationssystem für Vollzugsdaten
 des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni
+2014222 über die Informationssysteme für den öffentlichen Veterinärdienst einzugeben.223
+3 und 4 …224
+5 …225
 
-80
+Art. 209a226
 
-Tierschutzverordnung
+Formularvorlagen
 
-455.1
+1 Das BLV erstellt die Vorlagen für die in dieser Verordnung vorgesehenen Formu-
 
-2014141 über die Informationssysteme für den öffentlichen Veterinärdienst einzugeben.142
-3 Es erstellt die Vorlagen für die in dieser Verordnung vorgesehenen Formulare.
-4 Die Formularvorlage für Bewilligungsgesuche für Tierhaltungen sowie für den
+lare.
+2 Die Formularvorlage für Bewilligungsgesuche für Tierhaltungen, für Versuchstier-
 
-Handel und die Werbung mit Tieren sieht folgende Angaben vor:143
+haltungen, für den Handel und die Werbung mit Tieren sowie für die Abgabe einer
+grösseren als der in Artikel 101 Buchstabe c genannten Anzahl von Tieren sieht
+folgende Angaben vor:
 a.
 
 verantwortliche Person und deren Wohn- oder Geschäftssitz;
@@ -5839,9 +6346,32 @@ Bestand und Ausbildung des Betreuungspersonals;
 
 g.
 
-bei Werbung: Art und Dauer der Verwendung der Tiere.
+bei Werbung: Art und Dauer der Verwendung der Tiere;
 
-5 Die Formularvorlage für Bewilligungsgesuche für Betreuungs- und Pflegedienst-
+222
+223
+
+SR 916.408
+Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+224 Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 573).
+225 Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch
+Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+226 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+87
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+h.
+
+bei Versuchstierhaltungen: die Haltung von Tieren belasteter Linien oder
+Stämme sowie anderer Tiere, die einer speziellen Betreuung und Pflege bedürfen.
+
+3 Die Formularvorlage für Bewilligungsgesuche für Betreuungs- und Pflegedienst-
 
 leistungen sieht folgende Angaben vor:
 a.
@@ -5859,7 +6389,7 @@ Tierarten sowie Art und Anzahl der Dienstleistungen;
 
 d.
 
-Ausbildung der Person, die die Dienstleistung durchführt.144
+Anzahl und Ausbildung der Personen, welche die Dienstleistungen durchführen.
 
 2. Abschnitt: Aufgaben der Kantone
 Art. 210
@@ -5870,31 +6400,8 @@ Kantonale Vollzugsorgane
 2 Der Kanton setzt die für einen wirksamen Vollzug erforderliche Anzahl Personen
 
 ein. Die Anforderungen richten sich nach der Verordnung vom 16. November
-2011145 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.146
-141
-142
-143
-144
-145
-146
-
-SR 916.408
-Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-SR 916.402
-Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-
-81
-
-455.1
+2011227 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.228
 Art. 211
-
-Natur- und Heimatschutz
 
 Kaution
 
@@ -5918,9 +6425,23 @@ Anordnung nicht gefolgt ist.
 
 aussetzungen dafür nicht mehr erfüllt sind oder die Bedingungen und Auflagen trotz
 Mahnung nicht eingehalten werden.
+227
+228
+
+88
+
+SR 916.402
+Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+
+Tierschutzverordnung
+
+455.1
+
 3 Vorbehalten bleiben die Massnahmen nach den Artikeln 23 und 24 TSchG.
 
-Art. 212a147
+Art. 212a229
 
 Tierhalteverbote
 
@@ -5930,55 +6451,69 @@ Behörde des Kantons, in dem die betroffene Person Wohnsitz hat oder in dem die
 Tiere gehalten oder gezüchtet werden.
 2 Die zuständigen kantonalen Behörden sorgen dafür, dass Tierhalteverbote nach
 
-Artikel 23 TSchG in ASAN eingegeben werden.148
-Art. 212b149
+Artikel 23 TSchG in ASAN eingegeben werden.230
+Art. 212b231
 
 Mitteilung kantonaler Strafentscheide
 
 Die kantonalen Behörden teilen dem BLV sämtliche Strafentscheide und Einstellungsverfügungen mit, die nach der Tierschutzgesetzgebung ergangen sind.
 
-147
-
-Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den
-öffentlichen Veterinärdienst (AS 2008 5589). Fassung gemäss Ziff. I der V vom
-23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-148 Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-149 Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5001).
-
-82
-
-Tierschutzverordnung
-
-455.1
-
 3. Abschnitt: Kontrollen
-Art. 213150
+Art. 213232
 
 Landwirtschaftliche Tierhaltungen
 
 1 Die kantonale Fachstelle veranlasst, dass Tierhaltungen, in denen Rinder, Lamas,
 
-Alpakas, Pferde, Schweine, Ziegen, Schafe, Kaninchen und Hausgeflügel gehalten
+Alpakas, Equiden, Schweine, Ziegen, Schafe, Kaninchen und Hausgeflügel gehalten
 werden, kontrolliert werden.
 2 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 16. Dezember 2016151 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 2013152 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.153
+nung vom 16. Dezember 2016233 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 2013234 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.235
 3 Die kantonale Fachstelle erstellt jährlich nach Vorgabe des BLV einen Bericht
 
 über ihre Kontrolltätigkeit und über die Massnahmen, die sie getroffen hat.
 4 Die zuständigen kantonalen Behörden sorgen dafür, dass die Ergebnisse der amt-
 
 lichen Kontrollen in Nutztierbeständen in das Informationssystem für Kontrolldaten
-(Acontrol) nach den Artikeln 6–9 der Verordnung vom 23. Oktober 2013154 über
-Informationssysteme im Bereich der Landwirtschaft eingegeben werden.155
+
+229
+
+230
+231
+232
+233
+234
+235
+
+Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den
+öffentlichen Veterinärdienst (AS 2008 5589). Fassung gemäss Ziff. I der V vom
+23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5001).
+Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 817.032
+SR 910.15
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
+(AS 2017 339).
+
+89
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+(Acontrol) nach den Artikeln 6–9 der Verordnung vom 23. Oktober 2013236 über
+Informationssysteme im Bereich der Landwirtschaft eingegeben werden.237
 5 Private Organisationen dürfen nur dann mit Kontrollen beauftragt werden, wenn
 
 sie nach der europäischen Norm ISO/IEC 17020 «Allgemeine Kriterien für den
-Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»156 und der
-Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996157 akkreditiert
+Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»238 und der
+Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996239 akkreditiert
 sind.
-Art. 214158
+Art. 214240
 
 Bewilligungspflichtige Wildtierhaltungen
 
@@ -5990,55 +6525,49 @@ Beanstandung geführt, so kann das Kontrollintervall auf höchstens vier Jahre v
 
 bewilligungspflichtigen Wildtierhaltungen, die der Lebensmittelproduktion
 dienen, richten sich die Kontrollen nach Artikel 213.
-
-150
-151
-152
-153
-
-154
-155
-156
-157
-158
-
-Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-SR 817.032
-SR 910.15
-Fassung gemäss Anhang 3 Ziff. 2 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
-(AS 2017 339).
-SR 919.117.71
-Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-SR 946.512
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-83
-
-455.1
-
-Natur- und Heimatschutz
-
 Art. 215
 
-Tierhandlungen, gewerbsmässige Heimtierhaltungen und -zuchten,
-Tierheime
+Betriebe, die mit Tieren handeln, gewerbsmässige
+Heimtierhaltungen und -zuchten, Tierheime241
 
-1 Die kantonale Behörde kontrolliert Tierhandlungen mindestens einmal jährlich.
+1 Die kantonale Behörde kontrolliert Betriebe, die mit Tieren handeln, mindestens
 
-Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so
-kann das Kontrollintervall auf höchstens drei Jahre verlängert werden. Tierbörsen,
-Tierausstellungen und Kleintiermärkte, an denen mit Tieren gehandelt wird, sowie
-die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.
+einmal jährlich. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens drei Jahre verlängert
+werden. Tierbörsen, Tierausstellungen und Kleintiermärkte, an denen mit Tieren
+gehandelt wird, sowie die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.242
 2 Die
 
 kantonale Fachstelle veranlasst, dass die gewerbsmässigen Tierhaltungen,
 Tierzuchten und Tierheime alle zwei Jahre unangemeldet kontrolliert werden. Haben
 zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das
 Kontrollintervall auf höchstens fünf Jahre verlängert werden.
+
+236
+237
+238
+239
+240
+241
+242
+
+90
+
+SR 919.117.71
+Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+SR 946.512
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
+
 Art. 216
+
+455.1
 
 Versuchstierhaltungen und Tierversuche
 
@@ -6096,13 +6625,6 @@ Art. 217
 Tiertransporte
 
 Die kantonale Fachstelle veranlasst, dass die Tiertransporte stichprobenweise kontrolliert werden.
-
-84
-
-455.1
-
-Tierschutzverordnung
-
 Art. 218
 
 Überprüfung der Kontrolltätigkeit Dritter
@@ -6121,6 +6643,13 @@ a.
 Bewilligungen und Verfügungen, je nach Zeitaufwand
 
 100.– bis 5000.–
+91
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Fr.
 
 b.
 
@@ -6142,7 +6671,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 6 geregelt.
 2. Abschnitt: Übergangs- und Ausnahmebestimmungen
 Art. 221
 
-Übergangsbestimmung der Änderung vom 27. Juni 2001159
+Übergangsbestimmung der Änderung vom 27. Juni 2001243
 
 Für die am 1. September 2001 bestehenden Wildtierhaltungen gilt mit Ausnahme
 von Gehegen für Aras, Kakadus und grossen Leguanen für die bestehenden Gehege
@@ -6157,19 +6686,9 @@ Ausnahmebestimmungen
 
 eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Tieren nach Artikel
 31 Absatz 4 erfasst waren, müssen für die Tierhaltung die Ausbildung nach Artikel 31 Absätze 1 und 4 nicht nachholen.
-159
-
-AS 2001 2063
-
-85
-
-455.1
-
-Natur- und Heimatschutz
-
 2 Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines
 
-Betriebs zur gewerbsmässigen Haltung von Pferden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.160
+Betriebs zur gewerbsmässigen Haltung von Equiden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.244
 3 Die
 
 Ausbildungsanforderungen nach Artikel 132 an Versuchsleiterinnen oder
@@ -6177,9 +6696,24 @@ Versuchsleiter und nach Artikel 134 an Personen, die Tierversuche durchführen,
 gelten nicht für Personen, die diese Funktion bereits vor dem 1. Juli 1999 ausgeübt
 haben.
 
-4 …161
+4 …245
+
+243
+244
+
+AS 2001 2063
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 565).
+245 Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017
+(AS 2016 4871).
+
+92
+
+Tierschutzverordnung
 
 Art. 223
+
+455.1
 
 Übergangsbestimmungen für Tierversuche
 
@@ -6205,7 +6739,7 @@ Art. 225
 Weitere Übergangsbestimmungen
 
 Die weiteren Übergangsbestimmungen finden sich in Anhang 5.
-Art. 225a162
+Art. 225a246
 
 Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
 
@@ -6213,8 +6747,6 @@ Art. 225a162
 
 Bewilligungen nach dem neuen Artikel 101 ab dem 1. Januar 2017 erforderlich.
 2 Bis am 1. Januar 2017 müssen die Anforderungen an die Ausbildung erfüllt sein:
-
-160
 
 a.
 
@@ -6226,23 +6758,9 @@ b.
 bei der Abgabe von Tieren nach Artikel 101 Buchstabe c: nach Artikel 102
 Absatz 2 Buchstabe d;
 
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 565).
-161 Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017
-(AS 2016 4871).
-162 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-86
-
-Tierschutzverordnung
-
 c.
 
-455.1
-
-bei der gewerbsmässigen Klauenpflege für Rinder und Hufpflege für Pferde:
-nach Artikel 102 Absatz 5.
+bei der gewerbsmässigen Klauenpflege für Rinder und Hufpflege für Equiden: nach Artikel 102 Absatz 5.
 
 3 Beim Inkrafttreten dieser Änderung bereits bewilligte Haltungen müssen die An-
 
@@ -6252,6 +6770,40 @@ ab dem 1. Januar 2024 erfüllen.
 
 2010 in Verkehr waren, müssen den Anforderungen bezüglich der Mindesthöhen
 nach Anhang 4 ab dem 1. September 2020 entsprechen.
+
+246
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+93
+
+455.1
+Art. 225b247
+
+Schutz von Natur, Landschaft und Tieren
+
+Übergangsbestimmungen zur Änderung vom 10. Januar 2018
+
+1 Für Tierhaltungen mit Haustauben, die beim Inkrafttreten dieser Änderung bereits
+
+bestehen, richten sich die Anforderungen nach Anhang 1 Tabelle 9-3 bis zum
+28. Februar 2019 nach bisherigem Recht.
+2 Für
+
+Tierhaltungen mit Fischen zu Zierzwecken, die beim Inkrafttreten dieser
+Änderung bereits bestehen, richten sich die Anforderungen nach Anhang 2 Tabelle 8
+bis zum 28. Februar 2019 nach bisherigem Recht.
+
+3 Anbieterinnen und Anbieter von fachspezifischen berufsunabhängigen Ausbildun-
+
+gen, die vor Inkrafttreten dieser Änderung anerkannt wurden und keine Prüfungen
+zum Abschluss dieser Ausbildungen durchführen mussten, müssen ab dem 1. März
+2019 Abschlussprüfungen durchführen. Die Prüfungspläne sind bis am 31. August
+2018 nach dem Verfahren von Artikel 200 beim BLV einzureichen.
+4 Die bis zum 28. Februar 2018 begonnenen fachspezifischen berufsunabhängigen
+
+Ausbildungen können nach bisherigem Recht abgeschlossen werden.
 
 3. Abschnitt: Inkrafttreten
 Art. 226
@@ -6263,13 +6815,17 @@ Kraft.
 Absatz 1 Buchstabe a sowie die Artikel 3 zweiter Satz, 5b und 5d des Anhangs 6
 Ziffer II/4 treten am 1. Januar 2009 in Kraft.
 
-87
+247
+
+94
+
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
-
-Anhang 1163
+Anhang 1248
 (Art. 10)
 
 Mindestanforderungen für das Halten von Haustieren
@@ -6277,16 +6833,17 @@ Vorbemerkungen
 Die Distanzmasse in Anhang 1 sind lichte Weiten, wenn nichts anderes erwähnt wird. Die Abmessungen dürfen nur durch Abrunden der Ecken
 oder durch Fütterungs- und Tränkeeinrichtungen in den Ecken eingeschränkt werden.
 
-163
+248
 
-88
+95
 
-Bereinigt gemäss Ziff. II der V vom 14. Jan. 2009 (AS 2009 565), Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3709) und der Berichtigung vom
-9. April 2015 (AS 2015 1023).
-
-Tierschutzverordnung
+Bereinigt gemäss Ziff. II der V vom 14. Jan. 2009 (AS 2009 565), Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3709), der Berichtigung vom
+9. April 2015 (AS 2015 1023) und Ziff. II der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 
 455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Tabelle 1
 
 Rinder
@@ -6519,15 +7076,15 @@ cm
 
 729
 
-89
+96
 
 4,03
 
 789
 
-455.1
+Tierschutzverordnung
 
-Natur- und Heimatschutz
+455.1
 
 Tierkategorie
 
@@ -6621,9 +7178,9 @@ Ställe, die eine Übergangsfrist von 5 Jahren zur Anpassung von Anbindeplätzen
 Kotkante reichen, der betreffende Laufgang keine Sackgasse ist und andere Ausweichflächen vorhanden sind.
 2
 
-90
+97
 
-Tierschutzverordnung
+Schutz von Natur, Landschaft und Tieren
 
 11
 
@@ -6632,14 +7189,13 @@ Gilt für neu eingerichtete Laufgänge.
 13 In am 1. September 2008 bereits bestehenden Ställen ist bei hinten nicht abgestützten Bügeln eine Toleranz von 1 cm zulässig.
 12
 
-91
+98
 
 455.1
 
+Tierschutzverordnung
+
 455.1
-
-Natur- und Heimatschutz
-
 Tabelle 2
 
 Rinder auf vollperforierten Böden
@@ -6648,7 +7204,7 @@ Tierkategorie
 1
 11
 
-92
+99
 
 Gruppenhaltung im Laufstall
 Bodenfläche bei vollperforierten Böden,
@@ -6678,9 +7234,10 @@ bis 200 kg
 
 3,0
 
-Tierschutzverordnung
-
 455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Tabelle 3
 
 Schweine (ausgenommen Minipigs)
@@ -6908,9 +7465,9 @@ m2
 
 –
 
-93
+100
 
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 455.1
 
@@ -6935,11 +7492,12 @@ von 125 cm vorhanden sein. Die Mindestbreite von Abferkelbuchten muss 150 cm bet
 150 cm der Bucht keine Einrichtungen aufweisen.
 2
 
-94
-
-Tierschutzverordnung
+101
 
 455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Tabelle 4
 
 Schafe
@@ -7028,18 +7586,17 @@ Anmerkungen zu Tabelle 4 – Schafe
 4
 5
 
-95
-
 Bei weiblichen Schafen ist das Gewicht bei Nichtträchtigkeit massgebend.
 Die Abmessungen gelten für Schafe mit Lämmern bis 20 kg.
 Für Rundraufen darf die Breite um 40 Prozent reduziert werden.
 Die Buchtenfläche muss mindestens 1 m2 aufweisen.
 Gilt auch für kurzfristig separierte Mutterschafe mit Lämmern.
 
+102
+
+Tierschutzverordnung
+
 455.1
-
-Natur- und Heimatschutz
-
 Tabelle 5
 
 Ziegen
@@ -7177,16 +7734,17 @@ Anmerkungen zu Tabelle 5 – Ziegen
 3
 4
 
-96
-
 Bei weiblichen Ziegen ist das Gewicht bei Nichtträchtigkeit massgebend.
 Die Standplätze dürfen auf der vorgeschriebenen Mindestlänge nicht perforiert sein.
 Mindestens 75 Prozent müssen Liegefläche sein. Von erhöht angebrachten Liegenischen können 80 Prozent der Fläche an die Liegefläche angerechnet werden.
 Die Buchtenfläche muss im Minimum 1 m2 aufweisen.
 
-Tierschutzverordnung
+103
 
 455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Tabelle 6
 
 Lamas und Alpakas
@@ -7236,20 +7794,19 @@ m2
 Anmerkungen zu Tabelle 6 – Lamas und Alpakas
 1
 
-97
-
 Dazu dürfen im selben Gehege die Nachzuchten bis zum Alter von sechs Monaten gehalten werden.
 
+104
+
+Tierschutzverordnung
+
 455.1
-
-Natur- und Heimatschutz
-
 Tabelle 7
 
-Pferde
+Equiden
 Tierkategorie
 
-Pferd
+Equiden
 
 Widerristhöhe
 
@@ -7260,7 +7817,7 @@ Widerristhöhe
 12
 13
 
-Fläche pro Pferd
+Fläche pro Tier
 Einzelbox1, 2 oder Einraumgruppenbox1, 3, 4
 Toleranzwert5
 Liegefläche im Mehrraumgruppenlaufstall1, 3, 4, 6
@@ -7273,7 +7830,7 @@ m2
 21
 22
 
-Raumhöhe im Bereich der Pferde
+Raumhöhe im Bereich der Equiden
 Mindesthöhe
 Toleranzwert5
 
@@ -7284,7 +7841,7 @@ m
 31
 32
 
-Auslauffläche3, 7 pro Pferd
+Auslauffläche3, 7 pro Tier
 permanent vom Stall aus zugänglich, Mindestfläche
 nicht an Stall angrenzend, Mindestfläche
 
@@ -7293,11 +7850,11 @@ m2
 
 4
 
-Empfohlene Fläche8 pro Pferd
+Empfohlene Fläche8 pro Tier
 
 m2
 
-98
+105
 
 120–134 cm
 
@@ -7385,33 +7942,37 @@ m2
 
 –
 
-Tierschutzverordnung
+Schutz von Natur, Landschaft und Tieren
 
 455.1
 
-Anmerkungen zu Tabelle 7 – Pferde
-Für Stuten mit Fohlen, die älter als zwei Monate sind, muss die Fläche um mindestens 30 Prozent vergrössert sein. Dies gilt auch für Abfohlboxen.
-Die Breite von Einzelboxen muss mindestens 1,5 mal die Widerristhöhe betragen.
-Bei fünf und mehr gut verträglichen Pferden kann die Gesamtfläche um maximal 20 Prozent verkleinert werden.
-Es müssen Ausweich- und Rückzugsmöglichkeiten eingerichtet sein, ausgenommen für Jungpferde.
-Am 1. September 2008 bestehende Stallungen, die die Toleranzwerte erfüllen, müssen nicht angepasst werden. Muss ein Stall wegen Unterschreiten eines Toleranzwertes angepasst werden, so bleibt der Anspruch auf den anderen Toleranzwert erhalten.
-6 Liegebereich und Auslauf müssen ständig über einen breiten Durchgang oder über zwei schmalere Durchgänge erreichbar sein.
-7 Bei Jungpferdegruppen von 2–5 Tieren entspricht die Mindestauslauffläche derjenigen für 5 Jungpferde.
-8 Für einen nicht an den Stall angrenzenden, reversibel wettertauglich eingerichteten Auslaufplatz beträgt die Fläche maximal 800 m2, auch wenn mehr als
-5 Pferde gehalten werden. Bei Gruppenlaufställen mit permanent zugänglichem Auslauf werden ab dem sechsten Pferd zusätzlich 75 m2 je Pferd empfohlen.
-
+Anmerkungen zu Tabelle 7 – Equiden
 1
 2
 3
 4
 5
+6
+7
+8
 
-99
+Für Stuten mit Fohlen, die älter als zwei Monate sind, muss die Fläche um mindestens 30 Prozent vergrössert sein. Dies gilt auch für Abfohlboxen.
+Die Breite von Einzelboxen muss mindestens 1,5 mal die Widerristhöhe betragen.
+Bei fünf und mehr gut verträglichen Equiden kann die Gesamtfläche um maximal 20 Prozent verkleinert werden.
+Es müssen Ausweich- und Rückzugsmöglichkeiten eingerichtet sein; keine Ausweich- und Rückzugsmöglichkeiten sind erforderlich für abgesetzte Fohlen sowie
+Jungtiere bis zum Beginn der regelmässigen Nutzung, längstens bis zum Alter von 30 Monaten.
+Am 1. September 2008 bestehende Stallungen, die die Toleranzwerte erfüllen, müssen nicht angepasst werden. Muss ein Stall wegen Unterschreiten eines Toleranzwertes angepasst werden, so bleibt der Anspruch auf den anderen Toleranzwert erhalten.
+Liegebereich und Auslauf müssen ständig über einen breiten Durchgang oder über zwei schmalere Durchgänge erreichbar sein.
+Bei Gruppen von 2–5 abgesetzten Fohlen sowie Jungtieren bis zum Beginn der regelmässigen Nutzung, längstens bis zum Alter von 30 Monaten, entspricht die
+Mindestauslauffläche derjenigen für 5 solche Tiere.
+Für einen nicht an den Stall angrenzenden, reversibel wettertauglich eingerichteten Auslaufplatz beträgt die Fläche maximal 800 m2, auch wenn mehr als
+5 Equiden gehalten werden. Bei Gruppenlaufställen mit permanent zugänglichem Auslauf werden ab dem sechsten Tier zusätzlich 75 m2 je Tier empfohlen.
+
+106
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
-
 Tabelle 8
 
 Hauskaninchen
@@ -7530,11 +8091,11 @@ cm2
 
 4000
 
-100
-
-Tierschutzverordnung
+107
 
 455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 Tierkategorie
 
@@ -7612,12 +8173,11 @@ zehn Tieren muss dieser unterteilt werden.
 Für die mit der Zibbe vom 36. bzw. vom 57. Alterstag (siehe Anmerkung 1) bis zur Geschlechtsreife gehaltenen Jungtiere gelten die in den Ziffern 6 und 7
 aufgeführten Mindestflächen.
 
-101
+108
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
-
 Tabelle 9
 
 Hausgeflügel
@@ -7631,15 +8191,15 @@ Küken
 
 Jungtiere
 
-Legehennen, Zuchttiere
+Legehennen, Elterntiere
 
 Lebenswoche
 
 bis Ende 10
 
-ab 11. bis Ende 18.
+ab 11. bis Legebeginn
 
-ab 19.
+ab Legebeginn
 
 Masttiere
 
@@ -7726,10 +8286,13 @@ cm
 
 Eiablage
 Einzelnester: 1 Nest pro (n) Tiere
-Fläche in Gruppennester4: 1 m2 pro (n) Tiere
+Fläche in Gruppennestern4: 1 m2 pro (n) Tiere
 
-Tiere –
-Tiere –
+Tiere
+Tiere
+
+–
+–
 
 –
 –
@@ -7762,15 +8325,15 @@ cm
 30
 12
 
+50
+30
+12
+
 501
 30
 0
 
-102
-
-50
-30
-12
+109
 
 21
 1,51
@@ -7779,23 +8342,23 @@ cm
 151
 30
 
-Tierschutzverordnung
+455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 Tab. 9-1
 
 Haushühner
 
-455.1
-
 Tierkategorie Küken
 
 Jungtiere
 
-Legehennen und Zuchttiere
+Legehennen, Elterntiere
 
 Lebenswoche bis Ende 10.
 
-ab 11. bis Ende 18.
+ab 11. bis Legebeginn
 
 bis 2 kg
 
@@ -7819,10 +8382,13 @@ n
 15
 
 9,3
+Gitterfläche: 16,4
+Einstreufläche: 10,3
+
 7
 6
-(m2 Gitterfläche x 16,4 Tiere) + (m2 Gitterfläche x 12,5 Tiere) +
-(m2 Einstreufläche x 10,3 Tiere) ½ x (m2 Einstreufläche x 7 Tiere)
+Gitterfläche: 12,5
+Einstreufläche: 3,5
 
 –
 –
@@ -7860,6 +8426,11 @@ kg
 –
 –
 
+–
+–
+–
+–
+
 15
 20
 25
@@ -7877,10 +8448,7 @@ cm2
 
 1400
 
-–
-–
-–
-–
+1400
 
 –
 
@@ -7904,11 +8472,9 @@ Die kleinste Haltungseinheit im Tierversuch muss mindestens folgende Kriterien e
 Grundfläche 4000 cm2 für maximal 2 Tiere; Höhe 80 cm; Einstreubereich 1/3 der Fläche; erhöhte Sitzstangen.
 Werden für Masttiere erhöhte Sitzgelegenheiten angeboten, so kann das BLV die Besatzdichtenregelung angemessen anpassen.
 
-103
+110
 
-455.1
-
-Natur- und Heimatschutz
+Tierschutzverordnung
 
 Tab. 9-2
 
@@ -7920,6 +8486,8 @@ Besatzdichte
 
 Tab. 9-3
 
+455.1
+
 Bis Ende 6. Lebenswoche
 
 Ab 7. Lebenswoche
@@ -7930,48 +8498,100 @@ Ab 7. Lebenswoche
 
 Haustauben
 
-Tiere in der Zuchtperiode
+Tauben während der Brut und Aufzucht, ohne täglichen Freiflug
+Andere Tauben und Jungtiere, ohne täglichen Freiflug
+Tauben während der Brut und Aufzucht, mit täglichem Freiflug
+Andere Tauben und Jungtiere, mit täglichem Freiflug
 
-Zusätzliche Anforderungen
+Innengehegea),b)
 
-0,55 pro Paar
-3,06
-75 % des Innengeheges6
+Offenfrontgehegea),c)
 
-2 Nester (z.B. Tonschale) oder ein genügend grosses Nest
-Das Aussengehege muss eine Mindestlänge von 3,0 m, eine
-Mindestbreite von 1 m und eine Mindesthöhe von 1,8 m aufweisen
+Rassen
 
-Mindestfläche1, 2
+Mindestfläche
+pro Tier
+(m2)
 
-1
-11
-Innengehege3, 4
-12 Aussengehege6, 7 falls
-kein Freiflug möglich
+Aussengehegea),d)
 
-m2
-bis 8 Paare m2
-ab 8 Paare m2
+Mindestfläche pro Tier
+(m2)
 
-Tabelle 9-3 – Haustauben
-1
-2
-3
-4
-5
-6
-7
+Kle)
+Gre)
+Kle)
+Gre)
+Kle)
+Gre)
+Kle)
+Gre)
 
-Die Mindestflächen gelten für die Zuchtpaare und ihre Jungen bis zum Absetzen.
-Bei der Haltung von adulten Tieren ausserhalb der Zuchtperiode und von Jungtieren kann die Besatzdichte um 50 % erhöht werden.
-Bei täglichem Freiflug: Fläche Innengehege in m2 + 50 %; Aussengehege nicht notwendig.
-Bei permanentem Freiflug im ganzen Lichttag: Besatzdichte im Innengehege + 25 %; Aussengehege nicht notwendig.
-0,4 m2 für kleine Rassen.
-Das Aussengehege ist den ganzen Lichttag zugänglich.
-Auch im Aussengehege müssen dem Alter und dem Verhalten der Tiere angepasste erhöhte Sitzgelegenheiten auf verschiedenen Höhen vorhanden sein.
+0,2
+0,25
+0,15
+0,2
+0,3
+0,375
+0,2
+0,25
 
-104
+zwingend
+zwingend
+zwingend
+zwingend
+–
+–
+–
+–
+
+0,35
+0,45
+0,25
+0,3
+0,35
+0,45
+0,25
+0,3
+
+Besondere Anforderungen
+
+1) 2) 3)
+1) 2) 3)
+1) 3)
+1) 3)
+1) 2) 3)
+1) 2) 3)
+1) 3)
+1) 3)
+
+Anmerkungen zu Tabelle 9-3 Haustauben
+a) Diese Gehege müssen eine Mindesthöhe von 1,8 m aufweisen.
+b) Das Innengehege muss eine Grundfläche von mindestens 2 m2 aufweisen. Als Grundfläche zählt die Fläche mit der geforderten Mindesthöhe.
+c) Das Offenfrontgehege besteht aus einem Aussengehege und einem integrierten Innengehege. Die Grundfläche des Offenfrontgeheges muss mindestens 3 m lang
+und mindestens 1 m breit sein. Auf mindestens einem Drittel der Grundfläche müssen die Wände dreiseitig geschlossen sein. Die Überdachung darf maximal
+50 % betragen.
+d) Das Aussengehege muss mindestens 75 % des Innengeheges betragen, jedoch mindestens 3 m lang und 1 m breit sein. Es muss tagsüber zugänglich sein.
+Die Überdachung darf maximal 50 % betragen.
+e) Kleine Rassen (Kl): Ringgrösse 7–9; grosse Rassen (Gr): Ringgrösse 10–13)
+
+111
+
+Schutz von Natur, Landschaft und Tieren
+
+455.1
+
+Besondere Anforderungen
+1) Im Innengehege oder im integrierten Innengehege braucht es pro Taube 1 erhöhte Sitzgelegenheit. Als Sitzgelegenheiten gelten insbesondere Sitzbretter in
+Regalen, Einzel-Sitzplätze, Sitzbretter an Wänden oder Zellen in Regalen. Im Aussengehege können die erhöhten Sitzgelegenheiten auf verschiedenen Höhen
+auch in Form von Sitzstangen angeboten werden.
+2) Pro Zuchtpaar braucht es 1 Zelle mit einer Nesteinrichtung, z.B. Schale.
+3) Die Mindestfläche der Zellen beträgt für kleine Rassen 0,2 m2 und für grosse Rassen 0,3 m2.
+Zellen, die die Mindestfläche aufweisen, dürfen für die Berechnung der Besatzdichte zur Grundfläche dazugezählt werden, jedoch höchstens im Umfang von
+100 % der vorhandenen Grundfläche ohne Zellen. Eine solche Zelle gilt als Sitzgelegenheit für zwei Tauben. Zellen mit kleineren Flächen gelten nur als Nest
+und als Sitzgelegenheit.
+
+112
 
 Tierschutzverordnung
 
@@ -7991,9 +8611,9 @@ bis 20 kg
 12
 13
 
-Boxe1
+Boxe
 Höhe
-Grundfläche für 2 Hunde
+Grundfläche für bis zu 2 Hunde
 Grundfläche für jeden weiteren Hund
 
 m
@@ -8018,7 +8638,7 @@ m2
 23
 24
 
-Zwinger2
+Zwinger1
 Höhe
 Grundfläche für 1 Hund
 Grundfläche für 2 Hunde
@@ -8046,7 +8666,8 @@ m2
 
 3
 
-Werden Hunde tagsüber in Gruppenaussenhaltung mit Rückzugsmöglichkeiten gehalten und werden sie nur zum Ruhen und Schlafen in Einzelboxen verbracht, so müssen die Boxenflächen mindestens folgende Abmessungen aufweisen:
+Werden Hunde tagsüber in Gruppenaussenhaltung mit Rückzugsmöglichkeiten gehalten und werden sie nur zum Ruhen und Schlafen in Einzelboxen
+verbracht, so müssen die Boxenflächen mindestens folgende Abmessungen aufweisen:
 Grundfläche für 1 Hund
 m2
 2,2
@@ -8055,19 +8676,17 @@ m2
 
 31
 
-Anmerkungen zu Tabelle 10 – Haushunde
+Anmerkung zu Tabelle 10 – Haushunde
 1
-2
 
-Für Hunde, die in keine Gruppe eingegliedert werden können oder sich mit keinem Artgenossen vertragen, ist die Mindestboxenfläche für zwei Hunde einzuhalten.
-Soll eine Hündin mit einem Körpergewicht von weniger als 20 kg bzw. zwischen 20 und 45 kg bzw. von mehr als 45 kg mit ihrem Wurf im Zwinger gehalten
-werden, so muss ihr bis zum Absetzen zusätzlich zur Zwingerfläche eine frei zugängliche Boxe von 2 m2 bzw. 4 m2 bzw. 5 m2 angeboten werden.
+Soll eine Hündin mit einem Körpergewicht bis 20 kg bzw. zwischen 20 und 45 kg bzw. über 45 kg mit ihrem Wurf im Zwinger gehalten werden, so muss ihr bis
+zum Absetzen zusätzlich zur Zwingerfläche eine frei zugängliche Boxe von 2 m2 bzw. 4 m2 bzw. 5 m2 angeboten werden.
 
-105
+113
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Tabelle 11
 
@@ -8075,43 +8694,62 @@ Hauskatzen
 Adulte Katzen
 Zusätzliche Anforderungen
 
-Haltungseinheit1, 2
-Höhe
-Grundfläche3 für bis zu 4 Katzen
-Grundfläche für jede weitere Katze
-
 1
 11
 12
 13
 
+Haltungseinheit1
+Höhe
+Grundfläche2 für bis zu 4 Katzen
+Grundfläche für jede weitere Katze
+
+2
+21
+
+Käfige zur Einzelhaltung während maximal 3 Wochen
+Fläche
+m2
+
+22
+
+Höhe
+
 m
 m2
 m2
+
+m
 
 2,0
 7,0
 1,7
 
 Erhöhte Ruheflächen, Rückzugsmöglichkeiten, geeignete
-Kletter- und Kratzgelegenheiten, Beschäftigungsmöglichkeiten, pro Katze eine Kotschale
+Kletter- und Kratzgelegenheiten, BeschäftigungsmöglichkeitenFür Gruppen bis zu fünf Tieren: eine Kotschale pro
+Katze. Für Gruppen ab 6 Tieren: für 2 Katzen eine Kotschale, sofern diese mehrmals täglich gereinigt wird oder
+die Katzen Auslauf ins Freie haben, sonst eine Kotschale
+pro Katze.
 
-Anmerkungen zu Tabelle 11– Hauskatzen
+1,0 m2 begehbare Fläche auf
+maximal drei Ebenen, davon
+mindestens 0,5 m2 Grundfläche
+1 m über mindestens 35 Prozent
+der Grundfläche
+
+Anmerkungen zu Tabelle 11 – Hauskatzen
 1
 2
-3
 
 Angegeben ist die höchstzulässige Anzahl Katzen pro Flächeneinheit. Dazu dürfen die Jungtiere bis zum Absetzen gehalten werden.
-Vorübergehende Einzelhaltung während maximal 3 Wochen: 1 m2 begehbare Fläche auf maximal drei Ebenen, davon mindestens 0,5 m2 Grundfläche. Höhe von
-1 m über mindestens 35 Prozent der Grundfläche.
 Das Verhältnis Länge zu Breite darf höchstens 2:1 betragen.
 
-106
+114
 
 Tierschutzverordnung
 
 455.1
-Anhang 2164
+Anhang 2249
 (Art. 10)
 
 Mindestanforderungen für das Halten von Wildtieren (mit oder ohne Bewilligung)
@@ -8144,13 +8782,14 @@ E.
 Bei Arten, die besondere Ansprüche z.B. an Luftfeuchtigkeit, Temperatur, Bodensubstrat oder Nahrung stellen, sind diese Ansprüche zu
 berücksichtigen, auch wenn dazu in der Tabelle keine Angaben gemacht werden.
 
-164
+249
 
-107
+115
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 23. Okt. 2013 (AS 2013 3709). Bereinigt gemäss der Berichtigung vom 9. April 2015 (AS 2015 1023).
+Fassung gemäss Ziff. II Abs. 2 der V vom 23. Okt. 2013 (AS 2013 3709). Bereinigt gemäss der Berichtigung vom 9. April 2015 (AS 2015 1023) und Ziff. II
+der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 455.1
 
@@ -8196,7 +8835,7 @@ In naturnah gestalteten Grossgehegen erfolgt die Überprüfung des Wohlergehens 
 Sicherstellen, dass die Tiere ihre Nahrungsbedürfnisse befriedigen können und angemessene Lebensbedingungen vorfinden, sowie durch
 eine Bestandesüberwachung.
 
-108
+116
 
 Tierschutzverordnung
 
@@ -8215,11 +8854,11 @@ P.
 
 Gehege müssen so gewartet und betrieben werden, dass die besonderen klimatischen und hygienischen Ansprüche der verschiedenen Tierarten, ungeachtet der in den Tabellen im Einzelnen festgehaltenen Vorgaben, ausreichend berücksichtigt sind.
 
-109
+117
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Tabelle 1
 
@@ -8489,7 +9128,7 @@ c)
 9) 10)
 9) 10) 50)
 
-110
+118
 
 Tierschutzverordnung
 
@@ -8819,11 +9458,11 @@ c)e)
 
 1) 3) 51
 
-111
+119
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Gehege für Säugetiere
 
@@ -9056,86 +9695,86 @@ d)
 2) 39) 41) 42) 44) 45) 47)
 40) 41) 42) 44) 45) 46) 47)
 39) 41) 42) 44) 45) 47)
+40) 41) 44) 45) 46) 47)
+39) 41) 42) 43) 44) 45) 46)
+47)
+
+45
+46
+
+Degu
+Chinchilla
+
+d)
+
+5
+2
+
+–
+–
+
+–
+–
+
+0,5
+0,5
+
+0,35
+0,75
+
+–
+–
+
+0,2
+0,2
+
 40) 41) 45) 46) 47)
 39) 41) 42) 43) 45) 46) 47)
 
 47
 48
 49
-50
-51
-52
 
 Streifenhörnchen
 Erdhörnchen, Borstenhörnchen, Ziesel
 Eichhörnchen, Schönhörnchen
-Riesenhörnchen, grosse Gleithörnchen
-Quastenstachler, Pinselstachler
-Stachelschweine
 
 c)
-c)
-c)
-c)e)
 c)
 
 1
 5
 2
-2
-2
-2
 
 –
 20
 8
-–
-–
-40
 
 –
 –
 20
-–
-–
-–
 
 0,5
 –
 8
-16
-5
-20
 
 0,75
 –
 20
-40
-10
-–
 
 –
 0,6
 2
-–
-–
-4
 
 0,2
 –
 2
-3
-2
-3
 
 2) 39) 41) 42) 43) 48) 50)
 45) 50) Grabschicht 80 cm
 2) 3) 4) 17) 19)
-2) 3) 15) 17) 19)
-2) 3) 6) 19)
-1) 3) 6) 17) 19)
 
-112
+120
 
 d)f)g)
 d)
@@ -9153,11 +9792,8 @@ Für Gruppen bis zu n Tieren
 
 Tierarten
 
-Innengehegea)
-
-Aussen
-
-Besondere Anforderungen
+Für jedes weitere
+Tiera)
 
 Anzahl
 
@@ -9170,12 +9806,84 @@ m2
 m3
 m2
 
+Innengehegea)
+
 Volumen
 m3
 m2
 
-Innen
+Aussen
+
 m2
+
+Besondere Anforderungen
+
+Innen
+
+50
+51
+52
+
+Riesenhörnchen, grosse Gleithörnchen
+Quastenstachler, Pinselstachler
+Stachelschweine
+
+c)
+c)e)
+c)
+
+2
+2
+2
+
+–
+–
+40
+
+–
+–
+–
+
+16
+5
+20
+
+40
+10
+–
+
+–
+–
+4
+
+3
+2
+3
+
+2) 3) 15) 17) 19)
+2) 3) 6) 19)
+1) 3) 6) 17) 19)
+
+53
+54
+55
+56
+57
+58
+59
+60
+
+Biber
+Agutis, Pacas, Pacarana, Acouchis
+Viscacha, Springhase
+Murmeltiere
+Präriehund
+Capybara
+Bisamratte
+Nutria (Wildform)
+
+c)
+c)
 
 5
 5
@@ -9248,24 +9956,6 @@ m2
 6) 18) 19)
 1) 3) 18) 19)
 3) 18) 19)
-
-53
-54
-55
-56
-57
-58
-59
-60
-
-Biber
-Agutis, Pacas, Pacarana, Acouchis
-Viscacha, Springhase
-Murmeltiere
-Präriehund
-Capybara
-Bisamratte
-Nutria (Wildform)
 
 61
 62
@@ -9386,68 +10076,7 @@ c)
 1) 3) 11) 36)
 1) 3) 6) 8) 11)
 
-68
-69
-70
-71
-
-Waldhund
-Rotfuchs, Graufuchs, Schakalfüchse
-Schakale, Kojote, Rothund
-Mähnenwolf
-
-c)e)
-c)
-c)
-c)e)
-
-4
-2
-4
-2
-
-40
-100
-150
-200
-
-–
-–
-–
-–
-
-12
-–
-–
-2 je Tier
-
-–
-–
-–
-–
-
-4
-10
-15
-20
-
-1
-–
-–
-2
-
-1) 3) 6) 11) 18) 34)
-1) 3) 6) 11)
-3) 6) 34) 11)
-1) 3) 6) 8) 11) 34)
-
-113
-
-c)
-c)
-
-Für jedes weitere
-Tiera)
+121
 
 c)
 c)
@@ -9457,7 +10086,7 @@ c)
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Gehege für Säugetiere
 
@@ -9493,26 +10122,70 @@ Besondere Anforderungen
 
 Innen
 
+68
+69
+70
+71
 72
 
+Waldhund
+Rotfuchs, Graufuchs, Schakalfüchse
+Schakale, Kojote, Rothund
+Mähnenwolf
 Wolf, Hyänenhund
 
+c)e)
+c)
+c)
+c)e)
 c)
 
 4
+2
+4
+2
+4
 
+40
+100
+150
+200
 400
 
 –
+–
+–
+–
+–
 
+12
+–
+–
+2 je Tier
 4 je Tier
 
 –
-
-20
-
+–
+–
+–
 –
 
+4
+10
+15
+20
+20
+
+1
+–
+–
+2
+–
+
+1) 3) 6) 11) 18) 34)
+1) 3) 6) 11)
+3) 6) 34) 11)
+1) 3) 6) 8) 11) 34)
 1) 3) 6) 8) 11)
 
 73
@@ -9672,19 +10345,15 @@ c)
 83
 84
 85
-86
 
 Arboricole Marder
 Tayra
 Vielfrass
-Skunk
 
 c)
 c)e)
 c)e)
-c)e)
 
-2
 2
 2
 2
@@ -9692,93 +10361,31 @@ c)e)
 16
 16
 120
-12
 
 40
 40
-–
 –
 
 0
 16
-12
 
 0
 40
 –
+
+–
+4
 –
 
 –
 4
 –
-2
-
-–
-4
-–
-2
-
-87
-
-Dachs
-
-c)
-
-2
-
-100
-
-–
-
-30
-
-–
-
-4
-
-4
 
 2) 4) 17) 21)
 2) 3) 17)
 1) 2) 4) 21)
-1) 3) 6) 17)
-für einige Arten: 18)
-1) 3) 4) 17)
 
-88
-89
-
-Zwergotter
-Fischotter, Fingerotter
-
-c)
-c)
-
-2
-2
-
-20
-40
-
-–
-–
-
-6
-–
-
-–
-–
-
-3
-–
-
-2
-–
-
-6) 15) 18)
-4) 6) 15) 18)
-
-114
+122
 
 Tierschutzverordnung
 
@@ -9818,36 +10425,102 @@ Besondere Anforderungen
 
 Innen
 
+86
+
+Skunk
+
+c)e)
+
+2
+
+12
+
+–
+
+12
+
+–
+
+2
+
+2
+
+87
+
+Dachs
+
+c)
+
+2
+
+100
+
+–
+
+30
+
+–
+
+4
+
+4
+
+1) 3) 6) 17)
+für einige Arten: 18)
+1) 3) 4) 17)
+
+88
+89
 90
 91
 
+Zwergotter
+Fischotter, Fingerotter
 Riesenotter
 Seeotter
 
 c)
 c)
+c)
+c)
 
 2
 2
+2
+2
 
+20
+40
 80
 10
 
 –
 –
+–
+–
 
+6
+–
 24
 –
 
 –
 –
+–
+–
 
+3
+–
 10
 3
 
+2
+–
 4
 –
 
+6) 15) 18)
+4) 6) 15) 18)
 6), 15) 18)
 6) 18)
 
@@ -9999,6 +10672,46 @@ c)e)
 2) 4) 6) 11) 15) 21) 23)
 52) 53) Jaguar: 18)
 
+123
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Gehege für Säugetiere
+
+Für Gruppen bis zu n Tieren
+
+Tierarten
+
+Für jedes weitere
+Tiera)
+
+Anzahl
+
+Aussengehegea)
+
+(n)
+
+Flächeb) Volumen Flächeb)
+m2
+m3
+m2
+
+Innengehegea)
+
+Volumen
+m3
+m2
+
+Aussen
+
+m2
+
+Besondere Anforderungen
+
+Innen
+
 99
 
 Löwe, Tiger
@@ -10025,114 +10738,67 @@ c)e)
 100
 101
 102
+103
+104
 
 Gepard
 Erdwolf
 Hyänen
+Erdferkel
+Schliefer
 
 c)e)
 c)e)
 c)e)
+c)e)
+c)
 
 2
 2
 2
+2
+5
 
 200
 100
 200
+40
+16
 
 –
 –
 –
+–
+40
 
 –
 12 je Tier
-
-–
-–
-–
 
 20
 10
 20
 
+16
+
+–
+–
+–
+–
+40
+
+3
+
 –
 6
 –
+5
+3
 
 2) 4) 6) 11) 15) 21) 52) 53)
 1) 11) 21)
 1) 6) 11) 21) 53)
-
-115
-
-455.1
-
-Natur- und Heimatschutz
-
-Gehege für Säugetiere
-
-Für Gruppen bis zu n Tieren
-
-Tierarten
-
-Für jedes weitere
-Tiera)
-Innengehegea)
-
-Aussen
-
-Besondere Anforderungen
-
-Anzahl
-
-Aussengehegea)
-
-(n)
-
-Flächeb) Volumen Flächeb)
-m2
-m3
-m2
-
-Volumen
-m3
-m2
-
-Innen
-m2
-
-–
-40
-
-3
-
-5
-3
-
 1) 3)
 2) 8) 36)
-
-103
-104
-
-Erdferkel
-Schliefer
-
-c)e)
-c)
-
-2
-5
-
-40
-16
-
-–
-40
-
-16
 
 105
 106
@@ -10255,15 +10921,12 @@ c)e)
 114
 115
 116
-117
 
 Zwergwildschwein
 Andere Wildschweine
 Pecari
 Zwergflusspferd
-Flusspferd
 
-c)e)
 c)e)
 c)e)
 c)e)
@@ -10273,15 +10936,12 @@ c)e)
 2
 4
 2
-2
 
 30
 100
 80
 100
-250
 
-–
 –
 –
 –
@@ -10291,9 +10951,7 @@ c)e)
 4
 3
 10 je Tier
-40 je Tier
 
-–
 –
 –
 –
@@ -10303,77 +10961,19 @@ c)e)
 20
 10
 –
-50
 
 –
 –
 –
 –
-10
 
 4) Ausnahme Breitmaulnashorn 11) 24) 25) 29) 38)
 25) 27) 29)
 8) 17) 25) 27) 29)
 25) 29)
 4) 24) 29)
-24)
 
-118
-119
-120
-121
-
-Guanako, Vikunja
-Trampeltier, Dromedar
-Kantschil
-Hirschferkel
-
-c)
-c)
-c)
-c)e)
-
-6
-3
-2
-2
-
-300
-300
-20
-40
-
-–
-–
-–
-–
-
-2 je Tier
-8 je Tier
-6
-8
-
-–
-–
-–
-–
-
-50
-50
-–
-12
-
-–
-–
-2
-2
-
-8)
-8) 27)
-6)
-6) 18)
-
-116
+124
 
 Tierschutzverordnung
 
@@ -10413,10 +11013,40 @@ Besondere Anforderungen
 
 Innen
 
+117
+
+Flusspferd
+
+c)e)
+
+2
+
+250
+
+–
+
+40 je Tier
+
+–
+
+50
+
+10
+
+24)
+
+118
+119
+120
+121
 122
 123
 124
 
+Guanako, Vikunja
+Trampeltier, Dromedar
+Kantschil
+Hirschferkel
 Kleinhirsche (Pudu, Wasserreh, Muntjak)
 Reh
 Mittelgrosse Hirsche (z.B. Sika, Damhirsch)
@@ -10424,11 +11054,23 @@ Mittelgrosse Hirsche (z.B. Sika, Damhirsch)
 c)
 c)
 c)
+c)e)
+c)
+c)
+c)
 
+6
+3
+2
+2
 4
 2
 8
 
+300
+300
+20
+40
 150
 500
 500
@@ -10436,7 +11078,15 @@ c)
 –
 –
 –
+–
+–
+–
+–
 
+2 je Tier
+8 je Tier
+6
+8
 3 je Tier
 –
 4 je Tier
@@ -10444,15 +11094,31 @@ c)
 –
 –
 –
+–
+–
+–
+–
 
+50
+50
+–
+12
 10
 150
 60
 
 –
 –
+2
+2
+–
+–
 –
 
+8)
+8) 27)
+6)
+6) 18)
 6) 8) 30) 52)
 6) 8) 30) 52)
 8) 27) 29) Ausnahme
@@ -10484,6 +11150,10 @@ Rentier, Milu)
 Elch
 Okapi
 Giraffe
+
+c)
+c)e)
+c)e)
 
 3
 2
@@ -10519,10 +11189,6 @@ Giraffe
 8) 18) 28) 31) 32) 52)
 4) 26) 52)
 33) 52) Bulle: 26)
-
-c)
-c)e)
-c)e)
 
 129
 
@@ -10611,6 +11277,46 @@ c)e)
 
 6) 8) 27) 52)
 
+125
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Gehege für Säugetiere
+
+Für Gruppen bis zu n Tieren
+
+Tierarten
+
+Für jedes weitere
+Tiera)
+
+Anzahl
+
+Aussengehegea)
+
+(n)
+
+Flächeb) Volumen Flächeb)
+m2
+m3
+m2
+
+Innengehegea)
+
+Volumen
+m3
+m2
+
+Aussen
+
+m2
+
+Besondere Anforderungen
+
+Innen
+
 134
 
 Gerenuk, Dibatag, Gabelbock,
@@ -10656,46 +11362,6 @@ c)e)
 –
 
 8) 11) 25) 27) 31) 32) 52)
-
-117
-
-455.1
-
-Natur- und Heimatschutz
-
-Gehege für Säugetiere
-
-Für Gruppen bis zu n Tieren
-
-Tierarten
-
-Für jedes weitere
-Tiera)
-
-Anzahl
-
-Aussengehegea)
-
-(n)
-
-Flächeb) Volumen Flächeb)
-m2
-m3
-m2
-
-Innengehegea)
-
-Volumen
-m3
-m2
-
-Aussen
-
-m2
-
-Besondere Anforderungen
-
-Innen
 
 136
 137
@@ -10761,7 +11427,7 @@ e) Diese Mindestmasse gelten für am 1. September 2008 bestehende Haltungen. Bei
 f) Von den Tieren begehbare erhöhte Flächen können bis zu 1/3 der geforderten Minimalfläche angerechnet werden.
 g) Für junge Meerschweinchen (<700 g) beträgt die zusätzliche Fläche ab dem 3. Tier für jedes Tier 0,1 m2.
 
-118
+126
 
 Tierschutzverordnung
 
@@ -10794,9 +11460,9 @@ wechselnden Orten. Primaten müssen durch zusätzliche Umweltreize zum Explorier
 2,5 m2; Malaienbär, Hyänen, Erdwolf 4 m2; Grossbären, Grosser Panda 6 m2.
 22) Im Fall naturbelassener Böden: für Kleinkängurus 50 m2, für Bären 1000 m2.
 
-119
+127
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 455.1
 
@@ -10823,12 +11489,12 @@ unterteilbar sein.
 41) Eine oder mehrere Rückzugsmöglichkeiten, in denen alle Tiere Platz finden. Für Chinchilla erhöhte Rückzugsmöglichkeiten.
 42) Geeignetes Nestmaterial.
 43) Sitzbretter auf verschiedenen Höhen.
-44) Grob strukturiertes Futter, wie Heu oder Stroh; für Hamster und Mäuse Körnerbeimischungen; für Meerschweinchen Vitamin-C-haltiges Futter.
+44) Grob strukturiertes Futter, wie Heu oder Stroh; für Hamster und Mäuse Körnerbeimischungen.
 45) Nageobjekte, wie Weichholz oder frische Äste.
 46) Sandbad.
 47) Die Tiere sind in Gruppen von mindestens 2 Tieren zu halten.
 
-120
+128
 
 Tierschutzverordnung
 
@@ -10845,11 +11511,11 @@ Für Katzen muss die Abnützung der Krallen zusätzlich durch geeignete Einricht
 55) Es können auch Etagen angeboten werden, wenn dabei die Mindestgrundfläche eingehalten wird. Die nutzbare Innenhöhe zwischen Boden und erster Etage
 muss dabei mindestens der einfachen Körperlänge (ohne Schwanz) eines erwachsenen Tieres entsprechen.
 
-121
+129
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Tabelle 2
 
@@ -10935,7 +11601,7 @@ m2
 –
 
 1) 3) 24)
-2)34) 24) 26)
+2) 3) 4) 24) 26)
 1) 3) 24) 25) 26)
 
 1
@@ -11149,7 +11815,7 @@ e)
 4) 7) 8) 10) 11)
 4) 7) 9) 10)
 
-122
+130
 
 Tierschutzverordnung
 
@@ -11403,7 +12069,7 @@ h)
 
 –
 
-19) 23) 27)
+19) 22) 23) 27)
 
 30
 
@@ -11472,11 +12138,11 @@ Sittiche)
 14) 18) 19) 20) 21)
 22)
 
-123
+131
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Gehege für Vögel
 
@@ -11650,7 +12316,7 @@ e)
 10) 14)
 4) 10) 14)
 
-124
+132
 
 Besondere Anforderungen
 
@@ -11674,16 +12340,16 @@ h) Für andere Wachtelarten als Cortunix japonica gelten je nach Grösse die Min
 Besondere Anforderungen
 1) Sandbad.
 2) Gehege müssen miteinander verbunden werden können.
-3) Im Gehege muss ein Unterstand oder Stall vorhanden sein, der allen Tieren gleichzeitig Platz bietet, trocken bleibt und eine windgeschützte Liegefläche aufweist.
+3) Anstelle eines Innenraums genügt ein Unterstand oder Stall. Dieser muss allen Tieren gleichzeitig Platz bieten, trocken bleiben und eine windgeschützte Liegefläche aufweisen.
 4) Der Art entsprechende Versteckmöglichkeiten, wie Schilf, Büsche, Boden- oder Baumhöhlen.
 5) Innengehege; Aussengehege fakultativ. Ist das Aussengehege permanent zugänglich, so können dessen Masse ans Innengehege angerechnet werden, wobei
 maximal ein Drittel des Innengeheges durch das Aussengehege ersetzt werden kann.
 6) Haltung innen und aussen. Haltung antarktischer und subantarktischer Arten im Sommer immer in klimatisierten Innenräumen. Im Winter Zugang zu Freigehege oder Spaziergänge («Pinguinparade»).
 7) Für Bassins siehe Tabelle 4. Auch für nicht in Tabelle 4 aufgeführte Arten ist ein angemessenes Bassin erforderlich.
 
-125
+133
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 455.1
 
@@ -11709,10 +12375,12 @@ Futter gestreut werden kann.
 24) Ab dem 3. Lebensmonat ist über das ganze Jahr freier Zugang zu einem Auslauf oder einer Weidefläche zu gewähren.
 25) Ab dem 3. Lebensmonat muss im Gehege eine Möglichkeit zum Baden in Wasser eingerichtet sein.
 26) Unterteilbares Gehege, um den Hahn zeitweise von den Hennen trennen zu können. Der abgetrennte Bereich muss mindestens 100 m2 umfassen.
-27) Der Gitteranteil der begehbaren Gehegefläche darf ab der 3. Lebenswoche maximal 50 % betragen. Mindestens die Hälfte der verfügbaren Fläche ist mit einem
-geeigneten Material (z.B. Spreu, Sägemehl) einzustreuen. Das Gehege ist mit einer Staubbadmöglichkeit und für Legehennen zur ungestörten Eiablage mit einem Nest oder Unterschlupf zu versehen. Bei Gruppen über 10 Tieren müssen pro Gehege mindestens 2 Futter- und Tränkevorrichtungen vorhanden sein.
+27) Der Gitteranteil der Gehegefläche, über der die Mindesthöhe erfüllt ist, darf ab der 3. Lebenswoche maximal 50 % betragen. Mindestens die Hälfte der Gesamtfläche ist mit einem geeigneten Material (z. B. Spreu, Sägemehl) einzustreuen. Das Gehege ist mit einer Staubbadmöglichkeit, ausreichend Unterschlüpfen und
+für Legehennen zur ungestörten Eiablage mit einem Nest oder Unterschlupf zu versehen. Die Nester müssen mindestens 16 cm hoch sein und eine Fläche von
+20×20 cm aufweisen. Sie müssen teilweise gedeckt und mit geeignetem Material eingestreut sein. Bei Gruppen über 10 Tieren müssen pro Gehege mindestens
+2 Futter- und Tränkevorrichtungen vorhanden sein.
 
-126
+134
 
 Tierschutzverordnung
 
@@ -11888,7 +12556,7 @@ Delfine, Tümmlerb)
 
 2) 3) 4)
 
-127
+135
 
 Für jedes weitere Tiera) Besondere Anforderungen
 
@@ -11897,7 +12565,7 @@ Für jedes weitere Tiera) Besondere Anforderungen
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Bassins für Säugetiere
 
@@ -11972,7 +12640,7 @@ See-Elefant, Walross: 15 m2.
 6) Das Bassin muss mit für den Biber bearbeitbarem Holz strukturiert sein. Das Holz muss regelmässig erneuert werden.
 7) Das Innengehege muss auch über ein Bassin verfügen.
 
-128
+136
 
 Tierschutzverordnung
 
@@ -12086,9 +12754,9 @@ Besondere Anforderungen
 1) Bassin mit Steilufer und Ausstiegen.
 2) Tiefe variabel mit Wattbereich.
 
-129
+137
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 455.1
 
@@ -12097,8 +12765,9 @@ Vorbemerkungen
 A.
 
 Die Gehegegrösse muss sich, unter anderem wegen der teils enormen Unterschiede zwischen adulten und juvenilen Tieren, nach der
-Körperlänge bzw. der Panzerlänge (Carapax-Stockmass) des gehaltenen Individuums richten. Die Gehegegrösse ergibt sich aus der Addition der für jedes einzelne Tier bestimmten Flächen und wird in der Tabelle in der Masseinheit «Körperlänge» (KL) angegeben. Die Körperlänge bedeutet bei Echsen die Kopf-Rumpflänge, bei Schildkröten die Panzerlänge und bei Schlangen die Gesamtlänge. Werden mehrere unterschiedlich grosse Tiere zusammen gehalten, so ist die Grösse des grössten Tieres massgebend für die Berechnung. Ergibt sich
-rechnerisch ein höherer Wert als 2,2 m, so kann die geforderte Gehegehöhe bzw. Bassintiefe aus praktischen Gründen auf 2,2 m beschränkt werden. In diesem Fall ist die Gehegefläche proportional so zu vergrössern, dass das Mindestgehegevolumen eingehalten ist.
+Körperlänge des gehaltenen Individuums richten. Die Körperlänge bedeutet bei Echsen und Krokodilen die Kopf-Rumpflänge, bei Schildkröten die Panzerlänge (Carapax-Stockmass) und bei Schlangen die Gesamtlänge. Die Gehegegrösse wird in der Tabelle in der Masseinheit «Körperlänge» (KL) angegeben. Werden mehrere unterschiedlich grosse Tiere zusammen gehalten, so ist die Körperlänge des grössten Tieres als Masseinheit für die Berechnung der Gehegegrösse gemäss Tabelle zu verwenden. Ergibt sich rechnerisch ein höherer Wert
+als 2,2 m, so kann die geforderte Gehegehöhe aus praktischen Gründen auf 2,2 m beschränkt werden. In diesem Fall ist die Gehegefläche
+proportional so zu vergrössern, dass das Mindestgehegevolumen eingehalten ist.
 
 B.
 
@@ -12114,13 +12783,13 @@ Tierhaltungen müssen sie mit Sicherheitsglas sowie Schlupfkästen oder Absperra
 D.
 
 Für die Quarantäne, zur Behandlung von Krankheiten und Unfällen, zur Eingewöhnung, zur Zucht und Aufzucht und für die Winter- oder
-Trockenruhe können Tiere vorübergehend in kleineren, strukturierten Gehegen gehalten werden.
+Kältestarre oder die Trockenruhe können Tiere vorübergehend in kleineren Gehegen gehalten werden.
 
 E.
 
 Angegeben ist die Wassertiefe an der tiefsten Stelle des Bassins. Bei manchen Arten müssen zudem flachere Bereiche vorhanden sein.
 
-130
+138
 
 Tierschutzverordnung
 
@@ -12142,22 +12811,23 @@ Tierarten
 
 5
 
-131
+139
 
 Landschildkröten (Testudinidae)
-Galapagos- und Seychellen-Riesenschild- a)
-kröten (Chelonoidis nigra ssp., Dipsochelys spp.)
 a)
-Spornschildkröte
-(Geochelone [Centrochelys] sulcata)
-Tropische und subtropische Landschildkröten (Astrochelys spp., Chelonoidis carbonaria, C. chilensis, C. denticulata, Chersina angulata, Geochelone elegans, G.
-platynota, Gopherus spp., Homopus spp.,
-Indotestudo spp., Kinixys spp., Malacochersus tornieri, Manouria spp., Psammobates spp., Pyxis spp., Stigmochelys
+Galapagos- und Seychellen-Riesenschildkröten (Chelonoidis nigra, Dipsochelys spp.)
+a)
+Spornschildkröte (Geochelone [Centrochelys] sulcata)
+Tropische und subtropische Landschildkröten (Astrochelys spp., Chelonoidis carbonaria, C. chilensis, C. denticulata, Chersina angulata, Geochelone elegans,
+G. platynota, Gopherus spp., Homopus
+spp., Indotestudo spp., Kinixys spp., Malacochersus tornieri, Manouria spp., Psammobates spp., Pyxis spp., Stigmochelys
 pardalis, Testudo kleinmanni)
-Europäische Landschildkröten (Testudo
-graeca, hermanni, marginata, horsfieldii)
+Europäische Landschildkröten
+(Testudo graeca, T. hermanni,
+T. marginata, T. horsfieldii)
 Alligatorschildkröten (Chelydridae)
-Schnapp- und Geierschildkröte (Chelydra spp., Macroclemys temminckii)
+Geierschildkröte
+(Macroclemys temminckii)
 
 a)
 
@@ -12167,10 +12837,10 @@ Bassin
 
 (n)
 
-Fläche
+Flächeb)
 KL
 
-Fläche
+Flächeb)
 KL
 
 2
@@ -12225,7 +12895,7 @@ KL
 
 –
 
-1) 3) 5) 6) 7) 9) 12)
+1) 3) 5) 6) 7) 9) 12) 26)
 
 2
 
@@ -12241,8 +12911,8 @@ KL
 
 –
 
-3) 5) 12) 26)
-gewisse Arten 1)
+5) 9) 12)
+gewisse Arten: 1) 3) 7) 26)
 
 2
 
@@ -12258,11 +12928,11 @@ gewisse Arten 1)
 
 –
 
-4) 5) 7) 9)
+1) 4) 5) 7) 9) 26)
 
 2
 
-2×2
+–
 
 4×3
 
@@ -12274,54 +12944,66 @@ gewisse Arten 1)
 
 2×2
 
-3) 5) 9) 12)
+3) 5) 9) 12) 18) 21)
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Gehege für Reptilien
 
+Für Gruppen bis zu n Tieren
+
 Tierarten
 
-6
+5a
+
+Schnappschildkröten (Chelydra spp.)
+
+a)
+
 7
+
+Weichschildkröten (Trionychidae)
+a)
+Grosse Weichschildkröten
+(Amyda cartilaginea, Aspideretes nigricans, Chitra spp., Pelochelys spp., Rafetus
+spp., Trionyx triunguis)
+Kleine und mittelgrosse Weichschildkröten
+(Amydia spp. [ausgenommen A. cartilaginea], Apalone spp., Cyclanorbis spp., Cycloderma spp., Dogaia subplana, Lissemys
+spp., Nilssonia spp., Palea steindachneri,
+Pelodiscus spp.)
 
 8
 
-9
-
-132
-
-Weichschildkröten (Trionychidae)
-Grosse Weichschildkröten (Aspideretes
-nigricans, Chitra indica, Pelochelys bibroni, Trionyx triunguis)
-Kleine und mittelgrosse Weichschildkröten
-(Amydia cartilaginea, Apalone spp.,
-C. vandijki, Cyclanorbis spp., Cycloderma
-spp., Dogaia subplana, Lissemys spp., Nilssonia spp., Palea steindachneri, Pelochelys
-cantorii, P. signifera, Pelodiscus spp., Rafetus spp.)
-Klappschildkrötenartige (Kinosternoidea)
+Klappschildkrötenartige
+(Kinosternoidea)
 Klapp-, Schlamm- und Moschusschildkröten (Claudius angustatus, Dermatemys
 mawii, Kinosternon spp., Staurotypus sarvinii, Sternotherus spp.)
-Sumpfschildkröten (Emydidae)
-Schmuck- und Zierschildkröten
-(Actinemys marmorata, Chrysemys spp.,
-Emydoidea blandingii, Emys spp., Glyptemys spp., Graptemys spp., Malaclemys
-terrapin, Pseudemys spp., Deirochelys spp.,
-Trachemys spp.)
 
-Für Gruppen bis zu n Tieren
+6
+
+8a
+
+140
+
+Asiatische Flussschildkröten
+(Geoemydidae)
+Grosse asiatische Flussschildkröten
+(Batagur borneensis, Orlitia borneensis)
+
+a)
+
 Anzahl Landteil
 
 Bassin
 
 (n)
 
-Fläche
+Flächeb)
 KL
 
-Fläche
+Flächeb)
 KL
 
 2
@@ -12351,6 +13033,21 @@ KL
 
 Fläche
 KL
+
+4×3
+
+1
+
+–
+
+–
+
+2×2
+
+3) 5) 9) 12) 18)
+gewisse Arten: 4)
+
+2×2
 
 5×3
 
@@ -12364,6 +13061,8 @@ KL
 
 3) 5) 7) 9) 18)
 
+2
+
 2×2
 
 5×3
@@ -12376,8 +13075,8 @@ KL
 
 2×2
 
-3) 5) 9) 18)
-gewisse Arten 4)
+3) 5) 7) 9) 18)
+gewisse Arten: 4)
 
 2
 
@@ -12389,11 +13088,153 @@ gewisse Arten 4)
 
 –
 
-–
+1×1
 
 2×2
 
 3) 5) 9)
+gewisse Arten: 4) 26)
+
+2
+
+2×2
+
+5×3
+
+2
+
+–
+
+1×1
+
+3×1
+
+3) 5) 18)
+
+Tierschutzverordnung
+
+Gehege für Reptilien
+
+Tierarten
+
+9
+
+9a
+
+10
+11
+
+12
+
+141
+
+Sumpfschildkröten (Emydidae)
+Schmuck- und Zierschildkröten
+(Actinemys marmorata, Chrysemys spp.,
+Clemmys guttata, Deirochelys spp., Emydoidea blandingii, Emys spp., Glyptemys
+spp., Graptemys spp., Malaclemys terrapin,
+Pseudemys spp., Trachemys spp.)
+Dosenschildkröten (Terrapene spp.)
+Halswenderschildkröten (Pleurodira)
+Pelomedusenschildkröten (Pelomedusia)
+dae) (Pelomedusa spp., Pelusios spp.)
+a)
+Schlangenhalsschildkröten (Chelidae)
+(Acanthochelys spp., Chelodina spp., Chelus fimbriata, Elseya spp., Elusor
+macrurus, Emydura spp., Hydromedusa
+spp., Mesoclemmys spp., Myuchelys spp.,
+Phrynops spp., Platemys platycephala,
+Pseudemydura umbrina, Rheodytes leukops, Rhinemys rufipes)
+a)
+Grosse Schienenschildkröte
+(Podocnemidae), Arrauschildkröte
+(Podocnemis expansa)
+
+455.1
+
+Für Gruppen bis zu n Tieren
+Anzahl Landteil
+
+Bassin
+
+(n)
+
+Flächeb)
+KL
+
+Flächeb)
+KL
+
+2
+
+2×2
+
+2
+
+Für jedes weitere Tier
+
+Besondere Anforderungen
+
+Gehege
+
+Landteil
+
+Bassin
+
+Tiefe
+KL
+
+Höhe
+KL
+
+Fläche
+KL
+
+Fläche
+KL
+
+5×3
+
+2
+
+–
+
+1×1
+
+2×2
+
+3) 5) 9) 18) 26)
+gewisse Arten: 4)
+
+8×4
+
+–
+
+–
+
+–
+
+2×2
+
+–
+
+1) 4) 5) 7) 9) 26)
+
+2
+
+2×2
+
+4×2
+
+1
+
+–
+
+1×1
+
+1×1
+
+3) 5) 9) 18) 26)
 
 2
 
@@ -12410,74 +13251,90 @@ gewisse Arten 4)
 2×2
 
 3) 5) 9) 18) 26)
-gewisse Arten 4)
-
-Tierschutzverordnung
-
-455.1
-
-Gehege für Reptilien
-
-Für Gruppen bis zu n Tieren
-
-Tierarten
-
-10
-11
-
-12
-
-13
-14
-15
-
-16
-
-133
-
-Halswenderschildkröten (Pleurodira)
-Pelomedusenschildkröten (Pelomedusidae) a)
-(Pelomedusa subrufa, Pelusios spp.)
-a)
-Schlangenhalsschildkröten (Chelidae)
-(Acanthochelys spp., Chelodina spp., Chelus fimbriata, Elseya spp., Elusor
-macrurus, Emydura spp., Hydromedusa
-spp., Mesoclemmys spp., Myuchelys spp.,
-Phrynops spp., Platemys platycephala,
-Pseudemydura umbrina, Theodytes leukops, Rhinemys rufipes)
-Schienenschildkröten (Podocnemidae),
-Arrauschildkröte (Podocnemis expansa)
-Chamäleons (Chamaeleonidae)
-a)
-Baumbewohnende Echte Chamäleons
-(Bradypodion, Chamaeleo, Calumma, Furcifer, Kinyongia, Nadzikambia)
-a)
-Bodenbewohnende Echte Chamäleons
-(Chamaeleo)
-Erdchamäleons (Brookesia, Rhampholeon, a)
-Rieppeleon)
-Leguane (Iguanidae)
-Grüne Leguane (Iguana spp.)
-
-a)
-
-Anzahl Landteil
-
-Bassin
-
-(n)
-
-Fläche
-KL
-
-Fläche
-KL
 
 2
 
 2×2
 
+4×2
+
+1
+
+–
+
+–
+
+1×1
+
+3) 5) 9) 18) 26)
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Gehege für Reptilien
+
+Für Gruppen bis zu n Tieren
+Anzahl Landteil
+
+Bassin
+
+Tierarten
+
+(n)
+
+Flächeb)
+KL
+
+Flächeb)
+KL
+
+12a
+
 2
+
+2×2
+
+a)
+
+1
+
+a)
+a)
+
+13
+
+14
+15
+
+16
+17
+
+17a
+
+142
+
+Kleine und mittelgrosse Schienenschildkröten (Podocnemidae) (Erymnochelys madagascariensis, Peltocephalus dumeriliana,
+Podocnemis spp. [ausgenommen
+P. expansa])
+Chamäleons (Chamaeleonidae)
+Baumbewohnende Echte Chamäleons
+(Bradypodion spp., Chamaeleo spp.
+[ausgenommen C. namaquensis], Calumma spp., Furcifer spp., Kinyongia spp.,
+Nadzikambia spp.)
+Bodenbewohnendes Echtes Chamäleon
+(Chamaeleo namaquensis)
+Erdchamäleons (Brookesia spp.,
+Rhampholeon spp., Rieppeleon spp.)
+
+Leguane (Iguanidae)
+Grüne Leguane (Iguana spp.)
+a)
+Grosse bodenbewohnende Leguane (aus- a)
+gewachsen > 1 m Gesamtlänge)
+(Conolophus spp., Ctenosaura acanthura,
+C. pectinata, C. similis, Cyclura spp.)
+Anolis (Anolis spp.)
 
 Für jedes weitere Tier
 
@@ -12511,54 +13368,22 @@ KL
 
 1×1
 
-3) 5) 9) 18) 26)
-
-2×2
+3) 5) 9) 26)
 
 5×3
 
-2
-
 –
 
 –
 
-2×2
-
-3) 5) 9)
-
-2
-
-2×2
-
-4×2
-
-1
-
-–
-
-–
-
-1×1
-
-3) 5) 9) 18) 26)
-
-1
-
-4×4
-
-–
-
-–
-
-4
+5
 
 2×2
 
 –
 
-je nach Art 1) 3) 4) 5) 8) 9) 13)
-15) 26)
+je nach Art: 1) 3) 4) 5) 8) 9)
+13) 15) 26)
 
 1
 
@@ -12590,65 +13415,76 @@ je nach Art 1) 3) 4) 5) 8) 9) 13)
 
 –
 
-3)5) 8) 9) 15) 26)
+3) 5) 9) 15)
 
+2
 2
 
 4×3
+5×4
 
 –
+–
 
+–
 –
 
 4
+2
+
+2×2
+2×2
+
+–
+–
+
+2) 3) 5) 8) 9) 12) 26)
+3) 5) 7) 8) 9) 12) 26)
+
+2
+
+6×6
+
+–
+
+–
+
+8
 
 2×2
 
 –
 
-2) 3) 5) 8) 9) 12) 26)
+3) 5) 8) 9) 26)
+
+Tierschutzverordnung
 
 455.1
-
-Natur- und Heimatschutz
 
 Gehege für Reptilien
 
 Für Gruppen bis zu n Tieren
-Anzahl Landteil
 
-Bassin
+18
+19
+20
 
-Tierarten
+Agamen (Agamidae)
+Segelechsen (Hydrosaurus spp.)
+Wasseragamen (Physignatus spp.)
+Bartagamen (Pogona spp.)
 
-(n)
+21
+22
+23
+23a
+23b
 
-Fläche
-KL
-
-Fläche
-KL
-
-17
-
-2
-
-5×4
-
-2
-2
-2
-
-Grosse bodenbewohnende Leguane (aus- a)
-gewachsen > 1 m Gesamtlänge) (Conolophus spp., Ctenosaura acanthura, C. pectinata, C. similis, Cyclura spp.)
-
-Für jedes weitere Tier
-
-Besondere Anforderungen
-
-Gehege
-
-Landteil
+Schönagamen (Calotes spp.)
+Winkelkopfagamen (Gonocephalus spp.)
+Dornschwanzagamen (Uromastyx spp.)
+Flugdrachen (Draco spp.)
+Dornteufel (Moloch horridus)
 
 Bassin
 
@@ -12664,22 +13500,6 @@ KL
 Fläche
 KL
 
-–
-
-–
-
-2
-
-2×2
-
-–
-
-3) 5) 7) 8) 9) 12) 26)
-
-5×3
-5×3
-5×4
-
 4×2
 2×2
 –
@@ -12690,64 +13510,44 @@ KL
 
 5
 5
+4
+
+2×2
+2×2
+2×2
+
+–
+–
+–
+
+5×4
+5×4
+5×4
+20×8
+6×4
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+5
+5
 3
-
-2×2
-2×2
-2×2
-
-–
-–
-–
-
-2) 3) 8) 9) 26)
-2) 3) 8) 9) 26)
-3) 8) 9) 26)
-gewisse Arten 4) 13)
-3) 8) 9) 12)
-3) 8) 9) 12)
-3) 4) 7) 9) 26)
-felsbewohnende Arten 5)
-
-18
-19
 20
-
-Agamen (Agamidae)
-Segelechsen (Hydrosaurus)
-Wasseragamen (Physignatus)
-Bartagamen (Pogona)
-
-21
-22
-23
-
-Blutsaugeragamen (Calotes)
-Winkelkopfagamen (Gonocephalus)
-Dornschwanzagamen (Uromastyx)
-
-2
-2
-2
-
-5×4
-5×4
-5×4
-
-–
-–
-–
-
-–
-–
-–
-
-5
-5
 3
 
 2×2
 2×2
+2×2
+8×4
 2×2
 
 –
@@ -12756,16 +13556,13 @@ Dornschwanzagamen (Uromastyx)
 
 24
 
-Eidechsen ( Lacertidae)
-Lacerta, Podarcis, Gallotia spp.
-
 2
 
 6×4
 
-–
+––
 
-–
+––
 
 4
 
@@ -12773,123 +13570,181 @@ Lacerta, Podarcis, Gallotia spp.
 
 –
 
+24a
+25
+
+2
 2
 
-6×4
+8×4
+8×4
 
+–
 –
 
 –
+–
 
+6
 4
 
 2×2
+2×2
 
 –
+–
 
-3) 8) 9) 26)
-gewisse Arten 4) 13)
-1) 3) 13)
+26
 
-2
+a)
+
 2
 
 3×3
-5×3
 
 2×2
-–
 
 0,5
-–
 
-3
 3
 
 1×1
+
+–
+
+3) 5) 8) 9) 12) 18) 25) 26)
+
+27
+
+a)
+
+2
+
+5×3
+
+–
+
+–
+
+3
+
 2×2
 
 –
-–
 
-3) 5) 8) 9) 10) 12) 25) 26)
-3) 4) 5) 7) 9) 12) 26)
+3) 5) 7) 9) 12) 26)
+gewisse Arten: 4)
 
-25
-
-26
-27
-
-134
+143
 
 a)
+a)
 
+Eidechsen (Lacertidae)
+Zaun-, Smaragd- und Kanareneidechsen
+(Lacerta spp., Gallotia spp.)
+Mauereidechsen (Podarcis spp.)
 Berg- und Kieleidechsen
 (Zootoca vivipara, Algyroides spp.)
-Schienenechsen ( Teiidae, Tejus)
-Krokodiltejus (Dracaena, Crocodilurus)
+Schienenechsen (Teiidae, Tejus)
+Krokodiltejus (Dracaena spp., Crocodilurus spp.)
 Grosstejus (Tupinambis spp.)
 
-a)
+(n)
+
+Flächeb)
+KL
+
+Flächeb)
+KL
+
+2
+2
+2
+
+5×3
+5×3
+5×4
+
+2
+2
+2
+2
+2
+
+Besondere Anforderungen
+
+Landteil
+
 a)
 
-Tierschutzverordnung
+Bassin
+
+Für jedes weitere Tier
+Gehege
+
+Tierarten
+
+Anzahl Landteil
+
+3) 5) 8) 9) 26)
+3) 5) 8) 9) 26)
+3) 5) 8) 9) 26)
+gewisse Arten: 4) 13)
+3) 5) 8) 9) 26)
+3) 5) 8) 9) 26)
+3) 4) 5) 7) 9) 26)
+3) 5) 8) 9) 25) 26)
+3) 5) 9) 25) 26)
+
+3) 5) 9) 26)
+gewisse Arten: 4) 13)
+5) 8) 9) 26)
+3) 13)
+gewisse Arten: 1) 4) 5) 9) 26)
 
 455.1
 
-Gehege für Reptilien
+Schutz von Natur, Landschaft und Tieren
 
-Für Gruppen bis zu n Tieren
+Gehege für Reptilien
 
 Tierarten
 
 28
+28a
 29
 
 30
+
 31
+
 32
 
-Skinke (Scincidae)
-Tannenzapfenechse (Tiliqua rugosa) und
-Blauzungenskinke (Tiliqua spp.)
-Wickelschwanzskink (Corucia zebrata)
-Geckos (Gekkota) und Anolis
-Nachtaktive kletternde Geckos (Tarentola,
-Diplodactylus, Oedura spp., Uroplates)
-Nachtaktive bodenbewohnende Geckos
-(Eublepharis, Coleonix, Nephrurus spp.)
-Tagaktive Geckos und Anolis (Phelsuma,
-Lygodactylus, Gonatodes spp.)
-
-34
-
-Gürtelschweife (Cordylidae)
-Gürtelschweife (Cordylus, Hemicordylus
-und Pseudocordylus spp.), Plattechsen
-(Platysaurus spp.)
-Riesengürtelschweif (Cordylus giganteus)
-
-35
-
-Krustenechsen (Heloderma)
-
 33
+33a
 
-135
+144
 
-a)
+Skinke (Scincidae)
+Tannenzapfenechse und Blauzungenskinke
+(Tiliqua spp.)
+Kleine und mittelgrosse Bodenskinke
+(Eumeces spp., Mabouya spp., Trachylepis
+spp.)
+Wickelschwanzskink (Corucia zebrata)
 
+Für Gruppen bis zu n Tieren
 Anzahl Landteil
 
 Bassin
 
 (n)
 
-Fläche
+Flächeb)
 KL
 
-Fläche
+Flächeb)
 KL
 
 2
@@ -12920,6 +13775,20 @@ KL
 Fläche
 KL
 
+––
+
+––
+
+3
+
+2×2
+
+–
+
+3) 4) 5) 9) 26)
+
+7×4
+
 –
 
 –
@@ -12930,7 +13799,10 @@ KL
 
 –
 
-3) 4) 9) 11)
+3) 5) 7) 9)
+gewisse Arten: 26)
+
+2
 
 5×3
 
@@ -12944,11 +13816,18 @@ KL
 
 –
 
-3) 8) 9) 11)
+3) 5) 8) 9)
+
+Geckos (Gekkota)
+Nachtaktive kletternde Geckos (Diplodactylus spp. [gewisse Arten], Hemidactylus spp., Oedura spp., Tarentola spp., Uroplates spp.)
+Nachtaktive bodenbewohnende Geckos
+(Coleonyx spp., Diplodactylus spp. [gewisse Arten], Eublepharis spp., Nephrurus
+spp.)
+Tagaktive Geckos (Gonatodes spp., Lygodactylus spp., Phelsuma spp.)
 
 2
 
-4×3
+6×2
 
 –
 
@@ -12960,7 +13839,8 @@ KL
 
 –
 
-3) 8) 9)
+3) 5) 8) 9)
+gewisse Arten: 4)
 
 2
 
@@ -12976,7 +13856,8 @@ KL
 
 –
 
-3) 7) 9)
+3) 5) 9)
+gewisse Arten: 4) 7)
 
 2
 
@@ -12992,7 +13873,11 @@ KL
 
 –
 
-3) 8) 26)
+3) 5) 8) 9) 26)
+
+Gürtelschweife (Cordylidae)
+Gürtelschweife (Cordylus spp., Hemicordylus spp., Pseudocordylus spp.)
+Plattechsen (Platysaurus spp.)
 
 2
 
@@ -13008,47 +13893,60 @@ KL
 
 –
 
-3) 8) 9) gewisse Arten 13) 26)
+2
+
+8×2
+
+–
+
+–
+
+5
+
+2×1
+
+–
+
+3) 5) 9) 26)
+gewisse Arten: 4) 8) 13)
+3) 8) 9) 26)
+gewisse Arten: 4) 5) 13)
+
+Tierschutzverordnung
+
+455.1
+
+Gehege für Reptilien
+
+Für Gruppen bis zu n Tieren
+Anzahl Landteil
+
+Bassin
+
+Tierarten
+
+(n)
+
+Flächeb)
+KL
+
+Flächeb)
+KL
+
+34
 
 2
 
 5×3
 
-–
-
-–
-
-3
-
-2×2
-
-–
-
-3) 4) 7) 9) 26)
+a)
 
 2
 
-4×3
+a)
 
-–
-
-–
-
-3
-
-2×2
-
-–
-
-3) 4) 9) 12) 26)
-
-455.1
-
-Natur- und Heimatschutz
-
-Gehege für Reptilien
-
-Tierarten
+35
+35a
 
 36
 37
@@ -13056,63 +13954,23 @@ Tierarten
 38
 39
 40
-41
 
-42
-43
-
-165
-166
+250
+251
 
 Warane (Varanidae)
-a)
 Bodenbewohnende Grosswarane aus
-trockenen Gebieten165
-a)
+trockenen Gebieten250
 Bodenbewohnende Grosswarane aus
 halbtrockenen bis feuchten Gebieten
-(V. bengalensis, V. komodoensis, V. nebulosus)
-a)
+(Varanus bengalensis, V. komodoensis,
+V. nebulosus)
 Baumbewohnende Grosswarane
-aus feuchten Gebieten166
-a)
-Halbaquatisch lebende Grosswarane
-(Varanus niloticus, V. ornatus, V. salvator)
-a)
-Wasserwaran (V. mertens)
-Herbivore Grosswarane (V. mabitang,
-a)
-V. olivaceus)
-Pythons (Pythonidae) und Echte Boas (Boidae)
-Grosse Riesenschlangen167
-a)
-Anakondas (Eunectes spp.)
-a)
-
-Für Gruppen bis zu n Tieren
-Anzahl Landteil
-
-Bassin
-
-(n)
-
-Fläche
-KL
-
-Fläche
-KL
-
-2
-
-5×3
-
-2
-
-Für jedes weitere Tier
+aus feuchten Gebieten251
+Halbaquatisch lebende Grosswarane252
+Wasserwaran (Varanus mertensi)
 
 Besondere Anforderungen
-
-Gehege
 
 Landteil
 
@@ -13134,11 +13992,47 @@ KL
 
 –
 
+3
+
+2×2
+
+–
+
+3) 4) 5) 7) 9) 26)
+
+4×3
+
+–
+
+–
+
+3
+
+2×2
+
+–
+
+3) 4) 5) 7) 9) 12) 26)
+
+2
+
+4×3
+
+–
+
+–
+
 2
 
 2×2
 
 –
+
+3) 5) 7) 9) 12) 26)
+
+a)
+
+2
 
 5×3
 
@@ -13151,6 +14045,29 @@ KL
 2×2
 
 –
+
+a)
+
+2
+
+5×3
+
+–
+
+–
+
+2
+
+2×2
+
+–
+
+3) 5) 9) 12) 26)
+gewisse Arten: 4) 6) 7) 8)
+2) 3) 5) 6)
+gewisse Arten: 7) 8) 9) 12) 26)
+
+a)
 
 2
 
@@ -13168,45 +14085,124 @@ KL
 
 2) 3) 5) 6) 8) 9) 12) 26)
 
+a)
+a)
+
+2
 2
 
 5×3
-
 2×2
 
+2×2
+3×2
+
+0,5
 0,5
 
 2
+2
 
 2×2
+1×1
 
+1×1
 1×1
 
 2) 3) 5) 6) 8) 9) 12) 18) 26)
+2) 3) 5) 8) 9) 12) 18) 26)
+
+Riesengürtelschweif (Cordylus giganteus)
+Krustenechsen (Heloderma)
+Skorpions–Krustenechse
+(Heloderma horridum)
+Gila–Krustenechse
+(Heloderma suspectum)
+
+Für jedes weitere Tier
+Gehege
+
+Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
+Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V.
+rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
+252 Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
+
+145
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Gehege für Reptilien
+
+Für Gruppen bis zu n Tieren
+
+41
+
+42
+43
+43a
+43b
+
+44
+45
+46
+
+253
+
+146
+
+Herbivore Grosswarane (Varanus mabitang, V. olivaceus)
+
+(n)
+
+Flächeb)
+KL
+
+Flächeb)
+KL
 
 2
-2
 
-2×2
 5×3
 
-3×2
-2×1
+Bassin
 
-0,5
-0,5
+Tiefe
+KL
 
-2
+Höhe
+KL
+
+Fläche
+KL
+
+Fläche
+KL
+
+–
+
+–
+
 5
 
-1×1
 2×2
 
-1×1
 –
 
-2) 3) 5) 6) 9) 12) 18) 26)
-2) 3) 5) 6) 8) 9) 12) 18) 25) 26)
+2) 3) 5) 6) 8) 9) 12) 25) 26)
+
+1×0,5
+
+–
+
+–
+
+0,75
+
+0,2×0,2
+
+–
 
 2
 2
@@ -13214,35 +14210,123 @@ KL
 1×0,5
 1×0,5
 
+1×0,5
 –
+
+0,2
+–
+
+0,75
+0,75
+
+0,2×0,2
+0,5×0,2
+
+0,1×0,1
+–
+
+2) 3) 5) 10) 12)
+gewisse Arten: 4)
+2) 3) 5) 12) 17) 18)
+3) 5) 9)
+gewisse Arten: 2) 8)
+
+2
+
 1×0,5
 
 –
+
+–
+
+0,75
+
+0,5×0,2
+
+–
+
+3) 5) 8)
+
+a)
+
+2
+
+1×0,5
+
+0,5×0,5
+
 0,2
 
-0,75
-0,75
+0,5
 
-0,2×0,2
-0,2×0,2
+0,5×0,1
+
+0,5×0,1
+
+a)
+a)
+
+2
+2
+
+1×0,5
+1×0,5
 
 –
-0,1×0,1
+–
 
-2) 3) 5) 10) 12) gewisse Arten 4)
-2) 3) 5) 12) 17)
+–
+–
 
-3) 12) 26) gewisse Arten 4) 5)
-6) 7) 8) 9)
-2) 3) 5) 6) gewisse Arten 8) 9)
-12) 26)
+0,5
+0,7
 
-Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
-Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. melinus, V. rudicollis, V. salvadorii,
-V. spinulosus, V. yuwonoi.
-167 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
+0,5×0,2
+0,5×0,2
 
-136
+–
+–
+
+3) 5) 8) 11) 12)
+gewisse Arten: 4)
+3) 5) 11) 12)
+3) 5) 9) 11) 12)
+gewisse Arten: 8) 23) 26)
+
+Pythons (Pythonidae) und Echte Boas (Boidae)
+Grosse Riesenschlangen253
+a)
+2
+a)
+Anakondas (Eunectes spp.)
+Kleine und mittelgrosse Pythons und Boas
+(z. B. Boa constrictor, Epicrates cenchria,
+Morelia spilota, Python curtus, P. regius)
+Chondropython und Hundskopfboas
+(Morelia viridis, Corallus spp.)
+Echte Nattern (Colubridae)
+Asiatische Kielrückennattern
+(Rhabdophis spp.)
+Blütenkrait (Balanophis spp.)
+Gefährliche Trugnattern (Boiga dendrophila, B. blandingii, Dispholidus typus,
+Thelotornis spp.)
+
+Besondere Anforderungen
+
+Landteil
+
+a)
+
+Bassin
+
+Für jedes weitere Tier
+Gehege
+
+Tierarten
+
+Anzahl Landteil
+
+Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
 Tierschutzverordnung
 
@@ -13251,81 +14335,280 @@ Tierschutzverordnung
 Gehege für Reptilien
 
 Für Gruppen bis zu n Tieren
-
-Tierarten
-
-44
-45
-46
-
-Echte Nattern (Colubridae)
-Asiatische Kielrückennattern
-a)
-(Rhabdophis spp.)
-Blütenkrait (Balanophis ceylonensis)
-Gefährliche Trugnattern
-a)
-(Boiga dendrophila, B. blandingii, Dispholidus typus, Thelotornis spp.)
-
-Giftnattern (Elapidae)
-a)
-47
-Bodenbewohnende Giftnattern
-(z.B. Acanthophis spp.)
-a)
-48
-Baumbewohnende Giftnattern
-(Dendroaspis spp. ohne D. polylepis, Pseudohaje goldii)
-a)
-49
-Sehr grosse Giftnattern
-(Dendroaspis polylepis, Oxyuranus spp.)
-a)
-50
-Königskobra (Ophiophagus hannah)
-51
-Wasserkobra (Boulengerina annulata)
-a)
-a)
-52
-Plattschwänze (Seeschlangen)
-(Laticauda spp.)
-53
-Gelbbauch-Seeschlangen (Pelamis spp.)
-a)
-
-54
-
-137
-
-Vipern (Viperidae)
-Erdvipern (Atractaspididae)
-
-a)
-
 Anzahl Landteil
 
 Bassin
 
 (n)
 
-Fläche
+Flächeb)
 KL
 
-Fläche
+Flächeb)
 KL
+
+48
+49
+50
+51
+52
+53
+
+54
+55
+56
+
+254
+
+147
+
+Giftnattern (Elapidae)
+Bodenbewohnende Giftnattern
+(z. B. Acanthophis spp., Aspidelaps spp.,
+Naja spp., Pseudechis spp.)
+Baumbewohnende Giftnattern
+(Dendroaspis spp. [ausgenommen
+D. polylepis], Pseudohaje goldii)
+Sehr grosse Giftnattern
+(Dendroaspis polylepis, Oxyuranus spp.)
+Königskobra (Ophiophagus hannah)
+Wasserkobra (Boulengerina annulata)
+Plattschwänze (Seeschlangen)
+(Laticauda spp.)
+Gelbbauch-Seeschlangen (Pelamis spp.)
+
+a)
 
 2
 
 1×0,5
 
-2
+a)
+
 2
 
-Für jedes weitere Tier
+a)
 
 Besondere Anforderungen
 
+Landteil
+
+Bassin
+
+Tiefe
+KL
+
+Höhe
+KL
+
+Fläche
+KL
+
+Fläche
+KL
+
+–
+
+–
+
+0,5
+
+0,5×0,2
+
+–
+
+3) 5) 11) 12) 23)
+
+1×0,5
+
+–
+
+–
+
+0,7
+
+0,5×0,2
+
+–
+
+3) 5) 8) 11) 12) 14) 23)
+
+2
+
+1×0,5
+
+–
+
+–
+
+0,5
+
+0,5×0,2
+
+–
+
+3) 5) 8) 11) 12) 14) 23)
+
+a)
+a)
+a)
+
+2
+2
+2
+
+1×0,5
+0,5×0,3
+–
+
+–
+1×0,5
+2×1,5
+
+–
+0,4
+0,7
+
+0,5
+0,5
+–
+
+0,5×0,2
+0,5×0,1
+–
+
+–
+0,5×0,1
+1×1
+
+a)
+
+2
+
+–
+
+2×1
+
+0,5
+
+–
+
+–
+
+1×1
+
+3) 5) 9) 11) 12) 14) 23) 25)
+3) 5) 9) 11) 12) 17) 23)
+5) 12) 18) 20) 23)
+gewisse Arten: 21)
+5) 12) 18) 19) 20) 22) 23)
+
+2
+
+1×0,5
+
+–
+
+–
+
+0,5
+
+0,5×0,2
+
+–
+
+5) 7) 9) 12) 23)
+
+2
+
+1×0,5
+
+–
+
+–
+
+0,5
+
+0,5×0,2
+
+–
+
+2
+
+1,5×0,5
+
+–
+
+–
+
+0,5
+
+0,5×0,2
+
+–
+
+3) 5) 11) 12) 23)
+gewisse Arten: 4) 13) 26)
+3) 5) 11) 12) 23) 24)
+gewisse Arten: 4)
+
+Tierarten
+
+47
+
+Für jedes weitere Tier
+Gehege
+
+Vipern (Viperidae)
+Erdvipern (Atractaspididae spp.,
+a)
+Homoroselaps spp.)
+Bodenbewohnende Vipern und Grubenot- a)
+tern, ausgenommen seitenwindende Arten
+Seitenwindende Vipern und Grubenota)
+tern254
+
+Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
+Gehege für Reptilien
+
+Für Gruppen bis zu n Tieren
+Anzahl Landteil
+
+Bassin
+
+(n)
+
+Flächeb)
+KL
+
+Flächeb)
+KL
+
+a)
+
+2
+
+1×0,5
+
+a)
+
+2
+
+Tierarten
+
+57
+58
+
+Baumbewohnende Vipern und Grubenottern
+Wassermokassinotter
+(Agkistrodon piscivorus)
+
+Für jedes weitere Tier
 Gehege
 
 Landteil
@@ -13344,60 +14627,6 @@ KL
 Fläche
 KL
 
-0,5×0,5
-
-0,2
-
-0,5
-
-0,5×0,1
-
-0,5×0,1
-
-2) 3) 8) 10) 11) 12) 23) 25)
-
-1×0,5
-1×0,5
-
-–
-–
-
-–
-–
-
-0,5
-0,7
-
-0,5×0,2
-0,5×0,2
-
-–
-–
-
-5) 11) 12) 23)
-3) 5) 11) 12) gewisse Arten 4)
-8) 9) 23) 26)
-
-2
-
-1×0,5
-
-–
-
-–
-
-0,5
-
-0,5×0,2
-
-–
-
-4) 5) 11) 12) 13) 23)
-
-2
-
-1×0,5
-
 –
 
 –
@@ -13407,192 +14636,6 @@ KL
 0,5×0,2
 
 –
-
-8) 11) 12) 14) 23)
-
-2
-
-1×0,5
-
-–
-
-–
-
-0,5
-
-0,5×0,2
-
-–
-
-8) 11) 12) 14) 23)
-
-1
-2
-2
-
-1×0,5
-0,5×0,3
-0,5×0,3
-
-–
-1×0,5
-2×1
-
-–
-0,4
-0,5
-
-0,5
-0,5
-–
-
-0,5×0,2
-0,5×0,1
-–
-
-–
-0,5×0,1
-1×1
-
-5) 11) 12) 14) 23) 25)
-11) 12) 23)
-12) 18) 20) 21) 23)
-
-2
-
-–
-
-2×1
-
-0,5
-
-–
-
-–
-
-1×1
-
-12) 18) 19) 20) 22) 23)
-
-2
-
-1×0,5
-
-–
-
-–
-
-0,5
-
-0,5×0,2
-
-–
-
-5) 7) 9) 12) 13) 23)
-
-455.1
-
-Natur- und Heimatschutz
-
-Gehege für Reptilien
-
-Für Gruppen bis zu n Tieren
-Anzahl Landteil
-
-Bassin
-
-(n)
-
-Fläche
-KL
-
-Fläche
-KL
-
-56
-57
-58
-
-59
-
-60
-
-Bodenbewohnende Vipern und Grubenottern (Viperinae und Crotalinae)
-Seitenwindende Vipern und Grubenottern168
-Baumbewohnende Vipern und Grubenottern (Viperinae und Crotalinae)
-Wassermokassinotter (Agkistrodon
-piscivorus)
-
-a)
-
-2
-
-1×0,5
-
-a)
-
-2
-
-a)
-
-Krokodile (Crocodilia)
-Alligatoren, Gaviale, Kaimane, Krokodile169
-Brückenechsen (Rhynchocephalia)
-Tuatara (Sphenodon spp.)
-
-Bassin
-
-Tiefe
-KL
-
-Höhe
-KL
-
-Fläche
-KL
-
-Fläche
-KL
-
-–
-
-–
-
-0,5
-
-0,5×0,2
-
-–
-
-1×0,5
-
-–
-
-–
-
-0,5
-
-0,5×0,2
-
-–
-
-2
-
-1×0,5
-
-–
-
-–
-
-0,7
-
-0,5×0,2
-
-–
-
-a)
-
-2
 
 0,5×0,5
 
@@ -13606,13 +14649,16 @@ a)
 
 0,5×0,1
 
-3) 5) 11) 12) 23)
-gewisse Arten 4) 13)
-3) 11) 12) 23) 24)
-gewisse Arten 4) 13)
-3) 5) 8) 11) 12) 23)
-gewisse Arten 13)
-4) 11) 12) 13) 23)
+Besondere Anforderungen
+
+3) 5) 8) 12) 23)
+gewisse Arten: 13)
+3) 4) 5) 11) 12) 23)
+
+59
+
+Krokodile (Crocodylia)
+Krokodile255
 
 a)
 
@@ -13630,11 +14676,18 @@ a)
 
 2×2
 
-2) 3) 5) 6) 11) 12) 18) 26)
+2) 3) 5) 6) 12) 18) 26)
+alle Jungtiere und Adulte
+gewisser Arten: 11)
+
+60
+
+Brückenechsen (Rhynchocephalia)
+Tuatara (Sphenodon spp.)
 
 a)
 
-1
+2
 
 4×3
 
@@ -13648,31 +14701,17 @@ a)
 
 –
 
-3) 7) 9) 11) 16)
+3) 5) 7) 9) 16)
 
 Anmerkungen zu Tabelle 5 (Reptilien)
-a)
+a) Für die private Haltung ist eine Bewilligung nach Artikel 89 notwendig.
+b) Die Angaben geben sowohl den Flächeninhalt wie auch das Verhältnis von Länge und Breite der Mindestfläche vor.
 
-Für die private Haltung ist eine Bewilligung nach Artikel 89 notwendig.
+255
 
-168
-169
+148
 
-Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
-Alligator, Caiman, Crocodylus, Gavialis, Mecistops, Melanosuchus, Paleosuchus, Osteolaemus, Tomistoma.
-
-138
-
-Besondere Anforderungen
-
-Landteil
-
-Tierarten
-
-55
-
-Für jedes weitere Tier
-Gehege
+Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
 
 Tierschutzverordnung
 
@@ -13682,32 +14721,32 @@ Besondere Anforderungen
 1) Zusätzlicher Auslauf im Freien, solange es die Wetterverhältnisse erlauben.
 2) Gewisse Arten müssen in einem heizbaren Bassin oder Becken ausreichender Grösse baden können, auch im Abtrenngehege.
 3) Die Temperatur muss den Bedürfnissen der Tiere entsprechen. Ein kleinerer Teil des Geheges muss allenfalls eine höhere Temperatur aufweisen und je nach Art
-muss für jedes Tier eine Wärmelampe vorhanden sein, damit es sich individuell der Strahlung aussetzen kann.
-4) Die klimatischen Bedingungen über das Jahr hindurch müssen so gewählt werden, dass ein Winterschlaf oder eine Trockenruhe für alle Altersklassen erfolgen
-kann.
+muss für jedes Tier eine Wärmequelle vorhanden sein, damit es sich individuell der Strahlung aussetzen kann, ausser bei Freilandhaltung.
+4) Die klimatischen Bedingungen über das Jahr hindurch müssen so gewählt werden, dass eine Winter- oder Kältestarre oder eine Trockenruhe für alle Altersklassen erfolgen kann.
 5) Soziale Struktur beachten. Unter Umständen müssen die Tiere einzeln gehalten werden.
-6) Für alle Riesenschildkröten, Spornschildkröten, Weichschildkröten und Warane: Werden mehrere Tiere im gleichen Gehege gehalten, so müssen die Gehege
-unterteilt werden können oder es müssen andere geeignete Abtrenngehege vorhanden sein.
+6) Für alle Riesenschildkröten, Spornschildkröten, Weichschildkröten, Warane und Krokodile: Werden mehrere Tiere im gleichen Gehege gehalten, so müssen die
+Gehege unterteilt werden können oder es müssen andere geeignete Abtrenngehege vorhanden sein.
 7) Der Boden muss teilweise mit grabfähigem Substrat versehen sein, sodass die Tiere darin graben und, je nach Art, sich zurückziehen können.
-8) In allen Gehegen müssen, entsprechend der Art, horizontale oder vertikale Klettermöglichkeiten, z.B. Bäume, körperdicke Äste oder Felswände, vorhanden sein.
+8) In allen Gehegen müssen, entsprechend der Art, horizontale oder vertikale Klettermöglichkeiten, z. B. Bäume, körperdicke Äste oder Felswände, vorhanden
+sein.
 9) Versteckmöglichkeiten müssen vorhanden sein.
 10) Erhöhte Liegeflächen müssen vorhanden sein.
 11) Einsehbare Versteckmöglichkeiten, wie Boden- oder Baumhöhlen, Schlupfkästen, Korkröhren oder Ähnliches, müssen vorhanden sein.
 12) Solide Gehegekonstruktion (Terrarium).
 13) In der Nacht muss eine deutliche Abkühlung stattfinden.
 14) Von aussen bedienbarer Schlupfkasten oder eine andere Abtrennmöglichkeit muss vorhanden sein, auch bei Einzelhaltung.
-15) Das Gehege muss gut belüftet sein (min. 2 Wände aus Maschendraht).
+15) Das Gehege muss gut belüftet sein; mindestens 2 Wände müssen aus Maschendraht bestehen.
 16) Kühlanlage muss vorhanden sein, auch für das Bassin.
-17) Bassin maximal 0,6 m tief.
+17) Die Bassintiefe kann auf 0,6 m beschränkt werden, wenn sich rechnerisch ein höherer Wert ergeben würde.
 18) Ausreichend dimensionierte Filteranlagen.
 19) Aquarium muss abgerundete Ecken aufweisen. Ideal sind kreis- oder oval-zylinderförmige Becken.
 20) Aquarium muss eine ausbruchsichere Abdeckung haben.
-21) Je nach Art Haltung im Süss-, Brack- oder Meerwasseraquarium.
+21) Je nach Art Haltung im Süss-, Brack- oder Meerwasseraquarium, mit kleinem Landteil.
 22) Haltung im Meerwasseraquarium ohne Landteil.
 
-139
+149
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 455.1
 
@@ -13715,10 +14754,10 @@ Natur- und Heimatschutz
 sein.
 24) Bei gewissen Arten müssen Stellen mit feinem, staubfreiem, losem Sand vorhanden sein, wo sich die Tiere eingraben können.
 25) Der Nachweis muss erbracht werden, dass ausreichend artgerechtes Futter beschafft werden kann.
-26) Bei gewissen tagaktiven Arten sind helle Lampen (LED, HQL, HQI oder vergleichbare Lampen) zur Bestrahlung lokaler Aufwärmplätze zu verwenden, ausser
-die Tiere werden im Freiland oder in Gehegen mit direkter Sonneneinstrahlung gehalten. Die ausschliessliche Verwendung von Bodenheizungen oder Infrarotstrahlern ist nicht zulässig.
+26) Bei gewissen tagaktiven Arten sind helle Lampen (HQL, HQI oder vergleichbare Lampen) zur Bestrahlung lokaler Aufwärmplätze zu verwenden, ausser die
+Tiere werden im Freiland oder in Gehegen mit direkter Sonneneinstrahlung gehalten. Die ausschliessliche Verwendung von Bodenheizungen oder Infrarotstrahlern ist nicht zulässig.
 
-140
+150
 
 Tierschutzverordnung
 
@@ -13731,8 +14770,7 @@ A.
 
 Die Gehegegrösse muss sich, unter anderem wegen der teils enormen Unterschiede zwischen adulten und juvenilen Tieren, nach der
 Körperlänge des gehaltenen Individuums richten. Die Gehegegrösse ergibt sich aus der Addition der für jedes einzelne Tier bestimmten
-Flächen und wird in der Tabelle in der Masseinheit «Körperlänge» (KL) angegeben. Die Körperlänge bedeutet bei bei allen Amphibien die
-Gesamtlänge.
+Flächen und wird in der Tabelle in der Masseinheit «Körperlänge» (KL) angegeben. Die Körperlänge bedeutet bei Froschlurchen die Gesamtlänge, bei Schwanzlurchen die Kopf-Rumpf-Länge.
 
 B.
 
@@ -13744,15 +14782,14 @@ Die Nahrung für die Larven der Amphibien muss, je nach Art, aus pflanzlichen od
 
 D.
 
-Die Nahrung der Amphibien nach Metamorphose (juvenil und adult) muss vor allem aus ganzen Futtertieren (Insekten, Spinnentiere,
-Würmer, Schnecken, kleine Reptilien und Säugetiere) zusammengesetzt sein. Die Futtertiere müssen von guter Qualität und allenfalls mit
-Vitaminen und Mineralstoffen angereichert sein. Sie müssen als Ganzes geschluckt werden können.
+Die Nahrung der Amphibien nach Metamorphose (juvenil und adult) muss vor allem aus ganzen Futtertieren zusammengesetzt sein. Die
+Futtertiere müssen von guter Qualität und allenfalls mit Vitaminen und Mineralstoffen angereichert sein. Sie müssen als Ganzes geschluckt werden können.
 
-141
+151
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Amphibien
 Gehege für Amphibien
@@ -13762,29 +14799,33 @@ Tierarten
 1
 2
 
+2a
+
 3
 4
 
 5
+5a
 
-6
+152
 
-142
-
-Laubfrösche (Hylidae), Riedfrösche (Hyperoliidae) und Ruderfrösche (Rhacophoridae)
-Frösche aus gemässigten Klimazonen (Hyla
-arborea, H. cinerea, H. meridionalis, Rhacophorus dennynsi)
-Frösche aus tropischen und subtropischen
-Klimazonen (Agalychnis, Hyperolius, Polypedates spp.)
+Laubfrösche (Hylidae), Riedfrösche (Hyperoliidae), Hornfrösche (Ceratophrydae) und
+Ruderfrösche (Rhacophoridae)
+Frösche aus gemässigten Klimazonen
+(Hyla arborea, H. cinerea, H. meridionalis,
+Rhacophorus dennysi)
+Nicht bodenbewohnende Frösche aus tropischen und subtropischen Klimazonen (Agalychnis spp., Hyperolius spp., Dendropsophus
+spp., Trachycephalus spp., Polypedates spp.)
+Bodenbewohnende Frösche aus tropischen
+und subtropischen Klimazonen
+(z. B. Ceratophrys spp., Hypsiboas spp.)
 Baumsteigerfrösche (Dendrobatidae)
 Bodenbewohnende Baumsteigerfrösche
-(Dendrobates, Phyllobates spp.)
 Baumbewohnende Baumsteigerfrösche
 Zungenlose Frösche (Pipidae)
 Krallenfrösche und Wabenkröten tropischer
-Gewässer (Xenopus, Hymenochirus, Pipa spp.)
-Echte Frösche (Ranidae)
-Teichfrosch, Wasserfrosch (Rana spp.)
+Gewässer (Pipa spp., Xenopus spp.)
+Zwergkrallenfrösche (Hymenochirus spp.)
 
 Für Gruppen bis zu n Tierena)
 
@@ -13806,10 +14847,10 @@ Bassin
 
 (n)
 
-Fläche
+Fläched)
 KL
 
-Fläche
+Fläched)
 KL
 
 Tiefe
@@ -13828,71 +14869,83 @@ KL
 
 10×5
 
-2×1
+–
 
-2
+–
 
 10
 
 2×2
 
-1×1
+–
 
-1) 2) 3) 4) gewisse Arten 6)
+1) 3)
+gewisse Arten: 2) 4) 6) 7)
 
 2
 
 10×5
 
-2×1
+–
 
-2
+–
 
 10
 
 2×2
 
-1×1
+–
 
-1) 2) 3) 4) gewisse Arten 6)
+1) 2) 3)
+gewisse Arten: 5) 7) 9)
 
 2
 
-20×10
+10×5
+
+–
+
+–
+
+4
 
 2×2
 
-1
+–
 
-8
+1) 3) 8)
+gewisse Arten: 7) 9)
 
-10×2
-
-2×2
-
-1) 2) 3) 9)
-
+2
 2
 
 25×15
+20×10
 
-2×2
+––
+––
 
-1
+––
+––
 
+8
 25
 
 15×2
+10×2
 
-2×2
+––
+–
 
-1) 2) 5) 9)
+1) 3) 7) 9)
+1) 2) 3) 4) 9)
+gewisse Arten: 5) 7)
 
 2
 
 –
 
-5×4
+6×4
 
 4
 
@@ -13902,23 +14955,23 @@ KL
 
 2×2
 
-1) 3) 4) 10)
+1) 10)
 
 2
 
-10×5
+–
 
-5×5
+12×6
 
-2
+8
 
-5
+–
 
-2×2
+–
 
-2×1
+6×3
 
-1) 2) 3) 4)
+1) 10)
 
 Tierschutzverordnung
 
@@ -13926,33 +14979,11 @@ Gehege für Amphibien
 
 Tierarten
 
-7
-8
-9
+6
 
-10
-11
-
-12
-
-143
-
-Kröten (Bufonidae)
-Kröten aus gemässigten Zonen wie Erd-,
-Wechsel-, Kreuz- und Berberkröte (Bufo bufo,
-B. viridis, B. calamita, B. mauretanicus)
-Kröten aus subtropischen und tropischen Zonen
-wie Agakröte (Bufo marinus), Panther- und
-Tropfenkröte (Bufo pardalis, B. guttatus)
-Coloradokröte (Bufo alvarius)
-Echte Salamander (Salamandridae)
-Landsalamander (Salamandra Ambystoma
-spp.)
-Wassermolche (Triturus, Taricha, Pachytrition spp.)
-Riesensalamander und Schlammteufel
-(Cryptobranchidae)
-Riesensalamander (Andrias spp), Schlammteu- c)
-fel (Cryptobranchus alleganiensis)
+Echte Frösche (Ranidae)
+Wasserfrösche
+(Lithobates spp., Pelophylax spp.)
 
 455.1
 
@@ -13965,15 +14996,15 @@ Bassin
 
 (n)
 
-Fläche
+Fläched)
 KL
 
-Fläche
+Fläched)
 KL
 
 2
 
-5×5
+6×4
 
 2
 
@@ -13999,67 +15030,98 @@ KL
 Fläche
 KL
 
-2×1
-
-0,5
-
-4
-
-2×2
-
-1×1
-
-1) 2) 3) 6) 7)
-
-5×5
-
-2×1
-
-0,5
-
-4
-
-2×2
-
-1×1
-
-1) 2) 3) 7)
+10×5
 
 2
 
-10×5
+5
+
+2×2
 
 2×1
 
-0,5
+1) 3)
+gewisse Arten: 6)
+
+6×4
+
+––
+
+––
 
 4
 
 2×2
 
-1×1
+––
 
-1) 2) 3) 7) 8)
+1) 3) 6)
+gewisse Arten: 2) 7)
+1) 3) 7)
+gewisse Arten: 8)
+
+2
+
+6×4
+
+––
+
+––
+
+4
+
+2×2
+
+––
+
+9
+
+Kröten (Bufonidae)
+Kröten aus gemässigten Zonen
+(z. B. Bufo bufo, B. viridis, B. calamita)
+Kröten aus subtropischen und tropischen
+Zonen (z. B. Bufo alvarius, B. guttatus,
+B. mauretanicus, B. marinus, B. pardalis)
+Tropische Baumkröten (Pedostibes spp.)
+
+2
+
+6×4
+
+–
+
+–
+
+8
+
+2×2
+
+–
+
+1) 2) 3) 4) 7)
+
+10
+
+Echte Salamander (Salamandridae)
+Landsalamander (Salamandra spp.)
+
+2
+
+10×4
+
+–
+
+–
+
+4
+
+2×2
+
+–
 
 2
 
 8×4
-
-2×4
-
-2
-
-4
-
-2×2
-
-1×1
-
-1) 3) teilweise 6) 11)
-
-2
-
-5×5
 
 10×4
 
@@ -14071,7 +15133,10 @@ KL
 
 3×3
 
+1) 3)
+gewisse Arten: 6) 7) 9) 11)
 1) 3) 11)
+gewisse Arten: 7) 9)
 
 1
 
@@ -14083,17 +15148,67 @@ KL
 
 –
 
+–
+
 3×2
 
-3) 4) 5) 8)
+3) 10) 12)
+
+2
+
+–
+
+4×2
+
+2
+
+–
+
+–
+
+1×1
+
+1) 3) 10) 12)
+
+7
+8
+
+11
+
+12
+
+13
+
+153
+
+Wassermolche (Pachytriton spp., Taricha spp.,
+Triturus spp.)
+Riesensalamander und Schlammteufel
+(Cryptobranchidae)
+Riesensalamander, Schlammteufel
+c)
+(Andrias spp., Cryptobranchus alleganiensis)
+Querzahnsalamander (Ambystomatidae)
+Axolotl und andere neotene, vollaquatische
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Gehege für Amphibien
 
 Tierarten
+
+13a
+
+14
+
+Querzahnsalamander (Ambystoma spp.
+[neotene Formen])
+Flecken- und Tigersalamander (Ambystoma
+spp. [ausgenommen neotene Formen])
+Armmolche (Sirenidae)
+Armmolche (Siren spp., Pseudobranchus spp.)
 
 Für Gruppen bis zu n Tierena)
 Anzahl
@@ -14104,27 +15219,19 @@ Bassin
 
 (n)
 
-Fläche
+Fläched)
 KL
 
-Fläche
+Fläched)
 KL
+
+2
+
+10×4
+
+2
 
 –
-
-13
-
-Querzahnsalamander (Ambystomatidae)
-Axolotl (Ambystoma mexicanum)
-
-2
-
-14
-
-Armmolche (Sirenidae)
-Armmolche (Siren spp., Pseudobranchus spp.)
-
-2
 
 Für jedes weitere Tier
 
@@ -14148,6 +15255,19 @@ KL
 Fläche
 KL
 
+–
+
+–
+
+4
+
+2×2
+
+–
+
+1) 3)
+gewisse Arten: 6) 7) 9) 11)
+
 4×2
 
 2
@@ -14158,334 +15278,378 @@ KL
 
 1×1
 
-1) 3) 10)
-
-4×2
-
-2
-
-1×1
-
-1) 3) 10)
+1) 3) 10) 12)
 
 Anmerkungen zu Tabelle 6 (Amphibien)
-a) Tiere können für die Quarantäne, zur Behandlung von Krankheiten und Unfällen, zur Eingewöhnung, zur Zucht und Aufzucht und für die Winter- oder Trockenruhe vorübergehend in kleineren, strukturierten Gehegen gehalten werden.
+a) Tiere können für die Quarantäne, zur Behandlung von Krankheiten und Unfällen, zur Eingewöhnung, zur Zucht und Aufzucht und für die Winter- oder Kältestarre vorübergehend in kleineren Gehegen gehalten werden.
 b) Angegeben ist die durchschnittliche Höhe der Gehege; diese dürfen an einzelnen Stellen höher oder niedriger sein.
 c) Für die private Haltung ist eine Bewilligung nach Artikel 89 notwendig.
-Besondere Anforderungen
-1) Es dürfen zwei Tiere zusammen gehalten werden; eine Paarhaltung ist jedoch nicht notwendig. Bei solitär lebenden Arten dürfen zwei verträgliche Tiere auf der
-Mindestgehegegrösse gehalten werden.
-2) Das Gehege muss mit verschiedenen Klettermöglichkeiten, wie z.B. Ästen oder Rindenstücken, ausgestattet sein.
-3) Das Gehege muss Versteckmöglichkeiten, wie Höhlen, Spalten oder Laub, aufweisen.
-4) Das Gehege muss mit Grünpflanzen ausgestattet sein, auf denen sich die Tiere aufhalten können.
-5) Das Gehege muss mit Bromelien oder vergleichbaren trichterförmigen Grünpflanzen ausgestattet sein.
-6) Die Tiere müssen die Winterruhe in lockerem, grabfähigem Substrat verbringen können.
-7) Der Gehegeboden muss mit lockerem, grabfähigem Substrat ausgestattet sein, damit die Tiere sich zur Winterruhe (Hibernation) zurückziehen können.
-8) Der Gehegeboden muss mit lockerem, grabfähigem Substrat ausgestattet sein, damit die Tiere sich zum Trockenschlaf (Aestivation) zurückziehen können.
+d) Die Angaben geben sowohl den Flächeninhalt wie auch das Verhältnis von Länge und Breite der Mindestfläche vor.
 
-144
+Besondere Anforderungen
+
+154
 
 Tierschutzverordnung
 
+455.1
+
+1) Es dürfen zwei Tiere zusammen gehalten werden; eine Paarhaltung ist jedoch nicht notwendig. Bei solitär lebenden Arten dürfen zwei verträgliche Tiere auf der
+Mindestgehegegrösse gehalten werden.
+2) Das Gehege muss mit verschiedenen Klettermöglichkeiten, wie z. B. Pflanzen, Ästen oder Rindenstücken, ausgestattet sein.
+3) Das Gehege muss Versteckmöglichkeiten, wie Höhlen, Spalten oder Laub, aufweisen.
+4) Das Gehege muss mit Grünpflanzen ausgestattet sein, auf denen sich die Tiere aufhalten können.
+5) Das Gehege muss mit Bromelien oder vergleichbaren trichterförmigen Grünpflanzen ausgestattet sein.
+6) Die Tiere müssen die Winter- oder Kältestarre in lockerem, grabfähigem Substrat verbringen können.
+7) Es muss eine Wasserschale, ein mit Wasser gefülltes Gefäss, mit Wasser gefüllte Pflanzen (z. B. Bromelien) oder ein Wasserlauf vorhanden sein.
+8) Der Gehegeboden muss mit lockerem, grabfähigem Substrat ausgestattet sein, damit die Tiere sich zur Trockenruhe (Ästivation) zurückziehen können.
 9) Hohe Luftfeuchtigkeit.
 10) Das Becken für überwiegend aquatisch lebende Arten muss eine ausreichende Infrastruktur mit Versteckmöglichkeiten aufweisen.
 11) Saisonal stark schwankendes Klima. Starke Absenkung der Temperatur während der Nacht.
+12) Filter oder Frischwasserzulauf.
 
-145
+155
 
 455.1
 
-455.1
-
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Tabelle 7
 
-Mindestanforderungen für das Halten und den Transport von Speise- und Besatzfischen
+Mindestanforderungen für das Halten und den Transport von Forellenartigen und Karpfenartigen
+zu Speise- und Besatzzwecken
 Haltung
+
+Transport
+
+Forellenartigea)
+
+Karpfenartigea)
+
+Forellenartigea)
+
+Karpfenartigea)
 
 1
 2
 
-Tierbesatz
-Maximale Besatzdichte pro Kubikmeter Wasser1
+Tierbesatzb)
+Maximale Besatzdichte pro Kubikmeter Wasser
+
+kg
+
+80c)
+
+100
+
+250
+
+500
 
 3
 4
 5
 6
 7
-8
-9
-10
-11
 
 Wasserqualität
 Sauerstoffsättigung
-– Erwachsene Tiere
+– maximale Sättigung
+– minimale Sättigung
+Minimaler gelöster Sauerstoff im Tierbereich
+
+Prozente
+Prozente
+mg/l
+
+200
+60
+5,0
+
+200
+60
+3,5
+
+200
+60
+5,0
+
+200
+60
+3,5
+
+8
+9
+10
+
+Maximaler Ammoniakgehalt
+Maximaler Nitritgehalt
+pH-Werte
+
+mg/l
+mg/l
+
+0,01
+1,5
+5,5–9,0
+
+11
+
+Maximale Temperatur
+
+°C
+
+22
+
+30
+
+16
+
+24
 
 12
 13
 14
+
+Maximale Temperaturdifferenz beim Umsetzen
+– in kälteres Wasser
+– in wärmeres Wasser
+
+°C
+°C
+
+3
+5
+
+3
+5
+
+3
+5
+
+3
+5
+
 15
-16
-17
-18
 
-Maximaler Ammoniakgehalt
-– Erwachsene Tiere
-– Jungtiere
-Maximaler Nitratgehalt
-Maximaler Kochsalzgehalt
-Kohlendioxydgehalt
-pH-Werte
+Futterentzug maximald)
 
-19
-20
-21
+Tagesgrade
 
-Maximale Temperatur
-– Erwachsene Tiere
-– Jungtiere
+100
 
-146
+280
 
-maximale Sättigung
-minimale Sättigung
-– Jungtiere
-minimale Sättigung
-Minimaler gelöster Sauerstoff im abfliessenden Wasser
-Minimaler gelöster Sauerstoff im Tierbereich
-– langfristig
-– kurzfristig
+100
 
-Transport
+280
 
-Forellenartige
-
-Karpfenartige
-
-Forellenartige
-
-Karpfenartige
-
-kg
-
-25–100
-
-28–100
-
-250
-
-500
-
-Prozente
-Prozente
-Prozente
-mg/l
-
-120
-60
-70
-5
-
-12
-
-mg/l
-mg/l
-
-6,5
-5
-
-3,5
-0,5
-
-5,0–8,0
-
-mg/l
-mg/l
-mg/l
-mg/l
-mg/l
-
-0,01
-0,006
-200
-35
-20
-5,5–8,5
+156
 
 0,02
-0,006
-200
-
-0,01
-0,006
-200
-35
-20
-6,5–9,0
-
-°C
-°C
-
-18
-14
-
-30
-28
-
-20
-6,5–9,0
-
-2–14
+1,5
+5,5–9,0
 
 0,02
-0,02
-200
-20
-6,5–9,0
-2–18
+1,5
+5,5–9,0
+
+0,04
+1,5
+5,5–9,0
 
 Tierschutzverordnung
 
 455.1
 
-Haltung
-Forellenartige
+Anmerkungen zu Tabelle 7
+a) Zusätzlich zu den für alle Forellen- bzw. Karpfenartigen geltenden Mindestanforderungen sind die jeweiligen artspezifischen Bedürfnisse zu berücksichtigen.
+b) Der Tierbesatz ist so zu wählen, dass alle Parameter der Wasserqualität langfristig eingehalten werden.
+c) Unter begründeten Voraussetzungen kann die maximale Besatzdichte für Forellenartige pro Becken für maximal 14 Tage am Stück auf bis zu 100 kg/m3 erhöht
+werden.
+d) Unter begründeten Voraussetzungen kann die maximale Futterentzugsdauer für Forellenartige bis auf maximal 200 Tagesgrade verlängert werden.
 
-22
-
-Maximale Temperaturdifferenz beim Umsetzen
-
-°C
-
-23
-
-Futterentzug maximal
-
-Tagesgrade
-
-24
-
-Der Tierbesatz ist so zu wählen, dass jederzeit alle Parameter der Wasserqualität eingehalten werden.
-
-147
-
-Transport
-Karpfenartige
-
-Forellenartige
-
-Karpfenartige
-
-3
-
-5
-
-3
-
-5
-
-100
-
-280
-
-100
-
-280
-
-Natur- und Heimatschutz
+157
 
 455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Tabelle 8
 
 Mindestanforderungen für das Halten von Fischen zu Zierzwecken
 Vorbemerkungen
 A.
 
-Das Aquarium darf nicht allseitig direkt einsehbar sein. Es ist den Bedürfnissen der Tiere entsprechend einzurichten. Zumindest müssen in
-Teilen des Aquariums Sichtschutz und Rückzugsmöglichkeiten für die Fische vorhanden sein
+Zur Berechnung der Mindestvolumina für Aquarien und Teiche ist für jede Grössenklasse die aktuelle Körperlänge der Fische mit der
+entsprechenden Literzahl und mit der Fischanzahl zu multiplizieren. Das Mindestvolumen in Litern ergibt sich aus der Summe der Produkte für die einzelnen Grössenklassen. Als Körperlänge (KL) gilt die Distanz vom vorderen Kopfende bis zum Schwanzflossenansatz.
 
 B.
 
-Der Tag-Nacht-Rhythmus ist einzuhalten.
+Ein Aquarium darf nicht allseitig direkt einsehbar sein. Es ist den Bedürfnissen der Tiere entsprechend einzurichten. Zumindest müssen in
+Teilen des Aquariums Sichtschutz und Rückzugsmöglichkeiten für die Fische vorhanden sein.
 
 C.
 
-Die Wasserqualität ist den Bedürfnissen der Fische anzupassen. Der maximale Nitratgehalt darf nicht höher als 200 mg/l sein.
+Für Innenaquarien ist ein Tag-Nacht-Rhythmus einzuhalten.
 
 D.
 
-Die Gehegegrösse muss sich, unter anderem wegen der teils enormen Unterschiede zwischen adulten und juvenilen Tieren, nach der
-Körperlänge des grössten gehaltenen Individuums richten. Die Gehegegrösse wird durch die Addition der Einzelwerte aller Fische bestimmt und in der Tabelle in der Masseinheit «Körperlänge» (KL) angegeben. Die grössten Tiere sind zuerst zu berücksichtigen.
+Die Wasserqualität ist den Bedürfnissen der Fische anzupassen.
 
 E.
 
-Die Körperlänge bedeutet bei Fischen die Gesamtlänge.
+Für Becken zur Haltung von Kois in Tierhandlungen gelten anstelle der Vorgaben in Tabelle 8 die Vorgaben für Karpfenartige in Tabelle 7.
 
-148
+Aquarien und Teiche
+Aquariena),b),c)
+
+Teichea),b),c)
+
+Grössenklasse
+
+KL (in cm)
+
+Anzahl Liter pro cm Fisch
+
+KL (in cm)
+
+Anzahl Liter pro cm Fisch
+
+1
+2
+3
+4
+5
+6
+7
+
+bis 5
+bis 10
+bis 15
+bis 20
+bis 30
+bis 40
+über 40
+
+0,5
+0,75
+1
+1,25
+1,75
+2,25
+3
+
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+
+2
+2,5
+5
+7
+9
+11
+13
+
+158
+
+10
+20
+30
+40
+50
+60
+70
 
 Tierschutzverordnung
 
 455.1
 
-Mindestanforderungen für das Halten von Fischen zu Zierzweckena)
-Für Gruppen bis zu n Tieren
+Aquariena),b),c)
 
-1
-2
-3
+Teichea),b),c)
 
-Längster Fischb)
-Für die 9 nächstgrösseren Fische: jedes weitere Tier
-Für weitere Tiere: KL des jeweils grössten Tieres
+Grössenklasse
 
-Besondere Anforderungen
+KL (in cm)
 
-Anzahl
-(n)
+Anzahl Liter pro cm Fisch
 
-Längec)
-KL
+KL (in cm)
 
-Breitec)
-KL
+Anzahl Liter pro cm Fisch
 
-1
-1
+8
+9
 10
+11
+12
+13
 
-2
-0,5
-0,25
+–
+–
+–
+–
+–
+–
 
-1,5
-0,1
-0,1
+–
+–
+–
+–
+–
+–
 
-Anmerkungen zu Tabelle 8 (Halten von Fischen zu Zierzwecken)
-a)
-b)
-c)
+bis 80
+bis 90
+bis 100
+bis 120
+bis 150
+bis 200
 
-149
+16
+19
+22
+25
+30
+40
 
-Für die gewerbsmässige Haltung ist eine Bewilligung nach Artikel 90 notwendig.
-Die Wassertiefe darf über mindestens zwei Dritteln der Gehegegrundfläche die KL des grössten Fisches nicht unterschreiten.
-Die Seitenlänge muss mindestens 15 cm betragen.
+Anmerkungen zu Tabelle 8 (Aquarien und Teiche)
+a) Zusätzlich zu den errechneten Mindestvolumina sind die artspezifischen Bedürfnisse der jeweiligen Fischarten zu berücksichtigen.
+b) Zusätzlich zu den errechneten Mindestvolumina sind folgende Mindestbeckenabmessungen zu berücksichtigen:
+Beckenlänge: mind. 3× Körperlänge grösster Fisch
+Beckenbreite: mind. 2× Körperlänge grösster Fisch
+Wassertiefe: mind. 1× Körperlänge grösster Fisch
 
-Natur- und Heimatschutz
+159
+
+Schutz von Natur, Landschaft und Tieren
 
 455.1
-Anhang 3
+Anhang 3256
 (Art. 10)
 
 Mindestanforderungen für das Halten von Versuchstieren
 Vorbemerkungen
+–
+
 Die Vorbemerkungen von Anhang 2 gelten auch für Anhang 3.
 
-150
+–
+
+Einrichtungen für Versuche mit Fischen werden im Rahmen der Bewilligung nach Artikel 122 im Einzelfall beurteilt. Abweichungen von
+den Mindestabmessungen nach Anhang 2 sind zulässig, soweit sie zum Erreichen des Versuchsziels nötig und bewilligt sind. Die Anforderungen für das Halten der Fische werden für jede Anlage individuell festgelegt.
+
+256
+
+160
+
+Bereinigt gemäss Ziff. II der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 
 Tierschutzverordnung
 
@@ -14517,7 +15681,7 @@ Meerschweinchen, Cavia porcellus
 300–700 g
 > 700 g
 
-151
+161
 
 Mindestbodenfläche der
 Haltungseinheit
@@ -14613,7 +15777,7 @@ Anmerkungen
 1) 2) 3) 4)
 1) 2) 3) 4)
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Anmerkungen zu Tabelle 1 (Nagetiere, nicht züchtend)
 1) Festboden mit geeigneter Einstreu, z.B. entstaubtes Holzgranulat.
@@ -14624,7 +15788,7 @@ Anmerkungen zu Tabelle 1 (Nagetiere, nicht züchtend)
 6) Klettermöglichkeit, z.B. Gitterdeckel, Klettergestell.
 7) Zum Graben einer Höhle geeignete Einstreu oder undurchsichtiger Tunnel von mind. 20 cm Länge mit endständiger Schlafhöhle.
 
-152
+162
 
 455.1
 
@@ -14700,7 +15864,7 @@ Anmerkungen zu Tabelle 2 (Nagetiere, züchtend)
 5)
 6)
 
-153
+163
 
 Festboden mit geeigneter Einstreu, z.B. entstaubtes Holzgranulat.
 Grob strukturiertes Futter, z.B. Heu oder Stroh.
@@ -14709,7 +15873,7 @@ Unterschlupf mit mindestens zwei Zugängen oder einer offenen Längsseite, der d
 Geeignetes Nestmaterial, z.B. Zellstoff.
 Klettermöglichkeit, z.B. Gitterdeckel, Klettergestell.
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 7)
 8)
@@ -14718,7 +15882,7 @@ Natur- und Heimatschutz
 11)
 12)
 
-154
+164
 
 Zum Graben einer Höhle geeignete Einstreu oder undurchsichtiger Tunnel von mind. 20 cm Länge mit endständiger Schlafhöhle.
 Bodenfläche für monogames Paar oder Männchen mit zwei Weibchen, einschliesslich der Jungtiere bis zum Absetzen.
@@ -14811,7 +15975,7 @@ Anmerkungen zu Tabelle 3 (Primaten, nicht züchtend)
 7)
 8)
 
-155
+165
 
 Klettermöglichkeiten, je nach Art Äste oder Kletterfelsen. Die Astdicke muss den Greiforganen der Tiere entsprechen.
 Schlafboxen. Sie sind der Art entsprechend auf Bodenhöhe oder erhöht anzubringen. Bei zeitweise unverträglichen Arten muss für jedes Tier eine Boxe
@@ -14827,7 +15991,7 @@ gehalten werden, wenn sie täglich während der Aktivitätszeit mindestens 5 Stu
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Tabelle 4
 
@@ -14837,7 +16001,7 @@ Körperlänge
 
 Xenopus
 
-156
+166
 
 < 6 cm
 6–9 cm
@@ -14874,7 +16038,7 @@ cm
 Tierschutzverordnung
 
 455.1
-Anhang 4170
+Anhang 4257
 (Art. 165 Abs. 1 Bst. f)
 
 Mindestraumbedarf für den Transport von Nutztieren
@@ -14882,15 +16046,15 @@ Vorbemerkungen
 Die Masse bezeichnen den minimalen durchschnittlichen Raumbedarf je Tier. Sie dürfen nicht unterschritten werden.
 Es kann notwendig sein, aufgrund der Transportdauer, des Zustandes der Tiere und der Witterung die Mindestwerte angemessen zu vergrössern.
 
-170
+257
 
-157
+167
 
 Bereinigt gemäss Ziff. I der V vom 25. Juni 2008 (AS 2008 2979) und Ziff. II Abs. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Tabelle 1
 
@@ -14989,14 +16153,14 @@ Widerristhöhe + 35 cm
 110 cm
 110 cm
 
-158
+168
 
 Tierschutzverordnung
 
 455.1
 Tabelle 2
 
-Mindestraumbedarf für den Transport von Schafen, Ziegen und Pferden
+Mindestraumbedarf für den Transport von Schafen, Ziegen und Equiden
 Mindestraumbedarf für den Transport von geschorenen Schafen
 
 Mindestraumbedarf für den Transport von Ziegen
@@ -15074,7 +16238,7 @@ und von Zuchtwiddern
 Auen
 Widder
 
-159
+169
 
 Fläche je Tier
 m2
@@ -15088,12 +16252,12 @@ cm
 Widerristhöhe + 30 cm
 Widerristhöhe + 30 cm
 
-Mindestraumbedarf für den Transport von Pferden
+Mindestraumbedarf für den Transport von Equiden
 
 Fohlen
-Leichte Pferde
-Mittlere Pferde
-Schwere Pferde
+Leichte Equiden
+Mittlere Equiden
+Schwere Equiden
 
 Fläche je Tier
 m2
@@ -15113,7 +16277,7 @@ Widerristhöhe + 40 cm
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Tabelle 3
 
@@ -15147,7 +16311,7 @@ bis 15,0 kg
 35
 40
 
-160
+170
 
 Mindestraumbedarf für den Transport von Eintagsküken
 
@@ -15169,7 +16333,7 @@ cm
 Tierschutzverordnung
 
 455.1
-Anhang 5171
+Anhang 5258
 (Art. 225)
 
 Übergangsbestimmungen
@@ -15230,16 +16394,16 @@ als 10 Grossvieheinheiten Nutztieren
 
 5 Jahre
 
-171
+258
 
-161
+171
 
 Bereinigt gemäss Ziff. I der V vom 25. Juni 2008 (AS 2008 2979), Ziff. II der V vom 14. Jan. 2009 (AS 2009 565) und der Berichtigung vom 9. April 2015
 (AS 2015 1023).
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Ziffer
 
@@ -15273,7 +16437,7 @@ Art. 31 Abs. 4
 
 Sachkundenachweis bei weniger als
 10 Grossvieheinheiten Rindern,
-Schweinen, Schafen, Ziegen, Pferden,
+Schweinen, Schafen, Ziegen, Equiden,
 Lamas, Alpakas, Kaninchen oder Geflügel
 
 5 Jahre
@@ -15284,7 +16448,7 @@ Art. 31 Abs. 5
 
 Nachweis von Fachkenntnissen bei
 gewerbsmässiger Haltung von mehr als
-11 Pferden
+11 Equiden
 
 5 Jahre
 
@@ -15351,7 +16515,7 @@ Liegebereich für übrige Rinder
 am 1. September 2008
 bestehende Tierhaltungen
 
-162
+172
 
 Die Bodenfläche muss je Tier
 bis 200 kg 1,80 m2,
@@ -15482,13 +16646,13 @@ für abgesetzte Ferkel bis 25 kg 0,30 m2,
 für Schweine von 25 bis 60 kg 0,45 m2,
 für Schweine von 60 bis 110 kg 0,65 m2 und
 
-163
+173
 
 5 Jahre
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Ziffer
 
@@ -15570,7 +16734,7 @@ bestehende Tierhaltungen
 
 Art. 59 Abs. 1
 
-Verbot der Anbindehaltung für Pferde
+Verbot der Anbindehaltung für Equiden
 
 5 Jahre
 
@@ -15581,14 +16745,14 @@ bestehende Tierhaltungen
 
 Art. 59 Abs. 3
 
-Sozialkontakt bei Pferden
+Sozialkontakt bei Equiden
 
 5 Jahre
 
 am 1. September 2008
 bestehende Tierhaltungen
 
-164
+174
 
 1. Schafe, die angebunden gehalten werden, müssen
 sich regelmässig, mindestens jedoch an 60 Tagen
@@ -15637,7 +16801,7 @@ Verbindung mit
 Anhang 1 Tabelle 7
 
 Auslaufflächen für den Auslauf von
-Pferden
+Equiden
 
 5 Jahre
 
@@ -15659,7 +16823,7 @@ bestehende Tierhaltungen
 
 Art. 61 Abs. 5
 
-Auslauf für genutzte Pferde
+Auslauf für genutzte Equiden
 
 5 Jahre
 
@@ -15670,8 +16834,8 @@ Betriebe, die am 1. Juli 2001 bestanden haben, die
 verlängern, wenn:
 1. die notwendige Auslauffläche wegen fehlender
 Fläche nicht eingerichtet werden kann,
-2. die Pferde in der Regel täglich genutzt werden,
-3. der Betrieb mehr als 10 Pferde aufweist, und
+2. die Equiden in der Regel täglich genutzt werden,
+3. der Betrieb mehr als 10 Equiden aufweist, und
 4. die übrigen Anforderungen der Tierschutzverordnung eingehalten werden.
 
 29
@@ -15711,11 +16875,11 @@ Perlhühner und für Haustauben
 am 1. September 2008
 bestehende Tierhaltungen
 
-165
+175
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Ziffer
 
@@ -15832,7 +16996,7 @@ bestehende Tierhaltungen,
 ausgenommen für Primaten,
 Hunde und Katzen
 
-166
+176
 
 am 1. September 2008
 bestehende Tierhaltungen
@@ -15948,7 +17112,7 @@ am 1. September
 Tierhaltungen,
 deren Standplät-
 
-167
+177
 
 am 1. September 2008
 bestehende Fahrzeuge und
@@ -15965,7 +17129,7 @@ für Jungtiere im Kurzstand über 400 kg:
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Ziffer
 
@@ -16045,7 +17209,7 @@ am 1. September 2008
 bestehende
 Tierhaltungen
 
-168
+178
 
 Höchstens ein Drittel der Kastenstände
 darf 55 cm x 170 cm aufweisen.
@@ -16130,7 +17294,7 @@ bestehende Tierhaltungen
 
 Anhang 1 Tabelle 7
 
-Fläche für Pferde
+Fläche für Equiden
 
 2 Jahre
 
@@ -16139,7 +17303,7 @@ wenn die Fläche weniger als 75 Prozent der in
 der Tabelle aufgeführten Mindestabmessungen
 aufweist
 
-169
+179
 
 1. Für am 1. September 2008 bestehende Einzelboxen
 muss die Boxenfläche für Ziegen über 12 Monate
@@ -16163,7 +17327,7 @@ möglich sein.
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Ziffer
 
@@ -16195,7 +17359,7 @@ Bedingungen während der Übergangsfrist
 
 Anhang 1 Tabelle 7
 
-Fläche für Pferde
+Fläche für Equiden
 
 5 Jahre
 
@@ -16269,10 +17433,10 @@ Labornagetiere
 Anhang 4
 Tabellen 1 und 2
 
-170
+180
 
 Mindesthöhen der Transportabteile für Rin- 5 Jahre
-der, Schweine, Schafe, Ziegen und Pferde
+der, Schweine, Schafe, Ziegen und Equiden
 
 Tierschutzverordnung
 
@@ -16280,7 +17444,7 @@ Ziffer
 
 62
 
-171
+181
 
 455.1
 
@@ -16318,22 +17482,22 @@ Geflügel
 
 455.1
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Anhang 6
 (Art. 220)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Tierschutzverordnung vom 27. Mai 1981172 wird aufgehoben.
+Die Tierschutzverordnung vom 27. Mai 1981259 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…173
+…260
 
-172
+259
 
 [AS 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 Anhang Ziff. 1
 2063, 2006 1427 5217 Anhang Ziff. 2, 2007 1847 Anhang 3 Ziff. 1]
-173 Die Änderungen können unter AS 2008 2985 konsultiert werden.
+260 Die Änderungen können unter AS 2008 2985 konsultiert werden.
 
-172
+182
