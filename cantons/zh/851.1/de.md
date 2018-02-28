@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/851.1-099.html"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/851.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -72,7 +72,7 @@ Die Ursachen einer Notlage sind zu ermitteln und nach Möglichkeit zu beseitigen
 
 ###### § 5a Asylfürsorge – a. Zuständigkeit
 
-<sup>1</sup> Die Hilfe für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung (nachfolgend Asylsuchende) richtet sich nach besonderen Vorschriften.[^4]
+<sup>1</sup> Die Hilfe für Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige ohne Aufenthaltsbewilligung (nachfolgend Asylsuchende) richtet sich nach besonderen Vorschriften.[^4]
 
 <sup>2</sup> Der Regierungsrat erlässt eine Asylfürsorgeverordnung. Darin regelt er für Asylsuchende namentlich die Zuständigkeit und das Verfahren, die Platzierung, die Unterbringung und Betreuung, die Gesundheitsversorgung, die Ausbildung und Beschäftigung, die Festsetzung, Ausrichtung, Abrechnung und Rückerstattung von Leistungen des Kantons und Dritter im Asylbereich, den Zugang zum Arbeitsmarkt sowie die Rückkehr. Insbesondere kann vorgesehen werden, dass neu zugewiesene Asylsuchende vom Kanton zunächst in einem Durchgangszentrum untergebracht und erst danach einer Gemeinde zugeteilt werden.
 
@@ -90,15 +90,7 @@ Die Ursachen einer Notlage sind zu ermitteln und nach Möglichkeit zu beseitigen
 
 <sup>2</sup> Der Kanton trägt die Kosten dieser Nothilfe.
 
-<sup>3</sup> Der Regierungsrat erlässt Bestimmungen über Art und Umfang der Nothilfe sowie über die Zuständigkeit und das Verfahren.
-
-###### § 5d[^6] Vorläufig Aufgenommene
-
-<sup>1</sup> Die Hilfe für vorläufig Aufgenommene richtet sich nach den Vorschriften dieses Gesetzes.
-
-<sup>2</sup> Der Kanton kann den Gemeinden vorläufig Aufgenommene zur Unterbringung und Unterstützung zuweisen.
-
-<sup>3</sup> Die Zahl der vorläufig Aufgenommenen, die ganz oder teilweise sozialhilfeabhängig sind, wird der Wohngemeinde bei der Zuweisung von Asylsuchenden gemäss § 5 a Abs. 2 angerechnet.
+<sup>3</sup> Der Regierungsrat erlässt Bestimmungen über Art und Umfang der Nothilfe sowie über die Zuständigkeit und das Verfahren. § 5 d.30
 
 ###### § 5e[^6] Touristen, Personen mit Kurzaufenthaltsbewilligung, ausländische Arbeitssuchende
 
@@ -194,7 +186,7 @@ Wer für seinen Lebensunterhalt und den seiner Familienangehörigen mit gleichem
 
 <sup>3</sup> Kindern und Jugendlichen ist eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende persönliche Förderung und Ausbildung zu ermöglichen.
 
-###### § 16[^4] Formen
+###### § 16[^13] Formen
 
 <sup>1</sup> Die wirtschaftliche Hilfe wird in Bargeld, in Form eines Checks oder durch Überweisung auf ein Post- oder Bankkonto des Hilfesuchenden ausgerichtet.
 
@@ -225,7 +217,7 @@ Die wirtschaftliche Hilfe kann weder verpfändet noch abgetreten werden. Sie dar
 
 ## II. Stellung des Hilfesuchenden
 
-###### § 18[^4] Auskünfte
+###### § 18[^13] Auskünfte
 
 <sup>1</sup> Der Hilfesuchende gibt vollständig und wahrheitsgetreu Auskunft über:
 
@@ -242,7 +234,7 @@ Die wirtschaftliche Hilfe kann weder verpfändet noch abgetreten werden. Sie dar
 
 <sup>5</sup> Die Fürsorgebehörde informiert den Hilfesuchenden und die weiteren in Abs. 1 genannten Personen in der Regel vorgängig über Auskünfte, die über sie eingeholt werden. In Fällen von Abs. 4 kann die Information auch nachträglich erfolgen.
 
-###### § 19[^13] Übergang von Ansprüchen
+###### § 19[^14] Übergang von Ansprüchen
 
 <sup>1</sup> Die Leistung wirtschaftlicher Hilfe kann davon abhängig gemacht werden, dass der Hilfesuchende bestehende oder künftige vermögensrechtliche Ansprüche gegenüber Dritten bis zur Höhe der empfangenen Leistungen an die Fürsorgebehörde abtritt, soweit eine Abtretung zulässig ist.
 
@@ -258,11 +250,11 @@ Die wirtschaftliche Hilfe kann weder verpfändet noch abgetreten werden. Sie dar
 
 Die wirtschaftliche Hilfe darf mit Auflagen und Weisungen verbunden werden, die sich auf die richtige Verwendung der Beiträge beziehen oder geeignet sind, die Lage des Hilfeempfängers und seiner Angehörigen zu verbessern.
 
-###### § 22[^14] Weitere Massnahmen
+###### § 22[^15] Weitere Massnahmen
 
 Die Fürsorgebehörde benachrichtigt die Kindes- und Erwachsenenschutzbehörde (KESB), wenn aus gesundheitlichen oder andern im Interesse des Hilfeempfängers oder seiner Angehörigen liegenden Gründen weitere Massnahmen notwendig werden.
 
-###### § 23[^14] Widerstand des Unterhaltspflichtigen
+###### § 23[^15] Widerstand des Unterhaltspflichtigen
 
 Ehegatten, eingetragenen Partnerinnen und Partnern sowie minderjährigen Kindern kann die wirtschaftliche Hilfe auch gegen den Willen des Unterhaltspflichtigen gewährt werden.
 
@@ -296,7 +288,7 @@ Ehegatten, eingetragenen Partnerinnen und Partnern sowie minderjährigen Kindern
 
 ###### § 25 Verwandtenunterstützung
 
-<sup>1</sup> Die Fürsorgebehörde prüft, ob gemäss Art. 328 und 329 ZGB[^15] Verwandte zur Unterstützung des Hilfeempfängers verpflichtet sind.
+<sup>1</sup> Die Fürsorgebehörde prüft, ob gemäss Art. 328 und 329 ZGB[^16] Verwandte zur Unterstützung des Hilfeempfängers verpflichtet sind.
 
 <sup>2</sup> Wenn es die Verhältnisse rechtfertigen, kann sie die Pflichtigen zur Hilfe auffordern und zwischen ihnen und dem Hilfeempfänger vermitteln.
 
@@ -307,7 +299,7 @@ Zur Rückerstattung von wirtschaftlicher Hilfe ist verpflichtet, wer
 - a. diese unter unwahren oder unvollständigen Angaben erwirkt hat oder
 - b. diese für andere als die von der Fürsorgebehörde festgelegten Zwecke verwendet hat und dadurch bewirkt, dass die Behörde erneut zahlen muss.
 
-###### § 27[^14] b. Bei rechtmässigem Bezug
+###### § 27[^15] b. Bei rechtmässigem Bezug
 
 <sup>1</sup> Rechtmässig bezogene wirtschaftliche Hilfe kann ganz oder teilweise zurückgefordert werden, wenn
 
@@ -339,7 +331,7 @@ Rückerstattungsforderungen sind unverzinslich, ausgenommen bei unrechtmässigem
 
 Verwandtenunterstützung und Rückerstattung werden von den Behörden des kostentragenden Gemeinwesens geltend gemacht.
 
-# E. Örtliche Zuständigkeit[^16]
+# E. Örtliche Zuständigkeit[^17]
 
 ###### § 32 Grundsatz
 
@@ -355,17 +347,17 @@ Die Aufenthaltsgemeinde ist zur Hilfeleistung verpflichtet, solange die Wohngeme
 
 <sup>2</sup> Die polizeiliche Anmeldung, für Ausländer die Ausstellung einer Anwesenheitsbewilligung, gilt als Wohnsitzbegründung, wenn nicht nachgewiesen ist, dass der Aufenthalt schon früher oder erst später begonnen hat oder nur vorübergehender Natur ist.
 
-###### § 35[^14] b. Heim- und Anstaltsinsassen; Familienpfleglinge
+###### § 35[^15] b. Heim- und Anstaltsinsassen; Familienpfleglinge
 
 Der Aufenthalt in einem Heim, einem Spital oder einer andern Anstalt und die behördliche Unterbringung einer volljährigen Person in Familienpflege begründen keinen Wohnsitz.
 
-###### § 36[^17] c. Ehegatten, eingetragene Partnerinnen und Partner
+###### § 36[^18] c. Ehegatten, eingetragene Partnerinnen und Partner
 
 <sup>1</sup> Jeder Ehegatte, jede eingetragene Partnerin und jeder eingetragene Partner hat einen eigenen Wohnsitz.
 
 <sup>2</sup> Für die Regelung der Kostenersatzpflicht des Staates ist bei gemeinsamem Wohnsitz der Ehegatten oder der Partnerinnen oder Partner mit unterschiedlicher Wohnsitzdauer die längere massgebend. Lösen sie den gemeinsamen Wohnsitz auf, so wird ihnen die bisherige Wohnsitzdauer angerechnet.
 
-###### § 37[^14] d. Minderjährige Kinder
+###### § 37[^15] d. Minderjährige Kinder
 
 <sup>1</sup> Das minderjährige Kind teilt, unabhängig von seinem Aufenthaltsort, den Wohnsitz der Eltern oder jenes Elternteils, unter dessen elterlicher Sorge es steht.
 
@@ -373,20 +365,20 @@ Der Aufenthalt in einem Heim, einem Spital oder einer andern Anstalt und die beh
 
 <sup>3</sup> Es hat einen eigenen Wohnsitz
 
-- a. am Sitz der KESB gemäss § 41 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012[^18],
+- a. am Sitz der KESB gemäss § 41 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012[^19],
 - b. am Ort nach § 34, wenn es erwerbstätig und in der Lage ist, für seinen Lebensunterhalt selber aufzukommen,
 - c. am letzten Wohnsitz nach den Absätzen 1 und 2, wenn es dauernd nicht bei den Eltern oder einem Elternteil wohnt,
 - d. an seinem Aufenthaltsort in den übrigen Fällen.
 
 <sup>4</sup> Erhält das minderjährige Kind einen eigenen Wohnsitz, so wird ihm für die Regelung der Kostenersatzpflicht des Kantons die bisherige Wohnsitzdauer angerechnet.
 
-###### § 38[^19] e. Beendigung
+###### § 38[^20] e. Beendigung
 
 <sup>1</sup> Der Wohnsitz endet mit dem Wegzug aus der Gemeinde.
 
 <sup>2</sup> Ist der Zeitpunkt des Wegzugs zweifelhaft, gilt derjenige der polizeilichen Abmeldung.
 
-<sup>3</sup> Der Eintritt in ein Heim, ein Spital oder eine andere Anstalt sowie die behördliche Unterbringung einer volljährigen Person in Familienpflege beendigen einen bestehenden Wohnsitz nicht.[^14]
+<sup>3</sup> Der Eintritt in ein Heim, ein Spital oder eine andere Anstalt sowie die behördliche Unterbringung einer volljährigen Person in Familienpflege beendigen einen bestehenden Wohnsitz nicht.[^15]
 
 ###### § 39 Aufenthalt
 
@@ -422,7 +414,7 @@ Bei Widerhandlung gegen das Verbot der Abschiebung bleibt die fehlbare Gemeinde 
 
 <sup>3</sup> Er übernimmt die Kosten der ausserhalb des Kantonsgebiets geleisteten wirtschaftlichen Hilfe an Hilfeempfänger ohne zürcherischen Wohnsitz, soweit den Kanton bundesrechtlich eine Ersatzpflicht trifft.
 
-###### § 45[^20] Staatsbeiträge – a. Für wirtschaftliche Hilfe
+###### § 45[^21] Staatsbeiträge – a. Für wirtschaftliche Hilfe
 
 Der Kanton leistet den Gemeinden einen Kostenanteil von 4% an die beitragsberechtigten Ausgaben der wirtschaftlichen Hilfe.
 
@@ -432,13 +424,13 @@ Der Kanton leistet den Gemeinden einen Kostenanteil von 4% an die beitragsberech
 
 <sup>2</sup> Ausnahmsweise können Beiträge für andere Einrichtungen geleistet werden, die der Betreuung von Hilfebedürftigen dienen.
 
-<sup>3</sup> Die Beitragsgewährung richtet sich nach § 19 des Gesetzes über Invalideneinrichtungen für erwachsene Personen[^21].[^12]
+<sup>3</sup> Die Beitragsgewährung richtet sich nach § 19 des Gesetzes über Invalideneinrichtungen für erwachsene Personen[^22].[^12]
 
 <sup>4</sup> Beiträge nach diesem Gesetz sind ausgeschlossen, wenn eine andere kantonale Rechtsgrundlage für Beitragsleistungen besteht.
 
-# G. Schweigepflicht, Informationen und Auskünfte[^4]
+# G. Schweigepflicht, Informationen und Auskünfte[^13]
 
-###### § 47[^4] Schweigepflicht
+###### § 47[^13] Schweigepflicht
 
 Die Fürsorgebehörde und die mit der Durchführung der öffentlichen Sozialhilfe betrauten Organe und Personen (Sozialhilfeorgane) sind unter Vorbehalt der nachfolgenden Bestimmungen zur Verschwiegenheit über ihre Wahrnehmungen verpflichtet.
 
@@ -455,7 +447,7 @@ Die Fürsorgebehörde und die mit der Durchführung der öffentlichen Sozialhilf
 
 <sup>1</sup> Die Verwaltungsbehörden des Kantons und seiner Gemeinden sowie die mit der Erfüllung öffentlicher Aufgaben betrauten Organisationen und Personen sind verpflichtet, den Sozialhilfeorganen von sich aus mitzuteilen, wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit ein konkreter und für den Fall erheblicher Verdacht auf unrechtmässige Erwirkung von Sozialhilfeleistungen besteht. Die Gerichte und Notariate sowie die Ombudsstellen und Datenschutzbeauftragten von Kanton und Gemeinden sind unter den gleichen Voraussetzungen ermächtigt, den Sozialhilfeorganen von sich aus Mitteilung zu machen.
 
-<sup>2</sup> Die für das Fürsorgewesen zuständige Direktion leitet bei ihr eingegangene Informationen an die Fürsorgebehörde oder an die nach Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977[^22] zuständige kantonale Amtsstelle weiter.
+<sup>2</sup> Die für das Fürsorgewesen zuständige Direktion leitet bei ihr eingegangene Informationen an die Fürsorgebehörde oder an die nach Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977[^23] zuständige kantonale Amtsstelle weiter.
 
 <sup>3</sup> Vorbehalten bleiben bundesrechtliche Schweigepflichten.
 
@@ -473,7 +465,7 @@ Die Fürsorgebehörde und die mit der Durchführung der öffentlichen Sozialhilf
 
 Im Rahmen der Interinstitutionellen Zusammenarbeit sind die Sozialhilfeorgane ermächtigt, mit den im Einzelfall beteiligten Stellen gemäss § 3 c Informationen insbesondere über die Personalien sowie die persönlichen, beruflichen und finanziellen Verhältnisse des Hilfesuchenden auszutauschen, sofern dies für die Förderung seiner Eingliederung geeignet und erforderlich ist.
 
-###### § 48[^4] Auskünfte auf Ersuchen
+###### § 48[^13] Auskünfte auf Ersuchen
 
 <sup>1</sup> Die Sozialhilfeorgane erteilen folgenden Stellen im Einzelfall und auf Ersuchen mündlich oder schriftlich Auskunft, soweit dies für die Erfüllung der gesetzlichen Aufgaben der anfragenden Stelle geeignet und erforderlich ist:
 
@@ -493,19 +485,19 @@ Im Rahmen der Interinstitutionellen Zusammenarbeit sind die Sozialhilfeorgane er
 
 <sup>4</sup> Vorbehalten bleiben bundesrechtliche Schweigepflichten.
 
-# H. Strafbestimmungen[^23]
+# H. Strafbestimmungen[^24]
 
-###### § 48a[^23] Strafbestimmung
+###### § 48a[^24] Strafbestimmung
 
 <sup>1</sup> Wer für sich oder andere durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, wird mit Busse bestraft.
 
-<sup>2</sup> Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.[^13]
+<sup>2</sup> Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.[^14]
 
-# I. Schlussbestimmungen[^24]
+# I. Schlussbestimmungen[^25]
 
 ###### § 49 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^25]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^26]
 
 ###### § 50 Übergangsbestimmungen – a. Bisher Unterstützte
 
@@ -537,7 +529,7 @@ Gemeinden, die bisher die Armenfürsorge gemeinsam besorgt haben, regeln ihren Z
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^26].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^27].
 
 <sup>3</sup> Auf den gleichen Zeitpunkt wird das Gesetz über die Armenfürsorge vom 23. Oktober 1927 aufgehoben.
 
@@ -550,7 +542,7 @@ Die Informationen nach §§ 47 a–47 d sowie die Auskünfte auf Ersuchen nach �
 [^1]: Fassung gemäss G vom 19. März 2007 (OS 62, 267; ABl 2006, 1102). In Kraft seit 1. Januar 2008.
 [^2]: OS 48, 197.
 [^3]: Eingefügt durch G vom 19. März 2007 (OS 62, 267; ABl 2006, 1102). In Kraft seit 1. Januar 2008.
-[^4]: Fassung gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
+[^4]: Fassung gemäss G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit 1. März 2018.
 [^5]: Eingefügt durch G vom 4. November 2002 (OS 58, 21). In Kraft seit 1. Januar 2003 (OS 58, 25).
 [^6]: Eingefügt durch G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
 [^7]: SR 0.142.112.681.
@@ -559,19 +551,21 @@ Die Informationen nach §§ 47 a–47 d sowie die Auskünfte auf Ersuchen nach �
 [^10]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
 [^11]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
 [^12]: Fassung gemäss Gesetz über Invalideneinrichtungen für erwachsene Personen vom 1. Oktober 2007 (OS 62, 584; ABl 2007, 864). In Kraft seit 1. Januar 2008.
-[^13]: Fassung gemäss G vom 4. November 2002 (OS 58, 21). In Kraft seit 1. Januar 2003 (OS 58, 25).
-[^14]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-[^15]: SR 210.
-[^16]: Vgl. auch Art. 6–9 des Zuständigkeitsgesetzes (SR 851.1).
-[^17]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
-[^18]: LS 232.3.
-[^19]: Fassung gemäss Gesetz vom 4. Dezember 1994 (OS 53, 43). In Kraft seit 1. Februar 1995 (OS 53, 45).
-[^20]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^21]: LS 855.2.
-[^22]: SR 851.1.
-[^23]: Eingefügt durch G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
-[^24]: Fassung gemäss G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
-[^25]: Text siehe OS 48, 204.
-[^26]: In Kraft seit 1. Januar 1982 (OS 48, 264).
-[^27]: Fassung gemäss Änderung des Verwaltungsrechtspflegegesetzes vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^28]: Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
+[^13]: Fassung gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
+[^14]: Fassung gemäss G vom 4. November 2002 (OS 58, 21). In Kraft seit 1. Januar 2003 (OS 58, 25).
+[^15]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^16]: SR 210.
+[^17]: Vgl. auch Art. 6–9 des Zuständigkeitsgesetzes (SR 851.1).
+[^18]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^19]: LS 232.3.
+[^20]: Fassung gemäss Gesetz vom 4. Dezember 1994 (OS 53, 43). In Kraft seit 1. Februar 1995 (OS 53, 45).
+[^21]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^22]: LS 855.2.
+[^23]: SR 851.1.
+[^24]: Eingefügt durch G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
+[^25]: Fassung gemäss G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
+[^26]: Text siehe OS 48, 204.
+[^27]: In Kraft seit 1. Januar 1982 (OS 48, 264).
+[^28]: Fassung gemäss Änderung des Verwaltungsrechtspflegegesetzes vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^29]: Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
+[^30]: Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit 1. März 2018.
