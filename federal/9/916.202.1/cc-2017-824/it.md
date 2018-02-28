@@ -5,21 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/824"
 title: "Ordinanza dell'UFAG del 29 novembre 2017 concernente le misure fitosanitarie per l'agricoltura e l'ortoflorovivaismo esercitato a titolo professionale (OMF-UFAG)"
 short: "OMF-UFAG"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180101-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.202.1
 Ordinanza dell’UFAG
-concernente le misure fitosanitarie per l’agricoltura
-e l’orticoltura esercitata a titolo professionale
+concernente le misure fitosanitarie per l’agricoltura e
+l’ortoflorovivaismo esercitato a titolo professionale1
 (OMF-UFAG)
-del 29 novembre 2017 (Stato 1° gennaio 2018)
+del 29 novembre 2017 (Stato 1° marzo 2018)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visti gli articoli 12 capoverso 1 e 52 capoversi 6 e 7 dell’ordinanza
-del 27 ottobre 20101 sulla protezione dei vegetali (OPV),
+del 27 ottobre 20102 sulla protezione dei vegetali (OPV),
 ordina:
 
 Art. 1
@@ -55,6 +55,9 @@ indicate nell’allegato 4.
 
 RU 2017 7587
 1
+Nuovo testo giusta il n. I dell’O dell’UFAG del 14 feb. 2018, in vigore dal 1° mar. 2018
+(RU 2018 847).
+2
 RS 916.20
 
 1
@@ -66,7 +69,7 @@ Produzione agricola
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’UFAG del 13 marzo 20152 concernente le misure fitosanitarie a
+L’ordinanza dell’UFAG del 13 marzo 20153 concernente le misure fitosanitarie a
 carattere temporaneo è abrogata.
 Art. 6
 
@@ -74,13 +77,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-2
+3
 
 2
 
 [RU 2015 869 5801, 2016 1693 3071, 2017 3507]
 
-Misure fitosanitarie per l’agricoltura e l’orticoltura esercitata
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo esercitata
 a titolo professionale. O dell’UFAG
 
 916.202.1
@@ -202,7 +205,7 @@ del 17.8.1993, pag. 22.
 
 4
 
-Misure fitosanitarie per l’agricoltura e l’orticoltura esercitata
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo esercitata
 a titolo professionale. O dell’UFAG
 
 Unione europea
@@ -228,7 +231,7 @@ Art. 13c par. 1
 Art. 9 cpv. 4 e 16 OPV
 Art. 13c par. 8
 Art. VI par. 2 lett. e della Convenzione
-internazionale del 6 dicembre 19513 per la
+internazionale del 6 dicembre 19514 per la
 protezione dei vegetali
 Art. 16 par. 1
 Art. 56 cpv. 1 e 2 lettera a OPV
@@ -261,7 +264,7 @@ prodotti elencati negli allegati I, II, III, IV
 e V della direttiva 2000/29/CE del Consiglio possono essere introdotti o trasferiti
 da un luogo all’altro nella Comunità o in
 talune sue zone protette per prove o scopi
-3
+4
 
 RS 0.916.20
 
@@ -287,17 +290,17 @@ o di cui è prevista l’adozione da parte
 degli Stati membri, GU L 360 del
 17.12.2014, pag. 59.
 
-4
+5
 
 6
 
 RS 0.916.026.81
 
 Art. 9 par. 1 dell’allegato 4 dell’accordo
-del 21 giugno 19994 tra la Confederazione
+del 21 giugno 19995 tra la Confederazione
 Svizzera e la Comunità europea sul commercio di prodotti agricoli
 
-Misure fitosanitarie per l’agricoltura e l’orticoltura esercitata
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo esercitata
 a titolo professionale. O dell’UFAG
 
 916.202.1
@@ -323,8 +326,8 @@ non sono destinate alla coltivazione;
 b.
 
 provengono da zone iscritte nell’elenco delle zone indenni da organismi nocivi stilato dall’Egitto in conformità della norma internazionale per le misure
-fitosanitarie n. 4 dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) (ISPM n. 4)5 e riconosciute come tali dall’Unione europea ai sensi dell’articolo 1 paragrafo 2 della decisione di esecuzione
-2011/787/UE6;
+fitosanitarie n. 4 dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) (ISPM n. 4)6 e riconosciute come tali dall’Unione europea ai sensi dell’articolo 1 paragrafo 2 della decisione di esecuzione
+2011/787/UE7;
 
 c.
 
@@ -343,9 +346,9 @@ interessata si applica nuovamente un divieto d’importazione almeno fino a quan
 zona in questione non sia considerata nuovamente indenne da organismi nocivi sulla
 scorta dei risultati delle ispezioni condotte dall’Egitto.
 
-5
-
 6
+
+7
 
 La norma ISPM n. 4 «Requirements for the establishment of pest free areas» (versione
 del 15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities >
@@ -393,12 +396,12 @@ L’esclusione dal divieto d’importazione è riesaminata al più tardi il 31 d
 
 8
 
-Misure fitosanitarie per l’agricoltura e l’orticoltura esercitata
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo esercitata
 a titolo professionale. O dell’UFAG
 
 916.202.1
 
-Allegato 3
+Allegato 38
 (art. 3)
 
 Misure volte a impedire l’introduzione e la diffusione di nuovi
@@ -412,7 +415,7 @@ Virus del mosaico del pepino
 Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione del virus del mosaico del pepino si
-applicano gli articoli 1–4 della decisione 2004/200/CE7 e l’allegato ivi menzionato.
+applicano gli articoli 1–4 della decisione 2004/200/CE9 e l’allegato ivi menzionato.
 
 1.2
 
@@ -436,22 +439,16 @@ Rhynchophorus ferrugineus (Olivier)
 Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Rhynchophoruns ferrugineus (Olivier)
-si applicano gli articoli 1–6 della decisione 2007/365/CE8 della Commissione e gli
+si applicano gli articoli 1–6 della decisione 2007/365/CE10 della Commissione e gli
 allegati I e II ivi menzionati.
 
-2.2
-
-Disposizioni speciali
-
-2.2.1
-
-I vegetali sensibili che nell’UE soddisfano i requisiti per il trasporto all’interno dell’UE stabiliti dalla decisione 2007/365/CE possono essere importati
-anche in Svizzera.
-
-7
-
 8
+9
 
+10
+
+Aggiornato dal n. II dell’O dell’UFAG del 14 feb. 2018, in vigore dal 1° mar. 2018
+(RU 2018 847).
 Decisione 2004/200/CE della Commissione, del 27 febbraio 2004, relativa a misure
 di lotta contro l’introduzione e la propagazione nella Comunità del virus del mosaico del
 pepino, versione GU L 64 del 2.3.2004, pag. 43.
@@ -465,6 +462,15 @@ pag. 42.
 916.202.1
 
 Produzione agricola
+
+2.2
+
+Disposizioni speciali
+
+2.2.1
+
+I vegetali sensibili che nell’UE soddisfano i requisiti per il trasporto all’interno dell’UE stabiliti dalla decisione 2007/365/CE possono essere importati
+anche in Svizzera.
 
 2.2.2
 
@@ -486,8 +492,8 @@ Misure volte a impedire l’introduzione e la diffusione
 3.1
 
 Per prevenire l’introduzione e la diffusione di Epitrix cucumeris (Harris), Epitrix
-similaris (Gentner), Epitrix subcrinita (Lec.) ed Epitrix tuberis (Gentner) si applicano gli articoli 1–5 della decisione di esecuzione 2012/270/UE9 e gli allegati I e II ivi
-menzionati.
+similaris (Gentner), Epitrix subcrinita (Lec.) ed Epitrix tuberis (Gentner) si applicano gli articoli 1–5 della decisione di esecuzione (UE) 2012/27011 e gli allegati I e
+II ivi menzionati.
 
 3.2
 
@@ -511,12 +517,12 @@ il termine ai Cantoni in forma adeguata.
 Specie di lumache del genere Pomacea (Perry)
 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di specie di lumache del genere Pomacea (Perry) si applicano gli articoli 1–5 della decisione di esecuzione 2012/697/UE10
+Per prevenire l’introduzione e la diffusione di specie di lumache del genere Pomacea (Perry) si applicano gli articoli 1–5 della decisione di esecuzione 2012/697/UE12
 e gli allegati I e II ivi menzionati.
 
-9
+11
 
-10
+12
 
 10
 
@@ -524,13 +530,13 @@ Decisione di esecuzione 2012/270/UE della Commissione, del 16 maggio 2012, relat
 alle misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione di
 Epitrix cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) ed
 Epitrix tuberis (Gentner), GU L 132 del 23.5.2012, pag. 18; modificata da ultimo dalla
-decisione di esecuzione (UE) 2016/1359 della Commissione del 10.8.2016, GU L 215
-del 10.8.2016, pag. 29.
+decisione di esecuzione (UE) 2018/5 della Commissione del 3.1.2018, GU L 2
+del 5.1.2018, pag. 11.
 Decisione di esecuzione 2012/697/UE della Commissione, dell’8 novembre 2012, relativa
 alle misure per impedire l’introduzione e la diffusione nell’Unione del genere Pomacea
 (Perry), versione GU L 311 del 10.11.2012, pag. 14.
 
-Misure fitosanitarie per l’agricoltura e l’orticoltura esercitata
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo esercitata
 a titolo professionale. O dell’UFAG
 
 916.202.1
@@ -560,7 +566,7 @@ Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Pseudomonas syringae pv. actinidiae
 Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto si applicano gli articoli 1–5 della
-decisione di esecuzione (UE) 2017/19811 e gli allegati I e II ivi menzionati.
+decisione di esecuzione (UE) 2017/19813 e gli allegati I e II ivi menzionati.
 
 5.2
 
@@ -577,7 +583,7 @@ Invece del termine menzionato nell’articolo 4 paragrafo 1 della decisione di
 esecuzione 2012/697/UE si applica quello stabilito dal SFF. Il SFF comunica
 il termine ai Cantoni in forma adeguata.
 
-11
+13
 
 Decisione di esecuzione (UE) 2017/198 della Commissione, del 2 febbraio 2017, relativa
 alle misure per impedire l’introduzione e la diffusione nell’Unione di Pseudomonas
@@ -590,7 +596,7 @@ GU L 31 del 4.2.2017, pag. 29.
 
 Produzione agricola
 
-Allegato 4
+Allegato 414
 (art. 4)
 
 Misure speciali adottate in caso di rischio fitosanitario elevato
@@ -601,7 +607,7 @@ Thrips palmi Karny originario della Thailandia
 1.1 Misure volte a impedire l’introduzione e la diffusione
 Per prevenire l’introduzione e la diffusione di Thrips palmi Karny nell’importazione
 di fiori recisi di Orchidaceae originari della Thailandia si applica l’articolo 1 della
-decisione 98/109/CE12 e l’allegato ivi menzionato.
+decisione 98/109/CE15 e l’allegato ivi menzionato.
 
 1.2
 
@@ -617,8 +623,8 @@ Xylella fastidiosa (Wells et al.)
 Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Xylella fastidiosa (Wells et al.) si
-applicano gli articoli 1–3, 3a paragrafo 2 e 4–18 della decisione di esecuzione (UE)
-2015/78913 e gli allegati I e II ivi menzionati.
+applicano gli articoli 1–2, 3 paragrafi 1–2, 3bis paragrafi 1–3, 4 paragrafi 1–3 e 5–7,
+5–8, 9 paragrafi 1–8 e 9 2° sottoparagrafo nonché 9bis–18 della decisione di esecuzione (UE) 2015/78916 e gli allegati I–III ivi menzionati.
 
 2.2
 
@@ -626,47 +632,65 @@ Disposizioni speciali
 
 2.2.1
 
-Il piano di emergenza menzionato nell’articolo 3a paragrafo 2 della decisione di esecuzione (UE) 2015/789, secondo cui in caso di presenza confermata
-o sospetta di Xylella fastidiosa (Wells et al.) vanno intraprese le azioni di cui
-agli articoli 4–6 e 9–13a di detta decisione di esecuzione, è elaborato dal
-SFF.
+Invece delle direttive tecniche di cui agli articoli 3 paragrafo 1 e 6 paragrafo 7 della decisione di esecuzione (UE) 2015/789, nell’esercizio dei rilevamenti i Cantoni devono osservare la corrispondente direttiva del SFF.
 
 2.2.2
 
-I vegetali specificati che nell’UE soddisfano i requisiti per il trasporto all’interno dell’UE stabiliti dalla decisione di esecuzione (UE) 2015/789 possono
-essere importati anche in Svizzera.
+I test di conferma di cui all’articolo 3 paragrafo 2 della decisione di esecuzione (UE) 2015/789 in caso di risultati positivi vanno effettuati sotto l’alta
+vigilanza del SFF.
+
+14
+15
+
+16
 
 12
 
-13
-
-12
-
+Aggiornato dal n. II dell’O dell’UFAG del 14 feb. 2018, in vigore dal 1° mar. 2018
+(RU 2018 847).
 Decisione 98/109/CE della Commissione, del 2 febbraio 1998, che autorizza gli Stati
 membri ad adottare, per quanto concerne la Thailandia, misure di emergenza contro la
 propagazione del Thrips palmi Karny, GU L 27 del 3.2.1998, pag. 47.
 Decisione di esecuzione (UE) 2015/789 della Commissione, del 18 maggio 2015, relativa
 alle misure per impedire l’introduzione e la diffusione nell’Unione della Xylella fastidiosa
-(Wells et al.), GU L 125, del 21.5.2015, pag. 36, modificata da ultimo dalla decisione
-di esecuzione (UE) 2016/764 della Commissione del 12.5.2016, GU L 126 del 14.5.2016,
-pag. 77.
+(Wells et al.), GU L 125, del 21.5.2015, pag. 36, modificata da ultimo dalla decisione di
+esecuzione (UE) 2017/2352 della Commissione del 14.12.2017, GU L 336 del
+16.12.2017, pag. 31.
 
-Misure fitosanitarie per l’agricoltura e l’orticoltura esercitata
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo esercitata
 a titolo professionale. O dell’UFAG
 
 916.202.1
 
 2.2.3
 
-L’applicazione di misure di contenimento di cui all’articolo 7 della decisione
-di esecuzione (UE) 2015/789 presuppone il consenso del SFF.
+Il piano di emergenza di cui all’articolo 3bis paragrafi 1–2 della decisione di
+esecuzione (UE) 2015/789 è elaborato dal SFF.
 
 2.2.4
 
-Invece del termine menzionato nell’articolo 14 della decisione di esecuzione
-(UE) 2015/789 si applica quello stabilito dal SFF. Il SFF comunica il termine ai Cantoni in forma adeguata.
+Le misure ai sensi dell’articolo 4 della decisione di esecuzione (UE)
+2015/789 per definire una zona delimitata sono attuate in collaborazione con
+il SFF.
 
 2.2.5
+
+Le piante specificate che nell’UE adempiono le condizioni per poter essere
+spostate all’interno dell’UE conformemente alla decisione di esecuzione
+(UE) 2015/789 possono essere importate anche in Svizzera.
+
+2.2.6
+
+Per deroghe nel quadro delle misure di eradicazione ai sensi dell’articolo 6
+paragrafo 2bis e per l’applicazione di misure di contenimento ai sensi dell’articolo 7 della decisione di esecuzione (UE) 2015/789 è necessario il consenso del SFF.
+
+2.2.7
+
+Invece del termine menzionato nell’articolo 14 della decisione di esecuzione
+(UE) 2015/789 si applica quello stabilito dal SFF. Quest’ultimo comunica il
+termine ai Cantoni in forma adeguata.
+
+2.2.8
 
 Per piante ospiti di Xylella fastidiosa (Wells et al.) si intendono, in Europa,
 le seguenti piante destinate alla coltivazione, ad eccezione delle sementi:
@@ -677,7 +701,7 @@ Polygala myrtifolia L.
 Prunus dulcis (Mill.) D.A Webb
 Rosmarinus officinalis L.
 
-2.2.6
+2.2.9
 
 Per piante ospiti delle sottospecie presenti in Europa di Xylella fastidiosa
 (Wells et al.) si intendono le seguenti piante destinate alla coltivazione, ad
@@ -699,6 +723,16 @@ Cercis siliquastrum L.
 Cistus creticus L.
 Cistus monspeliensis L.
 Cistus salviifolius L.
+13
+
+916.202.1
+
+c.
+
+14
+
+Produzione agricola
+
 Coronilla valentina L.
 Cytisus scoparius (L.) Link
 Cytisus villosus Pourr.
@@ -710,16 +744,6 @@ Genista ephedroides DC.
 Hebe
 Helichrysum italicum (Roth) G. Don
 Lavandula angustifolia Mill.
-13
-
-916.202.1
-
-c.
-
-14
-
-Produzione agricola
-
 Lavandula dentata L.
 Lavandula stoechas L.
 Lavandula x allardii (syn. Lavandula x heterophylla)
@@ -756,26 +780,27 @@ Olea europaea L.
 Pelargonium x fragrans
 Phillyrea latifolia L.
 Prunus avium (L.) L.
+
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo esercitata
+a titolo professionale. O dell’UFAG
+
+916.202.1
+
 Rhamnus alaternus L.
 Spartium junceum L.
 Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
-Misure fitosanitarie per l’agricoltura e l’orticoltura esercitata
-a titolo professionale. O dell’UFAG
-
 3
 3.1
-
-916.202.1
 
 Phyllosticta citricarpa (McAlpine) Van der Aa
 Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Phyllosticta citricarpa (McAlpine)
 Van der Aa si applicano gli articoli 1–10, 11 paragrafo 1, 12–13 e 15–17 della
-decisione di esecuzione (UE) 2016/71514 nonché l’articolo 1 della decisione di esecuzione 2014/422/UE15.
+decisione di esecuzione (UE) 2016/71517 nonché l’articolo 1 della decisione di esecuzione 2014/422/UE18.
 
 3.2
 
@@ -801,9 +826,9 @@ SFF autorizza tale trasferimento.
 In Svizzera l’organismo ufficiale responsabile menzionato negli articoli 13–
 15 della decisione di esecuzione (UE) 2016/715 è il SFF.
 
-14
+17
 
-15
+18
 
 Decisione di esecuzione (UE) 2016/715 della Commissione, dell’11 maggio 2016 che
 stabilisce misure per quanto concerne taluni frutti originari di taluni Paesi terzi per impedire l’introduzione e la diffusione nell’Unione dell’organismo nocivo Phyllosticta citricarpa (McAlpine) Van der Aa, GU L 125, del 13.5.2016, pag. 16, modificata da ultimo
