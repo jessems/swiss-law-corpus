@@ -3,515 +3,352 @@ jurisdiction: "NW"
 number: "323.11"
 title: "Vollzugsverordnung zum Archivierungsgesetz"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/68886/de"
+version: "2018-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/323.11/versions/796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13456"
-format: "pdf"
+format: "lexwork"
 ---
 
 323.11
-Vollzugsverordnung
-zum Archivierungsgesetz
-(Archivierungsverordnung)
-vom 07. April 20091
 
-De r Regieru ngsr a t von Nidwal den,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 37
-des Gesetzes vom 17. Dezember 2008 über die Aktenführung und die
-Archivierung (Archivierungsgesetz)2,
-b e sch li e s st:
+Vollzugsverordnung<br>zum Archivierungsgesetz \*
 
-I.
+(Archivierungsverordnung, ArchV)
 
-AKTENFÜHRUNG
+vom 07.04.2009 (Stand 01.03.2018)
 
-A.
+Der Regierungsrat von Nidwalden,
 
-Organisation, Ordnung der Akten
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 37 des Gesetzes vom 17. Dezember 2008 über die Aktenführung und die Archivierung (Archivierungsgesetz)[^1],
 
-§1
+beschliesst:
 
-Organisation
+# 1 Aktenführung
 
-Die Organe regeln in internen Organisationsvorschriften verbindlich
-Abläufe, Zuständigkeiten, Verfahren und Mittel der Aktenführung.
-1
+## 1.1 Organisation, Ordnung der Akten
 
-Sie bestimmen je eine Person, welche für die Aktenführung und die
-Zwischenablage verantwortlich ist, und melden diese ihrem Archiv.
-2
+###### § 1 Organisation
 
-§2
+<sup>1</sup> Die Organe regeln in internen Organisationsvorschriften verbindlich Abläufe, Zuständigkeiten, Verfahren und Mittel der Aktenführung.
 
-Grundsätze
+<sup>2</sup> Sie bestimmen je eine Person, welche für die Aktenführung und die Zwischenablage verantwortlich ist, und melden diese ihrem Archiv.
 
-Die Organe führen ihre Akten geschäftsweise oder nach Themen in
-Dossiers.
-1
+###### § 2 Grundsätze
 
-2
+<sup>1</sup> Die Organe führen ihre Akten geschäftsweise oder nach Themen in Dossiers.
 
-Sie können ihre Akten elektronisch führen.
+<sup>2</sup> Sie können ihre Akten elektronisch führen.
 
-§3
+###### § 3 Inhalt und Anlage von Dossiers 1. Geschäftsdossier
 
-Inhalt und Anlage von Dossiers
-1. Geschäftsdossier
+<sup>1</sup> Ein Geschäftsdossier enthält alle Akten zu einem Einzelgeschäft, das ein Organ bearbeitet.
 
-Ein Geschäftsdossier enthält alle Akten zu einem Einzelgeschäft, das
-ein Organ bearbeitet.
-1
+<sup>2</sup> Es wird bei der Eröffnung des Geschäfts angelegt und nach Abschluss des Geschäfts geschlossen.
 
-Es wird bei der Eröffnung des Geschäfts angelegt und nach Abschluss des Geschäfts geschlossen.
-2
+###### § 4 2. Themendossier
 
-Stand: 1. Juni 2010
+<sup>1</sup> Ein Themendossier enthält alle Akten zu einem Organisationsbereich des Organs, insbesondere zur internen Organisation, zur Mittelverteilung und zu den Arbeitsabläufen.
 
-1
+<sup>2</sup> Es wird bei Bedarf angelegt und vor der Ablieferung an das Archiv geschlossen.
 
-323.11
-§4
+###### § 5 3. Metadaten
 
-Archivierungsverordnung
+<sup>1</sup> Jedes Dossier enthält Metadaten im Sinne ergänzender Informationen, insbesondere:
 
-2. Themendossier
+- 1. eine eindeutige Dossiersignatur;
+- 2. den Namen des aktenführenden Organs und die Zugriffsrechte;
+- 3. den Dossiertitel;
+- 4. das Eröffnungs- und das Abschlussdatum;
+- 5. die Position im Registraturplan;
+- 6. Angaben zum technischen Herstellungskontext gemäss Aufstellung des Staatsarchivs.
 
-Ein Themendossier enthält alle Akten zu einem Organisationsbereich
-des Organs, insbesondere zur internen Organisation, zur Mittelverteilung und zu den Arbeitsabläufen.
-1
+<sup>2</sup> Die Suche nach Dossiers ist über die Metadaten gemäss Abs. 1 Ziff. 1–5 sicherzustellen.
 
-Es wird bei Bedarf angelegt und vor der Ablieferung an das Archiv
-geschlossen.
-2
+###### § 6 Registraturplan
 
-§5
+<sup>1</sup> Jedes Organ erstellt in Zusammenarbeit mit seinem Archiv einen Registraturplan, der periodisch überprüft wird.
 
-3. Metadaten
+<sup>2</sup> Der Registraturplan ist nach sachlichen Themen gegliedert, die alle Aufgaben des Organs widerspiegeln.
 
-Jedes Dossier enthält Metadaten im Sinne ergänzender Informationen, insbesondere:
-1. eine eindeutige Dossiersignatur;
-2. den Namen des aktenführenden Organs und die Zugriffsrechte;
-3. den Dossiertitel;
-4. das Eröffnungs- und das Abschlussdatum;
-5. die Position im Registraturplan;
-6. Angaben zum technischen Herstellungskontext gemäss Aufstellung
-des Staatsarchivs.
-1
+<sup>3</sup> Er enthält insbesondere Aufbewahrungsfristen sowie Vorschriften über die Verwaltung der Dossiers.
 
-Die Suche nach Dossiers ist über die Metadaten gemäss Abs. 1
-Ziff. 1-5 sicherzustellen.
-2
+###### § 7 Sicherstellung der Authentizität
 
-§6
+<sup>1</sup> Nach der Schliessung eines Dossiers dürfen die Akten nicht mehr verändert werden.
 
-Registraturplan
+<sup>2</sup> Wird ein Dossier wieder eröffnet, um Akten hinzuzufügen, ist dies mit einem Aktenvermerk zu belegen.
 
-Jedes Organ erstellt in Zusammenarbeit mit seinem Archiv einen Registraturplan, der periodisch überprüft wird.
-1
+## 1.2 Zwischenablagen, Informationsträger
 
-Der Registraturplan ist nach sachlichen Themen gegliedert, die alle
-Aufgaben des Organs widerspiegeln.
-2
+###### § 8 Zwischenablagen
 
-Er enthält insbesondere Aufbewahrungsfristen sowie Vorschriften
-über die Verwaltung der Dossiers.
-3
+<sup>1</sup> Zwischenablagen sind so anzulegen, dass:
 
-§7
+- 1. der Zugriff auf die Dossiers jederzeit kontrolliert und gesperrt werden kann;
+- 2. ein geeignetes Raumklima vorherrscht;
+- 3. die Akten vor Feuer, Wassereinbruch, Staub, Feuchtigkeit und Sonnenbestrahlung geschützt sind.
 
-Sicherstellung der Authentizität
+###### § 9 Informationsträger 1. Papierakten
 
-Nach der Schliessung eines Dossiers dürfen die Akten nicht mehr
-verändert werden.
-1
+<sup>1</sup> Für Papierakten ist archivtaugliches Papier zu verwenden.
 
-Wird ein Dossier wieder eröffnet, um Akten hinzuzufügen, ist dies mit
-einem Aktenvermerk zu belegen.
-2
+###### § 10 2. Informatikmittel
 
-2
+<sup>1</sup> Bei den Organen eingesetzte Informatikmittel müssen:
 
-Archivierungsverordnung
+- 1. mit den technischen Standards der Verwaltung konform sein;
+- 2. den Zugriff auf Akten jederzeit protokollieren, beschränken und sperren können;
+- 3. mit archivtauglichen Dateiformaten arbeiten;
+- 4. die Verwendbarkeit von Akten, welche durch Verschlüsselungsverfahren gesichert sind, innert nützlicher Frist und mit vertretbarem Aufwand garantieren;
+- 5. die Verwendbarkeit von komprimierten Daten innert nützlicher Frist und mit vertretbarem Aufwand garantieren.
 
-B.
-§8
+###### § 11 3. Beschaffung neuer Informatikmittel
 
-323.11
+<sup>1</sup> Das Archiv hat bei der Auswahl neuer Informatikmittel ein Mitspracherecht.
 
-Zwischenablagen, Informationsträger
-Zwischenablagen
+<sup>2</sup> Neue Informatikmittel haben insbesondere die Übernahme von Daten aus abgelösten Systemen sowie die Archivierung zu gewährleisten.
 
-Zwischenablagen sind so anzulegen, dass:
-1. der Zugriff auf die Dossiers jederzeit kontrolliert und gesperrt werden kann;
-2. ein geeignetes Raumklima vorherrscht;
-3. die Akten vor Feuer, Wassereinbruch, Staub, Feuchtigkeit und
-Sonnenbestrahlung geschützt sind.
-§9
+## 1.3 Anbietepflicht
 
-Informationsträger
-1. Papierakten
+###### § 12 Beginn
 
-Für Papierakten ist archivtaugliches Papier zu verwenden.
-§ 10
+<sup>1</sup> Akten sind in der Regel fünf Jahre, spätestens aber zehn Jahre nach Schliessung des Dossiers dem Archiv zur Übernahme anzubieten.
 
-2. Informatikmittel
+<sup>2</sup> Das Archiv kann diese Frist verlängern, wenn das anbietepflichtige Organ darlegen kann, dass die Unterlagen weiterhin häufig benötigt werden.
 
-Bei den Organen eingesetzte Informatikmittel müssen:
-1. mit den technischen Standards der Verwaltung konform sein;
-2. den Zugriff auf Akten jederzeit protokollieren, beschränken und
-sperren können;
-3. mit archivtauglichen Dateiformaten arbeiten;
-4. die Verwendbarkeit von Akten, welche durch Verschlüsselungsverfahren gesichert sind, innert nützlicher Frist und mit vertretbarem
-Aufwand garantieren;
-5. die Verwendbarkeit von komprimierten Daten innert nützlicher Frist
-und mit vertretbarem Aufwand garantieren.
-§ 11
+###### § 13 Weiterbestehen
 
-3. Beschaffung neuer Informatikmittel
+<sup>1</sup> Die Anbietepflicht eines Organs geht bei dessen Auflösung auf die Rechtsnachfolgerin oder den Rechtsnachfolger über.
 
-Das Archiv hat bei der Auswahl neuer Informatikmittel ein Mitspracherecht.
-1
+<sup>2</sup> Wird ein Organ ohne Rechtsnachfolgerin oder Rechtsnachfolger aufgelöst, sind die Akten sofort zur Übernahme anzubieten.
 
-Neue Informatikmittel haben insbesondere die Übernahme von Daten
-aus abgelösten Systemen sowie die Archivierung zu gewährleisten.
-2
+<sup>3</sup> Die Anbietepflicht einer natürlichen Person bleibt nach Beendigung ihres Amtes oder ihrer öffentlichen Aufgabe bestehen und geht nach ihrem Tod auf die Erben über.
 
-C.
-§ 12
+# 2 Archivierung
 
-Anbietepflicht
-Beginn
+###### § 14 Authentizität des Archivguts
 
-Akten sind in der Regel fünf Jahre, spätestens aber zehn Jahre nach
-Schliessung des Dossiers dem Archiv zur Übernahme anzubieten.
-1
+<sup>1</sup> Akten werden im Original ins Archiv übernommen.
 
-Stand: 1. Juni 2010
+<sup>2</sup> Müssen Kopien archiviert werden, sind diese als solche zu kennzeichnen, wenn nicht offensichtlich ist, dass es sich um Kopien handelt.
 
-3
+<sup>3</sup> Dokumentationen über die Änderung oder die teilweise Vernichtung von Archivgut sind so zu archivieren, dass sie bei der Einsichtnahme ins Archivgut ersichtlich sind.
 
-323.11
+###### § 15 Personendaten in den Archivverzeichnissen
 
-Archivierungsverordnung
+<sup>1</sup> Enthalten Einträge in einem Archivverzeichnis besonders schützenswerte Personendaten, sind diese Verzeichniseinträge erst nach Ablauf der Schutzfrist zu veröffentlichen.
 
-Das Archiv kann diese Frist verlängern, wenn das anbietepflichtige
-Organ darlegen kann, dass die Unterlagen weiterhin häufig benötigt
-werden.
-2
+###### § 16 Archivmagazine
 
-§ 13
+<sup>1</sup> Archivmagazine sind wie Zwischenablagen gemäss § 8 anzulegen.
 
-Weiterbestehen
+###### § 17 Elektronische Archivspeichersysteme
 
-Die Anbietepflicht eines Organs geht bei dessen Auflösung auf die
-Rechtsnachfolgerin oder den Rechtsnachfolger über.
-1
+<sup>1</sup> Die zur Aufbewahrung elektronischen Archivguts eingesetzten Archivspeichersysteme:
 
-Wird ein Organ ohne Rechtsnachfolgerin oder Rechtsnachfolger aufgelöst, sind die Akten sofort zur Übernahme anzubieten.
-2
+- 1. müssen mit fachüblichen Standards konform sein;
+- 2. müssen den Zugriff auf das Archivgut jederzeit protokollieren, beschränken und sperren können;
+- 3. müssen mit archivtauglichen und möglichst nicht proprietären Dateiformaten arbeiten;
+- 4. dürfen keine Verschlüsselungsverfahren verwenden;
+- 5. müssen die Verwendbarkeit von komprimierten Daten innert nützlicher Frist und mit vertretbarem Aufwand garantieren.
 
-Die Anbietepflicht einer natürlichen Person bleibt nach Beendigung
-ihres Amtes oder ihrer öffentlichen Aufgabe bestehen und geht nach
-ihrem Tod auf die Erben über.
-3
+<sup>2</sup> Elektronische Archivspeichersysteme sind in Räumen einzurichten, die gemäss § 8 gestaltet sind.
 
-II.
+###### § 18 Übernahme von Archivgut
 
-ARCHIVIERUNG
+<sup>1</sup> Jede Übernahme von Archivgut durch das Staatsarchiv wird in einem schriftlichen Vertrag geregelt.
 
-§ 14
-1
+<sup>2</sup> Der Vertrag regelt insbesondere:
 
-Authentizität des Archivguts
+- 1. den Gegenstand der Übernahme;
+- 2. die Erschliessungs , Sicherungs- und Aufbewahrungsleistungen;
+- 3. die Abgeltung der Kosten;
+- 4. die Auflösung des Vertrags.
 
-Akten werden im Original ins Archiv übernommen.
+###### § 19 Archivdeposita
 
-Müssen Kopien archiviert werden, sind diese als solche zu kennzeichnen, wenn nicht offensichtlich ist, dass es sich um Kopien handelt.
-2
+<sup>1</sup> Archivdeposita werden als Dauerleihgaben übernommen.
 
-Dokumentationen über die Änderung oder die teilweise Vernichtung
-von Archivgut sind so zu archivieren, dass sie bei der Einsichtnahme ins
-Archivgut ersichtlich sind.
-3
+<sup>2</sup> Ist dies nicht möglich, wird eine möglichst lange Übernahmedauer vereinbart.
 
-§ 15
+<sup>3</sup> Verträge zur Übernahme von Archivdeposita enthalten insbesondere Bestimmungen über:
 
-Personendaten in den Archivverzeichnissen
+- 1. den Inhalt des Archivdepots;
+- 2. die Dauer der Leihgabe;
+- 3. die Erschliessung und Sicherung;
+- 4. die Übernahme der entstehenden Kosten;
+- 5. die Benutzung und die Schutzfristen des Archivdepots;
+- 6. die Auflösung des Vertrags.
 
-Enthalten Einträge in einem Archivverzeichnis besonders schützenswerte Personendaten, sind diese Verzeichniseinträge erst nach Ablauf der
-Schutzfrist zu veröffentlichen.
-§ 16
+# 3 Nutzung des Archivguts
 
-Archivmagazine
+## 3.1 Einsichtsrecht, Ausleihe
 
-Archivmagazine sind wie Zwischenablagen gemäss § 8 anzulegen.
-§ 17
+###### § 20 Einsicht
 
-Elektronische Archivspeichersysteme
+<sup>1</sup> Physisches Archivgut, insbesondere Bücher, Papierunterlagen oder Fotografien, darf nur in den dafür vorgesehenen Räumen der Archive eingesehen werden.
 
-Die zur Aufbewahrung elektronischen Archivguts eingesetzten Archivspeichersysteme:
-1. müssen mit fachüblichen Standards konform sein;
-1
+<sup>2</sup> Das Archiv bestimmt, wie elektronisches Archivgut eingesehen werden kann.
 
-4
+###### § 21 Ausleihe
 
-Archivierungsverordnung
+<sup>1</sup> Das Archiv kann Archivgut an Organe oder an Fachinstitutionen ausleihen, wenn diese:
 
-2.
+- 1. den Erhalt des Archivguts schriftlich bestätigen und sich verpflichten, das Archivgut sachgerecht und sorgfältig zu behandeln;
+- 2. die Einhaltung des Datenschutzes garantieren;
+- 3. sich verpflichten, das Archivgut nicht ohne Einverständnis des Archivs weiterzugeben.
 
-323.11
+## 3.2 Benutzung der Archive
 
-müssen den Zugriff auf das Archivgut jederzeit protokollieren, beschränken und sperren können;
-müssen mit archivtauglichen und möglichst nicht proprietären Dateiformaten arbeiten;
-dürfen keine Verschlüsselungsverfahren verwenden;
-müssen die Verwendbarkeit von komprimierten Daten innert nützlicher Frist und mit vertretbarem Aufwand garantieren.
+###### § 22 Benutzungsordnung
 
-3.
-4.
-5.
+<sup>1</sup> Die Benutzung des Staatsarchivs ist in Anhang 1 geregelt.
 
-Elektronische Archivspeichersysteme sind in Räumen einzurichten,
-die gemäss § 8 gestaltet sind.
-2
+<sup>2</sup> Die anderen Archive können eine eigene Benutzungsordnung erlassen.
 
-§ 18
+## 3.3 Datenschutz
 
-Übernahme von Archivgut
+###### § 23 Festlegung der Schutzfristen
 
-Jede Übernahme von Archivgut durch das Staatsarchiv wird in einem
-schriftlichen Vertrag geregelt.
-1
+<sup>1</sup> Die Schutzfrist wird für ein Archivdossier, nicht für einzelne Dokumente festgelegt.
 
-Der Vertrag regelt insbesondere:
-1. den Gegenstand der Übernahme;
-2. die Erschliessungs-, Sicherungs- und Aufbewahrungsleistungen;
-3. die Abgeltung der Kosten;
-4. die Auflösung des Vertrags.
-2
+<sup>2</sup> Die Schutzfrist beginnt mit dem Abschlussdatum des Archivdossiers zu laufen.
 
-§ 19
-1
+<sup>3</sup> Kann das Abschlussdatum eines Archivdossiers nicht zweifelsfrei ermittelt werden, ist das Datum des jüngsten Dokumentes im Dossier massgeblich.
 
-Archivdeposita
+###### § 24 Einsichtnahme vor Ablauf der Schutzfrist
 
-Archivdeposita werden als Dauerleihgaben übernommen.
+<sup>1</sup> Gesuche um Einsichtnahme vor Ablauf der Schutzfrist sind schriftlich einzureichen und zu begründen.
 
-Ist dies nicht möglich, wird eine möglichst lange Übernahmedauer
-vereinbart.
-2
+<sup>2</sup> Vor der Einsichtnahme wird die Identität der Gesuchstellerin oder des Gesuchstellers geprüft.
 
-Verträge zur Übernahme von Archivdeposita enthalten insbesondere
-Bestimmungen über:
-1. den Inhalt des Archivdepots;
-2. die Dauer der Leihgabe;
-3. die Erschliessung und Sicherung;
-4. die Übernahme der entstehenden Kosten;
-5. die Benutzung und die Schutzfristen des Archivdepots;
-6. die Auflösung des Vertrags.
-3
+<sup>3</sup> Die Einsichtnahme kann mit Auflagen und Bedingungen verknüpft werden, insbesondere kann die Anonymisierung von Personendaten verlangt werden.
 
-Stand: 1. Juni 2010
+###### § 25 Rechte betroffener Personen 1. Verfahren
 
-5
+<sup>1</sup> Auskunftsbegehren betroffener Personen sind schriftlich einzureichen und zu begründen.
 
-323.11
+<sup>2</sup> Vor der Auskunftserteilung wird die Identität der Gesuchstellerin oder des Gesuchstellers geprüft.
 
-Archivierungsverordnung
+<sup>3</sup> Anstelle einer Auskunftserteilung kann Einsicht in das Archivgut gewährt werden.
 
-III.
+###### § 26 2. Gegendarstellung
 
-NUTZUNG DES ARCHIVGUTS
+<sup>1</sup> Eine Gegendarstellung ist als solche zu bezeichnen und von der betroffenen Person zu unterschreiben.
 
-A.
+<sup>2</sup> Die Gegendarstellung wird dem Archivgut so beigefügt, dass sie bei der Einsichtnahme der jeweiligen Personendaten ersichtlich ist.
 
-Einsichtsrecht, Ausleihe
+## 3.4 Gebühren, gewerbliche Inanspruchnahme
 
-§ 20
+###### § 27 Gebühren
 
-Einsicht
+<sup>1</sup> Die Gebühren richten sich nach der Gebührengesetzgebung[^2]. \*
 
-Physisches Archivgut, insbesondere Bücher, Papierunterlagen oder
-Fotografien, darf nur in den dafür vorgesehenen Räumen der Archive
-eingesehen werden.
-1
+<sup>2</sup> Gebühren, die in Zusammenhang mit wissenschaftlichen Arbeiten anfallen, können erlassen werden.
 
-Das Archiv bestimmt, wie elektronisches Archivgut eingesehen werden kann.
-2
+###### § 28 Gewerbliche Inanspruchnahme von Archivgut
 
-§ 21
+<sup>1</sup> Das Archiv kann Dritten die gewerbliche Inanspruchnahme von Archivgut bewilligen, wenn keine anderen Nutzungsrechte entgegenstehen.
 
-Ausleihe
+<sup>2</sup> Umfang und Höhe der Entschädigung werden schriftlich festgelegt. Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden.
 
-Das Archiv kann Archivgut an Organe oder an Fachinstitutionen ausleihen, wenn diese:
-1. den Erhalt des Archivguts schriftlich bestätigen und sich verpflichten, das Archivgut sachgerecht und sorgfältig zu behandeln;
-2. die Einhaltung des Datenschutzes garantieren;
-3. sich verpflichten, das Archivgut nicht ohne Einverständnis des Archivs weiterzugeben.
-B.
+# 4 Staatsarchiv
 
-Benutzung der Archive
+###### § 29 Sammeltätigkeit
 
-§ 22
+<sup>1</sup> Das Staatsarchiv spricht sich mit der Kantonsbibliothek und dem Nidwaldner Museum über die Abgrenzung der Sammeltätigkeit von Archivgut und Bibliotheksbeständen ab.
 
-Benutzungsordnung
+# 5 Schlussbestimmungen
 
-1
+###### § 30 Änderung bisherigen Rechts 1. Regierungsratsverordnung
 
-Die Benutzung des Staatsarchivs ist in Anhang 1 geregelt.
+<sup>1</sup> Die Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^3] wird wie folgt geändert: …
 
-2
+###### § 31 2. Denkmalschutzverordnung
 
-Die anderen Archive können eine eigene Benutzungsordnung erlassen.
+<sup>1</sup> Die Vollzugsverordnung vom 21. September 2004 zum Gesetz über den Schutz der Kulturdenkmäler (Denkmalschutzverordnung)[^4] wird wie folgt geändert: …
 
-C.
-§ 23
+###### § 32 3. Submissionsverordnung
 
-Datenschutz
-Festlegung der Schutzfristen
+<sup>1</sup> Die Vollzugsverordnung vom 6. Juli 2004 zum Gesetz über das öffentliche Beschaffungswesen (Submissionsverordnung)[^5] wird wie folgt geändert: …
 
-Die Schutzfrist wird für ein Archivdossier, nicht für einzelne Dokumente festgelegt.
-1
+###### § 33 Inkrafttreten
 
-Die Schutzfrist beginnt mit dem Abschlussdatum des Archivdossiers
-zu laufen.
-2
+<sup>1</sup> Diese Verordnung tritt auf den 1. Mai 2009 in Kraft.
 
-Kann das Abschlussdatum eines Archivdossiers nicht zweifelsfrei
-ermittelt werden, ist das Datum des jüngsten Dokumentes im Dossier
-massgeblich.
-3
+# A1 Anhang 1: Benutzungsordnung für das Staatsarchiv
 
-6
+###### § A1-1 Zutritt, Anmeldung
 
-Archivierungsverordnung
+<sup>1</sup> Benutzerinnen und Benutzer haben sich beim Betreten des Staatsarchivs beim Archivpersonal anzumelden.
 
-§ 24
+<sup>2</sup> Sie haben sich auf Verlangen des Archivpersonals auszuweisen und den Zweck ihrer Arbeit anzugeben.
 
-323.11
+<sup>3</sup> Sie haben den Anweisungen des Archivpersonals Folge zu leisten.
 
-Einsichtnahme vor Ablauf der Schutzfrist
+###### § A1-2 Lesesaal
 
-Gesuche um Einsichtnahme vor Ablauf der Schutzfrist sind schriftlich
-einzureichen und zu begründen.
-1
+<sup>1</sup> Im Lesesaal sind nur Arbeitsunterlagen und ‑geräte erlaubt; Mäntel, Jacken und Taschen sind in der Garderobe zu hinterlegen.
 
-Vor der Einsichtnahme wird die Identität der Gesuchstellerin oder des
-Gesuchstellers geprüft.
-2
+<sup>2</sup> Andere Benutzerinnen und Benutzer des Lesesaals dürfen nicht gestört werden.
 
-Die Einsichtnahme kann mit Auflagen und Bedingungen verknüpft
-werden, insbesondere kann die Anonymisierung von Personendaten
-verlangt werden.
-3
+<sup>3</sup> Rauchen, Essen und Trinken sind im Lesesaal nicht gestattet.
 
-§ 25
+###### § A1-3 Benutzung von Archivgut und Präsenzbibliothek
 
-Rechte betroffener Personen
-1. Verfahren
+<sup>1</sup> Physisches Archivgut und physische Bestände der Präsenzbibliothek dürfen nur im Lesesaal eingesehen werden.
 
-Auskunftsbegehren betroffener Personen sind schriftlich einzureichen
-und zu begründen.
-1
+<sup>2</sup> Das Archivpersonal kann aus konservatorischen Gründen die Einsicht beschränken oder mit Auflagen versehen; insbesondere darf Archivgut nur mit Erlaubnis des Archivpersonals kopiert, fotografiert oder gescannt werden.
 
-Vor der Auskunftserteilung wird die Identität der Gesuchstellerin oder
-des Gesuchstellers geprüft.
-2
+<sup>3</sup> Das Archivgut, insbesondere Siegel und Glasplatten, ist sorgfältig zu behandeln.
 
-Anstelle einer Auskunftserteilung kann Einsicht in das Archivgut gewährt werden.
-3
+<sup>4</sup> Archivgut darf nicht verändert werden, insbesondere darf es nicht beschrieben oder markiert werden.
 
-§ 26
+<sup>5</sup> Die Ordnung der Dossiers und der einzelnen Dokumente darf nicht verändert werden; nach der Einsichtnahme ist das Archivgut wieder so zu verpacken, wie es in den Lesesaal geliefert worden ist.
 
-2. Gegendarstellung
+<sup>6</sup> Für Beschädigungen am Archivgut haftet die Verursacherin oder der Verursacher.
 
-Eine Gegendarstellung ist als solche zu bezeichnen und von der betroffenen Person zu unterschreiben.
-1
+###### § A1-4 Einsichtnahme in Archivgut vor Ablauf der Schutzfrist
 
-Die Gegendarstellung wird dem Archivgut so beigefügt, dass sie bei
-der Einsichtnahme der jeweiligen Personendaten ersichtlich ist.
-2
+<sup>1</sup> Das Staatsarchiv kann für die Verwendung von Daten aus dem Archivgut Beschränkungen verfügen, insbesondere die Anonymisierung von Personendaten.
 
-D.
+<sup>2</sup> Benutzerinnen und Benutzer haben eine Erklärung zu unterschreiben, die Auflagen des Datenschutzes zu respektieren und die Daten nicht rechtswidrig zu verwenden oder weiterzugeben.
 
-Gebühren, gewerbliche Inanspruchnahme
+###### § A1-5 Ausschluss von der Benutzung
 
-§ 27
-1
+<sup>1</sup> Das Staatsarchiv kann Personen, die grob gegen die Benutzungsordnung verstossen, von der Benutzung ausschliessen.
 
-Gebühren
+<sup>2</sup> Grob gegen die Benutzungsordnung verstösst insbesondere, wer:
 
-Die Höhe der Gebühren richtet sich nach Anhang 2.
+- 1. Archivgut entwendet oder versucht zu entwenden;
+- 2. vorsätzlich oder grobfahrlässig Archivgut beschädigt;
+- 3. wiederholt Archivgut in Unordnung bringt;
+- 4. konservatorische Auflagen oder Auflagen des Datenschutzes missachtet.
 
-Gebühren, die in Zusammenhang mit wissenschaftlichen Arbeiten
-anfallen, können erlassen werden.
-2
+###### § A1-6 Belegexemplare
 
-§ 28
-
-Gewerbliche Inanspruchnahme von Archivgut
-
-Das Archiv kann Dritten die gewerbliche Inanspruchnahme von Archivgut bewilligen, wenn keine anderen Nutzungsrechte entgegenstehen.
-1
-
-Umfang und Höhe der Entschädigung werden schriftlich festgelegt. Die
-Bewilligung kann mit Auflagen und Bedingungen verbunden werden.
-2
-
-Stand: 1. Juni 2010
-
-7
-
-323.11
-IV.
-
-Archivierungsverordnung
-
-STAATSARCHIV
-
-§ 29
-
-Sammeltätigkeit
-
-Das Staatsarchiv spricht sich mit der Kantonsbibliothek und dem Nidwaldner Museum über die Abgrenzung der Sammeltätigkeit von Archivgut und Bibliotheksbeständen ab.
-
-V.
-
-SCHLUSSBESTIMMUNGEN
-
-§ 30
-
-Änderung bisherigen Rechts
-1. Regierungsratsverordnung
-
-Die Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)3 wird wie folgt geändert: ...
-§ 31
-
-2. Denkmalschutzverordnung
-
-Die Vollzugsverordnung vom 21. September 2004 zum Gesetz über den
-Schutz der Kulturdenkmäler (Denkmalschutzverordnung)4 wird wie folgt
-geändert: ...
-§ 32
-
-3. Submissionsverordnung
-
-Die Vollzugsverordnung vom 6. Juli 2004 zum Gesetz über das öffentliche Beschaffungswesen (Submissionsverordnung)5 wird wie folgt geändert: ...
-§ 33
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. Mai 2009 in Kraft.
-
-______________________
-1
+<sup>1</sup> Benutzerinnen und Benutzer haben dem Staatsarchiv von ihren Werken, die ganz oder teilweise auf der Benutzung der Archivbestände beruhen, ein kostenloses Belegexemplar zur Verfügung zu stellen.
 
 A 2009, 563
-NG 323.1
-3
-NG 152.11
-4
-NG 322.21
-5
-NG 612.11
-2
 
-8
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.04.2009 | 01.05.2009 | Erlass | Erstfassung | A 2009, 563 |
+| 12.12.2017 | 01.03.2018 | Erlasstitel | geändert | A 2018, 16 |
+| 12.12.2017 | 01.03.2018 | § 27 Abs. 1 | geändert | A 2018, 16 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.04.2009 | 01.05.2009 | Erstfassung | A 2009, 563 |
+| Erlasstitel | 12.12.2017 | 01.03.2018 | geändert | A 2018, 16 |
+| § 27 Abs. 1 | 12.12.2017 | 01.03.2018 | geändert | A 2018, 16 |
+
+[^1]: NG 323.1
+[^2]: NG 265.5
+[^3]: NG 152.11
+[^4]: NG 322.21
+[^5]: NG 612.11
