@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.413"
 title: "Verordnung über die Promotion zur Doktorin / zum Doktor der Rechtswissenschaft (Dr. iur.) an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/415.413-067.html"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/415.413-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22807"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -270,12 +270,14 @@ Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmitt
 
 <sup>5</sup> Wird die Dissertation nicht abgenommen, kann sie nicht noch einmal eingereicht werden.
 
-###### § 33 Prädikate
+###### § 33[^3] Prädikate
 
-Vorzügliche und sehr gute Dissertationen werden wie folgt mit einem Prädikat bewertet:
+Dissertationen werden wie folgt bewertet:
 
-- a. summa cum laude (vorzüglich),
-- b. magna cum laude (sehr gut).
+- a. summa cum laude,
+- b. magna cum laude,
+- c. cum laude,
+- d. rite.
 
 ###### § 34 Pflichtexemplare
 
@@ -297,7 +299,7 @@ Vorzügliche und sehr gute Dissertationen werden wie folgt mit einem Prädikat b
 
 ###### § 36 Promotionsurkunde
 
-<sup>1</sup> Die Promotionsurkunde enthält den Titel sowie ein allfälliges Prädikat der Dissertation. Sie trägt überdies die Unterschriften der Dekanin oder des Dekans und der Rektorin oder des Rektors sowie das Siegel der Universität.
+<sup>1</sup> Die Promotionsurkunde enthält den Titel sowie das Prädikat der Dissertation. Sie trägt überdies die Unterschriften der Dekanin oder des Dekans und der Rektorin oder des Rektors sowie das Siegel der Universität.[^3]
 
 <sup>2</sup> Die Promotionsurkunde wird in deutscher Sprache abgefasst, auf Verlangen auch in einer anderen Landessprache. Es wird eine englische Übersetzung ausgestellt.
 
@@ -360,10 +362,11 @@ Doktorierende, welche mit dem Doktorat gemäss der Promotionsordnung vom 30. Aug
 
 <sup>2</sup> Ein erneuter Wechsel zur alten Ordnung ist ausgeschlossen.
 
-###### § 46[^3] Abschluss nach alter Ordnung
+###### § 46[^4] Abschluss nach alter Ordnung
 
 Dem gemäss der Promotionsordnung vom 30. August 1994 erworbenen Titel «Dr. iur.» entspricht die englische Übersetzung «PhD».
 
 [^1]: OS 64, 313.
 [^2]: LS 415.31.
-[^3]: Eingefügt durch URB vom 1. Dezember 2009 (OS 64, 728). In Kraft seit 1. Januar 2010.
+[^3]: Fassung gemäss URB vom 11. Dezember 2017 (OS 73, 111; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^4]: Eingefügt durch URB vom 1. Dezember 2009 (OS 64, 728). In Kraft seit 1. Januar 2010.
