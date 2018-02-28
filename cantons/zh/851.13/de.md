@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/851.13-079.html"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/851.13-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -27,7 +27,8 @@ beschliesst:
 Als Asylsuchende im Sinne dieser Verordnung gelten
 
 - a. [^4] Personen mit hängigem Asylverfahren, ihre Ehegatten, ihre eingetragenen Partnerinnen oder Partner und ihre minderjährigen Kinder,
-- b. Schutzbedürftige ohne Aufenthaltsbewilligung.
+- b. Schutzbedürftige ohne Aufenthaltsbewilligung,
+- c. [^5] vorläufig Aufgenommene.
 
 ###### § 2 Leistungen an Asylsuchende
 
@@ -41,7 +42,7 @@ Als Asylsuchende im Sinne dieser Verordnung gelten
 
 ###### § 3 Bemessung der Unterstützung
 
-<sup>1</sup> Die Sicherheitsdirektion[^5] bestimmt die Kriterien für die Bemessung der den Asylsuchenden zu gewährenden Unterstützung auf der Grundlage der vom Bund festgelegten Beiträge.
+<sup>1</sup> Die Sicherheitsdirektion[^6] bestimmt die Kriterien für die Bemessung der den Asylsuchenden zu gewährenden Unterstützung auf der Grundlage der vom Bund festgelegten Beiträge.
 
 <sup>2</sup> Sie berücksichtigt dabei
 
@@ -56,7 +57,7 @@ Das kantonale Sozialamt vollzieht die dem Kanton in der Betreuung, Unterbringung
 
 ###### § 5 Aufsicht
 
-Die Sicherheitsdirektion[^5] ist für die Aufsicht über die Betreuung, Unterbringung und Unterstützung von Asylsuchenden zuständig.
+Die Sicherheitsdirektion[^6] ist für die Aufsicht über die Betreuung, Unterbringung und Unterstützung von Asylsuchenden zuständig.
 
 # II. Aufgaben von Kanton und Gemeinden
 
@@ -72,9 +73,11 @@ Die Sicherheitsdirektion[^5] ist für die Aufsicht über die Betreuung, Unterbri
 
 <sup>2</sup> Nach der Zuweisung haben Asylsuchende ihren Aufenthalt in der Gemeinde, der sie zugewiesen sind.
 
-<sup>3</sup> Der Zuweisungsentscheid kann von den Asylsuchenden nur mit der Begründung angefochten werden, er verletze den Grundsatz der Einheit der Familie.
+<sup>3</sup> Vorläufig Aufgenommene, die ganz oder teilweise sozialhilfeabhängig sind, gelten als der Gemeinde zugewiesen, in der sie im Zeitpunkt der Gesuchstellung um Leistungen nach § 2 wohnen.[^5]
 
-###### § 8[^6] Aufnahmequote
+<sup>4</sup> Der Zuweisungsentscheid kann von den Asylsuchenden nur mit der Begründung angefochten werden, er verletze den Grundsatz der Einheit der Familie.
+
+###### § 8[^7] Aufnahmequote
 
 Für ganz oder teilweise sozialhilfeabhängige Asylsuchende legt die Sicherheitsdirektion eine Aufnahmequote für die Gemeinden in Prozenten ihrer Bevölkerungszahl fest.
 
@@ -88,9 +91,15 @@ Kommt eine Gemeinde ihren Pflichten nicht nach, so ordnet das kantonale Sozialam
 
 <sup>2</sup> Der Regierungsrat legt die Beiträge auf der Grundlage der Leistungen des Bundes fest.
 
-###### § 11 Gesundheitsversorgung
+<sup>3</sup> Die Beiträge für vorläufig Aufgenommene werden während längstens sieben Jahren ab der Einreise in die Schweiz vergütet.[^5]
 
-Der Kanton sorgt für die Kranken- und Unfallversicherung der ganz oder teilweise sozialhilfeabhängigen Asylsuchenden. Er kann die Wahl des Versicherers und der Leistungserbringer gemäss Art. 26 Abs. 4 der Asylverordnung 2[^7] einschränken.
+###### § 11[^8] Gesundheitsversorgung
+
+<sup>1</sup> Der Kanton sorgt für die Gesundheitsversorgung, insbesondere die Kranken- und Unfallversicherung der ganz oder teilweise sozialhilfeabhängigen Personen gemäss § 1 lit. a und b.
+
+<sup>2</sup> Die Gemeinden sorgen für die Gesundheitsversorgung, insbesondere die Kranken- und Unfallversicherung der ganz oder teilweise sozialhilfeabhängigen vorläufig Aufgenommenen.
+
+<sup>3</sup> Der Kanton und die Gemeinden können die Wahl der Versicherer und der Leistungserbringer gemäss Art. 82 a des Asylgesetzes vom 26. Juni 1998[^9] einschränken.
 
 ###### § 12 Asylsuchende mit besonderen Bedürfnissen
 
@@ -100,7 +109,7 @@ Der Kanton sorgt für die Kranken- und Unfallversicherung der ganz oder teilweis
 
 ###### § 13 Unbegleitete minderjährige Asylsuchende
 
-<sup>1</sup> Das Amt für Jugend und Berufsberatung erfüllt die Aufgaben nach Art. 7 Abs. 2 der Asylverordnung 1[^8]. Entscheide in der Kompetenz der Kindes- und Erwachsenenschutzbehörde[^9] sind vorbehalten.
+<sup>1</sup> Das Amt für Jugend und Berufsberatung erfüllt die Aufgaben nach Art. 7 Abs. 2 der Asylverordnung 1[^10]. Entscheide in der Kompetenz der Kindes- und Erwachsenenschutzbehörde[^11] sind vorbehalten.
 
 <sup>2</sup> Zur Finanzierung der Aufgaben gemäss Abs. 1 erhebt das Amt für Jugend und Berufsberatung von den Gemeinden einen nach der Bevölkerungszahl abgestuften Beitrag.
 
@@ -175,12 +184,21 @@ Diese Verordnung tritt auf den 1. Juli 2005 in Kraft.
 
 Das Kantonale Sozialamt und die Gemeinden können die Leistungen an die vorläufig Aufgenommenen bis spätestens 30. April 2012 weiterhin nach dieser Verordnung bemessen.
 
+# Übergangsbestimmungen zur Änderung vom 25. Oktober 2017
+
+(OS 73, 10)
+
+- I. Die Gemeinden können die Unterstützungsleistungen zugunsten der vorläufig Aufgenommenen noch längstens bis 30. Juni 2018 nach § 17 der Verordnung zum Sozialhilfegesetz vom 21. Oktober 1981 bemessen.
+- II. Die Leistungen des Kantons an die Gemeinden für Unterstützungsleistungen zugunsten von vorläufig Aufgenommenen richten sich bis zum 30. Juni 2018 nach §§ 44 und 45 des Sozialhilfegesetzes vom 14. Juni 1981.
+
 [^1]: OS 60, 168.
 [^2]: LS 851.1.
 [^3]: Fassung gemäss RRB vom 26. Oktober 2011 (OS 66, 926; ABl 2011, 3171). In Kraft seit 1. Januar 2012.
 [^4]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 500; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^5]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^6]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
-[^7]: SR 142.312.
-[^8]: SR 142.311.
-[^9]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 620; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^5]: Eingefügt durch RRB vom 25. Oktober 2017 (OS 73, 10; ABl 2017-11-03). In Kraft seit 1. März 2018.
+[^6]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^7]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
+[^8]: Fassung gemäss RRB vom 25. Oktober 2017 (OS 73, 10; ABl 2017-11-03). In Kraft seit 1. März 2018.
+[^9]: SR 142.31.
+[^10]: SR 142.311.
+[^11]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 620; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
