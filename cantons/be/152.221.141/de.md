@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/127123/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/127128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Polizei- und Militärdirektion
 (Organisationsverordnung POM; OrV POM)
-vom 18.10.1995 (Stand 01.11.2016)
+vom 18.10.1995 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 30 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -260,7 +260,7 @@ f
 veranlagt eidgenössische und kantonale Abgaben für Strassenfahrzeuge
 und Schiffe und wirkt beim Bezug mit.
 2
-Das Amt besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich.
+Es besorgt das Finanz-, Rechnungs- und Personalwesen, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich. *
 
 152.221.141
 
@@ -280,7 +280,7 @@ ist für Planung, Konzipierung, Führung und Betrieb von Vollzugsanstalten
 und Jugendheimen verantwortlich,
 d * besorgt die Vollzugsadministration und führt ein Vollzugsregister.
 2
-Das Amt besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich.
+Es besorgt das Finanz-, Rechnungs- und Personalwesen, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich. *
 Art. 11
 Amt für Migration und Personenstand (MIP) *
 1
@@ -301,12 +301,7 @@ g * ist Passstelle des Kantons und führt die Ausweiszentren;
 h* …
 i * vollzieht die strafrechtliche Landesverweisung.
 2
-Das Amt besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich.
-
-7
-
-152.221.141
-
+Es besorgt das Finanz-, Rechnungs- und Personalwesen, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich. *
 Art. 12
 Amt für Bevölkerungsschutz, Sport und Militär (BSM) *
 1
@@ -314,14 +309,23 @@ Das Amt für Bevölkerungsschutz, Sport und Militär *
 a
 
 vollzieht und überwacht alle dem Kanton personell und materiell zugewiesenen Aufgaben im Militärbereich;
-b * ist kantonale Fachstelle für Zivilschutz und Kulturgüterschutz;
-c * vollzieht die Aufgaben der Polizei- und Militärdirektion im Zusammenhang
+
+7
+
+152.221.141
+
+b*
+c*
+
+ist kantonale Fachstelle für Zivilschutz und Kulturgüterschutz;
+vollzieht die Aufgaben der Polizei- und Militärdirektion im Zusammenhang
 mit Katastrophen und Notlagen, soweit sie nicht einer anderen Organisationseinheit zugewiesen sind;
 d * leitet die Ausbildung der zivilen Führungsorgane auf Stufe Kanton und
 stellt die Schulung der koordinierten Einsätze sicher;
 e * unterstützt die zivilen Führungsorgane bei der Bewältigung von Katastrophen und Notlagen;
 f* …
-g * erfasst und veranlagt die dem Kanton zugewiesenen ersatzpflichtigen Angehörigen der Armee und besorgt das Inkasso;
+g * erfasst und veranlagt die dem Kanton zugewiesenen ersatzpflichtigen
+Angehörigen der Armee und besorgt das Inkasso;
 h * verwaltet und bewirtschaftet die bernischen Militäranlagen;
 i * nimmt unter Vorbehalt der Zuständigkeit anderer Direktionen die Aufgaben im Bereich der wirtschaftlichen Landesversorgung wahr;
 k * nimmt die Belange des Sports wahr, unter Vorbehalt der Zuständigkeiten
@@ -329,7 +333,7 @@ der Erziehungsdirektion;
 l * führt die Geschäftsstelle des kantonalen Führungsorgans (KFO), des
 Care-Teams Kanton Bern und der kantonalen Zentralstelle für wirtschaftliche Landesversorgung (KZWL).
 2
-Das Amt besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich.
+Es besorgt das Finanz-, Rechnungs- und Personalwesen, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich. *
 Art. 13 *
 
 …
@@ -641,6 +645,10 @@ Beschluss
 14.09.2016
 14.09.2016
 14.09.2016
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 
 10
 Inkrafttreten
@@ -664,6 +672,10 @@ Inkrafttreten
 01.11.2016
 01.11.2016
 01.11.2016
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 Art. 7 Abs. 1, r
@@ -686,6 +698,10 @@ Anhang 1
 Art. 10 Abs. 1, a
 Art. 10 Abs. 1, b
 Art. 11 Abs. 1, i
+Art. 9 Abs. 2
+Art. 10 Abs. 2
+Art. 11 Abs. 2
+Art. 12 Abs. 2
 
 Änderung
 eingefügt
@@ -708,6 +724,10 @@ Inhalt geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 08-122
@@ -730,6 +750,10 @@ BAG-Fundstelle
 16-060
 16-060
 16-060
+18-012
+18-012
+18-012
+18-012
 
 11
 
@@ -768,17 +792,17 @@ Art. 8 Abs. 1, l
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, d
 Art. 9 Abs. 1, e
+Art. 9 Abs. 2
 Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1, a
 Art. 10 Abs. 1, b
 Art. 10 Abs. 1, d
+Art. 10 Abs. 2
 Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 1, a
 Art. 11 Abs. 1, d
-Art. 11 Abs. 1, e
-Art. 11 Abs. 1, f
 
 Beschluss
 18.10.1995
@@ -812,17 +836,17 @@ Beschluss
 09.02.2011
 14.05.2008
 20.10.2004
+24.01.2018
 08.06.2016
 08.06.2016
 14.09.2016
 14.09.2016
 01.12.1999
+24.01.2018
 14.05.2008
 20.12.2000
 09.02.2011
 12.05.1999
-14.05.2008
-14.05.2008
 
 Inkrafttreten
 01.01.1996
@@ -856,17 +880,17 @@ Inkrafttreten
 01.05.2011
 01.08.2008
 01.01.2005
+01.03.2018
 01.08.2016
 01.08.2016
 01.11.2016
 01.11.2016
 01.04.2000
+01.03.2018
 01.08.2008
 01.01.2001
 01.05.2011
 01.01.2000
-01.08.2008
-01.08.2008
 
 Änderung
 Erstfassung
@@ -900,17 +924,17 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
 geändert
 Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 95-88
@@ -944,23 +968,26 @@ BAG-Fundstelle
 11-20
 08-60
 04-86
+18-012
 16-042
 16-042
 16-060
 16-060
 00-8
+18-012
 08-60
 01-9
 11-20
 99-48
-08-60
-08-60
 
 152.221.141
 Element
+Art. 11 Abs. 1, e
+Art. 11 Abs. 1, f
 Art. 11 Abs. 1, g
 Art. 11 Abs. 1, h
 Art. 11 Abs. 1, i
+Art. 11 Abs. 2
 Art. 12
 Art. 12 Abs. 1
 Art. 12 Abs. 1, b
@@ -973,6 +1000,7 @@ Art. 12 Abs. 1, h
 Art. 12 Abs. 1, i
 Art. 12 Abs. 1, k
 Art. 12 Abs. 1, l
+Art. 12 Abs. 2
 Art. 13
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, d
@@ -983,7 +1011,10 @@ Anhang 1
 Beschluss
 14.05.2008
 14.05.2008
+14.05.2008
+14.05.2008
 14.09.2016
+24.01.2018
 17.09.2003
 17.09.2003
 19.01.2000
@@ -996,6 +1027,7 @@ Beschluss
 27.10.2004
 14.05.2008
 22.10.2014
+24.01.2018
 19.01.2000
 25.04.2001
 19.01.2000
@@ -1005,7 +1037,10 @@ Beschluss
 Inkrafttreten
 01.08.2008
 01.08.2008
+01.08.2008
+01.08.2008
 01.11.2016
+01.03.2018
 01.01.2004
 01.01.2004
 01.01.2001
@@ -1018,6 +1053,7 @@ Inkrafttreten
 01.01.2005
 01.08.2008
 01.01.2015
+01.03.2018
 01.01.2001
 01.05.2001
 01.01.2001
@@ -1025,9 +1061,12 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 eingefügt
+geändert
 Titel geändert
 geändert
 geändert
@@ -1040,6 +1079,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1049,7 +1089,10 @@ Inhalt geändert
 BAG-Fundstelle
 08-60
 08-60
+08-60
+08-60
 16-060
+18-012
 03-88
 03-88
 00-15
@@ -1062,6 +1105,7 @@ BAG-Fundstelle
 04-91
 08-60
 14-97
+18-012
 00-15
 01-32
 00-15
