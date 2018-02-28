@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.111"
 title: "Ausführungsbestimmungen über die Förderung der Tierzucht, der arbeitsteiligen Jungviehaufzucht und des Viehabsatzes"
 lang: "de"
-version: "2010-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/921.111/versions/724/show_as_json"
+version: "2018-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.111/versions/1276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13288"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Förderung der Tierzucht, der arbeitsteiligen Jungviehaufzucht und des Viehabsatzes
 
-vom 04.03.2008 (Stand 01.05.2010)
+vom 04.03.2008 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -57,7 +57,7 @@ beschliesst:
 
 ###### Art. 5 b. Beitrag
 
-<sup>1</sup> Der Beitrag je Aufzuchtrind beträgt Fr. 300.–.
+<sup>1</sup> Der Beitrag je Aufzuchtrind beträgt Fr. 250.–. \*
 
 <sup>2</sup> Aufzuchtrinder von Betrieben, die innerhalb der letzten drei Jahre Beiträge nach Art. 4 dieser Ausführungsbestimmungen bezogen haben, sind nicht beitragsberechtigt.
 
@@ -85,6 +85,8 @@ beschliesst:
 
 <sup>1</sup> Für die Anrechenbarkeit der Haltedauer gemäss Art. 4 Abs. 1 Bst. a und c dieser Ausführungsbestimmungen kann im Jahr 2008 für die Beitragsberechtigung die Zeitspanne vor dem Inkrafttreten dieser Ausführungsbestimmungen berücksichtigt werden.
 
+<sup>2</sup> Beitragsgesuche für die arbeitsteilige Jungviehaufzucht gemäss Art. 4 dieser Ausführungsbestimmungen, die vor dem Inkrafttreten des Nachtrags vom 16. Januar 2018 eingereicht wurden, werden nach bisherigem Recht beurteilt. \*
+
 ###### Art. 10 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Die Ausführungsbestimmungen über die Förderung der Tierzucht und des Viehabsatzes vom 13. Februar 2001[^2] werden aufgehoben.
@@ -99,7 +101,8 @@ Ursprüngliche Fundstelle: OGS 2008, 24
 
 geändert durch
 
-- Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 26)
+- Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 26),
+- Nachtrag vom 16. Januar 2018, in Kraft seit 1. März 2018 (OGS 2018, 1)
 
 OGS 2008, 24
 
@@ -109,6 +112,8 @@ OGS 2008, 24
 |---|---|---|---|---|
 | 04.03.2008 | 01.03.2008 | Erlass | Erstfassung | OGS 2008, 24 |
 | 27.04.2010 | 01.05.2010 | Art. 4 Abs. 2 | geändert | OGS 2010, 26 |
+| 16.01.2018 | 01.03.2018 | Art. 5 Abs. 1 | geändert | OGS 2018, 1 |
+| 16.01.2018 | 01.03.2018 | Art. 9 Abs. 2 | eingefügt | OGS 2018, 1 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -116,6 +121,8 @@ OGS 2008, 24
 |---|---|---|---|---|
 | Erlass | 04.03.2008 | 01.03.2008 | Erstfassung | OGS 2008, 24 |
 | Art. 4 Abs. 2 | 27.04.2010 | 01.05.2010 | geändert | OGS 2010, 26 |
+| Art. 5 Abs. 1 | 16.01.2018 | 01.03.2018 | geändert | OGS 2018, 1 |
+| Art. 9 Abs. 2 | 16.01.2018 | 01.03.2018 | eingefügt | OGS 2018, 1 |
 
 [^1]: GDB 921.1
 [^2]: OGS 2001, 15, OGS 2005, 7, OGS 2007, 26
