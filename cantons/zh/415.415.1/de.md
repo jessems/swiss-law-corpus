@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.1"
 title: "Rahmenverordnung über den Bachelor- und Masterstudiengang sowie die Nebenfachstudienprogramme an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2014-03-01"
-source: "https://zh.odat.ch/cc/415.415.1-084.html"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/415.415.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23345"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -101,7 +101,7 @@ Es wird unterschieden zwischen:
 - a. Pflichtmodulen, die für alle Studierenden eines Studiengangs obligatorisch sind,
 - b. Wahlpflichtmodulen, die aus einer vorgegebenen Liste (Wahlpflichtpool) eines Fachbereichs auszuwählen sind,
 - c. Wahlpflichtmodulen, die aus einer vorgegebenen Liste (Wahlpflichtpool) von schriftlichen Arbeiten (Fallbearbeitungen, Bachelor- oder Masterarbeiten) auszuwählen sind,
-- d. Wahlmodulen, die aus dem gesamten Angebot der Universität Zürich frei wählbar sind.
+- d. [^4] Wahlmodulen, die gemäss Studienordnung aus einem umschriebenen Bereich frei wählbar sind.
 
 ###### § 10 An- und Abmeldung
 
@@ -140,7 +140,7 @@ Der Bachelorstudiengang vermittelt den Studierenden Grundlagenwissen und die Fä
 
 <sup>4</sup> Im Rahmen des Bachelorstudiengangs ist eine mindestens mit der Note 4,0 bewertete Bachelorarbeit zu verfassen.
 
-###### § 14[^4]
+###### § 14[^5]
 
 ###### § 15 Übergang von der Assessment- in die Aufbaustufe
 
@@ -177,7 +177,7 @@ Der Masterstudiengang vermittelt den Studierenden vertiefte rechtswissenschaftli
 
 <sup>5</sup> Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der Schweizerischen Universitätskonferenz.
 
-###### § 20[^5] Übergang von der Bachelor- in die Masterstufe
+###### § 20[^6] Übergang von der Bachelor- in die Masterstufe
 
 Studierende des Bachelor of Law der Rechtswissenschaftlichen Fakultät der Universität Zürich haben die Möglichkeit, Mastermodule im Umfang von maximal 60 ECTS Credits zu buchen, wenn ihnen für den Bachelorabschluss nicht mehr als 18 ECTS Credits fehlen.
 
@@ -258,7 +258,7 @@ Kandidatinnen und Kandidaten mit Behinderungen oder chronischen Krankheiten kön
 | 2,5 und 2 | schlecht |
 | 1,5 und 1 | sehr schlecht |
 
-###### § 31[^5] Wiederholung von Leistungsnachweisen der Assessmentstufe
+###### § 31[^6] Wiederholung von Leistungsnachweisen der Assessmentstufe
 
 <sup>1</sup> Nicht erfolgreich erbrachte Leistungsnachweise der Assessmentstufe können, unter Vorbehalt von Abs. 2, einmal wiederholt werden.
 
@@ -385,13 +385,13 @@ Zu jeder Diplomurkunde wird ein Diploma Supplement in deutscher Sprache mit engl
 
 <sup>3</sup> Die Leistungsbewertung wird auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>4</sup> Entscheide des Fakultätsvorstands und der Beschluss der Fakultätsversammlung über die endgültige Abweisung unterliegen dem Rekurs an die Rekurskommission der Zürcher Hochschulen gemäss § 46 des Universitätsgesetzes[^6] und §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^7].
+<sup>4</sup> Entscheide des Fakultätsvorstands und der Beschluss der Fakultätsversammlung über die endgültige Abweisung unterliegen dem Rekurs an die Rekurskommission der Zürcher Hochschulen gemäss § 46 des Universitätsgesetzes[^7] und §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^8].
 
 # J. Schlussbestimmungen
 
 ###### § 47 Übergangsbestimmungen
 
-<sup>1</sup> Für Studierende, welche den Bachelorstudiengang, den Masterstudiengang oder Recht als Nebenfach an der Rechtswissenschaftlichen Fakultät der Universität Zürich vor dem Inkrafttreten dieser Rahmenverordnung begonnen, aber nicht abgeschlossen haben und nicht endgültig abgewiesen wurden, gelten folgende Übergangsbestimmungen:[^5]
+<sup>1</sup> Für Studierende, welche den Bachelorstudiengang, den Masterstudiengang oder Recht als Nebenfach an der Rechtswissenschaftlichen Fakultät der Universität Zürich vor dem Inkrafttreten dieser Rahmenverordnung begonnen, aber nicht abgeschlossen haben und nicht endgültig abgewiesen wurden, gelten folgende Übergangsbestimmungen:[^6]
 
 - 1. Mit Beginn des Herbstsemesters 2013 erfolgt ein Wechsel in den entsprechenden Studiengang bzw. das entsprechende Studienprogramm nach neuer Ordnung. Der Wechsel steht unter dem Vorbehalt, dass keine endgültige Abweisung aufgrund bis und mit Frühjahrssemester 2013 nicht bestandener Leistungsnachweise erfolgt.
 - 2. Ab Herbstsemester 2013 werden keine Wiederholungen von Leistungsnachweisen nach alter Ordnung durchgeführt.
@@ -406,7 +406,8 @@ Zu jeder Diplomurkunde wird ein Diploma Supplement in deutscher Sprache mit engl
 [^1]: OS 67, 515; Begründung siehe ABl 2012-09-07.
 [^2]: Inkrafttreten: 1. August 2013.
 [^3]: LS 415.31.
-[^4]: Aufgehoben durch URB vom 2. Dezember 2013 (OS 69, 63; ABl 2013-12-27). In Kraft seit 1. März 2014.
-[^5]: Fassung gemäss URB vom 2. Dezember 2013 (OS 69, 63; ABl 2013-12-27). In Kraft seit 1. März 2014.
-[^6]: LS 415.11.
-[^7]: LS 175.2.
+[^4]: Fassung gemäss URB vom 11. Dezember 2017 (OS 73, 112; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^5]: Aufgehoben durch URB vom 2. Dezember 2013 (OS 69, 63; ABl 2013-12-27). In Kraft seit 1. März 2014.
+[^6]: Fassung gemäss URB vom 2. Dezember 2013 (OS 69, 63; ABl 2013-12-27). In Kraft seit 1. März 2014.
+[^7]: LS 415.11.
+[^8]: LS 175.2.
