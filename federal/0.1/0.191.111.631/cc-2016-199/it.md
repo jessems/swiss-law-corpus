@@ -4,14 +4,14 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accordo del 3 dicembre 2015 fra il Consiglio federale svizzero e il Governo della Repubblica d'Austria sulla collaborazione in affari consolari (con all.)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20170101-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.191.111.631
 
-Traduzione1
+Traduzione
 
 Accordo
 fra il Consiglio federale svizzero e
@@ -20,7 +20,7 @@ sulla collaborazione in affari consolari
 Concluso il 3 dicembre 2015
 Entrato in vigore mediante scambio di note il 1° aprile 2016
 
-(Stato 1° gennaio 2017)
+(Stato 1° marzo 2018)
 
 Il Consiglio federale svizzero,
 rappresentato dal Capo del Dipartimento federale degli affari esteri,
@@ -28,13 +28,13 @@ e
 il Governo della Repubblica d’Austria,
 rappresentato dal Ministro federale per l’Europa, l’integrazione e gli affari esteri,
 qui di seguito le «Parti contraenti»,
-in applicazione dell’articolo 8 della Convenzione di Vienna del 24 aprile 19632 sulle
+in applicazione dell’articolo 8 della Convenzione di Vienna del 24 aprile 19631 sulle
 relazioni consolari («Convenzione di Vienna»), secondo cui le rappresentanze
 consolari possono esercitare funzioni consolari anche per conto d’uno Stato terzo;
 animati dal desiderio di fornire ai cittadini prestazioni consolari efficienti e conformi
 alle esigenze dei destinatari;
 risoluti ad attualizzare e approfondire la cooperazione consolare concordata nel
-quadro dell’Accordo bilaterale del 3 settembre 19793 sulla collaborazione in materia
+quadro dell’Accordo bilaterale del 3 settembre 19792 sulla collaborazione in materia
 consolare,
 hanno convenuto quanto segue:
 
@@ -49,13 +49,12 @@ Accordo e delle disposizioni di cui all’appendice I, prestazioni consolari neg
 di residenzai in cui una delle due Parti contraenti non dispone di una rappresentanza.
 Tali prestazioni di servizio possono essere fornite anche negli Stati di residenza in
 cui ambedue le Parti contraenti dispongono di rappresentanze con prestazioni consolari e tuttavia una prestazione di servizio da parte dell’altra Parte contraente può
-
+essere ritenuta utile. In ogni caso è però garantito l’accesso dei cittadini alla propria
+rappresentanza.
 RU 2016 1059
 1
-Dal testo originale tedesco.
-2
 RS 0.191.02
-3
+2
 [RU 1980 593]
 
 1
@@ -64,8 +63,6 @@ RS 0.191.02
 
 Relazioni diplomatiche e consolari. Missioni speciali
 
-essere ritenuta utile. In ogni caso è però garantito l’accesso dei cittadini alla propria
-rappresentanza.
 2. L’elenco degli Stati di residenza nei quali sono fornite tali prestazioni (appendice
 II) viene definito di comune accordo.
 Art. 2
@@ -77,7 +74,7 @@ rispettiva Parte contraente, hanno la cittadinanza di una delle Parti contraenti
 cittadinanza di ambedue le Parti contraenti.
 2. Salvo opposizione da parte dello Stato di residenza, l’Accordo è valido anche per
 i cittadini del Principato del Liechtenstein se la Svizzera fornisce loro prestazioni
-consolari in base allo scambio di note del 21 e 24 ottobre 19194.
+consolari in base allo scambio di note del 21 e 24 ottobre 19193.
 Art. 3
 
 Notifica del trasferimento
@@ -109,7 +106,9 @@ Parti contraenti con una rappresentanza nello Stato di residenza e per le quali 
 disbrigo unicamente per iscritto non è sufficiente. Le rappresentanze delle Parti
 contraenti accorderanno ai cittadini dell’altra Parte contraente la protezione consolare nella stessa misura e alle stesse condizioni che ai propri cittadini. Qualora il
 presente accordo non preveda diversamente, la fornitura di prestazioni di servizio e
-4
+la cooperazione avvengono nel quadro del diritto applicabile della Parte contraente
+che assume le funzioni consolari.
+3
 
 2
 
@@ -119,8 +118,6 @@ Collaborazione in affari consolari. Acc. con l’Austria
 
 0.191.111.631
 
-la cooperazione avvengono nel quadro del diritto applicabile della Parte contraente
-che assume le funzioni consolari.
 3. Prima e durante l’erogazione di protezione consolare, si effettuano consultazioni
 con le autorità o le rappresentanze competenti dello Stato d’origine, a meno che la
 persona interessata sia in pericolo la vita.
@@ -195,7 +192,7 @@ Le rappresentanze sono autorizzate a rilasciare a favore di cittadini dell’alt
 contraente attestazioni concernenti fatti la cui esattezza è debitamente provata e se
 tali attestazioni sono destinate a essere utilizzate esclusivamente nello Stato
 d’origine. Sono fatte salve le disposizione della Convenzione europea del 7 giugno
-19685 sulla soppressione della legalizzazione di atti compilati dagli agenti diplomatici o consolari.
+19684 sulla soppressione della legalizzazione di atti compilati dagli agenti diplomatici o consolari.
 Art. 10
 
 Altre prestazioni di natura amministrativa
@@ -219,7 +216,7 @@ Trattamento delle spese amministrative straordinarie
 Le spese eccedenti il normale onere amministrativo e che sono state sostenute
 nell’interesse di uno o più cittadini dell’altra Parte contraente saranno oggetto di un
 conteggio comune tra le autorità competenti. Rimane riservato il diritto di regresso
-5
+4
 
 4
 
@@ -452,19 +449,14 @@ dei dati biometrici e le basi legali necessarie a tale cooperazione.
 
 Relazioni diplomatiche e consolari. Missioni speciali
 
-Appendice II6
+Appendice II5
 
-Elenco dei paesi ospitanti in cui è assicurato il trasferimento di
-funzioni consolari.
+Elenco dei Paesi ospitanti in cui è assicurato il trasferimento
+di funzioni consolari
 A) Preso in carica dall’Austria
 Rappresentato dall’Ambasciata Rappresentato da un CO
 
 Europa
-
-Chisinau (Moldavia)
-
-Rappresentanza
-ad hoc/Emergenza
 
 Creta (Grecia)
 Madeira (Portogallo)
@@ -477,22 +469,16 @@ America
 
 Scarborough (Tobago)
 Basseterre (St. Kitts & Nevis)
-Castries (Santa Lucia)
 
-Asia
+Rappresentanza
+ad hoc/Emergenza
 
-Male (Maldive)
+Chisinau (Moldavia)
 
 B) Preso in carica dalla Svizzera
 Rappresentato dall’Ambasciata
 
 Rappresentato da un CO
-
-Dar-es-Salaam (Tanzania)
-
-Bissau (Guinea Bissau)
-Freetown (Sierra Leone)
-Monrovia (Liberia)
 
 Europa
 Africa
@@ -501,6 +487,11 @@ Rappresentanza
 ad hoc/Emergenza
 
 Corfù (Grecia)
+Dar-es-Salaam (Tanzania)
+
+Bissau (Guinea Bissau)
+Freetown (Sierra Leone)
+Monrovia (Liberia)
 
 America
 
@@ -510,11 +501,14 @@ Maracaibo (Venezuela)
 
 Asia
 
+Doha (Qatar)
 Bali (Indonesia)
 
-Doha (Qatar)
-
 Oceania
+
+5
+
+10
 
 Apia (Samoa)
 Papeete (Tahiti)
@@ -523,9 +517,5 @@ Suva (Fiji)
 Wellington (Nuova
 Zelanda)
 
-6
-
-10
-
-Nuovo testo giusta la mod. adottata dal Comitato misto il 21 apr. 2016, in vigore il
-1° gen. 2017 (RU 2017 3659).
+Nuovo testo giusta lo scambio di note dei 28 feb./31 lug. 2018, in vigore il 1° mar. 2018
+(RU 2018 2999).
