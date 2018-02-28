@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Verordnung vom 16. Dezember 2016 über das Schlachten und die Fleischkontrolle (VSFK)"
 short: "VSFK"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-66-20170501-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-66-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.190
 
 (VSFK)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 Absätze 2 und 3, 10 Absätze 3 und 4, 31 Absätze 3 und 4,
@@ -1429,15 +1429,14 @@ d.
 
 der Betrieb über eine international anerkannte Zertifizierung verfügt; und
 
+e.
+
+der Betrieb Gewähr für die Einhaltung der lebensmittelrechtlichen Vorschriften bietet.
 SR 172.021
 
 Schlachten und Fleischkontrolle. V
 
-e.
-
 817.190
-
-der Betrieb Gewähr für die Einhaltung der lebensmittelrechtlichen Vorschriften bietet.
 
 2 Während der gesamten Dauer der Schlachtung muss mindestens eine amtliche
 
@@ -1495,6 +1494,10 @@ b.
 
 ihre Aufgaben im Krisenfall;
 
+c.
+
+die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen und Organisationen.
+
 Der Text dieser Norm kann eingesehen und bezogen werden bei der Schweizerischen
 Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 SR 946.512
@@ -1502,11 +1505,8 @@ SR 946.512
 21
 
 817.190
-c.
 
 Lebensmittel und Gebrauchsgegenstände
-
-die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen und Organisationen.
 
 2 Die Notfallpläne werden im Bedarfsfall überarbeitet, insbesondere bei organisato-
 
@@ -1576,15 +1576,13 @@ die Anlagen und Einrichtungen einwandfrei unterhalten.
 3 Art und Umfang der Überprüfung der einzelnen Schlacht- und Wildbearbeitungs-
 
 betriebe richten sich nach den Ergebnissen der Risikobewertung. Bei der Risikobewertung werden berücksichtigt:
-22
-
-Schlachten und Fleischkontrolle. V
-
-817.190
-
 a.
 
+22
+
 die Risiken aus dem Schlacht- oder Wildbearbeitungsbetrieb für die Gesundheit von Mensch und Tier;
+
+Schlachten und Fleischkontrolle. V
 
 b.
 
@@ -1593,6 +1591,8 @@ Art und Umfang der Schlachtungen;
 c.
 
 die bisherige Einhaltung des Lebensmittelrechts durch den Betrieb.
+
+817.190
 
 4. Abschnitt:
 Aufgaben der amtlichen Tierärztinnen und Tierärzte sowie der
@@ -1656,19 +1656,19 @@ c.
 kontrollieren die Schlachthygiene und ordnen die Behebung von Mängeln
 an;
 
+d.
+
+veranlassen die Verlangsamung oder den Unterbruch des Schlachtvorgangs,
+wenn eine ordnungsgemässe Durchführung der Fleischuntersuchung nicht
+
 23
 
 817.190
 
 Lebensmittel und Gebrauchsgegenstände
 
-d.
-
-veranlassen die Verlangsamung oder den Unterbruch des Schlachtvorgangs,
-wenn eine ordnungsgemässe Durchführung der Fleischuntersuchung nicht
 mehr möglich ist oder erhebliche Hygienemängel festgestellt werden und
 andere Massnahmen zur Behebung der Mängel nicht ausreichen;
-
 e.
 
 überwachen die Entsorgung der tierischen Nebenprodukte, insbesondere des
@@ -1707,9 +1707,6 @@ Fleischuntersuchung
 1 Die amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleisch-
 
 untersuchung sind befugt:
-
-24
-
 a.
 
 die gute Hygienepraxis und die Verfahren nach den HACCP-Grundsätzen in
@@ -1738,14 +1735,14 @@ f.
 
 im Auftrag der Kantonstierärztin oder des Kantonstierarztes die Fleischuntersuchung in abgelegenen Betrieben durchzuführen, die Fleisch ausschliesslich direkt an Konsumentinnen und Konsumenten abgeben.
 
-Schlachten und Fleischkontrolle. V
-
-817.190
-
 2 Bei der Fleischuntersuchung können die amtlichen Fachassistentinnen und Fach-
 
 assistenten Schlachttier- und Fleischuntersuchung den Schlussentscheid treffen,
 wenn keine Beanstandungen erfolgen, oder bei den nachstehenden Feststellungen:
+24
+
+Schlachten und Fleischkontrolle. V
+
 a.
 
 örtlich begrenzte Geschwülste, Zysten und Abszesse;
@@ -1753,6 +1750,8 @@ a.
 b.
 
 bindegewebige Verwachsungen ohne Eiterung und ohne Ergüsse;
+
+817.190
 
 c.
 
@@ -1814,17 +1813,17 @@ wird, dass Fleisch:
 3. keine Höchstwerte für Verunreinigungen aus dem Schlachtbetrieb überschreitet,
 4. keine physikalischen Gefahrenquellen wie Fremdkörper enthält.
 
-25
-
-817.190
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Die Kontrollbefunde sind aufzuzeichnen und zu bewerten. Bei der Kontrolle der
 
 Hygiene sind die Ergebnisse der Selbstkontrolle und dokumentierte Systeme wie
 Zertifizierungen zu berücksichtigen.
+
+25
+
+817.190
 Art. 56
+
+Lebensmittel und Gebrauchsgegenstände
 
 Weitere Aufgaben
 
@@ -1887,15 +1886,10 @@ Meldungen an die kantonale Behörde
 1 Die amtliche Tierärztin oder der amtliche Tierarzt erstattet der Kantonstierärztin
 
 oder dem Kantonstierarzt Meldung, wenn:
+
 25
 
 26
-
-SR 916.404.1
-
-Schlachten und Fleischkontrolle. V
-
-817.190
 
 a.
 
@@ -1904,6 +1898,12 @@ Höchstkonzentrationen von Arzneimitteln überschritten sind;
 b.
 
 Hinweise auf eine Verabreichung von verbotenen Stoffen vorliegen;
+
+SR 916.404.1
+
+Schlachten und Fleischkontrolle. V
+
+817.190
 
 c.
 
@@ -1972,6 +1972,9 @@ Gebühren für die Schlachttier- und Fleischuntersuchung
 1 Die Kantone setzen die Gebühren für die Schlachttier- und Fleischuntersuchung
 
 fest. Diese richten sich nach dem Aufwand für die Untersuchung.
+2 Für die Untersuchung in den Schlacht- oder Wildbearbeitungsbetrieben beträgt die
+
+Gebühr je Schlachttier:
 
 26
 
@@ -1983,9 +1986,6 @@ SR 916.408
 
 Lebensmittel und Gebrauchsgegenstände
 
-2 Für die Untersuchung in den Schlacht- oder Wildbearbeitungsbetrieben beträgt die
-
-Gebühr je Schlachttier:
 Franken
 mindestens
 
@@ -2101,13 +2101,13 @@ kontrolle wird aufgehoben.
 2 Der nachstehende Erlass wird wie folgt geändert:
 
 …28
-Art. 63
+Art. 6329
 
 Übergangsbestimmung
 
 Personen, die bei Inkrafttreten dieser Verordnung die Ausbildung zur Jägerin oder
-zum Jäger beendet haben oder diese bis zum 30. April 2018 beenden, gelten bis zum
-30. April 2021 als fachkundige Personen nach Artikel 21.
+zum Jäger beendet haben oder diese bis zum 30. April 2018 beenden, gelten als
+fachkundige Personen nach Artikel 21.
 Art. 64
 
 Inkrafttreten
@@ -2117,11 +2117,14 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 27
 
 28
+29
 
 [AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169,
 2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691
 Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3]
 Die Änd. kann unter AS 2017 411 konsultiert werden.
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 719).
 
 29
 
