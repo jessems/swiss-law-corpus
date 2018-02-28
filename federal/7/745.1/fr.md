@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20180101-fr-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20180301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transport de voyageurs
 745.1
 
 (LTV)
-du 20 mars 20091 (Etat le 1er janvier 2018)
+du 20 mars 20091 (Etat le 1er mars 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87, 92, 95, al. 1, et 122 de la Constitution2,
@@ -145,8 +145,7 @@ tions à câbles, pour une durée maximale de 40 ans.6 Elle peut être transfér
 
 2
 
-Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de
-stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
+Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
 FF 2016 4519).
 
 Transport de voyageurs. L
@@ -402,9 +401,9 @@ des véhicules et de l’infrastructure, étant entendu que les titres de transp
 tarif normal doivent être valables pour toutes les catégories d’un moyen de
 transport, indépendamment du créneau horaire.
 
-5 Les tarifs doivent être appliqués à tous de manière identique. Ils doivent être
+5 Les tarifs doivent être appliqués à tous de manière identique. Ils doivent être pu-
 
-publiés.
+bliés.
 6 Les entreprises peuvent conclure des accords particuliers prévoyant des réductions
 
 de prix ou d’autres avantages.
@@ -585,8 +584,7 @@ restitution.
 
 a.
 
-le manque à gagner qu’occasionnent les voyageurs sans titre de transport
-valable;
+le manque à gagner qu’occasionnent les voyageurs sans titre de transport valable;
 
 b.
 
@@ -824,8 +822,7 @@ Modalités du transport
 
 1 Si un obstacle empêche le transport du bagage, l’entreprise prend les mesures
 
-nécessaires pour préserver les intérêts de l’expéditeur. Dans le doute, elle lui
-demande des instructions.
+nécessaires pour préserver les intérêts de l’expéditeur. Dans le doute, elle lui demande des instructions.
 2 Si l’expéditeur ne retire pas le bagage dans les délais, l’entreprise lui demande des
 
 instructions. Dans les cas urgents, elle peut prendre de son propre chef les mesures
@@ -966,15 +963,10 @@ de la ligne exploitée sur leur territoire.
 l’indemnité.
 Art. 30a22
 
-Plafond de dépenses
+Crédit d’engagement
 
-1 Pour indemniser les coûts non couverts des prestations de transport commandées,
-
-l’Assemblée fédérale décide tous les quatre ans d’un plafond de dépenses et de son
-échelonnement dans le temps.
-2 Le plafond de dépenses est pris en compte lors des délibérations annuelles sur le
-
-budget de la Confédération.
+L’Assemblée fédérale vote tous les quatre ans un crédit d’engagement destiné à
+indemniser les coûts non couverts des prestations de transport commandées.
 Art. 3123
 
 Aides financières
@@ -982,17 +974,21 @@ Aides financières
 1 Lorsqu’une entreprise procède à des investissements dans le secteur des transports,
 
 la Confédération peut accorder un cautionnement en faveur des créanciers pour
+autant que cette opération serve les intérêts des commanditaires. L’OFT règle la
+forme et les conditions du cautionnement.
 
 21
 
 22
+
 23
 
 Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
 des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
 FF 2011 857).
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I de la LF du
+16 juin 2017, en vigueur depuis le 1er mars 2018 (RO 2018 869; FF 2016 8553).
 Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
 des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
 FF 2011 857).
@@ -1003,8 +999,6 @@ FF 2011 857).
 
 Transport de voyageurs
 
-autant que cette opération serve les intérêts des commanditaires. L’OFT règle la
-forme et les conditions du cautionnement.
 2 La Confédération peut, dans des cas particuliers, notamment pour promouvoir des
 
 solutions innovantes, accorder des contributions pour l’acquisition de véhicules et
@@ -1035,8 +1029,7 @@ une desserte de base appropriée;
 
 b.
 
-les enjeux en matière de politique régionale, en particulier les besoins du
-développement économique de régions périphériques et de montagne;
+les enjeux en matière de politique régionale, en particulier les besoins du développement économique de régions périphériques et de montagne;
 
 c.
 
@@ -1075,6 +1068,7 @@ un droit subjectif à l’indemnité envers chaque commanditaire.
 
 ciation ou de l’exécution d’une convention de prestations, l’OFT fixe les prestations
 de transport et l’indemnité, compte tenu des principes figurant à l’al. 3.
+
 24
 
 14
@@ -1277,11 +1271,9 @@ de la procédure;
 
 b.
 
-ils adjugent une prestation de transport uniquement à une entreprise qui
-garantit le respect des dispositions relatives à la sécurité du travail et des
-conditions de travail des employés; ils fixent les dispositions déterminantes
-dans les documents de mise au concours et prennent en considération les
-contrats existants;
+ils adjugent une prestation de transport uniquement à une entreprise qui garantit le respect des dispositions relatives à la sécurité du travail et des conditions de travail des employés; ils fixent les dispositions déterminantes dans
+les documents de mise au concours et prennent en considération les contrats
+existants;
 
 c.
 
@@ -1610,8 +1602,7 @@ RS 220
 Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 17 mars 2017 sur le programme
 de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
 FF 2016 4519).
-Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de
-stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
+Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
 FF 2016 4519).
 
 21
@@ -1991,8 +1982,7 @@ gence, fait usage d’un véhicule sans détenir de titre de transport valable o
 
 a.
 
-pénètre dans un véhicule, en descend ou en ouvre une porte, alors que le
-véhicule est en marche;
+pénètre dans un véhicule, en descend ou en ouvre une porte, alors que le véhicule est en marche;
 
 b.
 
@@ -2191,15 +2181,10 @@ annexe ch. 2]
 29
 
 745.1
-Art. 6668
 
 Transport de voyageurs
 
-Disposition transitoire relative à la modification du 16 mars 2012
-
-Le Conseil fédéral soumet à l’assemblée fédérale le premier plafond des dépenses
-selon l’art. 30a dans les six mois qui suivent l’adoption du message sur le prochain
-programme de la législature.
+Art. 6668
 Art. 6769
 
 Disposition transitoire relative à la modification du 17 mars 2017
@@ -2211,13 +2196,15 @@ Date de l’entrée en vigueur: 1er janvier 2010
 Art. 29, al. 1, let. d: 1er janvier 201270
 
 68
+
 69
 70
 
 30
 
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+de fer 2 (RO 2012 5619; FF 2011 857). Abrogé par le ch. I de la LF du 16 juin 2017, avec
+effet au 1er mars 2018 (RO 2018 869; FF 2016 8553).
 Introduit par le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation
 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 ACF du 4 nov. 2009 (RO 2009 5597).
