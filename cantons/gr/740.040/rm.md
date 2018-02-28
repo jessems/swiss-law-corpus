@@ -3,347 +3,160 @@ jurisdiction: "GR"
 number: "740.040"
 title: "Verordnung über die Wildschadenverhütung und Wildschadenvergütung in der Landwirtschaft"
 lang: "rm"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/42714/rm"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/263372/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8031"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-740.040
+Ordinaziun per prevegnir ed indemnisar donns da selvaschina en l'agricultura
 
-Ordinaziun per prevegnir ed indemnisar donns da
-selvaschina en l'agricultura
-dals 08-12-1998 (versiun dals 01-04-2014)
+dals 08-12-1998 (versiun dals 01-03-2018)
 
-sa basond sin l'art. 32 da l'ordinaziun chantunala da chatscha1)
+sa basond sin l'art. 32 da l'ordinaziun chantunala da chatscha[^1]
+
 relaschada da la regenza ils 8 da december 1998
 
-1. Prevegnir a donns da selvaschina
-Art. 1
-Dumondas da contribuziun
-1
-Las proprietarias ed ils proprietaris da bains immobigliars e las cultivaturas ed ils
-cultivaturs ston inoltrar a l'uffizi dumondas da contribuziun per far saiv enturn
-culturas intensivas periclitadas considerablamaina. *
-2
-Ellas ed els ston motivar la necessitad da las saivs. La dumonda sto cuntegnair
-plinavant ina curta descripziun dal project, in plan da situaziun ed in preventiv dals
-custs.
-Art. 1a *
+# 1. Prevegnir a donns da selvaschina
 
-Prescripziuns per la construcziun da saivs cunter tschiervs e cunter
-chavriels
-1. princip
-1
-Per la construcziun da saivs cunter tschiervs e cunter chavriels valan las suandantas
-prescripziuns:
-a)
-saiv cunter tschiervs: autezza verticala minimalmain 2,00 m; saiv da chavriel:
-autezza verticala minimalmain 1,50 m; giatter a nuvs rectangular, giatter a
-fildarom diagonal u material equivalent;
-b)
-pals da la saiv e traversas a chantun da chastagner cultivà, da ruver u da
-laresch, sin funs da grippa pals da metal u bischens, distanza dals pals per
-regla circa 3,00 m. Tut las saivs ston esser munidas cun ina pussaivladad da
-sortir adattada.
+###### Art. 1 Dumondas da contribuziun
+
+<sup>1</sup> Las proprietarias ed ils proprietaris da bains immobigliars e las cultivaturas ed ils cultivaturs ston inoltrar a l'uffizi dumondas da contribuziun per far saiv enturn culturas intensivas periclitadas considerablamaina. \*
+
+<sup>2</sup> Ellas ed els ston motivar la necessitad da las saivs. La dumonda sto cuntegnair plinavant ina curta descripziun dal project, in plan da situaziun ed in preventiv dals custs.
+
+###### Art. 1a \* Prescripziuns per la construcziun da saivs cunter tschiervs e cunter chavriels 1. princip
+
+<sup>1</sup> Per la construcziun da saivs cunter tschiervs e cunter chavriels valan las suandantas prescripziuns:
+
+- a) saiv cunter tschiervs: autezza verticala minimalmain 2,00 m; saiv da chavriel: autezza verticala minimalmain 1,50 m; giatter a nuvs rectangular, giatter a fildarom diagonal u material equivalent;
+- b) pals da la saiv e traversas a chantun da chastagner cultivà, da ruver u da laresch, sin funs da grippa pals da metal u bischens, distanza dals pals per regla circa 3,00 m. Tut las saivs ston esser munidas cun ina pussaivladad da sortir adattada.
+
 Tut las saivs ston esser munidas cun ina pussaivladad da sortir adattada.
-1)
 
-DG 740.010
+<sup>2</sup> En cas da crudada da crappa, da privel da squatsch u en costas e spundas èsi da prevair construcziuns spezialas che garanteschan l'efficacitad da las saivs.
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 1b \* 2. custs pauschals
 
-1
+<sup>1</sup> Ils custs pauschals imputabels vegnan fixads da l'uffizi e vegnan adattads periodicamain a la chareschia.
 
-740.040
-2
+###### Art. 1c \* 3. examinaziun da la dumonda
 
-En cas da crudada da crappa, da privel da squatsch u en costas e spundas èsi da
-prevair construcziuns spezialas che garanteschan l'efficacitad da las saivs.
-Art. 1b *
-2. custs pauschals
-1
-Ils custs pauschals imputabels vegnan fixads da l'uffizi e vegnan adattads
-periodicamain a la chareschia.
-Art. 1c *
-3. examinaziun da la dumonda
-1
-L'uffizi examinescha las dumondas. En cas motivads po el divergiar da las
-prescripziuns tenor l'artitgel 1a da questa ordinaziun.
-2
-Decisiv per eruir e per garantir ina contribuziun chantunala è l'artitgel 19 da
-l'ordinaziun chantunala da chatscha dals 29 da matg 1998.
-Art. 2 *
-Decisiun
-1
-Davart la dumonda ed eventualmain davart ina garanzia da survegnir contribuziuns
-decida il departament.
-Art. 3 *
+<sup>1</sup> L'uffizi examinescha las dumondas. En cas motivads po el divergiar da las prescripziuns tenor l'artitgel 1a da questa ordinaziun.
 
-…
+<sup>2</sup> Decisiv per eruir e per garantir ina contribuziun chantunala è l'artitgel 19 da l'ordinaziun chantunala da chatscha dals 29 da matg 1998.
 
-Art. 4
-Pajament da la contribuziun chantunala
-1
-Ils rendaquints ston vegnir tramess a l'uffizi. Quel examinescha ils rendaquints e
-paja las contribuziuns. *
-2
-…*
-3
-…*
+###### Art. 2 \* Decisiun
 
-2. Indemnisaziun dals donns da selvaschina
-Art. 5
-Organs e circuls da stimaziun
-1
-Ils organs da stimaziun èn las stimadras ed ils stimaders dals donns da selvaschina,
-ch'èn vegnids elegids dal departament.
-2
-Mintga district da chatscha furma per regla in circul da stimaziun. *
-Art. 6
-Annunzia dal donn
-1
-Las proprietarias ed ils proprietaris da bains immobigliars, las fittadinas ed ils
-fittadins sco er las cultivaturas ed ils cultivaturs ston annunziar il donn directamain
-suenter ch'il donn, che vegn fatg valair, è capità a la stimadra u al stimader dals
-donns da selvaschina.
+<sup>1</sup> Davart la dumonda ed eventualmain davart ina garanzia da survegnir contribuziuns decida il departament.
 
-2
+###### Art. 3 \*…
 
-740.040
-Art. 7
-Realisaziun da la stimaziun
-1
-La stimadra u il stimader dal donn da selvaschina sto far la stimaziun entaifer 7 dis
-suenter l'annunzia dal donn. Resalvà resta l'artitgel 22 frasa 2 da l'ordinaziun
-chantunala da chatscha dals 29 da matg 1998. *
-2
-La stimaziun sto vegnir communitgada ordavant a la chaschunadra u al
-chaschunader da quella ed a la u al guardiaselvaschina cumpetent.
-3
-Il resultat da la stimaziun sto vegnir constatà en il protocol da donn. La stimadra u
-il stimader dal donn da selvaschina sto trametter quest resultat a la chaschunadra u al
-chaschunader da la stimaziun ed a l'uffizi entaifer 10 dis dapi la stimaziun. *
-Art. 8
+###### Art. 4 Pajament da la contribuziun chantunala
 
-Decisiun
-1. procedura simplifitgada
-1
-Sche las donnegiadas ed ils donnegiads e sche la u il guardiaselvaschina cumpetent
-renconuschan il resultat da la stimaziun, ston ellas ed els confermar quai en scrit en
-il protocol da donn.
-2
-Sch'i resulta da la stimaziun ch'i dat il dretg da pretender ina indemnisaziun dals
-donns da selvaschina, sto l'uffizi indemnisar il donn a la donnegiada u al donnegià. *
-Art. 9
-2. procedura ordinaria
-1
-Sch'il resultat da la stimaziun na vegn betg renconuschì, decida l'uffizi davart
-l'import d'in eventual donn e davart l'autorisaziun da far pretensiuns. La decisiun da
-l'uffizi vegn communitgada en scrit a la donnegiada u al donnegià. *
-2
-In eventual donn vegn indemnisà a la donnegiada u al donnegià pir suenter ch'ina
-decisiun cun vigur legala è avant maun.
-Art. 10 *
-Eruir las perditas da rendita
-1
-Las perditas da rendita vegnan eruidas a norma da las directivas correspundentas
-dal center da furmaziun e cussegliaziun agricula Plantahof.
-Art. 11 *
-Pertgirar animals da niz
-1
-Sch'i dat animals da rapina, po la regenza relaschar las disposiziuns necessarias per
-pertgirar animals da niz.
-2
-Ils donns ch'èn vegnids chaschunads da las spezias d'animals selvadis luf-tscherver,
-urs e luf avant il relasch da questas directivas, ston vegnir indemnisads a la
-donnegiada u al donnegià, sch'ella u el ha prendì las mesiras da defensiun che pon
-vegnir pretendidas.
+<sup>1</sup> Ils rendaquints ston vegnir tramess a l'uffizi. Quel examinescha ils rendaquints e paja las contribuziuns. \*
 
-3
+<sup>2</sup> … \*
 
-740.040
-3. Disposiziuns finalas
-Art. 12
-Aboliziun dal dretg vertent
-1
-Las disposiziuns executivas davart la prevenziun cunter donns da selvaschina dals
-29 d'october 19901) vegnan abolidas.
-Art. 13
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. d'avrigl 1999.
+<sup>3</sup> … \*
 
-1)
+# 2. Indemnisaziun dals donns da selvaschina
 
-4
+###### Art. 5 Organs e circuls da stimaziun
 
-CUL 1990, 2398, CUL 1996, 3564
+<sup>1</sup> Ils organs da stimaziun èn las stimadras ed ils stimaders dals donns da selvaschina, ch'èn vegnids elegids dal departament.
 
-740.040
+<sup>2</sup> Mintga district da chatscha furma per regla in circul da stimaziun. \*
+
+###### Art. 6 Annunzia dal donn
+
+<sup>1</sup> Las proprietarias ed ils proprietaris da bains immobigliars, las fittadinas ed ils fittadins sco er las cultivaturas ed ils cultivaturs ston annunziar il donn directamain suenter ch'il donn, che vegn fatg valair, è capità a la stimadra u al stimader dals donns da selvaschina.
+
+###### Art. 7 Realisaziun da la stimaziun
+
+<sup>1</sup> La stimadra u il stimader dal donn da selvaschina sto far la stimaziun entaifer 7 dis suenter l'annunzia dal donn. Resalvà resta l'artitgel 22 frasa 2 da l'ordinaziun chantunala da chatscha dals 29 da matg 1998. \*
+
+<sup>2</sup> La stimaziun sto vegnir communitgada ordavant a la chaschunadra u al chaschunader da quella ed a la u al guardiaselvaschina cumpetent.
+
+<sup>3</sup> Il resultat da la stimaziun sto vegnir constatà en il protocol da donn. La stimadra u il stimader dal donn da selvaschina sto trametter quest resultat a la chaschunadra u al chaschunader da la stimaziun ed a l'uffizi entaifer 10 dis dapi la stimaziun. \*
+
+###### Art. 8 Decisiun 1. procedura simplifitgada
+
+<sup>1</sup> Sche las donnegiadas ed ils donnegiads e sche la u il guardiaselvaschina cumpetent renconuschan il resultat da la stimaziun, ston ellas ed els confermar quai en scrit en il protocol da donn.
+
+<sup>2</sup> Sch'i resulta da la stimaziun ch'i dat il dretg da pretender ina indemnisaziun dals donns da selvaschina, sto l'uffizi indemnisar il donn a la donnegiada u al donnegià. \*
+
+###### Art. 9 2. procedura ordinaria
+
+<sup>1</sup> Sch'il resultat da la stimaziun na vegn betg renconuschì, decida l'uffizi davart l'import d'in eventual donn e davart l'autorisaziun da far pretensiuns. La decisiun da l'uffizi vegn communitgada en scrit a la donnegiada u al donnegià. \*
+
+<sup>2</sup> In eventual donn vegn indemnisà a la donnegiada u al donnegià pir suenter ch'ina decisiun cun vigur legala è avant maun.
+
+###### Art. 10 \* Eruir las perditas da rendita
+
+<sup>1</sup> Las perditas da rendita vegnan eruidas a norma da las directivas correspundentas dal Plantahof. \*
+
+###### Art. 11 \* Pertgirar animals da niz
+
+<sup>1</sup> Sch'i dat animals da rapina, po la regenza relaschar las disposiziuns necessarias per pertgirar animals da niz.
+
+<sup>2</sup> Ils donns ch'èn vegnids chaschunads da las spezias d'animals selvadis luf-tscherver, urs e luf avant il relasch da questas directivas, ston vegnir indemnisads a la donnegiada u al donnegià, sch'ella u el ha prendì las mesiras da defensiun che pon vegnir pretendidas.
+
+# 3. Disposiziuns finalas
+
+###### Art. 12 Aboliziun dal dretg vertent
+
+<sup>1</sup> Las disposiziuns executivas davart la prevenziun cunter donns da selvaschina dals 29 d'october 1990[^2] vegnan abolidas.
+
+###### Art. 13 Entrada en vigur
+
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. d'avrigl 1999.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-08-12-1998
-07-11-2006
-17-11-2009
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
 
-Entrada en vigur
-01-04-1999
-01-01-2007
-01-01-2010
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-
-Element
-relasch
-Art. 10
-Art. 11
-Art. 1 al. 1
-Art. 1a
-Art. 1b
-Art. 1c
-Art. 2
-Art. 3
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 5 al. 2
-Art. 7 al. 1
-Art. 7 al. 3
-Art. 8 al. 2
-Art. 9 al. 1
-
-Modificaziun
-emprima versiun
-revisiun totala
-revisiun totala
-midada
-integraziun
-integraziun
-integraziun
-revisiun totala
-aboliziun
-midada
-aboliziun
-aboliziun
-midada
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
--
-
-5
-
-740.040
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 08-12-1998 | 01-04-1999 | relasch | emprima versiun | - |
+| 07-11-2006 | 01-01-2007 | Art. 10 | revisiun totala | - |
+| 17-11-2009 | 01-01-2010 | Art. 11 | revisiun totala | - |
+| 25-03-2014 | 01-04-2014 | Art. 1 al. 1 | midada | - |
+| 25-03-2014 | 01-04-2014 | Art. 1a | integraziun | - |
+| 25-03-2014 | 01-04-2014 | Art. 1b | integraziun | - |
+| 25-03-2014 | 01-04-2014 | Art. 1c | integraziun | - |
+| 25-03-2014 | 01-04-2014 | Art. 2 | revisiun totala | - |
+| 25-03-2014 | 01-04-2014 | Art. 3 | aboliziun | - |
+| 25-03-2014 | 01-04-2014 | Art. 4 al. 1 | midada | - |
+| 25-03-2014 | 01-04-2014 | Art. 4 al. 2 | aboliziun | - |
+| 25-03-2014 | 01-04-2014 | Art. 4 al. 3 | aboliziun | - |
+| 25-03-2014 | 01-04-2014 | Art. 5 al. 2 | midada | - |
+| 25-03-2014 | 01-04-2014 | Art. 7 al. 1 | midada | - |
+| 25-03-2014 | 01-04-2014 | Art. 7 al. 3 | midada | - |
+| 25-03-2014 | 01-04-2014 | Art. 8 al. 2 | midada | - |
+| 25-03-2014 | 01-04-2014 | Art. 9 al. 1 | midada | - |
+| 27-02-2018 | 01-03-2018 | Art. 10 al. 1 | midada | 2018-004 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 1 al. 1
-Art. 1a
-Art. 1b
-Art. 1c
-Art. 2
-Art. 3
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 5 al. 2
-Art. 7 al. 1
-Art. 7 al. 3
-Art. 8 al. 2
-Art. 9 al. 1
-Art. 10
-Art. 11
 
-6
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 08-12-1998 | 01-04-1999 | emprima versiun | - |
+| Art. 1 al. 1 | 25-03-2014 | 01-04-2014 | midada | - |
+| Art. 1a | 25-03-2014 | 01-04-2014 | integraziun | - |
+| Art. 1b | 25-03-2014 | 01-04-2014 | integraziun | - |
+| Art. 1c | 25-03-2014 | 01-04-2014 | integraziun | - |
+| Art. 2 | 25-03-2014 | 01-04-2014 | revisiun totala | - |
+| Art. 3 | 25-03-2014 | 01-04-2014 | aboliziun | - |
+| Art. 4 al. 1 | 25-03-2014 | 01-04-2014 | midada | - |
+| Art. 4 al. 2 | 25-03-2014 | 01-04-2014 | aboliziun | - |
+| Art. 4 al. 3 | 25-03-2014 | 01-04-2014 | aboliziun | - |
+| Art. 5 al. 2 | 25-03-2014 | 01-04-2014 | midada | - |
+| Art. 7 al. 1 | 25-03-2014 | 01-04-2014 | midada | - |
+| Art. 7 al. 3 | 25-03-2014 | 01-04-2014 | midada | - |
+| Art. 8 al. 2 | 25-03-2014 | 01-04-2014 | midada | - |
+| Art. 9 al. 1 | 25-03-2014 | 01-04-2014 | midada | - |
+| Art. 10 | 07-11-2006 | 01-01-2007 | revisiun totala | - |
+| Art. 10 al. 1 | 27-02-2018 | 01-03-2018 | midada | 2018-004 |
+| Art. 11 | 17-11-2009 | 01-01-2010 | revisiun totala | - |
 
-Conclus
-08-12-1998
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-25-03-2014
-07-11-2006
-17-11-2009
-
-Entrada en vigur
-01-04-1999
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-04-2014
-01-01-2007
-01-01-2010
-
-Modificaziun
-emprima versiun
-midada
-integraziun
-integraziun
-integraziun
-revisiun totala
-aboliziun
-midada
-aboliziun
-aboliziun
-midada
-midada
-midada
-midada
-midada
-revisiun totala
-revisiun totala
-
-Publicaziun en la CUL
--
+[^1]: DG 740.010
+[^2]: CUL 1990, 2398, CUL 1996, 3564
