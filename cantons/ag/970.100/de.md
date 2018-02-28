@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.100"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/595/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/237494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/133"
 format: "pdf"
 ---
@@ -14,12 +14,10 @@ format: "pdf"
 Gesetz
 über das Gastgewerbe und den Kleinhandel mit
 alkoholhaltigen Getränken (Gastgewerbegesetz, GGG)
-Vom 25. November 1997 (Stand 1. Januar 2010)
+Vom 25. November 1997 (Stand 1. März 2018)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf Art. 31 Abs. 2, Art. 31ter Abs. 1 und Art. 32quater der Bundesverfassung, Art. 41a des Bundesgesetzes über die gebrannten Wasser
-(Alkoholgesetz) vom 21. Juni 1932 1) sowie § 41 Abs. 1 und § 52 der
-Kantonsverfassung,
+gestützt auf Art. 41a des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 1) sowie die §§ 41 Abs. 1 und 52 der Kantonsverfassung, *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -33,92 +31,80 @@ Einschränkungen vorsehen, namentlich zum Schutz der Jugend und der Gesundheit.
 Verboten sind insbesondere die Abgabe von
 a)
 alkoholhaltigen Getränken an Jugendliche unter 16 Jahren;
-b)
-gebrannten alkoholhaltigen Getränken (Spirituosen) an Jugendliche unter
+b) * gebrannten alkoholhaltigen Getränken (Spirituosen) an Jugendliche unter
 18 Jahren;
 c)
 alkoholhaltigen Getränken an Betrunkene;
 d)
 alkoholhaltigen Getränken durch Hausieren oder mittels Automaten.
 
-1)
-
-SR 680
-
-AGS 1998 S. 105
-
-1
-
-970.100
 2. Gastwirtschaften
 § 2
 Voraussetzungen
 1
-Wer einen Betrieb führt, in dem gewerbsmässig Speisen oder Getränke zum
-Konsum an Ort und Stelle abgegeben werden, benötigt einen aargauischen oder vom
+Wer einen Betrieb führt, in dem gewerbsmässig Speisen oder Getränke zum Konsum an Ort und Stelle abgegeben werden, benötigt einen aargauischen oder vom
 Kanton anerkannten Fähigkeitsausweis.
+1)
+
+SR 680
+
+* Änderungstabellen am Schluss des Erlasses
+1998 S. 105
+
+1
+
+970.100
 2
-Der Regierungsrat regelt die Ausnahmen.
 3
+
+Der Regierungsrat regelt die Ausnahmen.
 Die Aufnahme der Wirtetätigkeit ist dem Gemeinderat anzuzeigen.
+
 § 3
 Fähigkeitsausweis
+1
 Der Fähigkeitsausweis wird erteilt oder anerkannt, wenn die Bewerberin oder der
-Bewerber die erforderlichen theoretischen und praktischen Kenntnisse über die
-Hygiene und die zur Betriebsführung massgeblichen Rechtsvorschriften aufweist.
+Bewerber die erforderlichen theoretischen und praktischen Kenntnisse über die Hygiene und die zur Betriebsführung massgeblichen Rechtsvorschriften aufweist.
 2
 Der Nachweis genügender Kenntnisse wird erbracht durch
 a)
-eine bestandene aargauische Wirtefachprüfung oder eine gleichwertige
-theoretische Prüfung und
+eine bestandene aargauische Wirtefachprüfung oder eine gleichwertige theoretische Prüfung und
 b)
-eine
-mindestens
-halbjährige
-praktische
-Tätigkeit
-in
-einem
-Verpflegungsbetrieb oder in einem ähnlichen Betrieb.
-1
-
+eine mindestens halbjährige praktische Tätigkeit in einem Verpflegungsbetrieb oder in einem ähnlichen Betrieb.
 § 4
 Öffnungszeiten
+1
 Die Gastwirtschaftsbetriebe sind von Montag bis Freitag in der Zeit zwischen
 00.15 Uhr und 05.00 Uhr, am Samstag zwischen 02.00 Uhr und 05.00 Uhr und an
 Sonn- sowie Feiertagen zwischen 02.00 Uhr und 07.00 Uhr geschlossen zu halten.
 2
-Der Gemeinderat kann nach Massgabe der Bau- und Umweltschutzgesetzgebung
-andere Öffnungszeiten bewilligen. Er kann
-a)
-die Öffnungszeiten der einzelnen Betriebe auf Dauer oder längere Frist
-erweitern oder einschränken;
-b)
-den einzelnen Betrieben für bestimmte Anlässe die Verlängerung der
-Öffnungszeiten bewilligen, soweit es die Verhältnisse erlauben;
-c)
-für lokale Anlässe generelle Freinächte bestimmen.
+…*
 3
 An Karfreitag, Ostersonntag, Pfingstsonntag, am Eidgenössischen Dank-, Bussund Bettag, am Weihnachtstag sowie am jeweils darauf folgenden Tag sind die
 Gastwirtschaftsbetriebe um 00.15 Uhr zu schliessen.
+3bis
+Der Gemeinderat kann nach Massgabe der Bau- und Umweltschutzgesetzgebung
+abweichend von den Regelungen gemäss den Absätzen 1 und 3 andere Öffnungszeiten bewilligen. Er kann *
+a)
+die Öffnungszeiten der einzelnen Betriebe auf Dauer oder längere Frist erweitern oder einschränken;
+b)
+den einzelnen Betrieben für bestimmte Anlässe die Verlängerung der Öffnungszeiten bewilligen, soweit es die Verhältnisse erlauben;
+c)
+für lokale Anlässe generelle Freinächte bestimmen.
 4
 Hotelgäste dürfen jederzeit bedient werden.
-1
-
 § 5
 Alkoholfreie Getränke
-In jedem Gastgewerbebetrieb muss eine Auswahl alkoholfreier Getränke zu einem
-tieferen Preis als das billigste alkoholhaltige Getränk in der gleichen Menge
-angeboten werden.
 1
+In jedem Gastgewerbebetrieb muss eine Auswahl alkoholfreier Getränke zu einem
+tieferen Preis als das billigste alkoholhaltige Getränk in der gleichen Menge angeboten werden.
+§ 6*
 
 2
 
+…
+
 970.100
-§ 6 1)
-
-...
-
 3. Beherbergung
 § 7
 Gästekontrolle
@@ -127,18 +113,15 @@ Wer gewerbsmässig Gästen Unterkunft oder Platz zum Übernachten gewährt, hat
 eine Gästekontrolle zu führen.
 § 8
 Notunterkunft
-Wer gewerbsmässig Gäste beherbergt, ist verpflichtet, Obdachlose vorübergehend
-aufzunehmen, wenn dafür Raum frei ist, der Gemeinderat es verlangt und
-Kostengutsprache leistet.
-
 1
+Wer gewerbsmässig Gäste beherbergt, ist verpflichtet, Obdachlose vorübergehend
+aufzunehmen, wenn dafür Raum frei ist, der Gemeinderat es verlangt und Kostengutsprache leistet.
 
 4. Kleinhandel mit Spirituosen
 § 9
 Bewilligungspflicht
 1
-Der Kleinhandel mit Spirituosen gemäss Art. 41a des Bundesgesetzes über die
-gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 2) ist bewilligungspflichtig.
+Der Kleinhandel mit Spirituosen gemäss Art. 41a des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 1) ist bewilligungspflichtig.
 2
 Der Regierungsrat regelt die Zuständigkeit und das Verfahren.
 
@@ -155,39 +138,45 @@ Der Regierungsrat bestimmt die Ansätze innerhalb dieses Rahmens.
 Vorbehalten bleiben die Bestimmungen über die Gebühren im Baubewilligungsverfahren und für die Tätigkeit der Lebensmittelpolizeibehörden.
 § 11
 Alkoholabgabe
+1
 Auf dem Kleinhandel mit Spirituosen wird eine kantonale Abgabe erhoben.
 2
 Die Abgabe beträgt 2 % des Umsatzes mit Spirituosen, mindestens aber Fr. 100.–
 pro Jahr.
-1
+3
+Der Regierungsrat regelt das Verfahren und die Mitwirkungspflicht der Betroffenen.
 
 1)
 
-2)
-
-Aufgehoben durch Ziff. II./3. des Gesundheitsgesetzes (GesG) vom 20. Januar 2009, in
-Kraft seit 1. Januar 2010 (AGS 2009 S. 216).
 SR 680
 
 3
 
 970.100
+5bis Einzelanlässe *
+§ 11a * Bewilligung und Alkoholabgabe
+1
+Die Gemeinden erteilen die Bewilligung für den Kleinhandel mit Spirituosen an
+Einzelanlässen.
+2
+Sie erheben darauf die Alkoholabgabe. Deren Höhe bemisst sich nach der Grösse
+und Dauer des Anlasses und beträgt mindestens Fr. 30.–.
 3
-
-Der Regierungsrat regelt das Verfahren und die Mitwirkungspflicht der
-Betroffenen.
+Der Regierungsrat bestimmt die Ansätze durch Verordnung.
+4
+Die Abgabe fällt den Gemeinden zu.
 
 6. Verfahren, Verwaltungsstrafe und Verwaltungszwang
 § 12
 Zuständigkeit und Verfahren
 1
-Der Regierungsrat bezeichnet die für den Vollzug des Gesetzes zuständige
-Behörde, soweit diese nicht durch das Gesetz selbst bestimmt wird.
+Der Regierungsrat bezeichnet die für den Vollzug des Gesetzes zuständige Behörde, soweit diese nicht durch das Gesetz selbst bestimmt wird.
 2
 Das Verfahren richtet sich nach den Bestimmungen der Gesetzgebung über die
 Verwaltungsrechtspflege 1).
 § 13
 Strafbestimmung
+1
 Widerhandlungen gegen Bestimmungen dieses Gesetzes oder gegen gestützt darauf
 ergangene Ausführungsbestimmungen und Verfügungen werden mit Busse bis zu
 Fr. 10'000.– bestraft.
@@ -195,43 +184,34 @@ Fr. 10'000.– bestraft.
 Strafbar ist die vorsätzliche oder die fahrlässige Widerhandlung.
 3
 Im Übrigen gelten die Bestimmungen des Schweizerischen Strafgesetzbuches 2).
-1
-
 § 14
 Strafverfahren
-Die Verfolgung und die Beurteilung der Übertretungen richten sich nach den
-Bestimmungen der Strafprozessordnung 3).
+1
+Die Verfolgung und die Beurteilung der Übertretungen richten sich nach den Bestimmungen der Strafprozessordnung 3).
 2
 Der Gemeinderat kann Bussen bis zu Fr. 2'000.– durch Strafbefehl aussprechen.
-Für das Verfahren gelten die Bestimmungen der Gemeindegesetzgebung. 4)
-1
-
+Für das Verfahren gelten die Bestimmungen der Gemeindegesetzgebung. *
 § 15
 Verwaltungszwang
 1
 Der Gemeinderat ordnet die Schliessung von Betrieben an, in denen ohne gültigen
 Fähigkeitsausweis gewirtet wird.
-2
-Die Vollstreckung von Verfügungen richtet sich nach den Bestimmungen der
-Gesetzgebung über die Verwaltungsrechtspflege 5).
 
 1)
 2)
 3)
-4)
-
-5)
 
 4
 
 SAR 271.200
 SR 311.0
 SAR 251.100
-Fassung gemäss Ziff. II./3. des Gesundheitsgesetzes (GesG) vom 20. Januar 2009, in Kraft
-seit 1. Januar 2010 (AGS 2009 S. 216).
-SAR 271.200
 
 970.100
+2
+
+Die Vollstreckung von Verfügungen richtet sich nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege 4).
+
 7. Schluss- und Übergangsbestimmungen
 § 16
 Aufhebung geltenden Rechts
@@ -239,16 +219,16 @@ Aufhebung geltenden Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a)
 die Bestimmungen des Gesetzes über das Wirtschaftswesen und den Handel
-mit geistigen Getränken (Wirtschaftsgesetz, WG) vom 2. März 1903 1) mit
+mit geistigen Getränken (Wirtschaftsgesetz, WG) vom 2. März 1903 2) mit
 Ausnahme von § 33 Abs. 1 lit. d, § 49bis, § 54 Abs. 1 und § 55 Abs. 1 WG;
 b)
 § 2, § 4 Abs. 2 und 3 des Gesetzes über die Feier der Sonn- und Festtage vom
-7. November 1861 2);
+7. November 1861 3);
 c)
-das Dekret über die Gebühren im Wirtschaftswesen und Handel mit
-alkoholhaltigen Getränken vom 15. Dezember 1976 3).
+das Dekret über die Gebühren im Wirtschaftswesen und Handel mit alkoholhaltigen Getränken vom 15. Dezember 1976 4).
 § 17
 Übergangsbestimmung
+1
 Die vor dem Inkrafttreten dieses Gesetzes erteilten Fähigkeitsausweise behalten
 Gültigkeit.
 2
@@ -257,14 +237,11 @@ Recht bleiben bis zwei Jahre nach Inkrafttreten dieses Gesetzes gültig.
 3
 Bestehende Bewilligungen für den Verkauf oder den Ausschank von Spirituosen
 bleiben bis zum Ablauf der Gültigkeit in Kraft.
-1
-
 § 18
 Publikation; Inkrafttreten
+1
 Dieses Gesetz ist nach der Annahme durch das Volk in der Gesetzessammlung zu
 publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-1
 
 Aarau, 25. November 1997
 
@@ -273,17 +250,144 @@ BRUNNER
 Staatsschreiber
 i.V. MEIER
 
-Angenommen in der Volksabstimmung vom 15. März 1998.
-Inkrafttreten: 1. Mai 1998 4)
-
-1)
+4)
 2)
 3)
 4)
 
+SAR 271.200
 AGS Bd. 1 S. 484; Bd. 6 S. 375; Bd. 9 S. 307; Bd. 10 S. 290; Bd. 12 S. 5; 1995 S. 137, 171
 AGS Bd. 1 S. 223 (SAR 950.100)
 AGS Bd. 9 S. 365
-RRB vom 25. März 1998 (AGS 1998 S. 110).
 
 5
+
+970.100
+Angenommen in der Volksabstimmung vom 15. März 1998.
+Inkrafttreten: 1. Mai 1998 5)
+
+5)
+
+6
+
+RRB vom 25. März 1998 (AGS 1998 S. 110).
+
+970.100
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.01.2009
+20.01.2009
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+
+Inkrafttreten
+01.01.2010
+01.01.2010
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+
+Element
+§6
+§ 14 Abs. 2
+Ingress
+Ingress
+§ 1 Abs. 2, lit. b)
+§ 4 Abs. 2
+§ 4 Abs. 3bis
+Titel 5bis
+§ 11a
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2009 S. 216
+2009 S. 216
+2018/1-05
+2018/1-04
+2018/1-05
+2018/1-04
+2018/1-04
+2018/1-05
+2018/1-05
+
+7
+
+970.100
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+Ingress
+§ 1 Abs. 2, lit. b)
+§ 4 Abs. 2
+§ 4 Abs. 3bis
+§6
+Titel 5bis
+§ 11a
+§ 14 Abs. 2
+
+8
+
+Beschluss
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+20.01.2009
+26.09.2017
+26.09.2017
+20.01.2009
+
+Inkrafttreten
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.01.2010
+01.03.2018
+01.03.2018
+01.01.2010
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+
+AGS Fundstelle
+2018/1-04
+2018/1-05
+2018/1-05
+2018/1-04
+2018/1-04
+2009 S. 216
+2018/1-05
+2018/1-05
+2009 S. 216
