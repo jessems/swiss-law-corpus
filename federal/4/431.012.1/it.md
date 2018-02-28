@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20170701-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’esecuzione di rilevazioni statistiche federali
 431.012.1
 
 (Ordinanza sulle rilevazioni statistiche)1
-del 30 giugno 1993 (Stato 1° luglio 2017)
+del 30 giugno 1993 (Stato 1° marzo 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1, 6 capoverso 4, 10 capoverso 3quinquies,
@@ -724,9 +724,10 @@ dell’O del 18 ago. 2010 (RU 2010 3875), dai n. I delle O del 14 apr. 2010 (RU 
 1647), del 24 ago. 2011 (RU 2011 4035), del 12 ott. 2011 (RU 2011 4921), dal n. II
 dell’O del 23 mag. 2012 (RU 2012 3133), dai n. I delle O del 29 ago. 2012 (RU 2012
 4651), dal n. II dell’O del 18 dic. 2013 (RU 2013 5399), dai n. I delle O del 29 ott. 2014
-(RU 2014 3629), del 28 ott. 2015 (RU 2015 4311), del 16 nov. 2016 (RU 2016 3957) e
-dal n. II 1 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle
-abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+(RU 2014 3629), del 28 ott. 2015 (RU 2015 4311), del 16 nov. 2016 (RU 2016 3957), dal
+n. II 1 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni
+(RU 2017 3459) e dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 775).
 
 11
 
@@ -885,12 +886,6 @@ Disposizioni speciali:
 I dati possono essere conservati per oltre
 30 anni in forma pseudominizzata.
 
-14
-
-431.012.1
-
-O sulle rilevazioni statistiche
-
 5. Statistica delle adozioni
 Organo di rilevazione:
 
@@ -929,7 +924,13 @@ Ufficio federale dello stato civile, autorità
 cantonali di vigilanza in materia di stato
 civile
 
+14
+
+O sulle rilevazioni statistiche
+
 Disposizioni speciali:
+
+431.012.1
 
 I dati possono essere conservati per oltre
 30 anni in forma pseudominizzata.
@@ -1391,7 +1392,8 @@ telefonico; collegamento di dati provenienti
 dalle seguenti fonti: Statistica della popolazione e delle economie domestiche
 (STATPOP), registro delle imprese e degli
 stabilimenti (RIS) e registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato
-dell’economia [SECO])
+dell’economia [SECO]), Statistica strutturale
+e demografica delle imprese (STATENT)
 
 Fonte dei dati:
 
@@ -3262,11 +3264,18 @@ Oggetto della rilevazione:
 
 Consumo energetico, infrastruttura, forze
 lavoro, finanze, mezzi di trasporto, prestazioni chilometriche, volume di traffico e
-prestazioni di trasporto
+prestazioni di trasporto. Nel caso specifico
+del trasporto combinato di merci:
+infrastruttura, contributi d’investimento e
+indennità, prestazioni chilometriche, volume
+di traffico, prestazioni di trasporto.
 
 Tipo e metodo di rilevazione:
 
-Rilevazione totale
+Rilevazione totale;
+Trasporto combinato di merci: rilevazione
+parziale, combinazione di dati e statistiche
+per modo di trasporto
 
 Fonte dei dati:
 
@@ -3281,6 +3290,8 @@ dell’infrastruttura ferroviaria.
 2. Imprese di trasporto ferroviarie, di trasporto stradale e di navigazione che
 operano in Svizzera in virtù di un accordo
 internazionale o attive nel traffico transfrontaliero.
+3. Gestore di impianti di trasbordo (solo per
+la parte di trasporto combinato di merci)
 
 Obbligo d’informare:
 
@@ -3294,6 +3305,8 @@ Periodicità:
 
 Ferrovie: trimestrale, annuale, quinquennale;
 altri mezzi di trasporto: annuale, quinquennale
+Impianti di trasbordo per il trasporto
+combinato di merci: annuale
 
 Partecipanti all’esecuzione:
 
@@ -4176,7 +4189,7 @@ pseudonimizzata per oltre 30 anni.
 
 Statistica
 
-70. Diplomi
+70. Esami finali
 Organo di rilevazione:
 
 Ufficio federale di statistica
@@ -4295,8 +4308,8 @@ rilevazione nel loro territorio.
 
 Statistica
 
-72. Studenti delle scuole universitarie in Svizzera SIUS
-(Sistema d’informazione universitaria svizzera)
+72. Schedario degli studenti del SIUS (Sistema d’informazione
+universitaria svizzera)
 Organo di rilevazione:
 
 Ufficio federale di statistica
@@ -4850,10 +4863,9 @@ Ufficio federale di statistica
 
 Oggetto della rilevazione:
 
-Film noleggiati, distribuiti e proiettati in
-pubblico, strutture di esercizio, pluralità
-dell’offerta cinematografica e produzione di
-film svizzeri
+Distribuzione, proiezione e visionamento di
+film (cinema, servizi elettronici su richiesta o
+con abbonamento [VoD] e supporti audiovisivi), infrastrutture dei gestori di sale cinematografiche, pluralità dell’offerta cinematografica e produzione di film svizzeri
 
 Tipo e metodo di rilevazione:
 
@@ -4862,12 +4874,17 @@ Rilevazione totale
 Fonte dei dati:
 
 ProCinema (Associazione svizzera per il
-cinema ed il noleggio), associazioni professionali del settore cinematografico
+cinema ed il noleggio), associazioni professionali del settore cinematografico; imprese
+soggette all’obbligo di notifica operanti nel
+settore delle sale cinematografiche, del VoD
+e dei supporti audiovisivi
 
 Obbligo d’informare:
 
 Informazione obbligatoria (legge del
-14 dicembre 2001 sul cinema; RS 443.1)
+14 dicembre 2001 sul cinema; RS 443.1;
+ordinanza del 3 luglio 2002 sul cinema,
+RS 443.11))
 
 Data della rilevazione:
 
@@ -5618,9 +5635,8 @@ Ufficio federale di statistica
 
 Oggetto della rilevazione:
 
-Caratteristiche di cui all’articolo 5 capoverso
-1 lettere a e b della legge del 22 giugno 2007
-sul censimento (RS 431.112) e del programma di rilevazione di cui all’articolo 9
+Caratteristiche di cui all’articolo 5 capoverso 1 lettere a e b della legge del 22 giugno
+2007 sul censimento (RS 431.112) e del programma di rilevazione di cui all’articolo 9
 dell’ordinanza del 19 dicembre 2008 sul
 censimento (RS 431.112.1), coordinate degli
 edifici
@@ -5631,7 +5647,9 @@ Rilevazione totale; rilevazione basata sui
 registri, collegamento di dati provenienti
 dalle seguenti fonti: Registro federale degli
 edifici e delle abitazioni (REA), Statistica
-della popolazione e delle economie domestiche (STATPOP)
+della popolazione e delle economie domestiche (STATPOP), informazioni tratte dal
+registro dell’Ufficio federale delle abitazioni
+(UFAB) sull’edilizia di utilità pubblica
 
 Possibilità di ampliamento:
 
@@ -5640,7 +5658,8 @@ Possibilità di ampliamento:
 Fonte dei dati:
 
 Registro federale degli edifici e delle abitazioni (REA) nonché registri di persone della
-Confederazione, dei Cantoni e dei Comuni
+Confederazione, dei Cantoni e dei Comuni, i
+costruttori di alloggi di utilità pubblica
 
 Obbligo d’informare:
 
@@ -5658,7 +5677,9 @@ Partecipanti all’esecuzione:
 
 Uffici cantonali e comunali delle costruzioni
 (nell’ambito dell’aggiornamento del REA) e
-servizi federali, cantonali e comunali incaricati della tenuta dei registri
+servizi federali, cantonali e comunali incaricati della tenuta dei registri, Ufficio federale
+delle abitazioni (UFAB) per la rilevazione tra
+i costruttori di alloggi di utilità pubblica
 
 Disposizioni speciali:
 
@@ -7101,7 +7122,7 @@ Obbligo d’informare:
 
 Data della rilevazione:
 
-2004–2016
+2004–2018
 
 Periodicità:
 
@@ -7266,15 +7287,21 @@ O sulle rilevazioni statistiche
 
 Statistica
 
-136. Resoconto delle imprese di assicurazione operanti in Svizzera
+136. Resoconto (conto annuale e rilevazione statistica Special Data
+Dissemination Standard Plus) delle imprese di assicurazione operanti
+in Svizzera
 Organo di rilevazione:
 
-Autorità federale di sorveglianza dei
-mercati finanziari
+Autorità federale di vigilanza sui mercati
+finanziari
 
 Oggetto della rilevazione:
 
-Bilancio delle imprese di assicurazione
+a. Indicatori finanziari per Other Financial
+Corporations secondo lo Special Data
+Dissemination Standard Plus del Fondo
+monetario internazionale
+b. Conto annuale delle imprese di assicurazione
 
 Tipo e metodo di rilevazione:
 
@@ -7282,7 +7309,7 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Imprese di assicurazione sorvegliate in Svizzera
+Imprese di assicurazione sottoposte a vigilanza in Svizzera
 
 Obbligo d’informare:
 
@@ -7294,7 +7321,8 @@ Data della rilevazione:
 
 Periodicità:
 
-Annuale
+a. Trimestrale
+b. Annuale
 
 Partecipanti all’esecuzione:
 
@@ -7310,7 +7338,7 @@ Disposizioni speciali:
 
 O sulle rilevazioni statistiche
 
-137. Statistica finanziaria delle pubbliche amministrazioni
+137. Statistica finanziaria degli enti pubblici
 Organo di rilevazione:
 
 Amministrazione federale delle finanze
@@ -7318,7 +7346,7 @@ Amministrazione federale delle finanze
 Oggetto della rilevazione:
 
 Conti, preventivi e pianificazione dei flussi
-finanziari delle pubbliche amministrazioni
+finanziari degli enti pubblici
 
 Tipo e metodo di rilevazione:
 
@@ -7326,8 +7354,9 @@ Rilevazioni totali e parziali
 
 Fonte dei dati:
 
-Amministrazioni della Confederazione, dei
-Cantoni, dei Comuni e delle assicurazioni
+Unità organizzative centrali e decentralizzate nonché istituti e altre unità organizzative
+della Confederazione, dei Cantoni (compresi i concordati), dei Comuni (compresi i
+consorzi intercomunali) e delle assicurazioni
 sociali pubbliche
 
 Obbligo d’informare:
@@ -7344,9 +7373,10 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Amministrazioni della Confederazione, dei
-Cantoni, dei Comuni e delle assicurazioni
-sociali pubbliche, uffici cantonali di statistica
+Unità organizzative centrali e decentralizzate nonché istituti e altre unità organizzative
+della Confederazione, dei Cantoni (compresi i concordati), dei Comuni (compresi i
+consorzi intercomunali) e delle assicurazioni
+sociali pubbliche, organi comunali di vigilanza e uffici cantonali di statistica
 
 Disposizioni speciali:
 
@@ -7511,7 +7541,8 @@ Oggetto della rilevazione:
 
 Importazione ed esportazione di quantità e
 valori di merci secondo le voci delle tariffe
-doganali, i Paesi di provenienza e di destinazione
+doganali, i Paesi di provenienza e di destinazione; dati sul commercio estero di energia
+elettrica
 
 Tipo e metodo di rilevazione:
 
@@ -7520,8 +7551,9 @@ Rilevazione totale
 Fonte dei dati:
 
 Importatori ed esportatori, comprese le
-imprese che operano nel commercio estero di
-energia elettrica; spedizionieri
+imprese indigene e straniere che operano nel
+commercio estero di energia elettrica, spedizionieri e la società nazionale di rete che
+gestisce la rete di trasporto svizzera.
 
 Obbligo d’informare:
 
@@ -7544,9 +7576,8 @@ Disposizioni speciali:
 In deroga all’articolo 10, le importazioni e
 le esportazioni vengono pubblicate secondo
 le voci della tariffa doganale svizzera (legge
-del 9 ottobre 1986 sulla tariffa delle dogane
-[RS 632.10 all.]); in certi casi i dati possono
-essere raggruppati.
+del 9 ottobre 1986 sulla tariffa delle dogane;
+RS 632.10 allegato); in certi casi i dati possono essere raggruppati.
 
 156
 
@@ -7700,10 +7731,10 @@ Oggetto della rilevazione:
 
 Attività di collocamento, collocamento di
 persone per rappresentazioni artistiche o
-manifestazioni analoghe e collocamento
-all’estero conformemente alla legge del
-6 ottobre 1989 sul collocamento (RS
-823.11)
+manifestazioni analoghe e fornitura di
+personale a prestito in Svizzera e all’estero
+conformemente alla legge federale del
+6 ottobre 1989 sul collocamento e il personale a prestito (RS 823.11)
 
 Tipo e metodo di rilevazione:
 
@@ -7711,7 +7742,8 @@ Rilevazione parziale
 
 Fonte dei dati:
 
-Persone in cerca d’impiego/datori di lavoro
+Agenzie di collocamento private/prestatori
+di personale
 
 Obbligo d’informare:
 
@@ -7723,12 +7755,12 @@ Data della rilevazione:
 
 Periodicità:
 
-Mensile
+Annuale
 
 Partecipanti all’esecuzione:
 
-Cantoni, Comuni, uffici di collocamento
-privati
+Cantoni, agenzie di collocamento private e
+prestatori di personale
 
 Disposizioni speciali:
 
@@ -8183,50 +8215,11 @@ vino (RS 916.140).
 
 170
 
-431.012.1
-
 O sulle rilevazioni statistiche
 
-157. Stima del rendimento dei meleti e pereti in Svizzera
-(Metodo di Bavendorf)
-Organo di rilevazione:
+431.012.1
 
-Ufficio federale dell’agricoltura
-
-Oggetto della rilevazione:
-
-Varietà principali
-
-Tipo e metodo di rilevazione:
-
-Indagine campionaria mediante osservazioni
-sul terreno; determinazione del carico degli
-alberi e delle dimensioni dei frutti; elaborazione di previsioni sulla scorta della statistica
-«Frutteti in Svizzera»
-
-Fonte dei dati:
-
-Cantoni
-
-Obbligo d’informare:
-
-Informazione facoltativa
-
-Data della rilevazione:
-
-Giugno e luglio
-
-Periodicità:
-
-Annuale
-
-Partecipanti all’esecuzione:
-
-Servizio di analisi esterno
-
-Disposizioni speciali:
-
-I Cantoni sono indennizzati per il loro lavoro
+157. Abrogata
 
 171
 
@@ -9455,7 +9448,7 @@ Disposizioni speciali:
 
 O sulle rilevazioni statistiche
 
-184. Analisi statistiche dell’andamento nel campo della formazione
+184. Analisi statistiche dei flussi nel campo della formazione
 Organo di rilevazione:
 
 Ufficio federale di statistica
@@ -9465,9 +9458,10 @@ Oggetto della rilevazione:
 Fusione dei dati personali pseudonimizzati
 nel campo della formazione con i dati sulle
 persone e sulle economie domestiche provenienti dal censimento della popolazione
-basato sui registri e dagli eventi dello stato
-civile in base alle rilevazioni del movimento
-naturale della popolazione
+basato sui registri nonché dal registro delle
+assicurazioni sociali, per rilevare i percorsi
+all’interno del sistema di formazione e tra
+quest’ultimo e il mercato del lavoro
 
 Tipo e metodo di rilevazione:
 
@@ -9478,11 +9472,14 @@ scuole universitarie in Svizzera SIUS, borse
 di studio e prestiti, personale degli istituti
 scolastici, personale delle scuole universitarie in Svizzera, statistica della popolazione e
 delle economie domestiche (STATPOP),
-statistica del movimento naturale della popolazione, rilevazione strutturale
+statistica del movimento naturale della popolazione, rilevazione strutturale, registri delle
+assicurazioni sociali (Ufficio centrale di
+compensazione [UCC]) e Segreteria di Stato
+dell’economia (SECO)
 
 Fonte dei dati:
 
-–
+UCC, SECO
 
 Obbligo d’informare:
 
@@ -9928,7 +9925,7 @@ sull’attrezzatura; contabilità finanziaria
 
 Tipo e metodo di rilevazione:
 
-Rilevazione totale
+Rilevazione totale; indagine mediante questionario elettronico
 
 Fonte dei dati:
 
@@ -10154,8 +10151,8 @@ imprese (statistica dell’impiego, rilevazione
 della struttura dei salari) e collegamento di
 dati provenienti dalle seguenti fonti: Sistema
 d’informazione centrale sulla migrazione
-(SIMIC), casse di compensazione AVS,
-personne in formazione
+(SIMIC), Statistica strutturale e demografica
+delle imprese (STATENT), persone in formazione
 
 Fonte dei dati:
 
@@ -10219,7 +10216,6 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Associazione dei musei d’arte svizzeri,
 Ufficio federale della cultura
 
 Disposizioni speciali:
@@ -10729,6 +10725,55 @@ in base alle istruzioni dell’UFAS
 
 Statistica
 
+209. Statistiche delle professioni mediche
+Organo di rilevazione:
+
+Ufficio federale della sanità pubblica
+
+Oggetto della rilevazione:
+
+Sintesi tra i dati pseudonimizzati del
+registro delle professioni mediche, delle
+caratteristiche sociodemografiche, delle
+indicazioni sui diplomi e sui perfezionamenti e gli ambiti di attività per settore e
+tasso d’occupazione
+
+Tipo e metodo di rilevazione:
+
+Analisi secondaria; collegamento effettuato dall’UST dei dati provenienti dalle
+fonti seguenti: registro delle professioni
+mediche, statistica ospedaliera
+
+Fonte dei dati:
+
+–
+
+Obbligo d’informare:
+
+–
+
+Data della rilevazione:
+
+–
+
+Periodicità:
+
+Annuale
+
+Partecipanti alla rilevazione:
+
+UST
+
+Disposizioni particolari:
+
+–
+
+222
+
+O sulle rilevazioni statistiche
+
+431.012.1
+
 Indice
 Sezione 1: Disposizioni generali
 Scopo e campo d’applicazione
@@ -10832,12 +10877,11 @@ Art. 13h
 Principi
 
 Art. 13i
-
-222
-
-O sulle rilevazioni statistiche
+223
 
 431.012.1
+
+Statistica
 
 Principi
 
@@ -10869,12 +10913,11 @@ Entrata in vigore
 Elenco delle rilevazioni statistiche
 Allegato
 
-223
+224
+
+O sulle rilevazioni statistiche
 
 431.012.1
-
-Statistica
-
 Allegato
 
 Elenco delle rilevazioni statistiche
@@ -10993,12 +11036,11 @@ Abrogata
 29.
 
 Rilevazione di prezzi per il programma di raffronto internazionale
-
-224
+225
 
 431.012.1
 
-O sulle rilevazioni statistiche
+Statistica
 
 30.
 
@@ -11134,11 +11176,12 @@ Statistica dell’aiuto e delle cure a domicilio (SPITEX)
 
 Rilevazioni dei dati strutturali e dei dati dei pazienti presso i fornitori di
 prestazioni ambulatoriali
-225
+
+226
+
+O sulle rilevazioni statistiche
 
 431.012.1
-
-Statistica
 
 62.
 
@@ -11174,7 +11217,7 @@ Persone in formazione
 
 70.
 
-Diplomi
+Esami finali
 
 71.
 
@@ -11182,12 +11225,8 @@ Personale degli istituti scolastici
 
 72.
 
-Studenti delle scuole universitarie
-d’informazione universitaria svizzera)
-
-in
-
-Svizzera
+Schedario degli studenti del SIUS (Sistema d’informazione universitaria
+svizzera)
 
 73.
 
@@ -11204,10 +11243,6 @@ Borse e prestiti di studio
 76.
 
 Personale delle scuole universitarie in Svizzera
-
-SIUS
-
-(Sistema
 
 77.
 
@@ -11281,10 +11316,9 @@ Statistica del lavoro di pubblica utilità
 
 Statistica dell’esecuzione della pena con sorveglianza elettronica (EM)
 
-226
+227
 
-O sulle rilevazioni statistiche
-
+431.012.1
 95.
 
 Statistica degli aiuti alle vittime di reati
@@ -11301,7 +11335,7 @@ Abrogata
 
 Rilevazione strutturale
 
-431.012.1
+Statistica
 
 99.
 
@@ -11420,11 +11454,10 @@ Statistica dell’assicurazione malattie
 127.
 
 Abrogata
-227
 
-431.012.1
+228
 
-Statistica
+O sulle rilevazioni statistiche
 
 128.
 
@@ -11441,6 +11474,8 @@ Esami delle attitudini sportive per il reclutamento
 131.
 
 Osservatorio Sport e movimento Svizzera
+
+431.012.1
 
 132.
 
@@ -11460,11 +11495,11 @@ Abrogata
 
 136.
 
-Resoconto delle imprese di assicurazione operanti in Svizzera
+Resoconto (conto annuale e rilevazione statistica Special Data Dissemination Standard Plus) delle imprese di assicurazione operanti in Svizzera
 
 137.
 
-Statistica finanziaria delle pubbliche amministrazioni
+Statistica finanziaria degli enti pubblici
 
 138.
 
@@ -11545,7 +11580,7 @@ Statistica della viticoltura
 
 157.
 
-Stima del rendimento dei meleti e pereti in Svizzera (Metodo di Bavendorf)
+Abrogata
 
 158.
 
@@ -11558,11 +11593,9 @@ Statistica del controllo delle carni
 160.
 
 Statistica degli esperimenti su animali
+229
 
-228
-
-O sulle rilevazioni statistiche
-
+431.012.1
 161.
 
 Attività delle autorità paritetiche di conciliazione
@@ -11603,7 +11636,7 @@ Abrogata
 
 Indagini sulla congiuntura, sugli investimenti e sull’innovazione
 
-431.012.1
+Statistica
 
 171.
 
@@ -11661,7 +11694,7 @@ Inchiesta Sport Svizzera
 
 184.
 
-Analisi statistiche dell’andamento nel campo della formazione
+Analisi statistiche dei flussi nel campo della formazione
 
 185.
 
@@ -11695,11 +11728,12 @@ Indagine presso i conducenti di veicoli a motore
 192.
 
 Statistica dell’esecuzione delle sanzioni contro minori (JUSAS)
-229
+
+230
+
+O sulle rilevazioni statistiche
 
 431.012.1
-
-Statistica
 
 193.
 
@@ -11766,4 +11800,14 @@ Statistica degli assegni familiari
 
 Statistica dei redditi AVS
 
-230
+209.
+
+Statistiche delle professioni mediche
+
+231
+
+431.012.1
+
+232
+
+Statistica
