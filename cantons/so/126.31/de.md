@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2016-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/4640/show_as_json"
+version: "2018-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/4702/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Personalrecht
 
 (Personalrechtsverordnung; PRV)
 
-Vom 25.06.2007 (Stand 01.10.2016)
+Vom 25.06.2007 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -30,6 +30,10 @@ beschliesst:
 <sup>1</sup> Einreihung bedeutet die Zuweisung einer Funktion zu einer Lohnklasse nach § 239 des Gesamtarbeitsvertrages des Kantons Solothurn vom 25. Oktober 2004 (GAV)[^2].
 
 <sup>2</sup> Einstufung bedeutet die Zuweisung einer Person zu einer Erfahrungsstufe innerhalb einer Lohnklasse.
+
+###### § 1<sup>bis</sup>\* Geltungsbereich Pensionskasse Kanton Solothurn
+
+<sup>1</sup> Diese Verordnung gilt mit Ausnahme von § 15 nicht für die Pensionskasse Kanton Solothurn.
 
 ###### § 2 Einreihung und Einstufung in Verwaltung, Anstalten und kantonalen Schulen
 
@@ -369,12 +373,14 @@ GS 102, 133
 | 05.07.2016 | 01.10.2016 | § 21 Abs. 1 | geändert | GS 2016, 23 |
 | 05.07.2016 | 01.10.2016 | § 21 Abs. 2 | eingefügt | GS 2016, 23 |
 | 05.07.2016 | 01.10.2016 | § 25 Abs. 1 | geändert | GS 2016, 23 |
+| 19.12.2017 | 01.03.2018 | § 1<sup>bis</sup> | eingefügt | GS 2017, 58 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.2007 | 01.09.2007 | Erstfassung | GS 102, 133 |
+| § 1<sup>bis</sup> | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 58 |
 | § 5 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
 | § 5 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 5 Abs. 2 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
