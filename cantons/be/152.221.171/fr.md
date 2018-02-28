@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/127018/fr"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/127020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,12 +16,10 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des finances (Ordonnance
 d'organisation FIN, OO FIN)
-du 18.10.1995 (état au 01.01.2015)
+du 18.10.1995 (état au 01.03.2018)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur
-l'organisation du Conseil-exécutif et de l'administration (loi d'organisation,
-LOCA)1),
+vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
 sur proposition de la Direction des finances,
 arrête:
 
@@ -37,25 +35,23 @@ d*
 
 e*
 f*
+g*
 
 1)
 
 dirige et coordonne les finances cantonales;
-élabore, à l’intention du Conseil-exécutif, les principes régissant la
-politique financière, la politique fiscale, la politique du personnel, le
-développement de l'organisation, l'informatique et les télécommunications
-ainsi que les subventions cantonales;
+élabore, à l’intention du Conseil-exécutif, les principes régissant la politique financière, la politique fiscale, la politique du personnel, le développement de l'organisation, l'informatique et les télécommunications ainsi
+que les subventions cantonales;
 prépare la législation qui concerne l'ensemble de son champ d'activité;
 conseille et seconde les services spécialisés des Directions et de la
-Chancellerie d’Etat pour les questions de finances, de personnel,
-d’organisation, d’informatique, de télécommunications et de statistique
-ainsi que de subventions cantonales, élabore des mesures
-interdirectionnelles et dirige les organes de coordination interdirectionnels
-correspondants;
+Chancellerie d’Etat pour les questions de finances, de personnel, d’organisation, d’informatique, de télécommunications et de statistique ainsi que
+de subventions cantonales, élabore des mesures interdirectionnelles et dirige les organes de coordination interdirectionnels correspondants;
 donne, en tenant compte de la législation sur le pilotage des finances et
 des prestations, son préavis en procédure de corapport sur les affaires du
 Conseil-exécutif qui concernent les finances;
 élabore le budget et le plan intégré «mission-financement»;
+est responsable des aspects matériels et techniques de la gestion financière, et établit le rapport de gestion, les comptes du groupe ainsi que
+l’extrapolation correspondante;
 
 RSB 152.01
 * Tableaux des modifications à la fin du document
@@ -65,27 +61,19 @@ RSB 152.01
 
 2
 
-g*
+h*
 
-est responsable des aspects matériels et techniques de la gestion
-financière, et établit le rapport de gestion, les comptes du groupe ainsi
-que l’extrapolation correspondante;
-h * assure l’exécution de la péréquation financière ainsi que le calcul et la
-coordination de la compensation des charges;
+assure l’exécution de la péréquation financière ainsi que le calcul et la coordination de la compensation des charges;
 i * gère la trésorerie et assure la gestion des assurances du canton;
 k
 s'occupe des impôts;
 l
 est responsable de l'ensemble du personnel de l'administration;
 m * est responsable des affaires interdirectionnelles dans les domaines de
-l’informatique, des télécommunications, du développement de
-l’organisation et des subventions cantonales;
-n * est responsable du suivi et du développement de la Nouvelle gestion
-publique (NOG) pour l’ensemble du canton;
-o * est responsable des tâches interdirectionnelles dans le domaine des
-marchés publics, à l’exception de la législation sur les marchés publics;
-p * assure, dans son domaine d’activité, les relations avec les autorités
-fédérales et les organes de la collaboration intercantonale;
+l’informatique, des télécommunications, du développement de l’organisation et des subventions cantonales;
+n * est responsable du suivi et du développement de la Nouvelle gestion publique (NOG) pour l’ensemble du canton;
+o * est responsable des tâches interdirectionnelles dans le domaine des marchés publics, à l’exception de la législation sur les marchés publics;
+p * assure, dans son domaine d’activité, les relations avec les autorités fédérales et les organes de la collaboration intercantonale;
 q * s’occupe, dans son domaine d’activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs, ainsi que de
 la gestion des risques.
@@ -94,8 +82,7 @@ la gestion des risques.
 Art. 2
 Secrétariat général et offices
 1
-La Direction des finances comprend le Secrétariat général (SG FIN) et les
-offices suivants figurant en annexe:
+La Direction des finances comprend le Secrétariat général (SG FIN) et les offices suivants figurant en annexe:
 a
 Administration des finances (AF),
 b
@@ -110,8 +97,7 @@ Le Secrétariat général et les offices se subdivisent au besoin en autres unit
 administratives (sections, etc.). *
 3
 
-Des agences décentralisées sont constituées pour accomplir les tâches
-relevant des domaines suivants:
+Des agences décentralisées sont constituées pour accomplir les tâches relevant des domaines suivants:
 a
 b*
 
@@ -125,10 +111,8 @@ encaissement des impôts.
 Art. 3
 Entreprises et institutions
 1
-La Direction des finances gère les participations du canton qui lui sont
-attribuées dans des entreprises et institutions, en particulier les participations
-cantonales dans la Banque cantonale bernoise SA (BCBE), la Bedag
-Informatique SA et la Caisse de pension bernoise (CPB). *
+La Direction des finances gère les participations du canton qui lui sont attribuées dans des entreprises et institutions, en particulier les participations cantonales dans la Banque cantonale bernoise SA (BCBE), la Bedag Informatique
+SA et la Caisse de pension bernoise (CPB). *
 2
 
 Elle représente le canton vis-à-vis de ces entreprises et institutions pour
@@ -141,8 +125,7 @@ toutes les questions essentielles et présente les propositions nécessaires. *
 Art. 4
 Commissions
 1
-Les commissions permanentes suivantes, instituées par la législation
-spéciale, sont attribuées à la Direction des finances:
+Les commissions permanentes suivantes, instituées par la législation spéciale, sont attribuées à la Direction des finances:
 a * la commission d’évaluation,
 b* …
 c
@@ -155,14 +138,11 @@ commissions consultatives non permanentes.
 Art. 5
 Directeur ou directrice
 1
-Le directeur ou la directrice est à la tête de la Direction et prend toutes les
-décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
-pas été déléguée au Secrétariat général, à un office ou à une autre unité
-administrative par la législation ou le règlement de la Direction.
+Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
+pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation ou le règlement de la Direction.
 2
 
-Il ou elle édicte le règlement de la Direction et y règle les détails de
-l'organisation de celle-ci, en particulier *
+Il ou elle édicte le règlement de la Direction et y règle les détails de l'organisation de celle-ci, en particulier *
 a*
 b*
 c
@@ -170,8 +150,7 @@ d
 e
 f*
 
-la subdivision du Secrétariat général et des offices en autres unités
-administratives (sections, etc.),
+la subdivision du Secrétariat général et des offices en autres unités administratives (sections, etc.),
 l’attribution des tâches aux unités administratives,
 les pouvoirs de représentation et le droit de signature,
 l'information interne,
@@ -185,17 +164,14 @@ de la Direction.
 
 3
 
-Il ou elle édicte les descriptifs des postes de tous les collaborateurs et
-collaboratrices qui lui sont directement subordonnés et approuve les
-règlements au sens de l'article 6, 2e alinéa.
+Il ou elle édicte les descriptifs des postes de tous les collaborateurs et collaboratrices qui lui sont directement subordonnés et approuve les règlements au
+sens de l'article 6, 2e alinéa.
 Art. 6
 Chefs d'office
 1
 Le secrétaire général ou la secrétaire générale et les chefs des offices et des
 unités administratives qui leur sont assimilées veillent à l'accomplissement des
-tâches attribuées à leur unité administrative. Ils collaborent dans la mesure
-requise avec les autres unités administratives de la Direction et de
-l'administration ainsi qu'avec les services externes à celle-ci.
+tâches attribuées à leur unité administrative. Ils collaborent dans la mesure requise avec les autres unités administratives de la Direction et de l'administration ainsi qu'avec les services externes à celle-ci.
 2
 
 Ils fixent par écrit les tâches, les compétences et les responsabilités de leurs
@@ -222,8 +198,7 @@ g
 
 h
 
-conseille et seconde le directeur ou la directrice dans la conduite de la
-Direction;
+conseille et seconde le directeur ou la directrice dans la conduite de la Direction;
 examine toutes les affaires et propositions que les offices, les entreprises
 et les institutions soumettent à la Direction;
 coordonne l'activité des offices en tenant compte des lignes directrices et
@@ -237,8 +212,7 @@ assure les relations de la Direction avec l'extérieur, notamment avec les
 autres Directions et la Chancellerie d'Etat, le Conseil-exécutif, les organes
 du Grand Conseil ainsi que les autorités de la Confédération et des autres
 cantons;
-est chargé des questions touchant au bilinguisme et coordonne
-l'information du public au sujet des activités de la Direction;
+est chargé des questions touchant au bilinguisme et coordonne l'information du public au sujet des activités de la Direction;
 
 5
 
@@ -251,15 +225,9 @@ cette tâche ne soit pas attribuée à un office;
 k * prépare la législation dans les domaines d'attribution de la Direction des
 finances qui ne sont pas attribués à un office, et assiste les offices dans
 leurs tâches législatives;
-l * est compétent pour assurer le service juridique de la Direction des
-finances et de ceux de ses offices qui ne disposent pas de leur propre
-service juridique, et assiste les services juridiques des offices dans
-l’exécution de leurs tâches;
-m * instruit les recours contre les décisions des offices et représente la
-Direction et, pour les affaires relevant du domaine d'activité de celle-ci, le
-Conseil-exécutif, devant les autorités de justice administrative et les
-tribunaux cantonaux et fédéraux, pour autant que cette tâche ne soit pas
-attribuée à un office;
+l * est compétent pour assurer le service juridique de la Direction des finances et de ceux de ses offices qui ne disposent pas de leur propre service juridique, et assiste les services juridiques des offices dans l’exécution de leurs tâches;
+m * instruit les recours contre les décisions des offices et représente la Direction et, pour les affaires relevant du domaine d'activité de celle-ci, le
+Conseil-exécutif, devant les autorités de justice administrative et les tribunaux cantonaux et fédéraux, pour autant que cette tâche ne soit pas attribuée à un office;
 n
 coordonne et assiste les travaux des offices quant à la planification des
 tâches et des ressources, leur exécution et les rapports y relatifs;
@@ -269,8 +237,8 @@ de droit privé pour autant que cette tâche ne soit pas attribuée à une autre
 Direction par arrêté du Conseil-exécutif ou à un autre office;
 p * élabore le budget, le plan intégré «mission-financement» et les chapitres
 de politique financière du Programme gouvernemental de législature;
-q * est compétent, avec l’Administration des finances, pour le suivi et le
-développement de NOG dans l’ensemble du canton;
+q * assume pour les offices et pour lui-même le rôle de bénéficiaire des prestations en matière de technologies de l'information et de la communication
+(TIC) de l'OIO;
 r * s’occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs ainsi que de la
 gestion des risques.
@@ -282,75 +250,61 @@ a
 b
 
 c
-d
 
 est le centre de services et de compétences pour toutes les questions
 matérielles et techniques concernant la gestion financière;
 assiste le Secrétariat général dans la préparation de la législation dans
 les domaines du pilotage des finances et des prestations ainsi que de la
-péréquation financière, et édicte les instructions techniques et
-d’organisation nécessaires;
-élabore et coordonne les mesures interdirectionnelles concernant les
-aspects matériels et techniques de la gestion financière;
-dirige les organes de coordination interdirectionnels et intradirectionnels
-dans la comptabilité du groupe;
+péréquation financière, et édicte les instructions techniques et d’organisation nécessaires;
+élabore et coordonne les mesures interdirectionnelles concernant les aspects matériels et techniques de la gestion financière;
 
 152.221.171
-e
-f
-g
-
-h
-i
-
-k
-l
-m
-n
-o
-
-p*
-q
-r
+d
 
 6
 
+dirige les organes de coordination interdirectionnels et intradirectionnels
+dans la comptabilité du groupe;
+e
 traite les questions fondamentales de politique financière ou contribue à
 leur traitement;
+f
 pilote et coordonne le fonctionnement et le développement de NOG, en
 ce qui concerne notamment les processus cantonaux dans le domaine
 des aspects matériels et techniques de la gestion financière;
+g
 établit le rapport de gestion et les comptes du groupe, qui se fondent sur
 la comptabilité financière, la comptabilité analytique d’exploitation et le
 calcul des prestations, et réalise l’extrapolation sur la clôture des comptes
 du groupe;
+h
 tient la comptabilité financière du groupe, qui comprend le compte de
 fonctionnement, le compte des investissements et le bilan;
+i
 tient la comptabilité analytique d’exploitation du groupe, qui comprend le
-calcul des coûts et des rentrées financières, le calcul des marges
-contributives, le calcul des coûts unitaires, les comptabilités auxiliaires et
-le bilan;
+calcul des coûts et des rentrées financières, le calcul des marges contributives, le calcul des coûts unitaires, les comptabilités auxiliaires et le bilan;
+k
 établit le calcul des prestations du groupe, qui comprend les produits et
 les groupes de produits, le relevé et l’imputation des prestations ainsi que
 la facturation des prestations;
+l
 est responsable de la trésorerie, de l’exécution des paiements ainsi que
-de la capacité de paiement, et exécute les achats et les ventes de
-participations;
-est compétente pour le développement, l’exploitation et la maintenance
-du système d’informations financières du canton, et coordonne les soussystèmes;
+de la capacité de paiement, et exécute les achats et les ventes de participations;
+m * est compétente pour le système d’informations financières du canton, et
+coordonne les sous-systèmes;
+n
 assure un service de conseil et d’assistance pour toutes les questions
 matérielles et techniques concernant la gestion financière;
-assure, aux plans matériel et technique, la formation et le
-perfectionnement des collaborateurs et collaboratrices des services
-financiers et des responsables de ligne dans le domaine de la gestion
-financière;
-est responsable de la gestion des assurances du canton;
-assure l’exécution de la péréquation financière ainsi que le calcul et la
-coordination de la compensation des charges;
+o
+assure, aux plans matériel et technique, la formation et le perfectionnement des collaborateurs et collaboratrices des services financiers et des
+responsables de ligne dans le domaine de la gestion financière;
+p * est responsable de la gestion des assurances du canton;
+q
+assure l’exécution de la péréquation financière ainsi que le calcul et la coordination de la compensation des charges;
+r
 coordonne les questions relatives aux statistiques du canton, assure la
 collaboration avec les services de statistique extérieurs à l’administration
-cantonale, tient un registre cantonal des statistiques et établit les
-statistiques financières;
+cantonale, tient un registre cantonal des statistiques et établit les statistiques financières;
 
 7
 
@@ -382,8 +336,7 @@ n*
 
 o*
 
-traite toutes les questions fiscales relevant du domaine d'activité de la
-Direction;
+traite toutes les questions fiscales relevant du domaine d'activité de la Direction;
 est compétente pour le service juridique et la préparation de la législation
 dans son domaine d’attribution;
 procède à la taxation et à la perception des impôts directs du canton et
@@ -398,17 +351,13 @@ représente le canton dans les procédures de poursuite pour dettes et de
 faillite;
 représente le canton dans les procédures de taxation, de recours et de
 perception;
-dresse la statistique fiscale en collaboration avec l'Administration des
-finances;
-est compétente pour le développement, l’exploitation et la maintenance
-des systèmes de registres d’impôts, de taxation et de perception du
-canton, et coordonne les sous-systèmes;
-est responsable de la formation spécialisée des membres des
-commissions d'estimation des lettres de rente et émet des propositions
-quant à la nomination des membres desdites commissions;
+dresse la statistique fiscale en collaboration avec l'Administration des finances;
+est compétente pour les systèmes de registres d’impôts, de taxation et de
+perception du canton, et coordonne les sous-systèmes;
+est responsable de la formation spécialisée des membres des commissions d'estimation des lettres de rente et émet des propositions quant à la
+nomination des membres desdites commissions;
 traite les cas de succession en déshérence;
-est compétente pour la coordination des communes dans le domaine
-fiscal et peut, d’entente avec les communes, offrir des services tels que la
+est compétente pour la coordination des communes dans le domaine fiscal et peut, d’entente avec les communes, offrir des services tels que la
 gestion des registres des impôts et des taxes ainsi que la perception de
 taxes communales;
 met à la disposition des autorités cantonales compétentes les données
@@ -434,13 +383,11 @@ Office du personnel (OP)
 L'Office du personnel
 a
 
-élabore les bases de la politique du personnel et de l'évolution du
-personnel cantonal;
+élabore les bases de la politique du personnel et de l'évolution du personnel cantonal;
 b
 élabore et coordonne les mesures interdirectionnelles visant à mettre en
 pratique la politique du personnel et à favoriser l'évolution du personnel;
-c * prépare la législation relative au personnel, veille à ce qu’elle soit
-appliquée de façon uniforme et assure le service juridique;
+c * prépare la législation relative au personnel, veille à ce qu’elle soit appliquée de façon uniforme et assure le service juridique;
 d
 dirige les organes de coordination interdirectionnels dans le domaine du
 personnel;
@@ -448,24 +395,21 @@ e
 conseille et seconde les services du personnel des Directions et de la
 Chancellerie d'Etat pour toutes les questions concernant le personnel et
 son évolution, et édicte les directives techniques nécessaires;
-f * élabore et réalise des mesures interdirectionnelles de formation et de
-perfectionnement du personnel et coordonne la formation des personnes
-en apprentissage dans l'administration cantonale;
+f * élabore et réalise des mesures interdirectionnelles de formation et de perfectionnement du personnel et coordonne la formation des personnes en
+apprentissage dans l'administration cantonale;
 g
 traite toutes les questions interdirectionnelles concernant le personnel;
-h * assure le paiement centralisé des traitements du personnel de
-l'administration cantonale et du personnel enseignant au moyen du
-système informatique du personnel, dans la mesure où les traitements du
-personnel enseignant ne sont pas gérés par le service compétent de la
-Direction de l'instruction publique;
+h * assure le paiement centralisé des traitements du personnel de l'administration cantonale et du personnel enseignant au moyen du système informatique du personnel, dans la mesure où les traitements du personnel
+enseignant ne sont pas gérés par le service compétent de la Direction de
+l'instruction publique;
 i
 fait valoir les droits à remboursement qui relèvent de son domaine de
 compétence et les droits de recours;
 k * surveille l'état des effectifs du canton et celui des emplois à pourvoir;
 l
 effectue les relevés statistiques concernant le personnel;
-m * est compétent pour le développement, l’exploitation et la maintenance du
-système informatique du personnel du canton, et coordonne les soussystèmes;
+m * est compétent pour le système informatique du personnel du canton, et
+coordonne les sous-systèmes;
 n
 fixe la procédure de contrôle et les conditions à remplir pour l'application
 décentralisée et la saisie des données dans le système informatique du
@@ -479,86 +423,71 @@ assure la liaison entre le canton et la Caisse de pension bernoise;
 
 p*
 
-prépare les affaires de la commission d'évaluation et en exécute les
-décisions;
+prépare les affaires de la commission d'évaluation et en exécute les décisions;
 q * s’occupe, dans son domaine d’activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs ainsi que de la
 gestion des risques;
 r * assure, à l’intention du personnel, un service de conseil sur les questions
 relatives à la carrière, à la gestion et à la collaboration.
 2
-L'agence du personnel cantonal de la Caisse de compensation est
-administrativement subordonnée à l'Office du personnel.
+L'agence du personnel cantonal de la Caisse de compensation est administrativement subordonnée à l'Office du personnel.
 Art. 11 *
 Office d’informatique et d’organisation (OIO)
 1
-L'Office d'informatique et d'organisation
+L'OIO assume les tâches interdirectionnelles dans les domaines suivants,
+pour autant que la législation spéciale ne les confie pas à d'autres services: *
+a * les TIC, y compris la sécurité TIC,
+b * la sûreté de l'information,
+c * les marchés publics.
+d* …
+e* …
+f* …
+g* …
+h* …
+i* …
+k* …
+l* …
+m* …
+n* …
+o* …
+p* …
+q* …
+2
+Il assume les tâches qui lui sont conférées par la législation spéciale, notam ment *
 a
 b
-c
 
-d
-e
-f
-g
+1)
+2)
 
-h
-
-i
-k
-
-élabore au niveau cantonal les lignes directrices et les objectifs à long
-terme concernant l'utilisation de l'informatique et les télécommunications;
-traite les questions fondamentales relatives à l'organisation;
-conseille et seconde les Directions et la Chancellerie d'Etat et coordonne
-leurs activités pour les questions concernant l'utilisation de l'informatique,
-les télécommunications et l'évolution de l'organisation, et édicte les
-instructions techniques nécessaires;
-dirige les organes de coordination interdirectionnels et intradirectionnels
-en matière d'informatique, de télécommunications et d'organisation;
-est compétent pour la planification informatique du canton et le controlling
-stratégique de l'informatique;
-réalise des projets et des applications interdirectionnels en ma tière
-d'informatique et de télécommunications ainsi que des projets concernant
-l'organisation;
-est compétent pour le développement, l'exploitation et la maintenance du
-réseau cantonal de communications longues distances, du système
-interdirectionnel de messagerie électronique et des systèmes directeurs
-supérieurs des applications centralisées;
-met à la disposition des autorités compétentes les données de base qui
-leur sont nécessaires pour exécuter la législation fédérale et la législation
-spéciale, pour autant que ces dernières contiennent la base légale
-autorisant le transfert des données;
-fournit, à l'intention de la Direction des finances et d'autres services
-cantonaux ou communaux, des prestations de services informatiques sur
-la base de contrats de prestations;
-s'occupe de la participation cantonale dans la Bedag Informatique SA et
-coordonne avec celle-ci les questions informatiques interdirectionnelles;
+dans le domaine des TIC: conformément à l'ordonnance du 24 janvier
+2018 sur les technologies de l'information et de la communication de l'administration (OTIC)1),
+dans le domaine des marchés publics: conformément à l'ordonnance du
+5 novembre 2014 sur l’organisation des marchés publics (OOMP)2),
+RSB 152.042
+RSB 731.22
 
 152.221.171
 
 10
 
-l*
+c
 
-est responsable au plan cantonal de l'harmonisation des registres officiels
-de personnes et des relevés, fondés sur les registres, du recensement
-fédéral de la population;
-m * est compétent pour les achats centralisés de prestations d'informatique et
-de télécommunication;
-n * assume les tâches interdirectionnelles dans le domaine des marchés
-publics;
-o
-est compétent pour le service juridique et la préparation de la législation
-dans son domaine d'attribution;1)
-p
-s'occupe, dans son domaine d'activité, de la planification des tâches et
-des ressources, de leur exécution et des rapports y relatifs, ainsi que de
-la gestion des risques;2)
-q
-est responsable de la fourniture des prestations de base de la Direction
-des finances dans les domaines de l'informatique et de la
-télécommunication.3)
+dans le domaine des registres officiels: conformément à la loi du 28 novembre 2006 sur l'harmonisation des registres officiels (LReg)3).
+3
+Il assume en outre les tâches suivantes: *
+a
+b
+c
+d
+
+Il traite des questions fondamentales dans le domaine de l'organisation.
+Il est responsable du service juridique et de la préparation de la législation
+dans son domaine d'activité.
+Il se charge, dans son domaine d'activité, de la planification, de l'exécution et du compte rendu concernant les tâches et les moyens, ainsi que
+de la gestion des risques.
+Il collabore, dans son domaine d'activité, avec d'autres autorités et collectivités publiques, et représente le canton dans des organisations spécialisées.
+
 Art. 12 *
 
 …
@@ -575,8 +504,7 @@ a
 b
 
 un secrétaire général ou une secrétaire générale;
-deux secrétaires généraux suppléants ou secrétaires
-suppléantes;
+deux secrétaires généraux suppléants ou secrétaires générales suppléantes;
 c * quatre chefs ou cheffes d'office.
 2
 Le règlement de la Direction énumère les autres postes de cadre.
@@ -586,27 +514,19 @@ Art. 15
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-1)
-2)
-3)
-
-Ancienne lettre n
-Ancienne lettre o
-Ancienne lettre p
-
-générales
-
-11
 Berne, 18 octobre 1995
 
-152.221.171
+3)
+
+RSB 152.05
+
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-152.221.171
+11
 
-12
+152.221.171
 
 Tableau des modifications par date de décision
 Décision
@@ -652,8 +572,7 @@ Décision
 27.04.2005
 27.04.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.1998
 01.01.2001
@@ -828,7 +747,7 @@ modifié
 05-35
 05-35
 
-13
+152.221.171
 Décision
 27.04.2005
 27.04.2005
@@ -847,10 +766,32 @@ Décision
 05.11.2014
 05.11.2014
 05.11.2014
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 
-152.221.171
-Entrée en
-vigueur
+12
+Entrée en vigueur
 01.07.2005
 01.07.2005
 01.07.2005
@@ -868,6 +809,29 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Elément
 
@@ -892,6 +856,29 @@ Art. 1 al. 1, o
 Art. 8 al. 1, p
 Art. 11 al. 1, m
 Art. 11 al. 1, n
+Art. 7 al. 1, q
+Art. 8 al. 1, m
+Art. 9 al. 1, k
+Art. 10 al. 1, m
+Art. 11 al. 1
+Art. 11 al. 1, a
+Art. 11 al. 1, b
+Art. 11 al. 1, c
+Art. 11 al. 1, d
+Art. 11 al. 1, e
+Art. 11 al. 1, f
+Art. 11 al. 1, g
+Art. 11 al. 1, h
+Art. 11 al. 1, i
+Art. 11 al. 1, k
+Art. 11 al. 1, l
+Art. 11 al. 1, m
+Art. 11 al. 1, n
+Art. 11 al. 1, o
+Art. 11 al. 1, p
+Art. 11 al. 1, q
+Art. 11 al. 2
+Art. 11 al. 3
 
 modifié
 modifié
@@ -910,6 +897,29 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
 
 05-35
 05-35
@@ -928,10 +938,33 @@ modifié
 14-109
 14-109
 14-109
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+
+13
 
 152.221.171
-
-14
 
 Tableau des modifications par disposition
 Elément
@@ -971,14 +1004,14 @@ Art. 7 al. 1, l
 Art. 7 al. 1, m
 Art. 7 al. 1, p
 Art. 7 al. 1, q
+Art. 7 al. 1, q
 Art. 7 al. 1, r
 Art. 8
+Art. 8 al. 1, m
 Art. 8 al. 1, p
 Art. 9 al. 1, b
 Art. 9 al. 1, c
 Art. 9 al. 1, k
-Art. 9 al. 1, n
-Art. 9 al. 1, o
 
 18.10.1995
 20.10.2004
@@ -1013,17 +1046,16 @@ Art. 9 al. 1, o
 29.10.2008
 27.04.2005
 27.04.2005
+24.01.2018
 27.04.2005
 27.04.2005
+24.01.2018
 05.11.2014
 27.04.2005
 27.04.2005
 27.04.2005
-16.12.2009
-27.04.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.2005
 01.07.2005
@@ -1057,13 +1089,13 @@ vigueur
 01.01.2009
 01.07.2005
 01.07.2005
+01.03.2018
 01.07.2005
 01.07.2005
+01.03.2018
 01.01.2015
 01.07.2005
 01.07.2005
-01.07.2005
-01.03.2010
 01.07.2005
 
 Modification
@@ -1103,8 +1135,8 @@ modifié
 modifié
 modifié
 introduit
-introduit
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -1145,74 +1177,142 @@ modifié
 08-122
 05-35
 05-35
+18-012
 05-35
 05-35
+18-012
 14-109
 05-35
 05-35
 05-35
-10-8
-05-35
-
-15
 
 152.221.171
+
+14
 
 Elément
 
 Décision
 
+Art. 9 al. 1, k
+Art. 9 al. 1, n
+Art. 9 al. 1, o
 Art. 9 al. 1, p
 Art. 10 al. 1, c
 Art. 10 al. 1, f
 Art. 10 al. 1, h
 Art. 10 al. 1, k
 Art. 10 al. 1, m
+Art. 10 al. 1, m
 Art. 10 al. 1, p
 Art. 10 al. 1, q
 Art. 10 al. 1, r
 Art. 11
+Art. 11 al. 1
+Art. 11 al. 1, a
+Art. 11 al. 1, b
+Art. 11 al. 1, c
+Art. 11 al. 1, d
+Art. 11 al. 1, e
+Art. 11 al. 1, f
+Art. 11 al. 1, g
+Art. 11 al. 1, h
+Art. 11 al. 1, i
+Art. 11 al. 1, k
+Art. 11 al. 1, l
 Art. 11 al. 1, l
 Art. 11 al. 1, m
+Art. 11 al. 1, m
 Art. 11 al. 1, n
+Art. 11 al. 1, n
+Art. 11 al. 1, o
+Art. 11 al. 1, p
+Art. 11 al. 1, q
+Art. 11 al. 2
+Art. 11 al. 3
 Art. 12
 Art. 13
 Art. 14 al. 1, c
 Annexe 1
 
+24.01.2018
+16.12.2009
+27.04.2005
 27.04.2005
 27.04.2005
 16.12.2009
 29.10.1997
 16.12.2009
 27.04.2005
+24.01.2018
 16.12.2009
 27.04.2005
 27.04.2005
 27.04.2005
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 12.03.2008
+24.01.2018
 05.11.2014
+24.01.2018
 05.11.2014
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 20.10.2004
 01.11.2000
 20.10.2004
 27.04.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.03.2018
+01.03.2010
+01.07.2005
 01.07.2005
 01.07.2005
 01.03.2010
 01.01.1998
 01.03.2010
 01.07.2005
+01.03.2018
 01.03.2010
 01.07.2005
 01.07.2005
 01.07.2005
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 01.06.2008
+01.03.2018
 01.01.2015
+01.03.2018
 01.01.2015
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 01.01.2005
 01.01.2001
 01.01.2005
@@ -1235,24 +1335,70 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
 abrogé
 abrogé
 modifié
 Contenu modifié
 
+18-012
+10-8
+05-35
 05-35
 05-35
 10-8
 97-98
 10-8
 05-35
+18-012
 10-8
 05-35
 05-35
 05-35
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 08-40
+18-012
 14-109
+18-012
 14-109
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 04-86
 00-116
 04-86
