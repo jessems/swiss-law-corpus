@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180227-fr-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1344,22 +1344,20 @@ le bromochlorométhane (no CAS 74-97-5).
 2 Les préparations qui contiennent des substances au sens de l’al. 1 sont assimilées
 
 aux substances appauvrissant la couche d’ozone si elles se trouvent dans des récipients servant uniquement à leur transport ou à leur stockage.
+3 Les substances qui résultent de la valorisation de substances usagées appauvrissant
 
+la couche d’ozone sont considérées comme des substances régénérées appauvrissant
 36
 
 20
 
 Mise à jour selon le ch. 45 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1469). L’erratum du 27 fév. 2018, ne concerne
-que le texte italien (RO 2018 939).
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 O sur la réduction des risques liés aux produits chimiques
 
 814.81
 
-3 Les substances qui résultent de la valorisation de substances usagées appauvrissant
-
-la couche d’ozone sont considérées comme des substances régénérées appauvrissant
 la couche d’ozone si les substances usagées n’ont pas été modifiées chimiquement
 par la valorisation.
 4 La mise en entrepôt douanier ouvert, en entrepôt de marchandises de grande con-

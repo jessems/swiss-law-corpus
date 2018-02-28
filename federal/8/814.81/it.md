@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180227-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1320,7 +1320,7 @@ esclusivamente al trasporto o allo stoccaggio di tali preparati.
 20
 
 Aggiornato dal n. 45 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469) e dalla correzione del 27 feb. 2018 (RU 2018 939).
+1° mag. 2007 (RU 2007 1469).
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
