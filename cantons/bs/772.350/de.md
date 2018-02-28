@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.350"
 title: "Verordnung betreffend die von den IWB Industrielle Werke Basel zu entrichtende Konzessionsgebühr"
 lang: "de"
-version: "2016-08-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.350/versions/3904/show_as_json"
+version: "2018-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.350/versions/4354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4758"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die von den IWB Industrielle Werke Basel zu entrichtende Konzessionsgebühr
 
-Vom 21. Dezember 2010 (Stand 21. August 2016)
+Vom 21. Dezember 2010 (Stand 1. März 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -23,17 +23,19 @@ beschliesst:
 
 ###### § 1 Zweck der Verordnung
 
-<sup>1</sup> Diese Verordnung regelt die Bemessung und Ablieferung der von den IWB Industrielle Werke Basel für die Konzession zur Nutzung der Allmend für die Leitungen und Bauten der Versorgungsnetze zu entrichtenden Gebühr.
+<sup>1</sup> Diese Verordnung regelt die Aufteilung, Überwälzung und Ablieferung der von den IWB Industrielle Werke Basel für die Konzession zur Nutzung der Allmend für die Leitungen und Bauten der Versorgungsnetze zu entrichtenden Gebühr. \*
 
-###### § 2 Bemessung der Konzessionsgebühr
+###### § 2 Aufteilung der Konzessionsgebühr auf die Sparten \*
 
-<sup>1</sup> Die Konzessionsgebühr richtet sich nach dem Mietwert der von den IWB tatsächlich genutzten Allmendfläche. Zum Zeitpunkt des Erlasses dieser Verordnung umfasst die Allmendfläche 694'974 m² und beträgt der Mietwert pro m² Allmendfläche CHF 15.83. Die Konzessionsgebühr pro Jahr beträgt CHF 11 Millionen.
+<sup>1</sup> Die Anteile der Sparten Gas, Strom, Wasser und Fernwärme an der Konzessionsgebühr werden aufgrund der je Sparte genutzten Allmendfläche im Kanton Basel-Stadt bestimmt. In der Sparte Strom wird zusätzlich ein Konzessionsgebührenanteil je Netzebene berechnet. Dieser bemisst sich nach der anteilsmässigen Nutzung der Allmend im Kanton Basel-Stadt durch die verschiedenen Netzebenen und der gemäss der Stromversorgungsverordnung (StromVV) vom 14. März 2008 für die Nutzung für ein Netz der höheren Netzebene anzulastenden Kosten. \*
 
-###### § 3 Verrechnung der Konzessionsgebühr an die Kundinnen und Kunden der IWB
+###### § 3 Überwälzung der Konzessionsgebühr auf die Kundinnen und Kunden der IWB \*
 
-<sup>1</sup> Die IWB legen im Rahmen ihrer Gebührenreglemente fest, dass die Konzessionsgebühr entsprechend den auf dem Kantonsgebiet effektiv abgegebenen Mengen auf die Bereiche Elektrizität, Fernwärme, Erdgas und Trinkwasser verteilt und den Kundinnen und Kunden nach Massgabe der jeweils pro Anschluss installierten Leistung verrechnet wird.
+<sup>1</sup> Die Überwälzung der Konzessionsgebühr auf die Kundinnen und Kunden der IWB erfolgt gemäss ihrem individuellen Verbrauch mittels eines Konzessionsgebührenansatzes (Rappen pro Verbrauchseinheit). \*
 
-<sup>2</sup> Eine allfällige Über- oder Unterdeckung der Gebühreneinnahmen wird den Kundinnen und Kunden im Folgejahr anteilig zurückerstattet bzw. in Rechnung gestellt.
+<sup>2</sup> Für die Sparten Gas, Wasser und Fernwärme wird der jeweilige Konzessionsgebührenansatz anhand der mittleren Gesamtabsatzmenge der vergangenen drei Jahre im Kanton Basel-Stadt festgelegt. \*
+
+<sup>3</sup> Für die Sparte Strom wird ein Konzessionsgebührenansatz je Netzebene anhand der mittleren Gesamtabsatzmenge je Netzebene der vergangenen drei Jahre im Kanton Basel-Stadt festgelegt. \*
 
 ###### § 4 Ablieferung der Konzessionsgebühr
 
@@ -54,12 +56,26 @@ KB 29.12.2010
 | 21.12.2010 | 30.12.2010 | Erlass | Erstfassung | KB 29.12.2010 |
 | 16.08.2016 | 21.08.2016 | § 4 Abs. 1 | geändert | KB 20.08.2010 |
 | 16.08.2016 | 21.08.2016 | § 4 Abs. 2 | geändert | KB 20.08.2010 |
+| 06.02.2018 | 01.03.2018 | § 1 Abs. 1 | geändert | KB 10.02.2018 |
+| 06.02.2018 | 01.03.2018 | § 2 | Titel geändert | KB 10.02.2018 |
+| 06.02.2018 | 01.03.2018 | § 2 Abs. 1 | geändert | KB 10.02.2018 |
+| 06.02.2018 | 01.03.2018 | § 3 | Titel geändert | KB 10.02.2018 |
+| 06.02.2018 | 01.03.2018 | § 3 Abs. 1 | geändert | KB 10.02.2018 |
+| 06.02.2018 | 01.03.2018 | § 3 Abs. 2 | geändert | KB 10.02.2018 |
+| 06.02.2018 | 01.03.2018 | § 3 Abs. 3 | eingefügt | KB 10.02.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 30.12.2010 | Erstfassung | KB 29.12.2010 |
+| § 1 Abs. 1 | 06.02.2018 | 01.03.2018 | geändert | KB 10.02.2018 |
+| § 2 | 06.02.2018 | 01.03.2018 | Titel geändert | KB 10.02.2018 |
+| § 2 Abs. 1 | 06.02.2018 | 01.03.2018 | geändert | KB 10.02.2018 |
+| § 3 | 06.02.2018 | 01.03.2018 | Titel geändert | KB 10.02.2018 |
+| § 3 Abs. 1 | 06.02.2018 | 01.03.2018 | geändert | KB 10.02.2018 |
+| § 3 Abs. 2 | 06.02.2018 | 01.03.2018 | geändert | KB 10.02.2018 |
+| § 3 Abs. 3 | 06.02.2018 | 01.03.2018 | eingefügt | KB 10.02.2018 |
 | § 4 Abs. 1 | 16.08.2016 | 21.08.2016 | geändert | KB 20.08.2010 |
 | § 4 Abs. 2 | 16.08.2016 | 21.08.2016 | geändert | KB 20.08.2010 |
 
