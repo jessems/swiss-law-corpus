@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2017-06-09"
-source: "https://www.lexfind.ch/tolv/51335/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/51338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung, StipVO)
-Vom 19. Juni 2007 (Stand 9. Juni 2017)
+Vom 19. Juni 2007 (Stand 1. März 2018)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 23 des Gesetzes über
 Ausbildungsbeiträge (Stipendiengesetz, StipG) vom 5. Dezember 20062)
@@ -69,8 +69,9 @@ Erfolgt ein Wechsel der Ausbildung infolge von Krankheit, Unfall oder Schwangers
 Art. 4
 An- und Aberkennung von Ausbildungen
 1
-Für die Intensiv-Deutschkurse am Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof in Landquart können an Personen, welche die obligatorische
-Schulzeit abgeschlossen haben, Ausbildungsbeiträge gewährt werden.
+Für die Intensiv-Deutschkurse am Plantahof in Landquart können an Personen,
+welche die obligatorische Schulzeit abgeschlossen haben, Ausbildungsbeiträge
+gewährt werden. *
 2
 Für Ausbildungen von Geistlichen, welche nicht der Glaubensrichtung einer kantonal öffentlichrechtlich anerkannten Landeskirche oder Religionsgemeinschaft angehören, kann die Regierung Ausbildungsbeiträge gewähren.
 3
@@ -148,7 +149,8 @@ Höhere Schul- und Studiengelder
 Ein Schul- und Studiengeld zwischen 1500 Franken und maximal 9200 Franken
 wird angerechnet, wenn:
 a)
-der Ausbildungsgang im Kanton angeboten oder mit Kantonsbeiträgen unterstützt wird. Wird der Ausbildungsgang durch verschiedene Institutionen angeboten, wird das günstigere Schulgeld angerechnet;
+der Ausbildungsgang im Kanton angeboten oder mit Kantonsbeiträgen unterstützt wird. Wird der Ausbildungsgang durch verschiedene Institutionen
+angeboten, wird das günstigere Schulgeld angerechnet;
 b)
 der Ausbildungsgang in einer für den Kanton geltenden Schulgeldvereinbarung geregelt ist und durch die Ausbildungsstätte ein höheres Schul- und Studiengeld verlangt wird;
 c)
@@ -590,6 +592,7 @@ Beschluss
 25.06.2013
 06.06.2017
 06.06.2017
+27.02.2018
 
 14
 
@@ -611,6 +614,7 @@ Inkrafttreten
 01.08.2013
 09.06.2017
 09.06.2017
+01.03.2018
 
 Element
 Erlass
@@ -630,6 +634,7 @@ Art. 35 Abs. 2
 Art. 35 Abs. 3
 Art. 12 Abs. 2
 Art. 13 Abs. 2
+Art. 4 Abs. 1
 
 Änderung
 Erstfassung
@@ -649,10 +654,12 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2017-021
 2017-021
+2018-004
 
 450.250
 
@@ -662,6 +669,7 @@ Erlass
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 2 Abs. 3
+Art. 4 Abs. 1
 Art. 4 Abs. 3
 Art. 4a
 Art. 5 Abs. 3
@@ -681,6 +689,7 @@ Beschluss
 20.10.2008
 25.06.2013
 20.10.2008
+27.02.2018
 25.06.2013
 20.10.2008
 20.10.2008
@@ -700,6 +709,7 @@ Inkrafttreten
 01.01.2009
 01.08.2013
 01.01.2009
+01.03.2018
 01.08.2013
 01.01.2009
 01.01.2009
@@ -719,6 +729,7 @@ Erstfassung
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -734,6 +745,7 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2018-004
 2017-021
 2017-021
 -
