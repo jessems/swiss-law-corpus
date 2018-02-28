@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/130843/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/195159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gemäss § 31 Abs. 1 und 2.
 gen ihrer Polizei über eine ihren Aufgaben entsprechende Ausbildung der Polizei
 verfügen.
 2 Die Angehörigen der Polizei werden vereidigt.
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 1
 
@@ -133,7 +133,7 @@ Aufgaben
 derlichen Massnahmen an.
 2 Die Kantonspolizei betreibt die Polizeigefängnisse.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 3
 
@@ -149,9 +149,11 @@ b. Schutz besonders gefährdeter eidgenössischer und kantonaler
 Magistratspersonen,
 c. Schutz eidgenössischer sowie kantonaler Behörden und Einrichtungen,
 d. Schutz gefährdeter Personen im Auftrag des Bundes,
-e. Anordnung der Überwachung des Fernmeldeverkehrs gemäss
-Art. 3 Abs. 1 des Bundesgesetzes vom 6. Oktober 2000 betreffend
-die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)9.13
+e.23 Anordnung der Überwachung des Post- und Fernmeldeverkehrs
+bei der Notsuche gemäss Art. 35 des Bundesgesetzes vom 18. März
+2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)9.
+5 Sie ist zuständig für die Anordnung der Überwachung des Postund Fernmeldeverkehrs bei der Fahndung nach verurteilten Personen
+gemäss Art. 36 BÜPF9.22
 
 Verkehrspolizeiliche
 Aufgaben
@@ -179,22 +181,19 @@ fallen. Sie ist insbesondere für die Aufrechterhaltung der öffentlichen
 Sicherheit, Ruhe und Ordnung besorgt und trifft Massnahmen bei
 Kundgebungen und anderen Veranstaltungen.
 
-Verkehrspolizeiliche
-Aufgaben
-a. Im
-Allgemeinen15
-
-§ 18. 1 Die Gemeindepolizei nimmt folgende verkehrspolizeiliche
-Aufgaben wahr:
-a. Überwachung des ruhenden Verkehrs sowie der Fussgänger und
-Radfahrer,
-b. Überwachung des Verkehrs auf Gemeindestrassen,
 4
 
 Polizeiorganisationsgesetz (POG)
 
 551.1
 
+§ 18. 1 Die Gemeindepolizei nimmt folgende verkehrspolizeiliche Verkehrspolizeiliche
+Aufgaben wahr:
+Aufgaben
+a. Überwachung des ruhenden Verkehrs sowie der Fussgänger und a. Im
+Radfahrer,
+Allgemeinen15
+b. Überwachung des Verkehrs auf Gemeindestrassen,
 c. Feststellung und Ahndung von Verstössen gegen die Verkehrsregeln, ausgenommen Unfälle mit Verletzungs- oder Todesfolgen,
 d. Verkehrsregelung bei Veranstaltungen,
 e. Verkehrsunterricht an der Volksschule und am Kindergarten.
@@ -224,18 +223,20 @@ Winterthur folgende kriminalpolizeiliche Aufgaben wahr:
 a. Bearbeiten von Antragsdelikten mit Ausnahme schwer wiegender
 Fälle,
 b. Bearbeiten überschaubarer und untergeordneter Offizialdelikte.
-3 Mittels Vereinbarung4 zwischen dem Regierungsrat und der Stadt
-Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen werden.
-4 Sobald die polizeilichen Erhebungen ergeben, dass ein Fall nach
-§ 13 Abs. 2 vorliegt, ist das Verfahren umgehend an den zuständigen
-Spezialdienst der Kantonspolizei abzutreten.
-1. 1. 18 - 99
+
+1. 4. 18 - 100
 
 5
 
 551.1
 
 Polizeiorganisationsgesetz (POG)
+
+3 Mittels Vereinbarung4 zwischen dem Regierungsrat und der Stadt
+Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen werden.
+4 Sobald die polizeilichen Erhebungen ergeben, dass ein Fall nach
+§ 13 Abs. 2 vorliegt, ist das Verfahren umgehend an den zuständigen
+Spezialdienst der Kantonspolizei abzutreten.
 
 Sicherheitspolizeiliche
 Aufgaben
@@ -277,19 +278,17 @@ Koordination
 3 Die Kantonspolizei öffnet Stellen in Aufgabenbereichen, die in die
 ausschliessliche Kompetenz der Kantonspolizei fallen, auch geeigneten Mitarbeiterinnen und Mitarbeitern aus kommunalen Polizeikorps.
 
-Zürcher
-Polizeischule
-
-§ 26 a.16 1 Der Kanton betreibt in partnerschaftlicher Zusammenarbeit mit der Stadt Zürich die Zürcher Polizeischule. Die Schule vermittelt die Grundausbildung zur Erlangung des eidgenössischen Fachausweises für Polizistinnen und Polizisten.
-2 Kanton und Stadt Zürich lassen ihre Polizistinnen und Polizisten
-an der Zürcher Polizeischule ausbilden.
-
 6
 
 Polizeiorganisationsgesetz (POG)
 
 551.1
 
+§ 26 a.16 1 Der Kanton betreibt in partnerschaftlicher Zusammen- Zürcher
+arbeit mit der Stadt Zürich die Zürcher Polizeischule. Die Schule ver- Polizeischule
+mittelt die Grundausbildung zur Erlangung des eidgenössischen Fachausweises für Polizistinnen und Polizisten.
+2 Kanton und Stadt Zürich lassen ihre Polizistinnen und Polizisten
+an der Zürcher Polizeischule ausbilden.
 3 Die zuständige Direktion schliesst mit der Stadt Zürich eine Vereinbarung über die Mitwirkung bei der Führung und dem Betrieb der
 Zürcher Polizeischule ab. Diese regelt namentlich die Führungsstruktur und die Finanzierung der Schule sowie den Einsatz korpseigener
 Lehrkräfte.
@@ -300,7 +299,6 @@ allfällige Mitwirkung regeln.
 5 Soweit es die Kapazität der Schule zulässt, können auch Angehörige ausserkantonaler Polizeikorps zur Ausbildung zugelassen werden.
 6 Die Auszubildenden werden von den zuweisenden Polizeikorps
 entlöhnt und unterstehen deren Personalrecht.
-
 § 27. 1 Die Kantonspolizei leitet gemeinsame Einsätze der Kan- Gemeinsame
 Einsätze
 tonspolizei und der kommunalen Polizei.
@@ -321,18 +319,21 @@ Zusammen2 Die Zusammenarbeit umfasst insbesondere die Mitwirkung bei
 arbeit
 gemeinsamen Einsätzen, Ermittlungen, Ausbildungsveranstaltungen
 und in Fachgremien sowie im Beschaffungswesen.
-§ 30. 1 Der Regierungsrat bewilligt den ausserkantonalen Einsatz Ausserbedeutender Kräfte der Kantonspolizei. Bei Dringlichkeit trifft das kantonale
-Einsätze
-Polizeikommando die unaufschiebbaren Massnahmen.
-2 Die Mitwirkung von kommunalen Polizeikräften erfolgt nach Absprache mit den betroffenen Behörden.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 7
 
 551.1
+Ausserkantonale
+Einsätze
 
 Polizeiorganisationsgesetz (POG)
+
+§ 30. 1 Der Regierungsrat bewilligt den ausserkantonalen Einsatz
+bedeutender Kräfte der Kantonspolizei. Bei Dringlichkeit trifft das
+Polizeikommando die unaufschiebbaren Massnahmen.
+2 Die Mitwirkung von kommunalen Polizeikräften erfolgt nach Absprache mit den betroffenen Behörden.
 
 V. Kosten
 Kosten für
@@ -354,7 +355,7 @@ bei ausserkantonalen
 Einsätzen
 
 § 32. Der Regierungsrat regelt die Kostentragung bei ausserkantonalen Einsätzen. Er berücksichtigt dabei namentlich Art und Ausmass des Einsatzes sowie die Aufwendungen der Beteiligten.
-§§ 33 und 34 a.19
+§§ 33–34 a.19
 
 VI. Schluss- und Übergangsbestimmungen18
 Ausführungsbestimmungen
@@ -366,22 +367,21 @@ die Aufgaben der kantonalen Spezialdienste,
 b. Voraussetzungen und Höhe der von den Gemeinden an die Kantonspolizei zu leistenden Entschädigung,
 c. den Bestand der Kantonspolizei, Aufnahmebedingungen sowie
 Ausbildung und personalrechtliche Stellung ihrer Mitarbeitenden,
-d. die Leistungen an Angehörige des Polizeikorps und der FlughafenSicherheitspolizei der Kantonspolizei bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und
-Weiterbildung oder auf die besondere Stellung als Polizeiangehörige zurückzuführen sind, analog zum Bundesgesetz über die
-Militärversicherung.
-2 Die Bestimmungen gemäss lit. a und b bedürfen der Genehmigung durch den Kantonsrat.
 
-Aufhebung
-bisherigen
-Rechts
-
-§ 36. Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni
-1897 wird aufgehoben.
 8
 
 Polizeiorganisationsgesetz (POG)
 
 551.1
+
+d. die Leistungen an Angehörige des Polizeikorps und der FlughafenSicherheitspolizei der Kantonspolizei bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und
+Weiterbildung oder auf die besondere Stellung als Polizeiangehörige zurückzuführen sind, analog zum Bundesgesetz über die
+Militärversicherung.
+2 Die Bestimmungen gemäss lit. a und b bedürfen der Genehmigung durch den Kantonsrat.
+§ 36. Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni Aufhebung
+bisherigen
+1897 wird aufgehoben.
+Rechts
 
 § 37. Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fas- Änderung
 geltenden
@@ -406,7 +406,19 @@ ABl 2003, 263.
 10 Text siehe OS 60, 471 (heute aufgehoben).
 11 Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856).
 In Kraft seit 1. Juli 2009.
-12 Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006,
+2
+
+1. 4. 18 - 100
+
+9
+
+551.1
+
+12
+
+Polizeiorganisationsgesetz (POG)
+
+Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006,
 856). In Kraft seit 1. Juli 2009.
 13 Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen
 Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009,
@@ -418,19 +430,7 @@ In Kraft seit 1. Januar 2011.
 Kraft seit 1. Januar 2011.
 16 Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit
 1. April 2012.
-2
-
-1. 1. 18 - 99
-
-9
-
-551.1
-
-17
-
-Polizeiorganisationsgesetz (POG)
-
-Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
+17 Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
 655). In Kraft seit 1. März 2013.
 18 Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
 655). In Kraft seit 1. März 2013.
@@ -438,5 +438,9 @@ Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
 655). In Kraft seit 1. März 2013.
 20 Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 21 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+22 Eingefügt durch G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft
+seit 1. März 2018.
+23 Fassung gemäss G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft
+seit 1. März 2018.
 
 10
