@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "919.300"
-title: "Reglement über die Kost en für Unterkunft und Verpflegung sowie über die Kursgelder am land- wirtschaftlichen Bildungs- und Beratungszentrum Plantahof"
+title: "Reglement über die Kosten für Unterkunft und Verpflegung sowie über die Kursgelder am Plantahof"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/40057/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/40063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7779"
 format: "pdf"
 ---
@@ -12,10 +12,8 @@ format: "pdf"
 919.300
 
 Reglement über die Kosten für Unterkunft und
-Verpflegung sowie über die Kursgelder am
-landwirtschaftlichen Bildungs- und Beratungszentrum
-Plantahof
-Vom 29. Juni 2010 (Stand 1. August 2010)
+Verpflegung sowie über die Kursgelder am Plantahof *
+Vom 29. Juni 2010 (Stand 1. März 2018)
 
 Gestützt auf Art. 9 der Landwirtschaftsverordnung des Kantons Graubünden1)
 von der Regierung erlassen am 29. Juni 2010
@@ -24,8 +22,8 @@ Art. 1
 Unterkunft und Verpflegung
 1. Bildungsbereich
 1
-Der Bildungsbereich umfasst vom Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof (LBBZ Plantahof) angebotene strukturierte Ausbildungsgänge,
-die von Auszubildenden grundsätzlich in Wochenblöcken im Internat besucht wer den.
+Der Bildungsbereich umfasst vom Plantahof angebotene strukturierte Ausbildungsgänge, die von Auszubildenden grundsätzlich in Wochenblöcken im Internat besucht
+werden. *
 2
 Massgebend sind die AHV-Ansätze für Naturalbezüge beziehungsweise freie Unterkunft und Verpflegung2).
 3
@@ -34,12 +32,17 @@ sieben Übernachtungen, fünf Frühstücken, fünf Mittagessen und vier Abendess
 4
 Bei der Wochenpauschale für Auszubildende im Externat wird von fünf Mittagessen ausgegangen. Im Externat erhöht sich der massgebende AHV-Ansatz um 50 Prozent, womit auch die Pausenverpflegung abgegolten ist.
 5
-Die Ansätze nach den Absätzen 3 und 4 können vom LBBZ Plantahof in begründeten Fällen für die naturwissenschaftliche Berufsmittelschule um bis zu 30 Prozent
-reduziert werden.
+Die Ansätze nach den Absätzen 3 und 4 können vom Plantahof in begründeten Fällen für die naturwissenschaftliche Berufsmittelschule um bis zu 30 Prozent reduziert
+werden. *
 Art. 2
 2. Seminarbereich
 1
-Der Seminarbereich umfasst Weiterbildungstagungen oder andere Bildungsveranstaltungen, welche entweder vom LBBZ Plantahof angeboten werden oder für welche das LBBZ Plantahof lediglich die Infrastruktur zur Verfügung stellt.
+Der Seminarbereich umfasst Weiterbildungstagungen oder andere Bildungsveranstaltungen, welche entweder vom Plantahof angeboten werden oder für welche der
+Plantahof lediglich die Infrastruktur zur Verfügung stellt. *
+2
+Im Seminarbereich werden individuelle Marktpreise im Einzelfall festgelegt. Die
+vereinbarten Preise dürfen die Ansätze gemäss Artikel 1 nicht unterbieten.
+
 1)
 2)
 
@@ -51,10 +54,6 @@ Die Ansätze sind im Internet publiziert unter: www.plantahof.ch/Dokumentation
 1
 
 919.300
-2
-
-Im Seminarbereich werden individuelle Marktpreise im Einzelfall festgelegt. Die
-vereinbarten Preise dürfen die Ansätze gemäss Artikel 1 nicht unterbieten.
 Art. 3
 Einzelne Mittagessen
 1
@@ -104,18 +103,37 @@ AGS 2003, KA 2003_1106
 Änderungstabelle - Nach Beschluss
 Beschluss
 29.06.2010
+27.02.2018
+27.02.2018
+27.02.2018
+27.02.2018
 
 Inkrafttreten
 01.08.2010
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 Erlass
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 5
+Art. 2 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2018-004
+2018-004
+2018-004
+2018-004
 
 3
 
@@ -124,17 +142,36 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 5
+Art. 2 Abs. 1
 
 4
 
 Beschluss
 29.06.2010
+27.02.2018
+27.02.2018
+27.02.2018
+27.02.2018
 
 Inkrafttreten
 01.08.2010
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2018-004
+2018-004
+2018-004
+2018-004
