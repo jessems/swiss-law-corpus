@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "151.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/8384/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/8385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 151.11
 
 Gemeindegesetz
-vom 7. Juni 1998 (Stand 1. Januar 2014)
+vom 7. Juni 1998 (Stand 1. März 2018)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 gestützt auf Art. 107 der Kantonsverfassung vom 30. April 19951),
@@ -95,18 +95,41 @@ Wahltermin fest. Die neue Amtsdauer beginnt am 1. Juni.
 2
 
 Der Regierungsrat kann einer oder mehreren Gemeinden eine Verschiebung des Wahltermins bewilligen.
-Art. 6
+Art. 5a *
+
+Wählbarkeit
+
 1
 
-Unvereinbarkeit
+In das Gemeindeparlament, den Gemeinderat und die Geschäftsprüfungskommission ist wählbar, wer in der Gemeinde stimmberechtigt ist.
+2
+
+In das Gemeindepräsidium ist auch wählbar, wer noch keinen Wohnsitz in
+der Gemeinde hat. Die gewählte Person hat ihren Wohnsitz spätestens auf
+den Zeitpunkt des Amtsantritts in die Gemeinde zu verlegen. Andernfalls
+kann das Amt nicht ausgeübt werden.
+Art. 6
+1
 
 Niemand kann gleichzeitig angehören
 
 a)
 b)
 
+2)
+
+2
+
+Unvereinbarkeit
+
 dem Gemeindeparlament und dem Gemeinderat
 dem Gemeinderat und der Geschäftsprüfungskommission
+
+Art. 102 der Kantonsverfassung
+
+Ausserrhodische Gesetzessammlung
+
+151.11
 
 2
 
@@ -126,17 +149,7 @@ Wahlen erfolgen für eine Amtsdauer oder für den Rest einer solchen.
 
 Zurücktretende bleiben bis zum Amtsantritt der Neugewählten im Amt.
 
-2)
-
-Art. 102 der Kantonsverfassung
-
-2
-
-Ausserrhodische Gesetzessammlung
-
 Art. 8
-
-151.11
 
 Ausstand
 
@@ -172,7 +185,18 @@ der beteiligten Personen erfordert.
 
 Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus
 dem Amt bestehen.
+
+1)
+
+Vgl. Art. 4 des Gesetzes vom 28. April 1985 über das Verwaltungsverfahren (bGS
+143.5)
+
+3
+
+151.11
 Art. 11
+
+Ausserrhodische Gesetzessammlung
 
 Information und Akteneinsicht
 
@@ -183,21 +207,7 @@ Tätigkeit der Behörden sowie das Recht auf Einsicht in amtliche Akten richtet 
 2
 
 Allgemein verbindliche Beschlüsse der Gemeindebehörden sind zu veröffentlichen.
-
-1)
-
-2)
-
-Vgl. Art. 4 des Gesetzes vom 28. April 1985 über das Verwaltungsverfahren (bGS
-143.5)
-Gesetz vom 28. April 1996 über Information und Akteneinsicht (bGS 133.1)
-
-3
-
-151.11
 Art. 12
-
-Ausserrhodische Gesetzessammlung
 
 Aufbewahrung und Archivierung
 
@@ -244,30 +254,29 @@ Gemeindeordnung an der Gemeindeversammlung oder an der Urne aus.
 
 Bei Abstimmungen an Gemeindeversammlungen können durch die Stimmberechtigten Anträge auf Änderung, Zurückweisung oder Begutachtung von
 traktandierten Vorlagen gestellt werden. Anträge zu nicht traktandierten Geschäften werden dem Gemeinderat zur Prüfung überwiesen.
+2)
+
+4
+
+Gesetz vom 28. April 1996 über Information und Akteneinsicht (bGS 133.1)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 15
 1
+
+151.11
+
+Befugnisse der Stimmberechtigten im allgemeinen
 
 Die Stimmberechtigten wählen insbesondere:
 
 a)
-b)
-c) *
-d)
-
-4
-
-Befugnisse der Stimmberechtigten im allgemeinen
-
 die Mitglieder des Kantonsrates,
-die Mitglieder des Gemeinderates und aus dessen Mitte den Gemeindepräsidenten oder die Gemeindepräsidentin,
-…
-die Mitglieder der Geschäftsprüfungskommission und aus deren Mitte
-die Präsidentin oder den Präsidenten.
-
-Ausserrhodische Gesetzessammlung
-
-151.11
-
+b) * den Gemeindepräsidenten oder die Gemeindepräsidentin und die weiteren Mitglieder des Gemeinderates,
+c) * …
+d) * den Präsidenten oder die Präsidentin und die weiteren Mitglieder der
+Geschäftsprüfungskommission.
 2
 
 In Gemeinden mit einem Gemeindeparlament wählen die Stimmberechtigten ausserdem die Mitglieder des Gemeindeparlamentes. Die Mitglieder der
@@ -305,11 +314,16 @@ Gemeindeparlament
 
 In Gemeinden mit einem Gemeindeparlament bleiben den Stimmberechtigten in jedem Fall vorbehalten:
 a)
+
+Erlass und Änderung der Gemeindeordnung,
+
+5
+
+151.11
 b)
 c)
 d)
 
-Erlass und Änderung der Gemeindeordnung,
 die Beschlussfassung über Ausgaben nach Massgabe der Gemeindeordnung,
 die Einführung neuer Steuern und Abgaben,
 die Wahl
@@ -317,20 +331,16 @@ die Wahl
 der Mitglieder des Kantonsrates,
 2.
 der Mitglieder des Gemeindeparlamentes,
-3.
-der Mitglieder des Gemeinderates und des Gemeindepräsidenten oder der Gemeindepräsidentin,
+3. * des Gemeindepräsidenten oder der Gemeindepräsidentin und
+der weiteren Mitglieder des Gemeinderates,
 4. * …
-5
 
-151.11
+Art. 17
+1
 
 Ausserrhodische Gesetzessammlung
 
-Art. 17
-
 Obligatorisches und fakultatives Referendum
-
-1
 
 Der obligatorischen Abstimmung unterliegen in jedem Fall:
 
@@ -366,12 +376,26 @@ Der Gemeinderat
 
 a)
 b)
+1)
+2)
+
+6
+
+plant und koordiniert die Tätigkeiten der Gemeinde,
+entwirft zuhanden der Stimmberechtigten oder des Gemeindeparlamentes Erlasse und Beschlüsse,
+
+Vgl. Art. 98 Abs. 2 der Kantonsverfassung
+Vgl. Art. 47 des Gesetzes vom 24. April 1988 über die politischen Rechte (bGS
+131.12)
+
+Ausserrhodische Gesetzessammlung
+
 c)
 d)
 e)
 
-plant und koordiniert die Tätigkeiten der Gemeinde,
-entwirft zuhanden der Stimmberechtigten oder des Gemeindeparlamentes Erlasse und Beschlüsse,
+151.11
+
 vollzieht die Beschlüsse,
 organisiert und beaufsichtigt die Gemeindeverwaltung,
 vertritt die Gemeinde nach aussen.
@@ -383,21 +407,7 @@ b) Finanzkompetenzen
 1
 
 Der Gemeinderat beschliesst über Ausgaben im Rahmen seiner Zuständigkeit. Über gebundene Ausgaben und Änderungen im Finanzvermögen beschliesst er ohne Beschränkung.
-
-1)
-2)
-
-6
-
-Vgl. Art. 98 Abs. 2 der Kantonsverfassung
-Vgl. Art. 47 des Gesetzes vom 24. April 1988 über die politischen Rechte (bGS
-131.12)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 20
-
-151.11
 
 c) ausserordentliche Lagen
 
@@ -430,14 +440,27 @@ Der Gemeindeschreiber oder die Gemeindeschreiberin leitet die Gemeindekanzlei.
 2
 
 Der Gemeindeschreiber oder die Gemeindeschreiberin nimmt an den Sitzungen des Gemeinderates mit beratender Stimme teil und ist für die Protokollführung verantwortlich.
+
+1)
+
+Vgl. beispielsweise Art. 6 Abs. 1 und 23 Abs. 2 des Gesetzes vom 28. April 1985
+über das Verwaltungsverfahren (bGS 143.5)
+2)
+Vgl. beispielsweise Art. 2 des Einführungsgesetzes vom 27. April 1969 zum Schweizerischen Zivilgesetzbuch (bGS 211)
+
+7
+
+151.11
 Art. 23
+
+Ausserrhodische Gesetzessammlung
 
 Geschäftsprüfungskommission
 
 1
 
 Die Geschäftsprüfungskommission prüft die Gemeinderechnung nach den
-Bestimmungen des Finanzhaushaltsgesetzes3).
+Bestimmungen des Finanzhaushaltsgesetzes2).
 2
 
 Sie prüft die Geschäftsführung des Gemeinderates und der gesamten
@@ -448,21 +471,7 @@ des Gemeinderates und der übrigen Behörden.
 Die Geschäftsprüfungskommission erstattet den Stimmberechtigten oder
 dem Gemeindeparlament schriftlich Bericht und Antrag und stellt wo nötig
 Anträge für Massnahmen. Der Gemeinderat ist vorgängig anzuhören.
-1)
-
-Vgl. beispielsweise Art. 6 Abs. 1 und 23 Abs. 2 des Gesetzes vom 28. April 1985
-über das Verwaltungsverfahren (bGS 143.5)
-2)
-Vgl. beispielsweise Art. 2 des Einführungsgesetzes vom 27. April 1969 zum Schweizerischen Zivilgesetzbuch (bGS 211)
-3)
-Vgl. Art. 44 des Finanzhaushaltsgesetzes vom 30. April 1995 (bGS 612.0)
-
-7
-
-151.11
 Art. 24
-
-Ausserrhodische Gesetzessammlung
 
 Kommissionen
 
@@ -488,9 +497,18 @@ Gemeindeparlament übertragen, falls die Delegation auf ein bestimmtes Gebiet be
 Der Gemeinderat kann seine Befugnisse auf Kommissionen übertragen,
 wenn ihn das kantonale Recht oder die Gemeindeordnung hierzu ermächtigt.
 
+2)
+
+8
+
+Vgl. Art. 44 des Finanzhaushaltsgesetzes vom 30. April 1995 (bGS 612.0)
+
+Ausserrhodische Gesetzessammlung
+
 IV. Unternehmen
 Art. 26
 
+151.11
 (4.)
 
 Öffentlichrechtliche Unternehmen
@@ -513,15 +531,6 @@ Privatrechtliche Unternehmen
 1
 
 Die Gemeinden können wirtschaftliche, soziale, gemeinnützige oder kulturelle Aufgaben privatrechtlichen Körperschaften oder Anstalten übertragen.
-1)
-
-8
-
-Finanzhaushaltsgesetz vom 30. April 1995 (bGS 612.0)
-
-Ausserrhodische Gesetzessammlung
-
-151.11
 
 V. Zusammenarbeit zwischen Kanton und Gemeinden sowie der
 Gemeinden unter sich
@@ -548,8 +557,22 @@ Pflicht zur Zusammenarbeit
 
 Ist eine Aufgabe anders nicht zu erfüllen, kann der Regierungsrat zwei oder
 mehrere Gemeinden zur Zusammenarbeit verpflichten3).
+
+1)
+2)
+3)
+
+Finanzhaushaltsgesetz vom 30. April 1995 (bGS 612.0)
+Art. 103 Abs. 1 der Kantonsverfassung
+Art. 103 Abs. 3 der Kantonsverfassung
+
+9
+
+151.11
 Art. 30
 1
+
+Ausserrhodische Gesetzessammlung
 
 Formen der Zusammenarbeit
 
@@ -574,19 +597,7 @@ Die Gemeinden können privatrechtliche Verträge abschliessen, soweit dadurch ni
 3
 
 Öffentlichrechtliche Verträge mit ausserkantonalen Körperschaften und Anstalten bedürfen der Genehmigung des Regierungsrates.
-
-2)
-3)
-
-Art. 103 Abs. 1 der Kantonsverfassung
-Art. 103 Abs. 3 der Kantonsverfassung
-
-9
-
-151.11
 Art. 31
-
-Ausserrhodische Gesetzessammlung
 
 Zweckverbände
 a) Begriff
@@ -597,7 +608,8 @@ Der Zweckverband ist eine Körperschaft des kantonalen öffentlichen
 Rechts mit eigener Rechtspersönlichkeit.
 2
 
-Mitglieder sind Gemeinden, die sich zur gemeinsamen Erfüllung einer (Einzweckverband) oder mehrerer (Mehrzweckverband) sachlich zusammenhängender Gemeindeaufgaben zusammenschliessen. Andere öffentlichrechtliche Körperschaften oder Anstalten können dem Zweckverband angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
+Mitglieder sind Gemeinden, die sich zur gemeinsamen Erfüllung einer (Einzweckverband) oder mehrerer (Mehrzweckverband) sachlich zusammenhängender Gemeindeaufgaben zusammenschliessen. Andere öffentlichrechtliche Körperschaften oder Anstalten können dem Zweckverband
+angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
 Art. 32
 
 b) Entstehung
@@ -607,6 +619,19 @@ b) Entstehung
 Der Zweckverband entsteht mit der Zustimmung aller beteiligten Gemeinden, Körperschaften und Anstalten zu den Statuten und deren Genehmigung
 durch den Regierungsrat1). Mit der Genehmigung erlangt der Zweckverband
 die Rechtspersönlichkeit. Änderungen der Statuten bedürfen der Zustimmung aller Beteiligten und Genehmigung durch den Regierungsrat.
+
+1)
+
+10
+
+Art.103 Abs. 2 der Kantonsverfassung; vgl. auch Art. 10 Abs. 2 und 3 des Gesetzes
+vom 24. April 1994 über die Einführung der Bundesgesetzeüber den Umweltschutz
+und über den Schutz der Gewässer (bGS 814.0)
+
+Ausserrhodische Gesetzessammlung
+
+151.11
+
 2
 
 Der Regierungsrat kann Gemeinden verpflichten, sich zu einem Zweckverband zusammenzuschliessen oder einem Zweckverband beizutreten, wenn
@@ -624,12 +649,6 @@ c)
 d)
 e)
 
-1)
-
-10
-
-c) Statuten
-
 Name, Mitglieder, Zweck und Sitz des Verbandes;
 die Organe des Verbandes, deren Zusammensetzung und Befugnisse;
 die Grundsätze der Finanzierung der Verbandsaufgaben und die Art
@@ -638,16 +657,10 @@ die Voraussetzungen und das Verfahren betreffend Beitritt und Austritt;
 das Verfahren zur Auflösung des Verbandes und der Verwendung des
 Vermögens bzw. Tragung der Schulden.
 
-Art.103 Abs. 2 der Kantonsverfassung; vgl. auch Art. 10 Abs. 2 und 3 des Gesetzes
-vom 24. April 1994 über die Einführung der Bundesgesetzeüber den Umweltschutz
-und über den Schutz der Gewässer (bGS 814.0)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 34
 1
 
-151.11
+c) Statuten
 
 d) Organe
 
@@ -679,7 +692,12 @@ den Statuten.
 4
 
 Die Kompetenzen der Stimmberechtigten der angeschlossenen Gemeinden sind zu wahren.
+11
+
+151.11
 Art. 36
+
+Ausserrhodische Gesetzessammlung
 
 f) Vorstand und Kontrollstelle
 
@@ -705,16 +723,6 @@ Ein Zweckverband mit Gemeinden anderer Kantone, anderen ausserkantonalen Körper
 Regierungsrat vorgängig mit diesen Kantonen eine Vereinbarung über das
 anwendbare Recht, die Aufsicht und den Rechtsschutz abgeschlossen hat.
 
-1)
-
-Vgl. Art. 1 Abs. 2 des Finanzhaushaltsgesetzes vom 30. April 1995 (bGS 612.0)
-
-11
-
-151.11
-
-Ausserrhodische Gesetzessammlung
-
 VI. Finanzhaushalt
 Art. 39
 
@@ -724,7 +732,7 @@ Finanzhaushalt
 
 1
 
-Die Gemeinden führen den Finanzhaushalt nach Massgabe der Bestimmungen des kantonalen Finanzhaushaltsgesetzes1).
+Die Gemeinden führen den Finanzhaushalt nach Massgabe der Bestimmungen des kantonalen Finanzhaushaltsgesetzes2).
 
 VII. Niederlassung und Aufenthalt
 Art. 40
@@ -736,11 +744,25 @@ Niederlassung und Aufenthalt
 1
 
 Der Kantonsrat kann im Rahmen der eidgenössischen und kantonalen Gesetzgebung Bestimmungen über die Meldepflicht und die Hinterlegung von
-Schriften erlassen2).
+Schriften erlassen3).
+
+1)
+
+Vgl. Art. 1 Abs. 2 des Finanzhaushaltsgesetzes vom 30. April 1995 (bGS 612.0)
+Finanzhaushaltsgesetz vom 30. April 1995 (bGS 612.0)
+3)
+Vgl. Verordnung vom 5. November 1979 über die Niederlassung und den Aufenthalt
+von Schweizern (bGS 122.12)
+2)
+
+12
+
+Ausserrhodische Gesetzessammlung
 
 VIII. Staatsaufsicht
 Art. 41
 
+151.11
 (8.)
 
 Aufsicht
@@ -748,7 +770,7 @@ Aufsicht
 1
 
 Die Gemeinden, Zweckverbände, andere Körperschaften und kommunale
-Anstalten des öffentlichen Rechts unterstehen der Aufsicht des Regierungsrates3).
+Anstalten des öffentlichen Rechts unterstehen der Aufsicht des Regierungsrates2).
 Art. 42
 
 Genehmigungspflicht
@@ -760,23 +782,7 @@ in einem Gesetz vorgesehen ist. Sie werden mit der Genehmigung rechtsgültig.
 2
 
 Genehmigungsbedürftige Reglemente der Gemeinden können beim zuständigen Departement zur Vorprüfung eingereicht werden.
-
-1)
-
-Finanzhaushaltsgesetz vom 30. April 1995 (bGS 612.0)
-Vgl. Verordnung vom 5. November 1979 über die Niederlassung und den Aufenthalt
-von Schweizern (bGS 122.12)
-3)
-Vgl. Art. 82 Abs. 2 der Kantonsverfassung
-2)
-
-12
-
-Ausserrhodische Gesetzessammlung
-
 Art. 43
-
-151.11
 
 Aufsichtsrechtliches Einschreiten
 
@@ -796,6 +802,16 @@ Der Regierungsrat kann Weisungen zur Herstellung des rechtmässigen Zustandes er
 Gemeindeorgane die erforderlichen Handlungen auf Kosten der Gemeinde
 vornehmen oder vornehmen lassen. Er kann gegen fehlbare Mitglieder von
 Gemeindebehörden, Beamte und Angestellte einschreiten.
+
+2)
+
+Vgl. Art. 82 Abs. 2 der Kantonsverfassung
+
+13
+
+151.11
+
+Ausserrhodische Gesetzessammlung
 
 IX. Rechtsschutz
 Art. 45
@@ -817,22 +833,7 @@ Gesetzes über das Verwaltungsverfahren2).
 
 Beschwerden wegen Verletzung des Stimmrechts sowie Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen richten sich nach den Bestimmungen des Gesetzes über die politischen
 Rechte3).
-
-1)
-
-Vgl. beispielsweise Art. 109 f. der Kantonsverfassung
-Gesetz vom 28. April 1985 über das Verwaltungsverfahren (bGS 143.5)
-3)
-Vgl. Art. 62 ff. des Gesetzes vom 24. April 1988 über die politischen Rechte (bGS
-131.12)
-2)
-
-13
-
-151.11
 Art. 46
-
-Ausserrhodische Gesetzessammlung
 
 Aufsichtsbeschwerde
 
@@ -853,7 +854,23 @@ Gemeinden
 Die Gemeinden passen ihre Gemeindeordnungen, soweit diese nicht mit
 den Bestimmungen dieses Gesetzes übereinstimmen, innert zwei Jahren
 nach Inkrafttreten dieses Gesetzes an.
+
+1)
+
+Vgl. beispielsweise Art. 109 f. der Kantonsverfassung
+Gesetz vom 28. April 1985 über das Verwaltungsverfahren (bGS 143.5)
+3)
+Vgl. Art. 62 ff. des Gesetzes vom 24. April 1988 über die politischen Rechte (bGS
+131.12)
+2)
+
+14
+
+Ausserrhodische Gesetzessammlung
+
 Art. 48
+
+151.11
 
 Bürgergemeinden
 
@@ -878,36 +895,28 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 1.
 2.
-1)
-2)
-3)
-
-14
-
-Änderung bisherigen Rechts
 
 Verordnung vom 31. Mai 1938 über die Gemeindekanzleien2): Aufgehoben
 Gesetz vom 24. April 1988 über die politischen Rechte3)
 
-Vgl. Art. 115 Abs. 1 der Kantonsverfassung
-VbGS 153.1 (aGS I/9)
-bGS 131.12; die Änderung wurde im betreffenden Erlass eingefügt.
-
-Ausserrhodische Gesetzessammlung
-
 Art. 51
+1
 
-151.11
+Änderung bisherigen Rechts
 
 Inkrafttreten
 
-1
-
 Dieses Gesetz tritt mit der Annahme durch die Stimmberechtigten4) in Kraft.
 
-4)
+1)
 
+Vgl. Art. 115 Abs. 1 der Kantonsverfassung
+VbGS 153.1 (aGS I/9)
+3)
+bGS 131.12; die Änderung wurde im betreffenden Erlass eingefügt.
+4)
 7. Juni 1998
+2)
 
 15
 
@@ -929,8 +938,16 @@ Inkrafttreten
 01.01.2011
 
 04.06.2012
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
 
 01.01.2014
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 16
 
@@ -941,6 +958,11 @@ Art. 15 Abs. 1, c)
 Art. 16 Abs. 1, d),
 4.
 Art. 15 Abs. 3, e)
+Art. 5a
+Art. 15 Abs. 1, b)
+Art. 15 Abs. 1, d)
+Art. 16 Abs. 1, d),
+3.
 
 Änderung
 geändert
@@ -955,8 +977,16 @@ Lf. Nr. / Abl.
 1173 / 2010, S. 1124
 
 geändert
+eingefügt
+geändert
+geändert
+geändert
 
 1224 / 2012, S. 704
+1348 / 2017, S. 1514
+1348 / 2017, S. 1514
+1348 / 2017, S. 1514
+1348 / 2017, S. 1514
 
 Ausserrhodische Gesetzessammlung
 
@@ -964,39 +994,64 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 5a
 Art. 6 Abs. 2
 Art. 12 Abs. 2
+Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, c)
+Art. 15 Abs. 1, d)
 Art. 15 Abs. 3, e)
+Art. 16 Abs. 1, d),
+3.
 Art. 16 Abs. 1, d),
 4.
 
 Beschluss
+04.12.2017
 20.08.2007
 22.03.2010
+04.12.2017
 13.09.2010
+04.12.2017
 04.06.2012
-13.09.2010
+04.12.2017
 
 Inkrafttreten
+01.03.2018
 30.10.2007
 01.01.2011
+01.03.2018
 01.01.2011
+01.03.2018
 01.01.2014
-01.01.2011
+01.03.2018
 
 Änderung
+eingefügt
 geändert
 aufgehoben
-aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
+1348 / 2017, S. 1514
 1008 / 2007, S. 837
 1175 / 2009, S. 1583
+1348 / 2017, S. 1514
 1173 / 2010, S. 1124
+1348 / 2017, S. 1514
 1224 / 2012, S. 704
+1348 / 2017, S. 1514
+
+13.09.2010
+
+01.01.2011
+
+aufgehoben
+
 1173 / 2010, S. 1124
 
 17
