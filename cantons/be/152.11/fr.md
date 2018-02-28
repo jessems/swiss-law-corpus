@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/128021/fr"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/128025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Ordonnance
 sur l'organisation du Conseil-exécutif (Ordonnance d'organisation CE;
 OO CE)
-du 18.10.1995 (état au 01.03.2014)
+du 18.10.1995 (état au 01.03.2018)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 50, lettre ade la loi du 20 juin 1995 sur l'organisation du Conseilexécutif et de l'administration (loi d'organisation, LOCA) 1),
+vu l'article 50, lettre ade la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
 arrête:
 
 1 Siège et jour de séance du Conseil-exécutif
@@ -31,17 +31,15 @@ Berne.
 Art. 2
 Jour de séance
 1
-En règle générale, le Conseil-exécutif tient sa séance hebdomadaire le
-mercredi. Pendant les sessions du Grand Conseil, il peut répartir les affaires
-sur deux séances qui ont lieu le mardi et le mercredi.
+En règle générale, le Conseil-exécutif tient sa séance hebdomadaire le mercredi. Pendant les sessions du Grand Conseil, il peut répartir les affaires sur
+deux séances qui ont lieu le mardi et le mercredi.
 2
 
 Il fixe chaque année les dates des séances ordinaires ainsi que des journées
 de réflexion.
 3
 
-Chaque membre du Conseil-exécutif peut demander au président ou à la
-présidente du gouvernement la convocation d'une séance.
+Chaque membre du Conseil-exécutif peut demander au président ou à la présidente du gouvernement la convocation d'une séance.
 
 2 Président ou présidente du gouvernement
 Art. 3
@@ -71,25 +69,20 @@ d
 
 constatation de la non-utilisation des délais référendaires,
 promotion d'officiers ou d'officières de l'armée,
-acceptation de démissions présentées par les représentants ou les
-représentantes de l'Etat dans des commissions,
-décisions concernant les logements de service (art. 57, 2e al. de
-l'ordonnance du 12 mai 1993 sur le personnel1)).
+acceptation de démissions présentées par les représentants ou les représentantes de l'Etat dans des commissions,
+décisions concernant les logements de service (art. 57, 2e al. de l'ordonnance du 12 mai 1993 sur le personnel1)).
 
 3 Délibérations
 Art. 4
 Décisions et événements importants
 1
-Le Conseil-exécutif prend en collège les décisions fondamentales et les
-décisions de grande portée. En font notamment partie la définition de la
-politique gouvernementale, les planifications fondamentales, les orientations à
-fixer dans les procédures législatives, les affaires financières et les décisions
-importantes en matière de personnel.
+Le Conseil-exécutif prend en collège les décisions fondamentales et les décisions de grande portée. En font notamment partie la définition de la politique
+gouvernementale, les planifications fondamentales, les orientations à fixer
+dans les procédures législatives, les affaires financières et les décisions importantes en matière de personnel.
 2
 
-Les membres du Conseil-exécutif informent à temps le collège des
-événements importants qui se sont produits dans les domaines ressortissant à
-leur Direction.
+Les membres du Conseil-exécutif informent à temps le collège des événements importants qui se sont produits dans les domaines ressortissant à leur
+Direction.
 Art. 5
 Récusation
 1
@@ -149,8 +142,7 @@ Il ou elle peut être remplacé(e) par un vice-chancelier ou une vice-chanceliè
 2
 
 Une fois traitées, les affaires sont transmises à la Chancellerie d'Etat avec les
-instructions nécessaires données par le chancelier ou la chancelière ou la
-personne qui le ou la remplace.
+instructions nécessaires données par le chancelier ou la chancelière ou la personne qui le ou la remplace.
 3
 
 La Chancellerie d'Etat établit une liste des affaires qui comporte le nom des
@@ -158,8 +150,7 @@ personnes présentes, le titre des affaires ainsi que des précisions éventuell
 sur leur traitement.
 4
 
-La collection des arrêtés du Conseil-exécutif tient lieu de procès-verbal de
-décisions.
+La collection des arrêtés du Conseil-exécutif tient lieu de procès-verbal de décisions.
 Art. 10 *
 Signature des décisions
 1
@@ -167,9 +158,7 @@ Les arrêtés du Conseil-exécutif ne sont signés que lorsqu’ils sont édict�
 sous forme de lettres.
 2
 
-Les arrêtés édictés sous forme de lettres sont signés en principe par le
-président ou la présidente du Conseil-exécutif et par le chancelier ou la
-chancelière.
+Les arrêtés édictés sous forme de lettres sont signés en principe par le pré sident ou la présidente du Conseil-exécutif et par le chancelier ou la chancelière.
 
 152.11
 
@@ -215,8 +204,7 @@ Art. 15
 Affaires contestées
 1
 Lorsque l'affaire est contestée, elle est soumise au vote. L'ordre des votes est
-régi par les dispositions y relatives du Règlement du Grand Conseil,
-applicables par analogie.
+régi par les dispositions y relatives du Règlement du Grand Conseil, applicables par analogie.
 2
 
 Chaque membre a le droit de faire mentionner dans la liste des affaires qu'il
@@ -265,16 +253,14 @@ collège et ne disposent pas d'un pouvoir de décision propre.
 3
 
 Les procès-verbaux et les documents de travail des cellules de réflexion sont
-à la disposition de tous les membres du Conseil-exécutif ainsi que du
-chancelier ou de la chancelière.
+à la disposition de tous les membres du Conseil-exécutif ainsi que du chance lier ou de la chancelière.
 
 7 Rapports avec les Directions
 Art. 20
 Délai pour l'attribution des Directions; suppléance
 1
-Après chaque élection de renouvellement général, le Conseil-exécutif
-procède à l'attribution des Directions lors de la première séance de la
-législature.
+Après chaque élection de renouvellement général, le Conseil-exécutif procède à l'attribution des Directions lors de la première séance de la législature.
+
 1)
 
 RSB 152.01
@@ -286,51 +272,48 @@ RSB 152.01
 2
 
 Lorsqu'il s'agit d'une élection complémentaire, cette attribution a lieu lors de la
-première séance qui suit l'entrée en fonctions de la personne élue ou des
-personnes élues.
+première séance qui suit l'entrée en fonctions de la personne élue ou des personnes élues.
 3
 
-Le Conseil-exécutif désigne un suppléant ou une suppléante pour chaque
-directeur ou directrice (art. 8 LOCA1)).
+Le Conseil-exécutif désigne un suppléant ou une suppléante pour chaque directeur ou directrice (art. 8 LOCA1)).
 4
 
 Dans des cas spéciaux, le Conseil-exécutif peut désigner un suppléant ou
 une suppléante extraordinaire.
 5
 
-Le Conseil-exécutif peut assigner temporairement à l'un de ses membres
-certaines unités administratives d'une autre Direction.
+Le Conseil-exécutif peut assigner temporairement à l'un de ses membres certaines unités administratives d'une autre Direction.
 Art. 21
 Conflits de compétence
 1
-Les conflits de compétence entre les Directions sont tranchés par le Conseilexécutif sur la base d'un rapport de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques ou, si celle-ci est impliquée dans le
+Les conflits de compétence entre les Directions sont tranchés par le Conseilexécutif sur la base d'un rapport de la Direction de la justice, des affaires communales et des affaires ecclésiastiques ou, si celle-ci est impliquée dans le
 conflit, de la Chancellerie d'Etat.
 2
 
 En cas de conflit entre la Chancellerie d'Etat et la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques, le président ou la
-présidente désigne la Direction qui se chargera de présenter le rapport.
+affaires communales et des affaires ecclésiastiques, le président ou la présidente désigne la Direction qui se chargera de présenter le rapport.
 Art. 22
 Outils de direction
 1
-Le Conseil-exécutif institue à titre d'outils de direction la Conférence des
-secrétaires généraux et la Conférence des ressources.
-2
+Le Conseil-exécutif institue les outils de direction suivants: *
+a*
+b*
+c*
+d*
 
-Il fixe dans un règlement les attributions et l'organisation de ces deux
-conférences, qui peuvent se réunir en une conférence générale.
+la Conférence des secrétaires généraux (CSG),
+le comité stratégique TIC (CST),
+la Conférence cantonale des achats (CCA),
+la Conférence des responsables du personnel des Directions, de la Chancellerie d'Etat, de la Justice et des hautes écoles (PEKO),
+e * la Conférence des finances et du controlling (FICON),
+f * la Conférence des statistiques.
+2
+Il règle plus en détail leur domaine d'activité et leur organisation par voie d'ordonnance ou de règlement. *
 Art. 23
 Calendrier des actes législatifs
 1
 La Chancellerie d'Etat établit le calendrier des actes législatifs soumis au
 Grand Conseil.
-Art. 24 *
-Suivi législatif
-1
-Tous les projets d’actes législatifs sont soumis à l’examen formel et matériel
-du Service de législation, des affaires jurassiennes et du bilinguisme de la
-Chancellerie d’Etat.
 
 1)
 
@@ -340,12 +323,18 @@ RSB 152.01
 
 152.11
 
+Art. 24 *
+Suivi législatif
+1
+Tous les projets d’actes législatifs sont soumis à l’examen formel et matériel
+du Service de législation, des affaires jurassiennes et du bilinguisme de la
+Chancellerie d’Etat.
+
 8 Dispositions finales
 Art. 25
 Modification d'un acte législatif
 1
-L'ordonnance du 11 novembre 1987 sur le crédit du Conseil-exécutif 2) est
-modifiée comme suit:
+L'ordonnance du 11 novembre 1987 sur le crédit du Conseil-exécutif 1) est modifiée comme suit:
 Art. 26
 Abrogation d'actes législatifs
 1
@@ -354,9 +343,8 @@ Les actes législatifs suivants sont abrogés:
 2.
 
 Règlement du 29 décembre 1942 sur le Conseil-exécutif,
-Ordonnance du 15 mai 1970 concernant la délégation d'attributions
-administratives du Conseil-exécutif (Modifications des prescriptions
-légales fixant la compétence).
+Ordonnance du 15 mai 1970 concernant la délégation d'attributions administratives du Conseil-exécutif (Modifications des prescriptions légales
+fixant la compétence).
 
 Art. 27
 Entrée en vigueur
@@ -365,7 +353,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1996.
 
 Berne, le 18 octobre 1995
 
-2)
+1)
 
 RSB 152.061
 
@@ -387,9 +375,16 @@ Décision
 13.03.2013
 13.03.2013
 19.02.2014
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.08.2008
 01.01.2009
@@ -398,6 +393,14 @@ vigueur
 01.10.2013
 01.10.2013
 01.03.2014
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Elément
 
@@ -413,6 +416,14 @@ Art. 7 al. 1
 Art. 10
 Art. 10a
 Art. 24
+Art. 22 al. 1
+Art. 22 al. 1, a
+Art. 22 al. 1, b
+Art. 22 al. 1, c
+Art. 22 al. 1, d
+Art. 22 al. 1, e
+Art. 22 al. 1, f
+Art. 22 al. 2
 
 première version
 modifié
@@ -420,6 +431,14 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 modifié
 
@@ -431,6 +450,14 @@ modifié
 13-19
 13-19
 14-28
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 
 9
 
@@ -448,6 +475,14 @@ Art. 8 al. 1
 Art. 10
 Art. 10a
 Art. 11 al. 2
+Art. 22 al. 1
+Art. 22 al. 1, a
+Art. 22 al. 1, b
+Art. 22 al. 1, c
+Art. 22 al. 1, d
+Art. 22 al. 1, e
+Art. 22 al. 1, f
+Art. 22 al. 2
 Art. 24
 
 18.10.1995
@@ -457,10 +492,17 @@ Art. 24
 13.03.2013
 13.03.2013
 02.07.2008
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 19.02.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.2009
 01.10.2013
@@ -468,6 +510,14 @@ vigueur
 01.10.2013
 01.10.2013
 01.08.2008
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 01.03.2014
 
 Modification
@@ -482,6 +532,14 @@ modifié
 introduit
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
 
 95-82
 08-122
@@ -490,4 +548,12 @@ modifié
 13-19
 13-19
 08-73
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 14-28
