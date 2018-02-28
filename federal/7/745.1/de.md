@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)"
 short: "PBG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20180101-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 745.1
 
 (Personenbeförderungsgesetz, PBG)
-vom 20. März 20091 (Stand am 1. Januar 2018)
+vom 20. März 20091 (Stand am 1. März 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 87, 92, 95 Absatz 1 und 122 der Bundesverfassung2,
@@ -140,8 +140,7 @@ von Konzessionen.7
 2
 
 Fassung gemäss Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
 Personenbeförderungsgesetz
 
@@ -210,16 +209,15 @@ der Branche gewährleistet.
 3 Das BAV kann die Konzession oder die Bewilligung entziehen, wenn das Unter-
 
 nehmen:
+a.
+
+die ihm verliehenen Rechte nicht oder nur teilweise ausübt; oder
 
 3
 
 745.1
 
 Personenbeförderung
-
-a.
-
-die ihm verliehenen Rechte nicht oder nur teilweise ausübt; oder
 
 b.
 
@@ -280,12 +278,9 @@ f.
 
 Die vorgesehene Finanzierung und der voraussichtliche wirtschaftliche Erfolg lassen erwarten, dass die für das Angebot erforderlichen Bauten, Anlagen und Fahrzeuge nach den Erfordernissen der Betriebssicherheit unterhalten und genügend abgeschrieben werden können.
 
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
 Personenbeförderungsgesetz
 
@@ -351,8 +346,7 @@ Schadenersatz verlangen.
 
 11
 
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
 5
 
@@ -435,8 +429,7 @@ e.
 
 die Haftungsgemeinschaft und den gegenseitigen Rückgriff.
 
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
 Personenbeförderungsgesetz
 
@@ -579,8 +572,7 @@ Mal keinen gültigen Fahrausweis vorweist.
 
 8
 
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
 
 Personenbeförderungsgesetz
 
@@ -872,10 +864,8 @@ sowie für ausländische Unternehmen mit geringem Streckenanteil in der Schweiz.
 
 12
 
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 Aufgehoben durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
@@ -904,16 +894,10 @@ Anteile, soweit keine andere Übereinkunft getroffen wird, nach der Verkehrsbedi
 tung beteiligt werden.
 Art. 30a21
 
-Zahlungsrahmen
+Verpflichtungskredit
 
-1 Die Bundesversammlung beschliesst für die Abgeltung der ungedeckten Kosten
-
-des bestellten Verkehrsangebots jeweils für vier Jahre einen Zahlungsrahmen und
-dessen zeitliche Aufteilung.
-2 Der
-
-Zahlungsrahmen wird bei der jährlichen Beratung des Voranschlages des
-Bundes berücksichtigt.
+Die Bundesversammlung beschliesst für die Abgeltung der ungedeckten Kosten des
+bestellten Verkehrsangebots jeweils für vier Jahre einen Verpflichtungskredit.
 Art. 3122
 
 Finanzhilfen
@@ -932,24 +916,6 @@ Einrichtungen Beiträge leisten sowie unverzinsliche Darlehen gewähren.
 
 bereich die rückzahlbaren Darlehen in bedingt rückzahlbare Darlehen umwandeln
 oder deren Rückzahlungen sistieren.
-
-20
-21
-22
-
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-13
-
-745.1
-
-Personenbeförderung
-
 Art. 31a23
 
 Verkehrsangebot und Bestellverfahren
@@ -957,7 +923,27 @@ Verkehrsangebot und Bestellverfahren
 1 Das Verkehrsangebot und die Abgeltung im regionalen Personenverkehr werden
 
 aufgrund von Planrechnungen der Unternehmen im Voraus von den Bestellern und
-dem Unternehmen in einer schriftlichen Angebotsvereinbarung festgelegt. Die Planrechnungen sind auf bestehende Zielvereinbarungen oder Vergabevereinbarungen
+dem Unternehmen in einer schriftlichen Angebotsvereinbarung festgelegt. Die Plan-
+
+20
+21
+
+22
+23
+
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Fassung gemäss Ziff. I des BG vom 16. Juni
+2017, in Kraft seit 1. März 2018 (AS 2018 869; BBl 2016 8817).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+13
+
+745.1
+
+Personenbeförderung
+
+rechnungen sind auf bestehende Zielvereinbarungen oder Vergabevereinbarungen
 abzustützen.
 2 Der Bundesrat regelt das Bestellverfahren sowie die Grundsätze für das Verkehrs-
 
@@ -1017,22 +1003,7 @@ Art. 31b24
 Periodizität des Bestellverfahrens
 
 Das Bestellverfahren wird alle zwei Jahre durchgeführt. Das BAV stimmt das Bestellverfahren mit der Fahrplanperiode ab.
-
-23
-24
-
-14
-
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-Personenbeförderungsgesetz
-
 Art. 31c25
-
-745.1
 
 Ausschreibungsplanung
 
@@ -1040,6 +1011,19 @@ Ausschreibungsplanung
 
 kehr auf der Strasse und auf der Schiene, insbesondere die Gründe und den Zeitpunkt der Ausschreibung eines Verkehrsangebotes, in einer Ausschreibungsplanung
 fest. Dabei berücksichtigen sie in ihren Überlegungen die lokalen und regionalen
+
+24
+25
+
+14
+
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+Personenbeförderungsgesetz
+
+745.1
+
 Erfordernisse und Bedürfnisse. Sie nehmen darin auch Linien auf, die sie gemeinsam ausschreiben, jedoch nicht gemeinsam bestellen.
 2 Die Ausschreibungsplanung erfolgt pro Kanton. Die Federführung liegt bei den
 
@@ -1096,17 +1080,15 @@ bestellten regionalen Personenverkehrs auf der Schiene ausschreiben.
 4 Bestehende Verkehrsangebote können nur ausgeschrieben werden, wenn sie vor-
 
 gängig in die Ausschreibungsplanung aufgenommen wurden.
+5 Die Besteller können auch dann gemeinsam Verkehrsangebote ausschreiben, wenn
 
-25
+diese nur von den Kantonen ohne Bundesbeteiligung bestellt werden.
+
 26
 27
 
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
 15
 
@@ -1114,9 +1096,6 @@ Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
 
 Personenbeförderung
 
-5 Die Besteller können auch dann gemeinsam Verkehrsangebote ausschreiben, wenn
-
-diese nur von den Kantonen ohne Bundesbeteiligung bestellt werden.
 Art. 32a28
 
 Ausschreibung von Verkehrsangeboten mit Linienabschnitten
@@ -1154,13 +1133,6 @@ der Strasse wird ausgeschrieben, wenn eine Konzession neu erteilt werden soll.
 2 Während der Dauer der Konzession schreiben die Besteller das bestellte Verkehrs-
 
 angebot aus, wenn das Unternehmen:
-
-28
-29
-30
-
-16
-
 a.
 
 die ihm verliehenen Rechte nicht oder nur teilweise ausübt oder seine aus
@@ -1177,21 +1149,25 @@ die in einer Vergabevereinbarung verlangte Verbesserung von Preis, Qualität
 oder Quantität des Verkehrsangebots nicht erfüllt und die Vereinbarung als
 Sanktion eine Ausschreibung vorsieht.
 
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-Personenbeförderungsgesetz
-
-745.1
-
 3 Bei der Erneuerung der Konzession schreiben die Besteller das bestellte Verkehrs-
 
 angebot aus, wenn ihre Ausschreibungsplanung dies vorsieht.
+
+28
+29
+30
+
+16
+
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+Personenbeförderungsgesetz
+
 Art. 32d31
+
+745.1
 
 Verfahrensgrundsätze
 
@@ -1255,19 +1231,6 @@ b.
 
 den Bestellern falsche Auskünfte erteilt hat;
 
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-17
-
-745.1
-
-Personenbeförderung
-
 c.
 
 Steuern oder Sozialabgaben nicht bezahlt hat;
@@ -1279,8 +1242,16 @@ den Verfahrensgrundsätzen zuwiderhandelt;
 e.
 
 Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen oder erheblich beeinträchtigen;
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
+17
+
+745.1
 f.
+
+Personenbeförderung
 
 sich in einem Konkursverfahren befindet.
 
@@ -1333,25 +1304,7 @@ den Verzicht auf eine Ausschreibung aufgrund einer Ausnahme nach Artikel 32 Absa
 2 Es kann die Verfügung nach Absatz 1 Buchstabe b zusammen mit der Verfügung
 
 nach Absatz 1 Buchstabe c oder d eröffnen.
-
-34
-35
-36
-
-18
-
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-Personenbeförderungsgesetz
-
 Art. 32j37
-
-745.1
 
 Veröffentlichung
 
@@ -1360,7 +1313,23 @@ Veröffentlichung
 c, d und e.
 2 Der Bundesrat regelt die Ausnahmen und bezeichnet das Publikationsorgan.
 
+34
+35
+36
+37
+
+18
+
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+Personenbeförderungsgesetz
+
 Art. 32k38
+
+745.1
 
 Vergabevereinbarung
 
@@ -1400,29 +1369,6 @@ Zielvereinbarung
 Besteller können für bestellte Verkehrsangebote, die nicht ausgeschrieben
 werden, mit dem betroffenen Unternehmen eine Zielvereinbarung abschliessen.
 
-37
-38
-39
-40
-41
-
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-19
-
-745.1
-
-Personenbeförderung
-
 2 Die
 
 Zielvereinbarung kann namentlich Leistungsziele zu Qualität, Quantität,
@@ -1433,6 +1379,22 @@ dass die Ziele nicht erreicht werden.
 3 Sie kann ein Bonus-Malus-System über die Qualität und über finanzielle Kenn-
 
 zahlen enthalten.
+38
+39
+40
+41
+
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+19
+
+745.1
+
+Personenbeförderung
+
 4 Sie wird für eine Dauer von mindestens zwei Fahrplanperioden abgeschlossen.
 
 Art. 33a42
@@ -1472,6 +1434,13 @@ Ausweis des Spartenerfolgs
 Erträgen und den von Bund und Kantonen erbrachten finanziellen Leistungen nicht
 decken kann, verantwortet es den Fehlbetrag selbst. Es trägt diesen auf die neue
 Rechnung vor.
+2 Übersteigen die Erträge und die von Bund und Kantonen erbrachten finanziellen
+
+Leistungen die Gesamtaufwendungen einer abgeltungsberechtigten Verkehrssparte,
+so weist das Unternehmen mindestens zwei Drittel dieses Überschusses der Spezialreserve zur Deckung künftiger Fehlbeträge abgeltungsberechtigter Verkehrssparten
+zu. Erreicht die Spezialreserve der Verkehrssparten 25 Prozent des Jahresumsatzes
+der abgeltungsberechtigten Verkehrssparten oder beträgt sie 12 Millionen Franken,
+so steht der Gewinn dem Unternehmen zur freien Verfügung.
 
 42
 43
@@ -1480,8 +1449,7 @@ Rechnung vor.
 
 20
 
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 Aufgehoben durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 742.101
@@ -1491,13 +1459,6 @@ Personenbeförderungsgesetz
 
 745.1
 
-2 Übersteigen die Erträge und die von Bund und Kantonen erbrachten finanziellen
-
-Leistungen die Gesamtaufwendungen einer abgeltungsberechtigten Verkehrssparte,
-so weist das Unternehmen mindestens zwei Drittel dieses Überschusses der Spezialreserve zur Deckung künftiger Fehlbeträge abgeltungsberechtigter Verkehrssparten
-zu. Erreicht die Spezialreserve der Verkehrssparten 25 Prozent des Jahresumsatzes
-der abgeltungsberechtigten Verkehrssparten oder beträgt sie 12 Millionen Franken,
-so steht der Gewinn dem Unternehmen zur freien Verfügung.
 3 Beendet
 
 das Unternehmen seine Tätigkeit in abgeltungsberechtigten Verkehrssparten, so muss es die Spezialreserve auflösen.
@@ -1537,14 +1498,17 @@ Streitigkeiten
 1 Entsprechen die Rechnungen und Ausweise nicht den Artikeln 35–37, so trifft das
 
 BAV nach Anhörung des Unternehmens die nötigen Verfügungen.
+2 Wird die Genehmigung wegen Anständen über die Verwendung des Reingewinnes
+
+verweigert, so darf über den strittigen Betrag erst verfügt werden, wenn die Sache
+rechtskräftig entschieden ist.
 
 46
 
 47
 48
 
-Fassung des zweiten Satzes durch Ziff. I 9 des BG vom 17. März 2017 über das
-Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205;
+Fassung des zweiten Satzes durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205;
 BBl 2016 4691).
 Fassung gemäss Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 Berichtigung des letzten Satzes der RedK vom 31. Aug. 2016, veröffentlicht am
@@ -1553,14 +1517,9 @@ Berichtigung des letzten Satzes der RedK vom 31. Aug. 2016, veröffentlicht am
 21
 
 745.1
+Art. 39
 
 Personenbeförderung
-
-2 Wird die Genehmigung wegen Anständen über die Verwendung des Reingewinnes
-
-verweigert, so darf über den strittigen Betrag erst verfügt werden, wenn die Sache
-rechtskräftig entschieden ist.
-Art. 39
 
 Revisionsstelle
 
@@ -1607,6 +1566,9 @@ Vertragliche Haftungsbeschränkungen
 
 Tarifbestimmungen und Vereinbarungen zwischen dem Unternehmen und der
 Kundschaft, welche die Haftung des Unternehmens im Voraus ganz oder teilweise
+ausschliessen oder die Beweislast der Kundschaft übertragen, sind nichtig. Der
+Transportvertrag bleibt im Übrigen gültig.
+
 49
 
 22
@@ -1615,11 +1577,9 @@ SR 220
 
 Personenbeförderungsgesetz
 
-745.1
-
-ausschliessen oder die Beweislast der Kundschaft übertragen, sind nichtig. Der
-Transportvertrag bleibt im Übrigen gültig.
 Art. 45
+
+745.1
 
 Klageberechtigung
 
@@ -1691,18 +1651,17 @@ das Gepäck äusserlich nicht erkennbar beschädigt ist, der Schaden binnen
 der vom Bundesrat festgelegten Fristen festgestellt wird und die berechtigte
 Person nachweist, dass der Schaden in der Zeit zwischen der Annahme zum
 Transport und der Ablieferung entstanden ist;
-23
-
-745.1
-
-Personenbeförderung
 
 e.
 
 eine sofortige Meldung nach Absatz 2 nicht möglich ist, weil die Station
 nicht besetzt ist und das Unternehmen keine Einrichtung zur Kommunikation mit einer besetzten Station zur Verfügung stellt.
+23
 
+745.1
 Art. 48
+
+Personenbeförderung
 
 Verjährung
 
@@ -1748,6 +1707,8 @@ Aufsichtsbehörde
 Die Personenbeförderung im öffentlichen Verkehr untersteht der Aufsicht des BAV.
 Es ist befugt, Beschlüsse und Anordnungen von Organen oder Dienststellen der
 Unternehmen aufzuheben oder ihre Durchführung zu verhindern, wenn sie gegen
+dieses Gesetz, die Konzession, die Bewilligung oder internationale Vereinbarungen
+verstossen oder wichtige Landesinteressen verletzen.
 
 50
 51
@@ -1759,11 +1720,9 @@ SR 741.01
 
 Personenbeförderungsgesetz
 
-745.1
-
-dieses Gesetz, die Konzession, die Bewilligung oder internationale Vereinbarungen
-verstossen oder wichtige Landesinteressen verletzen.
 Art. 53
+
+745.1
 
 Datenbearbeitung durch das BAV
 
@@ -1814,6 +1773,13 @@ Bewilligung nach den Artikeln 6–8 wahrnehmen. Das Unternehmen bleibt für die
 Einhaltung der Datenschutzvorschriften verantwortlich.
 3 Die Aufsicht richtet sich nach Artikel 27 DSG.
 
+Art. 55
+
+Videoüberwachung
+
+1 Die Unternehmen können zum Schutz der Reisenden, des Betriebes und der Infra-
+
+struktur eine Videoüberwachung einrichten.
 52
 
 53
@@ -1822,8 +1788,7 @@ Einhaltung der Datenschutzvorschriften verantwortlich.
 Zweiter Satz eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten
 Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603;
 BBl 2011 911).
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 235.1
 
 25
@@ -1832,13 +1797,6 @@ SR 235.1
 
 Personenbeförderung
 
-Art. 55
-
-Videoüberwachung
-
-1 Die Unternehmen können zum Schutz der Reisenden, des Betriebes und der Infra-
-
-struktur eine Videoüberwachung einrichten.
 2 Sie können Dritte, auf die sie den Sicherheitsdienst übertragen haben, mit der
 
 Videoüberwachung beauftragen. Die Unternehmen sind für die Einhaltung der
@@ -1877,11 +1835,6 @@ Art. 5756
 
 1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
-55
-56
-
-26
-
 a.
 
 ohne Konzession oder Bewilligung Personen befördert;
@@ -1894,8 +1847,17 @@ c.
 
 Personen befördert und dabei einer Verfügung mit Strafandrohung nach diesem Artikel zuwiderhandelt.
 
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+2 Wer fahrlässig handelt, wird mit Busse bis zu 50 000 Franken bestraft.
+3 Auf Antrag wird mit Busse bestraft, wer vorsätzlich oder fahrlässig ohne gültigen
+
+Fahrausweis oder andere Berechtigung ein Fahrzeug benützt.
+
+55
+56
+
+26
+
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
 
@@ -1903,10 +1865,6 @@ Personenbeförderungsgesetz
 
 745.1
 
-2 Wer fahrlässig handelt, wird mit Busse bis zu 50 000 Franken bestraft.
-3 Auf Antrag wird mit Busse bestraft, wer vorsätzlich oder fahrlässig ohne gültigen
-
-Fahrausweis oder andere Berechtigung ein Fahrzeug benützt.
 4 Auf Antrag wird mit Busse bestraft, wer vorsätzlich:
 
 a.
@@ -1961,11 +1919,6 @@ Verfolgung von Amtes wegen
 
 Nach dem Strafgesetzbuch59 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
 werden:
-
-57
-58
-59
-
 a.
 
 Angestellte von Unternehmen mit einer Konzession oder Bewilligung nach
@@ -1976,18 +1929,6 @@ b.
 Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe
 betraut sind.
 
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3205; BBl 2013 7185).
-SR 311.0
-
-27
-
-745.1
-
-Personenbeförderung
-
 Art. 6060
 
 Zuständigkeit
@@ -1995,6 +1936,27 @@ Zuständigkeit
 1 Das BAV ist zuständig für die Verfolgung und Beurteilung von Übertretungen
 
 nach Artikel 57 Absätze 1 und 2.61
+
+57
+58
+59
+60
+61
+
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+SR 311.0
+Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+
+27
+
+745.1
+
+Personenbeförderung
+
 2 Die Kantone sind zuständig für die Verfolgung und Beurteilung von Übertretungen
 
 nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.62
@@ -2037,8 +1999,16 @@ Meldepflicht
 Polizei- und Strafbehörden sowie die Zollstellen melden der zuständigen Behörde
 alle Verstösse, die eine Massnahme nach Artikel 61 nach sich ziehen könnten.
 
-60
-61
+13. Abschnitt: Schlussbestimmungen
+Art. 63
+
+Vollzug
+
+1 Der
+
+Bundesrat erlässt die Ausführungsvorschriften. Er regelt insbesondere die
+Einzelheiten der Transportverträge.
+
 62
 63
 64
@@ -2046,10 +2016,6 @@ alle Verstösse, die eine Massnahme nach Artikel 61 nach sich ziehen könnten.
 
 28
 
-Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3205; BBl 2013 7185).
 Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
 SR 313.0
@@ -2061,16 +2027,6 @@ Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 Personenbeförderungsgesetz
 
 745.1
-
-13. Abschnitt: Schlussbestimmungen
-Art. 63
-
-Vollzug
-
-1 Der
-
-Bundesrat erlässt die Ausführungsvorschriften. Er regelt insbesondere die
-Einzelheiten der Transportverträge.
 
 2 Er setzt die für den Vollzug dieses Gesetzes zu erhebenden Abgaben fest.
 3 Er kann Bestimmungen über die Aufbewahrungsfrist und die Versteigerung von
@@ -2094,12 +2050,6 @@ nach Artikel 29 Absatz 1 Buchstabe e nicht erfüllen, dürfen bis drei Jahre nac
 Inkrafttreten dieses Gesetzes im Amt bleiben, ohne dass das Unternehmen deswegen
 den Anspruch auf Abgeltungen verliert.
 Art. 6667
-
-Übergangsbestimmung zur Änderung vom 16. März 2012
-
-Der Bundesrat unterbreitet der Bundesversammlung den ersten Zahlungsrahmen
-nach Artikel 30a innerhalb von sechs Monaten nach Verabschiedung der Botschaft
-über die nächste Legislaturplanung.
 Art. 6768
 
 Übergangsbestimmung zur Änderung vom 17. März 2017
@@ -2112,13 +2062,14 @@ Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft69
 
 66
 67
+
 68
 69
 
 [AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2, 2006 5753
 Anhang Ziff. 2]
-Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Aufgehoben durch Ziff. I des BG vom 16. Juni
+2017, mit Wirkung seit 1. März 2018 (AS 2018 869; BBl 2016 8817).
 Eingefügt durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 BRB vom 4. Nov. 2009 (AS 2009 5597)
 
