@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180227-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1314,7 +1314,7 @@ nach Absatz 1, sofern sie sich in Behältern befinden, die ausschliesslich dem T
 20
 
 Bereinigt gemäss Anhang 4 Ziff. 45 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469). Die Berichtigung vom 27. Febr. 2018 betrifft nur den italienischen Text (AS 2018 939).
+1. Mai 2007 (AS 2007 1469).
 
 Chemikalien-Risikoreduktions-Verordnung
 
