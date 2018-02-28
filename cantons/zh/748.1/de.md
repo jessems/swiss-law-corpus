@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "748.1"
 title: "Gesetz über den Flughafen Zürich"
 lang: "de"
-version: "2008-03-01"
-source: "https://zh.odat.ch/cc/748.1-060.html"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/748.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22467"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -122,11 +122,15 @@ Der Regierungsrat nimmt die Rechte und Pflichten des Staates als Aktionär wahr.
 
 Der Regierungsrat ernennt die Vertreterinnen und Vertreter des Staates im Verwaltungsrat und beruft sie ab.
 
-###### § 19 Weisungsrecht des Staates
+###### § 19[^8] Weisungsrecht des Staates
 
 <sup>1</sup> Für Beschlüsse des Verwaltungsrates, welche Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^6] mit wesentlichen Auswirkungen auf die Fluglärmbelastung betreffen, erteilt der Regierungsrat der Staatsvertretung im Verwaltungsrat Weisungen.
 
-<sup>2</sup> Weisungen betreffend die Zustimmung zu Gesuchen an den Bund über die Änderung der Lage und Länge der Pisten genehmigt der Kantonsrat in der Form des referendumsfähigen Beschlusses.[^8]
+<sup>2</sup> Soll die Staatsvertretung einem Gesuch über die Änderung der Lage und Länge der Pisten zustimmen, so beantragt der Regierungsrat dem Kantonsrat vorgängig die Genehmigung der entsprechenden Weisung.
+
+<sup>3</sup> Der Beschluss des Kantonsrates untersteht dem fakultativen Referendum unabhängig davon, ob der Kantonsrat die Weisung des Regierungsrates genehmigt oder ablehnt.
+
+<sup>4</sup> Lehnen die Stimmberechtigten den ablehnenden Beschluss des Kantonsrates ab, so gilt die Weisung des Regierungsrates an die Staatsvertretung im Verwaltungsrat als genehmigt.
 
 ###### § 20 Anteile im Eigentum des Staates
 
@@ -154,6 +158,12 @@ Der Staat verfügt so lange über eine Beteiligung von mehr als 50 Prozent des s
 
 <sup>2</sup> Eine Vereinbarung regelt die Abgeltung durch die Gesellschaft.
 
+# Übergangsbestimmung zur Änderung vom 5. September 2016
+
+(OS 73, 75)
+
+Im Zeitpunkt der Inkraftsetzung beim Kantonsrat hängige Genehmigungsanträge gemäss § 19 werden nach neuem Recht behandelt.
+
 [^1]: OS 56, 29.
 [^2]: In Kraft seit 1. März 2000 (OS 56, 55).
 [^3]: ABl 1998, 967.
@@ -161,5 +171,6 @@ Der Staat verfügt so lange über eine Beteiligung von mehr als 50 Prozent des s
 [^5]: Eingefügt durch G vom 26. März 2007 (OS 63, 47; ABl 2006, 36). In Kraft seit 1. März 2008.
 [^6]: Aufgehoben; OS 52, 376.
 [^7]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
-[^8]: Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003 (OS 57, 342).
+[^8]: Fassung gemäss G vom 5. September 2016 (OS 73, 75; ABl 2015-11-06). In Kraft seit 1. März 2018.
 [^9]: Text siehe OS 56, 32.
+[^10]: Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003 (OS 57, 342).
