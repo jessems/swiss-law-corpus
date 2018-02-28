@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/611-096.html"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/611-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -343,7 +343,7 @@ Die Ausgabenbewilligung erfolgt
 - a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwingend erforderlich ist und namentlich der Beschaffung und Erneuerung der für die Verwaltungstätigkeit erforderlichen personellen und sachlichen Mittel dient,
 - b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
 - c. [^9] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
-- d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens betrifft.
+- d. [^10] sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 3 Millionen Franken betrifft.
 
 ###### § 38[^3] Verpflichtungskredit – a. Zweck
 
@@ -389,7 +389,7 @@ Wird ein vom Kantonsrat oder von den Stimmberechtigten bewilligter Verpflichtung
 
 <sup>3</sup> Der Kantonsrat genehmigt die Abrechnung.
 
-###### § 43a[^10] Zahlungsfristen
+###### § 43a[^11] Zahlungsfristen
 
 <sup>1</sup> Rechnungen für Leistungen werden innerhalb von 30 Tagen nach Eingang bezahlt, sofern keine kürzere Zahlungsfrist vereinbart wird. Erfordert die Rechnung für eine Bauleistung eine externe Vorprüfung, beträgt die Zahlungsfrist längstens 45 Tage.
 
@@ -472,7 +472,7 @@ Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals a
 - c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
 - d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
 
-<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.[^11]
+<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.[^12]
 
 ## III. Konsolidierte Rechnung
 
@@ -546,11 +546,11 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 - c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens,
 - d. die Erstellung der Staatsfinanzstatistik.
 
-<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^12]
+<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^13]
 
-# F. Lotteriefonds und Sportfonds[^13]
+# F. Lotteriefonds und Sportfonds[^14]
 
-###### § 61[^13] Lotteriefonds
+###### § 61[^14] Lotteriefonds
 
 <sup>1</sup> Der Kanton führt einen Lotteriefonds.
 
@@ -564,11 +564,11 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 
 <sup>1</sup> Der Kanton führt einen Sportfonds.
 
-<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.[^14]
+<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.[^15]
 
 <sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
 
-# G. Schlussbestimmungen[^15]
+# G. Schlussbestimmungen[^16]
 
 ###### § 63[^3] Aufhebung bisherigen Rechts
 
@@ -582,12 +582,12 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^16]: . . .[^17]
-- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^18]: . . .[^17]
-- c. [^19] Das Kantonsratsgesetz vom 5. April 1981[^20]: . . .[^17]
-- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^21]: . . .[^17]
-- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^22]: . . .[^17]
-- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^23]: . . .[^17]
+- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^17]: . . .[^18]
+- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^19]: . . .[^18]
+- c. [^20] Das Kantonsratsgesetz vom 5. April 1981[^21]: . . .[^18]
+- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^22]: . . .[^18]
+- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^23]: . . .[^18]
+- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^24]: . . .[^18]
 
 # Übergangsbestimmungen zum Inkraftsetzungsbeschluss vom 12. März 2008
 
@@ -618,18 +618,19 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^7]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
 [^8]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
 [^9]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
-[^10]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
-[^11]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
-[^12]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-[^13]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^14]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
-[^15]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^16]: LS 131.1.
-[^17]: Text siehe OS 62, 354.
-[^18]: LS 132.2.
-[^19]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
-[^20]: LS 171.1.
-[^21]: LS 175.2.
-[^22]: LS 211.1.
-[^23]: LS 614.
-[^24]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
+[^10]: Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
+[^11]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^12]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
+[^13]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
+[^14]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^15]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
+[^16]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^17]: LS 131.1.
+[^18]: Text siehe OS 62, 354.
+[^19]: LS 132.2.
+[^20]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
+[^21]: LS 171.1.
+[^22]: LS 175.2.
+[^23]: LS 211.1.
+[^24]: LS 614.
+[^25]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
