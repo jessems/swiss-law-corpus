@@ -4,8 +4,8 @@ sr: "813.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 lang: "en"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20170501-en-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20180301/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20180301-en-pdf-a.pdf"
 format: "pdf"
 ---
 
