@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/117698/fr"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/117700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’encouragement des activités culturelles (OEAC)
-du 13.11.2013 (état au 01.01.2017)
+du 13.11.2013 (état au 01.03.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 38 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1),
@@ -267,23 +267,23 @@ La compétence en matière d’octroi de subventions et de rejet de demandes
 de subvention est fonction du montant demandé.
 2
 
-a
-
 Cette compétence relève de
+
+a*
+
 la section compétente de l’Office de la culture pour les subventions d’un
-montant inférieur ou égal à 10 000 francs,
+montant inférieur ou égal à 10'000 francs,
 
 423.411.1
 
 6
 
-b
+b*
 
-l’Office de la culture pour les subventions d’un montant supérieur à 10 000
-francs et inférieur ou égal à 20 000 francs,
-c
-la Direction de l’instruction publique pour les subventions d’un montant
-supérieur à 20 000 francs et inférieur ou égal à 200 000 francs.
+l’Office de la culture pour les subventions d’un montant supérieur à 10'000
+francs et inférieur ou égal à 50'000 francs,
+c * la Direction de l’instruction publique pour les subventions d’un montant
+supérieur à 50'000 francs et inférieur ou égal à 200'000 francs.
 2a
 Le délégué ou la déléguée aux affaires francophones et bilingues de l’Office
 de la culture octroie, à la place de la section compétente, les subventions d'un
@@ -1129,6 +1129,9 @@ Décision
 09.09.2015
 28.10.2015
 21.12.2016
+06.12.2017
+06.12.2017
+06.12.2017
 
 Entrée en vigueur
 01.01.2014
@@ -1146,6 +1149,9 @@ Entrée en vigueur
 01.11.2015
 01.01.2016
 01.01.2017
+01.03.2018
+01.03.2018
+01.03.2018
 
 Elément
 
@@ -1168,6 +1174,9 @@ Art. A1-5
 Art. A1-6
 Art. A1-1 al. 2
 Art. 16 al. 2a
+Art. 16 al. 2, a
+Art. 16 al. 2, b
+Art. 16 al. 2, c
 
 première version
 introduit
@@ -1184,6 +1193,9 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
 
 13-103
 14-50
@@ -1200,6 +1212,9 @@ introduit
 15-63
 15-89
 17-002
+18-003
+18-003
+18-003
 
 423.411.1
 
@@ -1211,6 +1226,9 @@ Elément
 Décision
 
 Texte législatif
+Art. 16 al. 2, a
+Art. 16 al. 2, b
+Art. 16 al. 2, c
 Art. 16 al. 2a
 Titre A1
 Titre A1
@@ -1227,6 +1245,9 @@ Art. A1-5
 Art. A1-6
 
 13.11.2013
+06.12.2017
+06.12.2017
+06.12.2017
 21.12.2016
 14.05.2014
 09.09.2015
@@ -1244,6 +1265,9 @@ Art. A1-6
 
 Entrée en vigueur
 01.01.2014
+01.03.2018
+01.03.2018
+01.03.2018
 01.01.2017
 01.07.2014
 01.11.2015
@@ -1264,6 +1288,9 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -1280,6 +1307,9 @@ modifié
 modifié
 
 13-103
+18-003
+18-003
+18-003
 17-002
 14-50
 15-63

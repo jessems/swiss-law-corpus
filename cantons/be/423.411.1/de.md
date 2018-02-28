@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/117698/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/117700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.01.2017)
+vom 13.11.2013 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -263,16 +263,14 @@ Die Zuständigkeit für die Gewährung von Beiträgen und die Ablehnung von
 Beitragsgesuchen richtet sich nach dem beantragten Beitrag.
 2
 
-a
-
 Zuständig ist
 
-für Beiträge bis 10 000 Franken die zuständige Abteilung des Amtes für
+a*
+
+für Beiträge bis 10'000 Franken die zuständige Abteilung des Amtes für
 Kultur,
-b
-für Beiträge über 10 000 bis 20 000 Franken das Amt für Kultur,
-c
-für Beiträge über 20 000 bis 200 000 Franken die Erziehungsdirektion.
+b * für Beiträge über 10'000 bis 50'000 Franken das Amt für Kultur,
+c * für Beiträge über 50'000 bis 200'000 Franken die Erziehungsdirektion.
 2a
 Für Beiträge bis 10'000 Franken, die den zweisprachigen Amtsbezirk Biel
 betreffen, ist die oder der Beauftragte für französischsprachige und zweisprachige Angelegenheiten des Amtes für Kultur anstelle der Abteilung zuständig. *
@@ -1084,6 +1082,9 @@ Beschluss
 09.09.2015
 28.10.2015
 21.12.2016
+06.12.2017
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.01.2014
@@ -1101,6 +1102,9 @@ Inkrafttreten
 01.11.2015
 01.01.2016
 01.01.2017
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 Erlass
@@ -1118,6 +1122,9 @@ Art. A1-5
 Art. A1-6
 Art. A1-1 Abs. 2
 Art. 16 Abs. 2a
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
+Art. 16 Abs. 2, c
 
 Änderung
 Erstfassung
@@ -1135,6 +1142,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 13-103
@@ -1152,6 +1162,9 @@ BAG-Fundstelle
 15-63
 15-89
 17-002
+18-003
+18-003
+18-003
 
 21
 
@@ -1160,6 +1173,9 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
+Art. 16 Abs. 2, c
 Art. 16 Abs. 2a
 Titel A1
 Titel A1
@@ -1177,6 +1193,9 @@ Art. A1-6
 
 Beschluss
 13.11.2013
+06.12.2017
+06.12.2017
+06.12.2017
 21.12.2016
 14.05.2014
 09.09.2015
@@ -1194,6 +1213,9 @@ Beschluss
 
 Inkrafttreten
 01.01.2014
+01.03.2018
+01.03.2018
+01.03.2018
 01.01.2017
 01.07.2014
 01.11.2015
@@ -1211,6 +1233,9 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1228,6 +1253,9 @@ geändert
 
 BAG-Fundstelle
 13-103
+18-003
+18-003
+18-003
 17-002
 14-50
 15-63
