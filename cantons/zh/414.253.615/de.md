@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-02-01"
-source: "https://zh.odat.ch/cc/414.253.615-091.html"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/414.253.615-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,7 +37,7 @@ Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren und zu den zu
 <sup>2</sup> Der Masterstudiengang Soziale Arbeit kann in den folgenden Vertiefungen durchgeführt werden:
 
 - a. [^4] Soziale Probleme und Lebensführung: Theorien – Analysen – Interventionen,
-- b. Professions- und Methodenentwicklung,
+- b. [^5] Professionalität weiterentwickeln,
 - c. [^4] Soziale Arbeit im Kontext Sozialpolitik, Recht und Ökonomie,
 - d. Gesellschaftlicher Wandel und die Organisation Sozialer Arbeit.
 
@@ -114,9 +114,11 @@ Der Mastertitel wird vergeben, wenn die Masterarbeit bestanden ist und insgesamt
 - b. [^4] 42 Credits im Vertiefungsstudium,
 - c. [^4] 18 Credits im Abschlussstudium.
 
-###### § 14 Abschlussnote
+###### § 14[^5] Abschlussnote
 
-Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden einfach gewichtet. Eine Ausnahme bildet die Note des Moduls «Master-Thesis-Modul 2», die für das Master-Gesamtprädikat dreifach gewichtet wird.
+<sup>1</sup> Die Abschlussnote setzt sich aus allen promotionsrelevanten Modulnoten zusammen.
+
+<sup>2</sup> Die Modulnoten werden nach Credits gewichtet.
 
 # E. Schlussbestimmung
 
@@ -124,9 +126,9 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Di
 
 Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften vom 8. August 2008.
 
-# F. Übergangsbestimmung zur Änderung vom 22. Juni 2015[^5]
+# F. Übergangsbestimmung zur Änderung vom 22. Juni 2015[^6]
 
-###### § 16[^5]
+###### § 16[^6]
 
 Studierende, welche ihr Studium vor dem Frühlingssemester 2016 begonnen haben, schliessen ihr Studium nach der Änderung vom 22. Juni 2015 ab. Davon ausgenommen sind die folgenden Studierenden:
 
@@ -153,4 +155,5 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^2]: Inkrafttreten: 1. Oktober 2014.
 [^3]: LS 414.252.3.
 [^4]: Fassung gemäss B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft seit 1. Februar 2016.
-[^5]: Eingefügt durch B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft seit 1. Februar 2016.
+[^5]: Fassung gemäss B vom 16. November 2017 (OS 73, 88; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^6]: Eingefügt durch B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft seit 1. Februar 2016.
