@@ -4,14 +4,14 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accord du 3 décembre 2015 entre le Conseil fédéral suisse et le Gouvernement de la République d'Autriche sur la coopération en matière d'affaires consulaires (avec annexes)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20170101-fr-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20180301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.191.111.631
 
-Traduction1
+Traduction
 
 Accord
 entre le Conseil fédéral suisse et le Gouvernement
@@ -20,7 +20,7 @@ d’affaires consulaires
 Conclu le 3 décembre 2015
 Entré en vigueur par échange de notes le 1er avril 2016
 
-(Etat le 1er janvier 2017)
+(Etat le 1er mars 2018)
 
 Le Conseil fédéral suisse,
 représenté par le Chef du Département fédéral des affaires étrangères,
@@ -29,14 +29,14 @@ le Gouvernement de la République d’Autriche,
 représenté par le Ministre fédéral pour l’Europe, l’intégration et les affaires
 étrangères,
 dénommés ci-après les Parties,
-en application de l’art. 8 de la Convention de Vienne du 24 avril 1963 sur les relations consulaires2 («Convention de Vienne»), en vertu duquel des représentations
+en application de l’art. 8 de la Convention de Vienne du 24 avril 1963 sur les relations consulaires1 («Convention de Vienne»), en vertu duquel des représentations
 consulaires peuvent également exercer des fonctions consulaires pour le compte
 d’un Etat tiers;
 animés du désir de fournir aux ressortissants des prestations consulaires efficaces
 dans un souci de service au citoyen;
 souhaitant actualiser et approfondir la coopération en matière consulaire convenue
 dans l’accord bilatéral du 3 septembre 1979 sur la collaboration dans le domaine
-consulaire3;
+consulaire2;
 sont convenus de ce qui suit:
 
 Chapitre 1
@@ -54,12 +54,11 @@ Parties n’a pas de représentation. Elles peuvent également fournir des prest
 consulaires pour le compte de l’autre Partie dans les Etats de résidence où chacune
 des deux Parties dispose de représentations assurant des prestations consulaires,
 mais où il se révèle judicieux de confier la fourniture de ces prestations à l’autre
+
 RO 2016 1059
 1
-Texte original allemand.
-2
 RS 0.191.02
-3
+2
 [RO 1980 593]
 
 1
@@ -80,7 +79,7 @@ Champ d’application de l’accord
 les deux nationalités.
 2. Sauf opposition de l’Etat de résidence, l’Accord s’applique également aux ressortissants de la Principauté de Liechtenstein, dans la mesure où la Suisse fournit pour
 eux des prestations consulaires en vertu de l’échange de notes daté des 21 et
-24 octobre 19194.
+24 octobre 19193.
 Art. 3
 
 Notification du transfert de fonctions consulaires
@@ -115,7 +114,7 @@ ses droits et de ses intérêts (principe de subsidiarité).
 en règle générale à celles qui nécessitent la comparution personnelle d’un ressortissant des Parties auprès d’une représentation dans l’Etat de résidence et ne peuvent
 donc être accomplies uniquement par correspondance. Les représentations de chacune des Parties accordent la protection consulaire aux ressortissants de l’autre
 Partie dans la même mesure et aux mêmes conditions qu’à leurs propres nationaux.
-4
+3
 
 2
 
@@ -202,7 +201,7 @@ Les représentations sont habilitées à délivrer aux ressortissants de l’aut
 attestations sur des faits dont elles ont dûment établi la véracité, si ces attestations
 sont destinées à être utilisées exclusivement dans l’Etat d’origine de leur bénéficiaire. Les dispositions de la Convention européenne du 7 juin 1968 relative à la
 suppression de la légalisation des actes établis par les agents diplomatiques ou
-consulaires5 sont réservées.
+consulaires4 sont réservées.
 Art. 10
 
 Autres prestations de nature administrative
@@ -221,7 +220,7 @@ des coûts administratifs ordinaires
 
 Les représentations perçoivent les émoluments et tarifs consulaires prescrits par les
 dispositions nationales pertinentes de la Partie concernée.
-5
+4
 
 4
 
@@ -428,12 +427,12 @@ proche, interprètes;
 
 c)
 
-privation de liberté: intervenir en faveur d’un traitement conforme à la
-dignité humaine et du respect des droits fondamentaux de la personne détenue; se renseigner auprès des autorités de l’Etat de résidence sur les motifs
-de la privation de liberté, informer la personne détenue sur ses droits à la
-défense, l’aider à trouver un avocat, lui signaler la possibilité d’un transfèrement dans le pays d’origine, informer, si la personne détenue le souhaite,
-des proches ou certains tiers de sa privation de liberté; rendre visite en prison
-à la personne détenue;
+privation de liberté: intervenir en faveur d’un traitement conforme à la dignité humaine et du respect des droits fondamentaux de la personne détenue;
+se renseigner auprès des autorités de l’Etat de résidence sur les motifs de la
+privation de liberté, informer la personne détenue sur ses droits à la défense,
+l’aider à trouver un avocat, lui signaler la possibilité d’un transfèrement dans
+le pays d’origine, informer, si la personne détenue le souhaite, des proches
+ou certains tiers de sa privation de liberté; rendre visite en prison à la personne détenue;
 
 d)
 
@@ -447,14 +446,14 @@ e)
 
 prêts d’urgence: donner des conseils concernant les virements depuis le pays
 d’origine vers l’étranger; accorder des prêts d’urgence remboursables et des
-libéralités jusqu’à concurrence des montants maximaux prévus, pour
-financer le rapatriement, apporter une aide transitoire en attendant la pre-
+libéralités jusqu’à concurrence des montants maximaux prévus, pour financer le rapatriement, apporter une aide transitoire en attendant la première
 
 Coopération en matière d’affaires consulaires. Ac. avec l’Autriche
 
 0.191.111.631
 
-mière possibilité de retour ou couvrir les frais d’hospitalisation et de consultation médicale.
+possibilité de retour ou couvrir les frais d’hospitalisation et de consultation
+médicale.
 
 3. Aide sociale
 a)
@@ -480,22 +479,24 @@ des données biométriques et examineront les bases légales nécessaires à cet
 
 Relations diplomatiques et consulaires. Missions spéciales
 
-Annexe II6
+Annexe II5
 
 Liste des pays d’accueil où le transfert des fonctions consulaires
-est assuré.
+est assuré
 A) Prise en charge par l’Autriche
-
-Europe
-
 Représentation par l’Ambassade
 
 Représentation par CoH
 
-Chisinau (Moldavie)
+Représentation
+ad-hoc/d’urgence
+
+Europe
 
 Crète (Grèce)
 Madère (Portugal)
+
+Chisinau (Moldavie)
 
 Afrique
 
@@ -506,26 +507,12 @@ Amérique
 Scarborough (Tobago)
 Basseterre (Saint-Christophe
 et Niévès)
-Castries (Sainte-Lucie)
-
-Asie
-
-Représentation
-ad-hoc/d’urgence
-
-Malé (Maldives)
 
 B) Prise en charge par la Suisse
 Représentation par l’Ambassade
 
 Représentation par Consul
 honoraire
-
-Dar-es-Salaam (Tanzanie)
-
-Bissau (Guinée-Bissau)
-Freetown (Sierra Leone)
-Monrovia (Liberia)
 
 Europe
 Afrique
@@ -534,6 +521,11 @@ Ad-hoc/représentation
 d’urgence
 
 Corfou (Grèce)
+Dar-es-Salaam (Tanzanie)
+
+Bissau (Guinée-Bissau)
+Freetown (Sierra Leone)
+Monrovia (Liberia)
 
 Amérique
 
@@ -543,11 +535,14 @@ Maracaibo (Venezuela)
 
 Asie
 
+Doha (Qatar)
 Bali (Indonésie)
 
-Doha (Qatar)
-
 Océanie
+
+5
+
+10
 
 Apia (Samoa)
 Papeete (Thaiti)
@@ -555,9 +550,5 @@ Suva (Fidji)
 
 Wellington (NouvelleZélande)
 
-6
-
-10
-
-Nouvelle teneur selon la mod. adoptée par le Comité mixte le 21 avr. 2016, en vigueur
-depuis le 1er janv. 2017 (RO 2017 3659).
+Nouvelle teneur selon l’échange de notes des 28 fév. et 31 juil. 2018, en vigueur depuis le
+1er mars 2018 (RO 2018 2999).

@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Abkommen vom 3. Dezember 2015 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Österreich über die Zusammenarbeit in konsularischen Angelegenheiten (mit Anhängen)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20170101-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ die Zusammenarbeit in konsularischen Angelegenheiten
 Abgeschlossen am 3. Dezember 2015
 In Kraft getreten durch Notenaustausch am 1. April 2016
 
-(Stand am 1. Januar 2017)
+(Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
 vertreten durch den Vorsteher des Eidgenössischen Departements für auswärtige
@@ -442,16 +442,18 @@ Anhang II5
 Liste der Empfangsstaaten, in denen die Übertragung
 konsularischer Aufgaben wahrgenommen wird
 A) Übernahme durch Österreich
-Europa
-
 Vertretung durch Botschaft
+
+Europa
 
 Vertretung durch HK
 
-Kischinau (Moldau)
+Ad-hoc/Notfall Vertretung
 
 Kreta (Griechenland)
 Madeira (Portugal)
+
+Kischinau (Moldau)
 
 Afrika
 
@@ -461,13 +463,6 @@ Amerika
 
 Scarborough (Tobago)
 Basseterre (St. Kitts & Nevis)
-Castries (St. Lucia)
-
-Asien
-
-Ad-hoc/Notfall Vertretung
-
-Malé (Malediven)
 
 B) Übernahme durch die Schweiz
 Vertretung durch Botschaft
@@ -495,12 +490,14 @@ Maracaibo (Venezuela)
 
 Asien
 
-Bali (Indonesien)
-Papeete (Thaiti)
-
 Doha (Katar)
+Bali (Indonesien)
 
 Ozeanien
+
+5
+
+10
 
 Apia (Samoa)
 Papeete (Thaiti)
@@ -508,9 +505,5 @@ Suva (Fidschi)
 
 Wellington (Neuseeland)
 
-5
-
-10
-
-Fassung gemäss der durch den Gemischten Ausschuss angenommenen Änd. vom
-21. April 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3659).
+Fassung gemäss Notenaustausch vom 28. Febr. und 31. Juli 2018, in Kraft seit
+1. März 2018 (AS 2018 2999).
