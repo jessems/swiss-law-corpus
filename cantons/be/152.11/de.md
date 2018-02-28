@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/128021/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/128025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation des Regierungsrates (Organisationsverordnung
 RR; OrV RR)
-vom 18.10.1995 (Stand 01.03.2014)
+vom 18.10.1995 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 50 Buchstabe a des Gesetzes vom 20. Juni 1995 über die
@@ -279,15 +279,21 @@ Bei Kompetenzkonflikten zwischen der Justiz-, Gemeinde- und Kirchendirektion und
 Art. 22
 Führungsinstrumente
 1
-Der Regierungsrat setzt die Generalsekretärenkonferenz und die Ressourcenkonferenz als Führungsinstrumente ein.
-2
+Der Regierungsrat setzt folgende Führungsinstrumente ein: *
+a*
+b*
+c*
+d*
 
-Er legt den Tätigkeitsbereich und die Organisationen dieser beiden Konferenzen, die zu einer Gesamtstabskonferenz zusammentreten können, in einem
-Reglement fest.
-Art. 23
-Vorlagenplanung
-1
-Die Staatskanzlei erstellt für die Erlasse, die dem Grossen Rat vorgelegt werden, einen Terminkalender (Vorlagenplanung).
+die Generalsekretärenkonferenz (GSK),
+den Strategischen ICT-Ausschuss (SIA),
+die Kantonale Beschaffungskonferenz (KBK),
+die Konferenz der Personalverantwortlichen der Direktionen, der Staatskanzlei, der Justiz und der Hochschulen (PEKO),
+e * die Finanz- und Controllingkonferenz (FICON),
+f * die Statistikkonferenz.
+2
+Er regelt ihren Tätigkeitsbereich und ihre Organisation durch Verordnung oder
+durch Reglement näher. *
 
 1)
 
@@ -297,6 +303,10 @@ BSG 152.01
 
 152.11
 
+Art. 23
+Vorlagenplanung
+1
+Die Staatskanzlei erstellt für die Erlasse, die dem Grossen Rat vorgelegt werden, einen Terminkalender (Vorlagenplanung).
 Art. 24 *
 Begleitende Rechtsetzung
 1
@@ -348,6 +358,14 @@ Beschluss
 13.03.2013
 13.03.2013
 19.02.2014
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 
 Inkrafttreten
 01.01.1996
@@ -358,6 +376,14 @@ Inkrafttreten
 01.10.2013
 01.10.2013
 01.03.2014
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 Erlass
@@ -368,6 +394,14 @@ Art. 7 Abs. 1
 Art. 10
 Art. 10a
 Art. 24
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a
+Art. 22 Abs. 1, b
+Art. 22 Abs. 1, c
+Art. 22 Abs. 1, d
+Art. 22 Abs. 1, e
+Art. 22 Abs. 1, f
+Art. 22 Abs. 2
 
 Änderung
 Erstfassung
@@ -376,6 +410,14 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 
@@ -388,6 +430,14 @@ BAG-Fundstelle
 13-19
 13-19
 14-28
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 
 9
 
@@ -402,6 +452,14 @@ Art. 8 Abs. 1
 Art. 10
 Art. 10a
 Art. 11 Abs. 2
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a
+Art. 22 Abs. 1, b
+Art. 22 Abs. 1, c
+Art. 22 Abs. 1, d
+Art. 22 Abs. 1, e
+Art. 22 Abs. 1, f
+Art. 22 Abs. 2
 Art. 24
 
 Beschluss
@@ -412,6 +470,14 @@ Beschluss
 13.03.2013
 13.03.2013
 02.07.2008
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 19.02.2014
 
 Inkrafttreten
@@ -422,6 +488,14 @@ Inkrafttreten
 01.10.2013
 01.10.2013
 01.08.2008
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 01.03.2014
 
 Änderung
@@ -430,6 +504,14 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -442,4 +524,12 @@ BAG-Fundstelle
 13-19
 13-19
 08-73
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 14-28
