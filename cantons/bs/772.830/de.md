@@ -1,231 +1,298 @@
 ---
 jurisdiction: "BS"
 number: "772.830"
-title: "Verordnung betreffend Wassertarife"
+title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Wasser"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/15946/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/15950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3722"
 format: "pdf"
 ---
 
-Wassertarife: Verordnung
-
 772.830
 
-Verordnung betreffend Wassertarife
-Vom 30. Oktober 1990 (Stand 1. Januar 2010)
-Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz über die Versorgung des Kantons Basel-Stadt mit
-Energie und Trinkwasser durch die Industriellen Werke Basel (IWBGesetz) vom 21. April 1988 1),
-beschliesst nachfolgende Verordnung:
+Wasser: Gebührentarif
 
-§ 1. 2) Allgemeiner Wassertarif
-1.1. Anwendung
-Dieser Tarif gilt für alle Benützerinnen und Benützer der Wasserversorgung; vorbehalten bleibt die Verrechnung nach §§ 2 und 3.
-1.2.
+Gebührentarif der IWB Industrielle Werke Basel betreffend
+Wasser
+Vom 9. Februar 2018 (Stand 1. März 2018)
+Der Verwaltungsrat der IWB Industrielle Werke Basel,
+gestützt auf § 10 Abs. 2 lit. h, § 23 Abs. 1 lit. b und § 23 Abs. 1 lit. c
+des Gesetzes über die Industriellen Werke Basel (IWB-Gesetz) vom
+11. Februar 2009 1),
+beschliesst:
 
+§ 1
+
+Allgemeiner Wassertarif
+
+Anwendung
+Dieser Tarif gilt für alle Benützerinnen und Benützer der Wasserversorgung; vorbehalten bleibt die Verrechnung nach §§ 2, 3 und 4.
+2
 Wasserpreis
-Der Wasserpreis besteht aus einem Einheitspreis pro bezogenen Kubikmeter Wasser und einem Grundpreis, der von der Nenngrösse des
-Wasserzählers bestimmt wird.
+Der Wasserpreis besteht aus einem Einheitspreis pro bezogenen Kubikmeter Wasser und einem Grundpreis, der anhand des Spitzendurchflusses auf der Anschlussleitung zum einzelnen Wasserzähler
+bestimmt wird.
+3
+Einheitspreis
+Der Einheitspreis beträgt Fr. 1.36/m³.
+4
+Grundpreis
+1
 
-1.2.1. Einheitspreis
+Leistungsbereich
 
-CHF 1.46/m3
+Spitzendurchfluss
 
-1.2.2. Grundpreis
-CHF 60.–/(m3/h)/Jahr
+Jährlicher Grundpreis
+
+Leistungsbereich 1
+
+bis 3.24 m³/h
+
+Fr. 300
+
+Leistungsbereich 2
+
+3.25-4.32 m³/h
+
+Fr. 420
+
+Leistungsbereich 3
+
+4.33-5.4 m³/h
+
+Fr. 600
+
+Leistungsbereich 4
+
+5.41-9.00 m³/h
+
+Fr. 1'200
+
+Leistungsbereich 5
+
+9.01-11.52 m³/h
+
+Fr. 1'800
+
+Leistungsbereich 6
+
+11.53-19.80 m³/h
+
+Fr. 2'100
+
+Leistungsbereich 7
+
+19.81-36.00 m³/h
+
+Fr. 4'200
+
+Leistungsbereich 8
+
+36.01-54 m³/h
+
+Fr. 6'600
+
+Leistungsbereich 9
+
+54.01-90.00 m³/h
+
+Fr. 10'800
+
+Leistungsbereich 10
+
+90.01-252.00 m³/h
+
+Fr. 21'000
+
 Für Einfamilienhäuser mit bis zu fünf Räumen mit Wasseranschluss
-wird eine Zählerleistung von 3 m3/h verrechnet.
-1.3. Besondere Bestimmungen
-1.3.1. Die Ablesung erfolgt in der Regel jährlich, mit viermonatlichen
-Akontozahlungen, die je ungefähr einem Drittel der Jahresrechnung
-entsprechen.
-1.3.2. Die Abrechnung gewerblicher und industrieller Bezüger kann monatlich erfolgen.
+wird ein jährlicher Grundpreis von Fr. 180 verrechnet.
 
 1)
 
-2)
+SG 772.300.
 
-Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz über die Industriellen Werke Basel (IWB-Gesetz) vom 11. 2. 2009 (SG 772.300).
-§ 1: Ziff. 1.1., 1.2., 1.3.1. und 1.3.2. in der Fassung des RRB vom 5. 12. 2006
-(wirksam seit 1. 1. 2007); Ziff. 1.2.1. und 1.2.2. in der Fassung des RRB vom 23.
-6. 2009 (wirksam seit 1. 7. 2009).
 1
 
 772.830
-§ 2. 3)
-2.1.
+5
 
 Energie- und Wasserversorgung
 
+Besondere Bestimmungen
+a)
+Die Ablesung erfolgt in der Regel jährlich, mit viermonatlichen Akontozahlungen, die je ungefähr einem Drittel der
+Jahresrechnung entsprechen.
+b)
+Die Abrechnung gewerblicher und industrieller Bezüger
+kann monatlich erfolgen.
+
+§ 2
+
 Sondertarife
+
 Anwendung
 Diese Tarife gelten für die Benützerinnen und Benützer der Wasserversorgung, die Wasser für besondere Zwecke einsetzen.
-
-2.2. Temporäre Wasserabgabe
-2.2.1.
-2.2.2. Grundpreis: Zählermiete
+2
+Temporäre Wasserabgabe
+a)
+Einheitspreis
+Fr. 1.36/m³
+b)
+Grundpreis: Zählerpreis
+Fr 1.25/Zähler/Tag
+c)
 Fixkostenanteil (pro Ausleihung oder Jahr)
-2.3. Wasserabgabe für Kleingärten
-2.3.1.
-
+Fr. 150.3
+Wasserabgabe für Kleingärten
+a)
 Einheitspreis
-
-CHF 1.46/m3
-
-CHF 1.25/Zähler/Tag
-CHF 150.–
-Einheitspreis
-
-CHF 1.46/m3
-
-2.3.2. Grundpreis
-CHF 150.–/Jahr
+Fr. 1.36/m³
+b)
+Grundpreis
+Fr. 150.-/Jahr
 (Die Entleerung der Leitung zum Schutz des Zählers vor dem Einfrieren hat die Benützerin oder der Benützer vorzunehmen.)
-2.4. Sprinkleranlagen
-2.4.1.
+4
+Sprinkleranlagen
+a)
+Einheitspreis (Zur Brandverhütung und bekämpfung verwendetes Wasser wird nicht
+verrechnet.)
+Fr. -.b)
+Grundpreis (Nach Anschlussleistung der Anlage)
+Fr. 65.-/(m³/h)/Jahr
+5
+Klima- und Kühlanlagen
+a)
 Einheitspreis
-(Zur Brandverhütung und -bekämpfung verwendetes Wasser wird
-nicht verrechnet.)
-2.4.2. Grundpreis
-(Nach Anschlussleistung der Anlage)
-2.5. Klima- und Kühlanlagen
-2.5.1.
-
-CHF 65.–/(m3/h)/Jahr
-
+Fr. 1.36/m³
+b)
+Grundpreis
+Fr. 60.-/(m³/h)/Jahr
+Grundpreis nach Anschlussleistung der Anlage, Minimalpreis Fr.
+600.- pro Anlage
+6
+Rohwasserabgabe
+a)
 Einheitspreis
+Fr. -.60/m³
+b)
+Grundpreis
+gemäss § 1 Abs. 4
+1
 
-2.5.2. Grundpreis
-CHF 60.–/(m /h)/Jahr
-(Nach Anschlussleistung der Anlage, Minimalpreis
-CHF 600.–
-pro Anlage)
-3
+§ 3
+1
 
-2.6. Rohwasserabgabe
-2.6.1. Einheitspreis
-2.6.2. Grundpreis
+Sondertarif Brauchwasser
 
-3)
+Tarif
+Sockeltarif für den Mindestbezug von 50'000 m³
 
 2
 
-CHF –.–
+Einheitspreis: ab
+50'000 bis 100'000 m³
 
-CHF –.60/m3
-CHF 60.–/(m3/h)/Jahr
+Grundpreis
 
-§ 2: Ziff. 2.1., 2.2.2., 2.4.1., 2.7.1., 2.7.3. und 2.7.4. in der Fassung des RRB vom
-5. 12. 2006 (wirksam seit 1. 1. 2007); Ziff. 2.2.1., 2.3.1., 2.3.2., 2.4.2., 2.5.1.,
-2.5.2., 2.6.1., 2.6.2. und 2.7.2. in der Fassung des RRB vom 23. 6. 2009 (wirksam
-seit 1. 7. 2009).
+Fr. 50'000.-/Jahr
+Fr. 1.00/m³
+gemäss § 1 Abs. 4
+Bedingungen für die Brauchwasser-Lieferung:
+a)
+Mindestbezug von 50'000 m³/Jahr;
+b)
+Separates Brauchwassernetz mit Brauchwasserzählern in den
+Gebäuden der Kundin und des Kunden;
+c)
+Abschaltbar bei Engpässen in der Trinkwasserversorgung;
+d)
+Es wird keine Trinkwasserqualität garantiert.
 
-CHF 1.46/m3
+2
 
-Wassertarife: Verordnung
+Wasser: Gebührentarif
 
 772.830
 
-2.7. Brauchwasserabgabe
-2.7.1. Sockeltarif für den Mindestbezug
-von 50'000m3
-Einheitspreis:
-ab 50'000 bis 100'000 m3
-ab 100'000 m3
-
-CHF 1.00/ m3
-gemäss Spezialvertrag
-
-2.7.2. Grundpreis
-
-CHF 60.–/(m3/h)/Jahr
-
-CHF 50'000.–/Jahr
-
-2.7.3. Bedingungen für die Brauchwasser-Lieferung:
-–
-Mindestbezug von 50'000 m3/Jahr
-–
-Separates Brauchwassernetz mit Brauchwasserzählern in den
-Gebäuden der Kundin und des Kunden
-–
-Abschaltbar bei Engpässen in der Trinkwasserversorgung
-–
-Es wird keine Trinkwasserqualität garantiert
-2.7.4. Das unverschmutzte Brauchwasser muss über eine Sauberwasserableitung oder in einen Vorfluter abgeführt werden. Verschmutztes
+Das unverschmutzte Brauchwasser muss über eine Sauberwasserableitung oder in einen Vorfluter abgeführt werden. Verschmutztes
 Brauchwasser ist über die ARA abzuleiten. Entsprechende Bewilligungen der zuständigen kantonalen Verwaltung sind vorgängig einzuholen.
-§ 3. 4)
+3
+
+§ 4
 
 Spezialverträge
 
-3.1. Bei einem Trinkwasserbezug von mehr als 120'000 m3 pro Jahr kann
+Bei einem Trinkwasserbezug von mehr als 120'000 m³ pro Jahr kann
 der Wasserpreis durch einen Spezialvertrag festgelegt werden.
-3.2. Bei einem reinen Brauchwasserbezug von mehr als 100'000 m3 pro
+2
+Bei einem reinen Brauchwasserbezug von mehr als 100'000 m³ pro
 Jahr kann der Wasserpreis durch einen Spezialvertrag festgelegt werden.
-3.3.
+1
 
-4)
-
-§ 3: Ziff. 3. 1. und 3.2. in der Fassung des RRB vom 21. 11. 2006 (wirksam seit
-26. 11. 2006); Ziff. 3.3. aufgehoben durch Abschn. I Ziff. 8 der Verordnung zur
-Einführung des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010,
-SG 772.301).
-3
-
-772.830
-§ 4. 5)
-
-Energie- und Wasserversorgung
+§ 5
 
 Spezielle Bestimmungen
 
-4.1. Wasserverbrauch für öffentliche Zwecke
-4.1.1.
+Wasserverbrauch für öffentliche Zwecke
+a)
 Die Gebühren für das Wasser der öffentlichen Brunnen, das
-Schwemmen der Strassen und das Begiessen oder Spülen anderer öffentlicher Anlagen werden dem jeweiligen Gemeinwesen in Rechnung
-gestellt.
-4.1.2. Dieser Wasserverbrauch ist den IWB mit 75% des Einheitspreises
-nach § 1 zu vergüten.
-4.2. Brunnbriefe
-4.2.1.
+Schwemmen der Strassen und das Begiessen oder Spülen
+anderer öffentlicher Anlagen werden dem jeweiligen
+Gemeinwesen in Rechnung gestellt.
+b)
+Dieser Wasserverbrauch ist den IWB mit 75% des Einheitspreises nach § 1 Abs. 3 zu vergüten.
+2
+Brunnbriefe
+a)
 Die Industriellen Werke Basel sind ermächtigt, aufgrund von
-Brunnbriefen käuflich erworbene Berechtigungen zum Bezug von
-Quellwasser im laufenden Erguss durch Abschluss eines Vertrages
-zum Bezug zu beliebiger Zeit zu konvertieren, sofern der Abonnent
-sich bereit erklärt, auf seine Kosten einen Wasserzähler einzubauen
-und unterhalten zu lassen.
-4.2.2. Neben dem Grundpreis nach § 1 ist in diesem Fall für jeden über 800
-m3 (½ Helbling) pro Jahr hinaus bezogenen m3 der Einheitspreis nach
-§ 1 zu bezahlen.
-§ 5. 6)
+Brunnbriefen käuflich erworbene Berechtigungen zum Bezug
+von Quellwasser im laufenden Erguss durch Abschluss eines
+Vertrages zum Bezug zu beliebiger Zeit zu konvertieren, sofern der Abonnent sich bereit erklärt, auf seine Kosten einen
+Wasserzähler einzubauen und unterhalten zu lassen.
+b)
+Neben dem Grundpreis nach § 1 Abs. 4 ist in diesem Fall für
+jeden über 800 m³ (½ Helbling) pro Jahr hinaus bezogenen
+m³ der Einheitspreis nach § 1 Abs. 3 zu bezahlen.
+1
+
+§ 6
+1
 
 Allgemeine Bestimmungen
 
-5.1. Ablesung und Verrechnung
-5.1.1.
-Der Wasserbezug wird in Kubikmetern (m3) gemessen und verrechnet.
-5.1.2. Der Grundpreis ist auch für die Zeit zu bezahlen, in der kein Wasser
-bezogen wird.
-5.1.3. Ab 1. Januar 1995 wird auf allen Wasserpreisen die Mehrwertsteuer
-erhoben.
+Ablesung und Verrechnung
+a)
+Der Wasserbezug wird in Kubikmetern (m³) gemessen und
+verrechnet.
+b)
+Der Grundpreis ist auch für die Zeit zu bezahlen, in der kein
+Wasser bezogen wird.
+c)
+Auf allen Wasserpreisen wird die Mehrwertsteuer erhoben.
+d)
+Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs.
+3 IWB-Gesetz erhoben.
 
-Diese Verordnung ersetzt die Verordnung betreffend Wasserpreise vom 18.
-März 1986. Sie ist zu publizieren. Die neuen Tarife sind, beginnend mit der
-Abrechnungsperiode, die auf den Rechnungsmonat Dezember 1990 folgt,
-anzuwenden.
+3
 
-5)
+772.830
+§ 7
 
-§ 4: Ziff. 4.1.1. in der Fassung von Abschn. I Ziff. 8 der Verordnung zur Einführung des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit 1. 1. 2010, SG
-772.301); Ziff. 4.1.2. in der Fassung des RRB vom 23. 6. 2009 (wirksam seit 1. 7.
-2009).
-6)
-§ 5 Ziff. 5.1.3. beigefügt durch RRB vom 29. 11. 1994 (wirksam seit 1. 1. 1995);
-Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Die Einheitspreise
-und die Mehrwertsteuer für Abrechnungsperioden, die früher begonnen haben,
-werden ermittelt, indem ein gleichmässiger Verbrauch vorausgesetzt und dieser in
-einen Anteil vor dem 1. Januar 1995 und in einen Anteil nach dem 31. Dezember
-1994 aufgeteilt wird.
+Energie- und Wasserversorgung
+
+Übergangsbestimmung
+
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten 2) dieses Gebührentarifs getätigt wurden, beruht auf der Annahme eines
+gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
+Die Aufteilung erfolgt in einen Anteil vor dem 1. März 2018, der zu
+den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
+Anteil nach dem 1. März 2018, welcher nach diesem Gebührentarif in
+Rechnung gestellt wird.
+1
+
+2)
+
 4
+
+Redaktionell berichtigt.
