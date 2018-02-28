@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.100"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.100/versions/560/show_as_json"
+version: "2018-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.100/versions/2571/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/133"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränk
 
 (Gastgewerbegesetz, GGG)
 
-Vom 25.11.1997 (Stand 01.01.2010)
+Vom 25.11.1997 (Stand 01.03.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf Art. 31 Abs. 2, Art. 31ter Abs. 1 und Art. 32quater der Bundesverfassung, Art. 41a des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932[^1] sowie § 41 Abs. 1 und § 52 der Kantonsverfassung,
+gestützt auf Art. 41a des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932[^1] sowie die §§ 41 Abs. 1 und 52 der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -32,7 +32,7 @@ beschliesst:
 <sup>2</sup> Verboten sind insbesondere die Abgabe von
 
 - a) alkoholhaltigen Getränken an Jugendliche unter 16 Jahren;
-- b) gebrannten alkoholhaltigen Getränken (Spirituosen) an Jugendliche unter 18 Jahren;
+- b) \* gebrannten alkoholhaltigen Getränken (Spirituosen) an Jugendliche unter 18 Jahren;
 - c) alkoholhaltigen Getränken an Betrunkene;
 - d) alkoholhaltigen Getränken durch Hausieren oder mittels Automaten.
 
@@ -59,13 +59,15 @@ beschliesst:
 
 <sup>1</sup> Die Gastwirtschaftsbetriebe sind von Montag bis Freitag in der Zeit zwischen 00.15 Uhr und 05.00 Uhr, am Samstag zwischen 02.00 Uhr und 05.00 Uhr und an Sonn- sowie Feiertagen zwischen 02.00 Uhr und 07.00 Uhr geschlossen zu halten.
 
-<sup>2</sup> Der Gemeinderat kann nach Massgabe der Bau- und Umweltschutzgesetzgebung andere Öffnungszeiten bewilligen. Er kann
+<sup>2</sup> … \*
+
+<sup>3</sup> An Karfreitag, Ostersonntag, Pfingstsonntag, am Eidgenössischen Dank-, Buss- und Bettag, am Weihnachtstag sowie am jeweils darauf folgenden Tag sind die Gastwirtschaftsbetriebe um 00.15 Uhr zu schliessen.
+
+<sup>3<sup>bis</sup></sup> Der Gemeinderat kann nach Massgabe der Bau- und Umweltschutzgesetzgebung abweichend von den Regelungen gemäss den Absätzen 1 und 3 andere Öffnungszeiten bewilligen. Er kann \*
 
 - a) die Öffnungszeiten der einzelnen Betriebe auf Dauer oder längere Frist erweitern oder einschränken;
 - b) den einzelnen Betrieben für bestimmte Anlässe die Verlängerung der Öffnungszeiten bewilligen, soweit es die Verhältnisse erlauben;
 - c) für lokale Anlässe generelle Freinächte bestimmen.
-
-<sup>3</sup> An Karfreitag, Ostersonntag, Pfingstsonntag, am Eidgenössischen Dank-, Buss- und Bettag, am Weihnachtstag sowie am jeweils darauf folgenden Tag sind die Gastwirtschaftsbetriebe um 00.15 Uhr zu schliessen.
 
 <sup>4</sup> Hotelgäste dürfen jederzeit bedient werden.
 
@@ -110,6 +112,18 @@ beschliesst:
 <sup>2</sup> Die Abgabe beträgt 2 % des Umsatzes mit Spirituosen, mindestens aber Fr. 100.– pro Jahr.
 
 <sup>3</sup> Der Regierungsrat regelt das Verfahren und die Mitwirkungspflicht der Betroffenen.
+
+# 5<sup>bis</sup> Einzelanlässe \*
+
+###### § 11a \* Bewilligung und Alkoholabgabe
+
+<sup>1</sup> Die Gemeinden erteilen die Bewilligung für den Kleinhandel mit Spirituosen an Einzelanlässen.
+
+<sup>2</sup> Sie erheben darauf die Alkoholabgabe. Deren Höhe bemisst sich nach der Grösse und Dauer des Anlasses und beträgt mindestens Fr. 30.–.
+
+<sup>3</sup> Der Regierungsrat bestimmt die Ansätze durch Verordnung.
+
+<sup>4</sup> Die Abgabe fällt den Gemeinden zu.
 
 # 6. Verfahren, Verwaltungsstrafe und Verwaltungszwang
 
@@ -184,13 +198,27 @@ i.V. Meier
 | 25.11.1997 | 01.05.1998 | Erlass | Erstfassung | 1998 S. 105 |
 | 20.01.2009 | 01.01.2010 | § 6 | aufgehoben | 2009 S. 216 |
 | 20.01.2009 | 01.01.2010 | § 14 Abs. 2 | geändert | 2009 S. 216 |
+| 26.09.2017 | 01.03.2018 | Ingress | geändert | 2018/1-04 |
+| 26.09.2017 | 01.03.2018 | Ingress | geändert | 2018/1-05 |
+| 26.09.2017 | 01.03.2018 | § 1 Abs. 2, lit. b) | geändert | 2018/1-05 |
+| 26.09.2017 | 01.03.2018 | § 4 Abs. 2 | aufgehoben | 2018/1-04 |
+| 26.09.2017 | 01.03.2018 | § 4 Abs. 3<sup>bis</sup> | eingefügt | 2018/1-04 |
+| 26.09.2017 | 01.03.2018 | Titel 5<sup>bis</sup> | eingefügt | 2018/1-05 |
+| 26.09.2017 | 01.03.2018 | § 11a | eingefügt | 2018/1-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.11.1997 | 01.05.1998 | Erstfassung | 1998 S. 105 |
+| Ingress | 26.09.2017 | 01.03.2018 | geändert | 2018/1-04 |
+| Ingress | 26.09.2017 | 01.03.2018 | geändert | 2018/1-05 |
+| § 1 Abs. 2, lit. b) | 26.09.2017 | 01.03.2018 | geändert | 2018/1-05 |
+| § 4 Abs. 2 | 26.09.2017 | 01.03.2018 | aufgehoben | 2018/1-04 |
+| § 4 Abs. 3<sup>bis</sup> | 26.09.2017 | 01.03.2018 | eingefügt | 2018/1-04 |
 | § 6 | 20.01.2009 | 01.01.2010 | aufgehoben | 2009 S. 216 |
+| Titel 5<sup>bis</sup> | 26.09.2017 | 01.03.2018 | eingefügt | 2018/1-05 |
+| § 11a | 26.09.2017 | 01.03.2018 | eingefügt | 2018/1-05 |
 | § 14 Abs. 2 | 20.01.2009 | 01.01.2010 | geändert | 2009 S. 216 |
 
 [^1]: SR 680
