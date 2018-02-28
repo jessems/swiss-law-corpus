@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "736.12"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2014-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/736.12/versions/4302/show_as_json"
+version: "2018-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/736.12/versions/4712/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14968"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Schifffahrt
 
-Vom 24.10.1994 (Stand 01.04.2014)
+Vom 24.10.1994 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -122,17 +122,21 @@ beschliesst:
 
 ###### § 12\* Fahrverbot zwischen Feldbrunnen und Flumenthal
 
-<sup>1</sup> In den Monaten Oktober bis und mit März ist das Befahren des Aareabschnittes ab Höhe des Schützenhauses Feldbrunnen bis zum Werk Flumenthal untersagt.
+<sup>1</sup> Das Befahren des Aareabschnittes ab Höhe des Schützenhauses Feldbrunnen bis zum Werk Flumenthal ist untersagt.\*
 
 <sup>2</sup> Vorbehalten bleibt der nach dem Bundesrecht vorgesehene Durchgangsverkehr.
 
-###### § 12<sup>bis</sup>\* Gesetzliche Ausnahme
+###### § 12<sup>bis</sup>\* Ausnahmen\*
 
 <sup>1</sup> Vom Verbot ausgenommen sind Fahrten zum Zweck der fischereilichen Bewirtschaftung und zur Pflege des Lebensraumes nach Anordnung und unter Aufsicht des zuständigen Departements.
 
-###### § 12<sup>ter</sup>\* Einzelbewilligung
+<sup>2</sup> Ruder- und Motorboote bis maximal 6kW Leistung sind vom 1. Mai bis 31. Oktober erlaubt.\*
 
-<sup>1</sup> Das nach § 6 dieser Verordnung zuständige Departement kann im Einzelfall Ausnahmebewilligungen erteilen. Diese sollen mit Zurückhaltung und ausschliesslich für Veranstaltungen mit geringfügigen Auswirkungen für den Aareraum erteilt werden.\*
+<sup>3</sup> Das nach § 6 dieser Verordnung zuständige Departement kann für Personentransporte vom 1. Mai bis 30. September Ausnahmen bewilligen. Die Ausnahmen sind mit Auflagen zur Fahrtenzahl und Fahrroute zu versehen. Die Ausnahmen sind mit Zurückhaltung und ausschliesslich für Fahrten mit geringfügigen Auswirkungen auf den Aareraum zu erteilen. Gesuche für das jeweilige Jahr sind bis spätestens 31. Januar einzureichen.\*
+
+###### § 12<sup>ter</sup>\* Aufgehoben.\*
+
+<sup>1</sup> Aufgehoben.\*
 
 ###### § 13 Betriebsbewilligung für Schiffe
 
@@ -257,6 +261,12 @@ GS 93, 295
 | 24.03.2014 | 01.04.2014 | § 12<sup>ter</sup> Abs. 1 | geändert | GS 2014, 7 |
 | 24.03.2014 | 01.04.2014 | § 25 Abs. 1 | geändert | GS 2014, 7 |
 | 24.03.2014 | 01.04.2014 | § 25 Abs. 2 | geändert | GS 2014, 7 |
+| 11.12.2017 | 01.03.2018 | § 12 Abs. 1 | geändert | GS 2017, 53 |
+| 11.12.2017 | 01.03.2018 | § 12<sup>bis</sup> | Sachüberschrift geändert | GS 2017, 53 |
+| 11.12.2017 | 01.03.2018 | § 12<sup>bis</sup> Abs. 2 | eingefügt | GS 2017, 53 |
+| 11.12.2017 | 01.03.2018 | § 12<sup>bis</sup> Abs. 3 | eingefügt | GS 2017, 53 |
+| 11.12.2017 | 01.03.2018 | § 12<sup>ter</sup> | Sachüberschrift geändert | GS 2017, 53 |
+| 11.12.2017 | 01.03.2018 | § 12<sup>ter</sup> Abs. 1 | geändert | GS 2017, 53 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -273,9 +283,15 @@ GS 93, 295
 | § 6 Abs. 1, g) | 24.03.2014 | 01.04.2014 | eingefügt | GS 2014, 7 |
 | § 8 Abs. 1, i) | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
 | § 12 | 15.03.2005 | 01.08.2005 | totalrevidiert | - |
+| § 12 Abs. 1 | 11.12.2017 | 01.03.2018 | geändert | GS 2017, 53 |
 | § 12<sup>bis</sup> | 15.03.2005 | 01.08.2005 | eingefügt | - |
+| § 12<sup>bis</sup> | 11.12.2017 | 01.03.2018 | Sachüberschrift geändert | GS 2017, 53 |
+| § 12<sup>bis</sup> Abs. 2 | 11.12.2017 | 01.03.2018 | eingefügt | GS 2017, 53 |
+| § 12<sup>bis</sup> Abs. 3 | 11.12.2017 | 01.03.2018 | eingefügt | GS 2017, 53 |
 | § 12<sup>ter</sup> | 15.03.2005 | 01.08.2005 | eingefügt | - |
+| § 12<sup>ter</sup> | 11.12.2017 | 01.03.2018 | Sachüberschrift geändert | GS 2017, 53 |
 | § 12<sup>ter</sup> Abs. 1 | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
+| § 12<sup>ter</sup> Abs. 1 | 11.12.2017 | 01.03.2018 | geändert | GS 2017, 53 |
 | § 21 Abs. 1 | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 25 Abs. 1 | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
 | § 25 Abs. 2 | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
