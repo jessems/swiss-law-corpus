@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.51"
 title: "Verordnung über die spezielle Förderung von sportbegabten Jugendlichen"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/7522/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/7524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2064"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die spezielle Förderung von sportbegabten
 Jugendlichen
-Vom 31. August 2004 (Stand 1. März 2017)
+Vom 31. August 2004 (Stand 1. März 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft, auf § 44 Absatz 3 und § 45 Absatz 5 des Bildungsgesetzes
 vom 6. Juni 20022) und § 36 Absatz 1 des Gesetzes vom 6. Juni 19833) über
@@ -90,6 +90,8 @@ dem Kanton Basel-Landschaft vereinbart. *
 6
 Die Sportklasse Kaufmännische Lehre EFZ mit den Anforderungsprofilen E
 und B und die Sportklasse Büroassistenten EBA werden jeweils als Mehrjahr gangsklasse geführt. *
+7
+Der Regierungsrat kann Ausnahmen von der Anzahl der geführten Sportklassen und von den Standorten beschliessen. *
 
 2 Schulbetrieb
 § 4
@@ -97,18 +99,19 @@ Grösse der Sportklassen
 1
 Die Sportklasse der Sekundarstufe I umfasst mindestens 18 und maximal
 25 Schüler und Schülerinnen. *
-2
-Die Sportklassen der Fachmaturitäts- und Maturitätsabteilung, der
-Wirtschaftsmittelschule sowie der Kaufmännischen Lehre EFZ umfassen zum
-Start mindestens 12 Schüler und Schülerinnen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
 
-640.51
-
 3
 
+640.51
+
+Die Sportklassen der Fachmaturitäts- und Maturitätsabteilung, der
+Wirtschaftsmittelschule sowie der Kaufmännischen Lehre EFZ umfassen zum
+Start mindestens 12 Schüler und Schülerinnen. *
+3
 Sie werden aufgelöst, wenn die Klassengrösse unter 8 Schüler und Schülerinnen fällt. *
 4
 Im Falle einer Auflösung werden individuelle Lösungen getroffen. *
@@ -121,7 +124,7 @@ fällt. *
 Im Fall einer Auflösung werden individuelle Lösungen getroffen. *
 8
 Über Ausnahmen entscheidet die Kommission. *
-3
+2
 
 § 5
 Lehrerinnen und Lehrer der Sportklasse, Sekundarstufe I
@@ -155,11 +158,6 @@ Schülerinnen. *
 5
 Bei Bedarf ordnen die Klassenlehrerinnen und -lehrer unterstützende Massnahmen an.
 
-3 Kommission Leistungssportförderung
-§ 7
-Wahl und Geschäftsführung
-1
-Der Regierungsrat wählt die Kommission Leistungssportförderung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -168,16 +166,20 @@ GS 35.0233
 
 640.51
 
+3 Kommission Leistungssportförderung
+§ 7
+Wahl und Geschäftsführung
+1
+Der Regierungsrat wählt die Kommission Leistungssportförderung.
+2
 Sie besteht aus mindestens 7 Mitgliedern und konstituiert sich selbst.
+3
 Die Mitglieder von Arbeitsgruppen werden durch die Bildungs-, Kultur- und
 Sportdirektion gewählt. *
 4
 …*
 5
 Das Sportamt führt das Sekretariat.
-2
-3
-
 § 8
 Zusammensetzung
 1
@@ -216,12 +218,6 @@ geeigneten Schülerinnen und Schüler im Rahmen der zur Verfügung stehenden Pl�
 d.
 sie bezeichnet jene Schülerinnen und Schüler, welche eine Lehrstelle im
 Rahmen der Trägerschaft «Spitzensport und Berufsbildung» erhalten sollen;
-e.
-sie schliesst zusammen mit der Schülerin oder dem Schüler, der Trainerin
-oder dem Trainer, den Erziehungsberechtigten, dem Lehrbetrieb und den
-Sportpartnerinnen und -partnern Vereinbarungen ab und entscheidet über
-das weitere Vorgehen bei Nichterfüllen dieser Vereinbarungen;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -230,8 +226,13 @@ GS 35.0233
 
 640.51
 
-f.
+e.
 
+sie schliesst zusammen mit der Schülerin oder dem Schüler, der Trainerin
+oder dem Trainer, den Erziehungsberechtigten, dem Lehrbetrieb und den
+Sportpartnerinnen und -partnern Vereinbarungen ab und entscheidet über
+das weitere Vorgehen bei Nichterfüllen dieser Vereinbarungen;
+f.
 sie entscheidet über die dezentralen Individuallösungen gemäss § 1 Absatz 3 dieser Verordnung;
 g.
 sie leitet bei Austritt oder Ausschluss einer Schülerin oder eines Schülers
@@ -920,6 +921,16 @@ geändert
 
 GS 2017.020
 
+27.02.2018
+
+01.03.2018
+
+§ 3 Abs. 7
+
+eingefügt
+
+GS 2018.008
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -1048,6 +1059,16 @@ GS 2017.020
 eingefügt
 
 GS 2017.020
+
+§ 3 Abs. 7
+
+27.02.2018
+
+01.03.2018
+
+eingefügt
+
+GS 2018.008
 
 § 4 Abs. 1
 
@@ -1309,16 +1330,6 @@ eingefügt
 
 GS 2017.020
 
-§ 10 Abs. 5
-
-21.03.2017
-
-01.03.2017
-
-eingefügt
-
-GS 2017.020
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -1335,6 +1346,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 10 Abs. 5
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
 
 § 10 Abs. 6
 
