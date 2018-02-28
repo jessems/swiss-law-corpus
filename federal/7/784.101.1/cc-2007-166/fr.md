@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180101-fr-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les services de télécommunication
 784.101.1
 
 (OST)
-du 9 mars 2007 (Etat le 1er janvier 2018)
+du 9 mars 2007 (Etat le 1er mars 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2 et 3, 11, al. 3, 12a, al. 1 et 2, 12b, 12c, al. 4, 12d, al. 2, 13a, al. 3,
@@ -2563,8 +2563,8 @@ Traitement des données relatives au trafic et à la facturation
 Les fournisseurs de services de télécommunication traitent les données personnelles
 concernant leurs clients dans la mesure où et aussi longtemps que cela est nécessaire
 à l’établissement des communications, au respect de leurs obligations en vertu de la
-loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et
-télécommunication73 et à l’obtention du paiement dû pour leurs prestations.
+loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et
+télécommunication (LSCPT)73 et à l’obtention du paiement dû pour leurs prestations.
 Art. 81
 
 Communication des données relatives au trafic et à la facturation
@@ -2574,24 +2574,24 @@ Communication des données relatives au trafic et à la facturation
 exiger de leur fournisseur de services de télécommunication qu’il leur communique,
 ponctuellement ou de manière permanente à l’occasion de l’établissement de chaque
 facture, toutes les données utilisées pour la facturation. Si les numéros d’appel de
-raccordements appelants sont utilisés pour la facturation, ils doivent être indiqués
-sans les quatre derniers chiffres.74
+
 72
+
 73
-74
 
 36
 
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4161).
+Nouvelle teneur selon l’art. 73 ch. 2 de l’O du 15 nov. 2017 sur la surveillance de la
+correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018
+(RO 2018 147).
 RS 780.1
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4161).
 
 Services de télécommunication. O
 
 784.101.1
 
+raccordements appelants sont utilisés pour la facturation, ils doivent être indiqués
+sans les quatre derniers chiffres.74
 2 Les données ne doivent pas être communiquées en cas d’appels au numéro 147.
 3 Les données doivent être fournies sur demande pour les raccordements avec pré-
 
@@ -2638,11 +2638,11 @@ Publicité de masse déloyale
 1 Les fournisseurs de services de télécommunication sont tenus de protéger leurs
 
 clients contre l’envoi de publicité de masse déloyale, pour autant que cela soit techniquement possible.
-2 Ils peuvent supprimer la publicité de masse déloyale.
-3 Lorsqu’un fournisseur apprend qu’un de ses clients envoie ou transmet de la publi-
+74
+75
 
-cité de masse déloyale par le biais de son réseau de télécommunication, il doit bloquer immédiatement l’envoi de ces messages et empêcher l’établissement des com75
-
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4161).
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4161).
 
@@ -2652,7 +2652,10 @@ Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er
 
 Télécommunications
 
-munications y relatives. Il peut exclure de son réseau les clients qui envoient ou
+2 Ils peuvent supprimer la publicité de masse déloyale.
+3 Lorsqu’un fournisseur apprend qu’un de ses clients envoie ou transmet de la publi-
+
+cité de masse déloyale par le biais de son réseau de télécommunication, il doit bloquer immédiatement l’envoi de ces messages et empêcher l’établissement des communications y relatives. Il peut exclure de son réseau les clients qui envoient ou
 transmettent de la publicité de masse déloyale.
 4 Tout fournisseur de services de télécommunication doit exploiter un service auquel
 
@@ -2696,13 +2699,7 @@ leur ligne sur l’installation du client appelant.
 2 Ils doivent indiquer expressément à leurs clients cette possibilité lors de la sous-
 
 cription d’un abonnement.
-Art. 86
 
-Déviation automatique des appels
-
-Lorsque cela est techniquement réalisable à des conditions raisonnables, les fournisseurs de services de télécommunication doivent offrir à leurs clients, par un moyen
-simple et gratuit, la possibilité de mettre fin à la déviation automatique des appels
-d’un tiers sur leur installation.
 76
 
 38
@@ -2711,9 +2708,16 @@ RS 241
 
 Services de télécommunication. O
 
-Art. 87
+Art. 86
 
 784.101.1
+
+Déviation automatique des appels
+
+Lorsque cela est techniquement réalisable à des conditions raisonnables, les fournisseurs de services de télécommunication doivent offrir à leurs clients, par un moyen
+simple et gratuit, la possibilité de mettre fin à la déviation automatique des appels
+d’un tiers sur leur installation.
+Art. 87
 
 Sécurité des services de télécommunication
 
@@ -2754,6 +2758,10 @@ Prestations
 1 Les fournisseurs de services de télécommunication peuvent être amenés à assurer
 
 les prestations suivantes en faveur des organismes chargés de faire face à des situations extraordinaires, visés à l’art. 91:
+
+77
+78
+
 a.
 
 des prestations relevant du service universel;
@@ -2770,16 +2778,6 @@ d.
 
 des services de radiomessagerie.
 
-2 Les
-
-fournisseurs de services de télécommunication soumis aux conditions de
-l’art. 92 doivent à cet effet prendre les mesures préparatoires qui s’imposent et
-garantir que l’infrastructure nécessaire pourra être exploitée à l’intérieur du pays et
-de manière indépendante.
-
-77
-78
-
 Abrogés par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4161).
 RS 235.1
 
@@ -2788,6 +2786,13 @@ RS 235.1
 784.101.1
 
 Télécommunications
+
+2 Les
+
+fournisseurs de services de télécommunication soumis aux conditions de
+l’art. 92 doivent à cet effet prendre les mesures préparatoires qui s’imposent et
+garantir que l’infrastructure nécessaire pourra être exploitée à l’intérieur du pays et
+de manière indépendante.
 
 3 Au besoin, ils doivent permettre la co-utilisation de leurs locaux et installations et
 
@@ -2844,6 +2849,12 @@ suivants:
 
 40
 
+RS 510.10
+
+Services de télécommunication. O
+
+784.101.1
+
 a.
 
 les prix usuels pour l’utilisation des services publics;
@@ -2857,12 +2868,6 @@ c.
 
 les frais encourus pour préparer des installations de télécommunication et
 des locaux;
-
-RS 510.10
-
-Services de télécommunication. O
-
-784.101.1
 
 d.
 
@@ -2912,10 +2917,6 @@ Mesures préparatoires
 1 Les organes désignés par le Conseil fédéral pour la coordination de la télématique
 
 prennent les mesures prévues à l’art. 94, al. 1 et 2, en collaboration avec les fournisseurs de services de télécommunication.
-2 La Confédération prend en charge les frais des mesures préparatoires pour autant
-
-que la priorisation selon l’art. 94 ne soit pas utilisée à des fins commerciales.
-
 80
 
 RO 2012 7505
@@ -2924,9 +2925,13 @@ RO 2012 7505
 
 784.101.1
 
-Section 3
-
 Télécommunications
+
+2 La Confédération prend en charge les frais des mesures préparatoires pour autant
+
+que la priorisation selon l’art. 94 ne soit pas utilisée à des fins commerciales.
+
+Section 3
 
 Sécurité et disponibilité
 
@@ -2969,19 +2974,11 @@ Données collectées par l’OFCOM
 données nécessaires à l’établissement de la statistique officielle sur les télécommunications. Il peut également recourir aux données acquises en application de la
 législation sur les télécommunications et à celles acquises par d’autres autorités en
 application du droit fédéral.
-2 Il collecte, au moyen d’un questionnaire annuel sur les réseaux et les services des
-
-fournisseurs de services de télécommunication, des données portant en particulier
-sur:
-a.
 
 81
 82
 
 42
-
-les entreprises elles-mêmes (notamment leur nom ou raison sociale, leur
-adresse et autres coordonnées, leur champ d’activité);
 
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4161).
@@ -2990,6 +2987,15 @@ RS 431.011
 Services de télécommunication. O
 
 784.101.1
+
+2 Il collecte, au moyen d’un questionnaire annuel sur les réseaux et les services des
+
+fournisseurs de services de télécommunication, des données portant en particulier
+sur:
+a.
+
+les entreprises elles-mêmes (notamment leur nom ou raison sociale, leur
+adresse et autres coordonnées, leur champ d’activité);
 
 b.
 
@@ -3053,7 +3059,13 @@ tuitement à l’OFCOM les renseignements nécessaires à l’établissement de 
 2 Ils doivent en particulier remplir de manière exhaustive, véridique et dans le délai
 
 imparti les questionnaires établis par l’OFCOM.
+
+43
+
+784.101.1
 Art. 100
+
+Télécommunications
 
 Utilisation des données
 
@@ -3063,11 +3075,6 @@ internationales qui en ont besoin pour effectuer des travaux statistiques, à co
 a.
 
 qu’elles soient rendues anonymes dès que le but du traitement le permet;
-43
-
-784.101.1
-
-Télécommunications
 
 b.
 
@@ -3118,6 +3125,12 @@ traitées ont été rendues publiques par la personne concernée ou si elle y co
 
 de la source. L’OFCOM peut prévoir des exceptions.
 
+44
+
+Services de télécommunication. O
+
+784.101.1
+
 Chapitre 12
 Participation aux activités de l’Union internationale
 des télécommunications
@@ -3126,13 +3139,6 @@ Art. 104
 
 seurs dont les services sont susceptibles de causer des brouillages préjudiciables ont
 le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union
-
-44
-
-Services de télécommunication. O
-
-784.101.1
-
 internationale des télécommunications du 22 décembre 199283 (Convention de
 l’UIT).
 2 L’OFCOM peut reconnaître comme «membre des Secteurs» (art. 19 de la Conven-
@@ -3168,30 +3174,28 @@ Art. 106a85
 Abrogation d’un autre acte
 
 L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées86 est abrogée.
-Art. 107
-
-Modification du droit en vigueur
-
-…87
 
 83
 84
 85
 86
-87
 
 RS 0.784.02
 [RO 2001 2759, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
 Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018
 (RO 2017 13).
 [RO 1998 483, 2006 4393, 2009 477, 2013 4077]
-La mod. peut être consultée au RO 2007 945.
 
 45
 
 784.101.1
+Art. 107
 
 Télécommunications
+
+Modification du droit en vigueur
+
+…87
 
 Section 3
 
@@ -3227,11 +3231,13 @@ Art. 109
 2008.
 3 L’art. 9 entre en vigueur le 1er octobre 2008.
 
+87
 88
 89
 
 46
 
+La mod. peut être consultée au RO 2007 945.
 [RO 1991 2436, 1993 2058, 1998 1469, 2005 3567, 2007 1339].Voir actuellement la
 Conv. du 30 oct. 2007 (RS 0.275.12).
 Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018
