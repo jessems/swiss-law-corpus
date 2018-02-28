@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/132114/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/132118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ können für praxisbezogene Ausbildungseinheiten (z.B. Praxisausbildung, Praktik
 werden.
 2 Für Modulgruppen wird auf Grund der in den Modulen erzielten
 Bewertungen die Modulgruppenbewertung errechnet.
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 1
 
@@ -150,7 +150,7 @@ modulen
 andere Wahlpflicht- oder Wahlmodule nachmelden. Nachmeldungen
 werden im Rahmen der organisatorischen Möglichkeiten berücksichtigt.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 3
 
@@ -252,7 +252,7 @@ Aufnahmeprüfungen durchführen.
 2 Die Durchführung der Aufnahmeprüfungen kann Dritten übertragen werden.
 3 Die Studienordnungen regeln die Einzelheiten.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 5
 
@@ -341,7 +341,7 @@ gen und Leistungsnachweise die Möglichkeit, einen Antrag auf Nachteilsausgleich
 2 Den Studieninteressierten und Studierenden steht ein Beratungsangebot zur Verfügung.
 3 Die ZHAW erlässt Bestimmungen über das Verfahren, die Zuständigkeiten und weitere Einzelheiten zum Nachteilsausgleich.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 7
 
@@ -440,7 +440,7 @@ gehörenden Module als bestanden.
 4 Die Studienordnung regelt die Berücksichtigung überzähliger
 Wahl- oder Wahlpflichtmodule.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 9
 
@@ -479,27 +479,36 @@ und Nachbesserungen
 Wiederholung
 von Modulen
 
-§ 48.4 1 Module können einmal wiederholt werden.
-2 Die Studienordnungen können für Praktika oder andere praxisbezogene Ausbildungseinheiten eine Wiederholungsmöglichkeit ausschliessen, wenn schwerwiegende Gründe, die in der Person des oder
+§ 48.9 1 Module können einmal wiederholt werden.
+2 Nicht bestandene Wahlpflicht- und Wahlmodule können wiederholt werden, sofern die betreffenden Module wieder durchgeführt werden.
+3 Die Studienordnungen können bei einem Wahlpflichtmodul anstelle einer Wiederholung den Besuch eines anderen Wahlpflichtmoduls
+ermöglichen. Der Besuch des neuen Wahlpflichtmoduls gilt diesfalls
+als zweiter Versuch des ersetzten Wahlpflichtmoduls. Abs. 4 ist anwendbar.
+4 Ist ein Wahlpflichtmodul nach der Wiederholung erneut nicht bestanden, kann es nicht durch ein anderes Modul aus derselben Gruppe
+substituiert werden, sondern gilt als endgültig nicht bestanden.
+5 Die Studienordnungen können für Praktika oder andere praxisbezogene Ausbildungseinheiten eine Wiederholungsmöglichkeit ausschliessen, wenn schwerwiegende Gründe, die in der Person des oder
 der Studierenden liegen, einer Wiederholung des Praktikums entgegenstehen.
 
-B. Bachelorstufe
-Assessmentstufe
+Endgültige
+Abweisung
 
-§ 49. 1 Der Lernerfolg der Assessmentstufe wird gesamthaft bewertet. Die Studienordnungen regeln die Voraussetzungen für ihr Bestehen.
-2 Die Studienordnungen regeln die Form und die zeitliche Abfolge
-der Prüfungen in den Modulen.
-3 Wer die Assessmentstufe nicht besteht, muss in nicht bestandenen
-Pflichtmodulen sämtliche Leistungsnachweise wiederholen. § 44 Abs. 3
-bleibt vorbehalten.
-4 Nicht bestandene Wahlpflicht- und Wahlmodule können wiederholt werden, sofern die betreffenden Module wieder durchgeführt
-werden.
+§ 48 a.8 Wer das Studium nicht mehr bestehen kann, wird endgültig abgewiesen.
+
 10
 
 Bachelor- und Masterstudiengänge an der ZHAW
 
 414.252.3
 
+B. Bachelorstufe
+§ 49. 1 Der Lernerfolg der Assessmentstufe wird gesamthaft bewer- Assessmenttet. Die Studienordnungen regeln die Voraussetzungen für ihr Beste- stufe
+hen.
+2 Die Studienordnungen regeln die Form und die zeitliche Abfolge
+der Prüfungen in den Modulen.
+3 Wer die Assessmentstufe nicht besteht, muss in nicht bestandenen
+Pflichtmodulen sämtliche Leistungsnachweise wiederholen. § 44 Abs. 3
+bleibt vorbehalten.
+4 . . .10
 § 50. Die Studienordnungen regeln die Voraussetzungen für das Hauptstudium
 Bestehen des Hauptstudiums.
 a. Bestehen
@@ -525,26 +534,29 @@ Lehrperson regelt die Einzelheiten.
 4 Wer die Masterarbeit nicht besteht, kann innerhalb eines Jahres
 eine zweite verfassen.
 
-D. Ermittlung des Gesamtergebnisses
-§ 54. 1 Der Abschluss wird mit einer Note (Bachelor- oder Mas- Abschluss
-ternote) bewertet.
-2 Die Abschlussnote wird aus den benoteten Modulen gebildet. Sie
-wird auf zwei Stellen nach dem Komma gerundet.
-3 Die Studienordnungen legen die Regeln zur Berechnung der
-Abschlussnote fest. Die Gewichtungen innerhalb einer Modulgruppe
-werden für die Berechnung der Abschlussnote übernommen.4
-§ 55. Die Studienordnungen legen fest, welche Module bzw. Cre- Überzählige
-Module und
-dits für die Ermittlung der Abschlussnote berücksichtigt werden.
-Credits
-
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 11
 
 414.252.3
 
 Bachelor- und Masterstudiengänge an der ZHAW
+
+D. Ermittlung des Gesamtergebnisses
+Abschluss
+
+§ 54. 1 Der Abschluss wird mit einer Note (Bachelor- oder Masternote) bewertet.
+2 Die Abschlussnote wird aus den benoteten Modulen gebildet. Sie
+wird auf zwei Stellen nach dem Komma gerundet.
+3 Die Studienordnungen legen die Regeln zur Berechnung der
+Abschlussnote fest. Die Gewichtungen innerhalb einer Modulgruppe
+werden für die Berechnung der Abschlussnote übernommen.4
+
+Überzählige
+Module und
+Credits
+
+§ 55. Die Studienordnungen legen fest, welche Module bzw. Credits für die Ermittlung der Abschlussnote berücksichtigt werden.
 
 Credits für
 gleiche oder
@@ -585,6 +597,13 @@ Diplomzeugnis
 § 61. 1 Das Diplomzeugnis enthält:4
 a. die im Studiengang besuchten promotionsrelevanten Module mit
 den erworbenen Credits,
+
+12
+
+Bachelor- und Masterstudiengänge an der ZHAW
+
+414.252.3
+
 b. die im Studiengang angerechneten, an einer anderen Hochschule
 oder in einem anderen Studiengang erbrachten Studienleistungen
 mit den übernommenen Credits,
@@ -592,16 +611,8 @@ c. die Modulbewertungen,
 d. die Abschlussnote.
 2 Das Diplomzeugnis wird von der Departementsleiterin oder dem
 Departementsleiter und der Studienleitung unterzeichnet.
-
-Diplomzusatz
-
-§ 62. Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt, der Angaben in standardisierter Form über den Studiengang enthält.
-
-12
-
-Bachelor- und Masterstudiengänge an der ZHAW
-
-414.252.3
+§ 62. Zu jedem Diplom wird ein Diplomzusatz (Diploma Supple- Diplomzusatz
+ment) ausgestellt, der Angaben in standardisierter Form über den Studiengang enthält.
 
 5. Abschnitt: Rechtsschutz und Übergangsbestimmungen
 § 63. 1 Entscheide über das Nichtbestehen einer Aufnahmeprü- Anfechtbare
@@ -629,6 +640,21 @@ Kraft seit 1. April 2015.
 Kraft seit 1. April 2015.
 2
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 13
+
+414.252.3
+
+8
+
+Bachelor- und Masterstudiengänge an der ZHAW
+
+Eingefügt durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
+Kraft seit 1. März 2018.
+9 Fassung gemäss B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
+Kraft seit 1. März 2018.
+10 Aufgehoben durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
+Kraft seit 1. März 2018.
+
+14
