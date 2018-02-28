@@ -5,513 +5,185 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20150701-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20180301/de/xml/fedlex-data-admin-ch-eli-cc-2005-469-20180301-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über Gebühren für den Bundesvollzug
-der Chemikaliengesetzgebung
-
 813.153.1
+
+Verordnung<br>über Gebühren für den Bundesvollzug <br>der Chemikaliengesetzgebung
 
 (Chemikaliengebührenverordnung, ChemGebV)
-vom 18. Mai 2005 (Stand am 1. Juli 2015)
+
+vom 18. Mai 2005 (Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 47 des Chemikaliengesetzes vom 15. Dezember 20001 (ChemG)
-und auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832
-(USG),
+
+gestützt auf Artikel 47 des Chemikaliengesetzes vom 15. Dezember 2000[^1] (ChemG) und auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 1983[^2] (USG),
+
 verordnet:
 
-Art. 1
+###### Art. 1 Gegenstand und Geltungsbereich
 
-Gegenstand und Geltungsbereich
+<sup>1</sup> Diese Verordnung regelt die Gebühren für Entscheide, Dienstleistungen und Kontrollen (Verwaltungshandlungen) der Bundesvollzugsbehörden des ChemG, des USG im Bereich Stoffe sowie des jeweiligen Ausführungsrechts.
 
-1 Diese Verordnung regelt die Gebühren für Entscheide, Dienstleistungen und Kon-
+<sup>2</sup> Sie gilt auch für andere öffentlichrechtliche Körperschaften und für Private (übrige Vollzugsorgane), soweit diese von den Bundesvollzugsbehörden mit Vollzugsaufgaben nach Absatz 1 betraut sind.
 
-trollen (Verwaltungshandlungen) der Bundesvollzugsbehörden des ChemG, des
-USG im Bereich Stoffe sowie des jeweiligen Ausführungsrechts.
-2 Sie gilt auch für andere öffentlichrechtliche Körperschaften und für Private (übrige
+<sup>3</sup>
 
-Vollzugsorgane), soweit diese von den Bundesvollzugsbehörden mit Vollzugsaufgaben nach Absatz 1 betraut sind.
-3 Sie gilt nicht für Verwaltungshandlungen:
+Sie gilt nicht für Verwaltungshandlungen:
 
-a.
+- a. der Zollbehörden;
+- b. der Zulassungsstelle für Pflanzenschutzmittel.
 
-der Zollbehörden;
+###### Art. 2 Allgemeine Gebührenverordnung
 
-b.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^3] (AllgGV); diese gelten auch für die übrigen Vollzugsorgane.
 
-der Zulassungsstelle für Pflanzenschutzmittel.
+###### Art. 3 Gebührenpflicht
 
-Art. 2
+<sup>1</sup> Wer eine Verwaltungshandlung nach Artikel 1 Absatz 1 veranlasst, hat eine Gebühr zu bezahlen.
 
-Allgemeine Gebührenverordnung
+<sup>2</sup> Stichprobenweise vorgenommene Kontrollen auf dem Markt, die zu keinen Beanstandungen führen, begründen keine Gebührenpflicht.
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20043 (AllgGV);
-diese gelten auch für die übrigen Vollzugsorgane.
-Art. 3
+###### Art. 4 Gebührenbemessung
 
-Gebührenpflicht
+<sup>1</sup>
 
-1 Wer eine Verwaltungshandlung nach Artikel 1 Absatz 1 veranlasst, hat eine Ge-
+Die Stelle, welche die Verwaltungshandlung ausführt, setzt die Gebühren fest:
 
-bühr zu bezahlen.
-2 Stichprobenweise vorgenommene Kontrollen auf dem Markt, die zu keinen Bean-
+- a. nach den festen Gebührenansätzen gemäss Anhang;
+- b. nach Aufwand innerhalb der Gebührenrahmen gemäss Anhang;
+- c. in den übrigen Fällen nach Aufwand.
 
-standungen führen, begründen keine Gebührenpflicht.
+<sup>2</sup> Für die Berechnung des Aufwands beträgt der Stundenansatz, je nach der erforderlichen Sachkenntnis und der Funktionsstufe des ausführenden Personals, 90–200 Franken.
 
-AS 2005 2869
-1
-SR 813.1
-2
-SR 814.01
-3
-SR 172.041.1
+<sup>3</sup> Für Verwaltungshandlungen nach Artikel 5 Absatz 3 AllgGV[^4] können Zuschläge bis zu 50 Prozent der ordentlichen Gebühr erhoben werden.
 
-1
+###### Art. 5 Auslagen
 
-813.153.1
-Art. 4
+Als Auslagen gelten über die Kosten nach Artikel 6 AllgGV[^5] hinaus namentlich die Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen, Laboruntersuchungen oder besondere Prüfungen verursacht werden.
 
-Chemikalien
+###### Art. 6 Gebührenerhebung durch übrige Vollzugsorgane
 
-Gebührenbemessung
+<sup>1</sup> Überträgt eine Bundesvollzugsbehörde eine Aufgabe an ein übriges Vollzugsorgan, so kann sie vorsehen, dass dieses die Gebühr selbst in Rechnung stellt, bei Streitigkeiten über die Rechnung die Gebühr verfügt und das Inkasso besorgt.
 
-1 Die Stelle, welche die Verwaltungshandlung ausführt, setzt die Gebühren fest:
+<sup>2</sup> Die Bundesvollzugsbehörde und das übrige Vollzugsorgan vereinbaren, welche Anteile der Gebührenerträge das übrige Vollzugsorgan zur Deckung des eigenen Aufwands verwenden kann.
 
-a.
+###### Art. 7 Übergangsbestimmung
 
-nach den festen Gebührenansätzen gemäss Anhang;
+Die Gebühren für Verwaltungshandlungen, die beim Inkrafttreten dieser Verordnung hängig, aber noch nicht abgeschlossen sind, richten sich nach bisherigem Recht.
 
-b.
-
-nach Aufwand innerhalb der Gebührenrahmen gemäss Anhang;
-
-c.
-
-in den übrigen Fällen nach Aufwand.
-
-2 Für die Berechnung des Aufwands beträgt der Stundenansatz, je nach der erforder-
-
-lichen Sachkenntnis und der Funktionsstufe des ausführenden Personals, 90–200
-Franken.
-3 Für Verwaltungshandlungen nach Artikel 5 Absatz 3 AllgGV4 können Zuschläge
-bis zu 50 Prozent der ordentlichen Gebühr erhoben werden.
-
-Art. 5
-
-Auslagen
-
-Als Auslagen gelten über die Kosten nach Artikel 6 AllgGV5 hinaus namentlich die
-Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen, Laboruntersuchungen oder besondere Prüfungen verursacht werden.
-Art. 6
-
-Gebührenerhebung durch übrige Vollzugsorgane
-
-1 Überträgt
-
-eine Bundesvollzugsbehörde eine Aufgabe an ein übriges Vollzugsorgan, so kann sie vorsehen, dass dieses die Gebühr selbst in Rechnung stellt, bei
-Streitigkeiten über die Rechnung die Gebühr verfügt und das Inkasso besorgt.
-
-2 Die Bundesvollzugsbehörde und das übrige Vollzugsorgan vereinbaren, welche
-
-Anteile der Gebührenerträge das übrige Vollzugsorgan zur Deckung des eigenen
-Aufwands verwenden kann.
-Art. 7
-
-Übergangsbestimmung
-
-Die Gebühren für Verwaltungshandlungen, die beim Inkrafttreten dieser Verordnung
-hängig, aber noch nicht abgeschlossen sind, richten sich nach bisherigem Recht.
-Art. 8
-
-Inkrafttreten
+###### Art. 8 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-4
-5
+Anhang
 
-2
-
-SR 172.041.1
-SR 172.041.1
-
-Chemikaliengebührenverordnung
-
-813.153.1
-Anhang6
 (Art. 4 Abs. 1)
 
-I. Gebühren nach der Chemikalienverordnung vom 5. Juni 20157
-(ChemV)
-Franken
-
-1
-
-Prüfung von Anmeldungen neuer Stoffe
-
-1.1
-
-Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV
-für eine Menge von weniger als 10 Tonnen pro Jahr
-
-1.2
-
-Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV
-für eine Menge von 10 Tonnen oder mehr bis weniger als
-100 Tonnen pro Jahr
-
-500– 8 000
-
-1.3
-
-Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV
-für eine Menge von 100 Tonnen oder mehr pro Jahr
-
-1.4
-
-Prüfung einer Anmeldung nach Artikel 29 ChemV
-
-1 000–13 000
-
-2 000–25 000
-500
-
-2
-
-Bearbeitung zusätzlicher Prüfnachweise angemeldeter Stoffe
-
-2.1
-
-Informationen nach Artikel 47 Absatz 1 Buchstabe a ChemV 1 000–12 000
-
-2.2
-
-Informationen nach Artikel 47 Absatz 1 Buchstabe b oder c
-ChemV
-
-1 000–23 000
-
-3
-
-Bearbeitung einer Mitteilung (Art. 34 ChemV)
-
-500
-
-4
-
-Bearbeitung eines Gesuchs zur Verwendung einer alternativen chemischen Bezeichnung (Art. 14 Abs. 3 ChemV)
-
-400
-
-4a
-
-Bearbeitung eines Antrages zur Ausnahme von den Kennzeichnungs- und Verpackungsvorschriften (Art. 12 ChemV)
-
-200– 1 000
-
-II. Gebühren nach der Biozidprodukteverordnung vom 18. Mai 20058
-(VBP)
-1 Die Gebühren in den Ziffern 1–5 gelten für ein einziges Biozidprodukt. Für eine
-
-Biozidproduktefamilie werden die Gebühren um 80 % erhöht.
-2 Die Gebühren in den Ziffern 1.1, 1.2 und 5.1 gelten für Biozidprodukte mit einem
-
-Wirkstoff, einer Produktart und einer Verwenderkategorie. Pro weiterem Wirkstoff,
-6
-
-7
-8
-
-Bereinigt gemäss Ziff. III der V vom 7. Nov. 2012 (AS 2012 6161), Anhang 11 Ziff. 2
-der V vom 14. Juni 2014 (AS 2014 2073) und Anhang 6 Ziff. 3 der Chemikalienverordnung vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1903).
-SR 813.11
-SR 813.12
-
-3
-
-813.153.1
-
-Chemikalien
-
-weiterer Produktart oder weiterer Verwenderkategorie werden die Gebühren um 8 %
-erhöht.
-3 Für eine vergleichende Bewertung nach Artikel 11g werden die Gebühren in den
-
-Ziffern 1.1, 1.2 und 5.1 um 20 % erhöht.
-4 Pro Nachforderung wegen fehlender oder mangelhafter Unterlagen werden die
-
-Gebühren in den Ziffern 1–5 um 5 % erhöht.
-Franken
-
-1
-
-Bearbeitung von Zulassungsgesuchen
-
-1.1
-
-Zulassung ZL nach Artikel 7 Absatz 1 Buchstabe a
-
-15 000–60 000
-
-1.2
-
-Zulassung ZnL nach Artikel 7 Absatz 1 Buchstabe b
-
-1.2.1
-
-mit Empfehlung einer Behörde eines EU- oder
-EFTA-Mitgliedstaates (Art. 17 Abs. 2)
-
-15 000–60 000
-
-1.2.2
-
-ohne Empfehlung einer Behörde eines EU- oder
-EFTA-Mitgliedstaates (Vollprüfung)
-
-30 000–120 000
-
-1.3
-
-Zulassung ZN nach Artikel 7 Absatz 1 Buchstabe c
-
-600–2300
-
-1.3.1
-
-zusätzlich für die Beurteilung der Unterlagen nach
-Anhang 8 Ziffer 1.2 Absatz 1 Buchstabe b
-
-5000–20 000
-
-Zulassung für Ausnahmesituationen nach Artikel 7
-Absatz 1 Buchstabe e
-
-1300–32 000
-
-vereinfachte Zulassung nach Artikel 7 Absatz 1
-Buchstabe f
-
-2300–4800
-
-1.6
-
-Anerkennung nach Artikel 7 Absatz 1 Buchstabe g
-
-5000–10 000
-
-1.7
-
-Zulassung eines gleichen Biozidprodukts nach Artikel 7
-Absatz 1 Buchstabe i
-
-500
-
-Zulassung für den Parallelhandel nach Artikel 7 Absatz 1
-Buchstabe j
-
-2500
-
-1.4
-1.5
-
-2
-3
-
-Bearbeitung von Gesuchen von nicht zulassungspflichtigen
-Biozidprodukten nach Artikel 3 Absatz 3 VBP, nämlich für:
-
-3.1
-
-ein Biozidprodukt einer Biozidproduktefamilie
-(Art. 19 Abs. 2 Bst. b)
-
-3.2
-
-die Freisetzung von Biozidprodukten für Forschung und
-Entwicklung (Art. 19 Abs. 2 Bst. c)
-
-4
-5
-
-Antrag auf Vertraulichkeit nach Artikel 33 Absatz 1;
-pro Stoff
-
-1300–32 000
-500
-
-Bearbeitung von Verlängerungsgesuchen nach Artikel 26
-
-5.1
-
-Zulassung ZL, ZnL:
-
-5.1.1
-
-ohne umfassende Bewertung
-
-4
-
-500
-
-500–10 000
-
-Chemikaliengebührenverordnung
-
-813.153.1
-
-Franken
-
-5.1.2
-
-mit umfassender Bewertung (Art. 26 Bst. 5)
-
-11 000–45 000
-
-5.2
-
-Vereinfachte Zulassung
-
-500–5000
-
-5.3
-
-Anerkennung
-
-500–1300
-
-5.4
-
-Zulassung für Ausnahmesituationen
-
-6
-
-Änderung
-
-6.1
-
-aufgrund neuer Informationen nach Artikel 24:
-
-6.1.1
-
-verwaltungstechnische Änderung
-
-6.1.2
-
-geringfügige Änderung
-
-1 000–3600
-
-6.1.3
-
-wesentliche Änderung
-
-4 000–10 000
-
-7
-
-Übergangsregelung
-
-7.1
-
-Bearbeitung eines Gesuches um Änderung nach
-Artikel 62a Absatz 3
-
-7.2
-
-Prüfung eines neuen Dossiers nach Artikel 62d Absatz 1
-Buchstabe c
-
-500–10 000
-
-500
-
-250
-5000–20 000
-
-III. Gebühren nach der Chemikalien-Risikoreduktions-Verordnung
-vom 18. Mai 20059 (ChemRRV)
-Franken
-
-1
-
-Bewilligung von Sprühflügen nach Artikel 4 Buchstabe b
-ChemRRV
-
-2
-
-Bearbeitung eines Gesuchs für eine Ausnahmebewilligung
-nach Anhang 1.17 Ziffer 2 Absatz 4
-
-2.1
-
-Grundgebühr für einen Stoff und eine Verwendung
-
-2.2
-
-Zusatzgebühr für einen weiteren Stoff einer Stoffgruppe
-gemäss Anhang XI Abschnitt 1.5 der Verordnung (EG)
-Nr. 1907/200610
-
-1 000 – 10 000
-
-2.3
-
-Zusatzgebühr für eine zusätzliche Verwendung
-
-1 000 – 10 000
-
-9
-10
-
-500
-
-10 000 – 40 000
-
-SR 814.81
-Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
-18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
-Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur
-Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
-Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
-76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
-2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
-Verordnung (EU) Nr. 412/2012. ABl. L 128 vom 16.5.2012, S. 1.
-
-5
-
-813.153.1
-
-Chemikalien
-
-IV. Gebühren nach der Verordnung über die Gute Laborpraxis
-vom 18. Mai 200511 (GLPV)
-Franken
-
-Kontrolle betreffend Einhaltung der Guten Laborpraxis;
-Vorbereitung, Durchführung, Berichterstattung je halber
-Tag und Person
-
-600–
-
-900
-
-Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziffer IV
-Absatz 3 des Anhangs der Verordnung vom 9. November 200112 über die Gebühren
-des Schweizerischen Heilmittelinstituts.
-
-11
-12
-
-6
-
-SR 813.112.1
-[AS 2001 3525, 2002 3321, 2004 1367, 2005 2129. AS 2006 3681 Art. 14]. Siehe heute:
-die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 2. Dez. 2011
-(SR 812.214.5).
+# I. Gebühren nach der Chemikalienverordnung vom 5. Juni 2015<sup>[^6]</sup> (ChemV)
+
+|  | Franken |
+|---|---|
+| 1 Prüfung von Anmeldungen neuer Stoffe |  |
+| 1.1 Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV für eine Menge von weniger als 10 Tonnen pro Jahr | <br><br>500– 8 000 |
+| 1.2 Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV für eine Menge von 10 Tonnen oder mehr bis weniger als 100 Tonnen pro Jahr | <br><br>1 000–13 000 |
+| 1.3 Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV für eine Menge von 100 Tonnen oder mehr pro Jahr | <br><br>2 000–25 000 |
+| 1.4 Prüfung einer Anmeldung nach Artikel 29 ChemV | 500 |
+| 2 Bearbeitung zusätzlicher Prüfnachweise angemeldeter Stoffe |  |
+| 2.1 Informationen nach Artikel 47 Absatz 1 Buchstabe a ChemV | 1 000–12 000 |
+| 2.2 Informationen nach Artikel 47 Absatz 1 Buchstabe b oder c ChemV | <br>1 000–23 000 |
+| 3 Bearbeitung einer Mitteilung (Art. 34 ChemV) | 500 |
+| 4 Bearbeitung eines Gesuchs zur Verwendung einer alternativen chemischen Bezeichnung (Art. 14 Abs. 3 ChemV) | <br>400 |
+| 4a Bearbeitung eines Antrages zur Ausnahme von den Kennzeichnungs- und Verpackungsvorschriften (Art. 12 ChemV) | <br>200– 1 000 |
+
+# II. Gebühren nach der Biozidprodukteverordnung vom 18. Mai 2005<sup>[^7]</sup> (VBP)
+
+<sup>1</sup> Die Gebühren in den Ziffern 1–5 und 8.1 gelten für ein einziges Biozidprodukt. Für eine Biozidproduktefamilie werden die Gebühren nach Aufwand gemäss Artikel 4 Absatz 2 verrechnet. Die Mindestgebühr entspricht der Gebühr der zugrundeliegenden Zulassungsart.
+
+<sup>2</sup> Die Gebühren in den Ziffern 1.1, 1.2, 5.1 und 8.1 gelten für Biozidprodukte mit einem Wirkstoff, einer Produktart und einer Verwenderkategorie. Pro weiteren Wirkstoff, weitere Produktart oder weitere Verwenderkategorie werden die Gebühren um 8 Prozent erhöht.
+
+<sup>3</sup> Für eine vergleichende Bewertung nach Artikel 11*g* werden die Gebühren in den Ziffern 1.1, 1.2, 5.1 und 8.1 um 20 Prozent erhöht.
+
+<sup>4</sup> Pro Nachforderung wegen fehlender oder mangelhafter Unterlagen werden die Gebühren in den Ziffern 1–5 um 5 % erhöht.
+
+|  | Franken |
+|---|---|
+| 1 Bearbeitung von Zulassungsgesuchen |  |
+| 1.1 Zulassung Z<sub>L</sub> nach Artikel 7 Absatz 1 Buchstabe a | 15 000–60 000 |
+| 1.2 Zulassung Z<sub>nL</sub> nach Artikel 7 Absatz 1 Buchstabe b | 30 000–120 000 |
+| 1.2.1 mit Empfehlung einer Behörde eines EU- oder <br>EFTA-Mitgliedstaates (Art. 17 Abs. 2) | <br>15 000–60 000 |
+| 1.2.2 ohne Empfehlung einer Behörde eines EU- oder <br>EFTA-Mitgliedstaates (Vollprüfung) | <br>30 000–120 000 |
+| 1.3 Zulassung Z<sub>N</sub> nach Artikel 7 Absatz 1 Buchstabe c | 600–2300 |
+| 1.3.1 zusätzlich für die Beurteilung der Unterlagen nach <br>Anhang 8 Ziffer 1.2 Absatz 1 Buchstabe b | <br>5000–20 000 |
+| 1.4 Zulassung für Ausnahmesituationen nach Artikel 7 <br>Absatz 1 Buchstabe e | <br>1300–32 000 |
+| 1.5 vereinfachte Zulassung nach Artikel 7 Absatz 1 <br>Buchstabe f | <br>2300–4800 |
+| 1.6 Anerkennung nach Artikel 7 Absatz 1 Buchstabe g | 5000–10 000 |
+| 1.7 Zulassung eines gleichen Biozidprodukts nach Artikel 7 Absatz 1 Buchstabe i | <br>500 |
+| 2 Zulassung für den Parallelimport |  |
+| 2.1 Zulassung für den Parallelhandel nach Artikel 7 Absatz 1 Buchstabe j Ziffer 1 | 2 500 |
+| 2.2 Zulassung für den Parallelhandel nach Artikel 7 Absatz 1 Buchstabe j Ziffer 2 | 600–2 300 |
+| 3 Bearbeitung von Gesuchen von nicht zulassungspflichtigen Biozidprodukten nach Artikel 3 Absatz 3 VBP, nämlich für: |  |
+| 3.1 ein Biozidprodukt einer Biozidproduktefamilie <br>(Art. 19 Abs. 2 Bst. b) | <br>500 |
+| 3.2 die Freisetzung von Biozidprodukten für Forschung und Entwicklung (Art. 19 Abs. 2 Bst. c) | <br>1300–32 000 |
+| 3.3 Mitteilung nach Artikel 3 Absatz 3 Buchstabe a | 500 |
+| 4 Antrag auf Vertraulichkeit nach Artikel 33 Absatz 1; <br> pro Stoff | <br>500 |
+| 5 Bearbeitung von Verlängerungsgesuchen nach Artikel 26 |  |
+| 5.1 Zulassung Z<sub>L</sub>, Z<sub>nL</sub>: |  |
+| 5.1.1 ohne umfassende Bewertung | 500–10 000 |
+| 5.1.2 mit umfassender Bewertung (Art. 26 Bst. 5) | 11 000–45 000 |
+| 5.2 Vereinfachte Zulassung | 500–5000 |
+| 5.3 Anerkennung | 500–1300 |
+| 5.4 Zulassung für Ausnahmesituationen | 500–10 000 |
+| 6 Änderung |  |
+| 6.1 aufgrund neuer Informationen nach Artikel 24: |  |
+| 6.1.1 verwaltungstechnische Änderung | 500 |
+| 6.1.2 geringfügige Änderung | 1 000–3600 |
+| 6.1.3 wesentliche Änderung | 4 000–10 000 |
+| 7 Übergangsregelung |  |
+| 7.1 Bearbeitung eines Gesuches um Änderung nach <br>Artikel 62*a*Absatz 3 | <br>250 |
+| 7.2 Prüfung eines neuen Dossiers nach Artikel 62*d* Absatz 1 Buchstabe c | <br>5000–20 000 |
+| 8 Bewertung von Unionszulassungen gestützt auf eine völker-<br> rechtliche Vereinbarung nach Artikel 17 Absatz 1 <br> Buchstabe b |  |
+| 8.1 Bewertung einer Unionszulassung | 15 000–60 000 |
+| 8.2 Bewertung einer Änderung einer Unionszulassung: |  |
+| 8.2.1 Verwaltungstechnische Änderung | 500 |
+| 8.2.2 Geringfügige Änderung | 1 000–3 600 |
+| 8.2.3 Wesentliche Änderung | 4 000–10 000 |
+| 8.3 Bewertung einer Verlängerung einer Unionszulassung: |  |
+| 8.3.1 Ohne umfassende Bewertung | 500–10 000 |
+| 8.3.2 Mit umfassender Bewertung | 11 000–45 000 |
+| 9 Bewertung von Wirkstoffen gestützt auf eine völkerrechtliche <br> Vereinbarung nach Artikel 17 Absatz 1 Buchstabe c |  |
+| 9.1 Grundgebühr für einen Wirkstoff und eine Produktart | 150 000–250 000 |
+| 9.2 Pro zusätzliche Produktart | 30 000–60 000 |
+
+# III. Gebühren nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005<sup>[^8]</sup> (ChemRRV)
+
+|  | Franken |
+|---|---|
+| 1 Bewilligung von Sprühflügen nach Artikel 4 Buchstabe b ChemRRV | <br>500 |
+| 2 Bearbeitung eines Gesuchs für eine Ausnahmebewilligung nach Anhang 1.17 Ziffer 2 Absatz 4 |  |
+| 2.1 Grundgebühr für einen Stoff und eine Verwendung | 10 000 – 40 000 |
+| 2.2 Zusatzgebühr für einen weiteren Stoff einer Stoffgruppe gemäss Anhang XI Abschnitt 1.5 der Verordnung (EG) Nr. 1907/2006[^9] | <br><br>1 000 – 10 000 |
+| 2.3 Zusatzgebühr für eine zusätzliche Verwendung | 1 000 – 10 000 |
+
+# IV. Gebühren nach der Verordnung über die Gute Laborpraxis <br>vom 18. Mai 2005<sup>[^10]</sup> (GLPV)
+
+|  | Franken |
+|---|---|
+| Kontrolle betreffend Einhaltung der Guten Laborpraxis; Vorbereitung, Durchführung, Berichterstattung je halber Tag und Person | <br><br>600– 900 |
+
+Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziffer IV Absatz 3 des Anhangs der Verordnung vom 9. November 2001[^11] über die Gebühren des Schweizerischen Heilmittelinstituts.
+
+[^1]: SR 813.1
+[^2]: SR 814.01
+[^3]: SR 172.041.1
+[^4]: SR 172.041.1
+[^5]: SR 172.041.1
+[^6]: SR 813.11
+[^7]: SR 813.12
+[^8]: SR 814.81
+[^9]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 412/2012. ABl. L 128 vom 16.5.2012, S. 1.
+[^10]: SR 813.112.1
+[^11]: [AS 2001 3525, 2002 3321, 2004 1367, 2005 2129. AS 2006 3681 Art. 14]. Siehe heute: die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 2. Dez. 2011 (SR 812.214.5).
