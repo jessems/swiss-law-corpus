@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/129314/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/129319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ tion der Hilfeempfänger in die Gesellschaft dienen.
 Sozialhilfeleistungen in besonderen Vereinbarungen fest.
 3 Bei der Bemessung und Ausgestaltung der Sozialhilfe berücksichtigen sie die Arbeits- und weiteren Gegenleistungen angemessen.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 1
 
@@ -80,9 +80,8 @@ g. Ursachenbekämpfung20
 Asylfürsorge
 a. Zuständigkeit
 
-§ 5 a. 1 Die Hilfe für Asylsuchende und Schutzbedürftige ohne
-Aufenthaltsbewilligung (nachfolgend Asylsuchende) richtet sich nach
-besonderen Vorschriften.25
+§ 5 a. 1 Die Hilfe für Asylsuchende, vorläufig Aufgenommene
+und Schutzbedürftige ohne Aufenthaltsbewilligung (nachfolgend Asylsuchende) richtet sich nach besonderen Vorschriften.29
 2 Der Regierungsrat erlässt eine Asylfürsorgeverordnung. Darin
 regelt er für Asylsuchende namentlich die Zuständigkeit und das Verfahren, die Platzierung, die Unterbringung und Betreuung, die Gesundheitsversorgung, die Ausbildung und Beschäftigung, die Festsetzung,
 Ausrichtung, Abrechnung und Rückerstattung von Leistungen des
@@ -113,14 +112,7 @@ zung im Rahmen des Rechts auf Hilfe in Notlagen.
 2 Der Kanton trägt die Kosten dieser Nothilfe.
 3 Der Regierungsrat erlässt Bestimmungen über Art und Umfang
 der Nothilfe sowie über die Zuständigkeit und das Verfahren.
-§ 5 d.24 1 Die Hilfe für vorläufig Aufgenommene richtet sich nach Vorläufig
-Aufgenommene
-den Vorschriften dieses Gesetzes.
-2 Der Kanton kann den Gemeinden vorläufig Aufgenommene zur
-Unterbringung und Unterstützung zuweisen.
-3 Die Zahl der vorläufig Aufgenommenen, die ganz oder teilweise
-sozialhilfeabhängig sind, wird der Wohngemeinde bei der Zuweisung
-von Asylsuchenden gemäss § 5 a Abs. 2 angerechnet.
+§ 5 d.30
 § 5 e.24 1 Unter Vorbehalt abweichender Bestimmungen des Bun- Touristen,
 desrechts sind folgende Personen von der ordentlichen Sozialhilfe aus- Personen mit
 Kurzaufenthaltsgeschlossen:
@@ -140,7 +132,18 @@ sich die Nothilfe auf die Unterstützung bei der Rückkehr in den Wohnsitz- bzw.
 einer Notlage, kann die Fürsorgebehörde eine über die Nothilfe hinausgehende Hilfe gewähren.
 4 Sie meldet Unterstützungsfälle nach Abs. 1 lit. b und c der zuständigen Ausländerbehörde.
 
-1. 1. 18 - 99
+B. Behörden und ihre Aufgaben
+§ 6.28 Fürsorgebehörde ist der Gemeindevorstand der politischen FürsorgeGemeinde. Die Gemeindeordnung kann die Zuständigkeit eines ande- behörde
+a. Zuständigkeit
+ren Organs vorsehen.
+§ 7.28 1 Der Fürsorgebehörde obliegen:
+a. Gewährleistung der persönlichen Hilfe,
+b. Durchführung der wirtschaftlichen Hilfe,
+c. Berichterstattung an die Oberbehörden,
+
+1. 4. 18 - 100
+
+b. Aufgaben
 
 3
 
@@ -148,22 +151,8 @@ einer Notlage, kann die Fürsorgebehörde eine über die Nothilfe hinausgehende 
 
 Sozialhilfegesetz (SHG)
 
-B. Behörden und ihre Aufgaben
-Fürsorgebehörde
-a. Zuständigkeit
-
-§ 6.28 Fürsorgebehörde ist der Gemeindevorstand der politischen
-Gemeinde. Die Gemeindeordnung kann die Zuständigkeit eines anderen Organs vorsehen.
-
-b. Aufgaben
-
-§ 7.28 1 Der Fürsorgebehörde obliegen:
-a. Gewährleistung der persönlichen Hilfe,
-b. Durchführung der wirtschaftlichen Hilfe,
-c. Berichterstattung an die Oberbehörden,
 d.24 Vertretung der Gemeinde in Strafverfahren wegen unrechtmässiger Erwirkung von Sozialhilfeleistungen.
 2 Die Fürsorgebehörde arbeitet mit andern öffentlichen und privaten sozialen Institutionen zusammen.
-
 Bezirksrat
 
 § 8. 1 Der Bezirksrat übt die Aufsicht über die Fürsorgebehörden
@@ -195,23 +184,29 @@ Regierungsrat
 § 10. Der Regierungsrat übt die Oberaufsicht über die öffentliche
 Sozialhilfe aus.
 
+C. Persönliche Hilfe
+Berechtigung
+
+§ 11. Wer in einer persönlichen Notlage der Hilfe bedarf, kann
+bei einer der in § 13 genannten Stellen um Beratung und Betreuung
+nachsuchen.
+
+Durchführung
+
+§ 12. 1 Die persönliche Hilfe wird im Einvernehmen mit dem
+Hilfesuchenden gewährt und ist an kein bestimmtes Verfahren gebunden.
 4
 
 Sozialhilfegesetz (SHG)
 
 851.1
 
-C. Persönliche Hilfe
-§ 11. Wer in einer persönlichen Notlage der Hilfe bedarf, kann Berechtigung
-bei einer der in § 13 genannten Stellen um Beratung und Betreuung
-nachsuchen.
-§ 12. 1 Die persönliche Hilfe wird im Einvernehmen mit dem Durchführung
-Hilfesuchenden gewährt und ist an kein bestimmtes Verfahren gebunden.
 2 Die Beratungs- und Betreuungsstellen bestimmen Art und Umfang der Hilfe.
 3 Soweit sie Beratung und Betreuung nicht selbst vornehmen oder
 wo spezialisierte Hilfe nötig ist, vermitteln sie die Dienstleistungen
 anderer Stellen. Benötigt jemand wirtschaftliche Hilfe, verständigen
 sie die Fürsorgebehörde.
+
 § 13. Persönliche Hilfe kann gewährt werden durch
 Organisation
 a. gemeindeeigene Beratungs- und Betreuungsstellen,
@@ -232,21 +227,19 @@ Hause sicherzustellen.
 3 Kindern und Jugendlichen ist eine ihren Bedürfnissen angepasste
 Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende
 persönliche Förderung und Ausbildung zu ermöglichen.
-1. 1. 18 - 99
+§ 16.25 1 Die wirtschaftliche Hilfe wird in Bargeld, in Form eines Formen
+Checks oder durch Überweisung auf ein Post- oder Bankkonto des
+Hilfesuchenden ausgerichtet.
+2 Sie kann auf andere Weise erbracht werden, wenn es die Umstände
+rechtfertigen.
+
+1. 4. 18 - 100
 
 5
 
 851.1
 
 Sozialhilfegesetz (SHG)
-
-Formen
-
-§ 16.25 1 Die wirtschaftliche Hilfe wird in Bargeld, in Form eines
-Checks oder durch Überweisung auf ein Post- oder Bankkonto des
-Hilfesuchenden ausgerichtet.
-2 Sie kann auf andere Weise erbracht werden, wenn es die Umstände
-rechtfertigen.
 
 Gesuche
 um Kostengutsprache
@@ -282,6 +275,11 @@ Auskunft über:
 a. seine finanziellen Verhältnisse im In- und Ausland, namentlich
 auch über Ansprüche gegenüber Dritten,
 b. die finanziellen Verhältnisse von Angehörigen, die mit ihm zusammenleben oder ihm gegenüber unterhalts- oder unterstützungspflichtig sind,
+c. die finanziellen Verhältnisse von anderen Personen, die mit ihm
+zusammenleben, soweit die Auskunft für die Erfüllung der gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist,
+d. seine persönlichen Verhältnisse und diejenigen der in lit. b und c
+genannten Personen, soweit die Auskunft für die Erfüllung der
+gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist.
 
 6
 
@@ -289,11 +287,6 @@ Sozialhilfegesetz (SHG)
 
 851.1
 
-c. die finanziellen Verhältnisse von anderen Personen, die mit ihm
-zusammenleben, soweit die Auskunft für die Erfüllung der gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist,
-d. seine persönlichen Verhältnisse und diejenigen der in lit. b und c
-genannten Personen, soweit die Auskunft für die Erfüllung der
-gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist.
 2 Der Hilfesuchende gewährt Einsicht in seine Unterlagen, soweit
 dies für die Erfüllung der gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist.
 3 Der Hilfesuchende meldet unaufgefordert Veränderungen der
@@ -304,6 +297,7 @@ benötigt, wenn Zweifel an der Richtigkeit oder Vollständigkeit der
 Angaben oder Unterlagen bestehen.
 5 Die Fürsorgebehörde informiert den Hilfesuchenden und die weiteren in Abs. 1 genannten Personen in der Regel vorgängig über Auskünfte, die über sie eingeholt werden. In Fällen von Abs. 4 kann die
 Information auch nachträglich erfolgen.
+
 § 19.16 1 Die Leistung wirtschaftlicher Hilfe kann davon abhängig Übergang von
 gemacht werden, dass der Hilfesuchende bestehende oder künftige Ansprüchen
 vermögensrechtliche Ansprüche gegenüber Dritten bis zur Höhe der
@@ -321,20 +315,17 @@ wenn diese Vermögenswerte realisierbar werden.
 verbunden werden, die sich auf die richtige Verwendung der Beiträge Weisungen
 beziehen oder geeignet sind, die Lage des Hilfeempfängers und seiner
 Angehörigen zu verbessern.
-1. 1. 18 - 99
+§ 22.27 Die Fürsorgebehörde benachrichtigt die Kindes- und Weitere
+Erwachsenenschutzbehörde (KESB), wenn aus gesundheitlichen oder Massnahmen
+andern im Interesse des Hilfeempfängers oder seiner Angehörigen liegenden Gründen weitere Massnahmen notwendig werden.
+
+1. 4. 18 - 100
 
 7
 
 851.1
 
 Sozialhilfegesetz (SHG)
-
-Weitere
-Massnahmen
-
-§ 22.27 Die Fürsorgebehörde benachrichtigt die Kindes- und
-Erwachsenenschutzbehörde (KESB), wenn aus gesundheitlichen oder
-andern im Interesse des Hilfeempfängers oder seiner Angehörigen liegenden Gründen weitere Massnahmen notwendig werden.
 
 Widerstand
 des Unterhaltspflichtigen
@@ -373,17 +364,22 @@ zweite Frist zur Annahme der Arbeit beziehungsweise zur Geltendmachung des Ersat
 2 Die berechtigten Interessen von Minderjährigen sind angemessen
 zu berücksichtigen.
 
+III. Verwandtenunterstützung und Rückerstattung
+Verwandtenunterstützung
+
+§ 25. 1 Die Fürsorgebehörde prüft, ob gemäss Art. 328 und 329
+ZGB5 Verwandte zur Unterstützung des Hilfeempfängers verpflichtet
+sind.
+
 8
 
 Sozialhilfegesetz (SHG)
 
 851.1
 
-III. Verwandtenunterstützung und Rückerstattung
-§ 25. 1 Die Fürsorgebehörde prüft, ob gemäss Art. 328 und 329 VerwandtenZGB5 Verwandte zur Unterstützung des Hilfeempfängers verpflichtet unterstützung
-sind.
 2 Wenn es die Verhältnisse rechtfertigen, kann sie die Pflichtigen
 zur Hilfe auffordern und zwischen ihnen und dem Hilfeempfänger vermitteln.
+
 § 26.20 Zur Rückerstattung von wirtschaftlicher Hilfe ist verpflich- Rückerstattung
 tet, wer
 a. Bei unrechta. diese unter unwahren oder unvollständigen Angaben erwirkt hat oder mässigem
@@ -406,25 +402,21 @@ Ehe, für seine eingetragene Partnerin oder seinen eingetragenen Partner währen
 Kinder während ihrer Minderjährigkeit erhalten hat.
 3 Wirtschaftliche Hilfe, die jemand für sich selbst während seiner
 Minderjährigkeit oder bis zum Abschluss einer in dieser Zeit begonnenen Ausbildung bezogen hat, ist nicht zurückzuerstatten. Für die Kosten des Aufenthalts in einem Jugendheim gilt dies bis zum 22. Altersjahr.
+§ 28. 1 Stirbt der Hilfeempfänger, entsteht ein Anspruch auf Rück- c. Aus dem
+Nachlass
+erstattung der wirtschaftlichen Hilfe gegenüber seinem Nachlass.
+2 Bei der Geltendmachung des Rückerstattungsanspruchs sind die
+Verhältnisse der Erben angemessen zu berücksichtigen.
+§ 29. Rückerstattungsforderungen sind unverzinslich, ausgenom- d. Unverzinslichkeit
+men bei unrechtmässigem Bezug.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 9
 
 851.1
 
 Sozialhilfegesetz (SHG)
-
-c. Aus dem
-Nachlass
-
-§ 28. 1 Stirbt der Hilfeempfänger, entsteht ein Anspruch auf Rückerstattung der wirtschaftlichen Hilfe gegenüber seinem Nachlass.
-2 Bei der Geltendmachung des Rückerstattungsanspruchs sind die
-Verhältnisse der Erben angemessen zu berücksichtigen.
-
-d. Unverzinslichkeit
-
-§ 29. Rückerstattungsforderungen sind unverzinslich, ausgenommen bei unrechtmässigem Bezug.
 
 e. Verjährung
 
@@ -472,22 +464,25 @@ Familienpfleglinge26
 andern Anstalt und die behördliche Unterbringung einer volljährigen
 Person in Familienpflege begründen keinen Wohnsitz.
 
+c. Ehegatten,
+eingetragene
+Partnerinnen
+und Partner26
+
+§ 36.21 1 Jeder Ehegatte, jede eingetragene Partnerin und jeder
+eingetragene Partner hat einen eigenen Wohnsitz.
+2 Für die Regelung der Kostenersatzpflicht des Staates ist bei
+gemeinsamem Wohnsitz der Ehegatten oder der Partnerinnen oder
+Partner mit unterschiedlicher Wohnsitzdauer die längere massgebend.
+Lösen sie den gemeinsamen Wohnsitz auf, so wird ihnen die bisherige
+Wohnsitzdauer angerechnet.
+
 10
 
 Sozialhilfegesetz (SHG)
 
 851.1
 
-§ 36.21 1 Jeder Ehegatte, jede eingetragene Partnerin und jeder c. Ehegatten,
-eingetragene
-eingetragene Partner hat einen eigenen Wohnsitz.
-Partnerinnen
-2 Für die Regelung der Kostenersatzpflicht des Staates ist bei
-und Partner26
-gemeinsamem Wohnsitz der Ehegatten oder der Partnerinnen oder
-Partner mit unterschiedlicher Wohnsitzdauer die längere massgebend.
-Lösen sie den gemeinsamen Wohnsitz auf, so wird ihnen die bisherige
-Wohnsitzdauer angerechnet.
 § 37.27 1 Das minderjährige Kind teilt, unabhängig von seinem d. MinderAufenthaltsort, den Wohnsitz der Eltern oder jenes Elternteils, unter jährige Kinder
 dessen elterlicher Sorge es steht.
 2 Wenn die Eltern keinen gemeinsamen zivilrechtlichen Wohnsitz
@@ -514,18 +509,17 @@ weiterhin die Gemeinde, von der aus die Zuweisung erfolgt ist.
 § 40. 1 Die Behörden dürfen einen Hilfebedürftigen nicht veran- Verbot der
 Abschiebung
 lassen, aus der Gemeinde wegzuziehen.
+2 Für Ausländer sind die Bestimmungen über den Widerruf von
+Anwesenheitsbewilligungen sowie über die Aus- oder Wegweisung
+und die Heimschaffung vorbehalten.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 11
 
 851.1
 
 Sozialhilfegesetz (SHG)
-
-2 Für Ausländer sind die Bestimmungen über den Widerruf von
-Anwesenheitsbewilligungen sowie über die Aus- oder Wegweisung
-und die Heimschaffung vorbehalten.
 
 F. Finanzielle Bestimmungen
 Kostentragung
@@ -574,16 +568,16 @@ b. Für Heime
 Rechtspersönlichkeit Beiträge an den Bau und Betrieb von Heimen
 für Obdachlose, Verwahrloste und andere Hilfebedürftige.
 2 Ausnahmsweise können Beiträge für andere Einrichtungen geleistet werden, die der Betreuung von Hilfebedürftigen dienen.
+3 Die Beitragsgewährung richtet sich nach § 19 des Gesetzes über
+Invalideneinrichtungen für erwachsene Personen3.22
+4 Beiträge nach diesem Gesetz sind ausgeschlossen, wenn eine
+andere kantonale Rechtsgrundlage für Beitragsleistungen besteht.
+
 12
 
 Sozialhilfegesetz (SHG)
 
 851.1
-
-3 Die Beitragsgewährung richtet sich nach § 19 des Gesetzes über
-Invalideneinrichtungen für erwachsene Personen3.22
-4 Beiträge nach diesem Gesetz sind ausgeschlossen, wenn eine
-andere kantonale Rechtsgrundlage für Beitragsleistungen besteht.
 
 G. Schweigepflicht, Informationen und Auskünfte25
 § 47.25 Die Fürsorgebehörde und die mit der Durchführung der Schweigepflicht
@@ -608,8 +602,13 @@ Voraussetzungen ermächtigt, den Sozialhilfeorganen von sich aus Mitteilung zu m
 Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 19776 zuständige kantonale Amtsstelle
 weiter.
 3 Vorbehalten bleiben bundesrechtliche Schweigepflichten.
+§ 47 c.24 1 Die im Einzelfall betroffenen Sozialhilfeorgane informie- Informationen
+ren sich gegenseitig über Beginn, Ausmass, Art, Dauer und Ursachen unter
+gewährter wirtschaftlicher Hilfe, über Abtretungen und Auszahlungen Sozialhilfeorganen
+gemäss § 19 sowie über die Realisierung von Vermögenswerten gemäss
+§ 20.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 13
 
@@ -617,14 +616,6 @@ weiter.
 
 Sozialhilfegesetz (SHG)
 
-Informationen
-unter
-Sozialhilfeorganen
-
-§ 47 c.24 1 Die im Einzelfall betroffenen Sozialhilfeorgane informieren sich gegenseitig über Beginn, Ausmass, Art, Dauer und Ursachen
-gewährter wirtschaftlicher Hilfe, über Abtretungen und Auszahlungen
-gemäss § 19 sowie über die Realisierung von Vermögenswerten gemäss
-§ 20.
 2 Die Informationen müssen für die Erfüllung der gesetzlichen Aufgaben der Sozialhilfeorgane geeignet und erforderlich sein. Dazu gehören insbesondere:
 a. ordentliche Übergabe von Fällen,
 b. Klärung von Zuständigkeitsfragen,
@@ -662,18 +653,16 @@ b. Organisationen und Personen, soweit sie mit der Erfüllung öffentlicher Aufg
 c. Personen, die mit dem Hilfesuchenden in einer Hausgemeinschaft
 leben oder ihm gegenüber unterhalts- oder unterstützungspflichtig
 sind,
-
-14
-
-Sozialhilfegesetz (SHG)
-
-851.1
-
 d. Arbeitgeber des Hilfesuchenden und der mit ihm in einer Hausgemeinschaft lebenden Personen.
 3 Ausgenommen von der Auskunftspflicht gemäss Abs. 2 sind die
 Notariate sowie die Ombudsstellen und Datenschutzbeauftragten von
 Kanton und Gemeinden. Diese sind berechtigt, Auskünfte zu erteilen.
 4 Vorbehalten bleiben bundesrechtliche Schweigepflichten.
+14
+
+Sozialhilfegesetz (SHG)
+
+851.1
 
 H. Strafbestimmungen17
 § 48 a.17 1 Wer für sich oder andere durch unwahre oder unvoll- Strafständige Angaben, durch Verschweigen von veränderten Verhältnis- bestimmung
@@ -683,8 +672,10 @@ den Statthalterämtern.16
 
 I. Schlussbestimmungen18
 § 49. Die nachstehenden Gesetze werden wie folgt geändert: . . .10 Änderung bisherigen Rechts
+1
 
-§ 50. 1 Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfe- Übergangspflicht und die Kostentragung für wirtschaftliche Hilfe an bisher unter- bestimmungen
+§ 50.
+Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfe- Übergangspflicht und die Kostentragung für wirtschaftliche Hilfe an bisher unter- bestimmungen
 stützte Personen auf das nach neuem Recht zuständige Gemeinwesen a. Bisher
 Unterstützte
 über.
@@ -700,8 +691,15 @@ Gemeindegut überzuführen.
 öffentliche Sozialhilfe beibehalten wollen, innert zweier Jahre durch
 öffentlichrechtlichen Vertrag. Der Vertrag bedarf der Genehmigung
 durch den Regierungsrat.
+§ 54. 1 Staatsbeiträge an die Kosten wirtschaftlicher Hilfe werden e. Staatsbeiträge
+nach neuem Recht erstmals für die Aufwendungen des Rechnungsjahres geleistet, in dem dieses Gesetz in Kraft tritt.
+2 An den Bau von Heimen und andern Einrichtungen gemäss § 46,
+die vor Inkrafttreten dieses Gesetzes in Betrieb genommen worden
+sind, sowie für ungedeckte Betriebskosten aus Rechnungsjahren, die
+vor diesem Zeitpunkt begonnen haben, werden keine Staatsbeiträge
+geleistet.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 15
 
@@ -709,15 +707,6 @@ durch den Regierungsrat.
 
 Sozialhilfegesetz (SHG)
 
-e. Staatsbeiträge
-
-§ 54. 1 Staatsbeiträge an die Kosten wirtschaftlicher Hilfe werden
-nach neuem Recht erstmals für die Aufwendungen des Rechnungsjahres geleistet, in dem dieses Gesetz in Kraft tritt.
-2 An den Bau von Heimen und andern Einrichtungen gemäss § 46,
-die vor Inkrafttreten dieses Gesetzes in Betrieb genommen worden
-sind, sowie für ungedeckte Betriebskosten aus Rechnungsjahren, die
-vor diesem Zeitpunkt begonnen haben, werden keine Staatsbeiträge
-geleistet.
 3 Staatsbeiträge an freiwillige Armenpflegen werden letztmals für
 die Aufwendungen des dem Inkrafttreten dieses Gesetzes vorangegangenen Rechnungsjahres geleistet.
 
@@ -742,18 +731,8 @@ LS 232.3.
 7 SR 0.142.112.681.
 8 SR 0.632.31.
 9 In Kraft seit 1. Januar 1982 (OS 48, 264).
-2
-
-16
-
-Sozialhilfegesetz (SHG)
-
-851.1
-
-10
-
-Text siehe OS 48, 204.
-Vgl. auch Art. 6–9 des Zuständigkeitsgesetzes (SR 851.1).
+10 Text siehe OS 48, 204.
+11 Vgl. auch Art. 6–9 des Zuständigkeitsgesetzes (SR 851.1).
 12 Fassung gemäss Gesetz vom 4. Dezember 1994 (OS 53, 43). In Kraft seit
 1. Februar 1995 (OS 53, 45).
 13 Fassung gemäss Änderung des Verwaltungsrechtspflegegesetzes vom 8. Juni
@@ -762,7 +741,17 @@ Vgl. auch Art. 6–9 des Zuständigkeitsgesetzes (SR 851.1).
 1998 (OS 54, 624).
 15 Eingefügt durch G vom 4. November 2002 (OS 58, 21). In Kraft seit 1. Januar
 2003 (OS 58, 25).
-16 Fassung gemäss G vom 4. November 2002 (OS 58, 21). In Kraft seit 1. Januar
+2
+
+16
+
+Sozialhilfegesetz (SHG)
+
+851.1
+
+16
+
+Fassung gemäss G vom 4. November 2002 (OS 58, 21). In Kraft seit 1. Januar
 2003 (OS 58, 25).
 17 Eingefügt durch G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar
 2008.
@@ -787,8 +776,10 @@ ABl 2009, 1834). In Kraft seit 1. Januar 2012.
 27 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 28 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
-11
-
-1. 1. 18 - 99
+29 Fassung gemäss G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit
+1. März 2018.
+30 Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft
+seit 1. März 2018.
+1. 4. 18 - 100
 
 17
