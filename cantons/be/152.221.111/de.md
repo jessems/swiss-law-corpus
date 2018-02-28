@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/127888/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/127891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Volkswirtschaftsdirektion
 (Organisationsverordnung VOL; OrV VOL)
-vom 18.10.1995 (Stand 01.01.2016)
+vom 18.10.1995 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 27 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -289,7 +289,8 @@ m * der Fischerei und der Jagd, insbesondere des Schutzes, der Hege und
 der Bewirtschaftung der Fisch- und Wildbestände einschliesslich der Verwaltung der Regale,
 n * der Renaturierung von öffentlichen Gewässern,
 o * der Naturschutz-, Fischerei- und Jagdpolizei,
-p * des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.
+p * des Finanz-, Rechnungs- und Personalwesens, des Controllings sowie
+mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.
 2
 Dem Amt für Landwirtschaft und Natur sind die landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Bildungs- und Beratungszentren unterstellt. *
 3
@@ -314,7 +315,8 @@ des Schutzes vor Naturgefahren,
 …
 …
 der Forstpolizei,
-des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.
+des Finanz-, Rechnungs- und Personalwesens, des Controllings sowie
+mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.
 
 Art. 9a *
 
@@ -359,8 +361,8 @@ h
 der Arbeitsaufsicht wie Vollzug des Arbeitsrechts, Sicherheit und Gesundheit am Arbeitsplatz, Sicherheit von technischen Einrichtungen und Geräten sowie Heimarbeit,6)
 i
 der Statistik und Beobachtung der Entwicklungen in seinem Zuständigkeitsbereich,7)
-k
-des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.8)
+k * des Finanz-, Rechnungs- und Personalwesens, des Controllings sowie
+mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich. 8)
 2
 …*
 3
@@ -376,6 +378,7 @@ Art. 12
 1
 Die Direktion verfügt über folgende Kaderstellen:
 a
+b*
 2)
 3)
 4)
@@ -385,6 +388,8 @@ a
 8)
 
 eine Generalsekretärin oder einen Generalsekretär,
+zwei stellvertretende Generalsekretärinnen oder Generalsekretäre und
+
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
@@ -397,7 +402,6 @@ ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 
 8
 
-b * zwei stellvertretende Generalsekretärinnen oder Generalsekretäre und
 c * drei Amtsvorsteherinnen oder Amtsvorsteher.
 d* …
 2
@@ -707,6 +711,10 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 
 10
 Inkrafttreten
@@ -746,6 +754,10 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 Art. 7 Abs. 1, i
@@ -784,6 +796,10 @@ Art. 8 Abs. 1, m
 Art. 8 Abs. 1, n
 Art. 8 Abs. 1, o
 Art. 8 Abs. 1, p
+Art. 8 Abs. 1
+Art. 8 Abs. 1, p
+Art. 9 Abs. 1, g
+Art. 10 Abs. 1, k
 
 Änderung
 aufgehoben
@@ -822,6 +838,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 04-91
@@ -860,6 +880,10 @@ BAG-Fundstelle
 15-91
 15-91
 15-91
+18-012
+18-012
+18-012
+18-012
 
 11
 
@@ -907,8 +931,8 @@ Art. 8
 Art. 8
 Art. 8 Abs. 1
 Art. 8 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 1, b
-Art. 8 Abs. 1, c
 
 Beschluss
 18.10.1995
@@ -951,8 +975,8 @@ Beschluss
 04.11.2015
 08.11.2006
 04.11.2015
+24.01.2018
 18.09.2013
-08.11.2006
 
 Inkrafttreten
 01.01.1996
@@ -995,8 +1019,8 @@ Inkrafttreten
 01.01.2016
 01.02.2007
 01.01.2016
+01.03.2018
 01.01.2014
-01.02.2007
 
 Änderung
 Erstfassung
@@ -1083,11 +1107,12 @@ BAG-Fundstelle
 15-91
 07-8
 15-91
+18-012
 13-73
-07-8
 
 152.221.111
 Element
+Art. 8 Abs. 1, c
 Art. 8 Abs. 1, f
 Art. 8 Abs. 1, f
 Art. 8 Abs. 1, g
@@ -1101,6 +1126,7 @@ Art. 8 Abs. 1, m
 Art. 8 Abs. 1, n
 Art. 8 Abs. 1, o
 Art. 8 Abs. 1, p
+Art. 8 Abs. 1, p
 Art. 8 Abs. 2
 Art. 8 Abs. 3
 Art. 9
@@ -1111,10 +1137,12 @@ Art. 9 Abs. 1, d
 Art. 9 Abs. 1, e
 Art. 9 Abs. 1, f
 Art. 9 Abs. 1, g
+Art. 9 Abs. 1, g
 Art. 9a
 Art. 10
 Art. 10 Abs. 1, b
 Art. 10 Abs. 1, g
+Art. 10 Abs. 1, k
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 11
@@ -1127,6 +1155,7 @@ Anhang 1
 
 12
 Beschluss
+08.11.2006
 18.09.2013
 04.11.2015
 29.10.2008
@@ -1140,6 +1169,7 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+24.01.2018
 22.10.2003
 22.10.2003
 11.12.1996
@@ -1150,10 +1180,12 @@ Beschluss
 11.12.1996
 11.12.1996
 26.02.2003
+24.01.2018
 22.10.2003
 26.02.2003
 14.05.2008
 24.06.2015
+24.01.2018
 14.05.2008
 22.10.2003
 26.02.2003
@@ -1165,6 +1197,7 @@ Beschluss
 08.11.2006
 
 Inkrafttreten
+01.02.2007
 01.01.2014
 01.01.2016
 01.01.2009
@@ -1178,6 +1211,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2018
 01.01.2004
 01.01.2004
 01.01.1998
@@ -1188,10 +1222,12 @@ Inkrafttreten
 01.01.1998
 01.01.1998
 01.05.2003
+01.03.2018
 01.01.2004
 01.05.2003
 01.08.2008
 01.07.2015
+01.03.2018
 01.08.2008
 01.01.2004
 01.05.2003
@@ -1215,7 +1251,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 Titel geändert
@@ -1226,7 +1264,9 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1241,6 +1281,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+07-8
 13-73
 15-91
 08-125
@@ -1254,6 +1295,7 @@ BAG-Fundstelle
 15-91
 15-91
 15-91
+18-012
 03-97
 03-97
 97-11
@@ -1264,10 +1306,12 @@ BAG-Fundstelle
 97-11
 97-11
 03-31
+18-012
 03-97
 03-31
 08-60
 15-50
+18-012
 08-60
 03-97
 03-31
