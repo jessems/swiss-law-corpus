@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Ordinanza del 16 dicembre 2016 concernente la macellazione e il controllo delle carni (OMCC)"
 short: "OMCC"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-66-20170501-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-66-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la macellazione e il controllo delle carni
 817.190
 
 (OMCC)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° marzo 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 capoversi 2 e 3, 10 capoversi 3 e 4, 31 capoversi 3 e 4, 32
@@ -2069,19 +2069,22 @@ spese sono fatturate separatamente.
 
 Capitolo 8: Disposizioni finali
 Art. 62
+
 Abrogazione e modifica di altri atti normativi
+
 1 L’ordinanza del 23 novembre 200527 concernente la macellazione e il controllo
+
 delle carni è abrogata.
 2 Il seguente atto normativo è modificato come segue:
 
 ...28
-Art. 63
+Art. 6329
 
 Disposizione transitoria
 
 Le persone che all’entrata in vigore della presente ordinanza hanno terminato la
 formazione per cacciatori o la terminano entro il 30 aprile 2018 sono considerate
-persone esperte, ai sensi dell’articolo 21, fino al 30 aprile 2021.
+persone esperte ai sensi dell’articolo 21..
 Art. 64
 
 Entrata in vigore
@@ -2091,6 +2094,7 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 27
 
 28
+29
 
 28
 
@@ -2098,3 +2102,5 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041 n. I 8, 2014 1691 all. 3 n. II 6, 2015 3629 5201
 all. n. II 3]
 La mod. può essere consultata alla RU 2017 411.
+Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 719).
