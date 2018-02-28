@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.322.1"
 title: "Verordnung über die Organisation und Steuerung der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/132353/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/132356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23577"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und Steuerung der dezentralen Verwaltung der
 Justiz-, Gemeinde- und Kirchendirektion (OSDV)
-vom 09.09.2009 (Stand 01.01.2018)
+vom 09.09.2009 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 14 Absatz 1 und Artikel 17 Absatz 6 des Gesetzes vom 1.
@@ -478,23 +478,15 @@ Weisungen und sorgt für die diesbezügliche direktionsspezifische Ausbildung.
 Art. 22
 Informatik
 1
-Die Justiz-, Gemeinde- und Kirchendirektion legt die Grundsätze ihrer Informatikstrategie fest. Diese ist in den Leistungsvereinbarungen zu konkretisieren.
+Die Justiz-, Gemeinde- und Kirchendirektion legt die Grundsätze ihrer ICTStrategie fest. Diese ist in den Leistungsvereinbarungen zu konkretisieren. *
 2
 
-Das ABA beschafft, betreibt und unterhält die benötigten Informatikplattformen
-und -mittel. Insbesondere ist es verantwortlich für die Nachführung und Umsetzung der dafür notwendigen Programme, Sicherheitsstandards, Wartungen, Installation der benötigten Hardware und Netze sowie aller weiteren Vorgaben
-aus diesem Fachbereich. *
+Das ABA ist das für die Fach- und Konzernapplikationen der Justiz-,
+Gemeinde- und Kirchendirektion verantwortliche Fachamt. *
 3
 
-Es sorgt für den informatikseitigen Betrieb der Fachapplikationen. Es betreut
-die zentral anfallenden Informatikaufgaben und sorgt für deren Umsetzung auf
-Stufe Geschäftsleitung und Ausschuss. Es sorgt zudem für die Kommunikation,
-Beratung und Steuerung in diesem Fachbereich. *
-
-11
-
-152.322.1
-
+Es betreut die zentral anfallenden ICT-Aufgaben und sorgt zusammen mit den
+Geschäftsleitungen für deren Umsetzung. Es sorgt zudem für die Kommunikation, Beratung und Steuerung in diesem Fachbereich. *
 Art. 23 *
 Infrastruktur und Logistik
 1
@@ -503,6 +495,10 @@ regierungsrätlichen Vorgaben in den Bereichen Raum und Arbeitsplatz.
 Art. 24 *
 
 …
+
+11
+
+152.322.1
 
 Art. 25
 Aufhebung von Erlassen
@@ -759,6 +755,9 @@ Beschluss
 08.11.2017
 08.11.2017
 08.11.2017
+24.01.2018
+24.01.2018
+24.01.2018
 
 152.322.1
 Inkrafttreten
@@ -775,6 +774,9 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 Art. 12 Abs. 4, b
@@ -790,6 +792,9 @@ Art. 18b
 Art. 19 Abs. 1
 Art. 20 Abs. 3
 Art. 24
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
 
 Änderung
 geändert
@@ -805,6 +810,9 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 17-054
@@ -820,6 +828,9 @@ BAG-Fundstelle
 17-054
 17-054
 17-054
+18-012
+18-012
+18-012
 
 152.322.1
 
@@ -1056,7 +1067,10 @@ Art. 20 Abs. 3
 Art. 20 Abs. 3
 Art. 20 Abs. 4
 Art. 21 Abs. 1
+Art. 22 Abs. 1
 Art. 22 Abs. 2
+Art. 22 Abs. 2
+Art. 22 Abs. 3
 Art. 22 Abs. 3
 Art. 23
 Art. 24
@@ -1072,8 +1086,11 @@ Beschluss
 08.11.2017
 29.08.2012
 29.08.2012
+24.01.2018
 29.08.2012
+24.01.2018
 29.08.2012
+24.01.2018
 29.08.2012
 08.11.2017
 29.08.2012
@@ -1087,14 +1104,20 @@ Inkrafttreten
 01.01.2018
 01.01.2013
 01.01.2013
+01.03.2018
 01.01.2013
+01.03.2018
 01.01.2013
+01.03.2018
 01.01.2013
 01.01.2018
 01.01.2013
 
 Änderung
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1117,8 +1140,11 @@ BAG-Fundstelle
 17-054
 12-64
 12-64
+18-012
 12-64
+18-012
 12-64
+18-012
 12-64
 17-054
 12-64
