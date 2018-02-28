@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.1"
 title: "Rahmenverordnung über den Bachelor- und Masterstudiengang sowie die Nebenfachstudienprogramme an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/131278/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/131280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23345"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ B. Allgemeines zum Studium
 § 3. 1 Die Fakultät bietet einen Bachelorstudiengang und einen Studienangebot
 Masterstudiengang an.
 
-1. 4. 14 - 84
+1. 4. 18 - 100
 
 1
 
@@ -106,12 +106,12 @@ bestehen und erstreckt sich über ein oder zwei Semester.
 5 Ein bestandenes Modul kann nicht wiederholt werden.
 § 9. Es wird unterschieden zwischen:
 Modultypen
-a. Pflichtmodulen, die für alle Studierenden eines Studiengangs obligatorisch sind,
+Pflichtmodulen, die für alle Studierenden eines Studiengangs obligatorisch sind,
 b. Wahlpflichtmodulen, die aus einer vorgegebenen Liste (Wahlpflichtpool) eines Fachbereichs auszuwählen sind,
-c. Wahlpflichtmodulen, die aus einer vorgegebenen Liste (Wahlpflichtpool) von schriftlichen Arbeiten (Fallbearbeitungen, Bachelor- oder
-Masterarbeiten) auszuwählen sind,
-d. Wahlmodulen, die aus dem gesamten Angebot der Universität
-Zürich frei wählbar sind.
+c. Wahlpflichtmodulen, die aus einer vorgegebenen Liste (Wahlpflichtpool) von schriftlichen Arbeiten (Fallbearbeitungen, Bachelor- oder Masterarbeiten) auszuwählen sind,
+d.8 Wahlmodulen, die gemäss Studienordnung aus einem umschriebenen Bereich frei wählbar sind.
+a.
+
 § 10. 1 Für jedes Modul ist eine fristgerechte Anmeldung erfor- An- und
 derlich. Diese beinhaltet auch die Anmeldung für den Leistungsnach- Abmeldung
 weis.
@@ -130,7 +130,7 @@ die Anerkennung und Anrechnung bereits erworbener ECTS Credits.
 3 Erworbene ECTS Credits können während zehn Jahren ab dem
 Semester des Erwerbs an den Bachelor- bzw. Masterabschluss angerechnet werden.
 
-1. 4. 14 - 84
+1. 4. 18 - 100
 
 3
 
@@ -190,8 +190,7 @@ Rahmenverordnung der Rechtswissenschaftlichen Fakultät
 415.415.1
 
 § 19. 1 Die folgenden akademischen Abschlüsse erlauben die Zulassung zum
-Zulassung ohne Bedingungen und Auflagen zum Masterstudium ohne Masterstudiengang
-oder mit den Schwerpunkten Rechtspraxis bzw. Öffentliches Recht:
+Zulassung ohne Bedingungen und Auflagen zum Masterstudium ohne Masterstudienoder mit den Schwerpunkten Rechtspraxis bzw. Öffentliches Recht: gang
 a. Bachelor of Law der Universität Zürich,
 b. Bachelor of Law einer schweizerischen universitären Hochschule.
 2 Für das Masterstudium mit Schwerpunkt Wirtschaftsrecht gelten
@@ -218,7 +217,7 @@ erfüllt und nach Massgabe der Studienordnung 90 ECTS Credits Mastergrades
 erworben worden sind, davon mindestens 60 ECTS Credits an der
 Universität Zürich.
 
-1. 4. 14 - 84
+1. 4. 18 - 100
 
 5
 
@@ -317,7 +316,7 @@ Wahlmodule.
 3 Nicht erfolgreich erbrachte Leistungsnachweise der Aufbaustufe
 können, unter Vorbehalt von Abs. 4, zweimal wiederholt werden.
 
-1. 4. 14 - 84
+1. 4. 18 - 100
 
 7
 
@@ -409,7 +408,7 @@ an den Studien2 Wenn nicht alle Module berücksichtigt werden können, werden
 abschluss
 bei Modulen, die im gleichen Semester absolviert wurden, die von den
 Studierenden bezeichneten Module an den Studienabschluss angerechnet.
-1. 4. 14 - 84
+1. 4. 18 - 100
 
 9
 
@@ -487,7 +486,7 @@ werden.
 5. Die Fakultätsversammlung regelt, welche Module des Studiengangs bzw. des Studienprogramms nach neuer Ordnung unter Berücksichtigung der bereits erbrachten Leistungen nicht mehr absolviert werden können. Darüber hinaus besteht auf Bachelorstufe
 Wahlfreiheit bezüglich der restlichen für den Abschluss erforderlichen Module.
 
-1. 4. 14 - 84
+1. 4. 18 - 100
 
 11
 
@@ -515,6 +514,8 @@ Inkrafttreten: 1. August 2013.
 Kraft seit 1. März 2014.
 7 Aufgehoben durch URB vom 2. Dezember 2013 (OS 69, 63; ABl 2013-12-27).
 In Kraft seit 1. März 2014.
+8 Fassung gemäss URB vom 11. Dezember 2017 (OS 73, 112; ABl 2017-12-22).
+In Kraft seit 1. März 2018.
 2
 
 12
