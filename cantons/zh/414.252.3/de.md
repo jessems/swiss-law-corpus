@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2015-04-01"
-source: "https://zh.odat.ch/cc/414.252.3-088.html"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/414.252.3-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -422,11 +422,21 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>3</sup> Im Übrigen gelten für Nachprüfungen und Nachbesserungen dieselben Bestimmungen wie für Leistungsnachweise.
 
-###### § 48[^3] Wiederholung von Modulen
+###### § 48[^8] Wiederholung von Modulen
 
 <sup>1</sup> Module können einmal wiederholt werden.
 
-<sup>2</sup> Die Studienordnungen können für Praktika oder andere praxisbezogene Ausbildungseinheiten eine Wiederholungsmöglichkeit ausschliessen, wenn schwerwiegende Gründe, die in der Person des oder der Studierenden liegen, einer Wiederholung des Praktikums entgegenstehen.
+<sup>2</sup> Nicht bestandene Wahlpflicht- und Wahlmodule können wiederholt werden, sofern die betreffenden Module wieder durchgeführt werden.
+
+<sup>3</sup> Die Studienordnungen können bei einem Wahlpflichtmodul anstelle einer Wiederholung den Besuch eines anderen Wahlpflichtmoduls ermöglichen. Der Besuch des neuen Wahlpflichtmoduls gilt diesfalls als zweiter Versuch des ersetzten Wahlpflichtmoduls. Abs. 4 ist anwendbar.
+
+<sup>4</sup> Ist ein Wahlpflichtmodul nach der Wiederholung erneut nicht bestanden, kann es nicht durch ein anderes Modul aus derselben Gruppe substituiert werden, sondern gilt als endgültig nicht bestanden.
+
+<sup>5</sup> Die Studienordnungen können für Praktika oder andere praxisbezogene Ausbildungseinheiten eine Wiederholungsmöglichkeit ausschliessen, wenn schwerwiegende Gründe, die in der Person des oder der Studierenden liegen, einer Wiederholung des Praktikums entgegenstehen.
+
+###### § 48a[^9] Endgültige Abweisung
+
+Wer das Studium nicht mehr bestehen kann, wird endgültig abgewiesen.
 
 ## B. Bachelorstufe
 
@@ -438,7 +448,7 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>3</sup> Wer die Assessmentstufe nicht besteht, muss in nicht bestandenen Pflichtmodulen sämtliche Leistungsnachweise wiederholen. § 44 Abs. 3 bleibt vorbehalten.
 
-<sup>4</sup> Nicht bestandene Wahlpflicht- und Wahlmodule können wiederholt werden, sofern die betreffenden Module wieder durchgeführt werden.
+<sup>4</sup> ...[^10]
 
 ###### § 50 Hauptstudium – a. Bestehen
 
@@ -478,7 +488,7 @@ Die Studienordnungen regeln die Voraussetzungen für das Bestehen der Masterstuf
 
 <sup>2</sup> Die Abschlussnote wird aus den benoteten Modulen gebildet. Sie wird auf zwei Stellen nach dem Komma gerundet.
 
-<sup>3</sup> Die Studienordnungen legen die Regeln zur Berechnung der Abschlussnote fest. Die Gewichtungen innerhalb einer Modulgruppe werden für die Berechnung der Abschlussnote übernommen.[^3]
+<sup>3</sup> Die Studienordnungen legen die Regeln zur Berechnung der Abschlussnote fest. Die Gewichtungen innerhalb einer Modulgruppe werden für die Berechnung der Abschlussnote übernommen.4
 
 ###### § 55 Überzählige Module und Credits
 
@@ -552,3 +562,6 @@ Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt, der Anga
 [^5]: Fassung gemäss B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
 [^6]: Eingefügt durch B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
 [^7]: Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
+[^8]: Fassung gemäss B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^9]: Eingefügt durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^10]: Aufgehoben durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
