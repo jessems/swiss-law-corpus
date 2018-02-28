@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/170121/fr"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/170123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
@@ -35,11 +35,11 @@ Adaptation périodique et publication
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les actes instrumentés et les opérations effectuées dès le 1 er mars de
 chaque année.
-Adaptation au 1er mars 2017
-5 Pour l’adaptation en 2017, le niveau de l’indice s’élève à 98,4 points. (14)
+Adaptation au 1er mars 2018
+5 Pour l’adaptation en 2018, le niveau de l’indice s’élève à 99,0 points. (15)
 6 Les montants indexés s’élèvent à :
-a) valeur maximale des opérations : 1 165 877 F;
-b) réduction du droit de vente : 17 488 F. (14)
+a) valeur maximale des opérations : 1 172 986 francs;
+b) réduction du droit de vente : 17 595 francs. (15)
 
 Chapitre II Réduction des droits
 Art. 2 Actes et opérations visés par la loi
@@ -127,6 +127,7 @@ Entrée en vigueur
 18.02.2015
 10.02.2016
 22.02.2017
+21.02.2018
 
 01.03.2005
 01.03.2006
@@ -142,6 +143,7 @@ Entrée en vigueur
 01.03.2015
 01.03.2016
 01.03.2017
+01.03.2018
 
 Modifications :
 1. n. : 1/5, 1/6
@@ -158,3 +160,4 @@ Modifications :
 12. n.t. : 1/5, 1/6
 13. n.t. : 1/5, 1/6
 14. n.t. : 1/1, 1/2, 1/5, 1/6
+15. n.t. : 1/5, 1/6
