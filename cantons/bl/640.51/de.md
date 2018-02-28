@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.51"
 title: "Verordnung über die spezielle Förderung von sportbegabten Jugendlichen"
 lang: "de"
-version: "2017-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.51/versions/1793/show_as_json"
+version: "2018-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.51/versions/2143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2064"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die spezielle Förderung von sportbegabten Jugendlichen
 
-Vom 31.08.2004 (Stand 01.03.2017)
+Vom 31.08.2004 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -58,6 +58,8 @@ beschliesst:
 <sup>5</sup> Die Standorte der Sportklasse Kaufmännische Lehre EFZ mit den Anforderungsprofilen E und B und der Sportklasse Büroassistenten EBA werden in der Leistungsvereinbarung zwischen dem kaufmännischen Verband Baselland und dem Kanton Basel-Landschaft vereinbart. \*
 
 <sup>6</sup> Die Sportklasse Kaufmännische Lehre EFZ mit den Anforderungsprofilen E und B und die Sportklasse Büroassistenten EBA werden jeweils als Mehrjahrgangsklasse geführt. \*
+
+<sup>7</sup> Der Regierungsrat kann Ausnahmen von der Anzahl der geführten Sportklassen und von den Standorten beschliessen. \*
 
 # 2 Schulbetrieb
 
@@ -284,6 +286,7 @@ GS 35.0233
 | 21.03.2017 | 01.03.2017 | § 10 Abs. 5 | eingefügt | GS 2017.020 |
 | 21.03.2017 | 01.03.2017 | § 10 Abs. 6 | eingefügt | GS 2017.020 |
 | 21.03.2017 | 01.03.2017 | § 10d Abs. 2 | geändert | GS 2017.020 |
+| 27.02.2018 | 01.03.2018 | § 3 Abs. 7 | eingefügt | GS 2018.008 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -300,6 +303,7 @@ GS 35.0233
 | § 3 Abs. 4 | 21.03.2017 | 01.03.2017 | eingefügt | GS 2017.020 |
 | § 3 Abs. 5 | 21.03.2017 | 01.03.2017 | eingefügt | GS 2017.020 |
 | § 3 Abs. 6 | 21.03.2017 | 01.03.2017 | eingefügt | GS 2017.020 |
+| § 3 Abs. 7 | 27.02.2018 | 01.03.2018 | eingefügt | GS 2018.008 |
 | § 4 Abs. 1 | 24.04.2007 | 01.08.2007 | geändert | GS 36.103 |
 | § 4 Abs. 1 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
 | § 4 Abs. 2 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
