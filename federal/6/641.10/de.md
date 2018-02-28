@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)"
 short: "StG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20170101-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Bundesgesetz
 641.10
 
 (StG)
-vom 27. Juni 1973 (Stand am 1. Januar 2017)
+vom 27. Juni 1973 (Stand am 1. März 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 41bis Absätze 1 Buchstabe a, 2 und 3 der Bundesverfassung1,2
+gestützt auf die Artikel 132 Absatz 1 und 134 der Bundesverfassung1,2
 nach Einsicht in eine Botschaft des Bundesrates vom 25. Oktober 19723.
 beschliesst:
 
@@ -37,27 +37,27 @@ a.4 auf der Ausgabe folgender inländischer Urkunden:
 b.8 auf dem Umsatz der folgenden inländischen und ausländischen Urkunden:
 1. Obligationen,
 2. Aktien,
+
 AS 1974 11
 1
-[BS 1 3; AS 1958 362, 1985 1026]. Den genannten Bestimmungen entsprechen heute die
-Artikel 132 Absatz 1 und 134 der BV vom 18. April 1999 (SR 101).
+SR 101
 2
-Fassung gemäss Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. März 2018
+(AS 2018 705; BBl 2017 1511).
 3
 BBl 1972 II 1278
 4
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222; BBl 1991 IV 497 521).
 5
-Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit
-1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht),
+in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 6
 Von der Redaktionskommission der BVers an die Revision des Aktienrechts vom
 4. Okt. 1991 angepasst (AS 1992 733 und Art. 33 GVG – AS 1974 1051).
 7
-Aufgehoben durch Anhang Ziff. 2 des BG vom 30. Sept. 2011 (Stärkung der Stabilität im
-Finanzsektor), mit Wirkung seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+Aufgehoben durch Anhang Ziff. 2 des BG vom 30. Sept. 2011 (Stärkung der Stabilität
+im Finanzsektor), mit Wirkung seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
 8
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222; BBl 1991 IV 497 521).
@@ -1018,11 +1018,18 @@ halbe Abgabe.107 Das Gleiche gilt für Titel, die von einer als Gegenpartei auft
 geliefert werden.
 2 …108
 
+Art. 19a109
+
+Zum Zweck der Steuersicherung zwischengeschaltete Organisationen
+
+Wer im Wohnsitzstaat einer natürlichen Person einer staatlichen Bewilligungs- oder
+Kontrollpflicht untersteht und ausschliesslich die Melde- und Steuerpflichten für
 104
 105
 106
 107
 108
+109
 
 16
 
@@ -1035,10 +1042,14 @@ Fassung gemäss Anhang Ziff. 5 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 Aufgehoben durch Ziff. I des BG vom 19. März 2010, mit Wirkung seit 1. Juli 2010
 (AS 2010 3317; BBl 2009 8745 8753).
+Eingefügt durch Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. März 2018
+(AS 2018 705; BBl 2017 1511).
 
 Stempelabgaben. BG
 
 641.10
+
+deren in der Schweiz gehaltene Vermögenswerte erfüllt, ist für die damit verbundenen Geschäfte von der Umsatzabgabe befreit.
 
 V. Fälligkeit der Abgabeforderung
 Art. 20
@@ -1065,11 +1076,11 @@ Art. 22
 Ausnahmen
 
 Von der Abgabe ausgenommen sind die Prämienzahlungen für die
-a.109 nichtrückkaufsfähige Lebensversicherung sowie die rückkaufsfähige Lebensversicherung mit periodischer Prämienzahlung; der Bundesrat legt in einer
+a.110 nichtrückkaufsfähige Lebensversicherung sowie die rückkaufsfähige Lebensversicherung mit periodischer Prämienzahlung; der Bundesrat legt in einer
 Verordnung die notwendigen Abgrenzungen fest;
-abis.110 Lebensversicherung, soweit diese der beruflichen Vorsorge im Sinne des
-BVG111 dient;
-ater.112 Lebensversicherung, welche von einem Versicherungsnehmer mit Wohnsitz im Ausland abgeschlossen wird;
+abis.111 Lebensversicherung, soweit diese der beruflichen Vorsorge im Sinne des
+BVG112 dient;
+ater.113 Lebensversicherung, welche von einem Versicherungsnehmer mit Wohnsitz im Ausland abgeschlossen wird;
 b.
 
 Kranken- und Invaliditätsversicherung;
@@ -1086,6 +1097,19 @@ e.
 
 Versicherung für Elementarschäden an Kulturland und Kulturen;
 
+110
+
+Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669; BBl 1997 II 1164).
+111 Eingefügt durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669; BBl 1997 II 1164).
+112 SR 831.40
+113 Eingefügt durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669; BBl 1997 II 1164).
+
+17
+
+641.10
+
+Steuern
+
 f.
 
 Arbeitslosenversicherung;
@@ -1098,26 +1122,13 @@ h.
 
 Viehversicherung;
 
-109
-
-Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669; BBl 1997 II 1164).
-110 Eingefügt durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669; BBl 1997 II 1164).
-111 SR 831.40
-112 Eingefügt durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669; BBl 1997 II 1164).
-
-17
-
-641.10
-
-Steuern
-
 i.
 
 Rückversicherung;
 
 k.
 
-Kaskoversicherung für die in der Verordnung113 zu umschreibenden Luftfahrzeuge und Schiffe, die im Wesentlichen im Ausland der gewerbsmässigen Beförderung von Personen und Gütern dienen;
+Kaskoversicherung für die in der Verordnung114 zu umschreibenden Luftfahrzeuge und Schiffe, die im Wesentlichen im Ausland der gewerbsmässigen Beförderung von Personen und Gütern dienen;
 
 l.
 
@@ -1133,7 +1144,7 @@ III. Abgabesätze und Berechnungsgrundlage
 Art. 24
 1 Die Abgabe beträgt 5 Prozent der Barprämie; für die Lebensversicherung beträgt
 
-sie 2,5 Prozent der Barprämie.114
+sie 2,5 Prozent der Barprämie.115
 2 Die Abgabepflichtigen haben in ihren Büchern für jeden einzelnen Versicherungs-
 
 zweig die steuerbaren und die befreiten Prämien gesondert auszuweisen.
@@ -1143,12 +1154,8 @@ Art. 25
 Abgabepflichtig ist der Versicherer. Ist die Versicherung mit einem ausländischen
 Versicherer abgeschlossen worden (Art. 21 Bst. b), so hat der inländische Versicherungsnehmer die Abgabe zu entrichten.
 
-V. Fälligkeit der Abgabeforderung
-Art. 26
-Die Abgabe wird 30 Tage nach Ablauf des Vierteljahres fällig, in dem die Abgabeforderung entstanden ist (Art. 23).
-
-113
 114
+115
 
 18
 
@@ -1158,6 +1165,10 @@ Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unterneh
 Stempelabgaben. BG
 
 641.10
+
+V. Fälligkeit der Abgabeforderung
+Art. 26
+Die Abgabe wird 30 Tage nach Ablauf des Vierteljahres fällig, in dem die Abgabeforderung entstanden ist (Art. 23).
 
 Vierter Abschnitt: Gemeinsame Bestimmungen für alle Abgaben
 I. Festsetzung der Abgaben
@@ -1183,23 +1194,17 @@ Währung, so ist er auf den Zeitpunkt der Entstehung der Abgabeforderung (Art. 7
 der Umrechnung das Mittel der Geld- und Briefkurse am letzten Werktage vor der
 Entstehung der Abgabeforderung zugrunde zu legen.
 
-III.115 Verzugszins116
+III.116 Verzugszins117
 Art. 29
 Auf Abgabebeträgen, die nach Ablauf der in den Artikeln 11, 20 und 26 geregelten
 Fälligkeitstermine ausstehen, ist ohne Mahnung ein Verzugszins geschuldet. Der
 Zinssatz wird vom Eidgenössischen Finanzdepartement bestimmt.
 
-IV. Verjährung der Abgabeforderung
-Art. 30
-1 Die Abgabeforderung verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem
-
-sie entstanden ist (Art. 7, 15, 23).
-
-115
+116
 
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 4259; BBl 1995 I 89).
-116 Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051)].
+117 Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051)].
 
 19
 
@@ -1207,6 +1212,11 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 
 Steuern
 
+IV. Verjährung der Abgabeforderung
+Art. 30
+1 Die Abgabeforderung verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem
+
+sie entstanden ist (Art. 7, 15, 23).
 2 Die Verjährung beginnt nicht oder steht still, solange die Abgabeforderung sicher-
 
 gestellt oder gestundet ist oder keiner der Zahlungspflichtigen im Inland Wohnsitz
@@ -1242,10 +1252,6 @@ die innere oder äussere Sicherheit des Bundes oder der Kantone entgegenstehen,
 oder die Auskunft die angegangene Behörde in der Durchführung ihrer Aufgabe
 wesentlich beeinträchtigen würde. Das Post-, Telefon- und Telegrafengeheimnis ist
 zu wahren.
-3 Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes ent-
-
-scheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der
-Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das
 
 20
 
@@ -1253,13 +1259,16 @@ Stempelabgaben. BG
 
 641.10
 
-Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005117).118
+3 Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes ent-
+
+scheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der
+Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005118).119
 4 Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen sind im Rahmen
 
 dieser Aufgaben gleich den Behörden zur Auskunft verpflichtet; Absatz 3 findet
 sinngemässe Anwendung.
 
-IIa.119 Datenbearbeitung
+IIa.120 Datenbearbeitung
 Art. 32a
 1 Die Eidgenössische Steuerverwaltung betreibt zur Erfüllung der Aufgaben nach
 
@@ -1283,18 +1292,13 @@ Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.
 Organisation und den Betrieb des Informationssystems, über die Kategorien der zu
 erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten.
 
-III. Schweigepflicht
-Art. 33
-1 Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat
-gegenüber andern Amtsstellen und Privaten über die in Ausübung seines Amtes
-
-117
 118
+119
 
 SR 173.110
 Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-119 Eingefügt durch Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+120 Eingefügt durch Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
 
 21
@@ -1303,6 +1307,10 @@ in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Steuern
 
+III. Schweigepflicht
+Art. 33
+1 Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat
+gegenüber andern Amtsstellen und Privaten über die in Ausübung seines Amtes
 gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern.
 2 Keine Geheimhaltungspflicht besteht:
 
@@ -1313,7 +1321,7 @@ Pflicht zur Anzeige strafbarer Handlungen;
 
 b.
 
-gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement120 im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind.
+gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement121 im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind.
 
 B. Verfahren
 I. Abgabeerhebung
@@ -1328,7 +1336,7 @@ der Eidgenössischen Steuerverwaltung anzumelden.
 
 Abgabe (Art. 11, 20, 26) unaufgefordert die vorgeschriebene Abrechnung mit den
 Belegen einzureichen und gleichzeitig die Abgabe zu entrichten.
-3…121
+3…122
 
 Art. 35
 
@@ -1338,6 +1346,12 @@ Auskunft des Abgabepflichtigen
 
 sachen, die für die Abgabepflicht oder für die Abgabebemessung von Bedeutung
 sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen; er hat insbesondere:
+
+121
+122
+
+22
+
 a.
 
 Steuerabrechnungen, Steuererklärungen und Fragebogen vollständig und genau auszufüllen;
@@ -1347,27 +1361,19 @@ b.
 seine Geschäftsbücher ordnungsgemäss zu führen und sie, die Belege und
 andere Urkunden auf Verlangen beizubringen.
 
-2 Die Bestreitung der Abgabepflicht entbindet nicht von der Auskunftspflicht.
-3 Wird die Auskunftspflicht bestritten, so trifft die Eidgenössische Steuerverwaltung
-
-eine Verfügung.122
-
-120
-121
-
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Aufgehoben durch Ziff. II 1 des Unternehmenssteuerreformgesetzes II vom
 23. März 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
-122 Fassung gemäss Ziff. II 26 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-
-22
 
 Stempelabgaben. BG
 
-Art. 36
-
 641.10
+
+2 Die Bestreitung der Abgabepflicht entbindet nicht von der Auskunftspflicht.
+3 Wird die Auskunftspflicht bestritten, so trifft die Eidgenössische Steuerverwaltung
+
+eine Verfügung.123
+Art. 36
 
 Auskunft Dritter
 
@@ -1399,7 +1405,7 @@ kommen ist, so ist ihm Gelegenheit zu geben, zu den erhobenen Aussetzungen Stell
 tung einen Entscheid.
 5 Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse
 
-im Sinne des Bankengesetzes vom 8. November 1934123, bei der Schweizerischen
+im Sinne des Bankengesetzes vom 8. November 1934124, bei der Schweizerischen
 Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen
 ausschliesslich für die Durchführung der Stempelabgaben verwendet werden. Das
 Bankgeheimnis ist zu wahren.
@@ -1409,12 +1415,21 @@ Art. 38
 Die Eidgenössische Steuerverwaltung trifft alle Verfügungen und Entscheide, welche
 die Abgabeerhebung notwendig macht; sie trifft einen Entscheid insbesondere dann,
 wenn
-
-123
-
 a.
 
 die Abgabeforderung oder die Mithaftung bestritten wird;
+
+123
+
+Fassung gemäss Ziff. II 26 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+124 SR 952.0
+
+23
+
+641.10
+
+Steuern
 
 b.
 
@@ -1426,18 +1441,10 @@ c.
 der Abgabepflichtige oder Mithaftende die gemäss Abrechnung geschuldete
 Abgabe nicht entrichtet.
 
-SR 952.0
-
-23
-
-641.10
-
-Steuern
-
-III. Einsprache124
+III. Einsprache125
 Art. 39
 
-…125
+…126
 
 1 Verfügungen und Entscheide der Eidgenössischen Steuerverwaltung können innert
 
@@ -1456,8 +1463,26 @@ nicht entspricht.
 5 Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittelbelehrung zu
 enthalten.
 
-Art. 39a126
-Art. 40127
+Art. 39a127
+Art. 40128
+
+125
+
+Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+126 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+127 Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
+BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+128 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+24
+
+Stempelabgaben. BG
+
+641.10
 
 IV. Kosten
 Art. 41
@@ -1468,24 +1493,6 @@ berechnet.
 
 suchungsmassnahmen demjenigen auferlegt werden, der sie schuldhaft verursacht
 hat.
-
-124
-
-Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-125 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-126 Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
-BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-127 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-24
-
-Stempelabgaben. BG
-
-641.10
 
 V. Zwangsvollstreckung
 Art. 42
@@ -1523,32 +1530,21 @@ der Zahlungspflichtige mit der Zahlung der Abgabe in Verzug ist oder wiederholt 
 2 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
 
 zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstaben a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274
-des Bundesgesetzes über Schuldbetreibung und Konkurs128; die Einsprache gegen
-den Arrestbefehl ist ausgeschlossen.129
+des Bundesgesetzes über Schuldbetreibung und Konkurs129; die Einsprache gegen
+den Arrestbefehl ist ausgeschlossen.130
 3 Gegen
 
 Sicherstellungsverfügungen der Eidgenössischen Steuerverwaltung kann
-beim Bundesverwaltungsgericht Beschwerde geführt werden.130
+beim Bundesverwaltungsgericht Beschwerde geführt werden.131
 
-4 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
-
-kung.131
-5 …132
-
-128
 129
+130
 
 SR 281.1
 Fassung gemäss Anhang Ziff. 10 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-130 Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+131 Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-131 Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
-BBl 1991 II 465). Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-132 Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
-BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 25
 
@@ -1556,45 +1552,51 @@ vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Steuern
 
+4 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
+
+kung.132
+5 …133
+
 C. Revision und Erläuterung von Entscheiden
 Art. 44
 1 Auf die Revision und die Erläuterung von Entscheiden der Eidgenössischen Steu-
 
 erverwaltung werden die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom
-20. Dezember 1968133 sinngemäss angewandt.
-2 …134
+20. Dezember 1968134 sinngemäss angewandt.
+2 …135
 
 Sechster Abschnitt: Strafbestimmungen
 A. Widerhandlungen
-I. Hinterziehung135
+I. Hinterziehung136
 Art. 45
 1 Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines andern, dem
 
 Bunde Stempelabgaben vorenthält oder sich oder einem andern auf andere Weise
-einen unrechtmässigen Abgabevorteil verschafft, wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974136
+einen unrechtmässigen Abgabevorteil verschafft, wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974137
 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies
 einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Abgabe oder des
-unrechtmässigen Vorteils bestraft.137
-2–4 …138
+unrechtmässigen Vorteils bestraft.138
+2–4 …139
 
-II. Abgabegefährdung
-Art. 46
-1 Wer die gesetzmässige Erhebung der Stempelabgaben gefährdet, indem er vorsätz-
-
-lich oder fahrlässig
-a.
+132
 
 133
+
 134
 135
 136
 137
 138
+139
 
 26
 
-der Pflicht zur Anmeldung als Abgabepflichtiger, zur Einreichung von Steuererklärungen, Aufstellungen und Abrechnungen, zur Erteilung von Auskünften und zur Vorlage von Geschäftsbüchern, Registern und Belegen nicht
-nachkommt;
+Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
+BBl 1991 II 465). Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
+BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 SR 172.021
 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
@@ -1608,14 +1610,24 @@ Aufgehoben durch Ziff. 8 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975
 
 Stempelabgaben. BG
 
-b.
-
 641.10
+
+II. Abgabegefährdung
+Art. 46
+1 Wer die gesetzmässige Erhebung der Stempelabgaben gefährdet, indem er vorsätz-
+
+lich oder fahrlässig
+a.
+
+der Pflicht zur Anmeldung als Abgabepflichtiger, zur Einreichung von Steuererklärungen, Aufstellungen und Abrechnungen, zur Erteilung von Auskünften und zur Vorlage von Geschäftsbüchern, Registern und Belegen nicht
+nachkommt;
+
+b.
 
 in einer Steuererklärung, Aufstellung oder Abrechnung, in einem Antrag auf
 Befreiung, Rückerstattung, Stundung oder Erlass von Abgaben unwahre Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre Belege über erhebliche Tatsachen vorlegt;
 
-c.139 als Abgabepflichtiger oder auskunftspflichtiger Dritter unrichtige Auskünfte
+c.140 als Abgabepflichtiger oder auskunftspflichtiger Dritter unrichtige Auskünfte
 erteilt;
 d.
 
@@ -1630,11 +1642,11 @@ f.
 wahrheitswidrig erklärt, Effektenhändler zu sein oder nach Streichung im
 Register der Effektenhändler die abgegebenen Erklärungen nicht widerruft,
 
-wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974140 zutrifft, mit Busse bis zu 20 000 Franken
-bestraft.141
+wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974141 zutrifft, mit Busse bis zu 20 000 Franken
+bestraft.142
 2 Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt die Strafver-
 
-folgung nach Artikel 285 des Strafgesetzbuches142 vorbehalten.
+folgung nach Artikel 285 des Strafgesetzbuches143 vorbehalten.
 
 III. Ordnungswidrigkeiten
 Art. 47
@@ -1643,17 +1655,14 @@ Art. 47
 einhält,
 wer einer Vorschrift dieses Gesetzes, einer Verordnung oder einer auf Grund solcher
 Vorschriften erlassenen allgemeinen Weisung oder unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt,
-wird mit Busse bis zu 5000 Franken bestraft.
-2 Strafbar ist auch die fahrlässige Begehung.
-
-139
+140
 
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
 (AS 1974 1857; BBl 1971 I 993).
-140 SR 313.0
-141 Fassung des letzten Satzes gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit
+141 SR 313.0
+142 Fassung des letzten Satzes gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit
 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-142 SR 311.0
+143 SR 311.0
 
 27
 
@@ -1661,33 +1670,30 @@ Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
 
 Steuern
 
-IV. Allgemeine Bestimmungen
-Art. 48–49143
+wird mit Busse bis zu 5000 Franken bestraft.
+2 Strafbar ist auch die fahrlässige Begehung.
 
-B. Verhältnis zum Verwaltungsstrafrechtsgesetz144
+IV. Allgemeine Bestimmungen
+Art. 48–49144
+
+B. Verhältnis zum Verwaltungsstrafrechtsgesetz145
 Art. 50
 1 Das
 
-Verwaltungsstrafrechtsgesetz vom 22. März 1974145 findet Anwendung;
+Verwaltungsstrafrechtsgesetz vom 22. März 1974146 findet Anwendung;
 verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die
-Eidgenössische Steuerverwaltung.146
+Eidgenössische Steuerverwaltung.147
 
-2 …147
+2 …148
 
 Siebenter Abschnitt: Schluss- und Übergangsbestimmungen
 I. Anrechnung bezahlter Emissionsabgaben
-Art. 51148
+Art. 51149
 
 II. Änderung des Verrechnungssteuergesetzes
 Art. 52
-…149
+…150
 
-III. Aufhebung bisherigen Rechts
-Art. 53
-1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-
-a.
-143
 144
 145
 146
@@ -1698,7 +1704,6 @@ a.
 
 28
 
-das Bundesgesetz vom 4. Oktober 1917150 über die Stempelabgaben;
 Aufgehoben durch Ziff. 8 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975
 (AS 1974 1857; BBl 1971 I 993).
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
@@ -1710,20 +1715,27 @@ Aufgehoben durch Ziff. I des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1986
 (AS 1985 1963; BBl 1981 III 737).
 Aufgehoben durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1.April 1998 (AS 1998 669; BBl 1997 II 1164).
 Die Änderungen können unter AS 1974 11 konsultiert werden.
-[BS 6 101; AS 1966 371 Art. 68 Ziff. I]
 
 Stempelabgaben. BG
 
 641.10
 
+III. Aufhebung bisherigen Rechts
+Art. 53
+1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
+
+a.
+
+das Bundesgesetz vom 4. Oktober 1917151 über die Stempelabgaben;
+
 b.
 
-das Bundesgesetz vom 15. Februar 1921151 betreffend Erlass und Stundung
+das Bundesgesetz vom 15. Februar 1921152 betreffend Erlass und Stundung
 von Stempelabgaben;
 
 c.
 
-das Bundesgesetz vom 24. Juni 1937152 über Ergänzung und Abänderung der
+das Bundesgesetz vom 24. Juni 1937153 über Ergänzung und Abänderung der
 eidgenössischen Stempelgesetzgebung.
 
 2 Die ausser Kraft gesetzten Bestimmungen bleiben in Bezug auf Abgabeforderun-
@@ -1738,13 +1750,15 @@ Der Bundesrat erlässt die für den Vollzug erforderlichen Vorschriften.
 V. Inkrafttreten
 Art. 55
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Juli 1974153
+Datum des Inkrafttretens: 1. Juli 1974154
 Art. 21-26: 1. Januar 1975
 
 151
 152
 153
+154
 
+[BS 6 101; AS 1966 371 Art. 68 Ziff. I]
 [BS 6 126]
 [BS 6 165; AS 1966 371 Art. 68 Ziff. II]
 BRB vom 30. Okt. 1973
