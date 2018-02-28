@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20171001-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sugli elenchi degli stupefacenti, delle sostanze psicotrope,
 dei precursori e dei coadiuvanti chimici
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
-del 30 maggio 2011 (Stato 1° ottobre 2017)
+del 30 maggio 2011 (Stato 1° marzo 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 1 dell’ordinanza del 25 maggio 20111 sul controllo degli
@@ -6165,11 +6165,11 @@ quantitativi fino a 100 g.
 
 12
 
-Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649).
-Aggiornato dai n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803), dell’8 nov. 2013
-(RU 2013 4515), del 3 nov. 2014 (RU 2014 4381), del 2 nov. 2015 (RU 2015 5093), del
-1° nov. 2016 (RU 2016 4197) e dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017, in vigore
-dal 1° ott. 2017 (RU 2017 5003).
+Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649). Aggiornato
+dai n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803), dell’8 nov. 2013 (RU 2013
+4515), del 3 nov. 2014 (RU 2014 4381), del 2 nov. 2015 (RU 2015 5093), del 1° nov.
+2016 (RU 2016 4197), dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017 (RU 2017 5003) e
+dal n. I dell’O del DFI del 2 feb. 2018, in vigore dal 1° mar. 2018 (RU 2018 949).
 RS 812.121.1
 
 41
@@ -7559,6 +7559,8 @@ DXE
 
 O del DFI sugli elenchi degli stupefacenti
 
+812.121.11
+
 Numero
 
 Designazione
@@ -7592,7 +7594,58 @@ N-benzilmefedrone
 
 ...
 
-812.121.11
+217
+
+5B-APINACA
+5B-AKB48
+N-(1-adamantil)-[1-(5-bromopentil)-1H-indazolo-3-il]-carbossamide
+
+218
+
+5C-APINACA
+5C-AKB48
+N-(1-adamantil)-[1-(5-cloropentil)-1H-indazolo-3-il]-carbossamide
+
+219
+
+5F-AMB
+2-{[1-(5-fluoropentil)-1H-indazolo-3-il]formamide}-3-metilmetilbutanoato
+
+220
+
+THJ-018
+1-naftil-(1-pentil-1H-indazolo-3-il)metanone
+
+221
+
+5F-APP-PICA
+PX-1
+N-(1-amino-1-ossi-3-fenilpropan-2-il)-1-(5-fluoropentil)-1H-indolo-3carbossamide
+
+222
+
+ADB-PINACA
+N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-pentil-1H-indazolo-3carbossamide
+
+223
+
+N-Cumile-4CN-B7AICA
+N-cumile-(4-cianobutil)-7-azaindolo-3-carbossamide
+
+224
+
+Cumil-pegaclone
+5-pentil-2-(2-fenilpropan-2-il)-2,5-diidro-1H-pirido[4,3-b]indolo-1-one
+
+225
+
+Furanilfentanil
+N-fenil-N-[1-(2-feniletil)piperidin-4-il]furano-2-carbossamide
+
+226
+
+Benzilfentanil
+N-(1-benzilpiperidin-4-il)-N-fenil-propanamide
 
 59
 
@@ -7600,6 +7653,66 @@ N-benzilmefedrone
 
 Sostanze terapeutiche
 
+Numero
+
+Designazione
+
+227
+
+Acrilfentanil
+Acriloilfentanil
+N-(1-fenetilpiperidin-4-il)-N-fenilacrilamide
+
+228
+
+4-AcO-MET
+4-acetossi-N-etil-N-metiltriptamina
+
+229
+
+Benzedrone
+1-(4-metilfenil)-2-(benzilamino)propano-1-one
+
+230
+
+4-Fluoroetilfenidato
+4F-EPH
+etil-2-(4-fluorofenil)-2-(piperidin-2-il)acetato
+
+231
+
+Meclonazepam
+5-(2-clorofenil)-1,3-diidro-3-metil-7-nitro-2H-1,4-benzodiazepin-2-one
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+232
+
+3-MeO-PCE
+3-metossieticiclidina
+N-etil-1-(3-metossifenil)cicloesano-1-ammina
+
+233
+
+ALD-52
+1-acetildietilamide dell’acido lisergico
+4-acetil-N,N-dietil-7-metil-4,6,6a,7,8,9-esaidroindolo[4,3-fg]chinolina-9carbossamide
+
+234
+
+4-Fluoroisobutirfentanil
+N-(4-fluorofenil)-N-(1-fenetilpiperidin-4-il)isobutirramide
+
+235
+
+Tetraidrofuranilfentanil
+N-(1-fenetilpiperidin-4-il)-N-fenil-tetraidrofurano-2-carbossamide
+
+60
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
 Allegato 713
 (art. 2 cpv. 3)
 
@@ -7704,14 +7817,14 @@ N-fenetil-4-piperidone (NPP)
 
 13
 
-60
-
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFI del 18 ago. 2017, in vigore dal
 1° ott. 2017 (RU 2017 5003).
 
-O del DFI sugli elenchi degli stupefacenti
+61
 
 812.121.11
+
+Sostanze terapeutiche
 
 Numero
 
@@ -7787,11 +7900,11 @@ suoi esteri da 100 g
 Sono escluse dal controllo le aziende con autorizzazione di esercizio per
 l’impiego di sostanze controllate dell’elenco f.
 
-61
+62
+
+O del DFI sugli elenchi degli stupefacenti
 
 812.121.11
-
-Sostanze terapeutiche
 
 Numero
 
@@ -7804,11 +7917,11 @@ da 100 g
 Sono escluse dal controllo le aziende con autorizzazione di esercizio per
 l’impiego di sostanze controllate dell’elenco f.
 
-62
+63
 
 812.121.11
 
-O del DFI sugli elenchi degli stupefacenti
+Sostanze terapeutiche
 
 Allegato 814
 (art. 2. cpv. 4)
@@ -7883,15 +7996,9 @@ Etiopia
 14
 15
 
+64
+
 Aggiornato dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017, in vigore dal 1° ott. 2017
 (RU 2017 5003).
 Paesi designati come tali dall’Organo internazionale di controllo degli stupefacenti
 (International Narcotics Control Board) dell’ONU oppure dall’Unione europea.
-
-63
-
-812.121.11
-
-64
-
-Sostanze terapeutiche
