@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/824"
 title: "Verordnung des BLW vom 29. November 2017 über phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden Gartenbau (VpM-BLW)"
 short: "VpM-BLW"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180101-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW
 über phytosanitäre Massnahmen für die Landwirtschaft
 und den produzierenden Gartenbau
 (VpM-BLW)
-vom 29. November 2017 (Stand am 1. Januar 2018)
+vom 29. November 2017 (Stand am 1. März 2018)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 12 Absatz 1 und 52 Absätze 6 und 7 der
@@ -382,7 +382,7 @@ Gartenbau. V des BLW
 
 916.202.1
 
-Anhang 3
+Anhang 37
 (Art. 3)
 
 Massnahmen gegen die Einschleppung und Ausbreitung von
@@ -395,7 +395,7 @@ Pepino Mosaic Virus
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Pepino Mosaic Virus
-gelten die Artikel 1–4 der Entscheidung 2004/200/EG7 sowie der darin genannte
+gelten die Artikel 1–4 der Entscheidung 2004/200/EG8 sowie der darin genannte
 Anhang.
 
 1.2
@@ -420,22 +420,15 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Rhynchophoruns
 ferrugineus (Olivier) gelten die Artikel 1–6 der Entscheidung der Kommission
-2007/365/EG8 sowie die darin genannten Anhänge I und II.
-
-2.2
-
-Besondere Bestimmungen
-
-2.2.1
-
-Anfällige Pflanzen, die in der EU die Anforderungen an die Verbringung
-innerhalb der EU gemäss der Entscheidung 2007/365/EG erfüllen, dürfen
-auch in die Schweiz eingeführt werden.
+2007/365/EG9 sowie die darin genannten Anhänge I und II.
 
 7
-
 8
 
+9
+
+Bereinigt gemäss Ziff. II der V des BLW vom 14. Febr. 2018, in Kraft seit 1. März 2018
+(AS 2018 847).
 Entscheidung der Kommission 2004/200/EG vom 27. Februar 2004 mit Massnahmen
 zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung des Pepino Mosaic Virus, Fassung gemäss ABl. L 64 vom 2.3.2004, S. 43.
 Entscheidung 2007/365/EG der Kommission vom 25. Mai 2007 über Dringlichkeitsmassnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von
@@ -448,6 +441,16 @@ durch Beschluss der Kommission 2010/467/EU vom 17.8.2010, ABl. L 226 vom
 916.202.1
 
 Landwirtschaftliche Produktion
+
+2.2
+
+Besondere Bestimmungen
+
+2.2.1
+
+Anfällige Pflanzen, die in der EU die Anforderungen an die Verbringung
+innerhalb der EU gemäss der Entscheidung 2007/365/EG erfüllen, dürfen
+auch in die Schweiz eingeführt werden.
 
 2.2.2
 
@@ -470,8 +473,8 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Epitrix cucumeris
 (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) und Epitrix tuberis
-(Gentner) gelten die Artikel 1–5 des Durchführungsbeschlusses 2012/270/EU9 sowie
-die darin genannten Anhänge I und II.
+(Gentner) gelten die Artikel 1–5 des Durchführungsbeschlusses 2012/270/EU10
+sowie die darin genannten Anhänge I und II.
 
 3.2
 
@@ -496,19 +499,19 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung der Schneckenarten der
 Gattung Pomacea (Perry) gelten die Artikel 1–5 des Durchführungsbeschlusses
-2012/697/EU10 sowie die darin genannten Anhänge I und II.
-
-9
+2012/697/EU11 sowie die darin genannten Anhänge I und II.
 
 10
+
+11
 
 10
 
 Durchführungsbeschluss 2012/270/EU der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung
 von Epitrix cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.)
 und Epitrix tuberis (Gentner), ABl. L 132 vom 23.5.2012, S. 18; zuletzt geändert durch
-Durchführungsbeschluss (EU) 2016/1359 der Kommission vom 10.8.2016, ABl. L 215
-vom 10.8.2016, S. 29.
+Durchführungsbeschluss (EU) 2018/5 der Kommission vom 3.1.2018, ABl. L 2 vom
+5.1.2018, S. 11.
 Durchführungsbeschluss 2012/697/EU der Kommission vom 8. November 2012 hinsichtlich Massnahmen zum Schutz vor der Einschleppung der Gattung Pomacea (Perry) in die
 EU und ihrer Ausbreitung in der EU, ABl. L 311 vom 10.11.2012, S. 14.
 
@@ -541,7 +544,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 5.1
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Pseudomonas syringae
-pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto gelten die Artikel 1–5 des Durchführungsbeschlusses (EU) 2017/19811 und die darin genannten
+pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto gelten die Artikel 1–5 des Durchführungsbeschlusses (EU) 2017/19812 und die darin genannten
 Anhänge I und II.
 
 5.2
@@ -559,7 +562,7 @@ Anstelle der Frist nach Artikel 4 Absatz 1 des Durchführungsbeschlusses
 2012/697/EU gilt die vom EPSD festgelegte Frist. Dieser gibt die Frist den
 Kantonen in geeigneter Form bekannt.
 
-11
+12
 
 Durchführungsbeschluss (EU) 2017/198 der Kommission vom 2. Februar 2017 über
 Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von
@@ -572,7 +575,7 @@ Fassung gemäss ABl. L 31 vom 4.2.2017, S. 29.
 
 Landwirtschaftliche Produktion
 
-Anhang 4
+Anhang 413
 (Art. 4)
 
 Besondere Massnahmen gegen die Einschleppung und
@@ -585,7 +588,7 @@ Thrips palmi Karny mit Ursprung in Thailand
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Thrips palmi Karny gilt
-für die Einfuhr von Schnittblumen von Orchidaceae mit Ursprung in Thailand Artikel 1 der Entscheidung 98/109/EG12 und der darin genannte Anhang.
+für die Einfuhr von Schnittblumen von Orchidaceae mit Ursprung in Thailand Artikel 1 der Entscheidung 98/109/EG14 und der darin genannte Anhang.
 
 1.2
 
@@ -600,9 +603,11 @@ werden vom Eidgenössischen Pflanzenschutzdienst (EPSD) durchgeführt.
 Xylella fastidiosa (Wells et al.)
 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von Xylella fastidiosa (Wells
-et al.) gelten die Artikel 1–3, 3a Absatz 2 und 4–18 des Durchführungsbeschlusses
-(EU) 2015/78913 sowie die darin genannten Anhänge I und II.
+Zum Schutz gegen die Einschleppung und Ausbreitung von Xylella fastidiosa
+(Wells et al.) gelten die Artikel 1–2, 3 Absätze 1–2, 3a Absätze 1–3, 4 Absätze 1–3
+und 5–7, die Artikel 5–8, 9 Absätze 1–8 und Absatz 9 zweiter Unterabsatz sowie die
+Artikel 9a–18 des Durchführungsbeschlusses (EU) 2015/78915 sowie die darin
+genannten Anhänge I–III.
 
 2.2
 
@@ -610,47 +615,63 @@ Besondere Bestimmungen
 
 2.2.1
 
-Der in Artikel 3a Absatz 2 des Durchführungsbeschlusses (EU) 2015/789
-genannte Notfallplan, nach dem bei bestätigtem Vorkommen von Xylella
-fastidiosa (Wells et al.) oder bei Verdacht darauf die Massnahmen gemäss
-den Artikeln 4–6 und 9–13a des genannten Durchführungsbeschlusses zu
-treffen sind, wird vom EPSD erstellt.
-
-2.2.2
-
-Spezifizierte Pflanzen, die in der EU die Anforderungen an die Verbringung
-innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2015/789 erfüllen, dürfen auch in die Schweiz eingeführt werden.
-
-12
+Anstelle der in den Artikeln 3 Absatz 1 und 6 Absatz 7 des Durchführungsbeschlusses (EU) 2015/789 genannten technischen Leitlinien haben die Kantone für die Durchführung der Erhebungen die entsprechende Richtlinie des
+EPSD zu beachten.
 
 13
+14
+
+15
 
 12
 
+Bereinigt gemäss Ziff. II der V des BLW vom 14. Febr. 2018, in Kraft seit 1. März 2018
+(AS 2018 847).
 Entscheidung der Kommission 98/109/EG vom 2. Februar 1998 zur Ermächtigung der
 Mitgliedstaaten, vorübergehend Sofortmassnahmen gegen die Verbreitung von Thrips
 palmi Karny hinsichtlich Thailands zu treffen, Fassung gemäss ABl. L 27 vom 3.2.1998,
 S. 47.
 Durchführungsbeschluss (EU) 2015/789 der Kommission vom 18. Mai 2015 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Xylella
 fastidiosa (Wells et al.), ABl. L 125 vom 21.5.2015, S. 36; zuletzt geändert durch den
-Durchführungsbeschluss (EU) 2016/764 der Kommission vom 12.5.2016, ABl. 126 vom
-14.5.2016, S. 77.
+Durchführungsbeschluss (EU) 2017/2352 der Kommission vom 14.12.2017, ABl. L 336
+vom 16.12.2017, S. 31.
 
 Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
 916.202.1
 
+2.2.2
+
+Die in Artikel 3 Absatz 2 des Durchführungsbeschlusses (EU) 2015/789
+erwähnten Bestätigungstests im Fall eines positiven Befunds sind unter der
+Oberaufsicht des EPSD durchzuführen.
+
 2.2.3
 
-Die Anwendung von Eindämmungsmassnahmen nach Artikel 7 des Durchführungsbeschlusses (EU) 2015/789 setzt die Zustimmung des EPSD voraus.
+Der in Artikel 3a des Durchführungsbeschlusses (EU) 2015/789 genannte
+Notfallplan wird vom EPSD erstellt.
 
 2.2.4
+
+Die Ausscheidung abgegrenzter Gebiete gemäss Artikel 4 des Durchführungsbeschlusses (EU) 2015/789 wird unter Mitwirkung des EPSD vorgenommen.
+
+2.2.5
+
+Spezifizierte Pflanzen, die in der EU die Anforderungen an die Verbringung
+innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2015/789 erfüllen, dürfen auch in die Schweiz eingeführt werden.
+
+2.2.6
+
+Ausnahmen im Rahmen der Tilgungsmassnahmen gemäss Artikel 6 Absatz 2a sowie die Anwendung von Eindämmungsmassnahmen nach Artikel 7 des Durchführungsbeschlusses (EU) 2015/789 setzen die Zustimmung
+des EPSD voraus.
+
+2.2.7
 
 Anstelle der Frist nach Artikel 14 des Durchführungsbeschlusses (EU)
 2015/789 gilt die vom EPSD festgelegte Frist. Dieser gibt die Frist den Kantonen in geeigneter Form bekannt.
 
-2.2.5
+2.2.8
 
 Als Wirtspflanzen von Xylella fastidiosa (Wells et al.) gelten in Europa die
 folgenden zum Anpflanzen bestimmten Pflanzen, ausser Samen:
@@ -661,7 +682,7 @@ Polygala myrtifolia L.
 Prunus dulcis (Mill.) D.A Webb
 Rosmarinus officinalis L.
 
-2.2.6
+2.2.9
 
 Als Wirtspflanzen der in Europa auftretenden Unterarten von Xylella fastidiosa (Wells et al.) gelten die folgenden zum Anpflanzen bestimmten Pflanzen, ausser Samen:
 a. Wirtspflanzen von Xylella fastidiosa subsp. fastidiosa:
@@ -677,6 +698,16 @@ Anthyllis hermanniae L.
 Artemisia arborescens L.
 Asparagus acutifolius L.
 Calicotome villosa (Poiret) Link
+13
+
+916.202.1
+
+c.
+
+14
+
+Landwirtschaftliche Produktion
+
 Cercis siliquastrum L.
 Cistus creticus L.
 Cistus monspeliensis L.
@@ -692,16 +723,6 @@ Genista ephedroides DC.
 Hebe
 Helichrysum italicum (Roth) G. Don
 Lavandula angustifolia Mill.
-13
-
-916.202.1
-
-c.
-
-14
-
-Landwirtschaftliche Produktion
-
 Lavandula dentata L.
 Lavandula stoechas L.
 Lavandula x allardii (syn. Lavandula x heterophylla)
@@ -734,6 +755,12 @@ Lavandula angustifolia Mill.
 Lavandula stoechas L.
 Myrtus communis L.
 Myoporum insulare R. Br.
+
+Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
+Gartenbau. V des BLW
+
+916.202.1
+
 Olea europaea L.
 Pelargonium x fragrans
 Phillyrea latifolia L.
@@ -744,20 +771,15 @@ Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
-Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
-Gartenbau. V des BLW
-
 3
 3.1
-
-916.202.1
 
 Phyllosticta citricarpa (McAlpine) Van der Aa
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Phyllosticta citricarpa
 (McAlpine) Van der Aa gelten die Artikel 1–10, 11 Absatz 1, 12–13 und 15–17 des
-Durchführungsbeschlusses (EU) 2016/71514 sowie Artikel 1 des Durchführungsbeschlusses 2014/422/EU15.
+Durchführungsbeschlusses (EU) 2016/71516 sowie Artikel 1 des Durchführungsbeschlusses 2014/422/EU17.
 
 3.2
 
@@ -784,9 +806,9 @@ wenn eine solche Verbringung vom EPSD bewilligt wird.
 In der Schweiz ist die in den Artikeln 13–15 des Durchführungsbeschlusses
 (EU) 2016/715 genannte zuständige amtliche Stelle der EPSD.
 
-14
+16
 
-15
+17
 
 Durchführungsbeschluss (EU) 2016/715 der Kommission vom 11. Mai 2016 über Massnahmen hinsichtlich bestimmter Früchte mit Ursprung in bestimmten Drittländern zum
 Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Phyllosticta citricarpa (McAlpine) Van der Aa, ABl. L 125 vom 13.5.2016, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/801 der Kommission vom 8.5.2017,
