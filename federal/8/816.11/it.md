@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Ordinanza del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP)"
 short: "OCIP"
 lang: "it"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20170415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-204-20170415-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-204-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cartella informatizzata del paziente
 816.11
 
 (OCIP)
-del 22 marzo 2017 (Stato 15 aprile 2017)
+del 22 marzo 2017 (Stato 1° marzo 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 19 giugno 20151 sulla cartella informatizzata
@@ -647,21 +647,28 @@ Art. 28
 
 Requisiti
 
-1 Gli organismi che certificano le comunità, le comunità di riferimento, i portali
+1 Gli organismi che certificano le comunità, le comunità di riferimento e i portali di
 
-d’accesso e gli emittenti di strumenti d’identificazione devono essere riconosciuti
-dal Servizio di accreditamento svizzero per quanto concerne l’audit e la certificazione di sistemi di gestione. L’accreditamento è retto dall’ordinanza del 17 giugno
-19968 sull’accreditamento e sulla designazione.
-2 Sono richiesti due accreditamenti distinti per certificare:
-
+accesso devono essere riconosciuti per quanto concerne l’audit e la certificazione di
+sistemi di gestione:
 a.
 
-le comunità e le comunità di riferimento;
+dal Servizio di accreditamento svizzero (SAS) secondo l’ordinanza del
+17 giugno 19968 sull’accreditamento e sulla designazione;
 
 b.
 
-gli emittenti di strumenti d’identificazione.
+da un organismo d’accreditamento estero membro dell’European Cooperation for Accreditation;
 
+c.
+
+da un organismo d’accreditamento riconosciuto dalla Svizzera nel quadro di
+un accordo internazionale.9
+
+2 Gli organismi che certificano gli emittenti di strumenti d’identificazione devono
+
+essere riconosciuti per l’audit e la certificazione di prodotti, processi e servizi da un
+organismo di cui al capoverso 1 lettere a, b o c.10
 3 Gli organismi di certificazione devono disporre di un’organizzazione e di una pro-
 
 cedura di controllo ben definite. Vi sono disciplinati in particolare:
@@ -687,23 +694,15 @@ Procedura
 Il Servizio di accreditamento svizzero consulta l’UFSP in merito alla procedura di
 accreditamento e ai controlli nonché alla sospensione e alla revoca dell’accreditamento.
 
-Capitolo 6: Certificazione
-Sezione 1: Condizioni
-Art. 30
-
-Comunità e comunità di riferimento
-
-1 Le comunità vengono certificate se soddisfano le prescrizioni di cui agli articoli
-
-9–13,le comunità di riferimento se soddisfano le prescrizioni di cui agli articoli
-9–21.
-2 Il DFI precisa le condizioni di certificazione di cui agli articoli 9–21.
-3 Può autorizzare l’UFSP ad adeguare le prescrizioni di cui al capoverso 2 allo stato
-
-della tecnica.
 8
+9
+10
 
 RS 946.512
+Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 717).
+Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 717).
 
 9
 
@@ -711,6 +710,19 @@ RS 946.512
 
 Cartella del paziente
 
+Capitolo 6: Certificazione
+Sezione 1: Condizioni
+Art. 30
+
+Comunità e comunità di riferimento
+
+1 Le comunità vengono certificate se soddisfano le prescrizioni di cui agli articoli 9–
+
+13,le comunità di riferimento se soddisfano le prescrizioni di cui agli articoli 9–21.
+2 Il DFI precisa le condizioni di certificazione di cui agli articoli 9–21.
+3 Può autorizzare l’UFSP ad adeguare le prescrizioni di cui al capoverso 2 allo stato
+
+della tecnica.
 Art. 31
 
 Emittenti di strumenti d’identificazione
@@ -761,7 +773,13 @@ Comunicazione e pubblicazione dei certificati
 
 1 L’organismo di certificazione comunica all’UFSP tutti i casi di emissione, rinnovo,
 
-sospensione e revoca di certificati e mette a disposizione i dati necessari per l’iscrizione nel servizio di ricerca di dati delle comunità e comunità di riferimento di cui
+sospensione e revoca di certificati e mette a disposizione i dati necessari per l’iscri10
+
+Cartella informatizzata del paziente. O
+
+816.11
+
+zione nel servizio di ricerca di dati delle comunità e comunità di riferimento di cui
 all’articolo 40.
 2 L’UFSP pubblica un registro dei certificati rilasciati.
 
@@ -772,17 +790,9 @@ Verifica
 1 L’organismo di certificazione verifica ogni anno se sono ancora soddisfatte le con-
 
 dizioni di certificazione.
-2 Se in occasione di tale verifica riscontra mutamenti sostanziali rispetto alle condi-
-
-zioni di certificazione, in particolare per quanto riguarda l’adempimento di condizioni od oneri, l’organismo di certificazione ne informa l’UFSP.
-
-10
-
-Cartella informatizzata del paziente. O
+2 Se in occasione di tale verifica riscontra mutamenti sostanziali rispetto alle condizioni di certificazione, in particolare per quanto riguarda l’adempimento di condizioni od oneri, l’organismo di certificazione ne informa l’UFSP.
 
 Art. 35
-
-816.11
 
 Durata di validità
 
@@ -828,6 +838,12 @@ Art. 38
 
 carlo se constata gravi lacune nell’ambito della verifica secondo l’articolo 34. Si è in
 presenza di una grave lacuna in particolare se:
+11
+
+816.11
+
+Cartella del paziente
+
 a.
 
 non sono più soddisfatte condizioni essenziali della certificazione; oppure
@@ -845,12 +861,6 @@ oppure l’emittente di strumenti d’identificazione certificato.
 
 certificata oppure un emittente di strumenti d’identificazione certificato non soddisfa
 le condizioni di certificazione, l’UFSP può disporre una verifica da parte dell’organismo di certificazione.
-
-11
-
-816.11
-
-Cartella del paziente
 
 Capitolo 7: Servizi di ricerca di dati
 Sezione 1: Aspetti generali
@@ -900,7 +910,14 @@ l’indirizzo Internet del punto d’accesso.
 2 L’UFSP inserisce i dati forniti secondo l’articolo 33 capoverso 1 nel servizio di
 
 ricerca di dati delle comunità e comunità di riferimento.
+
+12
+
+Cartella informatizzata del paziente. O
+
 Art. 41
+
+816.11
 
 Servizio di ricerca di dati delle strutture sanitarie e dei professionisti
 della salute
@@ -908,36 +925,21 @@ della salute
 1 Le comunità e le comunità di riferimento inseriscono i seguenti dati nel servizio di
 
 ricerca di dati delle strutture sanitarie e dei professionisti della salute:
-
-9
-
-12
-
 a.
 
 per le strutture sanitarie e i gruppi di professionisti della salute:
 1. la designazione e l’indirizzo,
 2. l’OID,
 3. il numero d’identificazione secondo l’articolo 3 capoverso 2 lettera c
-dell’ordinanza del 30 giugno 19939 sul Registro delle imprese e degli
+dell’ordinanza del 30 giugno 199311 sul Registro delle imprese e degli
 stabilimenti (numero RIS);
 
 b.
 
 per i professionisti della salute:
 1. le generalità,
-
-RS 431.903
-
-Cartella informatizzata del paziente. O
-
-2.
-3.
-
-816.11
-
-l’OID, che contiene il GLN,
-la designazione e l’indirizzo delle strutture sanitarie o dei gruppi di professionisti della salute a cui sono affiliati.
+2.12 il GLN,
+3. la designazione e l’indirizzo delle strutture sanitarie o dei gruppi di professionisti della salute a cui sono affiliati.
 
 2 Il DFI può stabilire altri dati che le comunità e le comunità di riferimento devono
 
@@ -958,14 +960,19 @@ annuo forfettario di 40 000 franchi per la messa a disposizione dei servizi di r
 di dati.
 2 Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre
 
-200410 sugli emolumenti.
+200413 sugli emolumenti.
 
 Capitolo 8: Entrata in vigore
 Art. 44
 La presente ordinanza entra in vigore il 15 aprile 2017.
 
-10
+11
+12
+13
 
+RS 431.903
+Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 717).
 RS 172.041.1
 
 13
