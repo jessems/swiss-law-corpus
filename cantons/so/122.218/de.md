@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4703/show_as_json"
+version: "2018-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.01.2018)
+Vom 25.05.2004 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -85,9 +85,9 @@ beschliesst:
 
 - a) vom Chef oder von der Chefin des Gesundheitsamtes:
   -  Betriebs- und Berufsausübungsbewilligungen;
-  -  Massnahmen gegen Bewilligungsinhaber und Bewilli-gungsinhaberinnen;
+  -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
   -  Verfügungen über die Zulassung bzw. Nicht-Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung;
-  -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung;
+  -  …
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen;
   -  Bewilligungen für Fumoirs.
@@ -98,19 +98,28 @@ beschliesst:
   -  Verfügungen nach der Epidemiengesetzgebung; Leichenpässe werden aufgrund des Sterbeortes vom Vorsteher oder der Vorsteherin des Oberamtes oder deren bezeichneter Stellvertretung ausgestellt;
   -  Bewilligungen von Methadonprogrammen;
   -  Bewilligungen für ärztliche Verschreibung von Heroin;
-  -  Entbindungen von der ärztlichen Schweigepflicht;
+  -  …
   -  Bewilligungen zur Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln.
 - d) vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen Sekretär oder von der juristischen Sekretärin:
   -  Entbindungen von der ärztlichen Schweigepflicht;
   -  …
-  -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung.
+  -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung;
+  -  Beschwerdeentscheide im Bereich der Sozialhilfe;
+  -  Entscheide betreffend die Rückerstattung von unrechtmässig bezogenen Sozialhilfeleistungen.
 - d<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Lotterie- und Sportfonds:
   -  Verfügungen und Anordnungen nach den Reglementen des Schläflifonds, des Winkelriedfonds, des Max-Müller-Fonds und des Olga-Ziegler-Fonds.
 - d<sup>ter</sup>)\* vom Departementssekretär oder von der Departementssekretärin oder vom Leiter oder von der Leiterin Rechtsdienst
-  -  Einspracheentscheide im Bereich der Gesetzgebung über die Krankenversicherung;
-  -  Beschwerdeentscheide nach den Gesetzgebungen im Bereich der Sozialhilfe;
-  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^6];
-  -  Bewilligungen zur Aussage vor Gericht; diese Verrichtungen können auch vom juristischen Sekretär oder der juristischen Sekretärin übernommen werden.
+  -  …
+  -  …
+  -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
+  -  Beschwerdeentscheide im Bereich des Notfalldienstes;
+  -  Beschwerdeentscheide in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
+  -  Beschwerdeentscheide im Bereich der Ausbildungsverpflichtung in Spitälern, Heimen und bei der Spitex;
+  -  Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement des Innern zuständig ist;
+  -  Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^6];
+  -  Beschwerdeentscheide im Rahmen von § 50 Absatz 1 des Gesetzes über die Kantonspolizei[^7];
+  -  Bewilligungen zur Aussage vor Gericht; diese Verrichtungen können auch vom juristischen Sekretär oder der juristischen Sekretärin übernommen werden;
+  -  Aufsichtsbeschwerdeentscheide.
 - e)\* …
 - f)\* vom Chef oder der Chefin des Amtes für soziale Sicherheit
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -151,7 +160,7 @@ beschliesst:
   -  Krankenversicherung;
   -  Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt;
   -  Clearingstelle der Pflegefinanzierung;
-  -  Ergänzungsleistungen.
+  -  Ergänzungsleistungen und Familienergänzungsleistungen.
 - i)\* vom Leiter oder von der Leiterin der Abteilung Sozialleistungen und Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
   -  …
   -  …
@@ -184,11 +193,11 @@ beschliesst:
 - o)\* …
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^7];
+  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^8];
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
 - q)\* von der Leitung der Justizvollzugsanstalt Solothurn, von der Leitung der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe:
   -  Strafanträge wegen Sachbeschädigung.
-- r)\* vom Kommandanten oder von der Kommandantin, vom Leiter oder von der Leiterin der Sicherheitsabteilung, vom Leiter oder von der Leiterin der Kriminalabteilung oder vom Leiter oder von der Leiterin der Kommandoabteilung der Polizei Kanton Solothurn
+- r)\* vom Kommandanten oder von der Kommandantin, vom Leiter oder von der Leiterin der Sicherheitsabteilung, vom Leiter oder von der Leiterin der Kriminalabteilung, vom Leiter oder von der Leiterin der Kommandoabteilung oder vom Leiter oder der Leiterin Rechtsdienst der Polizei Kanton Solothurn
   -  Strafanträge wegen Sachbeschädigung.
 - s)\* vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton Solothurn
   -  Bewilligungen für private Sicherheitsdienstleistungen.
@@ -244,7 +253,7 @@ beschliesst:
 - e)\* vom Chef oder von der Chefin des Amtes für Finanzen
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 - f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
-  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^8] beim Verwaltungsgericht Beschwerde zu erheben.
+  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^9] beim Verwaltungsgericht Beschwerde zu erheben.
 
 ### 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 
@@ -305,7 +314,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^9]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^10]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -507,6 +516,25 @@ GS 99, 156
 | 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 17. | eingefügt | GS 2016, 30 |
 | 21.03.2017 | 01.06.2017 | § 4 Abs. 1, l<sup>bis</sup>), 2. | geändert | GS 2017, 11 |
 | 21.03.2017 | 01.06.2017 | § 4 Abs. 1, l<sup>bis</sup>), 3. | eingefügt | GS 2017, 11 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, a), 1<sup>bis</sup>. | geändert | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, a), 3. | aufgehoben | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, c), 5. | aufgehoben | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d), 3. | geändert | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d), 4. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d), 5. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 1. | aufgehoben | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 2. | aufgehoben | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 2<sup>bis</sup>. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 2<sup>ter</sup>. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 2<sup>quater</sup>. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 2<sup>quinquies</sup>. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 2<sup>sexies</sup>. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 3. | geändert | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 3<sup>bis</sup>. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 4. | geändert | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, d<sup>ter</sup>), 5. | eingefügt | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, h), 18. | geändert | GS 2017, 60 |
+| 19.12.2017 | 01.03.2018 | § 4 Abs. 1, r) | geändert | GS 2017, 60 |
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f) | geändert | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f), 1. | geändert | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f), 2. | aufgehoben | GS 2017, 59 |
@@ -530,15 +558,32 @@ GS 99, 156
 | § 3 Abs. 1, f) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 4 Abs. 1, a), 1. | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
+| § 4 Abs. 1, a), 1<sup>bis</sup>. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
+| § 4 Abs. 1, a), 3. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, c), 1. | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
 | § 4 Abs. 1, c), 2. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
+| § 4 Abs. 1, c), 5. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, d), 2. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, d), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, d), 3. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
+| § 4 Abs. 1, d), 3. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
+| § 4 Abs. 1, d), 4. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
+| § 4 Abs. 1, d), 5. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
 | § 4 Abs. 1, d<sup>bis</sup>) | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | § 4 Abs. 1, d<sup>ter</sup>) | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, d<sup>ter</sup>), 1. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 2. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 2<sup>bis</sup>. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 2<sup>ter</sup>. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 2<sup>quater</sup>. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 2<sup>quinquies</sup>. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 2<sup>sexies</sup>. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 3. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 3<sup>bis</sup>. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 4. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 5. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
 | § 4 Abs. 1, e) | 06.06.2006 | 01.08.2006 | aufgehoben | - |
 | § 4 Abs. 1, f) | 12.07.2005 | 01.08.2005 | geändert | - |
 | § 4 Abs. 1, f) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -592,6 +637,7 @@ GS 99, 156
 | § 4 Abs. 1, h), 16. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | § 4 Abs. 1, h), 17. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | § 4 Abs. 1, h), 18. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, h), 18. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
 | § 4 Abs. 1, i) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 4 Abs. 1, i) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, i), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -641,6 +687,7 @@ GS 99, 156
 | § 4 Abs. 1, q) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, q) | 24.03.2014 | 01.07.2014 | geändert | GS 2014, 8 |
 | § 4 Abs. 1, r) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, r) | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
 | § 4 Abs. 1, s) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 4 Abs. 2 | 24.03.2014 | 01.07.2014 | eingefügt | GS 2014, 8 |
 | § 4 Abs. 2 | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
@@ -715,6 +762,7 @@ GS 99, 156
 [^4]: BGS 531.2.
 [^5]: BGS 733.11.
 [^6]: BGS 331.12.
-[^7]: BGS 331.11.
-[^8]: SR 211.412.11.
-[^9]: GS 93, 734 (BGS 122.218).
+[^7]: BGS 511.11.
+[^8]: BGS 331.11.
+[^9]: SR 211.412.11.
+[^10]: GS 93, 734 (BGS 122.218).
