@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/127575/fr"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/127579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la santé publique et de
 la prévoyance sociale (Ordonnance d'organisation SAP, OO SAP)
-du 29.11.2000 (état au 01.01.2018)
+du 29.11.2000 (état au 01.03.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 28 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -260,7 +260,8 @@ pourvoit, par le biais de sa coordination et de son assistance, à la planificat
 touche aux tâches (objectifs et mesures) et aux ressources de la Direction;
 gère les finances et la comptabilité de la Direction;
 s'occupe du personnel de la Direction, y compris de la nomination des représentants et représentantes cantonaux et des membres de commissions ainsi que des questions ayant trait à l'égalité des sexes;
-coordonne l’exploitation et les projets du secteur Technologie de l’information et de la communication (TIC) de la Direction;
+coordonne les projets du secteur des technologies de l’information et de
+la communication (TIC) de la Direction;
 planifie l'occupation des locaux;
 veille, dans les limites de la présente ordonnance, à ce que la Direction se
 dote d'une bonne organisation structurelle et fonctionnelle;
@@ -1263,6 +1264,7 @@ Décision
 26.04.2017
 15.11.2017
 15.11.2017
+24.01.2018
 
 152.221.121
 Entrée en vigueur
@@ -1284,6 +1286,7 @@ Entrée en vigueur
 01.05.2017
 01.01.2018
 01.01.2018
+01.03.2018
 
 Elément
 
@@ -1309,6 +1312,7 @@ Art. 16 al. 3, h
 Art. 16 al. 5
 Art. 4 al. 1, b
 Art. 4 al. 1, c
+Art. 8 al. 1, d
 
 modifié
 introduit
@@ -1328,6 +1332,7 @@ modifié
 introduit
 abrogé
 abrogé
+modifié
 
 15-69
 15-69
@@ -1347,6 +1352,7 @@ abrogé
 17-019
 18-009
 18-009
+18-012
 
 152.221.121
 
@@ -1381,6 +1387,7 @@ Art. 7 al. 1, c
 Art. 7 al. 1, i
 Art. 7 al. 1, k
 Art. 8 al. 1, d
+Art. 8 al. 1, d
 Art. 8 al. 1, i
 Art. 8a
 Art. 9
@@ -1397,7 +1404,6 @@ Art. 11 al. 2, m
 Art. 11 al. 3
 Art. 12 al. 2
 Art. 12 al. 2, a
-Art. 12 al. 2, b
 
 29.11.2000
 26.10.2005
@@ -1423,6 +1429,7 @@ Art. 12 al. 2, b
 01.06.2011
 22.11.2006
 01.06.2011
+24.01.2018
 22.11.2006
 21.01.2009
 22.11.2006
@@ -1436,7 +1443,6 @@ Art. 12 al. 2, b
 26.10.2016
 01.06.2011
 24.10.2012
-01.06.2011
 01.06.2011
 01.06.2011
 01.06.2011
@@ -1466,6 +1472,7 @@ Entrée en vigueur
 01.07.2011
 01.02.2007
 01.07.2011
+01.03.2018
 01.02.2007
 01.01.2009
 01.02.2007
@@ -1479,7 +1486,6 @@ Entrée en vigueur
 01.01.2017
 01.07.2011
 01.01.2013
-01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
@@ -1513,6 +1519,7 @@ abrogé
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -1525,7 +1532,6 @@ modifié
 modifié
 abrogé
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -1554,6 +1560,7 @@ modifié
 11-56
 07-11
 11-56
+18-012
 07-11
 09-18
 07-11
@@ -1570,7 +1577,6 @@ modifié
 11-56
 11-56
 11-56
-11-56
 
 19
 
@@ -1580,6 +1586,7 @@ Elément
 
 Décision
 
+Art. 12 al. 2, b
 Art. 12 al. 2, d
 Art. 12 al. 2, e
 Art. 12 al. 2, h
@@ -1623,8 +1630,8 @@ Art. 16 al. 3, f
 Art. 16 al. 3, g
 Art. 16 al. 3, g
 Art. 16 al. 3, h
-Art. 16 al. 3, h
 
+01.06.2011
 01.06.2011
 01.06.2011
 22.10.2014
@@ -1668,9 +1675,9 @@ Art. 16 al. 3, h
 22.11.2006
 26.04.2017
 23.10.2002
-26.04.2017
 
 Entrée en vigueur
+01.07.2011
 01.07.2011
 01.07.2011
 01.01.2015
@@ -1714,12 +1721,12 @@ Entrée en vigueur
 01.02.2007
 01.05.2017
 01.01.2003
-01.05.2017
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 modifié
@@ -1763,8 +1770,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
+11-56
 11-56
 11-56
 14-95
@@ -1808,7 +1815,6 @@ modifié
 07-11
 17-019
 02-75
-17-019
 
 152.221.121
 
@@ -1818,6 +1824,7 @@ Elément
 
 Décision
 
+Art. 16 al. 3, h
 Art. 16 al. 3, i
 Art. 16 al. 5
 Art. 17
@@ -1837,6 +1844,7 @@ Art. 20 al. 1, d
 Art. 20 al. 1, e
 Annexe 1
 
+26.04.2017
 22.11.2006
 26.04.2017
 03.07.2002
@@ -1857,6 +1865,7 @@ Annexe 1
 01.06.2011
 
 Entrée en vigueur
+01.05.2017
 01.02.2007
 01.05.2017
 01.08.2002
@@ -1880,6 +1889,7 @@ Modification
 
 Référence ROB
 
+modifié
 abrogé
 introduit
 modifié
@@ -1899,6 +1909,7 @@ abrogé
 modifié
 Contenu modifié
 
+17-019
 07-11
 17-019
 02-49
