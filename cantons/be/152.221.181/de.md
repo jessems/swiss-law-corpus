@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/126874/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/126877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Erziehungsdirektion
 (Organisationsverordnung ERZ, OrV ERZ)
-vom 27.11.2002 (Stand 01.08.2017)
+vom 27.11.2002 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25 Absätze 2 bis 4, 32 und 50 Buchstabe b des Geset zes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)1), auf Antrag der Erziehungsdirektion,
@@ -273,7 +273,7 @@ c * pflegt in seinem Aufgabenbereich die Zusammenarbeit mit den Organisationen d
 und des Bundes,
 d * sorgt für die Sekretariate des Berufsbildungsrats, der Kommission Gymnasium–Hochschulen, der kantonalen Maturitätskommission, der kantonalen Berufsmaturitätskommission und der kantonalen Prüfungskommission
 Fachmittelschulen,
-e * stellt die Informatik-Fachanwendungen in seinem Aufgabenbereich sicher,
+e* …
 f* …
 2
 Es betreut die Leistungsvereinbarungen und Leistungsverträge mit denjenigen Schulen und Institutionen, die vorwiegend Unterricht der allgemein bildenden Sekundarstufe II oder der beruflichen Grundbildung, der höheren Berufsbildung oder der Weiterbildung anbieten, sowie mit der allgemeinen Abteilung der
@@ -771,6 +771,7 @@ Beschluss
 25.05.2011
 10.01.2013
 15.02.2017
+24.01.2018
 
 152.221.181
 Inkrafttreten
@@ -792,6 +793,7 @@ Inkrafttreten
 01.06.2011
 01.08.2013
 01.08.2017
+01.03.2018
 
 Element
 Art. 9 Abs. 1, l
@@ -812,6 +814,7 @@ Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 10 Abs. 1, g
 Art. 10 Abs. 1, f
+Art. 11 Abs. 1, e
 
 Änderung
 geändert
@@ -831,6 +834,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 aufgehoben
 
 BAG-Fundstelle
@@ -852,6 +856,7 @@ BAG-Fundstelle
 11-53
 13-9
 17-010
+18-012
 
 152.221.181
 
@@ -963,8 +968,8 @@ Inkrafttreten
 01.01.2004
 01.09.2004
 01.06.2011
-01.06.2011
 31.07.2015
+01.06.2011
 01.01.2009
 01.06.2011
 01.06.2011
@@ -1007,8 +1012,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -1081,6 +1086,7 @@ BAG-Fundstelle
 15
 Element
 Art. 11 Abs. 1, e
+Art. 11 Abs. 1, e
 Art. 11 Abs. 1, f
 Art. 11 Abs. 2
 Art. 11 Abs. 3
@@ -1102,6 +1108,7 @@ Anhang 1
 152.221.181
 Beschluss
 25.05.2011
+24.01.2018
 09.11.2005
 25.05.2011
 30.06.2004
@@ -1122,6 +1129,7 @@ Beschluss
 
 Inkrafttreten
 01.06.2011
+01.03.2018
 01.01.2006
 01.06.2011
 01.09.2004
@@ -1143,6 +1151,7 @@ Inkrafttreten
 Änderung
 geändert
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -1162,6 +1171,7 @@ Inhalt geändert
 
 BAG-Fundstelle
 11-53
+18-012
 05-136
 11-53
 04-55

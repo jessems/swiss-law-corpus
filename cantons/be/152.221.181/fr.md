@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/126874/fr"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/126877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'instruction publique
 (Ordonnance d'organisation INS, OO INS)
-du 27.11.2002 (état au 01.08.2017)
+du 27.11.2002 (état au 01.03.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, alinéas 2 à 4, 32 et 50, lettre b de la loi du 20 juin 1995
@@ -324,8 +324,7 @@ d * s’occupe des secrétariats du Conseil pour la formation professionnelle, d
 la Commission gymnase – haute école, de la Commission cantonale de
 maturité, de la Commission cantonale de maturité professionnelle et de la
 Commission cantonale d’examen pour les écoles de culture générale;
-e * assure la mise à disposition des applications informatiques spécialisées
-dans son domaine d’activité;
+e* …
 f* …
 2
 Il administre les conventions de prestations et les contrats de prestations
@@ -552,10 +551,10 @@ Abrogée par L du 9. 4. 2003 sur le Centre interrégional de perfectionnement (L
 152.221.181
 
 20. Ordonnance du 6 juillet 1988 concernant l'octroi de subsides de formation
-(Ordonnance sur les bourses)4)
-21. Règlement du 3 novembre 1931 de la «Fondation de Harries» 5)
-22. Ordonnance du 22 août 2001 sur la péréquation financière et la compensation des charges (OPFC)6)
-23. Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo) 7)
+(Ordonnance sur les bourses)3)
+21. Règlement du 3 novembre 1931 de la «Fondation de Harries» 4)
+22. Ordonnance du 22 août 2001 sur la péréquation financière et la compensation des charges (OPFC)5)
+23. Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo) 6)
 Art. 19
 Abrogation d'un acte législatif
 1
@@ -568,15 +567,15 @@ La présente ordonnance entre en vigueur le 1er janvier 2003.
 2
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles8) (publication extraordinaire).
+sur les publications officielles7) (publication extraordinaire).
 
 Berne, le 27 novembre 2002
 
+3)
 4)
 5)
 6)
 7)
-8)
 
 Au nom du Conseil-exécutif,
 la présidente: Zölch
@@ -832,6 +831,7 @@ Décision
 25.05.2011
 10.01.2013
 15.02.2017
+24.01.2018
 
 152.221.181
 Entrée en vigueur
@@ -854,6 +854,7 @@ Entrée en vigueur
 01.06.2011
 01.08.2013
 01.08.2017
+01.03.2018
 
 Elément
 
@@ -880,6 +881,7 @@ Art. 16 al. 2
 Art. 16 al. 3
 Art. 10 al. 1, g
 Art. 10 al. 1, f
+Art. 11 al. 1, e
 
 abrogé
 modifié
@@ -899,6 +901,7 @@ modifié
 modifié
 abrogé
 introduit
+abrogé
 abrogé
 
 11-53
@@ -920,6 +923,7 @@ abrogé
 11-53
 13-9
 17-010
+18-012
 
 152.221.181
 
@@ -1031,8 +1035,8 @@ Entrée en vigueur
 01.01.2004
 01.09.2004
 01.06.2011
-01.06.2011
 31.07.2015
+01.06.2011
 01.01.2009
 01.06.2011
 01.06.2011
@@ -1077,8 +1081,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 abrogé
+modifié
 modifié
 modifié
 abrogé
@@ -1155,6 +1159,7 @@ Décision
 
 Art. 11 al. 1, d
 Art. 11 al. 1, e
+Art. 11 al. 1, e
 Art. 11 al. 1, f
 Art. 11 al. 2
 Art. 11 al. 3
@@ -1175,6 +1180,7 @@ Annexe 1
 
 07.11.2007
 25.05.2011
+24.01.2018
 09.11.2005
 25.05.2011
 30.06.2004
@@ -1196,6 +1202,7 @@ Annexe 1
 Entrée en vigueur
 01.08.2008
 01.06.2011
+01.03.2018
 01.01.2006
 01.06.2011
 01.09.2004
@@ -1221,6 +1228,7 @@ Référence ROB
 modifié
 modifié
 abrogé
+abrogé
 modifié
 abrogé
 modifié
@@ -1240,6 +1248,7 @@ Contenu modifié
 
 08-9
 11-53
+18-012
 05-136
 11-53
 04-55
