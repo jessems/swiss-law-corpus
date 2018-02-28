@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20150201-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 520.11
 
 (Zivilschutzverordnung, ZSV)
-vom 5. Dezember 2003 (Stand am 1. Februar 2015)
+vom 5. Dezember 2003 (Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
@@ -189,7 +189,9 @@ geben Anrecht auf einen Tagessold.15
 5 Beurlaubte gemäss Artikel 10 und über das Wochenende Beurlaubte sind sold-
 
 berechtigt.
+6 Während des Urlaubs Entlassene sind bis und mit dem Tag des Urlaubsantritts
 
+soldberechtigt.
 9
 10
 11
@@ -218,9 +220,6 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 
 Bevölkerungs- und Zivilschutz
 
-6 Während des Urlaubs Entlassene sind bis und mit dem Tag des Urlaubsantritts
-
-soldberechtigt.
 7 Der Anspruch auf Sold verjährt ein Jahr nach Ende der betreffenden Dienstleis-
 
 tung.
@@ -259,13 +258,6 @@ Meldung und Überprüfung der Instandstellungsarbeiten
 1 Die
 
 Kantone melden dem BABS folgende Daten betreffend Instandstellungsarbeiten, die nicht innerhalb von drei Monaten nach Eintritt des Ereignisses abgeschlossen werden können:
-
-16
-17
-18
-
-4
-
 a.
 
 das Ereignis, das die Instandstellungsarbeiten erforderlich macht;
@@ -278,6 +270,15 @@ c.
 
 die Einsatzorte und -daten.
 
+2 Die Daten sind spätestens zwei Monate vor Einsatzbeginn zu melden. In begründe-
+
+ten Ausnahmefällen können sie bis zwei Wochen vor Einsatzbeginn gemeldet werden.
+16
+17
+18
+
+4
+
 Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 (AS 2015 195).
 Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
@@ -289,9 +290,6 @@ Zivilschutzverordnung
 
 520.11
 
-2 Die Daten sind spätestens zwei Monate vor Einsatzbeginn zu melden. In begründe-
-
-ten Ausnahmefällen können sie bis zwei Wochen vor Einsatzbeginn gemeldet werden.
 3 Entsprechen die Instandstellungsarbeiten nicht dem Zweck und den Aufgaben des
 
 Zivilschutzes, so weist das BABS den betreffenden Kanton innert zwei Wochen
@@ -431,14 +429,8 @@ Fachwissen verlangen.
 ten.
 Art. 1326
 
-Datenbekanntgabe
-
-Das BABS27 stellt den für den Zivilschutz zuständigen Stellen der Kantone die
-Rekrutierungsdaten des zentralen Zivilschutz-Informationssystems (ZEZIS) zur
-Verfügung.
-
-2a. Kapitel:28 Ausbildung
-Art. 13a29
+2a. Kapitel:27 Ausbildung
+Art. 13a28
 Art. 13b
 
 Aufhebung von Zivilschutz-Ausbildungszentren
@@ -453,7 +445,7 @@ angemessen berücksichtigt.
 lich zurückzuerstatten.
 
 3. Kapitel: Material
-Art. 1430
+Art. 1429
 
 Material im Zuständigkeitsbereich des Bundes
 (Art. 43 BZG)
@@ -462,16 +454,19 @@ Material im Zuständigkeitsbereich des Bundes
 
 nach Artikel 43 BZG zuständig. Es erlässt die nötigen Weisungen.
 2 Die Kantone regeln die Verteilung des Materials an den Zivilschutz.
+3 Das Material geht in das Eigentum des Empfängers über. Dieser stellt sicher, dass
+
+die Sicherheitsvorschriften eingehalten werden.
+4 Das BABS verwaltet das Material nach Absatz 1, das für Ausbildungszwecke den
+
+Kantonen ausgeliehen wird.
 26
 27
 28
 29
-30
 
-Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-Ausdruck gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Aufgehoben durch Ziff. III der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 641).
 Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5903).
 Aufgehoben durch Ziff. I der V vom 17. Dez. 2014, mit Wirkung seit 1. Febr. 2015
@@ -485,12 +480,6 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 
 Bevölkerungs- und Zivilschutz
 
-3 Das Material geht in das Eigentum des Empfängers über. Dieser stellt sicher, dass
-
-die Sicherheitsvorschriften eingehalten werden.
-4 Das BABS verwaltet das Material nach Absatz 1, das für Ausbildungszwecke den
-
-Kantonen ausgeliehen wird.
 5 Standardisiertes Material umfasst:
 
 a.
@@ -501,7 +490,7 @@ b.
 
 das zusätzlich für den Fall eines bewaffneten Konflikts benötigte Material.
 
-Art. 14a31
+Art. 14a30
 
 Material im Zuständigkeitsbereich der Kantone
 (Art. 43a BZG)
@@ -509,18 +498,18 @@ Material im Zuständigkeitsbereich der Kantone
 Das BABS kann mit einzelnen oder mit allen Kantonen Vereinbarungen treffen über
 das Erbringen von Dienstleistungen betreffend Einsatzmaterial und persönliche
 Ausrüstung der Schutzdienstpflichtigen.
-Art. 15–1632
+Art. 15–1631
 
 4. Kapitel: Schutzbauten
 1. Abschnitt: Schutzräume
 Art. 17
 
 Anzahl der Schutzplätze
-(Art. 46 BZG)33
+(Art. 46 BZG)32
 
 1 Die Anzahl der zu erstellenden Schutzplätze bei Neubauten beträgt:
 
-a.34 für Wohnhäuser ab 38 Zimmern: zwei Schutzplätze pro drei Zimmer;
+a.33 für Wohnhäuser ab 38 Zimmern: zwei Schutzplätze pro drei Zimmer;
 b.
 
 für Spitäler, Alters- und Pflegeheime: ein Schutzplatz pro Patientenbett.
@@ -535,12 +524,21 @@ werden Bruchteile von Schutzplätzen nicht berücksichtigt.
 
 werden ermittelt:
 
+30
 31
 32
 33
-34
 
 8
+
+a.
+
+vorhandene, den Mindestanforderungen entsprechende Schutzplätze;
+
+b.
+
+die Anzahl der Schutzplätze, für welche Ersatzbeiträge geleistet worden
+sind.
 
 Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5903).
@@ -555,24 +553,15 @@ Zivilschutzverordnung
 
 520.11
 
-a.
-
-vorhandene, den Mindestanforderungen entsprechende Schutzplätze;
-
-b.
-
-die Anzahl der Schutzplätze, für welche Ersatzbeiträge geleistet worden
-sind.
-
 5 Übersteigen
 
 die anerkannten Mehrkosten des vorgeschriebenen Schutzraums
-5 Prozent der Gebäudekosten, so ist die Zahl der Schutzplätze entsprechend herabzusetzen. Fällt damit deren Zahl unter 25, so hat der Eigentümer oder die Eigentümerin einen Ersatzbeitrag nach Artikel 46 Absatz 1 BZG zu entrichten.35
+5 Prozent der Gebäudekosten, so ist die Zahl der Schutzplätze entsprechend herabzusetzen. Fällt damit deren Zahl unter 25, so hat der Eigentümer oder die Eigentümerin einen Ersatzbeitrag nach Artikel 46 Absatz 1 BZG zu entrichten.34
 
 6 Die Kantone können anordnen, dass in Gemeinden oder Beurteilungsgebieten mit
 
 weniger als 1000 Einwohnern und Einwohnerinnen auch bei Wohnhäusern mit
-weniger als 38 Zimmern Schutzräume erstellt werden müssen.36
+weniger als 38 Zimmern Schutzräume erstellt werden müssen.35
 Art. 18
 
 Ausnahmen
@@ -581,7 +570,7 @@ Ausnahmen
 
 Kantone können festlegen, dass in besonderen Fällen keine Schutzräume
 erstellt werden. Dies gilt insbesondere für Gebäude in besonders stark gefährdeten
-Gebieten, die beispielsweise dicht überbaut oder stark brandgefährdet sind.37
+Gebieten, die beispielsweise dicht überbaut oder stark brandgefährdet sind.36
 
 2 Die Kantone können anordnen, dass in abgelegenen Gebäuden, in denen sich nur
 
@@ -601,7 +590,7 @@ ersten betroffenen Bauvorhabens erstellt werden.
 3 Für jedes einzelne Gebäude ist vor dessen Baubeginn eine Sicherheitsleistung im
 
 Umfang des Ersatzbeitrags zu entrichten.
-Art. 2038
+Art. 2037
 
 Steuerung des Schutzraumbaus und Zuweisung der Bevölkerung
 (Art. 47 Abs. 1 BZG)
@@ -611,10 +600,16 @@ Steuerung des Schutzraumbaus und Zuweisung der Bevölkerung
 Kantone sorgen dafür, dass jedem Einwohner und jeder Einwohnerin ein
 Schutzplatz in der Nähe des Wohnsitzes zur Verfügung steht.
 
+2 Zur Steuerung des Schutzraumbaus und für die Zuweisung der ständigen Wohnbe-
+
+völkerung legen sie nach den Vorgaben des BABS jeweils ein oder mehrere Beurteilungsgebiete fest.
+3 Der Schutzplatzbedarf innerhalb einer Gemeinde oder eines Beurteilungsgebiets
+
+gilt als gedeckt, wenn für die gesamte ständige Wohnbevölkerung Schutzplätze in
+34
 35
 36
 37
-38
 
 Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5903).
@@ -631,21 +626,15 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 
 Bevölkerungs- und Zivilschutz
 
-2 Zur Steuerung des Schutzraumbaus und für die Zuweisung der ständigen Wohnbe-
-
-völkerung legen sie nach den Vorgaben des BABS jeweils ein oder mehrere Beurteilungsgebiete fest.
-3 Der Schutzplatzbedarf innerhalb einer Gemeinde oder eines Beurteilungsgebiets
-
-gilt als gedeckt, wenn für die gesamte ständige Wohnbevölkerung Schutzplätze in
 Schutzräumen vorhanden sind, die den Mindestanforderungen nach Artikel 37
 entsprechen. Die Schutzplätze nach Artikel 17 Absatz 1 Buchstabe b werden nicht
 angerechnet.
-Art. 2139
+Art. 2138
 
 Ersatzbeiträge
 (Art. 46 BZG)
 
-1 Die Ersatzbeiträge sind spätestens drei Monate nach Baubeginn zu entrichten.40
+1 Die Ersatzbeiträge sind spätestens drei Monate nach Baubeginn zu entrichten.39
 2 Sie betragen 400 bis maximal 800 Franken pro nicht erstellten Schutzplatz. Die
 
 Kantone bestimmen die Höhe der Ersatzbeiträge innerhalb dieser Bandbreite. Die
@@ -672,7 +661,7 @@ die Erneuerung von privaten Schutzräumen, sofern die Eigentümer und Eigentüme
 c.
 
 weitere Massnahmen des Zivilschutzes, insbesondere für periodische
-Schutzraumkontrollen oder die Beschaffung von Zivilschutzmaterial.41
+Schutzraumkontrollen oder die Beschaffung von Zivilschutzmaterial.40
 
 2 Die Kantone führen über die verfügten und verwendeten Ersatzbeiträge eine Kon-
 
@@ -685,9 +674,15 @@ Verjährung der Erhebung von Ersatzbeiträgen
 1 Das Recht zur Erhebung von Ersatzbeiträgen verjährt nach Ablauf von zehn Jahren
 
 seit Baubeginn.
+2 Die Verjährung beginnt nicht und steht still während der Dauer eines Einsprache-
+
+oder Beschwerdeverfahrens und solange keiner der Zahlungspflichtigen im Inland
+Wohnsitz hat.
+3 Die Verjährung wird unterbrochen durch:
+
+38
 39
 40
-41
 
 10
 
@@ -701,12 +696,6 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 Zivilschutzverordnung
 
 520.11
-
-2 Die Verjährung beginnt nicht und steht still während der Dauer eines Einsprache-
-
-oder Beschwerdeverfahrens und solange keiner der Zahlungspflichtigen im Inland
-Wohnsitz hat.
-3 Die Verjährung wird unterbrochen durch:
 
 a.
 
@@ -732,7 +721,7 @@ Verfügung rechtskräftig geworden ist.
 3 Ersatzbeitragsforderungen sind in jedem Fall 15 Jahre, nachdem deren Verfügung
 
 rechtskräftig geworden ist, verjährt.
-Art. 2542
+Art. 2541
 
 Genehmigung von Schutzraumprojekten
 
@@ -755,7 +744,7 @@ c.
 
 ein Notfallkonzept vorliegt.
 
-Art. 25a43
+Art. 25a42
 
 Übernahme der Mehrkosten bei Projekten
 für Kulturgüterschutzräume für die kantonalen Archive und
@@ -765,9 +754,16 @@ die Sammlungen von nationaler Bedeutung
 1 Die Kantone reichen gleichzeitig mit dem Genehmigungsgesuch ein Gesuch um
 
 Übernahme der Mehrkosten ein.
+2 Zur Ermittlung der anerkannten Mehrkosten sind von den Gesamtkosten des Kul-
 
+turgüterschutzraumes die Kosten für die Erstellung eines Kellers gleicher Fläche und
+Raumhöhe abzuziehen.
+3 Das BABS kann die Mehrkosten pauschalisieren.
+4 Es übernimmt die Mehrkosten nur teilweise oder lehnt deren Übernahme ganz ab,
+
+wenn:
+41
 42
-43
 
 Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 (AS 2015 195).
@@ -780,14 +776,6 @@ Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 
 Bevölkerungs- und Zivilschutz
 
-2 Zur Ermittlung der anerkannten Mehrkosten sind von den Gesamtkosten des Kul-
-
-turgüterschutzraumes die Kosten für die Erstellung eines Kellers gleicher Fläche und
-Raumhöhe abzuziehen.
-3 Das BABS kann die Mehrkosten pauschalisieren.
-4 Es übernimmt die Mehrkosten nur teilweise oder lehnt deren Übernahme ganz ab,
-
-wenn:
 a.
 
 die Übernahme gestützt auf einen anderen Erlass beantragt oder bereits genehmigt wurde; oder
@@ -804,7 +792,7 @@ Gesuch um Übernahme der Mehrkosten bewilligt wurde, begonnen wird.
 
 Jahre verlängert werden. In diesem Fall sind die zum Zeitpunkt der Verlängerung
 gültigen Vorgaben massgebend.
-Art. 2644
+Art. 2643
 
 Ausrüstung der Schutzräume
 (Art. 46 BZG)
@@ -818,7 +806,7 @@ haben ihre Schutzräume nach den Vorgaben des BABS auszurüsten.
 3 Das für einen längeren Schutzraumaufenthalt erforderliche Material ist im Ge-
 
 bäude oder auf dem Areal, in dem sich der Schutzraum befindet, zu lagern.
-Art. 2745
+Art. 2744
 
 Schlusskontrollen bei neuen und erneuerten Schutzräumen und
 Kulturgüterschutzräumen
@@ -827,7 +815,15 @@ Kulturgüterschutzräumen
 2 Das BABS regelt die Schlusskontrollen für die neuen und erneuerten Kulturgüter-
 
 schutzräume für die kantonalen Archive und die Sammlungen von nationaler Bedeutung.
+Art. 2845
 
+Periodische Kontrollen der bestehenden Schutzräume
+
+Die Kantone sorgen nach Vorgaben des BABS für die periodische Kontrolle der
+Betriebsbereitschaft und des Unterhalts der den Mindestanforderungen entsprechenden bestehenden Schutzräume und der bestehenden Kulturgüterschutzräume für die
+kantonalen Archive und die Sammlungen von nationaler Bedeutung.
+
+43
 44
 45
 
@@ -837,19 +833,14 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5903).
 Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 (AS 2015 195).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
 
 Zivilschutzverordnung
 
-Art. 2846
+Art. 29
 
 520.11
-
-Periodische Kontrollen der bestehenden Schutzräume
-
-Die Kantone sorgen nach Vorgaben des BABS für die periodische Kontrolle der
-Betriebsbereitschaft und des Unterhalts der den Mindestanforderungen entsprechenden bestehenden Schutzräume und der bestehenden Kulturgüterschutzräume für die
-kantonalen Archive und die Sammlungen von nationaler Bedeutung.
-Art. 29
 
 Aufhebung
 (Art. 49 BZG)
@@ -875,7 +866,7 @@ ein Schutzplatzüberangebot besteht; oder
 
 d.
 
-die Erneuerung unverhältnismässig hohe Kosten verursachen würde.47
+die Erneuerung unverhältnismässig hohe Kosten verursachen würde.46
 
 3 Werden
 
@@ -884,32 +875,15 @@ entsprechen, so sind die für deren Bau empfangenen Bundesbeiträge zurückzuers
 
 4 Das BABS entscheidet über die Aufhebung von Kulturgüterschutzräumen für die
 
-kantonalen Archive und die Sammlungen von nationaler Bedeutung.48
+kantonalen Archive und die Sammlungen von nationaler Bedeutung.47
 5 Wird ein Schutzraum ohne Bewilligung aufgehoben, so setzt der Kanton dem
 
 Eigentümer eine angemessene Frist zur Wiederherstellung. Wird die Frist nicht
 genutzt, so ordnet der Kanton auf Kosten des Eigentümers die Wiederherstellung
 des Schutzraumes an.
 
-46
-47
-48
-
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-
-13
-
-520.11
-
-Bevölkerungs- und Zivilschutz
-
 2. Abschnitt: Schutzanlagen
-Art. 3049
+Art. 3048
 
 Bedarfsplanung sowie Art, Grösse und Verwendung
 der Schutzanlagen
@@ -917,7 +891,7 @@ der Schutzanlagen
 
 Das BABS legt die Rahmenbedingungen für die kantonale Bedarfsplanung fest und
 erlässt die nötigen Weisungen bezüglich Art, Grösse und Verwendung der Schutzanlagen.
-Art. 3150
+Art. 3149
 
 Geschützte Spitäler und geschützte Sanitätsstellen
 (Art. 53 BZG)
@@ -925,8 +899,28 @@ Geschützte Spitäler und geschützte Sanitätsstellen
 1 Die Kantone stellen für mindestens 0,6 Prozent der ständigen Wohnbevölkerung
 
 Patientenplätze und Behandlungsmöglichkeiten in geschützten Spitälern und in
+46
+47
+48
+49
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+13
+
+520.11
+
+Bevölkerungs- und Zivilschutz
+
 geschützten Sanitätsstellen bereit. Fällt der Deckungsgrad der Patientenplätze unter
-0,6 Prozent, so gilt eine Frist von zehn Jahren für die Wiederherstellung eines Deckungsgrades von 0,6 Prozent.51
+0,6 Prozent, so gilt eine Frist von zehn Jahren für die Wiederherstellung eines Deckungsgrades von 0,6 Prozent.50
 2 Der Bund kann auf Antrag der Kantone finanzielle Leistungen für geschützte
 
 Spitäler und geschützte Sanitätsstellen bis zu einem Versorgungsgrad von höchstens
@@ -941,35 +935,14 @@ Sanitätsstelle aufgehoben und fällt dadurch der Deckungsgrad der Patientenplä
 unter 0,6 Prozent, so ist im Gesuch um Aufhebung der Realersatz aufzuzeigen. Der
 Realersatz hat im Zusammenhang mit der Planung des kantonalen koordinierten
 Sanitätsdienstes zu erfolgen. Er muss spätestens zehn Jahre nach der Aufhebung
-geleistet sein.52
+geleistet sein.51
 Art. 32
 
 Kombinierte Schutzanlagen für Kantonsregierungen
 
 Für die kombinierten Schutzanlagen für Kantonsregierungen gelten die gleichen
 technischen und finanziellen Bestimmungen wie für die übrigen Schutzanlagen.
-
-49
-50
-51
-52
-
-14
-
-Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-
-Zivilschutzverordnung
-
-Art. 3353
-
-520.11
+Art. 3352
 
 Genehmigung von Schutzanlagenprojekten
 
@@ -982,7 +955,7 @@ Umnutzungen oder Aufhebungen von Schutzanlagen.
 3 Es legt fest, welche technischen Schutzbausysteme bei Aufhebungen zwingend
 
 rückzubauen sind.
-Art. 33a54
+Art. 33a53
 
 Übernahme der Mehrkosten bei Schutzanlagenprojekten
 
@@ -993,6 +966,26 @@ Art. 33a54
 3 Es übernimmt die Mehrkosten nur teilweise oder lehnt deren Übernahme ganz ab,
 
 wenn:
+50
+51
+52
+53
+
+14
+
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+
+Zivilschutzverordnung
+
+520.11
+
 a.
 
 die Übernahme gestützt auf einen anderen Erlass beantragt oder bereits genehmigt wurde; oder
@@ -1027,21 +1020,6 @@ der bestehenden Schutzanlagen.
 2 Sie unterhalten ihre kombinierte Schutzanlage für die Kantonsregierung und sor-
 
 gen für deren Betriebsbereitschaft. Das BABS führt periodisch Kontrollen durch.
-
-53
-54
-
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-
-15
-
-520.11
-
-Bevölkerungs- und Zivilschutz
-
 Art. 36
 
 Pauschalbeitrag
@@ -1071,9 +1049,20 @@ c.
 Bedingungen und Auflagen nicht eingehalten werden; die Nichteinhaltung
 muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-4 und 5 …55
+4 und 5 …54
 
-Art. 36a56
+54
+
+Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+
+15
+
+520.11
+
+Bevölkerungs- und Zivilschutz
+
+Art. 36a55
 
 Technische Schutzbausysteme
 (Art. 71 Abs. 2 BZG)
@@ -1103,7 +1092,7 @@ umfassen.
 3. Abschnitt: Gemeinsame Bestimmungen
 Art. 37
 
-Mindestanforderungen an Schutzbauten57
+Mindestanforderungen an Schutzbauten56
 (Art. 56 BZG)
 
 1 Neue Schutzbauten müssen einen Basis-Schutz gegen die Wirkungen moderner
@@ -1111,24 +1100,8 @@ Mindestanforderungen an Schutzbauten57
 Waffen gewährleisten, insbesondere gegen:
 a.
 
-55
-
-56
-57
-
-16
-
 alle Wirkungen nuklearer Waffen in einem Abstand vom Explosionszentrum, in dem der Luftstoss auf ungefähr 100 Kilopascal (kPa) abgenommen
 hat;
-Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-
-Zivilschutzverordnung
 
 b.
 
@@ -1138,29 +1111,48 @@ c.
 
 das Eindringen von chemischen und biologischen Kampfstoffen.
 
-520.11
-
 2 Bei der Erneuerung von Schutzbauten können die Anforderungen nach Absatz 1
 
 Buchstabe a herabgesetzt werden.
 3 Das BABS legt die Mindestanforderungen für die Ausrüstung und Beschaffenheit
 
-der Schutzbauten in den technischen Weisungen fest.58
+der Schutzbauten in den technischen Weisungen fest.57
 Art. 38
 
 Unterhalt
-(Art. 48a BZG)59
+(Art. 48a BZG)58
 
 Die Eigentümer und Eigentümerinnen unterhalten die Schutzbauten nach Vorgaben
 des BABS.
+
+55
+56
+57
+58
+
+16
+
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 195).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Zivilschutzverordnung
+
 Art. 39
+
+520.11
 
 Zivilschutzfremde Nutzung
 
 Schutzbauten dürfen nur so weit zivilschutzfremd genutzt werden, als sie spätestens
 unmittelbar nach einem Entscheid zur Verstärkung des Bevölkerungsschutzes im
 Hinblick auf einen bewaffneten Konflikt betriebsbereit gemacht werden können.
-Art. 39a60
+Art. 39a59
 
 Aufhebung von öffentlichen Schutzräumen oder Schutzanlagen
 (Art. 49 und 55 BZG)
@@ -1180,57 +1172,11 @@ Kostenverteilung
 Absatz 2 BZG.
 2 Die Kantone regeln die Kostenverteilung zwischen ihnen und den Gemeinden.
 
-58
-59
-60
+6. Kapitel:60 Informationssysteme und Datenschutz61
+1. Abschnitt: …
+Art. 40a–40e62
 
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 195).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-
-17
-
-520.11
-
-Bevölkerungs- und Zivilschutz
-
-6. Kapitel:61 Informationssysteme und Datenschutz62
-1. Abschnitt: Zentrales Zivilschutz-Informationssystem
-(Art. 72 Abs. 1 BZG)63
-
-Art. 40a
-
-Verantwortliches Organ
-
-Das BABS betreibt das zentrale Zivilschutz-Informationssystem (ZEZIS).
-Art. 40b64
-
-Im ZEZIS erfasste Daten
-
-In Anhang 1 ist aufgeführt, welche Daten im ZEZIS erfasst werden.
-Art. 40c
-
-Datenbeschaffung
-
-Das BABS beschafft die Daten für das ZEZIS beim Kommando Rekrutierung sowie
-bei den Schutzdienstpflichtigen.
-Art. 40d
-
-Datenbekanntgabe
-
-Das BABS übermittelt die Daten des ZEZIS den für den Zivilschutz zuständigen
-Stellen der Kantone. Die Daten können auch durch Abrufverfahren zugänglich
-gemacht werden.
-Art. 40e
-
-Datenaufbewahrung
-
-Die Personendaten des ZEZIS werden nach der Entlassung aus der Schutzdienstpflicht während zehn Jahren aufbewahrt.
-
-2. Abschnitt:65 Veranstaltungsadministratorsystem
+2. Abschnitt:63 Veranstaltungsadministratorsystem
 (Art. 72 Abs. 1bis BZG)
 
 Art. 40f
@@ -1239,30 +1185,30 @@ Verantwortliches Organ
 
 Das BABS betreibt das Veranstaltungsadministratorsystem.
 
+59
+60
 61
 62
 63
-64
-65
 
-18
-
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
 Eingefügt durch Anhang 36 Ziff. 7 der V vom 16. Dez. 2009 über die militärischen
 Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6667).
 Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5903).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
+Aufgehoben durch Ziff. III der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 641).
 Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5903).
 
-Zivilschutzverordnung
-
-Art. 40g
+17
 
 520.11
+
+Bevölkerungs- und Zivilschutz
+
+Art. 40g
 
 Im Veranstaltungsadministratorsystem erfasste Daten
 
@@ -1281,7 +1227,7 @@ Datenaufbewahrung
 Die Personendaten des Veranstaltungsadministratorsystems werden nach dem Ende
 eines Kurses während zehn Jahren aufbewahrt.
 
-3. Abschnitt:66
+3. Abschnitt:64
 Computerunterstützte Objekt-Bewertung Schutz kritischer
 Infrastrukturen
 Art. 40j
@@ -1295,7 +1241,9 @@ Im COBE SKI erfasste Daten:
 
 Folgende Daten werden im COBE SKI erfasst:
 
-66
+64
+
+18
 
 a.
 
@@ -1326,12 +1274,11 @@ Name, Vornamen, Geschäftsadresse, Geschäfts-E-Mail, Geschäftstelefonnummer de
 Eingefügt durch Ziff. I der V vom 30. Nov. 2011 (AS 2011 5903). Fassung gemäss Ziff. I
 der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 195).
 
-19
+Zivilschutzverordnung
 
-520.11
 Art. 40l
 
-Bevölkerungs- und Zivilschutz
+520.11
 
 Datenbeschaffung
 
@@ -1357,21 +1304,19 @@ Ausübung dieser Funktion.
 wie das betreffende Objekt als kritische Infrastruktur bezeichnet wird, längstens
 jedoch bis vier Jahre nach Aufhebung der Bezeichnung als kritische Infrastruktur.
 
-4. Abschnitt: Bekanntgabe von Ausbildungsbeurteilungen67
-Art. 40o68
+4. Abschnitt: Bekanntgabe von Ausbildungsbeurteilungen65
+Art. 40o66
 
 Beurteilung
 
 Die an Ausbildungen des Bundes teilnehmenden Personen werden am Ende einer
 Ausbildung von mindestens fünf Tagen auf ihre Eignung als Kadermitglied, Spezialist oder Spezialistin beurteilt.
-Art. 40p69
+Art. 40p67
 Das BABS stellt den für die Ausbildung zuständigen Stellen der Kantone die Beurteilung nach Artikel 40o zur Verfügung.
 
+65
+66
 67
-68
-69
-
-20
 
 Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 (AS 2015 195).
@@ -1379,18 +1324,20 @@ Ursprünglich: Art. 40j
 Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 (AS 2015 195).
 
-Zivilschutzverordnung
+19
 
 520.11
 
-6a. Kapitel:70 Strafbestimmung
+Bevölkerungs- und Zivilschutz
+
+6a. Kapitel:68 Strafbestimmung
 (Art. 69 BZG)
 
 Art. 40q
 Widerhandlungen gegen die Artikel 7 und 8 dieser Verordnung sind strafbar nach
 Artikel 69 BZG.
 
-7. Kapitel:71 Schlussbestimmungen
+7. Kapitel:69 Schlussbestimmungen
 Art. 41
 
 Vollzug, Erlass von Vorschriften, Kontrollen
@@ -1412,38 +1359,40 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
+68
+69
 70
 71
 72
 73
 74
 75
-76
-77
+
+20
 
 a.
 
-die Zivilschutzverordnung vom 19. Oktober 199472;
+die Zivilschutzverordnung vom 19. Oktober 199470;
 
 b.
 
-die Verordnung vom 29. November 199673 über die Personalreserve im Zivilschutz;
+die Verordnung vom 29. November 199671 über die Personalreserve im Zivilschutz;
 
 c.
 
-die Verordnung vom 19. Oktober 199474 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
+die Verordnung vom 19. Oktober 199472 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
 
 d.
 
-die Schutzbautenverordnung vom 27. November 197875;
+die Schutzbautenverordnung vom 27. November 197873;
 
 e.
 
-die Verordnung vom 19. Oktober 199476 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
+die Verordnung vom 19. Oktober 199474 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
 
 f.
 
-die Verordnung vom 19. Oktober 199477 über die Funktionsstufen und Soldansätze im Zivilschutz;
+die Verordnung vom 19. Oktober 199475 über die Funktionsstufen und Soldansätze im Zivilschutz;
 
 Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 (AS 2015 195).
@@ -1456,25 +1405,23 @@ Ursprünglich: Kap. 6
 [AS 1994 2676]
 [AS 1994 2683, 1998 2624, 1999 1235]
 
-21
+Zivilschutzverordnung
 
 520.11
 
-Bevölkerungs- und Zivilschutz
-
 g.
 
-die Verordnung vom 19. Oktober 199478 über das Kontrollwesen im Zivilschutz;
+die Verordnung vom 19. Oktober 199476 über das Kontrollwesen im Zivilschutz;
 
 h.
 
-die Verordnung vom 19. Oktober 199479 über die Befreiung von der Schutzdienstleistung;
+die Verordnung vom 19. Oktober 199477 über die Befreiung von der Schutzdienstleistung;
 
 i.
 
-die Verordnung vom 19. Oktober 199480 über die Materialliste des Zivilschutzes.
+die Verordnung vom 19. Oktober 199478 über die Materialliste des Zivilschutzes.
 
-Art. 42a81
+Art. 42a79
 
 Übergangsbestimmung zur Änderung vom 17. Dezember 2014
 
@@ -1486,12 +1433,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
+76
+77
 78
 79
-80
-81
-
-22
 
 [AS 1994 2688, 1998 2678]
 [AS 1994 2741, 1995 787, 1998 220]
@@ -1499,98 +1444,27 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
 (AS 2015 195).
 
-Zivilschutzverordnung
+21
 
 520.11
-Anhang 182
-(Art. 40b)
-
-Im ZEZIS enthaltene Daten
-Das ZEZIS enthält folgende Daten:
-Personalien
-1.
-
-AHV-Versichertennummer (neu)
-
-2.
-
-AHV-Nummer (alt)
-
-3.
-
-Name
-
-4.
-
-Vornamen
-
-5.
-
-Geburtsdatum
-
-6.
-
-Geschlecht
-
-7.
-
-Staatsangehörigkeit
-
-8.
-
-Beruf
-
-9.
-
-Wohnadresse
-
-10. Wohnort
-11. Heimatort
-12. Kanton
-13. Muttersprache
-14. Linkshänder/in
-Rekrutierungsdaten
-15. Rekrutierungsdatum
-16. Tauglichkeit
-Einteilung, Grad, Funktion, Ausbildung und Dienstleistungen
-17. Zivilschutzorganisation / Kanton
-18. Truppengattung
-19. Funktion
-20. Kaderempfehlung
-21. Schule
-22. Einrückungsdatum Kurs
-23. Entlassungsdatum Kurs
-82
-
-Eingefügt durch Anhang 36 Ziff. 7 der V vom 16. Dez. 2009 über die militärischen
-Informationssysteme (AS 2009 6667). Fassung gemäss Ziff. II Abs. 1 der V vom
-30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5903).
-
-23
-
-520.11
-24. Einrückungsort
-25. Punktzahl Sport
-26. Sportauszeichnung
-Medizinische Daten
-27. Hebereduktion
-28. Marschreduktion
-29. Tragereduktion
-30. Brillenträger/in
-31. Kontaktlinsenträger/in
-32. Farbsehen
-33. Nachtsehen
-34. Stereosehen
-
-24
 
 Bevölkerungs- und Zivilschutz
 
+Anhang 180
+
+80
+
+22
+
+Ursprünglich Anhang. Eingefügt durch Anhang 36 Ziff. 7 der V vom 16. Dez. 2009 über
+die militärischen Informationssysteme (AS 2009 6667). Aufgehoben durch Ziff. III der V
+vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
+
 520.11
 
 Zivilschutzverordnung
 
-Anhang 283
+Anhang 281
 (Art. 40g)
 
 Im Veranstaltungsadministratorsystem enthaltene Daten
@@ -1648,12 +1522,12 @@ Kursrelevante Daten
 21. Korrespondenzadresse
 22. Rechnungsadresse
 23. Unterkunftskategorie
-83
+81
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5903).
 
-25
+23
 
 520.11
 
@@ -1672,4 +1546,4 @@ Evaluationen
 33. Veranstaltungsbeurteilung
 34. Kundenzufriedenheit
 
-26
+24
