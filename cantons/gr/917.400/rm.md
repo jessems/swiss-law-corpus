@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "917.400"
 title: "Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein"
 lang: "rm"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/40198/rm"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/40205/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7793"
 format: "pdf"
 ---
@@ -12,38 +12,39 @@ format: "pdf"
 917.400
 
 Disposiziuns executivas tar l'ordinaziun davart la
-viticultura e l'import da vin (ordinaziun davart il vin)
-dals 01-07-2002 (versiun dals 01-08-2011)
+viticultura e l'import da vin (ordinaziun chantunala davart
+il vin)
+dals 27-02-2018 (versiun dals 01-03-2018)
 
 sa basond sin l'art. 36 da la lescha chantunala d'agricultura 1) e sin l'art. 23 da
 l'ordinaziun chantunala d'agricultura 2)
-relaschada da la regenza il 1. da fanadur 2002
+relaschada da la regenza ils 27 da favrer 2018
 
 1. Disposiziuns generalas
-Art. 1 *
-Champ d'applicaziun
+Art. 1
+Object
 1
 Questas disposiziuns executivas reglan l'execuziun da l'ordinaziun federala davart
 il vin3) en il chantun Grischun.
-Art. 2 *
+Art. 2
+Regiuns da viticultura
+1
+Il chantun Grischun vegn repartì en las suandantas regiuns da viticultura:
+a)
+Val dal Rain da Cuira cun las vischnancas da Fläsch, Maiavilla, Jenins,
+Malans, Landquart, Zizers, Trimmis, Cuira, Favugn, Domat e Panaduz;
+b)
+Mesolcina cun las vischnancas da Lostallo, Cama, Castaneda, Grono,
+Roveredo e San Vittore;
+c)
+Puschlav cun la vischnanca da Brusio.
+Art. 3
 Autoritads cumpetentas
 1
-L'execuziun è chaussa dal departament d'economia publica e fatgs socials
-(departament), uschenavant ch'ella na vegn betg assegnada al post spezialisà per
-viticultura (post spezialisà) u a l'uffizi per la segirezza da victualias e per la sanadad
-d'animals.
-Art. 3
-Organisaziun da la branscha
-1
-Sa basond sin la legislaziun federala e chantunala vegnan surdadas spezialmain las
-suandantas incumbensas a l'organisaziun da la branscha (uniun grischuna da
-viticultura):
-a)
-fixar las quantitads maximalas admissiblas;
-b)
-sustegnair l'execuziun da mesiras;
-c) * …
-d) * …
+L'execuziun è chaussa dal Plantahof (post spezialisà per viticultura), uschenavant
+ch'ella na vegn betg assegnada a l'uffizi per la segirezza da victualias e per la
+sanadad d'animals u ad auters posts.
+
 1)
 2)
 3)
@@ -57,1113 +58,623 @@ CS 916.140
 1
 
 917.400
-Art. 3a *
-Regiuns da viticultura
+Art. 4
+Federaziun da branscha
 1
-Il chantun Grischun vegn repartì en las suandantas regiuns da viticultura:
-a)
-Val dal Rain grischuna cun las vischnancas da Fläsch, da Maiavilla, da Jenins,
-da Malans, dad Igis, da Zizers, da Trimmis, da Cuira, da Favugn, da Domat e
-da Panaduz;
-b)
-Mesauc cun las vischnancas da Lostallo, da Cama, da Verdabbio, da Leggia,
-da Castaneda, da Grono, da Roveredo e da San Vittore;
-c)
-Puschlav cun la vischnanca da Brusio.
+La federaziun da branscha graubündenWEIN (federaziun da branscha) sustegna las
+autoritads cumpetentas ad exequir mesiras, per exempel cun surpigliar incumbensas
+da controlla. Ella po ultra da quai ordinar stimaziuns dal retgav e cundiziuns per la
+vendemia u proponer sancziuns cunter producentas e producents sco er cunter
+elavuraturas ed elavuraturs.
+2
+Per la Val dal Rain da Cuira e per il Puschlav fixescha la federaziun da branscha ils
+retgavs maximals per unitad da surfatscha e per spezia per vins cun denominaziun
+d'origin controllada. Ella procura ch'il conclus vegnia mintgamai publitgà en il fegl
+uffizial chantunal il pli tard ils 30 d'avrigl.
 
 2. Plantaziuns da vits
 2.1. NOVAS PLANTAZIUNS
-Art. 4
+Art. 5
 Obligaziun da dumandar ina permissiun
 1
-Novas plantaziuns tenor l'artitgel 2 alineas 1 e 2 da l'ordinaziun davart il vin
-basegnan ina permissiun.
-Art. 5
-Dumondas
-1
-Dumondas per novas plantaziuns ston vegnir inoltradas al post spezialisà almain 1
-onn avant la plantaziun, e quai sin il formular uffizial agiuntond in plan da cataster.
+Novas plantaziuns basegnan ina permissiun dal post spezialisà per viticultura. La
+permissiun vegn concedida sin fundament da l'adattaziun dal lieu per la viticultura e
+po vegnir munida cundiziuns e pretensiuns.
 2
-…*
+La petenta u il petent surpiglia ils custs per eventualas expertisas ch'èn necessarias
+per examinar las premissas per la permissiun.
+3
+Dumondas per la permissiun da novas plantaziuns ston vegnir inoltradas al post
+spezialisà per viticultura almain 1 onn avant la plantaziun sin il formular uffizial
+agiuntond in plan dal register funsil.
 Art. 6
-Cumissiuns da cataster *
+Cumissiuns da cataster
 1
-Suenter avair tadlà las organisaziuns professiunalas per las regiuns da viticultura
-nominescha il departament las cumissiuns da cataster. *
+Las cumissiuns da cataster examineschan la qualificaziun dals lieus per la
+viticultura e suttamettan ina proposta motivada al post spezialisà per viticultura.
 2
 Las cumissiuns sa cumponan da maximalmain tschintg viticulturas e viticulturs da
-la regiun. Il post spezialisà ed ina represchentanta u in represchentant da l'uffizi per
-la natira e l'ambient fan part da las cumissiuns en funcziun consultativa. *
+la regiun. Il post spezialisà per viticultura ed ina represchentanta u in represchentant
+da l'uffizi per la natira e l'ambient fan part da las cumissiuns cun funcziun
+consultativa.
 3
-Las cumissiuns giuditgeschan la qualificaziun dals lieus per la viticultura tenor
-l'artitgel 2 alinea 2 da l'ordinaziun davart il vin.
-4
-Ellas suttamettan ina proposta motivada al post spezialisà.
+Suenter avair tadlà las organisaziuns professiunalas nominescha il departament las
+cumissiuns da cataster per las regiuns da viticultura.
 Art. 7
-Permissiun
+Qualificaziun dal lieu
 1
-Il post spezialisà decida davart la concessiun da la permissiun.
-2
-La permissiun po vegnir cumbinada cun pretensiuns.
-
+En la Val dal Rain da Cuira ston vegnir resguardads cunzunt ils suandants criteris e
+las suandantas limitas:
+a)
+autezza sur mar: maximalmain 600 m;
+b)
+autezza sur il fund da la val: almain 10 m;
 2
 
 917.400
+c)
+d)
+e)
+f)
+
+pendenza da la surfatscha avant l'eventuala plantaziun: almain 6 pertschient;
+direcziun da la spunda: tranter 90 e 270 grads;
+radiaziun dal sulegl media l'avust ed il settember: almain 174 watts/m²;
+clima local: nagina sumbriva tras saivs vivas u chaglioms, pitschna ristga da
+schelira, nagina limitaziun gronda da la radiaziun dal sulegl tras l'orizont
+e.u.v.;
+g)
+cundiziun dal terren e bilantscha d'aua: nagina aua sin la spunda e nagina aua
+stagnada.
+2
+La valur minimala per la radiaziun dal sulegl po vegnir sutpassada, sche:
+a)
+il clima local è zunt favuraivel; e
+b)
+la surfatscha che sto vegnir giuditgada cunfinescha cun ina surfatscha ch'è
+situada en il cataster da viticultura.
+
+2.2. CATASTER DA VITICULTURA
 Art. 8
-Plantaziuns per l'agen consum
+Cuntegn
+1
+En il cataster da viticultura vegnan registradas – ultra da las datas che ston vegnir
+registradas tenor l'ordinaziun federala davart il vin – supplementarmain las
+suandantas indicaziuns:
+a)
+situaziun da la vigna;
+b)
+onn da la plantaziun.
+Art. 9
+Obligaziun da controlla e d'annunzia
+1
+Il post spezialisà per viticultura trametta annualmain in extract dal cataster a
+mintga persuna che cultivescha vits.
+2
+Mintga persuna che cultivescha vits è obligada da controllar l'extract e d'annunziar
+runcadas, renovaziuns e novas plantaziuns mintgamai fin il pli tard ils 31 da matg al
+post spezialisà per viticultura.
+3
+Sche l'annunzia na vegn betg fatga a temp, vegn incassada ina taxa da chanzlia da
+100 francs.
+Art. 10
+Surfatscha imputabla
+1
+Per regla vala la surfatscha dal bain immobigliar sco surfatscha da vignas
+imputabla. Sche la surfatscha ch'è necessaria per la cultivaziun (areal per far la
+vieuta, plazza cuminaivla) importa dapli che 10 pertschient da la vigna
+effectivamain emplantada, na vegn la part che surpassa ils 10 pertschient betg messa
+a quint.
+2
+Sche mo ina part d'ina parcella è emplantada cun vits, vegnan las surfatschas che
+servan exclusivamain u per gronda part a la cultivaziun da la vigna, messas a quint a
+la surfatscha da vignas. La summa da questas surfatschas na dastga betg surpassar
+10 pertschient da la surfatscha emplantada.
+3
+
+917.400
+3
+
+A la cultivaziun da las vignas na servan betg exclusivamain u per gronda part
+edifizis, vias ed access cun ina cuvrida dira, ierts, saivs vivas, muschnas e mirs sitgs,
+terren frestg e scarpas.
+
+2.3. PLANTAZIUNS PER L'AGEN CONSUM
+Art. 11
+Novas plantaziuns
 1
 Novas plantaziuns che na servan betg a la producziun da vin, sco er novas
 plantaziuns unicas sin ina surfatscha da 100 m² fin maximalmain 400 m², da las
 qualas ils products servan exclusivamain a l'agen consum privat da la persuna che
-cultivescha las vits, ston vegnir annunziadas al post spezialisà sin in formular
-uffizial almain 1 onn avant la plantaziun. *
+cultivescha las vits, ston vegnir annunziadas al post spezialisà per viticultura sin il
+formular uffizial almain 1 onn avant la plantaziun.
 2
 Igl è scumandà da construir ina vigna da passa 400 m² e da sutdivider
 posteriuramain quella en parcellas da maximalmain 400 m².
 3
 Medemamain èsi scumandà da sutdivider ina surfatscha colliada senza vits da
-passa 400 m² en parcellas da maximalmain 400 m² e d'emplantar quella suenter.
+passa 400 m² en parcellas da maximalmain 400 m² e d'emplantar quellas
+posteriuramain.
 4
 La distanza tranter duas plantaziuns ordaifer il cataster da viticultura sto importar
-almain 10 m. La medema distanza minimala sto vegnir resguardada er tar la zona da
-viticultura. *
-
-2.2. MIDADAS DA SURFATSCHAS DA VIGNAS *
-Art. 9
+almain 10 m. La medema distanza minimala sto vegnir observada envers surfatschas
+ch'èn situadas en il cataster da viticultura.
+Art. 12
+Cataster da viticultura
+1
+Surfatschas cun plantaziuns per l'agen consum na vegnan betg registradas en il
+cataster da viticultura.
+Art. 13
 Obligaziun d'annunzia
 1
-Runcadas e renovaziuns tenor l'artitgel 3 da l'ordinaziun davart il vin ston
-mintgamai vegnir annunziadas al post spezialisà fin il pli tard ils 31 da matg. *
+Runcadas, renovaziuns e novas plantaziuns ston vegnir annunziadas mintgamai fin
+il pli tard ils 31 da matg al post spezialisà per viticultura.
 2
-Questa obligaziun exista er per la renovaziun da surfatschas da vignas da
-maximalmain 400 m², da las qualas ils products servan exclusivamain a l'agen
-consum privat da la persuna che cultivescha las vits.
-3
-Sche l'annunzia na vegn betg fatga a temp, vegn incassada ina taxa d'elavuraziun
-fin 100 francs. *
+Sche l'annunzia na vegn betg fatga a temp, vegn incassada ina taxa da chanzlia da
+100 francs.
 
-2.3. CATASTER DA VITICULTURA
-Art. 10 *
-Manar il register
+2.4. DISMESSA DA VITS
+Art. 14
+Dismessa
 1
-Il post spezialisà maina il cataster da viticultura.
-Art. 11
-Surfatschas betg registradas
-1
-Parcellas ch'èn vegnidas emplantadas tenor l'artitgel 2 alinea 4 da l'ordinaziun
-davart il vin, na vegnan betg registradas en il cataster da viticultura.
-
-2.4. VITS EMPLANTADAS ILLEGALMAIN
-Art. 12
-Allontanament
-1
-Il departament dispona l'allontanament da vits ch'èn vegnidas emplantadas
-illegalmain ed ordinescha eventualmain lur runcada a custs da la persuna fallibla.
+Il post spezialisà per viticultura ordinescha la dismessa da vits plantadas
+illegalmain.
+2
+Per motivs da la protecziun da las plantas po il Plantahof (post spezialisà per la
+protecziun da las plantas) disponer la runcada da vits betg pli utilisadas e cultivadas.
 3
+Ils custs d'ina runcada vegnan surpigliads da la cultivatura u dal cultivatur
+respectivamain da la proprietaria u dal proprietari dal terren.
+4
 
 917.400
-2.5. SPEZIAS DA VITS
-Art. 13 *
-
-…
-
-3. Controlla da la vendemia
-Art. 14 *
-Autoritad cumpetenta
-1
-Il post spezialisà organisescha la controlla da la vendemia. El inoltrescha in rapport
-davart la vendemia a l'uffizi federal.
+3. Certificat da producziun e controllas
 Art. 15
+Certificat da producziun e contingent d'ivas
+1
+Mintga persuna che cultivescha vits survegn annualmain in certificat da producziun
+cun ils retgavs maximals per spezia d'iva, per vischnanca e per categoria (contingent
+d'ivas).
+2
+Il commerzi cun contingents d'ivas è scumandà.
+3
+Durant l'emprim onn d'existenza na vegnan novas plantaziuns betg resguardadas en
+il certificat da producziun. A novas plantaziuns en il segund onn d'existenza vegn
+mess a quint en general in contingent da 200 grams per m².
+Art. 16
 Attest da controlla da la vendemia
 1
-Per mintga effectiv d'ivas vegn emess in attest da controlla da la vendemia.
-2
-Il cuntegn da zutger ed il pais da las ivas vegnan eruids directamain suenter la
+Il cuntegn da zutger ed il pais da las ivas ston vegnir eruids directamain suenter la
 racolta da las ivas. Quai vala er per proceduras spezialas da torclar, sco la
-producziun da vin da strom.
-3
-Mintga effectiv d'iva sto vegnir pasà. Il pais ed il cuntegn da zutger vegnan eruids
-al medem lieu. *
-4
-Il pais da las ivas sto vegnir cumprovà da princip cun in attest da stadaira stampà.
-5
-Ils attests ston vegnir tegnids en salv durant 5 onns. *
-Art. 16
-Excepziuns
-1
-Il pais da las ivas po vegnir eruì cun ina permissiun dal post spezialisà senza attest
-da stadaira stampà, sch'il manaschi posseda anc ina stadaira, cun la quala ins na po
-betg stampar attests da stadaira. *
+producziun da vin d'ivas passas.
 2
+Il pais ed il cuntegn da zutger da las ivas vegnan eruids al medem lieu.
+3
+Ils attests ston vegnir tegnids en salv durant 5 onns.
+Art. 17
+Cumprova dal pais da las ivas
+1
+Il pais da las ivas sto vegnir cumprovà cun in attest da stadaira stampà.
+2
+Cun ina permissiun dal post spezialisà per viticultura poi vegnir desistì da l'attest
+da stadaira, sch'il manaschi posseda anc ina stadaira, cun la quala ins na po betg
+stampar attests da stadaira.
+3
 En quests cas ston vegnir enumerads ils pais da las ivas e confermads cun ina
-suttascripziun. *
-3
-…*
+suttascripziun.
 4
-…*
-5
-…*
-
-4. Denominaziun d'origin controllada *
-Art. 17 *
-Denominaziun d'origin controllada
+Manaschis che vulan stimar il pais da las ivas, ston annunziar quai en scrit al post
+spezialisà per viticultura annualmain mintgamai fin il pli tard ils 31 d'avust. La
+metoda da stimaziun sto vegnir documentada en moda chapaivla. Il post spezialisà
+po ordinar da controllar la stimaziun cun pasar singuls effectivs d'ivas durant la
+vendemia.
+Art. 18
+Quantitad da toleranza
 1
-Vins dal chantun Grischun dastgan avair exclusivamain ina da las suandantas
-denominaziuns d'origin controlladas:
-a)
-AOC Graubünden;
-b)
-Appellation d'Origine Contrôlée Graubünden;
-c)
-DOC Grigioni;
-d)
-Denominazione di origine controllata Grigioni;
-4
+Il retgav supplementar tolerà per vins cun denominaziun d'origin controllada
+importa 5 pertschient (marscha da toleranza).
+2
+La quantitad che croda en la marscha da toleranza vegn declassada.
+
+5
 
 917.400
-e)
-f)
-
-KUB Graubünden;
-Kontrollierte Ursprungsbezeichnung Graubünden.
-
-Art. 18 *
-Denominaziuns supplementaras
-1
-Denominaziuns supplementaras pon vegnir menziunadas per cumplettar la
-denominaziun d'origin controllada. Ellas sa refereschan a territoris cunfinads
-geograficamain sco vischnancas u vignas. Ellas ston vegnir fixadas sin l'etichetta en
-ina posiziun cleramain separada da la denominaziun d'origin controllada.
-2
-Nums da vischnancas pon vegnir duvrads sco denominaziun supplementara, sche –
-cun resalva da la maschaida – almain 60 pertschient dal vin derivan or da la
-vischnanca respectiva.
-3
-Nums da vignas pon vegnir duvrads sco denominaziun supplementara, sche – cun
-resalva da la maschaida – almain 100 pertschient dal vin derivan or da la vigna
-designada.
+4. Denominaziun d'origin controllada
 Art. 19
-Registers
-1
-Il post spezialisà maina ils suandants registers: *
-a)
-register da las spezias da vits permessas: En questa glista vegnan enumeradas
-las spezias da vits che vegnan cultivadas en il chantun per la producziun
-professiunala da vin. La glista da las spezias da vits vegn actualisada sin basa
-dal cataster da viticultura chantunal;
-b)
-register da las metodas da cultivaziun permessas: Las surfatschas da vignas
-ston vegnir cultivadas tenor la buna pratica professiunala;
-c)
-register da las metodas da vinificaziun permessas: Per la vinificaziun èn
-permessas las metodas da la buna pratica enologica;
-d) * register da las denominaziuns svizras tradiziunalas dal vin, uschenavant
-ch'ellas ston vegnir regladas dal chantun;
-e) * glista da las denominaziuns supplementaras.
-2
-La dumonda d'inscriver ina spezia da vit, ina metoda u ina denominaziun en il
-register respectiv sto vegnir drizzada al post spezialisà. *
-3
-La spezia da vit, la metoda u la denominaziun dastga vegnir duvrada pir cur ch'ella
-è vegnida inscritta en il register. *
-Art. 19a *
-Retgav maximal e cuntegn minimal da zutger
-1
-Ils effectivs d'ivas na dastgan betg surpassar ils retgavs maximals per vins dad
-AOC ch'èn determinads per unitad da surfatscha en l'artitgel 22.
-2
-Il cuntegn natiral minimal da zutger importa per: *
-a)
-pinot noir 19,4 brix (80 °Oe);
-b)
-ulteriuras spezias 17,2 brix (70 °Oe).
-
-5
-
-917.400
-Art. 19b *
 Obligaziun d'annunzia
 1
 Manaschis che produceschan vin e che vulan duvrar la denominaziun d'origin
-controllada, ston s'annunziar tar il post spezialisà. L'annunzia sto vegnir fatga fin ils
-31 da mars da quel onn ch'il vin duai vegnir producì per l'emprima giada cun ina
-denominaziun d'origin.
+controllada, ston s'annunziar tar il post spezialisà per viticultura. L'annunzia sto
+vegnir fatga fin il pli tard ils 31 da mars da quel onn ch'il vin duai vegnir producì per
+l'emprima giada cun ina denominaziun d'origin.
 2
 Manaschis che produceschan vin e che na vulan betg pli duvrar la denominaziun
-d'origin controllada, ston medemamain annunziar quai tar il post spezialisà fin ils 31
-da mars.
-Art. 19c *
-
-Analisa e controlla sensorica
-1. cuntegn
-1
-Vins, per ils quals i vegn duvrada ina denominaziun d'origin controllada, vegnan
-suttamess ad analisas ed a controllas sensoricas en furma da sondagis. Las analisas e
-las controllas vegnan fatgas vi dal vin ch'è pront per la vendita e valan per la sort
-respectiva.
-2
-L'analisa cumpiglia almain il cuntegn d'alcohol sco er l'entir ed il liber acid
-sulfuric. *
+d'origin controllada, ston medemamain annunziar quai tar il post spezialisà per
+viticultura fin il pli tard ils 31 da mars.
 3
-L'examinaziun sensorica ha lieu tenor las prescripziuns da l'Organisation
-Internationale de la Vigne et du Vin (OIV) ). Ella è reussida, sch'i vegnan
-cuntanschids almain 60 da 100 puncts. *
-Art. 19d *
-2. emprovas
+Sche l'obligaziun d'annunzia tenor l'alinea 1 na vegn betg observada, na dastga la
+denominaziun d'origin controllada betg vegnir duvrada.
+Art. 20
+Denominaziun d'origin controllada
 1
-Las producentas ed ils producents èn obligads da metter a disposiziun gratuitamain
-lur vins (musters).
+Vins dal chantun Grischun (inclusiv vins stgimants, vins frizzants e vins liquorus)
+dastgan avair exclusivamain ina da las suandantas denominaziuns d'origin
+controlladas:
+a)
+AOC Graubünden u Graubünden AOC;
+b)
+Appellation d'Origine Contrôlée Graubünden;
+c)
+DOC Grigioni u Grigioni DOC;
+d)
+Denominazione di origine controllata Grigioni;
+e)
+KUB Graubünden u Graubünden KUB;
+f)
+Kontrollierte Ursprungsbezeichnung Graubünden.
 2
-Il post spezialisà fa las emprovas en furma da sondagis e determinescha, quants
-musters che ston vegnir consegnads.
-Art. 19e *
-3. custs
+La designaziun da la classa KUB (Kontrollierte Ursprungsbezeichnung), DOC
+(Denominazione di origine controllata) u AOC (Appellation d'Origine Contrôlée) sto
+star sin l'etichetta en proxima vischinanza da la denominaziun da la derivanza
+geografica Graubünden u Grigioni (p.ex. KUB Graubünden).
+Art. 21
+Denominaziuns supplementaras
 1
-La producenta u il producent surpiglia ils custs per las analisas e per las controllas
-sensoricas.
-Art. 19f *
-Exclusiun
+Nums da vischnancas dastgan vegnir duvrads sco denominaziun supplementara,
+sche – cun resalva da la maschaida – almain 60 pertschient dal vin derivan or da la
+vischnanca respectiva.
+2
+La situaziun da la vigna dastga vegnir duvrada sco denominaziun supplementara,
+sche – cun resalva da la maschaida – 100 pertschient dal vin derivan da las ivas or da
+la vigna designada.
+3
+Denominaziuns supplementaras ston vegnir posiziunadas sin l'etichetta en in lieu
+cleramain separà da la denominaziun d'origin controllada.
+
+6
+
+917.400
+Art. 22
+Cuntegn minimal ed entritgiment da zutger
 1
-Sche l'obligaziun d'annunzia tenor l'artitgel 19b alinea 1 na vegn betg observada,
-na dastga la denominaziun d'origin controllada betg vegnir duvrada.
-Art. 19g *
-Noziuns specificas per vin
+Il cuntegn natiral minimal da zutger importa per:
+a)
+pinot noir 19,4 °brix (80 °Oe); excepziun: 17,2 °brix (70 °Oe) per la
+producziun da vins stgimants;
+b)
+las ulteriuras spezias da vits 17,2 °brix (70 °Oe).
+2
+Vins cun denominaziun d'origin controllada dastgan vegnir enritgids tenor las
+prescripziuns dal dretg federal.
+Art. 23
+Noziuns specificas per il vin
 1
-Sch'i vegnan resguardadas las prescripziuns dal dretg federal sco er las
-prescripziuns qua sutvart, dastgan vegnir utilisadas las suandantas noziuns per
-designar ils vins:
+Per designar ils vins dastgan las suandantas noziuns vegnir utilisadas mo, sch'i
+vegnan resguardadas las prescripziuns dal dretg federal sco er las prescripziuns qua
+sutvart:
 a)
 selecziun;
 b)
 vendemia tardiva;
-6
-
-917.400
 c)
 selecziun speziala;
 d)
-chastè.
-2
-Sco selecziun dastga vegnir designà in vin cun la denominaziun d'origin
-controllada che sa cumpona d'ivas d'ina qualitad extraordinaria u ch'è vegnì
-suttamess ad ina procedura da torclar speziala. Ils criteris da qualitad e lur
-adempliment respectivamain la procedura da torclar ston vegnir documentads.
-3
-La noziun da vendemia tardiva dastga vegnir duvrada, sche las ivas vegnan racoltas
-il pli baud 7 dis suenter il termin da racolta che vala per quella spezia e sch'il
-cuntegn natiral da zutger è almain 0.77 brix (3ºOe) sur la media annuala (media dal
-chantun). *
-4
-La noziun selecziun speziala dastga vegnir duvrada, sch'il cuntegn minimal da
-zutger correspunda a las prescripziuns minimalas dal dretg federal.
-5
-La noziun chastè dastga vegnir duvrada, sche la possessura u sch'il possessur d'in
-manaschi da viticultura posseda en il chantun Grischun ina immobiglia cun in edifizi
-represchentativ che po vegnir designà sco chastè istoric, sco er sch'ella u sch'el
-cultivescha atgnas vignas u vignas prendidas a fittanza en in territori da producziun.
-
-5. Contingentaziun
-Art. 20
-Register da las vignas ed obligaziun d'annunzia
-1
-Il post spezialisà maina il register da las vignas cun las suandantas indicaziuns:
-a)
-vischnanca e posiziun da la vigna;
-b)
-numer da la parcella;
-c)
-surfatscha da la vigna;
-d)
-spezia da vit;
+chastè;
 e)
-onn da la plantaziun;
+Reserve/Réserve/Riserva/Reserva;
 f)
-persuna che cultivescha las vits.
+Vin doux naturel;
+g)
+Œil-de-Perdrix;
+h)
+Village.
 2
-Il post spezialisà trametta annualmain in extract dal register a mintga persuna che
-cultivescha las vits. Quella è obligada d'annunziar runcadas, renovaziuns e novas
-plantaziuns fin il pli tard ils 31 da matg.
-Art. 21 *
-Surfatscha imputabla
-1
-Per regla vala la surfatscha dal terren sco surfatscha imputabla. Sche la surfatscha
-ch'è necessaria per la cultivaziun (areal per far la vieuta, plazza communabla)
-importa dapli che 10 pertschient da la vigna effectivamain emplantada, na vegn la
-part che surpassa ils 10 pertschient betg messa a quint.
-2
-Sche mo ina surfatscha parziala d'ina parcella è emplantada cun vits, vegnan las
-surfatschas che servan exclusivamain u per gronda part a la cultivaziun da la vigna,
-messas a quint a la surfatscha da vignas. Il supplement che vegn calculà uschia na
-dastga betg surpassar 10 pertschient da la vigna emplantada.
-
+Sco selecziun dastga vegnir designà in vin cun denominaziun d'origin controllada
+che sa cumpona d'ivas d'ina qualitad extraordinaria u ch'è vegnì suttamess ad ina
+procedura da torclar speziala. Ils criteris da qualitad e lur adempliment
+respectivamain la procedura da torclar ston vegnir documentads.
+3
+La noziun "vendemia tardiva" dastga vegnir duvrada, sche las ivas vegnan racoltas
+il pli baud 7 dis suenter il termin da racolta che vala per quella spezia e sch'il
+cuntegn natiral da zutger è almain 0,77 ºbrix (3 ºOe) sur la media annuala da la
+regiun da viticultura.
+4
+La noziun "selecziun speziala" dastga vegnir duvrada, sch'il vin è vegnì producì
+dad ivas attatgadas da marschira nobla e cun in cuntegn da zutger d'almain 26 °brix
+(110,2 °Oe). Mintga enritgiment respectivamain concentraziun è scumandà.
+5
+La noziun "chastè" dastga vegnir duvrada, sche la possessura u il possessur d'in
+manaschi da viticultura en il chantun Grischun posseda ina immobiglia cun in edifizi
+represchentativ che po vegnir designà sco istoricamain sco chastè, sco er sch'ella u el
+cultivescha atgnas vignas u vignas prendidas a fittanza en in territori da producziun.
+6
+La noziun "Reserve, Réserve, Riserva" u "Reserva" dastga vegnir duvrada per vins
+cun denominaziun d'origin controllada, sch'ils vins cotschens arrivan sin il martgà
+suenter in process da madiraziun d'almain 18 mais a partir dal 1. d'october da l'onn
+da racolta respectivamain ils vins alvs suenter in process da madiraziun da 12 mais a
+partir dal 1. d'october da l'onn da racolta.
+7
+La noziun "Vin doux naturel" dastga vegnir utilisada, sch'il retgav maximal vegn
+observà e sch'il cuntegn da zutger da las ivas è uschia, ch'i resulta in cuntegn natiral
+d'alcohol d'ina procentuala d'almain 12 pertschient.
 7
 
 917.400
-3
+8
 
-A la cultivaziun da las vignas na servan exclusivamain u per gronda part betg
-edifizis, vias ed access cun ina cuvrida dira, ierts, saivs vivas, muschnas e mirs,
-terren frestg e scarpas.
-Art. 22
-Quantitads maximalas
-1
-L'organisaziun da la branscha fixescha per la Val dal Rain grischuna e per il
-Puschlav ils retgavs ch'èn maximalmain admissibels per m2 e per spezia. Ella
-procura ch'il conclus vegnia publitgà en il fegl uffizial dal chantun fin la fin
-d'avrigl. *
-2
-…*
-Art. 23
-Certificat da producziun e contingent d'ivas
-1
-Mintga persuna che cultivescha vits survegn annualmain il certificat da producziun
-cun ils retgavs admissibels per spezia d'iva, per categoria e per vischnanca
-(contingent d'ivas).
-2
-Durant l'emprim onn d'existenza na vegnan novas plantaziuns betg resguardadas en
-il certificat da producziun. A novas plantaziuns en il segund onn d'existenza vegn
-mess a quint en general in contingent da 200 grams per m².
-3
-Suc d'ivas, suser, vin da chasa ed eventuals auters products ord ivas fermentablas
-èn cuntegnids en il contingent. *
-4
-Il commerzi cun contingents è scumandà.
+La noziun "Village" dastga vegnir duvrada, sche – cun resalva da la maschaida –
+almain 70 pertschient da las ivas derivan or da la vischnanca respectiva.
 Art. 24
-Organisaziun da la branscha
+Vin rosé
 1
-L'organisaziun da la branscha sustegna las autoritads cumpetentas ad exequir
-mesiras, tranter auter cun surpigliar incumbensas da controlla. Ella po per exempel
-procurar per stimaziuns dal retgav e per cundiziuns per la vendemia u proponer
-sancziuns cunter producentas e cunter producents sco er cunter elavuraturas ed
-elavuraturs. *
+Il vin rosé sto vegnir producì d'almain 90 pertschient ivas da vin cotschen e dastga
+cuntegnair maximalmain 10 pertschient vin d'ivas da vin alv.
 2
-…*
+Œil-de-Perdrix è in vin rosé cun denominaziun d'origin controllada, producì dad
+ivas da la spezia dal pinot noir. El dastga vegnir maschadà exclusivamain cun fin
+10 pertschient pinot gris u pinot alv.
 Art. 25
-Quantitad da toleranza
+Registers
 1
-La quantitad da toleranza importa 5 pertschient.
-Art. 26
-Declassament
-1
-La quantitad che croda en la marscha da toleranza sto vegnir declassada. *
+Il post spezialisà per viticultura maina ils suandants registers:
+a)
+register da las spezias da vits permessas: sin questa glista figureschan las
+spezias da vits per la producziun professiunala da vin en il chantun. La glista
+da las spezias da vits vegn actualisada sin basa dal cataster da viticultura;
+b)
+register da las metodas da cultivaziun: las surfatschas da vignas ston vegnir
+cultivadas tenor la buna pratica professiunala;
+c)
+register da las metodas da vinificaziun permessas: per la vinificaziun èn
+permessas las metodas da la buna pratica enologica;
+d)
+register da las denominaziuns svizras tradiziunalas da vin, uschenavant
+ch'ellas ston vegnir regladas dal chantun;
+e)
+register da las denominaziuns supplementaras.
 2
-…*
+La spezia da vit, la metoda u la denominaziun dastga vegnir duvrada pir cur ch'ella
+è vegnida inscritta en il register. Per l'inscripziun sto vegnir inoltrada ina dumonda al
+post spezialisà per viticultura.
+Art. 26
+
+Analisa e controlla sensorica
+1. object
+1
+Vins che dovran ina denominaziun d'origin controllada, vegnan suttamess ad
+analisas ed ad ina controlla sensorica en furma da sondagis. L'analisa e la controlla
+vegnan fatgas cun il vin ch'è pront per la vendita e valan per la sort respectiva.
+2
+L'analisa cumpiglia almain il cuntegn d'alcohol sco er l'entir ed il liber acid
+sulfuric. Per vins cun denominaziun d'origin controllada che vegnan producids tenor
+ina procedura speziala, valan las suandantas valurs maximalas d'acid svapurant:
+a)
+vins dultschs
+1,8 g/l (30 meq)
+b)
+vins d'iva schelada
+2,1 g/l (35 meq)
 3
-…*
+La controlla sensorica vegn fatga tenor las prescripziuns da l'Organisation
+Internationale de la Vigne et du Vin (OIV) 1) Ella è reussida, sch'i vegnan
+cuntanschids almain 60 da 100 puncts.
+1)
 
 8
 
-917.400
-6. Controlla da la contabilitad e dal tschaler
-Art. 27
-Controlla da la contabilitad e dal tschaler
-1
-A la cumissiun federala per il commerzi da vin èn suttamess: *
-a)
-tgi che fa commerzi cun vin;
-b)
-producentas e producents ch'elavuran e che vendan lur agens products e che
-cumpran tiers annualmain dapli che 20 hl dal medem territori da producziun.
-2
-Per ils ulteriurs torchels fa l'uffizi per la segirezza da victualias e per la sanadad
-d'animals dal Grischun ina controlla chantunala equivalenta. *
+norma da la OIV per concurrenzas internaziunalas per vin e spirituosas d'origin viticultural
+2009.
 
-7. Mesauc *
-Art. 28 *
-Champ d'applicaziun da l'ordinaziun
+917.400
+Art. 27
+2. emprovas e custs
 1
-Las disposiziuns dals chapitels I fin VI vegnan applitgadas, sch'i na vegnan
-menziunadas naginas disposiziuns divergentas qua sutvart.
-Art. 29 *
+Las producentas ed ils producents èn obligads da metter a disposiziun gratuitamain
+lur vins (musters).
+2
+Il post spezialisà per viticultura fa las emprovas en furma da sondagis e
+determinescha, quants musters che ston vegnir consegnads.
+3
+La producenta u il producent surpiglia ils custs da l'analisa e da la controlla
+sensorica.
+
+5. Mesolcina
+Art. 28
+Dretg applitgabel
+1
+Per la regiun da viticultura Mesolcina valan las disposiziuns da quest chapitel.
+2
+Las disposiziuns dals chapitels 1 fin 4 vegnan applitgadas subsidiarmain.
+Art. 29
+Surdada d'incumbensas
+1
+Per la Mesolcina pon vegnir surdadas las suandantas incumbensas al post spezialisà
+dal chantun Tessin:
+a)
+actualisar il cataster da viticultura;
+b)
+emetter ils certificats da producziun;
+c)
+organisar la controlla da la vendemia;
+d)
+controllar la decleraziun da la racolta;
+e)
+declassar effectivs d'ivas;
+f)
+annunziar la statistica da la racolta e da las surfatschas da vignas a l'uffizi
+federal d'agricultura.
+2
+Ultra da quai pon vegnir surdadas a l'Interprofessione della vite e del vino ticinese
+(IVVT) quellas incumbensas che vegnan surdadas dal dretg tessinais a la IVVT en il
+sectur da la denominaziun d'origin controllada DOC Ticino.
+Art. 30
+Cataster da viticultura e surfatschas da vignas
+1
+L'actualisaziun dal cataster da viticultura sa drizza tenor il dretg tessinais.
+2
+L'artitgel 7 na vegn betg applitgà.
+3
+Runcadas u renovaziuns da surfatschas da vignas en il senn da l'artitgel 9 e da
+l'artitgel 13 ston vegnir annunziadas al post spezialisà dal chantun Tessin.
+4
+Il post spezialisà dal chantun Tessin po far retschertgas davart la surfatscha da
+vignas.
+Art. 31
 Surfatscha imputabla
 1
-Per parcellas cun grondas distanzas tranter las vits vala – en divergenza da
-l'artitgel 21 – in spazi da maximalmain 3 m² tranter las retschas respectivamain da
-maximalmain 4 m² tranter las retschas cun vits a pergola.
-Art. 30 *
-Controlla da la vendemia e decleraziun da la racolta
+Per parcellas cun grondas distanzas tranter las vits vala – per vits a pergola – la
+surfatscha sco emplantada en moda coerenta er cun in spazi da maximalmain 4 m²
+per vit.
+9
+
+917.400
+Art. 32
+
+Certificat da producziun, controlla da la vendemia e decleraziun da
+la racolta
 1
-Per la controlla da la vendemia valan las prescripziuns dal chantun Tessin.
-2
-Las elavuraturas ed ils elavuraturs en la Val Mesauc ston inoltrar la decleraziun da
-la racolta fin il pli tard ils 31 d'october al post spezialisà per viticultura dal chantun
-Tessin. Uschiglio vegnan lur vins exclus da la denominaziun d'origin controllada.
-Art. 31 *
+Per emetter ils certificats da producziun, per far la controlla da la vendemia e la
+decleraziun da la racolta sco er per incassar las taxas respectivas valan las
+disposiziuns dal chantun Tessin.
+Art. 33
 
 Denominaziun d'origin controllada
 1. dretg applitgabel
 1
-Per il territori da viticultura tenor l'artitgel 3a alinea 1 litera b èn applitgablas las
-disposiziuns vertentas respectivas dal chantun Tessin concernent il cuntegn minimal
-da zutger e concernent ils retgavs maximals per unitad da surfatscha. *
-2
-En quai che reguarda l'obligaziun d'annunzia, l'analisa, la controlla sensorica, il far
-emprovas ed ils custs èn applitgabels ils artitgels 19b fin 19e.
-Art. 32 *
-2. denominaziun d'origin controllada interchantunala
+Concernent il cuntegn minimal da zutger, ils retgavs maximals tenor unitad da
+surfatscha, las spezias da vits, las metodas da cultivaziun e las metodas da
+vinificaziun èn applitgablas las disposiziuns dal chantun Tessin.
+Art. 34
+2. utilisaziun da la denominaziun d'origin controllada "DOC Ticino"
 1
-Per ivas che derivan da vignas che vegnan separadas tras ils cunfins tranter las
-vischnancas da San Vittore GR / Lumino TI po vegnir duvrada ina denominaziun
-d'origin controllada tenor l'artitgel 17.
-
-9
-
-917.400
-Art. 33 *
-Cumpetenzas
-1
-Uschenavant ch'il dretg dal chantun Tessin è applitgabel sin basa da las
-disposiziuns qua survart, è l'execuziun chaussa dal post spezialisà dal chantun
-Tessin.
+Vins da la Mesolcina dastgan duvrar la denominaziun d'origin controllada "DOC
+Ticino" tenor il dretg tessinais, sche:
+a)
+las ivas èn vegnidas producidas en la Mesolcina u en il chantun Tessin; e
+b)
+las ivas tenor la litera a èn vegnidas torcladas en il chantun Tessin u en la
+Mesolcina.
 2
-Annunzias concernent runcadas u concernent renovaziuns da surfatschas da vignas
-en il senn da l'artitgel 9 ston vegnir drizzadas al post spezialisà dal chantun Tessin.
+Igl è scumandà da duvrar toponims supplementars da la Mesolcina sper la
+denominaziun d'origin controllada.
 3
-Il post spezialisà dal chantun Tessin po far retschertgas davart la surfatscha da
-vignas.
+La producziun ed il metter en circulaziun vins cun la denominaziun "DOC Ticino"
+sco er la realisaziun da las controllas respectivas sa drizzan tenor las disposiziuns dal
+dretg tessinais davart la producziun da vins cun denominaziun d'origin controllada.
 4
-Il post spezialisà dal chantun Tessin po organisar la controlla da la vendemia ed
-emetta il certificat da producziun.
-
-8. Giurisdicziun administrativa *
-Art. 34 *
+Las taxas en connex cun l'utilisaziun da la designaziun "DOC Ticino" ston vegnir
+pajadas tenor il dretg tessinais1) a la IVVT.
+Art. 35
+3. denominaziuns d'origin controlladas regiunalas
 1
-Cunter disposiziuns en secturs, per ils quals er il post spezialisà dal chantun Tessin
-è cumpetent, poi vegnir fatg protesta entaifer 30 dis tar il center da furmaziun e
-cussegliaziun agricula Plantahof.
-
-9. Disposiziuns finalas *
-Art. 35 *
-Disposiziuns transitoricas
-1
-Manaschis che produceschan vin e che vulan duvrar la denominaziun d'origin
-controllada tenor questa ordinaziun, ston s'annunziar tar il post spezialisà fin ils 31
-da mars 2008.
+Vins da la Mesolcina dastgan avair las suandantas denominaziuns:
+a)
+AOC Graubünden Misox u Graubünden Misox AOC;
+b)
+AOC Misox Graubünden u Misox Graubünden AOC;
+c)
+DOC Grigioni Mesolcina u Grigioni Mesolcina DOC;
+d)
+DOC Mesolcina Grigioni u Mesolcina Grigioni DOC.
 2
-Las disposiziuns ch'èn vegnidas midadas cun la revisiun parziala dal 1. d'avust
-2011 valan l'emprima giada per l'annada 2011. Vins da las annadas 2011 e 2012
-dastgan vegnir designads e recumandads tenor il dretg vertent fin ch'ils effectivs
-d'etichettas èn exaurids. *
-Art. 36 *
-Entrada en vigur, aboliziun dal dretg vertent
-1
-Questas disposiziuns executivas entran en vigur il 1. da fanadur 2002 e remplazzan
-quellas dals 24 d'avust 19991).
-
+La designaziun da la classa DOC (Denominazione di origine controllata) u AOC
+(Appellation d'Origine Contrôlée) sto star sin l'etichetta en proxima vischinanza da
+la denominaziun d'origin geografica Graubünden e Misox u Grigioni e Mesolcina
+(p.ex. DOC Mesolcina Grigioni).
+3
+L'utilisaziun d'ina designaziun tenor l'artitgel 21 è exclusa.
+4
+La denominaziun d'origin controllada regiunala da la Mesolcina na dastga betg
+vegnir cumbinada cun ina denominaziun d'origin controllada dal chantun Tessin.
 1)
 
 10
 
-CUL 1999, 4523
+guarda art. 48 dal Regolamento sulla viticoltura dal chantun Tessin (RS 8.2.1.1.1)
+
+917.400
+5
+
+Producentas e producents che vulan duvrar ina denominaziun d'origin controllada
+tenor il dretg dal chantun Grischun, ston s'annunziar – avant che cumenzar cun la
+producziun – fin il pli tard ils 31 da mars tar l'uffizi per la segirezza da victualias e
+per la sanadad d'animals.
+Art. 36
+4. denominaziun d'origin en il territori da cunfin
+1
+Per ivas che derivan da vignas che vegnan separadas tras ils cunfins tranter las
+vischnancas da San Vittore GR e Lumino TI dastga vegnir duvrada ina
+denominaziun d'origin controllada tenor l'artitgel 35.
+Art. 37
+Nostrano
+1
+Per la producziun da vins locals cun l'atgna denominaziun tradiziunala "Nostrano"
+èn applitgablas las disposiziuns dal chantun Tessin.
+Art. 38
+Controlla dal commerzi cun vin
+1
+La controlla dal commerzi cun vin da las producentas e dals producents sco er dals
+torchels sa drizza tenor il dretg tessinais.
+Art. 39
+Giurisdicziun e communicaziuns
+1
+Cunter disposiziuns da las autoritads cumpetentas dal chantun Tessin poi vegnir
+fatg protesta entaifer 30 dis tar il post spezialisà per viticultura.
+2
+Decisiuns da las autoritads grischunas concernent la Mesolcina vegnan
+communitgadas er al post spezialisà dal chantun Tessin e, sch'ellas concernan
+denominaziuns d'origin controlladas dal chantun Tessin, er a la IVVT.
+
+6. Disposiziuns finalas
+Art. 40
+Disposiziuns transitoricas
+1
+Per vins ch'èn vegnids producids avant l'entrada en vigur da questa ordinaziun
+restan applitgablas las disposiziuns ch'eran en vigur il mument da lur producziun.
+2
+Producentas e producents sco er torchels che na ston betg vegnir controllads
+stringentamain dal post federal da controlla, pon sa suttametter fin il pli tard ils
+31 da december 2018 ad ina controlla chantunala equivalenta tras l'uffizi per la
+segirezza da victualias e per la sanadad d'animals.
+
+11
 
 917.400
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
-01-07-2002
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-26-05-2009
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-
-Entrada en vigur
-01-07-2002
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-06-2009
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-
-Element
-relasch
-Art. 1
-Art. 2
-Art. 3 al. 1, c)
-Art. 3 al. 1, d)
-Art. 5 al. 2
-Art. 6 al. 2
-Art. 8 al. 1
-Art. 8 al. 4
-Titel 2.2.
-Art. 9 al. 1
-Art. 9 al. 3
-Art. 13
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 16 al. 3
-Art. 16 al. 4
-Art. 16 al. 5
-Titel 4.
-Art. 17
-Art. 19 al. 1
-Art. 19 al. 2
-Art. 19 al. 3
-Art. 19a
-Art. 19b
-Art. 19c
-Art. 19d
-Art. 19e
-Art. 19f
-Art. 23 al. 3
-Art. 24 al. 1
-Art. 24 al. 2
-Art. 26 al. 1
-Art. 26 al. 2
-Art. 26 al. 3
-Art. 27 al. 2
-Titel 7.
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 33
-Titel 8.
-Art. 34
-Titel 9.
-Art. 35
-Art. 36
-Art. 19g
-Art. 3a
-Art. 6
-Art. 6 al. 1
-Art. 10
-Art. 14
-Art. 15 al. 3
-Art. 15 al. 5
-Art. 18
-Art. 19 al. 1, d)
-Art. 19 al. 1, e)
-Art. 19a al. 2
-Art. 19c al. 2
-Art. 19c al. 3
-
-Modificaziun
-emprima versiun
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-midada
-midada
-midada
-midada
-midada
-integraziun
-aboliziun
-midada
-midada
-aboliziun
-aboliziun
-aboliziun
-midada
-revisiun totala
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-midada
-aboliziun
-midada
-aboliziun
-aboliziun
-midada
-midada
-revisiun totala
-revisiun totala
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada dal titel
-midada
-revisiun totala
-revisiun totala
-midada
-integraziun
-revisiun totala
-midada
-integraziun
-integraziun
-midada
-midada
-
-Publicaziun en la CUL
--
-
-11
-
-917.400
-Conclus
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
+27-02-2018
 
 12
 
 Entrada en vigur
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
+01-03-2018
 
 Element
-Art. 19g al. 3
-Art. 21
-Art. 22 al. 1
-Art. 22 al. 2
-Art. 27 al. 1
-Art. 31 al. 1
-Art. 32
-Art. 35 al. 2
+relasch
 
 Modificaziun
-midada
-revisiun totala
-midada
-aboliziun
-midada
-midada
-revisiun totala
-midada
+emprima versiun
 
 Publicaziun en la CUL
--
+2018-004
 
 917.400
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-Art. 1
-Art. 2
-Art. 3 al. 1, c)
-Art. 3 al. 1, d)
-Art. 3a
-Art. 5 al. 2
-Art. 6
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 8 al. 1
-Art. 8 al. 4
-Titel 2.2.
-Art. 9 al. 1
-Art. 9 al. 3
-Art. 10
-Art. 13
-Art. 14
-Art. 15 al. 3
-Art. 15 al. 5
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 16 al. 3
-Art. 16 al. 4
-Art. 16 al. 5
-Titel 4.
-Art. 17
-Art. 18
-Art. 19 al. 1
-Art. 19 al. 1, d)
-Art. 19 al. 1, e)
-Art. 19 al. 2
-Art. 19 al. 3
-Art. 19a
-Art. 19a al. 2
-Art. 19b
-Art. 19c
-Art. 19c al. 2
-Art. 19c al. 3
-Art. 19d
-Art. 19e
-Art. 19f
-Art. 19g
-Art. 19g al. 3
-Art. 21
-Art. 22 al. 1
-Art. 22 al. 2
-Art. 23 al. 3
-Art. 24 al. 1
-Art. 24 al. 2
-Art. 26 al. 1
-Art. 26 al. 2
-Art. 26 al. 3
-Art. 27 al. 1
-Art. 27 al. 2
-Titel 7.
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 31 al. 1
 
 Conclus
-01-07-2002
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-05-07-2011
-11-02-2008
-05-07-2011
-05-07-2011
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-05-07-2011
-11-02-2008
-05-07-2011
-05-07-2011
-05-07-2011
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-05-07-2011
-11-02-2008
-05-07-2011
-05-07-2011
-11-02-2008
-11-02-2008
-11-02-2008
-05-07-2011
-11-02-2008
-11-02-2008
-05-07-2011
-05-07-2011
-11-02-2008
-11-02-2008
-11-02-2008
-26-05-2009
-05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-05-07-2011
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-05-07-2011
+27-02-2018
 
 Entrada en vigur
-01-07-2002
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-08-2011
-01-03-2008
-01-08-2011
-01-08-2011
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-08-2011
-01-03-2008
-01-08-2011
-01-08-2011
-01-08-2011
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-08-2011
-01-03-2008
-01-08-2011
-01-08-2011
-01-03-2008
-01-03-2008
-01-03-2008
-01-08-2011
-01-03-2008
-01-03-2008
-01-08-2011
-01-08-2011
-01-03-2008
-01-03-2008
-01-03-2008
-01-06-2009
-01-08-2011
-01-08-2011
-01-08-2011
-01-08-2011
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-08-2011
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-08-2011
+01-03-2018
 
 Modificaziun
 emprima versiun
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-integraziun
-aboliziun
-midada dal titel
-midada
-midada
-midada
-midada
-midada
-midada
-integraziun
-revisiun totala
-aboliziun
-revisiun totala
-midada
-integraziun
-midada
-midada
-aboliziun
-aboliziun
-aboliziun
-midada
-revisiun totala
-revisiun totala
-midada
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-revisiun totala
-midada
-aboliziun
-midada
-midada
-aboliziun
-midada
-aboliziun
-aboliziun
-midada
-midada
-midada
-revisiun totala
-revisiun totala
-integraziun
-integraziun
-midada
 
 Publicaziun en la CUL
--
+2018-004
 
 13
-
-917.400
-Element
-Art. 32
-Art. 33
-Titel 8.
-Art. 34
-Titel 9.
-Art. 35
-Art. 35 al. 2
-Art. 36
-
-14
-
-Conclus
-05-07-2011
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-11-02-2008
-05-07-2011
-11-02-2008
-
-Entrada en vigur
-01-08-2011
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-08-2011
-01-03-2008
-
-Modificaziun
-revisiun totala
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-integraziun
-
-Publicaziun en la CUL
--
