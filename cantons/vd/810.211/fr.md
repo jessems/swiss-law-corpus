@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.211"
 title: "DÉCRET sur la Policlinique médicale universitaire et dispensaire central de Lausanne"
 lang: "fr"
-version: "1957-07-09"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b8cb970a-369f-40e9-9b40-e2fe22924b20/html"
+version: "2018-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/810.211?id=4979765f-e161-4743-8626-6b20cd815c27"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20410"
 format: "portal-html"
 ---
@@ -38,9 +38,9 @@ décrète
 
 ###### Art. 3[^1]
 
-<sup>1</sup> Les organes de la Policlinique sont :
+<sup>1</sup> Les organes de la Policinique sont :
 
-- 1. Le conseil, formé de sept à neuf membres désignés par le Conseil d'Etat, dont au moins un représentant de la commune de Lausanne, un représentant de la Société vaudoise de médecine et un représentant de la Ligue vaudoise contre la tuberculose ;
+- 1. Le conseil, formé de sept à neuf membres, représentatifs de la diversité des missions de la PMU, désignés par le Conseil d'Etat sur la base de leurs compétences et expérience ;
 - 2. le directeur, qui est en même temps professeur de policlinique médicale, nommé par le Conseil d'Etat sur préavis des Départements de l'intérieur et de l'instruction publique et des cultes, après consultation de la Faculté de médecine, du conseil de la Policlinique et du Conseil de santé.
 
 ###### Art. 4
@@ -79,7 +79,7 @@ décrète
 
 <sup>1</sup> La Policlinique engage et rétribue son personnel, sur la base de contrats de travail dont le conseil arrête les conditions générales.
 
-<sup>2</sup> Le Conseil d'Etat règle les conditions de transfert du personnel actuellement soumis au statut général des fonctions publiques cantonales .
+<sup>2</sup> Le Conseil d'Etat règle les conditions de transfert du personnel actuellement soumis au statut général des fonctions publiques cantonales[^6] .
 
 ###### Art. 9
 
