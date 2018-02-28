@@ -4,2571 +4,993 @@ sr: "531.215.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/310"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire d'aliments et de fourrages"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/310/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-310-20170601-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/310/20180301/fr/xml/fedlex-data-admin-ch-eli-cc-2017-310-20180301-fr-xml-1.xml"
+format: "akn"
 ---
 
 531.215.11
-Ordonnance
-sur le stockage obligatoire d’aliments et de fourrages
-du 10 mai 2017 (Etat le 1er juin 2017)
+
+Ordonnance<br>sur le stockage obligatoire d’aliments et de fourrages
+
+du 10 mai 2017 (Etat le 1<sup>er</sup> mars 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 7, al. 1, 8, al. 2, 57, al. 1, et 60, al. 2, de la loi du 17 juin 2016
-sur l’approvisionnement du pays (LAP)1,
+
+vu les art. 7, al. 1, 8, al. 2, 57, al. 1, et 60, al. 2, de la loi du 17 juin 2016 <br>sur l’approvisionnement du pays (LAP)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Principe
 
-Art. 1
+Pour garantir l’approvisionnement du pays, les aliments suivants sont soumis au stockage obligatoire:
 
-Principe
+- a. sucre;
+- b. café;
+- c. riz;
+- d. huiles et corps gras, y compris les produits bruts ou semi-élaborés dont ils sont issus;
+- e. céréales ainsi qu’oléagineux et protéagineux destinés à l’affouragement.
 
-Pour garantir l’approvisionnement du pays, les aliments suivants sont soumis au
-stockage obligatoire:
-a.
+###### Art. 2 Régime du permis d’importation
 
-sucre;
+<sup>1</sup> Quiconque veut importer des marchandises énumérées aux annexes 1 à 5 doit obtenir un permis général d’importation (PGI).
 
-b.
+<sup>2</sup> Le PGI est octroyé par la coopérative Réservesuisse.
 
-café;
+<sup>3</sup>
 
-c.
+Des PGI sont octroyés aux importateurs qui s’engagent:
 
-riz;
+- a. à conclure un contrat de stockage obligatoire, ou
+- b. à fournir à Réservesuisse des prestations financières identiques à celles résultant d’un contrat de stockage obligatoire.
 
-d.
+<sup>4</sup> On peut importer jusqu’à 20 kg de marchandises sans PGI.
 
-huiles et corps gras, y compris les produits bruts ou semi-élaborés dont ils
-sont issus;
-
-e.
-
-céréales ainsi qu’oléagineux et protéagineux destinés à l’affouragement.
-
-Art. 2
-
-Régime du permis d’importation
-
-1 Quiconque veut importer des marchandises énumérées aux annexes 1 à 5 doit
-
-obtenir un permis général d’importation (PGI).
-2 Le PGI est octroyé par la coopérative Réservesuisse.
-3 Des PGI sont octroyés aux importateurs qui s’engagent:
-
-a.
-
-à conclure un contrat de stockage obligatoire, ou
-
-b.
-
-à fournir à Réservesuisse des prestations financières identiques à celles
-résultant d’un contrat de stockage obligatoire.
-
-4 On peut importer jusqu’à 20 kg de marchandises sans PGI.
-
-Art. 3
-
-Refus et retrait de PGI
+###### Art. 3 Refus et retrait de PGI
 
 Réservesuisse peut retirer un PGI à un importateur ou refuser de lui en octroyer un:
-a.
 
-s’il ne remplit pas ou s’il enfreint les charges liées à ce PGI, ou
+- a. s’il ne remplit pas ou s’il enfreint les charges liées à ce PGI, ou
+- b. s’il ne remplit pas ou s’il enfreint les engagements visés à l’art. 2, al. 3, let. b.
 
-RO 2017 3135
-1
-RS 531
+###### Art. 4 Surveillance
 
-1
+L’Office fédéral pour l’approvisionnement économique du pays (OFAE) surveille l’octroi, le retrait et le refus de PGI.
 
-531.215.11
-b.
+###### Art. 5 Libération de l’obligation de contracter
 
-Art. 4
+Toute personne qui importe, par année civile, des quantités inférieures aux seuils mentionnés aux annexes 1 à 4 est libérée de l’obligation de conclure un contrat de stockage si elle s’engage à fournir à Réservesuisse des prestations financières identiques à celles résultant d’un contrat de stockage obligatoire.
 
-Approvisionnement économique
+###### Art. 6 Volume des réserves obligatoires et exigences relatives à la qualité des marchandises entreposées
 
-s’il ne remplit pas ou s’il enfreint les engagements visés à l’art. 2, al. 3,
-let. b.
-Surveillance
+<sup>1</sup>
 
-L’Office fédéral pour l’approvisionnement économique du pays (OFAE) surveille
-l’octroi, le retrait et le refus de PGI.
-Art. 5
+Après avoir consulté les milieux économiques concernés, le Département fédéral de l’économie, de la formation et de la recherche (DEFR) détermine:
 
-Libération de l’obligation de contracter
+- a. les marchandises devant faire l’objet d’un stockage obligatoire;
+- b. le volume des réserves obligatoires et les exigences relatives à la qualité des marchandises entreposées;
+- c. les éléments permettant de calculer le volume des réserves obligatoires pour chaque propriétaire;
+- d. l’ampleur du stockage obligatoire par délégation et du stockage obligatoire en commun.
 
-Toute personne qui importe, par année civile, des quantités inférieures aux seuils
-mentionnés aux annexes 1 à 4 est libérée de l’obligation de conclure un contrat de
-stockage si elle s’engage à fournir à Réservesuisse des prestations financières identiques à celles résultant d’un contrat de stockage obligatoire.
-Art. 6
+<sup>2</sup> Il y a stockage obligatoire par délégation quand le propriétaire d’une réserve obligatoire transfère son obligation de stocker à un tiers.
 
-Volume des réserves obligatoires et exigences relatives à la qualité
-des marchandises entreposées
+<sup>3</sup> Il y a stockage obligatoire en commun quand le propriétaire d’une réserve obligatoire transfère son obligation de stocker à une société chargée essentiellement de constituer et de gérer des réserves obligatoires sur mandat d’une organisation chargée de réserves obligatoires (art. 16, al. 1, LAP).
 
-1 Après avoir consulté les milieux économiques concernés, le Département fédéral
-de l’économie, de la formation et de la recherche (DEFR) détermine:
+###### Art. 7 Coopération entre autorités
 
-a.
+L’Administration fédérale des douanes (AFD) communique à Réservesuisse les données douanières concernant les marchandises énumérées aux annexes 1 à 5.
 
-les marchandises devant faire l’objet d’un stockage obligatoire;
+###### Art. 8 Contrôle
 
-b.
+<sup>1</sup> Le contrôle des réserves obligatoires incombe à Réservesuisse. L’OFAE édicte les directives nécessaires.
 
-le volume des réserves obligatoires et les exigences relatives à la qualité des
-marchandises entreposées;
+<sup>2</sup> L’OFAE contrôle les réserves obligatoires constituées en commun; pour ce faire, il fait appel à des spécialistes de Réservesuisse.
 
-c.
+###### Art. 9 Règlement des cas litigieux
 
-les éléments permettant de calculer le volume des réserves obligatoires pour
-chaque propriétaire;
+Dans les cas litigieux, l’OFAE établit par voie de décision, en s’appuyant sur les déclarations de Réservesuisse:
 
-d.
+- a. l’obligation ou non de conclure un contrat de stockage;
+- b. le moment où la réserve obligatoire doit être constituée;
+- c. la non-obligation de constituer une réserve.
 
-l’ampleur du stockage obligatoire par délégation et du stockage obligatoire
-en commun.
+# Section 2 Dispositions particulières applicables aux céréales et aux fourrages[^2]
 
-2 Il y a stockage obligatoire par délégation quand le propriétaire d’une réserve obli-
+###### Art. 10 Obligation de stocker
 
-gatoire transfère son obligation de stocker à un tiers.
-3 Il y a stockage obligatoire en commun quand le propriétaire d’une réserve obliga-
+<sup>1</sup>
 
-toire transfère son obligation de stocker à une société chargée essentiellement de
-constituer et de gérer des réserves obligatoires sur mandat d’une organisation chargée de réserves obligatoires (art. 16, al. 1, LAP).
-Art. 7
+Est astreint au stockage quiconque:
 
-Coopération entre autorités
+- a. importe ou met pour la première fois sur le marché suisse des céréales mentionnées au ch. 1 de l’annexe 5;
+- b. importe ou, en qualité de minotier transformant des fourrages (minotier), met pour la première fois sur le marché suisse des fourrages mentionnés au ch. 2 de l’annexe 5.[^3]
 
-L’Administration fédérale des douanes (AFD) communique à Réservesuisse les
-données douanières concernant les marchandises énumérées aux annexes 1 à 5.
-Art. 8
+<sup>2</sup> Les enclaves douanières étrangères sont assimilées au territoire national suisse, mais pas les enclaves douanières suisses.
 
-Contrôle
+<sup>3</sup> Les céréales importées qui sont produites dans les zones frontières sises hors du territoire douanier sont considérées comme des céréales suisses.
 
-1 Le contrôle des réserves obligatoires incombe à Réservesuisse. L’OFAE édicte les
+<sup>4</sup> Est libéré de l’obligation de conclure un contrat de stockage l’importateur, le meunier ou le minotier qui, par année civile, importe ou met pour la première fois sur le marché suisse des quantités inférieures aux seuils mentionnés au ch. 3 de l’annexe 5.[^4]
 
-directives nécessaires.
-2 L’OFAE contrôle les réserves obligatoires constituées en commun; pour ce faire, il
+###### Art. 11[^5] Obligations d’informer
 
-fait appel à des spécialistes de Réservesuisse.
+<sup>1</sup> Le meunier qui met pour la première fois sur le marché suisse des céréales mentionnées au ch. 1 de l’annexe 5 doit en informer immédiatement Réservesuisse et lui signaler périodiquement le type et la quantité de céréales mises sur le marché.
 
-2
+<sup>2</sup> Le minotier qui met pour la première fois sur le marché suisse des fourrages mentionnés au ch. 2 de l’annexe 5 doit en informer immédiatement Réservesuisse et lui signaler périodiquement le type et la quantité de fourrages mis sur le marché.
 
-Stockage obligatoire d’aliments et de fourrages. O
+<sup>3</sup> Pour toute conclusion, modification ou résiliation d’un contrat de stockage obligatoire, Réservesuisse communique à l’OFAE le contenu des informations visées aux al. 1 et 2.
 
-Art. 9
+<sup>4</sup> L’OFAE édicte les directives nécessaires.
 
-531.215.11
+# Section 3 Dispositions finales
 
-Règlement des cas litigieux
+###### Art. 12 Exécution de l’ordonnance et modification des annexes
 
-Dans les cas litigieux, l’OFAE établit par voie de décision, en s’appuyant sur les
-déclarations de Réservesuisse:
-a.
+<sup>1</sup> L’OFAE et l’AFD exécutent la présente ordonnance.
 
-l’obligation ou non de conclure un contrat de stockage;
+<sup>2</sup> Le DEFR peut modifier les annexes 1 à 5 après avoir consulté les milieux économiques concernés.
 
-b.
-
-le moment où la réserve obligatoire doit être constituée;
-
-c.
-
-la non-obligation de constituer une réserve.
-
-Section 2
-
-Dispositions particulières applicables aux céréales
-
-Art. 10
-
-Obligation de stocker
-
-1 Est astreinte au stockage toute personne qui importe ou met pour la première fois
-
-sur le marché suisse des céréales mentionnées au ch. 1 de l’annexe 5.
-2 Les enclaves douanières étrangères sont assimilées au territoire national suisse,
-
-mais pas les enclaves douanières suisses.
-3 Les céréales importées qui sont produites dans les zones frontières sises hors du
-
-territoire douanier sont considérées comme des céréales suisses.
-4 Est libéré de l’obligation de stocker l’importateur ou le meunier qui, par année
-
-civile, importe ou met pour la première fois sur le marché suisse une quantité de
-céréales inférieure au seuil mentionné au ch. 3 de l’annexe 5.
-Art. 11
-
-Obligations d’informer
-
-1 Un meunier astreint au stockage doit informer immédiatement Réservesuisse s’il
-
-importe ou met pour la première fois sur le marché suisse des céréales mentionnées
-au ch. 1 de l’annexe 5.
-2 Il doit déclarer périodiquement à Réservesuisse le type et la quantité de marchan-
-
-dises mises sur le marché. L’OFAE édicte les directives nécessaires.
-3 Pour toute conclusion, modification ou résiliation d’un contrat de stockage obliga-
-
-toire, Réservesuisse informe l’OFAE du contenu des déclarations visées à l’al. 2.
-
-Section 3
-
-Dispositions finales
-
-Art. 12
-
-Exécution de l’ordonnance et modification des annexes
-
-1 L’OFAE et l’AFD exécutent la présente ordonnance.
-2 Le DEFR peut modifier les annexes 1 à 5 après avoir consulté les milieux écono-
-
-miques concernés.
-
-3
-
-531.215.11
-Art. 13
-
-Approvisionnement économique
-
-Abrogation d’autres actes
+###### Art. 13 Abrogation d’autres actes
 
 Sont abrogées:
-1.
 
-l’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de
-sucre2;
+- 1. l’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de sucre[^6];
+- 2. l’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de café[^7];
+- 3. l’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de riz comestible[^8];
+- 4. l’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires d’huiles et de graisses comestibles ainsi que de leurs matières premières et produits semi-fabriqués[^9];
+- 5. l’ordonnance du 25 avril 2001 sur le stockage obligatoire de céréales[^10].
 
-2.
+###### Art. 14 Entrée en vigueur
 
-l’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de
-café3;
-
-3.
-
-l’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de
-riz comestible4;
-
-4.
-
-l’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires
-d’huiles et de graisses comestibles ainsi que de leurs matières premières et
-produits semi-fabriqués5;
-
-5.
-
-l’ordonnance du 25 avril 2001 sur le stockage obligatoire de céréales6.
-
-Art. 14
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juin 2017.
-
-2
-3
-4
-5
-
-6
-
-4
-
-[RO 1983 975, 1995 1797, 1996 3280, 1998 478 ch. II, 1999 303 ch. I 1, 2001 2091
-annexe ch. 2, 2003 529 annexe ch. 1 2167 annexe ch. 3, 2011 3331 annexe 3 ch. 2]
-[RO 1983 985, 1999 303 ch. I 4, 2003 2167 annexe ch. 6, 2005 503 annexe ch. 2]
-[RO 1983 978, 1995 1799 ch. I 2, 1999 303 ch. I 2, 2003 2167 annexe ch. 4]
-[RO 1983 981, 1995 1801 4932 art. 3 ch. 1, 1999 303 ch. I 3, 2001 2091 annexe ch. 3,
-2003 2167 annexe ch. 5, 2005 503 annexe ch. 1, 2006 2995 annexe 4 ch. II 1, 2011 3331
-annexe 3 ch. 3]
-[RO 2001 1451 2091 annexe ch. 4, 2003 2167 annexe ch. 7, 2004 639 3865, 2005 503
-annexe ch. 3, 2006 867 annexe ch. 7 2995 annexe 4 ch. II 2, 2007 1469 annexe 4 ch. 12,
-2011 3331 annexe 3 ch. 4 5249]
-
-531.215.11
-
-Stockage obligatoire d’aliments et de fourrages. O
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2017.
 
 Annexe 1
+
 (art. 2, al. 1, et art. 5)
 
-Sucre
-1
+# Sucre
 
-Types de sucre soumis au stockage obligatoire
+## 1 Types de sucre soumis au stockage obligatoire
 
-Numéro du tarif
-douanier7
+| Numéro du tarif douanier<sup>[^11]</sup> | Désignation de la marchandise |
+|---|---|
+| 1701. | Sucres de canne ou de betterave et saccharose chimiquement pur, à l’état solide: |
+| 1200 | – sucre de betterave, brut |
+| 1300 | – sucre de canne, brut, mentionné à la note 2 des sous-positions du chap. 17 du tarif douanier |
+| 1400 | – autres sucres de canne, bruts |
+| 9999 | – autres |
+| 1702. | Autres sucres: |
+| 9019 | – sucre inverti, à l’état solide |
+| 9022 | – sucres de betterave et de canne, caramélisés |
+| 9032 | – sirops de sucres de betterave, de canne et de sucre inverti, non caramélisés |
+| 9033 | – sirops de sucres de betterave et de canne, caramélisés |
 
-Désignation de la marchandise
+## 2 Quantités-seuil impliquant l’obligation de conclure un contrat de stockage
 
-1701.
-
-Sucres de canne ou de betterave et saccharose chimiquement pur,
-à l’état solide:
-– sucre de betterave, brut
-– sucre de canne, brut, mentionné à la note 2 des sous-positions
-du chap. 17 du tarif douanier
-– autres sucres de canne, bruts
-– autres
-
-1200
-1300
-1400
-9999
-1702.
-9019
-9022
-9032
-9033
-
-2
-
-Autres sucres:
-– sucre inverti, à l’état solide
-– sucres de betterave et de canne, caramélisés
-– sirops de sucres de betterave, de canne et de sucre inverti,
-non caramélisés
-– sirops de sucres de betterave et de canne, caramélisés
-
-Quantité-seuil impliquant l’obligation de contracter
-
-Désignation de la marchandise
-
-Quantité
-
-types de sucre énumérés au ch. 1
-
-1800 tonnes
-
-7
-
-RS 632.10, annexe
-
-5
-
-531.215.11
-
-Approvisionnement économique
+| Désignation de la marchandise | Quantité |
+|---|---|
+| Types de sucre selon ch. 1 | 3600 tonnes |
 
 Annexe 2
+
 (art. 2, al. 1, et art. 5)
 
-Café
-1
+# Café
 
-Types de café soumis au stockage obligatoire
+## 1 Types de café soumis au stockage obligatoire
 
-Numéro du tarif douanier8
+| Numéro du tarif douanier<sup>[^12]</sup> | Désignation de la marchandise |
+|---|---|
+| ex 0901. | Café, même torréfié ou décaféiné: |
+| [tab] | – café non torréfié |
+| 1100 | – – non décaféiné |
+| 1200 | – – décaféiné |
+| [tab] | – café torréfié: |
+| 2100 | – – non décaféiné |
+| 2200 | – – décaféiné |
+| 2101. 1100/1219 | Extraits, essences et concentrés de café et préparations à base de ces extraits, essences ou concentrés |
 
-Désignation de la marchandise
+## 2 Quantités-seuil impliquant l’obligation de conclure un contrat de stockage
 
-ex 0901.
-
-Café, même torréfié ou décaféiné:
-– café non torréfié
-– – non décaféiné
-– – décaféiné
-– café torréfié:
-– – non décaféiné
-– – décaféiné
-
-1100
-1200
-2100
-2200
-2101. 1100/1219
-
-2
-
-Extraits, essences et concentrés de café et préparations à base
-de ces extraits, essences ou concentrés
-
-Quantités-seuil impliquant l’obligation de contracter
-
-Désignation de la marchandise
-
-Quantité
-
-café non torréfié
-
-400 tonnes
-
-café torréfié
-
-650 tonnes
-
-8
-
-6
-
-RS 632.10, annexe
-
-531.215.11
-
-Stockage obligatoire d’aliments et de fourrages. O
+| Désignation de la marchandise | Quantité |
+|---|---|
+| café non torréfié | 500 tonnes |
+| café torréfié | 650 tonnes |
 
 Annexe 3
+
 (art. 2, al. 1, et art. 5)
 
-Riz
-1
+# Riz
 
-Types de riz soumis au stockage obligatoire
+## 1 Types de riz soumis au stockage obligatoire
 
-Numéro du tarif
-douanier9
+| Numéro du tarif douanier<sup>[^13]</sup> | Désignation de la marchandise |
+|---|---|
+| 1006.1090 | Riz comestible |
+| 2090 | [tab] |
+| 3090 | [tab] |
+| 4090 | [tab] |
 
-Désignation de la marchandise
+## 2 Quantités-seuil impliquant l’obligation de conclure un contrat de stockage
 
-1006.1090
-2090
-3090
-4090
-
-Riz comestible
-
-2
-
-Quantité-seuil impliquant l’obligation de contracter
-
-Désignation de la marchandise
-
-Quantité
-
-types de riz énumérés au ch. 1
-
-700 tonnes
-
-9
-
-RS 632.10, annexe
-
-7
-
-531.215.11
-
-Approvisionnement économique
+| Désignation de la marchandise | Quantité |
+|---|---|
+| Types de riz selon ch. 1 | 1000 tonnes |
 
 Annexe 4
+
 (art. 2, al. 1, et art. 5)
 
-Huiles et corps gras
-1
+# Huiles et corps gras
 
-Types d’huiles et de corps gras soumis au stockage obligatoire
+## 1 Types d’huiles et de corps gras soumis au stockage obligatoire
 
-Numéro du tarif douanier10
+| Numéro du tarif douanier<sup>[^14]</sup> | Désignation de la marchandise |
+|---|---|
+|  | I |
+|  | Germes de céréales, entiers, aplatis, en flocons ou moulus: |
+| ex 1104. 3011/3039 | – germes de céréales pour la fabrication d’huiles comestibles par pressage ou extraction |
+|  | II |
+|  | Graines et fruits oléagineux, même concassés, pour la fabrication d’huiles et de graisses comestibles par pressage ou extraction: |
+| 1201. 9023/9024 | – fèves de soja, même décortiquées |
+| 1202. 4123/4124, 4223/4224 | – arachides non grillées ni autrement chauffées, même décortiquées |
+| 1203. 0023/0024 | – coprah |
+| 1204. 0023/0024 | – graines de lin |
+| 1205. 1023/1024, 1053/1054, 9023/9024, 9053/9054 | – graines de navette ou de colza, même à faible teneur en acide érucique |
+| 1206. 0023/0024, 0053/0054 | – graines de tournesol, même décortiquées |
+| 1207. 1023/1024 | – noix et amandes de palmiste |
+| 2923/2924 | – graines de coton |
+| 3023/3024 | – graines de ricin |
+| 4023/4024 | – graines de sésame |
+| 5023/5024 | – graines de moutarde |
+| 6023/6024 | – graines de carthame (*Carthamus tinctorius*) |
+| 7023/7024 | – graines de melon |
+| 9114/9115 | – graines de pavot |
+| 9923/9924 | – graines de karité |
+| 9984/9985 | – autres graines et fruits oléagineux |
 
-Désignation de la marchandise
+| Numéro du tarif douanier | Désignation de la marchandise |
+|---|---|
+|  | III |
+|  | Graisses et huiles animales pour l’alimentation humaine: graisse de porc (y compris le saindoux) et graisses de volaille, autres que celles du n<sup>o</sup> 0209 ou 1503: |
+| ex 1501. 1091, 1099 | – saindoux |
+| ex 1501. 2091, 2099 | – autres graisses de porc |
+| ex 1501. 9091, 9099 | – graisses de volaille |
+| ex 1502. 1091/1099, 9091/9099 | Graisses de bovins, ovins ou caprins, brutes ou fondues, même pressées ou extraites à l’aide de solvants |
+| ex 1503. 0091, 0099 | Stéarine solaire, huile de saindoux, oléostéarine, oléomargarine et huile de suif, non émulsionnées, ni mélangées ni autrement préparées |
+| ex 1504. 1098, 1099, 2091, 2099, 3091, 3099 | Graisses, huiles et leurs fractions, de poissons ou de mammifères marins, même raffinées, mais non chimiquement modifiées, sauf huile de foie de morue médicinale |
+| ex 1506. 0091, 0099 | Autres graisses et huiles animales et leurs fractions, même raffinées, mais non chimiquement modifiées |
+|  | IV |
+|  | Huiles végétales, brutes, épurées ou raffinées, mais non chimiquement modifiées, pour l’alimentation humaine: |
+| ex 1507. 1090, 9018, 9019, 9098, 9099 | – huile de soja et ses fractions |
+| ex 1508. 1090, 9018, 9019, 9098, 9099 | – huile d’arachide et ses fractions |
+| ex 1509. 1091, 1099, 9091, 9099 | – huile d’olive et ses fractions |
+| ex 1510. 0091, 0099 | – autres huiles et leurs fractions, obtenues exclusivement à partir d’olives, et mélanges de ces huiles ou fractions avec celles du n<sup>o</sup> 1509 |
+| ex 1511. 1090, 9018, 9019, 9098, 9099 | – huile de palme et ses fractions |
+| ex 1512. 1190, 1918, 1919, 1998, 1999, 2190, 2991, 2999 | – huiles de tournesol, de carthame ou de coton et leurs fractions |
+| ex 1513. 1190, 1918, 1919, 1998, 1999, 2190, 2918, 2919, 2998, 2999 | – huiles de coco (huile de coprah), de palmiste ou de babassu et leurs fractions |
+| ex 1514. 1190, 1991, 1999, 9190,<br>9991, 9999 | – huiles de colza ou de navette, même avec une faible teneur en acide érucique, huile de moutarde et leurs fractions |
+| ex 1515. 1190, 1991, 1999, 2190, 2991, 2999, 3091, 3099, 5019, 5091, 5099, 9013, 9018, 9019, 9028, 9029, 9038, 9039, 9098, 9099 | – autres graisses et huiles végétales (y compris huile de jojoba) et leurs fractions, fixes |
+|  | V |
+| ex 1516. 1091, 1099,<br>2093, 2098 | Graisses et huiles animales ou végétales et leurs fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées, pour l’alimentation humaine |
+|  | VI |
+| ex 1517. 1062/1098, 9062/9099 | Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou huiles du présent chapitre, autres que les graisses et huiles alimentaires et leurs fractions du n<sup>o</sup> 1516, pour l’alimentation humaine |
 
-I
-ex 1104. 3011/3039
+## 2 Quantités-seuil impliquant l’obligation de conclure un contrat de stockage
 
-Germes de céréales, entiers, aplatis, en flocons ou moulus:
-– germes de céréales pour la fabrication d’huiles comestibles par pressage ou extraction
-II
-
-1201. 9023/9024
-1202. 4123/4124,
-4223/4224
-1203. 0023/0024
-1204. 0023/0024
-1205. 1023/1024,
-1053/1054,
-9023/9024,
-9053/9054
-1206. 0023/0024,
-0053/0054
-1207. 1023/1024
-2923/2924
-3023/3024
-4023/4024
-5023/5024
-6023/6024
-7023/7024
-9114/9115
-9923/9924
-9984/9985
-
-10
-
-8
-
-RS 632.10, annexe
-
-Graines et fruits oléagineux, même concassés, pour la fabrication d’huiles et de graisses comestibles par pressage ou
-extraction:
-– fèves de soja, même décortiquées
-– arachides non grillées ni autrement chauffées, même
-décortiquées
-– coprah
-– graines de lin
-– graines de navette ou de colza, même à faible teneur en
-acide érucique
-– graines de tournesol, même décortiquées
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-noix et amandes de palmiste
-graines de coton
-graines de ricin
-graines de sésame
-graines de moutarde
-graines de carthame (Carthamus tinctorius)
-graines de melon
-graines de pavot
-graines de karité
-autres graines et fruits oléagineux
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-Numéro du tarif douanier
-
-531.215.11
-
-Désignation de la marchandise
-
-III
-Graisses et huiles animales pour l’alimentation humaine:
-graisse de porc (y compris le saindoux) et graisses
-de volaille, autres que celles du no 0209 ou 1503:
-ex 1501. 1091, 1099 – saindoux
-ex 1501. 2091, 2099 – autres graisses de porc
-ex 1501. 9091, 9099 – graisses de volaille
-ex 1502. 1091/1099, Graisses de bovins, ovins ou caprins, brutes ou fondues,
-9091/9099 même pressées ou extraites à l’aide de solvants
-ex 1503. 0091, 0099 Stéarine solaire, huile de saindoux, oléostéarine, oléomargarine et huile de suif, non émulsionnées, ni mélangées ni
-autrement préparées
-ex 1504. 1098, 1099, Graisses, huiles et leurs fractions, de poissons ou de mammi2091, 2099, fères marins, même raffinées, mais non chimiquement modi3091, 3099 fiées, sauf huile de foie de morue médicinale
-ex 1506. 0091, 0099 Autres graisses et huiles animales et leurs fractions,
-même raffinées, mais non chimiquement modifiées
-IV
-Huiles végétales, brutes, épurées ou raffinées, mais non
-chimiquement modifiées, pour l’alimentation humaine:
-ex 1507. 1090, 9018, – huile de soja et ses fractions
-9019, 9098,
-9099
-ex 1508. 1090, 9018, – huile d’arachide et ses fractions
-9019, 9098,
-9099
-ex 1509. 1091, 1099, – huile d’olive et ses fractions
-9091, 9099
-ex 1510. 0091, 0099 – autres huiles et leurs fractions, obtenues exclusivement à
-partir d’olives, et mélanges de ces huiles ou fractions
-avec celles du no 1509
-ex 1511. 1090, 9018, – huile de palme et ses fractions
-9019, 9098,
-9099
-ex 1512. 1190, 1918, – huiles de tournesol, de carthame ou de coton et leurs
-1919, 1998,
-fractions
-1999, 2190,
-2991, 2999
-ex 1513. 1190, 1918, – huiles de coco (huile de coprah), de palmiste ou de babas1919, 1998,
-su et leurs fractions
-1999, 2190,
-2918, 2919,
-2998, 2999
-9
-
-531.215.11
-
-Numéro du tarif douanier
-
-Approvisionnement économique
-
-Désignation de la marchandise
-
-ex 1514. 1190, 1991, – huiles de colza ou de navette, même avec une faible
-1999, 9190,
-teneur en acide érucique, huile de moutarde et leurs frac9991, 9999
-tions
-ex 1515. 1190, 1991, – autres graisses et huiles végétales (y compris huile
-1999, 2190,
-de jojoba) et leurs fractions, fixes
-2991, 2999,
-3091, 3099,
-5019, 5091,
-5099, 9013,
-9018, 9019,
-9028, 9029,
-9038, 9039,
-9098, 9099
-V
-ex 1516. 1091, 1099, Graisses et huiles animales ou végétales et leurs fractions,
-2093, 2098 partiellement ou totalement hydrogénées, interestérifiées,
-réestérifiées ou élaïdinisées, même raffinées, mais non
-autrement préparées, pour l’alimentation humaine
-VI
-ex 1517. 1062/1098,
-9062/9099
-
-2
-
-Margarine; mélanges ou préparations alimentaires de
-graisses ou d’huiles animales ou végétales ou de fractions de
-différentes graisses ou huiles du présent chapitre, autres que
-les graisses et huiles alimentaires et leurs fractions du
-no 1516, pour l’alimentation humaine
-
-Quantités-seuil impliquant l’obligation de contracter
-
-Désignation de la marchandise
-
-Quantité permettant une libération de l’obligation
-de contracter
-
-types d’huiles et de corps gras énumérés
-au ch. 1:
-germes de céréales, entiers, aplatis, en flocons 1500 tonnes
-ou moulus; graines et fruits oléagineux, même
-concassés, pour la fabrication d’huiles et de
-graisses comestibles par pressage ou extraction
-
-10
-
-531.215.11
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-Désignation de la marchandise
-
-Quantité permettant une libération de l’obligation
-de contracter
-
-graisses et huiles animales pour l’alimentation
-humaine: graisse de porc (y compris le saindoux) et graisses de volaille, autres que celles
-du no 0209 ou 1503;
-
-700 tonnes
-
-huiles végétales, brutes, épurées ou raffinées,
-mais non chimiquement modifiées, pour
-l’alimentation humaine;
-graisses et huiles animales ou végétales et leurs
-fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées, pour l’alimentation humaine;
-margarine; mélanges ou préparations alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou
-huiles du présent chapitre, autres que les graisses
-et huiles alimentaires et leurs fractions du
-no 1516, pour l’alimentation humaine.
-
-11
-
-531.215.11
-
-Approvisionnement économique
+| Désignation de la marchandise | Quantité permettant une libération de l’obligation de conclure un contrat de stockage |
+|---|---|
+| Types d’huile et de corps gras selon ch. 1: |  |
+| germes de céréales, entiers, aplatis, en flocons ou moulus; graines et fruits oléagineux, même concassés, pour la fabrication d’huiles et de graisses comestibles par pressage ou extraction | 1500 tonnes |
+| graisses et huiles animales pour l’alimentation humaine: graisse de porc (y compris le saindoux) et graisses de volaille, autres que celles du n<sup>o</sup> 0209 ou 1503; huiles végétales, brutes, épurées ou raffinées, mais non chimiquement modifiées, pour l’alimentation humaine; graisses et huiles animales ou végétales et leurs fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées, pour l’alimentation humaine; margarine; mélanges ou préparations alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou huiles du présent chapitre, autres que les graisses et huiles alimentaires et leurs fractions du n<sup>o</sup> 1516, pour l’alimentation humaine. | 1000 tonnes |
 
 Annexe 5
+
 (art. 2, al. 1, et art. 5)
 
-Céréales et fourrages
-1
-
-Types de céréales soumis au stockage obligatoire
-
-Numéro du tarif
-douanier11
-
-Désignation de la marchandise
-
-1001.
-
-Froment (blé) et méteil:
-– froment (blé) dur, pour l’alimentation humaine, importé dans
-les limites du contingent tarifaire (c. no 26)12
-– autres, non dénaturés, importés dans les limites du contingent
-tarifaire (c. no 27)13
-
-1921
-9921
-1002. 9021
-
-Seigle, pour l’alimentation humaine, importé dans les limites
-du contingent tarifaire (c. no 27)
-
-1007. 9021
-
-Sorgho à grains, pour l’alimentation humaine, importé dans
-les limites du contingent tarifaire (c. no 27)
-
-1008.
-
-Sarrasin, millet, triticale et autres céréales:
-– millet, pour l’alimentation humaine, importé dans les limites
-du contingent tarifaire (c. no 27)
-– fonio (Digitaria spp.), pour l’alimentation humaine, importé dans
-les limites du contingent tarifaire (c. no 27)
-– quinoa (Chenopodium quinoa), pour l’alimentation humaine,
-importé dans les limites du contingent tarifaire (c. no 27)
-– triticale, pour l’alimentation humaine, importé dans les limites
-du contingent tarifaire (c. no 27)
-– autres céréales, pour l’alimentation humaine, importées dans
-les limites du contingent tarifaire (c. no 27)
-
-2921
-4021
-5021
-6031
-9023
-
-11
-12
-13
-
-12
-
-RS 632.10, annexe
-C. no 26 contingent pour froment (blé) dur 110 000 t max./an
-C. no 27 contingent pour froment (blé) tendre 70 000 t max./an
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-2
-
-531.215.11
-
-Fourrages (oléagineux et protéagineux) soumis au stockage
-obligatoire
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-0505. 9011
-
-Poudres et déchets de plumes ou de parties de plumes, pour
-l’alimentation des animaux
-
-0508. 0091
-
-Carapaces de crevettes, même moulues, pour l’alimentation des
-animaux
-
-0511.
-
-Produits d’origine animale, non dénommés ni compris ailleurs;
-animaux morts des chap. 1 ou 3, impropres à l’alimentation humaine:
-– produits de poissons ou de crustacés, mollusques ou autres invertébrés aquatiques; animaux morts du chap. 3;
-– petits poissons (sauf les poissons frais, salés ou congelés), crustacés et mollusques,
-– même moulus, pour l’alimentation des animaux
-– autres, pour l’alimentation des animaux:
-– sang animal
-– autres
-
-9110
-
-9911
-9919
-0708. 9010
-
-Graines de guarées, pour l’alimentation des animaux
-
-0709. 9991
-
-Maïs doux, pour l’alimentation des animaux
-
-0712. 9070
-
-Maïs doux, pour l’alimentation des animaux
-
-0713.
-
-Légumes secs, écossés, même décortiqués ou concassés:
-– pois (Pisum sativum):
-– – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – autres, pour l’alimentation des animaux
-– pois chiches:
-– – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – autres, pour l’alimentation des animaux
-– haricots (Vigna spp., Phaseolus spp.):
-– – haricots des espèces Vigna mungo (L.) Hepper ou Vigna
-radiata (L.) Wilczek:
-– – – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – – autres, pour l’alimentation des animaux
-– – haricots «petits rouges» (haricots Adzuki) (Phaseolus ou
-Vigna angularis):
-– – – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – – autres, pour l’alimentation des animaux
-
-1011
-1091
-2011
-2091
-
-3111
-3191
-3211
-3291
-
-13
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-9081
-
-– – haricots communs (Phaseolus vulgaris):
-– – – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – – autres, pour l’alimentation des animaux
-– – pois Bambara (pois de terre) (Vigna subterranea ou Voandzeia
-subterranea):
-– – – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – – autres, pour l’alimentation des animaux
-– – dolique à œil noir (pois du Brésil, Niébé) (Vigna unguiculata):
-– – – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – – autres, pour l’alimentation des animaux
-– – autres:
-– – – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – – autres, pour l’alimentation des animaux
-– lentilles:
-– – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – autres, pour l’alimentation des animaux
-– fèves (Vicia faba var. major) et féveroles (Vicia faba var. equina,
-Vicia faba var. minor):
-– – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – autres, pour l’alimentation des animaux
-– pois d’Ambrevade ou pois d’Angole (Cajanus cajan):
-– – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – autres, pour l’alimentation des animaux
-– autres:
-– – en grains entiers, non transformés, pour l’alimentation des
-animaux
-– – autres, pour l’alimentation des animaux
-
-1010
-2010
-3010
-4010
-5010
-9020
-
-Racines de manioc, d’arrow-root ou de salep, topinambours, patates
-douces et racines et tubercules similaires à haute teneur en fécule ou
-en inuline, frais, réfrigérés, congelés ou séchés, même débités en
-morceaux ou agglomérés sous forme de pellets; moelle de sagoutier:
-– racines de manioc pour l’alimentation des animaux
-– patates douces pour l’alimentation des animaux
-– ignames (Dioscorea spp.), pour l’alimentation des animaux
-– colocases (Colocasia spp.), pour l’alimentation des animaux
-– yautias (Xanthosoma spp.), pour l’alimentation des animaux
-– autres, pour l’alimentation des l’alimentation des animaux
-
-3311
-3391
-3411
-3491
-3511
-3591
-3911
-3991
-4011
-4091
-5012
-5091
-6011
-6091
-9021
-
-0714.
-
-14
-
-Approvisionnement économique
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-0802.
-
-Autres fruits à coques, frais ou secs, même sans leurs coques ou
-décortiqués:
-– noisettes (Corylus spp.):
-– – en coques:
-– – – pour l’alimentation des animaux
-– – – pour l’extraction d’huile
-– – sans coques:
-– – – pour l’alimentation des animaux
-– – – pour l’extraction d’huile
-– noix communes:
-– – en coques:
-– – – pour l’alimentation des animaux
-– – – pour l’extraction d’huile
-– – sans coques:
-– – – pour l’alimentation des animaux
-– – – pour l’extraction d’huile
-
-2110
-2120
-2210
-2220
-3110
-3120
-3210
-3220
-0813.
-4081
-4092
-
-5012
-5021
-5081
-
-5092
-
-Fruits séchés autres que ceux des nos 0801 à 0806; mélanges de fruits
-séchés ou de fruits à coques du présent chapitre:
-– fruits à coques, autres, en grains entiers, pour l’alimentation des
-animaux
-– autres, pour l’alimentation des animaux
-– mélanges de fruits séchés ou de fruits à coques du présent chapitre:
-– – de fruits à coques des nos 0801 ou 0802:
-– – – d’amandes et/ou de noix communes avec une fraction
-massique dépassant les 50 %:
-– – – – contenant des noisettes et/ou noix communes, pour
-l’alimentation des animaux
-– – – autres:
-– – – – contenant des noisettes et/ou noix communes, pour
-l’alimentation des animaux
-– – autres:
-– – – d’une fraction massique supérieure à 40 % pour les pruneaux mais inférieure, en totalité, à 20 % pour les abricots
-et/ou fruits à pépins, pour l’alimentation des animaux:
-– – – autres:
-– – – – contenant des fruits des nos 0813.4081 au 0813.4099
-pour l’alimentation des animaux
-
-0901. 9011
-
-Coques et pellicules de café, pour l’alimentation des animaux
-
-1001.
-
-Froment (blé) et méteil:
-– blé dur, pour l’alimentation des animaux:
-– – contenant d’autres céréales du chap. 10
-– – autre
-
-1931
-1939
-
-15
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-9931
-9939
-
-– blé tendre (y compris épeautre) et méteil, pour l’alimentation des
-animaux:
-– – contenant d’autres céréales du chap. 10
-– – autres
-
-9031
-9039
-
-Seigle:
-– seigle, pour l’alimentation des animaux:
-– – contenant d’autres céréales du chap. 10
-– – autre
-
-1002.
-
-1003.
-9051
-9059
-
-Orge:
-– prémaltée ou pour la fabrication d’orge prémaltée
-– autre, pour l’alimentation des animaux:
-– – contenant d’autres céréales du chap. 10
-– – autre
-
-9031
-9039
-
-Avoine:
-avoine, pour l’alimentation des animaux
-– contenant d’autres céréales du chap. 10
-– autre
-
-9031
-9039
-
-Maïs:
-maïs, pour l’alimentation des animaux
-– contenant d’autres céréales du chap. 10
-– autre
-
-9020
-
-1004.
-
-1005.
-
-1006.
-
-4021
-4029
-
-Riz:
-– riz en paille (riz paddy), pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-– riz décortiqué (riz cargo ou riz brun), pour l’alimentation des
-animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-– riz semi-blanchi ou blanchi, même poli ou glacé, pour
-l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-– riz en brisures, pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-
-9031
-9039
-
-Sorgho à grains:
-– sorgho à grains pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-
-1021
-1029
-2021
-2029
-3021
-3029
-
-1007.
-
-16
-
-Approvisionnement économique
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-1008.
-
-9035
-9037
-
-Sarrasin, millet et alpiste; autres céréales:
-– sarrasin, pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-– millet, pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autres
-– alpiste, pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autres
-– fonio (Digitaria spp.), pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-– quinoa (Chenopodium quinoa), pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autres
-– triticale, pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-– autres céréales, pour l’alimentation des animaux
-– – contenant d’autres céréales du chap. 10
-– – autre
-
-0051
-0059
-
-Farine de froment (blé) ou de méteil:
-– farine de gonflement, pour l’alimentation des animaux
-– autre farine, pour l’alimentation des animaux
-
-1031
-1039
-2931
-2939
-3031
-3039
-4031
-4039
-5031
-5039
-6041
-6049
-
-1101.
-
-1102.
-9045
-9046
-2020
-9013
-9052
-9062
-1103.
-1112
-1192
-1320
-
-Farine de céréales autres que de froment (blé) ou de méteil:
-– farine de seigle:
-– – farine de gonflement, pour l’alimentation des animaux
-– – autre, pour l’alimentation des animaux
-– farine de maïs:
-– – pour l’alimentation des animaux
-– autre:
-– – de triticale, pour l’alimentation des animaux
-– – de riz, pour l’alimentation des animaux
-– – autre, pour l’alimentation des animaux
-Gruaux, semoules et agglomérés sous forme de pellets, de céréales:
-– gruaux et semoules:
-– – de froment (blé):
-– – – semoule de blé dur, en récipient de plus de 5 kg, pour
-l’alimentation des animaux
-– – – autres, pour l’alimentation des animaux
-– – de maïs, pour l’alimentation des animaux
-
-17
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-1912
-1922
-1932
-1993
-2012
-2022
-2092
-1104.
-
-Désignation de la marchandise
-
-– – d’autres céréales:
-– – – de seigle, de méteil ou de triticale, pour l’alimentation des
-animaux
-– – – d’avoine, pour l’alimentation des animaux
-– – – de riz, pour l’alimentation des animaux
-– – – d’autres céréales, pour l’alimentation des animaux
-– agglomérés sous forme de pellets:
-– – de froment, pour l’alimentation des animaux
-– – de seigle, de méteil ou de triticale, pour l’alimentation des
-animaux
-– – d’autres céréales, pour l’alimentation des animaux
-
-3093
-
-Grains de céréales autrement transformés (mondés, aplatis, en flocons, perlés, tranchés ou concassés, p. ex ), sauf riz du no 1006;
-germes de céréales, entiers, aplatis, en flocons ou moulus:
-– d’avoine, pour l’alimentation des animaux
-– d’autres céréales:
-– – de froment (blé), de seigle, de méteil ou de triticale, pour
-l’alimentation des animaux
-– – d’orge, pour l’alimentation des animaux
-– – d’autres céréales, pour l’alimentation des animaux
-– autres grains transformés (mondés, perlés, tranchés ou concassés,
-p. ex.):
-– – d’avoine, pour l’alimentation des animaux
-– – de maïs, pour l’alimentation des animaux
-– – d’autres céréales:
-– – – de froment (blé), de seigle, de méteil ou de triticale, pour
-l’alimentation des animaux
-– – – de millet, pour l’alimentation des animaux
-– – – d’orge, pour l’alimentation des animaux
-– – – d’autres céréales, pour l’alimentation des animaux
-– – – germes de maïs:
-– – – – pour entreprises d’extraction
-– – – – pour entreprises de pressage
-– – – germes de froment (blé)
-– – – autres
-– – pour la fabrication d’huiles ou graisses pour l’alimentation des
-animaux
-– – de froment (y compris l’épeautre), de seigle, de méteil ou de
-triticale, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-
-1021
-
-Farine, semoule, poudre, flocons, granulés et agglomérés sous forme
-de pellets, de pommes de terre:
-– farine, semoule et poudre, pour l’alimentation des animaux
-
-1220
-1912
-1922
-1993
-2230
-2320
-2912
-2923
-2933
-2993
-3011
-3012
-3021
-3039
-3070
-3081
-
-1105.
-
-18
-
-Approvisionnement économique
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-Numéro du tarif
-douanier
-
-2021
-1106.
-1010
-2010
-3010
-1107.
-
-531.215.11
-
-Désignation de la marchandise
-
-– flocons, granulés et agglomérés sous forme de pellets, pour
-l’alimentation des animaux
-Farines, semoules et poudres des légumes à cosse secs du no 0713,
-de sagou ou des racines ou tubercules du no 0714 et des produits du
-chap. 8:
-– des légumes à cosse secs du no 0713, pour l’alimentation des
-animaux
-– de sagou ou des racines ou tubercules du no 0714, pour
-l’alimentation des animaux
-– des produits du chap. 8, pour l’alimentation des animaux
-
-2012
-2013
-2094
-
-Malt, même torréfié:
-– non torréfié:
-– – non concassé:
-– – – pour l’alimentation humaine
-– – – pour l’alimentation des animaux
-– – autre, pour l’alimentation des animaux
-– torréfié:
-– – non concassé:
-– – – pour l’alimentation humaine
-– – – pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-
-1120
-1220
-1320
-1420
-1912
-1992
-2020
-
-Amidons et fécules; inuline:
-– amidons et fécules:
-– – amidon de froment (blé), pour l’alimentation des animaux
-– – amidon de maïs, pour l’alimentation des animaux
-– – fécule de pommes de terre, pour l’alimentation des animaux
-– – fécule de manioc (cassave), pour l’alimentation des animaux
-– – amidon du riz, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-– inuline, pour l’alimentation des animaux
-
-1012
-1013
-1094
-
-1108.
-
-1201.
-9010
-9021
-9023
-9024
-9026
-9027
-
-Fèves de soja, même concassées:
-– pour l’alimentation des animaux, à des fins autres que l’extraction
-d’huile
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-
-19
-
-531.215.11
-
-Approvisionnement économique
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-1202.
-
-Arachides non grillées ni autrement cuites, même décortiquées ou
-concassées:
-– en coques:
-– – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – pour l’extraction d’huile:
-– – – pour l’alimentation des animaux
-– – – pour la fabrication d’huile comestible:
-– – – – par extraction
-– – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-– décortiquées, ou concassées:
-– – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – pour l’extraction d’huile:
-– – – pour l’alimentation des animaux
-– – – pour la fabrication d’huile comestible:
-– – – – par extraction
-– – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-
-4110
-4121
-4123
-4124
-4126
-4127
-4210
-4221
-4223
-4224
-4226
-4227
-1203.
-0010
-0021
-0023
-0024
-0026
-0027
-1204.
-0010
-0021
-0023
-0024
-
-20
-
-Coprah:
-– pour l’alimentation des animaux, à des fins autres que l’extraction
-d’huile
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-Graines de lin, même concassées:
-– pour l’alimentation des animaux, à des fins autres que l’extraction
-d’huile
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-Numéro du tarif
-douanier
-
-0026
-0027
-1205.
-1010
-1021
-1023
-1024
-1026
-1027
-1040
-1051
-1053
-1054
-1056
-1057
-9010
-9021
-9023
-9024
-9026
-9027
-9040
-9051
-
-531.215.11
-
-Désignation de la marchandise
-
-– – autres:
-– – – par extraction
-– – – par pressage
-Graines de navette ou de colza, même concassées:
-– graines de navette ou de colza à faible teneur en acide érucique
-– – graines de navette:
-– – – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – – pour l’extraction d’huile:
-– – – – pour l’alimentation des animaux
-– – – – pour la fabrication d’huile comestible:
-– – – – – par extraction
-– – – – – par pressage
-– – – – autres:
-– – – – – par extraction
-– – – – – par pressage
-– – graines de colza:
-– – – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – – pour l’extraction d’huile:
-– – – – pour l’alimentation des animaux
-– – – – pour la fabrication d’huile comestible:
-– – – – – par extraction
-– – – – – par pressage
-– – – – autres:
-– – – – – par extraction
-– – – – – par pressage
-– autres:
-– – graines de navette:
-– – – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – – pour l’extraction d’huile:
-– – – – pour l’alimentation des animaux
-– – – – pour la fabrication d’huile comestible:
-– – – – – par extraction
-– – – – – par pressage
-– – – – autres:
-– – – – – par extraction
-– – – – – par pressage
-– – graines de colza:
-– – – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – – pour l’extraction d’huile:
-– – – – pour l’alimentation des animaux
-
-21
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-9053
-9054
-9056
-9057
-1206.
-0010
-0021
-0023
-0024
-0026
-0027
-0040
-0041
-0053
-0054
-0056
-0057
-1207.
-1010
-1021
-1023
-1024
-1026
-1027
-2910
-
-22
-
-Approvisionnement économique
-
-Désignation de la marchandise
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-pour la fabrication d’huile comestible:
-– par extraction
-– par pressage
-autres:
-– par extraction
-– par pressage
-
-Graines de tournesol, même concassées:
-– non décortiquées:
-– – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – pour l’extraction d’huile:
-– – – pour l’alimentation des animaux
-– – – pour la fabrication d’huile comestible:
-– – – – par extraction
-– – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-– décortiquées:
-– – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – pour l’extraction d’huile:
-– – – pour l’alimentation des animaux
-– – – pour la fabrication d’huile comestible:
-– – – – par extraction
-– – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-Autres graines et fruits oléagineux, même concassés:
-– noix et amandes de palmiste:
-– – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– – pour l’extraction d’huile
-– – – pour l’alimentation des animaux
-– – – pour la fabrication d’huile comestible:
-– – – – par extraction
-– – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-– graines de coton:
-– – pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-Numéro du tarif
-douanier
-
-2921
-2923
-2924
-2926
-2927
-3010
-3021
-3023
-3024
-3026
-3027
-4010
-4021
-4023
-4024
-4026
-4027
-5010
-5021
-5023
-5024
-5026
-5027
-6010
-
-531.215.11
-
-Désignation de la marchandise
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-graines de ricin:
-– pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-graines de sésame:
-– pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-graines de moutarde:
-– pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-graines de carthame (Carthamus tinctorius):
-– pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-
-23
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-6021
-6023
-6024
-6026
-6027
-7010
-7021
-7023
-7024
-7026
-7027
-9111
-9113
-9114
-9115
-9116
-9117
-9921
-9922
-9923
-9924
-9925
-9926
-
-24
-
-Approvisionnement économique
-
-Désignation de la marchandise
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-graines de melon:
-– pour l’alimentation des animaux, à des fins autres que
-l’extraction d’huile
-– pour l’extraction d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-autres:
-– graines de pavot:
-– – pour l’alimentation des animaux, à des fins autres que
-l’extractiond’huile
-– – pour l’extraction d’huile:
-– – – pour l’alimentation des animaux
-– – – pour la fabrication d’huile comestible:
-– – – – par extraction
-– – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-– autres:
-– – graines de karité:
-– – – pour l’alimentation des animaux, à des fins autres que
-l’extractiond’huile
-– – – pour l’extraction d’huile:
-– – – – pour l’alimentation des animaux
-– – – – pour la fabrication d’huile comestible:
-– – – – – par extraction
-– – – – – par pressage
-– – – – autres:
-– – – – – par extraction
-– – – – – par pressage
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-Numéro du tarif
-douanier
-
-531.215.11
-
-Désignation de la marchandise
-
-9986
-9987
-
-– – – autres:
-– – – – pour l’alimentation des animaux, à des fins autres que
-l’extractiond’huile
-– – – – pour l’extraction d’huile:
-– – – – – pour l’alimentation des animaux
-– – – – – pour la fabrication d’huile comestible:
-– – – – – – par extraction
-– – – – – – par pressage
-– – – – – autres:
-– – – – – – par extraction
-– – – – – – par pressage
-
-1010
-9010
-
-Farine de graines ou de fruits oléagineux, autre que la farine de
-moutarde:
-– de fèves de soja, pour l’alimentation des animaux
-– autre, pour l’alimentation des animaux
-
-9981
-9983
-9984
-9985
-
-1208.
-
-1209.
-1010
-2911
-9911
-9991
-1212.
-
-2910
-9110
-9291
-9310
-9410
-9920
-1213. 0099
-
-Graines, fruits et spores à ensemencer:
-– graines de betteraves à sucre:
-– – graines de betteraves à sucre, pour l’alimentation des animaux
-– – graines fourragères
-– – autres, de vesces et de lupins, pour l’alimentation des animaux
-– autres:
-– – graines de tamarins, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-Caroubes, algues, betteraves à sucre et cannes à sucre, fraîches,
-réfrigérées, congelées ou séchées, même pulvérisées; noyaux et
-amandes de fruits et autres produits végétaux (y compris les racines
-de chicorée non torréfiées de la variété Cichorium intybus sativum)
-servant principalement à l’alimentation humaine, non dénommés ni
-compris ailleurs:
-– algues, farines pour l’alimentation des animaux
-– autres:
-– – betteraves à sucre, pour l’alimentation des animaux
-– – caroubes (sauf graines entières), même sous forme de poudre
-(y compris la farine de graines), pour l’alimentation des animaux
-– – cannes à sucre, pour l’alimentation des animaux
-– – racines de chicorée, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-Pailles et balles de céréales brutes, même hachées, moulues, pressées
-ou agglomérées sous forme de pellets, autres, pour l’alimentation des
-animaux
-
-25
-
-531.215.11
-
-Approvisionnement économique
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-1214.
-
-Rutabagas, betteraves fourragères, racines fourragères, foin, luzerne,
-trèfle, sainfoin, choux fourragers, lupin, vesces et produits fourragers
-similaires, même agglomérés sous forme de pellets:
-– farine et agglomérés sous forme de pellets, de luzerne, pour
-l’alimentation des animaux
-– autres, pour l’alimentation des animaux
-
-1010
-9019
-1404. 9010
-
-Produits végétaux non dénommés ni compris ailleurs, noyaux de
-dattes, leurs produits et déchets ainsi que les brisures de guarée pour
-l’alimentation des animaux
-
-1501.
-
-Graisses de porc (y compris le saindoux) et graisses de volailles,
-autres que celles des nos 0209 ou 1503:
-– saindoux, pour l’alimentation des animaux:
-– – brut
-– – autre
-– autres graisses de porc, pour l’alimentation des animaux:
-– – brut
-– – autre
-– autres, pour l’alimentation des animaux:
-– – brut
-– – autre
-
-1011
-1019
-2011
-2019
-9011
-9019
-1502.
-1011
-1019
-9011
-9012
-9019
-
-Graisses des animaux des espèces bovine, ovine ou caprine, autres
-que celles du no 1503, pour l’alimentation des animaux:
-– suif:
-– – brut
-– – autre
-– autres, non fondues ni autrement extraites
-– autres:
-– – brutes
-– – autres
-
-1503. 0010
-
-Stéarine solaire, huile de saindoux, oléostéarine, oléomargarine et
-huile de suif, non émulsionnées, ni mélangées ni autrement préparées, pour l’alimentation des animaux
-
-1504.
-
-Graisses, huiles et leurs fractions, de poissons ou mammifères marins, même raffinées, mais non chimiquement modifiées:
-– huiles de foie de poissons et leurs fractions, pour l’alimentation
-des animaux
-– graisses et huiles de poissons et leurs fractions, autres que les
-huiles de foie, pour l’alimentation des animaux
-– graisses et huiles de mammifères marins et leurs fractions, pour
-l’alimentation des animaux
-
-1091
-2010
-3010
-
-26
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-1505.
-
-Graisse de suint et substances grasses dérivées, y compris la lanoline:
-– graisse de suint brute (suintine), pour l’alimentation des animaux
-– autres, pour l’alimentation des animaux
-
-0011
-0091
-1506.
-0011
-0012
-0019
-1507.
-1010
-9011
-9091
-1508.
-
-Autres graisses et huiles animales et leurs fractions, même raffinées,
-mais non chimiquement modifiées, pour l’alimentation des animaux:
-– non fondues ni autrement extraites
-– autres:
-– – brutes
-– – autres
-Huile de soja et ses fractions, même raffinées, mais non chimiquement modifiées:
-– huile brute, même dégommée, pour l’alimentation des animaux
-– autres:
-– – fractions ayant un point de fusion situé au-dessus de celui de
-l’huile de soja, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-
-9091
-
-Huile d’arachide et ses fractions, même raffinées, mais non chimiquement modifiées:
-– huile brute, pour l’alimentation des animaux
-– autres:
-– – fractions ayant un point de fusion situé au-dessus de celui de
-l’huile d’arachide, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-
-1010
-9010
-
-Huile d’olive et ses fractions, même raffinées, mais non chimiquement modifiées:
-– vierges, pour l’alimentation des animaux
-– autres, pour l’alimentation des animaux
-
-1010
-9011
-
-1509.
-
-1510. 0010
-
-Autres huiles et leurs fractions, obtenues exclusivement à partir
-d’olives, même raffinées, mais non chimiquement modifiées et
-mélanges de ces huiles ou fractions avec des huiles ou fractions du
-no 1509, pour l’alimentation des animaux
-
-1511.
-
-Huile de palme et ses fractions, même raffinées, mais non chimiquement modifiées:
-– huile brute, pour l’alimentation des animaux
-– autres:
-– – fractions ayant un point de fusion supérieur à celui de l’huile
-de palme, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-
-1010
-9011
-9091
-
-27
-
-531.215.11
-
-Approvisionnement économique
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-1512.
-
-Huiles de tournesol, de carthame ou de coton et leurs fractions,
-même raffinées, mais non chimiquement modifiées:
-– huiles de tournesol ou de carthame et leurs fractions:
-– – huiles brutes, pour l’alimentation des animaux
-– – autres:
-– – – fractions ayant un point de fusion supérieur à celui de
-l’huile de tournesol ou de carthame, pour l’alimentation des
-animaux
-– – – autres, pour l’alimentation des animaux
-– huile de coton et ses fractions:
-– – huile brute, même sans gossipol, pour l’alimentation des
-animaux
-– – autres, pour l’alimentation des animaux
-
-1110
-1911
-1991
-2110
-2910
-1513.
-1110
-1911
-1991
-2110
-2911
-2991
-1514.
-
-1110
-1910
-9110
-9910
-
-28
-
-Huiles de coco (de coprah), de palmiste ou de babassu et leurs fractions, même raffinées, mais non chimiquement modifiées:
-– huile de coco (de coprah) et ses fractions:
-– – huile brute, pour l’alimentation des animaux
-– – autres:
-– – – fractions ayant un point de fusion supérieur à celui de
-l’huile de coco (coprah), pour l’alimentation des animaux
-– – – autres, pour l’alimentation des animaux
-– huiles de palmiste ou de babassu et leurs fractions:
-– – huiles brutes, pour l’alimentation des animaux
-– – autres:
-– – – fractions ayant un point de fusion supérieur à celui de
-l’huile de palmiste ou de babassu, pour l’alimentation des
-animaux
-– – – autres, pour l’alimentation des animaux
-Huiles de navette, de colza ou de moutarde et leurs fractions, même
-raffinées, mais non chimiquement modifiées:
-– huiles de navette ou de colza à faible teneur en acide érucique et
-leurs fractions:
-– – huiles brutes, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-– autres huiles de navette, de colza ou de moutarde et leurs fractions:
-– – huiles brutes, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-1515.
-
-Autres graisses et huiles végétales (y compris l’huile de jojoba) et
-leurs fractions, fixes, même raffinées, mais non chimiquement
-modifiées:
-– huile de lin et ses fractions:
-– – huile brute, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-– huile de maïs et ses fractions:
-– – huile brute, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-– huile de ricin et ses fractions, pour l’alimentation des animaux
-– huile de sésame et ses fractions:
-– – huile brute, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
-– autres:
-– – huile de germes de céréales, pour l’alimentation des animaux
-– – huile de jojoba et ses fractions, pour l’alimentation des animaux
-– – huile de tung (d’abrasin) et ses fractions, pour l’alimentation
-des animaux
-– – autres, pour l’alimentation des animaux
-
-1110
-1910
-2110
-2910
-3010
-5011
-5020
-9011
-9021
-9031
-9091
-1516.
-1010
-2010
-1517.
-
-1010
-9010
-1518.
-
-0011
-0081
-0093
-
-Graisses et huiles animales ou végétales et leurs fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou
-élaïdinisées, même raffinées, mais non autrement préparées:
-– graisses et huiles animales et leurs fractions, pour l’alimentation
-des animaux
-– graisses et huiles végétales et leurs fractions, pour l’alimentation
-des animaux
-Margarine; mélanges ou préparations alimentaires de graisses ou
-d’huiles animales ou végétales ou de fractions de différentes graisses
-ou huiles du présent chap., autres que les graisses et huiles alimentaires et leurs fractions du no 1516:
-– margarine, sauf liquide, pour l’alimentation des animaux
-– autre, pour l’alimentation des animaux
-Graisses et huiles animales ou végétales et leurs fractions, cuites,
-oxydées, déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées chimiquement, à l’exclusion de celles du no 1516;
-mélanges ou préparations non alimentaires de graisses ou d’huiles
-animales ou végétales ou de fractions de différentes graisses ou
-huiles du présent chap., non dénommés ni compris ailleurs:
-– mélanges d’huiles végétales non comestibles, pour l’alimentation
-des animaux
-– huile de soja époxydée, pour l’alimentation des animaux
-– autres, pour l’alimentation des animaux
-29
-
-531.215.11
-
-Approvisionnement économique
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-1702.
-
-Autres sucres, y compris le lactose, le maltose, le glucose et le
-fructose (lévulose) chimiquement purs, à l’état solide; sirops de
-sucre sans addition d’aromatisants ou de colorants; succédanés du
-miel, même mélangés de miel naturel; sucres et mélasses caramélisés:
-– glucose et sirop de glucose, ne contenant pas ou moins de 20 %
-de fructose en poids à l’état sec:
-– – à l’état solide:
-– – – chimiquement purs, pour l’alimentation des animaux
-– – – autres, pour l’alimentation des animaux
-– glucose et sirop de glucose, contenant en poids à l’état sec de
-20 % inclus à 50 % exclus de fructose, sauf sucre inverti:
-– autre fructose et sirop de fructose, contenant en poids à l’état sec
-plus de 50 % de fructose, sauf sucre inverti:
-– – sirop de fructose, pour l’alimentation des animaux
-– autre, à l’état solide, sucre inverti, pour l’alimentation des animaux
-
-3021
-3033
-4011
-6022
-9011
-1703. 9091
-
-Mélasses, pour l’alimentation des animaux
-
-1802. 0010
-
-Coques, pellicules (pelures) et autres déchets de cacao, pour
-l’alimentation des animaux
-
-1905. 9021
-
-Produits de boulangerie, pâtisserie ou biscuiterie, même additionnés
-de cacao; hosties, cachets vides des types utilisés pour médicaments,
-pains à cacheter, pâtes séchées de farine, d’ami-don ou de fécule en
-feuilles et produits similaires; pains et autres produits de boulangerie
-ordinaire, sans addition de sucre ni édulcorants, de miel, d’œufs, de
-matières grasses, de fromage ou de fruits; non conditionnés pour la
-vente au détail; chapelure, pour l’alimentation des animaux
-
-2102.
-
-Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts (à l’exclusion des vaccins du no 3002):
-– levures vivantes, autre levure de boulanger (levure pressée), pour
-l’alimentation des animaux
-– autres micro-organismes monocellulaires morts:
-– – levures mortes, pour l’alimentation des animaux
-– – autres micro-organismes monocellulaires morts, pour
-l’alimentation des animaux
-
-1091
-2011
-2021
-2103. 3011
-
-30
-
-Préparations pour sauces (préparées ou non); condiments et assaisonnements composés; farine de moutarde et moutarde préparée, y
-compris pour l’alimentation des animaux
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-2301.
-
-Farines, poudres et agglomérés sous forme de pellets, de viandes,
-d’abats, de poissons ou de crustacés, de mollusques ou d’autres
-invertébrés aquatiques, impropres à l’alimentation humaine; cretons:
-– farines, poudres et agglomérés sous forme de pellets, de viandes
-ou d’abats, pour l’alimentation des animaux:
-– – cretons
-– – autres
-– farines, poudres et agglomérés sous forme de pellets, de poissons
-ou de crustacés, de mollusques ou d’autres invertébrés aquatiques, pour l’alimentation des animaux
-
-1011
-1019
-2010
-
-2302.
-1010
-3020
-4030
-4091
-5010
-2303.
-
-1011
-1012
-1018
-2010
-3010
-
-Sons, remoulages et autres résidus, même agglomérés sous forme
-de pellets, du criblage, de la mouture ou d’autres traitements des
-céréales ou des légumineuses:
-– de maïs, pour l’alimentation des animaux
-– de riz, pour l’alimentation des animaux
-– de froment, pour l’alimentation des animaux
-– d’autres céréales, pour l’alimentation des animaux:
-– – de riz
-– – autres
-– de légumineuses, pour l’alimentation des animaux
-Résidus d’amidonnerie et résidus similaires, pulpes de betteraves,
-bagasses de cannes à sucre et autres déchets de sucrerie, drêches et
-déchets de brasserie ou de distillerie, même agglomérés sous forme
-de pellets:
-– résidus d’amidonnerie et similaires, pour l’alimentation des
-animaux:
-– – protéines de pommes de terre
-– autres:
-– – d’une teneur en protéines calculée en poids sur extrait sec
-n’excédant pas 30 %
-– – autres
-– pulpes de betteraves, bagasses de cannes à sucre et autres déchets
-de sucrerie, pour l’alimentation des animaux
-– drêches et déchets de brasserie ou de distillerie, pour
-l’alimentation des animaux
-
-2304. 0010
-
-Tourteaux et autres résidus solides, même broyés ou agglomérés
-sous forme de pellets, de l’extraction de l’huile de soja, pour
-l’alimentation des animaux
-
-2305. 0010
-
-Tourteaux et autres résidus solides, même broyés ou agglomérés
-sous forme de pellets, de l’extraction de l’huile d’arachide, pour
-l’alimentation des animaux
-
-31
-
-531.215.11
-
-Approvisionnement économique
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-2306.
-
-9011
-9021
-
-Tourteaux et autres résidus solides, même broyés ou agglomérés
-sous forme de pellets, de l’extraction de graisses ou huiles végétales,
-autres que ceux des nos 2304 ou 2305:
-– de coton, pour l’alimentation des animaux
-– de lin, pour l’alimentation des animaux
-– de tournesol, pour l’alimentation des animaux
-– de graines de navette ou de colza:
-– – à faible teneur en acide érucique, pour l’alimentation des
-animaux
-– – autres, pour l’alimentation des animaux
-– de noix de coco ou de coprah, pour l’alimentation des animaux
-– de noix ou d’amandes de palmiste, pour l’alimentation des animaux
-– de germes de maïs, pour l’alimentation des animaux
-– autres, pour l’alimentation des animaux
-
-0020
-0030
-0040
-0050
-0060
-
-Matières végétales et déchets végétaux, résidus et sous-produits
-végétaux, même agglomérés sous forme de pellets, des types utilisés
-pour l’alimentation des animaux, non dénommés ni compris ailleurs:
-– pour l’alimentation des animaux:
-– – glands de chêne et marrons d’Inde
-– – marcs de raisins, de pommes et de poires
-– – résidus de l’extraction de café ou de camomille
-– – de plants de maïs
-– – autres
-
-1010
-2010
-3010
-4110
-4910
-5010
-6010
-
-2308.
-
-2309.
-9011
-9041
-
-9081
-9082
-9089
-
-32
-
-Préparations des types utilisés pour l’alimentation des animaux:
-– autres:
-– – aliments pour animaux, mélassés ou sucrés; biscuits, pour
-animaux des espèces bovine, ovine, caprine, porcine et équine
-ainsi que pour les lapins et les volailles domestiques
-– – solubles de poissons ou de mammifères marins, non mélangés,
-même concentrés ou pulvérisés, pour l’alimentation des animaux
-– – autres, pour animaux des espèces bovine, ovine, caprine,
-porcine et équine ainsi que pour les lapins et la volaille:
-– – – contenant de la poudre de lait ou de lactosérum
-– – – ne contenant pas de poudre de lait ou de lactosérum:
-– – – – préparations de matières minérales, même additionnées
-d’oligo-éléments, de vitamines ou de constituants médicinaux actifs
-– – – – autres
-
-Stockage obligatoire d’aliments et de fourrages. O
-
-531.215.11
-
-Numéro du tarif
-douanier
-
-Désignation de la marchandise
-
-3505.
-
-Dextrine et autres amidons et fécules modifiés (amidons et fécules
-prégélatinisés ou estérifiés, par exemple); colles à base d’amidon ou
-de fécule, de dextrine ou d’autres amidon et fécule modifiés:
-– dextrine et autres amidons et fécules modifiés, pour l’alimentation des animaux
-– colles, pour l’alimentation des animaux
-
-1010
-2010
-3809. 1010
-
-Agents d’apprêt ou de finissage, accélérateurs de teinture ou de
-fixation de matières colorantes et autres produits et préparations
-(parements préparés et préparations pour le mordançage, par
-exemple), des types utilisés dans l’industrie textile, celle du papier,
-celle du cuir ou industries similaires, à base de matières amylacées,
-non dénommés ni compris ailleurs, pour l’alimentation des animaux
-
-3823.
-
-Acides gras monocarboxyliques industriels; huiles acides de raffinage:
-– acides gras monocarboxyliques industriels; huiles acides de
-raffinage:
-– – acide stéarique, pour l’alimentation des animaux
-– – acide oléique, pour l’alimentation des animaux
-– – autres (à l’exception des acides gras abiétiques), pour
-l’alimentation des animaux
-
-1110
-1210
-1910
-
-3
-3.1
-
-Quantités-seuil impliquant l’obligation de contracter
-Céréales
-
-Est libérée de l’obligation de conclure un contrat de stockage toute personne qui, par
-année civile:
-–
-
-importe moins de 1000 t de céréales selon le ch. 1 de l’annexe 5;
-
-–
-
-met moins de 400 t de marchandises sur le marché, en qualité de meunier,
-selon l’art. 10, al. 4.
-
-3.2
-
-Oléagineux et protéagineux
-
-Est libérée de l’obligation de conclure un contrat de stockage toute personne qui
-importe, par année civile, moins de 2000 t d’aliments oléagineux et protéagineux
-selon le ch. 2 de l’annexe 5.
-
-33
-
-531.215.11
-
-34
-
-Approvisionnement économique
+# Céréales et fourrages
+
+## 1 Types de céréales soumis au stockage obligatoire
+
+| Numéro du tarif douanier<sup>[^15]</sup> | Désignation de la marchandise |
+|---|---|
+| 1001. | Froment (blé) et méteil: |
+| 1921 | – froment (blé) dur, pour l’alimentation humaine, importé dans les limites du contingent tarifaire (c. n<sup>o</sup> 26)[^16] |
+| 9921 | – autres, non dénaturés, importés dans les limites du contingent tarifaire (c. n<sup>o</sup> 27)[^17] |
+| 1002. 9021 | Seigle, pour l’alimentation humaine, importé dans les limites du contingent tarifaire (c. n<sup>o</sup> 27) |
+| 1007. 9021 | Sorgho à grains, pour l’alimentation humaine, importé dans les limites du contingent tarifaire (c. n<sup>o</sup> 27) |
+| 1008. | Sarrasin, millet, triticale et autres céréales: |
+| 2921 | – millet, pour l’alimentation humaine, importé dans les limites du contingent tarifaire (c. n<sup>o</sup> 27) |
+| 4021 | – fonio (Digitaria spp.), pour l’alimentation humaine, importé dans les limites du contingent tarifaire (c. n<sup>o</sup> 27) |
+| 5021 | – quinoa (Chenopodium quinoa), pour l’alimentation humaine, importé dans les limites du contingent tarifaire (c. n<sup>o</sup> 27) |
+| 6031 | – triticale, pour l’alimentation humaine, importé dans les limites du contingent tarifaire (c. n<sup>o</sup> 27) |
+| 9023 | – autres céréales, pour l’alimentation humaine, importées dans les limites du contingent tarifaire (c. n<sup>o</sup> 27) |
+
+## 2 Fourrages (oléagineux et protéagineux) soumis au stockage obligatoire
+
+| Numéro du tarif douanier | Désignation de la marchandise |
+|---|---|
+| 0505. 9011 | Poudres et déchets de plumes ou de parties de plumes, pour l’alimentation des animaux |
+| 0508. 0091 | Carapaces de crevettes, même moulues, pour l’alimentation des animaux |
+| 0511. | Produits d’origine animale, non dénommés ni compris ailleurs; animaux morts des chap. 1 ou 3, impropres à l’alimentation humaine: |
+| [tab] | – produits de poissons ou de crustacés, mollusques ou autres invertébrés aquatiques; animaux morts du chap. 3; |
+| 9110 | – petits poissons (sauf les poissons frais, salés ou congelés), crustacés et mollusques, |
+| [tab] | – même moulus, pour l’alimentation des animaux |
+| [tab] | – autres, pour l’alimentation des animaux: |
+| 9911 | – sang animal |
+| 9919 | – autres |
+| 0708. 9010 | Graines de guarées, pour l’alimentation des animaux |
+| 0709. 9991 | Maïs doux, pour l’alimentation des animaux |
+| 0712. 9070 | Maïs doux, pour l’alimentation des animaux |
+| 0713. | Légumes secs, écossés, même décortiqués ou concassés: |
+| [tab] | – pois (*Pisum sativum*): |
+| 1011 | – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 1091 | – – autres, pour l’alimentation des animaux |
+| [tab] | – pois chiches: |
+| 2011 | – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 2091 | – – autres, pour l’alimentation des animaux |
+| [tab] | – haricots (*Vigna* spp., *Phaseolus* spp.): |
+| [tab] | – – haricots des espèces Vigna mungo (L.) Hepper ou Vigna radiata (L.) Wilczek: |
+| 3111 | – – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 3191 | – – – autres, pour l’alimentation des animaux |
+|  | – – haricots «petits rouges» (haricots Adzuki) (*Phaseolus* ou *Vigna angularis*): |
+| 3211 | – – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 3291 | – – – autres, pour l’alimentation des animaux |
+| [tab] | – – haricots communs (*Phaseolus vulgaris*): |
+| 3311 | – – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 3391 | – – – autres, pour l’alimentation des animaux |
+| [tab] | – – pois Bambara (pois de terre) (*Vigna subterranea* ou *Voandzeia subterranea*): |
+| 3411 | – – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 3491 | – – – autres, pour l’alimentation des animaux |
+| [tab] | – – dolique à œil noir (pois du Brésil, Niébé) (*Vigna unguiculata*): |
+| 3511 | – – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 3591 | – – – autres, pour l’alimentation des animaux |
+| [tab] | – – autres: |
+| 3911 | – – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 3991 | – – – autres, pour l’alimentation des animaux |
+| [tab] | – lentilles: |
+| 4011 | – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 4091 | – – autres, pour l’alimentation des animaux |
+| [tab] | – fèves (*Vicia faba var. major*) et féveroles (*Vicia faba var. equina, Vicia faba var. minor*): |
+| 5012 | – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 5091 | – – autres, pour l’alimentation des animaux |
+| [tab] | – pois d’Ambrevade ou pois d’Angole (*Cajanus cajan*): |
+| 6011 | – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 6091 | – – autres, pour l’alimentation des animaux |
+| [tab] | – autres: |
+| 9021 | – – en grains entiers, non transformés, pour l’alimentation des animaux |
+| 9081 | – – autres, pour l’alimentation des animaux |
+| 0714. | Racines de manioc, d’arrow-root ou de salep, topinambours, patates douces et racines et tubercules similaires à haute teneur en fécule ou en inuline, frais, réfrigérés, congelés ou séchés, même débités en morceaux ou agglomérés sous forme de pellets; moelle de sagoutier: |
+| 1010 | – racines de manioc pour l’alimentation des animaux |
+| 2010 | – patates douces pour l’alimentation des animaux |
+| 3010 | – ignames (*Dioscorea* spp.), pour l’alimentation des animaux |
+| 4010 | – colocases (*Colocasia* spp.), pour l’alimentation des animaux |
+| 5010 | – yautias (*Xanthosoma* spp.), pour l’alimentation des animaux |
+| 9020 | – autres, pour l’alimentation des l’alimentation des animaux |
+| 0802. | Autres fruits à coques, frais ou secs, même sans leurs coques ou décortiqués: |
+| [tab] | – noisettes (Corylus spp.): |
+| [tab] | – – en coques: |
+| 2110 | – – – pour l’alimentation des animaux |
+| 2120 | – – – pour l’extraction d’huile |
+| [tab] | – – sans coques: |
+| 2210 | – – – pour l’alimentation des animaux |
+| 2220 | – – – pour l’extraction d’huile |
+| [tab] | – noix communes: |
+| [tab] | – – en coques: |
+| 3110 | – – – pour l’alimentation des animaux |
+| 3120 | – – – pour l’extraction d’huile |
+| [tab] | – – sans coques: |
+| 3210 | – – – pour l’alimentation des animaux |
+| 3220 | – – – pour l’extraction d’huile |
+| 0813. | Fruits séchés autres que ceux des n<sup>os</sup> 0801 à 0806; mélanges de fruits séchés ou de fruits à coques du présent chapitre: |
+| 4081 | – fruits à coques, autres, en grains entiers, pour l’alimentation des animaux |
+| 4092 | – autres, pour l’alimentation des animaux |
+| [tab] | – mélanges de fruits séchés ou de fruits à coques du présent chapitre: |
+| [tab] | – – de fruits à coques des n<sup>os</sup> 0801 ou 0802: |
+| [tab] | – – – d’amandes et/ou de noix communes avec une fraction massique dépassant les 50 %: |
+| 5012 | – – – – contenant des noisettes et/ou noix communes, pour l’alimentation des animaux |
+| [tab] | – – – autres: |
+| 5021 | – – – – contenant des noisettes et/ou noix communes, pour l’alimentation des animaux |
+| [tab] | – – autres: |
+| 5081 | – – – d’une fraction massique supérieure à 40 % pour les pruneaux mais inférieure, en totalité, à 20 % pour les abricots et/ou fruits à pépins, pour l’alimentation des animaux: |
+| [tab] | – – – autres: |
+| 5092 | – – – – contenant des fruits des n<sup>os</sup> 0813.4081 au 0813.4099 pour l’alimentation des animaux |
+| 0901. 9011 | Coques et pellicules de café, pour l’alimentation des animaux |
+| 1001. | Froment (blé) et méteil: |
+| [tab] | – blé dur, pour l’alimentation des animaux: |
+| 1931 | – – contenant d’autres céréales du chap. 10 |
+| 1939 | – – autre |
+| [tab] | – blé tendre (y compris épeautre) et méteil, pour l’alimentation des animaux: |
+| 9931 | – – contenant d’autres céréales du chap. 10 |
+| 9939 | – – autres |
+| 1002. | Seigle: |
+| [tab] | – seigle, pour l’alimentation des animaux: |
+| 9031 | – – contenant d’autres céréales du chap. 10 |
+| 9039 | – – autre |
+| 1003. | Orge: |
+| 9020 | – prémaltée ou pour la fabrication d’orge prémaltée |
+| [tab] | – autre, pour l’alimentation des animaux: |
+| 9051 | – – contenant d’autres céréales du chap. 10 |
+| 9059 | – – autre |
+| 1004. | Avoine: |
+| [tab] | [tab]avoine, pour l’alimentation des animaux |
+| 9031 | – contenant d’autres céréales du chap. 10 |
+| 9039 | – autre |
+| 1005. | Maïs: |
+| [tab] | [tab]maïs, pour l’alimentation des animaux |
+| 9031 | – contenant d’autres céréales du chap. 10 |
+| 9039 | – autre |
+| 1006. | Riz: |
+| [tab] | – riz en paille (riz paddy), pour l’alimentation des animaux |
+| 1021 | – – contenant d’autres céréales du chap. 10 |
+| 1029 | – – autre |
+| [tab] | – riz décortiqué (riz cargo ou riz brun), pour l’alimentation des animaux |
+| 2021 | – – contenant d’autres céréales du chap. 10 |
+| 2029 | – – autre |
+| [tab] | – riz semi-blanchi ou blanchi, même poli ou glacé, pour l’alimentation des animaux |
+| 3021 | – – contenant d’autres céréales du chap. 10 |
+| 3029 | – – autre |
+| [tab] | – riz en brisures, pour l’alimentation des animaux |
+| 4021 | – – contenant d’autres céréales du chap. 10 |
+| 4029 | – – autre |
+| 1007. | Sorgho à grains: |
+| [tab] | – sorgho à grains pour l’alimentation des animaux |
+| 9031 | – – contenant d’autres céréales du chap. 10 |
+| 9039 | – – autre |
+| 1008. | Sarrasin, millet et alpiste; autres céréales: |
+| [tab] | – sarrasin, pour l’alimentation des animaux |
+| 1031 | – – contenant d’autres céréales du chap. 10 |
+| 1039 | – – autre |
+| [tab] | – millet, pour l’alimentation des animaux |
+| 2931 | – – contenant d’autres céréales du chap. 10 |
+| 2939 | – – autres |
+| [tab] | – alpiste, pour l’alimentation des animaux |
+| 3031 | – – contenant d’autres céréales du chap. 10 |
+| 3039 | – – autres |
+| [tab] | – fonio (*Digitaria* spp.), pour l’alimentation des animaux |
+| 4031 | – – contenant d’autres céréales du chap. 10 |
+| 4039 | – – autre |
+| [tab] | – quinoa (*Chenopodium quinoa*), pour l’alimentation des animaux |
+| 5031 | – – contenant d’autres céréales du chap. 10 |
+| 5039 | – – autres |
+| [tab] | – triticale, pour l’alimentation des animaux |
+| 6041 | – – contenant d’autres céréales du chap. 10 |
+| 6049 | – – autre |
+| [tab] | – autres céréales, pour l’alimentation des animaux |
+| 9035 | – – contenant d’autres céréales du chap. 10 |
+| 9037 | – – autre |
+| 1101. | Farine de froment (blé) ou de méteil: |
+| 0051 | – farine de gonflement, pour l’alimentation des animaux |
+| 0059 | – autre farine, pour l’alimentation des animaux |
+| 1102. | Farine de céréales autres que de froment (blé) ou de méteil: |
+| [tab] | – farine de seigle: |
+| 9045 | – – farine de gonflement, pour l’alimentation des animaux |
+| 9046 | – – autre, pour l’alimentation des animaux |
+| [tab] | – farine de maïs: |
+| 2020 | – – pour l’alimentation des animaux |
+| [tab] | – autre: |
+| 9013 | – – de triticale, pour l’alimentation des animaux |
+| 9052 | – – de riz, pour l’alimentation des animaux |
+| 9062 | – – autre, pour l’alimentation des animaux |
+| 1103. | Gruaux, semoules et agglomérés sous forme de pellets, de céréales: |
+| [tab] | – gruaux et semoules: |
+| [tab] | – – de froment (blé): |
+| 1112 | – – – semoule de blé dur, en récipient de plus de 5 kg, pour l’alimentation des animaux |
+| 1192 | – – – autres, pour l’alimentation des animaux |
+| 1320 | – – de maïs, pour l’alimentation des animaux |
+| [tab] | – – d’autres céréales: |
+| 1912 | – – – de seigle, de méteil ou de triticale, pour l’alimentation des animaux |
+| 1922 | – – – d’avoine, pour l’alimentation des animaux |
+| 1932 | – – – de riz, pour l’alimentation des animaux |
+| 1993 | – – – d’autres céréales, pour l’alimentation des animaux |
+| [tab] | – agglomérés sous forme de pellets: |
+| 2012 | – – de froment, pour l’alimentation des animaux |
+| 2022 | – – de seigle, de méteil ou de triticale, pour l’alimentation des animaux |
+| 2092 | – – d’autres céréales, pour l’alimentation des animaux |
+| 1104. | Grains de céréales autrement transformés (mondés, aplatis, en flocons, perlés, tranchés ou concassés, p. ex ), sauf riz du n<sup>o</sup> 1006; germes de céréales, entiers, aplatis, en flocons ou moulus: |
+| 1220 | – d’avoine, pour l’alimentation des animaux |
+| [tab] | – d’autres céréales: |
+| 1912 | – – de froment (blé), de seigle, de méteil ou de triticale, pour l’alimentation des animaux |
+| 1922 | – – d’orge, pour l’alimentation des animaux |
+| 1993 | – – d’autres céréales, pour l’alimentation des animaux |
+| [tab] | – autres grains transformés (mondés, perlés, tranchés ou concassés, p. ex.): |
+| 2230 | – – d’avoine, pour l’alimentation des animaux |
+| 2320 | – – de maïs, pour l’alimentation des animaux |
+| [tab] | – – d’autres céréales: |
+| 2912 | – – – de froment (blé), de seigle, de méteil ou de triticale, pour l’alimentation des animaux |
+| 2923 | – – – de millet, pour l’alimentation des animaux |
+| 2933 | – – – d’orge, pour l’alimentation des animaux |
+| 2993 | – – – d’autres céréales, pour l’alimentation des animaux |
+| [tab] | – – – germes de maïs: |
+| 3011 | – – – – pour entreprises d’extraction |
+| 3012 | – – – – pour entreprises de pressage |
+| 3021 | – – – germes de froment (blé) |
+| 3039 | – – – autres |
+| 3070 | – – pour la fabrication d’huiles ou graisses pour l’alimentation des animaux |
+| 3081 | – – de froment (y compris l’épeautre), de seigle, de méteil ou de triticale, pour l’alimentation des animaux |
+| 3093 | – – autres, pour l’alimentation des animaux |
+| 1105. | Farine, semoule, poudre, flocons, granulés et agglomérés sous forme de pellets, de pommes de terre: |
+| 1021 | – farine, semoule et poudre, pour l’alimentation des animaux |
+| 2021 | – flocons, granulés et agglomérés sous forme de pellets, pour l’alimentation des animaux |
+| 1106. | Farines, semoules et poudres des légumes à cosse secs du n<sup>o</sup> 0713, de sagou ou des racines ou tubercules du n<sup>o</sup> 0714 et des produits du chap. 8: |
+| 1010 | – des légumes à cosse secs du n<sup>o</sup> 0713, pour l’alimentation des animaux |
+| 2010 | – de sagou ou des racines ou tubercules du n<sup>o</sup> 0714, pour l’alimentation des animaux |
+| 3010 | – des produits du chap. 8, pour l’alimentation des animaux |
+| 1107. | Malt, même torréfié: |
+| [tab] | – non torréfié: |
+| [tab] | – – non concassé: |
+| 1012 | – – – pour l’alimentation humaine |
+| 1013 | – – – pour l’alimentation des animaux |
+| 1094 | – – autre, pour l’alimentation des animaux |
+| [tab] | – torréfié: |
+| [tab] | – – non concassé: |
+| 2012 | – – – pour l’alimentation humaine |
+| 2013 | – – – pour l’alimentation des animaux |
+| 2094 | – – autres, pour l’alimentation des animaux |
+| 1108. | Amidons et fécules; inuline: |
+| [tab] | – amidons et fécules: |
+| 1120 | – – amidon de froment (blé), pour l’alimentation des animaux |
+| 1220 | – – amidon de maïs, pour l’alimentation des animaux |
+| 1320 | – – fécule de pommes de terre, pour l’alimentation des animaux |
+| 1420 | – – fécule de manioc (cassave), pour l’alimentation des animaux |
+| 1912 | – – amidon du riz, pour l’alimentation des animaux |
+| 1992 | – – autres, pour l’alimentation des animaux |
+| 2020 | – inuline, pour l’alimentation des animaux |
+| 1201. | Fèves de soja, même concassées: |
+| 9010 | – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – pour l’extraction d’huile: |
+| 9021 | – – pour l’alimentation des animaux |
+| [tab] | – – pour la fabrication d’huile comestible: |
+| 9023 | – – – par extraction |
+| 9024 | – – – par pressage |
+| [tab] | – – autres: |
+| 9026 | – – – par extraction |
+| 9027 | – – – par pressage |
+| 1202. | Arachides non grillées ni autrement cuites, même décortiquées ou concassées: |
+| [tab] | – en coques: |
+| 4110 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 4121 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 4123 | – – – – par extraction |
+| 4124 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 4126 | – – – – par extraction |
+| 4127 | – – – – par pressage |
+| [tab] | – décortiquées, ou concassées: |
+| 4210 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 4221 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 4223 | – – – – par extraction |
+| 4224 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 4226 | – – – – par extraction |
+| 4227 | – – – – par pressage |
+| 1203. | Coprah: |
+| 0010 | – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – pour l’extraction d’huile: |
+| 0021 | – – pour l’alimentation des animaux |
+| [tab] | – – pour la fabrication d’huile comestible: |
+| 0023 | – – – par extraction |
+| 0024 | – – – par pressage |
+| [tab] | – – autres: |
+| 0026 | – – – par extraction |
+| 0027 | – – – par pressage |
+| 1204. | Graines de lin, même concassées: |
+| 0010 | – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – pour l’extraction d’huile: |
+| 0021 | – – pour l’alimentation des animaux |
+| [tab] | – – pour la fabrication d’huile comestible: |
+| 0023 | – – – par extraction |
+| 0024 | – – – par pressage |
+| [tab] | – – autres: |
+| 0026 | – – – par extraction |
+| 0027 | – – – par pressage |
+| 1205. | Graines de navette ou de colza, même concassées: |
+| [tab] | – graines de navette ou de colza à faible teneur en acide érucique |
+| [tab] | – – graines de navette: |
+| 1010 | – – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – – pour l’extraction d’huile: |
+| 1021 | – – – – pour l’alimentation des animaux |
+| [tab] | – – – – pour la fabrication d’huile comestible: |
+| 1023 | – – – – – par extraction |
+| 1024 | – – – – – par pressage |
+| [tab] | – – – – autres: |
+| 1026 | – – – – – par extraction |
+| 1027 | – – – – – par pressage |
+| [tab] | – – graines de colza: |
+| 1040 | – – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – – pour l’extraction d’huile: |
+| 1051 | – – – – pour l’alimentation des animaux |
+| [tab] | – – – – pour la fabrication d’huile comestible: |
+| 1053 | – – – – – par extraction |
+| 1054 | – – – – – par pressage |
+| [tab] | – – – – autres: |
+| 1056 | – – – – – par extraction |
+| 1057 | – – – – – par pressage |
+| [tab] | – autres: |
+| [tab] | – – graines de navette: |
+| 9010 | – – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – – pour l’extraction d’huile: |
+| 9021 | – – – – pour l’alimentation des animaux |
+| [tab] | – – – – pour la fabrication d’huile comestible: |
+| 9023 | – – – – – par extraction |
+| 9024 | – – – – – par pressage |
+| [tab] | – – – – autres: |
+| 9026 | – – – – – par extraction |
+| 9027 | – – – – – par pressage |
+| [tab] | – – graines de colza: |
+| 9040 | – – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – – pour l’extraction d’huile: |
+| 9051 | – – – – pour l’alimentation des animaux |
+| [tab] | – – – – pour la fabrication d’huile comestible: |
+| 9053 | – – – – – par extraction |
+| 9054 | – – – – – par pressage |
+| [tab] | – – – – autres: |
+| 9056 | – – – – – par extraction |
+| 9057 | – – – – – par pressage |
+| 1206. | Graines de tournesol, même concassées: |
+| [tab] | – non décortiquées: |
+| 0010 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 0021 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 0023 | – – – – par extraction |
+| 0024 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 0026 | – – – – par extraction |
+| 0027 | – – – – par pressage |
+| [tab] | – décortiquées: |
+| 0040 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 0041 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 0053 | – – – – par extraction |
+| 0054 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 0056 | – – – – par extraction |
+| 0057 | – – – – par pressage |
+| 1207. | Autres graines et fruits oléagineux, même concassés: |
+| [tab] | – noix et amandes de palmiste: |
+| 1010 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile |
+| 1021 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 1023 | – – – – par extraction |
+| 1024 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 1026 | – – – – par extraction |
+| 1027 | – – – – par pressage |
+| [tab] | – graines de coton: |
+| 2910 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 2921 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 2923 | – – – – par extraction |
+| 2924 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 2926 | – – – – par extraction |
+| 2927 | – – – – par pressage |
+| [tab] | – graines de ricin: |
+| 3010 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 3021 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 3023 | – – – – par extraction |
+| 3024 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 3026 | – – – – par extraction |
+| 3027 | – – – – par pressage |
+| [tab] | – graines de sésame: |
+| 4010 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 4021 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 4023 | – – – – par extraction |
+| 4024 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 4026 | – – – – par extraction |
+| 4027 | – – – – par pressage |
+| [tab] | – graines de moutarde: |
+| 5010 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 5021 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 5023 | – – – – par extraction |
+| 5024 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 5026 | – – – – par extraction |
+| 5027 | – – – – par pressage |
+| [tab] | – graines de carthame (*Carthamus tinctorius*): |
+| 6010 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 6021 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 6023 | – – – – par extraction |
+| 6024 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 6026 | – – – – par extraction |
+| 6027 | – – – – par pressage |
+| [tab] | – graines de melon: |
+| 7010 | – – pour l’alimentation des animaux, à des fins autres que l’extraction d’huile |
+| [tab] | – – pour l’extraction d’huile: |
+| 7021 | – – – pour l’alimentation des animaux |
+| [tab] | – – – pour la fabrication d’huile comestible: |
+| 7023 | – – – – par extraction |
+| 7024 | – – – – par pressage |
+| [tab] | – – – autres: |
+| 7026 | – – – – par extraction |
+| 7027 | – – – – par pressage |
+| [tab] | – autres: |
+| [tab] | – – graines de pavot: |
+| 9111 | – – – pour l’alimentation des animaux, à des fins autres que l’extractiond’huile |
+| [tab] | – – – pour l’extraction d’huile: |
+| 9113 | – – – – pour l’alimentation des animaux |
+| [tab] | – – – – pour la fabrication d’huile comestible: |
+| 9114 | – – – – – par extraction |
+| 9115 | – – – – – par pressage |
+| [tab] | – – – – autres: |
+| 9116 | – – – – – par extraction |
+| 9117 | – – – – – par pressage |
+| [tab] | – – autres: |
+| [tab] | – – – graines de karité: |
+| 9921 | – – – – pour l’alimentation des animaux, à des fins autres que l’extractiond’huile |
+| [tab] | – – – – pour l’extraction d’huile: |
+| 9922 | – – – – – pour l’alimentation des animaux |
+| [tab] | – – – – – pour la fabrication d’huile comestible: |
+| 9923 | – – – – – – par extraction |
+| 9924 | – – – – – – par pressage |
+| [tab] | – – – – – autres: |
+| 9925 | – – – – – – par extraction |
+| 9926 | – – – – – – par pressage |
+| [tab] | – – – autres: |
+| 9981 | – – – – pour l’alimentation des animaux, à des fins autres que l’extractiond’huile |
+| [tab] | – – – – pour l’extraction d’huile: |
+| 9983 | – – – – – pour l’alimentation des animaux |
+| [tab] | – – – – – pour la fabrication d’huile comestible: |
+| 9984 | – – – – – – par extraction |
+| 9985 | – – – – – – par pressage |
+| [tab] | – – – – – autres: |
+| 9986 | – – – – – – par extraction |
+| 9987 | – – – – – – par pressage |
+| 1208. | Farine de graines ou de fruits oléagineux, autre que la farine de moutarde: |
+| 1010 | – de fèves de soja, pour l’alimentation des animaux |
+| 9010 | – autre, pour l’alimentation des animaux |
+| 1209. | Graines, fruits et spores à ensemencer: |
+| [tab] | – graines de betteraves à sucre: |
+| 1010 | – – graines de betteraves à sucre, pour l’alimentation des animaux |
+| [tab] | – – graines fourragères |
+| 2911 | – – autres, de vesces et de lupins, pour l’alimentation des animaux |
+| [tab] | – autres: |
+| 9911 | – – graines de tamarins, pour l’alimentation des animaux |
+| 9991 | – – autres, pour l’alimentation des animaux |
+| 1212. | Caroubes, algues, betteraves à sucre et cannes à sucre, fraîches, réfrigérées, congelées ou séchées, même pulvérisées; noyaux et amandes de fruits et autres produits végétaux (y compris les racines de chicorée non torréfiées de la variété Cichorium intybus sativum) servant principalement à l’alimentation humaine, non dénommés ni compris ailleurs: |
+| 2910 | – algues, farines pour l’alimentation des animaux |
+| [tab] | – autres: |
+| 9110 | – – betteraves à sucre, pour l’alimentation des animaux |
+| 9291 | – – caroubes (sauf graines entières), même sous forme de poudre (y compris la farine de graines), pour l’alimentation des animaux |
+| 9310 | – – cannes à sucre, pour l’alimentation des animaux |
+| 9410 | – – racines de chicorée, pour l’alimentation des animaux |
+| 9920 | – – autres, pour l’alimentation des animaux |
+| 1213. 0099 | Pailles et balles de céréales brutes, même hachées, moulues, pressées ou agglomérées sous forme de pellets, autres, pour l’alimentation des animaux |
+| 1214. | Rutabagas, betteraves fourragères, racines fourragères, foin, luzerne, trèfle, sainfoin, choux fourragers, lupin, vesces et produits fourragers similaires, même agglomérés sous forme de pellets: |
+| 1010 | – farine et agglomérés sous forme de pellets, de luzerne, pour l’alimentation des animaux |
+| 9019 | – autres, pour l’alimentation des animaux |
+| 1404. 9010 | Produits végétaux non dénommés ni compris ailleurs, noyaux de dattes, leurs produits et déchets ainsi que les brisures de guarée pour l’alimentation des animaux |
+| 1501. | Graisses de porc (y compris le saindoux) et graisses de volailles, autres que celles des n<sup>os</sup> 0209 ou 1503: |
+| [tab] | – saindoux, pour l’alimentation des animaux: |
+| 1011 | – – brut |
+| 1019 | – – autre |
+| [tab] | – autres graisses de porc, pour l’alimentation des animaux: |
+| 2011 | – – brut |
+| 2019 | – – autre |
+| [tab] | – autres, pour l’alimentation des animaux: |
+| 9011 | – – brut |
+| 9019 | – – autre |
+| 1502. | Graisses des animaux des espèces bovine, ovine ou caprine, autres que celles du n<sup>o</sup> 1503, pour l’alimentation des animaux: |
+| [tab] | – suif: |
+| 1011 | – – brut |
+| 1019 | – – autre |
+| 9011 | – autres, non fondues ni autrement extraites |
+| [tab] | – autres: |
+| 9012 | – – brutes |
+| 9019 | – – autres |
+| 1503. 0010 | Stéarine solaire, huile de saindoux, oléostéarine, oléomargarine et huile de suif, non émulsionnées, ni mélangées ni autrement préparées, pour l’alimentation des animaux |
+| 1504. | Graisses, huiles et leurs fractions, de poissons ou mammifères marins, même raffinées, mais non chimiquement modifiées: |
+| 1091 | – huiles de foie de poissons et leurs fractions, pour l’alimentation des animaux |
+| 2010 | – graisses et huiles de poissons et leurs fractions, autres que les huiles de foie, pour l’alimentation des animaux |
+| 3010 | – graisses et huiles de mammifères marins et leurs fractions, pour l’alimentation des animaux |
+| 1505. | Graisse de suint et substances grasses dérivées, y compris la lanoline: |
+| 0011 | – graisse de suint brute (suintine), pour l’alimentation des animaux |
+| 0091 | – autres, pour l’alimentation des animaux |
+| 1506. | Autres graisses et huiles animales et leurs fractions, même raffinées, mais non chimiquement modifiées, pour l’alimentation des animaux: |
+| 0011 | – non fondues ni autrement extraites |
+| [tab] | – autres: |
+| 0012 | – – brutes |
+| 0019 | – – autres |
+| 1507. | Huile de soja et ses fractions, même raffinées, mais non chimiquement modifiées: |
+| 1010 | – huile brute, même dégommée, pour l’alimentation des animaux |
+| [tab] | – autres: |
+| 9011 | – – fractions ayant un point de fusion situé au-dessus de celui de l’huile de soja, pour l’alimentation des animaux |
+| 9091 | – – autres, pour l’alimentation des animaux |
+| 1508. | Huile d’arachide et ses fractions, même raffinées, mais non chimiquement modifiées: |
+| 1010 | – huile brute, pour l’alimentation des animaux |
+| [tab] | – autres: |
+| 9011 | – – fractions ayant un point de fusion situé au-dessus de celui de l’huile d’arachide, pour l’alimentation des animaux |
+| 9091 | – – autres, pour l’alimentation des animaux |
+| 1509. | Huile d’olive et ses fractions, même raffinées, mais non chimiquement modifiées: |
+| 1010 | – vierges, pour l’alimentation des animaux |
+| 9010 | – autres, pour l’alimentation des animaux |
+| 1510. 0010 | Autres huiles et leurs fractions, obtenues exclusivement à partir d’olives, même raffinées, mais non chimiquement modifiées et mélanges de ces huiles ou fractions avec des huiles ou fractions du n<sup>o</sup> 1509, pour l’alimentation des animaux |
+| 1511. | Huile de palme et ses fractions, même raffinées, mais non chimiquement modifiées: |
+| 1010 | – huile brute, pour l’alimentation des animaux |
+| [tab] | – autres: |
+| 9011 | – – fractions ayant un point de fusion supérieur à celui de l’huile de palme, pour l’alimentation des animaux |
+| 9091 | – – autres, pour l’alimentation des animaux |
+| 1512. | Huiles de tournesol, de carthame ou de coton et leurs fractions, même raffinées, mais non chimiquement modifiées: |
+| [tab] | – huiles de tournesol ou de carthame et leurs fractions: |
+| 1110 | – – huiles brutes, pour l’alimentation des animaux |
+| [tab] | – – autres: |
+| 1911 | – – – fractions ayant un point de fusion supérieur à celui de l’huile de tournesol ou de carthame, pour l’alimentation des animaux |
+| 1991 | – – – autres, pour l’alimentation des animaux |
+| [tab] | – huile de coton et ses fractions: |
+| 2110 | – – huile brute, même sans gossipol, pour l’alimentation des animaux |
+| 2910 | – – autres, pour l’alimentation des animaux |
+| 1513. | Huiles de coco (de coprah), de palmiste ou de babassu et leurs fractions, même raffinées, mais non chimiquement modifiées: |
+| [tab] | – huile de coco (de coprah) et ses fractions: |
+| 1110 | – – huile brute, pour l’alimentation des animaux |
+| [tab] | – – autres: |
+| 1911 | – – – fractions ayant un point de fusion supérieur à celui de l’huile de coco (coprah), pour l’alimentation des animaux |
+| 1991 | – – – autres, pour l’alimentation des animaux |
+| [tab] | – huiles de palmiste ou de babassu et leurs fractions: |
+| 2110 | – – huiles brutes, pour l’alimentation des animaux |
+| [tab] | – – autres: |
+| 2911 | – – – fractions ayant un point de fusion supérieur à celui de l’huile de palmiste ou de babassu, pour l’alimentation des animaux |
+| 2991 | – – – autres, pour l’alimentation des animaux |
+| 1514. | Huiles de navette, de colza ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées: |
+| [tab] | – huiles de navette ou de colza à faible teneur en acide érucique et leurs fractions: |
+| 1110 | – – huiles brutes, pour l’alimentation des animaux |
+| 1910 | – – autres, pour l’alimentation des animaux |
+| [tab] | – autres huiles de navette, de colza ou de moutarde et leurs fractions: |
+| 9110 | – – huiles brutes, pour l’alimentation des animaux |
+| 9910 | – – autres, pour l’alimentation des animaux |
+| 1515. | Autres graisses et huiles végétales (y compris l’huile de jojoba) et leurs fractions, fixes, même raffinées, mais non chimiquement modifiées: |
+| [tab] | – huile de lin et ses fractions: |
+| 1110 | – – huile brute, pour l’alimentation des animaux |
+| 1910 | – – autres, pour l’alimentation des animaux |
+| [tab] | – huile de maïs et ses fractions: |
+| 2110 | – – huile brute, pour l’alimentation des animaux |
+| 2910 | – – autres, pour l’alimentation des animaux |
+| 3010 | – huile de ricin et ses fractions, pour l’alimentation des animaux |
+| [tab] | – huile de sésame et ses fractions: |
+| 5011 | – – huile brute, pour l’alimentation des animaux |
+| 5020 | – – autres, pour l’alimentation des animaux |
+| [tab] | – autres: |
+| 9011 | – – huile de germes de céréales, pour l’alimentation des animaux |
+| 9021 | – – huile de jojoba et ses fractions, pour l’alimentation des animaux |
+| 9031 | – – huile de tung (d’abrasin) et ses fractions, pour l’alimentation des animaux |
+| 9091 | – – autres, pour l’alimentation des animaux |
+| 1516. | Graisses et huiles animales ou végétales et leurs fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées: |
+| 1010 | – graisses et huiles animales et leurs fractions, pour l’alimentation des animaux |
+| 2010 | – graisses et huiles végétales et leurs fractions, pour l’alimentation des animaux |
+| 1517. | Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou huiles du présent chap., autres que les graisses et huiles alimentaires et leurs fractions du n<sup>o</sup> 1516: |
+| 1010 | – margarine, sauf liquide, pour l’alimentation des animaux |
+| 9010 | – autre, pour l’alimentation des animaux |
+| 1518. | Graisses et huiles animales ou végétales et leurs fractions, cuites, oxydées, déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées chimiquement, à l’exclusion de celles du n<sup>o</sup> 1516; mélanges ou préparations non alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou huiles du présent chap., non dénommés ni compris ailleurs: |
+| 0011 | – mélanges d’huiles végétales non comestibles, pour l’alimentation des animaux |
+| 0081 | – huile de soja époxydée, pour l’alimentation des animaux |
+| 0093 | – autres, pour l’alimentation des animaux |
+| 1702. | Autres sucres, y compris le lactose, le maltose, le glucose et le fructose (lévulose) chimiquement purs, à l’état solide; sirops de sucre sans addition d’aromatisants ou de colorants; succédanés du miel, même mélangés de miel naturel; sucres et mélasses caramélisés: |
+| [tab] | – glucose et sirop de glucose, ne contenant pas ou moins de 20 % de fructose en poids à l’état sec: |
+| [tab] | – – à l’état solide: |
+| 3021 | – – – chimiquement purs, pour l’alimentation des animaux |
+| 3033 | – – – autres, pour l’alimentation des animaux |
+| [tab] | – glucose et sirop de glucose, contenant en poids à l’état sec de 20 % inclus à 50 % exclus de fructose, sauf sucre inverti: |
+| 4011 | – autre fructose et sirop de fructose, contenant en poids à l’état sec plus de 50 % de fructose, sauf sucre inverti: |
+| 6022 | – – sirop de fructose, pour l’alimentation des animaux |
+| 9011 | – autre, à l’état solide, sucre inverti, pour l’alimentation des animaux |
+| 1703. 9091 | Mélasses, pour l’alimentation des animaux |
+| 1802. 0010 | Coques, pellicules (pelures) et autres déchets de cacao, pour l’alimentation des animaux |
+| 1905. 9021 | Produits de boulangerie, pâtisserie ou biscuiterie, même additionnés de cacao; hosties, cachets vides des types utilisés pour médicaments, pains à cacheter, pâtes séchées de farine, d’ami-don ou de fécule en feuilles et produits similaires; pains et autres produits de boulangerie ordinaire, sans addition de sucre ni édulcorants, de miel, d’œufs, de matières grasses, de fromage ou de fruits; non conditionnés pour la vente au détail; chapelure, pour l’alimentation des animaux |
+| 2102. | Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts (à l’exclusion des vaccins du n<sup>o</sup> 3002): |
+| 1091 | – levures vivantes, autre levure de boulanger (levure pressée), pour l’alimentation des animaux |
+| [tab] | – autres micro-organismes monocellulaires morts: |
+| 2011 | – – levures mortes, pour l’alimentation des animaux |
+| 2021 | – – autres micro-organismes monocellulaires morts, pour l’alimentation des animaux |
+| 2103. 3011 | Préparations pour sauces (préparées ou non); condiments et assaisonnements composés; farine de moutarde et moutarde préparée, y compris pour l’alimentation des animaux |
+| 2301. | Farines, poudres et agglomérés sous forme de pellets, de viandes, d’abats, de poissons ou de crustacés, de mollusques ou d’autres invertébrés aquatiques, impropres à l’alimentation humaine; cretons: |
+| [tab] | – farines, poudres et agglomérés sous forme de pellets, de viandes ou d’abats, pour l’alimentation des animaux: |
+| 1011 | – – cretons |
+| 1019 | – – autres |
+| 2010 | – farines, poudres et agglomérés sous forme de pellets, de poissons ou de crustacés, de mollusques ou d’autres invertébrés aquatiques, pour l’alimentation des animaux |
+| 2302. | Sons, remoulages et autres résidus, même agglomérés sous forme de pellets, du criblage, de la mouture ou d’autres traitements des céréales ou des légumineuses: |
+| 1010 | – de maïs, pour l’alimentation des animaux |
+| [tab] | – de riz, pour l’alimentation des animaux |
+| 3020 | – de froment, pour l’alimentation des animaux |
+| [tab] | – d’autres céréales, pour l’alimentation des animaux: |
+| 4030 | – – de riz |
+| 4091 | – – autres |
+| 5010 | – de légumineuses, pour l’alimentation des animaux |
+| 2303. | Résidus d’amidonnerie et résidus similaires, pulpes de betteraves, bagasses de cannes à sucre et autres déchets de sucrerie, drêches et déchets de brasserie ou de distillerie, même agglomérés sous forme de pellets: |
+| [tab] | – résidus d’amidonnerie et similaires, pour l’alimentation des animaux: |
+| 1011 | – – protéines de pommes de terre |
+| [tab] | – autres: |
+| 1012 | – – d’une teneur en protéines calculée en poids sur extrait sec n’excédant pas 30 % |
+| 1018 | – – autres |
+| 2010 | – pulpes de betteraves, bagasses de cannes à sucre et autres déchets de sucrerie, pour l’alimentation des animaux |
+| 3010 | – drêches et déchets de brasserie ou de distillerie, pour l’alimentation des animaux |
+| 2304. 0010 | Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de pellets, de l’extraction de l’huile de soja, pour l’alimentation des animaux |
+| 2305. 0010 | Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de pellets, de l’extraction de l’huile d’arachide, pour l’alimentation des animaux |
+| 2306. | Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de pellets, de l’extraction de graisses ou huiles végétales, autres que ceux des n<sup>os</sup> 2304 ou 2305: |
+| 1010 | – de coton, pour l’alimentation des animaux |
+| 2010 | – de lin, pour l’alimentation des animaux |
+| 3010 | – de tournesol, pour l’alimentation des animaux |
+| [tab] | – de graines de navette ou de colza: |
+| 4110 | – – à faible teneur en acide érucique, pour l’alimentation des animaux |
+| 4910 | – – autres, pour l’alimentation des animaux |
+| 5010 | – de noix de coco ou de coprah, pour l’alimentation des animaux |
+| 6010 | – de noix ou d’amandes de palmiste, pour l’alimentation des animaux |
+| 9011 | – de germes de maïs, pour l’alimentation des animaux |
+| 9021 | – autres, pour l’alimentation des animaux |
+| 2308. | Matières végétales et déchets végétaux, résidus et sous-produits végétaux, même agglomérés sous forme de pellets, des types utilisés pour l’alimentation des animaux, non dénommés ni compris ailleurs: |
+| [tab] | – pour l’alimentation des animaux: |
+| 0020 | – – glands de chêne et marrons d’Inde |
+| 0030 | – – marcs de raisins, de pommes et de poires |
+| 0040 | – – résidus de l’extraction de café ou de camomille |
+| 0050 | – – de plants de maïs |
+| 0060 | – – autres |
+| 2309. | Préparations des types utilisés pour l’alimentation des animaux: |
+| [tab] | – autres: |
+| 9011 | – – aliments pour animaux, mélassés ou sucrés; biscuits, pour animaux des espèces bovine, ovine, caprine, porcine et équine ainsi que pour les lapins et les volailles domestiques |
+| 9041 | – – solubles de poissons ou de mammifères marins, non mélangés, même concentrés ou pulvérisés, pour l’alimentation des animaux |
+| [tab] | – – autres, pour animaux des espèces bovine, ovine, caprine, porcine et équine ainsi que pour les lapins et la volaille: |
+| 9081 | – – – contenant de la poudre de lait ou de lactosérum |
+| [tab] | – – – ne contenant pas de poudre de lait ou de lactosérum: |
+| 9082 | – – – – préparations de matières minérales, même additionnées d’oligo-éléments, de vitamines ou de constituants médicinaux actifs |
+| 9089 | – – – – autres |
+| 3505. | Dextrine et autres amidons et fécules modifiés (amidons et fécules prégélatinisés ou estérifiés, par exemple); colles à base d’amidon ou de fécule, de dextrine ou d’autres amidon et fécule modifiés: |
+| 1010 | – dextrine et autres amidons et fécules modifiés, pour l’ali-mentation des animaux |
+| 2010 | – colles, pour l’alimentation des animaux |
+| 3809. 1010 | Agents d’apprêt ou de finissage, accélérateurs de teinture ou de fixation de matières colorantes et autres produits et préparations (parements préparés et préparations pour le mordançage, par exemple), des types utilisés dans l’industrie textile, celle du papier, celle du cuir ou industries similaires, à base de matières amylacées, non dénommés ni compris ailleurs, pour l’alimentation des animaux |
+| 3823. | Acides gras monocarboxyliques industriels; huiles acides de raffinage: |
+| [tab] | – acides gras monocarboxyliques industriels; huiles acides de raffinage: |
+| 1110 | – – acide stéarique, pour l’alimentation des animaux |
+| 1210 | – – acide oléique, pour l’alimentation des animaux |
+| 1910 | – – autres (à l’exception des acides gras abiétiques), pour l’alimentation des animaux |
+
+## 3 Quantités-seuil impliquant l’obligation de conclure un contrat de stockage
+
+### 3.1 Céréales
+
+Est libéré de l’obligation de conclure un contrat de stockage quiconque, par année civile:
+
+- – importe moins de 2000 t de céréales mentionnées au ch. 1 de l’annexe 5;
+- – met sur le marché, en qualité de meunier, moins de 800 t de céréales mentionnées au ch. 1 de l’annexe 5.
+
+### 3.2 Oléagineux et protéagineux
+
+Est libéré de l’obligation de conclure un contrat de stockage quiconque, par année civile:
+
+- – importe moins de 4000 t de fourrages mentionnés au ch. 2 de l’annexe 5;
+- – met sur le marché, en qualité de minotier, moins de 10 000 t de fourrages mentionnés au ch. 2 de l’annexe 5.
+
+[^1]: RS 531
+[^2]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 697).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 697).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 697).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 697).
+[^6]: [RO 1983 975, 1995 1797, 1996 3280, 1998 478 ch. II, 1999 303 ch. I 1, 2001 2091 annexe ch. 2, 2003 529 annexe ch. 1 2167 annexe ch. 3, 2011 3331 annexe 3 ch. 2]
+[^7]: [RO 1983 985, 1999 303 ch. I 4, 2003 2167 annexe ch. 6, 2005 503 annexe ch. 2]
+[^8]: [RO 1983 978, 1995 1799 ch. I 2, 1999 303 ch. I 2, 2003 2167 annexe ch. 4]
+[^9]: [RO 1983 981, 1995 1801 4932 art. 3 ch. 1, 1999 303 ch. I 3, 2001 2091 annexe ch. 3, 2003 2167 annexe ch. 5, 2005 503 annexe ch. 1, 2006 2995 annexe 4 ch. II 1, 2011 3331 annexe 3 ch. 3]
+[^10]: [RO 2001 1451 2091 annexe ch. 4, 2003 2167 annexe ch. 7, 2004 639 3865, 2005 503 annexe ch. 3, 2006 867 annexe ch. 7 2995 annexe 4 ch. II 2, 2007 1469 annexe 4 ch. 12, 2011 3331 annexe 3 ch. 4 5249]
+[^11]: RS 632.10, annexe
+[^12]: RS 632.10, annexe
+[^13]: RS 632.10, annexe
+[^14]: RS 632.10, annexe
+[^15]: RS 632.10, annexe
+[^16]: C. no 26 contingent pour froment (blé) dur 110 000 t max./an
+[^17]: C. no 27 contingent pour froment (blé) tendre 70 000 t max./an
