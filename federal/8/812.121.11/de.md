@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20171001-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Verzeichnisse der Betäubungsmittel,
 psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
-vom 30. Mai 2011 (Stand am 1. Oktober 2017)
+vom 30. Mai 2011 (Stand am 1. März 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 25. Mai 20111
@@ -6314,8 +6314,9 @@ Substituenten weiter substituiert werden;
 Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
 gemäss Ziff. I der V des EDI vom 20. Nov. 2012 (AS 2012 6803), vom 8. Nov. 2013
 (AS 2013 4515), vom 3. Nov. 2014 (AS 2014 4381), vom 2. Nov. 2015 (AS 2015 5093),
-vom 1. Nov. 2016 (AS 2016 4197) und Ziff. I Abs. 1 der V des EDI vom 18. Aug. 2017,
-in Kraft seit 1. Okt. 2017 (AS 2017 5003).
+vom 1. Nov. 2016 (AS 2016 4197), Ziff. I Abs. 1 der V des EDI vom 18. Aug. 2017 (AS
+2017 5003) und Ziff. I der V des EDI vom 2. Febr. 2018, in Kraft seit 1. März 2018 (AS
+2018 949).
 SR 812.121.1
 
 12
@@ -6373,7 +6374,6 @@ b, d, f und g), deren Struktur abgeleitet wird von 1-(1-Naphthylmethyl)inden
 durch Substitution an der Position 3 des Indenrings mit Alkyl-, Alkenyl-,
 Cycloalkylmethyl-, Cycloalkylethyl- oder 2-(4-Morpholinyl)ethylSubstituenten, unabhängig von weiteren Substitutionen am Indenring in
 irgendeinem Ausmass oder von weiteren Substitutionen am Naphthylring in
-irgendeinem Ausmass.
 45
 
 812.121.11
@@ -6382,6 +6382,7 @@ Heilmittel
 
 Nummer Bezeichnung
 
+irgendeinem Ausmass.
 Naphthylmethylindene sind von der Kontrolle nach den Kapiteln 5 und 6 der
 Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011 ausgenommen, wenn sie von Unternehmen mit einer Betriebsbewilligung für den
 Umgang mit kontrollierten Substanzen des Verzeichnisses e industriell
@@ -7661,6 +7662,8 @@ MNA
 
 812.121.11
 
+Heilmittel
+
 Nummer Bezeichnung
 
 210
@@ -7698,15 +7701,125 @@ N-Benzylmephedron
 
 …
 
-v
+217
+
+5B-APINACA
+5B-AKB48
+N-(1-Adamantyl)-[1-(5-brompentyl)-1H-indazol-3-yl]-carboxamid
+
+218
+
+5C-APINACA
+5C-AKB48
+N-(1-Adamantyl)-[1-(5-chlorpentyl)-1H-indazol-3-yl]-carboxamid
+
+219
+
+5F-AMB
+2-{[1-(5-fluorpentyl)-1H-indazol-3-yl]formamido}-3-methylmethylbutanoat
+
+220
+
+THJ-018
+1-Naphthyl-(1-pentyl-1H-indazol-3-yl)methanon
+
+221
+
+5F-APP-PICA
+PX-1
+N-(1-Amino-1-oxo-3-phenylpropan-2-yl)-1-(5-fluorpentyl)-1H-indol-3carboxamid
+
+222
+
+ADB-PINACA
+N-[1-(Aminocarbonyl)-2,2-dimethylpropyl]-1-pentyl-1H-indazol-3carboxamid
+
+223
+
+N-Cumyl-4CN-B7AICA
+N-Cumyl-(4-cyanobutyl)-7-azaindol-3-carboxamid
+
+224
+
+Cumyl-Pegaclon
+5-Pentyl-2-(2-phenylpropan-2-yl)-2,5-dihydro-1H-pyrido[4,3-b]indol-1-on
 
 62
-
-Heilmittel
 
 Betäubungsmittelverzeichnisverordnung
 
 812.121.11
+
+Nummer Bezeichnung
+
+225
+
+Furanylfentanyl
+N-Phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]furan-2-carboxamid
+
+226
+
+Benzylfentanyl
+N-(1-Benzylpiperidin-4-yl)-N-phenylpropanamid
+
+227
+
+Acrylfentanyl
+Acryloylfentanyl
+N-(1-Phenethylpiperidin-4-yl)-N-phenylacrylamid
+
+228
+
+4-AcO-MET
+4-Acetoxy-N-ethyl-N-methyltryptamin
+
+229
+
+Benzedron
+1-(4-Methylphenyl)-2-(benzylamino)propan-1-on
+
+230
+
+4-Fluorethylphenidat
+4F-EPH
+Ethyl-2-(4-fluorphenyl)-2-(piperidin-2-yl)acetat
+
+231
+
+Meclonazepam
+5-(2-Chlorphenyl)-1,3-dihydro-3-methyl-7-nitro-2H-1,4-benzodiazepin-2-on
+Von der Kontrolle ausgenommen ist die industrielle und die
+wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der
+Kontrolle ausgenommen.
+
+232
+
+3-MeO-PCE
+3-Methoxyeticyclidin
+N-Ethyl-1-(3-methoxyphenyl)cyclohexan-1-amin
+
+233
+
+ALD-52
+1-Acetyllysergsäurediethylamid
+4-Acetyl-N,N-diethyl-7-methyl-4,6,6a,7,8,9-hexahydroindolo[4,3fg]quinolin-9-carboxamid
+
+234
+
+4-Fluorisobutyrfentanyl
+N-(4-Fluorphenyl)-N-(1-phenethylpiperidin-4-yl)isobutyramid
+
+235
+
+Tetrahydrofuranylfentanyl
+N-(1-Phenethylpiperidin-4-yl)-N-phenyltetrahydrofuran-2-carboxamid
+
+63
+
+812.121.11
+
+Heilmittel
+
 Anhang 713
 (Art. 2 Abs. 3)
 
@@ -7807,14 +7920,14 @@ N-Phenethyl-4-piperidon (NPP)
 
 13
 
+64
+
 Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 18. Aug. 2017, in Kraft seit
 1. Okt. 2017 (AS 2017 5003).
 
-63
+Betäubungsmittelverzeichnisverordnung
 
 812.121.11
-
-Heilmittel
 
 Nummer Bezeichnung
 
@@ -7878,11 +7991,11 @@ N-Alkyl-N-[3’,4’-(Methylendioxy)phenyl]propan-2-ylcarbaminsäure
 und deren Ester ab 100g
 Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f.
 
-64
-
-Betäubungsmittelverzeichnisverordnung
+65
 
 812.121.11
+
+Heilmittel
 
 Nummer Bezeichnung
 
@@ -7890,15 +8003,15 @@ Nummer Bezeichnung
 
 v
 
+66
+
 N-[3’,4’-(Methylendioxy)phenyl]propan-2-ylcarbaminsäure und deren
 Ester ab 100g
 Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f.
 
-65
-
 812.121.11
 
-Heilmittel
+Betäubungsmittelverzeichnisverordnung
 
 Anhang 814
 (Art. 2 Abs. 4)
@@ -7942,8 +8055,6 @@ Indien
 
 14
 
-66
-
 Jordanien
 Kanada
 Kasachstan
@@ -7975,3 +8086,11 @@ Vereinigte Arabische Emirate
 
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 18. Aug. 2017, in Kraft seit
 1. Okt. 2017 (AS 2017 5003).
+
+67
+
+812.121.11
+
+68
+
+Heilmittel

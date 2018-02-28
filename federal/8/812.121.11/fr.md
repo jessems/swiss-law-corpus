@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20171001-fr-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20180301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur les tableaux des stupéfiants, des substances
 psychotropes, des précurseurs et des adjuvants chimiques
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
-du 30 mai 2011 (Etat le 1er octobre 2017)
+du 30 mai 2011 (Etat le 1er mars 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 1, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants
@@ -6434,14 +6434,14 @@ d’autorisation d’importer ou d’exporter.
 
 11
 
-12
-
 Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011 (RO 2011 5649). Mise à
-jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803), du 8 nov. 2013
-(RO 2013 4515), du 3 nov. 2014 (RO 2014 4381), du 2 nov. 2015 (RO 2015 5093), du
-1er nov. 2016 (RO 2016 4197) et ch. I al. 1 de l’O du DFI du 18 août 2017, en vigueur
-depuis le 1er oct. 2017 (RO 2017 5003).
+jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803), du 8 nov. 2013 (RO
+2013 4515), du 3 nov. 2014 (RO 2014 4381), du 2 nov. 2015 (RO 2015 5093), du 1er nov.
+2016 (RO 2016 4197), ch. I al. 1 de l’O du DFI du 18 août 2017 (RO 2017 5003) et ch. I
+de l’O du DFI du 2 fév. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 949).
 RS 812.121.1
+
+12
 
 47
 
@@ -7901,11 +7901,126 @@ N-benzylméphédrone
 
 …
 
+217
+
+5B-APINACA
+5B-AKB48
+N-(1-Adamantyl)-[1-(5-bromopentyl)-1H-indazol-3-yl]-carboxamide
+
+218
+
+5C-APINACA
+5C-AKB48
+N-(1-Adamantyl)-[1-(5-chloropentyl)-1H-indazol-3-yl]-carboxamide
+
+219
+
+5F-AMB
+Méthyl-2-{ [1-(5-fluoropentyl) indazol-3-carbonyl] amino }-3méthylbutanoate
+
+220
+
+THJ-018
+1-Naphthalènyl (1-pentyl-1H-indazol-3-yl)-méthanone
+
+221
+
+5F-APP-PICA
+PX-1
+N-(1-Amino-1-oxo-3-phénylpropan-2-yl)-1-(5-fluoropentyl)-1H-indol-3carboxamide
+
+222
+
+ADB-PINACA
+N-(1-Aminocarbonyl)-2,2-diméthyl-prolyl]-1-pentyl-1H-indazol-3carboxamide
+
+223
+
+N-Cumyl-4CN-B7AICA
+N-Cumyl-(4-cyanobutyl)-7-azaindol-3-carboxamide
+
+224
+
+Cumyl-Pegaclone
+5-Pentyl-2-(2-phénylpropan-2-yl)-2,5-dihydro-1H-pyrido[4,3-b]indol-1-one
+
+225
+
+Furanyl fentanyl
+N-Phényl-N-[1-(2-phényléthyl)pipéridin-4-yl]furan-2-carboxamide
+
+226
+
+Benzyl fentanyl
+N-(1-Benzylpipéridin-4-yl)-N-phénylpropanamide
+
 66
 
 O sur les tableaux des stupéfiants
 
 812.121.11
+
+Numéro
+
+Désignation
+
+227
+
+Acrylfentanyl
+Acryloylfentanyl
+N-(1-Phénéthylpipéridin-4-yl)-N-phénylacrylamide
+
+228
+
+4-AcO-MET
+4-Acétoxy-N-éthyl-N-méthyltryptamine
+
+229
+
+Benzédrone
+1-(4-Méthylphényl)-2-benzylaminopropan-1-one
+
+230
+
+4-Fluoroéthylphénidate
+4F-EPH
+Éthyl-2-(4-fluorophényl)-2-(piperidin-2-yl)acétate
+
+231
+
+Méclonazépam
+5-(2-Chlorophényl)-3-méthyl-7-nitro-1,3-dihydro-2H[1,4]-benzodiazépin-2one
+L’usage industriel et l’usage scientifique sont soustraits au contrôle. L’usage
+privé n’est pas soustrait au contrôle.
+
+232
+
+3-MeO-PCE
+3-Méthoxyeticyclidine
+N-Éthyl-1-(3-méthoxyphényl)cyclohexan-1-amine
+
+233
+
+ALD-52
+1-Acétyl-acide lysergique diéthylamide
+4-Acétyl-N,N-diéthyl-7-méthyl-4,6,6a,7,8,9-hexahydroindolo[4,3fg]quinolin-9-carboxamide
+
+234
+
+4-Fluoroisobutyr(yl)fentanyl
+N-(4-Fluorophényl)-N-(1-phénéthylpipéridin-4-yl)isobutyramide
+
+235
+
+Tétrahydrofuranylfentanyl
+N-(1-Phénéthylpipéridin-4-yl)-N-phényltétrahydrofuran-2-carboxamide
+
+67
+
+812.121.11
+
+Substances thérapeutiques
+
 Annexe 713
 (art. 2, al. 3)
 
@@ -8006,14 +8121,14 @@ N-phénéthyl-4-pipéridone (NPP)
 
 13
 
+68
+
 Nouvelle teneur selon le ch. I al. 2 de l’O du DFI du 18 août 2017, en vigueur depuis le
 1er oct. 2017 (RO 2017 5003).
 
-67
+O sur les tableaux des stupéfiants
 
 812.121.11
-
-Substances thérapeutiques
 
 Numéro
 
@@ -8090,12 +8205,11 @@ partir de 100g
 Sont soustraites au contrôle les entreprises titulaires d’une autorisation
 d’exploitation permettant d’utiliser des substances soumises à contrôle
 figurant dans le tableau f.
-
-68
-
-O sur les tableaux des stupéfiants
+69
 
 812.121.11
+
+Substances thérapeutiques
 
 Numéro
 
@@ -8126,11 +8240,11 @@ figurant dans le tableau f.
 
 v
 
-69
+70
 
 812.121.11
 
-Substances thérapeutiques
+O sur les tableaux des stupéfiants
 
 Annexe 814
 (art. 2, al. 4)
@@ -8176,8 +8290,6 @@ Ethiopie
 14
 15
 
-70
-
 Guatemala
 Haïti
 Honduras
@@ -8211,3 +8323,11 @@ Mise à jour selon le ch. I al. 1 de l’O du DFI du 18 août 2017, en vigueur d
 1er oct. 2017 (RO 2017 5003).
 Pays désignés comme tels par l’Organe international de contrôle des stupéfiants (OICS)
 de l’Organisation des Nations Unies ou par l’Union européenne.
+
+71
+
+812.121.11
+
+72
+
+Substances thérapeutiques
