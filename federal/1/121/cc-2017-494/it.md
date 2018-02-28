@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
 title: "Legge federale del 25 settembre 2015 sulle attività informative (LAIn)"
 short: "LAIn"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-494-20170901-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-494-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle attività informative
 121
 
 (LAIn)
-del 25 settembre 2015 (Stato 1° settembre 2017)
+del 25 settembre 2015 (Stato 1° marzo 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 54 capoverso 1 e 173 capoverso 2 della Costituzione federale1;
@@ -799,9 +799,9 @@ a gestori privati di infrastrutture di sicurezza, in particolare di apparecchi p
 la registrazione e la trasmissione di immagini, registrazioni, comprese le
 registrazioni di fatti che si svolgono su suolo pubblico.
 
-2 Il SIC può inoltre richiedere informazioni secondo l’articolo 14 della legge fede-
+2 Il SIC può inoltre richiedere informazioni secondo l’articolo 15 della legge fede-
 
-rale del 6 ottobre 200012 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT).
+rale del 18 marzo 201612 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT).13
 
 Sezione 4: Misure di acquisizione soggette ad autorizzazione
 Art. 26
@@ -810,14 +810,13 @@ Generi di misure di acquisizione soggette ad autorizzazione
 
 1 Le seguenti misure di acquisizione sono soggette ad autorizzazione:
 
-a.
-
 12
 13
 
-la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni secondo la LSCPT13;
 RS 780.1
-RS 780.1
+Nuovo testo giusta l’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della
+corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018
+(RU 2018 117; FF 2013 2283).
 
 11
 
@@ -825,6 +824,13 @@ RS 780.1
 
 Sicurezza della Confederazione
 
+a.14 la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni nonché la richiesta di metadati postali e di metadati delle telecomunicazioni secondo la LSCPT15;
+abis.16 l’impiego di apparecchi tecnici speciali di sorveglianza del traffico delle
+telecomunicazioni per registrare comunicazioni oppure identificare una persona o un oggetto o determinarne la posizione, se le misure di sorveglianza
+già attuate non hanno dato esito positivo oppure se altrimenti la sorveglianza
+risulterebbe vana o eccessivamente difficile e si dispone delle autorizzazioni
+necessarie per l’impiego di siffatti apparecchi conformemente al diritto delle
+telecomunicazioni;
 b.
 
 l’impiego di apparecchi di localizzazione per determinare la posizione e i
@@ -874,6 +880,25 @@ gli accertamenti informativi non abbiano dato esito positivo oppure risulterebbe
 2 Prima di eseguire la misura, il SIC deve disporre dell’autorizzazione del TAF e del
 
 nullaosta del capo del DDPS.
+14
+
+15
+16
+
+12
+
+Nuovo testo giusta l’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della
+corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018
+(RU 2018 117; FF 2013 2283).
+RS 780.1
+Introdotta dall’art. 46 n. 2 della LF del 18 mar. 2016 sulla sorveglianza della
+corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018
+(RU 2018 117; FF 2013 2283).
+
+Attività informative. LF
+
+121
+
 3 Se per eseguire la misura è necessaria la collaborazione di altri servizi della Confe-
 
 derazione e dei Cantoni, il SIC trasmette loro un ordine scritto non appena dispone
@@ -891,18 +916,8 @@ postali, collegamenti di telecomunicazione, sistemi o reti informatici di terzi 
 trasmettere, ricevere o conservare informazioni.
 2 La misura non può essere ordinata se i terzi appartengono a uno dei gruppi profes-
 
-sionali menzionati negli articoli 171–173 CPP14.
-14
-
-12
-
-RS 312.0
-
-Attività informative. LF
-
+sionali menzionati negli articoli 171–173 CPP17.
 Art. 29
-
-121
 
 Procedura di autorizzazione
 
@@ -948,6 +963,16 @@ misura di acquisizione del SIC intende fare chiarezza. I competenti giudici dei
 provvedimenti coercitivi nonché il servizio di sorveglianza della corrispondenza
 postale e del traffico delle telecomunicazioni forniscono al TAF le informazioni di
 cui ha bisogno.
+17
+
+RS 312.0
+
+13
+
+121
+
+Sicurezza della Confederazione
+
 4 Il presidente della corte competente del TAF può chiedere l’audizione di uno o più
 
 rappresentanti del SIC prima di decidere.
@@ -972,13 +997,6 @@ Nullaosta
 1 Se la misura di acquisizione è autorizzata, il capo del DDPS decide in merito al
 
 nullaosta per l’esecuzione previa consultazione del capo del DFAE e del capo del
-
-13
-
-121
-
-Sicurezza della Confederazione
-
 Dipartimento federale di giustizia e polizia (DFGP). I casi di particolare importanza
 possono essere presentati al Consiglio federale.
 2 La procedura di consultazione si svolge in forma scritta.
@@ -1009,6 +1027,9 @@ Fine della misura di acquisizione
 1 Il SIC pone fine senza indugio alla misura di acquisizione soggetta ad autorizza-
 
 zione se:
+
+14
+
 a.
 
 il termine è scaduto;
@@ -1020,6 +1041,10 @@ le condizioni per proseguirne l’esecuzione non sono più adempiute;
 c.
 
 il TAF non concede l’autorizzazione o il capo del DDPS non rilascia il nullaosta.
+
+Attività informative. LF
+
+121
 
 2 Nei casi d’urgenza, il SIC provvede affinché i dati acquisiti siano distrutti senza
 indugio se:
@@ -1046,12 +1071,6 @@ Obbligo di comunicazione nei confronti delle persone sorvegliate
 sorvegliata il motivo, il genere e la durata della sorveglianza cui è stata sottoposta
 mediante misure di acquisizione soggette ad autorizzazione.
 2 Il SIC può differire la comunicazione oppure rinunciarvi se:
-
-14
-
-Attività informative. LF
-
-121
 
 a.
 
@@ -1090,6 +1109,13 @@ legge.
 ti, se è necessario per motivi tecnici o di accesso all’oggetto dell’acquisizione ed essi
 offrono la garanzia di eseguire l’acquisizione conformemente alle disposizioni della
 presente legge.
+
+15
+
+121
+
+Sicurezza della Confederazione
+
 Art. 35
 
 Protezione delle fonti
@@ -1120,12 +1146,6 @@ c.
 nel caso di fonti tecniche, la necessità di mantenere segreti i dati riguardanti
 l’infrastruttura, le prestazioni, i metodi operativi e le procedure di acquisizione di informazioni.
 
-15
-
-121
-
-Sicurezza della Confederazione
-
 4 In caso di controversie decide il Tribunale penale federale. Per il rimanente si
 
 applicano le disposizioni determinanti in materia di assistenza giudiziaria.
@@ -1153,9 +1173,16 @@ sizione di informazioni riguardanti fatti che avvengono all’estero.
 
 zione all’estero comparabili a misure di acquisizione soggette ad autorizzazione se il
 volume dei dati, la tutela del segreto o la sicurezza lo esige.
+
+16
+
+Attività informative. LF
+
+121
+
 6 Durante il loro impiego all’estero, i collaboratori del SIC sono assicurati contro le
 
-malattie e gli infortuni secondo la legge federale del 19 giugno 199215 sull’assicurazione militare.
+malattie e gli infortuni secondo la legge federale del 19 giugno 199218 sull’assicurazione militare.
 7 Il SIC provvede alla protezione dei suoi collaboratori impiegati all’estero.
 
 Art. 37
@@ -1179,16 +1206,6 @@ Esplorazione radio
 
 tromagnetiche di sistemi di telecomunicazione ubicati all’estero (esplorazione
 radio).
-15
-
-16
-
-RS 833.1
-
-Attività informative. LF
-
-121
-
 2 L’esplorazione radio serve:
 
 a.
@@ -1225,6 +1242,16 @@ state precedentemente anonimizzate.
 servizio addetto all’esplorazione trasmette informazioni riguardanti fatti che
 avvengono in Svizzera se le comunicazioni rilevate contengono indizi di una minaccia concreta per la sicurezza interna secondo l’articolo 6 capoverso 1 lettera a.
 
+18
+
+RS 833.1
+
+17
+
+121
+
+Sicurezza della Confederazione
+
 6 Se nell’ambito della propria attività scopre comunicazioni rilevate che non conten-
 
 gono informazioni riguardanti fatti che avvengono all’estero rilevanti sotto il profilo
@@ -1251,13 +1278,6 @@ acquisiti non appena riconosce che provengono da detti segnali.
 segnali rilevati soltanto se il loro contenuto corrisponde alle chiavi di ricerca definite
 per l’adempimento del mandato. Le chiavi di ricerca devono essere definite in modo
 tale che la loro applicazione determini per quanto possibile ingerenze minime nella
-
-17
-
-121
-
-Sicurezza della Confederazione
-
 sfera privata delle persone. Non è ammesso utilizzare come chiavi di ricerca dati
 riguardanti persone fisiche o giuridiche svizzere.
 4 Il Consiglio federale disciplina:
@@ -1293,6 +1313,11 @@ Procedura di autorizzazione
 1 Se intende assegnare un mandato per l’esplorazione di segnali via cavo, il SIC
 
 presenta al TAF una domanda in cui figurano:
+
+18
+
+Attività informative. LF
+
 a.
 
 la descrizione del mandato assegnato al servizio addetto all’esplorazione;
@@ -1300,6 +1325,8 @@ la descrizione del mandato assegnato al servizio addetto all’esplorazione;
 b.
 
 la motivazione della necessità dell’impiego;
+
+121
 
 c.
 
@@ -1331,12 +1358,6 @@ informazioni relative alle chiavi di ricerca definite per l’adempimento del ma
 Gli trasmette informazioni relative a persone che si trovano in Svizzera unicamente
 se sono necessarie per la comprensione di un fatto che avviene all’estero e se sono
 state precedentemente anonimizzate.
-18
-
-Attività informative. LF
-
-121
-
 3 Se i dati contengono informazioni riguardanti fatti che avvengono in Svizzera o
 
 all’estero che possono costituire una minaccia concreta per la sicurezza interna
@@ -1365,6 +1386,11 @@ mantenere il segreto riguardo ai mandati.
 
 comunicazione. Il Consiglio federale stabilisce l’importo dell’indennità in funzione
 dei costi per la fornitura dei segnali al servizio addetto all’esplorazione.
+19
+
+121
+
+Sicurezza della Confederazione
 
 Capitolo 4: Trattamento dei dati e archiviazione
 Sezione 1:
@@ -1386,13 +1412,7 @@ disposizioni specifiche di ogni sistema d’informazione.
 4 Il SIC può correlare i dati all’interno di un sistema d’informazione e analizzarli in
 
 modo automatizzato.
-
-19
-
-121
 Art. 45
-
-Sicurezza della Confederazione
 
 Controllo della qualità
 
@@ -1410,6 +1430,8 @@ oppure li rinvia al mittente per ulteriori accertamenti o per il trattamento di 
 
 personali registrati sono ancora necessari per l’adempimento dei suoi compiti. Cancella gli insiemi di dati non più necessari. I dati inesatti sono immediatamente rettificati o cancellati; è fatto salvo l’articolo 44 capoverso 2.
 5 L’organo interno di controllo della qualità del SIC assume i compiti seguenti:
+
+20
 
 a.
 
@@ -1436,7 +1458,11 @@ e.
 
 provvede alla formazione interna dei collaboratori del SIC in materia di protezione dei dati.
 
+Attività informative. LF
+
 Art. 46
+
+121
 
 Trattamento dei dati nei Cantoni
 
@@ -1452,12 +1478,6 @@ della Confederazione.
 e dati ricevuti dal SIC se ciò è necessario alla valutazione di misure per la salvaguardia della sicurezza o per sventare una minaccia considerevole. Il Consiglio
 federale stabilisce a quali servizi possono essere trasmessi questi dati e in quale
 misura.
-
-20
-
-Attività informative. LF
-
-121
 
 Sezione 2: Sistemi d’informazione per le attività informative
 Art. 47
@@ -1534,6 +1554,12 @@ g.
 
 la sicurezza dei dati.
 
+21
+
+121
+
+Sicurezza della Confederazione
+
 Art. 48
 
 Assegnazione dei dati ai sistemi d’informazione
@@ -1566,12 +1592,8 @@ f.
 i dati che servono esclusivamente al controllo dei compiti e alla direzione
 dell’esplorazione radio e dell’esplorazione di segnali via cavo, al sistema
 ISCO;
-21
 
-121
 g.
-
-Sicurezza della Confederazione
 
 i rimanenti dati, al sistema Memoria dei dati residui.
 
@@ -1609,6 +1631,8 @@ INDEX SIC
 
 1 Il sistema d’informazione INDEX SIC serve:
 
+22
+
 a.
 
 ad accertare se il SIC tratta dati relativi a una persona, un’organizzazione, un
@@ -1618,7 +1642,11 @@ b.
 
 a registrare i rapporti redatti dalle autorità d’esecuzione cantonali;
 
+Attività informative. LF
+
 c.
+
+121
 
 a trattare i dati provenienti da accertamenti preliminari delle autorità d’esecuzione cantonali.
 
@@ -1627,8 +1655,6 @@ a trattare i dati provenienti da accertamenti preliminari delle autorità d’es
 protetta del SIC di accedere ai dati necessari per l’adempimento dei loro compiti
 legali e di trasmetterli in modo sicuro.
 3 INDEX SIC contiene:
-
-22
 
 a.
 
@@ -1645,10 +1671,6 @@ c.
 
 i dati provenienti da accertamenti preliminari delle autorità d’esecuzione
 cantonali.
-
-Attività informative. LF
-
-121
 
 4 Le seguenti persone hanno accesso mediante procedura di richiamo ai dati di
 
@@ -1695,6 +1717,11 @@ tutti i prodotti informativi che il SIC trasmette all’esterno;
 c.
 
 i dati che sono stati impiegati per allestire i contenuti di cui alle lettere a e b;
+23
+
+121
+
+Sicurezza della Confederazione
 
 d.
 
@@ -1716,12 +1743,6 @@ polizia di sicurezza, segnatamente in occasione di eventi in cui si temono atti 
 2 PES contiene dati riguardanti eventi nonché dati riguardanti misure per la salva-
 
 guardia della sicurezza interna o esterna.
-23
-
-121
-
-Sicurezza della Confederazione
-
 3 I collaboratori del SIC e delle competenti autorità della Confederazione e dei
 
 Cantoni incaricati della condotta in materia di politica di sicurezza o della valutazione e della gestione di eventi che incidono sulla situazione hanno accesso a PES
@@ -1759,6 +1780,13 @@ della loro entrata e uscita (Quattro P).
 2 Quattro P contiene dati raccolti nel quadro di controlli di frontiera e doganali
 presso i posti di confine e che servono a identificare le persone e a individuarne gli
 spostamenti.
+
+24
+
+Attività informative. LF
+
+121
+
 3 I collaboratori del SIC incaricati di identificare persone nel quadro dell’adem-
 
 pimento dei compiti di cui all’articolo 6 hanno accesso a Quattro P mediante procedura di richiamo.
@@ -1780,13 +1808,7 @@ a verifiche e di redigere rapporti.
 
 l’esplorazione di segnali via cavo hanno accesso a ISCO mediante procedura di
 richiamo.
-24
-
-Attività informative. LF
-
 Art. 57
-
-121
 
 Memoria dei dati residui
 
@@ -1817,11 +1839,17 @@ all’articolo 26; i dati sono memorizzati con riferimento a casi specifici.
 soggette ad autorizzazione e che non hanno alcuna correlazione con la specifica
 situazione di minaccia non vengano utilizzati e siano distrutti al più tardi entro
 30 giorni dalla fine delle misure.
+25
+
+121
+
+Sicurezza della Confederazione
+
 3 Se
 
 la misura di acquisizione soggetta ad autorizzazione riguarda una persona
 appartenente ad una delle categorie professionali menzionate agli articoli 171–173
-CPP16, la cernita e distruzione dei dati non aventi alcuna correlazione con la specifica situazione di minaccia avvengono sotto la direzione17 del TAF. Se la misura di
+CPP19, la cernita e distruzione dei dati non aventi alcuna correlazione con la specifica situazione di minaccia avvengono sotto la direzione20 del TAF. Se la misura di
 acquisizione soggetta ad autorizzazione riguarda un’altra persona, vanno distrutti
 anche i dati in merito ai quali una persona può avvalersi della facoltà di non deporre
 secondo gli articoli 171–173 CPP.
@@ -1834,19 +1862,6 @@ l’adempimento dei compiti di cui all’articolo 6 capoverso 1.
 
 dell’analisi dei risultati hanno accesso ai corrispondenti dati mediante procedura di
 richiamo.
-16
-17
-
-RS 312.0
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10)
-
-25
-
-121
-
-Sicurezza della Confederazione
-
 6 Il Consiglio federale disciplina:
 
 a.
@@ -1888,9 +1903,22 @@ fonti.
 3 Il SIC comunica a un’autorità di perseguimento penale dati provenienti da misure
 
 di acquisizione soggette ad autorizzazione ogniqualvolta contengano indizi concreti
+19
+20
+
+26
+
+RS 312.0
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10)
+
+Attività informative. LF
+
+121
+
 di un reato il cui perseguimento può dar luogo a una misura di sorveglianza comparabile in virtù del diritto processuale penale.
-4 Il SIC indica alle autorità di perseguimento penale la provenienza dei dati. Il seguito della procedura è retto dalle disposizioni del CPP18 o della Procedura penale
-militare del 23 marzo 197919.
+4 Il SIC indica alle autorità di perseguimento penale la provenienza dei dati. Il seguito della procedura è retto dalle disposizioni del CPP21 o della Procedura penale
+militare del 23 marzo 197922.
 
 Art. 61
 
@@ -1902,23 +1930,9 @@ ogni comunicazione verifica che le condizioni legali siano soddisfatte.
 2 Se la legislazione dello Stato destinatario non assicura una protezione adeguata dei
 
 dati, i dati personali possono essergli comunicati in deroga all’articolo 6 capoverso 2
-della legge federale del 19 giugno 199220 sulla protezione dei dati (LPD) soltanto se
+della legge federale del 19 giugno 199223 sulla protezione dei dati (LPD) soltanto se
 la Svizzera intrattiene con detto Stato relazioni diplomatiche e se è soddisfatta una
 delle condizioni seguenti:
-18
-19
-20
-
-26
-
-RS 312.0
-RS 322.1
-RS 235.1
-
-Attività informative. LF
-
-121
-
 a.
 
 la Svizzera è tenuta a comunicargli i dati personali in virtù di una legge o di
@@ -1957,7 +1971,22 @@ con essi la Svizzera ha concluso un trattato secondo l’articolo 70 capoverso 3
 5 I dati personali non possono essere comunicati a un organo di sicurezza estero se
 
 ciò comporta per la persona interessata il pericolo di una doppia punizione o pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della Convenzione del
-4 novembre 195021 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o di altri trattati internazionali ratificati dalla Svizzera.
+
+21
+22
+23
+
+RS 312.0
+RS 322.1
+RS 235.1
+
+27
+
+121
+
+Sicurezza della Confederazione
+
+4 novembre 195024 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o di altri trattati internazionali ratificati dalla Svizzera.
 6 Se i dati personali sono richiesti nel quadro di un procedimento legale, si applicano
 
 le disposizioni determinanti in materia di assistenza giudiziaria.
@@ -1966,9 +1995,6 @@ Art. 62
 Comunicazione di dati personali a terzi
 
 La comunicazione di dati personali a terzi è ammessa unicamente se:
-
-21
-
 a.
 
 la persona interessata vi ha acconsentito o la comunicazione è inequivocabilmente nel suo interesse;
@@ -1981,14 +2007,6 @@ c.
 
 è necessaria per motivare una domanda di informazioni.
 
-RS 0.101
-
-27
-
-121
-
-Sicurezza della Confederazione
-
 Art. 63
 
 Diritto d’accesso
@@ -1996,7 +2014,7 @@ Diritto d’accesso
 1 Il diritto d’accesso ai sistemi d’informazione PES, Portale OSINT e Quattro P, ai
 
 dati amministrativi di GEVER SIC, nonché ai dati dei sistemi di memorizzazione di
-cui agli articoli 36 capoverso 5 e 58 è retto dalla LPD22.
+cui agli articoli 36 capoverso 5 e 58 è retto dalla LPD25.
 2 Qualora una persona domandi al SIC se stia trattando dati che la concernono nei
 
 sistemi d’informazione IASA SIC, IASA-GEX SIC, INDEX SIC, ISCO e Memoria
@@ -2032,7 +2050,19 @@ eccessivo.
 5 Il SIC informa le persone di cui non ha trattato alcun dato entro tre anni dal rice-
 
 vimento della loro domanda.
+24
+25
+
+28
+
+RS 0.101
+RS 235.1
+
+Attività informative. LF
+
 Art. 64
+
+121
 
 Verifica da parte dell’IFPDT
 
@@ -2042,26 +2072,13 @@ capoverso 3.
 2 L’IFPDT comunica al richiedente che nessun dato che lo concerne è trattato in
 
 modo illecito oppure che sono stati riscontrati errori nel trattamento dei dati o
-riguardanti il differimento dell’informazione e che ha inviato al SIC una raccomandazione ai sensi dell’articolo 27 LPD23 affinché vengano corretti.
+riguardanti il differimento dell’informazione e che ha inviato al SIC una raccomandazione ai sensi dell’articolo 27 LPD26 affinché vengano corretti.
 3 L’IFPDT rende attento il richiedente al fatto che può domandare al TAF di verifi-
 
 care detta comunicazione o l’esecuzione della raccomandazione.
 4 L’articolo 27 capoversi 4–6 LPD si applica per analogia alla raccomandazione di
 
 cui al capoverso 2.
-
-22
-23
-
-28
-
-RS 235.1
-RS 235.1
-
-Attività informative. LF
-
-121
-
 5 Qualora il richiedente renda verosimile che il differimento dell’informazione gli
 
 arrecherebbe un danno rilevante e irreparabile, l’IFPDT può raccomandare al SIC di
@@ -2092,9 +2109,21 @@ Art. 67
 
 Deroga al principio di trasparenza
 
-La legge del 17 dicembre 200424 sulla trasparenza non si applica all’accesso a
+La legge del 17 dicembre 200427 sulla trasparenza non si applica all’accesso a
 documenti ufficiali riguardanti l’acquisizione di informazioni secondo la presente
 legge.
+
+26
+27
+
+RS 235.1
+RS 152.3
+
+29
+
+121
+
+Sicurezza della Confederazione
 
 Sezione 5: Archiviazione
 Art. 68
@@ -2104,24 +2133,12 @@ necessari o destinati alla distruzione. I dati e i documenti del SIC sono archiv
 locali particolarmente protetti. Essi sottostanno a un termine di protezione di 50
 anni.
 2 Il Consiglio federale può, conformemente all’articolo 12 della legge federale del
-26 giugno 199825 sull’archiviazione, prorogare ripetutamente e per una durata limitata il termine di protezione applicabile agli archivi provenienti da servizi di sicurezza esteri se questi formulano riserve su una loro eventuale consultazione.
+26 giugno 199828 sull’archiviazione, prorogare ripetutamente e per una durata limitata il termine di protezione applicabile agli archivi provenienti da servizi di sicurezza esteri se questi formulano riserve su una loro eventuale consultazione.
 3 In casi specifici, il SIC può consultare, durante il termine di protezione, i dati
 
 personali che ha consegnato all’Archivio federale per l’archiviazione al fine di
 valutare minacce concrete per la sicurezza interna o esterna oppure per tutelare un
 altro interesse pubblico preponderante.
-24
-25
-
-RS 152.3
-RS 152.1
-
-29
-
-121
-
-Sicurezza della Confederazione
-
 4 Il SIC distrugge i dati e i documenti che l’Archivio federale considera privi di
 
 valore archivistico.
@@ -2152,6 +2169,16 @@ comunicazione oppure contro la tutela del segreto.
 2 Se sussiste un interesse informativo, il SIC può fornire simili prestazioni anche a
 
 terzi in Svizzera o all’estero.
+
+28
+
+30
+
+RS 152.1
+
+Attività informative. LF
+
+121
 
 Capitolo 6: Direzione politica, controllo e tutela giurisdizionale
 Sezione 1: Direzione politica e divieti
@@ -2196,13 +2223,7 @@ definisce ogni anno la collaborazione del SIC con autorità estere.
 pubblico.
 3 Il Consiglio federale può concludere autonomamente trattati internazionali riguar-
 
-danti la collaborazione internazionale del SIC in materia di protezione delle infor30
-
-Attività informative. LF
-
-121
-
-mazioni o di partecipazione a sistemi d’informazione automatizzati internazionali
+danti la collaborazione internazionale del SIC in materia di protezione delle informazioni o di partecipazione a sistemi d’informazione automatizzati internazionali
 secondo l’articolo 12 capoverso 1 lettera e.
 Art. 71
 
@@ -2228,6 +2249,13 @@ Lista d’osservazione
 1 Nella lista d’osservazione figurano organizzazioni e gruppi che è fondato supporre
 
 minaccino la sicurezza interna o esterna.
+
+31
+
+121
+
+Sicurezza della Confederazione
+
 2 La presunzione è considerata fondata se un’organizzazione o un gruppo figura in
 
 una lista delle Nazioni Unite o dell’Unione europea; in tal caso, l’organizzazione o il
@@ -2264,13 +2292,6 @@ volta di cinque anni al massimo.
 
 sono ancora adempiute. Se non sono più adempiute, propone al Consiglio federale la
 revoca del divieto.
-
-31
-
-121
-
-Sicurezza della Confederazione
-
 Art. 74
 
 Divieto di organizzazioni
@@ -2294,9 +2315,16 @@ organizza azioni propagandistiche a sostegno dei suoi obiettivi, recluta adepti 
 promuove in altro modo le sue attività, è punito con una pena detentiva sino a tre
 anni o con una pena pecuniaria, nella misura in cui non siano applicabili disposizioni
 penali più severe.
+
+32
+
+Attività informative. LF
+
+121
+
 5 È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è
 
-estradato. È applicabile l’articolo 7 capoversi 4 e 5 CP26.
+estradato. È applicabile l’articolo 7 capoversi 4 e 5 CP29.
 6 Sono applicabili le disposizioni generali del CP relative alla confisca di valori
 
 patrimoniali, segnatamente gli articoli 70 capoverso 5 e 72.
@@ -2324,16 +2352,6 @@ lanza indipendente per un mandato di sei anni.
 3 Il mandato del capo dell’autorità di vigilanza si considera tacitamente rinnovato
 
 per un nuovo mandato di sei anni, a meno che, al più tardi sei mesi prima della
-26
-
-32
-
-RS 311.0
-
-Attività informative. LF
-
-121
-
 scadenza, il Consiglio federale decida di non rinnovarlo per motivi oggettivi sufficienti.
 4 Con un preavviso di sei mesi, il capo dell’autorità di vigilanza può chiedere al
 
@@ -2361,12 +2379,22 @@ DDPS.
 2 L’autorità di vigilanza indipendente dispone di un proprio preventivo. Assume il
 
 proprio personale.
+29
+
+RS 311.0
+
+33
+
+121
+
+Sicurezza della Confederazione
+
 3 Si costituisce da sé. Definisce la propria organizzazione e i propri metodi di lavoro
 
 in un regolamento interno.
 4 I rapporti di lavoro del capo dell’autorità di vigilanza e del personale sono retti
 
-dalla legge del 24 marzo 200027 sul personale federale. Al capo dell’autorità di
+dalla legge del 24 marzo 200030 sul personale federale. Al capo dell’autorità di
 vigilanza non si applica il sistema di valutazione di cui all’articolo 4 capoverso 3
 della legge sul personale federale.
 Art. 78
@@ -2390,17 +2418,6 @@ fotocopie dei documenti consultati. Nel quadro della propria attività di vigila
 chiedere ad altri servizi della Confederazione e dei Cantoni di fornirle informazioni
 nonché l’accesso a documenti, sempreché vi sia un nesso tra tali informazioni e la
 collaborazione tra questi servizi e i servizi sottoposti a vigilanza.
-
-27
-
-RS 172.220.1
-
-33
-
-121
-
-Sicurezza della Confederazione
-
 5 Per adempiere la propria attività, l’autorità di vigilanza può accedere a tutti i siste-
 
 mi di informazione e a tutte le collezioni di dati dei servizi sottoposti a vigilanza;
@@ -2425,6 +2442,16 @@ legalità dell’esplorazione radio e vigila sull’esecuzione dei mandati di es
 dei segnali via cavo che hanno ottenuto l’autorizzazione e il nullaosta. L’autorità di
 controllo adempie i propri compiti senza essere vincolata a istruzioni. I suoi membri
 sono nominati dal Consiglio federale.
+
+30
+
+34
+
+RS 172.220.1
+
+Attività informative. LF
+
+121
 
 2 L’autorità di controllo verifica i mandati assegnati al servizio addetto all’esplo-
 
@@ -2459,12 +2486,6 @@ SIC che sono di una certa durata, hanno ripercussioni finanziarie sostanziali o 
 quali il Consiglio federale dovrebbe essere a conoscenza per ragioni giuridiche o
 politiche. La riserva di approvazione vale anche per accordi amministrativi non
 scritti. Gli accordi divengono esecutivi soltanto dopo aver ottenuto l’approvazione.
-34
-
-Attività informative. LF
-
-121
-
 4 Annualmente, o secondo necessità, il DDPS informa il Consiglio federale e la
 
 DelCG in merito allo scopo e al numero di identità fittizie utilizzate dai collaboratori
@@ -2481,8 +2502,19 @@ Alta vigilanza parlamentare
 1 L’alta vigilanza parlamentare sulle attività del SIC e sulle attività svolte dalle
 
 autorità d’esecuzione cantonali su mandato della Confederazione per l’esecuzione
-della presente legge incombe alla DelCG e alla Delegazione delle finanze nei rispettivi ambiti di competenza e conformemente alla legge del 13 dicembre 200228 sul
+della presente legge incombe alla DelCG e alla Delegazione delle finanze nei rispettivi ambiti di competenza e conformemente alla legge del 13 dicembre 200231 sul
 Parlamento.
+
+31
+
+RS 171.10
+
+35
+
+121
+
+Sicurezza della Confederazione
+
 2 Gli organi di vigilanza parlamentare cantonali verificano l’esecuzione di cui
 all’articolo 85 capoverso 1.
 
@@ -2507,23 +2539,11 @@ su mandato della Confederazione. La consultazione può essere negata ove lo rich
 5 Il Consiglio federale disciplina la procedura per prendere visione dei dati. In caso
 
 di controversie, è possibile promuovere un’azione davanti al Tribunale federale
-secondo l’articolo 120 capoverso 1 lettera b della legge del 17 giugno 200529 sul
+secondo l’articolo 120 capoverso 1 lettera b della legge del 17 giugno 200532 sul
 Tribunale federale.
 6 Il Consiglio federale disciplina l’assistenza all’autorità di vigilanza cantonale da
 
 parte di servizi della Confederazione.
-
-28
-29
-
-RS 171.10
-RS 173.110
-
-35
-
-121
-
-Sicurezza della Confederazione
 
 Sezione 3: Tutela giurisdizionale
 Art. 83
@@ -2539,7 +2559,19 @@ ad autorizzazione decorre dal giorno successivo a quello del ricevimento della
 comunicazione della misura.
 4 Le decisioni su ricorso del TAF sono impugnabili con ricorso al Tribunale fede-
 
-rale. La procedura è retta dalla legge del 17 giugno 200530 sul Tribunale federale.
+rale. La procedura è retta dalla legge del 17 giugno 200533 sul Tribunale federale.
+
+32
+33
+
+36
+
+RS 173.110
+RS 173.110
+
+Attività informative. LF
+
+121
 
 Capitolo 7: Disposizioni finali
 Art. 84
@@ -2583,17 +2615,6 @@ collaborando alla formazione.
 5 La Confederazione indennizza i Cantoni, nei limiti dei crediti stanziati, per le
 
 prestazioni che forniscono ai fini dell’esecuzione della presente legge. Il Consiglio
-
-30
-
-36
-
-RS 173.110
-
-Attività informative. LF
-
-121
-
 federale stabilisce un’indennità forfettaria sulla base del numero di persone attive
 prevalentemente per compiti della Confederazione.
 Art. 86
@@ -2606,21 +2627,11 @@ Art. 87
 Coordinamento con la modifica del 25 settembre 2015 della legge
 sul servizio civile
 
-...31
-Art. 88
+...34
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data data dell’entrata in vigore: 1° settembre 201732
-
-31
-32
+34
 
 La mod. può essere consultata alla RU 2017 4095
-DCF del 16 ago. 2017.
 
 37
 
@@ -2628,20 +2639,44 @@ DCF del 16 ago. 2017.
 
 Sicurezza della Confederazione
 
+Art. 88
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà a referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data data dell’entrata in vigore: 1° settembre 201735
+
+35
+
+38
+
+DCF del 16 ago. 2017.
+
+Attività informative. LF
+
+121
 Allegato
 (art. 86)
 
 Abrogazione e modifica di altri atti normativi
 I
-La legge federale del 3 ottobre 200833 sul servizio informazioni civile è abrogata.
+La legge federale del 3 ottobre 200836 sul servizio informazioni civile è abrogata.
 II
 Gli atti normativi qui appresso sono modificati come segue:
-...34
+...37
 
-33
-34
-
-38
+36
+37
 
 [RU 2009 6565, 2012 3745 all. n. 1 5525, 2014 3223]
 Le mod. possono essere consultate alla RU 2017 4095.
+
+39
+
+121
+
+40
+
+Sicurezza della Confederazione

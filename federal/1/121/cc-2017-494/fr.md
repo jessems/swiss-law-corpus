@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
 title: "Loi fédérale du 25 septembre 2015 sur le renseignement (LRens)"
 short: "LRens"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-494-20170901-fr-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-494-20180301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le renseignement*
 121
 
 (LRens)
-du 25 septembre 2015 (Etat le 1er septembre 2017)
+du 25 septembre 2015 (Etat le 1er mars 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 54, al. 1, et 173, al. 2, de la Constitution1,
@@ -648,8 +648,8 @@ les attaques visant des infrastructures critiques;
 e.
 
 les activités relevant de l’extrémisme violent, au sens d’actions menées par
-des organisations qui rejettent les fondements de la démocratie et de l’état de
-droit et qui commettent, encouragent ou approuvent des actes de violence
+des organisations qui rejettent les fondements de la démocratie et de l’Etat
+de droit et qui commettent, encouragent ou approuvent des actes de violence
 pour atteindre leurs buts.
 
 3 Les autorités et les organisations visées à l’al. 1 ont l’interdiction de divulguer à
@@ -831,9 +831,9 @@ RS 173.32
 
 Sécurité de la Confédération
 
-2 Le SRC peut au surplus obtenir les données visées à l’art. 14 de la loi fédérale du
+2 Le SRC peut au surplus obtenir les données visées à l’art. 15 de la loi fédérale du
 
-6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)12.
+18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)12.13
 
 Section 4
 
@@ -845,9 +845,21 @@ Types de mesures soumises à autorisation
 
 1 Les mesures suivantes sont soumises à autorisation:
 
-a.
+a.14 faire surveiller la correspondance par poste et la correspondance par télécommunication et exiger les données secondaires issues de la correspondance par poste et télécommunication conformément à la LSCPT15;
+abis.16utiliser des appareils techniques particuliers pour surveiller la correspondance par télécommunication, pour saisir des communications, identifier une
+personne ou une chose ou encore déterminer leur emplacement, lorsque les
+mesures de surveillance prévues à la let. a sont restées vaines, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles et que les autorisations nécessaires ressortissant au droit sur les télécommunications sont
+disponibles pour lesdits appareils;
 
-la surveillance de la correspondance par poste et la correspondance par télécommunication conformément à la LSCPT13;
+12
+13
+
+14
+
+15
+16
+
+12
 
 b.
 
@@ -868,7 +880,23 @@ suivants:
 2. perturber, empêcher ou ralentir l’accès à des informations, à condition
 que ces systèmes et réseaux informatiques soient utilisés dans des attaques visant des infrastructures critiques;
 
+RS 780.1
+Nouvelle teneur selon l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de
+la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018
+(RO 2018 117; FF 2013 2379).
+Nouvelle teneur selon l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de
+la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018
+(RO 2018 117; FF 2013 2379).
+RS 780.1
+Introduite par l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la
+correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018
+(RO 2018 117; FF 2013 2379).
+
+Renseignement. LF
+
 e.
+
+121
 
 les fouilles de locaux, de véhicules ou de conteneurs pour se procurer les
 objets et les informations qui s’y trouvent ou les informations qui ont été
@@ -883,12 +911,6 @@ Principe
 1 Le SRC peut ordonner des mesures de recherche soumises à autorisation lorsque
 
 les conditions suivantes sont réunies:
-
-12
-13
-
-12
-
 a.
 
 il existe une menace concrète au sens de l’art. 19, al. 2, let. a à d, ou la sauvegarde d’autres intérêts nationaux importants au sens de l’art. 3 le requiert;
@@ -901,13 +923,6 @@ c.
 
 la recherche d’informations est restée vaine, n’aurait aucune chance
 d’aboutir ou serait excessivement difficile sans recours à une mesure soumise à autorisation.
-
-RS 780.1
-RS 780.1
-
-Renseignement. LF
-
-121
 
 2 Avant de mettre en œuvre la mesure, le SRC doit obtenir l’autorisation du TAF et
 
@@ -929,7 +944,7 @@ conteneurs ou les adresses postales, raccordements de télécommunication ou sys
 des informations.
 2 Il ne peut ordonner une telle mesure lorsque le tiers appartient à l’un des groupes
 
-professionnels visés aux art. 171 à 173 CPP14.
+professionnels visés aux art. 171 à 173 CPP17.
 Art. 29
 
 Procédure d’autorisation
@@ -937,6 +952,9 @@ Procédure d’autorisation
 1 Lorsque le SRC envisage d’ordonner une mesure de recherche soumise à autorisa-
 
 tion, il adresse au TAF une demande contenant les éléments suivants:
+
+17
+
 a.
 
 l’indication du but spécifique de la mesure de recherche et la justification de
@@ -947,6 +965,14 @@ difficiles;
 b.
 
 les données relatives aux personnes concernées par la mesure de recherche;
+
+RS 312.0
+
+13
+
+121
+
+Sécurité de la Confédération
 
 c.
 
@@ -976,17 +1002,7 @@ brièvement les motifs; il peut confier cette tâche à un autre juge.
 demandée lorsque celle-ci a déjà été autorisée sur la base d’une procédure pénale
 engagée à l’encontre des personnes visées à l’al. 1, let. b, et que l’enquête pénale
 présente un lien avec la menace concrète que la mesure de recherche du SRC doit
-éclaircir. Les tribunaux des mesures de contrainte compétents et le service de sur14
-
-RS 312.0
-
-13
-
-121
-
-Sécurité de la Confédération
-
-veillance de la correspondance par poste et télécommunication fournissent au TAF
+éclaircir. Les tribunaux des mesures de contrainte compétents et le service de surveillance de la correspondance par poste et télécommunication fournissent au TAF
 les renseignements dont il a besoin.
 4 Le président de la cour compétente du TAF peut demander l’audition d’un ou de
 
@@ -1025,12 +1041,18 @@ dernier peut mettre un terme immédiat à une mesure de recherche.
 2 Le directeur du SRC soumet la demande au président de la cour compétente du
 
 TAF dans les 24 heures et justifie l’urgence.
+14
+
+Renseignement. LF
+
+121
+
 3 Le président de la cour compétente du TAF communique sa décision au SRC dans
 
 les trois jours ouvrables.
 4 Une fois la mesure de recherche autorisée, le chef du DDPS décide s’il y a lieu de
 
-la poursuivre après avoir consulté le le chef du DFAE et le chef du DFJP.
+la poursuivre après avoir consulté le chef du DFAE et le chef du DFJP.
 Art. 32
 
 Fin de la mesure de recherche
@@ -1038,9 +1060,6 @@ Fin de la mesure de recherche
 1 Le SRC met immédiatement un terme à la mesure de recherche soumise à autori-
 
 sation dans les cas suivants:
-
-14
-
 a.
 
 le délai dans lequel elle devait être mise en œuvre a expiré;
@@ -1052,10 +1071,6 @@ les conditions pour la poursuite de la mesure ne sont plus remplies;
 c.
 
 le TAF refuse de donner son autorisation ou le chef du DDPS refuse de donner son aval à la poursuite de la mesure.
-
-Renseignement. LF
-
-121
 
 2 Lorsque la mesure a été mise en œuvre en procédure d’urgence, le SRC s’assure
 
@@ -1109,6 +1124,12 @@ la personne concernée n’est pas atteignable.
 de les informer doivent être autorisés par le TAF et avalisés par le chef du DDPS
 selon la procédure d’autorisation visée à l’art. 29.
 
+15
+
+121
+
+Sécurité de la Confédération
+
 Section 5
 
 Collaboration et protection des sources
@@ -1127,13 +1148,7 @@ respectera les dispositions de la présente loi.
 exceptionnellement collaborer avec des particuliers ou leur confier des mandats,
 pour autant qu’ils présentent la garantie que la recherche d’informations respectera
 les dispositions de la présente loi.
-
-15
-
-121
 Art. 35
-
-Sécurité de la Confédération
 
 Protection des sources
 
@@ -1179,6 +1194,13 @@ Dispositions générales
 1 Le SRC peut collecter secrètement des informations sur des événements se produi-
 
 sant à l’étranger.
+
+16
+
+Renseignement. LF
+
+121
+
 2 Lorsqu’il collecte en Suisse des informations sur des événements se produisant à
 
 l’étranger, il est lié par les dispositions de la section 4, sous réserve de l’art. 37, al. 2.
@@ -1191,17 +1213,10 @@ d’informations sur les événements se produisant à l’étranger.
 5 Il peut enregistrer dans des systèmes d’information distincts des données provenant
 
 de l’étranger comparables à celles obtenues par des mesures de recherche d’informations soumises à autorisation lorsque l’ampleur des données, le secret ou la sécurité le requièrent.
-
-16
-
-Renseignement. LF
-
-121
-
 6 Les collaborateurs du SRC en mission à l’étranger sont assurés pendant leur mis-
 
 sion contre la maladie et les accidents conformément à la loi fédérale du 19 juin
-1992 sur l’assurance militaire15.
+1992 sur l’assurance militaire18.
 7 Le SRC veille à la protection de ses collaborateurs en mission à l’étranger.
 
 Art. 37
@@ -1243,13 +1258,20 @@ de sauvegarder d’autres intérêts nationaux importants au sens de l’art. 3.
 dures de l’exploration radio. Il détermine combien de temps le service chargé de
 l’exploration peut conserver les communications enregistrées et les données relatives
 au trafic.
+18
+
+RS 833.1
+
+17
+
+121
+
+Sécurité de la Confédération
+
 4 Le Conseil fédéral s’assure en particulier que le service chargé de l’exploration
 
 filtre les communications enregistrées pour ne transmettre que les informations
 suivantes:
-
-15
-
 a.
 
 les informations relatives à des événements importants en matière de politique de sécurité se produisant à l’étranger;
@@ -1259,14 +1281,6 @@ b.
 les informations relatives à des personnes se trouvant en Suisse qui sont
 nécessaires à la compréhension d’un événement se produisant à l’étranger;
 ces informations doivent avoir été anonymisées.
-
-RS 833.1
-
-17
-
-121
-
-Sécurité de la Confédération
 
 5 Le service chargé de l’exploration transmet également des informations sur des
 
@@ -1301,6 +1315,8 @@ minimiser les atteintes à la vie privée. Il est interdit d’utiliser des indi
 recherche.
 4 Le Conseil fédéral règle:
 
+18
+
 a.
 
 les domaines d’exploration autorisés;
@@ -1310,14 +1326,17 @@ b.
 l’organisation du service chargé de l’exploration du réseau câblé et les
 modalités de la procédure applicable;
 
+Renseignement. LF
+
 c.
+
+Art. 40
+
+121
 
 la durée maximale de conservation des données relatives au contenu et des
 données relatives au trafic enregistrées par le service chargé de l’exploration
 du réseau câblé.
-
-Art. 40
-
 Obligation d’obtenir une autorisation
 
 1 Les mandats d’exploration du réseau câblé sont soumis à autorisation.
@@ -1327,13 +1346,7 @@ l’autorisation du TAF et l’aval du chef du DDPS.
 3 Avant de donner son aval, le chef du DDPS consulte le chef du DFAE et le chef du
 
 DFJP.
-18
-
-Renseignement. LF
-
 Art. 41
-
-121
 
 Procédure d’autorisation
 
@@ -1393,7 +1406,12 @@ d’informations visées aux al. 2 ou 3.
 
 5 Le SRC est compétent pour l’exploitation des données à des fins de renseignement.
 
+19
+
+121
 Art. 43
+
+Sécurité de la Confédération
 
 Obligations des exploitants de réseaux câblés et des opérateurs
 de télécommunications
@@ -1406,13 +1424,6 @@ techniques nécessaires à la mise en œuvre de l’exploration du réseau câbl
 que le chef du DDPS a donné son aval à l’exécution du mandat de recherche. Ils
 suppriment les chiffrements qu’ils ont opérés.
 3 Ils ont l’obligation de maintenir secret le mandat de recherche.
-
-19
-
-121
-
-Sécurité de la Confédération
-
 4 La Confédération indemnise les exploitants de réseaux câblés et les opérateurs de
 
 télécommunications. Le Conseil fédéral détermine le montant de l’indemnité sur la
@@ -1456,14 +1467,19 @@ en tenant également compte de l’art. 5, al. 5 à 8.
 
 ou les renvoie à leur expéditeur pour complément d’informations ou pour traitement
 sous leur propre compétence.
+
+20
+
+Renseignement. LF
+
+121
+
 4 Il vérifie périodiquement dans tous les systèmes d’information que les blocs de
 
 données personnelles qu’ils contiennent sont encore nécessaires à l’accomplissement
 de ses tâches. Il efface les blocs de données dont il n’a plus besoin. Il corrige ou
 efface immédiatement les données inexactes, sous réserve de l’art. 44, al. 2.
 5 Le service interne de contrôle de qualité du SRC assume les tâches suivantes:
-
-20
 
 a.
 
@@ -1474,10 +1490,6 @@ b.
 
 vérifier périodiquement la pertinence et l’exactitude des rapports des autorités d’exécution cantonales enregistrés dans le système INDEX SRC
 (art. 51);
-
-Renseignement. LF
-
-121
 
 c.
 
@@ -1540,6 +1552,11 @@ INDEX SRC (art. 51);
 d.
 
 GEVER SRC (art. 52);
+21
+
+121
+
+Sécurité de la Confédération
 
 e.
 
@@ -1570,11 +1587,6 @@ le catalogue des données personnelles;
 b.
 
 les compétences en matière de traitement des données;
-21
-
-121
-
-Sécurité de la Confédération
 
 c.
 
@@ -1604,6 +1616,9 @@ Versement des données dans les systèmes d’information
 
 Lorsqu’il reçoit des données, le SRC les verse dans l’un des systèmes d’information
 suivants:
+
+22
+
 a.
 
 les données contenant des informations sur l’extrémisme violent sont versées
@@ -1638,7 +1653,11 @@ g.
 les autres données sont versées dans le système de stockage des données
 résiduelles.
 
+Renseignement. LF
+
 Art. 49
+
+121
 
 IASA SRC
 
@@ -1653,14 +1672,7 @@ l’exception des données relatives à l’extrémisme violent.
 du contrôle de qualité des données ont accès en ligne au système. Ce dernier leur
 permet de rechercher des données dans tous les systèmes d’information du SRC
 pour lesquels ils diposent des droits d’accès.
-
-22
-
-Renseignement. LF
-
 Art. 50
-
-121
 
 IASA-EXTR SRC
 
@@ -1714,6 +1726,12 @@ les données qui proviennent d’enquêtes préliminaires menées par les autori
 
 4 Les personnes suivantes ont accès en ligne aux données ci-après du système:
 
+23
+
+121
+
+Sécurité de la Confédération
+
 a.
 
 les collaborateurs du SRC chargés de déceler à temps et de prévenir des
@@ -1731,16 +1749,9 @@ c.
 
 les collaborateurs de l’Office fédéral de la police: les données visées à
 l’al. 3, let. a, en vue d’exécuter des tâches de police judiciaire, de police de
-sécurité et de police administrative et de vérifier les soupçons de blanchi-
-
-23
-
-121
-
-Sécurité de la Confédération
-
-ment d’argent et de financement d’activités terroristes communiqués par des
+sécurité et de police administrative et de vérifier les soupçons de blanchiment d’argent et de financement d’activités terroristes communiqués par des
 établissements financiers suisses;
+
 d.
 
 les collaborateurs du service du DDPS chargé de la protection des informations et des objets: les données visées à l’al. 3, let. a, en vue d’exécuter les
@@ -1789,6 +1800,13 @@ maintenir la sûreté intérieure ou extérieure.
 3 Les collaborateurs du SRC et des autorités fédérales et cantonales compétentes
 
 chargés de la conduite de la politique de sécurité, de l’appréciation d’événements
+
+24
+
+Renseignement. LF
+
+121
+
 ayant une influence sur la situation ou de la maîtrise de ces événements ont accès en
 ligne au système.
 4 En cas d’événement particulier, le SRC peut également accorder un accès en ligne
@@ -1805,13 +1823,6 @@ Portail ROSO
 SRC à compiler des données provenant de sources accessibles au public.
 2 Il contient des données provenant de sources accessibles au public.
 3 Les collaborateurs du SRC y ont accès en ligne.
-
-24
-
-Renseignement. LF
-
-121
-
 4 Le SCR peut accorder aux membres des autorités d’exécution cantonales un accès
 
 en ligne à certaines données du portail ROSO.
@@ -1851,6 +1862,13 @@ Système de stockage des données résiduelles
 
 peuvent pas être versées directement dans un autre système lors du tri visé à
 l’art. 48.
+
+25
+
+121
+
+Sécurité de la Confédération
+
 2 Lorsqu’une entrée d’informations doit être versée dans le système de stockage des
 
 données résiduelles et qu’elle contient des données personnelles, le SRC procède
@@ -1861,12 +1879,6 @@ personnelles lors du transfert dans un autre système d’information.
 
 du contrôle de la qualité des données ont accès en ligne au système.
 4 La durée maximale de conservation des données est de dix ans.
-
-25
-
-121
-
-Sécurité de la Confédération
 
 Section 3
 Données provenant de mesures de recherche soumises à autorisation
@@ -1879,13 +1891,13 @@ sens de l’art. 26; il constitue un dossier pour chaque cas.
 
 2 Le SRC veille à ce que les données personnelles obtenues dans le cadre de mesures
 de recherche soumises à autorisation qui ne présentent aucun lien avec la menace
-spécifique justifiant la décision ne soient pas utilisées16 et soient détruites au plus
+spécifique justifiant la décision ne soient pas utilisées19 et soient détruites au plus
 tard dans les 30 jours suivant l’arrêt de ces mesures.
-3 Les données qui ne présentent aucun lien spécifique17 avec la menace justifiant la
+3 Les données qui ne présentent aucun lien spécifique20 avec la menace justifiant la
 
 décision doivent être triées et détruites sous la direction du TAF si la mesure de
 recherche soumise à autorisation concerne une personne qui relève de l’une des
-catégories professionnelles citées aux art. 171 à 173 CPP18. Si cette mesure concerne
+catégories professionnelles citées aux art. 171 à 173 CPP21. Si cette mesure concerne
 d’autres personnes, les données au sujet desquelles une personne citée aux art. 171 à
 173 CPP pourrait refuser de témoigner doivent elles aussi être détruites.
 4 Le SRC peut, dans un cas particulier et en tenant compte de l’art. 5, al. 5 à 8, verser
@@ -1896,6 +1908,12 @@ accomplir des tâches visées à l’art. 6, al. 1.
 
 et de l’évaluation de ses résultats ont accès en ligne aux données concernées.
 6 Le Conseil fédéral fixe:
+
+19
+20
+21
+
+26
 
 a.
 
@@ -1910,7 +1928,15 @@ c.
 la durée de conservation des données et de la procédure de destruction des
 données;
 
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+RS 312.0
+
+Renseignement. LF
+
 d.
+
+121
 
 les dispositions sur la sécurité des données.
 
@@ -1923,21 +1949,7 @@ Vérification avant la communication de données
 Le SRC s’assure avant toute communication de données personnelles ou de produits
 que les données personnelles satisfont aux exigences de la présente loi, que leur
 communication est prévue par la loi et qu’elle est nécessaire dans le cas particulier.
-16
-17
-18
-
-26
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-RS 312.0
-
-Renseignement. LF
-
 Art. 60
-
-121
 
 Communication de données personnelles à des autorités suisses
 
@@ -1956,8 +1968,8 @@ indices fondés relatifs à une infraction dont la poursuite peut donner lieu à
 mesure de surveillance comparable en vertu du droit de procédure pénale.
 4 Il indique la provenance des données aux autorités de poursuite pénale. La suite de
 
-la procédure est régie par le CPP19 ou par la procédure pénale militaire du 23 mars
-197920.
+la procédure est régie par le CPP22 ou par la procédure pénale militaire du 23 mars
+197923.
 Art. 61
 
 Communication de données personnelles à des autorités étrangères
@@ -1969,17 +1981,26 @@ communication sont réunies.
 2 Si la législation de l’Etat destinataire n’assure pas un niveau de protection adéquat
 
 des données, des données personnelles peuvent lui être communiquées, en dérogation à l’art. 6, al. 2, de la loi fédérale du 19 juin 1992 sur la protection des données
-(LPD)21, si la Suisse entretient avec l’Etat destinataire des relations diplomatiques et
+(LPD)24, si la Suisse entretient avec l’Etat destinataire des relations diplomatiques et
 que l’une des conditions suivantes est remplie:
-
-19
-20
-21
-
 a.
+
+22
+23
+24
 
 la Suisse est tenue de lui communiquer les données personnelles en vertu
 d’une loi ou d’un traité international;
+
+RS 312.0
+RS 322.1
+RS 235.1
+
+27
+
+121
+
+Sécurité de la Confédération
 
 b.
 
@@ -2002,16 +2023,6 @@ e.
 la communication est nécessaire pour protéger la vie ou l’intégrité corporelle
 de tiers.
 
-RS 312.0
-RS 322.1
-RS 235.1
-
-27
-
-121
-
-Sécurité de la Confédération
-
 3 Le SRC peut au surplus communiquer, dans un cas particulier, des données per-
 
 sonnelles à des Etats avec lesquels la Suisse entretient des relations diplomatiques si
@@ -2028,7 +2039,7 @@ adéquat et avec lesquels la Suisse a conclu un traité au sens de l’art. 70, 
 Etat étranger si la personne concernée risque, par suite de la transmission de ces
 données, une double condamnation ou des préjudices sérieux contre sa vie, son
 intégrité corporelle ou sa liberté au sens de la Convention du 4 novembre 1950 de
-sauvegarde des droits de l’homme et des libertés fondamentales22 ou d’autres traités
+sauvegarde des droits de l’homme et des libertés fondamentales25 ou d’autres traités
 internationaux ratifiés par la Suisse.
 6 Si la communication des données personnelles est requise dans le cadre d’une
 
@@ -2040,6 +2051,11 @@ Communication de données personnelles à des tiers
 
 Les données personnelles ne peuvent être communiquées à des tiers que si l’une des
 conditions suivantes est remplie:
+
+25
+
+28
+
 a.
 
 la personne concernée a consenti à la communication des données ou la
@@ -2053,7 +2069,13 @@ c.
 
 la communication est nécessaire pour motiver une demande de renseignement.
 
+RS 0.101
+
+Renseignement. LF
+
 Art. 63
+
+121
 
 Droit d’accès
 
@@ -2061,25 +2083,12 @@ Droit d’accès
 
 tro P, dans le portail ROSO, et dans les systèmes d’information distincts visés aux
 art. 36, al. 5, et 58 et aux données administratives enregistrées dans le système
-GEVER SRC est régi par la LPD23.
+GEVER SRC est régi par la LPD26.
 2 Lorsqu’une personne demande si le SRC traite des données la concernant dans les
 
 systèmes IASA SRC, IASA-EXTR SRC, INDEX SRC ou SICO, dans le système de
 stockage des données résiduelles ou dans le système GEVER SRC, le SRC diffère sa
 réponse:
-
-22
-23
-
-28
-
-RS 0.101
-RS 235.1
-
-Renseignement. LF
-
-121
-
 a.
 
 si et pour autant que les données traitées au sujet de cette personne sont liées
@@ -2119,10 +2128,23 @@ al. 3.
 
 qu’il a constaté une erreur relative au traitement des données ou au report de la
 réponse et qu’il a adressé au SRC la recommandation d’y remédier en vertu de
-l’art. 27 LPD24.
+l’art. 27 LPD27.
 3 Le PFPDT informe également le requérant qu’il peut demander au TAF de vérifier
 
 sa réponse ou la mise en œuvre de la recommandation qu’il a émise.
+
+26
+27
+
+RS 235.1
+RS 235.1
+
+29
+
+121
+
+Sécurité de la Confédération
+
 4 L’art. 27, al. 4 à 6, LPD s’applique par analogie à la recommandation visée à
 
 l’al. 2.
@@ -2138,17 +2160,6 @@ Vérification par le Tribunal administratif fédéral
 1 A la demande du requérant, le TAF effectue la vérification visée à l’art. 64, al. 3, et
 
 l’en informe.
-
-24
-
-RS 235.1
-
-29
-
-121
-
-Sécurité de la Confédération
-
 2 Lorsque le TAF constate des erreurs relatives au traitement des données ou au
 
 report de la réponse, il adresse au SRC une décision lui ordonnant d’y remédier. La
@@ -2167,7 +2178,7 @@ Art. 67
 
 Exception au principe de la transparence
 
-La loi du 17 décembre 2004 sur la transparence25 ne s’applique pas à l’accès aux
+La loi du 17 décembre 2004 sur la transparence28 ne s’applique pas à l’accès aux
 documents officiels portant sur la recherche d’informations au sens de la présente
 loi.
 
@@ -2183,18 +2194,13 @@ dans des locaux hautement sécurisés. Les données et dossiers sont soumis à u
 de protection de 50 ans.
 2 Le Conseil fédéral peut, selon l’art. 12 de la loi fédérale du 26 juin 1998 sur
 
-l’archivage26, prolonger de façon répétée pour une durée limitée le délai de protection applicable aux archives qui proviennent d’un service de sûreté étranger, si le
+l’archivage29, prolonger de façon répétée pour une durée limitée le délai de protection applicable aux archives qui proviennent d’un service de sûreté étranger, si le
 service concerné émet des réserves sur une éventuelle consultation.
 3 Dans des cas particuliers, le SRC peut consulter, pendant le délai de protection, les
 
 données personnelles qu’il a remises pour archivage aux Archives fédérales afin
-d’évaluer des menaces concrètes pour la sûreté intérieure ou extérieure ou de préserver un autre intérêt public prépondérant.
-4 Il détruit les données et les dossiers que les Archives fédérales jugent sans valeur
-
-archivistique.
-
-25
-26
+28
+29
 
 30
 
@@ -2203,9 +2209,14 @@ RS 152.1
 
 Renseignement. LF
 
-Chapitre 5
-
 121
+
+d’évaluer des menaces concrètes pour la sûreté intérieure ou extérieure ou de préserver un autre intérêt public prépondérant.
+4 Il détruit les données et les dossiers que les Archives fédérales jugent sans valeur
+
+archivistique.
+
+Chapitre 5
 
 Prestations
 
@@ -2277,11 +2288,6 @@ f.
 régler chaque année la collaboration entre le SRC et les autorités étrangères.
 
 2 Les documents liés aux tâches visées à l’al. 1 ne sont pas accessibles au public.
-3 Le Conseil fédéral peut conclure seul des traités internationaux portant sur la
-
-collaboration internationale du SRC en matière de protection des informations ou de
-participation à des systèmes internationaux d’informations automatisés au sens de
-l’art. 12, al. 1, let. e.
 
 31
 
@@ -2289,6 +2295,11 @@ l’art. 12, al. 1, let. e.
 
 Sécurité de la Confédération
 
+3 Le Conseil fédéral peut conclure seul des traités internationaux portant sur la
+
+collaboration internationale du SRC en matière de protection des informations ou de
+participation à des systèmes internationaux d’informations automatisés au sens de
+l’art. 12, al. 1, let. e.
 Art. 71
 
 Sauvegarde d’intérêts nationaux importants
@@ -2346,18 +2357,18 @@ ou extérieure ou qui sert directement ou indirectement à propager, soutenir ou
 
 elle peut être prolongée à plusieurs reprises de cinq nouvelles années au plus si les
 conditions justifiant l’interdiction continuent d’être remplies.
-3 Le département qui présente la demande d’interdiction vérifie régulièrement si les
-
-conditions justifiant l’interdiction continuent d’être remplies. Si elles ne sont plus
-remplies, il propose au Conseil fédéral de lever l’interdiction.
 
 32
 
 Renseignement. LF
 
-Art. 74
-
 121
+
+3 Le département qui présente la demande d’interdiction vérifie régulièrement si les
+
+conditions justifiant l’interdiction continuent d’être remplies. Si elles ne sont plus
+remplies, il propose au Conseil fédéral de lever l’interdiction.
+Art. 74
 
 Interdiction d’organisations
 
@@ -2379,7 +2390,7 @@ peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, s
 de dispositions pénales plus sévères.
 5 Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en
 
-Suisse et n’est pas extradé. L’art. 7, al. 4 et 5, CP27 est applicable.
+Suisse et n’est pas extradé. L’art. 7, al. 4 et 5, CP30 est applicable.
 6 Les
 
 dispositions générales du CP relatives à la confiscation de valeurs patrimoniales, en particulier les art. 70, al. 5, et 72 CP, sont applicables.
@@ -2406,11 +2417,7 @@ Autorité de surveillance indépendante
 1 Le Conseil fédéral crée une autorité de surveillance indépendante chargée de la
 
 surveillance du SRC.
-2 Il en nomme le chef sur proposition du DDPS pour une période de fonction de six
-
-ans.
-
-27
+30
 
 RS 311.0
 
@@ -2420,6 +2427,9 @@ RS 311.0
 
 Sécurité de la Confédération
 
+2 Il en nomme le chef sur proposition du DDPS pour une période de fonction de six
+
+ans.
 3 Le chef de l’autorité de surveillance indépendante est nommé tacitement pour
 
 chaque nouvelle période de fonction, à moins que le Conseil fédéral décide de ne pas
@@ -2454,7 +2464,7 @@ DDPS.
 dans un règlement.
 4 Les rapports de travail du chef de l’autorité de surveillance indépendante et du
 
-personnel sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération28. Le chef de l’autorité interne de surveillance n’est pas soumis au système
+personnel sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération31. Le chef de l’autorité interne de surveillance n’est pas soumis au système
 d’évaluation prévu à l’art. 4, al. 3, de ladite loi.
 Art. 78
 
@@ -2477,10 +2487,7 @@ d’autres autorités de surveillance de la Confédération et des cantons.
 les locaux utilisés par les entités soumises à la surveillance. Elle peut exiger des
 copies des documents consultés. Dans le cadre de l’accomplissement de ses tâches
 de surveillance, elle peut demander à d’autres services de la Confédération et des
-cantons de lui fournir des informations et de la laisser prendre connaissance des
-dossiers, dans la mesure où ces informations ont un lien avec la collaboration entre
-ces services et les entités soumises à la surveillance.
-28
+31
 
 34
 
@@ -2490,6 +2497,9 @@ Renseignement. LF
 
 121
 
+cantons de lui fournir des informations et de la laisser prendre connaissance des
+dossiers, dans la mesure où ces informations ont un lien avec la collaboration entre
+ces services et les entités soumises à la surveillance.
 5 Pour accomplir ses tâches, l’autorité de surveillance indépendante peut accéder à
 
 tous les systèmes d’information et à tous les fichiers des entités soumises à la surveillance; elle peut également accéder en ligne aux données sensibles. Elle ne peut
@@ -2547,15 +2557,15 @@ cantonaux à cet égard.
 
 3 Le Conseil fédéral approuve les accords administratifs conclus entre le SRC et des
 
-services étrangers qui sont d’une certaine durée, qui ont des conséquences financières substantielles ou dont le Conseil fédéral devrait avoir connaissance pour des
-raisons légales ou politiques. La réserve d’approbation vaut également pour les
-accords non écrits. Les accords ne peuvent être exécutoires qu’une fois approuvés.
-35
+services étrangers qui sont d’une certaine durée, qui ont des conséquences finan35
 
 121
 
 Sécurité de la Confédération
 
+cières substantielles ou dont le Conseil fédéral devrait avoir connaissance pour des
+raisons légales ou politiques. La réserve d’approbation vaut également pour les
+accords non écrits. Les accords ne peuvent être exécutoires qu’une fois approuvés.
 4 Le DDPS informe le Conseil fédéral et la DélCdG, annuellement ou selon les
 
 besoins, du but et du nombre d’identités d’emprunt utilisées par les collaborateurs du
@@ -2573,7 +2583,7 @@ Haute surveillance parlementaire
 
 autorités d’exécution cantonales agissant sur mandat de la Confédération relève de la
 DélCdG et de la Délégation des finances dans les domaines de compétences qui leur
-sont propres, conformément à la loi du 13 décembre 2002 sur le Parlement29.
+sont propres, conformément à la loi du 13 décembre 2002 sur le Parlement32.
 2 Les autorités de surveillance parlementaire cantonales peuvent contrôler l’exécu-
 
 tion des mesures visées à l’art. 85, al. 1.
@@ -2599,13 +2609,13 @@ sur mandat de la Confédération. La consultation peut être refusée lorsque de
 5 Le Conseil fédéral règle la procédure de consultation. En cas de litige, il est pos-
 
 sible d’intenter une action devant le Tribunal fédéral en application de l’art. 120,
-al. 1, let. b, de la loi du 17 juin 2005 sur le Tribunal fédéral30.
+al. 1, let. b, de la loi du 17 juin 2005 sur le Tribunal fédéral33.
 6 Le Conseil fédéral règle l’assistance à l’autorité cantonale de surveillance par des
 
 services de la Confédération.
 
-29
-30
+32
+33
 
 36
 
@@ -2633,7 +2643,7 @@ suspensif.
 autorisation commence à courir le jour qui suit la notification de la mesure.
 4 Les décisions du TAF peuvent faire l’objet d’un recours devant le Tribunal fédéral.
 
-La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral31.
+La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral34.
 
 Chapitre 7
 
@@ -2666,7 +2676,7 @@ communes.
 la mesure de leurs possibilités, les cantons soutiennent le SRC dans
 l’exécution de ses tâches; ce soutien prend en particulier les formes suivantes:
 
-31
+34
 
 a.
 
@@ -2698,7 +2708,7 @@ Art. 86
 Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées en annexe.
-Art. 8732
+Art. 8735
 
 Coordination avec la modification du 25 septembre 2015
 de la loi fédérale sur le service civil
@@ -2711,10 +2721,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er septembre 201733
+Date de l’entrée en vigueur: 1er septembre 201736
 
-32
-33
+35
+36
 
 38
 
@@ -2729,13 +2739,13 @@ Annexe
 
 Abrogation et modification d’autres actes
 I
-La loi fédérale du 3 octobre 2008 sur le renseignement civil34 est abrogée.
+La loi fédérale du 3 octobre 2008 sur le renseignement civil37 est abrogée.
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…35
+…38
 
-34
-35
+37
+38
 
 [RO 2009 6565, 2012 3745 annexe ch. 1 5525, 2014 3223]
 Les mod. peuvent être consultées au RO 2017 4095.
