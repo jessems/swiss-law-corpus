@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "187"
 title: "Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/56367/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/56368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10605"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ Nr. 187
 Gesetz
 über die Kirchenverfassung (Einführung und
 Organisation kirchlicher Synoden)
-vom 21. Dezember 1964 (Stand 1. Juli 2014)
+vom 21. Dezember 1964 (Stand 1. März 2018)
 
 Der Grosse Rat des Kantons Luzern,
 auf den Vorschlag des Regierungsrates1 und den Bericht einer Kommission, *
 beschliesst:
 
 1 Gemeinsame Bestimmungen
+1.1 Organisation *
 § 1*
 
 Landeskirche
@@ -38,7 +39,6 @@ Die Landeskirche ist eine Körperschaft des kantonalen öffentlichen Rechts.
 
 Die auf der Kirchenverfassung beruhende Organisation tritt an die Stelle der durch
 Kantonsverfassung3 und Gesetz vorgesehenen Organisation.
-
 1
 2
 
@@ -238,6 +238,96 @@ Gemeindegesetzes zu ordnen.
 Durch die Kirchenverfassung können andere kirchliche Stiftungen sowie die Verwaltung andern Kirchengutes der eigenen Konfession der Aufsicht der Landeskirche oder
 der Kirchgemeinden unterstellt werden.
 
+1.2 Kirchensteuer juristischer Personen *
+§ 9ter *
+
+Geltungsbereich
+Die Bestimmungen dieses Abschnittes gelten für alle als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften.
+1
+
+Nr. 187
+
+§ 9quater *
+
+5
+
+Verwendungszweck
+Die Erträge der Kirchensteuer juristischer Personen sind für soziale und kulturelle Tätigkeiten einzusetzen. Sie dürfen nicht für Kultuszwecke verwendet werden. Im Übrigen
+entscheiden die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften selbständig über die Verwendung der Steuererträge.
+1
+
+§ 9quinquies *
+
+Soziale Tätigkeiten
+Soziale Tätigkeiten im Sinn von § 9quater sind namentlich
+a.
+Generationenarbeit: Seniorenarbeit, Unterstützung junger Familien, Ehe- und
+Partnerschaftsberatung;
+b.
+offene Jugendarbeit;
+c.
+Unterstützung des sozialen Lebens, kirchliche Sozialberatung;
+d.
+Integrationsarbeit;
+e.
+Initiierung von sozialen Projekten (z.B. zur Förderung der Freiwilligenarbeit, der
+Flüchtlingsbetreuung oder der Sterbebegleitung);
+f.
+Begleitung von Menschen in schwierigen Lebenssituationen, Sozialarbeit und
+Einzelfallhilfe;
+g.
+weltweite Katastrophenhilfe, Entwicklungszusammenarbeit;
+h.
+Zusammenarbeit mit sozialen Institutionen;
+i.
+Unterstützung von sozialen Institutionen.
+1
+
+§ 9sexies *
+
+Kulturelle Tätigkeiten
+Kulturelle Tätigkeiten im Sinn von § 9quater sind namentlich
+a.
+Unterhalt von Kulturgütern, Denkmalschutz;
+b.
+Unterhalt von wertvollen Instrumenten, wie Orgeln;
+c.
+Archivierung von Akten der Kirchgemeinden sowie von Bau-, Kulturgüter- und
+Pfarreiakten;
+d.
+Leistungen an kulturell tätige Organisationen;
+e.
+kulturelle Veranstaltungen, wie Konzerte;
+f.
+Unterstützung des kulturellen Lebens, Beiträge ans Dorf- und Stadtleben, Quartierarbeit.
+1
+
+§ 9septies *
+
+Statistische Daten
+Die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften
+beziehen die statistischen Daten über ihren Anteil an den Kirchensteuern juristischer
+Personen von der für die Steuern zuständigen Dienststelle des Kantons.
+1
+
+§ 9octies *
+
+Konsolidierte Betrachtungsweise
+Die Zweckbindung der Kirchensteuern juristischer Personen für soziale und kulturelle
+Zwecke ist von den als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften über den ganzen Kanton betrachtet einzuhalten.
+1
+
+6
+
+Nr. 187
+
+§ 9nonies *
+
+Berichterstattung
+Die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften weisen im jährlichen Rechenschaftsbericht und in der Jahresrechnung die Einhaltung
+der Zweckbindung für die Verwendung der Kirchensteuern juristischer Personen nach.
+1
+
 2 Besondere Bestimmungen
 2.1 Römisch-katholische Kirchenverfassung
 § 10 *
@@ -245,10 +335,6 @@ der Kirchgemeinden unterstellt werden.
 Innerkirchlicher Bereich
 Im innerkirchlichen Bereich ist die römisch-katholische Landeskirche dem Staate gegenüber selbständig.
 1
-
-Nr. 187
-
-5
 
 § 11 *
 
@@ -278,6 +364,10 @@ Ein Zehntel der stimmberechtigten Angehörigen einer Konfession kann unterschrif
 beim Regierungsrat verlangen, dass über die Einführung einer Kirchenverfassung abgestimmt werde. Die für Initiativbegehren geltenden Formvorschriften sind anwendbar.
 1
 
+Nr. 187
+
+7
+
 2
 
 Wenn sich die absolute Mehrheit der gültig Stimmenden für die Einführung einer Kirchenverfassung ausspricht, hat der Regierungsrat die Wahl eines Verfassungsrates durch
@@ -298,10 +388,6 @@ Die Abstimmung über die erste Kirchenverfassung und die erste Wahl der Synode w
 Die Kirchgemeinden führen diese Abstimmungen und Wahlen mittels der Urne durch.
 Der Regierungsrat erlässt die erforderlichen Vorschriften.
 
-6
-
-Nr. 187
-
 § 14
 
 Schlussbestimmung
@@ -312,14 +398,15 @@ Das Gesetz tritt am 1. Januar 1965 in Kraft. Es ist vom Regierungsrat zu veröff
 
 Dieses Gesetz wurde am 26. Dezember 1964 im Kantonsblatt veröffentlicht (K 1964 1328). Die Referendumsfrist lief am 4. Februar 1965 unbenützt ab (K 1965 187).
 
-Nr. 187
+8
 
-7
+Nr. 187
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 Ingress
+Titel 1.1
 §1
 § 1 Abs. 5
 §3
@@ -333,12 +420,21 @@ Ingress
 §8
 §9
 § 9bis
+Titel 1.2
+§ 9ter
+§ 9quater
+§ 9quinquies
+§ 9sexies
+§ 9septies
+§ 9octies
+§ 9nonies
 § 10
 § 11
 
 Beschlussdatum
 21.12.1964
 28.04.2008
+30.10.2017
 01.07.1969
 04.05.2004
 01.07.1969
@@ -352,12 +448,21 @@ Beschlussdatum
 01.07.1969
 16.06.2008
 01.07.1969
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
 01.07.1969
 01.07.1969
 
 Inkrafttreten
 01.01.1965
 01.08.2008
+01.03.2018
 01.09.1969
 01.01.2005
 01.09.1970
@@ -371,12 +476,21 @@ Inkrafttreten
 01.09.1969
 01.01.2009
 01.09.1969
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 01.09.1969
 01.09.1969
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -389,6 +503,14 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -396,6 +518,7 @@ geändert
 Fundstelle G
 G XVI 604
 G 2008 256
+G 2018-002
 G XVII 516
 G 2004 381
 G XVII 516
@@ -409,12 +532,20 @@ G XVII 516
 G XVII 516
 G 2008 333
 G XVII 516
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
 G XVII 516
 G XVII 516
-
-8
 
 Nr. 187
+
+9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -435,6 +566,15 @@ Beschlussdatum
 28.04.2008
 16.06.2008
 17.06.2013
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
+30.10.2017
 
 Inkrafttreten
 01.01.1965
@@ -454,6 +594,15 @@ Inkrafttreten
 01.08.2008
 01.01.2009
 01.07.2014
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 Erlass
@@ -473,6 +622,15 @@ Erlass
 Ingress
 §9
 § 5 Abs. 2, 1.
+Titel 1.1
+Titel 1.2
+§ 9ter
+§ 9quater
+§ 9quinquies
+§ 9sexies
+§ 9septies
+§ 9octies
+§ 9nonies
 
 Änderung
 Erstfassung
@@ -492,6 +650,15 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G XVI 604
@@ -511,3 +678,12 @@ G 2004 381
 G 2008 256
 G 2008 333
 G 2014 41
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
+G 2018-002
