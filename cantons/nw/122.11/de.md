@@ -3,144 +3,90 @@ jurisdiction: "NW"
 number: "122.11"
 title: "Vollzugsverordnung zum Gesetz über Niederlassung und Aufenthalt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68353/de"
+version: "2018-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/122.11/versions/627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13332"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.11
-Vollzugsverordnung
-zum Gesetz über Niederlassung und Aufenthalt (NAV)
-vom 09. Februar 20101
 
-De r Regieru ngsr a t von Nidwal den,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 12
-Abs. 3, Art. 13, Art. 23 und 27 des Gesetzes vom 16. September 2009
-über Niederlassung und Aufenthalt (NAG)2,
-b e sch li e s st:
+Vollzugsverordnung<br>zum Gesetz über Niederlassung und Aufenthalt
 
-I.
-§1
+(NAV)
 
-MELDEVERFAHREN
-Umfang der Meldepflicht
+vom 09.02.2010 (Stand 01.03.2018)
 
-Der Katalog der im Einwohnerregister zu erfassenden Daten bestimmt
-den Umfang der Meldepflicht der Einwohnerinnen und Einwohner. Vorbehalten bleiben Meldepflichten gemäss der Spezialgesetzgebung.
+Der Regierungsrat von Nidwalden,
 
-II.
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 12 Abs. 3, Art. 13, Art. 23 und 27 des Gesetzes vom 16. September 2009 über Niederlassung und Aufenthalt (NAG)[^1],
 
-EINWOHNERREGISTER
+beschliesst:
 
-§2
+# 1 Meldeverfahren
 
-Katalog der Daten
+###### § 1 Umfang der Meldepflicht
 
-Die Einwohnerregister enthalten nebst den Daten gemäss Art. 6 des
-Bundesgesetzes über die Harmonisierung der Einwohnerregister und
-anderer amtlicher Personenregister (Registerharmonisierungsgesetz,
-RHG):
-1. Name der Mutter und des Vaters laut zivilstandsamtlichen Ausweisen;
-2. Erfüllung der Versicherungspflicht nach Art. 3 ff. des Bundesgesetzes über die Krankenversicherung;
-5
-3. Massnahmen des Kindes- und Erwachsenenschutzrechts;
-4. Sorgerecht für Unmündige;
-5. ergänzende Angaben zum Zivilstand, insbesondere betreffend
-Trennung, Scheidung und Auflösung der Ehe beziehungsweise der
-eingetragenen Partnerschaft;
-Stand: 1. Januar 2013
+<sup>1</sup> Der Katalog der im Einwohnerregister zu erfassenden Daten bestimmt den Umfang der Meldepflicht der Einwohnerinnen und Einwohner. Vor-behalten bleiben Meldepflichten gemäss der Spezialgesetzgebung.
 
-1
+# 2 Einwohnerregister
 
-122.11
-6.
-7.
-8.
-§3
+###### § 2 Katalog der Daten
 
-Beruf und Arbeitgeberin beziehungsweise Arbeitgeber;
-Feuerwehrpflicht;
-Sperrvermerke.
-Nachführung
+<sup>1</sup> Die Einwohnerregister enthalten nebst den Daten gemäss Art. 6 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG):
 
-Die Mutationen im Einwohnerregister sind nach dem Vorliegen der Daten unverzüglich, spätestens jedoch binnen zehn Tagen vorzunehmen.
-§4
+- 1. Name der Mutter und des Vaters laut zivilstandsamtlichen Ausweisen;
+- 2. Erfüllung der Versicherungspflicht nach Art. 3 ff. des Bundesgesetzes über die Krankenversicherung;
+- 3. \* Massnahmen des Kindes- und Erwachsenenschutzrechts;
+- 4. Sorgerecht für Unmündige;
+- 5. ergänzende Angaben zum Zivilstand, insbesondere betreffend Trennung, Scheidung und Auflösung der Ehe beziehungsweise der eingetragenen Partnerschaft;
+- 6. Beruf und Arbeitgeberin beziehungsweise Arbeitgeber;
+- 7. Feuerwehrpflicht;
+- 8. Sperrvermerke.
 
-Bereinigung von Amtes wegen
+###### § 3 Nachführung
 
-Die Gemeinden bereinigen das Einwohnerregister von Amtes wegen,
-wenn:
-1. die Gültigkeit des bei der Gemeinde hinterlegten Heimatausweises
-einer Person vor mehr als einem Monat abgelaufen ist, die betreffende Person sich trotz Aufforderung nicht bei der Gemeinde meldet und angenommen werden muss, dass sie sich nicht mehr in
-der Gemeinde aufhält;
-2. eine Person sich mehr als drei Monate nicht mehr in der Gemeinde
-aufgehalten hat, sich trotz Aufforderung nicht bei der Gemeinde
-abmeldet und angenommen werden muss, dass der Wegzug tatsächlich erfolgt ist.
+<sup>1</sup> Die Mutationen im Einwohnerregister sind nach dem Vorliegen der Daten unverzüglich, spätestens jedoch binnen zehn Tagen vorzunehmen.
 
-III.
-§5
+###### § 4 Bereinigung von Amtes wegen
 
-GEBÜHREN
-Ausweise gemäss Bundesrecht
+<sup>1</sup> Die Gemeinden bereinigen das Einwohnerregister von Amtes wegen, wenn:
 
-Die Gebühren für zivilstandsamtliche Ausweise sowie Ausweise gemäss
-AwG richten sich nach Bundesrecht.
-§6
+- 1. die Gültigkeit des bei der Gemeinde hinterlegten Heimatausweises einer Person vor mehr als einem Monat abgelaufen ist, die betreffende Person sich trotz Aufforderung nicht bei der Gemeinde meldet und angenommen werden muss, dass sie sich nicht mehr in der Gemeinde aufhält;
+- 2. eine Person sich mehr als drei Monate nicht mehr in der Gemeinde aufgehalten hat, sich trotz Aufforderung nicht bei der Gemeinde abmeldet und angenommen werden muss, dass der Wegzug tatsächlich erfolgt ist.
 
-Gebühren gemäss NAG
+# 3 Gebühren
 
-Die Ausstellung des Niederlassungsausweises und des Aufenthaltsausweises sind gebührenfrei.
-1
+###### § 5 Ausweise gemäss Bundesrecht
 
-Die Gebühr für einen Heimatausweis beträgt:
-1. für die Ausstellung
-Fr. 20.2. für die Verlängerung
-Fr. 20.2
+<sup>1</sup> Die Gebühren für zivilstandsamtliche Ausweise sowie Ausweise gemäss AwG richten sich nach Bundesrecht.
 
-Die Gebühr für Bescheinigungen beträgt:
-1. für ein Handlungsfähigkeitszeugnis Fr. 20.2. für eine Wohnsitzbestätigung
-Fr. 20.3. für eine Lebensbestätigung
-Fr. 10.3
+###### § 6–7 \* …
 
-2
+# 4 Schlussbestimmung
 
-122.11
-§7
+###### § 8 Inkrafttreten
 
-Zustellungen und Mahnungen
-
-Für die Mahnung oder Postzustellung, für die Nachbehandlung vernachlässigter Meldungen sowie für die Nachsendung hinterlegter Schriften wird eine dem Aufwand entsprechende zusätzliche Gebühr von
-Fr. 20.- bis Fr. 100.- erhoben.
-1
-
-Die Auslagen (Porto und Nachnahmegebühren) gehen zulasten des
-Empfängers.
-2
-
-IV.
-
-SCHLUSSBESTIMMUNG
-
-§8
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. März 2010 in Kraft.
-______________________
-1
+<sup>1</sup> Diese Verordnung tritt am 1. März 2010 in Kraft.
 
 A 2010, 296
-NG 122.1
-3
-SR 431.02
-4
-SR 832.10
-5
-Fassung gemäss Regierungsratsbeschluss vom 4. Dezember 2012, A 2012, 1851; in
-Kraft seit 1. Januar 2013
-2
 
-Stand: 1. Januar 2013
+# Änderungstabelle - Nach Beschluss
 
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.02.2010 | 01.03.2010 | Erlass | Erstfassung | A 2010, 296 |
+| 04.12.2012 | 01.01.2013 | § 2 Abs. 1, 3. | geändert | A 2012, 1851 |
+| 12.12.2017 | 01.03.2018 | § 6 | aufgehoben | A 2018, 16 |
+| 12.12.2017 | 01.03.2018 | § 7 | aufgehoben | A 2018, 16 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.02.2010 | 01.03.2010 | Erstfassung | A 2010, 296 |
+| § 2 Abs. 1, 3. | 04.12.2012 | 01.01.2013 | geändert | A 2012, 1851 |
+| § 6 | 12.12.2017 | 01.03.2018 | aufgehoben | A 2018, 16 |
+| § 7 | 12.12.2017 | 01.03.2018 | aufgehoben | A 2018, 16 |
+
+[^1]: NG 122.1
