@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/127018/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/127020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN; OrV FIN)
-vom 18.10.1995 (Stand 01.01.2015)
+vom 18.10.1995 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -236,7 +236,9 @@ o
 betreut die kantonalen Beteiligungen an privatrechtlich organisierten Unternehmen und Institutionen, soweit diese Betreuung nicht durch Regierungsbeschluss einer anderen Direktion übertragen wird oder an ein Amt
 delegiert wird;
 p * erarbeitet den Voranschlag, den Aufgaben- und Finanzplan sowie die finanzpolitischen Abschnitte der Richtlinien der Regierungspolitik;
-q * ist zusammen mit der Finanzverwaltung zuständig für die gesamtkantonale Betreuung und Weiterentwicklung der NEF;
+q * nimmt für die Ämter und sich die Rolle der Leistungsbezügerin für die
+Leistungen der Informations- und Telekommunikationstechnik (ICT) des
+KAIO ein;
 r * besorgt in seinem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
 Art. 8 *
 Finanzverwaltung (FV)
@@ -247,7 +249,6 @@ b
 
 c
 d
-e
 
 ist das Dienstleistungs- und Kompetenzzentrum für alle fachlichen und
 systemtechnischen Fragen der Haushaltsführung;
@@ -256,63 +257,59 @@ in den Bereichen der Steuerung von Finanzen und Leistungen und des Finanzausglei
 erarbeitet und koordiniert direktionsübergreifende Massnahmen im Bereich der fachlichen und systemtechnischen Haushaltsführung;
 leitet direktionsübergreifende und direktionsinterne Koordinationsgremien
 im Konzernrechnungswesen;
-bearbeitet finanzpolitische Grundsatzfragen oder wirkt bei deren Bearbeitung mit;
 
 152.221.171
-f
-g
-
-h
-i
-k
-l
-m
-n
-o
-p*
-q
-r
-s
+e
 
 6
 
+bearbeitet finanzpolitische Grundsatzfragen oder wirkt bei deren Bearbeitung mit;
+f
 steuert und koordiniert den Betrieb und die Weiterentwicklung der NEF,
 insbesondere hinsichtlich der gesamtstaatlichen Prozesse im Bereich der
 fachlichen und systemtechnischen Haushaltsführung;
+g
 erarbeitet den Geschäftsbericht und die Konzernrechnung, die auf der Finanzbuchhaltung, der Betriebsbuchhaltung und der Leistungsrechnung
 basiert, und erstellt die Hochrechnung zum Abschluss der Konzernrechnung;
+h
 führt die Konzernfinanzbuchhaltung, bestehend aus Laufender Rechnung,
 Investitionsrechnung und Bestandesrechnung (Bilanz);
+i
 führt die Konzernbetriebsbuchhaltung, bestehend aus der Kosten und Erlösrechnung, der Deckungsbeitragsrechnung, der Kalkulation, der Hilfsrechnungen und der Bilanz;
+k
 führt die Konzernleistungsrechnung, bestehend aus den Produkten und
 den Produktgruppen, der Leistungserfassung und -zurechnung sowie der
 Leistungsverrechnung;
+l
 ist verantwortlich für die Tresorerie, den Vollzug des Zahlungsverkehrs sowie die Zahlungsbereitschaft und vollzieht die An- und Verkäufe von Beteiligungen;
-ist zuständig für die Entwicklung, den Betrieb und die Wartung des Finanzinformationssystems des Kantons und koordiniert die Subsysteme;
+m * ist zuständig für das Finanzinformationssystem des Kantons und koordiniert die Subsysteme;
+n
 betreibt einen Beratungs- und Unterstützungsdienst für alle fachlichen und
 systemtechnischen Fragen der Haushaltsführung;
+o
 stellt im Bereich der Haushaltsführung die fachliche und systemtechnische Aus- und Weiterbildung der Mitarbeiterinnen und Mitarbeiter der Finanzdienste und der Linienverantwortlichen sicher;
-ist verantwortlich für das Versicherungsmanagement des Kantons und für
+p * ist verantwortlich für das Versicherungsmanagement des Kantons und für
 die zentrale Beschaffung von Versicherungsdienstleistungen,
+q
 vollzieht den Finanzausgleich und berechnet und koordiniert den Lastenausgleich;
+r
 koordiniert die statistischen Belange des Kantons, stellt die Zusammenarbeit mit statistischen Diensten ausserhalb der Kantonsverwaltung sicher,
 führt ein kantonales Statistikregister und erstellt die Finanzstatistik;
+s
 besorgt in ihrem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
+
+7
+
+152.221.171
 
 Art. 9
 Steuerverwaltung (SV)
 1
 Die Steuerverwaltung
 a
-
-bearbeitet alle in den Bereich der Finanzdirektion fallenden Steuerfragen;
-
-7
-
-152.221.171
-
 b*
 
+bearbeitet alle in den Bereich der Finanzdirektion fallenden Steuerfragen;
 ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in ihrem Geschäftskreis;
 c * veranlagt und bezieht die direkten Kantons- und Gemeindesteuern unter
 Einschluss der Kirchensteuern sowie die Erbschafts- und Schenkungssteuern;
@@ -330,8 +327,7 @@ h
 vertritt den Kanton in Veranlagungs-, Rechtsmittel- und Bezugsverfahren;
 i
 erstellt in Zusammenarbeit mit der Finanzverwaltung die Steuerstatistik;
-k * ist zuständig für die Entwicklung, den Betrieb und die Wartung der Steuerregister-, Steuerveranlagungs- und Steuerbezugssysteme des Kantons
-und koordiniert die Subsysteme;
+k * ist zuständig für die Steuerregister-, Steuerveranlagungs- und Steuerbezugssysteme des Kantons und koordiniert die Subsysteme;
 l
 ist verantwortlich für die fachliche Ausbildung der Mitglieder der Gültschätzungskommissionen und stellt Antrag auf Wahl deren Mitglieder;
 m betreut die Fälle des erbenlosen Nachlasses;
@@ -349,21 +345,19 @@ Personalamt (PA)
 1
 Das Personalamt
 a
-b
-c*
 
 erarbeitet die Grundlagen der kantonalen Personalpolitk und Personalentwicklung;
-erarbeitet und koordiniert direktionsübergreifende Massnahmen zur Umsetzung der Personalpolitik und zur Personalentwicklung;
-bereitet die Personalgesetzgebung vor und stellt ihre einheitliche Anwendung sowie den Rechtsdienst sicher;
 
 152.221.171
+b
 
 8
 
+erarbeitet und koordiniert direktionsübergreifende Massnahmen zur Umsetzung der Personalpolitik und zur Personalentwicklung;
+c * bereitet die Personalgesetzgebung vor und stellt ihre einheitliche Anwendung sowie den Rechtsdienst sicher;
 d
-e
-
 leitet direktionsübergreifende Koordinationsgremien im Personalwesen;
+e
 berät und unterstützt die Personaldienste der Direktionen und der Staatskanzlei in allen Belangen der Personalarbeit und Personalentwicklung und
 erlässt die notwendigen fachlichen Weisungen;
 f * erarbeitet und realisiert direktionsübergreifende Massnahmen zur Ausund Weiterbildung des Personals und koordiniert die Lernendenausbildung in der Kantonsverwaltung;
@@ -377,7 +371,7 @@ macht die in seinem Verantwortungsbereich liegenden Rückerstattungsansprüche g
 k * überwacht den Personal- und Stellenetat des Kantons;
 l
 führt die statistischen Erhebungen im Personalbereich durch;
-m * ist zuständig für die Entwicklung, den Betrieb und die Wartung des Personalinformationssystems des Kantons und koordiniert die Subsysteme;
+m * ist zuständig für das Personalinformationssystem des Kantons und koordiniert die Subsysteme;
 n
 legt das Kontrollverfahren und die Voraussetzungen für die dezentrale Anwendung, beziehungsweise Datenerfassung im Personalinformationssystem fest;
 o
@@ -390,71 +384,74 @@ Führung und Zusammenarbeit.
 2
 Die Zweigstelle Kantonspersonal der Ausgleichskasse ist administrativ dem
 Personalamt unterstellt.
-Art. 11 *
-Amt für Informatik und Organisation (KAIO)
-1
-Das Amt für Informatik und Organisation
-a
-b
-
-erarbeitet auf Kantonsebene die längerfristigen Leitlinien und Ziele für den
-Informatikeinsatz und die Telekommunikation;
-bearbeitet grundsätzliche Fragen aus dem Organisationsbereich;
 
 9
 
 152.221.171
 
-c
+Art. 11 *
+Amt für Informatik und Organisation (KAIO)
+1
+Das KAIO nimmt die direktionsübergreifenden Aufgaben in den folgenden Bereichen wahr, soweit die besondere Gesetzgebung sie nicht anderen Stellen
+zuweist: *
+a * ICT einschliesslich ICT-Sicherheit,
+b * Informationssicherheit,
+c * öffentliches Beschaffungswesen.
+d* …
+e* …
+f* …
+g* …
+h* …
+i* …
+k* …
+l* …
+m* …
+n* …
+o* …
+p* …
+q* …
+2
+Es erfüllt die ihm in der besonderen Gesetzgebung zugewiesenen Aufgaben,
+namentlich *
+a
 
-berät, unterstützt und koordiniert die Direktionen und die Staatskanzlei
-hinsichtlich Informatikeinsatz, Telekommunikation und Organisationsentwicklung und erlässt die notwendigen fachlichen Weisungen;
-d
-leitet direktionsübergreifende und direktionsinterne Koordinationsgremien
-in den Bereichen Informatik, Telekommunikation und Organisation
-e
-ist zuständig für die kantonale Informatikplanung und das strategische Informatikcontrolling;
-f
-führt direktionsübergreifende Informatik- und Telekommunikationsprojekte
-und -anwendungen sowie Organisationsprojekte durch;
-g
-ist zuständig für die Entwicklung, den Betrieb und die Wartung des kantonalen Weitbereich-Kommunikationsnetzes, die direktionsübergreifende
-Bürokommunikation und die übergeordneten Leitsysteme zentraler Anwendungen;
-h
-stellt den zuständigen Behörden die notwendigen Grunddaten für den
-Vollzug des Bundesrechts und der besonderen Gesetzgebung zur Verfügung, soweit sich dort eine Rechtsgrundlage für den Datentransfer findet;
-i
-erbringt zuhanden der Finanzdirektion sowie weiterer kantonaler oder
-kommunaler Dienststellen Informatikdienstleistungen auf der Basis von
-Leistungsvereinbarungen;
-k
-betreut die kantonale Beteiligung an der Bedag Informatik AG und koordiniert mit dieser direktionsübergreifende Informatikbelange;
-l * ist auf kantonaler Ebene zuständig für die Harmonisierung der amtlichen
-Personenregister und für die Registererhebungen der eidgenössischen
-Volkszählung;
-m * ist zuständig für zentrale Beschaffungen von Informatik- und Telekommunikationsleistungen;
-n * nimmt die direktionsübergreifenden Aufgaben des öffentlichen Beschaffungswesens wahr;
-o
-ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in seinem Aufgabenbereich;1)
-p
-besorgt in seinem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement;2)
-q
-ist verantwortlich für die Grundversorgung der Finanzdirektion in den Bereichen der Informatik und der Telekommunikation.3)
-Art. 12 *
+im Bereich ICT: gemäss der Verordnung vom 24. Januar 2018 über die Informations-und Telekommunikationstechnik der Verwaltung (ICTV)1),
+b
+im Bereich des öffentlichen Beschaffungswesens: gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)2),
+c
+im Bereich der amtlichen Register: gemäss dem Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG) 3).
+3
+Zudem erfüllt es folgende Aufgaben: *
+a
+b
+
 1)
 2)
 3)
 
-…
+Es bearbeitet grundsätzliche Fragen aus dem Organisationsbereich.
+Es ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in seinem Aufgabenbereich.
 
-Die Buchstaben o bis q entsprechen den bisherigen Buchstaben n bis p
-Die Buchstaben o bis q entsprechen den bisherigen Buchstaben n bis p
-Die Buchstaben o bis q entsprechen den bisherigen Buchstaben n bis p
+BSG 152.042
+BSG 731.22
+BSG 152.05
 
 152.221.171
-Art. 13 *
+c
+d
 
 10
+
+Es besorgt in seinem Geschäftskreis die Planung, den Vollzug und das
+Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
+Es arbeitet in seinem Aufgabengebiet mit anderen Behörden und Gemeinwesen zusammen und vertritt den Kanton in Fachorganisationen.
+
+Art. 12 *
+
+…
+
+Art. 13 *
+
 …
 
 5 Personal
@@ -723,6 +720,29 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 
 12
 Inkrafttreten
@@ -742,6 +762,29 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 Art. 10 Abs. 1, q
@@ -760,6 +803,29 @@ Art. 1 Abs. 1, o
 Art. 8 Abs. 1, p
 Art. 11 Abs. 1, m
 Art. 11 Abs. 1, n
+Art. 7 Abs. 1, q
+Art. 8 Abs. 1, m
+Art. 9 Abs. 1, k
+Art. 10 Abs. 1, m
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, b
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, d
+Art. 11 Abs. 1, e
+Art. 11 Abs. 1, f
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 11 Abs. 1, i
+Art. 11 Abs. 1, k
+Art. 11 Abs. 1, l
+Art. 11 Abs. 1, m
+Art. 11 Abs. 1, n
+Art. 11 Abs. 1, o
+Art. 11 Abs. 1, p
+Art. 11 Abs. 1, q
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 
 Änderung
 geändert
@@ -778,6 +844,29 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 05-35
@@ -796,6 +885,29 @@ BAG-Fundstelle
 14-109
 14-109
 14-109
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 
 13
 
@@ -836,15 +948,15 @@ Art. 7 Abs. 1, l
 Art. 7 Abs. 1, m
 Art. 7 Abs. 1, p
 Art. 7 Abs. 1, q
+Art. 7 Abs. 1, q
 Art. 7 Abs. 1, r
 Art. 8
+Art. 8 Abs. 1, m
 Art. 8 Abs. 1, p
 Art. 9 Abs. 1, b
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, k
-Art. 9 Abs. 1, n
-Art. 9 Abs. 1, o
-Art. 9 Abs. 1, p
+Art. 9 Abs. 1, k
 
 Beschluss
 18.10.1995
@@ -880,15 +992,15 @@ Beschluss
 29.10.2008
 27.04.2005
 27.04.2005
+24.01.2018
 27.04.2005
 27.04.2005
+24.01.2018
 05.11.2014
 27.04.2005
 27.04.2005
 27.04.2005
-16.12.2009
-27.04.2005
-27.04.2005
+24.01.2018
 
 Inkrafttreten
 01.01.1996
@@ -924,15 +1036,15 @@ Inkrafttreten
 01.01.2009
 01.07.2005
 01.07.2005
+01.03.2018
 01.07.2005
 01.07.2005
+01.03.2018
 01.01.2015
 01.07.2005
 01.07.2005
 01.07.2005
-01.03.2010
-01.07.2005
-01.07.2005
+01.03.2018
 
 Änderung
 Erstfassung
@@ -968,8 +1080,8 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1012,30 +1124,53 @@ BAG-Fundstelle
 08-122
 05-35
 05-35
+18-012
 05-35
 05-35
+18-012
 14-109
 05-35
 05-35
 05-35
-10-8
-05-35
-05-35
+18-012
 
 152.221.171
 Element
+Art. 9 Abs. 1, n
+Art. 9 Abs. 1, o
+Art. 9 Abs. 1, p
 Art. 10 Abs. 1, c
 Art. 10 Abs. 1, f
 Art. 10 Abs. 1, h
 Art. 10 Abs. 1, k
 Art. 10 Abs. 1, m
+Art. 10 Abs. 1, m
 Art. 10 Abs. 1, p
 Art. 10 Abs. 1, q
 Art. 10 Abs. 1, r
 Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, b
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, d
+Art. 11 Abs. 1, e
+Art. 11 Abs. 1, f
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 11 Abs. 1, i
+Art. 11 Abs. 1, k
+Art. 11 Abs. 1, l
 Art. 11 Abs. 1, l
 Art. 11 Abs. 1, m
+Art. 11 Abs. 1, m
 Art. 11 Abs. 1, n
+Art. 11 Abs. 1, n
+Art. 11 Abs. 1, o
+Art. 11 Abs. 1, p
+Art. 11 Abs. 1, q
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 Art. 12
 Art. 13
 Art. 14 Abs. 1, c
@@ -1043,36 +1178,82 @@ Anhang 1
 
 14
 Beschluss
+16.12.2009
+27.04.2005
+27.04.2005
 27.04.2005
 16.12.2009
 29.10.1997
 16.12.2009
 27.04.2005
+24.01.2018
 16.12.2009
 27.04.2005
 27.04.2005
 27.04.2005
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 12.03.2008
+24.01.2018
 05.11.2014
+24.01.2018
 05.11.2014
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
+24.01.2018
 20.10.2004
 01.11.2000
 20.10.2004
 27.04.2005
 
 Inkrafttreten
+01.03.2010
+01.07.2005
+01.07.2005
 01.07.2005
 01.03.2010
 01.01.1998
 01.03.2010
 01.07.2005
+01.03.2018
 01.03.2010
 01.07.2005
 01.07.2005
 01.07.2005
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 01.06.2008
+01.03.2018
 01.01.2015
+01.03.2018
 01.01.2015
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
+01.03.2018
 01.01.2005
 01.01.2001
 01.01.2005
@@ -1091,24 +1272,70 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-8
+05-35
+05-35
 05-35
 10-8
 97-98
 10-8
 05-35
+18-012
 10-8
 05-35
 05-35
 05-35
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 08-40
+18-012
 14-109
+18-012
 14-109
+18-012
+18-012
+18-012
+18-012
+18-012
+18-012
 04-86
 00-116
 04-86
