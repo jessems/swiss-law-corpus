@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50858/it"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/50870/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 gennaio 2018)
+del 24 ottobre 2006 (stato 1 marzo 2018)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
-del Governo e dell'Amministrazione 2)
+del Governo e dell'Amministrazione2)
 
 1. Governo
 Art. 1
@@ -57,7 +57,7 @@ ordine del giorno per ogni seduta del Governo. Essa mette l'ordine del giorno im
 Art. 5
 Esposizione degli atti
 1
-Gli atti delle sedute vengono esposti nella Residenza governativa per la presa in vi sione. Proposte e documenti chiave devono inoltre essere messi a disposizione in
+Gli atti delle sedute vengono esposti nella Residenza governativa per la presa in visione. Proposte e documenti chiave devono inoltre essere messi a disposizione in
 forma elettronica.
 Art. 6
 Rinvio di un affare, nuovo dibattito
@@ -159,7 +159,6 @@ Forme di firma
 1. Decisioni singole e decisioni su ricorso
 1
 Decisioni singole e decisioni su ricorso devono di regola recare una firma autografa.
-
 3
 
 170.310
@@ -184,7 +183,7 @@ a)
 Decreto concernente l'assegnazione dei settori specifici ai dipartimenti del 15
 dicembre 19861);
 b)
-Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Dipartimenti e negli uffici del 31 gennaio 19952).
+Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Diparti menti e negli uffici del 31 gennaio 19952).
 Art. 18
 Modifica del diritto previgente
 1
@@ -216,14 +215,17 @@ Decisione
 24.10.2006
 30.06.2015
 26.09.2017
+27.02.2018
 
 Entrata in vigore
 01.01.2007
 01.01.2016
 01.01.2018
+01.03.2018
 
 Elemento
 atto normativo
+Allegato 1
 Allegato 1
 Allegato 1
 
@@ -231,10 +233,12 @@ Cambiamento
 prima versione
 contenuto modificato
 contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2015-021
 2017-035
+2018-004
 
 5
 
@@ -245,6 +249,7 @@ Elemento
 atto normativo
 Allegato 1
 Allegato 1
+Allegato 1
 
 6
 
@@ -252,26 +257,30 @@ Decisione
 24.10.2006
 30.06.2015
 26.09.2017
+27.02.2018
 
 Entrata in vigore
 01.01.2007
 01.01.2016
 01.01.2018
+01.03.2018
 
 Cambiamento
 prima versione
+contenuto modificato
 contenuto modificato
 contenuto modificato
 
 Rimando AGS
 2015-021
 2017-035
+2018-004
 
 170.310-A1
 
 Appendice 1: Settori di competenza e articolazione dei
 Dipartimenti (art. 10 e 11)
-(Stato 1 gennaio 2018)
+(Stato 1° marzo 2018)
 
 1. Settori di competenza dei Dipartimenti e della Cancelleria
 dello Stato
@@ -287,7 +296,7 @@ b) Agricoltura
 – consulenza aziendale
 – miglioramento delle strutture e misurazioni
 – sicurezza delle derrate alimentari e salute degli animali
-– Plantahof (centro di formazione e consulenza agraria)
+– Plantahof
 c) Industria, arti e mestieri e lavoro
 – vigilanza sull'industria, le arti e mestieri e il lavoro
 – approvvigionamento economico del Paese
@@ -457,7 +466,6 @@ b)
 c)
 d)
 e)
-
 4
 
 Natura e paesaggio
@@ -597,7 +605,7 @@ SOCIALITÀ
 Il Dipartimento dell'economia pubblica e socialità si articola come segue:
 a) Segretariato del Dipartimento
 b) Ispettorato del registro fondiario e registro di commercio
-c) Centro di formazione e consulenza agraria Plantahof
+c) Plantahof
 d) Ufficio per l'agricoltura e la geoinformazione
 e) Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
 f) Ufficio per l'industria, arti e mestieri e lavoro
@@ -645,7 +653,7 @@ f) Ufficio per la natura e l'ambiente
 Al Dipartimento dell'educazione, cultura e protezione dell'ambiente sono attribuiti:
 a) Centro di formazione in campo sanitario e sociale
 b) Alta scuola pedagogica
-c) Scuola universitaria per la tecnica e l'economia
+c) Scuola universitaria professionale dei Grigioni
 
 2.4.
 
@@ -665,8 +673,8 @@ h) Controllo delle finanze
 
 170.310-A1
 Al Dipartimento delle finanze e dei comuni sono attribuiti:
-a) Cassa Pensioni dei Grigioni 1
-b) Banca Cantonale Grigione 2
+a) Cassa Pensioni dei Grigioni1
+b) Banca Cantonale Grigione2
 
 2.5.
 
