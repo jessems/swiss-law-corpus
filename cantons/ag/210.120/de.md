@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.120"
 title: "Gebührenordnung der BVG- und Stiftungsaufsicht Aargau"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/6124/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/6126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1614"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gebührenordnung der BVG- und Stiftungsaufsicht
 Aargau * (Gebührenordnung BVSA)
-Vom 11. Juni 2012 (Stand 1. März 2016)
+Vom 11. Juni 2012 (Stand 1. März 2018)
 
 Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA),
 gestützt auf § 4 Abs. 3 lit. f des Gesetzes über die BVG- und Stiftungsaufsicht
@@ -53,73 +53,73 @@ Gebühr in Franken
 
 bis 100'000.–
 
-350.– *
+300.– *
 
 100'001.– bis 500'000.–
 
-700.– *
+600.– *
 
 500'001.– bis 1’000'000.–
 
-1'050.– *
+900.– *
 
 1'000'001.– bis 2'500'000.–
 
-1'400.– *
+1'200.– *
 
 2'500'001.– bis 5'000'000.–
 
-1'750.– *
+1'500.– *
 
 5'000'001.– bis 7'500'000.–
 
-2'100.– *
+1'800.– *
 
 7'500'001.– bis 10'000'000.–
 
-2'450.– *
+2'100.– *
 
 10'000'001.– bis 15'000'000.–
 
-2'800.– *
+2'400.– *
 
 15'000'001.– bis 25'000'000.–
 
-3'150.– *
+2'700.– *
 
 25'000'001.– bis 50'000'000.–
 
-3'500.– *
+3'000.– *
 
 50'000'001.– bis 100'000'000.–
 
-3'850.– *
+3'300.– *
 
 100'000'001.– bis 250'000'000.–
 
-4'550.– *
+3'900.– *
 
 250'000'001.– bis 500'000'000.–
 
-5'600.– *
+4'800.– *
 
 500'000'001.– bis 1'000'000'000.–
 
-6'650.– *
+5'700.– *
 
 1'000'000'001.– bis 5'000'000'000.–
 
-8'400.– *
+7'200.– *
 
 über 5'000'000'000.–
 
-9'450.– *
+8'100.– *
 
 2
 
 Als Bruttovermögen gilt die Bilanzsumme. Bei Vorsorgeeinrichtungen mit Versicherungsverträgen werden die Rückkaufswerte zur Bilanzsumme hinzugerechnet.
 3
-Für die Prüfung von Sammel- und Gemeinschaftseinrichtungen wird eine Zusatzgebühr zur jährlichen Aufsichtsgebühr gemäss Absatz 1 im Umfang von Fr. 1'400.–
+Für die Prüfung von Sammel- und Gemeinschaftseinrichtungen wird eine Zusatzgebühr zur jährlichen Aufsichtsgebühr gemäss Absatz 1 im Umfang von Fr. 1'200.–
 erhoben. *
 
 2
@@ -142,35 +142,35 @@ Gebühr in Franken
 
 bis 100'000.–
 
-140.– *
+120.– *
 
 100'001.– bis 500'000.–
 
-280.– *
+240.– *
 
 501'000.– bis 1'000'000.–
 
-420.– *
+360.– *
 
 1'000'001.– bis 5'000'000.–
 
-700.– *
+600.– *
 
 5'000'001.– bis 10'000'000.–
 
-980.– *
+840.– *
 
 10'000'001.– bis 20'000'000.–
 
-1'400.– *
+1'200.– *
 
 20'000'001.– bis 50'000'000.–
 
-1'960.– *
+1'680.– *
 
 über 50'000'000.–
 
-2'660.– *
+2'280.– *
 
 2
 
@@ -195,9 +195,12 @@ Die Höhe der Gebühr richtet sich nach dem Aufwand. Dabei gilt folgender Gebüh
 Art
 
 Gebührenrahmen für
+Einrichtungen der beruflichen Vorsorge in
+Franken
+
 Gebührenrahmen für
-Einrichtungen der berufli- klassische Stiftungen in
-chen Vorsorge in Franken Franken
+klassische Stiftungen in
+Franken
 
 Übernahme oder Abgabe
 der Aufsicht
@@ -246,10 +249,11 @@ Genehmigung von Verteilplänen und/oder Übertragungsverträgen
 
 700.– bis 15'000.–
 
-450.– bis 15'000.–
+–
+
 Verhängung von aufsichtsrechtlichen Massnahmen, Erlass anderweitiger Verfügungen
 
-–
+450.– bis 15'000.–
 
 450.– bis 5'000.–
 
@@ -274,9 +278,8 @@ Revisionsstelle
 Art
 
 Gebührenrahmen für
-Gebührenrahmen für
-Einrichtungen der berufli- klassische Stiftungen in
-chen Vorsorge in Franken Franken
+Einrichtungen der beruflichen Vorsorge in
+Franken
 
 Registerauszug je Einrich- 50.–
 tung
@@ -284,11 +287,13 @@ Mahnung für die Einreichung von Unterlagen
 
 100.–
 
+Gebührenrahmen für
+klassische Stiftungen in
+Franken
 –
 100.–
 
 3
-
 Hat die beaufsichtigte Institution Anlass zu einer ausserordentlichen Kontrolle oder
 Abklärung gegeben, die mit den Gebühren gemäss Absatz 2 nicht gedeckt werden
 können, kann die BVSA einen Zuschlag entsprechend ihrem Aufwand bis maximal
@@ -301,6 +306,7 @@ Bezahlung des Kostenvorschusses abhängig machen.
 Gebühren für Prüfungen, Verfügungen und Dienstleistungen für Sammelvermögen
 gemäss Art. 89b des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 1)
 richten sich nach den Ansätzen für klassische Stiftungen. *
+
 § 5
 Fälligkeit der Gebühren
 Sämtliche Gebühren werden ohne Mahnung innerhalb von 30 Tagen nach Rechnungsstellung respektive Eröffnung der Verfügung fällig.
@@ -317,7 +323,7 @@ Die von der BVSA zu erhebenden Gebühren und Abgaben der Oberaufsichtskommission
 1
 Aufgehoben. *
 2
-Die Änderungen vom 8. Dezember 2015 sind erstmalig anwendbar für die jährlichen Aufsichtsgebühren, die anlässlich der Prüfung der Jahresrechnung 2015 der
+Die Änderungen vom 11. September 2017 sind erstmalig anwendbar für die jährlichen Aufsichtsgebühren, die anlässlich der Prüfung der Jahresrechnung 2017 der
 beaufsichtigten Rechtsträger erhoben werden. Für die vorhergehenden Rechnungsjahre ist das bisherige Recht anwendbar. *
 
 1)
@@ -603,10 +609,48 @@ Inkrafttreten
 08.12.2015
 08.12.2015
 08.12.2015
+11.09.2017
 
 01.03.2016
 01.03.2016
 01.03.2016
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
 
 8
 
@@ -644,57 +688,6 @@ in Franken"
 § 4 Abs. 5
 § 7 Abs. 1
 § 7 Abs. 2
-
-Änderung
-geändert
-geändert
-
-AGS Fundstelle
-AGS 2016/1-6
-AGS 2016/1-6
-
-geändert
-
-AGS 2016/1-6
-
-geändert
-
-AGS 2016/1-6
-
-geändert
-
-AGS 2016/1-6
-
-geändert
-
-AGS 2016/1-6
-
-geändert
-
-AGS 2016/1-6
-
-geändert
-
-AGS 2016/1-6
-
-geändert
-
-AGS 2016/1-6
-
-eingefügt
-geändert
-eingefügt
-
-AGS 2016/1-6
-AGS 2016/1-6
-AGS 2016/1-6
-
-210.120
-
-Änderungstabelle - Nach Paragraph
-Element
-Erlasstitel
-Ingress
 § 2 Abs. 1, Tabelle, "bis
 100'000.–" / "Gebühr in
 Franken"
@@ -733,6 +726,155 @@ in Franken"
 "25'000'001.– bis
 50'000'000.–" / "Gebühr
 in Franken"
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2016/1-6
+AGS 2016/1-6
+
+geändert
+
+AGS 2016/1-6
+
+geändert
+
+AGS 2016/1-6
+
+geändert
+
+AGS 2016/1-6
+
+geändert
+
+AGS 2016/1-6
+
+geändert
+
+AGS 2016/1-6
+
+geändert
+
+AGS 2016/1-6
+
+geändert
+
+AGS 2016/1-6
+
+eingefügt
+geändert
+eingefügt
+geändert
+
+AGS 2016/1-6
+AGS 2016/1-6
+AGS 2016/1-6
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+210.120
+Beschluss
+11.09.2017
+
+Inkrafttreten
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+11.09.2017
+
+01.03.2018
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+11.09.2017
+
+01.03.2018
+
+Element
 § 2 Abs. 1, Tabelle,
 "50'000'001.– bis
 100'000'000.–" / "Gebühr in Franken"
@@ -754,165 +896,6 @@ in Franken"
 "über 5'000'000'000.–" /
 "Gebühr in Franken"
 § 2 Abs. 3
-§ 2 Abs. 3
-
-Beschluss
-22.04.2013
-22.04.2013
-08.12.2015
-
-Inkrafttreten
-01.08.2013
-01.08.2013
-01.03.2016
-
-Änderung
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-AGS 2013/4-4
-AGS 2013/4-4
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-22.04.2013
-08.12.2015
-
-01.08.2013
-01.03.2016
-
-eingefügt
-geändert
-
-AGS 2013/4-4
-AGS 2016/1-6
-
-9
-
-210.120
-Element
-§ 2 Abs. 4
 § 3 Abs. 1, Tabelle, "bis
 100'000.–" / "Gebühr in
 Franken"
@@ -942,27 +925,174 @@ in Franken"
 § 3 Abs. 1, Tabelle,
 "über 50'000'000.–" /
 "Gebühr in Franken"
-§ 4 Abs. 5
-§ 7 Abs. 1
 § 7 Abs. 2
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+geändert
+
+AGS 2018/1-3
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+geändert
+
+AGS 2018/1-3
+
+9
+
+210.120
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlasstitel
+Ingress
+§ 2 Abs. 1, Tabelle, "bis
+100'000.–" / "Gebühr in
+Franken"
+§ 2 Abs. 1, Tabelle, "bis
+100'000.–" / "Gebühr in
+Franken"
+§ 2 Abs. 1, Tabelle,
+"100'001.– bis 500'000.–
+" / "Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"100'001.– bis 500'000.–
+" / "Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"500'001.– bis
+1’000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"500'001.– bis
+1’000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"1'000'001.– bis
+2'500'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"1'000'001.– bis
+2'500'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"2'500'001.– bis
+5'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"2'500'001.– bis
+5'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"5'000'001.– bis
+7'500'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"5'000'001.– bis
+7'500'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"7'500'001.– bis
+10'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"7'500'001.– bis
+10'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"10'000'001.– bis
+15'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"10'000'001.– bis
+15'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"15'000'001.– bis
+25'000'000.–" / "Gebühr
+in Franken"
 
 10
 
 Beschluss
 22.04.2013
+22.04.2013
 08.12.2015
 
 Inkrafttreten
 01.08.2013
+01.08.2013
 01.03.2016
 
 Änderung
-eingefügt
+geändert
+geändert
 geändert
 
 AGS Fundstelle
 AGS 2013/4-4
+AGS 2013/4-4
 AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
 
 08.12.2015
 
@@ -972,21 +1102,13 @@ geändert
 
 AGS 2016/1-6
 
-08.12.2015
+11.09.2017
 
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
+01.03.2018
 
 geändert
 
-AGS 2016/1-6
+AGS 2018/1-3
 
 08.12.2015
 
@@ -996,21 +1118,13 @@ geändert
 
 AGS 2016/1-6
 
-08.12.2015
+11.09.2017
 
-01.03.2016
-
-geändert
-
-AGS 2016/1-6
-
-08.12.2015
-
-01.03.2016
+01.03.2018
 
 geändert
 
-AGS 2016/1-6
+AGS 2018/1-3
 
 08.12.2015
 
@@ -1020,18 +1134,502 @@ geändert
 
 AGS 2016/1-6
 
-08.12.2015
-08.12.2015
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
 08.12.2015
 
 01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
 01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+210.120
+Element
+§ 2 Abs. 1, Tabelle,
+"15'000'001.– bis
+25'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"25'000'001.– bis
+50'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"25'000'001.– bis
+50'000'000.–" / "Gebühr
+in Franken"
+§ 2 Abs. 1, Tabelle,
+"50'000'001.– bis
+100'000'000.–" / "Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"50'000'001.– bis
+100'000'000.–" / "Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"100'000'001.– bis
+250'000'000.–" / "Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"100'000'001.– bis
+250'000'000.–" / "Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"250'000'001.– bis
+500'000'000.–" / "Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"250'000'001.– bis
+500'000'000.–" / "Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"500'000'001.– bis
+1'000'000'000.–" /
+"Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"500'000'001.– bis
+1'000'000'000.–" /
+"Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"1'000'000'001.– bis
+5'000'000'000.–" /
+"Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"1'000'000'001.– bis
+5'000'000'000.–" /
+"Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"über 5'000'000'000.–" /
+"Gebühr in Franken"
+§ 2 Abs. 1, Tabelle,
+"über 5'000'000'000.–" /
+"Gebühr in Franken"
+§ 2 Abs. 3
+§ 2 Abs. 3
+§ 2 Abs. 3
+§ 2 Abs. 4
+§ 3 Abs. 1, Tabelle, "bis
+100'000.–" / "Gebühr in
+Franken"
+§ 3 Abs. 1, Tabelle, "bis
+100'000.–" / "Gebühr in
+Franken"
+§ 3 Abs. 1, Tabelle,
+"100'001.– bis 500'000.–
+" / "Gebühr in Franken"
+
+Beschluss
+11.09.2017
+
+Inkrafttreten
+01.03.2018
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+22.04.2013
+08.12.2015
+11.09.2017
+22.04.2013
+08.12.2015
+
+01.08.2013
+01.03.2016
+01.03.2018
+01.08.2013
 01.03.2016
 
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
+
+AGS 2013/4-4
+AGS 2016/1-6
+AGS 2018/1-3
+AGS 2013/4-4
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11
+
+210.120
+Element
+§ 3 Abs. 1, Tabelle,
+"100'001.– bis 500'000.–
+" / "Gebühr in Franken"
+§ 3 Abs. 1, Tabelle,
+"501'000.– bis
+1'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"501'000.– bis
+1'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"1'000'001.– bis
+5'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"1'000'001.– bis
+5'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"5'000'001.– bis
+10'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"5'000'001.– bis
+10'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"10'000'001.– bis
+20'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"10'000'001.– bis
+20'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"20'000'001.– bis
+50'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"20'000'001.– bis
+50'000'000.–" / "Gebühr
+in Franken"
+§ 3 Abs. 1, Tabelle,
+"über 50'000'000.–" /
+"Gebühr in Franken"
+§ 3 Abs. 1, Tabelle,
+"über 50'000'000.–" /
+"Gebühr in Franken"
+§ 4 Abs. 5
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 2
+
+12
+
+Beschluss
+11.09.2017
+
+Inkrafttreten
+01.03.2018
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+
+01.03.2016
+
+geändert
+
+AGS 2016/1-6
+
+11.09.2017
+
+01.03.2018
+
+geändert
+
+AGS 2018/1-3
+
+08.12.2015
+08.12.2015
+08.12.2015
+11.09.2017
+
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2018
+
+eingefügt
+geändert
+eingefügt
+geändert
 
 AGS 2016/1-6
 AGS 2016/1-6
 AGS 2016/1-6
+AGS 2018/1-3
