@@ -4,1007 +4,447 @@ sr: "455.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/610"
 title: "Verordnung des BLV vom 27. August 2008 über die Haltung von Nutztieren und Haustieren (Nutz- und Haustierverordnung)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-610-20140101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20180301/de/xml/fedlex-data-admin-ch-eli-cc-2008-610-20180301-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung des BLV
-über die Haltung von Nutztieren und Haustieren1
-
 455.110.1
 
-vom 27. August 2008 (Stand am 1. Januar 2014)
+Verordnung des BLV <br>über die Haltung von Nutztieren und Haustieren<sup>[^1]</sup>
+
+vom 27. August 2008 (Stand am 1. März 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
-gestützt auf Artikel 209 Absatz 1 der Tierschutzverordnung vom 23. April 20082
-(TSchV),3
+
+gestützt auf Artikel 209 Absatz 1 der Tierschutzverordnung vom 23. April 2008[^2] <br>(TSchV),[^3]
+
 verordnet:
 
-1. Kapitel: Gegenstand und Geltungsbereich
-Art. 1
-Diese Verordnung regelt Anforderungen an Einrichtungen, Pflegemassnahmen,
-Umgang mit Tieren und Dokumentationsvorgaben bei der Haltung von Rindern,
-Schweinen, Schafen, Ziegen, Lamas und Alpakas, Pferden und Kaninchen.
+# 1. Kapitel: Gegenstand und Geltungsbereich
 
-2. Kapitel: Allgemeine Tierhaltungsvorschriften
-1. Abschnitt: Perforierte Böden
-Art. 2
+###### Art. 1[^4]
 
-Grundsatz
+Diese Verordnung regelt Anforderungen an Einrichtungen, Pflegemassnahmen, Umgang mit Tieren und Dokumentationsvorgaben bei der Haltung von Rindern, Schweinen, Schafen, Ziegen, Lamas und Alpakas, Equiden, Kaninchen und Haushühnern.
 
-1 Bei perforierten Böden muss die Spaltenweite oder Lochgrösse für die Grösse der
+# 2. Kapitel: Allgemeine Tierhaltungsvorschriften
 
-Tiere geeignet sein.
-2 Perforierte Böden dürfen keine vorstehenden Gräte haben. Die Kanten müssen
+## 1. Abschnitt: Perforierte Böden
 
-abgeschliffen und die Spaltenweite muss konstant sein.
-Art. 3
+###### Art. 2 Grundsatz
 
-Perforierte Böden für Rinder
+<sup>1</sup> Bei perforierten Böden muss die Spaltenweite oder Lochgrösse für die Grösse der Tiere geeignet sein.
 
-1 In Anhang 1 Tabelle 1 sind die maximalen Spaltenweiten und Lochgrössen und die
+<sup>2</sup> Perforierte Böden dürfen keine vorstehenden Gräte haben. Die Kanten müssen abgeschliffen und die Spaltenweite muss konstant sein.
 
-minimalen Stegbreiten für perforierte Böden für Rinder der verschiedenen Gewichtskategorien festgelegt.
-2 Perforierte Schwemmkanalabdeckungen wie T-Stabroste oder Wabenroste dürfen
+###### Art. 3 Perforierte Böden für Rinder
 
-nicht grossflächig, sondern nur in Elementbreite eingesetzt werden.
+<sup>1</sup> In Anhang 1 Tabelle 1 sind die maximalen Spaltenweiten und Lochgrössen und die minimalen Stegbreiten für perforierte Böden für Rinder der verschiedenen Gewichtskategorien festgelegt.
 
-AS 2008 4325
-1
-Fassung gemäss Ziff. I der V des BLV vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3787).
-2
-SR 455.1
-3
-Fassung gemäss Ziff. I der V des BLV vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3787).
+<sup>2</sup> Perforierte Schwemmkanalabdeckungen wie T-Stabroste oder Wabenroste dürfen nicht grossflächig, sondern nur in Elementbreite eingesetzt werden.
 
-1
+<sup>3</sup> Rundstabroste dürfen in neu eingerichteten Ställen nicht in Laufställen oder Laufhöfen eingesetzt werden.
 
-455.110.1
+<sup>4</sup> Yaks dürfen nicht auf Betonflächenrosten und Lochböden gehalten werden.
 
-Natur- und Heimatschutz
+###### Art. 4 Perforierte Böden für Schweine
 
-3 Rundstabroste dürfen in neu eingerichteten Ställen nicht in Laufställen oder Lauf-
+<sup>1</sup> In Anhang 1 Tabelle 2 Ziffern 1–3 sind die maximalen Spaltenweiten und Lochgrössen für perforierte Böden für Schweine der verschiedenen Gewichtskategorien festgelegt. Werden in neu eingerichteten Ställen entlang einer Buchtenabtrennung Spalten für den Mistabwurf eingesetzt, so müssen sie die in Anhang 1 Tabelle 2 Ziffer 4 festgelegten Abmessungen aufweisen.
 
-höfen eingesetzt werden.
-4 Yaks dürfen nicht auf Betonflächenrosten und Lochböden gehalten werden.
+<sup>2</sup> In Abferkelbuchten müssen Spalten für den Mistabwurf während des Abferkelns und mindestens in den ersten zwei Tagen danach abgedeckt werden.
 
-Art. 4
+<sup>3</sup>
 
-Perforierte Böden für Schweine
+Böden im Liegebereich von Schweinen dürfen maximal folgenden Perforationsanteil aufweisen:
 
-1 In Anhang 1 Tabelle 2 Ziffern 1–3 sind die maximalen Spaltenweiten und Loch-
+- a. 5 % für am 1. Oktober 2008 bestehende Mastschweineställe;
+- b. 2 % für übrige Ställe.
 
-grössen für perforierte Böden für Schweine der verschiedenen Gewichtskategorien
-festgelegt. Werden in neu eingerichteten Ställen entlang einer Buchtenabtrennung
-Spalten für den Mistabwurf eingesetzt, so müssen sie die in Anhang 1 Tabelle 2
-Ziffer 4 festgelegten Abmessungen aufweisen.
-2 In Abferkelbuchten müssen Spalten für den Mistabwurf während des Abferkelns
+<sup>4</sup> Bei Perforationen im Liegebereich müssen die Löcher oder Spalten pro Bodenelement gleichmässig verteilt sein.
 
-und mindestens in den ersten zwei Tagen danach abgedeckt werden.
-3 Böden im Liegebereich von Schweinen dürfen maximal folgenden Perforations-
+###### Art. 5 Perforierte Böden für Schafe und Ziegen
 
-anteil aufweisen:
-a.
+<sup>1</sup> Jungschafe und -ziegen mit einem Körpergewicht bis 30 kg dürfen in neu eingerichteten Ställen nicht auf perforierten Böden ohne flächendeckende Einstreu von genügender Dicke gehalten werden.
 
-5 % für am 1. Oktober 2008 bestehende Mastschweineställe;
+<sup>2</sup> Schafe und Ziegen mit einem Körpergewicht von über 30 kg dürfen in neu eingerichteten Ställen nicht auf Lochböden ohne flächendeckende Einstreu von genügender Dicke gehalten werden.
 
-b.
+<sup>3</sup> Für Schafe und Ziegen mit einem Körpergewicht von über 30 kg gilt für Spaltenböden eine maximale Spaltenweite von 20 mm und für Betonflächenroste eine minimale Balkenbreite von 40 mm.
 
-2 % für übrige Ställe.
+## 2. Abschnitt: Dauernde Haltung im Freien
 
-4 Bei Perforationen im Liegebereich müssen die Löcher oder Spalten pro Boden-
+###### Art. 6 Anforderungen an Unterstände, Böden, Futter
 
-element gleichmässig verteilt sein.
-Art. 5
+<sup>1</sup> In einem Witterungsschutz müssen alle Tiere gleichzeitig Platz finden. Dient ein Unterstand nur zum Schutz gegen Nässe und Kälte und wird in ihm nicht gefüttert, so muss er für Rinder, Schafe und Ziegen mindestens die in Anhang 2 Tabellen 1–3 festgelegten Flächen aufweisen.
 
-Perforierte Böden für Schafe und Ziegen
+<sup>2</sup> Kann im Sömmerungsgebiet die geforderte Fläche im Unterstand nicht erreicht werden, so ist bei extremer Witterung durch geeignete Massnahmen sicherzustellen, dass dem Ruhe- und Schutzbedarf der Tiere entsprochen wird.
 
-1 Jungschafe und -ziegen mit einem Körpergewicht bis 30 kg dürfen in neu einge-
+<sup>3</sup> Böden in Bereichen, in denen sich Tiere vorwiegend aufhalten, dürfen nicht morastig und nicht erheblich mit Kot oder Harn verunreinigt sein.
 
-richteten Ställen nicht auf perforierten Böden ohne flächendeckende Einstreu von
-genügender Dicke gehalten werden.
-2 Schafe und Ziegen mit einem Körpergewicht von über 30 kg dürfen in neu einge-
+<sup>4</sup> Futter, das ergänzend zur Weide zur Verfügung gestellt wird, muss den üblichen Qualitäts- und Hygieneanforderungen genügen. Nötigenfalls sind dazu geeignete Fütterungseinrichtungen einzusetzen.
 
-richteten Ställen nicht auf Lochböden ohne flächendeckende Einstreu von genügender Dicke gehalten werden.
-3 Für Schafe und Ziegen mit einem Körpergewicht von über 30 kg gilt für Spalten-
+###### Art. 7 Kontrolle der Tiere, Einstallung bei Geburt
 
-böden eine maximale Spaltenweite von 20 mm und für Betonflächenroste eine
-minimale Balkenbreite von 40 mm.
+<sup>1</sup> Der Gesundheitszustand und das Wohlergehen der Tiere sind täglich zu kontrollieren, insbesondere der Allgemeinzustand und das Auftreten von Verletzungen, Lahmheiten, Durchfall und anderen Krankheitsanzeichen. Ist die Versorgung der Tiere mit Wasser und Futter sichergestellt, so kann ausnahmsweise auf den Kontrollgang verzichtet werden.
 
-2. Abschnitt: Dauernde Haltung im Freien
-Art. 6
+<sup>2</sup> Stehen Geburten an oder sind Neugeborene vorhanden, so sind die Tiere mindestens zweimal täglich zu kontrollieren.
 
-Anforderungen an Unterstände, Böden, Futter
+<sup>3</sup> Im Sömmerungsgebiet kann die Häufigkeit der Kontrollen angemessen reduziert werden.
 
-1 In einem Witterungsschutz müssen alle Tiere gleichzeitig Platz finden. Dient ein
+<sup>4</sup> Schafe und Ziegen müssen in der Winterfütterungsperiode vor der Geburt eingestallt werden und in den ersten beiden Wochen nach der Geburt jederzeit Zugang zu einer Unterkunft haben.
 
-Unterstand nur zum Schutz gegen Nässe und Kälte und wird in ihm nicht gefüttert,
-so muss er für Rinder, Schafe und Ziegen mindestens die in Anhang 2 Tabellen 1–3
-festgelegten Flächen aufweisen.
-2 Kann im Sömmerungsgebiet die geforderte Fläche im Unterstand nicht erreicht
+## 3. Abschnitt: Auslauf[^5]
 
-werden, so ist bei extremer Witterung durch geeignete Massnahmen sicherzustellen,
-dass dem Ruhe- und Schutzbedarf der Tiere entsprochen wird.
-2
-
-Haltung von Nutztieren und Haustieren. V des BLV
-
-455.110.1
-
-3 Böden in Bereichen, in denen sich Tiere vorwiegend aufhalten, dürfen nicht moras-
-
-tig und nicht erheblich mit Kot oder Harn verunreinigt sein.
-4 Futter, das ergänzend zur Weide zur Verfügung gestellt wird, muss den üblichen
-
-Qualitäts- und Hygieneanforderungen genügen. Nötigenfalls sind dazu geeignete
-Fütterungseinrichtungen einzusetzen.
-Art. 7
-
-Kontrolle der Tiere, Einstallung bei Geburt
-
-1 Der Gesundheitszustand und das Wohlergehen der Tiere sind täglich zu kontrollie-
-
-ren, insbesondere der Allgemeinzustand und das Auftreten von Verletzungen,
-Lahmheiten, Durchfall und anderen Krankheitsanzeichen. Ist die Versorgung der
-Tiere mit Wasser und Futter sichergestellt, so kann ausnahmsweise auf den Kontrollgang verzichtet werden.
-2 Stehen Geburten an oder sind Neugeborene vorhanden, so sind die Tiere mindes-
-
-tens zweimal täglich zu kontrollieren.
-3 Im Sömmerungsgebiet kann die Häufigkeit der Kontrollen angemessen reduziert
-
-werden.
-4 Schafe und Ziegen müssen in der Winterfütterungsperiode vor der Geburt einge-
-
-stallt werden und in den ersten beiden Wochen nach der Geburt jederzeit Zugang zu
-einer Unterkunft haben.
-
-3. Abschnitt: Auslauf4
-Art. 7a5
-
-Winterfütterungsperiode
+###### Art. 7a[^6] Winterfütterungsperiode
 
 Als Winterfütterungsperiode gilt der Zeitraum vom 1. November bis zum 30. April.
-Art. 8
 
-Auslaufjournal6
+###### Art. 8 Auslaufjournal[^7]
 
-1 Der Auslauf für angebunden gehaltene Rinder und Ziegen sowie für Pferde ist
+<sup>1</sup> Der Auslauf für angebunden gehaltene Rinder und Ziegen sowie für Equiden[^8] ist spätestens nach drei Tagen im Journal einzutragen.
 
-spätestens nach drei Tagen im Journal einzutragen.
-2 Erfolgt der Auslauf in Gruppen, so kann der Auslauf pro Gruppe eingetragen
+<sup>2</sup> Erfolgt der Auslauf in Gruppen, so kann der Auslauf pro Gruppe eingetragen werden.
 
-werden.
-3 Wird einem Tier oder einer Tiergruppe während einer gewissen Zeitspanne dau-
+<sup>3</sup> Wird einem Tier oder einer Tiergruppe während einer gewissen Zeitspanne täglich Auslauf gewährt, so muss im Auslaufjournal nur am ersten und letzten Tag eine entsprechende Eintragung gemacht werden.[^9]
 
-ernd Auslauf gewährt, so muss im Auslaufjournal nur am ersten und letzten Tag
-dieser Zeitspanne eine entsprechende Eintragung gemacht werden.
+<sup>4</sup> Für Equiden mit dauerndem Zugang zu einer Auslauffläche, die die Mindestabmessung nach Anhang 1 Tabelle 7 Ziffer 31 TSchV aufweist, muss kein Auslaufjournal geführt werden.
 
-4
-5
-6
+<sup>5</sup> Ausnahmen vom Auslauf für Equiden nach Artikel 61 Absatz 6 Buchstaben a–d TSchV müssen mit Bezeichnung des Grundes und für die Buchstaben c und d unter Angabe von Ort und Anlass eingetragen werden.
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3787).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3787).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3787).
+# 3. Kapitel: Rinder
 
-3
+## 1. Abschnitt: Kälberhaltung
 
-455.110.1
-
-Natur- und Heimatschutz
-
-4 Für Pferde mit dauerndem Zugang zu einer Auslauffläche, die die Mindestabmes-
-
-sung nach Anhang 1 Tabelle 7 Ziffer 31 TSchV aufweist, muss kein Auslaufjournal
-geführt werden.
-5 Ausnahmen vom Auslauf für Pferde nach Artikel 61 Absatz 6 Buchstaben a–d
-
-TSchV müssen mit Bezeichnung des Grundes und für die Buchstaben c und d unter
-Angabe von Ort und Anlass eingetragen werden.
-
-3. Kapitel: Rinder
-1. Abschnitt: Kälberhaltung
-Art. 9
-
-Kurzfristiges Anbinden
+###### Art. 9 Kurzfristiges Anbinden
 
 Kälber dürfen zum Tränken jeweils während maximal 30 Minuten fixiert werden.
-Art. 10
 
-Kälberhütten (Iglus)
+###### Art. 10 Kälberhütten (Iglus)
 
-1 Kälberhütten für einzelne Kälber müssen mindestens so breit sein, dass sich das
+<sup>1</sup> Kälberhütten für einzelne Kälber müssen mindestens so breit sein, dass sich das Kalb darin ungehindert drehen kann.
 
-Kalb darin ungehindert drehen kann.
-2 Die erforderliche Liegefläche mit Einstreu nach Anhang 1 Tabelle 1 Ziffer 31
+<sup>2</sup> Die erforderliche Liegefläche mit Einstreu nach Anhang 1 Tabelle 1 Ziffer 31 TSchV muss auf der zum Liegen nutzbaren Fläche innerhalb der Hütte zur Verfügung stehen.
 
-TSchV muss auf der zum Liegen nutzbaren Fläche innerhalb der Hütte zur Verfügung stehen.
-Art. 11
+###### Art. 11 Fütterung der Kälber
 
-Fütterung der Kälber
+<sup>1</sup> In der Kälbermast muss der Kuhmilch beziehungsweise dem Milchgemisch bei kombiniertem Fütterungssystem mit Milchaustausch-Futtermitteln Eisen in Form geeigneter Präparate zugesetzt werden; der Eisengehalt der Milch beziehungsweise des Milchgemischs muss nach der Zusetzung mindestens 2 mg je Kilogramm betragen.[^10]
 
-1 Bei reiner Vollmilchmast muss der Kuhmilch Eisen in Form geeigneter Präparate
+<sup>2</sup> Raufutter ist nicht am Boden, sondern in einer geeigneten Einrichtung, zum Beispiel in einer Raufe, zu verabreichen.
 
-in einer Menge von mindestens 2 mg je Kilogramm Milch zugesetzt werden. Bei
-kombiniertem Fütterungssystem muss der Eisengehalt je Kilogramm des Milchgemisches diesem Wert entsprechen.
-2 Raufutter ist nicht am Boden, sondern in einer geeigneten Einrichtung, zum Bei-
+<sup>3</sup> Steht Stroh zur Raufutteraufnahme dauernd zur Verfügung, so kann anderes geeignetes Futter, das die Rohfaserversorgung gewährleistet, täglich limitiert zur Verfügung gestellt werden.
 
-spiel in einer Raufe, zu verabreichen.
-3 Steht Stroh zur Raufutteraufnahme dauernd zur Verfügung, so kann anderes geeig-
+## 2. Abschnitt: Anbindehaltung
 
-netes Futter, das die Rohfaserversorgung gewährleistet, täglich limitiert zur Verfügung gestellt werden.
+###### Art. 12 Anbindevorrichtungen
 
-2. Abschnitt: Anbindehaltung
-Art. 12
+<sup>1</sup>
 
-Anbindevorrichtungen
+Anbindevorrichtungen müssen folgende Anforderungen erfüllen:
 
-1 Anbindevorrichtungen müssen folgende Anforderungen erfüllen:
+- a. genügend Spiel der Anbindung in Längsrichtung, damit ein arttypisches Aufstehen und Abliegen sowie Zurücktreten des Rindes für das Koten und Harnen möglich sind;
+- b. genügend Spiel der Anbindung in der Vertikalen, damit das stehende Rind den Kopf aufrecht halten kann und beim Sich-Lecken möglichst wenig eingeschränkt ist.
 
-a.
+<sup>2</sup> Starre Halsrahmen und Federstahlhalsrahmen dürfen nicht neu eingerichtet werden. Defekte Halsrahmen dieser Art sind durch geeignete Anbindesysteme zu ersetzen.
 
-4
+###### Art. 13 Auslauf für angebunden gehaltene Zuchtstiere
 
-genügend Spiel der Anbindung in Längsrichtung, damit ein arttypisches
-Aufstehen und Abliegen sowie Zurücktreten des Rindes für das Koten und
-Harnen möglich sind;
+<sup>1</sup> Auslauf für Zuchtstiere kann auf einem Laufhof oder einer Weide erfolgen. Anstelle des Auslaufs können Zuchtstiere auch im Freien geführt werden.
 
-Haltung von Nutztieren und Haustieren. V des BLV
+<sup>2</sup> Geführtes Bewegen in Zusammenhang mit dem Deckakt gilt nicht als Auslauf.
 
-b.
+###### Art. 14 Fressbereich bei Anbindehaltung im Kurzstand
 
-455.110.1
+<sup>1</sup> Die tierseitige Krippenwand darf in neu eingerichteten Ställen inklusive Krippholz und allfälliger darüber angebrachter massiver Einrichtungen nicht höher als 32 cm sein. Flexible Gummilappen dürfen die tierseitige Krippenwand über 32 cm hinaus erhöhen.
 
-genügend Spiel der Anbindung in der Vertikalen, damit das stehende Rind
-den Kopf aufrecht halten kann und beim Sich-Lecken möglichst wenig eingeschränkt ist.
+<sup>2</sup> Die tierseitige Krippenwand darf in neu eingerichteten Ställen nicht dicker als 15 cm sein.
 
-2 Starre Halsrahmen und Federstahlhalsrahmen dürfen nicht neu eingerichtet wer-
+<sup>3</sup> Der Krippenboden muss in neu eingerichteten Ställen mindestens 10 cm höher sein als das Niveau des Lägers.
 
-den. Defekte Halsrahmen dieser Art sind durch geeignete Anbindesysteme zu ersetzen.
-Art. 13
+<sup>4</sup> Die Krippe muss in neu eingerichteten Ställen auf einer Höhe von 20 cm über dem Lägerniveau zwischen tierseitigem Krippenrand und tennseitiger Krippenwand mindestens 60 cm Freiraum haben.
 
-Auslauf für angebunden gehaltene Zuchtstiere
+<sup>5</sup> Der Krippenboden darf in neu eingerichteten Ställen an keiner Stelle tiefer sein als im Abstand von 40 cm vom tierseitigen Krippenrand.
 
-1 Auslauf für Zuchtstiere kann auf einem Laufhof oder einer Weide erfolgen. Anstel-
+<sup>6</sup> Über der Krippe angebrachte Fressgitter zur Vorratsfütterung oder zum Einsperren der Tiere dürfen nicht zum Aussperren der Tiere aus dem Krippenbereich verwendet werden.
 
-le des Auslaufs können Zuchtstiere auch im Freien geführt werden.
-2 Geführtes Bewegen in Zusammenhang mit dem Deckakt gilt nicht als Auslauf.
+###### Art. 15 Roste zur Lägerverlängerung
 
-Art. 14
+Perforierte Schwemmkanalabdeckungen mit gummierten Stegen, die zur Lägerverlängerung dienen, dürfen nur hinter der nach Anhang 1 Tabelle 1 Ziffer 12 TSchV vorgeschriebenen Standplatzlänge angebracht werden.
 
-Fressbereich bei Anbindehaltung im Kurzstand
+## 3. Abschnitt: Laufstallhaltung
 
-1 Die tierseitige Krippenwand darf in neu eingerichteten Ställen inklusive Krippholz
+###### Art. 16 Liegeboxen
 
-und allfälliger darüber angebrachter massiver Einrichtungen nicht höher als 32 cm
-sein. Flexible Gummilappen dürfen die tierseitige Krippenwand über 32 cm hinaus
-erhöhen.
-2 Die tierseitige Krippenwand darf in neu eingerichteten Ställen nicht dicker als
+<sup>1</sup> In Abhängigkeit von der nach Anhang 1 Tabelle 1 Ziffern 322 und 323 TSchV vorgegebenen Gesamtlänge der Liegeboxen muss in neu eingerichteten Ställen die Liegefläche zwischen Kotkante und Bugkante die in Anhang 3 genannte Mindestlänge aufweisen.
 
-15 cm sein.
-3 Der Krippenboden muss in neu eingerichteten Ställen mindestens 10 cm höher
+<sup>2</sup> Die Bodenfreiheit zwischen der Liegefläche und dem Trennbügel muss für Rinder mit mehr als 400 kg Körpergewicht mindestens 40 cm betragen.
 
-sein als das Niveau des Lägers.
+<sup>3</sup> Kotkante und Bugkante sind tierseitig abzurunden oder abzuschrägen. Kotkante, Bugkante und Bodenniveau des Kopfraumes dürfen die Liegefläche um nicht mehr als 10 cm überragen.
 
-4 Die Krippe muss in neu eingerichteten Ställen auf einer Höhe von 20 cm über dem
+<sup>4</sup> Gegenständige Boxen müssen bei der Verwendung von starren Nackenrohren durch ein Frontrohr oder eine ähnliche Einrichtung voneinander getrennt sein. Diese Abtrennung muss sich in der Mitte zwischen den gegenüberliegenden Boxen befinden.
 
-Lägerniveau zwischen tierseitigem Krippenrand und tennseitiger Krippenwand
-mindestens 60 cm Freiraum haben.
-5 Der Krippenboden darf in neu eingerichteten Ställen an keiner Stelle tiefer sein als
-im Abstand von 40 cm vom tierseitigen Krippenrand.
-6 Über der Krippe angebrachte Fressgitter zur Vorratsfütterung oder zum Einsperren
+<sup>5</sup> Stützen im Liegeboxenbereich dürfen die Tiere weder beim Liegen, Abliegen noch Aufstehen stören.
 
-der Tiere dürfen nicht zum Aussperren der Tiere aus dem Krippenbereich verwendet
-werden.
-Art. 15
+<sup>6</sup> Die vordere Abstützung der Liegeboxen-Trennbügel muss bei wandständigen Boxen entweder ganz an der Wand oder aber mindestens 45 cm davon entfernt angebracht sein.
 
-Roste zur Lägerverlängerung
+###### Art. 17 Laufgänge
 
-Perforierte Schwemmkanalabdeckungen mit gummierten Stegen, die zur Lägerverlängerung dienen, dürfen nur hinter der nach Anhang 1 Tabelle 1 Ziffer 12 TSchV
-vorgeschriebenen Standplatzlänge angebracht werden.
+<sup>1</sup>
 
-3. Abschnitt: Laufstallhaltung
-Art. 16
+Quergänge im Laufstall müssen folgende Breite aufweisen:
 
-Liegeboxen
+- a. als Passage ohne Kreuzungsmöglichkeit für die Tiere: zwischen 80 cm und 120 cm;
+- b. als Passage mit Kreuzungsmöglichkeit für die Tiere: mindestens 180 cm.
 
-1 In Abhängigkeit von der nach Anhang 1 Tabelle 1 Ziffern 322 und 323 TSchV
+<sup>2</sup> Quergänge mit einer Breite von 80 cm bis 120 cm dürfen in neu eingerichteten Ställen maximal 6 m lang sein.
 
-vorgegebenen Gesamtlänge der Liegeboxen muss in neu eingerichteten Ställen die
-5
+<sup>3</sup> Werden Tränken, Lecksteine oder Kratzbürsten in Quergängen platziert, so müssen diese in neu eingerichteten Ställen mindestens 240 cm breit sein.
 
-455.110.1
+###### Art. 18 Fressbereich
 
-Natur- und Heimatschutz
+<sup>1</sup> Steht Futter von einheitlicher Qualität und Beschaffenheit dauernd zur Verfügung, so dürfen maximal 2,5 Tiere pro Fressplatz gehalten werden.
 
-Liegefläche zwischen Kotkante und Bugkante die in Anhang 3 genannte Mindestlänge aufweisen.
-2 Die Bodenfreiheit zwischen der Liegefläche und dem Trennbügel muss für Rinder
+<sup>2</sup> Einsperrfressgitter dürfen ausser zur Fixierung von Einzeltieren unter Aufsicht nur verwendet werden, wenn für jedes Tier mindestens ein Fressplatz zur Verfügung steht.
 
-mit mehr als 400 kg Körpergewicht mindestens 40 cm betragen.
-3 Kotkante und Bugkante sind tierseitig abzurunden oder abzuschrägen. Kotkante,
-
-Bugkante und Bodenniveau des Kopfraumes dürfen die Liegefläche um nicht mehr
-als 10 cm überragen.
-4 Gegenständige
-
-Boxen müssen bei der Verwendung von starren Nackenrohren
-durch ein Frontrohr oder eine ähnliche Einrichtung voneinander getrennt sein. Diese
-Abtrennung muss sich in der Mitte zwischen den gegenüberliegenden Boxen befinden.
-
-5 Stützen im Liegeboxenbereich dürfen die Tiere weder beim Liegen, Abliegen noch
-
-Aufstehen stören.
-6 Die
-
-vordere Abstützung der Liegeboxen-Trennbügel muss bei wandständigen
-Boxen entweder ganz an der Wand oder aber mindestens 45 cm davon entfernt
-angebracht sein.
-Art. 17
-
-Laufgänge
-
-1 Quergänge im Laufstall müssen folgende Breite aufweisen:
-
-a.
-
-als Passage ohne Kreuzungsmöglichkeit für die Tiere: zwischen 80 cm und
-120 cm;
-
-b.
-
-als Passage mit Kreuzungsmöglichkeit für die Tiere: mindestens 180 cm.
-
-2 Quergänge mit einer Breite von 80 cm bis 120 cm dürfen in neu eingerichteten
-
-Ställen maximal 6 m lang sein.
-3 Werden Tränken, Lecksteine oder Kratzbürsten in Quergängen platziert, so müssen
-
-diese in neu eingerichteten Ställen mindestens 240 cm breit sein.
-Art. 18
-
-Fressbereich
-
-1 Steht Futter von einheitlicher Qualität und Beschaffenheit dauernd zur Verfügung,
-
-so dürfen maximal 2,5 Tiere pro Fressplatz gehalten werden.
-2 Einsperrfressgitter dürfen ausser zur Fixierung von Einzeltieren unter Aufsicht nur
-
-verwendet werden, wenn für jedes Tier mindestens ein Fressplatz zur Verfügung
-steht.
-Art. 19
-
-Tränkezapfen
+###### Art. 19 Tränkezapfen
 
 Tränkezapfen oder Tränkenippel zur Wasseraufnahme dürfen nicht eingesetzt werden.
 
-6
+###### Art. 20 Abkalbebucht
 
-Haltung von Nutztieren und Haustieren. V des BLV
+Das besondere Abteil zum Abkalben (Abkalbebucht) ist als eingestreute Laufbucht auszuführen. Sie muss mindestens 10 m<sup>2</sup> gross sein und eine Breite von mindestens 2,5 m aufweisen. Wird in Gruppen abgekalbt, so muss die Fläche pro Tier 10 m<sup>2</sup> betragen.
 
-Art. 20
+## 4. Abschnitt: Spezifische Anforderungen für Wasserbüffel und Yaks
 
-455.110.1
+###### Art. 21 Abkühlung
 
-Abkalbebucht
+Ab 25 °C Lufttemperatur müssen Wasserbüffel und Yaks jederzeit Zugang zu Schatten und Wasser haben und sich in einem Bad oder einer Suhle abkühlen können. Anstelle von Suhle oder Bad können die Tiere auch geduscht werden.
 
-Das besondere Abteil zum Abkalben (Abkalbebucht) ist als eingestreute Laufbucht
-auszuführen. Sie muss mindestens 10 m2 gross sein und eine Breite von mindestens
-2,5 m aufweisen. Wird in Gruppen abgekalbt, so muss die Fläche pro Tier 10 m2
-betragen.
-
-4. Abschnitt: Spezifische Anforderungen für Wasserbüffel und Yaks
-Art. 21
-
-Abkühlung
-
-Ab 25 °C Lufttemperatur müssen Wasserbüffel und Yaks jederzeit Zugang zu Schatten und Wasser haben und sich in einem Bad oder einer Suhle abkühlen können.
-Anstelle von Suhle oder Bad können die Tiere auch geduscht werden.
-Art. 22
-
-Pflege
+###### Art. 22 Pflege
 
 Wasserbüffel und Yaks müssen täglich Zugang zu einer Scheuermöglichkeit haben.
 
-4. Kapitel: Schweine
-Art. 23
+# 4. Kapitel: Schweine
 
-Fütterung
+###### Art. 23 Fütterung
 
-1 Rationiert
+<sup>1</sup> Rationiert gefütterte nicht säugende Sauen, Zuchtremonten und Eber müssen täglich mindestens 200 g Rohfaser pro Tier aufnehmen können. Alleinfutter muss einen Rohfasergehalt von mindestens 8 Prozent aufweisen, ausser wenn sichergestellt ist, dass die Tiere diese Menge über das Beschäftigungsmaterial aufnehmen können.
 
-gefütterte nicht säugende Sauen, Zuchtremonten und Eber müssen
-täglich mindestens 200 g Rohfaser pro Tier aufnehmen können. Alleinfutter muss
-einen Rohfasergehalt von mindestens 8 Prozent aufweisen, ausser wenn sichergestellt ist, dass die Tiere diese Menge über das Beschäftigungsmaterial aufnehmen
-können.
+<sup>2</sup>
 
-2 Die Zahl der Fressplätze bei der Vorratsfütterung beträgt:
+Die Zahl der Fressplätze bei der Vorratsfütterung beträgt:
 
-a.
+- a. bei Trockenfutterautomaten: 1 pro fünf Tiere;
+- b. bei Breifutterautomaten bis maximal drei Fressplätze: 1 pro zwölf Tiere;
+- c. bei Breifutterautomaten mit mehr als drei Fressplätzen und bei Rohrbreiautomaten: 1 pro zehn Tiere;
+- d. bei allen anderen Fütterungssystemen: nach den Auflagen der Bewilligung für serienmässig hergestellte Stalleinrichtungen.
 
-bei Trockenfutterautomaten: 1 pro fünf Tiere;
+<sup>3</sup> Wird an Breifutterautomaten oder Rohrbreiautomaten die Wasserversorgung abgestellt, so gilt ein Tier-Fressplatz-Verhältnis wie bei Trockenfutterautomaten.
 
-b.
+<sup>4</sup> Alle Kanten von Fütterungssystemen, mit denen Tiere in Berührung kommen, wie diejenigen der Rüttelbleche oder Dosierbleche, müssen umgebogen oder sonst wie abgestumpft sein. Schweissstellen dürfen keine scharfen Unebenheiten aufweisen. Vom Verzinken herrührende Gräte müssen abgeschliffen sein.
 
-bei Breifutterautomaten bis maximal drei Fressplätze: 1 pro zwölf Tiere;
+<sup>5</sup> Die Abstände zwischen den Trogunterteilungen von Fütterungssystemen müssen so gross sein, dass die Schnauze der Tiere dazwischen ausreichend Platz hat. Als Trogunterteiler gelten Stäbe, die im Trogbereich angebracht sind und nicht über den Trogrand ragen. Als Mindestabstände sind bei Ferkeln bis 25 kg 15 cm und bei Mastschweinen ab 25 kg 20 cm einzuhalten.
 
-c.
+###### Art. 24 Beschäftigung
 
-bei Breifutterautomaten mit mehr als drei Fressplätzen und bei Rohrbreiautomaten: 1 pro zehn Tiere;
+<sup>1</sup> Geeignete Beschäftigungsmaterialien sind solche, die kaubar, benagbar, fressbar und nicht toxisch sind, wie Stroh, Chinaschilf, Streue, entstaubte Hobelspäne und Raufutter wie Heu, Gras, Ganzpflanzensilage sowie Stroh- oder Heuwürfel. Weichholz ist nur zulässig, wenn es flexibel aufgehängt ist, regelmässig erneuert wird und die Schweine mindestens dreimal täglich mit einer mit Raufutter angereicherten Ration gefüttert werden oder ihnen Futter zur freien Verfügung steht.
 
-d.
+<sup>2</sup> Beschäftigungsmaterialien können in geeigneten Einrichtungen wie Raufen, Trögen oder speziellen Automaten zur Verfügung gestellt werden. In diesen muss das Beschäftigungsmaterial dauernd vorhanden und nutzbar sein.
 
-bei allen anderen Fütterungssystemen: nach den Auflagen der Bewilligung
-für serienmässig hergestellte Stalleinrichtungen.
+<sup>3</sup> Werden Beschäftigungsmaterialien auf dem Boden zur Verfügung gestellt, so muss jederzeit so viel vorhanden sein, dass sich die Tiere damit beschäftigen können.
 
-3 Wird
+###### Art. 25 Liegeflächen
 
-an Breifutterautomaten oder Rohrbreiautomaten die Wasserversorgung
-abgestellt, so gilt ein Tier-Fressplatz-Verhältnis wie bei Trockenfutterautomaten.
+<sup>1</sup> Wird der Liegebereich in Haltungssystemen für abgesetzte Ferkel und Mastschweine nach Anhang 1 Tabelle 3 Anmerkung 8 TSchV verkleinert, so muss der Liegebereich so gross sein, dass alle Tiere einer Bucht gleichzeitig nebeneinander darauf liegen können.
 
-4 Alle Kanten von Fütterungssystemen, mit denen Tiere in Berührung kommen, wie
+<sup>2</sup> Entspricht in Haltungssystemen mit Liegekisten die Fläche des Liegebereichs in den Liegekisten nicht den Mindestanforderungen nach Anhang 1 Tabelle 3 Ziffern 32 und 321–323 TSchV, so muss ausserhalb der Liegekisten noch genügend Liegefläche vorhanden sein, um diesen Mindestanforderungen zu genügen.
 
-diejenigen der Rüttelbleche oder Dosierbleche, müssen umgebogen oder sonst wie
-abgestumpft sein. Schweissstellen dürfen keine scharfen Unebenheiten aufweisen.
-Vom Verzinken herrührende Gräte müssen abgeschliffen sein.
-5 Die Abstände zwischen den Trogunterteilungen von Fütterungssystemen müssen
+###### Art. 26 Abferkelbuchten
 
-so gross sein, dass die Schnauze der Tiere dazwischen ausreichend Platz hat. Als
-7
+<sup>1</sup> Als Geburtsphase, in der die Sau im Einzelfall fixiert werden darf, gilt der Zeitraum vom Beginn des Nestbauverhaltens bis längstens zum Ende des dritten Tages, der auf die Geburt folgt. Es ist aufzuzeichnen, welche Sau aus welchem Grund fixiert wurde.
 
-455.110.1
+<sup>2</sup> Zum Nestbau geeignetes Material ist solches, das von der Sau mit der Schnauze getragen werden kann. Für den Nestbau ungeeignet sind Materialien wie Hobelspäne, Sägemehl, Zeitungsschnitzel oder Strohhäcksel.
 
-Natur- und Heimatschutz
+<sup>3</sup> Geeignetes Nestbaumaterial ist ab dem 112. Trächtigkeitstag bis und mit dem ersten Tag nach der Geburt täglich zu verabreichen. Zum Zeitpunkt der Einstreuung muss das Material bodendeckend vorhanden sein.
 
-Trogunterteiler gelten Stäbe, die im Trogbereich angebracht sind und nicht über den
-Trogrand ragen. Als Mindestabstände sind bei Ferkeln bis 25 kg 15 cm und bei
-Mastschweinen ab 25 kg 20 cm einzuhalten.
-Art. 24
+<sup>4</sup> Vom zweiten Tag nach der Geburt bis zum Ende der Säugezeit muss der Liegebereich der Sau und der Ferkel täglich mit Langstroh, Strohhäcksel, Chinaschilf oder entstaubten Hobelspänen eingestreut werden.
 
-Beschäftigung
+###### Art. 27 Schutz vor Kälte
 
-1 Geeignete Beschäftigungsmaterialien sind solche, die kaubar, benagbar, fressbar
+<sup>1</sup>
 
-und nicht toxisch sind, wie Stroh, Chinaschilf, Streue, entstaubte Hobelspäne und
-Raufutter wie Heu, Gras, Ganzpflanzensilage sowie Stroh- oder Heuwürfel. Weichholz ist nur zulässig, wenn es flexibel aufgehängt ist, regelmässig erneuert wird und
-die Schweine mindestens dreimal täglich mit einer mit Raufutter angereicherten
-Ration gefüttert werden oder ihnen Futter zur freien Verfügung steht.
-2 Beschäftigungsmaterialien können in geeigneten Einrichtungen wie Raufen, Trö-
+Beim Unterschreiten folgender Temperaturen im Liegebereich muss der Boden im Liegebereich wärmegedämmt, ausreichend eingestreut oder mit einer Heizung versehen sein:
 
-gen oder speziellen Automaten zur Verfügung gestellt werden. In diesen muss das
-Beschäftigungsmaterial dauernd vorhanden und nutzbar sein.
-3 Werden Beschäftigungsmaterialien auf dem Boden zur Verfügung gestellt, so muss
+- a. 24 °C für Ferkel bis zum Absetzen;
+- b. 20 °C für Ferkel vom Absetzen bis 25 kg;
+- c. 15 °C für Schweine von 25−60 kg;
+- d. 9 °C für Schweine ab 60 kg.
 
-jederzeit so viel vorhanden sein, dass sich die Tiere damit beschäftigen können.
-Art. 25
+<sup>2</sup> Die Temperatur im Ferkelnest muss in den ersten drei Tagen nach der Geburt mindestens 30 °C betragen.
 
-Liegeflächen
+<sup>3</sup> Saugferkel müssen jederzeit Zugang zum Ferkelnest haben.
 
-1 Wird
+<sup>4</sup> In Aussenklimaställen muss eine Liegekiste oder eine ähnliche Einrichtung vorhanden sein oder die Schweine müssen die Möglichkeit haben, sich im Tiefstreubett einzugraben.
 
-der Liegebereich in Haltungssystemen für abgesetzte Ferkel und Mastschweine nach Anhang 1 Tabelle 3 Anmerkung 8 TSchV verkleinert, so muss der
-Liegebereich so gross sein, dass alle Tiere einer Bucht gleichzeitig nebeneinander
-darauf liegen können.
+###### Art. 28 Schutz vor Hitze
 
-2 Entspricht in Haltungssystemen mit Liegekisten die Fläche des Liegebereichs in
+<sup>1</sup> Übersteigt die Temperatur in neu eingerichteten Ställen für Schweine ab 25 kg in Gruppenhaltung und für Eber 25 °C, so ist den Tieren eine Abkühlungsmöglichkeit zur Verfügung zu stellen.
 
-den Liegekisten nicht den Mindestanforderungen nach Anhang 1 Tabelle 3 Ziffern 32 und 321–323 TSchV, so muss ausserhalb der Liegekisten noch genügend
-Liegefläche vorhanden sein, um diesen Mindestanforderungen zu genügen.
-Art. 26
+<sup>2</sup> Als Abkühlungsmöglichkeiten gelten Erdwärmetauscher, Zuluftkühlung, Bodenkühlung, Vernebelungsanlagen sowie mit Feuchtigkeit auf das Tier einwirkende Einrichtungen wie Duschen oder Suhlen.
 
-Abferkelbuchten
+<sup>3</sup> Für Schweine in Freilandhaltung muss ab einer Lufttemperatur im Schatten von 25 °C eine Suhle und bei starker Sonneneinstrahlung eine ausreichend grosse beschattete Fläche ausserhalb der Liegehütten vorhanden sein.
 
-1 Als Geburtsphase, in der die Sau im Einzelfall fixiert werden darf, gilt der Zeit-
+###### Art. 29 Abschleifen der Zahnspitzen
 
-raum vom Beginn des Nestbauverhaltens bis längstens zum Ende des dritten Tages,
-der auf die Geburt folgt. Es ist aufzuzeichnen, welche Sau aus welchem Grund
-fixiert wurde.
-2 Zum Nestbau geeignetes Material ist solches, das von der Sau mit der Schnauze
+Zum Abschleifen der Zahnspitzen von Saugferkeln dürfen nur hierzu vorgesehene Geräte mit einem für diesen Zweck vorgesehenen Schleifstein verwendet werden.
 
-getragen werden kann. Für den Nestbau ungeeignet sind Materialien wie Hobelspäne, Sägemehl, Zeitungsschnitzel oder Strohhäcksel.
-3 Geeignetes Nestbaumaterial ist ab dem 112. Trächtigkeitstag bis und mit dem
+# 5. Kapitel: Schafe und Ziegen
 
-ersten Tag nach der Geburt täglich zu verabreichen. Zum Zeitpunkt der Einstreuung
-muss das Material bodendeckend vorhanden sein.
-4 Vom zweiten Tag nach der Geburt bis zum Ende der Säugezeit muss der Liege-
+###### Art. 30
 
-bereich der Sau und der Ferkel täglich mit Langstroh, Strohhäcksel, Chinaschilf oder
-entstaubten Hobelspänen eingestreut werden.
+<sup>1</sup> Schafe und Ziegen müssen eine regelmässige, ihrem Klauenwachstum entsprechende und fachgerechte Klauenpflege erhalten.
 
-8
+<sup>2</sup> Bei Schafen und Ziegen muss eine fachgerechte Parasitenbekämpfung durchgeführt werden.
 
-Haltung von Nutztieren und Haustieren. V des BLV
+<sup>3</sup> Bei Schafen, die dauernd im Freien gehalten werden, muss die Schur zeitlich so erfolgen, dass die Dicke des Vlieses an die Witterungsverhältnisse angepasst ist.
 
-Art. 27
+# 6. Kapitel: Lamas und Alpakas
 
-455.110.1
+###### Art. 31
 
-Schutz vor Kälte
+<sup>1</sup> Lamas und Alpakas müssen ihrem Wachstum entsprechend die Nägel und die Zähne fachgerecht gekürzt werden.
 
-1 Beim Unterschreiten folgender Temperaturen im Liegebereich muss der Boden im
+<sup>2</sup> Bei Lamas und Alpakas muss eine fachgerechte Parasitenbekämpfung durchgeführt werden.
 
-Liegebereich wärmegedämmt, ausreichend eingestreut oder mit einer Heizung
-versehen sein:
-a.
+<sup>3</sup> Lamas und Alpakas müssen entsprechend ihrem Haarwachstum und -zustand geschoren werden.[^11]
 
-24 °C für Ferkel bis zum Absetzen;
+# 7. Kapitel: Equiden
 
-b.
+###### Art. 32
 
-20 °C für Ferkel vom Absetzen bis 25 kg;
+<sup>1</sup>
 
-c.
+Als extreme Witterungs- und Bodenverhältnisse nach Artikel 61 Absatz 3 TSchV für den Auslauf von Equiden gelten:
 
-15 °C für Schweine von 2560 kg;
+- a. morastiger Boden infolge grosser Niederschlagsmengen;
+- b. starker oder anhaltender Niederschlag bei Kälte oder starkem Wind;
+- c. Sturmwinde;
+- d. Glatteis, das im Bereich der Auslauffläche Sturzgefahr bedingt.
 
-d.
+<sup>2</sup> Bei starkem Insektendruck ist der Auslauf in die Nacht- oder frühen Morgenstunden zu verlegen.
 
-9 °C für Schweine ab 60 kg.
+# 8. Kapitel: Kaninchen
 
-2 Die Temperatur im Ferkelnest muss in den ersten drei Tagen nach der Geburt
+###### Art. 33 Abgedunkelte Bereiche
 
-mindestens 30 °C betragen.
-3 Saugferkel müssen jederzeit Zugang zum Ferkelnest haben.
-4 In Aussenklimaställen muss eine Liegekiste oder eine ähnliche Einrichtung vor-
+Abgedunkelte Bereiche können mit unterschiedlichen Mitteln, wie durch eine erhöhte Fläche oder eine andere oben abgeschlossene Struktur oder eine teilweise Abdeckung der Gitterfrontseite, erreicht werden. Die Beleuchtungsstärke muss im Bereich der Fütterungs- und Tränkeeinrichtungen und im Zentrum des übrigen Aktivitätsbereiches mindestens 15 Lux betragen.
 
-handen sein oder die Schweine müssen die Möglichkeit haben, sich im Tiefstreubett
-einzugraben.
-Art. 28
-
-Schutz vor Hitze
-
-1 Übersteigt die Temperatur in neu eingerichteten Ställen für Schweine ab 25 kg in
-
-Gruppenhaltung und für Eber 25 °C, so ist den Tieren eine Abkühlungsmöglichkeit
-zur Verfügung zu stellen.
-2 Als Abkühlungsmöglichkeiten gelten Erdwärmetauscher, Zuluftkühlung, Boden-
-
-kühlung, Vernebelungsanlagen sowie mit Feuchtigkeit auf das Tier einwirkende
-Einrichtungen wie Duschen oder Suhlen.
-3 Für Schweine in Freilandhaltung muss ab einer Lufttemperatur im Schatten von
-25 °C eine Suhle und bei starker Sonneneinstrahlung eine ausreichend grosse beschattete Fläche ausserhalb der Liegehütten vorhanden sein.
-
-Art. 29
-
-Abschleifen der Zahnspitzen
-
-Zum Abschleifen der Zahnspitzen von Saugferkeln dürfen nur hierzu vorgesehene
-Geräte mit einem für diesen Zweck vorgesehenen Schleifstein verwendet werden.
-
-5. Kapitel: Schafe und Ziegen
-Art. 30
-1 Schafe und Ziegen müssen eine regelmässige, ihrem Klauenwachstum entspre-
-
-chende und fachgerechte Klauenpflege erhalten.
-2 Bei Schafen und Ziegen muss eine fachgerechte Parasitenbekämpfung durchge-
-
-führt werden.
-3 Bei Schafen, die dauernd im Freien gehalten werden, muss die Schur zeitlich so
-
-erfolgen, dass die Dicke des Vlieses an die Witterungsverhältnisse angepasst ist.
-9
-
-455.110.1
-
-Natur- und Heimatschutz
-
-6. Kapitel: Lamas und Alpakas
-Art. 31
-1 Lamas und Alpakas müssen ihrem Wachstum entsprechend die Nägel und die
-
-Zähne fachgerecht gekürzt werden.
-2 Bei Lamas und Alpakas muss eine fachgerechte Parasitenbekämpfung durchge-
-
-führt werden.
-3 Lamas und Alpakas, die nicht regelmässig gebürstet und gekämmt werden, müssen
-
-entsprechend ihrem Haarwachstum und -zustand geschoren werden.
-
-7. Kapitel: Pferde
-Art. 32
-1 Als extreme Witterungs- und Bodenverhältnisse nach Artikel 61 Absatz 3 TSchV
-
-für den Auslauf von Pferden gelten:
-a.
-
-morastiger Boden infolge grosser Niederschlagsmengen;
-
-b.
-
-starker oder anhaltender Niederschlag bei Kälte oder starkem Wind;
-
-c.
-
-Sturmwinde;
-
-d.
-
-Glatteis, das im Bereich der Auslauffläche Sturzgefahr bedingt.
-
-2 Bei starkem Insektendruck ist der Auslauf in die Nacht- oder frühen Morgenstun-
-
-den zu verlegen.
-
-8. Kapitel: Kaninchen
-Art. 33
-
-Abgedunkelte Bereiche
-
-Abgedunkelte Bereiche können mit unterschiedlichen Mitteln, wie durch eine erhöhte Fläche oder eine andere oben abgeschlossene Struktur oder eine teilweise Abdeckung der Gitterfrontseite, erreicht werden. Die Beleuchtungsstärke muss im Bereich der Fütterungs- und Tränkeeinrichtungen und im Zentrum des übrigen
-Aktivitätsbereiches mindestens 15 Lux betragen.
-Art. 34
-
-Klimatisierte Räume
+###### Art. 34 Klimatisierte Räume
 
 Gehege ohne Einstreu dürfen nur in Räumen verwendet werden, in denen im Tierbereich die Lufttemperatur nicht unter 10 °C fällt und keine Zugluft auftritt.
 
-10
+# 8a. Kapitel:[^12] Haushühner
 
-Haltung von Nutztieren und Haustieren. V des BLV
+###### Art. 34a
 
-455.110.1
+<sup>1</sup> Oberhalb von Sitzstangen für Haushühner muss mindestens 50 cm lichte Höhe frei bleiben. Die tiefer gelegenen Sitzstangen müssen mindestens 50 cm über dem Stallboden angebracht sein.
 
-9. Kapitel: Inkrafttreten
-Art. 35
+<sup>2</sup> Für Zwergrassen können die Masse nach Absatz 1 auf 40 cm reduziert werden.
+
+# 9. Kapitel: Inkrafttreten
+
+###### Art. 35
+
 Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 
-11
-
-455.110.1
-
-Natur- und Heimatschutz
-
 Anhang 1
+
 (Art. 3 Abs. 1 und 4 Abs. 1)
 
-Spaltenweiten und Lochgrössen für perforierte Böden
-17 Rinder
-Perforierter Boden
+# Spaltenweiten und Lochgrössen für perforierte Böden
 
-Gewichtskategorie
+## 1<sup>[^13]</sup> Rinder
 
-Maximale Spaltenweite
-bzw. Lochgrösse, mm
+| Perforierter Boden | Gewichtskategorie | Maximale Spaltenweite <br>bzw. Lochgrösse, mm |
+|---|---|---|
+| 1 Betonflächenroste | Tiere bis 200 kg <br>Tiere über 200 kg | 30 <br>35 |
+| 2 Lochböden | Tiere bis 200 kg <br>Tiere über 200 kg | 30 <br>55 |
+| 3 Schwemmkanalabdeckungen wie T-Stabroste <br>in Laufställen und Laufhöfen | Tiere bis 200 kg <br>Tiere über 200 kg | 30 <br>35 |
+| 4 Wabenroste<sup>1</sup> in Laufställen und Laufhöfen | Tiere bis 400 kg <br>Tiere über 400 kg | 30 <br>35 |
+|  |  | Minimale Stegbreite, mm |
+| 5 Wabenroste<sup>1</sup> in Laufställen und Laufhöfen | Tiere bis 400 kg <br>Tiere über 400 kg | 28 <br>22 |
+| <sup>1</sup> | Die Wabenlänge darf maximal 90 mm betragen. |  |
 
-1 Betonflächenroste
+## 2 Schweine
 
-Tiere bis 200 kg
-Tiere über 200 kg
-Tiere bis 200 kg
-Tiere über 200 kg
-Tiere bis 200 kg
-Tiere über 200 kg
-
-30
-35
-30
-55
-30
-35
-
-2 Lochböden
-
-3 Schwemmkanalabdeckungen
-wie T-Stabroste
-in Laufställen und Laufhöfen
-4 Wabenroste1 in Laufställen und Tiere bis 400 kg
-Laufhöfen
-Tiere über 400 kg
-
-30
-35
-Minimale Stegbreite, mm
-
-5 Wabenroste1 in Laufställen und Tiere bis 400 kg
-Tiere über 400 kg
-Laufhöfen
-1
-
-Die Wabenlänge darf maximal 90 mm betragen.
-
-7
-
-AS 2009 5389
-
-12
-
-28
-22
-
-455.110.1
-
-Haltung von Nutztieren und Haustieren. V des BLV
-
-2 Schweine
-Perforierter Boden
-
-Gewichtskategorie
-
-Maximale Spaltenweite
-bzw. Lochgrösse, mm
-
-1 Betonflächenroste
-
-Saugferkel
-abgesetzte Ferkel bis 25 kg
-Schweine ab 15 kg
-ab 25 kg
-Sauen/Eber1
-Saugferkel
-abgesetzte Ferkel bis 25 kg
-alle Kategorien über 25 kg
-Ferkel bis 25 kg
-alle Kategorien über 25 kg
-
-9
-11
-14
-18
-22
-102
-11
-16
-10 x 20
-16 x 30
-
-2 Gusseisenroste/
-Kunststoffroste
-3 Lochböden
-
-Zulässige Spaltenweite, cm
-
-4 Spalten für den Mistabwurf
-in neu eingerichteten Ställen
-
-Ferkel bis 25 kg
-Schweine 25–110 kg
-Sauen/Eber
-
-1
-2
-
-weniger als 2 oder
-zwischen 4–5
-weniger als 4 oder
-zwischen 8–9
-weniger als 6 oder
-zwischen 10–11
-
-Die Balkenbreite muss mindestens 8 cm betragen.
-Gusseisenroste und Kunststoffroste mit einer Spaltenweite von 10 mm dürfen auf
-maximal 40 % der gesamten den Tieren zur Verfügung stehenden Fläche eingerichtet
-werden. Diese Beschränkung des Anteils perforierter Fläche gilt nicht für Gusseisenroste
-und Kunststoffroste mit einer Spaltenweite von maximal 9 mm.
-
-13
-
-455.110.1
-
-Natur- und Heimatschutz
+| Perforierter Boden | Gewichtskategorie | Maximale Spaltenweite <br>bzw. Lochgrösse, mm |
+|---|---|---|
+| 1 Betonflächenroste | Saugferkel <br>abgesetzte Ferkel bis 25 kg <br>Schweine ab 15 kg <br> ab 25 kg <br>Sauen/Eber<sup>1</sup> | 9 <br>11 <br>14 <br>18 <br>22 |
+| 2 Gusseisenroste/<br>Kunststoffroste | Saugferkel <br>abgesetzte Ferkel bis 25 kg <br>alle Kategorien über 25 kg | 10<sup>2</sup><br>11 <br>16 |
+| 3 Lochböden | Ferkel bis 25 kg <br>alle Kategorien über 25 kg | 10 x 20 <br>16 x 30 |
+|  |  | Zulässige Spaltenweite, cm |
+| 4 Spalten für den Mistabwurf <br>in neu eingerichteten Ställen | Ferkel bis 25 kg <br><br>Schweine 25–110 kg <br><br>Sauen/Eber | weniger als 2 oder <br>zwischen 4–5 <br>weniger als 4 oder <br>zwischen 8–9 <br>weniger als 6 oder <br>zwischen 10–11 |
+| <sup>1</sup> | Die Balkenbreite muss mindestens 8 cm betragen. |  |
+| <sup>2</sup> | Gusseisenroste und Kunststoffroste mit einer Spaltenweite von 10 mm dürfen auf <br>maximal 40 % der gesamten den Tieren zur Verfügung stehenden Fläche eingerichtet werden. Diese Beschränkung des Anteils perforierter Fläche gilt nicht für Gusseisenroste und Kunststoffroste mit einer Spaltenweite von maximal 9 mm. |  |
 
 Anhang 2
+
 (Art. 6 Abs. 1)
 
-Mindestflächen in Unterständen
-1 Rinder
-Gewichtskategorie
+# Mindestflächen in Unterständen
 
-Liegefläche
-mit Einstreu
-pro Tier, m2
-1
-2
+## 1 Rinder
 
-Kälber
+| Gewichtskategorie | Kälber | Jungtiere | Kühe und hochträchtige Erstkalbende<sup>1</sup> mit Widerristhöhe von |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+|  | bis <br>3 Wochen | bis <br>4 Monate | bis <br>200 kg | bis <br>300 kg | bis <br>400 kg | über <br>400 kg | 125 <br>± 5 cm | 135 <br>± 5 cm | 145 <br>± 5 cm |
+| Liegefläche<br>mit Einstreu<br>pro Tier, m<sup>2</sup> | 0,9 | 1,0–1,3<sup>2</sup> | 1,6 | 1,8 | 2,2 | 2,7 | 3,6 | 4,0 | 4,5 |
+| <sup>1</sup> | Als hochträchtig gelten Rinder in den letzten beiden Monaten vor dem Abkalben. |  |  |  |  |  |  |  |  |
+| <sup>2</sup> | Je nach Alter und Grösse der Kälber. |  |  |  |  |  |  |  |  |
 
-Jungtiere
+## 2 Schafe
 
-bis
-3 Wochen
+| Gewichtskategorie | Lämmer | Jungtiere | Schafe | Widder und Schafe<sup>1</sup><br> ohne Lämmer | Schafe<sup>1</sup><br>mit Lämmern<sup>2</sup> |  |  |
+|---|---|---|---|---|---|---|---|
+|  | bis 20 kg | 20–50 kg | 50–70 kg | 70–90 kg | über 90 kg | 70–90 kg | über 90 kg |
+| Buchtenfläche <br>pro Tier, m<sup>2</sup> | 0,15 | 0,3 | 0,5 | 0,6 | 0,75 | 0,75 | 0,9 |
+| <sup>1</sup> | Bei weiblichen Schafen ist das Gewicht bei Nichtträchtigkeit massgebend. |  |  |  |  |  |  |
+| <sup>2</sup> | Die Abmessungen gelten für Schafe mit Lämmern bis 20 kg. |  |  |  |  |  |  |
 
-bis
-4 Monate
+## 3 Ziegen
 
-bis
-200 kg
-
-0,9
-
-1,0–1,32 1,6
-
-Kühe und hochträchtige
-Erstkalbende1 mit Widerristhöhe von
-bis
-300 kg
-
-bis
-400 kg
-
-über
-400 kg
-
-125
-± 5 cm
-
-135
-± 5 cm
-
-145
-± 5 cm
-
-1,8
-
-2,2
-
-2,7
-
-3,6
-
-4,0
-
-4,5
-
-Als hochträchtig gelten Rinder in den letzten beiden Monaten vor dem Abkalben.
-Je nach Alter und Grösse der Kälber.
-
-2 Schafe
-Gewichtskategorie
-
-Buchtenfläche
-pro Tier, m2
-1
-2
-
-Lämmer
-
-Jungtiere
-
-Schafe
-
-Widder und Schafe1
-ohne Lämmer
-
-Schafe1
-mit Lämmern2
-
-bis 20 kg
-
-20–50 kg
-
-50–70 kg
-
-70–90 kg
-
-über 90 kg
-
-70–90 kg
-
-über 90 kg
-
-0,15
-
-0,3
-
-0,5
-
-0,6
-
-0,75
-
-0,75
-
-0,9
-
-Bei weiblichen Schafen ist das Gewicht bei Nichtträchtigkeit massgebend.
-Die Abmessungen gelten für Schafe mit Lämmern bis 20 kg.
-
-3 Ziegen
-Gewichtskategorie
-
-Zicklein
-bis 12 kg
-
-Jungziegen und
-Zwergziegen
-12–22 kg
-
-Jungziegen und
-Zwergziegen
-23–40 kg
-
-Ziegen1 und
-Böcke
-40–70 kg
-
-Ziegen1 und
-Böcke
-über 70 kg
-
-Buchtenfläche
-pro Tier, m2
-
-0,15
-
-0,3
-
-0,7
-
-0,8
-
-1,2
-
-1
-
-14
-
-Bei weiblichen Ziegen ist das Gewicht bei Nichtträchtigkeit massgebend.
-
-455.110.1
-
-Haltung von Nutztieren und Haustieren. V des BLV
+| Gewichtskategorie | Zicklein <br>bis 12 kg | Jungziegen und Zwergziegen <br>12–22 kg | Jungziegen und Zwergziegen <br>23–40 kg | Ziegen<sup>1</sup> und Böcke <br>40–70 kg | Ziegen<sup>1</sup> und Böcke <br>über 70 kg |
+|---|---|---|---|---|---|
+| Buchtenfläche <br>pro Tier, m<sup>2</sup> | 0,15 | 0,3 | 0,7 | 0,8 | 1,2 |
+| <sup>1</sup> | Bei weiblichen Ziegen ist das Gewicht bei Nichtträchtigkeit massgebend. |  |  |  |  |
 
 Anhang 3
+
 (Art. 16 Abs. 1)
 
-Mindestlänge der Liegefläche in Liegeboxen für Rinder
-Länge der Liegebox nach Anhang 1
-Tabelle 1 Ziffern 322 und 323 TSchV, cm
+# Mindestlänge der Liegefläche in Liegeboxen für Rinder
 
-Länge
-der Liegefläche, cm
+|  | Länge der Liegebox nach Anhang 1 <br>Tabelle 1 Ziffern 322 und 323 TSchV, cm |  | Länge <br>der Liegefläche, cm |
+|---|---|---|---|
+|  | wandständig | gegenständig |  |
+| 1 Liegeboxen für Kühe und <br>hochträchtige Erstkalbende |  |  |  |
+| 11 Widerristhöhe 125 ± 5 cm | 230 | 200 | 165 |
+| 12 Widerristhöhe 135 ± 5 cm | 240 | 220 | 185 |
+| 13 Widerristhöhe 145 ± 5 cm | 260 | 235 | 190 |
+| 2 Liegeboxen für Jungtiere |  |  |  |
+| 21 Körpergewicht bis 200 kg | 160 | 150 | 120 |
+| 22 Körpergewicht 200–300 kg | 190 | 180 | 145 |
+| 23 Körpergewicht 300–400 kg | 210 | 200 | 160 |
+| 24 Körpergewicht über 400 kg | 240 | 220 | 180 |
 
-wandständig
-
-gegenständig
-
-1 Liegeboxen für Kühe und
-hochträchtige Erstkalbende
-11 Widerristhöhe 125 ± 5 cm
-12 Widerristhöhe 135 ± 5 cm
-13 Widerristhöhe 145 ± 5 cm
-
-230
-240
-260
-
-200
-220
-235
-
-165
-185
-190
-
-2 Liegeboxen für Jungtiere
-21 Körpergewicht bis 200 kg
-22 Körpergewicht 200–300 kg
-23 Körpergewicht 300–400 kg
-24 Körpergewicht über 400 kg
-
-160
-190
-210
-240
-
-150
-180
-200
-220
-
-120
-145
-160
-180
-
-15
-
-455.110.1
-
-16
-
-Natur- und Heimatschutz
+[^1]: Fassung gemäss Ziff. I der V des BLV vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
+[^2]: SR 455.1
+[^3]: Fassung gemäss Ziff. I der V des BLV vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
+[^4]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
+[^5]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
+[^6]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
+[^7]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
+[^8]: Ausdruck gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635). Die Änd. wurde im ganzen Text berücksichtigt.
+[^9]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
+[^10]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
+[^11]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
+[^12]: Eingefügt durch Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
+[^13]: AS 2009 5389
