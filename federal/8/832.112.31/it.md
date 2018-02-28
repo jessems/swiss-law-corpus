@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180101-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° gennaio 2018)
+del 29 settembre 1995 (Stato 1° marzo 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -4608,8 +4608,8 @@ di chondrociti
 Per il trattamento di lesioni del tessuto carti- 1.1.2004/
 lagineo post-traumatiche dell’articolazione 1.1.2017 fino
 del ginocchio. Sono determinanti le indica- al 31.12.2019
-zioni e controindicazioni della CTM del
-26.10.2011 secondo la scheda informativa
+zioni e controindicazioni della CTM del 26
+ottobre 2011 secondo la scheda informativa
 2016.131.725.01-1.
 I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
@@ -6066,9 +6066,9 @@ chirurgo non riconosciuto dalla Società
 svizzera di chirurgia spinale, dalla Società
 svizzera d’ortopedia o dalla Società svizzera
 di neurochirurgia, va precedentemente
-richiesta la garanzia speciale
-dell’assicuratoreil quale tiene conto della
-raccomandazione del medico di fiducia.
+richiesta la garanzia speciale dell’assicuratore
+il quale tiene conto della raccomandazione
+del medico di fiducia.
 
 83
 
