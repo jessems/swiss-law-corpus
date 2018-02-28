@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Ordonnance du 16 décembre 2016 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)"
 short: "OAbCV"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-66-20170501-fr-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-66-20180301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’abattage d’animaux et le contrôle des viandes
 (OAbCV)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mars 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 9, al. 2 et 3, 10, al. 3 et 4, 31, al. 3 et 4, 32, al. 1, et 44 de la loi du
@@ -2149,13 +2149,13 @@ viandes27 est abrogée.
 2 L’acte mentionné ci-après est modifié comme suit:
 
 …28
-Art. 63
+Art. 6329
 
 Disposition transitoire
 
 Les personnes ayant achevé la formation de chasseur à la date d’entrée en vigueur de
-la présente ordonnance ou d’ici au 30 avril 2018 sont considérées comme qualifiées
-au sens de l’art. 21 jusqu’au 30 avril 2021.
+la présente ordonnance ou au plus tard le 30 avril 2018 sont considérées comme
+qualifiées au sens de l’art. 21.
 Art. 64
 
 Entrée en vigueur
@@ -2165,11 +2165,14 @@ La présente ordonnance entre en vigueur le 1er mai 2017.
 27
 
 28
+29
 
 [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2269 2711 ch. II 1, 2008 5169,
 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691
 annexe 3 ch. II 6, 2015 3629 5201 annexe ch. II 3]
 Les mod. peuvent être consultées au RO 2017 411.
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 719).
 
 29
 
