@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/6347/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/6349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Delegation von Kompetenzen des Regierungsrats
 (Delegationsverordnung, DelV)
-Vom 10. April 2013 (Stand 1. Januar 2018)
+Vom 10. April 2013 (Stand 1. März 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 2 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
@@ -66,7 +66,7 @@ k)
 das Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung der
 Staatsanwaltschaften und der Jugendanwaltschaft,
 l)
-die Anordnung von Disziplinarmassnahmen gegenüber den vom Regierungsrat angestellten Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für die Bezirke und der kantonalen Staatsanwaltschaft, beziehungsweise Jugendanwältinnen und -anwälten,
+die Anordnung von Disziplinarmassnahmen gegenüber den vom Regierungsrat angestellten Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für die Bezirke und der kantonalen Staatsanwaltschaft, beziehungsweise Jugendanwältinnen und anwälten,
 m) die Wahl der Mitglieder der Schlichtungsstelle für Gleichstellungsfragen sowie der Mitglieder der Schlichtungsbehörden für Miete und Pacht,
 n)
 die Vertretung des Kantons in der Konkordatsbehörde der interkantonalen
@@ -76,6 +76,7 @@ o) * die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung d
 VIACAR AG.
 § 2
 Zuständigkeit des Departements Bildung, Kultur und Sport
+1
 Das Departement Bildung, Kultur und Sport ist zuständig für
 a)
 den Entscheid über die Ausrichtung von Kantonsbeiträgen an Heime und Einrichtungen sozialer Art,
@@ -89,40 +90,46 @@ für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der Jahresrechnung
 der HfH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 d)
 die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
-1
-
-2
-
-153.113
 e)
-
 den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum
 an Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz
 (VKG) vom 4. November 2009 1) sowie den Entscheid über die Anfertigung
 von Repliken einzelner Teile des Silberschatzes zu Verkaufszwecken,
 f)
 die Erteilung von Ausnahmebewilligungen gemäss § 22 Abs. 2 des Schulgesetzes vom 17. März 1981 2),
+1)
+2)
+
+2
+
+SAR 495.211
+SAR 401.100
+
+153.113
 g) * …
 § 3
 Zuständigkeit des Departements Finanzen und Ressourcen
-1
 Das Departement Finanzen und Ressourcen ist zuständig für
 a)
 die Vertretung des Kantons an Eigentümerversammlungen, soweit diese nicht
 anderweitig delegiert ist,
 b)
 die Genehmigung von Projektkostenabrechnungen von Bauprojekten im Bereich Hochbau.
+
+1
+
 § 4
 Zuständigkeit des Departements Gesundheit und Soziales
-1
 Das Departement Gesundheit und Soziales ist zuständig für
 a)
 die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden AG und der
 Psychiatrischen Dienste Aargau AG,
 b)
-die Genehmigung von Tarifverträgen gemäss Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 3); dagegen
+die Genehmigung von Tarifverträgen gemäss Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1); dagegen
 kann Beschwerde beim Bundesverwaltungsgericht geführt werden (Art. 53
 KVG). Vorbehalten bleibt die Zuständigkeit des Regierungsrats für die übrigen, vom KVG der Genehmigungsbehörde übertragenen Aufgaben.
+1
+
 § 5
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
 1
@@ -130,19 +137,15 @@ Das Departement Bau, Verkehr und Umwelt ist zuständig für
 a)
 die Genehmigung von Abrechnungen über die Verkehrsinfrastruktur des Aufgabenbereichs 640 (Spezialfinanzierung Strassenrechnung),
 b)
-Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässerung und die Bodenverbesserungen im Gebiet der Reussebene (Reusstalgesetz) vom 15. Oktober 1969 4),
+Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässerung und die Bodenverbesserungen im Gebiet der Reussebene (Reusstalgesetz) vom 15. Oktober 1969 2),
 c)
 Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und
-Landschaftsschutz (NLD) vom 26. Februar 1985 5),
+Landschaftsschutz (NLD) vom 26. Februar 1985 3),
 
 1)
 2)
 3)
-4)
-5)
 
-SAR 495.211
-SAR 401.100
 SR 832.10
 SAR 761.600
 SAR 785.110
@@ -256,7 +259,7 @@ SAR 661.710
 153.113
 c)
 d)
-e)
+e) *
 f)
 g)
 
@@ -264,7 +267,7 @@ h)
 
 Beschwerden gegen Verfügungen der Grundbuchämter,
 Beschwerden gegen Verfügungen des Strassenverkehrsamts,
-Beschwerden gegen Verfügungen des Gemeinderats betreffend die Verlängerung der Öffnungszeiten eines Gastgewerbebetriebs für einen bestimmten Anlass,
+…
 Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 GPR,
 Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts
 für Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss
@@ -297,6 +300,10 @@ d)
 Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39
 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom
 28. August 2002 3),
+e)
+Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
+f) * Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen
+Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
 
 1)
 2)
@@ -309,14 +316,12 @@ SAR 405.112
 SAR 851.211
 
 153.113
-e)
-
-Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
-f) * Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen
-Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
 g) * Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin
-beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete.
-
+beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete,
+h) * Beschwerden gegen Entscheide letztinstanzlicher kommunaler Behörden, der
+Wirteprüfungskommission und des Amts für Verbraucherschutz (AVS) im
+Vollzugsbereich der kantonalen Gesetzgebung über das Gastgewerbe und den
+Kleinhandel mit alkoholhaltigen Getränken.
 § 13
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
 Das Departement Bau, Verkehr und Umwelt ist zuständig für
@@ -350,10 +355,9 @@ Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
 
 § 14
 Instruktion und Entscheidfällung in nicht delegierten Bereichen
+1
 Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden
 gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
-
-1
 
 1)
 
@@ -447,6 +451,9 @@ Beschluss
 27.09.2017
 27.09.2017
 27.09.2017
+17.01.2018
+17.01.2018
+17.01.2018
 
 10
 
@@ -466,6 +473,9 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Element
 § 2 Abs. 1, lit. g)
@@ -483,6 +493,9 @@ Element
 § 2 Abs. 1, lit. g)
 § 11 Abs. 1, lit. b)
 § 12 Abs. 1, lit. c)
+§ 10 Abs. 1, lit. e)
+§ 12 Abs. 1, lit. g)
+§ 12 Abs. 1, lit. h)
 
 Änderung
 eingefügt
@@ -500,6 +513,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2013/7-6
@@ -517,6 +533,9 @@ AGS 2017/9-15
 AGS 2017/9-15
 AGS 2017/9-15
 AGS 2017/9-15
+AGS 2018/1-11
+AGS 2018/1-11
+AGS 2018/1-11
 
 153.113
 
@@ -526,6 +545,7 @@ Element
 § 1 Abs. 1, lit. o)
 § 2 Abs. 1, lit. g)
 § 2 Abs. 1, lit. g)
+§ 10 Abs. 1, lit. e)
 § 11 Abs. 1
 § 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. b)
@@ -536,6 +556,8 @@ Element
 § 12 Abs. 1, lit. c)
 § 12 Abs. 1, lit. f)
 § 12 Abs. 1, lit. g)
+§ 12 Abs. 1, lit. g)
+§ 12 Abs. 1, lit. h)
 § 16a
 
 Beschluss
@@ -543,6 +565,7 @@ Beschluss
 29.04.2015
 10.04.2013
 27.09.2017
+17.01.2018
 10.04.2013
 10.04.2013
 10.04.2013
@@ -553,6 +576,8 @@ Beschluss
 27.09.2017
 17.05.2017
 17.05.2017
+17.01.2018
+17.01.2018
 15.03.2017
 
 Inkrafttreten
@@ -560,6 +585,7 @@ Inkrafttreten
 01.07.2015
 01.01.2014
 01.01.2018
+01.03.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -570,6 +596,8 @@ Inkrafttreten
 01.01.2018
 01.07.2017
 01.07.2017
+01.03.2018
+01.03.2018
 01.05.2017
 
 Änderung
@@ -577,6 +605,7 @@ aufgehoben
 geändert
 eingefügt
 aufgehoben
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -585,6 +614,8 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -594,6 +625,7 @@ AGS 2017/9-15
 AGS 2015/3-12
 AGS 2013/7-6
 AGS 2017/9-15
+AGS 2018/1-11
 AGS 2013/7-6
 AGS 2013/7-6
 AGS 2013/7-6
@@ -604,6 +636,8 @@ AGS 2013/7-6
 AGS 2017/9-15
 AGS 2017/5-29
 AGS 2017/5-29
+AGS 2018/1-11
+AGS 2018/1-11
 AGS 2017/4-9
 
 11
