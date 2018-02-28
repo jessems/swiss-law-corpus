@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/125495/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/125499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Vorbehalt besonderer Bestimmungen auch auf das Zivil- und Straf- Zivil- und
 recht des Kantons sowie auf das Übertretungsstrafrecht der Gemein- Strafrecht
 den Anwendung.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 1
 
@@ -131,7 +131,7 @@ gerichte
 a. des Arbeitsgerichts,
 b. des Mietgerichts,
 c. des Jugendgerichts.
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 3
 
@@ -229,7 +229,7 @@ a. Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitgebenden und Arbeitn
 b. Streitigkeiten zwischen Verleihenden und Arbeitnehmenden,
 c. Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittlerinnen oder Vermittlern und Stellensuchenden,
 d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 199523,
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 5
 
@@ -326,7 +326,7 @@ b.46 im Anwendungsbereich
 2. des Verkehrs zwischen Verteidigung und inhaftierter Person
 (Art. 235 Abs. 4 StPO),
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 7
 
@@ -417,7 +417,7 @@ besetzung, soweit nicht dieses oder ein anderes Gesetz Fünferbesetzung vorschre
 2 Das Handelsgericht wird, unter Vorbehalt von § 45, für die Behandlung der einzelnen Rechtsstreitigkeiten mit zwei Mitgliedern des
 Obergerichts und mit drei Handelsrichterinnen oder -richtern besetzt,
 die unter Berücksichtigung ihrer Sachkunde bezeichnet werden.
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 9
 
@@ -493,8 +493,8 @@ Als Zwangsa.44 ist unter Vorbehalt der Zuständigkeit von §§ 29 und 33 Zwangs-
 massnahmengericht gemäss StPO, JStPO, Polizeiorganisationsgesetz vom 29. November 200419 und Polizeigesetz18,
 b. entscheidet ausserhalb von Strafverfahren über die invasive Probenahme und die Analyse der Probe zur Erstellung eines DNAProfils gemäss Art. 7 Abs. 3 lit. b des DNA-Profil-Gesetzes vom
 20. Juni 200335,
-c. ist Genehmigungsbehörde gemäss Art. 3 Abs. 4 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs
-vom 6. Oktober 2000 (BÜPF)38.
+c.58 ist Genehmigungsbehörde gemäss Art. 37 Abs. 3 des Bundesgesetzes vom 18. März 2016 betreffend die Überwachung des Post- und
+Fernmeldeverkehrs (BÜPF)38.
 § 48. Das Obergericht ist Berufungs- und Beschwerdeinstanz Als Rechtsmittelinstanz
 gemäss ZPO.
 a. In Zivilsachen
@@ -515,10 +515,10 @@ Namensänderungen (§ 45 EG zum ZGB15).
 Verfahren
 dieses oder ein anderes Gesetz nichts anderes bestimmen.
 2 Entscheide gemäss § 47 lit. b können beim Obergericht mit Beschwerde nach den Bestimmungen des VRG8 angefochten werden.
-3 Das Obergericht ist Beschwerdeinstanz gemäss Art. 3 Abs. 4
-BÜPF38. Auf das Verfahren finden die Bestimmungen des VRG8 ergänzend Anwendung.
+3 Das Obergericht ist Beschwerdeinstanz gemäss Art. 37 Abs. 3
+BÜPF38. Auf das Verfahren finden die Bestimmungen des VRG8 ergänzend Anwendung.58
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 11
 
@@ -607,7 +607,7 @@ a. aus seinen Gerichtsschreiberinnen oder -schreibern die Vorsitzenden,
 b. die weiteren Mitglieder.
 2 Die Verbände unterbreiten Wahlvorschläge für die weiteren Mitglieder.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 13
 
@@ -687,7 +687,7 @@ Bei Verhinderung der Kommissionssekretärin oder des Kommissionssekretärs besti
 obersten kantonalen Gerichte vertreten sind. Wahlen und Beschlüsse
 der Kommission bedürfen der Zustimmung der Mehrheit ihrer Mitglieder.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 15
 
@@ -773,7 +773,7 @@ c. die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem
 Gleichstellungsgesetz.
 2 Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der
 Bezirksgerichte unterstellten Behörden und Ämter. Es schafft besondere Inspektorate für die Aufsicht über die Notariate, die Grundbuchund Konkursämter sowie die Gemeindeammann- und Betreibungsämter.
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 17
 
@@ -863,7 +863,7 @@ tinnen und -anwälte.
 Staatsanwaltschaften, die Oberjugendanwaltschaft für sich und die
 Jugendanwaltschaften. Sie wachen über die Einhaltung der Offenlegungspflichten.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 19
 
@@ -884,8 +884,7 @@ diese sicherstellt, dass sie dazu fachlich und organisatorisch in der Lage
 ist. Vorbehalten bleiben besondere gesetzliche Regelungen, welche die
 ausschliessliche Zuständigkeit der Statthalterämter vorsehen.
 3 Die Strafbefugnis der Gemeinde beträgt höchstens Fr. 500 Busse.
-Die anzuordnende Ersatzfreiheitsstrafe darf zehn Tage und allenfalls
-angeordnete gemeinnützige Arbeit 40 Stunden nicht übersteigen.
+Die anzuordnende Ersatzfreiheitsstrafe darf zehn Tage nicht übersteigen.58
 
 Überweisung
 
@@ -956,7 +955,7 @@ in der Schweiz verfügen und
 c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 2 Sie entscheidet auf Bericht und Antrag einer Prüfungskommission. Die für das Justizwesen zuständige Direktion ernennt die Mitglieder der Prüfungskommission.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 21
 
@@ -1041,7 +1040,7 @@ Zuständigkeit sowie in Gerichtsstandskonflikten vor dem Bundesstrafgericht.
 2 Sie kann die Aufgaben gemäss Abs. 1 lit. a einer Leitenden Staatsanwältin oder einem Leitenden Staatsanwalt übertragen. Die Aufgaben gemäss Abs. 1 lit. b kann sie im Einzelfall einer Staatsanwältin
 oder einem Staatsanwalt übertragen.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 23
 
@@ -1135,7 +1134,7 @@ Aufsicht der Oberstaatsanwaltschaft.
 3 Die Jugendanwältinnen und -anwälte stehen unter der Aufsicht
 der Oberjugendanwaltschaft.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 25
 
@@ -1237,7 +1236,7 @@ Ausstandsscheidet46
 begehren
 a. das Gericht, dem die betroffene Person angehört, wenn eine Gerichtsschreiberin oder ein Gerichtsschreiber betroffen ist,
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 27
 
@@ -1333,7 +1332,7 @@ liche Sorge über minderjährige Personen unentgeltlich der Gemeinde, Meldepflic
 in der diese Personen als niedergelassen gemeldet sind. Die Meldung
 umfasst Namen und Adressen der sorgeberechtigten Personen.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 29
 
@@ -1436,7 +1435,7 @@ Erklärungen
 ammann amtlich zugestellt.
 a. Zulässigkeit
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 31
 
@@ -1536,7 +1535,7 @@ ten Amtsstelle wesentliche Aufschlüsse geben können.
 und Umfang
 des Zugriffs
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 33
 
@@ -1619,7 +1618,7 @@ a. Assistenzstaatsanwältinnen und -anwälten,
 b. stellvertretenden Jugendanwältinnen und -anwälten,
 c. sachverständigen Personen.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 35
 
@@ -1720,7 +1719,7 @@ und -anwälte, die gemäss Art. 231 Abs. 2 StPO die Fortsetzung der
 Sicherheitshaft beantragen, sind zur Berufungsanmeldung gemäss
 Art. 399 Abs. 1 StPO berechtigt.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 37
 
@@ -1800,7 +1799,7 @@ dem Kantonsrat zur Genehmigung vor.
 2 Der Regierungsrat erlässt für die Oberstaatsanwaltschaft, die
 Staatsanwaltschaften, die Oberjugendanwaltschaft, die Jugendanwaltschaften und die Statthalterämter Gebührenverordnungen.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 39
 
@@ -1899,7 +1898,7 @@ keit bis zum 30. Juni 2012 aus.
 31. Dezember 2012 im Amt, um die zur Auflösung des Gerichts noch
 notwendigen administrativen Arbeiten zu erledigen. Sie werden dafür
 nach Aufwand entschädigt.
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 41
 
@@ -1994,7 +1993,7 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 655). In Kraft seit 1. März 2013.
 10
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 43
 
@@ -2026,5 +2025,7 @@ Kraft seit 1. Januar 2017.
 Kraft seit 1. Januar 2017.
 56 Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 57 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+58 Fassung gemäss G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft
+seit 1. März 2018.
 
 44
