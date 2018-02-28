@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2520/show_as_json"
+version: "2018-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.01.2018)
+Vom 10.04.2013 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -122,7 +122,7 @@ beschliesst:
 - b) Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^15],
 - c) Beschwerden gegen Verfügungen der Grundbuchämter,
 - d) Beschwerden gegen Verfügungen des Strassenverkehrsamts,
-- e) Beschwerden gegen Verfügungen des Gemeinderats betreffend die Verlängerung der Öffnungszeiten eines Gastgewerbebetriebs für einen bestimmten Anlass,
+- e) \* …
 - f) Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 GPR,
 - g) Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts für Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss § 102 Abs. 2 der Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung, SMV) vom 9. Juli 2003[^16],
 - h) Beschwerden gegen Verfügungen des Amts für Wirtschaft und Arbeit (AWA) im Bereich Industrie- und Gewerbeaufsicht, die nicht gestützt auf die Unfallversicherungsgesetzgebung ergangen sind.
@@ -145,7 +145,8 @@ beschliesst:
 - d) Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^18],
 - e) Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
 - f) \* Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
-- g) \* Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete.
+- g) \* Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete,
+- h) \* Beschwerden gegen Entscheide letztinstanzlicher kommunaler Behörden, der Wirteprüfungskommission und des Amts für Verbraucherschutz (AVS) im Vollzugsbereich der kantonalen Gesetzgebung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken.
 
 ###### § 13 Zuständigkeit des Departements Bau, Verkehr und Umwelt
 
@@ -236,6 +237,9 @@ Grünenfelder
 | 27.09.2017 | 01.01.2018 | § 2 Abs. 1, lit. g) | aufgehoben | 2017/9-15 |
 | 27.09.2017 | 01.01.2018 | § 11 Abs. 1, lit. b) | aufgehoben | 2017/9-15 |
 | 27.09.2017 | 01.01.2018 | § 12 Abs. 1, lit. c) | aufgehoben | 2017/9-15 |
+| 17.01.2018 | 01.03.2018 | § 10 Abs. 1, lit. e) | aufgehoben | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 12 Abs. 1, lit. g) | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 12 Abs. 1, lit. h) | eingefügt | 2018/1-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -246,6 +250,7 @@ Grünenfelder
 | § 1 Abs. 1, lit. o) | 29.04.2015 | 01.07.2015 | geändert | 2015/3-12 |
 | § 2 Abs. 1, lit. g) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 2 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
+| § 10 Abs. 1, lit. e) | 17.01.2018 | 01.03.2018 | aufgehoben | 2018/1-11 |
 | § 11 Abs. 1 | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
 | § 11 Abs. 1, lit. a) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 11 Abs. 1, lit. b) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
@@ -256,6 +261,8 @@ Grünenfelder
 | § 12 Abs. 1, lit. c) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
 | § 12 Abs. 1, lit. f) | 17.05.2017 | 01.07.2017 | geändert | 2017/5-29 |
 | § 12 Abs. 1, lit. g) | 17.05.2017 | 01.07.2017 | eingefügt | 2017/5-29 |
+| § 12 Abs. 1, lit. g) | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 12 Abs. 1, lit. h) | 17.01.2018 | 01.03.2018 | eingefügt | 2018/1-11 |
 | § 16a | 15.03.2017 | 01.05.2017 | eingefügt | 2017/4-09 |
 
 [^1]: SAR 153.100
