@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/659"
 title: "Ordinanza del 18 settembre 2015 sulla cooperazione internazionale in materia di educazione, formazione professionale, gioventù e mobilità (OCIFM)"
 short: "OCIFM"
 lang: "it"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/659/20151101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-659-20151101-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/659/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-659-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla cooperazione internazionale in materia di educazione,
 formazione professionale, gioventù e mobilità
 (OCIFM)
-del 18 settembre 2015 (Stato 1° novembre 2015)
+del 18 settembre 2015 (Stato 1° marzo 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2a e 3 capoverso 2 della legge federale dell’8 ottobre 19991 sulla
@@ -35,6 +35,7 @@ in materia di educazione, formazione professionale e gioventù:
 3. il conferimento di un mandato a un’agenzia nazionale,
 4. la competenza di concludere trattati internazionali di portata limitata;
 
+abis.2 i contributi per progetti pilota internazionali;
 b.
 
 la concessione di borse di studio per la formazione presso istituti universitari
@@ -53,6 +54,9 @@ studenti e degli altri residenti della Casa svizzera nella CIUP.
 RU 2015 3923
 1
 RS 414.51
+2
+Introdotta dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 al 31 dic. 2020
+(RU 2018 569).
 
 1
 
@@ -156,7 +160,7 @@ Calcolo
 
 1 Per il calcolo dei contributi si applicano per analogia le direttive attuative in vigore
 
-conformemente al Regolamento (UE) n. 1288/20132, nella misura in cui esse sono
+conformemente al Regolamento (UE) n. 1288/20133, nella misura in cui esse sono
 applicabili.
 2 I contributi non possono superare l’importo corrisposto ai partecipanti secondo le
 
@@ -168,7 +172,7 @@ Procedura
 1 Le domande devono essere inoltrate alla SEFRI.
 2 La SEFRI può stabilire annualmente i termini di inoltro delle domande. Li pubblica
 
-sul suo sito Internet3.
+sul suo sito Internet4.
 3 I contributi sono assegnati mediante decisione formale. Possono essere assegnati in
 
 base a convenzioni sulle prestazioni se le direttive attuative di cui all’articolo 6
@@ -198,9 +202,9 @@ promuovere la partecipazione della Svizzera ai programmi di educazione,
 formazione professionale e gioventù dell’UE, la SEFRI può adottare le seguenti
 misure di accompagnamento:
 
-2
-
 3
+
+4
 
 Regolamento (UE) n. 1288/2013 del Parlamento europeo e del Consiglio,
 dell’11 dicembre 2013, che istituisce «Erasmus+», il programma dell’Unione europea per
@@ -280,18 +284,17 @@ una partecipazione della Svizzera ai programmi dell’UE in materia di educazion
 formazione professionale e gioventù.
 2 Il contributo massimo per visita preparatoria è di 1500 franchi a persona. È limitato
 alle spese di viaggio e di soggiorno.
+3 I contributi sono assegnati su domanda e mediante decisione formale.
+4 Vengono assegnati separatamente dai contributi di cui all’articolo 3.
 
 4
 
 Cooperazione internazionale in materia di educazione,
 formazione professionale, gioventù e mobilità. O
 
-414.513
-
-3 I contributi sono assegnati su domanda e mediante decisione formale.
-4 Vengono assegnati separatamente dai contributi di cui all’articolo 3.
-
 Art. 12
+
+414.513
 
 Contributi per l’adesione a organi d’esecuzione e di contatto nonché
 a reti e iniziative
@@ -349,21 +352,16 @@ a.
 
 per l’assegnazione dei contributi secondo il presente capitolo, eccetto quelli
 di cui all’articolo 8 capoverso 1 lettera d:
-
+1. assistere le istituzioni od organizzazioni interessate nel presentare una
+domanda,
+2. preparare i documenti inoltrati in vista della decisione della SEFRI,
+3. esecuzione del progetto dopo la decisione della SEFRI;
 5
 
 414.513
-1.
-2.
-3.
 b.
 
 Scuola universitaria
-
-assistere le istituzioni od organizzazioni interessate nel presentare una
-domanda,
-preparare i documenti inoltrati in vista della decisione della SEFRI,
-esecuzione del progetto dopo la decisione della SEFRI;
 
 adottare le misure di cui all’articolo 8 capoverso 1 lettera a.
 
@@ -394,7 +392,7 @@ lisce le indennità per il loro adempimento.
 3 Nel caso in cui la Svizzera non aderisca ai programmi dell’UE, nella convenzione
 
 sulle prestazioni la SEFRI può prevedere deroghe alle direttive attuative in vigore
-conformemente al Regolamento (UE) n. 1288/20134.
+conformemente al Regolamento (UE) n. 1288/20135.
 4 La SEFRI vigila affinché l’agenzia nazionale adempia i compiti che le sono stati
 
 delegati.
@@ -402,12 +400,12 @@ delegati.
 Sezione 4: Competenza di concludere trattati internazionali
 Art. 17
 1 Per la partecipazione della Svizzera ai programmi dell’UE in materia di educazione, formazione professionale e gioventù, nel limite dei crediti stanziati, il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) è autorizzato a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7a
-capoverso 2 della legge del 21 marzo 19975 sull’organizzazione del Governo e
+capoverso 2 della legge del 21 marzo 19976 sull’organizzazione del Governo e
 dell’Amministrazione.
 2 Il DEFR può delegare tale competenza alla SEFRI.
 
-4
 5
+6
 
 6
 
@@ -418,6 +416,140 @@ Cooperazione internazionale in materia di educazione,
 formazione professionale, gioventù e mobilità. O
 
 414.513
+
+Capitolo 2a:7 Contributi per progetti pilota internazionali
+Art. 17a
+
+Principi
+
+1 La SEFRI può assegnare contributi per progetti pilota internazionali con i quali
+
+possono essere raccolte informazioni per elaborare le basi necessarie all’ulteriore
+sviluppo strategico delle modalità di promozione della Confederazione nell’ambito
+della mobilità internazionale nel settore dell’educazione. I contributi sono assegnati
+soltanto se i progetti pilota esulano dai confini dei programmi dell’UE in materia di
+educazione, formazione professionale e gioventù secondo il capitolo 2.
+2 Sono considerati progetti pilota internazionali quelli che:
+
+a.
+
+servono a sperimentare modelli di promozione nei settori della mobilità e
+della cooperazione internazionali in materia di educazione; e
+
+b.
+
+ai quali partecipano partner da Paesi che non sono associati ai programmi
+dell’UE in materia di educazione, formazione professionale e gioventù.
+
+Art. 17b
+
+Condizioni per l’assegnazione di contributi
+
+I contributi per progetti pilota internazionali sono assegnati soltanto se:
+a.
+
+il progetto è importante per la Svizzera sotto il profilo della politica
+dell’educazione e apporta un valore aggiunto rispetto alle misure esistenti;
+
+b.
+
+il progetto non è sostenuto con aiuti finanziari dell’UE né con fondi pubblici
+secondo il capitolo 2;
+
+c.
+
+il responsabile di progetto fornisce una propria prestazione;
+
+d.
+
+il progetto è co-gestito e coordinato da un’istituzione od organizzazione di
+diritto pubblico o privato con sede in Svizzera in grado di garantire che i
+contributi siano impiegati in maniera efficiente e con un onere amministrativo contenuto;
+
+e.
+
+il progetto si svolge sulla base di convenzioni concluse tra le istituzioni od
+organizzazioni partecipanti.
+
+Art. 17c
+
+Priorità
+
+I progetti pilota internazionali da sostenere sono selezionati sulla base dei seguenti
+criteri in ordine di importanza:
+
+7
+
+a.
+
+il progetto fornisce un contributo all’ulteriore sviluppo del sistema educativo
+svizzero;
+
+b.
+
+il progetto crea sinergie per la promozione di scambi e mobilità a livello nazionale;
+
+Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 al 31 dic. 2020
+(RU 2018 569).
+
+7
+
+414.513
+
+Scuola universitaria
+
+c.
+
+il progetto tiene conto delle esigenze specifiche di un determinato settore
+dell’educazione;
+
+d.
+
+il progetto è gestito da partner svizzeri provenienti da diverse regioni linguistiche.
+
+Art. 17d
+
+Calcolo e durata dei contributi
+
+1 Un contributo copre al massimo il 60 per cento dei costi di un progetto pilota
+
+internazionale.
+2 I contributi sono calcolati in modo che nessun progetto pilota internazionale riceva
+
+più del 50 per cento dei mezzi finanziari a disposizione ogni anno.
+3 La durata massima di un contributo è 24 mesi.
+
+Art. 17e
+
+Domande
+
+1 Le domande devono essere inoltrate alla SEFRI.
+2 La SEFRI può delegare all’agenzia nazionale di cui all’articolo 14 i seguenti
+
+compiti:
+a.
+
+assistenza nella presentazione della domanda;
+
+b.
+
+preparazione dei documenti inoltrati in vista della decisione della SEFRI;
+
+c.
+
+esecuzione del progetto dopo la decisione della SEFRI.
+
+Art. 17f
+
+Rapporto e valutazione
+
+1 I responsabili di progetto presentano periodicamente rapporto alla SEFRI sui pro-
+
+getti sostenuti. Nei rapporti rendono conto del raggiungimento degli obiettivi, delle
+misure attuate e dei mezzi finanziari impiegati.
+2 La SEFRI valuta regolarmente i progetti basandosi sui rapporti dei responsabili di
+
+progetto. Verifica in particolare il valore aggiunto che le misure e gli approcci sperimentati generano per i partecipanti e i partner svizzeri.
 
 Capitolo 3:
 Borse di studio per la formazione presso istituti universitari europei
@@ -433,7 +565,15 @@ presso il Collegio d’Europa di Bruges e di Natolin e l’Istituto universitari
 
 indicazioni dell’istituto universitario interessato. Il numero delle borse di studio
 concesse è stabilito sulla base del quadro finanziario di riferimento.
+
+8
+
+Cooperazione internazionale in materia di educazione,
+formazione professionale, gioventù e mobilità. O
+
 Art. 19
+
+414.513
 
 Procedura
 
@@ -476,12 +616,7 @@ c.
 è gestito da un’istituzione od organizzazione in grado di garantire che i contributi siano impiegati in maniera efficiente e con un onere amministrativo
 contenuto;
 
-7
-
-414.513
 d.
-
-Scuola universitaria
 
 non è già sostenuto con altri contributi della Confederazione.
 
@@ -503,6 +638,13 @@ Calcolo dei contributi
 2 I contributi vengono calcolati in modo che nessuno di essi assorba singolarmente
 
 più del 25 per cento dei mezzi finanziari a disposizione ogni anno.
+
+9
+
+414.513
+
+Scuola universitaria
+
 3 I contributi sono assegnati per quattro anni al massimo. Alla fine del periodo
 
 previsto nella convenzione o nella decisione può essere presentata una nuova domanda.
@@ -548,13 +690,6 @@ I contributi sono assegnati mediante decisione formale. Possono essere assegnati
 base a convenzioni sulle prestazioni se il periodo di contribuzione è superiore a un
 anno e se ogni anno devono essere fornite prestazioni ricorrenti.
 
-8
-
-Cooperazione internazionale in materia di educazione,
-formazione professionale, gioventù e mobilità. O
-
-414.513
-
 Capitolo 5: Casa svizzera nella CIUP
 Sezione 1: Principio, scopo e contributo
 Art. 25
@@ -577,9 +712,16 @@ Contributo
 
 a.
 
+10
+
 la manutenzione dell’edificio e i provvedimenti edilizi;
 
+Cooperazione internazionale in materia di educazione,
+formazione professionale, gioventù e mobilità. O
+
 b.
+
+414.513
 
 la gestione della Casa svizzera nella CIUP, compreso lo stipendio del direttore;
 
@@ -630,18 +772,12 @@ un rappresentante designato dalle organizzazioni studentesche svizzere.
 3 Un rappresentante della Conferenza svizzera dei rettori delle scuole universitarie
 
 presiede la Commissione.
-9
-
-414.513
-
-Scuola universitaria
-
 4 La segreteria generale della Conferenza svizzera dei rettori delle scuole universita-
 
 rie gestisce la segreteria della Commissione.
 5 La
 
-Commissione non è una commissione extraparlamentare ai sensi dell’articolo 57a capoverso 1 della legge del 21 marzo 19976 sull’organizzazione del Governo e dell’Amministrazione.
+Commissione non è una commissione extraparlamentare ai sensi dell’articolo 57a capoverso 1 della legge del 21 marzo 19978 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 28
 
 Procedura di ammissione e durata
@@ -655,6 +791,17 @@ domanda alla segreteria della Commissione di selezione presso la Conferenza sviz
 
 selezione.
 3 Il soggiorno è limitato a un anno.
+
+8
+
+RS 172.010
+
+11
+
+414.513
+
+Scuola universitaria
+
 4 La SEFRI può prolungare il soggiorno di un anno, su proposta della Commissione
 
 di selezione e, in casi eccezionali, di un altro anno.
@@ -664,7 +811,7 @@ Art. 29
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 5 dicembre 20037 sui contributi per le partecipazioni svizzere ai
+L’ordinanza del 5 dicembre 20039 sui contributi per le partecipazioni svizzere ai
 programmi dell’Unione europea in materia di educazione, formazione professionale,
 gioventù e per la Casa svizzera a Parigi è abrogata.
 
@@ -674,10 +821,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2015.
 
-6
-7
+9
 
-10
+12
 
-RS 172.010
 [RU 2004 447, 2008 311]
