@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.322.1"
 title: "Verordnung über die Organisation und Steuerung der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/132353/fr"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/132356/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23577"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur l'organisation et le pilotage de l'administration décentralisée de la
 Direction de la justice, des affaires communales et des affaires
 ecclésiastiques (OOPAD)
-du 09.09.2009 (état au 01.01.2018)
+du 09.09.2009 (état au 01.03.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14, alinéa 1 et 17, alinéa 6 de la loi du 1er février 2012 sur la
@@ -492,25 +492,16 @@ comptes ainsi que du calcul des coûts, des prestations et des rentrées financi
 Art. 22
 Informatique
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques fixe les principes de sa stratégie en matière informatique. Ces derniers
-doivent être concrétisés dans les conventions de prestations.
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques fixe les principes de sa stratégie TIC. Ces derniers doivent être concrétisés dans les conventions de prestations. *
 2
 
-L’OGS met à disposition, exploite et entretient les plates-formes et les ressources informatiques requises. Il est notamment responsable de la mise à jour
-et de la mise en œuvre des programmes nécessaires, des normes de sécurité,
-de l’entretien, de l’installation du matériel et des réseaux requis, ainsi que de la
-mise en œuvre des autres consignes relevant de ce domaine. *
+L’OGS est l'office spécialisé responsable des applications spécialisées et des
+applications de groupe de la Direction de la justice, des affaires communales et
+des affaires ecclésiastiques. *
 3
 
-Il assure la partie informatique de l’exploitation des applications spécialisées.
-Il effectue les tâches informatiques devant être centralisées et veille à leur mise
-en oeuvre au niveau des directoires et de leur comité. Il assure en outre la
-communication, le conseil et le pilotage dans le domaine de l’informatique. *
-
-11
-
-152.322.1
-
+Il effectue les tâches TIC devant être centralisées et veille à leur mise en
+œuvre, en collaboration avec les directoires. Il assure en outre la communication, le conseil et le pilotage dans ce domaine. *
 Art. 23 *
 Infrastructure et logistique
 1
@@ -518,8 +509,11 @@ L’OGS représente et coordonne les intérêts et les besoins des directoires e
 de leur comité auprès de la Direction des travaux publics, des transports et de
 l’énergie. Dans le cadre de son activité de controlling, il veille au respect des
 consignes du Conseil-exécutif en matière de locaux et de postes de travail.
+
+11
 Art. 24 *
 
+152.322.1
 …
 
 Art. 25
@@ -776,6 +770,9 @@ Décision
 08.11.2017
 08.11.2017
 08.11.2017
+24.01.2018
+24.01.2018
+24.01.2018
 
 152.322.1
 Entrée en vigueur
@@ -793,6 +790,9 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2018
+01.03.2018
+01.03.2018
 
 Elément
 
@@ -814,6 +814,9 @@ Art. 18b
 Art. 19 al. 1
 Art. 20 al. 3
 Art. 24
+Art. 22 al. 1
+Art. 22 al. 2
+Art. 22 al. 3
 
 modifié
 modifié
@@ -829,6 +832,9 @@ introduit
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
 
 17-054
 17-054
@@ -844,6 +850,9 @@ abrogé
 17-054
 17-054
 17-054
+18-012
+18-012
+18-012
 
 152.322.1
 
@@ -1086,7 +1095,10 @@ Art. 20 al. 3
 Art. 20 al. 3
 Art. 20 al. 4
 Art. 21 al. 1
+Art. 22 al. 1
 Art. 22 al. 2
+Art. 22 al. 2
+Art. 22 al. 3
 Art. 22 al. 3
 Art. 23
 Art. 24
@@ -1101,8 +1113,11 @@ Art. 24 al. 1
 08.11.2017
 29.08.2012
 29.08.2012
+24.01.2018
 29.08.2012
+24.01.2018
 29.08.2012
+24.01.2018
 29.08.2012
 08.11.2017
 29.08.2012
@@ -1117,8 +1132,11 @@ Entrée en vigueur
 01.01.2018
 01.01.2013
 01.01.2013
+01.03.2018
 01.01.2013
+01.03.2018
 01.01.2013
+01.03.2018
 01.01.2013
 01.01.2018
 01.01.2013
@@ -1129,6 +1147,9 @@ Référence ROB
 
 introduit
 introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1151,8 +1172,11 @@ modifié
 17-054
 12-64
 12-64
+18-012
 12-64
+18-012
 12-64
+18-012
 12-64
 17-054
 12-64
