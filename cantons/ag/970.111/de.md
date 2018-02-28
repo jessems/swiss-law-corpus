@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.111"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/2339/show_as_json"
+version: "2018-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/2577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/100"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getr
 
 (Gastgewerbeverordnung, GGV)
 
-Vom 25.03.1998 (Stand 01.01.2017)
+Vom 25.03.1998 (Stand 01.03.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf §§ 2 Abs. 2, 9 Abs. 2, 10 Abs. 2, 11 Abs. 3 und 12 Abs. 1 des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^1],
+gestützt auf §§ 2 Abs. 2, 9 Abs. 2, 10 Abs. 2, 11 Abs. 3, 11a Abs. 3 und 12 Abs. 1 des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^1], \*
 
 beschliesst:
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat prüft den eingereichten aargauischen Fähigkeitsausweis auf die Gültigkeit.
 
-<sup>2</sup> Er übermittelt nichtaargauische Fähigkeitsausweise dem Departement Gesundheit und Soziales (DGS) zur Durchführung des Anerkennungsverfahrens. \*
+<sup>2</sup> Er übermittelt nichtaargauische Fähigkeitsausweise dem Amt für Verbraucherschutz (AVS) zur Durchführung des Anerkennungsverfahrens. \*
 
 ## 1.4. Aargauischer Fähigkeitsausweis
 
@@ -89,7 +89,7 @@ beschliesst:
 
 ###### § 9 Wirteprüfungskommission
 
-<sup>1</sup> Das DGS wählt eine kantonale Wirteprüfungskommission, die sich aus einer Präsidentin oder einem Präsidenten sowie den erforderlichen Fachpersonen zusammensetzt. \*
+<sup>1</sup> Das AVS wählt eine kantonale Wirteprüfungskommission, die sich aus einer Präsidentin oder einem Präsidenten sowie den erforderlichen Fachpersonen zusammensetzt. \*
 
 <sup>2</sup> Die Wirteprüfungskommission bestimmt die Termine sowie den Ablauf der Prüfungen.
 
@@ -97,7 +97,7 @@ beschliesst:
 
 <sup>1</sup> Zur Wirtefachprüfung wird zugelassen, wer eine praktische Tätigkeit von mindestens sechs Monaten nachweist, bei der die erforderlichen praktischen Kenntnisse über die Hygiene erworben werden konnten.
 
-<sup>2</sup> Über die Zulassung zur Wirtefachprüfung entscheidet das DGS. \*
+<sup>2</sup> Über die Zulassung zur Wirtefachprüfung entscheidet das AVS. \*
 
 <sup>3</sup> Nach dem Zulassungsentscheid ist die Prüfungsgebühr zu entrichten.
 
@@ -150,7 +150,7 @@ beschliesst:
 
 ###### § 18 Zuständigkeit und Verfahren
 
-<sup>1</sup> Das DGS ist zuständig für die Anerkennung von Fähigkeitsausweisen. \*
+<sup>1</sup> Das AVS ist zuständig für die Anerkennung von Fähigkeitsausweisen. \*
 
 <sup>2</sup> Der Entscheid wird der ausweistragenden Person schriftlich eröffnet.
 
@@ -182,7 +182,7 @@ beschliesst:
 
 <sup>1</sup> Die Bewilligung für den Kleinhandel mit Spirituosen lautet auf die für die Betriebsführung verantwortliche natürliche Person.
 
-<sup>2</sup> Die Bewilligung wird durch das DGS erteilt. \*
+<sup>2</sup> Die Bewilligung wird durch das AVS erteilt, wenn nicht nach Gesetz die Gemeinde dafür zuständig ist. \*
 
 # 4. Abgaben
 
@@ -194,13 +194,13 @@ beschliesst:
 - b) Für die Bearbeitung der Meldung von Änderungen in der Betriebsführung
 - c) Für die Abnahme der Wirtefachprüfung pro Prüfungsfach der Haupt-, Nach- und Ergänzungsprüfung
 - d) \* Für die Prüfung von Gesuchen für den Kleinhandel mit Spirituosen nach Aufwand
-- e) Für die Prüfung von Gesuchen auf Verlängerung der Öffnungszeit für einen bestimmten Anlass
+- e) \* Für die Prüfung von Gesuchen auf Verlängerung der Öffnungszeit, wenn diese nicht Bestandteil eines Baubewilligungsverfahrens sind
 
 ###### § 24 Alkoholabgabe
 
-<sup>1</sup> Die Inhaberinnen und Inhaber einer Bewilligung für den Kleinhandel mit Spirituosen sind verpflichtet, die zur Festlegung der Alkoholabgabe erforderlichen Umsatzzahlen dem DGS mitzuteilen. \*
+<sup>1</sup> Die Inhaberinnen und Inhaber einer Bewilligung für den Kleinhandel mit Spirituosen sind verpflichtet, die zur Festlegung der Alkoholabgabe erforderlichen Umsatzzahlen dem AVS mitzuteilen. \*
 
-<sup>2</sup> Die Festsetzung der jährlich zu entrichtenden Alkoholabgabe erfolgt alle vier Jahre durch Verfügung des DGS auf Grund des Umsatzes im vorletzten Jahr der vergangenen Veranlagungsperiode. \*
+<sup>2</sup> Die Festsetzung der jährlich zu entrichtenden Alkoholabgabe erfolgt alle vier Jahre durch Verfügung des AVS auf Grund des Umsatzes im vorletzten Jahr der vergangenen Veranlagungsperiode. \*
 
 <sup>3</sup> Bei Aufnahme der Wirte- oder Verkaufstätigkeit während einer Veranlagungsperiode wird die Alkoholabgabe bis zur nächsten ordentlichen Veranlagung nach Ermessen festgesetzt.
 
@@ -284,27 +284,45 @@ Pfirter
 | 02.11.2016 | 01.01.2017 | § 24 Abs. 1 | geändert | 2016/7-39 |
 | 02.11.2016 | 01.01.2017 | § 24 Abs. 2 | geändert | 2016/7-39 |
 | 02.11.2016 | 01.01.2017 | § 28 | aufgehoben | 2016/7-39 |
+| 17.01.2018 | 01.03.2018 | Ingress | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 7 Abs. 2 | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 9 Abs. 1 | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 10 Abs. 2 | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 18 Abs. 1 | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 22 Abs. 2 | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 23 Abs. 1, lit. e) | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 24 Abs. 1 | geändert | 2018/1-11 |
+| 17.01.2018 | 01.03.2018 | § 24 Abs. 2 | geändert | 2018/1-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.03.1998 | 01.05.1998 | Erstfassung | 1998 S. 111 |
+| Ingress | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 7 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 7 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
+| § 7 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 9 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 9 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
+| § 9 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 10 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 10 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
+| § 10 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 18 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 18 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
+| § 18 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 22 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 22 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
+| § 22 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 23 Abs. 1, lit. d) | 01.07.2015 | 01.09.2015 | geändert | 2015/4-03 |
+| § 23 Abs. 1, lit. e) | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 24 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 24 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
+| § 24 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 24 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 24 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
+| § 24 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 24a | 01.07.2015 | 01.09.2015 | eingefügt | 2015/4-03 |
 | § 28 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 462 |
 | § 28 | 02.11.2016 | 01.01.2017 | aufgehoben | 2016/7-39 |
