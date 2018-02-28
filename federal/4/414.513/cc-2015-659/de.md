@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/659"
 title: "Verordnung vom 18. September 2015 über die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung, der Jugend und der Mobilitätsförderung (VIZBM)"
 short: "VIZBM"
 lang: "de"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/659/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-659-20151101-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/659/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-659-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 im Bereich der Bildung, der Berufsbildung, der Jugend
 und der Mobilitätsförderung
 (VIZBM)
-vom 18. September 2015 (Stand am 1. November 2015)
+vom 18. September 2015 (Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2a und 3 Absatz 2 des Bundesgesetzes vom
@@ -29,13 +29,13 @@ Art. 1
 Diese Verordnung regelt:
 a.
 
-für die Beteiligung der Schweiz an den Bildungs-, Berufsbildungs- und
-Jugendprogrammen der Europäischen Union (EU):
+für die Beteiligung der Schweiz an den Bildungs-, Berufsbildungs- und Jugendprogrammen der Europäischen Union (EU):
 1. die Ausrichtung von Beiträgen,
 2. die Begleitmassnahmen,
 3. die Beauftragung einer nationalen Agentur,
 4. die Kompetenz zum Abschluss völkerrechtlicher Verträge von beschränkter Tragweite;
 
+abis.2 Beiträge für internationale Pilotprojekte;
 b.
 
 die Gewährung von Stipendien für die Ausbildung an europäischen Hochschulinstitutionen;
@@ -52,6 +52,9 @@ CIUP.
 AS 2015 3923
 1
 SR 414.51
+2
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft vom 1. März 2018 bis zum
+31. Dez. 2020 (AS 2018 569).
 
 1
 
@@ -115,9 +118,6 @@ Art. 4
 Beitragsvoraussetzungen für Mobilitätsprojekte
 
 Beiträge zur Unterstützung von Mobilitätsprojekten können ausgerichtet werden für:
-
-2
-
 a.
 
 Kosten für die organisatorische Unterstützung der Mobilität;
@@ -130,17 +130,20 @@ c.
 
 zusätzliche Kosten, die für die sprachliche Unterstützung von Einzelpersonen oder für die Unterstützung von Einzelpersonen mit geringeren Möglichkeiten oder mit Behinderungen anfallen.
 
-Internationale Zusammenarbeit im Bereich der Bildung,
-der Berufsbildung, der Jugend und der Mobilitätsförderung. V
-
 Art. 5
-
-414.513
 
 Beitragsvoraussetzungen für Kooperationsprojekte
 
 Beiträge zur Unterstützung von Kooperationsprojekten können ausgerichtet werden
 für:
+
+2
+
+Internationale Zusammenarbeit im Bereich der Bildung,
+der Berufsbildung, der Jugend und der Mobilitätsförderung. V
+
+414.513
+
 a.
 
 Kosten für Projektmanagement und –durchführung sowie für inhaltliche
@@ -158,7 +161,7 @@ Bemessung
 1 Für
 
 die Bemessung der Beiträge werden die gemäss der Verordnung (EU)
-Nr. 1288/20132 geltenden Umsetzungsrichtlinien, soweit diese anwendbar sind,
+Nr. 1288/20133 geltenden Umsetzungsrichtlinien, soweit diese anwendbar sind,
 sinngemäss angewendet.
 2 Die Beiträge entsprechen höchstens dem Beitrag, der nach den maximalen Ansät-
 
@@ -170,7 +173,7 @@ Verfahren
 1 Die Gesuche sind beim SBFI einzureichen.
 2 Das SBFI kann jährlich Fristen für die Einreichung der Gesuche vorsehen. Es
 
-veröffentlicht diese auf seiner Website.3
+veröffentlicht diese auf seiner Website.4
 3 Die Beiträge werden durch Verfügung gewährt. Sie können auf der Grundlage von
 
 Leistungsvereinbarungen gewährt werden, wenn dies die Umsetzungsrichtlinien
@@ -181,11 +184,6 @@ ein neues Gesuch gestellt werden.
 5 Übersteigen die eingereichten oder zu erwartenden Gesuche die verfügbaren Mit-
 
 tel, so erstellt das SBFI eine Prioritätenordnung. Diese kann Folgendes vorsehen:
-
-2
-
-3
-
 a.
 
 den Verzicht auf die Finanzierung von einzelnen Programmaktivitäten;
@@ -193,19 +191,6 @@ den Verzicht auf die Finanzierung von einzelnen Programmaktivitäten;
 b.
 
 die prioritäre Unterstützung von Gesuchen nichtkommerzieller öffentlichrechtlicher oder privatrechtlicher Organisationen.
-
-Verordnung (EU) Nr. 1288/2013 des Europäischen Parlaments und des Rates vom
-11. Dezember 2013 zur Einrichtung von «Erasmus+», dem Programm der Union für
-allgemeine und berufliche Bildung, Jugend und Sport, und zur Aufhebung der Beschlüsse
-Nr. 1719/2006/EG, Nr. 1720/2006/EG und Nr. 1298/2008/EG, Fassung gemäss
-ABl. L 347 vom 20.12.2013, S. 50.
-www.sbfi.admin.ch
-
-3
-
-414.513
-
-Hochschule
 
 2. Abschnitt: Begleitmassnahmen
 Art. 8
@@ -215,6 +200,23 @@ Arten von Begleitmassnahmen und Grundsatz
 1 Das SBFI kann für die Beteiligung der Schweiz an den Bildungs-, Berufsbildungs-
 
 und Jugendprogrammen der EU folgende Begleitmassnahmen treffen:
+3
+
+4
+
+Verordnung (EU) Nr. 1288/2013 des Europäischen Parlaments und des Rates vom
+11. Dez. 2013 zur Einrichtung von «Erasmus+», dem Programm der Union für allgemeine
+und berufliche Bildung, Jugend und Sport, und zur Aufhebung der Beschlüsse Nr.
+1719/2006/EG, Nr. 1720/2006/EG und Nr. 1298/2008/EG, Fassung gemäss ABl. L 347
+vom 20.12.2013, S. 50.
+www.sbfi.admin.ch
+
+3
+
+414.513
+
+Hochschule
+
 a.
 
 Es kann die Information, Beratung, Dissemination und Valorisierung der
@@ -257,8 +259,7 @@ Vertretung von Schweizer Anliegen
 vertreten:
 a.
 
-in Gremien und Institutionen der EU und von deren Mitgliedstaaten im
-Bereich der Bildung;
+in Gremien und Institutionen der EU und von deren Mitgliedstaaten im Bereich der Bildung;
 
 b.
 
@@ -278,20 +279,20 @@ Beiträge für vorbereitende Besuche
 Sitz in der Schweiz in den Programmländern Beiträge gewähren, sofern dabei eine
 Beteiligung der Schweiz an den Bildungs-, Berufsbildungs- und Jugendprogrammen
 der EU lanciert werden soll.
-4
-
-Internationale Zusammenarbeit im Bereich der Bildung,
-der Berufsbildung, der Jugend und der Mobilitätsförderung. V
-
-414.513
-
 2 Der Beitrag für einen vorbereitenden Besuch beträgt höchstens 1500 Franken pro
 
 teilnehmende Person. Er beschränkt sich auf Reise- und Aufenthaltskosten.
 3 Die Beiträge werden auf Gesuch hin durch Verfügung gewährt.
 4 Sie werden getrennt von den Beiträgen gemäss Artikel 3 gewährt.
 
+4
+
+Internationale Zusammenarbeit im Bereich der Bildung,
+der Berufsbildung, der Jugend und der Mobilitätsförderung. V
+
 Art. 12
+
+414.513
 
 Beiträge für die Beteiligung an Durchführungs- und Kontaktstellen,
 Netzwerken und Initiativen
@@ -347,21 +348,21 @@ Bezeichnung und Aufgaben
 oder Organisation mit Sitz in der Schweiz als nationale Agentur bezeichnen oder
 mehrere geeignete Stellen zur nationalen Agentur zusammenfassen und dieser
 Agentur folgende Aufgaben übertragen:
-5
-
-414.513
-
-Hochschule
-
 a.
 
 für die Ausrichtung der Beiträge nach diesem Kapitel, ausgenommen die
 Beiträge nach Artikel 8 Absatz 1 Buchstabe d, die folgenden Aufgaben:
 1. Betreuung der Gesuchseinreichung,
 2. Vorbereitung der eingereichten Gesuchsunterlagen bis zur Entscheidreife zuhanden des SBFI,
-3. Projektabwicklung nach Entscheid des SBFI;
+5
 
+414.513
+3.
 b.
+
+Hochschule
+
+Projektabwicklung nach Entscheid des SBFI;
 
 Durchführung der Massnahmen nach Artikel 8 Absatz 1 Buchstabe a.
 
@@ -393,24 +394,21 @@ bezeichnet und die Abgeltungen für die Wahrnehmung dieser Aufgaben festgelegt.
 3 Im Falle einer Nicht-Assoziierung der Schweiz an die Programme der EU kann das
 
 SBFI in der Leistungsvereinbarung Abweichungen von den gemäss Verordnung
-(EU) Nr. 1288/20134 geltenden Umsetzungsrichtlinien festlegen.
+(EU) Nr. 1288/20135 geltenden Umsetzungsrichtlinien festlegen.
 4 Das SBFI beaufsichtigt die nationale Agentur bei der Wahrnehmung der ihr über-
 
 tragenen Aufgaben.
 
 4. Abschnitt: Kompetenz zum Abschluss völkerrechtlicher Verträge
 Art. 17
-1 Das
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung ist be-
 
-Eidgenössische Departement für Wirtschaft, Bildung und Forschung ist
-befugt, für die Beteiligung der Schweiz an den Bildungs-, Berufsbildungs- und
-Jugendprogrammen der EU im Rahmen der bewilligten Kredite völkerrechtliche
-Verträge von beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19975 abzuschliessen.
-
+fugt, für die Beteiligung der Schweiz an den Bildungs-, Berufsbildungs- und Jugendprogrammen der EU im Rahmen der bewilligten Kredite völkerrechtliche
+Verträge von beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19976 abzuschliessen.
 2 Es kann diese Kompetenz dem SBFI übertragen.
 
-4
 5
+6
 
 6
 
@@ -421,6 +419,138 @@ Internationale Zusammenarbeit im Bereich der Bildung,
 der Berufsbildung, der Jugend und der Mobilitätsförderung. V
 
 414.513
+
+2a. Kapitel:7 Beiträge für internationale Pilotprojekte
+Art. 17a
+
+Grundsätze
+
+1 Das
+
+SBFI kann Beiträge für internationale Pilotprojekte gewähren, mit denen
+Erkenntnisse für die Erarbeitung von Grundlagen zur strategischen Weiterentwicklung der Förderpraxis des Bundes im Bereich der internationalen Mobilität in der
+Bildung gewonnen werden können. Beiträge werden nur gewährt, wenn die Pilotprojekte über den Rahmen der Bildungs-, Berufsbildungs- und Jugendprogramme
+der EU gemäss dem 2. Kapitel hinausgehen.
+
+2 Als internationale Pilotprojekte gelten Projekte:
+
+a.
+
+die der Erprobung von Fördermodellen in den Bereichen internationale Mobilität und Kooperation in der Bildung dienen; und
+
+b.
+
+an denen Partner aus Ländern beteiligt sind, die nicht an die Bildungs-, Berufsbildungs- und Jugendprogramme der EU assoziiert sind.
+
+Art. 17b
+
+Beitragsvoraussetzungen
+
+Beiträge für internationale Pilotprojekte werden nur gewährt, wenn:
+a.
+
+das Projekt für die Schweiz von bildungspolitischer Bedeutung ist und einen
+Mehrwert gegenüber bestehenden Massnahmen aufweist;
+
+b.
+
+für das Projekt keine Finanzhilfen aus EU-Mitteln oder aus öffentlichen Mitteln nach dem 2. Kapitel gewährt werden;
+
+c.
+
+eine Eigenbeteiligung der Projektträger vorliegt;
+
+d.
+
+das Projekt von einer öffentlich-rechtlichen oder privatrechtlichen Institution
+oder Organisation mit Sitz in der Schweiz mitgetragen und koordiniert wird,
+die Gewähr bietet, dass die Beiträge effizient eingesetzt werden und der administrative Aufwand gering gehalten wird;
+
+e.
+
+das Projekt aufgrund von Vereinbarungen zwischen den beteiligten Institutionen oder Organisationen durchgeführt wird.
+
+Art. 17c
+
+Prioritäten
+
+Für die Auswahl der zu unterstützenden internationalen Pilotprojekte kommen die
+folgenden Kriterien mit absteigender Gewichtung zum Tragen:
+
+7
+
+a.
+
+Das Projekt leistet einen Beitrag zur Weiterentwicklung des Schweizer Bildungssystems.
+
+b.
+
+Das Projekt erzeugt Synergien zur Förderung von Austausch und Mobilität
+auf nationaler Ebene.
+
+Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft vom 1. März 2018 bis zum
+31. Dez. 2020 (AS 2018 569).
+
+7
+
+414.513
+
+Hochschule
+
+c.
+
+Das Projekt trägt den spezifischen Bedürfnissen eines bestimmten Bildungsbereichs Rechnung.
+
+d.
+
+Das Projekt wird von Schweizer Partnern aus verschiedenen Sprachregionen
+getragen.
+
+Art. 17d
+
+Bemessung und Befristung der Beiträge
+
+1 Ein Beitrag deckt höchstens 60 Prozent des Aufwands eines internationalen Pilot-
+
+projekts.
+2 Die Beiträge werden so bemessen, dass kein internationales Pilotprojekt mehr als
+
+50 Prozent der jährlich zur Verfügung stehenden Mittel erhält.
+3 Die maximale Laufzeit eines Beitrags beträgt 24 Monate.
+
+Art. 17e
+
+Gesuche
+
+1 Die Gesuche sind beim SBFI einzureichen.
+2 Das SBFI kann der nationalen Agentur nach Artikel 14 folgende Aufgaben über-
+
+tragen:
+a.
+
+Betreuung der Gesuchseinreichung;
+
+b.
+
+Vorbereitung der eingereichten Gesuchsunterlagen bis zur Entscheidreife
+zuhanden des SBFI;
+
+c.
+
+Projektabwicklung nach Entscheid des SBFI.
+
+Art. 17f
+
+Berichterstattung und Evaluation
+
+1 Die Projektträger erstatten dem SBFI regelmässig Bericht über die unterstützten
+
+Projekte. Die Berichte enthalten Angaben zur Zielerreichung, zu den umgesetzten
+Massnahmen und zu den eingesetzten Mitteln.
+2 Das SBFI evaluiert die Projekte laufend aufgrund der Berichte der Projektträger.
+
+Es überprüft insbesondere, welchen Mehrwert für die Schweizer Teilnehmenden und
+Partner die erprobten Ansätze und Massnahmen generieren.
 
 3. Kapitel:
 Stipendien für die Ausbildung an europäischen Hochschulinstitutionen
@@ -436,7 +566,14 @@ Stipendien gewähren.
 
 der jeweiligen Hochschulinstitution. Der finanzielle Rahmen bestimmt die Anzahl
 Stipendien.
+8
+
+Internationale Zusammenarbeit im Bereich der Bildung,
+der Berufsbildung, der Jugend und der Mobilitätsförderung. V
+
 Art. 19
+
+414.513
 
 Verfahren
 
@@ -479,12 +616,6 @@ Es kann zum vorgesehenen Zeitpunkt nicht ausreichend anders finanziert
 werden, und die Beteiligung der Schweiz ohne Finanzhilfen des Bundes ist
 nicht möglich.
 
-7
-
-414.513
-
-Hochschule
-
 c.
 
 Es wird von einer Institution oder Organisation getragen, die Gewähr bietet,
@@ -513,6 +644,12 @@ Bemessung der Beiträge
 2 Die Beiträge werden so bemessen, dass kein Beitrag mehr als 25 Prozent der
 
 jährlich zur Verfügung stehenden Mittel beansprucht.
+9
+
+414.513
+
+Hochschule
+
 3 Die Beiträge werden jeweils für höchstens vier Jahre gewährt. Nach Ablauf einer
 
 Vereinbarungs- oder Verfügungsperiode kann ein neues Gesuch gestellt werden.
@@ -558,13 +695,6 @@ Beitragsgewährung
 Die Beiträge werden durch Verfügung gewährt. Sie können auf der Grundlage von
 Leistungsvereinbarungen gewährt werden, wenn die Beitragsdauer ein Jahr übersteigt und jährlich wiederkehrende Leistungen zu erbringen sind.
 
-8
-
-Internationale Zusammenarbeit im Bereich der Bildung,
-der Berufsbildung, der Jugend und der Mobilitätsförderung. V
-
-414.513
-
 5. Kapitel: Schweizer Haus in der CIUP
 1. Abschnitt: Zweck, Grundsatz und Beitrag
 Art. 25
@@ -586,9 +716,16 @@ Beitrag
 
 a.
 
+10
+
 den Unterhalt des Gebäudes und für bauliche Massnahmen daran;
 
+Internationale Zusammenarbeit im Bereich der Bildung,
+der Berufsbildung, der Jugend und der Mobilitätsförderung. V
+
 b.
+
+414.513
 
 die Administration des Schweizer Hauses in der CIUP inklusive den Lohn
 der Direktorin oder des Direktors;
@@ -632,12 +769,7 @@ d.
 
 der Direktorin oder dem Direktor des Schweizer Hauses in der CIUP;
 
-9
-
-414.513
 e.
-
-Hochschule
 
 einer Vertreterin oder einem Vertreter der schweizerischen Studierendenorganisationen.
 
@@ -651,8 +783,7 @@ führt das Sekretariat der Kommission.
 
 Kommission ist keine ausserparlamentarische Kommission im Sinne von
 Artikel 57a Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 19976.
-
+21. März 19978.
 Art. 28
 
 Aufnahmeverfahren und Befristung
@@ -663,6 +794,17 @@ Sekretariat der Auswahlkommission bei der Rektorenkonferenz der schweizerischen
 Hochschulen einreichen.
 2 Das SBFI entscheidet auf Antrag der Auswahlkommission über die Aufnahme.
 3 Die Aufnahme ist auf ein Jahr befristet.
+
+8
+
+SR 172.010
+
+11
+
+414.513
+
+Hochschule
+
 4 Das SBFI kann auf Antrag der Auswahlkommission die Aufnahme um ein weiteres
 
 Jahr und in Ausnahmefällen nochmals um ein weiteres Jahr verlängern.
@@ -672,7 +814,7 @@ Art. 29
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 5. Dezember 20037 über die Beiträge für Schweizer Teilnahmen an den Bildungs-, Berufsbildungs- und Jugendprogrammen der EU sowie für
+Die Verordnung vom 5. Dezember 20039 über die Beiträge für Schweizer Teilnahmen an den Bildungs-, Berufsbildungs- und Jugendprogrammen der EU sowie für
 das Schweizer Haus in Paris wird aufgehoben.
 
 Art. 30
@@ -681,10 +823,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2015 in Kraft.
 
-6
-7
+9
 
-10
+12
 
-SR 172.010
 [AS 2004 447, 2008 311]
