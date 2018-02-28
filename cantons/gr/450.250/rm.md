@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "rm"
-version: "2017-06-09"
-source: "https://www.lexfind.ch/tolv/51335/rm"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/51338/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart las contribuziuns da
 scolaziun (ordinaziun da stipendis, OStip)
-dals 19-06-2007 (versiun dals 09-06-2017)
+dals 19-06-2007 (versiun dals 01-03-2018)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 23 da la lescha
 davart las contribuziuns da scolaziun (lescha da stipendis, LStip) dals 5 da december
@@ -85,9 +85,8 @@ cumenzada da nov.
 Art. 4
 Renconuschientscha ed abgiudicaziun da scolaziuns
 1
-Per ils curs intensivs da tudestg al center da furmaziun e cussegliaziun agricula
-Plantahof a Landquart pon vegnir concedidas contribuziuns da scolaziun a persunas
-che han terminà il temp da scola obligatoric.
+Per ils curs intensivs da tudestg al Plantahof a Landquart pon vegnir concedidas
+contribuziuns da scolaziun a persunas che han terminà il temp da scola obligatoric. *
 2
 Per scolar spiritualas e spirituals che n'appartegnan betg a la direcziun religiusa
 d'ina baselgia chantunala u d'ina communitad religiusa che vegn renconuschida dal
@@ -105,16 +104,14 @@ esser ademplidas;
 b)
 l'attestat da maturitad ester è renconuschì dal post d'admissiun per l'access ad
 ina scola auta svizra.
-
-2
-
-450.250
 Art. 4a *
 Prestaziun da servetschs per terzas persunas
 1
 Il departament po reglar cun terzas persunas ch'il post spezialisà surpiglia – cunter
 indemnisaziun – incumbensas per ellas en il rom da ses champ d'incumbensas.
+2
 
+450.250
 2. Stipendis
 2.1. EN GENERAL
 Art. 5
@@ -159,16 +156,16 @@ Semester u onn da barat
 Per in semester u per in onn da barat che vegn absolvì a l'exteriur pon vegnir pajads
 stipendis, sche quest onn vegn renconuschì da la scola svizra e sch'el vegn quintà da
 quella per la prestaziun da scolaziun che sto vegnir furnida.
-
-3
-
-450.250
 Art. 8
 Praticums
 1
 Per praticums durant la scolaziun pon vegnir pajads stipendis. In'eventuala
 indemnisaziun da quest praticum vegn quintada sco il salari d'emprendista u
 d'emprendist.
+
+3
+
+450.250
 Art. 9 *
 Curs da lingua
 1
@@ -709,6 +706,7 @@ Conclus
 25-06-2013
 06-06-2017
 06-06-2017
+27-02-2018
 
 14
 
@@ -730,6 +728,7 @@ Entrada en vigur
 01-08-2013
 09-06-2017
 09-06-2017
+01-03-2018
 
 Element
 relasch
@@ -749,6 +748,7 @@ Art. 35 al. 2
 Art. 35 al. 3
 Art. 12 al. 2
 Art. 13 al. 2
+Art. 4 al. 1
 
 Modificaziun
 emprima versiun
@@ -768,10 +768,12 @@ midada
 integraziun
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2017-021
 2017-021
+2018-004
 
 450.250
 
@@ -781,6 +783,7 @@ relasch
 Art. 2 al. 1
 Art. 2 al. 2
 Art. 2 al. 3
+Art. 4 al. 1
 Art. 4 al. 3
 Art. 4a
 Art. 5 al. 3
@@ -800,6 +803,7 @@ Conclus
 20-10-2008
 25-06-2013
 20-10-2008
+27-02-2018
 25-06-2013
 20-10-2008
 20-10-2008
@@ -819,6 +823,7 @@ Entrada en vigur
 01-01-2009
 01-08-2013
 01-01-2009
+01-03-2018
 01-08-2013
 01-01-2009
 01-01-2009
@@ -838,6 +843,7 @@ emprima versiun
 midada
 midada
 integraziun
+midada
 integraziun
 integraziun
 midada
@@ -853,6 +859,7 @@ midada
 integraziun
 
 Publicaziun en la CUL
+2018-004
 2017-021
 2017-021
 -
