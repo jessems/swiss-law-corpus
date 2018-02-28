@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/76358/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/76359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. Oktober 2017)
+Vom 11. April 2000 (Stand 1. März 2018)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -233,12 +233,10 @@ am 31. Dezember 2006
 1
 Das Betreibungsamt Olten-Gösgen wird vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt.
 § 24* Inkrafttreten der Teilrevision vom 20. März 2006
+1
 § 22 und § 23 treten am 1. Juli 2006 in Kraft. Die übrigen Änderungen
 treten am 1. Januar 2007 in Kraft. Vorbehalten bleibt das Einspruchsrecht
 des Kantonsrates.
-
-1
-
 Der gegen diese Verordnung erhobene Einspruch wurde vom Kantonsrat
 am 6. September 2000 abgelehnt.
 Publiziert im Amtsblatt vom 15. September 2000.
@@ -348,6 +346,12 @@ Anhang 1
 
 Anhang 1
 
+19.12.2017
+
+01.03.2018
+
+Anhang 1
+
 Änderung
 geändert
 aufgehoben
@@ -375,6 +379,7 @@ geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2011,12
@@ -384,6 +389,7 @@ GS 2015, 31
 GS 2015, 31
 GS 2015, 55
 GS 2017, 30
+GS 2017, 58
 
 5
 
@@ -482,6 +488,12 @@ Anhang 1
 
 01.10.2017
 
+Anhang 1
+
+19.12.2017
+
+01.03.2018
+
 6
 
 Änderung
@@ -511,6 +523,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2015, 31
@@ -520,6 +533,7 @@ GS 2011,12
 GS 2014, 7
 GS 2015, 55
 GS 2017, 30
+GS 2017, 58
 
 122.112
 Anhang zur RVOV
@@ -680,7 +694,7 @@ und Grundstücken
 - Finanzkontrolle (personell)2)
 - Grundbuch, Erbschaften, Betreibungen, Konkurse, Handelsund Güterrechtsregister, Notariat (finanziell; personell; organisatorisch3)
 - Amtschreiberei-Inspektorat (finanziell; personell; organisatorisch)4)
-- Kantonale Pensionskasse Solothurn (personell)5)
+- …5)
 - Salzregal
 
 1)
@@ -693,7 +707,7 @@ FD Lemma 3 aufgehoben am 12. Juli 2005.
 FD Lemma 15 Fassung vom 12. Juli 2005.
 FD Lemma 16 Fassung vom 14. November 2006.
 FD Lemma 17 Fassung vom 14. November 2006.
-FD Lemma 18 Fassung vom 12. Juli 2005.
+FD Lemma 18 aufgehoben am 19. Dezember 2017.
 
 3
 
