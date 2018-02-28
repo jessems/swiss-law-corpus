@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "151.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/151.11/versions/975/show_as_json"
+version: "2018-03-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/151.11/versions/1220/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gemeindegesetz
 
-vom 07.06.1998 (Stand 01.01.2014)
+vom 07.06.1998 (Stand 01.03.2018)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -50,6 +50,12 @@ beschliessen:
 <sup>1</sup> Die ordentlichen Gesamterneuerungswahlen und die Ergänzungswahlen finden in allen Gemeinden gleichzeitig statt. Der Regierungsrat legt den Wahltermin fest. Die neue Amtsdauer beginnt am 1. Juni.
 
 <sup>2</sup> Der Regierungsrat kann einer oder mehreren Gemeinden eine Verschiebung des Wahltermins bewilligen.
+
+###### Art. 5a \* Wählbarkeit
+
+<sup>1</sup> In das Gemeindeparlament, den Gemeinderat und die Geschäftsprüfungskommission ist wählbar, wer in der Gemeinde stimmberechtigt ist.
+
+<sup>2</sup> In das Gemeindepräsidium ist auch wählbar, wer noch keinen Wohnsitz in der Gemeinde hat. Die gewählte Person hat ihren Wohnsitz spätestens auf den Zeitpunkt des Amtsantritts in die Gemeinde zu verlegen. Andernfalls kann das Amt nicht ausgeübt werden.
 
 ###### Art. 6 Unvereinbarkeit
 
@@ -119,9 +125,9 @@ beschliessen:
 <sup>1</sup> Die Stimmberechtigten wählen insbesondere:
 
 - a) die Mitglieder des Kantonsrates,
-- b) die Mitglieder des Gemeinderates und aus dessen Mitte den Gemeindepräsidenten oder die Gemeindepräsidentin,
+- b) \* den Gemeindepräsidenten oder die Gemeindepräsidentin und die weiteren Mitglieder des Gemeinderates,
 - c) \* …
-- d) die Mitglieder der Geschäftsprüfungskommission und aus deren Mitte die Präsidentin oder den Präsidenten.
+- d) \* den Präsidenten oder die Präsidentin und die weiteren Mitglieder der Geschäftsprüfungskommission.
 
 <sup>2</sup> In Gemeinden mit einem Gemeindeparlament wählen die Stimmberechtigten ausserdem die Mitglieder des Gemeindeparlamentes. Die Mitglieder der Geschäftsprüfungskommission werden in diesen Fällen vom Gemeindeparlament gewählt.
 
@@ -147,7 +153,7 @@ beschliessen:
 - d) die Wahl
   -  der Mitglieder des Kantonsrates,
   -  der Mitglieder des Gemeindeparlamentes,
-  -  der Mitglieder des Gemeinderates und des Gemeindepräsidenten oder der Gemeindepräsidentin,
+  -  des Gemeindepräsidenten oder der Gemeindepräsidentin und der weiteren Mitglieder des Gemeinderates,
   -  …
 
 ###### Art. 17 Obligatorisches und fakultatives Referendum
@@ -389,16 +395,24 @@ Lf. Nr. / Abl. 669
 | 13.09.2010 | 01.01.2011 | Art. 15 Abs. 1, c) | aufgehoben | 1173 / 2010, S. 1124 |
 | 13.09.2010 | 01.01.2011 | Art. 16 Abs. 1, d), 4. | aufgehoben | 1173 / 2010, S. 1124 |
 | 04.06.2012 | 01.01.2014 | Art. 15 Abs. 3, e) | geändert | 1224 / 2012, S. 704 |
+| 04.12.2017 | 01.03.2018 | Art. 5a | eingefügt | 1348 / 2017, S. 1514 |
+| 04.12.2017 | 01.03.2018 | Art. 15 Abs. 1, b) | geändert | 1348 / 2017, S. 1514 |
+| 04.12.2017 | 01.03.2018 | Art. 15 Abs. 1, d) | geändert | 1348 / 2017, S. 1514 |
+| 04.12.2017 | 01.03.2018 | Art. 16 Abs. 1, d), 3. | geändert | 1348 / 2017, S. 1514 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 07.06.1998 | 07.06.1998 | Erstfassung | 669 |
+| Art. 5a | 04.12.2017 | 01.03.2018 | eingefügt | 1348 / 2017, S. 1514 |
 | Art. 6 Abs. 2 | 20.08.2007 | 30.10.2007 | geändert | 1008 / 2007, S. 837 |
 | Art. 12 Abs. 2 | 22.03.2010 | 01.01.2011 | aufgehoben | 1175 / 2009, S. 1583 |
+| Art. 15 Abs. 1, b) | 04.12.2017 | 01.03.2018 | geändert | 1348 / 2017, S. 1514 |
 | Art. 15 Abs. 1, c) | 13.09.2010 | 01.01.2011 | aufgehoben | 1173 / 2010, S. 1124 |
+| Art. 15 Abs. 1, d) | 04.12.2017 | 01.03.2018 | geändert | 1348 / 2017, S. 1514 |
 | Art. 15 Abs. 3, e) | 04.06.2012 | 01.01.2014 | geändert | 1224 / 2012, S. 704 |
+| Art. 16 Abs. 1, d), 3. | 04.12.2017 | 01.03.2018 | geändert | 1348 / 2017, S. 1514 |
 | Art. 16 Abs. 1, d), 4. | 13.09.2010 | 01.01.2011 | aufgehoben | 1173 / 2010, S. 1124 |
 
 [^1]: bGS 111.1
