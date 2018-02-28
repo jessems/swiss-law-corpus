@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "187"
 title: "Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/187/versions/3003/show_as_json"
+version: "2018-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/187/versions/3236/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10605"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)
 
-vom 21.12.1964 (Stand 01.07.2014)
+vom 21.12.1964 (Stand 01.03.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -22,6 +22,8 @@ auf den Vorschlag des Regierungsrates[^1] und den Bericht einer Kommission, \*
 beschliesst:
 
 # 1 Gemeinsame Bestimmungen
+
+## 1.1 Organisation \*
 
 ###### § 1 \* Landeskirche
 
@@ -126,6 +128,53 @@ beschliesst:
 
 <sup>2</sup> Durch die Kirchenverfassung können andere kirchliche Stiftungen sowie die Verwaltung andern Kirchengutes der eigenen Konfession der Aufsicht der Landeskirche oder der Kirchgemeinden unterstellt werden.
 
+## 1.2 Kirchensteuer juristischer Personen \*
+
+###### § 9<sup>ter</sup> \* Geltungsbereich
+
+<sup>1</sup> Die Bestimmungen dieses Abschnittes gelten für alle als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften.
+
+###### § 9<sup>quater</sup> \* Verwendungszweck
+
+<sup>1</sup> Die Erträge der Kirchensteuer juristischer Personen sind für soziale und kulturelle Tätigkeiten einzusetzen. Sie dürfen nicht für Kultuszwecke verwendet werden. Im Übrigen entscheiden die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften selbständig über die Verwendung der Steuererträge.
+
+###### § 9<sup>quinquies</sup> \* Soziale Tätigkeiten
+
+<sup>1</sup> Soziale Tätigkeiten im Sinn von § 9<sup>quater</sup> sind namentlich
+
+- a. Generationenarbeit: Seniorenarbeit, Unterstützung junger Familien, Ehe- und Partnerschaftsberatung;
+- b. offene Jugendarbeit;
+- c. Unterstützung des sozialen Lebens, kirchliche Sozialberatung;
+- d. Integrationsarbeit;
+- e. Initiierung von sozialen Projekten (z.B. zur Förderung der Freiwilligenarbeit, der Flüchtlingsbetreuung oder der Sterbebegleitung);
+- f. Begleitung von Menschen in schwierigen Lebenssituationen, Sozialarbeit und Einzelfallhilfe;
+- g. weltweite Katastrophenhilfe, Entwicklungszusammenarbeit;
+- h. Zusammenarbeit mit sozialen Institutionen;
+- i. Unterstützung von sozialen Institutionen.
+
+###### § 9<sup>sexies</sup> \* Kulturelle Tätigkeiten
+
+<sup>1</sup> Kulturelle Tätigkeiten im Sinn von § 9<sup>quater</sup> sind namentlich
+
+- a. Unterhalt von Kulturgütern, Denkmalschutz;
+- b. Unterhalt von wertvollen Instrumenten, wie Orgeln;
+- c. Archivierung von Akten der Kirchgemeinden sowie von Bau-, Kulturgüter- und Pfarreiakten;
+- d. Leistungen an kulturell tätige Organisationen;
+- e. kulturelle Veranstaltungen, wie Konzerte;
+- f. Unterstützung des kulturellen Lebens, Beiträge ans Dorf- und Stadtleben, Quartierarbeit.
+
+###### § 9<sup>septies</sup> \* Statistische Daten
+
+<sup>1</sup> Die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften beziehen die statistischen Daten über ihren Anteil an den Kirchensteuern juristischer Personen von der für die Steuern zuständigen Dienststelle des Kantons.
+
+###### § 9<sup>octies</sup> \* Konsolidierte Betrachtungsweise
+
+<sup>1</sup> Die Zweckbindung der Kirchensteuern juristischer Personen für soziale und kulturelle Zwecke ist von den als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften über den ganzen Kanton betrachtet einzuhalten.
+
+###### § 9<sup>nonies</sup> \* Berichterstattung
+
+<sup>1</sup> Die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften weisen im jährlichen Rechenschaftsbericht und in der Jahresrechnung die Einhaltung der Zweckbindung für die Verwendung der Kirchensteuern juristischer Personen nach.
+
 # 2 Besondere Bestimmungen
 
 ## 2.1 Römisch-katholische Kirchenverfassung
@@ -172,6 +221,7 @@ G XVI 604
 |---|---|---|---|---|
 | Erlass | 21.12.1964 | 01.01.1965 | Erstfassung | G XVI 604 |
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
+| Titel 1.1 | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
 | § 1 | 01.07.1969 | 01.09.1969 | geändert | G XVII 516 |
 | § 1 Abs. 5 | 04.05.2004 | 01.01.2005 | eingefügt | G 2004 381 |
 | § 3 | 01.07.1969 | 01.09.1970 | geändert | G XVII 516 |
@@ -185,6 +235,14 @@ G XVI 604
 | § 8 | 01.07.1969 | 01.09.1969 | geändert | G XVII 516 |
 | § 9 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | § 9<sup>bis</sup> | 01.07.1969 | 01.09.1969 | eingefügt | G XVII 516 |
+| Titel 1.2 | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
+| § 9<sup>ter</sup> | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
+| § 9<sup>quater</sup> | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
+| § 9<sup>quinquies</sup> | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
+| § 9<sup>sexies</sup> | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
+| § 9<sup>septies</sup> | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
+| § 9<sup>octies</sup> | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
+| § 9<sup>nonies</sup> | 30.10.2017 | 01.03.2018 | eingefügt | G 2018-002 |
 | § 10 | 01.07.1969 | 01.09.1969 | geändert | G XVII 516 |
 | § 11 | 01.07.1969 | 01.09.1969 | geändert | G XVII 516 |
 
@@ -209,6 +267,15 @@ G XVI 604
 | 28.04.2008 | 01.08.2008 | Ingress | geändert | G 2008 256 |
 | 16.06.2008 | 01.01.2009 | § 9 | geändert | G 2008 333 |
 | 17.06.2013 | 01.07.2014 | § 5 Abs. 2, 1. | geändert | G 2014 41 |
+| 30.10.2017 | 01.03.2018 | Titel 1.1 | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | Titel 1.2 | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>ter</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>quater</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>quinquies</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>sexies</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>septies</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>octies</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>nonies</sup> | eingefügt | G 2018-002 |
 
 [^1]: GR 1963 9
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
