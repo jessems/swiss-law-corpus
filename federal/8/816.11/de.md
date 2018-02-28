@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Verordnung vom 22. März 2017 über das elektronische Patientendossier (EPDV)"
 short: "EPDV"
 lang: "de"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20170415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-204-20170415-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-204-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 816.11
 
 (EPDV)
-vom 22. März 2017 (Stand am 15. April 2017)
+vom 22. März 2017 (Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 19. Juni 20151 über das elektronische
@@ -657,25 +657,35 @@ Art. 28
 
 Anforderungen
 
-1 Stellen, die Gemeinschaften, Stammgemeinschaften, Zugangsportale und Heraus-
+1 Stellen, die Gemeinschaften, Stammgemeinschaften und Zugangsportale zertifizie-
 
-geber von Identifikationsmitteln zertifizieren, müssen von der Schweizerischen
-Akkreditierungsstelle anerkannt sein für die Auditierung und Zertifizierung von
-Managementsystemen. Die Akkreditierung richtet sich nach der Akkreditierungsund Bezeichnungsverordnung vom 17. Juni 19968.
-2 Je eine separate Akkreditierung ist erforderlich für die Zertifizierung von:
-
+ren, müssen für die Auditierung und Zertifizierung von Managementsystemen
+akkreditiert sein durch:
 a.
 
-Gemeinschaften und Stammgemeinschaften;
+die Schweizerische Akkreditierungsstelle (SAS) nach der Akkreditierungsund Bezeichnungsverordnung vom 17. Juni 19968;
 
 b.
 
-Herausgebern von Identifikationsmitteln.
+eine ausländische Akkreditierungsstelle, die Mitglied der European cooperation for Accreditation ist; oder
 
+c.
+
+eine von der Schweiz gestützt auf ein internationales Abkommen anerkannten Akkreditierungsstelle.9
+
+2 Stellen, die Herausgeber von Identifikationsmitteln zertifizieren, müssen für die
+
+Auditierung und Zertifizierung von Produkten, Prozessen und Dienstleistungen
+akkreditiert sein durch eine Stelle nach Absatz 1 Buchstabe a, b oder c.10
 3 Die
 
 Zertifizierungsstellen müssen über eine festgelegte Organisation und ein
 festgelegtes Kontrollverfahren verfügen. Darin müssen insbesondere geregelt sein:
+
+8
+9
+10
+
 a.
 
 die Kriterien, nach denen die Einhaltung der Zertifizierungsvoraussetzungen
@@ -686,6 +696,18 @@ b.
 der Ablauf des Verfahrens, insbesondere das Vorgehen bei festgestellten
 Unregelmässigkeiten.
 
+SR 946.512
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 717).
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 717).
+
+9
+
+816.11
+
+Patientendossier
+
 4 Die Zertifizierungsstellen müssen für die Prüfung der Datenübertragung zwischen
 
 Gemeinschaften und Stammgemeinschaften das vom BAG zur Verfügung gestellte
@@ -693,17 +715,7 @@ Zertifizierungstestsystem verwenden.
 5 Das EDI legt die Mindestanforderungen an die Qualifikation des Personals, das
 
 Zertifizierungen durchführt, fest.
-
-8
-
-SR 946.512
-
-9
-
-816.11
 Art. 29
-
-Patientendossier
 
 Verfahren
 
@@ -754,6 +766,12 @@ Datenschutz und Datensicherheit mit geeigneten organisatorischen und technischen
 
 nik anzupassen.
 
+10
+
+Elektronisches Patientendossier. V
+
+816.11
+
 2. Abschnitt: Zertifizierungsverfahren
 Art. 32
 
@@ -765,13 +783,6 @@ Person auf das Zertifizierungsaudit vorbereitet ist.
 2 Im Zertifizierungsaudit überprüft sie, ob die Zertifizierungsvoraussetzungen erfüllt
 
 sind.
-
-10
-
-Elektronisches Patientendossier. V
-
-816.11
-
 3 Sie erteilt das Zertifikat, wenn die Gemeinschaft, die Stammgemeinschaft oder der
 
 Herausgeber von Identifikationsmitteln die jeweiligen Anforderungen erfüllt.
@@ -826,6 +837,12 @@ Schutzklausel
 1 Liegt eine schwerwiegende Gefährdung des Schutzes oder der Sicherheit der Daten
 
 des elektronischen Patientendossiers vor, so kann das BAG:
+11
+
+816.11
+
+Patientendossier
+
 a.
 
 Gemeinschaften und Stammgemeinschaften vorübergehend den Zugang zum
@@ -842,11 +859,6 @@ eine ausserordentliche Rezertifizierung anordnen.
 2 Das BAG kann von der Zertifizierungsstelle und von der zertifizierten Stelle die
 
 für die Zertifizierung oder Rezertifizierung notwendigen Unterlagen einfordern.
-11
-
-816.11
-
-Patientendossier
 
 3. Abschnitt: Sanktionen
 Art. 38
@@ -877,6 +889,9 @@ die Zertifizierungsvoraussetzungen nicht einhält, so kann das BAG eine Überpr�
 1. Abschnitt: Allgemeines
 Art. 39
 Das BAG betreibt Dienste zur Abfrage:
+
+12
+
 a.
 
 der Gemeinschaften und Stammgemeinschaften;
@@ -894,6 +909,10 @@ d.
 
 der für das elektronische Patientendossier registrierten OID.
 
+Elektronisches Patientendossier. V
+
+816.11
+
 2. Abschnitt: Inhalt
 Art. 40
 
@@ -902,9 +921,6 @@ Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften
 1 Der Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften enthält für
 
 jede Gemeinschaft und Stammgemeinschaft die folgenden Daten:
-
-12
-
 a.
 
 die Bezeichnung;
@@ -912,10 +928,6 @@ die Bezeichnung;
 b.
 
 den OID;
-
-Elektronisches Patientendossier. V
-
-816.11
 
 c.
 
@@ -943,13 +955,13 @@ zu Gesundheitseinrichtungen und Gruppen von Gesundheitsfachpersonen:
 1. die Bezeichnung und die Adresse,
 2. den OID,
 3. die Identifikationsnummer nach Artikel 3 Absatz 2 Buchstabe c der
-Verordnung vom 30. Juni 19939 über das Betriebs- und Unternehmensregister (BUR-Nummer);
+Verordnung vom 30. Juni 199311 über das Betriebs- und Unternehmensregister (BUR-Nummer);
 
 b.
 
 zu Gesundheitsfachpersonen:
 1. die Personalien,
-2. den OID, welcher die GLN enthält,
+2.12 die GLN,
 3. die Bezeichnung und die Adresse der Gesundheitseinrichtungen oder
 der Gruppen von Gesundheitsfachpersonen, der sie angehört.
 
@@ -962,7 +974,20 @@ Dienst zur Abfrage der OID
 
 Der Dienst zur Abfrage der OID verwaltet die OID der Gemeinschaften und
 Stammgemeinschaften und der ihnen angehörenden Gesundheitseinrichtungen.
+
+11
+12
+
+SR 431.903
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 717).
+
+13
+
+816.11
 Art. 43
+
+Patientendossier
 
 Gebühren
 
@@ -971,22 +996,14 @@ Gebühren
 eine jährliche Gebühr von 40 000 Franken für die Bereitstellung der Abfragedienste.
 2 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200410.
-
-9
-10
-
-SR 431.903
-SR 172.041.1
-
-13
-
-816.11
+8. September 200413.
 
 8. Kapitel: Inkrafttreten
 Art. 44
 Diese Verordnung tritt am 15. April 2017 in Kraft.
 
+13
+
 14
 
-Patientendossier
+SR 172.041.1

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Ordonnance du 22 mars 2017 sur le dossier électronique du patient (ODEP)"
 short: "ODEP"
 lang: "fr"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20170415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-204-20170415-fr-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-204-20180301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le dossier électronique du patient
 816.11
 
 (ODEP)
-du 22 mars 2017 (Etat le 15 avril 2017)
+du 22 mars 2017 (Etat le 1er mars 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)1,
@@ -674,21 +674,29 @@ Critères
 
 816.11
 
-1 L’organisme de certification d’une communauté, d’une communauté de référence,
+1 L’organisme de certification d’une communauté, d’une communauté de référence
 
-d’un portail d’accès ou d’un éditeur de moyens d’identification doit être reconnu
-apte à l’audit et à la certification de systèmes de management par le Service
-d’accréditation suisse. L’accréditation est régie par l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation8.
-2 Des accréditations distinctes sont requises pour la certification:
-
+ou d’un portail d’accès doit être reconnu apte à l’audit et à la certification de systèmes de management par l’un des organismes suivants:
 a.
 
-des communautés et des communautés de référence, d’une part;
+le Service d’accréditation suisse au sens de l’ordonnance du 17 juin 1996 sur
+l’accréditation et la désignation8;
 
 b.
 
-des éditeurs de moyens d’identification, d’autre part.
+un organisme d’accréditation étranger membre de l’organisation European
+co-operation for Accreditation;
+
+c.
+
+un organisme d’accréditation reconnu par la Suisse en vertu d’un traité
+international.9
+
+2 L’organisme
+
+de certification des éditeurs de moyens d'identification doit être
+reconnu apte à l’audit et à la certification de produits, de procédures et de services
+par un des organismes visés à l’al. 1, let. a, b ou c.10
 
 3 L’organisme de certification doit disposer d’une organisation et d’une procédure
 
@@ -714,6 +722,22 @@ Procédure
 
 Le Service d’accréditation suisse fait appel à l’OFSP pour la procédure d’accréditation ainsi que pour le contrôle, la suspension ou le retrait d’une accréditation.
 
+8
+9
+10
+
+RS 946.512
+Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 717).
+Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 717).
+
+9
+
+816.11
+
+Dossier du patient
+
 Chapitre 6
 Section 1
 
@@ -730,16 +754,6 @@ aux art. 9 à 13 et aux communautés de référence qui remplissent les critère
 aux art. 9 à 21.
 2 Le DFI concrétise les critères de certification fixés aux art. 9 à 21.
 3 Il peut habiliter l’OFSP à adapter aux progrès techniques les critères visés à l’al. 2.
-
-8
-
-RS 946.512
-
-9
-
-816.11
-
-Dossier du patient
 
 Art. 31
 
@@ -789,7 +803,14 @@ l’éditeur de moyens d’identification qui remplit les exigences requises.
 4 Un nouvel audit de certification conforme aux prescriptions de l’al. 2 doit être
 
 réalisé avant l’expiration du certificat (renouvellement de la certification).
+
+10
+
+Dossier électronique du patient. O
+
 Art. 33
+
+816.11
 
 Communication et publication des certificats délivrés
 
@@ -811,13 +832,7 @@ certification sont toujours remplis.
 
 rapport aux critères de certification, notamment concernant le respect de conditions
 ou de charges, il en informe l’OFSP.
-10
-
-Dossier électronique du patient. O
-
 Art. 35
-
-816.11
 
 Durée de validité
 
@@ -860,6 +875,12 @@ ordonner un renouvellement extraordinaire de la certification.
 certificat les documents nécessaires à la certification ou à un renouvellement de la
 certification.
 
+11
+
+816.11
+
+Dossier du patient
+
 Section 3
 
 Sanctions
@@ -885,11 +906,6 @@ référence ou l’éditeur de moyens d’identification titulaire du certificat
 
 s’il a de sérieuses raisons de penser qu’une communauté, une communauté de référence ou un éditeur de moyens d’identification titulaire d’un certificat ne remplit pas
 les critères de certification.
-11
-
-816.11
-
-Dossier du patient
 
 Chapitre 7
 Section 1
@@ -927,6 +943,9 @@ Service de recherche des communautés et communautés de référence
 1 Le service de recherche des communautés et des communautés de référence con-
 
 tient les données suivantes sur chacune d’entre elles:
+
+12
+
 a.
 
 leur désignation;
@@ -939,7 +958,11 @@ c.
 
 le certificat assurant une authentification sûre par rapport aux autres communautés et communautés de référence;
 
+Dossier électronique du patient. O
+
 d.
+
+816.11
 
 l’adresse Internet de leur point d’accès.
 
@@ -956,11 +979,6 @@ de la santé
 
 vantes dans le service de recherche des institutions de santé et des professionnels de
 la santé:
-
-9
-
-12
-
 a.
 
 pour les institutions de santé et les groupes de professionnels de la santé:
@@ -968,25 +986,14 @@ pour les institutions de santé et les groupes de professionnels de la santé:
 2. leur OID,
 3. leur numéro d’enregistrement (numéro REE) visé à l’art. 3, al. 2, let. c,
 de l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des
-établissements9;
+établissements11;
 
 b.
 
 pour les professionnels de la santé:
-
-RS 431.903
-
-Dossier électronique du patient. O
-
-1.
-2.
-3.
-
-816.11
-
-leur identité,
-leur OID, qui contient le GLN,
-la désignation et l’adresse des institutions de santé dans lesquelles ils
+1. leur identité,
+2.12 le GLN,
+3. la désignation et l’adresse des institutions de santé dans lesquelles ils
 travaillent ou des groupes de professionnels de la santé auxquels ils
 appartiennent.
 
@@ -1010,23 +1017,28 @@ communautés et des communautés de référence pour la mise à disposition des 
 
 2 Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les
 
-émoluments10 sont applicables.
+émoluments13 sont applicables.
 
-Chapitre 8
+11
+12
+13
 
-Entrée en vigueur
-
-Art. 44
-La présente ordonnance entre en vigueur le 15 avril 2017.
-
-10
-
+RS 431.903
+Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 717).
 RS 172.041.1
 
 13
 
 816.11
 
-14
+Chapitre 8
 
 Dossier du patient
+
+Entrée en vigueur
+
+Art. 44
+La présente ordonnance entre en vigueur le 15 avril 2017.
+
+14
