@@ -3,225 +3,174 @@ jurisdiction: "ZH"
 number: "748.1"
 title: "Gesetz über den Flughafen Zürich"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/125387/de"
+version: "2018-03-01"
+source: "https://zh.odat.ch/cc/748.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22467"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Flughafengesetz
+Gesetz über den Flughafen Zürich (Flughafengesetz)
 
-748.1
+(vom 12. Juli 1999)[^1][^2]
 
-Gesetz
-über den Flughafen Zürich
-(Flughafengesetz)
-(vom 12. Juli 1999)1, 2
 Der Kantonsrat,
-nach Einsichtnahme in einen Antrag des Regierungsrates vom 22. Juli
-19983,
+
+nach Einsichtnahme in einen Antrag des Regierungsrates vom 22. Juli 1998[^3],
+
 beschliesst:
 
-I. Allgemeines
-§ 1. Der Staat fördert den Flughafen Zürich zur Sicherstellung Grundsatz
-seiner volks- und verkehrswirtschaftlichen Interessen. Er berücksichtigt dabei den Schutz der Bevölkerung vor schädlichen oder lästigen
-Auswirkungen des Flughafenbetriebs.
-§ 2. 1 Der Flughafen Zürich wird einer Aktiengesellschaft gemäss Rechtsform
-Art. 762 OR5 übertragen, die den Anforderungen dieses Gesetzes
-genügt.
-2 Vorbehalten bleibt die Zustimmung der Bundesbehörde zur
-Übertragung der Konzessionen.
-§ 3. 1 Dem Staat obliegt die Aufsicht über die Einhaltung der An- Fluglärmund Abflugrouten und der Nachtflugordnung des Flughafens Zürich. bekämpfung
-Er meldet Übertretungen der Aufsichtsbehörde des Bundes.
-2 Die Gesellschaft stellt die im öffentlichen Interesse liegenden
-Daten zur Verfügung.
-3 Der Staat wirkt darauf hin, dass eine Nachtflugsperre von sieben
-Stunden eingehalten wird. Werden, unabhängig vom Richtwert, 320 000
-Flugbewegungen pro Jahr erreicht, fasst der Kantonsrat auf Antrag
-des Regierungsrates Beschluss darüber, ob der Staat auf eine Bewegungsbeschränkung hinwirken soll. Der Beschluss des Kantonsrates
-untersteht dem fakultativen Referendum.9
-4 Der Regierungsrat legt einen Richtwert zur Begrenzung der
-Anzahl der vom Fluglärm stark gestörten Personen (AsgP) fest. Der
-Richtwert orientiert sich an den Flugbewegungen des Jahres 2000.9
+# I. Allgemeines
 
-1. 4. 08 - 60
+###### § 1 Grundsatz
 
-1
+Der Staat fördert den Flughafen Zürich zur Sicherstellung seiner volks- und verkehrswirtschaftlichen Interessen. Er berücksichtigt dabei den Schutz der Bevölkerung vor schädlichen oder lästigen Auswirkungen des Flughafenbetriebs.
 
-748.1
+###### § 2 Rechtsform
 
-Flughafengesetz
+<sup>1</sup> Der Flughafen Zürich wird einer Aktiengesellschaft gemäss Art. 762 OR[^4] übertragen, die den Anforderungen dieses Gesetzes genügt.
 
-5 Die Behörden des Kantons Zürich wirken darauf hin, dass der
-Richtwert nicht überschritten wird. Sie ergreifen rechtzeitig die in
-ihrer Kompetenz stehenden Massnahmen und nehmen Einfluss auf die
-Flughafenbetreiberin und auf den Bund.9
-6 Der Regierungsrat überwacht die Veränderung der Anzahl der
-vom Fluglärm stark gestörten Personen in Abstimmung mit den
-Vollzugsbehörden des Bundes. Er erstattet dem Kantonsrat jährlich
-Bericht über diese Entwicklung, deren Ursachen sowie über die allenfalls eingeleiteten Massnahmen.9
+<sup>2</sup> Vorbehalten bleibt die Zustimmung der Bundesbehörde zur Übertragung der Konzessionen.
 
-Informationsund Meinungsaustausch
+###### § 3 Fluglärmbekämpfung
 
-§ 4. Für die Diskussion von Flughafenfragen besteht eine konsultative Konferenz unter der Leitung der Regierungsvertretung im
-Verwaltungsrat.
+<sup>1</sup> Dem Staat obliegt die Aufsicht über die Einhaltung der An- und Abflugrouten und der Nachtflugordnung des Flughafens Zürich. Er meldet Übertretungen der Aufsichtsbehörde des Bundes.
 
-Flughafensicherheit
+<sup>2</sup> Die Gesellschaft stellt die im öffentlichen Interesse liegenden Daten zur Verfügung.
 
-§ 5. 1 Der Kantonspolizei Zürich obliegt die Gewährleistung der
-Sicherheitsmassnahmen gemäss Sicherheitsprogramm für den Flughafen Zürich.
-2 Eine Leistungsvereinbarung regelt die besonderen Aufgaben und
-deren Abgeltung.
+<sup>3</sup> Der Staat wirkt darauf hin, dass eine Nachtflugsperre von sieben Stunden eingehalten wird. Werden, unabhängig vom Richtwert, 320 000 Flugbewegungen pro Jahr erreicht, fasst der Kantonsrat auf Antrag des Regierungsrates Beschluss darüber, ob der Staat auf eine Bewegungsbeschränkung hinwirken soll. Der Beschluss des Kantonsrates untersteht dem fakultativen Referendum.[^5]
 
-II. Voraussetzungen für die Verselbstständigung
-Zweck und Sitz
+<sup>4</sup> Der Regierungsrat legt einen Richtwert zur Begrenzung der Anzahl der vom Fluglärm stark gestörten Personen (AsgP) fest. Der Richtwert orientiert sich an den Flugbewegungen des Jahres 2000.[^5]
 
-§ 6. 1 Der Zweck der Gesellschaft umfasst den Bau und Betrieb
-des Flughafens Zürich unter Wahrung der gesetzlichen Nachtflugordnung und unter Berücksichtigung der Anliegen der Bevölkerung
-um den Flughafen.
-2 Die Gesellschaft kann auch andere Aufgaben wahrnehmen.
-3 Die Statuten sehen den Sitz der Gesellschaft im Kanton Zürich
-vor.
+<sup>5</sup> Die Behörden des Kantons Zürich wirken darauf hin, dass der Richtwert nicht überschritten wird. Sie ergreifen rechtzeitig die in ihrer Kompetenz stehenden Massnahmen und nehmen Einfluss auf die Flughafenbetreiberin und auf den Bund.[^5]
 
-Vertretung im
-Verwaltungsrat
+<sup>6</sup> Der Regierungsrat überwacht die Veränderung der Anzahl der vom Fluglärm stark gestörten Personen in Abstimmung mit den Vollzugsbehörden des Bundes. Er erstattet dem Kantonsrat jährlich Bericht über diese Entwicklung, deren Ursachen sowie über die allenfalls eingeleiteten Massnahmen.[^5]
 
-§ 7. Die Gesellschaft räumt dem Staat in ihren Statuten das Recht
-ein, mehr als ein Drittel aller Mitglieder des Verwaltungsrates zu
-ernennen.
+###### § 4 Informations- und Meinungsaustausch
 
-Beteiligung am
-Aktienkapital
+Für die Diskussion von Flughafenfragen besteht eine konsultative Konferenz unter der Leitung der Regierungsvertretung im Verwaltungsrat.
 
-§ 8. Der Staat ist am Aktienkapital der Gesellschaft beteiligt. Er
-muss über mehr als ein Drittel des stimmberechtigten Kapitals verfügen.
+###### § 5 Flughafensicherheit
 
-Statuten
+<sup>1</sup> Der Kantonspolizei Zürich obliegt die Gewährleistung der Sicherheitsmassnahmen gemäss Sicherheitsprogramm für den Flughafen Zürich.
 
-§ 9. Der Entwurf der ersten Statuten bedarf der Zustimmung des
-Kantonsrates.
+<sup>2</sup> Eine Leistungsvereinbarung regelt die besonderen Aufgaben und deren Abgeltung.
 
-2
+# II. Voraussetzungen für die Verselbstständigung
 
-Flughafengesetz
+###### § 6 Zweck und Sitz
 
-748.1
+<sup>1</sup> Der Zweck der Gesellschaft umfasst den Bau und Betrieb des Flughafens Zürich unter Wahrung der gesetzlichen Nachtflugordnung und unter Berücksichtigung der Anliegen der Bevölkerung um den Flughafen.
 
-§ 10. Die Gesellschaft stellt sicher, dass ohne Zustimmung der Pistenbau
-Vertretung des Staates im Verwaltungsrat keine Gesuche an den Bund und Betriebsüber Änderungen der Lage und Länge der Pisten und Gesuche um reglement
-Änderungen des Betriebsreglementes4 mit wesentlichen Auswirkungen auf die Fluglärmbelastung beschlossen werden können.
-§ 11. Forderungen aus formellen Enteignungstatbeständen und Übernahme von
-passiven Schallschutzmassnahmen, soweit sie ihren Entstehungsgrund Verpflichtungen
-vor der Übertragung der Betriebskonzession auf die Gesellschaft haben,
-werden von der Gesellschaft übernommen.
-§ 12. 1 Die Arbeitsverhältnisse des Personals der Flughafendirek- Personal
-tion Zürich werden in privatrechtliche Anstellungsverhältnisse mit der der Flughafendirektion
-Gesellschaft umgewandelt.
-2 Die Gesellschaft schliesst den Anschlussvertrag mit der Vorsorgeeinrichtung für das Staatspersonal8 ab.
-§ 13. Die Gesellschaft übernimmt sämtliche Kosten ihrer Grün- Gründungsoder Fusionsdung oder Fusion mit der Flughafendirektion Zürich.
-kosten
+<sup>2</sup> Die Gesellschaft kann auch andere Aufgaben wahrnehmen.
 
-III. Verfahren
-§ 14. Der Regierungsrat ist ermächtigt, alle Rechtshandlungen Einbringung
-vorzunehmen, um die Flughafendirektion Zürich, die dem Betrieb des der kantonalen
-Flughafens dienenden Sach- und Vermögenswerte und die damit in Vermögenswerte
-Zusammenhang stehenden Beteiligungen des Staates nach anerkannten Bewertungsgrundsätzen gegen eine wertmässig gleiche Beteiligung
-am Aktienkapital in eine Gesellschaft gemäss §§ 2 ff. einzubringen, die
-entweder neu gegründet oder aus einer bestehenden Aktiengesellschaft gebildet wird.
-§ 15. 1 Der Staat bleibt für seine Verbindlichkeiten als Flughafen- Haftung
-halter haftbar, soweit sie vor der amtlichen Veröffentlichung der Neu- des Staates
-gründung der Gesellschaft oder ihrer Bildung aus einer bestehenden
-Aktiengesellschaft begründet worden sind oder ihren Entstehungsgrund vor diesem Zeitpunkt haben.
-2 Die Ansprüche gegen den Staat verjähren spätestens fünf Jahre
-nach dieser Veröffentlichung. Wird die Forderung erst nach der Veröffentlichung fällig, so beginnt der Lauf der Verjährungsfrist mit der
-Fälligkeit.
-§ 16. Der Regierungsrat stellt bei der Bundesbehörde den An- Gesuch um
-trag, die Flughafenbetriebskonzession und die Baukonzessionen auf Konzessionsübertragung
-die Gesellschaft zu übertragen.
-1. 4. 08 - 60
+<sup>3</sup> Die Statuten sehen den Sitz der Gesellschaft im Kanton Zürich vor.
 
-3
+###### § 7 Vertretung im Verwaltungsrat
 
-748.1
+Die Gesellschaft räumt dem Staat in ihren Statuten das Recht ein, mehr als ein Drittel aller Mitglieder des Verwaltungsrates zu ernennen.
 
-Flughafengesetz
+###### § 8 Beteiligung am Aktienkapital
 
-IV. Wahrnehmung der Interessen des Staates in der Gesellschaft
-Aktionärsrechte und
--pflichten
+Der Staat ist am Aktienkapital der Gesellschaft beteiligt. Er muss über mehr als ein Drittel des stimmberechtigten Kapitals verfügen.
 
-§ 17. Der Regierungsrat nimmt die Rechte und Pflichten des
-Staates als Aktionär wahr.
+###### § 9 Statuten
 
-Ernennung
-in den
-Verwaltungsrat
+Der Entwurf der ersten Statuten bedarf der Zustimmung des Kantonsrates.
 
-§ 18. Der Regierungsrat ernennt die Vertreterinnen und Vertreter des Staates im Verwaltungsrat und beruft sie ab.
+###### § 10 Pistenbau und Betriebsreglement
 
-Weisungsrecht
-des Staates
+Die Gesellschaft stellt sicher, dass ohne Zustimmung der Vertretung des Staates im Verwaltungsrat keine Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^6] mit wesentlichen Auswirkungen auf die Fluglärmbelastung beschlossen werden können.
 
-§ 19. 1 Für Beschlüsse des Verwaltungsrates, welche Gesuche an
-den Bund über Änderungen der Lage und Länge der Pisten und
-Gesuche um Änderungen des Betriebsreglementes4 mit wesentlichen
-Auswirkungen auf die Fluglärmbelastung betreffen, erteilt der Regierungsrat der Staatsvertretung im Verwaltungsrat Weisungen.
-2 Weisungen betreffend die Zustimmung zu Gesuchen an den Bund
-über die Änderung der Lage und Länge der Pisten genehmigt der Kantonsrat in der Form des referendumsfähigen Beschlusses.7
+###### § 11 Übernahme von Verpflichtungen
 
-Anteile
-im Eigentum
-des Staates
+Forderungen aus formellen Enteignungstatbeständen und passiven Schallschutzmassnahmen, soweit sie ihren Entstehungsgrund vor der Übertragung der Betriebskonzession auf die Gesellschaft haben, werden von der Gesellschaft übernommen.
 
-§ 20. Der Regierungsrat entscheidet über die Verwendung der
-Aktien und anderer Anteile an der Gesellschaft, soweit die Anteile die
-gesetzliche Mindestbeteiligung des Staates übersteigen.
+###### § 12 Personal der Flughafendirektion
 
-Information des
-Kantonsrates
+<sup>1</sup> Die Arbeitsverhältnisse des Personals der Flughafendirektion Zürich werden in privatrechtliche Anstellungsverhältnisse mit der Gesellschaft umgewandelt.
 
-§ 21. Die Regierungsvertretung im Verwaltungsrat informiert die
-zuständige Sachkommission des Kantonsrates über die für die Bevölkerung wesentlichen Flughafenfragen.
+<sup>2</sup> Die Gesellschaft schliesst den Anschlussvertrag mit der Vorsorgeeinrichtung für das Staatspersonal[^7] ab.
 
-V. Änderungen bisherigen Rechts
-§ 22. Das Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993 wird wie folgt geändert: . . .6
+###### § 13 Gründungs- oder Fusionskosten
 
-VI. Übergangsbestimmungen
-Oberaufsicht
-in der
-Übergangszeit
+Die Gesellschaft übernimmt sämtliche Kosten ihrer Gründung oder Fusion mit der Flughafendirektion Zürich.
 
-§ 23. Der Staat verfügt so lange über eine Beteiligung von mehr
-als 50 Prozent des stimmberechtigten Kapitals, bis die Betriebskonzession vom Bund an die Gesellschaft übertragen worden ist.
+# III. Verfahren
 
-4
+###### § 14 Einbringung der kantonalen Vermögenswerte
 
-Flughafengesetz
+Der Regierungsrat ist ermächtigt, alle Rechtshandlungen vorzunehmen, um die Flughafendirektion Zürich, die dem Betrieb des Flughafens dienenden Sach- und Vermögenswerte und die damit in Zusammenhang stehenden Beteiligungen des Staates nach anerkannten Bewertungsgrundsätzen gegen eine wertmässig gleiche Beteiligung am Aktienkapital in eine Gesellschaft gemäss §§ 2 ff. einzubringen, die entweder neu gegründet oder aus einer bestehenden Aktiengesellschaft gebildet wird.
 
-748.1
+###### § 15 Haftung des Staates
 
-§ 24. 1 Über eine Verlängerung der Piste 16 nach Norden ent- Pistenscheidet der Kantonsrat auf Antrag des Regierungsrates, sofern der verlängerung
-entsprechende Antrag vor der Übertragung der Betriebskonzession an
-die Gesellschaft erfolgt.
-2 Eine Vereinbarung regelt die Abgeltung durch die Gesellschaft.
+<sup>1</sup> Der Staat bleibt für seine Verbindlichkeiten als Flughafenhalter haftbar, soweit sie vor der amtlichen Veröffentlichung der Neugründung der Gesellschaft oder ihrer Bildung aus einer bestehenden Aktiengesellschaft begründet worden sind oder ihren Entstehungsgrund vor diesem Zeitpunkt haben.
 
-1
+<sup>2</sup> Die Ansprüche gegen den Staat verjähren spätestens fünf Jahre nach dieser Veröffentlichung. Wird die Forderung erst nach der Veröffentlichung fällig, so beginnt der Lauf der Verjährungsfrist mit der Fälligkeit.
 
-OS 56, 29.
-In Kraft seit 1. März 2000 (OS 56, 55).
-3 ABl 1998, 967.
-4 Aufgehoben; OS 52, 376.
-5 SR 220.
-6 Text siehe OS 56, 32.
-7 Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003
-(OS 57, 342).
-8 Fassung gemäss G über die Verselbstständigung der Versicherungskasse für
-das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft
-seit 1. Mai 2007 (OS 62, 152).
-9 Eingefügt durch G vom 26. März 2007 (OS 63, 47; ABl 2006, 36). In Kraft seit
-1. März 2008.
-2
+###### § 16 Gesuch um Konzessionsübertragung
 
-1. 4. 08 - 60
+Der Regierungsrat stellt bei der Bundesbehörde den Antrag, die Flughafenbetriebskonzession und die Baukonzessionen auf die Gesellschaft zu übertragen.
 
-5
+# IV. Wahrnehmung der Interessen des Staates in der Gesellschaft
+
+###### § 17 Aktionärsrechte und -pflichten
+
+Der Regierungsrat nimmt die Rechte und Pflichten des Staates als Aktionär wahr.
+
+###### § 18 Ernennung in den Verwaltungsrat
+
+Der Regierungsrat ernennt die Vertreterinnen und Vertreter des Staates im Verwaltungsrat und beruft sie ab.
+
+###### § 19[^8] Weisungsrecht des Staates
+
+<sup>1</sup> Für Beschlüsse des Verwaltungsrates, welche Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^6] mit wesentlichen Auswirkungen auf die Fluglärmbelastung betreffen, erteilt der Regierungsrat der Staatsvertretung im Verwaltungsrat Weisungen.
+
+<sup>2</sup> Soll die Staatsvertretung einem Gesuch über die Änderung der Lage und Länge der Pisten zustimmen, so beantragt der Regierungsrat dem Kantonsrat vorgängig die Genehmigung der entsprechenden Weisung.
+
+<sup>3</sup> Der Beschluss des Kantonsrates untersteht dem fakultativen Referendum unabhängig davon, ob der Kantonsrat die Weisung des Regierungsrates genehmigt oder ablehnt.
+
+<sup>4</sup> Lehnen die Stimmberechtigten den ablehnenden Beschluss des Kantonsrates ab, so gilt die Weisung des Regierungsrates an die Staatsvertretung im Verwaltungsrat als genehmigt.
+
+###### § 20 Anteile im Eigentum des Staates
+
+Der Regierungsrat entscheidet über die Verwendung der Aktien und anderer Anteile an der Gesellschaft, soweit die Anteile die gesetzliche Mindestbeteiligung des Staates übersteigen.
+
+###### § 21 Information des Kantonsrates
+
+Die Regierungsvertretung im Verwaltungsrat informiert die zuständige Sachkommission des Kantonsrates über die für die Bevölkerung wesentlichen Flughafenfragen.
+
+# V. Änderungen bisherigen Rechts
+
+###### § 22
+
+Das Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993 wird wie folgt geändert: . . .[^9]
+
+# VI. Übergangsbestimmungen
+
+###### § 23 Oberaufsicht in der Übergangszeit
+
+Der Staat verfügt so lange über eine Beteiligung von mehr als 50 Prozent des stimmberechtigten Kapitals, bis die Betriebskonzession vom Bund an die Gesellschaft übertragen worden ist.
+
+###### § 24 Pistenverlängerung
+
+<sup>1</sup> Über eine Verlängerung der Piste 16 nach Norden entscheidet der Kantonsrat auf Antrag des Regierungsrates, sofern der entsprechende Antrag vor der Übertragung der Betriebskonzession an die Gesellschaft erfolgt.
+
+<sup>2</sup> Eine Vereinbarung regelt die Abgeltung durch die Gesellschaft.
+
+# Übergangsbestimmung zur Änderung vom 5. September 2016
+
+(OS 73, 75)
+
+Im Zeitpunkt der Inkraftsetzung beim Kantonsrat hängige Genehmigungsanträge gemäss § 19 werden nach neuem Recht behandelt.
+
+[^1]: OS 56, 29.
+[^2]: In Kraft seit 1. März 2000 (OS 56, 55).
+[^3]: ABl 1998, 967.
+[^4]: SR 220.
+[^5]: Eingefügt durch G vom 26. März 2007 (OS 63, 47; ABl 2006, 36). In Kraft seit 1. März 2008.
+[^6]: Aufgehoben; OS 52, 376.
+[^7]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
+[^8]: Fassung gemäss G vom 5. September 2016 (OS 73, 75; ABl 2015-11-06). In Kraft seit 1. März 2018.
+[^9]: Text siehe OS 56, 32.
+[^10]: Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003 (OS 57, 342).
