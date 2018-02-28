@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180101-de-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 784.101.1
 
 (FDV)
-vom 9. März 2007 (Stand am 1. Januar 2018)
+vom 9. März 2007 (Stand am 1. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 2 und 3, 11 Absatz 3, 12a Absätze 1 und 2, 12b,
@@ -698,18 +698,12 @@ ein oder zwei Einträgen im Verzeichnis (Art. 15 Abs. 1 Bst. c) und Zugangsdiens
 
 d.
 
-öffentlicher Telefondienst mit drei Rufnummern (Art. 15 Abs. 1 Bst. b):
-zusätzlich zum Betrag nach Buchstabe a oder c: 16.55 Franken pro Monat;
+öffentlicher Telefondienst mit drei Rufnummern (Art. 15 Abs. 1 Bst. b): zusätzlich zum Betrag nach Buchstabe a oder c: 16.55 Franken pro Monat;
 
 e.
 
 Bereitstellung der Angebote nach den Buchstaben a–d: einmalig 40 Franken
 bei Abschluss des Vertrags sowie bei einem vom Kunden oder von der Kundin verlangten Wechsel zwischen diesen Angeboten;
-
-f.
-
-nationale Verbindungen im Rahmen des öffentlichen Telefondienstes
-(Art. 15 Abs. 1 Bst. a und b) zu Festnetzanschlüssen, verrechnet nach An-
 
 Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
@@ -722,8 +716,12 @@ Fernmeldedienste. V
 
 784.101.1
 
-zahl Sekunden und aufgerundet auf die nächsten 10 Rappen: 7,5 Rappen pro
+f.
+
+nationale Verbindungen im Rahmen des öffentlichen Telefondienstes
+(Art. 15 Abs. 1 Bst. a und b) zu Festnetzanschlüssen, verrechnet nach Anzahl Sekunden und aufgerundet auf die nächsten 10 Rappen: 7,5 Rappen pro
 Minute;
+
 g.
 
 Inanspruchnahme des Transkriptionsdienstes (Art. 15 Abs. 1 Bst. e Ziff. 1),
@@ -2548,9 +2546,9 @@ Art. 8074
 Bearbeitung von Verkehrs- und Rechnungsdaten
 
 Die Anbieterinnen von Fernmeldediensten dürfen die persönlichen Daten der Kundinnen und Kunden bearbeiten, soweit und solange dies für den Verbindungsaufbau,
-für die Erfüllung ihrer Pflichten nach dem Bundesgesetz vom 6. Oktober 200075
-betreffend die Überwachung des Post- und Fernmeldeverkehrs und für den Erhalt
-des für die entsprechenden Leistungen geschuldeten Entgelts notwendig ist.
+für die Erfüllung ihrer Pflichten nach dem Bundesgesetz vom 18. März 201675
+(BÜPF) betreffend die Überwachung des Post- und Fernmeldeverkehrs und für den
+Erhalt des für die entsprechenden Leistungen geschuldeten Entgelts notwendig ist.
 Art. 81
 
 Mitteilung von Verkehrs- und Rechnungsdaten
@@ -2569,8 +2567,7 @@ werden, sind diese ohne die letzten vier Ziffern anzugeben.76
 75
 76
 
-Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4161).
+Fassung gemäss Art. 73 Ziff. 2 der V vom 15. Nov. 2017 über die Überwachung des Postund Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 147).
 SR 780.1
 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4161).
@@ -2947,19 +2944,13 @@ durch den Vollzug des Bundesrechts erlangten Daten heranziehen.
 2 Es erhebt mittels jährlichem Fragebogen über die Netze und Dienste der Anbiete-
 
 rinnen Daten, insbesondere über:
+a.
 
 82
 83
 
-a.
-
 die Unternehmen selbst (insbesondere Name oder Firmenname, Adresse und
 andere Kontaktinformationen, Betätigungsfeld);
-
-b.
-
-die Netzmerkmale (insbesondere Art, technische Merkmale, Anzahl und Art
-der Anschlüsse, Versorgungsgrad in Bezug auf die Bevölkerung und die
 
 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4161).
@@ -2971,8 +2962,13 @@ SR 431.011
 
 Fernmeldeverkehr
 
+b.
+
+die Netzmerkmale (insbesondere Art, technische Merkmale, Anzahl und Art
+der Anschlüsse, Versorgungsgrad in Bezug auf die Bevölkerung und die
 Fläche, Anzahl ausgeführter Aufträge zur vorbestimmten freien Wahl der
 Dienstanbieterin);
+
 c.
 
 die verschiedenen auf ihren Netzen angebotenen Arten von Diensten, ihre
@@ -3035,7 +3031,6 @@ Die zu Statistikzwecken erhobenen Personendaten können öffentlichen oder priva
 Diensten und statistischen Diensten von internationalen Organisationen zur Verfügung gestellt werden, welche diese Daten zur Ausführung von statistischen Arbeiten
 benötigen, sofern:
 a.
-
 44
 
 sie anonymisiert werden, sobald der Bearbeitungszweck dies zulässt;

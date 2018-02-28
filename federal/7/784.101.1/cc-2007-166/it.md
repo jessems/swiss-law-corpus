@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180101-it-pdf-a.pdf"
+version: "2018-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20180301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui servizi di telecomunicazione
 784.101.1
 
 (OST)
-del 9 marzo 2007 (Stato 1° gennaio 2018)
+del 9 marzo 2007 (Stato 1° marzo 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoversi 2 e 3, 11 capoverso 3, 12a capoversi 1 e 2, 12b, 12c
@@ -633,7 +633,6 @@ Abrogati dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2018 (RU 20
 9
 
 784.101.1
-
 c.
 
 Telecomunicazioni
@@ -1519,12 +1518,9 @@ Protezione dei dati
 controversia purché sia necessario all’adempimento dei compiti affidatigli e
 all’ottenimento del pagamento dovuto dalle parti. Può conservare i dati in questione
 al massimo per cinque anni dopo la conclusione della procedura di conciliazione.56
-2 Le persone incaricate dall’organo di conciliazione di svolgere un compito sono
-tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale57.58
 
 55
 56
-57
 
 22
 
@@ -1532,12 +1528,13 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5821).
-RS 311.0
 
 Servizi di telecomunicazione. O
 
 784.101.1
 
+2 Le persone incaricate dall’organo di conciliazione di svolgere un compito sono
+tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale57.58
 3 L’organo di conciliazione può chiedere all’UFCOM di trasmettergli le informazioni personali necessarie per comporre la controversia. Può in particolare chiedergli
 informazioni riguardanti l’apertura di una procedura amministrativa e le sanzioni o
 misure amministrative decise nei confronti di un fornitore di servizi di telecomunicazione o di servizi a valore aggiunto.
@@ -1579,6 +1576,7 @@ una verifica. Il delegato deve fornire tutte le informazioni utili. Se la verifi
 assume le spese.
 3 Se accerta che il delegato non rispetta i suoi obblighi, l’UFCOM può:
 
+57
 58
 59
 
@@ -1592,14 +1590,7 @@ b.
 
 obbligarlo a versare alla Confederazione i proventi conseguiti illecitamente;
 
-c.
-
-stipulare, nel contratto di diritto amministrativo, degli oneri;
-
-d.
-
-limitare o sospendere il contratto di diritto amministrativo, oppure rescinderlo senza versare un’indennità.
-
+RS 311.0
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4161).
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
@@ -1609,6 +1600,14 @@ Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 20
 784.101.1
 
 Telecomunicazioni
+
+c.
+
+stipulare, nel contratto di diritto amministrativo, degli oneri;
+
+d.
+
+limitare o sospendere il contratto di diritto amministrativo, oppure rescinderlo senza versare un’indennità.
 
 4 Se il delegato cessa qualsiasi attività o fa fallimento, l’UFCOM rescinde il contrat-
 
@@ -1643,28 +1642,25 @@ aziendali, alle filiali e agli altri partner del fornitore che detiene una posiz
 riserve tecniche necessarie alla gestione, alla manutenzione corrente e alla sostituzione dei suoi impianti. Se gli altri fornitori lo richiedono, deve consentire loro di
 visitare i suoi impianti e, se del caso, deve giustificare per iscritto l’insufficienza di
 capacità.
-4 Esso tratta sollecitamente le ordinazioni degli altri fornitori nell’ordine di arrivo.
-
-Può rifiutare un’ordinazione se vi sono dubbi fondati che corrisponda all’effettivo
-bisogno del fornitore richiedente.62
 
 60
 61
-62
 
 24
 
 Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
 (RU 2014 729).
 Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
-(RU 2014 729).
 
 Servizi di telecomunicazione. O
 
-Art. 53
-
 784.101.1
+
+4 Esso tratta sollecitamente le ordinazioni degli altri fornitori nell’ordine di arrivo.
+
+Può rifiutare un’ordinazione se vi sono dubbi fondati che corrisponda all’effettivo
+bisogno del fornitore richiedente.62
+Art. 53
 
 Trasparenza
 
@@ -1705,6 +1701,7 @@ sione dell’accesso a servizi e dispositivi secondo l’articolo 11 capoverso 1
 cace deve sostenere su basi attuali (forward looking) ed è conforme alle regole
 seguenti:
 
+62
 63
 
 a.
@@ -1716,6 +1713,17 @@ b.
 si considerano i costi supplementari a lungo termine delle componenti di rete
 utilizzate e quelli che derivano esclusivamente dalla fornitura di una prestazione di accesso (long run incremental costs, LRIC);
 
+Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
+(RU 2014 729).
+Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
+(RU 2014 729).
+
+25
+
+784.101.1
+
+Telecomunicazioni
+
 c.
 
 si include un supplemento costante (constant mark up), basato su una quota
@@ -1726,15 +1734,6 @@ d.
 
 vi si aggiunge un reddito del capitale, usuale nel settore, per gli investimenti
 effettuati.
-
-Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
-(RU 2014 729).
-
-25
-
-784.101.1
-
-Telecomunicazioni
 
 3 Le prestazioni di accesso devono essere calcolate e fatturate separatamente dagli
 
@@ -1784,10 +1783,6 @@ soglia.
 2 Il prezzo soglia corrisponde ai costi di un fornitore efficace, che si compongono
 
 dei costi supplementari a breve termine delle componenti di rete utilizzate, dei costi
-supplementari a breve termine generati esclusivamente dalle prestazioni di accesso,
-nonché dai costi congiunti e dai costi comuni (short run incremental costs plus,
-SRIC+).
-
 64
 65
 
@@ -1798,9 +1793,12 @@ Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2
 
 Servizi di telecomunicazione. O
 
-Art. 54c66
-
 784.101.1
+
+supplementari a breve termine generati esclusivamente dalle prestazioni di accesso,
+nonché dai costi congiunti e dai costi comuni (short run incremental costs plus,
+SRIC+).
+Art. 54c66
 
 Formazione dei prezzi in funzione dei costi: prezzi discriminanti
 
@@ -1843,6 +1841,9 @@ nazione agli altri fornitori la possibilità di utilizzare tutti i suoi spazi ne
 all’accesso e di installarvi ed esercitarvi degli impianti.
 2 È in particolare tenuto a consentire agli altri fornitori di:
 
+66
+67
+
 a.
 
 accedere agli spazi alle sue stesse condizioni, in particolare per quanto
@@ -1865,16 +1866,6 @@ e.
 
 ricevere prestazioni di accesso per fornitori terzi.
 
-3 L’offerta di base contiene almeno l’utilizzo di uno spazio senza separazioni di tipo
-
-edile.
-4 In caso di mancanza di spazio, le superfici di collocazione non utilizzate per alme-
-
-no tre mesi devono essere immediatamente liberate.
-
-66
-67
-
 Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
 Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
 (RU 2014 729).
@@ -1882,9 +1873,16 @@ Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 201
 27
 
 784.101.1
-Art. 57
 
 Telecomunicazioni
+
+3 L’offerta di base contiene almeno l’utilizzo di uno spazio senza separazioni di tipo
+
+edile.
+4 In caso di mancanza di spazio, le superfici di collocazione non utilizzate per alme-
+
+no tre mesi devono essere immediatamente liberate.
+Art. 57
 
 Collocazione in caso di spazio limitato
 
@@ -1943,6 +1941,10 @@ seguenti:
 
 28
 
+Servizi di telecomunicazione. O
+
+784.101.1
+
 a.
 
 il differente valore degli impianti risulta dai differenti ricavi che possono
@@ -1952,10 +1954,6 @@ variabili a valle (variable downstream costs);
 b.
 
 le differenti possibilità di realizzare ricavi e i costi variabili a valle si riferiscono ai servizi e ai pacchetti di servizi proposti con i differenti impianti;
-
-Servizi di telecomunicazione. O
-
-784.101.1
 
 c.
 
@@ -2015,22 +2013,8 @@ Fatturazione del collegamento
 
 offerta di base le condizioni tecniche e commerciali concernenti la fatturazione dei
 collegamenti della rete fissa.
-2 Il prezzo stabilito in funzione dei costi ai sensi dell’articolo 11 capoverso 1 LTC è
-
-calcolato partendo dal prezzo del collegamento effettivamente chiesto dal fornitore
-che detiene una posizione dominante sul mercato:
 
 68
-
-a.
-
-deducendo i costi da lui sostenuti per la fatturazione del collegamento a tutti
-i suoi clienti; e
-
-b.
-
-aggiungendo i costi da lui sostenuti per la fatturazione del collegamento agli
-altri fornitori.
 
 Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
 (RU 2014 729).
@@ -2040,6 +2024,20 @@ Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 201
 784.101.1
 
 Telecomunicazioni
+
+2 Il prezzo stabilito in funzione dei costi ai sensi dell’articolo 11 capoverso 1 LTC è
+
+calcolato partendo dal prezzo del collegamento effettivamente chiesto dal fornitore
+che detiene una posizione dominante sul mercato:
+a.
+
+deducendo i costi da lui sostenuti per la fatturazione del collegamento a tutti
+i suoi clienti; e
+
+b.
+
+aggiungendo i costi da lui sostenuti per la fatturazione del collegamento agli
+altri fornitori.
 
 3 La fatturazione dell’accesso può essere effettuata solo dal fornitore di servizi di
 
@@ -2094,9 +2092,15 @@ nuova tecnologia che differisce sostanzialmente da quella finora in uso, si appl
 le regole seguenti:
 
 69
-70
 
 30
+
+Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
+(RU 2014 729).
+
+Servizi di telecomunicazione. O
+
+784.101.1
 
 a.
 
@@ -2114,15 +2118,8 @@ c.
 
 negli anni successivi, i costi secondo l’articolo 54 capoverso 2 sono stabiliti
 interamente sulla base del nuovo impianto. 70
-Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
-(RU 2014 729).
-Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-
-Servizi di telecomunicazione. O
 
 Art. 62
-
-784.101.1
 
 Linee affittate
 
@@ -2183,8 +2180,17 @@ i dati tecnici concernenti i sistemi di trasmissione utilizzati.
 2 Il sistema online del fornitore che detiene una posizione dominante sul mercato
 
 mette a disposizione dell’altro fornitore le informazioni seguenti:
-
+70
 71
+
+Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
+Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
+
+31
+
+784.101.1
+
+Telecomunicazioni
 
 a.
 
@@ -2198,14 +2204,6 @@ disposizione;
 c.
 
 le ubicazioni delle camere di accesso.
-
-Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-
-31
-
-784.101.1
-
-Telecomunicazioni
 
 Sezione 3: Accordi in materia d’accesso e procedure
 Art. 64
@@ -2269,6 +2267,13 @@ Notifica dell’apertura delle trattative
 1 Il fornitore che desidera stipulare un accordo concernente l’accesso può notificare
 
 per scritto all’UFCOM, quale prova, l’apertura o la ripresa di trattative in merito.
+
+32
+
+Servizi di telecomunicazione. O
+
+784.101.1
+
 2 In caso di modifiche contrattuali, si presume che le trattative siano iniziate median-
 
 te la presentazione della relativa offerta.
@@ -2280,13 +2285,6 @@ Obbligo di notifica
 
 due settimane dopo la loro conclusione. Lo stesso vale per la loro modifica o la loro
 rescissione.
-
-32
-
-Servizi di telecomunicazione. O
-
-784.101.1
-
 2 I segreti commerciali possono essere omessi in caso di lettura da parte di terzi, a
 
 condizione di offrirne un compendio altrove. Se esso è incompleto, l’UFCOM può
@@ -2326,19 +2324,6 @@ d.73 ...
 incompleta o poco chiara, concede al richiedente un breve termine supplementare
 per regolarizzarla, avvisandolo che se le lacune non saranno debitamente colmate
 entro tale termine, proporrà alla ComCom di dichiarare la richiesta irricevibile.
-Art. 71
-
-Misure cautelari
-
-Dopo il ricevimento della richiesta, la ComCom può prendere misure cautelari,
-d’ufficio o su richiesta di una delle parti, allo scopo di garantire l’accesso durante la
-procedura.
-Art. 72
-
-Commissione della concorrenza
-
-Se consultata, la Commissione della concorrenza prende posizione entro quattro
-settimane.
 
 72
 73
@@ -2352,9 +2337,22 @@ Abrogato dal n. I dell’O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 20
 33
 
 784.101.1
-Art. 73
+Art. 71
 
 Telecomunicazioni
+
+Misure cautelari
+
+Dopo il ricevimento della richiesta, la ComCom può prendere misure cautelari,
+d’ufficio o su richiesta di una delle parti, allo scopo di garantire l’accesso durante la
+procedura.
+Art. 72
+
+Commissione della concorrenza
+
+Se consultata, la Commissione della concorrenza prende posizione entro quattro
+settimane.
+Art. 73
 
 Procedura di conciliazione
 
@@ -2399,13 +2397,17 @@ Spostamento di linee e telefoni pubblici
 1 Il proprietario di un fondo di uso comune notifica per scritto al fornitore di servizi
 
 di telecomunicazione lo spostamento di linee o di telefoni pubblici, indicandone i
+34
+
+Servizi di telecomunicazione. O
+
+784.101.1
+
 motivi. Il fornitore è tenuto a pronunciarsi sulle modalità dello spostamento, sui
 costi e sulla loro copertura. Se non viene raggiunto alcun accordo in merito allo
 spostamento e alle sue modalità, il proprietario ordina lo spostamento tenendo conto
 delle indicazioni del fornitore.
 2 Di norma, i costi dello spostamento sono assunti dal fornitore. Tuttavia, il proprietario di un fondo di uso comune vi partecipa in misura adeguata, purché:
-
-34
 
 a.
 
@@ -2415,10 +2417,6 @@ esplicito desiderio;
 b.
 
 utilizzi in comune la linea per bisogni propri;
-
-Servizi di telecomunicazione. O
-
-784.101.1
 
 c.
 
@@ -2465,6 +2463,12 @@ Coutenza
 È considerato un rimborso adeguato per l’utilizzo di impianti di altri fornitori la
 parte corrispondente dei costi totali.
 
+35
+
+784.101.1
+
+Telecomunicazioni
+
 Capitolo 9: Segreto delle telecomunicazioni e protezione dei dati
 Art. 8075
 
@@ -2472,22 +2476,10 @@ Trattamento dei dati relativi al traffico e alla fattura
 
 I fornitori di servizi di telecomunicazione possono trattare i dati personali dei clienti,
 se e fino a quando sia necessario per stabilire le comunicazioni, per adempiere i loro
-obblighi secondo la legge federale del 6 ottobre 200076 sulla sorveglianza della
-corrispondenza postale e del traffico delle telecomunicazioni, nonché per ottenere il
-rimborso dovuto per le loro prestazioni.
-75
-76
-
-Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4161).
-RS 780.1
-
-35
-
-784.101.1
+obblighi secondo la legge federale del 18 marzo 201676 sulla sorveglianza della
+corrispondenza postale e del traffico delle telecomunicazioni (LSCPT), nonché per
+ottenere il rimborso dovuto per le loro prestazioni.
 Art. 81
-
-Telecomunicazioni
 
 Comunicazione dei dati relativi al traffico e alla fattura
 
@@ -2528,6 +2520,24 @@ massa sleale.
 2 Se i dati non possono essere forniti retroattivamente e con ogni probabilità le
 
 chiamate abusive o la pubblicità di massa sleale proseguiranno, il fornitore di servizi
+75
+
+76
+77
+
+36
+
+Nuovo testo giusta l’art. 73 n. 2 dell’O del 15 nov. 2017 sulla sorveglianza della
+corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018
+(RU 2018 147).
+RS 780.1
+Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4161).
+
+Servizi di telecomunicazione. O
+
+784.101.1
+
 di telecomunicazione è tenuto a raccogliere i dati necessari e a trasmettere ai clienti
 quelli cui essi hanno diritto.
 3 Se le chiamate abusive o la pubblicità di massa sleale provengono da collegamenti
@@ -2537,22 +2547,7 @@ indicare i dati al fornitore di servizi di telecomunicazione dei clienti che han
 presentato domanda in merito. Soltanto i fornitori che contribuiscono alla trasmissione sono tenuti a comunicare al fornitore di servizi di telecomunicazione dei
 clienti che ne hanno presentato domanda da quale altro fornitore provengano le
 chiamate abusive o la pubblicità di massa sleale.78
-
-77
-78
-
-36
-
-Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4161).
-Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4161).
-
-Servizi di telecomunicazione. O
-
 Art. 83
-
-784.101.1
 
 Pubblicità di massa sleale
 
@@ -2593,6 +2588,19 @@ telecomunicazione devono indicare esplicitamente ai loro clienti tale possibilit
 3 In ogni caso, essi devono garantire l’indicazione del numero chiamante per le
 
 chiamate di cui va garantita la localizzazione ai sensi degli articoli 29 capoverso 1 e
+78
+79
+
+Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4161).
+RS 241
+
+37
+
+784.101.1
+
+Telecomunicazioni
+
 90 capoverso 4, e per le chiamate al servizio di trascrizione per audiolesi conformemente all’articolo 15 capoverso 1 lettera f. Eccezion fatta per il proprio servizio
 guasti, i fornitori non devono consentire a nessun altro cliente di conoscere il numero chiamante dei clienti che hanno scelto il servizio di soppressione dell’indicazione.
 Art. 85
@@ -2606,16 +2614,7 @@ sopprimere l’indicazione del numero sull’apparecchio chiamante.
 2 Al momento di concludere il contratto di abbonamento, i fornitori di servizi di
 
 telecomunicazione devono indicare esplicitamente ai loro clienti tale possibilità.
-79
-
-RS 241
-
-37
-
-784.101.1
 Art. 86
-
-Telecomunicazioni
 
 Deviazione automatica delle chiamate
 
@@ -2651,6 +2650,18 @@ Legislazione sulla protezione dei dati
 Per quanto la presente ordinanza non disponga altrimenti, è applicabile la legge
 federale del 19 giugno 199281 sulla protezione dei dati.
 
+80
+81
+
+38
+
+Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4161).
+RS 235.1
+
+Servizi di telecomunicazione. O
+
+784.101.1
+
 Capitolo 10: Interessi nazionali preponderanti
 Sezione 1: Prestazioni in situazioni straordinarie
 Art. 90
@@ -2661,12 +2672,6 @@ Prestazioni
 
 organi incaricati di affrontare situazioni straordinarie, indicati all’articolo 91, le
 seguenti prestazioni:
-
-80
-81
-
-38
-
 a.
 
 prestazioni del servizio universale;
@@ -2682,13 +2687,6 @@ messa a disposizione di linee affittate;
 d.
 
 servizi di radiochiamata (pager).
-
-Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4161).
-RS 235.1
-
-Servizi di telecomunicazione. O
-
-784.101.1
 
 2I
 
@@ -2730,6 +2728,17 @@ Designazione dei fornitori
 1 In linea di principio, l’organo incaricato di preparare le trasmissioni in situazioni
 
 straordinarie ordina le prestazioni necessarie presso un fornitore di servizi di telecomunicazione di sua scelta, sulla base di un contratto.
+
+82
+
+RS 510.10
+
+39
+
+784.101.1
+
+Telecomunicazioni
+
 2 Se la pubblica gara è stata infruttuosa, può chiedere all’UFCOM di obbligare un
 
 fornitore a mettere a disposizione i servizi necessari.
@@ -2745,9 +2754,6 @@ Indennità
 
 zioni è stipulata in un contratto con gli organi incaricati di preparare le trasmissioni
 in situazioni straordinarie. Sono presi in considerazione i seguenti elementi di costo:
-
-82
-
 a.
 
 le tariffe ordinarie per l’utilizzazione dei servizi pubblici;
@@ -2755,14 +2761,6 @@ le tariffe ordinarie per l’utilizzazione dei servizi pubblici;
 b.
 
 le tariffe ordinarie per le reti della polizia, delle organizzazioni di salvataggio e dei servizi medici;
-
-RS 510.10
-
-39
-
-784.101.1
-
-Telecomunicazioni
 
 c.
 
@@ -2804,6 +2802,12 @@ situazioni straordinarie, sono chiamati ad assumere compiti importanti. Purché 
 metodo di trattamento prioritario delle comunicazioni lo consenta, in situazioni
 straordinarie la Centrale nazionale d’allarme può far limitare il traffico delle telecomunicazioni, conformemente al capoverso 1, per 36 ore al massimo. Ne informa
 senza indugio l’UFCOM.
+40
+
+Servizi di telecomunicazione. O
+
+784.101.1
+
 3 Se constata un sovraccarico della sua rete, un fornitore di servizi di telecomunica-
 
 zione può limitare, in parte e per 36 ore al massimo, il traffico delle telecomunicazioni. Ne informa senza indugio l’UFCOM.
@@ -2821,12 +2825,6 @@ preparano i provvedimenti di cui all’articolo 94 capoversi 1 e 2.
 
 zato a fini commerciali, la Confederazione si assume i costi dei provvedimenti
 preparatori.
-
-40
-
-Servizi di telecomunicazione. O
-
-784.101.1
 
 Sezione 3: Sicurezza e disponibilità
 Art. 96
@@ -2857,7 +2855,19 @@ nell’ambito del capoverso 1.
 3 Collabora e coordina questi lavori con l’Ufficio federale di statistica conforme-
 
 mente all’ordinanza del 30 giugno 199384 sull’organizzazione della statistica federale.
+83
+84
+
+Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4161).
+RS 431.011
+
+41
+
+784.101.1
 Art. 98
+
+Telecomunicazioni
 
 Dati raccolti dall’UFCOM
 
@@ -2869,10 +2879,6 @@ a quelli raccolti da altre autorità in applicazione del diritto federale.
 2 Raccoglie, con l’ausilio di questionari annuali sulle reti e sui servizi dei fornitori,
 
 dati riguardanti in particolare:
-
-83
-84
-
 a.
 
 le aziende stesse (segnatamente nome o ragione sociale, indirizzo e altre
@@ -2883,16 +2889,7 @@ b.
 le caratteristiche delle reti (segnatamente tipo, caratteristiche tecniche,
 numero e tipo di collegamenti, tasso di copertura della popolazione e del territorio, numero di ordini di preselezione eseguiti);
 
-Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4161).
-RS 431.011
-
-41
-
-784.101.1
 c.
-
-Telecomunicazioni
 
 i diversi tipi di servizi offerti sulle reti, le loro caratteristiche e l’utilizzazione
 che ne viene fatta (segnatamente prezzo, numero di clienti, cifra d’affari per
@@ -2947,7 +2944,13 @@ telecomunicazioni.
 2 In particolare, sono tenuti a compilare i questionari elaborati dall’UFCOM in modo
 
 esaustivo, veritiero ed entro il termine fissato.
+42
+
+Servizi di telecomunicazione. O
+
 Art. 100
+
+784.101.1
 
 Utilizzazione dei dati
 
@@ -2955,9 +2958,6 @@ I dati personali raccolti a scopi statistici possono essere messi a disposizione
 servizi pubblici o privati oppure di servizi statistici di organizzazioni internazionali
 che ne hanno bisogno per effettuare lavori nel settore della statistica, a condizione
 che:
-
-42
-
 a.
 
 siano resi anonimi non appena lo scopo del trattamento lo permette;
@@ -2971,10 +2971,6 @@ c.
 
 la forma scelta dal destinatario per pubblicare i risultati non permetta di
 identificare le persone in questione;
-
-Servizi di telecomunicazione. O
-
-784.101.1
 
 d.
 
@@ -3016,6 +3012,12 @@ dalla persona in questione oppure che essa vi abbia consentito.
 
 fonte. L’UFCOM può prevedere eccezioni.
 
+43
+
+784.101.1
+
+Telecomunicazioni
+
 Capitolo 12:
 Partecipazione alle attività dell’Unione internazionale delle
 telecomunicazioni
@@ -3027,19 +3029,7 @@ secondo l’articolo 19 della Convenzione del 22 dicembre 199285 dell’Unione i
 2 L’UFCOM può riconoscere la qualità di «membro dei Settori» (art. 19 della Con-
 
 venzione dell’UIT) agli altri fornitori di servizi di telecomunicazione nonché a
-organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizze-
-
-85
-
-RS 0.784.02
-
-43
-
-784.101.1
-
-Telecomunicazioni
-
-ra, se questi garantiscono di rispettare le esigenze dell’Unione internazionale delle
+organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’Unione internazionale delle
 telecomunicazioni.
 
 Capitolo 13: Disposizioni finali
@@ -3066,6 +3056,23 @@ Art. 107
 Modifica del diritto vigente
 
 ...89
+85
+86
+87
+88
+89
+
+44
+
+RS 0.784.02
+[RU 2001 2759 3170, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
+Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
+[RU 1998 483, 2006 4393, 2009 477, 2013 4077]
+Le mod. possono essere consultate alla RU 2007 945.
+
+Servizi di telecomunicazione. O
+
+784.101.1
 
 Sezione 3: Disposizioni transitorie
 Art. 108
@@ -3076,27 +3083,7 @@ I fornitori di servizi a valore aggiunto che, all’entrata in vigore della pres
 stabile organizzazione in uno Stato contraente della Convenzione del 16 settembre
 198890 concernente la competenza giurisdizionale e l’esecuzione delle decisioni in
 materia civile e commerciale, conformemente all’articolo 37 capoverso 2.
-
-86
-87
-88
-89
-90
-
-44
-
-[RU 2001 2759 3170, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
-Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
-[RU 1998 483, 2006 4393, 2009 477, 2013 4077]
-Le mod. possono essere consultate alla RU 2007 945.
-[RU 1991 2436, 1993 2058, 1998 1469, 2005 3567, 2007 1339]. Vedi ora la Conv. del
-30 ott. 2007 (RS 0.275.12).
-
-Servizi di telecomunicazione. O
-
 Art. 108a91
-
-784.101.1
 
 Disposizioni transitorie relative alla modifica del 2 dicembre 2016
 
@@ -3113,8 +3100,11 @@ Art. 109
 vigore il 1° gennaio 2008.
 3 L’articolo 9 entra in vigore il 1° ottobre 2008.
 
+90
 91
 
+[RU 1991 2436, 1993 2058, 1998 1469, 2005 3567, 2007 1339]. Vedi ora la Conv. del
+30 ott. 2007 (RS 0.275.12).
 Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
 
 45
