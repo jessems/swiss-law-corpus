@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.420"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/20005/de"
+version: "2018-03-01"
+source: "https://www.lexfind.ch/tolv/20009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Netznutzung elektrische Energie: Gebührentarif
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend
 die Nutzung des Netzes für elektrische Energie 1)
-Vom 4. Juli 2011 (Stand 1. Januar 2017)
+Vom 4. Juli 2011 (Stand 1. März 2018)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über
 die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -77,10 +77,12 @@ Die Tarife für elektrische Energie sind im Gebührentarif für elektrische Ener
 Die IWB können zu gross oder zu klein dimensionierte Messeinrichtungen von Netznutzerinnen und Netznutzern auf die tatsächlich bezogene Leistung jederzeit zu Lasten der Netznutzerin resp. des Netznutzers umbauen lassen. Die jährliche Höchstleistung bei einer Bezügersicherung von grösser oder gleich 300A muss mindestens 145 kW
 betragen. 3)
 8
-Beim Tarif für unterbrechbare Verbraucher wird der Netzzugang bis
-zu dreimal täglich für bis zu zwei Stunden durch IWB unterbrochen.
-Der Zeitpunkt und die Dauer der Unterbrechungen werden durch
-IWB bestimmt. Die Freigabezeit zwischen zwei aufeinander folgenden Unterbrechungen beträgt mindestens zwei Stunden. 4)
+Beim Tarif für unterbrechbare Stromlieferungen wird der Netzzugang bis zu dreimal täglich für bis zu zwei Stunden durch die IWB unterbrochen. Der Zeitpunkt und die Dauer der Unterbrechungen werden durch die IWB bestimmt. Die Freigabezeit zwischen zwei aufeinander folgenden Unterbrechungen beträgt mindestens zwei Stunden. 4)
+9
+Beim Tarif für unterbrechbare Stromlieferungen für Elektromobilitäts- und Wärmepumpenkundinnen und -kunden wird der Netzzugang
+zweimal täglich für zwei Stunden durch die IWB unterbrochen. Die
+Unterbrechungszeiten sind auf 11.30 Uhr bis 13.30 Uhr und 17.00 Uhr
+bis 19.00 Uhr festgelegt. 5)
 5
 
 § 3
@@ -113,7 +115,22 @@ Die beanspruchte viertelstündige Höchstleistung wird monatlich
 während der Normaltarifzeit ermittelt.
 1
 
+§ 2 Abs. 7 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1.
+1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+4)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+5)
+Eingefügt am 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Über gangsbestimmung siehe Anhang)
+3)
+
+2
+
+Netznutzung elektrische Energie: Gebührentarif
+
 § 6
+
+772.420
 
 Blindenergiebezug
 
@@ -121,22 +138,7 @@ Ist der Blindenergiebezug grösser als 50% des Wirkenergiebezuges,
 wird der die Hälfte des Wirkenergiebezuges übersteigende Blindenergiebezug mit 3.00 Rp./kVarh in Rechnung gestellt.
 1
 
-§ 2 Abs. 7 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1.
-1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-4)
-§ 2 Abs. 8 beigefügt durch VR-Beschluss vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-3)
-
-2
-
-Netznutzung elektrische Energie: Gebührentarif
-
 § 7
-
-772.420
 
 Steuern und Abgaben
 
@@ -150,40 +152,66 @@ Gemäss §§ 17–27 Energiegesetz vom 9. September 1998 erhebt der
 Kanton zusätzlich eine Lenkungsabgabe in Rp./kWh.
 4
 Die Finanzierung der bundesrechtlich vorgeschriebenen kostendekenden Einspeisevergütung (KEV) wird zusätzlich zu den Netznutzungsentgelten erhoben.
+5
+Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs. 3 IWBGesetz erhoben. 6)
 1
 
 § 8
 
 Gebühren und Kosten für Systemdienstleistungen, öffentliche Beleuchtung, Uhren und Leistungen
 
-Die Kosten für Leistungen an den Kanton Basel-Stadt in den Berei chen öffentliche Beleuchtung und öffentliche Uhren sowie die Finanzierung der ungedeckten Kosten der Solarstrombörse gemäss § 7
-Energiegesetz vom 9. September 1998 werden zusätzlich zu den Netznutzungsentgelten gemäss den folgenden Abs. 2 und 3 erhoben:
+Die Kosten für Leistungen an den Kanton Basel-Stadt in den Berei chen öffentliche Beleuchtung und öffentliche Uhren sowie die Finanzierung der ungedeckten Kosten für die Vergütungen von Solarstrom,
+die nicht durch den Verkauf von Solarstrom oder durch die Einspeisevergütung des Bundes gedeckt werden gemäss § 14 Abs. 4 Energiegesetz (EnG) vom 16. November 2016, werden zusätzlich zu den Netznutzungsentgelten gemäss den folgenden Abs. 2 und 3 erhoben: 7)
 2
 Kosten für öffentliche Beleuchtung und Uhren und Finanzierung der
-ungedeckten Kosten der Solarstrombörse: 5)
-a)
-Netzebene 3
-0.62 Rp./kWh
-b)
-Netzebene 5
-0.80 Rp./kWh
-c)
-Netzebene 7 (mit Leistungsmessung Zone 2)
-0.80 Rp./kWh
-d)
-Netzebene 7 (mit Leistungsmessung Zone 1)
-1.20 Rp./kWh
-e)
-Netzebene 7 (ohne Leistungsmessung)
-1.20 Rp./kWh
+ungedeckten Kosten der Vergütung von Solarstrom: 8)
+a) 9) Netzebene 3
+0.52 Rp./kWh
+b) 10) Netzebene 5
+0.70 Rp./kWh
+c) 11) Netzebene 7 (mit Leistungsmessung Zone 2)
+0.70 Rp./kWh
+d) 12) Netzebene 7 (mit Leistungsmessung Zone 1)
+1.10 Rp./kWh
+e) 13) Netzebene 7 (ohne Leistungsmessung)
+1.10 Rp./kWh
+1
+
+Eingefügt am 9. Februar 2018, in Kraft seit 1. März 2018 (KB 03.03.2018,
+Übergangsbestimmung siehe Anhang)
+Fassung vom 9. Februar 2018, in Kraft seit 1. März 2018 (KB 03.03.2018,
+Übergangsbestimmung siehe Anhang)
+8)
+Fassung vom 9. Februar 2018, in Kraft seit 1. März 2018 (KB 03.03.2018,
+Übergangsbestimmung siehe Anhang)
+9)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+10)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+11)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+12)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+13)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+6)
+
+7)
+
+3
+
+772.420
+3
+
+Energie- und Wasserversorgung
+
 f)
 …
-3
 Kosten für Systemdienstleistungen an die Swissgrid:
-- 6)
+- 14)
 Systemdienstleistung
-0.40 Rp./kWh
-1
+
+0.32 Rp./kWh
 
 II. Netznutzungsentgelt Netzebene 7 (Niederspannungsebene)
 A. Netzebene 7 ohne Leistungsmessung
@@ -196,33 +224,50 @@ mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugstel
 richten sich nach den folgenden §§ 10 bis 12.
 1
 
-§ 8 Abs. 2 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
-2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-6)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-5)
-
-3
-
-772.420
 § 10
 1
 
-Energie- und Wasserversorgung
-
 Einfachtarif
 
-Der Einfachtarif beträgt 13.10 Rp./kWh. 7)
+Der Einfachtarif beträgt 13.50 Rp./kWh. 15)
 
 § 10a
 
 Tarif für unterbrechbare Verbraucher
 
-Der Tarif für unterbrechbare Verbraucher beträgt 4.80 Rp./kWh.
-Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem
-Zeitraum ein erhöhtes Entgelt in Höhe des 6-fachen des vorgenannten Tarifs. Dies entspricht 28.80 Rp./kWh. 8)
+Für unterbrechbare Stromlieferungen gemäss § 2 Abs. 8 und Abs. 9
+beträgt der Tarif 5.20 Rp./kWh. Falls im Notfall die Unterbrechung
+aufgehoben wird, gilt in diesem Zeitraum ein erhöhtes Entgelt in
+Höhe des sechsfachen des vorgenannten Tarifs. Dies entspricht
+31.20 Rp./kWh. 16)
 1
+
+§ 10b 17)
+
+Wahltarif für die Zwischenspeicherung von eigenproduziertem Strom
+
+Kundinnen und Kunden, die ihren selbst produzierten Strom, welcher täglich zwischen 06.00 Uhr und 20.00 Uhr erzeugt wird, in das
+Netz von der IWB einspeisen, können im selben Kalenderjahr maximal die eingespeiste Strommenge zum Spartarif von 5.20 Rp./kWh zurückbeziehen.
+2
+Im Falle einer solchen Zwischenspeicherung wird für die zurückbezogene Strommenge zusätzlich eine Servicegebühr in Höhe von
+5.00 Rp./kWh verrechnet.
+3
+Wird aus dem Netz der IWB mehr Strom bezogen, als zwischengespeichert wurde, wird die zusätzlich bezogene Strommenge zum Einfachtarif von 13.50 Rp./kWh verrechnet.
+1
+
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+16)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+17)
+Eingefügt am 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Über gangsbestimmung siehe Anhang)
+14)
+
+15)
+
+4
+
+Netznutzung elektrische Energie: Gebührentarif
 
 § 11
 1
@@ -230,22 +275,25 @@ Zeitraum ein erhöhtes Entgelt in Höhe des 6-fachen des vorgenannten Tarifs. Di
 Doppeltarif
 
 Der Doppeltarif beträgt
-a) 9) als Normaltarif
-b) 10) als Spartarif
+a) 18) als Normaltarif
+b) 19) als Spartarif
 
 § 12
 
-14.40 Rp./kWh
-4.80 Rp./kWh
+772.420
+
+14.80 Rp./kWh
+5.20 Rp./kWh
 
 Minimalentgelt
 
-Für jede Bezugsstelle werden mindestens CHF 8 pro Monat in Rechnung gestellt.
+Für jede Bezugsstelle werden mindestens CHF 10 pro Monat in
+Rechnung gestellt. 20)
 1
 
 B. Netzebene 7 mit Leistungsmessung
-1. … 11)
-§ 13 12)
+1. … 21)
+§ 13 22)
 
 Definition
 
@@ -253,53 +301,58 @@ Die Bestimmungen dieser Netzebene kommen beim Verteilnetz kleiner 1'000 Volt AC 
 folgenden §§ 14 bis 16.
 1
 
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-9)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-10)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-11)
-Abschnittstitel 1 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam
-seit 1. 1. 2013).
-12)
-§ 13 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
-2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-7)
-
-8)
-
-4
-
-Netznutzung elektrische Energie: Gebührentarif
-
 § 14
 1
-
-772.420
 
 Doppeltarif
 
 Der Doppeltarif beträgt
-a) 13) als Normaltarif bis und mit 40'000 kWh
-b) 14) als Normaltarif ab 40'000 kWh
-c) 15) als Spartarif bis und mit 40'000 kWh
-d) 16) als Spartarif ab 40'000 kWh
+a) 23) als Normaltarif bis und mit 40'000 kWh
+b) 24) als Normaltarif ab 40'000 kWh
+c) 25) als Spartarif bis und mit 40'000 kWh
+d) 26) als Spartarif ab 40'000 kWh
 
 8.40 Rp./kWh
 5.20 Rp./kWh
 4.00 Rp./kWh
 2.80 Rp./kWh
 
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+19)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+20)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+21)
+Abschnittstitel 1 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam
+seit 1. 1. 2013).
+22)
+§ 13 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+23)
+Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
+24)
+Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
+25)
+Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
+26)
+Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
+18)
+
+5
+
+772.420
+
+Energie- und Wasserversorgung
+
 § 15
 1
 
 Die viertelstündige monatliche Höchstleistung beträgt:
-a) 17) bis und mit 27 MW
-9.90 CHF/kW
-b) 18) ab 27 MW
-6.60 CHF/kW
+a) 27) bis und mit 27 MW
+11.20 CHF/kW
+b) 28) ab 27 MW
+7.90 CHF/kW
 
 § 16
 
@@ -309,54 +362,20 @@ Für jede Bezugsstelle werden mindestens CHF 50 pro Monat in
 Rechnung gestellt.
 1
 
-2. … 19)
-§ 17 20)
+2. … 29)
+§ 17 30)
 
 Definition
 
-§ 18 21)
+§ 18 31)
 
 Doppeltarif
 
-§ 19 22)
+§ 19 32)
 
 Leistungstarif
 
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-15)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-16)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-17)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-18)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-19)
-Abschnitt 2 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1.
-1. 2013).
-20)
-§ 17 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
-2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-21)
-§ 18 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
-2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-22)
-§ 19 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
-2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-13)
-
-14)
-
-5
-
-772.420
-§ 20 23)
-
-Energie- und Wasserversorgung
+§ 20 33)
 
 Minimalentgelt
 
@@ -370,20 +389,51 @@ Baustellen und temporäre Netznutzerinnen und Netznutzer werden
 immer auf der Netzebene 7 mit Energie versorgt.
 1
 
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+28)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+29)
+Abschnitt 2 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1.
+1. 2013).
+30)
+§ 17 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+31)
+§ 18 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+32)
+§ 19 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+33)
+§ 20 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+27)
+
+6
+
+Netznutzung elektrische Energie: Gebührentarif
+
 § 22
+
+772.420
 
 Einfachtarif
 
 Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit
 einer Bezugstelle mit einer Bezügersicherung bis und mit 100A wird
-ein Einfachtarif festgelegt. Er beträgt 13.10 Rp./kWh. 24)
+ein Einfachtarif festgelegt. Er beträgt 13.50 Rp./kWh. 34)
 1
 
 § 23
 
 Minimalentgelt
 
-Für jede Bezugsstelle werden mindestens CHF 8 pro Monat in Rechnung gestellt.
+Für jede Bezugsstelle werden mindestens CHF 10 pro Monat in
+Rechnung gestellt. 35)
 1
 
 § 24
@@ -404,18 +454,18 @@ IWB mit den Netznutzerinnen und Netznutzern individuelle Pauschalen pro Bezugste
 Änderungen der vereinbarten Bezugssituation sind den IWB schriftlich zu melden.
 1
 
-§ 20 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
-2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-24)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-23)
+34)
 
-6
+35)
+
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+
+7
 
 772.420
 
-Netznutzung elektrische Energie: Gebührentarif
+Energie- und Wasserversorgung
 
 III. Netznutzungsentgelt Netzebene 5 (Mittelspannungsebene)
 § 26
@@ -433,8 +483,8 @@ die Netznutzerinnen und Netznutzer die Energie direkt ab Mittelspannung (11'700 
 Doppeltarif
 
 Der Doppeltarif beträgt:
-a) 25) als Normaltarif
-b) 26) als Spartarif
+a) 36) als Normaltarif
+b) 37) als Spartarif
 
 § 28
 
@@ -443,10 +493,12 @@ b) 26) als Spartarif
 
 Leistungstarif
 
-Die viertelstündige monatliche Höchstleistung wird mit 6.80
-CHF/kW verrechnet. 27)
+Die viertelstündige monatliche Höchstleistung wird mit
+7.90 CHF/kW verrechnet. 38)
 2
-Beim Tarif für unterbrechbare Verbraucher kommt der Leistungstarif nur bei Notbetrieb zur Anwendung. Andernfalls wird kein Leistungsentgelt erhoben. 28)
+Beim Tarif für unterbrechbare Stromlieferungen gemäss § 2 Abs. 8
+und 9 kommt der Leistungstarif nur bei Notbetrieb zur Anwendung.
+Andernfalls wird kein Leistungsentgelt erhoben. 39)
 1
 
 § 29
@@ -468,36 +520,36 @@ mit Transformierung nutzen. Die Tarife richten sich nach den folgenden §§ 31 b
 1
 
 Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-26)
 Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-27)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-28)
-§ 28 Abs. 2 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1.
-1. 2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
-Siehe diesbezüglich Anhang.
-25)
+38)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+39)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+36)
 
-7
+37)
+
+8
 
 772.420
+
+Netznutzung elektrische Energie: Gebührentarif
+
 § 31
 1
-
-Energie- und Wasserversorgung
 
 Doppeltarif
 
 Der Doppeltarif beträgt:
-a) 29) als Normaltarif
-b) 30) als Spartarif
+a) 40) als Normaltarif
+b) 41) als Spartarif
 
 § 32
 
 Leistungstarif
 
 Die viertelstündige monatliche
-4.00 CHF/kW verrechnet. 31)
+4.80 CHF/kW verrechnet. 42)
 1
 
 § 33
@@ -542,21 +594,21 @@ Schlussbestimmung
 
 Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
 Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-31)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-29)
+42)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+40)
 
-30)
+41)
 
-8
-
-Netznutzung elektrische Energie: Gebührentarif
+9
 
 772.420
 
+Energie- und Wasserversorgung
+
 Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt werden die Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend Netznutzungsentgelte vom 10. Dezember 2010 aufgehoben.
 
-9
+10
 
 Netznutzung elektrische Energie: Gebührentarif
 
@@ -573,7 +625,8 @@ Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser
 Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt
 in einen Anteil vor dem 1. Januar 2014, der zu den damals gültigen Tarifen
 in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2014,
-welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung
+gestellt wird.
 
 Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom 27. 6.
 2014 (wirksam seit 1. 1. 2015) betreffend § 2, § 8 Abs. 3, §§ 10, 10a,
@@ -583,7 +636,8 @@ Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser
 Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt
 in einen Anteil vor dem 1. Januar 2015, der zu den damals gültigen Tarifen
 in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2015,
-welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung
+gestellt wird.
 
 Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom 2. 7.
 2015 (wirksam seit 1. 1. 2016) betreffend § 8 Abs. 2 und 3, §§ 10, 10a,
@@ -604,5 +658,28 @@ Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser
 Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt
 in einen Anteil vor dem 1. Januar 2017, der zu den damals gültigen Tarifen
 in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2017,
-welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung
+gestellt wird.
 1
+
+772.420 Anhang 1
+
+Energie- und Wasserversorgung
+
+Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 21. 6.
+2017 (in Kraft seit 1. 1. 2018) betreffend § 2 Abs. 8 und 9, § 8 Abs. 2 und
+3, §§ 10, 10a, 10b, 11, 12, 15, 22, 23, 28 und 32:
+
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser
+Änderung getätigt wurden, beruht auf der Annahme eines
+gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
+Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2018, der zu den
+damals gültigen Tarifen in Rechnung gestellt wird, und in einen Anteil
+nach dem 1. Januar 2018, welcher mit den in dieser Änderung
+festgelegten Tarifen in Rechnung gestellt wird.
+
+Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 9. 2. 2018
+(in Kraft seit 1. 3. 2018) betreffend § 7 Abs. 5:
+Die Bestimmung gemäss § 7 Abs. 5 ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat Februar 2018 folgt, anzuwenden.
+
+2
