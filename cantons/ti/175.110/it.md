@@ -1,247 +1,125 @@
 ---
 jurisdiction: "TI"
 number: "175.110"
-title: "Decreto esecutivo concernente le tasse per le prestazioni dell’Ufficio di statistica (Ustat)"
+title: "Regolamento concernente le tasse per le prestazioni dell’Ufficio di statistica"
 lang: "it"
-version: "1998-10-13"
-source: "https://www.lexfind.ch/tolv/104381/it"
+version: "2018-03-02"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/601"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20034"
-format: "pdf"
+format: "portal-html"
 ---
 
-10.2.8.2.2
-Decreto esecutivo
+Regolamento
+
 concernente le tasse per le prestazioni dell’Ufficio di statistica
-(Ustat)
-(del 1° aprile 1998)
+
+(del 28 febbraio 2018)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 2 del Decreto legislativo concernente le tasse per le prestazioni di servizi statistici
-dell’Ufficio di statistica del 24 giugno 1997;
-vista la legge concernente le competenze organizzative del Consiglio di Stato e dei suoi
-dipartimenti del 25 giugno 1928,
+
+viste
+
+- la legge sulla statistica cantonale del 22 settembre 2009 (LStaC),
+- la legge delle biblioteche dell’11 marzo 1991 ed il relativo regolamento del 19 maggio 1993,
+- la legge concernente le competenze organizzative del Consiglio di Stato e dei suoi dipartimenti del 25 giugno 1928,
+
 decreta:
-Campo di applicazione
-Art. 1
-Il presente decreto e gli allegati 1 a 3 disciplinano le tasse per i servizi prestati in campo
-statistico dall’Ufficio di statistica (Ustat). Per servizio si intende:
-a) la fornitura di risultati e fondamenti statistici sottoforma di:
-- pubblicazioni
-- elaborati non pubblicati o pubblicati in forma diversa da quella richiesta
-b) l’elaborazione di risultati statistici secondo esigenze particolari
-c) la realizzazione di analisi speciali
-d) la prestazione di consulenza.
-Obbligo di pagare le tasse
-1Chi ricorre ad una delle prestazioni indicate nell’art. 1 è tenuto a pagare una tassa
-Art. 2
-(allegato 1) e le spese (allegato 2).
-2Se la tassa per una prestazione è dovuta da più persone, queste rispondono solidalmente.
-Supplemento
-Art. 3
-Per le prestazioni richieste d’urgenza o fuori dal normale orario di lavoro può essere
-richiesto un supplemento fino al 50% della tassa.
-Spese
-Art. 4
-Sono considerate spese i costi addizionali occorsi per le prestazioni di cui all’art. 1
-(allegato 2).
-1
 
-Incasso, fatturazione e preventivo
-2
-1L’Ustat può procedere all’incasso immediato degli importi relativi ai servizi prestati.
-Art. 5
-2In caso di fatturazione l’Ustat preleva un importo minimo di fr. 10.--.
-3Qualora si preveda che le tasse e le spese richieste per una prestazione superino l’importo di
-300.-- fr., l’Ustat ne informa anticipatamente il richiedente. In tal caso la prestazione deve essere
-richiesta per iscritto.
-Anticipazione
-Art. 6
-In casi giustificati (ad esempio domicilio all’estero, morosità, ecc.), l’Ustat può esigere
-un’adeguata anticipazione.
-Esenzione e riduzione delle tasse e spese
-1Sono concesse esenzioni o riduzioni delle tasse e delle spese a singoli utenti o a
-Art. 7
-gruppi di utenti secondo quanto stabilito all’allegato 3.
-2La consultazione, ossia l’utilizzazione del centro di documentazione statistica, è gratuita.
-Citazione della fonte
-1
-2
+###### Art. 1 Campo di applicazione
 
-Nota marginale modificata dal DE 7.10.1998: in vigore dal 13.10.1998 - BU 1998, 307.
-Art. modificato dal DE 7.10.1998: in vigore dal 13.10.1998 - BU 1998, 307.
+Il presente regolamento disciplina le tasse per le prestazioni statistiche dell’Ufficio di statistica (in seguito Ufficio), che comprendono:
 
-1
+- a) la fornitura di risultati e fondamenti statistici sotto forma di pubblicazioni su supporto cartaceo;
+- b) l’elaborazione di risultati statistici secondo esigenze particolari e/o articolate;
+- c) la realizzazione di analisi speciali e ricerche;
+- d) le perizie e le prestazioni di consulenza approfondita.
 
-Art. 8
-Il destinatario dei dati statistici è tenuto a menzionare la fonte al momento della loro
-utilizzazione.
-Entrata in vigore
-Art. 9
-Il presente decreto esecutivo è pubblicato, unitamente ai suoi allegati, nel Bollettino
-3
-ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra immediatamente in vigore.
+###### Art. 2 Tasse
 
-Pubblicato nel BU 1998, 87.
-4
+<sup>1</sup> Le prestazioni elencate nell’art. 1 sono soggette alle seguenti tasse:
 
-Allegato 1
-Tariffe delle tasse
-1. Pubblicazioni
-Stampati e supporti dati
-informatici
+- a) pubblicazioni: i prezzi sono stabiliti dall’Ufficio e sono disponibili sul sito Internet dell’Ufficio;
+- b) prestazioni di natura bibliotecaria: le tasse sono stabilite dal Sistema bibliotecario ticinese;
+- c) lavori di ricerca, elaborazione, analisi e consulenza approfondita: le tasse sono calcolate su base oraria secondo i seguenti parametri:
+- personale amministrativo: fr. 55.-
+- personale scientifico: fr. 100.-
 
-L’elenco aggiornato dei
-prezzi è disponibile
-presso l’Ustat
-fr. --.50 per A4
-fr. 1.-- per A3
+<sup>2</sup> Se la tassa per una prestazione è dovuta da più persone, queste rispondono solidalmente.
 
-Carte e rappresentazioni
-grafiche
+###### Art. 3 Spese
 
-2. Altre prestazioni di servizio
-I lavori di ricerca, elaborazione, analisi e consulenza sono calcolati in base alla tariffa oraria
-secondo i seguenti parametri.
-Personale amministrativo:
-fr. 40.-- l’ora
-Personale accademico:
-fr. 70.-- l’ora
-3. Prestazioni urgenti: supplemento fino ad un
-di tassa
-massimo del 50%
-5
+Sono considerate spese i costi addizionali occorsi per le prestazioni statistiche di cui all’art. 1 secondo i seguenti criteri:
 
-Allegato 2
-Tariffe delle spese
-1. Fotocopie e tabulati
+- a) per fotocopie e tabulati le spese sono di 0.20 franchi per pagina A4 e di 0.30 franchi per pagina A3. Se le fotocopie o le stampe sono realizzate dal personale dell’Ufficio, a questi va aggiunto il tempo di lavoro ai sensi dell’art. 2 lett. c).
+- b) per le spese di recapito fanno stato le tariffe applicate dalla Posta svizzera. Per le spese di telecomunicazione fanno stato le tariffe applicate da Swisscom.
 
-- eseguiti dal richiedente
+###### Art. 4 Incasso, fatturazione e preventivo
 
-A4: fr. 0,20
-A3: fr. 0,30
-- eseguiti dal personale Ustat A4: fr. 0,40
-A3: fr. 0,60
-2. Fax
-A4: fr. 1.-A3: fr. 2.-3. Acquisto di supporti informatici (dischetti)
-fr. 5.-Per evitare la spesa, i dischetti devono essere forniti dal
-committente o restituiti all’Ustat subito dopo l’uso.
-4. Tasse di recapito
-tariffe de La
-Posta o
-corriere
-5. Spese di telecomunicazione
-tariffe
-Swisscom
-6. Costi di sollecitazione in 1. sollecito
-fr. 5.-caso di presa in prestito:
-2. sollecito e seguenti:
-fr. 10.-6
+<sup>1</sup> L’Ufficio può procedere all’incasso immediato degli importi relativi ai servizi prestati.
 
-Allegato 3
-Riduzioni ed esenzioni dalle tasse e dalle spese
-1. Fotocopie, tabulati, fax:
+<sup>2</sup> In caso di fatturazione l’Ufficio preleva un importo minimo di 10 franchi.
 
-riduzione del 10% a partire dal 10° esemplare
+<sup>3</sup> L’Ufficio informa anticipatamente il richiedente a proposito del costo di ogni prestazione statistica, allestendo un preventivo delle tasse e delle spese.
 
-3
+<sup>4</sup> In casi giustificati l’Ufficio può esigere un adeguato anticipo.
 
-Entrata in vigore: 3 aprile 1998 - BU 1998, 87.
-Allegato modificato dal DE 7.10.1998: in vigore dal 13.10.1998 - BU 1998, 307.
-5
-Allegato modificato dal DE 7.10.1998: in vigore dal 13.10.1998 - BU 1998, 307.
-6
-Allegato modificato dal DE 7.10.1998: in vigore dal 13.10.1998 - BU 1998, 307.
-4
+###### Art. 5 Esenzione e riduzione delle tasse e spese
 
-2
+Sono concesse esenzioni o riduzioni delle tasse e delle spese a singoli utenti o a gruppi di utenti secondo quanto stabilito nell’allegato.
 
-riduzione del 20% a partire dal 30° esemplare
-2. Consultazione (utilizzazione del centro di documentazione statistica) gratuita
-3. Tempo di lavoro esente da pagamento
-Sono esenti da pagamento quelle prestazioni di servizio di cui al punto 2 dell’allegato 1 che
-richiedono un tempo di lavoro inferiore a 30 minuti.
-4. Riduzioni ed esenzioni per gruppi di utenti
-Gruppi di utenti
+###### Art. 6 Citazione della fonte
 
-Autorità
-Federali
-Cantonali
-Consiglio di Stato
-Gran Consiglio
-Unità amministrative
-Federali, di altri cantoni e
-comuni
-Uffici di statistica
-Altri
-Cantonali e comunali
-ticinesi
-Insegnamento
-Scuole di tutti i gradi
-Insegnanti e allievi di tutti i
-gradi
-Altri
-Organi d’informazione
-Biblioteche/Centri di
-documentazione
-Librerie
-1 A carico della Cancelleria
-dello Stato
+Il destinatario dei dati statistici è tenuto a menzionare la fonte al momento della loro utilizzazione.
 
-Percentuale di tasse da riscuotere
-Pubblicazioni
-Fornitura di
-Analisi
-risultati statistici
-speciali
-0
+###### Art. 7 Abrogazione
 
-0
+Il decreto esecutivo concernente le tasse per le prestazioni dell’Ufficio di statistica del 1° aprile 1998 è abrogato.
 
-0
+###### Art. 8 Entrata in vigore
 
-0
-501
+Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore immediatamente[^1]
 
-0
-0
+Pubblicato nel BU **2018**, 85.
 
-0
-0
+# Allegato Esenzione e riduzione dalle tasse e dalle spese
 
-0
-80
-50
+- 1. Consultazione presso il Centro di informazione e documentazione statistica (CIDS)
 
-0
-80
-0
+  La consultazione delle raccolte documentarie del CIDS è gratuita.
 
-80
-100
-100
+- 2. Tempo di lavoro esente da pagamento
 
-50
-50
+  Sono esenti da pagamento quelle prestazioni di servizio di cui all’art. 1 del presente regolamento che richiedono un tempo di lavoro inferiore a 15 minuti.
 
-50
-50
+- 3. Gratuità delle prestazioni di servizio a scopo promozionale o di diffusione della cultura statistica
 
-100
-100
+  L’Ufficio può distribuire in forma gratuita degli esemplari delle proprie pubblicazioni su supporto cartaceo a scopo promozionale, quale scambio con altri fornitori di pubblicazioni (per esempio uffici di statistica) o quale compenso simbolico per alcune categorie di utenti o collaboratori (per esempio autori di articoli e fornitori di dati).
 
-0
-0
+  L’Ufficio può rinunciare alla riscossione delle tasse per le prestazioni di servizio soggette a pagamento se vi è uno scopo promozionale o di diffusione della cultura statistica (p.es. partecipazione a presentazioni o eventi), oppure quale scambio di prestazioni con altri fornitori e enti.
 
-50
-100
+- 4. Riduzioni ed esenzioni per gruppi di utenti
 
-100
-100
+| **Percentuale di riduzione sulle tasse da riscuotere** | **Tipo di prestazione** |  |  |  |
+|---|---|---|---|---|
+| **Gruppi di utenti** | Pubblicazioni su carta | Elaborazione di risultati statistici | Analisi speciali, ricerche | Perizie e consulenza approfondita |
+| **Autorità** |  |  |  |  |
+| Cantonali ticinesi |  |  |  |  |
+| Consiglio di Stato | 100 | 100 | 100 | 100 |
+| Gran Consiglio | 50 | 100 | 100 | 100 |
+| Municipi ticinesi | 50 | 100 | 0 | 0 |
+| Federali, di altri cantoni e comuni | 50 | 0 | 0 | 0 |
+| **Unità amministrative** |  |  |  |  |
+| Cantonali e comunali ticinesi | 50 | 100 | 0 | 0 |
+| Federali e di altri cantoni e comuni |  |  |  |  |
+| Uffici di statistica | 100 | 0 | 0 | 0 |
+| Altri | 50 | 0 | 0 | 0 |
+| **Altri** |  |  |  |  |
+| Scuole, docenti e allievi di tutti i gradi | 50 | 100 | 0 | 0 |
+| Pensionati e beneficiari di rendita (AVS ecc.) | 50 | 0 | 0 | 0 |
+| Organi di informazione e giornalisti | 50 | 100 | 0 | 0 |
+| Biblioteche/Centri di documentazione | 100 | 0 | 0 | 0 |
+| Librerie | 25 | 0 | 0 | 0 |
 
-75
-
-100
-
-100
-
-3
+[^1]: Entrata in vigore: 2 marzo 2018 - BU 2018, 85.
