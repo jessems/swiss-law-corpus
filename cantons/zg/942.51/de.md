@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.51"
 title: "Kantonale Sprengstoffverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/942.51/versions/651/show_as_json"
+version: "2018-03-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/942.51/versions/1794/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Sprengstoffverordnung
 
 (KSprstV)
 
-Vom 25. Oktober 2011 (Stand 1. Januar 2012)
+Vom 25. Oktober 2011 (Stand 3. März 2018)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -33,8 +33,8 @@ beschliesst:
 
 <sup>2</sup> Die Polizei entscheidet über die Erteilung einer Bewilligung nach Anhörung:
 
-- a) der Standortgemeinde, der Baudirektion, des Amts für Feuerschutz und des Amt für Wirtschaft und Arbeit für Sprengmittellager und Verbrauchermagazine,
-- b) des Amts für Feuerschutz für den Verkauf von Sprengmitteln, pyrotechnischen Gegenständen der Kategorien P1, P2 und P3[^4] und Schiesspulver.
+- a) \* der Standortgemeinde, der Baudirektion, der Gebäudeversicherung Zug und des Amts für Wirtschaft und Arbeit für Sprengmittellager und Verbrauchermagazine,
+- b) \* der Gebäudeversicherung Zug für den Verkauf von Sprengmitteln, pyrotechnischen Gegenständen der Kategorien P1, P2 und P3[^4] und Schiesspulver.
 
 ###### § 3 Ausnahmebewilligung für die Verwendung von Schiesspulver
 
@@ -49,11 +49,11 @@ beschliesst:
 
 ###### § 4 Feuerwerkskörper und pyrotechnische Gegenstände der Kategorien T1 und T2
 
-<sup>1</sup> Das Amt für Feuerschutz vollzieht die Bestimmungen der Bundesgesetzgebung betreffend Feuerwerkskörper der Kategorien 1 – 4 sowie pyrotechnische Gegenstände zu gewerblichen Zwecken der Kategorien T1 und T2.
+<sup>1</sup> Die Gebäudeversicherung Zug vollzieht die Bestimmungen der Bundesgesetzgebung betreffend Feuerwerkskörper der Kategorien 1 – 4 sowie pyrotechnische Gegenstände zu gewerblichen Zwecken der Kategorien T1 und T2. \*
 
-<sup>2</sup> Bewilligungsgesuche sind dem Amt für Feuerschutz unter Beilage eines Handlungsfähigkeitszeugnisses und eines Strafregisterauszugs mindestens 30 Tage im Voraus einzureichen.
+<sup>2</sup> Bewilligungsgesuche sind der Gebäudeversicherung Zug unter Beilage eines Handlungsfähigkeitszeugnisses und eines Strafregisterauszugs mindestens 30 Tage im Voraus einzureichen. \*
 
-<sup>3</sup> Das Amt für Feuerschutz kann mit Genehmigung der Sicherheitsdirektion genau definierte Vollzugsaufgaben und Vollzugskompetenzen an die gemeindlichen Feuerschauen delegieren.
+<sup>3</sup> Die Gebäudeversicherung Zug kann mit Genehmigung der Sicherheitsdirektion genau definierte Vollzugsaufgaben und Vollzugskompetenzen an die gemeindlichen Feuerschauen delegieren. \*
 
 ###### § 5 Arbeitnehmerschutz
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Die Rechtspflege richtet sich nach dem Verwaltungsrechtspflegegesetz[^5].
 
-<sup>2</sup> Gegen Entscheide der Polizei, des Amts für Feuerschutz und des Amts für Wirtschaft und Arbeit kann Einsprache erhoben werden.
+<sup>2</sup> Gegen Entscheide der Polizei, der Gebäudeversicherung Zug und des Amts für Wirtschaft und Arbeit kann Einsprache erhoben werden. \*
 
 ###### § 7 Aufhebung bisherigen Rechts
 
@@ -80,12 +80,24 @@ GS 31, 275
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 25.10.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 275 |
+| 27.02.2018 | 03.03.2018 | § 2 Abs. 2, a) | geändert | GS 2018/008 |
+| 27.02.2018 | 03.03.2018 | § 2 Abs. 2, b) | geändert | GS 2018/008 |
+| 27.02.2018 | 03.03.2018 | § 4 Abs. 1 | geändert | GS 2018/008 |
+| 27.02.2018 | 03.03.2018 | § 4 Abs. 2 | geändert | GS 2018/008 |
+| 27.02.2018 | 03.03.2018 | § 4 Abs. 3 | geändert | GS 2018/008 |
+| 27.02.2018 | 03.03.2018 | § 6 Abs. 2 | geändert | GS 2018/008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.10.2011 | 01.01.2012 | Erstfassung | GS 31, 275 |
+| § 2 Abs. 2, a) | 27.02.2018 | 03.03.2018 | geändert | GS 2018/008 |
+| § 2 Abs. 2, b) | 27.02.2018 | 03.03.2018 | geändert | GS 2018/008 |
+| § 4 Abs. 1 | 27.02.2018 | 03.03.2018 | geändert | GS 2018/008 |
+| § 4 Abs. 2 | 27.02.2018 | 03.03.2018 | geändert | GS 2018/008 |
+| § 4 Abs. 3 | 27.02.2018 | 03.03.2018 | geändert | GS 2018/008 |
+| § 6 Abs. 2 | 27.02.2018 | 03.03.2018 | geändert | GS 2018/008 |
 
 [^1]: SR 941.41
 [^2]: SR 941.411
