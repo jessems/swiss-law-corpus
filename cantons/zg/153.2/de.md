@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/108375/de"
+version: "2018-03-03"
+source: "https://www.lexfind.ch/tolv/108380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 1. Januar 2018)
+Vom 9. Dezember 1998 (Stand 3. März 2018)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwal­
@@ -125,8 +125,7 @@ Direktionssekretariat
 153.2
 4. * …
 5. * …
-6.
-Amt für Feuerschutz
+6. * …
 7.
 Strassenverkehrsamt
 8. * Amt für Zivilschutz und Militär
@@ -391,6 +390,7 @@ Beschluss
 27.06.2017
 27.06.2017
 27.06.2017
+27.02.2018
 
 6
 
@@ -399,24 +399,28 @@ Inkrafttreten
 01.12.2017
 01.01.2018
 01.12.2017
+03.03.2018
 
 Element
 § 4 Abs. 2
 § 7 Abs. 1, 3.
 § 7 Abs. 3
 § 7 Abs. 3
+§ 6 Abs. 1, 6.
 
 Änderung
 geändert
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2016/053
 GS 2017/028
 GS 2017/077
 GS 2017/028
+GS 2018/007
 
 153.2
 
@@ -446,6 +450,7 @@ Erlass
 § 6 Abs. 1, 4.
 § 6 Abs. 1, 5.
 § 6 Abs. 1, 5.
+§ 6 Abs. 1, 6.
 § 6 Abs. 1, 8.
 § 6 Abs. 1, 9.
 § 6 Abs. 1, 10.
@@ -457,7 +462,6 @@ Erlass
 § 7 Abs. 1, 5.
 § 7 Abs. 1, 6.
 § 7 Abs. 1, 8.
-§ 7 Abs. 2
 
 Beschluss
 09.12.1998
@@ -484,6 +488,7 @@ Beschluss
 12.05.2015
 17.12.2002
 12.05.2015
+27.02.2018
 26.09.2006
 26.09.2006
 12.05.2015
@@ -495,7 +500,6 @@ Beschluss
 08.06.2004
 11.11.2008
 11.11.2008
-08.06.2004
 
 Inkrafttreten
 01.01.1999
@@ -522,6 +526,7 @@ Inkrafttreten
 01.06.2015
 01.01.2003
 01.06.2015
+03.03.2018
 01.01.2007
 01.01.2007
 01.06.2015
@@ -533,7 +538,6 @@ Inkrafttreten
 01.01.2004
 01.01.2009
 01.01.2009
-01.01.2004
 
 Änderung
 Erstfassung
@@ -560,6 +564,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 eingefügt
@@ -570,7 +575,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
 aufgehoben
 
 GS Fundstelle
@@ -598,6 +602,7 @@ GS 30, 795
 GS 2015/013
 GS 27, 611
 GS 2015/013
+GS 2018/007
 GS 28, 793
 GS 28, 793
 GS 2015/013
@@ -609,12 +614,12 @@ GS 2014/009
 GS 28, 107
 GS 29, 961
 GS 29, 961
-GS 28, 107
 
 7
 
 153.2
 Element
+§ 7 Abs. 2
 § 7 Abs. 3
 § 7 Abs. 3
 § 8 Abs. 1, 5.
@@ -623,24 +628,28 @@ Element
 8
 
 Beschluss
+08.06.2004
 27.06.2017
 27.06.2017
 06.04.2004
 24.06.2008
 
 Inkrafttreten
+01.01.2004
 01.12.2017
 01.01.2018
 01.05.2004
 01.01.2008
 
 Änderung
+aufgehoben
 eingefügt
 aufgehoben
 geändert
 geändert
 
 GS Fundstelle
+GS 28, 107
 GS 2017/028
 GS 2017/077
 GS 28, 73
