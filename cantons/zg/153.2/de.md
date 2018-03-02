@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1706/show_as_json"
+version: "2018-03-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1791/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ämterzuteilung
 
-Vom 9. Dezember 1998 (Stand 1. Januar 2018)
+Vom 9. Dezember 1998 (Stand 3. März 2018)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -92,7 +92,7 @@ beschliesst:
 - 3. \* Amt für Migration
 - 4. \* …
 - 5. \* …
-- 6. Amt für Feuerschutz
+- 6. \* …
 - 7. Strassenverkehrsamt
 - 8. \* Amt für Zivilschutz und Militär
 - 9. \* …
@@ -188,6 +188,7 @@ GS 26, 251
 | 27.06.2017 | 01.12.2017 | § 7 Abs. 1, 3. | aufgehoben | GS 2017/028 |
 | 27.06.2017 | 01.12.2017 | § 7 Abs. 3 | eingefügt | GS 2017/028 |
 | 27.06.2017 | 01.01.2018 | § 7 Abs. 3 | aufgehoben | GS 2017/077 |
+| 27.02.2018 | 03.03.2018 | § 6 Abs. 1, 6. | aufgehoben | GS 2018/007 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -217,6 +218,7 @@ GS 26, 251
 | § 6 Abs. 1, 4. | 12.05.2015 | 01.06.2015 | aufgehoben | GS 2015/013 |
 | § 6 Abs. 1, 5. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
 | § 6 Abs. 1, 5. | 12.05.2015 | 01.06.2015 | aufgehoben | GS 2015/013 |
+| § 6 Abs. 1, 6. | 27.02.2018 | 03.03.2018 | aufgehoben | GS 2018/007 |
 | § 6 Abs. 1, 8. | 26.09.2006 | 01.01.2007 | geändert | GS 28, 793 |
 | § 6 Abs. 1, 9. | 26.09.2006 | 01.01.2007 | aufgehoben | GS 28, 793 |
 | § 6 Abs. 1, 10. | 12.05.2015 | 01.06.2015 | eingefügt | GS 2015/013 |
