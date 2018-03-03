@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "100.100"
 title: "Verfassung des Kantons Schwyz"
 lang: "de"
-version: "2015-03-08"
-source: "https://www.lexfind.ch/tolv/86162/de"
+version: "2018-03-04"
+source: "https://www.lexfind.ch/tolv/188274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17525"
 format: "pdf-layout"
 ---
@@ -348,6 +348,24 @@ Die Amtssprache ist Deutsch.
 
 <sup>3</sup> Kanton, Bezirke und Gemeinden gewährleisten einen einfachen Zugang zu ihrer Verwaltung und halten sich an das Öffentlichkeitsprinzip.
 
+###### § 45a[^3] Offenlegungspflichten
+
+<sup>1</sup> Alle Parteien und politische Gruppierungen, Kampagnenkomitees, Lobbyorganisationen und sonstige Organisationen, die sich an Abstimmungskämpfen sowie Wahlen beteiligen, die in die Kompetenz von Kanton, Bezirke und Gemeinden fallen, müssen ihre Finanzen offenlegen. Unter die Offenlegungspflichten fallen insbesondere:
+
+- a) die Finanzierungsquellen und das gesamte Budget für den betreffenden Wahl- oder Abstimmungskampf;
+- b) die Namen der juristischen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags, sofern dieser pro Kalenderjahr insgesamt höher als 1000 Franken ist;
+- c) die Namen der natürlichen Personen, die zur Finanzierung beigetragen haben, mit Angabe des jeweiligen Betrags. Ausgenommen sind Spenderinnen und Spender, deren Zuwendung insgesamt 5000 Franken pro Kalenderjahr nicht übersteigt.
+
+<sup>2</sup> Alle Kandidierenden für alle öffentlichen Ämter auf Kantons- und Bezirksebene sowie für Exekutiven und Legislativen auf kommunaler Ebene legen ihre Interessenbindungen bei der Anmeldung ihrer Kandidatur offen.
+
+<sup>3</sup> Zu Beginn eines Kalenderjahres legen alle gewählten Mandatsträgerinnen und Mandatsträger in öffentlichen Ämtern gemäss Abs. 2 ihre Interessenbindungen offen.
+
+<sup>4</sup> Der Kanton oder eine unabhängige Stelle überprüfen die Richtigkeit der Angaben gemäss den Abs. 1 bis 3 und erstellen ein öffentliches Register.
+
+<sup>5</sup> Widerhandlungen von Kandidierenden und gewählten Mandatsträgerinnen und Mandatsträgern sowie von Parteien, politischen Gruppierungen, Abstimmungskomitees, Lobbyorganisationen und sonstigen Organisationen gegen die Verpflichtungen in den Abs. 1 bis 3 dieser Bestimmung werden mit Busse sanktioniert.
+
+<sup>6</sup> Das Gesetz regelt die Einzelheiten.
+
 ###### § 46 Staatshaftung
 
 <sup>1</sup> Kanton, Bezirke und Gemeinden sowie die weiteren öffentlich-rechtlichen Körperschaften und Anstalten haften für den Schaden, den ihre Organe oder Angestellten bei der Ausübung amtlicher Tätigkeit widerrechtlich verursachen.
@@ -362,7 +380,7 @@ Die Amtssprache ist Deutsch.
 
 <sup>2</sup> Er besteht aus 100 Mitgliedern.
 
-###### § 48[^3] Wahl
+###### § 48[^4] Wahl
 
 <sup>1</sup> Der Kantonsrat wird in geheimer Abstimmung in den Gemeinden gewählt.
 
@@ -695,13 +713,14 @@ Fasst der Kantonsrat vor dem Inkrafttreten der neuen Verfassung Beschlüsse, die
 
 ###### § 92 Inkrafttreten
 
-<sup>1</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens.[^4]
+<sup>1</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5]
 
 <sup>2</sup> Die Verfassung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Mit dem Inkrafttreten ist die Verfassung des eidgenössischen Standes Schwyz vom 23. Oktober 1898 aufgehoben.
 
-[^1]: GS 22-136 mit Änderungen vom 17. Dezember 2014 (GS 24-27).
-[^2]: Angenommen in der Volksabstimmung vom 15. Mai 2011 mit 18 706 Ja gegen 12 588 Nein (Abl 2011 994). Von der Bundesversammlung mit Beschluss vom 14. März 2013 (BBl 2013 2621) und vom 3. März 2016 (BBl 2016 2301) gewährleistet. Änderungen vom 17. Dezember 2014 in der Volksabstimmung vom 8. März 2015 angenommen mit 18 608 Ja gegen 16 142 Nein (Abl 2015 629).
-[^3]: Abs. 3 von der Bundesversammlung mit Beschluss vom 3. März 2016 gewährleistet (BBl 2016 2301).
-[^4]: Am 1. Januar 2013 in Kraft getreten (Abl 2012 2962); Änderungen vom 17. Dezember 2014 am 8. März 2015 (Beschlussziffer II publiziert in Abl 2014 2821) in Kraft getreten.
+[^1]: GS 22-136 mit Änderungen vom 17. Dezember 2014 (GS 24-27) und vom 25. Oktober 2017 (Transparenzinitiative, GS 25-22).
+[^2]: Angenommen in der Volksabstimmung vom 15. Mai 2011 mit 18 706 Ja gegen 12 588 Nein (Abl 2011 994). Von der Bundesversammlung mit Beschluss vom 14. März 2013 (BBl 2013 2621) und vom 3. März 2016 (BBl 2016 2301) gewährleistet. Änderungen vom 17. Dezember 2014 in der Volksabstimmung vom 8. März 2015 angenommen mit 18 608 Ja gegen 16 142 Nein (Abl 2015 629). Änderungen vom 25. Oktober 2017 in der Volksabstimmung vom 4. März 2018 angenommen mit 27 702 Ja gegen 27 397 Nein (Abl 2018 565).
+[^3]: Von der Bundesversammlung mit Beschluss vom 22. März 2019 gewährleistet (BBl 2019 2861).
+[^4]: Abs. 3 von der Bundesversammlung mit Beschluss vom 3. März 2016 gewährleistet (BBl 2016 2301).
+[^5]: Am 1. Januar 2013 in Kraft getreten (Abl 2012 2962); Änderungen vom 17. Dezember 2014 am 8. März 2015 (Beschlussziffer II publiziert in Abl 2014 2821) und vom 25. Oktober 2017 am 4. März 2018 (Abl 2018 565) in Kraft getreten.
