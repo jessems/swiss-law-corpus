@@ -3,18 +3,18 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/11257/de"
+version: "2018-03-05"
+source: "https://www.lexfind.ch/tolv/11259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "pdf"
 ---
 
-185
-
 1
 
+185
+
 Finanzausgleichsgesetz (FAG)
-Vom 25. Juni 2009 (Stand 1. Januar 2018)
+Vom 25. Juni 2009 (Stand 5. März 2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 135 der Kantonsverfassung vom 17. Mai 19841),
@@ -77,11 +77,12 @@ Gemeinden ab.
 § 4
 Definitionen
 1
-Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuererträge der Einwohnergemeinden geteilt durch die Summe ihrer auf 100% hochgerechneten Einkommenssteuererträge.
+Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuererträge der Einwohnergemeinden geteilt durch die Summe ihrer auf 100% hoch gerechneten Einkommenssteuererträge.
 2
 Der fiktive Vermögenssteuerfuss sowie die fiktiven Ertrags- und Kapitalsteuersätze sind analog zum fiktiven Einkommenssteuerfuss definiert.
 3
-Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre
+Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven
+Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre
 Einwohnerzahl.
 4
 …*
@@ -115,8 +116,7 @@ GS 36.1176
 § 6a *
 Empfängergemeinden
 1
-Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6.
-Vorbehalten bleibt Absatz 2.
+Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6. Vorbehalten bleibt Absatz 2.
 2
 Ist die Summe kleiner oder grösser als die Differenz der Steuerkraft der Empfängergemeinden zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl,
 erhalten die Empfängergemeinden einen zusätzlichen bzw. einen reduzierten
@@ -125,7 +125,9 @@ Beitrag.
 Zusatz, Reduktion, Ausgleichsfonds
 1
 Der zusätzliche Beitrag beträgt pro Einwohner höchstens die Differenz bis
-zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem Abschöpfungssatz von 17% entsprechen würde. Er wird dem Ausgleichsfonds entnommen.
+zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem
+Abschöpfungssatz von 17% entsprechen würde. Er wird dem Ausgleichsfonds
+entnommen.
 2
 Die Reduktion des Beitrags pro Einwohner entspricht der Differenz bis zum
 Ausgleichsniveau. Sie wird in den Ausgleichsfonds eingelegt.
@@ -137,7 +139,7 @@ Ausgleichsniveau. Sie wird in den Ausgleichsfonds eingelegt.
 § 8
 Härtebeitrag *
 1
-Eine Einwohnergemeinde erhält einen Härtebeitrag aus dem Ausgleichsfonds, wenn sie sonst alle oder einzelne ihrer Aufgaben nur bei einer unzumutbaren Belastung erfüllen könnte. *
+Eine Einwohnergemeinde erhält einen Härtebeitrag aus dem Ausgleichsfonds, wenn sie sonst alle oder einzelne ihrer Aufgaben nur bei einer unzumut baren Belastung erfüllen könnte. *
 2
 Voraussetzungen für die Beitragsausrichtung sind eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten sowie ein gemäss der
 Gemeindefinanzverordnung geführtes Rechnungswesen.
@@ -210,11 +212,11 @@ die Berechnungsgrundlagen und Berechnungsweisen der Lastenabgeltungen.
 
 GS 36.1176
 
+5
+
 185
 
-5
 4 Kompensationsleistungen *
-
 § 15a * Leistung der Einwohnergemeinden
 1
 Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich CHF 7'550'000. *
@@ -227,8 +229,8 @@ c. * …
 Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 § 15b * Leistung des Kantons, Primarschule
 1
-Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet
-der Kanton den Einwohnergemeinden:
+Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet der
+Kanton den Einwohnergemeinden:
 a.
 im Jahr 2015 CHF 14'537'500,
 b.
@@ -239,6 +241,12 @@ Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschüler
 1
 Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der
 Kanton den Einwohnergemeinden jährlich CHF 14,3 Millionen.
+1bis
+Zur Kompensation der EL-Entlastung des Kantons durch die kommunale
+Pflegefinanzierung in den Jahren 2011-2015 erstattet der Kanton den
+Einwohnergemeinden bis Ende des Jahres 2020 insgesamt CHF 45 Millionen.
+An diesen Betrag wird die Zahlung von CHF 15 Millionen gemäss Beschluss
+des Landrats vom 28. Januar 2016 angerechnet. *
 2
 Der einzelne Gemeindeanteil richtet sich nach der gewichteten Anzahl hochbetagter Einwohner und Einwohnerinnen sowie nach deren wirtschaftlichen
 Verhältnissen. Der Regierungsrat regelt die Einzelheiten. *
@@ -248,21 +256,9 @@ Verhältnissen. Der Regierungsrat regelt die Einzelheiten. *
 Änderung des Gesetzes über den öffentlichen Verkehr
 1
 Das Gesetz vom 18. April 1985 1) zur Förderung des öffentlichen Verkehrs
-wird wie folgt geändert: ... 2)
-§ 17
-Änderung des Ergänzungsleistungsgesetzes
-1
-Das Ergänzungsleistungsgesetz vom 15. Februar 1973 3) zur AHV und zur IV
-wird wie folgt geändert: ... 4)
-1)
-2)
-3)
-4)
-
-GS 29.89, SGS 480
-GS 36.1180
-GS 25.130, SGS 833
-GS 36.1180
+wird wie folgt geändert: ...2)
+1) GS 29.89, SGS 480
+2) GS 36.1180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -272,10 +268,15 @@ GS 36.1176
 
 6
 
+§ 17
+Änderung des Ergänzungsleistungsgesetzes
+1
+Das Ergänzungsleistungsgesetz vom 15. Februar 1973 3) zur AHV und zur IV
+wird wie folgt geändert: ...4)
 § 18
 Änderung des Sozialhilfegesetzes
 1
-Das Gesetz vom 21. Juni 2001 5) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ... 6)
+Das Gesetz vom 21. Juni 20015) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ... 6)
 § 19
 Aufhebung bisherigen Rechts
 1
@@ -303,9 +304,17 @@ Jahr 2018 40% und im Jahr 2019 20% der Differenz gemäss Absatz 2.
 In der Verordnung werden die Differenzbeträge gemäss Absatz 2 für die
 betroffenen Einwohnergemeinden festgeschrieben.
 
-5) GS 34.143, SGS 850
-6) GS 36.1180
-7) GS 34.1130, SGS 185
+3)
+4)
+5)
+6)
+7)
+
+GS 25.130, SGS 833
+GS 36.1180
+GS 34.143, SGS 850
+GS 36.1180
+GS 34.1130, SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -793,6 +802,26 @@ Inhalt geändert
 
 GS 2017.046
 
+04.03.2018
+
+05.03.2018
+
+§ 15c Abs. 1bis
+
+eingefügt
+
+GS 2018.057
+
+04.03.2018
+
+05.03.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -1219,6 +1248,16 @@ eingefügt
 
 GS 2016.003
 
+§ 15c Abs. 1bis
+
+04.03.2018
+
+05.03.2018
+
+eingefügt
+
+GS 2018.057
+
 § 15c Abs. 2
 
 15.06.2017
@@ -1279,6 +1318,16 @@ Inhalt geändert
 
 GS 2017.046
 
+Anhang 1
+
+04.03.2018
+
+05.03.2018
+
+Inhalt geändert
+
+GS 2018.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -1312,6 +1361,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+$
+
+$
+
+$
+
+LRV 2017-076
+
+04.03.2018
+
+2018.057
+
+05.03.2018
+
+LRV 2017-176 (Fairness-Initiative)
 
 15.06.2017
 
