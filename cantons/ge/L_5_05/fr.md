@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2017-11-18"
-source: "https://www.lexfind.ch/tolv/171267/fr"
+version: "2018-03-05"
+source: "https://www.lexfind.ch/tolv/171268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -60,10 +60,9 @@ d) en cinquième zone, la création de jours inclinés en toiture d’une surfac
 
 après : département) est tenu de délivrer l'autorisation de construire.(61)
 7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne
-
 peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61)
-8 La modification de destination de constructions ou installations à usage commercial, administratif, artisanal ou industriel en
-logements oblige uniquement à une déclaration auprès de l'autorité compétente.(66)
+8 (69)
+
 Art. 2 Demande d’autorisation
 1 Les demandes d’autorisation sont adressées au département(37).
 2 Le règlement d’application détermine les pièces qui doivent être déposées par le demandeur et les indications que celui-ci
@@ -96,6 +95,7 @@ délai, le département peut statuer, considérant que le défaut de réponse é
 Autorisations
 
 5 Les autorisations sont publiées dans la Feuille d’avis officielle. Il est fait mention, le cas échéant, des dérogations
+
 accordées. Les personnes qui ont fait des observations en sont informées par simple avis.(17)
 Etendue de l’autorisation
 
@@ -187,6 +187,7 @@ Art. 5 Demande préalable
 Objet
 
 1 La demande préalable tend à obtenir du département une réponse sur l’implantation, la destination, le gabarit, le volume et
+
 la dévestiture du projet présenté.
 Conversion
 
@@ -281,6 +282,7 @@ Confédération
 sur les constructions.
 
 Chapitre II Règlements spéciaux
+
 Art. 10 Règlements spéciaux
 1 Dans un périmètre délimité, le Conseil d’Etat peut édicter, sur préavis de la commission d’urbanisme et de la commission
 
@@ -2113,3 +2115,10 @@ n.t. : 85, 93, 93A/3, 96, 106
 15.11.2017
 
 15.11.2017
+
+69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et
+ACST/3/2018)
+
+05.03.2018
+
+05.03.2018
