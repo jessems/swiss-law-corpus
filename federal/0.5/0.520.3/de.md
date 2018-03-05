@@ -4,23 +4,23 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Haager Abkommen vom 14. Mai 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20150415-de-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20180306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20180306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.520.3
+
+Übersetzung
 
 Haager Abkommen
 für den Schutz von Kulturgut bei bewaffneten Konflikten
 Abgeschlossen in Den Haag am 14. Mai 1954
-Von der Bundesversammlung genehmigt am 15. März 19622
+Von der Bundesversammlung genehmigt am 15. März 19621
 Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962
 In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 15. April 2015)
+(Stand am 6. März 2018)
 
 Die Hohen Vertragsparteien –
 In der Erkenntnis, dass das Kulturgut während der letzten bewaffneten Konflikte
@@ -31,31 +31,13 @@ Volke es gehört, eine Schädigung des kulturellen Erbes der ganzen Menschheit
 bedeutet, weil jedes Volk seinen Beitrag zur Kultur der Welt leistet;
 In der Erwägung, dass die Erhaltung des kulturellen Erbes für alle Völker der Welt
 von grosser Bedeutung ist, und dass es wesentlich ist, dieses Erbe unter internationalen Schutz zu stellen;
-Geleitet von den Grundsätzen für den Schutz des Kulturguts bei bewaffneten Konflikten, die in den Haager Abkommen von 18993 und 19074 und im Washingtoner
-Vertrag vom 15. April 19355 niedergelegt wurden;
+Geleitet von den Grundsätzen für den Schutz des Kulturguts bei bewaffneten Konflikten, die in den Haager Abkommen von 18992 und 19073 und im Washingtoner
+Vertrag vom 15. April 19354 niedergelegt wurden;
 In der Erwägung, dass dieser Schutz nur dann wirksam sein kann, wenn sowohl
 nationale als auch internationale Massnahmen ergriffen werden, um ihn schon in
 Friedenszeiten zu organisieren;
 Entschlossen, alle zum Schutz des Kulturguts möglichen Massnahmen zu treffen –
 haben folgendes vereinbart:
-
-AS 1962 1007; BBl 1961 II 1204
-1
-Übersetzung des französischen Originaltexts.
-2
-AS 1962 1005
-3
-SR 0.515.111
-4
-SR 0.515.112
-5
-Die Schweiz ist diesem Vertrag nicht beigetreten.
-
-1
-
-0.520.3
-
-Schutz von Kulturgut
 
 Kapitel I
 Allgemeine Schutzbestimmungen
@@ -68,10 +50,27 @@ Eigentumsverhältnisse:
 a)
 
 bewegliches oder unbewegliches Gut, das für das kulturelle Erbe der Völker
-von grosser Bedeutung ist, wie z.B. Bau-, Kunst- oder geschichtliche Denkmäler kirchlicher oder weltlicher Art, archäologische Stätten, Gruppen von
+von grosser Bedeutung ist, wie z.B. Bau-, Kunst- oder geschichtliche Denk-
+
+AS 1962 1007; BBl 1961 II 1204
+1
+AS 1962 1005
+2
+SR 0.515.111
+3
+SR 0.515.112
+4
+Die Schweiz ist diesem Vertrag nicht beigetreten.
+
+1
+
+0.520.3
+
+Schutz von Kulturgut
+
+mäler kirchlicher oder weltlicher Art, archäologische Stätten, Gruppen von
 Bauten, die als Ganzes von historischem oder künstlerischem Interesse sind,
 Kunstwerke, Manuskripte, Bücher und andere Gegenstände von künstlerischem, historischem oder archäologischem Interesse sowie wissenschaftliche Sammlungen und bedeutende Sammlungen von Büchern, von Archivalien oder von Reproduktionen des oben umschriebenen Kulturguts;
-
 b)
 
 Gebäude, die in der Hauptsache und tatsächlich der Erhaltung oder Ausstellung des unter a umschriebenen beweglichen Guts dienen, wie z.B. Museen,
@@ -107,12 +106,6 @@ könnten, und indem sie von allen gegen dieses Gut gerichteten feindseligen Hand
 2. Von den in Absatz 1 dieses Artikels erwähnten Verpflichtungen darf nur in
 denjenigen Fällen abgewichen werden, in denen die militärische Notwendigkeit dies
 zwingend erfordert.
-2
-
-Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
-
-0.520.3
-
 3. Die Hohen Vertragsparteien verpflichten sich ferner, jede Art von Diebstahl,
 Plünderung oder anderer widerrechtlicher Inbesitznahme von Kulturgut sowie jede
 sinnlose Zerstörung solchen Guts zu verbieten, zu verhindern und nötigenfalls
@@ -120,6 +113,12 @@ solchen Handlungen ein Ende zu setzen. Sie verzichten darauf, bewegliches Kultur
 requirieren.
 4. Sie verpflichten sich, gegenüber Kulturgut keinerlei Massnahmen im Sinne von
 Repressalien zu ergreifen.
+2
+
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
+
+0.520.3
+
 5. Keine Hohe Vertragspartei kann sich den ihr nach diesem Artikel obliegenden
 Verpflichtungen gegenüber einer anderen Hohen Vertragspartei mit der Begründung
 entziehen, dass letztere die in Artikel 3 genannten Sicherungsmassnahmen nicht
@@ -153,17 +152,16 @@ militärischen Dienstvorschriften oder Anweisungen Bestimmungen aufzunehmen,
 die geeignet sind, die Einhaltung dieses Abkommens zu gewährleisten und den
 Angehörigen ihrer Streitkräfte Achtung vor der Kultur und dem Kulturgut aller
 Völker beizubringen.
+2. Die Hohen Vertragsparteien verpflichten sich, bereits in Friedenszeiten bei ihren
+Streitkräften Dienststellen oder Fachpersonal vorzubereiten oder einzugliedern, mit
+der Aufgabe, über die Respektierung des Kulturguts zu wachen und mit den für
+dessen Sicherung verantwortlichen zivilen Behörden zusammenzuarbeiten.
 
 3
 
 0.520.3
 
 Schutz von Kulturgut
-
-2. Die Hohen Vertragsparteien verpflichten sich, bereits in Friedenszeiten bei ihren
-Streitkräften Dienststellen oder Fachpersonal vorzubereiten oder einzugliedern, mit
-der Aufgabe, über die Respektierung des Kulturguts zu wachen und mit den für
-dessen Sicherung verantwortlichen zivilen Behörden zusammenzuarbeiten.
 
 Kapitel II
 Sonderschutz
@@ -202,16 +200,20 @@ Hohe Vertragspartei sich verpflichtet, im Falle eines bewaffneten Konflikts das
 Objekt nicht zu benutzen und insbesondere, falls es sich um einen Hafen, Bahnhof
 oder Flugplatz handelt, jeden Verkehr davon abzuleiten. In diesem Falle muss die
 Umleitung schon in Friedenszeiten vorbereitet werden.
+6. Die Gewährung des Sonderschutzes erfolgt durch Eintragung in das «Internationale Register für Kulturgut unter Sonderschutz». Diese Eintragung darf nur in Übereinstimmung mit den Bestimmungen dieses Abkommens und unter den in den
+Ausführungsbestimmungen5 vorgesehenen Bedingungen vorgenommen werden.
+
+5
 
 4
 
+SR 0.520.31
+
 Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
-0.520.3
-
-6. Die Gewährung des Sonderschutzes erfolgt durch Eintragung in das «Internationale Register für Kulturgut unter Sonderschutz». Diese Eintragung darf nur in Übereinstimmung mit den Bestimmungen dieses Abkommens und unter den in den
-Ausführungsbestimmungen6 vorgesehenen Bedingungen vorgenommen werden.
 Art. 9
+
+0.520.3
 
 Unverletzlichkeit des Kulturguts unter Sonderschutz
 
@@ -225,7 +227,7 @@ Art. 10
 Kennzeichnung und Kontrolle
 
 Während eines bewaffneten Konflikts ist das unter Sonderschutz stehende Kulturgut
-mit dem in Artikel 16 beschriebenen Kennzeichen zu versehen und einer internationalen Überwachung gemäss den Ausführungsbestimmungen7 zu diesem Abkommen
+mit dem in Artikel 16 beschriebenen Kennzeichen zu versehen und einer internationalen Überwachung gemäss den Ausführungsbestimmungen6 zu diesem Abkommen
 zugänglich zu machen.
 Art. 11
 
@@ -243,21 +245,7 @@ werden, die der Grösse nach einer Division oder einer höheren Einheit entspric
 Wenn immer die Umstände es erlauben, ist der Entschluss, die Unverletzlichkeit
 aufzuheben, der Gegenpartei angemessene Zeit vorher bekannt zu geben.
 3. Die Partei, die die Unverletzlichkeit aufhebt, hat dies, sobald wie möglich, dem
-in den Ausführungsbestimmungen8 zu diesem Abkommen vorgesehenen Generalkommissär für Kulturgut unter Angabe der Gründe schriftlich mitzuteilen.
-
-6
-7
-8
-
-SR 0.520.31
-SR 0.520.31
-SR 0.520.31
-
-5
-
-0.520.3
-
-Schutz von Kulturgut
+in den Ausführungsbestimmungen7 zu diesem Abkommen vorgesehenen Generalkommissär für Kulturgut unter Angabe der Gründe schriftlich mitzuteilen.
 
 Kapitel III
 Transport von Kulturgut
@@ -267,7 +255,20 @@ Transporte unter Sonderschutz
 
 1. Transporte, die ausschliesslich der Verlagerung von Kulturgut innerhalb eines
 Hoheitsgebietes oder in ein anderes Hoheitsgebiet dienen, können auf Antrag der
-interessierten Hohen Vertragspartei unter den in den Ausführungsbestimmungen9 zu
+
+6
+7
+
+SR 0.520.31
+SR 0.520.31
+
+5
+
+0.520.3
+
+Schutz von Kulturgut
+
+interessierten Hohen Vertragspartei unter den in den Ausführungsbestimmungen8 zu
 diesem Abkommen vorgesehenen Bedingungen unter Sonderschutz stattfinden.
 2. Transporte unter Sonderschutz erfolgen unter der in den erwähnten Ausführungsbestimmungen vorgesehenen internationalen Aufsicht und führen das in Artikel 16
 beschriebene Kennzeichen.
@@ -304,7 +305,14 @@ Transportmittel, die ausschliesslich der Verlagerung solchen Kulturguts dienen.
 2. Die Bestimmungen dieses Artikels beschränken in keiner Weise das Recht zur
 Durchsuchung und Kontrolle.
 
-9
+Kapitel IV
+Personal
+Art. 15
+
+Personal
+
+Das mit dem Schutz von Kulturgut betraute Personal ist, soweit sich dies mit den
+Erfordernissen der Sicherheit vereinbaren lässt, im Interesse dieses Gutes zu respek8
 
 6
 
@@ -314,14 +322,7 @@ Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
 
-Kapitel IV
-Personal
-Art. 15
-
-Personal
-
-Das mit dem Schutz von Kulturgut betraute Personal ist, soweit sich dies mit den
-Erfordernissen der Sicherheit vereinbaren lässt, im Interesse dieses Gutes zu respektieren; fällt es in die Hände der Gegenpartei, so darf es seine Tätigkeit weiter ausüben, sofern das von ihm betreute Kulturgut ebenfalls in die Hände der Gegenpartei
+tieren; fällt es in die Hände der Gegenpartei, so darf es seine Tätigkeit weiter ausüben, sofern das von ihm betreute Kulturgut ebenfalls in die Hände der Gegenpartei
 gefallen ist.
 
 Kapitel V
@@ -352,12 +353,10 @@ für Transporte von Kulturgut unter den in den Artikeln 12 und 13 vorgesehenen B
 
 c)
 
-für improvisierte Bergungsorte unter den in den Ausführungsbestimmungen10 zu diesem Abkommen vorgesehenen Bedingungen.
+für improvisierte Bergungsorte unter den in den Ausführungsbestimmungen9
+zu diesem Abkommen vorgesehenen Bedingungen.
 
 2. Das einfache Kennzeichen darf nur angewendet werden:
-
-10
-
 a)
 
 für nicht unter Sonderschutz stehendes Kulturgut;
@@ -375,6 +374,14 @@ d)
 
 für die in den Ausführungsbestimmungen vorgesehenen Ausweise.
 
+3. Während eines bewaffneten Konflikts ist die Verwendung des Kennzeichens für
+andere als die in den Absätzen 1 und 2 dieses Artikels vorgesehenen Fälle verboten,
+ebenso die Verwendung eines dem Kennzeichen ähnlichen Zeichens für irgendwelche Zwecke.
+4. Das Kennzeichen darf nur dann auf einem unbeweglichen Kulturgut angebracht
+werden, wenn zugleich eine von der zuständigen Behörde der Hohen Vertragspartei
+ordnungsgemäss datierte und unterzeichnete Genehmigung angebracht wird.
+9
+
 SR 0.520.31
 
 7
@@ -382,13 +389,6 @@ SR 0.520.31
 0.520.3
 
 Schutz von Kulturgut
-
-3. Während eines bewaffneten Konflikts ist die Verwendung des Kennzeichens für
-andere als die in den Absätzen 1 und 2 dieses Artikels vorgesehenen Fälle verboten,
-ebenso die Verwendung eines dem Kennzeichen ähnlichen Zeichens für irgendwelche Zwecke.
-4. Das Kennzeichen darf nur dann auf einem unbeweglichen Kulturgut angebracht
-werden, wenn zugleich eine von der zuständigen Behörde der Hohen Vertragspartei
-ordnungsgemäss datierte und unterzeichnete Genehmigung angebracht wird.
 
 Kapitel VI
 Anwendungsbereich des Abkommens
@@ -419,24 +419,29 @@ kann den an dem Konflikt beteiligten Parteien ihre Dienste anbieten.
 4. Die Anwendung der vorstehenden Bestimmungen lässt die Rechtsstellung der in
 den Konflikt verwickelten Parteien unberührt.
 
-8
-
-Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
-
-0.520.3
-
 Kapitel VII
 Durchführung des Abkommens
 Art. 20
 
 Ausführungsbestimmungen
 
-Das Verfahren zur Anwendung dieses Abkommens ist in den Ausführungsbestimmungen11 festgelegt, die einen integrierenden Bestandteil des Abkommens bilden.
+Das Verfahren zur Anwendung dieses Abkommens ist in den Ausführungsbestimmungen10 festgelegt, die einen integrierenden Bestandteil des Abkommens bilden.
+
+10
+
+8
+
+SR 0.520.31
+
+Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
+
 Art. 21
+
+0.520.3
 
 Schutzmächte
 
-Dieses Abkommen und seine Ausführungsbestimmungen12 werden unter Mitwirkung der Schutzmächte angewandt, die mit der Wahrung der Interessen der an dem
+Dieses Abkommen und seine Ausführungsbestimmungen11 werden unter Mitwirkung der Schutzmächte angewandt, die mit der Wahrung der Interessen der an dem
 Konflikt beteiligten Parteien betraut sind.
 Art. 22
 
@@ -444,7 +449,7 @@ Schlichtungsverfahren
 
 1. Die Schutzmächte leihen ihre guten Dienste in allen Fällen, in denen sie dies im
 Interesse des Kulturguts für angezeigt erachten, insbesondere wenn zwischen den an
-dem Konflikt beteiligten Parteien über die Anwendung oder Auslegung der Bestimmungen dieses Abkommens oder seiner Ausführungsbestimmungen13 Meinungsverschiedenheiten bestehen.
+dem Konflikt beteiligten Parteien über die Anwendung oder Auslegung der Bestimmungen dieses Abkommens oder seiner Ausführungsbestimmungen12 Meinungsverschiedenheiten bestehen.
 2. Zu diesem Zweck kann jede der Schutzmächte entweder auf Einladung einer
 Partei oder des Generaldirektors der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur oder von sich aus den am Konflikt beteiligten Parteien eine Zusammenkunft ihrer Vertreter und insbesondere der für den Schutz des
 Kulturguts verantwortlichen Behörden vorschlagen, gegebenenfalls auf einem passend gewählten neutralen Gebiet. Die am Konflikt beteiligten Parteien sind gehalten,
@@ -458,27 +463,10 @@ Mitwirkung der Unesco
 
 1. Die Hohen Vertragsparteien können bei der Organisierung des Schutzes ihres
 Kulturgutes oder in Zusammenhang mit jedem andern Problem, das sich aus der
-Anwendung dieses Abkommens oder seiner Ausführungsbestimmungen14 ergibt, um
+Anwendung dieses Abkommens oder seiner Ausführungsbestimmungen13 ergibt, um
 die technische Mitwirkung der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur nachsuchen. Die Organisation gewährt diese Mitwirkung
 im Rahmen ihrer Zielsetzung und ihrer Mittel.
-
-11
-12
-13
-14
-
-SR 0.520.31
-SR 0.520.31
-SR 0.520.31
-SR 0.520.31
-
-9
-
-0.520.3
-
-Schutz von Kulturgut
-
 2. Die Organisation kann in dieser Hinsicht den Hohen Vertragsparteien von sich
 aus Vorschläge unterbreiten.
 Art. 24
@@ -490,13 +478,26 @@ treffen, deren besondere Regelung ihnen zweckmässig erscheint.
 2. Sondervereinbarungen, die den Schutz verringern, den dieses Abkommen dem
 Kulturgut und dem mit seinem Schutz betrauten Personal gewährt, dürfen jedoch
 nicht getroffen werden.
+11
+12
+13
+
+SR 0.520.31
+SR 0.520.31
+SR 0.520.31
+
+9
+
+0.520.3
 Art. 25
+
+Schutz von Kulturgut
 
 Verbreitung des Abkommens
 
 Die Hohen Vertragsparteien verpflichten sich, in Friedens- und in Konfliktzeiten für
 die weitestmögliche Verbreitung des Wortlautes dieses Abkommens und seiner
-Ausführungsbestimmungen15 in ihren Ländern zu sorgen. Insbesondere verpflichten
+Ausführungsbestimmungen14 in ihren Ländern zu sorgen. Insbesondere verpflichten
 sie sich, die Behandlung des Problems in die militärischen und, wenn möglich, in die
 zivilen Ausbildungspläne aufzunehmen, so dass die Gesamtheit der Bevölkerung
 und namentlich die Streitkräfte und das mit dem Schutz des Kulturguts betraute
@@ -507,7 +508,7 @@ Art. 26
 
 1. Die Hohen Vertragsparteien stellen sich gegenseitig durch Vermittlung des
 Generaldirektors der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur die amtlichen Übersetzungen dieses Abkommens und seiner
-Ausführungsbestimmungen16 zu.
+Ausführungsbestimmungen15 zu.
 2. Ausserdem übersenden sie dem Generaldirektor mindestens alle vier Jahre einen
 Bericht mit den ihnen geeignet erscheinenden Angaben über die von ihren Behörden
 zur Durchführung dieses Abkommens und seiner Ausführungsbestimmungen getroffenen, vorbereiteten oder in Aussicht genommenen Massnahmen.
@@ -518,13 +519,22 @@ Tagungen
 1. Der Generaldirektor der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur kann mit Zustimmung des Exekutivrats Tagungen von
 Vertretern der Hohen Vertragsparteien einberufen. Er muss dies tun, wenn mindestens ein Fünftel der Hohen Vertragsparteien es wünscht.
-2. Unbeschadet anderer ihr durch dieses Abkommen oder durch seine Ausführungsbestimmungen17 übertragener Aufgaben dient eine solche Tagung dem Zweck,
+2. Unbeschadet anderer ihr durch dieses Abkommen oder durch seine Ausführungsbestimmungen16 übertragener Aufgaben dient eine solche Tagung dem Zweck,
 Probleme der Anwendung des Abkommens und seiner Ausführungsbestimmungen
 zu untersuchen und entsprechende Empfehlungen auszuarbeiten.
+3. Die Tagung kann ferner, vorausgesetzt, dass die Mehrheit der Hohen Vertragsparteien vertreten ist, nach Massgabe der Bestimmungen des Artikels 39 eine Revision des Abkommens oder seiner Ausführungsbestimmungen vornehmen.
+Art. 28
 
+Strafrechtliche und disziplinarische Massnahmen
+
+Die Hohen Vertragsparteien verpflichten sich, im Rahmen ihres Strafrechts alle
+erforderlichen Massnahmen zu treffen, um Personen jeder Staatsangehörigkeit, die
+sich einer Verletzung dieses Abkommens schuldig machen oder den Befehl zu einer
+solchen geben, zu verfolgen und strafrechtlich oder disziplinarisch zu bestrafen.
+
+14
 15
 16
-17
 
 10
 
@@ -535,16 +545,6 @@ SR 0.520.31
 Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
-
-3. Die Tagung kann ferner, vorausgesetzt, dass die Mehrheit der Hohen Vertragsparteien vertreten ist, nach Massgabe der Bestimmungen des Artikels 39 eine Revision des Abkommens oder seiner Ausführungsbestimmungen vornehmen.
-Art. 28
-
-Strafrechtliche und disziplinarische Massnahmen
-
-Die Hohen Vertragsparteien verpflichten sich, im Rahmen ihres Strafrechts alle
-erforderlichen Massnahmen zu treffen, um Personen jeder Staatsangehörigkeit, die
-sich einer Verletzung dieses Abkommens schuldig machen oder den Befehl zu einer
-solchen geben, zu verfolgen und strafrechtlich oder disziplinarisch zu bestrafen.
 
 Schlussbestimmungen
 Art. 29
@@ -581,12 +581,6 @@ Art. 33
 Inkrafttreten
 
 1. Dieses Abkommen tritt drei Monate nach Hinterlegung von fünf Ratifikationsurkunden in Kraft.
-11
-
-0.520.3
-
-Schutz von Kulturgut
-
 2. Späterhin tritt es für jede Hohe Vertragspartei drei Monate nach Hinterlegung
 ihrer Ratifikations- oder Beitrittserklärung in Kraft.
 3. Treten die in den Artikeln 18 und 19 vorgesehenen Lagen ein, so werden die
@@ -594,7 +588,13 @@ Ratifikations- und Beitrittserklärungen, die von den in den Konflikt verwickelt
 Parteien vor oder nach Beginn der Feindseligkeiten oder der Besetzung hinterlegt
 wurden, sofort wirksam. In diesen Fällen erlässt der Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur auf dem
 schnellsten Wege die in Artikel 38 vorgesehenen Benachrichtigungen.
+
+11
+
+0.520.3
 Art. 34
+
+Schutz von Kulturgut
 
 Wirksame Durchführung
 
@@ -617,15 +617,25 @@ Art. 36
 Zusammenhang mit früheren Abkommen
 
 1. In den Beziehungen zwischen Mächten, die durch die Haager Abkommen betreffend die Gesetze und Gebräuche des Landkriegs (IV) und betreffend die Beschiessung durch Seestreitkräfte in Kriegszeiten (IX) – seien es die Abkommen vom
-29. Juli 1899 oder vom 18. Oktober 1907 – gebunden und gleichzeitig Vertragsparteien des vorliegenden Abkommens sind, ergänzt dieses letztere das genannte Seekriegsabkommen (IX) und die Ausführungsbestimmungen18 im Anhang zum Landkriegsabkommen (IV); das in Artikel 5 des Seekriegsabkommens (IX) beschriebene
+29. Juli 1899 oder vom 18. Oktober 1907 – gebunden und gleichzeitig Vertragsparteien des vorliegenden Abkommens sind, ergänzt dieses letztere das genannte Seekriegsabkommen (IX) und die Ausführungsbestimmungen17 im Anhang zum Landkriegsabkommen (IV); das in Artikel 5 des Seekriegsabkommens (IX) beschriebene
 Kennzeichen wird ersetzt durch das in Artikel 16 des vorliegenden Abkommens
 beschriebene in allen Fällen, in denen dieses selbst und seine Ausführungsbestimmungen die Verwendung des Kennzeichens vorsehen.
 2. In den Beziehungen zwischen Mächten, die durch den Vertrag von Washington
-vom 15. April 193519 über den Schutz künstlerischer und wissenschaftlicher Einrichtungen und geschichtlicher Denkmäler (Roerich-Pakt) gebunden und gleichzeitig
+vom 15. April 193518 über den Schutz künstlerischer und wissenschaftlicher Einrichtungen und geschichtlicher Denkmäler (Roerich-Pakt) gebunden und gleichzeitig
 Vertragsparteien des vorliegenden Abkommens sind, ergänzt dieses letztere den
 Roerich-Pakt und ersetzt die in Artikel III des Paktes beschriebene Flagge durch das
+Kennzeichen gemäss Artikel 16 des vorliegenden Abkommens in allen Fällen, in
+denen dieses selbst und seine Ausführungsbestimmungen die Verwendung des
+Kennzeichens vorsehen.
+Art. 37
+
+Kündigung
+
+1. Jeder Hohen Vertragsparteien kann das vorliegende Abkommen für sich selbst
+oder für Gebiete, deren internationale Beziehungen sie wahrnimmt, kündigen.
+
+17
 18
-19
 
 12
 
@@ -636,15 +646,6 @@ Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
 0.520.3
 
-Kennzeichen gemäss Artikel 16 des vorliegenden Abkommens in allen Fällen, in
-denen dieses selbst und seine Ausführungsbestimmungen die Verwendung des
-Kennzeichens vorsehen.
-Art. 37
-
-Kündigung
-
-1. Jeder Hohen Vertragsparteien kann das vorliegende Abkommen für sich selbst
-oder für Gebiete, deren internationale Beziehungen sie wahrnimmt, kündigen.
 2. Die Kündigung erfolgt durch eine schriftliche Erklärung, die beim Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur
 zu hinterlegen ist.
 3. Die Kündigung wird ein Jahr nach Eingang der Kündigungserklärung wirksam.
@@ -664,7 +665,7 @@ Art. 39
 Abänderung des Abkommens und seiner Ausführungsbestimmungen
 
 1. Jede der Hohen Vertragsparteien kann Abänderungen dieses Abkommens oder
-seiner Ausführungsbestimmungen20 vorschlagen. Abänderungsvorschläge sind dem
+seiner Ausführungsbestimmungen19 vorschlagen. Abänderungsvorschläge sind dem
 Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur zu unterbreiten, der ihren Wortlaut allen Hohen Vertragsparteien
 mit der Bitte übermittelt, ihn innerhalb von vier Monaten wissen zu lassen,
 a)
@@ -683,8 +684,14 @@ Konferenz eintreten.
 
 2. Der Generaldirektor übermittelt die gemäss Absatz 1 dieses Artikels bei ihm
 eingegangenen Antworten allen Hohen Vertragsparteien.
+3. Sprechen sich alle Hohen Vertragsparteien, die innerhalb der vorgeschriebenen
+Frist dem Generaldirektor der Organisation der Vereinten Nationen für Erziehung,
+Wissenschaft und Kultur gemäss Absatz 1 Unterabsatz b dieses Artikels ihre Stellungnahme bekanntgegeben haben, für Annahme des Abänderungsvorschlags ohne
+Abhaltung einer Konferenz aus, so wird dieser Entscheid durch den Generaldirektor
+gemäss Artikel 38 bekannt gemacht. Die Abänderung tritt dann nach Ablauf von
+90 Tagen, vom Datum der Bekanntmachung an gerechnet, für alle Hohen Vertragsparteien in Kraft.
 
-20
+19
 
 SR 0.520.31
 
@@ -694,12 +701,6 @@ SR 0.520.31
 
 Schutz von Kulturgut
 
-3. Sprechen sich alle Hohen Vertragsparteien, die innerhalb der vorgeschriebenen
-Frist dem Generaldirektor der Organisation der Vereinten Nationen für Erziehung,
-Wissenschaft und Kultur gemäss Absatz 1 Unterabsatz b dieses Artikels ihre Stellungnahme bekanntgegeben haben, für Annahme des Abänderungsvorschlags ohne
-Abhaltung einer Konferenz aus, so wird dieser Entscheid durch den Generaldirektor
-gemäss Artikel 38 bekannt gemacht. Die Abänderung tritt dann nach Ablauf von
-90 Tagen, vom Datum der Bekanntmachung an gerechnet, für alle Hohen Vertragsparteien in Kraft.
 4. Der Generaldirektor hat eine Konferenz der Hohen Vertragsparteien zur Erörterung des Abänderungsvorschlages einzuberufen, wenn mehr als ein Drittel der
 Hohen Vertragsparteien dies verlangt.
 5. Abänderungsvorschläge zum Abkommen oder zu seinen Ausführungsbestimmungen, die gemäss dem in Absatz 4 dieses Artikels festgelegten Verfahren behandelt werden, treten erst in Kraft, nachdem sie von den an der Konferenz vertretenen
@@ -715,7 +716,7 @@ Art. 40
 
 Eintragung
 
-Gemäss Artikel 102 der Satzung der Vereinten Nationen21 wird dieses Abkommen
+Gemäss Artikel 102 der Satzung der Vereinten Nationen20 wird dieses Abkommen
 auf Ersuchen des Generaldirektors der Organisation der Vereinten Nationen für
 Erziehung, Wissenschaft und Kultur beim Sekretariat der Vereinten Nationen eingetragen.
 Zu Urkund dessen haben die gehörig bevollmächtigten Unterzeichneten dieses
@@ -725,7 +726,8 @@ Archiven der Organisation der Vereinten Nationen für Erziehung, Wissenschaft un
 Kultur hinterlegt wird und von dem beglaubigte Ausfertigungen allen in den Artikeln 30 und 32 bezeichneten Staaten sowie den Vereinten Nationen übermittelt
 werden.
 (Es folgen die Unterschriften)
-21
+
+20
 
 14
 
@@ -735,7 +737,7 @@ SR 0.120
 
 Schutz von Kulturgut bei bewaffneten Konflikten. Haager Abk.
 
-Geltungsbereich am 15. April 201522
+Geltungsbereich am 6. März 201821
 Vertragsstaaten
 
 Ratifikation
@@ -744,6 +746,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Angola
@@ -751,6 +754,7 @@ Angola
 Argentinien
 Armenien
 Aserbaidschan
+Äthiopien
 Australien
 Bahrain
 Bangladesch
@@ -781,8 +785,9 @@ Gabun
 Georgien
 Ghana
 Griechenland
-Guatemala
 
+26. Oktober
+2017
 17. August
 1955
 20. Dezember 1960 B
@@ -793,6 +798,8 @@ Guatemala
 1989 B
 5. September 1993 N
 20. September 1993 B
+31. August
+2015 B
 19. September 1984
 26. August
 2008 B
@@ -844,9 +851,9 @@ Guatemala
 1960 B
 9. Februar
 1981
-2. Oktober
-1985 B
 
+26. Januar
+2018
 7. August
 1956
 20. März
@@ -859,6 +866,7 @@ Guatemala
 1989
 21. Dezember 1991
 20. Dezember 1993
+30. November 2015
 19. Dezember 1984
 26. November 2008
 23. September 2006
@@ -906,13 +914,11 @@ Guatemala
 1960
 9. Mai
 1981
-2. Januar
-1986
 
-22
+21
 
 AS 1962 1007, 1971 1815, 1979 961, 1982 1318, 1985 1613, 1989 347, 1991 2076, 2005
-1215, 2006 4697, 2010 841 und 2015 1223. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1215, 2006 4697, 2010 841, 2015 1223, 2018 1157. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -928,6 +934,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Guatemala
 Guinea
 Heiliger Stuhl
 Honduras
@@ -961,7 +968,7 @@ Madagaskar
 Malaysia
 Mali
 Marokko
-Mauritiusa
+Mauritius a
 Mazedonien
 Mexiko
 Moldau
@@ -969,9 +976,11 @@ Monaco
 Mongolei
 Montenegro
 Myanmar
-Neuseelandb
+Neuseeland b
 Nicaragua
 
+2. Oktober
+1985 B
 20. September 1960 B
 24. Februar
 1958 B
@@ -1045,6 +1054,8 @@ Nicaragua
 2008
 25. November 1959
 
+2. Januar
+1986
 20. Dezember 1960
 24. Mai
 1958
@@ -1133,9 +1144,9 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
 Niederlande
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Nigeria
 Norwegen
@@ -1169,18 +1180,23 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Togo
 Tschad
 Tschechische Republik
 Tunesien
 Türkei
+Turkmenistan
 Ukraine
 Ungarn
-Uruguay
-Usbekistan
-Venezuela
 
 14. Oktober
+
+Inkrafttreten
+
 1958
+
+10. Januar
+2011
 6. Dezember 1976 B
 5. Juni
 1961 B
@@ -1239,6 +1255,8 @@ Venezuela
 23. September 1971 B
 2. Mai
 1958 B
+24. Januar
+2017 B
 17. Juni
 2008 B
 26. März
@@ -1246,18 +1264,19 @@ Venezuela
 28. Januar
 1981 B
 15. Dezember 1965 B
+22. Januar
+2018
 6. Februar
 1957
 17. Mai
 1956
-24. September 1999
-21. Februar
-1996 B
-9. Mai
-2005 B
 
 14. Januar
+
 1959
+
+10. Januar
+2011
 6. März
 1977
 5. September 1961
@@ -1316,6 +1335,8 @@ Venezuela
 23. Dezember 1971
 2. August
 1958
+24. April
+2017
 17. September 2008
 1. Januar
 1993
@@ -1323,15 +1344,12 @@ Venezuela
 1981
 15. März
 1966
+22. April
+2018
 6. Mai
 1957
 17. August
 1956
-24. Dezember 1999
-21. Mai
-1996
-9. August
-2005
 17
 
 0.520.3
@@ -1346,25 +1364,43 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uruguay
+Usbekistan
+Venezuela
+Vereinigtes Königreich* **
 Vereinigte Staaten
 Zypern
 
+24. September 1999
+21. Februar
+1996 B
+9. Mai
+2005 B
+12. September 2017
 13. Juni
 2009
 9. September 1964 B
 
+24. Dezember 1999
+21. Mai
+1996
+9. August
+2005
+12. Dezember 2017
 13. Juni
 2009
 9. Dezember 1964
 
-a
-
-Das Übereinkommen gilt für die Insel Mauritius, Rodrigues, Agalega, Tromelin,
-Cargados Carjos und den Archipel Chagos, einschliesslich Diego Garcia und jedwede andere Insel im
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Organisation
+der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO):
+http://portal.unesco.org (siehe «conventions & recommandations») eingesehen oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Übereinkommen gilt für die Insel Mauritius, Rodrigues, Agalega, Tromelin, Cargados
+Carjos und den Archipel Chagos, einschliesslich Diego Garcia und jedwede andere Insel im
 Hoheitsgebiet des Staates Mauritius.
-
-b
-
-Das Übereinkommen gilt nicht für Tokelau.
+b Das Übereinkommen gilt nicht für Tokelau.
 
 18
