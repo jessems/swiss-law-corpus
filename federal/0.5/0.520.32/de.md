@@ -4,12 +4,12 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Haager Protokoll vom 14. Mai 1954 über den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20150415-de-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20180306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20180306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.520.32
 
@@ -17,16 +17,17 @@ Haager Protokoll
 über den Schutz von Kulturgut
 bei bewaffneten Konflikten
 Abgeschlossen in Den Haag am 14. Mai 1954
-Von der Bundesversammlung genehmigt am 15. März 19622
+Von der Bundesversammlung genehmigt am 15. März 19621
 Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962
 In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 15. April 2015)
+(Stand am 6. März 2018)
 
 Die Hohen Vertragsparteien haben folgendes vereinbart:
+
 I
 1. Jede Hohe Vertragspartei verpflichtet sich, die Ausfuhr von Kulturgut im Sinne
-von Artikel 1 des am 14. Mai 19543 in Den Haag unterzeichneten Abkommens für
+von Artikel 1 des am 14. Mai 19542 in Den Haag unterzeichneten Abkommens für
 den Schutz von Kulturgut bei bewaffneten Konflikten aus einem von ihr während
 eines bewaffneten Konflikts besetzten Hoheitsgebiet zu verhindern.
 2. Jede Hohe Vertragspartei verpflichtet sich, Kulturgut, das mittelbar oder unmittelbar aus einem besetzten Hoheitsgebiet in ihr Hoheitsgebiet eingeführt wird, in
@@ -42,16 +43,17 @@ In keinem Fall darf solches Gut zur Wiedergutmachung von Kriegsschäden zurückg
 dem von ihr besetzten Hoheitsgebiet zu verhindern, hat den gutgläubigen Besitzer
 von Kulturgut, das gemäss der vorstehenden Ziffer dieses Protokolls zu übergeben
 ist, zu entschädigen.
+
 II
 5. Kulturgut aus dem Hoheitsgebiet einer Hohen Vertragspartei, das von dieser in
 dem Hoheitsgebiet einer anderen Hohen Vertragspartei deponiert wurde, um es
+gegen die Gefahren eines bewaffneten Konflikts zu schützen, ist von der letzteren
+nach Beendigung der Feindseligkeiten den zuständigen Behörden des Herkunftsgebietes zu übergeben.
+
 AS 1962 1033; BBl 1961 II 1204
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
-2
 AS 1962 1005
-3
+2
 SR 0.520.3
 
 1
@@ -60,8 +62,6 @@ SR 0.520.3
 
 Schutz von Kulturgut
 
-gegen die Gefahren eines bewaffneten Konflikts zu schützen, ist von der letzteren
-nach Beendigung der Feindseligkeiten den zuständigen Behörden des Herkunftsgebietes zu übergeben.
 III
 6. Dieses Protokoll trägt das Datum des 14. Mai 1954 und liegt bis zum 31. Dezember 1954 für alle zu der Haager Konferenz vom 21. April bis 14. Mai 1954 eingeladenen Staaten zur Unterzeichnung auf.
 7. a)
@@ -100,19 +100,20 @@ die in Ziffer 14 vorgesehenen Benachrichtigungen.
 sich alle erforderlichen Massnahmen zu treffen, um seine wirksame Durchführung binnen sechs Monaten zu gewährleisten.
 b)
 
-2
-
 Für diejenigen Staaten, die ihre Ratifikations- oder Beitrittsurkunde nach
 dem Inkrafttreten des Protokolls hinterlegen, beträgt die Frist sechs Monate,
 vom Tage der Hinterlegung der Ratifikations- oder Beitrittsurkunde an gerechnet.
+
+12. Jede der Hohen Vertragsparteien kann bei der Ratifizierung oder beim Beitritt
+oder zu jedem späteren Zeitpunkt durch Notifizierung an den Generaldirektor der
+Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur erklären, dass dieses Protokoll sich auf alle oder auf einzelne der Gebiete erstreckt, deren
+
+2
 
 Schutz von Kulturgut bei bewaffneten Konflikten. Haager Prot.
 
 0.520.32
 
-12. Jede der Hohen Vertragsparteien kann bei der Ratifizierung oder beim Beitritt
-oder zu jedem späteren Zeitpunkt durch Notifizierung an den Generaldirektor der
-Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur erklären, dass dieses Protokoll sich auf alle oder auf einzelne der Gebiete erstreckt, deren
 internationale Beziehungen sie wahrnimmt. Diese Notifizierung wird drei Monate
 nach dem Tage ihres Eingangs wirksam.
 13. a) Jede der Hohen Vertragsparteien kann das vorliegende Protokoll für sich
@@ -156,14 +157,19 @@ e)
 Nach dem Inkrafttreten von Abänderungen dieses Protokolls steht nur der so
 abgeänderte Text des Protokolls zur Ratifizierung oder zum Beitritt offen.
 
+Gemäss Artikel 102 der Satzung der Vereinten Nationen3 wird dieses Protokoll auf
+Ersuchen des Generaldirektors der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur beim Sekretariat der Vereinten Nationen eingetragen.
+
+3
+
+SR 0.120
+
 3
 
 0.520.32
 
 Schutz von Kulturgut
 
-Gemäss Artikel 102 der Satzung der Vereinten Nationen4 wird dieses Protokoll auf
-Ersuchen des Generaldirektors der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur beim Sekretariat der Vereinten Nationen eingetragen.
 Zu Urkund dessen haben die gehörig bevollmächtigten Unterzeichneten dieses
 Protokoll unterschrieben.
 Geschehen zu Den Haag, am 14. Mai 1954, in englischer, spanischer, französischer
@@ -175,15 +181,11 @@ sowie den Vereinten Nationen übermittelt.
 
 4
 
-4
-
-SR 0.120
-
 0.520.32
 
 Schutz von Kulturgut bei bewaffneten Konflikten. Haager Prot.
 
-Geltungsbereich am 15. April 20155
+Geltungsbereich am 6. März 20184
 Vertragsstaaten
 
 Ratifikation
@@ -197,6 +199,7 @@ Albanien
 Argentinien
 Armenien
 Aserbaidschan
+Äthiopien
 Bahrain
 Bangladesch
 Barbados
@@ -204,6 +207,7 @@ Belarus
 Belgien
 Benin
 Bosnien und Herzegowina
+Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
@@ -228,7 +232,6 @@ Heiliger Stuhl
 Honduras
 Indien
 Indonesien
-Irak
 
 17. August
 1955
@@ -237,6 +240,8 @@ Irak
 2007 B
 5. September 1993 N
 20. September 1993 B
+31. August
+2015 B
 26. August
 2008 B
 23. Juni
@@ -250,6 +255,8 @@ Irak
 2012 B
 12. Juli
 1993 N
+23. August
+2017 B
 12. September 1958
 9. Oktober
 1958 B
@@ -292,7 +299,6 @@ Irak
 1958
 26. Juli
 1967
-21. Dezember 1967
 
 7. August
 1956
@@ -302,6 +308,7 @@ Irak
 2007
 21. Dezember 1991
 20. Dezember 1993
+30. November 2015
 26. November 2008
 23. September 2006
 2. Januar
@@ -313,6 +320,7 @@ Irak
 2012
 6. März
 1992
+23. November 2017
 12. Dezember 1958
 9. Januar
 1959
@@ -353,14 +361,12 @@ Irak
 16. September 1958
 26. Oktober
 1967
-21. März
-1968
 
-5
+4
 
 Diese Veröffentlichung ergänzt die früheren in AS 1962 1033, 1971 1817, 1979 962,
-1982 1319, 1985 1614, 1987 1038, 1989 348, 2005 1217, 2006 4699, 2010 843 und
-2015 1225. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1982 1319, 1985 1614, 1987 1038, 1989 348, 2005 1217, 2006 4699, 2010 843, 2015
+1225, 2018 1159. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -376,6 +382,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Irak
 Iran
 Israel
 Italien
@@ -407,7 +414,7 @@ Moldau
 Monaco
 Montenegro
 Myanmar
-Neuseelanda
+Neuseeland a
 Nicaragua
 Niederlande
 Niger
@@ -420,6 +427,7 @@ Panama
 Paraguay
 Peru
 
+21. Dezember 1967
 22. Juni
 1959
 1. April
@@ -493,6 +501,8 @@ Peru
 21. Juli
 1989 B
 
+21. März
+1968
 22. September 1959
 1. Juli
 1958
@@ -600,12 +610,15 @@ Spanien
 Syrien
 Tadschikistan
 Thailand
+Togo
 Tschechische Republik
 Tunesien
 Türkei
+Turkmenistan
 Ukraine
 Ungarn
 Uruguay
+Vereinigtes Königreich*
 Zypern
 
 6. August
@@ -637,16 +650,21 @@ Zypern
 1992 N
 2. Mai
 1958 B
+24. Januar
+2017 B
 26. März
 1993 N
 28. Januar
 1981 B
 15. Dezember 1965 B
+22. Januar
+2018 B
 6. Februar
 1957
 16. August
 1956 B
 24. September 1999
+12. September 2017 B
 9. September 1964 B
 
 6. November 1956
@@ -677,29 +695,29 @@ Zypern
 21. Dezember 1991
 2. August
 1958
+24. April
+2017
 1. Januar
 1993
 28. April
 1981
 15. März
 1966
+22. April
+2018
 6. Mai
 1957
 16. November 1956
 24. Dezember 1999
+12. Dezember 2017
 9. Dezember 1964
 
-*
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und
-Kultur (UNESCO): http://portal.unesco.org (siehe «Resources/Conventions») eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-
-a
-
-Das Protokoll gilt nicht für Tokelau.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen
+für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe «conventions & recommandations») eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
+a Das Protokoll gilt nicht für Tokelau.
 
 7
 

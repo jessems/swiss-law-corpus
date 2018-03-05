@@ -4,8 +4,8 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Protocole de La Haye du 14 mai 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20150415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20150415-fr-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20180306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20180306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,18 +14,18 @@ Texte original
 0.520.32
 
 Protocole de La Haye
-pour la protection des biens culturels
-en cas de conflit armé
+pour la protection des biens culturels en cas de conflit armé
 Conclu à La Haye le 14 mai 1954
 Approuvé par l’Assemblée fédérale le 15 mars 19621
 Instrument d’adhésion déposé par la Suisse le 15 mai 1962
 Entré en vigueur pour la Suisse le 15 août 1962
 
-(Etat le 15
+(Etat le 6
 
-avril 2015)
+mars 2018)
 
 Les Hautes Parties contractantes sont convenues de ce qui suit:
+
 I
 1. Chacune des Hautes Parties contractantes s’engage à empêcher l’exportation de
 biens culturels d’un territoire occupé par Elle lors d’un conflit armé, ces biens culturels étant définis à l’article premier de la Convention pour la protection des biens
@@ -41,13 +41,14 @@ guerre.
 4. La Haute Partie contractante qui avait l’obligation d’empêcher l’exportation de
 biens culturels du territoire occupé par Elle, doit indemniser les détenteurs de bonne
 foi des biens culturels qui doivent être remis selon le paragraphe précédent.
+
 II
 5. Les biens culturels provenant du territoire d’une Haute Partie contractante et
 déposés par Elle, en vue de leur protection contre les dangers d’un conflit armé, sur
 le territoire d’une autre Haute Partie contractante seront, à la fin des hostilités, remis
 par cette dernière aux autorités compétentes du territoire de provenance.
 
-RO 1962 1068
+RO 1962 1068; FF 1961 II 1197
 1
 RO 1962 1039
 2
@@ -109,16 +110,15 @@ Directeur général de l’Organisation des Nations Unies pour l’éducation, l
 la culture que le présent Protocole s’étendra à l’ensemble ou à l’un quelconque des
 territoires dont Elle assure les relations internationales. Ladite notification prendra
 effet trois mois après la date de sa réception.
-
+13. a) Chacune des Hautes Parties contractantes aura la faculté de dénoncer le
+présent Protocole en son nom propre ou au nom de tout territoire dont elle
+assure les relations internationales.
 2
 
 Protection des biens culturels en cas de conflit armé. Prot. de La Haye
 
 0.520.32
 
-13. a) Chacune des Hautes Parties contractantes aura la faculté de dénoncer le
-présent Protocole en son nom propre ou au nom de tout territoire dont elle
-assure les relations internationales.
 b)
 
 La dénonciation sera notifiée par un instrument écrit déposé auprès du Directeur général de l’Organisation des Nations Unies pour l’éducation, la science
@@ -187,7 +187,7 @@ Protection des biens culturels en cas de conflit armé. Prot. de La Haye
 
 0.520.32
 
-Champ d’application le 15 avril 20154
+Champ d’application le 6 mars 20184
 Etats parties
 
 Ratification
@@ -209,6 +209,7 @@ Bélarus
 Belgique
 Bénin
 Bosnie et Herzégovine
+Botswana
 Brésil
 Bulgarie
 Burkina Faso
@@ -229,9 +230,8 @@ El Salvador
 Equateur
 Espagne
 Estonie
+Ethiopie
 Finlande
-France
-Gabon
 
 20 décembre
 11 août
@@ -247,6 +247,7 @@ Gabon
 16 septembre
 17 avril
 12 juillet
+23 août
 12 septembre
 9 octobre
 4 février
@@ -267,9 +268,8 @@ Gabon
 8 février
 26 juin
 17 janvier
+31 août
 16 septembre
-7 juin
-4 décembre
 
 4
 
@@ -289,6 +289,7 @@ Entrée en vigueur
 1960
 2012 A
 1993 S
+2017 A
 1958
 1958 A
 1987 A
@@ -309,9 +310,8 @@ Entrée en vigueur
 1961
 1992
 2005 A
+2015 A
 1994 A
-1957
-1961 A
 
 20 mars
 11 novembre
@@ -327,6 +327,7 @@ Entrée en vigueur
 16 décembre
 17 juillet
 6 mars
+23 novembre
 12 décembre
 9 janvier
 4 mai
@@ -347,9 +348,8 @@ Entrée en vigueur
 8 mai
 26 septembre
 17 avril
+30 novembre
 16 décembre
-7 septembre
-4 mars
 
 1961
 1967
@@ -365,6 +365,7 @@ Entrée en vigueur
 1960
 2012
 1992
+2017
 1958
 1959
 1987
@@ -385,12 +386,11 @@ Entrée en vigueur
 1961
 1992
 2005
+2015
 1994
-1957
-1962
 
 RO 1962 1068, 1971 1822, 1979 962, 1982 1319, 1985 1614, 1987 1038, 1989 348,
-2005 1217, 2006 4699, 2010 843, 2015 1225.
+2005 1217, 2006 4699, 2010 843, 2015 1225, 2018 1159.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -407,6 +407,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+France
+Gabon
 Géorgie
 Ghana
 Grèce
@@ -449,9 +451,9 @@ Pakistan
 Palestine
 Panama
 Paraguay
-Pays-Bas
-Pérou
 
+7 juin
+4 décembre
 4 novembre
 25 juillet
 9 février
@@ -494,13 +496,13 @@ Pérou
 22 mars
 8 mars
 9 novembre
-14 octobre
-21 juillet
 
 6
 
 Entrée en vigueur
 
+1957
+1961 A
 1992 S
 1960 A
 1981
@@ -543,9 +545,9 @@ Entrée en vigueur
 2012 A
 2001 A
 2004 A
-1958
-1989 A
 
+7 septembre
+4 mars
 21 décembre
 25 octobre
 9 mai
@@ -588,9 +590,9 @@ Entrée en vigueur
 22 juin
 8 juin
 9 février
-14 janvier
-21 octobre
 
+1957
+1962
 1991
 1960
 1981
@@ -633,8 +635,6 @@ Entrée en vigueur
 2012
 2001
 2005
-1959
-1989
 
 Protection des biens culturels en cas de conflit armé. Prot. de La Haye
 
@@ -645,11 +645,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pays-Bas
+Pérou
 Pologne
 Portugal
 République dominicaine
 République tchèque
 Roumanie
+Royaume-Uni*
 Russie
 Saint-Marin
 Saint-Siège
@@ -662,17 +665,22 @@ Suisse
 Syrie
 Tadjikistan
 Thaïlande
+Togo
 Tunisie
+Turkménistan
 Turquie
 Ukraine
 Uruguay
 Yémen
 
+14 octobre
+21 juillet
 6 août
 18 février
 21 mars
 26 mars
 21 mars
+12 septembre
 4 janvier
 9 février
 24 février
@@ -685,7 +693,9 @@ Yémen
 6 mars
 28 août
 2 mai
+24 janvier
 28 janvier
+22 janvier
 15 décembre
 6 février
 24 septembre
@@ -695,11 +705,14 @@ Yémen
 
 Entrée en vigueur
 
+1958
+1989 A
 1956
 2005 A
 2002 A
 1993 S
 1958 A
+2017 A
 1957
 1956
 1958 A
@@ -712,17 +725,22 @@ Entrée en vigueur
 1958
 1992 S
 1958 A
+2017 A
 1981 A
+2018 A
 1965 A
 1957
 1999
 1970 A
 
+14 janvier
+21 octobre
 6 novembre
 18 mai
 21 juin
 1er janvier
 21 juin
+12 décembre
 4 avril
 7 août
 24 mai
@@ -735,17 +753,22 @@ Entrée en vigueur
 6 juin
 21 décembre
 2 août
+24 avril
 28 avril
+22 avril
 15 mars
 6 mai
 24 décembre
 6 mai
 
+1959
+1989
 1956
 2005
 2002
 1993
 1958
+2017
 1957
 1956
 1958
@@ -758,7 +781,9 @@ Entrée en vigueur
 1958
 1991
 1958
+2017
 1981
+2018
 1966
 1957
 1999
@@ -767,9 +792,9 @@ Entrée en vigueur
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
-l’éducation, la science et la culture (UNESCO): http://portal.unesco.org
-(voir «Ressources/Conventions») ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir «Conventions
+et recommandations») ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 a Le Protocole ne s’applique pas à Tokélaou.
 
 7
