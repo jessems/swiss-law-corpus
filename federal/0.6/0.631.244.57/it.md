@@ -4,8 +4,8 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Convenzione doganale del 6 dicembre 1961 concernente libretti A.T.A. per l'ammissione temporanea delle merci (Convenzione A.T.A.) (con All.)"
 lang: "it"
-version: "2017-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20171003/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20171003-it-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20180306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20180306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,17 +22,16 @@ Approvata dall’Assemblea federale il 7 marzo 19631
 Istrumento di ratificazione depositato dalla Svizzera il 30 luglio 1963
 Entrata in vigore per la Svizzera il 31 luglio 1963
 
-(Stato 3 ottobre 2017)
+(Stato 6 marzo 2018)
 
 Preambolo
 I Governi firmatari della presente Convenzione,
-Riuniti dal Consiglio di Cooperazione Doganale e dalle Parti Contraenti
-dell’«Accordo generale su le Tariffe Doganali e il Commercio» 2 (GATT) e col
-concorso dell’Organizzazione delle Nazioni Unite per l’Educazione, la Scienza e la
-Cultura (UNESCO),
-Considerati i desideri dei rappresentanti del commercio internazionale e delle altre
-cerchie interessate per agevolare le formalità d’importazione temporanea in franchigia,
-Persuasi che l’adozione di procedure comuni in materia siano di notevole vantaggio
+riuniti dal Consiglio di Cooperazione Doganale e dalle Parti Contraenti dell’«Accordo
+generale su le Tariffe Doganali e il Commercio» 2 (GATT) e col concorso dell’Organizzazione delle Nazioni Unite per l’Educazione, la Scienza e la Cultura
+(UNESCO);
+considerati i desideri dei rappresentanti del commercio internazionale e delle altre
+cerchie interessate per agevolare le formalità d’importazione temporanea in franchigia;
+persuasi che l’adozione di procedure comuni in materia siano di notevole vantaggio
 per le attività internazionali, commerciali e culturali e garantiscono al sistema doganale delle Parti Contraenti maggiore uniformità,
 hanno convenuto quanto segue:
 
@@ -45,11 +44,13 @@ cagione dell’importazione, come anche le tasse interne che gravano sulle
 merci importate, escluse però le tasse e le imposizioni che non sono destinate
 a proteggere indirettamente i prodotti nazionali, oppure le tasse fiscali
 d’importazione;
+
 RU 1963 493; FF 1962 II 1177 ediz. ted. 1161 ediz. franc.
-1
 Art. 1 del DF del 7 mar. 1963 (RU 1963 459).
-2
 RS 0.632.21
+
+1
+2
 
 1
 
@@ -84,8 +85,7 @@ Art. 3
 garanzia sugl’importi di cui all’Articolo 6, ogni libretto A.T.A., valido per il suo
 territorio e che sia stato rilasciato e impiegato secondo le condizioni stabilite nella
 presente Convenzione per le merci importate temporaneamente in applicazione:
-(a) della Convenzione doganale concernente l’importazione temporanea di
-materiale professionale, conchiusa a Bruxelles l’8 giugno 19614;
+(a) della Convenzione doganale concernente l’importazione temporanea di materiale professionale, conchiusa a Bruxelles l’8 giugno 19614;
 (b) della Convenzione concernente le agevolezze doganali per l’importazione di
 merci da esporre o impiegare in esposizioni, fiere, congressi e manifestazioni
 analoghe, conchiusa a Bruxelles l’8 giugno 19615
@@ -121,6 +121,9 @@ del libretto il nome dei paesi nei quali è valido e le rispettive associazioni 
 2. Dopo la concessione del libretto A.T.A. non può più essere aggiunta nessuna
 merce sull’elenco indicato a tergo della copertina o sui fogli suppletivi allegati (elenco
 generale).
+3. Tutte le formalità necessarie all’attuazione delle disposizioni della presente
+Convenzione possono essere svolte elettronicamente mediante tecniche di trattamento
+elettronico dei dati approvate dalle Parti contraenti.6
 Art. 5
 Il termine previsto per la riesportazione della merce non può superare il limite di
 validità del libretto A.T.A.
@@ -132,18 +135,23 @@ Art. 6
 la sede, il pagamento dell’ammontare dei diritti d’importazione e d’altre somme
 esigibili in caso di violazione delle condizioni stabilite per l’ammissione temporanea
 o il transito di merci con libretti A.T.A. emessi dall’associazione emittente corrispondente. L’associazione garante risponde solidalmente col debitore per il pagamento di dette somme.
-2. L’associazione garante non è tenuta al pagamento d’una somma maggiore del dieci
-per cento dell’ammontare dei diritti di importazione.
-3. Quando lo scarico del libretto A.T.A. sia stato concesso senza riserva dalle autorità
-doganali, queste non possono più esigere dall’associazione garante il pagamento delle
-somme menzionate al numero 1, per quanto concernono dette merci. Nondimeno, la
-garanzia dell’associazione può ancora essere fatta valere successivamente, se si
+6
+
+Introdotto dalla mod. approvata dal CF il 25 gen. 2018, in vigore per la Svizzera
+il 13 ago. 2017 (RU 2018 893). Correzione del 6 mar. 2018 (RU 2018 991).
+
 3
 
 0.631.244.57
 
 Ordinamento generale delle dogane
 
+2. L’associazione garante non è tenuta al pagamento d’una somma maggiore del dieci
+per cento dell’ammontare dei diritti di importazione.
+3. Quando lo scarico del libretto A.T.A. sia stato concesso senza riserva dalle autorità
+doganali, queste non possono più esigere dall’associazione garante il pagamento delle
+somme menzionate al numero 1, per quanto concernono dette merci. Nondimeno, la
+garanzia dell’associazione può ancora essere fatta valere successivamente, se si
 accertasse che lo scarico del libretto sia stato ottenuto per abuso o con frode, oppure
 che siano state violate le condizioni con le quali erano stati accordati l’importazione
 temporanea o il transito.
@@ -175,18 +183,16 @@ ha accordato l’ammissione temporanea.
 scaduto, come prova di riesportazione:
 (a) le menzioni fatte sul libretto A.T.A. dalle autorità doganali di un’altra Parte
 Contraente per l’importazione o la reimportazione, oppure un certificato delle
-stesse autorità fondato sulle annotazioni fatte su un tagliando staccato dal
-libretto stesso semprechè dette annotazioni si riferiscano a importazioni o
-reimportazioni che siano accertabilmente avvenute dopo la riesportazione per
-cui si deve fornire la prova;
-(b) qualsiasi altra dimostrazione che le merci si trovano fuori da questo paese.
-
 4
 
 Conv. A.T.A.
 
 0.631.244.57
 
+stesse autorità fondato sulle annotazioni fatte su un tagliando staccato dal libretto stesso semprechè dette annotazioni si riferiscano a importazioni o
+reimportazioni che siano accertabilmente avvenute dopo la riesportazione per
+cui si deve fornire la prova;
+(b) qualsiasi altra dimostrazione che le merci si trovano fuori da questo paese.
 3. Nel caso che le autorità doganali d’una Parte Contraente dispensino dalla riesportazione talune merci ammesse temporaneamente e trattate con libretto A.T.A.,
 l’associazione garante è liberata dai suoi obblighi solo quando dette autorità hanno
 certificato nel libretto stesso l’avvenuta variazione.
@@ -216,14 +222,13 @@ Art. 13
 I libretti A.T.A. o parte di essi spediti alle associazioni garanti dalle associazioni
 corrispondenti straniere, dalle organizzazioni internazionali o dalle autorità doganali
 d’una Parte, sono ammessi in franchigia di diritti e tasse d’importazione, senza divieti
-né restrizioni d’importazione. Agevolazioni analoghe sono concesse per l’esportazione.
-
 5
 
 0.631.244.57
 
 Ordinamento generale delle dogane
 
+né restrizioni d’importazione. Agevolazioni analoghe sono concesse per l’esportazione.
 Art. 14
 I territori di Parti Contraenti, costituitesi in unione doganale od economica, possono
 essere considerati, per l’applicazione della presente Convenzione, come un solo territorio.
@@ -249,17 +254,23 @@ Generale del Consiglio (dappresso: Segretario del Consiglio) ed avranno luogo, s
 decisione contraria, presso la sede di detto Consiglio.
 3. L’assemblea delle Parti Contraenti adotta il suo ordinamento interno. Le decisioni
 avvengono per maggioranza dei due terzi dei votanti.
-4. L’assemblea è in numero quando la maggioranza delle Parti è rappresentata.
-Art. 19
-1. Ogni controversia tra le Parti Contraenti, concernente l’interpretazione o l’applicazione della presente Convenzione, sarà al possibile composta mediante negoziato
-tra le Parti in litigio.
+4. Il quorum dell’assemblea è costituito dai rappresentati di un terzo delle Parti
+Contraenti.7
+
+7
 
 6
+
+Nuovo testo giusta la mod. approvata dal CF il 25 gen. 2018, in vigore per Svizzera
+il 13 ago. 2017 (RU 2018 893). Correzione del 6 mar. 2018 (RU 2018 991).
 
 Conv. A.T.A.
 
 0.631.244.57
 
+Art. 19
+1. Ogni controversia tra le Parti Contraenti, concernente l’interpretazione o l’applicazione della presente Convenzione, sarà al possibile composta mediante negoziato
+tra le Parti in litigio.
 2. Ogni controversia che non sia stata accomodata mediante negoziato sarà sottoposta, dalle Parti in causa, alle Parti Contraenti, riunite giusta le condizioni dell’Articolo
 18, che l’esamineranno ed esprimeranno i loro pareri alfine di ricomporla.
 3. Le Parti in litigio possono convenire a priori d’accettare i pareri delle Parti Contraenti.
@@ -286,12 +297,6 @@ menzionati nel numero 1 dell’Articolo 20, l’abbiano firmata senza riserva di
 firmata senza riserva di ratificazione, oppure abbiano depositato i loro strumenti di
 ratificazione o di adesione, la presente Convenzione entra in vigore tre mesi dopo il
 deposito dello strumento di ratificazione o d’adesione.
-Art. 22
-1. La presente Convenzione è conchiusa per una durata illimitata. Ciascuna Parte
-Contraente potrà tuttavia disdirla in ogni momento a contare dall’entrata in vigore,
-stabilita conformemente all’Articolo 21.
-2. La disdetta deve essere notificata mediante istrumento, da depositare presso il
-Segretario del Consiglio.
 
 7
 
@@ -299,6 +304,12 @@ Segretario del Consiglio.
 
 Ordinamento generale delle dogane
 
+Art. 22
+1. La presente Convenzione è conchiusa per una durata illimitata. Ciascuna Parte
+Contraente potrà tuttavia disdirla in ogni momento a contare dall’entrata in vigore,
+stabilita conformemente all’Articolo 21.
+2. La disdetta deve essere notificata mediante istrumento, da depositare presso il
+Segretario del Consiglio.
 3. La disdetta ha effetto sei mesi dopo che il Segretario del Consiglio ne abbia ricevuto l’istrumento.
 4. Se una Parte Contraente disdice la presente Convenzione giusta il numero 1, o fa
 una notificazione in applicazione degli Articoli 23, numero 2, lettera (b), o 25, numero 2, ogni libretto A.T.A. concesso prima dell’entrata in vigore della disdetta o
@@ -326,21 +337,20 @@ Consiglio:
 accettazione valendosi della disposizione del numero 3, lettera (b), essa può, per un
 periodo di nove mesi a contare dalla scadenza del termine di sei mesi previsto allo
 stesso numero, fare obiezione all’emendamento proposto.
-5. L’obiezione sollevata conformemente alle disposizioni dei numeri 3 e 4 equivale
-alla non accettazione dell’emendamento.
-6. Ove non fosse stata sollevata nessuna obiezione di cui ai numeri 3 e 4, l’emendamento è considerato accettato:
-(a) alla scadenza del termine indicato al numero 3;
-(b) se invece una o più parti avessero applicato la disposizione del numero 3,
-lettera (b), alla più vicina delle due date seguenti:
+
 8
 
 Conv. A.T.A.
 
 0.631.244.57
 
-(i)
-
-sei mesi dalla data in cui tutte le Parti Contraenti che hanno applicato
+5. L’obiezione sollevata conformemente alle disposizioni dei numeri 3 e 4 equivale
+alla non accettazione dell’emendamento.
+6. Ove non fosse stata sollevata nessuna obiezione di cui ai numeri 3 e 4, l’emendamento è considerato accettato:
+(a) alla scadenza del termine indicato al numero 3;
+(b) se invece una o più parti avessero applicato la disposizione del numero 3,
+lettera (b), alla più vicina delle due date seguenti:
+(i) sei mesi dalla data in cui tutte le Parti Contraenti che hanno applicato
 detta disposizione hanno notificato l’accettazione al Segretario del
 Consiglio, semprechè le notificazioni delle altre Parti siano avvenute
 entro il termine di sei mesi prescritto al numero 3;
@@ -367,10 +377,6 @@ Art. 26
 1. Ogni Stato può, nel firmare o ratificare la presente Convenzione oppure nell’aderirvi, o ancora dopo essere divenuto Parte Contraente, dichiarare mediante notificazione al Segretario del Consiglio che non accetta, secondo le condizioni previste nella
 Convenzione, i libretti A.T.A. per il traffico postale. Tale notificazione prende effetto
 dopo novanta giorni dal recapito.
-2. Ogni Parte Contraente che abbia significato una riserva secondo il numero 1, può
-revocarla, in ogni momento, mediante notificazione indirizzata al Segretario del
-Consiglio.
-3. Non è ammessa alcun’altra riserva circa la presente Convenzione.
 
 9
 
@@ -378,6 +384,10 @@ Consiglio.
 
 Ordinamento generale delle dogane
 
+2. Ogni Parte Contraente che abbia significato una riserva secondo il numero 1, può
+revocarla, in ogni momento, mediante notificazione indirizzata al Segretario del
+Consiglio.
+3. Non è ammessa alcun’altra riserva circa la presente Convenzione.
 Art. 27
 Il Segretario del Consiglio notifica alle Parti Contraenti come anche a tutti i paesi
 firmatari e aderenti, al Segretario Generale delle Nazioni Unite e alle Parti Contraenti
@@ -392,7 +402,7 @@ all’Articolo 21;
 (g) le dichiarazioni e notificazioni ricevute secondo l’Articolo 26 e la data per cui
 le riserve hanno effetto oppure sono levate.
 Art. 28
-Giusta l’Articolo 102 della Carta delle Nazioni Unite6, la presente Convenzione sarà
+Giusta l’Articolo 102 della Carta delle Nazioni Unite8, la presente Convenzione sarà
 registrata presso la Segreteria delle Nazioni Unite, su richiesta del Segretario del
 Consiglio.
 In fede di che, i plenipotenziari sottoscritti hanno firmato la presente Convenzione.
@@ -402,7 +412,7 @@ Segretario del Consiglio, che trasmetterà una copia certificata conforme a tutt
 di cui all’Articolo 20, numero I.
 (Seguono le firme)
 
-6
+8
 
 10
 
@@ -413,9 +423,9 @@ Conv. A.T.A.
 0.631.244.57
 Allegato
 
-Modello dei libretti A.T.A.7
+Modello dei libretti A.T.A.9
 
-7
+9
 
 Questo libretto non é pubblicato nella RU (RU 1989 1812, 2003 2428). È stampato in
 francese o in inglese e, all’occasione, in una seconda lingua. Consultazione: Direzione
@@ -427,7 +437,7 @@ generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna.
 
 Ordinamento generale delle dogane
 
-Campo d’applicazione il 3 ottobre 20178
+Campo d’applicazione il 3 ottobre 201710
 Stati partecipanti
 
 Ratifica
@@ -507,7 +517,7 @@ Liechtenstein
 11 dicembre
 30 aprile
 
-8
+10
 
 12
 
@@ -605,14 +615,16 @@ Entrata in vigore
 30 luglio
 1963
 
-RU 1963 493, 1974 1629, 1981 1224, 1984 267, 1990 1495, 2005 2183, 2007 1905 e 2017
-5729.
+RU 1963 493, 1974 1629, 1981 1224, 1984 267, 1990 1495, 2005 2183, 2007 1905,
+2017 5729.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 0.631.244.57
 
 Conv. A.T.A.
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -622,8 +634,6 @@ Dichiarazione di
 successione (S)
 Firmato senza riserva
 di ratificazione (F)
-
-Entrata in vigore
 
 Lussemburgo
 Macedonia
