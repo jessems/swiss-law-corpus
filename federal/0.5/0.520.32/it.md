@@ -4,12 +4,12 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Protocollo dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20150415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20150415-it-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20180306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20180306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.520.32
 
@@ -17,11 +17,11 @@ Protocollo dell’Aia
 per la protezione dei beni culturali
 in caso di conflitto armato
 Conchiuso all’Aia il 14 maggio 1954
-Approvato dall’Assemblea federale il 15 marzo 19622
+Approvato dall’Assemblea federale il 15 marzo 19621
 Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962
 Entrato in vigore per la Svizzera il 15 agosto 1962
 
-(Stato 15 aprile 2015)
+(Stato 6 marzo 2018)
 
 Le Alte Parti contraenti hanno convenuto quanto segue:
 
@@ -29,7 +29,7 @@ I
 1. Ogni Alta Parte contraente si obbliga a impedire che da un territorio da essa
 occupato durante un conflitto armato, siano esportati beni culturali, quali sono
 definiti nell’articolo 1 della Convenzione per la protezione dei beni culturali in caso
-di conflitto armato, firmata all’Aia il 14 maggio 19543.
+di conflitto armato, firmata all’Aia il 14 maggio 19542.
 2. Ogni Alta Parte contraente si obbliga a porre sotto sequestro i beni culturali
 importati sul suo territorio o provenienti direttamente o indirettamente da qualsiasi
 territorio occupato. Il sequestro sarà ordinato d’ufficio al momento dell’importazione, oppure, in difetto d’un tale provvedimento, a richiesta delle autorità del territorio occupato.
@@ -44,10 +44,8 @@ beni culturali che devono essere consegnati secondo il paragrafo precedente.
 
 RU 1962 1071; FF 1961 II 1204 ediz. ted. 1197 ediz. franc.
 1
-Dal testo originale francese.
-2
 RU 1962 1043
-3
+2
 RS 0.520.3
 
 1
@@ -93,7 +91,7 @@ tre mesi dopo il deposito del suo strumento di ratificazione o di adesione.
 
 c)
 
-Le condizioni previste negli articoli 18 e 19 della Convenzione per la protezione dei beni culturali in caso di conflitto armato, firmata all’Aia il 14 maggio 19544 daranno effetto immediato alle ratificazioni e adesioni depositate
+Le condizioni previste negli articoli 18 e 19 della Convenzione per la protezione dei beni culturali in caso di conflitto armato, firmata all’Aia il 14 maggio 19543 daranno effetto immediato alle ratificazioni e adesioni depositate
 dalle Parti in conflitto prima o dopo l’inizio delle ostilità o dell’occupazione.
 In questi casi, il Direttore generale dell’Organizzazione delle Nazioni Unite
 per l’educazione, la scienza e la cultura farà, per la via più rapida, le comunicazioni previste al paragrafo 14.
@@ -101,7 +99,7 @@ per l’educazione, la scienza e la cultura farà, per la via più rapida, le co
 11. a) Gli Stati che sono parte nel Protocollo dalla sua entrata in vigore prenderanno, ciascuno per quanto lo concerne, tutti i provvedimenti richiesti
 affinché sia effettivamente applicato nel termine di sei mesi.
 
-4
+3
 
 2
 
@@ -169,7 +167,7 @@ così modificato rimarrà aperto alla ratificazione o all’adesione.
 Protezione dei beni culturali
 
 Il presente Protocollo sarà registrato, conformemente all’articolo 102 della Carta
-delle nazioni Unite5, presso il Segretariato delle nazioni Unite, a richiesta del Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e
+delle nazioni Unite4, presso il Segretariato delle nazioni Unite, a richiesta del Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e
 la cultura.
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto all’Aia, il 14 maggio 1954, in inglese, spagnolo, francese e russo, i cui testi
@@ -179,7 +177,7 @@ copie del quale, certificate conformi, saranno rimesse a tutti gli Stati menzion
 paragrafi 6 e 8, e all’Organizzazione delle Nazioni Unite.
 (Seguono le firme)
 
-5
+4
 
 4
 
@@ -189,7 +187,7 @@ RS 0.120
 
 Protezione dei beni culturali in caso di conflitto armato. Prot. dell’Aia
 
-Campo d’applicazione il 15 aprile 20156
+Campo d’applicazione il 6 marzo 20185
 Stati partecipanti
 
 Ratifica
@@ -210,6 +208,7 @@ Belarus
 Belgio
 Benin
 Bosnia e Erzegovina
+Botswana
 Brasile
 Bulgaria
 Burkina Faso
@@ -231,10 +230,9 @@ Ecuador
 Egitto
 El Salvador
 Estonia
+Etiopia
 Finlandia
 Francia
-Gabon
-Georgia
 
 20 dicembre
 6 novembre
@@ -249,6 +247,7 @@ Georgia
 16 settembre
 17 aprile
 12 luglio
+23 agosto
 12 settembre
 9 ottobre
 4 febbraio
@@ -270,12 +269,11 @@ Georgia
 17 agosto
 27 marzo
 17 gennaio
+31 agosto
 16 settembre
 7 giugno
-4 dicembre
-4 novembre
 
-6
+5
 
 Entrata in vigore
 
@@ -292,6 +290,7 @@ Entrata in vigore
 1960
 2012 A
 1993 S
+2017 A
 1958
 1958 A
 1987 A
@@ -313,10 +312,9 @@ Entrata in vigore
 1955
 2002
 2005 A
+2015 A
 1994 A
 1957
-1961 A
-1992 S
 
 20 marzo
 6 febbraio
@@ -331,6 +329,7 @@ Entrata in vigore
 16 dicembre
 17 luglio
 6 marzo
+23 novembre
 12 dicembre
 9 gennaio
 4 maggio
@@ -352,10 +351,9 @@ Entrata in vigore
 7 agosto
 27 giugno
 17 aprile
+30 novembre
 16 dicembre
 7 settembre
-4 marzo
-21 dicembre
 
 1961
 2008
@@ -370,6 +368,7 @@ Entrata in vigore
 1960
 2012
 1992
+2017
 1958
 1959
 1987
@@ -391,15 +390,14 @@ Entrata in vigore
 1956
 2002
 2005
+2015
 1994
 1957
-1962
-1991
 
 RU 1962 1071, 1971 1822, 1979 962, 1982 1319, 1985 1614, 1987 1038, 1989 348, 2005
-1217, 2006 4699, 2010 843 e 2015 1225.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+1217, 2006 4699, 2010 843, 2015 1225 e 2018 1159.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 5
 
@@ -414,6 +412,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Gabon
+Georgia
 Germania
 Ghana
 Giappone*
@@ -450,15 +450,15 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelandaa
+Nuova Zelanda a
 Paesi Bassi
 Pakistan
 Palestina
 Panama
 Paraguay
-Perù
-Polonia
 
+4 dicembre
+4 novembre
 11 agosto
 25 luglio
 10 settembre
@@ -501,13 +501,13 @@ Polonia
 22 marzo
 8 marzo
 9 novembre
-21 luglio
-6 agosto
 
 6
 
 Entrata in vigore
 
+1961 A
+1992 S
 1967
 1960 A
 2007 A
@@ -550,9 +550,9 @@ Entrata in vigore
 2012 A
 2001 A
 2004 A
-1989 A
-1956
 
+4 marzo
+21 dicembre
 11 novembre
 25 ottobre
 10 dicembre
@@ -595,9 +595,9 @@ Entrata in vigore
 22 giugno
 8 giugno
 9 febbraio
-21 ottobre
-6 novembre
 
+1962
+1991
 1967
 1960
 2007
@@ -640,8 +640,6 @@ Entrata in vigore
 2012
 2001
 2005
-1989
-1956
 
 0.520.32
 
@@ -654,7 +652,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Perù
+Polonia
 Portogallo
+Regno Unito*
 Romania
 Russia
 San Marino
@@ -669,14 +670,19 @@ Svezia
 Svizzera
 Tagikistan
 Thailandia
+Togo
 Tunisia
 Turchia
+Turkmenistan
 Ucraina
 Ungheria
 Uruguay
 Yemen
 
+21 luglio
+6 agosto
 18 febbraio
+12 settembre
 21 marzo
 4 gennaio
 9 febbraio
@@ -691,8 +697,10 @@ Yemen
 15 maggio
 28 agosto
 2 maggio
+24 gennaio
 28 gennaio
 15 dicembre
+22 gennaio
 6 febbraio
 16 agosto
 24 settembre
@@ -704,7 +712,10 @@ a
 
 Entrata in vigore
 
+1989 A
+1956
 2005 A
+2017 A
 1958 A
 1957
 1956
@@ -719,14 +730,19 @@ Entrata in vigore
 1962 A
 1992 S
 1958 A
+2017 A
 1981 A
 1965 A
+2018 A
 1957
 1956 A
 1999
 1970 A
 
+21 ottobre
+6 novembre
 18 maggio
+12 dicembre
 21 giugno
 4 aprile
 7 agosto
@@ -741,14 +757,19 @@ Entrata in vigore
 15 agosto
 21 dicembre
 2 agosto
+24 aprile
 28 aprile
 15 marzo
+22 aprile
 6 maggio
 16 novembre
 24 dicembre
 6 maggio
 
+1989
+1956
 2005
+2017
 1958
 1957
 1956
@@ -763,8 +784,10 @@ Entrata in vigore
 1962
 1991
 1958
+2017
 1981
 1966
+2018
 1957
 1956
 1999
@@ -772,9 +795,9 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per
-l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «ressources/conventions») oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per
+l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non si applica a Tokelau.
 
 7
