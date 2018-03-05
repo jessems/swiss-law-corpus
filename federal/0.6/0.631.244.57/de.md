@@ -4,8 +4,8 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Zollabkommen vom 6. Dezember 1961 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren (A.T.A.-Abkommen) (mit Anlage)"
 lang: "de"
-version: "2017-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20171003/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20171003-de-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20180306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20180306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 7. März 19631
 Schweizerische Ratifikationsurkunde hinterlegt am 30. April 1963
 In Kraft getreten für die Schweiz am 30. Juli 1963
 
-(Stand am 3. Oktober 2017)
+(Stand am 6. März 2018)
 
 Präambel
 Die Signatarstaaten dieses Abkommens,
@@ -37,6 +37,14 @@ der internationalen kulturellen Tätigkeit beträchtliche Vorteile bieten und ei
 höheren Grad an Übereinstimmung und Einheitlichkeit der Zollsysteme der Vertragsparteien sichern wird,
 sind wie folgt übereingekommen:
 
+Kapitel I
+Begriffsbestimmungen und Zulassung
+Art. 1
+Im Sinne dieses Abkommens bedeutet:
+(a) «Eingangsabgaben» die Zölle und alle anderen Abgaben und Steuern, die
+anlässlich oder im Zusammenhang mit der Einfuhr erhoben werden, sowie
+alle inneren Abgaben und Verbrauchssteuern, denen die eingeführten Waren
+unterliegen; ausgenommen davon sind jedoch die Gebühren und sonstigen
 AS 1963 479; BBl 1962 II 1177
 1
 Art. 1 des BB vom 7. März 1963 (AS 1963 443)
@@ -47,16 +55,8 @@ SR 0.632.21
 
 0.631.244.57
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
-Kapitel I
-Begriffsbestimmungen und Zulassung
-Art. 1
-Im Sinne dieses Abkommens bedeutet:
-(a) «Eingangsabgaben» die Zölle und alle anderen Abgaben und Steuern, die
-anlässlich oder im Zusammenhang mit der Einfuhr erhoben werden, sowie
-alle inneren Abgaben und Verbrauchssteuern, denen die eingeführten Waren
-unterliegen; ausgenommen davon sind jedoch die Gebühren und sonstigen
 Belastungen, die dem Betrag nach ungefähr auf die Kosten der erbrachten
 Dienstleistungen beschränkt sind und weder einen mittelbaren Schutz für inländische Waren noch eine Besteuerung der Einfuhr zur Erzielung von Einnahmen darstellen;
 (b) «vorübergehende Einfuhr» das vorübergehende Einbringen ohne Entrichtung
@@ -79,6 +79,14 @@ Die in Artikel 1 Buchstabe (e) vorgesehene Zulassung eines ausgebenden Verbandes
 kann insbesondere an die Bedingung geknüpft werden, dass das Entgelt für ein
 Carnet A.T.A. den Kosten der erbrachten Dienstleistungen entspricht.
 
+Kapitel II
+Geltungsbereich
+Art. 3
+1. Jede Vertragspartei anerkennt anstelle ihrer innerstaatlichen Zollpapiere die für
+ihr Gebiet gültigen und nach diesem Abkommen ausgestellten und verwendeten
+Carnets A.T.A. als Sicherheit für die in Artikel 6 genannten Beträge für Waren, die
+nach dem:
+
 3
 
 2
@@ -89,13 +97,6 @@ A.T.A.-Abkommen
 
 0.631.244.57
 
-Kapitel II
-Geltungsbereich
-Art. 3
-1. Jede Vertragspartei anerkennt anstelle ihrer innerstaatlichen Zollpapiere die für
-ihr Gebiet gültigen und nach diesem Abkommen ausgestellten und verwendeten
-Carnets A.T.A. als Sicherheit für die in Artikel 6 genannten Beträge für Waren, die
-nach dem
 (a) am 8. Juni 19614 in Brüssel geschlossenen Zollabkommen über die vorübergehende Einfuhr von Berufsausrüstung,
 (b) am 8. Juni 19615 in Brüssel geschlossenen Zollabkommen über Erleichterungen für die Einfuhr von Waren, die auf Ausstellungen, Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet werden sollen,
 vorübergehend eingeführt werden, soweit sie Vertragspartei dieser Abkommen ist.
@@ -114,22 +115,28 @@ zuständigen bürgenden Verbände vermerken.
 2. Nach Aushändigung eines Carnet A.T.A. darf in die Warenliste auf der Rückseite
 des Umschlagblattes und gegebenenfalls der Zusatzblätter (Allgemeine Liste) keine
 Ware mehr aufgenommen werden.
+3. Alle für die Durchführung dieses Übereinkommens erforderlichen Formalitäten
+können elektronisch mittels von den Vertragsparteien genehmigter elektronischer
+Datenverarbeitungstechniken vorgenommen werden.6
+Art. 5
+Die Wiederausfuhrfrist für die unter Verwendung eines Carnet A.T.A. eingeführten
+Waren darf die Gültigkeitsdauer des Carnet A.T.A. nicht überschreiten.
 
 4
 5
+6
 
 SR 0.631.244.54
 SR 0.631.244.56
+Eingefügt durch die vom BR am 25. Jan. 2018 genehmigte Änderung, in Kraft getreten
+für die Schweiz am 13. Aug. 2017 (AS 2018 893). Berichtigung vom 6. März 2018
+(AS 2018 991).
 
 3
 
 0.631.244.57
 
-Zollordnung im allgemeinen
-
-Art. 5
-Die Wiederausfuhrfrist für die unter Verwendung eines Carnet A.T.A. eingeführten
-Waren darf die Gültigkeitsdauer des Carnet A.T.A. nicht überschreiten.
+Zollordnung im Allgemeinen
 
 Kapitel IV
 Bürgschaft
@@ -159,6 +166,10 @@ dem Tag, an dem die Zollbehörden die Entrichtung der in Artikel 6 Absatz 1 gena
 wiederausgeführt worden sind oder das Carnet A.T.A. auf andere Weise ordnungsgemäss erledigt worden ist.
 2. Wird dieser Nachweis innerhalb der vorgesehenen Frist nicht erbracht, so hat der
 bürgende Verband diese Beträge sofort zu hinterlegen oder vorläufig zu entrichten.
+Die hinterlegten oder vorläufig entrichteten Beträge werden nach Ablauf von drei
+Monaten vom Tag der Hinterlegung oder Entrichtung an endgültig vereinnahmt.
+Während dieser Zeit kann der bürgende Verband noch den Nachweis nach Absatz 1
+erbringen, um die Rückzahlung der hinterlegten oder entrichteten Beträge zu erwirken.
 
 4
 
@@ -166,10 +177,6 @@ A.T.A.-Abkommen
 
 0.631.244.57
 
-Die hinterlegten oder vorläufig entrichteten Beträge werden nach Ablauf von drei
-Monaten vom Tag der Hinterlegung oder Entrichtung an endgültig vereinnahmt.
-Während dieser Zeit kann der bürgende Verband noch den Nachweis nach Absatz 1
-erbringen, um die Rückzahlung der hinterlegten oder entrichteten Beträge zu erwirken.
 3. In Ländern, deren Gesetze und sonstige Vorschriften die Hinterlegung oder
 vorläufige Entrichtung von Eingangsabgaben nicht vorsehen, gelten die nach Absatz
 2 entrichteten Beträge als endgültig vereinnahmt; sie werden jedoch zurückgezahlt,
@@ -195,16 +202,17 @@ Art. 9
 In den Fällen des Artikels 8 Absatz 2 sind die Zollbehörden berechtigt, für die
 Bereinigung eine Gebühr zu erheben.
 
-5
-
-0.631.244.57
-
-Zollordnung im allgemeinen
-
 Kapitel VI
 Verschiedene Bestimmungen
 Art. 10
 Die am Amtsplatz der Zollämter während der Amtsstunden erteilten Bescheinigungen in den nach diesem Abkommen verwendeten Carnets A.T.A. sind gebührenfrei.
+
+5
+
+0.631.244.57
+
+Zollordnung im Allgemeinen
+
 Art. 11
 Bei Vernichtung, Verlust oder Diebstahl eines Carnet A.T.A. über Waren, die sich
 im Gebiet einer Vertragspartei befinden, werden die Zollbehörden dieser Vertragspartei auf Antrag des ausgebenden Verbandes vorbehaltlich der von ihnen festgesetzten Bedingungen ein Ersatzpapier anerkennen, dessen Gültigkeit am gleichen
@@ -232,17 +240,17 @@ sind die Vertragsparteien ungeachtet der Bestimmungen dieses Abkommens berechtig
 Erhebung der zu entrichtenden Eingangsabgaben und sonstigen Beträge und zur
 Verhängung von Strafen zu treffen, die diese Personen verwirkt haben. In diesen
 Fällen müssen die Verbände den Zollbehörden ihre Unterstützung gewähren.
+Art. 16
+Die Anlage zu diesem Abkommen gilt als Bestandteil des Abkommens.
+Art. 17
+Die Bestimmungen dieses Abkommens setzen nur Mindesterleichterungen fest und
+hindern die Vertragsparteien nicht, gegenwärtig oder künftig auf Grund autonomer
 6
 
 A.T.A.-Abkommen
 
 0.631.244.57
 
-Art. 16
-Die Anlage zu diesem Abkommen gilt als Bestandteil des Abkommens.
-Art. 17
-Die Bestimmungen dieses Abkommens setzen nur Mindesterleichterungen fest und
-hindern die Vertragsparteien nicht, gegenwärtig oder künftig auf Grund autonomer
 Bestimmungen oder auf Grund zweiseitiger oder mehrseitiger Abkommen weitergehende Erleichterungen zu gewähren.
 
 Kapitel VII
@@ -253,8 +261,8 @@ Art. 18
 Vertragspartei einberufen. Falls die Vertragsparteien nichts anderes beschliessen,
 finden die Zusammenkünfte am Sitz des Rates statt.
 3. Die Vertragsparteien geben sich für ihre Zusammenkünfte eine Geschäftsordnung. Zur Beschlussfassung bedarf es einer Zweidrittelmehrheit der bei der Zusammenkunft anwesenden und an der Abstimmung teilnehmenden Vertragsparteien.
-4. Die Vertragsparteien sind über eine Frage nur dann beschlussfähig, wenn mehr
-als die Hälfte von ihnen anwesend ist.
+4. Bei den Zusammenkünften gilt das Quorum mit einem Drittel der Vertreter der
+Vertragsparteien als erreicht.7
 Art. 19
 1. Jede Meinungsverschiedenheit zwischen Vertragsparteien über die Auslegung
 oder Anwendung dieses Abkommens wird, soweit möglich, durch Verhandlungen
@@ -266,15 +274,21 @@ Art. 20
 1. Die Mitgliedstaaten des Rates sowie die Mitgliedstaaten der Vereinten Nationen
 oder ihrer Spezialorganisation können Vertragsparteien dieses Abkommens werden
 (a) durch Unterzeichnung ohne Vorbehalt der Ratifikation;
+(b) durch Hinterlegung einer Ratifikationsurkunde, nachdem sie das Abkommen
+unter dem Vorbehalt der Ratifikation unterzeichnet haben;
+(c) durch Beitritt.
+7
+
+Fassung gemäss der vom BR am 25. Jan. 2018 genehmigten Änderung, in Kraft getreten
+für die Schweiz am 13. Aug. 2017 (AS 2018 893). Berichtigung vom 6. März 2018
+(AS 2018 991).
+
 7
 
 0.631.244.57
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
-(b) durch Hinterlegung einer Ratifikationsurkunde, nachdem sie das Abkommen
-unter dem Vorbehalt der Ratifikation unterzeichnet haben;
-(c) durch Beitritt.
 2. Dieses Abkommen liegt bis einschliesslich 31. Juli 1962 in Brüssel am Sitz des
 Rates zur Unterzeichnung durch die in Absatz 1 bezeichneten Staaten auf. Nach
 diesem Tag steht es zum Beitritt offen.
@@ -305,19 +319,18 @@ Generalsekretär des Rates wirksam.
 Notifikation nach Artikel 23 Absatz 2 Buchstabe (b) oder Artikel 25 Absatz 2 vornimmt, bleiben die Carnets A.T.A. gültig, die vor dem Tag des Wirksamwerdens der
 Kündigung oder Notifikation ausgegeben worden sind; ebenso bleibt die Bürgschaft
 des bürgenden Verbandes bestehen.
-
-8
-
-A.T.A.-Abkommen
-
-0.631.244.57
-
 Art. 23
 1. Jeder Staat, der sich entschliesst, Carnets A.T.A. nach Artikel 3 Absätze 2 und 3
 anzuerkennen, notifiziert im Zeitpunkt, in dem er dieses Abkommen unterzeichnet,
 ratifiziert oder ihm beitritt, oder danach dem Generalsekretär des Rates die Fälle, für
 die er sich zur Anerkennung von Carnets A.T.A. verpflichtet, und teilt gleichzeitig
 das Datum mit, von dem an diese Anerkennung wirksam wird.
+8
+
+A.T.A.-Abkommen
+
+0.631.244.57
+
 2. Gleichartige Notifikationen können an den Generalsekretär des Rates gerichtet
 werden, um
 (a) den Geltungsbereich früherer Notifikationen auszudehnen,
@@ -345,16 +358,17 @@ erhoben worden, so gilt sie zu folgendem Zeitpunkt als angenommen:
 (a) wenn keine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe (b) gemacht hat, mit Ablauf der in Absatz 3 genannten Frist von sechs Monaten;
 (b) wenn mindestens eine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe (b) gemacht hat, zu dem früheren der folgenden zwei Zeitpunkte:
 (i) an dem Tag, an dem alle Vertragsparteien, die eine derartige Mitteilung
-gemacht haben, dem Generalsekretär des Rates ihre Annahme der empfohlenen Änderung notifiziert haben, jedoch frühestens am Tag des Ab9
-
-0.631.244.57
-
-Zollordnung im allgemeinen
-
-laufs der in Absatz 3 genannten Frist von sechs Monaten, auch wenn alle Annahmeerklärungen schon vor diesem Tag eingegangen sind;
+gemacht haben, dem Generalsekretär des Rates ihre Annahme der empfohlenen Änderung notifiziert haben, jedoch frühestens am Tag des Ablaufs der in Absatz 3 genannten Frist von sechs Monaten, auch wenn alle Annahmeerklärungen schon vor diesem Tag eingegangen sind;
 (ii) an dem Tag des Ablaufs der in Absatz 4 genannten Frist von neun Monaten.
 7. Jede Änderung tritt sechs Monate nach dem Zeitpunkt in Kraft, zu dem sie als
 angenommen gilt.
+
+9
+
+0.631.244.57
+
+Zollordnung im Allgemeinen
+
 8. Der Generalsekretär des Rates notifiziert sobald wie möglich allen Vertragsparteien die nach Absatz 3 Buchstabe (a) gegen die empfohlene Änderung erhobenen
 Einsprüche sowie jede nach Absatz 3 Buchstabe (b) eingegangene Mitteilung. Er
 teilt anschliessend allen Vertragsparteien mit, ob die Vertragspartei oder die Vertragsparteien, die eine solche Mitteilung gemacht haben, Einspruch gegen die empfohlene Änderung erheben oder sie annehmen.
@@ -382,6 +396,10 @@ wirksam.
 2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
 Vorbehalt jederzeit durch Notifikation an den Generalsekretär des Rates zurückziehen.
 3. Andere Vorbehalte zu diesem Abkommen sind nicht zulässig.
+Art. 27
+Der Generalsekretär des Rates notifiziert allen Vertragsparteien, den anderen Staaten, die das Abkommen unterzeichnet haben oder ihm beitreten, dem Generalsekretär der Vereinten Nationen, den Vertragsparteien des GATT und der UNESCO
+(a) die Unterzeichnungen, Ratifikationen und Beitritte nach Artikel 20;
+(b) den Zeitpunkt, in dem dieses Abkommen nach Artikel 21 in Kraft tritt;
 
 10
 
@@ -389,10 +407,6 @@ A.T.A.-Abkommen
 
 0.631.244.57
 
-Art. 27
-Der Generalsekretär des Rates notifiziert allen Vertragsparteien, den anderen Staaten, die das Abkommen unterzeichnet haben oder ihm beitreten, dem Generalsekretär der Vereinten Nationen, den Vertragsparteien des GATT und der UNESCO
-(a) die Unterzeichnungen, Ratifikationen und Beitritte nach Artikel 20;
-(b) den Zeitpunkt, in dem dieses Abkommen nach Artikel 21 in Kraft tritt;
 (c) die Kündigungen nach Artikel 22;
 (d) die Notifikationen nach Artikel 23;
 (e) jede nach Artikel 24 als angenommen geltende Änderung und den Tag ihres
@@ -415,25 +429,25 @@ französischer und englischer Sprache, wobei beide Texte in gleicher Weise authe
 
 0.631.244.57
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
-Anlage6
+Anlage
 
-Vordruck des Carnet A.T.A.
+Vordruck des Carnet A.T.A.8
 
-6
+8
 
 12
 
-Das Carnet A.T.A. wird in der AS nicht publiziert (AS 1989 1812, 2003 2428).
-Der Vordruck des Carnet A.T.A. kann bei der Oberzolldirektion,
-Sektion Zollbefreiung und Transite, 3003 Bern, eingesehen werden.
+Das Carnet A.T.A. wird in der AS nicht publiziert (AS 1989 1812, 2003 2428). Der
+Vordruck des Carnet A.T.A. kann bei der Oberzolldirektion, Sektion Zollbefreiung und
+Transite, 3003 Bern eingesehen werden.
 
 0.631.244.57
 
 A.T.A.-Abkommen
 
-Geltungsbereich am 3. Oktober 20177
+Geltungsbereich am 3. Oktober 20179
 Vertragsstaaten
 
 Ratifikation
@@ -478,6 +492,8 @@ Liechtenstein
 Luxemburg
 Malaysia
 Malta
+Marokko
+Mauritius
 
 11. Januar
 1968 B
@@ -541,6 +557,9 @@ Malta
 13. Juni
 1988 B
 22. November 1983 B
+19. November 1996 B
+22. April
+1982 B
 
 11. April
 1968
@@ -597,8 +616,12 @@ Malta
 13. September 1988
 22. Februar
 1984
+17. Februar
+1997
+21. Juli
+1982
 
-7
+9
 
 AS 1963 479, 1974 1629, 1981 1224, 1984 267, 1990 1495, 2005 2183, 2007 1905 und
 2017 5729. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
@@ -607,7 +630,7 @@ AS 1963 479, 1974 1629, 1981 1224, 1984 267, 1990 1495, 2005 2183, 2007 1905 und
 
 0.631.244.57
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Vertragsstaaten
 
@@ -619,8 +642,6 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Marokko
-Mauritius
 Mazedonien
 Mexiko
 Neuseeland*
@@ -655,10 +676,12 @@ Tunesien
 Türkei*
 Ungarn
 Vereinigte Staaten*
+Vereinigtes Königreich*
+Gibraltar*
+Guernsey
+Insel Man
+Jersey
 
-19. November 1996 B
-22. April
-1982 B
 3. April
 1996 B
 13. November 2000 B
@@ -670,8 +693,6 @@ Vereinigte Staaten*
 17. Januar
 1964 B
 
-17. Februar
-21. Juli
 2. Juli
 14. Februar
 28. Februar
@@ -725,6 +746,15 @@ Vereinigte Staaten*
 1974 B
 22. November 1965 B
 3. Dezember 1968 B
+19. Juli
+1963
+2. Dezember 1968 B
+19. Juli
+1963 B
+19. Juli
+1963 B
+19. Juli
+1963 B
 
 18. April
 1964
@@ -778,11 +808,19 @@ Vereinigte Staaten*
 1966
 3. März
 1969
+20. Oktober
+1963
+2. März
+1969
+20. Oktober
+1963
+20. Oktober
+1963
+20. Oktober
+1963
 
 14
 
-1997
-1982
 1996
 2001
 1978
@@ -802,52 +840,30 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Inkrafttreten
-
-Vereinigtes Königreich*
-Gibraltar*
-Guernsey
-Insel Man
-Jersey
 Zypern
 
-19. Juli
-1963
-2. Dezember 1968 B
-19. Juli
-1963 B
-19. Juli
-1963 B
-19. Juli
-1963 B
 25. Oktober
+
+Inkrafttreten
+
 1976 B
 
-20. Oktober
-2. März
-20. Oktober
-20. Oktober
-20. Oktober
 25. Januar
 
-1963
-1969
-1963
-1963
-1963
 1977
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
 Weltzollorganisation www.wcoomd.org// eingesehen werden oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Vom 14. März 1974 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
 seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 
+Vorbehalte und Erklärungen
 Schweiz
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses
 durch einen Zollanschlussvertrag mit der Schweiz verbunden ist.
@@ -858,4 +874,4 @@ durch einen Zollanschlussvertrag mit der Schweiz verbunden ist.
 
 16
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen

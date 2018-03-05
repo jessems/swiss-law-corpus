@@ -4,8 +4,8 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour l'admission temporaire de marchandises (Convention A.T.A.) (avec annexe)"
 lang: "fr"
-version: "2017-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20171003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20171003-fr-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20180306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20180306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvée par l’Assemblée fédérale le 7 mars 19631
 Instrument de ratification déposé par la Suisse le 30 avril 1963
 Entrée en vigueur pour la Suisse le 30 juillet 1963
 
-(Etat le 3
+(Etat le 6
 
-octobre 2017)
+mars 2018)
 
 Préambule
 Les Etats signataires de la présente Convention,
@@ -45,9 +45,7 @@ Art. 1
 Pour l’application de la présente Convention on entend:
 (a) par «droits à l’importation»: les droits de douane et tous autres droits et taxes
 perçus à l’importation ou à l’occasion de l’importation, ainsi que tous les
-droits d’accise et taxes intérieures dont sont passibles les marchandises
-importées, à l’exclusion toutefois des redevances et impositions qui sont
-limitées au coût approximatif des services rendus et qui ne constituent pas
+droits d’accise et taxes intérieures dont sont passibles les marchandises importées, à l’exclusion toutefois des redevances et impositions qui sont limitées au coût approximatif des services rendus et qui ne constituent pas une
 
 RO 1963 476; FF 1962 II 1161
 1
@@ -61,7 +59,8 @@ RS 0.632.21
 
 Régime général douanier
 
-une protection indirecte des produits nationaux ou des taxes de caractère fiscal à l’importation;
+protection indirecte des produits nationaux ou des taxes de caractère fiscal à
+l’importation;
 (b) par «admission temporaire»: l’importation temporaire en franchise de droits
 à l’importation, aux conditions fixées par les Conventions visées à l’Art. 3
 ci-dessous ou par les lois et règlements du pays d’importation;
@@ -78,9 +77,7 @@ d’un Conseil de Coopération Douanière, conclue à Bruxelles, le 15 décembre
 à moins que le contexte n’en dispose autrement.
 Art. 2
 L’agrément d’une association émettrice par les autorités douanières, prévu au
-par. (e) de l’Article premier de la présente Convention peut être subordonné,
-notamment, à la condition que le prix du carnet A.T.A. corresponde au coût des
-services rendus.
+par. (e) de l’Article premier de la présente Convention peut être subordonné, notamment, à la condition que le prix du carnet A.T.A. corresponde au coût des services rendus.
 
 Chapitre II Champ d’application
 Art. 3
@@ -122,20 +119,19 @@ valable ainsi que les associations garantes correspondantes.
 2. Aucune marchandise ne peut, après la délivrance du carnet A.T.A., être ajoutée à
 la liste des marchandises énumérées au verso de la couverture du carnet et, le cas
 échéant, aux feuilles supplémentaires y annexées (liste générale).
+3. Toutes les formalités nécessaires à la mise en oeuvre des dispositions de la présente Convention peuvent être accomplies par voie électronique, au moyen de techniques de traitement de données approuvées par les Parties Contractants.6
 Art. 5
 Le délai fixé pour la réexportation des marchandises importées sous le couvert d’un
 carnet A.T.A. ne peut en aucun cas excéder le délai de validité de ce carnet.
 
-Chapitre IV Garantie
-Art. 6
-1. Chaque association garante garantit aux autorités douanières du pays dans lequel
-elle a son siège, le paiement du montant des droits à l’importation et des autres
-sommes exigibles en cas de non-observation des conditions fixées pour l’admission
 4
 5
+6
 
 RS 0.631.244.54
 RS 0.631.244.56
+Introduit par la mod. approuvée par le CF le 25 janv. 2018, en vigueur pour la Suisse
+depuis le 13 août 2017 (RO 2018 893). Erratum du 6 mars 2018 (RO 2018 991).
 
 3
 
@@ -143,6 +139,11 @@ RS 0.631.244.56
 
 Régime général douanier
 
+Chapitre IV Garantie
+Art. 6
+1. Chaque association garante garantit aux autorités douanières du pays dans lequel
+elle a son siège, le paiement du montant des droits à l’importation et des autres
+sommes exigibles en cas de non-observation des conditions fixées pour l’admission
 temporaire ou le transit de marchandises introduites dans ce pays sous couvert de
 carnets A.T.A. délivrés par une association émettrice correspondante. Elle est tenue,
 conjointement et solidairement avec les personnes redevables des sommes visées
@@ -176,23 +177,21 @@ versement provisoire des droits à l’importation, les paiements qui seraient f
 les conditions prévues au paragraphe précédent sont considérés comme définitifs,
 mais leur montant est remboursé lorsque les preuves prévues au par. 1 du présent
 Article sont fournies dans un délai de trois mois à partir de la date du paiement.
-Art. 8
-1. La preuve de la réexportation de marchandises importées sous le couvert d’un
-carnet A.T.A. est fourni par le certificat de réexportation apposé sur ce carnet par les
-autorités douanières du pays où les marchandises ont été importées temporairement.
-
 4
 
 Conv. A.T.A.
 
 0.631.244.57
 
+Art. 8
+1. La preuve de la réexportation de marchandises importées sous le couvert d’un
+carnet A.T.A. est fourni par le certificat de réexportation apposé sur ce carnet par les
+autorités douanières du pays où les marchandises ont été importées temporairement.
 2. S’il n’a pas été certifié que les marchandises ont été réexportées, conformément
 au par. 1 du présent Article, les autorités douanières du pays d’importation peuvent
 accepter comme preuve de la réexportation des marchandises, même après péremption du carnet:
 (a) les mentions portées par les autorités douanières d’une autre Partie Contractante sur le carnet A.T.A. lors de l’importation ou de la réimportation ou
-un certificat desdites autorités basé sur les mentions portées sur un volet
-détaché du carnet lors de l’importation ou de la réimportation sur leur territoire, à la condition que ces mentions se rapportent à une importation ou à
+un certificat desdites autorités basé sur les mentions portées sur un volet détaché du carnet lors de l’importation ou de la réimportation sur leur territoire, à la condition que ces mentions se rapportent à une importation ou à
 une réimportation dont on peut établir qu’elle a bien eu lieu après la réexportation qu’elle est appelée à prouver;
 (b) toute autre preuve établissant que les marchandises se trouvent hors de ce
 pays.
@@ -216,7 +215,6 @@ autorités douanières de cette Partie Contractante acceptent, à la demande de
 l’association émettrice, et sous réserve des conditions que ces autorités imposeraient,
 un titre de remplacement dont la validité expire à la même date que celle du carnet
 remplacé.
-
 5
 
 0.631.244.57
@@ -267,13 +265,13 @@ Art. 18
 1. Les Parties Contractantes se réunissent lorsqu’il est nécessaire pour examiner les
 conditions dans lesquelles la présente Convention est appliquée afin, notamment, de
 rechercher les mesures propres à en assurer l’interprétation et l’application uniformes.
-2. Ces réunions sont convoquées par le Secrétaires Général du Conseil, sur la
-demande d’une partie Contractante. Sauf décision contraire des Parties Contractantes, les réunions se tiennent au siège du Conseil.
+2. Ces réunions sont convoquées par le Secrétaires Général du Conseil, sur la demande d’une partie Contractante. Sauf décision contraire des Parties Contractantes,
+les réunions se tiennent au siège du Conseil.
 3. Les Parties Contractantes établissent le règlement intérieur de leurs réunions. Les
 décisions des Parties Contractantes sont prises à la majorité des deux tiers de celles
 qui sont présentes et qui prennent part au vote.
-4. Les Parties Contractantes ne peuvent valablement se prononcer sur une question
-que si plus de la moitié d’entre elles sont présentes.
+4. Le quorum de la réunion est constitué par les représentants d’un tiers des Parties
+Contractantes.7
 Art. 19
 1. Tout différend entre Parties Contractantes en ce qui concerne l’interprétation ou
 l’application de la présente Convention est, autant que possible, réglé par voie de
@@ -293,15 +291,20 @@ ratification, ou
 2. La présente Convention est ouverte jusqu’au 31 juillet 1962, au siège du Conseil,
 à Bruxelles, à la signature des Etats visés au par. 1 du présent Article. Après cette
 date, elle sera ouverte à leur adhésion.
-3. Dans le cas prévu au par. 1 (b) du présent Article, la Convention est soumise à la
-ratification des Etats signataires conformément à leurs procédures constitutionnelles
-respectives.
+7
+
+Nouvelle teneur selon la mod. approuvée par le CF le 25 janv. 2018, en vigueur pour la
+Suisse depuis le 13 août 2017 (RO 2018 893). Erratum du 6 mars 2018 (RO 2018 991).
+
 7
 
 0.631.244.57
 
 Régime général douanier
 
+3. Dans le cas prévu au par. 1 (b) du présent Article, la Convention est soumise à la
+ratification des Etats signataires conformément à leurs procédures constitutionnelles
+respectives.
 4. Tout Etat non membre des organisations visées au par. 1 du présent Article,
 auquel une invitation est adressée à cet effet par le Secrétaire Général du Conseil,
 sur la demande des Parties Contractantes, peut devenir Partie Contractante à la
@@ -333,14 +336,13 @@ une date ultérieure, tout Etat qui décide d’accepter les carnets A.T.A. dans
 Secrétaire Général du Conseil en précisant les cas dans lesquels il s’engage à accepter les carnets A.T.A. et en indiquant la date à laquelle cette acceptation prend effet.
 2. D’autres notifications similaires peuvent être adressées au Secrétaire Général du
 Conseil:
-(a) pour étendre le champ d’application de précédentes notifications;
-
 8
 
 Conv. A.T.A.
 
 0.631.244.57
 
+(a) pour étendre le champ d’application de précédentes notifications;
 (b) pour annuler de précédentes notifications ou en restreindre le champ
 d’application, compte tenu des dispositions du par. 4 de l’Art. 22 de la présente Convention.
 Art. 24
@@ -363,16 +365,13 @@ prévues aux par. 3 et 4 du présent Article, cet amendement est considéré com
 n’ayant pas été accepté et reste sans effet.
 6. Si aucune objection à l’amendement recommandé n’a été formulée dans les conditions prévues aux par. 3 et 4 du présent Article, l’amendement est réputé accepté à
 la date suivante:
-(a) lorsque aucune Partie Contractante n’a adressé de communication en application du par. 3 (b) du présent Article, à l’expiration du délai de six mois
-visé à ce par. 3;
+(a) lorsque aucune Partie Contractante n’a adressé de communication en application du par. 3 (b) du présent Article, à l’expiration du délai de six mois visé à ce par. 3;
 (b) lorsqu’une ou plusieurs Parties Contractantes ont adressé une communication en application du par. 3 (b) du présent Article, à la plus rapprochée des
 deux dates suivantes:
 (i) date à laquelle toutes les Parties Contractantes ayant adressé une telle
 communication ont notifié au Secrétaire Général du Conseil qu’elles
 acceptent l’amendement recommandé, cette date étant toutefois reportée à l’expiration du délai de six mois visé au par. 3 du présent Article
-si toutes les acceptations ont été notifiées antérieurement à cette
-expiration;
-(ii) date d’expiration du délai de neuf mois visé au par. 4 du présent Article.
+si toutes les acceptations ont été notifiées antérieurement à cette expiration;
 
 9
 
@@ -380,8 +379,8 @@ expiration;
 
 Régime général douanier
 
-7. Tout amendement réputé accepté entre en vigueur six mois après la date à
-laquelle il est réputé accepté.
+(ii) date d’expiration du délai de neuf mois visé au par. 4 du présent Article.
+7. Tout amendement réputé accepté entre en vigueur six mois après la date à laquelle il est réputé accepté.
 8. Le Secrétaire Général du Conseil notifie le plus tôt possible à toutes les Parties
 Contractantes toute objection formulée conformément au par. 3 (a) du présent
 Article ainsi que toute communication adressée conformément au par. 3 (b). Il fait
@@ -414,7 +413,6 @@ Art. 27
 Le Secrétaire Général du Conseil notifie à toutes les Parties Contractantes ainsi
 qu’aux autres Etats signataires ou adhérents, au Secrétaire Général des Nations
 Unies, aux Parties Contractantes du GATT et à l’UNESCO:
-
 10
 
 Conv. A.T.A.
@@ -433,7 +431,7 @@ de leur entrée en vigueur;
 date à laquelle les réserves prennent effet ou celle à compter de laquelle elles
 sont levées.
 Art. 28
-Conformément à l’Art. 102 de la Charte des Nations Unies6, la présente Convention
+Conformément à l’Art. 102 de la Charte des Nations Unies8, la présente Convention
 sera enregistrée au Secrétariat des Nations Unies à la requête du Secrétaire Général
 du Conseil.
 En foi de quoi, les plénipotentiaires soussignés ont signé la présente Convention.
@@ -443,7 +441,7 @@ auprès du Secrétaire Général du Conseil qui en transmettra des copies certif
 conformes à tous les Etats visés au par. 1 de l’Art. 20 de la présente Convention.
 (Suivent les signatures)
 
-6
+8
 
 RS 0.120
 
@@ -455,9 +453,9 @@ Régime général douanier
 
 Annexe
 
-Modèle de carnet A.T.A7
+Modèle de carnet A.T.A9
 
-7
+9
 
 12
 
@@ -469,7 +467,7 @@ des douanes, section Franchises douanières et transits, 3003 Berne.
 
 Conv. A.T.A.
 
-Champ d’application le 3 octobre 20178
+Champ d’application le 3 octobre 201710
 Etats parties
 
 Ratification
@@ -590,7 +588,7 @@ Lesotho
 1er novembre
 8 août
 
-8
+10
 
 1975 A
 1973 A
@@ -674,6 +672,8 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 0.631.244.57
 
 Régime général douanier
+
+Entrée en vigueur
 
 Etats parties
 
@@ -771,8 +771,6 @@ Turquie*
 23 août
 
 14
-
-Entrée en vigueur
 
 1966 A
 1996 A
