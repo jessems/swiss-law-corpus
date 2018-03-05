@@ -4,31 +4,31 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20150415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20150415-it-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20180306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20180306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.520.33
 
-Traduzione1
+Traduzione
 
 Secondo Protocollo
 relativo alla Convenzione dell’Aia del 1954 per
 la protezione dei beni culturali in caso di conflitto armato
 Concluso all’Aia il 26 marzo 1999
-Approvato dall’Assemblea federale il 19 marzo 20042
+Approvato dall’Assemblea federale il 19 marzo 20041
 Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004
 Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-(Stato 15 aprile 2015)
+(Stato 6 marzo 2018)
 
 Le Parti,
 coscienti della necessità di migliorare la protezione dei beni culturali in caso di
 conflitto armato e di allestire un sistema rafforzato di protezione a favore di beni
 culturali specialmente designati;
 riaffermando l’importanza delle disposizioni della Convenzione per la protezione dei
-beni culturali in caso di conflitto armato adottata all’Aia il 14 maggio 1954 3 e
+beni culturali in caso di conflitto armato adottata all’Aia il 14 maggio 1954 2 e
 sottolineando la necessità di completarle con misure che ne rafforzino l’attuazione;
 desiderose di offrire alle Alte Parti contraenti della Convenzione un mezzo per
 partecipare più strettamente alla protezione dei beni culturali in caso di conflitto
@@ -63,13 +63,11 @@ d)
 «Alta Parte contraente», uno Stato parte alla Convenzione;
 
 RU 2005 149; FF 2003 5299
-Dal testo originale francese.
 RU 2005 147
 RS 0.520.3
 
 1
 2
-3
 
 1
 
@@ -140,8 +138,7 @@ L’applicazione delle disposizioni del capitolo 3 del presente Protocollo non p
 
 a)
 
-l’applicazione delle disposizioni del capitolo I della Convenzione e del
-capitolo 2 del presente Protocollo;
+l’applicazione delle disposizioni del capitolo I della Convenzione e del capitolo 2 del presente Protocollo;
 
 b)
 
@@ -384,8 +381,7 @@ se essa è sospesa o annullata conformemente all’articolo 14; o
 
 b)
 
-se e fintanto che il bene, per la sua utilizzazione, è diventato un obiettivo
-militare.
+se e fintanto che il bene, per la sua utilizzazione, è diventato un obiettivo militare.
 
 (2) Nelle circostanze previste nel paragrafo 1 comma b), tale bene può essere oggetto
 di un attacco solo se:
@@ -568,7 +564,8 @@ Motivi di rifiuto
 
 (1) Per i bisogni di estradizione e di assistenza giudiziaria, le infrazioni di cui
 rispettivamente all’articolo 15 paragrafo 1 commi a)–c) e all’articolo 15 non devono
-essere considerate né come infrazioni politiche né come infrazioni connesse a infrazioni politiche né come infrazioni ispirate da motivi politici. Di conseguenza, una
+essere considerate né come infrazioni politiche né come infrazioni connesse a
+infrazioni politiche né come infrazioni ispirate da motivi politici. Di conseguenza, una
 domanda di estradizione o di assistenza giudiziaria fondata su tali infrazioni non può
 essere rifiutata per il solo motivo che concerne un’infrazione politica, un’infrazione
 connessa a un’infrazione politica o un’infrazione ispirata da motivi politici.
@@ -605,8 +602,8 @@ beni culturali da un territorio occupato, in violazione della Convenzione o del
 presente Protocollo.
 
 Capitolo 5:
-Protezione dei beni culturali in caso di conflitto armato che non
-presenta un carattere internazionale
+Protezione dei beni culturali in caso di conflitto armato che non presenta
+un carattere internazionale
 Art. 22
 
 Conflitti armati senza carattere internazionale
@@ -801,8 +798,7 @@ b)
 
 da contributi, donazioni o legati provenienti da:
 i) altri Stati;
-ii) dall’UNESCO o da altre organizzazioni del sistema delle Nazioni
-Unite;
+ii) dall’UNESCO o da altre organizzazioni del sistema delle Nazioni Unite;
 iii) da altre organizzazioni intergovernative o non governative;
 iv) da organismi pubblici o privati o da privati;
 
@@ -841,7 +837,8 @@ responsabilità inerenti all’applicazione del presente Protocollo, devono cono
 perfettamente il testo. A tale scopo, le Parti:
 a)
 
-integrano nei loro regolamenti militari orientamenti e istruzioni sulla protezione dei beni culturali;
+integrano nei loro regolamenti militari orientamenti e istruzioni sulla
+protezione dei beni culturali;
 
 b)
 
@@ -851,8 +848,9 @@ educazione in tempo di pace;
 
 c)
 
-si comunicano reciprocamente, per il tramite del Direttore generale, informazioni sulle leggi, le disposizioni amministrative e le misure adottate per
-rendere effettivi i commi a) e b);
+si comunicano reciprocamente, per il tramite del Direttore generale,
+informazioni sulle leggi, le disposizioni amministrative e le misure adottate
+per rendere effettivi i commi a) e b);
 
 d)
 
@@ -866,7 +864,7 @@ Cooperazione internazionale
 In caso di grave violazione del presente Protocollo, le Parti s’impegnano ad agire, sia
 congiuntamente, per il tramite del Comitato, sia separatamente, in cooperazione con
 l’UNESCO e l’Organizzazione delle Nazioni Unite e conformemente allo Statuto
-delle Nazioni Unite4.
+delle Nazioni Unite3.
 Art. 32
 
 Assistenza internazionale
@@ -887,7 +885,7 @@ Assistenza dell’UNESCO
 (1) Una Parte può invocare l’assistenza tecnica dell’UNESCO in vista di organizzare
 la protezione dei propri beni culturali, segnatamente per quanto concerne le misure
 preparatorie da adottare per assicurare la tutela dei beni culturali, le misure di prevenzione e organizzative concernenti le situazioni urgenti e l’allestimento di inventari
-4
+3
 
 14
 
@@ -1039,8 +1037,7 @@ Registrazione presso l’Organizzazione delle Nazioni Unite
 Il presente Protocollo è registrato presso il Segretariato dell’Organizzazione delle
 Nazioni Unite, conformemente all’articolo 102 dello Statuto delle Nazioni Unite, su
 richiesta del Direttore generale.
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presente
-Protocollo.
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto all’Aia, il 26 marzo 1999, in un solo esemplare che sarà depositato nell’archivio
 dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura, e
 copie del quale, certificate conformi, saranno rimesse a tutte le Alte Parti contraenti.
@@ -1052,7 +1049,7 @@ copie del quale, certificate conformi, saranno rimesse a tutte le Alte Parti con
 
 Protezione dei beni culturali
 
-Campo d’applicazione il 15 aprile 20155
+Campo d’applicazione il 6 marzo 20184
 Stati partecipanti
 
 Ratifica
@@ -1088,16 +1085,13 @@ Egitto
 El Salvador
 Estonia
 Finlandia
+Francia*
 Gabon
 Georgia
 Germania
 Giappone
 Giordania
 Grecia
-Guatemala
-Guinea equatoriale
-Honduras
-Iran*
 
 6 novembre
 7 gennaio
@@ -1127,18 +1121,15 @@ Iran*
 27 marzo
 17 gennaio
 27 agosto
+20 marzo
 29 agosto
 13 settembre
 25 novembre
 10 settembre
 5 maggio
 20 aprile
-4 febbraio
-19 novembre
-26 gennaio
-24 maggio
 
-5
+4
 
 18
 
@@ -1172,16 +1163,13 @@ Entrata in vigore
 2002 A
 2005
 2004
+2017
 2003 A
 2010 A
 2009
 2007
 2009 A
 2005
-2005 A
-2003 A
-2003 A
-2005 A
 
 6 febbraio
 9 marzo
@@ -1211,16 +1199,13 @@ Entrata in vigore
 9 marzo
 17 aprile
 27 novembre
+20 giugno
 9 marzo
 13 dicembre
 25 febbraio
 10 dicembre
 5 agosto
 20 luglio
-4 maggio
-9 marzo
-9 marzo
-24 agosto
 
 2008
 2004
@@ -1250,18 +1235,15 @@ Entrata in vigore
 2004
 2005
 2004
+2017
 2004
 2010
 2010
 2007
 2009
 2005
-2005
-2004
-2004
-2005
 
-RU 2005 149 4787, 2007 431, 2008 4125, 2010 845, 2013 279 e 2015 1227.
+RU 2005 149 4787, 2007 431, 2008 4125, 2010 845, 2013 279, 2015 1227 e 2018 1161.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -1270,6 +1252,8 @@ Una versione aggiornata del campo d’applicazione è pubblicata sul sito Intern
 Protezione dei beni culturali in caso di conflitto armato.
 Secondo Prot. dell’Aia
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1277,26 +1261,35 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guatemala
+Guinea equatoriale
+Honduras
+Iran*
 Italia
 Libia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
-Malia
+Mali a
 Marocco
 Messico
 Montenegro
 Nicaragua
 Niger
 Nigeria
-Nuova Zelandab
+Norvegia
+Nuova Zelanda b
 Oman
 Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Panama
 Paraguay
 Perù
 Polonia
 Qatar
+Regno Unito*
 Romania
 Serbia
 Slovacchia
@@ -1304,13 +1297,18 @@ Slovenia
 Spagna
 Stati Uniti*
 Sudafrica
+Svezia
 Svizzera
 Tagikistan
-Ungheria
-Uruguay
+Togo
 
+4 febbraio
+19 novembre
+26 gennaio
+24 maggio
 10 luglio
 20 luglio
+31 gennaio
 13 marzo
 30 giugno
 19 aprile
@@ -1321,35 +1319,18 @@ Uruguay
 1° giugno
 16 giugno
 21 ottobre
+5 settembre
 23 ottobre
 16 maggio
 30 gennaio
-8 marzo
-9 novembre
-24 maggio
-3 gennaio
-4 settembre
-7 agosto
-2 settembre
-11 febbraio
-13 aprile
-6 luglio
-13 marzo
-11 febbraio
-9 luglio
-21 febbraio
-26 ottobre
-3 gennaio
 
-*
-
-a
-b
-
-Entrata in vigore
-
+2005 A
+2003 A
+2003 A
+2005 A
 2009
 2001 A
+2017 A
 2002 A
 2005
 2002
@@ -1360,28 +1341,18 @@ Entrata in vigore
 2001 A
 2006 A
 2005
+2016 A
 2013 A
 2011
 2007
-2001 A
-2004 A
-2005
-2012 A
-2000
-2006
-1999 A
-2004
-2004 A
-2001
-2009
-2015 A
-2004
-2006 A
-2005
-2007 A
 
+4 maggio
+9 marzo
+9 marzo
+24 agosto
 10 ottobre
 9 marzo
+30 aprile
 9 marzo
 30 settembre
 9 marzo
@@ -1392,14 +1363,78 @@ Entrata in vigore
 9 marzo
 16 settembre
 21 gennaio
+5 dicembre
 23 gennaio
 16 agosto
 30 aprile
+
+2005
+2004
+2004
+2005
+2009
+2004
+2017
+2004
+2005
+2004
+2012
+2014
+2004
+2006
+2004
+2006
+2006
+2016
+2014
+2011
+2007
+
+10 gennaio
+8 marzo
+9 novembre
+24 maggio
+3 gennaio
+4 settembre
+12 settembre
+7 agosto
+2 settembre
+11 febbraio
+13 aprile
+6 luglio
+13 marzo
+11 febbraio
+10 novembre
+9 luglio
+21 febbraio
+24 gennaio
+
+2011
+2001 A
+2004 A
+2005
+2012 A
+2000
+2017 A
+2006
+1999 A
+2004
+2004 A
+2001
+2009
+2015 A
+2017
+2004
+2006 A
+2017 A
+
+10 gennaio
 9 marzo
 9 febbraio
 24 agosto
 3 aprile
 9 marzo
+12 dicembre
 7 novembre
 9 marzo
 11 maggio
@@ -1407,31 +1442,18 @@ Entrata in vigore
 9 marzo
 13 marzo
 11 maggio
+10 febbraio
 9 ottobre
 21 maggio
-26 gennaio
-3 aprile
+24 aprile
 
-2009
-2004
-2004
-2005
-2004
-2012
-2014
-2004
-2006
-2004
-2006
-2006
-2014
 2011
-2007
 2004
 2005
 2005
 2012
 2004
+2017
 2006
 2004
 2004
@@ -1439,23 +1461,52 @@ Entrata in vigore
 2004
 2009
 2015
+2018
 2004
 2006
-2006
-2007
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
-la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna.
-Adesione con applicazione che da effetto immediato nel senso dell’art. 44 del Prot.
-Il Prot. non si applica a Tokelau.
+2017
 
 19
 
 0.520.33
 
-20
-
 Protezione dei beni culturali
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Turkmenistan
+Ungheria
+Uruguay
+
+22 gennaio
+26 ottobre
+3 gennaio
+
+Entrata in vigore
+
+2018 A
+2005
+2007 A
+
+22 aprile
+26 gennaio
+3 aprile
+
+2018
+2006
+2007
+
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
+la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+a Adesione con applicazione che da effetto immediato nel senso dell’art. 44 del Prot.
+b Il Prot. non si applica a Tokelau.
+
+20

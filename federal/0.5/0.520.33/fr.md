@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20150415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20150415-fr-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20180306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20180306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 9 juillet 2004
 Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(Etat le 15
+(Etat le 6
 
-avril 2015)
+mars 2018)
 
 Les Parties,
 conscientes de la nécessité d’améliorer la protection des biens culturels en cas de
@@ -136,20 +136,22 @@ du présent Protocole
 
 L’application des dispositions du chap. 3 du présent Protocole ne porte pas atteinte
 à:
-a)
 
 2
+
+a)
 
 l’application des dispositions du chap. I de la Convention et du chap. 2 du
 présent Protocole;
 
-Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
-
 b)
+
+l’application du chap. II de la Convention aussi bien entre les Parties au présent Protocole qu’entre une Partie et un Etat qui accepte et applique le présent Protocole conformément à l’art. 3 par. 2, étant entendu que si un bien
+
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 0.520.33
 
-l’application du chap. II de la Convention aussi bien entre les Parties au présent Protocole qu’entre une Partie et un Etat qui accepte et applique le présent Protocole conformément à l’art. 3 par. 2, étant entendu que si un bien
 culturel est placé à la fois sous la protection spéciale et sous la protection
 renforcée, seules s’appliqueront les dispositions relatives à la protection renforcée.
 
@@ -205,6 +207,7 @@ d)
 en cas d’attaque fondée sur une décision prise conformément à l’al. a), un
 avertissement doit être donné en temps utile et par des moyens efficaces,
 lorsque les circonstances le permettent.
+
 3
 
 0.520.33
@@ -601,8 +604,8 @@ biens culturels depuis un territoire occupé, en violation de la Convention ou
 du présent Protocole.
 
 Chapitre 5
-Protection des biens culturels en cas de conflit armé ne présentant
-pas un caractère international
+Protection des biens culturels en cas de conflit armé ne présentant pas
+un caractère international
 Art. 22
 
 Conflits armés de caractère non international
@@ -676,6 +679,8 @@ Parties.
 (2) Le Comité se réunit une fois par an en session ordinaire et chaque fois qu’il le
 juge nécessaire en session extraordinaire.
 (3) En déterminant la composition du Comité, les Parties veillent à assurer une représentation équitable des différentes régions et cultures du monde.
+(4) Les Parties membres du Comité choisissent pour les représenter des personnes
+qualifiées dans les domaines du patrimoine culturel, de la défense ou du droit inter-
 
 11
 
@@ -683,8 +688,7 @@ juge nécessaire en session extraordinaire.
 
 Protection des biens culturels
 
-(4) Les Parties membres du Comité choisissent pour les représenter des personnes
-qualifiées dans les domaines du patrimoine culturel, de la défense ou du droit international, et s’efforcent, en concertation, de veiller à ce que le Comité dans son ensemble réunisse les compétences adéquates dans tous ces domaines.
+national, et s’efforcent, en concertation, de veiller à ce que le Comité dans son ensemble réunisse les compétences adéquates dans tous ces domaines.
 Art. 25
 
 Mandat
@@ -742,17 +746,16 @@ exercer toute autre attribution qui pourrait lui être conférée par la Réunio
 des Parties.
 
 (2) Le Comité exercera ses fonctions en coopération avec le Directeur général.
-
+(3) Le Comité coopère avec les organisations gouvernementales et non gouvernementales internationales et nationales dont les objectifs sont similaires à ceux de la
+Convention, de son premier Protocole et du présent Protocole. Pour l’aider dans
+l’exercice de ses fonctions, le Comité peut inviter à participer à ses réunions, à titre
+consultatif, des organisations professionnelles éminentes telles que celles qui ont des
 12
 
 Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
 
 0.520.33
 
-(3) Le Comité coopère avec les organisations gouvernementales et non gouvernementales internationales et nationales dont les objectifs sont similaires à ceux de la
-Convention, de son premier Protocole et du présent Protocole. Pour l’aider dans
-l’exercice de ses fonctions, le Comité peut inviter à participer à ses réunions, à titre
-consultatif, des organisations professionnelles éminentes telles que celles qui ont des
 relations formelles avec l’UNESCO, notamment le Comité international du Bouclier
 bleu (CIBB) et ses organes constitutifs. Des représentants du Centre international
 d’études pour la conservation et la restauration des biens culturels (Centre de Rome)
@@ -801,12 +804,6 @@ Unies,
 iii) des autres organisations intergouvernementales ou non gouvernementales,
 iv) des organismes publics ou privés ou des personnes privées;
 
-13
-
-0.520.33
-
-Protection des biens culturels
-
 c)
 
 tous intérêts dus sur les ressources du Fonds;
@@ -819,6 +816,12 @@ du Fonds;
 e)
 
 toutes autres ressources autorisées par les orientations applicables au Fonds.
+
+13
+
+0.520.33
+
+Protection des biens culturels
 
 Chapitre 7
 
@@ -871,6 +874,11 @@ Assistance internationale
 biens culturels sous protection renforcée ainsi qu’une assistance pour l’élaboration,
 la mise au point ou l’application des lois, dispositions administratives et mesures
 visées à l’art. 10.
+(2) Une partie au conflit qui n’est pas Partie au présent Protocole mais qui accepte
+et applique ses dispositions, comme prévu au par. 2 de l’art. 3, peut demander au
+Comité une assistance internationale appropriée.
+(3) Le Comité adopte des dispositions régissant la présentation des demandes
+d’assistance internationale et définit les formes que peut prendre cette assistance.
 3
 
 14
@@ -881,11 +889,6 @@ Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La H
 
 0.520.33
 
-(2) Une partie au conflit qui n’est pas Partie au présent Protocole mais qui accepte
-et applique ses dispositions, comme prévu au par. 2 de l’art. 3, peut demander au
-Comité une assistance internationale appropriée.
-(3) Le Comité adopte des dispositions régissant la présentation des demandes
-d’assistance internationale et définit les formes que peut prendre cette assistance.
 (4) Les Parties sont encouragées à fournir toutes formes d’assistance technique, par
 l’intermédiaire du Comité, aux Parties ou parties au conflit qui en font la demande.
 Art. 33
@@ -926,19 +929,20 @@ Les Parties au conflit sont tenues de donner suite aux propositions de réunion 
 leur sont faites. Les Puissances protectrices proposent à l’agrément des Parties au
 conflit une personnalité appartenant à un Etat non partie au conflit ou présentée par
 le Directeur général, qui est appelée à participer à cette réunion en qualité de président.
-
-15
-
-0.520.33
 Art. 36
-
-Protection des biens culturels
 
 Conciliation en l’absence de Puissances protectrices
 
 (1) Dans le cas d’un conflit où il n’a pas été désigné de Puissances protectrices, le
 Directeur général peut prêter ses bons offices ou intervenir dans toute autre forme de
 conciliation ou de médiation aux fins de règlement du différend.
+
+15
+
+0.520.33
+
+Protection des biens culturels
+
 (2) Sur l’invitation d’une Partie ou du Directeur général, le Président du Comité
 peut proposer aux parties au conflit une réunion de leurs représentants, et en particulier des autorités chargées de la protection des biens culturels, éventuellement sur
 le territoire d’un Etat non partie au conflit.
@@ -980,21 +984,21 @@ Ratification, acceptation ou approbation
 les Hautes Parties contractantes qui en sont signataires, conformément à leurs procédures constitutionnelles respectives.
 (2) Les instruments de ratification, d’acceptation ou d’approbation seront déposés
 auprès du Directeur général.
-
-16
-
-Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
-
 Art. 42
-
-0.520.33
 
 Adhésion
 
 (1) Le présent Protocole sera ouvert à l’adhésion des autres Hautes Parties contractantes à dater du 1er janvier 2000.
 (2) L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Directeur
 général.
+
+16
+
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
+
 Art. 43
+
+0.520.33
 
 Entrée en vigueur
 
@@ -1033,6 +1037,8 @@ Enregistrement auprès de l’Organisation des Nations Unies
 
 Conformément à l’art. 102 de la Charte des Nations Unies4, le présent Protocole sera
 enregistré au Secrétariat de l’Organisation des Nations Unies à la requête du Directeur général.
+En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Protocole.
+
 4
 
 RS 0.120
@@ -1043,7 +1049,6 @@ RS 0.120
 
 Protection des biens culturels
 
-En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Protocole.
 Fait à La Haye, le 26 mars 1999, en un seul exemplaire qui sera déposé dans les archives de l’Organisation des Nations Unies pour l’éducation, la science et la culture,
 et dont des copies certifiées conformes seront remises à toutes les Hautes Parties
 contractantes.
@@ -1055,7 +1060,7 @@ Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La H
 
 0.520.33
 
-Champ d’application le 15 avril 20155
+Champ d’application le 6 mars 20185
 Etats parties
 
 Ratification
@@ -1093,6 +1098,7 @@ Espagne
 Estonie
 Etats-Unis*
 Finlande
+France*
 Gabon
 Géorgie
 Grèce
@@ -1100,7 +1106,6 @@ Guatemala
 Guinée équatoriale
 Honduras
 Hongrie
-Iran*
 
 25 novembre
 11 février
@@ -1132,6 +1137,7 @@ Iran*
 17 janvier
 13 mars
 27 août
+20 mars
 29 août
 13 septembre
 20 avril
@@ -1139,7 +1145,6 @@ Iran*
 19 novembre
 26 janvier
 26 octobre
-24 mai
 
 5
 
@@ -1175,6 +1180,7 @@ Entrée en vigueur
 2005
 2009
 2004
+2017
 2003 A
 2010 A
 2005
@@ -1182,7 +1188,6 @@ Entrée en vigueur
 2003 A
 2003 A
 2005
-2005 A
 
 25 février
 11 mai
@@ -1214,6 +1219,7 @@ Entrée en vigueur
 17 avril
 13 mars
 27 novembre
+20 juin
 9 mars
 13 décembre
 20 juillet
@@ -1221,7 +1227,6 @@ Entrée en vigueur
 9 mars
 9 mars
 26 janvier
-24 août
 
 2010
 2015
@@ -1253,6 +1258,7 @@ Entrée en vigueur
 2005
 2009
 2004
+2017
 2004
 2010
 2005
@@ -1260,9 +1266,8 @@ Entrée en vigueur
 2004
 2004
 2006
-2005
 
-RO 2005 149 4787, 2007 431, 2008 4125, 2010 845, 2013 279, 2015 1227.
+RO 2005 149 4787, 2007 431, 2008 4125, 2010 845, 2013 279, 2015 1227, 2018 1161.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1272,6 +1277,8 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Protection des biens culturels
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -1279,42 +1286,50 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iran*
 Italie
 Japon
 Jordanie
 Libye
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
-Malia
+Mali a
 Maroc
 Mexique
 Monténégro
 Nicaragua
 Niger
 Nigéria
-Nouvelle-Zélandeb
+Norvège
+Nouvelle-Zélande b
 Oman
 Panama
 Paraguay
 Pays-Bas
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Pologne
 Qatar
 République dominicaine
 République tchèque
 Roumanie
+Royaume-Uni*
 Serbie
 Slovaquie
 Slovénie
+Suède
 Suisse
 Tadjikistan
-Uruguay
 
+24 mai
 10 juillet
 10 septembre
 5 mai
 20 juillet
+31 janvier
 13 mars
 30 juin
 19 avril
@@ -1325,30 +1340,19 @@ Uruguay
 1er juin
 16 juin
 21 octobre
+5 septembre
 23 octobre
 16 mai
 8 mars
 9 novembre
 30 janvier
-24 mai
-3 janvier
-4 septembre
-3 mars
-8 juin
-7 août
-2 septembre
-11 février
-13 avril
-9 juillet
-21 février
-3 janvier
 
-Entrée en vigueur
-
+2005 A
 2009
 2007
 2009 A
 2001 A
+2017 A
 2002 A
 2005
 2002
@@ -1359,28 +1363,19 @@ Entrée en vigueur
 2001 A
 2006 A
 2005
+2016 A
 2013 A
 2011
 2001 A
 2004 A
 2007
-2005
-2012 A
-2000
-2009
-2007 A
-2006
-1999 A
-2004
-2004 A
-2004
-2006 A
-2007 A
 
+24 août
 10 octobre
 10 décembre
 5 août
 9 mars
+30 avril
 9 mars
 30 septembre
 9 mars
@@ -1391,63 +1386,143 @@ Entrée en vigueur
 9 mars
 16 septembre
 21 janvier
+5 décembre
 23 janvier
 16 août
 9 mars
 9 février
 30 avril
+
+2005
+2009
+2007
+2009
+2004
+2017
+2004
+2005
+2004
+2012
+2014
+2004
+2006
+2004
+2006
+2006
+2016
+2014
+2011
+2004
+2005
+2007
+
+10 janvier
+24 mai
+3 janvier
+4 septembre
+3 mars
+8 juin
+7 août
+12 septembre
+2 septembre
+11 février
+13 avril
+10 novembre
+9 juillet
+21 février
+
+2011
+2005
+2012 A
+2000
+2009
+2007 A
+2006
+2017 A
+1999 A
+2004
+2004 A
+2017
+2004
+2006 A
+
+10 janvier
 24 août
 3 avril
 9 mars
 3 juin
 8 septembre
 7 novembre
+12 décembre
 9 mars
 11 mai
 13 juillet
+10 février
 9 octobre
 21 mai
+
+2011
+2005
+2012
+2004
+2009
+2007
+2006
+2017
+2004
+2004
+2004
+2018
+2004
+2006
+
+20
+
+Protection des biens cultutrels en cas de conflit armé. Deuxième Prot. de La Haye
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Togo
+Turkménistan
+Uruguay
+
+24 janvier
+22 janvier
+3 janvier
+
+0.520.33
+
+Entrée en vigueur
+
+2017 A
+2018 A
+2007 A
+
+24 avril
+22 avril
 3 avril
 
-2009
-2007
-2009
-2004
-2004
-2005
-2004
-2012
-2014
-2004
-2006
-2004
-2006
-2006
-2014
-2011
-2004
-2005
-2007
-2005
-2012
-2004
-2009
-2007
-2006
-2004
-2004
-2004
-2004
-2006
+2017
+2018
 2007
 
-* Réserves et déclarations
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
-l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
-«Ressources/Conventions») ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir «Conventions
+et recommandations») ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Adhésion avec application à effet immédiat selon art. 44 du protocole.
 b Le protocole ne s’applique pas à Tokélaou.
 
-20
+21
+
+0.520.33
+
+22
+
+Protection des biens culturels

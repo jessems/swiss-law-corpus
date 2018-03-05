@@ -4,29 +4,29 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20150415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20150415-de-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20180306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20180306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.520.33
 
-Übersetzung1
+Übersetzung
 
 Zweites Protokoll
 zum Haager Abkommen von 1954 für den Schutz
-von Kulturgut bei bewaffneten Konflikten2
+von Kulturgut bei bewaffneten Konflikten1
 Abgeschlossen in Den Haag am 26. März 1999
-Von der Bundesversammlung genehmigt am 19. März 20043
+Von der Bundesversammlung genehmigt am 19. März 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004
 In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-(Stand am 15. April 2015)
+(Stand am 6. März 2018)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit, den Schutz von Kulturgut bei bewaffneten
 Konflikten zu verbessern und ein verstärktes Schutzsystem für besonders bezeichnetes Kulturgut zu schaffen;
-in Bekräftigung der Bedeutung der Bestimmungen des am 14. Mai 19544 in Den
+in Bekräftigung der Bedeutung der Bestimmungen des am 14. Mai 19543 in Den
 Haag beschlossenen Abkommens für den Schutz von Kulturgut bei bewaffneten
 Konflikten und unter Hinweis auf die Notwendigkeit, diese Bestimmungen durch
 Massnahmen zur verstärkten Durchführung zu ergänzen;
@@ -52,16 +52,18 @@ b)
 
 «Kulturgut» Kulturgut im Sinne des Artikels 1 des Abkommens;
 
+c)
+
+«Abkommen» das am 14. Mai 1954 in Den Haag beschlossene Abkommen
+für den Schutz von Kulturgut bei bewaffneten Konflikten;
+
 AS 2005 149; BBl 2003 6091
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 Titel für Deutschland: «Zweites Protokoll zur Haager Konvention von 1954 zum Schutz
 von Kulturgut bei bewaffneten Konflikten».
-3
+2
 AS 2005 147
-4
+3
 SR 0.520.3
 
 1
@@ -69,11 +71,6 @@ SR 0.520.3
 0.520.33
 
 Schutz von Kulturgut
-
-c)
-
-«Abkommen» das am 14. Mai 1954 in Den Haag beschlossene Abkommen
-für den Schutz von Kulturgut bei bewaffneten Konflikten;
 
 d)
 
@@ -131,14 +128,7 @@ dieses Protokoll gebunden, so bleiben dessen Vertragsparteien in ihren gegenseit
 gegenüber einem an dem Konflikt beteiligten Staat gebunden, der nicht durch das
 Protokoll gebunden ist, sofern er dessen Bestimmungen annimmt und solange er sie
 anwendet.
-
-2
-
-Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
-
 Art. 4
-
-0.520.33
 
 Verhältnis von Kapitel 3 zu anderen Bestimmungen
 des Abkommens und dieses Protokolls
@@ -146,10 +136,16 @@ des Abkommens und dieses Protokolls
 Die Anwendung des Kapitels 3 dieses Protokolls berührt nicht
 a)
 
+2
+
 die Anwendung des Kapitels I des Abkommens und des Kapitels 2 dieses
 Protokolls;
 
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
+
 b)
+
+0.520.33
 
 die Anwendung des Kapitels II des Abkommens, ausser dass zwischen den
 Vertragsparteien dieses Protokolls oder zwischen einer Vertragspartei und
@@ -187,11 +183,6 @@ kann, wenn Kulturgut für Zwecke verwendet werden soll, die es möglicherweise d
 den Verpflichtungen auf Grund der zwingenden militärischen Notwendigkeit
 nach Artikel 4 Absatz 2 des Abkommens nur geltend gemacht werden, sofern und solange keine Möglichkeit besteht, zwischen dieser Verwendung
 des Kulturguts und einer anderen praktisch möglichen Methode zur Erlangung eines vergleichbaren militärischen Vorteils zu wählen;
-3
-
-0.520.33
-
-Schutz von Kulturgut
 
 c)
 
@@ -200,14 +191,18 @@ machen, nur vom Kommandanten einer militärischen Einheit zu treffen, die
 der Grösse nach einem Bataillon oder einer höheren Einheit oder, wenn die
 Umstände nichts anderes erlauben, einer kleineren Einheit entspricht;
 
+3
+
+0.520.33
 d)
+
+Art. 7
+
+Schutz von Kulturgut
 
 muss im Fall eines Angriffs auf Grund einer nach Buchstabe a getroffenen
 Entscheidung eine wirksame Warnung vorausgehen, sofern die Umstände es
 erlauben.
-
-Art. 7
-
 Vorsichtsmassnahmen beim Angriff
 
 Unbeschadet der durch das humanitäre Völkerrecht erforderlichen anderen Vorsichtsmassnahmen bei der Durchführung militärischer Operationen hat jede an
@@ -266,10 +261,6 @@ Teil besetzt hält, in Bezug auf das besetzte Gebiet Folgendes:
 
 4
 
-Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
-
-0.520.33
-
 a)
 
 jede unerlaubte Ausfuhr oder sonstige Entfernung von Kulturgut oder die
@@ -279,7 +270,11 @@ b)
 
 jede archäologische Ausgrabung, ausser wenn sie unumgänglich ist, um Kulturgut zu sichern, zu erfassen oder zu erhalten;
 
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
+
 c)
+
+0.520.33
 
 jede Veränderung von Kulturgut oder die Änderung seiner Verwendung mit
 dem Ziel, kulturelle, historische oder wissenschaftliche Belege zu verbergen
@@ -322,16 +317,17 @@ Vertragspartei auffordern, die Aufnahme eines Kulturguts in die Liste zu beantra
 (3) Andere Vertragsparteien, das Internationale Komitee vom Blauen Schild und
 andere nichtstaatliche Organisationen mit einschlägiger Erfahrung können dem
 Ausschuss ein bestimmtes Kulturgut empfehlen. In diesen Fällen kann der Ausschuss beschliessen, eine Vertragspartei aufzufordern, die Aufnahme dieses Kulturguts in die Liste zu beantragen.
+(4) Die Rechte der Streitparteien werden weder von dem Antrag auf Aufnahme
+eines Kulturguts, das sich in einem Gebiet befindet, über das von mehr als einem
+Staat Souveränität oder Hoheitsgewalt beansprucht wird, noch von seiner Aufnahme
+in die Liste berührt.
+
 5
 
 0.520.33
 
 Schutz von Kulturgut
 
-(4) Die Rechte der Streitparteien werden weder von dem Antrag auf Aufnahme
-eines Kulturguts, das sich in einem Gebiet befindet, über das von mehr als einem
-Staat Souveränität oder Hoheitsgewalt beansprucht wird, noch von seiner Aufnahme
-in die Liste berührt.
 (5) Hat der Ausschuss einen Antrag auf Aufnahme in die Liste erhalten, so unterrichtet er alle Vertragsparteien davon. Die Vertragsparteien können dem Ausschuss
 innerhalb von sechzig Tagen ihre Einwände gegen diesen Antrag zuleiten. Diese
 Einwände dürfen nur auf der Grundlage der Kriterien des Artikels 10 erhoben werden. Sie müssen bestimmt sein und sich auf Tatsachen beziehen. Der Ausschuss
@@ -361,21 +357,21 @@ Liste aufgenommen worden ist.
 (11) Der Generaldirektor notifiziert dem Generalsekretär der Vereinten Nationen
 und allen Vertragsparteien unverzüglich jeden Beschluss des Ausschusses über die
 Aufnahme von Kulturgut in die Liste.
-
-6
-
-Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
-
 Art. 12
-
-0.520.33
 
 Unverletzlichkeit des Kulturguts unter verstärktem Schutz
 
 Die an einem Konflikt beteiligten Vertragsparteien gewährleisten die Unverletzlichkeit des unter verstärktem Schutz stehenden Kulturguts, indem sie dieses Gut weder
 zum Ziel eines Angriffs machen noch das Gut oder seine unmittelbare Umgebung
 zur Unterstützung militärischer Handlungen verwenden.
+
+6
+
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
+
 Art. 13
+
+0.520.33
 
 Verlust des verstärkten Schutzes
 
@@ -419,14 +415,13 @@ Kulturgut unter verstärktem Schutz zur Unterstützung militärischer Handlungen
 kann der Ausschuss den Status des verstärkten Schutzes aussetzen. Sind diese Verstösse anhaltend, so kann der Ausschuss den Status des verstärkten Schutzes ausnahmsweise aufheben, indem er das Kulturgut von der Liste streicht.
 (3) Der Generaldirektor notifiziert dem Generalsekretär der Vereinten Nationen und
 allen Vertragsparteien dieses Protokolls unverzüglich jeden Beschluss des Ausschusses über die Aussetzung oder Aufhebung des verstärkten Schutzes.
+(4) Bevor der Ausschuss einen solchen Beschluss fasst, gibt er den Vertragsparteien Gelegenheit zur Stellungnahme.
 
 7
 
 0.520.33
 
 Schutz von Kulturgut
-
-(4) Bevor der Ausschuss einen solchen Beschluss fasst, gibt er den Vertragsparteien Gelegenheit zur Stellungnahme.
 
 Kapitel 4: Strafrechtliche Verantwortlichkeit und Gerichtsbarkeit
 Art. 15
@@ -481,26 +476,28 @@ c)
 wenn sich bei den in Artikel 15 Absatz 1 Buchstaben a–c genannten Straftaten die verdächtige Person in ihrem Hoheitsgebiet befindet.
 
 (2) Im Hinblick auf die Ausübung der Gerichtsbarkeit und unbeschadet des Artikels 28 des Abkommens
-a)
 
 8
+
+a)
 
 schliesst dieses Protokoll weder aus, dass nach anwendbarem innerstaatlichen Recht oder Völkerrecht individuelle strafrechtliche Verantwortlichkeit
 begründet oder Gerichtsbarkeit ausgeübt wird, noch berührt es die Ausübung
 der Gerichtsbarkeit nach dem Völkergewohnheitsrecht;
 
-Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
-
 b)
-
-Art. 17
-
-0.520.33
 
 entsteht für die Mitglieder der Streitkräfte und die Angehörigen eines Nichtvertragsstaats, mit Ausnahme derjenigen seiner Staatsangehörigen, die in
 den Streitkräften eines Vertragsstaats Dienst tun, nach diesem Protokoll keine individuelle strafrechtliche Verantwortlichkeit, und macht dieses Protokoll es nicht zur Pflicht, die Gerichtsbarkeit über solche Personen zu begründen oder sie auszuliefern; dies gilt nicht, wenn ein Staat, der nicht
+
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
+
+0.520.33
+
 Vertragspartei dieses Protokolls ist, dessen Bestimmungen nach Artikel 3
 Absatz 2 annimmt und anwendet.
+Art. 17
+
 Strafverfolgung
 
 (1) Die Vertragspartei, in deren Hoheitsgebiet sich die Person, die einer der in
@@ -532,17 +529,18 @@ Zwecke der Auslieferung zwischen den Vertragsparteien nötigenfalls so behandelt
 als seien sie nicht nur an dem Ort, an dem sie sich ereignet haben, begangen worden,
 sondern auch in den Hoheitsgebieten der Vertragsparteien, die ihre Gerichtsbarkeit
 nach Artikel 16 Absatz 1 begründet haben.
-9
-
-0.520.33
 Art. 19
-
-Schutz von Kulturgut
 
 Rechtshilfe
 
 (1) Die Vertragsparteien gewähren einander die weitestgehende Hilfe im Zusammenhang mit Ermittlungen sowie Straf- und Auslieferungsverfahren, die in Bezug
 auf die in Artikel 15 genannten Straftaten eingeleitet werden, einschliesslich der
+9
+
+0.520.33
+
+Schutz von Kulturgut
+
 Hilfe bei der Beschaffung der ihnen zur Verfügung stehenden und für das Verfahren
 erforderlichen Beweismittel.
 (2) Die Vertragsparteien erfüllen ihre Verpflichtungen nach Absatz 1 im Einklang
@@ -836,7 +834,7 @@ Internationale Zusammenarbeit
 
 Die Vertragsparteien verpflichten sich, im Fall schwerer Verstösse gegen dieses
 Protokoll gemeinsam durch den Ausschuss oder einzeln in Zusammenarbeit mit der
-UNESCO und den Vereinten Nationen und im Einklang mit der Charta der Vereinten Nationen5 zu handeln.
+UNESCO und den Vereinten Nationen und im Einklang mit der Charta der Vereinten Nationen4 zu handeln.
 Art. 32
 
 Internationale Unterstützung
@@ -861,7 +859,7 @@ der Organisierung der Schutzmassnahmen für ihr Kulturgut, wie etwa Vorbereitung
 für Notfälle und nationale Verzeichnisse des Kulturguts, oder in Zusammenhang mit
 jedem anderen Problem, das sich aus der Anwendung dieses Protokolls ergibt,
 nachsuchen. Die UNESCO gewährt diese Unterstützung im Rahmen ihrer Zielsetzung und ihrer Mittel.
-5
+4
 
 SR 0.120
 
@@ -1015,12 +1013,13 @@ Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
 
 0.520.33
 
-Geltungsbereich am 15. April 20156
+Geltungsbereich am 6. März 20185
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
@@ -1045,6 +1044,7 @@ Ecuador
 El Salvador
 Estland
 Finnland
+Frankreich*
 Gabun
 Georgien
 Griechenland
@@ -1060,9 +1060,8 @@ Katar
 Kolumbien
 Kroatien
 Libyen
+Liechtenstein
 Litauen
-Luxemburg
-Malia
 
 3. August
 2005
@@ -1100,6 +1099,8 @@ Malia
 2005
 27. August
 2004
+20. März
+2017
 29. August
 2003 B
 13. September 2010 B
@@ -1124,11 +1125,10 @@ Malia
 2006
 20. Juli
 2001 B
+31. Januar
+2017 B
 13. März
 2002 B
-30. Juni
-2005
-15. November 2012 B
 
 3. November 2005
 9. März
@@ -1166,6 +1166,8 @@ Malia
 17. April
 2005
 27. November 2004
+20. Juni
+2017
 9. März
 2004
 13. Dezember 2010
@@ -1193,16 +1195,15 @@ Malia
 2006
 9. März
 2004
+30. April
+2017
 9. März
 2004
-30. September 2005
-15. November 2012
 
-6
+5
 
 Diese Veröffentlichung ergänzt die früheren in AS 2005 149 4787, 2007 431, 2008 4125,
-2010 845, 2013 279 und 2015 1227. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2010 845, 2013 279, 2015 1227, 2018 1161. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 19
 
@@ -1214,19 +1215,25 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
+Luxemburg
+Mali a
 Marokko
 Mazedonien
 Mexiko
 Montenegro
-Neuseelandb
+Neuseeland b
 Nicaragua
 Niederlande
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Nigeria
+Norwegen
 Oman
 Österreich*
 Palästinensische Behörde
@@ -1236,6 +1243,7 @@ Peru
 Polen
 Rumänien
 Saudi-Arabien
+Schweden
 Schweiz
 Serbien
 Slowakei
@@ -1243,12 +1251,18 @@ Slowenien
 Spanien
 Südafrika
 Tadschikistan
+Togo
 Tschechische Republik
+Turkmenistan
 Ungarn
 Uruguay
+Vereinigtes Königreich*
 Vereinigte Staaten*
 Zypern
 
+30. Juni
+2005
+15. November 2012 B
 5. Dezember 2013
 19. April
 2002
@@ -1262,10 +1276,31 @@ Zypern
 2001 B
 30. Januar
 2007
+
+30. September 2005
+15. November 2012
+5. März
+2014
+9. März
+2004
+9. März
+2004
+3. Juni
+2006
+23. Januar
+2014
+9. März
+2004
+30. April
+2007
+
+10. Januar
+2011
 16. Juni
 2006 B
 21. Oktober
 2005
+5. September 2016 B
 16. Mai
 2011
 1. März
@@ -1282,6 +1317,7 @@ Zypern
 7. August
 2006
 6. November 2007 B
+10. November 2017
 9. Juli
 2004
 2. September 1999 B
@@ -1295,34 +1331,28 @@ Zypern
 2015 B
 21. Februar
 2006 B
+24. Januar
+2017 B
 8. Juni
 2007 B
+22. Januar
+2018 B
 26. Oktober
 2005
 3. Januar
 2007 B
+12. September 2017 B
 13. März
 2009
 16. Mai
 2001
 
-5. März
-2014
-9. März
-2004
-9. März
-2004
-3. Juni
-2006
-23. Januar
-2014
-9. März
-2004
-30. April
-2007
+10. Januar
+2011
 16. September 2006
 21. Januar
 2006
+5. Dezember 2016
 16. August
 2011
 9. März
@@ -1340,6 +1370,8 @@ Zypern
 7. November 2006
 6. Februar
 2008
+10. Februar
+2018
 9. Oktober
 2004
 9. März
@@ -1354,30 +1386,52 @@ Zypern
 2015
 21. Mai
 2006
+24. April
+2017
 8. September 2007
+22. April
+2018
 26. Januar
 2006
 3. April
 2007
+12. Dezember 2017
 13. März
 2009
 9. März
 2004
 
+20
+
+Schutz von Kulturgut bei bewaffneten Konflikten. Zweites Haager Prot.
+
+Vertragsstaaten
+
 *
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und
-Kultur (UNESCO): http://portal.unesco.org (siehe «Resources/Conventions») eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-
 a
-
-Beitritt mit sofortiger Anwendung gemäss Art. 44 des Protokolls.
-
 b
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+0.520.33
+
+Inkrafttreten
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen
+für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe «Resources/Conventions») eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Beitritt mit sofortiger Anwendung gemäss Art. 44 des Protokolls.
 Das Protokoll gilt nicht für Tokelau.
 
-20
+21
+
+0.520.33
+
+22
+
+Schutz von Kulturgut
