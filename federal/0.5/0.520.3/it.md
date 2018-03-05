@@ -4,24 +4,24 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convenzione dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20150415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20150415-it-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20180306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20180306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.520.3
 
-Traduzione1
+Traduzione
 
 Convenzione dell’Aia
 per la protezione dei beni culturali
 in caso di conflitto armato
 Conclusa all’Aia il 14 maggio 1954
-Approvata dall’Assemblea federale il 15 marzo 19622
+Approvata dall’Assemblea federale il 15 marzo 19621
 Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962
 Entrata in vigore per la Svizzera il 15 agosto 1962
 
-(Stato 15 aprile 2015)
+(Stato 6 marzo 2018)
 
 Le Alte Parti contraenti,
 riscontrato che i beni culturali hanno subito gravi danni nel corso degli ultimi conflitti e che, a cagione dello sviluppo della tecnica della guerra, essi sono vieppiù
@@ -31,8 +31,8 @@ contribuisce alla cultura mondiale;
 considerato che la conservazione del patrimonio culturale è di grande importanza per
 tutti i popoli del mondo e che interessa assicurarne la protezione internazionale;
 guidate dai principi su cui fondasi la protezione dei beni culturali in caso di conflitto
-armato, stabiliti nelle convenzioni dell’Aia del 18993 e del 19074 e nel Patto di
-Washington del 15 aprile 19355;
+armato, stabiliti nelle convenzioni dell’Aia del 18992 e del 19073 e nel Patto di
+Washington del 15 aprile 19354;
 considerato che, per essere efficace, la protezione dì detti beni deve essere ordinata
 fin dal tempo di pace con misure sia nazionali sia internazionali;
 risolute di prendere tutte le disposizioni possibili per proteggere i beni culturali,
@@ -53,14 +53,12 @@ culturale dei popoli, come i monumenti architettonici, artistici o storici, reli
 
 RU 1962 1045; FF 1961 II 1204 ediz. ted. 1197 ediz. franc.
 1
-Dal testo originale francese.
-2
 RU 1962 1043
-3
+2
 RS 0.515.111
-4
+3
 RS 0.515.112
-5
+4
 La Svizzera non è Stato partecipante di questo Patto.
 
 1
@@ -198,7 +196,7 @@ caso, la deviazione deve essere preordinata sin dal tempo di pace.
 6. La protezione speciale è accordata ai beni culturali mediante la loro iscrizione nel
 «Registro internazionale dei beni culturali sotto protezione speciale». L’iscrizione
 dev’essere operata conformemente alle norme della presente Convenzione e alle
-condizioni previste nel Regolamento d’esecuzione6.
+condizioni previste nel Regolamento d’esecuzione5.
 Art. 9
 
 Immunità dei beni culturali sotto protezione speciale
@@ -212,10 +210,10 @@ Segnalamento e controllo
 
 Durante un conflitto armato, i beni culturali sotto protezione speciale devono essere
 provveduti del contrassegno definito nell’articolo 16 e accessibili a un controllo
-internazionale in conformità del Regolamento di esecuzione7.
+internazionale in conformità del Regolamento di esecuzione6.
 
+5
 6
-7
 
 4
 
@@ -241,7 +239,7 @@ Tale necessità può essere accertata soltanto dal comandante di una formazione 
 importanza pari o superiore a quella di una divisione. Quando le circostanze lo
 permettano, la decisione di sospendere l’immunità è notificata per tempo alla Parte
 avversa.
-3. La Parte che sospende l’immunità deve, nel più breve termine possibile, informare per iscritto il Commissario generale per i beni culturali previsto dal Regolamento di esecuzione8, indicandone i motivi.
+3. La Parte che sospende l’immunità deve, nel più breve termine possibile, informare per iscritto il Commissario generale per i beni culturali previsto dal Regolamento di esecuzione7, indicandone i motivi.
 
 Capitolo III:
 Trasporto dei beni culturali
@@ -250,7 +248,7 @@ Art. 12
 Trasporto sotto protezione speciale
 
 1. Il trasporto destinato esclusivamente al trasferimento di beni culturali, sia nell’interno di un territorio, sia in un altro territorio, può, a richiesta dell’Alta Parte contraente interessata, essere operato sotto protezione speciale, alle condizioni previste
-nel Regolamento d’esecuzione9.
+nel Regolamento d’esecuzione8.
 2. Il trasporto sotto protezione speciale avverrà sotto la vigilanza internazionale
 prevista dal Regolamento d’esecuzione e sarà provveduto del contrassegno definito
 nell’articolo 16.
@@ -267,8 +265,8 @@ non ne sia stata domandata l’immunità secondo l’articolo 12 e che la domand
 stata respinta. Nei limiti del possibile, il trasporto deve essere notificato alle Parti
 avverse. Un trasporto nel territorio di un altro paese non può, in alcun caso, essere
 provveduto del contrassegno, se l’immunità non sia stata espressamente accordata.
+7
 8
-9
 
 RS 0.520.31
 RS 0.520.31
@@ -340,7 +338,7 @@ c.
 
 0.520.3
 
-i rifugi improvvisati, nelle condizioni previste nel Regolamento d’esecuzione10.
+i rifugi improvvisati, nelle condizioni previste nel Regolamento d’esecuzione9.
 
 2. Il contrassegno può essere adoperato semplice soltanto per:
 a.
@@ -390,7 +388,7 @@ quelle disposizioni della presente Convenzione che si riferiscono al rispetto de
 culturali.
 2. Le parti in conflitto si sforzeranno di mettere in vigore mediante accordi speciali
 tutto o parte delle altre disposizioni della presente Convenzione.
-10
+9
 
 RS 0.520.31
 
@@ -412,12 +410,12 @@ Art. 20
 Reglamento di esecuzione
 
 Le norme d’applicazione della presente Convenzione sono stabilite nel Regolamento
-d’esecuzione11, che ne è parte integrante.
+d’esecuzione10, che ne è parte integrante.
 Art. 21
 
 Potenze protettrici
 
-La presente Convenzione e il suo Regolamento d’esecuzione12 s’applicheranno col
+La presente Convenzione e il suo Regolamento d’esecuzione11 s’applicheranno col
 concorso delle Potenze protettrici incaricate di tutelare gli interessi delle Parti in
 conflitto.
 Art. 22
@@ -427,7 +425,7 @@ Procedura di conciliazione
 1. Le Potenze protettrici prestano i loro buoni uffici sempre che li stimino utili
 nell’interesse dei beni culturali, specialmente in caso di disaccordo, tra le Parti in
 conflitto, sull’applicazione o l’interpretazione delle disposizioni della presente
-Convenzione o del suo Regolamento d’esecuzione13.
+Convenzione o del suo Regolamento d’esecuzione12.
 2. A questo fine, ognuna delle Potenze protettrici può, a invito di una Parte, del
 Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura, ovvero spontaneamente, proporre alle Parti in conflitto
@@ -444,9 +442,9 @@ Concorso dell’Unesco
 
 1. Le Alte Parti contraenti possono valersi della collaborazione tecnica dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura sia per
 ordinare la protezione dei loro beni culturali sia per ogni altro problema derivante
-dalla applicazione della presente Convenzione e del suo Regolamento d’esecu11
+dalla applicazione della presente Convenzione e del suo Regolamento d’esecu10
+11
 12
-13
 
 8
 
@@ -458,7 +456,7 @@ Protezione dei beni culturali in caso di conflitto armato. Conv. dell’Aia
 
 0.520.3
 
-zione14. L’Organizzazione collabora nei limiti del suo programma e delle sue possibilità.
+zione13. L’Organizzazione collabora nei limiti del suo programma e delle sue possibilità.
 2. A questo riguardo l’Organizzazione può presentare proposte alle Alte Parti contraenti.
 Art. 24
 
@@ -474,7 +472,7 @@ Divulgazione della Convenzione
 
 Le Alte Parti contraenti si obbligano a divulgare quanto possono nei loro paesi, in
 tempo di pace e di conflitto armato, il testo della presente Convenzione e del suo
-Regolamento d’esecuzione15. In particolare si obbligano a introdurne lo studio nei
+Regolamento d’esecuzione14. In particolare si obbligano a introdurne lo studio nei
 programmi dell’istruzione militare e, se possibile, della civile, in maniera che
 l’insieme della popolazione, in particolare delle forze armate e del personale addetto
 alla protezione dei beni culturali, ne possa conoscere i principi.
@@ -484,7 +482,7 @@ Traduzioni e rapporti
 
 1. Le Alte Parti contraenti si comunicano, per il tramite del Direttore generale
 dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura, le
-traduzioni ufficiali della presente Convenzione e del suo Regolamento d’esecuzione16.
+traduzioni ufficiali della presente Convenzione e del suo Regolamento d’esecuzione15.
 2. Almeno ogni quattro anni, esse presentano al Direttore generale un rapporto con
 le informazioni che giudicano opportune sulle misure prese, stabilite o divisate dalle
 loro amministrazioni in applicazione della presente Convenzione e del suo Regolamento d’esecuzione.
@@ -496,12 +494,12 @@ Adunanze
 scienza e la cultura può, con l’approvazione del Consiglio esecutivo, convocare delle
 adunanze di rappresentanti delle Alte Parti contraenti. Egli è tenuto a convocarle
 quando siano domandate da almeno un quinto delle Alte Parti contraenti.
-2. Salvo ogni altro ufficio conferitole dalla presente Convenzione o dal suo Regolamento d’esecuzione17, l’adunanza ha il compito di studiare i problemi d’applicazione di questi atti e fare delle raccomandazioni in proposito.
+2. Salvo ogni altro ufficio conferitole dalla presente Convenzione o dal suo Regolamento d’esecuzione16, l’adunanza ha il compito di studiare i problemi d’applicazione di questi atti e fare delle raccomandazioni in proposito.
 
+13
 14
 15
 16
-17
 
 RS 0.520.31
 RS 0.520.31
@@ -600,21 +598,21 @@ Art. 36
 Relazioni con le Convenzioni anteriori
 
 1. La presente Convenzione completa le Convenzioni dell’Aia del 29 luglio 1899 e
-del 18 ottobre 1907 concernenti le leggi e gli usi della guerra terrestre (IV)18, con il
+del 18 ottobre 1907 concernenti le leggi e gli usi della guerra terrestre (IV)17, con il
 Regolamento annesso, e la Convenzione dell’Aia del 18 ottobre 1907 concernente il
-bombardamento con forze navali in tempo di guerra (IX)19 tra le Potenze che partecipano tanto a essa come a quelle Convenzioni, e sostituisce il contrassegno previsto
-nel suo articolo 16 a quello previsto nell’articolo 5 della Convenzione summenzionata (IX) nei casi in cui essa e il suo Regolamento d’esecuzione20 ne prevedono
+bombardamento con forze navali in tempo di guerra (IX)18 tra le Potenze che partecipano tanto a essa come a quelle Convenzioni, e sostituisce il contrassegno previsto
+nel suo articolo 16 a quello previsto nell’articolo 5 della Convenzione summenzionata (IX) nei casi in cui essa e il suo Regolamento d’esecuzione19 ne prevedono
 l’impiego.
-2. La presente Convenzione completa il Patto di Washington del 15 aprile 193521
+2. La presente Convenzione completa il Patto di Washington del 15 aprile 193520
 per la protezione di istituzioni artistiche e scientifiche e di monumenti storici (Patto
 Roerich) tra le Potenze che partecipano a entrambi, e sostituisce il contrassegno
 previsto nel suo articolo 16 al vessillo distintivo previsto nell’articolo III del Patto,
 nei casi in cui essa e il suo Regolamento d’esecuzione ne prevedono l’impiego.
 
+17
 18
 19
 20
-21
 
 RS 0.515.111 e 0.515.112
 RS 0.515.125
@@ -650,7 +648,7 @@ Art. 39
 
 Revisione della Convenzione e del Regolamento d’esecuzione
 
-1. Ciascuna Alta Parte contraente può proporre emendamenti della presente Convenzione e del suo Regolamento d’esecuzione22. Ogni emendamento, così proposto,
+1. Ciascuna Alta Parte contraente può proporre emendamenti della presente Convenzione e del suo Regolamento d’esecuzione21. Ogni emendamento, così proposto,
 sarà comunicato al Direttore generale dell’Organizzazione delle Nazioni Unite per
 l’educazione, la scienza e la cultura, che ne trasmetterà il testo a tutte le Alte Parti
 contraenti chiedendo di fargli conoscere entro quattro mesi:
@@ -676,7 +674,7 @@ del presente articolo, lo informano che intendono approvare l’emendamento senz
 convocazione di una conferenza, questa risoluzione sarà notificata dal medesimo, in
 conformità dell’articolo 38. L’emendamento avrà effetto per tutte le Alte Parti contraenti, 90 giorni dopo quella notificazione.
 
-22
+21
 
 12
 
@@ -702,7 +700,7 @@ Art. 40
 Registrazione
 
 La presente Convenzione sarà registrata presso il Segretariato delle Nazioni Unite,
-conformemente all’articolo 102 della Carta delle Nazioni Unite23, a richiesta del
+conformemente all’articolo 102 della Carta delle Nazioni Unite22, a richiesta del
 Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura.
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
@@ -712,7 +710,7 @@ la cultura, e copie del quale, certificate conformi, saranno rimesse a tutti gli
 menzionati negli articoli 30 e 32, e all’Organizzazione delle Nazioni Unite.
 (Seguono le firme)
 
-23
+22
 
 RS 0.120
 
@@ -722,7 +720,7 @@ RS 0.120
 
 Protezione dei beni culturali
 
-Campo d’applicazione il 15 aprile 201524
+Campo d’applicazione il 6 marzo 201823
 Stati partecipanti
 
 Ratifica
@@ -730,6 +728,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Afghanistan
 Albania
 Angola
 Arabia Saudita
@@ -761,12 +760,13 @@ Cipro
 Colombia
 Congo (Kinshasa)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
 Dominicana, Repubblica
 
+26 ottobre
 20 dicembre
 7 febbraio
 20 gennaio
@@ -804,12 +804,13 @@ Dominicana, Repubblica
 26 marzo
 5 gennaio
 
-24
+23
 
 14
 
 Entrata in vigore
 
+2017
 1960 A
 2012 A
 1971 A
@@ -847,6 +848,7 @@ Entrata in vigore
 2003
 1960 A
 
+26 gennaio
 20 marzo
 7 maggio
 20 aprile
@@ -884,6 +886,7 @@ Entrata in vigore
 26 giugno
 5 aprile
 
+2018
 1961
 2012
 1971
@@ -922,9 +925,9 @@ Entrata in vigore
 1960
 
 RU 1962 1045, 1971 1820, 1979 961, 1982 1318, 1985 1613, 1989 347, 1991 2076, 2005
-1215, 2006 4697, 2010 841 e 2015 1223.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+1215, 2006 4697, 2010 841, 2015 1223 e 2018 1157.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.520.3
 
@@ -942,6 +945,7 @@ Egitto
 El Salvador
 Eritrea
 Estonia
+Etiopia
 Finlandia
 Francia
 Gabon
@@ -975,7 +979,7 @@ Madagascar
 Malaysia
 Mali
 Marocco
-Maurizioa
+Maurizio a
 Messico
 Moldova
 Monaco
@@ -985,6 +989,7 @@ Monaco
 19 luglio
 6 agosto
 4 aprile
+31 agosto
 16 settembre
 7 giugno
 4 dicembre
@@ -1030,6 +1035,7 @@ Entrata in vigore
 2001 A
 2004 A
 1995 A
+2015 A
 1994 A
 1957
 1961 A
@@ -1073,6 +1079,7 @@ Entrata in vigore
 19 ottobre
 6 novembre
 4 luglio
+30 novembre
 16 dicembre
 7 settembre
 4 marzo
@@ -1116,6 +1123,7 @@ Entrata in vigore
 2001
 2004
 1995
+2015
 1994
 1957
 1962
@@ -1160,6 +1168,8 @@ Entrata in vigore
 
 Protezione dei beni culturali
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1174,9 +1184,11 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelandab
+Nuova Zelanda b
 Oman
 Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Pakistan
 Palestina
 Panama
@@ -1185,6 +1197,7 @@ Perù
 Polonia
 Portogallo
 Qatar
+Regno Unito* **
 Romania
 Ruanda
 Russia
@@ -1206,9 +1219,8 @@ Svizzera
 Tagikistan
 Tanzania
 Thailandia
+Togo
 Tunisia
-Turchia
-Ucraina
 
 4 novembre
 26 aprile
@@ -1220,6 +1232,41 @@ Ucraina
 24 luglio
 26 ottobre
 14 ottobre
+
+1964 A
+2007 S
+1956
+1959
+1976 A
+1961 A
+1961
+2008
+1977 A
+1958
+
+4 febbraio
+3 giugno
+7 agosto
+25 febbraio
+6 marzo
+5 settembre
+19 dicembre
+24 ottobre
+26 gennaio
+14 gennaio
+
+1965
+2006
+1956
+1960
+1977
+1961
+1961
+2008
+1978
+1959
+
+10 gennaio
 27 marzo
 22 marzo
 17 luglio
@@ -1228,6 +1275,7 @@ Ucraina
 6 agosto
 4 agosto
 31 luglio
+12 settembre
 21 marzo
 28 dicembre
 4 gennaio
@@ -1249,24 +1297,10 @@ Ucraina
 28 agosto
 23 settembre
 2 maggio
+24 gennaio
 28 gennaio
-15 dicembre
-6 febbraio
 
-16
-
-Entrata in vigore
-
-1964 A
-2007 S
-1956
-1959
-1976 A
-1961 A
-1961
-2008
-1977 A
-1958
+2011
 1959 A
 2012 A
 1962 A
@@ -1275,6 +1309,7 @@ Entrata in vigore
 1956
 2000
 1973 A
+2017
 1958
 2000 A
 1957
@@ -1296,20 +1331,10 @@ Entrata in vigore
 1992 S
 1971 A
 1958 A
+2017 A
 1981 A
-1965 A
-1957
 
-4 febbraio
-3 giugno
-7 agosto
-25 febbraio
-6 marzo
-5 settembre
-19 dicembre
-24 ottobre
-26 gennaio
-14 gennaio
+10 gennaio
 27 giugno
 22 giugno
 17 ottobre
@@ -1318,6 +1343,7 @@ Entrata in vigore
 6 novembre
 4 novembre
 31 ottobre
+12 dicembre
 21 giugno
 28 marzo
 4 aprile
@@ -1339,20 +1365,10 @@ Entrata in vigore
 21 dicembre
 23 dicembre
 2 agosto
+24 aprile
 28 aprile
-15 marzo
-6 maggio
 
-1965
-2006
-1956
-1960
-1977
-1961
-1961
-2008
-1978
-1959
+2011
 1959
 2012
 1962
@@ -1361,6 +1377,7 @@ Entrata in vigore
 1956
 2000
 1973
+2017
 1958
 2001
 1957
@@ -1382,9 +1399,10 @@ Entrata in vigore
 1991
 1971
 1958
+2017
 1981
-1966
-1957
+
+16
 
 0.520.3
 
@@ -1397,6 +1415,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia
+Turkmenistan
+Ucraina
 Ungheria
 Uruguay
 Uzbekistan
@@ -1404,6 +1425,9 @@ Venezuela
 Yemen
 Zimbabwe
 
+15 dicembre
+22 gennaio
+6 febbraio
 17 maggio
 24 settembre
 21 febbraio
@@ -1411,12 +1435,11 @@ Zimbabwe
 6 febbraio
 9 giugno
 
-a
-
-b
-
 Entrata in vigore
 
+1965 A
+2018
+1957
 1956
 1999
 1996 A
@@ -1424,6 +1447,9 @@ Entrata in vigore
 1970 A
 1998 A
 
+15 marzo
+22 aprile
+6 maggio
 17 agosto
 24 dicembre
 21 maggio
@@ -1431,6 +1457,9 @@ Entrata in vigore
 6 maggio
 9 settembre
 
+1966
+2018
+1957
 1956
 1999
 1996
@@ -1438,10 +1467,16 @@ Entrata in vigore
 1970
 1998
 
-La Conv. si applica all’isola di Maurizio, a Rodrigues, Agalega, Tromelin, Cargados
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese
+e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite
+per l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Conv. si applica all’isola di Maurizio, a Rodrigues, Agalega, Tromelin, Cargados
 Carajos e all’archipelo Chagos con Diego Garcia, e a ogni isola che fa parte dello Stato di
 Maurizio.
-La Conv. non si applica a Tokelau.
+b La Conv. non si applica a Tokelau.
 
 17
 
