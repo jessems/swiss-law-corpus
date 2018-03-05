@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "934.11"
 title: "Verordnung über die Organisation des Kranken-, Rettungs- und Leichentransports"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/13630/de"
+version: "2018-03-06"
+source: "https://www.lexfind.ch/tolv/252171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3299"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation des Kranken-, Rettungs- und
 Leichentransports
-Vom 8. Februar 2000 (Stand 1. Juli 2013)
+Vom 8. Februar 2000 (Stand 6. März 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -63,10 +63,10 @@ Aufsicht / Rettungskommission
 1
 Die mit dieser Verordnung geregelten Transportdienste stehen unter der fachlichen Aufsicht der Volkswirtschafts- und Sanitätsdirektion (kurz: Direktion).
 2
-Der Direktion steht beratend die Rettungskommission zur Seite. Die Rettungskommission besteht aus 5 Mitgliedern, welche der Regierungsrat auf Antrag
-der Direktion aus dem Kreis der Rettungs- und Krankentransportdienste und
-der Polizei Basel-Landschaft wählt. Der Kantonsarzt oder die Kantonsärztin
-präsidiert die Kommission von Amtes wegen.
+Der Direktion steht beratend die Rettungskommission zur Seite. Diese besteht aus mindestens 7 Mitgliedern, welche der Regierungsrat auf Antrag der
+Direktion aus dem Kreis der Rettungsdienste, der Sanitätsnotrufzentrale beider
+Basel, der Notärzte, der Polizei, der Feuerwehr sowie der zuständigen Behörden für Gesundheit und Bevölkerungsschutz wählt. Die Kantonsärztin oder der
+Kantonsarzt präsidiert die Kommission von Amtes wegen. *
 § 4
 Gemeinsame Anforderungen
 1
@@ -91,7 +91,7 @@ der Krankentransportdienst Kantonsspital Laufen.
 2
 Die Volkswirtschafts- und Sanitätsdirektion ist dafür besorgt, dass durch Verträge mit privaten und mit ausserkantonalen, öffentlichen Transportdiensten für
 die entsprechenden, im Anhang I und II festgelegten Einsatzgebiete die Transporte gemäss dieser Verordnung durchgeführt werden können. Das Gesetz
-vom 3. Juni 19991) über öffentliche Beschaffungen gilt im Bereich der privaten
+vom 3. Juni 19993) über öffentliche Beschaffungen gilt im Bereich der privaten
 Anbieter.
 § 6
 Krankentransporte
@@ -99,17 +99,18 @@ Krankentransporte
 Alle Arten der Krankentransporte für Patientinnen und Patienten der kantonalen Krankenhäuser werden mit den eigenen Mitteln durchgeführt. Die Spitäler
 können aber auch private und/oder staatliche Transportdienste für diese
 Dienstleistung unter Beachtung der Vorschriften über öffentliche Beschaffungen vertraglich verpflichten. Die Verträge sind von der Direktion zu genehmigen.
-2
-Für die Primärtransporte gelten die Einsatzgebiete der Rettungstransporte.
-1) GS 33.1062, SGS 420
+3) GS 33.1062, SGS 420
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1122
 
-3
-
 934.11
+
+3
+2
+
+Für die Primärtransporte gelten die Einsatzgebiete der Rettungstransporte.
 
 § 7
 Rettungstransporte
@@ -141,12 +142,6 @@ Leichentransporte
 1
 Das Gebiet des Kantons Basel-Landschaft wird für die durch die Polizei Basel-Landschaft veranlassten Leichentransporte in die Einsatzgebiete gemäss
 Anhang II aufgeteilt. Die für diese Einsatzgebiete gemäss vertraglicher Absprache zuständigen privaten Transportdienste sind von der Direktion in den Anhang II zu integrieren.
-§ 11
-Notrufzentrale Telefon 144 / Telefonzentrale Leichentransport
-1
-Die Sanität Kantonspital Liestal betreibt in Zusammenarbeit mit der Polizei
-Basel-Landschaft eine Notrufzentrale 144. Sie nimmt Notrufe über das TelefonFestnetz aus den Bezirken Liestal, Sissach und Waldenburg entgegen sowie
-alle Notrufe auf dieser Nummer, die über Mobiltelefone getätigt werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -156,23 +151,28 @@ GS 33.1122
 
 934.11
 
+§ 11
+Notrufzentrale Telefon 144 / Telefonzentrale Leichentransport
+1
+Die Sanität Kantonspital Liestal betreibt in Zusammenarbeit mit der Polizei
+Basel-Landschaft eine Notrufzentrale 144. Sie nimmt Notrufe über das TelefonFestnetz aus den Bezirken Liestal, Sissach und Waldenburg entgegen sowie
+alle Notrufe auf dieser Nummer, die über Mobiltelefone getätigt werden.
+2
 Die Notrufzentrale arbeitet nach den von der Direktion bezeichneten Richtlinien des IVR. Sie leisten insbesondere Gewähr dafür, dass der zuständige und
 geeignete Rettungsdienst bei Notfällen unverzüglich aufgeboten wird und dass
 die Anrufe in geeigneter Weise registriert und aufgezeichnet werden.
 3
 Die Leichentransporte sind über die im Anhang II zugeordnete Telefonzentrale anzufordern.
-2
-
 § 12
 Aufhebung bisherigen Rechts
 1
-Das Reglement vom 4. Juli 19951) für den Kranken-, Verletzten- und Leichentransport wird aufgehoben.
+Das Reglement vom 4. Juli 19954) für den Kranken-, Verletzten- und Leichentransport wird aufgehoben.
 § 13
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. März 2000 in Kraft.
 
-1) GS 32.203, SGS 934.111
+4) GS 32.203, SGS 934.111
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -182,8 +182,8 @@ GS 33.1122
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -213,6 +213,16 @@ geändert
 
 GS 38.138
 
+06.03.2018
+
+06.03.2018
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2018.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1122
@@ -221,10 +231,10 @@ GS 33.1122
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -241,6 +251,16 @@ Erlass
 Erstfassung
 
 GS 33.1122
+
+§ 3 Abs. 2
+
+06.03.2018
+
+06.03.2018
+
+geändert
+
+GS 2018.009
 
 § 4 Abs. 2
 
