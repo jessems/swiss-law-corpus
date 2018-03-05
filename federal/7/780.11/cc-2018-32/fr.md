@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)"
 short: "OSCPT"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180301-fr-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par poste et télécommunication
 780.11
 
 (OSCPT)
-du 15 novembre 2017 (Etat le 1er mars 2018)
+du 15 novembre 2017 (Etat le 6 mars 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste
@@ -1874,10 +1874,9 @@ et leurs périodes de validité respectives (début et, le cas échéant, fin).
 2 Le fournisseur livre les données visées à l’al. 1 pour autant qu’elles soient dispo-
 
 nibles.
-3 La demande de renseignements précise la période sur laquelle porte la requête et
+3 La demande de renseignements précise la période sur laquelle porte la requête. Elle
 
-les indications à fournir selon l’al. 1, ainsi que le nombre maximal d’enregistrements
-qui doivent être livrés. Elle contient au moins un des critères de recherche suivants:
+contient au moins un des critères de recherche suivants:10
 a.
 
 l’identifiant de l’usager (par ex. numéro de client);
@@ -1932,17 +1931,22 @@ Type de renseignements IR_20_CONTRACT: copie du contrat
 copie électronique de tous les documents contractuels disponibles pour l’usager
 concernant des services de télécommunication et des services de communication
 dérivés.
+
+10
+
+24
+
+Erratum du 6 mars 2018 (RO 2018 989).
+
+Surveillance de la correspondance par poste et télécommunication. O
+
+780.11
+
 2 La demande de renseignements indique le moment sur lequel porte la requête, ainsi
 
 que l’identifiant de l’usager ou du service, le numéro SIM (ICCID) ou l’IMSI ou
 encore, le cas échéant, l’identifiant de l’équipement auquel elle se rapporte.
-24
-
-Surveillance de la correspondance par poste et télécommunication. O
-
 Art. 48
-
-780.11
 
 Type de renseignements IR_21_TECH: données techniques
 
@@ -2018,6 +2022,12 @@ f.
 
 le nom des personnes obligées de collaborer;
 
+25
+
+780.11
+
+Mesures de surveillance
+
 g.
 
 les types de surveillance ordonnés ou le type de surveillance spéciale ordonnée;
@@ -2026,12 +2036,7 @@ h.
 
 les identifiants à surveiller (target ID);
 
-25
-
-780.11
 i.
-
-Mesures de surveillance
 
 si nécessaire, la demande relative à l’autorisation générale de surveiller plusieurs raccordements sans qu’il soit nécessaire de demander à chaque fois
 une nouvelle autorisation (art. 272, al. 2 et 3, CPP ou art. 70c, al. 2 et 3,
@@ -2874,13 +2879,13 @@ Art. 72
 Abrogation d’un autre acte
 
 L’ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste
-et télécommunication10 est abrogée.
+et télécommunication11 est abrogée.
 Art. 73
 
 Modification d’autres actes
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…11
+…12
 Art. 74
 
 Dispositions transitoires
@@ -2914,8 +2919,8 @@ visés à l’art. 51, et les fournisseurs de services de communication dérivé
 obligations étendues en matière de surveillance visés à l’art. 52 adaptent leurs systèmes pour être en mesure de livrer les renseignements visés aux art. 38 et 39.
 6 Au plus tard 24 mois après l’entrée en vigueur de la présente ordonnance:
 
-10
 11
+12
 
 a.
 
@@ -2942,7 +2947,7 @@ livrer les données relatives aux services de courrier électronique comme ils
 le faisaient auparavant.
 7 Jusqu’à la mise en service du nouveau système de traitement dont l’acquisition est
 
-prévue avec le programme «Surveillance des télécommunications»12:
+prévue avec le programme «Surveillance des télécommunications»13:
 a.
 
 le Service SCPT peut établir les statistiques (art. 12) selon l’ancien droit;
@@ -2974,7 +2979,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2018.
 
-12
+13
 
 40
 
