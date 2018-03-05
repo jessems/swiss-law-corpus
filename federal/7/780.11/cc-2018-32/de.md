@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Verordnung vom 15. November 2017 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180301-de-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Überwachung des Post- und Fernmeldeverkehrs
 (VÜPF)
-vom 15. November 2017 (Stand am 1. März 2018)
+vom 15. November 2017 (Stand am 6. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 18. März 20161 betreffend die Überwachung
@@ -1425,8 +1425,7 @@ und das Geschlecht der natürlichen Person;
 
 c.
 
-bei den übrigen Telefonie- und Multimediadiensten, die Identifikationsangaben gemäss Artikel 19 und, falls bekannt, die Angaben zur natürlichen
-beziehungsweise juristischen Person, weitere Kontaktdaten sowie das Geschlecht der natürlichen Person;
+bei den übrigen Telefonie- und Multimediadiensten, die Identifikationsangaben gemäss Artikel 19 und, falls bekannt, die Angaben zur natürlichen beziehungsweise juristischen Person, weitere Kontaktdaten sowie das Geschlecht der natürlichen Person;
 
 d.
 
@@ -1537,8 +1536,7 @@ d.
 780.11
 
 zum Zweck der Identifikation, die Liste der eindeutigen Geräteidentifikatoren gemäss internationalen Standards (z. B. IMEI, MAC-Adresse) der im
-Zusammenhang mit diesem Dienst bei der Anbieterin benutzten Geräte
-sowie, sofern verfügbar, deren Bezeichnung in Textform;
+Zusammenhang mit diesem Dienst bei der Anbieterin benutzten Geräte sowie, sofern verfügbar, deren Bezeichnung in Textform;
 
 e.
 
@@ -1772,17 +1770,19 @@ Land) und deren Gültigkeitszeitraum (Beginn und gegebenenfalls Ende).
 2 Die Angaben gemäss Absatz 1 sind zu liefern, soweit die Anbieterin über sie
 
 verfügt.
-3 Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht.
 
-Es enthält mindestens eines der folgenden Anfragekriterien:
-a.
-
-den Teilnehmeridentifikator (z. B. Kundennummer);
 23
 
 780.11
 
 Überwachung
+
+3 Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht.
+
+Es enthält mindestens eines der folgenden Anfragekriterien:9
+a.
+
+den Teilnehmeridentifikator (z. B. Kundennummer);
 
 b.
 
@@ -1843,9 +1843,18 @@ Auskunftstyp IR_21_TECH: Technische Daten
 
 Fernmeldesystemen und Netzelementen, insbesondere der Standortangaben von
 Mobilfunkzellen und öffentlichen WLAN-Zugangspunkten.
-2 Die Standortangaben bestehen aus:
+
+9
 
 24
+
+Die Berichtigung vom 6. März 2018 betrifft nur den französischen Text (AS 2018 989).
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+780.11
+
+2 Die Standortangaben bestehen aus:
 
 a.
 
@@ -1857,8 +1866,6 @@ b.
 
 gegebenenfalls, der Postadresse des Standorts;
 
-Überwachung des Post- und Fernmeldeverkehrs. V
-
 c.
 
 gegebenenfalls, den Hauptstrahlungsrichtungen der Antennen; und
@@ -1866,8 +1873,6 @@ gegebenenfalls, den Hauptstrahlungsrichtungen der Antennen; und
 d.
 
 gegebenenfalls, anderen vorhandenen Standortmerkmalen.
-
-780.11
 
 3 Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht.
 
@@ -1941,8 +1946,12 @@ k.
 im Fall von Personen, die einem Berufsgeheimnis gemäss Artikel 271 StPO
 beziehungsweise Artikel 70b MStP unterstehen: einen Vermerk über diese
 Besonderheit;
+25
 
+780.11
 l.
+
+Überwachung
 
 allenfalls, die Vorkehren zum Schutz von berufsgeheimnistragenden Personen und weitere Schutzmassnahmen, die die Behörden und der Dienst ÜPF
 umzusetzen haben.
@@ -1951,12 +1960,6 @@ umzusetzen haben.
 
 dass die dem Dienst ÜPF eingereichte Überwachungsanordnung weitere technische
 Angaben enthalten muss.
-25
-
-780.11
-
-Überwachung
-
 Art. 50
 
 Überwachungspflichten
@@ -1989,6 +1992,9 @@ FDA mit reduzierten Überwachungspflichten
 1 Auf Gesuch einer FDA erklärt der Dienst ÜPF diese als FDA mit reduzierten
 
 Überwachungspflichten (Art. 26 Abs. 6 BÜPF), wenn sie:
+
+26
+
 a.
 
 ihre Fernmeldedienste nur im Bereich Bildung und Forschung anbietet; oder
@@ -2001,6 +2007,10 @@ in den letzten 12 Monaten (Stichtag: 30. Juni),
 2. Jahresumsatz in der Schweiz mit Fernmeldediensten und abgeleiteten
 Kommunikationsdiensten von 100 Millionen Franken in zwei aufeinander folgenden Geschäftsjahren.
 
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+780.11
+
 2 Für die Berechnung der Grössen gemäss Absatz 1 Buchstabe b gilt Artikel 22
 
 Absatz 2.
@@ -2010,16 +2020,10 @@ Absatz 2.
 sie:
 a.
 
-26
-
 ihre Dienste nicht mehr ausschliesslich im Bereich Bildung und Forschung
 anbieten; oder
 
-Überwachung des Post- und Fernmeldeverkehrs. V
-
 b.
-
-780.11
 
 die Grösse gemäss Absatz 1 Buchstabe b Ziffer 2 zum zweiten aufeinanderfolgenden Geschäftsjahr erreicht haben; die Mitteilung erfolgt innert drei
 Monaten nach Abschluss des Geschäftsjahres.
@@ -2066,6 +2070,12 @@ gang zu ihren Anlagen gewähren müssen, ermöglichen ihm, im Rahmen des für di
 Verfügung. In Absprache mit dem Dienst ÜPF oder dem von ihm beauftragten
 Dritten erstellen sie, soweit dies für die Überwachung notwendig ist, neue Netzzugänge auf Kosten des Dienstes ÜPF.
 
+27
+
+780.11
+
+Überwachung
+
 8. Abschnitt:
 Typen der Echtzeitüberwachung von Netzzugangsdiensten
 Art. 54
@@ -2076,12 +2086,6 @@ von Randdaten bei Netzzugangsdiensten
 1 Der Überwachungstyp RT_22_NA_IRI umfasst die Echtzeitüberwachung eines
 
 Netzzugangsdienstes im Mobilfunkbereich.
-27
-
-780.11
-
-Überwachung
-
 2 Es sind die folgenden Randdaten des Fernmeldeverkehrs, der über den überwach-
 
 ten Netzzugangsdienst gesendet oder empfangen wird, in Echtzeit zu übermitteln:
@@ -2125,6 +2129,8 @@ Target benutzten Zelle beziehungsweise des vom Target benutzten WLANZugangspunkt
 
 3 Die Standortangaben bestehen aus:
 
+28
+
 a.
 
 den Identifikatoren oder einer Kombination von Identifikatoren (z. B. CGI,
@@ -2140,6 +2146,10 @@ von geografischen Koordinaten und dem zugehörigen Unsicherheitswert
 oder in Form von Polygonen unter Angabe der geografischen Koordinaten
 jedes Polygonpunktes sowie soweit verfügbar dem Typ der benutzten Mobilfunktechnologie; oder
 
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+780.11
+
 c.
 
 soweit verfügbar, anderen Angaben zum Standort des Targets oder der Zelle
@@ -2152,11 +2162,6 @@ von Inhalten und Randdaten bei Netzzugangsdiensten
 
 Der Überwachungstyp RT_23_NA_CC_IRI umfasst die Echtzeitüberwachung eines
 Netzzugangsdienstes. Es sind der Inhalt des Fernmeldeverkehrs, der über den überwachten Netzzugangsdienst gesendet oder empfangen wird, sowie die diesbezüglichen Randdaten gemäss Artikel 54 Absätze 2 und 3 in Echtzeit zu übermitteln.
-28
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-780.11
 
 9. Abschnitt: Typen der Echtzeitüberwachung von Anwendungen
 Art. 56
@@ -2175,10 +2180,8 @@ das Datum und die Uhrzeit von Anmelde- beziehungsweise Abmeldevorgängen und der
 
 b.
 
-die verwendeten AAA-Informationen der überwachten Dienste und die
-Informationen über Registrierungs- und Subskriptionsereignisse sowie die
-entsprechenden Antworten, insbesondere der Teilnehmeridentifikator (z. B.
-SIP URI, IMPI), bei Mobilfunk die IMSI sowie – soweit zutreffend – die
+die verwendeten AAA-Informationen der überwachten Dienste und die Informationen über Registrierungs- und Subskriptionsereignisse sowie die entsprechenden Antworten, insbesondere der Teilnehmeridentifikator (z. B. SIP
+URI, IMPI), bei Mobilfunk die IMSI sowie – soweit zutreffend – die
 IP-Adressen und Portnummern des Clients und des Servers sowie die Angaben zum benutzten Protokoll;
 
 c.
@@ -2200,22 +2203,28 @@ ihres Endes,
 2. die Adressierungselemente (z. B. MSISDN, E.164-Nummer, SIP URI,
 IMPU) aller Kommunikationsteilnehmenden und deren Rolle,
 3. die tatsächliche bekannte Zieladresse und die zwischengeschalteten verfügbaren Adressen, falls die Kommunikation oder der Kommunikationsversuch um- oder weitergeleitet wird,
-4. die eindeutigen Geräteidentifikatoren gemäss internationalen Standards
-der Endgeräte der überwachten Dienste (z. B. IMEI, MAC-Adresse),
-5. die anderen verfügbaren Identifikatoren,
-6. die Ursache für die Beendigung der Kommunikation oder deren Nichtzustandekommen oder für die technische Änderung,
-7. die Signalisierungsinformationen zu Zusatzdiensten (z. B. Konferenzschaltung, Anrufumleitung, DTMF),
-8. der Status der Kommunikation oder des Kommunikationsversuches,
-9. bei ortsunabhängigen Diensten zusätzlich die verfügbaren momentanen
-Standortangaben des Targets oder der vom Target benutzten Zelle be-
-
 29
 
 780.11
 
 Überwachung
 
-ziehungsweise des vom Target benutzten WLAN-Zugangspunktes gemäss Absatz 2.
+4.
+5.
+6.
+7.
+8.
+9.
+
+die eindeutigen Geräteidentifikatoren gemäss internationalen Standards
+der Endgeräte der überwachten Dienste (z. B. IMEI, MAC-Adresse),
+die anderen verfügbaren Identifikatoren,
+die Ursache für die Beendigung der Kommunikation oder deren Nichtzustandekommen oder für die technische Änderung,
+die Signalisierungsinformationen zu Zusatzdiensten (z. B. Konferenzschaltung, Anrufumleitung, DTMF),
+der Status der Kommunikation oder des Kommunikationsversuches,
+bei ortsunabhängigen Diensten zusätzlich die verfügbaren momentanen
+Standortangaben des Targets oder der vom Target benutzten Zelle beziehungsweise des vom Target benutzten WLAN-Zugangspunktes gemäss Absatz 2.
+
 2 Die Standortangaben bestehen aus:
 
 a.
@@ -2228,9 +2237,7 @@ dem Typ der benutzten Mobilfunktechnologie;
 b.
 
 der vom Netzwerk bestimmten Position des Targets, zum Beispiel in Form
-von geografischen Koordinaten und dem zugehörigen Unsicherheitswert
-oder in Form von Polygonen unter Angabe der geografischen Koordinaten
-jedes Polygonpunktes sowie dem Typ der benutzten Mobilfunktechnologie;
+von geografischen Koordinaten und dem zugehörigen Unsicherheitswert oder in Form von Polygonen unter Angabe der geografischen Koordinaten jedes Polygonpunktes sowie dem Typ der benutzten Mobilfunktechnologie;
 oder
 
 c.
@@ -2256,12 +2263,15 @@ Der Überwachungstyp RT_26_EMAIL_IRI umfasst die Echtzeitüberwachung eines
 E-Mail-Dienstes. Es sind die folgenden Randdaten des Fernmeldeverkehrs, der über
 den überwachten Dienst gesendet, bearbeitet oder empfangen wird, in Echtzeit zu
 übermitteln:
+a.
 
 30
 
-a.
-
 das Datum und die Uhrzeit von Anmelde- beziehungsweise Abmeldevorgängen und deren Status;
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+780.11
 
 b.
 
@@ -2277,21 +2287,13 @@ d.
 das Datum, die Uhrzeit, die Datenmenge, die E-Mail-Adressen des Absenders und der Empfänger der Nachricht sowie die IP-Adressen und Portnummern der sendenden und empfangenden E-Mail-Server bei den folgenden
 Ereignissen:
 1. Senden oder Weiterleiten einer Nachricht,
+2. Empfangen einer Nachricht,
+3. Bearbeiten einer Nachricht in der Mailbox,
+4. Herunterladen einer Nachricht von der Mailbox,
+5. Hochladen einer Nachricht auf die Mailbox.
 
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-2.
-3.
-4.
-5.
 Art. 59
 
-780.11
-
-Empfangen einer Nachricht,
-Bearbeiten einer Nachricht in der Mailbox,
-Herunterladen einer Nachricht von der Mailbox,
-Hochladen einer Nachricht auf die Mailbox.
 Überwachungstyp RT_27_EMAIL_CC_IRI: Echtzeitüberwachung
 von Inhalten und Randdaten bei E-Mail-Diensten
 
@@ -2332,6 +2334,12 @@ sofern verfügbar, der eindeutige Geräteidentifikator des benutzten Endgeräts
 des Targets, gemäss internationalen Standards (z. B. MAC-Adresse, IMEI
 bei Mobilfunk);
 
+31
+
+780.11
+
+Überwachung
+
 f.
 
 sofern verfügbar, die jeweiligen Datenmengen, welche innerhalb der Sitzung
@@ -2343,21 +2351,10 @@ bei Netzzugang über Mobilfunk: die GPRS- beziehungsweise EPSInformationen (insb
 während der Sitzung. Falls bekannt sind zusätzliche Standortinformationen
 aus der Seeschifffahrt oder der Luftfahrt zu übermitteln:
 1. die Zell- und Gebietsidentifikatoren sowie die geografischen Koordinaten, die Postadressen und gegebenenfalls die Hauptstrahlungsrichtungen der vom Target benutzten Zellen, oder
-
-31
-
-780.11
-
-Überwachung
-
-2.
-
-3.
-
-die vom Netzwerk bestimmten Positionen des Targets (z. B. in Form
+2. die vom Netzwerk bestimmten Positionen des Targets (z. B. in Form
 von geografischen Koordinaten und dem zugehörigen Unsicherheitswert oder in Form von Polygonen unter Angabe der geografischen Koordinaten jedes Polygonpunktes) sowie die zugehörigen Postadressen,
 oder
-andere Angaben zu den Standorten des Targets oder der von diesem
+3. andere Angaben zu den Standorten des Targets oder der von diesem
 benutzten Zellen, gemäss internationalen Standards sowie die zugehörigen Postadressen;
 
 h.
@@ -2397,7 +2394,11 @@ c.
 
 der Grund für das Ende der Kommunikation oder des Kommunikationsversuches;
 
+Überwachung des Post- und Fernmeldeverkehrs. V
+
 d.
+
+780.11
 
 bei Mobilfunk (bei Multimediadiensten soweit verfügbar): die IMEI des benutzten Endgeräts des Targets und die IMSI des Targets;
 
@@ -2415,23 +2416,13 @@ g.
 bei Mobilfunk: die Standortangaben der vom Target benutzten Zelle zu Beginn und am Ende der Kommunikation oder des Kommunikationsversuches.
 Falls bekannt sind zusätzliche Standortinformationen aus der Seeschifffahrt
 oder der Luftfahrt zu übermitteln:
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-1.
-2.
-
-3.
-
-780.11
-
-die Zell- und Gebietsidentifikatoren, die geografischen Koordinaten
+1. die Zell- und Gebietsidentifikatoren, die geografischen Koordinaten
 und gegebenenfalls die Hauptstrahlungsrichtungen und die Postadresse,
 oder
-die vom Netzwerk bestimmten Positionen des Targets (z. B. in Form
-von geografischen Koordinaten und dem zugehörigen Unsicherheitswert oder in Form von Polygonen unter Angabe der geografischen
-Koordinaten jedes Polygonpunktes) sowie die zugehörigen Postadressen, oder
-andere Angaben zu den Standorten des Targets oder der von diesem
+2. die vom Netzwerk bestimmten Positionen des Targets (z. B. in Form
+von geografischen Koordinaten und dem zugehörigen Unsicherheitswert oder in Form von Polygonen unter Angabe der geografischen Koordinaten jedes Polygonpunktes) sowie die zugehörigen Postadressen,
+oder
+3. andere Angaben zu den Standorten des Targets oder der von diesem
 benutzten Zellen, gemäss internationalen Standards sowie die zugehörigen Postadressen;
 
 h.
@@ -2458,24 +2449,24 @@ Target benutzten Zelle gemäss Buchstabe g, oder
 – bei Netzzugang über WLAN: die verfügbaren Standortangaben
 des vom Target benutzten WLAN-Zugangspunktes (geografische
 Koordinaten, Postadresse), oder
-– bei Festnetz-Zugang: die verfügbare Postadresse des vom Target
-benutzten Zugangs.
-
-Art. 62
-
-Überwachungstyp HD_30_EMAIL: rückwirkende Überwachung
-von Randdaten bei E-Mail-Diensten
-
-Der Überwachungstyp HD_30_EMAIL umfasst die rückwirkende Überwachung
-von Randdaten eines E-Mail-Dienstes. Es sind die folgenden Randdaten des vergangenen Fernmeldeverkehrs, der über den überwachten Dienst gesendet, bearbeitet
-oder empfangen wurde, zu übermitteln:
-
 33
 
 780.11
 
 Überwachung
 
+–
+
+Art. 62
+
+bei Festnetz-Zugang: die verfügbare Postadresse des vom Target
+benutzten Zugangs.
+Überwachungstyp HD_30_EMAIL: rückwirkende Überwachung
+von Randdaten bei E-Mail-Diensten
+
+Der Überwachungstyp HD_30_EMAIL umfasst die rückwirkende Überwachung
+von Randdaten eines E-Mail-Dienstes. Es sind die folgenden Randdaten des vergangenen Fernmeldeverkehrs, der über den überwachten Dienst gesendet, bearbeitet
+oder empfangen wurde, zu übermitteln:
 a.
 
 das Datum, die Uhrzeit, die Art des Ereignisses, die Teilnehmeridentifikatoren, gegebenenfalls die Alias-Adressen, die Sender- und Empfängeradressen, das verwendete Protokoll, die IP-Adressen des Servers und des Clients
@@ -2497,11 +2488,13 @@ die Lieferung der MSISDN, der IMSI, der IMEI (falls vorhanden), des Typs der
 Mobilfunktechnologie, des Frequenzbandes, des eindeutigen Identifikators des
 Mobilfunknetzes, des Datums und der Uhrzeit der letzten festgestellten Aktivität
 sowie einer der folgenden, zur Standortbestimmung notwendigen Angaben:
+
+34
+
 a.
 
 die Angaben über die dabei benutzte Zelle: der Identifikator oder eine Kombination von Identifikatoren (z. B. CGI, ECGI, SAI, RAI, TAI), die Postadresse, die Hauptstrahlungsrichtung beziehungsweise bei komplexen Zellen
-die Hauptstrahlungsrichtungen und die Art der Zelle, die geografischen
-Koordinaten;
+die Hauptstrahlungsrichtungen und die Art der Zelle, die geografischen Koordinaten;
 
 b.
 
@@ -2514,7 +2507,11 @@ c.
 die Postadresse und andere standardisierte, vom Netzwerk bestimmte Angaben zur Position des Endgerätes bei der letzten Aktivität oder zum Standort
 der dabei benutzten Zelle.
 
+Überwachung des Post- und Fernmeldeverkehrs. V
+
 Art. 64
+
+780.11
 
 Überwachungstyp AS_32_PREP_COV: Netzabdeckungsanalyse
 in Vorbereitung eines Antennensuchlaufs
@@ -2525,13 +2522,6 @@ tung des Antennensuchlaufs gemäss Artikel 66. Sie wird durch die FDA durchgefü
 zu ermitteln, welche den durch die anordnende Behörde in Form geografischer
 Koordinaten oder mittels Postadresse bezeichneten Standort, gegebenenfalls unter
 Berücksichtigung weiterer Angaben (z. B. Tageszeit, Witterung, Wochentag, Standort innerhalb oder ausserhalb eines Gebäudes) am wahrscheinlichsten abdecken.
-
-34
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-780.11
-
 2 Die FDA liefert dem Dienst ÜPF eine Liste der Zell-Identifikatoren (z. B. CGI,
 
 ECGI) beziehungsweise BSSID der ermittelten Mobilfunkzellen beziehungsweise
@@ -2586,6 +2576,11 @@ WLAN-Zugangspunkt während eines Zeitraumes von bis zu zwei Stunden stattgefunde
 2 Die FDA übermittelt die aus Absatz 1 resultierenden Randdaten des vergangenen
 
 Fernmeldeverkehrs gemäss Artikel 60 und 61.
+35
+
+780.11
+
+Überwachung
 
 11. Abschnitt: Notsuche und Fahndung
 Art. 67
@@ -2596,12 +2591,6 @@ Für die Notsuche gemäss Artikel 35 BÜPF können die folgenden Überwachungsty
 a.
 
 der Typ EP_35_PAGING: die Bestimmung der letzten durch die Mobilfunkanbieterin festgestellten Aktivität (Netzzugangsdienste sowie Telefonie- und
-35
-
-780.11
-
-Überwachung
-
 Multimediadienste) des mobilen Endgerätes der vermissten oder einer dritten Person und die Lieferung der MSISDN, der IMSI, der IMEI (falls vorhanden), des Typs der Mobilfunktechnologie, des Frequenzbandes, des eindeutigen Identifikators des Mobilfunknetzes, des Datums und der Uhrzeit
 der letzten festgestellten Aktivität sowie einer der folgenden, zur Standortbestimmung notwendigen Angaben:
 1. die Angaben über die dabei benutzte Zelle: der Identifikator oder eine
@@ -2615,6 +2604,7 @@ oder in Form eines Polygons unter Angabe der geografischen Koordinaten jedes Pol
 3. die Postadresse und andere standardisierte, vom Netzwerk bestimmte
 Angaben zur Position des Endgerätes bei der letzten Aktivität oder zum
 Standort der dabei benutzten Zelle;
+
 b.
 
 der Typ EP_36_RT_CC_IRI (Echtzeitüberwachung von Inhalten und Randdaten): die Kombination der Überwachungstypen gemäss Artikel 55 (Netzzugangsdienste) und gemäss Artikel 57 (Telefonie- und Multimediadienste);
@@ -2639,6 +2629,10 @@ ist:
 
 36
 
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+780.11
+
 a.
 
 einer der Überwachungstypen der Echtzeitüberwachung von Inhalten und
@@ -2655,11 +2649,7 @@ c.
 einer der Überwachungstypen der rückwirkenden Überwachung gemäss den
 Artikeln 60–63;
 
-Überwachung des Post- und Fernmeldeverkehrs. V
-
 d.
-
-780.11
 
 der Antennensuchlauf gemäss Artikel 66 und die entsprechenden Vorbereitungen gemäss Artikel 64 und 65.
 
@@ -2694,8 +2684,12 @@ dem Dienst ÜPF:
 1. die Mitwirkungspflichtigen mit der Durchführung einer Überwachungsmassnahme zu beauftragen,
 2. ein Auskunftsgesuch an die Mitwirkungspflichtigen weiterzuleiten und
 deren Antworten an die anfragende Behörde zu übermitteln;
+37
 
+780.11
 c.
+
+Überwachung
 
 den berechtigten Behörden ein Auskunftsgesuch beim Dienst ÜPF einzureichen.
 
@@ -2705,24 +2699,18 @@ durch einen Online-Zugriff auf das Verarbeitungssystem des Dienstes ersetzen und
 einen elektronischen Genehmigungsprozess für genehmigungspflichtige Anordnungen einführen. Die elektronischen Formulare werden weiterhin gebraucht, wenn der
 Online-Zugriff auf das Verarbeitungssystem aus technischen Gründen nicht möglich
 oder das Verarbeitungssystem ausgefallen ist.
-37
-
-780.11
-
-Überwachung
-
 Art. 72
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 31. Oktober 20019 über die Überwachung des Post- und
+Die Verordnung vom 31. Oktober 200110 über die Überwachung des Post- und
 Fernmeldeverkehrs wird aufgehoben.
 Art. 73
 
 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. und 2. …10
+1. und 2. …11
 Art. 74
 
 Übergangsbestimmungen
@@ -2752,13 +2740,23 @@ Identifikation der Teilnehmenden (Art. 19) und die Erfassung von Angaben zur
 Person bei Mobilfunkdiensten (Art. 20) umzusetzen.
 5 Spätestens 6 Monate nach Inkrafttreten dieser Verordnung passen die FDA, ausser
 
-jenen mit reduzierten Überwachungspflichten gemäss Artikel 51, und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Überwachungspflichten gemäss Artikel 52 ihre Systeme an, um die Auskünfte gemäss den Artikeln 38 und 39 erteilen zu können.
-6 Spätestens 24 Monate nach Inkrafttreten dieser Verordnung:
+jenen mit reduzierten Überwachungspflichten gemäss Artikel 51, und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Überwachungs-
 
-9
 10
+11
 
 38
+
+[AS 2001 3111, 2004 1431 2021 Art. 7 3383, 2006 4705 Ziff. II 77, 2007 4029,
+2011 5955, 2016 4337 Ziff. II, 2017 4151 Anhang 4 Ziff. II 11]
+Die Änderungen können unter AS 2018 147 konsultiert werden.
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+780.11
+
+pflichten gemäss Artikel 52 ihre Systeme an, um die Auskünfte gemäss den Artikeln 38 und 39 erteilen zu können.
+6 Spätestens 24 Monate nach Inkrafttreten dieser Verordnung:
 
 a.
 
@@ -2771,17 +2769,9 @@ müssen die FDA ihre vorhandenen Systeme technisch so anpassen, dass die
 Daten der E-Mail-Dienste gemäss den Artikeln 58, 59 und 62 geliefert werden können. Bis dahin haben sie die Daten der E-Mail-Dienste wie bisher zu
 liefern.
 
-[AS 2001 3111, 2004 1431 2021 Art. 7 3383, 2006 4705 Ziff. II 77, 2007 4029,
-2011 5955, 2016 4337 Ziff. II, 2017 4151 Anhang 4 Ziff. II 11]
-Die Änderungen können unter AS 2018 147 konsultiert werden.
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-780.11
-
 7 Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm
 
-FMÜ11 beschafft wird:
+FMÜ12 beschafft wird:
 a.
 
 kann der Dienst ÜPF die Statistiken (Art. 12) noch nach bisherigem Recht
@@ -2812,7 +2802,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2018 in Kraft.
 
-11
+12
 
 BBl 2015 3033
 

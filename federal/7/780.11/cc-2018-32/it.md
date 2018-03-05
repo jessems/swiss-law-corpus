@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordinanza del 15 novembre 2017 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180301-it-pdf-a.pdf"
+version: "2018-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.11
 
 (OSCPT)
-del 15 novembre 2017 (Stato 1° marzo 2018)
+del 15 novembre 2017 (Stato 6 marzo 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 18 marzo 20161 sulla sorveglianza della corrispondenza
@@ -1607,12 +1607,12 @@ Art. 42
 
 780.11
 
-Tipo di informazione IR_13_MSG: informazioni su utenti di servizi
-di posta elettronica
+Tipo di informazione IR_13_EMAIL: informazioni su utenti di
+servizi di posta elettronica
 
-1 Il tipo di informazione IR_13_MSG comprende su utenti di servizi di posta elet-
+1 Il tipo di informazione IR_13_ EMAIL comprende su utenti di servizi di posta
 
-tronica:
+elettronica:
 a.
 
 se disponibile, l’identificativo univoco dell’utente (p. es. il numero cliente);
@@ -1813,7 +1813,7 @@ gli indirizzi di fatturazione (numero civico, via, casella postale, numero posta
 disponga.
 3 La domanda di informazioni precisa il periodo a cui si riferisce la richiesta. Con-
 
-tiene almeno uno dei seguenti criteri di ricerca:
+tiene almeno uno dei seguenti criteri di ricerca:9
 a.
 
 l’identificativo dell’utente (p. es. il numero cliente);
@@ -1841,6 +1841,9 @@ Tipo di informazione IR_18_ID: copia del documento di identità
 1 Il tipo di informazione IR_18_ID comprende la trasmissione di una copia elettroni-
 
 ca del documento di identità dell’utente registrato conformemente all’articolo 20.
+9
+
+La correzione del 6 mar. 2018 concerne soltanto il testo francese (RU 2018 989).
 
 23
 
@@ -2274,7 +2277,8 @@ Art. 57
 Misure di sorveglianza
 
 Tipo di sorveglianza RT_25_TEL_CC_IRI: sorveglianza in tempo
-reale di contenuti e metadati per i servizi di telefonia e multimedia
+reale dei contenuti e dei metadati per i servizi di telefonia e
+multimedia
 
 Il tipo di sorveglianza RT_25_TEL_CC_IRI comprende la sorveglianza in tempo
 reale di un servizio di telefonia e multimedia e, se del caso, dei servizi convergenti,
@@ -2318,12 +2322,19 @@ posta elettronica di mittente e destinatario per i seguenti eventi:
 Art. 59
 
 Tipo di sorveglianza RT_27_EMAIL_CC_IRI: sorveglianza in
-tempo reale di contenuto e metadati per servizi di posta elettronica
+tempo reale dei contenuti e dei metadati per servizi di posta
+elettronica
 
 Il tipo di sorveglianza RT_27_EMAIL_CC_IRI comprende la sorveglianza in tempo
 reale di un servizio di posta elettronica. Devono essere trasmessi in tempo reale il
 contenuto del traffico delle telecomunicazioni, inviato, trattato o ricevuto tramite il
 servizio sorvegliato, e i relativi metadati secondo l’articolo 58.
+
+30
+
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
+
+780.11
 
 Sezione 10: Tipi di sorveglianza retroattiva
 Art. 60
@@ -2332,12 +2343,6 @@ Tipo di sorveglianza HD_28_NA: sorveglianza retroattiva dei
 metadati per i servizi di accesso alla rete
 
 Il tipo di sorveglianza HD_28_NA comprende la sorveglianza retroattiva dei metadati di un servizio di accesso alla rete. Devono essere trasmessi i seguenti metadati
-30
-
-Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
-
-780.11
-
 del traffico delle telecomunicazioni inviato o ricevuto tramite il servizio di accesso
 alla rete sorvegliato:
 a.
@@ -2384,6 +2389,12 @@ disponibili sull’identificazione dell’utente (numero di telefono, indirizzo
 MAC, IMSI, identificativo dell’utente impiegato per l’autentificazione e
 password) e l’indirizzo IP del punto di accesso WLAN. Se disponibili, devono essere trasmesse informazioni complementari relative alla localizzazione provenienti dalla navigazione marittima o aerea;
 
+31
+
+780.11
+
+Misure di sorveglianza
+
 i.
 
 in caso di accesso alla rete fissa: gli elementi d’indirizzo dell’accesso alla
@@ -2395,12 +2406,6 @@ Tipo di sorveglianza HD_29_TEL: sorveglianza retroattiva dei
 metadati per i servizi di telefonia e multimedia
 
 Il tipo di sorveglianza HD_29_TEL comprende la sorveglianza retroattiva dei metadati di un servizio di telefonia e multimedia e, se del caso, dei servizi convergenti, in
-31
-
-780.11
-
-Misure di sorveglianza
-
 particolare SMS, MMS e segreteria vocale. Devono essere trasmessi i seguenti
 metadati delle comunicazioni e dei tentativi di comunicazione dei servizi sorvegliati:
 
@@ -2459,29 +2464,30 @@ iniziatore, identificativo del correlativo di accesso), e
 i.
 
 per i servizi multimedia: le informazioni sull’accesso alla rete del target:
-1. il tipo di accesso,
-2. la classe di accesso,
-3. se le informazioni sull’accesso alla rete provengono dalla rete, e
-4. i dati di localizzazione relativi all’accesso alla rete all’inizio e alla fine
-della sessione multimediale nonché, se disponibili, durante la sessione
-multimediale:
 
 Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
 
-–
-–
-–
+1.
+2.
+3.
+4.
 
 Art. 62
 
 780.11
 
-per l’accesso alla rete via rete di telefonia mobile; i dati di localizzazione della cella utilizzata dal target secondo la lettera g, o
-per l’accesso alla rete via WLAN: i dati di localizzazione disponibili del punto di accesso WLAN utilizzato dal target (coordinate
+il tipo di accesso,
+la classe di accesso,
+se le informazioni sull’accesso alla rete provengono dalla rete, e
+i dati di localizzazione relativi all’accesso alla rete all’inizio e alla fine
+della sessione multimediale nonché, se disponibili, durante la sessione
+multimediale:
+– per l’accesso alla rete via rete di telefonia mobile; i dati di localizzazione della cella utilizzata dal target secondo la lettera g, o
+– per l’accesso alla rete via WLAN: i dati di localizzazione disponibili del punto di accesso WLAN utilizzato dal target (coordinate
 geografiche, indirizzo postale), o
-per l’accesso alla rete fissa: l’indirizzo postale disponibile
+– per l’accesso alla rete fissa: l’indirizzo postale disponibile
 dell’accesso utilizzato dal target.
-Tipo di sorveglianza HD_30_EMAIL: sorveglianza retroattiva di
+Tipo di sorveglianza HD_30_EMAIL: sorveglianza retroattiva dei
 metadati per servizi di posta elettronica
 
 Il tipo di sorveglianza HD_30_EMAIL comprende la sorveglianza retroattiva dei
@@ -2518,6 +2524,12 @@ le indicazioni della cella usata: l’identificativo o una combinazione di ident
 di trasmissione o, per le celle complesse, la direzione di trasmissione e il tipo
 di cella, le coordinate geografiche;
 
+33
+
+780.11
+
+Misure di sorveglianza
+
 b.
 
 l’indirizzo postale e la posizione del terminale determinata dalla rete al momento dell’ultima attività, ad esempio sotto forma di coordinate geografiche
@@ -2528,11 +2540,6 @@ c.
 
 l’indirizzo postale e altre indicazioni standardizzate determinate dalla rete
 sulla posizione dell’apparecchiatura terminale al momento dell’ultima attività oppure sulla localizzazione della cella usata.
-33
-
-780.11
-
-Misure di sorveglianza
 
 Art. 64
 
@@ -2587,7 +2594,14 @@ se del caso, il nome della rete mobile utilizzata.
 co delle telecomunicazioni, le celle radio o i punti di accesso WLAN pubblici usati
 all’inizio e alla fine delle comunicazioni di riferimento e degli accessi di riferimento
 alla rete di cui al capoverso 2 e di trasmettergli l’elenco di cui al capoverso 2 completo di identificativi della cella (p. es. CGI, ECGI) oppure dei BSSID.
+
+34
+
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
+
 Art. 66
+
+780.11
 
 Tipo di sorveglianza AS_34: ricerca per zona di copertura
 dell’antenna
@@ -2597,13 +2611,6 @@ dell’antenna
 comunicazioni, i tentativi di comunicazione e gli accessi alla rete che hanno avuto
 luogo in un periodo da una a due ore mediante una determinata cella radio o un
 determinato punto di accesso WLAN pubblico.
-
-34
-
-Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
-
-780.11
-
 2 Il FST trasmette i metadati del traffico delle telecomunicazioni secondo gli artico-
 
 li 60 e 61 risultanti dal capoverso 1.
@@ -2641,23 +2648,21 @@ c.
 il tipo EP_37_RT_IRI (sorveglianza in tempo reale di metadati): la combinazione dei tipi di sorveglianza secondo l’articolo 54 (servizi di accesso alla
 rete) e secondo l’articolo 56 (servizi di telefonia e multimedia);
 
-d.
+35
 
-il tipo EP_38_HD (sorveglianza retroattiva di metadati): la combinazione dei
-tipi di sorveglianza secondo l’articolo 60 (servizi di accesso alla rete) e secondo l’articolo 61 (servizi di telefonia e multimedia).
+780.11
+d.
 
 Art. 68
 
+Misure di sorveglianza
+
+il tipo EP_38_HD (sorveglianza retroattiva di metadati): la combinazione dei
+tipi di sorveglianza secondo l’articolo 60 (servizi di accesso alla rete) e secondo l’articolo 61 (servizi di telefonia e multimedia).
 Ricerca di condannati
 
 Per la ricerca di condannati secondo l’articolo 36 LSCPT possono essere ordinati i
 seguenti tipi di sorveglianza, indicando nell’ordine di sorveglianza «ricerca di condannati» come motivo della sorveglianza (art. 49 cpv. 1 lett. e):
-35
-
-780.11
-
-Misure di sorveglianza
-
 a.
 
 uno dei tipi di sorveglianza in tempo reale dei contenuti e dei metadati per i
@@ -2699,14 +2704,20 @@ Esecuzione
 1 Il Servizio SCPT mette a disposizione i moduli e le interfacce che il servizio inte-
 
 ressato deve utilizzare. Ciò consente in particolare:
+a.
 
 36
 
-a.
-
 alle autorità che dispongono la sorveglianza di:
 1. trasmettere l’ordine di sorveglianza al Servizio SCPT,
-2. incaricare il Servizio SCPT di assegnare o modificare i diritti di accesso;
+
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
+
+2.
+
+780.11
+
+incaricare il Servizio SCPT di assegnare o modificare i diritti di accesso;
 
 b.
 
@@ -2715,11 +2726,7 @@ al Servizio SCPT di:
 sorveglianza,
 2. inoltrare alle persone obbligate a collaborare le domande di informazioni e trasmettere le relative risposte alle autorità richiedenti;
 
-Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
-
 c.
-
-780.11
 
 alle autorità legittimate di trasmettere una domanda di informazioni al Servizio SCPT.
 
@@ -2732,14 +2739,14 @@ Art. 72
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 31 ottobre 20019 sulla sorveglianza della corrispondenza postale e
+L’ordinanza del 31 ottobre 200110 sulla sorveglianza della corrispondenza postale e
 del traffico delle telecomunicazioni è abrogata.
 Art. 73
 
 Modifica di altri atti normativi
 
 Le ordinanze qui appresso sono modificate come segue:
-...10
+...11
 Art. 74
 
 Disposizioni transitorie
@@ -2763,16 +2770,8 @@ telecomunicazione finora assoggettati all’obbligo di notifica.
 4 Al più tardi tre mesi dopo l’entrata in vigore della presente ordinanza, i FST e i
 
 fornitori di servizi di comunicazione con obblighi di sorveglianza supplementari
-secondo l’articolo 22 adeguano i loro sistemi per attuare i nuovi requisiti quanto
-all’identificazione degli utenti (art. 19) e alla registrazione dei dati degli utenti dei
-servizi di telefonia mobile (art. 20).
-5 Al più tardi sei mesi dopo l’entrata in vigore della presente ordinanza, i FST,
-
-eccetto quelli con obblighi di sorveglianza ridotti secondo l’articolo 51, e i fornitori
-di servizi di comunicazione derivati con obblighi di sorveglianza supplementari
-secondo l’articolo 52 adeguano i loro sistemi per poter fornire le informazioni secondo gli articoli 38 e 39.
-9
 10
+11
 
 [RU 2001 3111, 2004 1431 2021 art. 7 3383, 2006 4705 n. II 77, 2007 4029, 2011 5955,
 2016 4337 n. II, 2017 4151 all. 4 n. II 11]
@@ -2784,6 +2783,14 @@ Le mod. possono essere consultate alla RU 2018 147.
 
 Misure di sorveglianza
 
+secondo l’articolo 22 adeguano i loro sistemi per attuare i nuovi requisiti quanto
+all’identificazione degli utenti (art. 19) e alla registrazione dei dati degli utenti dei
+servizi di telefonia mobile (art. 20).
+5 Al più tardi sei mesi dopo l’entrata in vigore della presente ordinanza, i FST,
+
+eccetto quelli con obblighi di sorveglianza ridotti secondo l’articolo 51, e i fornitori
+di servizi di comunicazione derivati con obblighi di sorveglianza supplementari
+secondo l’articolo 52 adeguano i loro sistemi per poter fornire le informazioni secondo gli articoli 38 e 39.
 6 Al più tardi 24 mesi dopo l’entrata in vigore della presente ordinanza:
 
 a.
@@ -2799,7 +2806,7 @@ elettronica secondo la prassi seguita sino ad allora.
 
 7 Fino alla messa in esercizio del nuovo sistema di trattamento, acquistato con il
 
-programma STC11:
+programma STC12:
 a.
 
 il Servizio SCPT può allestire le statistiche (art. 12) secondo il diritto anteriore;
@@ -2829,7 +2836,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2018.
 
-11
+12
 
 38
 
