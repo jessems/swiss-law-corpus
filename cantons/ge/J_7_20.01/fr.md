@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2017-11-08"
-source: "https://www.lexfind.ch/tolv/177565/fr"
+version: "2018-03-07"
+source: "https://www.lexfind.ch/tolv/177566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -240,17 +240,21 @@ b) le regroupement des tâches administratives, telles que la facturation, le co
 les autres services techniques;
 c) la mise en place d'un pool de remplacement du personnel.
 2 Le département peut demander la mise en œuvre des mesures définies à l'alinéa 1 lors de la détermination du forfait socio-hôtelier retenu.
-Art. 33 Sous-traitance
-1 La sous-traitance est admise pour autant qu'elle respecte le principe d'économicité.
+Art. 33(5) Sous-traitance
+1 La sous-traitance n'est admise que dans les cas ci-dessous et pour autant qu'elle respecte le principe d'économicité.
 2 En application de l'article 27 de la loi, le département se fonde sur les principes suivants pour examiner les prestations sous-traitées :
-a) les prestations de soins ne peuvent être durablement sous-traitées;
-b) les autres prestations ne peuvent être sous-traitées qu'à des employeurs certifiant :
+a) les prestations de soins ne peuvent être externalisées ni durablement sous-traitées;
+b) seules les prestations relatives à la confection des repas et au traitement du linge plat et du linge de forme peuvent être externalisées ou sous-traitées, à la condition que les
+employeurs certifient :
 1° que la couverture du personnel en matière d'assurances sociales est garantie conformément à la législation en vigueur et qu'ils sont à jour avec le paiement de leurs
 cotisations,
 2° qu'ils sont liés par la convention collective de travail de leur branche applicable à Genève ou qu'ils ont signé, auprès de l'office cantonal de l'inspection et des relations du
 travail, un engagement à respecter les usages de leur profession en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en matière de retraite, de
-perte de gain en cas de maladie, d'assurance-accident et d'allocations familiales,
-3° qu'ils présentent des garanties quant à leur capacité économique et financière.
+perte de gain en cas de maladie, d'assurance-accidents et d'allocations familiales,
+3° qu'ils présentent des garanties quant à leur capacité économique et financière;
+c) dans le cas d'une sous-traitance ou d'une externalisation des prestations visées à la lettre b, l'établissement garantit qu'il n'a pas d'intérêt économique avec le fournisseur de
+prestations.
+3 Les principes ci-dessus ne sont pas applicables dans les structures mixtes reconnues comme telles par la direction générale de la santé.
 Art. 34 Organe de contrôle
 1 La directive de bouclement des états financiers et le mandat complémentaire établis par le département tiennent lieu de cahier des charges des contrôles à effectuer au sens de
 l'article 28, alinéa 1, de la loi.
@@ -264,10 +268,10 @@ d'application.(3)
 conditions dont dépend l'autorisation d'exploitation sont remplies.
 3 Cette surveillance porte sur l'organisation et le fonctionnement de l'encadrement nécessaires à la prise en charge des résidants.
 4 Les visites de contrôle sont en principe annoncées. Elles peuvent être inopinées si la situation le requiert.
+
 5 Les constatations et les injonctions documentées, y compris le calendrier des mesures à prendre, sont transmises à la direction de l'établissement, au médecin-répondant, ainsi qu'à
 la direction générale de la santé.(4)
 Art. 36 Instruction des réclamations
-
 La procédure de réclamation au sens des articles 32, alinéa 1, et 35 de la loi est précisée par une directive.
 
 Section 7 Surveillance de la gestion financière
@@ -295,6 +299,10 @@ Art. 41 Clause abrogatoire
 Le règlement d'application de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 15 décembre 1997, est abrogé.
 Art. 42 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er avril 2010.
+Art. 43(5) Disposition transitoire
+Modification du 28 février 2018 – Sous-traitance
+
+Les établissements et résidences ont un délai de 3 ans dès l’entrée en vigueur de la modification du 28 février 2018 pour s’y conformer.
 
 RSG
 
@@ -322,9 +330,14 @@ Entrée en vigueur
 02.07.2014
 08.11.2017
 
+28.02.2018
+
+07.03.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 3. n.t. : 9/2, 15/2d, 18/1, 20/3, 35/1
 4. n.t. : 2, 4/3, 5/1, 5/3, 6/1, 10/1, 11/2, 12/1, 13/3, 15/1, 20/3, 22/2, 35/5, 38/1, 39/1, 40;
 a. : 32/3
+5. n. : 43; n.t. : 33
