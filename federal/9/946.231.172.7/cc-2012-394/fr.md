@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2017-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20171003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20171003-fr-pdf-a.pdf"
+version: "2018-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20180307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20180307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 3 octobre 2017)
+du 8 juin 2012 (Etat le 7 mars 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -1610,8 +1610,8 @@ par les sanctions financières
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 583 1369 3675, 2014 1891 2477
 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
-2017 2169 3399 3743 3885 5139). L’annexe peut être commandée au SECO, secteur
-Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+2017 2169 3399 3743 3885 5139, 2018 995). L’annexe peut être commandée au SECO,
+secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
 Economie extérieure et Coopération économique > Relations économiques > Contrôles à
 l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
 
