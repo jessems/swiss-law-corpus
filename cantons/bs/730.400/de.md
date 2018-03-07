@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.400"
 title: "Verordnung über den Abbruch und die Zweckentfremdung von Wohnraum"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.400/versions/2989/show_as_json"
+version: "2018-03-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.400/versions/4370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Abbruch und die Zweckentfremdung von Wohnraum
 
 (VAZW)
 
-Vom 17. Juni 2014 (Stand 1. Juli 2014)
+Vom 17. Juni 2014 (Stand 8. März 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 5 Gleich viel Wohnraum (§ 7 Abs. 3 lit. a WRFG)
 
-<sup>1</sup> Mindestens gleich viel Wohnraum entsteht, wenn die Nettogeschossfläche des Neubaus gleich oder grösser ist als diejenige des abzureissenden Gebäudes.
+<sup>1</sup> Mindestens gleich viel Wohnraum entsteht, wenn die Hauptnutzfläche des Neubaus gleich oder grösser ist als diejenige des abzureissenden Gebäudes. \*
 
 ###### § 6 Gleichbleibender Anteil der Wohnnutzung (§ 7 Abs. 3 lit. b WRFG)
 
@@ -100,12 +100,14 @@ KB 21.06.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 17.06.2014 | 01.07.2014 | Erlass | Erstfassung | KB 21.06.2014 |
+| 27.02.2018 | 08.03.2018 | § 5 Abs. 1 | geändert | KB 03.03.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.06.2014 | 01.07.2014 | Erstfassung | KB 21.06.2014 |
+| § 5 Abs. 1 | 27.02.2018 | 08.03.2018 | geändert | KB 03.03.2018 |
 
 [^1]: SG 861.500.
 [^2]: Die Änderungen werden hier nicht abgedruckt.
