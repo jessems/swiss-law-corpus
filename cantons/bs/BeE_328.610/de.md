@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 328.610"
 title: "Reglement betreffend die Zahnpflege bei Kindern"
 lang: "de"
-version: "2013-06-02"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20328.610/versions/2621/show_as_json"
+version: "2018-03-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20328.610/versions/4368/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5120"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ BeE 328.610
 
 Reglement betreffend die Zahnpflege bei Kindern (Zahnpflegereglement)
 
-Vom 24. Januar 1995 (Stand 2. Juni 2013)
+Vom 24. Januar 1995 (Stand 8. März 2018)
 
 Der Gemeinderat Bettingen,
 
-gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei Kindern vom 13. Dezember 1994[^1], erlässt folgendes Reglement, wobei Personen- und Funktionsbezeichnungen soweit erforderlich beide Geschlechter einschliessen:
+gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei Kindern vom 13. Dezember 1994[^1], \*
+
+beschliesst:
 
 ###### § 1 \* Aufgabe
 
@@ -61,7 +63,7 @@ gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei Kindern vo
 
 ###### § 6 Härtefälle
 
-<sup>1</sup> Die zuständige Ressortvorsteherin oder der zuständige Ressortvorsteher kann auf Antrag in Härtefällen aus medizinischen und/oder sozialen Gründen weitere Reduktionen oder Kostenerlasse gewähren. \*
+<sup>1</sup> Die zuständige Bereichsleiterin oder der zuständige Bereichsleiter kann auf Antrag in Härtefällen aus medizinischen und/oder sozialen Gründen weitere Reduktionen oder Kostenerlasse gewähren. \*
 
 <sup>2</sup> Entsprechende Reduktionsgesuche sind zu begründen und müssen in der Regel vor Behandlungsbeginn eingereicht werden.
 
@@ -84,21 +86,23 @@ KB 15.02.1995
 | 27.05.2013 | 02.06.2013 | § 4 | totalrevidiert | - |
 | 27.05.2013 | 02.06.2013 | § 5 Abs. 1 | geändert | - |
 | 27.05.2013 | 02.06.2013 | § 5 Abs. 1, lit. c) | geändert | - |
-| 27.05.2013 | 02.06.2013 | § 6 Abs. 1 | geändert | - |
 | 27.05.2013 | 02.06.2013 | § 7 | aufgehoben | - |
+| 26.02.2018 | 08.03.2018 | Ingress | geändert | KB 03.03.2018 |
+| 26.02.2018 | 08.03.2018 | § 6 Abs. 1 | geändert | KB 03.03.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.01.1995 | 01.01.1995 | Erstfassung | KB 15.02.1995 |
+| Ingress | 26.02.2018 | 08.03.2018 | geändert | KB 03.03.2018 |
 | § 1 | 27.05.2013 | 02.06.2013 | totalrevidiert | - |
 | § 2 | 27.05.2013 | 02.06.2013 | totalrevidiert | - |
 | § 3 | 27.05.2013 | 02.06.2013 | totalrevidiert | - |
 | § 4 | 27.05.2013 | 02.06.2013 | totalrevidiert | - |
 | § 5 Abs. 1 | 27.05.2013 | 02.06.2013 | geändert | - |
 | § 5 Abs. 1, lit. c) | 27.05.2013 | 02.06.2013 | geändert | - |
-| § 6 Abs. 1 | 27.05.2013 | 02.06.2013 | geändert | - |
+| § 6 Abs. 1 | 26.02.2018 | 08.03.2018 | geändert | KB 03.03.2018 |
 | § 7 | 27.05.2013 | 02.06.2013 | aufgehoben | - |
 
 [^1]: BeE 328.600.
