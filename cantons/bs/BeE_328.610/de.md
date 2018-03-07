@@ -3,152 +3,108 @@ jurisdiction: "BS"
 number: "BeE 328.610"
 title: "Reglement betreffend die Zahnpflege bei Kindern"
 lang: "de"
-version: "2013-06-02"
-source: "https://www.lexfind.ch/tolv/22461/de"
+version: "2018-03-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20328.610/versions/4368/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5120"
-format: "pdf"
+format: "lexwork"
 ---
 
-Zahnpflegereglement
-
 BeE 328.610
 
-Reglement betreffend die Zahnpflege bei Kindern
-(Zahnpflegereglement)
-Vom 24. Januar 1995 (Stand 2. Juni 2013)
+Reglement betreffend die Zahnpflege bei Kindern (Zahnpflegereglement)
+
+Vom 24. Januar 1995 (Stand 8. März 2018)
+
 Der Gemeinderat Bettingen,
-gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei
-Kindern vom 13. Dezember 1994 1), erlässt folgendes Reglement, wobei Personen- und Funktionsbezeichnungen soweit erforderlich beide
-Geschlechter einschliessen:
-§ 1 2)
 
-Aufgabe
+gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei Kindern vom 13. Dezember 1994[^1], \*
 
-Zur Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in
-Bettingen schliesst der Gemeinderat Verträge mit einem privaten
-Leistungserbringer sowie dem Gesundheitsdepartement Basel-Stadt
-ab. 3)
-1
+beschliesst:
 
-§ 2 4)
+###### § 1 \* Aufgabe
 
-Anwendbares Recht
+<sup>1</sup> Zur Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in Bettingen schliesst der Gemeinderat Verträge mit einem privaten Leistungserbringer sowie dem Gesundheitsdepartement Basel-Stadt ab.[^2]
 
-Soweit dieses Reglement nicht anderes festlegt, gelten die Bestimmungen der kantonalen Verordnung betreffend die soziale Zahnpflege (Zahnpflegeverordnung) vom 6. Dezember 2011 sinngemäss auch
-für die Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in
-Bettingen.
-1
+###### § 2 \* Anwendbares Recht
 
-§ 3 5)
+<sup>1</sup> Soweit dieses Reglement nicht anderes festlegt, gelten die Bestimmungen der kantonalen Verordnung betreffend die soziale Zahnpflege (Zahnpflegeverordnung) vom 6. Dezember 2011 sinngemäss auch für die Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in Bettingen.
 
-Behandlungstarif
+###### § 3 \* Behandlungstarif
 
-Als Basistarif für die zahnärztlichen und zahntechnischen Leistungen der Schulzahnpflege gelten die Tarife gemäss dem eidgenössischen Unfallversicherungsgesetz (UVG), soweit in Verträgen mit
-Drittzahlern nicht andere Taxen vereinbart sind.
-2
-Die Rechnungsstellung erfolgt für Kinder und Jugendliche, deren Eltern oder Erziehungsberechtigte Wohnsitz in Bettingen haben, zum jeweiligen UVG-Taxpunktwert.
-3
-…
-1
+<sup>1</sup> Als Basistarif für die zahnärztlichen und zahntechnischen Leistungen der Schulzahnpflege gelten die Tarife gemäss dem eidgenössischen Unfallversicherungsgesetz (UVG), soweit in Verträgen mit Drittzahlern nicht andere Taxen vereinbart sind.
 
-BeE 328.600.
-§ 1 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
-§ 1: Siehe hiezu die Leistungsvereinbarung (Vertrag) zwischenn AAA Dent
-AG und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde
-Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28. 1. 2013
-und den Vertrag (Leistungsvereinbarung) zwischen dem Kanton Basel-Stadt
-und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28./22. 1.
-2013, einzusehen bei den Gemeindeverwaltungen Bettingen und Riehen
-oder unter http://www.riehen.ch, Stichwort "Schulzahnpflege".
-4)
-§ 2 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
-5)
-§ 3 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
-1)
-2)
-3)
+<sup>2</sup> Die Rechnungsstellung erfolgt für Kinder und Jugendliche, deren Eltern oder Erziehungsberechtigte Wohnsitz in Bettingen haben, zum jeweiligen UVG-Taxpunktwert.
 
-1
+<sup>3</sup> …
 
-BeE 328.610
-§ 4 6)
+###### § 4 \* Reduktionsansprüche
 
-Bettingen: Einwohnergemeinde
+<sup>1</sup> Auf den gemäss § 3 ermittelten Rechnungsbetrag werden je nach den entsprechenden Einkommens- und Vermögensverhältnissen der Eltern oder Erziehungsberechtigten Reduktionen gewährt.
 
-Reduktionsansprüche
+<sup>2</sup> Die Höhe der Reduktionen richtet sich nach § 8 der kantonalen Verordnung betreffend die soziale Zahnpflege (Zahnpflegeverordnung) vom 6. Dezember 2011.
 
-Auf den gemäss § 3 ermittelten Rechnungsbetrag werden je nach den
-entsprechenden Einkommens- und Vermögensverhältnissen der Eltern oder Erziehungsberechtigten Reduktionen gewährt.
-2
-Die Höhe der Reduktionen richtet sich nach § 8 der kantonalen Verordnung betreffend die soziale Zahnpflege (Zahnpflegeverordnung)
-vom 6. Dezember 2011.
-Gruppe 1:
-…
-Gruppe 2:
-…
-Gruppe 3:
-…
-Gruppe 4:
-…
-Gruppe 5:
-…
-3
-…
-1
+- Gruppe 1: …
+- Gruppe 2: …
+- Gruppe 3: …
+- Gruppe 4: …
+- Gruppe 5: …
 
-§ 5
+<sup>3</sup> …
 
-Unentgeltliche Leistungen
+###### § 5 Unentgeltliche Leistungen
 
-Folgende Leistungen im Rahmen der Schulzahnpflege werden nicht
-in Rechnung gestellt: 7)
-a)
-gruppenprophylaktische Massnahmen;
-b)
-jährliche Gebisskontrollen;
-c) 8) ein Übersichtsröntgenbild zur Erfassung von Nichtanlagen
-der Zähne bis zur Schulentlassung;
-d)
-Instruktionen über die Zahnreinigung und über die Kariesprophylaxe in den Kindergärten;
-e)
-zwei Bissflügelaufnahmen bis zur Schulentlassung.
-1
+<sup>1</sup> Folgende Leistungen im Rahmen der Schulzahnpflege werden nicht in Rechnung gestellt: \*
 
-§ 6
+- a) gruppenprophylaktische Massnahmen;
+- b) jährliche Gebisskontrollen;
+- c) \* ein Übersichtsröntgenbild zur Erfassung von Nichtanlagen der Zähne bis zur Schulentlassung;
+- d) Instruktionen über die Zahnreinigung und über die Kariesprophylaxe in den Kindergärten;
+- e) zwei Bissflügelaufnahmen bis zur Schulentlassung.
 
-Härtefälle
+###### § 6 Härtefälle
 
-Die zuständige Ressortvorsteherin oder der zuständige Ressortvorsteher kann auf Antrag in Härtefällen aus medizinischen und/oder
-sozialen Gründen weitere Reduktionen oder Kostenerlasse gewähren. 9)
-2
-Entsprechende Reduktionsgesuche sind zu begründen und müssen in
-der Regel vor Behandlungsbeginn eingereicht werden.
-1
+<sup>1</sup> Die zuständige Bereichsleiterin oder der zuständige Bereichsleiter kann auf Antrag in Härtefällen aus medizinischen und/oder sozialen Gründen weitere Reduktionen oder Kostenerlasse gewähren. \*
 
-§ 7 10)
+<sup>2</sup> Entsprechende Reduktionsgesuche sind zu begründen und müssen in der Regel vor Behandlungsbeginn eingereicht werden.
 
-Behandlungskosten in Fürsorgefällen
+###### § 7 \* …
 
-§ 8
+###### § 8 Inkrafttreten
 
-Inkrafttreten
+<sup>1</sup> Dieses Reglement ist zu publizieren; es wird rückwirkend auf den 1. Januar 1995 wirksam.[^3]
 
-Dieses Reglement ist zu publizieren; es wird rückwirkend auf den 1.
-Januar 1995 wirksam. 11)
-1
+KB 15.02.1995
 
-§ 4 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
-§ 5 Einleitungssatz in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6.
-2013).
-8)
-§ 5 lit. c in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
-9)
-§ 6 Abs. 1 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
-10)
-§ 7 aufgehoben durch GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
-11)
-Publiziert am 15. 2. 1995.
-6)
-7)
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.01.1995 | 01.01.1995 | Erlass | Erstfassung | KB 15.02.1995 |
+| 27.05.2013 | 02.06.2013 | § 1 | totalrevidiert | - |
+| 27.05.2013 | 02.06.2013 | § 2 | totalrevidiert | - |
+| 27.05.2013 | 02.06.2013 | § 3 | totalrevidiert | - |
+| 27.05.2013 | 02.06.2013 | § 4 | totalrevidiert | - |
+| 27.05.2013 | 02.06.2013 | § 5 Abs. 1 | geändert | - |
+| 27.05.2013 | 02.06.2013 | § 5 Abs. 1, lit. c) | geändert | - |
+| 27.05.2013 | 02.06.2013 | § 7 | aufgehoben | - |
+| 26.02.2018 | 08.03.2018 | Ingress | geändert | KB 03.03.2018 |
+| 26.02.2018 | 08.03.2018 | § 6 Abs. 1 | geändert | KB 03.03.2018 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.01.1995 | 01.01.1995 | Erstfassung | KB 15.02.1995 |
+| Ingress | 26.02.2018 | 08.03.2018 | geändert | KB 03.03.2018 |
+| § 1 | 27.05.2013 | 02.06.2013 | totalrevidiert | - |
+| § 2 | 27.05.2013 | 02.06.2013 | totalrevidiert | - |
+| § 3 | 27.05.2013 | 02.06.2013 | totalrevidiert | - |
+| § 4 | 27.05.2013 | 02.06.2013 | totalrevidiert | - |
+| § 5 Abs. 1 | 27.05.2013 | 02.06.2013 | geändert | - |
+| § 5 Abs. 1, lit. c) | 27.05.2013 | 02.06.2013 | geändert | - |
+| § 6 Abs. 1 | 26.02.2018 | 08.03.2018 | geändert | KB 03.03.2018 |
+| § 7 | 27.05.2013 | 02.06.2013 | aufgehoben | - |
+
+[^1]: BeE 328.600.
+[^2]: § 1: Siehe hiezu die Leistungsvereinbarung (Vertrag) zwischenn AAA Dent AG und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28. 1. 2013 und den Vertrag (Leistungsvereinbarung) zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28./22. 1. 2013, einzusehen bei den Gemeindeverwaltungen Bettingen und Riehen oder unter http://www.riehen.ch, Stichwort "Schulzahnpflege".
+[^3]: Publiziert am 15. 2. 1995.
