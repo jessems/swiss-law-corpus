@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 370.700"
 title: "Reglement für das Gartenbad Bettingen"
 lang: "de"
-version: "2016-04-24"
-source: "https://www.lexfind.ch/tolv/21942/de"
+version: "2018-03-08"
+source: "https://www.lexfind.ch/tolv/21946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5008"
 format: "pdf"
 ---
@@ -14,9 +14,10 @@ Gartenbad: Reglement
 BeE 370.700
 
 Reglement für das Gartenbad Bettingen (GartenbadReglement)
-Vom 18. April 2016 (Stand 24. April 2016)
+Vom 18. April 2016 (Stand 8. März 2018)
 Der Gemeinderat Bettingen,
-gestützt auf § 32 Abs. 1 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 1),
+gestützt auf § 30 Abs. 1 Ziff. 6 der Gemeindeordnung der
+Einwohnergemeinde Bettingen vom 26. April 2016 1), 2)
 beschliesst:
 
 § 1
@@ -31,8 +32,7 @@ Gemeindeverwaltung eingesehen werden.
 Die Betriebsleitung kann aufgrund der Wetterverhältnisse oder bei
 besonderen Anlässen und Vorkommnissen sowie für Reinigungs- und
 Unterhaltsarbeiten die Öffnungszeiten vorübergehend einschränken,
-verlängern oder einstellen. Auch kann die Nutzung einzelner Bereiche
-des Gartenbads eingeschränkt werden.
+verlängern oder einstellen. Auch kann die Nutzung einzelner Bereiche des Gartenbads eingeschränkt werden.
 3
 Das Betreten des Gartenbads ausserhalb der Öffnungszeiten ist verboten und kann mit Busse geahndet werden.
 1
@@ -56,6 +56,7 @@ auf Rückerstattung.
 1
 
 1)
+2)
 
 Zutrittsbeschränkungen
 
@@ -71,8 +72,8 @@ leidet;
 wer wegen mangelnder Körperpflege die Hygiene gefährdet;
 4.
 wer durch sein Verhalten Anstoss erregt;
-
 BeE 111.100
+Fassung vom 22. Januar 2018, in Kraft seit 8. März 2018 (KB 03.03.2018)
 
 1
 
@@ -103,7 +104,9 @@ ist dabei zu wahren.
 Sanktionen
 
 Die Betriebsleitung ist befugt, Personen zu verwarnen oder aus dem
-Gartenbad wegzuweisen, die gegen dieses Reglement oder gegen Weisungen des Badepersonals verstossen. Bei Abwesenheit der Betriebsleitung ist das Badepersonal für die Wegweisung zuständig.
+Gartenbad wegzuweisen, die gegen dieses Reglement oder gegen
+Weisungen des Badepersonals verstossen. Bei Abwesenheit der
+Betriebsleitung ist das Badepersonal für die Wegweisung zuständig.
 2
 Zur Durchsetzung einer Wegweisung kann die Betriebsleitung bzw.
 das Badepersonal die Hilfe der Polizei in Anspruch nehmen.
@@ -184,7 +187,8 @@ Für Verlust, Diebstahl oder Beschädigungen von mitgebrachten Gegenständen wir
 Fundgegenstände sind an der Kasse abzugeben und können von der
 rechtmässigen Besitzerin oder vom rechtmässigen Besitzer dort abgeholt werden.
 5
-Verunreinigungen oder Beschädigungen sind umgehend dem Badepersonal zu melden. Die Kosten für die Behebung von Verunreinigungen und Beschädigungen sind von der Verursacherin oder dem Verursacher zu tragen.
+Verunreinigungen oder Beschädigungen sind umgehend dem Badepersonal zu melden. Die Kosten für die Behebung von Verunreinigungen und Beschädigungen sind von der Verursacherin oder dem
+Verursacher zu tragen.
 1
 
 § 9
@@ -258,8 +262,8 @@ Die Einwohnergemeinde Bettingen betreibt das Gartenbad Bettingen.
 Die Einwohnergemeinde Bettingen trifft alle für den Betrieb des
 Gartenbades erforderlichen Anordnungen.
 3
-Wünsche, Anregungen und Beschwerden über die Arbeitsausführung
-und Anordnungen des Badepersonals sind schriftlich an die Betriebsleitung Gartenbad zu richten.
+Wünsche, Anregungen und Beschwerden über die Arbeitsausführung und Anordnungen des Badepersonals sind schriftlich an die
+Betriebsleitung Gartenbad zu richten.
 4
 Beschwerden gegen Entscheide und Anordnungen der Betriebsleitung sind schriftlich an den Gemeinderat zu richten.
 5
