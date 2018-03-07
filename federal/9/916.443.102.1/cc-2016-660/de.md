@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171230-de-pdf-a.pdf"
+version: "2018-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 30. Dezember 2017)
+vom 21. November 2016 (Stand am 8. März 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -300,8 +300,6 @@ Betroffene Mitgliedstaaten und Gebiete
 
 Betroffene Mitgliedstaaten der EU
 
-Bulgarien
-Italien
 Niederlande
 
 2
@@ -320,8 +318,8 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
 9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
 Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/2412, ABl. L 342 vom
-21.12.2017, S. 29.
+durch Durchführungsbeschluss (EU) 2018/314, ABl. L 60 vom
+2.3.2018, S. 44.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
@@ -331,16 +329,12 @@ Schutzzonen
 
 Teil B
 
-Überwachungszonen
-
-Teil C
-
-Weitere Restriktionsgebiete.
+Überwachungszonen.
 
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 28. Dez. 2017, in Kraft seit 30. Dez. 2017
-(AS 2017 7791).
+Fassung gemäss Ziff. I der V des BLV vom 6. März 2018, in Kraft seit 8. März 2018
+(AS 2018 993).
 
 5
 
