@@ -4,3453 +4,2881 @@ sr: "0.455"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/802_802_802"
 title: "Convention du 19 septembre 1979 relative à la conservation de la vie sauvage et du milieu naturel de l'Europe (avec annexes)"
 lang: "fr"
-version: "2016-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20160122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20160122-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20180308/fr/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20180308-fr-xml-2.xml"
+format: "akn"
 ---
+
+0.455
+
+RO **1982** 802; FF **1980** III 220
 
 Texte original
 
-0.455
+Convention<br>relative à la conservation de la vie<br>sauvage et du milieu naturel de l’Europe
 
-Convention
-relative à la conservation de la vie
-sauvage et du milieu naturel de l’Europe
 Conclue à Berne le 19 septembre 1979
-Approuvée par l’Assemblée fédérale le 11 décembre 19801
+
+Approuvée par l’Assemblée fédérale le 11 décembre 1980[^1]
+
 Instrument de ratification déposé par la Suisse le 12 mars 1981
-Entrée en vigueur pour la Suisse le 1er juin 1982
 
-(Etat le 22
+Entrée en vigueur pour la Suisse le 1<sup>er</sup> juin 1982
 
-janvier 2016)
+(Etat le 8 mars 2018)
 
-Préambule
-Les Etats membres du Conseil de l’Europe et les autres signataires de la présente
-Convention,
-considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
-entre ses membres;
-considérant la volonté du Conseil de l’Europe de coopérer avec d’autres Etats dans
-le domaine de la conservation de la nature;
-reconnaissant que la flore et la faune sauvages constituent un patrimoine naturel
-d’une valeur esthétique, scientifique, culturelle, récréative, économique et intrinsèque, qu’il importe de préserver et de transmettre aux générations futures;
-reconnaissant le rôle essentiel de la flore et de la faune sauvages dans le maintien
-des équilibres biologiques;
-constatant la raréfaction de nombreuses espèces de la flore et de la faune sauvages et
-la menace d’extinction qui pèse sur certaines d’entre elles;
-conscients de ce que la conservation des habitats naturels est l’un des éléments
-essentiels de la protection et de la préservation de la flore et de la faune sauvages;
-reconnaissant que la conservation de la flore et de la faune sauvages devrait être
-prise en considération par les gouvernements dans leurs objectifs et programmes
-nationaux, et qu’une coopération internationale devrait s’instaurer pour préserver en
-particulier les espèces migratrices;
-conscients des nombreuses demandes d’action commune émanant des gouvernements ou des instances internationales, notamment celles exprimées par la Conférence des Nations Unies sur l’environnement, de 1972, et l’Assemblée Consultative
-du Conseil de l’Europe;
-désireux en particulier de suivre, dans le domaine de la conservation de la vie sauvage, les recommandations de la Résolution no 2 de la deuxième Conférence ministérielle européenne sur l’environnement,
+*Préambule*
 
-RO 1982 802; FF 1980 III 220
-1
-RO 1982 801
+Les Etats membres du Conseil de l’Europe et les autres signataires de la présente Convention,
 
-1
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres;
 
-0.455
+considérant la volonté du Conseil de l’Europe de coopérer avec d’autres Etats dans le domaine de la conservation de la nature;
 
-Protection de la nature et du paysage
+reconnaissant que la flore et la faune sauvages constituent un patrimoine naturel d’une valeur esthétique, scientifique, culturelle, récréative, économique et intrinsèque, qu’il importe de préserver et de transmettre aux générations futures;
+
+reconnaissant le rôle essentiel de la flore et de la faune sauvages dans le maintien des équilibres biologiques;
+
+constatant la raréfaction de nombreuses espèces de la flore et de la faune sauvages et la menace d’extinction qui pèse sur certaines d’entre elles;
+
+conscients de ce que la conservation des habitats naturels est l’un des éléments essentiels de la protection et de la préservation de la flore et de la faune sauvages;
+
+reconnaissant que la conservation de la flore et de la faune sauvages devrait être prise en considération par les gouvernements dans leurs objectifs et programmes nationaux, et qu’une coopération internationale devrait s’instaurer pour préserver en particulier les espèces migratrices;
+
+conscients des nombreuses demandes d’action commune émanant des gouvernements ou des instances internationales, notamment celles exprimées par la Conférence des Nations Unies sur l’environnement, de 1972, et l’Assemblée Consultative du Conseil de l’Europe;
+
+désireux en particulier de suivre, dans le domaine de la conservation de la vie sauvage, les recommandations de la Résolution n<sup>o</sup> 2 de la deuxième Conférence ministérielle européenne sur l’environnement,
 
 sont convenus de ce qui suit:
 
-Chapitre I
-
-Dispositions générales
-
-Art. 1
-1. La présente Convention a pour objet d’assurer la conservation de la flore et de la
-faune sauvages et de leurs habitats naturels, notamment des espèces et des habitats
-dont la conservation nécessite la coopération de plusieurs Etats, et de promouvoir
-une telle coopération.
-2. Une attention particulière est accordée aux espèces, y compris les espèces migratrices, menacées d’extinction et vulnérables.
-Art. 2
-Les Parties contractantes prennent les mesures nécessaires pour maintenir ou adapter
-la population de la flore et de la faune sauvages à un niveau qui corresponde
-notamment aux exigences écologiques, scientifiques et culturelles, tout en tenant
-compte des exigences économiques et récréationnelles et des besoins des sous-espèces, variétés ou formes menacées sur le plan local.
-Art. 3
-1. Chaque Partie contractante prend les mesures nécessaires pour que soient mises
-en oeuvre des politiques nationales de conservation de la flore et de la faune sauvages et des habitats naturels, en accordant une attention particulière aux espèces
-menacées d’extinction et vulnérables, surtout aux espèces endémiques, et aux habitats menacés, conformément aux dispositions de la présente Convention.
-2. Chaque Partie contractante s’engage, dans sa politique d’aménagement et de
-développement et dans ses mesures de lutte contre la pollution, à prendre en considération la conservation de la flore et de la faune sauvages.
-3. Chaque Partie contractante encourage l’éducation et la diffusion d’informations
-générales concernant la nécessité de conserver des espèces de la flore et de la faune
-sauvages ainsi que leurs habitats.
+# Chapitre I Dispositions générales
 
-Chapitre II
-
-Protection des habitats
-
-Art. 4
-1. Chaque Partie contractante prend les mesures législatives et réglementaires
-appropriées et nécessaires pour protéger les habitats des espèces sauvages de la flore
-et de la faune, en particulier de celles énumérées dans les annexes I et II, et pour sauvegarder les habitats naturels menacés de disparition.
-
-2
+###### Art. 1
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+<sup>1.</sup> La présente Convention a pour objet d’assurer la conservation de la flore et de la faune sauvages et de leurs habitats naturels, notamment des espèces et des habitats dont la conservation nécessite la coopération de plusieurs Etats, et de promouvoir une telle coopération.
 
-0.455
+<sup>2.</sup> Une attention particulière est accordée aux espèces, y compris les espèces migratrices, menacées d’extinction et vulnérables.
 
-2. Les Parties contractantes tiennent compte, dans leurs politiques d’aménagement
-et de développement, des besoins de la conservation des zones protégées visées au
-paragraphe précédent, afin d’éviter ou de réduire le plus possible toute détérioration
-de telles zones.
-3. Les Parties contractantes s’engagent à accorder une attention particulière à la
-protection des zones qui ont une importance pour les espèces migratrices énumérées
-dans les annexes II et III et qui sont situées de manière adéquate par rapport aux
-voies de migration, comme aires d’hivernage, de rassemblement, d’alimentation, de
-reproduction ou de mue.
-4. Les Parties contractantes s’engagent à coordonner autant que de besoin leurs
-efforts pour protéger les habitats naturels visés au présent article lorsqu’ils sont
-situés dans des régions qui s’étendent de part et d’autre de frontières.
+###### Art. 2
 
-Chapitre III
+Les Parties contractantes prennent les mesures nécessaires pour maintenir ou adapter la population de la flore et de la faune sauvages à un niveau qui corresponde notamment aux exigences écologiques, scientifiques et culturelles, tout en tenant compte des exigences économiques et récréationnelles et des besoins des sous-espèces, variétés ou formes menacées sur le plan local.
 
-Conservation des espèces
+###### Art. 3
 
-Art. 5
-Chaque Partie contractante prend les mesures législatives et réglementaires appropriées et nécessaires pour assurer la conservation particulière des espèces de flore
-sauvage énumérées dans l’annexe 1. Seront interdits la cueillette, le ramassage, la
-coupe, ou le déracinage intentionnels des plantes visées. Chaque Partie contractante
-interdit, autant que de besoin, la détention ou la commercialisation de ces espèces.
-Art. 6
-Chaque Partie contractante prend les mesures législatives et réglementaires appropriées et nécessaires pour assurer la conservation particulière des espèces de faune
-sauvage énumérées dans l’annexe II. Seront notamment interdits, pour ces espèces:
-a.
+<sup>1.</sup> Chaque Partie contractante prend les mesures nécessaires pour que soient mises en oeuvre des politiques nationales de conservation de la flore et de la faune sauvages et des habitats naturels, en accordant une attention particulière aux espèces menacées d’extinction et vulnérables, surtout aux espèces endémiques, et aux habitats menacés, conformément aux dispositions de la présente Convention.
 
-toutes formes de capture intentionnelle, de détention et de mise à mort intentionnelle;
+<sup>2.</sup> Chaque Partie contractante s’engage, dans sa politique d’aménagement et de développement et dans ses mesures de lutte contre la pollution, à prendre en considération la conservation de la flore et de la faune sauvages.
 
-b.
+<sup>3.</sup> Chaque Partie contractante encourage l’éducation et la diffusion d’informations générales concernant la nécessité de conserver des espèces de la flore et de la faune sauvages ainsi que leurs habitats.
 
-la détérioration ou la destruction intentionnelle des sites de reproductions ou
-des aires de repos;
+# Chapitre II Protection des habitats
 
-c.
+###### Art. 4
 
-la perturbation intentionnelle de la faune sauvage, notamment durant la
-période de reproduction, de dépendance et d’hibernation, pour autant que la
-perturbation ait un effet significatif eu égard aux objectifs de la présente
-Convention;
+<sup>1.</sup> Chaque Partie contractante prend les mesures législatives et réglementaires appropriées et nécessaires pour protéger les habitats des espèces sauvages de la flore et de la faune, en particulier de celles énumérées dans les annexes I et II, et pour sauvegarder les habitats naturels menacés de disparition.
 
-d.
+<sup>2.</sup> Les Parties contractantes tiennent compte, dans leurs politiques d’aménagement et de développement, des besoins de la conservation des zones protégées visées au paragraphe précédent, afin d’éviter ou de réduire le plus possible toute détérioration de telles zones.
 
-la destruction ou le ramassage intentionnels des oeufs dans la nature ou leur
-détention, mêmes vides;
+<sup>3.</sup> Les Parties contractantes s’engagent à accorder une attention particulière à la protection des zones qui ont une importance pour les espèces migratrices énumérées dans les annexes II et III et qui sont situées de manière adéquate par rapport aux voies de migration, comme aires d’hivernage, de rassemblement, d’alimentation, de reproduction ou de mue.
 
-e.
+<sup>4.</sup> Les Parties contractantes s’engagent à coordonner autant que de besoin leurs efforts pour protéger les habitats naturels visés au présent article lorsqu’ils sont situés dans des régions qui s’étendent de part et d’autre de frontières.
 
-la détention et le commerce interne de ces animaux, vivants ou morts, y
-compris des animaux naturalisés, et de toute partie ou de tout produit, facilement identifiables, obtenus à partir de l’animal, lorsque cette mesure contribue à l’efficacité des dispositions du présent article.
+# Chapitre III Conservation des espèces
 
-3
+###### Art. 5
 
-0.455
+Chaque Partie contractante prend les mesures législatives et réglementaires appropriées et nécessaires pour assurer la conservation particulière des espèces de flore sauvage énumérées dans l’annexe 1. Seront interdits la cueillette, le ramassage, la coupe, ou le déracinage intentionnels des plantes visées. Chaque Partie contractante interdit, autant que de besoin, la détention ou la commercialisation de ces espèces.
 
-Protection de la nature et du paysage
+###### Art. 6
 
-Art. 7
-1. Chaque Partie contractante prend les mesures législatives et réglementaires
-appropriées et nécessaires pour protéger les espèces de faune sauvage énumérées
-dans l’annexe III.
-2. Toute exploitation de la faune sauvage énumérée dans l’annexe III est réglementée de manière à maintenir l’existence de ces populations hors de danger, compte
-tenu des dispositions de l’art. 2.
-3. Ces mesures comprennent notamment:
-a.
+Chaque Partie contractante prend les mesures législatives et réglementaires appropriées et nécessaires pour assurer la conservation particulière des espèces de faune sauvage énumérées dans l’annexe II. Seront notamment interdits, pour ces espèces:
 
-l’institution de périodes de fermeture et/ou d’autres mesures réglementaires
-d’exploitation;
+- a. toutes formes de capture intentionnelle, de détention et de mise à mort intentionnelle;
+- b. la détérioration ou la destruction intentionnelle des sites de reproductions ou des aires de repos;
+- c. la perturbation intentionnelle de la faune sauvage, notamment durant la période de reproduction, de dépendance et d’hibernation, pour autant que la perturbation ait un effet significatif eu égard aux objectifs de la présente Convention;
+- d. la destruction ou le ramassage intentionnels des oeufs dans la nature ou leur détention, mêmes vides;
+- e. la détention et le commerce interne de ces animaux, vivants ou morts, y compris des animaux naturalisés, et de toute partie ou de tout produit, facilement identifiables, obtenus à partir de l’animal, lorsque cette mesure contribue à l’efficacité des dispositions du présent article.
 
-b.
+###### Art. 7
 
-l’interdiction temporaire ou locale de l’exploitation, s’il y a lieu, afin de
-permettre aux populations existantes de retrouver un niveau satisfaisant;
+<sup>1.</sup> Chaque Partie contractante prend les mesures législatives et réglementaires appropriées et nécessaires pour protéger les espèces de faune sauvage énumérées dans l’annexe III.
 
-c.
+<sup>2.</sup> Toute exploitation de la faune sauvage énumérée dans l’annexe III est réglementée de manière à maintenir l’existence de ces populations hors de danger, compte tenu des dispositions de l’art. 2.
 
-la réglementation, s’il y a lieu, de la vente, de la détention, du transport ou
-de l’offre aux fins de vente des animaux sauvages, vivants ou morts.
+<sup>3.</sup>
 
-Art. 8
-S’agissant de la capture ou de la mise à mort des espèces de faune sauvage énumérées dans l’annexe III, et dans les cas où des dérogations conformes à l’art. 9 sont
-faites en ce qui concerne les espèces énumérées dans l’annexe II, les Parties contractantes interdisent l’utilisation de tous les moyens non sélectifs de capture et de mise
-à mort et des moyens susceptibles d’entraîner localement la disparition, ou de troubler gravement la tranquillité des populations d’une espèce, en particulier des
-moyens énumérés dans l’annexe IV.
-Art. 9
-1. A condition qu’il n’existe pas une autre solution satisfaisante et que la dérogation
-ne nuise pas à la survie de la population concernée, chaque Partie contractante peut
-déroger aux dispositions des art. 4, 5, 6, 7 et à l’interdiction de l’utilisation des
-moyens visés à l’art. 8:
+Ces mesures comprennent notamment:
 
-4
+- a. l’institution de périodes de fermeture et/ou d’autres mesures réglementaires d’exploitation;
+- b. l’interdiction temporaire ou locale de l’exploitation, s’il y a lieu, afin de permettre aux populations existantes de retrouver un niveau satisfaisant;
+- c. la réglementation, s’il y a lieu, de la vente, de la détention, du transport ou de l’offre aux fins de vente des animaux sauvages, vivants ou morts.
 
-–
+###### Art. 8
 
-dans l’intérêt de la protection de la flore et de la faune;
+S’agissant de la capture ou de la mise à mort des espèces de faune sauvage énumérées dans l’annexe III, et dans les cas où des dérogations conformes à l’art. 9 sont faites en ce qui concerne les espèces énumérées dans l’annexe II, les Parties contractantes interdisent l’utilisation de tous les moyens non sélectifs de capture et de mise à mort et des moyens susceptibles d’entraîner localement la disparition, ou de troubler gravement la tranquillité des populations d’une espèce, en particulier des moyens énumérés dans l’annexe IV.
 
-–
+###### Art. 9
 
-pour prévenir des dommages importants aux cultures, au bétail, aux forêts,
-aux pêcheries, aux eaux et aux autres formes de propriété;
+<sup>1.</sup>
 
-–
+A condition qu’il n’existe pas une autre solution satisfaisante et que la dérogation ne nuise pas à la survie de la population concernée, chaque Partie contractante peut déroger aux dispositions des art. 4, 5, 6, 7 et à l’interdiction de l’utilisation des moyens visés à l’art. 8:
 
-dans l’intérêt de la santé et de la sécurité publiques, de la sécurité aérienne,
-ou d’autres intérêts publics prioritaires;
+- – dans l’intérêt de la protection de la flore et de la faune;
+- – pour prévenir des dommages importants aux cultures, au bétail, aux forêts, aux pêcheries, aux eaux et aux autres formes de propriété;
+- – dans l’intérêt de la santé et de la sécurité publiques, de la sécurité aérienne, ou d’autres intérêts publics prioritaires;
+- – à des fins de recherche et d’éducation, de repeuplement, de réintroduction ainsi que pour l’élevage;
+- – pour permettre, dans des conditions strictement contrôlées, sur une base sélective et dans une certaine mesure, la prise, la détention ou toute autre exploitation judicieuse de certains animaux et plantes sauvages en petites quantités.
 
-–
+<sup>2.</sup>
 
-à des fins de recherche et d’éducation, de repeuplement, de réintroduction
-ainsi que pour l’élevage;
+Les Parties contractantes soumettent au Comité permanent un rapport biennal sur les dérogations faites en vertu du paragraphe précédent. Ces rapports devront mentionner:
 
-–
+- – les populations qui font l’objet ou ont fait l’objet des dérogations et, si possible, le nombre des spécimens impliqués;
+- – les moyens de mise à mort ou de capture autorisés;
+- – les conditions de risque, les circonstances de temps et de lieu dans lesquelles ces dérogations sont intervenues;
+- – l’autorité habilitée à déclarer que ces conditions ont été réalisées, et habilitée à prendre les décisions relatives aux moyens qui peuvent être mis en oeuvre, à leurs limites, et aux personnes chargées de l’exécution;
+- – les contrôles opérés.
 
-pour permettre, dans des conditions strictement contrôlées, sur une base
-sélective et dans une certaine mesure, la prise, la détention ou toute autre
-exploitation judicieuse de certains animaux et plantes sauvages en petites
-quantités.
+# Chapitre IV Dispositions particulières concernant les espèces migratrices
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+###### Art. 10
 
-0.455
+<sup>1.</sup> En plus des mesures indiquées aux art. 4, 6, 7 et 8, les Parties contractantes s’engagent à coordonner leurs efforts pour la conservation des espèces migratrices énumérées dans les annexes II et 111 et dont l’aire de répartition s’étend sur leurs territoires.
 
-2. Les Parties contractantes soumettent au Comité permanent un rapport biennal sur
-les dérogations faites en vertu du paragraphe précédent. Ces rapports devront mentionner:
-–
+<sup>2.</sup> Les Parties contractantes prennent des mesures en vue de s’assurer que les périodes de fermeture et/ou d’autres mesures réglementaires d’exploitation instituées en vertu du par. 3.a de l’art. 7 correspondent bien aux besoins des espèces migratrices énumérées dans l’annexe III.
 
-les populations qui font l’objet ou ont fait l’objet des dérogations et, si possible, le nombre des spécimens impliqués;
+# Chapitre V Dispositions complémentaires
 
-–
+###### Art. 11
 
-les moyens de mise à mort ou de capture autorisés;
+<sup>1.</sup>
 
-–
+Dans l’exécution des dispositions de la présente Convention, les Parties contractantes s’engagent à:
 
-les conditions de risque, les circonstances de temps et de lieu dans lesquelles
-ces dérogations sont intervenues;
+- a. coopérer chaque fois qu’il sera utile de le faire, notamment lorsque cette coopération pourrait renforcer l’efficacité des mesures prises conformément aux autres articles de la présente Convention;
+- b. encourager et coordonner les travaux de recherche en rapport avec les finalités de la présente Convention.
 
-–
+<sup>2.</sup>
 
-l’autorité habilitée à déclarer que ces conditions ont été réalisées, et habilitée
-à prendre les décisions relatives aux moyens qui peuvent être mis en oeuvre,
-à leurs limites, et aux personnes chargées de l’exécution;
+Chaque Partie contractante s’engage:
 
-–
+- a. à encourager la réintroduction des espèces indigènes de la flore et de la faune sauvages lorsque cette mesure contribuerait à la conservation d’une espèce menacée d’extinction, à condition de procéder au préalable et au regard des expériences d’autres Parties contractantes, à une étude en vue de rechercher si une telle réintroduction serait efficace et acceptable;
+- b. à contrôler strictement l’introduction des espèces non indigènes.
 
-les contrôles opérés.
+<sup>3.</sup> Chaque Partie contractante fait connaître au Comité permanent les espèces bénéficiant d’une protection totale sur son territoire et qui ne figurent pas dans les annexes I et II.
 
-Chapitre IV
-Dispositions particulières concernant les espèces migratrices
-Art. 10
-1. En plus des mesures indiquées aux art. 4, 6, 7 et 8, les Parties contractantes
-s’engagent à coordonner leurs efforts pour la conservation des espèces migratrices
-énumérées dans les annexes II et 111 et dont l’aire de répartition s’étend sur leurs
-territoires.
-2. Les Parties contractantes prennent des mesures en vue de s’assurer que les périodes de fermeture et/ou d’autres mesures réglementaires d’exploitation instituées en
-vertu du par. 3.a de l’art. 7 correspondent bien aux besoins des espèces migratrices
-énumérées dans l’annexe III.
+###### Art. 12
 
-Chapitre V
+Les Parties contractantes peuvent adopter pour la conservation de la flore et de la faune sauvages et de leurs habitats naturels des mesures plus rigoureuses que celles prévues dans la présente Convention.
 
-Dispositions complémentaires
+# Chapitre VI Comité permanent
 
-Art. 11
-1. Dans l’exécution des dispositions de la présente Convention, les Parties contractantes s’engagent à:
-a.
+###### Art. 13
 
-coopérer chaque fois qu’il sera utile de le faire, notamment lorsque cette
-coopération pourrait renforcer l’efficacité des mesures prises conformément
-aux autres articles de la présente Convention;
+<sup>1.</sup> Il est constitué, aux fins de la présente Convention, un Comité permanent.
 
-b.
+<sup>2.</sup> Toute Partie contractante peut se faire représenter au sein du Comité permanent par un ou plusieurs délégués. Chaque délégation dispose d’une voix. Dans les domaines relevant de ses compétences, la Communauté économique européenne exerce son droit de vote avec un nombre de voix égal au nombre de ses Etats membres qui sont Parties contractantes à la présente Convention; la Communauté économique européenne n’exerce pas son droit de vote dans les cas où les Etats membres concernés exercent le leur et réciproquement.
 
-encourager et coordonner les travaux de recherche en rapport avec les finalités de la présente Convention.
+<sup>3.</sup> Tout Etat membre du Conseil de l’Europe qui n’est pas Partie contractante à la Convention peut se faire représenter au Comité par un observateur.
 
-5
+Le Comité permanent peut, à l’unanimité, inviter tout Etat non membre du Conseil de l’Europe qui n’est pas Partie contractante à la Convention à se faire représenter par un observateur à l’une de ses réunions.
 
-0.455
+Tout organisme ou toute institution techniquement qualifié dans le domaine de la protection, de la conservation ou de la gestion de la flore et de la faune sauvages et de leurs habitats, et appartenant à l’une des catégories suivantes:
 
-Protection de la nature et du paysage
+- a. organismes ou institutions internationaux, soit gouvernementaux soit non gouvernementaux, ou organismes ou institutions nationaux gouvernementaux;
+- b. organismes ou institutions nationaux non gouvernementaux qui ont été agréés à cette fin par l’Etat dans lequel ils sont établis,
 
-2. Chaque Partie contractante s’engage:
-a.
+peuvent informer le Secrétaire Général du Conseil de l’Europe, trois mois au moins avant la réunion du Comité, de leur intention de se faire représenter à cette réunion par des observateurs. Ils sont admis sauf si, un mois au moins avant la réunion, un tiers des Parties contractantes ont informé le Secrétaire Général qu’elles s’y opposent.
 
-à encourager la réintroduction des espèces indigènes de la flore et de la faune
-sauvages lorsque cette mesure contribuerait à la conservation d’une espèce
-menacée d’extinction, à condition de procéder au préalable et au regard des
-expériences d’autres Parties contractantes, à une étude en vue de rechercher
-si une telle réintroduction serait efficace et acceptable;
+<sup>4.</sup> Le Comité permanent est convoqué par le Secrétaire Général du Conseil de l’Europe. Il tient sa première réunion dans le délai d’un an à compter de la date d’entrée en vigueur de la Convention. Il se réunit par la suite au moins tous les deux ans et, en outre, lorsque la majorité des Parties contractantes en formule la demande.
 
-b.
+<sup>5.</sup> La majorité des Parties contractantes constitue le quorum nécessaire pour tenir une réunion du Comité permanent.
 
-à contrôler strictement l’introduction des espèces non indigènes.
+<sup>6.</sup> Sous réserve des dispositions de la présente Convention, le Comité permanent établit son règlement intérieur.
 
-3. Chaque Partie contractante fait connaître au Comité permanent les espèces bénéficiant d’une protection totale sur son territoire et qui ne figurent pas dans les
-annexes I et II.
-Art. 12
-Les Parties contractantes peuvent adopter pour la conservation de la flore et de la
-faune sauvages et de leurs habitats naturels des mesures plus rigoureuses que celles
-prévues dans la présente Convention.
+###### Art. 14
 
-Chapitre VI
+<sup>1.</sup>
 
-Comité permanent
+Le Comité permanent est chargé de suivre l’application de la présente Convention. Il peut en particulier:
 
-Art. 13
-1. Il est constitué, aux fins de la présente Convention, un Comité permanent.
-2. Toute Partie contractante peut se faire représenter au sein du Comité permanent
-par un ou plusieurs délégués. Chaque délégation dispose d’une voix. Dans les
-domaines relevant de ses compétences, la Communauté économique européenne
-exerce son droit de vote avec un nombre de voix égal au nombre de ses Etats membres qui sont Parties contractantes à la présente Convention; la Communauté économique européenne n’exerce pas son droit de vote dans les cas où les Etats membres concernés exercent le leur et réciproquement.
-3. Tout Etat membre du Conseil de l’Europe qui n’est pas Partie contractante à la
-Convention peut se faire représenter au Comité par un observateur.
-Le Comité permanent peut, à l’unanimité, inviter tout Etat non membre du Conseil
-de l’Europe qui n’est pas Partie contractante à la Convention à se faire représenter
-par un observateur à l’une de ses réunions.
-Tout organisme ou toute institution techniquement qualifié dans le domaine de la
-protection, de la conservation ou de la gestion de la flore et de la faune sauvages et
-de leurs habitats, et appartenant à l’une des catégories suivantes:
+- – revoir de manière permanente les dispositions de la présente Convention, y compris ses annexes, et examiner les modification qui pourraient être nécessaires;
+- – faire des recommandations aux Parties contractantes sur les mesures à prendre pour la mise en oeuvre de la présente Convention;
+- – recommander les mesures appropriées pour assurer l’information du public sur les travaux entrepris dans le cadre de la présente Convention;
+- – faire des recommandations au Comité des Ministres relatives à l’invitation d’Etats non membres du Conseil de l’Europe à adhérer à la présente Convention;
+- – faire toute proposition tendant à améliorer l’efficacité de la présente Convention et portant notamment sur la conclusion, avec des Etats qui ne sont pas Parties contractantes à la Convention, d’accords propres à rendre plus efficace la conservation d’espèces ou de groupes d’espèces.
 
-6
+<sup>2.</sup> Pour l’accomplissement de sa mission, le Comité permanent peut, de sa propre initiative, prévoir des réunions de groupes d’experts.
 
-a.
+###### Art. 15
 
-organismes ou institutions internationaux, soit gouvernementaux soit non
-gouvernementaux, ou organismes ou institutions nationaux gouvernementaux;
+Après chacune de ses réunions, le Comité permanent transmet au Comité des Ministres du Conseil de l’Europe un rapport sur ses travaux et sur le fonctionnement de la Convention.
 
-b.
+# Chapitre VII Amendements
 
-organismes ou institutions nationaux non gouvernementaux qui ont été
-agréés à cette fin par l’Etat dans lequel ils sont établis,
+###### Art. 16
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+<sup>1.</sup> Tout amendement aux articles de la présente Convention, proposé par une Partie contractante ou par le Comité des Ministres, est communiqué au Secrétaire Général du Conseil de l’Europe et transmis par ses soins deux mois au moins avant la réunion du Comité permanent aux Etats membres du Conseil de l’Europe, à tout signataire, à toute Partie contractante, à tout Etat invité à signer la présente Convention conformément aux dispositions de l’art 19 et à tout Etat invité à y adhérer, conformément aux dispositions de l’art 20.
 
-0.455
+<sup>2.</sup>
 
-peuvent informer le Secrétaire Général du Conseil de l’Europe, trois mois au moins
-avant la réunion du Comité, de leur intention de se faire représenter à cette réunion
-par des observateurs. Ils sont admis sauf si, un mois au moins avant la réunion, un
-tiers des Parties contractantes ont informé le Secrétaire Général qu’elles s’y opposent.
-4. Le Comité permanent est convoqué par le Secrétaire Général du Conseil de l’Europe. Il tient sa première réunion dans le délai d’un an à compter de la date d’entrée
-en vigueur de la Convention. Il se réunit par la suite au moins tous les deux ans et,
-en outre, lorsque la majorité des Parties contractantes en formule la demande.
-5. La majorité des Parties contractantes constitue le quorum nécessaire pour tenir
-une réunion du Comité permanent.
-6. Sous réserve des dispositions de la présente Convention, le Comité permanent
-établit son règlement intérieur.
-Art. 14
-1. Le Comité permanent est chargé de suivre l’application de la présente Convention. Il peut en particulier:
-–
+Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné par le Comité permanent qui:
 
-revoir de manière permanente les dispositions de la présente Convention, y
-compris ses annexes, et examiner les modification qui pourraient être nécessaires;
+- a. pour des amendements aux art 1 à 12, soumet le texte adopté à la majorité des trois quarts des voix exprimées à l’acceptation des Parties contractantes;
+- b. pour des amendements aux art 13 à 24, soumet le texte adopté à la majorité des trois quarts des voix exprimées à l’approbation du Comité des Ministres. Ce texte est communiqué après son approbation aux Parties contractantes en vue de son acceptation.
 
-–
+<sup>3.</sup> Tout amendement entre en vigueur le trentième jour après que toutes les Parties contractantes ont informé le Secrétaire Général qu’elles l’ont accepté.
 
-faire des recommandations aux Parties contractantes sur les mesures à prendre pour la mise en oeuvre de la présente Convention;
+<sup>4.</sup> Les dispositions des par 1, 2.a et 3 du présent article sont applicables à l’adoption de nouvelles annexes à la présente Convention.
 
-–
+###### Art. 17
 
-recommander les mesures appropriées pour assurer l’information du public
-sur les travaux entrepris dans le cadre de la présente Convention;
+<sup>1.</sup> Tout amendement aux annexes à la présente Convention, proposé par une Partie contractante ou par le Comité des Ministres, est communiqué au Secrétaire Général du Conseil de l’Europe et transmis par ses soins deux mois au moins avant la réunion du Comité permanent aux Etats membres du Conseil de l’Europe, à tout signataire, à toute Partie contractante, à tout Etat invité à signer la présente Convention conformément aux dispositions de l’art. 19 et à tout Etat invité à y adhérer, conformément aux dispositions de l’art. 20.
 
-–
+<sup>2.</sup> Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné par le Comité permanent qui peut l’adopter à la majorité des deux tiers des Parties contractantes. Le texte adopté est communiqué aux Parties contractantes.
 
-faire des recommandations au Comité des Ministres relatives à l’invitation
-d’Etats non membres du Conseil de l’Europe à adhérer à la présente Convention;
+<sup>3.</sup> A l’expiration d’une période de trois mois après son adoption par le Comité permanent, et sauf si un tiers des Parties contractantes ont notifié des objections, tout amendement entre en vigueur à l’égard des Parties contractantes qui n’ont pas notifié d’objections.
 
-–
+# Chapitre VIII Règlement des différends
 
-faire toute proposition tendant à améliorer l’efficacité de la présente Convention et portant notamment sur la conclusion, avec des Etats qui ne sont pas
-Parties contractantes à la Convention, d’accords propres à rendre plus efficace la conservation d’espèces ou de groupes d’espèces.
+###### Art. 18
 
-2. Pour l’accomplissement de sa mission, le Comité permanent peut, de sa propre
-initiative, prévoir des réunions de groupes d’experts.
-Art. 15
-Après chacune de ses réunions, le Comité permanent transmet au Comité des Ministres du Conseil de l’Europe un rapport sur ses travaux et sur le fonctionnement de la
-Convention.
+<sup>1.</sup> Le Comité permanent facilite autant que de besoin le règlement amiable de toute difficulté à laquelle l’exécution de la Convention donnerait lieu.
 
-7
+<sup>2.</sup> Tout différend entre Parties contractantes concernant l’interprétation ou l’application de la présente Convention qui n’a pas été réglé sur la base des dispositions du paragraphe précédent ou par voie de négociation entre les parties au différend et sauf si ces parties en conviennent autrement est, à la requête de l’une d’entre elles, soumis à l’arbitrage. Chacune des parties désigne un arbitre et les deux arbitres désignent un troisième arbitre. Si, sous réserve des dispositions du par. 3 du présent article, dans un délai de trois mois à compter de la requête d’arbitrage, l’une des parties n’a pas désigné son arbitre, le Président de la Cour européenne des Droits de l’Homme procède, à la demande de l’autre partie, à sa désignation dans un nouveau délai de trois mois. La même procédure s’applique au cas où les deux arbitres ne peuvent pas se mettre d’accord sur le choix du troisième arbitre dans un délai de trois mois à compter de la désignation des deux premiers arbitres.
 
-0.455
+<sup>3.</sup> En cas de différend entre deux Parties contractantes dont l’une est un Etat membre de la Communauté économique européenne, elle-même Partie contractante, l’autre Partie contractante adresse la requête d’arbitrage à la fois à cet Etat membre et à la Communauté, qui lui notifient conjointement, dans un délai de deux mois après la réception de la requête, si l’Etat membre ou la Communauté, ou l’Etat membre et la Communauté conjointement, se constituent partie au différend. A défaut d’une telle notification dans ledit délai, l’Etat membre et la Communauté sont réputés n’être qu’une seule et même partie au différend pour l’application des dispositions régissant la constitution et la procédure du tribunal arbitral. Il en est de même lorsque l’Etat membre et la Communauté se constituent conjointement partie au différend.
 
-Protection de la nature et du paysage
+<sup>4.</sup> Le tribunal arbitral établit ses propres règles de procédure. Les décisions sont prises à la majorité. Sa sentence est définitive et obligatoire.
 
-Chapitre VII
+<sup>5.</sup> Chaque partie au différend supporte les frais de l’arbitre qu’elle a désigné et les parties supportent, à parts égales, les frais du troisième arbitre, ainsi que les autres dépenses entraînées par l’arbitrage.
 
-Amendements
+# Chapitre IX Dispositions finales
 
-Art. 16
-1. Tout amendement aux articles de la présente Convention, proposé par une Partie
-contractante ou par le Comité des Ministres, est communiqué au Secrétaire Général
-du Conseil de l’Europe et transmis par ses soins deux mois au moins avant la
-réunion du Comité permanent aux Etats membres du Conseil de l’Europe, à tout
-signataire, à toute Partie contractante, à tout Etat invité à signer la présente Convention conformément aux dispositions de l’art 19 et à tout Etat invité à y adhérer, conformément aux dispositions de l’art 20.
-2. Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné par le Comité permanent qui:
-a.
+###### Art. 19
 
-pour des amendements aux art 1 à 12, soumet le texte adopté à la majorité
-des trois quarts des voix exprimées à l’acceptation des Parties contractantes;
+<sup>1.</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe et des Etats non membres qui ont participé à son élaboration, ainsi qu’à celle de la Communauté économique européenne.
 
-b.
-
-pour des amendements aux art 13 à 24, soumet le texte adopté à la majorité
-des trois quarts des voix exprimées à l’approbation du Comité des Ministres.
-Ce texte est communiqué après son approbation aux Parties contractantes en
-vue de son acceptation.
-
-3. Tout amendement entre en vigueur le trentième jour après que toutes les Parties
-contractantes ont informé le Secrétaire Général qu’elles l’ont accepté.
-4. Les dispositions des par 1, 2.a et 3 du présent article sont applicables à l’adoption
-de nouvelles annexes à la présente Convention.
-Art. 17
-1. Tout amendement aux annexes à la présente Convention, proposé par une Partie
-contractante ou par le Comité des Ministres, est communiqué au Secrétaire Général
-du Conseil de l’Europe et transmis par ses soins deux mois au moins avant la
-réunion du Comité permanent aux Etats membres du Conseil de l’Europe, à tout
-signataire, à toute Partie contractante, à tout Etat invité à signer la présente Convention conformément aux dispositions de l’art. 19 et à tout Etat invité à y adhérer, conformément aux dispositions de l’art. 20.
-2. Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné par le Comité permanent qui peut l’adopter à la majorité des deux
-tiers des Parties contractantes. Le texte adopté est communiqué aux Parties contractantes.
-3. A l’expiration d’une période de trois mois après son adoption par le Comité permanent, et sauf si un tiers des Parties contractantes ont notifié des objections, tout
-amendement entre en vigueur à l’égard des Parties contractantes qui n’ont pas notifié
-d’objections.
-
-8
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Chapitre VIII Règlement des différends
-Art. 18
-1. Le Comité permanent facilite autant que de besoin le règlement amiable de toute
-difficulté à laquelle l’exécution de la Convention donnerait lieu.
-2. Tout différend entre Parties contractantes concernant l’interprétation ou l’application de la présente Convention qui n’a pas été réglé sur la base des dispositions du
-paragraphe précédent ou par voie de négociation entre les parties au différend et sauf
-si ces parties en conviennent autrement est, à la requête de l’une d’entre elles, soumis à l’arbitrage. Chacune des parties désigne un arbitre et les deux arbitres désignent un troisième arbitre. Si, sous réserve des dispositions du par. 3 du présent
-article, dans un délai de trois mois à compter de la requête d’arbitrage, l’une des
-parties n’a pas désigné son arbitre, le Président de la Cour européenne des Droits de
-l’Homme procède, à la demande de l’autre partie, à sa désignation dans un nouveau
-délai de trois mois. La même procédure s’applique au cas où les deux arbitres ne
-peuvent pas se mettre d’accord sur le choix du troisième arbitre dans un délai de
-trois mois à compter de la désignation des deux premiers arbitres.
-3. En cas de différend entre deux Parties contractantes dont l’une est un Etat membre de la Communauté économique européenne, elle-même Partie contractante,
-l’autre Partie contractante adresse la requête d’arbitrage à la fois à cet Etat membre
-et à la Communauté, qui lui notifient conjointement, dans un délai de deux mois
-après la réception de la requête, si l’Etat membre ou la Communauté, ou l’Etat membre et la Communauté conjointement, se constituent partie au différend. A défaut
-d’une telle notification dans ledit délai, l’Etat membre et la Communauté sont réputés n’être qu’une seule et même partie au différend pour l’application des dispositions régissant la constitution et la procédure du tribunal arbitral. Il en est de même
-lorsque l’Etat membre et la Communauté se constituent conjointement partie au
-différend.
-4. Le tribunal arbitral établit ses propres règles de procédure. Les décisions sont
-prises à la majorité. Sa sentence est définitive et obligatoire.
-5. Chaque partie au différend supporte les frais de l’arbitre qu’elle a désigné et les
-parties supportent, à parts égales, les frais du troisième arbitre, ainsi que les autres
-dépenses entraînées par l’arbitrage.
-
-Chapitre IX
-
-Dispositions finales
-
-Art. 19
-1. La présente Convention est ouverte à la signature des Etats membres du Conseil
-de l’Europe et des Etats non membres qui ont participé à son élaboration, ainsi qu’à
-celle de la Communauté économique européenne.
-Jusqu’à la date de son entrée en vigueur, elle est aussi ouverte à la signature de tout
-autre Etat invité à la signer par le Comité des Ministres.
-
-9
-
-0.455
-
-Protection de la nature et du paysage
+Jusqu’à la date de son entrée en vigueur, elle est aussi ouverte à la signature de tout autre Etat invité à la signer par le Comité des Ministres.
 
 La Convention sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
-2. La convention entrera en vigueur le premier jour du mois qui suit l’expiration
-d’une période de trois mois après la date à laquelle cinq Etats, dont au moins quatre
-Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés
-par la Convention conformément aux dispositions du paragraphe précédent.
-3. Elle entrera en vigueur à l’égard de tout Etat signataire ou de la Communauté
-économique européenne, qui exprimeront ultérieurement leur consente ment à être
-liés par elle, le premier jour du mois qui suit l’expiration d’une période de trois mois
-après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
-Art. 20
-1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
-Conseil de l’Europe pourra, après consultation des Parties contractantes, inviter à
-adhérer à la Convention tout Etat non membre du Conseil qui, invité à la signer
-conformément aux dispositions de l’art. 19, ne l’aura pas encore fait, et tout autre
-Etat non membre.
-2. Pour tout Etat adhèrent, la Convention entrera en vigueur le premier jour du mois
-qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
-Art. 21
-1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les
-territoires auxquels s’appliquera la présente Convention.
-2. Toute Partie contractante peut, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la
-suite, étendre l’application de la présente convention, par déclaration adressée au
-Secrétaire Général du conseil de l’Europe, à tout autre territoire désigné dans la
-déclaration et dont elle assure les relations internationales ou pour lequel elle est
-habilitée à stipuler.
-3. Toute déclaration faite en vertu du paragraphe précédent pourra être retirée, en ce
-qui concerne tout territoire désigné dans cette déclaration, par notification adressée
-au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui suit l’expiration d’une période de six mois après la date de réception de la notification par le
-Secrétaire Général.
-Art. 22
-1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, formuler une ou
-plusieurs réserves à l’égard de certaines espèces énumérées dans les annexes I à III
-10
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+<sup>2.</sup> La convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle cinq Etats, dont au moins quatre Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention conformément aux dispositions du paragraphe précédent.
 
-0.455
+<sup>3.</sup> Elle entrera en vigueur à l’égard de tout Etat signataire ou de la Communauté économique européenne, qui exprimeront ultérieurement leur consente ment à être liés par elle, le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
-et/ou, pour certaines de ces espèces qui seront indiquées dans la ou les réserves, à
-l’égard de certains moyens ou méthodes de chasse et d’autres formes d’exploitation
-mentionnés dans l’annexe IV. Des réserves de caractère général ne sont pas admises.
-2. Toute Partie contractante qui étend l’application de la présente Convention à un
-territoire désigné dans la déclaration prévue au par. 2 de l’art. 21 peut, pour le territoire concerné, formuler une ou plusieurs réserves conformément aux dispositions
-du paragraphe précédent.
-3. Aucune autre réserve n’est admise.
-4. Toute Partie contractante qui a formulé une réserve en vertu des par. 1 et 2 du
-présent article peut la retirer en tout ou en partie en adressant une notification au
-Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet à la date de
-réception de la notification par le Secrétaire Général.
-Art. 23
-1. Toute Partie contractante peut, à tout moment, dénoncer la présente Convention
-en adressant une notification au Secrétaire Général du Conseil de l’Europe.
-2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
-période de six mois après la date de réception de la notification par le Secrétaire
-Général.
-Art. 24
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Etat signataire, à la Communauté économique européenne
-signataire de la présente Convention, et à toute Partie contractante:
-a.
+###### Art. 20
 
-toute signature;
+<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra, après consultation des Parties contractantes, inviter à adhérer à la Convention tout Etat non membre du Conseil qui, invité à la signer conformément aux dispositions de l’art. 19, ne l’aura pas encore fait, et tout autre Etat non membre.
 
-b.
+<sup>2.</sup> Pour tout Etat adhèrent, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 
-le dépôt de tout instrument de ratification, d’acceptation, d’approbation, ou
-d’adhésion;
+###### Art. 21
 
-c.
+<sup>1.</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
 
-toute date d’entrée en vigueur de la présente Convention conformément à ses
-art. 19 et 20;
+<sup>2.</sup> Toute Partie contractante peut, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la suite, étendre l’application de la présente convention, par déclaration adressée au Secrétaire Général du conseil de l’Europe, à tout autre territoire désigné dans la déclaration et dont elle assure les relations internationales ou pour lequel elle est habilitée à stipuler.
 
-d.
+<sup>3.</sup> Toute déclaration faite en vertu du paragraphe précédent pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire Général.
 
-toute information communiquée en vertu des dispositions du par. 3 de
-l’art. 13;
+###### Art. 22
 
-e.
+<sup>1.</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, formuler une ou plusieurs réserves à l’égard de certaines espèces énumérées dans les annexes I à III et/ou, pour certaines de ces espèces qui seront indiquées dans la ou les réserves, à l’égard de certains moyens ou méthodes de chasse et d’autres formes d’exploitation mentionnés dans l’annexe IV. Des réserves de caractère général ne sont pas admises.
 
-tout rapport établi en application des dispositions de l’art. 15;
+<sup>2.</sup> Toute Partie contractante qui étend l’application de la présente Convention à un territoire désigné dans la déclaration prévue au par. 2 de l’art. 21 peut, pour le territoire concerné, formuler une ou plusieurs réserves conformément aux dispositions du paragraphe précédent.
 
-f.
+<sup>3.</sup> Aucune autre réserve n’est admise.
 
-tout amendement ou toute nouvelle annexe adopté conformément aux art. 16
-et 17 et la date à laquelle cet amendement ou cette nouvelle annexe entre en
-vigueur;
+<sup>4.</sup> Toute Partie contractante qui a formulé une réserve en vertu des par. 1 et 2 du présent article peut la retirer en tout ou en partie en adressant une notification au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet à la date de réception de la notification par le Secrétaire Général.
 
-g.
+###### Art. 23
 
-toute déclaration faite en vertu des dispositions des par. 2 et 3 de l’art. 21;
+<sup>1.</sup> Toute Partie contractante peut, à tout moment, dénoncer la présente Convention en adressant une notification au Secrétaire Général du Conseil de l’Europe.
 
-h.
+<sup>2.</sup> La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire Général.
 
-toute réserve formulée en vertu des dispositions des par. 1 et 2 de l’art. 22;
+###### Art. 24
 
-i.
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Etat signataire, à la Communauté économique européenne signataire de la présente Convention, et à toute Partie contractante:
 
-le retrait de toute réserve effectué en vertu des dispositions du par. 4 de
-l’art. 22;
+- a. toute signature;
+- b. le dépôt de tout instrument de ratification, d’acceptation, d’approbation, ou d’adhésion;
+- c. toute date d’entrée en vigueur de la présente Convention conformément à ses art. 19 et 20;
+- d. toute information communiquée en vertu des dispositions du par. 3 de l’art. 13;
+- e. tout rapport établi en application des dispositions de l’art. 15;
+- f. tout amendement ou toute nouvelle annexe adopté conformément aux art. 16 et 17 et la date à laquelle cet amendement ou cette nouvelle annexe entre en vigueur;
+- g. toute déclaration faite en vertu des dispositions des par. 2 et 3 de l’art. 21;
+- h. toute réserve formulée en vertu des dispositions des par. 1 et 2 de l’art. 22;
+- i. le retrait de toute réserve effectué en vertu des dispositions du par. 4 de l’art. 22;
+- j. toute notification faite en vertu des dispositions de l’art. 23 et la date à laquelle la dénonciation prendra effet.
 
-11
+*En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
-0.455
+Fait à Berne, le 19 septembre 1979, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, à tout Etat et à la communauté économique européenne signataires ainsi qu’à tout Etat invité à signer la présente Convention ou à y adhérer.
 
-Protection de la nature et du paysage
-
-j.
-
-toute notification faite en vertu des dispositions de l’art. 23 et la date à
-laquelle la dénonciation prendra effet.
-
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
-Convention.
-Fait à Berne, le 19 septembre 1979, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
-certifiée conforme à chacun des Etats membres du Conseil de l’Europe, à tout Etat et
-à la communauté économique européenne signataires ainsi qu’à tout Etat invité à
-signer la présente Convention ou à y adhérer.
 (Suivent les signatures)
 
-12
+Champ d’application le 22 janvier 2016
 
-0.455
+| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Albanie | 13 janvier | 1999 | 1<sup>er</sup> mai | 1999 |
+| Allemagne | 13 décembre | 1984 | 1<sup>er</sup> avril | 1985 |
+| Andorre | 13 octobre | 2000 | 1<sup>er</sup> février | 2001 |
+| Arménie | 14 avril | 2008 | 1<sup>er</sup> août | 2008 |
+| Autriche | 2 mai | 1983 | 1<sup>er</sup> septembre | 1983 |
+| Azerbaïdjan | 28 mars | 2000 A | 1<sup>er</sup> juillet | 2000 |
+| Bélarus<sup>*</sup> | 19 février | 2013 A | 1<sup>er</sup> juin | 2013 |
+| Belgique<sup>*</sup> | 24 août | 1990 | 1<sup>er</sup> décembre | 1990 |
+| Bosnie et Herzégovine | 17 novembre | 2008 | 1<sup>er</sup> mars | 2009 |
+| Bulgarie<sup>*</sup> | 31 janvier | 1991 A | 1<sup>er</sup> mai | 1991 |
+| Burkina Faso | 14 juin | 1990 A | 1<sup>er</sup> octobre | 1990 |
+| Chypre<sup>*</sup> | 16 mai | 1988 | 1<sup>er</sup> septembre | 1988 |
+| Croatie<sup>*</sup> | 3 juillet | 2000 | 1<sup>er</sup> novembre | 2000 |
+| Danemark<sup>* **</sup> | 8 septembre | 1982 | 1<sup>er</sup> janvier | 1983 |
+| Espagne<sup>*</sup> | 27 mai | 1986 | 1<sup>er</sup> septembre | 1986 |
+| Estonie | 3 août | 1992 A | 1<sup>er</sup> décembre | 1992 |
+| Finlande<sup>*</sup> <sup>**</sup> | 9 décembre | 1985 | 1<sup>er</sup> avril | 1986 |
+| France<sup>* **</sup> | 26 avril | 1990 | 1<sup>er</sup> août | 1990 |
+| Géorgie* | 19 novembre | 2009 | 1<sup>er</sup> mars | 2010 |
+| Grèce<sup>**</sup> | 13 juin | 1983 | 1<sup>er</sup> octobre | 1983 |
+| Hongrie<sup>*</sup> | 16 novembre | 1989 A | 1<sup>er</sup> mars | 1990 |
+| Irlande | 23 avril | 1982 | 1<sup>er</sup> août | 1982 |
+| Islande<sup>* **</sup> | 17 juin | 1993 | 1<sup>er</sup> octobre | 1993 |
+| Italie | 11 février | 1982 | 1<sup>er</sup> juin | 1982 |
+| Lettonie<sup>*</sup> | 23 janvier | 1997 | 1<sup>er</sup> mai | 1997 |
+| Liechtenstein | 30 octobre | 1980 | 1<sup>er</sup> juin | 1982 |
+| Lituanie<sup>*</sup> | 5 septembre | 1996 | 1<sup>er</sup> janvier | 1997 |
+| Luxembourg | 23 mars | 1982 | 1<sup>er</sup> juillet | 1982 |
+| Macédoine<sup>*</sup> | 17 décembre | 1998 | 1<sup>er</sup> avril | 1999 |
+| Malte<sup>*</sup> <sup>**</sup> | 26 novembre | 1993 | 1<sup>er</sup> mars | 1994 |
+| Maroc | 25 avril | 2001 A | 1<sup>er</sup> août | 2001 |
+| Moldova | 24 mai | 1994 A | 1<sup>er</sup> septembre | 1994 |
+| Monaco | 7 février | 1994 A | 1<sup>er</sup> juin | 1994 |
+| Monténégro | 1<sup>er</sup> octobre | 2009 | 1<sup>er</sup> février | 2010 |
+| Norvège<sup>* **</sup> | 27 mai | 1986 | 1<sup>er</sup> septembre | 1986 |
+| Pays-Bas<sup>*</sup> | 28 octobre | 1980 | 1<sup>er</sup> juin | 1982 |
+| Pologne<sup>*</sup> | 13 septembre | 1995 | 1<sup>er</sup> janvier | 1996 |
+| Portugal | 3 février | 1982 | 1<sup>er</sup> juin | 1982 |
+| République tchèque<sup>*</sup> | 25 février | 1998 | 1<sup>er</sup> juin | 1998 |
+| Roumanie | 18 mai | 1993 A | 1<sup>er</sup> septembre | 1993 |
+| Royaume-Uni<sup>*</sup> <sup>**</sup> | 28 mai | 1982 | 1<sup>er</sup> septembre | 1982 |
+| [tab] Akrotiri et Dhekelia* | 24 octobre | 2001 | 24 octobre | 2001 |
+| [tab] Ile de Man | 24 août | 1992 | 24 août | 1992 |
+| [tab] Jersey | 25 octobre | 2002 | 25 octobre | 2002 |
+| Sénégal | 13 avril | 1987 A | 1<sup>er</sup> août | 1987 |
+| Serbie | 9 janvier | 2008 | 1<sup>er</sup> mai | 2008 |
+| Slovaquie<sup>*</sup> | 23 septembre | 1996 | 1<sup>er</sup> janvier | 1997 |
+| Slovénie<sup>*</sup> | 29 septembre | 1999 | 1<sup>er</sup> janvier | 2000 |
+| Suède | 14 juin | 1983 | 1<sup>er</sup> octobre | 1983 |
+| Suisse | 12 mars | 1981 | 1<sup>er</sup> juin | 1982 |
+| Tunisie<sup>*</sup> | 12 janvier | 1996 A | 1<sup>er</sup> mai | 1996 |
+| Turquie<sup>*</sup> <sup>**</sup> | 2 mai | 1984 | 1<sup>er</sup> septembre | 1984 |
+| Ukraine<sup>*</sup> | 5 janvier | 1999 | 1<sup>er</sup> mai | 1999 |
+| [tab]Union européenne | 7 mai | 1982 | 1<sup>er</sup> septembre | 1982 |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+Annexe I
 
-Champ d’application le 22 janvier 20162
-Etats parties
+# Espèces de flore strictement protégées
 
-Ratification
-Adhésion (A)
-
-Albanie
-Allemagne
-Andorre
-Arménie
-Autriche
-Azerbaïdjan
-Bélarus*
-Belgique*
-Bosnie et Herzégovine
-Bulgarie*
-Burkina Faso
-Chypre*
-Croatie*
-Danemark* **
-Espagne*
-Estonie
-Finlande* **
-France* **
-Géorgie*
-Grèce**
-Hongrie*
-Irlande
-Islande* **
-Italie
-Lettonie*
-Liechtenstein
-Lituanie*
-Luxembourg
-Macédoine*
-Malte* **
-Maroc
-Moldova
-Monaco
-Monténégro
-Norvège* **
-Pays-Bas*
-Pologne*
-Portugal
-
-13 janvier
-13 décembre
-13 octobre
-14 avril
-2 mai
-28 mars
-19 février
-24 août
-17 novembre
-31 janvier
-14 juin
-16 mai
-3 juillet
-8 septembre
-27 mai
-3 août
-9 décembre
-26 avril
-19 novembre
-13 juin
-16 novembre
-23 avril
-17 juin
-11 février
-23 janvier
-30 octobre
-5 septembre
-23 mars
-17 décembre
-26 novembre
-25 avril
-24 mai
-7 février
-1er octobre
-27 mai
-28 octobre
-13 septembre
-3 février
-
-2
-
-Entrée en vigueur
-
-1999
-1984
-2000
-2008
-1983
-2000 A
-2013 A
-1990
-2008
-1991 A
-1990 A
-1988
-2000
-1982
-1986
-1992 A
-1985
-1990
-2009
-1983
-1989 A
-1982
-1993
-1982
-1997
-1980
-1996
-1982
-1998
-1993
-2001 A
-1994 A
-1994 A
-2009
-1986
-1980
-1995
-1982
-
-1er mai
-1er avril
-1er février
-1er août
-1er septembre
-1er juillet
-1er juin
-1er décembre
-1er mars
-1er mai
-1er octobre
-1er septembre
-1er novembre
-1er janvier
-1er septembre
-1er décembre
-1er avril
-1er août
-1er mars
-1er octobre
-1er mars
-1er août
-1er octobre
-1er juin
-1er mai
-1er juin
-1er janvier
-1er juillet
-1er avril
-1er mars
-1er août
-1er septembre
-1er juin
-1er février
-1er septembre
-1er juin
-1er janvier
-1er juin
-
-1999
-1985
-2001
-2008
-1983
-2000
-2013
-1990
-2009
-1991
-1990
-1988
-2000
-1983
-1986
-1992
-1986
-1990
-2010
-1983
-1990
-1982
-1993
-1982
-1997
-1982
-1997
-1982
-1999
-1994
-2001
-1994
-1994
-2010
-1986
-1982
-1996
-1982
-
-RO 1982 813 2077, 1984 231, 1985 371, 1986 522, 1987 1028, 1989 181, 1990 1301,
-1991 1029 1911, 1992 1390, 1994 1722, 1996 728 2560, 2004 4999, 2008 3257,
-2010 3253, 2016 421.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-13
-
-0.455
-
-Protection de la nature et du paysage
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-République tchèque*
-Roumanie
-Royaume-Uni* **
-Akrotiri et Dhekelia*
-Ile de Man
-Jersey
-Sénégal
-Serbie
-Slovaquie*
-Slovénie*
-Suède
-Suisse
-Tunisie*
-Turquie* **
-Ukraine*
-Union européenne
-
-25 février
-18 mai
-28 mai
-24 octobre
-24 août
-25 octobre
-13 avril
-9 janvier
-23 septembre
-29 septembre
-14 juin
-12 mars
-12 janvier
-2 mai
-5 janvier
-7 mai
-
-Entrée en vigueur
-
-1998
-1993 A
-1982
-2001
-1992
-2002
-1987 A
-2008
-1996
-1999
-1983
-1981
-1996 A
-1984
-1999
-1982
-
-1er juin
-1er septembre
-1er septembre
-24 octobre
-24 août
-25 octobre
-1er août
-1er mai
-1er janvier
-1er janvier
-1er octobre
-1er juin
-1er mai
-1er septembre
-1er mai
-1er septembre
-
-1998
-1993
-1982
-2001
-1992
-2002
-1987
-2008
-1997
-2000
-1983
-1982
-1996
-1984
-1999
-1982
-
-* Réserves et déclarations.
-** Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
-en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-a Pour le Royaume en Europe.
-
-14
-
-0.455
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-Annexe I3
-
-Espèces de flore strictement protégées
 (Méd.) = en Méditerranée
 
-Algae
-Chlorophyta
-Caulerpa ollivieri (Méd.)
+## Algae
 
-Fucophycea
-Cystoseira amentacea (inclus var. stricta et var. spicata) (Méd.)
-Cystoseira mediterranea (Méd.)
-Cystoseira sedoides (Méd.)
-Cystoseira spinosa (inclus C. adriatica) (Méd.)
-Cystoseira zosteroides (Méd.)
-Laminaria rodriguezii (Méd.)
-Laminaria ochroleuca (Méd.)
+### Chlorophyta
 
-Rhodophyta
-Goniolithon byssoides (Méd.)
-Lithophyllum lichenoides (Méd.)
-Ptilophora mediterranea (Méd.)
-Schimmelmannia schousboei = S. ornata (Méd.)
-
-Pteridophyta
-Aspleniaceae
-Asplenium hemionitis L.
-Asplenium jahandiezii (Litard.) Rouy
-
-Blechnaceae
-Woodwardia radicans (L.) Sm.
-
-Dicksoniaceae
-Culcita macrocarpa C. Presl
-
-Dryopteridaceae
-Dryopteris corleyi Fraser-Jenk.
-
-3
-
-Nouvelle teneur la mod. adoptée le 5 déc. 1997, en vigueur depuis le 6 mars 1998
-(RO 2008 3257).
-
-15
-
-0.455
-
-Protection de la nature et du paysage
-
-Hymenophyllaceae
-Trichomanes speciosum Willd.
-
-Isoetaceae
-Isoetes boryana Durieu
-Isoetes malinverniana Ces. & De Not.
-
-Marsileaceae
-Marsilea batardae Launert
-Marsilea quadrifolia L.
-Marsilea strigosa Willd.
-Pilularia minuta Durieu ex Braun
-
-Ophioglossaceae
-Botrychium matricariifolium A. Braun ex Koch
-Botrychium multifidum (S. G. Gmelin) Rupr.
-Botrychium simplex Hitchc.
-Ophioglossum polyphyllum A. Braun
-
-Salviniaceae
-Salvinia natans (L.) All.
-
-Gymnospermae
-Cupressaceae
-Tetraclinis articulata (Vahl) Masters
-
-Pinaceae
-Abies nebrodensis (Lojac.) Mattei
-
-Angiospermae
-Alismataceae
-Alisma wahlenbergii (O. R. Holmb.) Juz.
-Caldesia parnassifolia (L.) Parl.
-Luronium natans (L.) Raf.
-
-Amaryllidaceae
-Leucojum nicaeense Ard.
-Narcissus angustifolius Curt.
-Narcissus longispathus Pugsley
-Narcissus nevadensis Pugsley
-Narcissus scaberulus Henriq.
-Narcissus triandrus L.
-16
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Narcissus viridiflorus Schousboe
-Sternbergia candida B. Mathew & Baytop
-
-Apocynaceae
-Rhazya orientalis (Decaisne) A. DC.
-
-Araceae
-Arum purpureospathum Boyce
-
-Aristolochiaceae
-Aristolochia samsunensis Davis
-
-Asclepiadaceae
-Vincetoxicum pannonicum (Borhidi) Holub
-
-Boraginaceae
-Alkanna pinardii Boiss.
-Anchusa crispa Viv. (inclu. A. litoreae Moris)
-Lithodora nitida (H. Ern) R. Fernandes
-Myosotis praecox Hulphers
-Myosotis rehsteineri Wartm.
-Omphalodes kuzinskyana Willk.
-Omphalodes littoralis Lehm.
-Onosma halophilum Boiss. & Heldr.
-Onosma polyphylla Lebed.
-Onosma proponticum Aznav.
-Onosma tornensis Javorka
-Onosma troodi Kotschy
-Solenanthus albanicus (Degen et al.) Degen & Baldacci
-Symphytum cycladense Pawl.
-
-Campanulaceae
-Asyneuma giganteum (Boiss.) Bornm.
-Campanula abietina Griseb. et Schenk.
-Campanula damboldtiana Davis
-Campanula gelida Kovanda
-Campanula lanata Friv.
-Campanula lycica Sorger & Kit Tan
-Campanula morettiana Reichenb.
-Campanula romanica Savul.
-Campanula sabatia De Not.
-Jasione lusitanica A. DC.
-Physoplexis comosa (L.) Schur
-Trachelium asperuloides Boiss. & Orph.
-
-17
-
-0.455
-
-Protection de la nature et du paysage
-
-Caryophyllaceae
-Arenaria nevadensis Boiss. & Reuter
-Arenaria provincialis Chater & Halliday
-Cerastium alsinifolium Tausch
-Dianthus hypanicus Andrz.
-Dianthus nitidus Waldst. et Kit.
-Dianthus rupicola Biv.
-Dianthus serotinus Waldst. et Kit.
-Dianthus urumoffii Stoj. et Acht.
-Gypsophila papillosa P. Porta
-Herniaria algarvica Chaudri
-Herniaria maritima Link
-Minuartia smejkalii Dvorakova
-Moehringia fontqueri Pau
-Moehringia hypanica Grynj. et Klok.
-Moehringia jankae Griseb. ex Janka
-Moehringia tommasinii Marches.
-Petrocoptis grandiflora Rothm.
-Petrocoptis montsicciana O. Bolos Rivas Mart.
-Petrocoptis pseudoviscosa Fernandez Casas
-Saponaria halophila Hedge & Hub.-Mor.
-Silene cretacea Fisch. ex Spreng.
-Silene furcata Raf. subsp. angustiflora (Rupr.) Walters
-Silene haussknechtii Heldr. ex Hausskn.
-Silene hifacensis Rouy ex Willk.
-Silene holzmannii Heldr. ex Boiss.
-Silene mariana Pau
-Silene orphanidis Boiss.
-Silene pompeiopolitana Gay ex. Boiss.
-Silene rothmaleri Pinto da Silva
-Silene salsuginea Hub.-Mor.
-Silene sangaria Coode & Cullen
-Silene velutina Pourret ex Loisel.
-
-Chenopodiaceae
-Beta adanensis Pamuk. apud Aellen
-Beta trojana Pamuk. apud Aellen
-Cremnophyton lanfrancoi Brullo et Pavone
-Kalidiopsis wagenitzii Aellen
-Kochia saxicola Guss.
-Microcnemum coralloides (Loscos & Pardo) subsp. anatolicum Wagenitz
-Salicornia veneta Pignatti & Lausi
-Salsola anatolica Aellen
-Suaeda cucullata Aellen
-
-Cistaceae
-Helianthemum alypoides Losa & Rivas Goday
-18
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Helianthemum arcticum (Grosser) Janch.
-Helianthemum caput-felis Boiss.
-Tuberaria major (Willk.) Pinto da Silva & Roseira
-
-Compositae
-Achillea glaberrima Klok.
-Achillea thracica Velen.
-Anacyclus latealatus Hub.-Mor.
-Andryala levitomentosa (E. I. Nayardy) P. D. Sell
-Anthemis glaberrima (Rech. f.) Greuter
-Anthemis halophila Boiss. & Bal.
-Anthemis trotzkiana Claus ex Bunge.
-Artemisia granatensis Boiss.
-Artemisia insipida Vill.
-Artemisia laciniata Willd.
-Artemisia pancicii (Janka) Ronn.
-Aster pyrenaeus Desf. ex. DC. France
-Aster sibiricus L.
-Carduus myriacanthus Salzm. ex DC.
-Carlina diae (Rech. f.) Meusel & Kastener
-Carlina onopordifolia Besser
-Centaurea alba L. subsp. heldreichii (Halacsy)
-Dostal (Centaurea heldreichii Halacsy)
-Centaurea alba L. subsp. princeps (Boiss. & Heldr.)
-Gugler (Centaurea princeps Boiss. & Heldr.)
-Centaurea akamatis Th. Georgiades & G. Chatzikiriakou
-Centaurea attica Nyman subsp. megarensis (Halacsy & Hayek)
-Dostal (Centaurea megarensis Halacsy & Hayek)
-Centaurea balearica J. D. Rodriguez
-Centaurea borjae Valdes-Berm. & Rivas Goday
-Centaurea citricolor Font Quer
-Centaurea corymbosa Pourret
-Centaurea dubjanskyi Iljin.
-Centaurea hermannii F. Hermann
-Centaurea horrida Badaro
-Centaurea jankae Brandza
-Centaurea kalambakensis Freyn & Sint.
-Centaurea kartschiana Scop.
-Centaurea lactiflora Halacsy
-Centaurea niederi Heldr.
-Centaurea peucedanifolia Boiss. & Orph.
-Centaurea pineticola Iljin.
-Centaurea pinnata Pau
-Centaurea pontica Prodan & E. I. Nayardy
-Centaurea pseudoleucolepis Kleop
-Centaurea pulvinata (G. Blanca) G. Blanca
-Centaurea tchihatcheffii Fich. & Mey.
-19
-
-0.455
-
-Protection de la nature et du paysage
-
-Crepis crocifolia Boiss. & Heldr.
-Crepis granatensis (Willk.) G. Blanca & M. Cueto
-Crepis purpurea Willd. Bieb.
-Dendranthema zawadskyi (Herb.) Tzvel.
-Erigeron frigidus Boiss. ex DC.
-Helichrysum melitense (Pignatti) Brulo, Lanfranco, Pavone et Ronsisvalle
-Helichrysum sibthorpii Rouy
-Hymenostemma pseudanthemis (Kunze) Willd.
-Hyoseris frutescens Brullo et Pavone
-Jurinea cyanoides (L.) Reichenb.
-Jurinea fontqueri Cuatrec.
-Lagoseris purpurea (Willd.) Boiss.
-Lamyropsis microcephala (Moris) Dittrich & Greuter
-Leontodon boryi Boiss. ex DC.
-Leontodon microcephalus (Boiss. ex DC.) Boiss.
-Leontodon siculus (Guss.) Finch & Sell
-Ligularia sibirica (L.) Cass.
-Palaeocyanus crassifolius (Bertoloni) Dostál
-Picris willkommii (Schultz Bip.) Nyman
-Santolina elegans Boiss. ex DC.
-Senecio elodes Boiss. ex DC.
-Senecio nevadensis Boiss. & Reuter
-Serratula tanaitica P. Smirn.
-Sonchus erzincanicus Matthews
-Wagenitzia lancifolia (Sieber ex Sprengel) Dostal
-
-Convolvulaceae
-Convolvulus argyrothamnos Greuter
-Convolvulus pulvinatus Sa’ad
-
-Cruciferae
-Alyssum akamasicum B. L. Burtt
-Alyssum borzaeanum E. I. Nayardy
-Alyssum pyrenaicum Lapeyr. (Ptilotrichum pyrenaicum [Lapeyr.] Boiss.)
-Arabis kennedyae Meikle
-Armoracia macrocarpa (Waldst. & Kit.) Kit. ex Baumg.
-Aurinia uechtritziana (Bornm.) Cullen et T. R. Dudley
-Biscutella neustriaca Bonnet
-Boleum asperum (Pers.) Desvaux
-Brassica glabrescens Poldini
-Brassica hilarionis Post
-Brassica insularis Moris
-Brassica macrocarpa Guss.
-Brassica sylvestris (I.) Mill. subsp. taurica Tzvel.
-Braya purpurasceus (R. Br.) Bunge
-Cochlearia polonica Frohlich
-Coincya rupestris Rouy (Hutera rupestris P. Porta)
-20
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Coronopus navasii Pau
-Crambe koktebelica (Junge) N. Busch.
-Crambe litwinonowii K. Gross.
-Diplotaxis ibicensis (Pau) Gomez-Campo
-Diplotaxis siettiana Maire
-Draba dorneri Heuffel
-Erucastrum palustre (Pirona) Vis.
-Erysimum pieninicum (Zapal.) Pawl.
-Iberis arbuscula Runemark
-Ionopsidium acaule (Desf.) Reichemb.
-Ionopsidium savianum (Caruel) Ball ex Arcang.
-Lepidium turczaninowii Lipsky.
-Murbeckiella sousae Rothm.
-Schivereckia podolica (Besser) Andrz.
-Sisymbrium cavanillesianum Valdes & Castroviejo
-(S. matritense P. W. Ball & Heywood)
-Sisymbrium confertum Stev.
-Sisymbrium supinum L.
-Thlaspi cariense A. Carlström
-Thlaspi jankae A. Kern
-
-Cyperaceae
-Carex secalina Willd. ex Wahlenb.
-Eleocharis carniolica Koch
-
-Dioscoreaceae
-Borderea chouardii (Gaussen) Heslot
-
-Dipsacaceae
-Dipsacus cephalarioides Mathews & Kupicha
-
-Droseraceae
-Aldrovanda vesiculosa L.
-
-Ericaceae
-Vaccinium arctostaphylos L.
-
-Euphorbiaceae
-Euphorbia margalidiana Kuhbier & Lewejohann
-Euphorbia nevadensis Boiss. & Reuter
-
-Gentianaceae
-Centaurium rigualii Esteve Chueca
-Centaurium somedanum Lainz
-Gentiana liguistica R. de Vilm. Chopinet
-Gentianella anglica (Pugsley) E. F. Warburg
-21
-
-0.455
-
-Protection de la nature et du paysage
-
-Geraniaceae
-Erodium astragaloides Boiss. & Reuter
-Erodium chrysanthum L’Herit. ex DC.
-Erodium paularense Fernandez-Gonzalez & Izco
-Erodium rupicola Boiss.
-
-Gesneriaceae
-Haberlea rhodopensis Friv.
-Jankaea heldreichii (Boiss.) Boiss.
-Ramonda serbica Pancic
-
-Gramineae
-Avenula hackelii (Henriq.) Holub
-Bromus bromoideus (Lej.) Crepin
-Bromus grossus Desf. ex DC.
-Bromus interruptus (Hackel) Druce
-Bromus moesiacus Velen.
-Bromus psammophilus P. M. Smith
-Coleanthus subtilis (Tratt.) Seidl
-Eremopoa mardinensis R. Mill
-Gaudinia hispanica Stace & Tutin
-Micropyropsis tuberosa Romero-Zarco Cabezudo
-Poa granitica Br.-Bl.
-Poa riphaea (Ascherson et Graebner) Fritsch
-Puccinellia pungens (Pau) Paunero
-Stipa austroitalica Martinovsky
-Stipa bavarica Martinovsky & H. Scholz
-Stipa danubialis Dihoru & Roman
-Stipa styriaca Martinovsky
-Stipa syreistschikowii P. Smirn.
-Trisetum subalpestre (Hartm.) Neuman
-
-Grossulariaceae
-Ribes sardoum Martelli
-
-Hypericaceae
-Hypericum aciferum (Greuter) N. K. B. Robson
-Hypericum salsugineum Robson & Hub.-Mor.
-
-Iridaceae
-Crocus abantensis T. Baytop & Mathew
-Crocus cyprius Boiss. & Kotschy
-Crocus etruscus Parl.
-Crocus hartmannianus Holmboe
-Crocus robertianus C. D. Brickell
-Gladiolus felicis Mirek
-22
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Iris marsica Ricci & Colasante
-
-Labiatae
-Dracocephalum austriacum L.
-Dracocephalum ruyschiana L.
-Micromeria taygetea P. H. Davis
-Nepeta dirphya (Boiss.) Heldr. ex Halacsy
-Nepeta sphaciotica P. H. Davis
-Origanum cordifolium (Auch. & Montbr.) Vogel
-(Amaracus cordifolium Montr. & Auch.)
-Origanum dictamnus L.
-Origanum scabrum Boiss. & Heldr.
-Phlomis brevibracteata Turrill
-Phlomis cypria Post
-Rosmarinus tomentosus Hub.-Mor. & Maire
-Salvia crassifolia Sibth. & Smith
-Sideritis cypria Post
-Sideritis incana L. subsp. glauca (Cav.) Malagarriga
-Sideritis javalambrensis Pau
-Sideritis serrata Cav. ex Lag.
-Teucrium charidemi Sandwith
-Teucrium lamiifolium D’Urv.
-Teucrium lepicephalum Pau
-Teucrium turredanum Losa & Rivas Goday
-Thymus aznavourii Velen.
-Thymus camphoratus Hoffmanns. & Link
-Thymus carnosus Boiss.
-Thymus cephalotos L.
-
-Leguminosae
-Anthyllis hystrix Cardona, Contandr. & E. Sierra
-Astragalus aitosensis Ivanisch.
-Astragalus algarbiensis Coss. ex Bunge
-Astragalus aquilanus Anzalone
-Astragalus centralpinus Braun-Blanquet
-Astragalus kungurensis Boriss.
-Astragalus macrocarpus DC. subsp. lefkarensis Agerer-Kirchoff & Meikle
-Astragalus maritimus Moris
-Astragalus peterfii Jav.
-Astragalus physocalyx Fischer
-Astragalus psedopurpureus Gusul.
-Astragalus setosulus Gontsch.
-Astragalus tanaiticus C. Koch.
-Astragalus tremolsianus Pau
-Astragalus verrucosus Moris
-Cytisus aeolicus Guss. ex Lindl.
-Genista dorycnifolia Font Quer
-23
-
-0.455
-
-Protection de la nature et du paysage
-
-Genista holopetala (Fleischm. ex Koch) Baldacci
-Genista tetragona Bess.
-Glycyrrhiza iconica Hub.-Mor.
-Hedysarum razoumovianum Fisch. et Helm.
-Ononis maweana Ball
-Oxytropis deflexa (Pallas) DC. subsp. norvegica Nordh.
-Sphaerophysa kotschyana Boiss.
-Thermopsis turcica Kit Tan, Vural & Küçüködü
-Trifolium banaticum (Heuffel) Majovsky
-Trifolium pachycalyx Zoh.
-Trifolium saxatile All.
-Trigonella arenicola Hub.-Mor.
-Trigonella halophila Boiss.
-Trigonella polycarpa Boiss. & Heldr.
-Vicia bifoliolata J. D. Rodriguez
-
-Lentibulariaceae
-Pinguicula crystallina Sibth. & Sm.
-Pinguicula nevadensis (Lindb.) Casper
-
-Liliaceae
-Allium grosii Font Quer
-Allium regelianum A. Beck.
-Allium vuralii Kit Tan
-Androcymbium europaeum (Lange) K. Richter
-Androcymbium rechingeri Greuter
-Asparagus lycaonicus Davis
-Asphodelus bento-rainhae Pinto da Silva
-Chionodoxa lochiae Meikle
-Chionodoxa luciliae Boiss.
-Colchicum arenarium Waldst. & Kit.
-Colchicum corsicum Baker
-Colchicum cousturieri Greuter
-Colchicum davidovii Stef.
-Colchicum fominii Bordz.
-Colchicum micranthum Boiss.
-Fritillaria conica Boiss.
-Fritillaria drenovskii Degen & Stoy.
-Fritillaria epirotica Turrill ex Rix
-Fritillaria euboeica (Rix Doerfler) Rix
-Fritillaria graeca Boiss.
-Fritillaria gussichiae (Degen & Doerfler) Rix
-Fritillaria montana Hoppe.
-Fritillaria obliqua Ker-Gawl.
-Fritillaria rhodocanakis Orph. ex Baker
-Fritillaria tuntasia Heldr. ex Halacsy
-Lilium jankae A. Kerner
-24
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Lilium rhodopaeum Delip.
-Muscari gussonei (Parl.) Tod.
-Ornithogalum reverchonii Lange
-Scilla morrisii Meikle
-Scilla odorata Link
-Tulipa cypria Stapf
-Tulipa goulimya Sealy & Turrill
-Tulipa hungarica Borbas
-Tulipa praecox Ten.
-Tulipa sprengeri Baker
-
-Linaceae
-Linum dolomiticum Borbas
-
-Lythraceae
-Lythrum flexuosum Lag.
-Lythrum thesioides M. Bieb.
-
-Malvaceae
-Kosteletzkya pentacarpos (L.) Ledeb.
-
-Najadaceae
-Caulinia tenuissima (A. br. ex Magnus) Tzvel.
-Najas flexilis (Willd.) Rostk. & W. L. Schmidt
-Najas tenuissima (A. Braun) Magnus
-
-Oleaceae
-Syringa josikaea Jacq. fil.
-
-Orchidaceae
-Cephalanthera cucullata Boiss. & Heldr.
-Comperia comperiana (Steven) Aschers. & Graebner
-Cypripedium calceolus L.
-Dactylorhiza chuhensis Renz & Taub.
-Himantoglossum caprinum (Bieb.) C. Koch.
-Liparis loeselii (L.) Rich.
-Ophrys argolica Fleischm.
-Ophrys isaura Renz & Taub.
-Ophrys kotschyi Fleischm. & Soo
-Ophrys lunulata Parl.
-Ophrys lycia Renz & Taub.
-Ophrys oestrifera Bieb.
-Ophrys taurica (Aggeenko) Nevski
-Orchis provincialis Balb.
-Orchis punctulata Stev. ex Lindl.
-Platanthera obtusata (Pursh) Lindl. subsp. oligantha (Turcz.) Hulten
-25
-
-0.455
-
-Protection de la nature et du paysage
-
-Spiranthes aestivalis (Poiret) L. C. M. Richard
-Steveniella satyrioides (Stev.) Schlechter.
-
-Paeoniaceae
-Paeonia cambessedesii (Willk.) Willk.
-Paeonia clusii F. C. Stern subsp. rhodia (Stearn) Tzanoudakis
-Paeonia officinalis L. subsp. banatica (Rochel) Soo
-Paeonia parnassica Tzanoudakis
-Paeonia tenuifolia L.
-
-Palmae
-Phoenix theophrasti Greuter
-
-Papaveraceae
-Papaver lapponicum (Tolm.) Nordh.
-Rupicapnos africana (Lam.) Pomel
-
-Plumbaginaceae
-Armeria pseudarmeria (Murray) Mansfeld
-Armeria rouyana Daveau
-Armeria soleirolii (Duby) Godron
-Armeria velutina Welv. ex Boiss. & Reuter
-Limonium anatolicum Hedge
-Limonium tamaricoides Bokhari
-
-Polemoniaceae
-Polemonium boreale Adams
-
-Polygonaceae
-Polygonum praelongum Coode & Cullen
-Rheum rhaponticum L.**
-Rumex rupestris Le Gall
-
-Posidoniacea
-Posidonia oceanica (Méd.)
-
-Primulaceae
-Androsace cylindrica DC.
-Androsace mathildae Levier
-Androsace pyrenaica Lam.
-Cyclamen coum Mill.
-Cyclamen kuznetzovii Kotov et Czernova.
-Cyclamen mirabile Hildebr.
-Lysimachia minoricensis J. D. Rodriguez
-Primula apennina Widmer
-Primula deorum Velen.
-26
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Primula frondosa Janka
-Primula egaliksensis Wormsk.
-Primula glaucescens Moretti
-Primula palinuri Petagna
-Primula spectabilis Tratt.
-Primula wulfeniana Scot subsp. baumgarteniana (Degen & Moesz) Ludi
-Soldanella villosa Darracq
-
-Ranunculaceae
-Aconitum corsicum Gayer
-Aconitum flerovii Steinb.
-Aconitum lasiocarpum (Reichenb.) Gayer
-Adonis cyllenea Boiss., Heldr. & Orph.
-Adonis distorta Ten.
-Anemone uralense Nevski.
-Aquilegia bertolonii Schott
-Aquilegia kitaibelii Schott
-Aquilegia ottonis subsp. taygetea (Orph.) Strid
-Aquilegia pyrenaica DC. subsp. cazorlensis (Heywood) Galiano & Rivas
-Martinez (Aquilegia cazorlensis Heywood)
-Consolida samia P. H. Davis
-Delphinium caseyi B. L. Burtt
-Pulsatilla grandis Wend. (Pulsatilla halleri [All.] Willd. subsp. grandis
-[Wend.] Meikle)
-Pulsatilla patens (L.) Miller
-Pulsatilla slavica G. Reuss
-Ranunculus fontanus C. Presl
-Ranunculus kykkoensis Meikle
-Ranunculus weyleri Mares
-
-Resedaceae
-Reseda decursiva Forssk. Gibraltar
-
-Rosaceae
-Crataegus dikmensis Pojark
-Geum bulgaricum Panc.
-Potentilla delphinensis Gren. & Godron
-Potentilla emilii-popii E. I. Nayardy
-Potentilla silesiaca Uechtr.
-Pyrus anatolica Browicz
-
-Rubiaceae
-Galium cracoviense Ehrend.
-Galium globuliferum Hub.-Mor. & Reese
-Galium litorale Guss.
-Galium moldavicum (Dobrescu) Franco
-Galium rhodopeum Velen.
-27
-
-0.455
-
-Protection de la nature et du paysage
-
-Galium viridiflorum Boiss. & Reuter
-
-Santalaceae
-Thesium ebracteatum Hayne
-
-Saxifragaceae
-Saxifraga berica (Beguinot) D. A. Webb
-Saxifraga cintrana Kuzinsky ex Willk.
-Saxifraga florulenta Moretti
-Saxifraga hirculus L.
-Saxifraga presolanensis Engl.
-Saxifraga tombeanensis Boiss. ex Engl.
-Saxifraga valdensis DC.
-Saxifraga vayredana Luizet
-
-Scrophulariaceae
-Antirrhinum charidemi Lange
-Euphrasia marchesettii Wettst. ex Marches.
-Linaria algarviana Chav.
-Linaria ficalhoana Rouy
-Linaria flava (Poiret) Desf.
-Linaria hellenica Turril
-Linaria loeselii Schweigger
-Linaria pseudolaxiflora Lojacono
-Linaria ricardoi Cout.
-Linaria tursica B. Valdes & Cabezudo
-Lindernia procumbens (Krocker) Philcox
-Odontites granatensis Boiss.
-Pedicularis sudetica Willd.
-Verbascum afyonense Hub.-Mor.
-Verbascum basivelatum Hub.-Mor.
-Verbascum cylleneum (Boiss. & Heldr.) Kuntze
-Verbascum degenii Hal.
-Verbascum purpureum (Janka) Hub.-Mor.
-Verbascum stepporum Hub.-Mor.
-Veronica euxina Turrill
-Veronica oetaea L.-A. Gustavsson
-Veronica turrilliana Stoj. et Stef.
-
-Selaginaceae
-Globularia stygia Orph. ex Boiss.
-
-Solanaceae
-Atropa baetica Willk.
-Mandragora officinarum L.
-
-28
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Thymelaeaceae
-Daphne arbuscula Celak.
-Daphne petraea Leybold
-Daphne rodriguezii Texidor
-Thymelea broterana Coutinho
-
-Trapaceae
-Trapa natans L.
-
-Typhaceae
-Typha minima Funk
-Typha shuttleworthii Koch & Sonder
-
-Ulmaceae
-Zelkova abelicea (Lam.) Boiss.
-
-Umbelliferae
-Angelica heterocarpa Lloyd
-Angelica palustris (Besser) Hoffman
-Apium bermejoi Llorens
-Apium repens (Jacq.) Lag.
-Athamanta cortiana Ferrarini
-Bupleurum capillare Boiss. & Heldr.
-Bupleurum dianthifolium Guss.
-Bupleurum kakiskalae Greuter
-Eryngium alpinum L.
-Eryngium viviparum Gay
-Ferula halophila H. Pesmen
-Ferula orientalis L.
-Ferula sadleriana Ledebour
-Laserpitium longiradium Boiss.
-Naufraga balearica Constance & Cannon
-Oenanthe conioides Lange
-Petagnia saniculifolia Guss.
-Rouya polygama (Desf.) Coincy
-Seseli intricatum Boiss.
-Thorella verticillatinundata (Thore) Briq.
-
-Valerianaceae
-Centranthus kellererii (Stoj. Stef. et Georg.). J.K.B. Richardson
-Centranthus trinervis (Viv.) Beguinot
-
-Violaceae
-Viola athois W. Becker
-Viola cazorlensis Gandoger
-
-29
-
-0.455
-
-Protection de la nature et du paysage
-
-Viola cryana Gillot
-Viola delphinantha Boiss.
-Viola hispida Lam.
-Viola jaubertiana Mares & Vigineix
-
-Zannichelliacea
-Cymodocea nodosa (Méd.)
-
-Zosteracea
-Zostera marina (Med.)
-
-Bryophyta
-Bryopsida: Anthocerotae
-Anthocerotaceae
-Notothylas orbicularis (Schwein.) Sull.
-
-Bryopsida: Hepaticae
-Aytoniaceae
-Mannia triandra (Scop.) Grolle
-
-Cephaloziaceae
-
-Cephalozia macounii (Aust.) Aust.
-
-Codoniaceae
-Petalophyllum ralfsii (Wils.) Nees et Gott. ex Lehm.
-
-Frullaniaceae
-Frullania parvistipula Steph.
-
-Gymnomitriaceae
-Marsupella profunda Lindb.
-
-Jungermanniaceae
-Jungermannia handelii (Schiffn.) Amak.
-
-Ricciaceae
-Riccia breidleri Jur. ex Steph.
-
-Riellaceae
-Riella helicophylla (Mont.) Hook.
-
-30
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Scapaniaceae
-Scapania massalongi (K. Muell.) K. Muell.
-
-Bryopsida: Musci
-Amblystegiaceae
-Drepanocladus vernicosus (Mitt.) Warnst.
-
-Bruchiaceae
-Bruchia vogesiaca Schwaegr.
-
-Buxbaumiaceae
-Buxbaumia viridis (Moug. ex Lam. & DC.) Brid. ex Moug. & Nestl.
-
-Dicranaceae
-Atractylocarpus alpinus (Schimp. ex Milde) Lindb.
-Cynodontium suecicum (H. Arn. & C. Jens) I. Hag.
-Dicranum viride (Sull. & Lesq.) Lindb.
-
-Fontinalaceae
-Dichelyma capillaceum (With.) Myr.
-
-Funariaceae
-Pyramidula tetragona (Brid.) Brid.
-
-Hookeriaceae
-Distichophyllum carinatum Dix. & Nich.
-
-Meesiaceae
-Meesia longiseta Hedw.
-
-Orthotrichaceae
-Orthotrichum rogeri Brid.
-
-Sphagnaceae
-Sphagnum pylaisii Brid.
-
-Splachnaceae
-Tayloria rudolphiana (Garov.) B. S. G.
-
-31
-
-0.455
-
-Protection de la nature et du paysage
-
-Espèces endémiques de la région macaronésienne
-Pteridophyta
-Aspleniaceae
-Asplenium azoricum Lovis, Rasbach & Reichstein
-
-Dryopteridaceae
-Polystichum drepanum (Swartz) C. Presl
-
-Hymenophyllaceae
-Hymenophyllum maderensis Gibby & Lowis
-
-Isoetaceae
-Isoetes azorica Durieu ex Milde
-
-Lycopodiaceae
-Diphasium maderense (Wilce.) Rothm.
-
-Marsileaceae
-Marsilea azorica Launert
-
-Gymnospermae
-Cupresaceae
-Juniperus brevifolia (Seub.) Antoine
-
-Angiospermae
-Agavaceae
-Dracaena draco (L.) L.
-
-Asclepiadaceae
-Caralluma burchardii N. E. Brown
-Ceropegia chrysantha Svent.
-
-Berberidaceae
-Berberis maderensis Lowe
-
-Boraginaceae
-Echium gentianoides Webb ex Coincy
-Echium handiense Svent.
-Echium pininana Webb et Berth.
-Myosotis azorica H. C. Watson
-Myosotis maritima Hochst. ex Seub.
-32
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Campanulaceae
-Azorina vidalii (H. C. Watson) Feer
-Musschia aurea (L. f.) DC.
-Musschia wollastonii Lowe
-
-Caprifoliaceae
-Sambucus palmensis Link
-
-Caryophyllaceae
-Cerastium azoricum Hochst.
-Silene nocteolens Webb et Berth.
-
-Cistaceae
-Cistus chinamadensis Bañares & Romero
-Helianthemum bystropogophyllum Svent.
-Helianthemum teneriffae Cosson
-
-Compositae
-Andryala crithmifolia Ait.
-Argyranthemum lidii Humphries
-Argyranthemum pinnatifidum (L. F.) Lowe subsp. succulentum (Lowe)
-Humphries
-Argyranthemum winterii (Svent.) Humphries
-Atractylis arbuscula Svent. & Michaelis
-Atractylis preauxiana Schultz Bip.
-Bellis azorica Hochst. ex Seub.
-Calendula maderensis DC.
-Cheirolophus duranii (Burchard) Holub
-Cheirolophus falsisectus Montelongo et Moraleda
-Cheirolophus ghomerythus (Svent.) Holub
-Cheirolophus junonianus (Svent.) Holub
-Cheirolophus metlesicsii Montelongo
-Cheirolophus santosabreui Santos
-Cheirolophus satarataensis (Svent.) Holub
-Cheirolophus tagananensis (Svent.) Holub
-Helichrysum monogynum B. L. Burth. & Sunding
-Helichrysum gossypinum Webb
-Hypochoeris oligocephala (Svent. & D. Bramwell) Lack
-Lactuca watsoniana Trelease
-Leotodon filii (Hochst. ex Seub.) Paiva & Orm.
-Onopordum carduelinum Bolle
-Onopordum nogalesii Svent.
-Pericallis hadrosomus Svent.
-Pericallis malvifolia (L’Hér) B. Nord.
-Phagnalon benetii Lowe
-Senecio hermosae Pitard
-33
-
-0.455
-
-Protection de la nature et du paysage
-
-Sonchus gandogeri Pitard
-Stemmacantha cynaroides
-Sventenia bupleuroides Font Quer
-Tanacetum o’shanahanii Febles. Marrero et Suárez
-Tanacetum ptarmiciflorum (Webb) Schultz Bip.
-Tolpis glabrescens Kämmer
-
-Convolvulaceae
-Convolvulus caput-medusae Lowe
-Convolvulus lopez-socasi Svent.
-Convolvulus massonii A. Dietr.
-Pharbitis preauxii Webb
-
-Crassulaceae
-Aeonium balsamiferum Webb et Berth.
-Aeonium gomeraense Praeger
-Aeonium saundersii Bolle
-Aichrysum dumosum (Lowe) Praeg.
-Monanthes wildpretii Bañares & Scholz
-
-Cruciferae
-Crambe arborea Webb ex Christ
-Crambe laevigata DC. ex Christ
-Crambe scoparia Svent.
-Crambe sventenii B. Petters. ex. Bramw. & Sunding
-Parolinia schizogynoides Svent.
-Sinapidendron sempervivifolium Mnzs.
-
-Cyperaceae
-Carex malato-belizii Raymond
-
-Dipsacaceae
-Scabiosa nitens Roem. & Schult.
-
-Ericaceae
-Daboecia azorica Tutin & Warb.
-Erica scoparia L. subsp. azorica (Hochst.) D. A. Webb
-
-Euphorbiaceae
-Euphorbia bourgaeana Gay ex Boiss.
-Euphorbia handiensis Burchard
-Euphorbia lambii Svent.
-Euphorbia stygiana H. C. Watson
-
-Geraniaceae
-Geranium maderense Yeo
-34
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Gramineae
-Agrostis gracilaxa Franco
-Deschampsia maderensis (Hack. et Bornm.) Buschm.
-Phalaris maderensis (Mnzs.) Mnzs.
-
-Labiatae
-Micromeria glomerata P. Pérez
-Micromeria leucantha Svent. ex Pérez
-Salvia herbanica Santos et Fernández
-Sideritis cystosiphon Svent.
-Sideritis discolor (Webb ex de Noe) Bolle
-Sideritis infernalis Bolle
-Sideritis marmorea Bolle
-Teucrium abutiloides l’Her.
-
-Leguminosae
-Adenocarpus ombriosus Ceb. & Ort.
-Anthyllis lemanniana Lowe
-Anagyris latifolia Brouss. ex Willd.
-Cicer canariensis Santos & Gweil
-Dorycnium spectabile Webb & Berthel.
-Genista benehoavensis (Bolle ex Svent.) Del Arco
-Lotus azoricus P. W. Ball
-Lotus callis-viridis D. Bramwell & D. H. Davis
-Lotus eremiticus Santos
-Lotus kunkelii (E. Chueca) D. Bramwell et al.
-Lotus maculatus Breitfeld
-Lotus pyranthus P. Perez
-Teline nervosa (Esteve) A. Hansen et Sund.
-Teline rosmarinifolia Webb & Berthel.
-Teline salsoloides Arco & Acebes.
-Vicia dennesiana H. C. Watson
-
-Liliaceae
-Androcymbium psammophilum Svent.
-Smilax divaricata Sol. ex Wats.
-
-Myricaceae
-Myrica rivas-martinezii Santos.
-
-Oleaceae
-Jasminium azoricum L.
-Picconia azorica (Tutin) Knbol.
-
-35
-
-0.455
-
-Protection de la nature et du paysage
-
-Orchidaceae
-Barlia metlesicsiaca Teschner
-Goodyera macrophylla Lowe
-Orchis scopulorum Summerh.
-
-Pittosporaceae
-Pittosporum coriaceum Dryander ex Aiton
-
-Plantaginaceae
-Plantago famarae Svent.
-Plantago malato-belizii Lawalree
-
-Plumbaginaceae
-Limonium arborescens (Brouss.) Kuntze
-Limonium dendroides Svent.
-Limonium fruticans (Webb) O. Kuntze
-Limonium perezii (Stapf) Hubb
-Limonium preauxii (Webb et Berth.) O. Kuntze
-Limonium spectabile (Svent.) Kunkel & Sunding
-Limonium sventenii Santos & Fernandez Galvan
-
-Polygonaceae
-Rumex azoricus Rech.
-
-Rhamnaceae
-Frangula azorica Tutin
-
-Rosaceae
-Bencomia brachystachya Svent.
-Bencomia exstipulata Svent.
-Bencomia sphaerocarpa Svent.
-Chamaemeles coriacea Lindl.
-Dendriopoterium pulidoi Svent.
-Marcetella maderensis (Bornm.) Svent.
-Prunus lusitanica subsp. azorica (Moui.). Franco
-
-Rutaceae
-Ruta microcarpa Svent.
-
-Santalaceae
-Kunkeliella canariensis Stearn
-Kunkeliella psilotoclada (Svent.) Stearn
-Kunkeliella subsucculenta Kammer
-
-36
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Sapotaceae
-Sideroxylon marmulano Banks ex Lowe
-
-Saxifragaceae
-Saxifraga portosanctana Boiss.
-
-Scrophulariaceae
-Euphrasia azorica H. C. Watson
-Euphrasia grandiflora Hochst.
-Isoplexis chalcantha Svent. & O’Shanahan
-Isoplexis isabelliana (Webb & Berthel.) Masferrer
-
-Selaginaceae
-Globularia ascanii D. Bramwell & Kunkel
-Globularia sarcophylla Svent.
-
-Solanaceae
-Solanum lidii Sunding
-
-Umbelliferae
-Ammi trifoliatum (Wats.) Trel.
-Bunium brevifolium Lowe
-Bupleurum handiense (Bolle) Kunkel
-Chaerophylum azoricum Trel.
-Monizia edulis Lowe
-Ferula latipinna Santos
-Sanicula azorica Gunthn. ex Seub.
-
-Violaceae
-Viola paradoxa Lowe
-
-Bryophyta
-Bryopsida: Musci
-Echinodiaceae
-Echinodium spinosum (Mitt.) Jur.
-
-Pottiaceae
-Bryoerythrophyllum machadoanum (Sergio) M. Hill
-
-Thamniaceae
-Thamnobryum fernandesii Sergio
-
-37
-
-0.455
-
-Protection de la nature et du paysage
-
-Annexe II4
-
-Espèces de faune strictement protégées
-Vertébrés
+- [tab] *Caulerpa ollivieri* (Méd.)
+
+### Fucophycea
+
+- [tab] *Cystoseira amentacea* (inclus var. *stricta*et var. *spicata*) (Méd.)
+- [tab] *Cystoseira mediterranea* (Méd.)
+- [tab] *Cystoseira sedoides* (Méd.)
+- [tab] *Cystoseira**spinosa* (inclus C. *adriatica*) (Méd.)
+- [tab] *Cystoseira zosteroides* (Méd.)
+- [tab] *Laminaria rodriguezii* (Méd.)
+- [tab] *Laminaria ochroleuca* (Méd.)
+
+### Rhodophyta
+
+- [tab] *Goniolithon byssoides* (Méd.)
+- [tab] *Lithophyllum lichenoides* (Méd.)
+- [tab] *Ptilophora mediterranea* (Méd.)
+- [tab] *Schimmelmannia schousboei = S. ornata* (Méd.)
+
+## Pteridophyta
+
+### Aspleniaceae
+
+- [tab] *Asplenium hemionitis* L.
+- [tab] *Asplenium jahandiezii* (Litard.) Rouy
+
+### Blechnaceae
+
+- [tab] *Woodwardia radicans* (L.) Sm.
+
+### Dicksoniaceae
+
+- [tab] *Culcita macrocarpa* C. Presl
+
+### Dryopteridaceae
+
+- [tab] *Dryopteris corleyi* Fraser-Jenk.
+
+### Hymenophyllaceae
+
+- [tab] *Trichomanes speciosum* Willd.
+
+### Isoetaceae
+
+- [tab] *Isoetes boryana* Durieu
+- [tab] *Isoetes malinverniana* Ces. & De Not.
+
+### Marsileaceae
+
+- [tab] *Marsilea batardae* Launert
+- [tab] *Marsilea quadrifolia* L.
+- [tab] *Marsilea strigosa* Willd.
+- [tab] *Pilularia**minuta* Durieu ex Braun
+
+### Ophioglossaceae
+
+- [tab] *Botrychium**matricariifolium* A. Braun ex Koch
+- [tab] *Botrychium multifidum* (S. G. Gmelin) Rupr.
+- [tab] *Botrychium simplex* Hitchc.
+- [tab] *Ophioglossum polyphyllum* A. Braun
+
+### Salviniaceae
+
+- [tab] *Salvinia natans* (L.) All.
+
+## Gymnospermae
+
+### Cupressaceae
+
+- [tab] *Tetraclinis articulata*(Vahl) Masters
+
+### Pinaceae
+
+- [tab] *Abies nebrodensis* (Lojac.) Mattei
+
+## Angiospermae
+
+### Alismataceae
+
+- [tab] *Alisma**wahlenbergii* (O. R. Holmb.) Juz.
+- [tab] *Caldesia parnassifolia* (L.) Parl.
+- [tab] *Luronium natans* (L.) Raf.
+
+### Amaryllidaceae
+
+- [tab] *Leucojum nicaeense* Ard.
+- [tab] *Narcissus angustifolius* Curt.
+- [tab] *Narcissus longispathus* Pugsley
+- [tab] *Narcissus nevadensis* Pugsley
+- [tab] *Narcissus scaberulus* Henriq.
+- [tab] *Narcissus triandrus* L.
+- [tab] *Narcissus viridiflorus* Schousboe
+- [tab] *Sternbergia candida* B. Mathew & Baytop
+
+### Apocynaceae
+
+- [tab] *Rhazya orientalis* (Decaisne) A. DC.
+
+### Araceae
+
+- [tab] *Arum purpureospathum* Boyce
+
+### Aristolochiaceae
+
+- [tab] *Aristolochia samsunensis* Davis
+
+### Asclepiadaceae
+
+- [tab] *Vincetoxicum pannonicum* (Borhidi) Holub
+
+### Boraginaceae
+
+- [tab] *Alkanna pinardii* Boiss.
+- [tab] *Anchusa**crispa* Viv. (inclu. A. litoreae Moris)
+- [tab] *Lithodora**nitida* (H. Ern) R. Fernandes
+- [tab] *Myosotis praecox* Hulphers
+- [tab] *Myosotis rehsteineri* Wartm.
+- [tab] *Omphalodes kuzinskyana* Willk.
+- [tab] *Omphalodes littoralis* Lehm.
+- [tab] *Onosma halophilum* Boiss. & Heldr.
+- [tab] *Onosma polyphylla* Lebed.
+- [tab] *Onosma proponticum* Aznav.
+- [tab] *Onosma tornensis* Javorka
+- [tab] *Onosma troodi* Kotschy
+- [tab] *Solenanthus albanicus* (Degen et al.) Degen & Baldacci
+- [tab] *Symphytum cycladense* Pawl.
+
+### Campanulaceae
+
+- [tab] *Asyneuma giganteum* (Boiss.) Bornm.
+- [tab] *Campanula**abietina* Griseb. et Schenk.
+- [tab] *Campanula damboldtiana* Davis
+- [tab] *Campanula gelida* Kovanda
+- [tab] *Campanula lanata* Friv.
+- [tab] *Campanula lycica* Sorger & Kit Tan
+- [tab] *Campanula morettiana* Reichenb.
+- [tab] *Campanula romanica* Savul.
+- [tab] *Campanula sabatia* De Not.
+- [tab] *Jasione lusitanica* A. DC.
+- [tab] *Physoplexis comosa* (L.) Schur
+- [tab] *Trachelium asperuloides* Boiss. & Orph.
+
+### Caryophyllaceae
+
+- [tab] *Arenaria nevadensis* Boiss. & Reuter
+- [tab] *Arenaria provincialis* Chater & Halliday
+- [tab] *Cerastium alsinifolium* Tausch
+- [tab] *Dianthus hypanicus* Andrz.
+- [tab] *Dianthus nitidus* Waldst. et Kit.
+- [tab] *Dianthus rupicola* Biv.
+- [tab] *Dianthus serotinus* Waldst. et Kit.
+- [tab] *Dianthus urumoffii* Stoj. et Acht.
+- [tab] *Gypsophila papillosa* P. Porta
+- [tab] *Herniaria algarvica* Chaudri
+- [tab] *Herniaria maritima* Link
+- [tab] *Minuartia smejkalii* Dvorakova
+- [tab] *Moehringia fontqueri* Pau
+- [tab] *Moehringia hypanica* Grynj. et Klok.
+- [tab] *Moehringia jankae* Griseb. ex Janka
+- [tab] *Moehringia tommasinii* Marches.
+- [tab] *Petrocoptis grandiflora* Rothm.
+- [tab] *Petrocoptis**montsicciana* O. Bolos Rivas Mart.
+- [tab] *Petrocoptis pseudoviscosa* Fernandez Casas
+- [tab] *Saponaria**halophila* Hedge & Hub.-Mor.
+- [tab] *Silene**cretacea* Fisch. ex Spreng.
+- [tab] *Silene furcata Raf. subsp. angustiflora (Rupr.) Walters*
+- [tab] *Silene**haussknechtii* Heldr. ex Hausskn.
+- [tab] *Silene hifacensis Rouy ex Willk.*
+- [tab] *Silene holzmannii* Heldr. ex Boiss.
+- [tab] *Silene mariana* Pau
+- [tab] *Silene orphanidis* Boiss.
+- [tab] *Silene**pompeiopolitana* Gay ex. Boiss.
+- [tab] *Silene**rothmaleri* Pinto da Silva
+- [tab] *Silene salsuginea* Hub.-Mor.
+- [tab] *Silene sangaria* Coode & Cullen
+- [tab] *Silene velutina* Pourret ex Loisel.
+
+### Chenopodiaceae
+
+- [tab] *Beta adanensis* Pamuk. apud Aellen
+- [tab] *Beta**trojana* Pamuk. apud Aellen
+- [tab] *Cremnophyton lanfrancoi*Brullo et Pavone
+- [tab] *Kalidiopsis wagenitzii* Aellen
+- [tab] *Kochia saxicola* Guss.
+- [tab] *Microcnemum coralloides* (Loscos & Pardo) subsp. *anatolicum* Wagenitz
+- [tab] *Salicornia veneta* Pignatti & Lausi
+- [tab] *Salsola anatolica* Aellen
+- [tab] *Suaeda cucullata* Aellen
+
+### Cistaceae
+
+- [tab] *Helianthemum**alypoides* Losa & Rivas Goday
+- [tab] *Helianthemum arcticum* (Grosser) Janch.
+- [tab] *Helianthemum caput-felis* Boiss.
+- [tab] *Tuberaria**major* (Willk.) Pinto da Silva & Roseira
+
+### Compositae
+
+- [tab] *Achillea glaberrima* Klok.
+- [tab] *Achillea thracica* Velen.
+- [tab] *Anacyclus latealatus* Hub.-Mor.
+- [tab] *Andryala**levitomentosa* (E. I. Nayardy) P. D. Sell
+- [tab] *Anthemis**glaberrima* (Rech. f.) Greuter
+- [tab] *Anthemis halophila* Boiss. & Bal.
+- [tab] *Anthemis**trotzkiana* Claus ex Bunge.
+- [tab] *Artemisia granatensis* Boiss.
+- [tab] *Artemisia insipida* Vill.
+- [tab] *Artemisia laciniata* Willd.
+- [tab] *Artemisia pancicii* (Janka) Ronn.
+- [tab] *Aster pyrenaeus* Desf. ex. DC. France
+- [tab] *Aster sibiricus* L.
+- [tab] *Carduus myriacanthus* Salzm. ex DC.
+- [tab] *Carlina**diae* (Rech. f.) Meusel & Kastener
+- [tab] *Carlina onopordifolia* Besser
+- [tab] *Centaurea alba* L. subsp. *heldreichii* (Halacsy) Dostal (*Centaurea heldreichii* Halacsy)
+- [tab] *Centaurea alba* L. subsp. *princeps*(Boiss. & Heldr.) Gugler (*Centaurea princeps* Boiss. & Heldr.)
+- [tab] *Centaurea akamatis*Th. Georgiades & G. Chatzikiriakou
+- [tab] *Centaurea attica* Nyman subsp. *megarensis* (Halacsy & Hayek) Dostal (*Centaurea megarensis* Halacsy & Hayek)
+- [tab] *Centaurea balea**rica* J. D. Rodriguez
+- [tab] *Centaurea**borjae* Valdes-Berm. & Rivas Goday
+- [tab] *Centaurea citricolor* Font Quer
+- [tab] *Centaurea corymbosa* Pourret
+- [tab] *Centaurea dubjanskyi* Iljin.
+- [tab] *Centaurea hermannii* F. Hermann
+- [tab] *Centaurea horrida* Badaro
+- [tab] *Centaurea jankae* Brandza
+- [tab] *Centaurea kalambakensis* Freyn & Sint.
+- [tab] *Centaurea kartschiana* Scop.
+- [tab] *Centaurea lactiflora* Halacsy
+- [tab] *Centaurea niederi* Heldr.
+- [tab] *Centaurea peucedanifolia* Boiss. & Orph.
+- [tab] *Centaurea pineticola* Iljin.
+- [tab] *Centaurea pinnata* Pau
+- [tab] *Centaurea**pontica* Prodan & E. I. Nayardy
+- [tab] *Centaurea pseudoleucolepis* Kleop
+- [tab] *Centaurea**pulvinata* (G. Blanca) G. Blanca
+- [tab] *Centaurea tchihatcheffii* Fich. & Mey.
+- [tab] *Crepis crocifolia* Boiss. & Heldr.
+- [tab] *Crepis**granatensis* (Willk.) G. Blanca & M. Cueto
+- [tab] *Crepis purpurea* Willd. Bieb.
+- [tab] *Dendranthema zawadskyi* (Herb.) Tzvel.
+- [tab] *Erigeron frigidus* Boiss. ex DC.
+- [tab] *Helichrysum**melitense*(Pignatti) Brulo, Lanfranco, Pavone et Ronsisvalle
+- [tab] *Helichrysum sibthorpii* Rouy
+- [tab] *Hymenostemma pseudanthemis* (Kunze) Willd.
+- [tab] *Hyoseris frutescens*Brullo et Pavone
+- [tab] *Jurinea cyanoides* (L.) Reichenb.
+- [tab] *Jurinea fontqueri* Cuatrec.
+- [tab] *Lagoseris purpurea* (Willd.) Boiss.
+- [tab] *Lamyropsis microcephala* (Moris) Dittrich & Greuter
+- [tab] *Leontodon boryi* Boiss. ex DC.
+- [tab] *Leontodon microcephalus* (Boiss. ex DC.) Boiss.
+- [tab] *Leontodon**siculus* (Guss.) Finch & Sell
+- [tab] *Ligularia sibirica* (L.) Cass.
+- [tab] *Palaeocyanus crassifolius*(Bertoloni) Dostál
+- [tab] *Picris willkommii* (Schultz Bip.) Nyman
+- [tab] *Santolina**elegans* Boiss. ex DC.
+- [tab] *Senecio elodes* Boiss. ex DC.
+- [tab] *Senecio nevadensis* Boiss. & Reuter
+- [tab] *Serratula tanaitica* P. Smirn.
+- [tab] *Sonchus erzincanicus* Matthews
+- [tab] *Wagenitzia lancifolia* (Sieber ex Sprengel) Dostal
+
+### Convolvulaceae
+
+- [tab] *Convolvulus argyrothamnos* Greuter
+- [tab] *Convolvulus pulvinatus* Sa’ad
+
+### Cruciferae
+
+- [tab] *Alyssum akamasicum* B. L. Burtt
+- [tab] *Alyssum borzaeanum* E. I. Nayardy
+- [tab] *Alyssum pyrenaicum* Lapeyr. (*Ptilotrichum pyrenaicum* [Lapeyr.] Boiss.)
+- [tab] *Arabis kennedyae* Meikle
+- [tab] *Armoracia**macrocarpa* (Waldst. & Kit.) Kit. ex Baumg.
+- [tab] *Aurinia uechtritziana* (Bornm.) Cullen et T. R. Dudley
+- [tab] *Biscutella neustriaca* Bonnet
+- [tab] *Boleum asperum* (Pers.) Desvaux
+- [tab] *Brassica glabrescens* Poldini
+- [tab] *Brassica hilarionis* Post
+- [tab] *Brassica insularis* Moris
+- [tab] *Brassica macrocarpa* Guss.
+- [tab] *Brassica sylvestris* (I.) Mill. subsp. *taurica* Tzvel.
+- [tab] *Braya**purpurasceus* (R. Br.) Bunge
+- [tab] *Cochlearia polonica* Frohlich
+- [tab] *Coincya rupestris* Rouy (*Hutera rupestris* P. Porta)
+- [tab] *Coronopus navasii Pau*
+- [tab] *Crambe**koktebelica* (Junge) N. Busch.
+- [tab] *Crambe litwinonowii* K. Gross.
+- [tab] *Diplotaxis ibicensis* (Pau) Gomez-Campo
+- [tab] *Diplotaxis siettiana* Maire
+- [tab] *Draba dorneri* Heuffel
+- [tab] *Erucastrum palustre* (Pirona) Vis.
+- [tab] *Erysimum pieninicum* (Zapal.) Pawl.
+- [tab] *Iberis arbuscula* Runemark
+- [tab] *Ionopsidium acaule* (Desf.) Reichemb.
+- [tab] *Ionopsidium savianum* (Caruel) Ball ex Arcang.
+- [tab] *Lepidium turczaninowii* Lipsky.
+- [tab] *Murbeckiella sousae* Rothm.
+- [tab] *Schivereckia podolica* (Besser) Andrz.
+- [tab] *Sisymbrium**cavanillesianum* Valdes & Castroviejo (*S. matritense*P. W. Ball & Heywood)
+- [tab] *Sisymbrium confertum* Stev.
+- [tab] *Sisymbrium supinum* L.
+- [tab] *Thlaspi cariense* A. Carlström
+- [tab] *Thlaspi jankae* A. Kern
+
+### Cyperaceae
+
+- [tab] *Carex secalina*Willd. ex Wahlenb.
+- [tab] *Eleocharis carniolica* Koch
+
+### Dioscoreaceae
+
+- [tab] *Borderea chouardii* (Gaussen) Heslot
+
+### Dipsacaceae
+
+- [tab] *Dipsacus cephalarioides* Mathews & Kupicha
+
+### Droseraceae
+
+- [tab] *Aldrovanda vesiculosa* L.
+
+### Ericaceae
+
+- [tab] *Vaccinium arctostaphylos* L.
+
+### Euphorbiaceae
+
+- [tab] *Euphorbia margalidiana* Kuhbier & Lewejohann
+- [tab] *Euphorbia nevadensis* Boiss. & Reuter
+
+### Gentianaceae
+
+- [tab] *Centaurium rigualii* Esteve Chueca
+- [tab] *Centaurium somedanum* Lainz
+- [tab] *Gentiana**liguistica* R. de Vilm. Chopinet
+- [tab] *Gentianella**anglica* (Pugsley) E. F. Warburg
+
+### Geraniaceae
+
+- [tab] *Erodium astragaloides* Boiss. & Reuter
+- [tab] *Erodium chrysanthum* L’Herit. ex DC.
+- [tab] *Erodium**paularense* Fernandez-Gonzalez & Izco
+- [tab] *Erodium rupicola* Boiss.
+
+### Gesneriaceae
+
+- [tab] *Haberlea rhodopensis* Friv.
+- [tab] *Jankaea heldreichii* (Boiss.) Boiss.
+- [tab] *Ramonda serbica* Pancic
+
+### Gramineae
+
+- [tab] *Avenula hackelii* (Henriq.) Holub
+- [tab] *Bromus bromoideus* (Lej.) Crepin
+- [tab] *Bromus grossus* Desf. ex DC.
+- [tab] *Bromus interruptus* (Hackel) Druce
+- [tab] *Bromus moesiacus* Velen.
+- [tab] *Bromus psammophilus* P. M. Smith
+- [tab] *Coleanthus subtilis* (Tratt.) Seidl
+- [tab] *Eremopoa mardinensis* R. Mill
+- [tab] *Gaudinia hispanica* Stace & Tutin
+- [tab] *Micropyropsis**tuberosa* Romero-Zarco Cabezudo
+- [tab] *Poa granitica* Br.-Bl.
+- [tab] *Poa**riphaea* (Ascherson et Graebner) Fritsch
+- [tab] *Puccinellia pungens* (Pau) Paunero
+- [tab] *Stipa austroitalica* Martinovsky
+- [tab] *Stipa**bavarica* Martinovsky & H. Scholz
+- [tab] *Stipa danubialis* Dihoru & Roman
+- [tab] *Stipa styriaca* Martinovsky
+- [tab] *Stipa syreistschikowii* P. Smirn.
+- [tab] *Trisetum subalpestre* (Hartm.) Neuman
+
+### Grossulariaceae
+
+- [tab] *Ribes sardoum* Martelli
+
+### Hypericaceae
+
+- [tab] *Hypericum**aciferum* (Greuter) N. K. B. Robson
+- [tab] *Hypericum**salsugineum* Robson & Hub.-Mor.
+
+### Iridaceae
+
+- [tab] *Crocus**abantensis* T. Baytop & Mathew
+- [tab] *Crocus cyprius* Boiss. & Kotschy
+- [tab] *Crocus etruscus* Parl.
+- [tab] *Crocus hartmannianus* Holmboe
+- [tab] *Crocus robertianus* C. D. Brickell
+- [tab] *Gladiolus felicis* Mirek
+- [tab] *Iris marsica* Ricci & Colasante
+
+### Labiatae
+
+- [tab] *Dracocephalum austriacum* L.
+- [tab] *Dracocephalum ruyschiana* L.
+- [tab] *Micromeria**taygetea* P. H. Davis
+- [tab] *Nepeta dirphya* (Boiss.) Heldr. ex Halacsy
+- [tab] *Nepeta**sphaciotica* P. H. Davis
+- [tab] *Origanum**cordifolium* (Auch. & Montbr.) Vogel (*Amaracus cordifolium*Montr. & Auch.)
+- [tab] *Origanum dictamnus* L.
+- [tab] *Origanum scabrum* Boiss. & Heldr.
+- [tab] *Phlomis brevibracteata* Turrill
+- [tab] *Phlomis cypria* Post
+- [tab] *Rosmarinus tomentosus* Hub.-Mor. & Maire
+- [tab] *Salvia crassifolia* Sibth. & Smith
+- [tab] *Sideritis cypria* Post
+- [tab] *Sideritis**incana* L. subsp. *glauca* (Cav.) Malagarriga
+- [tab] *Sideritis javalambrensis* Pau
+- [tab] *Sideritis**serrata* Cav. ex Lag.
+- [tab] *Teucrium charidemi* Sandwith
+- [tab] *Teucrium lamiifolium* D’Urv.
+- [tab] *Teucrium lepicephalum* Pau
+- [tab] *Teucrium**turredanum* Losa & Rivas Goday
+- [tab] *Thymus aznavourii* Velen.
+- [tab] *Thymus camphoratus* Hoffmanns. & Link
+- [tab] *Thymus carnosus* Boiss.
+- [tab] *Thymus cephalotos* L.
+
+### Leguminosae
+
+- [tab] *Anthyllis hystrix* Cardona, Contandr. & E. Sierra
+- [tab] *Astragalus aitosensis* Ivanisch.
+- [tab] *Astragalus algarbiensis* Coss. ex Bunge
+- [tab] *Astragalus aquilanus* Anzalone
+- [tab] *Astragalus centralpinus* Braun-Blanquet
+- [tab] *Astragalus kungurensis* Boriss.
+- [tab] *Astragalus macrocarpus* DC. subsp. l*efkarensis* Agerer-Kirchoff & Meikle
+- [tab] *Astragalus maritimus* Moris
+- [tab] *Astragalus peterfii* Jav.
+- [tab] *Astragalus physocalyx* Fischer
+- [tab] *Astragalus psedopurpureus* Gusul.
+- [tab] *Astragalus setosulus* Gontsch.
+- [tab] *Astragalus tanaiticus* C. Koch.
+- [tab] *Astragalus tremolsianus* Pau
+- [tab] *Astragalus verrucosus* Moris
+- [tab] *Cytisus aeolicus* Guss. ex Lindl.
+- [tab] *Genista dorycnifolia Font Quer*
+- [tab] *Genista holopetala* (Fleischm. ex Koch) Baldacci
+- [tab] *Genista tetragona* Bess.
+- [tab] *Glycyrrhiza iconica* Hub.-Mor.
+- [tab] *Hedysarum**razoumovianum* Fisch. et Helm.
+- [tab] *Ononis maweana* Ball
+- [tab] *Oxytropis deflexa* (Pallas) DC. subsp. *norvegica*Nordh.
+- [tab] *Sphaerophysa kotschyana* Boiss.
+- [tab] *Thermopsis**turcica* Kit Tan, Vural & Küçüködü
+- [tab] *Trifolium banaticum* (Heuffel) Majovsky
+- [tab] *Trifolium pachycalyx* Zoh.
+- [tab] *Trifolium saxatile* All.
+- [tab] *Trigonella arenicola* Hub.-Mor.
+- [tab] *Trigonella halophila* Boiss.
+- [tab] *Trigonella polycarpa* Boiss. & Heldr.
+- [tab] *Vicia**bifoliolata* J. D. Rodriguez
+
+### Lentibulariaceae
+
+- [tab] *Pinguicula crystallina* Sibth. & Sm.
+- [tab] *Pinguicula nevadensis* (Lindb.) Casper
+
+### Liliaceae
+
+- [tab] *Allium grosii* Font Quer
+- [tab] *Allium regelianum* A. Beck.
+- [tab] *Allium vuralii* Kit Tan
+- [tab] *Androcymbium**europaeum* (Lange) K. Richter
+- [tab] *Androcymbium rechingeri* Greuter
+- [tab] *Asparagus lycaonicus* Davis
+- [tab] *Asphodelus**bento-rainhae* Pinto da Silva
+- [tab] *Chionodoxa lochiae* Meikle
+- [tab] *Chionodoxa luciliae* Boiss.
+- [tab] *Colchicum arenarium* Waldst. & Kit.
+- [tab] *Colchicum corsicum* Baker
+- [tab] *Colchicum cousturieri* Greuter
+- [tab] *Colchicum davidovii* Stef.
+- [tab] *Colchicum fominii* Bordz.
+- [tab] *Colchicum micranthum* Boiss.
+- [tab] *Fritillaria conica* Boiss.
+- [tab] *Fritillaria drenovskii* Degen & Stoy.
+- [tab] *Fritillaria**epirotica* Turrill ex Rix
+- [tab] *Fritillaria**euboeica* (Rix Doerfler) Rix
+- [tab] *Fritillaria graeca* Boiss.
+- [tab] *Fritillaria**gussichiae* (Degen & Doerfler) Rix
+- [tab] *Fritillaria montana* Hoppe.
+- [tab] *Fritillaria obliqua* Ker-Gawl.
+- [tab] *Fritillaria rhodocanakis* Orph. ex Baker
+- [tab] *Fritillaria tuntasia* Heldr. ex Halacsy
+- [tab] *Lilium jankae* A. Kerner
+- [tab] *Lilium rhodopaeum* Delip.
+- [tab] *Muscari gussonei* (Parl.) Tod.
+- [tab] *Ornithogalum reverchonii* Lange
+- [tab] *Scilla morrisii* Meikle
+- [tab] *Scilla odorata* Link
+- [tab] *Tulipa cypria* Stapf
+- [tab] *Tulipa goulimya* Sealy & Turrill
+- [tab] *Tulipa hungarica* Borbas
+- [tab] *Tulipa praecox* Ten.
+- [tab] *Tulipa sprengeri* Baker
+
+### Linaceae
+
+- [tab] *Linum dolomiticum* Borbas
+
+### Lythraceae
+
+- [tab] *Lythrum flexuosum* Lag.
+- [tab] *Lythrum thesioides* M. Bieb.
+
+### Malvaceae
+
+- [tab] *Kosteletzkya pentacarpos* (L.) Ledeb.
+
+### Najadaceae
+
+- [tab] *Caulinia tenuissima* (A. br. ex Magnus) Tzvel.
+- [tab] *Najas**flexilis* (Willd.) Rostk. & W. L. Schmidt
+- [tab] *Najas tenuissima* (A. Braun) Magnus
+
+### Oleaceae
+
+- [tab] *Syringa josikaea* Jacq. fil.
+
+### Orchidaceae
+
+- [tab] *Cephalanthera cucullata* Boiss. & Heldr.
+- [tab] *Comperia**comperiana* (Steven) Aschers. & Graebner
+- [tab] *Cypripedium calceolus* L.
+- [tab] *Dactylorhiza chuhensis* Renz & Taub.
+- [tab] *Himantoglossum caprinum* (Bieb.) C. Koch.
+- [tab] *Liparis loeselii* (L.) Rich.
+- [tab] *Ophrys argolica* Fleischm.
+- [tab] *Ophrys isaura* Renz & Taub.
+- [tab] *Ophrys kotschyi* Fleischm. & Soo
+- [tab] *Ophrys lunulata* Parl.
+- [tab] *Ophrys lycia* Renz & Taub.
+- [tab] *Ophrys oestrifera*Bieb.
+- [tab] *Ophrys taurica* (Aggeenko) Nevski
+- [tab] *Orchis provincialis*Balb.
+- [tab] *Orchis**punctulata* Stev. ex Lindl.
+- [tab] *Platanthera**obtusata* (Pursh) Lindl. subsp. *oligantha* (Turcz.) Hulten
+- [tab] *Spiranthes aestivalis* (Poiret) L. C. M. Richard
+- [tab] *Steveniella satyrioides* (Stev.) Schlechter.
+
+### Paeoniaceae
+
+- [tab] *Paeonia cambessedesii* (Willk.) Willk.
+- [tab] *Paeonia clusii* F. C. Stern subsp. *rhodia* (Stearn) Tzanoudakis
+- [tab] *Paeonia**officinalis* L. subsp. *banatica* (Rochel) Soo
+- [tab] *Paeonia parnassica* Tzanoudakis
+- [tab] *Paeonia tenuifolia* L.
+
+### Palmae
+
+- [tab] *Phoenix theophrasti* Greuter
+
+### Papaveraceae
+
+- [tab] *Papaver lapponicum* (Tolm.) Nordh.
+- [tab] *Rupicapnos africana* (Lam.) Pomel
+
+### Plumbaginaceae
+
+- [tab] *Armeria pseudarmeria* (Murray) Mansfeld
+- [tab] *Armeria rouyana* Daveau
+- [tab] *Armeria soleirolii* (Duby) Godron
+- [tab] *Armeria**velutina* Welv. ex Boiss. & Reuter
+- [tab] *Limonium anatolicum* Hedge
+- [tab] *Limonium tamaricoides* Bokhari
+
+### Polemoniaceae
+
+- [tab] *Polemonium boreale* Adams
+
+### Polygonaceae
+
+- [tab] *Polygonum praelongum* Coode & Cullen
+- [tab] *Rheum rhaponticum* L.**
+- [tab] *Rumex rupestris* Le Gall
+
+### Posidoniacea
+
+- [tab] *Posidonia oceanica* (Méd.)
+
+### Primulaceae
+
+- [tab] *Androsace cylindrica* DC.
+- [tab] *Androsace mathildae* Levier
+- [tab] *Androsace pyrenaica* Lam.
+- [tab] *Cyclamen coum* Mill.
+- [tab] *Cyclamen kuznetzovii* Kotov et Czernova.
+- [tab] *Cyclamen mirabile* Hildebr.
+- [tab] *Lysimachia minoricensis* J. D. Rodriguez
+- [tab] *Primula apennina* Widmer
+- [tab] *Primula deorum* Velen.
+- [tab] *Primula frondosa* Janka
+- [tab] *Primula egaliksensis* Wormsk.
+- [tab] *Primula glaucescens* Moretti
+- [tab] *Primula palinuri* Petagna
+- [tab] *Primula spectabilis* Tratt.
+- [tab] *Primula wulfeniana* Scot subsp. *baumgarteniana*(Degen & Moesz) Ludi
+- [tab] *Soldanella villosa* Darracq
+
+### Ranunculaceae
+
+- [tab] *Aconitum corsicum* Gayer
+- [tab] *Aconitum flerovii* Steinb.
+- [tab] *Aconitum lasiocarpum* (Reichenb.) Gayer
+- [tab] *Adonis**cyllenea* Boiss., Heldr. & Orph.
+- [tab] *Adonis distorta* Ten.
+- [tab] *Anemone uralense* Nevski.
+- [tab] *Aquilegia bertolonii* Schott
+- [tab] *Aquilegia kitaibelii* Schott
+- [tab] *Aquilegia ottonis* subsp.*taygetea* (Orph.) Strid
+- [tab] *Aquilegia pyrenaica* DC. subsp. *cazorlensis* (Heywood) Galiano & Rivas Martinez (*Aquilegia cazorlensis* Heywood)
+- [tab] *Consolida**samia* P. H. Davis
+- [tab] *Delphinium**caseyi* B. L. Burtt
+- [tab] *Pulsatilla**grandis* Wend. (*Pulsatilla halleri* [All.] Willd. subsp. *grandis*[Wend.] Meikle)
+- [tab] *Pulsatilla patens* (L.) Miller
+- [tab] *Pulsatilla slavica* G. Reuss
+- [tab] *Ranunculus fontanus* C. Presl
+- [tab] *Ranunculus kykkoensis* Meikle
+- [tab] *Ranunculus weyleri* Mares
+
+### Resedaceae
+
+- [tab] *Reseda decursiva* Forssk. Gibraltar
+
+### Rosaceae
+
+- [tab] *Crataegus dikmensis* Pojark
+- [tab] *Geum bulgaricum* Panc.
+- [tab] *Potentilla delphinensis* Gren. & Godron
+- [tab] *Potentilla**emilii-popii* E. I. Nayardy
+- [tab] *Potentilla silesiaca* Uechtr.
+- [tab] *Pyrus anatolica* Browicz
+
+### Rubiaceae
+
+- [tab] *Galium cracoviense* Ehrend.
+- [tab] *Galium**globuliferum* Hub.-Mor. & Reese
+- [tab] *Galium litorale* Guss.
+- [tab] *Galium moldavicum* (Dobrescu) Franco
+- [tab] *Galium rhodopeum* Velen.
+- [tab] *Galium viridiflorum* Boiss. & Reuter
+
+### Santalaceae
+
+- [tab] *Thesium ebracteatum* Hayne
+
+### Saxifragaceae
+
+- [tab] *Saxifraga**berica* (Beguinot) D. A. Webb
+- [tab] *Saxifraga**cintrana* Kuzinsky ex Willk.
+- [tab] *Saxifraga florulenta* Moretti
+- [tab] *Saxifraga hirculus* L.
+- [tab] *Saxifraga presolanensis* Engl.
+- [tab] *Saxifraga tombeanensis* Boiss. ex Engl.
+- [tab] *Saxifraga valdensis* DC.
+- [tab] *Saxifraga vayredana* Luizet
+
+### Scrophulariaceae
+
+- [tab] *Antirrhinum charidemi* Lange
+- [tab] *Euphrasia marchesettii* Wettst. ex Marches.
+- [tab] *Linaria algarviana* Chav.
+- [tab] *Linaria ficalhoana* Rouy
+- [tab] *Linaria flava* (Poiret) Desf.
+- [tab] *Linaria hellenica* Turril
+- [tab] *Linaria loeselii* Schweigger
+- [tab] *Linaria**pseudolaxiflora*Lojacono
+- [tab] *Linaria ricardoi* Cout.
+- [tab] *Linaria**tursica* B. Valdes & Cabezudo
+- [tab] *Lindernia procumbens* (Krocker) Philcox
+- [tab] *Odontites granatensis* Boiss.
+- [tab] *Pedicularis sudetica* Willd.
+- [tab] *Verbascum afyonense* Hub.-Mor.
+- [tab] *Verbascum basivelatum* Hub.-Mor.
+- [tab] *Verbascum**cylleneum* (Boiss. & Heldr.) Kuntze
+- [tab] *Verbascum degenii* Hal.
+- [tab] *Verbascum**purpureum* (Janka) Hub.-Mor.
+- [tab] *Verbascum stepporum* Hub.-Mor.
+- [tab] *Veronica euxina* Turrill
+- [tab] *Veronica**oetaea* L.-A. Gustavsson
+- [tab] *Veronica**turrilliana* Stoj. et Stef.
+
+### Selaginaceae
+
+- [tab] *Globularia**stygia* Orph. ex Boiss.
+
+### Solanaceae
+
+- [tab] *Atropa baetica* Willk.
+- [tab] *Mandragora officinarum* L.
+
+### Thymelaeaceae
+
+- [tab] *Daphne arbuscula* Celak.
+- [tab] *Daphne petraea* Leybold
+- [tab] *Daphne rodriguezii* Texidor
+- [tab] *Thymelea broterana* Coutinho
+
+### Trapaceae
+
+- [tab] *Trapa natans* L.
+
+### Typhaceae
+
+- [tab] *Typha minima* Funk
+- [tab] *Typha shuttleworthii* Koch & Sonder
+
+### Ulmaceae
+
+- [tab] *Zelkova abelicea* (Lam.) Boiss.
+
+### Umbelliferae
+
+- [tab] *Angelica heterocarpa* Lloyd
+- [tab] *Angelica palustris* (Besser) Hoffman
+- [tab] *Apium bermejoi* Llorens
+- [tab] *Apium repens* (Jacq.) Lag.
+- [tab] *Athamanta cortiana* Ferrarini
+- [tab] *Bupleurum capillare* Boiss. & Heldr.
+- [tab] *Bupleurum dianthifolium* Guss.
+- [tab] *Bupleurum kakiskalae* Greuter
+- [tab] *Eryngium alpinum* L.
+- [tab] *Eryngium viviparum* Gay
+- [tab] *Ferula halophila* H. Pesmen
+- [tab] *Ferula orientalis* L.
+- [tab] *Ferula sadleriana* Ledebour
+- [tab] *Laserpitium longiradium* Boiss.
+- [tab] *Naufraga balearica* Constance & Cannon
+- [tab] *Oenanthe conioides* Lange
+- [tab] *Petagnia saniculifolia* Guss.
+- [tab] *Rouya polygama* (Desf.) Coincy
+- [tab] *Seseli intricatum* Boiss.
+- [tab] *Thorella verticillatinundata* (Thore) Briq.
+
+### Valerianaceae
+
+- [tab] *Centranthus kellererii* (Stoj. Stef. et Georg.). J.K.B. Richardson
+- [tab] *Centranthus trinervis* (Viv.) Beguinot
+
+### Violaceae
+
+- [tab] *Viola athois* W. Becker
+- [tab] *Viola cazorlensis* Gandoger
+- [tab] *Viola cryana* Gillot
+- [tab] *Viola delphinantha* Boiss.
+- [tab] *Viola hispida* Lam.
+- [tab] *Viola jaubertiana* Mares & Vigineix
+
+### Zannichelliacea
+
+- [tab] *Cymodocea nodosa* (Méd.)
+
+### Zosteracea
+
+- [tab] *Zostera**marina* (Med.)
+
+## Bryophyta
+
+### Bryopsida: Anthocerotae
+
+#### Anthocerotaceae
+
+- [tab] *Notothylas orbicularis* (Schwein.) Sull.
+
+### Bryopsida: Hepaticae
+
+#### Aytoniaceae
+
+- [tab] *Mannia triandra* (Scop.) Grolle
+
+#### Cephaloziaceae
+
+- [tab] *Cephalozia macounii* (Aust.) Aust.
+
+#### Codoniaceae
+
+- [tab] *Petalophyllum ralfsii* (Wils.) Nees et Gott. ex Lehm.
+
+#### Frullaniaceae
+
+- [tab] *Frullania parvistipula* Steph.
+
+#### Gymnomitriaceae
+
+- [tab] *Marsupella profunda* Lindb.
+
+#### Jungermanniaceae
+
+- [tab] *Jungermannia handelii* (Schiffn.) Amak.
+
+#### Ricciaceae
+
+- [tab] *Riccia**breidleri* Jur. ex Steph.
+
+#### Riellaceae
+
+- [tab] *Riella helicophylla* (Mont.) Hook.
+
+#### Scapaniaceae
+
+- [tab] *Scapania**massalongi* (K. Muell.) K. Muell.
+
+### Bryopsida: Musci
+
+#### Amblystegiaceae
+
+- [tab] *Drepanocladus vernicosus* (Mitt.) Warnst.
+
+#### Bruchiaceae
+
+- [tab] *Bruchia vogesiaca* Schwaegr.
+
+#### Buxbaumiaceae
+
+- [tab] *Buxbaumia viridis* (Moug. ex Lam. & DC.) Brid. ex Moug. & Nestl.
+
+#### Dicranaceae
+
+- [tab] *Atractylocarpus alpinus* (Schimp. ex Milde) Lindb.
+- [tab] *Cynodontium suecicum* (H. Arn. & C. Jens) I. Hag.
+- [tab] *Dicranum viride* (Sull. & Lesq.) Lindb.
+
+#### Fontinalaceae
+
+- [tab] *Dichelyma capillaceum* (With.) Myr.
+
+#### Funariaceae
+
+- [tab] *Pyramidula tetragona* (Brid.) Brid.
+
+#### Hookeriaceae
+
+- [tab] *Distichophyllum carinatum* Dix. & Nich.
+
+#### Meesiaceae
+
+- [tab] *Meesia longiseta* Hedw.
+
+#### Orthotrichaceae
+
+- [tab] *Orthotrichum rogeri* Brid.
+
+#### Sphagnaceae
+
+- [tab] *Sphagnum pylaisii* Brid.
+
+#### Splachnaceae
+
+- [tab] *Tayloria**rudolphiana* (Garov.) B. S. G.
+
+## Espèces endémiques de la région macaronésienne
+
+### Pteridophyta
+
+#### Aspleniaceae
+
+- [tab] *Asplenium**azoricum* Lovis, Rasbach & Reichstein
+
+#### Dryopteridaceae
+
+- [tab] *Polystichum drepanum* (Swartz) C. Presl
+
+#### Hymenophyllaceae
+
+- [tab] *Hymenophyllum maderensis*Gibby & Lowis
+
+#### Isoetaceae
+
+- [tab] *Isoetes azorica* Durieu ex Milde
+
+#### Lycopodiaceae
+
+- [tab] *Diphasium maderense* (Wilce.) Rothm.
+
+#### Marsileaceae
+
+- [tab] *Marsilea azorica* Launert
+
+### Gymnospermae
+
+#### Cupresaceae
+
+- [tab] *Juniperus brevifolia* (Seub.) Antoine
+
+### Angiospermae
+
+#### Agavaceae
+
+- [tab] *Dracaena draco* (L.) L.
+
+#### Asclepiadaceae
+
+- [tab] *Caralluma**burchardii* N. E. Brown
+- [tab] *Ceropegia chrysantha* Svent.
+
+#### Berberidaceae
+
+- [tab] *Berberis maderensis* Lowe
+
+#### Boraginaceae
+
+- [tab] *Echium gentianoides* Webb ex Coincy
+- [tab] *Echium handiense* Svent.
+- [tab] *Echium**pininana* Webb et Berth.
+- [tab] *Myosotis**azorica* H. C. Watson
+- [tab] *Myosotis maritima* Hochst. ex Seub.
+
+#### Campanulaceae
+
+- [tab] *Azorina vidalii* (H. C. Watson) Feer
+- [tab] *Musschia**aurea* (L. f.) DC.
+- [tab] *Musschia wollastonii* Lowe
+
+#### Caprifoliaceae
+
+- [tab] *Sambucus palmensis* Link
+
+#### Caryophyllaceae
+
+- [tab] *Cerastium azoricum* Hochst.
+- [tab] *Silene nocteolens* Webb et Berth.
+
+#### Cistaceae
+
+- [tab] *Cistus chinamadensis* Bañares & Romero
+- [tab] *Helianthemum bystropogophyllum* Svent.
+- [tab] *Helianthemum teneriffae* Cosson
+
+#### Compositae
+
+- [tab] *Andryala crithmifolia* Ait.
+- [tab] *Argyranthemum lidii* Humphries
+- [tab] *Argyranthemum**pinnatifidum* (L. F.) Lowe subsp. *succulentum* (Lowe) Humphries
+- [tab] *Argyranthemum winterii* (Svent.) Humphries
+- [tab] *Atractylis arbuscula* Svent. & Michaelis
+- [tab] *Atractylis preauxiana* Schultz Bip.
+- [tab] *Bellis azorica* Hochst. ex Seub.
+- [tab] *Calendula maderensis* DC.
+- [tab] *Cheirolophus duranii* (Burchard) Holub
+- [tab] *Cheirolophus falsisectus* Montelongo et Moraleda
+- [tab] *Cheirolophus ghomerythus* (Svent.) Holub
+- [tab] *Cheirolophus junonianus* (Svent.) Holub
+- [tab] *Cheirolophus metlesicsii* Montelongo
+- [tab] *Cheirolophus santosabreui* Santos
+- [tab] *Cheirolophus satarataensis* (Svent.) Holub
+- [tab] *Cheirolophus tagananensis* (Svent.) Holub
+- [tab] *Helichrysum**monogynum* B. L. Burth. & Sunding
+- [tab] *Helichrysum gossypinum* Webb
+- [tab] *Hypochoeris**oligocephala* (Svent. & D. Bramwell) Lack
+- [tab] *Lactuca watsoniana* Trelease
+- [tab] *Leotodon filii*(Hochst. ex Seub.) Paiva & Orm.
+- [tab] *Onopordum carduelinum* Bolle
+- [tab] *Onopordum nogalesii* Svent.
+- [tab] *Pericallis hadrosomus* Svent.
+- [tab] *Pericallis**malvifolia* (L’Hér) B. Nord.
+- [tab] *Phagnalon benetii* Lowe
+- [tab] *Senecio hermosae* Pitard
+- [tab] *Sonchus gandogeri* Pitard
+- [tab] *Stemmacantha cynaroides*
+- [tab] *Sventenia bupleuroides* Font Quer
+- [tab] *Tanacetum o’shanahanii* Febles. Marrero et Suárez
+- [tab] *Tanacetum ptarmiciflorum* (Webb) Schultz Bip.
+- [tab] *Tolpis glabrescens* Kämmer
+
+#### Convolvulaceae
+
+- [tab] *Convolvulus caput-medusae* Lowe
+- [tab] *Convolvulus lopez-socasi* Svent.
+- [tab] *Convolvulus massonii* A. Dietr.
+- [tab] *Pharbitis preauxii* Webb
+
+#### Crassulaceae
+
+- [tab] *Aeonium**balsamiferum* Webb et Berth.
+- [tab] *Aeonium gomeraense* Praeger
+- [tab] *Aeonium saundersii* Bolle
+- [tab] *Aichrysum dumosum* (Lowe) Praeg.
+- [tab] *Monanthes wildpretii* Bañares & Scholz
+
+#### Cruciferae
+
+- [tab] *Crambe arborea* Webb ex Christ
+- [tab] *Crambe laevigata* DC. ex Christ
+- [tab] *Crambe scoparia* Svent.
+- [tab] *Crambe**sventenii* B. Petters. ex. Bramw. & Sunding
+- [tab] *Parolinia schizogynoides* Svent.
+- [tab] *Sinapidendron sempervivifolium* Mnzs.
+
+#### Cyperaceae
+
+- [tab] *Carex malato-belizii* Raymond
+
+#### Dipsacaceae
+
+- [tab] *Scabiosa nitens* Roem. & Schult.
+
+#### Ericaceae
+
+- [tab] *Daboecia azorica* Tutin & Warb.
+- [tab] *Erica**scoparia* L. subsp. *azorica* (Hochst.) D. A. Webb
+
+#### Euphorbiaceae
+
+- [tab] *Euphorbia bourgaeana* Gay ex Boiss.
+- [tab] *Euphorbia handiensis* Burchard
+- [tab] *Euphorbia lambii* Svent.
+- [tab] *Euphorbia**stygiana* H. C. Watson
+
+#### Geraniaceae
+
+- [tab] *Geranium maderense* Yeo
+
+#### Gramineae
+
+- [tab] *Agrostis gracilaxa* Franco
+- [tab] *Deschampsia maderensis* (Hack. et Bornm.) Buschm.
+- [tab] *Phalaris maderensis* (Mnzs.) Mnzs.
+
+#### Labiatae
+
+- [tab] *Micromeria glomerata* P. Pérez
+- [tab] *Micromeria**leucantha* Svent. ex Pérez
+- [tab] *Salvia herbanica* Santos et Fernández
+- [tab] *Sideritis cystosiphon* Svent.
+- [tab] *Sideritis discolor* (Webb ex de Noe) Bolle
+- [tab] *Sideritis infernalis* Bolle
+- [tab] *Sideritis marmorea* Bolle
+- [tab] *Teucrium abutiloides* l’Her.
+
+#### Leguminosae
+
+- [tab] *Adenocarpus ombriosus* Ceb. & Ort.
+- [tab] *Anthyllis lemanniana* Lowe
+- [tab] *Anagyris latifolia* Brouss. ex Willd.
+- [tab] *Cicer canariensis* Santos & Gweil
+- [tab] *Dorycnium spectabile* Webb & Berthel.
+- [tab] *Genista**benehoavensis* (Bolle ex Svent.) Del Arco
+- [tab] *Lotus**azoricus* P. W. Ball
+- [tab] *Lotus callis-viridis* D. Bramwell & D. H. Davis
+- [tab] *Lotus eremiticus* Santos
+- [tab] *Lotus kunkelii* (E. Chueca) D. Bramwell et al.
+- [tab] *Lotus maculatus* Breitfeld
+- [tab] *Lotus pyranthus* P. Perez
+- [tab] *Teline nervosa* (Esteve) A. Hansen et Sund.
+- [tab] *Teline rosmarinifolia* Webb & Berthel.
+- [tab] *Teline salsoloides* Arco & Acebes.
+- [tab] *Vicia**dennesiana* H. C. Watson
+
+#### Liliaceae
+
+- [tab] *Androcymbium psammophilum* Svent.
+- [tab] *Smilax**divaricata* Sol. ex Wats.
+
+#### Myricaceae
+
+- [tab] *Myrica rivas-martinezii* Santos.
+
+#### Oleaceae
+
+- [tab] *Jasminium azoricum* L.
+- [tab] *Picconia azorica* (Tutin) Knbol.
+
+#### Orchidaceae
+
+- [tab] *Barlia metlesicsiaca* Teschner
+- [tab] *Goodyera macrophylla* Lowe
+- [tab] *Orchis scopulorum* Summerh.
+
+#### Pittosporaceae
+
+- [tab] *Pittosporum coriaceum* Dryander ex Aiton
+
+#### Plantaginaceae
+
+- [tab] *Plantago famarae* Svent.
+- [tab] *Plantago malato-belizii* Lawalree
+
+#### Plumbaginaceae
+
+- [tab] *Limonium arborescens* (Brouss.) Kuntze
+- [tab] *Limonium dendroides* Svent.
+- [tab] *Limonium**fruticans* (Webb) O. Kuntze
+- [tab] *Limonium perezii* (Stapf) Hubb
+- [tab] *Limonium preauxii* (Webb et Berth.) O. Kuntze
+- [tab] *Limonium spectabile* (Svent.) Kunkel & Sunding
+- [tab] *Limonium**sventenii* Santos & Fernandez Galvan
+
+#### Polygonaceae
+
+- [tab] *Rumex azoricus* Rech.
+
+#### Rhamnaceae
+
+- [tab] *Frangula azorica* Tutin
+
+#### Rosaceae
+
+- [tab] *Bencomia brachystachya* Svent.
+- [tab] *Bencomia exstipulata* Svent.
+- [tab] *Bencomia sphaerocarpa* Svent.
+- [tab] *Chamaemeles coriacea* Lindl.
+- [tab] *Dendriopoterium pulidoi* Svent.
+- [tab] *Marcetella maderensis* (Bornm.) Svent.
+- [tab] *Prunus**lusitanica* subsp. *azorica* (Moui.). Franco
+
+#### Rutaceae
+
+- [tab] *Ruta microcarpa* Svent.
+
+#### Santalaceae
+
+- [tab] *Kunkeliella canariensis* Stearn
+- [tab] *Kunkeliella psilotoclada* (Svent.) Stearn
+- [tab] *Kunkeliella subsucculenta* Kammer
+
+#### Sapotaceae
+
+- [tab] *Sideroxylon marmulano* Banks ex Lowe
+
+#### Saxifragaceae
+
+- [tab] *Saxifraga portosanctana* Boiss.
+
+#### Scrophulariaceae
+
+- [tab] *Euphrasia azorica* H. C. Watson
+- [tab] *Euphrasia grandiflora* Hochst.
+- [tab] *Isoplexis chalcantha* Svent. & O’Shanahan
+- [tab] *Isoplexis**isabelliana* (Webb & Berthel.) Masferrer
+
+#### Selaginaceae
+
+- [tab] *Globularia**ascanii* D. Bramwell & Kunkel
+- [tab] *Globularia sarcophylla* Svent.
+
+#### Solanaceae
+
+- [tab] *Solanum lidii* Sunding
+
+#### Umbelliferae
+
+- [tab] *Ammi trifoliatum* (Wats.) Trel.
+- [tab] *Bunium brevifolium* Lowe
+- [tab] *Bupleurum handiense* (Bolle) Kunkel
+- [tab] *Chaerophylum azoricum* Trel.
+- [tab] *Monizia edulis* Lowe
+- [tab] *Ferula latipinna* Santos
+- [tab] *Sanicula**azorica* Gunthn. ex Seub.
+
+#### Violaceae
+
+- [tab] *Viola paradoxa* Lowe
+
+### Bryophyta
+
+#### Bryopsida: Musci
+
+##### Echinodiaceae
+
+- [tab] *Echinodium spinosum* (Mitt.) Jur.
+
+##### Pottiaceae
+
+- [tab] *Bryoerythrophyllum**machadoanum* (Sergio) M. Hill
+
+##### Thamniaceae
+
+- [tab] *Thamnobryum fernandesii* Sergio
+
+Annexe II
+
+# Espèces de faune strictement protégées
+
+## Vertébrés
+
 (Méd.) = en Méditerranée
 
-Mammifères
-Insectivora
-Erinaceidae
-Atelerix algirus (Erinaceus algirus)*)
-Soricidae
-Crocidura suaveolens ariadne (Crocidura ariadne)*)
-Crocidura russula cypria (Crocidura cypria)*)
-Crocidura canariensis
-Talpidae
-Desmana moschata
-Galemys pyrenaicus (Desmana pyrenaica)
+### Mammifères
 
-Microchiroptera
-toutes les espèces sauf
-Pipistrellus pipistrellus
+#### Insectivora
 
-Rodentia
-Sciuridae
-Pteromys volans (Sciuropterus russicus)
-Sciurus anomalus
-Spermophilus citellus (Citellus citellus)*)
-Spermophilus suslicus (Citellus suslicus)
-Muridae
-Cricetus cricetus
-Mesocricetus newtoni
-Microtus bavaricus (Pitymys bavaricus)*)
-Microtus cabrerae
-Microtus tatricus
-Spalax graecus
-Gliridae
-Dryomis laniger
-Myomimus roachi (Myomimus bulgaricus)
+- [tab] Erinaceidae
+- [tab] *Atelerix* *algirus* (Erinaceus algirus)*<sup>)</sup>
+- [tab] Soricidae
+- [tab] *Crocidura* *suaveolens* *ariadne* (Crocidura ariadne)*<sup>)</sup>
+- [tab] *Crocidura* *russula* *cypria* (Crocidura cypria)*<sup>)</sup>
+- [tab] *Crocidura* *canariensis*
+- [tab] Talpidae
+- [tab] *Desmana* *moschata*
+- [tab] *Galemys* *pyrenaicus* (Desmana pyrenaica)
 
-4
+#### Microchiroptera
 
-38
+- [tab] toutes les espèces sauf
+- [tab] *Pipistrellus* *pipistrellus*
 
-Nouvelle teneur selon la modification adoptée le 1er déc. 2001, en vigueur depuis le
-1er mars 2002 (RO 2008 3257).
+#### Rodentia
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+- [tab] Sciuridae
+- [tab] *Pteromys* *volans* (Sciuropterus russicus)
+- [tab] *Sciurus* *anomalus*
+- [tab] *Spermophilus* *citellus* (Citellus citellus)*<sup>)</sup>
+- [tab] *Spermophilus* *suslicus* (Citellus suslicus)
+- [tab] Muridae
+- [tab] *Cricetus* *cricetus*
+- [tab] *Mesocricetus* *newtoni*
+- [tab] *Microtus* *bavaricus* (Pitymys bavaricus)*<sup>)</sup>
+- [tab] *Microtus* *cabrerae*
+- [tab] *Microtus* *tatricus*
+- [tab] *Spalax* *graecus*
+- [tab] Gliridae
+- [tab] *Dryomis* *laniger*
+- [tab] *Myomimus* *roachi* (Myomimus bulgaricus)
+- [tab] Zapodidae
+- [tab] *Sicista* *betulina*
+- [tab] *Sicista subtilis*
+- [tab] Hystricidae
+- [tab] *Hystrix cristata*
 
-0.455
+#### Carnivora
 
-Zapodidae
-Sicista betulina
-Sicista subtilis
-Hystricidae
-Hystrix cristata
+- [tab] Canidae
+- [tab] *Alopex lagopus*
+- [tab] *Canis lupus*
+- [tab] *Cuon alpinus*
+- [tab] Ursidae
+- [tab] *toutes les espèces*
+- [tab] Mustelidae
+- [tab] *Gulo gulo*
+- [tab] *Mustela eversmannii*
+- [tab] *Mustela lutreola (Lutreola lutreola)**<sup>)</sup>
+- [tab] *Lutra lutra*
+- [tab] *Vormela peregusna*
+- [tab] Felidae
+- [tab] *Caracal caracal*
+- [tab] *Felis silvestris*
+- [tab] *Lynx lynx balcanicus*
+- [tab] *Lynx pardinus (Lynx pardina)*)*
+- [tab] *Panthera pardus*
+- [tab] *Panthera tigris*
 
-Carnivora
-Canidae
-Alopex lagopus
-Canis lupus
-Cuon alpinus
-Ursidae
-toutes les espèces
-Mustelidae
-Gulo gulo
-Mustela eversmannii
-Mustela lutreola (Lutreola lutreola)*)
-Lutra lutra
-Vormela peregusna
-Felidae
-Caracal caracal
-Felis silvestris
-Lynx pardinus (Lynx pardina)*)
-Panthera pardus
-Panthera tigris
+#### Pinnipedia
 
-Pinnipedia
-Odobenidae
-Odobenus rosmarus
-Phocidae
-Monachus monachus
-Phoca hispida saimensis
-Phoca hispida ladogensis
+- [tab] Odobenidae
+- [tab] *Odobenus rosmarus*
+- [tab] Phocidae
+- [tab] *Monachus monachus*
+- [tab] *Phoca hispida saimensis*
+- [tab] *Phoca hispida ladogensis*
 
-Artiodactyla
-Cervidae
-Cervus elaphus corsicanus
-Bovidae
-Capra aegagrus
-Capra pyrenaica pyrenaica
-Gazella subgutturosa
-Gazella dorcas
-Ovibos moschatus
-Rupicapra rupicapra ornata
+#### Artiodactyla
 
-39
+- [tab] Cervidae
+- [tab] *Cervus elaphus corsicanus*
+- [tab] Bovidae
+- [tab] *Capra aegagrus*
+- [tab] *Capra pyrenaica pyrenaica*
+- [tab] *Gazella subgutturosa*
+- [tab] *Gazella dorcas*
+- [tab] *Ovibos moschatus*
+- [tab] *Rupicapra rupicapra ornata*
 
-0.455
+#### Cetacea
 
-Protection de la nature et du paysage
+- [tab] Monodontidae
+- [tab] *Monodon monoceros*
+- [tab] Delphinidae
+- [tab] *Delphinus delphis*
+- [tab] *Globicephala macrorhynchus*
+- [tab] *Globicephala melas*
+- [tab] *Grampus griseus*
+- [tab] *Lagenorhynchus acutus*
+- [tab] *Lagenorhynchus albirostris*
+- [tab] *Orcinus orca*
+- [tab] *Pseudorca crassidens*
+- [tab] *Steno bredanensis*
+- [tab] *Stenella coeruleoalba*
+- [tab] *Stenella frontalis*
+- [tab] *Tursiops truncatus (tursio)*
+- [tab] Phocaenidae
+- [tab] *Phocoena phocoena*
+- [tab] Physeteridae
+- [tab] *Kogia* *breviceps*
+- [tab] *Kogia* *simus* (Med.)
+- [tab] *Physeter* *macrocephalus* *(Méd.)*
+- [tab] Ziphiidae
+- [tab] *Hyperoodon rostratus*
+- [tab] *Mesoplodon bidens*
+- [tab] *Mesoplodon* *densirostris* *(Méd.)*
+- [tab] *Mesoplodon mirus*
+- [tab] *Ziphius cavirostris*
+- [tab] Balaenopteridae
+- [tab] *Balaenoptera* *acutorostrata* *(Méd.)*
+- [tab] *Balaenoptera* *borealis* *(Méd.)*
+- [tab] *Balaenoptera* *edeni*
+- [tab] *Balaenoptera physalus*
+- [tab] *Megaptera novaeangliae (longimana, nodosa)*
+- [tab] *Sibbaldus (Balaenoptera) musculus*
+- [tab] Balaenidae
+- [tab] *Balaena mysticetus*
+- [tab] *Eubalaena glacialis*
 
-Cetacea
-Monodontidae
-Monodon monoceros
-Delphinidae
-Delphinus delphis
-Globicephala macrorhynchus
-Globicephala melas
-Grampus griseus
-Lagenorhynchus acutus
-Lagenorhynchus albirostris
-Orcinus orca
-Pseudorca crassidens
-Steno bredanensis
-Stenella coeruleoalba
-Stenella frontalis
-Tursiops truncatus (tursio)
-Phocaenidae
-Phocoena phocoena
-Physeteridae
-Kogia breviceps
-Kogia simus (Med.)
-Physeter macrocephalus (Méd.)
-Ziphiidae
-Hyperoodon rostratus
-Mesoplodon bidens
-Mesoplodon densirostris (Méd.)
-Mesoplodon mirus
-Ziphius cavirostris
-Balaenopteridae
-Balaenoptera acutorostrata (Méd.)
-Balaenoptera borealis (Méd.)
-Balaenoptera edeni
-Balaenoptera physalus
-Megaptera novaeangliae (longimana, nodosa)
-Sibbaldus (Balaenoptera) musculus
-Balaenidae
-Balaena mysticetus
-Eubalaena glacialis
+### Oiseaux
 
-40
+#### Gaviiformes
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+- [tab] Gaviidae
+- [tab] *toutes les espèces*
 
-0.455
+#### Podicipediformes
 
-Oiseaux
-Gaviiformes
-Gaviidae
-toutes les espèces
+- [tab] Podicipedidae
+- [tab] *Podiceps auritus*
+- [tab] *Podiceps grisegena*
+- [tab] *Podiceps nigricollis (caspicus)*
+- [tab] *Podiceps ruficollis*
 
-Podicipediformes
-Podicipedidae
-Podiceps auritus
-Podiceps grisegena
-Podiceps nigricollis (caspicus)
-Podiceps ruficollis
+#### Procellariiformes
 
-Procellariiformes
-Hydrobatidae
-toutes les espèces
+- [tab] Hydrobatidae
+- [tab] *toutes les espèces*
+
 Procellariidae
-Bulweria bulwerii
-Procellaria diomedea
-Pterodroma madeira
-Pterodroma feae
-Puffinus assimilis baroli
-Puffinus puffinus
-Puffinus yelkouan
-
-Pelecaniformes
-Phalacrocoracidae
-Phalacrocorax aristotelis (Méd.)
-Phalacrocorax pygmaeus
-Pelecanidae
-toutes les espèces
-
-Ciconiiformes
-Ardeidae
-Ardea purpurea
-Ardeola ralloides
-Botaurus stellaris
-Bulbucus (Ardeola) ibis
-Casmerodius albus (Egretta alba)
-Egretta garzetta
-Ixobrychus minutus
-Nycticorax nycticorax
-Ciconiidae
-toutes les espèces
-Threskiornithidae
-41
-
-0.455
-
-Protection de la nature et du paysage
-
-toutes les espèces
-Phoenicopteridae
-Phoenicopterus ruber
-
-Anseriformes
-Anatidae
-Anser erythropus
-Branta leucopsis
-Branta ruficollis
-Bucephala islandica
-Cygnus cygnus
-Cygnus bewickii (columbianus)
-Histrionicus histrionicus
-Marmaronetta (Anas) angustirostris
-Mergus albellus
-Oxyura leucocephala
-Polysticta stelleri
-Somateria spectabilis
-Tadorna tadorna
-Tadorna ferruginea
-
-Falconiformes
-toutes les espèces
-
-Galliformes
-Tetraonidae
-Tetrao urogallus cantabricus
-
-Gruiformes
-Turnicidae
-Turnix sylvatica
-Gruidae
-toutes les espèces
-Rallidae
-Crex crex
-Fulica cristata
-Porphyrio porphyrio
-Porzana porzana
-Porzana pusilla
-Porzana parva
-Otididae
-toutes les espèces
-
-Charadriiformes
-Charadriidae
-42
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Arenaria interpres
-Charadrius alexandrinus
-Charadrius dubius
-Charadrius hiaticula
-Charadrius leschenaulti
-Eudromias morinellus
-Hoplopterus spinosus
-Scolopacidae
-Calidris alba
-Calidris alpina
-Calidris ferruginea
-Calidris maritima
-Calidris minuta
-Calidris temminckii
-Gallinago media
-Limicola falcinellus
-Numenius tenuirostris
-Tringa cinerea
-Tringa glareola
-Tringa hypoleucos
-Tringa ochropus
-Tringa stagnatilis
-Recurvirostridae
-toutes les espèces
-Phalaropodidae
-toutes les espèces
-Burhinidae
-Burhinus oedicnemus
-Glareolidae
-toutes les espèces
-Laridae
-Chlidonias hybrida
-Chlidonias leucopterus
-Chlidonias niger
-Gelochelidon nilotica
-Hydroprogne caspia
-Larus audouinii
-Larus genei
-Larus melanocephalus
-Larus minutus
-Larus (Xenia) sabini
-Pagophila eburnea
-Sterna albifrons
-Sterna dougallii
-Sterna hirundo
-43
-
-0.455
-
-Protection de la nature et du paysage
-
-Sterna paradisaea (macrura)
-Sterna sandvicensis
-
-Columbiformes
-Pteroclididae
-toutes les espèces
-Columbidae
-Columba bollii
-Columba junoniae
-
-Cuculiformes
-Cuculidae
-Clamator glandarius
-
-Strigiformes
-
-toutes les espèces
-
-Caprimulgiformes
-Caprimulgidae
-toutes les espèces
-
-Apodiformes
-Apodidae
-Apus caffer
-Apus melba
-Apus pallidus
-Apus unicolor
-
-Coraciiformes
-Alcedinidae
-Alcedo atthis
-Ceryle rudis
-Halcyon smyrnensis
-Meropidae
-Merops apiaster
-Coraciidae
-Coracias garrulus
-Upopidae
-Upopa epops
-
-Piciformes
-
-toutes les espèces
-
-Passeriformes
-Alaudidae
-44
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Calandrella brachydactyla
-Calandrella rufescens
-Chersophilus duponti
-Eremophila alpestris
-Galerida theklae
-Melanocorypha bimaculata
-Melanocorypha calandra
-Melanocorypha leucoptera
-Melanocorypha yeltoniensis
-Hirundinidae
-toutes les espèces
-Motacillidae
-toutes les espèces
-Pycnonotidae
-Pycnonotus barbatus
-Laniidae
-toutes les espèces
-Bombycillidae
-Bombycilla garrulus
-Cinclidae
-Cinclus cinclus
-Troglodytidae
-Troglodytes troglodytes
-Prunellidae
-toutes les espèces
-Muscicapidae
-Turdinae
-Cercotrichas galactotes
-Erithacus rubecula
-Irania gutturalis
-Luscinia luscinia
-Luscinia megarhynchos
-Luscinia (Cyanosylvia) svecica
-Monticola saxatilis
-Monticola solitarius
-Oenanthe finischii
-Oenanthe hispanica
-Oenanthe isabellina
-Oenanthe leucura
-Oenanthe oenanthe
-Oenanthe pleschanka (leucomela)
-Phoenicurus ochruros
-Phoenicurus phoenicurus
-
-45
-
-0.455
-
-Protection de la nature et du paysage
-
-Saxicola dacotiae
-Saxicola rubetra
-Saxicola torquata
-Tarsiger cyanurus
-Turdus torquatus
-Sylviinae
-toutes les espèces
-Regulinae
-toutes les espèces
-Muscicapinae
-toutes les espèces
-Timaliinae
-Panurus biarmicus
-Paridae
-toutes les espèces
-Sittidae
-toutes les espèces
-Certhiidae
-toutes les espèces
-Emberizidae
-Calcarius lapponicus
-Emberiza aureola
-Emberiza caesia
-Emberiza cia
-Emberiza cineracea
-Emberiza cirlus
-Emberiza citrinella
-Emberiza leucocephala
-Emberiza melanocephala
-Emberiza pusilla
-Emberiza rustica
-Emberiza schoeniclus
-Plectrophenax nivalis
-Fringillidae
-Carduelis cannabina
-Carduelis carduelis
-Carduelis chloris
-Carduelis flammea
-Carduelis flavirostris
-Carduelis hornemanni
-Carduelis spinus
-Carpodacus erythrinus
-Coccothraustes coccothraustes
-Fringilla teydea
-46
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Loxia curvirostra
-Loxia leucoptera
-Loxia pityopsittacus
-Loxia scotica
-Pinicola enucleator
-Rhodopechys githaginea
-Serinus citrinella
-Serinus pusillus
-Serinus serinus
-Ploceidae
-Montrifringilla nivalis
-Petronia petronia
-Sturnidae
-Sturnus roseus
-Sturnus unicolor
-Oriolidae
-Oriolus oriolus
-Corvidae
-Cyanopica cyanus
-Nucifraga caryocatactes
-Perisoreus infaustus
-Pyrrhocorax graculus
-Pyrrhocorax pyrrhocorax
-
-Reptiles
-Testudines
-Testudinidae
-Testudo graeca
-Testudo hermanni
-Testudo marginata
-Emydidae
-Emys orbicularis
-Mauremys caspica1*)
-Dermochelyidae
-Dermochelys coriacea
-Cheloniidae
-Caretta caretta
-Chelonia mydas
-Eretmochelys imbricata
-Lepidochelys kempii
-Trionychidae
-Rafetus euphraticus
-47
-
-0.455
-
-Protection de la nature et du paysage
-
-Trionyx triunguis
-
-Sauria
-Gekkonidae
-Cyrtodactylus kotschyi
-Tarentola angustimentalis
-Tarentola boettgeri
-Tarentola delalandii
-Tarentola gomerensis
-Phyllodactylus europaeus
-Agamidae
-Stellio stellio (Agama stellio)*)
-Chamaeleontidae
-Chamaeleo chamaeleon
-Lacertidae
-Algyroides fitzingeri
-Algyroides marchi
-Algyroides moreoticus
-Algyroides nigropunctatus
-Archaeolacerta bedriagae (Lacerta bedriagae)*)
-Archaeolacerta monticola (Lacerta monticola)*)
-Gallotia galloti
-Gallotia simonyi (Lacerta simonyi)*)
-Gallotia stehlini
-Lacerta agilis
-Lacerta clarkorum
-Lacerta dugesii
-Lacerta graeca
-Lacerta horvathi
-Lacerta lepida
-Lacerta parva
-Lacerta princeps
-Lacerta schreiberi
-Lacerta trilineata
-Lacerta viridis
-Ophisops elegans
-Podarcis erhardii
-Podarcis filfolensis
-Podarcis lilfordi
-Podarcis melisellensis
-Podarcis milensis
-Podarcis muralis
-Podarcis peloponnesiaca
-Podarcis pityusensis
-Podarcis sicula
-Podarcis taurica
-48
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Podarcis tiliguerta
-Podarcis wagleriana
-Anguidae
-Ophisaurus apodus
-Scincidae
-Ablepharus kitaibelii
-Chalcides bedriagai
-Chalcides ocellatus
-Chalcides sexlineatus
-Chalcides simonyi (Chalcides occidentalis)*)
-Chalcides viridianus
-Ophiomorus punctatissimus
-
-Ophidia
-Colubridae
-Coluber cypriensis
-Coluber gemonensis
-Coluber hippocrepis
-Coluber jugularis2*)
-Coluber najadum3*)
-Coluber viridiflavus
-Coronella austriaca
-Elaphe longissima
-Elaphe quatuorlineata
-Elaphe situla
-Natrix megalocephala
-Natrix tessellata
-Telescopus fallax
-Viperidae
-Vipera albizona
-Vipera ammodytes
-Vipera barani
-Vipera kaznakovi
-Vipera latasti
-Vipera lebetina4*)
-Vipera pontica
-Vipera ursinii
-Vipera wagneri
-Vipera xanthina
-
-Amphibiens
-Caudata
-Salamandridae
-Chioglossa lusitanica
-49
-
-0.455
-
-Protection de la nature et du paysage
-
-Euproctus asper
-Euproctus montanus
-Euproctus platycephalus
-Mertensiella luschani (Salamandra luschani)*)
-Salamandra atra5*)
-Salamandrina terdigitata
-Triturus carnifex
-Triturus cristatus
-Triturus dobrogicus
-Triturus italicus
-Triturus karelinii
-Triturus montandoni
-Plethodontidae
-Speleomantes flavus (Hydromantes flavus)*)
-Speleomantes genei (Hydromantes genei)*)
-Speleomantes imperialis (Hydromantes imperialis)*)
-Speleomantes italicus (Hydromantes italicus)*)
-Speleomantes supramontis (Hydromantes supramontis)*)
-Proteidae
-Proteus anguinus
-
-Anura
-Discoglossidae
-Alytes cisternasii
-Alytes muletensis
-Alytes obstetricans
-Bombina bombina
-Bombina variegata
-Discoglossus galganoi
-Discoglossus jeanneae
-Discoglossus montalentii
-Discoglossus pictus
-Discoglossus sardus
-Neurergus crocatus
-Neurergus strauchi
-Pelobatidae
-Pelobates cultripes
-Pelobates fuscus
-Pelobates syriacus
-Pelodytes caucasicus
-Bufonidae
-Bufo calamita
-Bufo viridis
-Hylidae
-Hyla arborea
-50
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Hyla meridionalis
-Hyla sarda
-Ranidae
-Rana arvalis
-Rana dalmatina
-Rana holtzi
-Rana iberica
-Rana italica
-Rana latastei
-
-Poissons
-Chondrichthyes
-Pleurotremata
-Cetorhinidae
-Cetorhinus maximus (Méd.)
-Lamnidae
-Carcharodon carcharias (Méd.)
-Myliobatidae
-Mobula mobular (Méd.)
-
-Osteichthyes
-Petromyzoniformes
-Petromyzonidae
-Lethenteron zanandrai (Méd.)
-
-Acipenseriformes
-Acipenseridae
-Acipenser naccarii
-Acipenser sturio
-Huso huso (Méd.)
-
-Salmoniformes
-Umbridae
-Umbra krameri
-
-Cypriniformes
-Cyprinidae
-Pomatoschistus canestrinii (Méd.)
-Pomatoschistus tortonesei (Méd.)
-
-51
-
-0.455
-
-Protection de la nature et du paysage
-
-Synentognathi
-Belonidae
-Hippocampus hippocampus (Méd.)
-Hippocampus ramulosus (Méd.)
-
-Atheriniformes
-Cyprinodontidae
-Aphanius fasciatus (Méd.)
-Aphanius iberus (Méd.)
-Valencia hispanica
-Valencia leutourneuxi
-
-Perciformes
-Percidae
-Romanichthys valsanicola
-Zingel asper
-
-Invertébrés
-Arthropodes
-Insecta
-Mantodea
-Apteromantis aptera
-Ephemenoptera
-Palingenia longicauda
-Odonata
-Aeshna viridis
-Brachythemis fuscopalliata
-Calopteryx syriaca
-Coenagrion freyi
-Coenagrion mercuriale
-Cordulegaster trinacriae
-Gomphus graslinii
-Leucorrhinia albifrons
-Leucorrhinia caudalis
-Leucorrhinia pectoralis
-Lindenia tetraphylla
-Macromia splendens
-Ophiogomphus cecilia
-Oxygastra curtisii
-Stylurus (= Gomphus) flavipes
-Sympecma braueri
-Orthoptera
-Baetica ustulata
-52
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Saga pedo
-Coleoptera
-Buprestis splendens
-Carabus bessarabicus
-Carabus hungaricus
-Carabus olympiae
-Cerambyx cerdo
-Cucujus cinnaberinus
-Dytiscus latissimus
-Graphoderus bilineatus
-Osmoderma eremita
-Rosalia alpina
-Lepidoptera
-Apatura metis
-Coenonympha hero
-Coenonympha oedippus
-Erebia calcaria
-Erebia christi
-Erebia sudetica
-Eriogaster catax
-Euphydryas (Eurodryas) aurinia
-Fabriciana elisa
-Hyles hippophaes
-Hypodryas maturna
-Lopinga achine
-Lycaena dispar
-Maculinea arion
-Maculinea nausithous
-Maculinea teleius
-Melanargia arge
-Papilio alexanor
-Papilio hospiton
-Parnassius apollo
-Parnassius mnemosyne
-Plebicula golgus
-Polyommatus galloi
-Polyommatus humedasae
-Proserpinus prosperpina
-Zerynthia polyxena
-
-Arachnida
-Araneae
-Macrothele calpeiana
-
-Crustacea
-Decapoda
-53
-
-0.455
-
-Protection de la nature et du paysage
-
-Ocypode cursor (Méd.)
-Pachyplasma giganteum (Méd.)
-
-Mollusques
-Gastropoda
-Dyotocardia
-Gibbula nivosa (Méd.)
-Patella ferruginea (Méd.)
-Patella nigra (Méd.)
-Monotocardia
-Charonia rubicunda (= C. lampas = C. nodiferum) (Méd.)
-Charonia tritonis (= C. seguenziae) (Méd.)
-Dendropoma petraeum (Méd.)
-Erosaria spurca (Méd.)
-Luria lurida (= Cypraea lurida) (Méd.)
-Mitra zonata (Méd.)
-Ranella olearia (Méd.)
-Schilderia achatidea (Méd.)
-Tonna galea (Méd.)
-Zonaria pyrum (Méd.)
-Stylommatophora
-Caseolus calculus
-Caseolus commixta
-Caseolus sphaerula
-Discus defloratus6*)
-Discus guerinianus
-Discula leacockiana
-Discula tabellata
-Discula testudinalis
-Discula turricula
-Elona quimperiana
-Geomalacus maculosus
-Geomitra moniziana
-Helix subplicata
-Leiostyla abbreviata
-Leiostyla cassida
-Leiostyla corneocostata
-Leiostyla gibba
-Leiostyla lamellosa
-
-Bivalvia
-Unionoida
-Margaritifera auricularia
-Mytiloida
-54
-
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
-
-0.455
-
-Lithophaga lithophaga (Méd.)
-Pinna pernula (Méd.)
-Myoida
-Pholas dactylus (Méd.)
-
-Echinodermes
-Asteridae
-Asterina pancerii (Méd.)
-Ophidiaster ophidianus (Méd.)
-
-Echinidae
-Centrostephanus longispinus (Méd.)
-
-Cnidaires
-Hydrozoa
-Errina aspera (Méd.)
-
-Anthozoa
-Astroides calycularis (Méd.)
-Gerardia savaglia (Méd.)
-
-Eponges
-Porifera
-Aplysina cavernicola (Méd.)
-Asbestopluma hypogea (Méd.)
-Axinelle polyploides (Méd.)
-Petrobiona massiliana (Méd.)
-
-Notes à l’Annexe II
-Le 3 décembre 1993, le Comité permanent de la Convention a adopté la Recommandation suivante (no 39 [1993]):
-Le Comité permanent de la Convention relative à la conservation de la vie sauvage
-et du milieu naturel de l’Europe, agissant en vertu de l’art. 14 de la Convention,
-recommande aux Parties contractantes de prendre en considération les observations
-techniques suivantes dans la mise en œuvre de la Convention. Des astérisques ont
-été ajoutés lorsque le nom de l’espèce a été modifié, mais l’ancien nom est conservé
-entre parenthèses. Des notes en bas de page ont été utilisées pour mettre à jour certaines espèces du point de vue taxonomique.
-
-55
-
-0.455
-
-Protection de la nature et du paysage
-
-1 Mauremys caspica a été divisée en deux espèces:
+
+- [tab] *Bulweria bulwerii*
+- [tab] *Procellaria diomedea*
+- [tab] *Pterodroma madeira*
+- [tab] *Pterodroma feae*
+- [tab] *Puffinus assimilis baroli*
+- [tab] *Puffinus puffinus*
+- [tab] *Puffinus yelkouan*
+
+#### Pelecaniformes
+
+- [tab] Phalacrocoracidae
+- [tab] *Phalacrocorax* *aristotelis* *(Méd.)*
+- [tab] *Phalacrocorax* *pygmaeus*
+- [tab] Pelecanidae
+- [tab] *toutes les espèces*
+
+#### Ciconiiformes
+
+- [tab] Ardeidae
+- [tab] *Ardea purpurea*
+- [tab] *Ardeola ralloides*
+- [tab] *Botaurus stellaris*
+- [tab] *Bulbucus (Ardeola) ibis*
+- [tab] *Casmerodius albus (Egretta alba)*
+- [tab] *Egretta garzetta*
+- [tab] *Ixobrychus minutus*
+- [tab] *Nycticorax nycticorax*
+- [tab] Ciconiidae
+- [tab] *toutes les espèces*
+- [tab] Threskiornithidae
+- [tab] *toutes les espèces*
+- [tab] Phoenicopteridae
+- [tab] *Phoenicopterus ruber*
+
+#### Anseriformes
+
+- [tab] Anatidae
+- [tab] *Anser erythropus*
+- [tab] *Branta leucopsis*
+- [tab] *Branta ruficollis*
+- [tab] *Bucephala islandica*
+- [tab] *Cygnus cygnus*
+- [tab] *Cygnus bewickii (columbianus)*
+- [tab] *Histrionicus histrionicus*
+- [tab] *Marmaronetta (Anas) angustirostris*
+- [tab] *Mergus albellus*
+- [tab] *Oxyura leucocephala*
+- [tab] *Polysticta stelleri*
+- [tab] *Somateria spectabilis*
+- [tab] *Tadorna tadorna*
+- [tab] *Tadorna ferruginea*
+
+#### Falconiformes
+
+- [tab] *toutes les espèces*
+
+#### Galliformes
+
+- [tab] Tetraonidae
+- [tab] *Tetrao urogallus cantabricus*
+
+#### Gruiformes
+
+- [tab] Turnicidae
+- [tab] *Turnix sylvatica*
+- [tab] Gruidae
+- [tab] *toutes les espèces*
+- [tab] Rallidae
+- [tab] *Crex crex*
+- [tab] *Fulica cristata*
+- [tab] *Porphyrio porphyrio*
+- [tab] *Porzana porzana*
+- [tab] *Porzana pusilla*
+- [tab] *Porzana parva*
+- [tab] Otididae
+- [tab] *toutes les espèces*
+
+#### Charadriiformes
+
+- [tab] Charadriidae
+- [tab] *Arenaria interpres*
+- [tab] *Charadrius alexandrinus*
+- [tab] *Charadrius dubius*
+- [tab] *Charadrius hiaticula*
+- [tab] *Charadrius leschenaulti*
+- [tab] *Eudromias morinellus*
+- [tab] *Hoplopterus spinosus*
+- [tab] Scolopacidae
+- [tab] *Calidris alba*
+- [tab] *Calidris alpina*
+- [tab] *Calidris ferruginea*
+- [tab] *Calidris maritima*
+- [tab] *Calidris minuta*
+- [tab] *Calidris temminckii*
+- [tab] *Gallinago media*
+- [tab] *Limicola falcinellus*
+- [tab] *Numenius tenuirostris*
+- [tab] *Tringa cinerea*
+- [tab] *Tringa glareola*
+- [tab] *Tringa hypoleucos*
+- [tab] *Tringa ochropus*
+- [tab] *Tringa stagnatilis*
+- [tab] Recurvirostridae
+- [tab] *toutes les espèces*
+- [tab] Phalaropodidae
+- [tab] *toutes les espèces*
+- [tab] Burhinidae
+- [tab] *Burhinus oedicnemus*
+- [tab] Glareolidae
+- [tab] *toutes les espèces*
+- [tab] Laridae
+- [tab] *Chlidonias hybrida*
+- [tab] *Chlidonias leucopterus*
+- [tab] *Chlidonias niger*
+- [tab] *Gelochelidon nilotica*
+- [tab] *Hydroprogne caspia*
+- [tab] *Larus audouinii*
+- [tab] *Larus genei*
+- [tab] *Larus melanocephalus*
+- [tab] *Larus minutus*
+- [tab] *Larus (Xenia) sabini*
+- [tab] *Pagophila eburnea*
+- [tab] *Sterna albifrons*
+- [tab] *Sterna dougallii*
+- [tab] *Sterna hirundo*
+- [tab] *Sterna paradisaea (macrura)*
+- [tab] *Sterna sandvicensis*
+
+#### Columbiformes
+
+- [tab] Pteroclididae
+- [tab] *toutes les espèces*
+- [tab] Columbidae
+- [tab] *Columba bollii*
+- [tab] *Columba junoniae*
+
+#### Cuculiformes
+
+- [tab] Cuculidae
+- [tab] *Clamator glandarius*
+
+#### Strigiformes
+
+- [tab] *toutes les espèces*
+
+#### Caprimulgiformes
+
+- [tab] Caprimulgidae
+- [tab] *toutes les espèces*
+
+#### Apodiformes
+
+- [tab] Apodidae
+- [tab] *Apus caffer*
+- [tab] *Apus melba*
+- [tab] *Apus pallidus*
+- [tab] *Apus unicolor*
+
+#### Coraciiformes
+
+- [tab] Alcedinidae
+- [tab] *Alcedo atthis*
+- [tab] *Ceryle rudis*
+- [tab] *Halcyon smyrnensis*
+- [tab] Meropidae
+- [tab] *Merops apiaster*
+- [tab] Coraciidae
+- [tab] *Coracias garrulus*
+- [tab] Upopidae
+- [tab] *Upopa epops*
+
+#### Piciformes
+
+- [tab] *toutes les espèces*
+
+#### Passeriformes
+
+- [tab] Alaudidae
+- [tab] *Calandrella brachydactyla*
+- [tab] *Calandrella rufescens*
+- [tab] *Chersophilus duponti*
+- [tab] *Eremophila alpestris*
+- [tab] *Galerida theklae*
+- [tab] *Melanocorypha bimaculata*
+- [tab] *Melanocorypha calandra*
+- [tab] *Melanocorypha leucoptera*
+- [tab] *Melanocorypha yeltoniensis*
+- [tab] Hirundinidae
+- [tab] *toutes les espèces*
+- [tab] Motacillidae
+- [tab] *toutes les espèces*
+- [tab] Pycnonotidae
+- [tab] *Pycnonotus barbatus*
+- [tab] Laniidae
+- [tab] *toutes les espèces*
+- [tab] Bombycillidae
+- [tab] *Bombycilla garrulus*
+- [tab] Cinclidae
+- [tab] *Cinclus cinclus*
+- [tab] Troglodytidae
+- [tab] *Troglodytes troglodytes*
+- [tab] Prunellidae
+- [tab] *toutes les espèces*
+- [tab] Muscicapidae
+- [tab] Turdinae
+- [tab] *Cercotrichas galactotes*
+- [tab] *Erithacus rubecula*
+- [tab] *Irania gutturalis*
+- [tab] *Luscinia luscinia*
+- [tab] *Luscinia megarhynchos*
+- [tab] *Luscinia (Cyanosylvia) svecica*
+- [tab] *Monticola saxatilis*
+- [tab] *Monticola solitarius*
+- [tab] *Oenanthe finischii*
+- [tab] *Oenanthe hispanica*
+- [tab] *Oenanthe isabellina*
+- [tab] *Oenanthe leucura*
+- [tab] *Oenanthe oenanthe*
+- [tab] *Oenanthe pleschanka (leucomela)*
+- [tab] *Phoenicurus ochruros*
+- [tab] *Phoenicurus phoenicurus*
+- [tab] *Saxicola dacotiae*
+- [tab] *Saxicola rubetra*
+- [tab] *Saxicola torquata*
+- [tab] *Tarsiger cyanurus*
+- [tab] *Turdus torquatus*
+- [tab] Sylviinae
+- [tab] *toutes les espèces*
+- [tab] Regulinae
+- [tab] *toutes les espèces*
+- [tab] Muscicapinae
+- [tab] *toutes les espèces*
+- [tab] Timaliinae
+- [tab] *Panurus biarmicus*
+- [tab] Paridae
+- [tab] *toutes les espèces*
+- [tab] Sittidae
+- [tab] *toutes les espèces*
+- [tab] Certhiidae
+- [tab] *toutes les espèces*
+- [tab] Emberizidae
+- [tab] *Calcarius lapponicus*
+- [tab] *Emberiza aureola*
+- [tab] *Emberiza caesia*
+- [tab] *Emberiza cia*
+- [tab] *Emberiza cineracea*
+- [tab] *Emberiza cirlus*
+- [tab] *Emberiza citrinella*
+- [tab] *Emberiza leucocephala*
+- [tab] *Emberiza melanocephala*
+- [tab] *Emberiza pusilla*
+- [tab] *Emberiza rustica*
+- [tab] *Emberiza schoeniclus*
+- [tab] *Plectrophenax nivalis*
+- [tab] Fringillidae
+- [tab] *Carduelis cannabina*
+- [tab] *Carduelis carduelis*
+- [tab] *Carduelis chloris*
+- [tab] *Carduelis flammea*
+- [tab] *Carduelis flavirostris*
+- [tab] *Carduelis hornemanni*
+- [tab] *Carduelis spinus*
+- [tab] *Carpodacus erythrinus*
+- [tab] *Coccothraustes coccothraustes*
+- [tab] *Fringilla teydea*
+- [tab] *Loxia curvirostra*
+- [tab] *Loxia leucoptera*
+- [tab] *Loxia pityopsittacus*
+- [tab] *Loxia scotica*
+- [tab] *Pinicola enucleator*
+- [tab] *Rhodopechys githaginea*
+- [tab] *Serinus citrinella*
+- [tab] *Serinus pusillus*
+- [tab] *Serinus serinus*
+- [tab] Ploceidae
+- [tab] *Montrifringilla nivalis*
+- [tab] *Petronia petronia*
+- [tab] Sturnidae
+- [tab] *Sturnus roseus*
+- [tab] *Sturnus unicolor*
+- [tab] Oriolidae
+- [tab] *Oriolus oriolus*
+- [tab] Corvidae
+- [tab] *Cyanopica cyanus*
+- [tab] *Nucifraga caryocatactes*
+- [tab] *Perisoreus infaustus*
+- [tab] *Pyrrhocorax graculus*
+- [tab] *Pyrrhocorax pyrrhocorax*
+
+### Reptiles
+
+#### Testudines
+
+- [tab] Testudinidae
+- [tab] *Testudo graeca*
+- [tab] *Testudo hermanni*
+- [tab] *Testudo marginata*
+- [tab] Emydidae
+- [tab] *Emys orbicularis*
+- [tab] *Mauremys* *caspica*<sup>1</sup>*<sup>)</sup>
+- [tab] Dermochelyidae
+- [tab] *Dermochelys coriacea*
+- [tab] Cheloniidae
+- [tab] *Caretta caretta*
+- [tab] *Chelonia mydas*
+- [tab] *Eretmochelys imbricata*
+- [tab] *Lepidochelys kempii*
+- [tab] Trionychidae
+- [tab] *Rafetus euphraticus*
+- [tab] *Trionyx triunguis*
+
+#### Sauria
+
+- [tab] Gekkonidae
+- [tab] *Cyrtodactylus kotschyi*
+- [tab] *Tarentola angustimentalis*
+- [tab] *Tarentola boettgeri*
+- [tab] *Tarentola delalandii*
+- [tab] *Tarentola gomerensis*
+- [tab] *Phyllodactylus europaeus*
+- [tab] Agamidae
+- [tab] *Stellio* *stellio* *(Agama stellio)**<sup>)</sup>
+- [tab] Chamaeleontidae
+- [tab] *Chamaeleo chamaeleon*
+- [tab] Lacertidae
+- [tab] *Algyroides fitzingeri*
+- [tab] *Algyroides marchi*
+- [tab] *Algyroides moreoticus*
+- [tab] *Algyroides nigropunctatus*
+- [tab] *Archaeolacerta* *bedriagae* *(Lacerta bedriagae)**<sup>)</sup>
+- [tab] *Archaeolacerta* *monticola* *(Lacerta monticola)**<sup>)</sup>
+- [tab] *Gallotia* *galloti*
+- [tab] *Gallotia simonyi (Lacerta simonyi)**<sup>)</sup>
+- [tab] *Gallotia stehlini*
+- [tab] *Lacerta agilis*
+- [tab] *Lacerta clarkorum*
+- [tab] *Lacerta dugesii*
+- [tab] *Lacerta graeca*
+- [tab] *Lacerta horvathi*
+- [tab] *Lacerta lepida*
+- [tab] *Lacerta parva*
+- [tab] *Lacerta princeps*
+- [tab] *Lacerta schreiberi*
+- [tab] *Lacerta trilineata*
+- [tab] *Lacerta viridis*
+- [tab] *Ophisops elegans*
+- [tab] *Podarcis erhardii*
+- [tab] *Podarcis filfolensis*
+- [tab] *Podarcis lilfordi*
+- [tab] *Podarcis melisellensis*
+- [tab] *Podarcis milensis*
+- [tab] *Podarcis muralis*
+- [tab] *Podarcis peloponnesiaca*
+- [tab] *Podarcis pityusensis*
+- [tab] *Podarcis sicula*
+- [tab] *Podarcis taurica*
+- [tab] *Podarcis tiliguerta*
+- [tab] *Podarcis wagleriana*
+- [tab] Anguidae
+- [tab] *Ophisaurus apodus*
+- [tab] Scincidae
+- [tab] *Ablepharus kitaibelii*
+- [tab] *Chalcides bedriagai*
+- [tab] *Chalcides ocellatus*
+- [tab] *Chalcides sexlineatus*
+- [tab] *Chalcides simonyi (Chalcides occidentalis)**<sup>)</sup>
+- [tab] *Chalcides viridianus*
+- [tab] *Ophiomorus punctatissimus*
+
+#### Ophidia
+
+- [tab] Colubridae
+- [tab] *Coluber cypriensis*
+- [tab] *Coluber gemonensis*
+- [tab] *Coluber hippocrepis*
+- [tab] *Coluber jugularis*<sup>2</sup>*<sup>)</sup>
+- [tab] *Coluber najadum*<sup>3</sup>*<sup>)</sup>
+- [tab] *Coluber viridiflavus*
+- [tab] *Coronella austriaca*
+- [tab] *Elaphe longissima*
+- [tab] *Elaphe quatuorlineata*
+- [tab] *Elaphe situla*
+- [tab] *Natrix megalocephala*
+- [tab] *Natrix tessellata*
+- [tab] *Telescopus fallax*
+- [tab] Viperidae
+- [tab] *Vipera albizona*
+- [tab] *Vipera ammodytes*
+- [tab] *Vipera barani*
+- [tab] *Vipera kaznakovi*
+- [tab] *Vipera latasti*
+- [tab] *Vipera* *lebetina*<sup>4</sup>*<sup>)</sup>
+- [tab] *Vipera pontica*
+- [tab] *Vipera ursinii*
+- [tab] *Vipera wagneri*
+- [tab] *Vipera xanthina*
+
+## Amphibiens
+
+### Caudata
+
+- [tab] Salamandridae
+- [tab] *Chioglossa lusitanica*
+- [tab] *Euproctus asper*
+- [tab] *Euproctus montanus*
+- [tab] *Euproctus platycephalus*
+- [tab] *Mertensiella luschani (Salamandra luschani)**<sup>)</sup>
+- [tab] *Salamandra atra*<sup>5</sup>*<sup>)</sup>
+- [tab] *Salamandrina terdigitata*
+- [tab] *Triturus carnifex*
+- [tab] *Triturus cristatus*
+- [tab] *Triturus dobrogicus*
+- [tab] *Triturus italicus*
+- [tab] *Triturus karelinii*
+- [tab] *Triturus montandoni*
+- [tab] Plethodontidae
+- [tab] *Speleomantes flavus (Hydromantes flavus)**<sup>)</sup>
+- [tab] *Speleomantes genei (Hydromantes genei)**<sup>)</sup>
+- [tab] *Speleomantes imperialis (Hydromantes imperialis)**<sup>)</sup>
+- [tab] *Speleomantes italicus (Hydromantes italicus)**<sup>)</sup>
+- [tab] *Speleomantes supramontis (Hydromantes supramontis)**<sup>)</sup>
+- [tab] Proteidae
+- [tab] *Proteus anguinus*
+
+### Anura
+
+- [tab] Discoglossidae
+- [tab] *Alytes cisternasii*
+- [tab] *Alytes muletensis*
+- [tab] *Alytes obstetricans*
+- [tab] *Bombina bombina*
+- [tab] *Bombina variegata*
+- [tab] *Discoglossus galganoi*
+- [tab] *Discoglossus jeanneae*
+- [tab] *Discoglossus montalentii*
+- [tab] *Discoglossus pictus*
+- [tab] *Discoglossus sardus*
+- [tab] *Neurergus crocatus*
+- [tab] *Neurergus strauchi*
+- [tab] Pelobatidae
+- [tab] *Pelobates cultripes*
+- [tab] *Pelobates fuscus*
+- [tab] *Pelobates syriacus*
+- [tab] *Pelodytes caucasicus*
+- [tab] Bufonidae
+- [tab] *Bufo calamita*
+- [tab] *Bufo viridis*
+- [tab] Hylidae
+- [tab] *Hyla arborea*
+- [tab] *Hyla meridionalis*
+- [tab] *Hyla sarda*
+- [tab] Ranidae
+- [tab] *Rana arvalis*
+- [tab] *Rana dalmatina*
+- [tab] *Rana holtzi*
+- [tab] *Rana iberica*
+- [tab] *Rana italica*
+- [tab] *Rana latastei*
+
+## Poissons
+
+### Chondrichthyes
+
+#### Pleurotremata
+
+- [tab] Cetorhinidae
+- [tab] *Cetorhinus* *maximus* (Méd.)
+- [tab] Lamnidae
+- [tab] *Carcharodon* *carcharias* (Méd.)
+- [tab] Myliobatidae
+- [tab] *Mobula* *mobular* (Méd.)
+
+### Osteichthyes
+
+#### Petromyzoniformes
+
+- [tab] Petromyzonidae
+- [tab] *Lethenteron* *zanandrai* (Méd.)
+
+#### Acipenseriformes
+
+- [tab] Acipenseridae
+- [tab] *Acipenser naccarii*
+- [tab] *Acipenser sturio*
+- [tab] *Huso huso*(Méd.)
+
+#### Salmoniformes
+
+- [tab] Umbridae
+- [tab] *Umbra krameri*
+
+#### Cypriniformes
+
+- [tab] Cyprinidae
+- [tab] *Pomatoschistus canestrinii*(Méd.)
+- [tab] *Pomatoschistus tortonesei*(Méd.)
+
+#### Synentognathi
+
+- [tab] Belonidae
+- [tab] *Hippocampus hippocampus*(Méd.)
+- [tab] *Hippocampus ramulosus*(Méd.)
+
+#### Atheriniformes
+
+- [tab] Cyprinodontidae
+- [tab] *Aphanius fasciatus*(Méd.)
+- [tab] *Aphanius iberus*(Méd.)
+- [tab] *Valencia hispanica*
+- [tab] *Valencia leutourneuxi*
+
+#### Perciformes
+
+- [tab] Percidae
+- [tab] *Romanichthys valsanicola*
+- [tab] *Zingel asper*
+
+## Invertébrés
+
+### Arthropodes
+
+#### Insecta
+
+- [tab] Mantodea
+- [tab] *Apteromantis aptera*
+- [tab] Ephemenoptera
+- [tab] *Palingenia longicauda*
+- [tab] Odonata
+- [tab] *Aeshna viridis*
+- [tab] *Brachythemis fuscopalliata*
+- [tab] *Calopteryx syriaca*
+- [tab] *Coenagrion freyi*
+- [tab] *Coenagrion mercuriale*
+- [tab] *Cordulegaster trinacriae*
+- [tab] *Gomphus graslinii*
+- [tab] *Leucorrhinia albifrons*
+- [tab] *Leucorrhinia caudalis*
+- [tab] *Leucorrhinia pectoralis*
+- [tab] *Lindenia tetraphylla*
+- [tab] *Macromia splendens*
+- [tab] *Ophiogomphus cecilia*
+- [tab] *Oxygastra curtisii*
+- [tab] *Stylurus (= Gomphus) flavipes*
+- [tab] *Sympecma braueri*
+- [tab] Orthoptera
+- [tab] *Baetica ustulata*
+- [tab] *Saga pedo*
+- [tab] Coleoptera
+- [tab] *Buprestis splendens*
+- [tab] *Carabus bessarabicus*
+- [tab] *Carabus hungaricus*
+- [tab] *Carabus olympiae*
+- [tab] *Cerambyx cerdo*
+- [tab] *Cucujus cinnaberinus*
+- [tab] *Dytiscus latissimus*
+- [tab] *Graphoderus bilineatus*
+- [tab] *Osmoderma eremita*
+- [tab] *Rosalia alpina*
+- [tab] Lepidoptera
+- [tab] *Apatura metis*
+- [tab] *Coenonympha hero*
+- [tab] *Coenonympha oedippus*
+- [tab] *Erebia calcaria*
+- [tab] *Erebia christi*
+- [tab] *Erebia sudetica*
+- [tab] *Eriogaster catax*
+- [tab] *Euphydryas (Eurodryas) aurinia*
+- [tab] *Fabriciana elisa*
+- [tab] *Hyles hippophaes*
+- [tab] *Hypodryas maturna*
+- [tab] *Lopinga achine*
+- [tab] *Lycaena dispar*
+- [tab] *Maculinea arion*
+- [tab] *Maculinea nausithous*
+- [tab] *Maculinea teleius*
+- [tab] *Melanargia arge*
+- [tab] *Papilio alexanor*
+- [tab] *Papilio hospiton*
+- [tab] *Parnassius apollo*
+- [tab] *Parnassius mnemosyne*
+- [tab] *Plebicula golgus*
+- [tab] *Polyommatus galloi*
+- [tab] *Polyommatus humedasae*
+- [tab] *Proserpinus prosperpina*
+- [tab] *Zerynthia polyxena*
+
+#### Arachnida
+
+- [tab] Araneae
+- [tab] *Macrothele calpeiana*
+
+#### Crustacea
+
+- [tab] Decapoda
+- [tab] *Ocypode cursor*(Méd.)
+- [tab] *Pachyplasma giganteum*(Méd.)
+
+### Mollusques
+
+#### Gastropoda
+
+- [tab] Dyotocardia
+- [tab] *Gibbula nivosa*(Méd.)
+- [tab] *Patella ferruginea*(Méd.)
+- [tab] *Patella nigra*(Méd.)
+- [tab] Monotocardia
+- [tab] *Charonia rubicunda (= C. lampas = C. nodiferum)*(Méd.)
+- [tab] *Charonia tritonis (= C. seguenziae)*(Méd.)
+- [tab] *Dendropoma petraeum*(Méd.)
+- [tab] *Erosaria spurca*(Méd.)
+- [tab] *Luria lurida (= Cypraea lurida)*(Méd.)
+- [tab] *Mitra zonata*(Méd.)
+- [tab] *Ranella olearia*(Méd.)
+- [tab] *Schilderia achatidea*(Méd.)
+- [tab] *Tonna galea*(Méd.)
+- [tab] *Zonaria pyrum*(Méd.)
+- [tab] Stylommatophora
+- [tab] *Caseolus calculus*
+- [tab] *Caseolus commixta*
+- [tab] *Caseolus sphaerula*
+- [tab] *Discus defloratus*<sup>6</sup>*<sup>)</sup>
+- [tab] *Discus guerinianus*
+- [tab] *Discula leacockiana*
+- [tab] *Discula tabellata*
+- [tab] *Discula testudinalis*
+- [tab] *Discula turricula*
+- [tab] *Elona quimperiana*
+- [tab] *Geomalacus maculosus*
+- [tab] *Geomitra moniziana*
+- [tab] *Helix subplicata*
+- [tab] *Leiostyla abbreviata*
+- [tab] *Leiostyla cassida*
+- [tab] *Leiostyla corneocostata*
+- [tab] *Leiostyla gibba*
+- [tab] *Leiostyla lamellosa*
+
+#### Bivalvia
+
+- [tab] Unionoida
+- [tab] *Margaritifera auricularia*
+- [tab] Mytiloida
+- [tab] *Lithophaga lithophaga*(Méd.)
+- [tab] *Pinna pernula*(Méd.)
+- [tab] Myoida
+- [tab] *Pholas dactylus*(Méd.)
+
+### Echinodermes
+
+#### Asteridae
+
+- [tab] *Asterina pancerii*(Méd.)
+- [tab] *Ophidiaster ophidianus*(Méd.)
+
+#### Echinidae
+
+- [tab] *Centrostephanus longispinus*(Méd.)
+
+### Cnidaires
+
+#### Hydrozoa
+
+- [tab] *Errina aspera*(Méd.)
+
+#### Anthozoa
+
+- [tab] *Astroides calycularis*(Méd.)
+- [tab] *Gerardia savaglia*(Méd.)
+
+### Eponges
+
+#### Porifera
+
+- [tab] *Aplysina cavernicola*(Méd.)
+- [tab] *Asbestopluma hypogea*(Méd.)
+- [tab] *Axinelle polyploides*(Méd.)
+- [tab] *Petrobiona massiliana*(Méd.)
+
+## Notes à l’Annexe II
+
+Le 3 décembre 1993, le Comité permanent de la Convention a adopté la Recommandation suivante (n<sup>o</sup> 39 [1993]):
+
+Le Comité permanent de la Convention relative à la conservation de la vie sauvage et du milieu naturel de l’Europe, agissant en vertu de l’art. 14 de la Convention, recommande aux Parties contractantes de prendre en considération les observations techniques suivantes dans la mise en œuvre de la Convention. Des astérisques ont été ajoutés lorsque le nom de l’espèce a été modifié, mais l’ancien nom est conservé entre parenthèses. Des notes en bas de page ont été utilisées pour mettre à jour certaines espèces du point de vue taxonomique.
+
+<sup>1</sup> *Mauremys caspica*a été divisée en deux espèces:
 
 Mauremys caspica
+
 Mauremys leprosa (Mauremys caspica leprosa)
-2 Coluber jugularis a été divisée en deux espèces:
+
+<sup>2</sup> *Coluber jugularis* a été divisée en deux espèces:
 
 Coluber jugularis
+
 Coluber caspius (Coluber jugularis caspius)
-3 Coluber najadum a été divisée en deux espèces:
+
+<sup>3</sup> *Coluber najadum* a été divisée en deux espèces:
 
 Coluber najadum
+
 Coluber rubriceps (Coluber najadum rubriceps)
-4 Vipera lebetina a été divisée en deux espèces:
+
+<sup>4</sup> *Vipera lebetina* a été divisée en deux espèces:
 
 Vipera lebetina
+
 Vipera schweizeri (Vipera lebetina schweizeri)
-5 Salamandra atra atra a été divisée en deux espèces:
+
+<sup>5</sup> *Salamandra atra* *atra*a été divisée en deux espèces:
 
 Salamandra atra
+
 Salamandra lanzai (Salamandra atra lanzai)
-6 Discus defloratus: n’est plus reconnue comme un espèce valide du point de vue
 
-taxonomique étant donné qu’elle a été décrite à partir de quelques spécimens seulement; désormais reconnue comme appartenant à une espèce différente de Discus.
+<sup>6</sup> *Discus defloratus:* n’est plus reconnue comme un espèce valide du point de vue taxonomique étant donné qu’elle a été décrite à partir de quelques spécimens seulement; désormais reconnue comme appartenant à une espèce différente de *Discus.*
 
-56
+Annexe III
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+# Espèces de faune protégées
 
-0.455
-Annexe III5
+## Vertébrés
 
-Espèces de faune protégées
-Vertébrés
-Mammifères
-Insectivora
-Erinaceidae
-Erinaceus europaeus
-Soricidae
-toutes les espèces
+### Mammifères
 
-Microchiroptera
-Vespertilionidae
-Pipistrellus pipistrellus
+#### Insectivora
 
-Duplicidentata
-Leporidae
-Lepus timidus
-Lepus capensis (europaeus)
+- [tab] Erinaceidae
+- [tab] *Erinaceus europaeus*
+- [tab] Soricidae
+- [tab] *toutes les espèces*
 
-Rodentia
-Sciurdae
-Sciurus vulgaris
-Marmota marmota
-Castoridae
-Castor fiber
-Gliridae
-toutes les espèces
-Microtidae
-Microtus ratticeps (oeconomus)
-Microtus nivalis (lebrunii)
-Microtus cabrerae
+#### Microchiroptera
 
-Cetacea
-toutes les espèces non mentionnées à l’annexe II
+- [tab] Vespertilionidae
+- [tab] *Pipistrellus pipistrellus*
 
-Carnivora
-Mustelidae
-Meles meles
-5
+#### Duplicidentata
 
-Nouvelle teneur selon la mod. adoptée le 5 déc. 1997, en vigueur depuis le 6 mars 1998
-(RO 2008 3257).
+- [tab] Leporidae
+- [tab] *Lepus timidus*
+- [tab] *Lepus capensis (europaeus)*
 
-57
+#### Rodentia
 
-0.455
+- [tab] Sciurdae
+- [tab] *Sciurus vulgaris*
+- [tab] *Marmota marmota*
+- [tab] Castoridae
+- [tab] *Castor fiber*
+- [tab] Gliridae
+- [tab] *toutes les espèces*
+- [tab] Microtidae
+- [tab] *Microtus ratticeps (oeconomus)*
+- [tab] *Microtus nivalis (lebrunii)*
+- [tab] *Microtus cabrerae*
 
-Protection de la nature et du paysage
+#### Cetacea
 
-Mustela erminea
-Mustela nivalis
-Putorius (Mustela) putorius
-Martes martes
-Martes foina
-Vormela peregusna
-Viverridae
-toutes les espèces
-Felidae
-Lynx lynx
-Phocidae
-Phoca vitulina
-Pusa (Phoca) hispida
-Pagophilus groenlandicus (Phoca groenlandica)
-Erignathus barbatus
-Halichoerus grypus
-Cystophora cristata
+- [tab] toutes les espèces non mentionnées à l’annexe II
 
-Artiodactyla
-Suidae
-Sus scrofa meridionalis
-Cervidae
-toutes les espèces
-Bovidae
-Ovis aries (musimon, ammon)
-Capra ibex
-Capra pyrenaica
-Rupicapra rupicapra
-Bison bonasus
+#### Carnivora
 
-Oiseaux
-Toutes les espèces non incluses dans l’annexe II à l’exception de:
-Larus marinus
-Larus fuscus
-Larus argentatus
-Columba palumbus
-Passer domesticus
-Sturnus vulgaris
-Garrulus glandarius
-Pica pica
-Corvus monedula
-Corvus frugilegus
-Corvus corone (corone und cornix)
+- [tab] Mustelidae
+- [tab] *Meles meles*
+- [tab] *Mustela erminea*
+- [tab] *Mustela nivalis*
+- [tab] *Putorius (Mustela) putorius*
+- [tab] *Martes martes*
+- [tab] *Martes foina*
+- [tab] *Vormela peregusna*
+- [tab] Viverridae
+- [tab] *toutes les espèces*
+- [tab] Felidae
+- [tab] *Lynx lynx*
+- [tab] Phocidae
+- [tab] *Phoca vitulina*
+- [tab] *Pusa (Phoca) hispida*
+- [tab] *Pagophilus groenlandicus (Phoca groenlandica)*
+- [tab] *Erignathus barbatus*
+- [tab] *Halichoerus grypus*
+- [tab] *Cystophora cristata*
 
-58
+#### Artiodactyla
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+- [tab] Suidae
+- [tab] *Sus scrofa meridionalis*
+- [tab] Cervidae
+- [tab] *toutes les espèces*
+- [tab] Bovidae
+- [tab] *Ovis aries (musimon, ammon)*
+- [tab] *Capra ibex*
+- [tab] *Capra pyrenaica*
+- [tab] *Rupicapra rupicapra*
+- [tab] *Bison bonasus*
 
-0.455
+### Oiseaux
 
-Reptiles
-Toutes les espèces non incluses dans l’annexe II
+- [tab] Toutes les espèces non incluses dans l’annexe II à l’exception de:
+- [tab] *Larus marinus*
+- [tab] *Larus fuscus*
+- [tab] *Larus argentatus*
+- [tab] *Columba palumbus*
+- [tab] *Passer domesticus*
+- [tab] *Sturnus vulgaris*
+- [tab] *Garrulus glandarius*
+- [tab] *Pica pica*
+- [tab] *Corvus monedula*
+- [tab] *Corvus frugilegus*
+- [tab] *Corvus corone (corone und cornix)*
 
-Amphibiens
-Toutes les espèces non incluses dans l’annexe II
+### Reptiles
 
-Poissons
-Pleurotremata
-Lamnidae
-Isurus oxyrinchus (Méd.)
-Lamna nasus (Méd.)
-Carcharhinidae
-Prionace glauca (Méd.)
-Squatinidae
-Squatina squatina (Méd.)
+- [tab] Toutes les espèces non incluses dans l’annexe II
 
-Hypotremata
-Rajidae
-Raja alba (Méd.)
+### Amphibiens
 
-Petromyzoniformes
-Petromyzonidae
-Eudontomyzon hellenicum
-Eudontomyzon mariae
-Eudontomyzon vladykovi
-Lampetra fluviatilis
-Lampetra planeri
-Lampetra zanandreai
-Petromyzon marinus
+- [tab] Toutes les espèces non incluses dans l’annexe II
 
-Acipenseriformes
-Acipenseridae
-Acipenser ruthenus
-Acipenser stellatus
-Huso huso
+### Poissons
 
-Clupeiformes
-Clupeidae
-Alosa alosa
-Alosa fallox
-Alosa pontica
-59
+#### Pleurotremata
 
-0.455
+- [tab] Lamnidae
+- [tab] *Isurus oxyrinchus*(Méd.)
+- [tab] *Lamna nasus*(Méd.)
+- [tab] Carcharhinidae
+- [tab] *Prionace glauca*(Méd.)
+- [tab] Squatinidae
+- [tab] *Squatina squatina* (Méd.)
 
-Protection de la nature et du paysage
+#### Hypotremata
 
-Salmoniformes
-Coregonidae
-Coregonus
-toutes les espèces
-Thymallidae
-Thymallus thymallus
-Salmonidae
-Hucho hucho
-Salmo salar6)
+- [tab] Rajidae
+- [tab] *Raja alba* (Méd.)
 
-Cypriniformes
-Cyprinidae
-Abramis ballerus
-Abramis sapa
-Abramis vimba
-Alburnoides bipunctatus
-Alburnus albidus
-Aspius aspius
-Barbus bocagei
-Barbus comiza
-Barbus meridionalis
-Barbus microcephalus
-Barbus peloponesis
-Barbus plebejus
-Barbus sclateri
-Barbus steindachneri
-Chalcalburnus chalcoides
-Chondrostoma genei
-Chondrostoma kneri
-Chondrostoma lemingi
-Chondrostoma lusitanicum
-Chondrostoma nasus
-Chondrostoma phoxinus
-Chondrostoma polylepis
-Chondrostoma soetta
-Chondrostoma toxostoma
-Chondrostoma willkommi
-Gobio albipinnatus
-Gobio kessleri
-Gobio uranoscopus
-Leucaspius delineatus
-Leucaspius stymphalicus
-Leuciscus illyricus
-Leuciscus lucumotis
-6
+#### Petromyzoniformes
 
-60
+- [tab] Petromyzonidae
+- [tab] *Eudontomyzon hellenicum*
+- [tab] *Eudontomyzon mariae*
+- [tab] *Eudontomyzon vladykovi*
+- [tab] *Lampetra fluviatilis*
+- [tab] *Lampetra planeri*
+- [tab] *Lampetra zanandreai*
+- [tab] *Petromyzon marinus*
 
-Les disp. pour cette annexe ne s'appliquent pas aux saumons dans les eaux marines.
+#### Acipenseriformes
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+- [tab] Acipenseridae
+- [tab] *Acipenser ruthenus*
+- [tab] *Acipenser stellatus*
+- [tab] *Huso huso*
 
-0.455
+#### Clupeiformes
 
-Leuciscus microlepis
-Leuciscus polylepis
-Leuciscus pyrenaicus
-Leuciscus soufia
-Leuciscus svallize
-Leuciscus turskyi
-Leuciscus ukliva
-Pachychilon pictum
-Pelecus cultratus
-Phoxinellus adspersus
-Phoxinellus hispanicus
-Pseudophoxinus marathonicus
-Pseudophoxinus stymphalicus
-Rhodeus sericeus
-Rutilus alburnoides
-Rutilus arcasii
-Rutilus frisii
-Rutilus graecus
-Rutilus lemmingii
-Rutilus macedonicus
-Rutilus macrolepidotus
-Rutilus pigus
-Rutilus racovitzai
-Rutilus rubilio
-Cobitidae
-Cobitis elongata
-Cobitis hassi
-Cobitis larvata
-Cobitis paludicola
-Cobitis taenia
-Cobitis trichonica
-Misgurnis fossilis
-Sabanejewia aurata
-Sabanejewia calderoni
+- [tab] Clupeidae
+- [tab] *Alosa alosa*
+- [tab] *Alosa fallox*
+- [tab] *Alosa pontica*
 
-Siluriformes
-Siluridae
-Siluris aristotelis
-Siluris glanis
+#### Salmoniformes
 
-Atheriniformes
-Cyprinodontidae
-Aphanius fasciatus
-Aphanius iberus
+- [tab] Coregonidae
+- [tab] *Coregonus*
+- [tab] *toutes les espèces*
+- [tab] Thymallidae
+- [tab] *Thymallus thymallus*
+- [tab] Salmonidae
+- [tab] *Hucho hucho*
+- [tab] *Salmo salar*[^2]<sup>)</sup>
 
-61
+#### Cypriniformes
 
-0.455
+- [tab] Cyprinidae
+- [tab] *Abramis ballerus*
+- [tab] *Abramis sapa*
+- [tab] *Abramis vimba*
+- [tab] *Alburnoides bipunctatus*
+- [tab] *Alburnus albidus*
+- [tab] *Aspius aspius*
+- [tab] *Barbus bocagei*
+- [tab] *Barbus comiza*
+- [tab] *Barbus meridionalis*
+- [tab] *Barbus microcephalus*
+- [tab] *Barbus peloponesis*
+- [tab] *Barbus plebejus*
+- [tab] *Barbus sclateri*
+- [tab] *Barbus steindachneri*
+- [tab] *Chalcalburnus chalcoides*
+- [tab] *Chondrostoma genei*
+- [tab] *Chondrostoma kneri*
+- [tab] *Chondrostoma lemingi*
+- [tab] *Chondrostoma lusitanicum*
+- [tab] *Chondrostoma nasus*
+- [tab] *Chondrostoma phoxinus*
+- [tab] *Chondrostoma polylepis*
+- [tab] *Chondrostoma soetta*
+- [tab] *Chondrostoma toxostoma*
+- [tab] *Chondrostoma willkommi*
+- [tab] *Gobio albipinnatus*
+- [tab] *Gobio kessleri*
+- [tab] *Gobio uranoscopus*
+- [tab] *Leucaspius delineatus*
+- [tab] *Leucaspius stymphalicus*
+- [tab] *Leuciscus illyricus*
+- [tab] *Leuciscus lucumotis*
+- [tab] *Leuciscus microlepis*
+- [tab] *Leuciscus polylepis*
+- [tab] *Leuciscus pyrenaicus*
+- [tab] *Leuciscus soufia*
+- [tab] *Leuciscus svallize*
+- [tab] *Leuciscus turskyi*
+- [tab] *Leuciscus ukliva*
+- [tab] *Pachychilon pictum*
+- [tab] *Pelecus cultratus*
+- [tab] *Phoxinellus adspersus*
+- [tab] *Phoxinellus hispanicus*
+- [tab] *Pseudophoxinus marathonicus*
+- [tab] *Pseudophoxinus stymphalicus*
+- [tab] *Rhodeus sericeus*
+- [tab] *Rutilus alburnoides*
+- [tab] *Rutilus arcasii*
+- [tab] *Rutilus frisii*
+- [tab] *Rutilus graecus*
+- [tab] *Rutilus lemmingii*
+- [tab] *Rutilus macedonicus*
+- [tab] *Rutilus macrolepidotus*
+- [tab] *Rutilus pigus*
+- [tab] *Rutilus racovitzai*
+- [tab] *Rutilus rubilio*
+- [tab] Cobitidae
+- [tab] *Cobitis elongata*
+- [tab] *Cobitis hassi*
+- [tab] *Cobitis larvata*
+- [tab] *Cobitis paludicola*
+- [tab] *Cobitis taenia*
+- [tab] *Cobitis trichonica*
+- [tab] *Misgurnis fossilis*
+- [tab] *Sabanejewia aurata*
+- [tab] *Sabanejewia calderoni*
 
-Protection de la nature et du paysage
+#### Siluriformes
 
-Gasterosteiformes
-Syngnathidae
-Syngnathus abaster
-Syngnathus nigrolineatus
-Gasterosteidae
-Pungitius hellenicus
-Tuntitius platygaster
+- [tab] Siluridae
+- [tab] *Siluris aristotelis*
+- [tab] *Siluris glanis*
 
-Scorpaeniformes
-Cottidae
-Cottus poecilopus
-Myoxocephalus quadricornis
+#### Atheriniformes
 
-Perciformes
-Serranidae
-Epinephelus marginatus (Méd.)
-Sciaeniddae
-Sciaena umbra (Méd.)
-Umbrina cirrosa (Méd.)
-Percidae
-Gymnocephalus baloni
-Gymnocephalus schraetzer
-Stizostedion volgense
-Zingel zingel
-Zingel streber
-Blenniidae
-Blennius fluviatilis
-Gobiidae
-Gobius fluviatilis
-Gobius kessleri
-Gobius nigricans
-Gobius ophiocephalus
-Gobius syrman
-Gobius thressalus
-Padogobius panizzai
-Padogobius martensi
-Pomatoschistus canestrini
-Pomatoschistus microps
-Pomatoschistus minutus
-Proterorhinus marmoratus
+- [tab] Cyprinodontidae
+- [tab] *Aphanius fasciatus*
+- [tab] *Aphanius iberus*
 
-62
+#### Gasterosteiformes
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+- [tab] Syngnathidae
+- [tab] *Syngnathus abaster*
+- [tab] *Syngnathus nigrolineatus*
+- [tab] Gasterosteidae
+- [tab] *Pungitius hellenicus*
+- [tab] *Tuntitius platygaster*
 
-0.455
+#### Scorpaeniformes
 
-Invertébrés
-Arthropodes
-Insecta
-Coleoptera
-Lucanus cervus
-Lepidoptera
-Graellsia isabellae
+- [tab] Cottidae
+- [tab] *Cottus poecilopus*
+- [tab] *Myoxocephalus quadricornis*
 
-Crustacea
-Decapoda
-Astacus astacus
-Austropotamobius pallipes
-Austropotamobius torrentium
-Homarus gammarus (Méd.)
-Maja squinado (Méd.)
-Palinurus elephas (Méd.)
-Scyllarides latus (Méd.)
-Scyllarides pigmaeus (Méd.)
-Scyllarus arctus (Méd.)
+#### Perciformes
 
-Mollusques
-Gastropoda
-Stylommatophora
-Helix pomatia
+- [tab] Serranidae
+- [tab] *Epinephelus marginatus* (Méd.)
+- [tab] Sciaeniddae
+- [tab] *Sciaena umbra* (Méd.)
+- [tab] *Umbrina* cirrosa (Méd.)
+- [tab] Percidae
+- [tab] *Gymnocephalus baloni*
+- [tab] *Gymnocephalus schraetzer*
+- [tab] *Stizostedion volgense*
+- [tab] *Zingel zingel*
+- [tab] *Zingel streber*
+- [tab] Blenniidae
+- [tab] *Blennius fluviatilis*
+- [tab] Gobiidae
+- [tab] *Gobius fluviatilis*
+- [tab] *Gobius kessleri*
+- [tab] *Gobius nigricans*
+- [tab] *Gobius ophiocephalus*
+- [tab] *Gobius syrman*
+- [tab] *Gobius thressalus*
+- [tab] *Padogobius panizzai*
+- [tab] *Padogobius martensi*
+- [tab] *Pomatoschistus canestrini*
+- [tab] *Pomatoschistus microps*
+- [tab] *Pomatoschistus minutus*
+- [tab] *Proterorhinus marmoratus*
 
-Bivalvia
-Unionida
-Margaritifera margaritifera
-Unio elongatulus
-Microcondymaea compressa
+## Invertébrés
 
-Annelides
-Hirudinea
-Arhynchobdellae
-Hirudo medicinalis
+### Arthropodes
 
-Echinodermes
-Echinoidea
-Paracentrotus lividus (Méd.)
+#### Insecta
 
-63
+- [tab] Coleoptera
+- [tab] *Lucanus cervus*
+- [tab] Lepidoptera
+- [tab] *Graellsia isabellae*
 
-0.455
+#### Crustacea
 
-Protection de la nature et du paysage
+- [tab] Decapoda
+- [tab] *Astacus astacus*
+- [tab] *Austropotamobius pallipes*
+- [tab] *Austropotamobius torrentium*
+- [tab] *Homarus* *gammarus* (Méd.)
+- [tab] *Maja* *squinado* (Méd.)
+- [tab] *Palinurus* *elephas* (Méd.)
+- [tab] *Scyllarides* *latus* (Méd.)
+- [tab] *Scyllarides pigmaeus*(Méd.)
+- [tab] *Scyllarus arctus*(Méd.)
 
-Cnidaires
-Hexacorallia
-Antipathes sp. plur. (Méd.)
+### Mollusques
 
-Alcionaria
-Corallium rubrun (Méd.)
+#### Gastropoda
 
-Eponges
-Porifera
-Hippospongia communis (Méd.)
-Spongia agaricina (Méd.)
-Spongia officinalis (Méd.)
-Spongia zimocca (Méd.)
+- [tab] Stylommatophora
+- [tab] *Helix pomatia*
 
-64
+#### Bivalvia
 
-Conservation de la vie sauvage et du milieu naturel de l’Europe. Conv.
+- [tab] Unionida
+- [tab] *Margaritifera margaritifera*
+- [tab] *Unio elongatulus*
+- [tab] *Microcondymaea compressa*
 
-0.455
-Annexe IV7
+### Annelides
 
-Moyens et méthodes de mise à mort, de capture et autres formes
-d’exploitation interdits
-Mammifères
+#### Hirudinea
+
+- [tab] Arhynchobdellae
+- [tab] *Hirudo medicinalis*
+
+### Echinodermes
+
+#### Echinoidea
+
+- [tab] *Paracentrotus lividus* (Méd.)
+
+### Cnidaires
+
+#### Hexacorallia
+
+- [tab] *Antipathes sp. plur.* (Méd.)
+
+#### Alcionaria
+
+- [tab] *Corallium rubrun* (Méd.)
+
+### Eponges
+
+#### Porifera
+
+- [tab] *Hippospongia communis* (Méd.)
+- [tab] *Spongia agaricina*(Méd.)
+- [tab] *Spongia officinalis*(Méd.)
+- [tab] *Spongia zimocca*(Méd.)
+
+Annexe IV
+
+# Moyens et méthodes de mise à mort, de capture et autres formes d’exploitation interdits
+
+## Mammifères
+
 Collets
+
 Animaux vivants utilisés comme appelants aveuglés ou mutilés
+
 Enregistreurs
+
 Appareils électriques capables de tuer ou d’assommer
+
 Sources lumineuses artificielles
+
 Miroirs et autres objets aveuglants
+
 Dispositifs pour éclairer les cibles
-Dispositifs de visée comportant un convertisseur d’image ou un amplificateur
-d’image électronique pour tir de nuit
-Explosifs8
-Filets9
-Pièges-trappes10
+
+Dispositifs de visée comportant un convertisseur d’image ou un amplificateur d’image électronique pour tir de nuit
+
+Explosifs[^3]
+
+Filets[^4]
+
+Pièges-trappes[^5]
+
 Poison et appâts empoisonnés ou tranquillisants
+
 Gazage et enfumage
-Armes semi-automatiques ou automatiques dont le chargeur peut contenir plus de
-deux cartouches
+
+Armes semi-automatiques ou automatiques dont le chargeur peut contenir plus de deux cartouches
+
 Avions
+
 Véhicules automobiles en déplacement
 
-Oiseaux
-Collets11
+## Oiseaux
+
+Collets[^6]
+
 Gluaux
+
 Hameçons
+
 Oiseaux vivants utilisés comme appelants aveuglés ou mutilés
+
 Enregistreurs
+
 Appareils électriques capables de tuer ou d’assommer
+
 Sources lumineuses artificielles
+
 Miroirs et autres objets aveuglants
+
 Dispositifs pour éclairer les cibles
-Dispositifs de visée comportant un convertisseur d’image ou un amplificateur
-d’image électronique pour tir de nuit
+
+Dispositifs de visée comportant un convertisseur d’image ou un amplificateur d’image électronique pour tir de nuit
+
 Explosifs
+
 Filets
-7
-8
-9
-10
-11
-
-Mise à jour selon la mod. adoptée le 24 mars 1995 et en vigueur depuis le 25 juin 1995
-(RO 1996 727).
-Excepté pour la chasse aux baleines.
-Si appliqué pour la capture ou la mise à mort massive ou non sélective.
-Si appliqué pour la capture ou la mise à mort massive ou non sélective.
-Excepté Lagopus nord de latitude 58° N.
-
-65
-
-0.455
-
-Protection de la nature et du paysage
 
 Pièges-trappes
+
 Poison et appâts empoisonnés ou tranquillisants
-Armes semi-automatiques ou automatiques dont le chargeur peut contenir plus de
-deux cartouches
+
+Armes semi-automatiques ou automatiques dont le chargeur peut contenir plus de deux cartouches
+
 Avions
+
 Véhicules automobiles en déplacement
 
-Poissons d’eau douce
+## Poissons d’eau douce
+
 Explosifs
+
 Armes à feu
+
 Poisons
+
 Anesthésiants
+
 Electricité au courant alternatif
+
 Sources lumineuses artificielles
 
-Ecrevisses (Decapoda)
+## Ecrevisses (Decapoda)
+
 Explosifs
+
 Poisons
 
-66
+[^1]: RO 1982 801
+[^2]: Les disp. pour cette annexe ne s'appliquent pas aux saumons dans les eaux marines.
+[^3]: Excepté pour la chasse aux baleines.
+[^4]: Si appliqué pour la capture ou la mise à mort massive ou non sélective.
+[^5]: Si appliqué pour la capture ou la mise à mort massive ou non sélective.
+[^6]: Excepté Lagopus nord de latitude 58° N.
