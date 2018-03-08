@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180224-fr-pdf-a.pdf"
+version: "2018-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180309-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 24 février 2018)
+du 18 novembre 2015 (Etat le 9 mars 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -266,10 +266,11 @@ du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
 du 24 mars 2017 (RO 2017 1679), du 30 mai 2017 (RO 2017 3269), du 27 juin 2017
-(RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017 (RO 2017 4039),
-du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017
-(RO 2018 1), du 8 févr. 2018 (RO 2018 557), du 20 fév. 2018 (RO 2018 861) et du
-22 fév. 2018, en vigueur depuis le 24 fév. 2018 (RO 2018 867).
+(RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017 (RO 2017 4039), du
+28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017
+(RO 2018 1), du 8 févr. 2018 (RO 2018 557), du 20 fév. 2018 (RO 2018 861), du
+22 fév. 2018 (RO 2018 867) et du 7 mars 2018, en vigueur depuis le 9 mars 2018
+(RO 2018 997).
 
 4
 
@@ -1063,6 +1064,15 @@ Décision d’exécution (UE) 2017/2181 de la Commission du
 21 novembre 2017 modifiant la décision d'exécution (UE) 2016/1918
 relative à certaines mesures de sauvegarde concernant la maladie du
 dépérissement chronique, version du JO L 307 du 23.11.2017, p. 58.
+
+86. Décision
+d’exécution (UE)
+2018/320
+
+Décision d’exécution (UE) 2018/320 de la Commission du
+28 février 2018 relative à certaines mesures de protection zoosanitaire
+applicables aux échanges et à l’introduction de salamandres dans
+l’Union en ce qui concerne le champignon Batrachochytrium salamandrivorans, version du JO L 62 du 5.3.2018, p. 18.
 
 14
 
