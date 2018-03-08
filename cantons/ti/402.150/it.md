@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "402.150"
 title: "Regolamento sulla medicina scolastica"
 lang: "it"
-version: "2002-03-15"
-source: "https://www.lexfind.ch/tolv/123645/it"
+version: "2018-03-09"
+source: "https://www.lexfind.ch/tolv/123654/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22239"
 format: "pdf"
 ---
 
-6.1.2.2
+402.150
+
 Regolamento
 sulla medicina scolastica
 (del 23 settembre 1998)
@@ -23,8 +24,7 @@ Scopo
 Art. 1
 retribuzione dei medici scolastici.
 2Il Dipartimento della sanità e della socialità è l’Autorità competente per l’applicazione di questo
-1
-regolamento.
+regolamento.1
 3L’attività dei medici scolastici riguarda gli allievi delle scuole medie, elementari e dell’infanzia,
 pubbliche e private.
 Circondari sanitari
@@ -50,13 +50,11 @@ salute e di prevenzione delle malattie.
 a) regolari:
 - sorveglianza epidemiologica delle malattie infettive (copertura vaccinale, test di
 screening), dello sviluppo psicofisico e della morbilità psicosociale;
-- consulenza dell’autorità scolastica e dei servizi specialistici (Servizio di sostegno
-pedagogico, Servizio ortopedagogico itinerante, Servizio di ginnastica correttiva, Settore
-dell’educazione fisica, Centro accertamenti difetti visivi e uditivi);
+- consulenza dell’autorità scolastica e dei servizi specialistici attivi nella scuola;
 - elaborazione di linee guida per problemi legati alla salute;
 - educazione alla salute;
 - prevenzione delle malattie;
-- formazione dei docenti;
+- formazione dei docenti.2
 b) saltuarie:
 - interventi in casi acuti (contenimento della propagazione di malattie infettive,
 informazione);
@@ -66,10 +64,15 @@ della salute.
 compiti, promossi dal Collegio e dal Medico cantonale.
 4Il Medico cantonale, tramite apposite direttive, può stabilire le modalità per la loro esecuzione e
 conferire altri compiti.
+
 1
+2
 
 Cpv. modificato dal DE 12.3.2002; in vigore dal 15.3.2002 - BU 2002, 76.
+Lett. modificata dal R 7.3.2018; in vigore dal 9.3.2018 - BU 2018, 89.
+1
 
+402.150
 Provvedimenti urgenti
 Art. 5
 Il medico scolastico ordina in via provvisionale i provvedimenti sanitari urgenti, che
@@ -89,9 +92,8 @@ con il Dipartimento.
 studio e di aggiornamento, e stende un programma e un rapporto d’attività.
 3È retribuito con una indennità annuale stabilita dal Dipartimento.
 Personale infermieristico e paramedico
-2
 1Per coordinare e sostenere operativamente lo svolgimento dei compiti dei medici
-Art. 8
+Art. 83
 scolastici, il Medico cantonale può avvalersi della collaborazione di personale infermieristico e/o
 paramedico.
 2Questo personale opera sotto la direzione del Medico cantonale e ha funzioni di coordinazione,
@@ -130,20 +132,23 @@ contestazioni.
 2Contro le decisioni dell’Ufficio di sanità è ammesso reclamo.
 3Contro le decisioni sul reclamo è dato ricorso al Consiglio di Stato.
 
+3
+
 2
 
 L'entrata in vigore dell'art. 8 è sospesa fino a decisione del Consiglio di Stato.
 
+402.150
 Norma finale
 1È abrogato il Regolamento del 16 gennaio 1991 sui medici delegati e scolastici.
 Art. 13
 2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
-3
-Cantone Ticino ed entra immediatamente in vigore (fatta eccezione dell’art. 8 che resta
+Cantone Ticino ed entra immediatamente in vigore4 (fatta eccezione dell’art. 8 che resta
 sospeso fino a decisione del Consiglio di Stato).
 
 Pubblicato nel BU 1998, 296.
 
-3
+4
 
 Entrata in vigore: 25 settembre 1998 - BU 1998, 296.
+3
