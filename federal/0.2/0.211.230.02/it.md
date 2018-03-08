@@ -4,12 +4,12 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista)"
 lang: "it"
-version: "2015-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20150330/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20150330-it-pdf-a.pdf"
+version: "2018-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20180309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20180309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.211.230.02
 
@@ -17,11 +17,11 @@ Convenzione
 sugli aspetti civili del rapimento internazionale
 di minori
 Conchiusa a La Haye il 25 ottobre 1980
-Approvata dall’Assemblea federale il 21 giugno 19832
+Approvata dall’Assemblea federale il 21 giugno 19831
 Strumento di ratificazione depositato dalla Svizzera l’11 ottobre 1983
 Entrata in vigore per la Svizzera il 1° gennaio 1984
 
-(Stato 30 marzo 2015)
+(Stato 9 marzo 2018)
 
 Gli Stati firmatari della presente Convenzione,
 Profondamente convinti che l’interesse del minore è d’importanza primaria per ogni
@@ -52,11 +52,9 @@ ricorrere alle loro procedure d’urgenza.
 Art. 3
 Il trasferimento o il mancato ritorno di un minore è considerato illecito:
 RU 1983 1694; FF 1983 I 93
-Dal testo originale francese.
 Art. 1 lett. b del DF del 21 giu. 1983 (RU 1983 1680).
 
 1
-2
 
 1
 
@@ -424,7 +422,7 @@ Aspetti civili del rapimento internazionale di minori. Conv.
 
 Art. 34
 La presente Convenzione, nel suo campo di applicazione per materia, prevale sulla
-Convenzione del 5 ottobre 19613 riguardante la competenza delle autorità e la legge
+Convenzione del 5 ottobre 19612 riguardante la competenza delle autorità e la legge
 applicabile in materia di protezione dei minori, fra gli Stati Parti alle due Convenzioni.
 Peraltro, la presente Convenzione non impedisce di avvalersi di un altro strumento
 internazionale vincolante lo Stato d’origine e lo Stato richiesto, come pure del diritto
@@ -457,7 +455,7 @@ La Convenzione entra in vigore, per lo Stato aderente, il primo giorno del terzo
 civile dopo il deposito del suo strumento di adesione.
 L’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli Stati contraenti
 che hanno dichiarato di accettarla. Tale dichiarazione deve essere fatta anche da ogni
-3
+2
 
 RS 0.211.231.01
 
@@ -594,8 +592,8 @@ Formulario modello
 
 Richiesta in vista del ritorno
 Convenzione dell’Aia del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale di minori
-Autorità centrale richiedente
-o richiedente
+Autorità centrale richiedente o
+richiedente
 Concerne il minore
 
 Autorità richiesta
@@ -690,33 +688,31 @@ minore
 
 IV.
 
-Momento, luogo, data e circostanze del trasferimento
-o del mancato ritorno illeciti
+Momento, luogo, data e circostanze del trasferimento o del mancato ritorno illeciti
 
 V.
 
 Motivi di fatto o di diritto che giustificano la richiesta
 
-14
-
-Aspetti civili del rapimento internazionale di minori. Conv.
-
 VI.
 
 Procedimenti civili in corso
 
+14
+
+Aspetti civili del rapimento internazionale di minori. Conv.
+
 VII.
 a.
-
-Il minore dev’essere consegnato a
-cognome e nomi
-data e luogo di nascita
-indirizzo
 
 b.
 
 0.211.230.02
 
+Il minore dev’essere consegnato a
+cognome e nomi
+data e luogo di nascita
+indirizzo
 telefono
 accomodamenti proposti per il ritorno
 
@@ -724,14 +720,14 @@ VIII. Altre osservazioni
 
 IX.
 
-Enumerazione dei documenti prodotti4
+Enumerazione dei documenti prodotti3
 
 Fatto a
 il
 Firma o sigillo dell’Autorità centrale
 richiedente o del richiedente
 
-4
+3
 
 P. es. copia certificata conforme di una decisione o di un accordo riguardo alla custodia o al
 diritto di visita; certificato d’uso o dichiarazione asseverata riguardo alla legge applicabile;
@@ -744,7 +740,7 @@ informazione sulla situazione sociale del minore; procura conferita all’Autori
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
 Elenco delle autorità centrali incaricate di soddisfare agli obblighi
-imposti dalla Convenzione conformemente all’articolo 65
+imposti dalla Convenzione conformemente all’articolo 64
 Svizzera
 L’Ufficio federale di giustizia
 Settore Diritto internazionale privato
@@ -758,7 +754,7 @@ www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_
 kindesentfuehrung.html)
 (Lingue di comunicazione: tedesco, francese, inglese, italiano, spagnolo)
 
-5
+4
 
 16
 
@@ -766,11 +762,13 @@ RU 2009 5375. Gli elenchi integrali, in francese e in inglese, delle autorità c
 Stati parti alla Convenzione possono essere consultati nel sito Internet della conferenza
 dell’Aja: www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
 
-0.211.230.02
-
 Aspetti civili del rapimento internazionale di minori. Conv.
 
-Campo d’applicazione il 30 marzo 20156
+0.211.230.02
+
+Campo d’applicazione il 9 marzo 20185
+Entrata in vigore6
+
 Stati partecipanti
 
 Ratifica
@@ -784,38 +782,36 @@ Argentina*
 Armenia* a
 Australia*
 Austria
-Bahamasa
+Bahamas a
 Belarus* a
 Belgio
 Belize* a
 Bosnia e Erzegovina
 Brasile* a
 Bulgaria* a
-Burkina Fasoa
+Burkina Faso a
 Canada*
 Ceca, Repubblica*
 Cile* a
 Cina*
 Hong Kong*
 Macao*
-Ciproa
-Colombiaa
-Corea del Suda
-Costa Ricaa
+Cipro a
+Colombia a
+Corea del Sud a
+Costa Rica a
 Croazia
 Danimarca*
-Dominicana, Repubblicaa
-Ecuadora
+Groenlandia
+Dominicana, Repubblica a
+Ecuador a
 El Salvador* a
 Estonia* a
 Figia
 Finlandia*
 Francia*
-Georgiaa
+Georgia a
 Germania*
-Giappone*
-Grecia*
-Guatemala* a
 
 4 maggio
 6 aprile
@@ -888,6 +884,7 @@ Guatemala* a
 9 novembre
 23 aprile
 17 aprile
+22 aprile
 11 agosto
 22 gennaio
 5 febbraio
@@ -897,9 +894,6 @@ Guatemala* a
 16 settembre
 24 luglio
 27 settembre
-24 gennaio
-19 marzo
-6 febbraio
 
 1997
 1999
@@ -909,6 +903,7 @@ Guatemala* a
 1998 A
 1993 S
 1991
+2016
 2004 A
 1992 A
 2001 A
@@ -918,9 +913,6 @@ Guatemala* a
 1982
 1997 A
 1990
-2014
-1993
-2002 A
 
 1° settembre 1997
 20 dicembre 1999
@@ -934,6 +926,8 @@ Guatemala* a
 1° dicembre 1991
 1° luglio
 1991
+1° luglio
+2016
 1° aprile
 2008
 1° settembre 1992
@@ -945,19 +939,13 @@ Guatemala* a
 1° dicembre 1983
 1° novembre 2003
 1° dicembre 1990
-1° aprile
-2014
-1° giugno
-1993
-1° novembre 2003
+
+5
 
 6
 
-7
-
-Entrata in vigore7
-
-RU 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961 e 2015 1073.
+RU 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073 e 2018
+1189.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 Data dell’entrata in vigore tra la Svizzera e questo Paese.
@@ -968,6 +956,8 @@ Data dell’entrata in vigore tra la Svizzera e questo Paese.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -975,57 +965,60 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Guineaa
+Giappone*
+Grecia*
+Guatemala* a
+Guinea a
 Honduras* a
 Irlanda
 Islanda* a
 Israele*
 Italia
+Kazakistan* a
 Lettonia* a
 Lituania* a
 Lussemburgo*
 Macedonia
-Maltaa
-Maroccoa
+Malta a
+Marocco a
 Maurizio* a
-Messicoa
+Messico a
 Moldova* a
 Monaco* a
 Montenegro
-Nicaraguaa
+Nicaragua a
 Norvegia*
 Nuova Zelanda* a
 Paesi Bassi*
 Panama* a
-Paraguaya
-Perùa
+Paraguay a
+Perù a
 Polonia* a
 Portogallo
 Regno Unito*
 Paesi Bassi-Parte caraibica
 (Bonaire, Sant'Eustachio e
 Saba)
-Romaniaa
+Romania a
 Russia* a
 Saint Kitts e Nevis* a
 San Marino* a
-Seicellea
+Seicelle a
 Serbia
 Singapore* a
 Slovacchia*
-Sloveniaa
-Spagna
-Sri Lanka* a
-Stati Uniti*
-Sudafrica* a
-Svezia*
+Slovenia a
 
+24 gennaio
+19 marzo
+6 febbraio
 7 novembre
 20 dicembre
 16 luglio
 14 agosto
 4 settembre
 22 febbraio
+3 giugno
 15 novembre
 5 giugno
 8 ottobre
@@ -1048,12 +1041,16 @@ Svezia*
 29 settembre
 20 maggio
 
+2014
+1993
+2002 A
 2011 A
 1993 A
 1991
 1996 A
 1991
 1995
+2013 A
 2001 A
 2002 A
 1986
@@ -1076,6 +1073,11 @@ Svezia*
 1983
 1986
 
+1° aprile
+2014
+1° giugno
+1993
+1° novembre 2003
 1° giugno
 2015
 1° ottobre
@@ -1087,6 +1089,8 @@ Svezia*
 1° dicembre 1991
 1° maggio
 1995
+1° giugno
+2016
 1° novembre 2003
 1° marzo
 2005
@@ -1130,11 +1134,6 @@ Svezia*
 28 dicembre
 7 novembre
 22 marzo
-16 giugno
-28 settembre
-29 aprile
-8 luglio
-22 marzo
 
 2010
 1992 A
@@ -1146,41 +1145,30 @@ Svezia*
 2010 A
 2000
 1994 A
-1987
-2001 A
-1988
-1997 A
-1989
 
-1° gennaio 2011
+1° gennaio
 1° ottobre
-1994
 1° giugno
-2015
 1° maggio
-1997
 1° aprile
-2008
-1° gennaio 2012
-1° dicembre 1991
-1° gennaio 2012
-1° febbraio 2001
+1° gennaio
+1° dicembre
+1° gennaio
+1° febbraio
 1° ottobre
-1994
-1° settembre 1987
-1° novembre 2003
-1° luglio
-1988
-1° agosto
-1998
-1° giugno
-1989
 
 18
 
-Entrata in vigore7
-
-0.211.230.02
+2011
+1994
+2015
+1997
+2008
+2012
+1991
+2012
+2001
+1994
 
 Aspetti civili del rapimento internazionale di minori. Conv.
 
@@ -1191,18 +1179,28 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Spagna
+Sri Lanka* a
+Stati Uniti*
+Sudafrica* a
+Svezia*
 Svizzera
 Thailandia* a
-Trinidad e Tobagoa
+Trinidad e Tobago a
 Turchia*
-Turkmenistana
-Ucrainaa
-Ungheriaa
-Uruguaya
+Turkmenistan a
+Ucraina* a
+Ungheria a
+Uruguay a
 Uzbekistan* a
 Venezuela*
 Zimbabwe* a
 
+16 giugno
+28 settembre
+29 aprile
+8 luglio
+22 marzo
 11 ottobre
 14 agosto
 7 giugno
@@ -1215,8 +1213,15 @@ Zimbabwe* a
 16 ottobre
 4 aprile
 
-Entrata in vigore7
+0.211.230.02
 
+Entrata in vigore
+
+1987
+2001 A
+1988
+1997 A
+1989
 1983
 2002 A
 2000 A
@@ -1229,6 +1234,14 @@ Entrata in vigore7
 1996
 1995 A
 
+1° settembre 1987
+1° novembre 2003
+1° luglio
+1988
+1° agosto
+1998
+1° giugno
+1989
 1° gennaio 1984
 1° novembre 2003
 1° gennaio 2012
@@ -1244,14 +1257,14 @@ Entrata in vigore7
 1997
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito Internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e
-gli Stati contraenti che hanno dichiarato di accettarla.Una tavola riassuntiva delle date
-di entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti
-può essere consultata nel sito internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet della Conferenza dell’Aja
+www.hcch.net/fr/instruments/conventions oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli
+Stati contraenti che hanno dichiarato di accettarla. Una tavola riassuntiva delle date di
+entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti può essere
+consultata sul sito Internet della Conferenza dell’Aja: www.hcch.net/index_fr.php
 
 19
 
