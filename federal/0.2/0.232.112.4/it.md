@@ -4,24 +4,24 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2015-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20150608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20150608-it-pdf-a.pdf"
+version: "2018-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20180309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20180309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.112.4
 
-Traduzione1
+Traduzione
 
 Protocollo
 relativo all’Accordo di Madrid
 per la registrazione internazionale dei marchi
 Concluso a Madrid il 27 giugno 1989
-Approvato dall’Assemblea federale il 1° ottobre 19962
+Approvato dall’Assemblea federale il 1° ottobre 19961
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 8 giugno 2015)
+(Stato 9 marzo 2018)
 
 Elenco degli articoli del Protocollo
 Articolo 1:
@@ -44,6 +44,7 @@ Articolo 9quater:
 Articolo 9quinquies:
 Articolo 9sexies:
 Articolo 10:
+Articolo 11:
 
 Appartenenza all’Unione di Madrid
 Ottenimento della protezione attraverso la registrazione internazionale
@@ -71,11 +72,10 @@ nazionali o regionali
 Relazioni fra gli Stati partecipi sia del presente Protocollo sia
 dell’Accordo di Madrid (Stoccolma)
 Assemblea
+Ufficio internazionale
 
 RU 1997 2350; FF 1996 II 1273
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 lett. a del DAF del 1° ott. 1996 (RU 1997 2283).
 
 1
@@ -84,12 +84,10 @@ Art. 1 cpv. 1 lett. a del DAF del 1° ott. 1996 (RU 1997 2283).
 
 Proprietà industriale
 
-Articolo 11:
 Articolo 12:
 Articolo 13:
 Articolo 14:
 
-Ufficio internazionale
 Finanze
 Modificazione di taluni articoli del Protocollo
 Modalità per diventare partecipe del Protocollo; entrata in
@@ -104,14 +102,13 @@ Art. 1
 Appartenenza all’Unione di Madrid
 
 Gli Stati partecipi di questo Protocollo (denominati più avanti «Stati contraenti»),
-anche se non sono partecipi dell’Accordo di Madrid3 per la registrazione internazionale dei marchi riveduto a Stoccolma nel 1967 e modificato nel 1979 (più avanti
+anche se non sono partecipi dell’Accordo di Madrid2 per la registrazione internazionale dei marchi riveduto a Stoccolma nel 1967 e modificato nel 1979 (più avanti
 denominato «Accordo di Madrid (Stoccolma)»), e le organizzazioni indicate nell’articolo 14.1)b) che sono partecipi di questo Protocollo (denominate più avanti «organizzazioni contraenti») sono membri della stessa Unione di cui sono membri i paesi
 che sono partecipi dell’Accordo di Madrid (Stoccolma). In questo Protocollo,
 l’espressione «parti contraenti» designerà sia gli Stati contraenti che le organizzazioni contraenti.
 Art. 2
 
-Ottenimento della protezione attraverso la registrazione
-internazionale
+Ottenimento della protezione attraverso la registrazione internazionale
 
 1) Quando una domanda di registrazione di un marchio è stata depositata presso
 l’Ufficio di una parte contraente, o quando un marchio è stato registrato nel registro
@@ -120,7 +117,7 @@ seguito denominata «domanda di base») o il titolare di tale registrazione (pi�
 denominata «registrazione di base») può, riservate le disposizioni del presente Protocollo, assicurare la protezione del proprio marchio sul territorio delle parti contraenti, ottenendo la registrazione di questo marchio nel registro dell’Ufficio internazionale dell’Organizzazione Mondiale della Proprietà Intellettuale (più avanti
 denominati, rispettivamente, «registrazione internazionale», «registro internazionale», «Ufficio internazionale» e «Organizzazione»), a condizione
 
-3
+2
 
 2
 
@@ -137,7 +134,7 @@ ii)
 che quando la domanda di base è stata depositata presso l’Ufficio di un’organizzazione contraente o quando la registrazione di base è stata effettuata da
 codesto Ufficio, la persona che ha depositato questa domanda o il titolare di
 questa registrazione sia cittadino di uno Stato membro di questa organizza
-zione contraente o abbia il proprio domicilio, o abbia uno stabilimento indu-
+zione contraente o abbia il proprio domicilio, o abbia uno stabilimento industriale o commerciale effettivo e serio nel territorio della suddetta organizzazione contraente.
 
 RS 0.232.112.3
 
@@ -145,7 +142,6 @@ Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
 0.232.112.4
 
-striale o commerciale effettivo e serio nel territorio della suddetta organizzazione contraente.
 2) La domanda di registrazione internazionale (denominata più avanti «domanda
 internazionale») deve essere depositata presso l’Ufficio internazionale per il tramite
 dell’Ufficio presso il quale è stata depositata la domanda di base o dal quale è stata
@@ -162,7 +158,7 @@ Art. 3
 Domanda internazionale
 
 1) Ogni domanda internazionale fatta in virtù del presente Protocollo dovrà essere
-presentata sul modulo prescritto dal regolamento d’esecuzione4. L’Ufficio d’origine
+presentata sul modulo prescritto dal regolamento d’esecuzione3. L’Ufficio d’origine
 certificherà che le indicazioni che figurano nella domanda internazionale corrispondono a quelle che figurano, al momento della certificazione, nella domanda di base o
 nella registrazione di base, a seconda del caso. Inoltre, il suddetto Ufficio indicherà,
 i)
@@ -178,7 +174,7 @@ di base.
 L’Ufficio d’origine indicherà pure la data della domanda internazionale.
 2) Il depositante dovrà indicare i prodotti e i servizi per i quali la protezione del
 marchio è richiesta, come pure, se possibile, la o le classi corrispondenti, secondo la
-classificazione stabilita dall’Accordo di Nizza5 sulla classificazione internazionale
+classificazione stabilita dall’Accordo di Nizza4 sulla classificazione internazionale
 dei prodotti e dei servizi per la registrazione dei marchi. Se il depositante non fornisce tale indicazione, l’Ufficio internazionale classificherà i prodotti e i servizi nelle
 classi corrispondenti della suddetta classificazione. L’indicazione delle classi fornita
 dal depositante sarà sottoposta al controllo dell’Ufficio internazionale, che lo eseguirà insieme all’Ufficio d’origine. In caso di disaccordo tra il suddetto Ufficio e
@@ -186,11 +182,12 @@ l’Ufficio internazionale, il parere di quest’ultimo sarà decisivo.
 3) Se il depositante rivendica il colore a titolo di elemento distintivo del suo marchio, egli dovrà:
 i)
 
+3
 4
-5
 
 fare una dichiarazione in tal senso e integrare la sua domanda internazionale
 con l’indicazione del colore o della combinazione di colori rivendicata;
+
 RS 0.232.112.21
 RS 0.232.112.9
 
@@ -264,7 +261,7 @@ impegna le parti contraenti per quanto riguarda la valutazione dell’estensione
 della protezione del marchio.
 
 2) Ogni registrazione internazionale godrà del diritto di priorità stabilito
-dall’articolo 4 della Convenzione di Parigi per la protezione della proprietà industriale6, senza che sia necessario adempiere le formalità previste nella lettera D del
+dall’articolo 4 della Convenzione di Parigi per la protezione della proprietà industriale5, senza che sia necessario adempiere le formalità previste nella lettera D del
 suddetto articolo.
 Art. 4bis
 
@@ -298,7 +295,7 @@ cui l’Ufficio internazionale ha notificato un’estensione a tale parte contra
 conformità dell’articolo 3ter. 1) oppure 2), della protezione risultante da una registrazione internazionale, avrà la facoltà di dichiarare in una notificazione di rifiuto che
 la protezione non può essere accordata nella suddetta parte contraente al marchio
 oggetto di tale estensione. Questo rifiuto potrà essere fondato soltanto sui motivi che
-sarebbero applicati, in virtù della Convenzione di Parigi per la protezione della pro6
+sarebbero applicati, in virtù della Convenzione di Parigi per la protezione della pro5
 
 RS 0.232.04
 
@@ -335,7 +332,7 @@ ciò che concerne una data registrazione internazionale, notificare un rifiuto
 di protezione dopo la scadenza di 18 mesi, ma soltanto a condizione
 i) che esso abbia informato, prima della scadenza del termine di 18 mesi,
 l’Ufficio internazionale della possibilità che le opposizioni siano depositate dopo la scadenza del termine di 18 mesi, e
-ii)7 che la notificazione del rifiuto basato su un’opposizione sia effettuata
+ii)6 che la notificazione del rifiuto basato su un’opposizione sia effettuata
 entro un mese a decorrere dalla scadenza del termine di opposizione,
 ma in ogni caso entro un termine massimo di sette mesi dalla data da
 cui decorre il termine di opposizione.
@@ -353,10 +350,10 @@ avanti denominato «Direttore generale»), oppure a qualsiasi data ulteriore
 indicata nella dichiarazione, per ciò che concerne le registrazioni internazionali la cui data è la medesima di quella in cui la dichiarazione entra in vigore
 oppure è posteriore a tale data.
 
-e)8 Allo scadere di un periodo di dieci anni a decorrere dall’entrata in vigore del
+e)7 Allo scadere di un periodo di dieci anni a decorrere dall’entrata in vigore del
 presente Protocollo, l’Assemblea procederà ad una verifica del funzionamento del sistema fissato dai punti a)–d). Dopo di che, le disposizioni
+6
 7
-8
 
 6
 
@@ -370,7 +367,7 @@ Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 0.232.112.4
 
 dei suddetti punti potranno essere modificate per decisione unanime
-dell’Assemblea9.
+dell’Assemblea8.
 3) L’Ufficio internazionale trasmetterà senza indugio al titolare della registrazione
 internazionale uno degli esemplari della dichiarazione di rifiuto. Il suddetto titolare
 avrà gli stessi mezzi di ricorso come se il marchio fosse stato depositato direttamente
@@ -386,8 +383,8 @@ stato messo in grado di far valere i suoi diritti in tempo utile. L’invalidazi
 notificata all’Ufficio internazionale.
 Art. 5bis
 
-Documenti giustificativi della legittimità dell’uso di taluni
-elementi del marchio
+Documenti giustificativi della legittimità dell’uso di taluni elementi
+del marchio
 
 I documenti giustificativi della legittimità dell’uso di taluni elementi contenuti nei
 marchi, come stemmi, scudi, effigi, distinzioni onorifiche, titoli, nomi commerciali o
@@ -395,13 +392,13 @@ nomi di persone diversi da quello del depositante, o altre iscrizioni analoghe, 
 potessero venire richiesti dagli Uffici delle parti contraenti, saranno esenti da qualsiasi legalizzazione, come pure da qualsiasi altra certificazione oltre quella dell’Ufficio d’origine.
 Art. 5ter
 
-Copia delle indicazioni iscritte nel registro internazionale;
-ricerche di anteriorità; estratti del registro internazionale
+Copia delle indicazioni iscritte nel registro internazionale; ricerche di
+anteriorità; estratti del registro internazionale
 
 1) L’ufficio internazionale rilascerà a chiunque ne faccia domanda, mediante il
 pagamento di una tassa fissata dal regolamento d’esecuzione, una copia delle indicazioni iscritte nel registro internazionale riguardanti un determinato marchio.
-2) L’Ufficio internazionale potrà anche, mediante remunerazione, assumersi l’incarico di effettuare ricerche di anteriorità tra i marchi oggetto di registrazioni internazionali.
-9
+
+8
 
 Dichiarazione interpretativa dell’Assemblea dell’Unione di Madrid:
 «L’articolo 5.2) e) del Protocollo va inteso nel senso che l’Assemblea è abilitata a tenere
@@ -415,12 +412,13 @@ dell’Assemblea.»
 
 Proprietà industriale
 
+2) L’Ufficio internazionale potrà anche, mediante remunerazione, assumersi l’incarico di effettuare ricerche di anteriorità tra i marchi oggetto di registrazioni internazionali.
 3) Gli estratti del registro internazionale richiesti per essere esibiti in una delle parti
 contraenti saranno dispensati da qualsiasi legalizzazione.
 Art. 6
 
-Durata della validità della registrazione internazionale;
-dipendenza e indipendenza della registrazione internazionale
+Durata della validità della registrazione internazionale; dipendenza e
+indipendenza della registrazione internazionale
 
 1) La registrazione di un marchio all’Ufficio internazionale dura dieci anni, con
 possibilità di rinnovazione alle condizioni fissate nell’articolo 7.
@@ -456,16 +454,16 @@ tale procedura abbia avuto inizio prima dello scadere del suddetto periodo.
 regolamento d’esecuzione, i fatti e le decisioni pertinenti in virtù dell’alinea 3), e
 l’Ufficio internazionale informerà le parti interessate e procederà ad ogni pubblicazione corrispondente, secondo quanto prescritto nel regolamento d’esecuzione.
 L’Ufficio richiederà, se del caso, all’Ufficio internazionale di radiare, nei limiti
-applicabili, la registrazione internazionale, e l’Ufficio internazionale darà corso a
-tale richiesta.
 
 8
 
 Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
-Art. 7
-
 0.232.112.4
+
+applicabili, la registrazione internazionale, e l’Ufficio internazionale darà corso a
+tale richiesta.
+Art. 7
 
 Rinnovazione della registrazione internazionale
 
@@ -505,16 +503,18 @@ classi di prodotti o servizi sia stato stabilito o contestato dall’Ufficio int
 senza pregiudizio per la data della registrazione internazionale. Se, alla scadenza di
 detto termine, l’emolumento suppletivo non sarà stato pagato o se la lista dei prodotti o servizi non sarà stata adeguatamente ridotta dal depositante, la domanda internazionale sarà considerata come abbandonata.
 4) Il ricavo annuo dei diversi proventi della registrazione internazionale, eccetto i
-proventi ricavati dagli emolumenti oggetto dell’alinea 2, punti ii) e iii), sarà suddiviso in parti uguali tra le parti contraenti a cura dell’Ufficio internazionale, previa
-detrazione delle spese e degli oneri relativi all’esecuzione di questo Protocollo.
-5) Le somme ricavate dagli emolumenti suppletivi previsti nell’alinea 2, punto ii),
-saranno ripartite, alla scadenza di ciascun anno, tra le parti contraenti interessate,
+proventi ricavati dagli emolumenti oggetto dell’alinea 2, punti ii) e iii), sarà suddi-
+
 9
 
 0.232.112.4
 
 Proprietà industriale
 
+viso in parti uguali tra le parti contraenti a cura dell’Ufficio internazionale, previa
+detrazione delle spese e degli oneri relativi all’esecuzione di questo Protocollo.
+5) Le somme ricavate dagli emolumenti suppletivi previsti nell’alinea 2, punto ii),
+saranno ripartite, alla scadenza di ciascun anno, tra le parti contraenti interessate,
 proporzionalmente al numero dei marchi per i quali la protezione sarà stata richiesta
 in ciascuna di esse durante l’anno trascorso, detto numero, per quanto concerne le
 parti contraenti che procedono a un esame, essendo affetto da un coefficiente che
@@ -558,17 +558,15 @@ Iscrizione di mutamento di titolare di registrazione internazionale
 Dietro richiesta della persona al cui nome è iscritta la registrazione internazionale, o
 dietro richiesta, avanzata d’ufficio o su domanda di una persona interessata, da parte
 di un Ufficio interessato, l’Ufficio internazionale iscrive nel registro internazionale
-qualsiasi mutamento di titolare di tale registrazione, per quanto riguarda l’insieme o
-talune delle parti contraenti sul territorio delle quali tale registrazione ha validità e
-per quanto riguarda la totalità o parte dei prodotti e servizi elencati nella registrazio-
-
 10
 
 Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
 0.232.112.4
 
-ne, a condizione che il nuovo titolare sia una persona che, in conformità dell’articolo 2.1), sia abilitata a depositare domande internazionali.
+qualsiasi mutamento di titolare di tale registrazione, per quanto riguarda l’insieme o
+talune delle parti contraenti sul territorio delle quali tale registrazione ha validità e
+per quanto riguarda la totalità o parte dei prodotti e servizi elencati nella registrazione, a condizione che il nuovo titolare sia una persona che, in conformità dell’articolo 2.1), sia abilitata a depositare domande internazionali.
 Art. 9bis
 
 Talune iscrizioni riguardanti una registrazione internazionale
@@ -615,20 +613,20 @@ solo Stato per l’applicazione totale o parziale delle disposizioni precedenti 
 presente articolo come pure delle disposizioni degli articoli 9quinquies e 9sexies.
 
 2) Questa notificazione avrà effetto soltanto tre mesi dopo la data della comunicazione che ne sarà data dal Direttore generale alle altre parti contraenti.
-Art. 9quinquies Trasformazione di una registrazione internazionale in
-domande nazionali o regionali
+Art. 9quinquies Trasformazione di una registrazione internazionale in domande
+nazionali o regionali
 Quando, nel caso in cui la registrazione internazionale sia radiata dietro richiesta
 dell’Ufficio d’origine in virtù dell’articolo 6.4), per ciò che concerne la totalità o
 parte dei prodotti e servizi elencati nella suddetta registrazione, la persona che era il
-titolare della registrazione deposita una domanda di registrazione dello stesso marchio presso l’Ufficio di una delle parti contraenti sul cui territorio la registrazione
-internazionale aveva validità, tale domanda sarà trattata come se essa fosse stata
-depositata alla data della registrazione internazionale in conformità dell’articolo 3.4)
-11
+titolare della registrazione deposita una domanda di registrazione dello stesso mar11
 
 0.232.112.4
 
 Proprietà industriale
 
+chio presso l’Ufficio di una delle parti contraenti sul cui territorio la registrazione
+internazionale aveva validità, tale domanda sarà trattata come se essa fosse stata
+depositata alla data della registrazione internazionale in conformità dell’articolo 3.4)
 o alla data di iscrizione dell’estensione territoriale in conformità dell’articolo 3ter.2)
 e, nel caso in cui la registrazione internazionale beneficiasse di priorità, tale domanda dovrà beneficiare della medesima priorità, a condizione
 i)
@@ -643,7 +641,7 @@ dalla lista dei prodotti e servizi iscritti nella registrazione internazionale p
 ciò che concerne la parte contraente interessata, e
 
 iii) che tale domanda sia conforme a tutte le prescrizioni della legislazione applicabile, comprese quelle che si riferiscono alle tasse.
-Art. 9sexies10
+Art. 9sexies 9
 
 Relazioni fra gli Stati partecipi sia del presente Protocollo sia
 dell’Accordo di Madrid (Stoccolma)
@@ -684,22 +682,24 @@ l’ha designata, eccettuate le spese di viaggio e le indennità di soggiorno pe
 un solo delegato di ciascuna parte contraente, le quali sono a carico
 dell’Unione.
 
-2) L’Assemblea, oltre alle funzioni che le incombono in virtù dell’Accordo di
-Madrid (Stoccolma),
-i)
-10
+9
 
 12
 
-tratta tutte le questioni concernenti l’applicazione del presente Protocollo;
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 12 nov. 2007,
 in vigore dal 1° set. 2008 (RU 2009 287).
 
 Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
-ii)
-
 0.232.112.4
+
+2) L’Assemblea, oltre alle funzioni che le incombono in virtù dell’Accordo di
+Madrid (Stoccolma),
+i)
+
+tratta tutte le questioni concernenti l’applicazione del presente Protocollo;
+
+ii)
 
 impartisce all’Ufficio internazionale le direttive concernenti la preparazione
 delle conferenze di revisione di questo Protocollo, tenuto debito conto delle
@@ -752,15 +752,17 @@ Un delegato può rappresentare un solo membro dell’Assemblea e votare soltanto
 
 4) Oltre alle riunioni in sessioni ordinarie ed in sessioni straordinarie in conformità
 dell’Accordo di Madrid (Stoccolma), l’Assemblea si riunisce in sessione straordinaria su convocazione indetta dal Direttore generale, dietro richiesta di un quarto dei
-membri dell’Assemblea aventi diritto di voto sulle questioni proposte per l’inclusione nell’ordine del giorno di tale sessione. L’ordine del giorno di detta sessione
-straordinaria è preparato dal Direttore generale.
+membri dell’Assemblea aventi diritto di voto sulle questioni proposte per l’inclu-
 
 13
 
 0.232.112.4
-Art. 11
 
 Proprietà industriale
+
+sione nell’ordine del giorno di tale sessione. L’ordine del giorno di detta sessione
+straordinaria è preparato dal Direttore generale.
+Art. 11
 
 Ufficio internazionale
 
@@ -792,7 +794,7 @@ considerato come un rinvio all’articolo 8 del presente Protocollo. Inoltre, pe
 riguarda l’articolo 12.6)b) di detto Accordo, le organizzazioni contraenti sono,
 riservata una risoluzione unanimemente contraria dell’Assemblea, considerate come
 appartenenti alla classe di contribuzione I (uno) in conformità della Convenzione di
-Parigi11 per la protezione della proprietà industriale.
+Parigi10 per la protezione della proprietà industriale.
 Art. 13
 
 Modificazione di taluni articoli del Protocollo
@@ -807,10 +809,7 @@ quattro quinti dei voti espressi.
 dopo che il Direttore generale ha ricevuto, per iscritto, le notificazioni
 d’accettazione, effettuata conformemente alle loro rispettive regole costituzionali, da
 parte di tre quarti degli Stati e delle organizzazioni intergovernative che erano membri dell’Assemblea al momento in cui tale modificazione è stata adottata e che
-avevano il diritto di votare tale modificazione. Qualsiasi modificazione dei suddetti
-articoli in tal modo accettata vincola tutti gli Stati e le organizzazioni intergovernati-
-
-11
+10
 
 14
 
@@ -820,7 +819,8 @@ Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
 0.232.112.4
 
-ve che sono parti contraenti al momento in cui la modificazione stessa entra in
+avevano il diritto di votare tale modificazione. Qualsiasi modificazione dei suddetti
+articoli in tal modo accettata vincola tutti gli Stati e le organizzazioni intergovernative che sono parti contraenti al momento in cui la modificazione stessa entra in
 vigore o che lo divengono più tardi.
 Art. 14
 
@@ -828,7 +828,7 @@ Modalità per diventare partecipe del Protocollo; entrata in vigore
 
 1) a)
 
-Qualsiasi Stato partecipe della Convenzione di Parigi12 per la protezione
+Qualsiasi Stato partecipe della Convenzione di Parigi11 per la protezione
 della proprietà industriale può diventare partecipe del presente Protocollo.
 
 b)
@@ -867,7 +867,7 @@ del deposito del proprio strumento di ratifica, accettazione o approvazione del 
 internazionale effettuata in virtù del presente Protocollo prima della data di entrata in
 vigore del suddetto Protocollo nei suoi confronti non può fare oggetto di un’estensione nei suoi confronti.
 
-12
+11
 
 RS 0.232.04
 
@@ -950,7 +950,7 @@ ogni notificazione di denuncia e dichiarazione prevista nel presente Protocollo.
 
 Proprietà industriale
 
-Campo d’applicazione l’8 giugno 201513
+Campo d’applicazione il 9 marzo 201812
 Stati partecipanti
 
 Ratifica
@@ -958,6 +958,7 @@ Adesione (A)
 Successione (S)
 
 Albania
+Algeria
 Antigua e Barbuda
 Armenia*
 Australia*
@@ -969,34 +970,34 @@ Belgio*
 Bhutan
 Bosnia ed Erzegovina
 Botswana
+Brunei*
 Bulgaria*
 Cambogia
 Ceca, Repubblica
-Cinaa *
+Cina a *
 Cipro
 Colombia*
 Corea (Nord)
 Corea (Sud)*
 Croazia
 Cuba
-Danimarca* b
+Danimarca b *
 Groenlandia
 Egitto
 Estonia*
 Filippine*
 Finlandia*
-Franciac
+Francia c
+Gambia
 Georgia*
 Germania
 Ghana*
 Giappone*
 Grecia*
 India*
-Iran
-Irlanda*
-Islanda*
 
 30 aprile
+31 luglio
 17 dicembre
 19 luglio
 11 aprile
@@ -1008,6 +1009,7 @@ Islanda*
 4 maggio
 27 ottobre
 5 settembre
+6 ottobre
 2 luglio
 5 marzo
 25 giugno
@@ -1025,23 +1027,22 @@ Islanda*
 25 aprile
 29 dicembre
 7 agosto
+18 settembre
 20 maggio
 20 dicembre
 16 giugno
 14 dicembre
 10 maggio
 8 aprile
-25 settembre
-19 luglio
-15 gennaio
 
-13
+12
 
 18
 
 Entrata in vigore
 
 2003 A
+2015 A
 1999 A
 2000 A
 2001 A
@@ -1053,6 +1054,7 @@ Entrata in vigore
 2000 A
 2008 A
 2006 A
+2016 A
 2001 A
 2015 A
 1996 A
@@ -1070,17 +1072,16 @@ Entrata in vigore
 2012 A
 1995
 1997
+2015 A
 1998 A
 1995
 2008 A
 1999 A
 2000 A
 2013 A
-2003 A
-2001
-1997 A
 
 30 luglio
+31 ottobre
 17 marzo
 19 ottobre
 11 luglio
@@ -1092,6 +1093,7 @@ Entrata in vigore
 4 agosto
 27 gennaio
 5 dicembre
+6 gennaio
 2 ottobre
 5 giugno
 25 settembre
@@ -1109,17 +1111,16 @@ Entrata in vigore
 25 luglio
 1° aprile
 7 novembre
+18 dicembre
 20 agosto
 20 marzo
 16 settembre
 14 marzo
 10 agosto
 8 luglio
-25 dicembre
-19 ottobre
-15 aprile
 
 2003
+2015
 2000
 2000
 2001
@@ -1131,6 +1132,7 @@ Entrata in vigore
 2000
 2009
 2006
+2017
 2001
 2015
 1996
@@ -1148,20 +1150,18 @@ Entrata in vigore
 2012
 1996
 1997
+2015
 1998
 1996
 2008
 2000
 2000
 2013
-2003
-2001
-1997
 
 RU 1997 2350, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299,
-2013 1471 e 2015 2123.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+2013 1471, 2015 2123 e 2018 1191.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
@@ -1175,11 +1175,16 @@ Successione (S)
 
 Entrata in vigore
 
+Indonesia*
+Iran
+Irlanda*
+Islanda*
 Israele*
 Italia*
 Kazakistan
 Kenya*
 Kirghizistan*
+Laos*
 Lesotho
 Lettonia
 Liberia
@@ -1214,17 +1219,17 @@ Romania
 Ruanda
 Russia
 San Marino*
-São Tomé e Príncipe
-Serbia
-Sierra Leone
-Singapore*
-Siria*
 
+2 ottobre
+25 settembre
+19 luglio
+15 gennaio
 31 maggio
 17 gennaio
 8 settembre
 26 marzo
 17 marzo
+7 dicembre
 12 novembre
 5 ottobre
 11 settembre
@@ -1245,11 +1250,16 @@ Siria*
 10 settembre
 16 luglio
 
+2017 A
+2003 A
+2001
+1997 A
 2010 A
 2000
 2010 A
 1998 A
 2004 A
+2015 A
 1998 A
 1999 A
 2009 A
@@ -1270,11 +1280,16 @@ Siria*
 2012 A
 2007 A
 
+2 gennaio
+25 dicembre
+19 ottobre
+15 aprile
 1° settembre
 17 aprile
 8 dicembre
 26 giugno
 17 giugno
+7 marzo
 12 febbraio
 5 gennaio
 11 dicembre
@@ -1295,11 +1310,16 @@ Siria*
 10 dicembre
 16 ottobre
 
+2018
+2003
+2001
+1997
 2010
 2000
 2010
 1998
 2004
+2016
 1999
 2000
 2009
@@ -1346,11 +1366,6 @@ Siria*
 17 maggio
 10 marzo
 12 giugno
-8 settembre
-17 novembre
-28 settembre
-31 luglio
-5 maggio
 
 2003
 2003
@@ -1362,11 +1377,6 @@ Siria*
 2013 A
 1997
 2007 A
-2008 A
-1997
-1999 A
-2000 A
-2004 A
 
 28 aprile
 28 aprile
@@ -1378,11 +1388,6 @@ Siria*
 17 agosto
 10 giugno
 12 settembre
-8 dicembre
-17 febbraio
-28 dicembre
-31 ottobre
-5 agosto
 
 2003
 2003
@@ -1394,11 +1399,6 @@ Siria*
 2013
 1997
 2007
-2008
-1998
-1999
-2000
-2004
 19
 
 0.232.112.4
@@ -1411,6 +1411,11 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+São Tomé e Príncipe
+Serbia
+Sierra Leone
+Singapore*
+Siria*
 Slovacchia*
 Slovenia
 Spagna
@@ -1420,6 +1425,7 @@ Svezia*
 Svizzera*
 Swaziland
 Tagikistan*
+Thailandia*
 Tunisia
 Turchia*
 Turkmenistan*
@@ -1431,6 +1437,11 @@ Vietnam*
 Zambia
 Zimbabwe
 
+8 settembre
+17 novembre
+28 settembre
+31 luglio
+5 maggio
 13 giugno
 12 dicembre
 17 aprile
@@ -1440,6 +1451,7 @@ Zimbabwe
 1° febbraio
 14 settembre
 31 marzo
+7 agosto
 16 luglio
 1° ottobre
 28 giugno
@@ -1451,14 +1463,13 @@ Zimbabwe
 15 agosto
 11 dicembre
 
-*
-
-a
-b
-c
-
 Entrata in vigore
 
+2008 A
+1997
+1999 A
+2000 A
+2004 A
 1997 A
 1997 A
 1991
@@ -1468,6 +1479,7 @@ Entrata in vigore
 1997
 1998 A
 2011 A
+2017 A
 2013 A
 1998 A
 1999 A
@@ -1479,6 +1491,11 @@ Entrata in vigore
 2001 A
 2014 A
 
+8 dicembre
+17 febbraio
+28 dicembre
+31 ottobre
+5 agosto
 13 settembre
 12 marzo
 1° dicembre
@@ -1488,6 +1505,7 @@ Entrata in vigore
 1° maggio
 14 dicembre
 30 giugno
+7 novembre
 16 ottobre
 1° gennaio
 28 settembre
@@ -1499,6 +1517,11 @@ Entrata in vigore
 15 novembre
 11 marzo
 
+2008
+1998
+1999
+2000
+2004
 1997
 1998
 1995
@@ -1508,6 +1531,7 @@ Entrata in vigore
 1997
 1998
 2011
+2017
 2013
 1999
 1999
@@ -1519,24 +1543,37 @@ Entrata in vigore
 2001
 2015
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
 nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
 dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/treaties/fr/ oppure
 ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
 internazionali, 3003 Berna.
-Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione
+a Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione
 amministrativa speciale di Macao.
-Non applicabile né alle Isole Faeröer.
-Applicabile ai dipartimenti e territori d’oltremare.
+b Non applicabile né alle Isole Faeröer.
+c Applicabile ai dipartimenti e territori d’oltremare.
 
 Riserve e dichiarazioni
 Svizzera
 In conformità dell’articolo 5.2) d) del protocollo di Madrid (1989) la Svizzera
 dichiara che, secondo l’articolo 5.2 b), il termine di un anno per la notifica di un
 rifiuto di protezione di cui all’articolo 5.2) a) é sostituito da 18 mesi.
+
+20
+
+Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
+
+0.232.112.4
+
 Conformemente all’articolo 8.7) a) la Svizzera dichiara che, per quanto concerne
 ogni registrazione internazionale in cui essa é menzionata in conformità dell’articolo
 3ter come pure per ciò che concerne la rinnovazione di tale registrazione internazionale, essa intende percepire, invece di una parte dei proventi ricavati dagli emolumenti suppletivi e da quelli complementari, una tassa individuale.
 
-20
+21
+
+0.232.112.4
+
+22
+
+Proprietà industriale
