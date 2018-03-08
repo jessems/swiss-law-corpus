@@ -4,12 +4,12 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2015-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20150330/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20150330-de-pdf-a.pdf"
+version: "2018-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20180309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20180309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.211.230.02
 
@@ -17,11 +17,11 @@ format: "pdf"
 über die zivilrechtlichen Aspekte
 internationaler Kindesentführung
 Abgeschlossen in Den Haag am 25. Oktober 1980
-Von der Bundesversammlung genehmigt am 21. Juni 19832
+Von der Bundesversammlung genehmigt am 21. Juni 19831
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 30. März 2015)
+(Stand am 9. März 2018)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
@@ -53,9 +53,6 @@ schnellstmöglichen Verfahren an.
 
 AS 1983 1694; BBl 1983 I 101
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 Art. 1 Bst. b des BB vom 21. Juni 1983 (AS 1983 1680).
 
 1
@@ -167,15 +164,14 @@ Rückgabe von Kindern
 Art. 8
 Macht eine Person, Behörde oder sonstige Stelle geltend, ein Kind sei unter Verletzung des Sorgerechts verbracht oder zurückgehalten worden, so kann sie sich entweder an die für den gewöhnlichen Aufenthalt des Kindes zuständige zentrale Behörde oder an die zentrale Behörde eines anderen Vertragsstaats wenden, um mit
 deren Unterstützung die Rückgabe des Kindes sicherzustellen.
+Der Antrag muss enthalten
 
 3
 
 0.211.230.02
+a)
 
 Personen-, Familien-, Erb- und Sachenrecht
-
-Der Antrag muss enthalten
-a)
 
 Angaben über die Identität des Antragstellers, des Kindes und der Person,
 die das Kind angeblich verbracht oder zurückgehalten hat;
@@ -430,9 +426,9 @@ dem Gebiet des Sorgerechts für Kinder haben, ist nicht verpflichtet, dieses Üb
 verpflichtet wäre.
 Art. 34
 Dieses Übereinkommen geht im Rahmen seines sachlichen Anwendungsbereichs
-dem Übereinkommen vom 5. Oktober 19613 über die Zuständigkeit der Behörden
+dem Übereinkommen vom 5. Oktober 19612 über die Zuständigkeit der Behörden
 und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen vor,
-3
+2
 
 SR 0.211.231.01
 
@@ -508,6 +504,9 @@ innerhalb des betreffenden Staates aufgeteilt sind, so hat die Unterzeichnung od
 Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder der Beitritt
 zu dem Übereinkommen oder die Abgabe einer Erklärung nach Artikel 40 keinen
 Einfluss auf die Aufteilung der Gewalt innerhalb dieses Staates.
+Art. 42
+Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung
+oder dem Beitritt oder bei Abgabe einer Erklärung nach Artikel 39 oder 40 einen der
 
 11
 
@@ -515,9 +514,6 @@ Einfluss auf die Aufteilung der Gewalt innerhalb dieses Staates.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Art. 42
-Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung
-oder dem Beitritt oder bei Abgabe einer Erklärung nach Artikel 39 oder 40 einen der
 in Artikel 24 und Artikel 26 Absatz 3 vorgesehenen Vorbehalte oder beide anbringen. Weitere Vorbehalte sind nicht zulässig.
 Jeder Staat kann einen von ihm angebrachten Vorbehalt jederzeit zurücknehmen.
 Die Rücknahme wird dem Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande notifiziert.
@@ -554,17 +550,17 @@ beigetreten sind,
 
 12
 
-Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
-
 1.
-
-0.211.230.02
 
 jede Unterzeichnung, Ratifikation, Annahme und Genehmigung nach Artikel 37;
 
 2.
 
 jeden Beitritt nach Artikel 38;
+
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
+
+0.211.230.02
 
 3.
 
@@ -736,14 +732,14 @@ VIII. Sonstige Bemerkungen
 
 IX.
 
-Verzeichnis der beigefügten Schriftstücke4
+Verzeichnis der beigefügten Schriftstücke3
 
 Datum
 Ort
 Unterschrift und/oder Siegel der ersuchenden zentralen Behörde oder
 des Antragstellers
 
-4
+3
 
 16
 
@@ -758,7 +754,7 @@ Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 Verzeichnis der Zentralen Behörden, welche die ihr durch dieses
 Übereinkommen übertragenen Aufgaben gemäss
-Artikel 6 wahrnehmen5
+Artikel 6 wahrnehmen4
 Schweiz
 Bundesamt für Justiz
 Fachbereich Internationales Privatrecht
@@ -772,11 +768,12 @@ http://www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_kindesentf
 ehrung.html
 (Kommunikationssprache: deutsch, französisch, englisch, italienisch und spanisch)
 
-5
+4
 
-AS 2009 5375. Das französische und englische Verzeichnis der Zentralen Behörden der
-andern Vertragsstaaten können auf der Internet-Seite der Haager Konferenz:
-http://www.hcch.net/index_de.php?act=conventions.authorities&cid=24 eingesehen werden.
+AS 2009 5375. Das französische und englische Verzeichnis der Zentralen Behörden
+der andern Vertragsstaaten können auf der Internet-Seite der Haager Konferenz:
+http://www.hcch.net/index_de.php?act=conventions.authorities&cid=24 eingesehen
+werden.
 
 17
 
@@ -784,7 +781,7 @@ http://www.hcch.net/index_de.php?act=conventions.authorities&cid=24 eingesehen w
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 30. März 20156
+Geltungsbereich am 9. März 20185
 Vertragsstaaten
 
 Ratifikation
@@ -796,7 +793,7 @@ Andorra* a
 Argentinien*
 Armenien* a
 Australien*
-Bahamasa
+Bahamas a
 Belarus* a
 Belgien
 Belize* a
@@ -808,26 +805,26 @@ Chile* a
 China*
 Hongkong*
 Macau*
-Costa Ricaa
+Costa Rica a
 Dänemark*
+Grönland
 Deutschland*
-Dominikanische Republika
-Ecuadora
+Dominikanische Republik a
+Ecuador a
 El Salvador* a
 Estland* a
-Fidschia
+Fidschi a
 Finnland*
 Frankreich*
-Georgiena
+Georgien a
 Griechenland*
 Guatemala* a
-Guineaa
+Guinea a
 Honduras* a
 Irland
 Island* a
 Israel*
 Italien
-Japan*
 
 4. Mai
 6. April
@@ -844,13 +841,13 @@ Japan*
 25. Mai
 23. Februar
 
-6
+5
 
-7
+6
 
 18
 
-Inkrafttreten7
+Inkrafttreten6
 
 2007 B
 2011 B
@@ -899,6 +896,8 @@ Inkrafttreten7
 9. November 1998 B
 17. April
 1991
+22. April
+2016
 27. September 1990
 11. August
 2004 B
@@ -926,10 +925,8 @@ Inkrafttreten7
 14. August
 1996 B
 4. September 1991
-22. Februar
 1995
-24. Januar
-2014
+22. Februar
 
 1. September 1997
 20. Dezember 1999
@@ -937,6 +934,8 @@ Inkrafttreten7
 2001
 1. Juli
 1991
+1. Juli
+2016
 1. Dezember 1990
 1. April
 2008
@@ -962,17 +961,16 @@ Inkrafttreten7
 1. Dezember 1991
 1. Mai
 1995
-1. April
-2014
 
-AS 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961 und 2015 1073.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073 und
+2018 1189. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 Datum des Inkrafttretens zwischen der Schweiz und diesem Staat.
 
 Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
+
+Inkrafttreten6
 
 Vertragsstaaten
 
@@ -980,55 +978,56 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten7
-
+Japan*
 Kanada*
-Kolumbiena
-Korea (Süd-)a
+Kasachstan* a
+Kolumbien a
+Korea (Süd-) a
 Kroatien
 Lettland* a
 Litauen* a
 Luxemburg*
-Maltaa
-Marokkoa
+Malta a
+Marokko a
 Mauritius* a
 Mazedonien
-Mexikoa
+Mexiko a
 Moldau* a
 Monaco* a
 Montenegro
 Neuseeland* a
-Nicaraguaa
+Nicaragua a
 Niederlande*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Norwegen*
 Österreich
 Panama* a
-Paraguaya
-Perua
+Paraguay a
+Peru a
 Polen* a
 Portugal
-Rumäniena
+Rumänien a
 Russland* a
 San Marino*
 Schweden*
 Schweiz
 Serbien
-Seychellena
+Seychellen a
 Simbabwe* a
 Singapur* a
 Slowakei*
-Sloweniena
+Slowenien a
 Spanien
 Sri Lanka* a
 St. Kitts und Nevis* a
-Südafrika* a
-Thailand* a
-Trinidad und Tobagoa
 
+24. Januar
+2014
 2. Juni
 1983
+3. Juni
+2013 B
 13. Dezember 1995 B
 13. Dezember 2012 B
 23. April
@@ -1058,7 +1057,11 @@ Trinidad und Tobagoa
 12. Juni
 1990
 
+1. April
+2014
 1. Dezember 1983
+1. Juni
+2016
 1. Mai
 1997
 1. Juni
@@ -1088,8 +1091,8 @@ Trinidad und Tobagoa
 2008
 1. September 1990
 
-18. Oktober
 2010
+18. Oktober
 9. Januar
 1989
 14. Juli
@@ -1126,12 +1129,6 @@ Trinidad und Tobagoa
 28. September 2001 B
 31. Mai
 1994 B
-8. Juli
-1997 B
-14. August
-2002 B
-7. Juni
-2000 B
 
 1. Januar
 2011
@@ -1172,11 +1169,6 @@ Trinidad und Tobagoa
 1. November 2003
 1. Mai
 1997
-1. August
-1998
-1. November 2003
-1. Januar
-2012
 19
 
 0.211.230.02
@@ -1189,14 +1181,17 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten7
+Inkrafttreten6
 
+Südafrika* a
+Thailand* a
+Trinidad und Tobago a
 Tschechische Republik*
 Türkei*
-Turkmenistana
-Ukrainea
-Ungarna
-Uruguaya
+Turkmenistan a
+Ukraine* a
+Ungarn a
+Uruguay a
 Usbekistan* a
 Venezuela*
 Vereinigte Staaten*
@@ -1208,8 +1203,14 @@ Insel Man
 Jersey
 Kaimaninseln
 Montserrat
-Zyperna
+Zypern a
 
+8. Juli
+1997 B
+14. August
+2002 B
+7. Juni
+2000 B
 15. Dezember 1997
 31. Mai
 2000
@@ -1221,8 +1222,8 @@ Zyperna
 16. November 1999 B
 31. Mai
 1999 B
-16. Oktober
 1996
+16. Oktober
 29. April
 1988
 20. Mai
@@ -1240,6 +1241,11 @@ Zyperna
 10. Dezember 1998
 4. November 1994 B
 
+1. August
+1998
+1. November 2003
+1. Januar
+2012
 1. März
 1998
 1. August
@@ -1277,11 +1283,11 @@ Zyperna
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
-www.hcch.net/index_de.php eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+www.hcch.net/de/instruments/conventions/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden
 Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben.
-Eine Übersicht der Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten können
-auf der Internetseite der Haager Konferenz: www.hcch.net/index_de.php bezogen werden.
+Eine Übersicht der Vertragsbeziehungen zwischen einzelnen Vertragsstaaten kann auf der
+Internetseite der Haager Konferenz: www.hcch.net/index_de.php bezogen werden.
 
 20

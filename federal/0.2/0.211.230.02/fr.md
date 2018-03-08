@@ -4,24 +4,23 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2015-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20150330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20150330-fr-pdf-a.pdf"
+version: "2018-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20180309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20180309-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.211.230.02
 
+Texte original
+
 Convention
-sur les aspects civils de l’enlèvement
-international d’enfants
+sur les aspects civils de l’enlèvement international d’enfants
 Conclue à La Haye le 25 octobre 1980
 Approuvée par l’Assemblée fédérale le 21 juin 19831
 Instrument de ratification déposé par la Suisse le 11 octobre 1983
 Entrée en vigueur pour la Suisse le 1er janvier 1984
 
-(Etat le 30 mars 2015)
+(Etat le 9 mars 2018)
 
 Les Etats signataires de la présente
 profondément convaincus que l’intérêt de l’enfant est d’une importance primordiale
@@ -34,7 +33,9 @@ ont résolu de conclure une Convention à cet effet, et sont convenus des dispos
 suivantes:
 
 Chapitre I
+
 Champ d’application de la convention
+
 Art. 1
 La présente Convention a pour objet:
 a.
@@ -51,6 +52,12 @@ Art. 2
 Les Etats contractants prennent toutes mesures appropriées pour assurer, dans les
 limites de leur territoire, la réalisation des objectifs de la Convention. A cet effet, ils
 doivent recourir à leurs procédures d’urgence.
+Art. 3
+Le déplacement ou le non-retour d’un enfant est considéré comme illicite:
+a.
+
+lorsqu’il a lieu en violation d’un droit de garde, attribué à une personne, une
+institution ou tout autre organisme, seul ou conjointement, par le droit de
 
 RO 1983 1694; FF 1983 I 101
 1
@@ -62,15 +69,8 @@ Art. 1 let. b de l’AF du 21 juin 1983 (RO 1983 1680)
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Art. 3
-Le déplacement ou le non-retour d’un enfant est considéré comme illicite:
-a.
-
-lorsqu’il a lieu en violation d’un droit de garde, attribué à une personne, une
-institution ou tout autre organisme, seul ou conjointement, par le droit de
 l’Etat dans lequel l’enfant avait sa résidence habituelle immédiatement avant
 son déplacement ou son non-retour; et
-
 b.
 
 que ce droit était exercé de façon effective seul ou conjointement, au moment du déplacement ou du non-retour, ou l’eût été si de tels événements
@@ -94,8 +94,7 @@ b.
 le «droit de visite» comprend le droit d’emmener l’enfant pour une période
 limitée dans un lieu autre que celui de sa résidence habituelle.
 
-Chapitre II
-Autorités centrales
+Chapitre II Autorités centrales
 Art. 6
 Chaque Etat contractant désigne une Autorité centrale chargée de satisfaire aux
 obligations qui lui sont imposées par la Convention.
@@ -105,13 +104,6 @@ d’une Autorité centrale et de spécifier l’étendue territoriale des pouvoi
 de ces Autorités. L’Etat qui fait usage de cette faculté désigne l’Autorité centrale à
 laquelle les demandes peuvent être adressées en vue de leur transmission à
 l’Autorité centrale compétente au sein de cet Etat.
-
-2
-
-Aspects civils de l’enlèvement international d’enfants. Conv.
-
-0.211.230.02
-
 Art. 7
 Les Autorités centrales doivent coopérer entre elles et promouvoir une collaboration
 entre les autorités compétentes dans leurs Etats respectifs, pour assurer le retour
@@ -119,8 +111,13 @@ immédiat des enfants et réaliser les autres objectifs de la présente Conventi
 En particulier, soit directement, soit avec le concours de tout intermédiaire, elles
 doivent prendre toutes les mesures appropriées:
 a.
+2
 
 pour localiser un enfant déplacé ou retenu illicitement;
+
+Aspects civils de l’enlèvement international d’enfants. Conv.
+
+0.211.230.02
 
 b.
 
@@ -159,8 +156,7 @@ i.
 pour se tenir mutuellement informées sur le fonctionnement de la Convention et, autant que possible, lever les obstacles éventuellement rencontrés
 lors de son application.
 
-Chapitre III
-Retour de l’enfant
+Chapitre III Retour de l’enfant
 Art. 8
 La personne, l’institution ou l’organisme qui prétend qu’un enfant a été déplacé ou
 retenu en violation d’un droit de garde peut saisir soit l’Autorité centrale de la résidence habituelle de l’enfant, soit celle de tout autre Etat contractant, pour que cellesci prêtent leur assistance en vue d’assurer le retour de l’enfant.
@@ -172,12 +168,6 @@ des informations portant sur l’identité du demandeur, de l’enfant et de la 
 b.
 
 la date de naissance de l’enfant, s’il est possible de se la procurer;
-
-3
-
-0.211.230.02
-
-Droit des personnes, de la famille et des successions. Droits réels
 
 c.
 
@@ -196,8 +186,15 @@ une copie authentifiée de toute décision ou de tout accord utiles;
 f.
 
 une attestation ou une déclaration avec affirmation émanant de l’Autorité
-centrale, ou d’une autre autorité compétente de l’Etat de la résidence habituelle, ou d’une personne qualifiée, concernant le droit de l’Etat en la matière;
+centrale, ou d’une autre autorité compétente de l’Etat de la résidence habi-
 
+3
+
+0.211.230.02
+
+Droit des personnes, de la famille et des successions. Droits réels
+
+tuelle, ou d’une personne qualifiée, concernant le droit de l’Etat en la matière;
 g.
 
 tout autre document utile.
@@ -225,17 +222,18 @@ immédiat.
 L’autorité judiciaire ou administrative, même saisie après l’expiration de la période
 d’un an prévue à l’alinéa précédent, doit aussi ordonner le retour de l’enfant, à
 moins qu’il ne soit établi que l’enfant s’est intégré dans son nouveau milieu.
+Lorsque l’autorité judiciaire ou administrative de l’Etat requis a des raisons de croire
+que l’enfant a été emmené dans un autre Etat, elle peut suspendre la procédure ou
+rejeter la demande de retour de l’enfant.
+Art. 13
+Nonobstant les dispositions de l’article précédent, l’autorité judiciaire ou administrative de l’Etat requis n’est pas tenue d’ordonner le retour de l’enfant, lorsque la personne, l’institution ou l’organisme qui s’oppose à son retour établit:
+
 4
 
 Aspects civils de l’enlèvement international d’enfants. Conv.
 
 0.211.230.02
 
-Lorsque l’autorité judiciaire ou administrative de l’Etat requis a des raisons de croire
-que l’enfant a été emmené dans un autre Etat, elle peut suspendre la procédure ou
-rejeter la demande de retour de l’enfant.
-Art. 13
-Nonobstant les dispositions de l’article précédent, l’autorité judiciaire ou administrative de l’Etat requis n’est pas tenue d’ordonner le retour de l’enfant, lorsque la personne, l’institution ou l’organisme qui s’oppose à son retour établit:
 a.
 
 que la personne, l’institution ou l’organisme qui avait le soin de la personne
@@ -265,13 +263,6 @@ décision ou d’une attestation émanant des autorités de l’Etat de la rési
 de l’art. 3 de la Convention, dans la mesure où cette décision ou cette attestation
 peut être obtenue dans cet Etat. Les Autorités centrales des Etats contractants assistent dans la mesure du possible le demandeur pour obtenir une telle décision ou
 attestation.
-
-5
-
-0.211.230.02
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 Art. 16
 Après avoir été informées du déplacement illicite d’un enfant ou de son non-retour
 dans le cadre de l’art. 3, les autorités judiciaires ou administratives de l’Etat contractant où l’enfant a été déplacé ou retenu ne pourront statuer sur le fond du droit de
@@ -279,6 +270,13 @@ garde jusqu’à ce qu’il soit établi que les conditions de la présente Conv
 un retour de l’enfant ne sont pas réunies, ou jusqu’à ce qu’une période raisonnable
 ne se soit écoulée sans qu’une demande en application de la Convention n’ait été
 faite.
+
+5
+
+0.211.230.02
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 Art. 17
 Le seul fait qu’une décision relative à la garde ait été rendue ou soit susceptible
 d’être reconnue dans l’Etat requis ne peut justifier le refus de renvoyer l’enfant dans
@@ -295,8 +293,7 @@ Le retour de l’enfant conformément aux dispositions de l’art. 12 peut être
 quand il ne serait pas permis par les principes fondamentaux de l’Etat requis sur la
 sauvegarde des droits de l’homme et des libertés fondamentales.
 
-Chapitre IV
-Droit de visite
+Chapitre IV Droit de visite
 Art. 21
 Une demande visant l’organisation ou la protection de l’exercice effectif d’un droit
 de visite peut être adressé à l’Autorité centrale d’un Etat contractant selon les mêmes
@@ -305,22 +302,20 @@ Les Autorités centrales sont liées par les obligations de coopération visées
 pour assurer l’exercice paisible du droit de visite et l’accomplissement de toute
 condition à laquelle l’exercice de ce droit serait soumis, et pour que soient levés,
 dans toute la mesure du possible, les obstacles de nature à s’y opposer.
+Les Autorités centrales, soit directement, soit par des intermédiaires, peuvent entamer ou favoriser une procédure légale en vue d’organiser ou de protéger le droit de
+visite et les conditions auxquelles l’exercice de ce droit pourrait être soumis.
 
+Chapitre V Dispositions générales
+Art. 22
+Aucune caution ni aucun dépôt, sous quelque dénomination que ce soit, ne peut être
+imposé pour garantir le paiement des frais et dépens dans le contexte des procédures
+judiciaires ou administratives visées par la Convention.
 6
 
 Aspects civils de l’enlèvement international d’enfants. Conv.
 
 0.211.230.02
 
-Les Autorités centrales, soit directement, soit par des intermédiaires, peuvent entamer ou favoriser une procédure légale en vue d’organiser ou de protéger le droit de
-visite et les conditions auxquelles l’exercice de ce droit pourrait être soumis.
-
-Chapitre V
-Dispositions générales
-Art. 22
-Aucune caution ni aucun dépôt, sous quelque dénomination que ce soit, ne peut être
-imposé pour garantir le paiement des frais et dépens dans le contexte des procédures
-judiciaires ou administratives visées par la Convention.
 Art. 23
 Aucune légalisation ni formalité similaire ne sera requise dans le contexte de la
 Convention.
@@ -342,13 +337,6 @@ aucun frais en relation avec les demandes introduites en application de la Conve
 dépens du procès ou, éventuellement, des frais entraînés par la participation d’un
 avocat. Cependant, ils peuvent demander le paiement des dépenses causées ou qui
 seraient causées par les opérations liées au retour de l’enfant.
-
-7
-
-0.211.230.02
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 Toutefois, un Etat contractant pourra, en faisant la réserve prévue à l’art. 42, déclarer
 qu’il n’est tenu au paiement des frais visés à l’alinéa précédent, liés à la participation
 d’un avocat ou d’un conseiller juridique, ou aux frais de justice, que dans la mesure
@@ -359,6 +347,13 @@ la charge de la personne qui a déplacé ou qui a retenu l’enfant, ou qui a em
 l’exercice du droit de visite, le paiement de tous frais nécessaires engagés par le
 demandeur ou en son nom, notamment des frais de voyage, des frais de représentation judiciaire du demandeur et de retour de l’enfant, ainsi que de tous les coûts et
 dépenses faits pour localiser l’enfant.
+
+7
+
+0.211.230.02
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 Art. 27
 Lorsqu’il est manifeste que les conditions requises par la Convention ne sont pas
 remplies ou que la demande n’est pas fondée, une Autorité centrale n’est pas tenue
@@ -381,15 +376,9 @@ Au regard d’un Etat qui connaît en matière de garde des enfants deux ou plus
 systèmes de droit applicables dans des unités territoriales différentes:
 a.
 
-8
-
 toute référence à la résidence habituelle dans cet Etat vise la résidence habituelle dans une unité territoriale de cet Etat;
 
-Aspects civils de l’enlèvement international d’enfants. Conv.
-
 b.
-
-0.211.230.02
 
 toute référence à la loi de l’Etat de la résidence habituelle vise la loi de
 l’unité territoriale dans laquelle l’enfant a sa résidence habituelle.
@@ -401,6 +390,12 @@ Art. 33
 Un Etat dans lequel différentes unités territoriales ont leurs propres règles de droit en
 matière de garde des enfants ne sera pas tenu d’appliquer la Convention lorsqu’un
 Etat dont le système de droit est unifié ne serait pas tenu de l’appliquer.
+8
+
+Aspects civils de l’enlèvement international d’enfants. Conv.
+
+0.211.230.02
+
 Art. 34
 Dans les matières auxquelles elle s’applique, la Convention prévaut sur la Convention du 5 octobre 19612 concernant la compétence des autorités et la loi applicable
 en matière de protection des mineurs, entre les Etats Parties aux deux Conventions.
@@ -417,18 +412,7 @@ Rien dans la Convention n’empêche deux ou plusieurs Etats contractants, afin 
 limiter les restrictions auxquelles le retour de l’enfant peut être soumis, de convenir
 entre eux de déroger à celles de ses dispositions qui peuvent impliquer de telles restrictions.
 
-2
-
-RS 0.211.231.01
-
-9
-
-0.211.230.02
-
-Droit des personnes, de la famille et des successions. Droits réels
-
-Chapitre VI
-Clauses finales
+Chapitre VI Clauses finales
 Art. 37
 La Convention est ouverte à la signature des Etats qui étaient Membres de la Conférence de La Haye de droit international privé lors de sa quatorzième session.
 Elle sera ratifiée, acceptée ou approuvée et les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du Ministère des Affaires Etrangères du
@@ -440,6 +424,16 @@ Royaume des Pays-Bas.
 La Convention entrera en vigueur, pour l’Etat adhérant, le premier jour du troisième
 mois du calendrier après le dépôt de son instrument d’adhésion.
 L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats contractants qui auront déclaré accepter cette adhésion. Une telle déclaration devra
+2
+
+RS 0.211.231.01
+
+9
+
+0.211.230.02
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 également être faite par tout Etat membre ratifiant, acceptant ou approuvant la Convention ultérieurement à l’adhésion. Cette déclaration sera déposée auprès du Ministère des Affaires Etrangères du Royaume des Pays-Bas; celui-ci en enverra, par la
 voie diplomatique, une copie certifiée conforme, à chacun des Etats contractants.
 La Convention entrera en vigueur entre l’Etat adhérant et l’Etat ayant déclaré accepter cette adhésion le premier jour du troisième mois du calendrier après le dépôt de
@@ -456,13 +450,6 @@ Convention pourra, au moment de la signature, de la ratification, de l’accepta
 l’approbation ou de l’adhésion, déclarer que la présente Convention s’appliquera à
 toutes ses unités territoriales ou seulement à l’une ou à plusieurs d’entre elles, et
 pourra à tout moment modifier cette déclaration en faisant une nouvelle déclaration.
-
-10
-
-Aspects civils de l’enlèvement international d’enfants. Conv.
-
-0.211.230.02
-
 Ces déclarations seront notifiées au Ministère des Affaires Etrangères du Royaume
 des Pays-Bas et indiqueront expressément les unités territoriales auxquelles la Convention s’applique.
 Art. 41
@@ -476,6 +463,13 @@ vertu des art. 39 ou 40, faire soit l’une, soit les deux réserves prévues au
 26, al. 3. Aucune autre réserve ne sera admise.
 Tout Etat pourra, à tout moment, retirer une réserve qu’il aura faite. Ce retrait sera
 notifié au Ministère des Affaires Etrangères du Royaume des Pays-Bas.
+
+10
+
+Aspects civils de l’enlèvement international d’enfants. Conv.
+
+0.211.230.02
+
 L’effet de la réserve cessera le premier jour du troisième mois du calendrier après la
 notification mentionnée à l’alinéa précédent.
 Art. 43
@@ -497,13 +491,6 @@ du calendrier après la notification visée dans ces articles.
 Art. 44
 La Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’art. 43, al. 1, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
 La Convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation.
-
-11
-
-0.211.230.02
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 La dénonciation sera notifiée, au moins six mois avant l’expiration du délai de cinq
 ans, au Ministère des Affaires Etrangères du Royaume des Pays-Bas. Elle pourra se
 limiter à certains territoires ou unités territoriales auxquels s’applique la Convention.
@@ -540,6 +527,11 @@ l’art. 42;
 7.
 
 les dénonciations visées à l’art. 44.
+11
+
+0.211.230.02
+
+Droit des personnes, de la famille et des successions. Droits réels
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention.
 Fait à La Haye, le 25 octobre 1980, en français et en anglais, les deux textes faisant
@@ -657,20 +649,19 @@ VI.
 
 Procédures civiles en cours
 
-VII.
-a.
-
-L’enfant doit être remis à:
-nom et prénoms
-
 14
 
 Aspects civils de l’enlèvement international d’enfants. Conv.
+
+VII.
+a.
 
 b.
 
 0.211.230.02
 
+L’enfant doit être remis à:
+nom et prénoms
 date et lieu de naissance
 adresse
 téléphone
@@ -699,8 +690,8 @@ information sur la situation sociale de l’enfant; procuration conférée à l�
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Liste des autorités centrales chargées de satisfaire aux
-obligations de la convention selon l’art. 64
+Liste des autorités centrales chargées de satisfaire aux obligations
+de la Convention selon l’art. 64
 Suisse
 Office fédéral de la Justice
 Unité Droit international privé
@@ -726,7 +717,9 @@ Aspects civils de l’enlèvement international d’enfants. Conv.
 
 0.211.230.02
 
-Champ d’application le 30 mars 20155
+Champ d’application le 9 mars 20185
+Entrée en vigueur6
+
 Etats parties
 
 Ratification
@@ -757,10 +750,11 @@ Hong Kong*
 Macao*
 Chypre a
 Colombie a
-Corée (Sud)a
+Corée (Sud) a
 Costa Rica a
 Croatie
 Danemark*
+Groenland
 El Salvador* a
 Equateur a
 Espagne
@@ -769,7 +763,6 @@ Etats-Unis*
 Fidji a
 Finlande*
 France*
-Géorgie a
 
 8 juillet
 4 mai
@@ -855,6 +848,7 @@ Géorgie a
 9 novembre
 23 avril
 17 avril
+22 avril
 5 février
 22 janvier
 16 juin
@@ -863,7 +857,6 @@ Géorgie a
 16 mars
 25 mai
 16 septembre
-24 juillet
 
 1997
 1999
@@ -873,6 +866,7 @@ Géorgie a
 1998 A
 1993 S
 1991
+2016
 2001 A
 1992 A
 1987
@@ -881,7 +875,6 @@ Géorgie a
 1999 A
 1994
 1982
-1997 A
 
 1er septembre
 20 décembre
@@ -891,6 +884,7 @@ Géorgie a
 1er février
 1er décembre
 1er juillet
+1er juillet
 1er novembre
 1er septembre
 1er septembre
@@ -899,7 +893,6 @@ Géorgie a
 1er novembre
 1er août
 1er décembre
-1er novembre
 
 1997
 1999
@@ -909,6 +902,7 @@ Géorgie a
 2001
 1991
 1991
+2016
 2009
 1992
 1987
@@ -917,15 +911,13 @@ Géorgie a
 2003
 1994
 1983
-2003
 
 5
 
 6
 
-Entrée en vigueur6
-
-RO 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073.
+RO 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073,
+2018 1189.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 Date d’entrée en vigueur entre la Suisse et ce pays.
@@ -936,6 +928,8 @@ Date d’entrée en vigueur entre la Suisse et ce pays.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
+Entrée en vigueur6
+
 Etats parties
 
 Ratification
@@ -943,6 +937,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Géorgie a
 Grèce*
 Guatemala* a
 Guinéea
@@ -953,6 +948,7 @@ Islande* a
 Israël*
 Italie
 Japon*
+Kazakhstan* a
 Lettonie* a
 Lituanie* a
 Luxembourg*
@@ -960,19 +956,19 @@ Macédoine
 Malte a
 Maroc a
 Maurice* a
-Mexiquea
+Mexique a
 Moldova* a
 Monaco* a
 Monténégro
 Nicaragua a
 Norvège*
-Nouvelle-Zélande*a
+Nouvelle-Zélande* a
 Ouzbékistan* a
 Panama* a
 Paraguay a
 Pays-Bas*
 Partie caraïbe (Bonaire,
-Sint Eustatius et Saba) *
+Sint Eustatius et Saba)*
 Pérou a
 Pologne* a
 Portugal
@@ -984,9 +980,8 @@ Anguilla
 Bermudes
 Ile de Man
 Iles Cayman
-Iles Falkland*
-Jersey
 
+24 juillet
 19 mars
 6 février
 7 novembre
@@ -997,6 +992,7 @@ Jersey
 4 septembre
 22 février
 24 janvier
+3 juin
 15 novembre
 5 juin
 8 octobre
@@ -1016,6 +1012,7 @@ Jersey
 13 mai
 12 juin
 
+1997 A
 1993
 2002 A
 2011 A
@@ -1026,6 +1023,7 @@ Jersey
 1991
 1995
 2014
+2013 A
 2001 A
 2002 A
 1986
@@ -1045,6 +1043,7 @@ Jersey
 1998 A
 1990
 
+1er novembre
 1er juin
 1er novembre
 1er juin
@@ -1055,6 +1054,7 @@ Jersey
 1er décembre
 1er mai
 1er avril
+1er juin
 1er novembre
 1er mars
 1er janvier
@@ -1074,6 +1074,7 @@ Jersey
 1er novembre
 1er septembre
 
+2003
 1993
 2003
 2015
@@ -1084,6 +1085,7 @@ Jersey
 1991
 1995
 2014
+2016
 2003
 2005
 1987
@@ -1115,8 +1117,6 @@ Jersey
 21 décembre
 28 juin
 8 mai
-26 mars
-19 décembre
 
 2010
 2001 A
@@ -1130,8 +1130,6 @@ Jersey
 1998
 1991
 1998
-1998
-2005
 
 1er janvier
 1er août
@@ -1145,8 +1143,6 @@ Jersey
 1er mars
 1er septembre
 1er août
-1er juin
-1er mars
 
 2011
 2001
@@ -1160,12 +1156,8 @@ Jersey
 1999
 1991
 1998
-1998
-2006
 
 18
-
-Entrée en vigueur
 
 Aspects civils de l’enlèvement international d’enfants. Conv.
 
@@ -1178,8 +1170,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
+Entrée en vigueur6
 
+Iles Falkland*
+Jersey
 Montserrat
 Russie* a
 Saint-Kitts-et-Nevis* a
@@ -1196,11 +1190,14 @@ Thaïlande* a
 Trinité-et-Tobago a
 Turkménistan a
 Turquie*
-Ukraine a
+Ukraine* a
 Uruguay a
 Venezuela*
 Zimbabwe* a
 
+26 mars
+1998
+19 décembre 2005
 10 décembre 1998
 28 juillet
 2011 A
@@ -1235,6 +1232,8 @@ Zimbabwe* a
 4 avril
 1995 A
 
+1er juin
+1er mars
 1er mars
 1er juin
 1er mai
@@ -1256,6 +1255,8 @@ Zimbabwe* a
 1er janvier
 1er mai
 
+1998
+2006
 1999
 2015
 1997
@@ -1278,15 +1279,12 @@ Zimbabwe* a
 1997
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye:
-http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
-a En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
-les Etats contractants qui auront déclaré accepter cette adhésion. Un tableau concernant
-les rapports individuels d’entrée en vigueur entre les Etats parties à la convention est
-disponible à l’adresse du site Internet de la Conférence de La Haye
-http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la
+Conférence de La Haye: www.hcch.net/fr/instruments/conventions ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’État adhérant et les
+États contractants qui auront déclaré accepter cette adhésion. Un tableau concernant les
+rapports individuels d’entrée en vigueur entre les États parties à la convention est disponible à l’adresse du site Internet de la Conférence de La Haye www.hcch.net/
 
 19
 
