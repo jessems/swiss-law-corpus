@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/92066/de"
+version: "2018-03-10"
+source: "https://www.lexfind.ch/tolv/184382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ format: "pdf"
 Verordnung des Regierungsrates zum Planungs- und
 Baugesetz und zur Interkantonalen Vereinbarung über die
 Harmonisierung der Baubegriffe
-vom 18. September 2012 (Stand 1. Januar 2018)
+vom 18. September 2012 (Stand 10. März 2018)
 
 1. Allgemeine Bestimmungen
 § 1
 Zuständiges Departement, Fachstelle
 1 Das Departement für Bau- und Umwelt ist zuständiges Departement im Sinne des
 Gesetzes.
-2 Das Amt für Raumentwicklung ist Fachstelle im Sinne von Artikel 31 des Bundesgesetzes über die Raumplanung 1) sowie kantonale Aufsichtsbehörde gemäss Artikel 15 des Bundesgesetzes über Zweitwohnungen 2). *
+2 Das Amt für Raumentwicklung ist Fachstelle im Sinne von Artikel 31 des Bundesgesetzes über die Raumplanung 1) sowie kantonale Aufsichtsbehörde gemäss Artikel 15 des Bundesgesetzes über Zweitwohnungen2). *
 § 2
 Mitwirkung
 1 Schriftliche Anträge im Rahmen der Mitwirkung sind schriftlich zu beantworten.
@@ -55,7 +55,7 @@ RRV Planungs- und Baugesetz und IVHB (PBV)
 
 3.
 
-den Hinweis auf das Recht für jedermann, sich innert der Bekanntmachungs frist schriftlich zu den Entwürfen äussern zu können.
+den Hinweis auf das Recht für jedermann, sich innert der Bekanntmachungsfrist schriftlich zu den Entwürfen äussern zu können.
 3 Schriftliche Eingaben im Rahmen der Bekanntmachung sind schriftlich zu beantworten.
 § 4
 Verhältnis Richt- zu Nutzungsplänen
@@ -134,21 +134,21 @@ Landwirtschaftszonen für besondere Nutzungen
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
-Bauten und Anlagen sind zulässig, wenn sie Artikel 16a Absatz 3 des Bundesgeset zes über die Raumplanung1) entsprechen.
+Bauten und Anlagen sind zulässig, wenn sie Artikel 16a Absatz 3 des Bundesgesetzes über die Raumplanung1) entsprechen.
 2
 
 2.2.3. Schutzzonen
 § 13
 Landschaftsschutzzonen
 1 Landschaftsschutzzonen umfassen Gebiete, die der dauernden Erhaltung der wertvollen Landschaftsräume in ihrer natürlichen Schönheit, Vielfalt und Eigenart dienen.
-2 Landwirtschaftliche Bauten und Anlagen sind erlaubt, sofern der Zonenzweck nicht
-beeinträchtigt wird.
+2 Landwirtschaftliche Bauten und Anlagen sind erlaubt, sofern der Zonenzweck
+nicht beeinträchtigt wird.
 3 Die landwirtschaftliche Bewirtschaftung ist nicht eingeschränkt
 § 14
 Naturschutzzonen
 1 Naturschutzzonen umfassen Gebiete, die dem integralen Schutz, der Pflege und
 dem Unterhalt seltener und gefährdeter Pflanzenarten und Tieren dienen.
-2 Bauten und Anlagen sind nur zulässig, wenn sie für Unterhalt und Pflege der Naturschutzzone nötig sind.
+2 Bauten und Anlagen sind nur zulässig, wenn sie für Unterhalt und Pflege der Na turschutzzone nötig sind.
 3 Eingriffe wie Düngungen, Ablagerungen sowie Deponierungen oder Entwässerungen mit dem Zweck der Trockenlegung eines Gebietes sind nicht gestattet.
 
 2.2.4. Weitere Zonen
@@ -187,7 +187,7 @@ Zone zuzuweisen.
 § 17
 Deponiezonen
 1 Deponiezonen umfassen Gebiete, die für die Ablagerung von Abfällen gemäss
-Technischer Verordnung über Abfälle1) bestimmt sind.
+Technischer Verordnung über Abfälle2) bestimmt sind.
 2 Bauten und Anlagen sind zulässig, wenn sie für den Deponiebetrieb notwendig
 sind. Sie werden nur befristet bewilligt und sind nach beendeter Ablagerung durch
 den Gesuchsteller oder den Eigentümer zu entfernen.
@@ -199,41 +199,44 @@ zuzuweisen.
 § 18
 Zonen für archäologische Funde
 1 Die Zonen für archäologische Funde bezwecken, bekannte sowie vermutete Fundstellen vor ihrer Zerstörung oder Veränderung zu bewahren und der wissenschaftlichen Untersuchung zugänglich zu machen. Den Interessen der betroffenen Grundeigentümer ist dabei Rechnung zu tragen.
-2 Aushubarbeiten für Neu-, An- und Umbauten sowie Terrainveränderungen aller Art
-sind dem Amt für Archäologie frühzeitig anzuzeigen.
+2 Aushubarbeiten für Neu-, An- und Umbauten sowie Terrainveränderungen aller
+Art sind dem Amt für Archäologie frühzeitig anzuzeigen.
 § 19
 Ortsbild- und Umgebungsschutzzonen
 1 Ortsbild- und Umgebungsschutzzonen bezwecken den Schutz und die Erhaltung
 der schutzwürdigen Ortsbilder sowie deren charakteristische Umgebung.
 
-1)
+2)
 
 SR 814.600
 
 5
 
 700.1
+§ 20
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
-§ 20
 Zonen mit Gestaltungsplanpflicht
-1 Zonen mit Gestaltungsplanpflicht erfassen Gebiete, die insbesondere der Einpassung von Bauten und Anlagen ins Orts- und Landschaftsbild sowie der differenzierten baulichen Verdichtung oder der Regelung von Schutzmassnahmen für Gebiete in
+
+Zonen mit Gestaltungsplanpflicht erfassen Gebiete, die insbesondere der Einpassung von Bauten und Anlagen ins Orts- und Landschaftsbild sowie der differenzierten baulichen Verdichtung oder der Regelung von Schutzmassnahmen für Gebiete in
 den Gefahrenzonen dienen.
 2 Bauten und Anlagen dürfen unter Vorbehalt von Absatz 3 nur erstellt, umgebaut
 oder erneuert werden, wenn ein Gestaltungsplan vorliegt.
 3 Einzelne Baubewilligungen für Umbauten oder Erneuerungen dürfen erteilt werden, wenn sie den Gestaltungsplan nicht präjudizieren.
+1
+
 § 21
 Gefahrenzonen
-1 In der Gefahrenzone dürfen Baubewilligungen nur erteilt werden, wenn mit Massnahmen zum Objektschutz gemäss dem Leitfaden des Kantons Thurgau „Objekt schutznachweis gravitative Naturgefahren Kanton Thurgau“ sichergestellt ist, dass
+1 In der Gefahrenzone dürfen Baubewilligungen nur erteilt werden, wenn mit Massnahmen zum Objektschutz gemäss dem Leitfaden des Kantons Thurgau „Objektschutznachweis gravitative Naturgefahren Kanton Thurgau“ sichergestellt ist, dass
 Menschen, Tiere und erhebliche Sachwerte nicht gefährdet sind. Die Massnahmen
 richten sich nach der Gefahrenart und deren Intensität.
 2 Die Baubewilligungsbehörde stellt eine Ausfertigung der Baubewilligung der Gebäudeversicherung Thurgau zu und teilt dieser die Fertigstellung des Bauvorhabens
 mit.
 
 3. Begriffe und Messweisen
-3.1. Ergänzende Vorschriften zur Interkantonalen Vereinbarung über
-die Harmonisierung der Baubegriffe (IVHB)
+3.1. Ergänzende Vorschriften zur Interkantonalen Vereinbarung
+über die Harmonisierung der Baubegriffe (IVHB)
 § 22
 Kleinbauten, Anbauten
 1 Klein- und Anbauten dürfen das Mass von 40 m² Gebäudefläche und die traufseitige Fassadenhöhe von 3.50 m nicht überschreiten.
@@ -247,15 +250,19 @@ zwischen massgebendem Terrain und der darüber hinausragenden Decke der Unterniv
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
+§ 24
+
 700.1
 
-§ 24
 Vorspringende und unbedeutend rückspringende Gebäudeteile
-1 Vorspringende Gebäudeteile dürfen wie folgt über den dazugehörigen Fassadenabschnitt hinausragen: *
+
+Vorspringende Gebäudeteile dürfen wie folgt über den dazugehörigen Fassadenabschnitt hinausragen: *
 1. * ausserhalb des Grenzabstandes auf der ganzen Länge um maximal 3.00 m;
 2. * innerhalb des Grenzabstandes auf 1/3 der Länge um maximal 1.50 m.
 2 Unbedeutend rückspringende Gebäudeteile dürfen höchstens eine Tiefe von 1.00 m
 und eine maximale Breite von 1.00 m aufweisen.
+1
+
 § 25
 Gebäudelänge, Gebäudebreite
 1 Bei der Ermittlung der Gebäudelänge und der Gebäudebreite sind Anbauten nicht
@@ -284,14 +291,17 @@ von 1.00 m und die grosse Kniestockhöhe von 4.00 m nicht überschreiten.
 7
 
 700.1
+§ 29
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
-§ 29
 Attikageschosse
-1 Attikageschosse müssen bei einer der Längsfassaden um mindestens das Mass ihrer
+
+Attikageschosse müssen bei einer der Längsfassaden um mindestens das Mass ihrer
 Höhe oder auf einer der Stirnseiten um mindestens 1/3 der Längsfassade von
 der Fassadenflucht zurückversetzt sein. *
+1
+
 § 30
 Gebäudeabstand
 1 Die Gemeinden legen im Baureglement das Mass des Gebäudeabstandes fest.
@@ -413,12 +423,16 @@ als 50 Arbeitsplätzen verbindlich.
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
+§ 42
+
 700.1
 
-§ 42
 Gesundheit
-1 Wohnbauten sind mit den erforderlichen Nebenräumen, sanitären Einrichtungen
+
+Wohnbauten sind mit den erforderlichen Nebenräumen, sanitären Einrichtungen
 und der notwendigen natürlichen Belichtung zu versehen.
+1
+
 § 43
 Waldabstand1)
 1 Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab der nach § 2
@@ -432,7 +446,7 @@ Gewässerabstand
 der Böschung gemessen beziehungsweise ab Hochwasserlinie, wenn diese über der
 Oberkante der Böschung liegt. Bei Flüssen mit Hinterdämmen wird ab wasserseitiger Oberkante des Hochwasserdammes gemessen.
 3 Als Flüsse im Sinne des Planungs- und Baugesetzes gelten diejenigen gemäss § 4
-des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren 3). *
+des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren3). *
 4 Bäche im Sinne des Planungs- und Baugesetzes sind ober- oder unterirdische
 Fliessgewässer, die eine mittlere Sohlenbreite oder einen Durchmesser von mindestens 0.50 m aufweisen. Das Departement bezeichnet diese.
 5 Der Abstand gegenüber nicht unter Absatz 4 fallenden ober- oder unterirdischen
@@ -445,7 +459,6 @@ Fliessgewässern beträgt mindestens 5 m ab Oberkante der Böschung oder Eindolu
 den Betrag, der innert zwei Jahren seit der rechtskräftigen Zuweisung zu Bauzonen
 gemäss § 63 des Gesetzes zur Beschaffung einer landwirtschaftlichen Ersatzbaute
 zur Selbstbewirtschaftung verwendet wird.
-
 1)
 2)
 3)
@@ -463,6 +476,10 @@ RRV Planungs- und Baugesetz und IVHB (PBV)
 Eine rechtskräftig festgesetzte Mehrwertabgabe wird bei der Beschaffung einer
 landwirtschaftlichen Ersatzbaute nach Absatz 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
 oder der Grundbucheintrag für deren Erwerb.
+3 Für die Bemessung des Bodenmehrwerts nach § 64 Absatz 2 des Planungs- und
+Baugesetzes2) wird der Verkehrswert nach der Zuweisung zur Bauzone auch für
+Grundstücke, die dem Bundesgesetz über das bäuerliche Bodenrecht 3) unterliegen, nach den Bestimmungen für nichtlandwirtschaftliche Grundstücke gemäss den
+§§ 12 – 19 der Schätzungsverordnung4) bestimmt. *
 2
 
 § 45
@@ -497,18 +514,29 @@ Rahmen der verfügbaren Mittel:
 das Departement bis zu einem Betrag von Fr. 100 000.–;
 2.
 der Regierungsrat über höhere Entnahmen.
-§ 47
-Mitteilung
-1 Die Gemeindebehörde teilt der Steuerverwaltung den Zeitpunkt der Rechtskraft der
-Zuweisung gemäss § 63 des Gesetzes und den Zeitpunkt der Fälligkeit nach § 65
-Absatz 2 des Gesetzes möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis
-schriftlich mit.
+2)
+3)
+4)
 
 12
 
+700
+SR 211.412.11
+640.12
+
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
+§ 47
+
 700.1
+
+Mitteilung
+
+Die Gemeindebehörde teilt der Steuerverwaltung den Zeitpunkt der Rechtskraft der
+Zuweisung gemäss § 63 des Gesetzes und den Zeitpunkt der Fälligkeit nach § 65
+Absatz 2 des Gesetzes möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis
+schriftlich mit.
+1
 
 § 48
 Stundung
@@ -520,7 +548,7 @@ Verzug
 Mahnung Verzugszinsen geschuldet.
 2 Die Frist gemäss Absatz 1 wird durch die Einreichung von Rechtsmitteln oder
 Stundung nicht unterbrochen.
-3 Der Zinsfuss und das Bezugsminimum richten sich sinngemäss nach § 191 des Gesetzes über die Staats- und Gemeindesteuern 1).
+3 Der Zinsfuss und das Bezugsminimum richten sich sinngemäss nach § 191 des Gesetzes über die Staats- und Gemeindesteuern1).
 § 50
 Kosten, Zuweisung
 1 Zur Deckung der Kosten für die Veranlagung steht der Steuerverwaltung eine
@@ -531,9 +559,7 @@ die Spezialfinanzierungskonten von Gemeinde und Kanton.
 § 50a * Baubewilligungspflicht Solaranlagen
 1 Die Baubewilligungspflicht für Solaranlagen mit einer Fläche von mehr als 35 m²
 richtet sich zusätzlich nach Artikel 18a Absatz 1 des Bundesgesetzes über die Raumplanung2) in Verbindung mit Artikel 32a und Artikel 32b der Raumplanungsverordnung3).
-§ 50b * Meldepflicht bewilligungsfreier Solaranlagen
-1 Baubewilligungsfreie Solaranlagen gemäss Artikel 18a Absatz 1 des Bundesgesetzes über die Raumplanung in Verbindung mit Artikel 32a Absatz 3 der Raumplanungsverordnung mit einer Fläche von mehr als 35 m² sind unter Beilage eines Beschriebs von Art und Einpassung der Anlage 20 Tage vor Baubeginn der Baubewilligungsbehörde zu melden.
-2 In Arbeitszonen genügt eine Mitteilung über Fläche und Leistung der zur Installation vorgesehenen Anlage.
+
 1)
 2)
 3)
@@ -545,8 +571,15 @@ SR 700.1
 13
 
 700.1
+§ 50b *
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
+
+Meldepflicht bewilligungsfreier Solaranlagen
+
+Baubewilligungsfreie Solaranlagen gemäss Artikel 18a Absatz 1 des Bundesgesetzes über die Raumplanung in Verbindung mit Artikel 32a Absatz 3 der Raumplanungsverordnung mit einer Fläche von mehr als 35 m² sind unter Beilage eines Beschriebs von Art und Einpassung der Anlage 20 Tage vor Baubeginn der Baubewilligungsbehörde zu melden.
+2 In Arbeitszonen genügt eine Mitteilung über Fläche und Leistung der zur Installation vorgesehenen Anlage.
+1
 
 5. Baubewilligungs- und Kontrollverfahren
 § 51
@@ -568,7 +601,8 @@ tiefer gelegten Terrains bis über die Grundstücksgrenzen, mit vollständigen
 Angaben zur Gesamt-, Fassaden- oder Geschosshöhe, zur Kniestockhöhe und
 lichten Höhe sowie mit der Höhe der öffentlichen Strassen und des Längenprofils von Garagenzufahrten;
 4.
-Projektplan der Umgebungsgestaltung einschliesslich Parkfelder, Wege, Spielplätze und Freizeitflächen sowie Stützmauern usw. mit Höhenkoten des
+Projektplan der Umgebungsgestaltung einschliesslich Parkfelder, Wege,
+Spielplätze und Freizeitflächen sowie Stützmauern usw. mit Höhenkoten des
 massgebenden Terrains sowie Bepflanzung;
 5.
 Baubeschrieb mit Angaben über die Zweckbestimmung, Materialisierung und
@@ -581,34 +615,31 @@ Formular „Deklaration für Erdarbeiten“;
 Kanalisationseingabe;
 9.
 Schutzraumeingabe;
-10. Emissionserklärung nach Artikel 12 der Luftreinhalteverordnung 1);
-11. die Angaben nach Artikel 34 der Lärmschutzverordnung 2);
-12. energietechnischer Nachweis gemäss der Verordnung des Regierungsrates
-zum Gesetz über die Energienutzung 3);
-13. provisorisches Minergiezertifikat oder U-Wert-Nachweis, sofern ein Zuschlag
-für energieeffizientes Bauen beantragt wird;
-14. Objektschutznachweis nach § 21.
-3 Bei einfachen Bauvorhaben kann die Gemeindebehörde die Anforderungen an die
-Unterlagen reduzieren.
+10. Emissionserklärung nach Artikel 12 der Luftreinhalteverordnung1);
 1)
-2)
-3)
 
 14
 
 SR 814.318.142.1
-SR 814.41
-731.11
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
 700.1
 
-In besonderen Fällen können zusätzliche Unterlagen verlangt werden, insbesondere
+die Angaben nach Artikel 34 der Lärmschutzverordnung1);
+energietechnischer Nachweis gemäss der Verordnung des Regierungsrates
+zum Gesetz über die Energienutzung2);
+13. provisorisches Minergiezertifikat oder U-Wert-Nachweis, sofern ein Zuschlag
+für energieeffizientes Bauen beantragt wird;
+14. Objektschutznachweis nach § 21.
+3 Bei einfachen Bauvorhaben kann die Gemeindebehörde die Anforderungen an die
+Unterlagen reduzieren.
+4 In besonderen Fällen können zusätzliche Unterlagen verlangt werden, insbesondere
 ein Modell oder zu gegebener Zeit Farb- und Materialmuster.
 5 Bei Umbauten und bei Änderung bereits genehmigter Pläne sind die Änderungen
 farbig darzustellen (rot = neu, gelb = Abbruch, blau = zu ersetzende Bauteile).
-4
+11.
+12.
 
 § 52
 Koordination
@@ -625,10 +656,29 @@ Bauvorhaben ausserhalb der Bauzone
 die Nutzungsordnung, ist rechtzeitig im kantonalen Amtsblatt zu publizieren.
 2 Allfällige Einsprachen gegen solche Vorhaben sind dem Amt für Raumplanung sowie den weiteren betroffenen kantonalen Stellen zur Kenntnis zu bringen.
 3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Artikel 24
-ff. des Bundesgesetzes über die Raumplanung1) erteilt werden kann.
-§ 53a * Zustimmung
-1 Das Amt für Raumentwicklung entscheidet über Zustimmungen zu Bewilligungen
+ff. des Bundesgesetzes über die Raumplanung3) erteilt werden kann.
+
+1)
+2)
+3)
+
+SR 814.41
+731.11
+SR 700
+
+15
+
+700.1
+§ 53a *
+
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+Zustimmung
+
+Das Amt für Raumentwicklung entscheidet über Zustimmungen zu Bewilligungen
 gemäss § 21 Absatz 3 des Gesetzes.
+1
+
 § 54
 Baukontrolle
 1 Der Gemeindebehörde sind folgende Vorgänge rechtzeitig zur Baukontrolle zu
@@ -637,22 +687,11 @@ melden, sofern in der Baubewilligung nicht weniger Kontrollen verlangt werden:
 der Baubeginn;
 2.
 die Erstellung des Schnurgerüstes;
-1)
-
-SR 700
-
-15
-
-700.1
-
-RRV Planungs- und Baugesetz und IVHB (PBV)
-
 3.
-4.
-5.
-
 die Fertigstellung der Fundamente;
+4.
 die Vollendung des Rohbaues;
+5.
 die Fertigstellung der Anschlüsse an Werkleitungen und Kanalisationen vor
 dem Eindecken;
 6.
@@ -674,12 +713,6 @@ Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehö
 Anwendung bisherigen Rechtes
 1 Die Begriffe und Messweisen gemäss den §§ 4 – 12a der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 bleiben bis zur Anpassung des kommunalen Rechts, längstens aber bis zum Ablauf der Frist gemäss § 122
 des Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar. *
-§ 57
-Umrechnungswerte
-1 Die Umrechnungswerte gemäss § 122 Absatz 4 des Gesetzes sind für die Nutzungsziffern im Anhang festgelegt.
-2 Als Umrechnungswert gemäss § 122 Absatz 4 des Gesetzes gilt für das Höhenmass
-der Gebäudehöhe die auf der Talseite gemessene traufseitige Fassadenhöhe.
-3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Absatz 3 des Gesetzes gelten als Basis die Umrechnungswerte gemäss § 122 Absatz 4 des Gesetzes.
 
 1)
 
@@ -691,14 +724,26 @@ RRV Planungs- und Baugesetz und IVHB (PBV)
 
 700.1
 
+Die Gemeinden bestimmen im Baureglement das anwendbare Recht für Baugesuche, die im Zeitpunkt des Inkrafttretens des revidierten kommunalen Rechts hängig
+sind. Die Hängigkeit bestimmt sich nach dem Zeitpunkt der Einreichung des Baugesuchs. *
+2
+
+§ 57
+Umrechnungswerte
+1 Die Umrechnungswerte gemäss § 122 Absatz 4 des Gesetzes sind für die Nutzungsziffern im Anhang festgelegt.
+2 Als Umrechnungswert gemäss § 122 Absatz 4 des Gesetzes gilt für das Höhenmass
+der Gebäudehöhe die auf der Talseite gemessene traufseitige Fassadenhöhe.
+3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Absatz 3 des Gesetzes
+gelten als Basis die Umrechnungswerte gemäss § 122 Absatz 4 des Gesetzes.
 § 58
 Aufhebung bisherigen Rechtes
 1 Die Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März
 1996 wird aufgehoben.
 § 59
 Inkrafttreten
-1 Die Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe vom 21.
-April 2010, das Planungs- und Baugesetz vom 21. Dezember 2011 sowie diese Verordnung treten am 1. Januar 2013 in Kraft.
+1 Die Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe vom
+21. April 2010, das Planungs- und Baugesetz vom 21. Dezember 2011 sowie diese
+Verordnung treten am 1. Januar 2013 in Kraft.
 
 17
 
@@ -726,11 +771,13 @@ Erlass
 § 38 Abs. 3
 § 44 Abs. 3
 § 44a
+§ 44a Abs. 3
 § 45a
 § 50a
 § 50b
 § 53a
 § 56 Abs. 1
+§ 56 Abs. 2
 Anhang 1
 
 18
@@ -754,11 +801,13 @@ Beschluss
 01.11.2016
 12.12.2017
 22.04.2014
+06.03.2018
 22.04.2014
 22.04.2014
 22.04.2014
 22.04.2014
 22.04.2014
+06.03.2018
 22.04.2014
 
 Inkrafttreten
@@ -780,11 +829,13 @@ Inkrafttreten
 05.11.2016
 01.01.2018
 01.05.2014
+10.03.2018
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
+10.03.2018
 01.05.2014
 
 Änderung
@@ -810,7 +861,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
+eingefügt
 Inhalt geändert
 
 Amtsblatt
@@ -832,11 +885,13 @@ Amtsblatt
 44/2016
 50/2017
 17/2014
+10/2018
 17/2014
 17/2014
 17/2014
 17/2014
 17/2014
+10/2018
 17/2014
 
 700.1
