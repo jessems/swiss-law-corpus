@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 750.110"
 title: "Reglement betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser"
 lang: "de"
-version: "2016-03-10"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20750.110/versions/3737/show_as_json"
+version: "2018-03-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20750.110/versions/4369/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für d
 
 (Strassen- und Kanalisationsreglement)
 
-Vom 17. Februar 2009 (Stand 10. März 2016)
+Vom 17. Februar 2009 (Stand 12. März 2018)
 
 Der Gemeinderat Riehen
 
@@ -92,6 +92,10 @@ erlässt, gestützt auf die Ordnung betreffend Strassen- und Kanalisationsbeitr�
 <sup>2</sup> Gegen die definitive Beitragsrechnung kann innert einer Frist von 30 Tagen bei der Gemeindeverwaltung Einsprache erhoben werden. Durch Einsprache kann nur die Höhe des Strassenbeitrags bestritten werden.
 
 <sup>3</sup> Gegen den Entscheid der Gemeindeverwaltung kann nach den Bestimmungen der Gemeindeordnung Rekurs beim Gemeinderat erhoben werden.
+
+###### § 10<sup>bis</sup> \* e. Landpreis der Allmend
+
+<sup>1</sup> In den Fällen von § 6 Abs. 4 Strassen- und Kanalisationsordnung wird die Allmend mit einem Landpreis von CHF 100 pro Quadratmeter in die Berechnung der Strassenbeiträge miteinbezogen.
 
 # III. Kanalisationsbeiträge
 
@@ -235,12 +239,14 @@ KB 25. 02. 2009
 | 16.03.2010 | 25.03.2010 | § 22a | eingefügt | - |
 | 16.03.2010 | 25.03.2010 | § 23 | Titel geändert | - |
 | 29.02.2016 | 10.03.2016 | § 11 Abs. 2 | geändert | KB 09.03.2016 |
+| 27.02.2018 | 12.03.2018 | § 10<sup>bis</sup> | eingefügt | KB 07.03.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.02.2009 | 01.01.2009 | Erstfassung | KB 25. 02. 2009 |
+| § 10<sup>bis</sup> | 27.02.2018 | 12.03.2018 | eingefügt | KB 07.03.2018 |
 | § 11 Abs. 2 | 16.03.2010 | 25.03.2010 | eingefügt | - |
 | § 11 Abs. 2 | 29.02.2016 | 10.03.2016 | geändert | KB 09.03.2016 |
 | Titel VIII. | 16.03.2010 | 25.03.2010 | eingefügt | - |
