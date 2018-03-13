@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2018-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180308-de-pdf-a.pdf"
+version: "2018-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180314/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180314-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 8. März 2018)
+vom 21. November 2016 (Stand am 14. März 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -300,6 +300,8 @@ Betroffene Mitgliedstaaten und Gebiete
 
 Betroffene Mitgliedstaaten der EU
 
+Bulgarien
+Italien
 Niederlande
 
 2
@@ -307,7 +309,7 @@ Niederlande
 Schutzzonen, Überwachungszonen und weitere
 Restriktionsgebiete in den betroffenen Mitgliedstaaten der EU
 
-Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen,
+Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen
 Überwachungszonen und weiteren Restriktionsgebiete sind im folgenden Durchführungsbeschluss festgelegt:
 EU-Grunderlass
 
@@ -318,8 +320,8 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
 9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
 Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2018/314, ABl. L 60 vom
-2.3.2018, S. 44.
+durch Durchführungsbeschluss (EU) 2018/342, ABl. L 65 vom
+8.3.2018, S. 43.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
@@ -329,12 +331,18 @@ Schutzzonen
 
 Teil B
 
-Überwachungszonen.
+Überwachungszonen
+
+Teil C
+
+Weitere Restriktionsgebiete
+
+Zurzeit gibt es keine Mitgliedstaaten mit weiteren Restriktionsgebieten.
 
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 6. März 2018, in Kraft seit 8. März 2018
-(AS 2018 993).
+Fassung gemäss Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 14. März 2018
+(AS 2018 1031).
 
 5
 
