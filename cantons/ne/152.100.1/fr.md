@@ -3,215 +3,146 @@ jurisdiction: "NE"
 number: "152.100.1"
 title: "Arrêté concernant la réorganisation et la gestion des achats effectués par les unités de l’administration cantonale et les entités autonomes"
 lang: "fr"
-version: "2014-11-19"
-source: "https://www.lexfind.ch/tolv/64041/fr"
+version: "2018-03-14"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12241"
-format: "pdf"
+format: "portal-html"
 ---
 
-152.100.1
-10
-mars
-2010
+10 mars 2010
 
-Arrêté
-concernant la réorganisation et la gestion des achats
-effectués par les unités de l’administration cantonale et
-les entités autonomes (arrêté sur les achats)
+Arrêté concernant la réorganisation et la gestion des achats effectués par les unités de l’administration cantonale et les entités autonomes (arrêté sur les achats)
 
-Etat au
-19 novembre 2014
+[^1]
+
+Etat au 14 mars 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
-(LCE), du 22 mars 19831);
+
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale (LCE), du 22 mars 1983[^2];
+
 sur la proposition de son président,
+
 arrête:
 
-CHAPITRE PREMIER
-But et champ d'application
-But
+# chapitre premier But et champ d'application
 
-Article premier Le présent arrêté a pour but d'assurer que la gestion des
-achats des produits et des prestations de services pratiquée par
-l'administration cantonale respecte la politique d'achat adoptée par le Conseil
-d'Etat, ainsi que les règles de gestion qui lui sont associées.
+###### Article premier But
 
-Champ
-d'application
+Le présent arrêté a pour but d'assurer que la gestion des achats des produits et des prestations de services pratiquée par l'administration cantonale respecte la politique d'achat adoptée par le Conseil d'Etat, ainsi que les règles de gestion qui lui sont associées.
 
-Art. 2 Le présent arrêté s'applique:
-a) aux unités administratives de l'Etat, y compris celles du pouvoir judiciaire;
-b) au secondaire 2 (écoles professionnelles et lycées);
-c) aux entités autonomes désignées par le Conseil d’Etat.
+###### Art. 2 Champ d'application
 
-CHAPITRE 2
-Organisation
-Commission
+Le présent arrêté s'applique:
 
-Art. 32) 1Il est créé une commission de la coordination des achats (ci-après: la
-commission).
-2
+- a) aux unités administratives de l'Etat, y compris celles du pouvoir judiciaire;
+- b) au secondaire 2 (écoles professionnelles et lycées);
+- c) aux entités autonomes désignées par le Conseil d’Etat.
 
-La commission est présidée par la cheffe ou le chef du Département des
-finances et de la santé (DFS).
-3
+# chapitre 2 Organisation
 
-Elle est composée:
+###### Art. 3[^3] Commission
 
-a) de la chancelière ou du chancelier d'Etat;
-b) de la cheffe ou du chef de l'office d'organisation;
-c) de la cheffe ou du chef du service d'achat, de logistique et des imprimés;
-d) de la cheffe ou du chef du service financier;
-e) de la coordinatrice ou du coordinateur des achats.
+<sup>1</sup> Il est créé une commission de la coordination des achats (ci-après: la commission).
 
-o
+<sup>2</sup> La commission est présidée par la chancelière ou le chancelier d’État.
 
-FO 2010 N 11
-1)
-RSN 152.100
-2)
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat et A du 19 novembre
-2014 (FO 2014 N° 47) avec effet immédiat
+<sup>3</sup> Elle est composée:
 
-1
+- a) de la cheffe ou du chef de l’office d’organisation;
+- b) de la cheffe ou du chef du service d’achat, de logistique et des imprimés;
+- c) de la cheffe ou du chef du service financier;
+- d) de la coordinatrice ou du coordinateur des achats.
 
-152.100.1
-4
+<sup>4</sup> A la demande de la présidente ou du président, d’autres personnes peuvent être conviées, en fonction des besoins, à participer à cette commission.
 
-A la demande de la présidente ou du président, d’autres personnes peuvent
-être conviées, en fonction des besoins, à participer à cette commission.
-5
+<sup>5</sup> Le service d'achat, de logistique et des imprimés assume le secrétariat de la commission ainsi que la préparation et le suivi des décisions prises par la commission.
 
-Le service d'achat, de logistique et des imprimés assume le secrétariat de la
-commission ainsi que la préparation et le suivi des décisions prises par la
-commission.
-Compétences:
-1. Commission
+###### Art. 4 Compétences: – 1. Commission
 
-Art. 4 1La commission examine et avalise les différentes options et
-procédures d’achat.
-2
+<sup>1</sup> La commission examine et avalise les différentes options et procédures d’achat.
 
-Elle communique son préavis ou ses décisions aux secrétariats généraux des
-départements.
-2. Service d'achat, Art. 53) 1Le service d'achat, de logistique et des imprimés
-de logistique et central acheteur pour les produits dont il a la responsabilité.
-des imprimés
+<sup>2</sup> Elle communique son préavis ou ses décisions aux secrétariats généraux des départements.
 
-est un service
+###### Art. 5[^4] 2. Service d'achat, de logistique et des imprimés
 
-2
+<sup>1</sup> Le service d'achat, de logistique et des imprimés est un service central acheteur pour les produits dont il a la responsabilité.
 
-Il est également responsable de la coordination, de l'appui et de la supervision
-des achats effectués par l’ensemble des unités et entités énumérées à
-l’article 2.
-3
+<sup>2</sup> Il est également responsable de la coordination, de l'appui et de la supervision des achats effectués par l’ensemble des unités et entités énumérées à l’article 2.
 
-Abrogé
+<sup>3</sup> *Abrogé.*
 
-4
+<sup>4</sup> Le service d'achat, de logistique et des imprimés établit des directives opérationnelles qui complètent les règles de gestion.
 
-Le service d'achat, de logistique et des imprimés établit des directives
-opérationnelles qui complètent les règles de gestion.
-3. La coordinatrice Art. 5a4) 1La coordinatrice ou le coordinateur des achats fait partie du service
-ou le
-d'achat, de logistique et des imprimés.
-coordinateur
-2
-des achats
-La coordinatrice ou le coordinateur des achats participe aux processus
+###### Art. 5a[^5] 3. La coordinatrice ou le coordinateur des achats
 
-d'acquisition de biens par les services centraux acheteurs, tels que désignés
-par la chancellerie d'Etat.
-3
+<sup>1</sup> La coordinatrice ou le coordinateur des achats fait partie du service d'achat, de logistique et des imprimés.
 
-La coordinatrice ou le coordinateur des achats est informé des achats
-d'investissement budgétisés et peut intervenir selon les règles de gestion
-définies dans les directives.
-4
+<sup>2</sup> La coordinatrice ou le coordinateur des achats participe aux processus d'acquisition de biens par les services centraux acheteurs, tels que désignés par la chancellerie d'Etat.
 
-La coordinatrice ou le coordinateur des achats appuie les services dans le
-domaine des achats et collabore de concert avec le service prescripteur et
-demandeur dans le cadre du processus achat.
-4. Services
-centraux
+<sup>3</sup> La coordinatrice ou le coordinateur des achats est informé des achats d'investissement budgétisés et peut intervenir selon les règles de gestion définies dans les directives.
 
-Art. 6 Les services centraux acheteurs sont responsables de certaines
-familles de produits et des prestations de services pour l'ensemble de l'Etat.
+<sup>4</sup> La coordinatrice ou le coordinateur des achats appuie les services dans le domaine des achats et collabore de concert avec le service prescripteur et demandeur dans le cadre du processus achat.
 
-5. Unités
-administratives
+###### Art. 6 4. Services centraux
 
-Art. 7 Les unités administratives peuvent acquérir des produits et des
-prestations de services, pour autant qu'ils ne soient pas gérés par les services
-centraux acheteurs.
+Les services centraux acheteurs sont responsables de certaines familles de produits et des prestations de services pour l'ensemble de l'Etat.
 
-CHAPITRE 3
-Politique d'achat et règles de gestion
-Objectifs
+###### Art. 7 5. Unités administratives
 
-Art. 8 Les objectifs principaux à atteindre sont:
-a) assurer la transparence des achats;
-b) respecter la législation sur les marchés publics;
-3)
-4)
+Les unités administratives peuvent acquérir des produits et des prestations de services, pour autant qu'ils ne soient pas gérés par les services centraux acheteurs.
 
-2
+# chapitre 3 Politique d'achat et règles de gestion
 
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
-Introduit par A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+###### Art. 8 Objectifs
 
-152.100.1
-c) baisser les coûts d'achats en préservant une qualité de service;
-d) privilégier les fournisseurs orientés sur le développement durable.
-Règles de gestion
+Les objectifs principaux à atteindre sont:
 
-Art. 95) Le service d'achat, de logistique et des imprimés fixe dans une
-directive les modalités pratiques concernant les achats par les services
-centraux acheteurs ainsi que les achats d'investissement, notamment les
-valeurs-seuils déterminant les compétences desdits services et les règles
-applicables aux conclusions de contrats.
-a) Abrogée
-b) Abrogée
-c) Abrogée
-d) Abrogée
-e) Abrogée
-f) Abrogée
-g) Abrogée
-h) Abrogée
-i) Abrogée
+- a) assurer la transparence des achats;
+- b) respecter la législation sur les marchés publics;
+- c) baisser les coûts d'achats en préservant une qualité de service;
+- d) privilégier les fournisseurs orientés sur le développement durable.
 
-CHAPITRE 4
-Information et outil de gestion
-Information
+###### Art. 9[^6] Règles de gestion
 
-Art. 106) Un site Intranet "achats" est tenu à jour par le service d'achat, de
-logistique et des imprimés.
+Le service d'achat, de logistique et des imprimés fixe dans une directive les modalités pratiques concernant les achats par les services centraux acheteurs ainsi que les achats d'investissement, notamment les valeurs-seuils déterminant les compétences desdits services et les règles applicables aux conclusions de contrats.
 
-Outil de gestion
+- a) *abrogée*
+- b) *abrogée*
+- c) abrogée*
+- d) *abrogée*
+- e) *abrogée*
+- f) abrogée*
+- g) *abrogée*
+- h) *abrogée*
+- i) *abrogée*
 
-Art. 11 SAP est l'outil central de gestion.
+# chapitre 4 Information et outil de gestion
 
-CHAPITRE 5
-Dispositions finales
-Exécution
+###### Art. 10[^7] Information
 
-Art. 12 La chancellerie d’Etat est chargée de l'exécution du présent arrêté.
+Un site Intranet "achats" est tenu à jour par le service d'achat, de logistique et des imprimés.
 
-Entrée en vigueur
-et publication
+###### Art. 11 Outil de gestion
 
-Art. 13 1Le présent arrêté entre en vigueur immédiatement.
-2
+SAP est l'outil central de gestion.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+# chapitre 5 Dispositions finales
 
-5)
-6)
+###### Art. 12 Exécution
 
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+La chancellerie d’Etat est chargée de l'exécution du présent arrêté.
 
-3
+###### Art. 13 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent arrêté entre en vigueur immédiatement.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2010 No 11
+[^2]: RSN 152.100
+[^3]: Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat, A du 19 novembre 2014 (FO 2014 N° 47) avec effet immédiat et A du 14 mars 2018 (FO 2018 N° 11) avec effet immédiat
+[^4]: Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+[^5]: Introduit par A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+[^6]: Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+[^7]: Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
