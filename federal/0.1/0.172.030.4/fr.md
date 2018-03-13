@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2016-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20160706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20160706-fr-pdf-a.pdf"
+version: "2018-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20180314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20180314-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 6 juillet 2016)
+(Etat le 14 mars 2018)
 
 Les Etats signataires de la présente Convention,
 désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des actes
@@ -289,83 +289,32 @@ Conv.
 
 0.172.030.4
 
-Liste des autorités de la Suisse compétentes pour délivrer l’apostille
-prévue par la Convention supprimant l’exigence de la légalisation des
-actes publics étrangers
-Approuvée par le Conseil fédéral le 21 décembre 1972
-
+Liste des autorités de la Suisse
+compétentes pour délivrer l’apostille prévue par la Convention
+supprimant l’exigence de la légalisation des actes publics étrangers2
 A. Autorité de la Confédération:
 La Chancellerie fédérale
+Légalisations
+Gurtengasse 5
+3003 Berne
+Tél. +41 58 462 37 69
+Fax +41 58 463 19 16
 
 B. Autorités cantonales:
-Canton de Zurich:
-Canton de Berne:
-Canton de Lucerne:
-Canton d’Uri:
-Canton de Schwyz:
-Canton d’Obwald2:
-Canton de Nidwald3:
-Canton de Glaris:
-Canton de Zoug:
-Canton de Fribourg:
-Canton de Soleure:
-Canton de Bâle-Ville:
-Canton de Bâle-Campagne:
-Canton de Schaffhouse:
-Canton d’Appenzell Rh.-Ext.:
-Canton d’Appenzell Rh.-Int.:
-Canton de Saint-Gall:
-Canton des Grisons:
-Canton d’Argovie:
-Canton de Thurgovie:
-Canton du Tessin:
-Canton de Vaud:
-Canton du Valais:
-Canton de Neuchâtel:
-Canton de Genève:
-Canton du Jura:
+www.bk.admin.ch/bk/fr/home/Service/legalisations.html
 
-Die Staatskanzlei
-Die Staatskanzlei (La Chancellerie d’Etat)
-Die Staatskanzlei
-Die Standeskanzlei
-Die Staatskanzlei
-Die Staatskanzlei
-Die Staatskanzlei4
-Die Staatskanzlei5
-Die Staatskanzlei
-La Chancellerie d’Etat (Die Staatskanzlei)
-Die Staatskanzlei
-Die Staatskanzlei
-Die Landeskanzlei
-Die Staatskanzlei
-Die Kantonskanzlei
-Die Ratskanzlei
-Die Staatskanzlei
-Die Standeskanzlei
-(La Cancelleria dello Stato)
-Pass- und Patentamt
-Die Staatskanzlei
-La Cancelleria dello Stato
-Préfecture du district de Lausanne
-La Chancellerie d’Etat (Die Staatskanzlei)
-La Chancellerie d’Etat
-Le Département des Institutions
-La Chancellerie d’Etat
+Liste des autorités étrangères compétentes pour délivrer l’apostille en
+vertu de l’art. 3, al. 1, de la Convention3
 
-RO 1973 354, 1982 155, 2003 2401, 2008 85, 2009 1657
 2
-La désignation a été adaptée en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur
-les publications officielles (RS 170.512).
 3
-La désignation a été adaptée en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur
-les publications officielles (RS 170.512).
-4
-La désignation a été adaptée en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur
-les publications officielles (RS 170.512).
-5
-La désignation a été adaptée en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur
-les publications officielles (RS 170.512).
+
+RO 2018 1257
+Cette liste n’est pas publiée au RO (RO 2011 4609).
+Consultation en français et en anglais: site Internet de la Conférence de la Haye:
+http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41.
+Commande: Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 
 7
 
@@ -373,25 +322,9 @@ les publications officielles (RS 170.512).
 
 Légalisation. Responsabilité de l’Etat. Marchés publics
 
-Liste des autorités étrangères compétentes pour délivrer l’apostille en
-vertu de l’art. 3, al. 1, de la Convention6
+Champ d’application le 14 mars 20184
+Entrée en vigueur
 
-6
-
-8
-
-La liste des autorités étrangères n’est pas publiée au RO. Les listes en français et en
-anglais pourront être consultées à l’adresse du site Internet de la Conférence de la Haye:
-http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41 ou obtenues à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-
-Suppression de l’exigence de la légalisation pour des actes publics étrangers.
-Conv.
-
-0.172.030.4
-
-Champ d’application le 6 juillet 20167
 Etats parties
 
 Ratification
@@ -584,23 +517,22 @@ Equateur*
 1996
 2005
 
-7
+4
 
-Entrée en vigueur
+8
 
 RO 1973 352, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175, 1986
 175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345,
-2010 4609, 2010 783, 2011 4609, 2013 1235, 2015 2121, 2016 2615.
+2010 4609, 2010 783, 2011 4609, 2013 1235, 2015 2121, 2016 2615, 2018 1257.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-9
-
-0.172.030.4
-
-Légalisation. Responsabilité de l’Etat. Marchés publics
+Suppression de l’exigence de la légalisation pour des actes publics étrangers.
+Conv.
 
 Etats parties
+
+Entrée en vigueur
 
 Ratification
 Adhésion (A)
@@ -617,7 +549,7 @@ Fidji
 29 mars
 Finlande
 27 juin
-France
+France*
 25 novembre
 Comores g
 25 novembre
@@ -629,6 +561,8 @@ Iles de Wallis-et-Futuna
 25 novembre
 Martinique
 25 novembre
+Mayotte
+25 novembre
 Nouvelle-Calédonie
 25 novembre
 Polynésie française
@@ -636,6 +570,13 @@ Polynésie française
 Réunion
 25 novembre
 Saint-Pierre-et-Miquelon
+25 novembre
+Saint-Barthélemy
+25 novembre
+Saint-Martin
+25 novembre
+Terres australes et antarctiques
+françaises
 25 novembre
 Territoire de la Côte
 française des Somalis
@@ -648,6 +589,8 @@ Grèce
 19 mars
 Grenade
 17 juillet
+Guatemala*
+19 janvier
 Honduras
 20 janvier
 Hongrie*
@@ -672,35 +615,23 @@ Kazakhstan*
 5 avril
 Kirghizistan i
 15 novembre
-Kosovo j
+Kosovo* j
 6 novembre
 Lesotho
 24 avril
 Lettonie
 11 mai
-Libéria k
-24 mai
-Liechtenstein
-19 juillet
-Lituanie
-5 novembre
-Luxembourg
-4 avril
-Macédoine
-23 septembre
-Malawi
-24 février
-Malte
-12 juin
-10
 
-Entrée en vigueur
+0.172.030.4
 
 1978
 2000 A
 1980 A
 1971 S
 1985
+1964
+1964
+1964
 1964
 1964
 1964
@@ -727,6 +658,9 @@ Entrée en vigueur
 24 janvier
 24 janvier
 24 janvier
+24 janvier
+24 janvier
+24 janvier
 
 1978
 2001
@@ -743,11 +677,21 @@ Entrée en vigueur
 1965
 1965
 1965
+1965
+1965
+1965
+
+1964
+
+24 janvier
+
+1965
 
 1964
 2006 A
 1985
 2001 A
+2017 A
 2004 A
 1972 A
 2004 A
@@ -763,18 +707,12 @@ Entrée en vigueur
 2015 A
 1972 S
 1995 A
-1995 A
-1972
-1996 A
-1979
-1993 S
-1967 A
-1967 A
 
 24 janvier
 14 mai
 18 mai
 7 avril
+18 septembre
 30 septembre
 18 janvier
 30 avril
@@ -790,18 +728,12 @@ Entrée en vigueur
 14 juillet
 4 octobre
 30 janvier
-8 février
-17 septembre
-19 juillet
-3 juin
-17 septembre
-2 décembre
-3 mars
 
 1965
 2007
 1985
 2002
+2017
 2004
 1973
 2005
@@ -817,18 +749,11 @@ Entrée en vigueur
 2016
 1966
 1996
-1996
-1972
-1997
-1979
-1991
-1967
-1968
-
-Suppression de l’exigence de la légalisation pour des actes publics étrangers.
-Conv.
+9
 
 0.172.030.4
+
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
 Etats parties
 
@@ -837,8 +762,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Libéria k
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Malawi
+Malte
 Maroc l
 Maurice
 Mexique
@@ -876,13 +806,14 @@ Guernesey
 Guyane britannique g
 Ile de Man
 Iles Cayman
-Iles Falkland
-Iles Gilbert et Ellice g
-Iles Salomon britanniques g
-Iles Turques et Caïques
-Iles Vierges britanniques
-Jersey
 
+24 mai
+19 juillet
+5 novembre
+4 avril
+23 septembre
+24 février
+12 juin
 27 novembre
 20 décembre
 1er décembre
@@ -903,6 +834,13 @@ Jersey
 1er mars
 1er mars
 
+1995 A
+1972
+1996 A
+1979
+1993 S
+1967 A
+1967 A
 2015 A
 1968 S
 1994 A
@@ -923,6 +861,13 @@ Jersey
 1967 A
 1967 A
 
+8 février
+17 septembre
+19 juillet
+3 juin
+17 septembre
+2 décembre
+3 mars
 14 août
 12 mars
 14 août
@@ -943,6 +888,13 @@ Jersey
 30 avril
 30 avril
 
+1996
+1972
+1997
+1979
+1991
+1967
+1968
 2016
 1968
 1995
@@ -980,12 +932,6 @@ Jersey
 24 février
 21 août
 24 février
-24 février
-24 février
-24 février
-24 février
-24 février
-21 août
 
 1967 A
 1967 A
@@ -1004,12 +950,6 @@ Jersey
 1965 A
 1964 A
 1965 A
-1965 A
-1965 A
-1965 A
-1965 A
-1965 A
-1964 A
 
 30 avril
 30 avril
@@ -1028,12 +968,6 @@ Jersey
 25 avril
 24 janvier
 25 avril
-25 avril
-25 avril
-25 avril
-25 avril
-25 avril
-24 janvier
 
 1967
 1967
@@ -1052,17 +986,17 @@ Jersey
 1965
 1965
 1965
-1965
-1965
-1965
-1965
-1965
-1965
-11
+
+10
+
+Entrée en vigueur
+
+Suppression de l’exigence de la légalisation pour des actes publics étrangers.
+Conv.
 
 0.172.030.4
 
-Légalisation. Responsabilité de l’Etat. Marchés publics
+Entrée en vigueur
 
 Etats parties
 
@@ -1071,20 +1005,26 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iles Falkland
+Iles Gilbert et Ellice g
+Iles Salomon britanniques g
+Iles Turques et Caïques
+Iles Vierges britanniques
+Jersey
 Montserrat
 Rhodésie du Sud g
 Sainte-Hélène et dépendances
 (Ascension et Tristan da Cunha)
 Territoire antarctique
 britannique
-Russie
+Russie*
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Samoa
 Sao Tomé-et-Principe
-Serbie
+Serbie*
 Seychelles
 Slovaquie
 Slovénie
@@ -1095,6 +1035,7 @@ Swaziland
 Tadjikistan t
 Tonga*
 Trinité-et-Tobago
+Tunisie u
 Turquie
 Ukraine*
 Uruguay
@@ -1103,13 +1044,37 @@ Venezuela
 
 24 février
 24 février
+24 février
+24 février
+24 février
+21 août
+24 février
+24 février
 
+1965 A
+1965 A
+1965 A
+1965 A
+1965 A
+1964 A
 1965 A
 1965 A
 
 25 avril
 25 avril
+25 avril
+25 avril
+25 avril
+24 janvier
+25 avril
+25 avril
 
+1965
+1965
+1965
+1965
+1965
+1965
 1965
 1965
 
@@ -1140,6 +1105,7 @@ Venezuela
 20 février
 28 octobre
 28 octobre
+10 juillet
 31 juillet
 2 avril
 9 février
@@ -1165,6 +1131,7 @@ Venezuela
 2015 A
 1971 S
 1999 A
+2017 A
 1985
 2003 A
 2012 A
@@ -1190,6 +1157,7 @@ Venezuela
 31 octobre
 4 juin
 14 juillet
+30 mars
 29 septembre
 22 décembre
 14 octobre
@@ -1215,33 +1183,26 @@ Venezuela
 2015
 1970
 2000
+2018
 1985
 2003
 2012
 1980
 1999
 
-Entrée en vigueur
-
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye:
 http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-a L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, l’Espagne et la Grèce.
+a L’adhésion de l’Albanie n’a pas été acceptée par la Grèce.
 b L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne.
-c L’adhésion du Burundi n’a pas été acceptée par l’Allemagne, l’Autriche, la Pologne et la
-République tchèque.
-d Du 25 avril 1965 jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la
-base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er
-juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine. En vertu de la déclaration chinoise du 12 juin 1985, la
-Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 
-12
+11
 
-Suppression de l’exigence de la légalisation pour des actes publics étrangers.
-Conv.
+0.172.030.4
+
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
 Etats parties
 
@@ -1250,13 +1211,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-0.172.030.4
+c
 
 Entrée en vigueur
 
-e
-
-Du 4 février 1969 au 19 décembre 1999, la Convention était applicable à Macao sur la base
+L’adhésion du Burundi n’a pas été acceptée par l’Allemagne, l’Autriche, la Pologne et la
+République tchèque.
+d Du 25 avril 1965 jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la
+base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er
+juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+République populaire de Chine. En vertu de la déclaration chinoise du 12 juin 1985, la
+Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+e Du 4 février 1969 au 19 décembre 1999, la Convention était applicable à Macao sur la base
 d'une déclaration d'extension territoriale du Portugal. A partir du 20 décembre 1999, Macao
 est devenue une Régio administrative spéciale (RAS) de la République populaire de Chine.
 En vertu d’une déclaration de la République populaire de Chine du 10 déc. 1999, la
@@ -1264,18 +1230,22 @@ Convention est applicable à la Région administrative spéciale (RAS) de Macao 
 20 déc. 1999.
 f La Convention ne s’applique pas au Groeland ni aux Iles Féroé.
 g Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le maintien en vigueur
-de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
-République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les Iles
-Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues respectivement Kiribati
-(12 juillet 1979) et Tuvalu (1er oct. 1978).
+de la Convention. Date de l’indépendance: Comores est devenu l’Archipel du Comore (6
+juillet 1975); France-Territoire de la Côte française des Somalis (aussi territoire français
+des Afars et des Issas ou Djibouti) devenu Djibouti (27 juin 1977); la Guyane britannique
+est devenue la République du Guyana (26 mai 1966); les Iles Salomon britanniques sont
+devenues les Iles Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues
+respectivement Kiribati (12 juillet 1979) et Tuvalu (1er oct. 1978); la Rhodésie du Sud est
+devenue la République du Zimbabwe (18 avril 1980).
 h L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne.
 i L’adhésion du Kirghizistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche et
 la Grèce.
 j L’adhésion du Kosovo n’a pas été acceptée par l’Allemagne, l’Argentine, l’Arménie,
-l’Autriche, l’Azerbaïdjan, le Bélarus, la Chine (pour les Régions administratives spéciales
-de Hong Kong et de Macao), Chypre, l’Equateur, l’Espagne, la Géorgie, la Grèce, l’Inde,
-Israël, Maurice, le Mexique, Moldova, Namibie, le Nicaragua, l’Ouzbékistan, le Paraguay,
-le Pérou, la Pologne, la Roumanie, la Russie, la Serbie, la Slovaquie, l’Ukraine et le Venezuela.
+l’Autriche, l’Azerbaïdjan, le Bélarus, le Brésil, le Chili, la Chine (pour les Régions
+administratives spéciales de Hong Kong et de Macao), Chypre, les Etats Unis, la Géorgie,
+la Grèce, l’Inde, Israël, Maurice, le Mexique, Moldova, Namibie, le Nicaragua,
+l’Ouzbékistan, le Paraguay, le Pérou, la Pologne, la Roumanie, la Serbie, la Slovaquie,
+l’Ukraine et le Venezuela.
 k L’adhésion du Libéria n’a pas été acceptée par l’Allemagne et la Belgique.
 l L’adhésion du Maroc n’a pas été acceptée par l’Allemagne.
 m L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
@@ -1285,15 +1255,11 @@ o L’adhésion de l’Ouzbékistan n’a pas été acceptée par la Belgique, l
 et la Grèce.
 p L’adhésion du Paraguay n’a pas été acceptée par l’Allemagne.
 q L’adhésion du Pérou n’a pas été acceptée par la Grèce.
-r L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne, l’Autriche,
-la Belgique et les Pays-Bas.
+r L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne, l’Autriche
+et la Belgique.
 s L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
 t L’adhésion du Tadjikistan n’a pas été acceptée par l’Autriche, la Belgique et l’Allemagne.
+u L’adhésion de la Tunisie n’a pas été acceptée par l’Allemagne, la Belgique, l’Autriche et
+la Grèce.
 
-13
-
-0.172.030.4
-
-14
-
-Légalisation. Responsabilité de l’Etat. Marchés publics
+12
