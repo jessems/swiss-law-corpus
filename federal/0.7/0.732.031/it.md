@@ -4,24 +4,24 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2017-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20170405/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20170405-it-pdf-a.pdf"
+version: "2018-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20180315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20180315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.732.031
 
 Convenzione
 sulla protezione fisica delle materie nucleari e degli
-impianti nucleari2 3
+impianti nucleari1 2
 Conclusa a Vienna il 26 ottobre 1979
-Approvata dall’Assemblea federale il 30 settembre 19864
+Approvata dall’Assemblea federale il 30 settembre 19863
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 5 aprile 2017)
+(Stato 15 marzo 2018)
 
 Gli Stati partecipanti alla presente Convenzione,
 riconoscendo il diritto di ogni Stato a sviluppare e a utilizzare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi;
@@ -29,7 +29,7 @@ convinti che occorra agevolare la cooperazione internazionale e il trasferimento
 tecnologie nucleari ai fini delle applicazioni pacifiche dell’energia nucleare;
 consapevoli del fatto che la protezione fisica riveste un’importanza vitale per la
 tutela della salute pubblica, dell’incolumità, dell’ambiente e della sicurezza nazionale e internazionale;
-consapevoli degli scopi e dei principi dello Statuto delle Nazioni Unite5 circa il
+consapevoli degli scopi e dei principi dello Statuto delle Nazioni Unite4 circa il
 mantenimento della pace e della sicurezza internazionale, l’impegno a favore di
 rapporti di buon vicinato e di amicizia, e la cooperazione tra gli Stati;
 considerando che, ai sensi del paragrafo 4 dell’articolo 2 dello Statuto delle Nazioni
@@ -45,17 +45,15 @@ del fatto che la protezione fisica di dette materie e impianti contro simili att
 
 RU 1987 505; FF 1985 II 329
 1
-Dal testo originale francese.
-2
 Nuovo testo giusta il n. 1 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-3
+2
 La mod. dell’8 lug. 2005 (RS 0.732.031.1; RU 2016 1487) é inserita nel presente testo ma
 é applicabile unicamente agli Stati che l’hanno ratificata, vedi dunque il relativo campo
 d’applicazione.
-4
+3
 RU 1987 504
-5
+4
 RS 0.120
 
 1
@@ -85,12 +83,12 @@ protezione fisica effettiva con i mezzi attuali;
 riconoscendo che una efficace protezione fisica delle materie nucleari e degli impianti nucleari impiegati a fini militari è di competenza dello Stato che possiede tali
 materie e impianti, e nella certezza che tali materie e impianti sono, e continueranno
 a essere, oggetto di una protezione fisica rigorosa,
-hanno convenuto quanto segue:6
+hanno convenuto quanto segue:5
 
 Art. 1
 Ai fini della presente Convenzione:
 
-6
+5
 
 2
 
@@ -122,20 +120,20 @@ dal punto in cui esce dall’impianto speditore in detto Stato sino al punto in
 cui entra nell’impianto destinatario sul territorio dello Stato di destinazione
 finale;
 
-d)7 con «impianto nucleare» si intende un impianto (inclusi edifici e attrezzatura) in cui sono fabbricate, elaborate, utilizzate, manipolate, immagazzinate o
+d)6 con «impianto nucleare» si intende un impianto (inclusi edifici e attrezzatura) in cui sono fabbricate, elaborate, utilizzate, manipolate, immagazzinate o
 definitivamente smaltite materie nucleari, e in cui danni o malfunzionamenti
 possono causare un’emissione di notevoli quantità di radiazioni o materiali
 radioattivi;
-e)8 con «sabotaggio» si intende qualsiasi atto deliberato contro un impianto
+e)7 con «sabotaggio» si intende qualsiasi atto deliberato contro un impianto
 nucleare oppure contro materie nucleari in fase di utilizzazione, immagazzinamento o trasporto che, direttamente o indirettamente, possa mettere a
 repentaglio la salute e la sicurezza del personale o della collettività, ovvero
 dell’ambiente a causa di un’esposizione a radiazioni o di emissione di materiali radioattivi.
-Art. 1 A9
+Art. 1 A8
 Gli obiettivi della presente Convenzione consistono nell’instaurare e mantenere nel
 mondo intero una protezione fisica efficace delle materie nucleari e degli impianti
 nucleari utilizzati a scopi pacifici, nel prevenire e nel combattere ovunque i reati
 relativi a tali materie e impianti e nel facilitare la cooperazione tra gli Stati Partecipanti per raggiungere detti obiettivi.
-Art. 210
+Art. 29
 1. La presente Convenzione si applica alle materie nucleari utilizzate a scopi pacifici durante il loro utilizzo, immagazzinamento e trasporto e agli impianti nucleari
 utilizzati a scopi pacifici, tuttavia a condizione che le disposizioni degli articoli 3 e 4
 e del paragrafo 4 dell’articolo 5 della presente Convenzione si applichino a dette
@@ -146,10 +144,10 @@ questo Stato.
 3. Prescindendo dagli impegni espressamente contratti dai Partecipanti in virtù della
 presente Convenzione, nulla, nella presente Convenzione, dev’essere interpretato
 come limitativo dei diritti sovrani di uno Stato.
+6
 7
 8
 9
-10
 
 Introdotta dal n. 3 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
 vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
@@ -193,7 +191,7 @@ illeciti né preclude perseguimenti in virtù di altre legislazioni.
 
 5. La presente Convenzione non si applica a materie nucleari utilizzate o conservate
 a fini militari o a impianti nucleari contenenti dette materie.
-Art. 2 A11
+Art. 2 A10
 1. Ogni Partecipante elabora, applica e mantiene sotto la sua giurisdizione un sistema adeguato di protezione fisica delle materie e impianti nucleari al fine di:
 a)
 
@@ -218,7 +216,7 @@ sabotaggio.
 
 2. Per attuare le disposizioni di cui al paragrafo 1, ogni Partecipante:
 
-11
+10
 
 4
 
@@ -350,14 +348,14 @@ importatore.
 7. Nulla, nel presente articolo, può venir interpretato come limitativo, in qualunque
 modo, della sovranità e giurisdizione territoriale d’uno Stato, segnatamente quanto al
 suo spazio aereo o al suo mare territoriale.
-Art. 512
+Art. 511
 1. I Partecipanti designano e si comunicano, direttamente o tramite l’Agenzia internazionale dell’energia atomica, gli organi di collegamento per le questioni concernenti la presente Convenzione.
 2. In caso di furto, furto qualificato o altra illecita forma d’ottenimento di materie
 nucleari, o di minaccia credibile di tali atti, i Partecipanti, conformemente alle rispettive legislazioni nazionali, aiutano per quanto possibile ogni Stato che lo richiede a
 ricuperare e proteggere dette materie. In particolare:
 a)
 
-12
+11
 
 il Partecipante prende le misure necessarie per informare immediatamente
 gli altri Stati, presumibilmente interessati, di ogni furto, furto qualificato o
@@ -434,7 +432,7 @@ occorra, direttamente o tramite l’Agenzia internazionale dell’energia atomic
 altre organizzazioni internazionali competenti, onde ottenere pareri sulla concezione,
 la manutenzione e il perfezionamento del proprio sistema nazionale di protezione
 fisica degli impianti nucleari e delle materie nucleari in fase di utilizzazione, immagazzinamento e trasporto sul territorio nazionale e degli impianti nucleari.
-Art. 613
+Art. 612
 1. Ogni Partecipante prende le adeguate misure, compatibili con la legislazione
 nazionale, per proteggere il carattere riservato d’ogni informazione ricevuta a titolo
 confidenziale, nel quadro della presente Convenzione, da un altro Partecipante,
@@ -449,7 +447,7 @@ nucleari.
 Art. 7
 1. L’esecuzione intenzionale di uno dei seguenti atti:
 
-13
+12
 
 a)
 
@@ -520,7 +518,7 @@ del gruppo, laddove tale attività e scopi implicano la commissione di un
 reato di cui alle lettere a)–g),
 ii) sapendo che il suddetto gruppo intende compiere un reato di cui alle lettere a)–g);
 
-è considerata da ogni Partecipante come un reato punibile in virtù del diritto nazionale.14
+è considerata da ogni Partecipante come un reato punibile in virtù del diritto nazionale.13
 2. Ogni Partecipante applicherà, ai reati previsti nel presente articolo, pene adeguate, proporzionate alla gravità dei medesimi.
 Art. 8
 1. Ogni Partecipante prende le misure eventualmente necessarie per stabilire la
@@ -543,7 +541,7 @@ qualunque degli Stati competenti giusta il paragrafo I.
 il diritto internazionale, stabilire la propria competenza di perseguire i reati, di cui in
 articolo 7, allorchè, nel trasporto nucleare internazionale, ha il ruolo di esportatore o
 importatore di materie nucleari.
-14
+13
 
 10
 
@@ -579,7 +577,7 @@ condizioni previste dalla legislazione dello Stato richiesto.
 4. Tra i Partecipanti, ognuno dei detti reati va considerato, ai fini dell’estradizione,
 come commesso sia sul luogo d’attuazione sia sul territorio dei Partecipanti tenuti,
 secondo l’articolo 8 paragrafo 1, a stabilire la propria competenza.
-Art. 11 A15
+Art. 11 A14
 Ai fini dell’estradizione o dell’assistenza giudiziaria tra Partecipanti, nessuno dei
 reati di cui all’articolo 7 è considerato come reato politico, reato connesso a un reato
 politico o reato ispirato da moventi politici. Pertanto, una richiesta di estradizione o
@@ -587,7 +585,7 @@ di assistenza giudiziaria fondata su un tale reato non può essere respinta per 
 motivo che essa riguarda un reato politico, un reato connesso con un reato politico o
 un reato ispirato da moventi politici.
 
-15
+14
 
 Introdotto dal n. 10 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
 vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
@@ -598,7 +596,7 @@ vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 
 Energia nucleare
 
-Art. 11 B16
+Art. 11 B15
 Nessuna disposizione della presente Convenzione dev’essere interpretata nel senso
 di comportare un obbligo di estradizione o di assistenza giudiziaria se il Partecipante
 richiesto ha seri motivi per ritenere che la richiesta di estradizione o di assistenza
@@ -614,7 +612,7 @@ prova di cui dispongono, necessari all’istruzione. In ogni caso si applicherà
 domande d’assistenza la legge dello Stato richiesto.
 2. Il paragrafo 1 non tocca gli obblighi derivanti da qualunque altro trattato, bi o
 multilaterale, che già regga, o reggerà, totalmente o parzialmente, l’assistenza giudiziaria in materia penale.
-Art. 13 A17
+Art. 13 A16
 Nulla, nella presente Convenzione, pregiudica il trasferimento di tecnologia nucleare
 a scopi pacifici, effettuato per potenziare la protezione fisica di materie e impianti
 nucleari.
@@ -625,8 +623,8 @@ informazioni a tutti i Partecipanti.
 2. Il Partecipante nel cui territorio viene perseguito il presunto autore d’un reato
 comunica, quanto possibile, il risultato agli Stati direttamente interessati. Lo comunicherà, in secondo luogo, anche al depositario, il quale ne informerà tutti i Partecipanti.
 3. Allorché il reato concerne materie nucleari in fase di utilizzazione, immagazzinamento o di trasporto sul territorio nazionale e sia il presunto autore del reato sia le
-materie nucleari rimangono sul territorio del Partecipante dove il reato è stato com16
-17
+materie nucleari rimangono sul territorio del Partecipante dove il reato è stato com15
+16
 
 12
 
@@ -642,10 +640,10 @@ Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 messo, ovvero allorché un reato concerne un impianto nucleare e il presunto autore
 del reato rimane sul territorio del Partecipante in cui il reato è stato commesso, nulla,
 nella presente Convenzione, può essere interpretato come facente obbligo a detto
-Partecipante di fornire informazioni sulle procedure penali relative a tale reato.18
+Partecipante di fornire informazioni sulle procedure penali relative a tale reato.17
 Art. 15
 Gli allegati della presente Convenzione ne costituiscono parte integrante.
-Art. 1619
+Art. 1618
 1. Cinque anni dopo l’entrata in vigore della modifica adottata l’8 luglio 2005, il
 depositario convocherà una conferenza dei Partecipanti per esaminare l’applicazione
 della presente Convenzione e valutare l’efficacia del preambolo, del corpo normativo e degli allegati tenendo conto della situazione a quel momento.
@@ -664,8 +662,8 @@ ambedue le procedure di composizione descritte nel paragrafo 2. Gli altri Partec
 4. Ogni Partecipante che ha formulato una riserva, giusta il paragrafo 3, può in ogni
 momento revocarla mediante notificazione al depositario.
 
+17
 18
-19
 
 Nuovo testo giusta il n. 12 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
@@ -836,7 +834,7 @@ ora d’arrivo, nonché la conferma che le materie sono state recapitate in ordi
 
 Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 
-Allegato II20
+Allegato II19
 
 Tavola della distribuzione in categorie delle materie nucleari
 Materia
@@ -937,7 +935,7 @@ categoria I o II prima dell’irradiazione possono passare nella categoria immed
 rads/ora) a 1 metro di distanza e senza schermo.
 b)
 
-20
+19
 
 Aggiornato dai n. 14 e 15 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
@@ -948,7 +946,7 @@ ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 
 Energia nucleare
 
-Campo d’applicazione il 5 aprile 201721
+Campo d’applicazione il 15 marzo 201820
 Stati partecipanti
 
 Ratifica
@@ -992,8 +990,6 @@ Comunità Europea
 dell’Energia Atomica
 (CEEA/EURATOM)* **
 Congo (Kinshasa)
-Corea (Sud)*
-Costa d’Avorio
 
 12 settembre
 5 marzo
@@ -1129,32 +1125,24 @@ Costa d’Avorio
 
 6 settembre
 21 settembre
-7 aprile
-17 ottobre
 
 1991
 2004 A
-1982
-2012 A
 
 6 ottobre
 21 ottobre
-8 febbraio
-16 novembre
 
 1991
 2004
-1987
-2012
 
-21
+20
 
 18
 
 Entrata in vigore
 
 RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123, 2015
-5985, 2016 503 e 2017 2539.
+5985, 2016 503, 2017 2539 e 2018 1201.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
@@ -1167,6 +1155,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Sud)*
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
@@ -1208,10 +1198,9 @@ Italia* **
 Kazakistan
 Kenya
 Kirghizistan
-Kuwait*
-Laos*
-Lesotho
 
+7 aprile
+17 ottobre
 2 maggio
 29 settembre
 26 settembre
@@ -1253,14 +1242,13 @@ Lesotho
 2 settembre
 11 febbraio
 15 settembre
-23 aprile
-29 settembre
-29 settembre
 
 0.732.031
 
 Entrata in vigore
 
+1982
+2012 A
 2003 A
 1992 S
 1997 A
@@ -1302,10 +1290,9 @@ Entrata in vigore
 2005 A
 2002 A
 2015 A
-2004 A
-2010 A
-2010 A
 
+8 febbraio
+16 novembre
 1° giugno
 8 ottobre
 26 ottobre
@@ -1347,10 +1334,9 @@ Entrata in vigore
 2 ottobre
 13 marzo
 15 ottobre
-23 maggio
-29 settembre
-29 ottobre
 
+1987
+2012
 2003
 1991
 1997
@@ -1392,9 +1378,7 @@ Entrata in vigore
 2005
 2002
 2015
-2004
-2010
-2010
+
 19
 
 0.732.031
@@ -1408,6 +1392,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kuwait*
+Laos*
+Lesotho
 Lettonia
 Libano
 Libia
@@ -1438,21 +1425,20 @@ Norvegia**
 Nuova Zelanda
 Oman*
 Paesi Bassi* **
+Aruba
 Pakistan*
 Palau
+Palestina
 Panama
 Paraguay
 Perù*
 Polonia
 Portogallo**
 Qatar*
-Regno Unito* **
-Guernesey
-Isola di Man
-Jersey
-Repubblica Centrafricana
-Romania*
 
+23 aprile
+29 settembre
+29 settembre
 6 novembre
 16 dicembre
 18 ottobre
@@ -1483,25 +1469,24 @@ Romania*
 19 dicembre
 11 giugno
 6 settembre
+2 dicembre
 12 settembre
 24 aprile
+11 gennaio
 1° aprile
 6 febbraio
 11 gennaio
 5 ottobre
 6 settembre
 9 marzo
-6 settembre
-11 dicembre
-11 dicembre
-11 dicembre
-20 febbraio
-23 novembre
 
 20
 
 Entrata in vigore
 
+2004 A
+2010 A
+2010 A
 2002 A
 1997 A
 2000 A
@@ -1532,21 +1517,20 @@ Entrata in vigore
 2003 A
 2003 A
 1991
+2005
 2000 A
 2007 A
+2018 A
 1999
 1985
 1995 A
 1983
 1991
 2004 A
-1991
-1991
-1991
-1991
-2008 A
-1993
 
+23 maggio
+29 settembre
+29 ottobre
 6 dicembre
 15 gennaio
 17 novembre
@@ -1577,21 +1561,20 @@ Entrata in vigore
 18 gennaio
 11 luglio
 6 ottobre
+2 dicembre
 12 ottobre
 24 maggio
+10 febbraio
 1° maggio
 8 febbraio
 10 febbraio
 8 febbraio
 6 ottobre
 8 aprile
-6 ottobre
-6 ottobre
-6 ottobre
-6 ottobre
-21 marzo
-23 dicembre
 
+2004
+2010
+2010
 2002
 1998
 2000
@@ -1622,20 +1605,16 @@ Entrata in vigore
 2004
 2003
 1991
+2005
 2000
 2007
+2018
 1999
 1987
 1995
 1987
 1991
 2004
-1991
-1991
-1991
-1991
-2008
-1993
 
 Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 
@@ -1646,6 +1625,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Regno Unito* **
+Guernesey
+Isola di Man
+Jersey
+Repubblica Centrafricana
+Romania*
 Ruanda
 Russia
 Saint Kitts e Nevis
@@ -1678,9 +1663,13 @@ Ungheria
 Uruguay
 Uzbekistan
 Vietnam*
-Yemen
-Zambia
 
+6 settembre
+11 dicembre
+11 dicembre
+11 dicembre
+20 febbraio
+23 novembre
 28 giugno
 25 maggio
 29 agosto
@@ -1713,13 +1702,17 @@ Zambia
 24 ottobre
 9 febbraio
 4 ottobre
-31 maggio
-7 novembre
 
 0.732.031
 
 Entrata in vigore
 
+1991
+1991
+1991
+1991
+2008 A
+1993
 2002 A
 1983
 2008 A
@@ -1752,9 +1745,13 @@ Entrata in vigore
 2003 A
 1998 A
 2012 A
-2007 A
-2016 A
 
+6 ottobre
+6 ottobre
+6 ottobre
+6 ottobre
+21 marzo
+23 dicembre
 28 luglio
 8 febbraio
 28 settembre
@@ -1787,9 +1784,13 @@ Entrata in vigore
 23 novembre
 11 marzo
 3 novembre
-30 giugno
-7 dicembre
 
+1991
+1991
+1991
+1991
+2008
+1993
 2002
 1987
 2008
@@ -1822,15 +1823,6 @@ Entrata in vigore
 2003
 1998
 2012
-2007
-2016
-
-* Riserve e dichiarazioni.
-** Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in inglese, può essere consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA) www.iaea.org/Publications/Documents/Conventions/
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
 
 21
 
@@ -1838,17 +1830,35 @@ Trattati internazionali, 3003 Berna.
 
 Energia nucleare
 
-Obiezione
-Il Governo della Confederazione Svizzera ha esaminato accuratamente la dichiarazione fatta dal Governo della Repubblica islamica del Pakistan al momento della
-sua adesione alla Convenzione sulla protezione fisica delle materie nucleari relativamente all’articolo 2 comma 2 di tale Convenzione.
-La denominazione assegnata a una dichiarazione, secondo la quale l’effetto legale di
-alcune disposizioni di un trattato è escluso o modificato, non ne determina la qualifica di riserva. Il Governo della Svizzera considera la dichiarazione del Governo della
-Repubblica islamica del Pakistan come una riserva di fatto.
-Secondo il diritto internazionale non sono ammesse riserve incompatibili con l’oggetto e lo scopo di un trattato. Il Governo della Svizzera ritiene che la suddetta riserva dia adito a dubbi circa l’impegno della Repubblica islamica del Pakistan rispetto
-all’oggetto e allo scopo della Convenzione. Di conseguenza, la Svizzera formula
-un’obiezione a tale riserva.
-Questa obiezione non esclude l’entrata in vigore della Convenzione tra la Svizzera e
-la Repubblica islamica del Pakistan. La Convenzione entra in vigore integralmente
-tra i due Stati, senza che la Repubblica islamica del Pakistan profitti della riserva.
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Yemen
+Zambia
+
+31 maggio
+7 novembre
+
+Entrata in vigore
+
+2007 A
+2016 A
+
+30 giugno
+7 dicembre
+
+2007
+2016
+
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in inglese, può
+essere consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA)
+www.iaea.org/Publications/Documents/Conventions/ oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 22
