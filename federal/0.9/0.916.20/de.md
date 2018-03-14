@@ -4,1471 +4,681 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Internationales Pflanzenschutzübereinkommen vom 6. Dezember 1951 (mit Anhang)"
 lang: "de"
-version: "2014-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20140521/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20140521-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20180315/de/xml/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20180315-de-xml-2.xml"
+format: "akn"
 ---
 
 0.916.20
 
-Übersetzung1
+AS **2019** 1869
+
+*Übersetzung*
 
 Internationales Pflanzenschutzübereinkommen
+
 Abgeschlossen in Rom am 6. Dezember 1951
+
 Revidiert in Rom am 28. November 1979
-Von der Bundesversammlung genehmigt am 20. März 19962
+
+Von der Bundesversammlung genehmigt am 20. März 1996[^1]
+
 Schweizerische Ratifikationsurkunde hinterlegt am 26. September 1996
+
 In Kraft getreten für die Schweiz am 26. September 1996
 
-(Stand am 21. Mai 2014)
-
-Präambel
-Die Vertragsparteien – in Erkenntnis der Nützlichkeit internationaler Zusammenarbeit beim Kampf gegen Schadorganismen der Pflanzen und Pflanzenerzeugnisse
-und gegen ihre Verbreitung, insbesondere ihre Einschleppung über die Grenzen der
-einzelnen Staaten hinweg, sowie in dem Wunsch, eine enge Koordinierung der hierauf gerichteten Massnahmen zu gewährleisten – haben folgendes vereinbart:
-Art. I
-
-Ziel und Verpflichtungen
-
-(1) Um ein gemeinsames und wirkungsvolles Vorgehen gegen die Verbreitung und
-Einschleppung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse sicherzustellen und die Einführung von Bekämpfungsmassnahmen zu fördern, verpflichten
-sich die Vertragsparteien, die gesetzgeberischen, technischen und Verwaltungsmassnahmen zu treffen, die in diesem Übereinkommen und in den von den Vertragsparteien auf Grund des Artikels III angenommenen Ergänzungsübereinkommen
-näher bezeichnet sind.
-(2) Jede Vertragspartei verpflichtet sich, in ihrem Hoheitsgebiet dafür zu sorgen,
-dass die in diesem Übereinkommen vorgeschriebenen Massnahmen durchgeführt
-werden.
-Art. II
-
-Anwendungsbereich
-
-(1) In diesem Übereinkommen bezeichnet der Ausdruck «Pflanzen» lebende Pflanzen und Teile lebender Pflanzen einschliesslich derjenigen Sämereien, bezüglich
-deren die Vertragsparteien die Einführungsüberwachung nach Artikel VI oder die
-Ausstellung von Pflanzengesundheitszeugnissen nach Artikel IV Absatz 1 Buchstabe a) Ziffer iv) und Artikel V für erforderlich halten; der Ausdruck «Pflanzenerzeugnisse» bezeichnet die nicht verarbeiteten Erzeugnisse pflanzlichen Ursprungs
-(einschliesslich der Sämereien, die nicht unter den Begriff «Pflanzen» fallen), sowie
-diejenigen verarbeiteten Erzeugnisse, die ihrer Natur nach oder wegen der Art ihrer
-Verarbeitung die Gefahr einer Verbreitung von Schadorganismen hervorrufen können.
-AS 1997 1515; BBl 1995 IV 629
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-AS 1997 1514
-
-1
-
-0.916.20
-
-Landwirtschafte Produktion
-
-(2) In diesem Übereinkommen bezeichnet der Ausdruck «Schadorganismus» jede
-Form pflanzlichen oder tierischen Lebens sowie jeden Krankheitserreger, die für
-Pflanzen oder Pflanzenerzeugnisse schädlich sind oder schädlich sein können; der
-Ausdruck «Quarantäneschadorganismus» bezeichnet einen Schadorganismus von
-potentieller Bedeutung für die Volkswirtschaft des durch ihn gefährdeten Landes,
-der in diesem Land noch nicht vorkommt oder zwar schon vorkommt, aber nicht
-weit verbreitet ist und tatkräftig bekämpft wird.
-(3) Dieses Übereinkommen kann erforderlichenfalls, wenn es die Vertragsparteien
-für zweckmässig halten, auch auf Lager, Beförderungsmittel, Behälter und andere
-Gegenstände oder anderes Material aller Art Anwendung finden, die Schadorganismen der Pflanzen beherbergen oder verbreiten können, insbesondere auf diejenigen,
-die beim internationalen Transport verwendet werden.
-(4) Dieses Übereinkommen findet vor allem auf Quarantäneschadorganismen
-Anwendung, die durch den internationalen Handelsverkehr übertragen werden.
-(5) Die Begriffsbestimmungen in diesem Artikel sind auf die Anwendung dieses
-Übereinkommens beschränkt; sie werden nicht angesehen, als berührten sie die
-Begriffsbestimmungen in Gesetzen oder sonstigen Vorschriften der Vertragsparteien.
-Art. III
-
-Ergänzungsübereinkommen
-
-(1) Ergänzungsübereinkommen, die auf bestimmte Gebiete, auf bestimmte Schadorganismen, auf bestimmte Pflanzen und Pflanzenerzeugnisse, auf bestimmte Arten
-des internationalen Transports von Pflanzen und Pflanzenerzeugnissen Anwendung
-finden oder Ergänzungsübereinkommen, die in anderer Weise auf die Durchführung
-der Bestimmungen dieses Übereinkommens gerichtet sind, können von der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (im folgenden als
-«FAO» bezeichnet) entweder auf Empfehlung einer Vertragspartei oder aus eigener
-Initiative ausgearbeitet werden, um bestimmte Probleme des Pflanzenschutzes zu
-lösen, die besondere Aufmerksamkeit oder besondere Massnahmen erfordern.
-(2) Jedes derartige Ergänzungsübereinkommen tritt für jede Vertragspartei in Kraft,
-nachdem es nach Massgabe der Satzung der FAO3 und der Geschäftsordnung der
-Organisation angenommen worden ist.
-Art. IV
+Neu revidiert in Rom am 18. November 1997[^2]
 
-Organisation des Pflanzenschutzes in den einzelnen Staaten
+Inkrafttreten des geänderten Übereinkommens für die Schweiz am 2. Oktober 2005
 
-(1) Jede Vertragspartei verpflichtet sich, innerhalb kürzester Frist und nach bestem
-Vermögen Vorkehrungen zu treffen für
-a)
+(Stand am 21. Mai 2019)
 
-3
+*Präambel*
 
-2
+Die Vertragsparteien,
 
-die Einrichtung einer amtlichen Pflanzenschutzorganisation mit folgenden
-Hauptaufgaben:
-i) Untersuchung von Pflanzen während des Wachstums, von bebauten
-Flächen (einschliesslich Felder, Kulturen, Baumschulen, Gärten und
-Gewächshäuser) sowie von Pflanzen und Pflanzenerzeugnissen, die
-eingelagert sind oder sich auf dem Transport befinden, insbesondere um
+*in Anerkennung* der Notwendigkeit internationaler Zusammenarbeit bei der Bekämpfung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse und bei der Verhütung ihrer internationalen Verbreitung, insbesondere ihrer Einschleppung in gefährdete Gebiete;
 
-SR 0.910.5
+*in Anerkennung* der Tatsache, dass pflanzengesundheitliche Massnahmen fachlich gerechtfertigt und transparent sein sollen und nicht so angewendet werden sollen, dass sie ein Mittel zur willkürlichen oder ungerechtfertigten Diskriminierung oder eine verschleierte Beschränkung insbesondere des internationalen Handels darstellen;
 
-Internationales Pflanzenschutzübereinkommen
+*in**dem Wunsch*, eine enge Abstimmung der darauf abzielenden Massnahmen sicherzustellen;
 
-0.916.20
+*in dem Wunsch*, einen Rahmen für die Entwicklung und Anwendung harmonisierter pflanzengesundheitlicher Massnahmen sowie für die Ausarbeitung diesbezüglicher internationaler Standards zu schaffen;
 
-Vorhandensein, Auftreten und Verbreitung von Schadorganismen der
-Pflanzen zu melden und sie zu bekämpfen;
-ii) Untersuchung von Sendungen von Pflanzen und Pflanzenerzeugnissen
-im internationalen Handelsverkehr und erforderlichenfalls Untersuchung von Sendungen sonstiger Artikel oder Waren, die im internationalen Handelsverkehr unter solchen Bedingungen befördert werden, dass sie gelegentlich zu Trägern von Schadorganismen der
-Pflanzen und Pflanzenerzeugnisse werden können, sowie Untersuchung
-und Überwachung von Lagereinrichtungen und Beförderungsmittel jeder Art, die im internationalen Handelsverkehr benutzt werden, gleichviel, ob es sich um Pflanzen und Pflanzenerzeugnisse oder sonstige Waren handelt, insbesondere um die Verbreitung von Schadorganismen der
-Pflanzen und Pflanzenerzeugnisse über Staatsgrenzen hinweg zu verhindern;
-iii) Entwesung oder Entseuchung von Sendungen von Pflanzen und Pflanzenerzeugnissen im internationalen Handelsverkehr sowie der hierbei
-verwendeten Behälter (einschliesslich Verpackungsmaterial oder sonstiges Begleitmaterial jeder Art im Zusammenhang mit Pflanzen und
-Pflanzenerzeugnissen), Lagereinrichtungen und Beförderungsmittel jeder Art;
-iv) Ausstellung von Zeugnissen über den Pflanzengesundheitszustand und
-den Ursprung von Sendungen von Pflanzen und Pflanzenerzeugnissen
-(im folgenden als «Pflanzengesundheitszeugnisse» bezeichnet);
-b)
+*unter Berücksichtigung* international anerkannter Grundsätze zum Schutz der Gesundheit von Pflanzen, Menschen und Tieren sowie der Umwelt und
 
-Weitergabe im Inland von Informationen über Schadorganismen der Pflanzen und Pflanzenerzeugnisse sowie über Vorbeugungs- und Bekämpfungsmittel;
+*in Anbetracht* der Übereinkommen, die als Ergebnis der multilateralen Handelsverhandlungen der Uruguay-Runde geschlossen wurden, wozu auch das Übereinkommen über die Anwendung von Gesundheits- und Pflanzengesundheitsmassnahmen gehört,
 
-c)
+haben folgendes vereinbart:
 
-Forschungen und Untersuchungen auf dem Gebiet des Pflanzenschutzes.
+###### Art. I Ziel und Verpflichtungen
 
-(2) Jede Vertragspartei legt dem Generaldirektor der FAO einen Bericht über den
-Tätigkeitsbereich ihrer innerstaatlichen Organisation für Pflanzenschutz und über
-Veränderungen in dieser Organisation vor; der Generaldirektor übermittelt diesen
-Bericht sämtlichen Vertragsparteien.
-Art. V
+<sup>(1)</sup> Um ein gemeinsames und wirkungsvolles Vorgehen gegen die Verbreitung und Einschleppung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse sicherzustellen und die Einführung geeigneter Bekämpfungsmassnahmen zu fördern, verpflichten sich die Vertragsparteien, die gesetzgeberischen, technischen und Verwaltungsmassnahmen zu treffen, die in diesem Übereinkommen und den von den Vertragsparteien aufgrund des Artikels XVI angenommenen Ergänzungsübereinkommen näher bezeichnet sind.
 
-Pflanzengesundheitszeugnisse
+<sup>(2)</sup> Jede Vertragspartei übernimmt unbeschadet aufgrund sonstiger völkerrechtlicher Übereinkünfte eingegangener Verpflichtungen die Verantwortung für die Erfüllung aller in diesem Übereinkommen vorgesehenen Anforderungen in ihrem Hoheitsgebiet.
 
-(1) Jede Vertragspartei trifft die Massnahmen, die zur Ausstellung von Pflanzengesundheitszeugnissen erforderlich sind; diese Zeugnisse müssen den bei den anderen Vertragsparteien geltenden Bestimmungen über Pflanzenschutz sowie den nachstehenden Vorschriften entsprechen:
-a)
+<sup>(3)</sup> Die Aufteilung der Verantwortlichkeiten bei der Erfüllung der Anforderungen dieses Übereinkommens zwischen den Mitgliedsorganisationen der FAO und ihren Mitgliedstaaten, die Vertragsparteien sind, erfolgt nach ihren jeweiligen Zuständigkeiten.
 
-Die Untersuchung von Sendungen und die Ausstellung von Zeugnissen dürfen nur von fachlich qualifizierten und ordnungsgemäss beauftragten Bediensteten oder von ihnen unmittelbar unterstehenden Personen vorgenommen werden. Dieses Personal muss über die erforderlichen Kenntnisse und
-Informationen verfügen und seine Aufgaben unter solchen Umständen
-wahrnehmen, dass die Behörden der Einfuhrstaaten diese Zeugnisse als
-glaubwürdige Urkunden anerkennen können.
+<sup>(4)</sup> Dieses Übereinkommen kann erforderlichenfalls, wenn es die Vertragsparteien für zweckmässig halten, neben Pflanzen und Pflanzenerzeugnissen auch auf Lager, Verpackung, Beförderungsmittel, Behälter, Erden und auf andere Organismen, Gegenstände oder anderes Material aller Art Anwendung finden, die Schadorganismen der Pflanzen beherbergen oder verbreiten können, insbesondere auf diejenigen, die beim internationalen Transport verwendet werden.
 
-3
+###### Art. II Begriffsbestimmungen
 
-0.916.20
+<sup>(1)</sup>
 
-Landwirtschafte Produktion
+Im Sinne dieses Übereinkommens gelten für die nachstehenden Begriffe die folgenden Begriffsbestimmungen:
 
-b)
+- – «Gebiet mit geringem Auftreten von Schadorganismen» bezeichnet ein von den zuständigen Behörden festgelegtes Gebiet – ein ganzes Land, einen Teil eines Landes, mehrere Länder oder Teile davon –, in dem ein bestimmter Schadorganismus nur in geringem Masse vorkommt und das wirksamen Überwachungs-, Bekämpfungs- oder Ausrottungsmassnahmen unterliegt;
+- – «Kommission» bezeichnet die nach Artikel XI gegründete Kommission für pflanzengesundheitliche Massnahmen;
+- – «gefährdetes Gebiet» bezeichnet ein Gebiet, in dem ökologische Faktoren die Ansiedlung eines Schadorganismus begünstigen, dessen Vorkommen in diesem Gebiet zu bedeutenden wirtschaftlichen Verlusten führt;
+- – «Ansiedlung» bezeichnet die auf absehbare Zeit andauernde Erhaltung eines Schadorganismus in einem Gebiet nach dessen Eindringen;
+- – «harmonisierte pflanzengesundheitliche Massnahmen» bezeichnet pflanzengesundheitliche Massnahmen, welche die Vertragsparteien auf der Grundlage internationaler Normen festgelegt haben;
+- – «internationale Standards» bezeichnet internationale Standards, die in Übereinstimmung mit Artikel X Absätze 1 und 2 festgelegt wurden;
+- – «Einschleppung» bezeichnet das Eindringen eines Schadorganismus, das zu seiner Ansiedlung führt;
+- – «Schadorganismus» bezeichnet alle Arten, Stämme oder Biotypen von Pflanzen, Tieren oder Krankheitserregern, die für Pflanzen oder Pflanzen-erzeugnisse schädlich sind;
+- – «Risikoanalyse von Schadorganismen» bezeichnet den Vorgang der Bewertung biologischer oder sonstiger wissenschaftlicher und wirtschaftlicher Erkenntnisse zur Feststellung, ob ein Schadorganismus geregelt werden soll, und zur Festlegung der Intensität der zu seiner Bekämpfung zu ergreifenden pflanzengesundheitlichen Massnahmen;
+- – «pflanzengesundheitliche Massnahme» bezeichnet alle Rechtsvorschriften, Regelungen oder amtlichen Verfahren, die der Verhütung der Einschleppung und/oder Verbreitung von Schadorganismen dienen;
+- – «Pflanzenerzeugnisse» bezeichnet nicht verarbeitete Erzeugnisse pflanzlichen Ursprungs (einschliesslich Getreide) sowie diejenigen verarbeiteten Erzeugnisse, die ihrer Natur nach oder wegen der Art ihrer Verarbeitung die Gefahr einer Einschleppung und Verbreitung von Schadorganismen hervorrufen können;
+- – «Pflanzen» bezeichnet lebende Pflanzen und Teile lebender Pflanzen, einschliesslich Samen und Keimplasma;
+- – «Quarantäneorganismus» bezeichnet einen Schadorganismus von potentieller wirtschaftlicher Bedeutung für das durch ihn gefährdete Gebiet, der in diesem Gebiet noch nicht vorkommt oder zwar schon vorkommt, aber nicht weit verbreitet ist und amtlichen Überwachungs- und Bekämpfungsmassnahmen unterliegt;
+- – «regionale Standards» bezeichnet Normen, die von einer regionalen Pflanzenschutzorganisation als Leitlinie für die Mitglieder dieser Organisation festgelegt werden;
+- – «geregelter Artikel» bezeichnet alle Pflanzen, Pflanzenerzeugnisse, Lager, Verpackungen, Beförderungsmittel, Behälter, Erden sowie andere Organismen, Gegenstände oder Material aller Art, die Schadorganismen, für die pflanzengesundheitliche Massnahmen für nötig erachtet werden, beherbergen oder verbreiten können, insbesondere diejenigen, die beim internationalen Transport verwendet werden;
+- – «geregelter Nicht-Quarantäneorganismus» bezeichnet einen Nicht-Quarantäneorganismus, dessen Vorkommen an Pflanzen, die zum Anpflanzen bestimmt sind, die vorgesehene Verwendung dieser Pflanzen durch unannehmbare wirtschaftliche Auswirkungen beeinträchtigt und der daher im Hoheitsgebiet der einführenden Vertragspartei gesetzlich geregelt wird;
+- – «geregelter Schadorganismus» bezeichnet einen Quarantäneorganismus oder einen geregelten Nicht-Quarantäneorganismus;
+- – «Sekretär» bezeichnet den nach Artikel XII ernannten Sekretär der Kommission;
+- – «fachlich gerechtfertigt» bedeutet gerechtfertigt aufgrund von Schlussfolgerungen, die aus einer geeigneten Risikoanalyse von Schadorganismen oder gegebenenfalls einer anderen vergleichbaren Untersuchung und Bewertung der vorhandenen wissenschaftlichen Informationen gezogen wurden.
 
-Die Zeugnisse für die Ausfuhr oder Wiederausfuhr von Pflanzen und Pflanzenerzeugnissen sind nach den im Anhang zu diesem Übereinkommen wiedergegebenen Mustern abzufassen.
+<sup>(2)</sup> Die Begriffsbestimmungen in diesem Artikel sind auf die Anwendung dieses Übereinkommens beschränkt; sie sind nicht so anzusehen, als berührten sie die aufgrund innerstaatlicher Gesetze oder sonstiger Vorschriften der Vertragsparteien festgelegten Begriffsbestimmungen.
 
-c)
+###### Art. III Verhältnis zu anderen völkerrechtlichen Übereinkünften
 
-Nicht beglaubigte Änderungen oder Streichungen machen die Zeugnisse ungültig.
+Dieses Übereinkommen berührt nicht die Rechte und Pflichten der Vertragsparteien aufgrund einschlägiger völkerrechtlicher Übereinkünfte.
 
-(2) Jede Vertragspartei verpflichtet sich, als Begleitpapiere für Sendungen von in
-ihr Hoheitsgebiet eingeführten Pflanzen und Pflanzenerzeugnissen keine Pflanzengesundheitszeugnisse zu verlangen, die nicht den in der Anlage zu diesem Übereinkommen wiedergegebenen Mustern entsprechen. Jede Forderung nach Zusatzerklärungen ist auf ein Mindestmass zu beschränken.
-Art. VI
+###### Art. IV Allgemeine Bestimmungen über die organisatorischen Massnahmen für den Pflanzenschutz in den einzelnen Staaten
 
-Einfuhrbestimmungen
+<sup>(1)</sup> Jede Vertragspartei verpflichtet sich, nach bestem Vermögen Vorkehrungen für die Einrichtung einer innerstaatlichen amtlichen Pflanzenschutzorganisation mit den in diesem Artikel aufgeführten Hauptzuständigkeiten zu treffen.
 
-(1) Die Vertragsparteien sind in vollem Umfang befugt, die Einfuhr von Pflanzen
-und Pflanzenerzeugnissen zu regeln, um die Einschleppung von Schadorganismen
-der Pflanzen und Pflanzenerzeugnisse in ihr Hoheitsgebiet zu verhindern; zu diesem
-Zweck können sie
-a)
+<sup>(2)</sup>
 
-für die Einfuhr von Pflanzen oder Pflanzenerzeugnissen Einschränkungen
-oder Bedingungen vorschreiben;
+Zu den Zuständigkeiten einer innerstaatlichen amtlichen Pflanzenschutzorganisation gehören die folgenden Aufgaben:
 
-b)
+- a) Ausstellung von Zeugnissen im Zusammenhang mit den pflanzengesundheitlichen Bestimmungen der einführenden Vertragspartei für Sendungen von Pflanzen, Pflanzenerzeugnissen sowie sonstigen geregelten Artikeln;
+- b) Überwachung von Pflanzen während des Wachstums sowohl auf Kulturland (unter anderem Felder, Kulturen, Baumschulen, Gärten, Gewächshäuser und Laboratorien) als auch auf Nichtkulturland sowie von Pflanzen und Pflanzenerzeugnissen, die eingelagert sind oder sich auf dem Transport befinden, insbesondere um das Vorkommen, den Ausbruch und die Verbreitung von Schadorganismen zu melden und diese Schadorganismen zu bekämpfen; dies schliesst die in Artikel VIII Absatz 1 Buchstabe a genannte Meldung ein;
+- c) Untersuchung von Sendungen von Pflanzen und Pflanzenerzeugnissen im internationalen Handelsverkehr und erforderlichenfalls Untersuchung sonstiger geregelter Artikel, insbesondere um die Einschleppung und/oder Verbreitung von Schadorganismen zu verhindern;
+- d) Entwesung oder Entseuchung von Sendungen von Pflanzen, Pflanzenerzeugnissen sowie sonstigen geregelten Artikeln im internationalen Handelsverkehr, um die pflanzengesundheitlichen Vorschriften zu erfüllen;
+- e) Schutz gefährdeter Gebiete sowie die Ausweisung, Erhaltung und Über-wachung schadorganismusfreier Gebiete sowie von Gebieten mit geringem Auftreten von Schadorganismen;
+- f) Durchführung von Risikoanalysen von Schadorganismen;
+- g) Sicherstellung durch geeignete Verfahren, dass die pflanzengesundheitliche Sicherheit der Sendungen nach der Ausstellung von Pflanzengesundheitszeugnissen im Hinblick auf Zusammensetzung, Ersatz und Wiederbefall vor der Ausfuhr gewährleistet ist;
+- h) Schulung und Weiterbildung des Personals.
 
-die Einfuhr bestimmter Pflanzen oder Pflanzenerzeugnisse oder bestimmter
-Sendungen von Pflanzen oder Pflanzenerzeugnissen verbieten;
+<sup>(3)</sup>
 
-c)
+Jede Vertragspartei trifft nach bestemVermögen Vorkehrungen für:
 
-bestimmte Sendungen von Pflanzen oder Pflanzenerzeugnissen untersuchen
-oder unter Quarantäne stellen;
+- a) die Weitergabe von Informationen innerhalb ihres Hoheitsgebiets über geregelte Schadorganismen sowie Vorbeugungs- und Bekämpfungsmittel;
+- b) Forschung und Untersuchungen auf dem Gebiet des Pflanzenschutzes;
+- c) den Erlass pflanzengesundheitlicher Bestimmungen; sowie
+- d) die Wahrnehmung sonstiger Aufgaben, die für die Durchführung dieses Übereinkommens gegebenenfalls erforderlich sind.
 
-d)
+<sup>(4)</sup> Jede Vertragspartei legt dem Sekretär einen Bericht über ihre innerstaatliche amtliche Pflanzenschutzorganisation und über Veränderungen in dieser Organisation vor. Eine Vertragspartei stellt einer anderen Vertragspartei auf Ersuchen einen Bericht über ihre organisatorischen Massnahmen für den Pflanzenschutz zur Verfügung.
 
-Sendungen von Pflanzen oder Pflanzenerzeugnissen, welche die unter Buchstabe a) oder b) vorgesehenen Bedingungen nicht erfüllen, entseuchen, entwesen oder vernichten oder ihre Einfuhr verbieten oder verlangen, dass diese
-Sendungen entseucht, entwest oder vernichtet oder aus dem Land entfernt
-werden;
+###### Art. V Ausstellung von Pflanzengesundheitszeugnissen
 
-e)
+<sup>(1)</sup> Jede Vertragspartei trifft Vorkehrungen für die Ausstellung von Pflanzengesundheitszeugnissen, um sicherzustellen, dass ausgeführte Pflanzen, Pflanzenerzeugnisse sowie sonstige geregelte Artikel und Sendungen mit diesem Inhalt der nach Absatz 2 Buchstabe b auszustellenden Bescheinigung entsprechen.
 
-eine Liste der Schadorganismen erstellen, deren Einführung verboten oder
-eingeschränkt ist, weil sie eine potentielle wirtschaftliche Bedeutung für das
-betreffende Land haben.
+<sup>(2)</sup>
 
-(2) Um den internationalen Handel so wenig wie möglich zu behindern, verpflichtet
-sich jede Vertragspartei, die in Absatz 1 bezeichnete Überwachung unter Beachtung
-folgender Bestimmungen auszuführen:
+Jede Vertragspartei trifft Vorkehrungen für die Ausstellung von Pflanzengesundheitszeugnissen in Übereinstimmung mit den nachstehenden Bestimmungen:
 
-4
+- a) Die Untersuchung von Sendungen sowie andere damit verbundene Tätigkeiten für die Ausstellung von Pflanzengesundheitszeugnissen dürfen nur von oder unter Aufsicht der innerstaatlichen amtlichen Pflanzenschutzorganisation vorgenommen werden. Die Ausstellung der Pflanzengesundheitszeugnisse erfolgt durch öffentliche Bedienstete, die fachlich qualifiziert und von der innerstaatlichen amtlichen Pflanzenschutzorganisation beauftragt sind, in ihrem Namen und unter ihrer Kontrolle tätig zu sein; dieses Personal verfügt über die erforderlichen Kenntnisse und Informationen, so dass die Behörden der einführenden Vertragsparteien die Pflanzengesundheitszeugnisse als glaubwürdige Urkunde anerkennen können.
+- b) Pflanzengesundheitszeugnisse oder ihre elektronische Entsprechung – soweit von der betreffenden einführenden Vertragspartei anerkannt – sind nach den in der Anlage zu diesem Übereinkommen wiedergegebenen Mustern abzufassen. Beim Ausfüllen und Ausstellen der Zeugnisse sind einschlägige internationale Standards zu berücksichtigen.
+- c) Nicht beglaubigte Änderungen oder Streichungen machen die Zeugnisse ungültig.
 
-a)
+<sup>(3)</sup> Jede Vertragspartei verpflichtet sich, als Begleitpapiere für Sendungen von in ihr Hoheitsgebiet eingeführten Pflanzen, Pflanzenerzeugnissen sowie sonstigen geregelten Artikeln keine Pflanzengesundheitszeugnisse zu verlangen, die nicht den in der Anlage zu diesem Übereinkommen wiedergegebenen Mustern entsprechen. Jede Forderung nach Zusatzerklärungen ist auf ein fachlich gerechtfertigtes Mass zu beschränken.
 
-Die Vertragsparteien dürfen auf Grund ihrer Pflanzenschutzvorschriften keine der in Absatz 1 bezeichneten Massnahmen treffen, sofern diese nicht
-durch Erfordernisse der Pflanzengesundheit bedingt sind.
+###### Art. VI Geregelte Schadorganismen
 
-b)
+<sup>(1)</sup>
 
-Jede Vertragspartei, die für die Einfuhr von Pflanzen und Pflanzenerzeugnissen in ihr Hoheitsgebiet Einschränkungen oder Bedingungen vorschreibt, hat
-diese Einschränkungen und Bedingungen zu veröffentlichen und umgehend
-der FAO, jeder regionalen Pflanzenschutzorganisation, deren Mitglied sie
-ist, sowie allen anderen unmittelbar betroffenen Vertragsparteien mitzuteilen.
+Die Vertragsparteien können pflanzengesundheitliche Massnahmen für Quarantäneorganismen und geregelte Nicht-Quarantäneorganismen verlangen, vorausgesetzt, diese Massnahmen sind:
 
-Internationales Pflanzenschutzübereinkommen
+- a) nicht strenger als Massnahmen, die auf dieselben Schadorganismen Anwendung finden, wenn sie im Hoheitsgebiet der einführenden Vertragspartei vorhanden sind; und
+- b) begrenzt auf das zum Schutz der Pflanzengesundheit und/oder zur Sicherstellung der vorgesehenen Verwendung notwendige Mass und können von der betreffenden Vertragspartei fachlich gerechtfertigt werden.
 
-0.916.20
+<sup>(2)</sup> Die Vertragsparteien verlangen keine pflanzengesundheitlichen Massnahmen für nicht geregelte Schadorganismen.
 
-c)
+###### Art. VII Einfuhrbestimmungen
 
-Jede Vertragspartei, die im Rahmen ihrer Pflanzenschutzvorschriften die
-Einfuhr von Pflanzen oder Pflanzenerzeugnissen verbietet, hat ihren mit
-Gründen versehenen Beschluss zu veröffentlichen und die FAO, jede regionale Pflanzenschutzorganisation, deren Mitglied sie ist, sowie alle anderen
-unmittelbar betroffenen Vertragsparteien umgehend davon zu unterrichten.
+<sup>(1)</sup>
 
-d)
+Die Vertragsparteien haben das souveräne Recht, die Einfuhr von Pflanzen und Pflanzenerzeugnissen sowie sonstigen geregelten Artikeln im Einklang mit anwendbaren völkerrechtlichen Übereinkünften zu regeln, um die Einschleppung und/oder Verbreitung geregelter Schadorganismen in ihr/ihrem Hoheitsgebiet zu verhindern; zu diesem Zweck können sie:
 
-Jede Vertragspartei, die bestimmte Grenzübergangsstellen für die Einfuhr
-einzelner Pflanzen oder Pflanzenerzeugnisse vorschreibt, hat diese Stellen so
-auszuwählen, dass der internationale Handel nicht unnötig behindert wird.
-Die Vertragspartei hat ein Verzeichnis dieser Grenzübergangsstellen zu veröffentlichen und der FAO, jeder regionalen Pflanzenschutzorganisation, deren Mitglied sie ist, sowie allen anderen unmittelbar betroffenen Vertragsparteien mitzuteilen. Solche Einschränkungen sind nur zulässig, wenn die
-betreffenden Pflanzen oder Pflanzenerzeugnisse von Pflanzengesundheitszeugnissen begleitet sein müssen oder wenn sie einer Untersuchung oder
-Behandlung zu unterziehen sind.
+- a) für die Einfuhr von Pflanzen, Pflanzenerzeugnissen sowie sonstigen geregelten Artikeln pflanzengesundheitliche Massnahmen vorschreiben und ergreifen; hierzu gehören zum Beispiel Untersuchung, Einfuhrverbot und Behandlung;
+- b) im Falle von Pflanzen, Pflanzenerzeugnissen sowie sonstigen geregelten Artikeln oder Sendungen mit diesem Inhalt, welche den unter Buchstabe a vorgeschriebenen oder ergriffenen pflanzengesundheitlichen Massnahmen nicht Rechnung tragen, die Einfuhr verbieten oder sie unter Quarantäne stellen oder verlangen, dass sie behandelt, vernichtet oder aus dem Hoheitsgebiet der Vertragspartei entfernt werden;
+- c) das Verbringen geregelter Schadorganismen in ihr Hoheitsgebiet verbieten oder einschränken;
+- d) das Verbringen biologischer Bekämpfungsmittel und sonstiger als nützlich geltender Organismen, die im Hinblick auf die Pflanzengesundheit von Interesse sind, in ihr Hoheitsgebiet verbieten oder einschränken.
 
-e)
+<sup>(2)</sup>
 
-Die durch die Pflanzenschutzorganisation einer Vertragspartei vorzunehmende Untersuchung von Sendungen von Pflanzen oder Pflanzenerzeugnissen, die zur Einfuhr bestimmt sind, hat innerhalb einer möglichst kurzen
-Frist zu erfolgen; hierbei ist auf die Verderblichkeit dieser Pflanzen oder
-Pflanzenerzeugnisse gebührend Rücksicht zu nehmen. Wird festgestellt, dass
-eine kommerzielle oder mit Zeugnissen versehene Sendung von Pflanzen
-oder Pflanzenerzeugnissen nicht den gesetzlichen Pflanzenschutzvorschriften des Einfuhrstaats entspricht, so hat die Pflanzenschutzorganisation des
-Einfuhrstaats dafür zu sorgen, dass die Pflanzenschutzorganisation des Ausfuhrstaats gebührend unterrichtet wird. Wird die Sendung ganz oder teilweise vernichtet, so ist der Pflanzenschutzorganisation des Ausfuhrstaats unverzüglich ein amtlicher Bericht zu übermitteln.
+Um den internationalen Handel so wenig wie möglich zu behindern, verpflichtet sich jede Vertragspartei, bei der Wahrnehmung ihres Rechts nach Absatz 1 die folgenden Bestimmungen zu beachten:
 
-f)
+- a) Die Vertragsparteien dürfen aufgrund ihrer pflanzengesundheitlichen Vorschriften keine der in Absatz 1 bezeichneten Massnahmen treffen, sofern diese nicht durch Erfordernisse der Pflanzengesundheit bedingt und fachlich gerechtfertigt sind.
+- b) Die Vertragsparteien haben pflanzengesundheitliche Vorschriften, Einschränkungen und Verbote umgehend nach ihrer Annahme zu veröffentlichen und jeder anderen Vertragspartei oder allen Vertragsparteien, die sie von diesen Massnahmen für unmittelbar betroffen halten, mitzuteilen.
+- c) Die Vertragsparteien haben jeder Vertragspartei auf Ersuchen die Gründe für pflanzengesundheitliche Vorschriften, Einschränkungen und Verbote mitzuteilen.
+- d) Jede Vertragspartei, die bestimmte Grenzübergangsstellen für die Einfuhr einzelner Pflanzen oder Pflanzenerzeugnisse vorschreibt, hat diese Stellen so auszuwählen, dass der internationale Handel nicht unnötig behindert wird. Die Vertragspartei hat ein Verzeichnis dieser Grenzübergangsstellen zu veröffentlichen und dem Sekretär, jeder regionalen Pflanzenschutzorganisation, deren Mitglied sie ist, allen Vertragsparteien, die sie für unmittelbar betroffen hält, sowie anderen Vertragsparteien auf Ersuchen mitzuteilen. Solche Beschränkungen auf bestimmte Grenzübergangsstellen sind nur zulässig, wenn die betreffenden Pflanzen, Pflanzenerzeugnisse sowie sonstigen geregelten Artikel von Pflanzengesundheitszeugnissen begleitet sein müssen oder wenn sie einer Untersuchung oder Behandlung zu unterziehen sind.
+- e) Die von der Pflanzenschutzorganisation einer Vertragspartei verlangte Untersuchung oder ein sonstiges von ihr verlangtes Verfahren im Rahmen des Pflanzenschutzes für Sendungen von Pflanzen, Pflanzenerzeugnissen oder sonstigen geregelten Artikeln, die zur Einfuhr bestimmt sind, hat innerhalb einer möglichst kurzen Frist zu erfolgen; hierbei ist auf ihre Verderblichkeit gebührend Rücksicht zu nehmen.
+- f) Die einführenden Vertragsparteien unterrichten so bald wie möglich die betreffende ausführende Vertragspartei oder gegebenenfalls die betreffende weiterversendende Vertragspartei über gravierende Fälle von Nichtübereinstimmung mit den Pflanzengesundheitszeugnissen. Die ausführende Vertragspartei oder gegebenenfalls die betreffende weiterversendende Vertragspartei soll Nachforschungen anstellen und das Ergebnis hiervon der betreffenden einführenden Partei auf Ersuchen mitteilen.
+- g) Die Vertragsparteien ergreifen nur pflanzengesundheitliche Massnahmen, die fachlich gerechtfertigt sind, dem Risiko durch Schadorganismen entsprechen, die geringstmögliche Einschränkung darstellen und den internationalen Personen-, Waren- und Transportverkehr so wenig wie möglich behindern.
+- h) Ändert sich die Situation und liegen neue Erkenntnisse vor, so haben die Vertragsparteien sicherzustellen, dass für unnötig befundene pflanzengesundheitliche Massnahmen umgehend geändert oder abgeschafft werden.
+- i) Die Vertragsparteien erstellen und aktualisieren nach bestem Vermögen Listen der geregelten Schadorganismen unter Verwendung der wissenschaftlichen Namen; sie stellen diese Listen dem Sekretär, den regionalen Pflanzenschutzorganisationen, deren Mitglieder sie sind, sowie auf Ersuchen anderen Vertragsparteien zur Verfügung.
+- j) Die Vertragsparteien überwachen nach bestem Vermögen die Schadorganismen; sie erstellen geeignete Informationen über die Situation der Schadorganismen und führen sie weiter, um eine Klassifizierung der Schadorganismen zu unterstützen und geeignete pflanzengesundheitliche Massnahmen zu entwickeln. Diese Informationen werden den Vertragsparteien auf Ersuchen zur Verfügung gestellt.
 
-Die Vertragsparteien sorgen dafür, dass ohne Gefährdung ihrer eigenen
-pflanzlichen Erzeugung ihre Erfordernisse in Bezug auf die Zeugnisvorlage
-auf ein Mindestmass beschränkt werden, insbesondere für Pflanzen oder
-Pflanzenerzeugnisse, die nicht als Pflanzmaterial bestimmt sind, wie zum
-Beispiel Getreide, Obst, Gemüse und Schnittblumen.
+<sup>(3)</sup> Eine Vertragspartei kann in diesem Artikel aufgeführte Massnahmen auf Schadorganismen anwenden, die sich möglicherweise nicht in ihrem Hoheitsgebiet ansiedeln können, aber bei einem Eindringen wirtschaftliche Schäden verursachen würden. Die zur Bekämpfung dieser Schadorganismen ergriffenen Massnahmen müssen fachlich gerechtfertigt sein.
 
-g)
+<sup>(4)</sup> Die Vertragsparteien können die in diesem Artikel aufgeführten Massnahmen auf den Transitverkehr durch ihr Hoheitsgebiet nur dann anwenden, wenn diese Massnahmen fachlich gerechtfertigt und zur Verhütung der Einschleppung und/ oder Verbreitung von Schadorganismen erforderlich sind.
 
-Die Vertragsparteien können unter Einhaltung der erforderlichen Vorsichtsmassnahmen Vorkehrungen für die Einfuhr von Pflanzen und Pflanzenerzeugnissen sowie Proben von Schadorganismen für Zwecke der wissenschaftlichen Forschung oder der Ausbildung treffen. Die erforderlichen
-Vorsichtsmassnahmen müssen gleichfalls bei der Einfuhr von biologischen
-Bekämpfungsmitteln und von als nützlich geltenden Organismen getroffen
-werden.
+<sup>(5)</sup> Dieser Artikel hindert die einführenden Vertragsparteien nicht daran, unter Einhaltung erforderlicher Vorsichtsmassnahmen besondere Vorkehrungen für die Einfuhr von Pflanzen, Pflanzenerzeugnissen sowie anderen geregelten Artikeln und Schadorganismen von Pflanzen für Zwecke der wissenschaftlichen Forschung, Ausbildung oder einer anderen bestimmten Verwendung zu treffen.
 
-(3) Dieser Artikel findet auf den Transitverkehr durch das Hoheitsgebiet der Vertragsparteien keine Anwendung, es sei denn, dass diese Massnahmen zum Schutz
-ihrer eigenen Pflanzen erforderlich sind.
+<sup>(6)</sup> Dieser Artikel hindert keine Vertragspartei daran, bei der Feststellung eines Schadorganismus, der eine mögliche Gefahr für ihr Hoheitsgebiet darstellt, oder bei der Meldung einer solchen Feststellung geeignete Notmassnahmen zu treffen. Diese Massnahmen sind so bald wie möglich zu bewerten, um sicherzustellen, dass ihre Fortführung gerechtfertigt ist. Die getroffenen Massnahmen sind den betroffenen Vertragsparteien, dem Sekretär und jeder regionalen Pflanzenschutzorganisation, deren Mitglied die Vertragspartei ist, umgehend mitzuteilen.
 
-5
+###### Art. VIII Internationale Zusammenarbeit
 
-0.916.20
+<sup>(1)</sup>
 
-Landwirtschafte Produktion
+Die Vertragsparteien arbeiten so weit wie praktisch möglich bei der Verwirklichung der Ziele dieses Übereinkommens zusammen; insbesondere:
 
-(4) Die FAO übermittelt in kurzen Abständen allen Vertragsparteien und den regionalen Pflanzenschutzorganisationen die bei ihr eingegangenen Informationen (nach
-Abs. 2 Bst. b), c) und d)) über Einfuhrbeschränkungen, -bedingungen, -verbote und
--bestimmungen.
-Art. VII
+- a) arbeiten sie nach den gegebenenfalls von der Kommission festgelegten Verfahren beim Informationsaustausch über Schadorganismen von Pflanzen, insbesondere bei der Meldung des Vorkommens, des Ausbruchs oder der Verbreitung von Schadorganismen, die eine unmittelbare oder mögliche Gefahr darstellen können, zusammen;
+- b) beteiligen sie sich soweit praktisch möglich an jeder besonderen Kampagne zur Bekämpfung von Schadorganismen, welche die Pflanzenerzeugung ernstlich bedrohen können und Notmassnahmen auf internationaler Ebene erforderlich machen;
+- c) arbeiten sie im praktisch möglichen Umfang bei der Bereitstellung technischer und biologischer Informationen zusammen, die für die Risikoanalyse von Schadorganismen erforderlich sind.
 
-Internationale Zusammenarbeit
+<sup>(2)</sup> Jede Vertragspartei bestimmt eine Kontaktstelle für den Austausch von Informationen im Zusammenhang mit der Durchführung dieses Übereinkommens.
 
-Die Vertragsparteien arbeiten so weit wie möglich bei der Verwirklichung der Ziele
-dieses Übereinkommens zusammen, insbesondere in folgender Weise:
-a)
+###### Art. IX Regionale Pflanzenschutzorganisationen
 
-Jede Vertragspartei verpflichtet sich, mit der FAO bei der Errichtung eines
-Weltinformationsdienstes über Schadorganismen der Pflanzen zusammenzuarbeiten, wobei sie sich in vollem Umfang der diesbezüglichen Einrichtungen und Dienste bestehender Organisationen bedient und nach Errichtung
-dieses Dienstes der FAO zur Verteilung an die Vertragsparteien regelmässig
-folgende Informationen zu übermitteln:
-i) Berichte über Vorhandensein, Auftreten und Verbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse, die wirtschaftlich
-von Bedeutung sind und eine unmittelbare oder mögliche Gefahr bedeuten können;
-ii) Informationen über Verfahren, die sich bei der Bekämpfung von
-Schadorganismen der Pflanzen und Pflanzenerzeugnisse als wirksam
-erwiesen haben.
+<sup>(1)</sup> Die Vertragsparteien verpflichten sich zur Zusammenarbeit bei der Errichtung regionaler Pflanzenschutzorganisationen in geeigneten Gebieten.
 
-b)
+<sup>(2)</sup> Die regionalen Pflanzenschutzorganisationen nehmen in den ihnen unterstehenden Gebieten Koordinierungsaufgaben wahr, beteiligen sich an verschiedenen Mass-nahmen zur Verwirklichung der Ziele dieses Übereinkommens und sammeln und verbreiten gegebenenfalls Informationen.
 
-Jede Vertragspartei verpflichtet sich zu einer möglichst weitgehenden Beteiligung an jeder besonderen Kampagne zur Bekämpfung besonders gefährlicher Schadorganismen, welche die Pflanzenerzeugung ernstlich bedrohen
-können und Massnahmen auf internationaler Ebene erforderlich machen.
+<sup>(3)</sup> Die regionalen Pflanzenschutzorganisationen arbeiten bei der Verwirklichung der Ziele des Übereinkommens mit dem Sekretär zusammen; gegebenenfalls arbeiten sie bei der Entwicklung internationaler Standards mit dem Sekretär und der Kommission zusammen.
 
-Art. VIII
+<sup>(4)</sup>
 
-Regionale Pflanzenschutzorganisationen
+Der Sekretär beruft regelmässige technische Konsultationen der Vertreter der regionalen Pflanzenschutzorganisationen ein, um:
 
-(1) Die Vertragsparteien verpflichten sich zur Zusammenarbeit bei der Errichtung
-regionaler Pflanzenschutzorganisationen in geeigneten Gebieten.
-(2) Die Organisationen nehmen in den ihnen unterstehenden Gebieten Koordinierungsaufgaben wahr, beteiligen sich an verschiedenen Massnahmen zur Verwirklichung der Ziele dieses Übereinkommens und sammeln und verbreiten gegebenenfalls Informationen.
-Art. IX
+- a) die Entwicklung und Anwendung einschlägiger internationaler Standards für pflanzengesundheitliche Massnahmen zu fördern; und
+- b) die interregionale Zusammenarbeit bei der Förderung harmonisierter pflanzengesundheitlicher Massnahmen zur Bekämpfung von Schadorganismen und zur Verhütung ihrer Verbreitung und/oder Einschleppung zu unterstützen.
 
-Beilegung von Streitigkeiten
+###### Art. X Standards
 
-(1) Ergeben sich Streitigkeiten über die Auslegung oder Anwendung dieses Übereinkommens oder ist eine Vertragspartei der Auffassung, dass eine von einer anderen Vertragspartei getroffene Massnahme mit den Verpflichtungen unvereinbar ist,
-die dieser nach den Artikeln V und VI obliegen, insbesondere bezüglich der Gründe
-eines Verbots oder einer Beschränkung der Einfuhr von Pflanzen oder Pflanzenerzeugnissen aus dem Hoheitsgebiet der ersten Vertragspartei, so kann die beteiligte
-Regierung oder so können die beteiligten Regierungen den Generaldirektor der FAO
-ersuchen, einen Ausschuss zur Prüfung der Streitigkeit einzusetzen.
+<sup>(1)</sup> Die Vertragsparteien vereinbaren, bei der Entwicklung internationaler Standards nach den von der Kommission verabschiedeten Verfahren zusammenzuarbeiten.
 
-6
+<sup>(2)</sup> Internationale Standards werden von der Kommission verabschiedet.
 
-Internationales Pflanzenschutzübereinkommen
+<sup>(3)</sup> Regionale Standards sollen mit den Grundsätzen dieses Übereinkommens vereinbar sein; diese Standards können, wenn sie breiter anwendbar sind, der Kommission zur Prüfung als mögliche internationale Standards für pflanzengesundheitliche Massnahmen vorgelegt werden.
 
-0.916.20
+<sup>(4)</sup> Die Vertragsparteien sollen gegebenenfalls internationale Standards bei der Durchführung von Tätigkeiten im Zusammenhang mit diesem Übereinkommen berücksichtigen.
 
-(2) Der Generaldirektor der FAO ernennt daraufhin im Benehmen mit den beteiligten Regierungen einen Sachverständigenausschuss, dem Vertreter dieser Regierungen angehören. Dieser Ausschuss prüft die Streitigkeit unter Berücksichtigung aller
-von den beteiligten Regierungen vorgelegten sachdienlichen Unterlagen und Beweismittel. Der Ausschuss erstattet dem Generaldirektor der FAO Bericht; der Generaldirektor übermittelt diesen Bericht den beteiligten Regierungen und den Regierungen der anderen Vertragsparteien.
-(3) Die Vertragsparteien erkennen zwar den Empfehlungen dieses Ausschusses
-keinen verbindlichen Charakter zu, vereinbaren aber, dass die beteiligten Regierungen sie jeder neuerlichen Prüfung der Streitfrage zugrunde zu legen haben.
-(4) Die beteiligten Regierungen tragen die Kosten, die durch den den Sachverständigen erteilten Auftrag verursacht werden, zu gleichen Teilen.
-Art. X
+###### Art. XI Kommission für pflanzengesundheitliche Massnahmen
 
-Ersetzung früherer Übereinkünfte
+<sup>(1)</sup> Die Vertragsparteien vereinbaren die Errichtung der Kommission für pflanzengesundheitliche Massnahmen im Rahmen der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO).
 
-Dieses Übereinkommen setzt in den Beziehungen zwischen den Vertragsparteien die
-Internationale Reblaus-Konvention vom 3. November 18814, das Berner Zusatzabkommen vom 15. April 18895 und das Internationale Pflanzenschutzabkommen
-von Rom vom 16. April 1929 ausser Kraft und tritt an ihre Stelle.
-Art. XI
+<sup>(2)</sup>
 
-Räumlicher Geltungsbereich
+Die Aufgaben der Kommission bestehen darin, die vollständige Verwirklichung der Ziele des Übereinkommens zu fördern und insbesondere:
 
-(1) Jeder Staat kann im Zeitpunkt der Ratifikation oder des Beitritts oder jederzeit
-danach dem Generaldirektor der FAO eine Erklärung übermitteln, dass dieses Übereinkommen auf alle oder einzelne Hoheitsgebiete Anwendung findet, deren internationale Beziehungen er wahrnimmt; das Übereinkommen tritt mit dem dreissigsten Tag nach Eingang der Erklärung beim Generaldirektor für alle darin
-bezeichneten Hoheitsgebiete in Kraft.
-(2) Jeder Staat, der dem Generaldirektor der FAO eine Erklärung nach Absatz 1
-übermittelt hat, kann jederzeit eine neue Erklärung übermitteln, durch die der Geltungsbereich einer früheren Erklärung geändert oder die Anwendung des Übereinkommens auf ein bestimmtes Hoheitsgebiet beendet wird. Die Änderung oder die
-Beendigung der Anwendung wird mit dem dreissigsten Tag nach Eingang der Erklärung beim Generaldirektor wirksam.
-(3) Der Generaldirektor der FAO unterrichtet alle Unterzeichnerstaaten und beitretenden Staaten von den nach diesem Artikel eingegangenen Erklärungen.
-Art. XII
+- a) die Pflanzenschutzsituation weltweit sowie den Handlungsbedarf zur Bekämpfung der internationalen Verbreitung von Schadorganismen und ihrer Einschleppung in gefährdete Gebiete zu prüfen;
+- b) die notwendigen institutionellen Massnahmen und Verfahren für die Entwicklung und Verabschiedung internationaler Standards festzulegen und laufend zu überprüfen sowie internationale Normen zu verabschieden;
+- c) Regeln und Verfahren für die Beilegung von Streitigkeiten nach Artikel XIII festzulegen;
+- d) Nebenorgane der Kommission einzusetzen, wenn dies für die ordnungs-gemässe Erfüllung ihrer Aufgaben erforderlich ist;
+- e) Leitlinien für die Anerkennung der regionalen Pflanzenschutzorganisationen zu verabschieden;
+- f) mit anderen einschlägigen internationalen Organisationen in Angelegenheiten, auf die sich dieses Übereinkommen erstreckt, zusammenzuarbeiten;
+- g) soweit erforderlich Empfehlungen für die Durchführung des Übereinkommens zu verabschieden; und
+- h) sonstige Aufgaben wahrzunehmen, die für die Erreichung der Ziele dieses Übereinkommens erforderlich sind.
 
-Ratifikation und Beitritt
+<sup>(3)</sup> Die Mitgliedschaft in der Kommission steht allen Vertragsparteien offen.
 
-(1) Dieses Übereinkommen liegt für alle Staaten bis zum 1. Mai 1952 zur Unterzeichnung auf; es ist so bald wie möglich zu ratifizieren. Die Ratifikationsurkunden
-werden beim Generaldirektor der FAO hinterlegt; dieser benachrichtigt alle Unterzeichnerstaaten vom Zeitpunkt der Hinterlegung.
-4
-5
+<sup>(4)</sup> Jede Vertragspartei kann auf Tagungen der Kommission von einem Delegierten vertreten werden, der von einem Stellvertreter sowie von Sachverständigen und Beratern begleitet werden kann. Stellvertreter, Sachverständige und Berater dürfen an den Beratungen der Kommission, aber nicht an Abstimmungen teilnehmen, es sei denn, es handelt sich um einen Stellvertreter, der ordnungsgemäss bevollmächtigt ist, den Delegierten zu vertreten.
 
-[BS 14 188. AS 1954 316]
-[AS 11 338. AS 1954 316]
+<sup>(5)</sup> Die Vertragsparteien bemühen sich nach besten Kräften, in allen Fragen eine Einigung durch Konsens zu erzielen. Sind alle Anstrengungen zur Erzielung eines Konsenses erschöpft und wird keine Einigung erzielt, so wird die Entscheidung schliesslich durch Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien getroffen.
 
-7
+<sup>(6)</sup> Die Ausübung der Mitgliedsrechte und die Erfüllung der Mitgliedspflichten durch eine Mitgliedsorganisation der FAO, die eine Vertragspartei ist, sowie durch die Mitgliedstaaten dieser Mitgliedsorganisation, die Vertragsparteien sind, erfolgt sinngemäss nach der Satzung und Geschäftsordnung der FAO.
 
-0.916.20
+<sup>(7)</sup> Die Kommission kann, soweit erforderlich, ihre eigene Geschäftsordnung, die nicht im Widerspruch zu diesem Übereinkommen oder zur Satzung der FAO stehen darf, beschliessen und ändern.
 
-Landwirtschafte Produktion
+<sup>(8)</sup> Einmal im Jahr beruft der Vorsitzende der Kommission eine ordentliche Tagung der Kommission ein.
 
-(2) Die Staaten, welche dieses Übereinkommen nicht unterzeichnet haben, können
-ihm nach seinem Inkrafttreten gemäss Artikel XIV beitreten. Der Beitritt erfolgt
-durch Hinterlegung einer Beitrittsurkunde beim Generaldirektor der FAO; dieser
-benachrichtigt alle Unterzeichnerstaaten und beitretenden Staaten.
-Art. XIII
+<sup>(9)</sup> Ausserordentliche Tagungen der Kommission werden vom Vorsitzenden der Kommission auf Ersuchen von mindestens einem Drittel ihrer Mitglieder ein-berufen.
 
-Änderung
+<sup>(10)</sup> Die Kommission wählt ihren Vorsitzenden und nicht mehr als zwei stellvertretende Vorsitzende, deren Amtszeit jeweils zwei Jahre beträgt.
 
-(1) Jeder Änderungsvorschlag einer Vertragspartei zu diesem Übereinkommen wird
-dem Generaldirektor der FAO übermittelt.
-(2) Jeder Änderungsvorschlag, den eine Vertragspartei beim Generaldirektor der
-FAO einbringt, wird einer ordentlichen oder ausserordentlichen Tagung der Konferenz der FAO zur Genehmigung vorgelegt; werden mit einem Antrag wichtige
-Änderungen technischer Art vorgeschlagen oder legt er den Vertragsparteien zusätzliche Verpflichtungen auf, so wird er von einem beratenden Sachverständigenausschuss geprüft, der von der FAO vor der Konferenz einberufen wird.
-(3) Jeder Änderungsvorschlag wird den Vertragsparteien spätestens mit der Übersendung der Tagesordnung der Tagung der Konferenz, auf der dieser Vorschlag
-geprüft werden soll, durch den Generaldirektor der FAO bekanntgegeben.
-(4) Jeder Änderungsvorschlag bedarf der Zustimmung der Konferenz der FAO; die
-Änderung tritt mit dem dreissigsten Tag nach ihrer Annahme durch zwei Drittel der
-Vertragsparteien in Kraft. Änderungen, die neue Verpflichtungen der Vertragsparteien mit sich bringen, treten jedoch für jede Vertragspartei erst in Kraft, nachdem
-sie von ihr angenommen worden sind, und zwar mit dem dreissigsten Tag nach dieser Annahme.
-(5) Die Urkunden über die Annahme von Änderungen, die neue Verpflichtungen
-mit sich bringen, werden beim Generaldirektor der FAO hinterlegt; dieser setzt alle
-Vertragsparteien vom Eingang der Annahmeurkunden und vom Inkrafttreten der
-Änderungen in Kenntnis.
-Art. XIV
+###### Art. XII Das Sekretariat
 
-Inkrafttreten
+<sup>(1)</sup> Der Sekretär der Kommission wird vom Generaldirektor der FAO ernannt.
 
-Sobald dieses Übereinkommen von drei Unterzeichnerstaaten ratifiziert worden ist,
-tritt es zwischen ihnen in Kraft. Für die anderen Staaten tritt es mit Hinterlegung
-ihrer Ratifikations- oder Beitrittsurkunde in Kraft.
-Art. XV
+<sup>(2)</sup> Der Sekretär wird erforderlichenfalls von Sekretariatspersonal unterstützt.
 
-Kündigung
+<sup>(3)</sup> Der Sekretär ist für die Durchführung der Massnahmen und Tätigkeiten der Kommission sowie für die Wahrnehmung anderer Aufgaben zuständig, die dieses Übereinkommen dem Sekretär zuweist; er erstattet der Kommission hierüber Bericht.
 
-(1) Jede Vertragspartei kann dieses Übereinkommen durch eine an den Generaldirektor der FAO gerichtete Notifikation jederzeit kündigen. Der Generaldirektor
-setzt alle Unterzeichnerstaaten und beitretenden Staaten hiervon sofort in Kenntnis.
-(2) Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Generaldirektor der FAO wirksam.
+<sup>(4)</sup>
 
-8
+Der Sekretär übermittelt:
 
-Internationales Pflanzenschutzübereinkommen
+- a) allen Vertragsparteien internationale Standards innerhalb von sechzig Tagen nach ihrer Verabschiedung;
+- b) allen Vertragsparteien Verzeichnisse der von den Vertragsparteien mitge-teilten Grenzübergangsstellen nach Artikel VII Absatz 2 Buchstabe d;
+- c) allen Vertragsparteien und regionalen Pflanzenschutzorganisationen Listen der geregelten Schadorganismen, deren Einfuhr verboten ist oder die in Artikel VII Absatz 2 Buchstabe i bezeichnet sind;
+- d) die von den Vertragsparteien erhaltenen Informationen über pflanzen-gesundheitliche Vorschriften, Einschränkungen und Verbote, die in Artikel VII Absatz 2 Buchstabe b bezeichnet sind, sowie Berichte über die in Artikel IV Absatz 4 genannten innerstaatlichen amtlichen Pflanzenschutzorgani-sationen.
 
-0.916.20
+<sup>(5)</sup> Der Sekretär stellt Übersetzungen der Dokumente für die Sitzungen der Kommission sowie der internationalen Normen in den Amtssprachen der FAO zur Verfügung.
+
+<sup>(6)</sup> Der Sekretär arbeitet mit den regionalen Pflanzenschutzorganisationen bei der Verwirklichung der Ziele des Übereinkommens zusammen.
+
+###### Art. XIII Beilegung von Streitigkeiten
+
+<sup>(1)</sup> Ergeben sich Streitigkeiten über die Auslegung oder Anwendung dieses Übereinkommens oder ist eine Vertragspartei der Auffassung, dass eine von einer anderen Vertragspartei getroffene Massnahme mit den Verpflichtungen unvereinbar ist, die dieser nach den Artikeln V und VII obliegen, insbesondere bezüglich der Gründe eines Verbots oder einer Beschränkung der Einfuhr von Pflanzen, Pflanzenerzeugnissen oder sonstigen geregelten Artikeln aus dem Hoheitsgebiet der ersten Vertragspartei, so konsultieren die beteiligten Vertragsparteien einander so bald wie möglich mit dem Ziel, die Streitigkeit beizulegen.
+
+<sup>(2)</sup> Kann die Streitigkeit nicht durch die in Absatz 1 genannten Mittel beigelegt werden, so kann die beteiligte Vertragspartei oder können die beteiligten Vertragsparteien den Generaldirektor der FAO ersuchen, nach den gegebenenfalls von der Kommission festgelegten Regeln und Verfahren einen Sachverständigenausschuss zur Prüfung der Streitigkeit einzusetzen.
+
+<sup>(3)</sup> Diesem Ausschuss gehören Vertreter an, die jede beteiligte Vertragspartei benennt. Der Ausschuss prüft die Streitigkeit unter Berücksichtigung aller von den beteiligten Vertragsparteien vorgelegten Unterlagen und sonstigen Beweismittel. Der Ausschuss erstellt einen Bericht über die fachlichen Aspekte der Streitigkeit, um ihre Beilegung herbeizuführen. Die Erstellung des Berichts und seine Billigung erfolgen nach den von der Kommission festgelegten Regeln und Verfahren; der Generaldirektor übermittelt diesen Bericht den beteiligten Vertragsparteien. Auf Ersuchen kann der Bericht auch der zuständigen Stelle der internationalen Organisation, die für die Beilegung von Handelsstreitigkeiten verantwortlich ist, übermittelt werden.
+
+<sup>(4)</sup> Die Vertragsparteien erkennen zwar den Empfehlungen dieses Ausschusses keinen verbindlichen Charakter zu, vereinbaren aber, dass die beteiligten Vertragsparteien sie jeder neuerlichen Prüfung der Streitfrage zu Grunde zu legen haben.
+
+<sup>(5)</sup> Die beteiligten Vertragsparteien teilen sich die Kosten der Sachverständigen.
+
+<sup>(6)</sup> Dieser Artikel ergänzt die in anderen völkerrechtlichen Übereinkünften über Handelsfragen vorgesehenen Streitbeilegungsverfahren und weicht nicht von ihnen ab.
+
+###### Art. XIV Ersetzung früherer Übereinkünfte
+
+Dieses Übereinkommen setzt in den Beziehungen zwischen den Vertragsparteien die Internationale Reblaus-Konvention vom 3. November 1881[^3], das Berner Zusatzabkommen vom 15. April 1889[^4] und das Internationale Pflanzenschutzabkommen von Rom vom 16. April 1929 ausser Kraft und tritt an ihre Stelle.
+
+###### Art. XV Räumlicher Geltungsbereich
+
+<sup>(1)</sup> Jede Vertragspartei kann im Zeitpunkt der Ratifikation oder des Beitritts oder jederzeit danach dem Generaldirektor der FAO eine Erklärung übermitteln, dass dieses Übereinkommen auf alle oder einzelne Hoheitsgebiete Anwendung findet, deren internationale Beziehungen sie wahrnimmt; das Übereinkommen tritt mit dem dreissigsten Tag nach Eingang der Erklärung beim Generaldirektor für alle darin bezeichneten Hoheitsgebiete in Kraft.
+
+<sup>(2)</sup> Jede Vertragspartei, die dem Generaldirektor der FAO eine Erklärung nach Absatz 1 übermittelt hat, kann jederzeit eine neue Erklärung übermitteln, durch die der Geltungsbereich einer früheren Erklärung geändert oder die Anwendung des Übereinkommens auf ein bestimmtes Hoheitsgebiet beendet wird. Die Änderung oder die Beendigung der Anwendung wird mit dem dreissigsten Tag nach Eingang der Erklärung beim Generaldirektor wirksam.
+
+<sup>(3)</sup> Der Generaldirektor der FAO unterrichtet alle Vertragsparteien von den nach diesem Artikel eingegangenen Erklärungen.
+
+###### Art. XVI Ergänzungsübereinkommen
+
+<sup>(1)</sup> Die Vertragsparteien können Ergänzungsübereinkommen schliessen, um bestimmte Probleme des Pflanzenschutzes anzugehen, die besondere Aufmerksamkeit oder besondere Massnahmen erfordern. Diese Übereinkommen können auf bestimmte Gebiete, auf bestimmte Schadorganismen, auf bestimmte Pflanzen und Pflanzenerzeugnisse oder auf bestimmte Arten des internationalen Transports von Pflanzen und Pflanzenerzeugnissen Anwendung finden beziehungsweise anderweitig dieses Übereinkommen ergänzen.
+
+<sup>(2)</sup> Jedes Ergänzungsübereinkommen tritt für jede betroffene Vertragspartei nach seiner Annahme im Einklang mit dem jeweiligen Ergänzungsübereinkommen in Kraft.
+
+<sup>(3)</sup> Die Ergänzungsübereinkommen fördern die Ziele dieses Übereinkommens und stehen mit den Grundsätzen und Bestimmungen dieses Übereinkommens sowie den Grundsätzen der Transparenz, der Nichtdiskriminierung und der Vermeidung verschleierter Beschränkungen insbesondere des internationalen Handels im Einklang.
+
+###### Art. XVII Ratifikation und Beitritt
+
+<sup>(1)</sup> Dieses Übereinkommen liegt für alle Staaten bis zum 1. Mai 1952 zur Unterzeichnung auf; es ist so bald wie möglich zu ratifizieren. Die Ratifikationsurkunden werden beim Generaldirektor der FAO hinterlegt; dieser benachrichtigt alle Unterzeichnerstaaten vom Zeitpunkt der Hinterlegung.
+
+<sup>(2)</sup> Die Staaten, welche dieses Übereinkommen nicht unterzeichnet haben, und Mitgliedsorganisationen der FAO können ihm nach seinem Inkrafttreten in Übereinstimmung mit Artikel XXII beitreten. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generaldirektor der FAO; dieser benachrichtigt alle Vertragsparteien.
+
+<sup>(3)</sup> Wird eine Mitgliedsorganisation der FAO Vertragspartei dieses Übereinkommens, so notifiziert die Mitgliedsorganisation nach Artikel II Absatz 7 der Satzung der FAO zum Zeitpunkt ihres Beitritts gegebenenfalls Änderungen oder Klarstel-lungen zu ihrer nach Artikel II Absatz 5 der Satzung der FAO abgegebenen Zuständigkeitserklärung, die im Hinblick auf ihre Annahme dieses Übereinkommens notwendig sein können. Jede Vertragspartei dieses Übereinkommens kann jederzeit eine Mitgliedsorganisation der FAO, die Vertragspartei dieses Übereinkommens ist, um Auskunft ersuchen, wer von der Mitgliedsorganisation beziehungsweise ihren Mitgliedstaaten für die Durchführung bestimmter durch dieses Übereinkommen erfasster Angelegenheiten zuständig ist. Die Mitgliedsorganisation erteilt diese Auskunft innerhalb eines angemessenen Zeitraums.
+
+###### Art. XVIII Nichtvertragsparteien
+
+Die Vertragsparteien ermutigen alle Staaten oder jede Mitgliedsorganisation der FAO, die nicht Vertragsparteien dieses Übereinkommens sind, dieses Übereinkommen anzunehmen; sie ermutigen jede Nichtvertragspartei, pflanzengesundheitliche Massnahmen im Einklang mit diesem Übereinkommen und allen aufgrund dieses Übereinkommens verabschiedeten internationalen Standards anzuwenden.
+
+###### Art. XIX Sprachen
+
+<sup>(1)</sup> Die verbindlichen Sprachen dieses Übereinkommens sind alle Amtssprachen der FAO.
+
+<sup>(2)</sup> Dieses Übereinkommen ist nicht so auszulegen, als verpflichte es die Vertragsparteien dazu, Dokumente zur Verfügung zu stellen und zu veröffentlichen oder Kopien hiervon zur Verfügung zu stellen, die nicht in der Sprache/den Sprachen der Vertragspartei abgefasst sind; hiervon ausgenommen sind die Regelungen des Absatzes 3.
+
+<sup>(3)</sup>
+
+Die folgenden Dokumente sind in mindestens einer der Amtssprachen der FAO abzufassen:
+
+- a) nach Artikel IV Absatz 4 zur Verfügung gestellte Informationen;
+- b) Begleitnotizen mit bibliographischen Angaben über Dokumente, die nach Artikel II Absatz 2 Buchstabe b übermittelt werden;
+- c) nach Artikel VII Absatz 2 Buchstaben b, d, i und j zur Verfügung gestellte Informationen;
+- d) Anmerkungen mit bibliographischen Angaben und einer kurzen Zusammenfassung einschlägiger Dokumente über nach Artikel VIII Absatz 1 Buchstabe a bereitgestellte Informationen;
+- e) Anfragen bei den Kontaktstellen sowie Antworten auf diese Anfragen ausser den beigefügten Dokumenten;
+- f) jedes Dokument, das von den Vertragsparteien für Sitzungen der Kommission zur Verfügung gestellt wird.
+
+###### Art. XX Technische Unterstützung
+
+Die Vertragsparteien kommen überein, die Bereitstellung technischer Unterstützung für andere Vertragsparteien, insbesondere Vertragsparteien, die Entwicklungsländer sind, entweder auf zweiseitiger Grundlage oder durch die zuständigen internationalen Organisationen zu fördern, um die Durchführung dieses Übereinkommens zu erleichtern.
+
+###### Art. XXI Änderung
+
+<sup>(1)</sup> Jeder Änderungsvorschlag einer Vertragspartei zu diesem Übereinkommen wird dem Generaldirektor der FAO übermittelt.
+
+<sup>(2)</sup> Jeder Änderungsvorschlag zu diesem Übereinkommen, den eine Vertragspartei beim Generaldirektor der FAO einbringt, wird einer ordentlichen oder ausser-ordentlichen Tagung der Kommission zur Genehmigung vorgelegt; werden mit einem Antrag wichtige Änderungen technischer Art vorgeschlagen oder legt er den Vertragsparteien zusätzliche Verpflichtungen auf, so wird er von einem beratenden Sachverständigenausschuss geprüft, der von der FAO vor der Kommission einberufen wird.
+
+<sup>(3)</sup> Jeder Änderungsvorschlag zu diesem Übereinkommen, abgesehen von Änderungen der Anlage, wird den Vertragsparteien spätestens mit der Übersendung der Tagesordnung der Tagung der Kommission, auf der dieser Vorschlag geprüft werden soll, durch den Generaldirektor der FAO bekannt gegeben.
+
+<sup>(4)</sup> Jeder Änderungsvorschlag zu diesem Übereinkommen bedarf der Zustimmung der Kommission; die Änderung tritt mit dem dreissigsten Tag nach ihrer Annahme durch zwei Drittel der Vertragsparteien in Kraft. Für die Zwecke dieses Artikels gilt eine von einer Mitgliedsorganisation der FAO hinterlegte Urkunde nicht als zusätzliche Urkunde zu denjenigen, die von Mitgliedstaaten dieser Organisation hinterlegt wurden.
+
+<sup>(5)</sup> Änderungen, die neue Verpflichtungen der Vertragsparteien mit sich bringen, treten jedoch für jede Vertragspartei erst in Kraft, nachdem sie von ihr angenommen worden sind, und zwar mit dem dreissigsten Tag nach dieser Annahme. Die Urkunden über die Annahme von Änderungen, die neue Verpflichtungen mit sich bringen, werden beim Generaldirektor der FAO hinterlegt; dieser setzt alle Vertragsparteien vom Eingang der Annahmeurkunden und vom Inkrafttreten der Änderungen in Kenntnis.
+
+<sup>(6)</sup> Änderungsvorschläge zu den in der Anlage zu diesem Übereinkommen enthaltenen Mustern der Pflanzengesundheitszeugnisse werden dem Sekretär übermittelt und im Hinblick auf ihre Genehmigung durch die Kommission geprüft. Genehmigte Änderungen der in der Anlage zu diesem Übereinkommen enthaltenen Muster der Pflanzengesundheitszeugnisse treten neunzig Tage nach ihrer Notifikation an die Vertragsparteien durch den Sekretär in Kraft.
+
+<sup>(7)</sup> Ab Inkrafttreten einer Änderung der in der Anlage zu diesem Übereinkommen enthaltenen Muster der Pflanzengesundheitszeugnisse ist die frühere Fassung der Zeugnisse noch für einen Zeitraum von längstens zwölf Monaten für die Zwecke dieses Übereinkommens gleichermassen rechtsgültig.
+
+###### Art. XXII Inkrafttreten
+
+Sobald dieses Übereinkommen von drei Unterzeichnerstaaten ratifiziert worden ist, tritt es zwischen ihnen in Kraft. Für die anderen Staaten oder Mitgliedsorganisa-tionen der FAO tritt es mit Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde in Kraft.
+
+###### Art. XXIII Kündigung
+
+<sup>(1)</sup> Jede Vertragspartei kann dieses Übereinkommen durch eine an den General-direktor der FAO gerichtete Notifikation jederzeit kündigen. Der Generaldirektor setzt alle Vertragsparteien hiervon sofort in Kenntnis.
+
+<sup>(2)</sup> Die Kündigung wird ein Jahr nach Eingang der Notifikation beim General-direktor der FAO wirksam.
+
 Anhang
 
-Muster eines Pflanzengesundheitszeugnisses
-Pflanzenschutzdienst
-Nr.: ................................................
-von: ...............................................................................................................................................
+# Muster eines Pflanzengesundheitszeugnisses
+
+| Pflanzenschutzdienst | Nr.: |
+|---|---|
+
+von:
+
 an: Pflanzenschutzdienst(e)
-von: ...............................................................................................................................................
-Beschreibung der Sendung
-Name und Adresse des Absenders: ...............................................................................................
-Name und Adresse des Empfängers: ............................................................................................
-Zahl und Beschreibung der Stücke: ...............................................................................................
-Unterscheidungsmerkmale: ...........................................................................................................
-Ursprung: .......................................................................................................................................
-Vorgesehenes Transportmittel ......................................................................................................
-Vorgesehener Grenzübertrittsort: .................................................................................................
-Name des Erzeugnisses und angegebene Menge:..........................................................................
-Botanischer Name der Pflanze: ....................................................................................................
-Es wird hiermit bescheinigt, dass die oben beschriebenen Pflanzen oder Pflanzenerzeugnisse
-untersucht und frei von Quarantäneschadorganismen und praktisch frei von anderen gefährlichen Schadorganismen befunden wurden und dass sie als den bestehenden Pflanzenschutzvorschriften des Bestimmungslandes entsprechend anzusehen sind.
-Entseuchung und/oder Desinfizierung
-Datum: .......................................... Behandlung: .......................................................................
-Chemikalie (Wirkstoff): ...............................................................................................................
-Dauer und Temperatur: .................................................................................................................
-Konzentration: ..............................................................................................................................
-Sonstige Angaben: ........................................................................................................................
-.......................................................................................................................................................
-Zusätzliche Erklärung: ..................................................................................................................
-Ort der Ausstellung:............................. Name des amtl. Beauftragten: ......................................
-Dienstsiegel
-Datum: .........................................................................
-Unterschrift: .................................................................
-Mit diesem Zeugnis wird keine finanzielle Haftung seitens des ................................ (Name des
-Pflanzenschutzdienstes) oder seiner Organe übernommen.*
-* Optionsklausel
 
-9
+von:
 
-0.916.20
+I. Beschreibung der Sendung
 
-Landwirtschafte Produktion
+Name und Adresse des Absenders:
 
-Muster eines pflanzensanitären Weiterversendungszeugnisses
-Pflanzenschutzdienst
-Nr.: .........................................................
-(Weiterversandland)
-von:................................................................................
+Name und Adresse des Empfängers:
+
+Zahl und Beschreibung der Stücke:
+
+Unterscheidungsmerkmale:
+
+Ursprung:
+
+Vorgesehenes Transportmittel
+
+Vorgesehener Grenzübertrittsort:
+
+Name des Erzeugnisses und angegebene Menge:
+
+Botanischer Name der Pflanze:
+
+Es wird hiermit bescheinigt, dass die hier beschriebenen Pflanzen, Pflanzenerzeugnisse oder sonstigen geregelten Artikel nach geeigneten amtlichen Verfahren untersucht und/oder getestet und als frei von den durch die einführende Vertragspartei benannten Quarantäneorganismen befunden wurden und dass sie als den bestehenden pflanzengesundheitlichen Vorschriften der einführenden Vertragspartei – einschliesslich derjenigen für geregelte Nicht-Quarantäneorganismen – entsprechend anzusehen sind. Sie werden als praktisch frei von anderen Schadorganismen betrachtet. *
+
+II. Zusätzliche Erklärung
+
+III. Entseuchung und/oder Desinfizierung
+
+| Datum: |  | Behandlung: |
+|---|---|---|
+
+Chemikalie (Wirkstoff):
+
+Dauer und Temperatur:
+
+Konzentration:
+
+Sonstige Angaben:
+
+| Ort der Ausstellung: |  | Name des amtl. Beauftragten: |
+|---|---|---|
+| Dienstsiegel |  | Datum: |
+|  |  | Unterschrift: |
+
+Mit diesem Zeugnis wird keine finanzielle Haftung seitens des (Name des Pflanzenschutzdienstes) oder seiner Organe übernommen*
+
+- * Optionsklausel
+
+# Muster eines pflanzensanitären Weiterversendungszeugnisses
+
+| Pflanzenschutzdienst | Nr.: |
+|---|---|
+| von: | (Weiterversandland) |
+
 an: Pflanzenschutzdienst(e)
-von:............................................................................. (Bestimmungsland/Bestimmungsländer)
-Beschreibung der Sendung
-Name und Adresse des Absenders: ...............................................................................................
-Name und Adresse des Empfängers: .............................................................................................
-Zahl und Beschreibung der Stücke: ..............................................................................................
-Unterscheidungsmerkmale: ...........................................................................................................
-Ursprung: ......................................................................................................................................
-Vorgesehenes Transportmittel: .....................................................................................................
-Vorgesehener Grenzübertrittsort: ..................................................................................................
-Name des Erzeugnisses und angegebene Menge: .........................................................................
-Botanischer Name der Pflanzen: ...................................................................................................
-........................................................................................................................................................
-Hiermit wird bescheinigt, dass die oben beschriebenen Pflanzen oder Pflanzenerzeugnisse
-aus .................... (Ursprungsland) nach .................... (Weiterversandland) eingeführt worden
-sind und dass ihnen das Pflanzengesundheitszeugnis Nr. ........ dessen Original *) oder
-beglaubigte Kopie *) im Anhang vorliegt, beigefügt war; dass sie in ihrer ursprünglichen
-Verpackung *) in einer neuen Verpackung *) befördert werden; dass auf Grund des *)
-ursprünglichen Pflanzengesundheitszeugnisses *) und einer zusätzlichen Untersuchung *)
-die obgenannten Pflanzen oder Pflanzenerzeugnisse als den geltenden Pflanzenschutzvorschriften des Bestimmungslandes entsprechend befunden worden sind und während ihrer Einlagerung in .................... (Weiterversandland) keiner Gefahr eines Befalls oder einer Infizierung
-ausgesetzt waren.
-*) Zutreffendes jeweils ankreuzen.
-Entseuchung und/oder Desinfizierung
-Datum: ........................................... Behandlung: ........................................................................
-Chemikalie (Wirkstoff): ................................................................................................................
-Dauer und Temperatur: .................................................................................................................
-Konzentration: ...............................................................................................................................
-Sonstige Angaben: ........................................................................................................................
-........................................................................................................................................................
-Zusätzliche Erklärung: ..................................................................................................................
-Ort der Ausstellung: ............................ Name des amtl. Beauftragten: ......................................
-Datum: ..........................................................................
-Dienstsiegel
-Unterschrift: .................................................................
-Mit diesem Zeugnis wird keine finanzielle Haftung seitens des ................................ (Name des
-Pflanzenschutzdienstes) oder seiner Organe übernommen.**
-** Optionsklausel
 
-10
+| von: | (Bestimmungsland/Bestimmungsländer) |
+|---|---|
 
-0.916.20
+I. Beschreibung der Sendung
 
-Internationales Pflanzenschutzübereinkommen
+Name und Adresse des Absenders:
 
-Geltungsbereich am 21. Mai 20146
-Vertragsstaaten
+Name und Adresse des Empfängers:
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
+Zahl und Beschreibung der Stücke:
 
-Inkrafttreten
+Unterscheidungsmerkmale:
 
-Afghanistan
-Ägypten
-Albanien
-Algerien
-Antigua und Barbuda
-Äquatorialguinea
-Argentinien
-Armenien
-Aserbaidschan
-Äthiopien
-Australien
-Nauru
-Norfolk-Insel
-Bahamas
-Bahrain
-Bangladesch
-Barbados
-Belarus
-Belgien
-Belize
-Benin
-Bhutan
-Bolivien
-Bosnien und Herzegowina
-Botsuana
-Brasilien
-Bulgarien
-Burkina Faso
-Burundi
-Chile
-Chinaa
-Macau
-Cook-Inseln
-Costa Rica
-Côte d’Ivoire
-Dänemarkb
-Deutschland
+Ursprung:
 
-5. Juni
-2013 B
-22. Juli
-1953
-29. Juli
-1999 B
-1. Oktober
-1985 B
-24. Januar
-2006 B
-27. August
-1991
-23. September 1954 B
-9. Juni
-2006 B
-8. August
-2000 B
-20. Juni
-1977 B
-27. August
-1952
-9. August
-1954 B
-9. August
-1954 B
-19. September 1997 B
-29. März
-1971 B
-1. September 1978 B
-6. Dezember 1976 B
-21. Februar
-2005 B
-22. Juli
-1952
-14. Mai
-1987 B
-12. Oktober
-2010 B
-20. Juni
-1994 B
-27. Oktober
-1960 B
-30. Juli
-2003 B
-30. Juni
-2009
-14. September 1961
-8. November 1991 B
-8. Juni
-1995 B
-3. April
-2006 B
-11. März
-1952
-20. Oktober
-2005 B
-20. Oktober
-2005
-2. Dezember 2004 B
-23. Juli
-1973
-17. Dezember 2004 B
-13. Februar
-1953
-3. Mai
-1957
+Vorgesehenes Transportmittel:
 
-5. Juni
-2013
-22. Juli
-1953
-29. Juli
-1999
-1. Oktober
-1985
-24. Januar
-2006
-27. August
-1991
-23. September 1954
-9. Juni
-2006
-8. August
-2000
-20. Juni
-1977
-27. August
-1952
-8. September 1954
-8. September 1954
-19. September 1997
-29. März
-1971
-1. September 1978
-6. Dezember 1976
-21. Februar
-2005
-22. Juli
-1952
-14. Mai
-1987
-12. Oktober
-2010
-20. Juni
-1994
-27. Oktober
-1960
-30. Juli
-2003
-30. Juni
-2009
-14. September 1961
-8. November 1991
-8. Juni
-1995
-3. April
-2006
-3. April
-1952
-20. Oktober
-2005
-20. Oktober
-2005
-2. Dezember 2004
-23. Juli
-1973
-17. Dezember 2004
-13. Februar
-1953
-3. Mai
-1957
+Vorgesehener Grenzübertrittsort:
 
-6
+Name des Erzeugnisses und angegebene Menge:
 
-AS 1997 1515, 2007 599, 2008 41 4023, 2011 2303 und 2014 1321.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+Botanischer Name der Pflanzen:
 
-11
+Hiermit wird bescheinigt, dass die oben beschriebenen Pflanzen, Pflanzenerzeugnisse oder sonstigen geregelten Artikel aus .................... (Ursprungsvertragspartei) nach .................... (weiterversendende Vertragspartei) eingeführt worden sind und dass ihnen das Pflanzengesundheitszeugnis Nr. ........ dessen Original ◻* oder beglaubigte Kopie ◻* in der Anlage vorliegt, beigefügt war; dass sie in ihrer ursprünglichen Verpackung ◻* in einer neuen Verpackung ◻* befördert werden; dass auf-grund des ◻* ursprünglichen Pflanzengesundheitszeugnisses ◻* und einer zusätzlichen Untersuchung ◻* die obgenannten Pflanzen, Pflanzenerzeugnisse oder sonstigen reregelten Artikel als den bestehenden pflanzengesundheitlichen Vorschriften der einführenden Vertragspartei entsprechend befunden worden sind und während ihrer Einlagerung in .................... (weiterversendende Vertragspartei) keiner Gefahr eines Befalls oder einer Infizierung ausgesetzt waren.
 
-0.916.20
+- * Zutreffendes jeweils ankreuzen.
 
-Landwirtschafte Produktion
+II. Zusätzliche Erklärung
 
-Vertragsstaaten
+III. Entseuchung und/oder Desinfizierung
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
+| Datum: |  | Behandlung: |
+|---|---|---|
 
-Inkrafttreten
+Chemikalie (Wirkstoff):
 
-Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
-Eritrea
-Estland
-Europäische Union
-Fidschi
-Finnland
-Frankreich
-Gabun
-Georgien
-Ghana
-Grenada
-Griechenland
-Guatemala
-Guinea
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-Indien
-Indonesien*
-Irak
-Iran
-Irland
-Island
-Israel
-Italien
-Jamaika
-Japan
-Jemen
-Jordanien
-Kambodscha
-Kamerun
-Kanada
-Kap Verde
-Kasachstan
-Katar
-Kenia
-Kirgisistan
-Kolumbien
-Komoren
+Dauer und Temperatur:
 
-30. März
-2006 B
-23. Juni
-1952 B
-25. März
-2008 B
-9. Mai
-1956
-12. Februar
-1953
-6. April
-2001 B
-7. Dezember 2000 B
-6. Oktober
-2005 B
-10. August
-2005 B
-22. Juni
-1960 B
-20. August
-1957
-23. April
-2008 B
-8. März
-2007 B
-22. Februar
-1991 B
-27. November 1985 B
-9. Dezember 1954 B
-25. Mai
-1955
-22. Mai
-1991 B
-24. Oktober
-2007 B
-31. August
-1970 B
-6. November 1970 B
-30. Juli
-2003 B
-9. Juni
-1952
-21. Juni
-1977
-1. Juli
-1954 B
-18. September 1972 B
-31. März
-1955
-11. April
-2005 B
-3. September 1956
-3. August
-1955
-24. November 1969 B
-11. August
-1952
-20. Dezember 1990 B
-24. April
-1970 B
-10. Juni
-1952 B
-5. April
-2006 B
-10. Juli
-1953
-19. März
-1980 B
-13. September 2010 B
-8. Juni
-2006 B
-7. Mai
-1974 B
-11. Dezember 2003 B
-26. Januar
-1970
-17. Januar
-2007 B
+Konzentration:
 
-30. März
-2006
-23. Juni
-1952
-25. März
-2008
-9. Mai
-1956
-12. Februar
-1953
-6. April
-2001
-7. Dezember 2000
-6. Oktober
-2005
-10. August
-2005
-22. Juni
-1960
-20. August
-1957
-23. April
-2008
-8. März
-2007
-22. Februar
-1991
-27. November 1985
-9. Dezember 1954
-25. Mai
-1955
-22. Mai
-1991
-24. Oktober
-2007
-31. August
-1970
-6. November 1970
-30. Juli
-2003
-9. Juni
-1952
-21. Juni
-1977
-1. Juli
-1954
-18. September 1972
-31. März
-1955
-11. April
-2005
-3. September 1956
-3. August
-1955
-24. November 1969
-11. August
-1952
-20. Dezember 1990
-24. April
-1970
-10. Juni
-1952
-5. April
-2006
-10. Juli
-1953
-19. März
-1980
-13. September 2010
-8. Juni
-2006
-7. Mai
-1974
-11. Dezember 2003
-26. Januar
-1970
-17. Januar
-2007
+Sonstige Angaben:
 
-12
+| Ort der Ausstellung: |  | Name des amtl. Beauftragten: |
+|---|---|---|
+| Dienstsiegel |  | Datum: |
+|  |  | Unterschrift: |
 
-0.916.20
+Mit diesem Zeugnis wird keine finanzielle Haftung seitens des (Name des Pflanzenschutzdienstes) oder seiner Organe übernommen).**
 
-Internationales Pflanzenschutzübereinkommen
+- ** Klausel freigestellt
 
-Vertragsstaaten
+Geltungsbereich des geänderten Übereinkommens am 21. Mai 2019
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Afghanistan | 5. Juni | 2013 B | 5. Juni | 2013 |
+| Ägypten | 22. Juli | 1953 | 22. Juli | 1953 |
+| Albanien | 29. Juli | 1999 B | 29. Juli | 1999 |
+| Algerien | 1. Oktober | 1985 B | 1. Oktober | 1985 |
+| Antigua und Barbuda | 24. Januar | 2006 B | 24. Januar | 2006 |
+| Äquatorialguinea | 27. August | 1991 | 27. August | 1991 |
+| Argentinien | 23. September | 1954 B | 23. September | 1954 |
+| Armenien | 9. Juni | 2006 B | 9. Juni | 2006 |
+| Aserbaidschan | 8. August | 2000 B | 8. August | 2000 |
+| Äthiopien | 20. Juni | 1977 B | 20. Juni | 1977 |
+| Australien | 27. August | 1952 | 27. August | 1952 |
+| Nauru | 9. August | 1954 | 8. September | 1954 |
+| Norfolk-Insel | 9. August | 1954 | 8. September | 1954 |
+| Bahamas | 19. September | 1997 B | 19. September | 1997 |
+| Bahrain | 29. März | 1971 B | 29. März | 1971 |
+| Bangladesch | 1. September | 1978 B | 1. September | 1978 |
+| Barbados | 6. Dezember | 1976 B | 6. Dezember | 1976 |
+| Belarus | 21. Februar | 2005 B | 21. Februar | 2005 |
+| Belgien | 22. Juli | 1952 | 22. Juli | 1952 |
+| Belize | 14. Mai | 1987 B | 14. Mai | 1987 |
+| Benin | 12. Oktober | 2010 B | 12. Oktober | 2010 |
+| Bhutan | 20. Juni | 1994 B | 20. Juni | 1994 |
+| Bolivien | 27. Oktober | 1960 B | 27. Oktober | 1960 |
+| Bosnien und Herzegowina | 30. Juli | 2003 B | 30. Juli | 2003 |
+| Botsuana | 30. Juni | 2009 | 30. Juni | 2009 |
+| Brasilien | 14. September | 1961 | 14. September | 1961 |
+| Bulgarien | 8. November | 1991 B | 8. November | 1991 |
+| Burkina Faso | 8. Juni | 1995 B | 8. Juni | 1995 |
+| Burundi | 3. April | 2006 B | 3. April | 2006 |
+| Chile | 11. März | 1952 | 3. April | 1952 |
+| China<sup>a</sup> | 20. Oktober | 2005 B | 20. Oktober | 2005 |
+| Macau | 20. Oktober | 2005 | 20. Oktober | 2005 |
+| Cook-Inseln | 2. Dezember | 2004 B | 2. Dezember | 2004 |
+| Costa Rica | 23. Juli | 1973 | 23. Juli | 1973 |
+| Côte d’Ivoire | 17. Dezember | 2004 B | 17. Dezember | 2004 |
+| Dänemark <sup>b</sup> | 13. Februar | 1953 | 13. Februar | 1953 |
+| Deutschland | 3. Mai | 1957 | 3. Mai | 1957 |
+| Dominica | 30. März | 2006 B | 30. März | 2006 |
+| Dominikanische Republik | 23. Juni | 1952 B | 23. Juni | 1952 |
+| Dschibuti | 25. März | 2008 B | 25. März | 2008 |
+| Ecuador | 9. Mai | 1956 | 9. Mai | 1956 |
+| El Salvador | 12. Februar | 1953 | 12. Februar | 1953 |
+| Eritrea | 6. April | 2001 B | 6. April | 2001 |
+| Estland | 7. Dezember | 2000 B | 7. Dezember | 2000 |
+| Eswatini | 12. Juli | 2005 B | 12. Juli | 2005 |
+| Europäische Union | 6. Oktober | 2005 B | 6. Oktober | 2005 |
+| Fidschi | 10. August | 2005 B | 10. August | 2005 |
+| Finnland | 22. Juni | 1960 B | 22. Juni | 1960 |
+| Frankreich | 20. August | 1957 | 20. August | 1957 |
+| Gabun | 23. April | 2008 B | 23. April | 2008 |
+| Gambia | 17. November | 2016 B | 17. November | 2016 |
+| Georgien | 8. März | 2007 B | 8. März | 2007 |
+| Ghana | 22. Februar | 1991 B | 22. Februar | 1991 |
+| Grenada | 27. November | 1985 B | 27. November | 1985 |
+| Griechenland | 9. Dezember | 1954 B | 9. Dezember | 1954 |
+| Guatemala | 25. Mai | 1955 | 25. Mai | 1955 |
+| Guinea | 22. Mai | 1991 B | 22. Mai | 1991 |
+| Guinea-Bissau | 24. Oktober | 2007 B | 24. Oktober | 2007 |
+| Guyana | 31. August | 1970 B | 31. August | 1970 |
+| Haiti | 6. November | 1970 B | 6. November | 1970 |
+| Honduras | 30. Juli | 2003 B | 30. Juli | 2003 |
+| Indien | 9. Juni | 1952 | 9. Juni | 1952 |
+| Indonesien* | 21. Juni | 1977 | 21. Juni | 1977 |
+| Irak | 1. Juli | 1954 B | 1. Juli | 1954 |
+| Iran | 18. September | 1972 B | 18. September | 1972 |
+| Irland | 31. März | 1955 | 31. März | 1955 |
+| Island | 11. April | 2005 B | 11. April | 2005 |
+| Israel | 3. September | 1956 | 3. September | 1956 |
+| Italien | 3. August | 1955 | 3. August | 1955 |
+| Jamaika | 24. November | 1969 B | 24. November | 1969 |
+| Japan | 11. August | 1952 | 11. August | 1952 |
+| Jemen | 20. Dezember | 1990 B | 20. Dezember | 1990 |
+| Jordanien | 24. April | 1970 B | 24. April | 1970 |
+| Kambodscha | 10. Juni | 1952 B | 10. Juni | 1952 |
+| Kamerun | 5. April | 2006 B | 5. April | 2006 |
+| Kanada | 10. Juli | 1953 | 10. Juli | 1953 |
+| Kap Verde | 19. März | 1980 B | 19. März | 1980 |
+| Kasachstan | 13. September | 2010 B | 13. September | 2010 |
+| Katar | 8. Juni | 2006 B | 8. Juni | 2006 |
+| Kenia | 7. Mai | 1974 B | 7. Mai | 1974 |
+| Kirgisistan | 11. Dezember | 2003 B | 11. Dezember | 2003 |
+| Kolumbien | 26. Januar | 1970 | 26. Januar | 1970 |
+| Komoren | 17. Januar | 2007 B | 17. Januar | 2007 |
+| Kongo (Brazzaville) | 14. Dezember | 2004 B | 14. Dezember | 2004 |
+| Kongo (Kinshasa) | 4. Mai | 2015 B | 4. Mai | 2015 |
+| Korea (Nord-) | 25. August | 2003 B | 25. August | 2003 |
+| Korea (Süd-) | 8. Dezember | 1953 B | 8. Dezember | 1953 |
+| Kroatien | 14. Mai | 1999 B | 14. Mai | 1999 |
+| Kuba | 14. April | 1976 | 14. April | 1976 |
+| Kuwait | 12. September | 2007 B | 12. September | 2007 |
+| Laos | 28. Februar | 1955 B | 28. Februar | 1955 |
+| Lesotho | 24. Oktober | 2013 B | 24. Oktober | 2013 |
+| Lettland | 18. August | 2003 B | 18. August | 2003 |
+| Libanon | 18. September | 1970 B | 18. September | 1970 |
+| Liberia | 2. Juli | 1986 B | 2. Juli | 1986 |
+| Libyen | 9. Juli | 1970 B | 9. Juli | 1970 |
+| Litauen | 12. Januar | 2000 B | 12. Januar | 2000 |
+| Luxemburg | 13. Januar | 1955 | 13. Januar | 1955 |
+| Madagaskar | 24. Mai | 2006 B | 24. Mai | 2006 |
+| Malawi | 21. Mai | 1974 B | 21. Mai | 1974 |
+| Malaysia | 17. Mai | 1991 B | 17. Mai | 1991 |
+| Malediven | 3. Oktober | 2006 B | 3. Oktober | 2006 |
+| Mali | 31. August | 1987 B | 31. August | 1987 |
+| Malta | 13. Mai | 1975 B | 13. Mai | 1975 |
+| Marokko | 12. Oktober | 1972 B | 12. Oktober | 1972 |
+| Mauretanien | 29. April | 2002 B | 29. April | 2002 |
+| Mauritius | 11. Juni | 1971 B | 11. Juni | 1971 |
+| Mexiko | 26. Mai | 1976 B | 26. Mai | 1976 |
+| Mikronesien | 6. Juli | 2007 B | 6. Juli | 2007 |
+| Moldau | 25. Januar | 2001 B | 25. Januar | 2001 |
+| Mongolei | 26. Mai | 2009 B | 26. Mai | 2009 |
+| Montenegro | 27. Juli | 2009 B | 27. Juli | 2009 |
+| Mosambik | 15. Mai | 2008 B | 15. Mai | 2008 |
+| Myanmar | 26. Mai | 2006 B | 26. Mai | 2006 |
+| Namibia | 23. Februar | 2007 B | 23. Februar | 2007 |
+| Nepal | 8. Mai | 2006 B | 8. Mai | 2006 |
+| Neuseeland | 16. September | 1952 | 16. September | 1952 |
+| Nicaragua | 2. August | 1956 B | 2. August | 1956 |
+| Niederlande | 29. Oktober | 1954 | 29. Oktober | 1954 |
+| Niger | 4. Juni | 1985 B | 4. Juni | 1985 |
+| Nigeria | 17. August | 1993 B | 17. August | 1993 |
+| Niue | 27. Oktober | 2005 B | 27. Oktober | 2005 |
+| Nordmazedonien | 9. August | 2004 B | 9. August | 2004 |
+| Norwegen | 23. April | 1956 B | 23. April | 1956 |
+| Oman | 23. Januar | 1989 B | 23. Januar | 1989 |
+| Österreich | 22. Oktober | 1952 | 22. Oktober | 1952 |
+| Pakistan | 10. November | 1954 B | 10. November | 1954 |
+| Palau | 23. Juni | 2006 B | 23. Juni | 2006 |
+| Panama | 14. Februar | 1968 B | 14. Februar | 1968 |
+| Papua-Neuguinea | 1. Juni | 1976 B | 1. Juni | 1976 |
+| Paraguay | 5. April | 1968 B | 5. April | 1968 |
+| Peru | 1. Juli | 1975 | 1. Juli | 1975 |
+| Philippinen | 3. Dezember | 1953 | 3. Dezember | 1953 |
+| Polen | 29. Mai | 1996 B | 29. Mai | 1996 |
+| Portugal | 20. Oktober | 1955 | 20. Oktober | 1955 |
+| Ruanda | 26. August | 2008 B | 26. August | 2008 |
+| Rumänien* | 17. November | 1971 B | 17. November | 1971 |
+| Russland | 24. April | 1956 B | 24. April | 1956 |
+| Salomoninseln | 18. Oktober | 1978 B | 18. Oktober | 1978 |
+| Sambia | 24. Juni | 1986 B | 24. Juni | 1986 |
+| Samoa | 2. März | 2005 B | 2. März | 2005 |
+| São Tomé und Príncipe | 7. April | 2006 B | 7. April | 2006 |
+| Saudi-Arabien | 7. August | 2000 | 7. August | 2000 |
+| Schweden | 30. Mai | 1952 | 30. Mai | 1952 |
+| Schweiz | 26. September | 1996 | 26. September | 1996 |
+| Senegal | 3. März | 1975 B | 3. März | 1975 |
+| Serbien | 11. Februar | 1955 | 11. Februar | 1955 |
+| Seychellen | 31. Oktober | 1996 | 31. Oktober | 1996 |
+| Sierra Leone | 23. Juni | 1981 B | 23. Juni | 1981 |
+| Simbabwe | 30. November | 2012 B | 30. November | 2012 |
+| Singapur | 18. August | 2010 B | 18. August | 2010 |
+| Slowakei | 24. März | 2006 B | 24. März | 2006 |
+| Slowenien | 27. Mai | 1998 B | 27. Mai | 1998 |
+| Spanien | 18. Februar | 1952 | 3. April | 1952 |
+| Sri Lanka | 3. April | 1952 | 3. April | 1952 |
+| St. Kitts und Nevis | 17. April | 1990 B | 17. April | 1990 |
+| St. Lucia | 23. Oktober | 2002 B | 23. Oktober | 2002 |
+| St. Vincent und die Grenadinen | 15. November | 2001 B | 15. November | 2001 |
+| Südafrika | 21. September | 1956 | 21. September | 1956 |
+| Sudan | 16. Juli | 1971 B | 16. Juli | 1971 |
+| Südsudan | 6. Dezember | 2013 B | 6. Dezember | 2013 |
+| Suriname | 22. April | 1977 N | 25. November | 1975 |
+| Syrien | 5. November | 2003 B | 5. November | 2003 |
+| Tadschikistan | 4. Oktober | 2010 B | 4. Oktober | 2010 |
+| Tansania | 21. Februar | 2005 B | 21. Februar | 2005 |
+| Thailand | 16. August | 1978 | 16. August | 1978 |
+| Togo | 2. April | 1986 B | 2. April | 1986 |
+| Tonga | 23. November | 2005 B | 23. November | 2005 |
+| Trinidad und Tobago | 30. Juni | 1970 B | 30. Juni | 1970 |
+| Tschad | 15. März | 2004 B | 15. März | 2004 |
+| Tschechische Republik | 6. April | 1994 N | 1. Januar | 1993 |
+| Tunesien | 22. Juli | 1971 B | 22. Juli | 1971 |
+| Türkei | 29. Juli | 1988 B | 29. Juli | 1988 |
+| Tuvalu | 15. Dezember | 2006 B | 15. Dezember | 2006 |
+| Uganda | 29. August | 2007 B | 29. August | 2007 |
+| Ukraine | 31. Mai | 2006 B | 31. Mai | 2006 |
+| Ungarn | 17. Mai | 1960 B | 17. Mai | 1960 |
+| Uruguay | 15. Juli | 1970 | 15. Juli | 1970 |
+| Vanuatu | 2. August | 2007 B | 2. August | 2007 |
+| Venezuela | 12. Mai | 1966 B | 12. Mai | 1966 |
+| Vereinigte Arabische Emirate | 2. April | 2001 B | 2. April | 2001 |
+| Vereinigte Staaten | 18. August | 1972 | 18. August | 1972 |
+| Alle Gebiete, deren internationale Beziehungen von den Vereinigten Staaten wahrgenommen werden | 18. August | 1972 | 17. September | 1972 |
+| Vereinigtes Königreich | 7. September | 1953 | 7. September | 1953 |
+| Guernsey | 9. März | 1966 | 8. April | 1966 |
+| Insel Man | 1. Oktober | 1953 | 1. Oktober | 1953 |
+| Jersey | 1. Oktober | 1953 | 31. Oktober | 1953 |
+| Vietnam | 22. Februar | 2005 B | 22. Februar | 2005 |
+| Zentralafrikanische Republik | 27. Oktober | 2004 B | 27. Oktober | 2004 |
+| Zypern | 11. Februar | 1999 B | 11. Februar | 1999 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO) http://www.fao.org/legal/treaties/treaties-under-article-xiv/en/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.<sup>b</sup> Der geänderte Text des Übereinkommens (1997) gilt nicht für Grönland und die Färöer. |  |  |  |  |
 
-Inkrafttreten
-
-Kongo (Brazzaville)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
-Laos
-Lesotho
-Lettland
-Libanon
-Liberia
-Libyen
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
-Malta
-Marokko
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko
-Mikronesien
-Moldau
-Mongolei
-Montenegro
-Mosambik
-Myanmar
-Namibia
-Nepal
-Neuseeland
-Nicaragua
-Niederlande
-Niger
-Nigeria
-Niue
-Norwegen
-Oman
-Österreich
-Pakistan
-Palau
-
-14. Dezember 2004 B
-25. August
-2003 B
-8. Dezember 1953 B
-14. Mai
-1999 B
-14. April
-1976
-7. März
-2006 B
-28. Februar
-1955 B
-24. Oktober
-2013 B
-18. August
-2003 B
-18. September 1970 B
-2. Juli
-1986 B
-9. Juli
-1970 B
-12. Januar
-2000 B
-13. Januar
-1955
-24. Mai
-2006 B
-21. Mai
-1974 B
-17. Mai
-1991 B
-3. Oktober
-2006 B
-31. August
-1987 B
-13. Mai
-1975 B
-12. Oktober
-1972 B
-29. April
-2002 B
-11. Juni
-1971 B
-9. August
-2004 B
-26. Mai
-1976 B
-6. Juli
-2007 B
-25. Januar
-2001 B
-26. Mai
-2009 B
-27. Juli
-2009 B
-15. Mai
-2008 B
-26. Mai
-2006 B
-23. Februar
-2007 B
-8. Mai
-2006 B
-16. September 1952
-2. August
-1956 B
-29. Oktober
-1954
-4. Juni
-1985 B
-17. August
-1993 B
-27. Oktober
-2005 B
-23. April
-1956 B
-23. Januar
-1989 B
-22. Oktober
-1952
-10. November 1954 B
-23. Juni
-2006 B
-
-14. Dezember 2004
-25. August
-2003
-8. Dezember 1953
-14. Mai
-1999
-14. April
-1976
-7. März
-2006
-28. Februar
-1955
-24. Oktober
-2013
-18. August
-2003
-18. September 1970
-2. Juli
-1986
-9. Juli
-1970
-12. Januar
-2000
-13. Januar
-1955
-24. Mai
-2006
-21. Mai
-1974
-17. Mai
-1991
-3. Oktober
-2006
-31. August
-1987
-13. Mai
-1975
-12. Oktober
-1972
-29. April
-2002
-11. Juni
-1971
-9. August
-2004
-26. Mai
-1976
-6. Juli
-2007
-25. Januar
-2001
-26. Mai
-2009
-27. Juli
-2009
-15. Mai
-2008
-26. Mai
-2006
-23. Februar
-2007
-8. Mai
-2006
-16. September 1952
-2. August
-1956
-29. Oktober
-1954
-4. Juni
-1985
-17. August
-1993
-27. Oktober
-2005
-23. April
-1956
-23. Januar
-1989
-22. Oktober
-1952
-10. November 1954
-23. Juni
-2006
-13
-
-0.916.20
-
-Landwirtschafte Produktion
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien*
-Russland
-Salomoninseln
-Sambia
-Samoa
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Südsudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-
-14. Februar
-1968 B
-1. Juni
-1976 B
-5. April
-1968 B
-1. Juli
-1975
-3. Dezember 1953
-29. Mai
-1996 B
-20. Oktober
-1955
-26. August
-2008 B
-17. November 1971 B
-24. April
-1956 B
-18. Oktober
-1978 B
-24. Juni
-1986 B
-2. März
-2005 B
-7. April
-2006 B
-7. August
-2000
-30. Mai
-1952
-26. September 1996
-3. März
-1975 B
-11. Februar
-1955
-31. Oktober
-1996
-23. Juni
-1981 B
-30. November 2012 B
-18. August
-2010 B
-24. März
-2006 B
-27. Mai
-1998 B
-18. Februar
-1952
-3. April
-1952
-17. April
-1990 B
-23. Oktober
-2002 B
-15. November 2001 B
-21. September 1956
-16. Juli
-1971 B
-6. Dezember 2013 B
-22. April
-1977 N
-12. Juli
-2005 B
-5. November 2003 B
-4. Oktober
-2010 B
-21. Februar
-2005 B
-16. August
-1978
-2. April
-1986 B
-23. November 2005 B
-30. Juni
-1970 B
-15. März
-2004 B
-6. April
-1994 N
-
-14. Februar
-1968
-1. Juni
-1976
-5. April
-1968
-1. Juli
-1975
-3. Dezember 1953
-29. Mai
-1996
-20. Oktober
-1955
-26. August
-2008
-17. November 1971
-24. April
-1956
-18. Oktober
-1978
-24. Juni
-1986
-2. März
-2005
-7. April
-2006
-7. August
-2000
-30. Mai
-1952
-26. September 1996
-3. März
-1975
-11. Februar
-1955
-31. Oktober
-1996
-23. Juni
-1981
-30. November 2012
-18. August
-2010
-24. März
-2006
-27. Mai
-1998
-3. April
-1952
-3. April
-1952
-17. April
-1990
-23. Oktober
-2002
-15. November 2001
-21. September 1956
-16. Juli
-1971
-6. Dezember 2013
-25. November 1975
-12. Juli
-2005
-5. November 2003
-4. Oktober
-2010
-21. Februar
-2005
-16. August
-1978
-2. April
-1986
-23. November 2005
-30. Juni
-1970
-15. März
-2004
-1. Januar
-1993
-
-14
-
-0.916.20
-
-Internationales Pflanzenschutzübereinkommen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Tunesien
-22. Juli
-1971 B
-Türkei
-29. Juli
-1988 B
-Tuvalu
-15. Dezember 2006 B
-Uganda
-29. August
-2007 B
-Ukraine
-31. Mai
-2006 B
-Ungarn
-17. Mai
-1960 B
-Uruguay
-15. Juli
-1970
-Vanuatu
-2. August
-2007 B
-Venezuela
-12. Mai
-1966 B
-Vereinigte Arabische Emirate
-2. April
-2001 B
-Vereinigte Staaten
-18. August
-1972
-Alle Gebiete, deren internationale
-Beziehungen von den
-Vereinigten Staaten
-wahrgenommen werden
-18. August
-1972
-Vereinigtes Königreich
-7. September 1953
-Guernsey
-9. März
-1966
-Insel Man
-1. Oktober
-1953
-Jersey
-1. Oktober
-1953
-Vietnam
-22. Februar
-2005 B
-Zentralafrikanische Republik
-27. Oktober
-2004 B
-Zypern
-11. Februar
-1999 B
-*
-
-a
-b
-
-Inkrafttreten
-
-22. Juli
-1971
-29. Juli
-1988
-15. Dezember 2006
-29. August
-2007
-31. Mai
-2006
-17. Mai
-1960
-15. Juli
-1970
-2. August
-2007
-12. Mai
-1966
-2. April
-2001
-18. August
-1972
-
-17. September 1972
-7. September 1953
-8. April
-1966
-1. Oktober
-1953
-31. Oktober
-1953
-22. Februar
-2005
-27. Oktober
-2004
-11. Februar
-1999
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO): www.fao.org/legal eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
-Der geänderte Text des Übereink. (1997) gilt nicht für Grönland und die Färöer.
-
-15
-
-0.916.20
-
-16
-
-Landwirtschafte Produktion
+[^1]: AS 1997 1514; BBl 1995 IV 629
+[^2]: Am 2. Oktober 2005 ist das revidierte Übereinkommen nach Artikel XIII Absatz 4 des Übereinkommens vom 6. Dezember 1951 für alle Vertragsparteien unabhängig vom Datum ihres Beitritts in Kraft getreten (AS 1997 1515).
+[^3]: BS 14 188. AS 1954 316
+[^4]: AS 11 338. AS 1954 316
