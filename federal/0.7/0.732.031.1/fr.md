@@ -4,8 +4,8 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Amendement du 8 juillet 2005 de la Convention du 26 octobre 1979 sur la protection physique des matières nucléaires"
 lang: "fr"
-version: "2017-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20170405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20170405-fr-pdf-a.pdf"
+version: "2018-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20180315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20180315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entré en vigueur pour la Suisse le 8 mai 2016
 
-(Etat le 5 avril 2017)
+(Etat le 15 mars 2018)
 
 1. Le Titre de la Convention sur la protection physique des matières nucléaires2,
 adoptée le 26 octobre 1979 (ci-après dénommée «la Convention») est remplacé par
@@ -90,6 +90,7 @@ de l’Etat possédant de telles matières nucléaires et installations nucléai
 entendu que lesdites matières et installations font et continueront de faire l’objet
 d’une protection physique rigoureuse,
 sont convenus de ce qui suit:
+
 3. Dans l’art. premier de la Convention, après le par. c) sont ajoutés deux nouveaux
 paragraphes libellés comme suit:
 d)
@@ -542,7 +543,9 @@ gray/heure (100 rads/heure) à 1 mètre de distance sans écran.
 
 Energie nucléaire
 
-Champ d’application le 5 avril 20174
+Champ d’application le 15 mars 20184
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -559,7 +562,9 @@ Australie
 Autriche
 Azerbaïdjan
 Bahreïn
+Bangladesh
 Belgique*
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Bulgarie
@@ -574,19 +579,17 @@ Communauté européenne de
 l’énergie atomique
 (CEEA/EURATOM)
 Corée (Sud)
+Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
-Côte d’Ivoire
-Danemark* a
+Danemark*
+Groënland
+Iles Féroé
 Djibouti
 El Salvador
 Emirats arabes unis
-Espagne
-Estonie
-Etats-Unis
-Fidji
-Finlande
-France
+Equateur
 
 26 avril
 25 avril
@@ -599,7 +602,9 @@ France
 18 septembre
 31 mars
 9 juin
+4 juillet
 22 janvier
+18 septembre
 21 juin
 15 septembre
 17 mars
@@ -622,7 +627,9 @@ France
 2006
 2016
 2010
+2017
 2013
+2017
 2010
 2015
 2006
@@ -645,7 +652,9 @@ France
 8 mai
 8 mai
 8 mai
+4 juillet
 8 mai
+18 septembre
 8 mai
 8 mai
 8 mai
@@ -668,7 +677,9 @@ France
 2016
 2016
 2016
+2017
 2016
+2017
 2016
 2016
 2016
@@ -682,75 +693,65 @@ France
 
 16 décembre
 29 mai
+4 mai
+10 février
 11 septembre
 16 septembre
-10 février
 19 mai
+24 octobre
+24 octobre
 22 avril
 20 décembre
 31 juillet
-9 novembre
-24 février
-31 juillet
-22 juin
-17 juin
-1er février
+27 septembre
 
 2015 A
 2014
+2017
+2016
 2006
 2013
-2016
 2010
+2017
+2017
 2014
 2016
 2009
-2007
-2009
-2015
-2008
-2011
-2013
+2017
 
 8 mai
 8 mai
+4 mai
 8 mai
 8 mai
 8 mai
 8 mai
+24 octobre
+24 octobre
 8 mai
 20 décembre
 8 mai
-8 mai
-8 mai
-8 mai
-8 mai
-8 mai
-8 mai
+27 septembre
 
 2016
 2016
+2017
 2016
 2016
 2016
 2016
+2017
+2017
 2016
 2016
 2016
-2016
-2016
-2016
-2016
-2016
-2016
+2017
 
 4
 
 12
 
-Entrée en vigueur
-
-RO 2016 1487, 2017 2541.
+RO 2016 1487, 2017 2541. 2018 1203.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -761,6 +762,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Espagne
+Estonie
+Etats-Unis
+Fidji
+Finlande
+France
 Gabon
 Ghana
 Grèce
@@ -794,19 +801,19 @@ Maroc
 Mauritanie
 Mexique
 Moldova
+Monaco
 Monténégro
 Myanmar
+Namibie
 Nauru
 Nicaragua
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande*
-Ouzbékistan
-Pakistan
-Paraguay
-Pays-Bas b
 
+9 novembre
+24 février
+31 juillet
+22 juin
+17 juin
+1er février
 20 mars
 12 décembre
 13 décembre
@@ -840,23 +847,23 @@ Pays-Bas b
 28 février
 1er août
 22 décembre
+18 septembre
 1er avril
 6 décembre
+16 août
 14 juin
 8 avril
-28 mai
-4 mai
-20 août
-18 mars
-7 février
-24 mars
-11 mars
-17 avril
 
 0.732.031.1
 
 Entrée en vigueur
 
+2007
+2009
+2015
+2008
+2011
+2013
 2008
 2012
 2011
@@ -890,19 +897,19 @@ Entrée en vigueur
 2008
 2012
 2008
+2017
 2016
 2016
+2017
 2010
 2016
-2009
-2007
-2009
-2016
-2013
-2016
-2016
-2011
 
+8 mai
+8 mai
+8 mai
+8 mai
+8 mai
+8 mai
 8 mai
 8 mai
 8 mai
@@ -936,16 +943,10 @@ Entrée en vigueur
 8 mai
 8 mai
 8 mai
+18 septembre
 8 mai
 5 janvier
-8 mai
-8 mai
-8 mai
-8 mai
-8 mai
-8 mai
-8 mai
-8 mai
+16 août
 8 mai
 8 mai
 
@@ -975,6 +976,12 @@ Entrée en vigueur
 2016
 2016
 2016
+2016
+2016
+2016
+2016
+2016
+2016
 2017
 2016
 2016
@@ -982,16 +989,10 @@ Entrée en vigueur
 2016
 2016
 2016
-2016
 2017
 2016
-2016
-2016
-2016
-2016
-2016
-2016
-2016
+2017
+2017
 2016
 2016
 13
@@ -1005,6 +1006,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande*
+Ouzbékistan
+Pakistan
+Palestine
+Paraguay
+Pays-Bas a
 Pologne
 Portugal
 Pérou
@@ -1017,6 +1027,7 @@ République dominicaine
 République tchèque
 Saint-Marin
 Sainte-Lucie
+Sénégal
 Serbie
 Seychelles
 Singapour
@@ -1033,6 +1044,15 @@ Ukraine
 Uruguay
 Vietnam
 
+28 mai
+4 mai
+20 août
+18 mars
+7 février
+24 mars
+11 janvier
+11 mars
+17 avril
 1er juin
 26 novembre
 27 mars
@@ -1045,6 +1065,7 @@ Vietnam
 30 décembre
 18 février
 8 novembre
+18 juillet
 30 mars
 9 janvier
 22 octobre
@@ -1063,6 +1084,15 @@ Vietnam
 
 Entrée en vigueur
 
+2009
+2007
+2009
+2016
+2013
+2016
+2018
+2016
+2011
 2007
 2010
 2014
@@ -1075,6 +1105,7 @@ Entrée en vigueur
 2010
 2015
 2012
+2017
 2016
 2006
 2014
@@ -1097,12 +1128,22 @@ Entrée en vigueur
 8 mai
 8 mai
 8 mai
+10 février
 8 mai
 8 mai
 8 mai
 8 mai
 8 mai
 8 mai
+8 mai
+8 mai
+8 mai
+8 mai
+8 mai
+8 mai
+8 mai
+8 mai
+18 juillet
 8 mai
 8 mai
 8 mai
@@ -1125,12 +1166,22 @@ Entrée en vigueur
 2016
 2016
 2016
+2018
 2016
 2016
 2016
 2016
 2016
 2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2017
 2016
 2016
 2016
@@ -1150,9 +1201,8 @@ Entrée en vigueur
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA) www.iaea.org/Publications/Documents/Conventions/ ou obtenus à la Direction du
+(AIEA) www.iaea.org/Publications/Documents/Conventions ou obtenus à la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-a La modification ne s’applique ni au Groënland ni aux Iles Féroé.
-b Pour la partie européenne des Pays-Bas.
+a Pour la partie européenne des Pays-Bas.
 
 14

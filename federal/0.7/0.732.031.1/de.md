@@ -4,25 +4,25 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Änderung vom 8. Juli 2005 des Übereinkommens vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial"
 lang: "de"
-version: "2017-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20170405/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20170405-de-pdf-a.pdf"
+version: "2018-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20180315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20180315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.732.031.1
 
 Änderung des Übereinkommens vom 26. Oktober 1979
 über den physischen Schutz von Kernmaterial
 Abgeschlossen in Wien am 8. Juli 2005
-Von der Bundesversammlung genehmigt am 13. Juni 20082
+Von der Bundesversammlung genehmigt am 13. Juni 20081
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 8. Mai 2016
 
-(Stand am 5. April 2017)
+(Stand am 15. März 2018)
 
-1. Der Titel des am 26. Oktober 19793 angenommenen Übereinkommens über den
+1. Der Titel des am 26. Oktober 19792 angenommenen Übereinkommens über den
 physischen Schutz von Kernmaterial (im Folgenden als «Übereinkommen» bezeichnet) wird durch folgenden Titel ersetzt:
 Übereinkommen über den physischen Schutz von Kernmaterial
 und Kernanlagen
@@ -34,23 +34,20 @@ Kernenergie für friedliche Zwecke und ihres berechtigten Interesses an den mög
 erleichtern,
 eingedenk dessen, dass der physische Schutz für den Schutz der öffentlichen Gesundheit und Sicherheit, den Umweltschutz und die nationale und internationale
 Sicherheit von entscheidender Bedeutung ist,
-eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen betreffend
+eingedenk der Ziele und Grundsätze der Charta3 der Vereinten Nationen betreffend
 die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die Förderung guter Nachbarschaft, freundschaftlicher Beziehungen und der Zusammenarbeit
 zwischen den Staaten,
 in der Erwägung, dass nach Artikel 2 Absatz 4 der Charta der Vereinten Nationen
 «alle Mitglieder in ihren internationalen Beziehungen jede gegen die territoriale
 Unversehrtheit oder die politische Unabhängigkeit eines Staates gerichtete oder
+sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder Anwendung von Gewalt» unterlassen,
+
 AS 2016 1487; BBl 2008 1153
 1
-Übersetzung des französischen Originaltexts:
-Mit Deutschland (D) und Österreich (A) abgestimmte Übersetzung des französischen
-Originaltexts. Abweichungen in den jeweiligen nationalen Übersetzungen sind bei ihrem
-ersten Erscheinen gekennzeichnet.
-2
 AS 2016 1485
-3
+2
 SR 0.732.031
-4
+3
 SR 0.120, A: «Satzung».
 
 1
@@ -59,10 +56,9 @@ SR 0.120, A: «Satzung».
 
 Kernenergie
 
-sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder Anwendung von Gewalt» unterlassen,
 unter Hinweis auf die Erklärung über Massnahmen zur Beseitigung des internationalen Terrorismus in der Anlage zu der Resolution der Generalversammlung 49/60
 vom 9. Dezember 1994,
-in dem Wunsch, die möglichen Gefahren des unerlaubten Handels5 mit Kernmaterial, der rechtswidrigen Aneignung und Verwendung solchen Materials und von
+in dem Wunsch, die möglichen Gefahren des unerlaubten Handels4 mit Kernmaterial, der rechtswidrigen Aneignung und Verwendung solchen Materials und von
 Sabotageakten gegen Kernmaterial und Kernanlagen abzuwenden, und in Anbetracht dessen, dass der physische Schutz gegen solche Handlungen ein immer
 grösseres nationales und internationales Anliegen ist,
 tief besorgt über die weltweite Eskalation aller Arten und Erscheinungsformen
@@ -79,7 +75,7 @@ zu ergreifen oder bereits bestehende derartige Massnahmen zu verstärken,
 in dem Wunsch, die weitere internationale Zusammenarbeit zur Festlegung wirksamer Massnahmen für den physischen Schutz von Kernmaterial und Kernanlagen im
 Einklang mit dem innerstaatlichen Recht eines jeden Vertragsstaats und mit diesem
 Übereinkommen zu verstärken,
-überzeugt, dass dieses Übereinkommen die sichere Nutzung, Lagerung und Beförderung von Kernmaterial und den sicheren Betrieb von Kernanlagen ergänzen sollte6,
+überzeugt, dass dieses Übereinkommen die sichere Nutzung, Lagerung und Beförderung von Kernmaterial und den sicheren Betrieb von Kernanlagen ergänzen sollte5,
 in Anerkennung dessen, dass es auf internationaler Ebene ausgearbeitete Empfehlungen für den physischen Schutz gibt, die von Zeit zu Zeit auf den neuesten Stand
 gebracht werden und richtungweisend darin sein können, wie mit gegenwärtigen
 Möglichkeiten ein wirksamer physischer Schutz erreicht werden kann,
@@ -89,8 +85,8 @@ ausgehend, dass solches Material und solche Anlagen einem strikten physischen
 Schutz untersteht und weiterhin unterstehen wird,
 sind wie folgt übereingekommen:
 
+4
 5
-6
 
 2
 
@@ -101,7 +97,7 @@ Physischer Schutz von Kernmaterial. Änd. des Übereink.
 
 0.732.031.1
 
-3. In Artikel 1 des Übereinkommens werden nach Buchstabe7 c zwei neue Buchstaben wie folgt angefügt:
+3. In Artikel 1 des Übereinkommens werden nach Buchstabe6 c zwei neue Buchstaben wie folgt angefügt:
 d)
 
 «Kernanlage» eine Anlage (einschliesslich dazugehöriger Gebäude und Ausrüstung), in der die Herstellung, Verarbeitung, Verwendung, Handhabung,
@@ -136,7 +132,7 @@ ausdrücklich übernommenen Verpflichtungen ist dieses Übereinkommen nicht so
 auszulegen, als berühre es die souveränen Rechte eines Staates.
 4. a)
 
-7
+6
 
 Dieses Übereinkommen berührt nicht die sonstigen Rechte, Verpflichtungen
 und Verantwortlichkeiten, die sich für Vertragsstaaten aus dem Völkerrecht,
@@ -198,13 +194,13 @@ die radiologischen Folgen von Sabotageakten zu mildern oder auf ein Mindestmass 
 
 2. Bei der Durchführung des Absatzes 1 wird jeder Vertragsstaat:
 
-8
+7
 
 4
 
 a)
 
-einen Rahmen für Gesetzgebung und Vollzug8 zur Regelung des physischen
+einen Rahmen für Gesetzgebung und Vollzug7 zur Regelung des physischen
 Schutzes schaffen und aufrechterhalten;
 
 b)
@@ -237,7 +233,7 @@ Materials, bis die Verantwortung gegebenenfalls einem anderen Staat ordnungsgem�
 Grundsatz C: Rahmen für Gesetzgebung und Vollzug
 Der Staat ist verantwortlich für die Schaffung und Aufrechterhaltung eines Rahmens
 für Gesetzgebung und Vollzug zur Regelung des physischen Schutzes. Dieser Rahmen soll die Schaffung anzuwendender Vorschriften für den physischen Schutz
-vorsehen und ein System zur Bewertung und Bewilligung9 oder sonstige Verfahren
+vorsehen und ein System zur Bewertung und Bewilligung8 oder sonstige Verfahren
 zur Erteilung von Ermächtigungen enthalten. Dieser Rahmen soll ein System zur
 Überprüfung von Kernanlagen und des Nukleartransports enthalten, um feststellen
 zu können, ob anzuwendende Vorschriften und die Bestimmungen der Bewilligung
@@ -248,12 +244,12 @@ entsprechenden Befugnissen, Zuständigkeiten, Finanzmitteln und Personal ausgest
 treffen, um die tatsächliche Unabhängigkeit zwischen den Aufgaben der zuständigen
 Behörde des Staates und den Aufgaben anderer Stellen, die für die Förderung oder
 Nutzung von Kernenergie verantwortlich sind, zu gewährleisten.
-Grundsatz E: Verantwortung des Bewilligungsinhabers10
+Grundsatz E: Verantwortung des Bewilligungsinhabers9
 Die Verantwortlichkeiten für die Durchführung der verschiedenen Elemente des
 physischen Schutzes innerhalb eines Staates sollen klar festgelegt werden. Der Staat
 soll sicherstellen, dass die Verantwortung für die Durchführung des physischen
+8
 9
-10
 
 D: «Genehmigung».
 D: «Genehmigungsinhabers».
@@ -509,7 +505,7 @@ ist dieses Übereinkommen nicht so auszulegen, als sei dieser Vertragsstaat gen�
 Informationen über das sich aus einer solchen Straftat ergebende Strafverfahren zur
 Verfügung zu stellen.
 13. Artikel 16 des Übereinkommens wird durch folgenden Wortlaut ersetzt:
-1. Der Depositar11 beruft fünf Jahre nach Inkrafttreten der am 8. Juli 2005 angenommenen Änderung eine Konferenz der Vertragsstaaten zur Überprüfung der
+1. Der Depositar10 beruft fünf Jahre nach Inkrafttreten der am 8. Juli 2005 angenommenen Änderung eine Konferenz der Vertragsstaaten zur Überprüfung der
 Durchführung des Übereinkommens und seiner Zweckdienlichkeit im Hinblick auf
 die Präambel, den gesamten operativen Teil und die Anhänge im Licht der dann
 herrschenden Umstände ein.
@@ -526,7 +522,7 @@ unbestrahlt in Kategorie I oder II eingestuft wurde, kann um eine Kategorie heru
 werden, wenn die Strahlung des Brennstoffs unabgeschirmt in einem Meter Abstand mehr als
 1 Gray/Stunde (100 rad/h) beträgt.
 
-11
+10
 
 A, D: «Verwahrer».
 
@@ -536,7 +532,7 @@ A, D: «Verwahrer».
 
 Kernenergie
 
-Geltungsbereich am 5. April 201712
+Geltungsbereich am 15. März 201811
 Vertragsstaaten
 
 Ratifikation
@@ -553,18 +549,24 @@ Armenien
 Aserbaidschan
 Australien
 Bahrain
+Bangladesch
 Belgien*
+Bolivien
 Bosnien und Herzegowina
 Botsuana
 Bulgarien
 Burkina Faso
 Chile
 China
+Costa Rica
 Côte d’Ivoire
+Dänemark*
+Färöer
+Grönland
 Deutschland
 Dominikanische Republik
 Dschibuti
-Dänemark* a
+Ecuador
 El Salvador
 Estland
 Europäische Atomgemeinschaft
@@ -579,13 +581,7 @@ Griechenland
 Indien
 Indonesien
 Irland
-Island
-Israel*
-Italien
-Jamaika
-Japan
-Jordanien
-12
+11
 
 12
 
@@ -603,8 +599,11 @@ Jordanien
 2008
 9. Juni
 2010
+4. Juli
+2017
 22. Januar
 2013
+18. September 2017
 21. Juni
 2010
 15. September 2015
@@ -615,15 +614,22 @@ Jordanien
 12. März
 2009
 14. September 2009
+4. Mai
+2017
 10. Februar
 2016
+19. Mai
+2010
+24. Oktober
+2017
+24. Oktober
+2017
 21. Oktober
 2010
 22. September 2014
 22. April
 2014
-19. Mai
-2010
+27. September 2017
 20. Dezember 2016
 24. Februar
 2009
@@ -644,6 +650,11 @@ Jordanien
 2016
 8. Mai
 2016
+4. Juli
+2017
+8. Mai
+2016
+18. September 2017
 8. Mai
 2016
 8. Mai
@@ -656,18 +667,23 @@ Jordanien
 2016
 8. Mai
 2016
+4. Mai
+2017
+8. Mai
+2016
+8. Mai
+2016
+24. Oktober
+2017
+24. Oktober
+2017
 8. Mai
 2016
 8. Mai
 2016
 8. Mai
 2016
-8. Mai
-2016
-8. Mai
-2016
-8. Mai
-2016
+27. September 2017
 20. Dezember 2016
 8. Mai
 2016
@@ -689,25 +705,7 @@ Jordanien
 27. Mai
 2010
 22. September 2014
-27. Oktober
-2015
-16. März
-2012
-8. Juli
-2015
-10. Januar
-2014
-27. Juni
-2014
-7. Oktober
-2009
 
-8. Mai
-8. Mai
-8. Mai
-8. Mai
-8. Mai
-8. Mai
 8. Mai
 8. Mai
 8. Mai
@@ -731,15 +729,8 @@ Jordanien
 2016
 2016
 2016
-2016
-2016
-2016
-2016
-2016
-2016
 
-AS 2016 1487 und 2017 2541. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2016 1487, 2017 2541 und 2018 1203. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.732.031.1
 
@@ -753,6 +744,12 @@ Inkrafttreten
 
 Beitritt (B)
 
+Island
+Israel*
+Italien
+Jamaika
+Japan
+Jordanien
 Kamerun
 Kanada
 Kasachstan
@@ -779,25 +776,31 @@ Mauretanien
 Mazedonien
 Mexiko
 Moldau
+Monaco
 Montenegro
 Myanmar
+Namibia
 Nauru
 Neuseeland*
 Nicaragua
-Niederlande b
+Niederlande a
 Niger
 Nigeria
 Norwegen
 Österreich
-Pakistan
-Paraguay
-Peru
-Polen
-Portugal
-Rumänien
-Russland
-San Marino
 
+27. Oktober
+2015
+16. März
+2012
+8. Juli
+2015
+10. Januar
+2014
+27. Juni
+2014
+7. Oktober
+2009
 1. April
 2016
 3. Dezember 2013
@@ -839,9 +842,12 @@ San Marino
 1. August
 2012
 22. Dezember 2008
+18. September 2017
 1. April
 2016
 6. Dezember 2016
+16. August
+2017
 14. Juni
 2010
 18. März
@@ -857,21 +863,19 @@ San Marino
 20. August
 2009
 18. September 2006
-24. März
-2016
-11. März
-2016
-27. März
-2014
-1. Juni
-2007
-26. November 2010
-6. Februar
-2007
-19. September 2008
-18. Februar
-2015
 
+8. Mai
+2016
+8. Mai
+2016
+8. Mai
+2016
+8. Mai
+2016
+8. Mai
+2016
+8. Mai
+2016
 8. Mai
 2016
 8. Mai
@@ -923,26 +927,13 @@ San Marino
 2016
 8. Mai
 2016
+18. September 2017
 8. Mai
 2016
 5. Januar
 2017
-8. Mai
-2016
-8. Mai
-2016
-8. Mai
-2016
-8. Mai
-2016
-8. Mai
-2016
-8. Mai
-2016
-8. Mai
-2016
-8. Mai
-2016
+16. August
+2017
 8. Mai
 2016
 8. Mai
@@ -973,9 +964,19 @@ Inkrafttreten
 
 Beitritt (B)
 
+Pakistan
+Palästina
+Paraguay
+Peru
+Polen
+Portugal
+Rumänien
+Russland
+San Marino
 Saudi-Arabien
 Schweden
 Schweiz
+Senegal
 Serbien
 Seychellen
 Singapur
@@ -1000,12 +1001,30 @@ Insel Man
 Vietnam
 Zypern
 
+24. März
+2016
+11. Januar
+2018
+11. März
+2016
+27. März
+2014
+1. Juni
+2007
+26. November 2010
+6. Februar
+2007
+19. September 2008
+18. Februar
+2015
 21. Januar
 2011
 23. März
 2012
 15. Oktober
 2008
+18. Juli
+2017
 30. März
 2016
 9. Januar
@@ -1045,8 +1064,18 @@ Zypern
 2013
 
 8. Mai
+10. Februar
 8. Mai
 8. Mai
+8. Mai
+8. Mai
+8. Mai
+8. Mai
+8. Mai
+8. Mai
+8. Mai
+8. Mai
+18. Juli
 8. Mai
 8. Mai
 8. Mai
@@ -1072,8 +1101,18 @@ Zypern
 8. Mai
 
 2016
+2018
 2016
 2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2017
 2016
 2016
 2016
@@ -1103,7 +1142,6 @@ Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die engl
 Texte können auf der Internetseite der International Atomic Energy Agency (IAEA)
 www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-a Die Änderung gilt nicht für Grönland und die Färöer.
-b Für den europäischen Teil der Niederlande.
+a Für den europäischen Teil der Niederlande.
 
 14
