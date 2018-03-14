@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.150"
 title: "Reglement betreffend das Halten von Hunden"
 lang: "de"
-version: "2015-08-16"
-source: "https://www.lexfind.ch/tolv/17333/de"
+version: "2018-03-15"
+source: "https://www.lexfind.ch/tolv/17336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Hundehaltung: Reglement
 365.150
 
 Reglement betreffend das Halten von Hunden
-Vom 21. April 2011 (Stand 16. August 2015)
+Vom 21. April 2011 (Stand 15. März 2018)
 Das Veterinäramt Basel-Stadt,
 gestützt auf §§ 4 und 5 der Verordnung betreffend das Halten von
 Hunden (Hundeverordnung) vom 10. Juli 2007 1) und im Einvernehmen mit den Gemeinderäten von Bettingen und Riehen sowie der
@@ -98,10 +98,10 @@ Basel
 9.
 10.
 11.
-12.
+12. 3)
 13.
 14.
-15. 3)
+15. 4)
 16.
 17.
 18.
@@ -111,26 +111,24 @@ Basel
 22.
 23.
 24.
-25. 4)
+24a. 5)
+25. 6)
 26.
-27. 5)
-28.
 
 Ackermättteli 2)
 Bernoullianumterrasse (auf der Hebelstrasse)
 Birskopf (Ausgenommen auf Birskopfweglein und
 auf Birskopfsteg: Leinenpflicht)
 Breitematte (Zürcherstrasse – Froburgstrasse – Lehenmattstrasse)
-Castellioweglein inkl. Verbindungsweg Mühlenberg –
-St. Alban-Kirche
+Castellioweglein inkl. Verbindungsweg Mühlenberg
+– St. Alban-Kirche
 Cecile Ines Loos-Anlage: eigentliche Anlage
 Christoph Merian-Park
 Claramatte-Anlage
 Daniel Fechter-Promenade
 Dreirosen-Anlage: westlich der Achse Breisacherstrasse
 Efringerstrasse 25 / Hammerstrasse 164 (Spielstrasse)
-Erlenmatt (Ausgenommen auf asphaltierten Wegen:
-Leinenpflicht)
+Erlenmattpark (Ausgenommen auf Wegflächen: Leinenpflicht)
 Giessliweg: Anlage
 Gotthelfplatz
 …
@@ -143,19 +141,19 @@ Landhof-Areal
 Liesbergermatte
 Liestaleranlage: Spielplatzbereich
 Matthäuskirchplatz: Spielplatzbereich
+Max Kämpf-Platz (Ausgenommen auf Wegflächen:
+Leinenpflicht)
 …
 Oekolampad-Anlage (beim Allschwilerplatz)
-…
-Parkanlage zwischen Reinacherstrasse und Jakobsbergerstrasse
 
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
--buchstaben.
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder buchstaben.
+Fassung vom 6. März 2018, in Kraft seit 15. März 2018 (KB 10.03.2018)
+4)
 § 4 Abs. 1 lit. a Ziff. 15 aufgehoben durch Veterinäramtsbeschluss vom 8. 5.
 2014 (wirksam seit 29. 5. 2014).
-4)
-Aufgehoben am 11. August 2015, wirksam seit 16. August 2015 (KB
-15.08.2015)
 5)
+Eingefügt am 6. März 2018, in Kraft seit 15. März 2018 (KB 10.03.2018)
+6)
 Aufgehoben am 11. August 2015, wirksam seit 16. August 2015 (KB
 15.08.2015)
 2)
@@ -166,6 +164,8 @@ Aufgehoben am 11. August 2015, wirksam seit 16. August 2015 (KB
 
 Hundehaltung: Reglement
 
+27. 7)
+28.
 29.
 30.
 31.
@@ -173,7 +173,7 @@ Hundehaltung: Reglement
 33.
 34.
 35.
-35a. 6)
+35a. 8)
 36.
 37.
 38.
@@ -184,24 +184,21 @@ Hundehaltung: Reglement
 43.
 44.
 45.
-46. 7)
+46. 9)
 47.
 48.
-49. 8)
+49. 10)
 
 50.
 51.
 52.
 53.
 54.
-b)
-
-6)
-7)
-8)
 
 365.150
 
+…
+Parkanlage zwischen Reinacherstrasse und Jakobsbergerstrasse
 Pestalozzistrasse: vor den Schulhäusern
 Peter Rot-Strasse: Grünflächen und Spielplatzbereich
 Petersplatz: Grünflächen und Diagonalwege
@@ -230,16 +227,37 @@ St. Johanns-Tor-Anlage
 Theodorsgrabenanlage
 Untere Rheinbermen: entlang St. Alban-Rheinweg
 (ausgenommen ausgeschilderte Hundebadezone),
-entlang St. Johanns-Rheinweg, entlang Elsässerrheinweg, entlang Schaffhauserrheinweg, entlang Oberer
-Rheinweg, entlang Unterer Rheinweg
+entlang St. Johanns-Rheinweg, entlang Elsässerrheinweg, entlang Schaffhauserrheinweg, entlang
+Oberer Rheinweg, entlang Unterer Rheinweg
 Verbindungsweglein Sempacherstrasse – Gempenstrasse
 Verkehrsgarten
 Voltamatte: Spielplatzbereich
 Wiese zwischen Schorenweg – Pumpwerk (Ausgenommen Fussweg)
 Wilhelm Klein-Promenade: Fussweg zwischen Wilhelm Klein-Strasse und Flughafenstrasse
-Winkelriedplatz
+
+Aufgehoben am 11. August 2015, wirksam seit 16. August 2015 (KB
+15.08.2015)
+Eingefügt am 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
+9)
+Fassung vom 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
+10)
+§ 4 Abs. 1 lit. a Ziff. 49 in der Fassung des Veterinäramtsbeschlusses vom 28.
+5. 2013 (wirksam seit 1. 6. 2013).
+7)
+
+8)
+
+3
+
+365.150
+b)
+
+c)
+
+Tierhaltung und Tierschutz
 
 55.
+Winkelriedplatz
 Riehen
 1.
 Eisweiher
@@ -249,32 +267,17 @@ Essiganlage
 Grenzacherweglein: Anlage bei der Bettingerstrasse
 4.
 Hinter der Mühle: Anlage mit Spielplatz
-
-Eingefügt am 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-Fassung vom 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-§ 4 Abs. 1 lit. a Ziff. 49 in der Fassung des Veterinäramtsbeschlusses vom 28.
-5. 2013 (wirksam seit 1. 6. 2013).
-
-3
-
-365.150
-
-Tierhaltung und Tierschutz
-
 5.
-6.
-7.
-8.
-10.
-11.
-
-c)
-
 Im Bettingertäli: Anlage mit Spielplatz
+6.
 Immenbachstrasse / Mohrhaldenstrasse: Parkanlage
+7.
 In den Habermatten: Anlage mit Spielplatz
+8.
 Keltenweg / Gstaltenrainweg: Anlage
+10.
 Sarasinpark
+11.
 Wenkenhofpark (Ausgenommen an der Leine auf
 der Wegachse Wenkenmattweg-Hellring, auf dem
 Zugangsweg zu Reithalle/Café und auf Fusswegen
@@ -305,18 +308,14 @@ Basel
 8.
 9.
 10.
-11.
+11. 11)
 12.
-12a. 9)
+12a. 12)
 13.
 14.
-15.
-16.
-17.
-18.
-19.
 
-9)
+11)
+12)
 
 4
 
@@ -331,33 +330,33 @@ Cecile Ines Loos-Anlage: Fussverbindung Zürcherstrasse – St. Alban-Rheinweg
 Dreirosen-Anlage: östlich der Achse Breisacherstrasse
 Elisabethen-Anlage
 Elsässerrheinweg
-Erlenmatt: asphaltierte Wege
+Erlenmattpark: auf Wegflächen
 Falkensteinerpark
 Guisan-Promenade
 Helvetiaplatz: Ring um die Anlage
 Kasernenmatte: Ring um die Rasenfläche
-Klingentalweglein
-Lachenalweglein
-Lange Erlen: Verbindungsweglein Parkplatz Lange
-Erlen – Wiesendammpromenade
-Lehenmattstrasse: Bereich zwischen Zürcherstrasse
-und Froburgstrasse
-Letziplatz
 
+Fassung vom 6. März 2018, in Kraft seit 15. März 2018 (KB 10.03.2018)
 § 5 Abs. 1 lit. a Ziff. 12a eingefügt durch Veterinäramtsbeschluss vom 8. 5.
 2014 (wirksam seit 29. 5. 2014).
 
 Hundehaltung: Reglement
 
+15.
+16.
+17.
+18.
+19.
 20.
 21.
-21a. 10)
+21.bis 13)
+21a. 14)
 22.
 23.
 24.
 25.
 26.
-27. 11)
+27. 15)
 28.
 29.
 30.
@@ -366,17 +365,23 @@ Hundehaltung: Reglement
 33.
 34.
 35.
-36. 12)
+36. 16)
 
 b)
 
-c)
-
 365.150
 
+Klingentalweglein
+Lachenalweglein
+Lange Erlen: Verbindungsweglein Parkplatz Lange
+Erlen – Wiesendammpromenade
+Lehenmattstrasse: Bereich zwischen Zürcherstrasse
+und Froburgstrasse
+Letziplatz
 Liestaleranlage (Ausgenommen Spielplatzbereich:
 Hundeverbot)
 Matthäuskirchplatz (Ausgenommen Spielplatzbereich: Hundeverbot)
+Max Kämpf-Platz: auf Wegflächen
 Nachtigallewäldeli
 Oberer Rheinweg: Fussgängerpromenade
 Peter Rot-Strasse: Fussweg und begehbare Plätze
@@ -416,29 +421,35 @@ Hellringwegli
 5.
 Im Bettingertäli: Fussweg zwischen Bettingerstrasse
 und Wenkenmattweg
-6.
-Wenkenhofpark: Auf der Wegachse WenkenmattwegHellring, auf dem Zugangsweg zu Reithalle/Café und
-auf Fusswegen der Terrassenanlage im Teil westlich
-der Bettingerstrasse
-7.
-Wettsteinanlage: Promenade zwischen Kilchgässli
-und Sieglinweg
-Bettingen
-1.
-Parkplatz, Wiese (Wiese zwischen Parkplatz Gottesacker)
 
+Eingefügt am 6. März 2018, in Kraft seit 15. März 2018 (KB 10.03.2018)
 Eingefügt am 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
+15)
 Fassung vom 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-12)
+16)
 Fassung vom 11. August 2015, wirksam seit 16. August 2015 (KB 15.08.2015)
-10)
-11)
+13)
+14)
 
 5
 
 365.150
 
 Tierhaltung und Tierschutz
+
+6.
+
+c)
+
+Wenkenhofpark: Auf der Wegachse Wenkenmattweg-Hellring, auf dem Zugangsweg zu Reithalle/
+Café und auf Fusswegen der Terrassenanlage im Teil
+westlich der Bettingerstrasse
+7.
+Wettsteinanlage: Promenade zwischen Kilchgässli
+und Sieglinweg
+Bettingen
+1.
+Parkplatz, Wiese (Wiese zwischen Parkplatz Gottesacker)
 
 3. Strafbestimmungen
 § 6
