@@ -4,26 +4,26 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Modifica dell' 8 luglio 2005 della Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari"
 lang: "it"
-version: "2017-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20170405/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20170405-it-pdf-a.pdf"
+version: "2018-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20180315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20180315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.732.031.1
 
 Modifica della Convenzione del 26 ottobre 1979
 sulla protezione fisica delle materie nucleari
 Conclusa a Vienna l’8 luglio 2005
-Approvata dall’Assemblea federale il 13 giugno 20082
+Approvata dall’Assemblea federale il 13 giugno 20081
 Strumento di ratifica depositato dalla Svizzera il 15 ottobre 2008
 Entrata in vigore per la Svizzera l’8 maggio 2016
 
-(Stato 5 aprile 2017)
+(Stato 15 marzo 2018)
 
 1. Il titolo della Convenzione sulla protezione fisica delle materie nucleari, adottata
-il 26 ottobre 19793(qui di seguito denominata «la Convenzione») è sostituito dal
+il 26 ottobre 19792(qui di seguito denominata «la Convenzione») è sostituito dal
 titolo seguente:
 Convenzione
 sulla protezione fisica delle materie nucleari e degli impianti nucleari
@@ -34,7 +34,7 @@ convinti che occorra agevolare la cooperazione internazionale e il trasferimento
 tecnologie nucleari ai fini delle applicazioni pacifiche dell’energia nucleare;
 consapevoli del fatto che la protezione fisica riveste un’importanza vitale per la
 tutela della salute pubblica, dell’incolumità, dell’ambiente e della sicurezza nazionale e internazionale;
-consapevoli degli scopi e dei principi dello Statuto delle Nazioni Unite4 circa il
+consapevoli degli scopi e dei principi dello Statuto delle Nazioni Unite3 circa il
 mantenimento della pace e della sicurezza internazionale, l’impegno a favore di
 rapporti di buon vicinato e di amicizia, e la cooperazione tra gli Stati;
 considerando che, ai sensi del paragrafo 4 dell’articolo 2 dello Statuto delle Nazioni
@@ -47,12 +47,10 @@ Unite il 9 dicembre 1994;
 
 RU 2016 1487; FF 2008 985
 1
-Dal testo originale francese.
-2
 RU 2016 1485
-3
+2
 RS 0.732.031
-4
+3
 RS 0.120
 
 1
@@ -495,7 +493,9 @@ categoria I o II prima dell’irradiazione possono passare nella categoria immed
 
 Protezione fisica delle materie nucleari. Mod. della Conv.
 
-Campo d’applicazione il 5 aprile 20175
+Campo d’applicazione il 15 marzo 20184
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -511,7 +511,9 @@ Australia
 Austria
 Azerbaigian
 Bahrein
+Bangladesh
 Belgio*
+Bolivia
 Bosnia ed Erzegovina
 Botswana
 Bulgaria
@@ -527,19 +529,17 @@ Comunità europea dell’energia
 atomica (CEEA/EURATOM)
 Corea (Sud)
 Costa d’Avorio
+Costa Rica
 Croazia
 Cuba
-Danimarca* a
+Danimarca*
+Faeröer, Isole
+Groenlandia
 Dominicana, Repubblica
+Ecuador
 El Salvador
 Emirati Arabi Uniti
 Estonia
-Figi
-Finlandia
-Francia
-Gabon
-Georgia
-Germania
 
 26 aprile
 25 aprile
@@ -551,7 +551,9 @@ Germania
 18 settembre
 31 marzo
 9 giugno
+4 luglio
 22 gennaio
+18 settembre
 21 giugno
 15 settembre
 17 marzo
@@ -574,7 +576,9 @@ Germania
 2006
 2016
 2010
+2017
 2013
+2017
 2010
 2015
 2006
@@ -597,7 +601,9 @@ Germania
 8 maggio
 8 maggio
 8 maggio
+4 luglio
 8 maggio
+18 settembre
 8 maggio
 8 maggio
 8 maggio
@@ -620,7 +626,9 @@ Germania
 2016
 2016
 2016
+2017
 2016
+2017
 2016
 2016
 2016
@@ -636,77 +644,67 @@ Germania
 16 dicembre
 29 maggio
 10 febbraio
+4 maggio
 11 settembre
 16 settembre
 19 maggio
+24 ottobre
+24 ottobre
 22 settembre
+27 settembre
 20 dicembre
 31 luglio
 24 febbraio
-22 giugno
-17 giugno
-1° febbraio
-20 marzo
-5 aprile
-21 ottobre
 
 2015 A
 2014
 2016
+2017
 2006
 2013
 2010
+2017
+2017
 2014
+2017
 2016
 2009
 2009
-2008
-2011
-2013
-2008
-2012
-2010
 
 8 maggio
 8 maggio
 8 maggio
+4 maggio
 8 maggio
 8 maggio
 8 maggio
+24 ottobre
+24 ottobre
 8 maggio
+27 settembre
 20 dicembre
 8 maggio
 8 maggio
-8 maggio
-8 maggio
-8 maggio
-8 maggio
-8 maggio
-8 maggio
 
 2016
 2016
 2016
+2017
 2016
 2016
 2016
+2017
+2017
 2016
-2016
-2016
-2016
-2016
-2016
-2016
+2017
 2016
 2016
 2016
 
-5
+4
 
-Entrata in vigore
-
-RU 2016 1487 e 2017 2541.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+RU 2016 1487, 2017 2541 e 2018 1203.
+Una versione aggiornata del campo d’applicazione e pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
 11
@@ -720,6 +718,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Figi
+Finlandia
+Francia
+Gabon
+Georgia
+Germania
 Ghana
 Giamaica
 Giappone
@@ -751,21 +755,21 @@ Marshall, Isole
 Mauritania
 Messico
 Moldova
+Monaco
 Montenegro
 Myanmar
+Namibia
 Nauru
 Nicaragua
 Niger
 Nigeria
-Norvegia
-Nuova Zelanda*
-Paesi Bassi b
-Pakistan
-Paraguay
-Perù
-Polonia
-Portogallo
 
+22 giugno
+17 giugno
+1° febbraio
+20 marzo
+5 aprile
+21 ottobre
 12 dicembre
 10 gennaio
 27 giugno
@@ -797,25 +801,25 @@ Portogallo
 28 febbraio
 1° agosto
 22 dicembre
+18 settembre
 1° aprile
 6 dicembre
+16 agosto
 14 giugno
 8 aprile
 28 maggio
 4 maggio
-20 agosto
-18 marzo
-17 aprile
-24 marzo
-11 marzo
-27 marzo
-1° giugno
-26 novembre
 
 12
 
 Entrata in vigore
 
+2008
+2011
+2013
+2008
+2012
+2010
 2012
 2014
 2014
@@ -847,21 +851,21 @@ Entrata in vigore
 2008
 2012
 2008
+2017
 2016
 2016
+2017
 2010
 2016
 2009
 2007
-2009
-2016
-2011
-2016
-2016
-2014
-2007
-2010
 
+8 maggio
+8 maggio
+8 maggio
+8 maggio
+8 maggio
+8 maggio
 8 maggio
 8 maggio
 8 maggio
@@ -893,16 +897,10 @@ Entrata in vigore
 8 maggio
 8 maggio
 8 maggio
+18 settembre
 8 maggio
 5 gennaio
-8 maggio
-8 maggio
-8 maggio
-8 maggio
-8 maggio
-8 maggio
-8 maggio
-8 maggio
+16 agosto
 8 maggio
 8 maggio
 8 maggio
@@ -931,6 +929,12 @@ Entrata in vigore
 2016
 2016
 2016
+2016
+2016
+2016
+2016
+2016
+2016
 2017
 2016
 2016
@@ -939,16 +943,10 @@ Entrata in vigore
 2016
 2016
 2016
-2016
 2017
 2016
-2016
-2016
-2016
-2016
-2016
-2016
-2016
+2017
+2017
 2016
 2016
 2016
@@ -963,6 +961,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Norvegia
+Nuova Zelanda*
+Paesi Bassi a
+Pakistan
+Palestina
+Paraguay
+Perù
+Polonia
+Portogallo
 Qatar
 Regno Unito
 Isola di Man
@@ -971,6 +978,7 @@ Russia
 San Marino
 Santa Lucia
 Seicelle
+Senegal
 Serbia
 Singapore
 Slovacchia
@@ -990,6 +998,15 @@ Uruguay
 Uzbekistan
 Vietnam
 
+20 agosto
+18 marzo
+17 aprile
+24 marzo
+11 gennaio
+11 marzo
+27 marzo
+1° giugno
+26 novembre
 11 novembre
 8 aprile
 8 aprile
@@ -998,6 +1015,7 @@ Vietnam
 18 febbraio
 8 novembre
 9 gennaio
+18 luglio
 30 marzo
 22 ottobre
 7 marzo
@@ -1019,6 +1037,15 @@ Vietnam
 
 Entrata in vigore
 
+2009
+2016
+2011
+2016
+2018
+2016
+2014
+2007
+2010
 2014
 2010
 2010
@@ -1027,6 +1054,7 @@ Entrata in vigore
 2015
 2012
 2006
+2017
 2016
 2014
 2013
@@ -1050,10 +1078,20 @@ Entrata in vigore
 8 maggio
 8 maggio
 8 maggio
+10 febbraio
 8 maggio
 8 maggio
 8 maggio
 8 maggio
+8 maggio
+8 maggio
+8 maggio
+8 maggio
+8 maggio
+8 maggio
+8 maggio
+8 maggio
+18 luglio
 8 maggio
 8 maggio
 8 maggio
@@ -1077,10 +1115,20 @@ Entrata in vigore
 2016
 2016
 2016
+2018
 2016
 2016
 2016
 2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2017
 2016
 2016
 2016
@@ -1105,8 +1153,7 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo in inglese 
 consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA)
 www.iaea.org/Publications/Documents/Conventions/ oppure ottenuto presso la Direzione
 del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La mod. non si applica né alla Groenlandia né alle Isole Faeröer.
-b Per il territorio europeo dei Paesi Bassi.
+a Per il territorio europeo dei Paesi Bassi.
 
 13
 
