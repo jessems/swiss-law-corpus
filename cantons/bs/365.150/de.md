@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.150"
 title: "Reglement betreffend das Halten von Hunden"
 lang: "de"
-version: "2015-08-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/3534/show_as_json"
+version: "2018-03-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/4402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend das Halten von Hunden
 
-Vom 21. April 2011 (Stand 16. August 2015)
+Vom 21. April 2011 (Stand 15. März 2018)
 
 Das Veterinäramt Basel-Stadt,
 
@@ -65,7 +65,7 @@ beschliesst:
   -  Daniel Fechter-Promenade
   -  Dreirosen-Anlage: westlich der Achse Breisacherstrasse
   -  Efringerstrasse 25 / Hammerstrasse 164 (Spielstrasse)
-  -  Erlenmatt (Ausgenommen auf asphaltierten Wegen: Leinenpflicht)
+  -  Erlenmattpark (Ausgenommen auf Wegflächen: Leinenpflicht)
   -  Giessliweg: Anlage
   -  Gotthelfplatz
   -  …
@@ -78,6 +78,7 @@ beschliesst:
   -  Liesbergermatte
   -  Liestaleranlage: Spielplatzbereich
   -  Matthäuskirchplatz: Spielplatzbereich
+  -  Max Kämpf-Platz (Ausgenommen auf Wegflächen: Leinenpflicht)
   -  …
   -  Oekolampad-Anlage (beim Allschwilerplatz)
   -  …
@@ -140,7 +141,7 @@ beschliesst:
   -  Dreirosen-Anlage: östlich der Achse Breisacherstrasse
   -  Elisabethen-Anlage
   -  Elsässerrheinweg
-  -  Erlenmatt: asphaltierte Wege
+  -  Erlenmattpark: auf Wegflächen
   -  Falkensteinerpark
   -  Guisan-Promenade
   -  Helvetiaplatz: Ring um die Anlage
@@ -152,6 +153,7 @@ beschliesst:
   -  Letziplatz
   -  Liestaleranlage (Ausgenommen Spielplatzbereich: Hundeverbot)
   -  Matthäuskirchplatz (Ausgenommen Spielplatzbereich: Hundeverbot)
+  -  Max Kämpf-Platz: auf Wegflächen
   -  Nachtigallewäldeli
   -  Oberer Rheinweg: Fussgängerpromenade
   -  Peter Rot-Strasse: Fussweg und begehbare Plätze
@@ -207,19 +209,27 @@ KB 30.04.2011
 | 11.08.2015 | 16.08.2015 | § 5 Abs. 1, lit. a), 21a. | eingefügt | KB 15.08.2015 |
 | 11.08.2015 | 16.08.2015 | § 5 Abs. 1, lit. a), 27. | geändert | KB 15.08.2015 |
 | 11.08.2015 | 16.08.2015 | § 5 Abs. 1, lit. a), 36. | geändert | KB 15.08.2015 |
+| 06.03.2018 | 15.03.2018 | § 4 Abs. 1, lit. a), 12. | geändert | KB 10.03.2018 |
+| 06.03.2018 | 15.03.2018 | § 4 Abs. 1, lit. a), 24a. | eingefügt | KB 10.03.2018 |
+| 06.03.2018 | 15.03.2018 | § 5 Abs. 1, lit. a), 11. | geändert | KB 10.03.2018 |
+| 06.03.2018 | 15.03.2018 | § 5 Abs. 1, lit. a), 21.<sup>bis</sup> | eingefügt | KB 10.03.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2011 | 01.05.2011 | Erstfassung | KB 30.04.2011 |
+| § 4 Abs. 1, lit. a), 12. | 06.03.2018 | 15.03.2018 | geändert | KB 10.03.2018 |
 | § 4 Abs. 1, lit. a), 15. | 08.05.2014 | 29.05.2014 | aufgehoben | - |
+| § 4 Abs. 1, lit. a), 24a. | 06.03.2018 | 15.03.2018 | eingefügt | KB 10.03.2018 |
 | § 4 Abs. 1, lit. a), 25. | 11.08.2015 | 16.08.2015 | aufgehoben | KB 15.08.2015 |
 | § 4 Abs. 1, lit. a), 27. | 11.08.2015 | 16.08.2015 | aufgehoben | KB 15.08.2015 |
 | § 4 Abs. 1, lit. a), 35a. | 11.08.2015 | 16.08.2015 | eingefügt | KB 15.08.2015 |
 | § 4 Abs. 1, lit. a), 46. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 | § 4 Abs. 1, lit. a), 49. | 28.05.2013 | 01.06.2013 | geändert | - |
+| § 5 Abs. 1, lit. a), 11. | 06.03.2018 | 15.03.2018 | geändert | KB 10.03.2018 |
 | § 5 Abs. 1, lit. a), 12a. | 08.05.2014 | 29.05.2014 | eingefügt | - |
+| § 5 Abs. 1, lit. a), 21.<sup>bis</sup> | 06.03.2018 | 15.03.2018 | eingefügt | KB 10.03.2018 |
 | § 5 Abs. 1, lit. a), 21a. | 11.08.2015 | 16.08.2015 | eingefügt | KB 15.08.2015 |
 | § 5 Abs. 1, lit. a), 27. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 | § 5 Abs. 1, lit. a), 36. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
