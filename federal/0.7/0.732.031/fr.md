@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 26 octobre 1979 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2017-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20170405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20170405-fr-pdf-a.pdf"
+version: "2018-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20180315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20180315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19863
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 5 avril 2017)
+(Etat le 15 mars 2018)
 
 Les Etats parties à la présente Convention,
 reconnaissant le droit de tous les Etats à développer et à utiliser les applications de
@@ -282,13 +282,14 @@ lui ont été confiées. L’Etat devrait prendre des mesures pour veiller à ce
 une réelle indépendance entre les fonctions de l’autorité nationale compétente et
 celles de tout autre organisme chargé de la promotion ou de l’utilisation de l’énergie
 nucléaire.
-Principe fondamental E: Responsabilité des détenteurs d’agréments
+
 5
 
 0.732.031
 
 Energie nucléaire
 
+Principe fondamental E: Responsabilité des détenteurs d’agréments
 Les responsabilités en matière de mise en oeuvre des différents éléments composant
 le système de protection physique sur le territoire d’un Etat devraient être clairement
 définies. L’Etat devrait s’assurer que la responsabilité de la mise en oeuvre de la
@@ -321,9 +322,7 @@ Principe fondamental K: Plans d’urgence
 Des plans d’urgence destinés à répondre à un enlèvement non autorisé de matières
 nucléaires ou à un acte de sabotage visant des installations ou des matières nucléaires ou de tentatives en ce sens devraient être préparés et testés de manière
 appropriée par tous les détenteurs d’autorisation et les autorités concernées.
-Principe fondamental L: Confidentialité
-L’Etat devrait établir les prescriptions à respecter pour préserver la confidentialité
-des informations, dont la divulgation non autorisée pourrait compromettre la protection physique des matières et des installations nucléaires.
+
 6
 
 Protection physique des matières nucléaires et des installations nucléaires.
@@ -331,6 +330,9 @@ Conv.
 
 0.732.031
 
+Principe fondamental L: Confidentialité
+L’Etat devrait établir les prescriptions à respecter pour préserver la confidentialité
+des informations, dont la divulgation non autorisée pourrait compromettre la protection physique des matières et des installations nucléaires.
 4. a)
 
 Les dispositions du présent article ne s’appliquent pas à toute matière
@@ -369,16 +371,15 @@ de protection physique énoncés à l’annexe I aux matières nucléaires trans
 d’une partie dudit Etat dans une autre partie du même Etat et empruntant les eaux
 internationales ou l’espace aérien international.
 5. L’Etat partie tenu d’obtenir l’assurance que les matières nucléaires seront protégées selon les niveaux énoncés à l’annexe I conformément aux paragraphes 1 à 3
-ci-dessus détermine et avise préalablement les Etats par lesquels lesdites matières
-transiteront par les voies terrestres ou les voies navigables et ceux dans les aéroports
-ou ports maritimes desquels sont prévues des escales.
-
 7
 
 0.732.031
 
 Energie nucléaire
 
+ci-dessus détermine et avise préalablement les Etats par lesquels lesdites matières
+transiteront par les voies terrestres ou les voies navigables et ceux dans les aéroports
+ou ports maritimes desquels sont prévues des escales.
 6. La responsabilité d’obtenir l’assurance visée au paragraphe 1 peut être transmise
 par consentement mutuel à l’Etat partie qui participe au transport en tant qu’Etat
 importateur.
@@ -415,22 +416,21 @@ parties concernés.
 3. En cas d’acte de sabotage de matières nucléaires ou d’une installation nucléaire,
 ou de menace vraisemblable d’un tel acte, les Etats parties coopèrent dans toute la
 mesure possible, conformément à leur législation nationale ainsi qu’aux obligations
-pertinentes qui leur incombent en vertu du droit international, selon les modalités
-suivantes:
-
 11
 
 8
 
 Nouvelle teneur selon le ch. 7 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le
-13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008
-1041).
+13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487;
+FF 2008 1041).
 
 Protection physique des matières nucléaires et des installations nucléaires.
 Conv.
 
 0.732.031
 
+pertinentes qui leur incombent en vertu du droit international, selon les modalités
+suivantes:
 a)
 
 si un Etat partie a connaissance d’une menace vraisemblable de sabotage de
@@ -473,13 +473,6 @@ d’obtenir leurs avis sur la conception, le maintien et l’amélioration de so
 national de protection physique des matières nucléaires en cours d’utilisation, en
 entreposage et en cours de transport sur le territoire national et des installations
 nucléaires.
-Art. 612
-1. Les Etats parties prennent les mesures appropriées compatibles avec leur législation nationale pour protéger le caractère confidentiel de toute information qu’ils
-12
-
-Nouvelle teneur selon le ch. 8 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le
-13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487;
-FF 2008 1041).
 
 9
 
@@ -487,6 +480,8 @@ FF 2008 1041).
 
 Energie nucléaire
 
+Art. 612
+1. Les Etats parties prennent les mesures appropriées compatibles avec leur législation nationale pour protéger le caractère confidentiel de toute information qu’ils
 reçoivent à titre confidentiel en vertu des dispositions de la présente Convention
 d’un autre Etat partie ou à l’occasion de leur participation à une activité exécutée en
 application de la présente Convention. Lorsque des Etats parties communiquent
@@ -501,6 +496,8 @@ compromettraient leur sécurité nationale ou la protection physique des matièr
 installations nucléaires.
 Art. 7
 1. Le fait de commettre intentionnellement l’un des actes suivants:
+
+12
 
 10
 
@@ -540,10 +537,23 @@ toute autre forme d’intimidation;
 g)
 
 la menace:
-i) d’utiliser des matières nucléaires dans le but de causer la mort ou des
+
+Nouvelle teneur selon le ch. 8 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le
+13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487;
+FF 2008 1041).
+
+Protection physique des matières nucléaires et des installations nucléaires.
+Conv.
+
+i)
+ii)
+
+0.732.031
+
+d’utiliser des matières nucléaires dans le but de causer la mort ou des
 blessures graves à autrui ou des dommages substantiels aux biens ou à
 l’environnement ou de commettre l’infraction décrite à l’al. e), ou
-ii) de commettre une des infractions décrites aux al. b) et e) dans le but de
+de commettre une des infractions décrites aux al. b) et e) dans le but de
 contraindre une personne physique ou morale, une organisation internationale ouun Etat à faire ou à s’abstenir de faire un acte;
 
 h)
@@ -553,11 +563,6 @@ la tentative de commettre l’une des infractions décrites aux al. a) à e);
 i)
 
 le fait de participer à l’une des infractions décrites aux al. a) à h);
-
-Protection physique des matières nucléaires et des installations nucléaires.
-Conv.
-
-0.732.031
 
 j)
 
@@ -595,12 +600,6 @@ Lorsque l’auteur présumé de l’infraction est un ressortissant dudit Etat.
 présumé de l’infraction se trouve sur son territoire et que ledit Etat ne l’extrade pas
 conformément à l’article 11 dans l’un quelconque des Etats mentionnés au paragraphe 1.
 3. La présente Convention n’écarte aucune compétence pénale exercée conformément aux lois nationales.
-4. Outre les Etats parties mentionnés aux paragraphes 1 et 2, tout Etat partie peut,
-conformément au droit international, établir sa compétence aux fins de connaître des
-infractions visées à l’article 7, lorsqu’il participe à un transport nucléaire international en tant qu’Etat exportateur ou importateur de matières nucléaires.
-Art. 9
-S’il estime que les circonstances le justifient, l’Etat partie sur le territoire duquel se
-trouve l’auteur présumé de l’infraction recourt, conformément à sa législation nationale, aux mesures appropriées, y compris à la détention, pour assurer la présence
 13
 
 Nouvelle teneur selon le ch. 9 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le
@@ -613,6 +612,12 @@ FF 2008 1041).
 
 Energie nucléaire
 
+4. Outre les Etats parties mentionnés aux paragraphes 1 et 2, tout Etat partie peut,
+conformément au droit international, établir sa compétence aux fins de connaître des
+infractions visées à l’article 7, lorsqu’il participe à un transport nucléaire international en tant qu’Etat exportateur ou importateur de matières nucléaires.
+Art. 9
+S’il estime que les circonstances le justifient, l’Etat partie sur le territoire duquel se
+trouve l’auteur présumé de l’infraction recourt, conformément à sa législation nationale, aux mesures appropriées, y compris à la détention, pour assurer la présence
 dudit auteur présumé aux fins de poursuites judiciaires ou d’extradition. Les mesures
 prises aux termes du présent article sont notifiées sans délai aux Etats tenus d’établir
 leur compétence conformément aux dispositions de l’article 8 et, si besoin est, à tous
@@ -638,6 +643,14 @@ reconnaissent lesdites infractions comme cas d’extradition entre eux dans les 
 4. Entre Etats parties, chacune de ces infractions est considérée, aux fins de
 l’extradition, comme ayant été commise tant au lieu de sa perpétration que sur le
 territoire des Etats parties tenus d’établir leur compétence conformément aux dispositions du paragraphe 1 de l’article 8.
+
+12
+
+Protection physique des matières nucléaires et des installations nucléaires.
+Conv.
+
+0.732.031
+
 Art. 11 A14
 Aux fins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des
 infractions visées à l’art. 7 n’est considérée comme une infraction politique, ou
@@ -645,19 +658,6 @@ connexe à une infraction politique, ou inspirée par des mobiles politiques. En
 infraction ne peut être refusée pour la seule raison qu’elle concerne une infraction
 politique, une infraction connexe à une infraction politique ou une infraction inspirée
 par des mobiles politiques.
-
-14
-
-12
-
-Introduit par ch. 10 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en
-vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-
-Protection physique des matières nucléaires et des installations nucléaires.
-Conv.
-
-0.732.031
-
 Art. 11 B15
 Aucune disposition de la présente Convention ne doit être interprétée comme impliquant une obligation d’extradition ou d’entraide judiciaire si l’Etat partie requis a
 des raisons sérieuses de croire que la demande d’extradition pour les infractions
@@ -679,6 +679,21 @@ d’une demandé d’entraide est celle de l’Etat requis.
 2. Les dispositions du paragraphe 1 n’affectent pas les obligations découlant de tout
 autre traité, bilatéral ou multilatéral, qui régit ou régira tout ou partie de l’entraide
 judiciaire en matière pénale.
+
+14
+15
+
+Introduit par ch. 10 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+Introduit par ch. 10 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+
+13
+
+0.732.031
+
+Energie nucléaire
+
 Art. 13 A16
 Rien dans la présente Convention n’affecte le transfert de technologie nucléaire à
 des fins pacifiques qui est entrepris en vue de renforcer la protection physique des
@@ -689,20 +704,6 @@ Art. 14
 2. L’Etat partie sur le territoire duquel l’auteur présumé d’une infraction est poursuivi communique, dans la mesure du possible, en premier lieu le résultat de la
 procédure aux Etats directement intéressés. L’Etat partie communique par ailleurs le
 résultat de la procédure au dépositaire qui en informe tous les Etats.
-15
-16
-
-Introduit par ch. 10 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en
-vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-Introduit par ch. 11 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en
-vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-
-13
-
-0.732.031
-
-Energie nucléaire
-
 3. Lorsqu’une infraction concerne des matières nucléaires en cours d’utilisation, en
 entreposage ou en cours de transport sur le territoire national et que tant l’auteur
 présumé del’infraction que les matières nucléaires concernées demeurent sur le
@@ -721,6 +722,28 @@ moment-là.
 2. Par la suite, à des intervalles de cinq ans au moins, la majorité des Etats parties
 peut obtenir la convocation de conférences ultérieures ayant le même objectif, en
 soumettant au dépositaire une proposition à cet effet.
+
+16
+17
+
+18
+
+14
+
+Introduit par ch. 11 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+Nouvelle teneur selon le ch. 12 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le
+13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487;
+FF 2008 1041).
+Nouvelle teneur selon le ch. 13 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le
+13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487;
+FF 2008 1041).
+
+Protection physique des matières nucléaires et des installations nucléaires.
+Conv.
+
+0.732.031
+
 Art. 17
 1. En cas de différend entre deux ou plusieurs Etats parties concernant l’interprétation ou l’application de la Convention, lesdits Etats parties se consultent en vue
 de régler le différend par vole de négociation ou par tout autre moyen pacifique de
@@ -735,24 +758,6 @@ l’Organisation des Nations Unies de désigner un ou plusieurs arbitres. En cas
 conflit entre les demandes des parties au différend, la demande adressée au Secrétaire général de l’Organisation des Nations Unies prévaut.
 3. Tout Etat partie, au moment où il signe la présente Convention, la ratifie,
 l’accepte ou l’approuve, ou y adhère, peut déclarer qu’il ne se considère pas lié par
-17
-
-18
-
-14
-
-Nouvelle teneur selon le ch. 12 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le
-13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487;
-FF 2008 1041).
-Nouvelle teneur selon le ch. 13 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le
-13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487;
-FF 2008 1041).
-
-Protection physique des matières nucléaires et des installations nucléaires.
-Conv.
-
-0.732.031
-
 l’une ou l’autre ou les deux procédures de règlement des différends énoncées au
 paragraphe 2 du présent article. Les autres Etats parties ne sont pas liés par une
 procédure de règlement des différends prévue au paragraphe 2 à l’égard d’un Etat
@@ -779,6 +784,12 @@ Dans les domaines de leur compétence, ces organisations, en leur nom
 propre, exercent les droits et assument les responsabilités que la présente
 Convention attribue aux Etats parties.
 
+15
+
+0.732.031
+
+Energie nucléaire
+
 c)
 
 En devenant partie à la présente Convention, une telle organisation communique au dépositaire une déclaration indiquant quels sont ses Etats membres
@@ -798,12 +809,6 @@ d’acceptation ou d’approbation.
 2. Pour chacun des Etats qui ratifient la Convention, l’acceptent, l’approuvent ou y
 adhèrent après le dépôt du vingt et unième instrument de ratification, d’acceptation
 ou dl approbation, la Convention entre en vigueur le trentième jour après le dépôt
-15
-
-0.732.031
-
-Energie nucléaire
-
 par cet Etat de son instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion.
 Art. 20
@@ -824,6 +829,14 @@ Art. 21
 dépositaire.
 2. La dénonciation prend effet cent quatre-vingts jours après la date à laquelle le
 dépositaire reçoit la notification.
+
+16
+
+Protection physique des matières nucléaires et des installations nucléaires.
+Conv.
+
+0.732.031
+
 Art. 22
 Le dépositaire notifie sans retard à tous les Etats:
 a)
@@ -859,13 +872,6 @@ toute dénonciation faite en vertu de l’article 21.
 Art. 23
 L’original clé la présente Convention dont les versions arabe, chinoise, anglaise,
 espagnole, française et russe font également foi sera déposé auprès du Directeur
-16
-
-Protection physique des matières nucléaires et des installations nucléaires.
-Conv.
-
-0.732.031
-
 général de l’Agence internationale de l’énergie atomique qui en fera parvenir des
 copies certifiées à tous les Etats.
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention
@@ -1052,7 +1058,7 @@ FF 2008 1041).
 
 Energie nucléaire
 
-Champ d’application le 5 avril 201720
+Champ d’application le 15 mars 201820
 Etats parties
 
 Ratification
@@ -1250,7 +1256,7 @@ Entrée en vigueur
 2004
 
 RO 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123,
-2015 5985, 2016 503, 2017 2539.
+2015 5985, 2016 503, 2017 2539, 2018 1201.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1536,14 +1542,14 @@ Ouganda
 Ouzbékistan
 Pakistan*
 Palaos
+Palestine
 Panama
 Paraguay
 Pays-Bas* **
+Aruba
 Pérou*
 Philippines
 Pologne
-Portugal**
-Qatar*
 
 23 avril
 29 septembre
@@ -1581,14 +1587,14 @@ Qatar*
 9 février
 12 septembre
 24 avril
+11 janvier
 1er avril
 6 février
 6 septembre
+2 décembre
 11 janvier
 22 septembre
 5 octobre
-6 septembre
-9 mars
 
 22
 
@@ -1630,14 +1636,14 @@ Entrée en vigueur
 1998 A
 2000 A
 2007 A
+2018 A
 1999
 1985
 1991
+2005
 1995 A
 1981
 1983
-1991
-2004 A
 
 23 mai
 29 septembre
@@ -1675,14 +1681,14 @@ Entrée en vigueur
 11 mars
 12 octobre
 24 mai
+10 février
 1er mai
 8 février
 6 octobre
+2 décembre
 10 février
 8 février
 8 février
-6 octobre
-8 avril
 
 2004
 2010
@@ -1720,14 +1726,14 @@ Entrée en vigueur
 1998
 2000
 2007
+2018
 1999
 1987
 1991
+2005
 1995
 1987
 1987
-1991
-2004
 
 Protection physique des matières nucléaires et des installations nucléaires.
 Conv.
@@ -1739,6 +1745,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Portugal**
+Qatar*
 République centrafricaine
 République dominicaine
 République tchèque
@@ -1773,9 +1781,9 @@ Turquie*
 Ukraine
 Uruguay
 Vietnam*
-Yémen
-Zambie
 
+6 septembre
+9 mars
 20 février
 30 avril
 24 mars
@@ -1810,13 +1818,13 @@ Zambie
 9 août
 24 octobre
 4 octobre
-31 mai
-7 novembre
 
 0.732.031
 
 Entrée en vigueur
 
+1991
+2004 A
 2008 A
 2009
 1993 S
@@ -1851,9 +1859,9 @@ Entrée en vigueur
 1996 A
 2003 A
 2012 A
-2007 A
-2016 A
 
+6 octobre
+8 avril
 21 mars
 30 mai
 1er janvier
@@ -1888,9 +1896,9 @@ Entrée en vigueur
 8 septembre
 23 novembre
 3 novembre
-30 juin
-7 décembre
 
+1991
+2004
 2008
 2009
 1993
@@ -1925,16 +1933,6 @@ Entrée en vigueur
 1996
 2003
 2012
-2007
-2016
-
-* Réserves et déclarations.
-** Objections
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles
-de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
-l’Agence internationale de l’énergie atomique (AIEA)
-www.iaea.org/Publications/Documents/Conventions/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 23
 
@@ -1942,21 +1940,36 @@ international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Energie nucléaire
 
-Objection de la Suisse
-Le Gouvernement suisse a examiné attentivement la déclaration faite par le Gouvernement de la République islamique du Pakistan lors de son adhésion à la Convention
-sur la protection physique des matières nucléaires en ce qui concerne l’art. 2, par. 2
-de ladite convention.
-Le nom donné à une déclaration visant à exclure ou à modifier l’effet juridique de
-certaines dispositions d’un traité n’est pas ce qui détermine s’il s’agit ou non d’une
-réserve au traité.
-Le Gouvernement suisse estime que la déclaration faite par le Gouvernement de la
-République islamique du Pakistan constitue en substance une réserve.
-En vertu du droit international, une réserve incompatible avec l’objet et le but du
-traité n’est pas autorisée. Le Gouvernement suisse est d’avis que la réserve susmentionnée fait naître des doutes quant à l’attachement de la République islamique du
-Pakistan à l’objet et au but de la Convention.
-Le Gouvernement suisse élève donc une objection contre cette réserve.
-Cette objection n’empêche pas l’entrée en vigueur de la Convention entre la Suisse
-et la République islamique du Pakistan. Celle-ci entrera donc en vigueur intégralement entre les deux Etats, sans que la République islamique du Pakistan puisse se
-prévaloir de sa réserve.
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Yémen
+Zambie
+
+31 mai
+7 novembre
+
+Entrée en vigueur
+
+2007 A
+2016 A
+
+30 juin
+7 décembre
+
+2007
+2016
+
+* Réserves et déclarations.
+** Objections
+Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des
+réserves et déclarations de la Suisse. Les textes en anglais peuvent être consultés à l’adresse
+du site Internet de l’Agence internationale de l’énergie atomique (AIEA)
+www.iaea.org/Publications/Documents/Conventions/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 24
