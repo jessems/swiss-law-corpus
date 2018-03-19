@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convenzione internazionale del 23 giugno 1969 sulla stazzatura delle navi del 1969 (con App. e All.)"
 lang: "it"
-version: "2017-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20170228/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20170228-it-pdf-a.pdf"
+version: "2018-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20180320/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20180320-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,14 @@ Approvata dall’Assemblea federale il 30 novembre 19761
 Ratificata con strumenti depositati dalla Svizzera il 21 giugno 1977
 Entrata in vigore per la Svizzera il 18 luglio 1982
 
-(Stato 28 febbraio 2017)
+(Stato 20 marzo 2018)
 
 I Governi contraenti,
 Desiderosi di fissare principi e norme uniformi per la determinazione della stazza
 delle navi che effettuano viaggi internazionali;
 Considerato che il miglior mezzo per raggiungere tale obiettivo è di stipulare una
 Convenzione;
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 
 Art. 1
 
@@ -1601,7 +1601,7 @@ Stazzatura delle navi. Conv. internazionale del 1969
 
 0.747.305.412
 
-Campo di applicazione il 31 maggio 201311
+Campo di applicazione il 20 marzo 201811
 Stati partecipanti
 
 Ratifica
@@ -1785,7 +1785,7 @@ Costa Rica
 2009
 
 RU 1982 1326, 1983 234, 1984 269, 1985 245, 1986 833,1987 1122, 1989 403, 1990
-1699, 2005 1299, 2008 671, 2010 847 e 2013 2103.
+1699, 2005 1299, 2008 671, 2010 847, 2013 2103 e 2018 1233.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1826,6 +1826,7 @@ Germania*
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
 Grenada
@@ -1882,6 +1883,8 @@ Kazakstan
 8 settembre 2000 A
 17 luglio
 1980
+12 ottobre
+2015 A
 3 ottobre
 1995 A
 19 agosto
@@ -1940,6 +1943,7 @@ Kazakstan
 18 luglio
 8 dicembre
 18 luglio
+12 gennaio
 3 gennaio
 19 novembre
 28 settembre
@@ -1985,6 +1989,7 @@ Kazakstan
 1982
 2000
 1982
+2016
 1996
 1983
 2004
@@ -2026,6 +2031,7 @@ Liberia
 Libia
 Lituania
 Lussemburgo
+Madagascar
 Malaysia
 Maldive
 Malta
@@ -2047,7 +2053,7 @@ Norvegia
 Nuova Zelanda*
 Oman
 Paesi Bassi
-Arubac
+Aruba
 Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
@@ -2059,7 +2065,6 @@ Papua Nuova Guinea
 Perù
 Polonia
 Portogallo
-Qatar
 
 15 dicembre
 5 febbraio
@@ -2070,6 +2075,7 @@ Qatar
 28 aprile
 4 dicembre
 14 febbraio
+27 luglio
 24 aprile
 2 giugno
 20 marzo
@@ -2103,6 +2109,7 @@ Qatar
 2005 A
 1991 A
 1991 A
+2017
 1984 A
 1983 A
 1989 A
@@ -2136,6 +2143,7 @@ Qatar
 28 luglio
 4 marzo
 14 maggio
+27 ottobre
 24 luglio
 2 settembre
 20 giugno
@@ -2169,6 +2177,7 @@ Qatar
 2005
 1992
 1991
+2017
 1984
 1983
 1989
@@ -2202,7 +2211,6 @@ Qatar
 16 luglio
 27 luglio
 1° giugno
-3 febbraio
 
 1981
 1981
@@ -2213,7 +2221,6 @@ Qatar
 1982 A
 1976
 1987
-1986 A
 
 18 luglio
 18 luglio
@@ -2224,7 +2231,6 @@ Qatar
 16 ottobre
 18 luglio
 1° settembre
-3 maggio
 
 1982
 1982
@@ -2235,7 +2241,6 @@ Qatar
 1982
 1982
 1987
-1986
 
 Entrata in vigore
 
@@ -2252,6 +2257,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Qatar
 Regno Unito*
 Bermuda
 Gibilterra
@@ -2269,6 +2275,7 @@ Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
 São Tomé e Príncipe
+Seicelle
 Senegal
 Serbia
 Sierra Leone
@@ -2293,8 +2300,8 @@ Turchia
 Turkmenistan
 Tuvalu
 Ucraina
-Ungheria*
 
+3 febbraio
 8 gennaio
 11 novembre
 7 dicembre
@@ -2312,6 +2319,7 @@ Ungheria*
 30 giugno
 18 maggio
 29 ottobre
+17 luglio
 16 gennaio
 29 aprile
 26 luglio
@@ -2336,12 +2344,12 @@ Ungheria*
 4 febbraio
 22 agosto
 25 ottobre
-23 maggio
 
 30
 
 Entrata in vigore
 
+1986 A
 1971
 1982
 1988
@@ -2359,6 +2367,7 @@ Entrata in vigore
 2004 A
 2004 A
 1998 A
+2017 A
 1997 A
 1971
 2001 A
@@ -2383,8 +2392,8 @@ Entrata in vigore
 2009 A
 1985 A
 1993 A
-1975 A
 
+3 maggio
 18 luglio
 6 dicembre
 1° dicembre
@@ -2402,6 +2411,7 @@ Entrata in vigore
 30 settembre
 18 agosto
 29 gennaio
+17 ottobre
 16 aprile
 18 luglio
 26 ottobre
@@ -2426,8 +2436,8 @@ Entrata in vigore
 4 maggio
 22 novembre
 25 gennaio
-18 luglio
 
+1986
 1982
 1982
 1988
@@ -2445,6 +2455,7 @@ Entrata in vigore
 2004
 2004
 1999
+2017
 1997
 1982
 2001
@@ -2469,7 +2480,6 @@ Entrata in vigore
 2009
 1985
 1994
-1982
 
 0.747.305.412
 
@@ -2482,12 +2492,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria*
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
 Yemen
 
+23 maggio
 3 febbraio
 13 gennaio
 6 luglio
@@ -2496,18 +2508,21 @@ Yemen
 
 Entrata in vigore
 
+1975 A
 1989 A
 1989 A
 1983
 1990 A
 1979 A
 
+18 luglio
 3 maggio
 13 aprile
 6 ottobre
 18 marzo
 18 luglio
 
+1982
 1989
 1989
 1983
@@ -2517,15 +2532,19 @@ Entrata in vigore
 * Riserve e dichiarazioni
 ** Obiezioni.
 Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
-essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/Conventions oppure ottenuti presso la Direzione del diritto
+essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione
+marittima (IMO): www.imo.org/Conventions oppure ottenuti presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dal 18 lug. 1982 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-b Dal 19 nov. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20
-dic. 1999.
+b Dal 19 nov. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao
+dal 20 dic. 1999.
 
 31
 
