@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.16"
 title: "Règlement de la filière de culture générale et maturité spécialisée"
 lang: "fr"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/53975/fr"
+version: "2018-03-20"
+source: "https://www.lexfind.ch/tolv/53977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10149"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 de la filière de culture générale et maturité spécialisée
 
 Etat au
-er
-1 février 2017
+20 mars 2018
 
 La cheffe du Département de l'éducation et de la famille,
 vu le règlement de la Conférence suisse des Directeurs cantonaux de
@@ -168,96 +167,92 @@ Admission à la filière menant au certificat de culture générale
 Conditions
 d'admission
 
-Art. 10
+Art. 101) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
+pendant l’année civile en cours ou précédente et qui remplissent les exigences
+suivantes:
+a) avoir suivi l'anglais;
+b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
+français, mathématiques, allemand, sciences de la nature et anglais au
+second semestre de la 11e;
+c) comptabiliser 26 points sur les 5 disciplines ci-dessus en fin d’année.
+2
+
+Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
+minimum les conditions fixées par directive du département. Ces conditions
+font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
+l’élève n’est pas admissible en fin d’année.
+3
+
+Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
+élèves promus de la section maturité ainsi que ceux de la section moderne et
+d’une classe de raccordement qui ont rempli les conditions de promotion au
+terme du premier et du second semestre de 11e année avec un total de 18
+points au moins en français, allemand, anglais ou italien et mathématiques.
+Pondération
+
+Art. 112) Pour calculer le nombre de points requis, à l’exception des résultats
+des élèves concernés par l’article 10, alinéa 3, les moyennes du premier
+semestre et de fin d’année sont pondérées comme suit:
+Niveau
+
+Facteur de pondération
 
 1
 
-Sont admis comme élèves réguliers, les élèves provenant :
+1
 
-– de la section de maturités qui sont promus en fin de 11e année scolaire ;
-– de la section moderne qui remplissent les conditions de promotion avec un
-total de 18 points au moins en français, allemand, anglais ou italien et
-mathématiques au terme du premier et du second semestre de 11e année ;
-– de la section moderne qui ont réussi l'examen d'admission et sont promus
-en fin de 11e année avec un total de 18 points au moins en français,
-allemand, anglais ou italien et mathématiques ;
-– de la section préprofessionnelle qui ont réussi l'examen d'admission et sont
-promus en fin de 11e année avec un total de 20 points au moins en français,
-allemand, anglais et mathématiques ;
-– d'une classe de raccordement du canton de Neuchâtel qui remplissent les
-conditions de promotion au terme du premier et du second semestre avec
-un total de 18 points au moins en français, allemand, anglais et
-mathématiques ;
-– d'une classe de raccordement du canton de Neuchâtel qui ont réussi
-l'examen d'admission et sont promus en fin d'année avec un total de 18
-points au moins en français, allemand, anglais et mathématiques.
 2
 
-En principe, les titulaires d'une maturité gymnasiale ou d'une maturité
-professionnelle n'ont pas la possibilité de suivre gratuitement une voie menant
-au certificat de culture générale. Le service se prononce sur une éventuelle
-dérogation.
-Examen
-d'admission
+1,5
 
-Art. 11 Peuvent se présenter à un examen d'admission qui porte sur le
-français, l'allemand, l'anglais ou l'italien et les mathématiques les élèves
-provenant :
-– de la section moderne qui au terme du premier semestre de 11e année ne
-remplissent pas les conditions énumérées à l'article 10 ;
-– de la section préprofessionnelle qui au terme du premier semestre de 11e
-année ont un total de 20 points au moins en français, allemand, anglais et
-mathématiques, et qui remplissent les conditions de promotion ;
-– d'une classe de raccordement du canton de Neuchâtel qui au terme du
-premier semestre sont promus mais ne remplissent pas les conditions
-énumérées à l'article 10.
+Art. 123)
+Cas particuliers
+
+Art. 134) 1Les élèves d’autres cantons issus de l’école publique sont admis
+comme élèves réguliers s’ils remplissent les conditions d’admission de leur
+canton pour la filière visée. Les conditions particulières fixées dans les accords
+intercantonaux restent réservées.
+
+1)
+2)
+3)
+4)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 
 3
 
 414.110.16
-Admission
-conditionnelle
-
-Art. 12
-
-1
-
-Sont admis conditionnellement les élèves provenant :
-
-– de la section moderne qui remplissent les conditions énumérées à l'article
-10 au terme du premier semestre de 11e année ou qui ont réussi l'examen
-d'admission, mais sont promus en fin de 11e année avec un total de moins
-de 18 points en français, allemand, anglais ou italien et mathématiques ;
-– de la section préprofessionnelle qui ont réussi l'examen d'admission, mais
-sont promus en fin de 11e année avec un total de moins de 20 points en
-français, allemand, anglais et mathématiques ;
-– d'une classe de raccordement reconnue du canton de Neuchâtel qui
-remplissent les conditions énumérées à l'article 10 au terme du premier
-semestre ou qui ont réussi l'examen d'admission, mais sont promus en fin
-d'année avec un total de moins de 18 points en français, allemand, anglais
-et mathématiques ;
-– de l'École Moderne selon la directive interne du service.
 2
 
-En cas d'admission conditionnelle, les élèves doivent remplir les conditions de
-promotion au terme du premier semestre d'enseignement. Dans le cas
-contraire, l'admission régulière est refusée et l'élève doit quitter l'école, sauf
-circonstances particulières.
-Art. 13 1Les élèves issus d'autres cantons sont admis s'ils remplissent les
-conditions d'admission de leur canton de domicile. Demeurent réservés les
-accords particuliers entre cantons.
-
-Cas particuliers
-
-2
-
-Les élèves issus d'écoles privées ou provenant de l'étranger peuvent être
-soumis à un examen d'admission à la filière menant au certificat de culture
-générale.
+Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
+dossier par la direction de l’école sous un statut provisoire. La direction peut
+décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
+atteintes pour des raisons de maîtrise de la langue d’enseignement.
 3
 
-La direction de l'école décide sur la base du dossier présenté.
+Le statut provisoire implique que les conditions de promotion doivent être
+atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
+de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se
+présenter dans une filière présentant des conditions d’accès au moins
+équivalentes.
+4
 
+Les conditions d’accès pour les élèves issus d’une école privée suisse sont
+définies dans une directive du département.
+5
+
+Sur décision de la direction de l’école, un élève peut être soumis à un examen
+d’admission.
+6
+
+En principe, les titulaires d’une maturité gymnasiale, d’une maturité
+professionnelle ou une maturité spécialisée n’ont pas la possibilité de suivre
+gratuitement une voie de maturité professionnelle subséquente. Le service se
+prononce sur une éventuelle dérogation.
 Clause d'âge
 
 Art. 14 La direction de l'école se prononce, dans chaque cas, sur l'admission
@@ -266,14 +261,21 @@ reconnue pour un degré scolaire déterminé.
 
 Capacité d'accueil
 
-Art. 15 Si le nombre de candidats dépasse la capacité d'accueil de la filière
-concernée, la direction de l'école peut prévoir par directive interne des critères
-de priorité.
+Art. 155)
+
+1
+
+Le nombre d’élèves à plein temps est fixé par le département.
+
+2
+
+La direction d’école limite l’accès en fonction de la capacité d’accueil selon
+des critères de sélection édictés par la direction.
+Art. 16 1Dans la mesure des places disponibles, la direction de l'école peut
+admettre des élèves en qualité d'auditeurs.
 
 Auditeurs
 
-Art. 16 1Dans la mesure des places disponibles, la direction de l'école peut
-admettre des élèves en qualité d'auditeurs.
 2
 
 Les auditeurs peuvent être soumis à une taxe d'auditeur. La direction de
@@ -293,10 +295,6 @@ Les élèves non promus en fin de première année de maturité gymnasiale sont
 admis sur dossier en deuxième année sous réserve de résultats minimaux
 dans certaines disciplines qui peuvent différer selon l'option choisie, avec un
 statut d'admission provisoire.
-
-4
-
-414.110.16
 Changement
 d'option
 
@@ -307,6 +305,14 @@ dans l'option commence au 4e semestre au plus tard.
 
 La mise à niveau que le changement implique est placée sous la
 responsabilité de la personne en formation.
+
+5)
+
+4
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+414.110.16
 Dispenses
 
 Art. 19 1La direction de l'école peut dispenser de certains cours les élèves qui
@@ -387,9 +393,6 @@ Au terme de chaque premier semestre, l'école délivre un bulletin.
 
 Ce bulletin consigne pour chaque discipline la moyenne des résultats obtenus
 par l'élève pendant le semestre, exprimée en point entier ou demi-point. Le
-5
-
-414.110.16
 bulletin est indicatif, sauf pour les élèves admis conditionnellement ou
 provisoirement et les élèves qui répètent l'année ; le bulletin prend alors une
 valeur décisionnelle.
@@ -401,6 +404,9 @@ Art. 24
 
 Au terme de chaque année, l'école délivre un bulletin.
 
+5
+
+414.110.16
 2
 
 Ce bulletin consigne pour chaque discipline la moyenne des résultats obtenus
@@ -422,7 +428,7 @@ Conditions
 d'admission pour
 l'option pédagogie
 
-Art. 261) 1En sus des conditions de promotion, les personnes en formation
+Art. 266) 1En sus des conditions de promotion, les personnes en formation
 doivent satisfaire aux conditions cumulatives suivantes en fin de 1ère année du
 certificat de culture générale :
 a) une moyenne de français égale ou supérieure à 4.5 ;
@@ -458,27 +464,33 @@ a) validation du dossier stage.
 Décision de
 promotion
 
+Promotion
+conditionnelle
+
 Art. 29 La direction, sur préavis du conseil de classe, décide de :
-– la promotion ;
-– la promotion conditionnelle dans le semestre suivant ;
-– la non-promotion impliquant une répétition de l'année ;
-1)
+–
+–
+–
+–
+
+Art. 30 1L'élève mis au bénéfice d'une promotion conditionnelle doit, au terme
+du premier semestre de l'année scolaire suivante, remplir les conditions de
+promotion. Dans le cas contraire, l'élève doit reprendre sa formation au degré
+inférieur.
+6)
 
 6
+
+la promotion ;
+la promotion conditionnelle dans le semestre suivant ;
+la non-promotion impliquant une répétition de l'année ;
+la non-promotion impliquant une exclusion de la formation.
 
 er
 
 Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 février 2017
 
 414.110.16
-– la non-promotion impliquant une exclusion de la formation.
-Promotion
-conditionnelle
-
-Art. 30 1L'élève mis au bénéfice d'une promotion conditionnelle doit, au terme
-du premier semestre de l'année scolaire suivante, remplir les conditions de
-promotion. Dans le cas contraire, l'élève doit reprendre sa formation au degré
-inférieur.
 2
 
 En première et deuxième année, les élèves qui répètent l'année doivent
@@ -545,11 +557,8 @@ bureautique, informatique, communication ;
 domaine "histoire, géographie, civisme / économie, droit et société" ;
 mathématiques ;
 travail personnel.
-7
 
-414.110.16
 b) en sus pour l'option pédagogie :
-–
 –
 –
 –
@@ -561,8 +570,10 @@ biologie ;
 chimie ;
 physique ;
 domaine "dessin, arts visuels / éducation musicale" ;
-domaine "expression / éducation physique et sportive".
+7
 
+414.110.16
+– domaine "expression / éducation physique et sportive".
 c) en sus pour l'option santé :
 –
 –
@@ -652,16 +663,16 @@ Seuls les résultats de la dernière année enseignée sont pris en compte.
 
 Dans les domaines, la pondération des notes de disciplines est faite au
 prorata du nombre d'heures enseignées.
-
-8
-
-414.110.16
 4
 
 Restent réservées les conditions particulières relatives aux dispenses
 d'examen.
+
+8
+
+414.110.16
 Examens du
-Art. 362)
+Art. 367)
 certificat de culture final :
 générale
 
@@ -732,6 +743,9 @@ civisme"
 - psychologie
 - "philosophie,
 éthique"
+ou
+"histoire,
+géographie,
 
 x
 
@@ -749,7 +763,7 @@ visuels
 Option
 musique
 
-2)
+7)
 
 Genre d'examens
 pratique
@@ -776,6 +790,8 @@ x
 x
 x
 
+x
+
 er
 
 Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 février 2017
@@ -786,9 +802,6 @@ Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 f
 
 Option sport
 
-ou
-"histoire,
-géographie,
 civisme"
 - instrument principal
 - mathématiques
@@ -800,8 +813,6 @@ ou
 géographie,
 civisme"
 - disciplines sportives
-
-x
 
 x
 x
@@ -861,15 +872,15 @@ alinéa 4.
 Conditions de
 réussite
 
-10
-
 Art. 39 Pour obtenir le certificat de culture générale les candidats doivent
 satisfaire aux conditions cumulatives suivantes :
-
-414.110.16
 a) une moyenne générale égale ou supérieure à 4.0 ;
 b) pas plus de trois moyennes de disciplines ou domaines insuffisantes après
 les combinaisons prévues à l’article 22 alinéa 3 ;
+
+10
+
+414.110.16
 c) la somme des écarts entre les notes insuffisantes après les combinaisons et
 la note 4.0 inférieure ou égale à 2.0 ;
 d) un dossier stage validé.
@@ -933,12 +944,13 @@ critères définis dans une directive séparée.
 2
 
 La maturité spécialisée santé comprend :
-11
 
-414.110.16
 a) le certificat de culture générale ;
 b) des cours théoriques et pratiques validés selon les critères définis par une
 directive séparée ;
+11
+
+414.110.16
 c) des stages pratiques validés selon les critères définis par une directive
 séparée ;
 d) un travail de maturité en lien avec le domaine santé, selon les critères
@@ -988,7 +1000,7 @@ a) les stages pratiques ont été réussis et validés ;
 b) le travail de maturité a obtenu au moins la mention « suffisant ».
 Échec
 
-Art. 463) 1Tout retrait pendant la formation est considéré comme un échec de
+Art. 468) 1Tout retrait pendant la formation est considéré comme un échec de
 l’année en cours.
 2
 
@@ -996,7 +1008,13 @@ En cas d’échec en maturité spécialisée option pédagogie, il n'est possibl
 se représenter qu'une seule fois à l'examen. Tous les examens des disciplines
 insuffisantes doivent être répétés, en ayant suivi ou non les cours au préalable.
 En cas de répétition de l'examen, seule la nouvelle note compte.
-3)
+3
+
+En cas d’échec en maturité spécialisée option santé, il n’est possible de se
+représenter qu’une seule fois. Un travail de maturité insuffisant implique un
+échec à la maturité spécialisée. Une directive séparée de l'école précise le
+calendrier et les modalités d’une répétition.
+8)
 
 12
 
@@ -1005,12 +1023,6 @@ er
 Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 février 2017
 
 414.110.16
-3
-
-En cas d’échec en maturité spécialisée option santé, il n’est possible de se
-représenter qu’une seule fois. Un travail de maturité insuffisant implique un
-échec à la maturité spécialisée. Une directive séparée de l'école précise le
-calendrier et les modalités d’une répétition.
 4
 
 En cas d’échec en maturité spécialisée option travail social, il n’est possible
@@ -1044,7 +1056,7 @@ Art. 48 Le présent règlement abroge :
 – le règlement des études, admission, promotion, examens, option santé,
 option socio-pédagogique de l'École du secteur tertiaire du Centre
 interrégional de formation des Montagnes neuchâteloise, du 16 janvier
-20064).
+20069).
 
 Recours
 
@@ -1054,7 +1066,7 @@ Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19795).
+et la juridiction administratives (LPJA), du 27 juin 197910).
 Entrée en vigueur
 
 Art. 50 1Le présent règlement entre en vigueur au début de l'année scolaire
@@ -1063,18 +1075,15 @@ Art. 50 1Le présent règlement entre en vigueur au début de l'année scolaire
 
 Pour les élèves qui ont commencé la filière menant au certificat de culture
 générale avant 2016, des dispositions transitoires sont fixées par directive.
-4)
-5)
-
-FO 2006 N° 6
-RSN 152.130
-
-13
-
-414.110.16
 3
 
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-14
+9)
+10)
+
+FO 2006 N° 6
+RSN 152.130
+
+13
