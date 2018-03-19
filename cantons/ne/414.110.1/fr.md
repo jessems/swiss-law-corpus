@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2017-08-14"
-source: "https://www.lexfind.ch/tolv/57534/fr"
+version: "2018-03-20"
+source: "https://www.lexfind.ch/tolv/57536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ juillet
 Règlement
 général des filières de maturité professionnelle
 
-Etat en
-août 2017
+Etat au
+20 mars 2018
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -118,83 +118,125 @@ CHAPITRE 2
 Admission
 Conditions
 d'admission en
-filière intégrée
+filière MP3 en
+école à plein
+temps
 
-Art. 6 1Sont admis comme élèves réguliers, les élèves provenant de l'année
-scolaire précédente:
-– de la section de maturités qui sont promus en fin de 11e année scolaire;
-– de la section moderne qui remplissent les conditions de promotion au terme
-du premier et du second semestre de 11e année avec un total de 18 points
-au moins en français, allemand, anglais ou italien et mathématiques;
-– de la section moderne qui ont réussi l'examen d'admission et sont promus
-en fin de 11e année avec un total de 18 points au moins en français,
-allemand, anglais ou italien et mathématiques;
-– de la section préprofessionnelle qui ont réussi l'examen d'admission et sont
-promus en fin de 11e année avec un total de 20 points en français,
-allemand, anglais et mathématiques;
-– d'une classe de raccordement reconnue et qui remplissent les conditions de
-promotion au terme du premier et du second semestre avec un total de 18
-points au moins en français, allemand, anglais et mathématiques ;
+Art. 66) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
+pendant l’année civile en cours ou précédente et qui remplissent les exigences
+suivantes:
+a) avoir suivi l'anglais;
+b) avoir suivi au moins 3 disciplines de niveau 2 parmi les 5 suivantes:
+français, mathématiques, allemand, sciences de la nature et anglais au
+second semestre de la 11e;
+c) comptabiliser 29 points sur les 5 disciplines ci-dessus en fin d’année.
+2
+
+Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
+minimum les conditions fixées par directive du département. Ces conditions
+font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
+l’élève n’est pas admissible en fin d’année.
+
+6)
 
 2
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 
 414.110.1
-– d'une classe de raccordement qui ont réussi l'examen d'admission et sont
-promus en fin d'année avec un total de 18 points au moins en français,
-allemand, anglais et mathématiques.
+3
+
+Les élèves qui ont terminé leur scolarité obligatoire avant 2018 doivent être
+promus de section maturité en fin de 11e.
+Conditions
+d'admission en
+filière MP4 en
+école à plein
+temps
+
+Art. 77) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
+pendant l’année civile en cours ou précédente et qui remplissent les exigences
+suivantes:
+a) avoir suivi l'anglais ;
+b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
+français, mathématiques, allemand, sciences de la nature et anglais au
+second semestre de la 11e;
+c) comptabiliser 26 points sur les 5 disciplines ci-dessus en fin d’année.
 2
 
-En principe, les titulaires d'une maturité gymnasiale, d'une maturité
-professionnelle ou d'une maturité spécialisée n'ont pas la possibilité de suivre
-gratuitement une voie de maturité professionnelle subséquente. Le SFPO se
-prononce sur une éventuelle dérogation.
-Examen
-d'admission
+Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
+minimum les conditions fixées par directive du département. Ces conditions
+font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
+l’élève n’est pas admissible en fin d’année.
+3
 
-Art. 7 Peuvent se présenter à un examen d'admission qui porte sur le
-français, l'allemand, l'anglais ou l'italien et les mathématiques les élèves
-provenant:
-– de la section moderne qui au terme du premier semestre de 11e année ne
-remplissent pas les conditions énumérées à l'article 6;
-– de la section préprofessionnelle qui au terme du premier semestre de 11e
-année ont un total de 20 points en français, allemand, anglais et
-mathématiques, et pour autant qu'ils remplissent les conditions de
-promotion;
-– d'une classe de raccordement reconnue du canton de Neuchâtel et qui au
-terme du premier semestre sont promus mais ne remplissent pas les
-conditions énumérées à l'article 6.
+Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
+élèves promus de la section de maturité ainsi que ceux de la section moderne
+et d’une classe de raccordement qui ont rempli les conditions de promotion au
+terme du premier et du second semestre de 11e année avec un total de 18
+points au moins en français, allemand, anglais ou italien et mathématiques.
+Conditions
+Art. 7a8) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
+d’admission en
+et au bénéfice d’un contrat d’apprentissage qui, pendant l’année civile en cours
+filière MP3 ou 4 en
+ou précédente, remplissent les exigences suivantes:
+dual
 
-Admission
-conditionnelle
+a) avoir suivi l’anglais;
+b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
+français, mathématiques, allemand, sciences de la nature et anglais au
+second semestre de la 11e;
+c) comptabiliser 26 points sur les 5 disciplines ci-dessus en fin d’année.
+2
 
-Art. 8
+Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
+minimum les conditions fixées par directive du département. Ces conditions
+font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
+l’élève n’est pas admissible en fin d’année.
+3
+
+Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
+élèves promus de la section de maturité ainsi que ceux de la section moderne
+et d’une classe de raccordement qui ont rempli les conditions de promotion au
+terme du premier et du second semestre de 11e année avec un total de 18
+points au moins en français, allemand, anglais ou italien et mathématiques et
+qui sont au bénéfice d’un contrat d’apprentissage.
+4
+
+Pour la MP Economie & services, sont admis également les élèves promus de
+la section moderne et qui sont au bénéfice d’un contrat d’apprentissage.
+Pondération
+
+Art. 89) 1Pour calculer le nombre de points requis, à l’exception des résultats
+des élèves concernés par l’article 6, alinéa 3 et l’article 7, alinéa 3, les
+moyennes du premier semestre et de fin d’année sont pondérées comme suit:
+
+7)
+8)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+3
+
+414.110.1
+Niveau
+
+Facteur de pondération
 
 1
 
-Sont admis conditionnellement les élèves provenant:
+1
 
-– de la section moderne et qui remplissent les conditions énumérées à
-l'article 6 au terme du premier semestre de 11e année ou qui ont réussi
-l'examen d'admission, mais sont promus en fin de 11e année avec un total
-de moins de 18 points en français, allemand, anglais ou italien et
-mathématiques;
-– de la section préprofessionnelle et qui ont réussi l'examen d'admission,
-mais sont promus en fin de 11e année avec un total de moins de 20 points
-en français, allemand, anglais et mathématiques;
-– d'une classe de raccordement reconnue du canton de Neuchâtel et qui
-remplissent les conditions énumérées à l'article 6 au terme du premier
-semestre ou qui ont réussi l'examen d'admission, mais sont promus en fin
-d'année avec un total de moins de 18 points en français, allemand, anglais
-et mathématiques;
-– de l'Ecole Moderne et qui sont considérés comme répondant aux conditions
-de l'art. 6, selon directive interne du service.
 2
 
-En cas d'admission conditionnelle, les élèves doivent être promus au terme
-du premier semestre d'enseignement. Dans le cas contraire, l'admission
-régulière est refusée et l'élève doit quitter l'école, sauf circonstances
-particulières. Les élèves de l'école Moderne doivent être promus au terme du
-second semestre.
+1,5
+
+2
+
+Abrogé.
+
 Admission en
 maturité post-CFC
 
@@ -205,41 +247,69 @@ qui ont réussi l'examen d'admission à cette filière.
 
 Les titulaires d'un CFC de commerce profil E peuvent accéder sans examen
 dans la filière travail social ou économie et services, type économie.
-
-3
-
-414.110.1
-
 Cas particuliers
 
-Art. 10 1Les élèves issus d'autres cantons sont admis s'ils remplissent les
-conditions d'admission de leur canton de domicile. Demeurent réservés les
-accords particuliers entre cantons.
+Art. 1010) 1Les élèves d’autres cantons issus de l’école publique sont admis
+comme élèves réguliers s’ils remplissent les conditions d’admission de leur
+canton pour la filière visée. Les conditions particulières fixées dans les accords
+intercantonaux restent réservées.
 2
 
-Les élèves issus d'écoles privées sont soumis à un examen d'admission.
-
+Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
+dossier par la direction de l’école sous un statut provisoire. La direction peut
+décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
+atteintes pour des raisons de maîtrise de la langue d’enseignement.
 3
 
-La direction de l'école décide sur la base du dossier présenté.
-
+Le statut provisoire implique que les conditions de promotion doivent être
+atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
+de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se
+présenter dans une filière présentant des conditions d’accès au moins
+équivalentes.
 4
 
-La direction de l'école peut décider de soumettre à l'examen, les élèves dont
-les résultats ne sont pas transposables dans les conditions neuchâteloises, si
-l'accord prévoit ces conditions.
+Les conditions d’accès pour les élèves issus d’une école privée suisse sont
+définies dans une directive du département.
+5
+
+Sur décision de la direction de l’école, un élève peut être soumis à un examen
+d’admission.
+6
+
+En principe, les titulaires d’une maturité gymnasiale, d’une maturité
+professionnelle ou une maturité spécialisée n’ont pas la possibilité de suivre
+gratuitement une voie de maturité professionnelle subséquente. Le service se
+prononce sur une éventuelle dérogation.
 Clause d'âge
 
 Art. 11 L'école se prononce, dans chaque cas, sur l'admission des élèves et
 auditeurs dont l'âge dépasse de plus de deux ans la norme reconnue pour un
 degré scolaire déterminé.
 
-Capacité d'accueil
+Capacité d’accueil Art. 1211) 1Le nombre d’élèves à plein temps est fixé par le département.
+en filières en école
+2
+à plein temps
+La direction de l'école peut appliquer des critères de sélection ou organiser un
 
-Art. 12 Si le nombre de candidats dépasse la capacité d'accueil de la filière
-concernée, la direction peut prévoir par directive interne des critères de
-priorité.
+concours d'entrée:
+- en MP santé et social, si le nombre de candidats est supérieur aux places
+de stage disponibles;
+- en MP technique, architecture et sciences de la vie, si le nombre de
+candidats est supérieur à la capacité d'accueil;
+9)
 
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+11)
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+10)
+
+4
+
+414.110.1
+- en MP économie et services, si le nombre de candidats est supérieur à la
+capacité d’accueil.
 Auditeurs
 
 Art. 13 Dans la mesure des places disponibles, l'école peut admettre des
@@ -284,9 +354,6 @@ international de langue.
 
 Le service décide des dispenses en matière d'examen.
 
-4
-
-414.110.1
 CHAPITRE 3
 Personnes en formation
 Statut
@@ -299,7 +366,7 @@ Elles ont l'obligation de suivre tous les cours prévus à l'horaire.
 
 Pratique
 
-Art. 18a6)
+Art. 18a12)
 
 1
 
@@ -323,6 +390,13 @@ service.
 L’entreprise qui accueille un ou une stagiaire pour une durée supérieure à 6
 mois doit être au bénéfice d’une autorisation de former.
 
+12)
+
+Introduit par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+
+5
+
+414.110.1
 CHAPITRE 4
 Promotion
 Système de
@@ -375,13 +449,6 @@ Bulletin semestriel
 
 Art. 22 1Au terme de chaque semestre, l'école délivre un bulletin qui décide
 de la promotion dans le semestre suivant.
-6)
-
-Introduit par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-
-5
-
-414.110.1
 2
 
 Ce bulletin consigne les différentes notes, appréciations ou observations à
@@ -394,9 +461,9 @@ compte pas, mais doit figurer dans le bulletin.
 Conditions de
 promotion
 
-Art. 237) 1Sauf dispositions particulières, pour être promues dans le semestre
-subséquent, les personnes en formation doivent avoir effectué toutes les
-évaluations fixées par branche et par filière et satisfaire aux conditions
+Art. 2313) 1Sauf dispositions particulières, pour être promues dans le
+semestre subséquent, les personnes en formation doivent avoir effectué toutes
+les évaluations fixées par branche et par filière et satisfaire aux conditions
 cumulatives suivantes:
 a) remplir, pour les filières en école à plein temps, les conditions de la
 formation CFC;
@@ -405,6 +472,16 @@ supérieure à 4.0 sur les moyennes semestrielles des branches théoriques;
 c) obtenir dans les branches maturité professionnelle:
 - une moyenne générale égale ou supérieure à 4.0;
 - pas plus de deux moyennes de branche inférieures à 4.0;
+13)
+
+6
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016 et A du 30 août
+2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+
+414.110.1
 - une somme des écarts entre les notes insuffisantes et la note 4.0
 inférieure ou égale à 2.0.
 2
@@ -450,16 +527,6 @@ Art. 27 La répétition peut être refusée, notamment lorsque l'échec est dû 
 des absences fréquentes ou délibérées ou à des résultats très nettement
 insuffisants.
 
-7)
-
-6
-
-er
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016 et A du 30 août
-2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-
-414.110.1
 Exclusion
 de la filière
 
@@ -478,12 +545,21 @@ un changement de filière.
 
 Exceptions
 
-Art. 308) La direction peut accorder une promotion conditionnelle en maturité
+Art. 3014) La direction peut accorder une promotion conditionnelle en maturité
 post-CFC à temps complet ou une promotion conditionnelle supplémentaire en
 maturité intégrée et en maturité post-CFC à temps partiel lorsque, pour cause
 de maladie, ou de circonstances particulières, les résultats ne répondraient
 pas aux conditions de promotion.
 
+14)
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+7
+
+414.110.1
 CHAPITRE 5
 Procédures de qualification
 Organisation
@@ -536,16 +612,6 @@ Plagiat
 Art. 35 1Dans le cadre de la rédaction de leur travail interdisciplinaire, les
 candidats attestent par écrit qu'ils ont réalisé seuls leur travail et se conforment
 aux directives établies par la direction.
-
-8)
-
-er
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
-
-7
-
-414.110.1
 2
 
 Si, ultérieurement, il est prouvé que les affirmations du candidat ou de la
@@ -571,8 +637,18 @@ d'examen selon l'article 17 et selon la directive du service.
 Travail
 interdisciplinaire
 
-Art. 389) 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 3815) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
+
+15)
+
+8
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+414.110.1
 2
 
 Il comprend à parts égales, la note du travail interdisciplinaire centré sur un
@@ -594,7 +670,7 @@ Le dossier relatif au TIP remis après le délai imparti est sanctionné par la 
 sanctionné par la note 1.0.
 Calcul des notes
 
-Art. 3910) 1La note d'école correspond à la moyenne des notes de tous les
+Art. 3916) 1La note d'école correspond à la moyenne des notes de tous les
 bulletins semestriels. Elle est arrondie au demi-point ou à l'entier.
 2
 
@@ -611,26 +687,11 @@ première décimale.
 Conditions de
 réussite
 
-Art. 4011) 1Pour obtenir la maturité professionnelle, les candidats doivent
+Art. 4017) 1Pour obtenir la maturité professionnelle, les candidats doivent
 satisfaire aux conditions cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) obtenir dans les branches de maturité professionnelle:
 – une note globale égale ou supérieure à 4.0;
-9)
-
-er
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
-er
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
-11)
-er
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
-10)
-
-8
-
-414.110.1
 – pas plus de deux moyennes de branche inférieures à 4.0;
 – une somme des écarts entre les notes insuffisantes et la note 4.0
 inférieure ou égale à 2.0.
@@ -659,6 +720,19 @@ professionnelle
 Art. 42 1La personne qui échoue à l'examen de maturité professionnelle
 reçoit le CFC pour autant qu'elle remplisse les conditions requises pour
 l'obtenir.
+
+16)
+17)
+
+er
+
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+er
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+9
+
+414.110.1
 2
 
 En cas d'échec au CFC et de réussite des examens de maturité, le titre de
@@ -710,9 +784,6 @@ Répétants
 Art. 45 Les élèves domiciliés dans le canton et qui se présentent une
 seconde fois à l'examen ne sont pas soumis à un écolage.
 
-9
-
-414.110.1
 Frais de matériel
 
 Art. 46 1Les élèves doivent s'acquitter en début d'année d'un forfait pour les
@@ -727,10 +798,17 @@ CHAPITRE PREMIER
 Maturité arts visuels et arts appliqués
 Admission
 
-Art. 47 En dérogation aux articles 6 à 8, sont admis les élèves qui ont réussi
-le concours d'entrée et, qui sont promus du degré 11 de la section de maturités
-ou qui ont réussi l'examen d'admission en MPArt.
+Art. 4718) En dérogation aux articles 6 à 7, sont admis les élèves qui ont
+réussi le concours d'entrée et l'examen d'admission en maturité
+professionnelle arts visuels et arts appliqués.
 
+18)
+
+10
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+414.110.1
 Promotion
 
 Art. 48 1En dérogation à l'article 23, les résultats sont suffisants lorsque
@@ -766,6 +844,9 @@ Arts appliqués, arts, culture
 Information et communication
 Mathématiques
 
+Diplôme de l'Ecole Art. 50
+d'arts appliqués
+
 Forme
 oral
 écrit et oral
@@ -774,16 +855,12 @@ pratique et oral
 pratique et écrit
 écrit
 
-Diplôme de l'Ecole Art. 50 1Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
-d'arts appliqués
-N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au
+1
 
+Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
+N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au
 terme de sa formation, l'élève doit satisfaire aux conditions cumulatives
 suivantes:
-
-10
-
-414.110.1
 a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
 moins;
 b) obtenir une moyenne annuelle dans la branche "Atelier" de 4.0 au moins;
@@ -797,25 +874,20 @@ f) obtenir une moyenne au travail de diplôme de 4.0 au moins.
 Les modalités du travail de diplôme pour les formations concernées sont
 fixées dans des directives de l'école.
 
+11
+
+414.110.1
 CHAPITRE 2
 Maturité économie et services, type "économie"
-Admission des
-élèves en
-formation alternée
-
-Art. 51 En dérogation aux articles 6 à 8, les élèves titulaires d'un contrat
-d'apprentissage et promus du degré 11 de la section moderne ou d'une classe
-de raccordement sont admis en maturité intégrée économie et services, type
-économie.
-
+Art. 5119)
 Formation en
 école à plein
 temps
 
 Art. 52 Les filières maturité économie et services, type "économie" en école à
 plein temps font l'objet de deux règlements cantonaux séparés:
-a) filière selon le modèle 3i (intégré)12);
-b) filière selon le modèle 3+1 (concentré)13).
+a) filière selon le modèle 3i (intégré)20);
+b) filière selon le modèle 3+1 (concentré)21).
 
 Promotion dans la
 filière CFC/MP
@@ -848,17 +920,9 @@ maturité
 
 Art. 54 L'examen de maturité porte sur les branches suivantes:
 Branches
-12)
-13)
 
 Forme
 
-RSN 414.110.15.1
-RSN 414.110.15.2
-
-11
-
-414.110.1
 Français
 Allemand ou Italien
 Anglais
@@ -874,15 +938,32 @@ Economie et droit
 écrit
 
 Prise en compte
-Art. 54a14) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
+Art. 54a22) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
 des notes de
 la formation professionnelle initiale d'Employée de commerce/employé de
 branche de
-commerce avec certificat fédéral de capacité (CFC), du 26 septembre 201115),
+commerce avec certificat fédéral de capacité (CFC), du 26 septembre 201123),
 maturité dans le
 CFC d'employé de les prestations CFC pour les branches communes (français, allemand, italien)
 commerce profil E, sont arrondies au demi-point ou à l'entier.
 voie duale
+
+19)
+
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+RSN 414.110.15.1
+21)
+RSN 414.110.15.2
+22)
+er
+Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+23)
+RS 412.101.221.73
+20)
+
+12
+
+414.110.1
 Articulation de la
 maturité
 professionnelle
@@ -920,7 +1001,7 @@ Allemand/Anglais/Italien
 Economie et droit,
 Finance et comptabilité
 Histoire, ICA, Technique et
-environnement
+Environnement
 
 Français
 Allemand/Anglais/Italien
@@ -931,9 +1012,7 @@ CHAPITRE 3
 Maturité santé et maturité travail social
 Admission
 
-Art. 57 En dérogation aux articles 6 à 8, sont admis aux études menant aux
-maturités professionnelles santé et travail social, modèle intégré, les élèves
-promus du degré 11 de la section de maturités et les élèves ayant réussi le
+Art. 5724) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
 cours de maturité et sensibilisation à la profession.
 
 Promotion pour le
@@ -952,17 +1031,6 @@ ou égale à 4.0.
 
 Un stage interrompu, sauf cas exceptionnel, est sanctionné par la note 1.0.
 
-14)
-15)
-
-12
-
-er
-
-Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
-RS 412.101.221.73
-
-414.110.1
 3
 
 Un stage insuffisant peut être répété une seule fois.
@@ -986,6 +1054,13 @@ Un stage interrompu, sauf cas exceptionnel, est sanctionné par la note 1.0.
 
 Un stage insuffisant peut être répété une seule fois.
 
+24)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+13
+
+414.110.1
 Examen de
 maturité
 
@@ -1036,28 +1111,13 @@ Forme
 
 CHAPITRE 5
 Maturité technique, architecture et sciences de la vie
-Admission en
-MP – 3 ans
-
-Art. 62 En dérogation à l'article 6, sont admis exclusivement aux études
-menant à la maturité professionnelle modèle intégré en 3 ans, les élèves
-promus de 11e section de maturités.
-Art. 6316)
-
+Art. 6225)
+Art. 6326)
 Examen de
 maturité
 
 Art. 64 L'examen de maturité porte sur les branches suivantes:
 Branches
-16)
-
-Forme
-
-Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-
-13
-
-414.110.1
 Français
 Allemand
 Anglais
@@ -1065,6 +1125,7 @@ Mathématiques (branche fondamentale)
 Sciences naturelles (physique, chimie)
 Mathématiques (branche spécifique)
 
+Forme
 écrit et oral
 écrit et oral
 écrit et oral
@@ -1082,6 +1143,15 @@ Art. 65 1Le présent règlement entre en vigueur au début de l'année scolaire
 
 Des dispositions transitoires sont prévues pour les élèves soumis à l'ancien
 droit qui redoublent ou qui répètent une année.
+25)
+26)
+
+14
+
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+
+414.110.1
 3
 
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
@@ -1090,7 +1160,7 @@ Abrogation
 
 Art. 66 Le présent règlement abroge:
 – le règlement organique des lycées d'enseignement professionnel, du 12 mai
-199917).
+199927).
 
 Recours
 
@@ -1100,12 +1170,12 @@ Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197918).
+et la juridiction administratives (LPJA), du 27 juin 197928).
 
-17)
-18)
-
-14
+27)
+28)
 
 FO 1999 N° 37
 RSN 152.130
+
+15
