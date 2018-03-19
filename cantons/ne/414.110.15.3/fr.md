@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.3"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/64676/fr"
+version: "2018-03-20"
+source: "https://www.lexfind.ch/tolv/64678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12438"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ maturité professionnelle orientation Economie et services,
 type Economie, modèle i (intégré) en école à plein temps
 
 Etat au
-er
-1 août 2016
+20 mars 2018
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -81,33 +80,86 @@ Admission
 Conditions
 d'admission
 
-Art. 3 Sont admis comme élèves réguliers en filière CFC/MP modèle intégré,
-les élèves promus en 11e année de la section de maturités durant l'année
-scolaire précédant l'entrée en formation.
+Art. 32) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
+pendant l’année civile en cours ou précédente et qui remplissent les exigences
+suivantes:
+a) avoir suivi l'anglais;
+b) avoir suivi au moins 3 disciplines de niveau 2 parmi les 5 suivantes:
+français, mathématiques, allemand, sciences de la nature et anglais au
+second semestre de la 11e;
+c) comptabiliser 29 points sur les 5 disciplines ci-dessus en fin d’année.
+2
+
+Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
+minimum les conditions fixées par directive du département. Ces conditions
+font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
+l’élève n’est pas admissible en fin d’année.
+3
+
+Les élèves qui ont terminé leur scolarité obligatoire avant 2018 doivent être
+promus de section maturité en fin de 11e.
+Pondération
 
 Autres
 provenances
 
-Art. 4 1Les élèves provenant d'une école officielle d'un autre canton sont
-admis en qualité d'élèves réguliers s'ils satisfont aux conditions d'entrée dans
-une filière identique du canton concerné. Demeurent réservés les accords
-particuliers entre cantons.
+Art. 3a3) Pour calculer le nombre de points requis, à l’exception des résultats
+des élèves concernés par l’article 3, alinéa 3, les moyennes du premier
+semestre et de fin d’année sont pondérées comme suit:
+Niveau
+
+Facteur de pondération
+
+1
+
+1
+
 2
 
-La direction examine les dossiers des élèves ne remplissant pas les
-conditions énoncées ci-dessus, mais pour lesquels une équivalence de niveau
-scolaire peut être reconnue. Les élèves peuvent être astreints à un examen
-d'admission.
+1,5
+
+Art. 44) 1Les élèves d’autres cantons issus de l’école publique sont admis
+comme élèves réguliers s’ils remplissent les conditions d’admission de leur
+canton pour la filière visée. Les conditions particulières fixées dans les accords
+intercantonaux restent réservées.
+2
+
+Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
+dossier par la direction de l’école sous un statut provisoire. La direction peut
+décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
+atteintes pour des raisons de maîtrise de la langue d’enseignement.
 3
 
-La direction peut admettre des candidats jusqu'en début de 2e année, sur
-présentation et acceptation d'un dossier.
+Le statut provisoire implique que les conditions de promotion doivent être
+atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
+de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se
+présenter dans une filière présentant des conditions d’accès au moins
+équivalentes.
 4
 
-Dans ce cas, l'admission est conditionnelle. Cela signifie que les élèves
-doivent remplir les conditions de promotion au terme du premier semestre
-d'enseignement. Dans le cas contraire, l'admission régulière est refusée et
-l'élève doit quitter la filière sauf circonstances particulières.
+Les conditions d’accès pour les élèves issus d’une école privée suisse sont
+définies dans une directive du département.
+5
+
+Sur décision de la direction de l’école, un élève peut être soumis à un examen
+d’admission.
+6
+
+En principe, les titulaires d’une maturité gymnasiale, d’une maturité
+professionnelle ou une maturité spécialisée n’ont pas la possibilité de suivre
+2)
+3)
+4)
+
+2
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+414.110.15.3
+gratuitement une voie de maturité professionnelle subséquente. Le service se
+prononce sur une éventuelle dérogation.
 En particulier
 
 Art. 5 L'admission peut être subordonnée aux possibilités d'accueil. Sauf
@@ -145,11 +197,9 @@ postobligatoires et de l'orientation (ci-après: le service).
 3
 
 Tout passage doit recevoir l'aval de la direction. La mise à niveau que le
-transfert implique est placé sous la responsabilité de la personne en formation.
+transfert implique est placée sous la responsabilité de la personne en
+formation.
 
-2
-
-414.110.15.3
 CHAPITRE 2
 Droits et obligations des élèves
 Contrat de
@@ -189,6 +239,10 @@ des acquis
 Art. 11 1Avant l'entrée en formation, des dispenses de cours et/ou d'examen
 peuvent être octroyées aux titulaires d'un titre du secondaire 2 et/ou d'un
 diplôme international de langue.
+
+3
+
+414.110.15.3
 2
 
 La direction peut dispenser de certains cours les élèves pouvant justifier de
@@ -233,9 +287,6 @@ a) les moyennes semestrielles de branche;
 b) les moyennes générales semestrielles;
 c) les observations éventuelles à valeur promotionnelle ou indicative;
 d) la décision de promotion.
-3
-
-414.110.15.3
 Moyenne
 semestrielle
 
@@ -264,6 +315,9 @@ concernées.
 Elle se calcule au centième et est arrondie au dixième supérieur à partir de
 cinq centièmes.
 
+4
+
+414.110.15.3
 CHAPITRE 4
 Conditions de promotion
 Principe
@@ -307,9 +361,6 @@ et "Economie et droit".
 
 La branche E&S est pondérée deux fois dans la moyenne et les écarts à 4.0.
 
-4
-
-414.110.15.3
 Conditions
 de promotion
 
@@ -325,6 +376,9 @@ b) Branches MP:
 – une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 2.0.
 
+5
+
+414.110.15.3
 Décision
 
 Art. 22 Sur la base du bulletin semestriel et du préavis du conseil de classe,
@@ -382,9 +436,6 @@ de courte durée
 Art. 27 1Un stage en entreprise d'une durée de quatre semaines
 consécutives, sauf circonstances particulières, doit être effectué avant le début
 de la 3e année et en-dehors des périodes de cours.
-5
-
-414.110.15.3
 2
 
 Le stage de courte durée a pour objectif de permettre d'acquérir des
@@ -405,9 +456,12 @@ conditions.
 Contrat de stage
 de courte durée
 
+6
+
 Art. 29 Un contrat de stage de courte durée est signé entre l'entreprise et la
 personne en formation. Une copie est remise à la direction de l'école.
 
+414.110.15.3
 Rupture de contrat Art. 30
 
 Sauf circonstances particulières, l'élève qui n'a pas effectué son stage
@@ -452,9 +506,6 @@ pratique intégrée
 (CC-PPI)
 
 b) partie scolaire:
-
-3
-
 - branche 1
 
 Français
@@ -500,11 +551,9 @@ Travaux de projet
 moyenne d'"Approfondir et relier"
 et du TIP
 
+3
+
 Pour la MP, les branches suivantes sont prises en compte:
-
-6
-
-414.110.15.3
 - Français
 
 note d'examen et note d'école
@@ -538,12 +587,16 @@ note d'école
 note d'école
 
 - Travail interdisciplinaire
-Travail
-interdisciplinaire
 
 note d'école (TIB) et note du TIP
 
-Art. 332) 1Le travail interdisciplinaire constitue une branche de la maturité
+7
+
+414.110.15.3
+Travail
+interdisciplinaire
+
+Art. 335) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
@@ -603,16 +656,6 @@ cas de force majeure peuvent être pris en considération.
 
 Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
 candidats libres. Ils sont soumis à une taxe d'examen.
-
-2)
-
-er
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
-
-7
-
-414.110.15.3
 Manquements
 
 Art. 37 En cas d'absence injustifiée, d'indiscipline, de manquement grave
@@ -624,7 +667,7 @@ d'examen en cours et ne peuvent pas consulter leurs épreuves.
 Note de CFC et
 MP
 
-Art. 383)
+Art. 386)
 suit:
 
 1
@@ -637,12 +680,22 @@ Pour le CFC, les branches suivantes sont prises en compte:
 
 a) partie entreprise:
 - branche 1
+5)
+6)
+
+8
 
 Pratique professionnelle –
-écrit
 
 note d'examen
+er
 
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+er
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+
+414.110.15.3
+écrit
 - branche 2
 
 Pratique professionnelle –
@@ -748,15 +801,6 @@ arrondie au demi ou à l'entier
 Deux moyennes générales sont calculées pour le CFC:
 
 a) pour les branches de la partie entreprise: la branche 3 compte double;
-3)
-
-8
-
-er
-
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
-
-414.110.15.3
 b) pour les branches de la partie scolaire: la branche 5 compte double.
 Conditions de
 réussite du CFC
@@ -770,8 +814,11 @@ b) pour la partie scolaire:
 - une moyenne générale de 4.0 au moins ;
 - la somme des écarts entre les notes pondérées de branches
 insuffisantes et la note 4.0 est inférieure ou égale à 2.0;
-- pas plus de deux moyennes de branches insuffisantes.
 
+9
+
+414.110.15.3
+- pas plus de deux moyennes de branches insuffisantes.
 Moyenne générale Art. 41 La moyenne générale est calculée pour la MP sur toutes les branches
 du certificat de
 de maturité.
@@ -796,8 +843,12 @@ Art. 43 La mention "Très bien" est décernée aux candidats obtenant le
 certificat de maturité avec une moyenne générale de 5.5 au moins et la
 mention "Bien" à ceux dont la moyenne générale est de 5.0 au moins.
 
-Articulation CFC et Art. 44 1La personne qui échoue à l'examen de MP reçoit le CFC pour autant
+Articulation CFC et Art. 44
 MP
+
+1
+
+La personne qui échoue à l'examen de MP reçoit le CFC pour autant
 qu'elle remplisse les conditions requises pour l'obtenir.
 2
 
@@ -826,10 +877,6 @@ a) si la note "Approfondir et relier" est insuffisante, un des trois modules doi
 note compte;
 b) si la note "Travail autonome" (TIP) est insuffisante, ce module doit être
 refait. Pour le calcul de la note de branche, seule la nouvelle note compte.
-
-9
-
-414.110.15.3
 4
 
 Pour les élèves qui ne fréquentent plus l'école et/ou la pratique
@@ -858,6 +905,9 @@ la note de maturité est de 4.0 au moins.
 
 Lorsque la note du travail interdisciplinaire est insuffisante:
 
+10
+
+414.110.15.3
 a) le travail interdisciplinaire centré sur un projet (TIP) doit être remanié s'il est
 jugé insuffisant; l'école définit les modalités au cas par cas ainsi que les
 parties évaluées à remanier;
@@ -889,7 +939,7 @@ Recours
 Art. 48 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
 selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19794).
+19797).
 
 Entrée en vigueur
 
@@ -904,8 +954,8 @@ présent règlement.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-4)
-
-10
+7)
 
 RSN 152.130
+
+11
