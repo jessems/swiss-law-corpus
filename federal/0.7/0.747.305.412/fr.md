@@ -4,12 +4,13 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convention internationale de 1969 sur le jaugeage des navires, du 23 juin 1969 (avec annexes et appendices)"
 lang: "fr"
-version: "2017-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20170228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20170228-fr-pdf-a.pdf"
+version: "2018-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20180320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20180320-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.305.412
+
 Texte original
 
 Convention internationale de 1969
@@ -19,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 30 novembre 19761
 Instrument de ratification déposé par la Suisse le 21 juin 1977
 Entrée en vigueur pour la Suisse le 18 juillet 1982
 
-(Etat le 28 février 2017)
+(Etat le 20 mars 2018)
 
 Les Gouvernements contractants,
 désireux d’établir des principes et des règles uniformes relatifs à la détermination de
@@ -61,6 +62,11 @@ comme un pays distinct;
 l’expression «jauge brute» traduit les dimensions hors tout d’un navire,
 déterminées conformément aux dispositions de la présente Convention;
 
+5)
+
+l’expression «jauge nette» représente la capacité d’utilisation d’un navire,
+déterminée conformément aux dispositions de la présente Convention;
+
 RO 1982 1326; FF 1976 II 1153
 1
 Art. 1 de l’AF du 30 nov. 1976 (RO 1978 167)
@@ -70,11 +76,6 @@ Art. 1 de l’AF du 30 nov. 1976 (RO 1978 167)
 0.747.305.412
 
 Navigation
-
-5)
-
-l’expression «jauge nette» représente la capacité d’utilisation d’un navire,
-déterminée conformément aux dispositions de la présente Convention;
 
 6)
 
@@ -144,6 +145,8 @@ de la Convention. Toutefois, ces navires, à l’exclusion de ceux qui sont ment
 jauges aux fins de l’application des dispositions pertinentes d’autres conventions internationales existantes.
 
 3) Dans le cas des navires existants auxquels la présente Convention devient applicable en vertu des dispositions de l’al. c) du par. 2 du présent article, les jauges ne
+peuvent être déterminées conformément aux dispositions que l’Administration
+appliquait, avant l’entrée en vigueur de la présente Convention, aux navires effectuant des voyages internationaux.
 2
 
 2
@@ -152,11 +155,9 @@ Actuellement: Organisation maritime internationale.
 
 Jaugeage des navires. Conv internationale de 1969
 
-0.747.305.412
-
-peuvent être déterminées conformément aux dispositions que l’Administration
-appliquait, avant l’entrée en vigueur de la présente Convention, aux navires effectuant des voyages internationaux.
 Art. 4
+
+0.747.305.412
 
 Exceptions
 
@@ -211,17 +212,18 @@ jauges brute et nette ont été déterminées conformément aux dispositions de 
 2) Ce certificat est délivré, soit par l’Administration, soit par une personne ou un
 organisme dûment autorisé par elle. Dans tous les cas, l’Administration assume
 l’entière responsabilité du certificat.
-
-3
-
-0.747.305.412
 Art. 8
-
-Navigation
 
 Délivrance d’un certificat par un autre gouvernement
 
 1) Un Gouvernement contractant peut, à la requête d’un autre Gouvernement contractant, déterminer les jauges brute et nette d’un navire et délivrer ou autoriser la
+
+3
+
+0.747.305.412
+
+Navigation
+
 délivrance au navire d’un certificat international de jaugeage (1969), conformément
 aux dispositions de la présente Convention.
 2) Il est remis dès que possible, au gouvernement qui en a fait la demande, copie du
@@ -259,20 +261,19 @@ jaugeage (1969), si cette dernière date est plus rapprochée. Le Gouvernement d
 l’Etat dont le navire battait précédemment pavillon adresse à l’Administration, dès
 que possible après le changement de nationalité, copie du certificat dont le navire
 était pourvu à la date du changement, ainsi que des calculs des jauges correspondants.
-
-4
-
-Jaugeage des navires. Conv internationale de 1969
-
 Art. 11
-
-0.747.305.412
 
 Acceptation du certificat
 
 Le certificat délivré sous la responsabilité d’un Gouvernement contractant, conformément aux dispositions de la présente Convention, est accepté par les autres Gouvernements contractants et considéré comme ayant la même valeur que les certificats
 délivrés par eux pour tout ce qui concerne les objectifs de la présente Convention.
+4
+
+Jaugeage des navires. Conv internationale de 1969
+
 Art. 12
+
+0.747.305.412
 
 Inspection
 
@@ -326,12 +327,6 @@ Communication de renseignements
 
 Les Gouvernements contractants s’engagent à communiquer à l’Organisation et à
 déposer auprès de celle-ci:
-5
-
-0.747.305.412
-
-Navigation
-
 a)
 
 un nombre suffisant de modèles des certificats qu’ils délivrent en application
@@ -342,15 +337,18 @@ b)
 le texte des lois, ordonnances, décrets, règlements et autres instruments
 entrés en vigueur et ayant trait aux diverses questions qui relèvent du champ
 d’application de la présente Convention;
+5
 
+0.747.305.412
 c)
+
+Art. 16
+
+Navigation
 
 la liste des organismes non gouvernementaux habilités à agir en leur nom
 pour tout ce qui touche au jaugeage, aux fins de communication aux autres
 Gouvernements contractants.
-
-Art. 16
-
 Signature, approbation et adhésion
 
 1) La présente Convention restera ouverte à la signature pendant six mois à compter
@@ -389,6 +387,11 @@ Convention ou d’adhésion à celle-ci au cours de la période de vingt-quatre 
 prévue au paragraphe 1 du présent article, l’approbation ou l’adhésion prend effet au
 moment de l’entrée en vigueur de la présente Convention ou trois mois après le
 dépôt de l’instrument d’approbation ou d’adhésion, si cette dernière date est postérieure.
+3) Pour les gouvernements qui déposent un instrument d’approbation de la présente
+Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la Convention prend effet trois mois après la date de dépôt de l’instrument considéré.
+4) Tout instrument d’approbation ou d’adhésion déposé après la date à laquelle ont
+été prises toutes les mesures nécessaires pour qu’un amendement à la présente
+Convention entre en vigueur, ou après la date à laquelle il est jugé, en vertu de
 3
 
 6
@@ -399,11 +402,6 @@ Jaugeage des navires. Conv internationale de 1969
 
 0.747.305.412
 
-3) Pour les gouvernements qui déposent un instrument d’approbation de la présente
-Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la Convention prend effet trois mois après la date de dépôt de l’instrument considéré.
-4) Tout instrument d’approbation ou d’adhésion déposé après la date à laquelle ont
-été prises toutes les mesures nécessaires pour qu’un amendement à la présente
-Convention entre en vigueur, ou après la date à laquelle il est jugé, en vertu de
 l’art. 18, par. 2, al. b), que toutes les acceptations requises ont été recueillies dans le
 cas d’un amendement adopté à l’unanimité, est considéré comme s’appliquant au
 texte modifié de la Convention.
@@ -454,18 +452,18 @@ d)
 
 Au moment de l’adoption d’un amendement, l’Assemblée peut proposer, à la
 majorité des deux tiers des Membres présents et votants, y compris les deux
-tiers des gouvernements représentés au Comité de la sécurité maritime pré7
-
-0.747.305.412
-
-Navigation
-
-sents et votants à l’Assemblée, qu’il soit décidé que celui-ci revêt une importance telle que tout Gouvernement contractant qui fait une déclaration en
+tiers des gouvernements représentés au Comité de la sécurité maritime présents et votants à l’Assemblée, qu’il soit décidé que celui-ci revêt une importance telle que tout Gouvernement contractant qui fait une déclaration en
 vertu de l’alinéa c) ci-dessus et n’approuve pas l’amendement dans un délai
 de douze mois après son entrée en vigueur cessera, à l’expiration de ce délai,
 d’être partie à la présente Convention. Une telle décision doit recueillir
 l’approbation préalable des deux tiers des Gouvernements contractants.
+
+7
+
+0.747.305.412
 e)
+
+Navigation
 
 Aucune des dispositions du présent paragraphe n’empêche le Gouvernement
 contractant qui a engagé au sujet d’un amendement à la présente Convention
@@ -512,20 +510,20 @@ Dénonciation
 
 1) La présente Convention peut être dénoncée par l’un des quelconques Gouvernements contractants à tout moment après l’expiration d’une période de cinq ans à
 compter de la date à laquelle la Convention entre en vigueur à l’égard de ce gouvernement.
-
-8
-
-Jaugeage des navires. Conv internationale de 1969
-
-0.747.305.412
-
 2) La dénonciation s’effectue par le dépôt d’un instrument auprès de l’Organisation,
 qui fait connaître cette dénonciation et en communique la date de réception à tous les
 autres Gouvernements contractants.
 3) La dénonciation prend effet un an après la date à laquelle l’Organisation en a
 reçu notification, ou à l’expiration de toute autre période plus longue spécifiée dans
 l’instrument de dénonciation.
+
+8
+
+Jaugeage des navires. Conv internationale de 1969
+
 Art. 20
+
+0.747.305.412
 
 Territoires
 
@@ -572,6 +570,14 @@ Gouvernements signataires ainsi qu’à tous les gouvernements qui y adhèrent.
 Secrétaire général de l’Organisation au Secrétariat de l’Organisation des Nations
 Unies pour y être enregistré et publié conformément à l’Art. 102 de la Charte des
 Nations Unies4.
+Art. 22
+
+Langues
+
+La présente Convention est établie en un seul exemplaire en langues française et
+anglaise, les deux textes faisant également foi. Il en est fait des traductions officielles en langues russe et espagnole, qui seront déposées avec l’exemplaire original
+revêtu des signatures.
+
 4
 
 RS 0.120
@@ -579,15 +585,9 @@ RS 0.120
 9
 
 0.747.305.412
-Art. 22
 
 Navigation
 
-Langues
-
-La présente Convention est établie en un seul exemplaire en langues française et
-anglaise, les deux textes faisant également foi. Il en est fait des traductions officielles en langues russe et espagnole, qui seront déposées avec l’exemplaire original
-revêtu des signatures.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements,
 ont apposé leur signature à la présente Convention.
 Fait à Londres, ce vingt-trois juin mil neuf cent soixante-neuf.
@@ -1013,11 +1013,22 @@ Appendice 1
 
 Figures mentionnées à la règle 2, paragraphe 5)
 Dans les figures ci-après:
-O = espace exclu
-C = espace fermé
-I = espace à considérer comme espace fermé.
+O =
+
+espace exclu
+
+C =
+
+espace fermé
+
+I =
+
+espace à considérer comme espace fermé.
 Les Parties hachurées doivent être comprises dans les espaces fermés.
-B = Largeur du pont par le travers de l’ouverture.
+
+B =
+
+Largeur du pont par le travers de l’ouverture.
 Pour les navires ayant une gouttière arrondie, la largeur est mesurée comme
 l’indique la figure 11.
 
@@ -1062,9 +1073,6 @@ Navigation
 
 Règle 2 (5) (a) (iii)
 
-Ecoutille
-ou construction
-
 Rambarde ou pavois.
 
 Fig. 6
@@ -1084,15 +1092,6 @@ ou 0,75 m (2,5 pieds) selon celle qui est la plus grande.
 Jaugeage des navires. Conv internationale de 1969
 
 Règle 2 (5) (c)
-Cloison
-transversale
-fermée
-
-Cloison
-transversale
-fermée
-Longueur de
-l’espace exclu
 
 h = au moins
 
@@ -1608,7 +1607,7 @@ membres de l’OMI (résolution A.1067(28)).
 
 Jaugeage des navires. Conv internationale de 1969
 
-Champ d'application le 31 mai 201310
+Champ d'application le 20 mars 201810
 Etats parties
 
 Ratification
@@ -1643,8 +1642,8 @@ Canada
 Cap-Vert
 Chili*
 Chine*
-Hong Konga
-Macaob
+Hong Kong a
+Macao b
 Chypre
 Colombie
 Comores
@@ -1652,7 +1651,6 @@ Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
 
 24 novembre
 3 avril
@@ -1690,7 +1688,6 @@ Côte d’Ivoire
 18 octobre
 18 janvier
 27 mai
-5 octobre
 
 10
 
@@ -1732,7 +1729,6 @@ Entrée en vigueur
 1989 A
 1980
 2009 A
-1987 A
 
 24 février
 3 juillet
@@ -1770,7 +1766,6 @@ Entrée en vigueur
 18 janvier
 18 juillet
 27 août
-5 janvier
 
 1983
 2003
@@ -1808,10 +1803,9 @@ Entrée en vigueur
 1990
 1982
 2009
-1988
 
 RO 1982 1326, 1983 234, 1984 269, 1985 245, 1986 833, 1987 1122, 1989 403,
-1990 1699, 2005 1299, 2008 671, 2010 847, 2013 2103.
+1990 1699, 2005 1299, 2008 671, 2010 847, 2013 2103, 2018 1233.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1828,9 +1822,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark*
+Djibouti
 Dominique
 El Salvador
 Emirats arabes unis
@@ -1870,12 +1866,12 @@ Jamaïque
 Japon
 Jordanie
 Kazakhstan
-Kenya
-Kiribati
 
+5 octobre
 27 juillet
 9 novembre
 22 juin
+12 octobre
 21 juin
 25 avril
 15 décembre
@@ -1915,16 +1911,16 @@ Kiribati
 17 juillet
 3 octobre
 7 mars
-15 décembre
-5 février
 
 28
 
 Entrée en vigueur
 
+1987 A
 1992 S
 1982 A
 1982
+2015 A
 2000 A
 1997 A
 1983 A
@@ -1964,12 +1960,12 @@ Entrée en vigueur
 1980
 1995 A
 1994 A
-1992 A
-2007 A
 
+5 janvier
 8 octobre
 9 février
 22 septembre
+12 janvier
 21 septembre
 25 juillet
 15 mars
@@ -2009,12 +2005,12 @@ Entrée en vigueur
 18 juillet
 3 janvier
 7 juin
-15 mars
-5 mai
 
+1988
 1991
 1983
 1982
+2016
 2000
 1997
 1984
@@ -2054,8 +2050,6 @@ Entrée en vigueur
 1982
 1996
 1994
-1993
-2007
 
 0.747.305.412
 
@@ -2068,6 +2062,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kenya
+Kiribati
 Koweït
 Lettonie
 Liban
@@ -2075,6 +2071,7 @@ Libéria
 Libye
 Lituanie
 Luxembourg
+Madagascar
 Malaisie
 Maldives
 Malte
@@ -2109,10 +2106,9 @@ Pérou
 Philippines
 Pologne
 Portugal
-Qatar
-République tchèque
-Roumanie*
 
+15 décembre
+5 février
 2 mars
 11 mai
 16 décembre
@@ -2120,6 +2116,7 @@ Roumanie*
 28 avril
 4 décembre
 14 février
+27 juillet
 24 avril
 2 juin
 20 mars
@@ -2148,6 +2145,8 @@ Roumanie*
 16 juin
 16 juin
 
+1992 A
+2007 A
 1983
 1998 A
 1994 A
@@ -2155,6 +2154,7 @@ Roumanie*
 2005 A
 1991 A
 1991 A
+2017
 1984 A
 1983 A
 1989 A
@@ -2183,6 +2183,8 @@ Roumanie*
 1981
 1981
 
+15 mars
+5 mai
 2 juin
 11 août
 16 mars
@@ -2190,6 +2192,7 @@ Roumanie*
 28 juillet
 4 mars
 14 mai
+27 octobre
 24 juillet
 2 septembre
 20 juin
@@ -2218,6 +2221,8 @@ Roumanie*
 18 juillet
 18 juillet
 
+1993
+2007
 1983
 1998
 1995
@@ -2225,6 +2230,7 @@ Roumanie*
 2005
 1992
 1991
+2017
 1984
 1983
 1989
@@ -2259,9 +2265,6 @@ Roumanie*
 6 septembre
 27 juillet
 1er juin
-3 février
-19 octobre
-21 mai
 
 1981
 1981
@@ -2269,9 +2272,6 @@ Roumanie*
 1978
 1976
 1987
-1986 A
-1993 S
-1976 A
 
 18 juillet
 18 juillet
@@ -2279,9 +2279,6 @@ Roumanie*
 18 juillet
 18 juillet
 1er septembre
-3 mai
-1er janvier
-18 juillet
 
 1982
 1982
@@ -2289,9 +2286,6 @@ Roumanie*
 1982
 1982
 1987
-1986
-1993
-1982
 
 Entrée en vigueur
 
@@ -2308,6 +2302,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Qatar
+République tchèque
+Roumanie*
 Royaume-Uni
 Bermudes
 Gibraltar
@@ -2326,6 +2323,7 @@ Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
+Seychelles
 Sierra Leone
 Singapour
 Slovaquie
@@ -2348,9 +2346,10 @@ Ukraine
 Uruguay
 Vanuatu
 Venezuela
-Vietnam
-Yémen
 
+3 février
+19 octobre
+21 mai
 8 janvier
 11 novembre
 7 décembre
@@ -2369,6 +2368,7 @@ Yémen
 29 octobre
 16 janvier
 29 avril
+17 juillet
 26 juillet
 6 juin
 30 janvier
@@ -2391,13 +2391,14 @@ Yémen
 3 février
 13 janvier
 6 juillet
-18 décembre
-6 mars
 
 30
 
 Entrée en vigueur
 
+1986 A
+1993 S
+1976 A
 1971
 1982
 1988
@@ -2416,6 +2417,7 @@ Entrée en vigueur
 1998 A
 1997 A
 1971
+2017 A
 2001 A
 1985 A
 1995 S
@@ -2438,9 +2440,10 @@ Entrée en vigueur
 1989 A
 1989 A
 1983
-1990 A
-1979 A
 
+3 mai
+1er janvier
+18 juillet
 18 juillet
 6 décembre
 1er décembre
@@ -2459,6 +2462,7 @@ Entrée en vigueur
 29 janvier
 16 avril
 18 juillet
+17 octobre
 26 octobre
 6 septembre
 1er janvier
@@ -2481,9 +2485,10 @@ Entrée en vigueur
 3 mai
 13 avril
 6 octobre
-18 mars
-18 juillet
 
+1986
+1993
+1982
 1982
 1982
 1988
@@ -2502,6 +2507,7 @@ Entrée en vigueur
 1999
 1997
 1982
+2017
 2001
 1985
 1993
@@ -2524,8 +2530,8 @@ Entrée en vigueur
 1989
 1989
 1983
-1991
-1982
+
+0.747.305.412
 
 Jaugeage des navires. Conv internationale de 1969
 
@@ -2536,9 +2542,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-0.747.305.412
+Vietnam
+Yémen
+
+18 décembre
+6 mars
 
 Entrée en vigueur
+
+1990 A
+1979 A
+
+18 mars
+18 juillet
+
+1991
+1982
 
 * Réserves et déclarations.
 ** Objections.

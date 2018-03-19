@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Internationales Schiffsvermessungs-Übereinkommen von 1969 vom 23. Juni 1969 (mit Anlagen und Anhängen)"
 lang: "de"
-version: "2017-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20170228/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20170228-de-pdf-a.pdf"
+version: "2018-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20180320/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20180320-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. November 19761
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Juni 1977
 In Kraft getreten für die Schweiz am 18. Juli 1982
 
-(Stand am 28. Februar 2017)
+(Stand am 20. März 2018)
 
 Die Vertragsregierungen,
 von dem Wunsche geleitet, einheitliche Grundsätze und Regeln hinsichtlich der
@@ -1570,7 +1570,7 @@ Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 0.747.305.412
 
-Geltungsbereich am 31. Mai 201310
+Geltungsbereich am 20. März 201810
 Vertragsstaaten
 
 Ratifikation
@@ -1599,21 +1599,21 @@ Brunei
 Bulgarien*
 Chile*
 China*
-Hongkonga
-Macaub
+Hongkong a
+Macau b
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark*
 Deutschland*
 Dominica
+Dschibuti
 Ecuador
 El Salvador
 Eritrea
 Estland
 Fidschi
 Finnland
-Frankreich*
 
 3. April
 4. Oktober
@@ -1645,13 +1645,13 @@ Frankreich*
 22. Juni
 7. Mai
 21. Juni
+12. Oktober
 21. September
 25. April
 22. April
 16. Dezember
 29. November
 6. Februar
-31. Oktober
 
 10
 
@@ -1687,92 +1687,85 @@ Inkrafttreten
 1982
 1975
 2000 B
+2015 B
 1995 B
 1997 B
 1996 B
 1991 B
 1972 B
 1973
-1980
 
 3. Juli
-18. Juli
-4. Januar
-3. Juni
-24. Juli
-18. Juli
-1. Oktober
-18. Oktober
-21. August
-18. Juli
-21. Januar
-18. Juli
-1. Dezember
-18. Juli
-9. Juli
-1. Februar
-4. September
-18. Juli
-23. Januar
-14. Januar
-22. Februar
-18. Juli
-1. Juli
-20. Dezember
-21. März
-27. August
-5. Januar
-22. September
-18. Juli
-21. September
-21. Dezember
-25. Juli
-22. Juli
-16. März
-18. Juli
-18. Juli
-18. Juli
-
 2003
+18. Juli
 1982
+4. Januar
 2002
+3. Juni
 1987
+24. Juli
 1996
+18. Juli
 1982
+1. Oktober
 1997
+18. Oktober
 1985
+21. August
 1982
+18. Juli
 1982
+21. Januar
 1986
+18. Juli
 1982
+1. Dezember 1982
+18. Juli
 1982
-1982
+9. Juli
 1991
+1. Februar
 1986
-1999
+4. September 1999
+18. Juli
 1982
+23. Januar
 1987
+14. Januar
 1983
+22. Februar
 1983
+18. Juli
 1982
+1. Juli
 1997
-1999
+20. Dezember 1999
+21. März
 2002
+27. August
 2009
+5. Januar
 1988
+22. September 1982
+18. Juli
 1982
-1982
-2000
-1995
+21. September 2000
+12. Januar
+2016
+21. Dezember 1995
+25. Juli
 1997
+22. Juli
 1996
+16. März
 1992
+18. Juli
 1982
-1982
+18. Juli
 1982
 
 AS 1982 1326, 1983 234, 1984 269, 1985 245, 1986 833,1987 1122, 1989 403,
-1990 1699, 2005 1299, 2008 671, 2010 847 und 2013 2103.
+1990 1699, 2005 1299, 2008 671, 2010 847, 2013 2103, 2018 1233.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1788,6 +1781,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Frankreich*
 Gabun
 Gambia
 Georgien
@@ -1831,8 +1825,8 @@ Libanon
 Liberia
 Libyen
 Litauen
-Luxemburg
 
+31. Oktober
 12. April
 1. November
 19. April
@@ -1876,12 +1870,12 @@ Luxemburg
 25. September
 28. April
 4. Dezember
-14. Februar
 
 28
 
 Inkrafttreten
 
+1980
 2005 B
 1991 B
 1994 B
@@ -1925,8 +1919,8 @@ Inkrafttreten
 1972
 2005 B
 1991 B
-1991 B
 
+18. Juli
 12. Juli
 1. Februar
 19. Juli
@@ -1970,8 +1964,8 @@ Inkrafttreten
 18. Juli
 28. Juli
 4. März
-14. Mai
 
+1982
 2005
 1992
 1994
@@ -2015,7 +2009,6 @@ Inkrafttreten
 1982
 2005
 1992
-1991
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -2029,6 +2022,8 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Luxemburg
+Madagaskar
 Malaysia
 Malediven
 Malta
@@ -2071,9 +2066,9 @@ Salomoninseln
 Samoa
 St. Kitts und Nevis
 St. Lucia
-St. Vincent und die Grenadinen
-São Tomé und Príncipe
 
+14. Februar
+27. Juli
 24. April
 2. Juni
 20. März
@@ -2095,6 +2090,8 @@ São Tomé und Príncipe
 16. Juni
 16. Juni
 
+1991 B
+2017
 1984 B
 1983 B
 1989 B
@@ -2116,46 +2113,46 @@ São Tomé und Príncipe
 1981
 1981
 
+14. Mai
+1991
+27. Oktober
+2017
 24. Juli
-2. September
-20. Juni
-28. September
-25. Juli
-24. Februar
-11. Januar
-18. Juli
-11. Januar
-18. Juli
-26. September
-3. Juni
-30. Januar
-4. August
-27. Februar
-18. Juli
-2. Mai
-18. Juli
-18. Juli
-18. Juli
-
 1984
-1983
+2. September 1983
+20. Juni
 1989
-1990
+28. September 1990
+25. Juli
 1989
+24. Februar
 1998
+11. Januar
 1989
+18. Juli
 1982
+11. Januar
 2006
+18. Juli
 1982
-2002
+26. September 2002
+3. Juni
 2006
+30. Januar
 1992
+4. August
 1988
+27. Februar
 2001
+18. Juli
 1982
+2. Mai
 1994
+18. Juli
 1982
+18. Juli
 1982
+18. Juli
 1982
 
 16. Juni
@@ -2179,8 +2176,6 @@ São Tomé und Príncipe
 18. Mai
 11. Juni
 20. Mai
-28. Oktober
-29. Oktober
 
 1981
 1981
@@ -2203,8 +2198,6 @@ São Tomé und Príncipe
 2004 B
 2004 B
 2004 B
-1983 B
-1998 B
 
 18. Juli
 18. Juli
@@ -2227,8 +2220,6 @@ São Tomé und Príncipe
 18. August
 11. September
 20. August
-28. Januar
-29. Januar
 
 1982
 1982
@@ -2251,8 +2242,6 @@ São Tomé und Príncipe
 2004
 2004
 2004
-1984
-1999
 29
 
 0.747.305.412
@@ -2265,11 +2254,14 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+St. Vincent und die Grenadinen
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
 Serbien
+Seychellen
 Sierra Leone
 Singapur
 Slowakei
@@ -2306,13 +2298,15 @@ Insel Man
 Jersey
 Kaimaninseln
 Vietnam
-Zypern
 
+28. Oktober
+29. Oktober
 20. Januar
 11. Mai
 21. Juni
 16. Januar
 29. April
+17. Juli
 26. Juli
 6. Juni
 30. Januar
@@ -2349,17 +2343,19 @@ Zypern
 24. Oktober
 9. Mai
 18. Dezember
-9. Mai
 
 30
 
 Inkrafttreten
 
+1983 B
+1998 B
 1975 B
 1979
 1977
 1997 B
 1971
+2017 B
 2001 B
 1985 B
 1995 N
@@ -2396,93 +2392,89 @@ Inkrafttreten
 2005
 1988
 1990 B
-1986 B
 
-18. Juli
-18. Juli
-18. Juli
-16. April
-18. Juli
-26. Oktober
-6. September
-1. Januar
-25. Juni
-18. Juli
-11. Juni
-24. Februar
-21. August
-18. Juli
-28. Juni
-11. September
-19. Oktober
-18. Juli
-18. Juli
-1. Januar
-13. April
-18. Juli
-4. Mai
-22. November
-25. Januar
-18. Juli
-3. Mai
-13. April
-6. Oktober
-15. März
-10. Februar
-18. Juli
-6. Dezember
-15. September
-16. Juni
-1. Dezember
-1. Januar
-19. Oktober
-24. Oktober
-23. Juni
-18. März
-9. August
-
-1982
-1982
-1982
-1997
-1982
-2001
-1985
-1993
-1991
-1982
-1992
-1983
-2002
-1982
-2001
-1996
-1989
-1982
-1982
-1993
+28. Januar
+1984
+29. Januar
 1999
+18. Juli
 1982
-2009
-1985
-1994
+18. Juli
 1982
-1989
-1989
-1983
-1984
-1983
+18. Juli
 1982
+16. April
+1997
+18. Juli
 1982
-2009
-1995
-1988
-1989
-1984
-2005
-1988
+17. Oktober
+2017
+26. Oktober
+2001
+6. September 1985
+1. Januar
+1993
+25. Juni
 1991
-1986
+18. Juli
+1982
+11. Juni
+1992
+24. Februar
+1983
+21. August
+2002
+18. Juli
+1982
+28. Juni
+2001
+11. September 1996
+19. Oktober
+1989
+18. Juli
+1982
+18. Juli
+1982
+1. Januar
+1993
+13. April
+1999
+18. Juli
+1982
+4. Mai
+2009
+22. November 1985
+25. Januar
+1994
+18. Juli
+1982
+3. Mai
+1989
+13. April
+1989
+6. Oktober
+1983
+15. März
+1984
+10. Februar
+1983
+18. Juli
+1982
+6. Dezember 1982
+15. September 2009
+16. Juni
+1995
+1. Dezember 1988
+1. Januar
+1989
+19. Oktober
+1984
+24. Oktober
+2005
+23. Juni
+1988
+18. März
+1991
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -2492,9 +2484,19 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Zypern
+
+9. Mai
+
 0.747.305.412
 
 Inkrafttreten
+
+1986 B
+
+9. August
+
+1986
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
