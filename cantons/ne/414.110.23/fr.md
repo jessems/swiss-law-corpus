@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des filières de formation initiale des écoles techniques"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/63961/fr"
+version: "2018-03-20"
+source: "https://www.lexfind.ch/tolv/63963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 des filières de formation initiale des écoles techniques
 
 État au
-er
-1 février 2018
+20 mars 2018
 
 La conseillère d'État, cheffe du département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -142,24 +141,34 @@ l’office de l’inspection du travail.
 Conditions
 d’admission
 
-Art. 8 1Les apprenti-e-s en formation duale doivent être au bénéfice d’un
+Art. 88) 1Les apprenti-e-s en formation duale doivent être au bénéfice d’un
 contrat d’apprentissage.
 2
 
 Les conditions d’admission en filière de formation professionnelle à plein
 temps sont les suivantes :
-a) être promu-e en fin de 11ème année ;
-b) avoir obtenu à la fin du premier semestre et en fin d’année au moins 16
-points calculés dans les 4 disciplines suivantes : français (FRA),
-mathématiques (MAT), allemand (ALL) et sciences de la nature (SCN).
+a) être promu-e en fin de 11e année ;
+b) avoir obtenu en fin d’année au moins 16 points calculés dans les 4
+disciplines suivantes : français (FRA), mathématiques (MAT), allemand
+(ALL) et sciences de la nature (SCN) ;
 3
 
-Pour calculer le nombre de points requis, les moyennes du premier semestre
-et de fin d’année sont pondérées comme suit :
+Pour s’inscrire, l’élève doit avoir réuni au 1er semestre de 11e au minimum les
+conditions fixées par directive du département. Ces conditions font partie
+
+8)
 
 2
 
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
 414.110.23
+intégrante des conditions d’admission ; si elles ne sont pas atteintes, l’élève
+n’est pas admissible en fin d’année.
+4
+
+Pour calculer le nombre de points requis, les moyennes du premier semestre
+et de fin d’année sont pondérées comme suit :
 Niveau
 
 Facteur de pondération
@@ -172,15 +181,15 @@ Facteur de pondération
 
 1,5
 
-4
+5
 
 Les élèves provenant d’une école officielle d’un autre canton sont admis en
 qualité d’élèves réguliers s’ils satisfont aux conditions de leur canton.
-5
+6
 
 L’admission des élèves issus d’une école non reconnue est traitée dans une
 directive séparée du département.
-6
+7
 
 Les conditions d’admission en filière maturité sont régies par le règlement
 général des filières de maturité professionnelle.
@@ -237,14 +246,13 @@ Art. 13 1Le passage en cours de formation dans une autre profession à plein
 temps en école est possible. Les conditions de transfert sont fixées par la
 direction de l’école. Le transfert dans la nouvelle profession fait l’objet d’un
 nouveau contrat de formation.
+3
+
+414.110.23
 2
 
 En cas de changement de profession en mode dual, un nouveau contrat
 d’apprentissage doit être conclu.
-
-3
-
-414.110.23
 Engagement de la
 personne en
 formation
@@ -305,26 +313,29 @@ La personne en formation qui se soustrait aux épreuves de rattrapage peut
 validée au préalable par le SFPO.
 Échelle de notes
 
-Art. 18 1Les résultats obtenus aux évaluations sont exprimés selon l’échelle
+Art. 189) 1Les résultats obtenus aux évaluations sont exprimés selon l’échelle
 fédérale des notes :
 6 = très bien, qualitativement et quantitativement
 5 = bien, correspond au but fixé
 4 = travail satisfaisant aux exigences
 3 = faible, incomplet
 2 = très faible
+9)
+
+4
+
+Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
+
+414.110.23
 1 = inutilisable ou non exécuté.
 2
 
 Seules les notes et demi-notes sont admises.
 
-4
-
-414.110.23
 3
 
-Toutes les moyennes sont calculées au centième de point et arrondies au
-demi supérieur à partir de vingt-cinq centièmes ou à l’entier supérieur à partir
-de septante-cinq centièmes.
+Abrogé.
+
 Résultats
 
 Art. 19 1Les résultats sont consignés dans une liste de notes détaillées
@@ -335,7 +346,7 @@ ses parents si elle est mineure.
 
 Conformément à l’arrêté concernant l’accès aux prestations du service de
 l’enseignement obligatoire et du service des formations postobligatoires et de
-l’orientation, du 30 octobre 20138), l’accès à cette liste peut être accordé à
+l’orientation, du 30 octobre 201310), l’accès à cette liste peut être accordé à
 certaines conditions :
 a) aux parents de la personne majeure en formation ;
 b) au formateur ou à la formatrice en entreprise.
@@ -371,8 +382,9 @@ interne de l’école.
 Calcul des
 moyennes
 
-Art. 22 1Les moyennes de branches se calculent au centième de point et sont
-arrondies au demi-point supérieur.
+Art. 2211) 1Toutes les moyennes sont calculées au centième de point et
+arrondies au demi supérieur à partir de vingt-cinq centièmes ou à l’entier
+supérieur à partir de septante-cinq centièmes.
 2
 
 Certaines branches peuvent être regroupées, selon les plans de formation
@@ -387,19 +399,21 @@ branches qui composent ce regroupement.
 La moyenne annuelle de branche ou de regroupement de branches est
 calculée sur la base des moyennes semestrielles de l’année scolaire et
 arrondie au demi-point.
+
+10)
+11)
+
+RSN 410.194
+Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
+
+5
+
+414.110.23
 5
 
 Pour les branches de l’enseignement de la culture générale (« société » et
 « langue et communication »), en dernière année de formation la note
 semestrielle équivaut à la note annuelle.
-
-8)
-
-RSN 410.194
-
-5
-
-414.110.23
 6
 
 La moyenne générale est calculée sur la base des moyennes annuelles de
@@ -467,17 +481,18 @@ Procédure de qualification - titres
 Procédures de
 qualification
 
+6
+
 Art. 28 1Au terme de leur apprentissage, les personnes en formation se
 présentent aux procédures de qualification pour l’obtention du certificat fédéral
+
+414.110.23
 de capacité (CFC) ou de l’attestation fédérale de formation professionnelle
 (AFP).
 2
 
 Les conditions de réussite sont définies par les ordonnances de formation
 professionnelle initiale édictées par le SEFRI.
-6
-
-414.110.23
 Admission à
 l’examen de
 culture générale
@@ -497,8 +512,8 @@ qualification
 
 Art. 30 Les conditions de répétition de la procédure de qualification sont
 régies par l’article 33 de l’ordonnance fédérale sur la formation professionnelle
-(OFPr), du 19 novembre 20039), ainsi que par les ordonnances sur la formation
-professionnelle initiale.
+(OFPr), du 19 novembre 200312), ainsi que par les ordonnances sur la
+formation professionnelle initiale.
 
 Titre délivré
 
@@ -524,7 +539,7 @@ l’éducation et de la famille (DEF).
 
 Le recours doit être adressé par écrit, dans les trente jours dès la
 communication de la décision, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197910).
+juridiction administratives (LPJA), du 27 juin 197913).
 
 TITRE VII
 Dispositions transitoires et finales
@@ -540,22 +555,19 @@ supérieures à la capacité d’accueil.
 Abrogation
 
 Art. 34 Le présent règlement abroge :
-a) le règlement des études des personnes en formation au CIFOM-ET
-(admission, promotion, procédure de qualification), du 30 juin 200911) ;
-
-9)
+12)
+13)
 
 RS 412.101
 RSN 152.130
-11)
-FO 2009 N° 49
-10)
 
 7
 
 414.110.23
+a) le règlement des études des personnes en formation au CIFOM-ET
+(admission, promotion, procédure de qualification), du 30 juin 200914) ;
 b) le règlement de l’École technique du CPLN, filière de formation initiale en
-école à plein temps, du 10 août 200912).
+école à plein temps, du 10 août 200915).
 Entrée en vigueur
 
 Art. 35
@@ -569,8 +581,10 @@ Le présent règlement entre en vigueur le 1er février 2018.
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-12)
+14)
+15)
 
 8
 
+FO 2009 N° 49
 FO 2009 N° 33
