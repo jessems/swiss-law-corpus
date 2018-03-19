@@ -4,8 +4,8 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour l'admission temporaire de marchandises (Convention A.T.A.) (avec annexe)"
 lang: "fr"
-version: "2018-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20180306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20180306-fr-pdf-a.pdf"
+version: "2018-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20180320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20180320-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 7 mars 19631
 Instrument de ratification déposé par la Suisse le 30 avril 1963
 Entrée en vigueur pour la Suisse le 30 juillet 1963
 
-(Etat le 6
+(Etat le 20
 
 mars 2018)
 
@@ -130,8 +130,8 @@ carnet A.T.A. ne peut en aucun cas excéder le délai de validité de ce carnet.
 
 RS 0.631.244.54
 RS 0.631.244.56
-Introduit par la mod. approuvée par le CF le 25 janv. 2018, en vigueur pour la Suisse
-depuis le 13 août 2017 (RO 2018 893). Erratum du 6 mars 2018 (RO 2018 991).
+Introduit par la mod. approuvée par le CF le 25 janv. 2017, en vigueur pour la Suisse
+depuis le 13 août 2017 (RO 2018 893). Errata des 6 et 20 mars 2018 (RO 2018 991 1175).
 
 3
 
@@ -293,8 +293,9 @@ ratification, ou
 date, elle sera ouverte à leur adhésion.
 7
 
-Nouvelle teneur selon la mod. approuvée par le CF le 25 janv. 2018, en vigueur pour la
-Suisse depuis le 13 août 2017 (RO 2018 893). Erratum du 6 mars 2018 (RO 2018 991).
+Nouvelle teneur selon la mod. approuvée par le CF le 25 janv. 2017, en vigueur pour la
+Suisse depuis le 13 août 2017 (RO 2018 893). Errata des 6 et 20 mars 2018 (RO 2018 991
+1175).
 
 7
 

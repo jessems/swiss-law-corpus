@@ -4,8 +4,8 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Zollabkommen vom 6. Dezember 1961 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren (A.T.A.-Abkommen) (mit Anlage)"
 lang: "de"
-version: "2018-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20180306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20180306-de-pdf-a.pdf"
+version: "2018-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20180320/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20180320-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 7. März 19631
 Schweizerische Ratifikationsurkunde hinterlegt am 30. April 1963
 In Kraft getreten für die Schweiz am 30. Juli 1963
 
-(Stand am 6. März 2018)
+(Stand am 20. März 2018)
 
 Präambel
 Die Signatarstaaten dieses Abkommens,
@@ -128,9 +128,9 @@ Waren darf die Gültigkeitsdauer des Carnet A.T.A. nicht überschreiten.
 
 SR 0.631.244.54
 SR 0.631.244.56
-Eingefügt durch die vom BR am 25. Jan. 2018 genehmigte Änderung, in Kraft getreten
-für die Schweiz am 13. Aug. 2017 (AS 2018 893). Berichtigung vom 6. März 2018
-(AS 2018 991).
+Eingefügt durch die vom BR am 25. Jan. 2017 genehmigte Änderung, in Kraft getreten
+für die Schweiz am 13. Aug. 2017 (AS 2018 893). Berichtigungen vom 6. März 2018
+(AS 2018 991) und vom 20. März 2018 (AS 2018 1175).
 
 3
 
@@ -279,9 +279,9 @@ unter dem Vorbehalt der Ratifikation unterzeichnet haben;
 (c) durch Beitritt.
 7
 
-Fassung gemäss der vom BR am 25. Jan. 2018 genehmigten Änderung, in Kraft getreten
-für die Schweiz am 13. Aug. 2017 (AS 2018 893). Berichtigung vom 6. März 2018
-(AS 2018 991).
+Fassung gemäss der vom BR am 25. Jan. 2017 genehmigten Änderung, in Kraft getreten
+für die Schweiz am 13. Aug. 2017 (AS 2018 893). Berichtigungen vom 6. März 2018
+(AS 2018 991) und vom 20. März 2018 (AS 2018 1175).
 
 7
 
