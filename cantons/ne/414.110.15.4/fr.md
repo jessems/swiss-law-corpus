@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.4"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle 3+1 (concentré) en école à plein temps"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/64658/fr"
+version: "2018-03-20"
+source: "https://www.lexfind.ch/tolv/64659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12432"
 format: "pdf"
 ---
@@ -21,8 +21,7 @@ type Economie, modèle 3+1 (concentré) en école à plein
 temps
 
 Etat au
-er
-1 août 2016
+20 mars 2018
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -82,97 +81,93 @@ Admission
 Conditions
 d'admission
 
-Art. 3 Sont admis comme élèves réguliers en filière CFC/MP modèle 3+1
-concentré, les élèves provenant de l'année scolaire précédente:
-– de la section de maturités qui sont promus en fin de 11e année scolaire;
-– de la section moderne qui remplissent les conditions de promotion au terme
-du premier et du second semestre de 11e année avec un total de 18 points
-au moins en français, allemand, anglais ou italien et mathématiques;
-– de la section moderne qui ont réussi l'examen d'admission et sont promus
-en fin de 11e année avec un total de 18 points au moins en français,
-allemand, anglais ou italien et mathématiques;
-– de la section préprofessionnelle qui ont réussi l'examen d'admission et sont
-promus en fin de 11e année avec un total de 20 points en français,
-allemand, anglais et mathématiques;
-– d'une classe de raccordement reconnue et qui remplissent les conditions de
-promotion au terme du premier et du second semestre avec un total de 18
-points au moins en français, allemand, anglais et mathématiques ;
-– d'une classe de raccordement qui ont réussi l'examen d'admission et sont
-promus en fin d'année avec un total de 18 points au moins en français,
-allemand, anglais et mathématiques.
+Art. 32) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
+pendant l’année civile en cours ou précédente et qui remplissent les exigences
+suivantes:
+a) avoir suivi l'anglais;
+b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
+français, mathématiques, allemand, sciences de la nature et anglais au
+second semestre de la 11e;
+c) comptabiliser 26 points sur les 5 disciplines ci-dessus à la fin du premier
+semestre et en fin d’année.
+2
 
-Examen
-d'admission
+Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
+minimum les conditions fixées par directive du département. Ces conditions
+font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
+l’élève n’est pas admissible en fin d’année.
+3
 
-Art. 4 Peuvent se présenter à un examen d'admission qui porte sur le
-français, l'allemand, l'anglais ou l'italien et les mathématiques, les élèves
-provenant:
-– de la section moderne qui au terme du premier semestre de 11e année ne
-remplissent pas les conditions énumérées à l'article 3;
-– de la section préprofessionnelle qui au terme du premier semestre de 11e
-année ont un total de 20 points en français, allemand, anglais et
-mathématiques, pour autant qu'ils remplissent les conditions de promotion;
-– d'une classe de raccordement qui au terme du premier semestre ne
-remplissent pas les conditions énumérées à l'article 3.
+Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
+élèves promus de la section de maturité ainsi que ceux de la section moderne
+et d’une classe de raccordement qui ont rempli les conditions de promotion au
+terme du premier et du second semestre de 11e année avec un total de 18
+points au moins en français, allemand, anglais ou italien et mathématiques.
+Pondération
 
-Admission
-conditionnelle
+Art. 43) Pour calculer le nombre de points requis, à l’exception des résultats
+des élèves concernés par l’article 3, alinéa 3, les moyennes du premier
+semestre et de fin d’année sont pondérées comme suit:
+Niveau
 
-Art. 5
+Facteur de pondération
 
 1
 
-Sont admis conditionnellement les élèves provenant:
-
-– de la section moderne qui remplissent les conditions énumérées à l'article 3
-au terme du premier semestre de 11e année ou qui ont réussi l'examen
-d'admission, mais sont promus en fin de 11e année avec moins de 18 points
-en français, allemand, anglais ou italien et mathématiques;
-– de la section préprofessionnelle qui ont réussi l'examen d'admission, et sont
-promus en fin de 11e année avec un total de moins de 20 points en français,
-allemand, anglais et mathématiques;
-– d'une classe de raccordement reconnue du canton de Neuchâtel qui
-remplissent les conditions de promotion énumérées à l'article 3 au terme du
-premier semestre ou qui ont réussi l'examen d'admission, mais sont promus
-en fin d'année avec moins de 18 points en français, allemand, anglais et
-mathématiques.
-– de l'Ecole Moderne et qui sont considérés comme répondant aux conditions
-de l'article3, selon directive interne du service.
+1
 
 2
 
-414.110.15.4
-2
+1,5
 
-En cas d'admission conditionnelle, les élèves doivent remplir les conditions de
-promotion au terme du premier semestre d'enseignement. Dans le cas
-contraire, l'admission régulière est refusée et l'élève doit quitter la filière sauf
-circonstances particulières. Les élèves de l'Ecole Moderne doivent être promus
-au terme du second semestre.
+Art. 54)
 Autres
 provenances
 
-Art. 6 1Les élèves provenant d'une école officielle d'un autre canton sont
-admis en qualité d'élèves réguliers s'ils satisfont aux conditions d'entrée dans
-une filière identique du canton concerné. Demeurent réservés les accords
-particuliers entre cantons.
+Art. 65) 1Les élèves d’autres cantons issus de l’école publique sont admis
+comme élèves réguliers s’ils remplissent les conditions d’admission de leur
+canton pour la filière visée. Les conditions particulières fixées dans les accords
+intercantonaux restent réservées.
 2
 
-La direction examine les dossiers des élèves ne remplissant pas les
-conditions énoncées ci-dessus, mais pour lesquels une équivalence de niveau
-scolaire peut être reconnue. Les élèves peuvent être astreints à un examen
-d'admission. Dans ce cas, l'admission est conditionnelle. L'article 5, alinéa 2,
-ci-dessus est applicable.
+Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
+dossier par la direction de l’école sous un statut provisoire. La direction peut
+décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
+atteintes pour des raisons de maîtrise de la langue d’enseignement.
 3
 
-La direction peut admettre des candidats en 2e ou 3e année, sur présentation
-et acceptation d'un dossier.
+Le statut provisoire implique que les conditions de promotion doivent être
+atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
+de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se
+présenter dans une filière présentant des conditions d’accès au moins
+équivalentes.
+2)
+3)
+4)
+5)
+
+2
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+414.110.15.4
 4
 
-Dans ce cas, l'admission est conditionnelle. Cela signifie que les élèves
-doivent remplir les conditions de promotion au terme du premier semestre
-d'enseignement. Dans le cas contraire, l'admission régulière est refusée et
-l'élève doit quitter la filière sauf circonstances particulières.
+Les conditions d’accès pour les élèves issus d’une école privée suisse sont
+définies dans une directive du département.
+5
+
+Sur décision de la direction de l’école, un élève peut être soumis à un examen
+d’admission.
+6
+
+En principe, les titulaires d’une maturité gymnasiale, d’une maturité
+professionnelle ou une maturité spécialisée n’ont pas la possibilité de suivre
+gratuitement une voie de maturité professionnelle subséquente. Le service se
+prononce sur une éventuelle dérogation.
 En particulier
 
 Art. 7 L'admission peut être subordonnée aux possibilités d'accueil. Sauf
@@ -213,9 +208,6 @@ Tout passage doit recevoir l'aval de la direction. La mise à niveau que le
 transfert implique, est placée sous la responsabilité de la personne en
 formation.
 
-3
-
-414.110.15.4
 CHAPITRE 2
 Droits et obligations des élèves
 Contrat de
@@ -245,6 +237,10 @@ L'élève a l'obligation de suivre tous les cours prévus à l'horaire.
 En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
 mesures disciplinaires peuvent être prises (avertissement, suspension,
 exclusion).
+
+3
+
+414.110.15.4
 3
 
 Les modalités de gestion des absences sont fixées dans des dispositions
@@ -299,9 +295,6 @@ a) les moyennes semestrielles de branche;
 b) les moyennes générales semestrielles;
 c) les observations éventuelles à valeur promotionnelle ou indicative;
 d) la décision de promotion.
-4
-
-414.110.15.4
 Moyenne
 semestrielle
 
@@ -325,6 +318,10 @@ Moyenne générale Art. 19
 
 La moyenne générale est la moyenne des notes semestrielles des
 branches concernées.
+
+4
+
+414.110.15.4
 2
 
 Elle se calcule au centième et est arrondie au dixième supérieur à partir de
@@ -376,10 +373,6 @@ Technique et environnement.
 Art. 22 1En CFC, la note de la branche E&S correspond à la moyenne
 arithmétique simple des notes d'école des branches "Finance et comptabilité"
 et "Economie et droit".
-
-5
-
-414.110.15.4
 2
 
 La branche E&S est pondérée deux fois dans la moyenne et les écarts à 4.0.
@@ -396,9 +389,12 @@ a) Branches CFC:
 b) Branches MP:
 - une moyenne générale de 4.0 au moins;
 - pas plus de 2 moyennes de branche inférieures à 4.0 ;
+
+5
+
+414.110.15.4
 - une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 2.0.
-
 Décision
 
 Art. 24 Sur la base du bulletin semestriel et du préavis du conseil de classe,
@@ -453,12 +449,8 @@ Stage de longue durée
 Objectifs du stage
 de longue durée
 
-6
-
 Art. 29 1Une fois la formation scolaire terminée, un stage d'une année (stage
 de longue durée) en entreprise doit être effectué.
-
-414.110.15.4
 2
 
 Le stage de longue durée a pour objectif de permettre d'acquérir les
@@ -480,8 +472,12 @@ Le service se prononce sur les cas particuliers.
 Contrat de stage
 de longue durée
 
+6
+
 Art. 31 1Un contrat de stage de longue durée est signé entre l'entreprise et la
 personne en formation.
+
+414.110.15.4
 2
 
 Il doit être validé par le service.
@@ -547,9 +543,6 @@ une de contrôle de
 compétence en partie
 pratique intégrée (CC-PPI)
 
-7
-
-414.110.15.4
 b) partie scolaire:
 - branche 1
 
@@ -601,6 +594,9 @@ Français
 
 note d'examen et note d'école
 
+7
+
+414.110.15.4
 Allemand ou Italien
 
 note d'examen et note d'école
@@ -635,7 +631,7 @@ interdisciplinaire
 
 note d'école (TIB) et note du TIP
 
-Art. 372) 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 376) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
@@ -668,15 +664,6 @@ Note d'examen
 
 Art. 39 1La note d'examen dans les branches CFC est arrondie au demi-point
 ou à l'entier.
-2)
-
-8
-
-er
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
-
-414.110.15.4
 2
 
 La note d'examen dans les branches MP est arrondie pour l'examen oral et
@@ -704,6 +691,16 @@ cas de force majeure peuvent être pris en considération.
 
 Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
 candidats libres. Ils sont soumis à une taxe d'examen.
+
+6)
+
+8
+
+er
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+
+414.110.15.4
 Manquements
 
 Art. 41 En cas d'absence injustifiée, d'indiscipline, de manquements graves
@@ -715,7 +712,7 @@ d'examen en cours et ne peuvent pas consulter leurs épreuves.
 Notes de CFC et
 MP
 
-Art. 423)
+Art. 427)
 suit:
 
 1
@@ -793,8 +790,31 @@ moyenne arrondie au dixième
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
+- Français
+- Allemand ou Italien
+- Anglais
+- Mathématiques
+- Finance et comptabilité
+- Economie et droit
+- Histoire et institutions politiques
+- Technique et environnement
 
-3)
+7)
+
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+note d'école
+note d'école
 
 er
 
@@ -803,35 +823,11 @@ Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
 9
 
 414.110.15.4
-- Français
-- Allemand ou Italien
-- Anglais
-- Mathématiques
-- Finance et comptabilité
-- Economie et droit
-- Histoire et institutions politiques
-
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-note d'école
-
-- Technique et environnement
 - Travail interdisciplinaire
 
 Moyenne générale Art. 43
 du CFC
 
-note d'école
 note du TIB et note du TP
 moyenne arrondie au
 demi ou à l'entier
@@ -872,9 +868,6 @@ b) obtenir dans les branches de MP:
 – une somme des écarts entre les moyennes de branche insuffisantes et la
 note 4.0 inférieure ou égale à 2.0.
 
-10
-
-414.110.15.4
 Mention
 
 Art. 47 La mention "Très bien" est décernée aux candidats obtenant le
@@ -908,6 +901,9 @@ Seules les branches du CFC insuffisantes doivent être répétées.
 Pour les élèves répétants qui fréquentent l'école durant deux semestres au
 moins, seules les nouvelles notes sont prises en compte. Si la note de branche
 "Travaux de projet" est insuffisante et:
+10
+
+414.110.15.4
 a) si la note "Approfondir et relier" est insuffisante, un des trois modules doit
 être refait et noté. Pour le calcul de la note de branche, seule la nouvelle
 note compte;
@@ -958,10 +954,6 @@ dans le calcul des notes.
 Lorsque la personne ne suit pas d'enseignement, seule compte la note
 d'examen. Dans les branches du domaine complémentaire, un examen
 particulier doit être passé.
-
-11
-
-414.110.15.4
 Diplôme
 international de
 langue
@@ -977,11 +969,19 @@ Recours
 Art. 52 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
 selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19794).
+19798).
 
 Entrée en vigueur
 
 Art. 53 1Le présent règlement entre en vigueur dès l'année scolaire 20152016. Il s'applique aux élèves qui entrent en 1e année à ce moment-là.
+
+8)
+
+RSN 152.130
+
+11
+
+414.110.15.4
 2
 
 En cas de redoublement de la première ou deuxième année, les élèves qui
@@ -992,8 +992,4 @@ présent règlement. Ils seront considérés comme répétants.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-4)
-
 12
-
-RSN 152.130
