@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 3 05.01"
 title: "Règlement d'application de la loi sur la culture"
 lang: "fr"
-version: "2015-05-20"
-source: "https://www.lexfind.ch/tolv/180344/fr"
+version: "2018-03-21"
+source: "https://www.lexfind.ch/tolv/180345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31989"
 format: "pdf"
 ---
@@ -30,7 +30,8 @@ Art. 1 Objet du règlement
 Chapitre II Autorités compétentes
 Art. 2 Compétences du Conseil d’Etat
 1 Le Conseil d’Etat est l’autorité compétente pour établir la politique culturelle coordonnée au sens de l’article 4, alinéa 1, de la loi.
-2 Il arrête, au début de chaque législature, les lignes directrices de sa politique culturelle sur la base d’un projet établi par le département chargé de la culture (ci-après : département).
+2 Il arrête, au début de chaque législature, les lignes directrices de sa politique culturelle sur la base d’un projet établi par le département de l'instruction publique, de la culture et du
+sport (ci-après : département).(1)
 3 Il décide de l’octroi des aides financières qui relèvent de sa compétence, conformément à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 Art. 3 Compétences du département
 1 Le département est chargé de la mise en œuvre de la politique culturelle du canton.
@@ -48,8 +49,8 @@ Art. 6 Suppléants
 Les suppléants ne participent aux séances que lorsqu’ils remplacent un membre du conseil.
 Art. 7 Fonctionnement
 1 Le conseil se réunit, en principe, 2 fois par année.
-2 L’ordre du jour des séances est arrêté d’entente entre le service cantonal chargé de la culture (ci-après : service) et le président du conseil après consultation des membres.
-3 Le service convoque le conseil et en assure le secrétariat.
+2 L’ordre du jour des séances est arrêté d’entente entre l'office cantonal de la culture et du sport (ci-après : l'office) et le président du conseil après consultation des membres. (1)
+3 L'office convoque le conseil et en assure le secrétariat. (1)
 4 Le conseil peut constituer en son sein des groupes de travail permanents ou ad hoc en relation avec ses missions.
 5 Il peut faire appel à des experts externes.
 Art. 8 Missions
@@ -70,33 +71,32 @@ l’imposition des personnes morales, du 23 septembre 1994.
 Chapitre V Formes de soutien
 Art. 11 Soutien aux institutions d’intérêt stratégique
 1 Le soutien à une institution d'intérêt stratégique fait l'objet d'une concertation préalable entre le canton et les communes. Cette concertation est conduite par le département.
-2 Le canton peut contribuer aux frais de fonctionnement d’institutions d’intérêt stratégique. Il peut également contribuer, à titre exceptionnel, à leurs frais d’investissement et aux frais
-d’entretien de leurs infrastructures.
-3 Les dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et de la loi sur les indemnités et les aides financières, du 15 décembre 2005,
-demeurent réservées.
+2 Le canton peut contribuer aux frais de fonctionnement d’institutions d’intérêt stratégique, conformément aux articles 3 et 4 de la loi sur la répartition des tâches entre les communes et
+le canton en matière de culture (2 e train), du 1 er septembre 2016. (1)
+3 Il peut également contribuer, à titre exceptionnel, à des frais d’investissement et à des frais d’entretien d'infrastructures d'intérêt stratégique. (1)
+4 Les dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et de la loi sur les indemnités et les aides financières, du 15 décembre 2005,
+demeurent réservées.(1)
+Art. 11A(1) Développement de lieux culturels
+Le canton planifie et favorise le développement de lieux culturels en concertation avec les communes concernées.
 Art. 12 Mise à disposition de locaux
 1 Le canton peut mettre à la disposition de tiers, de manière temporaire ou durable, des locaux qui sont sa propriété.
 2 Le bénéficiaire doit être une personne morale qui poursuit des buts non lucratifs et dont les activités s’inscrivent dans les lignes directrices de la politique culturelle du canton.
 3 Le département est chargé d’évaluer à l’intention du Conseil d’Etat, en concertation avec les autres départements concernés, le bien-fondé d’une mise à disposition.
 4 Les dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005, sont réservées.
-Art. 13 Aide à la création
-1 Le canton soutient la création, en particulier la relève artistique, par l’octroi d’aides à la création, d’aides à l’édition, d’aides à la production sous la forme d’une subvention unique ou
-de durée déterminée, d’une bourse, d’un prix, d’une prestation individuelle, ou par la mise à disposition d’une résidence en Suisse ou à l’étranger.
-2 Le bénéficiaire est en principe une personne morale de droit privé qui a son siège dans le canton.
-3 Le bénéficiaire peut être aussi une personne physique domiciliée dans le canton, notamment lors de l’octroi d’une bourse, d’un prix, de l’achat ou de la commande d’une œuvre, d’une
-prestation individuelle, ou lors de la mise à disposition d’une résidence. En règle générale, il doit être au bénéfice d’une formation professionnelle achevée ou jugée équivalente dans le
-domaine concerné et d’une première expérience artistique reconnue.
-4 Une aide à la création peut être accordée à un bénéficiaire domicilié hors du canton pour autant que ce bénéficiaire entretienne une relation étroite avec le canton.
+Art. 13(1) Formes de soutien et bénéficiaires
+Formes de soutien
+
+1 Le canton soutient la diffusion de créations artistiques et le rayonnement d'artistes notamment sous la forme d’une subvention unique ou de durée déterminée, d’une bourse, d’un
+prix, d’une prestation individuelle, ou par la mise à disposition d’une résidence en Suisse.
+2 Il soutient la production d’œuvres principalement dans les domaines du livre, du cinéma et de l'art contemporain.
+
+Bénéficiaires
+
+3 Le bénéficiaire est en principe une personne morale de droit privé qui a son siège dans le canton ou une personne physique domiciliée dans le canton.
+4 Un soutien peut être accordé à un bénéficiaire domicilié hors du canton pour autant que ce bénéficiaire entretienne une relation étroite avec le canton.
 5 Sont réservés les dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005, ainsi que les engagements du canton en matière de coopération et
 d’échanges conformément à la loi et à l’article 15 du présent règlement.
-
-Art. 14 Soutien à la diffusion
-1 Le département soutient la diffusion d’œuvres, notamment sous la forme d’une aide à la tournée, dans le but de renforcer le rayonnement d’un artiste ou d’un groupe d’artistes en
-dehors du canton, en Suisse ou à l’étranger.
-2 Le bénéficiaire peut être une personne morale de droit privé qui a son siège dans le canton ou une personne physique qui y est domiciliée.
-3 Un soutien à la diffusion peut être accordé à un bénéficiaire domicilié hors du canton pour autant que ce bénéficiaire entretienne une relation étroite avec le canton.
-4 Sont réservés les dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005, ainsi que les engagements du canton en matière de coopération et
-d’échanges au sens de la loi et de l’article 15 du présent règlement.
+Art. 14(1)
 Art. 15 Coopération et échanges sur les plans transfrontalier, intercantonal, fédéral et international
 1 Le Conseil d’Etat ou, pour lui, le département participe à des opérations ponctuelles ou durables de coopération et d’échanges sur les plans transfrontalier, intercantonal, fédéral et
 international dans la mesure où celles-ci s’inscrivent dans les lignes directrices de la politique culturelle du canton.
@@ -104,14 +104,36 @@ international dans la mesure où celles-ci s’inscrivent dans les lignes direct
 international.
 Art. 16 Formations artistiques de base et professionnelles
 Les formations artistiques de base et professionnelles sont régies par les lois y relatives qui demeurent réservées.
-Art. 17 Mesures destinées à favoriser l’accès à la culture
-1 Le département peut soutenir des activités d’institutions culturelles genevoises destinées à favoriser l’accès du public aux diverses formes de la culture, en particulier l'accès du jeune
-public durant toute la scolarité.
-2 Il peut organiser et soutenir :
-a) des projets ponctuels ou durables en vue de permettre au jeune public et à des publics spécifiques d’accéder à des créations artistiques et à des manifestations culturelles;
-b) des activités destinées à sensibiliser le jeune public aux formations professionnelles dans les domaines de la création artistique et de la culture.
-3 Le service est responsable des mesures de soutien, de leur suivi et de leur évaluation.
-4 Les mesures de soutien destinées aux élèves de l'école publique genevoise sont mises en œuvre en concertation avec les directions des degrés d’enseignement concernés.
+Art. 17(1) Mesures destinées à favoriser l’accès à la culture
+1 Le département soutient et promeut les mesures d'accès à la culture au bénéfice des personnes domiciliées dans le canton de Genève. Il peut étendre ces mesures à des personnes
+domiciliées dans l'agglomération du Grand Genève.
+2 Il est particulièrement chargé de l'accès à la culture de l'ensemble des élèves de l’école publique genevoise.
+3 Il peut proposer ou soutenir des initiatives visant la participation de la population du canton à la vie culturelle.
+4 Les initiatives ou soutiens du canton peuvent prendre la forme :
+a) de projets ponctuels ou durables visant à encourager l'accès à des créations artistiques ou à des manifestations culturelles;
+b) de projets ponctuels ou durables visant à favoriser l'accessibilité au cadre bâti, aux manifestations comme aux contenus culturels;
+c) d'activités destinées à sensibiliser le jeune public aux formations professionnelles et aux métiers dans les domaines de la création artistique et de la culture;
+d) de mesures tarifaires visant à faciliter l'accès aux lieux culturels et aux productions artistiques;
+e) d'achat de prestations culturelles en faveur des élèves de l'école publique.
+5 L'office est chargé de la gestion et de l'évaluation des mesures d'accès à la culture.
+Art. 17A(1) Commission cantonale d'accès à la culture
+1 Le canton institue une commission cantonale d'accès à la culture (ci-après : la commission).
+2 La commission est consultative et a pour missions :
+a) de formuler des recommandations visant à coordonner les différentes mesures d'accès à la culture sur le territoire cantonal et d'organiser la concertation entre les collectivités
+publiques selon les responsabilités de chacun au sens de la loi sur la répartition des tâches entre les communes et le canton en matière de culture (2e train), du 1 er septembre
+2016;
+b) de veiller au respect de l'article 6, alinéa 3, de la loi sur la répartition des tâches entre les communes et le canton en matière de culture (2 e train), du 1 er septembre 2016;
+c) sur demande de l'une des collectivités publiques, de se saisir d'une question et de formuler un préavis.
+3 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature parmi des collaborateurs des collectivités publiques œuvrant dans le domaine
+culturel, de la formation, du social ou de l'intégration.
+4 La commission est composée comme suit :
+a) 4 représentants du canton, dont l'un exerce la présidence de la commission, désignés par le Conseil d'Etat;
+b) 2 représentants de la Ville de Genève désignés par le Conseil administratif;
+c) 2 représentants d'autres communes désignés par l'Association des communes genevoises.
+5 Les mandats sont renouvelés à chaque législature cantonale.
+6 La commission se réunit au moins deux fois par an sur convocation du président.
+7 Les décisions se prennent à la majorité des voix. En cas d'égalité, la voix du président est prépondérante.
+8 La commission est soumise à la loi sur les commissions officielles, du 18 septembre 2009.
 Art. 18 Conservation et valorisation du patrimoine culturel matériel et immatériel
 1 Le canton contribue à la conservation et à la valorisation de son patrimoine culturel matériel et immatériel.
 Patrimoine culturel matériel
@@ -120,64 +142,52 @@ Patrimoine culturel matériel
 relative au Fonds cantonal d’art contemporain, du 7 mai 2010, et de la loi instituant le dépôt légal, du 19 mai 1967.
 Patrimoine culturel immatériel
 
-3 Le département établit un inventaire du patrimoine culturel immatériel (ci‑après : patrimoine immatériel) en concertation avec les porteurs de traditions vivantes du canton et veille à sa
-mise à jour.
-4 L’inventaire comprend notamment une description de l’élément inventorié et, dans la mesure du possible, une documentation scientifique à son sujet.
-5 L’inventaire est public.
+3 L'office établit une liste du patrimoine culturel immatériel (ci-après : patrimoine immatériel) en concertation avec les porteurs de traditions vivantes du canton et veille à sa mise à
+jour.(1)
+4 La liste du patrimoine immatériel comprend notamment une description de l’élément mentionné et, dans la mesure du possible, une documentation scientifique à son sujet. (1)
+5 La liste du patrimoine immatériel est publique. (1)
 6 Le département collabore avec les instances intercantonales et nationales traitant de la conservation et de la valorisation du patrimoine immatériel.
 
 Chapitre VI Subventions
 Art. 19 Procédure d’octroi d’une subvention
-1 L’octroi d’une subvention unique en vertu des articles 13 et 14 du présent règlement fait l’objet d’une demande au département au moins 3 mois avant le début de l’activité envisagée
-et en tenant compte des délais fixés par le département. La demande doit contenir toutes les informations nécessaires à l’examen du dossier, à savoir :
-a) le statut juridique du requérant et le curriculum vitae du ou des intervenants:
-b) le descriptif artistique du projet, le cas échéant les lieux et les dates de présentation publique;
-c) des garanties concernant le respect des dispositions légales en matière de prévoyance sociale;
-d) le budget détaillé du projet indiquant les dépenses prévues et les recettes escomptées, ainsi que les autres sources de financement espérées ou confirmées, le cas échéant les
-états financiers révisés des derniers exercices;
-e) toute autre information utile à l’examen de la demande.
+1 L’octroi d’une subvention unique en vertu de l'article 13 du présent règlement fait l’objet d’une demande auprès de l'office en tenant compte des délais fixés par l'office. L'office établit
+et publie les conditions d'octroi ainsi que les calendriers de dépôts de dossiers. (1)
 2 L’octroi d’une subvention à caractère pluriannuel fait l’objet d’une procédure fixée par le département. La subvention est octroyée pour une durée de 4 ans au maximum et fait en
 principe l’objet d’une convention avec le bénéficiaire, laquelle prévoit un dispositif d’évaluation. A l’échéance de celle-ci, le département peut en proposer le renouvellement.
 3 Est réservée la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 4 L’octroi d’une bourse ou d’un prix, l’achat, la commande d’une œuvre ou la mise à disposition d’une résidence font l’objet d’une procédure et d’un délai spécifiques fixés par le
 département. Est réservée la loi relative au Fonds cantonal d’art contemporain, du 7 mai 2010.
 Art. 20 Préavis et décision
-1 Les subventions octroyées en vertu des articles 13 et 14 du présent règlement sont décidées par les autorités compétentes conformément aux dispositions de la loi sur les
-indemnités et les aides financières, du 15 décembre 2005, sur préavis des commissions instituées à l’article 21 du présent règlement.
+1 Les subventions octroyées en vertu de l'article 13 du présent règlement sont décidées par les autorités compétentes conformément aux dispositions de la loi sur les indemnités et les
+aides financières, du 15 décembre 2005, sur préavis des commissions ou des jurys institués à l’article 21 du présent règlement.(1)
 2 L’autorité de décision et les commissions de préavis veillent à garantir la diversité et la complémentarité de l’offre culturelle sur le territoire cantonal.
-Art. 21 Commissions de préavis
-1 Le département institue, pour chaque discipline ou domaine subventionné, une commission de préavis dont il fixe le nombre de membres.
-2 Il en désigne les membres pour la durée d’une législature. Leur mandat est renouvelable mais ne peut excéder 10 ans.
-3 Les membres sont désignés en raison de leur connaissance avérée de la discipline ou du domaine dont traite la commission de préavis dans laquelle ils siègent.
-4 Chaque commission est présidée par le collaborateur du service chargé de la discipline ou du domaine concerné.
-5 Ses préavis sont pris à la majorité des membres présents; en cas d’égalité, le président tranche.
+Art. 21 Commissions de préavis et jurys (1)
+1 Le département institue des commissions de préavis ou des jurys qui procèdent à l'examen des dossiers. (1)
+2 L'office fixe le nombre de membres et les désigne pour une durée pouvant aller jusqu'à 3 ans renouvelable une seule fois. (1)
+3 Les membres sont désignés en raison de leur connaissance avérée du domaine ou du sujet traité. (1)
+4 Chaque séance de commission ou de jury est présidée par un collaborateur de l'office. (1)
+5 Les préavis se prennent à la majorité des voix. En cas d'égalité, la voix du président est prépondérante. (1)
 6 Un membre ne peut assister à la délibération relative à un objet qui présente un intérêt spécial pour lui-même ou pour une personne avec laquelle il se trouve dans un rapport étroit de
 parenté ou d’alliance, d’obligation ou de dépendance. Les récusations sont mentionnées au procès-verbal.
 7 Les membres sont tenus au secret des délibérations et au devoir de discrétion.
-8 Le service convoque les commissions et en assure le secrétariat.
+8 L'office convoque les commissions ou les jurys et en assure le secrétariat. (1)
 9 La rémunération des membres et le remboursement de leurs frais s’effectue par analogie avec le règlement sur les commissions officielles, du 10 mars 2010.
-Art. 22 Critères d’octroi d’une subvention
-Pour formuler leurs préavis, les commissions de préavis tiennent compte notamment des critères suivants :
-a) adéquation du projet avec les lignes directrices de la politique culturelle du canton;
-b) qualité et originalité du projet;
-c) niveau professionnel de l’intervenant;
-d) le cas échéant, impact et résonance des projets antérieurs;
-e) importance du projet pour le développement de la démarche artistique d’une personne ou d’un groupe de personnes;
-f) réalisme du budget;
-g) accessibilité du public.
+Art. 22(1) Critères d’octroi d’une subvention
+Pour formuler leurs préavis, les commissions et les jurys tiennent compte des critères définis dans les conditions d'octroi publiées et régulièrement actualisées par l'office.
+
 Art. 23 Détermination du montant de la subvention
 Le montant de la subvention accordée est déterminé en tenant compte des moyens financiers à disposition, des contributions des autres collectivités publiques, de tiers et des recettes
 escomptées.
-Art. 24 Versement, révocation et restitution
-1 La subvention est versée lorsque la réalisation du projet est garantie. Le département peut décider d’un versement en plusieurs tranches. Dans ce cas, il en informe le bénéficiaire.
-2 Le département peut révoquer ou solliciter de l’autorité compétente la révocation de la décision d’octroi et demander la restitution de la subvention lorsque le projet pour lequel celleci a été octroyée n’est pas réalisé.
-3 Lorsque le projet n’est que partiellement réalisé, ou lorsque la loi, le présent règlement, une condition ou une charge ne sont pas respectés, le département peut demander la
-restitution de la subvention en tout ou en partie.
-Art. 25 Devoir d’information et vérification
-1 A la demande du département, le bénéficiaire d’une subvention donne toutes les informations utiles sur l’état d’avancement du projet, le cas échéant sur le respect des dispositions
-légales en matière de prévoyance sociale conformément à l’article 28, et sur l’utilisation du montant de la subvention.
-
-2 Le bénéficiaire doit également permettre au service et aux membres de la commission de préavis de vérifier la mise en œuvre et la réalisation de l’activité concernée.
+Art. 24(1) Versement, révocation et restitution
+1 La subvention est versée lorsque la réalisation du projet est garantie. L'office peut décider d’un versement en plusieurs tranches. Dans ce cas, il en informe le bénéficiaire.
+2 L'office peut solliciter de l’autorité compétente la révocation de la décision d’octroi et demander la restitution de la subvention lorsque le projet pour lequel celle-ci a été octroyée n’est
+pas réalisé.
+3 Lorsque le projet n’est que partiellement réalisé ou lorsque la loi, le présent règlement, une condition ou une charge ne sont pas respectés, l'office peut demander la restitution de la
+subvention en tout ou en partie.
+Art. 25(1) Devoir d’information et vérification
+1 A la demande de l'office, le bénéficiaire d’une subvention donne toutes les informations utiles sur l’état d’avancement du projet, le cas échéant sur le respect des dispositions légales
+en matière de prévoyance sociale conformément aux articles 26 et 27, et sur l’utilisation du montant de la subvention.
+2 Le bénéficiaire doit également permettre à l’office et aux membres de la commission de préavis ou du jury de vérifier la mise en œuvre et la réalisation de l’activité concernée.
 
 Chapitre VII(a) Prévoyance sociale
 Art. 26(a) Prévoyance sociale des artistes et acteurs culturels employés par des organismes subventionnés
@@ -189,18 +199,17 @@ mensuel annualisé est inférieur au seuil d’entrée à l’assurance obligato
 soient assurés par son institution de prévoyance professionnelle ou auprès d'une autre institution, dès le premier jour de travail et dès le premier franc de salaire AVS.
 4 Sont concernées toutes les personnes engagées par un organisme culturel à titre professionnel pour la production d’une prestation culturelle.
 Art. 27(a) Prévoyance sociale des artistes et acteurs culturels indépendants
-1 Lorsqu'il octroie une aide individuelle à un artiste ou un acteur culturel indépendant assuré à l'AVS, le canton verse une part du montant de l'aide allouée à la caisse de pension de
-l'artiste ou de l'acteur culturel concerné ou à une autre forme de prévoyance au sens de l'article 82, alinéa 2, de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et
-invalidité, du 25 juin 1982, de l'artiste ou acteur culturel concerné.
+1 Lorsqu'il reçoit une aide, l'artiste ou l'acteur culturel indépendant verse une part du montant de l'aide allouée à sa caisse de pension ou à une autre forme de prévoyance au sens de
+l'article 82, alinéa 2, de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982.(1)
 2 La part de l'aide visée à l'alinéa 1 équivaut à 12% des activités subventionnées pour la part correspondant aux prestations de travail. Les frais et autres dépenses n'entrent pas dans
 ce calcul. Si les frais et autres dépenses ne peuvent être établis qu'au prix d'un effort disproportionné, un forfait de 20% est déduit des activités subventionnées. Les montants inférieurs
 à 50 F ne sont pas versés.
-3 Le canton adapte le montant de l'aide individuelle de sorte à tenir compte de la somme versée à l'institution de prévoyance de l'artiste.
+3 Le canton détermine le montant de l'aide individuelle en tenant compte de la somme versée à l'institution de prévoyance de l'artiste. (1)
 4 L'article 12, alinéa 2, de la loi, ne s'applique pas aux bourses, prix ou achats d'une œuvre.
-Art. 28(a) Remise des informations et contrôle
-Lors du dépôt de sa demande ou au plus tard 5 ans après réception de la notification de la décision positive, le requérant, qu’il soit employeur ou indépendant, remet au service les
-informations requises pour l'exécution du versement. En particulier, il remet l'attestation d'affiliation de la caisse de compensation AVS et celle de son institution de prévoyance de
-deuxième ou troisième pilier lié. Aucun versement n'est effectué avant la remise de ces informations.
+Art. 28(1) Remise des informations et contrôle
+Le requérant, qu’il soit employeur ou indépendant, remet à l'office les informations nécessaires à l'exécution du versement de la subvention. En particulier, il remet l'attestation
+d'affiliation de la caisse de compensation AVS et celle de son institution de prévoyance de deuxième ou troisième pilier lié. Aucun versement de subvention n'est effectué avant la
+remise de ces informations.
 
 Chapitre VIII Dispositions finales et transitoires
 Art. 29 Entrée en vigueur
@@ -211,21 +220,26 @@ RSG
 
 Intitulé
 
+Date d'adoption
+
 C 3 05.01
 
 R d'application de la loi sur la culture
-
-Date d'adoption
-
-Entrée en vigueur
 
 13.05.2015
 
 20.05.2015
 
+Entrée en vigueur
+
 13.05.2015
+14.03.2018
 
 01.01.2016
+21.03.2018
 
-Modification et commentaire :
+Modifications et commentaire :
 a. ad chap. VII, 26, 27, 28 : (autre date d’entrée en vigueur)
+1. n. : (d. : 11/3 >> 11/4) 11/3, 11A, 17A;
+n.t. : 2/2, 7/2, 7/3, 11/2, 13, 17, 18/3, 18/4, 18/5, 19/1, 20/1, 21 (note), 21/1, 21/2, 21/3, 21/4, 21/5, 21/8, 22, 24, 25, 27/1, 27/3, 28;
+a. : 14
