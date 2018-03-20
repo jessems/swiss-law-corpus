@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2017-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20171222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20171222-it-pdf-a.pdf"
+version: "2018-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20180321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20180321-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 22 dicembre 2017)
+del 27 agosto 2014 (Stato 21 marzo 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -47,6 +47,7 @@ all’allegato 4 deve essere notificata senza indugio alla SECO.
 3 Il capoverso 2 non si applica agli affari destinati all’industria aeronautica e spa-
 
 ziale.
+
 4 Le
 
 notifiche devono contenere indicazioni dettagliate sulle parti coinvolte
@@ -112,6 +113,7 @@ l’esplorazione o l’estrazione petrolifera in acque di profondità superiore 
 nelle zone in mare aperto a nord del circolo polare artico oppure nell’ambito di
 progetti relativi al petrolio ottenuto da formazioni di schisti mediante fratturazione
 idraulica in Russia.
+
 2 I seguenti servizi devono essere notificati senza indugio alla SECO se sono forniti
 
 per l’esplorazione o l’estrazione petrolifera in acque di profondità superiore a
@@ -164,6 +166,7 @@ Importazione di beni dalla Crimea e da Sebastopoli
 1 I beni originari della Crimea o di Sebastopoli possono essere importati solo se
 
 provvisti di un certificato d’origine rilasciato dalle autorità ucraine.
+
 2 È vietato fornire servizi finanziari e concludere assicurazioni o riassicurazioni in
 
 relazione all’importazione di beni originari della Crimea o di Sebastopoli privi di un
@@ -176,18 +179,19 @@ Esportazione di beni verso la Crimea e Sebastopoli
 
 vietati se tali beni sono destinati a persone fisiche, imprese od organizzazioni in
 Crimea e a Sebastopoli.
+
 2È
 
 vietato fornire aiuto tecnico, servizi di intermediazione, servizi nel campo
 dell’edilizia e dell’ingegneria nonché mezzi finanziari o assistenza finanziaria in
 relazione a beni di cui all’allegato 1 a persone fisiche, imprese od organizzazioni in
 Crimea e a Sebastopoli.
-
 3 I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie a garantire
 
 l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni
 internazionali nonché il funzionamento di ospedali o strutture educative con sede in
 Crimea e a Sebastopoli.
+
 4 Dopo aver consultato il Dipartimento federale degli affari esteri, la SECO può
 
 concedere deroghe ai divieti di cui ai capoversi 1 e 2 nella misura in cui ciò è necessario per prevenire o arginare un evento che potrebbe avere gravi e importanti ripercussioni sulla salute e sulla sicurezza dell’uomo, inclusa la sicurezza delle infrastrutture esistenti, oppure sull’ambiente.
@@ -230,11 +234,13 @@ Commercio con l’estero
 
 1bis …14
 2 L’autorizzazione è rilasciata se l’aumento di capitale previsto non supera il valore
+
 nominale medio degli strumenti finanziari detenuti dal richiedente negli ultimi tre
 anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.15
-3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
 
+3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
 Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
+
 Art. 5a16
 
 Obbligo di autorizzazione per la concessione di mutui
@@ -262,9 +268,10 @@ da banche o imprese di cui all’allegato 2.
 
 mutuo non supera il valore medio dei mutui concessi dal mutuante negli ultimi tre
 anni.
-3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
 
+3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
 Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
+
 Art. 617
 
 Obblighi di notifica
@@ -276,7 +283,6 @@ banche, imprese o organizzazioni di cui all’articolo 5 capoverso 1 lettere a�
 di cui all’articolo 5 capoverso 1 lettere a–c dopo il 12 novembre 2014 devono essere
 notificati alla SECO.
 2 Il commercio di strumenti finanziari emessi in Svizzera o nell’Unione europea non
-
 deve essere notificato alla SECO.
 
 14
@@ -304,6 +310,7 @@ sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 strumenti finanziari emessi o negoziati, sullo scopo, sul volume e sul valore delle
 transazioni ed eventualmente sui membri del consorzio creditizio.18
+
 Art. 719
 
 Divieto di finanziamenti, partecipazioni e servizi in Crimea e a
@@ -319,12 +326,12 @@ e a Sebastopoli.
 3 È vietato fornire servizi di investimento direttamente legati alle attività di cui ai
 
 capoversi 1 e 2.
-4 È vietato fornire servizi in relazione ad attività turistiche in Crimea e a Sebastopoli.
-5 I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie ad assicu-
 
-rare l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni
+4 È vietato fornire servizi in relazione ad attività turistiche in Crimea e a Sebastopoli.
+5 I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie ad assicurare l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni
 internazionali nonché il funzionamento di ospedali o strutture educative con sede in
 Crimea o e Sebastopoli oppure che servono a garantire la sicurezza delle infrastrutture esistenti.
+
 Art. 8
 
 Divieto di apertura di nuove relazioni d’affari
@@ -352,6 +359,7 @@ Obbligo di notifica per le relazioni d’affari esistenti
 
 imprese o organizzazioni di cui all’articolo 8 lettere a–c devono notificarle senza
 indugio alla SECO.
+
 2 La notifica deve contenere i nomi dei beneficiari, l’oggetto e il valore delle relazioni d’affari.
 
 18
@@ -435,10 +443,12 @@ Disposizione transitoria della modifica del 12 novembre 2014
 1 L’articolo 1 capoverso 2 non si applica agli affari concordati in via contrattuale
 
 prima delle ore 18.00 del 12 novembre 2014.
+
 2 L’articolo 5 capoversi 1 e 2 nella versione della modifica del 12 novembre 201425
 
 non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del
 12 novembre 2014.26
+
 Art. 14b27
 
 Disposizione transitoria della modifica del 6 marzo 2015
@@ -447,8 +457,11 @@ Disposizione transitoria della modifica del 6 marzo 2015
 
 dell’art. 4 cpv. 2) non si applica agli affari concordati in via contrattuale prima delle
 ore 18.00 del 6 marzo 2015.
-2 L’obbligo di autorizzazione di cui all’articolo 5a non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 12 novembre 2014.
+2 L’obbligo di autorizzazione di cui all’articolo 5a non si applica agli affari concor-
+
+dati in via contrattuale prima delle ore 18.00 del 12 novembre 2014.
 3 L’estensione dei divieti di cui all’articolo 7 capoversi 1, 3 e 4 non si applica agli
+
 affari concordati in via contrattuale prima delle 18.00 del 6 marzo 2015.
 4 Il divieto di acquisire o aumentare partecipazioni a immobili e costituire joint
 
@@ -603,13 +616,13 @@ Stagno e lavori di stagno
 
 81
 
-Altri metalli comuni; cermet; lavori di queste materie
-
 946.231.176.72
 
+Altri metalli comuni; cermet; lavori di queste materie
 Utensili intercambiabili per utensileria a mano, meccanica o no, o
 per macchine utensili (per esempio, per imbutire, stampare, punzonare, maschiare, filettare, forare, alesare, scanalare, fresare, tornire,
 avvitare), comprese le filiere per trafilare o estrudere i metalli, nonché gli utensili di perforazione o di sondaggio:
+
 8207 13 00
 
 utensili di perforazione o di sondaggio con parte operante di cermet
@@ -674,10 +687,10 @@ Turboreattori, turbopropulsori e altre turbine a gas
 
 946.231.176.72
 
-Commercio con l’estero
-
 Voce di tariffa
 doganale
+
+Commercio con l’estero
 
 Designazione delle merci
 
@@ -1550,11 +1563,10 @@ finanziarie
 22
 
 L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 3881, 2017 1681 4037 5065 7657). È possibile ordinare il contenuto dell’allegato
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
-al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
-economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
-Sanzioni/Embarghi > Sanzioni della Svizzera.
+3435 3881, 2017 1681 4037 5065 7657 e 2018 1177). È possibile ordinare il contenuto
+dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
+cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
+> Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 Istituzione di provvedimenti per impedire l’aggiramento delle
 sanzioni internazionali in relazione alla situazione in Ucraina. O
