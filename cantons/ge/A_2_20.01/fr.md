@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2017-12-20"
-source: "https://www.lexfind.ch/tolv/179780/fr"
+version: "2018-03-21"
+source: "https://www.lexfind.ch/tolv/179781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -59,7 +59,8 @@ o) la commission de formation professionnelle du pôle « Santé et social »;
 p) la commission de formation professionnelle du pôle « Technique »;
 q) la commission d'examen pour l'obtention du brevet professionnel de clerc;
 r) la commission consultative en matière de bourses et prêts d’études;
-s) le conseil consultatif de la culture.
+s) le conseil consultatif de la culture;
+t) la commission cantonale d'accès à la culture. (43)
 Art. 4 (23) Département de la sécurité et de l’économie
 Dépendent du département de la sécurité et de l’économie :
 a) le conseil consultatif de sécurité; (35)
@@ -103,8 +104,8 @@ a) la commission consultative cantonale pour l'aménagement du territoire;
 b) la commission d’attribution du fonds de compensation instituée par le règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire;
 c) la commission d'urbanisme;
 d) la commission d'architecture;
-e) la chambre des architectes et des ingénieurs;
 
+e) la chambre des architectes et des ingénieurs;
 f) (34)
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la commission consultative sur les questions énergétiques;
@@ -194,8 +195,8 @@ Le conseiller d'Etat chargé du département auquel la commission est rattachée
 alinéa 6, de la loi.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
-Art. 14 Règlement interne
 
+Art. 14 Règlement interne
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
 La présidence de la commission :
@@ -412,6 +413,7 @@ Entrée en vigueur
 21.02.2017
 21.06.2017
 13.12.2017
+14.03.2018
 
 03.08.2016
 03.08.2016
@@ -419,6 +421,7 @@ Entrée en vigueur
 21.02.2017
 01.07.2017
 20.12.2017
+21.03.2018
 
 Modifications :
 1. n. : 7/k
@@ -468,3 +471,4 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 40. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
 41. n.t. : 4/u; a. : 4/t, 4/v
 42. n. : (d. : 4/n >> 4/m) 4/n
+43. n. : 3/t
