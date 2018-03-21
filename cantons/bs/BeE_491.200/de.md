@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 491.200"
 title: "Reglement betreffend die Ausrichtung von Beiträgen an die Tram- und Buskosten an Jugendliche mit Wohnsitz in der Gemeinde Bettingen"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/22009/de"
+version: "2018-03-22"
+source: "https://www.lexfind.ch/tolv/240873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5023"
 format: "pdf"
 ---
@@ -13,61 +13,318 @@ Tram- und Buskostenbeiträge an Jugendliche: Reglement
 
 BeE 491.200
 
-Reglement betreffend die Ausrichtung von Beiträgen an die
-Tram- und Buskosten an Jugendliche mit Wohnsitz in der
-Gemeinde Bettingen
-Vom 11. Februar 2003 (Stand 1. Juli 2003)
-Der Gemeinderat Bettingen
-erlässt, gestützt auf § 32 Abs. 1 der Gemeindeordnung der
-Einwohnergemeinde Bettingen vom 12. November 1985 1), folgendes
-Reglement:
+Reglement betreffend die Ausrichtung von Beiträgen an die Tram- und
+Buskosten an Jugendliche mit Wohnsitz in der Gemeinde Bettingen
+Vom 11. Februar 2003 (Stand 22. März 2018)
+Der Gemeinderat Bettingen,
+gestützt auf § 30 Abs. 1 Ziff. 6 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 26.
+April 2016 1), *
+beschliesst:
 § 1
-Für Kinder und Jugendliche, welche in Bettingen wohnen oder deren
-Erziehungsberechtigte in Bettingen Wohnsitz haben, gewährleistet die
-Gemeinde Bettingen pro Jahr einen maximalen Beitrag von CHF 200
-an die Tram- und Buskosten.
+Für Kinder und Jugendliche, welche in Bettingen wohnen oder deren Erziehungsberechtigte in Bettingen Wohnsitz haben, gewährleistet die Gemeinde Bettingen pro Jahr einen maximalen Beitrag von
+CHF 200 an die Tram- und Buskosten.
 2
 Über Ausnahmen entscheidet der Gemeinderat.
 1
 
 § 2
-Beiträge können nur gewährt werden:
-– wenn eine Schule / ein Lehrbetrieb besucht wird;
-– wenn das steuerbare Einkommen der Erziehungsberechtigten gemäss Steuerdeklaration die Höhe von CHF 45'000 p.a. nicht überschreitet;
-– bis zur Vollendung des 18. Altersjahres.
-2
-Die Anspruchsvoraussetzungen müssen kumulativ erfüllt sein.
 1
 
+Beiträge können nur gewährt werden: *
+a) *
+wenn eine Schule / ein Lehrbetrieb besucht wird;
+b) *
+wenn das steuerbare Einkommen der Erziehungsberechtigten gemäss Steuerdeklaration
+die Höhe von CHF 45'000 p.a. nicht überschreitet;
+c) *
+wenn das steuerbare Vermögen der Erziehungsberechtigten gemäss Steuerdeklaration die
+Höhe von CHF 100'000 p.a. nicht überschreitet;
+d) *
+bis zur Vollendung des 18. Altersjahres.
+
+2
+
+Die Anspruchsvoraussetzungen müssen kumulativ erfüllt sein.
+
 § 3
-Beiträge werden ausgerichtet an Gesuchstellende, sofern diese seit
-mindestens drei Jahren in Bettingen wohnhaft sind.
+Beiträge werden ausgerichtet an Gesuchstellende, sofern diese seit mindestens drei Jahren in Bettingen wohnhaft sind.
 2
 In Ausnahmefällen kann die Frist abgekürzt werden.
 1
 
 § 4
-Das Gesuch auf Ausrichtung von Beiträgen ist jeweils vor Beginn
-des Schuljahres bis zum 31. Juli mit folgenden Unterlagen einzureichen:
-– Personalien der Gesuchstellerin oder des Gesuchstellers sowie der
-Erziehungsberechtigten;
-– Fotokopie des letzten Schüler- bzw. Lehrlingsausweises;
-– Fotokopie der letzten Steuer- bzw. Veranlagungsverfügung.
-2
-Es müssen die vollständigen Unterlagen beigelegt werden.
+Das Gesuch auf Ausrichtung von Beiträgen ist jeweils vor Beginn des Schuljahres bis zum 31. Juli
+mit folgenden Unterlagen einzureichen: *
+a) *
+Personalien der Gesuchstellerin oder des Gesuchstellers sowie der Erziehungsberechtigten;
+b) *
+Fotokopie des Schüler- oder Lehrlingsausweises bzw. eine aktuelle Bestätigung der Schule oder des Lehrbetriebes;
+c) *
+Fotokopie der letzten Steuer- bzw. Veranlagungsverfügung.
 1
 
+2
+
+Es müssen die vollständigen Unterlagen beigelegt werden.
+
+Inkrafttreten
+Dieses Reglement ist zu publizieren; es wird auf den 1. Juli 2003 wirksam.
 1)
 
-BeE 111.100.
+BeE 111.100
 
 1
 
 BeE 491.200
 
-Bettingen: Einwohnergemeinde
+Tram- und Buskostenbeiträge an Jugendliche: Reglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkrafttreten
-Dieses Reglement ist zu publizieren; es wird auf den 1. Juli 2003 wirksam.
+
+Element
+
+Änderung
+
+Fundstelle
+
+11.02.2003
+
+01.07.2003
+
+Erlass
+
+Erstfassung
+
+KB 02.04.2003
+
+05.03.2018
+
+22.03.2018
+
+Ingress
+
+geändert
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 2 Abs. 1
+
+geändert
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 2 Abs. 1, lit. a)
+
+eingefügt
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 2 Abs. 1, lit. b)
+
+eingefügt
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 2 Abs. 1, lit. c)
+
+eingefügt
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 2 Abs. 1, lit. d)
+
+eingefügt
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 4 Abs. 1
+
+geändert
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 4 Abs. 1, lit. a)
+
+eingefügt
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 4 Abs. 1, lit. b)
+
+eingefügt
+
+KB 17.03.2018
+
+05.03.2018
+
+22.03.2018
+
+§ 4 Abs. 1, lit. c)
+
+eingefügt
+
+KB 17.03.2018
 
 2
+
+BeE 491.200
+
+Tram- und Buskostenbeiträge an Jugendliche: Reglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+11.02.2003
+
+01.07.2003
+
+Erstfassung
+
+KB 02.04.2003
+
+Ingress
+
+05.03.2018
+
+22.03.2018
+
+geändert
+
+KB 17.03.2018
+
+§ 2 Abs. 1
+
+05.03.2018
+
+22.03.2018
+
+geändert
+
+KB 17.03.2018
+
+§ 2 Abs. 1, lit. a)
+
+05.03.2018
+
+22.03.2018
+
+eingefügt
+
+KB 17.03.2018
+
+§ 2 Abs. 1, lit. b)
+
+05.03.2018
+
+22.03.2018
+
+eingefügt
+
+KB 17.03.2018
+
+§ 2 Abs. 1, lit. c)
+
+05.03.2018
+
+22.03.2018
+
+eingefügt
+
+KB 17.03.2018
+
+§ 2 Abs. 1, lit. d)
+
+05.03.2018
+
+22.03.2018
+
+eingefügt
+
+KB 17.03.2018
+
+§ 4 Abs. 1
+
+05.03.2018
+
+22.03.2018
+
+geändert
+
+KB 17.03.2018
+
+§ 4 Abs. 1, lit. a)
+
+05.03.2018
+
+22.03.2018
+
+eingefügt
+
+KB 17.03.2018
+
+§ 4 Abs. 1, lit. b)
+
+05.03.2018
+
+22.03.2018
+
+eingefügt
+
+KB 17.03.2018
+
+§ 4 Abs. 1, lit. c)
+
+05.03.2018
+
+22.03.2018
+
+eingefügt
+
+KB 17.03.2018
+
+3
