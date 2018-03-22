@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "930.110"
 title: "Regolamento della legge sulle imprese artigianali"
 lang: "it"
-version: "2017-04-14"
-source: "https://www.lexfind.ch/tolv/131605/it"
+version: "2018-03-23"
+source: "https://www.lexfind.ch/tolv/131611/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23421"
 format: "pdf"
 ---
 
-7.1.5.4.1
+930.110
+
 Regolamento
 della legge sulle imprese artigianali (RLIA)
 (del 20 gennaio 2016)
@@ -63,7 +64,9 @@ Art. 4
 seguente documentazione:
 a) estratto dell’iscrizione della ditta al registro di commercio, fatta eccezione per le imprese che
 fanno parte di enti pubblici;
+1
 
+930.110
 b)
 
 estratto del casellario giudiziale delle persone fisiche iscritte nel registro di commercio in
@@ -130,12 +133,15 @@ Art. 8
 Tutte le modifiche riguardanti i requisiti professionali o personali nonché lo statuto
 giuridico dell’impresa devono essere notificati alla direzione entro un mese.
 
+2
+
+930.110
 Verifica dei requisiti
 1La commissione verifica annualmente l’ossequio dei requisiti fissati dalla legge da
 Art. 9
 parte delle imprese iscritte.
-2A tal fine, nel corso del primo trimestre di ogni anno, ogni iscritto all’albo è tenuto a presentare
-alla direzione l’apposito modulo, firmato e accompagnato da:
+2A tal fine, entro il 31 dicembre, ogni iscritto all’albo è tenuto a presentare alla direzione l’apposito
+modulo, firmato e accompagnato da:
 a) documenti comprovanti l’avvenuto pagamento, nell’anno precedente, dei contributi
 AVS/AI/IPG/AD, LAINF (Suva o altra assicurazione infortuni), cassa malati, cassa pensioni
 (LPP), contributi professionali (CPC), imposte alla fonte, contributo fondazione
@@ -147,7 +153,7 @@ c) dichiarazione aggiornata di una compagnia di assicurazione attestante l’esi
 copertura assicurativa per le conseguenze della responsabilità civile professionale
 dell’impresa secondo la natura e l’entità dei rischi connessi con la sua attività; la copertura
 assicurativa deve ammontare almeno a 1 milione di franchi all’anno; in luogo
-dell’assicurazione di responsabilità civile possono essere fornite garanzie equivalenti.
+dell’assicurazione di responsabilità civile possono essere fornite garanzie equivalenti.1
 3Sono ammesse unicamente le dichiarazioni rilasciate dagli istituti o dagli enti preposti.
 4Le dichiarazioni inerenti cassa malati e cassa pensioni devono indicare anche il numero dei
 dipendenti assicurati.
@@ -168,9 +174,7 @@ prescindere dalla fissazione di termini e avviare immediatamente questi procedim
 Capitolo quarto
 Disposizioni varie e finali
 Tasse e emolumenti
-1
-1Le tasse previste dall’art. 19 della legge sono stabilite come segue:
-Art. 11
+Art. 112 1Le tasse previste dall’art. 19 della legge sono stabilite come segue:
 a) iscrizione all’albo, fr. 600.–;
 b) tenuta a giorno, fr. 400.– all’anno per categoria professionale.
 2Per le imprese che chiedono di essere iscritte all’albo in più categorie, la tassa di iscrizione
@@ -187,9 +191,13 @@ determinati tenendo conto dell’effettivo onere amministrativo.
 legge sono incassati dalla commissione tramite la direzione.
 
 1
+2
 
+Cpv. modificato dal R 21.3.2018; in vigore dal 23.3.2018 - BU 2018, 100.
 Art. modificato dal R 16.8.2016; in vigore dal 19.8.2016 - BU 2016, 373.
+3
 
+930.110
 Finanziamento
 1Le indennità ai membri della commissione sono corrisposte secondo il regolamento
 Art. 12
@@ -219,21 +227,19 @@ il 1° febbraio 2016.
 
 Pubblicato nel BU 2016, 11.
 
-2
+4
 
-Allegato: Settori professionali assoggettati e requisiti (art. 1 e 5)
+930.110
+Allegato: Settori professionali assoggettati e requisiti (art. 1 e 5)3
 *riservate possibili deroghe ai sensi dell’art. 5 cpv. 3 per casi particolari
 
 1.
-
 2.
 
 3.
 4.
 5.
-
 6.
-
 7.
 8.
 
@@ -365,7 +371,7 @@ RLCPubb/CIAP)
 
 11.
 
-2
+3
 
 Categoria
 
@@ -406,7 +412,9 @@ procedura:
 – ingegnere
 
 Allegato modificato dal R 12.4.2017; in vigore dal 14.4.2017 - BU 2017, 93.
+5
 
+930.110
 policostruttore con
 indirizzo
 costruzione di
@@ -419,3 +427,5 @@ ponteggi 1» e
 «Statica nella
 costruzione di
 ponteggi»
+
+6
