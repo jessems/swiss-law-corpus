@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2018-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180314-fr-pdf-a.pdf"
+version: "2018-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180324-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 14 mars 2018)
+du 21 novembre 2016 (Etat le 24 mars 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -31,9 +31,9 @@ But et objet
 
 Suisse.
 2 Elle réglemente l’importation de volailles vivantes, de poussins d’un jour, d’œufs à
-
 couver, de viande de volaille et d’œufs de table en provenance de certains États
 membres de l’Union européenne (UE).3
+
 Art. 24
 
 Importation de volailles vivantes, de poussins d’un jour et d’œufs
@@ -74,8 +74,7 @@ L’importation de poussins d’un jour en provenance de couvoirs expéditeurs s
 dans les zones de surveillance est admise, si:
 a.
 
-le couvoir expéditeur est agréé conformément à l’art. 6, let. a, ch. i, de la
-directive 2009/158/CE6;
+le couvoir expéditeur est agréé conformément à l’art. 6, let. a, ch. i, de la directive 2009/158/CE6;
 
 b.
 
@@ -131,8 +130,7 @@ les œufs à couver ont quitté l’établissement des parents et la zone de sur
 
 d.
 
-le couvoir expéditeur est agréé conformément à l’art. 6, let. a, ch. i, de la
-directive 2009/158/CE et est situé en dehors des zones de protection et des
+le couvoir expéditeur est agréé conformément à l’art. 6, let. a, ch. i, de la directive 2009/158/CE et est situé en dehors des zones de protection et des
 zones de surveillance, et que
 
 e.
@@ -336,8 +334,8 @@ Décision d’exécution (UE) 2017/247 de la Commission du
 9 février 2017 concernant des mesures de protection motivées par
 l’apparition de foyers d’influenza aviaire hautement pathogène dans
 certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
-dernier lieu par la décision d’exécution (UE) 2018/342, JO L 65
-du 8.3.2018, p. 43.
+dernier lieu par la décision d’exécution (UE) 2018/418, JO L 75
+du 19.3.2018, p. 27.
 
 Dans son annexe, la décision d’exécution (UE) 2017/247 liste les zones de protection, zones de surveillance et les autres zones réglementées comme suit:
 Partie A
@@ -356,8 +354,8 @@ Pour le moment, aucun des États membres n’a d’autres zones réglementées.
 
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
-14 mars 2018 (RO 2018 1031).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 mars 2018, en vigueur depuis le
+24 mars 2018 (RO 2018 1179).
 
 5
 
