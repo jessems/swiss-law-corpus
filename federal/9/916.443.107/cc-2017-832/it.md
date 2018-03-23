@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180228-it-pdf-a.pdf"
+version: "2018-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180324/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180324-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per prevenire l’introduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 18 dicembre 2017 (Stato 28 febbraio 2018)
+del 18 dicembre 2017 (Stato 24 marzo 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -31,6 +31,7 @@ Scopo e oggetto
 1 La presente ordinanza si prefigge di prevenire l’introduzione della peste suina
 
 africana in Svizzera.
+
 2 Essa disciplina l’importazione da taluni Stati membri dell’Unione europea (UE)
 
 dei seguenti animali e prodotti di origine animale:
@@ -214,8 +215,10 @@ Parte II
 
 zona disciplinata in base alla popolazione di cinghiali infetta.
 
-Parte III zona disciplinata in base alle detenzioni di suini e alla popolazione di cinghiali infette, in caso di situazione epidemiologica instabile.
-Parte IV zona disciplinata in base alle detenzioni di suini e alla popolazione di cinghiali infette, in caso di situazione endemica.
+Parte III zona disciplinata in base alle detenzioni di suini e alla popolazione di
+cinghiali infette, in caso di situazione epidemiologica instabile.
+Parte IV zona disciplinata in base alle detenzioni di suini e alla popolazione di
+cinghiali infette, in caso di situazione endemica.
 
 Stati membri con zone figuranti nella parte I
 Nei seguenti Stati membri dell’UE vi sono zone di cui all’allegato parte I della decisione di esecuzione 2014/709/UE:
@@ -229,8 +232,8 @@ Repubblica Ceca
 
 4
 
-Aggiornato dal n. I dell’O dell’USAV del 26 feb. 2018, in vigore dal 28 feb. 2018
-(RU 2018 943).
+Nuovo testo giusta il n. I dell’O dell’USAV del 22 mar. 2018, in vigore dal 24 mar. 2018
+(RU 2018 1181).
 
 Provvedimenti per prevenire l’introduzione della peste suina africana
 da taluni Stati membri dell’UE. O dell’USA
@@ -266,40 +269,39 @@ Zone infette
 Non vi sono Stati membri dell’UE con zone infette secondo la direttiva
 2002/60/CE14 ubicate al di fuori delle zone di cui al numero 1.
 
-14
-
-Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
-
-5
-
-916.443.107
-
 3
-
-Produzione agricola
 
 Zone di protezione e zone di sorveglianza
 
 Gli Stati membri dell’UE nonché le zone di protezione e le zone di sorveglianza
 secondo la direttiva 2002/60/CE15 ubicate al di fuori delle zone di cui al numero 1
 sono stabiliti nella seguente decisione di esecuzione:
+
+14
+15
+
+Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
+Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
+
+5
+
+916.443.107
+
 Atto normativo di base UE
+
+Produzione agricola
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione (UE) 2018/86 della Commissione, del
-(UE) 2018/86
-19 gennaio 2018, relativa ad alcuni provvedimenti cautelari contro
-la peste suina africana in Romania, versione della GU L 16 del
-20.1.2018, pag. 13.
+Decisione di esecuzione Decisione di esecuzione (UE) 2018/419 della Commissione, del
+(UE) 2018/419
+16 marzo 2018, relativa ad alcuni provvedimenti cautelari contro
+la peste suina africana in Romania, versione della GU L 75 del
+19.3.2018, pag. 38.
 
 Nel seguente Stato membro dell’UE sono state stabilite zone di protezione e zone di
 sorveglianza:
 Romania
 
-15
-
 6
-
-Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
