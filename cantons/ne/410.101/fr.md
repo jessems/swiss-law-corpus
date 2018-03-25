@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.101"
 title: "Règlement du cycle 3 de la scolarité obligatoire"
 lang: "fr"
-version: "2017-11-13"
-source: "https://www.lexfind.ch/tolv/64666/fr"
+version: "2018-03-26"
+source: "https://www.lexfind.ch/tolv/64668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12436"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 du cycle 3 de la scolarité obligatoire
 
 Etat au
-13 novembre 2017
+26 mars 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -212,19 +212,15 @@ d'encadrement.
 
 CHAPITRE 2
 Evaluation
-Echelle des
-notes
+Echelle des notes
 
 Art. 8 L'échelle des notes va de 1, moins bonne note, à 6, meilleure note, par
 demi-points.
 
-Seuil de
-suffisance
+Seuil de suffisance Art. 9
+Moyenne annuelle
 
-Art. 9 La note 4 constitue le seuil de suffisance.
-
-Moyenne
-annuelle
+La note 4 constitue le seuil de suffisance.
 
 Art. 10 1Par moyenne annuelle, on entend la moyenne arithmétique, arrondie
 au demi-point, des notes attribuées du début à la fin de l'année scolaire dans
@@ -237,10 +233,9 @@ supérieur.
 
 A partir de 3/4 de point, elle est arrondie à la note entière supérieure.
 
-Moyenne
-générale
+Moyenne générale Art. 11
 
-Art. 11 Par moyenne générale, on entend la moyenne arithmétique, arrondie
+Par moyenne générale, on entend la moyenne arithmétique, arrondie
 au dixième de point, des moyennes annuelles, au sens de l’article 10, des
 disciplines qui ne sont pas à niveaux.
 
@@ -498,6 +493,10 @@ Art. 205)
 
 1
 
+Les disciplines communes sont suivies par l'ensemble des élèves.
+
+2
+
 Les disciplines communes et leur dotation horaire hebdomadaire sont les
 suivantes:
 Disciplines
@@ -506,13 +505,7 @@ MUS
 EPH
 EFA
 MCC
-
-Disciplines
-à choix
-
-Les disciplines communes sont suivies par l'ensemble des élèves.
-
-2
+Disciplines à choix
 
 Nombre de périodes
 1
@@ -703,11 +696,10 @@ niveau peut avoir lieu chaque année au semestre, ou en fin de 9e et de 10e
 années.
 
 Changement du
-niveau 1 au niveau
+Art. 2911) 1A la fin du premier semestre ou en fin d'année, un changement du
+niveau 1 au niveau niveau 1 au niveau 2 est possible si la moyenne calculée au dixième dans les
 2
 
-Art. 2911) 1A la fin du premier semestre ou en fin d'année, un changement du
-niveau 1 au niveau 2 est possible si la moyenne calculée au dixième dans les
 disciplines considérées est égale ou supérieure à 5,0.
 8)
 
@@ -732,11 +724,10 @@ moyenne de fin d'année au niveau 2.
 Pour tout changement du niveau 1 au niveau 2, l'accord des représentants
 légaux est requis.
 Changement du
-niveau 2 au niveau
+Art. 3012) 1Jusqu'à la fin du premier semestre, avec l'accord des
+niveau 2 au niveau représentants légaux, un changement du niveau 2 au niveau 1 est possible si
 1
 
-Art. 3012) 1Jusqu'à la fin du premier semestre, avec l'accord des
-représentants légaux, un changement du niveau 2 au niveau 1 est possible si
 la situation scolaire de l'élève le justifie. Dans ce cas, la moyenne de fin
 d'année ne tient compte que des notes obtenues dans le niveau 1.
 2
@@ -863,14 +854,12 @@ promotion par dérogation dans une autre situation que celles prévues à l’al
 Avant toute décision de promotion par dérogation, le titulaire de classe prend
 contact avec les représentants légaux et les avise de la situation au cours d’un
 entretien personnel.
-Passage de l'élève
+Passage de l'élève Art. 36 Le passage permet à un élève, relevant de l'enseignement spécialisé
 relevant de
-l'enseignement
-spécialisé
-
-Art. 36 Le passage permet à un élève, relevant de l'enseignement spécialisé
 et bénéficiant d'un projet pédagogique individualisé pour l'ensemble des
+l'enseignement
 disciplines, de poursuivre sa scolarité dans le cycle 3.
+spécialisé
 
 15)
 
@@ -893,13 +882,15 @@ promotion ou de sa non-promotion.
 
 Promotion
 
-Art. 38
+Art. 3817)
 
 1
 
 Pour être promu au terme de la 11e année, l'élève:
 
-a) ne doit pas avoir plus d'une insuffisance dans les disciplines à niveaux;
+a) ne doit pas avoir plus de deux insuffisances dans les disciplines à niveaux,
+sous réserve d’une insuffisance en français et d’une insuffisance en
+mathématiques qui, cumulées, entraînent la non-promotion;
 b) doit obtenir une moyenne générale de 4 au moins sur l’ensemble des
 disciplines du groupe B autres que les options professionnelles;
 c) ne doit pas avoir plus de trois moyennes annuelles insuffisantes sur
@@ -944,22 +935,26 @@ Agenda scolaire
 
 Art. 41 1L'agenda scolaire, dans lequel les enseignants inscrivent les notes,
 fait le lien entre l’école et la famille.
+
+17)
+
+10
+
+Teneur selon A du 21 mars 2018 (FO 2018 N° 12) avec effet au 26 mars 2018
+
+410.101
 2
 
 La direction, les enseignants, les représentants légaux et l’élève peuvent y
 consigner régulièrement les observations, les communications et les
 remarques ponctuelles.
-
-10
-
-410.101
 3
 
 Il sert également à aviser rapidement les représentants légaux des
 observations importantes concernant l'élève.
-1
-
 Bulletin scolaire
+
+1
 
 Art. 42 Un bulletin scolaire donnant des informations globales sous forme de
 notes, d’évaluations et/ou de commentaires est remis à l'élève au semestre et
@@ -991,7 +986,7 @@ e
 niveaux de 10
 année
 
-Art. 4317) 1A la fin du deuxième semestre de la 9e année, le titulaire de classe
+Art. 4318) 1A la fin du deuxième semestre de la 9e année, le titulaire de classe
 établit un rapport d’évaluation pour chacun de ses élèves dont la moyenne
 annuelle en allemand et/ou anglais et/ou sciences de la nature se situe entre
 4,50 et 4,74.
@@ -1021,19 +1016,19 @@ centre.
 Une mention des éventuelles mesures d'adaptation dont l'élève a bénéficié
 durant l'année peut être annexée au rapport d'évaluation.
 
-TITRE V
-Dispositions finales
-Entrée en vigueur
-
-Art. 44 1Le présent règlement entre en vigueur au début de l'année scolaire
-2015-2016.
-17)
+18)
 
 Teneur selon A du 6 novembre 2017 (FO 2017 N°45) avec effet au 13 novembre 2017
 
 11
 
 410.101
+TITRE V
+Dispositions finales
+Entrée en vigueur
+
+Art. 44 1Le présent règlement entre en vigueur au début de l'année scolaire
+2015-2016.
 2
 
 Il est applicable aux élèves à mesure de leur intégration dans le système à
