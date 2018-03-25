@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "175.230"
 title: "Grossratsbeschluss über Grenzbeschriebe der Schulgemeinden des Kantons Appenzell I. Rh."
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/3783/de"
+version: "2018-03-26"
+source: "https://www.lexfind.ch/tolv/3786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1114"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – März 2018
 1
 
 175.230
@@ -43,12 +43,12 @@ Ahorn (Stark Franz Anton, Haggen),
 Aspedil (Korporation Gemeinmerk, Schwende),
 
 1 Mit Revisionen vom 25. November 1940, 27. November 1951, 6. Oktober 1972, 18. November 2002,
-23. Juni 2003, 19. Oktober 2009 und 1. Dezember 2014.
+23. Juni 2003, 19. Oktober 2009, 1. Dezember 2014 und 26. März 2018.
 2 Ingress abgeändert durch Schulgesetz vom 29. April 1984. Ingress abgeändert durch GrRB vom
 1. Dezember 2014.
 3 Abgeändert durch GrRB vom 18. November 2002 (Eingemeindung der Schulgemeinde Enggenhütten). Abgeändert durch GrRB vom 19. Oktober 2009 (Aufhebung der Schulgemeinde Kau; Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – März 2018
 
 175.230
 
@@ -113,12 +113,12 @@ Burg samt Weid zu Meistersrüte gehörig. Vom Zungbach weg verläuft die Grenze
 Schötzlers, abs-Schötzlers, Köhlen, obere Lauften bis zur Liegenschaft steinernes
 Brüggli an der Gaiserstrasse, wo der Grenzbeschrieb begonnen wurde.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – März 2018
 3
 
 175.230
 
-Schulkreis Meistersrüte1
+Schulgemeinde Meistersrüte1
 Beginnend beim Kantonsmarkstein Nr. 28 in Jäcklisweidle, folgt die Schulkreisgrenze von Meistersrüte der Kantonsgrenze bis Punkt 1095 auf dem Hohen Hirschberg
 bzw. bis zur Landmark Nr. 45. Von hier weg folgt die Grenzlinie des Schulkreises
 der Bezirksgrenze zwischen Appenzell und Rüte über den Hohen Hirschberg und
@@ -148,9 +148,9 @@ Weid Klepfenleugangen, welche ganz der Schulgemeinde Schwende zugeschieden
 worden ist. Von hier weg zieht sich die Grenze immer gemeinsam mit derjenigen
 von Brülisau über die zu Schwende gehörigen Weiden Stoffleren, Leugängeli,
 Gross-Leugangen, Bogerlisweid, sodann über die ebenfalls nach Schwende steuerpflichtigen Liegenschaften Fuster Johann Anton, Dörig, Kastenwirt, Wwe. Rusch,
-1 Abgeändert durch GrRB vom 27. November 1951.
+1 Abgeändert durch GrRB vom 27. November 1951 und 26. März 2018.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – März 2018
 
 175.230
 
@@ -187,7 +187,7 @@ begonnen wurde.
 Schulgemeinde Eggerstanden
 Die Grenze des Schulkreises Eggerstanden zieht sich entsprechend der Kirchgemeindegrenze von der Brandegg (Punkt 1178) in östlicher Richtung der Kantonsgrenze entlang bis zum Hörgelkopf, von hier, ebenfalls der Kantonsgrenze folgend,
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – März 2018
 5
 
 175.230
@@ -222,7 +222,7 @@ hinunter bis zur Liegenschaft Gehr, letztere ganz zu Brülisau gehörig, und bis
 den Ibach, diesem entlang zwischen den zu Steinegg gehörigen Liegenschaften
 Schötzlers und Hanses oder oberer Alpstein einerseits und den zu Brülisau gehörigen Liegenschaften Goldeners und Halden anderseits hinunter an die Weissbadstrasse, die Wirtschaft zum «Alpstein» zum Schulkreis Schwende, die Liegen-
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – März 2018
 
 175.230
 
@@ -257,7 +257,7 @@ Die Grenze der Schulgemeinde Gonten zieht sich ab dem Einfluss des Rotbächleins
 1 Abgeändert durch GrRB vom 19. Oktober 2009 (Aufhebung der Schulgemeinde Kau; Inkrafttreten:
 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – März 2018
 7
 
 175.230
@@ -278,5 +278,7 @@ gehörigen Liegenschaften Himmelberg, Hundshenke, Schatten, Beslersweid, Halten,
 Schulgemeinde Oberegg1
 Das Gebiet der Schulgemeinde Oberegg ist identisch mit dem Gebiet des Bezirkes
 Oberegg.
+Der Bezirk Oberegg hat die Schulgemeinde Oberegg am 1. Januar 2018 aufgenommen.
 
-1 Neue Fassung durch GrRB vom 23. Juni 2003 (rückwirkend auf den 1. Januar 2003 in Kraft getreten).
+1 Abgeändert durch GrRB vom 23. Juni 2003 (rückwirkend auf den 1. Januar 2003 in Kraft getreten).
+Abgeändert durch GrRB vom 26. März 2018.
