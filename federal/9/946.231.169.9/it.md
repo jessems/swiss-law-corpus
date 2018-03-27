@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud"
 lang: "it"
-version: "2016-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20160304-it-pdf-a.pdf"
+version: "2018-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica del Sudan del Sud
 
 946.231.169.9
 
-del 12 agosto 2015 (Stato 4 marzo 2016)
+del 12 agosto 2015 (Stato 28 marzo 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -95,10 +95,8 @@ Blocco degli averi e delle risorse economiche
 1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo
 
 diretto o indiretto:
-a.
-
-delle persone fisiche, imprese e organizzazioni menzionate nell’allegato;
-
+a.4 delle persone fisiche, imprese e organizzazioni menzionate negli allegati 1
+e 2;
 b.
 
 delle persone fisiche, imprese e organizzazioni che agiscono in nome o per
@@ -117,6 +115,13 @@ indirettamente, averi o risorse economiche.
 
 menti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche
 bloccate per:
+
+2
+3
+4
+
+2
+
 a.
 
 prevenire casi di rigore;
@@ -133,24 +138,21 @@ d.
 
 tutelare interessi svizzeri.
 
-4 La SECO rilascia le autorizzazioni di cui al capoverso 3 d’intesa con i servizi
-
-competenti del DFAE e del Dipartimento federale delle finanze nonché, se del caso,
-
-2
-3
-
-2
-
 RS 946.202
 RS 514.51
+Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del
+28 mar. 2018 (RU 2018 1213).
 
 Provvedimenti nei confronti della Repubblica del Sudan del Sud. O
 
 946.231.169.9
 
+4 La SECO rilascia le autorizzazioni di cui al capoverso 3 d'intesa con i servizi
+
+competenti del DFAE e del Dipartimento federale delle finanze nonché, se del caso,
 previa notificazione al competente Comitato del Consiglio di sicurezza delle Nazioni
-Unite e in conformità delle decisioni di tale Comitato.
+Unite e in conformità delle decisioni di tale Comitato e delle pertinenti risoluzioni
+dell’ONU.5
 Art. 3
 
 Definizioni
@@ -184,12 +186,16 @@ Art. 4
 
 Divieto di entrata e di transito
 
-1 L’entrata
+1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
-o il transito in Svizzera sono vietati alle persone fisiche elencate
-nell’allegato.
+fisiche elencate negli allegati 1 e 2.6
+2 La Segreteria di Stato della migrazione (SEM) può concedere deroghe alle persone
 
-2 La Segreteria di Stato della migrazione migrazione (SEM) può concedere deroghe:
+di cui all’allegato 1:7
+
+5
+6
+7
 
 a.
 
@@ -197,22 +203,16 @@ se l’entrata o il transito sono necessari ai fini di una procedura giudiziaria
 
 b.
 
-in conformità con il paragrafo 11 della risoluzione 2206 (2015)4 e le
+in conformità con il paragrafo 11 della risoluzione 2206 (2015)8 e le
 decisioni del comitato competente del Consiglio di sicurezza delle Nazioni
 Unite.
 
-Sezione 2: Esecuzione e disposizioni penali
-Art. 5
-
-Controllo ed esecuzione
-
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
-
-4
-
-I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono disponibili
-all’indirizzo: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité >
-Documents > Résolutions.
+Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del
+28 mar. 2018 (RU 2018 1213).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del
+28 mar. 2018 (RU 2018 1213).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del
+28 mar. 2018 (RU 2018 1213).
 
 3
 
@@ -220,6 +220,26 @@ Documents > Résolutions.
 
 Commercio con l’estero
 
+3 Essa può concedere deroghe alle persone fisiche di cui all’allegato 2:
+
+a.
+
+per motivi umanitari documentati;
+
+b.
+
+se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la Repubblica del Sudan del Sud; oppure
+
+c.
+
+se la tutela di interessi svizzeri lo esige.9
+
+Sezione 2: Esecuzione e disposizioni penali
+Art. 5
+
+Controllo ed esecuzione
+
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
 2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
@@ -253,39 +273,54 @@ Disposizioni penali
 
 SECO; essa può ordinare sequestri e confische.
 
+8
+
+9
+
 4
+
+I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono disponibili
+all’indirizzo: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité >
+Documents > Résolutions.
+Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018
+(RU 2018 1213).
 
 Provvedimenti nei confronti della Repubblica del Sudan del Sud. O
 
 946.231.169.9
 
-Sezione 3: Recepimento automatico di liste ed entrata in vigore5
-Art. 86
+Sezione 3:
+Recepimento automatico di liste, pubblicazione ed entrata in vigore10
+Art. 811
 
 Recepimento automatico di liste delle persone fisiche, imprese e
 organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
-Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del
-Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta
-ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale
-(RS).
+Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio
+di sicurezza delle Nazioni Unite (allegato 1), sono recepite automaticamente.
+Art. 8a12
+
+Pubblicazione
+
+Il contenuto degli allegati 1 e 2 non è pubblicato né nella Raccolta ufficiale delle
+leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 12 agosto 2015 alle ore 18.00.
 
-5
+10
+11
+12
 
-6
-
-Nuovo testo giusta il n. I 15 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
-(RU 2016 671).
-Nuovo testo giusta il n. I 15 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
-(RU 2016 671).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del
+28 mar. 2018 (RU 2018 1213).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del
+28 mar. 2018 (RU 2018 1213).
+Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018
+(RU 2018 1213).
 
 5
 
@@ -293,30 +328,64 @@ di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar.
 
 Commercio con l’estero
 
-Allegato7
-(art. 2 cpv. 1 lett. a, 4 cpv. 1 e 8)
+Allegato 113
+(art. 2 cpv. 1 lett. a, 4 cpv. 1 e 2, 8 e 8a)
 
-Persone fisiche soggette alle sanzioni finanziarie e al divieto di
-entrata e di transito; imprese e organizzazioni soggette alle
-sanzioni finanziarie
+Persone fisiche soggette alle sanzioni finanziarie e
+al divieto di entrata e di transito; imprese e organizzazioni
+soggette alle sanzioni finanziarie
 Nota bene
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
-competente del Consiglio di sicurezza delle Nazioni Unite8.
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite9.
 
-7
-
-8
-9
+13
+14
+15
 
 6
 
-Nuovo testo giusta il n. I 15 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
-(RU 2016 671).
-La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+1.
+
+Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal
+Comitato competente del Consiglio di sicurezza delle Nazioni Unite14.
+
+2.
+
+In generale, la SECO inserisce le liste nella banca dati SESAM (SECO
+Sanctions Management) il giorno feriale successivo alla loro comunicazione
+da parte delle Nazioni Unite15.
+
+Originario all. Nuovo testo giusta il n. II dell’O del 28 mar. 2018, in vigore dalle ore
+18.00 del 28 mar. 2018 (RU 2018 1213).
+Le liste sono consultabili al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary
 Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
-La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi. È possibile ordinare la lista in
-formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
+Politica economica esterna e cooperazione economica > Controlli all’esportazione e
+sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
+settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+
+Provvedimenti nei confronti della Repubblica del Sudan del Sud. O
+
+946.231.169.9
+
+Allegato 216
+(art. 2 cpv. 1 lett. a, 4 cpv. 1 e 3, e 8a)
+
+Persone fisiche soggette alle sanzioni finanziarie e
+al divieto di entrata e di transito; imprese e organizzazioni
+soggette alle sanzioni finanziariee.
+
+16
+
+Introdotto dal n. II cpv. 2 dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar.
+2018 (RU 2018 1213). L’all. non è pubblicato nella RU. È possibile ordinare il contenuto
+dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
+cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
+> Sanzioni/Embarghi > Sanzioni della Svizzera.
+
+7
+
+946.231.169.9
+
+8
+
+Commercio con l’estero
