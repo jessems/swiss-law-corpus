@@ -4,23 +4,23 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 (mit Anlagen)"
 lang: "de"
-version: "2016-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20160209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20160209-de-pdf-a.pdf"
+version: "2018-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20180328/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20180328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.747.305.15
 
 Seerechtsübereinkommen
 der Vereinten Nationen
-Abgeschlossen in New York am 10. Dezember 1982
-Von der Bundesversammlung genehmigt am 19. Dezember 20082
+Abgeschlossen in Montego Bay am 10. Dezember 1982
+Von der Bundesversammlung genehmigt am 19. Dezember 20081
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Mai 2009
 In Kraft getreten für die Schweiz am 31. Mai 2009
 
-(Stand am 9. Februar 2016)
+(Stand am 28. März 2018)
 
 Die Vertragsstaaten dieses Übereinkommens,
 von dem Bestreben geleitet, alle das Seerecht betreffenden Fragen im Geiste gegenseitiger Verständigung und Zusammenarbeit zu regeln, und eingedenk der historischen Bedeutung dieses Übereinkommens als eines wichtigen Beitrags zur Erhaltung von Frieden, Gerechtigkeit und Fortschritt für alle Völker der Welt;
@@ -44,11 +44,9 @@ das Gebiet des Meeresbodens und des Meeresuntergrunds jenseits der Grenzen des
 Bereichs nationaler Hoheitsbefugnisse sowie seine Ressourcen gemeinsames Erbe
 der Menschheit sind, deren Erforschung und Ausbeutung zum Nutzen der gesamten
 Menschheit ungeachtet der geographischen Lage der Staaten durchgeführt werden;
-überzeugt, dass die in diesem Übereinkommen verwirklichte Kodifizierung und
-fortschreitende Entwicklung des Seerechts zur Festigung des Friedens, der SicherAS 2009 3209; BBl 2008 4293
+
+AS 2009 3209; BBl 2008 4293
 1
-Übersetzung des französischen Originaltexts.
-2
 Art. 1 Abs. 1 des BB vom 19. Dez. 2008 (AS 2009 3207).
 
 1
@@ -57,9 +55,10 @@ Art. 1 Abs. 1 des BB vom 19. Dez. 2008 (AS 2009 3207).
 
 Schifffahrt
 
-heit, der Zusammenarbeit und der freundschaftlichen Beziehungen zwischen allen
+überzeugt, dass die in diesem Übereinkommen verwirklichte Kodifizierung und
+fortschreitende Entwicklung des Seerechts zur Festigung des Friedens, der Sicherheit, der Zusammenarbeit und der freundschaftlichen Beziehungen zwischen allen
 Nationen in Übereinstimmung mit den Grundsätzen der Gerechtigkeit und Gleichberechtigung beitragen und den wirtschaftlichen und sozialen Fortschritt aller Völker der Welt in Übereinstimmung mit den Zielen und Grundsätzen der Vereinten
-Nationen fördern werden, wie sie in deren Satzung3 verkündet sind;
+Nationen fördern werden, wie sie in deren Satzung2 verkündet sind;
 in Bekräftigung des Grundsatzes, dass für Fragen, die in diesem Übereinkommen
 nicht geregelt sind, weiterhin die Regeln und Grundsätze des allgemeinen Völkerrechts gelten,
 haben Folgendes vereinbart:
@@ -93,10 +92,9 @@ ii) jede vorsätzliche Beseitigung von Schiffen, Luftfahrzeugen, Plattformen ode
 b)
 
 umfasst «Einbringen» nicht:
-i) die Beseitigung von Abfällen oder sonstigen Stoffen, die mit dem normalen Betrieb von Schiffen, Luftfahrzeugen, Plattformen oder sonstigen auf See errichteten Bauwerken sowie mit ihrer Ausrüstung zusammenhängen oder davon herrühren, mit Ausnahme von Abfällen oder
-sonstigen Stoffen, die durch zur Beseitigung dieser Stoffe betriebene
+i) die Beseitigung von Abfällen oder sonstigen Stoffen, die mit dem normalen Betrieb von Schiffen, Luftfahrzeugen, Plattformen oder sonstigen auf See errichteten Bauwerken sowie mit ihrer Ausrüstung zusam-
 
-3
+2
 
 2
 
@@ -108,6 +106,8 @@ ii)
 
 0.747.305.15
 
+menhängen oder davon herrühren, mit Ausnahme von Abfällen oder
+sonstigen Stoffen, die durch zur Beseitigung dieser Stoffe betriebene
 Schiffe, Luftfahrzeuge, Plattformen oder sonstige auf See errichtete
 Bauwerke befördert oder auf sie verladen werden, sowie von Abfällen
 oder sonstigen Stoffen, die aus der Behandlung solcher Abfälle oder
@@ -732,7 +732,8 @@ Durch Hohe See oder ausschliessliche Wirtschaftszonen führende
 Seewege in Meerengen, die der internationalen Schifffahrt dienen
 
 Dieser Teil gilt nicht für eine Meerenge, die der internationalen Schifffahrt dient,
-wenn ein in navigatorischer und hydrographischer Hinsicht gleichermassen geeigneter, durch die Hohe See oder eine ausschliessliche Wirtschaftszone führender Seeweg durch die Meerenge vorhanden ist; auf diesen Seewegen finden die anderen
+wenn ein in navigatorischer und hydrographischer Hinsicht gleichermassen geeigneter, durch die Hohe See oder eine ausschliessliche Wirtschaftszone führender
+Seeweg durch die Meerenge vorhanden ist; auf diesen Seewegen finden die anderen
 diesbezüglichen Teile dieses Übereinkommens einschliesslich der Bestimmungen
 über die Freiheit der Schifffahrt und des Überflugs Anwendung.
 
@@ -751,7 +752,8 @@ Recht der Transitdurchfahrt
 1. In den in Artikel 37 bezeichneten Meerengen geniessen alle Schiffe und Luftfahrzeuge das Recht der Transitdurchfahrt, die nicht behindert werden darf; jedoch
 gilt in einer Meerenge, die durch eine Insel eines Meerengenanliegerstaats und sein
 Festland gebildet wird, das Recht der Transitdurchfahrt nicht, wenn seewärts der
-Insel ein in navigatorischer und hydrographischer Hinsicht gleichermassen geeigneter Seeweg durch die Hohe See oder eine ausschliessliche Wirtschaftszone vorhanden ist.
+Insel ein in navigatorischer und hydrographischer Hinsicht gleichermassen geeigneter Seeweg durch die Hohe See oder eine ausschliessliche Wirtschaftszone
+vorhanden ist.
 2. «Transitdurchfahrt» bedeutet die in Übereinstimmung mit diesem Teil erfolgende
 Ausübung der Freiheit der Schifffahrt und des Überflugs lediglich zum Zweck des
 ununterbrochenen und zügigen Transits durch die Meerenge zwischen einem Teil
@@ -762,7 +764,14 @@ Meerenge zu dem Zweck nicht aus, einen Meerengenanliegerstaat unter Beachtung
 seiner Einreisebedingungen aufzusuchen, zu verlassen oder von ihm zurückzukehren.
 3. Jede Tätigkeit, die keine Ausübung des Rechts der Transitdurchfahrt durch eine
 Meerenge ist, unterliegt den anderen anwendbaren Bestimmungen dieses Übereinkommens.
+
+14
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 39
+
+0.747.305.15
 
 Pflichten der Schiffe und Luftfahrzeuge
 während der Transitdurchfahrt
@@ -770,13 +779,8 @@ während der Transitdurchfahrt
 1. Schiffe und Luftfahrzeuge müssen, wenn sie das Recht der Transitdurchfahrt
 ausüben:
 a)
-14
 
 die Meerenge unverzüglich durchfahren oder überfliegen;
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
 
 b)
 
@@ -821,7 +825,13 @@ Forschungs- und Vermessungsarbeiten
 
 Während der Transitdurchfahrt dürfen fremde Schiffe, einschliesslich solcher für
 wissenschaftliche Meeresforschung oder hydrographische Vermessung, ohne vorherige Genehmigung der Meerengenanliegerstaaten keine Forschungs- oder Vermessungsarbeiten durchführen.
+
+15
+
+0.747.305.15
 Art. 41
+
+Schifffahrt
 
 Schifffahrtswege und Verkehrstrennungsgebiete in Meerengen,
 die der internationalen Schifffahrt dienen
@@ -831,13 +841,6 @@ Schifffahrt in Meerengen Schifffahrtswege festlegen und Verkehrstrennungsgebiete
 vorschreiben, wo es die sichere Durchfahrt der Schiffe erfordert.
 2. Wenn es die Umstände erfordern, können diese Staaten nach ordnungsgemässer
 Bekanntmachung vorher von ihnen festgelegte Schifffahrtswege oder vorgeschriebene Verkehrstrennungsgebiete durch andere Schifffahrtswege oder Verkehrstrennungsgebiete ersetzen.
-
-15
-
-0.747.305.15
-
-Schifffahrt
-
 3. Diese Schifffahrtswege und Verkehrstrennungsgebiete haben den allgemein
 anerkannten internationalen Vorschriften zu entsprechen.
 4. Bevor die Meerengenanliegerstaaten Schifffahrtswege festlegen oder ersetzen
@@ -861,6 +864,9 @@ zur Transitdurchfahrt
 1. Vorbehaltlich dieses Abschnitts können die Meerengenanliegerstaaten Gesetze
 und sonstige Vorschriften zur Transitdurchfahrt durch Meerengen für folgende
 Bereiche erlassen:
+
+16
+
 a)
 
 Sicherheit der Schifffahrt und Regelung des Seeverkehrs nach Artikel 41;
@@ -875,7 +881,11 @@ c)
 für Fischereifahrzeuge ein Fischereiverbot einschliesslich des Verstauens
 von Fischfanggerät;
 
+Seerechtsübereinkommen der Vereinten Nationen
+
 d)
+
+0.747.305.15
 
 das Laden oder Entladen von Waren, Zahlungsmitteln oder Personen entgegen den Zoll- und sonstigen Steuergesetzen, Einreise- oder Gesundheitsgesetzen und diesbezüglichen sonstigen Vorschriften der Meerengenanliegerstaaten.
 
@@ -886,12 +896,6 @@ Transitdurchfahrt nach diesem Abschnitt bewirken.
 Vorschriften ordnungsgemäss.
 4. Fremde Schiffe, die das Recht der Transitdurchfahrt ausüben, müssen diese
 Gesetze und sonstigen Vorschriften einhalten.
-16
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 5. Verletzt ein Staatenimmunität geniessendes Schiff oder Luftfahrzeug diese Gesetze und sonstigen Vorschriften oder andere Bestimmungen dieses Teiles, so trägt
 der Flaggenstaat des Schiffes beziehungsweise der Eintragungsstaat des Luftfahrzeugs die völkerrechtliche Verantwortlichkeit für jeden den Meerengenanliegerstaaten zugefügten Verlust oder Schaden.
 Art. 43
@@ -917,6 +921,12 @@ Pflichten der Meerengenanliegerstaaten
 Meerengenanliegerstaaten dürfen die Transitdurchfahrt nicht behindern und machen
 alle ihnen bekannten Gefahren für die Schifffahrt in der Meerenge oder den Überflug über der Meerenge in geeigneter Weise bekannt. Die Ausübung des Rechts der
 Transitdurchfahrt darf nicht ausgesetzt werden.
+
+17
+
+0.747.305.15
+
+Schifffahrt
 
 Abschnitt 3: Friedliche Durchfahrt
 Art. 45
@@ -944,12 +954,6 @@ Art. 46
 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens:
-17
-
-0.747.305.15
-
-Schifffahrt
-
 a)
 
 bedeutet «Archipelstaat» einen Staat, der vollständig aus einem oder mehreren Archipelen und gegebenenfalls anderen Inseln besteht;
@@ -966,13 +970,20 @@ Archipelbasislinien
 
 1. Ein Archipelstaat kann gerade Archipelbasislinien ziehen, welche die äussersten
 Punkte der äussersten Inseln und trockenfallenden Riffe des Archipels verbinden,
-sofern davon die Hauptinseln und ein Gebiet umschlossen sind, in dem das Verhältnis der Wasserfläche zur Landfläche einschliesslich der Atolle zwischen 1:1 und
-9:1 beträgt.
+sofern davon die Hauptinseln und ein Gebiet umschlossen sind, in dem das Verhältnis der Wasserfläche zur Landfläche einschliesslich der Atolle zwischen 1:1 und 9:1
+beträgt.
 2. Die Länge derartiger Basislinien darf 100 Seemeilen nicht überschreiten; jedoch
 dürfen bis zu 3 Prozent der Gesamtzahl der einen einzelnen Archipel umschliessenden Basislinien diese Länge überschreiten, wobei die Länge nicht mehr als
 125 Seemeilen betragen darf.
 3. Der Verlauf dieser Basislinien darf nicht erheblich vom allgemeinen Umriss des
 Archipels abweichen.
+
+18
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 4. Derartige Basislinien dürfen nicht zu und von trockenfallenden Erhebungen
 gezogen werden, es sei denn, dass Leuchttürme oder ähnliche ständig über den
 Wasserspiegel hinausragende Anlagen auf ihnen errichtet sind oder dass die trockenfallende Erhebung ganz oder teilweise um nicht mehr als die Breite des Küstenmeers
@@ -991,12 +1002,6 @@ Kalksteininseln und trockenfallender Riffe ganz oder fast ganz umschlossen ist.
 8. Die nach diesem Artikel gezogenen Basislinien werden in Seekarten eingetragen,
 deren Massstab oder Massstäbe zur genauen Feststellung ihres Verlaufs ausreichen.
 Stattdessen können auch Verzeichnisse der geographischen Koordinaten von Punkten unter genauer Angabe der geodätischen Daten verwendet werden.
-18
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 9. Der Archipelstaat veröffentlicht diese Seekarten oder Verzeichnisse geographischer Koordinaten ordnungsgemäss und hinterlegt jeweils eine Ausfertigung davon
 beim Generalsekretär der Vereinten Nationen.
 Art. 48
@@ -1019,6 +1024,12 @@ Archipelgewässer bezeichnet.
 2. Diese Souveränität erstreckt sich sowohl auf den Luftraum über den Archipelgewässern als auch auf deren Meeresboden und Meeresuntergrund und die darin
 enthaltenen Ressourcen.
 3. Diese Souveränität wird nach Massgabe dieses Teiles ausgeübt.
+19
+
+0.747.305.15
+
+Schifffahrt
+
 4. Die in diesem Teil festgelegte Ordnung der Durchfahrt auf Archipelschifffahrtswegen berührt im Übrigen nicht den Rechtsstatus der Archipelgewässer einschliesslich der Schifffahrtswege oder die Ausübung der Souveränität des Archipelstaats
 über diese Gewässer und deren Luftraum, Meeresboden und Meeresuntergrund
 sowie die darin enthaltenen Ressourcen.
@@ -1041,12 +1052,6 @@ ihres Anwendungsbereichs, werden auf Ersuchen eines der betroffenen Staaten
 durch zweiseitige Übereinkünfte zwischen ihnen geregelt. Solche Rechte dürfen
 dritten Staaten oder ihren Angehörigen nicht übertragen und nicht mit ihnen geteilt
 werden.
-19
-
-0.747.305.15
-
-Schifffahrt
-
 2. Ein Archipelstaat nimmt Rücksicht auf die vorhandenen von anderen Staaten
 gelegten unterseeischen Kabel, die durch seine Gewässer führen, ohne das Ufer zu
 berühren. Ein Archipelstaat gestattet die Unterhaltung und den Ersatz dieser Kabel,
@@ -1068,6 +1073,12 @@ Recht der Durchfahrt auf Archipelschifffahrtswegen
 1. Ein Archipelstaat kann in seinen Archipelgewässern und seinem angrenzenden
 Küstenmeer Schifffahrtswege und darüber liegende Flugstrecken festlegen, die für
 die ununterbrochene und zügige Durchfahrt fremder Schiffe sowie den ununterbrochenen und zügigen Durchflug fremder Luftfahrzeuge geeignet sind.
+20
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 2. Alle Schiffe und Luftfahrzeuge geniessen auf diesen Schifffahrtswegen und
 Flugstrecken das Recht der Durchfahrt auf Archipelschifffahrtswegen.
 3. «Durchfahrt auf Archipelschifffahrtswegen» bedeutet die in Übereinstimmung
@@ -1087,13 +1098,6 @@ Durchfahrtswege führen. Bei der Durchfahrt auf Archipelschifffahrtswegen dürfe
 Schiffe und Luftfahrzeuge nicht mehr als 25 Seemeilen nach jeder Seite von diesen
 Mittellinien abweichen; sie dürfen sich dabei aber den Küsten höchstens bis zu einer
 Entfernung nähern, die 10 Prozent der Gesamtentfernung zwischen den nächstgelegenen Punkten der Inseln beiderseits des Schifffahrtswegs beträgt.
-
-20
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 6. Ein Archipelstaat, der Schifffahrtswege auf Grund dieses Artikels festlegt, kann
 auch Verkehrstrennungsgebiete für die sichere Durchfahrt von Schiffen durch enge
 Fahrwasser innerhalb solcher Schifffahrtswege vorschreiben.
@@ -1107,6 +1111,13 @@ vereinbart werden konnten; danach kann er sie festlegen, vorschreiben oder erset
 10. Der Archipelstaat trägt die Mittellinien der von ihm festgelegten Schifffahrtswege und vorgeschriebenen Verkehrstrennungsgebiete deutlich in Seekarten ein und
 veröffentlicht diese ordnungsgemäss.
 11. Bei der Durchfahrt auf Archipelschifffahrtswegen müssen Schiffe die in Übereinstimmung mit diesem Artikel festgelegten Schifffahrtswege und Verkehrstrennungsgebiete beachten.
+
+21
+
+0.747.305.15
+
+Schifffahrt
+
 12. Wenn ein Archipelstaat keine Schifffahrtswege oder Flugstrecken festgelegt hat,
 kann das Recht der Durchfahrt auf Archipelschifffahrtswegen auf den Wegen und
 Strecken ausgeübt werden, die üblicherweise der internationalen Schifffahrt und
@@ -1130,13 +1141,7 @@ Die ausschliessliche Wirtschaftszone ist ein jenseits des Küstenmeers gelegenes
 an dieses angrenzendes Gebiet, das der in diesem Teil festgelegten besonderen
 Rechtsordnung unterliegt, nach der die Rechte und Hoheitsbefugnisse des Küstenstaats und die Rechte und Freiheiten anderer Staaten durch die diesbezüglichen
 Bestimmungen dieses Übereinkommens geregelt werden.
-
-21
-
-0.747.305.15
 Art. 56
-
-Schifffahrt
 
 Rechte, Hoheitsbefugnisse und Pflichten des Küstenstaats
 in der ausschliesslichen Wirtschaftszone
@@ -1162,6 +1167,12 @@ andere in diesem Übereinkommen vorgesehene Rechte und Pflichten.
 
 2. Der Küstenstaat berücksichtigt bei der Ausübung seiner Rechte und der Erfüllung
 seiner Pflichten aus diesem Übereinkommen in der ausschliesslichen Wirtschaftszone gebührend die Rechte und Pflichten anderer Staaten und handelt in einer Weise, die mit dem Übereinkommen vereinbar ist.
+22
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 3. Die in diesem Artikel niedergelegten Rechte hinsichtlich des Meeresbodens und
 seines Untergrunds werden in Übereinstimmung mit Teil VI ausgeübt.
 Art. 57
@@ -1183,13 +1194,6 @@ zulässige, mit diesen Freiheiten zusammenhängende Nutzungen des Meeres, insbes
 Betriebs unterseeischer Kabel und Rohrleitungen, die mit den anderen Bestimmungen des Übereinkommens vereinbar sind.
 2. Die Artikel 88–115 und sonstige diesbezügliche Regeln des Völkerrechts gelten
 für die ausschliessliche Wirtschaftszone, soweit sie mit diesem Teil nicht unvereinbar sind.
-
-22
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 3. Die Staaten berücksichtigen bei der Ausübung ihrer Rechte und der Erfüllung
 ihrer Pflichten aus diesem Übereinkommen in der ausschliesslichen Wirtschaftszone
 gebührend die Rechte und Pflichten des Küstenstaats und halten die von ihm in
@@ -1207,7 +1211,13 @@ eines oder mehrerer anderer Staaten entsteht, soll dieser Konflikt auf der Grund
 der Billigkeit und unter Berücksichtigung aller massgeblichen Umstände gelöst
 werden, wobei der Bedeutung dieser Interessen für die einzelnen Parteien sowie für
 die internationale Gemeinschaft als Ganzes Rechnung zu tragen ist.
+
+23
+
+0.747.305.15
 Art. 60
+
+Schifffahrt
 
 Künstliche Inseln, Anlagen und Bauwerke in der ausschliesslichen
 Wirtschaftszone
@@ -1237,13 +1247,6 @@ beseitigen, um die Sicherheit der Schifffahrt zu gewährleisten; dabei sind die 
 von der zuständigen internationalen Organisation festgelegt sind. Bei der Beseitigung ist auch auf die Fischerei, den Schutz der Meeresumwelt sowie auf die Rechte
 und Pflichten anderer Staaten gebührend Rücksicht zu nehmen. Tiefe, Lage und
 Ausdehnungen nicht vollständig beseitigter Anlagen oder Bauwerke sind in geeigneter Weise bekannt zu machen.
-
-23
-
-0.747.305.15
-
-Schifffahrt
-
 4. Der Küstenstaat kann, wo es notwendig ist, um diese künstlichen Inseln, Anlagen
 und Bauwerke angemessene Sicherheitszonen einrichten, in denen er geeignete
 Massnahmen ergreifen kann, um die Sicherheit der Schifffahrt sowie der künstlichen
@@ -1261,6 +1264,12 @@ ordnungsgemäss bekannt zu machen.
 Inseln, Anlagen, Bauwerken und Sicherheitszonen einhalten.
 7. Künstliche Inseln, Anlagen und Bauwerke und die sie umgebenden Sicherheitszonen dürfen dort nicht errichtet werden, wo dies die Benutzung anerkannter und für
 die internationale Schifffahrt wichtiger Schifffahrtswege behindern kann.
+24
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 8. Künstliche Inseln, Anlagen und Bauwerke haben nicht den Status von Inseln. Sie
 haben kein eigenes Küstenmeer, und ihr Vorhandensein berührt nicht die Abgrenzung des Küstenmeers, der ausschliesslichen Wirtschaftszone oder des Festlandsockels.
 Art. 61
@@ -1279,13 +1288,6 @@ grösstmöglich erreichbaren Dauerertrag sichert, wie er sich im Hinblick auf di
 Betracht kommenden Umwelt- und Wirtschaftsfaktoren, einschliesslich der wirtschaftlichen Bedürfnisse der vom Fischfang lebenden Küstengemeinden und der
 besonderen Bedürfnisse der Entwicklungsstaaten, ergibt, wobei die Fischereistrukturen, die gegenseitige Abhängigkeit der Bestände sowie alle allgemein empfohlenen
 internationalen Mindestnormen, gleichviel ob subregionaler, regionaler oder weltweiter Art, zu berücksichtigen sind.
-
-24
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 4. Beim Ergreifen dieser Massnahmen berücksichtigt der Küstenstaat die Wirkung
 auf jene Arten, die mit den befischten Arten vergesellschaftet oder von ihnen abhängig sind, um die Populationen dieser vergesellschafteten oder abhängigen Arten über
 einem Stand zu erhalten oder auf diesen zurückzuführen, auf dem ihre Fortpflanzung
@@ -1304,6 +1306,12 @@ Artikels 61.
 2. Der Küstenstaat legt seine Kapazität zum Fang der lebenden Ressourcen in der
 ausschliesslichen Wirtschaftszone fest. Hat der Küstenstaat nicht die Kapazität zum
 Fang der gesamten zulässigen Fangmenge, so gewährt er anderen Staaten durch
+25
+
+0.747.305.15
+
+Schifffahrt
+
 Abkommen oder andere Vereinbarungen und entsprechend den in Absatz 4 vorgesehenen Bedingungen, Gesetzen und sonstigen Vorschriften Zugang zum Überschuss
 der zulässigen Fangmenge; dabei sind vor allem die Artikel 69 und 70 zu berücksichtigen, insbesondere in Bezug auf die dort erwähnten Entwicklungsstaaten.
 3. Gewährt ein Küstenstaat anderen Staaten nach diesem Artikel Zugang zu seiner
@@ -1317,17 +1325,14 @@ haben die Erhaltungsmassnahmen und die anderen Bedingungen einzuhalten, die in
 den Gesetzen und sonstigen Vorschriften des Küstenstaats festgelegt sind. Diese
 Gesetze und sonstigen Vorschriften müssen mit diesem Übereinkommen vereinbar
 sein; sie können sich insbesondere auf Folgendes beziehen:
+
+26
+
 a)
 
 die Erteilung von Genehmigungen für Fischer, Fischereifahrzeuge und -ausrüstung, einschliesslich der Zahlung von Gebühren und anderen Formen des
 Entgelts, die im Fall von Küstenstaaten, die Entwicklungsstaaten sind, aus
 einer angemessenen Gegenleistung im Bereich der Finanzierung, Ausrüstung und technischen Entwicklung der Fischereiwirtschaft bestehen können;
-
-25
-
-0.747.305.15
-
-Schifffahrt
 
 b)
 
@@ -1362,6 +1367,10 @@ g)
 die Entsendung von Beobachtern oder Praktikanten an Bord dieser Schiffe
 durch den Küstenstaat;
 
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 h)
 
 die Anlandung des gesamten oder eines Teiles des Fanges dieser Schiffe in
@@ -1395,13 +1404,6 @@ innerhalb der ausschliesslichen Wirtschaftszonen von zwei oder mehr Küstenstaat
 vor, so bemühen sich diese Staaten entweder unmittelbar oder im Rahmen geeigneter subregionaler oder regionaler Organisationen, die erforderlichen Massnahmen zu
 vereinbaren, um unbeschadet der anderen Bestimmungen dieses Teiles die Erhaltung
 und Entwicklung dieser Bestände zu koordinieren und zu gewährleisten.
-
-26
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 2. Kommen derselbe Bestand oder Bestände miteinander vergesellschafteter Arten
 sowohl innerhalb der ausschliesslichen Wirtschaftszone als auch in einem seewärts
 an sie angrenzenden Gebiet vor, so bemühen sich der Küstenstaat und die Staaten,
@@ -1423,7 +1425,13 @@ arbeiten der Küstenstaat und die anderen Staaten, deren Angehörige diese Arten
 der Region befischen, bei der Errichtung einer solchen Organisation zusammen und
 beteiligen sich an ihrer Arbeit.
 2. Absatz 1 gilt zusätzlich zu den anderen Bestimmungen dieses Teiles.
+
+27
+
+0.747.305.15
 Art. 65
+
+Schifffahrt
 
 Meeressäugetiere
 
@@ -1449,13 +1457,8 @@ stammenden Bestände festlegen.
 Die Fischerei nach anadromen Beständen darf nur in den Gewässern landwärts der äusseren Grenzen der ausschliesslichen Wirtschaftszonen ausgeübt
 werden; ausgenommen sind Fälle, in denen diese Bestimmung zu wirtschaftlichen Störungen für einen anderen als den Ursprungsstaat führen würde.
 Hinsichtlich der Fischerei ausserhalb der äusseren Grenzen der ausschliesslichen Wirtschaftszonen konsultieren die beteiligten Staaten einander, um
-27
-
-0.747.305.15
-
-Schifffahrt
-
 Einvernehmen über die Bedingungen dieser Fischerei unter gebührender Berücksichtigung der Erhaltungserfordernisse und der Bedürfnisse des Ursprungsstaats in Bezug auf diese Bestände zu erzielen.
+
 b)
 
 Der Ursprungsstaat trägt dazu bei, wirtschaftliche Störungen in anderen
@@ -1475,6 +1478,12 @@ d)
 
 Die Durchsetzung der Vorschriften über anadrome Bestände ausserhalb der
 ausschliesslichen Wirtschaftszone erfolgt auf der Grundlage von Vereinbarungen zwischen dem Ursprungsstaat und den anderen beteiligten Staaten.
+
+28
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
 
 4. In Fällen, in denen anadrome Bestände in die Gewässer landwärts der äusseren
 Grenzen der ausschliesslichen Wirtschaftszone eines anderen als des Ursprungsstaats wandern oder durch diese Gewässer wandern, arbeitet dieser andere Staat
@@ -1498,14 +1507,7 @@ Fischerei in diesen Zonen.
 eines anderen Staates wandern, sei es als Jungfisch oder als heranreifender Fisch,
 wird die Bewirtschaftung einschliesslich des Fanges dieser Fische durch Vereinbarung zwischen dem in Absatz 1 genannten Staat und dem anderen beteiligten Staat
 geregelt. Diese Vereinbarung muss die rationelle Bewirtschaftung der Arten gewährleisten und die Verantwortung des in Absatz 1 genannten Staates für den Fortbestand dieser Arten berücksichtigen.
-
-28
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 68
-
-0.747.305.15
 
 Sesshafte Arten
 
@@ -1527,11 +1529,17 @@ a)
 die Notwendigkeit, schädliche Auswirkungen auf Fischergemeinden oder
 auf die Fischereiwirtschaft des Küstenstaats zu vermeiden;
 
+29
+
+0.747.305.15
+
+Schifffahrt
+
 b)
 
 der Umfang, in dem der Binnenstaat in Übereinstimmung mit diesem Artikel
-auf Grund geltender zweiseitiger, subregionaler oder regionaler Übereinkünfte an der Ausbeutung der lebenden Ressourcen der ausschliesslichen Wirtschaftszonen anderer Küstenstaaten teilnimmt oder teilzunehmen
-berechtigt ist;
+auf Grund geltender zweiseitiger, subregionaler oder regionaler Übereinkünfte an der Ausbeutung der lebenden Ressourcen der ausschliesslichen
+Wirtschaftszonen anderer Küstenstaaten teilnimmt oder teilzunehmen berechtigt ist;
 
 c)
 
@@ -1554,12 +1562,6 @@ soweit dies unter den gegebenen Umständen angemessen ist, und zu Bedingungen,
 die für alle Parteien zufriedenstellend sind. Bei der Durchführung dieser Bestimmung sind die in Absatz 2 genannten Faktoren ebenfalls zu berücksichtigen.
 4. Entwickelte Binnenstaaten sind nach diesem Artikel berechtigt, an der Ausbeutung der lebenden Ressourcen nur in den ausschliesslichen Wirtschaftszonen entwickelter Küstenstaaten derselben Subregion oder Region teilzunehmen, wobei zu
 berücksichtigen ist, in welchem Umfang der Küstenstaat, der anderen Staaten Zugang zu den lebenden Ressourcen seiner ausschliesslichen Wirtschaftszone gewährt,
-29
-
-0.747.305.15
-
-Schifffahrt
-
 der Notwendigkeit Rechnung getragen hat, schädliche Auswirkungen auf Fischergemeinden und wirtschaftliche Störungen in Staaten, deren Angehörige gewohnheitsmässig in der Zone Fischfang betrieben haben, auf ein Mindestmass zu beschränken.
 5. Die vorstehenden Bestimmungen berühren nicht die in Subregionen oder Regionen vereinbarten Regelungen, in denen die Küstenstaaten den Binnenstaaten derselben Subregion oder Region gleiche Rechte oder Vorzugsrechte für die Ausbeutung
 der lebenden Ressourcen in den ausschliesslichen Wirtschaftszonen gewähren.
@@ -1573,6 +1575,13 @@ lebenden Ressourcen der ausschliesslichen Wirtschaftszonen von Küstenstaaten
 derselben Subregion oder Region teilzunehmen; dabei sind die in Betracht kommenden wirtschaftlichen und geographischen Gegebenheiten aller beteiligten Staaten zu
 berücksichtigen und die Bestimmungen dieses Artikels und der Artikel 61 und 62 zu
 beachten.
+
+30
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 2. Im Sinne dieses Teiles bedeutet «geographisch benachteiligte Staaten» diejenigen
 Küstenstaaten – einschliesslich Staaten, die an umschlossenen oder halbumschlossenen Meeren liegen –, deren geographische Lage sie von der Ausbeutung der
 lebenden Ressourcen der ausschliesslichen Wirtschaftszonen anderer Staaten in der
@@ -1605,12 +1614,6 @@ die Nahrungsmittelbedürfnisse der Bevölkerung der betreffenden Staaten.
 
 4. Nähert sich die Fangkapazität eines Küstenstaats einem Zustand, der ihn in die
 Lage versetzen würde, die gesamte zulässige Fangmenge der lebenden Ressourcen
-30
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 in seiner ausschliesslichen Wirtschaftszone zu fischen, so arbeiten der Küstenstaat
 und die anderen beteiligten Staaten bei der Festlegung ausgewogener Vereinbarungen auf zweiseitiger, subregionaler oder regionaler Grundlage zusammen, um die
 Teilnahme von geographisch benachteiligten Staaten derselben Subregion oder
@@ -1626,6 +1629,12 @@ Wirtschaftszone gewährt, der Notwendigkeit Rechnung getragen hat, schädliche
 Auswirkungen auf Fischergemeinden und wirtschaftliche Störungen in Staaten,
 deren Angehörige gewohnheitsmässig in der Zone Fischfang betrieben haben, auf
 ein Mindestmass zu beschränken.
+31
+
+0.747.305.15
+
+Schifffahrt
+
 6. Die vorstehenden Bestimmungen berühren nicht die in Subregionen oder Regionen vereinbarten Regelungen, in denen die Küstenstaaten den geographisch benachteiligten Staaten derselben Subregion oder Region gleiche Rechte oder Vorzugsrechte für die Ausbeutung der lebenden Ressourcen in den ausschliesslichen
 Wirtschaftszonen gewähren.
 Art. 71
@@ -1644,13 +1653,7 @@ werden.
 2. Der vorstehende Absatz schliesst nicht aus, dass die beteiligten Staaten von
 dritten Staaten oder internationalen Organisationen technische oder finanzielle Hilfe
 erhalten, die ihnen die Ausübung ihrer Rechte nach den Artikeln 69 und 70 erleichtern soll, sofern dies nicht die in jenem Absatz genannte Wirkung hat.
-
-31
-
-0.747.305.15
 Art. 73
-
-Schifffahrt
 
 Durchsetzung der Gesetze und sonstigen Vorschriften
 des Küstenstaats
@@ -1663,14 +1666,21 @@ des Anhaltens, der Überprüfung, des Festhaltens und gerichtlicher Verfahren er
 Gegenteiliges vereinbart haben, und auch keine sonstige Form der körperlichen
 Bestrafung.
 4. Wird ein fremdes Schiff festgehalten oder zurückgehalten, so setzt der Küstenstaat sofort den Flaggenstaat auf geeigneten Wegen von den ergriffenen Massnahmen sowie von allen später verhängten Strafen in Kenntnis.
+
+32
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 74
+
+0.747.305.15
 
 Abgrenzung der ausschliesslichen Wirtschaftszone zwischen Staaten
 mit gegenüberliegenden oder aneinander angrenzenden Küsten
 
 1. Die Abgrenzung der ausschliesslichen Wirtschaftszone zwischen Staaten mit
 gegenüberliegenden oder aneinander angrenzenden Küsten erfolgt durch Übereinkunft auf der Grundlage des Völkerrechts im Sinne des Artikels 38 des Statuts des
-Internationalen Gerichtshofs4, um eine der Billigkeit entsprechende Lösung zu
+Internationalen Gerichtshofs3, um eine der Billigkeit entsprechende Lösung zu
 erzielen.
 2. Kommt innerhalb einer angemessenen Frist keine Übereinkunft zustande, so
 nehmen die beteiligten Staaten die in Teil XV vorgesehenen Verfahren in Anspruch.
@@ -1685,16 +1695,6 @@ Art. 75
 Seekarten und Verzeichnisse geographischer Koordinaten
 
 1. Vorbehaltlich dieses Teiles werden die seewärtigen Grenzlinien der ausschliesslichen Wirtschaftszone und die in Übereinstimmung mit Artikel 74 gezogenen
-4
-
-32
-
-SR 0.193.501
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 Abgrenzungslinien in Seekarten eingetragen, deren Massstab oder Massstäbe zur
 genauen Feststellung ihres Verlaufs ausreichen. Gegebenenfalls können statt dieser
 seewärtigen Grenzlinien oder Abgrenzungslinien auch Verzeichnisse der geographischen Koordinaten von Punkten unter genauer Angabe der geodätischen Daten
@@ -1714,6 +1714,16 @@ gelegenen Meeresboden und Meeresuntergrund der Unterwassergebiete, die sich
 des Festlandrands erstrecken oder bis zu einer Entfernung von 200 Seemeilen von
 den Basislinien, von denen aus die Breite des Küstenmeers gemessen wird, wo die
 äussere Kante des Festlandrands in einer geringeren Entfernung verläuft.
+3
+
+SR 0.193.501
+
+33
+
+0.747.305.15
+
+Schifffahrt
+
 2. Der Festlandsockel eines Küstenstaats erstreckt sich nicht über die in den Absätzen 4–6 vorgesehenen Grenzen hinaus.
 3. Der Festlandrand umfasst die unter Wasser gelegene Verlängerung der Landmasse des Küstenstaats und besteht aus dem Meeresboden und dem Meeresuntergrund des Sockels, des Abhangs und des Anstiegs. Er umfasst weder den Tiefseeboden mit seinen unterseeischen Bergrücken noch dessen Untergrund.
 4. a)
@@ -1737,14 +1747,7 @@ als der Punkt des stärksten Gefällwechsels an seiner Basis festgelegt.
 auf dem Meeresboden verlaufenden Linie der äusseren Grenzen des Festlandsockels
 dürfen entweder nicht weiter als 350 Seemeilen von den Basislinien, von denen aus
 die Breite des Küstenmeers gemessen wird, oder nicht weiter als 100 Seemeilen von
-
-33
-
-0.747.305.15
-
-Schifffahrt
-
-der 2500-Meter-Wassertiefenlinie, einer die Tiefenpunkte von 2500 Metern verbindenden Linie, entfernt sein.
+der 2500-Meter-Wassertiefenlinie, einer die Tiefenpunkte von 2 500 Metern verbindenden Linie, entfernt sein.
 6. Ungeachtet des Absatzes 5 darf auf unterseeischen Bergrücken die äussere Grenze des Festlandsockels 350 Seemeilen von den Basislinien, von denen aus die Breite
 des Küstenmeers gemessen wird, nicht überschreiten. Dieser Absatz bezieht sich
 nicht auf unterseeische Erhebungen, die natürliche Bestandteile des Festlandrands
@@ -1759,6 +1762,12 @@ sich dieser über 200 Seemeilen von den Basislinien hinaus erstreckt, von denen 
 die Breite des Küstenmeers gemessen wird. Die Kommission richtet an die Küstenstaaten Empfehlungen in Fragen, die sich auf die Festlegung der äusseren Grenzen
 ihrer Festlandsockel beziehen. Die von einem Küstenstaat auf der Grundlage dieser
 Empfehlungen festgelegten Grenzen des Festlandsockels sind endgültig und verbindlich.
+34
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 9. Der Küstenstaat hinterlegt beim Generalsekretär der Vereinten Nationen Seekarten und sachbezogene Unterlagen, einschliesslich geodätischer Daten, welche die
 äusseren Grenzen seines Festlandsockels dauerhaft beschreiben. Der Generalsekretär
 veröffentlicht diese ordnungsgemäss.
@@ -1779,15 +1788,7 @@ abhängig.
 4. Die in diesem Teil genannten natürlichen Ressourcen umfassen die mineralischen
 und sonstigen nicht lebenden Ressourcen des Meeresbodens und seines Untergrunds
 sowie die zu den sesshaften Arten gehörenden Lebewesen, das heisst solche, die im
-nutzbaren Stadium entweder unbeweglich auf oder unter dem Meeresboden verblei-
-
-34
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
-ben oder sich nur in ständigem körperlichen Kontakt mit dem Meeresboden oder
+nutzbaren Stadium entweder unbeweglich auf oder unter dem Meeresboden verbleiben oder sich nur in ständigem körperlichen Kontakt mit dem Meeresboden oder
 seinem Untergrund fortbewegen können.
 Art. 78
 
@@ -1809,6 +1810,12 @@ zur Erforschung des Festlandsockels, zur Ausbeutung seiner natürlichen Ressourc
 und zur Verhütung, Verringerung und Überwachung der Verschmutzung durch
 Rohrleitungen zu ergreifen.
 3. Die Festlegung der Trasse für das Legen solcher Rohrleitungen auf dem Festlandsockel bedarf der Zustimmung des Küstenstaats.
+35
+
+0.747.305.15
+
+Schifffahrt
+
 4. Dieser Teil berührt nicht das Recht des Küstenstaats, Bedingungen für Kabel
 oder Rohrleitungen festzulegen, die in sein Hoheitsgebiet oder sein Küstenmeer
 führen, oder seine Hoheitsbefugnisse über Kabel und Rohrleitungen zu begründen,
@@ -1830,13 +1837,7 @@ Art. 81
 Bohrarbeiten auf dem Festlandsockel
 
 Der Küstenstaat hat das ausschliessliche Recht, Bohrarbeiten auf dem Festlandsockel für alle Zwecke zu genehmigen und zu regeln.
-
-35
-
-0.747.305.15
 Art. 82
-
-Schifffahrt
 
 Zahlungen und Leistungen aus der Ausbeutung des Festlandsockels
 jenseits von 200 Seemeilen
@@ -1855,14 +1856,21 @@ gewonnenen mineralischen Ressource ist, ist von solchen Zahlungen oder Leistunge
 4. Die Zahlungen oder Leistungen erfolgen über die Behörde; diese verteilt sie an
 die Vertragsstaaten nach gerechten Verteilungsmassstäben unter Berücksichtigung
 der Interessen und Bedürfnisse der Entwicklungsstaaten, insbesondere der am wenigsten entwickelten und der Binnenstaaten unter ihnen.
+
+36
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 83
+
+0.747.305.15
 
 Abgrenzung des Festlandsockels zwischen Staaten mit
 gegenüberliegenden oder aneinander angrenzenden Küsten
 
 1. Die Abgrenzung des Festlandsockels zwischen Staaten mit gegenüberliegenden
 oder aneinander angrenzenden Küsten erfolgt durch Übereinkunft auf der Grundlage
-des Völkerrechts im Sinne des Artikels 38 des Statuts des Internationalen Gerichtshofs5, um eine der Billigkeit entsprechende Lösung zu erzielen.
+des Völkerrechts im Sinne des Artikels 38 des Statuts des Internationalen Gerichtshofs4, um eine der Billigkeit entsprechende Lösung zu erzielen.
 2. Kommt innerhalb einer angemessenen Frist keine Übereinkunft zustande, so
 nehmen die beteiligten Staaten die in Teil XV vorgesehenen Verfahren in Anspruch.
 3. Bis zum Abschluss der in Absatz 1 vorgesehenen Übereinkunft bemühen sich die
@@ -1870,18 +1878,7 @@ beteiligten Staaten nach besten Kräften und im Geist der Verständigung und Zus
 dieser Übergangszeit die Erzielung der endgültigen Übereinkunft nicht zu gefährden
 oder zu verhindern. Diese Vereinbarungen lassen die endgültige Abgrenzung unberührt.
 4. Ist zwischen den beteiligten Staaten eine Übereinkunft in Kraft, so werden Fragen der Abgrenzung des Festlandsockels in Übereinstimmung mit dieser Übereinkunft geregelt.
-
-5
-
-36
-
-SR 0.193.501
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 84
-
-0.747.305.15
 
 Seekarten und Verzeichnisse geographischer Koordinaten
 
@@ -1898,6 +1895,16 @@ Anlage von Tunneln
 
 Dieser Teil berührt nicht das Recht des Küstenstaats, den Meeresuntergrund unabhängig von der Tiefe des darüber befindlichen Wassers durch Anlage von Tunneln
 zu nutzen.
+
+4
+
+SR 0.193.501
+
+37
+
+0.747.305.15
+
+Schifffahrt
 
 Teil VII
 Hohe See
@@ -1938,15 +1945,10 @@ e)
 
 die Freiheit der Fischerei unter den Bedingungen des Abschnitts 2;
 
-37
-
-0.747.305.15
 f)
 
-Schifffahrt
-
-die Freiheit der wissenschaftlichen Forschung vorbehaltlich der Teile VI und
-XIII.
+die Freiheit der wissenschaftlichen Forschung vorbehaltlich der Teile VI
+und XIII.
 
 2. Diese Freiheiten werden von jedem Staat unter gebührender Berücksichtigung
 der Interessen anderer Staaten an der Ausübung der Freiheit der Hohen See sowie
@@ -1968,7 +1970,13 @@ Recht der Schifffahrt
 
 Jeder Staat, ob Küsten- oder Binnenstaat, hat das Recht, Schiffe, die seine Flagge
 führen, auf der Hohen See fahren zu lassen.
+38
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 91
+
+0.747.305.15
 
 Staatszugehörigkeit der Schiffe
 
@@ -1990,14 +1998,7 @@ oder eines Wechsels des Registers.
 nach Belieben Gebrauch macht, kann keine dieser Staatszugehörigkeiten gegenüber
 dritten Staaten geltend machen; es kann einem Schiff ohne Staatszugehörigkeit
 gleichgestellt werden.
-
-38
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 93
-
-0.747.305.15
 
 Schiffe, welche die Flagge der Vereinten Nationen,
 ihrer Spezialorganisationen oder der Internationalen
@@ -2022,9 +2023,15 @@ b)
 die Hoheitsgewalt nach seinem innerstaatlichen Recht über jedes seine Flagge führende Schiff sowie dessen Kapitän, Offiziere und Besatzung in Bezug
 auf die das Schiff betreffenden verwaltungsmässigen, technischen und sozialen Angelegenheiten auszuüben.
 
-3. Jeder Staat ergreift für die seine Flagge führenden Schiffe die Massnahmen, die
-zur Gewährleistung der Sicherheit auf See erforderlich sind, unter anderem in Bezug
-auf:
+39
+
+0.747.305.15
+
+Schifffahrt
+
+3. Jeder Staat ergreift für die seine Flagge führenden Schiffe die Massnahmen,
+die zur Gewährleistung der Sicherheit auf See erforderlich sind, unter anderem
+in Bezug auf:
 a)
 
 den Bau, die Ausrüstung und die Seetüchtigkeit der Schiffe;
@@ -2057,28 +2064,29 @@ c)
 
 dass der Kapitän, die Offiziere und, soweit erforderlich, die Besatzung mit
 den anwendbaren internationalen Vorschriften zum Schutz des menschlichen
-39
-
-0.747.305.15
-
-Schifffahrt
-
 Lebens auf See, zur Verhütung von Zusammenstössen, zur Verhütung, Verringerung und Überwachung der Meeresverschmutzung sowie zur Unterhaltung von Funkverbindungen vollständig vertraut und verpflichtet sind, sie zu
 beachten.
+
 5. Wenn ein Staat Massnahmen nach den Absätzen 3 und 4 ergreift, ist er verpflichtet, sich an die allgemein anerkannten internationalen Vorschriften, Verfahren und
 Gebräuche zu halten und alle erforderlichen Vorkehrungen zu treffen, um ihre
 Beachtung sicherzustellen.
-6. Ein Staat, der eindeutige Gründe zu der Annahme hat, dass keine ordnungsgemässe Hoheitsgewalt und Kontrolle über ein Schiff ausgeübt worden sind, kann dem
-Flaggenstaat die Tatsachen mitteilen. Nach Empfang einer solchen Mitteilung untersucht der Flaggenstaat die Angelegenheit und ergreift gegebenenfalls die notwendigen Abhilfemassnahmen.
+6. Ein Staat, der eindeutige Gründe zu der Annahme hat, dass keine ordnungsgemässe Hoheitsgewalt und Kontrolle über ein Schiff ausgeübt worden sind, kann
+dem Flaggenstaat die Tatsachen mitteilen. Nach Empfang einer solchen Mitteilung
+untersucht der Flaggenstaat die Angelegenheit und ergreift gegebenenfalls die notwendigen Abhilfemassnahmen.
 7. Jeder Staat lässt über jeden Seeunfall oder jedes andere mit der Führung eines
 Schiffes zusammenhängende Ereignis auf Hoher See, an dem ein seine Flagge
-führendes Schiff beteiligt war und wodurch der Tod oder schwere Verletzungen von
-Angehörigen eines anderen Staates oder schwere Schäden an Schiffen oder Anlagen
-eines anderen Staates oder an der Meeresumwelt verursacht wurden, von oder vor
-einer entsprechend befähigten Person oder entsprechend befähigten Personen eine
-Untersuchung durchführen. Der Flaggenstaat und der andere Staat arbeiten bei der
-Durchführung jeder vom Letzteren vorgenommenen Untersuchung über einen
-solchen Seeunfall oder ein solches mit der Führung eines Schiffes zusammenhängende Ereignis zusammen.
+führendes Schiff beteiligt war und wodurch der Tod oder schwere Verletzungen
+von Angehörigen eines anderen Staates oder schwere Schäden an Schiffen oder
+Anlagen eines anderen Staates oder an der Meeresumwelt verursacht wurden, von
+oder vor einer entsprechend befähigten Person oder entsprechend befähigten Personen eine Untersuchung durchführen. Der Flaggenstaat und der andere Staat arbeiten
+bei der Durchführung jeder vom Letzteren vorgenommenen Untersuchung über
+40
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
+einen solchen Seeunfall oder ein solches mit der Führung eines Schiffes zusammenhängende Ereignis zusammen.
 Art. 95
 
 Immunität von Kriegsschiffen auf Hoher See
@@ -2101,13 +2109,6 @@ disziplinarische Verantwortlichkeit des Kapitäns oder einer sonstigen im Dienst
 Schiffes stehenden Person nach sich ziehen könnten, darf ein Straf- oder Disziplinarverfahren gegen diese Personen nur vor den Justiz- oder Verwaltungsbehörden
 des Flaggenstaats oder des Staates eingeleitet werden, dessen Staatsangehörigkeit
 die betreffende Person besitzt.
-
-40
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 2. In Disziplinarangelegenheiten ist nur der Staat, der ein Kapitänspatent, ein Befähigungszeugnis oder eine andere Erlaubnis erteilt hat, zuständig, die Entziehung
 dieser Urkunden nach dem vorgeschriebenen gesetzlichen Verfahren zu erklären,
 auch wenn der Inhaber nicht die Staatsangehörigkeit des ausstellenden Staates
@@ -2133,6 +2134,11 @@ c)
 
 nach einem Zusammenstoss dem anderen Schiff, dessen Besatzung und dessen Fahrgästen Hilfe zu leisten und diesem Schiff nach Möglichkeit den
 Namen seines eigenen Schiffes, den Registerhafen und den nächsten Anlaufhafen mitzuteilen.
+41
+
+0.747.305.15
+
+Schifffahrt
 
 2. Alle Küstenstaaten fördern die Errichtung, den Einsatz und die Unterhaltung
 eines angemessenen und wirksamen Such- und Rettungsdienstes, um die Sicherheit
@@ -2161,17 +2167,9 @@ a)
 
 jede rechtswidrige Gewalttat oder Freiheitsberaubung oder jede Plünderung,
 welche die Besatzung oder die Fahrgäste eines privaten Schiffes oder Luftfahrzeugs zu privaten Zwecken begehen und die gerichtet ist:
-41
-
-0.747.305.15
-i)
-ii)
-
-Schifffahrt
-
-auf Hoher See gegen ein anderes Schiff oder Luftfahrzeug oder gegen
+i) auf Hoher See gegen ein anderes Schiff oder Luftfahrzeug oder gegen
 Personen oder Vermögenswerte an Bord dieses Schiffes oder Luftfahrzeugs,
-an einem Ort, der keiner staatlichen Hoheitsgewalt untersteht, gegen ein
+ii) an einem Ort, der keiner staatlichen Hoheitsgewalt untersteht, gegen ein
 Schiff, ein Luftfahrzeug, Personen oder Vermögenswerte;
 
 b)
@@ -2192,7 +2190,14 @@ Luftfahrzeug, dessen Besatzung gemeutert hat
 
 Seeräuberische Handlungen, wie in Artikel 101 definiert, die von einem Kriegsschiff, Staatsschiff oder staatlichen Luftfahrzeug begangen werden, dessen Besatzung gemeutert und die Gewalt über das Schiff oder Luftfahrzeug erlangt hat, werden den von einem privaten Schiff oder Luftfahrzeug begangenen Handlungen
 gleichgestellt.
+
+42
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 103
+
+0.747.305.15
 
 Definition eines Seeräuberschiffs oder -luftfahrzeugs
 
@@ -2220,15 +2225,7 @@ Hoheitsgewalt untersteht, ein Seeräuberschiff oder -luftfahrzeug oder ein durch
 Seeräuberei erbeutetes und in der Gewalt von Seeräubern stehendes Schiff oder
 Luftfahrzeug aufbringen, die Personen an Bord des Schiffes oder Luftfahrzeugs
 festnehmen und die dort befindlichen Vermögenswerte beschlagnahmen. Die Gerichte des Staates, der das Schiff oder Luftfahrzeug aufgebracht hat, können über die
-zu verhängenden Strafen entscheiden sowie die Massnahmen festlegen, die hinsicht-
-
-42
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
-lich des Schiffes, des Luftfahrzeugs oder der Vermögenswerte zu ergreifen sind,
+zu verhängenden Strafen entscheiden sowie die Massnahmen festlegen, die hinsichtlich des Schiffes, des Luftfahrzeugs oder der Vermögenswerte zu ergreifen sind,
 vorbehaltlich der Rechte gutgläubiger Dritter.
 Art. 106
 
@@ -2251,6 +2248,12 @@ Unerlaubter Verkehr mit Suchtstoffen oder psychotropen Stoffen
 
 1. Alle Staaten arbeiten bei der Bekämpfung des unerlaubten Verkehrs mit Suchtstoffen und psychotropen Stoffen zusammen, an dem Schiffe auf Hoher See unter
 Verletzung internationaler Übereinkünfte beteiligt sind.
+43
+
+0.747.305.15
+
+Schifffahrt
+
 2. Jeder Staat, der begründeten Anlass zu der Annahme hat, dass ein seine Flagge
 führendes Schiff am unerlaubten Verkehr mit Suchtstoffen oder psychotropen Stoffen beteiligt ist, kann andere Staaten um Zusammenarbeit zur Unterbindung dieses
 Verkehrs ersuchen.
@@ -2285,11 +2288,6 @@ e)
 
 von jedem Staat, in dem genehmigte Funkverbindungen dadurch gestört
 werden.
-43
-
-0.747.305.15
-
-Schifffahrt
 
 4. Auf Hoher See kann ein Staat, der nach Absatz 3 Gerichtsbarkeit hat, in Übereinstimmung mit Artikel 110 alle Personen festnehmen oder alle Schiffe festhalten, die
 nicht genehmigte Rundfunksendungen verbreiten, und das Sendegerät beschlagnahmen.
@@ -2302,6 +2300,9 @@ Befugnissen beruht, darf ein Kriegsschiff, das auf Hoher See einem fremden Schif
 begegnet, ausgenommen ein Schiff, das nach den Artikeln 95 und 96 vollständige
 Immunität geniesst, dieses nur anhalten, wenn begründeter Anlass für den Verdacht
 besteht, dass:
+
+44
+
 a)
 
 das Schiff Seeräuberei betreibt;
@@ -2324,6 +2325,10 @@ das Schiff, obwohl es eine fremde Flagge führt oder sich weigert, seine
 Flagge zu zeigen, in Wirklichkeit dieselbe Staatszugehörigkeit wie das
 Kriegsschiff besitzt.
 
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 2. In den in Absatz 1 vorgesehenen Fällen kann das Kriegsschiff die Berechtigung
 des Schiffes zur Flaggenführung überprüfen. Zu diesem Zweck kann es ein Boot
 unter dem Kommando eines Offiziers zu dem verdächtigen Schiff entsenden. Bleibt
@@ -2344,13 +2349,7 @@ zuständigen Behörden des Küstenstaats guten Grund zu der Annahme haben, dass
 das Schiff gegen die Gesetze und sonstigen Vorschriften dieses Staates verstossen
 hat. Diese Nacheile muss beginnen, solange sich das fremde Schiff oder eines seiner
 Boote innerhalb der inneren Gewässer, der Archipelgewässer, des Küstenmeers oder
-der Anschlusszone des nacheilenden Staates befindet, und darf ausserhalb des Küstenmeers oder der Anschlusszone nur dann fortgesetzt werden, wenn sie nicht unterbrochen wurde. Ein Schiff, das ein innerhalb des Küstenmeers oder der Anschluss44
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
-zone fahrendes fremdes Schiff zum Stoppen auffordert, muss sich zum Zeitpunkt, in
+der Anschlusszone des nacheilenden Staates befindet, und darf ausserhalb des Küstenmeers oder der Anschlusszone nur dann fortgesetzt werden, wenn sie nicht unterbrochen wurde. Ein Schiff, das ein innerhalb des Küstenmeers oder der Anschlusszone fahrendes fremdes Schiff zum Stoppen auffordert, muss sich zum Zeitpunkt, in
 dem das fremde Schiff diese Aufforderung erhält, nicht selbst innerhalb des Küstenmeers oder der Anschlusszone befinden. Befindet sich das fremde Schiff in einer
 Anschlusszone, wie sie in Artikel 33 bestimmt ist, so darf die Nacheile nur wegen
 einer Verletzung der Rechte vorgenommen werden, zu deren Schutz diese Zone
@@ -2360,12 +2359,17 @@ Anlagen auf dem Festlandsockel begangenen Verstösse gegen die Gesetze und
 sonstigen Vorschriften des Küstenstaats, die in Übereinstimmung mit diesem Übereinkommen auf die ausschliessliche Wirtschaftszone oder den Festlandsockel einschliesslich dieser Sicherheitszonen anwendbar sind.
 3. Das Recht der Nacheile endet, sobald das verfolgte Schiff das Küstenmeer seines
 eigenen oder eines dritten Staates erreicht.
-4. Die Nacheile gilt erst dann als begonnen, wenn sich das nacheilende Schiff durch
-die ihm zur Verfügung stehenden geeigneten Mittel davon überzeugt hat, dass das
-verfolgte Schiff, eines seiner Boote oder andere im Verband arbeitende Fahrzeuge,
-die das verfolgte Schiff als Mutterschiff benutzen, sich innerhalb der Grenzen des
-Küstenmeers oder gegebenenfalls innerhalb der Anschlusszone, der ausschliesslichen Wirtschaftszone oder über dem Festlandsockel befinden. Die Nacheile darf
+4. Die Nacheile gilt erst dann als begonnen, wenn sich das nacheilende Schiff
+durch die ihm zur Verfügung stehenden geeigneten Mittel davon überzeugt hat, dass
+das verfolgte Schiff, eines seiner Boote oder andere im Verband arbeitende Fahrzeuge, die das verfolgte Schiff als Mutterschiff benutzen, sich innerhalb der Grenzen
+des Küstenmeers oder gegebenenfalls innerhalb der Anschlusszone, der ausschliesslichen Wirtschaftszone oder über dem Festlandsockel befinden. Die Nacheile darf
 erst begonnen werden, nachdem ein Sicht- oder Schallsignal zum Stoppen aus einer
+45
+
+0.747.305.15
+
+Schifffahrt
+
 Entfernung gegeben wurde, in der es von dem fremden Schiff wahrgenommen
 werden kann.
 5. Das Recht der Nacheile darf nur von Kriegsschiffen oder Militärluftfahrzeugen
@@ -2394,12 +2398,6 @@ zur Untersuchung durch die zuständigen Behörden dieses Staates in einen seiner
 Häfen geleitet wurde, kann nicht allein aus dem Grund gefordert werden, dass das
 Schiff auf seiner Fahrt, weil die Umstände dies erforderlich machten, über einen Teil
 der ausschliesslichen Wirtschaftszone oder der Hohen See geleitet wurde.
-45
-
-0.747.305.15
-
-Schifffahrt
-
 8. Wurde ein Schiff ausserhalb des Küstenmeers unter Umständen gestoppt oder
 festgehalten, welche die Ausübung des Rechts der Nacheile nicht rechtfertigen, so
 ist ihm jeder dadurch erlittene Verlust oder Schaden zu ersetzen.
@@ -2420,6 +2418,12 @@ durch eine seiner Gerichtsbarkeit unterstehende Person, wenn dadurch die Telegra
 jede in gleicher Weise erfolgte Unterbrechung oder Beschädigung unterseeischer
 Rohrleitungen oder Hochspannungskabel eine strafbare Handlung ist. Diese Bestimmung gilt auch für ein Verhalten, das darauf gerichtet oder dazu geeignet ist,
 eine solche Unterbrechung oder Beschädigung herbeizuführen. Sie findet jedoch
+46
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 keine Anwendung, wenn die Unterbrechung oder Beschädigung durch Personen
 verursacht wurde, die lediglich das rechtmässige Ziel verfolgten, ihr Leben oder ihr
 Schiff zu schützen, nachdem sie alle erforderlichen Vorkehrungen zur Vermeidung
@@ -2431,10 +2435,11 @@ oder einer unterseeischen Rohrleitung durch Eigentümer
 eines anderen unterseeischen Kabels
 oder einer anderen unterseeischen Rohrleitung
 
-Jeder Staat erlässt die erforderlichen Gesetze und sonstigen Vorschriften, die vorsehen, dass die seiner Gerichtsbarkeit unterstehenden Personen, die Eigentümer eines
-unterseeischen Kabels oder einer unterseeischen Rohrleitung auf Hoher See sind und
-beim Legen oder bei der Reparatur dieses Kabels oder dieser Rohrleitung die Unterbrechung oder Beschädigung eines anderen Kabels oder einer anderen Rohrleitung
-verursachen, die dadurch entstandenen Reparaturkosten tragen.
+Jeder Staat erlässt die erforderlichen Gesetze und sonstigen Vorschriften, die vorsehen, dass die seiner Gerichtsbarkeit unterstehenden Personen, die Eigentümer
+eines unterseeischen Kabels oder einer unterseeischen Rohrleitung auf Hoher See
+sind und beim Legen oder bei der Reparatur dieses Kabels oder dieser Rohrleitung
+die Unterbrechung oder Beschädigung eines anderen Kabels oder einer anderen
+Rohrleitung verursachen, die dadurch entstandenen Reparaturkosten tragen.
 Art. 115
 
 Entschädigung für Verluste, die durch die Vermeidung der
@@ -2444,13 +2449,6 @@ Rohrleitung entstanden sind
 Jeder Staat erlässt die erforderlichen Gesetze und sonstigen Vorschriften, um sicherzustellen, dass Schiffseigentümer, die beweisen können, dass sie einen Anker, ein
 Netz oder ein anderes Fischfanggerät geopfert haben, um die Beschädigung eines
 unterseeischen Kabels oder einer unterseeischen Rohrleitung zu vermeiden, vom
-
-46
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 Eigentümer des Kabels oder der Rohrleitung entschädigt werden, sofern der Schiffseigentümer zuvor alle angemessenen Vorsichtsmassnahmen ergriffen hat.
 
 Abschnitt 2:
@@ -2475,13 +2473,18 @@ c)
 
 der Bestimmungen dieses Abschnitts.
 
+47
+
+0.747.305.15
 Art. 117
+
+Schifffahrt
 
 Pflicht der Staaten, in Bezug auf ihre Angehörigen Massnahmen
 zur Erhaltung der lebenden Ressourcen der Hohen See zu ergreifen
 
-Jeder Staat ist verpflichtet, in Bezug auf seine Angehörigen die erforderlichen Massnahmen zur Erhaltung der lebenden Ressourcen der Hohen See zu ergreifen oder
-mit anderen Staaten zu diesem Zweck zusammenzuarbeiten.
+Jeder Staat ist verpflichtet, in Bezug auf seine Angehörigen die erforderlichen Massnahmen zur Erhaltung der lebenden Ressourcen der Hohen See zu ergreifen oder mit
+anderen Staaten zu diesem Zweck zusammenzuarbeiten.
 Art. 118
 
 Zusammenarbeit der Staaten bei der Erhaltung und Bewirtschaftung
@@ -2503,15 +2506,10 @@ a)
 
 ergreifen die Staaten Massnahmen, die auf der Grundlage der besten den betreffenden Staaten zur Verfügung stehenden wissenschaftlichen Angaben darauf gerichtet sind, die Populationen befischter Arten auf einem Stand zu erhalten oder auf diesen zurückzuführen, der den grösstmöglichen Dauerertrag
 sichert, wie er sich im Hinblick auf die in Betracht kommenden Umweltund Wirtschaftsfaktoren, einschliesslich der besonderen Bedürfnisse der
-47
-
-0.747.305.15
-
-Schifffahrt
-
 Entwicklungsstaaten, ergibt, wobei die Fischereistrukturen, die gegenseitige
 Abhängigkeit der Bestände sowie alle allgemein empfohlenen internationalen Mindestnormen, gleichviel ob subregionaler, regionaler oder weltweiter
 Art, zu berücksichtigen sind;
+
 b)
 
 berücksichtigen die Staaten die Wirkung auf jene Arten, die mit den befischten Arten vergesellschaftet oder von ihnen abhängig sind, um die Populationen dieser vergesellschafteten oder abhängigen Arten über einem Stand zu
@@ -2526,7 +2524,14 @@ Staaten.
 3. Die betroffenen Staaten stellen sicher, dass durch die Erhaltungsmassnahmen und
 ihre Anwendung die Fischer irgendeines Staates weder rechtlich noch tatsächlich
 diskriminiert werden.
+
+48
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 120
+
+0.747.305.15
 
 Meeressäugetiere
 
@@ -2544,12 +2549,6 @@ und bei Flut über den Wasserspiegel hinausragt.
 2. Sofern in Absatz 3 nichts anderes vorgesehen ist, bestimmen sich das Küstenmeer, die Anschlusszone, die ausschliessliche Wirtschaftszone und der Festlandsockel einer Insel nach den für andere Landgebiete geltenden Bestimmungen dieses
 Übereinkommens.
 3. Felsen, die für die menschliche Besiedlung nicht geeignet sind oder ein wirtschaftliches Eigenleben nicht zulassen, haben keine ausschliessliche Wirtschaftszone und keinen Festlandsockel.
-
-48
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
 
 Teil IX
 Umschlossene oder halbumschlossene Meere
@@ -2579,6 +2578,12 @@ b)
 
 die Ausübung ihrer Rechte und die Erfüllung ihrer Pflichten hinsichtlich des
 Schutzes und der Bewahrung der Meeresumwelt zu koordinieren;
+
+49
+
+0.747.305.15
+
+Schifffahrt
 
 c)
 
@@ -2612,14 +2617,9 @@ c)
 bedeutet «Transitverkehr» den Transit von Personen, Gepäck, Gütern und
 Verkehrsmitteln durch das Hoheitsgebiet eines oder mehrerer Transitstaaten,
 wenn der Durchgang durch dieses Hoheitsgebiet mit oder ohne Umladen,
-Lagern, Löschen von Ladung oder Wechsel des Verkehrsmittels nur Teil ei49
-
-0.747.305.15
-
-Schifffahrt
-
-nes gesamten Weges ist, der im Hoheitsgebiet des Binnenstaats beginnt oder
+Lagern, Löschen von Ladung oder Wechsel des Verkehrsmittels nur Teil eines gesamten Weges ist, der im Hoheitsgebiet des Binnenstaats beginnt oder
 endet;
+
 d)
 
 bedeutet «Verkehrsmittel»:
@@ -2639,6 +2639,13 @@ des Transits durch das Hoheitsgebiet der Transitstaaten mit allen Verkehrsmittel
 2. Die Umstände und Einzelheiten für die Ausübung der Transitfreiheit werden
 zwischen den betreffenden Binnenstaaten und Transitstaaten durch zweiseitige,
 subregionale oder regionale Übereinkünfte vereinbart.
+
+50
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 3. Die Transitstaaten haben in Ausübung ihrer vollen Souveränität über ihr Hoheitsgebiet das Recht, alle erforderlichen Massnahmen zu ergreifen, um sicherzustellen,
 dass die in diesem Teil für die Binnenstaaten vorgesehenen Rechte und Erleichterungen in keiner Weise ihre berechtigten Interessen beeinträchtigen.
 Art. 126
@@ -2659,14 +2666,7 @@ diesem Verkehr erhoben werden.
 Verkehrsmittel und anderen Einrichtungen unterliegen keinen höheren Steuern oder
 sonstigen Abgaben als denjenigen, die für die Benutzung von Verkehrsmitteln des
 Transitstaats erhoben werden.
-
-50
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 128
-
-0.747.305.15
 
 Freizonen und andere Zollerleichterungen
 
@@ -2690,7 +2690,13 @@ oder sonstigen Schwierigkeiten technischer Art im Transitverkehr
 oder sonstige Schwierigkeiten technischer Art im Transitverkehr zu vermeiden.
 2. Falls solche Verzögerungen oder Schwierigkeiten auftreten, arbeiten die zuständigen Behörden der betreffenden Transitstaaten und Binnenstaaten zusammen, um
 sie zügig zu beheben.
+
+51
+
+0.747.305.15
 Art. 131
+
+Schifffahrt
 
 Gleichbehandlung in Seehäfen
 
@@ -2718,12 +2724,7 @@ a)
 bedeutet «Ressourcen» alle festen, flüssigen oder gasförmigen mineralischen
 Ressourcen in situ, die sich im Gebiet auf oder unter dem Meeresboden befinden, einschliesslich polymetallischer Knollen;
 
-51
-
-0.747.305.15
 b)
-
-Schifffahrt
 
 werden Ressourcen, die aus dem Gebiet gewonnen worden sind, als «Mineralien» bezeichnet.
 
@@ -2744,6 +2745,12 @@ Rechtsstatus der Gewässer und des Luftraums über dem Gebiet
 
 Weder dieser Teil noch die auf Grund seiner Bestimmungen gewährten oder ausgeübten Rechte berühren den Rechtsstatus der Gewässer über dem Gebiet oder des
 Luftraums über ihnen.
+
+52
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
 
 Abschnitt 2: Für das Gebiet geltende Grundsätze
 Art. 136
@@ -2766,14 +2773,7 @@ werden.
 3. Ein Staat oder eine natürliche oder juristische Person kann Rechte in Bezug auf
 die aus dem Gebiet gewonnenen Mineralien nur in Übereinstimmung mit diesem
 Teil beanspruchen, erwerben oder ausüben. Auf andere Weise beanspruchte, erworbene oder ausgeübte Rechte werden nicht anerkannt.
-
-52
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 138
-
-0.747.305.15
 
 Allgemeines Verhalten der Staaten in Bezug auf das Gebiet
 
@@ -2796,8 +2796,13 @@ Vertragsstaat oder eine internationale Organisation für einen Schaden, der auf 
 Versäumnis zurückzuführen ist, die ihnen aus diesem Teil erwachsenden Verantwortlichkeiten zu erfüllen; Vertragsstaaten oder internationale Organisationen, die
 gemeinsam handeln, haften gesamtschuldnerisch. Ein Vertragsstaat haftet jedoch
 nicht für einen Schaden, der durch Nichteinhaltung dieses Teiles durch eine von ihm
-nach Artikel 153 Absatz 2 Buchstabe b befürwortete Person verursacht wurde,
-sofern der Vertragsstaat alle notwendigen und angemessenen Massnahmen ergriffen
+53
+
+0.747.305.15
+
+Schifffahrt
+
+nach Artikel 153 Absatz 2 Buchstabe b befürwortete Person verursacht wurde, sofern der Vertragsstaat alle notwendigen und angemessenen Massnahmen ergriffen
 hat, um die wirksame Einhaltung nach Artikel 153 Absatz 4 und Anlage III Artikel 4
 Absatz 4 zu gewährleisten.
 3. Vertragsstaaten, die Mitglied internationaler Organisationen sind, ergreifen
@@ -2816,13 +2821,7 @@ erlangt haben.
 2. Die Behörde sorgt mit Hilfe geeigneter Mechanismen in Übereinstimmung mit
 Artikel 160 Absatz 2 Buchstabe f Ziffer i auf der Grundlage der Nichtdiskriminierung für die gerechte Verteilung der finanziellen und der sonstigen wirtschaftlichen
 Vorteile, die aus Tätigkeiten im Gebiet stammen.
-
-53
-
-0.747.305.15
 Art. 141
-
-Schifffahrt
 
 Nutzung des Gebiets für ausschliesslich friedliche Zwecke
 
@@ -2843,6 +2842,12 @@ Ressourcen führen können, die sich im Bereich nationaler Hoheitsbefugnisse bef
 berühren nicht das Recht der Küstenstaaten, die gegebenenfalls notwendigen, mit
 Teil XII übereinstimmenden Massnahmen zur Verhütung, Verringerung oder Beseitigung einer ernsten und unmittelbar bevorstehenden Gefahr zu ergreifen, die ihre
 Küste oder damit zusammenhängende Interessen bedroht und durch vorhandene
+54
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 oder drohende Verschmutzung oder durch sonstige gefährliche Vorfälle entsteht, die
 sich aus Tätigkeiten im Gebiet ergeben oder durch sie verursacht werden.
 Art. 143
@@ -2858,9 +2863,6 @@ Behörde fördert und ermutigt die Durchführung wissenschaftlicher Meeresforsch
 im Gebiet; sie koordiniert und verbreitet die verfügbaren Ergebnisse dieser Forschungen und Analysen.
 3. Die Vertragsstaaten können wissenschaftliche Meeresforschung im Gebiet durchführen. Sie fördern die internationale Zusammenarbeit bei der wissenschaftlichen
 Meeresforschung im Gebiet:
-
-54
-
 a)
 
 indem sie sich an internationalen Programmen beteiligen und die Zusammenarbeit bei der wissenschaftlichen Meeresforschung durch Personal verschiedener Länder und der Behörde ermutigen;
@@ -2870,18 +2872,11 @@ b)
 indem sie dafür sorgen, dass durch die Behörde oder gegebenenfalls durch
 sonstige internationale Organisationen Programme zum Nutzen der Entwicklungsstaaten und der technisch weniger entwickelten Staaten ausgearbeitet
 werden, um:
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
-i)
-ii)
-
-deren Forschungspotential zu stärken,
-deren Personal und das Personal der Behörde im Bereich der Technik
+i) deren Forschungspotential zu stärken,
+ii) deren Personal und das Personal der Behörde im Bereich der Technik
 und Anwendung der Forschung zu schulen,
 iii) den Einsatz von deren befähigtem Personal bei der Forschung im Gebiet zu fördern;
+
 c)
 
 indem sie die verfügbaren Ergebnisse der Forschungen und Analysen über
@@ -2903,7 +2898,15 @@ b)
 die Weitergabe dieser Technologie und dieser wissenschaftlichen Kenntnisse
 an Entwicklungsstaaten zu fördern und zu ermutigen, damit alle Vertragsstaaten daraus Nutzen ziehen können.
 
-2. Zu diesem Zweck arbeiten die Behörde und die Vertragsstaaten bei der Förderung der Weitergabe von Technologie und wissenschaftlichen Kenntnissen betreffend Tätigkeiten im Gebiet zusammen, damit das Unternehmen und alle Vertragsstaaten daraus Nutzen ziehen können. Sie veranlassen und fördern insbesondere:
+2. Zu diesem Zweck arbeiten die Behörde und die Vertragsstaaten bei der Förderung der Weitergabe von Technologie und wissenschaftlichen Kenntnissen betref-
+
+55
+
+0.747.305.15
+
+Schifffahrt
+
+fend Tätigkeiten im Gebiet zusammen, damit das Unternehmen und alle Vertragsstaaten daraus Nutzen ziehen können. Sie veranlassen und fördern insbesondere:
 a)
 
 Programme zur Weitergabe von Technologie an das Unternehmen und an
@@ -2928,13 +2931,8 @@ a)
 die Verschmutzung und sonstige Gefahren für die Meeresumwelt, einschliesslich der Küste, sowie Störungen des ökologischen Gleichgewichts
 der Meeresumwelt zu verhüten, zu verringern und zu überwachen, wobei
 insbesondere auf die Notwendigkeit zu achten ist, die Meeresumwelt vor
-55
-
-0.747.305.15
-
-Schifffahrt
-
 schädlichen Auswirkungen von Tätigkeiten wie Bohr-, Dresch- und Baggerarbeiten, Abfallbeseitigung, Errichtung, Betrieb oder Unterhaltung von Anlagen, Rohrleitungen und sonstigen mit diesen Tätigkeiten im Zusammenhang stehenden Geräten zu schützen;
+
 b)
 
 die natürlichen Ressourcen des Gebiets zu schützen und zu erhalten sowie
@@ -2953,11 +2951,20 @@ in der Meeresumwelt
 
 1. Bei Tätigkeiten im Gebiet ist auf andere Tätigkeiten in der Meeresumwelt in
 angemessener Weise Rücksicht zu nehmen.
+
+56
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 2. Die für Tätigkeiten im Gebiet benutzten Anlagen müssen folgenden Bedingungen
 genügen:
 a)
 
-Die Anlagen werden nur in Übereinstimmung mit diesem Teil und vorbehaltlich der Regeln, Vorschriften und Verfahren der Behörde errichtet, aufgestellt und entfernt. Ihre Errichtung, Aufstellung und Entfernung sind ordnungsgemäss bekannt zu machen, und es sind fest angebrachte Warneinrichtungen zu unterhalten, die auf das Vorhandensein der Anlagen hinweisen.
+Die Anlagen werden nur in Übereinstimmung mit diesem Teil und vorbehaltlich der Regeln, Vorschriften und Verfahren der Behörde errichtet,
+aufgestellt und entfernt. Ihre Errichtung, Aufstellung und Entfernung sind
+ordnungsgemäss bekannt zu machen, und es sind fest angebrachte Warneinrichtungen zu unterhalten, die auf das Vorhandensein der Anlagen hinweisen.
 
 b)
 
@@ -2982,13 +2989,7 @@ Küstenmeers, der ausschliesslichen Wirtschaftszone oder des Festlandsockels.
 
 3. Bei anderen Tätigkeiten in der Meeresumwelt ist auf die Tätigkeiten im Gebiet in
 angemessener Weise Rücksicht zu nehmen.
-56
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 148
-
-0.747.305.15
 
 Teilnahme von Entwicklungsstaaten an Tätigkeiten im Gebiet
 
@@ -3006,6 +3007,12 @@ werden zum Nutzen der gesamten Menschheit bewahrt oder verwendet, wobei die
 Vorzugsrechte des Ursprungsstaats oder -lands, des Staates des kulturellen Ursprungs oder des Staates des historischen oder archäologischen Ursprungs besonders
 zu beachten sind.
 
+57
+
+0.747.305.15
+
+Schifffahrt
+
 Abschnitt 3: Erschliessung der Ressourcen im Gebiet
 Art. 150
 
@@ -3014,6 +3021,9 @@ Leitsätze für die Tätigkeiten im Gebiet
 Die Tätigkeiten im Gebiet werden, wie in diesem Teil ausdrücklich vorgesehen, so
 ausgeübt, dass sie die gesunde Entwicklung der Weltwirtschaft und das ausgewogene Wachstum des Welthandels begünstigen und die internationale Zusammenarbeit mit dem Ziel einer umfassenden Entwicklung aller Länder, insbesondere der
 Entwicklungsstaaten, fördern, und um Folgendes sicherzustellen:
+
+58
+
 a)
 
 die Erschliessung der Ressourcen des Gebiets;
@@ -3042,11 +3052,6 @@ f)
 
 die Förderung gerechter und stabiler, für Erzeuger lohnender und für Verbraucher angemessener Preise sowohl für die aus dem Gebiet als auch aus
 anderen Vorkommen stammenden Mineralien und die Förderung eines langfristigen Gleichgewichts zwischen Angebot und Nachfrage;
-57
-
-0.747.305.15
-
-Schifffahrt
 
 g)
 
@@ -3070,7 +3075,11 @@ Marktzugangsbedingungen für die Einfuhr der aus den Ressourcen des Gebiets erze
 erzeugten Rohstoffe, die nicht günstiger als die für Einfuhren aus anderen
 Vorkommen geltenden günstigsten Bedingungen sein dürfen.
 
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 151
+
+0.747.305.15
 
 Leitsätze für die Produktion
 
@@ -3104,17 +3113,10 @@ Weise, die mit den Bedingungen geltender Verträge und bestätigter Arbeitsplän
 
 2. a)
 
-Während der in Absatz 3 bezeichneten Übergangszeit kann die kommerzielle Produktion nach einem bestätigten Arbeitsplan erst dann aufgenommen werden, wenn der Unternehmer bei der Behörde eine Produktionsgenehmigung beantragt und von ihr erhalten hat. Die Produktionsgenehmi-
-
-58
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
-gungen dürfen höchstens fünf Jahre vor der nach dem Arbeitsplan beabsichtigten Aufnahme der kommerziellen Produktion beantragt oder erteilt werden, es sei denn, die Regeln, Vorschriften und Verfahren der Behörde
-schreiben unter Berücksichtigung der Art und des zeitlichen Ablaufs des
+Während der in Absatz 3 bezeichneten Übergangszeit kann die kommerzielle Produktion nach einem bestätigten Arbeitsplan erst dann aufgenommen werden, wenn der Unternehmer bei der Behörde eine Produktionsgenehmigung beantragt und von ihr erhalten hat. Die Produktionsgenehmigungen dürfen höchstens fünf Jahre vor der nach dem Arbeitsplan
+beabsichtigten Aufnahme der kommerziellen Produktion beantragt oder erteilt werden, es sei denn, die Regeln, Vorschriften und Verfahren der Behörde schreiben unter Berücksichtigung der Art und des zeitlichen Ablaufs des
 Vorhabens eine andere Frist vor.
+
 b)
 
 In dem Antrag auf Produktionsgenehmigung gibt der Unternehmer die jährliche Nickelmenge an, mit deren Gewinnung im Rahmen des bestätigten Arbeitsplans gerechnet wird. Der Antrag enthält eine Aufstellung der Kosten,
@@ -3124,6 +3126,12 @@ so hinreichend berechnet sind, dass er die kommerzielle Produktion zum beabsicht
 c)
 
 Für die Zwecke der Buchstaben a und b legt die Behörde in Übereinstimmung mit Anlage III Artikel 17 geeignete Leistungsanforderungen fest.
+
+59
+
+0.747.305.15
+
+Schifffahrt
 
 d)
 
@@ -3157,15 +3165,9 @@ aus der Summe:
 i) des Unterschieds zwischen den nach Buchstabe b berechneten Trendlinienwerten des Nickelverbrauchs des Jahres, das dem Anlauf der ersten kommerziellen Produktion unmittelbar vorausgeht, und des Jahres,
 das dem Beginn der Übergangszeit unmittelbar vorausgeht; und
 ii) von 60 Prozent des Unterschieds zwischen den nach Buchstabe b berechneten Trendlinienwerten des Nickelverbrauchs des Jahres, für das
-
-59
-
-0.747.305.15
-
-Schifffahrt
-
 die Produktionsgenehmigung beantragt wird, und des Jahres, das dem
 Anlauf der ersten kommerziellen Produktion unmittelbar vorausgeht.
+
 b)
 
 Im Sinne des Buchstabens a:
@@ -3177,10 +3179,16 @@ bezeichnet;
 ii) liegt die jährliche Steigungsrate der ursprünglichen Trendlinie unter
 3 Prozent, so verläuft die zur Festlegung der Mengen nach Buchstabe a
 verwendete Trendlinie stattdessen durch die ursprüngliche Trendlinie
+
+60
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 bei dem Wert für das erste Jahr des betreffenden Zeitabschnitts von
 15 Jahren und steigt jährlich um 3 Prozent; allerdings darf die für irgendein Jahr der Übergangszeit festgelegte Produktionshöchstgrenze in
 keinem Fall den Unterschied zwischen dem ursprünglichen Trendinienwert für das betreffende Jahr und dem ursprünglichen Trendlinienwert für das Jahr unmittelbar vor Beginn der Übergangszeit überschreiten.
-
 5. Die Behörde behält dem Unternehmen für dessen Anfangsproduktion eine Menge
 von 38 000 metrischen Tonnen Nickel aus der nach Absatz 4 errechneten verfügbaren Produktionshöchstgrenze vor.
 6. a)
@@ -3203,12 +3211,6 @@ im Rahmen der Produktionshöchstgrenze jedes beliebigen Jahres der Übergangszei
 keinem Arbeitsplan eine Produktionsmenge von mehr als 46 500 metrischen
 Tonnen Nickel im Jahr.
 
-60
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 7. Die Produktionsmengen anderer Metalle wie Kupfer, Kobalt und Mangan, die
 aus den im Rahmen einer Produktionsgenehmigung gewonnenen polymetallischen
 Knollen stammen, sollen nicht grösser sein als diejenigen, die erzeugt worden wären, wenn der Unternehmer aus diesen Knollen die nach diesem Artikel berechnete
@@ -3223,6 +3225,12 @@ Streitbeilegungsverfahren dieser Übereinkünfte in Anspruch.
 9. Die Behörde ist befugt, die Produktionsmenge der Mineralien aus dem Gebiet,
 die nicht aus polymetallischen Knollen stammen, zu geeigneten Bedingungen und
 nach geeigneten Methoden durch Vorschriften nach Artikel 161 Absatz 8 zu beschränken.
+61
+
+0.747.305.15
+
+Schifffahrt
+
 10. Auf Empfehlung des Rates, die sich auf Gutachten der Kommission für wirtschaftliche Planung stützt, errichtet die Versammlung ein System für Ausgleichszahlungen oder ergreift sonstige die wirtschaftliche Anpassung erleichternde Hilfsmassnahmen, einschliesslich Zusammenarbeit mit Spezialorganisationen und
 anderen internationalen Organisationen, zur Unterstützung von Entwicklungsländern, die ernste nachteilige Auswirkungen auf ihre Ausfuhreinnahmen oder ihre
 Wirtschaft aus einem Rückgang des Preises für das betroffene Mineral oder der
@@ -3244,12 +3252,6 @@ System der Erforschung und Ausbeutung
 Menschheit in Übereinstimmung mit diesem Artikel und mit den sonstigen einschlägigen Bestimmungen dieses Teiles und der einschlägigen Anlagen sowie mit den
 Regeln, Vorschriften und Verfahren der Behörde organisiert, ausgeübt und überwacht.
 2. Die Tätigkeiten im Gebiet werden nach Massgabe des Absatzes 3 ausgeübt:
-61
-
-0.747.305.15
-
-Schifffahrt
-
 a)
 
 vom Unternehmen; und
@@ -3264,6 +3266,13 @@ welche die in diesem Teil und in Anlage III genannten Voraussetzungen erfüllt.
 durch die Rechts- und Fachkommission vom Rat bestätigt worden ist. Bei Tätigkeiten, die im Gebiet mit Genehmigung der Behörde von den in Absatz 2 Buchstabe b
 bezeichneten Rechtsträgern ausgeübt werden, erhält der Arbeitsplan in Übereinstimmung mit Anlage III Artikel 3 die Form eines Vertrags. Diese Verträge können
 gemeinschaftliche Vereinbarungen nach Anlage III Artikel 11 vorsehen.
+
+62
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 4. Die Behörde übt die erforderliche Kontrolle über die Tätigkeiten im Gebiet aus,
 um die Einhaltung der einschlägigen Bestimmungen dieses Teiles und der betreffenden Anlagen sowie der Regeln, Vorschriften und Verfahren der Behörde und der in
 Übereinstimmung mit Absatz 3 bestätigten Arbeitspläne zu gewährleisten. Die
@@ -3291,12 +3300,6 @@ Art. 155
 Die Überprüfungskonferenz
 
 1. 15 Jahre nach dem 1. Januar des Jahres, in dem die erste kommerzielle Produktion auf Grund eines bestätigten Arbeitsplans aufgenommen wurde, beruft die Versammlung eine Konferenz zur Überprüfung derjenigen Bestimmungen dieses Teiles
-62
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 und der betreffenden Anlagen ein, die das System der Erforschung und Ausbeutung
 der Ressourcen des Gebiets regeln. Die Überprüfungskonferenz prüft im Einzelnen
 angesichts der während dieser Zeit gesammelten Erfahrungen:
@@ -3316,6 +3319,12 @@ c)
 ob die Erschliessung und Nutzung des Gebiets und seiner Ressourcen so
 durchgeführt wurden, dass sie die gesunde Entwicklung der Weltwirtschaft
 und ein ausgewogenes Wachstum des Welthandels begünstigen;
+
+63
+
+0.747.305.15
+
+Schifffahrt
 
 d)
 
@@ -3351,15 +3360,15 @@ Konsens zu erreichen, erschöpft sind.
 erzielt, so kann sie während der folgenden zwölf Monate mit Dreiviertelmehrheit der
 Vertragsstaaten beschliessen, die von ihr für notwendig und zweckmässig erachteten
 Änderungen zur Abwandlung oder Modifikation des Systems anzunehmen und den
-63
-
-0.747.305.15
-
-Schifffahrt
-
 Vertragsstaaten zur Ratifikation oder zum Beitritt vorzulegen. Diese Änderungen
 treten für alle Vertragsstaaten zwölf Monate nach Hinterlegung der Ratifikationsoder Beitrittsurkunden durch drei Viertel der Vertragsstaaten in Kraft.
 5. Änderungen, die von der Überprüfungskonferenz nach diesem Artikel angenommen werden, berühren nicht auf Grund bestehender Verträge erworbene Rechte.
+
+64
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
 
 Abschnitt 4: Die Behörde
 Unterabschnitt A: Allgemeine Bestimmungen
@@ -3395,15 +3404,16 @@ Organe der Behörde
 
 1. Als Hauptorgane der Behörde werden hiermit eine Versammlung, ein Rat und ein
 Sekretariat gebildet.
-64
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 2. Als Organ, durch das die Behörde die in Artikel 170 Absatz 1 genannten Aufgaben wahrnimmt, wird hiermit das Unternehmen gegründet.
 3. In Übereinstimmung mit diesem Teil können die für notwendig befundenen
 Nebenorgane gebildet werden.
+
+65
+
+0.747.305.15
+
+Schifffahrt
+
 4. Jedes Hauptorgan der Behörde und das Unternehmen sind für die Wahrnehmung
 der ihnen übertragenen Befugnisse und Aufgaben verantwortlich. Bei der Wahrnehmung dieser Befugnisse und Aufgaben vermeidet jedes Organ Handlungen,
 welche die Wahrnehmung der besonderen Befugnisse und Aufgaben, die einem
@@ -3438,17 +3448,17 @@ anderes beschliesst.
 den Beschluss darüber, ob über diese Frage abgestimmt werden soll, um höchstens
 fünf Kalendertage verschieben; er ist dazu verpflichtet, wenn mindestens ein Fünftel
 der Mitglieder der Versammlung darum ersucht. Diese Regel darf auf dieselbe Frage
-65
-
-0.747.305.15
-
-Schifffahrt
-
 nur einmal angewendet werden; ihre Anwendung darf nicht dazu führen, dass die
 Frage über das Ende der Tagung hinaus verschoben wird.
 10. Liegt dem Präsidenten ein von mindestens einem Viertel der Mitglieder der
 Behörde unterstützter schriftlicher Antrag auf Einholung eines Gutachtens darüber
 vor, ob ein der Versammlung in einer Angelegenheit vorliegender Vorschlag mit
+66
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 diesem Übereinkommen vereinbar ist, so ersucht die Versammlung die Kammer für
 Meeresbodenstreitigkeiten des Internationalen Seegerichtshofs um ein Gutachten
 dazu und vertagt die Abstimmung über diesen Vorschlag, bis ein Gutachten der
@@ -3464,9 +3474,6 @@ besteht, gilt als oberstes Organ der Behörde, dem gegenüber die anderen Haupto
 Bestimmungen des Übereinkommens allgemeine Leitsätze zu allen Fragen oder
 Angelegenheiten aufzustellen, die in die Zuständigkeit der Behörde fallen.
 2. Die Versammlung hat ausserdem folgende Befugnisse und Aufgaben:
-
-66
-
 a)
 
 Sie wählt die Mitglieder des Rates in Übereinstimmung mit Artikel 161;
@@ -3502,20 +3509,22 @@ der sonstigen wirtschaftlichen Vorteile, die aus Tätigkeiten im Gebiet
 stammen, sowie für die Zahlungen und Leistungen nach Artikel 82,
 wobei die Interessen und Bedürfnisse der Entwicklungsstaaten und der
 Völker, die noch nicht die volle Unabhängigkeit oder einen sonstigen
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-ii)
-
-0.747.305.15
-
 Status der Selbstregierung erlangt haben, besondere Berücksichtigung
 finden. Genehmigt die Versammlung die Empfehlungen des Rates
 nicht, so verweist sie diese an den Rat zurück, damit dieser sie im Lichte der von der Versammlung geäusserten Meinungen erneut prüft,
+
+67
+
+0.747.305.15
+ii)
+
+Schifffahrt
+
 sie prüft und genehmigt die vom Rat nach Artikel 162 Absatz 2 Buchstabe o Ziffer ii vorläufig angenommenen Regeln, Vorschriften und
-Verfahren der Behörde sowie diesbezügliche Änderungen. Diese Regeln, Vorschriften und Verfahren betreffen die Prospektion, Erforschung und Ausbeutung im Gebiet, die Verwaltung der Finanzen und
-die innere Verwaltung der Behörde sowie, auf Empfehlung des Verwaltungsrats des Unternehmens, die Weitergabe finanzieller Mittel vom
-Unternehmen an die Behörde;
+Verfahren der Behörde sowie diesbezügliche Änderungen. Diese Regeln, Vorschriften und Verfahren betreffen die Prospektion, Erforschung und Ausbeutung im Gebiet, die Verwaltung der Finanzen
+und die innere Verwaltung der Behörde sowie, auf Empfehlung des
+Verwaltungsrats des Unternehmens, die Weitergabe finanzieller Mittel
+vom Unternehmen an die Behörde;
 
 g)
 
@@ -3552,15 +3561,15 @@ oder ergreift sonstige die wirtschaftliche Anpassung erleichternde Hilfsmassnahm
 m) sie suspendiert die Ausübung der Rechte und Vorrechte aus der Mitgliedschaft nach Artikel 185;
 n)
 
+68
+
 sie erörtert Fragen oder Angelegenheiten innerhalb des Zuständigkeitsbereichs der Behörde und entscheidet entsprechend der Befugnis- und Aufgabenverteilung unter den Organen der Behörde, welches dieser Organe sich
 mit Fragen oder Angelegenheiten befassen soll, die nicht ausdrücklich einem
 bestimmten Organ übertragen sind.
 
-67
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 Unterabschnitt C: Der Rat
 Art. 161
@@ -3608,9 +3617,6 @@ folgenden: Afrika, Asien, (sozialistisches) Osteuropa, Lateinamerika sowie
 Westeuropa und andere Staaten.
 
 2. Bei der Wahl der Mitglieder des Rates nach Absatz 1 gewährleistet die Versammlung:
-
-68
-
 a)
 
 dass die Binnenstaaten und geographisch benachteiligten Staaten in einem
@@ -3621,12 +3627,12 @@ b)
 dass die Küstenstaaten, insbesondere Entwicklungsstaaten, die nicht unter
 Absatz 1 Buchstabe a, b, c oder d fallen, in einem Umfang vertreten sind,
 der ihrer Vertretung in der Versammlung in angemessener Weise entspricht;
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-c)
+69
 
 0.747.305.15
+c)
+
+Schifffahrt
 
 dass jede Gruppe von Vertragsstaaten, die im Rat vertreten sein muss, durch
 die Mitglieder vertreten ist, die gegebenenfalls von dieser Gruppe benannt
@@ -3654,9 +3660,10 @@ Beschlüsse über Sachfragen hinsichtlich des Artikels 162 Absatz 2 Buchstaben f
 c)
 
 Beschlüsse über Sachfragen hinsichtlich der folgenden Bestimmungen bedürfen einer Dreiviertelmehrheit der anwesenden und abstimmenden Mitglieder, wobei diese Mehrheit eine Mehrheit der Mitglieder des Rates einschliessen muss: Artikel 162 Absatz 1; Artikel 162 Absatz 2 Buchstaben a,
-b, c, d, e, l, q, r, s und t; Buchstabe u im Fall der Nichteinhaltung durch einen Vertragsnehmer oder durch einen ihn befürwortenden Staat; Buchstabe
-w, vorausgesetzt, dass die hiernach erteilten Anordnungen nicht länger als
-30 Tage verbindlich sind, sofern sie nicht durch einen Beschluss nach Buchstabe d bestätigt werden; Artikel 162 Absatz 2 Buchstaben x, y und z; Artikel 163 Absatz 2; Artikel 174 Absatz 3; Anlage IV Artikel 11.
+b, c, d, e, l, q, r, s und t; Buchstabe u im Fall der Nichteinhaltung durch einen Vertragsnehmer oder durch einen ihn befürwortenden Staat; Buchstabe w, vorausgesetzt, dass die hiernach erteilten Anordnungen nicht länger
+als 30 Tage verbindlich sind, sofern sie nicht durch einen Beschluss nach
+Buchstabe d bestätigt werden; Artikel 162 Absatz 2 Buchstaben x, y und z;
+Artikel 163 Absatz 2; Artikel 174 Absatz 3; Anlage IV Artikel 11.
 
 d)
 
@@ -3671,12 +3678,14 @@ Vorschlags beim Rat stellt der Präsident des Rates fest, ob gegen die Annahme d
 innerhalb von drei Tagen, nachdem er die Feststellung getroffen hat, einen
 aus höchstens neun Mitgliedern des Rates bestehenden Vergleichsausschuss
 ein, dessen Vorsitz er selbst wahrnimmt, um die Meinungsverschiedenheiten
-zu beseitigen und einen Vorschlag auszuarbeiten, der durch Konsens angenommen werden kann. Der Ausschuss führt seine Arbeit zügig durch und erstattet dem Rat innerhalb von 14 Tagen nach seiner Einsetzung Bericht. Ist
-69
+zu beseitigen und einen Vorschlag auszuarbeiten, der durch Konsens angenommen werden kann. Der Ausschuss führt seine Arbeit zügig durch und
+erstattet dem Rat innerhalb von 14 Tagen nach seiner Einsetzung Bericht. Ist
+
+70
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 es dem Ausschuss nicht möglich, einen Vorschlag zu empfehlen, der durch
 Konsens angenommen werden kann, so legt er in seinem Bericht die Gründe
@@ -3708,9 +3717,6 @@ diesem Übereinkommen und den von der Versammlung aufgestellten allgemeinen
 Leitsätzen die von der Behörde zu befolgenden besonderen Leitsätze zu allen Fragen
 oder Angelegenheiten aufzustellen, die in die Zuständigkeit der Behörde fallen.
 2. Ausserdem nimmt der Rat folgende Aufgaben wahr:
-
-70
-
 a)
 
 Er überwacht und koordiniert die Durchführung der Bestimmungen dieses
@@ -3733,9 +3739,11 @@ Bei der Zusammensetzung der Nebenorgane ist vor allem auf die Notwendigkeit Gewi
 die auf den von diesen Organen bearbeiteten Fachgebieten sachkundig sind,
 wobei dem Grundsatz der gerechten geographischen Verteilung und den besonderen Interessen gebührend Rechnung zu tragen ist.
 
-Seerechtsübereinkommen der Vereinten Nationen
+71
 
 0.747.305.15
+
+Schifffahrt
 
 e)
 
@@ -3791,12 +3799,13 @@ notwendigen und geeigneten Massnahmen nach Artikel 150 Buchstabe h
 zum Schutz vor den dort genannten nachteiligen wirtschaftlichen Auswirkungen.
 n)
 
+72
+
 Er richtet auf der Grundlage eines Gutachtens der Kommission für wirtschaftliche Planung Empfehlungen an die Versammlung hinsichtlich eines
-71
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 Systems für Ausgleichszahlungen oder sonstiger die wirtschaftliche Anpassung erleichternder Hilfsmassnahmen, wie in Artikel 151 Absatz 10 vorgesehen.
 o)
@@ -3804,8 +3813,6 @@ o)
 i)
 
 ii)
-
-72
 
 Er empfiehlt der Versammlung Regeln, Vorschriften und Verfahren für
 eine gerechte Verteilung der finanziellen und der sonstigen wirtschaftlichen Vorteile, die aus Tätigkeiten im Gebiet stammen, sowie für die
@@ -3852,16 +3859,16 @@ u)
 Er leitet im Namen der Behörde in Fällen der Nichteinhaltung Verfahren vor
 der Kammer für Meeresbodenstreitigkeiten ein.
 
-v)
-
-Er teilt der Versammlung die Entscheidung mit, die von der nach Buchstabe u angerufenen Kammer für Meeresbodenstreitigkeiten getroffen wur-
-
-Seerechtsübereinkommen der Vereinten Nationen
+73
 
 0.747.305.15
+v)
 
-de, und gibt die von ihm für notwendig gehaltenen Empfehlungen über zu
+Schifffahrt
+
+Er teilt der Versammlung die Entscheidung mit, die von der nach Buchstabe u angerufenen Kammer für Meeresbodenstreitigkeiten getroffen wurde, und gibt die von ihm für notwendig gehaltenen Empfehlungen über zu
 ergreifende Massnahmen.
+
 w) Er erlässt Anordnungen für Notfälle, darunter gegebenenfalls Anordnungen
 zur Unterbrechung oder Änderung von Arbeiten, um schwere Schäden für
 die Meeresumwelt zu verhüten, die durch Tätigkeiten im Gebiet verursacht
@@ -3906,15 +3913,15 @@ Vertragsstaaten Kandidaten, die ein Höchstmass an fachlicher Eignung und Ehrenh
 gerechten geographischen Verteilung und der Vertretung besonderer Interessen
 gebührend Rechnung zu tragen.
 5. Jeder Vertragsstaat darf nur einen Kandidaten für dieselbe Kommission vorschlagen. Keine Person darf in mehr als eine Kommission gewählt werden.
-6. Die Mitglieder der Kommissionen werden für die Dauer von fünf Jahren gewählt.
-Sie können für eine weitere Amtszeit wieder gewählt werden.
 
-73
+74
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
-Schifffahrt
-
+6. Die Mitglieder der Kommissionen werden für die Dauer von fünf Jahren gewählt.
+Sie können für eine weitere Amtszeit wieder gewählt werden.
 7. Wenn ein Mitglied einer Kommission vor Ablauf seiner Amtszeit stirbt, dienstunfähig wird oder zurücktritt, wählt der Rat ein Mitglied, das derselben geographischen Region oder derselben Interessengruppe angehört, für die verbleibende Amtszeit seines Vorgängers.
 8. Die Mitglieder der Kommissionen dürfen an einer Tätigkeit im Zusammenhang
 mit der Erforschung und Ausbeutung im Gebiet nicht finanziell beteiligt sein. Vorbehaltlich ihrer Verpflichtungen gegenüber den Kommissionen, in denen sie tätig
@@ -3947,9 +3954,6 @@ müssen mindestens zwei Mitglieder aus Entwicklungsstaaten angehören, deren
 Wirtschaft in hohem Masse von der Ausfuhr der aus dem Gebiet gewinnbaren
 Mineraliengruppen abhängig ist.
 2. Die Kommission:
-
-74
-
 a)
 
 schlägt auf Ersuchen des Rates Massnahmen vor, um die nach diesem Übereinkommen gefassten Beschlüsse über Tätigkeiten im Gebiet durchzuführen;
@@ -3957,13 +3961,13 @@ schlägt auf Ersuchen des Rates Massnahmen vor, um die nach diesem Übereinkomme
 b)
 
 überprüft Entwicklungstendenzen und Faktoren, die Angebot, Nachfrage
-und Preise der Mineralien beeinflussen, die aus dem Gebiet gewonnen werden können, wobei auf die Interessen sowohl der Einfuhr- als auch der Aus-
-
-Seerechtsübereinkommen der Vereinten Nationen
+und Preise der Mineralien beeinflussen, die aus dem Gebiet gewonnen wer75
 
 0.747.305.15
 
-fuhrländer, vor allem jedoch der Entwicklungsstaaten unter ihnen, Rücksicht
+Schifffahrt
+
+den können, wobei auf die Interessen sowohl der Einfuhr- als auch der Ausfuhrländer, vor allem jedoch der Entwicklungsstaaten unter ihnen, Rücksicht
 zu nehmen ist;
 c)
 
@@ -3989,6 +3993,9 @@ Zusammenhang stehenden Fachgebieten besitzen. Der Rat trägt nach Kräften dafü
 Sorge, dass unter den Mitgliedern der Kommission alle erforderlichen Fähigkeiten
 vertreten sind.
 2. Die Kommission:
+
+76
+
 a)
 
 gibt auf Ersuchen des Rates Empfehlungen hinsichtlich der Wahrnehmung
@@ -4021,11 +4028,9 @@ arbeitet die in Artikel 162 Absatz 2 Buchstabe o genannten Regeln, Vorschriften 
 sie alle massgeblichen Faktoren, einschliesslich von Einschätzungen der
 Auswirkungen von Tätigkeiten im Gebiet auf die Umwelt;
 
-75
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 g)
 
@@ -4075,11 +4080,11 @@ die notwendige Auswahl unter den Antragstellern um Produktionsgenehmigungen in �
 die Mitglieder der Kommission bei der Durchführung ihrer Kontroll- und Überwachungsaufgaben von einem Vertreter dieses Vertragsstaats oder dieser anderen
 betroffenen Partei begleitet.
 
-76
-
-Seerechtsübereinkommen der Vereinten Nationen
+77
 
 0.747.305.15
+
+Schifffahrt
 
 Unterabschnitt D: Das Sekretariat
 Art. 166
@@ -4121,11 +4126,11 @@ Verstoss eines Mitglieds des Personals gegen seine Pflichten wird nach den Regel
 Vorschriften und Verfahren der Behörde dem zuständigen Verwaltungsgericht
 unterbreitet.
 2. Der Generalsekretär und das Personal dürfen an einer Tätigkeit im Zusammenhang mit der Erforschung und Ausbeutung im Gebiet nicht finanziell beteiligt sein. Vorbehaltlich ihrer Verpflichtungen gegenüber der Behörde dürfen sie,
-selbst nach Beendigung ihrer Aufgaben, keine Wirtschaftsgeheimnisse, keine recht77
+selbst nach Beendigung ihrer Aufgaben, keine Wirtschaftsgeheimnisse, keine recht78
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 lich geschützten Daten, die in Übereinstimmung mit Anlage III Artikel 14 an die
 Behörde weitergegeben wurden, und keine sonstigen vertraulichen Informationen
@@ -4163,15 +4168,16 @@ Das Unternehmen
 Buchstabe a unmittelbar Tätigkeiten im Gebiet sowie die Beförderung, die Verarbeitung und den Absatz der aus dem Gebiet gewonnenen Mineralien durchführt.
 2. Das Unternehmen besitzt im Rahmen der Völkerrechtspersönlichkeit der Behörde
 die Rechts- und Geschäftsfähigkeit, die in der in Anlage IV enthaltenen Satzung
-vorgesehen ist. Das Unternehmen handelt in Übereinstimmung mit diesem Übereinkommen und den Regeln, Vorschriften und Verfahren der Behörde sowie den von
+vorgesehen ist. Das Unternehmen handelt in Übereinstimmung mit diesem Übereinkommen und den Regeln, Vorschriften und Verfahren der Behörde sowie den
 
-78
-
-Seerechtsübereinkommen der Vereinten Nationen
+79
 
 0.747.305.15
 
-der Versammlung aufgestellten allgemeinen Leitsätzen und unterliegt den Richtlinien und der Kontrolle des Rates.
+Schifffahrt
+
+von der Versammlung aufgestellten allgemeinen Leitsätzen und unterliegt den
+Richtlinien und der Kontrolle des Rates.
 3. Das Unternehmen hat seine Hauptgeschäftsstelle am Sitz der Behörde.
 4. Das Unternehmen wird in Übereinstimmung mit Artikel 173 Absatz 2 und Anlage IV Artikel 11 mit den finanziellen Mitteln ausgestattet, die es zur Wahrnehmung
 seiner Aufgaben benötigt; es erhält Technologie, wie in Artikel 144 und anderen
@@ -4225,14 +4231,15 @@ Ausgaben der Behörde
 1. Die Beiträge nach Artikel 171 Buchstabe a werden auf ein Sonderkonto eingezahlt und dienen zur Bestreitung der Verwaltungskosten der Behörde, bis diese über
 ausreichende finanzielle Mittel aus anderen Quellen zur Bestreitung dieser Kosten
 verfügt.
-2. Aus den finanziellen Mitteln der Behörde werden zuerst die Kosten für die Verwaltung der Behörde bestritten. Mit Ausnahme der Beiträge nach Artikel 171 Buchstabe a können die nach Zahlung der Verwaltungskosten verbleibenden Mittel unter
-anderem:
-79
+
+80
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
-Schifffahrt
-
+2. Aus den finanziellen Mitteln der Behörde werden zuerst die Kosten für die Verwaltung der Behörde bestritten. Mit Ausnahme der Beiträge nach Artikel 171 Buchstabe a können die nach Zahlung der Verwaltungskosten verbleibenden Mittel unter
+anderem:
 a)
 
 in Übereinstimmung mit Artikel 140 und Artikel 160 Absatz 2 Buchstabe g
@@ -4281,14 +4288,12 @@ Art. 178
 Immunität von der Gerichtsbarkeit
 
 Die Behörde, ihr Vermögen und ihre Guthaben geniessen Immunität von der Gerichtsbarkeit, sofern die Behörde nicht im Einzelfall ausdrücklich darauf verzichtet.
-
-80
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-Art. 179
+81
 
 0.747.305.15
+Art. 179
+
+Schifffahrt
 
 Immunität von Durchsuchung und jeder sonstigen Form des Zugriffs
 
@@ -4339,11 +4344,11 @@ Befreiung von Steuern und Zöllen
 
 1. Im Rahmen ihrer amtlichen Tätigkeit sind die Behörde, ihre Guthaben, ihr Vermögen, ihre Einkünfte und ihre nach diesem Übereinkommen zugelassenen Operationen und Transaktionen von jeder direkten Steuer befreit; die für ihren amtlichen
 Gebrauch ein- oder ausgeführten Güter sind von allen Zöllen befreit. Die Behörde
-81
+82
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 beansprucht keine Befreiung von Steuern, bei denen es sich lediglich um eine Vergütung für Dienstleistungen handelt.
 2. Werden von oder im Namen der Behörde Güter oder Dienstleistungen von beträchtlichem Wert erworben, die für die amtliche Tätigkeit der Behörde erforderlich
@@ -4379,11 +4384,11 @@ verstösst, kann auf Empfehlung des Rates durch die Versammlung von der Ausübun
 für Meeresbodenstreitigkeiten nicht festgestellt hat, dass ein Vertragsstaat gegen die
 Bestimmungen dieses Teiles grob und beharrlich verstossen hat.
 
-82
-
-Seerechtsübereinkommen der Vereinten Nationen
+83
 
 0.747.305.15
+
+Schifffahrt
 
 Abschnitt 5: Beilegung von Streitigkeiten und Gutachten
 Art. 186
@@ -4400,6 +4405,9 @@ Zuständigkeit der Kammer für Meeresbodenstreitigkeiten
 Die Kammer für Meeresbodenstreitigkeiten ist nach diesem Teil und den sich darauf
 beziehenden Anlagen für folgende Kategorien von Streitigkeiten zuständig, die
 Tätigkeiten im Gebiet betreffen:
+
+84
+
 a)
 
 Streitigkeiten zwischen Vertragsstaaten über die Auslegung oder Anwendung dieses Teiles und der sich darauf beziehenden Anlagen;
@@ -4438,12 +4446,12 @@ wird, wenn behauptet wird, dass die Behörde nach Anlage III Artikel 22 haftet;
 f)
 
 jede sonstige Streitigkeit, für die in diesem Übereinkommen die Zuständigkeit der Kammer ausdrücklich vorgesehen ist.
-83
 
-0.747.305.15
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 188
 
-Schifffahrt
+0.747.305.15
 
 Verweisung von Streitigkeiten an eine Sonderkammer
 des Internationalen Seegerichtshofs, eine Ad-hoc-Kammer
@@ -4480,9 +4488,8 @@ seinen Spruch nach Massgabe der Entscheidung der Kammer für Meeresbodenstreitig
 c)
 
 Enthält der Vertrag keine Bestimmung über das bei der Streitigkeit anzuwendende Schiedsverfahren, so wird, falls die Streitparteien nichts anderes
-vereinbaren, das Schiedsverfahren in Übereinstimmung mit der UNCITRAL-Schiedsordnung oder einer anderen Schiedsordnung durchgeführt,
-die in den Regeln, Vorschriften und Verfahren der Behörde vorgeschrieben
-sein kann.
+vereinbaren, das Schiedsverfahren in Übereinstimmung mit der
+UNCITRAL-Schiedsordnung oder einer anderen Schiedsordnung durchgeführt, die in den Regeln, Vorschriften und Verfahren der Behörde vorgeschrieben sein kann.
 
 Art. 189
 
@@ -4493,11 +4500,11 @@ Die Kammer für Meeresbodenstreitigkeiten ist nicht zuständig in Bezug auf die
 Ausübung der Ermessensbefugnisse durch die Behörde in Übereinstimmung mit
 diesem Teil; sie darf keinesfalls das Ermessen der Behörde durch ihr eigenes ersetzen. Unbeschadet des Artikels 191 äussert sich die Kammer für Meeresbodenstreitigkeiten bei der Ausübung ihrer Zuständigkeit nach Artikel 187 nicht zu der Frage,
 ob Regeln, Vorschriften oder Verfahren der Behörde mit diesem Übereinkommen
-84
-
-Seerechtsübereinkommen der Vereinten Nationen
+85
 
 0.747.305.15
+
+Schifffahrt
 
 vereinbar sind, noch erklärt sie solche Regeln, Vorschriften oder Verfahren für
 ungültig. Ihre Zuständigkeit in dieser Hinsicht beschränkt sich auf die Entscheidung
@@ -4543,12 +4550,13 @@ Die Staaten haben das souveräne Recht, ihre natürlichen Ressourcen im Rahmen
 ihrer Umweltpolitik und in Übereinstimmung mit ihrer Pflicht zum Schutz und zur
 Bewahrung der Meeresumwelt auszubeuten.
 
-85
+86
 
-0.747.305.15
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 194
 
-Schifffahrt
+0.747.305.15
 
 Massnahmen zur Verhütung, Verringerung und Überwachung
 der Verschmutzung der Meeresumwelt
@@ -4592,14 +4600,16 @@ die Verschmutzung durch andere Anlagen und Geräte, die in der Meeresumwelt betr
 gewährleisten und den Entwurf, den Bau, die Ausrüstung, den Betrieb und
 die Besetzung solcher Anlagen oder Geräte zu regeln.
 
-4. Beim Ergreifen von Massnahmen zur Verhütung, Verringerung oder Überwachung der Verschmutzung der Meeresumwelt enthalten sich die Staaten jedes ungerechtfertigten Eingriffs in Tätigkeiten, die andere Staaten in Ausübung ihrer Rechte
-und in Erfüllung ihrer Pflichten im Einklang mit diesem Übereinkommen durchführen.
+4. Beim Ergreifen von Massnahmen zur Verhütung, Verringerung oder Überwachung der Verschmutzung der Meeresumwelt enthalten sich die Staaten jedes
+ungerechtfertigten Eingriffs in Tätigkeiten, die andere Staaten in Ausübung ihrer
+Rechte und in Erfüllung ihrer Pflichten im Einklang mit diesem Übereinkommen
+durchführen.
 
-86
-
-Seerechtsübereinkommen der Vereinten Nationen
+87
 
 0.747.305.15
+
+Schifffahrt
 
 5. Zu den in Übereinstimmung mit diesem Teil ergriffenen Massnahmen gehören
 die erforderlichen Massnahmen zum Schutz und zur Bewahrung seltener oder empfindlicher Ökosysteme sowie des Lebensraums gefährdeter, bedrohter oder vom
@@ -4640,14 +4650,17 @@ Art. 198
 Benachrichtigung über unmittelbar bevorstehende
 oder tatsächliche Schäden
 
-Erhält ein Staat von Fällen Kenntnis, in denen die Meeresumwelt von Verschmutzungsschäden unmittelbar bedroht ist oder solche Schäden erlitten hat, so benachrichtigt er sofort die anderen Staaten, die nach seinem Dafürhalten von diesen Schäden betroffen werden können, sowie die zuständigen internationalen Organisationen.
+Erhält ein Staat von Fällen Kenntnis, in denen die Meeresumwelt von Verschmutzungsschäden unmittelbar bedroht ist oder solche Schäden erlitten hat, so
+benachrichtigt er sofort die anderen Staaten, die nach seinem Dafürhalten von diesen
+Schäden betroffen werden können, sowie die zuständigen internationalen Organisationen.
 
-87
+88
 
-0.747.305.15
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 199
 
-Schifffahrt
+0.747.305.15
 
 Notfallpläne gegen Verschmutzung
 
@@ -4686,21 +4699,20 @@ Die Staaten werden unmittelbar oder im Rahmen der zuständigen internationalen
 Organisationen:
 a)
 
-88
-
 Programme für Hilfe an die Entwicklungsstaaten im Bereich der Wissenschaft, des Bildungswesens, der Technik und in anderen Bereichen fördern,
-um die Meeresumwelt zu schützen und zu bewahren und die Meeresverschmutzung zu verhüten, zu verringern und zu überwachen. Diese Hilfe umfasst unter anderem:
+um die Meeresumwelt zu schützen und zu bewahren und die Meeresverschmutzung zu verhüten, zu verringern und zu überwachen. Diese Hilfe
+umfasst unter anderem:
 i) die Ausbildung ihres wissenschaftlichen und technischen Personals,
 ii) die Erleichterung ihrer Teilnahme an entsprechenden internationalen
 Programmen,
 iii) ihre Belieferung mit den erforderlichen Ausrüstungen und Einrichtungen,
 iv) die Verbesserung ihrer Fähigkeit zur Herstellung solcher Ausrüstungen,
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-v)
+89
 
 0.747.305.15
+v)
+
+Schifffahrt
 
 die Beratung über Einrichtungen für Forschungs-, Überwachungs-, Bildungs- und andere Programme und die Entwicklung solcher Einrichtungen;
 
@@ -4750,11 +4762,11 @@ Art. 206
 Beurteilung möglicher Auswirkungen von Tätigkeiten
 
 Haben Staaten begründeten Anlass zu der Annahme, dass geplante, ihren Hoheitsbefugnissen oder ihrer Kontrolle unterstehende Tätigkeiten eine wesentliche Verschmutzung oder beträchtliche und schädliche Veränderungen der Meeresumwelt
-89
+90
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 zur Folge haben können, so beurteilen sie soweit durchführbar die möglichen Auswirkungen dieser Tätigkeiten auf die Meeresumwelt und berichten über die Ergebnisse dieser Beurteilungen in der in Artikel 205 vorgesehenen Weise.
 
@@ -4794,11 +4806,11 @@ herrührt, die auf Grund der Artikel 60 und 80 unter ihre Hoheitsbefugnisse fall
 2. Die Staaten ergreifen andere Massnahmen, die zur Verhütung, Verringerung und
 Überwachung einer solchen Verschmutzung notwendig sein können.
 
-90
-
-Seerechtsübereinkommen der Vereinten Nationen
+91
 
 0.747.305.15
+
+Schifffahrt
 
 3. Diese Gesetze, sonstigen Vorschriften und Massnahmen dürfen nicht weniger
 wirkungsvoll sein als die internationalen Regeln, Normen und empfohlenen Gebräuche und Verfahren.
@@ -4834,11 +4846,11 @@ Regeln, Normen und empfohlene Gebräuche und Verfahren zur Verhütung, Verringer
 Normen und empfohlenen Gebräuche und Verfahren werden nach Bedarf von Zeit
 zu Zeit überprüft.
 5. Das Einbringen innerhalb des Küstenmeers und der ausschliesslichen Wirtschaftszone oder auf dem Festlandsockel darf nicht ohne ausdrückliche vorherige
-Genehmigung des Küstenstaats erfolgen; dieser ist berechtigt, ein solches Einbrin91
+Genehmigung des Küstenstaats erfolgen; dieser ist berechtigt, ein solches Einbrin92
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 gen nach angemessener Erörterung mit anderen Staaten, die wegen ihrer geographischen Lage dadurch Nachteile erleiden könnten, zu erlauben, zu regeln und zu
 überwachen.
@@ -4874,11 +4886,11 @@ das Schiff die von diesem Staat für das Einlaufen in seine Häfen festgelegten 
 eines Schiffes auf friedliche Durchfahrt oder die Anwendung des Artikels 25 Absatz 2.
 4. Die Küstenstaaten können in Ausübung ihrer Souveränität innerhalb ihres Küstenmeers Gesetze und sonstige Vorschriften zur Verhütung, Verringerung und
 Überwachung der Meeresverschmutzung durch fremde Schiffe, einschliesslich der
-92
-
-Seerechtsübereinkommen der Vereinten Nationen
+93
 
 0.747.305.15
+
+Schifffahrt
 
 Schiffe, die das Recht der friedlichen Durchfahrt ausüben, erlassen. Diese Gesetze
 und sonstigen Vorschriften dürfen in Übereinstimmung mit Teil II Abschnitt 3 die
@@ -4923,11 +4935,12 @@ Verschmutzung durch Schiffe zu erlassen, so setzt er die Organisation zugleich m
 auf Schifffahrtsgebräuche beziehen, dürfen jedoch fremde Schiffe nicht verpflichten, andere Normen betreffend Entwurf, Bau, Bemannung oder Ausrüstung zu beachten als die allgemein anerkannten internationalen Regeln
 und Normen; sie werden auf fremde Schiffe nach Ablauf von 15 Monaten
 nach Vorlage der Mitteilung an die Organisation anwendbar, sofern die Organisation ihnen innerhalb von 12 Monaten nach Vorlage der Mitteilung zustimmt.
-93
+
+94
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 7. Die in diesem Artikel genannten internationalen Regeln und Normen sollen unter
 anderem die Verpflichtung vorsehen, die Küstenstaaten umgehend zu benachrichtigen, deren Küsten oder damit zusammenhängende Interessen möglicherweise durch
@@ -4954,8 +4967,9 @@ Durchsetzung in Bezug auf Verschmutzung vom Land aus
 Die Staaten setzen ihre in Übereinstimmung mit Artikel 207 erlassenen Gesetze und
 sonstigen Vorschriften durch; sie erlassen Gesetze und sonstige Vorschriften und
 ergreifen andere Massnahmen, die zur Durchführung anwendbarer internationaler
-Regeln und Normen notwendig sind, welche im Rahmen der zuständigen internationalen Organisationen oder einer diplomatischen Konferenz zur Verhütung, Verringerung und Überwachung der Verschmutzung der Meeresumwelt vom Land aus
-aufgestellt worden sind.
+Regeln und Normen notwendig sind, welche im Rahmen der zuständigen internationalen Organisationen oder einer diplomatischen Konferenz zur Verhütung,
+Verringerung und Überwachung der Verschmutzung der Meeresumwelt vom Land
+aus aufgestellt worden sind.
 Art. 214
 
 Durchsetzung in Bezug auf Verschmutzung durch Tätigkeiten
@@ -4970,13 +4984,12 @@ und Überwachung der Verschmutzung der Meeresumwelt aufgestellt worden sind,
 welche sich aus oder im Zusammenhang mit unter ihre Hoheitsbefugnisse fallenden
 Tätigkeiten auf dem Meeresboden ergibt oder von künstlichen Inseln, Anlagen und
 Bauwerken herrührt, die auf Grund der Artikel 60 und 80 unter ihre Hoheitsbefugnisse fallen.
-94
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-Art. 215
+95
 
 0.747.305.15
+Art. 215
+
+Schifffahrt
 
 Durchsetzung in Bezug auf Verschmutzung durch Tätigkeiten
 im Gebiet
@@ -5029,13 +5042,14 @@ Flagge führen oder in ihr Schiffsregister eingetragen sind, das Auslaufen so la
 verbieten, bis sie unter Einhaltung der in Absatz 1 genannten internationalen Regeln
 und Normen, einschliesslich der Bestimmungen über Entwurf, Bau, Ausrüstung und
 Bemannung der Schiffe, in See gehen können.
-3. Die Staaten stellen sicher, dass die ihre Flagge führenden oder in ihr Schiffsregister eingetragenen Schiffe Zeugnisse an Bord mitführen, die nach den in Absatz 1
-95
+
+96
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
-Schifffahrt
-
+3. Die Staaten stellen sicher, dass die ihre Flagge führenden oder in ihr Schiffsregister eingetragenen Schiffe Zeugnisse an Bord mitführen, die nach den in Absatz 1
 genannten internationalen Regeln und Normen erforderlich sind und demgemäss
 ausgestellt wurden. Die Staaten stellen sicher, dass die ihre Flagge führenden Schiffe
 regelmässig überprüft werden, um festzustellen, ob die Zeugnisse mit dem tatsächlichen Zustand des Schiffes übereinstimmen. Diese Zeugnisse werden von anderen
@@ -5070,14 +5084,14 @@ liegenden Umschlagplatz eines Staates, so kann dieser Staat Untersuchungen durch
 der ausschliesslichen Wirtschaftszone dieses Staates eröffnen, wenn das Einleiten
 gegen die anwendbaren internationalen Regeln und Normen verstösst, die im Rahmen der zuständigen internationalen Organisation oder einer allgemeinen diplomatischen Konferenz aufgestellt worden sind.
 2. Ein Verfahren nach Absatz 1 darf nicht wegen eines Verstosses durch Einleiten
-in den inneren Gewässern, dem Küstenmeer oder der ausschliesslichen Wirtschaftszone eines anderen Staates eröffnet werden, sofern nicht dieser Staat, der Flaggenstaat oder ein durch einen Verstoss durch Einleiten geschädigter oder bedrohter Staat
-darum ersucht oder der Verstoss eine Verschmutzung in den inneren Gewässern,
-96
-
-Seerechtsübereinkommen der Vereinten Nationen
+in den inneren Gewässern, dem Küstenmeer oder der ausschliesslichen Wirtschaftszone eines anderen Staates eröffnet werden, sofern nicht dieser Staat, der Flaggen97
 
 0.747.305.15
 
+Schifffahrt
+
+staat oder ein durch einen Verstoss durch Einleiten geschädigter oder bedrohter Staat
+darum ersucht oder der Verstoss eine Verschmutzung in den inneren Gewässern,
 dem Küstenmeer oder der ausschliesslichen Wirtschaftszone des das Verfahren
 eröffnenden Staates verursacht hat oder wahrscheinlich verursachen wird.
 3. Befindet sich ein Schiff freiwillig in einem Hafen oder an einem vor der Küste
@@ -5117,13 +5131,13 @@ Küstenmeer oder in der ausschliesslichen Wirtschaftszone dieses Staates erfolgt
 2. Bestehen eindeutige Gründe für die Annahme, dass ein im Küstenmeer eines
 Staates fahrendes Schiff während seiner Durchfahrt durch das Küstenmeer gegen die
 in Übereinstimmung mit diesem Übereinkommen erlassenen Gesetze und sonstigen
-Vorschriften dieses Staates oder gegen anwendbare internationale Regeln und Normen zur Verhütung, Verringerung und Überwachung der Verschmutzung durch
-97
+98
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
-Schifffahrt
-
+Vorschriften dieses Staates oder gegen anwendbare internationale Regeln und Normen zur Verhütung, Verringerung und Überwachung der Verschmutzung durch
 Schiffe verstossen hat, so kann dieser Staat unbeschadet der Anwendung der diesbezüglichen Bestimmungen des Teiles II Abschnitt 3 im Zusammenhang mit dem
 Verstoss eine Überprüfung an Bord des Schiffes durchführen und, wenn die Beweislage dies rechtfertigt, in Übereinstimmung mit seinem innerstaatlichen Recht und
 vorbehaltlich des Abschnitts 7 ein Verfahren einleiten und insbesondere das Zurückhalten des Schiffes anordnen.
@@ -5155,21 +5169,20 @@ in allen Fällen, für die geeignete Verfahren durch die zuständige internation
 Organisation festgelegt oder anderweitig vereinbart wurden, um die Erfüllung der
 Verpflichtungen betreffend die Hinterlegung einer Kaution oder eine andere geeignete finanzielle Sicherheit zu gewährleisten, wenn der Küstenstaat durch diese
 Verfahren gebunden ist.
-8. Die Absätze 3, 4, 5, 6 und 7 gelten auch für die nach Artikel 211 Absatz 6 erlassenen innerstaatlichen Gesetze und sonstigen Vorschriften.
-98
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-Art. 221
+99
 
 0.747.305.15
+
+Schifffahrt
+
+8. Die Absätze 3, 4, 5, 6 und 7 gelten auch für die nach Artikel 211 Absatz 6 erlassenen innerstaatlichen Gesetze und sonstigen Vorschriften.
+Art. 221
 
 Massnahmen zur Vermeidung von Verschmutzung durch Seeunfälle
 
 1. Dieser Teil berührt nicht das Recht der Staaten, nach Völkergewohnheitsrecht
-und auf Grund völkerrechtlicher Verträge ausserhalb des Küstenmeers dem tatsächlichen oder drohenden Schaden angepasste Massnahmen zu ergreifen und durchzusetzen, um ihre Küste oder damit zusammenhängende Interessen, einschliesslich der
-Fischerei, vor tatsächlicher oder drohender Verschmutzung infolge eines Seeunfalls
-oder damit zusammenhängender Handlungen zu schützen, welche erwartungsgemäss schädliche Folgen grösseren Umfangs haben können.
+und auf Grund völkerrechtlicher Verträge ausserhalb des Küstenmeers dem tatsächlichen oder drohenden Schaden angepasste Massnahmen zu ergreifen und durchzusetzen, um ihre Küste oder damit zusammenhängende Interessen, einschliesslich
+der Fischerei, vor tatsächlicher oder drohender Verschmutzung infolge eines Seeunfalls oder damit zusammenhängender Handlungen zu schützen, welche erwartungsgemäss schädliche Folgen grösseren Umfangs haben können.
 2. Im Sinne dieses Artikels bedeutet «Seeunfall» einen Schiffszusammenstoss, das
 Stranden, ein sonstiges mit der Führung eines Schiffes zusammenhängendes Ereignis oder einen anderen Vorfall an Bord oder ausserhalb eines Schiffes, durch die
 Sachschaden an Schiff oder Ladung entsteht oder unmittelbar zu entstehen droht.
@@ -5181,7 +5194,8 @@ oder durch die Luft
 Die Staaten setzen in dem ihrer Souveränität unterstehenden Luftraum oder hinsichtlich der Schiffe, die ihre Flagge führen, oder der Schiffe oder Luftfahrzeuge, die in
 ihr Register eingetragen sind, ihre in Übereinstimmung mit Artikel 212 Absatz 1 und
 mit anderen Bestimmungen dieses Übereinkommens erlassenen Gesetze und sonstigen Vorschriften durch; sie erlassen Gesetze und sonstige Vorschriften und ergreifen
-andere Massnahmen, um die im Rahmen der zuständigen internationalen Organisationen oder einer diplomatischen Konferenz aufgestellten anwendbaren internationalen Regeln und Normen zur Verhütung, Verringerung und Überwachung der Verschmutzung der Meeresumwelt aus der Luft oder durch die Luft im Einklang mit
+andere Massnahmen, um die im Rahmen der zuständigen internationalen Organisationen oder einer diplomatischen Konferenz aufgestellten anwendbaren internationalen Regeln und Normen zur Verhütung, Verringerung und Überwachung der
+Verschmutzung der Meeresumwelt aus der Luft oder durch die Luft im Einklang mit
 allen diesbezüglichen internationalen Regeln und Normen betreffend die Sicherheit
 der Luftfahrt durchzuführen.
 
@@ -5198,18 +5212,19 @@ jedes Staates, der von einer Verschmutzung auf Grund eines Verstosses betroffen 
 an diesem Verfahren. Die an einem solchen Verfahren teilnehmenden amtlichen
 Vertreter haben alle Rechte und Pflichten, die ihnen nach innerstaatlichem Recht
 oder Völkerrecht zustehen.
+
+100
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 224
+
+0.747.305.15
 
 Ausübung von Durchsetzungsbefugnissen
 
 Die Durchsetzungsbefugnisse gegenüber fremden Schiffen auf Grund dieses Teiles
-dürfen nur von amtlich beauftragten Personen oder von Kriegsschiffen, Militärluft99
-
-0.747.305.15
-
-Schifffahrt
-
-fahrzeugen oder anderen Schiffen oder Luftfahrzeugen ausgeübt werden, die deutlich als im Staatsdienst stehend gekennzeichnet und als solche erkennbar sind und
+dürfen nur von amtlich beauftragten Personen oder von Kriegsschiffen, Militärluftfahrzeugen oder anderen Schiffen oder Luftfahrzeugen ausgeübt werden, die deutlich als im Staatsdienst stehend gekennzeichnet und als solche erkennbar sind und
 die hierzu befugt sind.
 Art. 225
 
@@ -5256,16 +5271,16 @@ Unbeschadet der anwendbaren internationalen Regeln und Normen über die
 Seetüchtigkeit von Schiffen kann die Freigabe eines Schiffes, wenn sie eine
 unverhältnismässig grosse Gefahr einer Schädigung der Meeresumwelt darstellen würde, verweigert oder davon abhängig gemacht werden, dass das
 Schiff die nächstgelegene geeignete Reparaturwerft anläuft. Wird die Freigabe verweigert oder von Bedingungen abhängig gemacht, so muss der
-Flaggenstaat des Schiffes sofort benachrichtigt werden; er kann in Übereinstimmung mit Teil XV die Freigabe des Schiffes zu erreichen suchen.
 
-2. Die Staaten arbeiten bei der Entwicklung von Verfahren zur Vermeidung unnötiger Überprüfungen an Bord von Schiffen auf See zusammen.
-100
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-Art. 227
+101
 
 0.747.305.15
+
+Schifffahrt
+
+Flaggenstaat des Schiffes sofort benachrichtigt werden; er kann in Übereinstimmung mit Teil XV die Freigabe des Schiffes zu erreichen suchen.
+2. Die Staaten arbeiten bei der Entwicklung von Verfahren zur Vermeidung unnötiger Überprüfungen an Bord von Schiffen auf See zusammen.
+Art. 227
 
 Nichtdiskriminierung in Bezug auf fremde Schiffe
 
@@ -5303,20 +5318,20 @@ Einleitung zivilgerichtlicher Verfahren
 
 Dieses Übereinkommen berührt nicht das Recht auf Einleitung eines zivilgerichtlichen Verfahrens wegen einer Forderung aus Verlusten oder Schäden, die durch
 Verschmutzung der Meeresumwelt entstanden sind.
+
+102
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 230
+
+0.747.305.15
 
 Geldstrafen und Wahrung der anerkannten Rechte des Angeklagten
 
 1. Bei Verstössen von fremden Schiffen ausserhalb des Küstenmeers gegen innerstaatliche Gesetze und sonstige Vorschriften oder anwendbare internationale Regeln
 und Normen zur Verhütung, Verringerung und Überwachung der Verschmutzung
 der Meeresumwelt dürfen nur Geldstrafen verhängt werden.
-
-101
-
-0.747.305.15
-
-Schifffahrt
-
 2. Bei Verstössen von fremden Schiffen im Küstenmeer gegen innerstaatliche
 Gesetze und sonstige Vorschriften oder anwendbare internationale Regeln und
 Normen zur Verhütung, Verringerung und Überwachung der Verschmutzung der
@@ -5354,6 +5369,12 @@ und b genannten Gesetze und sonstigen Vorschriften begangen, durch den ein
 schwerer Schaden für die Meeresumwelt der Meerengen entstanden ist oder zu
 entstehen droht, so können die Meerengenanliegerstaaten geeignete Durchsetzungsmassnahmen ergreifen, wobei sie diesen Abschnitt sinngemäss beachten.
 
+103
+
+0.747.305.15
+
+Schifffahrt
+
 Abschnitt 8: Eisbedeckte Gebiete
 Art. 234
 
@@ -5361,12 +5382,6 @@ Eisbedeckte Gebiete
 
 Die Küstenstaaten haben das Recht, nicht diskriminierende Gesetze und sonstige
 Vorschriften zur Verhütung, Verringerung und Überwachung der Meeresverschmutzung durch Schiffe in eisbedeckten Gebieten innerhalb der ausschliesslichen Wirtschaftszone zu erlassen und durchzusetzen, wenn dort besonders strenge klimatische
-102
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 Bedingungen und das diese Gebiete während des grössten Teiles des Jahres bedeckende Eis Hindernisse oder aussergewöhnliche Gefahren für die Schifffahrt schaffen und die Verschmutzung der Meeresumwelt das ökologische Gleichgewicht
 ernstlich schädigen oder endgültig zerstören könnte. Diese Gesetze und sonstigen
 Vorschriften müssen die Schifffahrt sowie den Schutz und die Bewahrung der Meeresumwelt auf der Grundlage der besten verfügbaren wissenschaftlichen Angaben
@@ -5397,17 +5412,17 @@ Die Bestimmungen dieses Übereinkommens über den Schutz und die Bewahrung
 der Meeresumwelt finden keine Anwendung auf Kriegsschiffe, Flottenhilfsschiffe
 oder sonstige Schiffe oder Luftfahrzeuge, die einem Staat gehören oder von ihm
 eingesetzt sind und die zum gegebenen Zeitpunkt im Staatsdienst ausschliesslich für
+104
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 andere als Handelszwecke genutzt werden. Jedoch stellt jeder Staat durch geeignete
 Massnahmen, die den Einsatz oder die Einsatzfähigkeit solcher ihm gehörender oder
 von ihm eingesetzter Schiffe oder Luftfahrzeuge nicht beeinträchtigen, sicher, dass
 diese, soweit zumutbar und durchführbar, in einer Weise betrieben werden, die mit
 dem Übereinkommen vereinbar ist.
-
-103
-
-0.747.305.15
-
-Schifffahrt
 
 Abschnitt 11:
 Verpflichtungen auf Grund anderer Übereinkünfte über den Schutz
@@ -5439,7 +5454,13 @@ Förderung der wissenschaftlichen Meeresforschung
 
 Die Staaten und die zuständigen internationalen Organisationen fördern und erleichtern die Entwicklung und Durchführung der wissenschaftlichen Meeresforschung in
 Übereinstimmung mit diesem Übereinkommen.
+
+105
+
+0.747.305.15
 Art. 240
+
+Schifffahrt
 
 Allgemeine Grundsätze für die Durchführung der wissenschaftlichen
 Meeresforschung
@@ -5453,12 +5474,6 @@ Die wissenschaftliche Meeresforschung darf nur für friedliche Zwecke betrieben 
 b)
 
 Die wissenschaftliche Meeresforschung wird mit den geeigneten wissenschaftlichen Methoden und Mitteln betrieben, die mit diesem Übereinkommen vereinbar sind.
-
-104
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
 
 c)
 
@@ -5496,6 +5511,12 @@ Schaffung günstiger Bedingungen
 Die Staaten und die zuständigen internationalen Organisationen arbeiten durch den
 Abschluss zweiseitiger und mehrseitiger Übereinkünfte zusammen, um günstige
 Bedingungen für die Durchführung der wissenschaftlichen Meeresforschung in der
+106
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 Meeresumwelt zu schaffen und um die Bemühungen der Wissenschaftler bei der
 Untersuchung des Wesens der in der Meeresumwelt vorkommenden Erscheinungen
 und Vorgänge und ihrer Wechselbeziehungen zu vereinen.
@@ -5506,13 +5527,6 @@ und Kenntnissen
 
 1. Die Staaten und die zuständigen internationalen Organisationen stellen in Übereinstimmung mit diesem Übereinkommen durch Veröffentlichung und Verbreitung
 auf geeigneten Wegen Informationen über die geplanten grösseren Programme und
-
-105
-
-0.747.305.15
-
-Schifffahrt
-
 ihre Ziele sowie die aus der wissenschaftlichen Meeresforschung gewonnenen
 Kenntnisse zur Verfügung.
 2. Zu diesem Zweck fördern die Staaten sowohl einzeln als auch in Zusammenarbeit mit anderen Staaten und mit den zuständigen internationalen Organisationen
@@ -5547,6 +5561,12 @@ Vorhaben der wissenschaftlichen Meeresforschung anderer Staaten oder zuständige
 internationaler Organisationen in ihrer ausschliesslichen Wirtschaftszone oder auf
 ihrem Festlandsockel, die in Übereinstimmung mit diesem Übereinkommen für
 ausschliesslich friedliche Zwecke und zur Erweiterung der wissenschaftlichen
+107
+
+0.747.305.15
+
+Schifffahrt
+
 Kenntnisse über die Meeresumwelt zum Nutzen der gesamten Menschheit durchzuführen sind. Zu diesem Zweck stellen die Küstenstaaten Regeln und Verfahren auf,
 durch die sichergestellt wird, dass diese Zustimmung nicht unangemessen verzögert
 oder missbräuchlich verweigert wird.
@@ -5554,12 +5574,6 @@ oder missbräuchlich verweigert wird.
 Beziehungen fehlen.
 5. Die Küstenstaaten können jedoch nach eigenem Ermessen ihre Zustimmung zur
 Durchführung eines Vorhabens der wissenschaftlichen Meeresforschung durch einen
-106
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 anderen Staat oder eine zuständige internationale Organisation in ihrer ausschliesslichen Wirtschaftszone oder auf ihrem Festlandsockel versagen, wenn das Vorhaben:
 a)
 
@@ -5598,7 +5612,14 @@ Artikel 77.
 8. Die in diesem Artikel genannten Tätigkeiten der wissenschaftlichen Meeresforschung dürfen die Tätigkeiten, die von den Küstenstaaten in Ausübung ihrer in
 diesem Übereinkommen vorgesehenen souveränen Rechte und Hoheitsbefugnisse
 durchgeführt werden, nicht ungerechtfertigt behindern.
+
+108
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 247
+
+0.747.305.15
 
 Vorhaben der wissenschaftlichen Meeresforschung,
 die von internationalen Organisationen
@@ -5607,12 +5628,6 @@ oder unter ihrer Schirmherrschaft durchgeführt werden
 Die Genehmigung eines Küstenstaats, der Mitglied einer internationalen Organisation ist oder eine zweiseitige Übereinkunft mit einer solchen Organisation geschlossen hat und in dessen ausschliesslicher Wirtschaftszone oder auf dessen Festlandsockel diese Organisation beabsichtigt, ein Vorhaben der wissenschaftlichen
 Meeresforschung selbst durchzuführen oder unter ihrer Schirmherrschaft durchführen zu lassen, gilt bezüglich des Vorhabens als erteilt, das entsprechend den vereinbarten Einzelheiten durchgeführt werden soll, sofern der Küstenstaat das Vorhaben
 in allen Einzelheiten billigte, als die Organisation die Durchführung des Vorhabens
-107
-
-0.747.305.15
-
-Schifffahrt
-
 beschloss, oder sofern er zur Teilnahme daran bereit ist und nicht binnen vier Monaten nach dem Zeitpunkt, zu dem die Organisation ihn von dem Vorhaben unterrichtet hat, dagegen Einspruch erhebt.
 Art. 248
 
@@ -5662,10 +5677,15 @@ a)
 
 Sie stellen das Recht des Küstenstaats sicher, auf Wunsch an dem Vorhaben
 der wissenschaftlichen Meeresforschung teilzunehmen oder dabei vertreten
-zu sein, insbesondere, soweit dies möglich ist, an Bord von Forschungsschiffen und sonstigen Fahrzeugen oder auf wissenschaftlichen Forschungsanlagen, und zwar ohne Zahlung einer Vergütung an die Wissenschaftler des
+zu sein, insbesondere, soweit dies möglich ist, an Bord von Forschungsschiffen und sonstigen Fahrzeugen oder auf wissenschaftlichen Forschungsanla109
+
+0.747.305.15
+
+Schifffahrt
+
+gen, und zwar ohne Zahlung einer Vergütung an die Wissenschaftler des
 Küstenstaats und ohne Verpflichtung für diesen, sich an den Kosten des
 Vorhabens zu beteiligen.
-
 b)
 
 Sie stellen dem Küstenstaat auf dessen Ersuchen so bald wie möglich vorläufige Berichte und nach Abschluss der Forschungsarbeiten die endgültigen
@@ -5676,15 +5696,9 @@ c)
 Sie verpflichten sich, dem Küstenstaat auf dessen Ersuchen Zugang zu allen
 aus dem Vorhaben der wissenschaftlichen Meeresforschung gewonnenen
 Daten und Proben zu gewähren sowie ihm Daten, die vervielfältigt werden
-
-108
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 können, und Proben, die ohne Beeinträchtigung ihres wissenschaftlichen
 Wertes geteilt werden können, zur Verfügung zu stellen.
+
 d)
 
 Sie stellen dem Küstenstaat auf dessen Ersuchen eine Beurteilung dieser Daten, Proben und Forschungsergebnisse zur Verfügung oder unterstützen ihn
@@ -5724,7 +5738,14 @@ Die Staaten bemühen sich, durch die zuständigen internationalen Organisationen
 Aufstellung allgemeiner Kriterien und Richtlinien zu fördern, um den Staaten bei
 der Bestimmung der Art und der Folgen der wissenschaftlichen Meeresforschung zu
 helfen.
+
+110
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 252
+
+0.747.305.15
 
 Stillschweigende Zustimmung
 
@@ -5741,11 +5762,6 @@ b)
 
 dass die von dem betreffenden Staat oder der betreffenden zuständigen internationalen Organisation übermittelten Informationen über die Art oder die
 Ziele des Vorhabens nicht den offensichtlichen Tatsachen entsprechen;
-109
-
-0.747.305.15
-
-Schifffahrt
 
 c)
 
@@ -5783,6 +5799,13 @@ nicht innerhalb einer angemessenen Frist behoben ist.
 Unterbrechung oder Einstellung von Tätigkeiten der wissenschaftlichen Meeresforschung anzuordnen, beenden die zur Durchführung dieser Tätigkeiten befugten
 Staaten oder zuständigen internationalen Organisationen die Forschungstätigkeiten,
 die Gegenstand dieser Notifikation sind.
+
+111
+
+0.747.305.15
+
+Schifffahrt
+
 5. Eine Anordnung auf Unterbrechung nach Absatz 1 wird vom Küstenstaat aufgehoben, und die Tätigkeiten der wissenschaftlichen Meeresforschung dürfen fortgeführt werden, sobald der Staat oder die zuständige internationale Organisation,
 welche die Forschung betreiben, die Auflagen nach den Artikeln 248 und 249 erfüllt
 haben.
@@ -5794,12 +5817,6 @@ und geographisch benachteiligter Staaten
 1. Die Staaten und die zuständigen internationalen Organisationen, die einem Küstenstaat ein Vorhaben der wissenschaftlichen Meeresforschung nach Artikel 246
 Absatz 3 unterbreitet haben, unterrichten die benachbarten Binnenstaaten und geographisch benachteiligten Staaten von dem geplanten Forschungsvorhaben und
 teilen dies dem Küstenstaat mit.
-110
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 2. Nachdem der betreffende Küstenstaat in Übereinstimmung mit Artikel 246 und
 anderen einschlägigen Bestimmungen dieses Übereinkommens die Zustimmung zu
 dem geplanten Vorhaben der wissenschaftlichen Meeresforschung erteilt hat, stellen
@@ -5824,7 +5841,14 @@ Küstenmeers betriebene wissenschaftliche Meeresforschung zu fördern und zu
 erleichtern und um gegebenenfalls, vorbehaltlich ihrer Gesetze und sonstigen Vorschriften, den der wissenschaftlichen Meeresforschung dienenden Schiffen, welche
 die einschlägigen Bestimmungen dieses Teiles einhalten, den Zugang zu ihren Häfen
 zu erleichtern und die Unterstützung dieser Schiffe zu fördern.
+
+112
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 256
+
+0.747.305.15
 
 Wissenschaftliche Meeresforschung im Gebiet
 
@@ -5838,12 +5862,6 @@ jenseits der Grenzen der ausschliesslichen Wirtschaftszone
 Alle Staaten – ungeachtet ihrer geographischen Lage – und die zuständigen internationalen Organisationen haben das Recht, im Einklang mit diesem Übereinkommen
 wissenschaftliche Meeresforschung in der Wassersäule jenseits der Grenzen der
 ausschliesslichen Wirtschaftszone zu betreiben.
-
-111
-
-0.747.305.15
-
-Schifffahrt
 
 Abschnitt 4:
 Anlagen und Ausrüstungen für die wissenschaftliche Forschung
@@ -5877,7 +5895,13 @@ Nichtbehinderung auf Schifffahrtswegen
 Die Aufstellung und Nutzung von Anlagen oder Ausrüstungen jeder Art für die
 wissenschaftliche Forschung dürfen die Schifffahrt auf den international genutzten
 Schifffahrtswegen nicht behindern.
+
+113
+
+0.747.305.15
 Art. 262
+
+Schifffahrt
 
 Kennzeichnungen und Warnsignale
 
@@ -5893,12 +5917,6 @@ Verantwortlichkeit und Haftung
 
 1. Die Staaten und die zuständigen internationalen Organisationen sind verpflichtet
 sicherzustellen, dass die von ihnen oder in ihrem Namen betriebene wissenschaftliche Meeresforschung in Übereinstimmung mit diesem Übereinkommen durchgeführt wird.
-112
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 2. Die Staaten und die zuständigen internationalen Organisationen sind für Massnahmen verantwortlich und haftbar, die sie unter Verletzung dieses Übereinkommens hinsichtlich der von anderen Staaten, ihren natürlichen oder juristischen Personen oder von zuständigen internationalen Organisationen betriebenen wissenschaftlichen Meeresforschung ergreifen, und leisten Schadenersatz für die sich aus
 diesen Massnahmen ergebenden Schäden.
 3. Die Staaten und die zuständigen internationalen Organisationen sind nach Artikel 235 für Schäden verantwortlich und haftbar, die durch Verschmutzung der
@@ -5919,6 +5937,12 @@ beigelegt ist, gestattet der Staat oder die zuständige internationale Organisat
 zur Durchführung eines Vorhabens der wissenschaftlichen Meeresforschung befugt
 sind, nicht, dass Forschungstätigkeiten ohne ausdrückliche Zustimmung des betreffenden Küstenstaats begonnen oder fortgeführt werden.
 
+114
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 Teil XIV
 Entwicklung und Weitergabe von Meerestechnologie
 Abschnitt 1: Allgemeine Bestimmungen
@@ -5934,12 +5958,6 @@ zu angemessenen und annehmbaren Bedingungen aktiv zu fördern.
 benötigen und um diese ersuchen, insbesondere der Entwicklungsstaaten einschliesslich der Binnenstaaten und der geographisch benachteiligten Staaten, im Hinblick
 auf die Erforschung, Ausbeutung, Erhaltung und Bewirtschaftung der Meeresressourcen, den Schutz und die Bewahrung der Meeresumwelt, die wissenschaftliche
 Meeresforschung und sonstige Tätigkeiten in der Meeresumwelt, die mit diesem
-113
-
-0.747.305.15
-
-Schifffahrt
-
 Übereinkommen vereinbar sind, um den sozialen und wirtschaftlichen Fortschritt
 der Entwicklungsstaaten zu beschleunigen.
 3. Die Staaten bemühen sich, günstige wirtschaftliche und rechtliche Bedingungen
@@ -5978,7 +5996,12 @@ e)
 
 die internationale Zusammenarbeit auf allen Ebenen, insbesondere im regionalen, subregionalen und zweiseitigen Rahmen.
 
+115
+
+0.747.305.15
 Art. 269
+
+Schifffahrt
 
 Massnahmen zur Erreichung der grundlegenden Ziele
 
@@ -5997,12 +6020,6 @@ b)
 
 günstige Bedingungen für den Abschluss von Übereinkünften, Verträgen
 und anderen ähnlichen Vereinbarungen zu gerechten und annehmbaren Bedingungen zu fördern;
-
-114
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
 
 c)
 
@@ -6035,7 +6052,14 @@ Organisationen die Festlegung allgemein anerkannter Richtlinien, Kriterien und
 Normen für die Weitergabe von Meerestechnologie auf zweiseitiger Grundlage oder
 im Rahmen internationaler Organisationen und anderer Gremien, wobei insbesondere den Interessen und Bedürfnissen der Entwicklungsstaaten Rechnung getragen
 wird.
+
+116
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 272
+
+0.747.305.15
 
 Koordinierung internationaler Programme
 
@@ -6051,13 +6075,7 @@ Die Staaten arbeiten mit den zuständigen internationalen Organisationen und der
 Behörde aktiv zusammen, um die Weitergabe der sich auf Tätigkeiten im Gebiet
 beziehenden Fertigkeiten und Meerestechnologie an Entwicklungsstaaten und ihre
 Angehörigen und an das Unternehmen zu fördern und zu erleichtern.
-
-115
-
-0.747.305.15
 Art. 274
-
-Schifffahrt
 
 Ziele der Behörde
 
@@ -6086,9 +6104,15 @@ dass den Staaten, die technische Hilfe in diesem Bereich benötigen und darum er
 Übereinkommen vorgesehenen finanziellen Regelungen geholfen wird, die
 erforderlichen Ausrüstungen, Verfahren, Anlagen und technischen Fachkenntnisse zu erwerben.
 
+117
+
+0.747.305.15
+
+Schifffahrt
+
 Abschnitt 3:
-Nationale und regionale Zentren für Meereswissenschaft
-und -technologie
+Nationale und regionale Zentren für
+Meereswissenschaft und -technologie
 Art. 275
 
 Errichtung nationaler Zentren
@@ -6104,14 +6128,7 @@ ihrer Meeresressourcen zu ihrem wirtschaftlichen Nutzen zu erhöhen.
 und der Behörde angemessene Unterstützung, um die Errichtung und Stärkung
 dieser nationalen Zentren zu erleichtern, damit den Staaten, die solche Hilfe benötigen und darum ersuchen, die Möglichkeiten zur weiteren Ausbildung, die erforderlichen Ausrüstungen, Fertigkeiten und Fachkenntnisse sowie technische Fachleute
 zur Verfügung gestellt werden.
-
-116
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 276
-
-0.747.305.15
 
 Errichtung regionaler Zentren
 
@@ -6147,6 +6164,12 @@ d)
 
 Veranstaltung regionaler Konferenzen, Seminare und Symposien;
 
+118
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 e)
 
 Sammlung und Verarbeitung meereswissenschaftlicher und -technologischer
@@ -6168,12 +6191,6 @@ Zusammenstellung und Systematisierung von Informationen über die Vermarktung vo
 i)
 
 technische Zusammenarbeit mit anderen Staaten der Region.
-
-117
-
-0.747.305.15
-
-Schifffahrt
 
 Abschnitt 4:
 Zusammenarbeit zwischen internationalen Organisationen
@@ -6203,7 +6220,13 @@ Beilegung von Streitigkeiten durch die von den Parteien gewählten
 friedlichen Mittel
 
 Dieser Teil beeinträchtigt nicht das Recht der Vertragsstaaten, jederzeit zu vereinbaren, eine zwischen ihnen entstehende Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens durch friedliche Mittel eigener Wahl beizulegen.
+
+119
+
+0.747.305.15
 Art. 281
+
+Schifffahrt
 
 Verfahren für den Fall, dass keine Beilegung durch die Parteien
 erzielt worden ist
@@ -6215,14 +6238,7 @@ erzielt worden ist und wenn die Vereinbarung zwischen den Parteien ein weiteres
 Verfahren nicht ausschliesst.
 2. Haben die Parteien auch eine Frist vereinbart, so gilt Absatz 1 erst nach Ablauf
 dieser Frist.
-
-118
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 282
-
-0.747.305.15
 
 Verpflichtungen aus allgemeinen, regionalen oder zweiseitigen
 Übereinkünften
@@ -6255,6 +6271,13 @@ Anlage V Abschnitt 1 oder einem anderen Vergleichsverfahren zu unterwerfen.
 2. Wird der Aufforderung entsprochen und einigen sich die Parteien über das anzuwendende Vergleichsverfahren, so kann jede Partei die Streitigkeit diesem Verfahren unterwerfen.
 3. Wird der Aufforderung nicht entsprochen oder einigen sich die Parteien nicht
 über das Verfahren, so gilt das Vergleichsverfahren als beendet.
+
+120
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 4. Ist eine Streitigkeit einem Vergleichsverfahren unterworfen worden, so kann
 dieses nur in Übereinstimmung mit dem vereinbarten Vergleichsverfahren beendet
 werden, sofern die Parteien nichts anderes vereinbaren.
@@ -6263,16 +6286,9 @@ Art. 285
 Anwendung dieses Abschnitts auf nach Teil XI unterbreitete
 Streitigkeiten
 
-Dieser Abschnitt findet auf jede Streitigkeit Anwendung, die auf Grund des Teiles
-XI Abschnitt 5 in Übereinstimmung mit den im vorliegenden Teil vorgesehenen
+Dieser Abschnitt findet auf jede Streitigkeit Anwendung, die auf Grund des Teiles XI Abschnitt 5 in Übereinstimmung mit den im vorliegenden Teil vorgesehenen
 Verfahren beizulegen ist. Ist ein Rechtsträger, der nicht Vertragsstaat ist, Partei einer
 solchen Streitigkeit, so findet der vorliegende Abschnitt sinngemäss Anwendung.
-
-119
-
-0.747.305.15
-
-Schifffahrt
 
 Abschnitt 2:
 Obligatorische Verfahren, die zu bindenden Entscheidungen führen
@@ -6311,6 +6327,13 @@ Teil XI Abschnitt 5 vorgesehen, noch wird sie durch eine solche Verpflichtung
 berührt.
 3. Ist ein Vertragsstaat Partei einer nicht von einer gültigen Erklärung erfassten
 Streitigkeit, so wird angenommen, dass er dem Schiedsverfahren in Übereinstimmung mit Anlage VII zugestimmt hat.
+
+121
+
+0.747.305.15
+
+Schifffahrt
+
 4. Haben die Streitparteien demselben Verfahren zur Beilegung der Streitigkeit
 zugestimmt, so kann sie nur diesem Verfahren unterworfen werden, sofern die
 Parteien nichts anderes vereinbaren.
@@ -6322,13 +6345,6 @@ nachdem eine Mitteilung des Widerrufs beim Generalsekretär der Vereinten Nation
 einer Erklärung berührt nicht das anhängige Verfahren vor einem Gerichtshof oder
 einem Gericht, die auf Grund dieses Artikels zuständig sind, sofern die Parteien
 nichts anderes vereinbaren.
-
-120
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 8. Die in diesem Artikel genannten Erklärungen und Mitteilungen werden beim
 Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt den Vertragsstaaten Abschriften davon.
 Art. 288
@@ -6353,7 +6369,14 @@ ein Gerichtshof oder Gericht in Ausübung seiner Zuständigkeit nach diesem Absc
 Parteien mindestens zwei wissenschaftliche oder technische Sachverständige vorzugsweise aus der massgeblichen in Übereinstimmung mit Anlage VIII Artikel 2
 aufgestellten Liste auswählen, die an der Verhandlung vor dem Gerichtshof oder
 Gericht ohne Stimmrecht teilnehmen.
+
+122
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 290
+
+0.747.305.15
 
 Vorläufige Massnahmen
 
@@ -6365,13 +6388,6 @@ Umstände, die sie rechtfertigen, sich geändert haben oder nicht mehr bestehen.
 3. Vorläufige Massnahmen können auf Grund dieses Artikels nur auf Antrag einer
 Streitpartei und nur, nachdem die Parteien Gelegenheit zur Anhörung erhalten
 haben, angeordnet, geändert oder widerrufen werden.
-
-121
-
-0.747.305.15
-
-Schifffahrt
-
 4. Der Gerichtshof oder das Gericht teilt den Streitparteien und, wenn der Gerichtshof oder das Gericht dies für angebracht hält, anderen Vertragsstaaten umgehend die
 Anordnung, die Änderung oder den Widerruf vorläufiger Massnahmen mit.
 5. Bis zur Bildung eines auf Grund dieses Abschnitts mit einer Streitigkeit befassten
@@ -6399,6 +6415,12 @@ Sofortige Freigabe von Schiffen und Besatzungen
 Flagge eines anderen Vertragsstaats führt, und wird behauptet, dass der zurückhaltende Staat die Bestimmungen dieses Übereinkommens über die sofortige Freigabe
 des Schiffes oder seiner Besatzung nach Hinterlegung einer angemessenen Kaution
 oder anderen finanziellen Sicherheit nicht eingehalten hat, so kann die Frage der
+123
+
+0.747.305.15
+
+Schifffahrt
+
 Freigabe einem von den Parteien einvernehmlich bestimmten Gerichtshof oder
 Gericht unterbreitet werden; kommt binnen zehn Tagen nach dem Zeitpunkt des
 Zurückhaltens kein Einvernehmen zustande, so kann die Frage einem Gerichtshof
@@ -6413,12 +6435,6 @@ Gegenstand das Schiff, sein Eigentümer oder seine Besatzung ist, wird dadurch
 bezüglich des Verfahrens vor der zuständigen innerstaatlichen Instanz nicht berührt.
 Die Behörden des zurückhaltenden Staates bleiben befugt, das Schiff oder seine
 Besatzung jederzeit freizugeben.
-122
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 4. Nach Hinterlegung der von dem Gerichtshof oder Gericht bestimmten Kaution
 oder anderen finanziellen Sicherheit führen die Behörden des zurückhaltenden
 Staates sofort die Entscheidung des Gerichtshofs oder Gerichts über die Freigabe des
@@ -6450,7 +6466,14 @@ angemessene Frist, innerhalb deren sie den Gerichtshof oder das Gericht ersuchen
 können, eine Entscheidung in Übereinstimmung mit Absatz 1 zu treffen.
 3. Dieser Artikel berührt nicht das Recht einer Streitpartei, in Übereinstimmung mit
 den anwendbaren Verfahrensregeln prozesshindernde Einreden geltend zu machen.
+
+124
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 295
+
+0.747.305.15
 
 Erschöpfung der innerstaatlichen Rechtsmittel
 
@@ -6466,12 +6489,6 @@ Endgültigkeit und Verbindlichkeit der Entscheidungen
 befolgt.
 2. Die Entscheidung ist nur für die Parteien und nur in Bezug auf die betreffende
 Streitigkeit bindend.
-
-123
-
-0.747.305.15
-
-Schifffahrt
 
 Abschnitt 3:
 Grenzen und Ausnahmen der Anwendbarkeit des Abschnitts 2
@@ -6509,8 +6526,16 @@ worden sind.
 
 Streitigkeiten über die Auslegung oder Anwendung dieses Übereinkommens
 hinsichtlich der wissenschaftlichen Meeresforschung werden in Übereinstimmung mit Abschnitt 2 beigelegt; der Küstenstaat ist jedoch nicht verpflichtet, zuzustimmen, dass einer solchen Beilegung eine Streitigkeit unterworfen wird, die sich ergibt:
-i) aus der Ausübung eines Rechts oder des Ermessens in Übereinstimmung mit Artikel 246 durch den Küstenstaat; oder
-ii) aus einem Beschluss des Küstenstaats, die Unterbrechung oder Einstellung eines Forschungsvorhabens in Übereinstimmung mit Artikel 253
+125
+
+0.747.305.15
+i)
+ii)
+
+Schifffahrt
+
+aus der Ausübung eines Rechts oder des Ermessens in Übereinstimmung mit Artikel 246 durch den Küstenstaat; oder
+aus einem Beschluss des Küstenstaats, die Unterbrechung oder Einstellung eines Forschungsvorhabens in Übereinstimmung mit Artikel 253
 anzuordnen.
 
 b)
@@ -6522,12 +6547,6 @@ Vergleichsverfahren nach Anlage V Abschnitt 2 unterworfen; jedoch darf
 die Vergleichskommission die Ausübung des Ermessens des Küstenstaats,
 nach Artikel 246 Absatz 6 bestimmte Gebiete zu bezeichnen oder in Übereinstimmung mit Artikel 246 Absatz 5 die Zustimmung zu versagen, nicht in
 Frage stellen.
-
-124
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
 
 3. a)
 
@@ -6566,7 +6585,13 @@ d)
 Der Bericht der Vergleichskommission wird den geeigneten internationalen
 Organisationen übermittelt.
 
+126
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 e)
+
+0.747.305.15
 
 Beim Aushandeln der in den Artikeln 69 und 70 vorgesehenen Übereinkünfte nehmen die Vertragsstaaten, sofern sie nichts anderes vereinbaren,
 eine Bestimmung über die von ihnen zu ergreifenden Massnahmen auf, um
@@ -6580,15 +6605,7 @@ Fakultative Ausnahmen der Anwendbarkeit des Abschnitts 2
 
 1. Ein Staat kann unbeschadet der Verpflichtungen aus Abschnitt 1, wenn er dieses
 Übereinkommen unterzeichnet, ratifiziert oder ihm beitritt, oder zu jedem späteren
-Zeitpunkt schriftlich erklären, dass er einem oder mehreren der in Abschnitt 2 vor-
-
-125
-
-0.747.305.15
-
-Schifffahrt
-
-gesehenen Verfahren in Bezug auf eine oder mehrere der folgenden Arten von
+Zeitpunkt schriftlich erklären, dass er einem oder mehreren der in Abschnitt 2 vorgesehenen Verfahren in Bezug auf eine oder mehrere der folgenden Arten von
 Streitigkeiten nicht zustimmt:
 a)
 
@@ -6599,10 +6616,10 @@ und 83 betreffend die Abgrenzung von Meeresgebieten oder über historische Bucht
 die Erklärung abgegeben hat, beim Entstehen einer solchen Streitigkeit
 nach Inkrafttreten dieses Übereinkommens und wenn innerhalb einer
 angemessenen Frist in Verhandlungen zwischen den Parteien keine Einigung erzielt wird, auf Antrag einer Streitpartei der Unterwerfung der
-Angelegenheit unter ein Vergleichsverfahren nach Anlage V Abschnitt
-2 zu; jede Streitigkeit, die notwendigerweise die gleichzeitige Prüfung
-einer nicht beigelegten Streitigkeit betreffend die Souveränität oder andere Rechte über ein Festland- oder Inselgebiet umfasst, ist von dieser
-Unterwerfung ausgenommen.
+Angelegenheit unter ein Vergleichsverfahren nach Anlage V Abschnitt 2 zu; jede Streitigkeit, die notwendigerweise die gleichzeitige
+Prüfung einer nicht beigelegten Streitigkeit betreffend die Souveränität
+oder andere Rechte über ein Festland- oder Inselgebiet umfasst, ist von
+dieser Unterwerfung ausgenommen.
 ii) Nachdem die Vergleichskommission ihren Bericht vorgelegt hat, der
 mit Gründen zu versehen ist, handeln die Parteien auf seiner Grundlage
 eine Übereinkunft aus; führen diese Verhandlungen nicht zu einer
@@ -6622,7 +6639,12 @@ als Handelszwecken dienen, und Streitigkeiten über Vollstreckungshandlungen in 
 Artikel 297 Absatz 2 oder 3 von der Gerichtsbarkeit eines Gerichtshofs oder
 Gerichts ausgenommen sind;
 
+127
+
+0.747.305.15
 c)
+
+Schifffahrt
 
 Streitigkeiten, bei denen der Sicherheitsrat der Vereinten Nationen die ihm
 durch die Satzung der Vereinten Nationen übertragenen Aufgaben wahrnimmt, sofern der Sicherheitsrat nicht beschliesst, den Gegenstand von seiner Tagesordnung abzusetzen, oder die Parteien auffordert, die Streitigkeit
@@ -6634,13 +6656,6 @@ Erklärung ausgenommene Streitigkeit einem Verfahren nach diesem Übereinkommen 
 3. Ein Vertragsstaat, der eine Erklärung nach Absatz 1 abgegeben hat, ist nicht
 berechtigt, eine Streitigkeit, die zu der Art der ausgenommenen Streitigkeiten gehört, im Verhältnis zu einem anderen Vertragsstaat ohne dessen Zustimmung einem
 Verfahren nach diesem Übereinkommen zu unterwerfen.
-
-126
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 4. Hat ein Vertragsstaat eine Erklärung nach Absatz 1 Buchstabe a abgegeben, so
 kann ein anderer Vertragsstaat eine Streitigkeit, die zu einer der ausgenommenen
 Arten gehört, im Verhältnis zu dem Vertragsstaat, der die Erklärung abgegeben hat,
@@ -6667,7 +6682,14 @@ Treu und Glauben und Rechtsmissbrauch
 Die Vertragsstaaten erfüllen die auf Grund dieses Übereinkommens übernommenen
 Verpflichtungen nach Treu und Glauben und üben die in dem Übereinkommen
 anerkannten Rechte, Hoheitsbefugnisse und Freiheiten in einer Weise aus, die keinen Rechtsmissbrauch darstellt.
+
+128
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 301
+
+0.747.305.15
 
 Friedliche Nutzung der Meere
 
@@ -6681,12 +6703,7 @@ Preisgabe von Informationen
 
 Unbeschadet des Rechts eines Vertragsstaats, die in diesem Übereinkommen vorgesehenen Verfahren zur Beilegung von Streitigkeiten anzuwenden, ist das Übereinkommen nicht so auszulegen, als habe ein Vertragsstaat in Erfüllung seiner Verpflichtungen aus dem Übereinkommen Informationen zu erteilen, deren Preisgabe
 seinen wesentlichen Sicherheitsinteressen entgegensteht.
-127
-
-0.747.305.15
 Art. 303
-
-Schifffahrt
 
 Im Meer gefundene archäologische und historische Gegenstände
 
@@ -6707,6 +6724,12 @@ Art. 304
 Verantwortlichkeit und Haftung für Schäden
 
 Die Bestimmungen dieses Übereinkommens über die Verantwortlichkeit und Haftung für Schäden berühren nicht die Anwendung geltender Regeln und die Entwicklung weiterer Regeln über die völkerrechtliche Verantwortlichkeit und Haftung.
+
+129
+
+0.747.305.15
+
+Schifffahrt
 
 Teil XVII
 Schlussbestimmungen
@@ -6738,15 +6761,9 @@ e)
 
 für alle Gebiete mit voller innerer Selbstregierung, die als solche von den
 Vereinten Nationen anerkannt sind, jedoch noch nicht die volle Unabhängigkeit im Einklang mit der Resolution 1514 (XV) der Generalversammlung
-
-128
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 erlangt haben, und die für die in diesem Übereinkommen geregelten Angelegenheiten zuständig sind, einschliesslich der Zuständigkeit, Verträge über
 diese Angelegenheiten zu schliessen;
+
 f)
 
 für internationale Organisationen in Übereinstimmung mit Anlage IX.
@@ -6770,7 +6787,13 @@ Beitritt
 Dieses Übereinkommen steht den Staaten und den anderen in Artikel 305 bezeichneten Rechtsträgern zum Beitritt offen. Der Beitritt durch die in Artikel 305 Absatz 1
 Buchstabe f bezeichneten Rechtsträger erfolgt in Übereinstimmung mit Anlage IX.
 Die Beitrittsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt.
+130
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 308
+
+0.747.305.15
 
 Inkrafttreten
 
@@ -6788,13 +6811,7 @@ Verfahren werden bis zu ihrer förmlichen Annahme durch die Behörde in Überein
 der Dritten Seerechtskonferenz der Vereinten Nationen in Bezug auf vorbereitende
 Investitionen und mit den von der Vorbereitungskommission entsprechend dieser
 Resolution gefassten Beschlüssen.
-
-129
-
-0.747.305.15
 Art. 309
-
-Schifffahrt
 
 Vorbehalte und Ausnahmen
 
@@ -6814,10 +6831,20 @@ Verhältnis zu anderen Übereinkommen und internationalen
 Übereinkünften
 
 1. Dieses Übereinkommen hat zwischen den Vertragsstaaten Vorrang vor den
-Genfer Übereinkommen vom 29. April 19586 über das Seerecht.
+Genfer Übereinkommen vom 29. April 19585 über das Seerecht.
 2. Dieses Übereinkommen ändert nicht die Rechte und Pflichten der Vertragsstaaten
 aus anderen Übereinkünften, die mit dem Übereinkommen vereinbar sind und andere Vertragsstaaten in dem Genuss ihrer Rechte oder in der Erfüllung ihrer Pflichten
 aus dem Übereinkommen nicht beeinträchtigen.
+5
+
+SR 0.747.305.11, SR 0.747.305.12, SR 0.747.305.13, SR 0.747.305.14
+
+131
+
+0.747.305.15
+
+Schifffahrt
+
 3. Zwei oder mehr Vertragsstaaten können Übereinkünfte schliessen, welche die
 Anwendung von Bestimmungen dieses Übereinkommens modifizieren oder suspendieren und nur auf die Beziehungen zwischen ihnen Anwendung finden; diese
 Übereinkünfte dürfen sich jedoch nicht auf eine Bestimmung beziehen, von der
@@ -6834,17 +6861,7 @@ Artikel dieses Übereinkommens ausdrücklich zugelassen oder gewahrt sind.
 wesentliche Grundsatz über das gemeinsame Erbe der Menschheit nicht geändert
 werden darf und dass sie nicht Vertragspartei einer Übereinkunft werden, die von
 diesem Grundsatz abweicht.
-6
-
-130
-
-SR 0.747.305.11/.14
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 312
-
-0.747.305.15
 
 Änderung
 
@@ -6866,8 +6883,16 @@ Art. 313
 Änderung durch vereinfachtes Verfahren
 
 1. Ein Vertragsstaat kann durch eine an den Generalsekretär der Vereinten Nationen
-gerichtete schriftliche Mitteilung eine Änderung dieses Übereinkommens vorschlagen, die sich nicht auf Tätigkeiten im Gebiet bezieht und ohne Einberufung einer
-Konferenz durch das in diesem Artikel festgelegte vereinfachte Verfahren angenommen werden soll. Der Generalsekretär leitet die Mitteilung an alle Vertragsstaaten weiter.
+gerichtete schriftliche Mitteilung eine Änderung dieses Übereinkommens vorschlagen, die sich nicht auf Tätigkeiten im Gebiet bezieht und ohne Einberufung
+einer Konferenz durch das in diesem Artikel festgelegte vereinfachte Verfahren
+
+132
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
+angenommen werden soll. Der Generalsekretär leitet die Mitteilung an alle Vertragsstaaten weiter.
 2. Erhebt ein Vertragsstaat innerhalb von zwölf Monaten nach dem Tag der Weiterleitung der Mitteilung Einspruch gegen die vorgeschlagene Änderung oder gegen
 den Vorschlag, sie durch vereinfachtes Verfahren anzunehmen, so gilt die Änderung
 als abgelehnt. Der Generalsekretär notifiziert dies umgehend allen Vertragsstaaten.
@@ -6887,12 +6912,6 @@ der Bestimmungen der Anlage VI Abschnitt 4. Der Generalsekretär leitet diese
 Mitteilung an alle Vertragsstaaten weiter. Ist die vorgeschlagene Änderung vom Rat
 genehmigt worden, so bedarf sie der Genehmigung durch die Versammlung. Die
 Vertreter der Vertragsstaaten in diesen Organen sind bevollmächtigt, die vorgeschlagene Änderung zu prüfen und zu genehmigen. Die vorgeschlagene Änderung
-131
-
-0.747.305.15
-
-Schifffahrt
-
 gilt als angenommen, so wie sie von dem Rat und der Versammlung genehmigt
 wurde.
 2. Vor der Genehmigung einer Änderung nach Absatz 1 tragen der Rat und die
@@ -6913,6 +6932,12 @@ Inkrafttreten von Änderungen
 
 1. Änderungen dieses Übereinkommens, mit Ausnahme der in Absatz 5 bezeichneten, treten für die Vertragsstaaten, die sie ratifizieren oder ihnen beitreten, am dreissigsten Tag nach Hinterlegung der Ratifikations- oder Beitrittsurkunden von zwei
 Dritteln der Vertragsstaaten oder von 60 Vertragsstaaten, je nachdem, welche Zahl
+133
+
+0.747.305.15
+
+Schifffahrt
+
 grösser ist, in Kraft. Solche Änderungen beeinträchtigen andere Vertragsstaaten
 nicht in dem Genuss ihrer Rechte oder in der Erfüllung ihrer Pflichten aus dem
 Übereinkommen.
@@ -6933,13 +6958,6 @@ Vertragsstaat, der durch die Änderung nicht gebunden ist.
 5. Eine Änderung, die sich ausschliesslich auf Tätigkeiten im Gebiet bezieht, sowie
 eine Änderung der Anlage VI tritt für alle Vertragsstaaten ein Jahr nach Hinterlegung der Ratifikations- oder Beitrittsurkunden von drei Vierteln der Vertragsstaaten
 in Kraft.
-
-132
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 6. Ein Staat, der nach dem Inkrafttreten von Änderungen in Übereinstimmung mit
 Absatz 5 Vertragspartei dieses Übereinkommens wird, gilt als Vertragspartei des so
 geänderten Übereinkommens.
@@ -6966,7 +6984,13 @@ Status der Anlagen
 Die Anlagen sind Bestandteil dieses Übereinkommens; sofern nicht ausdrücklich
 etwas anderes vorgesehen ist, schliesst eine Bezugnahme auf das Übereinkommen
 oder auf einen seiner Teile auch eine Bezugnahme auf die betreffenden Anlagen ein.
+134
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 319
+
+0.747.305.15
 
 Depositar
 
@@ -6996,12 +7020,6 @@ e)
 
 Er beruft die notwendigen Tagungen der Vertragsstaaten in Übereinstimmung mit diesem Übereinkommen ein.
 
-133
-
-0.747.305.15
-
-Schifffahrt
-
 3. a)
 
 Der Generalsekretär übermittelt ferner den in Artikel 156 genannten Beobachtern:
@@ -7026,12 +7044,12 @@ Nationen hinterlegt.
 Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 Geschehen zu Montego Bay am 10. Dezember 1982.
 (Es folgen die Unterschriften)
-
-134
-
-Seerechtsübereinkommen der Vereinten Nationen
+135
 
 0.747.305.15
+
+Schifffahrt
+
 Anlage I
 
 Weit wandernde Arten
@@ -7085,12 +7103,11 @@ Rhincodon typus; Familie Carcharhinidae; Familie Sphyrnidae; Familie Isurida
 Familie Eschrichtiidae; Familie Monodontidae; Familie Ziphiidae; Familie
 Delphinidae
 
-135
+136
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
-
 Anlage II
 
 Kommission zur Begrenzung des Festlandsockels
@@ -7120,17 +7137,15 @@ Art. 3
 1. Die Kommission hat folgende Aufgaben:
 a)
 
-136
-
 die Daten und die sonstigen von Küstenstaaten vorgelegten Unterlagen über
 die äusseren Grenzen des Festlandsockels in Gebieten zu prüfen, in denen
-sich diese Grenzen jenseits von 200 Seemeilen erstrecken, und Empfehlun-
-
-Seerechtsübereinkommen der Vereinten Nationen
+sich diese Grenzen jenseits von 200 Seemeilen erstrecken, und Empfeh137
 
 0.747.305.15
 
-gen in Übereinstimmung mit Artikel 76 und der von der Dritten Seerechtskonferenz der Vereinten Nationen am 29. August 1980 angenommenen Verständniserklärung abzugeben;
+Schifffahrt
+
+lungen in Übereinstimmung mit Artikel 76 und der von der Dritten Seerechtskonferenz der Vereinten Nationen am 29. August 1980 angenommenen Verständniserklärung abzugeben;
 b)
 
 auf Ersuchen des betreffenden Küstenstaats während der Ausarbeitung der
@@ -7161,11 +7176,11 @@ Art. 6
 2. Die Billigung der Empfehlungen der Unterkommission durch die Kommission
 erfolgt mit Zweidrittelmehrheit der anwesenden und abstimmenden Kommissionsmitglieder.
 
-137
+138
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 3. Die Empfehlungen der Kommission werden dem Küstenstaat, der den Antrag
 unterbreitet hat, und dem Generalsekretär der Vereinten Nationen schriftlich übermittelt.
@@ -7179,11 +7194,12 @@ Antrag bei der Kommission ein.
 Art. 9
 Die Handlungen der Kommission lassen Fragen der Festlegung der Grenzen zwischen Staaten mit gegenüberliegenden oder aneinander angrenzenden Küsten unberührt.
 
-138
-
-Seerechtsübereinkommen der Vereinten Nationen
+139
 
 0.747.305.15
+
+Schifffahrt
+
 Anlage III
 
 Grundbedingungen für die Prospektion,
@@ -7226,16 +7242,17 @@ zusätzlichen Anforderungen nach Artikel 9 dieser Anlage.
 3. Erforschung und Ausbeutung dürfen nur in den Feldern durchgeführt werden, die
 in den in Artikel 153 Absatz 3 bezeichneten und von der Behörde in Übereinstimmung mit diesem Übereinkommen und den einschlägigen Regeln, Vorschriften und
 Verfahren der Behörde bestätigten Arbeitsplänen festgelegt worden sind.
+
+140
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 4. Jeder bestätigte Arbeitsplan:
 a)
 
 muss mit diesem Übereinkommen und den Regeln, Vorschriften und Verfahren der Behörde im Einklang stehen;
-
-139
-
-0.747.305.15
-
-Schifffahrt
 
 b)
 
@@ -7276,16 +7293,17 @@ Staat haftet jedoch nicht für Schäden, die entstehen, wenn der von ihm befürw
 Vertragsnehmer seinen Verpflichtungen nicht nachkommt, sofern der betreffende
 Vertragsstaat Gesetze und sonstige Vorschriften erlassen und Verwaltungsmassnahmen ergriffen hat, die im Rahmen seines Rechtssystems in angemessener Weise
 geeignet sind, die Einhaltung der Verpflichtungen von Personen unter seiner Hoheitsgewalt sicherzustellen.
+
+141
+
+0.747.305.15
+
+Schifffahrt
+
 5. Bei den Verfahren zur Feststellung der Voraussetzungen von Vertragsstaaten, die
 Antragsteller sind, ist ihre Eigenschaft als Staat zu berücksichtigen.
 6. Die Eignungsanforderungen schreiben vor, dass sich jeder Antragsteller ohne
 Ausnahme in seinem Antrag verpflichtet:
-140
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 a)
 
 die ihm aus Teil XI erwachsenden anwendbaren Verpflichtungen, die Regeln, Vorschriften und Verfahren der Behörde, die Beschlüsse der Organe
@@ -7333,17 +7351,17 @@ Er erwirkt vom Eigentümer einer Technologie, die bei der Durchführung der
 Tätigkeiten im Gebiet im Rahmen des Vertrags angewendet wird, die im
 Allgemeinen auf dem freien Markt nicht erhältlich ist und die nicht unter
 Buchstabe a fällt, die schriftliche Zusicherung, dass der Eigentümer auf Ersuchen der Behörde dem Unternehmen diese Technologie auf Grund von Lizenzverträgen oder sonstigen geeigneten Vereinbarungen zu angemessenen
+
+142
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 und annehmbaren kommerziellen Bedingungen in demselben Umfang wie
 dem Vertragsnehmer zur Verfügung stellen wird. Wird diese Zusicherung
 nicht erteilt, so darf die betreffende Technologie von dem Vertragsnehmer
 bei der Durchführung der Tätigkeiten im Gebiet nicht angewendet werden.
-
-141
-
-0.747.305.15
-
-Schifffahrt
-
 c)
 
 Er erwirbt auf Ersuchen des Unternehmens und wenn es ohne erhebliche
@@ -7365,8 +7383,8 @@ unmittelbar mit dem Eigentümer der Technologie zu verhandeln.
 
 e)
 
-Er ergreift dieselben Massnahmen, wie sie unter den Buchstaben a, b, c und
-d vorgeschrieben sind, zum Nutzen eines Entwicklungsstaats oder einer
+Er ergreift dieselben Massnahmen, wie sie unter den Buchstaben a, b, c
+und d vorgeschrieben sind, zum Nutzen eines Entwicklungsstaats oder einer
 Gruppe von Entwicklungsstaaten, die einen Vertrag nach Artikel 9 dieser
 Anlage beantragt haben; diese Massnahmen sind jedoch auf die Ausbeutung
 des von dem Vertragsnehmer vorgeschlagenen und nach Artikel 8 dieser
@@ -7375,20 +7393,23 @@ Rahmen des von dem Entwicklungsstaat oder der Gruppe von Entwicklungsstaaten ang
 Verpflichtung aus dieser Bestimmung gilt nur für Vertragsnehmer, um deren
 Technologie noch nicht vom Unternehmen ersucht wurde oder deren Technologie noch nicht an dieses weitergegeben worden ist.
 
-4. Streitigkeiten über die Verpflichtungen nach Absatz 3 wie über andere Bestimmungen der Verträge unterliegen dem Verfahren der obligatorischen Beilegung von
-Streitigkeiten in Übereinstimmung mit Teil XI; bei Verstössen gegen diese Verpflichtungen können die Suspendierung oder Beendigung des Vertrags oder Geldstrafen in Übereinstimmung mit Artikel 18 dieser Anlage angeordnet werden. Streitigkeiten darüber, ob ein Angebot des Vertragsnehmers angemessene und annehmbare kommerzielle Bedingungen enthält, können von jeder Partei in Übereinstimmung mit der UNCITRAL-Schiedsordnung oder einer anderen in den Regeln,
-Vorschriften und Verfahren der Behörde möglicherweise vorgeschriebenen Schiedsordnung einem bindenden Handelsschiedsverfahren unterworfen werden. Wird in
-dem Schiedsverfahren festgestellt, dass das Angebot des Vertragsnehmers keine
-angemessenen und annehmbaren kommerziellen Bedingungen enthält, so wird dem
-Vertragsnehmer eine Frist von 45 Tagen eingeräumt, in der er sein Angebot über-
-
-142
-
-Seerechtsübereinkommen der Vereinten Nationen
+4. Streitigkeiten über die Verpflichtungen nach Absatz 3 wie über andere Bestimmungen der Verträge unterliegen dem Verfahren der obligatorischen Beilegung
+von Streitigkeiten in Übereinstimmung mit Teil XI; bei Verstössen gegen diese
+Verpflichtungen können die Suspendierung oder Beendigung des Vertrags oder
+Geldstrafen in Übereinstimmung mit Artikel 18 dieser Anlage angeordnet werden.
+Streitigkeiten darüber, ob ein Angebot des Vertragsnehmers angemessene und
+annehmbare kommerzielle Bedingungen enthält, können von jeder Partei in Übereinstimmung mit der UNCITRAL-Schiedsordnung oder einer anderen in den Regeln, Vorschriften und Verfahren der Behörde möglicherweise vorgeschriebenen
+Schiedsordnung einem bindenden Handelsschiedsverfahren unterworfen werden.
+143
 
 0.747.305.15
 
-prüfen und mit den genannten Bedingungen in Einklang bringen kann, bevor die
+Schifffahrt
+
+Wird in dem Schiedsverfahren festgestellt, dass das Angebot des Vertragsnehmers
+keine angemessenen und annehmbaren kommerziellen Bedingungen enthält, so wird
+dem Vertragsnehmer eine Frist von 45 Tagen eingeräumt, in der er sein Angebot
+überprüfen und mit den genannten Bedingungen in Einklang bringen kann, bevor die
 Behörde Massnahmen in Übereinstimmung mit Artikel 18 dieser Anlage ergreift.
 5. Kann das Unternehmen die geeignete Technologie zu angemessenen und annehmbaren kommerziellen Bedingungen nicht erhalten, um rechtzeitig mit der Gewinnung und Verarbeitung von Mineralien aus dem Gebiet zu beginnen, so kann der Rat
 oder die Versammlung eine Gruppe von Vertragsstaaten einberufen, die sich aus den
@@ -7422,20 +7443,20 @@ Monate beginnt die Behörde mit der Prüfung der vorgeschlagenen Arbeitspläne.
 Vertrags stellt die Behörde zunächst fest:
 a)
 
+144
+
 ob der Antragsteller die für die Antragstellung in Übereinstimmung mit Artikel 4 dieser Anlage festgelegten Verfahren eingehalten hat und gegenüber
 der Behörde die nach jenem Artikel erforderlichen Verpflichtungen eingegangen ist und die entsprechenden Zusicherungen abgegeben hat. Werden
 diese Verfahren nicht eingehalten oder fehlt eine dieser Verpflichtungen und
 Zusicherungen, so wird dem Antragsteller eine Frist von 45 Tagen eingeräumt, um dies nachzuholen;
 
+Seerechtsübereinkommen der Vereinten Nationen
+
 b)
-
-ob der Antragsteller die erforderlichen Voraussetzungen nach Artikel 4 dieser Anlage erfüllt.
-
-143
 
 0.747.305.15
 
-Schifffahrt
+ob der Antragsteller die erforderlichen Voraussetzungen nach Artikel 4 dieser Anlage erfüllt.
 
 3. Alle vorgeschlagenen Arbeitspläne werden in der Reihenfolge ihres Eingangs
 geprüft. Die vorgeschlagenen Arbeitspläne müssen den diesbezüglichen Bestimmungen dieses Übereinkommens sowie den Regeln, Vorschriften und Verfahren der
@@ -7480,15 +7501,15 @@ im Gebiet ausschliessen.
 Artikel 151 Absatz 3 genannten Übergangszeit durch Regeln, Vorschriften und
 Verfahren andere mit dem Übereinkommen im Einklang stehende Verfahren und
 Kriterien für die Entscheidung darüber festsetzen, welchen Antragstellern die Bestätigung der Arbeitspläne in Fällen erteilt werden soll, in denen eine Auswahl zwischen mehreren Antragstellern für ein vorgeschlagenes Feld getroffen werden muss.
-Diese Verfahren und Kriterien müssen gewährleisten, dass die Arbeitspläne auf
-gerechter und nicht diskriminierender Grundlage bestätigt werden.
-144
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-Art. 7
+145
 
 0.747.305.15
+
+Schifffahrt
+
+Diese Verfahren und Kriterien müssen gewährleisten, dass die Arbeitspläne auf
+gerechter und nicht diskriminierender Grundlage bestätigt werden.
+Art. 7
 
 Auswahl zwischen Antragstellern auf Erteilung
 von Produktionsgenehmigungen
@@ -7503,8 +7524,7 @@ oder wegen der Verpflichtungen der Behörde aus einem Rohstoffübereinkommen
 oder einer entsprechenden Vereinbarung, deren Vertragspartei sie nach Artikel 151
 Absatz 1 geworden ist, eine Auswahl zwischen den Antragstellern auf Produktionsgenehmigungen getroffen werden, so trifft die Behörde die Auswahl auf der Grundlage der in ihren Regeln, Vorschriften und Verfahren festgelegten objektiven und
 nicht diskriminierenden Massstäbe.
-3. Bei Anwendung des Absatzes 2 räumt die Behörde den Antragstellern Vorrang
-ein:
+3. Bei Anwendung des Absatzes 2 räumt die Behörde den Antragstellern Vorrang ein:
 a)
 
 die unter Berücksichtigung ihrer finanziellen und technischen Leistungsfähigkeit und gegebenenfalls der Art und Weise, wie sie früher bestätigte
@@ -7528,18 +7548,19 @@ dieser Tätigkeiten zu verhindern.
 Anträge auf Produktionsgenehmigungen für reservierte Felder Vorrang.
 7. Die in diesem Artikel genannten Entscheidungen werden so bald wie möglich
 nach Ablauf jeder Periode getroffen.
+
+146
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 8
+
+0.747.305.15
 
 Reservierung von Feldern
 
 Mit Ausnahme der Anträge des Unternehmens oder anderer Rechtsträger auf reservierte Felder muss sich jeder Antrag auf ein Gesamtfeld beziehen, das nicht ein
 einziges zusammenhängendes Feld zu sein braucht, jedoch so gross und seinem
-145
-
-0.747.305.15
-
-Schifffahrt
-
 geschätzten kommerziellen Wert nach so beschaffen sein muss, dass zwei Abbauvorgänge möglich sind. Der Antragsteller gibt die Koordinaten an, die das Feld in
 zwei Hälften von gleichem geschätztem kommerziellem Wert teilen, und legt alle
 von ihm für die beiden Teile gesammelten Daten vor. Unbeschadet der Befugnisse
@@ -7571,18 +7592,18 @@ juristische Person, die von ihm befürwortet und von ihm oder einem anderen Entw
 oder eine Gruppe von diesen kann der Behörde den Wunsch mitteilen, nach Artikel 6 dieser Anlage für ein reserviertes Feld einen Arbeitsplan vorzulegen. Der
 Arbeitsplan wird geprüft, wenn das Unternehmen nach Absatz 1 beschliesst, die
 Tätigkeiten in dem betreffenden Feld nicht selbst durchzuführen.
+
+147
+
+0.747.305.15
 Art. 10
+
+Schifffahrt
 
 Bevorzugung und Vorrang von Antragstellern
 
 Hat ein Unternehmer nach Artikel 3 Absatz 4 Buchstabe c dieser Anlage einen
 bestätigten Arbeitsplan nur für die Erforschung, so geniesst er gegenüber den Antragstellern für einen Arbeitsplan zur Ausbeutung desselben Feldes und derselben
-146
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 Ressourcen Bevorzugung und Vorrang. Die Bevorzugung oder der Vorrang kann
 dem Unternehmer jedoch entzogen werden, wenn er den Arbeitsplan nicht zufriedenstellend ausgeführt hat.
 Art. 11
@@ -7626,6 +7647,12 @@ c)
 für eine gleiche finanzielle Behandlung und für vergleichbare finanzielle
 Verpflichtungen der Vertragsnehmer zu sorgen;
 
+148
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 d)
 
 für die Vertragsnehmer Anreize auf einheitlicher und nichtdiskriminierender
@@ -7633,11 +7660,6 @@ Grundlage zu schaffen, mit dem Unternehmen und den Entwicklungsstaaten
 oder deren Angehörigen gemeinschaftliche Vereinbarungen zu treffen, die
 Weitergabe von Technologie an die Genannten anzuregen und das Personal
 der Behörde und der Entwicklungsstaaten auszubilden;
-147
-
-0.747.305.15
-
-Schifffahrt
 
 e)
 
@@ -7679,17 +7701,16 @@ wird wie folgt festgesetzt:
 i) vom 1.–10. Jahr der kommerziellen Produktion 5 Prozent;
 ii) vom 11. Jahr bis zum Ende der kommerziellen Produktion 12 Prozent.
 
+149
+
+0.747.305.15
 b)
+
+Schifffahrt
 
 Der genannte Marktwert ergibt sich durch Multiplikation der Menge der
 ausgebrachten Metalle, die aus den polymetallischen Knollen erzeugt werden, welche aus dem vom Vertrag erfassten Feld gewonnen worden sind, mit
 dem Durchschnittspreis für diese Metalle während des betreffenden Rechnungsjahrs entsprechend den Absätzen 7 und 8.
-
-148
-
-0.747.305.15
-
-Seerechtsübereinkommen der Vereinten Nationen
 
 6. Entscheidet sich ein Vertragsnehmer dafür, seinen finanziellen Beitrag an die
 Behörde in Form einer Produktionsabgabe in Verbindung mit einem Anteil des
@@ -7726,52 +7747,45 @@ Der Anteil der Behörde am zurechenbaren Nettoertrag errechnet sich in
 
 Zurechenbarer Nettoertrag
 
-Der Teil, der eine Investitionsrendite
-von mehr als 0 Prozent, aber weniger
-als 10 Prozent darstellt
-Der Teil, der eine Investitionsrendite
-von mindestens 10 Prozent, aber
-weniger als 20 Prozent darstellt
-Der Teil, der eine Investitionsrendite
-von 20 Prozent oder mehr darstellt
-d)
-
-i)
-
 Anteil der Behörde
 Erste Periode der
 kommerziellen
 Produktion
 
+Der Teil, der eine Investitionsrendite
+35 Prozent
+von mehr als 0 Prozent, aber weniger
+als 10 Prozent darstellt
+Der Teil, der eine Investitionsrendite
+42,5 Prozent
+von mindestens 10 Prozent, aber weniger als 20 Prozent darstellt
+Der Teil, der eine Investitionsrendite
+50 Prozent
+von 20 Prozent oder mehr darstellt
+
+150
+
 Zweite Periode der
 kommerziellen
 Produktion
 
-35 Prozent
-
 40 Prozent
-
-42,5 Prozent
-
 50 Prozent
-
-50 Prozent
-
 70 Prozent
 
-Die erste Periode der kommerziellen Produktion nach den Buchstaben a
-und c beginnt im ersten Rechnungsjahr dieser Produktion und endet in
-dem Rechnungsjahr, in dem die Entwicklungskosten des Vertragsneh-
+Seerechtsübereinkommen der Vereinten Nationen
 
-149
+d)
 
-0.747.305.15
+i)
 
 ii)
 
-Schifffahrt
+0.747.305.15
 
-mers zusammen mit den Zinsen auf den nicht amortisierten Teil durch
+Die erste Periode der kommerziellen Produktion nach den Buchstaben a
+und c beginnt im ersten Rechnungsjahr dieser Produktion und endet in
+dem Rechnungsjahr, in dem die Entwicklungskosten des Vertragsnehmers zusammen mit den Zinsen auf den nicht amortisierten Teil durch
 seinen Barüberschuss wie folgt völlig amortisiert werden:
 Im ersten Rechnungsjahr, in dem Entwicklungskosten entstehen, entsprechen die nicht amortisierten Entwicklungskosten den Entwicklungskosten abzüglich der Barüberschüsse in dem betreffenden Jahr. In
 jedem folgenden Rechnungsjahr entsprechen die nicht amortisierten
@@ -7811,17 +7825,19 @@ g)
 
 i)
 
-150
-
-Befasst sich der Vertragsnehmer mit Abbau und Beförderung polymetallischer Knollen sowie mit der Produktion auszubringender Metalle, so bedeutet «Bruttoertrag des Vertragsnehmers» die Bruttoeinnahmen aus dem Verkauf der ausgebrachten Metalle sowie sonstige
-Beträge, von denen sinnvollerweise angenommen wird, dass sie Arbeiten auf Grund des Vertrags in Übereinstimmung mit den Finanzregeln, -vorschriften und -verfahren der Behörde zuzurechnen sind.
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-ii)
+Befasst sich der Vertragsnehmer mit Abbau und Beförderung polymetallischer Knollen sowie mit der Produktion auszubringender Metalle,
+so bedeutet «Bruttoertrag des Vertragsnehmers» die Bruttoeinnahmen
+aus dem Verkauf der ausgebrachten Metalle sowie sonstige Beträge,
+von denen sinnvollerweise angenommen wird, dass sie Arbeiten auf
+151
 
 0.747.305.15
 
+ii)
+
+Schifffahrt
+
+Grund des Vertrags in Übereinstimmung mit den Finanzregeln, -vorschriften und -verfahren der Behörde zuzurechnen sind.
 In allen anderen als den unter Buchstabe g Ziffer i und Buchstabe n Ziffer iii bezeichneten Fällen bedeutet «Bruttoertrag des Vertragsnehmers»
 die Bruttoeinnahmen aus dem Verkauf der vorangereicherten Metalle
 aus den polymetallischen Knollen, die aus dem vom Vertrag erfassten
@@ -7858,13 +7874,14 @@ k)
 Tätigkeiten für Arbeiten auf Grund des Vertrags im Einklang mit allgemein
 anerkannten Buchführungsgrundsätzen entstehen, wie zum Beispiel die feste
 Jahresgebühr oder die Produktionsabgabe, je nachdem welcher Betrag höher
-ist, Ausgaben für Löhne, Gehälter und damit zusammenhängende Leistungen, Material, Dienstleistungen, Beförderung, Verarbeitung und Absatz,
-151
+
+152
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
-Schifffahrt
-
+ist, Ausgaben für Löhne, Gehälter und damit zusammenhängende Leistungen, Material, Dienstleistungen, Beförderung, Verarbeitung und Absatz,
 Zinsen, öffentliche Versorgung und Bewahrung der Meeresumwelt, Gemeinkosten und Verwaltungskosten, die unmittelbar mit Arbeiten auf Grund des
 Vertrags zusammenhängen, sowie Nettobetriebsverluste, die wie folgt vorgetragen oder rückübertragen werden: Nettobetriebsverluste können auf
 zwei aufeinander folgende Jahre vorgetragen werden, ausser in den beiden
@@ -7884,8 +7901,6 @@ zurechenbaren Nettoertrags in dem betreffenden Jahr zu den Entwicklungskosten de
 die Entwicklungskosten des Abbaubereichs die Ausgaben für neue Ausrüstung oder den Ersatz von Ausrüstung im Abbaubereich abzüglich der ursprünglichen Kosten der ersetzten Ausrüstung.
 n)
 
-152
-
 Befasst sich der Vertragsnehmer nur mit Abbau:
 i) so bedeutet «zurechenbarer Nettoertrag» den gesamten Nettoertrag des
 Vertragsnehmers;
@@ -7899,14 +7914,18 @@ iv) so bedeutet «Entwicklungskosten des Vertragsnehmers» alle Kosten,
 die vor Aufnahme der kommerziellen Produktion entsprechend Buchstabe h Ziffer i entstehen, sowie alle Kosten, die nach Aufnahme der
 kommerziellen Produktion entsprechend Buchstabe h Ziffer ii entstehen
 und unmittelbar mit dem Abbau der Ressourcen des vom Vertrag erfassten Feldes im Einklang mit allgemein anerkannten Buchführungsgrundsätzen zusammenhängen;
-v) so bedeutet «Betriebskosten des Vertragsnehmers» die Betriebskosten
-des Vertragsnehmers nach Buchstabe k, die unmittelbar mit dem Abbau
-der Ressourcen des vom Vertrag erfassten Feldes im Einklang mit allgemein anerkannten Buchführungsgrundsätzen zusammenhängen;
 
-Seerechtsübereinkommen der Vereinten Nationen
+153
 
 0.747.305.15
 
+Schifffahrt
+
+v)
+
+so bedeutet «Betriebskosten des Vertragsnehmers» die Betriebskosten
+des Vertragsnehmers nach Buchstabe k, die unmittelbar mit dem Abbau
+der Ressourcen des vom Vertrag erfassten Feldes im Einklang mit allgemein anerkannten Buchführungsgrundsätzen zusammenhängen;
 vi) so bedeutet «Investitionsrendite» in einem Rechnungsjahr das Verhältnis des Nettoertrags des Vertragsnehmers in dem betreffenden Jahr
 zu seinen Entwicklungskosten. Zur Errechnung dieses Verhältnisses
 umfassen die Entwicklungskosten des Vertragsnehmers die Ausgaben
@@ -7947,19 +7966,19 @@ Anwendung. In allen anderen Fällen setzt die Behörde nach Rücksprache mit dem
 Vertragsnehmer einen angemessenen Preis für die genannten Erzeugnisse in Übereinstimmung mit Absatz 9 fest.
 9. a)
 
+154
+
 Alle in diesem Artikel genannten Kosten, Ausgaben, Erträge und Einnahmen
 sowie Preis- und Wertfestsetzungen ergeben sich aus Geschäften, die den
 Grundsätzen des freien Marktes oder des unabhängigen Unternehmens
 (arm’s length transactions) entsprechen. Sie werden, falls solche Geschäfte
-fehlen, von der Behörde nach Rücksprache mit dem Vertragsnehmer so festgesetzt, als ergäben sie sich aus Geschäften, die den Grundsätzen des freien
-Marktes oder des unabhängigen Unternehmens (arm’s length transactions)
 
-153
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
-Schifffahrt
-
+fehlen, von der Behörde nach Rücksprache mit dem Vertragsnehmer so festgesetzt, als ergäben sie sich aus Geschäften, die den Grundsätzen des freien
+Marktes oder des unabhängigen Unternehmens (arm’s length transactions)
 entsprechen, wobei einschlägige Geschäfte auf anderen Märkten berücksichtigt werden.
 b)
 
@@ -7992,18 +8011,19 @@ Vergleichsjahr ausgedrückt werden.
 für wirtschaftliche Planung und der Rechts- und Fachkommission Regeln, Vorschriften und Verfahren erlassen, die auf einheitlicher und nicht diskriminierender
 Grundlage Anreize für Vertragsnehmer vorsehen, um die in Absatz 1 genannten
 Ziele zu fördern.
+
+155
+
+0.747.305.15
+
+Schifffahrt
+
 15. Bei einer Streitigkeit zwischen der Behörde und einem Vertragsnehmer über die
 Auslegung oder Anwendung der finanziellen Bestimmungen eines Vertrags kann
 jede Partei die Streitigkeit einem bindenden Handelsschiedsverfahren unterwerfen,
 sofern nicht beide Parteien vereinbaren, die Streitigkeit durch andere Verfahren in
 Übereinstimmung mit Artikel 188 Absatz 2 beizulegen.
-154
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 14
-
-0.747.305.15
 
 Weitergabe von Daten
 
@@ -8012,10 +8032,9 @@ und den Bedingungen des Arbeitsplans übermittelt der Unternehmer der Behörde i
 den von ihr festgesetzten zeitlichen Abständen alle Daten, die zur wirksamen Wahrnehmung der Aufgaben und Befugnisse der Hauptorgane der Behörde in Bezug auf
 das vom Arbeitsplan erfasste Feld sowohl notwendig als auch massgeblich sind.
 2. Die in Bezug auf das vom Arbeitsplan erfasste Feld übermittelten Daten, die als
-rechtlich geschützt gelten, dürfen nur zu den in diesem Artikel genannten Zwecken verwendet werden. Daten, die von der Behörde zur Abfassung der Regeln,
-Vorschriften und Verfahren zum Schutz der Meeresumwelt und zur Sicherheit
-benötigt werden, ausgenommen Gerätekonstruktionsdaten, gelten nicht als rechtlich
-geschützt.
+rechtlich geschützt gelten, dürfen nur zu den in diesem Artikel genannten Zwecken
+verwendet werden. Daten, die von der Behörde zur Abfassung der Regeln, Vorschriften und Verfahren zum Schutz der Meeresumwelt und zur Sicherheit benötigt
+werden, ausgenommen Gerätekonstruktionsdaten, gelten nicht als rechtlich geschützt.
 3. Daten, die der Behörde von Prospektoren, Antragstellern auf Verträge oder
 Vertragsnehmern übermittelt werden und die als rechtlich geschützt gelten, dürfen
 von der Behörde nicht dem Unternehmen oder irgend jemandem ausserhalb der
@@ -8039,7 +8058,14 @@ Feld in Bezug auf eine bestimmte Kategorie von Ressourcen zu erforschen und
 auszubeuten; sie trägt dafür Sorge, dass kein anderer Rechtsträger in demselben Feld
 hinsichtlich einer anderen Kategorie von Ressourcen in einer Weise tätig wird,
 welche die Arbeiten des Unternehmers behindern könnte. Die Rechte des Unternehmers bleiben in Übereinstimmung mit Artikel 153 Absatz 6 gewährleistet.
+
+156
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 17
+
+0.747.305.15
 
 Regeln, Vorschriften und Verfahren der Behörde
 
@@ -8049,12 +8075,6 @@ anderem in Bezug auf folgende Angelegenheiten einheitlich an:
 a)
 
 Verwaltungsverfahren hinsichtlich der Prospektion, Erforschung und Ausbeutung im Gebiet;
-
-155
-
-0.747.305.15
-
-Schifffahrt
 
 b)
 
@@ -8096,25 +8116,21 @@ a)
 
 Grösse der Felder:
 Die Behörde legt eine angemessene Grösse der Felder für die Erforschung
-bis zur doppelten Grösse der Felder für die Ausbeutung fest, um eine intensive Erforschung zu ermöglichen. Die Grösse eines Feldes für die Erforschung wird nach den Erfordernissen des Artikels 8 dieser Anlage über die
-Reservierung von Feldern sowie nach den vorgesehenen Produktionserfordernissen berechnet, die mit Artikel 151 und mit den Vertragsbestimmungen
-im Einklang stehen; dabei werden der Stand der dann für den Meeresbodenbergbau verfügbaren Technologie und die jeweiligen physischen Eigenschaften der Felder berücksichtigt. Die Felder dürfen weder kleiner noch
-grösser sein, als zur Erreichung dieses Zieles notwendig ist.
-
-b)
-156
-
-Dauer der Arbeiten:
-
-Seerechtsübereinkommen der Vereinten Nationen
+bis zur doppelten Grösse der Felder für die Ausbeutung fest, um eine intensive Erforschung zu ermöglichen. Die Grösse eines Feldes für die Erfor157
 
 0.747.305.15
 
-i)
-ii)
+Schifffahrt
 
-Die Dauer der Prospektion ist unbefristet;
-die Dauer der Erforschung soll ausreichend sein, um eine gründliche
+schung wird nach den Erfordernissen des Artikels 8 dieser Anlage über die
+Reservierung von Feldern sowie nach den vorgesehenen Produktionserfordernissen berechnet, die mit Artikel 151 und mit den Vertragsbestimmungen
+im Einklang stehen; dabei werden der Stand der dann für den Meeresbodenbergbau verfügbaren Technologie und die jeweiligen physischen Eigenschaften der Felder berücksichtigt. Die Felder dürfen weder kleiner noch
+grösser sein, als zur Erreichung dieses Zieles notwendig ist.
+b)
+
+Dauer der Arbeiten:
+i) Die Dauer der Prospektion ist unbefristet;
+ii) die Dauer der Erforschung soll ausreichend sein, um eine gründliche
 Untersuchung des bestimmten Feldes, Planung und Herstellung von
 Abbauausrüstungen für das Feld sowie Planung und Errichtung kleiner
 und mittlerer Verarbeitungsanlagen zur Erprobung von Abbau- und
@@ -8130,6 +8146,7 @@ der Behörde Gelegenheit zu geben, die Bedingungen des Arbeitsplans
 in dem Zeitpunkt zu ändern, in dem sie eine Erneuerung des Planes in
 Übereinstimmung mit den nach seiner Bestätigung erlassenen Regeln,
 Vorschriften und Verfahren in Betracht zieht.
+
 c)
 
 Leistungsanforderungen:
@@ -8144,22 +8161,22 @@ für die Aufnahme der kommerziellen Produktion fest, der nach dem Erforschungsst
 Festlegung dieses Zeitabschnitts soll die Behörde berücksichtigen, dass die
 Errichtung von Abbau- und Verarbeitungssystemen grösseren Umfangs erst
 nach Abschluss des Erforschungsstadiums und nach Beginn des Ausbeutungsstadiums eingeleitet werden kann. Demgemäss sollen bei dem Zeitabschnitt, der für die Aufnahme der kommerziellen Produktion in dem Feld
-bestimmt ist, die für die Errichtung notwendige Zeit nach Abschluss des Erforschungsstadiums sowie unvermeidliche Verzögerungen im Bauablaufplan
+bestimmt ist, die für die Errichtung notwendige Zeit nach Abschluss des Er-
+
+158
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
+forschungsstadiums sowie unvermeidliche Verzögerungen im Bauablaufplan
 berücksichtigt werden. Sobald die kommerzielle Produktion angelaufen ist,
 verlangt die Behörde vom Unternehmer in angemessenem Umfang und unter
 Berücksichtigung aller einschlägigen Faktoren, die kommerzielle Produktion
 während der gesamten Geltungsdauer des Arbeitsplans aufrechtzuerhalten.
-
 d)
 
 Kategorien von Ressourcen:
-
-157
-
-0.747.305.15
-
-Schifffahrt
-
 Bei der Festlegung der Kategorie von Ressourcen, für die ein Arbeitsplan
 bestätigt werden kann, stützt sich die Behörde unter anderem darauf:
 i) dass verschiedene Ressourcen ähnliche Abbaumethoden erfordern; und
@@ -8168,6 +8185,7 @@ dass Unternehmer, die unterschiedliche Ressourcen in demselben Feld
 erschliessen, sich übermässig behindern.
 Dieser Buchstabe schliesst nicht aus, dass die Behörde demselben Antragsteller einen Arbeitsplan für mehrere Kategorien von Ressourcen in
 demselben Feld bestätigt.
+
 e)
 
 Verzicht auf Felder:
@@ -8200,20 +8218,21 @@ Strafen
 Fällen suspendiert oder aufgehoben werden:
 a)
 
-wenn der Vertragsnehmer trotz Warnung durch die Behörde seine Tätigkeiten derart durchgeführt hat, dass sie zu schweren, anhaltenden und vorsätzlichen Verstössen gegen grundlegende Bestimmungen des Vertrags, des Teiles XI und der Regeln, Vorschriften und Verfahren der Behörde führen, oder
+wenn der Vertragsnehmer trotz Warnung durch die Behörde seine Tätigkeiten derart durchgeführt hat, dass sie zu schweren, anhaltenden und vor159
 
+0.747.305.15
+
+Schifffahrt
+
+sätzlichen Verstössen gegen grundlegende Bestimmungen des Vertrags, des
+Teiles XI und der Regeln, Vorschriften und Verfahren der Behörde führen,
+oder
 b)
 
 wenn der Vertragsnehmer einer endgültigen, für ihn bindenden Entscheidung des Streitbeilegungsorgans nicht nachgekommen ist.
 
 2. Im Fall eines nicht unter Absatz 1 Buchstabe a fallenden Verstosses gegen den
-Vertrag oder anstelle einer Suspendierung oder Aufhebung nach Absatz 1 Buch158
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
-stabe a kann die Behörde dem Vertragsnehmer Geldstrafen auferlegen, die der
+Vertrag oder anstelle einer Suspendierung oder Aufhebung nach Absatz 1 Buchstabe a kann die Behörde dem Vertragsnehmer Geldstrafen auferlegen, die der
 Schwere des Verstosses entsprechen.
 3. Ausser bei Anordnungen für Notfälle auf Grund des Artikels 162 Absatz 2 Buchstabe w darf die Behörde eine Entscheidung über Geldstrafen oder über eine Suspendierung oder Aufhebung erst dann durchführen, wenn dem Vertragsnehmer
 ausreichend Gelegenheit gegeben wurde, die ihm nach Teil XI Abschnitt 5 zustehenden Rechtsmittel auszuschöpfen.
@@ -8248,16 +8267,16 @@ des Vertragsnehmers ist im Hoheitsgebiet jedes Vertragsstaats vollstreckbar.
 3. Ein Vertragsstaat darf einem Vertragsnehmer keine Bedingungen auferlegen, die
 mit Teil XI unvereinbar sind. Jedoch gilt die Anwendung von Umwelt- oder anderen
 Gesetzen und sonstigen diesbezüglichen Vorschriften, die strenger als die in den von
+160
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 der Behörde nach Artikel 17 Absatz 2 Buchstabe f dieser Anlage erlassenen Regeln,
 Vorschriften und Verfahren sind, durch einen Vertragsstaat auf von ihm befürwortete Vertragsnehmer oder auf seine Flagge führende Schiffe nicht als mit Teil XI
 unvereinbar.
-
-159
-
-0.747.305.15
 Art. 22
-
-Schifffahrt
 
 Verantwortlichkeit
 
@@ -8272,11 +8291,12 @@ Haftung berücksichtigt, die dem Vertragsnehmer durch seine Handlungen oder
 Unterlassungen zuzurechnen ist. Der Schadenersatz entspricht in jedem Fall dem
 tatsächlichen Schaden.
 
-160
-
-Seerechtsübereinkommen der Vereinten Nationen
+161
 
 0.747.305.15
+
+Schifffahrt
+
 Anlage IV
 
 Satzung des Unternehmens
@@ -8326,11 +8346,11 @@ Verteilung gebührend berücksichtigt. Bei der Benennung von Kandidaten für die
 Wahl in den Verwaltungsrat tragen die Mitglieder der Behörde der Notwendigkeit
 Rechnung, Kandidaten mit einem Höchstmass an fachlicher Eignung und mit Fähig-
 
-161
+162
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 keiten auf den einschlägigen Gebieten zu benennen, um die Lebensfähigkeit und den
 Erfolg des Unternehmens zu gewährleisten.
@@ -8382,11 +8402,11 @@ d)
 
 Er arbeitet Arbeitspläne und Programme zur Durchführung der in Artikel 170 bezeichneten Tätigkeiten aus.
 
-162
-
-Seerechtsübereinkommen der Vereinten Nationen
+163
 
 0.747.305.15
+
+Schifffahrt
 
 e)
 
@@ -8430,8 +8450,7 @@ Regeln Wirksamkeit verleihen.
 m) Er nimmt Kredite auf und leistet die von ihm in Übereinstimmung mit Artikel 11 Absatz 2 dieser Anlage bestimmten Garantien oder sonstigen Sicherheiten.
 n)
 
-Er tritt in gerichtliche Verfahren ein, schliesst Vereinbarungen, tätigt Geschäfte und ergreift sonstige Massnahmen in Übereinstimmung mit Artikel
-13 dieser Anlage.
+Er tritt in gerichtliche Verfahren ein, schliesst Vereinbarungen, tätigt Geschäfte und ergreift sonstige Massnahmen in Übereinstimmung mit Artikel 13 dieser Anlage.
 
 o)
 
@@ -8450,11 +8469,11 @@ gewählt werden.
 2. Der Generaldirektor ist der rechtliche Vertreter und der leitende Verwaltungsbeamte des Unternehmens; er ist dem Verwaltungsrat für die Geschäftsführung des
 Unternehmens unmittelbar verantwortlich. Er ist für den Einsatz, die Leitung, die
 Einstellung und die Entlassung des Personals des Unternehmens in Übereinstimmung mit den Regeln und Vorschriften nach Artikel 6 Buchstabe l dieser Anlage
-163
+164
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 verantwortlich. Er nimmt ohne Stimmrecht an den Sitzungen des Verwaltungsrats
 teil und kann ohne Stimmrecht an den Sitzungen der Versammlung und des Rates
@@ -8501,11 +8520,11 @@ nach Anlage III Artikel 13 oder deren Gegenwert.
 der Nettoeinnahmen des Unternehmens als seine Rücklage zurückbehalten wird. Der
 Rest wird der Behörde überwiesen.
 
-164
-
-Seerechtsübereinkommen der Vereinten Nationen
+165
 
 0.747.305.15
+
+Schifffahrt
 
 3. Während einer Anfangszeit, die für das Unternehmen erforderlich ist, um wirtschaftlich unabhängig zu werden, und die zehn Jahre nach Aufnahme seiner kommerziellen Produktion nicht überschreiten darf, befreit die Versammlung das Unternehmen von den Zahlungen nach Absatz 1 und belässt alle Nettoeinnahmen des
 Unternehmens in seinen Rücklagen.
@@ -8552,9 +8571,9 @@ internationalen Finanzinstitutionen zu unterstützen.
 
 Das Unternehmen erhält die finanziellen Mittel, die zur Erforschung und
 Ausbeutung einer Abbaustätte, zur Beförderung, zur Verarbeitung und zum
-Absatz von daraus gewonnenen Mineralien und aus ihnen erhaltenem Nickel, Kupfer, Kobalt und Mangan sowie zur Deckung seiner anfänglichen
-Verwaltungskosten notwendig sind. Die Höhe dieser finanziellen Mittel sowie die Kriterien und Voraussetzungen für die erforderlichen Anpassungen
-werden von der Vorbereitungskommission in den Entwurf der Regeln, Vorschriften und Verfahren der Behörde aufgenommen.
+Absatz von daraus gewonnenen Mineralien und aus ihnen erhaltenem Nckel,
+Kupfer, Kobalt und Mangan sowie zur Deckung seiner anfänglichen Verwaltungskosten notwendig sind. Die Höhe dieser finanziellen Mittel sowie
+die Kriterien und Voraussetzungen für die erforderlichen Anpassungen werden von der Vorbereitungskommission in den Entwurf der Regeln, Vorschriften und Verfahren der Behörde aufgenommen.
 
 b)
 
@@ -8563,11 +8582,11 @@ Kredite in Übereinstimmung mit dem für den ordentlichen Haushalt der
 Vereinten Nationen im Zeitpunkt der Berechnung geltenden Berechnungsschlüssel einen Betrag entsprechend der Hälfte der unter Buchstabe a bezeichneten finanziellen Mittel zur Verfügung, wobei Anpassungen vorgenommen werden, um Staaten zu berücksichtigen, die nicht Mitglieder der
 Vereinten Nationen sind. Für Schulden, die das Unternehmen zur Deckung
 
-165
+166
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 der anderen Hälfte der finanziellen Mittel eingeht, garantieren alle Vertragsstaaten entsprechend diesem Schlüssel.
 c)
@@ -8606,8 +8625,6 @@ ii)
 
 f)
 
-166
-
 Wenn das Unternehmen darum ersucht, können die Vertragsstaaten
 Garantien für Schulden zusätzlich zu denjenigen übernehmen, die in
 Übereinstimmung mit dem Schlüssel unter Buchstabe b übernommen
@@ -8619,10 +8636,11 @@ Die Rückzahlung der verzinslichen Kredite hat Vorrang vor der Rückzahlung der 
 Übereinstimmung mit einem von der Versammlung auf Empfehlung des Rates und auf Grund eines Gutachtens des Verwaltungsrats angenommenen
 Zeitplan. Bei der Wahrnehmung dieser Aufgabe lässt sich der Verwaltungsrat von den einschlägigen Regeln, Vorschriften und Verfahren der Behörde
 leiten, in denen vorrangig der Notwendigkeit Rechnung getragen wird, die
-
-Seerechtsübereinkommen der Vereinten Nationen
+167
 
 0.747.305.15
+
+Schifffahrt
 
 wirksame Tätigkeit des Unternehmens und insbesondere seine finanzielle
 Unabhängigkeit sicherzustellen.
@@ -8631,8 +8649,9 @@ g)
 Die dem Unternehmen zur Verfügung gestellten finanziellen Mittel lauten
 auf frei verwendbare Währungen oder auf Währungen, die an den bedeutenden Devisenmärkten frei verfügbar und tatsächlich verwendbar sind. Diese
 Währungen werden in den Regeln, Vorschriften und Verfahren der Behörde
-in Übereinstimmung mit der vorherrschenden internationalen Währungspraxis bestimmt. Vorbehaltlich des Absatzes 2 darf kein Vertragsstaat dem Besitz, der Verwendung oder dem Austausch dieser finanziellen Mittel durch
-das Unternehmen Beschränkungen auferlegen.
+in Übereinstimmung mit der vorherrschenden internationalen Währungspraxis bestimmt. Vorbehaltlich des Absatzes 2 darf kein Vertragsstaat dem
+Besitz, der Verwendung oder dem Austausch dieser finanziellen Mittel
+durch das Unternehmen Beschränkungen auferlegen.
 
 h)
 
@@ -8671,15 +8690,16 @@ b)
 
 Entsprechen mehrere Angebote diesen Bedingungen, so erfolgt die Vertragsvergabe in Übereinstimmung mit:
 
-167
+168
 
-0.747.305.15
+Seerechtsübereinkommen der Vereinten Nationen
+
 i)
 ii)
 
 c)
 
-Schifffahrt
+0.747.305.15
 
 dem Grundsatz der Nichtdiskriminierung aus politischen oder anderen
 Erwägungen, die für die sorgfältige und wirksame Durchführung der
@@ -8720,18 +8740,20 @@ unbewegliches und bewegliches Vermögen zu erwerben, zu mieten oder zu
 pachten, zu besitzen und zu veräussern;
 
 c)
-3. a)
-
-168
 
 Partei in einem Gerichtsverfahren zu sein.
+
+3. a)
+
 Klagen gegen das Unternehmen können nur vor einem zuständigen Gericht
 eines Vertragsstaats erhoben werden, in dessen Hoheitsgebiet es:
 i) ein Büro oder eine Einrichtung hat;
 
-Seerechtsübereinkommen der Vereinten Nationen
+169
 
 0.747.305.15
+
+Schifffahrt
 
 ii)
 
@@ -8783,12 +8805,11 @@ Massnahmen in Kenntnis.
 oder in den in Absatz 1 genannten besonderen Übereinkünften gewährt werden, in
 dem Umfang und zu den Bedingungen verzichten, die es festlegt.
 
-169
+170
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
-
 Anlage V
 
 Vergleich
@@ -8835,18 +8856,16 @@ Anlage genannten Notifikation. Werden die Bestellungen nicht innerhalb
 dieser Frist vorgenommen, so kann die das Verfahren einleitende Partei binnen einer Woche nach Ablauf der Frist entweder durch eine an die andere
 Partei gerichtete Notifikation das Verfahren beenden oder den Generalsekretär der Vereinten Nationen ersuchen, die Bestellungen in Übereinstimmung
 mit Buchstabe e vorzunehmen.
-
-170
-
-Seerechtsübereinkommen der Vereinten Nationen
+171
 
 0.747.305.15
+
+Schifffahrt
 
 d)
 
 Die vier Schlichter bestellen innerhalb von 30 Tagen, nachdem sie alle bestellt worden sind, einen fünften Schlichter zum Vorsitzenden, der aus der in
-Artikel 2 dieser Anlage genannten Liste auszuwählen ist. Erfolgt die Bestellung nicht innerhalb dieser Frist, so kann jede der beiden Parteien binnen einer Woche nach Ablauf der Frist den Generalsekretär der Vereinten Nationen ersuchen, die Bestellung in Übereinstimmung mit Buchstabe e
-vorzunehmen.
+Artikel 2 dieser Anlage genannten Liste auszuwählen ist. Erfolgt die Bestellung nicht innerhalb dieser Frist, so kann jede der beiden Parteien binnen einer Woche nach Ablauf der Frist den Generalsekretär der Vereinten Nationen ersuchen, die Bestellung in Übereinstimmung mit Buchstabe e vorzunehmen.
 
 e)
 
@@ -8896,14 +8915,14 @@ Bericht
 Bericht. Ihr Bericht enthält alle erzielten Übereinkünfte und, falls keine Einigung
 erzielt wurde, ihre Schlussfolgerungen über die Tatsachen oder Rechtsfragen in
 Bezug auf die Streitigkeit sowie Empfehlungen, welche die Kommission für eine
-gütliche Beilegung für angebracht hält. Der Bericht wird beim Generalsekretär der
-171
+gütliche Beilegung für angebracht hält. Der Bericht wird beim Generalsekretär
+172
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
-Schifffahrt
-
-Vereinten Nationen hinterlegt und von diesem sofort an die Streitparteien weitergeleitet.
+der Vereinten Nationen hinterlegt und von diesem sofort an die Streitparteien weitergeleitet.
 2. Der Bericht der Kommission, einschliesslich der darin enthaltenen Schlussfolgerungen oder Empfehlungen, bindet die Parteien nicht.
 Art. 8
 
@@ -8946,29 +8965,28 @@ zu unterwerfen
 Die Nichtbeantwortung der Notifikation über die Einleitung des Verfahrens durch
 eine Streitpartei oder die Streitparteien oder ihre Weigerung, sich dem Verfahren zu
 unterwerfen, stellt kein Hindernis für das Verfahren dar.
+
+173
+
+0.747.305.15
 Art. 13
+
+Schifffahrt
 
 Zuständigkeit
 
 Jede Unstimmigkeit über die Frage, ob eine nach diesem Abschnitt handelnde Vergleichskommission zuständig ist, wird von der Kommission entschieden.
-172
-
-Seerechtsübereinkommen der Vereinten Nationen
-
 Art. 14
-
-0.747.305.15
 
 Anwendung des Abschnitts 1
 
 Abschnitt 1 Artikel 2–10 dieser Anlage wird vorbehaltlich des vorliegenden Abschnitts angewendet.
 
-173
+174
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
-
 Anlage VI
 
 Statut des internationalen Seegerichtshofs
@@ -9008,14 +9026,15 @@ Benennungen und Wahlen
 
 1. Jeder Vertragsstaat darf höchstens zwei Personen benennen, welche die in Artikel 2 dieser Anlage vorgeschriebenen Voraussetzungen erfüllen. Die Mitglieder des
 Gerichtshofs werden aus der Liste der so benannten Personen gewählt.
-2. Mindestens drei Monate vor dem Tag der Wahl fordert im Fall der ersten Wahl
-der Generalsekretär der Vereinten Nationen und im Fall nachfolgender Wahlen der
-174
 
-Seerechtsübereinkommen der Vereinten Nationen
+175
 
 0.747.305.15
 
+Schifffahrt
+
+2. Mindestens drei Monate vor dem Tag der Wahl fordert im Fall der ersten Wahl
+der Generalsekretär der Vereinten Nationen und im Fall nachfolgender Wahlen der
 Kanzler des Gerichtshofs die Vertragsstaaten schriftlich auf, innerhalb von zwei
 Monaten die Kandidaten für den Gerichtshof zu benennen. Er stellt eine alphabetische Liste aller so benannten Personen unter Angabe der Vertragsstaaten auf, die
 sie benannt haben; er übermittelt die Liste den Vertragsstaaten vor dem siebenten
@@ -9058,13 +9077,13 @@ Gerichtshofs nach Konsultation mit den Vertragsstaaten festgesetzt.
 2. Ein Mitglied des Gerichtshofs, das an Stelle eines Mitglieds gewählt wird, dessen
 Amtszeit noch nicht abgelaufen ist, übt sein Amt für die restliche Amtszeit seines
 Vorgängers aus.
+176
 
-175
+Seerechtsübereinkommen der Vereinten Nationen
 
-0.747.305.15
 Art. 7
 
-Schifffahrt
+0.747.305.15
 
 Unvereinbare Tätigkeiten
 
@@ -9109,13 +9128,12 @@ Jedes Mitglied des Gerichtshofs gibt vor Antritt seines Amtes in öffentlicher S
 die feierliche Erklärung ab, dass es seine Befugnisse unparteiisch und gewissenhaft
 ausüben wird.
 
-176
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-Art. 12
+177
 
 0.747.305.15
+Art. 12
+
+Schifffahrt
 
 Präsident, Vizepräsident und Kanzler
 
@@ -9154,12 +9172,13 @@ um diejenigen Mitglieder zu ersetzen, die an einem bestimmten Verfahren nicht
 teilnehmen können.
 4. Die in diesem Artikel vorgesehenen Kammern behandeln und entscheiden Streitigkeiten, wenn die Parteien dies beantragen.
 5. Jedes Urteil einer der in diesem Artikel und in Artikel 14 dieser Anlage vorgesehenen Kammern gilt als Urteil des Gerichtshofs.
-177
+178
 
-0.747.305.15
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 16
 
-Schifffahrt
+0.747.305.15
 
 Regeln des Gerichtshofs
 
@@ -9203,11 +9222,11 @@ sie ihre Aufgaben wahrnehmen.
 5. Die Gehälter, Zulagen und Entschädigungen werden von Zeit zu Zeit auf Sitzungen der Vertragsstaaten unter Berücksichtigung des Arbeitsanfalls des Gerichtshofs
 festgesetzt. Sie dürfen während der Amtszeit nicht herabgesetzt werden.
 
-178
-
-Seerechtsübereinkommen der Vereinten Nationen
+179
 
 0.747.305.15
+
+Schifffahrt
 
 6. Das Gehalt des Kanzlers wird auf Vorschlag des Gerichtshofs auf Sitzungen der
 Vertragsstaaten festgesetzt.
@@ -9258,11 +9277,11 @@ Anwendbares Recht
 Der Gerichtshof entscheidet alle Streitigkeiten und Anträge in Übereinstimmung mit
 Artikel 293.
 
-179
+180
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 Abschnitt 3: Verfahren
 Art. 24
@@ -9309,13 +9328,12 @@ Partei, sich zur Sache zu äussern, stellt kein Hindernis für das Verfahren dar
 der Gerichtshof seine Entscheidung fällt, muss er sich nicht nur vergewissern, dass
 er für die Streitigkeit zuständig ist, sondern auch, dass das Begehren in tatsächlicher
 und rechtlicher Hinsicht begründet ist.
-180
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-Art. 29
+181
 
 0.747.305.15
+Art. 29
+
+Schifffahrt
 
 Mehrheit für die Entscheidung
 
@@ -9356,18 +9374,18 @@ Vertragsparteien der Übereinkunft.
 3. Jede der in den Absätzen 1 und 2 bezeichneten Vertragsparteien ist berechtigt, im
 Verfahren zu intervenieren; macht sie von diesem Recht Gebrauch, so ist die in dem
 Urteil enthaltene Auslegung auch für sie bindend.
+
+182
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 33
+
+0.747.305.15
 
 Endgültigkeit und Verbindlichkeit der Entscheidungen
 
 1. Die Entscheidung des Gerichtshofs ist endgültig und muss von allen Streitparteien befolgt werden.
-
-181
-
-0.747.305.15
-
-Schifffahrt
-
 2. Die Entscheidung ist nur für die Parteien in Bezug auf die Streitigkeit bindend,
 über die entschieden wurde.
 3. Bestehen Meinungsverschiedenheiten über Sinn oder Tragweite der Entscheidung, so obliegt es dem Gerichtshof, sie auf Antrag einer Partei auszulegen.
@@ -9399,7 +9417,13 @@ Mitgliedern einen Nachfolger aus, der sein Amt für die restliche Amtszeit seine
 Vorgängers ausübt.
 7. Die Kammer ist beschlussfähig, wenn sieben der vom Gerichtshof ausgewählten
 Mitglieder anwesend sind.
+
+183
+
+0.747.305.15
 Art. 36
+
+Schifffahrt
 
 Ad-hoc-Kammern
 
@@ -9410,12 +9434,6 @@ Zusammensetzung einer solchen Kammer wird von der Kammer für Meeresbodenstreiti
 2. Stimmen die Parteien der Zusammensetzung einer Ad-hoc-Kammer nicht zu, so
 bestellt jede Streitpartei ein Mitglied, und das dritte Mitglied wird von den Parteien
 einvernehmlich bestellt. Können sich die Parteien nicht einigen oder unterlässt eine
-182
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 Partei die Bestellung, so nimmt der Präsident der Kammer für Meeresbodenstreitigkeiten nach Konsultation mit den Parteien unverzüglich die Bestellung oder Bestellungen unter den Mitgliedern dieser Kammer vor.
 3. Die Mitglieder der Ad-hoc-Kammer dürfen weder im Dienst einer Streitpartei
 stehen noch deren Staatsangehörige sein.
@@ -9455,6 +9473,12 @@ Anwendbarkeit anderer Abschnitte dieser Anlage
 sich die Kammer von den Bestimmungen dieser Anlage betreffend Verfahren vor
 dem Gerichtshof leiten, soweit sie deren Anwendbarkeit anerkennt.
 
+184
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 Abschnitt 5: Änderungen
 Art. 41
 
@@ -9465,21 +9489,15 @@ dürfen nur in Übereinstimmung mit Artikel 313 oder durch Konsens auf einer in
 Übereinstimmung mit diesem Übereinkommen einberufenen Konferenz angenommen werden.
 2. Änderungen des Abschnitts 4 dürfen nur in Übereinstimmung mit Artikel 314
 angenommen werden.
+3. Der Gerichtshof kann Änderungen dieses Statuts, die er für notwendig erachtet,
+durch schriftliche Mitteilung an die Vertragsstaaten zur Prüfung nach den Absätzen 1 und 2 vorschlagen.
 
-183
+185
 
 0.747.305.15
 
 Schifffahrt
 
-3. Der Gerichtshof kann Änderungen dieses Statuts, die er für notwendig erachtet,
-durch schriftliche Mitteilung an die Vertragsstaaten zur Prüfung nach den Absätzen 1 und 2 vorschlagen.
-
-184
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
 Anlage VII
 
 Schiedsverfahren
@@ -9528,11 +9546,11 @@ kann. Wird die Bestellung nicht innerhalb dieser Frist vorgenommen, so
 kann die das Verfahren einleitende Partei binnen zwei Wochen nach Ablauf
 der Frist beantragen, dass die Bestellung in Übereinstimmung mit Buchstabe e vorgenommen wird.
 
-185
+186
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
 
 d)
 
@@ -9577,13 +9595,12 @@ Aufgaben des Schiedsgerichts
 Ein nach Artikel 3 dieser Anlage gebildetes Schiedsgericht nimmt seine Aufgaben in
 Übereinstimmung mit dieser Anlage und den anderen Bestimmungen dieses Übereinkommens wahr.
 
-186
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-Art. 5
+187
 
 0.747.305.15
+Art. 5
+
+Schifffahrt
 
 Verfahren
 
@@ -9642,12 +9659,13 @@ sowie das Datum des Schiedsspruchs. Jedes Mitglied des Gerichts kann dem
 Schiedsspruch eine Darlegung seiner persönlichen oder abweichenden Meinung
 beifügen.
 
-187
+188
 
-0.747.305.15
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 11
 
-Schifffahrt
+0.747.305.15
 
 Endgültigkeit des Schiedsspruchs
 
@@ -9669,11 +9687,12 @@ Anwendung auf andere Rechtsträger als Vertragsstaaten
 
 Diese Anlage findet sinngemäss auf jede Streitigkeit Anwendung, an der Rechtsträger beteiligt sind, die keine Vertragsstaaten sind.
 
-188
-
-Seerechtsübereinkommen der Vereinten Nationen
+189
 
 0.747.305.15
+
+Schifffahrt
+
 Anlage VIII
 
 Besonderes Schiedsverfahren
@@ -9691,8 +9710,8 @@ Art. 2
 Sachverständigenlisten
 
 1. Eine Sachverständigenliste wird für jeden der folgenden Bereiche aufgestellt und
-geführt: 1. Fischerei, 2. Schutz und Bewahrung der Meeresumwelt, 3. wissenschaftliche Meeresforschung und 4. Schifffahrt, einschliesslich der Verschmutzung durch
-Schiffe und durch Einbringen.
+geführt: 1. Fischerei, 2. Schutz und Bewahrung der Meeresumwelt, 3. wissenschaftliche Meeresforschung und 4. Schifffahrt, einschliesslich der Verschmutzung
+durch Schiffe und durch Einbringen.
 2. Die Sachverständigenlisten werden für die Fischerei von der Ernährungs- und
 Landwirtschaftsorganisation der Vereinten Nationen, für den Schutz und die Bewahrung der Meeresumwelt vom Umweltprogramm der Vereinten Nationen, für die
 wissenschaftliche Meeresforschung von der Zwischenstaatlichen Ozeanographischen Kommission und für die Schifffahrt, einschliesslich der Verschmutzung durch
@@ -9712,12 +9731,13 @@ die weiteren notwendigen Ernennungen vorzunehmen.
 Vertragsstaat, der ihn ernannt hat, zurückgezogen wird; jedoch bleibt der Sachverständige so lange in dem besonderen Schiedsgericht tätig, in das er berufen worden
 ist, bis das Verfahren vor diesem Gericht beendet ist.
 
-189
+190
 
-0.747.305.15
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 3
 
-Schifffahrt
+0.747.305.15
 
 Bildung des besonderen Schiedsgerichts
 
@@ -9767,24 +9787,25 @@ f)
 
 Frei gewordene Sitze werden in der für die erste Bestellung vorgeschriebenen Weise besetzt.
 
+191
+
+0.747.305.15
+
+Schifffahrt
+
 g)
 
 Parteien, die eine Streitgenossenschaft bilden, bestellen gemeinsam und einvernehmlich zwei Mitglieder des Gerichts. Bestehen mehrere Parteien mit
 unterschiedlichen Interessen oder besteht Unstimmigkeit darüber, ob sie eine
-
-190
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
 Streitgenossenschaft bilden, so bestellt jede von ihnen ein Mitglied des Gerichts.
-h)
 
-Art. 4
+h)
 
 Bei Streitigkeiten zwischen mehr als zwei Parteien finden die Buchstaben a
 bis f so weit wie möglich Anwendung.
+
+Art. 4
+
 Allgemeine Bestimmungen
 
 Die Artikel 4–13 der Anlage VII finden sinngemäss Anwendung auf das besondere
@@ -9805,12 +9826,11 @@ die Parteien darstellen.
 4. Vorbehaltlich des Absatzes 2 wird das besondere Schiedsgericht in Übereinstimmung mit den Bestimmungen dieser Anlage tätig, sofern die Parteien nichts
 anderes vereinbaren.
 
-191
+192
+
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
-
-Schifffahrt
-
 Anlage IX
 
 Teilnahme internationaler Organisationen
@@ -9856,11 +9876,11 @@ Mitgliedstaaten ihr Zuständigkeit übertragen haben, die Rechte aus und erfüll
 Pflichten, die sonst ihren Mitgliedstaaten, die Vertragsstaaten sind, zukommen
 würden. Die Mitgliedstaaten dieser internationalen Organisation üben keine Zuständigkeit aus, die sie ihr übertragen haben.
 
-192
-
-Seerechtsübereinkommen der Vereinten Nationen
+193
 
 0.747.305.15
+
+Schifffahrt
 
 4. Die Teilnahme einer solchen internationalen Organisation bewirkt in keinem Fall
 eine Vergrösserung der Vertretung, zu der ihre Mitgliedstaaten, die Vertragsstaaten
@@ -9888,20 +9908,21 @@ nicht ausdrücklich erklärt, notifiziert oder mitgeteilt haben.
 dieses Übereinkommens sind, notifizieren dem Depositar des Übereinkommens
 umgehend alle Änderungen in der Verteilung der Zuständigkeit, die in den Erklärungen nach den Absätzen 1 und 2 im einzelnen aufgeführt ist, einschliesslich neuer
 Übertragungen von Zuständigkeit.
-5. Jeder Vertragsstaat kann eine internationale Organisation und ihre Mitgliedstaaten, die Vertragsparteien dieses Übereinkommens sind, um Auskunft ersuchen, wer
-– die Organisation oder ihre Mitgliedstaaten – Zuständigkeit für eine bestimmte
+5. Jeder Vertragsstaat kann eine internationale Organisation und ihre Mitgliedstaaten, die Vertragsparteien dieses Übereinkommens sind, um Auskunft ersuchen,
+wer – die Organisation oder ihre Mitgliedstaaten – Zuständigkeit für eine bestimmte
 Frage besitzt, die aufgetreten ist. Die Organisation und die betreffenden Mitgliedstaaten erteilen die Auskunft innerhalb einer angemessenen Frist. Die internationale
 Organisation und die Mitgliedstaaten können diese Auskunft auch von sich aus
 erteilen.
 6. In den Erklärungen, Notifikationen und Mitteilungen nach diesem Artikel werden
 Art und Umfang der übertragenen Zuständigkeit im Einzelnen aufgeführt.
 
-193
+194
 
-0.747.305.15
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 6
 
-Schifffahrt
+0.747.305.15
 
 Verantwortlichkeit und Haftung
 
@@ -9940,19 +9961,18 @@ i)
 
 ii)
 
-194
-
 Eine internationale Organisation hat die ausschliessliche Fähigkeit, in
 Anwendung der Artikel 312–315 zu handeln, soweit sie nach Artikel 5
 dieser Anlage für den gesamten Gegenstand der Änderung Zuständigkeit besitzt.
 Die Urkunde der förmlichen Bestätigung oder die Beitrittsurkunde einer
-internationalen Organisation betreffend eine Änderung, für deren gesamten Gegenstand sie nach Artikel 5 dieser Anlage Zuständigkeit besitzt, gilt für die Anwendung des Artikels 316 Absätze 1, 2 und 3 als
-
-Seerechtsübereinkommen der Vereinten Nationen
+internationalen Organisation betreffend eine Änderung, für deren gesamten Gegenstand sie nach Artikel 5 dieser Anlage Zuständigkeit besitzt, gilt für die Anwendung des Artikels 316 Absätze 1, 2 und 3
+195
 
 0.747.305.15
 
-Ratifikations- oder Beitrittsurkunde jedes ihrer Mitgliedstaaten, die
+Schifffahrt
+
+als Ratifikations- oder Beitrittsurkunde jedes ihrer Mitgliedstaaten, die
 Vertragsstaaten sind.
 iii) Die Urkunde der förmlichen Bestätigung oder die Beitrittsurkunde einer
 internationalen Organisation bleibt bei der Anwendung des Artikels 316
@@ -9970,13 +9990,7 @@ Eine internationale Organisation muss dieses Übereinkommen kündigen, wenn kein
 die in Artikel 1 dieser Anlage genannten Voraussetzungen nicht mehr
 erfüllt. Die Kündigung wird sofort wirksam.
 
-195
-
-0.747.305.15
-
-Schifffahrt
-
-Geltungsbereich am 9. Februar 20167
+Geltungsbereich am 28. März 20186
 Vertragsstaaten
 
 Ratifikation
@@ -9993,6 +10007,7 @@ Antigua und Barbuda
 Äquatorialguinea*
 Argentinien*
 Armenien
+Aserbaidschan
 Australien* **
 Bahamas
 Bahrain
@@ -10008,22 +10023,6 @@ Botsuana
 Brasilien*
 Brunei
 Bulgarien* **
-Burkina Faso
-Chile*
-China*
-Cook-Inseln
-Costa Rica*
-Côte d’Ivoire
-Dänemark*
-Deutschland* **
-Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador*
-Estland*
-Europäische Union*
-Fidschi*
-Finnland* **
 
 26. August
 1983
@@ -10038,6 +10037,8 @@ Finnland* **
 1997
 1. Dezember 1995
 9. Dezember 2002 B
+16. Juni
+2016 B
 5. Oktober
 1994
 29. Juli
@@ -10065,6 +10066,105 @@ Finnland* **
 5. November 1996
 15. Mai
 1996
+
+16. November 1994
+23. Juli
+2003
+11. Juli
+1996
+16. November 1994
+16. November 1994
+20. August
+1997
+31. Dezember 1995
+8. Januar
+2003
+16. Juli
+2016
+16. November 1994
+16. November 1994
+16. November 1994
+26. August
+2001
+16. November 1994
+29. September 2006
+13. Dezember 1998
+16. November 1994
+15. November 1997
+28. Mai
+1995
+16. November 1994
+16. November 1994
+16. November 1994
+5. Dezember 1996
+14. Juni
+1996
+
+6
+
+196
+
+AS 2009 3209, 2011 4625, 2014 129, 2016 621 und 2018 1261.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Burkina Faso
+Chile*
+China*
+Cook-Inseln
+Costa Rica*
+Côte d’Ivoire
+Dänemark*
+Deutschland* **
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador*
+Estland*
+Europäische Union*
+Fidschi*
+Finnland* **
+Frankreich* **
+Gabun*
+Gambia
+Georgien
+Ghana
+Grenada
+Griechenland*
+Guatemala*
+Guinea
+Guinea-Bissau*
+Guyana
+Haiti
+Honduras*
+Indien*
+Indonesien
+Irak
+Irland* **
+Island*
+Italien* **
+Jamaika
+Japan*
+Jemen*
+Jordanien
+Kamerun
+Kanada*
+Kap Verde*
+Katar
+Kenia*
+
 25. Januar
 2005
 25. August
@@ -10093,124 +10193,6 @@ Finnland* **
 10. Dezember 1982
 21. Juni
 1996
-
-16. November 1994
-23. Juli
-2003
-11. Juli
-1996
-16. November 1994
-16. November 1994
-20. August
-1997
-31. Dezember 1995
-8. Januar
-2003
-16. November 1994
-16. November 1994
-16. November 1994
-26. August
-2001
-16. November 1994
-29. September 2006
-13. Dezember 1998
-16. November 1994
-15. November 1997
-28. Mai
-1995
-16. November 1994
-16. November 1994
-16. November 1994
-5. Dezember 1996
-14. Juni
-1996
-24. Februar
-2005
-24. September 1997
-7. Juli
-1996
-17. März
-1995
-16. November 1994
-16. November 1994
-16. Dezember 2004
-16. November 1994
-16. November 1994
-10. August
-2009
-16. November 1994
-24. Oktober
-2012
-25. September 2005
-1. Mai
-1998
-16. November 1994
-21. Juli
-1996
-
-7
-
-196
-
-AS 2009 3209, 2011 4625, 2014 129, 2016 621. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-Seerechtsübereinkommen der Vereinten Nationen
-
-0.747.305.15
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Frankreich* **
-Gabun*
-Gambia
-Georgien
-Ghana
-Grenada
-Griechenland*
-Guatemala*
-Guinea
-Guinea-Bissau*
-Guyana
-Haiti
-Honduras*
-Indien*
-Indonesien
-Irak
-Irland* **
-Island*
-Italien* **
-Jamaika
-Japan*
-Jemen*
-Jordanien
-Kamerun
-Kanada*
-Kap Verde*
-Katar
-Kenia
-Kiribati*
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)*
-Korea (Süd-)*
-Kroatien*
-Kuba*
-Kuwait
-Laos
-Lesotho
-Lettland* **
-Libanon
-Liberia
-Litauen*
-Luxemburg*
-Madagaskar*
-
 11. April
 1996
 11. März
@@ -10261,36 +10243,30 @@ Madagaskar*
 9. Dezember 2002
 2. März
 1989
-24. Februar
-2003 B
-21. Juni
-1994
-9. Juli
-2008
-17. Februar
-1989
-29. Januar
-1996
-5. April
-1995 N
-15. August
-1984
-2. Mai
-1986
-5. Juni
-1998
-31. Mai
-2007
-23. Dezember 2004 B
-5. Januar
-1995
-25. September 2008
-12. November 2003 B
-5. Oktober
-2000
-22. August
-2001
 
+24. Februar
+2005
+24. September 1997
+7. Juli
+1996
+17. März
+1995
+16. November 1994
+16. November 1994
+16. Dezember 2004
+16. November 1994
+16. November 1994
+9. August
+2009
+16. November 1994
+24. Oktober
+2012
+25. September 2005
+1. Mai
+1998
+16. November 1994
+21. Juli
+1996
 11. Mai
 1996
 10. April
@@ -10330,30 +10306,6 @@ Madagaskar*
 8. Januar
 2003
 16. November 1994
-26. März
-2003
-16. November 1994
-8. August
-2008
-16. November 1994
-28. Februar
-1996
-16. November 1994
-16. November 1994
-16. November 1994
-5. Juli
-1998
-30. Juni
-2007
-22. Januar
-2005
-4. Februar
-1995
-25. Oktober
-2008
-12. Dezember 2003
-4. November 2000
-21. September 2001
 197
 
 0.747.305.15
@@ -10368,6 +10320,22 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kiribati*
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)*
+Korea (Süd-)*
+Kroatien*
+Kuba*
+Kuwait
+Laos
+Lesotho
+Lettland* **
+Libanon
+Liberia
+Litauen*
+Luxemburg*
+Madagaskar*
 Malawi
 Malaysia*
 Malediven
@@ -10396,23 +10364,36 @@ Aruba
 Curaçao*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)*
-Sint Maarten*
-Niger
-Nigeria
-Niue
-Norwegen*
-Oman*
-Österreich*
-Pakistan*
-Palästina
-Palau*
-Panama*
-Papua-Neuguinea
-Paraguay
-Philippinen*
-Polen
-Portugal*
 
+24. Februar
+2003 B
+21. Juni
+1994
+9. Juli
+2008
+17. Februar
+1989
+29. Januar
+1996
+5. April
+1995 N
+15. August
+1984
+2. Mai
+1986
+5. Juni
+1998
+31. Mai
+2007
+23. Dezember 2004 B
+5. Januar
+1995
+25. September 2008
+12. November 2003 B
+5. Oktober
+2000
+22. August
+2001
 28. September 2010
 14. Oktober
 1996
@@ -10462,6 +10443,30 @@ Portugal*
 13. Februar
 2009
 
+26. März
+2003
+16. November 1994
+8. August
+2008
+16. November 1994
+28. Februar
+1996
+16. November 1994
+16. November 1994
+16. November 1994
+5. Juli
+1998
+30. Juni
+2007
+22. Januar
+2005
+4. Februar
+1995
+25. Oktober
+2008
+12. Dezember 2003
+4. November 2000
+21. September 2001
 28. Oktober
 2010
 13. November 1996
@@ -10505,64 +10510,14 @@ Portugal*
 2009
 
 13. Februar
-2009
-13. Februar
-2009
-7. August
-2013
-14. August
-1986
-11. Oktober
-2006
-24. Juni
-1996
-17. August
-1989
-14. Juli
-1995
-26. Februar
-1997
-2. Januar
-2015 B
-30. September 1996 B
-1. Juli
-1996
-14. Januar
-1997
-26. September 1986
-8. Mai
-1984
-13. November 1998
-3. November 1997
 
 13. Februar
-2009
-13. Februar
-2009
-6. September 2013
-16. November 1994
-10. November 2006
-24. Juli
-1996
-16. November 1994
-13. August
-1995
-28. März
-1997
-1. Februar
-2015
-30. Oktober
-1996
-31. Juli
-1996
-13. Februar
-1997
-16. November 1994
-16. November 1994
-13. Dezember 1998
-3. Dezember 1997
 
 198
+
+2009
+
+2009
 
 Seerechtsübereinkommen der Vereinten Nationen
 
@@ -10576,6 +10531,22 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sint Maarten*
+Niger
+Nigeria
+Niue
+Norwegen*
+Oman*
+Österreich*
+Pakistan*
+Palästina
+Palau*
+Panama*
+Papua-Neuguinea
+Paraguay
+Philippinen*
+Polen
+Portugal*
 Rumänien*
 Russland* **
 Salomoninseln
@@ -10604,23 +10575,35 @@ Sudan*
 Suriname
 Swasiland
 Tansania*
-Thailand*
-Timor-Leste*
-Togo
-Tonga
-Trinidad und Tobago*
-Tschad
-Tschechische Republik
-Tunesien*
-Tuvalu
-Uganda
-Ukraine* **
-Ungarn*
-Uruguay*
-Vanuatu
-Vereinigtes Königreich* **
-Anguilla
 
+13. Februar
+2009
+7. August
+2013
+14. August
+1986
+11. Oktober
+2006
+24. Juni
+1996
+17. August
+1989
+14. Juli
+1995
+26. Februar
+1997
+2. Januar
+2015 B
+30. September 1996 B
+1. Juli
+1996
+14. Januar
+1997
+26. September 1986
+8. Mai
+1984
+13. November 1998
+3. November 1997
 17. Dezember 1996
 12. März
 1997
@@ -10669,36 +10652,31 @@ Anguilla
 1998
 24. September 2012
 30. September 1985
-15. Mai
-2011
-8. Januar
-2013 B
-16. April
-1985
-2. August
-1995 B
-25. April
-1986
-14. August
-2009
-21. Juni
-1996
-24. April
-1985
-9. Dezember 2002
-9. November 1990
-26. Juli
-1999
-5. Februar
-2002
-10. Dezember 1992
-10. August
-1999
-25. Juli
-1997 B
-25. Juli
-1997
 
+13. Februar
+2009
+6. September 2013
+16. November 1994
+10. November 2006
+24. Juli
+1996
+16. November 1994
+13. August
+1995
+28. März
+1997
+1. Februar
+2015
+30. Oktober
+1996
+31. Juli
+1996
+13. Februar
+1997
+16. November 1994
+16. November 1994
+13. Dezember 1998
+3. Dezember 1997
 16. Januar
 1997
 11. April
@@ -10740,6 +10718,61 @@ Anguilla
 24. Oktober
 2012
 16. November 1994
+199
+
+0.747.305.15
+
+Schifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Thailand*
+Timor-Leste*
+Togo
+Tonga
+Trinidad und Tobago*
+Tschad
+Tschechische Republik
+Tunesien*
+Tuvalu
+Uganda
+Ukraine* **
+Ungarn*
+Uruguay*
+Vanuatu
+
+15. Mai
+2011
+8. Januar
+2013 B
+16. April
+1985
+2. August
+1995 B
+25. April
+1986
+14. August
+2009
+21. Juni
+1996
+24. April
+1985
+9. Dezember 2002
+9. November 1990
+26. Juli
+1999
+5. Februar
+2002
+10. Dezember 1992
+10. August
+1999
+
 14. Juni
 2011
 7. Februar
@@ -10760,17 +10793,10 @@ Anguilla
 2002
 16. November 1994
 9. September 1999
-24. August
-1997
-24. August
-1997
-199
 
-0.747.305.15
+200
 
-Schifffahrt
-
-Inkrafttreten
+Seerechtsübereinkommen der Vereinten Nationen
 
 Vertragsstaaten
 
@@ -10778,100 +10804,104 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigtes Königreich* **
+25. Juli
+1997 B
+Anguilla
+25. Juli
+1997
 Bermudas
+25. Juli
+1997
 Britische Jungferninseln
-Britisches Antarktis-Territorium
+25. Juli
+1997
+Britisches Antarktis-Territorium 25. Juli
+1997
 Britisches Territorium im
 Indischen Ozean
+25. Juli
+1997
 Falkland-Inseln und abhängige
 Gebiete (Südgeorgien und
 Südliche Sandwich-Inseln)
+25. Juli
+1997
 Gibraltar
+25. Juli
+1997
 Guernsey
+25. Juli
+1997
 Insel Man
+25. Juli
+1997
 Jersey
+25. Juli
+1997
 Kaimaninseln
+25. Juli
+1997
 Montserrat
+25. Juli
+1997
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
+25. Juli
+1997
 St. Helena und Nebengebiete
 (Ascension und
 Tristan da Cunha)
+25. Juli
+1997
 Turks- und Caicosinseln
+25. Juli
+1997
 Vietnam*
-Zypern
-
-25. Juli
-25. Juli
-25. Juli
-
-1997
-1997
-1997
-
-24. August
-24. August
-24. August
-
-1997
-1997
-1997
-
-25. Juli
-
-1997
-
-24. August
-
-1997
-
-25. Juli
-25. Juli
-25. Juli
-25. Juli
-25. Juli
-25. Juli
-25. Juli
-
-1997
-1997
-1997
-1997
-1997
-1997
-1997
-
-24. August
-24. August
-24. August
-24. August
-24. August
-24. August
-24. August
-
-1997
-1997
-1997
-1997
-1997
-1997
-1997
-
-25. Juli
-
-1997
-
-24. August
-
-1997
-
-25. Juli
-1997
-25. Juli
-1997
 25. Juli
 1994
+Zypern
 12. Dezember 1988
+
+0.747.305.15
+
+Inkrafttreten
+
+24. August
+24. August
+24. August
+24. August
+24. August
+
+1997
+1997
+1997
+1997
+1997
+
+24. August
+
+1997
+
+24. August
+24. August
+24. August
+24. August
+24. August
+24. August
+24. August
+
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+
+24. August
+
+1997
 
 24. August
 1997
@@ -10882,9 +10912,10 @@ Zypern
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können unter
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -10892,4 +10923,10 @@ Erklärung gemäss Artikel 287 des Seerechtsübereinkommens
 Der Internationale Seegerichtshof wird als allein zuständiges Organ für seerechtliche
 Streitigkeiten gewählt.
 
-200
+201
+
+0.747.305.15
+
+202
+
+Schifffahrt
