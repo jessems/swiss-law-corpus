@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordonnance du 12 août 2015 instituant des mesures à l'encontre de la République du Soudan du Sud"
 lang: "fr"
-version: "2016-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20160304-fr-pdf-a.pdf"
+version: "2018-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République du Soudan du Sud
 
 946.231.169.9
 
-du 12 août 2015 (Etat le 4 mars 2016)
+du 12 août 2015 (Etat le 28 mars 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -100,10 +100,7 @@ Gel des avoirs et des ressources économiques
 1 Sont gelés les avoirs et les ressources économiques appartenant à ou sous contrôle
 
 direct ou indirect:
-a.
-
-des personnes physiques, entreprises et entités citées dans l’annexe;
-
+a.4 des personnes physiques, entreprises et entités citées dans les annexes 1 et 2;
 b.
 
 des personnes physiques, entreprises et entités agissant au nom ou selon les
@@ -123,6 +120,7 @@ comptes bloqués, des transferts de biens en capital gelés et le déblocage de 
 
 2
 3
+4
 
 2
 
@@ -144,6 +142,8 @@ de sauvegarder les intérêts de la Suisse.
 
 RS 946.202
 RS 514.51
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
 
 Mesures à l’encontre de la République du Soudan du Sud. O
 
@@ -151,9 +151,9 @@ Mesures à l’encontre de la République du Soudan du Sud. O
 
 4 Le SECO délivre les autorisations au sens de l’al. 3, après avoir consulté les ser-
 
-vices compétents du DFAE et du Département fédéral des finances, et, le cas
-échéant, après notification au comité compétent du Conseil de sécurité des Nations
-Unies et en conformité avec les décisions dudit comité.
+vices compétents du DFAE et du Département fédéral des finances, et, le cas échéant, après notification au comité compétent du Conseil de sécurité des Nations Unies
+et en conformité avec les décisions dudit comité et les résolutions pertinentes de
+l’ONU.5
 Art. 3
 
 Définitions
@@ -195,10 +195,14 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
-citées dans l’annexe.
-2 Le Secrétariat d’Etat aux migrations (SEM) peut accorder des dérogations:
+citées dans les annexes 1 et 2.6
+2 Le Secrétariat d’Etat aux migrations (SEM) peut accorder des dérogations aux
 
-4
+personnes visées à l’annexe 1:7
+
+5
+6
+7
 
 a.
 
@@ -206,18 +210,36 @@ si l’entrée ou le transit sont nécessaires aux fins d’une procédure judic
 
 b.
 
-en conformité avec le par. 11 de la résolution 2206 (2015)4 et les décisions
+en conformité avec le par. 11 de la résolution 2206 (2015)8 et les décisions
 du comité compétent du Conseil de sécurité des Nations Unies.
 
-Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en
-ligne à l’adresse: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité >
-Documents > Résolutions.
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
 
 3
 
 946.231.169.9
 
 Commerce extérieur
+
+3 Il peut, pour des personnes physiques visées à l’annexe 2, accorder des exceptions:
+
+a.
+
+s’il existe des motifs humanitaires avérés;
+
+b.
+
+si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant la République du
+Soudan du Sud, ou
+
+c.
+
+si la sauvegarde d’intérêts suisses l’exige.9
 
 Section 2
 
@@ -264,41 +286,53 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
-Section 3
+8
 
-Reprise automatique de listes et entrée en vigueur5
-
-Art. 86
-
-Reprise automatique des listes des personnes physiques, entreprises
-et entités visées par les sanctions
-
-Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
-sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont
-5
-
-6
+9
 
 4
 
-Nouvelle teneur selon le ch. I 15 de l’O du 4 mars 2016 sur la reprise automatique des
-listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
-4 mars 2016 (RO 2016 671).
-Nouvelle teneur selon le ch. I 15 de l’O du 4 mars 2016 sur la reprise automatique des
-listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
-4 mars 2016 (RO 2016 671).
+Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en
+ligne à l’adresse: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité >
+Documents > Résolutions.
+Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18h00
+(RO 2018 1213).
 
 Mesures à l’encontre de la République du Soudan du Sud. O
 
 946.231.169.9
 
-publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du
-droit fédéral (RS).
+Section 3
+Reprise automatique de listes, publication et entrée en vigueur10
+Art. 811
+
+Reprise automatique des listes des personnes physiques, entreprises
+et entités visées par les sanctions
+
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
+sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 1) sont reprises automatiquement.
+Art. 8a12
+
+Publication
+
+Le contenu des annexes 1 et 2 n’est publié ni au Recueil officiel du droit fédéral
+(RO), ni au Recueil systématique du droit fédéral (RS).
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 12 août 2015 à 18 heures.
+
+10
+11
+12
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
+Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18h00
+(RO 2018 1213).
 
 5
 
@@ -306,34 +340,70 @@ La présente ordonnance entre en vigueur le 12 août 2015 à 18 heures.
 
 Commerce extérieur
 
-Annexe7
-(art. 2, al. 1, let. a, 4, al. 1, et 8)
+Annexe13
 
-Personnes physiques visées par les sanctions financières et par
-l’interdiction d’entrée et de transit, et entreprises et entités visées
-par les sanctions financières
-Remarque
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et
-entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
-compétent8.
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données
-SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
-par les Nations Unies9.
-
-7
-
-8
-
-9
+13
 
 6
 
-Nouvelle teneur selon le ch. I 15 de l’O du 4 mars 2016 sur la reprise automatique des
-listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
-4 mars 2016 (RO 2016 671).
-La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
-subsidiaires > Sanctions > Comité des sanctions concernant le Soudan du Sud > Matériaux relatifs à la liste de sanctions.
-La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Sanctions/Embargos. Une version imprimée
-de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne.
+Abrogée par le ch. II al. 1 de l’O du 28 mars 2018, avec effet au 28 mars 2018 à 18h00
+(RO 2018 1213).
+
+Mesures à l’encontre de la République du Soudan du Sud. O
+
+946.231.169.9
+
+Annexe 114
+(art. 2, al. 1, let. a, 4, al. 1 et 2, 8 et 8a)
+
+Personnes physiques visées par les sanctions financières
+et par l’interdiction d’entrée et de transit et entreprises et
+entités visées par les sanctions financières
+Remarque
+
+14
+15
+
+16
+
+1.
+
+La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou
+par son comité compétent15.
+
+2.
+
+En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur
+communication par les Nations Unies16.
+
+Anciennement annexe. Nouvelle teneur selon le ch. II de l’O du 28 mars 2018, en vigueur
+depuis le 28 mars 2018 à 18h00 (RO 2018 1213).
+Les listes peuvent être consultées sur Internet, à l’adresse suivante: www.un.org/fr/sc >
+Organes subsidiaires > Sanctions > Comité du Conseil concernant la République du
+Soudan du Sud > Matériaux relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch
+> Economie extérieure et Coopération économique > Contrôles à l’exportation et
+sanctions > Sanctions / Embargos. Une version imprimée des listes peut être commandée
+auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+
+7
+
+946.231.169.9
+
+Commerce extérieur
+
+Annexe 217
+(art. 2, al. 1, let. a, 4, al. 1 et 3, et 8a)
+
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit et entreprises et entités visées
+par les sanctions financières
+
+17
+
+8
+
+Introduite par le ch. II al. 2 de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213). Le texte de l’annexe n’est pas publié au RO. Il peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Sanctions / Embargos > Sanctions de la Suisse.
