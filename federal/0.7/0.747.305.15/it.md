@@ -4,23 +4,23 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convenzione delle Nazioni Unite del 10 dicembre 1982 sul diritto del mare (con allegati)"
 lang: "it"
-version: "2016-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20160209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20160209-it-pdf-a.pdf"
+version: "2018-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20180328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20180328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.747.305.15
 
 Convenzione delle Nazioni Unite
 sul diritto del mare
-Conclusa a New York il 10 dicembre 1982
-Approvata dall’Assemblea federale il 19 dicembre 20082
+Conclusa a Montego Bay il 10 dicembre 1982
+Approvata dall’Assemblea federale il 19 dicembre 20081
 Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009
 Entrata in vigore per la Svizzera il 31 maggio 2009
 
-(Stato 9 febbraio 2016)
+(Stato 28 marzo 2018)
 
 Gli Stati contraenti della presente Convenzione,
 animati dal desiderio di disciplinare, in uno spirito di mutua comprensione e cooperazione, tutti i problemi relativi al diritto del mare e coscienti della portata storica
@@ -47,10 +47,9 @@ così come le loro risorse, sono patrimonio comune dell’umanità e che la loro
 convinti che la codificazione e lo sviluppo progressivo del diritto del mare realizzati
 con la presente Convenzione contribuiranno al rafforzamento della pace, della
 sicurezza, della cooperazione e delle relazioni amichevoli tra tutte le nazioni conformemente ai principi di giustizia e di uguaglianza dei diritti e che promuoveranno
+
 RU 2009 3209; FF 2008 3487
 1
-Dai testi originali francese ed inglese.
-2
 Art. 1 cpv. 1 del DF del 19 dic. 2008 (RU 2009 3207).
 
 1
@@ -60,7 +59,7 @@ Art. 1 cpv. 1 del DF del 19 dic. 2008 (RU 2009 3207).
 Navigazione
 
 il progresso economico e sociale di tutti i popoli del mondo, conformemente agli
-scopi ed ai princìpi delle Nazioni Unite, quali sono enunciati nella Carta3,
+scopi ed ai princìpi delle Nazioni Unite, quali sono enunciati nella Carta2,
 affermando che le questioni non disciplinate dalla presente Convenzione continuano
 ad essere disciplinate dalle norme e dai princìpi del diritto internazionale generale,
 hanno convenuto quanto segue:
@@ -101,7 +100,7 @@ ii) il deposito di materiali per fini diversi dalla semplice eliminazione degli
 stessi, purché tale deposito non vada contro gli obiettivi della presente
 Convenzione.
 
-3
+2
 
 2
 
@@ -1680,7 +1679,7 @@ opposte o adiacenti
 
 1. La delimitazione della zona economica esclusiva tra Stati con coste opposte o
 adiacenti viene effettuata per accordo sulla base del diritto internazionale, come
-previsto all’articolo 38 dello Statuto della Corte Internazionale di Giustizia4, al fine
+previsto all’articolo 38 dello Statuto della Corte Internazionale di Giustizia3, al fine
 di raggiungere un’equa soluzione.
 2. Se non si addiviene a un accordo in un arco ragionevole di tempo, gli Stati interessati ricorrono alle procedure previste nella Parte XV.
 3. In attesa dell’accordo di cui al numero 1, gli Stati interessati, in uno spirito di
@@ -1695,7 +1694,7 @@ Art. 75
 Carte nautiche ed elenchi di coordinate geografiche
 
 1. Subordinatamente alla presente Parte, i limiti esterni della zona economica esclusiva e le linee di delimitazione tracciate conformemente all’articolo 74 sono riportati
-su carte nautiche a scala adeguata per determinare la posizione. Quando è opportu4
+su carte nautiche a scala adeguata per determinare la posizione. Quando è opportu3
 
 30
 
@@ -1861,7 +1860,7 @@ Delimitazione della piattaforma continentale tra Stati a coste opposte
 o adiacenti
 
 1. La delimitazione della piattaforma continentale tra Stati a coste opposte o adiacenti viene effettuata per accordo sulla base del diritto internazionale, come previsto
-all’articolo 38 dello Statuto della Corte Internazionale di Giustizia5, allo scopo di
+all’articolo 38 dello Statuto della Corte Internazionale di Giustizia4, allo scopo di
 raggiungere una equa soluzione.
 2. Se non si raggiunge un accordo entro un ragionevole periodo di tempo, gli Stati
 interessati ricorrono alle procedure previste nella Parte XV.
@@ -1890,7 +1889,7 @@ Scavo di gallerie
 
 La presente Parte non pregiudica il diritto dello Stato costiero di sfruttare il sottosuolo per mezzo di gallerie, qualunque sia la profondità delle acque sovrastanti il fondo
 marino.
-5
+4
 
 34
 
@@ -6870,7 +6869,7 @@ Art. 311
 Rapporti con altre convenzioni e accordi internazionali
 
 1. La presente Convenzione prevale, tra gli Stati contraenti, sulle Convenzioni di
-Ginevra del 29 aprile 19586 sul diritto del mare.
+Ginevra del 29 aprile 19585 sul diritto del mare.
 2. La presente Convenzione non modifica i diritti e gli obblighi degli Stati contraenti che derivano da altri accordi compatibili con la presente Convenzione e che non
 pregiudicano il godimento da parte degli altri Stati contraenti dei loro diritti o
 l’adempimento degli obblighi loro derivanti dalla presente Convenzione.
@@ -6888,9 +6887,9 @@ Convenzione, la loro intenzione di concludere l’accordo e le modifiche o la so
 tale accordo comporta.
 5. Il presente articolo non influisce sugli accordi internazionali espressamente
 autorizzati o mantenuti in vigore da altri articoli della presente Convenzione.
-6
+5
 
-RS 0.747.305.11/.14
+RS 0.747.305.11, 0.747.305.12, 0.747.305.13, 0.747.305.14
 
 123
 
@@ -10077,7 +10076,7 @@ immediatamente.
 
 Diritto del mare. Conv. delle Nazioni Unite
 
-Campo d’applicazione il 9 febbraio 20167
+Campo d’applicazione il 28 marzo 20186
 Stati partecipanti
 
 Ratifica
@@ -10094,6 +10093,7 @@ Argentina*
 Armenia
 Australia* **
 Austria*
+Azerbaigian
 Bahamas
 Bahrein
 Bangladesh*
@@ -10122,7 +10122,6 @@ Congo (Brazzaville)
 Congo (Kinshasa)*
 Corea (Sud)*
 Costa Rica*
-Côte d’Ivoire
 
 23 giugno
 11 giugno
@@ -10133,6 +10132,7 @@ Côte d’Ivoire
 9 dicembre
 5 ottobre
 14 luglio
+16 giugno
 29 luglio
 30 maggio
 27 luglio
@@ -10161,9 +10161,8 @@ Côte d’Ivoire
 17 febbraio
 29 gennaio
 21 settembre
-26 marzo
 
-7
+6
 
 Entrata in vigore
 
@@ -10176,6 +10175,7 @@ Entrata in vigore
 2002 A
 1994
 1995
+2016 A
 1983
 1985
 2001
@@ -10204,7 +10204,6 @@ Entrata in vigore
 1989
 1996
 1992
-1984
 
 23 luglio
 11 luglio
@@ -10215,6 +10214,7 @@ Entrata in vigore
 8 gennaio
 16 novembre
 13 agosto
+16 luglio
 16 novembre
 16 novembre
 26 agosto
@@ -10243,7 +10243,6 @@ Entrata in vigore
 16 novembre
 28 febbraio
 16 novembre
-16 novembre
 
 2003
 1996
@@ -10254,6 +10253,7 @@ Entrata in vigore
 2003
 1994
 1995
+2016
 1994
 1994
 2001
@@ -10282,11 +10282,10 @@ Entrata in vigore
 1994
 1996
 1994
-1994
 
-RU 2009 3209, 2011 4625, 2014 129 e 2016 621.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2009 3209, 2011 4625, 2014 129, 2016 621 e 2018 1261.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 187
 
@@ -10301,6 +10300,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Côte d’Ivoire
 Croazia*
 Cuba*
 Danimarca*
@@ -10338,13 +10338,13 @@ Irlanda* **
 Islanda*
 Isole Cook
 Italia* **
-Kenya
+Kenya*
 Kiribati*
 Kuwait
 Laos
 Lesotho
-Lettonia* **
 
+26 marzo
 5 aprile
 15 agosto
 16 novembre
@@ -10387,12 +10387,12 @@ Lettonia* **
 2 maggio
 5 giugno
 31 maggio
-23 dicembre
 
 188
 
 Entrata in vigore
 
+1984
 1995 S
 1984
 2004
@@ -10435,13 +10435,13 @@ Entrata in vigore
 1986
 1998
 2007
-2004 A
 
+16 novembre
 16 novembre
 16 novembre
 16 dicembre
 16 novembre
-10 agosto
+9 agosto
 24 ottobre
 16 novembre
 25 settembre
@@ -10479,8 +10479,8 @@ Entrata in vigore
 16 novembre
 5 luglio
 30 giugno
-22 gennaio
 
+1994
 1994
 1994
 2004
@@ -10523,11 +10523,12 @@ Entrata in vigore
 1994
 1998
 2007
-2005
 
 0.747.305.15
 
 Diritto del mare. Conv. delle Nazioni Unite
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -10536,8 +10537,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Lettonia* **
 Libano
 Liberia
 Lituania*
@@ -10580,8 +10580,8 @@ Sint Maarten*
 Pakistan*
 Palau*
 Palestina
-Panama*
 
+23 dicembre
 5 gennaio
 25 settembre
 12 novembre
@@ -10619,6 +10619,7 @@ Panama*
 23 luglio
 13 febbraio
 
+2004 A
 1995
 2008
 2003 A
@@ -10656,6 +10657,7 @@ Panama*
 2014
 2009
 
+22 gennaio
 4 febbraio
 25 ottobre
 12 dicembre
@@ -10693,6 +10695,7 @@ Panama*
 23 luglio
 13 febbraio
 
+2005
 1995
 2008
 2003
@@ -10735,28 +10738,24 @@ Panama*
 26 febbraio
 30 settembre
 2 gennaio
-1° luglio
 
 2009
 2009
 1997
 1996 A
 2015 A
-1996
 
 13 febbraio
 13 febbraio
 28 marzo
 30 ottobre
 1° febbraio
-31 luglio
 
 2009
 2009
 1997
 1996
 2015
-1996
 
 189
 
@@ -10766,11 +10765,8 @@ Stati partecipanti
 
 Navigazione
 
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
+Panama*
+1° luglio
 Papua Nuova Guinea
 14 gennaio
 Paraguay
@@ -10795,9 +10791,8 @@ Guernesey
 25 luglio
 Isola di Man
 25 luglio
-Isole Falkland e dipendenze
-(Georgia del Sud e isole
-Sandwich del Sud)
+Isole Falkland e dipendenze Sud
+e isole Sandwich del Sud)
 25 luglio
 Jersey
 25 luglio
@@ -10807,9 +10802,7 @@ Pitcairn, Isole (Ducie, Oeno,
 Henderson e Pitcairn)
 25 luglio
 Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)
-25 luglio
+(Ascension e Tristan da Cunha) 25 luglio
 Territorio Antartico Britannico 25 luglio
 Territorio Britannico dell’Oceano
 Indiano
@@ -10850,11 +10843,19 @@ Slovenia*
 16 giugno
 Somalia
 24 luglio
+Spagna*
+15 gennaio
 
 190
 
 Entrata in vigore
 
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+1996
 1997
 1986
 1998
@@ -10868,6 +10869,7 @@ Entrata in vigore
 1997
 1997
 
+31 luglio
 13 febbraio
 16 novembre
 13 dicembre
@@ -10881,6 +10883,7 @@ Entrata in vigore
 24 agosto
 24 agosto
 
+1996
 1997
 1994
 1998
@@ -10940,6 +10943,7 @@ Entrata in vigore
 1996
 1995 S
 1989
+1997
 
 24 agosto
 24 agosto
@@ -10960,6 +10964,7 @@ Entrata in vigore
 7 giugno
 16 novembre
 16 novembre
+14 febbraio
 
 1997
 1997
@@ -10980,6 +10985,7 @@ Entrata in vigore
 1996
 1994
 1994
+1997
 
 0.747.305.15
 
@@ -10992,7 +10998,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Spagna*
 Sri Lanka*
 Sudafrica*
 Sudan*
@@ -11019,7 +11024,6 @@ Yemen*
 Zambia
 Zimbabwe
 
-15 gennaio
 19 luglio
 23 dicembre
 23 gennaio
@@ -11048,7 +11052,6 @@ Zimbabwe
 
 Entrata in vigore
 
-1997
 1994
 1997
 1985
@@ -11075,7 +11078,6 @@ Entrata in vigore
 1983
 1993
 
-14 febbraio
 16 novembre
 22 gennaio
 16 novembre
@@ -11102,7 +11104,6 @@ Entrata in vigore
 16 novembre
 16 novembre
 
-1997
 1994
 1998
 1994
@@ -11131,9 +11132,11 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione delle
+riserve e dichiarazioni della Svizzera. I testi francesi e inglesi si potevano consultare sul
+Sito Internet della Organizzazione delle Nazioni Unite: http://treaties.un.org/ od ottenere
+alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
