@@ -4,15 +4,15 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan"
 lang: "de"
-version: "2016-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20160304-de-pdf-a.pdf"
+version: "2018-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180328/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.9
 Verordnung
 über Massnahmen gegenüber der Republik Südsudan
-vom 12. August 2015 (Stand am 4. März 2016)
+vom 12. August 2015 (Stand am 28. März 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -51,9 +51,6 @@ den Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von:
 1. nichtletalen Rüstungsgütern, die ausschliesslich für humanitäre Zwecke, für Schutzzwecke oder für die Programme der Vereinten Nationen,
 der EU, der Afrikanischen Union (AU), der IGAD oder des Bundes
 zum Aufbau von Institutionen bestimmt sind,
-2. nichtletalen Rüstungsgütern, die ausschliesslich für die Unterstützung
-des Prozesses zur Reform des Sicherheitssektors in der Republik
-Südsudan bestimmt sind,
 
 AS 2015 2847
 1
@@ -62,12 +59,16 @@ SR 946.231
 1
 
 946.231.169.9
+2.
 3.
 4.
 5.
 
 Aussenhandel
 
+nichtletalen Rüstungsgütern, die ausschliesslich für die Unterstützung
+des Prozesses zur Reform des Sicherheitssektors in der Republik
+Südsudan bestimmt sind,
 Material, das für Krisenbewältigungsoperationen der Vereinten Nationen, der EU, der AU oder des Bundes bestimmt ist,
 Minenräumungsgeräten und Material zur Verwendung bei Minenräumungsaktionen,
 nicht zum Kampfeinsatz bestimmten Fahrzeugen, die mit einer Kugelsicherung ausgerüstet sind und vom Personal der Vereinten Nationen,
@@ -97,10 +98,7 @@ Sperrung von Geldern und wirtschaftlichen Ressourcen
 
 sind Gelder und wirtschaftliche Ressourcen im Eigentum oder unter
 direkter oder indirekter Kontrolle:
-a.
-
-der im Anhang aufgeführten natürlichen Personen, Unternehmen und Organisationen;
-
+a.4 der in den Anhängen 1 und 2 aufgeführten natürlichen Personen, Unternehmen und Organisationen;
 b.
 
 der natürlichen Personen, Unternehmen und Organisationen, die im Namen
@@ -119,15 +117,24 @@ Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 
 SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter
 Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+a.
 
 2
 3
+4
 
 2
 
-a.
-
 Vermeidung von Härtefällen;
+
+SR 946.202
+SR 514.51
+Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr
+(AS 2018 1213).
+
+Massnahmen gegenüber der Republik Südsudan. V
+
+946.231.169.9
 
 b.
 
@@ -143,17 +150,11 @@ d.
 
 Wahrung schweizerischer Interessen.
 
-SR 946.202
-SR 514.51
-
-Massnahmen gegenüber der Republik Südsudan. V
-
-946.231.169.9
-
 4 Das SECO erteilt Bewilligungen nach Absatz 3 nach Rücksprache mit den zustän-
 
 digen Stellen des EDA und des Eidgenössischen Finanzdepartements sowie, soweit
-anwendbar, nach Meldung an das zuständige Komitee des Sicherheitsrats der Vereinten Nationen und in Übereinstimmung mit den Beschlüssen dieses Komitees.
+anwendbar, nach Meldung an das zuständige Komitee des Sicherheitsrats der Vereinten Nationen und in Übereinstimmung mit den Beschlüssen dieses Komitees und
+den massgeblichen UNO-Resolutionen.5
 Art. 3
 
 Begriffsbestimmungen
@@ -190,13 +191,28 @@ Art. 4
 
 Ein- und Durchreiseverbot
 
-1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz ist den im
+1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in den
 
-Anhang aufgeführten natürlichen Personen verboten.
-2 Das Staatssekretariat für Migration (SEM) kann Ausnahmen gewähren:
+Anhängen 1 und 2 aufgeführten natürlichen Personen verboten.6
 
-4
+5
+6
 
+Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr
+(AS 2018 1213).
+Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr
+(AS 2018 1213).
+
+3
+
+946.231.169.9
+
+Aussenhandel
+
+2 Das
+
+Staatssekretariat für Migration (SEM) kann für Personen nach Anhang 1
+Ausnahmen gewähren:7
 a.
 
 wenn die Ein- oder Durchreise zur Durchführung eines Gerichtsverfahrens
@@ -204,18 +220,22 @@ erforderlich ist;
 
 b.
 
-in Übereinstimmung mit Paragraf 11 der Resolution 2206 (2015)4 und den
+in Übereinstimmung mit Paragraf 11 der Resolution 2206 (2015)8 und den
 Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
 
-Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen ist im Internet
-unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace
-and Security > Security Council > Documents > Resolutions.
+3 Es kann für natürliche Personen nach Anhang 2 Ausnahmen gewähren:
 
-3
+a.
 
-946.231.169.9
+aus erwiesenen humanitären Gründen;
 
-Aussenhandel
+b.
+
+zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend die Republik Südsudan; oder
+
+c.
+
+zur Wahrung schweizerischer Interessen.9
 
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 5
@@ -243,7 +263,27 @@ nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
+7
+8
+
+9
+
+4
+
+Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr
+(AS 2018 1213).
+Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen ist im Internet
+unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org >
+Peace and Security > Security Council > Documents > Resolutions.
+Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr
+(AS 2018 1213).
+
+Massnahmen gegenüber der Republik Südsudan. V
+
 Art. 7
+
+946.231.169.9
 
 Strafbestimmungen
 
@@ -253,39 +293,41 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten5
-Art. 86
+3. Abschnitt:
+Automatische Übernahme von Listen, Veröffentlichung und
+Inkrafttreten10
+Art. 811
 
 Automatische Übernahme von Listen der natürlichen Personen,
 Unternehmen und Organisationen, die Gegenstand von Sanktionen
 sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen,
-Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang), werden
-automatisch übernommen. Die Einträge nach dem Anhang werden weder in der
-5
+Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang 1), werden
+automatisch übernommen.
+Art. 8a12
 
-6
+Veröffentlichung
 
-4
-
-Fassung gemäss Ziff. I 15 der V vom 4. März 2016 über die automatische Übernahme
-von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
-(AS 2016 671).
-Fassung gemäss Ziff. I 15 der V vom 4. März 2016 über die automatische Übernahme
-von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
-(AS 2016 671).
-
-Massnahmen gegenüber der Republik Südsudan. V
-
-946.231.169.9
-
-Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
+Die Inhalte der Anhänge 1 und 2 werden weder in der Amtlichen Sammlung des
+Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR)
+veröffentlicht.
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 12. August 2015 um 18.00 Uhr in Kraft.
+
+10
+11
+12
+
+Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr
+(AS 2018 1213).
+Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr
+(AS 2018 1213).
+Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 um 18 Uhr
+(AS 2018 1213).
 
 5
 
@@ -293,29 +335,62 @@ Diese Verordnung tritt am 12. August 2015 um 18.00 Uhr in Kraft.
 
 Aussenhandel
 
-Anhang7
-(Art. 2 Abs. 1 Bst. a, 4 Abs. 1 sowie Art. 8)
+Anhang13
+(Art. 2 Abs. 1 Bst. a, Art. 4 Abs. 1 und 2 sowie Art. 8 und 8a)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
 das Ein- und Durchreiseverbot richten, sowie Unternehmen und
 Organisationen, gegen die sich die Finanzsanktionen richten
 Anmerkung
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
-bezeichneten natürlichen Personen, Unternehmen und Organisationen.8
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
-durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.9
 
-7
+13
+14
 
-8
-9
+15
 
 6
 
-Fassung gemäss Ziff. I 15 der V vom 4. März 2016 über die automatische Übernahme
-von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
-(AS 2016 671).
-Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
+1.
+
+Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten
+Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.14
+
+2.
+
+Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO
+Sanctions Management) aufgenommen.15
+
+Ursprünglich: Anhang. Fassung gemäss Ziff. II der V vom 28. März 2018, in Kraft seit
+28. März 2018 um 18 Uhr (AS 2018 1213).
+Die Listen sind im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ >
+Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List
+Materials.
 Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
-Themen > Aussenwirtschaft > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden.
+
+Massnahmen gegenüber der Republik Südsudan. V
+
+946.231.169.9
+
+Anhang 216
+(Art. 2 Abs. 1 Bst. a, Art. 4 Abs. 1 und 3 sowie Art. 8a)
+
+Natürliche Personen, gegen die sich die Finanzsanktionen und
+das Ein- und Durchreiseverbot richten, sowie Unternehmen und
+Organisationen, gegen die sich die Finanzsanktionen richten
+
+16
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 28. März 2018, in Kraft seit 28. März 2018
+um 18 Uhr (AS 2018 1213). Dieser Anhang wird in der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
+bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+
+7
+
+946.231.169.9
+
+8
+
+Aussenhandel
