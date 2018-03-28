@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocole additionnel du 20 février 2008 à la Convention relative au contrat de transport international de marchandises par route (CMR) concernant la lettre de voiture électronique"
 lang: "fr"
-version: "2016-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20161103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20161103-fr-pdf-a.pdf"
+version: "2018-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20180329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20180329-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Genève le 20 février 2008
 Instrument d’adhésion déposé par la Suisse le 26 janvier 2009
 Entré en vigueur pour la Suisse le 5 juin 2011
 
-(Etat le 3 novembre 2016)
+(Etat le 29 mars 2018)
 
 Les Parties au présent Protocole,
 étant parties à la Convention relative au contrat de transport international de marchandises par route (CMR), faite à Genève, en date du 19 mai 19561,
@@ -115,7 +115,7 @@ complétées ou modifiées dans les cas admis par la Convention.
 modification et assurer la préservation des indications originales de la lettre de voiture électronique.
 2
 
-Lettre de voiture électronique. Prot. add. à la CMR
+Lettre de voiture électronique. Prot. add.
 
 Art. 5
 
@@ -227,7 +227,7 @@ Convention elle-même cessera d’être en vigueur.
 
 4
 
-Lettre de voiture électronique. Prot. add. à la CMR
+Lettre de voiture électronique. Prot. add.
 
 Art. 11
 
@@ -339,7 +339,7 @@ e.
 les déclarations et notifications reçues conformément aux par. 1 et 2 de
 l’art. 12.
 
-Lettre de voiture électronique. Prot. add. à la CMR
+Lettre de voiture électronique. Prot. add.
 
 Art. 16
 
@@ -361,7 +361,7 @@ En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Prot
 
 Circulation routière
 
-Champ d’application le 3 novembre 20162
+Champ d’application le 29 mars 20182
 Etats parties
 
 Ratification
@@ -372,24 +372,36 @@ Danemark a
 Espagne
 Estonie
 France
+Iran*
 Lettonie
 Lituanie
+Luxembourg
+Moldova
 Pays-Bas b
 République tchèque
+Russie
 Slovaquie
+Slovénie
 Suisse
+Turquie*
 
 15 septembre
 28 juin
 11 mai
 2 novembre
 5 octobre
+8 novembre
 3 février
 7 mars
+26 décembre
+14 mars
 7 janvier
 14 avril
+6 mars
 21 février
+15 août
 26 janvier
+31 janvier
 
 Entrée en vigueur
 
@@ -398,37 +410,59 @@ Entrée en vigueur
 2011 A
 2016 A
 2016 A
+2017 A
 2010
 2011
+2017 A
+2018 A
 2009
 2011 A
+2018 A
 2014 A
+2017 A
 2009
+2018 A
 
 5 juin
 26 septembre
 9 août
 31 janvier
 3 janvier
+6 février
 5 juin
 5 juin
+26 mars
+12 juin
 5 juin
 13 juillet
+4 juin
 22 mai
+13 novembre
 5 juin
+1er mai
 
 2011
 2013
 2011
 2017
 2017
+2018
 2011
 2011
+2018
+2018
 2011
 2011
+2018
 2014
+2017
 2011
+2018
 
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
 b Pour le Royaume en Europe.
 
@@ -436,6 +470,6 @@ b Pour le Royaume en Europe.
 
 8
 
-RO 2011 1925, 2014 3285, 2016 3863.
+RO 2011 1925, 2014 3285, 2016 3863 et 2018 1259.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
