@@ -4,14 +4,14 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Zusatzprotokoll vom 20. Februar 2008 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) betreffend den elektronischen Frachtbrief"
 lang: "de"
-version: "2016-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20161103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20161103-de-pdf-a.pdf"
+version: "2018-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20180329/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20180329-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.741.611.2
 
-Übersetzung1
+Übersetzung
 
 Zusatzprotokoll
 zum Übereinkommen über den Beförderungsvertrag
@@ -21,10 +21,10 @@ Abgeschlossen in Genf am 20. Februar 2008
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 2009
 In Kraft getreten für die Schweiz am 5. Juni 2011
 
-(Stand am 3. November 2016)
+(Stand am 29. März 2018)
 
 Die Vertragsparteien dieses Protokolls,
-als Vertragsparteien des am 19. Mai 19562 in Genf beschlossenen Übereinkommens
+als Vertragsparteien des am 19. Mai 19561 in Genf beschlossenen Übereinkommens
 über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR),
 in dem Wunsch, betreffendes Übereinkommen zu ergänzen und die freiwillige
 Ausstellung des Frachtbriefs mittels Verfahren zur elektronischen Erfassung und
@@ -49,8 +49,6 @@ dienen.
 
 AS 2011 1925
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 SR 0.741.611
 
 1
@@ -109,7 +107,7 @@ vollständig und unverändert bleiben.
 
 2
 
-Elektronischer Frachtbrief. Zusatzprot. zum CMR
+Elektronischer Frachtbrief. Zusatzprotokoll
 
 0.741.611.2
 
@@ -211,7 +209,7 @@ Generalsekretär wirksam.
 
 4
 
-Elektronischer Frachtbrief. Zusatzprot. zum CMR
+Elektronischer Frachtbrief. Zusatzprotokoll
 
 Art. 10
 
@@ -315,7 +313,7 @@ c.
 
 die Kündigung nach Artikel 9;
 
-Elektronischer Frachtbrief. Zusatzprot. zum CMR
+Elektronischer Frachtbrief. Zusatzprotokoll
 
 0.741.611.2
 
@@ -347,7 +345,7 @@ dieses Protokoll unterschrieben.
 
 Strassenverkehr
 
-Geltungsbereich am 3. November 20163
+Geltungsbereich am 29. März 20182
 Vertragsstaaten
 
 Ratifikation
@@ -359,13 +357,19 @@ Bulgarien
 Dänemark a
 Estland
 Frankreich
+Iran*
 Lettland
 Litauen
+Luxemburg
+Moldau
 Niederlande b
+Russland
 Schweiz
 Slowakei
+Slowenien
 Spanien
 Tschechische Republik
+Türkei*
 
 15. September 2010 B
 28. Juni
@@ -373,20 +377,30 @@ Tschechische Republik
 2. November 2016 B
 5. Oktober
 2016 B
+8. November 2017 B
 3. Februar
 2010
 7. März
 2011
+26. Dezember 2017 B
+14. März
+2018 B
 7. Januar
 2009
+6. März
+2018 B
 26. Januar
 2009
 21. Februar
 2014 B
+15. August
+2017 B
 11. Mai
 2011 B
 14. April
 2011 B
+31. Januar
+2018 B
 
 5. Juni
 2011
@@ -395,29 +409,43 @@ Tschechische Republik
 2017
 3. Januar
 2017
+6. Februar
+2018
 5. Juni
 2011
 5. Juni
 2011
+26. März
+2018
+12. Juni
+2018
 5. Juni
 2011
+4. Juni
+2018
 5. Juni
 2011
 22. Mai
 2014
+13. November 2017
 9. August
 2011
 13. Juli
 2011
+1. Mai
+2018
 
-a
-b
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Protokoll gilt nicht für die Färöer und Grönland.
+b Für das Königreich in Europa.
 
-3
+2
 
 8
 
-Das Protokoll gilt nicht für die Färöer und Grönland.
-Für das Königreich in Europa.
-
-AS 2011 1925, 2014 3285 und 2016 3863. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2011 1925, 2014 3285, 2016 3863 und 2018 1259.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
