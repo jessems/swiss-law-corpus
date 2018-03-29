@@ -1,19 +1,19 @@
 ---
 jurisdiction: "TI"
 number: "742.110"
-title: "Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico del 23 marzo 2007"
+title: "Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico"
 lang: "it"
-version: "2016-06-03"
-source: "https://www.lexfind.ch/tolv/130229/it"
+version: "2018-03-30"
+source: "https://www.lexfind.ch/tolv/130238/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23150"
 format: "pdf"
 ---
 
-9.1.7.3.1
+742.110
+
 Regolamento
 della legge cantonale di applicazione della legge federale
-sull’approvvigionamento elettrico del 23 marzo 2007
-(RLA-LAEl)
+sull’approvvigionamento elettrico (RLA-LAEl)
 (del 23 novembre 2010)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -21,8 +21,7 @@ vista la legge cantonale del 30 novembre 2009 di applicazione della legge federa
 sull’approvvigionamento elettrico del 23 marzo 2007,
 decreta:
 Autorità competente
-1
-Art. 1
+Art. 11
 L’applicazione della legge compete al Dipartimento delle finanze e dell’economia per il
 tramite dell’Ufficio dell’energia (UEn).
 Centro tecnico di competenza
@@ -68,7 +67,9 @@ di gestione delle reti.
 1
 
 Art. modificato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+1
 
+742.110
 b) Eccezioni
 Art. 6
 Sul territorio dei Comuni, delle frazioni o del comprensorio speciale di AET indicati
@@ -91,21 +92,15 @@ tiene conto in particolare:
 a. della situazione degli allacciamenti preesistenti,
 b. della necessità di potenziamento della rete di allacciamento esistente,
 c. della richiesta di ampliamento della rete esistente e di allacciamento per nuovi consumatori.
-2
-
-…
-
 Art. 9
-3
 
-Tassa metrica
-4
-Art. 10
-La tassa metrica annuale è decisa dal Consiglio di Stato entro il 31 agosto di ogni anno
+…2
+
+Tassa metrica3
+Art. 104 La tassa metrica annuale è decisa dal Consiglio di Stato entro il 31 agosto di ogni anno
 per l’anno successivo ed è notificata agli interessati.
 Determinazione superfici stradali
-5
-Art. 10a 1Le superfici stradali cantonali e comunali sono accertate dai geometri revisori
+Art. 10a5 1Le superfici stradali cantonali e comunali sono accertate dai geometri revisori
 comunali e costituiscono la base di calcolo per la determinazione della tassa per l’uso speciale
 delle strade pubbliche cantonali e comunali ai sensi dell’art.14 cpv. 3 LA-LAEI.
 2I Comuni e l’Ufficio cantonale del demanio segnalano all’Ufficio dell’energia (UEn) le modifiche
@@ -119,8 +114,7 @@ Art. 10b6 La tassa è stabilita sulla base della superficie stradale di cui all�
 moltiplicata per la tassa annuale metrica di cui all’art. 10 ed è notificata agli interessati
 entro il 31 agosto.
 Dati per il computo della tassa ai consumatori finali
-7
-Art. 10c 1I gestori di rete inoltrano all’UEn entro il 30 giugno di ogni anno i dati che riguardano
+Art. 10c7 1I gestori di rete inoltrano all’UEn entro il 30 giugno di ogni anno i dati che riguardano
 l’anno civile precedente (anno di riferimento) relativi:
 •
 ai quantitativi globali di energia elettrica fatturata nel comprensorio loro attribuito ai sensi
@@ -129,53 +123,46 @@ dell’art. 5 e dell’Allegato, comprensivi dei consumi propri (perdite di rete
 al numero di clienti finali con un consumo superiore a 8 GWh annui e quantitativi globali di
 energia elettrica loro fatturata eccedente gli 8 GWh/annui.
 
-2
-
 Art. abrogato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Nota marginale modificata dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
-4
-Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
+4 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
 587.
-5
-Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
-6
-Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
+5 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+6 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
 587.
-7
-Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+7 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+2
 3
 
+2
+
+742.110
 2Il quantitativo di energia elettrica fatturata ai fini del calcolo del fattore di addossamento relativo
 
 all’anno successivo di fatturazione è determinato sulla base dei dati dell’anno di riferimento del
 cpv. 1, sottraendo al quantitativo globale di elettricità fatturata le eccedenze superiori a 8 GWh.
 Computo della tassa ai consumatori finali
-8
-Art. 10d 1Il fattore di addossamento è calcolato dividendo l’importo totale della tassa di cui all’art.
+Art. 10d8 1Il fattore di addossamento è calcolato dividendo l’importo totale della tassa di cui all’art.
 10b per il quantitativo di energia elettrica fatturata secondo l’art. 10c cpv. 2, tenuto debitamente conto
 di un fattore di correzione in funzione delle fluttuazioni annuali quantitative.
 2Il fattore di addossamento viene stabilito entro il 31 agosto per l’anno successivo sulla base dei
-9
-dati dell’anno precedente e viene notificato agli interessati.
+dati dell’anno precedente e viene notificato agli interessati.9
 3L’addossamento al consumatore finale deve essere indicato separatamente dai gestori di rete
 nella fattura al cliente finale, secondo le disposizioni della legislazione federale vigente in materia,
 e deve essere computato fino a un quantitativo globale di elettricità fatturata di 8 GWh.
 Riscossione
-10
-Art. 10e 1La tassa d’uso per le strade di proprietà cantonale e comunale prevista dall’art. 22
+Art. 10e10 1La tassa d’uso per le strade di proprietà cantonale e comunale prevista dall’art. 22
 cpv. 5 LA-LAEl è riscossa dal Cantone mediante decisione del Consiglio di Stato, che riversa ai
 singoli Comuni la tassa di loro pertinenza in base alla superficie di strada di loro proprietà.
 2I gestori di rete possono riscuotere dai consumatori finali la tassa loro computata ai sensi dell’art.
 14 cpv. 2-4 LA-LAEl.
 3Il Dipartimento trasmette ai gestori di rete le richieste di acconto per la riscossione della tassa in
 tre rate con pagamento per fine aprile, fine agosto e fine dicembre, calcolate sulla base del 98%
-11
-del quantitativo di energia elettrica fatturata ai sensi dell’art. 10c cpv. 2.
+del quantitativo di energia elettrica fatturata ai sensi dell’art. 10c cpv. 2.11
 4In seguito il Dipartimento allestisce i relativi conguagli all’attenzione dei gestori di rete entro il 31
 agosto dell’anno successivo.
 Versamento
-12
-Art. 10f I riversamenti ai Comuni vengono effettuati in due rate semestrali tramite il conto
+Art. 10f12 I riversamenti ai Comuni vengono effettuati in due rate semestrali tramite il conto
 corrente Stato-Comuni nel mese di giugno e di dicembre.
 Controversie e contestazioni
 Art. 11
@@ -184,119 +171,89 @@ competenze attribuite alla Commissione dell’energia elettrica (ElCom).
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-13
-esecutivi ed entra immediatamente in vigore.
+esecutivi ed entra immediatamente in vigore.13
 
-Allegato
-
-14
-
+Allegato14
 Conformemente all’articolo 5 del Regolamento di applicazione della (LA-LAEl), i gestori di rete ed i
 relativi comprensori sono i seguenti:
 Gestore di rete
+AGE sa Chiasso
+Azienda Elettrica Comunale Airolo (AECA)
+Azienda Elettrica Comunale Ascona
+Azienda Elettrica Comunale di Bedretto
+Azienda Elettrica di Massagno (AEM) SA
+Aziende Industriali di Lugano AIL SA
 
 Comune / frazione
-
-AGE sa Chiasso
-
 Balerna, Chiasso, Morbio Inferiore, Vacallo
-
-Azienda Elettrica Comunale Airolo (AECA) Airolo
-
-8
-
-Azienda Elettrica Comunale Ascona
-
+Airolo
 Ascona
-
-Azienda Elettrica Comunale di Bedretto
-
 Bedretto
-
-Azienda Elettrica Massagno (AEM) SA
-
 Capriasca, Isone, Massagno
+Agno, Alto Malcantone, Aranno, Arogno, Astano, Bedano,
 
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
-10
-Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
-11
-Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
-12
-Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
+10 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+11 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
+12 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
 587.
-13
-Entrata in vigore: 30 novembre 2010; BU 2016, 499.
-14
-Allegato modificato dal R 31.5.2016; in vigore dal 3.6.2016 - BU 2016, 266; precedenti modifiche: BU
-2013, 587; BU 2014, 38; BU 2014, 464; BU 2016, 93; 185.
+13 Entrata in vigore: 30 novembre 2010; BU 2016, 499.
+14 Allegato modificato dal R 28.3.2018; in vigore dal 30.3.2018 - BU 2018, 109; precedenti modifiche: BU
+2013, 587; BU 2014, 38; BU 2014, 464; BU 2016, 93; BU 2016, 185; BU 2016, 266.
+8
 9
 
-Aziende Industriali Lugano Ail SA
+3
 
-Agno, Alto Malcantone, Aranno, Arogno, Astano,
-Bedano, Bedigliora, Bioggio, Bissone, Breggia,
-Brusino Arsizio, Cademario, Cadempino, Canobbio,
-Caslano, Castel San Pietro, Coldrerio, Collina
-d’Oro, Comano, Croglio, Cureglia, Curio, Grancia,
-Gravesano, Lamone, Lugano, Magliaso, Manno,
-Maroggia, Melano, Melide, Mendrisio (solo frazioni
-di Besazio, Capolago, Meride e Tremona),
-Mezzovico, Miglieglia, Monteceneri, Monteggio,
-Morcote, Muzzano, Neggio, Novaggio, Novazzano,
-Origlio, Paradiso, Ponte Capriasca, Ponte Tresa,
-Porza, Pura, Riva San Vitale, Rovio, Savosa,
-Sessa, Sorengo, Torricella-Taverne, Vernate,
-Vezia, Vico Morcote
+742.110
 
 Aziende Industriali Mendrisio AIM
-
-Mendrisio (escluse frazioni di Besazio, Capolago,
-Meride e Tremona)
-
-Aziende Municipalizzate di Bellinzona
-(AMB)
-
-Arbedo-Castione, Bellinzona, Cadenazzo,
-Camorino, Gambarogno (solo frazione di Contone),
-Giubiasco, Gorduno, Gnosca, Lumino, Monte
-Carasso, Pianezzo, Sant’Antonio, Sant’Antonino,
-Sementina
-
+Azienda Multiservizi Bellinzona (AMB)
 Aziende Municipalizzate Stabio AMS
-
-Stabio
-
 Cooperativa Elettrica di Faido CEF
+Società Elettrica Sopracenerina SA (SES)
 
-Faido
-
-Società Elettrica Sopracenerina SA (SES) Acquarossa, Avegno-Gordevio, Biasca, Blenio,
-Bodio, Bosco Gurin, Brione s/Minusio, Brione
-Verzasca, Brissago, Campo V.M., Cavigliano,
-Centovalli, Cerentino, Cevio, Claro, Corippo,
-Cresciano, Cugnasco-Gerra, Dalpe, Frasco,
-Gambarogno (esclusa frazione di Contone),
-Giornico, Gordola, Gudo, Iragna, Lavertezzo,
-Lavizzara, Linescio, Locarno, Lodrino, Losone,
-Maggia, Mergoscia, Minusio, Moleno, Muralto,
-Onsernone, Orselina, Osogna, Personico, Pollegio,
-Prato Leventina, Preonzo, Quinto, Ronco s/Ascona,
-Serravalle, Sobrio, Sonogno, Tegna, TeneroContra, Terre di Pedemonte, Verscio, Vogorno
 Azienda Elettrica Ticinese AET
 
 Pubblicato nel BU 2010, 497.
 
-Il comprensorio speciale di AET è quello stabilito
-dall’art. 4 cpv. 2 e 3 della legge e comprende in
-particolare:
-• ex rete USTRA (Strade nazionali)
-• rete Dipartimento del territorio per i cantieri e le
-opere proprie del Cantone
-• rete PTL (Piano Trasporti Luganese)
-• rete Alptransit
-• rete impianto zona industriale a Bodio gestita da
-AET al 31 dicembre 2008
-• rete impianto di termovalorizzazione ACR
-• impianti propri e sistemi ausiliari AET
+4
+
+Bedigliora, Bioggio, Bissone, Breggia, Brusino Arsizio,
+Cademario, Cadempino, Canobbio, Caslano, Castel San
+Pietro, Coldrerio, Collina d’Oro, Comano, Croglio, Cureglia,
+Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso,
+Manno, Maroggia, Melano, Melide, Mendrisio (solo frazioni di
+Besazio, Capolago, Meride e Tremona), Mezzovico, Miglieglia,
+Monteceneri, Monteggio, Morcote, Muzzano, Neggio,
+Novaggio, Novazzano, Origlio, Paradiso, Ponte Capriasca,
+Ponte Tresa, Porza, Pura, Riva San Vitale, Rovio, Savosa,
+Sessa, Sorengo, Torricella-Taverne, Vernate, Vezia, Vico
+Morcote
+Mendrisio (escluse frazioni di Besazio, Capolago, Meride e
+Tremona)
+Arbedo-Castione, Bellinzona, Cadenazzo, Lumino,
+Sant’Antonino
+Stabio
+Faido (esclusa frazione di Sobrio)
+Acquarossa, Avegno-Gordevio, Biasca, Blenio, Bodio, Bosco
+Gurin, Brione s/Minusio, Brione Verzasca, Brissago, Campo
+V.M., Centovalli, Cerentino, Cevio, Corippo, Cugnasco-Gerra,
+Dalpe, Faido (solo frazione di Sobrio), Frasco, Gambarogno,
+Giornico, Gordola, Lavertezzo, Lavizzara, Linescio, Locarno,
+Losone, Maggia, Mergoscia, Minusio, Muralto, Onsernone,
+Orselina, Personico, Pollegio, Prato Leventina, Quinto, Riviera,
+Ronco s/Ascona, Serravalle, Sonogno, Tenero-Contra, Terre di
+Pedemonte, Vogorno
+Il comprensorio speciale di AET è quello stabilito dall’art. 4 cpv.
+2 e 3 della legge e comprende in particolare:
+– ex rete USTRA (Strade nazionali)
+– rete Dipartimento del territorio per i cantieri e le opere proprie
+del Cantone
+– rete PTL (Piano Trasporti Luganese)
+– rete Alptransit
+– rete impianto zona industriale a Bodio gestita da AET al
+31.12.2008
+– rete impianto di termovalorizzazione ACR
+– impianti propri e sistemi ausiliari AET
