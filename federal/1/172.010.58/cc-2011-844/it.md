@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Ordinanza del 9 dicembre 2011 concernente l'informatica e la telecomunicazione nell'Amministrazione federale (Ordinanza sull'informatica nell'Amministrazione federale, OIAF)"
 short: "OIAF"
 lang: "it"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20161101-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’Amministrazione federale
 172.010.58
 
 (Ordinanza sull’informatica nell’Amministrazione federale, OIAF)
-del 9 dicembre 2011 (Stato 1° novembre 2016)
+del 9 dicembre 2011 (Stato 1° aprile 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge del 21 marzo 19971 sull’organizzazione
@@ -270,30 +270,19 @@ sullo stato d’attuazione delle misure di sicurezza.
 3 In base a questi rapporti, ogni anno l’ODIC informa il Consiglio federale sullo
 
 stato della sicurezza TIC.
-Art. 12
+Art. 123
 
-Stato maggiore speciale per la sicurezza delle informazioni
-
-1 Il DFF istituisce uno stato maggiore speciale per la sicurezza delle informazioni,
-
-composto di rappresentanti dell’Amministrazione federale, dei Cantoni e
-dell’economia.
-2 Lo stato maggiore speciale coadiuva gli organi direttivi supremi della politica e
-
-dell’economia nella gestione di crisi dovute a gravi perturbazioni dell’infrastruttura
-delle informazioni.
-3 Esso è diretto dal delegato per la direzione informatica.
-4 Lo Stato maggiore speciale adotta un proprio regolamento interno, nel quale sono
-
-disciplinati i dettagli della sua organizzazione e del suo lavoro.
+3
 
 4
+
+Abrogato dal n. II 1 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale Protezione della popolazione, con effetto dal 1° apr. 2018 (RU 2018 1093).
 
 O sull’informatica nell’Amministrazione federale
 
 172.010.58
 
-Capitolo 4:3
+Capitolo 4:4
 Partecipazione della Confederazione all’armonizzazione delle
 applicazioni tecniche per la giustizia e la polizia
 Art. 13
@@ -321,7 +310,7 @@ Consiglio federale
 
 Il Consiglio federale:
 
-3
+4
 
 a.
 
@@ -461,7 +450,7 @@ gestire la Segreteria «e-government Svizzera»;
 l.
 
 gestire il Servizio specializzato «Tecnologie dell’informazione nell’ambito
-degli acquisti pubblici» (art. 21 dell’O del 22 nov. 20064 concernente l’organizzazione degli acquisti pubblici della Confederazione).
+degli acquisti pubblici» (art. 21 dell’O del 22 nov. 20065 concernente l’organizzazione degli acquisti pubblici della Confederazione).
 
 2 L’ODIC collabora con i Cantoni, con le competenti organizzazioni, con l’econo-
 
@@ -487,7 +476,7 @@ Consiglio informatico della Confederazione
 
 1 Il consiglio informatico della Confederazione (CIC) si compone del delegato per la
 
-direzione TIC (art. 20a dell’O del 17 feb. 20105 sull’organizzazione del Dipartimento federale delle finanze) e di un rappresentante nominato appositamente per ciascun
+direzione TIC (art. 20a dell’O del 17 feb. 20106 sull’organizzazione del Dipartimento federale delle finanze) e di un rappresentante nominato appositamente per ciascun
 dipartimento e per la Cancelleria federale. È presieduto dal delegato.
 2 Possono partecipare con voto consultivo un rappresentante dell’Amministrazione
 
@@ -498,9 +487,9 @@ trasparenza (IFPDT), del fornitore di prestazioni interno e dei servizi del Parl
 concertazione con i dipartimenti e la Cancelleria federale, in particolare per
 l’emanazione di direttive e l’approvazione di deroghe alla loro applicazione.
 
-4
-
 5
+
+6
 
 [RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012
 5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
@@ -555,7 +544,7 @@ alla condotta.
 4 Il CGPSC coordina le decisioni tra l’AFF, l’UFPER, l’UFCL, la Logistica e gli
 
 Immobili del DDPS e l’ODIC in materia di assistenza TIC ai processi di supporto
-impiegati in tutta l’Amministrazione federale per le finanze, il personale, le costruzioni, la logistica, il controllo gestionale degli acquisti e la gestione immobiliare.6
+impiegati in tutta l’Amministrazione federale per le finanze, il personale, le costruzioni, la logistica, il controllo gestionale degli acquisti e la gestione immobiliare.7
 
 Sezione 2: Beneficiari di prestazioni
 Art. 21
@@ -574,7 +563,7 @@ Compiti dei beneficiari di prestazioni
 1 I beneficiari di prestazioni impiegano le TIC in maniera economica e allestiscono
 
 un preventivo corrispondente.
-6
+7
 
 8
 
@@ -632,21 +621,21 @@ Procedura
 
 seguenti atti:
 
-7
 8
 9
+10
 
 a.
 
-legge federale del 16 dicembre 19947 sugli acquisti pubblici;
+legge federale del 16 dicembre 19948 sugli acquisti pubblici;
 
 b.
 
-ordinanza dell’11 dicembre 19958 sugli acquisti pubblici;
+ordinanza dell’11 dicembre 19959 sugli acquisti pubblici;
 
 c.
 
-ordinanza del 22 novembre 20069 concernente l’organizzazione degli acquisti pubblici della Confederazione;
+ordinanza del 22 novembre 200610 concernente l’organizzazione degli acquisti pubblici della Confederazione;
 
 RS 172.056.1
 RS 172.056.11
@@ -660,7 +649,7 @@ d.
 
 Consiglio federale e Amministrazione federale
 
-ordinanza del 5 dicembre 200810 sulla gestione immobiliare e la logistica
+ordinanza del 5 dicembre 200811 sulla gestione immobiliare e la logistica
 della Confederazione;
 
 2 In caso di acquisizione di prestazioni presso un fornitore esterno, le direttive TIC
@@ -675,7 +664,7 @@ Contratti modello
 
 Per l’acquisizione di prestazioni TIC da fornitori esterni, il committente si basa sui
 contratti modello esistenti.
-Art. 26a11
+Art. 26a12
 
 Rendere accessibili i dati ai fornitori esterni di prestazioni TIC
 
@@ -707,7 +696,7 @@ Gestione finanziaria delle TIC
 1 La preventivazione e la contabilizzazione dei mezzi TIC vengono di norma effet-
 
 tuate a livello decentralizzato secondo le disposizioni della legge federale del
-7 ottobre 200512 sulle finanze della Confederazione.
+7 ottobre 200513 sulle finanze della Confederazione.
 2 L’ODIC gestisce i mezzi preventivati a livello centrale per la fornitura dei servizi
 
 standard. L’esercizio dei servizi standard è di principio preventivato a livello decentralizzato dai beneficiari di prestazioni e fatturato a questi ultimi in funzione delle
@@ -719,9 +708,9 @@ secondo pianificazione non possono essere finanziati dalle unità amministrative
 4 L’ODIC gestisce i mezzi preventivati a livello centrale per i progetti non pianifica-
 
 bili.
-10
 11
 12
+13
 
 10
 
@@ -750,7 +739,7 @@ Art. 29
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 26 settembre 200313 sull’informatica nell’Amministrazione fede-
+1 L’ordinanza del 26 settembre 200314 sull’informatica nell’Amministrazione fede-
 
 rale è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -761,7 +750,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-13
+14
 
 [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491]
 
@@ -775,10 +764,9 @@ Allegato
 (art. 29 cpv. 2)
 
 Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
-…14
+…15
 
-14
+15
 
 12
 
