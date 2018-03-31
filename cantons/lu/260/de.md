@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/55649/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/55651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 in Zivil-, Straf- und verwaltungsgerichtlichen
 Verfahren *
 (Justizgesetz, JusG)
-vom 10. Mai 2010 (Stand 1. September 2017)
+vom 10. Mai 2010 (Stand 1. April 2018)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009 1,
@@ -95,7 +95,7 @@ Strafverfolgungsbehörden sind
 a.
 die Polizei nach dem Gesetz über die Luzerner Polizei vom 27. Januar 1988 6,
 b.
-die Staatsanwaltschaft.
+die Staatsanwaltschaft,
 1
 
 2
@@ -117,8 +117,11 @@ Nr. 260
 
 3
 
-2
+c. *
 
+andere Personen, denen in der Gesetzgebung entsprechende polizeiliche Aufgaben
+übertragen sind.
+2
 Die in Strafverfahren zuständigen Gerichte sind
 a.
 das Kantonsgericht,
@@ -171,10 +174,6 @@ des Kantonsgerichtes.
 3
 
 Er kann auf bestimmte Zeit oder für bestimmte Fälle ausserordentliche Ersatzrichterinnen und -richter ernennen.
-4
-
-Das Kantonsgericht kann dem Kantonsrat für die Wahl der Ersatzrichterinnen und
--richter Wahlvorschläge unterbreiten.
 7
 
 SRL Nr. 40
@@ -183,6 +182,10 @@ SRL Nr. 40
 
 Nr. 260
 
+4
+
+Das Kantonsgericht kann dem Kantonsrat für die Wahl der Ersatzrichterinnen und
+-richter Wahlvorschläge unterbreiten.
 5
 
 Es kann dem Kantonsrat vor der Wahl von Fachrichterinnen und -richtern seine Bedürfnisse darlegen.
@@ -235,15 +238,17 @@ b.
 die Abteilungspräsidentinnen und -präsidenten der erstinstanzlichen Gerichte, soweit sie nicht bereits als Richter oder Richterin vereidigt sind, vor dem Präsidenten oder der Präsidentin des Kantonsgerichtes,
 c.
 die frei einsetzbaren Richterinnen und Richter vor dem Präsidenten oder der Präsidentin der Gruppe erstinstanzliche Gerichte (§ 26),
-d.
-die übrigen Richterinnen und Richter der erstinstanzlichen Gerichte vor dem jeweiligen Gerichtspräsidenten oder der jeweiligen Gerichtspräsidentin.
-2
-Nach Wiederwahlen ist kein neuer Eid und kein neues Gelübde abzulegen.
 1
 
 Nr. 260
 
 5
+
+d.
+
+die übrigen Richterinnen und Richter der erstinstanzlichen Gerichte vor dem jeweiligen Gerichtspräsidenten oder der jeweiligen Gerichtspräsidentin.
+2
+Nach Wiederwahlen ist kein neuer Eid und kein neues Gelübde abzulegen.
 
 § 12
 
@@ -2173,6 +2178,7 @@ Erlass
 Erlasstitel
 § 1 Abs. 1
 § 1 Abs. 4
+§ 4 Abs. 1, c.
 § 4a
 §6
 §7
@@ -2231,6 +2237,7 @@ Beschlussdatum
 14.05.2012
 14.05.2012
 14.05.2012
+04.12.2017
 14.05.2012
 14.05.2012
 14.05.2012
@@ -2289,6 +2296,7 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.04.2018
 01.06.2013
 01.06.2013
 01.06.2013
@@ -2348,6 +2356,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2405,6 +2414,7 @@ K 2010 1415 | G 2010 129
 G 2012 189
 G 2012 189
 G 2012 189
+G 2018-014
 G 2012 189
 G 2012 189
 G 2012 189
@@ -2520,6 +2530,7 @@ Beschlussdatum
 12.12.2016
 12.12.2016
 15.05.2017
+04.12.2017
 
 Inkrafttreten
 01.01.2011
@@ -2578,6 +2589,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.09.2017
+01.04.2018
 
 Element
 Erlass
@@ -2636,6 +2648,7 @@ Titel 4
 § 35 Abs. 2bis
 § 100bis
 § 21 Abs. 2
+§ 4 Abs. 1, c.
 
 Änderung
 Erstfassung
@@ -2694,6 +2707,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 
 Fundstelle G
 K 2010 1415 | G 2010 129
@@ -2752,3 +2766,4 @@ G 2017-036
 G 2017-036
 G 2017-036
 G 2017-085
+G 2018-014
