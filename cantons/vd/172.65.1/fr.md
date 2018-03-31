@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.65.1"
 title: "RÈGLEMENT d'application de la loi du 11 septembre 2007 sur la protection des données personnelles"
 lang: "fr"
-version: "2008-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c1d7fb7b-8630-4c00-a3d1-e5a4456e42b0/html"
+version: "2018-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.65.1?id=be62ac0b-496b-47d0-a5ac-1d3a3aaa1760"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24196"
 format: "portal-html"
 ---
@@ -35,8 +35,8 @@ arrête
 
 <sup>1</sup> En cas de doute fondé, le responsable du traitement consulte le Préposé avant de statuer sur :
 
-- 1. la communication orale ou par listage de données à des tiers extérieurs à l'administration cantonale, en l'absence de disposition légale expresse ;
-- 2. la création d'accès directs à des fichiers existants, la remise de copies de tout ou partie d'un fichier, la connexion entre fichiers ou tout autre moyen de transmission analogue, au bénéfice de tiers appartenant ou non à l'administration cantonale.
+- a. la communication orale ou par listage de données à des tiers extérieurs à l'administration cantonale, en l'absence de disposition légale expresse ;
+- b. la création d'accès directs à des fichiers existants, la remise de copies de tout ou partie d'un fichier, la connexion entre fichiers ou tout autre moyen de transmission analogue, au bénéfice de tiers appartenant ou non à l'administration cantonale.
 
 ###### Art. 3 Communication de données pour un annuaire ou un autre ouvrage similaire (ad. art. 15, al. 3)
 
@@ -46,18 +46,18 @@ arrête
 
 <sup>1</sup> La convention doit obligatoirement :
 
-- 1. énumérer les données personnelles transmises ;
-- 2. déterminer la provenance des données personnelles transmises ;
-- 3. charger l'éditeur d'accorder à l'intéressé l'accès aux données le concernant et de lui en indiquer la provenance ;
-- 4. fixer la fréquence à laquelle l'ouvrage doit être publié avec les corrections et compléments demandés tant par le responsable du traitement que par les particuliers concernés ;
-- 5. préciser les mesures de sécurité incombant à l'éditeur ;
-- 6. prévoir le droit de contrôle du Préposé ;
-- 7. fixer les conditions d'indemnisation à verser par l'éditeur.
+- a. énumérer les données personnelles transmises ;
+- b. déterminer la provenance des données personnelles transmises ;
+- c. charger l'éditeur d'accorder à l'intéressé l'accès aux données le concernant et de lui en indiquer la provenance ;
+- d. fixer la fréquence à laquelle l'ouvrage doit être publié avec les corrections et compléments demandés tant par le responsable du traitement que par les particuliers concernés ;
+- e. préciser les mesures de sécurité incombant à l'éditeur ;
+- f. prévoir le droit de contrôle du Préposé ;
+- g. fixer les conditions d'indemnisation à verser par l'éditeur.
 
 <sup>2</sup> La convention peut en outre :
 
-- 1. assortir la transmission de données personnelles d'autres clauses accessoires ;
-- 2. prévoir une peine conventionnelle au cas où l'éditeur violerait ses obligations.
+- a. assortir la transmission de données personnelles d'autres clauses accessoires ;
+- b. prévoir une peine conventionnelle au cas où l'éditeur violerait ses obligations.
 
 ###### Art. 5 Accession aux données contenues dans un annuaire
 
@@ -79,20 +79,20 @@ arrête
 
 <sup>1</sup> Le Préposé peut édicter des directives relatives à la tenue du registre des fichiers. Y figurent impérativement le "descriptif du fichier" et le "registre des transmissions", qui mentionnent notamment ce qui suit :
 
-- 1. pour le "descriptif des fichiers" : nature et but du fichier, énumération des données personnelles enregistrables, provenance des données, co-exploitation, modalités d'accès au fichier ; le descriptif des fichiers contient pour chaque fichier des indications complémentaires portant sur le nombre approximatif des personnes concernées et le moment prévu de la destruction des données ou de son archivage ;
-- 2. pour le "registre des transmissions" : tiers au bénéfice de la transmission, données personnelles transmises, disposition légale autorisant la transmission, décision, périodicité de la transmission, modalités de la transmission (accès au fichier). Des modalités particulières peuvent être convenues avec les services qui procèdent à un grand nombre de transmissions.
+- a. pour le "descriptif des fichiers" : nature et but du fichier, existence de données sensibles et/ou de profils de la personnalité, provenance des données, co-exploitation, modalités d'accès au fichier ; le descriptif des fichiers contient pour chaque fichier des indications complémentaires portant sur le nombre approximatif des personnes concernées et le moment prévu de la destruction des données ou de son archivage ;
+- b. pour le "registre des transmissions" : tiers au bénéfice de la transmission, données personnelles transmises, disposition légale autorisant la transmission, décision, périodicité de la transmission, modalités de la transmission (accès au fichier). Des modalités particulières peuvent être convenues avec les services qui procèdent à un grand nombre de transmissions.
 
 ###### Art. 9 Vidéosurveillance (ad art. 22 et 23)
 
 <sup>1</sup> Les règlements communaux en matière de vidéosurveillance spécifient en particulier les points suivants :
 
-- 1. le but poursuivi par l'installation ;
-- 2. les règles et procédures de sécurité concernant la conservation des images enregistrées, y compris celles extraites du système de vidéosurveillance ;
-- 3. la ou les personne(s) autorisée(s) à gérer la vidéosurveillance ;
-- 4. les règles d'accès aux images, y compris celles extraites du système de vidéosurveillance ;
-- 5. l'information au public et ses modalités ;
-- 6. l'emplacement et le champ de la ou des caméra(s) ;
-- 7. la durée de conservation des images et le mode de destruction des images.
+- a. le but poursuivi par l'installation ;
+- b. les règles et procédures de sécurité concernant la conservation des images enregistrées, y compris celles extraites du système de vidéosurveillance ;
+- c. la ou les personne(s) autorisée(s) à gérer la vidéosurveillance ;
+- d. les règles d'accès aux images, y compris celles extraites du système de vidéosurveillance ;
+- e. l'information au public et ses modalités ;
+- f. l'emplacement et le champ de la ou des caméra(s) ;
+- g. la durée de conservation des images et le mode de destruction des images.
 
 ###### Art. 10 Utilisation des informations recueillies par vidéosurveillance
 
@@ -112,9 +112,9 @@ arrête
 
 <sup>2</sup> A la demande du Préposé, l'OSIC peut notamment :
 
-- 1. contribuer à répondre à des demandes de conseils de la part des services et entités soumises à la loi, par exemple lors de l'élaboration de projets informatiques ;
-- 2. l'aider à obtenir les données nécessaires à la tenue du registre des fichiers ;
-- 3. l'aider à contrôler le niveau de sécurité effectif des données personnelles et de leur transmission.
+- a. contribuer à répondre à des demandes de conseils de la part des services et entités soumises à la loi[^1], par exemple lors de l'élaboration de projets informatiques ;
+- b. l'aider à obtenir les données nécessaires à la tenue du registre des fichiers ;
+- c. l'aider à contrôler le niveau de sécurité effectif des données personnelles et de leur transmission.
 
 <sup>3</sup> Le Préposé, après consultation de l'OSIC, peut édicter des directives sur le traitement des données enregistrées sur une base informatique (sécurité des données, etc.).
 
