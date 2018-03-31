@@ -4,252 +4,161 @@ sr: "221.213.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/406_406_406"
 title: "Ordinanza dell'11 febbraio 1987 concernente la determinazione dei fitti agricoli (Ordinanza sui fitti agricoli, OFAgr)"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20080901-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20180401/it/xml/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20180401-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente la determinazione dei fitti agricoli
-
 221.213.221
 
-(Ordinanza sui fitti agricoli)
-dell’11 febbraio 1987 (Stato 1° settembre 2008)
+Ordinanza<br>concernente la determinazione dei fitti agricoli
+
+(Ordinanza sui fitti agricoli, OFAgr)[^1]
+
+dell’11 febbraio 1987 (Stato 1° aprile 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 36 capoverso 2 e 40 capoverso 1 della legge federale del 4 ottobre
-19851 sull’affitto agricolo (legge),2
+
+visti gli articoli 36 capoverso 2 e 40 capoversi 1 e 3 della legge federale del 4 ottobre 1985[^2] sull’affitto agricolo (LAAgr),[^3]
+
 ordina:
 
-Sezione 1: Basi
-Art. 13
-1 Il tasso di interesse del valore di reddito è fissato al 3,5 per cento.4
-2 Il valore di reddito, il valore locativo, le esigenze normali di spazio abitabile, il
+# Sezione 1: Basi
 
-punteggio rettificato del terreno e la durata totale di utilizzazione sono definiti conformemente all’ordinanza del 4 ottobre 19935 sul diritto fondiario rurale (ODFR).
+###### Art. 1[^4]
 
-Sezione 2: Fitto per un’azienda agricola
-Art. 2
+<sup>1</sup> Il tasso di interesse del valore di reddito è fissato al 3,05 per cento.[^5]
 
-Elementi del fitto
+<sup>2</sup> Il valore di reddito, il valore locativo, le esigenze normali di spazio abitabile, il punteggio rettificato del terreno e la durata totale di utilizzazione sono definiti conformemente all’ordinanza del 4 ottobre 1993[^6] sul diritto fondiario rurale (ODFR).
 
-Il fitto massimo autorizzato per un’azienda agricola comprende l’interesse del valore
-di reddito e gli oneri del locatore.
-Art. 36
+# Sezione 2: Fitto per un’azienda agricola
 
-Interesse
+###### Art. 2 Elementi del fitto
 
-L’interesse ammonta al 3,5 per cento del valore di reddito dell’azienda agricola,
-compresi gli edifici ed eventuali colture permanenti.
+Il fitto massimo autorizzato per un’azienda agricola comprende l’interesse del valore di reddito e gli oneri del locatore.
 
-RU 1987 406
-1
-RS 221.213.2
-2
-Nuovo testo giusta il n. I dell’O del 13 feb. 1991 (RU 1991 487).
-3
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996
-(RU 1995 5150).
-4
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3593).
-5
-RS 211.412.110
-6
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3593).
+###### Art. 3[^7] Interesse
 
-1
+L’interesse ammonta al 3,05 per cento del valore di reddito dell’azienda agricola, compresi gli edifici ed eventuali colture permanenti, comprese le infrastrutture di base.
 
-221.213.221
-Art. 4
+###### Art. 4 Oneri del locatore
 
-Disposizioni di complemento e d’applicazione del CO
+<sup>1</sup>
 
-Oneri del locatore
+Gli oneri del locatore si compongono dei seguenti elementi:
 
-1 Gli oneri del locatore comprendono:
+- a. terreno: una percentuale dell’1,1 per cento del valore di reddito per ammortamenti e manutenzione;
+- b. edifici di economia rurale e infrastrutture di base per le colture permanenti: una percentuale del 6,5 per cento del valore di reddito per ammortamenti e del 29 per cento del valore locativo per manutenzione e assicurazioni;
+- c. ammortamento delle colture permanenti nel caso in cui il rinnovo degli impianti incomba al locatore;
+- d. abitazione del capoazienda: una percentuale del 3,6 per cento del valore di reddito per ammortamenti e del 43 per cento del valore locativo per manutenzione e assicurazioni.[^8]
 
-a.7 l’85 per cento del valore locativo degli edifici;
-b.
+<sup>2</sup> L’ammortamento delle colture permanenti corrisponde al valore di reddito degli impianti (escluso il terreno) valido nel primo anno di pieno rendimento rispettivamente all’inizio della fase di pieno rendimento, diviso per la durata totale di utilizzazione calcolata in anni.
 
-l’ammortamento delle colture permanenti (per es. vigna e frutteti), nel caso
-in cui il rinnovo degli impianti incomba al locatore.
+###### Art. 5[^9] Fitto per abitazioni supplementari
 
-2 L’ammortamento delle colture permanenti corrisponde al valore di reddito degli
+Il fitto per abitazioni supplementari oltre a quella del capoazienda corrisponde alla pigione effettivamente realizzabile, esclusi i costi accessori.
 
-impianti (escluso il terreno) valido nel primo anno di pieno rendimento rispettivamente all’inizio della fase di pieno rendimento, diviso per la durata totale di utilizzazione calcolata in anni.
-Art. 5
+# Sezione 3: Fitto per singoli fondi
 
-Fitto per lo spazio abitabile supplementare
-
-Il fitto per lo spazio abitabile che va oltre le normali esigenze agricole corrisponde
-alla pigione effettivamente realizzabile, esclusi i costi accessori.
-
-Sezione 3: Fitto per singoli fondi
-Art. 6
-
-Elementi del fitto
+###### Art. 6 Elementi del fitto
 
 Il fitto massimo autorizzato per singoli fondi comprende:
-a.
 
-il fitto per il terreno (art. 7 e 8);
+- a. il fitto per il terreno (art. 7 e 8);
+- b. il fitto per gl’impianti di colture permanenti (art. 9);
+- c. il fitto per gli edifici (art. 10).
 
-b.
+###### Art. 7 Fitto per il terreno (senza quello vignato e quello per pascolo d’estivazione)
 
-il fitto per gl’impianti di colture permanenti (art. 9);
+<sup>1</sup> Il fitto massimo autorizzato per il terreno comprende il fitto di base, il correttivo apportato a motivo delle condizioni locali e eventuali supplementi riferiti all’azienda.
 
-c.
+<sup>2</sup> Il fitto di base comprende l’interesse, gli oneri del locatore e un supplemento per i vantaggi generali derivanti da un affitto complementare (art. 38 cpv. 1 LAAgr). Esso ammonta al 7 per cento del valore di reddito del terreno al quale è attribuita la nota 4 conformemente all’allegato ODFR[^10].[^11]
 
-il fitto per gli edifici (art. 10).
+<sup>3</sup> Per tener conto delle condizioni locali particolari, cioè delle strutture o delle condizioni di sfruttamento esistenti in una regione o in una sezione di essa, l’autorità cantonale competente può ridurre o accrescere il fitto di base fino a concorrenza del 15 per cento. La riduzione o l’aumento così fissato vale in ogni caso di determinazione del fitto nella regione o parte di essa.
 
-Art. 7
+<sup>4</sup>
 
-Fitto per il terreno (senza quello vignato e quello per pascolo
-d’estivazione)
+Al fitto risultante dai capoversi 2 e 3 possono essere aggiunti supplementi riferiti all’azienda e non eccedenti ognuno il 15 per cento (art. 38 cpv. 2 LAAgr) quando il fondo:
 
-1 Il fitto massimo autorizzato per il terreno comprende il fitto di base, il correttivo
+- a. permette all’affittuario un migliore raggruppamento dei terreni;
+- b. si trova in una situazione favorevole rispetto all’azienda dell’affittuario, segnatamente la distanza da percorrere e il dislivello tra loro sono di poco rilievo.
 
-apportato a motivo delle condizioni locali e eventuali supplementi riferiti
-all’azienda.
-2 Il fitto di base comprende l’interesse, gli oneri del locatore e un supplemento per i
+###### Art. 8[^12] Fitto per i terreni vignati
 
-vantaggi generali derivanti da un affitto complementare (art. 38 cpv. 1 della legge).
-Esso ammonta al 9 per cento del valore di reddito del terreno al quale è attribuita la
-nota 4 per quanto concerne la qualità delle vie d’accesso, conformemente all’allegato dell’ODFR8.9
-3 Per tener conto delle condizioni locali particolari, cioè delle strutture o delle con-
+Il fitto massimo autorizzato per i terreni vignati si compone del fitto di base, corrispondente al 5,2 per cento del valore di reddito del terreno, del correttivo apportato a motivo delle condizioni locali ai sensi dell’articolo 7 capoverso 3 e di eventuali supplementi riferiti all’azienda ai sensi dell’articolo 7 capoverso 4.
 
-dizioni di sfruttamento esistenti in una regione o in una sezione di essa, l’autorità
-cantonale competente può ridurre o accrescere il fitto di base fino a concorrenza del
-7
-8
-9
+###### Art. 9[^13] Fitto per colture permanenti
 
-2
+<sup>1</sup> Il fitto massimo autorizzato per colture permanenti su singoli fondi si compone del fitto per il terreno (art. 7 risp. 8) e di quello per gli impianti comprese le infrastrutture di base.
 
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
-(RU 2004 303).
-RS 211.412.110
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
-(RU 2004 303).
+<sup>2</sup>
 
-Determinazione dei fitti agricoli
+Il fitto per gli impianti si compone:
 
-221.213.221
+- a. dell’interesse: esso ammonta, di regola, al 3,05 per cento del valore di reddito medio della coltura permanente; il valore di reddito medio corrisponde al 50-55 per cento del valore di reddito nel primo anno di pieno rendimento, rispettivamente all’inizio della fase di pieno rendimento;
+- b. dell’ammortamento in base all’articolo 4 capoverso 2 se il rinnovo degli impianti incombe al locatore.
 
-15%. La riduzione o l’aumento così fissato vale in ogni caso di determinazione del
-fitto nella regione o parte di essa.
-4 Al fitto risultante dai capoversi 2 e 3 possono essere aggiunti supplementi riferiti
+<sup>3</sup> Il fitto massimo autorizzato per le infrastrutture di base si calcola conformemente agli articoli 3 e 4 capoverso 1 lettera b.
 
-all’azienda e non eccedenti ognuno il 15% (art. 38 cpv. 2 della legge) quando il
-fondo:
-a.
+###### Art. 10[^14] Fitto per edifici
 
-permette all’affittuario un migliore raggruppamento dei terreni;
+<sup>1</sup> Il fitto massimo autorizzato per edifici di economia rurale su singoli fondi si calcola conformemente agli articoli 3 e 4 capoverso 1 lettera b.
 
-b.
+<sup>2</sup> Il fitto per abitazioni corrisponde alla pigione effettivamente realizzabile, esclusi i costi accessori.
 
-si trova in una situazione favorevole rispetto all’azienda dell’affittuario,
-segnatamente la distanza da percorrere e il dislivello tra loro sono di poco
-rilievo.
+###### Art. 11[^15] Fitto per aziende d’estivazione
 
-Art. 810
+<sup>1</sup>
 
-Fitto per i terreni vignati
+Il fitto massimo autorizzato per aziende d’estivazione si compone:
 
-Il fitto massimo autorizzato per i terreni vignati comprende il fitto di base, corrispondente al 6,5 per cento del valore di reddito del terreno, il correttivo apportato a
-motivo delle condizioni locali ai sensi dell’articolo 7 capoverso 3 ed eventuali supplementi riferiti all’azienda ai sensi dell’articolo 7 capoverso 4.
-Art. 9
+- a. del fitto per i pascoli;
+- b. del fitto per gli edifici di economia rurale e le installazioni;
+- c. del fitto per lo spazio abitabile.
 
-Fitto per colture permanenti
+<sup>2</sup> Il fitto per i pascoli si compone del fitto di base, corrispondente al 6,5 per cento del valore di reddito dei pascoli, del correttivo apportato a motivo delle condizioni locali ai sensi dell’articolo 7 capoverso 3 e di eventuali supplementi riferiti all’azienda ai sensi dell’articolo 7 capoverso 4.
 
-1 Il fitto massimo autorizzato per colture permanenti (per es. vigna e frutteti) su sin-
+<sup>3</sup> Il fitto per gli edifici di economia rurale e le installazioni si calcola conformemente all’articolo 10 capoverso 1, quello per lo spazio abitabile conformemente agli articoli 3 e 4 capoverso 1 lettera d.
 
-goli fondi comprende il fitto per il terreno (art. 7 risp. 8) e quello per gli impianti.
-2 Il fitto per gli impianti comprende:
+# Sezione 4: Condizioni speciali
 
-a.11 l’interesse: esso corrisponde, di regola, al 4 per cento del valore di reddito
-medio degli impianti per la durata totale di utilizzazione; il valore di reddito
-medio corrisponde al 50–55 per cento del valore di reddito nel primo anno di
-pieno rendimento, rispettivamente all’inizio della fase di pieno rendimento;
-b.
+###### Art. 12 Riduzioni del fitto in caso di prestazioni suppletive da parte dell’affittuario
 
-Art. 10
+Se è stato convenuto che l’affittuario debba fornire prestazioni accessorie, ad esempio obblighi di manutenzione, eccedenti quanto previsto dalla legge, gli oneri del locatore, compresi nel fitto massimo autorizzato, vanno ridotti in misura proporzionale. Nel caso di edifici situati su singoli fondi (art. 10) la riduzione può ammontare ad un massimo del 50 per cento del fitto massimo autorizzato.
 
-l’ammortamento in base all’articolo 4 capoverso 2 se il rinnovo degli
-impianti incombe al locatore.
-Fitto per edifici
+###### Art. 13 Supplemento per affitto di più lunga durata
 
-Il fitto massimo autorizzato per edifici su singoli fondi corrisponde al valore locativo
-dell’edificio.
-Art. 11
+Se le parti convengono di protrarre l’affitto per almeno tre anni oltre la durata di protrazione legale, per tutta la durata della protrazione è ammissibile un supplemento del fitto, giusta gli articoli 2 a 12, del 15 per cento (art. 41 LAAgr).
 
-Fitto per pascoli d’estivazione
+###### Art. 14 Regolamento eccezionale in caso di condizioni fuori dalla norma
 
-1 Il fitto massimo autorizzato per pascoli d’estivazione comprende:
+Nel caso in cui il calcolo conformemente agli articoli 2 a 12 non fosse possibile per-ché mancano i principi per l’apprezzamento del valore di reddito, o questo calcolo, in considerazione delle condizioni obiettive particolari, porti ad un risultato iniquo il fitto dovrà essere calcolato diversamente; rispettivamente il fitto calcolato può essere aumentato o ridotto in misura adeguata. I principi degli articoli 36 a 40 rimangono in ogni caso applicabili.
 
-10
-11
+# Sezione 5: Disposizioni finali[^16]
 
-a.
+###### Art. 14a[^17] Disposizione transitoria relativa alla modifica del 31 gennaio 2018
 
-Il fitto per il terreno;
+Per rapporti di fitto esistenti concernenti aziende agricole, il fitto aumenta del 20 per cento all’anno al massimo rispetto a quello precedente all’entrata in vigore, fino al raggiungimento del fitto autorizzato giusta l’articolo 42 LAAgr.
 
-b.
+###### Art. 15 Entrata in vigore[^18]
 
-il fitto per gli edifici (art. 10).
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
-(RU 2004 303).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
-(RU 2004 303).
-
-3
-
-221.213.221
-
-Disposizioni di complemento e d’applicazione del CO
-
-2 Il fitto per il terreno comprende il fitto di base, corrispondente al 6,5 per cento del
-
-valore di reddito del terreno, il correttivo apportato a motivo delle condizioni locali
-ai sensi dell’articolo 7 capoverso 3 ed eventuali supplementi riferiti all’azienda ai
-sensi dell’articolo 7 capoverso 4.12
-
-Sezione 4: Condizioni speciali
-Art. 12
-
-Riduzioni del fitto in caso di prestazioni suppletive da parte
-dell’affittuario
-
-Se è stato convenuto che l’affittuario debba fornire prestazioni accessorie, ad esempio obblighi di manutenzione, eccedenti quanto previsto dalla legge, gli oneri del
-locatore, compresi nel fitto massimo autorizzato, vanno ridotti in misura proporzionale. Nel caso di edifici situati su singoli fondi (art. 10) la riduzione può ammontare
-ad un massimo del 50% del fitto massimo autorizzato.
-Art. 13
-
-Supplemento per affitto di più lunga durata
-
-Se le parti convengono di protrarre l’affitto per almeno tre anni oltre la durata di
-protrazione legale, per tutta la durata della protrazione è ammissibile un supplemento del fitto, giusta gli articoli 2 a 12, del 15 % (art. 41 della legge).
-Art. 14
-
-Regolamento eccezionale in caso di condizioni fuori dalla norma
-
-Nel caso in cui il calcolo conformemente agli articoli 2 a 12 non fosse possibile perché mancano i principi per l’apprezzamento del valore di reddito, o questo calcolo,
-in considerazione delle condizioni obiettive particolari, porti ad un risultato iniquo il
-fitto dovrà essere calcolato diversamente; rispettivamente il fitto calcolato può essere
-aumentato o ridotto in misura adeguata. I principi degli articoli 36 a 40 rimangono in
-ogni caso applicabili.
-
-Sezione 5: Entrata in vigore
-Art. 15
 La presente ordinanza entra in vigore il 25 febbraio 1987.
 
-12
-
-4
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
-(RU 2004 303).
+[^1]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^2]: RS 221.213.2
+[^3]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^4]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996 (RU 1995 5150).
+[^5]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^6]: RS 211.412.110
+[^7]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^8]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^9]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^10]: RS 211.412.110
+[^11]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^12]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^13]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^14]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^15]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^16]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^17]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
+[^18]: Introdotta dal n. I dell’O del 31 gen. 2018, in vigore dal 1° apr. 2018 (RU 2018 1003).
