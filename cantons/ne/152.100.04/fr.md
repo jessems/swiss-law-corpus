@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.04"
 title: "Règlement d'organisation du Département des finances et de la santé"
 lang: "fr"
-version: "2013-11-13"
-source: "https://www.lexfind.ch/tolv/54817/fr"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/54819/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Règlement
 d'organisation du Département des finances et de la santé
 (RO-DFS)
 
+Etat au
+er
+1 avril 2018
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
 (LCE), du 22 mars 19831);
@@ -30,7 +34,7 @@ arrête:
 Section 1: Dispositions générales
 Tâches
 
-Article premier 1Le Département des finances et de la santé (ci-après: le
+Article premier3) 1Le Département des finances et de la santé (ci-après: le
 département) assume les tâches dévolues à l'Etat dans les domaines des
 finances, des contributions publiques, de la santé publique, des communes,
 des relations entre les Eglises et l'Etat, ainsi qu'en matière de bâtiments et de
@@ -39,7 +43,7 @@ logement, d'organisation et d'informatique.
 
 Il assume également les tâches dévolues à l'Etat en matière d'aide
 humanitaire et de coopération au développement, ainsi que de responsabilité
-de l'Etat.
+de l'Etat et la coordination de la politique foncière.
 Organisation
 
 Art. 2
@@ -70,7 +74,6 @@ e) NOMAD – Neuchâtel organise le maintien à domicile (NOMAD).
 4
 
 Il est chargé des relations avec le Contrôle cantonal des finances.
-
 o
 
 FO 2013 N 46
@@ -78,6 +81,9 @@ FO 2013 N 46
 RSN 152.100
 2)
 RSN 152.100.0
+3)
+er
+Teneur selon A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1 avril 2018
 
 1
 
@@ -105,7 +111,7 @@ autres entités administratives sont fixées par le présent règlement.
 Section 2: Secrétariat général
 Tâches
 
-Art. 5 1Le secrétariat général du département est chargé des tâches de
+Art. 54) 1Le secrétariat général du département est chargé des tâches de
 coordination, de planification, de conseil et d'information.
 2
 
@@ -122,8 +128,9 @@ g) de veiller à la communication et à l'information interne et externe en
 collaboration avec la chancellerie d'Etat.
 3
 
-L'office d'organisation est rattaché administrativement au secrétariat général.
-
+L'office d'organisation et la/le responsable de la coordination de la cellule
+foncière et immobilière sont rattachés administrativement au secrétariat
+général.
 Office
 d'organisation
 
@@ -143,6 +150,31 @@ Il aide les unités administratives à améliorer leur efficience et leur effica
 Il agit en tant que cellule d'innovation et a pour tâche de développer, de tester
 et d'implémenter des solutions dans le domaine de la gestion des services, de
 l'organisation et du fonctionnement de l'administration et de l'e-government.
+Fonction de
+coordination de la
+cellule foncière et
+immobilière
+
+Art. 6a5) 1La/le responsable de la coordination de la cellule foncière et
+immobilière assume l’organisation et la conduite des travaux en matière
+foncière et immobilière.
+
+4)
+5)
+
+2
+
+er
+
+Teneur selon A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1 avril 2018
+er
+Introduit par A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1 avril 2018
+
+152.100.04
+2
+
+Le Conseil d’Etat règle par voie d’arrêté les attributions, l’organisation et la
+gouvernance de la cellule foncière et immobilière.
 
 Section 3: Services
 Service financier
@@ -153,10 +185,6 @@ et du suivi de la planification financière, du budget et des comptes et établi
 états consolidés. Il préavise tout dossier ayant des incidences financières et
 prépare les bases de décisions financières pour les autorités politiques.
 2Il est chargé de la gestion de la trésorerie et des assurances de l’Etat.
-
-2
-
-152.100.04
 3Il veille à l'application des principes de la gestion financière contenus dans la
 
 législation cantonale sur les finances et dans le modèle comptable harmonisé
@@ -213,6 +241,11 @@ communaux.
 
 Il collabore, en matière informatique, avec les partenaires fédéraux,
 cantonaux et communaux.
+
+3
+
+152.100.04
+
 Service de la
 santé publique
 1. Généralités
@@ -229,16 +262,13 @@ cantonal et
 pharmacien
 cantonal
 
-Art.10 1Le médecin cantonal et le pharmacien cantonal assument les tâches
+Art. 10 1Le médecin cantonal et le pharmacien cantonal assument les tâches
 qui leur sont confiées par les législations fédérale et cantonale dans le
 domaine de la santé publique.
 2
 
 Le médecin cantonal est en particulier chargé de toutes les questions
 médicales concernant la santé publique.
-3
-
-152.100.04
 3
 
 Le pharmacien cantonal est en particulier chargé du domaine des produits
@@ -288,12 +318,15 @@ informatique de
 l'Entité
 neuchâteloise
 
+4
+
 Art. 12 1Le service informatique de l'Entité neuchâteloise a la responsabilité
 de l'informatique de l'Etat.
 2
 
 Il a principalement pour tâches:
 
+152.100.04
 a) de proposer et de mettre en œuvre, au travers du schéma directeur, la
 politique informatique de l'Etat et des partenaires sous convention;
 b) d'étudier les besoins de l'administration et de proposer les concepts
@@ -305,9 +338,6 @@ des écoles enfantines, primaires et secondaires 1;
 e) de développer, de maintenir et d'exploiter les applications informatiques;
 f) de gérer le réseau informatique cantonal et le réseau pédagogique
 neuchâtelois;
-4
-
-152.100.04
 g) d'exploiter les infrastructures du Guichet sécurisé unique des collectivités
 publiques neuchâteloises;
 h) de gérer les bases de données relatives aux personnes et entreprises utiles
