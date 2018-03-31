@@ -3,1616 +3,725 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/38698/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/38700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
 
 VII E/1/3/1
 Verordnung über den Vollzug der Verordnung über den
-Energiefonds *
+Energiefonds
 (Energiefondsvollzugsverordnung, VV Enf)
-Vom 21. Dezember 2010 (Stand 1. Januar 2016)
+Vom 6. März 2018 (Stand 1. April 2018)
 
 Der Regierungsrat,
-gestützt auf die Artikel 7 und 8 der Verordnung über den Energiefonds 1),
-verordnet:
+gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds 1),
+erlässt:
 
-1. Vorhaben im Gebäudebereich
+1. Allgemeine Bestimmungen
 Art. 1
 
-Energetische Teil- und Gesamtsanierungen von Gebäuden
+Gegenstand
 
 1
 
-Die Beiträge des nationalen Gebäudeprogramms der Kantone werden für
-Vorhaben in den Gemeinden Glarus Nord und Glarus um 40 Prozent und in
-der Gemeinde Glarus Süd um 50 Prozent erhöht. Der Maximalbeitrag wird
-auf 30 000 Franken pro Gesuch beschränkt. Voraussetzung ist, dass die Anforderungen des nationalen Gebäudeprogramms eingehalten werden. *
+Diese Verordnung regelt die Höhe und die Anforderungen von finanziellen
+Beiträgen aus dem Energiefonds in den einzelnen Förderbereichen.
+Art. 2
+
+Anwendungsbereich
+
+1
+
+Vorhaben für kantonale Bauten sowie Bauten des Bundes erhalten keine
+Beiträge aus dem kantonalen Förderprogramm (Energiefonds).
+Art. 3
+
+Förderbedingungen
+
+1
+
+Gesuche sind vollständig ausgefüllt und unterschrieben vor Baubeginn einzureichen. Auf zu spät eingereichte Gesuche wird nicht eingetreten, ein Anspruch auf Fördergelder entfällt.
 2
-Als Gesamtsanierungsbonus wird ein Pauschalbeitrag von 10 000 Franken
-für Ein- und Zweifamilienhäuser bzw. 15 000 Franken für Mehrfamilienhäuser
-ausbezahlt, falls 80 Prozent der Aussenhülle (Dach, Wand, Fenster) gleichzeitig saniert werden. Beiträge nach Absatz 1 entfallen. Der Förderbeitrag ist
-in Glarus Süd um 25 Prozent erhöht. Voraussetzung ist die Einhaltung der
-Anforderungen des nationalen Gebäudeprogramms. *
+Bei Umbauten oder Renovationen gilt als Baubeginn entweder das Aufstellen des Baugerüstes oder der Beginn der Demontagearbeiten im Gebäude.
+Bei Neubauten gilt der Aushub als Baubeginn. Beim Ersatz von Heizungs systemen gilt die Demontage der zu ersetzenden technischen Einrichtungen
+als Baubeginn.
 3
-Der Ersatz von Einscheibengläser durch Isolierverglasung bei Schaufenstern von Verkaufsgeschäften wird mit einem Flächenbeitrag unterstützt, im
-Maximum 15 000 Franken pro Objekt. *
-Isolierverglasung
-2-fach
-3-fach
+Bei unvollständig ausgefüllten Gesuchen wird eine Frist zur Nachreichung
+der fehlenden Unterlagen gewährt. Als Stichtag für die Einreichung gilt der
+Zeitpunkt der vollständig eingereichten Unterlagen.
+4
+Die detaillierten Förderbedingungen sind den spezifischen Gesuchsformularen zu entnehmen. Die modulspezifischen Bestimmungen des durch die
+Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sind verbindlich.
+Art. 4
 
-Art. 1a *
+Anrechenbare Kosten
 
-Beitrag pro Quadratmeter Mauerlichtmass
-400 Fr.
-600 Fr.
+1
+
+Es werden maximal 50 Prozent der ausgewiesenen Investitionskosten vergütet.
+1)
+
+GS VII E/1/3
+
+SBE 2018 04
+
+1
+
+VII E/1/3/1
+Art. 5
+
+Anhänge
+
+1
+
+Die Anhänge dieser Verordnung regeln die Anforderungen an die Gesuche
+um Förderbeiträge und legen die Förderansätze fest.
+2
+Sie sind integrierender Bestandteil dieser Verordnung.
+
+2. Förderbereich Gebäudehülle
+Art. 6
+
+Sanierung von Einzelbauteilen
+
+1
+
+Für Teilsanierungen von Altbauten werden pauschale Förderbeiträge pro
+Quadratmeter sanierter Fläche gewährt.
+Art. 7
+
+Gesamtsanierung
+
+1
+
+Für die Gesamtsanierung (mehr als 90 % aller Aussenflächen Dach, Fassaden und Fenster) wird ein Bonusbeitrag ausbezahlt.
+Art. 8
 
 Ersatzneubauten
 
 1
 
 Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der
-Verordnung über den Energiefonds erfüllen, wird ein Pauschalbeitrag von
-10 000 Franken pro abgebrochenes Gebäude und ein Flächenbeitrag von
-100 Franken pro Quadratmeter Energiebezugsfläche (bezogen auf die Energiebezugsfläche des abgebrochenen Gebäudes), maximal 30 000 Franken
-pro Gebäude, gewährt. *
+Verordnung über den Energiefonds erfüllen, wird ein Pauschalbeitrag pro
+abgebrochenes Gebäude und ein Flächenbeitrag pro Quadratmeter Energiebezugsfläche (bezogen auf die Energiebezugsfläche des abgebrochenen
+Gebäudes) gewährt.
+2
+Bei Bauvorhaben mit drei und mehr Abbruchobjekten wird der Förderbeitrag im Einzelfall pauschal festgelegt.
+Art. 9
 
-1)
-
-GS VII E/1/3
-
-SBE XI/8 527
+Sanierung nach einem Niedrigenergiestandard
 
 1
 
-VII E/1/3/1
-2
+Für Altbauten, die gesamthaft nach einem Niedrigenergiestandard saniert
+werden, wird ein Förderbeitrag entsprechend dem gewählten Standard pro
+Quadratmeter Energiebezugsfläche gewährt.
+Art. 10
 
-Werden bei Überbauungen mehr als drei Gebäude abgebrochen bzw. bei
-Bauvorhaben mit mehreren Abbruchobjekten wird der Förderbeitrag im Einzelfall pauschal festgelegt. *
-Art. 2 *
-
-Minergiebauten, Neubauten
+Neubauten nach einem Niedrigenergiestandard
 
 1
 
-Für Neubauten (EFH) im Minergiestandard wird ein Pauschalbeitrag von
-8000 Franken gewährt.
-2
-Für grössere Neubauten (MFH ab drei Wohnungen) im Minergiestandard
-wird ein Beitrag von 20 Franken pro Quadratmeter Energiebezugsfläche,
-maximal 16 000 Franken, gewährt. *
-3
-Beiträge für spezielle Minergie-Standards werden gegenüber den Ansätzen
-für die Grundversion wie folgt multipliziert:
-a.
-Minergie-ECO
-1,25,
-b.
-Minergie-P
-1,5,
-c.
-Minergie-P-ECO
-2,0,
-d.
-Minergie-A-(ECO)
-4,0.
-4
-Gebühren für die Zertifizierung von Minergiebauten werden vom Kanton
-übernommen.
-Art. 3 *
+Für Neubauten, die nach Minergie-P oder -A gebaut werden, wird ein Förderbeitrag pro Quadratmeter Energiebezugsfläche gewährt.
 
-Minergiebauten, Sanierungen
-
+3. Förderbereich erneuerbare Energie und Haustechnik
+Art. 11
 1
 
-Für Sanierungen von Einfamilienhäusern (inkl. Doppel-EFH) im Minergiestandard wird ein Pauschalbeitrag von 16 000 Franken gewährt. Für grössere Bauten (MFH ab drei Wohnungen) gilt ein Beitrag von 40 Franken pro
-Quadratmeter, im Maximum 30 000 Franken. *
-2
-Die Beiträge für spezielle Minergie-Standards werden gegenüber den Ansätzen für die Grundversion wie folgt multipliziert:
-a.
-Minergie-ECO
-1,25,
-b.
-Minergie-P
-1,5,
-c.
-Minergie-P-ECO
-2,0,
-d.
-Minergie-A-(ECO)
-4,0.
-3
-Gebühren für die Zertifizierung von Minergiebauten werden vom Kanton
-übernommen.
-Art. 3a *
-1
+Ersatz von Heizöl-, Erdgas- oder Elektroheizungen
 
-Energieeffizienz
-
-…… *
-2
-Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und
-Verkaufslokalen wird ein Beitrag von 15 Prozent bzw. maximal 10 000 Franken gewährt. *
-3
-…… *
+Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch Holzfeuerungen, Luft/Wasser-, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen
+wird ein Förderbeitrag gewährt.
 
 2
 
 VII E/1/3/1
-4
-
-Für Betriebe, die als Grossverbraucher gelten, kann der Kanton an die
-Kosten für eine Bestandesaufnahme (Energie-Check-up) nach den Vorgaben
-der mit der Umsetzung und dem Monitoring von Zielvereinbarungen und bei
-der CO2-Abgabebefreiung betrauten Organisationen einen Beitrag leisten.
-Der Beitrag beträgt 50 Prozent der Kosten der Bestandesaufnahme, im Ma ximum 8000 Franken. Diese Fördermassnahme ist bis zum 31. Dezember 2016 befristet. *
-Art. 3b * * Energieeffizienz-Gebäudetechnik
-1
-
-Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der Norm SIA 386.110 (EN 15232)
-wird ein Beitrag gewährt.
 2
-…… *
-3
-Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der
-Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk: *
-D -> B
 
-D -> A
+Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des
+hydraulischen Systems ein Förderbeitrag gewährt.
+Art. 12
 
-C -> B
-
-C -> A
-
-Neubauten
-Sanierungen 4.00 Fr.
-
-6.00 Fr.
-
-3.00 Fr.
-3.00 Fr.
-
-5.00 Fr.
-5.00 Fr.
-
-Art. 4
-
-Max. pro
-Objekt (über
-alle Gewerke)
-15 000 Fr. *
-20 000 Fr. *
-
-Energiecoaching
+Automatische Holzfeuerungen
 
 1
 
-Neubauten und Totalsanierungen können durch Energie-Coaches begleitet
-werden. Energie-Coaches sind ausgewiesene und unabhängige Energiefachpersonen, die von der kantonalen Energiefachstelle als Energie-Coaches zugelassen werden.
+Für automatische Holzfeuerungen ohne Wärmenetz mit über 70 Kilowatt
+Feuerungswärmeleistung wird ein Förderbeitrag gewährt.
 2
-In der Vorstudienphase gewährt der Kanton einen Beitrag von 1200 Fran ken für Ein- und Zweifamilienhäuser bzw. 1400 Franken für Mehrfamilienhäuser. *
+Für automatische Holzfeuerungen mit Wärmenetz mit einer Feuerungswärmeleistung zwischen 70 und 300 Kilowatt wird ein Förderbeitrag gewährt.
 3
-…… *
-Art. 4a *
+Für automatische Holzfeuerungen mit Wärmenetz mit über 300 Kilowatt
+Feuerungswärmeleistung wird ein Förderbeitrag gemäss Artikel 15 gewährt.
+Art. 13
 
-Gebäudeenergieausweis
+Thermische Solarnutzung
 
 1
 
-Für die Erarbeitung des Gebäudeenergieausweises der Kantone (GEAKplus) wird ein Beitrag von 800 Franken für Ein- und Zweifamilienhäuser bzw.
-1000 Franken für Mehrfamilienhäuser gewährt. *
-
-3
-
-VII E/1/3/1
-2. Vorhaben im Bereich erneuerbare Energie
-Art. 5
-
-Holzheizungen
-
-1
-
-Es sind nur Zentralheizungskessel mit einem Speicher beitragsberechtigt.
-Die Kessel müssen mit dem Qualitätsgütesiegel von Holzenergie Schweiz
-ausgezeichnet sein. Die Vorgaben der Luftreinhalteverordnung 2012 müssen
-eingehalten sein.
-2
-…… *
-3
-Für Holzfeuerungen mit einer Leistung über 70 Kilowatt wird ein Beitrag
-von 10 Prozent der Kosten, im Maximum 12 000 Franken gewährt. *
-Art. 6
-
-Thermische Sonnennutzung
-
-1
-
-Für thermische Solaranlagen wird ein Grundbeitrag von 2000 Franken und
-ein Flächenbeitrag von 250 Franken pro Quadratmeter gewährt. Hybridkollektoren werden mit einem Faktor von 1.6 bewertet. Für thermische Solaranlagen wird maximal ein Förderbeitrag von 10 000 Franken ausbezahlt. *
-2
-Für solare Heubelüftungsanlagen beträgt der Förderbeitrag 30 Prozent der
-nicht amortisierbaren Mehrkosten, im Maximum 10 000 Franken pro Objekt. *
-Art. 7
-1
-
-Ersatz von Elektroheizungen
-
-Für den Ersatz von Elektroheizungen durch Holzfeuerungen, Sole/Wasseroder Wasser/Wasser-Wärmepumpen wird bis zum 31. Dezember 2016 ein
-Beitrag von 5000 Franken gewährt. Gefördert werden nur Wärmepumpen,
-die den zertifizierten Standard Wärmepumpen-System-Modul der Fachvereinigung Wärmepumpen Schweiz FWS aufweisen und in der Liste Wärmepumpen-System-Modul aufgeführt sind. *
-2
-…… *
-3
-Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen oder Holzzentralheizungen wird an den Einbau des hydraulischen Systems ein Beitrag
-von 20 Prozent der Investitionen, maximal 5000 Franken für Ein- und Zweifamilienhäuser oder 3000 Franken pro Wohnung in einem Mehrfamilienhaus
-gewährt. *
-4
-Ohne gültigen GEAKplus reduziert sich der Beitrag um 800 Franken für
-Ein- und Zweifamilienhäuser bzw. um 1200 Franken für Mehrfamilienhäu ser. *
-
-4
-
-VII E/1/3/1
-Art. 7a *
+Für Anlagen zur thermischen Nutzung der Sonnenenergie wird ein Förderbeitrag gewährt.
+Art. 14
 
 Anschluss an Wärmenetze
 
 1
 
-Für den Anschluss an Wärmenetze wird ein pauschaler Beitrag von
-4500 Franken für Ein- und Zweifamilienhäuser, 9000 Franken für Mehrfamilienhäuser, 9000 Franken für Nichtwohnbauten gewährt, wenn das Wärmenetz im Jahresmittel zu mehr als 50 Prozent mit erneuerbaren Energiequellen gespiesen wird.
-2
-Ohne gültigen GEAKplus reduziert sich der Beitrag um 800 Franken für Einoder Zweifamilienhäuser bzw. um 1200 Franken für Mehrfamilienhäuser. *
-Art. 7b * * Mikro-Blockheizkraftwerke
-1
+Beim Anschluss an ein bestehendes oder neues Wärmenetz wird ein För derbeitrag gewährt.
+Art. 15
 
-Für den Einsatz eines Mikro-Blockheizkraftwerks für Ein- und Zweifamilienhäuser wird ein einmaliger Investitionsbeitrag von 8000 Franken gewährt. *
-2
-Für Mehrfamilienhäuser (ab drei Wohneinheiten) und für Nicht-Wohnbauten
-beträgt der Beitrag 2000 Franken pro kW elektrischer Leistung. Der maxima le Beitrag pro Anlage beträgt 50 000 Franken. Im Sinne einer Förderung von
-Pilotanlagen werden maximal zehn Anlagen bis Ende 2015 unterstützt. *
-3
-Ein Zusatzbeitrag soll ausbezahlt werden, wenn auch das hydraulische
-System (Wärmeverteilung im Haus, Radiatoren in den einzelnen Räumen)
-neu erstellt wird. Es gelten hier dieselben Bedingungen bezüglich des Einsatzes von erneuerbaren Energien wie beim Ersatz von Elektroheizungen
-(Art. 7 Abs. 2).
-Art. 7c *
-
-Eisspeicher-Wärmepumpenanlagen
+Neubau und Erweiterung Wärmenetze
 
 1
 
-Es werden vier Pilotanlagen mit einem Beitrag gefördert. Die Anlagen müssen über eine geeignete Messausrüstung für den Nachweis der Anlageneffizienz verfügen und es wird eine mindestens zweijährige Optimierungsphase
-verlangt. Der Förderbeitrag beträgt 20 Prozent der Anlagekosten, maximal
-25 000 Franken. *
-Art. 7d *
-
-Ersatz von Oel- und Gasheizungen
-
-1
-
-Beim Ersatz einer bestehenden, über zehn Jahre alten, Öl- oder Gaszentralheizung durch eine Holzheizung oder eine Wärmepumpenheizung wird
-bis zum 31. Dezember 2017 ein Beitrag von 2500 Franken gewährt. Gefördert werden nur Wärmepumpen, die den zertifizierten Standard Wärmepumpen-System-Modul der Fachvereinigung Wärmepumpen Schweiz FWS aufweisen und in der Liste Wärmepumpen-System-Modul aufgeführt sind.
-2
-Ohne gültigen GEAKplus reduziert sich der Beitrag um 800 Franken für Einund Zweifamilienhäuser bzw. um 1200 Franken für Mehrfamilienhäuser.
-
-5
-
-VII E/1/3/1
-Art. 8
-
-Einzelfallweise Festlegung von Beiträgen *
-
-1
-
-Für folgende Vorhaben werden die Kantonsbeiträge im Einzelfall festgelegt:
+Es werden Förderbeiträge gewährt für den Neubau und die Erweiterung
+von:
 a.
-Fernwärmenetze,
+Wärmenetzen;
 b.
-Wärmeverbunde (mit einer erneuerbaren oder teilerneuerbaren Energiequelle),
+Wärmeerzeugungsanlagen.
+Art. 16
+
+Förderung im Einzelfall
+
+1
+
+Um zukunftsgerichteten Technologien zur Marktreife zu verhelfen, werden
+folgende Projekte mit Beitragszahlungen unterstützt:
+a.
+Abwärmenutzung;
+b.
+Wärmekraftkopplungsanlagen;
 c.
-Abwärmenutzungen,
+wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte);
 d.
-Wärmekraftkopplungsanlagen (mit einer erneuerbaren Energiequelle),
+Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse);
 e.
-wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte),
+Weiterbildungskurse, Informationsveranstaltungen;
 f.
-Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse),
+energetische Bestandesaufnahmen (Energie-Check-Up);
 g.
-Weiterbildungskurse, Informationsveranstaltungen.
+zeitlich oder mengenmässig befristete Förderprojekte.
 
-3. Allgemeine Bestimmungen
-Art. 9
+3
 
-Kumulierung von Beiträgen
+VII E/1/3/1
+4. Förderbereich Energiecoaching / Energieeffizienz
+Art. 17
+
+Energiecoaching und Gebäudeenergieausweis der Kantone
+(GEAK plus)
 
 1
 
-Beiträge für Vorhaben im Gebäudebereich und im Bereich erneuerbare
-Energie können kumuliert werden, sofern die Förderkriterien in den einzelnen Bereichen erfüllt sind.
-Art. 10
+Energie-Coaches sind durch den Kanton zertifizierte ausgewiesene und
+unabhängige Energiefachpersonen.
+2
+Die Begleitung einer Sanierung durch einen Energie-Coach wird mit Förderbeiträgen unterstützt.
+3
+Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone
+(GEAK plus) zu erstellen.
+Art. 18
 
-Ausgeschlossene Vorhaben
+Energieeffizienz Beleuchtung
 
 1
 
-Vorhaben für kantonale Bauten sowie Bauten des Bundes erhalten keine
-Förderbeiträge aus dem kantonalen Förderprogramm (Energiefonds).
-Art. 11
+Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und
+Verkaufslokalen wird ein Förderbeitrag gewährt.
+Art. 19
 1
 
-Inkrafttreten
+Energieeffizienz Gebäudetechnik
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der SIA-Norm 386.110 (EN 15232)
+wird ein Beitrag gewährt.
+2
+Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der
+Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk.
 
-6
+4
 
-VII E/1/3/1
+A1. Anhang: Förderbereich Gebäudehülle
+Sanierung von
+Einzelbauteilen
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Anforderungen:
+Bauteile
 
-Inkrafttreten
+Grenzwert
+U - Wert
 
-Element
+Flächenbeitrag
 
-Änderung
+[W / m2K]
 
-SBE Fundstelle
+[ Fr. / m2]
 
-05.04.2011
+Dach
 
-05.04.2011
+0.2
 
-Art. 1 Abs. 2
+80
 
-eingefügt
+Fassaden
 
-SBE XII/1 80
+0.2
 
-29.11.2011
+80
 
-01.01.2012
+Fenster
+(Kombinationspflicht) *
 
-Art. 1 Abs. 2
+0.7
 
-geändert
+80
 
-SBE XII/3 216
+Boden gegen aussen
 
-29.11.2011
+0.2
 
-01.01.2012
+80
 
-Art. 2
+Boden gegen Erdreich
 
-totalrevidiert
+0.2
 
-SBE XII/3 216
+80
 
-29.11.2011
+Boden gegen Erdreich
+mehr als 2m im Erdreich
 
-01.01.2012
+0.25
 
-Art. 3
+80
 
-totalrevidiert
+Decke Wand und Boden
+gegen unbeheizt
 
-SBE XII/3 216
+0.2
 
-29.11.2011
+30
 
-01.01.2012
+* Fenster:
+Beiträge werden nur ausbezahlt, wenn die umliegende Fassadenoder Dachfläche gleichzeitig nach den Einzelanforderungen saniert
+wird oder die Bauteile vor dem Ersatz den Grenzwert schon
+einhalten.
+Zusatzbestimmungen
+- Die Fördersumme muss mindestens 1000 Franken betragen.
+- Bei mehr als 10 000 Franken Förderbeitrag ist ein GEAK-plus
+obligatorisch.
+- Der Maximalbeitrag pro Objekt liegt bei 100 000 Franken.
+- Vorhaben in der Gemeinde Glarus Süd erhalten um 25 Prozent
+erhöhte Beiträge.
+Gesamtsanierungsbonus
+Bei einer Gesamtsanierung von mehr als 90 Prozent der Aussenhüllfläche (Fassade und Dach inkl. Fenster exkl. Wand und Boden
+gegen Erdreich) unter Einhaltung der Einzelbauteilanforderungen,
+besteht Anspruch auf einen Gesamtsanierungsbonus.
+Beitragsbemessung:
+Die Flächenbeiträge der Einzelanforderungen werden verdoppelt.
 
-Art. 3a
+Ersatzneubauten
 
-eingefügt
+Anforderungen
+Für Ersatzneubauten von Einfamilienhäusern und
+Mehrfamilienhäusern auf dem Gemeindegebiet Glarus Süd
+werden folgende Beiträge gewährt.
+Beitragsbemessung
+Pauschal
+Flächenbeitrag
+Maximalbeitrag
 
-SBE XII/3 216
-
-29.11.2011
-
-01.01.2012
-
-Art. 4 Abs. 2
-
-geändert
-
-SBE XII/3 216
-
-29.11.2011
-
-01.01.2012
-
-Art. 5 Abs. 2
-
-aufgehoben
-
-SBE XII/3 216
-
-29.11.2011
-
-01.01.2012
-
-Art. 8
-
-Sachüberschrift geänd.
-
-SBE XII/3 216
-
-08.05.2012
-
-27.04.2012
-
-Art. 1 Abs. 1
-
-geändert
-
-SBE XII/4 301
-
-19.06.2012
-
-01.07.2012
-
-Art. 3a Abs. 3
-
-eingefügt
-
-SBE XII/4 311
-
-22.01.2013
-
-01.01.2013
-
-Art. 3a Abs. 1
-
-aufgehoben
-
-SBE 2013 03
-
-22.01.2013
-
-01.01.2013
-
-Art. 4a
-
-eingefügt
-
-SBE 2013 03
-
-22.01.2013
-
-01.01.2013
-
-Art. 6 Abs. 1
-
-geändert
-
-SBE 2013 03
-
-22.01.2013
-
-01.01.2013
-
-Art. 7 Abs. 1
-
-geändert
-
-SBE 2013 03
-
-22.01.2013
-
-01.01.2013
-
-Art. 7 Abs. 2
-
-eingefügt
-
-SBE 2013 03
-
-22.01.2013
-
-01.01.2013
-
-Art. 7 Abs. 3
-
-eingefügt
-
-SBE 2013 03
-
-22.01.2013
-
-01.01.2013
-
-Art. 7a
-
-eingefügt
-
-SBE 2013 03
-
-23.12.2013
-
-01.01.2014
-
-Art. 3a Abs. 3
-
-geändert
-
-SBE 2014 02
-
-23.12.2013
-
-01.01.2014
-
-Art. 3a Abs. 4
-
-eingefügt
-
-SBE 2014 02
-
-23.12.2013
-
-01.01.2014
-
-Art. 3b *
-
-eingefügt
-
-SBE 2014 02
-
-23.12.2013
-
-01.01.2014
-
-Art. 6 Abs. 2
-
-eingefügt
-
-SBE 2014 02
-
-23.12.2013
-
-01.01.2014
-
-Art. 7b *
-
-eingefügt
-
-SBE 2014 02
-
-22.04.2014
-
-01.09.2014
-
-Erlasstitel
-
-geändert
-
-SBE 2014 25
-
-03.07.2014
-
-01.08.2014
-
-Art. 1a
-
-eingefügt
-
-SBE 2014 31
-
-23.12.2014
-
-01.01.2015
-
-Art. 1 Abs. 1
-
-geändert
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 1a Abs. 1
-
-geändert
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 1a Abs. 2
-
-eingefügt
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 3a Abs. 3
-
-aufgehoben
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 3a Abs. 4
-
-geändert
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 3b * Abs. 2
-
-aufgehoben
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 3b * Abs. 3
-
-eingefügt
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 7 Abs. 1
-
-geändert
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 7 Abs. 2
-
-aufgehoben
-
-SBE 2014 71
-
-23.12.2014
-
-01.01.2015
-
-Art. 7c
-
-eingefügt
-
-SBE 2014 71
-
-08.12.2015
-
-01.01.2016
-
-Erlasstitel
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 1 Abs. 1
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 1 Abs. 2
-
-geändert
-
-SBE 2015 53
-
-7
-
-VII E/1/3/1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-08.12.2015
-
-01.01.2016
-
-Art. 1 Abs. 3
-
-eingefügt
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 1a Abs. 1
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 2 Abs. 2
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 3 Abs. 1
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 3a Abs. 2
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 3a Abs. 4
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 3b * Abs. 3, Tabelle,
-
-geändert
-
-SBE 2015 53
-
-geändert
-
-SBE 2015 53
-
-"Neubauten" / "Max.
-pro Objekt (über alle
-Gewerke)"
-08.12.2015
-
-01.01.2016
-
-Art. 3b * Abs. 3, Tabelle,
-"Sanierungen" / "Max.
-pro Objekt (über alle
-Gewerke)"
-
-08.12.2015
-
-01.01.2016
-
-Art. 4a Abs. 1
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 5 Abs. 3
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 6 Abs. 1
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 6 Abs. 2
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 7 Abs. 1
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 7 Abs. 3
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 7 Abs. 4
-
-eingefügt
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 7a Abs. 2
-
-eingefügt
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 7b * Abs. 1
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 7b * Abs. 2
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 7c Abs. 1
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-Art. 7d
-
-eingefügt
-
-SBE 2015 53
-
-22.12.2015
-
-01.01.2016
-
-Art. 4 Abs. 2
-
-geändert
-
-SBE 2015 60
-
-22.12.2015
-
-01.01.2016
-
-Art. 4 Abs. 3
-
-aufgehoben
-
-SBE 2015 60
-
-22.12.2015
-
-01.01.2016
-
-Art. 4a Abs. 1
-
-geändert
-
-SBE 2015 60
-
-8
-
-VII E/1/3/1
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Erlasstitel
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 25
-
-Erlasstitel
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 1 Abs. 1
-
-08.05.2012
-
-27.04.2012
-
-geändert
-
-SBE XII/4 301
-
-Art. 1 Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
-SBE 2014 71
-
-Art. 1 Abs. 1
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 1 Abs. 2
-
-05.04.2011
-
-05.04.2011
-
-eingefügt
-
-SBE XII/1 80
-
-Art. 1 Abs. 2
-
-29.11.2011
-
-01.01.2012
-
-geändert
-
-SBE XII/3 216
-
-Art. 1 Abs. 2
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 1 Abs. 3
-
-08.12.2015
-
-01.01.2016
-
-eingefügt
-
-SBE 2015 53
-
-Art. 1a
-
-03.07.2014
-
-01.08.2014
-
-eingefügt
-
-SBE 2014 31
-
-Art. 1a Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
-SBE 2014 71
-
-Art. 1a Abs. 1
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 1a Abs. 2
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
-SBE 2014 71
-
-Art. 2
-
-29.11.2011
-
-01.01.2012
-
-totalrevidiert
-
-SBE XII/3 216
-
-Art. 2 Abs. 2
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 3
-
-29.11.2011
-
-01.01.2012
-
-totalrevidiert
-
-SBE XII/3 216
-
-Art. 3 Abs. 1
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 3a
-
-29.11.2011
-
-01.01.2012
-
-eingefügt
-
-SBE XII/3 216
-
-Art. 3a Abs. 1
-
-22.01.2013
-
-01.01.2013
-
-aufgehoben
-
-SBE 2013 03
-
-Art. 3a Abs. 2
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 3a Abs. 3
-
-19.06.2012
-
-01.07.2012
-
-eingefügt
-
-SBE XII/4 311
-
-Art. 3a Abs. 3
-
-23.12.2013
-
-01.01.2014
-
-geändert
-
-SBE 2014 02
-
-Art. 3a Abs. 3
-
-23.12.2014
-
-01.01.2015
-
-aufgehoben
-
-SBE 2014 71
-
-Art. 3a Abs. 4
-
-23.12.2013
-
-01.01.2014
-
-eingefügt
-
-SBE 2014 02
-
-Art. 3a Abs. 4
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
-SBE 2014 71
-
-Art. 3a Abs. 4
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 3b *
-
-23.12.2013
-
-01.01.2014
-
-eingefügt
-
-SBE 2014 02
-
-Art. 3b * Abs. 2
-
-23.12.2014
-
-01.01.2015
-
-aufgehoben
-
-SBE 2014 71
-
-Art. 3b * Abs. 3
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
-SBE 2014 71
-
-Art. 3b * Abs. 3, Tabelle,
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-29.11.2011
-
-01.01.2012
-
-geändert
-
-SBE XII/3 216
-
-"Neubauten" / "Max.
-pro Objekt (über alle
-Gewerke)"
-Art. 3b * Abs. 3, Tabelle,
-"Sanierungen" / "Max.
-pro Objekt (über alle
-Gewerke)"
-Art. 4 Abs. 2
-
-9
-
-VII E/1/3/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 4 Abs. 2
-
-22.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 60
-
-Art. 4 Abs. 3
-
-22.12.2015
-
-01.01.2016
-
-aufgehoben
-
-SBE 2015 60
-
-Art. 4a
-
-22.01.2013
-
-01.01.2013
-
-eingefügt
-
-SBE 2013 03
-
-Art. 4a Abs. 1
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 4a Abs. 1
-
-22.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 60
-
-Art. 5 Abs. 2
-
-29.11.2011
-
-01.01.2012
-
-aufgehoben
-
-SBE XII/3 216
-
-Art. 5 Abs. 3
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 6 Abs. 1
-
-22.01.2013
-
-01.01.2013
-
-geändert
-
-SBE 2013 03
-
-Art. 6 Abs. 1
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 6 Abs. 2
-
-23.12.2013
-
-01.01.2014
-
-eingefügt
-
-SBE 2014 02
-
-Art. 6 Abs. 2
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 7 Abs. 1
-
-22.01.2013
-
-01.01.2013
-
-geändert
-
-SBE 2013 03
-
-Art. 7 Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
-SBE 2014 71
-
-Art. 7 Abs. 1
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 7 Abs. 2
-
-22.01.2013
-
-01.01.2013
-
-eingefügt
-
-SBE 2013 03
-
-Art. 7 Abs. 2
-
-23.12.2014
-
-01.01.2015
-
-aufgehoben
-
-SBE 2014 71
-
-Art. 7 Abs. 3
-
-22.01.2013
-
-01.01.2013
-
-eingefügt
-
-SBE 2013 03
-
-Art. 7 Abs. 3
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 7 Abs. 4
-
-08.12.2015
-
-01.01.2016
-
-eingefügt
-
-SBE 2015 53
-
-Art. 7a
-
-22.01.2013
-
-01.01.2013
-
-eingefügt
-
-SBE 2013 03
-
-Art. 7a Abs. 2
-
-08.12.2015
-
-01.01.2016
-
-eingefügt
-
-SBE 2015 53
-
-Art. 7b *
-
-23.12.2013
-
-01.01.2014
-
-eingefügt
-
-SBE 2014 02
-
-Art. 7b * Abs. 1
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 7b * Abs. 2
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 7c
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
-SBE 2014 71
-
-Art. 7c Abs. 1
-
-08.12.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 53
-
-Art. 7d
-
-08.12.2015
-
-01.01.2016
-
-eingefügt
-
-SBE 2015 53
-
-Art. 8
-
-29.11.2011
-
-01.01.2012
-
-Sachüberschrift geänd.
-
-SBE XII/3 216
-
-10
+10 000 Fr. / Objekt
+100 Fr./m2 EBF (bestehendes Objekt)
+30 000 Fr
+
+Zusatzbestimmungen
+- Werden bei Überbauungen mehr als drei Gebäude
+abgebrochen bzw. bei Bauvorhaben mit mehreren
+Abbruchobjekten wird der Förderbeitrag im Einzelfall pauschal
+festgelegt.
+- Der Ersatzneubau muss in einem Minergie-Standard erstellt
+werden.
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+- Die Beiträge für den Neubau nach Minergie -P oder -A können
+zusätzlich beantragt werden.
+
+Sanierung nach
+einem
+Niedrigenergiestandard
+
+Anforderungen
+Für Sanierungen von Einfamilienhäusern, Mehrfamilienhäusern
+und Nicht-Wohnbauten im Minergie Basis-, Minergie-P- oder
+Minergie-A-Standard werden folgende Ansätze pro Quadratmeter
+Energiebezugsfläche (Fr./m2 EBF) gewährt.
+Beitragsbemessung (Fr./m2 EBF)
+Standard
+Basis
+Minergie-A
+Minergie-P
+
+EFH
+50
+150
+200
+
+MFH
+20
+90
+120
+
+nicht Wohnbau
+20
+60
+85
+
+Zusatzbestimmungen
+- Der Zusatz "Eco" wird pauschal mit 10 Franken pro
+Quadratmeter Energiebezugsfläche gefördert.
+- Maximalbeitrag pro Objekt 64 000 Franken.
+- Die einzureichenden Unterlagen sind im entsprechenden
+Fördergesuch aufgeführt.
+
+Neubauten nach
+einem
+Niedrigenergiestandard
+
+Anforderungen
+Für Neubauten von Einfamilienhäusern, Mehrfamilienhäusern und
+Nicht-Wohnbauten in einem der Minergie Standards -P oder -A
+werden folgende Ansätze gewährt.
+Beitragsbemessung (Fr. / m2 EBF)
+EFH
+Minergie-P
+Minergie-A
+Maximalbeitrag
+
+MFH
+
+150
+80
+150
+80
+64 000 Fr
+
+nicht Wohnbau
+60
+60
+
+Zusatzbestimmungen
+- Der Zusatz "Eco" wird pauschal mit 10 Franken pro
+Quadratmeter Energiebezugsfläche gefördert.
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+
+A2. Anhang: Förderbereich erneuerbare Energie und Haustechnik
+Ersatz von Heizöl,
+Erdgas- oder
+Elektroheizungen
+
+Anforderungen
+Für den Ersatz von Heizöl, Erdgas- oder Elektroheizungen durch
+eine Holzfeuerung oder eine Wärmepumpe werden folgende
+Ansätze gewährt.
+Beitragsbemessung
+System
+
+Beitragssatz
+
+max.
+
+Stückholz-/Pellets
+Autom. Holzheizung
+Luft/Wasser WP
+Wasser/Wasser WP
+Sole/Wasser WP
+* Wärmeverteilsystem
+
+4000 Fr.
+6000 Fr. + 200 Fr./kW th
+4000 Fr.
+6000 Fr. + 250 Fr./kW th
+6000 Fr. + 250 Fr./kW th
+2000 Fr. + 100 Fr./kW th
+
+50 000 Fr.
+50 000 Fr.
+50 000 Fr.
+
+* Zusatz (Einbau hydraulisches Wärmeverteilsystem)
+An die Erstinstallation des hydraulischen Wärmeverteilsystems
+beim Ersatz von Elektro- Einzelspeicher durch Wärmepumpen oder
+Holzzentralheizungen sowie beim Anschluss an ein bestehendes
+oder neues Wärmenetz, wird ein Zusatzbeitrag bezahlt.
+Zusatzbestimmungen
+- Die Bedingungen des Wärmepumpen-System-Moduls (WPSM)
+sind bis 15 Kilowatt thermisch einzuhalten. Bei Leistungen über
+15 Kilowatt thermisch ist ein internationales oder nationales
+Wärmepumpen - Gütesiegel vorzuweisen.
+- Holzfeuerungen mit Qualitätssiegel der Holzenergie Schweiz
+oder gleichwertig.
+- Der Einbau einer Wärme und Stromzählung zur
+Effizienzüberwachung von Wärmepumpenanlagen wird einmalig
+pauschal mit 750 Franken gefördert.
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+
+Automatische
+Holzfeuerungen
+grösser 70kW
+
+Anforderungen
+Die Anlage ersetzt eine Heizöl-, Erdgas- oder Elektroheizung. Die
+Anlage muss als Hauptheizung eingesetzt werden.
+Beitragsbemessung
+System
+
+kleiner 500 kW th
+
+grösser 500 kW th
+
+ohne Wärmenetz
+
+180 Fr./kW th
+
+40 000 Fr./kW th
++ 100 Fr./kW th
+
+mit Wärmenetz
+
+kleiner 300 kW FL
+180 Fr./kW th
+
+grösser 300 kW FL
+Förderung gem.
+Neubau/Erw.
+Wärmenetz
+
+Zusatzbeitrag an
+Rauchgaswäscher,
+Elektro- oder
+Gewebefilter
+
+10 000 Fr.
+
+10 000 Fr.
+
+Maximalbeitrag
+
+150 000 Fr.
+
+150 000 Fr.
+
+Zusatzbestimmungen
+- Die vollständige, termingerechte Anwendung von QM
+Holzheizwerke ist nachzuweisen.
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+
+Thermische
+Solarnutzung
+(Solarkollektoren)
+
+Anforderungen
+Eine Neuanlage oder eine Anlagenerweiterung auf bestehenden
+Gebäuden sowie Neubauten und der Ersatz einer bestehenden
+Anlage werden finanziell unterstützt.
+Beitragsbemessung
+Beitrag
+Max. Beitrag pro Objekt
+
+4000 Fr. + 500 Fr./kW
+15 000 Fr.
+
+Zusatzbestimmungen
+- Förderberechtigt sind Kollektoren mit Prüfung EN 12975-1/-2
+(Solar Keymark).
+- Mindestens 2 Kilowatt thermische Kollektor-Nennleistung
+(Neuanlagen resp. Anlagenerweiterung).
+- Der Einbau einer Wärmemengenzählung zur
+Effizienzüberwachung von Solaranlagen wird einmalig pauschal
+mit 500 Franken gefördert.
+
+Anschluss an
+Wärmenetze
+
+Anforderungen
+Für den Ersatz von Heizöl, Erdgas- oder Elektroheizungen durch
+den Anschluss an ein neues oder bestehendes Wärmenetz
+werden folgende Ansätze gewährt.
+Beitragsbemessung
+Kategorie
+kleiner 500 kW th
+grösser 500 kW th
+* Wärmeverteilung
+Maximalbeitrag pro Objekt
+
+Beitragssatz
+6000 Fr. + 20 Fr./kW th
+9000 Fr. + 10 Fr./kW th
+1600 Fr. + 40 Fr./kW th
+15 000 Fr.
+
+* Zusatz (Einbau hydraulisches Wärmeverteilsystem)
+An die Erstinstallation des hydraulischen Wärmeverteilsystems
+beim Ersatz von Elektro- Einzelspeicherheizungen, wird ein
+Zusatzbeitrag bezahlt.
+Zusatzbestimmungen
+- Diese Beiträge werden auch bei Neubauten ausbezahlt.
+- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent
+mit Wärme aus erneuerbaren Energien betrieben werden
+(Abwärme aus KVA mindestens zu 50 Prozent mit erneuerbarer
+Energie).
+Mehrfachanschluss
+an ein Wärmenetz mit
+einem
+Anschlusspunkt
+
+Beitragsbemessung (Reihenfamilienhäuser mit mehreren
+Hauseigentümern)
+Pauschale für Mehrfachanschluss
+Pro Partei
+* Wärmeverteilung
+Maximalbeitrag
+
+6000 Fr.
+4000 Fr. + 20 Fr./kW th
+1600 Fr. + 40 Fr./kW th
+30 000 Fr.
+
+* Zusatz (Einbau hydraulisches Wärmeverteilsystem)
+An die Erstinstallation des hydraulischen Wärmeverteilsystems beim
+Ersatz von Elektro- Einzelspeicherheizungen, wird ein Zusatzbeitrag
+bezahlt.
+Zusatzbestimmungen
+- Diese Beiträge werden auch bei Neubauten ausbezahlt.
+- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
+Wärme aus erneuerbaren Energien betrieben werden (Abwärme
+aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
+- Die Kapazität und die Abgänge der Übergabestation sind beim
+erstmaligen Anschluss für die gesamte Siedlung auszulegen.
+Nachträgliche Anschlüsse werden nicht gefördert.
+
+- Für die Gesuchsabwicklung ist eine Partei zu bestimmen. Die
+Aufteilung der Fördersumme ist Sache der Hauseigentümer.
+
+Neubau / Erweiterung
+Wärmenetz
+Neubau / Erweiterung
+Wärmeerzeugungsanlage
+
+Anforderungen
+Durch den Netzneubau resp. durch die Erweiterung eines
+bestehenden Netzes oder des Neubaus resp. der Erweiterung von
+Wärmeerzeugungsanlagen wird zusätzliche Wärme zur
+Erzeugung von Raumwärme verteilt.
+Beitragsbemessung
+Wärmenetz
+Wärmeerzeugungsanlage
+Maximalbeitrag
+
+40 Fr./(MWh/a)
+130 Fr./(MWh/a)
+250 000 Fr.
+
+Zusatzbestimmungen
+- Die vollständige, termingerechte Anwendung von QM
+Holzheizwerke ist nachzuweisen.
+- Die Wärmelieferung erfolgt an bestehende Bauten und an
+Neubauten.
+- Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent
+mit Wärme aus erneuerbaren Energien betrieben werden
+(Abwärme aus KVA mindestens zu 50 Prozent mit erneuerbarer
+Energie).
+- Der Wärmenetzbetreiber stellt dem Kanton die notwendigen
+Angaben zur Vermeidung von Doppelzählungen zur Verfügung.
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+Einzelfall Förderung
+
+Anforderungen
+Abwärmenutzungen, Wärmekraftkopplungsanlagen,
+wegweisende Projekte für den Kanton zur Energienutzung
+(Leuchtturmprojekte), Nutzungsgradverbesserungen
+(gewerbliche/industrielle Prozesse), energetische
+Bestandsaufnahmen (Energie-Check-Up) sowie
+Weiterbildungskurse und Informationsveranstaltungen werden im
+Einzelfall beurteilt und gefördert.
+Beitragsbemessung
+Die Beiträge richten sich nach der Gesamtenergieeffizienz der
+Massnahme resp. dem Ausmass der Nutzungsgradverbesserung. Der Beitrag wird objektbezogen berechnet.
+
+A3. Anhang: Förderbereich Energiecoaching / Energieeffizienz
+Energiecoaching und
+GEAK-plus
+
+Anforderungen
+Unabhängige Energieberatung durch zugelassene Energie
+Coaches (Erstberatung) und Erstellung eines GEAK-plus:
+Beitragsbemessung
+Energiecoaching inkl. GEAK-plus
+Nur GEAK-plus
+
+1500 Fr.
+1000 Fr.
+
+Zusatzbestimmungen
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+Energieeffizienz
+Beleuchtungsersatz
+
+Anforderungen
+Für den Ersatz der Beleuchtung in Industrie, Gewerbe,
+Bürobauten und Verkaufslokalen werden folgende Beiträge
+gewährt.
+Beitragsbemessung
+Beitrag
+
+30 % der Investitionskosten
+(exkl. Installationskosten)
+
+Maximalbeitrag pro Objekt 10 000 Fr.
+Zusatzbestimmungen
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+
+Energieeffizienz
+Gebäudeautomation
+
+Anforderungen
+Für Massnahmen im Bereich der Gebäudeautomation (GA) und
+dem technischen Gebäudemanagement (TGM) nach der Norm SIA
+386.110 (EN 15232) werden Beiträge pro Quadratmeter
+Energiebezugsfläche in den in der Norm bezeichneten sieben
+Gewerken festgelegt. Die Beiträge gelten pro Gewerk
+Beitragsbemessung
+Verbesserung Effizienzklasse
+Neubau
+DB
+DA
+CB
+CA
+
+3 Fr./m2 EBF
+5 Fr./m2 EBF
+
+Maximalbeitrag pro Objekt
+über alle Gewerke
+15 000 Fr.
+
+Sanierung
+4 Fr./m2 EBF
+6 Fr./m2 EBF
+3 Fr./m2 EBF
+5 Fr./m2 EBF
+
+20 000 Fr.
+
+Zusatzbestimmungen
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
