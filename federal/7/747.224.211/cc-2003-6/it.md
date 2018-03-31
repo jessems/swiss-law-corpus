@@ -4,25 +4,27 @@ sr: "747.224.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/6"
 title: "Ordinanza del DATEC del 26 settembre 2002 sull'applicazione delle prescrizioni di polizia per la navigazione sulla sezione del Reno tra Basilea e Rheinfelden"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/6/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-6-20130101-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/6/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-6-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 747.224.211
 Ordinanza del DATEC
-sulla messa in vigore del regolamento di polizia
-per la navigazione sul Reno tra Basilea e Rheinfelden
-del 26 settembre 2002 (Stato 1° gennaio 2013)
+sull’applicazione delle prescrizioni di polizia per la
+navigazione sulla sezione del Reno tra Basilea e
+Rheinfelden1
+del 26 settembre 2002 (Stato 1° aprile 2018)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
-visto l’articolo 28 capoverso 1 della legge federale del 3 ottobre 19751
+visto l’articolo 28 capoverso 1 della legge federale del 3 ottobre 19752
 sulla navigazione interna;
-visti gli articoli 2 e 7 della Convenzione del 10 maggio 18792 tra la Svizzera e
+visti gli articoli 2 e 7 della Convenzione del 10 maggio 18793 tra la Svizzera e
 il Granducato di Baden relativamente alla navigazione sul Reno da Neuhausen
 fin sotto a Basilea,
 ordina:
+
 Art. 1
 
 Campo d’applicazione
@@ -38,62 +40,51 @@ Regolamenti applicabili
 a.
 
 la parte prima, l’articolo 12.01 della parte seconda, la parte terza e gli allegati 1, 3, 6, 7, 8 e 10 del regolamento di polizia per la navigazione sul Reno
-del 1° dicembre 19933;
+del 1° dicembre 19934;
 
 b.
 
-il regolamento del 18 maggio 19944 per l’ispezione dei battelli del Reno;
+il regolamento del 18 maggio 19945 per l’ispezione dei battelli del Reno;
 
-c.5
+c.6
 
-l’Accordo europeo del 26 maggio 20006 sul trasporto internazionale di merci
+l’Accordo europeo del 26 maggio 20007 sul trasporto internazionale di merci
 pericolose per via navigabile interna (ADN);
 
-d.7 la parte II del regolamento del 2 giugno 20108 concernente il personale di
-navigazione sul Reno;
 RU 2003 26
 1
-RS 747.201
+Nuovo testo giusta il n. I dell’O del DATEC del 2 mar. 2018, in vigore dal 1° apr. 2018
+(RU 2018 1019).
 2
-RS 0.747.224.32
+RS 747.201
 3
-RS 747.224.111
+RS 0.747.224.32
 4
-RS 747.224.131
+RS 747.224.111
 5
+RS 747.224.131
+6
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3409).
-6
-RS 0.747.208
 7
-Nuovo testo giusta il n. I dell’O del DATEC del 2 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6551).
-8
-Questa O non è pubblicata nella RU. Può essere consultata gratuitamente presso l’Ufficio
-federale dei trasporti, Mühlestrasse 6, 3063 Ittigen oppure nel sito: www.bav.admin.ch.
-Estratti possono essere chiesti presso l’Ufficio federale delle costruzioni e della logistica
-(UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+RS 0.747.208
 
 1
 
 747.224.211
 
-Navigazione sul Reno
+Navigazione
 
-e.–g. …9
+d.8 la parte II del regolamento del 2 giugno 20109 concernente il personale di
+navigazione sul Reno;
+e.–g.10 …
 h.
 
 le prescrizioni temporanee emanate in base ai regolamenti menzionati alle
 lettere a–c;
 
-i.
-
-…10
-
-j.
-
-… 11
-
+i.11 …
+j.12 …
 2 Le prescrizioni dell’allegato alla presente ordinanza che divergono dalle regole
 
 contenute nei regolamenti e nelle prescrizioni citati al capoverso 1 prevalgono su
@@ -109,10 +100,11 @@ presente ordinanza.
 2 Per navigazione con imbarcazioni minute si intende la navigazione con le imbarca-
 
 zioni di cui al paragrafo 1.01 lettera m del regolamento di polizia per la navigazione
-sul Reno del 1° dicembre 199312.
-3 Le prescrizioni della presente ordinanza che divergono da quelle dell’ordinanza
+sul Reno del 1° dicembre 199313.
 
-dell’8 novembre 197813 sulla navigazione interna prevalgono su quest’ultima.
+3 Le prescrizioni della presente ordinanza che divergono da quelle dell’ordinanza
+dell’8 novembre 197814 sulla navigazione interna prevalgono su quest’ultima.
+
 Art. 4
 
 Traghetti
@@ -122,7 +114,40 @@ Traghetti
 
 è rilasciata previa consultazione delle autorità tedesche dalle
 autorità cantonali competenti del luogo, se le condizioni necessarie sono soddisfatte.
+
+8
+9
+
+10
+11
+12
+13
+14
+
+2
+
+Nuovo testo giusta il n. I dell’O del DATEC del 2 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6551).
+Non pubblicato nella RU. Può essere consultato gratuitamente presso l’Ufficio federale
+dei trasporti, Mühlestrasse 6, 3063 Ittigen oppure sul sito Internet: www.bav.admin.ch >
+Diritto > Altre basi giuridiche e prescrizioni > Accordi internazionali > Regolamento
+concernente il personale di navigazione sul Reno. Estratti possono essere chiesti presso
+l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.bundespublikationen.ch).
+Abrogate dal n. II dell’O del DATEC del 9 feb. 2009, con effetto dal 1° dic. 2009
+(RU 2009 1271).
+Abrogata dal n. II dell’O del DATEC del 9 feb. 2009, con effetto dal 1° dic. 2009
+(RU 2009 1271).
+Abrogata dal n. I dell’O del DATEC dell’11 giu. 2010, con effetto dal 1° lug. 2010
+(RU 2010 3411).
+RS 747.224.111
+RS 747.201.1
+
+Applicazione delle prescrizioni di polizia per la navigazione sulla
+sezione del Reno tra Basilea e Rheinfelden. O del DATEC
+
 Art. 5
+
+747.224.211
 
 Navi delle autorità
 
@@ -136,29 +161,6 @@ Riconoscimento di autorizzazioni
 1 Se non è disposto altrimenti, sono riconosciuti ai sensi della presente ordinanza
 
 anche i seguenti documenti rilasciati dalle autorità competenti:
-
-9
-10
-11
-12
-13
-
-2
-
-Abrogate dal n. II dell’O del DATEC del 9 feb. 2009, con effetto dal 1° dic. 2009
-(RU 2009 1271).
-Abrogata dal n. II dell’O del DATEC del 9 feb. 2009, con effetto dal 1° dic. 2009
-(RU 2009 1271).
-Abrogata dal n. I dell’O del DATEC dell’11 giu. 2010, con effetto dal 1° lug. 2010
-(RU 2010 3411).
-RS 747.224.111
-RS 747.201.1
-
-Messa in vigore del regolamento di polizia
-per la navigazione sul Reno tra Basilea e Rheinfelden
-
-747.224.211
-
 1.
 
 i certificati d’ispezione, i permessi, gli attestati e le altre autorizzazioni che
@@ -167,9 +169,9 @@ Basilea in conformità delle prescrizioni enunciate all’articolo 2, nonché,
 
 2.
 
-le licenze di navigazione di cui all’articolo 13 della legge federale del 3 ottobre 197514 sulla navigazione interna e le ammissioni di cui all’articolo 14.01
+le licenze di navigazione di cui all’articolo 13 della legge federale del 3 ottobre 197515 sulla navigazione interna e le ammissioni di cui all’articolo 14.01
 dell’ordinanza della Commissione internazionale della navigazione del
-13 gennaio 197615 per la navigazione sul lago di Costanza.
+17 marzo 197616 per la navigazione sul lago di Costanza.
 
 2 Il capoverso 1 non è applicabile alle autorizzazioni per viaggi unici.
 
@@ -181,62 +183,52 @@ Autorità competenti
 
 per il proprio territorio, dell’esecuzione della presente ordinanza, fatta riserva per le
 disposizioni che seguono. Essi designano le autorità competenti.
+
 2 Per l’esecuzione del regolamento di polizia per la navigazione sul Reno del 1° di-
 
-cembre 199316 è prescritto in particolare:
+cembre 199317 è prescritto in particolare:
 a.
 
 le prescrizioni di portata generale emanate dalle autorità cantonali nell’ambito dell’articolo 1.22 numeri 1 e 2 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 1993 devono essere pubblicate e comunicate
-all’Ufficio federale dei trasporti17;
+all’Ufficio federale dei trasporti18;
 
 b.
 
 è salva la facoltà dell’Ufficio federale dei trasporti di emanare prescrizioni
 temporanee adottate in conformità dell’articolo 1.22 numero 3 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 1993.
 
-3 Per l’esecuzione del regolamento del 18 maggio 199418 per l’ispezione dei battelli
+3 Per l’esecuzione del regolamento del 18 maggio 199419 per l’ispezione dei battelli
 del Reno è prescritto in particolare che:
 
-a.19 l’autorità competente di cui all’articolo 2.01 del regolamento del 18 maggio
-1994 per l’ispezione dei battelli del Reno sono i Porti Renani Svizzeri;
-b.
-
-è salva la facoltà dell’Ufficio federale dei trasporti di emanare prescrizioni
-temporanee adottate in conformità dell’articolo 1.06 del regolamento del
-18 maggio 1994 per l’ispezione dei battelli del Reno.20
-
-4 Per l’esecuzione dell’ADN21 è prescritto in particolare che:
-
-14
 15
 16
 17
-
 18
-19
 
-20
-21
+19
 
 RS 747.201
 RS 747.223.1
 RS 747.224.111
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è stato tenuto
-conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è stato tenuto conto in tutto il presente testo.
 RS 747.224.131
-Nuovo testo giusta il n. I 9 dell’O del DATEC del 22 nov. 2007 concernente gli
-adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal
-1° gen. 2008 (RU 2007 7069).
-Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal 1° gen. 2006
-(RU 2005 4921).
-RS 0.747.208
 
 3
 
 747.224.211
 
-Navigazione sul Reno
+Navigazione
+
+a.20 l’autorità competente di cui all’articolo 2.01 del regolamento del 18 maggio
+1994 per l’ispezione dei battelli del Reno sono i Porti Renani Svizzeri;
+b.
+
+è salva la facoltà dell’Ufficio federale dei trasporti di emanare prescrizioni
+temporanee adottate in conformità dell’articolo 1.06 del regolamento del
+18 maggio 1994 per l’ispezione dei battelli del Reno.21
+
+4 Per l’esecuzione dell’ADN22 è prescritto in particolare che:
 
 a.
 
@@ -245,59 +237,21 @@ le prescrizioni della lettera b;
 
 b.
 
-le autorità competenti ai sensi dei seguenti numeri dell’ADN sono:
+l’autorità competente ai sensi dei seguenti numeri dell’ADN è:
 – l’Ufficio federale dei trasporti per i numeri:
 1.2.1
-1.5.1.1
+1.5.1
 1.8.2
 1.8.3.2
 (organismo di
-(in collaborazione
 controllo, società
-con i Porti Renani
 di classificazione)
-Svizzeri)
 1.8.4
 1.8.5.2
 1.9
-1.15.2
-– l’Ispettorato federale degli impianti a corrente forte per il numero:
-1.2.1
-(dispositivo elettrico del tipo «sicurezza certificata»)
-– l’Ispettorato federale della sicurezza nucleare per i numeri:
-1.2.1 (classe 7)
-1.7.1.2
-1.7.2.3
-1.7.3
-1.7.4.1
-1.7.4.2
-1.7.6.1
-2.2.7
-5.1.5
-5.2.1.7.4
-5.2.1.7.5
-5.2.2.1.11
-5.4.1.2.5
-7.1.4.3.5
-7.1.4.3.6
-7.1.4.14.7
-– l’Ispettorato federale delle merci pericolose per i numeri:
-1.2.1
-1.6.7
-9.3.2.12.7
-9.3.3.12.7
-(valvola ad alta
-(scaricatore di
-velocità,
-fiamma, valvola
-dispositivo di
-ad alta velocità)
-prelevamento)
-9.1.0.40.2.7a
-9.3.1.40.2.7a
-9.3.2.40.2.7a 9.3.3.40.2.7a 22
+1.15.2.23
 
-5 …23
+5 …24
 
 Art. 8
 
@@ -310,58 +264,75 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 2 aprile 199824 sulla messa in vigore del regolamento di polizia per
+L’ordinanza del 2 aprile 199825 sulla messa in vigore del regolamento di polizia per
 la navigazione sul Reno tra Basilea e Rheinfelden è abrogata.
-
-22
-23
-24
-
-4
-
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3409).
-Abrogato dal n. I dell’O del DATEC dell’11 giu. 2010, con effetto dal 1° lug. 2010
-(RU 2010 3411).
-[RU 1998 1650, 1999 1570, 2000 3008]
-
-Messa in vigore del regolamento di polizia
-per la navigazione sul Reno tra Basilea e Rheinfelden
-
 Art. 10
-
-747.224.211
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-5
+20
+
+21
+22
+23
+24
+25
+
+4
+
+Nuovo testo giusta il n. I 9 dell’O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal
+1° gen. 2008 (RU 2007 7069).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal 1° gen. 2006
+(RU 2005 4921).
+RS 0.747.208
+Nuovo testo giusta il n. I dell’O del DATEC del 2 mar. 2018, in vigore dal 1° apr. 2018
+(RU 2018 1019).
+Abrogato dal n. I dell’O del DATEC dell’11 giu. 2010, con effetto dal 1° lug. 2010
+(RU 2010 3411).
+[RU 1998 1650, 1999 1570, 2000 3008]
+
+Applicazione delle prescrizioni di polizia per la navigazione sulla
+sezione del Reno tra Basilea e Rheinfelden. O del DATEC
 
 747.224.211
 
-Navigazione sul Reno
-
-Allegato25
+Allegato26
+(art. 1, 2 cpv. 2, 3 cpv. 1 e 5)
 
 Sezione 1:
 Prescrizioni particolari per la sezione del Reno compresa fra il ponte
 «Mittlere Rheinbrücke» a Basilea e il ponte stradale di Rheinfelden
 Art. 1
 
-Norme di rotta
+Prescrizioni generali di navigazione
 
 1 Le dimensioni delle navi, dei convogli spinti e delle navi accoppiate non devono
 
 superare i 110 m di lunghezza e gli 11,45 m di larghezza tra il ponte «Mittlere
 Rheinbrücke» a Basilea e il ponte stradale di Rheinfelden. Il pescaggio massimo
 autorizzato delle navi è di 3,20 m.
-In deroga al capoverso 1, la larghezza massima autorizzata sulla sezione del Reno
-compresa tra l’avamporto a monte della conca di Birsfelden e l’avamporto a valle
-della conca di Augst come sulla sezione compresa tra l’avamporto a monte della
-conca di Augst e il ponte stradale di Rheinfelden è di 22,90 m.
-2 Fissando le condizioni dettate dalle circostanze, l’autorità competente può concedere deroghe per lunghezze e pescaggi più grandi.
 
+2 In deroga al capoverso 1, la larghezza massima autorizzata sulla sezione del Reno
+
+compresa tra l’avamporto a monte della conca di Birsfelden e l’avamporto a valle
+della conca di Augst come pure sulla sezione compresa tra l’avamporto a monte
+della conca di Augst e il ponte stradale di Rheinfelden è di 22,90 m.
+
+3 Tenuto conto delle prescrizioni particolari di cui agli articoli 9a e 9b, la lunghezza
+
+massima autorizzata delle navi e dei convogli spinti sulla sezione del Reno compresa
+tra il ponte «Mittlere Rheinbrücke» a Basilea e l’avamporto a valle della conca di
+Augst è di 135 m.
+4 Sulle navi con lunghezza superiore a 86 m, la timoneria deve trovarsi nel terzo
+
+poppiero e la nave deve essere manovrata da questa posizione.
+
+5 L’autorità competente può rilasciare autorizzazioni derogatorie vincolate a condi-
+
+zioni particolari.
 Art. 2
 
 Risucchio e urto d’onda
@@ -369,14 +340,32 @@ Risucchio e urto d’onda
 1 Sulla sezione del Reno compresa tra il ponte «Mittlere Rheinbrücke» a Basilea e il
 
 ponte-strada di Rheinfelden le navi, ad eccezione delle imbarcazioni minute sprovviste di mezzi di propulsione meccanica devono, senza pregiudizio dell’articolo 6.20
-del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199326,
+del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199327,
 navigare il più possibile al centro della corrente per non danneggiare le rive e per
 evitare gli effetti nocivi dei risucchi e delle onde.
 2 Le imbarcazioni minute con mezzi propri di propulsione meccanica devono adat-
 
 tare la loro velocità soprattutto quando accostano e salpano, affinché nessuno venga
 inutilmente disturbato, ostacolato o esposto a pericolo, né subisca alcun danno.
+
+26
+
+27
+
+Aggiornato dal n. II dell’O del DATEC del 9 giu. 2005 (RU 2005 4921), dal n. I
+dell’O del DATEC del 20 nov. 2006 (RU 2006 4803), dal n. I 9 dell’O del DATEC
+del 22 nov. 2007 concernente gli adeguamenti connessi all’istituzione dei Porti Renani
+Svizzeri (RU 2007 7069), dal n. I dell’O del DATEC dell’11 giu. 2010 gen. 2011
+(RU 2010 3409), dai n. II delle O del DATEC del 2 nov. 2012 (RU 2012 6551) e 2 mar.
+2018, in vigore dal 1° apr. 2018 (RU 2018 1019 1173).
+RS 747.224.111
+
+5
+
+747.224.211
 Art. 3
+
+Navigazione
 
 Limitazione della navigazione in tempo di piena
 
@@ -385,28 +374,8 @@ Limitazione della navigazione in tempo di piena
 compresa tra il ponte «Mittlere Rheinbrücke» a Basilea e l’avamporto a valle della
 conca di Birsfelden quando il livello dell’acqua raggiunge o supera i 7,90 m al
 limnimetro di Basilea-Rheinhalle.
-2 La navigazione delle imbarcazioni minute è vietata sulla sezione del Reno compre-
 
-sa tra l’avamporto a monte della conca di Birsfelden e il ponte stradale di Rheinfel25
-
-26
-
-6
-
-Aggiornato dal n. II dell’O del DATEC del 9 giu. 2005 (RU 2005 4921), dal n. I
-dell’O del DATEC del 20 nov. 2006 (RU 2006 4803), dal n. I 9 dell’O del DATEC
-del 22 nov. 2007 concernente gli adeguamenti connessi all’istituzione dei Porti Renani
-Svizzeri (RU 2007 7069), dal n. I dell’O del DATEC dell’11 giu. 2010 gen. 2011
-(RU 2010 3409) e dal n. II dell’O del DATEC del 2 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6551).
-RS 747.224.111
-
-Messa in vigore del regolamento di polizia
-per la navigazione sul Reno tra Basilea e Rheinfelden
-
-747.224.211
-
-den quando il livello dell’acqua raggiunge o supera i 7,90 m al limnimetro di Basilea-Rheinhalle; la navigazione delle grandi imbarcazioni è vietata quando il livello
+2 La navigazione delle imbarcazioni minute è vietata sulla sezione del Reno compresa tra l’avamporto a monte della conca di Birsfelden e il ponte stradale di Rheinfelden quando il livello dell’acqua raggiunge o supera i 7,90 m al limnimetro di Basilea-Rheinhalle; la navigazione delle grandi imbarcazioni è vietata quando il livello
 dell’acqua raggiunge o supera gli 8,20 m al limnimetro di Basilea-Rheinhalle.
 3 L’autorità competente può concedere deroghe per l’area portuale e i luoghi di tra-
 
@@ -425,7 +394,7 @@ senza persone a bordo.
 
 nautico su sezioni appositamente segnalate e alla velocità massima di 40 km/h. La
 segnalazione avviene mediante le tavole E 17 di cui all’allegato 7 del regolamento di
-polizia per la navigazione sul Reno del 1° dicembre 199327.
+polizia per la navigazione sul Reno del 1° dicembre 199328.
 3 La pratica dello sci nautico sulle sezioni di cui al capoverso 2 è autorizzata solo:
 
 1.
@@ -455,22 +424,24 @@ o la vegetazione riparia.
 
 A tale scopo i conduttori delle imbarcazioni devono ridurre adeguatamente la velocità dei loro mezzi e mantenere al loro passaggio una distanza sufficiente di 10 m al
 minimo.
-Gli sciatori nautici devono mantenersi entro i limiti della scia lasciata dal natante
-rimorchiatore nel passare davanti ad altre imbarcazioni, galleggianti o bagnanti.
-5 Il conduttore del natante rimorchiante può trainare uno sciatore nautico solo se a
+28
 
-bordo del natante si trova un persona idonea incaricata di sorvegliare lo sciatore
-nautico. Questa persona assiste il conduttore e sorveglia lo sciatore nautico e il percorso che egli deve seguire.
-27
+6
 
 RS 747.224.111
 
-7
+Applicazione delle prescrizioni di polizia per la navigazione sulla
+sezione del Reno tra Basilea e Rheinfelden. O del DATEC
 
 747.224.211
-Art. 5
 
-Navigazione sul Reno
+Gli sciatori nautici devono mantenersi entro i limiti della scia lasciata dal natante
+rimorchiatore nel passare davanti ad altre imbarcazioni, galleggianti o bagnanti.
+5 Il conduttore del natante rimorchiante può trainare uno sciatore nautico solo se a
+bordo del natante si trova un persona idonea incaricata di sorvegliare lo sciatore
+nautico. Questa persona assiste il conduttore e sorveglia lo sciatore nautico e il percorso che egli deve seguire.
+
+Art. 5
 
 Presenza dell’ordinanza a bordo
 
@@ -479,29 +450,26 @@ nave, ad eccezione delle imbarcazioni minute e delle chiatte a spinta; è ammess
 pure un esemplare consultabile in ogni momento mediante un supporto elettronico.
 
 Sezione 2:
-Norme di rotta speciali per la sezione del Reno compresa tra il ponte
-«Mittlere Rheinbrücke» a Basilea e l’avamporto a valle della conca
-di Birsfelden
+Prescrizioni particolari per la navigazione sulla sezione del Reno
+compresa tra il ponte «Mittlere Rheinbrücke» a Basilea e l’avamporto
+a valle della conca di Birsfelden
 Art. 6
 
 Navi rimorchianti
 
 1 Per poter effettuare operazioni di rimorchio, le navi munite di un mezzo di propul-
 
-sione meccanica devono corrispondere alle esigenze fissate agli articoli 16.05 e
-16.07 del regolamento del 18 maggio 199428 per l’ispezione dei battelli del Reno.
-2 Per rimorchiare in direzione discendente possono essere impiegati soltanto i rimor-
+sione meccanica devono corrispondere alle esigenze fissate ai paragrafi 16.05 e
+16.07 del regolamento del 18 maggio 199429 per l’ispezione dei battelli del Reno, e i
+Porti Renani Svizzeri devono aver eseguito con esito positivo una corsa di prova.
 
-chiatori e i rimorchiatori a spinta autorizzati; è ammessa una sola unità rimorchiata.
-3 Se il livello dell’acqua raggiunge o supera i 7,00 m al limnimetro di Basilea-
+2 Le operazioni di rimorchio sono ammesse con una sola unità rimorchiata..
 
-Rheinhalle, i convogli rimorchiati in direzione ascendente possono comprendere una
-sola unità rimorchiata.
 Art. 7
 
 Formazione di navi affiancate
 
-1 È vietato far rotta in formazione di navi affiancate.
+1 È vietato navigare in formazione di navi affiancate.
 2 L’autorità competente può, in casi particolari, concedere deroghe.
 
 Art. 8
@@ -518,60 +486,153 @@ Art. 9
 
 Velocità minima
 
-Per le navi munite di un mezzo di propulsione meccanica e per i convogli rimorchiati o spinti, la velocità minima è di 4 km/h rispetto alla riva in direzione ascendente, senza pregiudizio dell’articolo 6.20 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199329.
+Le navi munite di un mezzo di propulsione meccanica e i convogli rimorchiati o
+spinti devono raggiungere una velocità minima di 4 km/h rispetto alla riva in dire29
 
-28
-29
+RS 747.224.131
+
+7
+
+747.224.211
+
+Navigazione
+
+zione ascendente, senza pregiudizio del paragrafo 6.20 del regolamento di polizia
+per la navigazione sul Reno del 1° dicembre 199330.
+Art. 9a
+
+Prescrizioni particolari concernenti le navi e i convogli spinti
+la cui lunghezza è superiore a 110 m, per la navigazione compresa
+tra il ponte «Mittlere Rheinbrücke» a Basilea e l’avamporto
+a valle della conca di Augst
+
+1 Le navi e i convogli spinti la cui lunghezza è superiore a 110 m possono navigare
+
+tra il ponte «Mittlere Rheinbrücke» a Basilea e l’avamporto a valle della conca di
+Augst soltanto se soddisfano le condizioni di cui ai capoversi 2–4 e se sono manovrate da un titolare della patente del Reno superiore riconosciuto come pilota dalle
+competenti autorità.
+2 La navigazione può essere effettuata solo di giorno e con buona visibilità.
+3 Prima dell’inizio di ogni navigazione, il pilota deve essere istruito dal conduttore
+
+sull’impiego degli strumenti di navigazione. A questo riguardo devono essere verificati in particolare i dispositivi del timone d’emergenza e i collegamenti tramite interfono.
+
+4 Durante la navigazione, il timoniere deve poter sempre sorvegliare e azionare i
+
+dispositivi di indicazione, sorveglianza e azionamento necessari per la conduzione
+del battello.
+5 Le navi e i convogli spinti di cui al capoverso 1 devono raggiungere in direzione
+ascendente, con la propria propulsione, una velocità minima di 6 km/h rispetto alla
+riva. L’impiego di propulsori ausiliari come i propulsori di prua, al fine di raggiungere la velocità minima, non è consentito. Se tale velocità minima non può essere
+raggiunta, si deve ricorrere a un rimorchio di rinforzo.
+6 In direzione discendente, il tunnel dell’elica e le pale del timone devono trovarsi
+
+sempre completamente sott’acqua.
+Art. 9b
+
+Lunghezze consentite di navi e convogli spinti, la cui lunghezza è
+superiore a 110 m, a dipendenza del livello dell’acqua al limnimetro
+di Basilea-Rheinhalle
+
+1 Per le navi e i convogli spinti di cui all’articolo 9a capoverso 1, la navigazione è
+
+vietata sia in direzione ascendente sia discendente se il livello dell’acqua al limnimetro di Basilea-Rheinhalle è superiore a 6,70 m.
+2 Se il livello dell’acqua al limnimetro di Basilea-Rheinhalle è inferiore a 6,70 m,
+
+per le navi è consentita in linea di principio, sia in direzione ascendente sia discendente, una lunghezza massima di 125 m.
+
+3 Per le navi la cui lunghezza è compresa tra 125 m e 135 m al massimo, la naviga-
+
+zione è consentita fino a un livello dell’acqua pari a 6,00 m al limnimetro di BasileaRheinhalle solo con un’autorizzazione particolare dei Porti Renani Svizzeri. Questa
+
+30
 
 8
 
-RS 747.224.131
 RS 747.224.111
 
-Messa in vigore del regolamento di polizia
-per la navigazione sul Reno tra Basilea e Rheinfelden
-
-Art. 10
+Applicazione delle prescrizioni di polizia per la navigazione sulla
+sezione del Reno tra Basilea e Rheinfelden. O del DATEC
 
 747.224.211
+
+autorizzazione, valida per 5 anni al massimo, viene rilasciata su domanda alle condizioni seguenti:
+a.
+
+i Porti Renani Svizzeri hanno eseguito con esito positivo una corsa di prova;
+
+b.
+
+non vengono trasportate merci pericolose ai sensi dell’Accordo europeo del
+26 maggio 200031 sul trasporto internazionale di merci pericolose per via
+navigabile interna (ADN).
+
+4 Se il livello dell’acqua al limnimetro di Basilea-Rheinhalle è inferiore a 6,20 m,
+
+per i convogli spinti è consentita, in direzione ascendente, una lunghezza massima di
+185 m. Se il livello dell’acqua al limnimetro di Basilea-Rheinhalle è superiore a
+6,20 m, la lunghezza massima consentita in direzione ascendente è di 125 m.
+
+5 Ai convogli spinti la cui lunghezza massima consentita è di 185 m e che ricorrono
+
+a un rimorchio di rinforzo è consentito navigare in direzione ascendente fino a un
+livello dell’acqua al limnimetro di Basilea-Rheinhalle pari a 6,50 m.
+6 In direzione discendente, la lunghezza massima dei convogli spinti non deve supe-
+
+rare 125 m.
+Art. 10
 
 Rimorchio di rinforzo sulla sezione compresa tra i ponti «Mittlere
 Rheinbrücke» e «Eisenbahnbrücke» a Basilea
 
 1 Le navi ascendenti che devono essere munite d’una segnaletica supplementare in
 
-conformità dell’articolo 3.14 numeri 1 a 3 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199330, possono navigare sulla sezione del Reno
+conformità dell’articolo 3.14 numeri 1 a 3 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199332, possono navigare sulla sezione del Reno
 compresa tra i ponti «Mittlere Rheinbrücke» e «Eisenbahnbrücke» a Basilea soltanto
 con un rimorchio di rinforzo. Sono dispensate da quest’obbligo le navi che non sono
 cariche e le navi a doppio scafo conformemente ai numeri 9.1.0.80 a 9.1.0.99 e 9.3.2
-a 9.3.2.99 ADN31.
+a 9.3.2.99 ADN33.
 2 Se
 
 il livello d’acqua raggiunge o supera i 7,00 m al limnimetro di BasileaRheinhalle, le navi e i convogli spinti da un solo motore devono munirsi d’un rimorchio di rinforzo per poter navigare sulla sezione del Reno compresa tra i ponti «Mittlere Rheinbrücke» e «Eisenbahnbrücke» a Basilea. Le navi utilizzate come rimorchio di rinforzo devono essere spinte da più motori.
 
 3 Secondo il capoverso 2 sono dispensati dal rimorchio di rinforzo le navi che non
-
 sono cariche, le motonavi e motocisterne a un solo motore nonché i convogli spinti,
 a condizione che essi abbiano a disposizione una potenza motrice di 1,47 kW per
 tonnellata di carico.
+
+31
+32
+33
+
+RS 0.747.208
+RS 747.224.111
+RS 0.747.208
+
+9
+
+747.224.211
 Art. 10bis
 
-Prescrizioni supplementari sulla sezione compresa tra il ponte
-«Mittlere Rheinbrücke» e l’avamporto a valle della conca di Birsfelden
+Navigazione
 
-1 Nel caso in cui la parte II del regolamento del 2 giugno 201032 concernente il
+Prescrizioni supplementari sulla sezione compresa tra il ponte
+«Mittlere Rheinbrücke» e l’avamporto a valle della conca di
+Birsfelden
+
+1 Nel caso in cui la parte II del regolamento del 2 giugno 201034 concernente il
 
 personale di navigazione sul Reno prescriva un equipaggio minimo di due persone
 per le navi, la seconda persona deve trovarsi nella timoneria in caso di navigazione
 ascendente o discendente sulla sezione del Reno compresa tra il ponte «Mittlere
 Rheinbrücke» e l’avamporto a valle della conca di Birsfelden.
-2 Nel caso in cui la parte II del regolamento del 2 giugno 2010 concernente il perso-
+2 Sulle navi per le quali la parte II del regolamento del 2 giugno 2010 concernente il
 
-nale di navigazione sul Reno prescriva un equipaggio minimo di più di due persone
-per le navi, una seconda persona deve trovarsi nella timoneria e una terza nel posto
-di ormeggio in caso di navigazione ascendente o discendente sulla sezione del Reno
-compresa tra il ponte «Mittlere Rheinbrücke» e l’avamporto a valle della conca di
-Birsfelden.
+personale di navigazione sul Reno prescrive un equipaggio minimo comprendente
+più di due persone, una seconda persona deve trovarsi nella timoneria e una terza
+persona al posto di ormeggio, sia in direzione ascendente sia discendente, sulla
+sezione del Reno compresa tra il ponte «Mittlere Rheinbrücke» e l’avamporto a
+valle della conca di Birsfelden; la terza persona funge da vedetta ed è collegata con
+il conduttore del battello o del convoglio tramite interfono.
 3 In questo contesto, i titolari d’una patente del Reno superiore, che sono ricono-
 
 sciuti come piloti dalle competenti autorità, non sono considerati membri dell’equipaggio minimo.
@@ -580,41 +641,40 @@ Art. 11
 Restrizioni alla navigazione
 
 1 La navigazione in direzione ascendente è permessa soltanto tra le ore 5 e le ore 22.
-
-30
-31
-32
-
-RS 747.224.111
-RS 0.747.208
-RS 747.224.121
-
-9
-
-747.224.211
-
-Navigazione sul Reno
-
 2 La navigazione in direzione discendente è permessa soltanto tra le ore 5 e le ore 22
 
 alle navi, ai convogli spinti e alle navi accoppiate la cui lunghezza massima è di
 110 m, se il livello dell’acqua al limnimetro di Basilea-Rheinhalle non supera i
 6,50 m. L’autorità competente può concedere deroghe.
+
 3 Se il livello dell’acqua al limnimetro di Basilea-Rheinhalle supera i 6,50 m, la
 
 navigazione in direzione discendente è permessa solo mezz’ora prima del sorgere
 fino a mezz’ora dopo il calar del sole.
+
 4 In casi eccezionali e di bisogno accertato, l’autorità competente può concedere
 
 deroghe alle restrizioni alla navigazione di cui ai capoversi 1–3.
+
 5 Le restrizioni alla navigazione di cui ai capoversi 1–3 non si applicano alle navi
 
 che effettuano escursioni giornaliere, ai rimorchiatori e ai rimorchiatori a spinta che
 navigano senza unità rimorchiate e alle imbarcazioni minute.
 
+34
+
+10
+
+Non pubblicato nella RU (vedi RS 747.224.121).
+
+Applicazione delle prescrizioni di polizia per la navigazione sulla
+sezione del Reno tra Basilea e Rheinfelden. O del DATEC
+
+747.224.211
+
 Sezione 3:
-Prescrizioni particolari per gli impianti di navigazione nelle conche
-di Birsfelden e di Augst
+Prescrizioni particolari per gli impianti di navigazione nelle conche di
+Birsfelden e di Augst
 Art. 12
 
 Regole di navigazione negli avamporti delle conche
@@ -625,8 +685,11 @@ Augst si tratta della via d’acqua compresa tra l’imbocco dell’Ergolz e la 
 monte della conca nonché della via d’acqua compresa tra il canale di fuga dalla
 porta a valle della conca fino al suo imbocco).
 2 Le navi che escono dagli avamporti delle conche hanno la precedenza.
-3 Se una luce rossa è accesa in direzione ascendente al km 162,13 sull’isola di trasbordo di idrocarburi situata sulla riva sinistra del Reno, è vietata l’entrata a tutte le
+3 Se una luce rossa è accesa in direzione ascendente al km 162,13 sull’isola di tra-
+
+sbordo di idrocarburi situata sulla riva sinistra del Reno, è vietata l’entrata a tutte le
 navi nell’avamporto a monte della conca di Birsfelden.
+
 4 Se una luce rossa è accesa in direzione ascendente al km 154,86 presso l’impianto
 
 di segnalamento situato sulla riva sinistra a monte dell’imbocco dell’Ergolz, è vietata l’entrata a tutte le navi nell’avamporto a monte della conca di Augst.
@@ -639,30 +702,18 @@ Rotta da seguire a monte della conca di Birsfelden
 devono tenere la riva destra dell’idrovia.
 2 L’inizio della sezione in cui è prescritta la rotta da seguire è indicata presso la testa
 
-a monte della conca di Birsfelden mediante la segnaletica dell’idrovia B. 3 a (allegato 7) del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199333.
+a monte della conca di Birsfelden mediante la segnaletica dell’idrovia B. 3 a (allegato 7) del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199335.
 3 La fine della sezione in cui è prescritta la rotta da seguire è indicata sulla riva
 
 destra del Reno al km 162,00 mediante la segnaletica dell’idrovia E. 11 (allegato 7)
 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 1993.
-33
-
-10
-
-RS 747.224.111
-
-Messa in vigore del regolamento di polizia
-per la navigazione sul Reno tra Basilea e Rheinfelden
-
-747.224.211
-
 4 Le navi ascendenti che escono dalla conca di Birsfelden devono assicurarsi che
-
 nessuna nave discendente risulti disturbata dalla loro manovra, prima di dirigersi
 verso gli impianti di trasbordo situati sulla parte sinistra del Reno.
 5 I capoversi 1 e 4 non sono applicabili alle navi ascendenti che intendono accostare
+
 agli impianti di trasbordo situati nella zona delle gru vicino all’uscita dell’avamporto
 a monte della conca.
-
 Art. 14
 
 Rotta da seguire a monte della conca di Augst
@@ -670,15 +721,26 @@ Rotta da seguire a monte della conca di Augst
 1 Dopo l’uscita dalla conca di Augst fino al km 154,46 (traghetti Herten-Kaiser-
 
 augst), le navi ascendenti devono tenere la riva destra dell’idrovia.
+
 2 L’inizio della sezione in cui è prescritta la rotta da seguire è indicata presso la testa
 
 a monte della conca di Augst mediante la segnaletica dell’idrovia B. 3 a (allegato 7)
-del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199334.
+del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199336.
+35
+
+RS 747.224.111
+
+11
+
+747.224.211
+
+Navigazione
+
 3 La fine della sezione in cui è prescritta la rotta da seguire è indicata sulla riva
 
 destra del Reno al km 154,46 (pontile traghetti) mediante la segnaletica dell’idrovia
 E. 11 (allegato 7) del regolamento di polizia per la navigazione sul Reno del
-1° dicembre 199335.
+1° dicembre 199337.
 Art. 15
 
 Durata di esercizio delle conche
@@ -704,26 +766,14 @@ essere annunciate al capo della conca entro le ore 19 al più tardi.
 3 Se il viaggio in vista della concata annunciata non ha luogo o è interrotto, l’annun-
 
 cio deve essere immediatamente annullato.
-
-34
-35
-
-RS 747.224.111
-RS 747.224.111
-
-11
-
-747.224.211
 Art. 17
-
-Navigazione sul Reno
 
 Stazionamento negli avamporti delle conche
 
 1 Le navi possono accostare o stazionare all’interno degli avamporti della conca di
 
-Birsfelden soltanto con l’autorizzazione del capo della conca; la ripresa della rotta
-deve essere segnalata al capo della conca, precisando l’ora della partenza.
+Birsfelden soltanto con l’autorizzazione del capo della conca; la ripresa della navigazione deve essere segnalata al capo della conca, precisando l’ora della partenza.
+
 2 L’accostamento e lo stazionamento delle navi all’interno degli avamporti di Augst
 
 è vietato. Da questo divieto sono escluse:
@@ -745,7 +795,21 @@ a valle.
 3 Negli avamporti delle conche di Birsfelden e di Augst è vietato fare uso dei mezzi
 
 di propulsione meccanica delle navi ormeggiate.
+
+36
+37
+
+12
+
+RS 747.224.111
+RS 747.224.111
+
+Applicazione delle prescrizioni di polizia per la navigazione sulla
+sezione del Reno tra Basilea e Rheinfelden. O del DATEC
+
 Art. 18
+
+747.224.211
 
 Sezioni chiuse alla navigazione
 
@@ -775,15 +839,7 @@ La seguente area di stazionamento è assegnata alle navi che sono tenute ad issa
 segnale conformemente all’articolo 3.14 numero 1 del regolamento di polizia per la
 navigazione sul Reno del 1° dicembre 1993:
 Area di stazionamento «Waldhaus», sulla riva sinistra, dal km 161,10 al km 161,25.
-
-12
-
-Messa in vigore del regolamento di polizia
-per la navigazione sul Reno tra Basilea e Rheinfelden
-
 Art. 22
-
-747.224.211
 
 Disposizione delle navi sulle aree di stazionamento e presso gli
 impianti di trasbordo
@@ -792,21 +848,28 @@ Se il livello dell’acqua supera i 7,90 m al limnimetro di Basilea-Rheinhalle, 
 la distesa della rada possono stazionare solo tre navi una di fianco all’altra.
 Art. 23
 
-Disposizione delle navi all’isola di trasbordo di idrocarburi
-al km 160,38 e al km 162,13, riva sinistra
+Disposizione delle navi all’isola di trasbordo di idrocarburi al km
+160,38 e al km 162,13, riva sinistra
 
 1 Agli impianti di trasbordo di idrocarburi situati sulla riva sinistra al km 160,38 e al
 
 km 162,13, le navi cisterna non possono stazionare su più di una larghezza. Per
 stazionare su due larghezze, è richiesta un’autorizzazione speciale rilasciata dai Porti
 Renani Svizzeri.
+
 2 Alle isole di trasbordo al km 160,38 e al km 162,13, tanto dalla parte della riva che
 
 dalla parte del fiume, le navi cisterna non possono in alcun caso stazionare a più di
 una larghezza. Finché ad uno degli impianti di trasbordo di idrocarburi situati sulla
 riva di cui al capoverso 1 le navi cisterna stazionano a due, lo stazionamento a
 quest’isola di trasbordo lato terra è proibito per qualsiasi nave.
+
+13
+
+747.224.211
 Art. 24
+
+Navigazione
 
 Impianto di trasbordo all’imbocco dell’avamporto a monte della
 conca di Birsfelden, riva sinistra
@@ -814,14 +877,9 @@ conca di Birsfelden, riva sinistra
 1 All’impianto di trasbordo all’imbocco dell’avamporto a monte della conca di Birs-
 
 felden, le navi possono stazionare soltanto ad una larghezza.
+
 2 A questo impianto di trasbordo, le navi devono accostare con la prua rivolta a
 
 monte.
 
-13
-
-747.224.211
-
 14
-
-Navigazione sul Reno
