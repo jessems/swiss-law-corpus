@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "147.11"
 title: "Dienstordnung der Landeskanzlei"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/12235/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/221807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3074"
 format: "pdf"
 ---
@@ -15,11 +15,9 @@ format: "pdf"
 
 Dienstordnung
 der Landeskanzlei
-Vom 3. März 2015 (Stand 1. Januar 2018)
+Vom 3. März 2015 (Stand 1. April 2018)
 Der Landschreiber des Kantons Basel-Landschaft,
-gestützt auf § 15 Absatz 1 des Gesetzes vom 28. September 2017 1) über die
-Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft,
-RVOG BL), *
+gestützt auf § 15 Abs. 1 des Gesetzes über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) vom 28. September 20171), *
 erlässt folgende Dienstordnung der Landeskanzlei:
 § 1
 Gliederung
@@ -33,12 +31,13 @@ dem Staatsarchiv, das eine Dienststelle der Landeskanzlei ist.
 Die Landeskanzlei wird vom Landschreiber oder der Landschreiberin geleitet.
 Die Stellvertretung obliegt dem 2. Landschreiber oder der 2. Landschreiberin.
 3
-Die Aufsicht über die Landeskanzlei übt das Regierungspräsidium aus.
+Die Aufsicht über die Landeskanzlei übt ein durch die Geschäftsleitung des
+Landrats auf Antrag des Regierungsrats für die Dauer von 1 Legislaturperiode
+bezeichnetes Regierungsratsmitglied aus. *
 § 2
 Organisation
 1
-Die Organisation der Landeskanzlei ist Aufgabe der Leitung und wird in einem
-Organigramm abgebildet.
+Die Organisation der Landeskanzlei ist Aufgabe der Leitung und wird in einem Organigramm abgebildet.
 2
 Zur Regelung der Aufgaben und Leistungen des Staatsarchivs erlässt die Leitung der Landeskanzlei eine Dienstordnung. Diese ist vom Regierungsrat zu
 genehmigen.
@@ -51,12 +50,8 @@ a.
 Die Vorbereitung der Sitzungen und die Protokollführung,
 b.
 den Weibeldienst während der Sitzungen,
-c.
-die Führung einer Kontrolle über die hängigen Geschäfte, Eingaben und
-Aufträge,
-d.
-Informations- und Dokumentationsdienste,
-1) GS 2017.083, SGS 140
+
+1) SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -66,10 +61,16 @@ GS 2015.012
 
 147.11
 
-e.
+c.
 
+die Führung einer Kontrolle über die hängigen Geschäfte, Eingaben und
+Aufträge,
+d.
+Informations- und Dokumentationsdienste,
+e.
 die Beratung des Landratspräsidiums, der leitenden Organe und der
-Kommissionspräsidien des Landrates sowie des Regierungsrates in Fragen der Planung, der Organisation und der Geschäftsführung sowie hinsichtlich der Kommunikation einschliesslich der Öffentlichkeitsarbeit,
+Kommissionspräsidien des Landrats sowie des Regierungsrats in Fragen
+der Planung, der Organisation und der Geschäftsführung sowie hinsichtlich der Kommunikation einschliesslich der Öffentlichkeitsarbeit,
 f.
 die Organisation besonderer Anlässe,
 g.
@@ -87,12 +88,12 @@ Die Beratung der kantonalen Verwaltung in gesetzestechnischer und redaktioneller
 b.
 die Kontrolle des Mitberichtsverfahrens,
 c.
-die Herausgabe der Gesetzessammlungen und des Amtsblattes in geeigneter Form,
+die Herausgabe der Gesetzessammlungen und des Amtsblatts in geeigneter Form,
 d.
-die Herausgabe eines internen Informationsmediums für die kantonalen
+die Herausgabe eines internen Informationsmediums für die kantonale
 Verwaltung,
 e.
-die Pflege und Weiterentwicklung des Internet-Auftritts des Kantons,
+die Pflege und Weiterentwicklung des Internetauftritts des Kantons,
 f.
 die Federführung und Koordination von E-Government.
 3
@@ -104,9 +105,9 @@ b.
 die Koordination, Beratung und Unterstützung in der Interessenvertretung
 des Kantons gegenüber dem Bund,
 c.
-die Führung des Sekretariates der Nordwestschweizer Regierungskonferenz,
+die Führung des Sekretariats der Nordwestschweizer Regierungskonferenz,
 d.
-die Führung des Sekretariates der Interparlamentarischen Konferenz der
+die Führung des Sekretariats der Interparlamentarischen Konferenz der
 Nordwestschweiz,
 e.
 die Führung der Sekretariate interparlamentarischer Kommissionen.
@@ -119,11 +120,6 @@ stehenden Geschäfte,
 b.
 die Vorbereitung und Durchführung der eidgenössischen und kantonalen
 Wahlen und Abstimmungen,
-c.
-die Antragstellung zu allen Sachgeschäften betreffend Wahlen und Abstimmungen einschliesslich Stimmrechtsbeschwerden nach dem Gesetz
-über die politischen Rechte1).
-1) GS 27.820, SGS 120
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.012
@@ -132,10 +128,15 @@ GS 2015.012
 
 147.11
 
+c.
+
+die Antragstellung zu allen Sachgeschäften betreffend Wahlen und Abstimmungen einschliesslich Stimmrechtsbeschwerden nach dem Gesetz
+über die politischen Rechte2).
+5
 Die Landeskanzlei übernimmt folgende weiteren Aufgaben:
 a.
 Die Umsetzung des Öffentlichkeitsprinzips für die Belange des Regierungsrats sowie die weiteren Pflichten, die ihr in der Informations- und
-Datenschutzverordnung2) übertragen werden,
+Datenschutzverordnung3) übertragen werden,
 b.
 die Führung des Rechnungs- und des Personalwesens der Finanzkontrolle, des Ombudsman und der Aufsichtsstelle Datenschutz,
 c.
@@ -145,9 +146,24 @@ die Ordnung der Nutzung und der Vermietung von Räumlichkeiten im Regierungsgeb�
 e.
 weitere Aufgaben, die ihr in Gesetzen, Verordnungen und mit besonderen
 Beschlüssen zugewiesen werden.
-5
+§ 4*
+Unterschriftenregelung
+1
+Für die Landeskanzlei gilt folgende Unterschriftenregelung:
+a.
+Die Unterzeichnung von Dokumenten aller Art erfolgt im Allgemeinen gemäss Stellenbeschreibung resp. Organigramm.
+b.
+Alle Schreiben an Dritte, welche verpflichtenden oder verfügenden Charakter haben, werden von der sachlich zuständigen Person sowie von der
+ihr vorgesetzten Person oder der Landschreiberin bzw. dem Landschreiber oder ihrer bzw. seiner Stellvertretung mit Doppelunterschrift unterzeichnet.
+c.
+Routinemitteilungen werden einzig von der sachbearbeitenden Person
+unterschrieben.
+d.
+Über die Unterschriftenregelung der Lernenden entscheiden die direkten
+Vorgesetzten im Einzelfall.
 
-2) GS 37.1185, SGS 162.11
+2) SGS 120
+3) SGS 162.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -157,8 +173,8 @@ GS 2015.012
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -187,6 +203,26 @@ Ingress
 geändert
 
 GS 2017.086
+
+20.03.2018
+
+01.04.2018
+
+§ 1 Abs. 3
+
+geändert
+
+GS 2018.021
+
+20.03.2018
+
+01.04.2018
+
+§4
+
+eingefügt
+
+GS 2018.021
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -199,7 +235,7 @@ GS 2015.012
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -226,6 +262,26 @@ Ingress
 geändert
 
 GS 2017.086
+
+§ 1 Abs. 3
+
+20.03.2018
+
+01.04.2018
+
+geändert
+
+GS 2018.021
+
+§4
+
+20.03.2018
+
+01.04.2018
+
+eingefügt
+
+GS 2018.021
 
 * Änderungstabellen am Schluss des Erlasses
 
