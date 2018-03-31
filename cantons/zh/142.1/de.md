@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "142.1"
 title: "Gesetz über das Meldewesen und die Einwohnerregister"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/142.1-091.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/142.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24005"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -208,7 +208,7 @@ Der Regierungsrat regelt in einer Verordnung die Umsetzung der Datenlieferung an
 
 <sup>3</sup> Die Gemeinden melden dem Kanton die Daten und deren Änderungen über eine elektronische Schnittstelle.
 
-###### § 23 Datenbekanntgabe – a. Bezüger
+###### § 23[^7] Datenbekanntgabe – a. Bezüger
 
 <sup>1</sup> Die folgenden öffentlichen Organe (Datenbezüger) rufen die Daten nach § 22 Abs. 1 elektronisch aus der KEP ab und können sich Datenänderungen melden lassen, soweit es für die Erfüllung ihrer gesetzlichen Aufgaben nötig ist:
 
@@ -216,16 +216,18 @@ Der Regierungsrat regelt in einer Verordnung die Umsetzung der Datenlieferung an
 - b. Behörden und Verwaltung des Kantons sowie die kommunale Polizei,
 - c. Organisationen und Personen des öffentlichen und privaten Rechts, soweit sie vom Kanton mit der Erfüllung öffentlicher Aufgaben betraut sind.
 
-<sup>2</sup> Datenbezüger nach Abs. 1 lit. a, die Aufgaben für mehrere Gemeinden erfüllen, und Datenbezüger nach lit. b sind verpflichtet, die Daten aus der KEP abzurufen.
+<sup>2</sup> Die kantonalen kirchlichen Körperschaften gemäss Kirchengesetz vom 9. Juli 2007[^8] und die anerkannten jüdischen Gemeinden gemäss Gesetz über die anerkannten jüdischen Gemeinden vom 9. Juli 2007[^9] rufen die Daten nach § 22 Abs. 1 elektronisch aus der KEP ab, soweit es für die Erfassung ihrer Mitglieder nötig ist.
 
-<sup>3</sup> Der Regierungsrat bezeichnet in einer Verordnung:
+<sup>3</sup> Datenbezüger nach Abs. 1 lit. a, die Aufgaben für mehrere Gemeinden erfüllen, und Datenbezüger nach Abs. 1 lit. b und Abs. 2 sind verpflichtet, die Daten aus der KEP abzurufen.
+
+<sup>4</sup> Der Regierungsrat bezeichnet in einer Verordnung:
 
 - a. die Bezüger von denjenigen Daten, bei denen nach § 3 IDG allein aufgrund ihrer Bedeutung eine besondere Gefahr der Persönlichkeitsverletzung besteht,
 - b. die von diesen Bezügern bezogenen Datenkategorien.
 
-<sup>4</sup> Die für das Meldewesen und die Einwohnerregister zuständige Direktion (Direktion) führt eine Liste sämtlicher Datenbezüger und der von ihnen bezogenen Datenkategorien.
+<sup>5</sup> Die für das Meldewesen und die Einwohnerregister zuständige Direktion (Direktion) führt eine Liste sämtlicher Datenbezüger und der von ihnen bezogenen Datenkategorien.
 
-<sup>5</sup> Die Datenbekanntgabe wird protokolliert.
+<sup>6</sup> Die Datenbekanntgabe wird protokolliert.
 
 ###### § 24 b. Datenverknüpfung
 
@@ -293,9 +295,9 @@ Der Regierungsrat regelt folgende Bereiche in einer Verordnung:
 - b. die Standardisierung der technischen Schnittstellen zu den Einwohnerregistern und den Datentransport in die KEP,
 - c. Ausnahmen von der Pflicht oder dem Recht zum Datenbezug aus der KEP.
 
-###### § 33 Übergangsbestimmung
+###### § 33[^7] Übergangsbestimmung
 
-Die Datenbezüger nach § 23 Abs. 2 sind erst fünf Jahre nach Inkrafttreten des Gesetzes zum Bezug der Daten aus der KEP verpflichtet.
+Die Datenbezüger nach § 23 Abs. 2 und 3 sind erst fünf Jahre nach Inkrafttreten des Gesetzes zum Bezug der Daten aus der KEP verpflichtet.
 
 ###### § 34 Änderung des geltenden Rechts
 
@@ -305,13 +307,13 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- 1. Das Gemeindegesetz vom 6. Juni 1926[^7]: . . .[^8]
-- 2. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^9]: . . .[^8]
-- 3. Das Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^10]: . . .[^8]
-- 4. Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 2011[^11]: . . .[^8]
-- 5. Das Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012[^12]: . . .[^8]
-- 6. Das Polizeigesetz vom 23. April 2007[^13]: . . .[^8]
-- 7. Das Steuergesetz vom 8. Juni 1997[^14]: . . .[^8]
+- 1. Das Gemeindegesetz vom 6. Juni 1926[^10]: . . .[^11]
+- 2. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^12]: . . .[^11]
+- 3. Das Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^13]: . . .[^11]
+- 4. Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 2011[^14]: . . .[^11]
+- 5. Das Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012[^15]: . . .[^11]
+- 6. Das Polizeigesetz vom 23. April 2007[^16]: . . .[^11]
+- 7. Das Steuergesetz vom 8. Juni 1997[^17]: . . .[^11]
 
 [^1]: OS 70, 407.
 [^2]: Inkrafttreten: 1. Januar 2016 (OS 70, 415).
@@ -319,11 +321,14 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^4]: SR 431.021.
 [^5]: SR 431.02.
 [^6]: LS 170.4.
-[^7]: LS 131.1.
-[^8]: Text siehe OS 70, 407.
-[^9]: LS 175.2.
-[^10]: LS 211.1.
-[^11]: LS 230.
-[^12]: LS 232.3.
-[^13]: LS 550.1.
-[^14]: LS 631.1.
+[^7]: Fassung gemäss Kirchengesetz vom 28. August 2017 (OS 73, 117; ABl 2016-09-23). In Kraft seit 1. April 2018.
+[^8]: LS 180.1.
+[^9]: LS 184.1.
+[^10]: LS 131.1.
+[^11]: Text siehe OS 70, 407.
+[^12]: LS 175.2.
+[^13]: LS 211.1.
+[^14]: LS 230.
+[^15]: LS 232.3.
+[^16]: LS 550.1.
+[^17]: LS 631.1.
