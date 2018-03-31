@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Verordnung des BBL vom 10. September 2014 über die Bezeichnung von europäischen Durchführungsrechtsakten und delegierten Rechtsakten betreffend Bauprodukte"
 lang: "de"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20171115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20171115-de-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20180401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BBL
 über die Bezeichnung von europäischen
 Durchführungsrechtsakten und delegierten Rechtsakten
 betreffend Bauprodukte
-vom 10. September 2014 (Stand am 15. November 2017)
+vom 10. September 2014 (Stand am 1. April 2018)
 
 Das Bundesamt für Bauten und Logistik (BBL),
 nach Anhörung des Staatssekretariats für Wirtschaft
@@ -87,8 +87,7 @@ Anhang 29
 
 Durchführungsrechtsakte und delegierte Rechtsakte
 der Europäischen Union gemäss Verordnung (EU) Nr. 305/2011
-Die nachfolgenden Durchführungsrechtsakte gelten als Ausführungsbestimmungen
-nach Artikel 35 Absatz 3 BauPG10.
+Die nachfolgenden Rechtsakte gelten als Ausführungsbestimmungen nach Artikel 35 Absatz 3 BauPG10.
 Kategorie
 
 Erlass der Europäischen Union
@@ -131,6 +130,15 @@ Einordnung von Bauprodukten
 ohne Prüfung in bestimmte Leistungsstufen oder -klassen
 (Art. 3 Bst. b BauPV)
 
+Delegierte Verordnung (EU) 2017/2293 der Kommission
+vom 3. August 2017 über die Bedingungen für die ohne
+Prüfung erfolgende Klassifizierung von Brettsperrholzprodukten, für die die harmonisierte Norm EN 16351 gilt,
+und von Furnierschichtholzprodukten, für die die harmonisierte Norm EN 14374 gilt, in Bezug auf ihr Brandverhalten, ABl L 329 vom 13.12.2017, S. 1.
+
+Einordnung von Bauprodukten
+ohne Prüfung in bestimmte Leistungsstufen oder -klassen
+(Art. 3 Bst. b BauPV)
+
 Delegierte Verordnung (EU) 2017/1228 der Kommission
 vom 20. März 2017 über die Bedingungen für die die ohne
 Prüfung erfolgende Klassifizierung von Aussen- und
@@ -139,22 +147,11 @@ harmonisierte Norm EN 15824 gilt, und von Putzmörtel,
 für die harmonisierte Norm EN 998-1 gilt, in Bezug auf ihr
 Brandverhalten, ABl L 177 vom 8.7.2017, S. 4.
 
-Einordnung von Bauprodukten
-ohne Prüfung in bestimmte Leistungsstufen oder -klassen
-(Art. 3 Bst. b BauPV)
-
-Delegierte Verordnung (EU) 2017/1227 der Kommission
-vom 20. März 2017 über die Bedingungen für die ohne
-Prüfung erfolgende Klassifizierung von Brettschichtholzprodukten, für die die harmonisierte Norm EN 14080 gilt,
-und von keilgezinkten Vollholzprodukten für tragende
-Zwecke, für die die harmonisierte Norm EN 15497 gilt, in
-Bezug auf ihr Brandverhalten und zur Änderung der Entscheidung 2005/610/EG, ABl L 177 vom 8.7.2017, S. 1.
-
 9
 10
 
-Ursprünglich: Anhang. Fassung gemäss Ziff. I der V des BBL vom 13. Okt. 2017, in
-Kraft seit 15. Nov. 2017 (AS 2017 5873).
+Ursprünglich: Anhang. Fassung gemäss Ziff. I der V des BBL vom 28. Febr. 2018, in
+Kraft seit 1. April 2018 (AS 2018 1113).
 SR 933.0
 
 3
@@ -166,6 +163,17 @@ Baugewerbe
 Kategorie
 
 Erlass der Europäischen Union
+
+Einordnung von Bauprodukten
+ohne Prüfung in bestimmte Leistungsstufen oder -klassen
+(Art. 3 Bst. b BauPV)
+
+Delegierte Verordnung (EU) 2017/1227 der Kommission
+vom 20. März 2017 über die Bedingungen für die ohne
+Prüfung erfolgende Klassifizierung von Brettschichtholzprodukten, für die die harmonisierte Norm EN 14080 gilt,
+und von keilgezinkten Vollholzprodukten für tragende
+Zwecke, für die die harmonisierte Norm EN 15497 gilt, in
+Bezug auf ihr Brandverhalten und zur Änderung der Entscheidung 2005/610/EG, ABl L 177 vom 8.7.2017, S. 1.
 
 Einordnung von Bauprodukten
 ohne Prüfung in bestimmte Leistungsstufen oder -klassen
@@ -200,8 +208,8 @@ sie für Wand- und Deckenbekleidungen verwendet werden,
 ABl. L 349 vom 5.12.2014, S. 25.
 
 Festlegung der für Bauprodukte
-bzw. Familien von Bauprodukten oder für ein bestimmtes wesentliches Merkmal anzuwendenden Systeme zur Bewertung und Überprüfung
-der Leistungsbeständigkeit
+bzw. Familien von Bauprodukten oder für ein bestimmtes
+wesentliches Merkmal anzuwendenden Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit
 (Art. 4 Abs. 2 BauPV)
 
 Delegierter Beschluss (EU) 2015/1959 der Kommission
@@ -212,8 +220,8 @@ Europäischen Parlaments und des Rates, ABl L 284 vom
 30.10.2015, S. 184.
 
 Festlegung der für Bauprodukte
-bzw. Familien von Bauprodukten oder für ein bestimmtes wesentliches Merkmal anzuwendenden Systeme zur Bewertung und Überprüfung
-der Leistungsbeständigkeit
+bzw. Familien von Bauprodukten oder für ein bestimmtes
+wesentliches Merkmal anzuwendenden Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit
 (Art. 4 Abs. 2 BauPV)
 
 Delegierter Beschluss (EU) 2015/1958 der Kommission
@@ -222,18 +230,6 @@ Geosynthetics und verwandten Produkten im Einklang mit
 der Verordnung (EU) Nr. 305/2011 des Europäischen
 Parlaments und des Rates, ABl L 284 vom 30.10.2015,
 S. 181.
-
-Festlegung der für Bauprodukte
-bzw. Familien von Bauprodukten oder für ein bestimmtes wesentliches Merkmal anzuwendenden Systeme zur Bewertung und Überprüfung
-der Leistungsbeständigkeit
-(Art. 4 Abs. 2 BauPV)
-
-Delegierter Beschluss (EU) 2015/1936 der Kommission
-vom 8. Juli 2015 über die anwendbaren Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit von
-Belüftungskanälen und -rohren zur Belüftung im Einklang
-mit der Verordnung (EU) Nr. 305/2011 des Europäischen
-Parlaments und des Rates, ABl. L 282 vom 28.10.2015,
-S. 34.
 
 4
 
@@ -246,20 +242,32 @@ Kategorie
 
 Erlass der Europäischen Union
 
+Festlegung der für Bauprodukte
+bzw. Familien von Bauprodukten oder für ein bestimmtes
+wesentliches Merkmal anzuwendenden Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit
+(Art. 4 Abs. 2 BauPV)
+
+Delegierter Beschluss (EU) 2015/1936 der Kommission
+vom 8. Juli 2015 über die anwendbaren Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit von
+Belüftungskanälen und -rohren zur Belüftung im Einklang
+mit der Verordnung (EU) Nr. 305/2011 des Europäischen
+Parlaments und des Rates, ABl. L 282 vom 28.10.2015,
+S. 34.
+
 Bedingungen für die Zurverfügungstellung einer Leistungserklärung von Bauprodukten
 auf einer Webseite
 (Art. 9 Abs. 4 Bst. a BauPV)
 
-Delegierte Verordnung (EU) Nr. 157/2014 der Kommission
-vom 30. Oktober 2013 über die Bedingungen für die
-Zurverfügungstellung einer Leistungserklärung
-von Bauprodukten auf einer Website, ABl. L 52 vom
-21.2.2014, S. 1.
+Delegierte Verordnung (EU) Nr. 157/2014 der Kommission vom 30. Oktober 2013 über die Bedingungen für die
+Zurverfügungstellung einer Leistungserklärung von Bauprodukten auf einer Website, ABl. L 52 vom 21.2.2014,
+S. 1.
 
-Festlegung des Formates von
-Durchführungsverordnung (EU) Nr. 1062/2013 der KomEuropäischen Technischen Bewer- mission vom 30. Oktober 2013 über das Format der Eurotungen
-päischen Technischen Bewertung für Bauprodukte,
+Festlegung des Formates
+von Europäischen Technischen
+Bewertungen
 (Art. 20 Abs. 2 BauPV)
+
+Durchführungsverordnung (EU) Nr. 1062/2013 der Kommission vom 30. Oktober 2013 über das Format der Europäischen Technischen Bewertung für Bauprodukte,
 ABl. L 289 vom 31.10.2013, S. 42.
 
 5
