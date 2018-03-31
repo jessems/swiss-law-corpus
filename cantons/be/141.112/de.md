@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128957/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/128962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die politischen Rechte (PRV)
-vom 04.09.2013 (Stand 01.01.2014)
+vom 04.09.2013 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 2, Artikel 27 Absatz 5, Artikel 35 Absatz 4, Artikel
@@ -738,12 +738,16 @@ Art. 48
 Wahl- und Abstimmungsmaterial
 1. Herstellung
 1
-Die Unterlagen gemäss Artikel 45 Buchstaben a bis e PRG werden vom
-Kanton, das Antwort- und das Stimmcouvert gemäss Artikel 45 Buchstabe f
-PRG werden von den Gemeinden zur Verfügung gestellt.
+Der Kanton stellt den Gemeinden das Papier sowie eine Vorlage zur Produktion der Stimmrechtsausweise zur Verfügung. Die Gemeinden drucken die
+Stimmrechtsausweise. *
 2
 
 Die Gemeinden können die Stimmrechtsausweise auf eigene Kosten herstellen.
+3
+
+Die Unterlagen gemäss Artikel 45 Buchstaben b bis e PRG werden vom
+Kanton, das Antwort- und das Stimmcouvert gemäss Artikel 45 Buchstabe f
+PRG werden von den Gemeinden zur Verfügung gestellt. *
 Art. 49
 
 2. Druck der Wahlzettel für die Wahl des Grossen Rates und des
@@ -1069,26 +1073,36 @@ Beschluss
 04.09.2013
 11.12.2013
 11.12.2013
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.11.2013
 01.01.2014
 01.01.2014
+01.04.2018
+01.04.2018
 
 Element
 Erlass
 Art. 3 Abs. 2, d
 Art. 5
+Art. 48 Abs. 1
+Art. 48 Abs. 3
 
 Änderung
 Erstfassung
 geändert
 aufgehoben
+geändert
+eingefügt
 
 BAG-Fundstelle
 13-71
 14-14
 14-14
+18-007
+18-007
 
 23
 
@@ -1099,23 +1113,33 @@ Element
 Erlass
 Art. 3 Abs. 2, d
 Art. 5
+Art. 48 Abs. 1
+Art. 48 Abs. 3
 
 Beschluss
 04.09.2013
 11.12.2013
 11.12.2013
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.11.2013
 01.01.2014
 01.01.2014
+01.04.2018
+01.04.2018
 
 Änderung
 Erstfassung
 geändert
 aufgehoben
+geändert
+eingefügt
 
 BAG-Fundstelle
 13-71
 14-14
 14-14
+18-007
+18-007
