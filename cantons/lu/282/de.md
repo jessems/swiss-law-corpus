@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/55240/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/237030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10398"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Verordnung
 Ausübung des Anwaltsberufes erforderlichen
 Prüfungen
 (APV)
-vom 16. Mai 2002 (Stand 1. Januar 2016)
+vom 16. Mai 2002 (Stand 1. April 2018)
 
 Das Obergericht des Kantons Luzern,
-gestützt auf die §§ 3 Absatz 4, 4, 19 und 20 des Gesetzes über das Anwaltspatent und die
-Parteivertretung (Anwaltsgesetz) vom 4. März 20021,
+gestützt auf die §§ 3 Absatz 4, 4, 19 und 20 des Gesetzes über das Anwaltspatent und
+die Parteivertretung (Anwaltsgesetz) vom 4. März 20021,
 beschliesst:
 
 1 Geltungsbereich und allgemeine Bestimmungen
@@ -71,17 +71,15 @@ Sie erteilt das Anwaltspatent.
 
 Allgemeine Verfahrensvorschriften
 Soweit diese Verordnung oder übergeordnetes Recht keine besonderen Vorschriften
-enthält, findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 2
-sinngemäss Anwendung.
+enthält, findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 19722 sinngemäss Anwendung.
 1
 
 2 Anwaltspraktikum
 § 4
 
 Zulassung
-Wer im Kanton Luzern ein Anwaltspraktikum absolvieren will, hat der Präsidentin oder
-dem Präsidenten der Prüfungskommission unter Angabe der vollständigen Personalien
-ein schriftliches Gesuch einzureichen. *
+Wer im Kanton Luzern ein Anwaltspraktikum absolvieren will, hat der Präsidentin
+oder dem Präsidenten der Prüfungskommission unter Angabe der vollständigen Personalien ein schriftliches Gesuch einzureichen. *
 1
 
 2
@@ -158,7 +156,7 @@ nach Absatz 1.
 § 9
 
 Praktikumsvertrag
-Für die bei Gerichten und anderen staatlichen Behörden auszubildenden Praktikantinnen und Praktikanten schliesst die Dienststelle Personal 3 schriftliche Verträge ab. In den
+Für die bei Gerichten und anderen staatlichen Behörden auszubildenden Praktikantinnen und Praktikanten schliesst die Dienststelle Personal3 schriftliche Verträge ab. In den
 Verträgen sind insbesondere die Arbeitszeit, die Probezeit, der Lohnanspruch, die Sozialzulagen, die Ferien, die Lohnfortzahlung und die Versicherungen zu regeln.
 1
 
@@ -276,8 +274,7 @@ Zum mündlichen Teil wird nur zugelassen, wer den schriftlichen Teil bestanden h
 § 16
 
 Anforderungen
-Die Kandidatinnen und Kandidaten haben sich in ausreichendem Mass über die theoretischen und die praktischen juristischen Kenntnisse auszuweisen. Die Prüfung ist
-grundsätzlich auf die Tätigkeit der Anwältin oder des Anwalts ausgerichtet.
+Die Kandidatinnen und Kandidaten haben sich in ausreichendem Mass über die theoretischen und die praktischen juristischen Kenntnisse auszuweisen. Die Prüfung ist grundsätzlich auf die Tätigkeit der Anwältin oder des Anwalts ausgerichtet.
 1
 
 2
@@ -301,7 +298,8 @@ Prüfungsfächer sind
 a.
 eidgenössisches und kantonales Privatrecht,
 b.
-eidgenössisches und kantonales Zivilprozess- und Schuldbetreibungs- und Konkursrecht,
+eidgenössisches und kantonales Zivilprozess- und Schuldbetreibungs- und
+Konkursrecht,
 c.
 eidgenössisches und kantonales Straf- und Strafprozessrecht,
 d.
@@ -403,6 +401,9 @@ Der mündliche Teil ist bestanden, wenn die Prüfung in jedem Fach als bestanden
 3
 
 Hat die Kandidatin oder der Kandidat den mündlichen Teil nicht bestanden, ist die gesamte mündliche Prüfung zu wiederholen.
+4
+
+Die Prüfungskommission kann eine Tonaufnahme anordnen. Sie gibt dies den anwesenden Personen vorgängig bekannt. *
 
 § 24
 
@@ -448,8 +449,7 @@ das Lösungs- oder Bewertungskonzept.
 § 27
 
 Patenterteilung
-Die Prüfungskommission erteilt das Anwaltspatent den Kandidatinnen und Kandidaten,
-welche die Anwaltsprüfung bestanden haben.
+Die Prüfungskommission erteilt das Anwaltspatent den Kandidatinnen und Kandidaten, welche die Anwaltsprüfung bestanden haben.
 1
 
 2
@@ -551,7 +551,8 @@ Das Gesuch um Zulassung kann jederzeit eingereicht werden.
 
 2
 
-Das Prüfungsgespräch findet in der Regel innert zweier Monate nach Vorliegen des Zulassungsentscheides statt. Die Prüfungsgebühr ist im Voraus zu bezahlen.
+Das Prüfungsgespräch findet in der Regel innert zweier Monate nach Vorliegen des
+Zulassungsentscheides statt. Die Prüfungsgebühr ist im Voraus zu bezahlen.
 
 § 35
 1
@@ -602,7 +603,9 @@ Verzichtet die Bewerberin oder der Bewerber auf die Durchführung des Prüfungsg
 § 38
 
 Weitere Gebühren und Kosten
-Für die übrigen in Anwendung dieser Verordnung erforderlichen Amtshandlungen richten sich die Kosten und Gebühren nach der Verordnung über die Kosten in Zivil-, Strafund verwaltungsgerichtlichen Verfahren (Justiz-Kostenverordnung) 6.
+Für die übrigen in Anwendung dieser Verordnung erforderlichen Amtshandlungen
+richten sich die Kosten und Gebühren nach der Verordnung über die Kosten in Zivil-,
+Straf- und verwaltungsgerichtlichen Verfahren (Justiz-Kostenverordnung)6.
 1
 
 7 Schlussbestimmungen
@@ -629,8 +632,7 @@ Fächer «eidgenössisches und kantonales Privatrecht» oder «eidgenössisches 
 kantonales Zivilprozessrecht sowie Schuldbetreibungs- und Konkursrecht» mit
 der Qualifikation «gut» oder besser bestanden, so muss die Klausurarbeit gemäss
 § 17 Absatz 1a und b nicht wiederholt werden, sofern die Arbeit der Kandidatin
-oder des Kandidaten im anderen Fach nach alter Prüfungsordnung mit
-«genügend» oder besser qualifiziert wurde.
+oder des Kandidaten im anderen Fach nach alter Prüfungsordnung mit «genügend» oder besser qualifiziert wurde.
 c.
 Hat die Kandidatin oder der Kandidat nach bisheriger Prüfungsordnung das Fach
 «eidgenössisches und kantonales Strafrecht und Strafprozessrecht» oder das Fach
@@ -651,7 +653,7 @@ Nr. 282
 
 11
 
-Die Verordnung über die Prüfung der Rechtsanwälte vom 17. Juni 19827 und das Reglement für die Anwaltsprüfungen im Kanton Luzern vom 5. August 1983 8 werden aufgehoben. Vorbehalten bleibt § 39.
+Die Verordnung über die Prüfung der Rechtsanwälte vom 17. Juni 19827 und das Reglement für die Anwaltsprüfungen im Kanton Luzern vom 5. August 19838 werden aufgehoben. Vorbehalten bleibt § 39.
 2
 
 7
@@ -674,6 +676,7 @@ Erlass
 § 14 Abs. 1
 § 14 Abs. 2
 § 20 Abs. 2
+§ 23 Abs. 4
 § 29 Abs. 1
 § 33 Abs. 1
 § 36 Abs. 1
@@ -687,6 +690,7 @@ Beschlussdatum
 23.03.2010
 23.03.2010
 23.03.2010
+12.03.2018
 14.12.2012
 14.12.2012
 12.10.2015
@@ -700,6 +704,7 @@ Inkrafttreten
 28.03.2010
 28.03.2010
 28.03.2010
+01.04.2018
 01.01.2013
 01.01.2013
 01.01.2016
@@ -713,6 +718,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -726,6 +732,7 @@ G 2012 429
 G 2010 59
 G 2010 59
 G 2010 59
+G 2018-020
 G 2012 429
 G 2012 429
 G 2015 247
@@ -747,6 +754,7 @@ Beschlussdatum
 14.12.2012
 14.12.2012
 12.10.2015
+12.03.2018
 
 Inkrafttreten
 01.06.2002
@@ -760,6 +768,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2016
+01.04.2018
 
 Element
 Erlass
@@ -773,6 +782,7 @@ Erlass
 § 29 Abs. 1
 § 33 Abs. 1
 § 36 Abs. 1
+§ 23 Abs. 4
 
 Änderung
 Erstfassung
@@ -786,6 +796,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 G 2002 155
@@ -799,3 +810,4 @@ G 2012 429
 G 2012 429
 G 2012 429
 G 2015 247
+G 2018-020
