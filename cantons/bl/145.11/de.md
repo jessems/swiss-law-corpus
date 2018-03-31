@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2099/show_as_json"
+version: "2018-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.01.2018)
+Vom 23.10.1984 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -330,11 +330,12 @@ beschliesst:
 <sup>2</sup> Die Polizei Basel-Landschaft gliedert sich wie folgt:
 
 - a. Leitung (Polizeikommandantin oder Polizeikommandant),
-- b. Hauptabteilung Sicherheit und Ordnung,
-- c. Hauptabteilung Kriminalitätsbekämpfung,
-- d. Hauptabteilung Verkehrssicherheit,
-- e. Support,
-- f. Human Resources.
+- b. \* Vizekommandantin oder Vizekommandant,
+- c. \* Sicherheitspolizei,
+- d. \* Kriminalpolizei,
+- e. \* Verkehrspolizei,
+- f. \* Planung und Einsatz,
+- g. \* Support.
 
 <sup>3</sup> Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet seine Stellvertreterin oder seinen Stellvertreter.
 
@@ -630,6 +631,12 @@ GS 28.710
 | 19.12.2017 | 01.01.2018 | § 2a | aufgehoben | GS 2017.086 |
 | 19.12.2017 | 01.01.2018 | § 3a Abs. 2 | aufgehoben | GS 2017.086 |
 | 19.12.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017.086 |
+| 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. b. | geändert | GS 2018.012 |
+| 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. c. | geändert | GS 2018.012 |
+| 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. d. | geändert | GS 2018.012 |
+| 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. e. | geändert | GS 2018.012 |
+| 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. f. | geändert | GS 2018.012 |
+| 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. g. | eingefügt | GS 2018.012 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -793,6 +800,12 @@ GS 28.710
 | § 14 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
 | § 14 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | GS 37.684 |
 | § 15 | 04.06.2013 | 01.07.2013 | totalrevidiert | GS 38.138 |
+| § 15 Abs. 2, Bst. b. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
+| § 15 Abs. 2, Bst. c. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
+| § 15 Abs. 2, Bst. d. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
+| § 15 Abs. 2, Bst. e. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
+| § 15 Abs. 2, Bst. f. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
+| § 15 Abs. 2, Bst. g. | 13.03.2018 | 01.04.2018 | eingefügt | GS 2018.012 |
 | § 16 | 17.12.2002 | 01.01.2003 | aufgehoben | GS 34.760 |
 | § 17 Abs. 2 | 17.12.2002 | 01.01.2003 | geändert | GS 34.760 |
 | § 18 | 04.06.2013 | 01.07.2013 | totalrevidiert | GS 38.138 |
