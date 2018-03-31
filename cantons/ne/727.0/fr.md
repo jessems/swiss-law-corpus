@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "727.0"
 title: "Loi sur l'utilisation du domaine public"
 lang: "fr"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/56671/fr"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/56673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10718"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'utilisation du domaine public (LUDP)1)
 
 Etat au
 er
-1 juin 2015
+1 avril 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -35,8 +35,8 @@ ouvrages ou des installations temporaires ou permanents.
 
 Est réservée la législation concernant les concessions sur l’usage de l’eau, les
 concessions sur les grèves des lacs et cours d'eau faisant partie du domaine
-de l'Etat, ainsi que celle concernant le camping et le caravaning sur le domaine
-public de l'Etat.
+de l'Etat, celle concernant le camping et le caravaning sur le domaine public de
+l'Etat, ainsi que celle relative au stationnement des communautés nomades.
 Principe
 
 Art. 2 1L'utilisation privative (usage particulier) du domaine public est soumise
@@ -94,6 +94,8 @@ FO 1996 N 26
 2)
 er
 Teneur selon L du 2 octobre 2012 (RSN 805.10; FO 2012 N° 41) avec effet au 1 juin 2015
+er
+et L du 20 février 2018 (RSN 727.2;FO 2018 N° 10) avec effet au 1 avril 2018
 3)
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
