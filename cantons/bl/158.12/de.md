@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/11741/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/11745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Vergütungen für die Inhaberinnen und Inhaber
 von Nebenämtern und für die Mitglieder von kantonalen
 Arbeitsgruppen
-Vom 23. März 2010 (Stand 1. April 2015)
+Vom 23. März 2010 (Stand 1. April 2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 40 Absatz 1 und § 41 Absatz 1 des Dekrets zum Personalgesetz
@@ -115,7 +115,7 @@ Ausserordentliche Staatsanwältinnen und ausserordentliche
 Staatsanwälte
 1
 Die Vergütung für die ausserordentlichen Staatsanwältinnen und die ausserordentlichen Staatsanwälte, welche selbständig erwerbend im Auftragsverhältnis tätig sind, orientiert sich am Ansatz für die unentgeltliche Verbeiständung
-und amtliche Verteidigung gemäss der Tarifordnung vom 17. November 20034)
+und amtliche Verteidigung gemäss der Tarifordnung vom 17. November 20032)
 für die Anwältinnen und Anwälte.
 2
 Die Vergütung nach Absatz 1 wird vom Regierungsrat im Rahmen des Wahlbeschlusses festgelegt.
@@ -128,7 +128,8 @@ Nicht tierärztliche seuchenpolizeiliche Verrichtungen
 Die Vergütung für seuchenpolizeiliche Verrichtungen erfolgt nach Zeitaufwand gemäss den geltenden Lohntabellen nach Lohnklasse (LK) und Erfahrungsstufe (ES) für:
 a.
 die Schätzungsexpertinnen und Schätzungsexperten
-LK 17 / ES 20;
+LK 17 /
+ES 20;
 b.
 die kantonale Bieneninspektorin bzw. den kantonalen Bieneninspektor
 LK 16 / ES 20;
@@ -157,7 +158,7 @@ Mitarbeitende des Kantons, die mit seuchenpolizeilichen Spezialaufgaben
 vorübergehend beauftragt werden, verrichten diese Tätigkeiten als Teil ihres
 ordentlichen Arbeitsverhältnisses ohne besondere Entschädigung.
 
-4) GS 34.1303, SGS 178.112
+2) GS 34.1303, SGS 178.112
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -298,8 +299,7 @@ b.
 
 für die Übernahme des Vorsitzes zusätzlich zum ordentlichen Stundenansatz
 CHF 35 pro Stunde;
-für die Übernahme des Referats oder der Protokollführung
-zusätzlich CHF 17.50 pro Stunde.
+für die Übernahme des Referats oder der Protokollführungzusätzlich CHF 17.50 pro Stunde.
 
 c.
 
@@ -558,6 +558,18 @@ Finanzstrukturkommission
 1
 Die Vergütung der externen Expertinnen und Experten erfolgt im Rahmen ei nes Auftragsverhältnisses. Die Höhe der Vergütung wird im Rahmen des
 Wahlbeschlusses festgelegt.
+§ 30a *
+
+Fachkommission Aufsicht über die Staatsanwaltschaft und die
+Jugendanwaltschaft.
+1
+Die Präsidentin oder der Präsident der Fachkommission Aufsicht über die
+Staatsanwaltschaft und die Jugendanwaltschaft erhält für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer oder seiner Tätigkeit
+eine Vergütung von CHF 120 pro Stunde.
+2
+Die Mitglieder der Fachkommission Aufsicht über die Staatsanwaltschaft und
+die Jugendanwaltschaft erhalten für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer Tätigkeit eine Vergütung von CHF 80 pro
+Stunde.
 § 31
 Weitere Kommissionen
 1
@@ -567,18 +579,6 @@ a.
 Prüfungskommission für Komplementärmedizin,
 b.
 Fachkommission für Psychotherapeuten beider Basel,
-c.
-Kommission zur Beurteilung von Risikoermittlungen,
-d.
-Arealbaukommission,
-e.
-Nomenklaturkommission,
-f. * Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft.
-2
-Die Kommissionsmitglieder erhalten neben der Sitzungszeit auch diejenige
-Zeit vergütet, welche sie für ihre Expertentätigkeit, für Prüfungsvorbereitung
-und für Aktenstudium benötigen, sofern dies durch die Präsidentin, den Präsi denten oder durch die Kommission angeordnet wird.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0044
@@ -586,6 +586,20 @@ GS 37.0044
 11
 
 158.12
+
+c.
+Kommission zur Beurteilung von Risikoermittlungen,
+d.
+Arealbaukommission,
+e.
+Nomenklaturkommission,
+*
+f.
+…
+2
+Die Kommissionsmitglieder erhalten neben der Sitzungszeit auch diejenige
+Zeit vergütet, welche sie für ihre Expertentätigkeit, für Prüfungsvorbereitung
+und für Aktenstudium benötigen, sofern dies durch die Präsidentin, den Präsi denten oder durch die Kommission angeordnet wird.
 
 4 Schlussbestimmungen
 § 32
@@ -729,6 +743,26 @@ aufgehoben
 
 GS 2015.013
 
+13.03.2018
+
+01.04.2018
+
+§ 30a
+
+eingefügt
+
+GS 2018.013
+
+13.03.2018
+
+01.04.2018
+
+§ 31 Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2018.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0044
@@ -848,6 +882,16 @@ aufgehoben
 
 GS 2015.013
 
+§ 30a
+
+13.03.2018
+
+01.04.2018
+
+eingefügt
+
+GS 2018.013
+
 § 31 Abs. 1, lit. f.
 
 19.04.2011
@@ -857,6 +901,16 @@ GS 2015.013
 eingefügt
 
 GS 37.504
+
+§ 31 Abs. 1, lit. f.
+
+13.03.2018
+
+01.04.2018
+
+aufgehoben
+
+GS 2018.013
 
 * Änderungstabellen am Schluss des Erlasses
 
