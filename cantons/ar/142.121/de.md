@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/8824/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/8827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Januar 2016)
+vom 31. Mai 2005 (Stand 1. April 2018)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -70,6 +70,22 @@ Terminplan
 
 Die Kantonskanzlei führt den Terminplan des Regierungsrates.
 
+Art. 3a *
+
+Regierungsprogramm
+
+1
+
+Das Regierungsprogramm gibt Schwerpunkte und grundlegende Ziele für
+die Regierungs- und Verwaltungstätigkeit vor. Es wird zu Beginn der Amtsdauer erlassen.
+2
+
+Über den Stand der Umsetzung und der Zielerreichung orientiert jährlich
+der Rechenschaftsbericht.
+3
+
+Der Schlussbericht enthält eine rückblickende Gesamtwürdigung des Regierungsprogramms. Er wird dem Kantonsrat am Ende der Amtsdauer zur
+Kenntnis gebracht.
 II. Sitzungen
 Art. 4
 
@@ -99,13 +115,18 @@ fest.
 Art. 6
 1
 
+2
+
 Weibeldienst
 
 Die Kantonskanzlei besorgt den Weibeldienst.
 
+Ausserrhodische Gesetzessammlung
+
 III. Vorbereitung der Geschäfte
 Art. 7
 
+142.121
 (1.3.)
 
 Zuweisung
@@ -129,13 +150,21 @@ wird das Geschäft der Stellvertretung überwiesen.
 
 Eingaben, die den Regierungsrat betreffen und bei den Departementen
 eingehen, sind der Kantonskanzlei zu überweisen.
+Art. 7a *
+
+Rekurse und Beschwerden
+
+1
+
+Das antragstellende Departement besorgt die Instruktion von Rekursen
+und Beschwerden. Es übt sämtliche verfahrensleitenden Befugnisse aus, die
+der Regierungsrat nach dem anwendbaren Verfahrensrecht übertragen
+kann.
 2
 
-Ausserrhodische Gesetzessammlung
-
+Bei Rekursen oder Beschwerden gegen Departemente erfolgen Instruktion
+und Antragstellung durch die Kantonskanzlei.
 Art. 8
-
-142.121
 
 Anträge
 
@@ -158,6 +187,11 @@ die finanziellen, personellen und organisatorischen Auswirkungen und
 die Finanzierung;
 die Ergebnisse der Mitberichte;
 den Beschluss.
+3
+
+142.121
+
+Ausserrhodische Gesetzessammlung
 
 3
 
@@ -198,13 +232,6 @@ Der Mitbericht ist kurz und klar zu fassen. Er hat einen Antrag zu enthalten.
 2
 
 Allfällige Differenzen werden so weit wie möglich in einer Konsultation bereinigt.
-
-3
-
-142.121
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Anstelle des schriftlichen Mitberichts können Arbeitsgruppen eingesetzt
@@ -223,11 +250,18 @@ Für die Beurteilung der finanziellen Auswirkungen eines Geschäftes sind
 insbesondere folgende Angaben aufzuzeigen:
 a)
 b)
-c)
-d)
+4
 
 das Netto-Ergebnis;
 der Finanzierungsnachweis;
+
+Ausserrhodische Gesetzessammlung
+
+c)
+d)
+
+142.121
+
 Budgetfreigabe oder Nachtragskredit;
 die Auswirkungen auf die laufende Rechnung, den Finanzplan und die
 Investitionsrechnung.
@@ -265,13 +299,7 @@ Neue Erlasse oder Änderungen von Erlassen sind der Kantonskanzlei mindestens zw
 Vorprüfung einzureichen.
 2
 
-4
-
 Differenzen werden so weit wie möglich in einer Konsultation bereinigt.
-
-Ausserrhodische Gesetzessammlung
-
-142.121
 
 Art. 14a * …
 IV. Einreichung und Zustellung der Geschäfte
@@ -288,6 +316,13 @@ Die unterzeichneten Anträge samt Beilagen sind der Kantonskanzlei einzureichen.
 2
 
 Anträgen, die zuhanden des Kantonsrates verabschiedet werden, ist zudem der Entwurf eines Berichts und Antrags an den Kantonsrat beizulegen.
+
+5
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Die Anträge sowie jene Beilagen, die den Mitgliedern des Regierungsrates
@@ -324,12 +359,7 @@ Vertretungen des Regierungsrates sind in der Tischmappe aufzulegen.
 3
 
 Die Anträge sowie alle Beilagen sind in einfacher Ausfertigung einzureichen.
-5
-
-142.121
 Art. 18
-
-Ausserrhodische Gesetzessammlung
 
 Zurückweisung
 
@@ -348,11 +378,18 @@ Sitzung (Traktandenliste) fest. Er orientiert sich an folgender Reihenfolge:
 a) * Einzeln zu traktandierende Anträge. Darunter fallen:
 1.
 Entscheide in Grundsatz- und Strategiefragen;
+6
+
+Ausserrhodische Gesetzessammlung
+
+142.121
+
 2.
-grundlegende Planungen und Konzepte;
 3.
-Vorlagen an den Kantonsrat;
 4.
+
+grundlegende Planungen und Konzepte;
+Vorlagen an den Kantonsrat;
 Ausgabenbeschlüsse und Verordnungen im Kompetenzbereich
 des Regierungsrates;
 5.
@@ -385,15 +422,9 @@ e)
 Allgemeine Umfrage.
 2
 
-6
-
 Andere Traktanden bettet er nach freiem Ermessen in den Ablauf ein.
 
-Ausserrhodische Gesetzessammlung
-
 Art. 20
-
-142.121
 
 Zustellung der Anträge
 
@@ -408,6 +439,13 @@ Weitere Unterlagen
 1
 
 Unterlagen von allgemeinem Interesse können der Kantonskanzlei eingereicht werden. Sie werden je nach Anfall in einer Lesemappe zusammengefasst und bei den Mitgliedern des Regierungsrates in Zirkulation gesetzt.
+
+7
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 V. Durchführung der Sitzung
 Art. 22
 
@@ -447,16 +485,6 @@ a) Allgemein
 Eintreten gilt als beschlossen, wenn kein Antrag auf Nichteintreten gestellt
 wird. Eintreten ist in den Fällen von Art. 39 der Geschäftordnung des
 Kantonsrates1) obligatorisch.
-1)
-
-bGS 141.2
-
-7
-
-142.121
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Ein Antrag kann artikelweise, abschnittsweise oder gesamthaft beraten
@@ -466,14 +494,23 @@ werden.
 Das Wort erhält – soweit es zur Ergänzung des schriftlichen Antrages notwendig ist – vorab die Antragstellerin oder der Antragsteller. Anschliessend
 erteilt der Landammann das Wort nach der Reihenfolge der Anmeldungen.
 Art. 25
+1
 
 b) Rückzug und Rückweisung
-
-1
 
 Die Antragstellerin oder der Antragsteller ist berechtigt, den eingereichten
 Antrag zurückzuziehen, solange der Regierungsrat noch keinen Beschluss
 gefasst hat.
+1)
+
+8
+
+bGS 141.2
+
+Ausserrhodische Gesetzessammlung
+
+142.121
+
 2
 
 Der Regierungsrat kann Anträge an die antragstellende Stelle zurückweisen und allenfalls Handlungsanweisungen erteilen.
@@ -505,18 +542,7 @@ Art. 27a * Entbindung von der Vertretungspflicht
 Der Regierungsrat kann auf Antrag eines Mitglieds beschliessen, dieses
 von der Vertretung eines Beschlusses zu entbinden. Die Entbindung ist im
 Sitzungsjournal zu vermerken. Das entbundene Mitglied hat sich jeder Äusserung über den Beschluss zu enthalten.
-
-1)
-
-8
-
-bGS 141.2
-
-Ausserrhodische Gesetzessammlung
-
 Art. 28
-
-142.121
 
 Sitzungsjournal
 
@@ -527,6 +553,17 @@ Geschäfte, die Beschlüsse sowie allfällige Bemerkungen zu den Verhandlungen e
 2
 
 Nichteintretensentscheide, der Rückzug von Geschäften und Rückweisungen einschliesslich allfälliger Handlungsanweisungen werden im Sitzungsjournal vermerkt.
+
+1)
+
+bGS 141.2
+
+9
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 VI. Nachbereitung der Sitzung
 Art. 29
 
@@ -569,12 +606,6 @@ Der Regierungsrat orientiert die Öffentlichkeit über Beschlüsse von allgemein
 
 Er legt die Grundsätze seiner Information und Kommunikation fest. *
 
-9
-
-142.121
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Departemente sind befugt, aus ihrem Zuständigkeitsbereich Medienmitteilungen zu erlassen und Medienkonferenzen durchzuführen oder die
@@ -584,13 +615,17 @@ Die Departemente sind befugt, aus ihrem Zuständigkeitsbereich Medienmitteilunge
 Der Regierungsrat kann für die Information des Kantonsrates spezielle Anlässe durchführen. Bei Geschäften im Kompetenzbereich des Kantonsrates
 ist Rücksprache mit dem Büro des Kantonsrates zu halten.
 Art. 32
+1
 
 Verwahrung
 
-1
-
 Hat ein Mitglied des Regierungsrates die Verwahrung gegen einen Beschluss erklärt, hat es das Recht, die Verwahrung einschliesslich einer
 kurzen Begründung gegen aussen zu erklären.
+10
+
+Ausserrhodische Gesetzessammlung
+
+142.121
 
 2. Abschnitt: Kantonale Vernehmlassungsverfahren
 Art. 33
@@ -608,8 +643,8 @@ Planung
 
 1
 
-Die Kantonskanzlei erstellt in Absprache mit den Departementen halbjährlich die Liste der geplanten Vernehmlassungsverfahren und gibt sie den
-Gemeinden, den politischen Parteien, der Vertretung der parteiunabhängigen Mitglieder des Kantonsrates sowie den Medien ab.
+Die Kantonskanzlei führt eine Liste der geplanten Vernehmlassungsverfahren und aktualisiert diese halbjährlich. Sie informiert die Gemeinden, die politischen Parteien und die Medien über die Aktualisierung. Die Liste wird im
+Internet veröffentlicht. *
 Art. 35
 
 Einleitung
@@ -626,17 +661,11 @@ a)
 b)
 c)
 
-10
-
 den Kreis der Einzuladenden;
 die Frist, die zwei Monate nur in Ausnahmefällen unterschreiten soll;
 die abzugebenden Unterlagen.
 
-Ausserrhodische Gesetzessammlung
-
 Art. 36
-
-142.121
 
 Durchführung
 
@@ -653,23 +682,34 @@ Art. 37
 
 Stellungnahmen
 
-Die Stellungnahmen sind schriftlich einzureichen.
+Die Stellungnahmen sind in Papierform oder elektronisch einzureichen. *
 
 2
 
 Der Regierungsrat kann anstelle des schriftlichen Verfahrens zu einer konferenziellen Anhörung einladen. Über die Anhörung wird ein Protokoll geführt.
+
+11
+
+142.121
 Art. 38
 
-Abgabe von Unterlagen
+Ausserrhodische Gesetzessammlung
+
+Form *
 
 1
 
-Organisationen und Einzelpersonen, die nicht zum Kreis der Eingeladenen
-gehören, werden auf Verlangen im Einzelfall mit den Vernehmlassungsunterlagen bedient. Sie können ebenfalls eine schriftliche Stellungnahme einreichen.
+Die Vernehmlassungsunterlagen werden dem Kreis der Eingeladenen in
+elektronischer Form oder auf Verlangen in Papierform zur Verfügung gestellt
+sowie im Internet veröffentlicht. *
 2
 
+Organisationen und Einzelpersonen, die nicht zum Kreis der Eingeladenen
+gehören, werden auf Verlangen mit den gewünschten Vernehmlassungsunterlagen bedient. Sie können ebenfalls eine Stellungnahme einreichen. *
+3
+
 Die Einreichung einer Stellungnahme begründet keinen Anspruch auf eine
-Antwort oder zusätzliche Anhörung.
+Antwort oder zusätzliche Anhörung. *
 Art. 39
 
 Auswertung
@@ -693,23 +733,23 @@ Im Vorverfahren können die Departemente und die Kantonskanzlei interessierte Kr
 
 Im Antrag an den Regierungsrat ist das Ergebnis der Konsultation in geeigneter Form darzustellen.
 
-11
-
-142.121
-
-Ausserrhodische Gesetzessammlung
-
 3. Abschnitt: Kommissionen
 Art. 41
+1
 
 (3.)
 
 Zusammensetzung *
 
-1
-
 Bei der Besetzung der ständigen beratenden und der besonderen Kommissionen ist auf eine angemessene Berücksichtigung der Interessengruppen,
 Altersgruppen und Geschlechter zu achten. *
+
+12
+
+Ausserrhodische Gesetzessammlung
+
+142.121
+
 Art. 41a * Taggelder und Spesen
 1
 
@@ -744,20 +784,8 @@ Art. 42 *
 Art. 42a * Aufgaben
 1
 
-Die Aufgaben der Organisationseinheiten richten sich nach dem Anhang zu
-dieser Verordnung.
-
-1)
-
-12
-
-REIS (bGS 142.211.1)
-
-Ausserrhodische Gesetzessammlung
-
+Die Aufgaben der Organisationseinheiten richten sich nach der Sachgesetzgebung und dem Anhang zu dieser Verordnung. *
 Art. 43
-
-142.121
 
 Überprüfung der Staatsaufgaben
 
@@ -765,6 +793,17 @@ Art. 43
 
 Der Regierungsrat überprüft die Aufgaben des Kantons und ihre Erfüllung
 sowie die Organisation der kantonalen Verwaltung regelmässig auf ihre Notwendigkeit und ihre Übereinstimmung mit den Zielen, die sich aus Verfassung und Gesetz ergeben. *
+
+1)
+
+REIS (bGS 142.211.1)
+
+13
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 Art. 43a * Dokumentenverwaltung
 1
 
@@ -774,6 +813,18 @@ systematisch geordnete Aufbewahrung von Dokumenten.
 
 Die Kantonskanzlei kann Weisungen erlassen.
 
+Art. 43b * Vertretung vor Gerichten und Rechtsmittelinstanzen
+1
+
+Die Departemente und die Kantonskanzlei bestimmen in ihren Organisationsreglementen, wer zur Vertretung vor kantonalen und eidgenössischen
+Gerichten und Rechtsmittelinstanzen befugt ist. Im Einzelfall können auch
+weitere Organisationseinheiten oder Personen zur Vertretung ermächtigt
+werden.
+2
+
+Bei Departementsgeschäften bedürfen die Annahme eines Vergleichs oder
+die Erklärung des Streitabstands der Zustimmung der Departementsvorsteherin oder des Departementsvorstehers, sofern im Einzelfall nichts anderes
+bestimmt wird.
 Art. 44 *
 
 …
@@ -800,6 +851,13 @@ Art. 44b * Gliederung der kantonalen Verwaltung
 
 Die Gliederung der Departemente und der Kantonskanzlei richtet sich nach
 dem Anhang zu dieser Verordnung.
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+142.121
+
 Art. 44c * Organisationsreglemente
 1
 
@@ -812,11 +870,6 @@ c)
 die Detailorganisation;
 die Zuweisung der einzelnen Aufgabenbereiche;
 die Unterschriftsberechtigungen und die Ausgabenkompetenzen.
-13
-
-142.121
-
-Ausserrhodische Gesetzessammlung
 
 2
 
@@ -851,18 +904,18 @@ Ausgehende Schreiben der Organisationseinheiten werden von der jeweiligen Leiter
 
 Die Departementsvorsteherinnen oder Departementsvorsteher sowie die
 Ratschreiberin oder der Ratschreiber legen weitere Unterschriftsberechtigungen im Organisationsreglement fest.
+
+15
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 Art. 44g * c) für die Kommissionen
 1
 
 Unterschriftsberechtigt für die ständigen beratenden und die besonderen
 Kommissionen sind der oder die Vorsitzende zusammen mit der Protokollführerin oder dem Protokollführer.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-142.121
-
 Art. 44h * Departementssekretariate
 1
 
@@ -902,12 +955,19 @@ eine Stellvertretung. Diese unterstützt und entlastet sie oder ihn in allen
 Funktionen und nimmt im Verhinderungsfall die Vertretung in allen Funktionen wahr.
 Art. 44j *
 
+1
+
 Konferenz der Departementssekretärinnen und Departementssekretäre (DSK)
 a) Zusammensetzung
 
-1
-
 An der DSK nehmen die Departementssekretärinnen und Departementssekretäre sowie die Leiterin oder der Leiter Kanzleidienste teil.
+
+16
+
+Ausserrhodische Gesetzessammlung
+
+142.121
+
 2
 
 Die Departementssekretärinnen und Departementssekretäre können sich
@@ -916,13 +976,8 @@ an den Sitzungen der DSK ausnahmsweise durch ihre Stellvertretungen vertreten od
 
 Die Kantonskanzlei führt das Aktuariat.
 
-15
-
-142.121
 Art. 45
 1
-
-Ausserrhodische Gesetzessammlung
 
 b) Aufgaben *
 
@@ -959,6 +1014,12 @@ Art. 45a * Zweck
 
 Die Administrativuntersuchung ist ein spezielles Verfahren der Kontrolle,
 mit dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im öffentlichen Interesse ein Einschreiten von Amtes wegen erfordert.
+17
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die Disziplinaruntersuchung aufgrund des Personalgesetzes sowie
@@ -966,13 +1027,6 @@ strafrechtliche Verfahren bleiben vorbehalten.
 3
 
 Eine Administrativuntersuchung darf weder Strafuntersuchungen noch Untersuchungen der parlamentarischen Aufsichtsorgane behindern.
-
-16
-
-Ausserrhodische Gesetzessammlung
-
-142.121
-
 Art. 45b * Anordnung
 1
 
@@ -1002,22 +1056,22 @@ werden sollen, darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
 
 Die in die Administrativuntersuchung einbezogenen Personen haben Gelegenheit, alle Akten, die sie betreffen, einzusehen und dazu Stellung zu nehmen. Sie haben Anspruch auf rechtliches Gehör und können sich vertreten
 und verbeiständen lassen.
+
+1)
+
+18
+
+bGS 143.1
+
+Ausserrhodische Gesetzessammlung
+
+142.121
+
 4
 
 Zeigt sich im Verlauf der Administrativuntersuchung, dass Informationen,
 die unter die Schweigepflicht fallen, aus anderen Departementen oder aus
 der Kantonskanzlei notwendig sind, so hat das Untersuchungsorgan vorgängig das Einverständnis der Vorsteherin oder des Vorstehers des Departements oder des Landammanns einzuholen. *
-
-1)
-
-bGS 143.1
-
-17
-
-142.121
-
-Ausserrhodische Gesetzessammlung
-
 Art. 45d * Ergebnisse
 1
 
@@ -1049,13 +1103,13 @@ Diese Verordnung tritt mit dem Regierungs- und Verwaltungsorganisationsgesetzin 
 
 1)
 
-18
-
 1. Juni 2005 (RRB vom 31. Mai 2005)
 
-Ausserrhodische Gesetzessammlung
+19
 
 142.121
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1160,6 +1214,8 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 
+20
+
 Element
 Art. 44 Abs. 5, a),
 2.
@@ -1313,10 +1369,6 @@ geändert
 1181 / 2010, S. 1507
 1181 / 2010, S. 1507
 
-19
-
-142.121
-
 Ausserrhodische Gesetzessammlung
 
 Beschluss
@@ -1431,8 +1483,6 @@ Inkrafttreten
 
 01.01.2014
 
-20
-
 Element
 Art. 44 Abs. 8, a)
 Art. 42 Abs. 3, d)
@@ -1488,6 +1538,8 @@ Art. 42 Abs. 1, b),
 Art. 42 Abs. 1, b),
 5.
 Art. 42 Abs. 2, v)
+
+142.121
 
 Änderung
 geändert
@@ -1601,6 +1653,10 @@ aufgehoben
 
 1262 / 2013, S. 1433
 
+21
+
+142.121
+
 Ausserrhodische Gesetzessammlung
 
 Beschluss
@@ -1715,6 +1771,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 
+22
+
 Element
 Art. 42 Abs. 2, w)
 Art. 42 Abs. 7, af)
@@ -1770,8 +1828,6 @@ Art. 45 Abs. 1, b)
 Art. 45 Abs. 1, c)
 Art. 45 Abs. 1, d)
 Art. 45 Abs. 1, e)
-
-142.121
 
 Änderung
 aufgehoben
@@ -1885,19 +1941,25 @@ eingefügt
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 
-21
+Ausserrhodische Gesetzessammlung
 
-142.121
 Beschluss
 15.12.2015
 15.12.2015
 15.12.2015
 15.12.2015
 15.12.2015
-
-22
-
-Ausserrhodische Gesetzessammlung
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
 
 Inkrafttreten
 01.01.2016
@@ -1905,12 +1967,34 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 
 Element
 Art. 45 Abs. 1, f)
 Art. 45 Abs. 2
 Art. 45 Abs. 3
 Art. 45c Abs. 4
+Anhang 1
+Art. 3a
+Art. 7a
+Art. 34 Abs. 1
+Art. 37 Abs. 1
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 42a Abs. 1
+Art. 43b
 Anhang 1
 
 Änderung
@@ -1919,17 +2003,42 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Inhalt geändert
 
+142.121
 Lf. Nr. / Abl.
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
 
-Ausserrhodische Gesetzessammlung
+23
 
 142.121
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1937,6 +2046,8 @@ Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 2
 Art. 2 Abs. 1
+Art. 3a
+Art. 7a
 Art. 8 Abs. 2, c)
 Art. 9 Abs. 1
 Art. 10 Abs. 2
@@ -1951,8 +2062,14 @@ Art. 19 Abs. 1, d)
 Art. 27a
 Art. 31
 Art. 31 Abs. 1bis
+Art. 34 Abs. 1
 Art. 36 Abs. 1
 Art. 36 Abs. 2
+Art. 37 Abs. 1
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
 Art. 39 Abs. 1
 Art. 39 Abs. 2
 Art. 40 Abs. 1
@@ -1974,20 +2091,16 @@ Art. 42 Abs. 1, b),
 1.
 Art. 42 Abs. 1, b),
 2.
-Art. 42 Abs. 1, b),
-3.
-Art. 42 Abs. 1, b),
-4.
-Art. 42 Abs. 1, b),
-5.
-Art. 42 Abs. 2
-Art. 42 Abs. 2
+
+24
 
 Beschluss
 15.12.2015
 15.12.2015
 15.12.2015
 15.12.2015
+20.03.2018
+20.03.2018
 11.12.2007
 15.12.2015
 15.12.2015
@@ -2002,8 +2115,14 @@ Beschluss
 11.12.2007
 15.12.2015
 15.12.2015
+20.03.2018
 15.12.2015
 15.12.2015
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
+20.03.2018
 15.12.2015
 11.12.2007
 15.12.2015
@@ -2025,6 +2144,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2018
+01.04.2018
 01.01.2008
 01.01.2016
 01.01.2016
@@ -2039,8 +2160,14 @@ Inkrafttreten
 01.01.2008
 01.01.2016
 01.01.2016
+01.04.2018
 01.01.2016
 01.01.2016
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 01.01.2016
 01.01.2008
 01.01.2016
@@ -2062,6 +2189,8 @@ geändert
 geändert
 Titel geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2078,6 +2207,12 @@ Titel geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2099,6 +2234,8 @@ Lf. Nr. / Abl.
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
+1358 / 2018, S. 450
+1358 / 2018, S. 450
 1065 / 2007, S. 1419
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
@@ -2113,8 +2250,14 @@ Lf. Nr. / Abl.
 1065 / 2007, S. 1419
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
+1358 / 2018, S. 450
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
+1358 / 2018, S. 450
 1297 / 2015, S. 1458
 1065 / 2007, S. 1419
 1297 / 2015, S. 1458
@@ -2151,46 +2294,17 @@ aufgehoben
 
 1262 / 2013, S. 1433
 
-17.12.2013
+Ausserrhodische Gesetzessammlung
 
-01.01.2014
-
-aufgehoben
-
-1262 / 2013, S. 1433
-
-17.12.2013
-
-01.01.2014
-
-aufgehoben
-
-1262 / 2013, S. 1433
-
-17.12.2013
-
-01.01.2014
-
-aufgehoben
-
-1262 / 2013, S. 1433
-
-11.12.2007
-07.12.2010
-
-01.01.2008
-01.01.2011
-
-geändert
-geändert
-
-1065 / 2007, S. 1419
-1181 / 2010, S. 1507
-
-23
-
-142.121
 Element
+Art. 42 Abs. 1, b),
+3.
+Art. 42 Abs. 1, b),
+4.
+Art. 42 Abs. 1, b),
+5.
+Art. 42 Abs. 2
+Art. 42 Abs. 2
 Art. 42 Abs. 2, c)
 Art. 42 Abs. 2, d)
 Art. 42 Abs. 2, e)
@@ -2230,27 +2344,46 @@ Art. 42 Abs. 8
 Art. 42 Abs. 8
 Art. 42 Abs. 8, f)
 Art. 42a
+Art. 42a Abs. 1
 Art. 43 Abs. 1
 Art. 43a
+Art. 43b
 Art. 44
 Art. 44 Abs. 1, a)
 Art. 44 Abs. 1, a)
-Art. 44 Abs. 1, a)
-Art. 44 Abs. 2, a)
-Art. 44 Abs. 2, a),
-3.
-Art. 44 Abs. 2, a),
-4.
-Art. 44 Abs. 2, a),
-5.
-Art. 44 Abs. 2, a),
-6.
 
-24
-
-Ausserrhodische Gesetzessammlung
+142.121
 
 Beschluss
+17.12.2013
+
+Inkrafttreten
+01.01.2014
+
+Änderung
+aufgehoben
+
+Lf. Nr. / Abl.
+1262 / 2013, S. 1433
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+11.12.2007
+07.12.2010
 11.12.2012
 11.12.2012
 11.12.2012
@@ -2290,16 +2423,16 @@ Beschluss
 07.12.2010
 11.12.2012
 15.12.2015
+20.03.2018
 11.12.2007
 15.12.2015
+20.03.2018
 15.12.2015
 01.05.2007
 11.12.2007
-07.12.2010
-01.05.2007
-11.12.2012
 
-Inkrafttreten
+01.01.2008
+01.01.2011
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2339,16 +2472,16 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2016
+01.04.2018
 01.01.2008
 01.01.2016
+01.04.2018
 01.01.2016
 01.05.2007
 01.01.2008
-01.01.2011
-01.05.2007
-01.01.2013
 
-Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2389,15 +2522,15 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 
-Lf. Nr. / Abl.
+1065 / 2007, S. 1419
+1181 / 2010, S. 1507
 1240 / 2012, S. 1502
 1240 / 2012, S. 1502
 1240 / 2012, S. 1502
@@ -2437,42 +2570,28 @@ Lf. Nr. / Abl.
 1181 / 2010, S. 1507
 1241 / 2012, S. 1504
 1297 / 2015, S. 1458
+1358 / 2018, S. 450
 1065 / 2007, S. 1419
 1297 / 2015, S. 1458
+1358 / 2018, S. 450
 1297 / 2015, S. 1458
 984 / 2007, S. 392
 1065 / 2007, S. 1419
-1181 / 2010, S. 1507
-984 / 2007, S. 392
-1240 / 2012, S. 1502
 
-11.12.2012
+25
 
-01.01.2013
-
-geändert
-
-1240 / 2012, S. 1502
-
-11.12.2012
-
-01.01.2013
-
-geändert
-
-1240 / 2012, S. 1502
-
-26.05.2010
-
-01.01.2011
-
-eingefügt
-
-1158 / 2010, 628
-
-Ausserrhodische Gesetzessammlung
-
+142.121
 Element
+Art. 44 Abs. 1, a)
+Art. 44 Abs. 2, a)
+Art. 44 Abs. 2, a),
+3.
+Art. 44 Abs. 2, a),
+4.
+Art. 44 Abs. 2, a),
+5.
+Art. 44 Abs. 2, a),
+6.
 Art. 44 Abs. 2, a),
 6.
 Art. 44 Abs. 2, b)
@@ -2517,29 +2636,61 @@ Art. 44i
 Art. 44j
 Art. 45
 Art. 45 Abs. 1
-Art. 45 Abs. 1, a)
-Art. 45 Abs. 1, b)
-Art. 45 Abs. 1, c)
-Art. 45 Abs. 1, d)
-Art. 45 Abs. 1, e)
-Art. 45 Abs. 1, f)
-Art. 45 Abs. 2
-Art. 45 Abs. 3
-Titel 4a.
-Art. 45a
 
-142.121
+26
+
+Ausserrhodische Gesetzessammlung
 
 Beschluss
+07.12.2010
+01.05.2007
 11.12.2012
 
 Inkrafttreten
+01.01.2011
+01.05.2007
 01.01.2013
 
 Änderung
-aufgehoben
+geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
+1181 / 2010, S. 1507
+984 / 2007, S. 392
+1240 / 2012, S. 1502
+
+11.12.2012
+
+01.01.2013
+
+geändert
+
+1240 / 2012, S. 1502
+
+11.12.2012
+
+01.01.2013
+
+geändert
+
+1240 / 2012, S. 1502
+
+26.05.2010
+
+01.01.2011
+
+eingefügt
+
+1158 / 2010, 628
+
+11.12.2012
+
+01.01.2013
+
+aufgehoben
+
 1240 / 2012, S. 1502
 
 11.12.2012
@@ -2674,16 +2825,6 @@ aufgehoben
 15.12.2015
 15.12.2015
 15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-11.12.2007
-11.12.2007
 
 01.01.2014
 01.01.2016
@@ -2697,16 +2838,6 @@ aufgehoben
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2008
-01.01.2008
 
 eingefügt
 eingefügt
@@ -2720,16 +2851,6 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 1263 / 2013, S. 1435
 1297 / 2015, S. 1458
@@ -2743,58 +2864,101 @@ eingefügt
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
-1297 / 2015, S. 1458
-1297 / 2015, S. 1458
-1297 / 2015, S. 1458
-1297 / 2015, S. 1458
-1297 / 2015, S. 1458
-1297 / 2015, S. 1458
-1297 / 2015, S. 1458
-1297 / 2015, S. 1458
-1065 / 2007, S. 1419
-1065 / 2007, S. 1419
 
-25
+Ausserrhodische Gesetzessammlung
 
-142.121
 Element
+Art. 45 Abs. 1, a)
+Art. 45 Abs. 1, b)
+Art. 45 Abs. 1, c)
+Art. 45 Abs. 1, d)
+Art. 45 Abs. 1, e)
+Art. 45 Abs. 1, f)
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Titel 4a.
+Art. 45a
 Art. 45b
 Art. 45c
 Art. 45c Abs. 4
 Art. 45d
 Anhang 1
-
-26
-
-Ausserrhodische Gesetzessammlung
+Anhang 1
 
 Beschluss
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+11.12.2007
+11.12.2007
 11.12.2007
 11.12.2007
 15.12.2015
 11.12.2007
 15.12.2015
+20.03.2018
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.2016
 01.01.2008
 01.01.2016
+01.04.2018
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 
+142.121
 Lf. Nr. / Abl.
+1297 / 2015, S. 1458
+1297 / 2015, S. 1458
+1297 / 2015, S. 1458
+1297 / 2015, S. 1458
+1297 / 2015, S. 1458
+1297 / 2015, S. 1458
+1297 / 2015, S. 1458
+1297 / 2015, S. 1458
+1065 / 2007, S. 1419
+1065 / 2007, S. 1419
 1065 / 2007, S. 1419
 1065 / 2007, S. 1419
 1297 / 2015, S. 1458
 1065 / 2007, S. 1419
 1297 / 2015, S. 1458
+1358 / 2018, S. 450
+
+27
 
 Anhang zur Organisationsverordnung
 
@@ -2808,10 +2972,10 @@ Aufgaben
 1 Kantonskanzlei (KK)
 1000 Kanzleidienste (KD)
 
-Sekretariat von Regierungsrat und Kantonsrat; Planung für
-Regierungsrat und Kantonsrat; Verbindung und Koordination zwischen
-Regierungsrat und Kantonsrat; Amtliche Publikationen; Wahlen und
-Abstimmungen; Parlamentsdienst inkl. Weibeldienst
+Sekretariat von Regierungsrat und Kantonsrat; politische Planung für
+Regierungsrat und Kantonsrat; Regierungsprogramm; Verbindung und
+Koordination zwischen Regierungsrat und Kantonsrat; Koordination
+der Aussenbeziehungen; Amtliche Publikationen; Wahlen und Abstimmungen; Parlamentsdienst inkl. Weibeldienst
 
 1001 Passbüro (PB)
 
@@ -2819,21 +2983,22 @@ Ausweisschriften; Beglaubigungen
 
 1002 Dienstleistungs- und Materialzentrale (DMZ)
 
-Sicherstellung von Telefonvermittlungs- und Postdienst;
-Betrieb einer Druck- und Materialzentrale
+Empfangs-, Telefonvermittlungs- und Postdienst;
+Betrieb einer Druckzentrale; Büromaterialverwaltung
 
 1100 Rechtsdienst (RD)
 
-Rechtsberatung von Regierungsrat und Kantonsrat;
-Begleitende Rechtsetzung
+Rechtsberatung von Regierungsrat und Kantonsrat; begleitende
+Rechtsetzung; Beschwerde- und Rekursverfahren
 
 1200 Kommunikationsdienst (KomD)
 
-Information und Kommunikation
+interne und externe Kommunikation; Sicherstellung eines einheitlichen
+Gesamtauftritts (CD/CI, Internet); Radio- und Fernsehwesen
 
 1300 Staatsarchiv (StAAR)
 
-Sicherung der dokumentarischen Überlieferung des Kantons; Archäologie
+Vollzug der Archivgesetzgebung; Archäologie; Paläontologie
 
 Anhang zur Organisationsverordnung
 
@@ -2842,62 +3007,79 @@ Anhang zur Organisationsverordnung
 2 Departement Finanzen (DF)
 2000 Departementssekretariat (DS DF)
 
-Verwaltung des Lotteriefonds; Koordination Informatik; Finanzausgleich
-Bund-Kantone
+Koordination und Einkauf der Informatik für die kantonale Verwaltung;
+Sicherstellung des Internen Kontrollsystems; Finanzausgleich BundKanton; Verwaltung des Lotteriefonds; Zoll und Münzwesen; Finanzmarkt
 
 2100 Amt für Finanzen (AfF)
 
-Voranschlag und Finanzplan; Finanzdienstleistungen;
-Verwaltung der Finanzen und Vermögenswerte; Sicherstellung
-der Liquidität; finanzielle Mitberichte; Abschlussverantwortung für die
-Staatsrechnung
+Führung des Finanzhaushalts; Sicherstellung der Liquidität; Kapitalbeschaffung und Kapitalanlage; Verwaltung von Finanzen und Vermögenswerten; Finanzdienstleistungen für die kantonale Verwaltung;
+finanzielle Mitberichte
 
 2101 Abteilung Controlling und Gemeindefinanzen
 
-Finanzaufsicht über die Gemeinden; Finanzausgleich Kanton-Gemeinden;
-Koordination des Risiko- und Versicherungsmanagements
+Finanz-Controlling; Aufgaben- und Finanzplan; Finanzaufsicht über die
+Gemeinden; Finanzausgleich Kanton-Gemeinden; Verwaltung von
+Sach- und Haftpflichtversicherungen
 
 2102 Abteilung Finanzbuchhaltung
 
-Führung der Staatsrechnung inkl. Gerichtskasse; Führung Finanz- und
-Rechnungswesen
+Staatsrechnung und Finanzbuchhaltung; Gerichtskasse
 
 2103 Abteilung Betriebliches Rechnungswesen
 und Lohnbuchhaltung
 
-Führung betriebliches Rechnungswesen und Lohnbuchhaltung
+Betriebs- und Lohnbuchhaltung
 
 2200 Kantonale Steuerverwaltung (KSTV)
 
-2201 Abteilung Veranlagung USE und NE
-2202 Abteilung Veranlagung SE und JP
-2203 Abteilung Steuerbezug und Rechnungswesen
+Vollzug des Steuerrechts von Bund und Kanton
 
-Vollzug der kantonalen und eidgenössischen Steuergesetzgebung;
-Bewirtschaftung von Verlustscheinen
+2201 Abteilung Veranlagung USE und NE
+
+Veranlagung unselbständiger und nichterwerbstätiger Personen;
+Quellensteuern; Abrechnung der Verrechnungssteuer
+
+2202 Abteilung Veranlagung SE und JP
+
+Veranlagung von Selbständigerwerbenden und juristischen Personen
+
+2203 Abteilung Administration und Finanzen
+
+Bezug der Steuern und Verteilung an die Körperschaften; Bewirtschaftung von Verlustscheinen der kantonalen Verwaltung
 
 Anhang zur Organisationsverordnung
 
+2204 Abteilung Rechtsdienst und Spezialsteuern
+
 142.121
 
-2204 Abteilung Rechtsdienst und Spezialsteuern
-2205 Abteilung Dienste und Logistik
+Grundstückgewinnsteuern; Strafsteuerverfahren; Aufsicht über die
+Gemeinden bzgl. Erbschafts- und Schenkungssteuern
+
 2300 Personalamt (PA)
 
-Vollzug des Personalrechts; Koordination der Aus- und Weiterbildung;
-Lehrlingswesen; Verwaltung der Personenversicherungen
+Vollzug des Personalrechts; Lehrlingswesen der kantonalen Verwaltung; Verwaltung der Personenversicherungen
 
 2400 Amt für Immobilien (AfIM)
 
-Verwaltung der kantonalen Liegenschaften; Baulicher Zivilschutz;
-Verwaltung der Sachversicherungen; Wohnbau und Eigentumsförderung
+Verwaltung der Liegenschaften; Wohnbau und Eigentumsförderung des
+Bundes
 
 2401 Grundstückschätzungsbehörde (GSB)
 
-Grundstückschätzungen zu Steuerzwecken
+Grundstückschätzungen zu Steuerzwecken sowie für die Vermögensverwaltung des Kantons
 
 2402 Abteilung Liegenschaftenverwaltung
+
+Bewirtschaftung von Immobilien und Parkplätzen; Immobilienverwaltung
+im Auftrag selbständiger Anstalten und Betriebe
+
 2403 Abteilung Hochbauten und Unterhalt
+
+Planung, Bau und Unterhalt kantonaler Liegenschaften (Hochbauten);
+im Auftragsverhältnis Planungen für selbständige Anstalten und Betriebe sowie für Gemeinden; baulicher Zivilschutz; Arbeitssicherheit in der
+kantonalen Verwaltung; Bewirtschaftung des kantonalen Mobiliars
+
 Pensionskasse AR (PKAR)
 AR Informatik AG (ARI)
 
@@ -2905,8 +3087,7 @@ AR Informatik AG (ARI)
 3000 Departementssekretariat (DS DBK)
 3100 Amt für Volksschule und Sport (AVS)
 
-Vollzug der Volksschulgesetzgebung, strategische Planung im Bereich
-der Volksschule und des Sports
+Vollzug der Volksschulgesetzgebung
 
 Anhang zur Organisationsverordnung
 
@@ -2914,285 +3095,319 @@ Anhang zur Organisationsverordnung
 
 3101 Abteilung Volksschule (AV)
 
-Mitwirkung bei Vollzug der Volksschulgesetzgebung, insb. Privatschulen;
-Sonderschulung; häuslicher Unterricht; Schulentwicklung Regelschule
-und Schulevaluation
+Mitwirkung beim Vollzug der Volksschulgesetzgebung; Privatschulen;
+Sonderschulung; häuslicher Unterricht; Schulentwicklung Regelschule;
+Schulqualität
 
-3102 Schulpsychologischer Dienst (SPD)
+3102 Abteilung Sport (AS)
 
-Schulpsychologische Abklärung und Beratung; Kinderschutz;
+Jugend+Sport; Sportförderung; Verwaltung des Sportfonds
+
+3103 Schulpsychologischer Dienst (SPD)
+
+schulpsychologische Abklärung und Beratung; Kinderschutz;
 Krisenintervention
 
-3103 Pädagogisch-Therapeutische Dienste (PTD)
+3104 Pädagogisch-Therapeutische Dienste (PTD)
 
-Durchführung von logopädischen und psychomotorischen Abklärungen
-und Therapien; Sicherstellung der heilpädagogischen Früherziehung
-
-3104 Abteilung Sport (AS)
-
-Jugend+Sport; Förderung von Turnen und Sport; Verwaltung des Sportfonds
+logopädische und psychomotorische Abklärungen und Therapien; Sicherstellung der heilpädagogischen Früherziehung
 
 3200 Amt für Mittel- und Hochschulen und Berufsbildung (AMBH)
 
-Aufsicht über die Berufsbildung und Vollzug der Berufsbildungsgesetzgebung; strategische Planung im Bereich der Mittel- und Hochschulen
-
 3201 Abteilung Berufsbildung (ABB)
 
-Mitwirkung bei Aufsicht über die Berufsbildung und Vollzug der Berufsbildungsgesetzgebung
+Vollzug der Mittel- und Hochschulgesetzgebung; Wissenschaft und
+Forschung
+Aufsicht über die Berufsbildung und Vollzug der Berufsbildungsgesetzgebung; Vollzug Schulgeldvereinbarungen (Berufsfachschulen und
+höhere Berufsbildung)
 
 3202 Berufs-, Studien- und Laufbahnberatung (BSLB)
-
-Sicherstellung der Berufs-, Studien- und Laufbahnberatung; Unterstützung
-der Volksschulen im Berufswahlprozess
-
 3203 Abteilung Ausbildungs- und Studienbeiträge (AAS)
-
-Administration der Ausbildungs- und Studienbeiträge; Vollzug der Schulgeldvereinbarungen auf der Sekundarstufe II und der Hochschulen
 
 3300 Amt für Kultur (AfK)
 
-Kulturförderung; Kulturvermittung und Vernetzung;
-Museumskoordination; Verwaltung des Kulturfonds
+Vollzug der Stipendiengesetzgebung; Vollzug der Schulgeldvereinbarungen (Mittel- und Hochschulen)
+Vollzug der Kulturförderungsgesetzgebung; Museumskoordination;
+Verwaltung des Kulturfonds
 
 3301 Kantonsbibliothek (KB)
 
-Führung der Kantonsbibliothek
+Vollzug der Verordnung über die Kantonsbibliothek
 
 3302 Denkmalpflege (DPF)
 
-Denkmalpflegerische Beratung; Administration von Beitragsgesuchen
+denkmalpflegerische Beratung; Administration von Beitragsgesuchen;
+Erhaltung und Pflege der baulichen Zeugnisse
 
 Anhang zur Organisationsverordnung
 
-142.121
+3400
 
 Kantonsschule (KST)
+
+3500
+
 Berufsbildungszentrum (BBZ)
+
+142.121
+
+berufliche Grundbildung; Berufsmaturität; Brücken- und Integrationsangebote
 
 4 Departement Gesundheit und Soziales (DGS)
 4000 Departementssekretariat (DS DGS)
 
-individuelle Prämienverbilligungen; Ergänzungsleistungen;
-Aufsicht über die Krankenversicherungspflicht; Opferhilfe
+individuelle Prämienverbilligungen; Ergänzungsleistungen; Aufsicht
+über die Krankenversicherungspflicht; Opferhilfe; Familienausgleichskassen; Schweigepflichtentbindungen bei Gesundheitsfachpersonen
 
 4100 Amt für Gesundheit (AfG)
 
-Gesundheitsplanung; Planung der ambulanten und stationären
-Gesundheitsversorgung
+Gesundheitsplanung; Planung der ambulanten und stationären Gesundheitsversorgung
 
 4101 Abteilung Spitalversorgung (ASV)
 
-Tarifgenehmigung und -festlegung; Spitalplanung und -finanzierung;
-Aufsicht über die Leistungserbringer; Gesundheitsschutz
+Spitalplanung und -finanzierung; Spitaltarife; Aufsicht über die Spitäler
 
 4102 Abteilung Gesundheitsschutz, Gesundheitsförderung
 und Prävention (AGGP)
 
-Bewilligungen für Gesundheitsfachpersonen; kantonale Prüfung
-für Heilpraktikerinnen und Heilpraktiker; schulärztlicher Dienst;
-schulzahnärztlicher Dienst; Gesundheitsförderung und Prävention;
-Beratungsstelle für Suchtfragen; Heilmittelkontrolle;
-Kontrolle der Leichenschauen; Vollzug Epidemiengesetz;
-sozialmedizinische Statistik
+Monitoring und Gesundheitsberichterstattung; Gesundheitsförderung
+und Prävention; kantonsärztliche und kantonszahnärztliche Aufgaben;
+Suchtberatung und Suchtprävention; Genehmigung und Festlegung der
+ambulanten Tarife; Aufsicht über die Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten Gesundheitsbereich; Vollzug
+der Heilmittelgesetzgebung
 
 4200 Veterinäramt (VA)
 
-Tierschutz; Tiergesundheit; Lebensmittelsicherheit im Bereich
-Primärproduktion tierischer Lebensmittel; Tierarzneimittel; Hundewesen
-
-Anhang zur Organisationsverordnung
+Tierschutz; Tiergesundheit; Lebensmittelsicherheit im Bereich Primärproduktion tierischer Lebensmittel; Tierarzneimittel; Hundewesen
 
 4300 Amt für Soziales (AfS)
 
-142.121
-
-Kantonale Verbindungsstelle IVSE; Finanzcontrolling IVSE-Einrichtungen;
-Finanzcontrolling Pflegefinanzierung bei Alters- und Pflegeheimen und
-Spitex-Organisationen
-
-4301 Abteilung Soziale Einrichtungen (ASE)
-
-Einrichtungen für erwachsene Menschen mit Behinderung;
-Bewilligung und Aufsicht Rehabilitationseinrichtungen im Suchtbereich;
-Bewilligung und Aufsicht Kinder- und Jugendheime und Kindertagesstätten
-
-4302 Abteilung Pflegeheime und Spitex (APS)
-
-Pflegeheimliste; Pflegeheimplanung; Bewilligung und Aufsicht
-Alters- und Pflegeheime; Bewilligung und Aufsicht Spitex
-sowie Tages- und Nachtstätten
-
-4303 Abteilung Sozialhilfe und Asyl (ASA)
-
-Beratung und Unterstützung der Sozialhilfebehörden;
-ZUG-Verbindungsstelle; Flüchtlinge
-
-4304 Abteilung Chancengleichheit (ACG)
-
-Fachstelle nach der Gleichstellungsgesetzgebung
-
-4400 Kindes- und Erwachsenenschutzbehörde (KESB)
-Ausgleichskasse/IV-Stelle (AK)
-Interkantonales Labor (IKL)
-Spitalverbund AR (SVAR)
+Verbindungsstelle Interkantonale Vereinbarung für Soziale Einrichtungen (IVSE); Finanzcontrolling IVSE-Einrichtungen; Finanzcontrolling Pflegefinanzierung in Alters- und Pflegeheimen und SpitexOrganisationen
 
 Anhang zur Organisationsverordnung
 
 142.121
+
+4301 Abteilung Soziale Einrichtungen (ASE)
+
+Aufsicht über die sozialen Einrichtungen; Angebotsplanung von Einrichtungen für Menschen mit Behinderung
+
+4302 Abteilung Pflegeheime und Spitex (APS)
+
+Aufsicht über die Einrichtungen der ambulanten und stationären Langzeitpflege; Pflegeheimplanung; Pflegefinanzierung
+
+4303 Abteilung Sozialhilfe und Asyl (ASA)
+
+Beratung der Sozialhilfebehörden; Koordinations-und Administrationsaufgaben im Asylwesen; Erstunterbringung von Asylpersonen; ZUGVerbindungsstelle
+
+4304 Abteilung Chancengleichheit (ACG)
+
+Gleichstellung von Frau und Mann; Familien- und Jugendförderung;
+Integration von Migrantinnen und Migranten
+
+4400 Kindes- und Erwachsenenschutzbehörde (KESB)
+
+Vollzug des Kindes- und Erwachsenenschutzrechts; Aufsicht über
+Pflegefamilien
+
+Ausgleichskasse/IV-Stelle (AK)
+Interkantonales Labor (IKL)
+Spitalverbund AR (SVAR)
 
 5 Departement Bau und Volkswirtschaft (DBV)
 5000 Departementssekretariat (DS DBV)
 
 Koordination der Baubewilligungs- und Plangenehmigungsverfahren;
-Öffentlicher Verkehr
+öffentlicher Verkehr; Förderung von Altbausanierungen; Post- und Fernmeldeverkehr; Koordinationsstelle Gebäude- und Wohnungsregister
+
+Anhang zur Organisationsverordnung
+
+142.121
 
 5100 Tiefbauamt (TBA)
-
-Planung, Bau und Unterhalt von Kantonsstrassen
-
 5101 Abteilung Strassen- und Brückenbau
+
+Anpassung des Kantonsstrassennetzes
+
 5102 Abteilung Strassenunterhalt
+
+Unterhalt des Kantonsstrassennetzes
+
 5103 Abteilung Mobilität und Support
 
-Strassenbaupolizei; Enteignungswesen; Flurgenossenschaften;
-Langsamverkehr; Wanderwege; Seilbahnen und Skilifte
+Kantonsstrassen- und Gewässergrundstücke; Strassenbaupolizei;
+Flurgenossenschaften; Langsamverkehr; Fuss- und Wanderwege;
+Seilbahnen und Skilifte; Schifffahrt; Luftfahrt
 
 5104 Abteilung Wasserbau
 
-Wasserbaupolizei, Hochwasserschutz
+Hochwasserschutz; Revitalisierung der Gewässer; Wasserbaupolizei
 
 5200 Amt für Raum und Wald (ARW)
 
-Amtliche Vermessung; Geoinformation
+Geoinformation; Führung des ÖREB-Katasters; Amtliche Vermessung
 
 5201 Abteilung Raumentwicklung
 
-Raumplanung; Ortsplanung; Bewilligung von Bauten ausserhalb der
-Bauzone
-
 5202 Abteilung Wald und Natur
-
-Vollzug der Waldgesetzgebung; Staatswald; Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Vollzug der Jagdgesetzgebung
 
 5300 Amt für Umwelt (AfU)
 
-Vollzug der Umweltgesetzgebung
-
-Anhang zur Organisationsverordnung
-
-142.121
+Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; Bewilligungen ausserhalb Bauzone und im geschützten Ortsbild; Schutzzonenplanung
+Forstwesen; gravitative Naturgefahren; Staatswald; Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
+Überwachung des Umweltzustandes; Umwelt-Schadendienst; Umweltverträglichkeitsprüfung
 
 5301 Abteilung Wasser und Stoffe
 
-Vollzug der Gewässerschutzgesetzgebung;
-Wassernutzung und Regalien; Vollzug der Fischereigesetzgebung;
-Vollzug des Chemikalienrechts; Vollzug des Störfallrechts;
-Strahlenschutz; Abfälle und Altlasten; Geothermie
+Gewässerschutz; Gewässernutzung; Fischerei; Nutzung des Untergrundes; Chemikalien; Störfallwesen; Abfälle und Altlasten; Lageranlagen; Deponien; Neobiota; Koordinationsstelle Wasser; Strahlenschutz
 
 5302 Abteilung Lärm und Energie
 
-Vollzug der Lärmschutzgesetzgebung; Vollzug der Energiegesetzgebung;
-Vollzug der Klimaschutz-Gesetzgebung; Stromversorgung
+Lärmschutz; Energieeffizienz und erneuerbare Energien; Wasserkraftnutzung; Klimaschutz; Stromversorgung
 
 5303 Abteilung Luft und Boden
 
-Luftreinhaltung; Bodenschutz; elektromagnetische Strahlung
+Luftreinhaltung; Bodenschutz; nichtionisierende Strahlung (Mobilfunk,
+Lichtverschmutzung); Rohrleitungsanlagen
+
+Anhang zur Organisationsverordnung
 
 5400 Amt für Wirtschaft und Arbeit (AWA)
 
-Wirtschaftsförderung; Vollzug der Tourismusgesetzgebung;
-Regionalpolitik; Grundstückserwerb durch Personen im Ausland;
-Gastgewerbe; Handel mit alkoholischen Getränken;
-ausländische Arbeitskräfte (Drittstaaten); Handelsgewerbe;
-Kleinkredite; Preisbekanntgabe; Reisendengewerbe
+142.121
+
+Tripartite Kommission; Meldestelle für Massenentlassung; Industrie,
+Handel und Gewerbe
 
 5401 Abteilung Standortförderung
-5402 Abteilung Arbeitsinsprektorat
 
-Arbeitnehmerschutz; freier Personenverkehr; Eichwesen; Schwarzarbeit
+Standortförderung; Neue Regionalpolitik; Innovationsförderung;
+Tourismus; Förderung von Arealentwicklungen; Bewilligungen in den
+Bereichen Gastgewerbe, Verkauf von Alkohol, Risikoaktivitäten und
+Handelsreisenden; Aufsicht über Preisbekanntgabe und Konsumkredit; Erwerbstätigkeit von Personen aus Drittstaaten
+
+5402 Abteilung Arbeitsinspektorat
+
+Überwachung des Arbeitsmarktes; Arbeitssicherheit und Gesundheitsschutz; Nacht-, Sonn- und Feiertagsarbeit; Schwarzarbeit; Entsendegesetzgebung; private Arbeitsvermittlung und Personalverleih;
+Eich- und Messwesen
 
 5403 Abteilung Handelsregister
 
-Führung des Handelsregisters
+Führen des Handelsregisters; Grundstückerwerb durch Personen im
+Ausland
 
 5500 Amt für Landwirtschaft (ALW)
 
-Strukturverbesserung; Landwirtschaftliche Kreditkasse; Bäuerliches
-Bodenrecht; Pachtrecht
+Strukturverbesserung; Landwirtschaftliche Kreditkasse; landwirtschaftlicher Inspektionsdienst
 
 5501 Abteilung Direktzahlung und Tierzucht
 
-Administration der Direktzahlungen an die Landwirtschaft;
-Tierzuchtmassnahmen
+Direktzahlungen; Tierzuchtmassnahmen; bäuerliches Boden- und
+Pachtrecht
 
 5502 Abteilung Beratung und Pflanzenschutz
 
-Landwirtschaftliche Ausbildung und Beratung; Pflanzenschutz
+Weiterbildung und Beratung im ländlichen Raum; Pflanzenschutz
+
+Arbeitslosenversicherung AR (ALV AR)
+
+Arbeitslosenversicherung und öffentliche Arbeitsvermittlung
 
 Anhang zur Organisationsverordnung
 
 142.121
-
-Arbeitslosenversicherung AR (ALV AR)
 
 6 Departement Inneres und Sicherheit (DIS)
 6000 Departementssekretariat (DS DIS)
 
 6001 Justizsekretariat (JS)
+6100 Amt für Inneres (AfI)
 
 Aufsicht über Gemeinden und andere Körperschaften des öffentlichen
-Rechts; Spiel- und Lotteriewesen; Datenschutz; ZGB und OR
-Straf- und Massnahmenvollzug; amtliche Verteidigung;
-unentgeltliche Rechtspflege; Strafregister; Schutzaufsicht und
-Bewährungshilfe
+Rechts; Spiel- und Lotteriewesen; Datenschutz; Grundbuch- und
+Beurkundungsinspektorat; Stiftungsaufsicht; Schuldbetreibungs- und
+Konkurswesen; Aufsicht berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland; geistiges Eigentum; unlauterer Wettbewerb; Gesetzgebung über das
+Zivilrecht und die Zivilrechtspflege; Statistik (Organisation und Verbindungstelle)
+Straf- und Massnahmenvollzug; Strafregister; Bewährungshilfe
+Ausländer- und Asylrecht; Bürgerrecht und Zivilstand
 
-6100 Amt für Inneres (AfI)
 6101 Abteilung Bürgerrecht und Zivilstand (ABZ)
 
-Grundbuch- und Beurkundungsinspektorat; Stiftungsaufsicht; Bürgerrecht;
-Zivilstand; Namensrecht; Adoptionen
+Einbürgerungen; Aufsicht über die Zivilstandsämter; Namensänderungen; Prüfung zivilstandsamtlicher Auslandurkunden
 
 6102 Abteilung Migration (MIA)
 
-Migration
+Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche Zwangsmassnahmen
 
 6200 Strassenverkehrsamt (STVA)
 
-Strassenverkehr
+Verkehrszulassungen
 
 6201 Abteilung Administration (STVA-Admin)
+
+Motorfahrzeugsteuern; Administrativmassnahmen
+
 6202 Abteilung Technik und Prüfungen (STVA-TP)
+
+Führerprüfungen; Fahrzeugprüfungen
+
 6300 Amt für Militär und Bevölkerungsschutz (MBS)
-
-Kantonaler Führungsstab
-
 6301 Abteilung Militär (AM)
 
-Wehrpflichtersatzabgabe
-
-6302 Abteilung Zivilschutz (AZ)
-
-Zivilschutz
+Kantonaler Führungsstab
+Militärverwaltung; Wehrpflichtersatzabgabe
 
 Anhang zur Organisationsverordnung
 
-6303 Abteilung Bevölkerungsschutz (AB)
-6400 Kantonspolizei (KAPO)
-
 142.121
 
-Bevölkerungsschutz; wirtschaftliche Landesversorgung
-Vollzug der Waffengesetzgebung
+6302 Abteilung Zivilschutz (AZ)
+
+Zivilschutz; Zivilschutzräume und -anlagen; Tierseuchengruppe;
+Kulturgüterschutz; Koordination der Verbundsaufgaben
+
+6303 Abteilung Bevölkerungsschutz (AB)
+
+Bevölkerungsschutz; wirtschaftliche Landesversorgung; Care Team
+
+6400 Kantonspolizei (KAPO)
+
+Vollzug der Polizeigesetzgebung
 
 6401 Personelles und Support (P+S)
 6402 Kommandodienste (KdoD)
+
+Betrieb der kantonalen Notrufzentrale; Alarmanlagen; Betrieb POLYCOM
+
 6403 Kriminalpolizei (Kripo)
+
+Fahndung und Ermittlung; Jugendkontakt; Sicherheitsberatung
+
 6404 Regional- und Verkehrspolizei (ReVepo)
+
+Verkehr; Intervention bei Häuslicher Gewalt und Stalking; Bewilligung
+von Veranstaltungen und Anlässen
+
 6405 Sicherheitspolizei (Sipo)
+
+Ordnungsdienst; Vollzug der Waffengesetzgebung; Bewilligungen für
+private Sicherheitsdienste; Feuerwerksverkaufsbewilligungen;
+Sprengmittelerwerbsscheine
+
 6500 Staatsanwaltschaft (LeiSta)
+
+Rechtshilfe
+
 6501 Abteilung Erwachsenenstrafrecht (STA)
+
+Strafverfolgung
+
 6502 Abteilung Jugendstrafrecht (Juga)
-Strafanstalt Gmünden (STAG)
+
+Strafverfolgung; Prävention
+
+6600 Strafanstalt Gmünden (STAG)
 Assekuranz (AAR)
 
-Ombudsstelle Rassismus; Rechtshilfe in Zivil- und Strafsachen
+Strafvollzug; Vollzug Ausschaffungshaft; Vollzug Untersuchungshaft
+Feuerschutz
