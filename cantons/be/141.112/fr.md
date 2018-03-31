@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128957/fr"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/128962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les droits politiques (ODP)
-du 04.09.2013 (état au 01.01.2014)
+du 04.09.2013 (état au 01.04.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, alinéa 2, 27, alinéa 5, 35, alinéa 4, 38, alinéa 2, 47, alinéa 1,
@@ -746,13 +746,18 @@ Art. 48
 Matériel de vote
 1. Production
 1
-Les documents énumérés à l’article 45, lettres a à e LDP sont fournis par le
-canton, l’enveloppe-réponse ou l’enveloppe de vote au sens de l’article 45,
-lettre f LDP, par la commune.
+Le canton met à la disposition des communes le papier ainsi qu’un modèle
+pour produire les cartes de légitimation. Les communes impriment les cartes
+de légitimation. *
 2
 
 Les communes peuvent éditer les cartes de légitimation à leurs frais.
 
+3
+
+Les documents énumérés à l’article 45, lettres b à e LDP sont fournis par le
+canton, l’enveloppe-réponse et l’enveloppe de vote au sens de l’article 45,
+lettre f LDP, par la commune. *
 Art. 49
 
 2. Impression des bulletins pour l’élection du Grand Conseil et du
@@ -771,17 +776,17 @@ compétente pour le cercle électoral.
 
 En outre, la préfecture compétente pour le cercle électoral fait imprimer des
 bulletins électoraux sans impression ainsi qu’une brève notice explicative.
+
+15
+
+141.112
+
 Art. 50
 Forme des bulletins adaptés à la saisie automatisée
 1
 Lors des votations, les bulletins adaptés à la saisie électronique sont pourvus
 d’une case libellée oui et d’une case libellée non à cocher pour chacune des
 questions de la votation.
-
-15
-
-141.112
-
 2
 
 Les bulletins adaptés à la saisie électronique présentent une case à cocher à
@@ -827,14 +832,15 @@ Art. 53
 Suisses et Suissesses de l’étranger
 1
 Les communes peuvent limiter l’envoi de matériel de propagande aux électeurs et électrices domiciliés à l’étranger aux personnes qui en font expressément la demande par écrit.
-2
-
-Les communes qui souhaitent limiter l’envoi font parvenir en temps utile une
-carte de commande aux électeurs et électrices suisses de l’étranger.
 
 141.112
 
 16
+
+2
+
+Les communes qui souhaitent limiter l’envoi font parvenir en temps utile une
+carte de commande aux électeurs et électrices suisses de l’étranger.
 
 3.3 Locaux de vote et urnes
 Art. 54
@@ -1097,11 +1103,15 @@ Décision
 04.09.2013
 11.12.2013
 11.12.2013
+06.12.2017
+06.12.2017
 
 Entrée en vigueur
 01.11.2013
 01.01.2014
 01.01.2014
+01.04.2018
+01.04.2018
 
 Elément
 
@@ -1112,14 +1122,20 @@ Référence ROB
 Texte législatif
 Art. 3 al. 2, d
 Art. 5
+Art. 48 al. 1
+Art. 48 al. 3
 
 première version
 modifié
 abrogé
+modifié
+introduit
 
 13-71
 14-14
 14-14
+18-007
+18-007
 
 141.112
 
@@ -1133,15 +1149,21 @@ Décision
 Texte législatif
 Art. 3 al. 2, d
 Art. 5
+Art. 48 al. 1
+Art. 48 al. 3
 
 04.09.2013
 11.12.2013
 11.12.2013
+06.12.2017
+06.12.2017
 
 Entrée en vigueur
 01.11.2013
 01.01.2014
 01.01.2014
+01.04.2018
+01.04.2018
 
 Modification
 
@@ -1150,7 +1172,11 @@ Référence ROB
 première version
 modifié
 abrogé
+modifié
+introduit
 
 13-71
 14-14
 14-14
+18-007
+18-007
