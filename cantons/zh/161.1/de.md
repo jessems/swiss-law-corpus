@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/123732/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/123736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "pdf"
 ---
@@ -41,9 +41,9 @@ einem separaten Stimmkreis gemäss § 17 GPR.
 c. Bestand
 a. Schweizer Bürgerinnen oder Schweizer Bürger sind,
 b. das 18. Altersjahr zurückgelegt haben,
-c. in der Gemeinde politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen Rechte4 und Art. 1 der eidgenössischen Verordnung über die politischen Rechte5 haben und
+c. in der Gemeinde politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen Rechte5 und Art. 1 der eidgenössischen Verordnung über die politischen Rechte6 haben und
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 1
 
@@ -124,7 +124,7 @@ schreibfähige Person eine andere stimmberechtigte Person beauftragen, für sie 
 2 Die beauftragte Person ergänzt die Erklärung mit ihrem Namen
 und ihrer Unterschrift, ferner mit einem Zusatz, der das Vertretungsverhältnis offen legt, wie «in Vertretung» oder «im Auftrag».
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 3
 
@@ -195,16 +195,18 @@ k. Nachrückenlassen einer Ersatzperson (§ 108 Abs. 1 GPR).
 § 14. Das Statistische Amt des Kantons ist
 b. Bei eidgenösWahlen
 a. kantonale Zentralstelle gemäss Art. 5 der eidgenössischen Verord- sischen
-und Abstim5
+und Abstim6
 nung über die politischen Rechte bei eidgenössischen Abstim- mungen12
 mungen,
-b. kantonales Wahlbüro gemäss Art. 7 a der eidgenössischen Verordnung5 bei Nationalratswahlen.
-§ 14 a.11 1 Soweit bei kantonalen kirchlichen Erneuerungswahlen c. Bei kirchund Abstimmungen die Aufgaben der wahlleitenden Behörde dem lichen Wahlen
-AbstimKanton übertragen werden (§ 18 Abs. 2 GPR), erfüllt die Direktion und
+b. kantonales Wahlbüro gemäss Art. 7 a der eidgenössischen Verordnung6 bei Nationalratswahlen.
+§ 14 a. 1 Soweit bei kantonalen kirchlichen Erneuerungswahlen c. Bei kirchund Abstimmungen die Aufgaben der wahlleitenden Behörde dem lichen Wahlen
+AbstimKanton übertragen werden (§ 17 a Abs. 2 lit. a und b Kirchengesetz und
 mungen
-die Aufgaben nach § 13 Abs. 1 und 2 dieser Verordnung. Zudem setzt
-sie Frist nach §§ 49 Abs. 1 und 53 Abs. 1 GPR an und erklärt Vorgeschlagene als gewählt (§ 54 Abs. 1 GPR). Die übrigen übertragenen
-Aufgaben werden vom Statistischen Amt erfüllt.
+4
+vom 9. Juli 2007 [KiG] ), erfüllt die Direktion die Aufgaben nach § 13
+Abs. 1 und 2 dieser Verordnung. Zudem setzt sie Frist nach §§ 49 Abs. 1
+und 53 Abs. 1 GPR an und erklärt Vorgeschlagene als gewählt (§ 54
+Abs. 1 GPR). Die übrigen übertragenen Aufgaben werden vom Statistischen Amt erfüllt.25
 2 Bei kantonalen kirchlichen Ersatzwahlen werden alle dem Kanton übertragenen Aufgaben vom Statistischen Amt erfüllt.
 § 15. Die Präsidentin oder der Präsident des Wahlbüros organi- Wahlbüro
 siert das Wahlbüro in der Weise und legt die Verfahrensabläufe so fest, a. Präsidentin
@@ -215,7 +217,7 @@ Stimmabgabe
 len wird der Urnendienst von Mitgliedern des Wahlbüros versehen.
 im Abstimmungslokal
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 5
 
@@ -327,7 +329,7 @@ g. Friedensrichterinnen und Friedens6 Jahre
 richter
 h. . . .14
 2 Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom
-17. Dezember 19764; Art. 82 Abs. 2 KV2).
+17. Dezember 19765; Art. 82 Abs. 2 KV2).
 
 4. Vorverfahren bei Mehrheitswahlen
 § 24. 1 Auf den Wahlvorschlägen wird für jede vorgeschlagene Angaben auf
@@ -347,7 +349,7 @@ c. Parteizugehörigkeit.
 Vornamen, Geburtsdatum und Adresse an und fügen ihre Unterschrift
 hinzu.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 7
 
@@ -357,8 +359,8 @@ Verordnung über die politischen Rechte (VPR)
 
 4 Der Wahlvorschlag kann mit einer Kurzbezeichnung versehen
 werden.
-5 Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 117 Abs. 3 GPR).
-Solche Begehren können nicht eingesehen werden.
+5 Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 13 Abs. 3 KiG4).
+Solche Begehren können nicht eingesehen werden.25
 
 Prüfung
 
@@ -437,7 +439,7 @@ b. briefliche Stimmabgabe:
 3. Information über den Zeitpunkt der letzten Leerung des Briefkastens und Postfachs der Gemeindeverwaltung, wenn der
 Zeitpunkt vorverlegt ist (§ 70 Abs. 2 GPR),
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 9
 
@@ -521,7 +523,7 @@ Antwortkuverts werden sicher verwahrt.
 2 Werden die Antwortkuverts ungeöffnet in die Urne gelegt, so a. Ohne Vorbearbeitung
 wird deren Zahl täglich gezählt oder geschätzt und im Protokoll festgehalten.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 11
 
@@ -615,7 +617,7 @@ a. die brieflich eingegangenen, gültig eingelegten Wahlzettel mit einem
 Kontrollstempel versehen;
 b. die in die Urne gelegten Wahlzettel, die keinen entsprechenden
 Kontrollstempel aufweisen, mit «ungültig eingelegt» bezeichnet.
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 13
 
@@ -705,7 +707,7 @@ nicht gewählt, und die Differenz zwischen ihrer Stimmenzahl und
 dem absoluten Mehr beträgt weniger als 0,8 Prozent des absoluten
 Mehrs.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 15
 
@@ -800,7 +802,7 @@ c. in einer Tabelle den Sitzanspruch jedes Wahlkreises und jeder Listengruppe, d
 die Listengruppen-Divisoren und die jeder Liste zugewiesene Zahl
 von Sitzen,
 d. die Namen der gewählten Mitglieder des Kantonsrates.
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 17
 
@@ -862,7 +864,7 @@ Verordnung über die politischen Rechte (VPR)
 
 § 65.12 1 Bei der Prüfung der Unterzeichnungen der Unterschrif- Prüfung
 tenlisten verfahren die Stimmregisterführenden nach den Vorgaben der Untervon Art. 19 Abs. 2 und 3 der eidgenössischen Verordnung über die poli- zeichnungen
-tischen Rechte5.
+tischen Rechte6.
 2 Die Stimmregisterführenden bescheinigen die Zahl der gültigen
 Unterzeichnungen der ihnen zur Prüfung unterbreiteten Unterschriftenlisten. Sie datieren die Bescheinigung, unterschreiben sie und senden die geprüften Listen zurück.
 3 Die Stimmregisterführenden wahren das Stimmgeheimnis.
@@ -890,7 +892,7 @@ Gegenvorschlag zur Umsetzungsvorlage auszuarbeiten, so unterbreitet
 ihm der Regierungsrat innert 19 Monaten nach Einreichung der Initiative Bericht und Antrag über die Umsetzungsvorlage sowie den
 Gegenvorschlag. Der Kantonsrat beschliesst darüber innert 29 Monaten nach Einreichung der Initiative.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 19
 
@@ -964,7 +966,7 @@ nach Einreichung der Volksinitiative über ihre Gültigkeit.
 2 In dem Umfang, in dem der Verbandsvorstand die Initiative für
 gültig hält, unterbreitet er sie den Stimmberechtigten innert zwölf Monaten nach ihrer Einreichung zur Abstimmung an der Urne.
 3 Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag
-gilt § 138 a GPR.
+gilt § 138 b GPR.26
 § 71.13, 20 1 Die Mehrheit der Mitglieder des Initiativkomitees kann c. Rückzug
 die Volksinitiative mit schriftlicher Erklärung an den Verbandsvorstand
 zurückziehen.
@@ -973,12 +975,12 @@ zurückziehen.
 Form der allgemeinen Anregung von den Stimmberechtigten ange- von allgemeinen
 nommen, arbeitet der Verbandsvorstand eine Umsetzungsvorlage aus Anregungen
 und bringt sie innert 18 Monaten nach der ersten Abstimmung zur Abstimmung.
-§ 73.20 Für Volksinitiativen in Zweckverbänden mit Delegierten- Zweckverbände
-versammlung gelten §§ 122–138 d GPR unter Beachtung folgender mit Delegiertenversammlung
-Besonderheiten:
+§ 73. Für Volksinitiativen in Zweckverbänden mit Delegierten- Zweckverbände
+versammlung gelten §§ 122–138 e GPR unter Beachtung folgender mit Delegiertenversammlung
+Besonderheiten26:
 a. An die Stelle des Regierungsrates oder der Direktion tritt der Verbandsvorstand, an die Stelle des Kantonsrates die Delegiertenversammlung.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 21
 
@@ -1023,7 +1025,7 @@ nach der Einführung des zentralen Stimmregisters bei ihnen eintreffen, unverzü
 OS 59, 313. Vom Bund genehmigt am 24. November 2004.
 LS 101.
 3 LS 161.
-4 SR 161.1.
+4 LS 180.1.
 2
 
 22
@@ -1034,8 +1036,8 @@ Verordnung über die politischen Rechte (VPR)
 
 5
 
+SR 161.1.
 SR 161.11.
-Obsolet.
 7 Obsolet.
 8 SR 195.1.
 9 SR 195.11.
@@ -1069,8 +1071,12 @@ In Kraft seit 1. Januar 2018.
 In Kraft seit 1. Januar 2018.
 24 Fassung gemäss RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22).
 In Kraft seit 1. Januar 2018.
+25 Fassung gemäss RRB vom 20. Dezember 2017 (OS 73, 123; ABl 2018-01-12).
+In Kraft seit 1. April 2018.
+26 Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In
+Kraft seit 1. April 2018.
 6
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 23
