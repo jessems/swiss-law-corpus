@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2017-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/3120/show_as_json"
+version: "2018-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/3242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte und Behörden in Zivil-, Straf- un
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.09.2017)
+vom 10.05.2010 (Stand 01.04.2018)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -63,7 +63,8 @@ beschliesst:
 <sup>1</sup> Strafverfolgungsbehörden sind
 
 - a. die Polizei nach dem Gesetz über die Luzerner Polizei vom 27. Januar 1988[^6],
-- b. die Staatsanwaltschaft.
+- b. die Staatsanwaltschaft,
+- c. \* andere Personen, denen in der Gesetzgebung entsprechende polizeiliche Aufgaben übertragen sind.
 
 <sup>2</sup> Die in Strafverfahren zuständigen Gerichte sind
 
@@ -1080,6 +1081,7 @@ K 2010 1415 | G 2010 129
 | Erlasstitel | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 1 Abs. 1 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 1 Abs. 4 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
+| § 4 Abs. 1, c. | 04.12.2017 | 01.04.2018 | eingefügt | G 2018-014 |
 | § 4a | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 6 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 7 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
@@ -1193,6 +1195,7 @@ K 2010 1415 | G 2010 129
 | 12.12.2016 | 01.04.2017 | § 35 Abs. 2<sup>bis</sup> | eingefügt | G 2017-036 |
 | 12.12.2016 | 01.04.2017 | § 100<sup>bis</sup> | eingefügt | G 2017-036 |
 | 15.05.2017 | 01.09.2017 | § 21 Abs. 2 | geändert | G 2017-085 |
+| 04.12.2017 | 01.04.2018 | § 4 Abs. 1, c. | eingefügt | G 2018-014 |
 
 [^1]: KR 2010 534
 [^2]: SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
