@@ -3,342 +3,1629 @@ jurisdiction: "VS"
 number: "211.600"
 title: "Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2006-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.600/versions/1681/show_as_json"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/244736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19343"
-format: "lexwork"
+format: "pdf"
 ---
 
 211.600
 
-Ordonnance<br>sur la mensuration officielle
-
-du 29.06.2006 (état 01.07.2006)
+Ordonnance
+sur la mensuration officielle
+(OcMO)
+du 07.03.2018 (état 01.04.2018)
 
 Le Conseil d'Etat du canton du Valais
-
-vu l'article 2 de la loi cantonale sur la mensuration officielle et l'information géographique du 16 mars 2006;
-
-sur la proposition du Département de l'économie et du territoire,
-
+vu l'article 2 de la loi cantonale sur la mensuration officielle du 16 mars
+2006;
+sur la proposition du Département des finances et de l’énergie,
 ordonne:
 
-# 1 Procédure pour la détermination des limites cantonales et communales
+1 Procédure pour la détermination des limites territoriales
+Art. 1
 
-###### Art. 1 Principe
+Principe
 
-<sup>1</sup> Les limites communales doivent correspondre avec les limites des biens-fonds.
+Les limites des communes municipales (ci-après: communes) doivent correspondre avec les limites des immeubles.
+1
 
-###### Art. 2 Procédure
+Art. 2
 
-<sup>1</sup> Si des limites communales doivent être adaptées aux limites des biens-fonds, les modifications sont réglées par convention entre les communes; celles-ci établissent les documents nécessaires à l'inscription au registre foncier.
+Limites communales et cantonales
 
-<sup>2</sup> Si les communes ne peuvent s'entendre, le Conseil d'Etat décide.
+Si des limites communales doivent être adaptées pour coïncider avec les limites des immeubles, les modifications sont réglées par convention entre
+les communes concernées; celles-ci établissent les documents nécessaires
+à l'inscription au registre foncier, avec l’accord des propriétaires des immeubles, si la limite de l’immeuble a déjà été approuvée.
+1
 
-<sup>3</sup> Lorsque la limite communale est en même temps limite cantonale, les modifications doivent être approuvées par l'autorité compétente des cantons concernés.
+2
 
-###### Art. 3 Frais
+Si les communes ne peuvent s'entendre, le Conseil d'Etat décide.
 
-<sup>1</sup> Les frais de géomètre pour l'établissement des plans de modification de limite intercommunale sont à la charge des communes concernées.
+Lorsque la limite communale est en même temps une limite cantonale, les
+modifications doivent être approuvées par l’autorité compétente des cantons
+concernés.
+3
 
-<sup>2</sup> S'il n'est rien convenu d'autre, les frais sont répartis à parts égales entre les communes concernées.
+Si des frontières nationales sont concernées, les autorités compétentes
+doivent être impliquées.
+4
 
-# 2 Procédure pour l'abornement et le premier relevé des immeubles
+* Tableaux des modifications à la fin du document
 
-###### Art. 4 Compétence
+1
 
-<sup>1</sup> Après signature du contrat pour l'exécution de la mensuration officielle, seul l'ingénieur géomètre breveté adjudicataire est habilité à entreprendre des travaux dans le périmètre concerné.
+211.600
+Art. 3
 
-<sup>2</sup> Chaque extrait délivré par le cadastre communal ou le registre foncier doit porter la mention "mensuration officielle en cours".
+Frais pour la détermination des limites communales
 
-###### Art. 5 Financement
+Les frais de géomètre pour l'établissement des plans modifiant les limites
+communales sont à la charge des communes concernées.
+1
 
-<sup>1</sup> Le canton fait l'avance pour les communes des frais pris en compte d'abornement, de premier relevé et de renouvellement par l'octroi d'un prêt sans intérêt.
+A défaut d’autre convention, les frais sont répartis à parts égales entre les
+communes concernées.
+2
 
-<sup>2</sup> La commune doit rembourser le prêt sur une période comprise entre le début des travaux et le décompte final en fonction de l'avancement des travaux.
+Art. 4
 
-###### Art. 6 Détermination des limites
+Frontière nationale
 
-<sup>1</sup> La publication pour l'invitation à la détermination des limites doit paraître dans le Bulletin officiel du canton et à la commune concernée. En même temps, le service doit être informé par écrit du début des travaux.
+Les limites correspondant à la frontière nationale sont déterminées sur la
+base du droit fédéral ou des traités internationaux.
+1
 
-<sup>2</sup> Un bulletin d'information contenant le numéro de propriétaire, une brève description de la procédure, les directives pour la détermination des limites et la liste des parcelles concernées est adressé par lettre recommandée à chaque propriétaire.
+Les limites des immeubles le long de la frontière nationale correspondent
+au tracé de celles-ci.
+2
 
-<sup>3</sup> Les limites sont déterminées sur la base des indications et des déclarations des propriétaires, des actes de mutation inscrits au registre foncier, de la description des biens-fonds du cadastre communal et des plans du cadastre, des anciens titres d'acquisition et des contrats de servitudes existants.
+Pour toute modification de limites d’immeubles le long de la frontière nationale, l'instance de surveillance mandate un ingénieur géomètre inscrit au registre fédéral des ingénieurs géomètres (ci-après: ingénieur géomètre); cette
+modification est inscrite au registre foncier.
+3
 
-<sup>4</sup> Dans le cadre de la détermination des limites, des limites inappropriées doivent être corrigées avec l'accord des propriétaires. Il peut être procédé à des redressements et à des modifications de limites de peu d'importance.
+L'instance de surveillance informe l'Office fédéral de la topographie des
+dommages constatés ou des risques encourus par les signes de démarcation le long de la frontière nationale.
+4
 
-<sup>5</sup> Pour réduire le nombre de points limites dans les courbes, le géomètre doit utiliser des arcs de cercle au lieu de cordes polygonales.
+2 Procédure pour l'abornement, le premier relevé des
+immeubles et le renouvellement
+Art. 5
 
-###### Art. 7 Premier relevé
+Compétence
 
-<sup>1</sup> En tenant compte des directives du service, le principe de la liberté des méthodes est applicable au premier relevé.
+Seul l’ingénieur géomètre désigné à l’issue d’une procédure d’adjudication
+est compétent pour procéder à l’abornement, au premier relevé des immeubles ainsi qu’au renouvellement dans le périmètre concerné.
+1
 
-###### Art. 8 Adresses des bâtiments
+L’ingénieur géomètre désigné à l’alinéa 1 sera ensuite seul compétent pour
+effectuer la mise à jour permanente dans ce même périmètre.
+2
 
-<sup>1</sup> Afin d'obtenir sur l'ensemble du territoire la couche d'information "adresses des bâtiments", une désignation des noms de rues et une numérotation des bâtiments sont nécessaires.
+Chaque extrait délivré par le cadastre de la commune ou par le registre
+foncier doit porter la mention "mensuration officielle en cours".
+3
 
-<sup>2</sup> Si les noms de rues et la numérotation des bâtiments manquent, les communes les établissent selon les directives du service.
+2
 
-# 3 Mise à jour permanente et périodique
+211.600
+Art. 6
 
-###### Art. 9 Mise à jour
+Détermination des limites
 
-<sup>1</sup> Tous les éléments de la mensuration officielle sont soumis à la mise à jour.
+L’avis officiel invitant à la détermination des limites des immeubles est publié dans le bulletin officiel du canton ainsi que dans la commune concernée.
+Parallèlement, l’instance de surveillance doit être informée par écrit du début
+des travaux.
+1
 
-<sup>2</sup> Pour la mise à jour, le service conclut avec le géomètre officiel et son bureau un contrat d'une durée limitée.
+Une circulaire d'information contenant le numéro de propriétaire, une brève
+description de la procédure, les directives pour la détermination des limites
+et la liste des immeubles concernés est adressée par lettre recommandée à
+chaque propriétaire.
+2
 
-<sup>3</sup> Les tâches du géomètre officiel sont de:
+Les limites sont déterminées sur la base des indications et déclarations
+des propriétaires, des actes de mutation inscrits au registre foncier, de la
+description des immeubles figurant au cadastre communal, des plans de cadastre, des anciens titres d'acquisition et des contrats de servitudes existants.
+3
 
-- a) veiller à la mise à jour permanente des éléments de la mensuration officielle;
-- b) exécuter les mandats de modifications de limites des immeubles et poser ou rétablir les signes de démarcation;
-- c) permettre la consultation des données et délivrer sur demande des extraits ou des restitutions;
-- d) établir les plans pour le registre foncier et attester de leur exactitude;
-- e) conserver les données qui leur sont confiées;
-- f) archiver les extraits pour le registre foncier et la documentation technique;
-- g) livrer, en même temps que la remise des actes de mutation au mandant, les documents nécessaires au service;
-- h) mettre à disposition le personnel et le matériel nécessaires à l'accomplissement de sa tâche. Les données numériques doivent pouvoir être reprises, élaborées et livrées au moyen de l'interface de la mensuration officielle;
-- i) livrer au service jusqu'au 31 mars le jeu de données complètement mis à jour des communes respectives pour l'année écoulée; la date limite est fixée au 31 décembre pour la dernière année du contrat;
-- j) livrer au service jusqu'au 31 mars la récapitulation des frais et le rapport annuel de l'année écoulée; la date limite est fixée au 31 décembre pour la dernière année du contrat.
+Dans le cadre de la détermination des limites, les limites inappropriées
+doivent être corrigées avec l'accord des propriétaires. Des redressements et
+des modifications de limites de peu d'importance peuvent être effectués.
+4
 
-<sup>4</sup> Lors de violations graves ou répétées des devoirs, le contrat peut être rompu sans délai.
+Pour réduire le nombre de points limites dans les courbes, le géomètre doit
+utiliser des arcs de cercle au lieu de cordes polygonales.
+5
 
-<sup>5</sup> Le retrait du mandat ne donne aucun droit au géomètre officiel à prétendre à des dédommagements envers le canton.
+Art. 7
 
-###### Art. 10 Mise à jour permanente
+Adresses des bâtiments
 
-<sup>1</sup> Les géomètres officiels sont tenus d'exécuter tous les mandats.
+Une couche d'information "adresses des bâtiments" est introduite pour l’ensemble du territoire. Dans ce but, chaque bâtiment est systématiquement individualisé à l’aide d’un nom de rue et d’un numéro.
+1
 
-<sup>2</sup> Ils doivent conclure une assurance responsabilité professionnelle.
+Le nom des rues et la numérotation des bâtiments sont définis par les communes selon les directives de l’instance de surveillance et conformément à
+la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes.
+2
 
-<sup>3</sup> Les communes ou la canton sont tenus d'annoncer au moins une fois par année au géomètre officiel les modifications qui sont soumises à mise à jour. Si le géomètre officiel constate des éléments manquants qui n'ont pas été annoncés mais qui sont soumis à la mise à jour, il en informe par écrit la commune et le service. Après accord du service, il relève ensuite ces éléments.
+Les adresses des bâtiments déjà existantes mais non conformes aux directives de l'instance de surveillance doivent être modifiées par la commune.
+3
 
-<sup>4</sup> La commune fait l'avance des frais pour la mise à jour annuelle.
+Art. 8
 
-<sup>5</sup> Dans le cadre de la mise à jour des bâtiments, les points limites manquants sont à signaler aux propriétaires concernés et à rétablir à leur demande.
+Financement
 
-<sup>6</sup> Les travaux de mise à jour sont rétribués sur la base du tarif d'honoraires TH33.
+Le canton fait l'avance, en faveur des communes, des frais pris en compte
+pour l’abornement, le premier relevé et le renouvellement, en octroyant un
+prêt sans intérêt.
+1
 
-<sup>7</sup> Les travaux qui ne sont pas considérés comme de la mise à jour permanente ne font pas partie du contrat de mise à jour et sont mis en soumission et adjugés selon la législation sur les marchés publics.
+3
 
-<sup>8</sup> Le service peut mettre à disposition des communes ou de tout autre mandant ses compétences professionnelles pour la mise en soumission des travaux.
+211.600
+La commune doit rembourser le prêt sur une période comprise entre le début des travaux et le décompte final, en fonction de l'avancement des travaux.
+2
 
-# 4 Exigences et modalités pour les mutations
+3 Mise à jour permanente et périodique
+Art. 9
 
-###### Art. 11 Compétence
+Ingénieur géomètre
 
-<sup>1</sup> Un procès-verbal de mutation doit être établi pour toute modification de limite. En même temps que la livraison du dossier de mutation au mandant, le dossier technique de la mutation est livré au service.
+Celui qui entend modifier la limite d’un immeuble mandate un ingénieur
+géomètre inscrit au registre des géomètres pour exécuter les travaux nécessaires.
+1
 
-<sup>2</sup> A l'exception des cas prévus dans le droit fédéral, le procès-verbal de mutation doit être établi après la pose des signes de démarcation.
+Art. 10
+1
 
-<sup>3</sup> Lors d'un premier relevé, d'un renouvellement, d'un remembrement et d'une rectification de limites, d'un remaniement parcellaire ou d'une expropriation, seul l'ingénieur géomètre breveté adjudicataire des travaux est responsable de la mise à jour permanente dans le périmètre concerné.
+Principe
 
-###### Art. 12 Documents de mutation
+Tous les éléments de la mensuration officielle sont soumis à la mise à jour.
 
-<sup>1</sup> Le procès-verbal de mutation contient les éléments suivants:
+Chaque ingénieur géomètre qui participe aux travaux de la mise à jour permanente du territoire cantonal doit s’affilier à l'infrastructure de mise à jour
+du canton. L’instance de surveillance conclut un contrat avec l'ingénieur
+géomètre, et son bureau, selon un modèle obligatoire. Le contrat est au nom
+de l’ingénieur géomètre et de son bureau. Si plusieurs ingénieurs géomètres
+travaillent dans le même bureau, seuls les ingénieurs géomètres qui ont signés le contrat et payé les frais de connexion ont l’autorité de signature pour
+les travaux de mise à jour effectués dans la mensuration officielle. Le contrat
+porte notamment sur l’accès aux données et le contrôle y relatif, l’utilisation
+des données consultées, la protection contre les accès non autorisés aux
+données, les restrictions de transmission de ces données à des tiers, les
+émoluments et autres modalités d’intégration à l’infrastructure de mise à
+jour.
+2
 
-- a) la page titre;
-- b) le plan de mutation avec les surfaces partielles;
-- c) le tableau de mutation;
-- d) la description des biensfonds de l'ancien état avec indication des propriétaires;
-- e) la description des biensfonds du nouvel état.
+La présente ordonnance contient en annexe un tarif indicatif pour la mise à
+jour permanente. Pour chaque mutation, le canton perçoit un émolument
+calculé sur cette base auprès de l’ingénieur géomètre. Pour le calcul de
+l’émolument cantonal, l’ingénieur géomètre établit un décompte selon le modèle du tarif indicatif. Ce décompte doit être déposé avec la mutation sur la
+plateforme informatique centrale.
+3
 
-<sup>2</sup> Lors d'une expropriation, le procès-verbal de mutation contient les éléments suivants:
+4
 
-- a) la page titre;
-- b) le plan de mutation avec les surfaces partielles;
-- c) le tableau de mutation;
-- d) la description des biensfonds de l'ancien état avec indication des propriétaires;
-- e) la description des biensfonds du nouvel état avec indication des propriétaires.
+211.600
+Art. 11
 
-<sup>3</sup> Le dossier technique à l'intention du canton comportera, en sus du procès-verbal de mutation, les levés de terrain ainsi que les calculs y relatifs.
+Mise à jour permanente
 
-###### Art. 13 Mutation de bureau
+Les propriétaires et les autorités compétentes, ou toute autre personne impliquée dans la réalisation d‘une tâche qui lui est dévolue sur la base d’une
+disposition légale, charge un ingénieur géomètre d’effectuer les modifications relatives aux données de la mensuration officielle, soit:
+1
 
-<sup>1</sup> Un procès-verbal de mutation sans abornement ni mensuration préalables ne peut être établi que:
+a)
+b)
 
-- a) si les lieux ne sont pas accessibles pour effectuer ces opérations et s'il n'est pas possible d'éliminer les obstacles sans causer des dégâts importants, ou
-- b) si des morcellements importants sont effectués en relation avec un plan d'aménagement de détail dont la réalisation est imminente.
+la mutation des immeubles;
+le rétablissement des signes de démarcation.
 
-<sup>2</sup> Le géomètre indique sur le procès-verbal de mutation que l'abornement et le levé interviendront ultérieurement et que les propriétaires ont eu connaissance de cette situation et qu'ils s'engagent à en informer tout acquéreur ultérieur.
+La commune est tenue, au moins une fois par année, de mandater un in génieur géomètre pour la mise à jour des éléments de la mensuration officielle, qui sont soumis à une procédure d'autorisation ou de mise à l'enquête
+officielle, soit:
+2
 
-<sup>3</sup> Dès que les circonstances le permettent, le géomètre procède d'office à la pose des signes de démarcation. La tolérance admise dans ce cas pour la pose des signes de démarcation correspond à la moitié de celle du niveau de tolérance défini dans cette zone.
+a)
+b)
+c)
 
-###### Art. 14 Mutation de projet
+la mutation de bâtiments;
+la mutation d’objets divers;
+les mutations de limites de natures, si elles ne font pas déjà l’objet
+d’une expropriation.
 
-<sup>1</sup> Un procès-verbal de mutation peut être établi sur la base d'un projet de construction lorsque l'emplacement exact d'une limite doit correspondre aux limites d'une construction projetée.
+Si l’ingénieur géomètre mandaté constate des éléments manquants qui n'ont
+pas été annoncés mais qui sont soumis à la mise à jour, il en informe par
+écrit la commune. Après avoir obtenu l’accord de celle-ci, il relève ces élé ments.
+3
 
-<sup>2</sup> Le géomètre adjudicataire indique ce fait sur le procès-verbal de mutation et requiert du registre foncier d'opérer une mention en conséquence.
+La commune avance les frais pour la mise à jour annuelle.
 
-<sup>3</sup> L'implantation de la construction est effectuée sous le contrôle du géomètre adjudicataire.
+Dans le cadre de la mise à jour des bâtiments, les signes de démarcation
+manquants sont rétablis d’office après information préalable au propriétaire.
+S’il s’agit d’une mutation avec matérialisation différée, l’ingénieur géomètre
+en charge de la mutation est également responsable de la matérialisation.
+4
 
-<sup>4</sup> Si la limite fixée sur le procès-verbal de mutation s'écarte de la construction dont elle dépend, le géomètre adjudicataire convoque les propriétaires concernés en vue de l'adaptation de la limite.
+L’autorité compétente mandate un ingénieur géomètre pour la mise à jour
+de la mensuration officielle concernant:
+5
 
-<sup>5</sup> Si un accord peut être trouvé, le géomètre adjudicataire dresse un procès-verbal de mutation; sinon il renvoie les parties devant la juridiction civile.
+a)
+b)
+c)
+d)
+e)
 
-<sup>6</sup> Le géomètre adjudicataire requiert d'office la radiation de la mention lorsque l'emplacement correspond aux limites de la construction et en cas d'accord des propriétaires concernés sur la modification de la limite.
+la constatation de la nature forestière, défrichement et reboisement;
+les zones de protection (hauts- et bas-marais);
+les périmètres des territoires en mouvements permanents;
+la reconstruction et remise en état des points fixes;
+la modification des limites territoriales.
 
-<sup>7</sup> Dès que les circonstances le permettent, le géomètre adjudicataire procède d'office à la pose des signes de démarcation. La tolérance admise dans ce cas correspond à la moitié de celle du niveau de tolérance défini dans cette zone.
+Le propriétaire d’ouvrage mandate un ingénieur géomètre d’effectuer la
+mise à jour de la mensuration officielle lors de la construction et de la démolition de conduites soumise à la loi fédérale sur les installations de transport
+par conduites.
+6
 
-###### Art. 15 Autres mutations
+5
 
-<sup>1</sup> Le géomètre officiel met à jour au moins une fois par année les éléments de la mensuration officielle soumis à la mise à jour.
+211.600
+Art. 12
 
-<sup>2</sup> Il livre les documents nécessaires au service immédiatement après leur introduction dans son jeu de données.
+Mise à jour lors de travaux en cours dans la mensuration officielle
 
-# 5 Coordination des procédures lors d'améliorations foncières agricoles et de remembrements urbains avec la mensuration officielle
+Lorsqu’un premier relevé, un renouvellement ordinaire ou technique, ou
+encore une numérisation préalable est en cours, l’ingénieur géomètre chargé de ces travaux doit être mandaté pour l’exécution de la mise à jour permanente.
+1
 
-###### Art. 16 Méthode combinée
+Pendant l'exécution d'une mise à jour périodique ou lors d'adaptations particulières qui présentent un intérêt national exceptionnellement élevé, le libre
+choix de l’ingénieur géomètre est garanti. L’ingénieur géomètre en charge
+de la mise à jour permanente doit alors coordonner les travaux avec l’ingénieur géomètre en chargé de la mise à jour périodique.
+2
 
-<sup>1</sup> Les améliorations foncières agricoles modifiant la propriété ainsi que les remembrements urbains, s'effectuent selon la méthode combinée avec la mensuration officielle.
+Art. 13
 
-<sup>2</sup> Cette méthode combinée signifie que les travaux de remembrement ou de remaniement parcellaire et de mensuration officielle sont réglés dans un même contrat et qu'ils sont exécutés par le même ingénieur géomètre breveté.
+Points fixes et limites territoriales
 
-<sup>3</sup> Les services concernés par la méthode combinée sont responsables de l'exécution et du contrôle de leurs tâches respectives.
+L'ingénieur géomètre doit signaler sans tarder les points fixes et les points
+limites territoriaux manquants à l'instance de surveillance.
+1
 
-<sup>4</sup> Après le début des travaux mentionnés ci-dessus, seul l'ingénieur géomètre breveté adjudicataire est habilité à exécuter des travaux dans les périmètres concernés.
+Si des nouveaux points fixes planimétriques de catégorie 3 (PFP 3 selon
+OTEMO)doivent être posés durant les travaux de mise à jour permanente,
+un accord préalable doit être trouvé entre l’ingénieur géomètre et l'instance
+de surveillance.
+2
 
-<sup>5</sup> Le service fixe le périmètre et désigne les documents et les données à transmettre au géomètre officiel.
+L'instance de surveillance coordonnela reconstruction des limites territoriales manquantes.
+3
 
-<sup>6</sup> La transmission des documents et des données suit à l'inscription au registre foncier.
+Art. 14
 
-###### Art. 17 Ancien état
+Objets projetés
 
-<sup>1</sup> L'ancien état est dressé sur la base des données de la mensuration officielle existante.
+Pour les objets projetés, la commune avise l’ingénieur géomètre qui a établi le plan de situation officiel contenu dans le permis de construire en vigueur. L’ingénieur géomètre met à jour sans tarder les données relatives
+aux objets projetés.
+1
 
-<sup>2</sup> Si la mensuration officielle fait défaut, les données doivent être déterminées selon les directives du service.
+L'instance de surveillance peut donner des instructions à la commune
+concernant les données nécessaires pour les objets projetés.
+2
 
-###### Art. 18 Nouvel état
+Art. 15
 
-<sup>1</sup> Pour le report du nouvel état sur le terrain, l'implantation des points est directement contrôlée par un levé. Ce levé doit être documenté en conséquence.
+Expropriations
 
-<sup>2</sup> Cette implantation permet de voir quels points peuvent être directement matérialisés à l'endroit prévu et quels points doivent être déplacés. Ensuite, les signes de démarcation sont posés. Ceux-ci doivent être contrôlés par une mensuration appropriée.
+Dans le cas où une expropriation concerne plusieurs immeubles, l'ingénieur géomètre convient de la marche à suivre avec l'instance de surveillance.
+1
 
-<sup>3</sup> Afin que les coordonnées théoriques calculées puissent être reprises, la pose des signes de démarcation doit être comprise dans la moitié des tolérances du niveau de tolérance respectif. Dans ce cas, le contrôle de la pose des signes de démarcation a valeur de deuxième levé. Si un point ne peut pas être implanté à l'endroit voulu, il doit faire l'objet d'un levé contrôlé.
+6
 
-###### Art. 19 Inscription au registre foncier
+211.600
+Art. 16
 
-<sup>1</sup> Pour l'inscription du nouvel état au registre foncier: la mensuration officielle doit être achevée avant l'inscription du nouvel état au registre foncier.
+Empiétement de constructions et d’installations
 
-<sup>2</sup> Pour l'inscription du nouvel état au registre foncier: l'inscription au registre foncier sera accompagnée des pièces suivantes:
+Si lors d'une mutation, il est constaté qu’une construction ou une installation empiète sur l’immeuble voisin, l'ingénieur géomètre exécutant doit aviser le propriétaire concerné par écrit et le rendre attentif aux articles 674 et
+675 du code civil (CC). Il en avise également le registre foncier.
+1
 
-- a) un plan de situation de l'ancien état avec le périmètre approuvé;
-- b) un plan de situation de l'ancien état avec les servitudes et le périmètre approuvé;
-- c) un plan de situation du nouvel état avec le périmètre approuvé;
-- d) un plan de situation du nouvel état avec les servitudes et le périmètre approuvé;
-- e) servitudes:
-  -  indication de la nature des servitudes et indication des fonds servants et dominants,
-  -  indication des servitudes à radier ou à modifier;
-- f) la comparaison des parcelles ancien état - nouvel état avec indication du numéro de plan, du numéro de parcelle, de la surface et du numéro de propriétaire;
-- g) la description des biens-fonds de l'ancien état;
-- h) la description des biens-fonds du nouvel état;
-- i) la liste des propriétaires;
-- j) le bulletin de propriété.
+4 Exigences et modalités relatives aux mutations
+Art. 17
 
-# 6 Collaboration entre la mensuration officielle, le registre foncier et les autorités fiscales
+Compétence
 
-###### Art. 20 Collaboration
+Un procès-verbal de mutation doit être établi par un ingénieur géomètre
+pour toute modification de limites. Parallèlement à la remise du dossier de
+mutation au mandant, le dossier technique relatif à la mutation doit être déposé auprès de l’instance de surveillance.
+1
 
-<sup>1</sup> Le géomètre officiel, le registre foncier et les autorités fiscales collaborent réciproquement. Ils s'échangent gratuitement les informations nécessaires à leurs tâches.
+A l'exception des cas prévus par le droit fédéral, le procès-verbal de mutation doit être établi après la pose des signes de démarcation.
+2
 
-<sup>2</sup> Les géomètres officiels et les autorités fiscales veillent à ce que la couche d'information biens-fonds corresponde avec celle du registre foncier.
+Art. 18
+1
 
-<sup>3</sup> Pour le reste, les relations entre les géomètres officiels et le registre foncier s'établiront conformément aux directives du service responsable de la géomatique et du service responsable des registres fonciers.
+Documents de mutation
 
-<sup>4</sup> Les différends entre les géomètres officiels et le registre foncier sont réglés sans recours par le Conseil d'Etat.
+Le procès-verbal de mutation contient les éléments suivants:
 
-<sup>5</sup> Pour l'inscription d'une mutation, le requérant (notaire ou teneur des registres) doit demander les indications nécessaires concernant les taxes auprès des autorités fiscales compétentes.
+a)
+b)
+c)
+d)
+e)
 
-# 7 Procédure pour la constatation du périmètre des territoires en mouvement permanent
+la page de titre;
+le plan de mutation avec les surfaces partielles;
+le tableau de mutation;
+la description des biens-fonds selon l'ancien état;
+la description des biens-fonds selon le nouvel état.
 
-###### Art. 21 Principe de délimitation
+Le dossier technique à l'intention du canton comportera, en sus du procèsverbal de mutation, les levés de terrain ainsi que les calculs y relatifs.
+2
 
-<sup>1</sup> Les territoires en mouvement permanent visés par la présente ordonnance sont caractérisés par des mouvements de glissement permanent à grande échelle (concernant plusieurs immeubles et plusieurs hectares). Ils se produisent lentement et sur de grandes périodes.
+Art. 19
 
-<sup>2</sup> Les critères prépondérants pour la désignation de ces territoires sont la couverture du sol, l'utilisation du sol mais aussi la valeur des immeubles concernés.
+Mutation de bureau
 
-<sup>3</sup> Dans la mesure où des territoires improductifs sont touchés par des glissements de terrain permanents, il peut être renoncé, compte tenu de ces critères, à la désignation de ces territoires et à l'établissement d'un périmètre correspondant.
+Un procès-verbal de mutation sans abornement ni mensuration préalable
+ne peut être établi que si:
+1
 
-<sup>4</sup> Pour le niveau de tolérance 5, il est possible de renoncer pour des raisons de coût à une délimitation de ces territoires.
+a)
 
-###### Art. 22 Critères de délimitation
+b)
 
-<sup>1</sup> Une délimitation de territoires en mouvement permanent est établie si les critères suivants sont remplis:
+les lieux ne sont pas accessibles pour effectuer ces opérations et s'il
+n'est pas possible d'éliminer les obstacles sans causer des dégâts importants, ou
+des morcellements importants sont effectués en relation avec un plan
+d'aménagement de détail dont la réalisation est imminente.
+7
 
-- a) les glissements dépassent les valeurs indicatives suivantes: Tolérances de la couche d'information des biens-fonds pour des points exactement définis, conformément à l'art. 31 OTEMO
-  -  NT2: Tolérance = 3\*3.5cm = 10.5cm / 10 ans = env. 1 cm/an
-  -  NT3: Tolérance = 3\*7cm = 21.0cm / 10 ans = env. 2 cm/an
-  -  NT4: Tolérance = 3\*15cm = 45.0cm / 10 ans = env. 5 cm/an
-  -  NT5: En règle générale pas de délimitation
-- b) en général, un laps de temps de 20 ans doit s'écouler entre la mesure 0 et la deuxième mensuration. Des mesures de répétition des points de contrôle peuvent au besoin être exécutées après dix ans;
-- c) le glissement est encore actif et ne s'est pas entièrement immobilisé;
-- d) les vecteurs de glissement sont à peu près parallèles à la ligne de plus grande pente (plausibilité);
-- e) si l'altitude des points fixes et des points de contrôle a été déterminée, celle-ci doit aussi être utilisée dans l'appréciation de la plausibilité des glissements;
-- f) si seules des parties d'une parcelle sont concernées, il faut en général englober toute la parcelle dans la "zone de glissement". L'inscription d'une mention au registre foncier s'opère aussi pour des parcelles entières;
-- g) la zone d'écrasement doit être intégrée dans le périmètre.
+211.600
+L’ingénieur géomètre mandaté indique sur le procès-verbal de mutation
+que l'abornement et le levé interviendront ultérieurement, que les propriétaires ont eu connaissance de cette situation et qu'ils ont l’obligation d’en informer tout futur acquéreur.
+2
 
-###### Art. 23 Obligation d'annonce et dépôt public
+Dès que les circonstances le permettent, l’ingénieur géomètre procède
+d'office à la pose des signes de démarcation.
+3
 
-<sup>1</sup> Les communes, les propriétaires et les géomètres ont l'obligation d'annoncer au service les territoires connus en mouvement permanent au sens de l'article 660a de CC avant d'entreprendre des travaux de mensuration.
+Art. 20
 
-<sup>2</sup> Sur la base de cette annonce, le Conseil d'Etat attribue un mandat pour la délimitation du périmètre.
+Mutation de projet
 
-<sup>3</sup> Une fois le périmètre fixé, il est mis au dépôt public pendant une durée de 30 jours; les propriétaires fonciers concernés en sont informés par publication officielle et par lettre recommandée.
+Un procès-verbal de mutation peut être établi sur la base d'un projet de
+construction lorsque l'emplacement exact d'une limite doit correspondre aux
+limites d'une construction projetée.
+1
 
-<sup>4</sup> Pendant la durée du dépôt public, ils peuvent former réclamation auprès du Conseil d'Etat.
+L’ingénieur géomètre mandaté indique ce fait sur le procès-verbal de mutation. Le registre foncier compétent procède à l’inscription d’une mention y relative. L'implantation de la construction est effectuée sous le contrôle de cet
+ingénieur géomètre.
+2
 
-###### Art. 24 Indications du périmètre
+Si la limite fixée sur le procès-verbal de mutation diffère de la limite du pro jet de construction, l’ingénieur géomètre mandaté convoque les propriétaires
+concernés dans le but d’adapter la limite.
+3
 
-<sup>1</sup> Le plan du périmètre "territoire en mouvement permanent" contient les informations suivantes:
+En cas d’accord, l’ingénieur géomètre mandaté dresse un procès-verbal de
+mutation; si aucun accord n’est trouvé, les parties pourront saisir l’autorité
+compétente en vertu du droit privé.
+4
 
-- a) limites des parcelles et numéro des parcelles;
-- b) couverture du sol;
-- c) délimitation à la parcelle près de la zone de glissement;
-- d) indication du nord, de l'échelle;
-- e) titre avec nom de la commune et de la zone de glissement, date, signature du géomètre;
-- f) nomenclature;
-- g) éventuellement courbes de niveau;
-- h) éventuellement la répartition des zones.
+5
 
-<sup>2</sup> Les documents suivants accompagnent le plan du périmètre:
+Après l’abornement, l'ingénieur géomètre informe le registre foncier que :
 
-- a) plan avec les vecteurs de glissement annuel, indication de la date de la mesure zéro et de la date de la mesure suivante;
-- b) liste des surfaces des parcelles ancien - nouveau, si existante;
-- c) liste des propriétaires (liste faisant apparaître les parcelles avec leurs propriétaires respectifs);
-- d) rapport technique (raison de la délimitation, procédure, éventuelle participation d'experts);
-- e) expertise géologique (à défaut se référer à la carte de danger);
-- f) documents concernant la procédure d'autorisation;
-- g) support de données avec l'ancien état et la deuxième mensuration, si existant.
+a)
+b)
 
-###### Art. 25 Approbation du plan du périmètre
+la mention peut être radiée;
+une mutation de correction doit être effectuée, la mention pouvant être
+radiée seulement après exécution de cette mutation.
 
-<sup>1</sup> Lorsque les procédures de réclamation et de recours sont terminées, le conseil d'Etat approuve le plan du périmètre.
+5 Coordination des procédures avec la mensuration officielle
+lors d'améliorations foncières agricoles et de remembrements
+urbains
+Art. 21
 
-<sup>2</sup> Cette décision est publiée au Bulletin officiel et une mention est inscrite au registre foncier pour les biens-fonds concernés. Les propriétaires fonciers en sont informés par lettre recommandée du service.
+Méthode combinée
 
-###### Art. 26 Frais de procédure
+Dans le cadre d’améliorations foncières agricoles impliquant une modification de limites et de remembrements urbains, la mensuration officielle s’effectue selon la méthode combinée.
+1
 
-<sup>1</sup> Les frais de la procédure de délimitation sont à la charge du canton.
+8
 
-###### Art. 27 Immobilisation du territoire en mouvement permanent
+211.600
+Cette méthode combinée implique que les travaux de remembrement ou
+de remaniement parcellaire et les travaux de mensuration officielle sont réglés dans un même contrat et qu'ils sont exécutés par le même ingénieur
+géomètre.
+2
 
-<sup>1</sup> Si, un territoire en mouvement permanent est définitivement stabilisé et si cet état est confirmé par des campagnes de mesures périodiques, le Conseil d'Etat peut ordonner la suppression de la mention au registre foncier.
+Les services concernés par la méthode combinée sont responsables de
+l'exécution et du contrôle de leurs tâches respectives.
+3
 
-# 8 Dispositions finales
+Après le début des travaux mentionnés ci-dessus, seul l'ingénieur géomètre mandaté est habilité à exécuter des travaux dans les périmètres
+concernés.
+4
 
-###### Art. 28 Entrée en vigueur
+L’instance de surveillance fixe le périmètre et désigne les documents ainsi
+que les données à lui transmettre.
+5
 
-<sup>1</sup> L'ordonnance entre en vigueur avec publication au Bulletin officiel en même temps que la loi sur la mensuration officielle et l'information géographique.
+La transmission des documents et des données à l’instance de surveillance suit l’inscription au registre foncier.
+6
 
-RCV BO/Abl. 27/2006
+Art. 22
 
-# Tableau des modifications par date de décision
+Ancien état
 
-| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
-|---|---|---|---|---|
-| 29.06.2006 | 01.07.2006 | Acte législatif | première version | BO/Abl. 27/2006 |
+L’ancien état est établi sur la base des données de la mensuration officielle
+existante.
+1
 
-# Tableau des modifications par disposition
+Si la mensuration officielle fait défaut, les données doivent être déterminées selon les directives de l’instance de surveillance.
+2
 
-| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
-|---|---|---|---|---|
-| Acte législatif | 29.06.2006 | 01.07.2006 | première version | BO/Abl. 27/2006 |
+Art. 23
+
+Nouvel état
+
+Pour le report du nouvel état sur le terrain, l'implantation des points est directement contrôlée au moyen d’un levé, qui doit être documenté en conséquence.
+1
+
+Cette implantation doit permettre de voir quels points peuvent être directement matérialisés à l'endroit prévu et quels points doivent être déplacés. Les
+signes de démarcation sont ensuite posés. Ceux-ci doivent être contrôlés
+grâce à une mensuration appropriée.
+2
+
+Afin que les coordonnées théoriques calculées puissent être reprises, les
+exigences relatives au niveau de tolérance en vigueur doivent être respectées lors de la pose des signes de démarcation. Le contrôle effectué dans
+ce contexte a valeur de deuxième levé. Si un point ne peut pas être implanté
+à l'endroit voulu, il doit faire l'objet d'un levé contrôlé.
+3
+
+9
+
+211.600
+Art. 24
+
+Inscription au registre foncier
+
+La mensuration officielle doit être achevée avant l'inscription du nouvel état
+au registre foncier.
+1
+
+2
+
+L’inscription au registre foncier sera accompagnée des pièces suivantes:
+
+a)
+
+b)
+c)
+d)
+e)
+f)
+
+g)
+
+h)
+i)
+j)
+
+extraits de cadastre (pour les communes-cadastre) avec indication de
+la provenance (par le teneur de cadastre) et état des charges (par le
+registre foncier);
+un plan de situation de l’ancien état avec le périmètre approuvé;
+un plan de situation de l'ancien état comprenant les servitudes inscrites au registre foncier avant le remaniement du périmètre approuvé;
+un plan de situation du nouvel état du périmètre approuvé;
+un plan de situation du nouvel état avec l’assiette des servitudes maintenues, modifiées et/ou constituées du périmètre approuvé;
+les servitudes avec:
+1.
+l’indication de leur nature ainsi que des fonds servants et dominants,
+2.
+l’indication si elles sont à radier ou à modifier;
+la comparaison ancien état - nouvel état avec l’indication du numéro
+de plan, du numéro de l’immeuble, de la surface et du numéro de pro priétaire;
+la description des immeubles selon l'ancien état;
+la description des immeubles selon le nouvel état, avec l’indication des
+propriétaires;
+le bulletin de propriété.
+
+6 Collaboration entre la mensuration officielle, le registre
+foncier et les autorités fiscales
+Art. 25
+
+Collaboration
+
+L’ingénieur géomètre, le registre foncier concerné et les autorités fiscales
+collaborent pour les travaux de la mensuration officielle. Ils s'échangent gratuitement les informations nécessaires à l’accomplissement de leurs tâches
+respectives.
+1
+
+L’instance de surveillance veille, avec l'aide des autorités fiscales, à ce que
+la couche d'information "biens-fonds" corresponde avec celle du registre
+foncier.
+2
+
+10
+
+211.600
+Pour le reste, les relations entre les ingénieurs géomètres et le registre foncier s'établiront conformément aux directives de l’autorité cantonale compétente.
+3
+
+Les différends entre les ingénieurs géomètres, le registre foncier et l’instance de surveillance sont réglés par le Conseil d'Etat hors procédure de recours.
+4
+
+Pour l'inscription d'une mutation, le requérant (notaire, teneur de registre
+ou particulier) doit demander les indications nécessaires concernant les
+taxes auprès des autorités fiscales compétentes.
+5
+
+7 Procédure pour la constatation du périmètre des territoires en
+mouvement permanent
+Art. 26
+
+Principe de délimitation
+
+Les territoires en mouvement permanent visés par la présente ordonnance
+sont caractérisés par des mouvements de glissement permanent à grande
+échelle (plusieurs immeubles et plusieurs hectares concernés). Ils se produisent lentement et sur de grandes périodes.
+1
+
+Les critères prépondérants pour la désignation de ces territoires sont la
+couverture du sol, l'utilisation du sol, mais aussi la valeur des immeubles
+concernés.
+2
+
+Dans la mesure où des territoires improductifs sont touchés par des glissements de terrain permanents, il peut être renoncé, compte tenu de ces cri tères, à leur désignation et à l'établissement d'un périmètre correspondant.
+3
+
+En ce qui concerne le niveau de tolérance 5, il est possible de renoncer
+pour des raisons de coût à une délimitation de ces territoires.
+4
+
+Art. 27
+
+Critères de délimitation
+
+Une délimitation de territoires en mouvement permanent est établie si les
+critères suivants sont remplis :
+1
+
+a)
+
+les glissements dépassent les valeurs indicatives suivantes: tolérances
+de la couche d'information des biens-fonds pour des points exactement définis, conformément à l'article 31 de l’ordonnance technique du
+DDPS sur la mensuration officielle (OTEMO) :
+NT2 Tolérance =3*3.5 cm =10.5 cm / 10 ans = env. 1cm / an
+NT3 Tolérance =3*7 cm =21.0 cm / 10 ans = env. 2 cm / an
+11
+
+211.600
+
+b)
+
+c)
+d)
+e)
+
+f)
+
+g)
+
+NT4 Tolérance =3*15 cm =45.0 cm / 10 ans = env. 5 cm / an
+NT5 En règle générale pas de délimitation
+en général, un laps de temps de vingt ans doit s'écouler entre la mesure 0 et la deuxième mensuration. Des mesures de répétition des
+points de contrôle peuvent au besoin être exécutées après dix ans;
+le glissement est encore actif et ne s'est pas entièrement immobilisé;
+les vecteurs de glissement sont plus ou moins parallèles à la ligne de
+plus grande pente (plausibilité);
+si l'altitude des points fixes et des points de contrôle a été déterminée,
+celle-ci doit aussi être utilisée dans l'appréciation de la plausibilité des
+glissements;
+si seules certaines parties d'un immeuble sont concernées, il faut en
+général englober tout l’immeuble dans la "zone de glissement". L'inscription d'une mention au registre foncier s'opère également pour l’entier de l’immeuble;
+la zone d'écrasement doit être intégrée dans le périmètre.
+
+Art. 28
+
+Obligation d'annoncer et dépôt public
+
+Les communes, les propriétaires et les ingénieurs géomètres ont l'obligation d'annoncer à l’instance de surveillance les territoires en mouvement
+permanent au sens de l'article 660a CC dont ils ont connaissance, avant
+d'entreprendre des travaux de mensuration.
+1
+
+Une fois le périmètre fixé, celui-ci est mis en dépôt public pendant une durée de trente jours; les propriétaires fonciers concernés en sont informés par
+publication officielle et par courrier.
+2
+
+Pendant la durée du dépôt public, ils peuvent former une réclamation écrite
+auprès du Conseil d'Etat.
+3
+
+Art. 29
+
+Indications du périmètre
+
+Le plan du périmètre "territoire en mouvement permanent" contient les informations suivantes:
+1
+
+a)
+b)
+c)
+d)
+e)
+12
+
+la limite et le numéro des immeubles;
+la couverture du sol;
+la délimitation de l’immeuble près de la zone de glissement;
+l’indication du nord et de l'échelle;
+le titre avec le nom de la commune et de la zone de glissement, la
+date, la signature du géomètre;
+
+211.600
+f)
+g)
+h)
+2
+
+la nomenclature;
+éventuellement, les courbes de niveau;
+éventuellement, la répartition des zones.
+
+Les documents suivants accompagnent le plan du périmètre:
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+la liste des surfaces des anciens et nouveaux immeubles, si elle
+existe;
+la liste des propriétaires (liste faisant apparaître les immeubles avec
+leurs propriétaires respectifs);
+le rapport technique (la raison de la délimitation, la procédure, l’éventuelle participation d'experts);
+l’expertise géologique (à défaut il y a lieu de se référer à la carte de
+danger);
+les documents concernant la procédure d'autorisation;
+le support de données avec l'ancien état et la deuxième mensuration,
+s’il existe.
+
+Art. 30
+
+Approbation du plan du périmètre
+
+Lorsque les procédures de réclamation et de recours sont terminées, le
+Conseil d'Etat approuve le plan du périmètre.
+1
+
+Cette décision est publiée au bulletin officiel et une mention est inscrite au
+registre foncier pour les immeubles concernés sur réquisition de l’instance
+de surveillance.
+2
+
+Art. 31
+1
+
+Frais de procédure
+
+Les frais de la procédure de délimitation sont à la charge du canton.
+
+Art. 32
+
+Immobilisation du territoire en mouvement permanent
+
+Si un territoire en mouvement permanent est définitivement stabilisé et si
+cet état est confirmé par des campagnes de mesures périodiques, le Conseil
+d'Etat peut ordonner la suppression de la mention au registre foncier.
+1
+
+13
+
+211.600
+8 Diffusion des données et émoluments
+Art. 33
+
+Données et extraits de la mensuration officielle
+
+Les données et les extraits de la mensuration officielle peuvent être obtenus gratuitement sous forme électronique auprès du canton.
+1
+
+Art. 34
+
+Extraits certifiés conforme
+
+L'émolument pour le certificat de conformité d’un extrait est fixé selon l'article 73a OTEMO.
+1
+
+Le géomètre facture ses dépenses selon l'article 38 de l'ordonnance sur la
+mensuration officielle (OMO).
+2
+
+Art. 35
+
+Emolument pour l’infrastructure de mise à jour du canton
+
+L'ingénieur géomètre qui se raccorde à l'infrastructure de la mise à jour est
+dans l'obligation de verser l'émolument forfaitaire annuel ainsi que l'émolument par mutation.
+1
+
+Un ingénieur géomètre peut disposer d'un ou de plusieurs raccordements
+à l'infrastructure de mise à jour.
+2
+
+Pour l’utilisation d’une licence flottante, l’émolument forfaitaire annuel pour
+la première connexion s’élève à 5'000 francs. Chaque connexion supplémentaire sera facturée 4'000 francs.
+3
+
+Si l’accès est accordé exclusivement à un ingénieur géomètre (licence
+fixe), un contrat d’une durée minimale de trois ans est conclu. L’émolument
+annuel s’élève à 20'000 francs. A l’issue de la période contractuelle, le coût
+de l’émolument annuel de renouvellement est fixé à 10'000 francs.
+4
+
+Pour les mutations en cours d’exécution sur la plateforme informatique
+centrale, l’émolument perçu par le canton s’élève à trois pour cent du montant indiqué dans le décompte déposé par les ingénieurs géomètres selon le
+tarif indicatif.
+5
+
+14
+
+211.600
+9 Dispositions finales
+Art. 36
+
+Abrogation et modification du droit en vigueur
+
+Le tarif des émoluments selon l'article 11 de l'ordonnance cantonale sur
+l’information géographique n'est plus applicable pour la mensuration officielle.
+1
+
+2
+
+L’ordonnance sur la mensuration officielle du 29 juin 2006 est abrogée.
+
+Art. 37
+
+Libéralisation de la mensuration officielle
+
+La libéralisation de la mensuration officielle rentre en vigueur au 1 er avril
+2018.
+1
+
+La plateforme informatique centrale est en fonction. Les contrats de mise à
+jour en cours, mentionnés à l’article T1-1, alinéas 1 et 2 de la loi sur la mensuration officielle seront résiliés au 31 mars 2018.
+2
+
+Tous les lots reconnus au standard MO93 doivent être livrés à l’autorité de
+surveillance au plus tard à l’entrée en vigueur de l’ordonnance, afin qu’ils
+puissent être intégrés sur la plateforme informatique centrale.
+3
+
+Pour tous les lots non reconnus au standard MO93 et dont le délai de livraison est échu, l’autorité de surveillance fixe la date limite de livraison pour
+la vérification, en principe au plus tard 4 mois après l’entrée en vigueur de
+l’ordonnance. Cet alinéa ne s’applique pas aux lots concernant l’adressage
+des bâtiments.
+4
+
+Après l’entrée en vigueur de l’ordonnance, toutes les nouvelles mutations
+établies dans les secteurs reconnus au standard MO93 ne sont valables que
+si elles sont établies sur la plateforme informatique centrale.
+5
+
+15
+
+211.600
+
+Tableau des modifications par date de décision
+Adoption
+07.03.2018
+
+16
+
+Entrée en vigueur
+01.04.2018
+
+Elément
+Acte législatif
+
+Modification
+première version
+
+Source publication
+BO/Abl. 11/2018
+
+211.600
+
+Tableau des modifications par disposition
+Elément
+Acte législatif
+
+Adoption
+07.03.2018
+
+Entrée en vigueur
+01.04.2018
+
+Modification
+première version
+
+Source publication
+BO/Abl. 11/2018
+
+17
+
+211.600-A1
+
+Annexe 1 à l'article 10: Tarif indicatif
+(état 01.04.2018)
+Date de réalisation: terrain:
+
+Commune:
+
+Mutation No. :
+
+bureau:
+
+Mandant:
+Facteurs :
+Facteur
+
+Genre de mutation
+
+1.00
+
+TVA
+Texte
+
+Remarques:
+
+Position
+
+Unité
+
+Prix unit.
+
+Nombre
+
+Montant
+
+Position
+
+Unité
+
+2017
+1 MANDAT
+
+Prix unit.
+
+Nombre
+
+Montant
+
+2017
+4 TRAVAUX DE BUREAU
+
+.1 Mutation de limite
+
+MANDAT
+
+525.00
+
+4.1 Points fixes planimétriques
+
+.11 Mutation de limite (aucune intervention sur le terrain)
+
+MANDAT
+
+450.00
+
+.12 Réunion de parcelles
+
+MANDAT
+
+.11 Calcul d'orientation de direction
+
+PFP
+
+20.00
+
+260.00
+
+.12 Calcul des altitudes
+
+PFP
+
+20.00
+
+.121 Pour chaque parcelle touchée
+
+PARC
+
+10.00
+
+.13 Mise à jour fichiers/plans: PFP en vigueur
+
+PFP
+
+25.00
+
+.2 Mutation de bâtiment
+
+MANDAT
+
+210.00
+
+.131 Mise à jour dans fichier de PFP en vigueur
+
+PFP
+
+20.00
+
+.21 Mutation de bâtiment (selon explications)
+
+MANDAT
+
+105.00
+
+.14 Mise à jour de fiche signalétique
+
+PFP
+
+10.00
+
+.22 Mut. de bâtiment ou de nature pour chaque parc. suppl. PARC
+
+20.00
+
+.15 Détermination de nouveau PFP3 avec alt.
+
+PFP
+
+80.00
+
+.3 Mutation d'élément de situation
+
+MANDAT
+
+260.00
+
+.16 Détermination de nouveau PFP3 sans alt.
+
+PFP
+
+80.00
+
+.31 Mutation d'élément de situation (selon explications)
+
+MANDAT
+
+130.00
+
+.17 Dét. de nouv. PFP sans matérialisation
+
+PFP
+
+60.00
+
+.32 Pour chaque parcelle supplémentaire
+
+PARC
+
+25.00
+
+.18 Etablissement de fiche signalétique
+
+PFP
+
+85.00
+
+.4 Rétablissement
+
+MANDAT
+
+250.00
+
+.19 Mise à jour des plans: PFP supprimés
+
+PFP
+
+30.00
+
+.41 Rétablissement (selon explications)
+
+MANDAT
+
+125.00
+
+.191 Suppression dans fichier de PFP
+
+PFP
+
+20.00
+
+.5 Travaux spéciaux
+
+MANDAT
+
+4.2 Points-limites
+
+2 TRAVAUX DE TERRAIN
+
+.21 Calcul d'éléments d'implantation
+
+PL
+
+5.00
+
+2.1 Points fixes planimétriques
+
+.22 Mise à jour fichiers/plans:rétablissement
+
+PL
+
+30.00
+
+.11 Recherche / Signalisation
+
+PFP
+
+25.00
+
+.221 Mise à jour dans fichier de PL en vigueur
+
+PL
+
+20.00
+
+.12 Recherche avec moyens aux./Signalisation
+
+PFP
+
+50.00
+
+.23 Calcul d'un levé contrôlé
+
+PL
+
+15.00
+
+.13 Rétablissement avec instrument
+
+PFP
+
+95.00
+
+.24 Calcul d'un point aligné ou sur un cercle
+
+PL
+
+20.00
+
+.14 Rétab. à l'aide des repères excentriques
+
+PFP
+
+75.00
+
+.25 Calcul avec condition
+
+PL
+
+10.00
+
+.15 Contrôle / moyens simples ou instrument
+
+PFP
+
+40.00
+
+.26 Calcul selon projet
+
+PL
+
+15.00
+
+.27 Ajustage pour digitalisation
+
+PLAN
+
+30.00
+
+.16 Contrôles lors de visites périodiques
+- Point avec ou sans repère central
+
+PFP
+
+45.00
+
+.28 Dét. de coordonnées par digitalisation
+
+PL
+
+- Point avec repères excentriques
+
+PFP
+
+75.00
+
+.29 Calcul d'éléments d'implantation
+
+PL
+
+5.00
+
+- Levés tachéom. pour fiche signalétique
+
+PFP
+
+75.00
+
+.210 Contrôle après matérialisation
+
+PL
+
+15.00
+
+.17 Mise en station(yc levés contrôle/détail)
+
+PFP
+
+70.00
+
+.211 Calcul de rayon de cercle
+
+PLX
+
+5.00
+
+.18 Dét. altimétrique par nivellement géométrique
+
+PFP
+
+110.00
+
+.212 Calcul de point auxiliaire
+
+PLX
+
+10.00
+
+.19 Dét. altimétrique par nivellement trigonométrique
+
+PFP
+
+25.00
+
+.213 Mise à jour des plans: nouveaux PL
+
+PL
+
+45.00
+
+.110 Reconnaissance et mesures / nouveau point
+
+PFP
+
+170.00
+
+.2131 Mise à jour des esquisses et plans annexes
+
+PL
+
+30.00
+
+.111 Mesures sur point de rattachement
+
+PFP
+
+95.00
+
+.214 Radiation de coordonnées de PL
+
+PL
+
+5.00
+
+.112 Mesures de repérage excentrique
+
+PFP
+
+70.00
+
+.215 Mise à jour des plans: PL supprimés
+
+PL
+
+30.00
+
+.2151 Mise à jour des esquisses et plans annexes
+
+PL
+
+15.00
+
+2.2 Points limites
+
+5.00
+
+.21 Recherche
+
+PL
+
+15.00
+
+.217 Mise à jour de la définition des feuilles
+
+PL
+
+15.00
+
+.22 Recherche avec moyens auxiliaires
+
+PL
+
+30.00
+
+.218 Mise à jour de la nomenclature
+
+PL
+
+15.00
+
+.23 Rétablissement PL
+
+PL
+
+45.00
+
+4.3 Points de situation ( y.c. bâtiments )
+
+.24 Contrôle PL
+
+PL
+
+20.00
+
+.31 Calcul de points de situation
+
+PT
+
+10.00
+
+.25 Détermination directe d'un PL
+
+PL
+
+25.00
+
+.32 Calcul de points de situation contrôlés
+
+PT
+
+15.00
+
+.26 Implantation avec conditions
+
+PL
+
+60.00
+
+.33 Calcul lié à conditions géométriques
+
+PT
+
+10.00
+
+.27 Implantation d'après éléments calculés
+
+PL
+
+45.00
+
+.34 Ajustage pour digitalisation
+
+PLAN
+
+25.00
+
+PLX
+
+100.00
+
+.35 Dét. de coordonnées par digitalisation
+
+PT
+
+1.00
+
+PL/PLX
+
+25.00
+
+.36 Mise à jour des plans: nouvelle situation
+
+PT
+
+.361 Mise à jour des esquisses
+
+PT
+
+.28 Détermination de limite à l'int. de bâtiments
+.29 Levé de PL et PLX
+2.3 Points de situation
+
+5.00
+5.00
+
+.31 Levé/mesurage de points de situation
+
+PT
+
+10.00
+
+.37 Radiation de coordonnées de points de sit.
+
+PT
+
+5.00
+
+.32 Levé double de points de situation
+
+PT
+
+15.00
+
+.38 Mise à jour des plans: situation supprimée
+
+PT
+
+10.00
+
+3 TRAVAUX DE MATERIALISATION
+
+.381 Mise à jour des esquisses
+
+PT
+
+5.00
+
+3.1 Types standards
+
+.39 Adresse de bâtiment
+
+BAT
+
+20.00
+
+.11 Pose d'une nouvelle borne
+
+PCE
+
+100.00
+
+4.4 Surfaces
+
+.12 Redressement et calage d'une borne
+.13 Surélévation d'une borne existante
+.14 Abaissement d'une borne existante
+.15 Percement d'un trou et peinture sur borne
+
+PCE
+
+50.00
+
+.41 Calcul de surf./ mise à jour fich. et tabl. mut.
+
+PARC
+
+85.00
+
+PCE
+
+125.00
+
+.42 Calcul des surfaces partielles
+
+SPART
+
+20.00
+
+PCE
+
+125.00
+
+.43 Calcul de surf. de nature/mise à jour fich.
+
+SNAT
+
+50.00
+
+PCE
+
+15.00
+
+4.5 Exigences cantonales supplémentaires
+
+.16 Pose d'une cheville avec tampon
+
+PCE
+
+20.00
+
+.51 Copie de plan du registre foncier
+
+.17 Scellement d'une cheville avec ciment
+
+PCE
+
+40.00
+
+4.6 Frais de déplacement
+
+.18 Taille d'une croix (petite)
+
+PCE
+
+40.00
+
+Marche à pied 100m = 1 km
+
+.19 Pose d'une borne synthétique (battage)
+
+PCE
+
+25.00
+
+Prix forfaitaire par mutation
+
+.20 Percement d'un trou
+
+PCE
+
+5.00
+
+Km effectivement parcourus
+
+3.2 Types complémentaires
+
+20.00
+km
+5.00
+
+Réduction des km selon offre
+
+.21 Bétonnage d'une borne
+
+PCE
+
+75.00
+
+Km facturés
+
+.22 Pose d'un regard en fonte
+
+PCE
+
+60.00
+
+5 RECAPITULATION
+
+.23 Découpe et rhabillage de revêtement
+
+PCE
+
+130.00
+
+Total bureau + dislocation
+
+.24 Extraction de pierres ou rocher
+
+PCE
+
+75.00
+
+Mandat
+
+.25 Arrachage d'une borne synthétique
+
+PCE
+
+30.00
+
+Travaux de terrain et matérialisation
+
+.26 Arrachage d'une borne en granit
+
+PCE
+
+30.00
+
+Montant total selon tarif
+
+.27 Arrachage d'une cheville
+
+PCE
+
+20.00
+
+x facteur d'application
+
+.28 Suppression d'une croix
+
+PCE
+
+25.00
+
+Total des travaux selon tarif-temps, feuille annexe
+
+Total des travaux terrain et matérialisation
+
+5.00
+
+1.00
+
+Résultat intermédiaire
+
+x Supplément de terrain Zi =
+3.3 Matériel
+.31 PFP3 - borne ronde D=14 cm
+
+PCE
+
+.32 Regard en fonte
+
+PCE
+
+.33 Cheville D=4 cm
+
+PCE
+
+.34 Borne 12/12 cm
+
+PCE
+
+.35 Borne 14/14 cm
+
+PCE
+
+.36 Bornes artificielles Attenberger/Schenkel
+
+PCE
+
+Matériel
+
+.37 Bornes Jollien
+
+PCE
+
+Total intermédiaire
+
+.38 Piquets
+
+PCE
+
+.39 Tuyaux
+
+PCE
+
+Total matériel
+
+Total intermédiaire sans matérialisation et divers
+
+6 MATERIALISATION
+
+TVA
+Divers sans TVA (exemple: billets de téléphérique)
+MONTANT TOTAL DU MANDAT
+
+1
