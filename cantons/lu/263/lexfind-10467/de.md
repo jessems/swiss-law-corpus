@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/263/versions/3019/show_as_json"
+version: "2018-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/263/versions/3249/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10467"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung<br>für das Kantonsgericht des Kantons Luzern
 
 (GOKG)
 
-vom 26.03.2013 (Stand 01.06.2013)
+vom 26.03.2013 (Stand 01.04.2018)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -251,7 +251,8 @@ beschliesst:
 - j. Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtsbehörden über die Anwälte sowie über die Notare,
 - k. Verwaltungsgerichtsbeschwerden gegen Entscheide betreffend Fähigkeitsprüfungen im Justizwesen,
 - l. Verwaltungsgerichtsbeschwerden gegen Entscheide betreffend Opferhilfeleistungen,
-- m. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
+- m. \* Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich,
+- n. \* die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug der zweiten Abteilung.
 
 ###### § 15 Zweite Abteilung
 
@@ -261,9 +262,9 @@ beschliesst:
 - b. Verfahren als einzige Instanz im Familienrecht,
 - c. Berufungsverfahren im Strafrecht,
 - d. die übrigen Revisionen im Strafrecht,
-- e. selbständige nachträgliche Entscheide (Art. 363 ff. StPO[^6]),
+- e. \* Rechtsmittel betreffend selbständige nachträgliche Entscheide des Gerichts (Art. 363 ff. StPO[^6]) und Beschwerden bezüglich des Vollzugs von jugendstrafrechtlichen Sanktionen (Art. 43 JStPO[^7]),
 - f. Verwaltungsgerichtsbeschwerden betreffend Strafvollzug,
-- g. die Aufgaben der Fachaufsicht über die Staatsanwaltschaft,
+- g. \* die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug der ersten Abteilung,
 - h. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich,
 - i. Entscheide, die nicht einer anderen Abteilung zugewiesen sind.
 
@@ -275,7 +276,7 @@ beschliesst:
 - b. Streitsachen aus der Verbilligung der Krankenkassenprämien,
 - c. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
 
-<sup>2</sup> Der Präsident oder die Präsidentin der dritten Abteilung präsidiert das Schiedsgericht gemäss Artikel 27bis IVG[^7], Artikel 89 KVG[^8] und Artikel 57 UVG[^9]. Im Verhinderungsfall überträgt er oder sie diese Aufgabe an einen anderen Richter oder eine andere Richterin.
+<sup>2</sup> Der Präsident oder die Präsidentin der dritten Abteilung präsidiert das Schiedsgericht gemäss Artikel 27bis IVG[^8], Artikel 89 KVG[^9] und Artikel 57 UVG[^10]. Im Verhinderungsfall überträgt er oder sie diese Aufgabe an einen anderen Richter oder eine andere Richterin.
 
 ###### § 17 Vierte Abteilung
 
@@ -470,11 +471,11 @@ beschliesst:
 
 ###### § 34 Aufhebung von Erlassen
 
-<sup>1</sup> Die Geschäftsordnung für das Verwaltungsgericht des Kantons Luzern vom 16. Mai 1973[^10] und die Geschäftsordnung für das Obergericht des Kantons Luzern vom 24. Juni 2010[^11] werden aufgehoben.
+<sup>1</sup> Die Geschäftsordnung für das Verwaltungsgericht des Kantons Luzern vom 16. Mai 1973[^11] und die Geschäftsordnung für das Obergericht des Kantons Luzern vom 24. Juni 2010[^12] werden aufgehoben.
 
 ###### § 35 Inkrafttreten
 
-<sup>1</sup> Die Geschäftsordnung tritt am 1. Juni 2013 in Kraft.[^12] Sie ist zu veröffentlichen.
+<sup>1</sup> Die Geschäftsordnung tritt am 1. Juni 2013 in Kraft.[^13] Sie ist zu veröffentlichen.
 
 G 2013 101
 
@@ -483,12 +484,20 @@ G 2013 101
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.03.2013 | 01.06.2013 | Erstfassung | G 2013 101 |
+| § 14 Abs. 1, m. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
+| § 14 Abs. 1, n. | 12.03.2018 | 01.04.2018 | eingefügt | G 2018-019 |
+| § 15 Abs. 1, e. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
+| § 15 Abs. 1, g. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.03.2013 | 01.06.2013 | Erlass | Erstfassung | G 2013 101 |
+| 12.03.2018 | 01.04.2018 | § 14 Abs. 1, m. | geändert | G 2018-019 |
+| 12.03.2018 | 01.04.2018 | § 14 Abs. 1, n. | eingefügt | G 2018-019 |
+| 12.03.2018 | 01.04.2018 | § 15 Abs. 1, e. | geändert | G 2018-019 |
+| 12.03.2018 | 01.04.2018 | § 15 Abs. 1, g. | geändert | G 2018-019 |
 
 [^1]: SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -496,9 +505,10 @@ G 2013 101
 [^4]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^5]: SR 272. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^6]: SR 312.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^7]: SR 831.20
-[^8]: SR 832.10
-[^9]: SR 832.20
-[^10]: V XVIII 660 (SRL Nr. 43)
-[^11]: G 2010 317 (SRL Nr. 266)
-[^12]: Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes vom 14. Mai 2012 durch das Kantonsgericht bestätigt am 10. Juni 2013.
+[^7]: SR 312.1
+[^8]: SR 831.20
+[^9]: SR 832.10
+[^10]: SR 832.20
+[^11]: V XVIII 660 (SRL Nr. 43)
+[^12]: G 2010 317 (SRL Nr. 266)
+[^13]: Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes vom 14. Mai 2012 durch das Kantonsgericht bestätigt am 10. Juni 2013.
