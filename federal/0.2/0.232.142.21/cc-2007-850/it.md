@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Regolamento di esecuzione del 7 dicembre 2006 della Convenzione sul brevetto europeo (RE CBE 2000) (con R sulle tasse)"
 short: "RE CBE 2000"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20171001-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ della Convenzione sul brevetto europeo
 Approvato dal Consiglio d’amministrazione il 7 dicembre 2006
 Entrato in vigore per la Svizzera il 13 dicembre 2007
 
-(Stato 1° ottobre 2017)
+(Stato 1° aprile 2018)
 
 Parte prima:
 Disposizioni di applicazione della parte prima della Convenzione
@@ -1606,8 +1606,12 @@ Regola 51
 
 Pagamento delle tasse annuali
 
-(1) Il pagamento delle tasse annuali per una domanda di brevetto europeo è esigibile, per ogni anno successivo, l’ultimo giorno del mese omonimo di quello del deposito della domanda di brevetto europeo. La tassa può essere validamente pagata al
-più presto tre mesi prima della sua scadenza.28
+(1) Il pagamento delle tasse annuali per una domanda di brevetto europeo è
+esigibile, per ogni anno successivo, l’ultimo giorno del mese omonimo di quello del
+deposito della domanda di brevetto europeo. La tassa annuale per il terzo anno può
+essere validamente pagata al più presto sei mesi prima della sua scadenza. Le tasse
+annuali successive possono essere validamente pagate al più presto tre mesi prima
+della loro scadenza.28
 (2) Se una tassa annuale non viene pagata entro la scadenza di cui al paragrafo 1,
 può essere ancora validamente pagata entro sei mesi a decorrere dalla scadenza
 versando, entro detto termine, una soprattassa. La conseguenza giuridica di cui
@@ -1628,27 +1632,28 @@ Questa tassa, nonché qualsiasi tassa annua esigibile entro quattro mesi a decor
 di quattro mesi da quest’ultima data senza soprattassa. Sono applicabili le
 disposizioni del paragrafo 2;
 
-b)
-
 28
+
 29
 
 28
 
-una tassa annuale che era già esigibile all’inizio della perdita del diritto, senza tuttavia che fosse scaduto il termine di cui al paragrafo 2, può ancora
-essere pagata entro un termine di sei mesi a decorrere dalla data della notifi-
-
-Nuovo testo giusta l’art. 1 n. 6 della Dec. del Consiglio d’amministrazione del 21 ott.
-2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
-Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 14 dic.
+Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 5 ott. 2017, in
+vigore dal 1° apr. 2018 (RU 2018 2763). Vedi anche le disp. trans. di detta mod. alla fine
+del presente testo.
+Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 14 dic.
 2016, in vigore dal 1° gen. 2017 (RU 2017 7199).
 
 Conv. sul brevetto europeo. RE
 
+b)
+
 0.232.142.21
 
-ca della decisione relativa alla restitutio in integrum, a condizione che entro
+una tassa annuale che era già esigibile all’inizio della perdita del diritto, senza tuttavia che fosse scaduto il termine di cui al paragrafo 2, può ancora
+essere pagata entro un termine di sei mesi a decorrere dalla data della notifica della decisione relativa alla restitutio in integrum, a condizione che entro
 detto termine sia pagata anche la soprattassa di cui al paragrafo 2.
+
 (5) Se la Commissione allargata di ricorso ordina, in virtù dell’articolo 112a paragrafo 5 secondo periodo, di riaprire la procedura davanti alla commissione di ricorso:
 a)
 
@@ -1689,15 +1694,15 @@ domanda di brevetto europeo. Può ancora essere consegnata entro un termine di
 (3) Il richiedente può rettificare la dichiarazione di priorità entro un termine di
 16 mesi a decorrere dalla data di priorità rivendicata più remota oppure, se la rettifica comporta un differimento della data di priorità rivendicata più remota, entro un
 termine di 16 mesi a decorrere dalla data di priorità rettificata più remota, a seconda
-di quale dei due termini di 16 mesi scada prima, restando inteso che la rettifica può
-essere presentata entro quattro mesi dalla data di deposito riconosciuta per la
-domanda di brevetto europeo.
 29
 
 0.232.142.21
 
 Proprietà industriale
 
+di quale dei due termini di 16 mesi scada prima, restando inteso che la rettifica può
+essere presentata entro quattro mesi dalla data di deposito riconosciuta per la
+domanda di brevetto europeo.
 (4) Dopo la presentazione di una domanda ai sensi dell’articolo 93 paragrafo 1
 lettera b), non è tuttavia più possibile consegnare o rettificare una dichiarazione di
 priorità.
@@ -4455,16 +4460,25 @@ Conv. sul brevetto europeo. RE
 
 0.232.142.21
 
-Campo d’applicazione del Regolamento d’esecuzione94
+Disposizioni transitorie della modifica del 5 ottobre 2017 94
+La regola 51 (1) CBE come modificata dall'articolo 1 della presente decisione si
+applica a tutte le domande per cui la tassa annuale è pagata a partire dal 1° aprile
+2018.
 
 94
 
-Vedi il campo d’applicazione della Conv. sul brevetto europeo (RS 0.232.142.2).
+RU 2018 2763 art. 3
 
 79
 
 0.232.142.21
 
+Proprietà industriale
+
+Campo d’applicazione del Regolamento d’esecuzione95
+
+95
+
 80
 
-Proprietà industriale
+Vedi il campo d’applicazione della Conv. sul brevetto europeo (RS 0.232.142.2).
