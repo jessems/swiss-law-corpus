@@ -3,13 +3,13 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/83565/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/83567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf-layout"
 ---
 
-# Planungs- und Baugesetz[^1]
+Planungs- und Baugesetz[^1]
 
 (Vom 14. Mai 1987)[^2]
 
@@ -19,7 +19,7 @@ nach Einsicht einer Vorlage des Regierungsrates, auf Antrag einer Spezialkommiss
 
 beschliesst:
 
-# I. Allgemeine Bestimmung
+I. Allgemeine Bestimmung
 
 ###### § 1 Zweck
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>2</sup> Es dient dem Schutz der Lebensgrundlagen, strebt eine ausgewogene Entwicklung des Kantons an und berücksichtigt die Anliegen des Natur-, Landschafts- und Ortsbildschutzes.
 
-# Il. Raumplanung
+Il. Raumplanung
 
 ## A. Allgemeine Bestimmungen
 
@@ -214,6 +214,8 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 - c) das Mass der in den einzelnen Zonen zulässigen Immissionen;
 - d) die Pflicht zur Anlage von Kinderspielplätzen und von Abstellplätzen für Motorfahrzeuge sowie über die Höhe von Ersatzabgaben.
 
+<sup>3</sup> Die Gemeinden können Leistungen zur Wohnbau- und Eigentumsförderung einführen und insbesondere den Erwerb von Land für den Wohnungsbau verbilligen.
+
 ###### § 22 6. Erschliessungsplan – a) Grundsatz
 
 <sup>1</sup> Die Gemeinden ordnen die Erschliessung der Bauzonen durch Pläne über die Verkehrsanlagen, die Wasser- und Energieversorgung und die Abwasserbeseitigung. Sie erlassen, soweit sie selbst Träger der Versorgungswerke sind, die erforderlichen Reglemente.
@@ -336,7 +338,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>2</sup> Eine solche Bausperre gilt für die Dauer eines Jahres. Sie kann in begründeten Fällen um höchstens ein weiteres Jahr verlängert werden.
 
-# III. Erschliessung
+## III. Erschliessung
 
 ## A. Allgemeine Bestimmungen
 
@@ -473,7 +475,7 @@ Der Gemeinderat veranlasst die Anmerkung gestundeter Beiträge (§§ 48 und 49) 
 
 <sup>2</sup> Schuldpflicht, Voraussetzungen und Höhe der Abgaben sind in den Grundsätzen in einem Reglement festzulegen.
 
-# IV. Kantonale Bauvorschriften
+## IV. Kantonale Bauvorschriften
 
 ## A. Allgemeine Bestimmungen
 
@@ -660,7 +662,7 @@ Bei Einhaltung des Gebäudeabstandes können die Grenzabstände durch einen Dien
 
 <sup>3</sup> Ausnahmen von anderen kantonalen und kommunalen Bauvorschriften beurteilt die Bewilligungsbehörde nach den Grundsätzen von § 73.
 
-# V. Baubewilligungsverfahren
+## V. Baubewilligungsverfahren
 
 ###### § 75[^49] 1. Bewilligungspflicht
 
@@ -778,7 +780,7 @@ Bei Einhaltung des Gebäudeabstandes können die Grenzabstände durch einen Dien
 
 <sup>2</sup> Die Gemeinden können abweichende Gebührenordnungen erlassen.
 
-# VI. Schluss-, Straf- und Übergangsbestimmungen
+## VI. Schluss-, Straf- und Übergangsbestimmungen
 
 ###### § 90[^64] 1. Weitere Vorschriften
 
@@ -936,8 +938,8 @@ lich-rechtlichen Eigentumsbeschränkungen im Grundbuch vom 6. Juli 1982:[^79]
 
 <sup>3</sup> Die beim Inkrafttreten dieser Änderung bei kantonalen Amtsstellen hängigen Baugesuche sind durch diese zu Ende zu führen.
 
-[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009 (Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae), vom 22. April 2009 (EntG, GS 22-72b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80s), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9k).
-[^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4 429 Nein (Abl 2007 2188).
+[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009 (Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae), vom 22. April 2009 (EntG, GS 22-72b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80s), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 31. Mai 2017 (KRB über die Aufhebung des Gesetzes über die Wohnbau- und Eigentumsförderung, GS 25-2a) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9k).
+[^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085), vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4 429 Nein (Abl 2007 2188) ) und vom 24. September 2017 mit 26 659 Ja gegen 20 654 Nein (Abl 2017 2085).
 [^3]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^4]: Abs. 3 in der Fassung vom 19. September 2007.
 [^5]: Abs. 2 in der Fassung vom 19. September 2007.
@@ -953,7 +955,7 @@ lich-rechtlichen Eigentumsbeschränkungen im Grundbuch vom 6. Juli 1982:[^79]
 [^15]: Abs. 1 in der Fassung vom 19. September 2007.
 [^16]: Abs. 1 und 2 in der Fassung vom 19. September 2007.
 [^17]: Überschrift, Abs. 1 und 3 (neu) in der Fassung vom 19. September 2007.
-[^18]: Abs. Bst. a in der Fassung vom 19. September 2007.
+[^18]: Abs. 2 Bst. a in der Fassung vom 19. September 2007; Abs. 3 neu eingefügt am 31. Mai 2017.
 [^19]: Fassung vom 8. Mai 1996.
 [^20]: Abs. 2 und 3 in der Fassung vom 16. September 2009.
 [^21]: Abs. 1 in der Fassung vom 8. Mai 1996.
@@ -1016,4 +1018,4 @@ lich-rechtlichen Eigentumsbeschränkungen im Grundbuch vom 6. Juli 1982:[^79]
 [^78]: SRSZ 420.110; GS 18-363.
 [^79]: SRSZ 213.421; GS 17-376.
 [^80]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^81]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September 2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 22. April 2009 am 1. April 2011 (Abl 2010 2648), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
+[^81]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September 2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 22. April 2009 am 1. April 2011 (Abl 2010 2648), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 31. Mai 2017 am 1. April 2018 (Abl 2018 498) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
