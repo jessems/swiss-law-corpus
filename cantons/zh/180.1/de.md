@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.1"
 title: "Kirchengesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/180.1-069.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/180.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23504"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -75,7 +75,7 @@ In diesem Gesetz bedeuten:
 
 <sup>2</sup> Der Regierungsrat übt die staatliche Aufsicht über die kantonalen kirchlichen Körperschaften aus.
 
-<sup>3</sup> Er prüft die Kirchenordnungen auf ihre Übereinstimmung mit der Verfassung und den Gesetzen und genehmigt sie.
+<sup>3</sup> Er prüft die Kirchenordnungen auf ihre Übereinstimmung mit der Verfassung und den Gesetzen und genehmigt sie. Die Verzeichnisse gemäss § 10 Abs. 2 bedürfen keiner Genehmigung.[^4]
 
 ###### § 7[^3] Organe
 
@@ -105,55 +105,69 @@ Die kantonalen kirchlichen Körperschaften sorgen mit einem Finanzausgleich für
 
 ## B. Kirchgemeinden
 
-###### § 10[^3] Bestand
+###### § 10[^4] Bestand
 
-<sup>1</sup> Die kantonalen kirchlichen Körperschaften regeln die Zuständigkeit für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden.
+<sup>1</sup> Die Evangelisch-reformierte Landeskirche und die Römisch-katholische Körperschaft regeln in der Kirchenordnung die Zuständigkeit für die Neubildung, den Zusammenschluss und die Auflösung sowie für Gebietsveränderungen von Kirchgemeinden.
 
-<sup>2</sup> Die Exekutiven der kantonalen kirchlichen Körperschaften genehmigen Gebietsveränderungen von Kirchgemeinden.
+<sup>2</sup> Sie legen die Kirchgemeinden in einem Verzeichnis zur Kirchenordnung fest.
 
-<sup>3</sup> Die kantonalen kirchlichen Körperschaften legen ihre Kirchgemeinden in einem Verzeichnis zur Kirchenordnung fest.
+<sup>3</sup> Die Christkatholische Kirchgemeinde bildet eine einzige Kirchgemeinde.
 
-###### § 11[^3] Organisation und Aufsicht
+###### § 11[^4] Organisation
 
 <sup>1</sup> Die Organe der Kirchgemeinden sind:
 
-- a. die Gesamtheit ihrer Stimmberechtigten und die Kirchgemeindeversammlung als Legislative,
+- a. die Gesamtheit der Stimmberechtigten und die Kirchgemeindeversammlung oder an deren Stelle das Kirchgemeindeparlament als Legislative,
 - b. die Kirchenpflege als Exekutive und
 - c. die Rechnungsprüfungskommission.
 
-<sup>2</sup> Die Kirchgemeinden organisieren sich im Rahmen dieses Gesetzes und der Kirchenordnung selbstständig.
+<sup>2</sup> Die Pfarrerinnen beziehungsweise Pfarrer dürfen nicht Mitglieder der Kirchenpflege sein.
 
-<sup>3</sup> Jede Kirchgemeinde erlässt eine Kirchgemeindeordnung. Diese bedarf der Genehmigung durch den Kirchenrat beziehungsweise den Synodalrat.
+<sup>3</sup> Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
 
-<sup>4</sup> Die Kirchgemeinden stehen unter der Aufsicht des Bezirksrates und des Regierungsrates, soweit sie staatliches Recht unmittelbar anwenden.[^4]
+<sup>4</sup> Jede Kirchgemeinde regelt ihre Organisation in einer Kirchgemeindeordnung. Diese bedarf der Genehmigung durch den Kirchenrat beziehungsweise den Synodalrat.
 
-###### § 12[^3] Kirchenpflege
+###### § 12[^4] Aufsicht über Kirchgemeinden
 
-<sup>1</sup> Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
+<sup>1</sup> Die Evangelisch-reformierte Landeskirche und die Römisch-katholische Körperschaft regeln die Aufsicht über ihre Kirchgemeinden.
 
-<sup>2</sup> Die Pfarrerinnen und Pfarrer können nicht Mitglieder der Kirchenpflege sein.
+<sup>2</sup> Soweit die Kirchgemeinden staatliches Recht unmittelbar anwenden, stehen sie unter der erstinstanzlichen Aufsicht des Bezirksrates.
 
-<sup>3</sup> Die Kirchenordnungen regeln die Teilnahme der Pfarrerinnen und Pfarrer sowie von weiteren Mitarbeitenden der Kirchgemeinden an den Sitzungen der Kirchenpflege.
+<sup>3</sup> Die Christkatholische Kirchgemeinde steht hinsichtlich ihrer gesamten Tätigkeit unter der erstinstanzlichen Aufsicht des Bezirksrates Zürich.
 
-###### § 13[^3] Pfarrwahl
+###### § 13[^4] Pfarrwahl
 
-<sup>1</sup> Die Stimmberechtigten der Kirchgemeinden wählen ihre Pfarrerinnen beziehungsweise Pfarrer auf eine Amtsdauer von höchstens sechs Jahren.
+<sup>1</sup> Die Stimmberechtigten der Kirchgemeinden wählen die Pfarrerinnen beziehungsweise Pfarrer auf eine Amtsdauer von längstens sechs Jahren. Die Wahl erfolgt an der Urne oder in der Kirchgemeindeversammlung.
 
-<sup>2</sup> Vorbehalten bleiben jene Pfarrstellen, für welche die Kirchenordnungen ein besonderes Besetzungsverfahren vorsehen.
+<sup>2</sup> Die Kirchenordnungen können festlegen, dass
 
-<sup>3</sup> Zuständigkeit und Verfahren für die Wahl der Pfarrerinnen bzw. Pfarrer richten sich nach dem Gesetz über die politischen Rechte vom 1. September 2003[^5]. Dieses Gesetz kommt unmittelbar zur Anwendung.[^4]
+- a. für besondere Fälle ein anderes Verfahren gilt,
+- b. die Wiederwahl von Pfarrerinnen beziehungsweise Pfarrern, welche die Kirchenpflege vorschlägt, in stiller Wahl erfolgt.
 
-<sup>4</sup> Die Wählbarkeitsvoraussetzungen sowie die Voraussetzungen für die Amtsausübung richten sich nach dem Recht der kantonalen kirchlichen Körperschaften beziehungsweise der Kirchen.
+<sup>3</sup> Eine stille Wahl gemäss Abs. 2 lit. b ist ausgeschlossen, wenn innert<sup>30</sup> Tagen nach Veröffentlichung des Vorschlags schriftlich ein Wahlgang verlangt wird:
 
-###### § 14[^3] Benützung von Schulräumen
+- a. von einem Zwanzigstel der Stimmberechtigten in Gemeinden mit höchstens 2000 Stimmberechtigten,
+- b. von mindestens 100 Stimmberechtigten in den übrigen Gemeinden.
 
-Die Kirchgemeinden haben gegenüber den politischen Gemeinden und den Schulgemeinden Anspruch auf die unentgeltliche Benützung von öffentlichen Schulräumen für den kirchlichen Jugendunterricht.
+<sup>4</sup> Die kantonalen kirchlichen Körperschaften regeln
+
+- a. die Zuständigkeit und das Verfahren für die Pfarrwahl,
+- b. die Wählbarkeitsvoraussetzungen und die Unvereinbarkeit,
+- c. die vorzeitige Entlassung.
+
+###### § 14 Benützung von Schulräumen und Kirchen
+
+<sup>1</sup> Die Kirchgemeinden haben gegenüber den politischen Gemeinden und den Schulgemeinden Anspruch auf die unentgeltliche Benützung von öffentlichen Schulräumen für den kirchlichen Jugendunterricht.
+
+<sup>2</sup> Die politischen Gemeinden haben Anspruch darauf, Kirchen, die im Eigentum der kirchlichen Körperschaften stehen oder von diesen zur Hauptsache unterhalten werden, sowie ihr Geläut gegen angemessene Entschädigung zur Erfüllung öffentlicher Aufgaben zu benützen. Die Benützung darf den Gottesdienst nicht beeinträchtigen.[^5]
+
+<sup>3</sup> Über Streitigkeiten entscheidet der Bezirksrat.[^5]
 
 ###### § 15[^3] Zugang zu Personendaten
 
 <sup>1</sup> Die kantonalen kirchlichen Körperschaften und ihre Kirchgemeinden erhalten aus dem Einwohnerregister der Wohnsitzgemeinde und den Registern der Schulgemeinden unentgeltlich die Angaben, die sie zur Erfassung ihrer Mitglieder beziehungsweise zur Erfüllung ihrer kirchlichen Aufgaben benötigen.
 
-<sup>2</sup> Der Regierungsrat regelt durch Verordnung die Meldepflicht für Kinder, deren Zugehörigkeit zu einer anerkannten kirchlichen Körperschaft oder zu einer anerkannten jüdischen Gemeinde sich nicht auf Grund der elterlichen Verhältnisse ergibt.
+<sup>2</sup> Der Regierungsrat regelt durch Verordnung die Meldepflicht für Kinder, deren Zugehörigkeit zu einer anerkannten kirchlichen Körperschaft oder zu einer anerkannten jüdischen Gemeinde sich nicht aufgrund der elterlichen Verhältnisse ergibt.
 
 ###### § 16[^3] Zulassung zur seelsorgerischen Tätigkeit
 
@@ -163,15 +177,45 @@ Die Pfarrerinnen und Pfarrer der anerkannten kirchlichen Körperschaften haben A
 
 Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^6] sinngemäss anwendbar. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes oder der Organisationsordnungen der kantonalen kirchlichen Körperschaften.
 
-## C. Rechtsschutz
+## C. Wahlen und Abstimmungen an der Urne[^4]
 
-###### § 18[^3]
+###### § 17a[^5]
 
-<sup>1</sup> Anordnungen kirchlicher Organe sind bei den staatlichen Organen anfechtbar, soweit sie sich unmittelbar auf kantonales Recht stützen. Die Zuständigkeit der Rechtsmittelinstanz bestimmt sich durch sinngemässe Anwendung des kantonalen Verwaltungsverfahrensrechts.[^4]
+<sup>1</sup> Die kantonalen kirchlichen Körperschaften bezeichnen die wahlleitende Behörde für kirchliche Wahlen und Abstimmungen an der Urne.
 
-<sup>2</sup> Im Übrigen gewährleisten die kantonalen kirchlichen Körperschaften einen dem kantonalen Recht gleichwertigen Rechtsschutz. Soweit sie keine eigenen Bestimmungen erlassen, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^7] und den entsprechenden Bestimmungen des Gemeindegesetzes[^6].
+<sup>2</sup> Die wahlleitende Behörde kann die Aufgaben der Wahlleitung ganz oder teilweise übertragen:
 
-<sup>3</sup> Entscheide kirchlicher Behörden können letztinstanzlich an die Rekurskommission oder, sofern die Kirchenordnung dies nicht vorsieht, an das Verwaltungsgericht weitergezogen werden. Ausgenommen ist die gerichtliche Beurteilung kultischer Fragen. Bei Entscheiden mit vorwiegend politischem Charakter kann die Kirchenordnung den Weiterzug an die Rekurskommission oder das Verwaltungsgericht ausschliessen.
+- a. dem Kanton bei kantonalen kirchlichen Wahlen und Abstimmungen,
+- b. einem Bezirk, der ganz oder teilweise im entsprechenden Gebiet liegt, bei Wahlen und Abstimmungen in den kirchlichen Regionen und Bezirken,
+- c. einer politischen Gemeinde, die ganz oder teilweise im entsprechenden Gebiet liegt, bei Wahlen und Abstimmungen in den Kirchgemeinden.
+
+<sup>3</sup> Der Urnendienst und der Auszähldienst werden in jedem Fall von den Wahlbüros der politischen Gemeinden ausgeübt.
+
+<sup>4</sup> Die staatlichen Organe wenden das Recht der kirchlichen Körperschaften an. Ihre Anordnungen sind bei der gleichen Rechtsmittelinstanz anfechtbar wie entsprechende Anordnungen der kirchlichen Organe, an deren Stelle sie handeln.
+
+<sup>5</sup> Der Kanton, die Bezirke und die politischen Gemeinden sind verpflichtet, die Aufgaben der Wahlleitung gegen Ersatz der Auslagen und angemessene Entschädigung zu übernehmen.
+
+## D. Rechtsschutz[^5]
+
+###### § 18[^4] Staatlicher Rechtsschutz
+
+<sup>1</sup> Bei staatlichen Organen sind anfechtbar:
+
+- a. Akte von Organen der Evangelisch-reformierten Landeskirche und der Römisch-katholischen Körperschaft, soweit sie sich unmittelbar auf staatliches Recht stützen,
+- b. alle Akte von Organen der Christkatholischen Kirchgemeinde.
+
+<sup>2</sup> Die Zuständigkeit der Rechtsmittelinstanz bestimmt sich durch sinngemässe Anwendung des kantonalen Verwaltungsverfahrensrechts.
+
+###### § 18a[^5] Kirchlicher Rechtsschutz
+
+<sup>1</sup> Die Evangelisch-reformierte Landeskirche und die Römisch-katholische Körperschaft gewährleisten einen dem kantonalen Recht gleichwertigen Rechtsschutz.
+
+<sup>2</sup> Akte ihrer Organe können letztinstanzlich an die Judikative der kantonalen kirchlichen Körperschaft weitergezogen werden.
+
+<sup>3</sup> Die Kirchenordnung kann
+
+- a. den Weiterzug an die Judikative ausschliessen bei Entscheiden mit vorwiegend politischem Charakter,
+- b. ausnahmsweise den Weiterzug an das Verwaltungsgericht festlegen, unter Ausschluss der Beurteilung kultischer Fragen.
 
 # 3. Abschnitt: Finanzen
 
@@ -187,7 +231,7 @@ Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^6] sinngemäs
 
 <sup>4</sup> Sie legen die Tätigkeitsprogramme für eine Dauer von jeweils sechs Jahren fest. Die Direktion wird dazu angehört.
 
-<sup>5</sup> Beiträge an die kantonalen kirchlichen Körperschaften auf Grund anderer rechtlicher Grundlagen bleiben vorbehalten.
+<sup>5</sup> Beiträge an die kantonalen kirchlichen Körperschaften aufgrund anderer rechtlicher Grundlagen bleiben vorbehalten.
 
 ###### § 20[^3] Gesamtbetrag der Kostenbeiträge
 
@@ -229,7 +273,7 @@ Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeitr
 
 ###### § 25[^3]
 
-<sup>1</sup> Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession und den juristischen Personen nach Massgabe des Steuergesetzes vom 8. Juni 1997[^8] die Kirchensteuer. Dieses Gesetz kommt unmittelbar zur Anwendung.[^4]
+<sup>1</sup> Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession und den juristischen Personen nach Massgabe des Steuergesetzes vom 8. Juni 1997[^8] die Kirchensteuer. Dieses Gesetz kommt unmittelbar zur Anwendung.[^9]
 
 <sup>2</sup> Die Erträge aus den Kirchensteuern der juristischen Personen dürfen nicht für kultische Zwecke verwendet werden. Über die Verwendung dieser Steuererträge legen die kantonalen kirchlichen Körperschaften gesamthaft Rechenschaft ab.
 
@@ -237,16 +281,16 @@ Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeitr
 
 ## C. Kirchliche Liegenschaften im Eigentum des Kantons
 
-###### § 26[^9]
+###### § 26[^10]
 
 <sup>1</sup> Das Grossmünster sowie die Klosterkirchen Kappel und Rheinau stehen im Eigentum des Kantons.
 
 <sup>2</sup> Die Benutzung erfolgt mit Bezug auf
 
-- a. das Grossmünster und die Klosterkirche Kappel auf Grund von Verträgen zwischen dem Kanton und der Evangelisch-reformierten Landeskirche,
-- b. die Klosterkirche Rheinau auf Grund eines Vertrages zwischen dem Kanton und der Römisch-katholischen Körperschaft.
+- a. das Grossmünster und die Klosterkirche Kappel aufgrund von Verträgen zwischen dem Kanton und der Evangelisch-reformierten Landeskirche,
+- b. die Klosterkirche Rheinau aufgrund eines Vertrages zwischen dem Kanton und der Römisch-katholischen Körperschaft.
 
-<sup>3</sup> Der Rechtsschutz richtet sich nach den §§ 81 ff. des Verwaltungsrechtspflegegesetzes[^7].[^4]
+<sup>3</sup> Der Rechtsschutz richtet sich nach den §§ 81ff. des Verwaltungsrechtspflegegesetzes[^7].[^9]
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -278,13 +322,21 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Bestehende Verträge zwischen den kirchlichen Körperschaften des öffentlichen Rechts und der Versicherungskasse für das Staatspersonal werden durch den Erlass dieses Gesetzes nicht berührt.
 
-###### § 32[^9] Übertragung kirchlicher Liegenschaften
+###### § 32[^10] Übertragung kirchlicher Liegenschaften
 
 <sup>1</sup> Pfarrliegenschaften und Kirchen, die sich im Eigentum des Kantons befinden, werden innert einer vom Regierungsrat zu bestimmenden Frist ins Eigentum der entsprechenden Kirchgemeinden übertragen.
 
 <sup>2</sup> Ausgenommen sind die unter § 26 dieses Gesetzes aufgeführten Kirchen.
 
 <sup>3</sup> Die Übertragung von Pfarrliegenschaften erfolgt mit einer kapitalisierten Abfindung für die Ablösung der Unterhaltspflicht. Die Modalitäten zur Übertragung von Kirchen werden im Einzelfall festgelegt.
+
+###### § 32a[^5] Umnutzung kirchlicher Liegenschaften
+
+<sup>1</sup> Die Direktion verzichtet in der Regel auf Rechte und Forderungen des Kantons aus einem Vertrag betreffend die Übertragung einer kirchlichen Liegenschaft, wenn diese nach der Umnutzung einem gemeinnützigen Zweck dient.
+
+<sup>2</sup> Weisen bei kirchlichen Liegenschaften im Eigentum der Kirchgemeinden Verträge und Anmerkungen im Grundbuch die Befugnis zur Bewilligung von Zweckänderungen oder Veräusserungen dem Regierungsrat zu, ist dafür die Exekutive der betreffenden kantonalen kirchlichen Körperschaft zuständig.
+
+<sup>3</sup> Hat sich eine Kirchgemeinde beim Erwerb einer kirchlichen Liegenschaft vom Kanton verpflichtet, diesem im Falle einer Zweckänderung oder Veräusserung der Liegenschaft eine Zahlung zu leisten, erlischt diese Zahlungspflicht entsprechend der vertraglichen Vereinbarung, spätestens jedoch 20 Jahre nach dem Erwerb der Liegenschaft.
 
 ###### § 33[^3] Amtsdauer der Pfarrerinnen und Pfarrer
 
@@ -294,25 +346,27 @@ Die Amtsdauer der von den Stimmberechtigten, vom Regierungsrat und vom Kirchenra
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gemeindegesetz vom 6. Juni 1926[^6]: . . .[^10]
-- b. Das Gesetz über die politischen Rechte vom 1. September 2003[^5]: . . .[^10]
-- c. . . .[^11]
-- d. Das Gesetz über die Bezirksverwaltung vom 10. März 1985[^12]: . . .[^10]
-- e. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7]: . . .[^10]
-- f. Das Steuergesetz vom 8. Juni 1997[^8]: . . .[^10]
-- g. Das Erbschafts- und Schenkungssteuergesetz vom 28. September 1986[^13]: . . .[^10]
+- a. Das Gemeindegesetz vom 6. Juni 1926[^6]: . . .[^11]
+- b. Das Gesetz über die politischen Rechte vom 1. September 2003[^12]: . . .[^11]
+- c. . . .[^13]
+- d. Das Gesetz über die Bezirksverwaltung vom 10. März 1985[^14]: . . .[^11]
+- e. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7]: . . .[^11]
+- f. Das Steuergesetz vom 8. Juni 1997[^8]: . . .[^11]
+- g. Das Erbschafts- und Schenkungssteuergesetz vom 28. September 1986[^15]: . . .[^11]
 
 [^1]: OS 62, 482.
 [^2]: ABl 2006, 573.
 [^3]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
-[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^5]: LS 161.
+[^4]: Fassung gemäss G vom 28. August 2017 (OS 73, 117; ABl 2016-09-23). In Kraft seit 1. April 2018.
+[^5]: Eingefügt durch G vom 28. August 2017 (OS 73, 117; ABl 2016-09-23). In Kraft seit 1. April 2018.
 [^6]: LS 131.1.
 [^7]: LS 175.2.
 [^8]: LS 631.1.
-[^9]: §§ 26 und 32 in Kraft seit 1. Januar 2008 (OS 62, 499).
-[^10]: Text siehe OS 62, 482.
-[^11]: Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
-[^12]: LS 173.1.
-[^13]: LS 632.1.
-[^14]: LS 171.1.
+[^9]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^10]: §§ 26 und 32 in Kraft seit 1. Januar 2008 (OS 62, 499).
+[^11]: Text siehe OS 62, 482.
+[^12]: LS 161.
+[^13]: Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
+[^14]: LS 173.1.
+[^15]: LS 632.1.
+[^16]: LS 171.1.
