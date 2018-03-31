@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/132992/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/132995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ d. Fachstellen:
 2 Die Gliederung des Generalsekretariats, der Bereiche und der
 Fachämter richtet sich nach Anhang 1 dieser Verordnung.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 1
 
@@ -129,7 +129,7 @@ a. koordiniert die Zusammenarbeit unter den Verwaltungseinheiten
 der Direktion und mit den anderen Direktionen,
 b. informiert die Mitarbeitenden der Direktion und die Verwaltungseinheiten zusammen mit der oder dem Kommunikationsbeauftragten über Belange der gesamten Direktion.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 3
 
@@ -212,7 +212,7 @@ e. Bereitstellung und Bewirtschaftung von Büro- und Betriebsräumlichkeiten sow
 f. Koordination der Bautätigkeiten und fachliche Beratung der Verwaltungseinheiten im Bauwesen,
 g. fachliche Beratung der Verwaltungseinheiten im Beschaffungswesen.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 5
 
@@ -307,7 +307,7 @@ c. die Unterstellungsverhältnisse,
 d. die Aufgaben, Entscheidbefugnisse und Ausgabenkompetenzen der
 Direktunterstellten,
 e. die Stellvertretung für sich selbst und die Direktunterstellten,
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 7
 
@@ -315,9 +315,7 @@ e. die Stellvertretung für sich selbst und die Direktunterstellten,
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
-f.
-
-die Ansprechpersonen für die Zusammenarbeit mit dem Generalsekretariat, anderen Verwaltungseinheiten und Dritten,
+f. die Ansprechpersonen für die Zusammenarbeit mit dem Generalsekretariat, anderen Verwaltungseinheiten und Dritten,
 g. die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen,
 h. die nach IDG erforderlichen Regelungen für die Verwaltungseinheit.
 2 Das Organisationsreglement und seine Änderungen sind den
@@ -385,7 +383,7 @@ wenn andere Verwaltungseinheiten von den Entscheidungen wesentlich betroffen sei
 3 Bei Bedarf informieren die Vorgesetzten ihrerseits die eigenen
 Vorgesetzten.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 9
 
@@ -471,30 +469,25 @@ Aufgaben
 b. dem der Generalsekretärin oder dem Generalsekretär direkt unterstellten Kader.
 c.25
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 11
 
 172.110.1
-2
-
-a.
-
-b.21
-
-c.
-d.
 
 Organisationsverordnung – Direktion der Justiz und des Innern
+
+2
 
 Die Leitungskonferenz
 unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der
 Direktion,
-erarbeitet Grundlagen für die Direktionsstrategie in den Querschnittaufgaben, insbesondere für die Personalpolitik und für die
+b.21 erarbeitet Grundlagen für die Direktionsstrategie in den Querschnittaufgaben, insbesondere für die Personalpolitik und für die
 Informatik sowie für den Einsatz von Controllinginstrumenten
 und für die Geschäftsverwaltung,
-pflegt den Informationsaustausch,
-erörtert Schwerpunktthemen aus aktuellem Anlass, die die Mehrheit der Verwaltungseinheiten betreffen.
+c. pflegt den Informationsaustausch,
+d. erörtert Schwerpunktthemen aus aktuellem Anlass, die die Mehrheit der Verwaltungseinheiten betreffen.
+a.
 
 b. Sitzungen
 und Klausur
@@ -552,7 +545,7 @@ Stabs- und Rechtsdienstes,
 2 Die Sitzungen werden von der Direktionsvorsteherin oder dem
 Direktionsvorsteher und im Verhinderungsfall von der Generalsekretärin oder dem Generalsekretär geleitet.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 13
 
@@ -637,7 +630,7 @@ a. Gegenstand und Kontext,
 b. Terminen und Form,
 c. Zuständigkeiten.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 15
 
@@ -726,7 +719,7 @@ die entsprechenden Dienste der Polizeikorps im Rahmen von Strafuntersuchung und 
 ren und inhaltlich über Kurzinterviews hinausgehen, sind von der Lei- Dokumentationen
 terin oder dem Leiter der Verwaltungseinheit zu bewilligen.
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 17
 
@@ -806,9 +799,11 @@ Kraft seit 1. Januar 2015.
 Kraft seit 1. Januar 2015.
 25 Aufgehoben durch Vfg. vom 28. Januar 2015 (OS 70, 22; ABl 2015-02-13). In
 Kraft seit 1. Januar 2015.
+26 Eingefügt durch Vfg. vom 19. Januar 2018 (OS 73, 145; ABl 2018-02-02). In
+Kraft seit 1. April 2018.
 12
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 19
 
@@ -967,7 +962,7 @@ Individuelle Kundendienste
 Beständeerhaltung
 Editionsprojekte
 
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 21
 
@@ -1044,6 +1039,13 @@ Nr.
 
 Erlass
 
+LS 131.126 Gemeindegesetz
+– Beitrag an die Projektkosten
+– Zusammenschlussbeitrag
+– Entschuldungsbeitrag
+– Beitrag zum Ausgleich
+von Einbussen
+beim Finanzausgleich
 LS 132.118 Finanzausgleichsgesetz
 – Ressourcenzuschuss
 – Demografischer
@@ -1059,33 +1061,35 @@ SR 312.0
 
 LS 331
 
-LS 341
-
-SR 312.5
-
-1. 4. 15 - 88
+1. 4. 18 - 100
 
 Gesetz über die politischen Rechte
 – Druck von Wahl- und
 Abstimmungsunterlagen
 Schweizerische Strafprozessordnung
 – Kosten einer Strafuntersuchung
+
 Straf- und Justizvollzugsgesetz
 – Kosten des Vollzugs einer strafrechtlichen Sanktion gegenüber
 einer erwachsenen Person
 – Kosten des Vollzugs von
 Schutzmassnahmen und Strafen
 gemäss Jugendstrafrecht
-Einführungsgesetz zum Opferhilfegesetz
-– Entschädigung und Genugtuung
-an Opfer
-Opferhilfegesetz
-– Beiträge für Hilfeleistungen Dritter
 
 Norm
 
 Ausgabenkompetenz
 (in Franken)
+
+§ 156
+§ 157
+§ 158
+§ 159
+
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
 
 § 12
 § 19
@@ -1123,6 +1127,34 @@ unbegrenzt
 
 unbegrenzt
 
+23
+
+172.110.1
+
+Organisationsverordnung – Direktion der Justiz und des Innern
+
+Nr.
+
+Erlass
+
+LS 341
+
+Einführungsgesetz zum Opferhilfegesetz
+– Entschädigung und Genugtuung
+an Opfer
+
+SR 312.5
+
+24
+
+Opferhilfegesetz
+– Beiträge für Hilfeleistungen Dritter
+
+Norm
+
+Ausgabenkompetenz
+(in Franken)
+
 §§ 8 ff.
 
 – einmalig bis 1 Mio.
@@ -1134,5 +1166,3 @@ Art. 16
 – einmalig bis 1 Mio.
 – wiederkehrend bis
 200 000
-
-23
