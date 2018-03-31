@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "600.11"
 title: "Verordnung über die Kulturförderung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/17799/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/17803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4135"
 format: "pdf"
 ---
@@ -15,7 +15,8 @@ format: "pdf"
 
 Verordnung
 über die Kulturförderung (Kulturförderverordnung, KFV)
-Vom 20. Dezember 2016 (Stand 1. Januar 2017)
+Vom 20. Dezember 2016 (Stand 1. April 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 11 Absatz 5, 21 Absatz 3 und 22 Absatz 4 des Gesetzes
 vom 4. Juni 20151) über die Kulturförderung (Kulturförderungsgesetz, KFG BL),
@@ -92,7 +93,7 @@ einmalige Wiederwahl ist möglich.
 3
 Der Kurator oder die Kuratorin der Kunstsammlungen des Kantons ist Mit glied der Fachkommission Kunst von Amts wegen.
 4
-Die Fachkommission Kunst arbeitet nach einem von der Bildungs-, Kulturund Sportdirektion erlassenen Pflichtenheft.
+Aufgehoben. *
 5
 Im Übrigen konstituiert sich die Fachkommission Kunst selbst.
 6
@@ -107,7 +108,9 @@ Sie berät über die Förderformate im Bereich der bildenden Kunst;
 b.
 sie beurteilt und beantragt Ankäufe und Atelierbesuche im Rahmen des
 Kunstkredits;
-
+c.
+sie beurteilt und beantragt Gesuche aus dem Bereich bildende Kunst mit
+einem Gesuchsbetrag über CHF 5‘000;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.083
@@ -116,15 +119,11 @@ GS 2016.083
 
 600.11
 
-c.
+d.
 
-sie beurteilt und beantragt Gesuche aus dem Bereich bildende Kunst mit
-einem Gesuchsbetrag über CHF 5‘000;
 sie kann zur Beurteilung von Gesuchen aus dem Bereich bildende Kunst
 an den Swisslos-Fonds sowie für Gesuche mit einem Gesuchsbetrag bis
 zu CHF 5‘000 beigezogen werden.
-
-d.
 
 1.3.2 Fachkommission Theater Board Augusta Raurica (Theater Board)
 § 6
@@ -162,8 +161,14 @@ es sorgt für ein gutes Einvernehmen mit den Anwohnerinnen und Anwohnern.
 Aufgaben und Organisation
 1
 Die projektorientierte, spartenspezifische Förderung der professionellen Kreation und Produktion für die Region Basel wird in Kooperation mit dem für die
-Kunst- und Kulturförderung zuständigen Präsidialdepartement des Kantons Basel-Stadt ausgerichtet.
-
+Kunst- und Kulturförderung zuständigen Präsidialdepartement des Kantons
+Basel-Stadt ausgerichtet.
+2
+Es bestehen folgende gemeinsame, spartenspezifische Fachausschüsse:
+a.
+Fachausschuss Film und Medienkunst;
+b.
+Fachausschuss Theater und Tanz;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.083
@@ -172,11 +177,6 @@ GS 2016.083
 
 600.11
 
-Es bestehen folgende gemeinsame, spartenspezifische Fachausschüsse:
-a.
-Fachausschuss Film und Medienkunst;
-b.
-Fachausschuss Theater und Tanz;
 c.
 Fachausschuss Literatur;
 d.
@@ -188,8 +188,6 @@ Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die
 projektorientierte Kunst- und Kulturförderung.
 4
 Sie können zur Beurteilung von Gesuchen in ihrer Sparte an den SwisslosFonds und für Gesuche mit einem Gesuchsbetrag bis zu CHF 5‘000 beigezogen werden.
-2
-
 1.5 Förderung durch kantonale Behörden
 § 9
 
@@ -205,13 +203,18 @@ Kulturbeauftragten (KBK) der Schweizerischen Konferenz der kantonalen Erziehungs
 Sie stellt namens der Bildungs-, Kultur- und Sportdirektion Antrag bei sämtlichen Gesuchen im Bereich der zeitgenössischen Kultur- und Kunstförderung
 an den Swisslos-Fonds.
 § 10
-Förderung von Kulturelles in Schulen
+Förderung von Vermittlung *
 1
-Die Hauptabteilung kulturelles.bl des Amts für Kultur entscheidet über Gesuche aus dem Bereich Kulturelles in Schulen.
+Die Hauptabteilung kulturelles.bl des Amts für Kultur entscheidet über Gesuche aus dem Bereich der Vermittlung. *
 § 11
 Unterstützung von Co-Produktionen
 1
-Die Hauptabteilung kulturelles.bl des Amts für Kultur kann sich an Produktionen mit Veranstaltungs- und Programmcharakter als Co-Produzentin beteiligen.
+Die Hauptabteilung kulturelles.bl des Amts für Kultur kann sich an Produktio nen mit Veranstaltungs- und Programmcharakter als Co-Produzentin beteiligen.
+§ 12
+Betriebsbeiträge
+1
+Die Bildungs-, Kultur- und Sportdirektion kann Betriebsbeiträge an basellandschaftliche Institutionen aus dem Bereich der zeitgenössischen Kunst- und
+Kulturförderung ausrichten.
 
 1) GS 36.0741, SGS149.61
 
@@ -223,10 +226,6 @@ GS 2016.083
 
 5
 
-§ 12
-Betriebsbeiträge
-1
-Die Bildungs-, Kultur- und Sportdirektion kann Betriebsbeiträge an basellandschaftliche Institutionen aus dem Bereich der zeitgenössischen Kunst- und Kulturförderung ausrichten.
 § 13
 Leistungsvereinbarungen
 1
@@ -266,6 +265,12 @@ Verfahren
 1
 Gesuche sind termingerecht und vollständig an die zuständige Förderstelle
 einzureichen.
+2
+Die zuständige Förderstelle entscheidet über die Beitragsgewährung und teilt
+ihren Entscheid der oder dem Antragsstellenden schriftlich mit. Vorbehalten
+bleiben die Bestimmungen über den Swisslos-Fonds.
+3
+Bei grundlegender Überarbeitung kann ein abgelehntes Gesuch erneut eingereicht werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -275,14 +280,9 @@ GS 2016.083
 
 600.11
 
-Die zuständige Förderstelle entscheidet über die Beitragsgewährung und teilt
-ihren Entscheid der oder dem Antragsstellenden schriftlich mit. Vorbehalten
-bleiben die Bestimmungen über den Swisslos-Fonds.
-3
-Bei grundlegender Überarbeitung kann ein abgelehntes Gesuch erneut eingereicht werden.
 4
+
 Bei Kunstankäufen für die Sammlungen des Kantons entscheidet die Fachkommission Kunst auf dem Nominationsprinzip in Bezug auf die zu besuchenden Ateliers und über Ankäufe an Ausstellungen und in Ateliers.
-2
 
 2 Kantonsbibliothek
 § 16
@@ -320,6 +320,13 @@ b.
 es richtet permanente Ausstellungen ein und ändert diese;
 c.
 es führt Sonderausstellungen durch;
+d.
+es führt Veranstaltungen und museumspädagogische Aktionen durch;
+e.
+es bietet als ausserschulischer Lernort entsprechende Schulangebote an;
+f.
+es äufnet, unterhält und erschliesst zusammen mit der Kantonsarchäologie museale Sammlungen, inklusive Konservierung und Restaurierung
+ausgewählter Objekte;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.083
@@ -328,20 +335,13 @@ GS 2016.083
 
 600.11
 
-d.
-e.
-f.
+g.
 
-es führt Veranstaltungen und museumspädagogische Aktionen durch;
-es bietet als ausserschulischer Lernort entsprechende Schulangebote an;
-es äufnet, unterhält und erschliesst zusammen mit der Kantonsarchäologie museale Sammlungen, inklusive Konservierung und Restaurierung
-ausgewählter Objekte;
 es überwacht und betreut die musealen Sammlungen hinsichtlich konservatorischer Aspekte;
 es begutachtet wissenschaftlich einzelne Sammlungsobjekte;
 es nimmt Informations- und Publikationstätigkeiten wahr;
 es führt gemeinsam mit der Kantonsarchäologie eine Fachbibliothek.
 
-g.
 h.
 i.
 j.
@@ -353,7 +353,8 @@ Aufgaben der Kantonsarchäologie
 Die Kantonsarchäologie hat insbesondere folgende Aufgaben:
 a.
 Sie führt Prospektionen durch mit dem Ziel, den unersetzbaren Verlust
-archäologischer Substanz möglichst gering zu halten und kurzfristige Notgrabungen zu verhindern;
+archäologischer Substanz möglichst gering zu halten und kurzfristige
+Notgrabungen zu verhindern;
 b.
 sie führt Rettungs- und Plangrabungen durch;
 c.
@@ -378,14 +379,6 @@ sie berät fachlich Dritte;
 k.
 sie führt gemeinsam mit dem Kantonsmuseum eine Fachbibliothek.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.083
-
-8
-
-600.11
-
 5 Römerstadt Augusta Raurica
 § 19
 Aufgaben der Römerstadt Augusta Raurica
@@ -396,29 +389,64 @@ Sie ist ein gesellschaftlicher und kultureller Treffpunkt, ein Lernort sowie
 ein Ort der Begegnung;
 b.
 sie dient der Wissens- und Kulturvermittlung;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.083
+
+8
+
+600.11
+
 c.
+
 sie trägt mit Ausstellungen, Veranstaltungen, museumspädagogischen
 Aktionen und Publikationen zu den kulturellen Aktivitäten des Kantons
 bei;
-d.
 sie führt Prospektionen durch mit dem Ziel, den unersetzbaren Verlust
-archäologischer Substanz möglichst gering zu halten und kurzfristige Notgrabungen zu verhindern;
-e.
+archäologischer Substanz möglichst gering zu halten und kurzfristige
+Notgrabungen zu verhindern;
 sie führt Rettungs- und Plangrabungen durch;
-f.
 sie führt ein archäologisches Archiv;
-g.
 sie erhält und unterhält ausgewählte archäologische Denkmäler;
-h.
 sie nimmt Informations- und Publikationstätigkeiten wahr;
-i.
 sie führt eine Fachbibliothek;
-j.
 sie äufnet, unterhält und erschliesst archäologische Sammlungen, inklusive Konservierung und Restaurierung ausgewählter Objekte;
-k.
 sie überwacht und betreut ihre Sammlungen hinsichtlich konservatorischer Aspekte;
-l.
 sie begutachtet wissenschaftlich einzelne Sammlungsobjekte.
+
+d.
+
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+l.
+
+6 Verlag des Kantons Basel-Landschaft *
+§ 20 *
+Fachkommissionen
+1
+Im Zusammenhang mit der Publikationstätigkeit des Verlags des Kantons Ba sel-Landschaft bestehen folgende Fachkommissionen:
+a.
+Fachkommission Baselbieter Heimatbuch;
+b.
+Fachkommission Quellen und Forschungen;
+c.
+Fachkommission Recht und Politik.
+2
+Die Fachkommissionen werden von der Vorsteherin oder dem Vorsteher der
+Bildungs-, Kultur- und Sportdirektion auf eine Amtsdauer von 4 Jahren
+gewählt.
+3
+Sie setzen sich aus 5-7 Mitgliedern zusammen.
+4
+Die Bildungs-, Kultur- und Sportdirektion erlässt Pflichtenhefte für die Fachkommissionen.
+5
+Im Übrigen konstituieren sich die Fachkommissionen selber.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -449,6 +477,56 @@ Erstfassung
 
 GS 2016.083
 
+20.03.2018
+
+01.04.2018
+
+§ 4 Abs. 4
+
+geändert
+
+GS 2018.023
+
+20.03.2018
+
+01.04.2018
+
+§ 10
+
+Titel geändert
+
+GS 2018.023
+
+20.03.2018
+
+01.04.2018
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2018.023
+
+20.03.2018
+
+01.04.2018
+
+Titel 6
+
+eingefügt
+
+GS 2018.023
+
+20.03.2018
+
+01.04.2018
+
+§ 20
+
+eingefügt
+
+GS 2018.023
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.083
@@ -477,6 +555,56 @@ Erlass
 Erstfassung
 
 GS 2016.083
+
+§ 4 Abs. 4
+
+20.03.2018
+
+01.04.2018
+
+geändert
+
+GS 2018.023
+
+§ 10
+
+20.03.2018
+
+01.04.2018
+
+Titel geändert
+
+GS 2018.023
+
+§ 10 Abs. 1
+
+20.03.2018
+
+01.04.2018
+
+geändert
+
+GS 2018.023
+
+Titel 6
+
+20.03.2018
+
+01.04.2018
+
+eingefügt
+
+GS 2018.023
+
+§ 20
+
+20.03.2018
+
+01.04.2018
+
+eingefügt
+
+GS 2018.023
 
 * Änderungstabellen am Schluss des Erlasses
 
