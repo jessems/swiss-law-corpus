@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/90956/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/90958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung
-vom 21. September 1999 (Stand 1. Januar 2018)
+vom 21. September 1999 (Stand 1. April 2018)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -268,7 +268,7 @@ Anspruch auf maximal 100 % begrenzt. *
 Grundsätze zum Anspruch auf Familienzulage
 1 Die Familienzulage wird grundsätzlich anteilsmässig gemäss dem Beschäftigungsgrad ausgerichtet. Bei Mehrfachanstellungen mit einem Beschäftigungsgrad von
 über 100 % ist der Anspruch begrenzt auf die Zulage gemäss einem vollen Pensum.
-2 Pro Familie wird maximal eine volle Familienzulage ausgerichtet. *
+2 Der Kanton richtet pro Familie maximal eine volle Familienzulage aus. *
 3 Die Familienzulage wird in zwölf Monatsraten ausgerichtet. Der Anspruch entsteht
 am ersten Tag des Monats, in dem die gesetzlichen Voraussetzungen erfüllt werden
 und endet mit dem letzten Tag des Monates, in dem sie wegfallen. *
@@ -1007,6 +1007,7 @@ Titel 1.2.4.
 § 19
 § 19 Abs. 2
 § 19 Abs. 2
+§ 19 Abs. 2
 § 19 Abs. 3
 § 19 Abs. 4
 § 20
@@ -1022,7 +1023,6 @@ Titel 1.2.4.
 § 39
 § 39a
 § 39a Abs. 3
-§ 40
 
 Beschluss
 21.09.1999
@@ -1052,6 +1052,7 @@ Beschluss
 18.11.2008
 23.11.2010
 19.11.2013
+20.03.2018
 23.11.2010
 23.11.2010
 18.11.2008
@@ -1067,7 +1068,6 @@ Beschluss
 28.06.2005
 28.06.2005
 10.01.2017
-28.06.2005
 
 Inkrafttreten
 01.01.2000
@@ -1097,6 +1097,7 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.01.2014
+01.04.2018
 01.01.2011
 01.01.2011
 01.01.2009
@@ -1112,7 +1113,6 @@ Inkrafttreten
 01.07.2005
 01.07.2005
 01.02.2017
-01.07.2005
 
 Änderung
 Erstfassung
@@ -1142,21 +1142,21 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 eingefügt
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
 
 Amtsblatt
 ABl. 39/1999
@@ -1186,6 +1186,7 @@ ABl. 39/1999
 47/2008
 47/2010
 47/2013
+12/2018
 47/2010
 47/2010
 47/2008
@@ -1201,12 +1202,12 @@ ABl. 39/1999
 26/2005
 26/2005
 2/2017
-26/2005
 
 25
 
 177.223
 Element
+§ 40
 § 41 Abs. 2
 § 43 Abs. 2
 § 47 Abs. 1, 1.
@@ -1251,13 +1252,13 @@ Titel 2.
 § 80
 § 81
 § 82 Abs. 2
-§ 83 Abs. 1
 
 26
 
 Besoldungsverordnung (RRV BesVO)
 
 Beschluss
+28.06.2005
 18.11.2008
 25.05.2004
 27.11.2007
@@ -1302,9 +1303,9 @@ Beschluss
 12.01.2016
 12.01.2016
 23.11.2010
-12.01.2016
 
 Inkrafttreten
+01.07.2005
 01.01.2009
 01.06.2004
 01.01.2008
@@ -1349,9 +1350,9 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.01.2011
-01.06.2016
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1395,9 +1396,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 
 Amtsblatt
+26/2005
 47/2008
 21/2004
 48/2007
@@ -1442,13 +1443,13 @@ Amtsblatt
 2/2016
 2/2016
 47/2010
-2/2016
 
 177.223
 
 Besoldungsverordnung (RRV BesVO)
 
 Element
+§ 83 Abs. 1
 § 83 Abs. 2
 § 83 Abs. 2
 § 83 Abs. 3
@@ -1465,6 +1466,7 @@ Element
 Anhang 1
 
 Beschluss
+12.01.2016
 23.11.2010
 12.01.2016
 05.12.2000
@@ -1481,6 +1483,7 @@ Beschluss
 12.01.2016
 
 Inkrafttreten
+01.06.2016
 01.01.2011
 01.06.2016
 01.01.2001
@@ -1500,6 +1503,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1513,6 +1517,7 @@ eingefügt
 Inhalt geändert
 
 Amtsblatt
+2/2016
 47/2010
 2/2016
 49/2000
