@@ -4,8 +4,8 @@ sr: "814.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/69"
 title: "Ordinanza del 22 gennaio 2014 sulla distribuzione di compresse allo iodio alla popolazione (Ordinanza sulle compresse allo iodio)"
 lang: "it"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/69/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-69-20140301-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/69/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-69-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ alla popolazione
 814.52
 
 (Ordinanza sulle compresse allo iodio)
-del 22 gennaio 2014 (Stato 1° marzo 2014)
+del 22 gennaio 2014 (Stato 1° aprile 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 e 47 della legge federale del 22 marzo 19911
 sulla radioprotezione,
 ordina:
+
 Art. 1
 
 Oggetto
@@ -141,8 +142,8 @@ Art. 6
 
 Condizioni di magazzinaggio delle compresse allo iodio
 
-Le compresse allo iodio devono essere immagazzinate a temperatura ambiente
-(15–25 °C), al riparo dall’umidità e fuori dalla portata dei bambini.
+Le compresse allo iodio devono essere immagazzinate a temperatura ambiente (15–
+25 °C), al riparo dall’umidità e fuori dalla portata dei bambini.
 Art. 7
 
 Garanzia dell’approvvigionamento e della qualità
@@ -161,8 +162,8 @@ Ordine di consegna e assunzione delle compresse allo iodio
 
 1 In caso di un evento con aumento della radioattività, lo Stato maggiore federale
 
-competente in materia di eventi NBCN secondo l’articolo 5 dell’ordinanza del
-20 ottobre 20102 sugli interventi NBCN ordina:
+Protezione della popolazione (OSMFP) secondo l’articolo 2 capoverso 1 dell’ordinanza del 2 marzo 20182 sullo Stato maggiore federale Protezione della popolazione
+ordina:3
 a.
 
 in quali regioni della Svizzera oltre un raggio di 50 km da un impianto
@@ -177,10 +178,12 @@ devono essere predisposte e quando devono essere assunte.
 2 Se la comunicazione con lo Stato maggiore federale competente è perturbata, la
 
 competenza passa ai governi cantonali.
-3 I criteri decisionali per ordinare l’assunzione delle compresse allo iodio sono stabi-
+3I
 
-liti nella strategia dei provvedimenti in funzione delle dosi di cui all’allegato 1
-dell’ordinanza del 20 ottobre 2010 sugli interventi NBCN.
+criteri decisionali per ordinare l’assunzione delle compresse allo iodio sono
+stabiliti nella Strategia dei provvedimenti in funzione delle dosi di cui all’allegato 2
+OSMFP.4
+
 4 L’Ufficio federale della sanità pubblica fissa il dosaggio delle compresse allo
 iodio.
 
@@ -195,14 +198,20 @@ iodio.
 2 Provvede affinché gli specialisti e la popolazione siano informati della profilassi
 
 con lo iodio.
-
 2
+3
+4
 
 RS 520.17
+Nuovo testo giusta il n. II 5 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale
+Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093).
+Nuovo testo giusta il n. II 5 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale
+Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093).
 
 3
 
 814.52
+
 Art. 10
 
 Protezione dell’equilibrio ecologico
@@ -230,7 +239,7 @@ Art. 11
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 1° luglio 19923 sulla distribuzione di compresse allo iodio alla
+L’ordinanza del 1° luglio 19925 sulla distribuzione di compresse allo iodio alla
 popolazione è abrogata.
 Art. 12
 
@@ -238,7 +247,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2014
 
-3
+5
 
 4
 
@@ -276,14 +285,14 @@ Mumpf, Münchwilen, Murgenthal, Muri, Neuenhof, Niederlenz,
 Niederrohrdorf, Niederwil, Oberentfelden, Oberflachs, Oberhof,
 Oberkulm, Oberlunkhofen, Obermumpf, Oberrohrdorf, Oberrüti, Obersiggenthal, Oberwil-Lieli, Oeschgen, Oftringen,
 Olsberg, Othmarsingen, Reinach, Reitnau, Rekingen,
-Remetschwil, Remigen, Rheinfelden, Rietheim, Riniken, Rothrist, Rottenschwil, Rudolfstetten-Friedlisberg, Rüfenach, Rümikon, Rupperswil, Safenwil, Sarmenstorf, Schafisheim, Scherz,
-Schinznach-Bad, Schinznach-Dorf, Schlossrued, Schmiedrued,
-Schneisingen, Schöftland, Schupfart, Schwaderloch, Seengen,
-Seon, Siglistorf, Sins, Sisseln, Spreitenbach, Staffelbach, Staufen, Stein, Stetten, Strengelbach, Suhr, Tägerig, Tegerfelden,
-Teufenthal, Thalheim, Turgi, Ueken, Uerkheim, Uezwil, Unterendingen, Unterentfelden, Unterkulm, Unterlunkhofen, Untersiggenthal, Veltheim, Villigen, Villmergen, Villnachern, Vordemwald, Wallbach, Waltenschwil, Wegenstetten, Wettingen,
-Widen, Wiliberg, Windisch, Wislikofen, Wittnau, Wohlen,
-Wohlenschwil, Wölflinswil, Würenlingen, Würenlos, Zeihen,
-Zeiningen, Zetzwil, Zofingen, Zufikon, Zuzgen
+Remetschwil, Remigen, Rheinfelden, Rietheim, Riniken, Rothrist, Rottenschwil, Rudolfstetten-Friedlisberg, Rüfenach,
+Rümikon, Rupperswil, Safenwil, Sarmenstorf, Schafisheim,
+Scherz, Schinznach-Bad, Schinznach-Dorf, Schlossrued,
+Schmiedrued, Schneisingen, Schöftland, Schupfart, Schwaderloch, Seengen, Seon, Siglistorf, Sins, Sisseln, Spreitenbach,
+Staffelbach, Staufen, Stein, Stetten, Strengelbach, Suhr, Tägerig, Tegerfelden, Teufenthal, Thalheim, Turgi, Ueken, Uerkheim, Uezwil, Unterendingen, Unterentfelden, Unterkulm,
+Unterlunkhofen, Untersiggenthal, Veltheim, Villigen, Villmergen, Villnachern, Vordemwald, Wallbach, Waltenschwil, Wegenstetten, Wettingen, Widen, Wiliberg, Windisch, Wislikofen,
+Wittnau, Wohlen, Wohlenschwil, Wölflinswil, Würenlingen,
+Würenlos, Zeihen, Zeiningen, Zetzwil, Zofingen, Zufikon,
 5
 
 814.52
@@ -294,6 +303,7 @@ Protezione dell’equilibrio ecologico
 
 Comune
 
+Zuzgen
 Basilea Campagna Aesch, Allschwil, Anwil, Arboldswil, Arisdorf, Arlesheim,
 Augst, Bennwil, Biel-Benken, Binningen, Birsfelden, Blauen,
 Böckten, Bottmingen, Bretzwil, Brislach, Bubendorf, Buckten,
@@ -318,17 +328,13 @@ Attiswil, Auswil, Bangerten, Bannwil, Bargen, Bäriswil, Bätterkinden, Beatenbe
 Berna, Bettenhausen, Bévilard, Biel/Bienne, Biglen, Bleienbach, Bleiken bei Oberdiessbach, Blumenstein, Bolligen, Boltigen, Bowil, Bremgarten bei Bern, Brenzikofen, Brügg, Brüttelen, Buchholterberg, Büetigen, Bühl, Büren an der Aare, Büren
 zum Hof, Burgdorf, Burgistein, Busswil bei Melchnau, Champoz, Châtelat, Clavaleyres, Corcelles, Corgémont, Cormoret,
 Cortébert, Court, Courtelary, Crémines, Därstetten, Deisswil bei
-Münchenbuchsee, Diemerswil, Diemtigen, Diessbach bei
-Büren, Diesse, Dotzigen, Dürrenroth, Eggiwil, Epsach, Eriswil,
-Eriz, Erlach, Erlenbach im Simmental, Ersigen, Eschert, Etzelkofen, Evilard, Fahrni, Farnern, Ferenbalm, Finsterhennen,
-Forst-Längenbühl, Fraubrunnen, Frauenkappelen, Freimettigen,
-Gals, Gampelen, Gelterfingen, Gerzensee, Golaten, Gondiswil,
-Graben, Grafenried, Grandval, Grossaffoltern, Grosshöchstetten, Guggisberg, Gurbrü, Gurzelen, Hagneck, Hasle bei Burgdorf, Häutligen, Heiligenschwendi, Heimberg, Heimenhausen,
-Heimiswil, Hellsau, Herbligen, Hermiswil, Hermrigen, Herzogenbuchsee, Hilterfingen, Hindelbank, Höchstetten, Höfen,
-Homberg, Horrenbach-Buchen, Huttwil, Iffwil, Inkwil, Ins,
-Ipsach, Ittigen, Jaberg, Jegenstorf, Jens, Kallnach, Kappelen,
-Kaufdorf, Kehrsatz, Kernenried, Kienersrüti, Kiesen, Kirchberg,
-Kirchdorf, Kirchenthurnen, Kirchlindach, Köniz, Konolfingen,
+Münchenbuchsee, Diemerswil, Diemtigen, Diessbach bei Büren, Diesse, Dotzigen, Dürrenroth, Eggiwil, Epsach, Eriswil,
+Eriz, Erlach, Erlenbach im Simmental, Ersigen, Eschert, Etzelkofen, Evilard, Fahrni, Farnern, Ferenbalm, Finsterhennen, ForstLängenbühl, Fraubrunnen, Frauenkappelen, Freimettigen, Gals,
+Gampelen, Gelterfingen, Gerzensee, Golaten, Gondiswil, Graben, Grafenried, Grandval, Grossaffoltern, Grosshöchstetten,
+Guggisberg, Gurbrü, Gurzelen, Hagneck, Hasle bei Burgdorf,
+Häutligen, Heiligenschwendi, Heimberg, Heimenhausen, Heimiswil, Hellsau, Herbligen, Hermiswil, Hermrigen, Herzogenbuchsee, Hilterfingen, Hindelbank, Höchstetten, Höfen, Homberg, Horrenbach-Buchen, Huttwil, Iffwil, Inkwil, Ins, Ipsach,
+Ittigen, Jaberg, Jegenstorf, Jens, Kallnach, Kappelen, Kaufdorf,
+Kehrsatz, Kernenried, Kienersrüti, Kiesen, Kirchberg, Kirchdorf, Kirchenthurnen, Kirchlindach, Köniz, Konolfingen, Kop-
 
 6
 
@@ -340,23 +346,22 @@ Cantone
 
 Comune
 
-Koppigen, Krauchthal, Kriechenwil, La Ferrière, La Heutte, La
+pigen, Krauchthal, Kriechenwil, La Ferrière, La Heutte, La
 Neuveville, Lamboing, Landiswil, Langenthal, Langnau im
 Emmental, Laupen, Lauperswil, Lengnau, Leuzigen, Ligerz,
 Limpach, Linden, Lohnstorf, Lotzwil, Loveresse, Lüscherz,
 Lützelflüh, Lyss, Lyssach, Madiswil, Malleray, Mattstetten,
-Meienried, Meikirch, Meinisberg, Melchnau, Merzligen, Mirchel, Monible, Mont-Tramelan, Moosseedorf, Mörigen,
-Mötschwil, Moutier, Mühleberg, Mühledorf, Mühlethurnen,
-Mülchi, Münchenbuchsee, Münchenwiler, Münchringen, Münsingen, Müntschemier, Muri bei Bern, Neuenegg, Nidau, Niederbipp, Niederhünigen, Niedermuhlern, Niederönz, Niederösch, Niederstocken, Nods, Noflen, Oberbalm, Oberbipp,
-Oberburg, Oberdiessbach, Oberhofen am Thunersee, Oberhünigen, Oberlangenegg, Oberösch, Obersteckholz, Oberstocken,
-Oberthal, Oberwil bei Büren, Oberwil im Simmental, Ochlenberg, Oeschenbach, Oppligen, Orpund, Orvin, Ostermundigen,
-Perrefitte, Péry, Pieterlen, Plagne, Pohlern, Pontenet, Port,
-Prêles, Radelfingen, Rapperswil, Rebévelier, Reconvilier,
-Reisiswil, Renan, Reutigen, Riggisberg, Roches, Roggwil,
-Rohrbach, Rohrbachgraben, Romont, Röthenbach im Emmental, Rubigen, Rüderswil, Rüdtligen-Alchenflüh, Rüeggisberg,
-Rüegsau, Rumendingen, Rumisberg, Rümligen, Rüschegg, Rüti
-bei Büren, Rüti bei Lyssach, Rütschelen, Safnern, Saicourt,
-Saint-Imier, Saules, Schalunen, Schelten, Scheunen, Scheuren,
+Meienried, Meikirch, Meinisberg, Melchnau, Merzligen, Mirchel, Monible, Mont-Tramelan, Moosseedorf, Mörigen, Mötschwil, Moutier, Mühleberg, Mühledorf, Mühlethurnen, Mülchi,
+Münchenbuchsee, Münchenwiler, Münchringen, Münsingen,
+Müntschemier, Muri bei Bern, Neuenegg, Nidau, Niederbipp,
+Niederhünigen, Niedermuhlern, Niederönz, Niederösch, Niederstocken, Nods, Noflen, Oberbalm, Oberbipp, Oberburg, Oberdiessbach, Oberhofen am Thunersee, Oberhünigen, Oberlangenegg, Oberösch, Obersteckholz, Oberstocken, Oberthal,
+Oberwil bei Büren, Oberwil im Simmental, Ochlenberg, Oeschenbach, Oppligen, Orpund, Orvin, Ostermundigen, Perrefitte, Péry, Pieterlen, Plagne, Pohlern, Pontenet, Port, Prêles,
+Radelfingen, Rapperswil, Rebévelier, Reconvilier, Reisiswil,
+Renan, Reutigen, Riggisberg, Roches, Roggwil, Rohrbach,
+Rohrbachgraben, Romont, Röthenbach im Emmental, Rubigen,
+Rüderswil, Rüdtligen-Alchenflüh, Rüeggisberg, Rüegsau,
+Rumendingen, Rumisberg, Rümligen, Rüschegg, Rüti bei
+Büren, Rüti bei Lyssach, Rütschelen, Safnern, Saicourt, SaintImier, Saules, Schalunen, Schelten, Scheunen, Scheuren,
 Schlosswil, Schüpfen, Schwadernau, Schwarzenburg, Schwarzhäusern, Schwendibach, Seeberg, Seedorf, Seehof, Seftigen,
 Signau, Sigriswil, Siselen, Sonceboz-Sombeval, Sonvilier,
 Sornetan, Sorvilier, Souboz, Spiez, Steffisburg, Stettlen, Studen,
@@ -367,7 +372,8 @@ Tschugg, Twann-Tüscherz, Uebeschi, Uetendorf, Unterlangenegg, Ursenbach, Urtene
 Vauffelin, Vechigen, Villeret, Vinelz, Wachseldorn, Wald,
 Walkringen, Walliswil bei Niederbipp, Walliswil bei Wangen,
 Walperswil, Walterswil, Wangen an der Aare, Wangenried,
-Wattenwil, Wengi, Wichtrach, Wiedlisbach,Wolfisberg, Wiggiswil, Wiler bei Utzenstorf, Wileroltigen, Willadingen, Wimmis, Wohlen bei Bern, Worb, Worben, Wynau, Wynigen,
+Wattenwil, Wengi, Wichtrach, Wiedlisbach,Wolfisberg, Wiggiswil, Wiler bei Utzenstorf, Wileroltigen, Willadingen,
+Wimmis, Wohlen bei Bern, Worb, Worben, Wynau, Wynigen,
 Wyssachen, Zauggenried, Zäziwil, Zielebach, Zollikofen,
 Zuzwil, Zweisimmen, Zwieselberg
 Friburgo
@@ -409,10 +415,11 @@ Giura
 
 Haute-Ajoie, Basse-Allaine, Alle, La Baroche, Le Bémont,
 Beurnevésin, Boécourt, Les Bois, Boncourt, Bonfol, Bourrignon, Les Breuleux, Bure, La Chaux-des-Breuleux, Châtillon,
-Coeuve, Corban, Cornol, Courchapoix, Courchavon, Courgenay, Courrendlin, Courroux, Courtedoux, Courtételle, Damphreux, Delémont, Develier, Clos du Doubs, Ederswiler, Les
-Enfers, Fahy, Fontenais, Les Genevez, Grandfontaine, Lajoux,
-Lugnez, Mervelier, Mettembert, Montfaucon, Movelier, Muriaux, Le Noirmont, Pleigne, Porrentruy, Rebeuvelier, Rocourt,
-Rossemaison, Saignelégier, Saint-Brais, Saulcy, Soubey,
+Coeuve, Corban, Cornol, Courchapoix, Courchavon, Courgenay, Courrendlin, Courroux, Courtedoux, Courtételle,
+Damphreux, Delémont, Develier, Clos du Doubs, Ederswiler,
+Les Enfers, Fahy, Fontenais, Les Genevez, Grandfontaine,
+Lajoux, Lugnez, Mervelier, Mettembert, Montfaucon, Movelier,
+Muriaux, Le Noirmont, Pleigne, Porrentruy, Rebeuvelier, Rocourt, Rossemaison, Saignelégier, Saint-Brais, Saulcy, Soubey,
 Soyhières, Haute-Sorne, Vellerat, Vendlincourt, Val Terbi
 
 Lucerna
@@ -423,7 +430,7 @@ Eich, Emmen, Entlebuch, Ermensee, Eschenbach, Ettiswil,
 Fischbach, Gettnau, Geuensee, Gisikon, Greppen, Grossdietwil,
 Grosswangen, Hasle, Hergiswil bei Willisau, Hildisrieden,
 Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Knutwil,
-Kriens, Lucerna, Luthern, Malters, Mauensee, Meggen, Meiers-
+Kriens, Lucerna, Luthern, Malters, Mauensee, Meggen, Meierskappel, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch,
 
 8
 
@@ -435,7 +442,6 @@ Cantone
 
 Comune
 
-kappel, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch,
 Pfaffnau, Rain, Reiden, Rickenbach, Römerswil, Roggliswil,
 Romoos, Root, Rothenburg, Ruswil, Schenkon, Schlierbach,
 Schötz, Schongau, Schüpfheim, Schwarzenberg, Sempach,
@@ -446,8 +452,8 @@ Neuchâtel
 
 Bevaix, Boudry, Brot-Dessous, Brot-Plamboz, CorcellesCormondrèche, Cornaux, Cortaillod, Cressier, Enges, Fresens,
 Gorgier, Hauterive, La Chaux-de-Fonds, La Chaux-du-Milieu,
-La Sagne, La Tène, Le Cerneux-Péquignot, Le Landeron,
-Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel,
+La Sagne, La Tène, Le Cerneux-Péquignot, Le Landeron, Le
+Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel,
 Lignières, Milvignes, Montalchez, Neuchâtel, Peseux, Rochefort, Saint-Aubin-Sauges, Saint-Blaise, Valangin, Val-de-Ruz,
 Vaumarcus
 
@@ -468,15 +474,17 @@ Soletta
 Aedermannsdorf, Aeschi, Aetingen, Aetigkofen, Balm bei
 Günsberg, Balsthal, Bärschwil, Bättwil, Beinwil, Bellach,
 Bettlach, Biberist, Bibern, Biezwil, Bolken, Boningen, Breitenbach, Büsserach, Brügglen, Büren, Däniken, Deitingen, Derendingen, Dornach, Drei Höfe, Dulliken, Egerkingen, Erlinsbach,
-Eppenberg-Wöschnau, Erschwil, Etziken, FeldbrunnenSt. Niklaus, Fehren, Flumenthal, Fulenbach, Gänsbrunnen,
-Gempen, Gerlafingen, Gossliwil, Grenchen, Gretzenbach,
-Grindel, Günsberg, Gunzgen, Halten, Hägendorf, Härkingen,
-Herbetswil, Hessigkofen, Himmelried, Hochwald, Holderbank,
-Hofstetten-Flüh, Horriwil, Hubersdorf, Hüniken, Kammersrohr,
-Kappel, Kestenholz, Kienberg, Kleinlützel, Kriegstetten, Küttigkofen, Kyburg-Buchegg, Laupersdorf, Langendorf, LohnAmmannsegg, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil,
+Eppenberg-Wöschnau, Erschwil, Etziken, Feldbrunnen-St.
+Niklaus, Fehren, Flumenthal, Fulenbach, Gänsbrunnen, Gempen, Gerlafingen, Gossliwil, Grenchen, Gretzenbach, Grindel,
+Günsberg, Gunzgen, Halten, Hägendorf, Härkingen, Herbetswil,
+Hessigkofen, Himmelried, Hochwald, Holderbank, HofstettenFlüh, Horriwil, Hubersdorf, Hüniken, Kammersrohr, Kappel,
+Kestenholz, Kienberg, Kleinlützel, Kriegstetten, Küttigkofen,
+Kyburg-Buchegg, Laupersdorf, Langendorf, LohnAmmannsegg, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil,
 Lüterswil-Gächliwil, Luterbach, Lommiswil, Lostorf, Matzendorf, Meltingen, Metzerlen-Mariastein, Messen, Mühledorf,
 Mümliswil-Ramiswil, Neuendorf, Niederbuchsiten, Niedergösgen, Nuglar-St. Pantaleon, Nunningen, Oberbuchsiten, Oberdorf, Obergerlafingen, Obergösgen, Oekingen, Oensingen,
 Olten, Recherswil, Rickenbach, Riedholz, Rodersdorf, Rohr,
+Rüttenen, Schnottwil, Schönenwerd, Seewen, Selzach, Soletta,
+Starrkirch-Wil, Stüsslingen, Subingen, Trimbach, Tscheppach,
 9
 
 814.52
@@ -487,8 +495,6 @@ Protezione dell’equilibrio ecologico
 
 Comune
 
-Rüttenen, Schnottwil, Schönenwerd, Seewen, Selzach, Soletta,
-Starrkirch-Wil, Stüsslingen, Subingen, Trimbach, Tscheppach,
 Unterramsern, Walterswil,Wangen bei Olten, Welschenrohr,
 Wisen, Witterswil, Winznau, Wolfwil, Zuchwil, Zullwil
 Turgovia
@@ -516,14 +522,17 @@ Dinhard, Dorf, Dübendorf, Egg, Eglisau, Ellikon an der Thur,
 Elgg, Elsau, Embrach, Erlenbach, Fällanden, Fehraltorf, Feuerthalen, Flaach, Flurlingen, Freienstein-Teufen, Glattfelden,
 Gossau, Geroldswil, Greifensee, Grüningen, Hagenbuch, Hausen am Albis, Hedingen, Henggart, Herrliberg, Hettlingen,
 Hirzel, Hittnau, Hochfelden, Höri, Hofstetten, Horgen, Hüttikon, Hüntwangen, Humlikon, Illnau-Effretikon, Küsnacht,
-Kappel am Albis, Kleinandelfingen, Kloten, Kilchberg, Knonau, Kyburg, Langnau am Albis, Laufen-Uhwiesen, Lindau,
-Lufingen, Marthalen, Männedorf, Maschwanden, Maur, Meilen,
-Mettmenstetten, Mönchaltorf, Neftenbach, Neerach, Niederglatt, Niederhasli, Niederweningen, Nürensdorf, Oberembrach,
-Oberengstringen, Oberglatt, Oberrieden, Oberstammheim,
-Oberweningen, Oetwil an der Limmat, Oetwil am See, Pfäffikon, Obfelden, Opfikon, Ossingen, Otelfingen, Ottenbach,
-Pfungen, Rafz, Regensberg, Regensdorf, Rheinau, Rickenbach,
-Rifferswil, Rorbas, Rümlang, Rüschlikon, Russikon, Schlatt,
-Schleinikon, Schlieren, Schöfflisdorf, Schönenberg, Schwerzenbach, Seegräben, Seuzach, Stadel, Stallikon, Steinmaur,
+Kappel am Albis, Kleinandelfingen, Kloten, Kilchberg,
+Knonau, Kyburg, Langnau am Albis, Laufen-Uhwiesen,
+Lindau, Lufingen, Marthalen, Männedorf, Maschwanden, Maur,
+Meilen, Mettmenstetten, Mönchaltorf, Neftenbach, Neerach,
+Niederglatt, Niederhasli, Niederweningen, Nürensdorf,
+Oberembrach, Oberengstringen, Oberglatt, Oberrieden, Oberstammheim, Oberweningen, Oetwil an der Limmat, Oetwil am
+See, Pfäffikon, Obfelden, Opfikon, Ossingen, Otelfingen,
+Ottenbach, Pfungen, Rafz, Regensberg, Regensdorf, Rheinau,
+Rickenbach, Rifferswil, Rorbas, Rümlang, Rüschlikon, Russikon, Schlatt, Schleinikon, Schlieren, Schöfflisdorf, Schönenberg, Schwerzenbach, Seegräben, Seuzach, Stadel, Stallikon,
+Steinmaur, Uetikon am See, Thalheim an der Thur, Thalwil,
+Trüllikon, Truttikon, Uitikon, Unterengstringen, Unterstammheim, Urdorf, Uster, Volken, Wädenswil, Wallisellen, Waltalin-
 
 10
 
@@ -535,10 +544,8 @@ Cantone
 
 Comune
 
-Uetikon am See, Thalheim an der Thur, Thalwil, Trüllikon,
-Truttikon, Uitikon, Unterengstringen, Unterstammheim, Urdorf,
-Uster, Volken, Wädenswil, Wallisellen, Waltalingen, WangenBrüttisellen, Wasterkingen, Weiach, Weiningen, Weisslingen,
-Wettswil am Albis, Wetzikon, Wil, Wiesendangen, Wila, Wildberg, Winkel, Winterthur, Zell, Zollikon, Zumikon, Zurigo
+gen, Wangen-Brüttisellen, Wasterkingen, Weiach, Weiningen,
+Weisslingen, Wettswil am Albis, Wetzikon, Wil, Wiesendangen, Wila, Wildberg, Winkel, Winterthur, Zell, Zollikon, Zumikon, Zurigo
 Zugo
 
 Baar, Cham, Hünenberg, Menzingen, Neuheim, Risch, Steinhausen, Zugo, Oberägeri, Unterägeri, Walchwil

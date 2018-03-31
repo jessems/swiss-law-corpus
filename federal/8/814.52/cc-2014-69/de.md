@@ -4,8 +4,8 @@ sr: "814.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/69"
 title: "Verordnung vom 22. Januar 2014 über die Versorgung der Bevölkerung mit Jodtabletten (Jodtabletten-Verordnung)"
 lang: "de"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/69/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-69-20140301-de-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/69/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-69-20180401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ mit Jodtabletten
 814.52
 
 (Jodtabletten-Verordnung)
-vom 22. Januar 2014 (Stand am 1. März 2014)
+vom 22. Januar 2014 (Stand am 1. April 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 und 47 des Strahlenschutzgesetzes vom 22. März 19911,
 verordnet:
+
 Art. 1
 
 Gegenstand
@@ -75,7 +76,6 @@ von 50 km um ein schweizerisches Kernkraftwerk
 
 werden Jodtabletten vorsorglich an alle Personen verteilt, die sich regelmässig dort
 aufhalten. Die Gemeinden sind im Anhang aufgeführt.
-
 AS 2014 419
 1
 SR 814.50
@@ -151,9 +151,10 @@ Art. 8
 
 Anordnung der Abgabe und Einnahme der Jodtabletten
 
-1 Bei einem Ereignis mit erhöhter Radioaktivität ordnet der für ABCN-Ereignisse
+1 Bei einem Ereignis mit erhöhter Radioaktivität ordnet der Bundesstab Bevölke-
 
-zuständige Bundesstab nach Artikel 5 der ABCN-Einsatzverordnung vom 20. Oktober 20102 an:
+rungsschutz nach Artikel 2 Absatz 1 der Verordnung vom 2. März 20182 über den
+Bundesstab Bevölkerungsschutz (VBSTB) an:3
 a.
 
 in welchen Gebieten der Schweiz ausserhalb von 50 km um ein schweizerisches Kernkraftwerk die Jodtabletten an die Bevölkerung abzugeben sind;
@@ -168,7 +169,7 @@ bereitzustellen und wann sie einzunehmen sind.
 tonsregierungen zuständig.
 3 Grundlage für den Entscheid, ob die Einnahme der Jodtabletten angeordnet werden
 
-soll, ist das Dosis-Massnahmenkonzept nach Anhang 1 der ABCN-Einsatzverordnung vom 20. Oktober 2010.
+soll, ist das Dosis-Massnahmenkonzept nach Anhang 2 VBSTB.4
 4 Das Bundesamt für Gesundheit legt die Dosierung der Jodtabletten fest.
 
 Art. 9
@@ -199,31 +200,39 @@ Abgabe der Jodtabletten in den Gemeinden gemäss Anhang pauschal.
 
 schweizerisches Kernkraftwerk anfallenden und nicht durch die Betreiber von Kernkraftwerken gedeckten Kosten für die vorsorgliche Beschaffung, die Kontrollen, den
 Ersatz und die Entsorgung der Jodtabletten sowie für die Information der Bevölkerung und der Fachleute.
-3 Die Kantone und Gemeinden tragen die in den Gebieten der Schweiz ausserhalb
-
-von 50 km um ein schweizerisches Kernkraftwerk anfallenden Kosten für die vorsorgliche Verteilung, Lagerung und Abgabe der Jodtabletten.
 
 2
+3
+4
 
 SR 520.17
+Fassung gemäss Anhang 3 Ziff. II 5 der V vom 2. März 2018 über den Bundesstab
+Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
+Fassung gemäss Anhang 3 Ziff. II 5 der V vom 2. März 2018 über den Bundesstab
+Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
 
 3
 
 814.52
-Art. 11
 
 Schutz des ökologischen Gleichgewichts
 
+3 Die Kantone und Gemeinden tragen die in den Gebieten der Schweiz ausserhalb
+
+von 50 km um ein schweizerisches Kernkraftwerk anfallenden Kosten für die vorsorgliche Verteilung, Lagerung und Abgabe der Jodtabletten.
+Art. 11
+
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 1. Juli 19923 über die Versorgung der Bevölkerung mit Jodtabletten wird aufgehoben.
+Die Verordnung vom 1. Juli 19925 über die Versorgung der Bevölkerung mit
+Jodtabletten wird aufgehoben.
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2014 in Kraft.
 
-3
+5
 
 4
 
@@ -262,13 +271,13 @@ Mumpf, Münchwilen, Murgenthal, Muri, Neuenhof, Niederlenz,
 Niederrohrdorf, Niederwil, Oberentfelden, Oberflachs, Oberhof,
 Oberkulm, Oberlunkhofen, Obermumpf, Oberrohrdorf, Oberrüti, Obersiggenthal, Oberwil-Lieli, Oeschgen, Oftringen,
 Olsberg, Othmarsingen, Reinach, Reitnau, Rekingen,
-Remetschwil, Remigen, Rheinfelden, Rietheim, Riniken, Rothrist, Rottenschwil, Rudolfstetten-Friedlisberg, Rüfenach, Rümikon, Rupperswil, Safenwil, Sarmenstorf, Schafisheim, Scherz,
-Schinznach-Bad, Schinznach-Dorf, Schlossrued, Schmiedrued,
-Schneisingen, Schöftland, Schupfart, Schwaderloch, Seengen,
-Seon, Siglistorf, Sins, Sisseln, Spreitenbach, Staffelbach, Staufen, Stein, Stetten, Strengelbach, Suhr, Tägerig, Tegerfelden,
-Teufenthal, Thalheim, Turgi, Ueken, Uerkheim, Uezwil, Unterendingen, Unterentfelden, Unterkulm, Unterlunkhofen, Untersiggenthal, Veltheim, Villigen, Villmergen, Villnachern, Vordemwald, Wallbach, Waltenschwil, Wegenstetten, Wettingen,
-Widen, Wiliberg, Windisch, Wislikofen, Wittnau, Wohlen,
-
+Remetschwil, Remigen, Rheinfelden, Rietheim, Riniken, Rothrist, Rottenschwil, Rudolfstetten-Friedlisberg, Rüfenach,
+Rümikon, Rupperswil, Safenwil, Sarmenstorf, Schafisheim,
+Scherz, Schinznach-Bad, Schinznach-Dorf, Schlossrued,
+Schmiedrued, Schneisingen, Schöftland, Schupfart, Schwaderloch, Seengen, Seon, Siglistorf, Sins, Sisseln, Spreitenbach,
+Staffelbach, Staufen, Stein, Stetten, Strengelbach, Suhr, Tägerig, Tegerfelden, Teufenthal, Thalheim, Turgi, Ueken, Uerkheim, Uezwil, Unterendingen, Unterentfelden, Unterkulm,
+Unterlunkhofen, Untersiggenthal, Veltheim, Villigen, Villmergen, Villnachern, Vordemwald, Wallbach, Waltenschwil, Wegenstetten, Wettingen, Widen, Wiliberg, Windisch, Wislikofen,
+Wittnau, Wohlen, Wohlenschwil, Wölflinswil, Würenlingen,
 5
 
 814.52
@@ -279,8 +288,8 @@ Schutz des ökologischen Gleichgewichts
 
 Gemeinde
 
-Wohlenschwil, Wölflinswil, Würenlingen, Würenlos, Zeihen,
-Zeiningen, Zetzwil, Zofingen, Zufikon, Zuzgen
+Würenlos, Zeihen, Zeiningen, Zetzwil, Zofingen, Zufikon,
+Zuzgen
 Basel-Land
 
 Aesch, Allschwil, Anwil, Arboldswil, Arisdorf, Arlesheim,
@@ -307,11 +316,11 @@ Aarberg, Aarwangen, Aefligen, Aegerten, Affoltern im Emmental, Alchenstorf, Allm
 Attiswil, Auswil, Bangerten, Bannwil, Bargen, Bäriswil, Bätterkinden, Beatenberg, Bellmund, Belp, Belprahon, Berken, Bern,
 Bettenhausen, Bévilard, Biel/Bienne, Biglen, Bleienbach, Bleiken bei Oberdiessbach, Blumenstein, Bolligen, Boltigen, Bowil,
 Bremgarten bei Bern, Brenzikofen, Brügg, Brüttelen, Buchholterberg, Büetigen, Bühl, Büren an der Aare, Büren zum Hof,
-Burgdorf, Burgistein, Busswil bei Melchnau, Champoz, Châtelat, Clavaleyres, Corcelles, Corgémont, Cormoret, Cortébert,
-Court, Courtelary, Crémines, Därstetten, Deisswil bei Münchenbuchsee, Diemerswil, Diemtigen, Diessbach bei Büren,
-Diesse, Dotzigen, Dürrenroth, Eggiwil, Epsach, Eriswil, Eriz,
-Erlach, Erlenbach im Simmental, Ersigen, Eschert, Etzelkofen,
-Evilard, Fahrni, Farnern, Ferenbalm, Finsterhennen, ForstLängenbühl, Fraubrunnen, Frauenkappelen, Freimettigen, Gals,
+Burgdorf, Burgistein, Busswil bei Melchnau, Champoz,
+Châtelat, Clavaleyres, Corcelles, Corgémont, Cormoret,
+Cortébert, Court, Courtelary, Crémines, Därstetten, Deisswil bei
+Münchenbuchsee, Diemerswil, Diemtigen, Diessbach bei Büren, Diesse, Dotzigen, Dürrenroth, Eggiwil, Epsach, Eriswil,
+Eriz, Erlach, Erlenbach im Simmental, Ersigen, Eschert, Etzelkofen, Evilard, Fahrni, Farnern, Ferenbalm, Finsterhennen, ForstLängenbühl, Fraubrunnen, Frauenkappelen, Freimettigen, Gals,
 Gampelen, Gelterfingen, Gerzensee, Golaten, Gondiswil, Graben, Grafenried, Grandval, Grossaffoltern, Grosshöchstetten,
 Guggisberg, Gurbrü, Gurzelen, Hagneck, Hasle bei Burgdorf,
 Häutligen, Heiligenschwendi, Heimberg, Heimenhausen, Heimiswil, Hellsau, Herbligen, Hermiswil, Hermrigen, Herzogenbuchsee, Hilterfingen, Hindelbank, Höchstetten, Höfen, Homberg, Horrenbach-Buchen, Huttwil, Iffwil, Inkwil, Ins, Ipsach,
@@ -332,9 +341,8 @@ La Neuveville, Lamboing, Landiswil, Langenthal, Langnau im
 Emmental, Laupen, Lauperswil, Lengnau, Leuzigen, Ligerz,
 Limpach, Linden, Lohnstorf, Lotzwil, Loveresse, Lüscherz,
 Lützelflüh, Lyss, Lyssach, Madiswil, Malleray, Mattstetten,
-Meienried, Meikirch, Meinisberg, Melchnau, Merzligen, Mirchel, Monible, Mont-Tramelan, Moosseedorf, Mörigen,
-Mötschwil, Moutier, Mühleberg, Mühledorf, Mühlethurnen,
-Mülchi, Münchenbuchsee, Münchenwiler, Münchringen,
+Meienried, Meikirch, Meinisberg, Melchnau, Merzligen, Mirchel, Monible, Mont-Tramelan, Moosseedorf, Mörigen, Mötschwil, Moutier, Mühleberg, Mühledorf, Mühlethurnen, Mülchi,
+Münchenbuchsee, Münchenwiler, Münchringen,
 Münsingen, Müntschemier, Muri bei Bern, Neuenegg, Nidau,
 Niederbipp, Niederhünigen, Niedermuhlern, Niederönz, Niederösch, Niederstocken, Nods, Noflen, Oberbalm, Oberbipp, Oberburg, Oberdiessbach, Oberhofen am Thunersee, Oberhünigen,
 Oberlangenegg, Oberösch, Obersteckholz, Oberstocken, Oberthal, Oberwil bei Büren, Oberwil im Simmental, Ochlenberg,
@@ -356,20 +364,19 @@ Wengi, Wichtrach, Wiedlisbach, Wolfisberg, Wiggiswil, Wiler
 bei Utzenstorf, Wileroltigen, Willadingen, Wimmis, Wohlen bei
 Bern, Worb, Worben, Wynau, Wynigen, Wyssachen, Zauggenried, Zäziwil, Zielebach, Zollikofen, Zuzwil, Zweisimmen,
 Zwieselberg
+Freiburg
 
+Alterswil, Arconciel, Autafond, Autigny, Avry, Barberêche,
 7
 
 814.52
 
-Schutz des ökologischen Gleichgewichts
-
 Kanton
+
+Schutz des ökologischen Gleichgewichts
 
 Gemeinde
 
-Freiburg
-
-Alterswil, Arconciel, Autafond, Autigny, Avry, Barberêche,
 Bas-Intyamon, Bas-Vully, Belfaux, Billens-Hennens, Bösingen,
 Botterens, Broc, Brünisried, Bulle, Bussy, Cerniat, Châbles,
 Charmey, Châtel-sur-Montsalvens, Châtillon, Châtonnaye,
@@ -389,12 +396,13 @@ Tentlingen, Torny, Treyvaux, Ueberstorf, Ulmiz, Ursy, Vallon,
 Vaulruz, Vernay, Villarepos, Villarsel-sur-Marly, Villars-surGlâne, Villaz-Saint-Pierre, Villeneuve, Villorsonnens, Vuadens,
 Vuissens, Vuisternens-devant-Romont, Vuisternens-en-Ogoz,
 Wallenried, Wünnewil-Flamatt, Zumholz
-
 Jura
 
 Haute-Ajoie, Basse-Allaine, Alle, La Baroche, Le Bémont,
 Beurnevésin, Boécourt, Les Bois, Boncourt, Bonfol, Bourrignon, Les Breuleux, Bure, La Chaux-des-Breuleux, Châtillon,
-Coeuve, Corban, Cornol, Courchapoix, Courchavon, Courgenay, Courrendlin, Courroux, Courtedoux, Courtételle, Damphreux, Delémont, Develier, Clos du Doubs, Ederswiler, Les
+Coeuve, Corban, Cornol, Courchapoix, Courchavon, Courgenay, Courrendlin, Courroux, Courtedoux, Courtételle,
+Damphreux, Delémont, Develier, Clos du Doubs, Ederswiler,
+Les
 Enfers, Fahy, Fontenais, Les Genevez, Grandfontaine, Lajoux,
 Lugnez, Mervelier, Mettembert, Montfaucon, Movelier, Muriaux, Le Noirmont, Pleigne, Porrentruy, Rebeuvelier, Rocourt,
 Rossemaison, Saignelégier, Saint-Brais, Saulcy, Soubey, Soyhières, Haute-Sorne, Vellerat, Vendlincourt,
@@ -501,10 +509,12 @@ Dinhard, Dorf, Dübendorf, Egg, Eglisau, Ellikon an der Thur,
 Elgg, Elsau, Embrach, Erlenbach, Fällanden, Fehraltorf, Feuerthalen, Flaach, Flurlingen, Freienstein-Teufen, Glattfelden,
 Gossau, Geroldswil, Greifensee, Grüningen, Hagenbuch, Hausen am Albis, Hedingen, Henggart, Herrliberg, Hettlingen,
 Hirzel, Hittnau, Hochfelden, Höri, Hofstetten, Horgen, Hüttikon, Hüntwangen, Humlikon, Illnau-Effretikon, Küsnacht,
-Kappel am Albis, Kleinandelfingen, Kloten, Kilchberg, Knonau, Kyburg, Langnau am Albis, Laufen-Uhwiesen, Lindau,
-Lufingen, Marthalen, Männedorf, Maschwanden, Maur, Meilen,
-Mettmenstetten, Mönchaltorf, Neftenbach, Neerach, Niederglatt, Niederhasli, Niederweningen, Nürensdorf, Oberembrach,
-Oberengstringen, Oberglatt, Oberrieden, Oberstammheim,
+Kappel am Albis, Kleinandelfingen, Kloten, Kilchberg,
+Knonau, Kyburg, Langnau am Albis, Laufen-Uhwiesen,
+Lindau, Lufingen, Marthalen, Männedorf, Maschwanden, Maur,
+Meilen, Mettmenstetten, Mönchaltorf, Neftenbach, Neerach,
+Niederglatt, Niederhasli, Niederweningen, Nürensdorf,
+Oberembrach, Oberengstringen, Oberglatt, Oberrieden, Ober-
 
 10
 
@@ -516,14 +526,13 @@ Kanton
 
 Gemeinde
 
-Oberweningen, Oetwil an der Limmat, Oetwil am See, Pfäffikon, Obfelden, Opfikon, Ossingen, Otelfingen, Ottenbach,
-Pfungen, Rafz, Regensberg, Regensdorf, Rheinau, Rickenbach,
-Rifferswil, Rorbas, Rümlang, Rüschlikon, Russikon, Schlatt,
-Schleinikon, Schlieren, Schöfflisdorf, Schönenberg, Schwerzenbach, Seegräben, Seuzach, Stadel, Stallikon, Steinmaur,
-Uetikon am See, Thalheim an der Thur, Thalwil, Trüllikon,
-Truttikon, Uitikon, Unterengstringen, Unterstammheim, Urdorf,
-Uster, Volken, Wädenswil, Wallisellen, Waltalingen, WangenBrüttisellen, Wasterkingen, Weiach, Weiningen, Weisslingen,
-Wettswil am Albis, Wetzikon, Wil, Wiesendangen, Wila, Wildberg, Winkel, Winterthur, Zell, Zollikon, Zumikon, Zürich
+stammheim, Oberweningen, Oetwil an der Limmat, Oetwil am
+See, Pfäffikon, Obfelden, Opfikon, Ossingen, Otelfingen,
+Ottenbach, Pfungen, Rafz, Regensberg, Regensdorf, Rheinau,
+Rickenbach, Rifferswil, Rorbas, Rümlang, Rüschlikon, Russikon, Schlatt, Schleinikon, Schlieren, Schöfflisdorf, Schönenberg, Schwerzenbach, Seegräben, Seuzach, Stadel, Stallikon,
+Steinmaur, Uetikon am See, Thalheim an der Thur, Thalwil,
+Trüllikon, Truttikon, Uitikon, Unterengstringen, Unterstammheim, Urdorf, Uster, Volken, Wädenswil, Wallisellen, Waltalingen, Wangen-Brüttisellen, Wasterkingen, Weiach, Weiningen,
+Weisslingen, Wettswil am Albis, Wetzikon, Wil, Wiesendangen, Wila, Wildberg, Winkel, Winterthur, Zell, Zollikon, Zumikon, Zürich
 Zug
 
 Baar, Cham, Hünenberg, Menzingen, Neuheim, Risch, Steinhausen, Zug, Oberägeri, Unterägeri, Walchwil
