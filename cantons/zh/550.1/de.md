@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/132749/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/132751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ c. Abwehr von unmittelbar drohenden Gefahren für Menschen,
 Tiere, Umwelt und Gegenstände sowie zur Beseitigung entsprechender Störungen.
 3 Stellt sie dabei strafbare Handlungen fest, ermittelt sie nach
 Art. 306 f. StPO13.18
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 1
 
@@ -140,7 +140,7 @@ a. die Gefahr nur durch sofortigen Einsatz unmittelbaren Zwangs
 abgewendet werden kann oder
 b. es offensichtlich ist, dass der Einsatz unmittelbaren Zwangs bevorsteht.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 3
 
@@ -159,8 +159,8 @@ Fesselung
 § 16. 1 Die Polizei darf eine Person mit Fesseln sichern, wenn der
 begründete Verdacht besteht, sie werde
 a. Menschen angreifen, Widerstand gegen polizeiliche Anordnungen
-leisten, Tiere verletzen, Gegenstände beschädigen oder solche
-einer Sicherstellung entziehen,
+leisten, Tiere verletzen, Gegenstände beschädigen oder solche einer
+Sicherstellung entziehen,
 b. fliehen, andere befreien oder selbst befreit werden,
 c. sich töten oder verletzen.
 2 Bei Transporten dürfen Personen aus Sicherheitsgründen gefesselt werden.
@@ -222,12 +222,11 @@ machen, mitgeführte Ausweis- und Bewilligungspapiere vorzuzeigen
 und zu diesem Zweck Behältnisse und Fahrzeuge zu öffnen.
 3 Die Polizei darf die Person zu einer Dienststelle bringen, wenn
 die Abklärungen gemäss Abs. 1 vor Ort nicht eindeutig oder nur mit
-erheblichen Schwierigkeiten vorgenommen werden können oder
-wenn zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und
-Bewilligungspapiere echt sind.
+erheblichen Schwierigkeiten vorgenommen werden können oder wenn
+zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und Bewilligungspapiere echt sind.
 4 Die Beherbergungsbetriebe führen eine Gästekontrolle und stellen Meldescheine aus. Diese sind der Polizei zum Zweck der Identitätsfeststellung zur Verfügung zu stellen.21
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 5
 
@@ -235,8 +234,9 @@ Bewilligungspapiere echt sind.
 
 Polizeigesetz (PolG)
 
-5 Die Polizei darf die zur Identifikation von Personen erforderlichen Angaben in den Meldescheinen der Gästekontrolle von Beherbergungsbetrieben zur Gefahrenabwehr, zur Strafverfolgung und zur
-Vollstreckung von Strafurteilen elektronisch abrufen sowie systematisch und automatisiert in den für die Fahndung bestimmten polizeilichen Systemen überprüfen. Der Regierungsrat regelt das Nähere.18
+5 Die Polizei darf die zur Identifikation von Personen erforderlichen Angaben in den Meldescheinen der Gästekontrolle von Beherbergungsbetrieben sowie in den Neuzuzugsmeldungen von Gemeinden zur Gefahrenabwehr, zur Strafverfolgung und zur Vollstreckung
+von Strafurteilen elektronisch abrufen sowie systematisch und automatisiert in den für die Fahndung bestimmten polizeilichen Systemen
+überprüfen. Der Regierungsrat regelt das Nähere.25
 
 Erkennungsdienstliche
 Massnahmen
@@ -247,9 +247,8 @@ der Identität einer Person
 a. zur Erfüllung polizeilicher Aufgaben notwendig ist und
 b. mit anderen auf Polizeidienststellen vorhandenen Mitteln nicht
 oder nur mit erheblichen Schwierigkeiten erfolgen kann.
-2 Vorbehältlich besonderer gesetzlicher Regelung sind erkennungsdienstlich erhobene Daten zu vernichten, sobald die Identität
-der Person festgestellt wurde oder der Grund für die Erhebung der
-Daten weggefallen ist.
+2 Vorbehältlich besonderer gesetzlicher Regelung sind erkennungsdienstlich erhobene Daten zu vernichten, sobald die Identität der Person festgestellt wurde oder der Grund für die Erhebung der Daten
+weggefallen ist.
 
 C. Polizeiliche Vorladung und Befragung
 Polizeiliche
@@ -273,7 +272,6 @@ a. sie sich selber, andere Personen, Tiere oder Gegenstände ernsthaft
 und unmittelbar gefährdet,
 b. sie voraussichtlich der fürsorgerischen Hilfe bedarf,
 c. sie sich einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme durch Flucht entzogen hat oder
-
 6
 
 Polizeigesetz (PolG)
@@ -317,7 +315,7 @@ behörde (KESB) angeordneten Aufsicht entzieht,
 Personen
 b. an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle
 oder psychische Integrität droht.
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 7
 
@@ -408,7 +406,7 @@ und der Abschluss von Scheingeschäften und Testkäufen.
 Legende ausstatten. Herstellung, Veränderung und Gebrauch von amtlichen Dokumenten wie Pässe, Identitätskarten und Führerausweise
 bedürfen der Genehmigung durch das Zwangsmassnahmengericht.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 9
 
@@ -447,9 +445,7 @@ und Fernhaltung
 für längstens 24 Stunden fernhalten,
 a. wenn die Person oder eine Ansammlung von Personen, der sie
 angehört, die öffentliche Sicherheit und Ordnung gefährdet,
-b. wenn die Person oder eine Ansammlung von Personen, der sie
-angehört, Dritte erheblich belästigt, gefährdet oder unberechtigterweise an der bestimmungsgemässen Nutzung des öffentlich
-zugänglichen Raumes hindert,
+b. wenn die Person oder eine Ansammlung von Personen, der sie angehört, Dritte erheblich belästigt, gefährdet oder unberechtigterweise an der bestimmungsgemässen Nutzung des öffentlich zugänglichen Raumes hindert,
 c. wenn Einsatzkräfte wie Polizei, Feuerwehr oder Rettungskräfte
 behindert oder gefährdet sind,
 d. wenn die Person selber ernsthaft und unmittelbar gefährdet ist,
@@ -468,8 +464,8 @@ Verfügung
 Ort zu betreten.
 2 In besonderen Fällen, namentlich wenn eine Person wiederholt
 von einem Ort weggewiesen oder ferngehalten werden musste, darf die
-Polizei das Verbot unter Androhung der Straffolgen von Art. 292
-StGB12 für höchstens 14 Tage verfügen.
+Polizei das Verbot unter Androhung der Straffolgen von Art. 292 StGB12
+für höchstens 14 Tage verfügen.
 3 Die Verfügung legt die Dauer und den räumlichen Geltungsbereich der Massnahme fest.
 4 In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach
 ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der
@@ -496,7 +492,7 @@ vorgenommen, es sei denn, die Massnahme ertrage keinen Aufschub.
 3 Für weitergehende körperliche Untersuchungen beauftragt die
 Polizei eine Ärztin oder einen Arzt oder anderes medizinisches Fachpersonal.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 11
 
@@ -556,8 +552,7 @@ Polizei das Tier oder den Gegenstand zurück.
 Polizei Frist zur gerichtlichen Klage an. Nach unbenutztem Ablauf
 dieser Frist gibt sie das Tier oder den Gegenstand der Person zurück,
 bei welcher die Sicherstellung erfolgte.
-3 Die Rückgabe kann von der Zahlung der Kosten abhängig
-gemacht werden.
+3 Die Rückgabe kann von der Zahlung der Kosten abhängig gemacht werden.
 4 Kann ein Tier weder zurückgegeben noch anderweitig platziert
 werden, ist über das weitere Vorgehen unter Beizug der für das Veterinärwesen zuständigen kantonalen Stelle zu entscheiden.
 § 40. 1 Erhebt niemand Anspruch auf einen zurückzugebenden Verwertung und
@@ -573,8 +568,7 @@ vernichten.
 J.19 Fernhaltung und Wegschaffung von Tieren sowie Fahrzeugen und
 anderen Gegenständen
 § 41. Die Polizei darf Tiere sowie Fahrzeuge und andere Gegen- Grundsatz
-stände von einem Ort fernhalten, wegschaffen oder wegschaffen
-lassen, wenn sie
+stände von einem Ort fernhalten, wegschaffen oder wegschaffen lassen, wenn sie
 a. vorschriftswidrig auf öffentlichem Grund abgestellt sind,
 b. öffentliche Arbeiten oder die bestimmungsgemässe Nutzung des
 öffentlich zugänglichen Raumes behindern oder gefährden oder
@@ -583,10 +577,9 @@ von namhaftem Wert darstellen.
 § 42. 1 Die Massnahme wird der betroffenen Person angedroht. Androhung und
 Kostenersatz
 In dringenden Fällen kann von der Androhung abgesehen werden.
-2 Die Rückgabe kann von der Zahlung der Kosten abhängig
-gemacht werden.
+2 Die Rückgabe kann von der Zahlung der Kosten abhängig gemacht werden.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 13
 
@@ -603,8 +596,7 @@ Person
 a. das Gesetz dies ausdrücklich vorsieht oder
 b. die Stelle zur Erfüllung ihrer gesetzlichen Aufgaben auf die Informationen angewiesen ist und sie diese weder von der betroffenen
 Person noch durch andere eigene Erhebungen erhalten kann.
-2 Das Gesuch nennt den Zweck des Berichts, die gesetzliche
-Grundlage und die benötigten Informationen.
+2 Das Gesuch nennt den Zweck des Berichts, die gesetzliche Grundlage und die benötigten Informationen.
 3 Die Polizei tätigt Erhebungen bei Amtsstellen und bei der betroffenen Person. Dritte werden nur ausnahmsweise und mit ausdrücklichem Auftrag der ersuchenden Stelle befragt.
 4 Die Berichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und
 Meinungsäusserungen.
@@ -638,8 +630,8 @@ Polizeigesetz (PolG)
 550.1
 
 5. Abschnitt: Angehörige der Polizei
-§ 45. 1 Angehörige der Polizei belegen ihre Berechtigung zu Legitimation
-Amtshandlungen durch das Tragen der Uniform.
+§ 45. 1 Angehörige der Polizei belegen ihre Berechtigung zu Amts- Legitimation
+handlungen durch das Tragen der Uniform.
 2 Angehörige der Polizei in Zivil belegen ihre Berechtigung, indem
 sie vor der Amtshandlung den Polizeiausweis vorzeigen. Lassen es die
 Umstände nicht zu, wird dies so bald als möglich nachgeholt.
@@ -669,7 +661,7 @@ Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss
 § 28 des Haftungsgesetzes vom 14. September 19694 wie bei Einsätzen
 im Kanton Zürich schadlos gehalten.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 15
 
@@ -679,7 +671,8 @@ Polizeigesetz (PolG)
 
 6. Abschnitt: Private Alarmanlagen23
 § 49.24
-§ 50. Private Alarmanlagen, mit denen die Polizei direkt alarmiert werden kann, bedürfen einer polizeilichen Bewilligung.
+§ 50. Private Alarmanlagen, mit denen die Polizei direkt alarmiert
+werden kann, bedürfen einer polizeilichen Bewilligung.
 
 7. Abschnitt: Information, Datenbearbeitung und Datenschutz19
 Anwendung des
@@ -751,7 +744,7 @@ seit Eintritt der Rechtskraft mit.
 gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem
 Anlass.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 17
 
@@ -800,8 +793,8 @@ einen ausserordentlichen Polizeieinsatz erfordert,
 b. von der Verursacherin oder vom Verursacher eines Polizeieinsatzes, wenn diese oder dieser vorsätzlich oder grobfahrlässig gehandelt hat,
 c. von der Betreiberin oder vom Betreiber einer Alarmanlage für das
 Ausrücken bei Fehlalarm.
-2 Bei Veranstaltungen, die ganz oder teilweise im öffentlichen
-Interesse liegen oder einem ideellen Zweck dienen, kann der Kostenersatz herabgesetzt oder ganz erlassen werden.
+2 Bei Veranstaltungen, die ganz oder teilweise im öffentlichen Interesse liegen oder einem ideellen Zweck dienen, kann der Kostenersatz
+herabgesetzt oder ganz erlassen werden.
 18
 
 Polizeigesetz (PolG)
@@ -841,7 +834,7 @@ als geeignet erscheint,
 e. gegen sie keine Verlustscheine bestehen,
 f. sie über eine Betriebshaftpflichtversicherung mit einer Deckungssumme von mindestens 3 Mio. Franken je Schadenereignis verfügt.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 19
 
@@ -937,7 +930,7 @@ den elektronischen Abruf der Daten.
 Munitionstypen gemäss § 13 Abs. 2 untersteht der Genehmigung des
 Kantonsrates.
 
-1. 1. 18 - 99
+1. 4. 18 - 100
 
 21
 
@@ -998,6 +991,8 @@ Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistunge
 2018.
 24 Aufgehoben durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar
 2018.
-1. 1. 18 - 99
+25 Fassung gemäss G vom 24. Oktober 2016 (OS 73, 140; ABl 2016-01-29). In Kraft
+seit 1. April 2018.
+1. 4. 18 - 100
 
 23
