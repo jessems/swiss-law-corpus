@@ -5,1359 +5,650 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Verordnung des VBS vom 3. August 2012 über die Eidgenössische Hochschule für Sport Magglingen (EHSM-Verordnung, EHSM-V)"
 short: "EHSM-V"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20180401/de/xml/fedlex-data-admin-ch-eli-cc-2012-566-20180401-de-xml-1.xml"
+format: "akn"
 ---
 
 415.012
-Verordnung des VBS
-über die Eidgenössische Hochschule für Sport Magglingen
-(EHSM-Verordnung, EHSM-V)
-vom 3. August 2012 (Stand am 1. Januar 2018)
 
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-(VBS),
-gestützt auf die Artikel 56 Absatz 2, 60 Absatz 3, 61, 62 Absatz 6, 63 Absatz 4
-der Sportförderungsverordnung (SpoFöV) vom 23. Mai 20121,
+Verordnung des VBS<br>über die Eidgenössische Hochschule für Sport Magglingen
+
+(EHSM-Verordnung, EHSM-V)
+
+vom 3. August 2012 (Stand am 1. April 2018)
+
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS),
+
+gestützt auf die Artikel 56 Absatz 2, 60 Absatz 3, 61, 62 Absatz 6, 63 Absatz 4 <br>der Sportförderungsverordnung (SpoFöV) vom 23. Mai 2012[^1],
+
 verordnet:
 
-1. Kapitel: Aufgaben und Anstellung der Angehörigen der EHSM
-Art. 1
+# 1. Kapitel: Aufgaben und Anstellung der Angehörigen der EHSM
 
-Rektorin oder Rektor
+###### Art. 1 Rektorin oder Rektor
 
-1 Die Rektorin oder der Rektor:
+<sup>1</sup>
 
-a.
+Die Rektorin oder der Rektor:
 
-leitet die Hochschule und vertritt diese nach aussen;
+- a. leitet die Hochschule und vertritt diese nach aussen;
+- b. ist verantwortlich für die strategische Ausrichtung der Hochschule und die Qualitätssicherung im Bereich Lehre, Forschung und Dienstleistung.
 
-b.
+<sup>2</sup> Die Rektorin oder der Rektor ist der Direktorin oder dem Direktor des Bundesamts für Sport (BASPO) unterstellt.
 
-ist verantwortlich für die strategische Ausrichtung der Hochschule und die
-Qualitätssicherung im Bereich Lehre, Forschung und Dienstleistung.
+###### Art. 2 Studienleitung
 
-2 Die Rektorin oder der Rektor ist der Direktorin oder dem Direktor des Bundesamts
+<sup>1</sup> Die Rektorin oder der Rektor betraut für jeden Studiengang eine oder mehrere Mitarbeitende mit der Studienleitung.
 
-für Sport (BASPO) unterstellt.
-Art. 2
+<sup>2</sup>
 
-Studienleitung
+Die Studienleitung:
 
-1 Die Rektorin oder der Rektor betraut für jeden Studiengang eine oder mehrere
+- a. organisiert die einzelnen Studiengänge und führt diese zusammen mit den Dozentinnen, Dozenten und Lehrbeauftragten durch;
+- b. organisiert die Prüfungen und führt diese zusammen mit den Dozentinnen, Dozenten und Lehrbeauftragten durch;
+- c. entscheidet über Promotionen und den Ausschluss vom Studium nach Artikel 45.
 
-Mitarbeitende mit der Studienleitung.
-2 Die Studienleitung:
+###### Art. 3 Lehrkörper
 
-a.
+<sup>1</sup>
 
-organisiert die einzelnen Studiengänge und führt diese zusammen mit den
-Dozentinnen, Dozenten und Lehrbeauftragten durch;
+Als Mitglied des Lehrkörpers kann angestellt werden, wer:
 
-b.
+- a. einen Mastertitel einer Hochschule oder einen gleichwertigen Abschluss erworben hat und über fachspezifische Fähigkeiten zur Ausübung der Lehrtätigkeit verfügt; oder
+- b. für die Lehrtätigkeit besonders geeignet ist und bereits eine mehrjährige Lehrtätigkeit im entsprechenden Fachbereich nachweist.
 
-organisiert die Prüfungen und führt diese zusammen mit den Dozentinnen,
-Dozenten und Lehrbeauftragten durch;
+<sup>2</sup>
 
-c.
+Zur Durchführung einzelner Lehrveranstaltungen können im Auftragsverhältnis verpflichtet werden:
 
-entscheidet über Promotionen und den Ausschluss vom Studium nach Artikel 45.
+- a. Personen, welche die Voraussetzungen nach Absatz 1 erfüllen und selbstständigerwerbend tätig sind;
+- b. juristischen Personen, die zur Lehrtätigkeit geeignete Personen beschäftigen.
 
-Art. 3
+<sup>3</sup> Aufträge dürfen je Person einen Umfang von 8 Wochenlektionen nicht übersteigen.
 
-Lehrkörper
+###### Art. 4 Aufgaben der Mitglieder des Lehrkörpers
 
-1 Als Mitglied des Lehrkörpers kann angestellt werden, wer:
+<sup>1</sup> Die Mitglieder des Lehrkörpers bilden fachlich qualifizierte und handlungskompetente Sportwissenschafterinnen und Sportwissenschafter sowie Sportlehrerinnen und Sportlehrer aus.
 
-AS 2012 4623
-1
-SR 415.01
+<sup>2</sup> Sie fördern im Rahmen ihres Auftrags ihr Fachgebiet durch wissenschaftliche Forschung. Sie sind für Verbreitung und Publikation der Forschungsergebnisse verantwortlich.
 
-1
+<sup>3</sup> Sie erbringen im Rahmen ihres Auftrags sportwissenschaftliche Dienstleistungen.
 
-415.012
+###### Art. 5 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
 
-Sport und Bewegung
+<sup>1</sup> Die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter führen Arbeiten in Forschung und Entwicklung aus. Sie wirken bei allgemeinen Dienstleistungen mit.
 
-a.
+<sup>2</sup> Sie können von den Mitgliedern des Lehrkörpers zur Unterstützung von Lehrveranstaltungen und ausnahmsweise zu deren Durchführung beigezogen werden.
 
-einen Mastertitel einer Hochschule oder einen gleichwertigen Abschluss erworben hat und über fachspezifische Fähigkeiten zur Ausübung der Lehrtätigkeit verfügt; oder
+<sup>3</sup> Sie müssen über einen anerkannten Abschluss einer Hochschule verfügen.
 
-b.
+###### Art. 6 Arbeitsverhältnisse nach Obligationenrecht
 
-für die Lehrtätigkeit besonders geeignet ist und bereits eine mehrjährige
-Lehrtätigkeit im entsprechenden Fachbereich nachweist.
+<sup>1</sup> Arbeitsverhältnisse nach Artikel 56 Absatz 3 SpoFöV sind unter Vorbehalt der Kündigungsmöglichkeit nach Absatz 2 auf längstens vier Jahre zu befristen.
 
-2 Zur Durchführung einzelner Lehrveranstaltungen können im Auftragsverhältnis
+<sup>2</sup> Wird die Arbeit an der Dissertation vor Ablauf der Befristung abgeschlossen oder eingestellt, kündigt das BASPO das Arbeitsverhältnis.
 
-verpflichtet werden:
-a.
+###### Art. 7 Studierende sowie Hörerinnen und Hörer
 
-Personen, welche die Voraussetzungen nach Absatz 1 erfüllen und selbstständigerwerbend tätig sind;
+<sup>1</sup> Wer an der EHSM im Rahmen eines Studienganges oder einer Weiterbildung ein Diplom, einen Bachelor- oder einen Mastertitel oder ein Zertifikat erwerben will, muss sich immatrikulieren.
 
-b.
+<sup>2</sup> Wer an der EHSM Lehrveranstaltungen besuchen will, ohne ein Diplom, einen Bachelor- oder einen Mastertitel oder ein Zertifikat zu erwerben, muss sich als Hörerin oder Hörer einschreiben.
 
-juristischen Personen, die zur Lehrtätigkeit geeignete Personen beschäftigen.
+# 2. Kapitel: Studiengänge an der EHSM
 
-3 Aufträge dürfen je Person einen Umfang von 8 Wochenlektionen nicht überstei-
+## 1. Abschnitt: Allgemeines
 
-gen.
-Art. 4
+###### Art. 8 Ziele
 
-Aufgaben der Mitglieder des Lehrkörpers
+<sup>1</sup> Der Bachelorstudiengang vermittelt Kompetenzen, die zum erfolgreichen Einstieg in Berufstätigkeiten im Sport in der Vertiefungsrichtung Sportdidaktik oder Sportmanagement befähigen und die die Aufnahme von sportwissenschaftlichen Masterstudiengängen ermöglichen.[^2]
 
-1 Die Mitglieder des Lehrkörpers bilden fachlich qualifizierte und handlungskom-
+<sup>2</sup> Der Masterstudiengang vermittelt Kompetenzen, die zur Ausübung von Berufs- und Forschungstätigkeiten im Spitzensport in der Vertiefungsrichtung Trainingswissenschaft oder Sportmanagement befähigen und die die Zulassung zum Doktorat ermöglichen.[^3]
 
-petente Sportwissenschafterinnen und Sportwissenschafter sowie Sportlehrerinnen
-und Sportlehrer aus.
-2 Sie fördern im Rahmen ihres Auftrags ihr Fachgebiet durch wissenschaftliche
+<sup>3</sup>
 
-Forschung. Sie sind für Verbreitung und Publikation der Forschungsergebnisse verantwortlich.
-3 Sie erbringen im Rahmen ihres Auftrags sportwissenschaftliche Dienstleistungen.
+Die Weiterbildungsstudiengänge ermöglichen nach Abschluss eines Hochschulstudiums:
 
-Art. 5
+- a. Spezialisierung und Vertiefung in der angestammten Studienrichtung;
+- b. Aufbau von in Bezug auf die angestammte Studienrichtung fachfremden Wissens und fachfremder Kompetenzen;
+- c. Ergänzung und Erweiterung der Kompetenzen, die im angestammten Studium erworben wurden, in interdisziplinärer und multidisziplinärer Hinsicht.
 
-Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
+###### Art. 9 Berechnung der Studienleistung
 
-1 Die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter führen Arbeiten in For-
+<sup>1</sup> Die Studienleistungen werden nach dem European Credit Transfer System (ECTS) bemessen.
 
-schung und Entwicklung aus. Sie wirken bei allgemeinen Dienstleistungen mit.
-2 Sie können von den Mitgliedern des Lehrkörpers zur Unterstützung von Lehrver-
+<sup>2</sup> Ein Kreditpunkt (ECTS-Punkt) entspricht einer Studienleistung, die in 25–30 Arbeitsstunden erbracht werden kann.
 
-anstaltungen und ausnahmsweise zu deren Durchführung beigezogen werden.
-3 Sie müssen über einen anerkannten Abschluss einer Hochschule verfügen.
+###### Art. 10[^4] Gliederung der Studiengänge
 
-Art. 6
+<sup>1</sup> Die Studiengänge gliedern sich in thematisch zusammenhängende und zeitlich abgeschlossene Studieneinheiten (Module). Ein Modul besteht aus einer oder mehreren Lehrveranstaltungen (Kurse).
 
-Arbeitsverhältnisse nach Obligationenrecht
+<sup>2</sup>
 
-1 Arbeitsverhältnisse nach Artikel 56 Absatz 3 SpoFöV sind unter Vorbehalt der
-
-Kündigungsmöglichkeit nach Absatz 2 auf längstens vier Jahre zu befristen.
-2 Wird die Arbeit an der Dissertation vor Ablauf der Befristung abgeschlossen oder
-
-eingestellt, kündigt das BASPO das Arbeitsverhältnis.
-Art. 7
-
-Studierende sowie Hörerinnen und Hörer
-
-1 Wer an der EHSM im Rahmen eines Studienganges oder einer Weiterbildung ein
-
-Diplom, einen Bachelor- oder einen Mastertitel oder ein Zertifikat erwerben will,
-muss sich immatrikulieren.
-
-2
-
-EHSM-Verordnung
-
-415.012
-
-2 Wer an der EHSM Lehrveranstaltungen besuchen will, ohne ein Diplom, einen
-
-Bachelor- oder einen Mastertitel oder ein Zertifikat zu erwerben, muss sich als
-Hörerin oder Hörer einschreiben.
-
-2. Kapitel: Studiengänge an der EHSM
-1. Abschnitt: Allgemeines
-Art. 8
-
-Ziele
-
-1 Der Bachelorstudiengang vermittelt Kompetenzen, die zum erfolgreichen Einstieg
-
-in Berufstätigkeiten im Sport in der Vertiefungsrichtung Sportdidaktik oder Sportmanagement befähigen und die die Aufnahme von sportwissenschaftlichen Masterstudiengängen ermöglichen.2
-2 Der Masterstudiengang vermittelt Kompetenzen, die zur Ausübung von Berufs-
-
-und Forschungstätigkeiten im Spitzensport in der Vertiefungsrichtung Trainingswissenschaft oder Sportmanagement befähigen und die die Zulassung zum Doktorat
-ermöglichen.3
-3 Die Weiterbildungsstudiengänge ermöglichen nach Abschluss eines Hochschulstu-
-
-diums:
-a.
-
-Spezialisierung und Vertiefung in der angestammten Studienrichtung;
-
-b.
-
-Aufbau von in Bezug auf die angestammte Studienrichtung fachfremden
-Wissens und fachfremder Kompetenzen;
-
-c.
-
-Ergänzung und Erweiterung der Kompetenzen, die im angestammten Studium erworben wurden, in interdisziplinärer und multidisziplinärer Hinsicht.
-
-Art. 9
-
-Berechnung der Studienleistung
-
-1 Die Studienleistungen werden nach dem European Credit Transfer System (ECTS)
-
-bemessen.
-2 Ein
-
-Kreditpunkt (ECTS-Punkt) entspricht einer Studienleistung, die in 25–30
-Arbeitsstunden erbracht werden kann.
-Art. 104
-
-Gliederung der Studiengänge
-
-1 Die Studiengänge gliedern sich in thematisch zusammenhängende und zeitlich
-
-abgeschlossene Studieneinheiten (Module). Ein Modul besteht aus einer oder mehreren Lehrveranstaltungen (Kurse).
-2 Es werden folgende Kursarten unterschieden:
-2
-3
-4
-
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-3
-
-415.012
-
-Sport und Bewegung
-
-a.
-
-Kurse, die für den Abschluss eines Moduls belegt werden müssen (Pflichtkurse);
-
-b.
-
-Kurse, die aus einer Gruppe von Kursen ausgewählt und für den Abschluss
-eines Moduls belegt werden müssen (Wahlpflichtkurse);
-
-c.
-
-Kurse, die aus einer Gruppe von Kursen frei gewählt werden können (Wahlkurse).
-
-Art. 10a5
-
-Modulhandbuch
-
-Das BASPO erlässt für jeden Bachelor- und Masterstudiengang ein Modulhandbuch.
-Dieses gibt Auskunft über:
-a.
-
-die Kursart;
-
-b.
-
-die Lernziele;
-
-c.
-
-die Inhalte der Kurse und die Zusammenfassung von Kursen zu einem Modul;
-
-d.
-
-das erwartete Vorwissen zur Absolvierung der einzelnen Kurse;
-
-e.
-
-die Lehr- und Lernmethoden;
-
-f.
-
-den Zeitpunkt der Durchführung der Kurse und der Kompetenznachweise;
-
-g.
-
-die Formen und Modalitäten der Kompetenznachweise sowie die Teilkompetenznachweise und deren Gewichtung untereinander;
-
-h.
-
-die Zusammenfassung von einzelnen Kursen zu einem einzigen Kompetenznachweis;
-
-i.
-
-die dem Kurs und dem Modul zugeordneten ECTS-Punkte;
-
-j.
-
-die Präsenzregel für Kurse, die in Form von Blockwochen, Seminaren oder
-praktischen Kursen stattfinden, oder für Gastvorträge, die im Rahmen eines
-Kurses gehalten werden;
-
-k.
-
-die Anzahl ETCS-Punkte, die in Wahlpflichtkursen erworben werden müssen;
-
-l.
-
-zusätzliche Kosten, die den Studierenden in einzelnen Kursen erwachsen für
-Unterkunft, Transport und Verpflegung sowie spezifisches Material, sowie
-Angaben darüber, ob die Nichtteilnahme oder die nachträgliche Abmeldung
-kostenpflichtig ist;
-
-m. bei Wahlpflichtkursen und Wahlkursen: die Mindestanzahl Personen, die für
-die Durchführung erforderlich ist, sowie gegebenenfalls die Höchstteilnehmerzahl;
-n.
-
-5
-
-4
-
-die Mindestanzahl Personen, die zur Durchführung einer Vertiefung erforderlich ist;
-
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-EHSM-Verordnung
-
-o.
-
-415.012
-
-die für die Zulassung zum Studiengang und den Studiengang geltenden Fristen und Termine (akademischer Kalender).
-
-Art. 116
-
-Studienbeginn
+Es werden folgende Kursarten unterschieden:
+
+- a. Kurse, die für den Abschluss eines Moduls belegt werden müssen (Pflichtkurse);
+- b. Kurse, die aus einer Gruppe von Kursen ausgewählt und für den Abschluss eines Moduls belegt werden müssen (Wahlpflichtkurse);
+- c. Kurse, die aus einer Gruppe von Kursen frei gewählt werden können (Wahlkurse).
+
+###### Art. 10a[^5] Modulhandbuch
+
+Das BASPO erlässt für jeden Bachelor- und Masterstudiengang ein Modulhandbuch. Dieses gibt Auskunft über:
+
+- a. die Kursart;
+- b. die Lernziele;
+- c. die Inhalte der Kurse und die Zusammenfassung von Kursen zu einem Modul;
+- d. das erwartete Vorwissen zur Absolvierung der einzelnen Kurse;
+- e. die Lehr- und Lernmethoden;
+- f. den Zeitpunkt der Durchführung der Kurse und der Kompetenznachweise;
+- g. die Formen und Modalitäten der Kompetenznachweise sowie die Teilkompetenznachweise und deren Gewichtung untereinander;
+- h. die Zusammenfassung von einzelnen Kursen zu einem einzigen Kompetenznachweis;
+- i. die dem Kurs und dem Modul zugeordneten ECTS-Punkte;
+- j. die Präsenzregel für Kurse, die in Form von Blockwochen, Seminaren oder praktischen Kursen stattfinden, oder für Gastvorträge, die im Rahmen eines Kurses gehalten werden;
+- k. die Anzahl ETCS-Punkte, die in Wahlpflichtkursen erworben werden müssen;
+- l. zusätzliche Kosten, die den Studierenden in einzelnen Kursen erwachsen für Unterkunft, Transport und Verpflegung sowie spezifisches Material, sowie Angaben darüber, ob die Nichtteilnahme oder die nachträgliche Abmeldung kostenpflichtig ist;
+- m. bei Wahlpflichtkursen und Wahlkursen: die Mindestanzahl Personen, die für die Durchführung erforderlich ist, sowie gegebenenfalls die Höchstteilnehmerzahl;
+- n. die Mindestanzahl Personen, die zur Durchführung einer Vertiefung erforderlich ist;
+- o.[^6] …
+
+###### Art. 11[^7] Studienbeginn
 
 Die Bachelor- und Masterstudiengänge beginnen im Herbstsemester.
-Art. 12
 
-Unterrichtssprache
+###### Art. 12 Unterrichtssprache
 
-1 Die Unterrichtssprache ist Deutsch oder Französisch.
-2 Einzelne Kurse oder Teile davon können in englischer Sprache gehalten werden.7
+<sup>1</sup> Die Unterrichtssprache ist Deutsch oder Französisch.
 
-Art. 138
+<sup>2</sup> Einzelne Kurse oder Teile davon können in englischer Sprache gehalten werden.[^8]
 
-Anmeldung
+###### Art. 13[^9] Anmeldung
 
-1 Die Teilnahme an Kursen setzt eine Anmeldung voraus.
-2 Mit der Anmeldung zum Kurs sind die Studierenden auch zum dazugehörenden
+Die Teilnahme an Kursen und Kompetenznachweisen setzt eine Anmeldung voraus.
 
-Kompetenznachweis angemeldet.
-Art. 14 und 159
+###### Art. 14[^10] Fristen und Termine
 
-2. Abschnitt: Zulassung zu den Studien
-Art. 16
+Der akademische Kalender der EHSM legt die Fristen und Termine der Bachelor- und Masterstudiengänge fest.
 
-Allgemeine Eignung für das Bachelorstudium
+###### Art. 15[^11]
 
-1 Die EHSM führt die Eignungsabklärungen jährlich einmal durch.
-2 Nicht zur Eignungsabklärung zugelassen werden Kandidatinnen und Kandidaten,
+## 2. Abschnitt: Zulassung zu den Studien
 
-die:
-a.10 sich nicht gemäss den Fristen im akademischen Kalender über die Voraussetzungen nach Artikel 21 ausweisen;
-b.
+###### Art. 16 Allgemeine Eignung für das Bachelorstudium
 
-6
-7
-8
-9
-10
+<sup>1</sup> Die EHSM führt die Eignungsabklärungen jährlich einmal durch.
 
-bereits an einer Hochschule zu einem Bachelorstudium in den Bereichen
-Sport- und Bewegungswissenschaften, Sportunterricht sowie Sportmanagement zugelassen worden sind und dieses Studium nicht erfolgreich abgeschlossen haben.
+<sup>2</sup>
 
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit
-1. April 2016 (AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
+Nicht zur Eignungsabklärung zugelassen werden Kandidatinnen und Kandidaten, die:
 
-5
+- a.[^12] sich nicht gemäss den Fristen im akademischen Kalender über die Voraussetzungen nach Artikel 21 ausweisen;
+- b. bereits an einer Hochschule zu einem Bachelorstudium in den Bereichen Sport- und Bewegungswissenschaften, Sportunterricht sowie Sportmanagement zugelassen worden sind und dieses Studium nicht erfolgreich abgeschlossen haben.
 
-415.012
-Art. 17
+###### Art. 17[^13] Sportpraktische Eignungsabklärung
 
-Sport und Bewegung
+<sup>1</sup>
 
-Sportpraktische Eignungsabklärung
+Die Eignungsabklärung umfasst folgende Prüfungsbereiche:
 
-1 Es werden die sportmotorischen Fähigkeiten und die fachspezifischen Fertigkeiten
+- a. allgemeine körperliche Leistungsfähigkeit;
+- b. Zonenball;
+- c. Gymnastik und Tanz;
+- d. Geräteturnen;
+- e. Spiel;
+- f. Schwimmen und Wasserspringen.
 
-in den folgenden Bereichen geprüft:
-a.
+<sup>2</sup> Die Prüfungsbereiche bestehen aus einem oder mehreren Prüfungsteilen.
 
-Geräteturnen;
+<sup>3</sup> Die Studienleitung legt in Berücksichtigung der Teilnehmerzahl und der örtlichen Gegebenheiten für die einzelnen Prüfungsbereiche den Inhalt und den Ablauf der Eignungsabklärung fest. Diese Festlegungen sind für alle Kandidatinnen und Kandidaten identisch.
 
-b.
+<sup>4</sup> Die Prüfungssprache ist Deutsch oder Französisch.
 
-Leichtathletik;
+<sup>5</sup> Spitzensportlerinnen und -sportler, die im Besitz einer Gold-, Silber-, Bronze- oder Elitekarte des Dachverbands des Schweizer Sports (Swiss Olympic) sind oder die bis höchstens ein Jahr vor der Anmeldung zur Eignungsabklärung im Besitz einer solchen Karte waren, werden ohne Eignungsabklärung zum Bachelorstudiengang zugelassen, sofern sie die Zulassungsvoraussetzungen nach den Artikeln 16 und 21 erfüllen.
 
-c.
+###### Art. 17a[^14] Öffentlichkeit der Eignungsabklärung
 
-Dauerlauf/Cross;
+<sup>1</sup> Die Eignungsabklärung ist nicht öffentlich.
 
-d.
+<sup>2</sup> Die Kandidatinnen und Kandidaten dürfen keine Bild- und Tonaufnahmen anfertigen. Sie können von der Eignungsabklärung ausgeschlossen werden, wenn sie gegen das Aufnahmeverbot verstossen.
 
-Schwimmen und Wasserspringen;
+###### Art. 17b[^15] Bewertung und Bestehen der Eignungsabklärung
 
-e.
+<sup>1</sup> Die Prüfungsteile werden mit Noten von 1–6 bewertet.
 
-Spiel;
+<sup>2</sup> In den Prüfungsbereichen «allgemeine körperliche Leistungsfähigkeit» und «Spiel» sowie im Prüfungsteil «Schwimmen» gelten geschlechterspezifische Bewertungsskalen, sofern biologische Unterschiede die Leistungsfähigkeit beeinflussen.
 
-f.
+<sup>3</sup>
 
-Gymnastik und Tanz.
+Die sportpraktische Eignungsabklärung ist bestanden, wenn:
 
-2 Die Bereiche werden mit Noten von 1–6 bewertet. In den Bereichen Leichtathletik,
+- a. die Summe aller Prüfungsbereichsnoten mindestens 24 ergibt;
+- b. die Prüfungsbereiche «allgemeine körperliche Leistungsfähigkeit» und «Zonenball» mit Noten von mindestens 4 bewertet worden sind;
+- c. höchstens ein Prüfungsbereich mit einer Note von weniger als 4 bewertet worden ist; und
+- d. kein Prüfungsbereich mit einer Note von weniger als 2.5 bewertet worden ist.
 
-Dauerlauf/Cross und Schwimmen können für Frauen und Männer unterschiedliche
-Bewertungsmassstäbe angewendet werden.
-3 Der Bereich Spiel wird doppelt gezählt.
-4 Die
+###### Art. 18[^16]
 
-sportpraktische Eignungsabklärung ist bestanden, wenn die Summe aller
-Noten mindestens 28 ist und höchstens zwei Bereiche mit Noten von weniger als 4
-bewertet worden sind.
+###### Art. 19[^17] Begrenzte Anzahl Studienplätze
 
-5 Spitzensportlerinnen und -sportler, die im Besitz einer Gold-, Silber-, Bronze- oder
+<sup>1</sup> Bestehen mehr Kandidatinnen und Kandidaten die Eignungsabklärung, als Studienplätze zur Verfügung stehen, so werden die Studienplätze in der Reihenfolge der Resultate der Eignungsabklärungen vergeben.
 
-Elitekarte des Dachverbands des Schweizer Sports (Swiss Olympic) sind oder die
-bis höchstens ein Jahr vor der Anmeldung zur Eignungsabklärung im Besitz einer
-solchen Karte waren, werden ohne Eignungsabklärung zum Bachelorstudiengang
-zugelassen, sofern sie die Zulassungsvoraussetzungen nach den Artikeln 16 und 21
-erfüllen.11
-Art. 1812
-Art. 1913
+<sup>2</sup> Kandidatinnen und Kandidaten nach Artikel 17 Absatz 5 haben Vorrang gegenüber Personen, die die Eignungsabklärung absolviert haben.
 
-Begrenzte Anzahl Studienplätze
-
-1 Bestehen mehr Kandidatinnen und Kandidaten die Eignungsabklärung, als Stu-
-
-dienplätze zur Verfügung stehen, so werden die Studienplätze in der Reihenfolge der
-Resultate der Eignungsabklärungen vergeben.
-2 Kandidatinnen und Kandidaten nach Artikel 17 Absatz 5 haben Vorrang gegenüber
-
-Personen, die die Eignungsabklärung absolviert haben.
-Art. 20
-
-Gültigkeit der Eignungsabklärung
+###### Art. 20 Gültigkeit der Eignungsabklärung
 
 Die Eignungsabklärung hat Gültigkeit ausschliesslich für die Aufnahme des Studiums im Kalenderjahr, in dem die Abklärung erfolgt ist.
-11
-12
-13
 
-6
+###### Art. 21 Voraussetzungen für die Aufnahme des Bachelorstudiums
 
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit
-1. April 2016 (AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
+<sup>1</sup>
 
-EHSM-Verordnung
+Angehende Studierende haben sich über folgende Abschlüsse und Tätigkeiten auszuweisen:
 
-Art. 21
+- a. eine Berufsmaturität, eine Fachmaturität, eine gymnasiale Maturität oder eine andere gleichwertige Ausbildung;
+- b.[^18] den «Ersthelfer Stufe 1» des Schweizerischen Samariterbundes oder eine gleichwertige Ausbildung;
+- c. das «Brevet Basis Pool» der Schweizerischen Lebensrettungsgesellschaft oder eine gleichwertige Ausbildung;
+- d. eine gültige Anerkennung als J+S-Leiterin oder als J+S-Leiter.
 
-415.012
+<sup>2</sup> Angehende Studierende, welche vorgängig zum Studium eine rein schulische Ausbildung absolviert haben, müssen vor Aufnahme des Studiums eine mindestens einjährige Arbeitswelterfahrung nachweisen.
 
-Voraussetzungen für die Aufnahme des Bachelorstudiums
+###### Art. 22 Zulassung zum Masterstudium
 
-1 Angehende
+<sup>1</sup> Zum Masterstudium werden Personen zugelassen, die über einen Bachelortitel oder eine gleichwertige Ausbildung auf Hochschulstufe verfügen. Vorbehalten bleibt Absatz 3.
 
-Studierende haben sich über folgende Abschlüsse und Tätigkeiten
+<sup>2</sup> Bewerberinnen und Bewerber um einen Masterstudienplatz reichen der EHSM zudem ein Motivationsschreiben ein. Die EHSM macht die Eignung zum Studium davon abhängig.
 
-auszuweisen:
-a.
+<sup>3</sup>
 
-eine Berufsmaturität, eine Fachmaturität, eine gymnasiale Maturität oder eine andere gleichwertige Ausbildung;
+Sind mehr geeignete Bewerbungen vorhanden, als Studienplätze zur Verfügung stehen, so vergibt das BASPO die Studienplätze nach folgender Reihenfolge:
 
-b.
+- a. Absolventinnen und Absolventen eines Bachelor-Studiengangs an der EHSM;
+- b. Absolventinnen und Absolventen eines Bachelor Studiengangs oder einer gleichwertigen Ausbildung auf Hochschulstufe, die sich zusätzlich über einen engen Bezug zum Sport, namentlich zum leistungsorientierten Nachwuchssport oder zum Spitzensport ausweisen können;
+- c. Weitere Absolventinnen und Absolventen eines Bachelor Studiengangs oder einer gleichwertigen Ausbildung auf Hochschulstufe.
 
-den Samariterausweis des Schweizerischen Samariterbundes oder eine
-gleichwertige Ausbildung;
+<sup>4</sup> Wird im Masterstudium eine Vertiefungsrichtung belegt, für die im Bachelorstudium keine Grundlagen erworben wurde, so kann die Zulassung mit Auflagen und Bedingungen versehen werden.
 
-c.
+<sup>5</sup> Wer bereits an einer Hochschule zu einem Masterstudium in den Bereichen Sport- und Bewegungswissenschaften, Sportunterricht sowie Sportmanagement zugelassen wurde und dieses nicht erfolgreich abgeschlossen hat, wird nicht zugelassen.
 
-das «Brevet Basis Pool» der Schweizerischen Lebensrettungsgesellschaft
-oder eine gleichwertige Ausbildung;
+## 3. Abschnitt: Bachelor- und Masterstudium
 
-d.
+###### Art. 23[^19] Studienumfang und Regelstudiendauer
 
-eine gültige Anerkennung als J+S-Leiterin oder als J+S-Leiter.
+<sup>1</sup> Der Bachelorstudiengang umfasst 180 ECTS-Punkte. Durch das Absolvieren von Wahlkursen können bis zu 20 ECTS Punkte zusätzlich erworben werden.
 
-2 Angehende
+<sup>2</sup> Der Masterstudiengang umfasst 120 ECTS-Punkte.
 
-Studierende, welche vorgängig zum Studium eine rein schulische
-Ausbildung absolviert haben, müssen vor Aufnahme des Studiums eine mindestens
-einjährige Arbeitswelterfahrung nachweisen.
-Art. 22
+<sup>3</sup> Die EHSM richtet die Studiengänge so aus, dass Vollzeitstudierende den Bachelorstudiengang in sechs Studiensemestern und den Masterstudiengang in vier Studiensemestern abschliessen können.
 
-Zulassung zum Masterstudium
+###### Art. 23a[^20] Zulässige Studiendauer
 
-1 Zum Masterstudium werden Personen zugelassen, die über einen Bachelortitel
+<sup>1</sup>
 
-oder eine gleichwertige Ausbildung auf Hochschulstufe verfügen. Vorbehalten
-bleibt Absatz 3.
-2 Bewerberinnen und Bewerber um einen Masterstudienplatz reichen der EHSM
+Die Kompetenznachweise, die für den Abschluss erforderlich sind, müssen erbracht werden:
 
-zudem ein Motivationsschreiben ein. Die EHSM macht die Eignung zum Studium
-davon abhängig.
-3 Sind mehr geeignete Bewerbungen vorhanden, als Studienplätze zur Verfügung
+- a. im Bachelorstudiengang: innerhalb von höchstens zwölf Semestern;
+- b. im Masterstudiengang: innerhalb von höchstens acht Semestern.
 
-stehen, so vergibt das BASPO die Studienplätze nach folgender Reihenfolge:
-a.
+<sup>2</sup> Die Studienleitung kann die zulässige Studiendauer auf Gesuch hin um höchstens vier Semester, bei aktiven Spitzensportlerinnen und Spitzensportlern um höchstens acht Semester verlängern.
 
-Absolventinnen und Absolventen eines Bachelor-Studiengangs an der
-EHSM;
+<sup>3</sup> Wer die zulässige Studiendauer überschreitet, wird vom Studiengang ausgeschlossen.
 
-b.
+###### Art. 23b[^21] Unterbruch des Studiengangs
 
-Absolventinnen und Absolventen eines Bachelor Studiengangs oder einer
-gleichwertigen Ausbildung auf Hochschulstufe, die sich zusätzlich über einen engen Bezug zum Sport, namentlich zum leistungsorientierten Nachwuchssport oder zum Spitzensport ausweisen können;
+<sup>1</sup> Auf Gesuch hin bewilligt die Studienleitung einer oder einem Studierenden, den Studiengang einmalig während eines oder zwei zusammenhängenden Semestern zu unterbrechen.
 
-c.
+<sup>2</sup> Der Unterbruch wird nicht an die zulässige Studiendauer angerechnet.
 
-Weitere Absolventinnen und Absolventen eines Bachelor Studiengangs oder
-einer gleichwertigen Ausbildung auf Hochschulstufe.
+<sup>3</sup> Während des Unterbruchs sind keine Studiengebühren zu entrichten.
 
-4 Wird im Masterstudium eine Vertiefungsrichtung belegt, für die im Bachelorstu-
+<sup>4</sup> Die Studierenden dürfen während des Unterbruchs keine Lehrveranstaltungen besuchen oder Kompetenznachweise absolvieren.
 
-dium keine Grundlagen erworben wurde, so kann die Zulassung mit Auflagen und
-Bedingungen versehen werden.
-5 Wer bereits an einer Hochschule zu einem Masterstudium in den Bereichen Sport-
+<sup>5</sup> Während einer Verlängerung des Studiengangs nach Artikel 23*a* Absatz 2 wird kein Unterbruch bewilligt.
 
-und Bewegungswissenschaften, Sportunterricht sowie Sportmanagement zugelassen
-wurde und dieses nicht erfolgreich abgeschlossen hat, wird nicht zugelassen.
+###### Art. 24[^22] Studieninhalte
 
-7
+<sup>1</sup> Der Bachelorstudiengang teilt sich auf in ein Grundstudium und eine Vertiefung. Die Inhalte sind in Anhang 1 festgelegt.
 
-415.012
+<sup>2</sup> Der Masterstudiengang teilt sich auf in ein Grundstudium und eine Vertiefung. Die Inhalte sind in Anhang 2 festgelegt.
 
-Sport und Bewegung
+###### Art. 25[^23]
 
-3. Abschnitt: Bachelor- und Masterstudium
-Art. 2314
+###### Art. 26 Anderweitige Studienleistungen
 
-Studienumfang und Regelstudiendauer
+<sup>1</sup> Die Studienleitung entscheidet über die Anrechnung von Studienleistungen, die an andern Hochschulen erbracht worden sind.
 
-1 Der Bachelorstudiengang umfasst 180 ECTS-Punkte. Durch das Absolvieren von
+<sup>2</sup> Studierende, welche im Rahmen ihres Studiums Kurse oder Module an einer andern Hochschule absolvieren wollen, schliessen mit der Studienleitung vorgängig eine Vereinbarung über die Anerkennung der dort erbrachten Studienleistungen ab.
 
-Wahlkursen können bis zu 20 ECTS Punkte zusätzlich erworben werden.
-2 Der Masterstudiengang umfasst 120 ECTS-Punkte.
-3 Die EHSM richtet die Studiengänge so aus, dass Vollzeitstudierende den Bachelor-
+<sup>3</sup> Zum Erwerb der Titel nach Artikel 62 Absatz 3 SpoFöV müssen mindestens die Hälfte der für den Studienabschluss erforderlichen ECTS-Punkte, darunter diejenigen für die «Bachelorarbeit» nach Anhang 1 Buchstabe A Ziffer 9 und für die «Masterthesis» nach Anhang 2 Buchstabe A Ziffer 6 an der EHSM erworben worden sein.[^24]
 
-studiengang in sechs Studiensemestern und den Masterstudiengang in vier Studiensemestern abschliessen können.
-Art. 23a15
+###### Art. 27[^25]
 
-Zulässige Studiendauer
+###### Art. 28[^26] Abschlussnote
 
-1 Die Kompetenznachweise, die für den Abschluss erforderlich sind, müssen er-
+Die Abschlussnote des Studiengangs errechnet sich aus dem nach ECTS-Punkten gewichteten Durchschnitt der Modulnoten des Grundstudiums und der gewählten Vertiefung.
 
-bracht werden:
-a.
-
-im Bachelorstudiengang: innerhalb von höchstens zwölf Semestern;
-
-b.
-
-im Masterstudiengang: innerhalb von höchstens acht Semestern.
-
-2 Die Studienleitung kann die zulässige Studiendauer auf Gesuch hin um höchstens
-
-vier Semester, bei aktiven Spitzensportlerinnen und Spitzensportlern um höchstens
-acht Semester verlängern.
-3 Wer die zulässige Studiendauer überschreitet, wird vom Studiengang ausgeschlos-
-
-sen.
-Art. 23b16
-
-Unterbruch des Studiengangs
-
-1 Auf Gesuch hin bewilligt die Studienleitung einer oder einem Studierenden, den
-
-Studiengang einmalig während eines oder zwei zusammenhängenden Semestern zu
-unterbrechen.
-2 Der Unterbruch wird nicht an die zulässige Studiendauer angerechnet.
-3 Während des Unterbruchs sind keine Studiengebühren zu entrichten.
-4 Die
-
-Studierenden dürfen während des Unterbruchs keine Lehrveranstaltungen
-besuchen oder Kompetenznachweise absolvieren.
-
-5 Während einer Verlängerung des Studiengangs nach Artikel 23a Absatz 2 wird
-
-kein Unterbruch bewilligt.
-
-14
-15
-16
-
-8
-
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-EHSM-Verordnung
-
-Art. 2417
-
-415.012
-
-Studieninhalte
-
-1 Der Bachelorstudiengang teilt sich auf in ein Grundstudium und eine Vertiefung.
-
-Die Inhalte sind in Anhang 1 festgelegt.
-2 Der Masterstudiengang teilt sich auf in ein Grundstudium und eine Vertiefung. Die
-
-Inhalte sind in Anhang 2 festgelegt.
-Art. 2518
-Art. 26
-
-Anderweitige Studienleistungen
-
-1 Die Studienleitung entscheidet über die Anrechnung von Studienleistungen, die an
-
-andern Hochschulen erbracht worden sind.
-2 Studierende,
-
-welche im Rahmen ihres Studiums Kurse oder Module an einer
-andern Hochschule absolvieren wollen, schliessen mit der Studienleitung vorgängig
-eine Vereinbarung über die Anerkennung der dort erbrachten Studienleistungen ab.
-
-3 Zum Erwerb der Titel nach Artikel 62 Absatz 3 SpoFöV müssen mindestens die
-
-Hälfte der für den Studienabschluss erforderlichen ECTS-Punkte, darunter diejenigen für die «Bachelorarbeit» nach Anhang 1 Buchstabe A Ziffer 9 und für die «Masterthesis» nach Anhang 2 Buchstabe A Ziffer 6 an der EHSM erworben worden
-sein.19
-Art. 2720
-Art. 2821
-
-Abschlussnote
-
-Die Abschlussnote des Studiengangs errechnet sich aus dem nach ECTS-Punkten
-gewichteten Durchschnitt der Modulnoten des Grundstudiums und der gewählten
-Vertiefung.
-Art. 2922
-
-Bestehen des Studiengangs
+###### Art. 29[^27] Bestehen des Studiengangs
 
 Den Studiengang hat bestanden, wer:
-a.
 
-17
-18
-19
-20
-21
-22
+- a. alle Module des Grundstudiums und der gewählten Vertiefung bestanden hat; und
+- b. so viele Wahlpflichtkurse belegt und bestanden hat, wie zum Erwerb der notwendigen ECTS-Punkte erforderlich sind.
 
-alle Module des Grundstudiums und der gewählten Vertiefung bestanden
-hat; und
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit
-1. April 2016 (AS 2016 939). Berichtigung vom 3. Mai 2016 (AS 2016 1281).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit
-1. April 2016 (AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
+###### Art. 30 Diplom und Zeugnis für erbrachte Leistungen
 
-9
+<sup>1</sup> Bei erfolgreichem Abschluss des Studiums werden das Bachelor- oder das Masterdiplom sowie ein Zeugnis mit den erbrachten Leistungen abgegeben.
 
-415.012
-b.
+<sup>2</sup>
 
-Sport und Bewegung
+Das Diplom wird in Würdigung der Abschlussnote mit folgenden Prädikaten ausgestellt:
 
-so viele Wahlpflichtkurse belegt und bestanden hat, wie zum Erwerb der
-notwendigen ECTS-Punkte erforderlich sind.
+- Note 6.00 = summa cum laude
+- ab Note 5.50 = insigni cum laude
+- ab Note 5.00 = magna cum laude
+- ab Note 4.50 = cum laude
+- ab Note 4.00 = rite
 
-Art. 30
+<sup>3</sup> Wer die Bedingungen für den Studienabschluss nicht erfüllt, erhält nur die Leistungsübersicht mit den individuell erbrachten Leistungen.
 
-Diplom und Zeugnis für erbrachte Leistungen
+###### Art. 31 Zusätzliche Kompetenznachweise
 
-1 Bei erfolgreichem Abschluss des Studiums werden das Bachelor- oder das Master-
+Hat ein Studierender oder eine Studierende mehr ECTS-Punkte erworben, als zum Studienabschluss erforderlich sind, so werden diese in der Leistungsübersicht separat ausgewiesen.
 
-diplom sowie ein Zeugnis mit den erbrachten Leistungen abgegeben.
-2 Das
+## 4. Abschnitt: Weiterbildungsstudiengänge
 
-Diplom wird in Würdigung der Abschlussnote mit folgenden Prädikaten
-ausgestellt:
-Note 6.00
+###### Art. 32
 
-= summa cum laude
-
-ab Note 5.50
-
-= insigni cum laude
-
-ab Note 5.00
-
-= magna cum laude
-
-ab Note 4.50
-
-= cum laude
-
-ab Note 4.00
-
-= rite
-
-3 Wer die Bedingungen für den Studienabschluss nicht erfüllt, erhält nur die Leis-
-
-tungsübersicht mit den individuell erbrachten Leistungen.
-Art. 31
-
-Zusätzliche Kompetenznachweise
-
-Hat ein Studierender oder eine Studierende mehr ECTS-Punkte erworben, als zum
-Studienabschluss erforderlich sind, so werden diese in der Leistungsübersicht separat ausgewiesen.
-
-4. Abschnitt: Weiterbildungsstudiengänge
-Art. 32
 Die Weiterbildungsstudiengänge umfassen folgende ECTS-Punkte:
 
-10
+- a. Lehrgänge mit Weiterbildungszertifikat (Certificate of Advanced Studies): mindestens 10 Kreditpunkte;
+- b. Lehrgänge mit Weiterbildungsdiplom (Diploma of Advanced Studies): mindestens 30 Kreditpunkte;
+- c. Lehrgänge mit Weiterbildungsmasterdiplom (Master of Advanced Studies): mindestens 60 ECTS-Kreditpunkte.
 
-a.
+## 5. Abschnitt: Kompetenznachweise
 
-Lehrgänge mit Weiterbildungszertifikat (Certificate of Advanced Studies):
-mindestens 10 Kreditpunkte;
+###### Art. 33[^28] Allgemeines
 
-b.
+<sup>1</sup> Der Abschluss jedes Kurses erfolgt mit einem Kompetenznachweis.
 
-Lehrgänge mit Weiterbildungsdiplom (Diploma of Advanced Studies): mindestens 30 Kreditpunkte;
+<sup>2</sup>
 
-c.
+Kompetenznachweise sind:
 
-Lehrgänge mit Weiterbildungsmasterdiplom (Master of Advanced Studies):
-mindestens 60 ECTS-Kreditpunkte.
+- a. mündliche oder schriftliche Prüfungen;
+- b. andere Formen von Leistungskontrollen, namentlich Semesterarbeiten, Referate, sportmotorische Prüfungen, Prüfungslektionen, Praktika und Gruppenarbeiten.
 
-EHSM-Verordnung
+<sup>3</sup> Mehrere Kurse desselben Moduls können zu einem gemeinsamen Kompetenznachweis zusammengefasst werden.
 
-415.012
+<sup>4</sup> Ein Kompetenznachweis kann aus mehreren Teilkompetenznachweisen bestehen.
 
-5. Abschnitt: Kompetenznachweise
-Art. 3323
+<sup>5</sup> Voraussetzung für die Zulassung zum Kompetenznachweis im entsprechenden Kurs ist die Einhaltung der im Modulhandbuch festgelegten Präsenzregel. Die Studienleitung kann Studierende auf Gesuch hin zum Kompetenznachweis zulassen, wenn entschuldbare Gründe für die Nichteinhaltung der Präsenzzeiten vorliegen.
 
-Allgemeines
+###### Art. 34[^29] Sprache
 
-1 Der Abschluss jedes Kurses erfolgt mit einem Kompetenznachweis.
-2 Kompetenznachweise sind:
+<sup>1</sup> Kompetenznachweise sind in einer der Unterrichtssprachen zu erbringen.
 
-a.
+<sup>2</sup> Wurde ein Kurs ganz oder teilweise in Englisch gehalten, so kann die Studienleitung Englisch als Prüfungssprache zulassen oder anordnen.
 
-mündliche oder schriftliche Prüfungen;
+###### Art. 35 Prüfende
 
-b.
+Kompetenznachweise werden in der Regel durch die Dozentin oder den Dozenten der jeweiligen Kurse durchgeführt und bewertet.
 
-andere Formen von Leistungskontrollen, namentlich Semesterarbeiten, Referate, sportmotorische Prüfungen, Prüfungslektionen, Praktika und Gruppenarbeiten.
-
-3 Mehrere Kurse desselben Moduls können zu einem gemeinsamen Kompetenz-
-
-nachweis zusammengefasst werden.
-4 Ein Kompetenznachweis kann aus mehreren Teilkompetenznachweisen bestehen.
-5 Voraussetzung
-
-für die Zulassung zum Kompetenznachweis im entsprechenden
-Kurs ist die Einhaltung der im Modulhandbuch festgelegten Präsenzregel. Die
-Studienleitung kann Studierende auf Gesuch hin zum Kompetenznachweis zulassen,
-wenn entschuldbare Gründe für die Nichteinhaltung der Präsenzzeiten vorliegen.
-Art. 3424
-
-Sprache
-
-1 Kompetenznachweise sind in einer der Unterrichtssprachen zu erbringen.
-2 Wurde ein Kurs ganz oder teilweise in Englisch gehalten, so kann die Studienlei-
-
-tung Englisch als Prüfungssprache zulassen oder anordnen.
-Art. 35
-
-Prüfende
-
-Kompetenznachweise werden in der Regel durch die Dozentin oder den Dozenten
-der jeweiligen Kurse durchgeführt und bewertet.
-Art. 36
-
-Information zu den Kompetenznachweisen
+###### Art. 36 Information zu den Kompetenznachweisen
 
 Die Prüfenden geben den Studierenden rechtzeitig bekannt:
 
-23
-24
+- a. welche Leistungen zu erbringen sind;
+- b. nach welchen Kriterien die Leistung bewertet wird;
+- c. welche Hilfsmittel zulässig sind;
+- d. den Ort und Zeitpunkt der Durchführung;
+- e. wenn Kompetenznachweise öffentlich durchgeführt werden.
 
-a.
+###### Art. 37 Bewertung der Kompetenznachweise; Kursnoten
 
-welche Leistungen zu erbringen sind;
+<sup>1</sup> Kompetenznachweise werden in der Regel mit Noten von 1–6 bewertet.
 
-b.
+<sup>2</sup> Sämtliche Noten können auf <sup>1</sup>/<sub>20</sub> genau vergeben werden.
 
-nach welchen Kriterien die Leistung bewertet wird;
+<sup>3</sup>
 
-c.
+Es bedeuten:
 
-welche Hilfsmittel zulässig sind;
+- Note 5.75–6.00 = ausgezeichnet
+- Note 5.25–5.70 = sehr gut
+- Note 4.75–5.20 = gut
+- Note 4.25–4.70 = befriedigend
+- Note 4.00–4.20 = ausreichend
+- Note 1.00–3.95 = ungenügend
 
-d.
+<sup>4</sup> Ausnahmsweise erfolgt die Bewertung durch die Prädikate «erfüllt» (> ausreichend) oder «nicht erfüllt» (< ausreichend).
 
-den Ort und Zeitpunkt der Durchführung;
+###### Art. 38 Fernbleiben und Abbruch
 
-e.
+<sup>1</sup> Wer nach Anmeldung dem Kompetenznachweis ohne Abmeldung oder ohne Vorliegen eines wichtigen Grundes fernbleibt oder diesen abbricht, erhält die Note 1 oder das Prädikat «nicht erfüllt».
 
-wenn Kompetenznachweise öffentlich durchgeführt werden.
+<sup>2</sup> Als wichtige Gründe gelten Militär- und Zivildienst, Krankheit und Unfall sowie der Todesfall einer nahestehenden Person. Sie sind in geeigneter Form zu belegen.
 
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
+<sup>3</sup> Die Studienleitung kann andere wichtige Gründe akzeptieren.
 
-11
+###### Art. 39 Unredlichkeit
 
-415.012
-Art. 37
+<sup>1</sup> Wer mit unredlichen Mitteln für sich oder eine andere Person eine bessere Bewertung zu erreichen versucht, erhält das Prädikat «nicht erfüllt» oder die Note 1.
 
-Sport und Bewegung
+<sup>2</sup> Die Prüfenden halten den Vorfall schriftlich fest und melden ihn der Studienleitung zur allfälligen Einleitung eines Disziplinarverfahrens gegen die fehlbare Person.
 
-Bewertung der Kompetenznachweise; Kursnoten
+###### Art. 40 Modulnoten
 
-1 Kompetenznachweise werden in der Regel mit Noten von 1–6 bewertet.
-2 Sämtliche Noten können auf 1/20 genau vergeben werden.
-3 Es bedeuten:
+<sup>1</sup> Besteht ein Modul aus mehreren Kursen, so errechnet sich die Modulnote aus dem nach ECTS-Punkten gewichteten Durchschnitt sämtlicher Kursnoten des betreffenden Moduls. Für die Berechnung wird auf <sup>1</sup>/<sub>100</sub> genau gerundet.[^30]
 
-Note 5.75–6.00 = ausgezeichnet
-Note 5.25–5.70 = sehr gut
-Note 4.75–5.20 = gut
-Note 4.25–4.70 = befriedigend
-Note 4.00–4.20 = ausreichend
-Note 1.00–3.95 = ungenügend
-4 Ausnahmsweise erfolgt die Bewertung durch die Prädikate «erfüllt» (> ausrei-
+<sup>2</sup> Werden in einem Modul von einer oder einem Studierenden mehr Kurse belegt, als für die Erreichung der Mindestkreditpunkte erforderlich sind, so werden die Kurse mit den besten Ergebnissen berücksichtigt. Obligatorische Kurse werden immer berücksichtigt.
 
-chend) oder «nicht erfüllt» (< ausreichend).
-Art. 38
+###### Art. 41 Bestehen eines Moduls
 
-Fernbleiben und Abbruch
+<sup>1</sup> Ein Modul gilt als bestanden, wenn die errechnete Modulnote mindestens 4.00 beträgt und kein Kurs unter 2.50 bewertet ist.
 
-1 Wer
+<sup>2</sup> Für ein bestandenes Modul wird die volle Anzahl der dem Modul zugeordneten Kreditpunkte vergeben. Für ein nicht bestandenes Modul werden keine Kreditpunkte vergeben.
 
-nach Anmeldung dem Kompetenznachweis ohne Abmeldung oder ohne
-Vorliegen eines wichtigen Grundes fernbleibt oder diesen abbricht, erhält die Note 1
-oder das Prädikat «nicht erfüllt».
+###### Art. 42 Dokumentation
 
-2 Als wichtige Gründe gelten Militär- und Zivildienst, Krankheit und Unfall sowie
+Die Prüfenden sind für die Dokumentation der erfolgten Kompetenznachweise sowie für die Begründung der Bewertungen verantwortlich.
 
-der Todesfall einer nahestehenden Person. Sie sind in geeigneter Form zu belegen.
-3 Die Studienleitung kann andere wichtige Gründe akzeptieren.
+###### Art. 43 Eröffnung der Ergebnisse und Einblick in Unterlagen
 
-Art. 39
+<sup>1</sup> Die Ergebnisse der Kompetenznachweise werden den Studierenden spätestens zwei Monate nach Abschluss jeder Prüfungssession mitgeteilt.
 
-Unredlichkeit
+<sup>2</sup> Studierende haben das Recht, nach Mitteilung der Ergebnisse Einblick in ihre eigenen Prüfungsunterlagen zu nehmen.
 
-1 Wer mit unredlichen Mitteln für sich oder eine andere Person eine bessere Bewer-
+###### Art. 44 Wiederholungen
 
-tung zu erreichen versucht, erhält das Prädikat «nicht erfüllt» oder die Note 1.
-2 Die Prüfenden halten den Vorfall schriftlich fest und melden ihn der Studienleitung
+<sup>1</sup> Es können ausschliesslich ungenügend beurteilte Kompetenznachweise wiederholt werden.
 
-zur allfälligen Einleitung eines Disziplinarverfahrens gegen die fehlbare Person.
-Art. 40
+<sup>2</sup> Diese können höchstens einmal wiederholt werden.
 
-Modulnoten
+<sup>3</sup> Die Wiederholung muss innerhalb der vorgegebenen Gesamtstudiendauer erfolgen.
 
-1 Besteht ein Modul aus mehreren Kursen, so errechnet sich die Modulnote aus dem
+<sup>4</sup> Wurde der Kompetenznachweis wiederholt, so zählt die bessere Note.
 
-nach ECTS-Punkten gewichteten Durchschnitt sämtlicher Kursnoten des betreffenden Moduls. Für die Berechnung wird auf 1/100 genau gerundet.25
-2 Werden in einem Modul von einer oder einem Studierenden mehr Kurse belegt, als
+<sup>5</sup> Die oder der Prüfende legt die Form der Wiederholung fest. Diese kann von der ursprünglichen Form abweichen. Sie kann in Form einer Überarbeitung des ersten Kompetenznachweises erfolgen.
 
-für die Erreichung der Mindestkreditpunkte erforderlich sind, so werden die Kurse
-mit den besten Ergebnissen berücksichtigt. Obligatorische Kurse werden immer
-berücksichtigt.
+###### Art. 45 Studienausschluss
 
-25
+Studierende, welche die Bedingungen für einen erfolgreichen Studienabschluss nicht mehr erfüllen können, werden vom Studium ausgeschlossen.
 
-12
+###### Art. 46 Aufbewahrung von Unterlagen
 
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
+<sup>1</sup> Die Unterlagen der Kompetenznachweise sind aufzubewahren bis zum Ablauf der Frist zur Anfechtung des Entscheides über das Abschlussdiplom und die Abschlussnote oder bis zum rechtskräftigen Abschluss des allfälligen Beschwerdeverfahrens, in jedem Fall aber während mindestens drei Jahren.
 
-EHSM-Verordnung
+<sup>2</sup> Schliesst eine Studierende oder ein Studierender den Studiengang nicht ordentlich ab, so sind die Unterlagen der Kompetenznachweise bis zum Ablauf der Höchststudiendauer, mindestens aber während drei Jahren aufzubewahren.
 
-Art. 41
+# 3. Kapitel: Trainerbildung und weitere Ausbildungsgänge[^31]
 
-415.012
+###### Art. 47 Trainerbildung[^32]
 
-Bestehen eines Moduls
+<sup>1</sup>
 
-1 Ein Modul gilt als bestanden, wenn die errechnete Modulnote mindestens 4.00
+Die EHSM bietet in Zusammenarbeit mit Swiss Olympic und dem Berufsverband der Trainer im Leistungs- und Spitzensport Ausbildungen zu folgenden vom Staatssekretariat für Bildung, Forschung und Innovation anerkannten Berufsabschlüssen an:[^33]
 
-beträgt und kein Kurs unter 2.50 bewertet ist.
-2 Für ein bestandenes Modul wird die volle Anzahl der dem Modul zugeordneten
+- a. Trainerin und Trainer Leistungssport mit eidgenössischem Fachausweis;
+- b. diplomierte Trainerin und diplomierter Trainer Spitzensport.
 
-Kreditpunkte vergeben. Für ein nicht bestandenes Modul werden keine Kreditpunkte
-vergeben.
-Art. 42
+<sup>2</sup> Swiss Olympic ist zusammen mit dem Schweizerischen Berufsverband der Trainer im Leistungs- und Spitzensport die zuständige Organisation der Arbeitswelt für den Erlass der Regelungen nach Artikel 28 Absatz 2 des Berufsbildungsgesetzes vom 13. Dezember 2002[^34].[^35]
 
-Dokumentation
-
-Die Prüfenden sind für die Dokumentation der erfolgten Kompetenznachweise
-sowie für die Begründung der Bewertungen verantwortlich.
-Art. 43
-
-Eröffnung der Ergebnisse und Einblick in Unterlagen
-
-1 Die
-
-Ergebnisse der Kompetenznachweise werden den Studierenden spätestens
-zwei Monate nach Abschluss jeder Prüfungssession mitgeteilt.
-
-2 Studierende haben das Recht, nach Mitteilung der Ergebnisse Einblick in ihre
-
-eigenen Prüfungsunterlagen zu nehmen.
-Art. 44
-
-Wiederholungen
-
-1 Es können ausschliesslich ungenügend beurteilte Kompetenznachweise wiederholt
-
-werden.
-2 Diese können höchstens einmal wiederholt werden.
-3 Die Wiederholung muss innerhalb der vorgegebenen Gesamtstudiendauer erfolgen.
-4 Wurde der Kompetenznachweis wiederholt, so zählt die bessere Note.
-5 Die oder der Prüfende legt die Form der Wiederholung fest. Diese kann von der
-
-ursprünglichen Form abweichen. Sie kann in Form einer Überarbeitung des ersten
-Kompetenznachweises erfolgen.
-Art. 45
-
-Studienausschluss
-
-Studierende, welche die Bedingungen für einen erfolgreichen Studienabschluss nicht
-mehr erfüllen können, werden vom Studium ausgeschlossen.
-Art. 46
-
-Aufbewahrung von Unterlagen
-
-1 Die Unterlagen der Kompetenznachweise sind aufzubewahren bis zum Ablauf der
-
-Frist zur Anfechtung des Entscheides über das Abschlussdiplom und die Abschlussnote oder bis zum rechtskräftigen Abschluss des allfälligen Beschwerdeverfahrens,
-in jedem Fall aber während mindestens drei Jahren.
-2 Schliesst eine Studierende oder ein Studierender den Studiengang nicht ordentlich
-
-ab, so sind die Unterlagen der Kompetenznachweise bis zum Ablauf der Höchststudiendauer, mindestens aber während drei Jahren aufzubewahren.
-
-13
-
-415.012
-
-Sport und Bewegung
-
-3. Kapitel: Trainerbildung und weitere Ausbildungsgänge26
-Art. 47
-
-Trainerbildung27
-
-1 Die EHSM bietet in Zusammenarbeit mit Swiss Olympic und dem Berufsverband
-
-der Trainer im Leistungs- und Spitzensport Ausbildungen zu folgenden vom Staatssekretariat für Bildung, Forschung und Innovation anerkannten Berufsabschlüssen
-an:28
-a.
-
-Trainerin und Trainer Leistungssport mit eidgenössischem Fachausweis;
-
-b.
-
-diplomierte Trainerin und diplomierter Trainer Spitzensport.
-
-2 Swiss Olympic ist zusammen mit dem Schweizerischen Berufsverband der Trainer
-
-im Leistungs- und Spitzensport die zuständige Organisation der Arbeitswelt für den
-Erlass der Regelungen nach Artikel 28 Absatz 2 des Berufsbildungsgesetzes vom
-13. Dezember 200229.30
-Art. 47a31
-
-Weitere Ausbildungsgänge
+###### Art. 47a[^36] Weitere Ausbildungsgänge
 
 Die EHSM kann die folgenden weiteren Ausbildungsgänge anbieten:
 
-26
-27
-28
-29
-30
-31
+- a. Ausbildung von Studierenden an pädagogischen Hochschulen oder von Studierenden eines sportwissenschaftlichen Studiengangs oder einer verwandten Disziplin an universitären Hochschulen in einzelnen Sportfächern;
+- b. Aus- und Weiterbildungskurse zu sportspezifischen Themen für Sportleiterinnen und Sportleiter, Sportlehrpersonen und weitere interessierte Personen aus dem Umfeld des Sports;
+- c. Weiterbildungslehrgänge für Sportleiterinnen und Sportleiter im Bereich Ausbildung der Ausbildenden, namentlich solche, die zum Zertifikat des Schweizerischen Verbandes für Weiterbildung führen.
 
-14
+# 4. Kapitel: Gebühren
 
-a.
+###### Art. 48
 
-Ausbildung von Studierenden an pädagogischen Hochschulen oder von Studierenden eines sportwissenschaftlichen Studiengangs oder einer verwandten Disziplin an universitären Hochschulen in einzelnen Sportfächern;
+<sup>1</sup> Für die Studien- und Ausbildungsgänge, Kurse und Kompetenznachweise an der EHSM sowie für die Lehrgänge der Trainerbildung werden Gebühren nach Anhang 3 erhoben.[^37]
 
-b.
+<sup>2</sup> Die Nichtbezahlung oder die nach erfolgter Mahnung verspätete Bezahlung einer Gebühr, führt zum Ausschluss von sämtlichen Lehrveranstaltungen und Kompetenznachweisen im betreffenden Semester.
 
-Aus- und Weiterbildungskurse zu sportspezifischen Themen für Sportleiterinnen und Sportleiter, Sportlehrpersonen und weitere interessierte Personen
-aus dem Umfeld des Sports;
+<sup>3</sup> Das zum Ausschluss führende Semester wird an die Gesamtstudiendauer angerechnet.
 
-c.
+# 5. Kapitel: Schlussbestimmungen
 
-Weiterbildungslehrgänge für Sportleiterinnen und Sportleiter im Bereich
-Ausbildung der Ausbildenden, namentlich solche, die zum Zertifikat des
-Schweizerischen Verbandes für Weiterbildung führen.
-
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-SR 412.10
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-EHSM-Verordnung
-
-415.012
-
-4. Kapitel: Gebühren
-Art. 48
-1 Für die Studien- und Ausbildungsgänge, Kurse und Kompetenznachweise an der
-
-EHSM sowie für die Lehrgänge der Trainerbildung werden Gebühren nach Anhang 3 erhoben.32
-2 Die Nichtbezahlung oder die nach erfolgter Mahnung verspätete Bezahlung einer
-
-Gebühr, führt zum Ausschluss von sämtlichen Lehrveranstaltungen und Kompetenznachweisen im betreffenden Semester.
-3 Das zum Ausschluss führende Semester wird an die Gesamtstudiendauer ange-
-
-rechnet.
-
-5. Kapitel: Schlussbestimmungen
-Art. 49
-
-Aufhebung bisherigen Rechts
+###### Art. 49 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-1.
 
-die Verordnung vom 1. Juni 197833 über Turnen und Sport an Berufsschulen;
+- 1. die Verordnung vom 1. Juni 1978[^38] über Turnen und Sport an Berufsschulen;
+- 2. die Verordnung vom 11. Dezember 1987[^39] über die Mindestanforderungen an Prüfungen für die eidgenössischen Turn- und Sportlehrerdiplome I und II;
+- 3. die Verordnung vom 21. Januar 1992[^40] über Entschädigungen an Fortbildungskurse für Turn- und Sportunterricht.
+- 4. die Verordnung des VBS vom 14. Januar 2005[^41] über die Bachelor- und Masterstudiengänge Sport an der Eidgenössischen Hochschule für Sport.
 
-2.
+###### Art. 50 Übergangsrecht
 
-die Verordnung vom 11. Dezember 198734 über die Mindestanforderungen
-an Prüfungen für die eidgenössischen Turn- und Sportlehrerdiplome I und II;
+<sup>1</sup> Personen, die das Diplom Sportlehrerin ESSM oder Sportlehrer ESSM vor dem Jahre 1999 erworben haben, können den bisherigen Fachhochschultitel «Sportlehrerin FH» oder «Sportlehrer FH» beantragen, sofern sie sich über den Besuch eines Nachdiplomkurses auf Hochschulstufe oder über eine mindestens fünfjährige Berufspraxis im Bereich Sport ausweisen können. Sie sind berechtigt, den Titel «Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sport» oder «Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sports» zu führen.
 
-3.
+<sup>2</sup> Bis zum Inkrafttreten des Hochschulförderungs- und Koordinationsgesetzes vom 30. September 2011[^42] werden die Diplome der Studiengänge gemeinsam durch die EHSM und die Berner Fachhochschule ausgestellt.
 
-die Verordnung vom 21. Januar 199235 über Entschädigungen an Fortbildungskurse für Turn- und Sportunterricht.
+<sup>3</sup> Für Personen, die bei Inkrafttreten dieser Verordnung ihr Studium bereits aufgenommen haben, gilt das bisherige Recht; für Personen, die ihr Studium im Wintersemester 2012/2013 aufnehmen, gilt in jedem Fall die vorliegende Verordnung.
 
-4.
+<sup>4</sup> Für Personen, die bei Inkrafttreten der Änderung vom 12. März 2016[^43] dieser Verordnung bereits einen Studiengang begonnen haben, gilt für diesen Studiengang das Recht, das bei Beginn des Studiengangs Gültigkeit hatte.[^44]
 
-die Verordnung des VBS vom 14. Januar 200536 über die Bachelor- und
-Masterstudiengänge Sport an der Eidgenössischen Hochschule für Sport.
-
-Art. 50
-
-Übergangsrecht
-
-1 Personen, die das Diplom Sportlehrerin ESSM oder Sportlehrer ESSM vor dem
-
-Jahre 1999 erworben haben, können den bisherigen Fachhochschultitel «Sportlehrerin FH» oder «Sportlehrer FH» beantragen, sofern sie sich über den Besuch eines
-Nachdiplomkurses auf Hochschulstufe oder über eine mindestens fünfjährige Berufspraxis im Bereich Sport ausweisen können. Sie sind berechtigt, den Titel «Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sport» oder
-«Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sports»
-zu führen.
-
-32
-33
-34
-35
-36
-
-Fassung gemäss Ziff. I der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7379).
-[AS 1978 1240, 1998 1833 Art. 2 Bst. p]
-[AS 1988 243, 1996 3113]
-[AS 1992 492, 1996 3114]
-[AS 2005 487, 2006 4787 Ziff. II, 2007 4299, 2010 3869]
-
-15
-
-415.012
-
-Sport und Bewegung
-
-2 Bis zum Inkrafttreten des Hochschulförderungs- und Koordinationsgesetzes vom
-
-30. September 201137 werden die Diplome der Studiengänge gemeinsam durch die
-EHSM und die Berner Fachhochschule ausgestellt.
-3 Für Personen, die bei Inkrafttreten dieser Verordnung ihr Studium bereits auf-
-
-genommen haben, gilt das bisherige Recht; für Personen, die ihr Studium im Wintersemester 2012/2013 aufnehmen, gilt in jedem Fall die vorliegende Verordnung.
-4 Für Personen, die bei Inkrafttreten der Änderung vom 12. März 201638 dieser
-Verordnung bereits einen Studiengang begonnen haben, gilt für diesen Studiengang
-das Recht, das bei Beginn des Studiengangs Gültigkeit hatte.39
-
-Art. 51
-
-Inkrafttreten
+###### Art. 51 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
-37
-38
-39
+Anhang 1
 
-16
-
-BBl 2011 7455
-AS 2016 939
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-EHSM-Verordnung
-
-415.012
-Anhang 140
 (Art. 24 Abs. 1)
 
-Studieninhalte des Bachelorstudiengangs
-A.
+# Studieninhalte des Bachelorstudiengangs
 
-Grundstudium
+## A. Grundstudium
 
-1.
+- 1. «Biologisch-trainingswissenschaftliche Grundlagen» mit Kursen zu biologischen, trainingswissenschaftlichen und bewegungswissenschaftlichen Grundlagen;
+- 2. «Sportdidaktische Grundlagen» mit Kursen zu Konzepten und Prinzipien der Sportvermittlung;
+- 3. «Grundlagen Sportmanagement» mit Kursen zur Betriebswirtschaft sowie zu den Grundlagen und Strukturen des Sportsystems Schweiz;
+- 4. «(Sport-)wissenschaftliches Arbeiten» mit Kursen zum wissenschaftlichen Arbeiten und zum Forschen in der Sportwissenschaft;
+- 5. «Sport- und Bewegungskultur» mit Kursen zur Sport- und Bewegungskultur sowie zur Sportförderung in der Schweiz;
+- 6. «Sportpraxis» mit Kursen zu Spielsport, Geräteturnen, Leichtathletik, Schwimmsport, Bewegung und Gestaltung, Kampfsport, Schneesport und Outdoor-Sport;
+- 7. «Medien und Kommunikation» mit Kursen zur Kommunikation und zu Medien;
+- 8. «Immersionssemester» mit Kursen zur Vorbereitung, Durchführung und Nachbereitung des Immersionssemesters;
+- 9. «Bachelorarbeit» mit Kursen zur Konzeption und Ausarbeitung der Bachelorarbeit.
 
-«Biologisch-trainingswissenschaftliche Grundlagen» mit Kursen zu biologischen, trainingswissenschaftlichen und bewegungswissenschaftlichen
-Grundlagen;
+## B. Vertiefung Sportdidaktik
 
-2.
+- «Sportdidaktik» mit Kursen zur Sportdidaktik in den Praxisfeldern Sporterziehung, Leistungssport, Integrationsarbeit im Sport und Bewegungsförderung.
 
-«Sportdidaktische Grundlagen» mit Kursen zu Konzepten und Prinzipien der
-Sportvermittlung;
+## C. Vertiefung Sportmanagement
 
-3.
+- «Sportmanagement» mit Kursen zu Führung und Organisation, zum Marketing, zu Sportevents und zu Sportanlagen.
 
-«Grundlagen Sportmanagement» mit Kursen zur Betriebswirtschaft sowie zu
-den Grundlagen und Strukturen des Sportsystems Schweiz;
+Anhang 2
 
-4.
-
-«(Sport-)wissenschaftliches Arbeiten» mit Kursen zum wissenschaftlichen
-Arbeiten und zum Forschen in der Sportwissenschaft;
-
-5.
-
-«Sport- und Bewegungskultur» mit Kursen zur Sport- und Bewegungskultur
-sowie zur Sportförderung in der Schweiz;
-
-6.
-
-«Sportpraxis» mit Kursen zu Spielsport, Geräteturnen, Leichtathletik,
-Schwimmsport, Bewegung und Gestaltung, Kampfsport, Schneesport und
-Outdoor-Sport;
-
-7.
-
-«Medien und Kommunikation» mit Kursen zur Kommunikation und zu
-Medien;
-
-8.
-
-«Immersionssemester» mit Kursen zur Vorbereitung, Durchführung und
-Nachbereitung des Immersionssemesters;
-
-9.
-
-«Bachelorarbeit» mit Kursen zur Konzeption und Ausarbeitung der Bachelorarbeit.
-
-B.
-
-Vertiefung Sportdidaktik
-«Sportdidaktik» mit Kursen zur Sportdidaktik in den Praxisfeldern Sporterziehung, Leistungssport, Integrationsarbeit im Sport und Bewegungsförderung.
-
-C.
-
-Vertiefung Sportmanagement
-«Sportmanagement» mit Kursen zu Führung und Organisation, zum Marketing, zu Sportevents und zu Sportanlagen.
-
-40
-
-Fassung gemäss Ziff. II der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-17
-
-415.012
-
-Sport und Bewegung
-
-Anhang 241
 (Art. 24 Abs. 2)
 
-Studieninhalte des Masterstudiengangs
-A.
+# Studieninhalte des Masterstudiengangs
 
-Grundstudium
+## A. Grundstudium
 
-1.
+- 1. «Wissenschaftliche Arbeitsmethoden» mit Kursen zu Forschungsmethoden, Statistik, Forschung und Entwicklung im Spitzensport und wissenschaftlichem Schreiben;
+- 2. «Trainingswissenschaft 1» mit Kursen in Leistungsphysiologie und Diagnostik sowie Nachwuchs- und Leistungsentwicklung;
+- 3. «Trainingswissenschaft 2» mit Kursen in Sportpsychologie und Coaching sowie in Technik und Taktik;
+- 4. «Sportmanagement 1» mit Kursen in Sportökonomie, Sport und Recht sowie Spitzensport und Ethik;
+- 5. «Sportmanagement 2» mit Kursen in strategischem Sportmanagement, Sportmarketing und Kommunikation im Sport;
+- 6. «Masterthesis» mit Kursen zu Disposition und Masterarbeit.
 
-«Wissenschaftliche Arbeitsmethoden» mit Kursen zu Forschungsmethoden,
-Statistik, Forschung und Entwicklung im Spitzensport und wissenschaftlichem Schreiben;
+## B. Vertiefung Trainingswissenschaft
 
-2.
+- 1. «Trainingswissenschaft Spezialisierung 1» mit Kursen in Athletiktraining und Nachwuchs- und Leistungsentwicklung;
+- 2. «Trainingswissenschaft Spezialisierung 2» mit Kursen zu Forschungsmethoden Trainingswissenschaft, in Sportpsychologie und Coaching sowie in Sportmedizin und Sportphysiotherapie;
+- 3. «Praktikum» mit einem Praktikum in Trainingswissenschaft.
 
-«Trainingswissenschaft 1» mit Kursen in Leistungsphysiologie und Diagnostik sowie Nachwuchs- und Leistungsentwicklung;
+## C. Vertiefung Sportmanagement
 
-3.
+- 1. «Sportmanagement Spezialisierung 1» mit Kursen in internationaler Sportverbandspolitik, internationaler Spitzensportpolitik und internationalem Sporteventmanagement;
+- 2. «Sportmanagement Spezialisierung 2» mit Kursen in Ressourcenmanagement, Innovationsmanagement und zu Forschungsmethoden Sportökonomie;
+- 3. «Praktikum» mit einem Praktikum in Sportmanagement.
 
-«Trainingswissenschaft 2» mit Kursen in Sportpsychologie und Coaching
-sowie in Technik und Taktik;
+Anhang 3
 
-4.
-
-«Sportmanagement 1» mit Kursen in Sportökonomie, Sport und Recht sowie
-Spitzensport und Ethik;
-
-5.
-
-«Sportmanagement 2» mit Kursen in strategischem Sportmanagement,
-Sportmarketing und Kommunikation im Sport;
-
-6.
-
-«Masterthesis» mit Kursen zu Disposition und Masterarbeit.
-
-B.
-
-Vertiefung Trainingswissenschaft
-
-1.
-
-«Trainingswissenschaft Spezialisierung 1» mit Kursen in Athletiktraining
-und Nachwuchs- und Leistungsentwicklung;
-
-2.
-
-«Trainingswissenschaft Spezialisierung 2» mit Kursen zu Forschungsmethoden Trainingswissenschaft, in Sportpsychologie und Coaching sowie in
-Sportmedizin und Sportphysiotherapie;
-
-3.
-
-«Praktikum» mit einem Praktikum in Trainingswissenschaft.
-
-C.
-
-Vertiefung Sportmanagement
-
-1.
-
-«Sportmanagement Spezialisierung 1» mit Kursen in internationaler Sportverbandspolitik, internationaler Spitzensportpolitik und internationalem
-Sporteventmanagement;
-
-2.
-
-«Sportmanagement Spezialisierung 2» mit Kursen in Ressourcenmanagement, Innovationsmanagement und zu Forschungsmethoden Sportökonomie;
-
-3.
-
-«Praktikum» mit einem Praktikum in Sportmanagement.
-
-41
-
-18
-
-Fassung gemäss Ziff. II der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-415.012
-
-EHSM-Verordnung
-
-Anhang 342
 (Art. 48 Abs. 1)
 
-Gebühren
-Gebühren in Franken
+# Gebühren
 
-Einheit
+|  | Gebühren in Franken | Einheit |
+|---|---|---|
+| Anmeldung zur Eignungsabklärung Bachelorstudiengang der EHSM | 100 |  |
+| Anmeldung zum Masterstudiengang und zu Nachdiplomstudiengängen der EHSM | 100 | je Studiengang |
+| Semestergebühr EHSM (Bachelor- und Masterstudiengänge) | 900 |  |
+| Anmeldung als Hörerin oder Hörer zu Lehrveranstaltungen der EHSM | 100 | je ECTS-Punkt |
+| Nachdiplomstudiengänge CAS, DAS, MAS (auf der Grundlage der Kosten- und Leistungsrechnung) | 600–1000 | je ECTS-Punkt |
+| Prüfungsgebühr in Studiengängen der EHSM | 100 | je Studiengang |
+| Abmeldung von oder Nichterscheinen an Prüfungen und Kompetenznachweisen in Studien- und Ausbildungsgängen der EHSM | 50 |  |
+| Äquivalenzprüfung von Hochschuldiplomen | 50 | je Diplom |
+| Kurse und Module der Trainerbildung | 50–250 | je Kurstag |
+| Äquivalenzprüfung von ausländischen Diplomen der Trainerbildung | 250 | je Diplom |
+| Übrige Aus- und Weiterbildungsangebote (je nach Umfang und Aufwand) | 50–250 | je Kurstag |
 
-Anmeldung zur Eignungsabklärung Bachelorstudiengang der EHSM
-
-100
-
-Anmeldung zum Masterstudiengang und
-zu Nachdiplomstudiengängen der EHSM
-
-100
-
-Semestergebühr EHSM (Bachelor- und Masterstudiengänge)
-
-900
-
-Anmeldung als Hörerin oder Hörer zu Lehrveranstaltungen der EHSM
-
-100
-
-je ECTS-Punkt
-
-Nachdiplomstudiengänge CAS, DAS, MAS
-(auf der Grundlage der Kosten- und Leistungsrechnung)
-
-600–1000
-
-je ECTS-Punkt
-
-Prüfungsgebühr in Studiengängen der EHSM
-
-100
-
-je Studiengang
-
-Abmeldung von oder Nichterscheinen an Prüfungen und Kompetenznachweisen in Studien- und
-Ausbildungsgängen der EHSM
-
-50
-
-Äquivalenzprüfung von Hochschuldiplomen
-
-50
-
-je Diplom
-
-50–250
-
-je Kurstag
-
-250
-
-je Diplom
-
-50–250
-
-je Kurstag
-
-Kurse und Module der Trainerbildung
-Äquivalenzprüfung von ausländischen Diplomen
-der Trainerbildung
-Übrige Aus- und Weiterbildungsangebote
-(je nach Umfang und Aufwand)
-
-42
-
-je Studiengang
-
-Eingefügt durch Ziff. II der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7379).
-
-19
-
-415.012
-
-20
-
-Sport und Bewegung
+[^1]: SR 415.01
+[^2]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^3]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^4]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^5]: Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^6]: Aufgehoben durch Ziff. I der V des VBS vom 2. März 2018, mit Wirkung seit 1. April 2018 (AS 2018 1007).
+[^7]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^8]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^9]: Fassung gemäss Ziff. I der V des VBS vom 2. März 2018, in Kraft seit 1. April 2018 (AS 2018 1007).
+[^10]: Fassung gemäss Ziff. I der V des VBS vom 2. März 2018, in Kraft seit 1. April 2018 (AS 2018 1007).
+[^11]: Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit 1. April 2016 (AS 2016 939).
+[^12]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^13]: Fassung gemäss Ziff. I der V des VBS vom 2. März 2018, in Kraft seit 1. April 2018 (AS 2018 1007).
+[^14]: Eingefügt durch Ziff. I der V des VBS vom 2. März 2018, in Kraft seit 1. April 2018 (AS 2018 1007).
+[^15]: Eingefügt durch Ziff. I der V des VBS vom 2. März 2018, in Kraft seit 1. April 2018 (AS 2018 1007).
+[^16]: Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit 1. April 2016 (AS 2016 939).
+[^17]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^18]: Fassung gemäss Ziff. I der V des VBS vom 2. März 2018, in Kraft seit 1. April 2018 (AS 2018 1007).
+[^19]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^20]: Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^21]: Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^22]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^23]: Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit 1. April 2016 (AS 2016 939). Berichtigung vom 3. Mai 2016 (AS 2016 1281).
+[^24]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^25]: Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit 1. April 2016 (AS 2016 939).
+[^26]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^27]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^28]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^29]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^30]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^31]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^32]: Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^33]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^34]: SR 412.10
+[^35]: Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^36]: Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
+[^37]: Fassung gemäss Ziff. I der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7379).
+[^38]: [AS 1978 1240, 1998 1833 Art. 2 Bst. p]
+[^39]: [AS 1988 243, 1996 3113]
+[^40]: [AS 1992 492, 1996 3114]
+[^41]: [AS 2005 487, 2006 4787 Ziff. II, 2007 4299, 2010 3869]
+[^42]: BBl 2011 7455
+[^43]: AS 2016 939
+[^44]: Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016 (AS 2016 939).
