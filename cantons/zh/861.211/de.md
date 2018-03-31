@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.211"
 title: "Vollzugsvorschriften für das Feuerwehrwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/861.211-071.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/861.211-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22866"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -39,22 +39,11 @@ beschliesst:
 
 <sup>2</sup> Die Angehörigen der Spezialdienste können in die Einsatzzüge eingegliedert werden.
 
-###### § 3 Mannschaftsbestand
+###### § 3[^4] Mannschaftsbestand
 
-<sup>1</sup> Der minimale Bestand an Angehörigen der Feuerwehr (AdF) beträgt:
+<sup>1</sup> Die GVZ legt in Absprache mit den Gemeinden und Betrieben die minimalen Mannschaftsbestände so fest, dass die Leistungsvorgaben gewährleistet sind.
 
-| a. Ortsfeuerwehr: | 60 AdF, |
-|---|---|
-| b. Stützpunktfeuerwehr: | 80 AdF, |
-| c. Zusammenschlüsse: | 80 AdF. |
-
-<sup>2</sup> Die GVZ kann auf Gesuch einer Gemeinde diesen Bestand abweichend festsetzen.
-
-<sup>3</sup> Die Berufsfeuerwehren legen den minimalen Mannschaftsbestand im Einvernehmen mit der GVZ fest.
-
-<sup>4</sup> Der minimale Mannschaftsbestand kann vorübergehend um höchstens 10% unterschritten werden.
-
-<sup>5</sup> Der maximale Mannschaftsbestand sollte nicht mehr als 15% über dem minimalen Bestand liegen.
+<sup>2</sup> Zur Erfüllung der Leistungsvorgaben können die Gemeinden mit Nachbargemeinden Vereinbarungen abschliessen.
 
 ###### § 4 Betriebsfeuerwehren und -löschzüge
 
@@ -101,14 +90,16 @@ Die Kommandantinnen und Kommandanten sind für die Erfüllung der ihnen zugewies
 
 Die Einsatzzeiten der nachfolgenden Bestimmungen beginnen ab Alarmierung (Pagermeldung) und enden, wenn die Feuerwehr in der vorgeschriebenen Mannschaftsstärke samt persönlicher Schutzausrüstung und Einsatzmaterial am Einsatzort bereit ist.
 
-###### § 8 Orts- und Berufsfeuerwehren
+###### § 8[^4] Orts- und Berufsfeuerwehren
 
-<sup>1</sup> Orts- und Berufsfeuerwehren sind zum Einsatz mit ca. 10 AdF bereit:
+<sup>1</sup> Der Einsatzauftrag ist massgebend für die personelle und materielle Ausstattung des Ersteinsatzelements. Die Orts- und Berufsfeuerwehren sind für Rettungs- und bestätigte Brandeinsätze in Zusammenhang mit Gebäuden so organisiert, dass das Ersteinsatzelement mit mindestens 10 AdF nach Alarmierung innerhalb folgender Richtzeiten an der Einsatzstelle eintrifft:
 
-- a. in 10 Minuten in überwiegend dicht besiedeltem Gebiet,
-- b. in 15 Minuten in überwiegend dünn besiedeltem Gebiet.
+- a. bis 10 Minuten in überwiegend dicht besiedeltem Gebiet,
+- b. bis 15 Minuten in überwiegend dünn besiedeltem Gebiet.
 
-<sup>2</sup> Spätestens 30 Minuten nach Alarmierung steht die Feuerwehr mit insgesamt ca. 30 AdF im Einsatz.
+<sup>2</sup> Bis 30 Minuten nach Alarmierung steht die Feuerwehr mit mindestens 30 AdF im Einsatz.
+
+<sup>3</sup> Die Richtzeiten sind jeweils innerhalb eines Kalenderjahres in mindestens 80% aller Einsätze einzuhalten. Abweichungen von den Leistungsvorgaben sind nur aufgrund besonderer Einsatzbedingungen wie Witterung, Strassenverhältnisse, Paralleleinsätze usw. zulässig.
 
 ###### § 9 Stützpunktfeuerwehr
 
@@ -125,11 +116,11 @@ Die GVZ und die Standortgemeinde vereinbaren schriftlich die Leistungsvorgaben f
 
 <sup>3</sup> Als Betriebszeit gilt die zwischen dem Betrieb, der Gemeinde und der GVZ vereinbarte Zeitdauer.
 
-###### § 11 Qualitätssicherung
+###### § 11[^4] Qualitätssicherung
 
-<sup>1</sup> Die Feuerwehren sind so organisiert, dass die Leistungsvorgaben gemäss §§ 7–10 eingehalten werden können, sofern nicht erschwerte Einsatzbedingungen vorliegen.
+<sup>1</sup> Die Feuerwehren sind so organisiert, dass die Leistungsvorgaben gemäss §§ 7–10 eingehalten werden können, sofern nicht besondere Einsatzbedingungen vorliegen.
 
-<sup>2</sup> Die Gemeinden und Betriebe weisen den Erreichungsgrad der Leistungsvorgaben aus. Sie führen zudem eine Kontrolle über die Ausbildung, Ausrüstung, Alarmierung und Einsätze der AdF.
+<sup>2</sup> Die Gemeinden und Betriebe weisen einen Erreichungsgrad der Leistungsvorgaben aus. Sie führen zudem eine Kontrolle über die Ausbildung, Ausrüstung, Alarmierung und Einsätze der AdF.
 
 ###### § 12 Atemschutztauglichkeit
 
@@ -187,28 +178,24 @@ Die GVZ ernennt für spezielle Fachgebiete Personen, welche die vorgeschriebenen
 
 # D. Ausrüstung
 
-###### § 19 Allgemeines
+###### § 19[^4] Allgemeines
 
-<sup>1</sup> Jede Feuerwehr beschafft und unterhält mindestens die für ihre Kategorie erforderliche Grundausrüstung.
+<sup>1</sup> Jede Feuerwehr beschafft und unterhält mindestens die für ihre Kategorie erforderlichen Pflichtfahrzeuge und das Pflichtmaterial.
 
-<sup>2</sup> Die Ausrüstung ist gemäss den örtlichen Verhältnissen und Bedürfnissen zu ergänzen. Die GVZ erlässt Vorschriften für die von ihr subventionierten Ausrüstungen und Fahrzeuge.
+<sup>2</sup> Pflichtfahrzeuge und -material sind gemäss den örtlichen Verhältnissen und Bedürfnissen zu ergänzen. Die GVZ erlässt Vorschriften für die von ihr subventionierten Ausrüstungen und Fahrzeuge.
 
-<sup>3</sup> Die Feuerwehr führt die für eine Erstbehandlung von verletzten Personen sowie die für die Regelung des Verkehrs notwendige Ausrüstung mit.
+###### § 20[^4] Ortsfeuerwehr
 
-<sup>4</sup> Die AdF werden von der Gemeinde oder dem Betrieb ausgerüstet.
+<sup>1</sup> Zur Erfüllung der Leistungsvorgaben benötigt das Ersteinsatzelement ein Tanklöschfahrzeug oder Ersteinsatzfahrzeug sowie ein Personentransportfahrzeug mit Atemschutz.
 
-<sup>5</sup> Die Einsatzleitung sorgt dafür, dass die AdF für die zu bewältigenden Aufgaben ausgerüstet sind.
+<sup>2</sup> Die weiteren Pflichtfahrzeuge der Feuerwehr umfassen ein Öl-/ Wasserwehrfahrzeug, ein Personentransportfahrzeug mit Sanitätsmaterial, ein Verkehrsgruppenfahrzeug und ein Mehrzweckfahrzeug.
 
-###### § 20 Ortsfeuerwehr
+<sup>3</sup> Benachbarte Gemeinden können die in Abs. 2 aufgeführten Fahrzeuge gemeinsam beschaffen.
 
-<sup>1</sup> Die Grundausrüstung der Ortsfeuerwehr umfasst ein Tanklösch-, ein Öl-/Wasserwehr-, zwei Personentransport-, ein Verkehrsdienst- und ein Mehrzweckfahrzeug.
+<sup>4</sup> Die Ortsfeuerwehr kann bei Bedarf zusätzlich beschaffen:
 
-<sup>2</sup> Die Ortsfeuerwehr kann bei Bedarf zusätzlich beschaffen:
-
-- a. ein Ersteinsatzfahrzeug, wenn die Einwohnerzahl 10000 übersteigt oder die Leistungsvorgaben der GVZ dies bei Verbandsgemeinden erfordern,
+- a. ein Ersteinsatzfahrzeug, wenn die Einwohnerzahl 10 000 übersteigt oder die Leistungsvorgaben der GVZ dies bei Verbandsgemeinden erfordern,
 - b. pro Ersteinsatzfahrzeug in Verbandsgemeinden ein weiteres Personentransportfahrzeug.
-
-<sup>3</sup> Die zugehörige Ausrüstung wie Rettungs-, Atemschutz-, Lösch-, Öl-/Wasserwehr-, Pionier-, Beleuchtungs-, Sanitäts- und Übermittlungsmaterial wird auf den Fahrzeugen mitgeführt.
 
 ###### § 21 Berufsfeuerwehr
 
@@ -287,12 +274,10 @@ Die Einsatzleitung sorgt dafür, dass der Schadenfall laut Absprache den Untersu
 
 <sup>4</sup> Einsatz- und Verrechnungsrapporte an die zentrale Inkassostelle der GVZ sind innert 30 Tagen und nach den Vorgaben der GVZ einzureichen.
 
-# G. Übergangsbestimmung
-
-###### § 33
-
-Betriebsfeuerwehren haben diese Vollzugsvorschriften bis 31. Dezember 2012 umzusetzen. Andernfalls werden sie aufgelöst.
+###### § 33[^5]
 
 [^1]: OS 65, 688; Begründung siehe ABl 2010, 1931.
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: LS 861.1.
+[^4]: Fassung gemäss B vom 12. Februar 2018 (OS 73, 151; ABl 2018-02-23). In Kraft seit 1. April 2018.
+[^5]: Aufgehoben durch B vom 12. Februar 2018 (OS 73, 151; ABl 2018-02-23). In Kraft seit 1. April 2018.
