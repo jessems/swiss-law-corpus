@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180201-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° febbraio 2018)
+del 4 aprile 2007 (Stato 1° aprile 2018)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -780,8 +780,9 @@ Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Agg
 dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2016
 4031), del 28 ott. 2016 (RU 2016 4033), della DGD dell’11 nov. 2016 (RU 2016 4035),
 del 21 giu. 2017 (RU 2017 3573), del DFF dell’11 ago. 2017 (RU 2017 4889), delle O del
-DFF del 1° nov. 2017 (RU 2017 6665), della DGD del 21 dic. 2017 (RU 2017 7659) e del
-26 gen. 2018, in vigore dal 1° feb. 2018 (RU 2018 273).
+DFF del 1° nov. 2017 (RU 2017 6665), della DGD del 21 dic. 2017 (RU 2017 7659), del
+26 gen. 2018 (RU 2018 273) e del 24 mar. 2018, in vigore dal 1° apr. 2018 (RU 2018
+1229).
 
 11
 
@@ -1298,13 +1299,13 @@ esente
 
 1.50
 
-5.50
+5.––
 
-5.50
+5.––
 
 9.––
 
-5.50
+5.––
 
 20.—
 20.—
@@ -2832,6 +2833,8 @@ di tariffa 2007
 
 2204.
 
+2302.
+
 28
 
 40 10
@@ -2861,6 +2864,7 @@ di tariffa 2007
 22 42
 29 43
 29 44
+30 10
 
 Aloe vera
 
@@ -2913,20 +2917,27 @@ di gomme da masticare
 
 10.—
 
+Vini per la lavorazione industriale,
+bianchi o rossi
+
 per l’ulteriore lavorazione, diversi dalla
 fabbricazione di bevande
 alcoliche
 
 4.––
 
+Crusche di frumento
+
+per usi dietetici per
+l’alimentazione umana
+
+70.—
+
 Concentrato di proteine di soia
 Concentrato di proteine di soia
 Idrolizzati di proteine ed autolizzati
 di lievito
 Preparazioni alimentari
-
-Vini per la lavorazione industriale,
-bianchi o rossi
 
 15.—
 
@@ -2939,3 +2950,804 @@ bianchi o rossi
 20.—
 
 —.10
+
+631.012
+
+O sulle agevolazioni doganali
+
+Voce di tariffa
+
+Designazione della merce
+
+2309.
+
+Preparazioni foraggere senza valore
+nutritivo
+Osservazione:
+Indicare nella dichiarazione per
+l’importazione il nome del prodotto
+secondo il permesso della Stazione
+federale di ricerca Agroscope Liebefeld-Posieux ALP.
+
+2513.
+2915.
+3823.
+3823.
+3824.
+3906.
+3920.
+3920.
+
+3920.
+
+4703.
+
+4703.
+4705.
+
+90 81
+90 82
+90 89
+
+20 90
+21 00
+11 90
+11 90
+99 99
+90 90
+10 00
+62 00
+
+62 00
+
+11 00
+19 00
+29 00
+21 00
+00 00
+
+Impiego
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+per usi come ausiliare
+tecnologico per alimenti
+(Per animali da reddito
+nell’agricoltura s’intendono gli animali delle
+specie equina, bovina,
+ovina, caprina e suina
+nonché i conigli e il
+pollame domestico)
+Sabbia di granato naturale
+per utilizzo industriale
+come abrasivo per taglio a
+getto d’acqua o sabbiatura
+per la fabbricazione
+Acido acetico
+di cheteni o dichetene
+Acido stearico
+per la fabbricazione di
+materie ausiliarie tessili
+Acido stearico
+per spalmare la carta detta
+«autocopiante»
+Preparazioni a base di caolino (slurry) per l’ulteriore lavorazione
+
+esenti
+
+Copolimero aggiunto di acrilonitrile- per la fabbricazione
+metacrilato su elastomero di butadine/ di fogli d’imballaggio
+acrilonitrile
+per la fabbricazione
+Massa fibrosa costituita da fibrille
+di fibre-cemento
+di polietilene, sotto forma di lastre
+rettangolari inzuppate d’acqua
+per la fabbricazione di
+Altre lastre, altri fogli e pellicole di
+di poli(etilenetereftalato) non alveolari, film antistatici o con
+non rinforzati né stratificati, né pari- trattamento di superficie,
+menti associati a altre materie, senza su uno o ambedue i lati
+supporto
+Altre lastre, altri fogli e pellicole di
+per la fabbricazione di
+di poli(etilenetereftalato) non alveola- pellicole fotografiche,
+ri, non rinforzati né stratificati, né
+anche con semplice
+parimenti associati a altre materie,
+spalmatura di uno strato
+senza supporto
+adesivo per l’emulsione
+sensibilizzata
+Paste chimiche di legno, al solfato,
+per la fabbricazione
+diverse da quelle per dissoluzione
+di carte e cartoni, pannolini e simili
+
+—.10
+
+per la fabbricazione
+di carte e cartoni, pannolini e simili
+Paste chimiche di legno, trattate chimi- per la fabbricazione
+camente, termicamente e meccanica- di carte e cartoni, pannolini e simili
+mente (CTMP = Chemical Thermo-Mecanical Pulp)
+
+—.10
+
+Paste chimiche di legno, al solfato,
+diverse da quelle per dissoluzione
+
+—.16
+—.10
+1.—
+1.—
+––.03
+
+3.80
+10.—
+
+10.—
+
+—.35
+
+—.10
+
+29
+
+631.012
+
+Ordinamento generale delle dogane
+
+Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+4804.
+
+Carta e cartone Kraft
+
+per la fabbricazione
+di cartone di imballaggi o
+di display
+per la fabbricazione
+di ritagli d’imballaggi per
+sigarette, cosiddetti
+«hinge lid (HL)»
+per la fabbricazione
+d’imballaggi
+per la tingitura e la
+stampatura
+
+4810.
+
+11 00
+19 00
+13 10
+
+4810.
+39 10
+5007.
+20 10
+5107.
+
+5205.
+
+5206.
+
+5208.
+
+5208.
+5209.
+5211.
+5402.
+
+30
+
+20 92
+
+12 90
+24 90
+
+24 90
+44 90
+
+11 00
+22 00
+23 00
+
+12 00
+13 00
+11 00
+12 00
+11 00
+12 00
+11 00
+19 00
+
+Cartone di cellulosa, in rotoli
+di peso eccedente 150 g per m2
+Cartone Kraft, patinato su una faccia
+Tessuti honan e altri tessuti simili
+dell’Asia orientale, interamente di
+seta selvatica, greggi, scruditi o imbianchiti
+Filati di lana pettinata
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+—.10
+6.—
+
+esente
+200.—
+
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+per la fabbricazione di fili
+Filati di cotone, contenenti, in peso,
+e corde di gomma ricoperalmeno 85 % di cotone
+ti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+per la fabbricazione di fili
+Filati di cotone, contenenti, in peso,
+e corde di gomma ricopermeno di 85 % di cotone
+ti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+per la confezione di
+Tessuti di cotone
+coperte (diverse da quelle
+a riscaldamento elettrico)
+della voce di tariffa 6301
+o biancheria da letto della
+voce di tariffa 6302
+Tessuti di cotone, contenenti, in peso, per la fabbricazione di
+supporti per abrasivi
+almeno 85 % di cotone
+
+—.10
+
+Tessuti di cotone, contenenti, in peso, per la fabbricazione
+di supporti per abrasivi
+almeno 85 % di cotone
+
+—.10
+
+Tessuti di cotone, contenenti, in peso, per la fabbricazione
+di supporti per abrasivi
+meno di 85 % di cotone
+
+—.10
+
+Filati da multifilamenti di poliammidi, per la fabbricazione
+aventi un titolo di 220 a 5500 decitex di corde, cordoncini,
+nastri e cinghie
+
+—.50
+
+—.10
+
+—.10
+
+—.10
+
+––.10
+
+631.012
+
+O sulle agevolazioni doganali
+
+Voce di tariffa
+
+Designazione della merce
+
+5402.
+
+Filati di filamenti sintetici (diversi
+per l’avvolgimento
+dai filati per cucire), di poliammidi,
+a spirale
+greggi, imbianchiti od appannati in
+bianco, non testurizzati, non ritorti, di
+16,7 decitex o meno, non condizionati
+per la vendita al minuto
+Filati da multifilamenti di poliesteri,
+per la fabbricazione
+aventi un titolo di 220 a 5500 decitex
+di corde, cordoncini,
+nastri e cinghie
+Cordura, filati testurizzati, di poliam- per la torcitura o la
+midi, aventi un titolo variante tra 180 e tessitura
+370 dtex
+Filati di filamenti sintetici
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Cordura, filati testurizzati, di poliam- per la torcitura o la
+midi, aventi un titolo di 560 dtex
+tessitura
+Filati di filamenti sintetici (fili di
+per l’avvolgimento
+elastomero), di poliuretano, greggi,
+a spirale
+imbianchiti od appannati in bianco,
+non testurizzati, non ritorti, non condizionati per la vendita al minuto
+Filati a alta tenacità di raion viscosa
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+per l’avvolgimento a
+Monofili (fili di elastomero)
+spirale
+di poliuretano, greggi, imbianchiti
+od appannati in bianco
+Monofili sintetici, della lunghezza
+per la fabbricazione
+di 1,5 m al massimo, anche in fasci,
+di spazzole e pennelli,
+misti con altre fibre
+scope e spolverini
+
+5402.
+5402.
+5402.
+
+5402.
+5402.
+
+5403.
+
+5404.
+5404.
+
+5404.
+5407.
+
+11 00
+19 00
+45 00
+51 00
+20 00
+31 00
+31 00
+33 00
+45 00
+
+32 00
+44 00
+49 00
+59 00
+10 00
+
+11 00
+11 00
+12 00
+19 00
+90 00
+10 00
+
+Lamelle di polipropilene fibrillate
+
+Impiego
+
+per la fabbricazione
+di corde, cordoncini,
+nastri e cinghie
+Tessuti ottenuti con filati a alta tenaci- per la confezione di
+tà di nylon o di altre poliammidi o
+coperte (diverse da quelle
+di poliesteri
+a riscaldamento elettrico)
+della voce di tariffa 6301
+o biancheria da letto della
+voce di tariffa 6302
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+10.—
+
+—.50
+55.—
+—.10
+
+40.—
+10.—
+
+—.10
+
+10.—
+30.—
+
+—.50
+—.10
+
+31
+
+631.012
+
+Ordinamento generale delle dogane
+
+Voce di tariffa
+
+Designazione della merce
+
+5509.
+
+Filati di fibre sintetiche discontinue
+
+5510.
+
+5512.
+
+5513.
+
+5514.
+5806.
+5906.
+5911.
+6006.
+
+6006.
+
+6210.
+6307.
+
+32
+
+21 00
+99 10
+99 20
+
+11 00
+
+11 00
+
+11 00
+
+11 00
+12 00
+32 00
+91 00
+10 00
+21 00
+23 00
+
+31 00
+33 00
+
+10 00
+90 99
+
+Impiego
+
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Filati di fibre artificiali discontinue
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Tessuti di fibre sintetiche discontinue, per la fabbricazione
+contenenti, in peso, almeno 85 % di
+di supporti per abrasivi
+fibre discontinue di poliestere, greggio
+o imbianchiti
+per la confezione
+Tessuti di di fibre discontinue di
+poliestere
+di coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria
+da letto della voce
+di tariffa 6302
+Tessuti di fibre sintetiche discontinue, per la fabbricazione
+contenenti, in peso, meno di 85 % di di supporti per abrasivi
+tali fibre
+Nastri tessuti di fibre sintetiche
+per la fabbricazione
+di chiusure lampo
+Stoffe a maglia di iuta, impregnate di per la fabbricazione
+di supporti antisdrucciogomma naturale mediante procelevoli per tappeti
+dimento d’immersione, in pezza
+per la fabbricazione
+Stoffe per carde, con intercalazione
+o spalmatura di gomma o di sostanze di guarniture di carde
+simili
+per la confezione di
+Altre stoffe a maglia di cotone
+coperte (diverse da quelle
+a riscaldamento elettrico)
+della voce di tariffa 6301
+o biancheria da letto della
+voce di tariffa 6302
+Altre stoffe a maglia di fibre sintetiche per la confezione di
+coperte (diverse da quelle
+a riscaldamento elettrico)
+della voce di tariffa 6301
+o biancheria da letto della
+voce di tariffa 6302
+per utilizzo negli ospedali
+Indumenti in stoffa non tessuta di
+polipropilene o polietilene, utilizzabili e nelle cliniche
+una sola volta
+Altri manufatti confezionati in stoffa per utilizzo negli ospedali
+non tessuta di polipropilene o polietile- e nelle cliniche
+ne, utilizzabili una sola volta
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+—.10
+
+—.10
+
+—.10
+
+—.10
+
+—.10
+104.—
+38.—
+5.—
+—.10
+
+—.10
+
+40.—
+40.—
+
+631.012
+
+O sulle agevolazioni doganali
+
+Voce di tariffa
+
+Designazione della merce
+
+6307.
+
+Mascherine igieniche o mascherine
+per la previdenza in caso
+chirurgiche del tipo II o IIR (norma
+di pandemia
+europea EN14683)
+Oggetti da rigattiere, di materie tessili, per la sfilacciatura o
+recanti tracce apprezzabili di uso e
+per la fabbricazione
+presentati alla rinfusa o in balle, sacchi di strofinacci
+o imballaggi simili
+per la fabbricazione
+Calzature
+di pattini da ghiaccio e
+pattini a rotelle
+per la fusione e per
+Argento, altro
+il recupero dei metalli
+preziosi
+per la fusione e per
+Oro, semilavorato
+il recupero dei metalli
+preziosi
+per la fusione e per
+Platino, greggio o in polvere
+il recupero dei metalli
+preziosi
+per la fusione e per
+Palladio
+il recupero dei metalli
+preziosi
+
+6309.
+
+6403.
+7106.
+7108.
+7110.
+7110.
+7113.
+7113.
+7114.
+7114.
+7115.
+7115.
+7217.
+7225.
+7226.
+7601.
+7605.
+
+90 99
+00 00
+
+19 00
+92 90
+13 00
+11 00
+21 00
+29 00
+11 00
+19 00
+11 90
+19 90
+90 10
+90 20
+10 10
+19 90
+11 90
+19 90
+20 00
+21 00
+
+Impiego
+
+Minuterie e oggetti di gioielleria e loro per la fusione e per
+parti, di argento
+il recupero dei metalli
+preziosi
+Minuterie e oggetti di gioielleria e loro per la fusione e per
+il recupero dei metalli
+parti, di altri metalli preziosi
+preziosi
+Oggetti di oreficeria e loro parti,
+per la fusione e per
+di argento
+il recupero dei metalli
+preziosi
+per la fusione e per
+Oggetti di oreficeria e loro parti,
+il recupero dei metalli
+di altri metalli preziosi
+preziosi
+Altri lavori di argento, anche dorato
+per la fusione e per
+o platinato
+il recupero dei metalli
+preziosi
+per la fusione e per
+Altri lavori di oro o di platino
+il recupero dei metalli
+preziosi
+Fili di ferro o di acciai non legati
+per la fabbricazione di
+punte di filo di ferro
+Lamiere di acciai al silicio dette «ma- costruzione di parti
+gnetici», di larghezza di 600 mm o più elettriche di macchine ed
+apparecchi
+Lamiere di acciai al silicio dette «ma- costruzione di parti
+gnetici», di larghezza inferiore
+elettriche di macchine ed
+a 600 mm
+apparecchi
+per la pressione, laminaLeghe di alluminio greggio
+zione o trafilatura
+Fili di alluminio
+per la trafilatura e ulteriore lavorazione industriale
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+40.—
+—.03
+
+48.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+—.10
+—.20
+—.20
+10.—
+—.60
+
+33
+
+631.012
+
+Ordinamento generale delle dogane
+
+Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+8408.
+
+20 10
+
+Motori a pistone, con accensione
+per compressione (motori diesel)
+
+20 90
+
+Motori diesel o semi-diesel dei tipi
+utilizzati per la propulsione di veicoli
+del capitolo 87
+
+per il montaggio nei
+carrelli a motore per
+l’agricoltura della voce di
+tariffa 8704
+per il montaggio in
+macchine, apparecchi e
+congegni meccanici del
+capitolo 84
+
+8408.
+
+34
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+21.—
+
+21.—
+
+631.012
+
+O sulle agevolazioni doganali
+
+Allegato 2
+(art. 8 cpv. 1 e 17 cpv. 3)
+
+Testo della riserva d’impiego (art. 8 cpv. 1)
+La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere
+utilizzata solo per [18]. Un’eventuale modifica dello scopo d’impiego deve essere
+previamente notificata alla Direzione generale delle dogane e la differenza dei tributi
+d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
+
+Testo della riserva d’impiego per gli alimenti destinati ad animali di
+giardini zoologici, di laboratorio e altri (art. 17 cpv. 3)
+Per la merce fornita il dazio d’importazione è stato restituito nell’ambito degli
+articoli 13–18 dell’ordinanza del 4 aprile 2007 sulle agevolazioni doganali. Tale
+merce può essere impiegata solo per l’alimentazione di animali diversi da quelli da
+reddito nell’agricoltura. Un’eventuale modifica dello scopo d’impiego deve essere
+previamente notificata alla Direzione generale delle dogane e i tributi d’entrata
+devono essere pagati a posteriori (art. 14 e 26 LD).
+Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
+bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
+
+18
+
+Inserire lo scopo d’impiego per il quale la merce è stata tassata.
+
+35
+
+631.012
+
+36
+
+Ordinamento generale delle dogane
