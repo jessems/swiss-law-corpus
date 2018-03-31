@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordinanza del 15 dicembre 1986 contro l'inquinamento fonico (OIF)"
 short: "OIF"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20160101-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento fonico
 814.41
 
 (OIF)
-del 15 dicembre 1986 (Stato 1° gennaio 2016)
+del 15 dicembre 1986 (Stato 1° aprile 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5, 12 capoverso 2, 13 capoverso 1, 16 capoverso 2, 19, 21
@@ -166,8 +166,8 @@ l’autorità esecutiva accorda facilitazioni.
 funzionamento di un impianto fisso è retta dalle prescrizioni sugli impianti fissi.
 Art. 53
 
-Valutazione della conformità e contrassegno di apparecchi
-e macchine
+Valutazione della conformità e contrassegno di apparecchi e
+macchine
 
 1 Gli apparecchi e le macchine destinati a essere utilizzati all’aperto possono essere
 
@@ -277,7 +277,7 @@ sostanziale.
 4
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta
 mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997
 (RU 1997 1588).
@@ -665,11 +665,10 @@ Diritto ai sussidi
 
 1 La Confederazione accorda sussidi per risanamenti e provvedimenti d’isolamento
 
-acustico su edifici esistenti fino alla scadenza dei termini di risanamento di cui
-all’articolo 17:
+acustico su edifici esistenti:18
 a.
 
-per le strade principali secondo l’articolo 12 LUMin18;
+per le strade principali secondo l’articolo 12 LUMin19;
 
 b.
 
@@ -679,6 +678,8 @@ per le altre strade.
 
 secondo l’articolo 13 LUMin, mentre i sussidi di cui al capoverso 1 lettera b sono
 accordati globalmente per i tratti fissati negli accordi programmatici con i Cantoni.
+3 I sussidi sono accordati fino al 31 dicembre 2022.20
+
 Art. 22
 
 Domanda
@@ -712,6 +713,14 @@ Accordo programmatico
 cantonale competente.
 2 Oggetto dell’accordo programmatico sono in particolare:
 
+17
+
+18
+19
+20
+
+10
+
 a.
 
 le strade o i tratti stradali da risanare;
@@ -724,23 +733,21 @@ c.
 
 il controlling.
 
-3 L’accordo programmatico è stipulato per una durata massima di quattro anni.
-
-17
-
-18
-
-10
-
 Nuovo testo giusta il n. I 14 dell’O del 7 nov. 2007 sulla Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018
+(RU 2018 965).
 RS 725.116.2
+Introdotto dal n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 965).
 
 Inquinamento fonico. O
 
 814.41
 
+3 La durata dell’accordo programmatico è di quattro anni; in casi motivati può essere
+
+concordata una durata superiore o inferiore.21
 4 L’Ufficio federale dell’ambiente emana direttive relative alla procedura in materia
 
 di accordi programmatici, nonché alle informazioni e ai documenti riguardanti
@@ -764,7 +771,7 @@ alla riduzione dell’inquinamento fonico.
 franchi per ogni finestra insonorizzata o per ogni altro provvedimento edile d’isolamento acustico di efficacia analoga.
 3 L’ammontare dei sussidi è negoziato tra la Confederazione e il Cantone.
 
-Art. 24a e 24b19
+Art. 24a e 24b
 Abrogati
 Art. 25
 
@@ -806,13 +813,10 @@ cagiona per colpa propria una grave inadempienza nella sua prestazione.
 
 solo parzialmente, l’Ufficio federale dell’ambiente ne esige la corretta esecuzione da
 parte del Cantone, stabilendo un termine adeguato.
-3 Se impianti per i quali sono stati accordati aiuti finanziari o indennità sono sottratti al
+21
 
-loro scopo, l’Ufficio federale dell’ambiente può esigere che il Cantone ordini, entro
-un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
-19
-
-Introdotti dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
+Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018
+(RU 2018 965).
 
 11
 
@@ -820,29 +824,33 @@ Introdotti dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 
 
 Protezione dell’equilibrio ecologico
 
+3 Se impianti per i quali sono stati accordati aiuti finanziari o indennità sono sottratti al
+
+loro scopo, l’Ufficio federale dell’ambiente può esigere che il Cantone ordini, entro
+un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
 4 Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annul-
 
-lata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 199020 sui
+lata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 199022 sui
 sussidi.
 Art. 28
 Abrogato
 
 Capitolo 5:
-Requisiti delle zone edificabili e autorizzazioni di costruire nelle
-zone esposte ai rumori
+Requisiti delle zone edificabili e autorizzazioni di costruire nelle zone
+esposte ai rumori
 Art. 29
 
-Delimitazione di nuove zone edificabili e di nuove zone
-che richiedono una protezione fonica elevata
+Delimitazione di nuove zone edificabili e di nuove zone che
+richiedono una protezione fonica elevata
 
 1 Le nuove zone edificabili destinate ad edifici con locali sensibili al rumore e le
 
 nuove zone non edificabili che richiedono una protezione fonica elevata possono
 essere delimitate solo nelle zone nelle quali le immissioni foniche non superano i
 valori di pianificazione o nelle quali tali valori possono essere rispettati grazie a misure di pianificazione, sistemazione o costruzione.
-2 …21
+2 …23
 
-Art. 3022
+Art. 3024
 
 Urbanizzazione delle zone edificabili
 
@@ -859,34 +867,30 @@ Autorizzazione di costruire nelle zone esposte ai rumori
 
 sostanziale di un edificio con locali sensibili al rumore può essere autorizzata soltanto
 se detti valori possono essere rispettati:
+a.
 
-20
-21
 22
 23
+24
 
 12
 
-a.
-
 grazie alla disposizione dei locali sensibili al rumore sul lato opposto
 dell’edificio rispetto al rumore stesso; oppure
-
-b.
-
-grazie a misure di costruzione o di sistemazione che proteggano l’edificio dai
-rumori.23
 
 RS 616.1
 Abrogato dal n. I dell’O del 16 giu. 1997, con effetto dal 1° ago. 1997 (RU 1997 1588).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3223).
-Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997
-(RU 1997 1588).
 
 Inquinamento fonico. O
 
+b.
+
 814.41
+
+grazie a misure di costruzione o di sistemazione che proteggano l’edificio dai
+rumori.25
 
 2 Se i provvedimenti di cui al capoverso 1 non permettono di rispettare i valori limite
 d’immissione, l’autorizzazione di costruire può essere accordata solo se esiste un
@@ -894,14 +898,14 @@ interesse preponderante per la costruzione dell’edificio e se l’autorità ca
 consenziente.
 3 Le spese per detti provvedimenti sono a carico del proprietario del terreno.
 
-Art. 31a24
+Art. 31a26
 
-Disposizioni speciali per gli aeroporti con traffico
-di velivoli grandi
+Disposizioni speciali per gli aeroporti con traffico di velivoli grandi
 
-1 In prossimità di aeroporti sui quali circolano velivoli grandi, i valori di pianificazione e i valori limite d’immissione secondo l’allegato 5 numero 222 sono rispettati
+1 In prossimità di aeroporti sui quali circolano velivoli grandi, i valori di pianifica-
+
+zione e i valori limite d’immissione secondo l’allegato 5 numero 222 sono rispettati
 durante le ore notturne se:
-
 a.
 
 dalle ore 24 alle 6 non è prevista alcuna attività aerea;
@@ -910,7 +914,7 @@ b.
 
 i locali sensibili al rumore sono protetti contro il rumore esterno e interno
 almeno secondo le esigenze maggiorate in materia di isolamento acustico
-previste dalla norma SIA 181 del 1° giugno 200625 della Società svizzera
+previste dalla norma SIA 181 del 1° giugno 200627 della Società svizzera
 degli ingegneri e degli architetti; e
 
 c.
@@ -940,18 +944,15 @@ elementi edili esterni e di quelli di separazione dei locali sensibili al rumore
 delle scale e degli impianti tecnici dell’edificio corrisponda alle regole riconosciute
 dell’edilizia. Come tali valgono in particolare, per il rumore degli aerodromi con
 traffico di velivoli grandi, le esigenze più severe e, per il rumore degli altri impianti
-fissi, le esigenze minime secondo la norma SIA 181 della Società svizzera degli
-ingegneri e degli architetti.26
-24
 25
-
 26
+27
 
+Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997
+(RU 1997 1588).
 Introdotto dal n. I dell’O del 28 nov. 2014, in vigore dal 1° feb. 2015 (RU 2014 4501).
 La norma menzionata può essere consultata gratuitamente presso la Società svizzera degli
-ingegneri e degli architetti (SIA), Selnaustrasse 16, 8027 Zurigo, o ordinata dietro pagamento all’indirizzo Internet: www.sia.ch
-Nuovo testo del per. giusta il n. I dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000
-(RU 2000 1388).
+ingegneri e degli architetti (SIA), Selnaustrasse 16, 8027 Zurigo, o ordinata dietro pagamento all’indirizzo Internet: www.sia.ch.
 
 13
 
@@ -959,6 +960,8 @@ Nuovo testo del per. giusta il n. I dell’O del 12 apr. 2000, in vigore dal 1°
 
 Protezione dell’equilibrio ecologico
 
+fissi, le esigenze minime secondo la norma SIA 181 della Società svizzera degli
+ingegneri e degli architetti.28
 2 Quando i valori limite d’immissione sono superati e le premesse ai sensi dell’articolo 31 capoverso 2 per l’accordo dell’autorizzazione di costruire sono adempite,
 l’autorità esecutiva inasprisce in misura adeguata le esigenze in materia d’isolamento
 acustico degli elementi edili esterni.
@@ -969,8 +972,7 @@ montati come elementi nuovi. Su richiesta, l’autorità esecutiva accorda facil
 se il rispetto delle esigenze è sproporzionato.
 Art. 33
 
-Elementi edili esterni, elementi edili di separazione ed impianti
-tecnici dell’edificio
+Elementi edili esterni, elementi edili di separazione ed impianti tecnici dell’edificio
 
 1 Gli elementi edili esterni delimitano il locale da quanto è esterno all’edificio (per es.
 
@@ -1012,7 +1014,12 @@ Al termine dei lavori di costruzione l’autorità esecutiva verifica, mediante 
 caso, se i provvedimenti d’isolamento acustico adempiono le esigenze. In caso di
 dubbio, procede ad un esame approfondito.
 
+28
+
 14
+
+Nuovo testo del per. giusta il n. I dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000
+(RU 2000 1388).
 
 Inquinamento fonico. O
 
@@ -1020,9 +1027,9 @@ Inquinamento fonico. O
 
 Capitolo 7:
 Determinazione, valutazione e controllo delle immissioni foniche esterne
-degli impianti fissi27
+degli impianti fissi29
 Sezione 1: Determinazione
-Art. 3628
+Art. 3630
 
 Obbligo della determinazione
 
@@ -1042,23 +1049,23 @@ b.
 
 alla costruzione, alla modifica o alla demolizione di altri edifici, se, al momento della determinazione, i relativi progetti sono già pubblicati.
 
-3 ...29
+3 ...31
 
-Art. 3730
+Art. 3732
 
 Catasto dei rumori
 
 1 Per le strade, gli impianti ferroviari, gli aerodromi e le piazze d’armi, di tiro e
 
 d’esercizio militari, l’autorità esecutiva registra in un catasto (catasto dei rumori) le
-immissioni foniche determinate secondo l’articolo 36.31
+immissioni foniche determinate secondo l’articolo 36.33
 2 Nel catasto dei rumori sono contemplati:
 
-27
-28
 29
 30
 31
+32
+33
 
 a.
 
@@ -1118,7 +1125,7 @@ civile.
 
 fabbricazione e d’affari siano garantiti e che nessun altro interesse preponderante vi si
 opponga.
-Art. 37a32
+Art. 37a34
 
 Definizione delle immissioni foniche e controllo
 
@@ -1138,14 +1145,14 @@ Metodi di determinazione
 
 1 Le immissioni foniche sono determinate sotto forma di livello di valutazione Lr o
 
-livello massimo Lmass in base a calcoli o misurazioni.33
+livello massimo Lmass in base a calcoli o misurazioni.35
 2 Le immissioni foniche degli aeroplani sono di regola determinate mediante calcoli.
 
 Tali calcoli vanno eseguiti secondo lo stato riconosciuto della tecnica. L’Ufficio
-federale dell’ambiente raccomanda le procedure di calcolo idonee.34
+federale dell’ambiente raccomanda le procedure di calcolo idonee.36
 3 Le esigenze poste ai metodi di calcolo e agli apparecchi di misura sono rette
 
-dall’allegato 2.35
+dall’allegato 2.37
 Art. 39
 
 Luogo della determinazione
@@ -1155,10 +1162,10 @@ Luogo della determinazione
 finestre aperte dei locali sensibili al rumore. Le immissioni foniche degli aeroplani
 possono essere determinate anche in prossimità dell’edificio.
 
-32
-33
 34
 35
+36
+37
 
 16
 
@@ -1167,7 +1174,7 @@ del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
 Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004
 (RU 2004 4167 4313).
 Introdotto dal n. I dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
-Originario cpv. 2
+Originario cpv. 2.
 
 Inquinamento fonico. O
 
@@ -1242,7 +1249,7 @@ Gradi di sensibilità
 
 1 Nelle zone d’utilizzazione ai sensi degli articoli 14 e seguenti della legge federale
 
-del 22 giugno 197936 sulla pianificazione del territorio sono applicabili i seguenti
+del 22 giugno 197938 sulla pianificazione del territorio sono applicabili i seguenti
 gradi di sensibilità:
 a.
 
@@ -1277,15 +1284,15 @@ Comuni siano assegnati i gradi di sensibilità alle zone d’utilizzazione.
 2 I gradi di sensibilità devono essere assegnati al momento della delimitazione o della
 
 modificazione delle zone d’utilizzazione oppure in occasione di modificazioni del
-regolamento edile.37
+regolamento edile.39
 3 Fino all’assegnazione, i Cantoni stabiliscono caso per caso il grado di sensibilità
 
 secondo l’articolo 43.
-4 …38
+4 …40
 
-36
-37
 38
+39
+40
 
 18
 
@@ -1300,9 +1307,9 @@ Inquinamento fonico. O
 
 Capitolo 8: Disposizioni finali
 Sezione 1: Esecuzione
-Art. 4539
+Art. 4541
 
-Competenze della Confederazione e dei Cantoni40
+Competenze della Confederazione e dei Cantoni42
 
 1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribuiti
 
@@ -1313,22 +1320,22 @@ concernenti punti disciplinati dalla presente ordinanza, le autorità federali e
 tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e dei
 Cantoni è retta dall’articolo 41 capoversi 2 e 4 della legge; sono salve le disposizioni
 legali sull’obbligo di tutela del segreto.
-3 Per l’esecuzione delle prescrizioni sulla limitazione delle emissioni (art. 4, 7–9
+3 Per l’esecuzione delle prescrizioni sulla limitazione delle emissioni (art. 4, 7–9 e
 
-e 12), sui risanamenti (art. 13, 14, 16–18 e 20) e sulla determinazione e valutazione
+12), sui risanamenti (art. 13, 14, 16–18 e 20) e sulla determinazione e valutazione
 delle immissioni foniche (art. 36, 37, 37a e 40) provvedono:
 
-39
-
-40
 41
+
 42
+43
+44
 
 a.
 
 per gli impianti ferroviari:
 1. il DATEC, se le prescrizioni concernono grandi progetti ferroviari
-secondo l’allegato della legge federale del 20 dicembre 1957 41 sulle
+secondo l’allegato della legge federale del 20 dicembre 1957 43 sulle
 ferrovie e sono attuate nel quadro di una procedura di approvazione dei
 piani,
 2. l’Ufficio federale dei trasporti, negli altri casi;
@@ -1337,7 +1344,7 @@ b.
 
 per gli aerodromi civili:
 1. il DATEC, se le prescrizioni concernono edifici e impianti di cui
-all’articolo 37 della legge federale del 21 dicembre 194842 sulla navigazione aerea, sono utili alla gestione di un aeroporto e sono attuate nel
+all’articolo 37 della legge federale del 21 dicembre 194844 sulla navigazione aerea, sono utili alla gestione di un aeroporto e sono attuate nel
 quadro di una procedura di approvazione dei piani,
 2. l’Ufficio federale dell’aviazione civile, negli altri casi;
 
@@ -1358,9 +1365,9 @@ e.
 per gli impianti elettrici:
 1. l’Ufficio federale dell’energia, nei casi in cui l’Ispettorato federale degli
 impianti a corrente forte (ESTI) non ha potuto dirimere opposizioni o
-Nuovo testo giusta il n. II 14 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU
-2000 703).
+Nuovo testo giusta il n. II 14 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 2000 703).
 Introdotta dal n. 9 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal
 1° lug. 2008 (RU 2008 2809).
 RS 742.101
@@ -1376,20 +1383,20 @@ Protezione dell’equilibrio ecologico
 f.
 
 divergenze con le autorità federali coinvolte secondo l’articolo 16
-capoverso 2 lettera b della legge del 24 giugno 190243 sugli impianti
+capoverso 2 lettera b della legge del 24 giugno 190245 sugli impianti
 elettrici,
 l’ESTI, negli altri casi;
 
-per gli impianti a fune secondo l’articolo 2 della legge del 23 giugno 200644
-sugli impianti a fune: l’Ufficio federale dei trasporti.45
+per gli impianti a fune secondo l’articolo 2 della legge del 23 giugno 200646
+sugli impianti a fune: l’Ufficio federale dei trasporti.47
 
 4 Se le autorità federali sono competenti per ordinare limitazioni delle emissioni e
 risanamenti e quelle cantonali lo sono per ordinare provvedimenti d’isolamento acustico, le due autorità concordano tra loro i provvedimenti.
 5 Per le strade nazionali, il DATEC provvede anche all’esecuzione delle prescrizioni
 
 concernenti i provvedimenti d’isolamento acustico (art. 10 e 15). Coordina l’esecuzione di tali prescrizioni con i provvedimenti d’isolamento acustico ordinati dai
-Cantoni.46
-Art. 45a47
+Cantoni.48
+Art. 45a49
 
 Panoramica nazionale dell’inquinamento fonico
 
@@ -1398,21 +1405,21 @@ fonico. Pubblica una rappresentazione georeferenziata dell’inquinamento fonico
 particolare per il rumore del traffico stradale, ferroviario e aereo, nonché per il rumore
 delle piazze d’armi, di tiro e d’esercizio militari. Aggiorna tale rappresentazione
 almeno ogni cinque anni.
-Art. 4648
+Art. 4650
 
 Geoinformazione
 
 L’Ufficio federale dell’ambiente stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali
 è designato quale servizio specializzato della Confederazione nell’allegato 1
-dell’ordinanza del 21 maggio 200849 sulla geoinformazione.
+dell’ordinanza del 21 maggio 200851 sulla geoinformazione.
 
-43
-44
 45
 46
 47
 48
 49
+50
+51
 
 20
 
@@ -1431,7 +1438,7 @@ Inquinamento fonico. O
 814.41
 
 Sezione 2: Disposizioni transitorie
-Art. 4750
+Art. 4752
 
 Impianti fissi ed edifici
 
@@ -1449,50 +1456,24 @@ l’autorizzazione di costruzione non ha ancora valore legale.
 
 solo se al momento dell’entrata in vigore della legge l’autorizzazione di costruzione
 non ha ancora valore legale.
-Art. 4851
-Art. 48a52
+Art. 4853
+Art. 48a54
+Art. 4955
 
-Risanamenti e provvedimenti d’isolamento acustico relativi alle
-strade
+Sezione 3: Entrata in vigore
+Art. 50
+La presente ordinanza entra in vigore il 1° aprile 1987.
 
-1I
-
-sussidi per risanamenti e provvedimenti d’isolamento acustico già assegnati
-secondo il diritto anteriore sono pagati in base a tale assegnazione.
-
-2 L’assegnazione dei sussidi di cui al capoverso 1 si estingue il 1° gennaio 2015 se
-
-entro tale data:
-a.
-
-i provvedimenti progettati non sono stati realizzati; o
-
-b.
-
-i costi dei provvedimenti realizzati non sono ancora stati fatturati all’Ufficio
-federale dell’ambiente.53
-
-3 La prima domanda di cui all’articolo 22 deve contenere informazioni sui sussidi per
-
-i progetti di risanamento delle strade assegnati secondo il diritto anteriore.
-Art. 4954
-
-50
-51
 52
-
 53
 54
+55
 
 Nuovo testo giusta il n. I dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006
 (RU 2006 3693).
 Abrogato dal n. I dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3223).
-Introdotto dal n. I dell’O del 1° set. 2004 (RU 2004 4167). Nuovo testo giusta il n. I 14
-dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della
-ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008
-(RU 2007 5823).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3223).
+Introdotto dal n. I dell’O del 1° set. 2004 (RU 2004 4167). Abrogato dal n. I dell’O del
+21 feb. 2018, con effetto dal 1° apr. 2018 (RU 2018 965).
 Abrogato dal n. IV 31 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
@@ -1502,17 +1483,7 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Protezione dell’equilibrio ecologico
 
-Sezione 3: Entrata in vigore
-Art. 50
-La presente ordinanza entra in vigore il 1° aprile 1987.
-
-22
-
-814.41
-
-Inquinamento fonico. O
-
-Allegato 155
+Allegato 156
 (art. 10 cpv. 1 e 15 cpv. 1)
 
 Esigenze per l’isolamento acustico delle finestre
@@ -1541,26 +1512,27 @@ adeguata le esigenze di cui ai capoversi 1 e 2.
 adattamento allo spettro C o Ctr sono determinati secondo le regole riconosciute,
 segnatamente quelle delle norme ISO 140 e ISO 717 dell’Organizzazione internazionale di normalizzazione.
 5 Il termine di adattamento allo spettro Ctr vale per il rumore prevalentemente a bassa
+
 frequenza, generato in particolare da strade con limiti di velocità fino a 80 km/h e da
 aerodromi. Il termine di adattamento allo spettro C vale per il rumore prevalentemente
 ad alta frequenza, generato in particolare da strade con limiti di velocità superiori a
 80 km/h e da impianti ferroviari.
+
 6 L’autorità esecutiva può prevedere l’installazione di ventilatori insonorizzati per le
 
 camere da letto.
 
-55
+56
+
+22
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006
 (RU 2006 3693).
 
-23
+Inquinamento fonico. O
 
 814.41
-
-Protezione dell’equilibrio ecologico
-
-Allegato 256
+Allegato 257
 (art. 38 cpv. 3)
 
 Esigenze relative ai metodi di calcolo e agli strumenti di misura
@@ -1597,22 +1569,22 @@ calcolo adeguati in base allo stato della tecnica.
 
 Strumenti di misura
 
-Agli strumenti di misurazione utilizzati per misurare le immissioni foniche si applicano i requisiti previsti nell’ordinanza del 15 febbraio 2006 57 sugli strumenti di
+Agli strumenti di misurazione utilizzati per misurare le immissioni foniche si applicano i requisiti previsti nell’ordinanza del 15 febbraio 2006 58 sugli strumenti di
 misurazione e nelle relative prescrizioni esecutive del Dipartimento federale di
 giustizia e polizia.
 
-56
 57
-
-24
+58
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 23 ago. 2006 (RU 2006 3693). Aggiornato dal n.
 II cpv. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
 RS 941.210
 
+23
+
 814.41
 
-Inquinamento fonico. O
+Protezione dell’equilibrio ecologico
 
 Allegato 3
 (art. 40 cpv. 1)
@@ -1716,13 +1688,13 @@ Lr2 = Leq,b + K2
 
 diurno e notturno, supponendo la carreggiata asciutta.
 
-25
+24
 
 814.41
 
-32
+Inquinamento fonico. O
 
-Protezione dell’equilibrio ecologico
+32
 
 Traffico medio diurno e notturno
 
@@ -1744,8 +1716,8 @@ l’orario o secondo le necessità, comprese le corse di servizio.
 
 33
 
-Determinazione del traffico medio diurno e notturno
-dei veicoli a motore
+Determinazione del traffico medio diurno e notturno dei veicoli a
+motore
 
 1 Il traffico medio diurno e notturno (Nt e Nn) e i volumi di traffico parziali (Nt1, Nt2,
 
@@ -1794,13 +1766,9 @@ nificazione del traffico.
 
 34
 
-Determinazione del traffico medio diurno e notturno
-dei treni
+Determinazione del traffico medio diurno e notturno dei treni
 
 Il traffico medio diurno e notturno dei treni è determinato nel modo seguente:
-
-26
-
 a.
 
 nel caso di impianti ferroviari esistenti, in base all’orario e ai dati sul traffico;
@@ -1809,48 +1777,33 @@ b.
 
 nel caso di impianti ferroviari costruendi o modificandi, sulla base delle previsioni sullo sviluppo del traffico.
 
+25
+
 814.41
 
-Inquinamento fonico. O
-
 35
+
+Protezione dell’equilibrio ecologico
 
 Correzioni del livello
 
 1 La correzione del livello K1 per il rumore dei veicoli a motore è calcolata in base al
 
 traffico medio diurno e notturno con la formula seguente:
-K1
-K1
-K1
-
-=
-=
-=
-
-–5
-10  log(N/100)
-0
-
-per
-per 31,6 
-per
-
-N  31,6
-N  100
-N  100
-
+K1 = –5 per N < 31,6
+K1 = 10  log (N/100) per 31,6 ≤ N ≤ 100
+K1 = 0 per N  100
 Dove N rappresenta il traffico orario dei veicoli a motore Nt o Nn.
 2 La correzione del livello K2 per il rumore dei treni è uguale a – 5. Se il treno produce
 
 rumori stridenti, frequenti e nettamente percettibili, la correzione del livello K2 è
 uguale a 0.
 
-27
+26
 
 814.41
 
-Protezione dell’equilibrio ecologico
+Inquinamento fonico. O
 
 Allegato 4
 (art. 40 cpv. 1)
@@ -1960,13 +1913,13 @@ Lr2 = Leq,r + K2
 
 diurno e notturno.
 
-28
+27
 
 814.41
 
-Inquinamento fonico. O
-
 32
+
+Protezione dell’equilibrio ecologico
 
 Esercizio medio diurno e notturno
 
@@ -1998,26 +1951,9 @@ Correzioni del livello
 1 La correzione del livello K1 per il rumore della circolazione dei treni è calcolata con
 
 la formula seguente:
-K1
-K1
-K1
-
-=
-=
-=
-
-–15
-10  log (N/250)
-5
-
-N  7,9
-N  79
-N  79
-
-per
-per 7,9 
-per
-
+K1 = –15 per N < 7,9
+K1 = 10  log (N/250) per 7,9 ≤ N ≤ 79
+K1 = 5 per N  79
 Dove N rappresenta il numero di treni in circolazione durante il giorno o la notte.
 2 La correzione del livello K2 per il rumore dell’esercizio di manovra tiene conto della
 
@@ -2028,6 +1964,8 @@ Udibilità dei fenomeni sonori
 Debole
 Netta
 Forte
+
+28
 
 Frequenza dei fenomeni sonori
 rara
@@ -2048,13 +1986,11 @@ frequente
 6
 8
 
-29
-
 814.41
 
-Protezione dell’equilibrio ecologico
+Inquinamento fonico. O
 
-Allegato 558
+Allegato 559
 (art. 40 cpv. 1)
 
 Valori limite d’esposizione al rumore degli aerodromi civili
@@ -2083,8 +2019,8 @@ dell’industria e delle arti e mestieri (Allegato 6 cifra 1).
 21
 
 Valori limite d’esposizione al rumore
-Valori limite d’esposizione in Lrk per il rumore
-del traffico di velivoli piccoli
+Valori limite d’esposizione in Lrk per il rumore del traffico di
+velivoli piccoli
 
 Grado di sensibilità
 (art. 43)
@@ -2121,24 +2057,24 @@ Lrk in dB(A)
 70
 75
 
-Valori limite d’esposizione in Lr per il rumore del traffico
-globale di velivoli piccoli e grandi
+Valori limite d’esposizione in Lr per il rumore del traffico globale
+di velivoli piccoli e grandi
 
 Oltre ai valori limite d’esposizione in Lrk, per il rumore del traffico globale sugli
 aerodromi civili sui quali circolano velivoli grandi valgono i valori limite d’esposizione seguenti:
 
-58
-
-30
+59
 
 Nuovo testo giusta il n. I dell’O del 30 mag. 2001 (RU 2001 1610). Aggiornato dal n. II cpv.
 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
 
+29
+
 814.41
 
-Inquinamento fonico. O
-
 221
+
+Protezione dell’equilibrio ecologico
 
 Valori limite d’esposizione in Lrt per il giorno (ore 6–22)
 
@@ -2177,9 +2113,8 @@ Lrt in dB(A)
 70
 75
 
-Valori limite d’esposizione in Lrn per la prima
-(ore 22–23), la seconda (ore 23–24) e l’ultima ora
-della notte (ore 5–6)
+Valori limite d’esposizione in Lrn per la prima (ore 22–23), la
+seconda (ore 23–24) e l’ultima ora della notte (ore 5–6)
 
 Grado di sensibilità
 (art. 43)
@@ -2231,6 +2166,8 @@ II
 III
 IV
 
+30
+
 Valore di pianificazione
 
 Valore limite d’immissione Valore d’allarme
@@ -2256,16 +2193,14 @@ L max in dB(A)
 90
 95
 
-31
-
-814.41
+Inquinamento fonico. O
 
 3
 
-Protezione dell’equilibrio ecologico
+814.41
 
-Determinazione del livello di valutazione Lrk
-per il rumore del traffico di velivoli piccoli
+Determinazione del livello di valutazione Lrk per il rumore del
+traffico di velivoli piccoli
 Principi
 
 31
@@ -2284,8 +2219,7 @@ voli piccoli. Le manovre di riattaccata contano come due movimenti di volo.
 
 32
 
-Numero di movimenti di volo n per gli aerodromi
-civili esistenti
+Numero di movimenti di volo n per gli aerodromi civili esistenti
 
 Per gli aerodromi civili esistenti, il numero di movimenti di volo n è calcolato nel
 modo seguente:
@@ -2311,8 +2245,7 @@ secondo la formula seguente:
 
 n = (N1 + N2)/24
 
-Numero di movimenti di volo n per gli aerodromi
-civili nuovi
+Numero di movimenti di volo n per gli aerodromi civili nuovi
 
 1 Per gli aerodromi civili che vengono costruiti o modificati, il numero di movimenti
 
@@ -2322,30 +2255,26 @@ di volo n è calcolato sulla base delle previsioni di sviluppo del traffico.
 annuo di movimenti di volo N previsti, secondo la formula seguente:
 n = (N  2,4)/(365  12)
 
-32
-
-814.41
-
-Inquinamento fonico. O
-
 34
 
 Correzioni del livello
 
 La correzione del livello K è calcolata a partire dal numero annuo di movimenti di
 volo N, secondo la formula seguente:
-K=0
-K = l0  log (N/15 000)
+K = 0 per N < 15 000
+K = l0  log (N/15 000) per N ≥ 15 000
+
+31
+
+814.41
 
 4
 41
 
-per N  15 000
-per N  15 000
+Protezione dell’equilibrio ecologico
 
 Determinazione del livello di valutazione Lr per il traffico
-globale sugli aerodromi civili con traffico di velivoli
-grandi
+globale sugli aerodromi civili con traffico di velivoli grandi
 Principi
 
 1 Per il rumore del traffico globale sugli aerodromi civili sui quali circolano velivoli
@@ -2381,13 +2310,7 @@ Attività aerea determinante
 
 (ore 5–6) sono computati nella seconda ora della notte (ore 23–24).
 
-33
-
-814.41
-
 5
-
-Protezione dell’equilibrio ecologico
 
 Determinazione del livello di rumore massimo medio L max per
 gli eliporti
@@ -2401,7 +2324,7 @@ livello di rumore massimo di un numero rappresentativo di sorvoli o di passaggi.
 
 essere effettuate con il sonometro regolato su «SLOW».
 
-34
+32
 
 L max devono
 
@@ -2514,7 +2437,7 @@ Notte
 
 Lr in dB (A)
 
-35
+33
 
 814.41
 
@@ -2540,20 +2463,18 @@ Lr,i = Leq,i + K1,i + K2,i + K3,i + 10  log (ti/to)
 dove
 
 Leq,i
-
-livello energetico medio di rumore, ponderato A, durante la fase
-di rumore i
-correzione del livello per la fase di rumore i;
-correzione del livello per la fase di rumore i;
-correzione del livello per la fase di rumore i;
-durata media giornaliera in minuti della fase di rumore i;
-720 minuti.
-
 K1,i
 K2,i
 K3,i
 ti
 to =
+
+livello energetico medio di rumore, ponderato A, durante la fase di rumore i
+correzione del livello per la fase di rumore i;
+correzione del livello per la fase di rumore i;
+correzione del livello per la fase di rumore i;
+durata media giornaliera in minuti della fase di rumore i;
+720 minuti.
 
 3 Le fasi di rumore sono i periodi durante i quali il livello sonoro e le componenti
 
@@ -2578,8 +2499,6 @@ Correzioni del livello
 
 1 La correzione del livello K1 è uguale a:
 
-36
-
 a.
 
 5, per il rumore ai sensi della cifra 1 capoverso 1 lettera a e b;
@@ -2596,13 +2515,13 @@ d.
 
 5 il giorno e 10 la notte, per il rumore ai sensi della cifra 1 capoverso 1 lettera e.
 
-Inquinamento fonico. O
-
-814.41
-
 2 La correzione del livello K2 tiene conto dell’udibilità della componente tonale del
 
 rumore sul luogo dell’immissione ed è uguale a:
+34
+
+Inquinamento fonico. O
+
 a.
 
 0, se la componente tonale non è udibile;
@@ -2618,6 +2537,8 @@ c.
 d.
 
 6, se la componente tonale è fortemente udibile.
+
+814.41
 
 3 La correzione del livello K3 tiene conto dell’udibilità della componente impulsiva
 
@@ -2638,13 +2559,13 @@ d.
 
 6, se la componente impulsiva è fortemente udibile.
 
-37
+35
 
 814.41
 
 Protezione dell’equilibrio ecologico
 
-Allegato 7 59
+Allegato 7 60
 (art. 40 cpv. 1)
 
 Valori limite d’esposizione al rumore degli impianti di tiro civili
@@ -2690,7 +2611,7 @@ altre armi da fuoco.
 
 3 Gli impianti di tiro civili sono considerati pubblici se vi vengono effettuati esercizi
 
-di tiro conformemente agli articoli 62 e 63 della legge militare del 3 febbraio 199560.
+di tiro conformemente agli articoli 62 e 63 della legge militare del 3 febbraio 199561.
 
 2
 
@@ -2698,11 +2619,6 @@ Valori limite d’esposizione al rumore
 
 Grado di sensibilità
 (art. 43)
-
-I
-II
-III
-IV
 
 Valore di pianifica- Valore limite
 zione
@@ -2715,6 +2631,11 @@ Lr in dB(A)
 Lr in dB(A)
 
 Lr in dB(A)
+
+I
+II
+III
+IV
 
 50
 55
@@ -2731,16 +2652,16 @@ Lr in dB(A)
 75
 80
 
-Per il rumore causato da impianti pubblici secondo la cifra 1 capoverso 4 nei quali le
+Per il rumore causato da impianti pubblici secondo la cifra 1 capoverso 3 nei quali le
 categorie di armi a o b presentano una correzione del livello Ki < -15 non si applica
 nessun valore d’allarme. Per tali impianti i provvedimenti d’isolamento acustico di
 cui all’articolo 15 non sono necessari. La correzione del livello Ki determinata è
 calcolata secondo la cifra 321.
-59
-
 60
 
-38
+61
+
+36
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006
 (RU 2006 3693). Aggiornato dal n. II cpv. 1 dell’O del 30 giu. 2010, in vigore dal
@@ -2826,7 +2747,7 @@ generali per categoria di armi, calcolato sulla media di tre anni.
 
 conto di tutti i tiri che si svolgono regolarmente nell’arco di tre anni.
 
-39
+37
 
 814.41
 
@@ -2856,13 +2777,13 @@ essere determinato mediante rilevamenti dell’attività di tiro.
 impianti di tiro siano di nuova costruzione o modificati, il numero di colpi M viene
 determinato sulla base di previsioni relative all’utilizzazione futura.
 
-40
+38
 
 814.41
 
 Inquinamento fonico. O
 
-Allegato 861
+Allegato 862
 (art. 40 cpv. 1)
 
 Valori limite d’esposizione al rumore degli aerodromi militari
@@ -2895,10 +2816,6 @@ di sensibilità
 Valore di pianifi- Valore limite
 cazione
 d’immissione
-
-Valore
-d’allarme
-
 Lrz in dB(A)
 
 Lr in dB(A)
@@ -2927,19 +2844,22 @@ IV
 
 22
 
+Valore
+d’allarme
+
 Valori limite d’esposizione in Lrz
 
 Per il rumore del traffico aereo civile degli aerodromi militari, oltre ai valori limite
 d’esposizione in Lr valgono i valori limite d’esposizione in Lr giusta l’allegato 5, qui
 di seguito denominati Lrz.
 
-61
+62
 
 Introdotto dal n. II dell’O del 27 giu. 1995 (RU 1995 3694). Aggiornato giusta i n. II cpv. 2
 delle O del 12 apr. 2000 (RU 2000 1388) e del 23 ago. 2006, in vigore dal 1° nov. 2006
 (RU 2006 3693).
 
-41
+39
 
 814.41
 
@@ -2981,8 +2901,7 @@ movimenti di volo.
 
 32
 
-Numero di movimenti di volo nj e np per gli
-aerodromi militari
+Numero di movimenti di volo nj e np per gli aerodromi militari
 
 1 Per gli aerodromi militari esistenti, i numeri di movimenti di volo nj e np si calcolano
 
@@ -3007,13 +2926,13 @@ np = Mp/(12 · 130)
 
 e np si calcolano sulla base delle previsioni di sviluppo del traffico.
 
-42
-
-814.41
+40
 
 Inquinamento fonico. O
 
 33
+
+814.41
 
 Correzione del livello
 
@@ -3022,28 +2941,21 @@ Correzione del livello
 
 volo di velivoli a reazione Nj, secondo la formula seguente:
 
-K1 = 0
-K1 = 10 · log (Nj/15 000)
-
-per Nj  15 000
-per Nj  15 000
-
+K1 = 0 per Nj ˂ 15 000
+K1 = 10 log (Nj/15 000) per Nj ≥ 15 000
 3 La correzione del livello K2 si calcola a partire dal numero annuo di movimenti di
 volo di velivoli ad elica Np, secondo la formula seguente:
 
-K2 = 0
-K2 = 10 · log (Np/15 000)
+K2 = 0 per Np ˂ 15 000
+K2 = 10 log (Np/15 000) per Np ≥ 15 000
 
-per Np  15 000
-per Np  15 000
-
-43
+41
 
 814.41
 
 Protezione dell’equilibrio ecologico
 
-Allegato 962
+Allegato 963
 (art. 40 cpv. 1)
 
 Valori limite d’esposizione al rumore su piazze d’armi, di tiro e
@@ -3081,9 +2993,9 @@ II
 III
 IV
 
-62
+63
 
-44
+42
 
 Valore di
 pianificazione
@@ -3148,8 +3060,8 @@ tempo di valutazione in secondi =
 
 LAE1
 
-livello dei fenomeni sonori di tutti gli eventi di tiro nel corso di un anno
-dal lunedì al venerdì, dalle ore 7 alle 19;
+livello dei fenomeni sonori di tutti gli eventi di tiro nel corso di un anno dal
+lunedì al venerdì, dalle ore 7 alle 19;
 
 LAE2
 
@@ -3177,10 +3089,10 @@ essere determinato mediante rilevamenti sull’arco di tre anni.
 sufficienti sul numero di colpi o qualora tali impianti siano di nuova costruzione o
 modificati, il numero di colpi è determinato sulla base di previsioni relative all’utilizzazione futura.
 
-45
+43
 
 814.41
 
-46
+44
 
 Protezione dell’equilibrio ecologico
