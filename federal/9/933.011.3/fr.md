@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordonnance de l'OFCL du 10 septembre 2014 sur la désignation d'actes d'exécution et d'actes délégués européens concernant les produits de construction"
 lang: "fr"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20171115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20171115-fr-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20180401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFCL
 sur la désignation d’actes d’exécution et d’actes délégués
 européens concernant les produits de construction
-du 10 septembre 2014 (Etat le 15 novembre 2017)
+du 10 septembre 2014 (Etat le 1er avril 2018)
 
 L’Office fédéral des constructions et de la logistique (OFCL),
 après avoir consulté le Secrétariat d’État à l’économie et la Commission fédérale
@@ -84,10 +84,10 @@ les produits de construction. O de l’OFCL
 Annexe 29
 (art. 1)
 
-Actes d’exécution et actes délégués de l’Union européenne fondés
-sur le règlement (UE) no 305/2011
-Les actes d’exécution suivants constituent des dispositions d’exécution au sens de
-l’art. 35, al. 3, LPCo10.
+Actes d’exécution et actes délégués de l’Union européenne
+fondés sur le règlement (UE) no 305/2011
+Les actes suivants constituent des dispositions d’exécution au sens de l’art. 35, al. 3,
+LPCo10.
 Catégorie
 
 Acte de l’Union européenne
@@ -136,13 +136,45 @@ niveau ou une certaine classe
 de performance sans essais
 (art. 3, let. b, OPCo)
 
+Règlement délégué (UE) 2017/2293 de la Commission du
+3 août 2017 énonçant les conditions de classification, sans
+essais, des produits en bois lamellé croisé relevant de la
+norme harmonisée EN 16351 et des produits en lamibois
+(LVL) relevant de la norme harmonisée EN 14374,
+en ce qui concerne leur réaction au feu, JO L 329 du
+13.12. 2017, p. 1.
+
+Conditions dans lesquelles
+un produit de construction est
+présumé atteindre un certain
+niveau ou une certaine classe
+de performance sans essais
+(art. 3, let. b, OPCo)
+
 Règlement délégué (UE) 2017/1228 de la Commission du
 20 mars 2017 relatif aux conditions de classification, sans
 essais, des enduits extérieurs et intérieurs à base de liants
 organiques couverts par la norme harmonisée EN 15824 et
-des mortiers d’enduit couverts par la norme harmonisée EN
-998-1 en ce qui concerne leur réaction au feu, JO L 177 du
-8.7.2017, p. 4.
+des mortiers d’enduit couverts par la norme harmonisée
+EN 998-1 en ce qui concerne leur réaction au feu, JO L 177
+du 8.7.2017, p. 4.
+
+9
+10
+
+Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 28 fév. 2018,
+en vigueur depuis le 1er avr. 2018 (RO 2018 1113).
+RS 933.0
+
+3
+
+933.011.3
+
+Industrie de la construction
+
+Catégorie
+
+Acte de l’Union européenne
 
 Conditions dans lesquelles
 un produit de construction est
@@ -158,23 +190,6 @@ norme harmonisée EN 14080 et des produits en bois massif
 de structure à entures multiples relevant de la norme harmonisée EN 15497 en ce qui concerne leur réaction au feu
 et modifiant la décision 2005/610/CE, JO L 177 du
 8.7.2017, p. 1.
-
-9
-10
-
-Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 13 oct. 2017,
-en vigueur depuis le 15 nov. 2017 (RO 2017 5873).
-RS 933.0
-
-3
-
-933.011.3
-
-Industrie de la construction
-
-Catégorie
-
-Acte de l’Union européenne
 
 Conditions dans lesquelles
 un produit de construction est
@@ -223,14 +238,18 @@ revêtement des murs et plafonds, JO L 349 du 5.12.2014,
 p. 25.
 
 Systèmes d’évaluation et de
-Décision déléguée (UE) 2015/1959 de la Commission du
 vérification de la constance des
-1er juillet 2015 relative aux systèmes applicables pour
 performances applicables à un
-l’évaluation et la vérification de la constance des perforproduit de construction, à une
-mances des produits d’assainissement en vertu du règlefamille de produits de construction ment (UE) no 305/2011 du Parlement européen et du
-ou à une caractéristique essentielle Conseil, JO L 284 du 30.10.2015, p. 184.
+produit de construction, à une
+famille de produits de construction ou à une caractéristique
+essentielle
 (art. 4, al. 2, OPCo)
+
+Décision déléguée (UE) 2015/1959 de la Commission du
+1er juillet 2015 relative aux systèmes applicables pour
+l’évaluation et la vérification de la constance des performances des produits d’assainissement en vertu du règlement (UE) no 305/2011 du Parlement européen et du
+Conseil, JO L 284 du 30.10.2015, p. 184.
+
 Systèmes d’évaluation et
 de vérification de la constance
 des performances applicables
@@ -243,6 +262,17 @@ Décision déléguée (UE) 2015/1958 de la Commission du
 1er juillet 2015 relative aux systèmes applicables pour
 l’évaluation et la vérification de la constance des performances des géosynthétiques et des produits connexes en
 vertu du règlement (UE) no 305/2011 du Parlement européen et du Conseil, JO L 284 du 30.10.2015, p. 181.
+
+4
+
+Désignation d’actes d’exécution et d’actes délégués européens concernant
+les produits de construction. O de l’OFCL
+
+933.011.3
+
+Catégorie
+
+Acte de l’Union européenne
 
 Systèmes d’évaluation et
 de vérification de la constance
@@ -265,17 +295,6 @@ Règlement délégué (UE) no 157/2014 de la Commission
 du 30 octobre 2013 concernant les conditions de publication sur un site internet d’une déclaration des performances
 relative à des produits de construction, JO L 52 du
 21.2.2014, p. 1.
-
-4
-
-Désignation d’actes d’exécution et d’actes délégués européens concernant
-les produits de construction. O de l’OFCL
-
-933.011.3
-
-Catégorie
-
-Acte de l’Union européenne
 
 Format des évaluations techniques européennes
 (art. 20, al. 2, OPCo)

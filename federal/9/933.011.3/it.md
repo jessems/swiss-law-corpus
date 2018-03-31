@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordinanza dell'UFCL del 10 settembre 2014 sulla designazione di atti normativi d'esecuzione e atti normativi delegati europei relativi a prodotti da costruzione"
 lang: "it"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20171115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20171115-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ da costruzione
 
 933.011.3
 
-del 10 settembre 2014 (Stato 15 novembre 2017)
+del 10 settembre 2014 (Stato 1° aprile 2018)
 
 L’Ufficio federale delle costruzioni e della logistica (UFCL),
 previa consultazione della Segreteria di Stato dell’economia e della
@@ -88,16 +88,16 @@ Allegato 29
 
 Atti normativi d’esecuzione e atti normativi delegati
 dell’Unione europea secondo il regolamento (UE) n. 305/2011
-Gli atti normativi d’esecuzione qui appresso sono disposizioni d’esecuzione ai sensi
-dell’articolo 35 capoverso 3 LProdC10.
+Gli atti normativi qui appresso sono disposizioni d’esecuzione ai sensi dell’articolo
+35 capoverso 3 LProdC10.
 Categoria
 
 Atto normativo dell’Unione europea
 
-Definizione delle classi di
-prestazione in relazione alle
-caratteristiche essenziali di un
-prodotto da costruzione
+Definizione delle classi
+di prestazione in relazione
+alle caratteristiche essenziali
+di un prodotto da costruzione
 (art. 3 lett. a OProdC)
 
 Regolamento delegato (UE) 2017/1475 della Commissione,
@@ -115,10 +115,11 @@ di un prodotto da costruzione
 
 Regolamento delegato (UE) 2017/959 della Commissione,
 del 24 febbraio 2017, sulla classificazione dell’assestamento orizzontale e dell’assorbimento d’acqua a breve
-termine dei prodotti di cellulosa sfusa (LFCI) per isolamento termico realizzato in sito ai sensi della norma EN
-15101-1 in conformità del regolamento (UE) n. 305/2011
-del Parlamento europeo e del Consiglio, GU L 145
-dell’8.6.2017, pag. 1.
+termine dei prodotti di cellulosa sfusa (LFCI) per
+isolamento termico realizzato in sito ai sensi della norma
+EN 15101-1 in conformità del regolamento (UE)
+n. 305/2011 del Parlamento europeo e del Consiglio,
+GU L 145 dell’8.6.2017, pag. 1.
 
 Definizione delle classi
 di prestazione in relazione
@@ -138,12 +139,42 @@ in determinati livelli o classi
 di prestazione
 (art. 3 lett. b OProdC)
 
+Regolamento delegato (UE) 2016/364 della Commissione,
+del 3 agosto 2017, relativo alle condizioni di classificazione, senza prove, dei prodotti in legno lamellare a strati
+incrociati contemplati dalla norma armonizzata EN 16351 e
+dei prodotti in LVL contemplati dalla norma armonizzata
+EN 14374 riguardo alla loro reazione al fuoco, GU L 329
+del 13.12.2017, pag. 1.
+
+Classificazione di prodotti
+da costruzione senza prove
+in determinati livelli o classi
+di prestazione
+(art. 3 lett. b OProdC)
+
 Regolamento delegato (UE) 2017/1228 della Commissione,
-del 20 marzo 2017, relativo alle condizioni di classificazione, senza prove, degli intonaci esterni ed interni a base di
-leganti organici contemplati dalla norma armonizzata EN
-15824 e delle malte per intonaci contemplate dalla norma
-armonizzata EN 998-1 per quanto riguarda la loro reazione
-al fuoco, GU L 177 dell’8.7.2017, pag. 4.
+del 20 marzo 2017, relativo alle condizioni di classificazione, senza prove, degli intonaci esterni ed interni a base
+di leganti organici contemplati dalla norma armonizzata
+EN 15824 e delle malte per intonaci contemplate dalla
+norma armonizzata EN 998-1 per quanto riguarda la loro
+reazione al fuoco, GU L 177 dell’8.7.2017, pag. 4.
+
+9
+10
+
+Originario all. Nuovo testo giusta il n. I dell’O dell’UFCL del 28 feb. 2018, in vigore dal
+1° apr. 2018 (RU 2018 1113).
+RS 933.0
+
+3
+
+933.011.3
+
+Edilizia
+
+Categoria
+
+Atto normativo dell’Unione europea
 
 Classificazione di prodotti
 da costruzione senza prove
@@ -157,23 +188,6 @@ contemplati dalla norma armonizzata EN 14080 e dei
 prodotti di legno massiccio strutturale giuntato a dita
 contemplati dalla norma armonizzata EN 15497 per quanto
 riguarda la loro reazione al fuoco, e che modifica la decisione 2005/610/CE, GU L 177 dell’8.7.2017, pag. 1.
-
-9
-10
-
-Originario all. Nuovo testo giusta il n. I dell’O dell’UFCL del 13 ott. 2017, in vigore dal
-15 nov. 2017 (RU 2017 5873).
-RS 933.0
-
-3
-
-933.011.3
-
-Edilizia
-
-Categoria
-
-Atto normativo dell’Unione europea
 
 Classificazione di prodotti
 da costruzione senza prove
@@ -246,6 +260,17 @@ dei prodotti geosintetici e dei prodotti correlati a norma
 del regolamento (UE) n. 305/2011 del Parlamento europeo
 e del Consiglio, GU L 284 del 30.10.2015, pag. 181.
 
+4
+
+Designazione di atti normativi d’esecuzione e atti normativi delegati europei
+relativi a prodotti da costruzione. O dell’UFCL
+
+933.011.3
+
+Categoria
+
+Atto normativo dell’Unione europea
+
 Definizione dei sistemi
 di valutazione e verifica della
 costanza della prestazione
@@ -262,17 +287,6 @@ valutazione e la verifica della costanza della prestazione
 dei condotti e dei tubi di ventilazione dell’aria a norma
 del regolamento (UE) n. 305/2011 del Parlamento europeo
 e del Consiglio, GU L 282 del 28.10.2015, pag. 34.
-
-4
-
-Designazione di atti normativi d’esecuzione e atti normativi delegati europei
-relativi a prodotti da costruzione. O dell’UFCL
-
-933.011.3
-
-Categoria
-
-Atto normativo dell’Unione europea
 
 Condizioni per la messa a
 disposizione della dichiarazione
