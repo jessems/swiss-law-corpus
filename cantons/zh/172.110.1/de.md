@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/172.110.1-088.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/172.110.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -631,10 +631,17 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 
 | Nr. | Erlass | Norm | Ausgabenkompetenz (in Franken) |
 |---|---|---|---|
+| LS 131.1<sup>[^25]</sup> | Gemeindegesetz |  |  |
+| – Beitrag an die Projektkosten | § 156 | unbegrenzt |  |
+| – Zusammenschlussbeitrag | § 157 | unbegrenzt |  |
+| – Entschuldungsbeitrag | § 158 | unbegrenzt |  |
+| –Beitrag zum Ausgleich von Einbussen beim Finanzausgleich | § 159 | unbegrenzt |  |
 | LS 132.1<sup>[^4]</sup> | Finanzausgleichsgesetz – Ressourcenzuschuss | § 12 | unbegrenzt |
-|  | – Demografischer Sonderlastenausgleich | § 19 | unbegrenzt |
-|  | – Geografisch-topografischer Sonderlastenausgleich – Individueller Sonderlastenausgleich – Zentrumslastenausgleich | § 22 § 25 §§ 29 und 30 | unbegrenzt unbegrenzt unbegrenzt |
-|  | – Übergangsausgleich | § 37 | unbegrenzt |
+| – Demografischer Sonderlastenausgleich | § 19 | unbegrenzt |  |
+| – Geografisch-topografischer Sonderlastenausgleich | § 22 | unbegrenzt |  |
+| – Individueller Sonderlastenausgleich | § 25 | unbegrenzt |  |
+| – Zentrumslastenausgleich | §§ 29 und 30 | unbegrenzt |  |
+| – Übergangsausgleich | § 37 | unbegrenzt |  |
 | LS 161<sup>[^8]</sup> | Gesetz über die politischen Rechte – Druck von Wahl- und Abstimmungsunterlagen | §§ 60 ff.; § 95 | – einmalig bis 1 Mio. – wiederkehrend bis 200 000 |
 | SR 312.0 | Schweizerische Strafprozessordnung – Kosten einer Strafuntersuchung | Art. 299 ff.; Art. 308 ff. | unbegrenzt |
 | LS 331 | Straf- und Justizvollzugsgesetz – Kosten des Vollzugs einer strafrechtlichen Sanktion gegenüber einer erwachsenen Person – Kosten des Vollzugs von Schutzmassnahmen und Strafen gemäss Jugendstrafrecht | §§ 14 ff. §§ 33 ff. | unbegrenzt unbegrenzt |
@@ -665,4 +672,5 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 [^22]: SR 943.03.
 [^23]: Aufgehoben durch Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In Kraft seit 1. August 2014.
 [^24]: SR 211.112.2.
-[^25]: Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
+[^25]: Eingefügt durch Vfg. vom 19. Januar 2018 (OS 73, 145; ABl 2018-02-02). In Kraft seit 1. April 2018.
+[^26]: Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
