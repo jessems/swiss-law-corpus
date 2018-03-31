@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321"
 title: "Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/126592/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/126598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22625"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG)
-vom 28.03.2006 (Stand 01.01.2014)
+vom 28.03.2006 (Stand 01.04.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 93 Absätze 2 und 3 der Kantonsverfassung 1),
@@ -32,11 +32,16 @@ Für jeden Verwaltungskreis wählen die Stimmberechtigten eine Regierungsstattha
 Art. 2
 Wählbarkeitsvoraussetzungen
 1
-Wählbar ist jede in eidgenössischen Angelegenheiten stimmberechtigte Person.
+Wählbar ist jede in eidgenössischen Angelegenheiten stimmberechtigte Person, die das ordentliche Pensionierungsalter bei Amtsantritt noch nicht erreicht
+hat. *
 Art. 2a *
 Amtsdauer
 1
 Die Amtsdauer der Regierungsstatthalterinnen und Regierungsstatthalter beträgt vier Jahre. Beginn und Ende werden durch Beschluss des Regierungsrates festgelegt.
+2
+
+Die Regierungsstatthalterin oder der Regierungsstatthalter kann nach Erreichen des ordentlichen Pensionierungsalters längstens bis zum Ablauf der
+Amtsdauer im Amt bleiben. *
 Art. 3
 Amts- und Wohnsitz
 1
@@ -45,11 +50,6 @@ den Ort.
 2
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter wohnt im Verwaltungskreis.
-Art. 4
-Stellvertretung
-1
-Der Regierungsrat regelt die Stellvertretung der Regierungsstatthalterinnen
-und Regierungsstatthalter durch Verordnung.
 1)
 
 BSG 101.1
@@ -60,11 +60,16 @@ BSG 101.1
 
 2
 
+Art. 4
+Stellvertretung
+1
+Der Regierungsrat regelt die Stellvertretung der Regierungsstatthalterinnen
+und Regierungsstatthalter durch Verordnung.
 Art. 5
 Ablehnung und Ausstand
 1
 Für die Zuständigkeit bei Ablehnung und Ausstand gelten die Bestimmungen
-von Artikel 9 Absatz 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG2)).
+von Artikel 9 Absatz 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)).
 
 2 Geschäftsleitung, Aufsicht, Ausbildung, Berichterstattung *
 Art. 6 *
@@ -92,13 +97,7 @@ Aufsicht
 Der Regierungsrat übt durch die Justiz-, Gemeinde- und Kirchendirektion die
 Aufsicht über die administrative, organisatorische und fachliche Führung der
 Regierungsstatthalterinnen und Regierungsstatthalter aus. Er legt eine Einsatzstrategie als Führungsinstrument fest.
-2
-
-Die Justiz-, Gemeinde- und Kirchendirektion schliesst mit der Geschäftsleitung eine Leistungsvereinbarung ab.
-3
-
-Sie kann den Regierungsstatthalterinnen und Regierungsstatthaltern verbindliche generelle Weisungen erteilen.
-2)
+1)
 
 BSG 155.21
 
@@ -106,6 +105,12 @@ BSG 155.21
 
 152.321
 
+2
+
+Die Justiz-, Gemeinde- und Kirchendirektion schliesst mit der Geschäftsleitung eine Leistungsvereinbarung ab.
+3
+
+Sie kann den Regierungsstatthalterinnen und Regierungsstatthaltern verbindliche generelle Weisungen erteilen.
 Art. 7
 Ausbildung
 1
@@ -167,6 +172,43 @@ oder zu beseitigen.
 Sie oder er kann dabei die Unterstützung der Polizeiorgane des Kantons und
 der Gemeinden, der Feuerwehr und des Zivilschutzes anfordern. Bei Bedarf
 können weitere personelle oder materielle Mittel zur Verfügung gestellt werden.
+Art. 11a * Bekämpfung der häuslichen Gewalt
+1
+Im Bereich der Bekämpfung der häuslichen Gewalt kann die Regierungsstatthalterin oder der Regierungsstatthalter namentlich
+a
+
+die mutmasslich gewaltausübende Person zu einem Gespräch vorladen
+oder nötigenfalls polizeilich vorführen lassen,
+b
+der mutmasslich gewaltausübenden Person den Besuch eines Programms oder andere Massnahmen zur Verhinderung von häuslicher
+Gewalt empfehlen,
+c
+die mutmasslich gewaltausübende Person an eine geeignete Fachstelle
+weiterverweisen.
+2
+Die Regierungsstatthalterinnen und Regierungsstatthalter schliessen mit der
+Staatsanwaltschaft, den Kindes- und Erwachsenenschutzbehörden, den Migrationsbehörden sowie nötigenfalls mit weiteren Behörden, denen Aufgaben zur
+Bekämpfung häuslicher Gewalt zugewiesen sind, Zusammenarbeitsvereinbarungen ab. Darin sind namentlich die Schnittstellenbereiche der Zusammenarbeit sowie der gegenseitige Informationsaustausch zu regeln.
+3
+
+Zwischen den Regierungsstatthalterinnen und den Regierungsstatthaltern
+und den in Absatz 2 genannten Behörden, der Kantonspolizei und den zuständigen Fachstellen können Personendaten, einschliesslich besonders schützenswerter Personendaten, übermittelt werden, soweit dies für die Erfüllung
+der gesetzlichen Aufgaben der beteiligten Behörden und Fachstellen zwingend
+erforderlich ist.
+4
+
+Das Verfahren zur Vorladung und Vorführung richtet sich sinngemäss nach
+den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober
+2007 (Strafprozessordnung, StPO)1).
+
+1)
+
+SR 312.0
+
+5
+
+152.321
+
 Art. 12
 Vollstreckung, Amts- und Rechtshilfe
 1
@@ -196,11 +238,6 @@ Regierungsstatthalterinnen und Regierungsstatthalter endet mit dem Inkrafttreten
 2
 
 Die Regierungsstatthalterinnen und Regierungsstatthalter der Verwaltungskreise werden auf diesen Zeitpunkt hin nach neuem Recht gewählt.
-
-5
-
-152.321
-
 Art. 16
 Stellenaufhebungen
 1
@@ -210,127 +247,155 @@ Art. 17
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
-Publikationsgesetz vom 18. Januar 1993 (PuG1))
-Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)2)
-Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz;
-GRG3))
-4. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz; OrG4))
-5. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 5))
-6. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
-Zivil- und Strafsachen (GOG6))
-7. Gemeindegesetz vom 16. März 1998 (GG7))
-8. Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches (EG ZGB8))
-9. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG 9))
-10. Gesetz vom 21. Juni 1995 über das bäuerliche Boden- und Pachtrecht
-(BPG10))
-11. Einführungsgesetz vom 25. September 1988 zum Bundesgesetz vom 16.
-Dezember 1983 über den Erwerb von Grundstücken durch Personen im
-Ausland (EG BewG11))
-12. Gesetz vom 18. März 1992 betreffend die Handänderungs- und Pfandrechtssteuern (HPG12))
 1.
 2.
-3.
-
 1)
-
-BSG 103.1
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-3)
-Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
-4)
-BSG 152.01
-5)
-BSG 155.21
-6)
-Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
-Staatsanwaltschaft; BSG 161.1
-7)
-BSG 170.11
-8)
-BSG 211.1
-9)
-Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
-10)
-BSG 215.124.1
-11)
-BSG 215.126.1
-12)
-BSG 215.326.2
 2)
 
+Publikationsgesetz vom 18. Januar 1993 (PuG1))
+Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)2)
+BSG 103.1
+Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+
 152.321
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+1)
 
 6
 
-13. Gesetz vom 15. Januar 1996 über die amtliche Vermessung (AVG 1))
-14. Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO 2))
-15. Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG 3))
-16. Gesetz vom 15. März 1995 über das Strafverfahren (StrV 4))
-17. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
-(SMVG5))
-18. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 6)
-19. Gesetz vom 8. September 1999 über die Denkmalpflege (Denkmalpflegegesetz; DPG 7))
-20. Kantonales Bevölkerungs- und Zivilschutzgesetz vom 24. Juni 2004
-(KBZG8))
-21. Polizeigesetz vom 8. Juni 1997 (PolG9))
-22. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen10)
-23. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG11))
-24. Gesetz vom 3. Oktober 1965 über die Enteignung 12)
-25. Baugesetz vom 9. Juni 1985 (BauG 13))
-26. Gesetz vom 14. Februar 1989 über Gewässerunterhalt und Wasserbau
-(Wasserbaugesetz; WBG14))
-27. Gesundheitsgesetz vom 2. Dezember 1984 (GesG15))
-28. Gesetz vom 4. November 1992 über die Arbeit, Betriebe und Anlagen
-(ABAG16))
-1)
+Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz;
+GRG1))
+Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
+und der Verwaltung (Organisationsgesetz; OrG2))
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 3))
+Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
+Zivil- und Strafsachen (GOG4))
+Gemeindegesetz vom 16. März 1998 (GG5))
+Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches (EG ZGB6))
+Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG 7))
+Gesetz vom 21. Juni 1995 über das bäuerliche Boden- und Pachtrecht
+(BPG8))
+Einführungsgesetz vom 25. September 1988 zum Bundesgesetz vom 16.
+Dezember 1983 über den Erwerb von Grundstücken durch Personen im
+Ausland (EG BewG9))
+Gesetz vom 18. März 1992 betreffend die Handänderungs- und Pfandrechtssteuern (HPG10))
+Gesetz vom 15. Januar 1996 über die amtliche Vermessung (AVG 11))
+Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO 12))
+Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG 13))
+Gesetz vom 15. März 1995 über das Strafverfahren (StrV 14))
 
-BSG 215.341
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
+Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
+BSG 152.01
 3)
-BSG 281.1
+BSG 155.21
 4)
+Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1
+5)
+BSG 170.11
+6)
+BSG 211.1
+7)
+Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
+8)
+BSG 215.124.1
+9)
+BSG 215.126.1
+10)
+BSG 215.326.2
+11)
+BSG 215.341
+12)
 Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
 zur Jugendstrafprozessordnung; BSG 271.1
-5)
-BSG 341.1
-6)
-BSG 410.11
-7)
-BSG 426.41
-8)
-BSG 521.1
-9)
-BSG 551.1
-10)
-BSG 555.1
-11)
-BSG 620.0
-12)
-BSG 711.0
 13)
-BSG 721.0
+BSG 281.1
 14)
-BSG 751.11
-15)
-BSG 811.01
-16)
-BSG 832.01
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
 2)
 
 7
 
 152.321
 
-29. Gesetz vom 7. Februar 1978 über die Einigungsämter1)
-30. Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG2))
-31. Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG 3))
-32. Fischereigesetz vom 21. Juni 1995 (FiG4))
-33. Gesetz vom 4. November 1992 über Handel und Gewerbe (HGG 5))
-34. Gastgewerbegesetz vom 11. November 1993 (GGG6))
-35. Lotteriegesetz vom 4. Mai 19937)
+17. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
+(SMVG1))
+18. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 2)
+19. Gesetz vom 8. September 1999 über die Denkmalpflege (Denkmalpflegegesetz; DPG 3))
+20. Kantonales Bevölkerungs- und Zivilschutzgesetz vom 24. Juni 2004
+(KBZG4))
+21. Polizeigesetz vom 8. Juni 1997 (PolG5))
+22. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen 6)
+23. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG7))
+24. Gesetz vom 3. Oktober 1965 über die Enteignung 8)
+25. Baugesetz vom 9. Juni 1985 (BauG 9))
+26. Gesetz vom 14. Februar 1989 über Gewässerunterhalt und Wasserbau
+(Wasserbaugesetz; WBG10))
+27. Gesundheitsgesetz vom 2. Dezember 1984 (GesG11))
+28. Gesetz vom 4. November 1992 über die Arbeit, Betriebe und Anlagen
+(ABAG12))
+29. Gesetz vom 7. Februar 1978 über die Einigungsämter13)
+30. Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG14))
+31. Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG 15))
+32. Fischereigesetz vom 21. Juni 1995 (FiG16))
+33. Gesetz vom 4. November 1992 über Handel und Gewerbe (HGG 17))
+1)
+
+BSG 341.1
+BSG 410.11
+3)
+BSG 426.41
+4)
+BSG 521.1
+5)
+BSG 551.1
+6)
+BSG 555.1
+7)
+BSG 620.0
+8)
+BSG 711.0
+9)
+BSG 721.0
+10)
+BSG 751.11
+11)
+BSG 811.01
+12)
+BSG 832.01
+13)
+BSG 833.21
+14)
+BSG 860.1
+15)
+BSG 871.11
+16)
+BSG 923.11
+17)
+BSG 930.1
+2)
+
+152.321
+
+8
+
+34. Gastgewerbegesetz vom 11. November 1993 (GGG18))
+35. Lotteriegesetz vom 4. Mai 19932)
 Art. 18
 Aufhebung eines Erlasses
 1
@@ -342,19 +407,9 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Bern, 28. März 2006
 
-1)
+18)
 2)
-3)
-4)
-5)
-6)
-7)
 
-BSG 833.21
-BSG 860.1
-BSG 871.11
-BSG 923.11
-BSG 930.1
 BSG 935.11
 BSG 935.52
 
@@ -362,9 +417,9 @@ Im Namen des Grossen Rates
 Der Präsident: Koch
 Der Vizestaatsschreiber: Krähenbühl
 
-152.321
+9
 
-8
+152.321
 
 RRB Nr. 2008 vom 3. Dezember 2008:
 Folgende Bestimmungen des Gesetzes vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG) treten am 1. Januar
@@ -383,9 +438,9 @@ Die folgenden am 28. März 2006 vom Grossen Rat beschlossenen Erlasse treten am 
 – Dekret über die Reform der dezentralen kantonalen Verwaltung (BAG 08–
 135): am 1. Januar 2010, soweit dieses nicht bereits mit Regierungsratsbeschluss Nr. 2008 vom 3. Dezember 2008 in Kraft gesetzt wurde.
 
-9
-
 152.321
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -395,6 +450,9 @@ Beschluss
 11.06.2009
 11.06.2009
 05.06.2012
+05.09.2017
+05.09.2017
+05.09.2017
 
 Inkrafttreten
 01.01.2009
@@ -403,6 +461,9 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2014
+01.04.2018
+01.04.2018
+01.04.2018
 
 Element
 Erlass
@@ -411,12 +472,18 @@ Art. 6
 Art. 6a
 Art. 6b
 Art. 2a
+Art. 2 Abs. 1
+Art. 2a Abs. 2
+Art. 11a
 
 Änderung
 Erstfassung
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -427,48 +494,66 @@ BAG-Fundstelle
 09-147
 09-147
 13-68
+18-015
+18-015
+18-015
+
+11
 
 152.321
-
-10
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
 Art. 2a
+Art. 2a Abs. 2
 Titel 2
 Art. 6
 Art. 6a
 Art. 6b
+Art. 11a
 
 Beschluss
 28.03.2006
+05.09.2017
 05.06.2012
+05.09.2017
 11.06.2009
 11.06.2009
 11.06.2009
 11.06.2009
+05.09.2017
 
 Inkrafttreten
 01.01.2009
+01.04.2018
 01.01.2014
+01.04.2018
 01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
+01.04.2018
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
 08-134
+18-015
 13-68
+18-015
 09-147
 09-147
 09-147
 09-147
+18-015
