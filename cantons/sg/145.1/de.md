@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.1"
 title: "Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/73709/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/73711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14587"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Vergütungen an Kommissionen und Experten der
 staatlichen Verwaltung
-vom 10. Februar 1970 (Stand 1. Januar 2018)
+vom 10. Februar 1970 (Stand 1. April 2018)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen*
-als Verordnung:1
+als Verordnung: 1
 
 I. Allgemeine Bestimmungen
 Art. 1*
@@ -30,15 +30,16 @@ Art. 1*
 Geltungsbereich
 
 Diese Verordnung regelt die Vergütungen an Kommissionen und Experten der
-staatlichen Verwaltung, soweit nicht die Regierung in anderen Verordnungen oder
-von Fall zu Fall besondere Regelungen trifft.
+staatlichen Verwaltung, soweit nicht die Regierung in anderen Verordnungen
+oder von Fall zu Fall besondere Regelungen trif.
 1
 
 Bestehen besondere Verordnungen der Regierung, so wird diese Verordnung ergänzend angewendet.
 2
 
-Kommissionsmitglieder und Experten, die vom Staate fest besoldet sind, beziehen nur dann Vergütungen gemäss dieser Verordnung, wenn die Kommissionsund Expertentätigkeit nicht zu den Obliegenheiten ihres Amtes gehört. 2 Keine Vergütung wird ausbezahlt, wenn die entsprechende Tätigkeit im wesentlichen in die
-Arbeitszeit fällt. In Zweifelsfällen verfügt das zuständige Departement im Einvernehmen mit dem Personalamt.
+Kommissionsmitglieder und Experten, die vom Staate fest besoldet sind, beziehen nur dann Vergütungen gemäss dieser Verordnung, wenn die Kommissionsund Expertentätigkeit nicht zu den Obliegenheiten ihres Amtes gehört. 2 Keine
+Vergütung wird ausbezahlt, wenn die entsprechende Tätigkeit im wesentlichen in
+die Arbeitszeit fällt. In Zweifelsfällen verfügt das zuständige Departement im Ein vernehmen mit dem Personalamt.
 3
 
 Art. 2*
@@ -97,17 +98,20 @@ Es werden vergütet:
 a) ein volles Taggeld für einen Zeitaufwand von fünf und mehr Stunden;
 b) ein halbes Taggeld für einen Zeitaufwand von zwei bis fünf Stunden;
 c) ein Viertel eines Taggeldes für einen Zeitaufwand von weniger als zwei Stunden;
-d) ein Fünftel eines Taggeldes bei Entschädigung nach Stunden.
+d) ein Fünfel eines Taggeldes bei Entschädigung nach Stunden.
 2
 
 Art. 5*
 
 Vergütung bei Verdienstausfall
 
-Führt die Kommissions- oder Expertentätigkeit zu einem erheblichen Verdienstausfall, so kann das zuständige Departement im Einvernehmen mit dem Personalamt das Taggeld oder die Stundenentschädigung bis zum dreifachen Ansatz anheben.
+Führt die Kommissions- oder Expertentätigkeit zu einem erheblichen Verdienstausfall, so kann das zuständige Departement im Einvernehmen mit dem
+Personalamt das Taggeld oder die Stundenentschädigung bis zum dreifachen Ansatz anheben.
 1
 
-Kommissionsmitglieder, die der SIA-Tarifordnung unterstehen und die wegen ihrer Ingenieur- oder Architekturkenntnisse beigezogen werden, können im Einvernehmen mit dem Personalamt ausnahmsweise nach SIA-Normen entschädigt werden.
+Kommissionsmitglieder, die der SIA-Tarifordnung unterstehen und die wegen
+ihrer Ingenieur- oder Architekturkenntnisse beigezogen werden, können im Ein vernehmen mit dem Personalamt ausnahmsweise nach SIA-Normen entschädigt
+werden.
 2
 
 Art. 5bis*
@@ -120,13 +124,13 @@ Art. 5bis*
 Art. 6
 
 Reisevergütungen
-a) öffentliche Verkehrsmittel
+a) öffentliche Verkehrsmiittel
 
-Für Fahrten mit Bahn, Schiff oder anderen öffentlichen Verkehrsmitteln werden
+Für Fahrten mit Bahn, Schif oder anderen öfentlichen Verkehrsmitteln werden
 die tatsächlichen Kosten vergütet.
 1
 
-Kommissionsmitgliedern und Experten, die häufig Amtsreisen mit öffentlichen
+Kommissionsmitgliedern und Experten, die häufg Amtsreisen mit öfentlichen
 Verkehrsmitteln zu machen haben, werden die Kosten des entsprechenden Abonnementes vergütet.
 2
 
@@ -134,17 +138,17 @@ Art. 7
 
 b) private Fahrzeuge
 
-Die Vergütung für die Benützung des eigenen Autos richtet sich nach der Spesenverordnung.
+Die Vergütung für die Benützung des eigenen Autos richtet sich nach der Spe senverordnung.
 1
 
-Durch die Vergütung werden alle Kosten abgegolten, einschliesslich der Aufwendungen für die Behebung von Schäden, die am Fahrzeug auf Amtsreisen entstehen.
+Durch die Vergütung werden alle Kosten abgegolten, einschliesslich der Aufwendungen für die Behebung von Schäden, die am Fahrzeug auf Amtsreisen ent stehen.
 2
 
-Auf den Dienstreisen hat der Fahrzeughalter nach Möglichkeit andere Kommissionsmitglieder und Experten mitzunehmen.
+Auf den Dienstreisen hat der Fahrzeughalter nach Möglichkeit andere Kommis sionsmitglieder und Experten mitzunehmen.
 3
 
-Für Dienstreisen, die mit öffentlichen Verkehrsmitteln ohne wesentlich grösseren
-Zeitaufwand und ohne andere Nachteile billiger ausgeführt werden könnten, werden nur die Kosten der Benützung des öffentlichen Verkehrsmittels vergütet.
+Für Dienstreisen, die mit öfentlichen Verkehrsmitteln ohne wesentlich grösseren Zeitaufwand und ohne andere Nachteile billiger ausgeführt werden könnten,
+werden nur die Kosten der Benützung des öfentlichen Verkehrsmittels vergütet.
 4
 
 Art. 8
@@ -158,16 +162,14 @@ Kosten eines vom Vorsitzenden angeordneten Mietwagens vergütet.
 
 Art. 9*
 
-Unterkunft und Verpflegung
+Unterkunft und Verpfegung
 a) Vergütung für Übernachten
 
-Für auswärtiges Übernachten einschliesslich Frühstück werden die tatsächlichen,
-angemessenen Auslagen vergütet.
+Für auswärtiges Übernachten einschliesslich Frühstück werden die tatsächlichen, angemessenen Auslagen vergütet.
 1
 
-Diese Vergütung darf nur ausbezahlt werden, wenn eine Rückkehr zum Wohnort
-am gleichen Tag nicht mehr möglich oder das Übernachten aus Rücksicht auf die
-auswärts zu behandelnden Geschäfte notwendig ist.
+Diese Vergütung darf nur ausbezahlt werden, wenn eine Rückkehr zum Wohnort am gleichen Tag nicht mehr möglich oder das Übernachten aus Rücksicht auf
+die auswärts zu behandelnden Geschäfe notwendig ist.
 2
 
 Art. 10
@@ -182,10 +184,9 @@ Die Mahlzeitenvergütung richtet sich nach der Spesenverordnung vom 6. Dezember 
 145.1
 Art. 11*
 
-c) mehrtägige Sitzungen und Tagungen
+c) miehrtägige Sitzungen und Tagungen
 
-Bei mehrtägigen Sitzungen oder Tagungen kann der Staat die Verpflegungs- und
-Unterkunftskosten übernehmen.
+Bei mehrtägigen Sitzungen oder Tagungen kann der Staat die Verpfegungsund Unterkunfskosten übernehmen.
 1
 
 Art. 12
@@ -202,14 +203,17 @@ Rechnungstellung
 a) durch den Protokollführer
 
 Für jede Sitzung oder Tagfahrt sind der Zeitaufwand für die amtliche Tätigkeit
-einschliesslich Hin- und Rückreise, die Reisespesen, die Übernachtens- und Mahlzeitenvergütungen und andere Auslagen vom Protokollführer oder einem Kommissionsmitglied auf einer Präsenzliste einzutragen und vom Vorsitzenden zu bestätigen.
+einschliesslich Hin- und Rückreise, die Reisespesen, die Übernachtens- und
+Mahlzeitenvergütungen und andere Auslagen vom Protokollführer oder einem
+Kommissionsmitglied auf einer Präsenzliste einzutragen und vom Vorsitzenden
+zu bestätigen.
 1
 
 Art. 14
 
 b) durch Mitglieder und Experten
 
-Für Sitzungen und Tagfahrten, die nicht von einem Präsidenten veranlasst werden, stellen die Mitglieder und Experten selbst Rechnung.
+Für Sitzungen und Tagfahrten, die nicht von einem Präsidenten veranlasst wer den, stellen die Mitglieder und Experten selbst Rechnung.
 1
 
 Art. 15*
@@ -225,22 +229,21 @@ Art. 15bis*
 
 d) Rückforderung
 
-Zu Unrecht ausbezahlte Vergütungen können während fünf Jahren zurückgefordert werden.
+Zu Unrecht ausbezahlte Vergütungen können während fünf Jahren zurückge fordert werden.
 1
 
 Art. 15ter*
 
 e) Streitigkeiten
 
-1
-
 Das zuständige Departement gewährt Vergütungen aufgrund dieser Verordnung.
+1
 
 2
 
-Streitigkeiten über eine Vergütung werden der Regierung unterbreitet.
-
 4
+
+Streitigkeiten über eine Vergütung werden der Regierung unterbreitet.
 
 145.1
 
@@ -259,7 +262,10 @@ Feste Vergütungen
 Die Mitglieder des Erziehungsrates, die Präsidenten und Vizepräsidenten sowie
 die Mitglieder der Rekursstellen Volksschule, die Präsidenten der Pädagogischen
 Kommissionen, die Ressortverantwortlichen der Pädagogischen Kommissionen
-für die Lehrmittel sowie die Leiter der Stufen- und Bereichsarbeitsgruppen Weiterbildung, der Präsident der Sonderschulkommission, die Präsidenten von Berufsschulkommissionen, die Präsidenten der Waldräte sowie der Präsident und der Vizepräsident der Ethikkommission erhalten neben den Bezügen nach dieser Verordnung von der Regierung beschlossene feste jährliche Vergütungen.*
+für die Lehrmittel sowie die Leiter der Stufen- und Bereichsarbeitsgruppen Weiterbildung, der Präsident der Sonderschulkommission, die Präsidenten von
+Berufsschulkommissionen, die Präsidenten der Waldräte sowie der Präsident
+und der Vizepräsident der Ethikkommission erhalten neben den Bezügen nach
+dieser Verordnung von der Regierung beschlossene feste jährliche Vergütungen.*
 1
 
 …*
@@ -284,9 +290,9 @@ Art. 19*
 
 Stundenentschädigung
 
-Die Mitglieder der Bezirksschulräte, die nebenamtlichen Lehrer- und Fachberater
-sowie die Mitglieder von Jugendschutzkommissionen mit individuellen Betreuungsaufgaben werden nach Stunden entschädigt, wenn der Zeitaufwand nicht
-mehr als vier Stunden beträgt.
+Die Mitglieder der Bezirksschulräte, die nebenamtlichen Lehrer- und Fachberater sowie die Mitglieder von Jugendschutzkommissionen mit individuellen
+Betreuungsaufgaben werden nach Stunden entschädigt, wenn der Zeitaufwand
+nicht mehr als vier Stunden beträgt.
 1
 
 …*
@@ -312,11 +318,12 @@ Art. 21
 
 (3.)
 
-Aufhebung bisherigen Rechtes
+Aufebung bisherigen Rechtes
 
 Es werden aufgehoben:
-a) die Verordnung über die Entschädigungen staatlicher Kommissionen und Experten vom 22. Januar 1963;3
-b) die Verordnung über die Entschädigungen der Bezirksschulräte, der Turnexperten, der Arbeitsschulinspektorinnen und der Betreuer junger Lehrer vom
+a) die Verordnung über die Entschädigungen staatlicher Kommissionen und
+Experten vom 22. Januar 1963;3
+b) die Verordnung über die Entschädigungen der Bezirksschulräte, der Turnex perten, der Arbeitsschulinspektorinnen und der Betreuer junger Lehrer vom
 22. Januar 1963;4
 c) die Verordnung über die Entschädigungen der Jugendschutzkommissionen
 vom 22. Januar 1963;5
@@ -374,11 +381,11 @@ nGS 2, 443.
 Überholt durch Art. 43 der Sonderschulverordnung, sGS 213.951.
 sGS 385.11.
 Überholt durch Art. 24 der VV zum FvG, sGS 554.11.
-Überholt durch Art. 28 lit. d der Schiffahrtsverordnung, sGS 714.11.
+Überholt durch Art. 28 lit. d der Schifahrtsverordnung, sGS 714.11.
 sGS 853.15.
 sGS 211.51.
-Gegenstandslos infolge Aufhebung des Erlasses.
-Gegenstandslos infolge Aufhebung des Erlasses.
+Gegenstandslos infolge Aufebung des Erlasses.
+Gegenstandslos infolge Aufebung des Erlasses.
 
 145.1
 
@@ -417,6 +424,7 @@ Gliederungstitel 2.2bis.
 Art. 19bis
 Gliederungstitel 2.3.
 Art. 20
+Anhang A
 Anhang B
 Anhang C
 
@@ -456,6 +464,7 @@ aufgehoben
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 43–50
@@ -491,6 +500,7 @@ nGS-Fundstelle
 9, 111
 23-67
 23-67
+2018-031
 2018-019
 2013-002
 
@@ -528,6 +538,7 @@ Erlassdatum
 12.06.1973
 16.08.1988
 16.08.1988
+03.04.2018
 23.01.2018
 11.06.2013
 
@@ -565,6 +576,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.04.2018
 01.01.2018
 01.08.2013
 
@@ -608,6 +620,7 @@ Erlassdatum
 11.06.2013
 11.06.2013
 23.01.2018
+03.04.2018
 
 8
 
@@ -647,6 +660,7 @@ keine Angabe
 01.08.2013
 01.08.2013
 01.01.2018
+01.04.2018
 
 Bestimmung
 Erlass
@@ -684,6 +698,7 @@ Art. 16, Abs. 1
 Art. 16, Abs. 1
 Anhang C
 Anhang B
+Anhang A
 
 Änderungstyp
 Grunderlass
@@ -719,6 +734,7 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -758,6 +774,7 @@ nGS-Fundstelle
 2013-002
 2013-002
 2018-019
+2018-031
 
 145.1
 Anhang A1
@@ -773,8 +790,10 @@ Nr.
 170
 180
 190
+2002
 
 1
+2
 
 Erziehungsrat
 Gesundheitsrat
@@ -784,8 +803,10 @@ Veterinärkommission
 Mitglieder der tripartiten Kommission
 Mitglieder des Waldrates
 Ethikkommission
+Fachkommission für Gesundheitsfragen im Asylbereich
 
 Ganzer Anhang geändert durch XI. Nachtrag vom 22. Januar 2008, nGS 43–49.
+Geändert durch XV. Nachtrag vom 3. April 2018, nGS 2018-031.
 
 145.1
 Anhang B 1
