@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/78029/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/78033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Juni 2017)
+vom 25. Oktober 2004 (Stand 1. April 2018)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -1802,10 +1802,7 @@ Der Leistungsbonus beträgt höchstens 5% der im Einzelfall massgebenden Summe v
 Ausrichtung des Leistungsbonus stehen höchstens 2,5% der gesamten
 Lohnsumme zur Verfügung.
 1bis
-Beim oberen Kader gemäss § 43bis beträgt der individuell mögliche Leistungsbonus höchstens 10% der im Einzelfall massgebenden Summe von
-Grundlohn, Erfahrungszuschlag und 13. Monatslohn. Zur Ausrichtung des
-Leistungsbonus stehen höchstens 5% der Lohnsumme, die sich aus der
-Gesamtheit der individuellen Löhne des oberen Kaders ergibt, zur Verfügung.2)
+...2)
 2
 Der Leistungsbonus wird jährlich in Anlehnung an die individuelle Mitarbeiter- und Mitarbeiterinnenbeurteilung (§ 198 ff. GAV) festgesetzt.
 3
@@ -1842,7 +1839,7 @@ und dem Erfahrungszuschlag ausgerichtet.
 38
 
 § 133 Absatz 1 Fassung vom 24. Oktober 2016.
-§ 134 Absatz 1bis Fassung vom 8. Mai 2012.
+§ 134 Absatz 1bis aufgehoben am 27. März 2018.
 
 126.3
 1.2. Ausrichtung
@@ -1944,8 +1941,7 @@ die Geldzulage nach § 143 ff. GAV gewährt.
 
 126.3
 1bis. Kinderzulage1)
-§ 146bis.2)
-Kinder- und Geburtszulagen:
+§ 146bis.2) Kinder- und Geburtszulagen
 Der Anspruch auf Kinder- und Geburtszulagen richtet sich nach der kantonalen Kinderzulagengesetzgebung3).
 2. Spesenentschädigung
 2.1. Entschädigung für Auslagen auf Dienstreisen und anderen Amtstätigkeiten
@@ -2276,9 +2272,11 @@ benachrichtigen.
 Spätestens 5 Kalendertage nach Eintritt der Arbeitsunfähigkeit ist die
 Verhinderung durch ein ärztliches Zeugnis zu bescheinigen. Der oder die
 
-) § 173 Absatz 2-4 Fassung vom 9. Mai 2016.
+)
 
 1
+
+§ 173 Absatz 2-4 Fassung vom 9. Mai 2016.
 
 47
 
@@ -2458,8 +2456,8 @@ Die Solothurner Spitäler AG nimmt das Inkasso für ihr Personal selbst vor.
 
 § 177bis eingefügt am 9. Mai 2016.
 § 178 Fassung vom 9. Mai 2016.
-§ 179 wird aufgehoben am 9. Mai 2016.
-§ 179bis wird aufgehoben am 9. Mai 2016.
+§ 179 aufgehoben am 9. Mai 2016.
+§ 179bis aufgehoben am 9. Mai 2016.
 
 126.3
 § 180. …1)
@@ -2496,7 +2494,7 @@ Lohn abgezogen.4)
 1
 2
 
-§ 180 wird aufgehoben am 9. Mai 2016.
+§ 180 aufgehoben am 9. Mai 2016.
 §§ 181 und 182 aufgehoben am 29. Oktober 2013.
 § 183 Fassung vom 29. Oktober 2013.
 § 185 Absatz 4 angefügt am 3. Dezember 2007.
@@ -7958,4 +7956,5 @@ Bst. d);
 - 7. Juni 2016 am 1. Juli 2016;
 - 24. Oktober 2016 am 1. Januar 2017;
 - 21. Februar 2017 am 1. März 2017;
-- 8. Mai 2017 am 1. Juni 2017.
+- 8. Mai 2017 am 1. Juni 2017;
+- 27. März 2018 am 1. April 2018.
