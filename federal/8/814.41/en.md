@@ -4,8 +4,8 @@ sr: "814.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20160101-en-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20180401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20180401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Noise Abatement Ordinance
 (NAO)
-of 15 December 1986 (Status as of 1 January 2016)
+of 15 December 1986 (Status as of 1 April 2018)
 
 The Swiss Federal Council,
 on the basis of Articles 5, 12 paragraph 2, 13 paragraph 1, 16 paragraph 2, 19, 21
@@ -90,27 +90,26 @@ Art. 2
 
 Definitions
 
-1 Stationary installations are buildings, transport
+1 Stationary installations are buildings, transport facilities, building facilities and
 
-facilities, building facilities and
 other immobile equipment that generate exterior noise during operation. These
 include in particular roads, railway installations, aerodromes, industrial, commercial
 and agricultural installations, firing ranges and permanent military firing ranges and
 training grounds.
-2
+2 New
 
-New stationary installations also include stationary installations and buildings
+stationary installations also include stationary installations and buildings
 whose use has been completely altered.
 
 3 Emission limitation measures are technical, structural or functional modifications
-
 to installations, or measures to redirect, restrict or calm the flow of traffic, or structural measures along the emission path. The purpose of the measures is to prevent or
 reduce the generation or propagation of exterior noise.
-4 Improvements are emission limitation measures for existing stationary installations.
-5 Exposure limit values include impact thresholds3, planning values and alarm val-
+4 Improvements are emission limitation measures for existing stationary installa-
 
-ues. These are set according to the noise characteristics, the time of day and the
-sensitivity to noise of the buildings and areas to be protected.
+tions.
+5 Exposure limit values include impact thresholds, planning values and alarm values.
+
+These are set according to the noise characteristics, the time of day and the sensitivity to noise of the buildings and areas to be protected.
 6 Rooms sensitive to noise are:
 
 a.
@@ -135,25 +134,21 @@ Art. 3
 reduced as far as possible by technical and operational means, and to the extent that
 this is economically acceptable.
 2 Emission limitation measures are governed by the legislation on road traffic, civil
+
 aviation, inland navigation or the railways, provided the vehicle concerned is covered by one of these categories of legislation.
+3 Emission limitation measures for other vehicles is governed by the provisions on
+
+mobile appliances and machines.
+2
 
 2
-3
 
-2
-
-Repealed by No I of the Ordinance of 12 April 2000, with effect from 1 May 2000
+Repealed by No I of the O of 12 April 2000, with effect from 1 May 2000
 (AS 2000 1388)
-In other areas of Swiss environmental legislation, the term «ambient limit value» is used
-(see EPA, Art. 14; RS 814.01, www.admin.ch/ch/e/rs/814_01/a14.html.
 
 Noise Abatement Ordinance
 
 814.41
-
-3 Emission limitation measures for other vehicles is governed by the provisions on
-
-mobile appliances and machines.
 
 Section 2
 Emission Limitation Measures for Mobile Appliances and Machines
@@ -183,7 +178,7 @@ shall relax the requirements.
 4 The emissions of appliances and machines that are used to operate a stationary
 
 installation are limited according to the provisions on stationary installations.
-Art. 54
+Art. 53
 
 Conformity assessment and marking of equipment and machines
 
@@ -192,11 +187,7 @@ Conformity assessment and marking of equipment and machines
 assessment and the appropriate marking.
 2 The Federal Department of the Environment, Transport, Energy and Communica-
 
-tions (DETEC) shall specify:5
-
-4
-5
-
+tions (DETEC) shall specify:4
 a.
 
 the types of equipment and machines subject to the conformity assessment
@@ -223,23 +214,27 @@ f.
 
 the recognition of foreign test results and labelling.
 
-Amended by No I of the Ordinance of 23 Aug. 2006, in force since 1 Nov. 2006
-(AS 2006 3693)
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
-(AS 2010 3223).
+Art. 6
+
+Regulations on noise from building sites
+
+The Federal Office for the Environment5 shall issue regulations covering structural
+and operational measures to control noise from building sites.
+3
+4
+5
+
+Amended by No I of the O of 23 Aug. 2006, in force since 1 Nov. 2006 (AS 2006 3693)
+Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+The name of the administrative unit has been changed in application of Art. 16 para. 3 of
+the Publication Ordinance of 17 Nov. 2004 (AS 2004 4937). This change has been made
+throughout the text.
 
 3
 
 814.41
 
 Protection of the Ecological Balance
-
-Art. 6
-
-Regulations on noise from building sites
-
-The Federal Office for the Environment6 shall issue regulations covering structural
-and operational measures to control noise from building sites.
 
 Chapter 3
 
@@ -265,54 +260,39 @@ the planning values.
 2 The enforcement authorities shall relax the requirements in cases where compli-
 
 ance with the planning values would place a disproportionate burden on the installation and there is an overriding public interest, particularly regarding questions of
-spatial planning. The impact thresholds must not, however, be exceeded.7
+spatial planning. The impact thresholds must not, however, be exceeded.6
 Art. 8
 
 Emission limitation measures for modified stationary installations
 
 1 Where a stationary installation that already exists when this Ordinance comes into
 
-force is modified, the noise emissions from the new or modified parts of the installation must be limited as directed by the enforcement authorities as far as this is technically and operationally feasible and economically acceptable.8
-2 If the installation is significantly modified, the noise emissions from the installation
+force is modified, the noise emissions from the new or modified parts of the installation must be limited as directed by the enforcement authorities as far as this is technically and operationally feasible and economically acceptable.7
+2 If the installation is significantly modified, the noise emissions from the installa-
 
-as a whole must be limited at least to the extent that the impact thresholds are not
-exceeded.
+tion as a whole must be limited at least to the extent that the impact thresholds are
+not exceeded.
 3 Conversions, extensions and operational changes carried out by the person respon-
 
 sible for the installation constitute significant modifications to stationary installations if it is anticipated that the noise exposure level will rise perceptibly as a result
 either of the installation itself or of the increased demand on existing transport
 facilities. The rebuilding of an installation constitutes a significant modification
 irrespective of the circumstances.
-4 If a new stationary installation is modified, Article 7 applies.9
-
-6
-
-7
-8
-9
-
-4
-
-The name of the administrative unit has been changed in application of Art. 16 para. 3 of
-the Publication Ordinance of 17 Nov. 2004 (AS 2004 4937). This change has been made
-throughout the text.
-Amended by No I of the Ordinance of 16 June 1997, in force since 1 Aug. 1997
-(AS 1997 1588).
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
-(AS 2010 3223).
-Amended by No I of the Ordinance of 16 June 1997, in force since 1 Aug. 1997
-(AS 1997 1588).
-
-Noise Abatement Ordinance
+4 If a new stationary installation is modified, Article 7 applies.8
 
 Art. 9
-
-814.41
 
 Increased demand on transport facilities
 
 The operation of new or significantly modified stationary installations must not lead
 to a situation in which:
+
+6
+7
+8
+
+4
+
 a.
 
 owing to the increased demand made on a transport facility, the impact
@@ -322,7 +302,15 @@ b.
 
 owing to the increased demand made on a transport facility in need of remediation, the noise exposure level rises perceptibly.
 
+Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
+Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
+
+Noise Abatement Ordinance
+
 Art. 10
+
+814.41
 
 Soundproofing measures in existing buildings
 
@@ -383,15 +371,7 @@ any fees due.
 
 3 If the building owner is required to take soundproofing measures according to
 
-Article 10 paragraph 2, the person responsible for the installation bears the custom-
-
-5
-
-814.41
-
-Protection of the Ecological Balance
-
-ary local costs proven to be due insofar as these do not exceed those under paragraph
+Article 10 paragraph 2, the person responsible for the installation bears the customary local costs proven to be due insofar as these do not exceed those under paragraph
 2. The building owner bears the remaining costs.
 4 Where the need for emission limitation measures or soundproofing measures arises
 
@@ -399,6 +379,13 @@ as a result of noise from several installations, the costs are divided among the
 5 The building owner bears the costs for maintenance and renewal of the sound-
 
 proofing measures.
+
+5
+
+814.41
+
+Protection of the Ecological Balance
+
 Art. 12
 
 Inspection
@@ -456,15 +443,9 @@ Relaxation of the requirements for improvements
 
 a.
 
-6
-
 improvements would result in unreasonable operational limitations or costs;
 
-Noise Abatement Ordinance
-
 b.
-
-814.41
 
 overriding interests, namely those of the preservation of local character, nature and landscape protection, traffic and operational safety, or national security, conflict with the improvement objective.
 
@@ -479,6 +460,12 @@ Soundproofing measures for existing buildings
 stationary installations cannot be complied with, the enforcement authorities shall
 require the owners of existing buildings exposed to noise to soundproof the windows
 of rooms sensitive to noise in accordance with Annex 1.
+6
+
+Noise Abatement Ordinance
+
+814.41
+
 2 With the approval of the enforcement authorities, building owners may take other
 
 soundproofing measures in the building provided these reduce the noise within the
@@ -535,33 +522,39 @@ c.
 
 the cost-benefit relationship.
 
-7
+3 The
 
-814.41
-
-Protection of the Ecological Balance
-
-3
-
-The improvements and soundproofing measures must be completed within
+improvements and soundproofing measures must be completed within
 15 years of this Ordinance coming into force.
 
 4 The time limit (para. 3) for improvements and soundproofing measures on roads
 
 are extended:
+
+9
+10
+
 a.
 
 for national roads until 31 March 2015;
 
 b.
 
-for trunk roads according to Article 12 of the Federal Act of 22 March
-198510 on the Application of the Earmarked Mineral Oil Tax (MinOA), and
-for other roads until 31 March 201811.
+for trunk roads according to Article 12 of the Federal Act of 22 March 19859
+on the Application of the Earmarked Mineral Oil Tax (MinOA), and for other roads until 31 March 201810.
 
-5 The time limits specified in the Federal Act of 24 March 200012 on Railways Noise
+SR 725.116.2
+Inserted by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+
+7
+
+814.41
+
+Protection of the Ecological Balance
+
+5 The time limits specified in the Federal Act of 24 March 200011 on Railways Noise
 Abatement apply to the completion of improvements and soundproofing measures
-on railway installations.13
+on railway installations.12
 6 The improvements and soundproofing measures must be completed:
 
 a.
@@ -575,11 +568,11 @@ at civil aerodromes that are used by heavy aircraft by 31 May 2016;
 c.
 
 at civil shooting ranges that require compulsory improvements as a result of
-the Amendment of 23 August 200614 of Annex 7: by 1 November 2016;
+the Amendment of 23 August 200613 of Annex 7: by 1 November 2016;
 
 d.
 
-at military firing ranges and training grounds: by 31 July 2025.15
+at military firing ranges and training grounds: by 31 July 2025.14
 
 Art. 18
 
@@ -588,44 +581,14 @@ Inspection
 Within one year of completion, the enforcement authorities shall inspect the improvements and soundproofing measures to check compliance with the measures
 ordered. In case of doubt, they carry out tests to assess the effectiveness of the
 measures.
-Art. 1916
-Art. 2017
+Art. 1915
+Art. 2016
 
 Periodical surveys
 
 1 The Federal Office for the Environment shall enquire regularly of the enforcement
 
 authorities as to the status of the improvements and the noise protection measures, in
-10
-11
-12
-13
-14
-15
-16
-17
-
-8
-
-SR 725.116.2
-Inserted by No I of the Ordinance of 1 Sept. 2004, in force since 1 Oct. 2004
-(AS 2004 4167).
-SR 742.144
-Inserted by No I of the Ordinance of 1 Sept. 2004, in force since 1 Oct. 2004
-(AS 2004 4167).
-AS 2006 3693
-Inserted by No I of the Ordinance of 23 Aug. 2006 (AS 2006 3693). Amended by No I of
-the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-Repealed by No I of the Ordinance of 1 Sept. 2004, with effect from 1 Oct. 2004
-(AS 2004 4167)
-Amended by No I 14 of the Ordinance of 7 Nov. 2007 on the New System of Fiscal
-Equalisation and Division of Tasks between the Confederation and the Cantons, in force
-since 1 Jan. 2008 (AS 2007 5823).
-
-Noise Abatement Ordinance
-
-814.41
-
 particular concerning roads, railway installations, aerodromes, shooting ranges and
 military shooting ranges and training areas.
 2 For roads, the enforcement authorities must provide the following documents in
@@ -633,11 +596,35 @@ military shooting ranges and training areas.
 particular by 31 March each year:
 a. a summary of:
 1. the roads or sections of road requiring improvements,
-2. the time frame within which these roads and sections of road will be improved,
+2. the time frame within which these roads and sections of road will be
+improved,
 3. the total costs of these improvements and noise protection measures,
 and
 4. the number of persons exposed to noise levels above the impact thresholds and alarm values;
+11
+12
+13
+14
+15
+16
+
+8
+
+SR 742.144
+Inserted by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+AS 2006 3693
+Inserted by No I of the O of 23 Aug. 2006 (AS 2006 3693). Amended by No I of the O of
+30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+Repealed by No I of the O of 1 Sept. 2004, with effect from 1 Oct. 2004 (AS 2004 4167)
+Amended by No I 14 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation
+and Division of Tasks between the Confederation and the Cantons, in force since
+1 Jan. 2008 (AS 2007 5823).
+
+Noise Abatement Ordinance
+
 b.
+
+814.41
 
 a report on:
 1. the improvements made to roads and sections of road, and the soundproofing measures implemented in the previous year, and
@@ -653,22 +640,17 @@ relation to the progress made with improvements and the costs and effectiveness 
 the measures. It shall inform the enforcement authorities of the results and publishes
 them.
 
-Section 218
+Section 217
 Federal Subsidies for Improvements and Soundproofing Measures on
 Existing Trunk Roads and Other Roads
 Art. 21
 
 Eligibility for subsidies
 
-1 The Confederation grants subsidies for improvements and soundproofing measures
+1 The
 
-on existing infrastructure up to expiry of the time limits for improvements specified
-in Article 17 for:
-
-18
-
-19
-
+Confederation shall grant subsidies for improvements and soundproofing
+measures on existing infrastructure for:18
 a.
 
 trunk roads according to Article 12 MinOA19;
@@ -677,21 +659,12 @@ b.
 
 other roads.
 
-Amended by No I 14 of the Ordinance of 7 Nov. 2007 on the New System of Fiscal
-Equalisation and Division of Tasks between the Confederation and the Cantons, in force
-since 1 Jan. 2008 (AS 2007 5823)
-SR 725.116.2
-
-9
-
-814.41
-
-Protection of the Ecological Balance
-
 2 The subsidies granted under paragraph 1 letter a form part of the global payments
 
 according to Article 13 MinOA. The payments under paragraph 1 letter b are granted
 globally for the road sections defined with the cantons in programme agreements.
+3 The subsidies shall be granted until 31 December 2022.20
+
 Art. 22
 
 Application
@@ -704,8 +677,26 @@ Federal Office for the Environment.
 
 a.
 
+17
+
+18
+19
+20
+
 the roads or road sections to be improved during the period covered by the
 programme agreement;
+Amended by No I 14 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation
+and Division of Tasks between the Confederation and the Cantons, in force since
+1 Jan. 2008 (AS 2007 5823)
+Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
+SR 725.116.2
+Inserted by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
+
+9
+
+814.41
+
+Protection of the Ecological Balance
 
 b.
 
@@ -736,7 +727,9 @@ c.
 
 the control procedures.
 
-3 The programme agreement applies for a maximum of four years.
+3 The programme agreement applies for four years; in justified cases a longer or
+
+shorter period may be agreed.21
 4 The Federal Office for the Environment issues directives on the procedure fol-
 
 lowed for programme agreements and on the information and documentation relating to the subjects of the programme agreement.
@@ -754,21 +747,16 @@ b.
 
 the reduction in noise pollution.
 
-2 For soundproofing measures on existing buildings, CHF 400 is allocated per
+2 For
+
+soundproofing measures on existing buildings, CHF 400 is allocated per
 soundproof window or other equally effective structural noise protection measure.
 
 3 The amount of the subsidy is negotiated between the Confederation and the canton.
 
 Art. 24a and 24b
 Repealed
-
-10
-
-Noise Abatement Ordinance
-
 Art. 25
-
-814.41
 
 Payment
 
@@ -784,10 +772,19 @@ subsidies.
 
 a.
 
+21
+
+10
+
 implementation of individual measures in accordance with the programme
 goals;
+Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
+
+Noise Abatement Ordinance
 
 b.
+
+814.41
 
 use of the payments made.
 
@@ -817,19 +814,9 @@ cease or make good the misuse within a reasonable period.
 4 If the defects are not rectified or the misuse does not stop or is not remedied, the
 
 subsidies may be reclaimed in accordance with Articles 28 and 29 of the Subsidies
-Act of 5 October 199020.
+Act of 5 October 199022.
 Art. 28
 Repealed
-
-20
-
-SR 616.1
-
-11
-
-814.41
-
-Protection of the Ecological Balance
 
 Chapter 5
 Requirements for Building Zones and Planning Permission in Areas
@@ -844,15 +831,30 @@ abatement requirements
 zones with higher noise abatement requirements shall be designated only in areas in
 which noise exposure does not exceed the planning values or in which these values
 can be complied with by planning, design or structural measures.
-2...21
+2…23
 
-Art. 3022
+Art. 3024
 
 Development of building zones
 
 Building zones for buildings with rooms sensitive to noise that have not yet been
 developed when the Act comes into force may only be developed to the extent that
 the planning values are complied with or can be complied with by a change in the
+22
+23
+24
+
+SR 616.1
+Repealed by No I of the O of 16 June 1997, with effect from 1 Aug. 1997
+(AS 1997 1588).
+Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+
+11
+
+814.41
+
+Protection of the Ecological Balance
+
 type of use, or by planning, design or structural measures. The enforcement authorities may grant exceptions for small sections of building zones.
 Art. 31
 
@@ -869,40 +871,20 @@ from the source of the noise; or
 
 b.
 
-by structural or design measures which shield the building against noise.23
+by structural or design measures which shield the building against noise.25
 
 2 If the impact thresholds cannot be complied with by measures under paragraph 1,
 
 planning permission may be granted only if there is an overriding interest in constructing the building and the cantonal authorities agree.
 3 The landowners bear the costs of the measures.
 
-Art. 31a24
+Art. 31a26
 
 Special provisions for airports used by large aircraft
 
 1 In the case of airports that are used by large aircraft, the planning values and im-
 
 pact thresholds under Annex 5 number 222 are complied with at night if:
-21
-22
-23
-24
-
-12
-
-Repealed by No I of the Ordinance of 16 June 1997, with effect from 1 Aug. 1997
-(AS 1997 1588).
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
-(AS 2010 3223).
-Amended by No I of the Ordinance of 16 June 1997, in force since 1 Aug. 1997
-(AS 1997 1588).
-Inserted by No I of the Ordinance of 28 Nov. 2014, in force since 2 Feb. 2015
-(AS 2014 4501).
-
-Noise Abatement Ordinance
-
-814.41
-
 a.
 
 no flight operations are planned between 24 and 06 hours;
@@ -911,7 +893,7 @@ b.
 
 rooms sensitive to noise are protected against exterior and interior noise as a
 minimum in accordance with the increased requirements for soundproofing
-under SIA Standard 181 of 1 June 200625 of the Swiss Society of Engineers
+under SIA Standard 181 of 1 June 200627 of the Swiss Society of Engineers
 and Architects; and
 
 c.
@@ -930,6 +912,19 @@ on property owners.
 forcement of paragraph 1 letter c. In doing so, it shall take account of the relevant
 technical standards.
 
+25
+26
+27
+
+12
+
+Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
+Inserted by No I of the O of 28 Nov. 2014, in force since 2 Feb. 2015 (AS 2014 4501).
+The said standard may be inspected free of charge at the Swiss Society of Engineers and
+Architects (SIA), Selnaustrasse 16, 8027 Zurich, or obtained for a free from www.sia.ch.
+
+Noise Abatement Ordinance
+
 Chapter 6
 
 Soundproofing of New Buildings
@@ -938,13 +933,15 @@ Art. 32
 
 Requirements
 
+814.41
+
 1 The project owner of a new building shall ensure that the soundproofing of the
 
 external building elements and partitions of rooms sensitive to noise, and of the
 stairs and building facilities complies with recognised codes of building practice.
 These are in particular, for noise from civil aerodromes that are used by heavy
 aircraft, the stricter requirements, and for noise from other stationary installations,
-the minimum requirements, of SIA Standard No. 181 of the Swiss Society of Engineers and Architects.26
+the minimum requirements, of SIA Standard No. 181 of the Swiss Society of Engineers and Architects.28
 2 If the impact thresholds are exceeded but the requirements of Article 31 paragraph
 
 2 for granting planning permission are fulfilled, the enforcement authorities shall
@@ -955,21 +952,6 @@ appropriately.
 and building facilities that are converted, replaced or newly installed. On request, the
 enforcement authorities grant relief if compliance with the requirements would
 involve unreasonable cost.
-
-25
-26
-
-The said standard may be inspected free of charge at the Swiss Society of Engineers and
-Architects (SIA), Selnaustrasse 16, 8027 Zurich, or obtained for a free from www.sia.ch.
-Sentence amended by No I of the Ordinance of 12 April 2000, in force since 1 May 2000
-(AS 2000 1388).
-
-13
-
-814.41
-
-Protection of the Ecological Balance
-
 Art. 33
 
 External building elements, partitions and building facilities
@@ -1005,6 +987,18 @@ the external building elements and partitions of rooms sensitive to noise.
 
 enforcement authorities may demand details of the soundproofing of the external
 building elements.
+
+28
+
+Sentence amended by No I of the O of 12 April 2000, in force since 1 May 2000 (AS
+2000 1388).
+
+13
+
+814.41
+
+Protection of the Ecological Balance
+
 Art. 35
 
 Inspections
@@ -1015,10 +1009,10 @@ In the event of any doubt, they must carry out a more detailed inspection.
 
 Chapter 7
 Investigation, Assessment and Control of Exposure to Exterior Noise
-due to Stationary Installations27
+due to Stationary Installations29
 Section 1
 Investigation
-Art. 3628
+Art. 3630
 
 Obligation to investigate
 
@@ -1029,21 +1023,6 @@ the relevant exposure limit values are being exceeded or that this is to be expe
 2 They shall take account of increases and reductions in noise exposure levels that
 
 are to be expected due to:
-
-27
-28
-
-14
-
-Amended by No I of the Ordinance of 1 Sept. 2004, in force since 1 Oct. 2004
-(AS 2004 4167).
-Amended by No I of the Ordinance of 1 Sept. 2004, in force since 1 Oct. 2004
-(AS 2004 4167)
-
-Noise Abatement Ordinance
-
-814.41
-
 a.
 
 the construction, alteration or improvement of stationary installations, in particular if the projects in question have already been approved or made available for public inspection at the time of the investigation; and
@@ -1053,9 +1032,9 @@ b.
 the construction, alteration or demolition of other structures if the projects
 have been made available for public inspection at the time of the investigation.
 
-3 …29
+3 …31
 
-Art. 3730
+Art. 3732
 
 Noise pollution register
 
@@ -1063,8 +1042,16 @@ Noise pollution register
 
 and training grounds, the enforcement authorities shall record in specific registers
 (noise pollution registers) the noise exposure levels measured in accordance with
-Article 36.31
+Article 36.33
 2 The noise pollution registers specify:
+
+29
+30
+31
+32
+33
+
+14
 
 a.
 
@@ -1081,6 +1068,17 @@ the input data for the calculation;
 d.
 
 the classification of the areas exposed to noise in the land use plan;
+
+Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167)
+Repealed by Art. 15 of the O of 4 Dec. 2015 on Railway Noise Abatement Measures, with
+effect from 1 Jan. 2016 (AS 2015 5691).
+Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167)
+Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223)
+
+Noise Abatement Ordinance
+
+814.41
 
 e.
 
@@ -1109,24 +1107,7 @@ exposure levels produced by Basel Mulhouse Airport on Swiss territory.
 
 tiality with respect to manufacturing and business secrets is ensured, and no conflict
 with other interests that override exists.
-
-29
-30
-31
-
-Repealed by Art. 15 of the Ordinance of 4 Dec. 2015 on Railway Noise Abatement
-Measures, with effect from 1 Jan. 2016 (AS 2015 5691).
-Amended by No I of the Ordinance of 1 Sept. 2004, in force since 1 Oct. 2004
-(AS 2004 4167)
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
-(AS 2010 3223)
-
-15
-
-814.41
-Art. 37a32
-
-Protection of the Ecological Balance
+Art. 37a34
 
 Determination and control of noise exposure levels
 
@@ -1146,19 +1127,38 @@ Method of determination
 
 1 Noise exposure levels are determined in the form of a rating sound level, Lr, or a
 
-maximum sound level, Lmax, on the basis of calculations or measurements. 33
+maximum sound level, Lmax, on the basis of calculations or measurements.35
 2 Noise exposure levels due to aircraft shall principally be determined by calculation.
-
 The calculations are carried out using recognised state-of-the-art methods. The
-Federal Office for the Environment shall recommend suitable calculation procedures.34
+Federal Office for the Environment shall recommend suitable calculation procedures.36
 3 The requirements for calculation procedures and measuring instruments are given
 
-in Annex 2.35
+in Annex 2.37
+
+34
+35
+36
+37
+
+Inserted by No I of the O of 12 April 2000 (AS 2000 1388). Amended by No I of the O of
+1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004
+(AS 2004 4167 4313).
+Inserted by No I of the O of 12 April 2000, in force since 1 May 2000 (AS 2000 1388).
+Originally para. 2.
+
+15
+
+814.41
+
+Protection of the Ecological Balance
+
 Art. 39
 
 Point of determination
 
 1 For buildings, noise exposure levels shall be determined at the centre of open
+
 windows in rooms sensitive to noise. Noise exposure levels due to aircraft may also
 be measured in the vicinity of the building.
 2 In the non-developed sector of zones with higher noise abatement requirements,
@@ -1180,25 +1180,6 @@ Exposure limit values
 1 The enforcement authorities shall rate the exposure to exterior noise due to station-
 
 ary installations on the basis of the exposure limit values specified in Annexes 3 ff.
-32
-33
-34
-35
-
-16
-
-Inserted by No I of the Ordinance of 12 April 2000 (AS 2000 1388). Amended by No I of
-the Ordinance of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
-Amended by No I of the Ordinance of 1 Sept. 2004, in force since 1 Oct. 2004
-(AS 2004 4167 4313).
-Inserted by No I of the Ordinance of 12 April 2000, in force since 1 May 2000
-(AS 2000 1388).
-Originally para. 2.
-
-Noise Abatement Ordinance
-
-814.41
-
 2 The exposure limit value, it is also considered exceeded if it is less than the sum of
 
 the levels of exposure to similar types of noise generated by several installations.
@@ -1236,16 +1217,19 @@ levels I, II or III, the planning and impact thresholds shall be increased by 5 
 2 Paragraph 1 does not apply to rooms in schools, institutions and homes. It applies
 
 to hotels and guesthouses only if these can be adequately ventilated when the windows are closed.
+16
+
+Noise Abatement Ordinance
+
 Art. 43
+
+814.41
 
 Sensitivity levels
 
-1 In land use zones according to Articles 14 ff. of the Spatial Planning Act of 22 June
+1 In land use zones according to Articles 14 ff. of the Spatial Planning Act of 22
 
-197936, the following sensitivity levels apply:
-
-36
-
+June 197938, the following sensitivity levels apply:
 a.
 
 sensitivity level I in zones with higher noise abatement requirements, notably in leisure zones;
@@ -1265,14 +1249,6 @@ d.
 sensitivity level IV in zones in which operations emitting a high level of
 noise are permitted, notably in industrial zones.
 
-SR 700
-
-17
-
-814.41
-
-Protection of the Ecological Balance
-
 2 Parts of land use zones rated as sensitivity levels I or II may be assigned the next
 
 higher level if they are already exposed to noise.
@@ -1285,11 +1261,11 @@ Procedures
 the building regulations or land use plans of the communes.
 2 The sensitivity levels are assigned at the time of designation or modification of the
 
-land use zones, or at the time of modification of the building regulations.37
+land use zones, or at the time of modification of the building regulations.39
 3 Prior to assignment, the cantons shall determine the sensitivity levels on a case by
 
 case basis in accordance with Article 43.
-4 ... 38
+4 …40
 
 Chapter 8
 Section 1
@@ -1297,13 +1273,37 @@ Section 1
 Final Provisions
 Enforcement
 
-Art. 4539
+Art. 4541
 
-Responsibilities of the Confederation and the cantons40
+Responsibilities of the Confederation and the cantons42
 
 1 The cantons shall enforce this Ordinance unless it delegates enforcement to the
 
 Confederation.
+38
+39
+40
+41
+
+42
+
+SR 700
+Amended by No IV 31 of the O of 22 Aug. 2007 on the Formal Revision of Federal
+Legislation, in force since 1 Jan. 2008 (AS 2007 4477).
+Repealed by No. 1 of the O of 27 June 1995, with effect from 1 Aug. 1995
+(AS 1995 3694).
+Amended by No II 14 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and
+Simplification of Decision-making Procedures, in force since 1 March 2000
+(AS 2000 703).
+Inserted by Annex 2 No 9 of the O of 21 May 2008 on Geoinformation, in force since 1
+July 2008 (AS 2008 2809).
+
+17
+
+814.41
+
+Protection of the Ecological Balance
+
 2 If the federal authorities apply other federal laws or international treaties or deci-
 
 sions that relate to the subject matter of this Ordinance, they shall also enforce this
@@ -1315,40 +1315,27 @@ secrecy are reserved.
 emission limitation measures (Art. 4, 7–9 and 12), improvements (Art. 13, 14, 16–18
 and 20) and the determination and control of noise exposure levels (Art. 36, 37, 37a
 and 40):
-a.
 
-37
-38
-39
-
-40
-41
+43
+44
+45
+46
+47
 
 18
 
+a.
+
 for railway installations:
 1. DETEC, where the provisions relate to major railway projects under the
-Annex to the Railways Act of 20 December 195741 and are implemented by means of a planning approval procedure,
+Annex to the Railways Act of 20 December 195743 and are implemented by means of a planning approval procedure,
 2. in other cases, the Federal Office of Transport;
-Amended by No IV 31 of the Ordinance of 22 Aug. 2007 on the Formal Revision of
-Federal Legislation, in force since 1 Jan. 2008 (AS 2007 4477).
-Repealed by No. 1 of the Ordinance of 27 June 1995, with effect from 1 Aug. 1995
-(AS 1995 3694).
-Amended by No II 14 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-making Procedures, in force since 1 March 2000
-(AS 2000 703).
-Inserted by Annex 2 No 9 of the Ordinance of 21 May 2008 on Geoinformation, in force
-since 1 July 2008 (AS 2008 2809).
-SR 742.101
-
-Noise Abatement Ordinance
-
-814.41
 
 b.
 
 for civil aerodromes:
 1. DETEC, where the provisions relate to buildings and installations under
-Article 37 of the Air Navigation Act of 21 December 194842 that are
+Article 37 of the Air Navigation Act of 21 December 194844 that are
 used for operation of an aerodrome and are implemented by means of a
 planning approval procedure,
 2. in other cases, the Federal Office of Civil Aviation;
@@ -1371,13 +1358,23 @@ for electrical installations:
 1. the Swiss Federal Office of Energy in cases where the Federal Inspectorate for Heavy Current Installations (ESTI) has been unable to deal
 with objections from or resolve disputes with the Federal authorities
 concerned, in accordance with Article 16 paragraph 2 letter b of the
-Electricity Act of 24 June 190243,
+Electricity Act of 24 June 190245,
 2. in other cases the ESTI;
 
 f.
 
 for cable railway installations according to Article 2 of the Cable Railways
-Act of 23 June 200644: the Federal Office of Transport45.
+Act of 23 June 200646: the Federal Office of Transport47.
+
+SR 742.101
+SR 748.0
+SR 734.0
+SR 743.01
+Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+
+Noise Abatement Ordinance
+
+814.41
 
 4 In cases where the responsibility for ordering emission limitation measures and
 
@@ -1386,8 +1383,8 @@ the cantonal authorities, the two authorities shall coordinate the necessary mea
 5 For national roads, DETEC is also responsible for enforcing the provisions govern-
 
 ing soundproofing measures (Art. 10 and 15). It coordinates the enforcement of
-these provisions with the soundproofing measures that are arranged by the cantons.46
-Art. 45a47
+these provisions with the soundproofing measures that are arranged by the cantons.48
+Art. 45a49
 
 National noise pollution survey
 
@@ -1396,42 +1393,19 @@ pollution. It shall publish a geo-referenced presentation of the noise pollution
 particular for road, railway and aircraft noise and for noise from military firing
 ranges and training grounds. It shall updates this presentation at least every five
 years.
-42
-43
-44
-45
-46
-47
-
-SR 748.0
-SR 734.0
-SR 743.01
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
-(AS 2010 3223).
-Inserted by No I of the Ordinance of 30. June 2010, in force since 1 Aug. 2010
-(AS 2010 3223).
-Inserted by No I of the Ordinance of 30. June 2010, in force since 1 Aug. 2010
-(AS 2010 3223).
-
-19
-
-814.41
-
-Protection of the Ecological Balance
-
-Art. 4648
+Art. 4650
 
 Geoinformation
 
 The Federal Office for the Environment shall provide specifications for the minimal
 geodata models and presentation models for official geodata under this Ordinance,
-for which it is designated as the federal specialist authority in Annex 1 to the Geoinformation Ordinance of 21 May 200849.
+for which it is designated as the federal specialist authority in Annex 1 to the Geoinformation Ordinance of 21 May 200851.
 
 Section 2
 
 Transitional Provisions
 
-Art. 4750
+Art. 4752
 
 Stationary installations and buildings
 
@@ -1450,15 +1424,6 @@ full legal effect when this Ordinance comes into force.
 
 planning permission has not yet taken full legal effect when this Ordinance comes
 into force.
-Art. 4851
-Art. 48a52
-
-Improvements and soundproofing measures for roads
-
-1 Subsidies for improvements and soundproofing measures which have been granted
-
-under the previous law shall be paid as granted.
-2 The subsidies according to paragraph 1 expire on 1 January 2015 if by that date:
 
 48
 49
@@ -1466,41 +1431,22 @@ under the previous law shall be paid as granted.
 51
 52
 
-53
-
-20
-
-a.
-
-the measures planned have not yet been implemented; or
-
-b.
-
-the costs of the measures implemented have not yet been invoiced to the
-Federal Office for the Environment53.
-
-Amended by Annex 2 No 9 of the Ordinance of 21 May 2008 on Geoinformation, in force
-since 1 July 2008 (AS 2008 2809).
+Inserted by No I of the O of 30. June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+Inserted by No I of the O of 30. June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+Amended by Annex 2 No 9 of the O of 21 May 2008 on Geoinformation, in force since 1
+July 2008 (AS 2008 2809).
 SR 510.620
-Amended by No I of the Ordinance of 23. Aug. 2006, in force since 1 Nov. 2006
-(AS 2006 3693).
-Repealed by No I of the Ordinance of 30 June 2010, with effect from 1 Aug. 2010
-(AS 2010 3223).
-Inserted by No I of the Ordinance of 1 Sept. 2004 (AS 2004 4167). Amended by No I 14
-No I 14 of the Ordinance of 7 Nov. 2007 on the New System of Fiscal Equalisation and
-Division of Tasks between the Confederation and the Cantons, in force since 1 Jan. 2008
-(AS 2007 5823).
-Amended by No I of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
-(AS 2010 3223).
+Amended by No I of the O of 23. Aug. 2006, in force since 1 Nov. 2006 (AS 2006 3693).
 
-Noise Abatement Ordinance
+19
 
 814.41
 
-3 The first application under Article 22 must contain details of the subsidies granted
-for road improvement projects under the previous law.
+Protection of the Ecological Balance
 
-Art. 4954
+Art. 4853
+Art. 48a54
+Art. 4955
 
 Section 3
 
@@ -1509,27 +1455,32 @@ Commencement
 Art. 50
 This Ordinance comes into force on 1 April 1987.
 
+53
 54
+55
 
-Repealed by No IV 31 of the Ordinance of 22 August 2007 on the Formal Revision of
-Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+20
 
-21
+Repealed by No I of the O of 30 June 2010, with effect from 1 Aug. 2010
+(AS 2010 3223).
+Inserted by No I of the O of 1 Sept. 2004 (AS 2004 4167). Repealed by No I of the O of
+21 Feb. 2018, with effect from 1 April 2018 (AS 2018 965).
+Repealed by No IV 31 of the O of 22 August 2007 on the Formal Revision of Federal
+Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
 
 814.41
 
-Protection of the Ecological Balance
+Noise Abatement Ordinance
 
-Annex 155
+Annex 156
 (Art. 10 para. 1 and 15 para. 1)
 
 Requirements for Soundproofing of Windows
-1
+1 The weighted sound reduction index for the building, including the spectrum-
 
-The weighted sound reduction index for the building, including the spectrumadjustment factor, R’w + (C or Ctr), measured on site of the windows and related
+adjustment factor, R’w + (C or Ctr), measured on site of the windows and related
 elements such as roller-shutter boxes and quiet ventilators must be at least equal to
 the following minimum values, depending on the relevant rating sound level Lr:
-
 Lr in dB(A)
 Day
 
@@ -1552,9 +1503,9 @@ over 70
 3 For particularly large windows, the enforcement authorities shall impose appropri-
 
 ate requirements that are stricter than paragraphs 1 and 2.
-4
+4 The
 
-The weighted sound reduction index for buildings, R’w, and the spectrumadjustment factor, C or Ctr, are determined according to the recognised rules, in
+weighted sound reduction index for buildings, R’w, and the spectrumadjustment factor, C or Ctr, are determined according to the recognised rules, in
 particular the ISO 140 and ISO 717 standards of the International Standards Organisation.
 
 5 The spectrum-adjustment factor Ctr applies to predominantly low frequency noise,
@@ -1566,17 +1517,18 @@ particular from roads with a maximum speed above 80 km/h and from railways.
 
 rooms.
 
-55
+56
 
-22
-
-Amended by No II of the Ordinance of 23 Aug. 2006, in force since 1 Nov. 2006
+Amended by No II of the O of 23 Aug. 2006, in force since 1 Nov. 2006
 (AS 2006 3693)
 
-Noise Abatement Ordinance
+21
 
 814.41
-Annex 256
+
+Protection of the Ecological Balance
+
+Annex 257
 (Art. 38 para. 3)
 
 Requirements for the Calculation Procedures and Measuring
@@ -1612,24 +1564,23 @@ art calculation procedures to the enforcement authorities.
 
 Measuring Instruments
 
-The requirements of the Measuring Instruments Ordinance of 15 February 200657
+The requirements of the Measuring Instruments Ordinance of 15 February 200658
 and the corresponding implementing provisions of the Federal Justice and Police
 Department apply to the instruments used to measure noise exposure levels.
 
-56
-
 57
 
-Amended by No II para. 1 of the Ordinance of 23 Aug. 2006 (AS 2006 3693). Revised in
-accordance with No II para. 1 of the Ordinance of 30 June 2010, in force since
-1 Aug. 2010 (AS 2010 3223).
-SR 941.210
+58
 
-23
+22
+
+Amended by No II para. 1 of the O of 23 Aug. 2006 (AS 2006 3693). Revised in accordance with No II para. 1 of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010
+3223).
+SR 941.210
 
 814.41
 
-Protection of the Ecological Balance
+Noise Abatement Ordinance
 
 Annex 3
 (Art. 40 para. 1)
@@ -1658,14 +1609,14 @@ IV
 31
 
 Planning value
-Lr in dB(A)
 
 Impact threshold
 
-Alarm value
+Lr in dB(A)
 
 Lr in dB(A)
 
+Alarm value
 Lr in dB(A)
 
 Day
@@ -1734,13 +1685,13 @@ Lr2 = Leq,b + K2
 
 night traffic flows assuming a dry road surface.
 
-24
+23
 
 814.41
 
-Noise Abatement Ordinance
-
 32
+
+Protection of the Ecological Balance
 
 Average Day and Night Traffic
 
@@ -1792,10 +1743,13 @@ and traffic technology.
 
 34
 
-Determination of the Average Day and Night Traffic for
-Railways
+Determination of the Average Day and Night Traffic
+for Railways
 
 The average day and night traffic for railways is determined:
+
+24
+
 a.
 
 from the timetable and traffic data for existing railway installations;
@@ -1805,13 +1759,11 @@ b.
 from traffic volume forecasts for railway installations which are to be built
 or modified.
 
-25
-
 814.41
 
-35
+Noise Abatement Ordinance
 
-Protection of the Ecological Balance
+35
 
 Level Corrections
 
@@ -1836,11 +1788,11 @@ Here, N stands for the hourly motor vehicle traffic Nt or Nn.
 noise that occurs frequently and is clearly audible, the K2 level correction is equal
 to 0.
 
-26
+25
 
 814.41
 
-Noise Abatement Ordinance
+Protection of the Ecological Balance
 
 Annex 4
 (Art. 40 para. 1)
@@ -1876,9 +1828,11 @@ IV
 31
 
 Planning value
-Lr in dB(A)
 
 Impact threshold
+
+Lr in dB(A)
+
 Lr in dB(A)
 
 Alarm value
@@ -1945,11 +1899,11 @@ partial rating sound level Lr2 is the sum of the equivalent continuous
 A-weighted sound level Leq,r resulting from shunting, and the level correction K2:
 Lr2 = Leq,r + K2
 
-27
+26
 
 814.41
 
-Protection of the Ecological Balance
+Noise Abatement Ordinance
 
 4 The partial rating sound levels Lr1 and Lr2 are determined for average day and
 
@@ -1962,11 +1916,9 @@ Average Day and Night Operations
 1 Average day and night operations are hauling and shunting operations from 06 to
 
 22 hours and from 22 to 06 hours respectively, averaged over the year.
-2
+2 Vehicle operations comprise all scheduled and non-scheduled trains, including
 
-Vehicle operations comprise all scheduled and non-scheduled trains, including
 service journeys.
-
 3 Shunting comprises all shunting movements and operations intended for the pur-
 
 pose of connecting and disconnecting trains.
@@ -2009,8 +1961,6 @@ Weak
 Clear
 Strong
 
-28
-
 Frequency of all types of noise
 Seldom
 
@@ -2030,11 +1980,13 @@ Frequent
 6
 8
 
+27
+
 814.41
 
-Noise Abatement Ordinance
+Protection of the Ecological Balance
 
-Annex 558
+Annex 559
 (Art. 40 para. 1)
 
 Exposure Limit Values for Noise from Civil Aerodromes
@@ -2108,18 +2060,18 @@ Heavy Aircraft, expressed as Lr
 For the total traffic noise from civil aerodromes used by heavy aircraft, the following
 exposure limit values apply in addition to the exposure limits expressed as Lrk:
 
-58
+59
 
-Amended by No I of the Ordinance of 230 may 2001 (AS 2001 1610). Revised in accordance with No II para. 1 of the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS
-2010 3223).
+28
 
-29
+Amended by No I of the O of 230 may 2001 (AS 2001 1610). Revised in accordance with
+No II para. 1 of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
 
 814.41
 
-221
+Noise Abatement Ordinance
 
-Protection of the Ecological Balance
+221
 
 Daytime Exposure Limit Values (06-22 hours), expressed as Lrt
 
@@ -2216,8 +2168,6 @@ II
 III
 IV
 
-30
-
 Planning value
 
 Impact threshold
@@ -2245,11 +2195,13 @@ L max in dB(A)
 90
 95
 
-Noise Abatement Ordinance
+29
+
+814.41
 
 3
 
-814.41
+Protection of the Ecological Balance
 
 Determination of the Rating Sound Level Lrk for Light
 Aircraft Noise
@@ -2257,18 +2209,15 @@ Principles
 
 31
 
-1 The rating sound level Lr for light aircraft noise is the sum of the equivalent
-k
+1 The rating sound level Lrk for light aircraft noise is the sum of the equivalent
 
 continuous A-weighted sound level Leqk and the level correction K:
 Lrk = Leqk + K
-2 The equivalent continuous sound level Leq is determined for the average number
-k
+2 The equivalent continuous sound level Leqk is determined for the average number
 of hourly aircraft movements (number of movements n) for a day with average peak
 operations.
-3 Aircraft
+3 Aircraft movements are all landings and takeoffs of light aircraft. Go-arounds
 
-movements are all landings and takeoffs of light aircraft. Go-arounds
 count as two flight movements.
 
 32
@@ -2297,23 +2246,21 @@ n = (N1 + N2)/24
 
 Number of Aircraft Movements n for new Civil Aerodromes
 
-1 For
+1 For civil aerodromes which are to be built or modified, the number of flight
 
-civil aerodromes which are to be built or modified, the number of flight
 movements n is determined from forecasts of traffic volume.
-
 2 If no detailed forecasts can be made, n is calculated from the forecasted annual
 
 number of aircraft movements N as follows:
 n = (N x 2,4)/(365 x 12)
 
-31
+30
 
-814.41
+Noise Abatement Ordinance
 
 34
 
-Protection of the Ecological Balance
+814.41
 
 Level Corrections
 
@@ -2344,8 +2291,7 @@ Lrt = 10 x log (10 0,1 x Lrk + 10 0,1 x Lrg)
 continuous A-weighted sound level Leqg arising from aircraft operations between 06
 and 22 hours, averaged over one year:
 Lrg = Leqg
-4 For heavy aircraft noise, the rating sound level Lr for the first, the second and the
-n
+4 For heavy aircraft noise, the rating sound level Lrn for the first, the second and the
 
 last night hour is the equivalent continuous A-weighted sound level Leqn, each
 averaged over one hour, arising from aircraft operations during the periods 22-23,
@@ -2356,9 +2302,7 @@ Lrn = Leqn
 
 Relevant Aircraft Traffic
 
-1 The equivalent continuous sound levels Leq and Leq are determined from the
-g
-n
+1 The equivalent continuous sound levels Leqg and Leqn are determined from the
 
 operational data.
 2 For civil aerodromes that are to be built or modified, the relevant aircraft traffic is
@@ -2368,31 +2312,28 @@ determined from forecasts of traffic volume.
 
 night hour (05-06) are assigned to the second night hour (23-24 hours).
 
-32
+31
 
-Noise Abatement Ordinance
+814.41
 
 5
 
-814.41
+Protection of the Ecological Balance
 
 Determination of the Average Maximum Noise Level L max for
 Heliports
 
-1 The average maximum noise level
-
-L max for heliports is the energetic average of
+1 The average maximum noise level L max for heliports is the energetic average of
 the maximum noise level of a representative number of passing flights or overflights.
-
 2 Measurements of
+
+32
 
 L max are carried out with the instruments set on SLOW.
 
-33
-
 814.41
 
-Protection of the Ecological Balance
+Noise Abatement Ordinance
 
 Annex 6
 (Art. 40 para. 1)
@@ -2447,9 +2388,11 @@ IV
 31
 
 Planning value
-Lr in dB(A)
 
 Impact threshold
+
+Lr in dB(A)
+
 Lr in dB(A)
 
 Alarm value
@@ -2505,18 +2448,17 @@ Principles
 determined from the partial rating sound levels Lr,i for each noise phase as follows,
 whereby separate calculations are made for daytime (07 to 19 hours) and night-time
 (19 to 07 hours):
-Lr = 10 x log Σ 100,1 x Lr,i
-2
+Lr = 10  log  100,1  Lr,i
+i
+2 The partial rating sound level Lr,i is determined for the average daily duration of
 
-The partial rating sound level Lr,i is determined for the average daily duration of
 the noise phase i as follows:
 Lr,i = Leq,i + K1,i + K2,i + K3,i + 10 x log (ti/to)
-
-34
+33
 
 814.41
 
-Noise Abatement Ordinance
+Protection of the Ecological Balance
 
 where:
 Leq,i
@@ -2524,7 +2466,7 @@ K1,i
 K2,i
 K3,i
 ti
-to =
+to
 
 is the equivalent continuous A-weighted sound level during the noise phase
 i;
@@ -2532,7 +2474,7 @@ is the level correction for the noise phase i;
 is the level correction for the noise phase i;
 is the level correction for the noise phase i;
 is the average daily duration of the noise phase i in minutes;
-720 minutes.
+= 720 minutes.
 
 3 Noise phases are time periods in which the exposure point is subject to uniform
 
@@ -2585,6 +2527,9 @@ for noise according to Number 1 paragraph 1 letter e
 2 The level correction K2 takes account of the audibility of the tonality content of the
 
 noise at the point of exposure and is equal to:
+
+34
+
 a.
 
 for non-audible tonality content
@@ -2609,18 +2554,13 @@ for strongly audible tonality content
 
 6.
 
-35
-
 814.41
 
-Protection of the Ecological Balance
+Noise Abatement Ordinance
 
 3 The level correction K3 takes account of the audibility of the pulse content of the
 
 noise at the point of exposure and is equal to:
-
-36
-
 a.
 
 for non-audible pulse content
@@ -2645,11 +2585,13 @@ for strongly audible pulse content
 
 6.
 
+35
+
 814.41
 
-Noise Abatement Ordinance
+Protection of the Ecological Balance
 
-Annex 759
+Annex 760
 (Art. 40 para. 1)
 
 Exposure Limit Values for Noise from Civil Firing Range
@@ -2658,12 +2600,13 @@ Installations
 
 Scope
 
-1 The exposure limit values specified in Number 2 apply to the noise from civil firing
+1 The exposure limit values specified in Number 2 apply to the noise from civil
 
-range installations at which only hand guns or small arms are used to fire at stationary or moving targets.
+firing range installations at which only hand guns or small arms are used to fire at
+stationary or moving targets.
 2 The hand guns or small arms used at the firing range installations are allocated to
-
 the following weapons categories:
+
 a.
 
 assault rifles and portable firearms of comparable calibre;
@@ -2694,7 +2637,7 @@ other firearms.
 
 3 Firing range installations are public if they are used for shooting practice in ac-
 
-cordance with Articles 62 and 63 of the Armed Forces Act of 3 February 199560.
+cordance with Articles 62 and 63 of the Armed Forces Act of 3 February 199561.
 
 2
 
@@ -2740,22 +2683,21 @@ weapons in categories a or b, the level correction Ki < –15, no alarm values a
 For such installations, no soundproofing measures under Article 15 are required. The
 level correction Ki is calculated as specified in Number 321.
 
-59
-
 60
+61
 
-Amended by No I of the Ordinance of 23 Aug. 2006 (AS 2006 3693.). Revised in accordance with No II para. 1 of the Ordinance of 30 June 2010, in force since 1 Aug. 2010 (AS
-2010 3223).
+36
+
+Amended by No I of the O of 23 Aug. 2006 (AS 2006 3693.). Revised in accordance with
+No II para. 1 of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
 SR 510.10
 
-37
-
-814.41
+Noise Abatement Ordinance
 
 3
 31
 
-Protection of the Ecological Balance
+814.41
 
 Determination of rating sound level
 Principles
@@ -2789,8 +2731,8 @@ Mi
 j
 
 4 The energetically averaged single shot sound level Lj must be determined using the
-measurements of the A-weighted maximum sound level with the FAST time constants.
 
+measurements of the A-weighted maximum sound level with the FAST time constants.
 Where:
 Mj
 
@@ -2827,13 +2769,13 @@ public holiday, averaged over three years, for each weapons category.
 exercises that take place regularly over a period of three years must be taken into
 account.
 
-38
+37
 
-Noise Abatement Ordinance
+814.41
 
 322
 
-814.41
+Protection of the Ecological Balance
 
 Determination of the number of firing half-days
 
@@ -2857,13 +2799,13 @@ ry is determined from the operational logs.
 firing range installations are new or have been modified, the number of shots M is
 determined from forecasts of future use.
 
-39
+38
 
 814.41
 
-Protection of the Ecological Balance
+Noise Abatement Ordinance
 
-Annex 861
+Annex 862
 (Art. 40 para. 1)
 
 Exposure Limit Values for Noise at Military Aerodromes
@@ -2931,18 +2873,20 @@ In addition to the exposure limit values expressed as Lr, the exposure limit val
 specified in Annex 5 and expressed as Lr, referred to below as Lrz, also apply to the
 noise from civilian traffic at military airfields.
 
-61
+62
 
-40
+Inserted by No II of the O of 27 June 1995 (AS 1995 3694). Revised in accordance with
+No II para. 2 of the O of 12 April 2000 (AS 2000 1388) and of the O of 23 Aug. 2006, in
+force since 1 Nov. 2006 (AS 2006 3693).
 
-Inserted by No II of the Ordinance of 27 June 1995 (AS 1995 3694). Revised in accordance with No II para. 2 of the Ordinance of 12 April 2000 (AS 2000 1388) and of the Ordinance of 23 Aug. 2006, in force since 1 Nov. 2006 (AS 2006 3693).
+39
 
 814.41
 
-Noise Abatement Ordinance
-
 3
 31
+
+Protection of the Ecological Balance
 
 Determination of the Rating Sound Level
 Principles
@@ -2952,15 +2896,12 @@ Principles
 rating sound levels Lrm for military aircraft noise and Lrz for civil aircraft noise, as
 follows:
 Lr  10  log( 10 0 ,1 Lrm  10 0 ,1 Lrz )
-2 The rating sound level Lr is determined in the same way as the corresponding Lr
-z
+2 The rating sound level Lrz is determined in the same way as the corresponding Lr
 
 for civil aerodromes specified in Annex 5 Numbers 3 and 4.
-3 The rating sound level Lr
+3 The rating sound level Lrm is determined from the partial rating sound levels Lrj,
 
-m is determined from the partial rating sound levels Lrj,
 for noise from jet aircraft, and Lrp, for noise from propeller aircraft, as follows:
-
 Lrm  10  log(10
 
 0,1 Lr j
@@ -2971,32 +2912,32 @@ Lrm  10  log(10
 
 )
 
-4 The partial rating sound level Lr is the sum of the equivalent continuous Aj
+4 The partial rating sound level Lrj is the sum of the equivalent continuous A-
+
 weighted sound level Leqj arising from the operation of jet aircraft, and the level
 corrections K0 and K1:
-
 Lrj = Leqj + K0 + K1
-5 The
-
-partial rating sound level Lrp is the sum of the equivalent continuous Aweighted sound level Leqp arising from the operation of propeller aircraft, and the
+5 The partial rating sound level Lrp is the sum of the equivalent continuous Aweighted sound level Leqp arising from the operation of propeller aircraft, and the
 level corrections K0 and K2:
+
 Lrp = Leqp + K0 + K2
-6 The equivalent continuous sound levels Leq and Leq are calculated for the averj
-p
+6 The equivalent continuous sound levels Leqj and Leqp are calculated for the aver-
 
 age number of hourly flight movements for a day with an average level of traffic,
 whereby flight movements of jet aircraft and propeller aircraft are counted separately (number of flight movements nj and np).
-7 Flight movements are all takeoffs and landings of jet and propeller aircraft. Goarounds count as two flight movements.
+7 Flight movements are all takeoffs and landings of jet and propeller aircraft. Go-
+
+arounds count as two flight movements.
 
 32
 
 Numbers of Flight Movements nj and np for Military
 Aerodromes
 
-1 For existing military aerodromes, the number of flight movements n and n are
-j
-p
+1 For existing military aerodromes, the number of flight movements nj and np are
 determined as follows:
+
+40
 
 a.
 
@@ -3009,12 +2950,11 @@ b.
 for these six months, the number of flight movements of jet aircraft Mj and
 propeller aircraft Mp are determined;
 
-41
+Noise Abatement Ordinance
 
-814.41
 c.
 
-Protection of the Ecological Balance
+814.41
 
 the numbers of flight movements nj and np are calculated from Mj and Mp by
 averaging them over 130 days and twelve daytime hours:
@@ -3029,32 +2969,25 @@ movements nj and np are determined from forecasts of traffic volume.
 
 Level Corrections
 
-1 The level correction K
-
-0 is equal to -8.
-
-2 The level correction K
-
-1 is calculated from the annual number of flight movements
+1 The level correction K0 is equal to -8.
+2 The level correction K1 is calculated from the annual number of flight movements
 of jet aircraft Nj as follows:
 
 K1 = 0 for Nj < 15 000
 K1 = 10 x log (Nj/15 000) for Nj ≥ 15 000
-3 The level correction K
-
-2 is calculated from the annual number of flight movements
+3 The level correction K2 is calculated from the annual number of flight movements
 of propeller aircraft Np as follows:
 
 K2 = 0 for Np < 15 000
 K2 = 10 x log (Np/15 000) for Np ≥ 15 000
 
-42
+41
 
 814.41
 
-Noise Abatement Ordinance
+Protection of the Ecological Balance
 
-Annex 962
+Annex 963
 (Art. 40 para. 1)
 
 Exposure Limit Values for Noise from Military Firing Ranges
@@ -3126,18 +3059,21 @@ Principles
 The rating sound level Lr for the firing noise from military firing ranges and training
 grounds is calculated as follows from the sound levels LAE1 and LAE2 and the level
 corrections K1 and K2:
-Lr =10 x log (100 x1 x L AE1 + 100 x 1x(L AE2 +K1) ) – 10 x log(T) + K2
+Lr =10 . log(100.1 L AE1 +100.1 (L AE2 +K1) ) – 10 . log(T) + K2
+.
 
-62
+63
 
-Inserted by No II para. 2 of the Ordinance of 30 June 2010, in force since 1 Aug. 2010
-(AS 2010 3223).
+42
 
-43
+.
+
+Inserted by No II para. 2 of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010
+3223).
+
+Noise Abatement Ordinance
 
 814.41
-
-Protection of the Ecological Balance
 
 Where:
 Lr
@@ -3180,4 +3116,10 @@ determined from surveys carried out over three years.
 of shots is available or if the installations are new or have been modified, the number
 of shots is determined from forecasts of future use.
 
+43
+
+814.41
+
 44
+
+Protection of the Ecological Balance
