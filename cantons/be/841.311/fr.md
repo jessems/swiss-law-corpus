@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/103635/fr"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/103640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2018)
+du 16.09.2009 (état au 01.04.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -302,58 +302,64 @@ Aide, soins et tâches d’assistance à domicile
 Sont considérées comme des soins toutes les prestations au sens de l’article
 7, alinéa 2 de l’ordonnance du DFI du 29 septembre 1995 sur les prestations
 dans l’assurance obligatoire des soins en cas de maladie (ordonnance sur les
-prestations de l’assurance des soins, OPAS)2).
+prestations de l’assurance des soins, OPAS)1).
 2
 
 Il n’est pas remboursé de frais pour des prestations au sens de l’alinéa 1, à
-l’exception des soins de base nécessaires au sens de l’article 7, alinéa 2, lettre
-c, chiffre 1 OPAS, qui sont dispensés par des membres de la famille.
-3
+l’exception *
+a*
 
+de la participation aux coûts des bénéficiaires de prestations au sens de
+l’article 25d de l’ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)2) et
+b * des soins de base nécessaires au sens de l’article 7, alinéa 2, lettre c,
+chiffre 1 OPAS, qui sont dispensés par des membres de la famille.
+3
 Les frais, dûment établis, pour les soins de base dispensés par des membres
-de la famille (al. 2) sont remboursés au tarif horaire de 25 francs et jusqu’à
-concurrence de 9600 francs par an, si lesdits membres de la famille ne sont
-pas pris en compte dans le calcul de la prestation complémentaire.
+de la famille (al. 2, lit. b) sont remboursés au tarif horaire de 25 francs et jusqu’à concurrence de 9600 francs par an, si lesdits membres de la famille ne
+sont pas pris en compte dans le calcul de la prestation complémentaire. *
 Art. 16 *
 2. Aide et tâches d’assistance à domicile
 1
 Sont considérés comme aide et tâches d’assistance à domicile
 a
 
+b
+c
+d
+
+1)
+2)
+
 les visites régulières permettant de retarder ou d’éviter l’admission dans
 un foyer ou un hôpital de personnes souffrant de déficits cognitifs ou de
 maladies psychiques, vivant seules et ayant occasionnellement besoin
 d’un contrôle ou d’une surveillance minime;
-b
 l’accompagnement lors de promenades hors du domicile visant à préserver la mobilité, à maintenir un contact avec le monde extérieur et à prévenir l’immobilité, l’isolement social et la souffrance psychique;
-c
 l’aide apportée lors d’enchaînement de mouvements, en dehors de toute
 séquence thérapeutique, visant à maintenir ou à rétablir les capacités ou
 l’autonomie de la personne;
-d
 la présence d’une personne permettant de décharger ponctuellement les
 membres de la famille s’occupant d’une personne mourante, en complément aux prestations de soins palliatifs ou d’un adulte souffrant de déficits
 cognitifs qui nécessitent une surveillance permanente et
+
+RS 832.112.31
+RSB 860.111
+
+841.311
+
+8
+
 e
+
 l’installation, la location et la maintenance d’un système d’appel d’urgence
 pour les personnes qui courent des risques de chutes, afin d’éviter leur
 admission dans un foyer ou un hôpital.
 2
 Ont droit aux prestations prévues à l’alinéa 1 les personnes qui
 a
-
-2)
-
-bénéficient d’une allocation pour impotent et
-
-RS 832.112.31
-
-841.311
-
-8
-
 b*
 
+bénéficient d’une allocation pour impotent et
 démontrent, en présentant un rapport médical succinct de dix lignes au
 plus, qu’elles remplissent les conditions énumérées à l’alinéa 1.
 3
@@ -394,11 +400,6 @@ n’ont pas encore atteint l’âge ordinaire donnant droit à la rente de l’A
 La personne assurée a droit au remboursement des frais au sens de l'alinéa 7
 sur présentation d'un rapport médical succinct de dix lignes au plus indiquant
 dans quelle mesure les conditions énumérées à l'alinéa 1 sont remplies. *
-Art. 17 *
-3. Aide et tâches d’assistance au ménage
-1
-Les frais, dûment établis, inhérents à l’aide nécessaire ainsi qu’aux tâches
-d’assistance apportées dans la tenue du ménage sont remboursés.
 1)
 2)
 
@@ -409,6 +410,11 @@ Ancien alinéa 6
 
 841.311
 
+Art. 17 *
+3. Aide et tâches d’assistance au ménage
+1
+Les frais, dûment établis, inhérents à l’aide nécessaire ainsi qu’aux tâches
+d’assistance apportées dans la tenue du ménage sont remboursés.
 2
 
 Lorsqu’une attestation du besoin au sens de l’alinéa 3 et un rapport médical
@@ -1093,6 +1099,10 @@ Décision
 13.12.2017
 13.12.2017
 13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 
 841.311
 Entrée en vigueur
@@ -1126,6 +1136,10 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 
 Elément
 
@@ -1163,6 +1177,10 @@ Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, d
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 3
 
 introduit
 modifié
@@ -1193,6 +1211,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
 modifié
 
 15-78
@@ -1225,6 +1247,10 @@ modifié
 17-067
 17-067
 17-067
+17-071
+17-071
+17-071
+17-071
 
 841.311
 
@@ -1272,10 +1298,10 @@ Art. 10 al. 1
 Art. 10 al. 2
 Art. 14
 Art. 14 al. 3
-Art. 16
-Art. 16 al. 2, b
-Art. 16 al. 2, b
-Art. 16 al. 2, b
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 3
 
 16.09.2009
 26.10.2011
@@ -1314,10 +1340,10 @@ Art. 16 al. 2, b
 08.11.2017
 04.12.2013
 04.12.2013
-17.10.2012
-12.03.2014
-16.09.2015
-19.10.2016
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 
 Entrée en vigueur
 01.01.2010
@@ -1357,10 +1383,10 @@ Entrée en vigueur
 01.01.2018
 01.01.2014
 01.01.2014
-01.01.2013
-01.04.2014
-01.01.2016
-01.01.2017
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 
 Modification
 
@@ -1404,8 +1430,8 @@ modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
+introduit
+introduit
 modifié
 
 09-108
@@ -1445,10 +1471,10 @@ modifié
 17-055
 14-9
 14-9
-12-87
-14-35
-15-78
-16-064
+17-071
+17-071
+17-071
+17-071
 
 21
 
@@ -1458,6 +1484,10 @@ Elément
 
 Décision
 
+Art. 16
+Art. 16 al. 2, b
+Art. 16 al. 2, b
+Art. 16 al. 2, b
 Art. 16 al. 3
 Art. 16 al. 3
 Art. 16 al. 3
@@ -1489,6 +1519,10 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+17.10.2012
+12.03.2014
+16.09.2015
+19.10.2016
 12.03.2014
 16.09.2015
 19.10.2016
@@ -1521,6 +1555,10 @@ Annexe 1
 17.09.2014
 
 Entrée en vigueur
+01.01.2013
+01.04.2014
+01.01.2016
+01.01.2017
 01.04.2014
 01.01.2016
 01.01.2017
@@ -1564,6 +1602,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1587,6 +1629,10 @@ introduit
 introduit
 Contenu modifié
 
+12-87
+14-35
+15-78
+16-064
 14-35
 15-78
 16-064

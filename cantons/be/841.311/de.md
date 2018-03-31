@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/103635/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/103640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG)
-vom 16.09.2009 (Stand 01.01.2018)
+vom 16.09.2009 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, 10 Absatz 2, 14 und 21 des Bundesgesetzes
@@ -276,25 +276,33 @@ Als Pflege gelten alle Leistungen gemäss Artikel 7 Absatz 2 der Verordnung
 des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)2).
 2
 
-Es werden keine Kosten für Leistungen nach Absatz 1 vergütet, ausser für die
-von Familienangehörigen erbrachte notwendige Grundpflege im Sinne von Artikel 7 Absatz 2 Buchstabe c Ziffer 1 KLV.
-3
+Es werden keine Kosten für Leistungen nach Absatz 1 vergütet, ausser für *
 
-Ausgewiesene Kosten für die von Familienangehörigen erbrachte notwendige
-Grundpflege (Abs. 2) werden mit 25 Franken pro Stunde und höchstens 9600
-Franken pro Jahr vergütet, wenn die oder der Familienangehörige nicht in die
-EL-Berechnung eingeschlossen ist.
+a*
+b*
 
 1)
 2)
+3)
+
+die von der versicherten Person zu tragende Kostenbeteiligung nach Artikel 25d der Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)3) und
+die von Familienangehörigen erbrachte notwendige Grundpflege im Sinne
+von Artikel 7 Absatz 2 Buchstabe c Ziffer 1 KLV.
 
 Zu beziehen bei: Zentralstelle für Medizinaltarife UVG, Postfach 4358, 6002 Luzern
 SR 832.112.31
+BSG 860.111
 
 7
 
 841.311
 
+3
+
+Ausgewiesene Kosten für die von Familienangehörigen erbrachte notwendige
+Grundpflege (Abs. 2 Bst. b) werden mit 25 Franken pro Stunde und höchstens
+9600 Franken pro Jahr vergütet, wenn die oder der Familienangehörige nicht in
+die EL-Berechnung eingeschlossen ist. *
 Art. 16 *
 2. Hilfe und Betreuung zu Hause
 1
@@ -334,11 +342,6 @@ die keine Hilflosenentschädigung beziehen, wenn sie an einer progredienten,
 weit fortgeschrittenen Krankheit leiden und zu der Zeit, in der die Erkrankung
 nicht mehr auf eine kurative Behandlung anspricht, nur noch eine begrenzte
 Lebenserwartung haben. Der Bedarf an dieser Leistung ist mit einem kleinen Arztbericht bis zehn Zeilen (Abs. 2 Bst. b) nachzuweisen, aus dem hervorgeht, inwieweit die Voraussetzungen nach Absatz 1 Buchstabe d erfüllt sind. 1) *
-5
-
-Die Kosten für Leistungen nach Absatz 1 werden mit höchstens 46 Franken
-pro Stunde und mit einer Wegpauschale von 5 Franken vergütet, wenn der Bedarf mit einem kleinen Arztbericht bis zehn Zeilen nach Absatz 2 Buchstabe b
-nachgewiesen wird. Die Wegpauschale wird höchstens einmal pro Tag vergütet. *
 1)
 
 Entspricht dem bisherigen Absatz 3
@@ -347,6 +350,11 @@ Entspricht dem bisherigen Absatz 3
 
 8
 
+5
+
+Die Kosten für Leistungen nach Absatz 1 werden mit höchstens 46 Franken
+pro Stunde und mit einer Wegpauschale von 5 Franken vergütet, wenn der Bedarf mit einem kleinen Arztbericht bis zehn Zeilen nach Absatz 2 Buchstabe b
+nachgewiesen wird. Die Wegpauschale wird höchstens einmal pro Tag vergütet. *
 6
 
 Lebt die versicherte Person in einer an ein Heim angegliederten Wohnung
@@ -389,10 +397,6 @@ bis zehn Zeilen (Abs. 2) müssen vorgelegt werden, wenn ein neuer Bedarf besteht
 Lebt die versicherte Person in einer an ein Heim angegliederten Wohnung
 und erbringt das Heim die Leistungen, wird keine Wegpauschale nach Absatz 2
 vergütet. *
-5
-
-Erbringt eine Organisation in einem Einsatz hauswirtschaftliche und sozialbetreuerische Leistungen, wird nur eine Wegpauschale vergütet.
-
 1)
 
 Entspricht dem bisherigen Absatz 6
@@ -401,6 +405,9 @@ Entspricht dem bisherigen Absatz 6
 
 841.311
 
+5
+
+Erbringt eine Organisation in einem Einsatz hauswirtschaftliche und sozialbetreuerische Leistungen, wird nur eine Wegpauschale vergütet.
 6
 
 Bezieht die versicherte Person keine Hilflosenentschädigung, werden höchstens 9600 Franken pro Jahr für die Kosten für hauswirtschaftliche Leistungen
@@ -438,27 +445,30 @@ Hilfe, Pflege und Betreuung von Behinderten in Tagesstrukturen
 Die Kosten für Hilfe, Pflege und Betreuung von Behinderten in Tagesheimen,
 Beschäftigungsstätten und ähnlichen Tagesstrukturen werden vergütet, wenn
 a
-b
 
 sich die behinderte Person mehr als fünf Stunden pro Tag dort aufhält und
-die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten
-Träger betrieben wird.
-2
-Pro Tag, an dem sich die behinderte Person in der Tagesstruktur aufhält, werden höchstens 45 Franken vergütet.
-1)
 
-2)
+1)
 
 Durch den Regierungsrat am 28. Oktober 2015 in Anwendung von Artikel 27 des Publikations gesetzes berichtigt; RRB Nr.1266
 SR 832.102
 
+2)
+
 841.311
+
+10
+
+b
+
+die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten
+Träger betrieben wird.
+2
+Pro Tag, an dem sich die behinderte Person in der Tagesstruktur aufhält, werden höchstens 45 Franken vergütet.
 3
 
 a
 b
-
-10
 
 Keine Kosten werden vergütet, wenn die behinderte Person
 für ihre Tätigkeit in der Tagesstruktur mehr als 50 Franken pro Monat in
@@ -501,17 +511,18 @@ Notfalltransporte in der Schweiz,
 notwendige Verlegungen in der Schweiz,
 Transporte zur nächstgelegenen medizinischen Behandlungsstelle,
 Transporte zu Tagesstrukturen (Art. 19).
-2
-Für die Transporte nach Absatz 1 Buchstaben c und d werden die Kosten für
-die Benützung der 2. Klasse eines öffentlichen Verkehrsmittels vergütet. Ist die
-versicherte Person wegen ihrer Krankheit oder Behinderung auf die Benützung
-eines anderen Transportmittels angewiesen, werden die dafür entstandenen
-Kosten vergütet.
 
 11
 
 841.311
 
+2
+
+Für die Transporte nach Absatz 1 Buchstaben c und d werden die Kosten für
+die Benützung der 2. Klasse eines öffentlichen Verkehrsmittels vergütet. Ist die
+versicherte Person wegen ihrer Krankheit oder Behinderung auf die Benützung
+eines anderen Transportmittels angewiesen, werden die dafür entstandenen
+Kosten vergütet.
 Art. 23
 
 Hilfsmittel und Pflegehilfsgeräte
@@ -549,11 +560,6 @@ Art. 25
 Bezügerinnen und Bezüger von Altersrenten der AHV haben Anspruch auf die
 Vergütung eines Drittels des von der AHV geleisteten Kostenbeitrags für Hilfsmittel, die im Anhang zur Verordnung des EDI vom 28. August 1978 über die
 Abgabe von Hilfsmitteln durch die Altersversicherung (HVA) 1) aufgeführt sind.
-Art. 26
-4. Im Ausland gekaufte Hilfsmittel und Pflegehilfsgeräte
-1
-Wird ein Hilfsmittel oder Pflegehilfsgerät, für das die Anschaffungskosten vergütet werden, im Ausland gekauft, so werden diese Kosten erstattet, wenn der
-dafür bezahlte Preis deutlich niedriger ist als in der Schweiz.
 
 1)
 
@@ -563,6 +569,11 @@ SR 831.135.1
 
 12
 
+Art. 26
+4. Im Ausland gekaufte Hilfsmittel und Pflegehilfsgeräte
+1
+Wird ein Hilfsmittel oder Pflegehilfsgerät, für das die Anschaffungskosten vergütet werden, im Ausland gekauft, so werden diese Kosten erstattet, wenn der
+dafür bezahlte Preis deutlich niedriger ist als in der Schweiz.
 Art. 27
 5. Abgabe aus IV-Depots und Rücknahme
 1
@@ -601,11 +612,6 @@ Für die Festsetzung und Auszahlung der Ergänzungsleistungen ist die Ausgleichs
 
 Der Anspruch auf Ergänzungsleistungen ist schriftlich bei der AHV-Zweigstelle
 am Wohnsitz der Ansprecherin oder des Ansprechers geltend zu machen.
-3
-
-Stellvertretung ist zulässig, falls die Ansprecherin oder der Ansprecher ihre
-oder seine Interessen nicht selber vertreten kann.
-
 1)
 
 SR 831.232.51
@@ -614,6 +620,10 @@ SR 831.232.51
 
 841.311
 
+3
+
+Stellvertretung ist zulässig, falls die Ansprecherin oder der Ansprecher ihre
+oder seine Interessen nicht selber vertreten kann.
 Art. 31
 Prüfung der Angaben
 1
@@ -649,10 +659,6 @@ Heime und Spitäler, die auf der Spital- und Pflegeheimliste aufgeführt sind,
 können die zwischen dem 1. Januar 1991 und dem 31. Dezember 2010 vom
 Kanton gemäss Sozialhilfegesetzgebung erhaltenen Investitionsbeiträge zurückerstatten. Davon ausgenommen sind Investitionsbeiträge, die für besondere Fälle wie beispielsweise das Erreichen des Minergiestandards 2010 oder
 Massnahmen zur Erdbebenertüchtigung ausgerichtet worden sind.
-2
-
-Heime und Spitäler, die Investitionsbeiträge zurückerstatten wollen, haben mit
-der Gesundheits- und Fürsorgedirektion eine Rückerstattungsvereinbarung abzuschliessen. Diese tritt am 1. Januar 2011 in Kraft.
 
 1)
 
@@ -662,6 +668,10 @@ BSG 842.111.1
 
 14
 
+2
+
+Heime und Spitäler, die Investitionsbeiträge zurückerstatten wollen, haben mit
+der Gesundheits- und Fürsorgedirektion eine Rückerstattungsvereinbarung abzuschliessen. Diese tritt am 1. Januar 2011 in Kraft.
 3
 
 Mit Abschluss der Rückerstattungsvereinbarung gelten insbesondere folgende Bedingungen:
@@ -698,23 +708,24 @@ a
 b
 c
 d
-e
 
 das Heim über eine Betriebsbewilligung nach HEV verfügt,
 ein Notrufsystem vorhanden ist und im Falle eines Notrufs innerhalb von
 15 Minuten jemand, der die Situation einschätzen und entsprechende Hilfe anfordern kann, bei der Wohnungsbewohnerin oder dem -bewohner ist,
 allen Wohnungsbewohnerinnen und -bewohnern ein Tarifausweis mit Pflegestufe 0 mit dem Vermerk «Wohnheimmodell» ausgestellt wird,
 der Übertritt in die stationäre Pflege des Heims jederzeit möglich ist und
-alle Mahlzeiten und die Wohnungsreinigung in der Taxe inbegriffen sind.
 
 15
 
 841.311
 
-2
+e
 
+alle Mahlzeiten und die Wohnungsreinigung in der Taxe inbegriffen sind.
 Bei Personen, die vor dem 1. Januar 2013 in einer an ein Heim angegliederten Wohnung nach Absatz 1 gelebt und jährliche Ergänzungsleistungen bezogen haben und weiterhin in einer solchen Wohnung leben, gilt die Wohnung
 auch nach dem 1. Januar 2013 als Teil eines anerkannten Heims. *
+2
+
 3
 
 Als anrechenbare Ausgabe werden höchstens 115 Franken anerkannt. 1)
@@ -747,13 +758,6 @@ Betreuung zu Hause, für die die Rechnungsstellung zwischen dem 1. Januar
 2013 und dem 31. Dezember 2014 erfolgt, die Voraussetzung nach Artikel 16
 Absatz 2 Buchstabe a EV ELG nicht erfüllen.
 
-T2 Übergangsbestimmung der Änderung vom 17.09.2014 *
-Art. T2-1 *
-1
-Bei einer Person, die dauernd oder längere Zeit in einem Heim oder Spital der
-Spital- und Pflegeheimliste des Kantons Bern lebt, bei der die Pflegestufe bis
-am 31. Dezember 2014 ermittelt worden ist, bleibt die Pflegestufe bis längstens
-am 30. Juni 2015 gültig, sofern sich der Pflegebedarf dieser Person nicht vorher ändert.
 1)
 2)
 3)
@@ -763,9 +767,19 @@ BSG 213.221
 BSG 215.321.5
 
 841.311
-Bern, 16. September 2009
 
 16
+
+T2 Übergangsbestimmung der Änderung vom 17.09.2014 *
+Art. T2-1 *
+1
+Bei einer Person, die dauernd oder längere Zeit in einem Heim oder Spital der
+Spital- und Pflegeheimliste des Kantons Bern lebt, bei der die Pflegestufe bis
+am 31. Dezember 2014 ermittelt worden ist, bleibt die Pflegestufe bis längstens
+am 30. Juni 2015 gültig, sofern sich der Pflegebedarf dieser Person nicht vorher ändert.
+
+Bern, 16. September 2009
+
 Im Namen des Regierungsrates
 Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
@@ -1029,6 +1043,10 @@ Beschluss
 13.12.2017
 13.12.2017
 13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 
 18
 Inkrafttreten
@@ -1061,6 +1079,10 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 
 Element
 Art. 3 Abs. 1, a
@@ -1092,6 +1114,10 @@ Art. 3 Abs. 1, a
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, d
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 3
 
 Änderung
 geändert
@@ -1122,6 +1148,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -1154,6 +1184,10 @@ BAG-Fundstelle
 17-067
 17-067
 17-067
+17-071
+17-071
+17-071
+17-071
 
 19
 
@@ -1198,11 +1232,11 @@ Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 14
 Art. 14 Abs. 3
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 3
 Art. 16
-Art. 16 Abs. 2, b
-Art. 16 Abs. 2, b
-Art. 16 Abs. 2, b
-Art. 16 Abs. 3
 
 Beschluss
 16.09.2009
@@ -1242,11 +1276,11 @@ Beschluss
 08.11.2017
 04.12.2013
 04.12.2013
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 17.10.2012
-12.03.2014
-16.09.2015
-19.10.2016
-12.03.2014
 
 Inkrafttreten
 01.01.2010
@@ -1286,11 +1320,11 @@ Inkrafttreten
 01.01.2018
 01.01.2014
 01.01.2014
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 01.01.2013
-01.04.2014
-01.01.2016
-01.01.2017
-01.04.2014
 
 Änderung
 Erstfassung
@@ -1331,8 +1365,8 @@ geändert
 Titel geändert
 geändert
 geändert
-geändert
-geändert
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -1374,14 +1408,18 @@ BAG-Fundstelle
 17-055
 14-9
 14-9
+17-071
+17-071
+17-071
+17-071
 12-87
-14-35
-15-78
-16-064
-14-35
 
 841.311
 Element
+Art. 16 Abs. 2, b
+Art. 16 Abs. 2, b
+Art. 16 Abs. 2, b
+Art. 16 Abs. 3
 Art. 16 Abs. 3
 Art. 16 Abs. 3
 Art. 16 Abs. 4
@@ -1414,6 +1452,10 @@ Anhang 1
 
 20
 Beschluss
+12.03.2014
+16.09.2015
+19.10.2016
+12.03.2014
 16.09.2015
 19.10.2016
 19.10.2016
@@ -1445,6 +1487,10 @@ Beschluss
 17.09.2014
 
 Inkrafttreten
+01.04.2014
+01.01.2016
+01.01.2017
+01.04.2014
 01.01.2016
 01.01.2017
 01.01.2017
@@ -1483,6 +1529,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1507,6 +1557,10 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+14-35
+15-78
+16-064
+14-35
 15-78
 16-064
 16-064
