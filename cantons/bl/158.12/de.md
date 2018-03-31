@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2015-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/2146/show_as_json"
+version: "2018-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/2151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen
 
-Vom 23.03.2010 (Stand 01.04.2015)
+Vom 23.03.2010 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -323,6 +323,12 @@ beschliesst:
 
 <sup>1</sup> Die Vergütung der externen Expertinnen und Experten erfolgt im Rahmen eines Auftragsverhältnisses. Die Höhe der Vergütung wird im Rahmen des Wahlbeschlusses festgelegt.
 
+###### § 30a \* Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft.
+
+<sup>1</sup> Die Präsidentin oder der Präsident der Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft erhält für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer oder seiner Tätigkeit eine Vergütung von CHF 120 pro Stunde.
+
+<sup>2</sup> Die Mitglieder der Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft erhalten für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer Tätigkeit eine Vergütung von CHF 80 pro Stunde.
+
 ###### § 31 Weitere Kommissionen
 
 <sup>1</sup> Die Mitglieder der folgenden Kommissionen erhalten eine Vergütung von CHF 60 pro Stunde:
@@ -332,7 +338,7 @@ beschliesst:
 - c. Kommission zur Beurteilung von Risikoermittlungen,
 - d. Arealbaukommission,
 - e. Nomenklaturkommission,
-- f. \* Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft.
+- f. \* …
 
 <sup>2</sup> Die Kommissionsmitglieder erhalten neben der Sitzungszeit auch diejenige Zeit vergütet, welche sie für ihre Expertentätigkeit, für Prüfungsvorbereitung und für Aktenstudium benötigen, sofern dies durch die Präsidentin, den Präsidenten oder durch die Kommission angeordnet wird.
 
@@ -363,6 +369,8 @@ GS 37.0044
 | 12.03.2013 | 01.06.2013 | § 8e | eingefügt | GS 38.90 |
 | 12.03.2013 | 01.06.2013 | § 8f | eingefügt | GS 38.90 |
 | 03.03.2015 | 01.04.2015 | § 26 | aufgehoben | GS 2015.013 |
+| 13.03.2018 | 01.04.2018 | § 30a | eingefügt | GS 2018.013 |
+| 13.03.2018 | 01.04.2018 | § 31 Abs. 1, Bst. f. | aufgehoben | GS 2018.013 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -378,7 +386,9 @@ GS 37.0044
 | § 16 | 04.12.2012 | 01.01.2013 | aufgehoben | wg. GS 37.1145 |
 | § 25 | 19.06.2012 | 01.07.2012 | totalrevidiert | GS 37.1098 |
 | § 26 | 03.03.2015 | 01.04.2015 | aufgehoben | GS 2015.013 |
+| § 30a | 13.03.2018 | 01.04.2018 | eingefügt | GS 2018.013 |
 | § 31 Abs. 1, Bst. f. | 19.04.2011 | 01.05.2011 | eingefügt | GS 37.504 |
+| § 31 Abs. 1, Bst. f. | 13.03.2018 | 01.04.2018 | aufgehoben | GS 2018.013 |
 
 [^1]: GS 33.1248, SGS 150.1
 [^2]: GS 33.691, SGS 153.15
