@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Strahlenschutzverordnung vom 26. April 2017 (StSV)"
 short: "StSV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180101-de-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strahlenschutzverordnung
 814.501
 
 (StSV)
-vom 26. April 2017 (Stand am 1. Januar 2018)
+vom 26. April 2017 (Stand am 1. April 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Strahlenschutzgesetz vom 22. März 19911 (StSG)
@@ -79,9 +79,7 @@ SR 832.20
 
 Schutz des ökologischen Gleichgewichts
 
-2 Sie gilt bei allen Expositionssituationen für künstliche und für natürliche ionisie-
-
-rende Strahlung.
+2 Sie gilt bei allen Expositionssituationen für künstliche und für natürliche ionisierende Strahlung.
 3 Sie gilt nicht für:
 
 a.
@@ -269,9 +267,9 @@ Optimierung
 1 Der Strahlenschutz ist für alle Expositionssituationen zu optimieren.
 2 Bei der Optimierung soll so weit als möglich und sinnvoll reduziert werden:
 
-4
-
 a.
+
+4
 
 die Wahrscheinlichkeit der Exposition;
 
@@ -317,12 +315,13 @@ mehrere Strahlungsquellen den Dosisgrenzwert nicht überschreitet.
 2 Die Bewilligungsinhaberin oder der Bewilligungsinhaber legt in seinem Betrieb
 
 die Dosisrichtwerte für die beruflich strahlenexponierten Personen fest.
+
 3 Die Bewilligungsbehörde (Art. 11) entscheidet, ob quellenbezogene Dosisricht-
 
 werte für die Bevölkerung erforderlich sind, und legt diese in der Bewilligung fest.
 Ist dies bei bereits bewilligten Tätigkeiten nicht erfolgt, so kann die Aufsichtsbehörde (Art. 184) quellenbezogene Dosisrichtwerte festlegen.
-4 Dosisrichtwerte sind Optimierungsinstrumente. Bei ihrer Festlegung ist der Stand
 
+4 Dosisrichtwerte sind Optimierungsinstrumente. Bei ihrer Festlegung ist der Stand
 von Wissenschaft und Technik zu berücksichtigen.
 5 Wird ein Dosisrichtwert überschritten, so sind Massnahmen zu ergreifen.
 
@@ -519,6 +518,7 @@ Bewilligungsbehörden
 1 Das Bundesamt für Gesundheit (BAG) ist, unter dem Vorbehalt von Absatz 2,
 
 Bewilligungsbehörde für alle bewilligungspflichtigen Tätigkeiten und Strahlungsquellen nach dieser Verordnung.
+
 2 Das Eidgenössische Nuklearsicherheitsinspektorat (ENSI) ist Bewilligungsbehörde
 
 für:
@@ -593,9 +593,11 @@ Ordentliches Bewilligungsverfahren
 1 Die Bewilligungsbehörde beurteilt bewilligungspflichtige Tätigkeiten und Strah-
 
 lungsquellen unter Vorbehalt der Artikel 14 und 15 im ordentlichen Verfahren.
+
 2 Sie prüft die eingereichten Gesuchsunterlagen auf Vollständigkeit, Form, Inhalt
 
 und Umfang.
+
 3 Sie entscheidet, ob quellenbezogene Dosisrichtwerte für die Bevölkerung erforder-
 
 lich sind, und legt diese in der Bewilligung fest.
@@ -671,9 +673,8 @@ Art. 16
 Befristung und Mitteilung
 
 1 Die Bewilligungsbehörde befristet die Bewilligung auf höchstens zehn Jahre.
-2 Sie teilt ihren Entscheid der Gesuchstellerin oder dem Gesuchsteller, den betroffe-
+2 Sie teilt ihren Entscheid der Gesuchstellerin oder dem Gesuchsteller, den betroffenen Kantonen und der Aufsichtsbehörde mit.
 
-nen Kantonen und der Aufsichtsbehörde mit.
 Art. 17
 
 Vorgehen bei Unklarheiten über die Zuständigkeit im
@@ -684,8 +685,11 @@ Bewilligungsverfahren
 eine Tätigkeit beide Bewilligungsbehörden, so können die Verfahren
 zusammengelegt werden.
 
-2 Als Leitbehörde gilt, wer nach Massgabe der Gesuchsunterlagen überwiegend
+2 Als
+
+Leitbehörde gilt, wer nach Massgabe der Gesuchsunterlagen überwiegend
 betroffen ist.
+
 3 Die
 
 Leitbehörde legt in Absprache mit der anderen Bewilligungsbehörde das
@@ -774,6 +778,7 @@ Strahlenschutz-
 4 Überdies können in der Datenbank technische Angaben über Strahlungsquellen
 
 gespeichert werden.
+
 5 Es gelten folgende individuellen Zugriffsberechtigungen:
 
 a.
@@ -879,9 +884,7 @@ Art. 23
 Ermittlung der Dosen in der Umgebung von Betrieben mit einer
 Bewilligung für die Abgabe an die Umwelt
 
-1 Die Bewilligungsbehörde kann von Betrieben mit einer Bewilligung für die Abga-
-
-be an die Umwelt nach den Artikeln 111–116 eine jährliche Ermittlung der Dosis für
+1 Die Bewilligungsbehörde kann von Betrieben mit einer Bewilligung für die Abgabe an die Umwelt nach den Artikeln 111–116 eine jährliche Ermittlung der Dosis für
 die durch den Betrieb am meisten exponierten Personen aus der Bevölkerung verlangen und die Vorgaben zur Ermittlung der Strahlendosen festlegen.
 
 12
@@ -971,6 +974,7 @@ Folgen der Verfahren vorliegen.
 
 bänden Empfehlungen zur Rechtfertigung der Verfahren nach den Absätzen 1 und 2
 und veröffentlicht diese.19
+
 Art. 29
 
 Rechtfertigung der individuellen Anwendung
@@ -979,6 +983,7 @@ Rechtfertigung der individuellen Anwendung
 
 tische Informationen und die Krankengeschichte berücksichtigen, um unnötige
 Strahlenexpositionen zu vermeiden.
+
 2 Wer Anwendungen verschreibt, muss eine Indikation erstellen, diese dokumentie-
 
 ren und an die durchführende Ärztin oder den durchführenden Arzt weiterleiten.
@@ -987,11 +992,13 @@ ren und an die durchführende Ärztin oder den durchführenden Arzt weiterleiten
 gen nach dem Stand von Wissenschaft und Technik verschreiben. Den Stand von
 Wissenschaft und Technik geben insbesondere Zuweisungsrichtlinien wieder, die
 auf nationalen oder internationalen Richtlinien oder Empfehlungen basieren.
-4 Jede Anwendung muss vorgängig und unter Berücksichtigung des Stands von
+4 Jede Anwendung muss vorgängig und unter Berücksichtigung des Stands
 
+von
 Wissenschaft und Technik, der Indikation und der individuellen Charakteristik des
 betroffenen Individuums von der durchführenden Ärztin oder vom durchführenden
 Arzt gerechtfertigt werden.
+
 5 Ein
 
 diagnostisches oder therapeutisches Verfahren, das nach Artikel 28 nicht
@@ -1017,9 +1024,11 @@ Strahlenschutzverordnung
 814.501
 
 heit, ohne dass bei der einzelnen Person ein individueller Krankheitsverdacht besteht. Nicht darunter fallen arbeitsmedizinische Vorsorgeuntersuchungen.
-2 Radiologische Reihenuntersuchungen dürfen nur im Rahmen eines Programms
+2 Radiologische
 
+Reihenuntersuchungen dürfen nur im Rahmen eines Programms
 durchgeführt werden. Sie müssen von einer Gesundheitsbehörde veranlasst werden.
+
 3 Sie müssen den von der zuständigen Gesundheitsbehörde für das Programm festge-
 
 legten Qualitätsanforderungen genügen.
@@ -1037,11 +1046,13 @@ Verfahrens und der Merkmale der betroffenen Person gerechtfertigt werden.
 2 Expositionen im mittleren Dosisbereich oder im Hochdosisbereich für Eignungs-
 
 untersuchungen sind verboten.
+
 3 Wird eine Exposition durch die Strafverfolgungs-, Sicherheits- oder Zollbehörden
 
 veranlasst, so muss das bildgebende Verfahren mit der niedrigsten möglichen Dosis
 durchgeführt werden, mit der die Fragestellung beantwortet werden kann. Kann eine
 Exposition nicht im Niedrigdosisbereich durchgeführt werden, so muss dies begründet und dokumentiert werden.
+
 4 Werden Expositionen aus Sicherheitsgründen routinemässig durchgeführt, so muss
 
 den untersuchten Personen die Möglichkeit gegeben werden, eine andere Untersuchungsart ohne ionisierende Strahlung zu wählen.
@@ -1056,13 +1067,14 @@ Optimierung medizinischer Expositionen
 Untersuchungen, bei Untersuchungen in der interventionellen Radiologie und bei
 Untersuchungen in der Nuklearmedizin alle Strahlendosen so niedrig halten, wie
 dies für die Gewinnung der benötigten Bildinformation möglich ist.
+
 2 Sie oder er muss bei allen therapeutischen Expositionen eine individuelle dosimet-
 
 rische Planung durchführen. Die Dosen für Risikoorgane müssen unter Berücksichtigung des beabsichtigten radiotherapeutischen Zwecks so niedrig wie möglich
 gehalten werden.
 3 Der Optimierungsprozess beinhaltet zum Schutz der Patientinnen und Patienten
-
 insbesondere:
+
 a.
 
 die Auswahl der geeigneten Ausrüstung einschliesslich der Software;
@@ -1151,8 +1163,8 @@ Anzahl der einzelnen Expositionen pro Anwendung, unterteilt in Art und
 anatomische Region.
 
 3 Es kann Dritte mit dem Erstellen von Statistiken beauftragen. Es gibt ihnen hierzu
-
 die notwendigen Daten bekannt.
+
 Art. 35
 1 Das
 
@@ -1170,10 +1182,11 @@ Strahlenschutzverordnung
 2 Es führt dazu auf der Basis der Daten nach Artikel 34 Absatz 2 nationale Erhebun-
 
 gen durch, berücksichtigt internationale Empfehlungen und publiziert die Ergebnisse.
-3 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss die eigene Praxis
 
+3 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss die eigene Praxis
 regelmässig analysieren und Abweichungen von diagnostischen Referenzwerten
 begründen.
+
 Art. 36
 
 Einbezug von Medizinphysikerinnen und -physikern
@@ -1205,8 +1218,8 @@ Nichtberuflich pflegende Personen
 
 Personen, die nichtberuflich bei der Unterstützung und Pflege von Patientinnen und
 Patienten helfen, über ihre Exposition und deren Risiken informiert sind.
-2 Für nichtberuflich pflegende Personen gilt ein Dosisrichtwert von 5 mSv effektiver
 
+2 Für nichtberuflich pflegende Personen gilt ein Dosisrichtwert von 5 mSv effektiver
 Dosis pro Jahr.
 3 Bei Feststellung einer Überschreitung des Dosisrichtwertes muss die Bewilligungs-
 
@@ -1253,6 +1266,7 @@ Schwangere und stillende Patientinnen
 
 therapeutischen Expositionen einer Patientin muss die durchführende Ärztin oder
 der durchführende Arzt abklären, ob die Patientin schwanger ist.
+
 2 Besteht eine Schwangerschaft oder kann eine solche nicht ausgeschlossen werden,
 
 so ist bei der Rechtfertigung dieser Umstand gegenüber der Notwendigkeit der
@@ -1260,6 +1274,7 @@ Exposition abzuwägen. Bei der Optimierung muss sowohl die Dosis für das ungebo
 3 Liegt der Uterus einer schwangeren Patientin im Untersuchungsbereich, so ist die
 
 Uterusdosis zu dokumentieren.
+
 4 Stillende
 
 Patientinnen müssen bei nuklearmedizinischen Expositionen über die
@@ -1275,17 +1290,18 @@ Zweck, Inhalt und Objekt
 nen nach dem Stand von Wissenschaft und Technik gerechtfertigt und optimiert sind
 und sich die Qualität und das Ergebnis der Patientenversorgung kontinuierlich
 verbessern.
+
 2 Klinische Audits beinhalten die systematische Überprüfung der patienten- und der
 
 personalbezogenen Prozesse von Verfahren mit ionisierender Strahlung in Diagnostik und Therapie und deren Vergleich mit dem Stand von Wissenschaft und Technik.
-3 Das BAG kann bei der Bewilligungsinhaberin oder dem Bewilligungsinhaber für
 
+3 Das BAG kann bei der Bewilligungsinhaberin oder dem Bewilligungsinhaber für
 die folgenden medizinischen Strahlenanwendungen alle fünf Jahre ein klinisches
 Audit veranlassen:
 
-18
-
 a.
+
+18
 
 Computertomografie;
 
@@ -1313,6 +1329,7 @@ Koordination, Vorbereitung und Durchführung
 
 (Art. 189), so müssen diese Dritten Expertinnen und Experten aus unterschiedlichen
 Institutionen und Fachgesellschaften sein.
+
 2 Zieht das BAG zur Durchführung klinischer Audits Dritte bei (Art. 189), so müs-
 
 sen diese Auditorinnen und Auditoren über langjährige Berufserfahrung in ihrem
@@ -1320,6 +1337,7 @@ Fachgebiet verfügen und von den auditierten Bewilligungsinhaberinnen und -inhab
 3 Das BAG stellt den beigezogenen Dritten die notwendigen Daten über die Bewilli-
 
 gungsinhaberinnen und -inhaber zur Verfügung.
+
 4 Stellen die beigezogenen Dritten bei der Auswertung von Audits erhebliche Ab-
 
 weichungen von den Vorschriften dieser Verordnung oder vom Stand der Wissenschaft und Technik fest, so informieren sie das BAG.
@@ -1331,6 +1349,7 @@ Bewilligungsinhaberinnen und -inhaber
 1 Sämtliche Inhaberinnen und Inhaber von Bewilligungen für Strahlenanwendungen
 
 nach Artikel 41 Absatz 3 führen jährlich eine Eigenevaluation ihrer Prozesse durch.
+
 2 Sie erstellen ein Qualitätshandbuch und legen dieses im Rahmen des Audits vor.
 3 Das Qualitätshandbuch muss mindestens eine detaillierte Beschreibung der folgen-
 
@@ -1387,6 +1406,7 @@ Bewilligungen
 1 Die Durchführung von Forschungsprojekten mit Anwendung von Strahlungsquel-
 
 len am Menschen bedarf einer Bewilligung nach Artikel 45 des Humanforschungsgesetzes vom 30. September 201120 (HFG).
+
 2 Für die Durchführung von klinischen Versuchen mit Heilmitteln, die ionisierende
 
 Strahlen aussenden können, ist zudem eine Bewilligung nach Artikel 54 des Heilmittelgesetzes vom 15. Dezember 200021 (HMG) erforderlich.
@@ -1403,6 +1423,7 @@ des Alters, der Fortpflanzungsfähigkeit, der Lebenserwartung und des Gesundheit
 3 Bei kombinierten Verfahren müssen bei der Berechnung oder der Abschätzung der
 
 Dosis teilnehmender Personen alle Strahlungsquellen berücksichtigt werden.
+
 4 Bei der Dosisberechnung oder der Dosisabschätzung muss der Unsicherheitsfaktor
 
 berücksichtigt werden.
@@ -1432,9 +1453,7 @@ c.
 die befristete Bewilligung von Radiopharmazeutika nach Artikel 9 Absatz 4
 HMG.
 
-3 Das BAG erteilt seine Zustimmung gestützt auf die im Rahmen des Zulassungsge-
-
-suches erhaltenen Unterlagen sowie auf die Beurteilung und Begründung durch die
+3 Das BAG erteilt seine Zustimmung gestützt auf die im Rahmen des Zulassungsgesuches erhaltenen Unterlagen sowie auf die Beurteilung und Begründung durch die
 Fachkommission für Radiopharmazeutika.
 
 20
@@ -1483,9 +1502,11 @@ Zubereitung und Qualitätskontrolle
 1 Wer Radiopharmazeutika zubereitet, muss die in den Fachinformationen beschrie-
 
 benen Qualitätskontrollen durchführen.
+
 2 Das BAG kann jederzeit Proben erheben, um festzustellen, ob die Anforderungen
 
 nach Artikel 46 noch erfüllt sind. Es kann dafür spezialisierte Laboratorien beiziehen.
+
 3 Das EDI kann Anforderungen an die Zubereitung und an die Anwendung von
 
 Radiopharmazeutika festlegen; dabei berücksichtigt es nationale und internationale
@@ -1499,6 +1520,7 @@ Fachkommission für Radiopharmazeutika
 1 Die Fachkommission für Radiopharmazeutika (FKRP) ist eine ständige Verwal-
 
 tungskommission im Sinne von Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199825 (RVOV).
+
 2 Sie berät das Schweizerische Heilmittelinstitut und das BAG in Fragen der Radio-
 
 pharmazie. Sie erarbeitet Gutachten zu:
@@ -1547,9 +1569,8 @@ Pflichten
 1 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss über die medizini-
 
 schen Strahlenereignisse Buch führen.
-2 Sie oder er muss mit einer interdisziplinären Arbeitsgruppe regelmässig die vorge-
 
-fallenen medizinischen Strahlenereignisse analysieren und die notwendigen betrieblichen Anpassungen zur Verhinderung ähnlicher Ereignisse vornehmen.
+2 Sie oder er muss mit einer interdisziplinären Arbeitsgruppe regelmässig die vorgefallenen medizinischen Strahlenereignisse analysieren und die notwendigen betrieblichen Anpassungen zur Verhinderung ähnlicher Ereignisse vornehmen.
 3 Sie oder er muss die folgenden medizinischen Strahlenereignisse innert 30 Tagen
 
 der Aufsichtsbehörde melden:
@@ -1610,9 +1631,13 @@ Dosis von über 10 mSv pro Jahr akkumulieren können (Art. 167 Abs. 3).
 
 die Luftfahrzeugbetreiberin oder der Luftfahrzeugbetreiber bezeichnen alle beruflich
 strahlenexponierten Personen des Betriebs.
-4 Sie oder er informiert ihre beruflich strahlenexponierten Personen regelmässig
+
+4 Sie
 
 über:
+
+oder er informiert ihre beruflich strahlenexponierten Personen regelmässig
+
 a.
 
 die bei ihrer Tätigkeit zu erwartenden Strahlendosen;
@@ -1640,6 +1665,7 @@ Kategorien
 1 Die Bewilligungsinhaberin oder der Bewilligungsinhaber teilt die beruflich strah-
 
 lenexponierten Personen nach den Absätzen 2–4 für die Überwachung in die Kategorien A und B ein.
+
 2 Zur Kategorie A gehören Personen, die:
 
 a.
@@ -1667,18 +1693,15 @@ Kategorie A angehören.
 die Tätigkeiten ausführen, bei denen ein vernachlässigbares Risiko
 besteht, dass Dosen nach Absatz 2 Buchstabe a akkumuliert werden, werden für die
 Ausübung dieser Tätigkeiten in die Kategorie B eingeteilt. Darunter fallen insbesondere Tätigkeiten:
-
-23
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 beim Betrieb diagnostischer Röntgenanlagen in Arzt-, Zahnarzt- und Tierarztpraxen ausser im Hochdosisbereich;
+23
 
+814.501
 b.
+
+Schutz des ökologischen Gleichgewichts
 
 als beruflich strahlenexponiertes Flugpersonal.
 
@@ -1733,7 +1756,6 @@ Medizinische Überwachung
 Bewilligungsinhaberin oder der Bewilligungsinhaber muss medizinische
 Abklärungen nach Artikel 11a der Verordnung vom 19. Dezember 198326 über die
 Unfallverhütung (VUV) durchführen lassen.
-
 2 Die Suva kann Arbeitnehmende den Vorschriften über die arbeitsmedizinische
 
 Vorsorge nach den Artikeln 70–89 VUV unterstellen.
@@ -1756,6 +1778,7 @@ Dosisgrenzwerte
 1 Für beruflich strahlenexponierte Personen darf die effektive Dosis den Grenzwert
 
 von 20 mSv pro Kalenderjahr nicht überschreiten.
+
 2 Für sie darf der Grenzwert für die effektive Dosis ausnahmsweise und mit Zu-
 
 stimmung der Aufsichtsbehörde bis 50 mSv pro Kalenderjahr betragen, sofern die
@@ -1783,10 +1806,11 @@ Dosisgrenzwert für junge Personen und schwangere Frauen
 1 Für Personen im Alter von 16–18 Jahren darf die effektive Dosis den Grenzwert
 
 von 6 mSv pro Kalenderjahr nicht überschreiten.
-2 Schwangere Frauen dürfen nur als beruflich strahlenexponierte Personen eingesetzt
 
+2 Schwangere Frauen dürfen nur als beruflich strahlenexponierte Personen eingesetzt
 werden, wenn gewährleistet ist, dass ab Kenntnis einer Schwangerschaft bis zu
 ihrem Ende die effektive Dosis von 1 mSv für das ungeborene Kind nicht überschritten wird.
+
 Art. 58
 
 Massnahmen bei einer Überschreitung von Dosisgrenzwerten
@@ -1804,9 +1828,7 @@ b.
 eine Äquivalentdosis von 15 mSv für die Augenlinse und von 50 mSv für
 die Haut, die Hände und die Füsse.
 
-2 Vorbehalten bleibt die Zustimmung der Aufsichtsbehörde nach Artikel 56 Ab-
-
-satz 2.
+2 Vorbehalten bleibt die Zustimmung der Aufsichtsbehörde nach Artikel 56 Absatz 2.
 3 Schwangere Frauen dürfen bei einer Überschreitung des Grenzwertes nach Artikel
 
 57 Absatz 2 während des weiteren Verlaufs der Schwangerschaft nicht mehr im
@@ -1825,6 +1847,7 @@ Art. 59
 1 Überschreitet eine Person einen Dosisgrenzwert nach Artikel 56 oder 57, so ent-
 
 scheidet die Aufsichtsbehörde, ob die Person unter ärztliche Kontrolle gestellt werden muss.
+
 2 Die Ärztin oder der Arzt teilt das Ergebnis ihrer oder seiner Untersuchung dem
 
 oder der Betroffenen und der Aufsichtsbehörde mit und schlägt die zu treffenden
@@ -1847,6 +1870,7 @@ Daten der biologischen Dosimetrie.
 4 Handelt es sich um eine Arbeitnehmerin oder einen Arbeitnehmer, so gibt die
 
 Ärztin oder der Arzt die Daten auch der Suva bekannt.
+
 5 Die Suva, oder bei Personen, die in keinem Arbeitsverhältnis stehen, die Auf-
 
 sichtsbehörde, trifft die erforderlichen Massnahmen. Sie kann einen befristeten oder
@@ -1863,6 +1887,7 @@ des Strahlenschutzes Dosisrichtwerte für beruflich strahlenexponierte Personen 
 
 strahlenexponierte Personen nicht zu einer effektiven Dosis von mehr als 100 µSv
 pro Kalenderjahr führen.
+
 3 Bei der Überschreitung eines Dosisrichtwertes muss die Arbeitspraxis überprüft
 
 und der Strahlenschutz verbessert werden.
@@ -1875,6 +1900,7 @@ Dosimetrie bei beruflich strahlenexponierten Personen
 1 Bei beruflich strahlenexponierten Personen ist die Strahlenexposition individuell
 
 und nach Anhang 4 zu ermitteln (Personendosimetrie).
+
 2 Die externe Strahlenexposition ist monatlich zu ermitteln.
 3 Die Aufsichtsbehörde kann Ausnahmen von den Absätzen 1 und 2 erlauben, wenn:
 
@@ -1898,6 +1924,7 @@ jedoch erhöhte Strahlenschutzmassnahmen getroffen werden.
 
 ständen die interne Strahlenexposition zu ermitteln ist. Es berücksichtigt dabei die
 Arbeitsbedingungen und die Art der verwendeten Radionuklide.
+
 5 Es regelt im Einvernehmen mit dem ENSI, wann ein zweites, unabhängiges Dosi-
 
 metriesystem, das eine zusätzliche Funktion erfüllt, eingesetzt werden muss.
@@ -1912,6 +1939,7 @@ ermitteln; dies bedarf der Zustimmung der Aufsichtsbehörde.
 2 Das EDI erlässt im Einvernehmen mit dem ENSI Bestimmungen zur rechnerischen
 
 Ermittlung der Strahlendosen.
+
 3 Beim Flugpersonal kann eine rechnerische Ermittlung der Strahlendosis durch die
 
 Luftfahrzeugbetreiberin oder den Luftfahrzeugbetreiber selbst erfolgen. Die dazu
@@ -1944,20 +1972,11 @@ Pflichten der Bewilligungsinhaberinnen und -inhaber oder
 der Luftfahrzeugbetreiberinnen und -betreiber bei
 der Personendosimetrie
 
-1 Die Bewilligungsinhaberinnen und -inhaber oder beim Flugpersonal die Luftfahr-
-
-zeugbetreiberinnen und -betreiber müssen die Strahlenexposition aller in ihrem
+1 Die Bewilligungsinhaberinnen und -inhaber oder beim Flugpersonal die Luftfahrzeugbetreiberinnen und -betreiber müssen die Strahlenexposition aller in ihrem
 Betrieb tätigen beruflich strahlenexponierten Personen von einer anerkannten Personendosimetriestelle ermitteln lassen. Eine rechnerische Ermittlung der Dosen nach
 Artikel 62 oder Triagemessungen zur Feststellung einer internen Strahlenexposition
 können sie auch selber durchführen.
 2 Sie tragen die Kosten der Dosimetrie.
-
-27
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 3 Sie müssen:
 
 a.
@@ -1967,8 +1986,16 @@ die betroffenen Personen über die Ergebnisse der Dosimetrie informieren;
 b.
 
 ihnen eine schriftliche Zusammenfassung aller Dosen aushändigen:
-1. nach Beendigung des Arbeitsverhältnisses,
-2. vor dem Einsatz in einem anderen Betrieb;
+27
+
+814.501
+1.
+2.
+
+Schutz des ökologischen Gleichgewichts
+
+nach Beendigung des Arbeitsverhältnisses,
+vor dem Einsatz in einem anderen Betrieb;
 
 c.
 
@@ -1996,10 +2023,9 @@ Pflichten der Bewilligungsinhaberinnen und -inhaber oder der
 Luftfahrzeugbetreiberinnen und -betreiber bei einer rechnerischen
 Ermittlung der Strahlendosis
 
-1 Die Bewilligungsinhaberinnen und -inhaber oder beim Flugpersonal die Luftfahr-
-
-zeugbetreiberinnen und -betreiber müssen im Falle einer im Betrieb durchgeführten
+1 Die Bewilligungsinhaberinnen und -inhaber oder beim Flugpersonal die Luftfahrzeugbetreiberinnen und -betreiber müssen im Falle einer im Betrieb durchgeführten
 rechnerischen Ermittlung der Strahlendosis nach Artikel 62 melden:
+
 a.
 
 die Daten nach Artikel 73: dem zentralen Dosisregister (Art. 72);
@@ -2023,12 +2049,6 @@ Arbeitstages der Aufsichtsbehörde und, wenn es sich um eine Arbeitnehmerin oder
 
 nien über die Meldung rechnerisch ermittelter Strahlendosen.
 
-28
-
-Strahlenschutzverordnung
-
-814.501
-
 4. Abschnitt: Personendosimetriestellen
 Art. 66
 
@@ -2040,6 +2060,12 @@ Personendosimetriestelle muss von der anerkennenden Behörde (Art. 68)
 anerkannt sein.
 
 2 Sie wird anerkannt, wenn sie die folgenden Voraussetzungen erfüllt:
+
+28
+
+Strahlenschutzverordnung
+
+814.501
 
 a.
 
@@ -2059,8 +2085,8 @@ d.
 Das Messsystem entspricht dem Stand der Technik und ist durch eine ununterbrochene Kette von Vergleichsmessungen auf geeignete Normale rückführbar.
 
 3 Ist eine Personendosimetriestelle für die Personendosimetrie akkreditiert, so gelten
-
 die Voraussetzungen nach Absatz 2 Buchstaben c und d als erfüllt.
+
 Art. 67
 
 Verfahren und Geltung der Anerkennung
@@ -2090,6 +2116,7 @@ in seinem Aufsichtsbereich tätig sein will.
 
 so sprechen sich die anerkennenden Behörden darüber ab, welche von ihnen für die
 Anerkennung zuständig ist.
+
 3 Die anerkennenden Behörden dürfen keine Personendosimetriestelle betreiben.
 
 Art. 69
@@ -2101,20 +2128,16 @@ a.
 
 Sie meldet die Daten nach Artikel 73 innert eines Monats nach Ablauf der
 Überwachungsperiode folgenden Stellen:
+1. der Bewilligungsinhaberin oder dem Bewilligungsinhaber oder beim
+Flugpersonal der Luftfahrzeugbetreiberin oder dem Luftfahrzeugbetreiber;
+2. dem zentralen Dosisregister (Art. 72) in einer vom BAG vorgeschriebenen Form;
+3. wenn es sich um Daten aus dem Aufsichtsbereich des ENSI handelt:
+überdies dem ENSI direkt.
 29
 
 814.501
-1.
-2.
-3.
 
 Schutz des ökologischen Gleichgewichts
-
-der Bewilligungsinhaberin oder dem Bewilligungsinhaber oder beim
-Flugpersonal der Luftfahrzeugbetreiberin oder dem Luftfahrzeugbetreiber;
-dem zentralen Dosisregister (Art. 72) in einer vom BAG vorgeschriebenen Form;
-wenn es sich um Daten aus dem Aufsichtsbereich des ENSI handelt:
-überdies dem ENSI direkt.
 
 b.
 
@@ -2139,13 +2162,16 @@ Weitere Pflichten der Personendosimetriestelle
 
 Rohdaten, die für eine nachträgliche Berechnung der zu meldenden Dosen notwendig sind, während zweier Jahre nach Ablieferung an das zentrale Dosisregister
 aufbewahren.
+
 2 Sie muss sich nach den Weisungen der anerkennenden Behörde auf eigene Kosten
 
 an Vergleichsmessungen beteiligen.
+
 3 Will eine Personendosimetriestelle ihre Tätigkeit einstellen, so muss sie dies der
 
 anerkennenden Behörde, ihren Auftraggeberinnen und Auftraggebern und den für
 ihre Auftraggeberinnen und Auftraggeber zuständigen Aufsichtsbehörden mindestens sechs Monate im Voraus ankündigen.
+
 4 Die Personendosimetriestelle, die ihre Tätigkeit einstellt, übergibt ihr archiviertes
 
 Datenmaterial den von ihren Auftraggeberinnen oder Auftraggebern bestimmten
@@ -2157,19 +2183,15 @@ Personendosimetriestelle, so hat diese die Auftraggeberin oder den Auftraggeber 
 ihre oder seine Pflichten als Bewilligungsinhaberin oder Bewilligungsinhaber nach
 Artikel 64 aufmerksam zu machen und die Aufsichtsbehörde über die Kündigung zu
 informieren.
-
-30
-
-Strahlenschutzverordnung
-
 Art. 71
-
-814.501
 
 Schweigepflicht und Datenschutz
 
 Die Personendosimetriestelle darf Personalien und Dosiswerte einer dosimetrierten
 Person nur bekanntgeben:
+
+30
+
 a.
 
 der dosimetrierten Person selbst;
@@ -2182,6 +2204,8 @@ c.
 
 der Aufsichtsbehörde;
 
+Strahlenschutzverordnung
+
 d.
 
 der Bewilligungsbehörde;
@@ -2189,6 +2213,8 @@ der Bewilligungsbehörde;
 e.
 
 dem zentralen Dosisregister.
+
+814.501
 
 5. Abschnitt: Zentrales Dosisregister
 Art. 72
@@ -2200,6 +2226,7 @@ Verantwortliche Behörde und Zweck
 
 strahlenexponierte Person ermittelte Dosis zu registrieren, um auf dieser Grundlage
 mögliche Versicherungsansprüche abzuklären.
+
 3 Ausserdem ermöglicht das Register den Aufsichtsbehörden:
 
 a.
@@ -2222,9 +2249,6 @@ Bearbeitete Daten
 1 Im zentralen Dosisregister werden die folgenden Daten beruflich strahlenexponier-
 
 ter Personen gespeichert:
-
-27
-
 a.
 
 Namen, Vornamen und frühere Namen;
@@ -2253,14 +2277,6 @@ g.
 
 Berufsgruppe;
 
-SR 831.10
-
-31
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 h.
 
 Tätigkeit;
@@ -2277,6 +2293,16 @@ Art. 74
 Zugriffsrechte
 
 Auf die Daten im zentralen Dosisregister haben direkten elektronischen Zugriff:
+27
+
+SR 831.10
+
+31
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 die Mitarbeiterinnen und Mitarbeiter der Abteilung Strahlenschutz des BAG;
@@ -2300,6 +2326,7 @@ Berichterstattung
 1 Die Aufsichtsbehörden erarbeiten jährlich einen Bericht über die Ergebnisse der
 
 Personendosimetrie.
+
 2 Das BAG veröffentlicht den Bericht. Dabei sorgt es dafür, dass die betroffenen
 
 Personen nicht bestimmbar sind.
@@ -2312,6 +2339,7 @@ Verwendung der Daten für Forschungsprojekte
 Forschungsprojekte über Strahlenwirkungen und Strahlenschutz verwenden oder
 Dritten auf Gesuch hin zur Verfügung stellen. Die Bestimmungen des HFG28 sind
 anwendbar.
+
 2 Das BAG stellt die Personendaten nur in anonymisierter Form zur Verfügung, es
 
 sei denn, die Gesuchstellerin oder der Gesuchsteller weist nach, dass:
@@ -2330,17 +2358,11 @@ Art. 77
 
 nössischen Instituts für Metrologie (METAS) technische Bestimmungen zur Personendosimetrie.
 
+2 Die technischen Bestimmungen enthalten insbesondere:
+
 28
 
 32
-
-SR 810.30
-
-Strahlenschutzverordnung
-
-814.501
-
-2 Die technischen Bestimmungen enthalten insbesondere:
 
 a.
 
@@ -2354,6 +2376,12 @@ Vergleichsmessungen;
 c.
 
 Standardmodelle zur Berechnung der Strahlendosen.
+
+SR 810.30
+
+Strahlenschutzverordnung
+
+814.501
 
 6. Kapitel: Radioaktives Material und Anlagen
 1. Abschnitt: Kontroll- und Überwachungsbereiche
@@ -2384,22 +2412,19 @@ Grenzwerte überschritten werden.
 
 denen sich Personen aus der Bevölkerung dauernd aufhalten können, darf die Ortsdosis 0,02 mSv in einer Woche nicht überschreiten. An Orten, an denen sich Personen nicht dauernd aufhalten, kann dieser Wert bis zum Fünffachen überschritten
 werden.
+
 3 Handelt es sich bei Orten nach Absatz 2 um Arbeitsplätze, so darf die Ortsdosis
 
 entsprechend einer angenommenen arbeitsbedingten Anwesenheit von 40 Stunden
 pro Woche höher sein.
+
 4 Die Einwirkung mehrerer Strahlungsquellen auf einen zu schützenden Ort muss
 
 berücksichtigt werden.
+
 5 Das EDI legt im Einvernehmen mit dem ENSI Richtwerte für die Ortsdosis inner-
 
 halb und ausserhalb von Kontroll- und Überwachungsbereichen fest.
-
-33
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 2. Abschnitt: Kontrollbereiche
 Art. 80
@@ -2411,11 +2436,17 @@ Begriff
 render Strahlung sowie zur Verhinderung der Ausbreitung einer Kontamination
 besonderen Anforderungen unterliegen. Im Aufsichtsbereich des ENSI kann für
 Kontrollbereiche weiterhin der Begriff «kontrollierte Zone» verwendet werden.
+
 2 Als Kontrollbereich einzurichten sind:
 
 a.
 
 Arbeitsbereiche nach Artikel 81;
+33
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -2430,9 +2461,11 @@ Spalte 12 liegen kann.
 3 Die Aufsichtsbehörde kann die Einrichtung weiterer Bereiche als Kontrollbereiche
 
 verlangen, wenn dies aus organisatorischen Gründen sinnvoll ist.
+
 4 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss dafür sorgen, dass
 
 nur berechtigten Personen der Zutritt zu Kontrollbereichen möglich ist.
+
 5 Kontrollbereiche sind deutlich zu begrenzen und nach Anhang 8 zu kennzeichnen.
 6 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss die Einhaltung der
 
@@ -2463,24 +2496,18 @@ die im Bewilligungsverfahren festgelegt wird.
 3 Die Aufsichtsbehörde kann zur Lagerung radioaktiver Materialien in Arbeitsberei-
 
 chen die Werte nach Absatz 2 um einen Faktor bis 100 erhöhen.
+
 4 Sie kann Ausnahmen von Absatz 1 gestatten, wenn betriebstechnische Gründe
 
 vorliegen und der Strahlenschutz gewährleistet bleibt.
+
 5 Sie kann in Ausnahmefällen für Handhabungen mit geringen Inkorporationsrisiken
 
 die Werte nach Absatz 2 um einen Faktor bis 10 erhöhen, sofern der Strahlenschutz
 gewährleistet bleibt.
-34
 
-Strahlenschutzverordnung
-
-814.501
-
-6 Sie
-
-kann im Einzelfall und unter Berücksichtigung des Inkorporationsrisikos
+6 Sie kann im Einzelfall und unter Berücksichtigung des Inkorporationsrisikos
 Arbeitsbereiche einem anderen Typ als nach Absatz 2 zuordnen, sofern darin ausschliesslich Arbeiten mit geringer Inhalationsgefahr ausgeführt werden.
-
 7 Das EDI erlässt im Einvernehmen mit dem ENSI die erforderlichen Vorschriften
 
 über Schutzmassnahmen.
@@ -2491,13 +2518,19 @@ Zonen
 1 Zonen werden je nach vorhandenem oder zu erwartendem Kontaminationsgrad in
 
 Zonentypen nach Anhang 10 eingeteilt.
+
+34
+
+Strahlenschutzverordnung
+
+814.501
+
 2 Innerhalb von Zonen mit erhöhter Ortsdosisleistung sind zur Planung und Regulie-
 
 rung der Personendosen Gebiete mit maximal zulässigen Ortsdosisleistungen nach
 Anhang 10 einzurichten und zu bezeichnen.
-3 Die Aufsichtsbehörde kann in Einzelfällen andere Zonen- und Gebietstypen zulas-
 
-sen, wenn der Strahlenschutz gleich gut oder besser gewährleistet ist.
+3 Die Aufsichtsbehörde kann in Einzelfällen andere Zonen- und Gebietstypen zulassen, wenn der Strahlenschutz gleich gut oder besser gewährleistet ist.
 4 Das EDI erlässt im Einvernehmen mit dem ENSI Vorschriften über Schutzmass-
 
 nahmen für die verschiedenen Zonen- und Gebietstypen.
@@ -2514,6 +2547,7 @@ werden.
 2 Sie oder er muss der Aufsichtsbehörde nachweisen, dass der Pflicht nach Absatz 1
 
 nachgekommen wird.
+
 3 Sie oder er darf die betroffenen Kontrollbereiche nur nach Zustimmung durch die
 
 Aufsichtsbehörde zu anderen Zwecken verwenden.
@@ -2525,6 +2559,7 @@ Richtwerte für Kontaminationen
 
 genommen, so muss zuvor sichergestellt werden, dass der Richtwert nach Anhang 3
 Spalte 12 für die Oberflächenkontamination nicht überschritten ist. Für die Befreiung von Materialien gelten die Anforderungen nach Artikel 106.
+
 2 Liegt in Kontrollbereichen die Kontamination von Materialien und Oberflächen
 
 über dem zehnfachen Richtwert nach Anhang 3 Spalte 12, so müssen Dekontaminationsmassnahmen durchgeführt oder andere geeignete Schutzmassnahmen getroffen
@@ -2534,12 +2569,6 @@ werden.
 Beanspruchungen an der Oberfläche fixiert, so gelten die Richtwerte nach Anhang 3
 Spalte 12 nur für die übertragbare Kontamination.
 
-35
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 3. Abschnitt: Überwachungsbereiche
 Art. 85
 1 Überwachungsbereiche sind Bereiche, die zum Schutz vor Exposition durch ioni-
@@ -2548,7 +2577,12 @@ sierende Strahlung durch den Betrieb von Anlagen oder durch die Handhabung von
 geschlossenen radioaktiven Quellen besonderen Anforderungen unterliegen.
 2 Als Überwachungsbereiche einzurichten sind:
 
+35
+
+814.501
 a.
+
+Schutz des ökologischen Gleichgewichts
 
 Räume und angrenzende Bereiche, in denen Anlagen ohne Voll- oder Teilschutzeinrichtung betrieben werden;
 
@@ -2565,6 +2599,7 @@ Dosis von mehr als 1 mSv pro Kalenderjahr akkumulieren können.
 
 wenn während des Betriebs von Anlagen oder der Handhabung mit geschlossenen
 radioaktiven Quellen erhöhte Ortsdosisleistungen auftreten, sich in Überwachungsbereichen nur berechtigte Personen aufhalten können.
+
 4 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss die Einhaltung der
 
 Richtwerte für Ortsdosisleistungen sowie die Einhaltung der Schutzmassnahmen
@@ -2585,15 +2620,14 @@ Inventar-, Buchführungs- und Berichterstattungspflicht
 1 Die Bewilligungsinhaberinnen und -inhaber müssen beim Umgang mit geschlosse-
 
 nen radioaktiven Quellen ein Inventar führen.
+
 2 Sie müssen über den Einkauf, die Verwendung, die Weitergabe und die Entsor-
 
 gung radioaktiver Materialien Buch führen.
+
 3 Sie müssen der Aufsichtsbehörde jährlich Bericht über den Handel mit Strahlungs-
 
 quellen erstatten und folgende Angaben machen:
-
-36
-
 a.
 
 die Bezeichnung der Radionuklide, deren Aktivität, das Datum der Aktivitätsbestimmung sowie ihre chemische und physikalische Form;
@@ -2603,10 +2637,6 @@ b.
 die Bezeichnung der Apparate oder Gegenstände, die radioaktive Quellen
 enthalten, mit Angabe der Radionuklide und ihrer Aktivität sowie das Datum
 der Aktivitätsbestimmung;
-
-Strahlenschutzverordnung
-
-814.501
 
 c.
 
@@ -2620,7 +2650,14 @@ Bezüger.
 4 Die Bewilligungsbehörde kann in der Bewilligung zusätzliche Buchführungs- und
 
 Berichterstattungspflichten vorsehen.
+
+36
+
+Strahlenschutzverordnung
+
 Art. 87
+
+814.501
 
 Weitergabe
 
@@ -2662,6 +2699,7 @@ Messmittel für ionisierende Strahlung
 
 über die notwendige Anzahl an geeigneten Messmitteln für ionisierende Strahlung
 verfügt.
+
 2 In
 
 Räumen oder Bereichen, in denen mit Strahlungsquellen umgegangen oder
@@ -2673,6 +2711,13 @@ Anforderungen an Messmittel für ionisierende Strahlung
 
 Messmittel für ionisierende Strahlung unterstehen der Messmittelverordnung vom
 15. Februar 200629 und den im Einvernehmen mit dem EDI und dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)
+erlassenen Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements (EJPD).
+Art. 91
+
+Anforderungen an die Verwendung von Messmitteln für ionisierende
+Strahlung
+
+Das EDI regelt im Einvernehmen mit dem ENSI:
 29
 
 SR 941.210
@@ -2683,13 +2728,6 @@ SR 941.210
 
 Schutz des ökologischen Gleichgewichts
 
-erlassenen Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements (EJPD).
-Art. 91
-
-Anforderungen an die Verwendung von Messmitteln für ionisierende
-Strahlung
-
-Das EDI regelt im Einvernehmen mit dem ENSI:
 a.
 
 die Art und die Anzahl der erforderlichen Messmittel für ionisierende Strahlung;
@@ -2707,6 +2745,7 @@ Pflichten der Bewilligungsinhaberinnen und -inhaber
 
 Strahlung in angemessenen Zeitabständen mit geeigneten Strahlungsquellen auf ihre
 Funktionstüchtigkeit überprüfen.
+
 2 Die Aufsichtsbehörde kann die Bewilligungsinhaberinnen und -inhaber verpflich-
 
 ten, an Vergleichsmessungen teilzunehmen.
@@ -2733,22 +2772,30 @@ Kennzeichnung
 1 Geschlossene radioaktive Quellen und deren Behälter sind so zu kennzeichnen,
 
 dass die Identifikation der Quelle jederzeit möglich ist.
+
 2 Die Herstellerin oder der Hersteller sowie die Lieferantin oder der Lieferant einer
 
 geschlossenen hoch radioaktiven Quelle nach Artikel 96 müssen sicherstellen, dass
 diese durch eine eindeutige Nummer identifiziert werden kann. Diese Nummer muss
 auf der Quelle und auf dem Quellenbehälter eingraviert oder eingeprägt werden.
 
+3 Aus der Kennzeichnung müssen Radionuklid, Aktivität, Herstellungs- und Messdatum und gegebenenfalls die Klassifikation nach ISO-Norm 291930 ersichtlich oder
+ableitbar sein.
+
+30
+
 38
+
+ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe –
+Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten
+technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
+Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 Strahlenschutzverordnung
 
 814.501
 
-3 Aus der Kennzeichnung müssen Radionuklid, Aktivität, Herstellungs- und Mess-
-
-datum und gegebenenfalls die Klassifikation nach ISO-Norm 291930 ersichtlich oder
-ableitbar sein.
 4 Die Aufsichtsbehörde kann Ausnahmen von den Absätzen 1–3 gewähren, wenn
 
 sich keine Kennzeichnung anbringen lässt oder wenn wiederverwendbare Quellenbehälter verwendet werden.
@@ -2764,6 +2811,7 @@ geschehen.
 2 Die Quellenkapselung geschlossener radioaktiver Quellen, deren Aktivität ober-
 
 halb des hundertfachen Werts der Bewilligungsgrenze liegt, muss für die vorgesehene Anwendung den Anforderungen der ISO-Norm 291931 genügen und entsprechend klassifiziert sein.
+
 3 Die Aufsichtsbehörde kann in begründeten Fällen Ausnahmen von den Absätzen 1
 
 und 2 zulassen oder zusätzliche Qualitätsprüfungen verlangen.
@@ -2785,10 +2833,6 @@ inhaber sowie der in ihrem Besitz befindlichen geschlossenen hoch radioaktiven
 Quellen.
 2 Das Inventar umfasst:
 
-30
-
-31
-
 a.
 
 die Identifikationsnummer;
@@ -2796,23 +2840,6 @@ die Identifikationsnummer;
 b.
 
 die Lieferantin oder den Lieferanten;
-
-ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe –
-Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten
-technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
-Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe –
-Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten
-technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
-Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-
-39
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -2828,8 +2855,20 @@ die Aktivität der Quelle zum Zeitpunkt der Herstellung, des ersten Inverkehrbri
 oder den Bewilligungsinhaber.
 
 3 Die Bewilligungsbehörde führt das Inventar laufend nach.
+31
 
+ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe –
+Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten
+technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
+Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+
+39
+
+814.501
 Art. 98
+
+Schutz des ökologischen Gleichgewichts
 
 Anforderungen
 
@@ -2837,12 +2876,13 @@ Anforderungen
 
 für den Umgang mit geschlossenen hoch radioaktiven Quellen nachweisen, dass für
 eine spätere Entsorgung die entsprechende Vorsorge getroffen ist.
-2 Die Bewilligungsinhaberin oder der Bewilligungsinhaber prüft mindestens einmal
 
+2 Die Bewilligungsinhaberin oder der Bewilligungsinhaber prüft mindestens einmal
 jährlich, ob sich jede geschlossene hoch radioaktive Quelle und gegebenenfalls der
 Schutzbehälter, der die Quelle enthält, in gutem Zustand ist und sich tatsächlich am
 Verwendungs- bzw. Lagerungsort befindet. Sie oder er meldet das Ergebnis der
 Überprüfung der Bewilligungsbehörde.
+
 Art. 99
 
 Sicherheit und Sicherung
@@ -2852,6 +2892,7 @@ Sicherheit und Sicherung
 ne hoch radioaktive Quelle geeignete Massnahmen und Verfahren fest, die den
 unbefugten Zugang, den Verlust, den Diebstahl oder die Beschädigung der Quelle
 durch Brand verhindern sollen, und dokumentiert die Massnahmen und Verfahren.
+
 2 Das EDI legt im Einvernehmen mit dem ENSI die Grundsätze für die baulichen,
 
 technischen, organisatorischen und administrativen Anforderungen an die Sicherheits- und Sicherungsmassnahmen fest.
@@ -2872,16 +2913,12 @@ regelmässig überprüft und gewartet werden.
 2 Absatz 1 gilt auch für dazugehörige medizinische Bildempfangssysteme, Bildwie-
 
 dergabe- und Bilddokumentationsgeräte, nuklearmedizinische Untersuchungssysteme sowie Aktivimeter.
+
 3 Das EDI kann im Einvernehmen mit dem ENSI den Mindestumfang und die Peri-
 
 odizität der Prüfung, den Mindestumfang des Qualitätssicherungsprogramms sowie
 die Anforderungen an die durchführenden Stellen festlegen. Es berücksichtigt dabei
 nationale und internationale Qualitätssicherungsnormen.
-40
-
-Strahlenschutzverordnung
-
-814.501
 
 9. Abschnitt:
 Transport sowie Ein-, Aus- und Durchfuhr von radioaktivem Material
@@ -2892,6 +2929,13 @@ Transport ausserhalb des Betriebsareals
 1 Wer radioaktives Material ausserhalb des Betriebsareals transportiert oder trans-
 
 portieren lässt, muss:
+
+40
+
+Strahlenschutzverordnung
+
+814.501
+
 a.
 
 die Vorschriften des Bundes für die Beförderung gefährlicher Güter einhalten;
@@ -2930,12 +2974,10 @@ Ein-, Aus- und Durchfuhr
 1 Radioaktives Material darf nur über die von der Oberzolldirektion bezeichneten
 
 Zollstellen ein-, aus- oder durchgeführt werden.
+
 2 In der Zollanmeldung für die Ein-, Aus- oder Durchfuhr müssen folgende Angaben
 
 enthalten sein:
-
-32
-
 a.
 
 die genaue Warenbezeichnung;
@@ -2948,14 +2990,7 @@ c.
 
 die Gesamtaktivität pro Radionuklid in Bq32;
 
-Bq = Becquerel
-
-41
-
-814.501
 d.
-
-Schutz des ökologischen Gleichgewichts
 
 die Nummer der Bewilligung der Empfängerin oder des Empfängers (bei
 Einfuhr) oder der Absenderin oder des Absenders (bei Ausfuhr) in der
@@ -2965,6 +3000,17 @@ Schweiz.
 
 aktivem Material in ein offenes Zolllager oder in ein Zollfreilager der Zollstelle eine
 Bewilligung nach Artikel 28 StSG vorlegen.
+
+32
+
+Bq = Becquerel
+
+41
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 4 Die Bewilligungsbehörde kann verlangen, dass für jede Ein-, Aus- und Durchfuhr
 
 geschlossener hoch radioaktiver Quellen eine separate Bewilligung beantragt werden muss.
@@ -2997,11 +3043,6 @@ Art. 105
 Befreiung von der Bewilligungspflicht und der Aufsicht
 
 Von der Bewilligungspflicht und der Aufsicht befreit wird der Umgang mit:
-
-33
-
-42
-
 a.
 
 Material, das nach den Artikeln 111–116 an die Umwelt abgegeben wurde;
@@ -3015,17 +3056,7 @@ c.
 Material aus einer bewilligungspflichtigen Tätigkeit, das nach Artikel 106
 befreit wurde;
 
-[AS 1994 1947, 1995 4959 Ziff. II 2, 1996 2129, 2000 107 934 2894, 2001 3294
-Ziff. II 7, 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44
-5651, 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4 5395
-Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5 7157, 2013 3041 Ziff. I 5
-3407 Anhang 6 Ziff. 3]
-
-Strahlenschutzverordnung
-
 d.
-
-814.501
 
 NORM, die nach Artikel 169 an die Umwelt abgegeben wurden.
 
@@ -3037,6 +3068,20 @@ Freimessung und andere Methoden zur Befreiung
 
 Material von der Bewilligungspflicht und der Aufsicht befreien, wenn sie oder er
 durch eine Messung nachweist (Freimessung), dass:
+33
+
+42
+
+[AS 1994 1947, 1995 4959 Ziff. II 2, 1996 2129, 2000 107 934 2894, 2001 3294
+Ziff. II 7, 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44
+5651, 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4 5395
+Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5 7157, 2013 3041 Ziff. I 5
+3407 Anhang 6 Ziff. 3]
+
+Strahlenschutzverordnung
+
+814.501
+
 a.
 
 die maximale Ortsdosisleistung im Abstand von 10 cm von der Oberfläche
@@ -3053,9 +3098,9 @@ eine der folgenden Voraussetzungen erfüllt ist:
 satz 1 kontaminieren können, muss zusätzlich durch eine Messung sichergestellt
 werden, dass der Richtwert für Oberflächenkontamination nach Anhang 3 Spalte 12
 eingehalten wird.
-3 Für die Mittelung der nach den Absätzen 1 und 2 gemessenen Werte zur Sicher-
 
-stellung der Unterschreitung der Befreiungsgrenze oder der Richtwerte für Oberflächenkontamination nach Anhang 3 Spalte 12 sind folgende Grössen einzuhalten:
+3 Für die Mittelung der nach den Absätzen 1 und 2 gemessenen Werte zur Sicherstellung der Unterschreitung der Befreiungsgrenze oder der Richtwerte für Oberflächenkontamination nach Anhang 3 Spalte 12 sind folgende Grössen einzuhalten:
+
 a.
 
 für die Messung der Aktivität: 100 kg;
@@ -3091,18 +3136,18 @@ der eingesetzten Materialien oder durch den Ausschluss einer Aktivierung nachgew
 6 Die Aufsichtsbehörde kann die Voraussetzungen festlegen, unter denen ihr die
 
 Resultate einer Freimessung vor der Befreiung der Materialien zu melden sind.
-
-43
-
-814.501
 Art. 107
-
-Schutz des ökologischen Gleichgewichts
 
 Verbot von Mischungen
 
 Mischungen von radioaktiven Materialien mit sonstigen Materialien zum Zweck,
 den Umgang mit diesen nicht der Bewilligungspflicht und der Aufsicht zu unterstellen, sind nicht zulässig. Vorbehalten bleiben die Artikel 111–116 und 169.
+
+43
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 7. Kapitel: Radioaktive Abfälle
 1. Abschnitt: Grundsätze
@@ -3150,24 +3195,22 @@ Grundsätze
 1 Als Abgabe an die Umwelt gelten insbesondere die Ablagerung auf einer Deponie,
 
 die Entsorgung im Hausmüll, die Abgabe über Abluft und Abwasser, die Verbrennung, die Verwertung oder die Abgabe an eine Recyclingstelle.
+
 2 Es dürfen nur radioaktive Abfälle mit geringer Aktivität an die Umwelt abgegeben
 
 werden.
+
 3 Radioaktive Abfälle dürfen nur mit einer Bewilligung und unter Kontrolle durch
 
 die Bewilligungsinhaberin oder den Bewilligungsinhaber an die Umwelt abgegeben
 werden.
 
-44
-
-Strahlenschutzverordnung
-
-814.501
-
 4 Sie dürfen durch die Bewilligungsinhaberin oder den Bewilligungsinhaber ohne
-
 Zustimmung der Bewilligungsbehörde und ohne spezifische Bewilligung nach
 Artikel 112 Absatz 2 an die Umwelt abgegeben werden, wenn:
+
+44
+
 a.
 
 die maximale Ortsdosisleistung im Abstand von 10 cm von der Oberfläche
@@ -3177,7 +3220,11 @@ b.
 
 die Anforderung nach Artikel 106 Absatz 2 erfüllt ist; und
 
+Strahlenschutzverordnung
+
 c.
+
+814.501
 
 pro Woche und Bewilligung die Gesamtaktivität nicht grösser ist als die Aktivität von 10 kg eines Materials, dessen spezifische Aktivität der Befreiungsgrenze entspricht.
 
@@ -3196,9 +3243,11 @@ werden.
 2 Die Bewilligungsbehörde legt im Einzelfall für jede Abgabestelle maximal zuläs-
 
 sige Abgaberaten und gegebenenfalls Abgabeaktivitätskonzentrationen fest.
+
 3 Sie legt die Abgaberaten und die Abgabeaktivitätskonzentrationen so fest, dass der
 
 quellenbezogene Dosisrichtwert nach Artikel 13 Absatz 3 und die Immissionsgrenzwerte nach Artikel 24 nicht überschritten werden.
+
 4 Sie kann die Abgabeaktivitätskonzentration nach den Absätzen 2 und 3 bei der
 
 Einleitung in die Kanalisation um einen Faktor bis drei erhöhen, wenn sichergestellt
@@ -3213,22 +3262,16 @@ Kontrollmassnahmen
 eine Emissionsüberwachung fest. Sie kann in der Bewilligung eine Meldepflicht
 vorsehen.
 2 Die Immissionsüberwachung richtet sich nach Artikel 191.
+
 3 Die Aufsichtsbehörde kann die Bewilligungsinhaberin oder den Bewilligungsinha-
 
 ber dazu verpflichten, zusätzliche oder besondere Messungen im Rahmen der Immissionsüberwachung durchzuführen und ihr die Resultate zu melden.
-4 Die Aufsichtsbehörde kann verlangen, dass vor der Betriebsaufnahme meteorolo-
 
-gische Gutachten erstellt und Nullpegelmessungen durchgeführt werden.
+4 Die Aufsichtsbehörde kann verlangen, dass vor der Betriebsaufnahme meteorologische Gutachten erstellt und Nullpegelmessungen durchgeführt werden.
 5 Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann mit Zustimmung
 
 der Aufsichtsbehörde für Überwachungsmessungen externe Stellen beiziehen.
-
-45
-
-814.501
 Art. 114
-
-Schutz des ökologischen Gleichgewichts
 
 Ablagerung mit Zustimmung der Bewilligungsbehörde
 
@@ -3244,15 +3287,23 @@ b.
 
 durch die Abgabe zu keiner Zeit eine effektive Dosis von 10 µSv pro Kalenderjahr akkumuliert werden kann.
 
+45
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 2 Das BAG überwacht im Rahmen des Probenahme- und Messprogramms nach
 
 Artikel 193 die Einhaltung der zulässigen effektiven Dosis.
+
 3 Die spezifische Aktivität der radioaktiven Abfälle darf bei einer Abgabe das Hun-
 
 dertfache der Befreiungsgrenze und für Abfälle mit künstlichem Radium das Tausendfache der Befreiungsgrenze nicht überschreiten.
-4 Für die Abgabe von radioaktiven Abfällen mit technisch angereichertem Radium
 
+4 Für die Abgabe von radioaktiven Abfällen mit technisch angereichertem Radium
 müssen zusätzlich die folgenden Voraussetzungen erfüllt sein:
+
 a.
 
 Die Abfälle sind vor dem 1. Oktober 1994 entstanden.
@@ -3284,11 +3335,6 @@ Verbrennung mit Zustimmung der Bewilligungsbehörde
 
 in Anlagen zur thermischen Behandlung von Abfällen nach der Abfallverordnung
 vom 4. Dezember 201534 verbrannt werden, wenn:
-
-34
-
-46
-
 a.
 
 durch eine Überwachung der Aktivitätskonzentration oder eine Berechnung
@@ -3304,15 +3350,19 @@ c.
 die wöchentlich zur Verbrennung zugelassene Aktivität das Tausendfache
 der Bewilligungsgrenze nicht überschreitet.
 
+2 In begründeten Fällen kann die Bewilligungsbehörde der Verbrennung brennbarer
+
+radioaktiver Abfälle zustimmen, die andere Radionuklide als diejenigen nach Absatz 1 Buchstabe b enthalten.
+
+34
+
+46
+
 SR 814.600
 
 Strahlenschutzverordnung
 
 814.501
-
-2 In begründeten Fällen kann die Bewilligungsbehörde der Verbrennung brennbarer
-
-radioaktiver Abfälle zustimmen, die andere Radionuklide als diejenigen nach Absatz 1 Buchstabe b enthalten.
 
 3. Abschnitt: Behandlung radioaktiver Abfälle
 Art. 117
@@ -3324,6 +3374,7 @@ Abklinglagerung
 100 Tagen oder weniger enthalten, müssen wenn immer möglich in den Betrieben,
 in denen sie anfallen, zurückbehalten werden, bis ihre Aktivität so weit abgeklungen
 ist, dass sie nach Artikel 106 freigemessen oder im Rahmen der bewilligten Abgaberate nach Artikel 112 Absatz 2 abgegeben werden können.
+
 2 Radioaktive Abfälle, deren Aktivität aufgrund des radioaktiven Zerfalls spätestens
 
 30 Jahre nach dem Ende der Verwendung des ursprünglichen Materials so weit
@@ -3331,6 +3382,7 @@ abgeklungen ist, dass sie nach Artikel 106 freigemessen oder nach Artikel 115
 verwertet werden können, müssen bis zum Erreichen dieses Zeitpunktes gelagert
 werden, wenn keine gesamthaft günstigere Alternative für Mensch und Umwelt zur
 Verfügung steht. Sie sind von den radioaktiven Abfällen, welche diese Voraussetzung nicht erfüllen, zu trennen.
+
 3 Die Abfälle nach den Absätzen 1 und 2 sind während der Abklingzeit:
 
 a.
@@ -3353,19 +3405,12 @@ Gase, Staub, Aerosole und Flüssigkeiten
 1 Radioaktive Abfälle in Form von Gasen, von Staub oder von Aerosolen, die nicht
 
 an die Umwelt abgegeben werden dürfen, sind durch geeignete technische Vorrichtungen zurückzuhalten.
-2 Flüssige radioaktive Abfälle, die nicht an die Umwelt abgegeben werden dürfen,
 
+2 Flüssige radioaktive Abfälle, die nicht an die Umwelt abgegeben werden dürfen,
 sind in eine chemisch stabile, feste Form zu überführen.
 3 Die Aufsichtsbehörde kann Ausnahmen von den Absätzen 1 und 2 oder zusätzliche
-
 Behandlungsmöglichkeiten zulassen, sofern damit für Mensch und Umwelt eine
 bessere Alternative realisiert werden kann.
-
-47
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 4. Abschnitt: Ablieferung radioaktiver Abfälle
 Art. 119
@@ -3377,6 +3422,12 @@ Ablieferungspflichtige radioaktive Abfälle
 müssen nach ihrer allfälligen Behandlung nach Artikel 118 an die Sammelstelle des
 Bundes abgeliefert werden.
 2 Von einer Ablieferung an die Sammelstelle des Bundes sind ausgenommen:
+
+47
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -3395,9 +3446,10 @@ Art. 120
 Bezeichnung und Aufgaben der Sammelstelle des Bundes
 
 1 Die Sammelstelle des Bundes wird vom Paul-Scherrer-Institut (PSI) betrieben.
-2 Das PSI nimmt die ablieferungspflichtigen radioaktiven Abfälle entgegen und
-sorgt für die Stapelung, die Behandlung und die Zwischenlagerung.
+2 Das
 
+PSI nimmt die ablieferungspflichtigen radioaktiven Abfälle entgegen und
+sorgt für die Stapelung, die Behandlung und die Zwischenlagerung.
 Art. 121
 
 Koordinationsgruppe
@@ -3410,9 +3462,6 @@ zur Sicherstellung der sicheren Entgegennahme von ablieferungspflichtigen radioa
 1. Abschnitt: Begriff
 Art. 122
 Ein Störfall ist ein Ereignis, bei dem eine Anlage, ein Gegenstand oder eine Tätigkeit vom Normalbetrieb abweicht und das:
-
-48
-
 a.
 
 die Sicherheit der Anlage oder des Gegenstandes beeinträchtigt;
@@ -3427,10 +3476,6 @@ c.
 zu einer Überschreitung eines Dosisgrenzwerts geführt hat oder hätte führen
 können.
 
-Strahlenschutzverordnung
-
-814.501
-
 2. Abschnitt: Vorsorge
 Art. 123
 
@@ -3439,11 +3484,18 @@ Auslegung von Betrieben
 1 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss geeignete Mass-
 
 nahmen zur Vermeidung von Störfällen treffen.
+
 2 Der Betrieb muss so ausgelegt sein, dass die folgenden Anforderungen erfüllt sind:
 
 a.
 
+48
+
 Bei Störfällen, die mit einer Häufigkeit von mehr als 10–1 pro Jahr zu erwarten sind, müssen die in der Bewilligung festgelegten quellenbezogenen Dosisrichtwerte eingehalten werden können.
+
+Strahlenschutzverordnung
+
+814.501
 
 b.
 
@@ -3466,6 +3518,7 @@ Personen aus der Bevölkerung höchstens 100 mSv betragen; die Bewilligungsbehö
 3 Der Betrieb muss so ausgelegt sein, dass nur wenige Störfälle nach Absatz 2 Buch-
 
 staben c oder d auftreten können.
+
 4 Die Aufsichtsbehörde verlangt vom Betrieb für Störfälle nach Absatz 2 Buchsta-
 
 ben c und d sowie für Störfälle, deren Eintretenshäufigkeit kleiner ist als 10–6 pro
@@ -3490,12 +3543,7 @@ b.
 die Anlageparameter über ein störfallsicheres Übermittlungsnetz permanent
 an die Aufsichtsbehörden übertragen werden.
 
-49
-
-814.501
 Art. 124
-
-Schutz des ökologischen Gleichgewichts
 
 Sicherheitsbericht
 
@@ -3521,8 +3569,12 @@ d.
 
 von Störfallen und ihren Auswirkungen auf den Betrieb und die Umgebung
 sowie ihre ungefähre Häufigkeit;
+49
 
+814.501
 e.
+
+Schutz des ökologischen Gleichgewichts
 
 der Notfallschutzplanung für die Bevölkerung bei Betrieben nach Artikel 136.
 
@@ -3536,14 +3588,17 @@ Vorsorgliche Massnahmen
 
 ternen Vorbereitungen treffen, damit Störfälle und deren Auswirkungen bewältigt
 werden können.
+
 2 Sie müssen Weisungen über die zu treffenden Sofortmassnahmen erlassen.
 3 Sie müssen dafür sorgen, dass für die Bewältigung von Störfällen und deren Aus-
 
 wirkungen jederzeit geeignete Mittel verfügbar sind; in Räumen, in denen mit radioaktiven Materialien umgegangen wird, gilt dies auch für die Brandbekämpfung.
+
 4 Sie müssen dafür sorgen, dass das Personal regelmässig über die Verhaltensregeln
 
 instruiert, in den Sofortmassnahmen ausgebildet und mit dem Standort und dem
 Gebrauch der Mittel vertraut gemacht wird.
+
 5 Sie müssen durch geeignete Massnahmen dafür sorgen, dass für die Bewältigung
 
 von Störfallen und deren Auswirkungen die eingesetzten Personen im Einzelfall
@@ -3552,16 +3607,11 @@ von mehr als 250 mSv erhalten.
 6 Sie müssen die zuständigen kantonalen Stellen und Ereignisdienste über die in
 
 ihrem Betrieb vorhandenen radioaktiven Materialien informieren.
+
 7 Die Aufsichtsbehörde kann verlangen, dass die Meldewege, die Funktionstüchtig-
 
 keit der Mittel und die notwendige Kompetenz des Personals in Übungen überprüft
 werden. Sie kann selber Übungen durchführen.
-
-50
-
-Strahlenschutzverordnung
-
-814.501
 
 3. Abschnitt: Bewältigung
 Art. 126
@@ -3571,7 +3621,10 @@ Sofortmassnahmen der Bewilligungsinhaberinnen und -inhaber
 1 Die Bewilligungsinhaberinnen und -inhaber müssen alle Anstrengungen unterneh-
 
 men, um Störfälle und deren Auswirkungen zu bewältigen.
+
 2 Insbesondere müssen sie unverzüglich:
+
+50
 
 a.
 
@@ -3590,6 +3643,10 @@ und Instruktion;
 d.
 
 alle Beteiligten erfassen und auf Kontaminationen und Inkorporationen kontrollieren sowie nötigenfalls dekontaminieren.
+
+Strahlenschutzverordnung
+
+814.501
 
 3 Sie müssen baldmöglichst:
 
@@ -3632,23 +3689,15 @@ Pflichten der Aufsichtsbehörde
 1 Die Aufsichtsbehörde beurteilt den Störfall. Im Aufsichtsbereich der Suva ist das
 
 BAG über die Beurteilung zu informieren.
+
 2 Die Aufsichtsbehörde leitet an die betroffenen Behörden diejenigen Informationen
 
 zu den Störfällen weiter, die für den Vollzug einer Aufgabe erforderlich sind.
+
 3 Das ENSI meldet der IAEO die Einstufung eines Störfalls nach der Internationalen
 
 Bewertungsskala für nukleare Ereignisse (INES)35 ab der Stufe 2.
-35
-
-Die Bewertungsskala kann eingesehen werden auf der Website des Eidgenössischen
-Nuklearsicherheitsinspektorats (ENSI) unter: www.ensi.ch > Notfallschutz INES-Stufen.
-
-51
-
-814.501
 Art. 129
-
-Schutz des ökologischen Gleichgewichts
 
 Untersuchung und Berichterstattung der Bewilligungsinhaberinnen
 und -inhaber
@@ -3656,6 +3705,7 @@ und -inhaber
 1 Die Bewilligungsinhaberinnen und -inhaber müssen nach einem Störfall unverzüg-
 
 lich eine Untersuchung durchführen.
+
 2 Das Ergebnis der Untersuchung ist in einem Bericht festzuhalten. Der Bericht
 
 muss enthalten:
@@ -3673,7 +3723,18 @@ Störfälle geplant sind oder bereits getroffen wurden.
 
 Bewilligungsinhaberin oder der Bewilligungsinhaber übergibt den Bericht
 spätestens sechs Wochen nach dem Störfall der Aufsichtsbehörde.
+
+35
+
+Die Bewertungsskala kann eingesehen werden auf der Website des Eidgenössischen
+Nuklearsicherheitsinspektorats (ENSI) unter: www.ensi.ch > Notfallschutz INES-Stufen.
+
+51
+
+814.501
 Art. 130
+
+Schutz des ökologischen Gleichgewichts
 
 Massnahmen bei der Überschreitung eines Immissionsgrenzwertes
 
@@ -3701,34 +3762,42 @@ Referenzwerte für die Bevölkerung
 1 In Notfall-Expositionssituationen gilt für Personen aus der Bevölkerung ein Refe-
 
 renzwert von 100 mSv im ersten Jahr.
-2 Der für ABCN-Ereignisse zuständige Bundesstab (BST ABCN) nach der ABCN-
 
-Einsatzverordnung vom 20. Oktober 201036 kann beim Bundesrat situationsspezifisch einen tieferen Referenzwert beantragen.
+2 Der für bevölkerungsschutzrelevante Ereignisse von nationaler Tragweite zustän-
 
-36
-
-52
-
-SR 520.17
-
-Strahlenschutzverordnung
+dige Bundesstab Bevölkerungsschutz (BSTB) nach Artikel 2 Absatz 1 der Verordnung vom 2. März 201836 über den Bundesstab Bevölkerungsschutz (VBSTB) kann
+dem Bundesrat situationsspezifisch einen tiefen Referenzwert beantragen.37
 
 Art. 134
-
-814.501
 
 Referenzwerte für verpflichtete Personen
 
 1 In Notfall-Expositionssituationen gilt für verpflichtete Personen ein einsatzbeding-
 
 ter Referenzwert von 50 mSv pro Jahr.
-2 Der BST ABCN kann beim Bundesrat situationsspezifisch tiefere Referenzwerte
+2 Der BSTB38 kann beim Bundesrat situationsspezifisch tiefere Referenzwerte für
 
-für bestimmte Tätigkeiten der verpflichteten Personen beantragen.
+bestimmte Tätigkeiten der verpflichteten Personen beantragen.
 3 Zur Rettung von Menschenleben, zur Vermeidung schwerer Gesundheitsschäden
 
 durch Strahlung oder um Katastrophen abzuwenden, gilt ein Referenzwert von
 250 mSv pro Jahr.
+
+36
+37
+38
+
+52
+
+SR 520.17
+Fassung gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab
+Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
+Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab
+Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
+
+Strahlenschutzverordnung
+
+814.501
 
 2. Kapitel: Vorbereitende Massnahmen
 Art. 135
@@ -3739,38 +3808,52 @@ Umsetzung der Notfallvorsorge
 
 gen Stellen und den Kantonen, verantwortlich für die Erarbeitung des nationalen
 Notfallplans.
+
 2 Das BAG erarbeitet in Zusammenarbeit mit dem BABS die Strahlenschutzstrategie
 
 für den nationalen Notfallplan. Diese muss auf Referenzwerten basieren. Für Kernkraftwerkszenarien liefert das ENSI die notwendigen Grundlagen.
-3 Das BABS sorgt zusammen mit dem BAG für die Vorbereitungen der Probenah-
 
-me- und Messorganisation nach Artikel 4a der Verordnung vom 17. Oktober 200737
+3 Das BABS sorgt zusammen mit dem BAG für die Vorbereitungen der Probenahme- und Messorganisation nach Artikel 4a der Verordnung vom 17. Oktober 200739
 über die Nationale Alarmzentrale (VNAZ).
 4 Das BAG ist verantwortlich für die Vorbereitung der zum Schutz der Gesundheit
 
-der Bevölkerung erforderlichen Massnahmen. Vorbehalten bleiben die Vorbereitungen zu den Schutzmassnahmen während der Akutphase nach der ABCNEinsatzverordnung vom 20. Oktober 201038.
-5 Das BAG sorgt für den Erhalt des Wissens über die Behandlung stark bestrahlter
+der Bevölkerung erforderlichen Massnahmen. Vorbehalten bleiben die Vorbereitungen zu den Schutzmassnahmen während der Akutphase nach der VBSTB40.
 
+5 Das BAG sorgt für den Erhalt des Wissens über die Behandlung stark bestrahlter
 Personen.
 6 Das BAG und das ENSI erarbeiten gemeinsam mit der NAZ die Methoden und
-
 Modelle für die Ermittlung der Strahlendosen.
+
 Art. 136
 
 Vorbereitung von Notfallschutzmassnahmen in der Umgebung
 von Betrieben
 
 1 Die Bewilligungsbehörde legt für Betriebe, bei denen aufgrund der bewilligten
-
 Menge und Aktivität von Radionukliden ein Notfall eintreten kann, im Einzelfall
 fest, in welchem Umfang sie sich an der Vorbereitung und Durchführung von Notfallschutzmassnahmen in ihrer Umgebung beteiligen oder solche Massnahmen
 selber treffen müssen.
+2 Sie zieht bei der Vorbereitung von Notfallschutzmassnahmen die zuständigen
+kantonalen Stellen und Ereignisdienste bei und informiert sie über die getroffenen
+Massnahmen.
+3 Für die Warnung und Alarmierung sowie die Vorbereitung und Durchführung von
 
-37
-38
+Schutzmassnahmen für den Fall erhöhter Radioaktivität in der Umgebung von
+Kernanlagen gelten die Notfallschutzverordnung vom 20. Oktober 201041 sowie die
+Alarmierungs- und Sicherheitsfunkverordnung vom 18. August 201042.
+
+39
+40
+
+41
+42
 
 SR 520.18
-SR 520.17
+SR 520.17. Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den
+Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd.
+wurde im ganzen Erlass berücksichtigt.
+SR 732.33
+SR 520.12
 
 53
 
@@ -3778,25 +3861,13 @@ SR 520.17
 
 Schutz des ökologischen Gleichgewichts
 
-2 Sie
-
-zieht bei der Vorbereitung von Notfallschutzmassnahmen die zuständigen
-kantonalen Stellen und Ereignisdienste bei und informiert sie über die getroffenen
-Massnahmen.
-
-3 Für die Warnung und Alarmierung sowie die Vorbereitung und Durchführung von
-
-Schutzmassnahmen für den Fall erhöhter Radioaktivität in der Umgebung von
-Kernanlagen gelten die Notfallschutzverordnung vom 20. Oktober 201039 sowie die
-Alarmierungs- und Sicherheitsfunkverordnung vom 18. August 201040.
-
 3. Kapitel: Bewältigung
 Art. 137
 
 Meldepflicht
 
 Das BAG meldet der Weltgesundheitsorganisation (WHO) einen Notfall nach den
-Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 200541.
+Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 200543.
 Art. 138
 
 Informationspflicht
@@ -3811,8 +3882,8 @@ Ermittlung der Strahlendosen
 1 Das BAG ist für die Berechnung, Bilanzierung und Überprüfung der Strahlendosen
 
 der Bevölkerung verantwortlich. In der Akutphase eines Ereignisses übernimmt
-diese Aufgabe die NAZ nach der ABCN-Einsatzverordnung vom 20. Oktober
-201042.
+diese Aufgabe die NAZ nach der VBSTB44.
+
 2 Für vereinfachte Dosisberechnungen gelten die Dosisfaktoren nach den Anhängen
 
 5 und 6.
@@ -3820,26 +3891,34 @@ Art. 140
 
 Führung in der Notfall-Expositionssituation
 
-1 Für die Führung in der Notfall-Expositionssituation ist der BST ABCN nach der
+1 Für
 
-ABCN-Einsatzverordnung vom 20. Oktober 201043 zuständig. Er berücksichtigt
-dabei die Umsetzung der Notfallvorsorge nach Artikel 135.
+die Führung in der Notfall-Expositionssituation ist der BSTB nach der
+VBSTB45 zuständig. Er berücksichtigt dabei die Umsetzung der Notfallvorsorge
+nach Artikel 135.
+
 2 Im Ereignisfall setzt die NAZ die Probenahme- und Messorganisation nach Arti-
 
-kel 4a Absatz 4 VNAZ44 ein.
-3 Das BAG unterstützt die NAZ bei der Erarbeitung der Messprogramme.
+kel 4a Absatz 4 VNAZ46 ein.
 
-39
-40
-41
-42
+3 Das BAG unterstützt die NAZ bei der Erarbeitung der Messprogramme.
+4 Es berät den BSTB bei der Anordnung von Massnahmen zum Schutz der Gesund-
+
+heit der Bevölkerung.
+Art. 141
+
+Übergang zur bestehenden oder geplanten Expositionssituation
+
+Der BSTB stellt auf der Basis der radiologischen Lage dem Bundesrat Antrag auf
+Übergang von einer Notfall-Expositionssituation zu einer bestehenden oder geplanten Expositionssituation.
+
 43
 44
+45
+46
 
 54
 
-SR 732.33
-SR 520.12
 SR 0.818.103
 SR 520.17
 SR 520.17
@@ -3848,17 +3927,6 @@ SR 520.18
 Strahlenschutzverordnung
 
 814.501
-
-4 Es berät den BST ABCN bei der Anordnung von Massnahmen zum Schutz der
-
-Gesundheit der Bevölkerung.
-Art. 141
-
-Übergang zur bestehenden oder geplanten Expositionssituation
-
-Der BST ABCN stellt auf der Basis der radiologischen Lage dem Bundesrat Antrag
-auf Übergang von einer Notfall-Expositionssituation zu einer bestehenden oder
-geplanten Expositionssituation.
 
 4. Kapitel: Verpflichtete Personen
 Art. 142
@@ -3908,6 +3976,7 @@ Personen und Unternehmen, die unerlässliche öffentliche Dienste aufrechterhalt
 2 Zum Schutz von Angehörigen der Milizfeuerwehr sind die Artikel 134 und 143–
 
 146 anwendbar.
+
 3 Von Aufgaben nach Absatz 1 befreit sind Personen unter 18 Jahren und schwan-
 
 gere Frauen.
@@ -3918,14 +3987,10 @@ Schutz der Gesundheit
 1 Die Strahlenexposition der verpflichteten Personen ist in angemessenen Zeitab-
 
 ständen und durch geeignete Messungen zu ermitteln.
+
 2 Hat eine verpflichtete Person eine effektive Dosis von mehr als 250 mSv erhalten,
 
 so ist sie unter ärztliche Kontrolle zu stellen.
-55
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 3 Die ärztlichen Kontrollen und Aufgaben bei einer Überschreitung richten sich nach
 
@@ -3939,6 +4004,13 @@ Instruktion
 einer Notfall-Expositionssituation müssen verpflichtete Personen instruiert
 werden. Das EDI legt in Einvernehmen mit dem ENSI und dem Eidgenössischen
 Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) fest:
+
+55
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 die Instruktionsziele;
@@ -3956,8 +4028,8 @@ Ausrüstung
 
 1 Die verpflichteten Personen müssen über die erforderliche Ausrüstung zur Wahr-
 
-nehmung ihrer Aufgaben und zum Schutz ihrer Gesundheit verfügen. Der BST
-ABCN nimmt bei der Ausrüstung eine koordinierende Funktion wahr.
+nehmung ihrer Aufgaben und zum Schutz ihrer Gesundheit verfügen. Der BSTB
+nimmt bei der Ausrüstung eine koordinierende Funktion wahr.
 2 Zur erforderlichen Ausrüstung gehören insbesondere:
 
 a.
@@ -3980,22 +4052,12 @@ Krankheit versichert.
 
 Versicherungen keinen genügenden Versicherungsschutz, so garantiert der Bund die
 Leistungen entsprechend den Bestimmungen des Bundesgesetzes vom 19. Juni
-199245 über die Militärversicherung. Für den Vollzug kann soweit erforderlich die
+199247 über die Militärversicherung. Für den Vollzug kann soweit erforderlich die
 Militärversicherung beigezogen werden.
 3 Entstehen den verpflichteten Personen und Unternehmen aus ihrer Tätigkeit unge-
 
 deckte Kosten, so werden sie dafür durch den Bund entschädigt. Das VBS legt die
 finanzielle Abwicklung fest.
-
-45
-
-56
-
-SR 833.1
-
-Strahlenschutzverordnung
-
-814.501
 
 5. Kapitel:
 Überschreitung von Höchstgehalten für Radionuklide in Lebensmitteln
@@ -4005,9 +4067,20 @@ Art. 147
 einer Notfall-Expositionssituation oder in der folgenden bestehenden Expositionssituation eine Überschreitung eines Höchstgehalts für Radionuklide in Lebensmitteln
 fest, so treffen sie Massnahmen nach der Lebensmittelgesetzgebung und informieren
 das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV).
+
 2 Das BLV informiert das BAG und die anderen Kantone über die bei ihm einge-
 
 gangenen Meldungen nach Absatz 1.
+
+47
+
+56
+
+SR 833.1
+
+Strahlenschutzverordnung
+
+814.501
 
 4. Titel: Bestehende Expositionssituationen
 1. Kapitel: Grundsätze
@@ -4016,6 +4089,7 @@ Art. 148
 
 lenderjahr. Vorbehalten bleiben der Radonreferenzwert nach Artikel 155 sowie der
 Schwellenwert nach Artikel 156.
+
 2 Das BAG kann dem Bundesrat im Einzelfall Referenzwerte bis 20 mSv pro Kalen-
 
 derjahr vorschlagen, insbesondere wenn Massnahmen nach Artikel 171 erforderlich
@@ -4040,19 +4114,10 @@ c.
 kontaminierte Liegenschaften aus vergangenen Tätigkeiten, bei denen die
 Anforderungen nach dieser Verordnung nicht erfüllt sind.
 
-57
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 2. Abschnitt: Gegenstände
 Art. 150
-1 Das BAG sorgt für die Entsorgung radiologischer Altlasten in Form von Gegen-
-
-ständen. Diese Entsorgung richtet sich im Übrigen nach den Artikeln 108–121.
+1 Das BAG sorgt für die Entsorgung radiologischer Altlasten in Form von Gegenständen. Diese Entsorgung richtet sich im Übrigen nach den Artikeln 108–121.
 2 Diese Gegenstände können weiterverwendet werden, wenn dafür eine Bewilligung
-
 vorliegt.
 
 3. Abschnitt: Liegenschaften
@@ -4063,6 +4128,12 @@ Inventar der Liegenschaften mit möglichen Kontaminationen
 1 Das BAG führt ein Inventar der Liegenschaften, die möglicherweise kontaminiert
 
 sind, und bearbeitet zu diesem Zweck folgende Daten:
+57
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 Angaben zur Liegenschaft (geografische Koordinaten, Parzellennummer,
@@ -4107,19 +4178,11 @@ BAG veranlasst eine Untersuchung der Liegenschaften nach Artikel 151,
 wenn eine Gefährdung von Mensch und Umwelt durch ionisierende Strahlung nicht
 ausgeschlossen werden kann. Es informiert vorgängig den betroffenen Kanton sowie
 die betroffene Gemeinde.
-
 2 Die Eigentümerin oder der Eigentümer und die Benutzerin oder der Benutzer sind
 
 verpflichtet, dem BAG zur Untersuchung Zugang zu den betroffenen Liegenschaften
 zu gewähren.
 3 Das BAG legt das Untersuchungsverfahren fest.
-
-58
-
-Strahlenschutzverordnung
-
-814.501
-
 4 Es führt die Untersuchungen durch. Es kann Dritte mit der Durchführung der
 
 Untersuchungen beauftragen.
@@ -4137,13 +4200,21 @@ sowie die betroffene Gemeinde über die Untersuchungsergebnisse.
 3 Liegt die Dosis über dem nach Artikel 148 Absatz 1 festgelegten Referenzwert, so
 
 erklärt das BAG die Liegenschaft für sanierungsbedürftig und informiert die Eigentümerin oder den Eigentümer darüber.
+
+58
+
+Strahlenschutzverordnung
+
 Art. 154
+
+814.501
 
 Informationsaustausch
 
 1 Das BAG informiert die betroffenen Kantone über mögliche radiologische Altlas-
 
 ten.
+
 2 Die
 
 Kantone informieren das BAG über geplante Untersuchungen, Überwachungsmassnahmen und Sanierungen von belasteten Standorten, wenn eine erhöhte
@@ -4159,7 +4230,6 @@ Radonreferenzwert
 1 Der
 
 Radonreferenzwert entspricht der Radongaskonzentration, bei deren Überschreitung Massnahmen nach Artikel 166 zu treffen sind.
-
 2 Für die über ein Jahr gemittelte Radongaskonzentration in Räumen, in denen sich
 
 Personen regelmässig während mehrerer Stunden pro Tag aufhalten, gilt ein Radonreferenzwert von 300 Bq/m3. Vorbehalten bleiben die Bestimmungen nach Artikel 156.
@@ -4171,17 +4241,11 @@ Schwellenwert an radonexponierten Arbeitsplätzen
 
 konzentration, bei deren Überschreitung Massnahmen nach Artikel 167 zu treffen
 sind.
+
 2 Für
 
 die über ein Jahr gemittelte Radongaskonzentration an radonexponierten
 Arbeitsplätzen gilt ein Schwellenwert von 1000 Bq/m3.
-
-59
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 3 Als radonexponiert gelten Arbeitsplätze, an denen der Schwellenwert sicher oder
 
 vermutungsweise überschritten ist. Dies sind insbesondere Arbeitsplätze in unterirdischen Bauten, Bergwerken, Höhlen und Wasserversorgungsanlagen sowie solche,
@@ -4204,6 +4268,11 @@ Sie publiziert in Absprache mit den Kantonen die Radonkarte.
 c.
 
 Sie informiert und berät die Kantone, die Gebäudeeigentümerinnen und eigentümer, die Mieterinnen und Mieter, die Baufachleute und weitere interessierte Kreise.
+59
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -4255,12 +4324,6 @@ müssen durch eine anerkannte Radonmessstelle nach vorgeschriebenen Messprotokol
 
 2 Das BAG anerkennt eine Messstelle für Radonmessungen, wenn die Stelle:
 
-60
-
-Strahlenschutzverordnung
-
-814.501
-
 a.
 
 über das zur ordnungsgemässen Erfüllung der Aufgaben notwendige Fachpersonal und Messsystem verfügt; und
@@ -4271,14 +4334,18 @@ Gewähr für einwandfreie Aufgabenerfüllung bietet, namentlich wenn keine
 Interessenskonflikte bestehen.
 
 3 Es befristet die Anerkennung auf höchstens fünf Jahre.
-4 Das EJPD regelt die technischen Anforderungen an die Messsysteme und die
+4 Das EJPD
 
+regelt die technischen Anforderungen an die Messsysteme und die
 Verfahren für die Erhaltung von deren Messbeständigkeit.
 Art. 160
 
 Pflichten der Radonmessstellen
 
 Die anerkannten Radonmessstellen sind verpflichtet:
+
+60
+
 a.
 
 sich an die vorgeschriebenen Messprotokolle zu halten;
@@ -4287,7 +4354,11 @@ b.
 
 ihre Daten innert zweier Monate nach Ende der Messung in die Radondatenbank einzugeben.
 
+Strahlenschutzverordnung
+
 Art. 161
+
+814.501
 
 Radonfachpersonen
 
@@ -4295,10 +4366,11 @@ Radonfachpersonen
 
 fachleute, Gebäudeeigentümerinnen und Gebäudeeigentümer und weitere interessierte Personen bei der Umsetzung von präventiven Radonschutzmassnahmen und
 von Radonsanierungen nach dem Stand der Technik.
+
 2 Das BAG führt eine Liste, in der in der Schweiz tätige, nach Artikel 183 Buchstabe
 
 c aus- und fortgebildete Radonfachpersonen auf Antrag aufgenommen werden. Es
-veröffentlicht die Liste46 und aktualisiert sie regelmässig.
+veröffentlicht die Liste48 und aktualisiert sie regelmässig.
 Art. 162
 
 Radondatenbank
@@ -4306,13 +4378,9 @@ Radondatenbank
 1 Das BAG führt eine zentrale Radondatenbank. Es speichert darin die Daten, die
 
 notwendig sind, um den Vollzug der Messungen und der Sanierungen laufend beurteilen zu können und um statistische und wissenschaftliche Erkenntnisse zu gewinnen.
+
 2 In der zentralen Radondatenbank werden zu einzelnen Gebäuden folgende Daten
-
 gespeichert:
-
-46
-
-47
 
 a.
 
@@ -4321,7 +4389,7 @@ Standort (Koordinaten, Parzellennummer);
 b.
 
 eidgenössischer Gebäudeidentifikator (EGID) und Wohnungsidentifikator
-(EWID) nach der Verordnung vom 31. Mai 200047 über das eidgenössische
+(EWID) nach der Verordnung vom 31. Mai 200049 über das eidgenössische
 Gebäude- und Wohnungsregister;
 
 c.
@@ -4331,17 +4399,6 @@ Raumangaben;
 d.
 
 Messdaten;
-
-Die Liste kann gratis eingesehen werden auf den Internetseiten des BAG unter
-www.bag.admin.ch > Themen > Mensch & Gesundheit > Strahlung, Radioaktivität &
-Schall > Radon > Beratung durch Radonfachpersonen.
-SR 431.841
-
-61
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 e.
 
@@ -4358,6 +4415,7 @@ Jahr der Errichtung.
 3 Die Mitarbeiterinnen und Mitarbeiter der Fach- und Informationsstelle Radon des
 
 BAG sind berechtigt, die Daten in der Datenbank zu bearbeiten.
+
 4 Zur Erfüllung der ihnen übertragenen Aufgaben haben die folgenden Stellen elekt-
 
 ronisch Zugriff auf die nachstehenden Daten der Datenbank:
@@ -4376,7 +4434,22 @@ die Suva: auf alle an Arbeitsplätzen erhobenen Daten.
 5 Das BAG kann Dritten gestützt auf eine Datenschutzvereinbarung Daten aus der
 
 Radondatenbank für Forschungszwecke unter den folgenden Auflagen und Bedingungen zur Verfügung stellen:
+
+48
+
+49
+
+Die Liste kann gratis eingesehen werden auf den Internetseiten des BAG unter
+www.bag.admin.ch > Themen > Mensch & Gesundheit > Strahlung, Radioaktivität &
+Schall > Radon > Beratung durch Radonfachpersonen.
+SR 431.841
+
+61
+
+814.501
 a.
+
+Schutz des ökologischen Gleichgewichts
 
 Die Daten werden anonymisiert, sobald es der Zweck des Bearbeitens erlaubt.
 
@@ -4399,6 +4472,7 @@ Radonschutz bei Neu- und Umbauten
 eigentümer oder bei Neubauten die Bauherrin oder den Bauherrn im Rahmen des
 Baubewilligungsverfahrens für Neu- und Umbauten auf die Anforderungen dieser
 Verordnung betreffend Radonschutz aufmerksam, soweit dies sinnvoll ist.
+
 2 Die Gebäudeeigentümerin oder der Gebäudeeigentümer oder bei Neubauten die
 
 Bauherrin oder der Bauherr ist dafür besorgt, dass dem Stand der Technik entsprechende präventive bauliche Massnahmen getroffen werden, um eine Radongaskonzentration zu erreichen, die unter dem Referenzwert nach Artikel 155 Absatz 2 liegt.
@@ -4413,19 +4487,15 @@ Radonmessungen durch den Kanton
 verlangen, dass in Räumen, in denen sich Personen regelmässig während mehrerer
 Stunden pro Tag aufhalten, Radonmessungen durchgeführt werden.
 
-62
-
-Strahlenschutzverordnung
-
-814.501
-
 2 Er sorgt dafür, dass in Schulen und Kindergärten Radonmessungen nach Arti-
 
 kel 159 Absatz 1 durchgeführt werden.
+
 3 Er kann weitere Radonmessungen durchführen.
 4 Bei militärischen Bauten ist das VBS zuständig zur Anordnung von Radonmes-
 
 sungen.
+
 Art. 165
 
 Radonmessungen an radonexponierten Arbeitsplätzen
@@ -4438,6 +4508,12 @@ Artikel 159 Absatz 1 durch eine anerkannte Radonmessstelle durchgeführt werden.
 Aufsichtsbehörde kann stichprobenweise Messungen an radonexponierten
 Arbeitsplätzen durchführen.
 
+62
+
+Strahlenschutzverordnung
+
+814.501
+
 3. Abschnitt: Massnahmen zur Reduktion der Radonbelastung
 Art. 166
 
@@ -4447,7 +4523,9 @@ Radonsanierung
 
 bäudeeigentümerin oder der Gebäudeeigentümer die notwendigen Sanierungsmassnahmen. Ihr oder ihm werden Empfehlungen des BAG und der Kantone über die
 Dringlichkeit der Sanierungsmassnahmen abgegeben.
+
 2 Bleibt die Gebäudeeigentümerin oder der Gebäudeeigentümer untätig, so kann der
+
 Kanton die Radonsanierung anordnen.
 3 Wird bei einer Schule oder einem Kindergarten festgestellt, dass der Referenzwert
 
@@ -4456,6 +4534,7 @@ Radonsanierung an.
 4 Die Kosten der Sanierung trägt die Gebäudeeigentümerin oder der Gebäudeeigen-
 
 tümer.
+
 Art. 167
 
 Massnahmen am Arbeitsplatz
@@ -4468,18 +4547,11 @@ und diese mindestens alle fünf Jahre überprüfen.
 
 jahr, so trifft der Betrieb so rasch als möglich organisatorische oder technische
 Massnahmen, um die Dosis zu reduzieren.
+
 3 Liegt trotz Massnahmen die effektive Dosis einer Person am Arbeitsplatz über
 
 10 mSv pro Kalenderjahr, so gilt diese Person als beruflich strahlenexponiert.
-4 Das EDI legt nach Anhörung der Suva fest, wie die jährlich durch Radon verur-
-
-sachte effektive Dosis zu ermitteln ist.
-
-63
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
+4 Das EDI legt nach Anhörung der Suva fest, wie die jährlich durch Radon verursachte effektive Dosis zu ermitteln ist.
 
 4. Kapitel: Natürlich vorkommende radioaktive Materialien (NORM)
 Art. 168
@@ -4515,6 +4587,11 @@ Instandhaltung und Ausbau von hitzebeständigen Verkleidungen aus zirkonhaltigem
 g.
 
 Tunnelbau in Gesteinsformationen mit erhöhtem Uran- oder Thoriumgehalt.
+63
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 2 In den von NORM betroffenen Industriezweigen ermitteln die Betriebe mittels
 
@@ -4536,9 +4613,11 @@ führen kann, die aus Sicht des Strahlenschutzes nicht zu vernachlässigen ist.
 3 Die Betriebe melden die Nachweise der Prüfungen nach Absatz 2 und deren Er-
 
 gebnisse dem BAG.
+
 4 Das BAG unterstützt die Betriebe bei der Bestimmung der Sachverhalte nach
 
 Absatz 2 Buchstaben b und c.
+
 5 Das BAG und die Suva können in Industriezweigen, die von NORM betroffen
 
 sind, stichprobenweise Messungen durchführen.
@@ -4562,27 +4641,26 @@ für Personen aus der Bevölkerung unter 0,3 mSv pro Kalenderjahr bleibt.
 2 Das BAG überwacht im Rahmen des Probenahme- und Messprogramms nach
 
 Artikel 193 die Einhaltung der zulässigen effektiven Dosis.
+
 3 NORM dürfen nur zur Abgabe an die Umwelt ausgeführt werden, wenn die zu-
 
 ständige Behörde des Empfängerstaates ihre Zustimmung gegeben hat und die
 Voraussetzungen nach Absatz 1 eingehalten werden.
-64
-
-Strahlenschutzverordnung
-
 Art. 170
-
-814.501
 
 Baumaterialien
 
 1 Bei Baumaterialien, die unter Strahlenschutzgesichtspunkten als bedenklich einge-
 
 stuft sind, prüft das BAG zur Ermittlung der Exposition der Bevölkerung stichprobenartig, ob der Aktivitätskonzentrationsindex über 1 liegt.
-2 Liegt der Aktivitätskonzentrationsindex über 1, so führt das BAG eine Dosisab-
-
-schätzung durch, um sicherzustellen, dass der Referenzwert nach Artikel 148 eingehalten wird.
+2 Liegt der Aktivitätskonzentrationsindex über 1, so führt das BAG eine Dosisabschätzung durch, um sicherzustellen, dass der Referenzwert nach Artikel 148 eingehalten wird.
 3 Das BAG informiert die Bevölkerung über die Ergebnisse.
+
+64
+
+Strahlenschutzverordnung
+
+814.501
 
 5. Kapitel: Langfristige Kontamination nach einem Notfall
 Art. 171
@@ -4630,12 +4708,6 @@ Verantwortung für die Aus- und Fortbildung
 
 1 Verantwortlich für die Aus- und Fortbildung sind:
 
-65
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 für Personen nach Artikel 172 Absatz 1 Buchstaben a–c: die Bewilligungsinhaberinnen und -inhaber;
@@ -4649,6 +4721,12 @@ c.
 für Personen nach Artikel 172 Absatz 1 Buchstabe e: die jeweiligen Behörden, Verwaltungen, Organisationen und Unternehmen; sie stellen sicher,
 dass entsprechend ihrer Grösse und Struktur eine ausreichende Anzahl von
 im Strahlenschutz aus- und fortgebildeten Personen zur Verfügung stehen.
+
+65
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 2 Die verantwortlichen Stellen sind verpflichtet, die Aus- und Fortbildungen ihrer
 
@@ -4664,6 +4742,7 @@ zin, Industrie und Kernanlagen tätig sind, benötigen eine anerkannte Strahlens
 2 Das EDI bestimmt im Einvernehmen mit dem ENSI und dem VBS, welche Perso-
 
 nen welche Ausbildung benötigen.
+
 3 Es legt im Einvernehmen mit dem ENSI und dem VBS fest, ob die Ausbildung für
 
 Personen nach Artikel 172 Absatz 1 Buchstabe a und e einer Anerkennung bedarf.
@@ -4676,6 +4755,7 @@ Fortbildung
 lich einer Ausbildung erworben wurden. Die Fortbildung muss sicherstellen, dass
 die Kompetenzen, das Wissen und die Kenntnisse zum Stand der Technik und deren
 Umsetzung in die Praxis erhalten bleiben und aktualisiert werden.
+
 2 Fortbildungspflichtige Personen müssen mindestens alle fünf Jahre eine Fortbil-
 
 dung absolvieren.
@@ -4697,26 +4777,27 @@ Aus- und Fortbildungslehrgänge
 1 Die Aufsichtsbehörden und das PSI führen bei Bedarf Aus- und Fortbildungslehr-
 
 gänge durch.
+
 2 Die Aufsichtsbehörden können andere Stellen oder Institutionen mit der Durchfüh-
 
 rung von Aus- und Fortbildungslehrgängen beauftragen.
+
 3 Das VBS koordiniert die Aus- und Fortbildungslehrgänge für Personen, die im
 
 Stör- oder Notfall Umgang mit ionisierender Strahlung haben, dieser ausgesetzt sein
+können oder den Umgang damit planen oder anordnen oder die kritische Infrastrukturen betreiben oder öffentliche Dienste erbringen.
+
+4 Die Aufsichtsbehörden und das VBS können in ihrem Zuständigkeitsbereich
+verlangen, dass die nach Artikel 173 für die Aus- und Fortbildung verantwortlichen
+Personen das Datum der Durchführung sowie Form, Inhalt und Umfang der Ausund Fortbildung aus- und fortbildungspflichtiger Personen melden.
 
 66
 
 Strahlenschutzverordnung
 
-814.501
-
-können oder den Umgang damit planen oder anordnen oder die kritische Infrastrukturen betreiben oder öffentliche Dienste erbringen.
-4 Die
-
-Aufsichtsbehörden und das VBS können in ihrem Zuständigkeitsbereich
-verlangen, dass die nach Artikel 173 für die Aus- und Fortbildung verantwortlichen
-Personen das Datum der Durchführung sowie Form, Inhalt und Umfang der Ausund Fortbildung aus- und fortbildungspflichtiger Personen melden.
 Art. 177
+
+814.501
 
 Finanzhilfen
 
@@ -4724,9 +4805,11 @@ Finanzhilfen
 
 oder Fortbildungslehrgänge im Strahlenschutz, die von Dritten, insbesondere von
 Schulen, von Fachorganisationen und der Industrie, durchgeführt werden.
+
 2 Die Finanzhilfen werden nur gewährt, wenn die Aus- oder Fortbildung von der
 
 Aufsichtsbehörde anerkannt ist.
+
 3 Die Finanzhilfen sind so zu bemessen, dass sie zusammen mit den übrigen Ein-
 
 nahmen des Veranstalters dessen nachgewiesene Kosten nicht übersteigen.
@@ -4778,15 +4861,8 @@ c.
 die Aufsicht durch die Behörden im Bereich der individuellen Aus- und
 Fortbildung zu vereinfachen.
 
-67
+3 Die folgenden Daten der nach Absatz 1 erfassten Personen werden in der Datenbank gespeichert:
 
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
-3 Die folgenden Daten der nach Absatz 1 erfassten Personen werden in der Daten-
-
-bank gespeichert:
 a.
 
 Name, früherer Name, Vorname;
@@ -4798,6 +4874,12 @@ Geburtsdatum;
 c.
 
 Heimatort (bei Ausländerinnen und Ausländern: Geburtsort und Nationalität);
+
+67
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -4815,12 +4897,9 @@ g.
 
 bei individuellen Aus- und Fortbildungen nach Artikel 178: Datum der Anerkennung der Gleichwertigkeit.
 
-4 Die
-
-zuständigen Mitarbeiterinnen und Mitarbeiter der Aufsichtsbehörden sind
+4 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Aufsichtsbehörden sind
 berechtigt, die Daten von Personen in ihrem Aufsichtsbereich im Online-Verfahren
 zu bearbeiten.
-
 5 Ausbildungsinstitutionen, die anerkannte Strahlenschutzlehrgänge anbieten, kön-
 
 nen im Online-Verfahren die Daten derjenigen Personen erfassen und abfragen, die
@@ -4853,12 +4932,6 @@ werden, bedürfen der Anerkennung durch eine andere Anerkennungsbehörde.
 men ihrer Anerkennungstätigkeit den Aus- und Fortbildungsbedarf von betroffenen
 Personen zu überwachen und die Qualität der Aus- und Fortbildungen zu überprüfen.
 
-68
-
-Strahlenschutzverordnung
-
-814.501
-
 2. Kapitel:
 Regelungsinhalte und Kategorien von aus- und fortbildungspflichtigen
 Personen
@@ -4867,6 +4940,12 @@ Art. 181
 Regelungsinhalte im Allgemeinen
 
 1 Das EDI regelt die Aus- und Fortbildungen. Insbesondere legt es fest:
+
+68
+
+Strahlenschutzverordnung
+
+814.501
 
 a.
 
@@ -4904,11 +4983,12 @@ Art. 182
 Kategorien von aus- und fortbildungspflichtigen Personen im
 Bereich der Medizin
 
-1 Die Anforderungen des EDI an die Aus- und Fortbildung im Strahlenschutz wer-
-
-den im Bereich Medizin nach folgenden Kategorien von Personen, die für den
+1 Die Anforderungen des EDI an die Aus- und Fortbildung im Strahlenschutz werden im Bereich Medizin nach folgenden Kategorien von Personen, die für den
 Strahlenschutz von Patientinnen und Patienten oder von Tieren verantwortlich sind,
 differenziert:
+
+50
+
 a.
 
 Personen, die diagnostische Anwendungen mit ionisierender Strahlung in
@@ -4941,7 +5021,8 @@ Radiopharmazeutinnen und Radiopharmazeuten;
 
 h.
 
-diplomierte Fachleute für medizinisch-technische Radiologie mit einem Abschluss einer höheren Fachschule (HF) oder einer Fachhochschule (FH);
+diplomierte Radiologiefachfrauen und Radiologiefachmänner50 mit einem
+Abschluss einer höheren Fachschule (HF) oder einer Fachhochschule (FH);
 
 i.
 
@@ -4950,11 +5031,6 @@ medizinische Praxisassistentinnen und Praxisassistenten EFZ;
 j.
 
 übriges medizinisches Personal;
-69
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 k.
 
@@ -4963,6 +5039,15 @@ diplomierte Dentalhygienikerinnen und Dentalhygieniker HF;
 l.
 
 Dentalassistentinnen und Dentalassistenten EFZ;
+
+Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
+
+69
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 m. diplomierte Fachfrauen und Fachmänner Operationstechnik HF sowie diplomierte Pflegefachfrauen und Pflegefachmänner Operationsbereich mit einem Fähigkeitsausweis des Schweizer Berufsverbands der Pflegefachfrauen
 und Pflegefachmänner (SBK);
@@ -4999,7 +5084,7 @@ Radiopharmazeutinnen und Radiopharmazeuten;
 
 e.
 
-Fachleute für medizinisch-technische Radiologie HF/FH.
+diplomierte Radiologiefachfrauen und Radiologiefachmänner51 HF/FH.
 
 Art. 183
 
@@ -5008,6 +5093,8 @@ Bereichen ausserhalb der Medizin
 
 Die Anforderungen des EDI im Einvernehmen mit dem ENSI und dem VBS an die
 Aus- und Fortbildung im Strahlenschutz werden in Bereichen ausserhalb der Medizin nach folgenden Kategorien von Personen differenziert:
+
+51
 
 70
 
@@ -5029,6 +5116,9 @@ d.
 Personen, die im Stör- oder Notfall Umgang mit ionisierender Strahlung haben, dieser ausgesetzt sein können oder den Umgang damit planen oder anordnen oder die kritische Infrastrukturen betreiben oder öffentliche Dienste
 erbringen.
 
+Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
+
 Strahlenschutzverordnung
 
 814.501
@@ -5042,9 +5132,8 @@ Aufsichtsbehörden
 1 Für die Aufsicht nach dieser Verordnung sind das BAG, die Suva und das ENSI
 
 zuständig.
-2 Das BAG beaufsichtigt die Betriebe, die nicht von der Suva oder dem ENSI beauf-
+2 Das BAG beaufsichtigt die Betriebe, die nicht von der Suva oder dem ENSI beaufsichtigt werden, insbesondere:
 
-sichtigt werden, insbesondere:
 a.
 
 die medizinischen Betriebe;
@@ -5061,7 +5150,7 @@ die Kernanlagen;
 
 b.
 
-die erdwissenschaftlichen Untersuchungen nach Artikel 35 KEG48;
+die erdwissenschaftlichen Untersuchungen nach Artikel 35 KEG52;
 
 c.
 
@@ -5078,7 +5167,7 @@ Archivierungs- und Auskunftspflicht der Aufsichtsbehörden
 1 Die Archivierung von Unterlagen zur Bewilligungserteilung, zu Bewilligungsan-
 
 passungen sowie zur Aufsicht richtet sich nach dem Archivierungsgesetz vom 26.
-Juni 199849.
+Juni 199853.
 2 Die Aufsichtsbehörden stellen den Bewilligungsbehörden auf Anfrage jederzeit die
 
 benötigten Unterlagen zur Verfügung.
@@ -5095,8 +5184,8 @@ Forschungsprojekten beteiligen.
 Möglichkeiten den Aufsichtsbehörden zur Durchführung von Forschungsaufträgen
 über Strahlenwirkungen und Strahlenschutz zur Verfügung.
 
-48
-49
+52
+53
 
 SR 732.1
 SR 152.1
@@ -5124,6 +5213,7 @@ Mitwirkungspflichten
 
 erteilen und alle Apparate, Gegenstände und Unterlagen zur Verfügung zu stellen,
 die für die Kontrollen erforderlich sind.
+
 2 Ihnen ist Zutritt zu Anlagen, Einrichtungen und Bereichen zu gewähren, soweit
 
 dies für die Durchführung der Kontrollen erforderlich ist.
@@ -5147,13 +5237,16 @@ Kontrolle von Ein-, Aus- und Durchfuhr
 1 Die Zollstellen überprüfen im Rahmen ihrer Kontrollen bei der Ein-, Aus- und
 
 Durchfuhr, ob für den Transport von radioaktivem Material eine Bewilligung vorliegt.
+
 2 Sie kontrollieren auf Ersuchen der Bewilligungsbehörde, ob Waren bei der Ein-,
 
 Aus- und Durchfuhr den Bestimmungen dieser Verordnung entsprechen.
+
 3 Das BAG organisiert die Durchführung periodischer Schwerpunktkontrollen zur
 
 Überprüfung von Waren bei der Ein-, Aus- und Durchfuhr sowie von Personen bei
 der Einreise; es spricht sich dafür insbesondere mit der Oberzolldirektion ab.
+
 4 Es koordiniert, insbesondere mit dem Labor Spiez, den Bedarf, die Beschaffung
 
 sowie den Unterhalt an erforderlichen Messeinrichtungen und bereitet den Einsatz in
@@ -5161,6 +5254,7 @@ besonderen Situationen vor.
 5 Es ist für die Zustimmung zu Vereinbarungen über eine allfällige Rücknahme
 
 ausgeführter radioaktiver Abfälle nach Artikel 25 Absatz 3 Buchstabe d StSG zuständig.
+
 6 Die
 
 Oberzolldirektion erlässt im Einvernehmen mit den Bewilligungsbehörden
@@ -5196,7 +5290,10 @@ in der Umgebung der Kernanlagen.
 
 Umwelt führt das BAG Messungen in hierfür geeigneten Probemedien wie luftgetragenen Teilchen, Wasser für den menschlichen Gebrauch oder Nahrungsmitteln
 durch. Es kann zu diesem Zweck mit den Kantonen zusammenarbeiten.
-4 Die Kantone überwachen die Radioaktivität in Lebensmitteln und in Gebrauchsgegenständen zum Schutz der Gesundheit der Konsumentinnen und Konsumenten.
+4 Die Kantone überwachen die Radioaktivität in Lebensmitteln und in Gebrauchsge-
+
+genständen zum Schutz der Gesundheit der Konsumentinnen und Konsumenten.
+
 5 Das EDI erlässt im Einvernehmen mit dem ENSI und nach Anhörung des METAS
 
 technische Bestimmungen zur Umgebungsdosimetrie.
@@ -5211,16 +5308,16 @@ Radioaktivität in der Umwelt. Dieses erfasst auch die Immissionen von Betrieben
 die radioaktive Stoffe an die Umwelt abgeben oder in grösseren Mengen abgeben
 können, in deren Umgebung.
 2 Das BAG formuliert in Zusammenarbeit mit der zuständigen Aufsichtsbehörde die
+
 Anforderungen an das Messnetz hinsichtlich der Überwachung der Umgebung der
 Betriebe nach Absatz 1.
+
 3 Betriebe, bei denen eine erhebliche Freisetzung von Radioaktivität nicht ausge-
 
 schlossen werden kann, tragen die Kosten für die Anschaffung und für den Betrieb
 derjenigen Messstationen des automatischen Messnetzes, die der Überwachung der
 Radioaktivität in ihrer Umgebung dienen.
-4 Als Anschaffungskosten gelten die Kosten für den Kauf der Geräte ohne Pla-
-
-nungskosten. Als Betriebskosten gelten die Kosten für die Standortmiete, für die
+4 Als Anschaffungskosten gelten die Kosten für den Kauf der Geräte ohne Planungskosten. Als Betriebskosten gelten die Kosten für die Standortmiete, für die
 Gewährleistung der Informationssicherung, für die Wartung und Reparatur sowie für
 die Elektrizität.
 5 Das BAG auferlegt den einzelnen Betrieben jährlich die Kosten aus dem Vorjahr
@@ -5240,8 +5337,8 @@ Probenahme- und Messprogramm
 
 Kantonen ein Probenahme- und Messprogramm für geplante und für bestehende
 Expositionssituationen.
-2 Für die Durchführung des Probenahme- und Messprogramms sind die Laboratorien
 
+2 Für die Durchführung des Probenahme- und Messprogramms sind die Laboratorien
 des Bundes, namentlich das PSI, die Eidgenössische Anstalt für Wasserversorgung,
 Abwasserreinigung und Gewässerschutz (Eawag) sowie das Labor Spiez, zur Mitarbeit und zur ständigen Bereithaltung der dazu erforderlichen personellen und materiellen Mittel verpflichtet.
 3 Für die Durchführung des Probenahme- und Messprogramms können Dritte beige-
@@ -5257,10 +5354,8 @@ Berichterstattung
 stellen dem BAG die aus der Überwachung anfallenden Daten interpretiert zur
 Verfügung.
 2 Basierend auf den Resultaten des Probenahme- und Messprogramms nach Artikel
-
 193 beurteilt das BAG die radiologische Lage. Es berechnet und überprüft die von
-der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der ABCN-Einsatzverordnung vom 20. Oktober
-201050.
+der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der VBSTB54.
 3 Das BAG ermittelt die Strahlenexposition der Bevölkerung nach den Anhängen
 
 3–6.
@@ -5273,7 +5368,7 @@ Untersuchungsschwellen bei der Umweltüberwachung
 
 1 Werden Konzentrationen von künstlichen Radionukliden in der Umwelt festge-
 
-stellt, die zu einer effektiven Dosis von mehr als 10 Sv pro Jahr für einen bestimmten Expositionspfad und für Personen aus der Bevölkerung führen können, so sucht
+stellt, die zu einer effektiven Dosis von mehr als 10 μSv pro Jahr für einen bestimmten Expositionspfad und für Personen aus der Bevölkerung führen können, so sucht
 das BAG nach der Ursache.
 
 2 Wurden Radionuklide von einem Betrieb abgegeben, der über eine Bewilligung
@@ -5281,12 +5376,14 @@ das BAG nach der Ursache.
 verfügt, so informiert das BAG die betroffene Aufsichtsbehörde. Diese veranlasst
 wenn möglich und sinnvoll die Durchführung von Optimierungsmassnahmen für die
 Reduktion der Abgabe.
+
 3 Wurden Radionuklide von einem Betrieb abgegeben, der über keine Bewilligung
 
 verfügt, stammen die Radionuklide aus dem Ausland oder ist die Ursache unklar, so
 ergänzt das BAG falls nötig sein Messprogramm entsprechend und informiert die
 Bevölkerung.
-50
+
+54
 
 74
 
@@ -5311,7 +5408,7 @@ der Überwachung des beruflich strahlenexponierten Flugpersonals.
 
 3. Kapitel: Eidgenössische Kommission für Strahlenschutz
 Art. 198
-1 Die KSR ist eine ständige Verwaltungskommission im Sinne von Artikel 8a Absatz 2 RVOV51.
+1 Die KSR ist eine ständige Verwaltungskommission im Sinne von Artikel 8a Absatz 2 RVOV55.
 2 Sie berät den Bundesrat, das EDI, das UVEK, das VBS, das ENSI, die interessier-
 
 ten Ämter sowie die Suva in Fragen des Strahlenschutzes. Dazu nimmt sie die
@@ -5331,7 +5428,7 @@ Anwendung der Strahlenschutzvorschriften;
 
 c.
 
-Sie erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung von diagnostischen oder therapeutischen Verfahren nach Artikel 28 Absätze 1 und 2 und veröffentlicht diese.52
+Sie erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung von diagnostischen oder therapeutischen Verfahren nach Artikel 28 Absätze 1 und 2 und veröffentlicht diese.56
 
 d
 
@@ -5339,8 +5436,8 @@ Sie erarbeitet im Auftrag des Bundesrates oder der Aufsichtsbehörden Berichte u
 
 3 Sie besteht aus Fachleuten der Wissenschaft und der Industrie.
 
-51
-52
+55
+56
 
 SR 172.010.1
 www.bag.admin.ch/ksr-cpr
@@ -5355,9 +5452,8 @@ Schutz des ökologischen Gleichgewichts
 
 und der Kommission für nukleare Sicherheit (KNS) zusammen. Dabei werden
 insbesondere gemeinsame Aufgaben auf dem Gebiet des Strahlenschutzes behandelt.
-5 Die KSR und ihre Ausschüsse können für die Prüfung besonderer Fragen aussen-
 
-stehende Expertinnen und Experten beiziehen.
+5 Die KSR und ihre Ausschüsse können für die Prüfung besonderer Fragen aussenstehende Expertinnen und Experten beiziehen.
 
 7. Titel: Strafbestimmungen
 Art. 199
@@ -5397,14 +5493,14 @@ Art. 200
 
 Aufhebung eines anderen Erlasses
 
-Die Strahlenschutzverordnung vom 22. Juni 199453 wird aufgehoben.
+Die Strahlenschutzverordnung vom 22. Juni 199457 wird aufgehoben.
 Art. 201
 
 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse wird in Anhang 11 geregelt.
 
-53
+57
 
 76
 
@@ -5425,13 +5521,16 @@ Art. 202
 1 Bewilligungen, die vor dem Inkrafttreten dieser Verordnung erteilt wurden, bleiben
 
 bis zu ihrer Erneuerung oder bis zu ihrem Ablauf gültig. Die sich aus einer Bewilligung ergebenden Pflichten richten sich nach den Vorschriften dieser Verordnung.
+
 2 Auf Verfahren, die beim Inkrafttreten dieser Verordnung hängig sind, finden die
 
 Vorschriften dieser Verordnung Anwendung.
+
 3 Der Grenzwert für die Äquivalentdosis der Augenlinse nach Artikel 56 Absatz 3
 
 Buchstabe a gilt ab dem 1. Januar 2019; davor gilt der Grenzwert nach bisherigem
 Recht.
+
 4 Artikel 43 (Eigenevaluation und Qualitätshandbuch der Bewilligungsinhaberinnen
 
 und -inhaber) muss spätestens zwei Jahre nach Inkrafttreten dieser Verordnung
@@ -5454,16 +5553,20 @@ festgelegt wurden.
 ber eines Betriebs ist, in dem eine erhöhte Wahrscheinlichkeit des Auftretens von
 herrenlosen radioaktiven Materialien besteht, muss die Massnahmen nach Artikel
 104 bis drei Jahre nach Inkrafttreten dieser Verordnung umsetzen und für die Tätigkeit eine Bewilligung beantragen.
+
 7 Radioaktive Abfälle, die sich bei Inkrafttreten dieser Verordnung bereits in Ab-
 
 klinglagerung nach Artikel 117 Absatz 2 befinden, dürfen nach einer neuen Beurteilung aufgrund der neuen Befreiungsgrenzen höchstens weitere dreissig Jahre gelagert werden. Die Beurteilung ist spätestens zwei Jahre nach Inkrafttreten dieser
 Verordnung der Aufsichtsbehörde vorzulegen.
+
 8 Die Kantone passen das Baubewilligungsverfahren innert zweier Jahre nach In-
 
 krafttreten dieser Verordnung so an, dass es die Anforderungen nach Artikel 163
 Absatz 1 erfüllt.
-9 Artikel 171 (Langfristige Kontamination nach einem Notfall) kommt erst drei
 
+9 Artikel
+
+171 (Langfristige Kontamination nach einem Notfall) kommt erst drei
 Jahre nach Inkrafttreten dieser Verordnung zur Anwendung.
 Art. 203
 
@@ -5509,19 +5612,20 @@ Röntgenanlagen mit einer Röhrenspannung bis zu 70 kV, einem Röhrenstrom bis z
 Radiopharmazeutika
 Arzneimittel, die Radionuklide enthalten, deren Strahlung diagnostisch oder therapeutisch ausgenützt wird. Als Radiopharmazeutika im Sinne dieser Verordnung
 gelten namentlich:
-a.
 
 78
 
+a.
+
 Pharmazeutika, die in gebrauchsfertiger Form ein oder mehrere Radionuklide für die Anwendung in der Medizin enthalten;
-
-Strahlenschutzverordnung
-
-814.501
 
 b.
 
 nicht radioaktive Komponenten (Kits), die zur Herstellung von Radiopharmazeutika durch Neubildung von oder durch Verbindung mit Radionukliden unmittelbar vor der Anwendung am Menschen dienen;
+
+Strahlenschutzverordnung
+
+814.501
 
 c.
 
@@ -5578,21 +5682,15 @@ befinden:
 
 80
 
-–
-
-Natürliche Radionuklide der U-238-Reihe
+– Natürliche Radionuklide der U-238-Reihe
 
 1 000 Bq/kg
 
-–
-
-Natürliche Radionuklide der Th-232-Reihe
+– Natürliche Radionuklide der Th-232-Reihe
 
 1 000 Bq/kg
 
-–
-
-K-40
+– K-40
 
 10 000 Bq/kg
 
@@ -5672,9 +5770,9 @@ Instabiles Tochternuklid
 
 12.32 a
 
-
-
-
+β−
+β−
+β−
 
 4.10 E-11
 1.80 E-11
@@ -5798,26 +5896,29 @@ Al-26
 1.51 E6 a
 20.39 min
 
-ec / ph
-
-ec,  / ph
-
-
+ec / ph
+β−
+ec, β+ / ph
+
 5.70 E3 a
-
-
-
-9.965 min ec,  / ph
+
+β−
+
+9.965 min
 122.24 s
-ec,  / ph
-109.77 min ec,  / ph
+109.77 min
 2.6019 a
-ec,  / ph
-14.9590 h  / ph
+14.9590 h
 20.915 h
- / ph
 7.17 E5 a
-ec,  / ph
+
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 
 1.E+01
 1.E+02
@@ -5939,6 +6040,34 @@ Instabiles Tochternuklid
 
 13
 
+Si-31
+Si-32
+P-30
+P-32
+P-33
+S-35 (inorg.)
+S-35 (org.)
+Cl-36
+Cl-38
+Cl-39
+Ar-37
+Ar-39
+Ar-41
+K-38
+K-40 [10]
+K-42
+K-43
+K-44
+K-45
+Ca-41
+Ca-45
+Ca-47
+Sc-43
+Sc-44
+Sc-44m
+Sc-46
+Sc-47
+
 157.3 min
 132 a
 2.498 min
@@ -5967,31 +6096,53 @@ Instabiles Tochternuklid
 83.79 d
 3.3492 d
 
- / ph
+β− / ph
 1.10 E-10
-
+β−
 5.50 E-08
-
-ec,  / ph
-
-
+ec, β+ / ph
+β−
 2.90E-09
-
+β−
 1.30E-09
-
-
+β−
 1.10E-09
-
-
+β−
 1.20E-10
-
-
- , ec,  / ph 5.10E-09
-
- / ph
+β−, ec, β+ / ph 5.10E-09
+β− / ph
 7.30E-11
- / ph
+β− / ph
 7.60E-11
+ec / ph
+β−
+β− / ph
+ec, β+ / ph
+β−, ec, β+ / ph 3.00E-09
+β− / ph
+2.00E-10
+β− / ph
+2.60E-10
+β− / ph
+3.70E-11
+β− / ph
+2.80E-11
+ec / ph
+1.90E-10
+β−
+2.30E-09
+β− / ph
+2.10E-09
+ec, β+ / ph
+1.80E-10
+ec, β+ / ph
+3.00E-10
+it, ec / ph
+2.00E-09
+β− / ph
+4.80E-09
+β− / ph
+7.30E-10
 
 1.60 E-10
 5.60 E-10
@@ -6133,73 +6284,7 @@ ec,  / ph
 1.00E+06
 7.00E+06
 
-Si-31
-Si-32
-P-30
-P-32
-P-33
-S-35 (inorg.)
-S-35 (org.)
-Cl-36
-Cl-38
-Cl-39
-Ar-37
-Ar-39
-Ar-41
-K-38
-K-40 [10]
-K-42
-K-43
-K-44
-K-45
-Ca-41
-Ca-45
-Ca-47
-Sc-43
-Sc-44
-Sc-44m
-Sc-46
-Sc-47
-
 82
-
-ec / ph
-
- / ph
-ec,  / ph
-, ec,  / ph 3.00E-09
- / ph
-2.00E-10
- / ph
-2.60E-10
-
- / ph
-3.70E-11
-
- / ph
-2.80E-11
-ec / ph
-1.90E-10
-
-
-2.30E-09
-
- / ph
-2.10E-09
-
-ec,  / ph
-1.80E-10
-
-ec,  / ph
-3.00E-10
-it, ec / ph
-2.00E-09
-
- / ph
-4.80E-09
-
- / ph
-7.30E-10
 
 2.40E-09
 2.40E-10
@@ -6227,7 +6312,7 @@ it, ec / ph
 2.00 E+02
 
 3
-10  P-32
+10 → P-32
 3
 3.00E+03
 3
@@ -6242,7 +6327,7 @@ it, ec / ph
 4.00E+04 [3] 3
 1.00E+05
 3
- Ar-39
+→ Ar-39
 6.00E+10
 6.00E+06 [4]
 5.00E+04
@@ -6263,13 +6348,13 @@ it, ec / ph
 10
 4.00E+03
 3
- Sc-47
+→ Sc-47
 5.00E+04
 3
 3.00E+04
 3
 4.00E+03
-30  Sc-44 [6]
+30 → Sc-44 [6]
 2.00E+03
 3
 1.00E+04
@@ -6297,10 +6382,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -6380,47 +6465,37 @@ Fe-52
 2.5789 h
 8.275 h
 
- / ph
- / ph
-
+β− / ph
 1.60E-09
+β− / ph
 6.10E-11
 ec / ph
 7.20E-08
-
-ec,  / ph
+ec, β+ / ph
 1.50E-10
-
-ec,  / ph
+ec, β+ / ph
 5.00E-11
-
-ec,  / ph
+ec, β+ / ph
 2.70E-09
 ec / ph
 2.60E-11
-
-ec,  / ph
+ec, β+ / ph
 2.50E-10
-
-ec,  / ph
+ec, β+ / ph
 5.90E-11
 ec / ph
 3.60E-11
-
-ec,  / ph
+ec, β+ / ph
 6.80E-11
-
-ec,  / ph
+ec, β+ / ph
 1.80E-09
-
-ec,  , it / ph 5.00E-11
+ec, β+, it / ph 5.00E-11
 ec / ph
 3.60E-11
-ec, ,  / ph 1.20E-09
-
- / ph
+ec, β+, β− / ph 1.20E-09
+β− / ph
 2.00E-10
-ec,  / ph
+ec, β+ / ph
 9.50E-10
 
 1.70E-09
@@ -6558,8 +6633,8 @@ Fe-60
 1.5 E6 a
 
 ec / ph
- / ph
-
+β− / ph
+β−
 
 9.20E-10
 3.20E-09
@@ -6605,10 +6680,10 @@ Co-58m
 70.86 d
 9.04 h
 
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 it / ph
 
 8.30E-10
@@ -6661,37 +6736,37 @@ it / ph
 
 3
 3
-30  Sc-44 [6]
+30 → Sc-44 [6]
 3
 3
 10
 1000
-100  V-48 [6]
+100 → V-48 [6]
 3
- V-49
+→ V-49
 1000
 3
- Cr-51
+→ Cr-51
 10
 3
- Mn-52
+→ Mn-52
 1000
 100
 3
 10
- Mn-52m
+→ Mn-52m
 [6]
 1000
 3
 3
- Co-60m
+→ Co-60m
 [10]
 3
- Fe-55
+→ Fe-55
 10
 100
 30
-1000  Co-58 [6]
+1000 → Co-58 [6]
 
 83
 
@@ -6764,6 +6839,34 @@ Instabiles Tochternuklid
 
 13
 
+Co-60
+Co-60m
+Co-61
+Co-62m
+Ni-56
+Ni-57
+Ni-59
+Ni-63
+Ni-65
+Ni-66 / Cu-66
+Cu-60
+Cu-61
+Cu-64
+Cu-67
+Zn-62 / Cu-62
+Zn-63
+Zn-65
+Zn-69
+Zn-69m
+Zn-71m
+Zn-72
+Ga-65
+Ga-66
+Ga-67
+Ga-68
+Ga-70
+Ga-72
+
 5.2713 a
 10.467 min
 1.650 h
@@ -6792,72 +6895,59 @@ Instabiles Tochternuklid
 21.14 min
 14.10 h
 
- / ph
+β− / ph
 1.70E-08
-it,  / ph
+it, β− / ph
 1.20E-12
-
- / ph
+β− / ph
 7.50E-11
-
- / ph
+β− / ph
 3.70E-11
-
-ec,  / ph
+ec, β+ / ph
 9.60E-10
-
-ec,  / ph
+ec, β+ / ph
 7.60E-10
-
-ec,  / ph
+ec, β+ / ph
 2.20E-10
-
-
+β−
 5.20E-10
-
- / ph
+β− / ph
 1.30E-10
-
- / ph
+β− / ph
 1.90E-09
-
-ec,  / ph
+ec, β+ / ph
 6.20E-11
-
-ec,  / ph
+ec, β+ / ph
 1.20E-10
-
-
-ec,  ,  / ph 1.50E-10
-
- / ph
+ec, β+, β− / ph 1.50E-10
+β− / ph
 5.80E-10
-ec,  / ph
+ec, β+ / ph
 6.60E-10
-
-ec,  / ph
+ec, β+ / ph
 6.10E-11
-
-ec,  / ph
+ec, β+ / ph
 2.80E-09
-
-
+β−
 4.30E-11
-
-it,  / ph
+it, β−/ ph
 3.30E-10
-
- / ph
+β−/ ph
 2.40E-10
-
- / ph
+β−/ ph
 1.50E-09
-
-ec,  / ph
+ec, β+ / ph
 2.90E-11
-
-ec,  / ph
+ec, β+ / ph
 7.10E-10
+ec / ph
+2.80E-10
+ec, β+ / ph
+8.10E-11
+β−, ec / ph
+2.60E-11
+β− / ph
+8.40E-10
 
 3.40E-09
 1.70E-12
@@ -7028,11 +7118,11 @@ ec,  / ph
 1.00E+04
 
 3
-1000  Co-60 [6]
+1000 → Co-60 [6]
 3
 3
-100  Co-56 [6]
-10  Co-57
+100 → Co-56 [6]
+10 → Co-57
 1000
 1000
 3
@@ -7045,56 +7135,18 @@ ec,  / ph
 3
 100
 3
-100  Zn-69
+100 → Zn-69
 3
-10  Ga-72 [6]
+10 → Ga-72 [6]
 3
- Zn-65
+→ Zn-65
 3
 30
 3
 3
 3
 
-Co-60
-Co-60m
-Co-61
-Co-62m
-Ni-56
-Ni-57
-Ni-59
-Ni-63
-Ni-65
-Ni-66 / Cu-66
-Cu-60
-Cu-61
-Cu-64
-Cu-67
-Zn-62 / Cu-62
-Zn-63
-Zn-65
-Zn-69
-Zn-69m
-Zn-71m
-Zn-72
-Ga-65
-Ga-66
-Ga-67
-Ga-68
-Ga-70
-Ga-72
-
 84
-
-ec / ph
-ec,  / ph
-, ec / ph
- / ph
-
-2.80E-10
-8.10E-11
-2.60E-11
-8.40E-10
 
 3.00E+05
 4.00E+09
@@ -7146,10 +7198,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -7193,6 +7245,34 @@ Instabiles Tochternuklid
 
 13
 
+Ga-73
+Ge-66
+Ge-67
+Ge-68
+Ge-69
+Ge-71
+Ge-75
+Ge-77
+Ge-78
+As-69
+As-70
+As-71
+As-72
+As-73
+As-74
+As-76
+As-77
+As-78
+Se-70
+Se-73
+Se-73m
+Se-75
+Se-79
+Se-81
+Se-81m
+Se-83
+Br-74
+
 4.86 h
 2.26 h
 18.9 min
@@ -7221,9 +7301,58 @@ Instabiles Tochternuklid
 22.3 min
 25.4 min
 
- / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+2.00E-10
+ec, β+ / ph
+1.30E-10
+ec, β+ / ph
+4.20E-11
+ec / ph
+7.90E-09
+ec, β+ / ph
+3.70E-10
+ec / ph
+1.10E-11
+β− / ph
+5.40E-11
+β− / ph
+4.50E-10
+β− / ph
+1.40E-10
+ec, β+ / ph
+3.50E-11
+ec, β+ / ph
+1.20E-10
+ec, β+ / ph
+5.00E-10
+ec, β+ / ph
+1.30E-09
+ec / ph
+6.50E-10
+ec, β+, β− / ph 1.80E-09
+β− / ph
+9.20E-10
+β− / ph
+4.20E-10
+β− / ph
+1.40E-10
+ec, β+ / ph
+1.20E-10
+ec, β+ / ph
+2.40E-10
+it, ec, β+ / ph 2.70E-11
+ec / ph
+1.70E-09
+β−
+3.10E-09
+β− / ph
+2.40E-11
+it, β−
+6.80E-11
+β− / ph
+5.30E-11
+ec, β+ / ph
+6.80E-11
 
 2.60E-10
 1.00E-10
@@ -7394,20 +7523,20 @@ ec,  / ph
 1.00E+05
 
 3
-10  Ga-66 [6]
+10 → Ga-66 [6]
 3
- Ga-67
-300  Ga-68 [6]
+→ Ga-67
+300 → Ga-68 [6]
 10
 1000
 3
 3
 3
- As-78 [6]
+→ As-78 [6]
 3
- Ge-69
+→ Ge-69
 3
-10  Ge-71
+10 → Ge-71
 3
 1000
 3
@@ -7415,117 +7544,20 @@ ec,  / ph
 3
 3
 3
- As-70 [6]
+→ As-70 [6]
 3
- As-73
-10  Se-73
+→ As-73
+10 → Se-73
 100
 10
 3
 3
- Se-81
+→ Se-81
 3
- Br-83
+→ Br-83
 3
-
-Ga-73
-Ge-66
-Ge-67
-Ge-68
-Ge-69
-Ge-71
-Ge-75
-Ge-77
-Ge-78
-As-69
-As-70
-As-71
-As-72
-As-73
-As-74
-As-76
-As-77
-As-78
-Se-70
-Se-73
-Se-73m
-Se-75
-Se-79
-Se-81
-Se-81m
-Se-83
-Br-74
 
 85
-
-2.00E-10
-1.30E-10
-4.20E-11
-ec / ph
-7.90E-09
-
-ec,  / ph
-3.70E-10
-ec / ph
-1.10E-11
-
- / ph
-5.40E-11
-
- / ph
-4.50E-10
-
- / ph
-1.40E-10
-
-ec,  / ph
-3.50E-11
-
-ec,  / ph
-1.20E-10
-
-ec,  / ph
-5.00E-10
-
-ec,  / ph
-1.30E-09
-ec / ph
-6.50E-10
-
-
-ec,  ,  / ph 1.80E-09
-
- / ph
-9.20E-10
- / ph
-4.20E-10
-
- / ph
-1.40E-10
-
-ec,  / ph
-1.20E-10
-
-ec,  / ph
-2.40E-10
-
-it, ec,  / ph 2.70E-11
-ec / ph
-1.70E-09
-
-3.10E-09
-
- / ph
-2.40E-11
-
-it, 
-6.80E-11
-
- / ph
-5.30E-11
-
-ec,  / ph
-6.80E-11
 
 [1] 3.00E+07
 [1] 4.00E+07
@@ -7646,19 +7678,27 @@ Kr-85
 1.83 h
 10.756 a
 
-ec,  / ph
+ec, β+ / ph
 1.10E-10
-ec,  / ph
+ec, β+ / ph
 8.50E-11
-
-ec,  / ph
+ec, β+ / ph
 5.80E-10
-
-ec,  / ph
+ec, β+ / ph
 1.30E-10
-
-
- , ec,  / ph 1.70E-11
+β−, ec, β+ / ph 1.70E-11
+it / ph
+1.00E-10
+β− / ph
+8.80E-10
+β− / ph
+6.70E-11
+β− / ph
+6.20E-11
+ec, β+ / ph
+ec / ph
+it / ph
+β− / ph
 
 Kr-85m
 Kr-87
@@ -7675,58 +7715,38 @@ Rb-87
 Rb-88
 
 4.480 h
-, it / ph
+β−, it / ph
 76.3 min
- / ph
+β− / ph
 2.84 h
- / ph
+β− / ph
 3.15 min
- / ph
+β− / ph
 22.9 min
-ec,  / ph
+ec, β+ / ph
 3.00E-11
 4.576 h
-ec,  / ph
+ec, β+ / ph
 6.80E-11
-
 30.5 min
-it, ec,  / ph 1.30E-11
-
+it, ec, β+ / ph 1.30E-11
 6.472 h
-ec,  / ph
+ec, β+ / ph
 2.20E-10
 86.2 d
 ec / ph
 1.00E-09
-
-
 32.77 d
-ec,  ,  / ph 1.50E-09
-
+ec, β+, β− / ph 1.50E-09
 18.642 d
- , ec / ph
+β−, ec / ph
 1.30E-09
-4.923 E10 a 
+4.923 E10 a β−
 7.60E-10
-
-17.78 min  / ph
+17.78 min β− / ph
 2.80E-11
 
 86
-
-it / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec / ph
-it / ph
- / ph
-
-1.00E-10
-8.80E-10
-6.70E-11
-6.20E-11
 
 1.40E-10
 7.90E-11
@@ -7890,7 +7910,7 @@ it / ph
 3
 1.00E+05
 3
- Se-75
+→ Se-75
 1.00E+04
 3
 6.00E+04
@@ -7898,7 +7918,7 @@ it / ph
 5.00E+05
 3
 8.00E+04
-1000  Br-80
+1000 → Br-80
 9.00E+03
 3
 1.00E+05
@@ -7932,13 +7952,13 @@ it / ph
 3.00E+05
 3
 
- Kr-85
- Rb-87
- Rb-88 [6]
- Rb-89 [6]
- Kr-79
- Kr-81
- Rb-81 [6]
+→ Kr-85
+→ Rb-87
+→ Rb-88 [6]
+→ Rb-89 [6]
+→ Kr-79
+→ Kr-81
+→ Rb-81 [6]
 
 814.501
 
@@ -7962,10 +7982,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -8033,31 +8053,28 @@ Sr-91
 28.79 a
 9.63 h
 
- / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec / ph
+ec, β+ / ph
+ec / ph
+it, ec, β+ / ph
+it, ec / ph
+β−
+β−
+β− / ph
 
 2.50E-11
 2.10E-10
 6.10E-11
-ec / ph
 7.70E-09
-
-ec,  / ph
 4.90E-10
-ec / ph
 6.40E-10
-
-it, ec,  / ph 7.40E-12
-it, ec / ph
+7.40E-12
 3.50E-11
-
 5.60E-09
-
-
 7.70E-08
-
- / ph
 5.70E-10
 
 4.70E-11
@@ -8156,7 +8173,7 @@ it, ec / ph
 3
 3
 
- Sr-89
+→ Sr-89
 
 Sr-92
 Y-86
@@ -8190,21 +8207,37 @@ Zr-88
 16.5 h
 83.4 d
 
- / ph
-ec,  / ph
-it, ec,  / ph
-ec,  / ph
-ec, + / ph
-
-it,  / ph
- / ph
+β− / ph
+ec, β+ / ph
+it, ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+β−
+it, β− / ph
+β− / ph
 it / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
+
+3.40E-10
+8.10E-10
+4.90E-11
+5.30E-10
+3.30E-09
+1.70E-09
+1.30E-10
+6.10E-09
+1.50E-11
+2.80E-10
+6.00E-10
+4.60E-11
+2.60E-11
+7.00E-10
+4.10E-09
 
 4.90E-10
 9.60E-10
@@ -8336,37 +8369,21 @@ ec / ph
 
 87
 
-3.40E-10
-8.10E-10
-4.90E-11
-5.30E-10
-3.30E-09
-1.70E-09
-1.30E-10
-6.10E-09
-1.50E-11
-2.80E-10
-6.00E-10
-4.60E-11
-2.60E-11
-7.00E-10
-4.10E-09
+→ Rb-81 [6]
+→ Rb-83
+→ Sr-85
+→ Rb-87
+→ Y-90 [6]
+→ Y-91m, Y91
+→ Y-92 [6]
+→ Y-86 [6]
 
- Rb-81 [6]
- Rb-83
- Sr-85
- Rb-87
- Y-90 [6]
- Y-91m, Y91
- Y-92 [6]
- Y-86 [6]
-
- Y-90
- Y-91
- Zr-93
- Zr-95 [6]
- Y-86 [6]
- Y-88 [6]
+→ Y-90
+→ Y-91
+→ Zr-93
+→ Zr-95 [6]
+→ Y-86 [6]
+→ Y-88 [6]
 
 814.501
 
@@ -8483,17 +8500,28 @@ Mo-99
 6.85 h
 65.94 h
 
-ec,  / ph
-
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-it, ec,  / ph
-ec,  / ph
+ec, β+ / ph
+β−
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+it, ec, β+ / ph
+ec, β+ / ph
+it / ph
+β− / ph
+β− / ph
+it, β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec / ph
+it, ec / ph
+β− / ph
 
 7.50E-10
 2.90E-08
@@ -8677,12 +8705,11 @@ Tc-93m
 2.75 h
 43.5 min
 
- / ph
+β− / ph
 4.50E-11
-ec,  / ph
+ec, β+ / ph
 6.50E-11
-
-it, ec,  / ph 3.10E-11
+it, ec, β+ / ph 3.10E-11
 
 4.20E-11
 4.90E-11
@@ -8713,17 +8740,17 @@ it, ec,  / ph 3.10E-11
 3.00E+05
 
 10
-1000  Nb-93m
+1000 → Nb-93m
 3
- Nb-95 [6]
+→ Nb-95 [6]
 3
- Nb-97
+→ Nb-97
 3
- Zr-88
+→ Zr-88
 3
- Zr-89
+→ Zr-89
 3
- Zr-89
+→ Zr-89
 3
 1000
 300
@@ -8732,34 +8759,22 @@ it, ec,  / ph 3.10E-11
 3
 30
 3
- Nb-95 [6]
+→ Nb-95 [6]
 3
 3
 3
 3
- Nb-90 [6]
+→ Nb-90 [6]
 100
-10  Mo-93
+10 → Mo-93
 3
- Tc-99m, Tc99
+→ Tc-99m, Tc99
 3
- Tc-101
-100  Mo-93
-10  Tc-93, Mo93
+→ Tc-101
+100 → Mo-93
+10 → Tc-93, Mo93
 
 88
-
-it / ph
- / ph
- / ph
-it,  / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec / ph
-it, ec / ph
- / ph
 
 814.501
 
@@ -8783,10 +8798,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -8830,6 +8845,34 @@ Instabiles Tochternuklid
 
 13
 
+Tc-94
+Tc-94m
+Tc-95
+Tc-95m
+Tc-96
+Tc-96m
+Tc-97
+Tc-97m
+Tc-98
+Tc-99
+Tc-99m
+Tc-101
+Tc-104
+Ru-94
+Ru-97
+Ru-103
+Ru-105
+Ru-106 / Rh-106
+Rh-99
+Rh-99m
+Rh-100
+Rh-101
+Rh-101m
+Rh-102
+Rh-102m
+Rh-103m
+Rh-105
+
 293 min
 52.0 min
 20.0 h
@@ -8858,8 +8901,56 @@ Instabiles Tochternuklid
 56.114 min
 35.36 h
 
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+2.20E-10
+ec, β+ / ph
+8.00E-11
+ec / ph
+1.80E-10
+ec, β+, it / ph 8.60E-10
+ec / ph
+1.00E-09
+it, ec, β+ / ph 1.10E-11
+ec / ph
+1.60E-10
+it / ph
+2.70E-09
+β− / ph
+6.10E-09
+β−
+3.20E-09
+it, β−/ ph
+2.90E-11
+β− / ph
+2.10E-11
+β− / ph
+4.80E-11
+ec, β+ / ph
+7.40E-11
+ec / ph
+1.60E-10
+β− / ph
+2.20E-09
+β− / ph
+2.50E-10
+β− / ph
+3.50E-08
+ec, β+ / ph
+8.90E-10
+ec, β+ / ph
+7.30E-11
+ec, β+ / ph
+6.30E-10
+ec / ph
+3.10E-09
+ec,it / ph
+2.70E-10
+ec, β+, β− / ph 4.20E-09
+ec, β+, it / ph 9.00E-09
+it / ph
+2.50E-12
+β− / ph
+4.40E-10
 
 1.80E-10
 1.10E-10
@@ -9032,126 +9123,33 @@ ec,  / ph
 10
 3
 100
-100  Tc-95
+100 → Tc-95
 30
-1000  Tc-96
+1000 → Tc-96
 1000
-10  Tc-97
+10 → Tc-97
 3
 3
-30  Tc-99
+30 → Tc-99
 3
 3
-100  Tc-94
-100  Tc-97
+100 → Tc-94
+100 → Tc-97
 10
 3
- Rh-105
+→ Rh-105
 3
 30
 30
 30
 10
-30  Rh-101
+30 → Rh-101
 10
-30  Rh-102
+30 → Rh-102
 1000
 3
-
-Tc-94
-Tc-94m
-Tc-95
-Tc-95m
-Tc-96
-Tc-96m
-Tc-97
-Tc-97m
-Tc-98
-Tc-99
-Tc-99m
-Tc-101
-Tc-104
-Ru-94
-Ru-97
-Ru-103
-Ru-105
-Ru-106 / Rh-106
-Rh-99
-Rh-99m
-Rh-100
-Rh-101
-Rh-101m
-Rh-102
-Rh-102m
-Rh-103m
-Rh-105
 
 89
-
-2.20E-10
-8.00E-11
-ec / ph
-1.80E-10
-
-ec,  , it / ph 8.60E-10
-ec / ph
-1.00E-09
-it, ec,  / ph 1.10E-11
-ec / ph
-1.60E-10
-it / ph
-2.70E-09
-
- / ph
-6.10E-09
-
-
-3.20E-09
-
-it,  / ph
-2.90E-11
-
- / ph
-2.10E-11
-
- / ph
-4.80E-11
-
-ec,  / ph
-7.40E-11
-ec / ph
-1.60E-10
-
- / ph
-2.20E-09
-
- / ph
-2.50E-10
-
- / ph
-3.50E-08
-
-ec,  / ph
-8.90E-10
-
-ec,  / ph
-7.30E-11
-
-ec,  / ph
-6.30E-10
-ec / ph
-3.10E-09
-ec,it / ph
-2.70E-10
-
-
-ec,  ,  / ph 4.20E-09
-
-ec,  , it / ph 9.00E-09
-it / ph
-2.50E-12
- / ph
-4.40E-10
 
 [1] 2.00E+07
 [1] 6.00E+07
@@ -9250,16 +9248,16 @@ Instabiles Tochternuklid
 
 3
 3
- Pd-107
-100  Rh-100 [6]
-30  Rh-101m
-1000  Rh-103m
+→ Pd-107
+100 → Rh-100 [6]
+30 → Rh-101m
+1000 → Rh-103m
 1000
 3
 3
-10  Pd-103
+10 → Pd-103
 10
-10  Ag-104 [6]
+10 → Ag-104 [6]
 100
 10
 30
@@ -9268,16 +9266,16 @@ Instabiles Tochternuklid
 3
 3
 3
- Cd-115, Cd115m
-100  Ag-104 [6]
+→ Cd-115, Cd115m
+100 → Ag-104 [6]
 10
 10
 10
 3
 3
- In-115
+→ In-115
 3
- In-115
+→ In-115
 
 3
 
@@ -9318,53 +9316,41 @@ Ag-112
 Ag-115
 20.0 min
 
- / ph
- / ph
-
+β− / ph
 1.90E-10
+β− / ph
 2.80E-11
 ec / ph
 9.70E-10
-
-ec,  / ph
+ec, β+ / ph
 1.00E-10
 ec / ph
 3.00E-10
-
-
+β−
 2.90E-10
-
- / ph
+β− / ph
 5.00E-10
-
-ec,  / ph
+ec, β+ / ph
 3.20E-11
-
-ec,  / ph
+ec, β+ / ph
 4.50E-11
-
-ec,  / ph
+ec, β+ / ph
 7.10E-11
-
-ec,  , it / ph 4.50E-11
+ec, β+, it / ph 4.50E-11
 ec / ph
 8.00E-10
-ec, , b- / ph 2.70E-11
+ec, β+, b- / ph 2.70E-11
 ec / ph
 1.60E-09
 ec, it / ph
 1.90E-08
-
- , it / ph
+β−, it / ph
 7.30E-09
-
- / ph
+β− / ph
 1.60E-09
-
- / ph
+β− / ph
 2.60E-10
-
- / ph
+β− / ph
 4.40E-11
 
 1.60E-10
@@ -9516,12 +9502,12 @@ Cd-115
 Cd-115m
 
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
-
-, it
- / ph
- / ph
+β−
+β−, it
+β− / ph
+β− / ph
 
 5.80E-11
 6.20E-11
@@ -9619,10 +9605,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -9660,19 +9646,47 @@ Instabiles Tochternuklid
 
 13
 
+Cd-117
+
 2.49 h
 
- / ph
+β− / ph
 
 2.50E-10
 
 2.80E-10
 
+Cd-117m
+
 3.36 h
 
- / ph
+β− / ph
 
 3.20E-10
+
+In-109
+In-110
+In-110m
+In-111
+In-112
+In-113m
+In-114m / In-114
+In-115
+In-115m
+In-116m
+In-117
+In-117m
+In-119m / In-119
+Sn-110
+Sn-111
+Sn-113
+Sn-117m
+Sn-119m
+Sn-121
+Sn-121m
+Sn-123
+Sn-123m
+Sn-125
 
 4.2 h
 4.9 h
@@ -9698,44 +9712,34 @@ Instabiles Tochternuklid
 40.06 min
 9.64 d
 
-ec,  / ph
-ec,  / ph
-ec,  / ph
-
+ec, β+ / ph
 7.30E-11
+ec, β+ / ph
 2.50E-10
+ec, β+ / ph
 8.10E-11
 ec / ph
 3.10E-10
-
-
-ec,  ,  / ph 1.30E-11
+ec, β+, β− / ph 1.30E-11
 it / ph
 3.20E-11
 it, ec / ph
 1.10E-08
-
-
+β−
 4.50E-07
-
-it,  / ph
+it, β− / ph
 8.70E-11
-
- / ph
+β− / ph
 8.00E-11
-
- / ph
+β− / ph
 4.80E-11
-
- , it / ph
+β−, it / ph
 1.10E-10
-
- , it / ph
+β−, it / ph
 2.90E-11
 ec / ph
 2.60E-10
-
-ec,  / ph
+ec, β+ / ph
 2.20E-11
 ec / ph
 1.90E-09
@@ -9743,51 +9747,20 @@ it / ph
 2.20E-09
 it / ph
 1.50E-09
-
-
+β−
 2.80E-10
-
-it,  / ph
+it, β− / ph
 3.30E-09
-
- / ph
+β− / ph
 5.60E-09
-
- / ph
+β− / ph
 4.40E-11
-
- / ph
+β− / ph
 2.80E-09
 
- In-117m, In117
- In-117, In117m
- Cd-109
-
-Cd-117
-Cd-117m
-In-109
-In-110
-In-110m
-In-111
-In-112
-In-113m
-In-114m / In-114
-In-115
-In-115m
-In-116m
-In-117
-In-117m
-In-119m / In-119
-Sn-110
-Sn-111
-Sn-113
-Sn-117m
-Sn-119m
-Sn-121
-Sn-121m
-Sn-123
-Sn-123m
-Sn-125
+→ In-117m, In117
+→ In-117, In117m
+→ Cd-109
 
 91
 
@@ -10003,23 +9976,23 @@ Sn-125
 10
 3
 3
-10  In-115
+10 → In-115
 3
 3
 3
- In-117 [6]
+→ In-117 [6]
 3
-100  In-110S [6]
-10  In-111
-300  In-113m
+100 → In-110S [6]
+10 → In-111
+300 → In-113m
 3
 1000
 3
-30  Sn-121
+30 → Sn-121
 3
 3
 3
- Sb-125
+→ Sb-125
 
 814.501
 
@@ -10128,49 +10101,40 @@ Sb-127
 19.15 min
 3.85 d
 
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-
+β− / ph
 1.80E-08
+β− / ph
 2.00E-10
+β− / ph
 1.50E-10
+ec, β+ / ph
 2.30E-11
+ec, β+ / ph
 2.30E-11
+ec, β+ / ph
 8.50E-11
+ec, β+ / ph
 2.70E-11
+ec, β+ / ph
 2.30E-10
 ec / ph
 5.90E-11
-
-ec,  / ph
+ec, β+ / ph
 1.20E-11
 ec / ph
 1.30E-09
-
-
- , ec,  / ph 1.20E-09
-
- / ph
+β−, ec, β+ / ph 1.20E-09
+β− / ph
 4.70E-09
 it / ph
 8.30E-12
-
- / ph
+β− / ph
 3.30E-09
-
- / ph
+β− / ph
 3.20E-09
-
- , it / ph
+β−, it / ph
 3.30E-11
-
- / ph
+β− / ph
 1.70E-09
 
 4.70E-09
@@ -10314,9 +10278,9 @@ Sb-129
 10.4 min
 4.40 h
 
- / ph
-, it / ph
- / ph
+β− / ph
+β−, it / ph
+β− / ph
 
 6.70E-10
 2.60E-11
@@ -10356,8 +10320,8 @@ Sb-131
 39.5 min
 23.03 min
 
- / ph
- / ph
+β− / ph
+β− / ph
 
 9.10E-11
 8.30E-11
@@ -10387,7 +10351,7 @@ Te-116
 
 2.49 h
 
-ec,  / ph
+ec, β+ / ph
 
 1.70E-10
 
@@ -10406,11 +10370,11 @@ ec,  / ph
 5.00E+04
 
 3
- Sb-126 [6]
+→ Sb-126 [6]
 3
- Sb-127 [6]
+→ Sb-127 [6]
 3
- Sb-128S [6]
+→ Sb-128S [6]
 10
 10
 10
@@ -10421,21 +10385,21 @@ ec,  / ph
 10
 3
 3
-1000  Sb-124 [6]
-10  Te-125m
+1000 → Sb-124 [6]
+10 → Te-125m
 3
 3
- Sb-126 [6]
+→ Sb-126 [6]
 3
- Te-127, Te127m
-3
-3
-3
- Te-129, Te129m
+→ Te-127, Te127m
 3
 3
- Te-131, Te131m
-30  Sb-116 [6]
+3
+→ Te-129, Te129m
+3
+3
+→ Te-131, Te131m
+30 → Sb-116 [6]
 
 92
 
@@ -10461,10 +10425,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -10528,18 +10492,18 @@ Te-131m
 25.0 min
 30 h
 
-ec,  / ph
+ec, β+ / ph
 ec / ph
 it, ec / ph
 ec / ph
 it / ph
 it / ph
- / ph
-it,  / ph
- / ph
-it,  / ph
- / ph
-, it / ph
+β− / ph
+it, β− / ph
+β− / ph
+it, β− / ph
+β− / ph
+β−, it / ph
 
 4.40E-10
 3.60E-09
@@ -10573,9 +10537,9 @@ Te-133m
 12.5 min
 55.4 min
 
- / ph
- / ph
-, it / ph
+β− / ph
+β− / ph
+β−, it / ph
 
 3.00E-09
 4.40E-11
@@ -10603,30 +10567,23 @@ I-129
 24.99 min
 1.57 E7 a
 
- / ph
+β− / ph
 1.10E-10
-ec,  / ph
+ec, β+ / ph
 1.90E-10
-
-ec,  / ph
+ec, β+ / ph
 1.40E-10
-
-ec,  / ph
+ec, β+ / ph
 3.90E-11
 ec / ph
 1.10E-10
-
-ec,  / ph
+ec, β+ / ph
 6.30E-09
 ec / ph
 7.30E-09
-
-
-ec,  ,  / ph 1.40E-08
-
-
- , ec,  / ph 2.20E-11
- / ph
+ec, β+, β− / ph 1.40E-08
+β−, ec, β+ / ph 2.20E-11
+β− / ph
 5.10E-08
 
 93
@@ -10845,21 +10802,21 @@ ec,  ,  / ph 1.40E-08
 3
 3
 
- Te-121 [6]
- Te-123
- Te-127
- I-129
- Te-129
- I-131
- I-131, Te131
- I-132 [6]
- I-133
- I-133, Te133
- I-134 [6]
- Te-121
- Te-123
+→ Te-121 [6]
+→ Te-123
+→ Te-127
+→ I-129
+→ Te-129
+→ I-131
+→ I-131, Te131
+→ I-132 [6]
+→ I-133
+→ I-133, Te133
+→ I-134 [6]
+→ Te-121
+→ Te-123
 
- Xe-129
+→ Xe-129
 
 814.501
 
@@ -10936,11 +10893,11 @@ I-133
 1.387 h
 20.8 h
 
- / ph
- / ph
- / ph
-it,  / ph
- / ph
+β− / ph
+β− / ph
+β− / ph
+it, β− / ph
+β− / ph
 
 9.60E-10
 1.10E-08
@@ -10960,34 +10917,11 @@ I-135
 52.5 min
 6.57 h
 
- / ph
- / ph
+β− / ph
+β− / ph
 
 7.90E-11
 4.60E-10
-
-20.1 h
-2.08 h
-16.9 h
-36.4 d
-8.88 d
-11.84 d
-5.243 d
-2.19 d
-9.14 h
-15.29 min
-3.818 min
-14.08 min
-45 min
-6.25 h
-32.06 h
-29.21 min
-9.689 d
-6.479 d
-
-ec,  / ph
-ec,  / ph
-ec,  / ph
 
 Xe-122 / I-122
 Xe-123
@@ -11008,30 +10942,49 @@ Cs-130
 Cs-131
 Cs-132
 
-94
+20.1 h
+2.08 h
+16.9 h
+36.4 d
+8.88 d
+11.84 d
+5.243 d
+2.19 d
+9.14 h
+15.29 min
+3.818 min
+14.08 min
+45 min
+6.25 h
+32.06 h
+29.21 min
+9.689 d
+6.479 d
 
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
 it / ph
 it / ph
- / ph
+β− / ph
 it / ph
- / ph
-it,  / ph
- / ph
- / ph
-ec,  / ph
+β− / ph
+it, β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 2.30E-11
-ec,  / ph
+ec, β+ / ph
 4.00E-11
-
-ec,  / ph
+ec, β+ / ph
 8.10E-11
-
-
-ec,  ,  / ph 1.50E-11
+ec, β+, β− / ph 1.50E-11
 ec / ph
 4.50E-11
-ec, ,  / ph 3.80E-10
+ec, β+, β− / ph 3.80E-10
+
+94
 
 7
 
@@ -11214,19 +11167,19 @@ ec, ,  / ph 3.80E-10
 2.00E+05
 2.00E+04
 
- Xe-131m
- I-132 [6]
- Xe-133, Xe133m
- Xe-135, Xe135m
- I-123
- I-125
+→ Xe-131m
+→ I-132 [6]
+→ Xe-133, Xe133m
+→ Xe-135, Xe135m
+→ I-123
+→ I-125
 
- Xe-133
- Cs-135
- Cs-135
- Cs-138 [6]
-10  Xe-125
-30  Xe-127
+→ Xe-133
+→ Cs-135
+→ Cs-135
+→ Cs-138 [6]
+10 → Xe-125
+30 → Xe-127
 1000
 10
 1000
@@ -11254,10 +11207,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -11295,7 +11248,33 @@ Instabiles Tochternuklid
 
 13
 
-, ec / ph
+β−, ec / ph
+it / ph
+β−
+it / ph
+β− / ph
+β−, it / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec / ph
+it / ph
+ec / ph
+it, ec / ph
+it / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec / ph
+ec, β− / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
 
 9.60E-09
 2.60E-11
@@ -11383,38 +11362,38 @@ Instabiles Tochternuklid
 
 3
 3
- Cs-134 [6]
+→ Cs-134 [6]
 10
-30  Cs-135
+30 → Cs-135
 3
 3
 3
 3
 3
-10  Cs-131
-10  Ba-131
+10 → Cs-131
+10 → Ba-131
 100
 3
- Ba-133
+→ Ba-133
 3
 3
 3
- La-140 [6]
+→ La-140 [6]
 3
- La-141
+→ La-141
 3
- La-142 [6]
-10  Ba-131
+→ La-142 [6]
+10 → Ba-131
 10
 1000
 1000
 10
 3
 3
- Ce-141
+→ Ce-141
 3
 3
- Ce-143
+→ Ce-143
 
 Cs-134
 2.0648 a
@@ -11469,33 +11448,6 @@ La-143
 14.2 min
 
 95
-
-it / ph
-
-it / ph
- / ph
-, it / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec / ph
-it / ph
-ec / ph
-it, ec / ph
-it / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec / ph
-ec,  / ph
- / ph
- / ph
- / ph
- / ph
 
 0.236
 0.009
@@ -11706,14 +11658,19 @@ Instabiles Tochternuklid
 
 13
 
+Ce-134 / La -134
+Ce-135
+Ce-137
+Ce-137m
+
 3.16 d
 17.7 h
 9.0 h
 34.4 h
 
-ec,  / ph
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 it, ec / ph
 
 1.60E-09
@@ -11762,23 +11719,23 @@ Nd-139m
 5.50 h
 
 ec / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-, ec / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+β−, ec / ph
 it / ph
-
- / ph
- / ph
- / ph
-ec,  / ph
+β−
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
-ec, , it / ph
+ec, β+ / ph
+ec, β+, it / ph
 
 1.40E-09
 3.10E-09
@@ -11804,47 +11761,42 @@ Nd-141
 Nd-147
 
 ec / ph
-ec,  / ph
- / ph
+ec, β+ / ph
+β− / ph
 
 8.80E-12
 2.10E-09
 
 10
 3
- La-135
-1000  La-137
+→ La-135
+1000 → La-137
 3
- Ce-137, La137
+→ Ce-137, La137
 10
 3
 3
- Pr-143
-10  Pr-144
+→ Pr-143
+10 → Pr-144
 3
-10  Ce-137
+10 → Ce-137
 10
-100  Ce-139
+100 → Ce-139
 3
-1000  Pr-142
-3
-3
+1000 → Pr-142
 3
 3
- Nd-147
-30  Pr-136 [6]
 3
-10  Pr-139
-10  Pr-139, Nd139
+3
+→ Nd-147
+30 → Pr-136 [6]
+3
+10 → Pr-139
+10 → Pr-139, Nd139
 100
 100
 3
- Pm-147
-
-Ce-134 / La -134
-Ce-135
-Ce-137
-Ce-137m
+→ Pm-147
 
 96
 
@@ -12067,10 +12019,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -12116,9 +12068,9 @@ Pm-141
 12.44 min
 20.90 min
 
- / ph
- / ph
-ec,  / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 
 1.30E-10
 2.90E-11
@@ -12157,15 +12109,15 @@ Sm-141m
 ec / ph
 ec / ph
 ec, α / ph
-ec,  / ph
-
- / ph
-, it / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec, , it / ph
+ec, β− / ph
+β−
+β− / ph
+β−, it / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+, it / ph
 
 9.60E-10
 5.40E-09
@@ -12180,9 +12132,9 @@ ec, , it / ph
 2.70E-11
 5.60E-11
 
- Pm-149
- Pm-151
- Nd-141, Nd141m
+→ Pm-149
+→ Pm-151
+→ Nd-141, Nd141m
 
 1.10E-10
 1.10E-09
@@ -12195,7 +12147,7 @@ ec, , it / ph
 7.30E-10
 1.20E-09
 
-Sm-142 / Pm-142 72.49 min ec,  / ph
+Sm-142 / Pm-142 72.49 min ec, β+ / ph
 Sm-145
 340 d
 ec / ph
@@ -12206,22 +12158,22 @@ Sm-147
 1.060 E11 a α
 Sm-151
 90 a
-
+β−
 Sm-153
 46.50 h
- / ph
+β− / ph
 Sm-155
 22.3 min
- / ph
+β− / ph
 Sm-156
 9.4 h
- / ph
+β− / ph
 Eu-145
 5.93 d
-ec,  / ph
+ec, β+ / ph
 Eu-146
 4.61 d
-ec,  / ph
+ec, β+ / ph
 
 97
 
@@ -12430,31 +12382,31 @@ ec,  / ph
 1000
 100
 1000
-10  Sm-146
-10  Sm-147
+10 → Sm-146
+10 → Sm-147
 3
 3
- Sm-148
+→ Sm-148
 3
 3
 3
- Sm-151
-10  Pm-141 [6]
+→ Sm-151
+10 → Pm-141 [6]
 3
- Pm-141,
+→ Pm-141,
 Sm-141
 3
-1000  Pm-145
+1000 → Pm-145
 3
 3
 1000
 3
 3
- Eu-155
+→ Eu-155
 3
- Eu-156 [6]
-30  Sm-145
-30  Sm-146
+→ Eu-156 [6]
+30 → Sm-145
+30 → Sm-146
 
 814.501
 
@@ -12511,11 +12463,11 @@ Instabiles Tochternuklid
 
 6
 
+Eu-147
+
 24.1 d
 
-ec, ,  / ph
-
-1.00E-09
+ec, β+, α / ph 1.00E-09
 
 4.40E-10
 
@@ -12565,69 +12517,51 @@ Tb-149
 1.64 h
 4.118 h
 
-ec, ,  / ph
-
-2.30E-09
+ec, β+, α / ph 2.30E-09
 ec / ph
 2.30E-10
-
-ec,  / ph
+ec, β+ / ph
 3.40E-08
-
-
- , ec,  / ph 2.80E-10
-
-
-ec,  ,  / ph 2.70E-08
-, ec,  / ph 3.20E-10
-, ec / ph
+β−, ec, β+ / ph 2.80E-10
+ec, β+, β− / ph 2.70E-08
+β−, ec, β+ / ph 3.20E-10
+β−, ec / ph
 3.50E-08
- / ph
+β− / ph
 4.70E-09
-
- / ph
+β− / ph
 3.00E-09
-
- / ph
+β− / ph
 4.40E-10
-
- / ph
+β− / ph
 7.50E-11
-
-ec,  / ph
+ec, β+ / ph
 3.50E-11
 ec / ph
 5.20E-09
-
-ec,  / ph
+ec, β+ / ph
 5.90E-10
-
+α
 3.00E-05
-
-ec,  / ph
+ec, β+ / ph
 7.90E-10
-ec,  / ph
+ec, αα / ph
 9.30E-10
-
+α
 2.20E-05
 ec / ph
 2.50E-09
-
- / ph
+β− / ph
 3.90E-10
-
-ec,  / ph
+ec, β+ / ph
 1.20E-10
-
-ec,  ,  / ph 3.10E-09
+ec, β+, α / ph 3.10E-09
 
 Tb-150
 
 3.48 h
 
-ec, ,  / ph 1.80E-10
-
-Eu-147
+ec, β+, α / ph 1.80E-10
 
 98
 
@@ -12820,9 +12754,9 @@ Eu-147
 7.00E+04
 3.00E+03
 
- Sm-147,
+→ Sm-147,
 Pm-143
- Pm-144
+→ Pm-144
 
 2.50E-10
 
@@ -12842,25 +12776,25 @@ Pm-143
 1000
 30
 3
-10  Gd-152
+10 → Gd-152
 3
- Gd-152
+→ Gd-152
 3
 30
 3
 3
 3
-10  Eu-145 [6]
-10  Eu-146 [6]
-10  Eu-147
+10 → Eu-145 [6]
+10 → Eu-146 [6]
+10 → Eu-147
 3
-10  Eu-149
-30  Sm-147
+10 → Eu-149
+30 → Sm-147
 3
 100
 3
-10  Gd-147 [6]
-10  Gd-149, Eu145
+10 → Gd-147 [6]
+10 → Gd-149, Eu145
 10
 
 814.501
@@ -12885,10 +12819,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -12920,13 +12854,39 @@ Instabiles Tochternuklid
 
 13
 
+Tb-151
+
 17.609 h
 
-ec, ,  / ph
-
-3.30E-10
+ec, β+, α / ph 3.30E-10
 
 3.40E-10
+
+Tb-153
+Tb-154
+Tb-155
+Tb-156
+Tb-156m
+Tb-156n
+Tb-157
+Tb-158
+Tb-160
+Tb-161
+Dy-155
+Dy-157
+Dy-159
+Dy-165
+Dy-166
+Ho-155
+Ho-157
+Ho-159
+Ho-161
+Ho-162
+Ho-162m
+Ho-164
+Ho-164m
+Ho-166
+Ho-166m
 
 2.34 d
 21.5 h
@@ -12954,70 +12914,31 @@ ec, ,  / ph
 26.80 h
 1.20 E3 a
 
-ec,  / ph
-ec,  / ph
-
-2.40E-10
-6.00E-10
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-2.50E-10
 ec / ph
-1.40E-09
 it / ph
-2.30E-10
 it / ph
-1.30E-10
 ec / ph
-7.90E-10
-
-ec,  / ph
-3.00E-08
-
- / ph
-5.40E-09
-
- / ph
-1.20E-09
-
-ec,  / ph
-1.20E-10
+ec, β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
-5.50E-11
 ec / ph
-2.50E-10
-
- / ph
-8.70E-11
-
- / ph
-1.80E-09
-
-ec,  / ph
-3.20E-11
-
-ec,  / ph
-7.60E-12
-
-ec,  / ph
-1.00E-11
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-1.00E-11
-
-ec,  / ph
-4.50E-12
-
-it, ec,  / ph 3.30E-11
-
-ec,  / ph
-1.30E-11
+ec, β+ / ph
+it, ec, β+ / ph
+ec, β− / ph
 it / ph
-1.60E-11
-
- / ph
-8.30E-10
-
- / ph
-7.80E-08
+β− / ph
+β− / ph
 
 2.50E-10
 6.50E-10
@@ -13045,34 +12966,33 @@ it / ph
 1.40E-09
 2.00E-09
 
-Tb-151
-Tb-153
-Tb-154
-Tb-155
-Tb-156
-Tb-156m
-Tb-156n
-Tb-157
-Tb-158
-Tb-160
-Tb-161
-Dy-155
-Dy-157
-Dy-159
-Dy-165
-Dy-166
-Ho-155
-Ho-157
-Ho-159
-Ho-161
-Ho-162
-Ho-162m
-Ho-164
-Ho-164m
-Ho-166
-Ho-166m
-
 99
+
+2.40E-10
+6.00E-10
+2.50E-10
+1.40E-09
+2.30E-10
+1.30E-10
+7.90E-10
+3.00E-08
+5.40E-09
+1.20E-09
+1.20E-10
+5.50E-11
+2.50E-10
+8.70E-11
+1.80E-09
+3.20E-11
+7.60E-12
+1.00E-11
+1.00E-11
+4.50E-12
+3.30E-11
+1.30E-11
+1.60E-11
+8.30E-10
+7.80E-08
 
 7
 
@@ -13256,31 +13176,31 @@ Ho-166m
 1.00E+04
 1.00E+02
 
- Gd-151, Eu147
-100  Gd-153
+→ Gd-151, Eu147
+100 → Gd-153
 10
 30
 10
 1000
-10  Tb-156 [6]
+10 → Tb-156 [6]
 1000
 10
 3
 3
-100  Tb-155
-100  Tb-157
+100 → Tb-155
+100 → Tb-157
 1000
 3
 3
- Ho-166
-10  Dy-155
-30  Dy-157
-30  Dy-159
+→ Ho-166
+10 → Dy-155
+30 → Dy-157
+30 → Dy-159
 1000
 30
-30  Ho-162
+30 → Ho-162
 10
-1000  Ho-164
+1000 → Ho-164
 3
 10
 
@@ -13353,6 +13273,34 @@ Instabiles Tochternuklid
 
 13
 
+Ho-167
+Er-161
+Er-165
+Er-169
+Er-171
+Er-172
+Tm-162
+Tm-166
+Tm-167
+Tm-170
+Tm-171
+Tm-172
+Tm-173
+Tm-175
+Yb-162
+Yb-166
+Yb-167
+Yb-169
+Yb-175
+Yb-177
+Yb-178
+Lu-169
+Lu-170
+Lu-171
+Lu-172
+Lu-173
+Lu-174
+
 3.1 h
 3.21 h
 10.36 h
@@ -13381,8 +13329,33 @@ Instabiles Tochternuklid
 1.37 a
 3.31 a
 
- / ph
-ec, 
+β− / ph
+ec, β+
+ec
+β−
+β−
+β−
+ec, β+ / ph
+ec, β+ / ph
+ec / ph
+β−, ec / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec / ph
+ec, β+ / ph
+ec / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec / ph
+ec, β+ / ph
 
 1.00E-10
 8.50E-11
@@ -13581,12 +13554,12 @@ ec, 
 3.00E+03
 
 3
-10  Ho-161
+10 → Ho-161
 1000
 10
 3
- Tm-171
-10  Tm-172
+→ Tm-171
+10 → Tm-172
 10
 10
 3
@@ -13595,78 +13568,24 @@ ec, 
 3
 3
 3
- Yb-175
-100  Tm-162 [6]
-100  Tm-166 [6]
-10  Tm-167
+→ Yb-175
+100 → Tm-162 [6]
+100 → Tm-166 [6]
+10 → Tm-167
 10
 3
 3
- Lu-177
+→ Lu-177
 3
- Lu-178
-30  Yb-169
+→ Lu-178
+30 → Yb-169
 30
 100
 10
 100
 1000
 
-Ho-167
-Er-161
-Er-165
-Er-169
-Er-171
-Er-172
-Tm-162
-Tm-166
-Tm-167
-Tm-170
-Tm-171
-Tm-172
-Tm-173
-Tm-175
-Yb-162
-Yb-166
-Yb-167
-Yb-169
-Yb-175
-Yb-177
-Yb-178
-Lu-169
-Lu-170
-Lu-171
-Lu-172
-Lu-173
-Lu-174
-
 100
-
-ec
-
-
-
-ec,  / ph
-ec,  / ph
-ec / ph
-, ec / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec / ph
-ec,  / ph
-ec / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec / ph
-ec,  / ph
 
 [1] 5.00E+07
 [1] 6.00E+07
@@ -13718,10 +13637,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -13800,24 +13719,24 @@ Hf-182m
 61.5 min
 
 it, ec / ph
- / ph
-, ec / ph
- / ph
-, it / ph
- / ph
- / ph
- / ph
+β− / ph
+β−, ec / ph
+β− / ph
+β−, it / ph
+β− / ph
+β− / ph
+β− / ph
 ec / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
 it / ph
 it / ph
 it / ph
-it,  / ph
- / ph
- / ph
-, it / ph
+it, β− / ph
+β− / ph
+β− / ph
+β−, it / ph
 
 2.60E-09
 4.60E-08
@@ -13859,7 +13778,7 @@ it,  / ph
 3.00E-09
 4.20E-11
 
- Lu-174
+→ Lu-174
 
 Hf-183
 Hf-184
@@ -13877,13 +13796,13 @@ Ta-176
 10.5 h
 8.09 h
 
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 
 8.30E-11
 4.50E-10
@@ -14105,21 +14024,21 @@ ec,  / ph
 30
 10
 
- Lu-177
+→ Lu-177
 
- Lu-170 [6]
- Lu-172 [6]
- Lu-173
+→ Lu-170 [6]
+→ Lu-172 [6]
+→ Lu-173
 
- Ta-182 [6]
- Ta-182 [6],
+→ Ta-182 [6]
+→ Ta-182 [6],
 Hf-182
- Ta-183
- Ta-184
- Hf-172 [6]
- Hf-173
- Hf-174
- Hf-175
+→ Ta-183
+→ Ta-184
+→ Hf-172 [6]
+→ Hf-173
+→ Hf-174
+→ Hf-175
 
 814.501
 
@@ -14191,7 +14110,7 @@ Ta-178
 9.31 min
 
 ec / ph
-ec,  / ph
+ec, β+ / ph
 
 1.30E-10
 
@@ -14247,7 +14166,7 @@ Re-183
 
 ec / ph
 ec / ph
-ec,  / ph
+ec, β− / ph
 
 1.10E-10
 2.90E-10
@@ -14299,23 +14218,23 @@ ec,  / ph
 
 102
 
- / ph
+β− / ph
 it / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
 ec / ph
 ec / ph
-
- / ph
- / ph
-ec,  / ph
-ec,  / ph
+β−
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
 
 7
@@ -14496,25 +14415,25 @@ ec / ph
 10
 3
 3
- Ta-182 [6]
+→ Ta-182 [6]
 3
 3
 3
- W-185
+→ W-185
 3
-100  Ta-176 [6]
-10  Ta-177
+100 → Ta-176 [6]
+10 → Ta-177
 30
-1000  Ta-179
+1000 → Ta-179
 1000
 3
 3
- Re-187
-10  Re-188
-10  W-177 [6]
+→ Re-187
+10 → Re-188
+10 → W-177 [6]
 3
- W-178
-10  W-181
+→ W-178
+10 → W-181
 10
 3
 300
@@ -14541,10 +14460,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -14588,6 +14507,34 @@ Instabiles Tochternuklid
 
 13
 
+Re-184
+Re-184m
+Re-186
+Re-186m
+Re-187
+Re-188
+Re-188m
+Re-189
+Os-180 / Re-180
+Os-181
+Os-182
+Os-185
+Os-189m
+Os-191
+Os-191m
+Os-193
+Os-194
+Ir-182
+Ir-184
+Ir-185
+Ir-186
+Ir-186m
+Ir-187
+Ir-188
+Ir-189
+Ir-190
+Ir-190m
+
 38.0 d
 169 d
 3.7183 d
@@ -14616,7 +14563,33 @@ Instabiles Tochternuklid
 11.78 d
 1.120 h
 
-ec,  / ph
+ec, β+ / ph
+it, ec / ph
+β−, ec / ph
+it / ph
+β−
+β− / ph
+it / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec / ph
+ec / ph
+it / ph
+β− / ph
+it / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+, it / ph
+ec, β+ / ph
+ec, β+ / ph
+ec / ph
+ec / ph
+it / ph
 
 1.80E-09
 4.80E-09
@@ -14815,91 +14788,36 @@ ec,  / ph
 8.00E+05
 
 10
-10  Re-184 [6]
+10 → Re-184 [6]
 3
-100  Re-186
+100 → Re-186
 1000
 3
-30  Re-188
+30 → Re-188
 3
- Os-189m
+→ Os-189m
 10
-10  Re-181 [6]
-30  Re-182-1 [6]
+10 → Re-181 [6]
+30 → Re-182-1 [6]
 100
 1000
 10
-100  Os-191
+100 → Os-191
 3
-100  Ir-194
+100 → Ir-194
 3
- Os-182
+→ Os-182
 3
-10  Os-185 [6]
+10 → Os-185 [6]
 10
 10
 100
 10
 100
 3
-1000  Ir-190 [6]
-
-Re-184
-Re-184m
-Re-186
-Re-186m
-Re-187
-Re-188
-Re-188m
-Re-189
-Os-180 / Re-180
-Os-181
-Os-182
-Os-185
-Os-189m
-Os-191
-Os-191m
-Os-193
-Os-194
-Ir-182
-Ir-184
-Ir-185
-Ir-186
-Ir-186m
-Ir-187
-Ir-188
-Ir-189
-Ir-190
-Ir-190m
+1000 → Ir-190 [6]
 
 103
-
-it, ec / ph
-, ec / ph
-it / ph
-
- / ph
-it / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec / ph
-ec / ph
-it / ph
- / ph
-it / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec, , it / ph
-ec,  / ph
-ec,  / ph
-ec / ph
-ec / ph
-it / ph
 
 3.00E+06
 1.00E+06
@@ -15019,14 +14937,14 @@ Pt-186
 2.08 h
 
 ec, it / ph
-, ec / ph
+β−, ec / ph
 it / ph
 it / ph
- / ph
- / ph
- / ph
-, it / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+β−, it / ph
+ec, α / ph
 
 1.40E-10
 4.90E-09
@@ -15144,22 +15062,22 @@ Au-198m
 2.69517 d
 2.27 d
 
-ec,  / ph
-ec,  / ph
-
+ec, α / ph
+ec, β+ / ph
+α
 ec / ph
 ec / ph
 it / ph
 it / ph
- / ph
-it,  / ph
- / ph
- / ph
+β− / ph
+it, β− / ph
+β− / ph
+β− / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
- / ph
+ec, β− / ph
+β− / ph
 it / ph
 
 6.30E-10
@@ -15306,39 +15224,39 @@ it / ph
 8.00E+03
 4.00E+03
 
-10  Ir-190
+10 → Ir-190
 3
-1000  Ir-192 [6]
+1000 → Ir-192 [6]
 1000
 3
 3
 3
 3
- Ir-195
-100  Ir-186-1 [6],
+→ Ir-195
+100 → Ir-186-1 [6],
 Os-182
-10  Ir-188 [6]
-30  Ir-189
+10 → Ir-188 [6]
+30 → Ir-189
 30
 30
 1000
 3
- Pt-193
+→ Pt-193
 3
 3
 3
- Pt-197
+→ Pt-197
 3
- Au-199
+→ Au-199
 3
- Au-200
-10  Pt-193
+→ Au-200
+10 → Pt-193
 30
 30
 1000
 3
 1
- Au-198
+→ Au-198
 
 104
 
@@ -15364,10 +15282,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -15431,12 +15349,15 @@ Hg-195m
 10.53 h
 41.6 h
 
- / ph
- / ph
-, it / ph
- / ph
-ec,  / ph
-ec, , it / ph
+β− / ph
+β− / ph
+β−, it / ph
+β− / ph
+ec, β+ / ph
+ec, β+, it / ph
+ec / ph
+ec, β+ / ph
+it, ec, β+ / ph
 
 7.60E-10
 5.60E-11
@@ -15444,13 +15365,9 @@ ec, , it / ph
 2.90E-11
 1.00E-10
 3.80E-10
-ec / ph
 1.90E-08
-
-ec,  / ph
 9.20E-11
-
-it, ec,  / ph 6.50E-10
+6.50E-10
 
 4.40E-10
 6.80E-11
@@ -15571,20 +15488,20 @@ Pb-195m
 ec / ph
 it, ec / ph
 it / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec, , it / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+, it / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
 ec / ph
-, ec / ph
- / ph
-ec,  / ph
+β−, ec / ph
+β− / ph
+ec, β+ / ph
 
 2.80E-10
 6.60E-10
@@ -15750,22 +15667,22 @@ ec,  / ph
 
 105
 
- Au-200
- Au-193
- Hg-193
- Au-194 [6]
- Au-195
- Hg-195, Au195
- Hg-197
- Hg-194
- Hg-194
- Hg-195
- Hg-197
- Tl-198 [6]
+→ Au-200
+→ Au-193
+→ Hg-193
+→ Au-194 [6]
+→ Au-195
+→ Hg-195, Au195
+→ Hg-197
+→ Hg-194
+→ Hg-194
+→ Hg-195
+→ Hg-197
+→ Tl-198 [6]
 
- Pb-204
- Pb-209
- Tl-195 [6]
+→ Pb-204
+→ Pb-209
+→ Tl-195 [6]
 
 814.501
 
@@ -15845,10 +15762,10 @@ Pb-202m
 3.53 h
 
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, α / ph
 it, ec / ph
 
 8.70E-11
@@ -15906,22 +15823,22 @@ Tl-208
 
 ec / ph
 ec / ph
-
-,  / ph
-,  / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β−
+β−, α / ph
+β−, α / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-, 
- / ph
-,  / ph
+β−, α
+α / ph
+β−, α / ph
 
 1.60E-10
 4.10E-10
@@ -15938,12 +15855,12 @@ ec / ph
 2.10E-09
 3.20E-09
 
- Tl-198 [6]
- Tl-199
- Tl-200 [6]
- Tl-201
- Tl-202
- Pb-202, Tl202
+→ Tl-198 [6]
+→ Tl-199
+→ Tl-200 [6]
+→ Tl-201
+→ Tl-202
+→ Pb-202, Tl202
 
 6.00E-08
 2.10E-06
@@ -16142,23 +16059,23 @@ ec / ph
 10
 1000
 3
-0.3  Bi-210
+0.3 → Bi-210
 3
 3
- Bi-212 [6]
+→ Bi-212 [6]
 3
- Bi-214 [6]
-10  Pb-200
-10  Pb-201 [6]
-10  Pb-202
-10  Pb-203
-30  Pb-205
+→ Bi-214 [6]
+10 → Pb-200
+10 → Pb-201 [6]
+10 → Pb-202
+10 → Pb-203
+30 → Pb-205
 10
 30
 300
 3
- Po-210
-10  Tl-206
+→ Po-210
+10 → Tl-206
 3
 
 814.501
@@ -16183,10 +16100,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -16224,9 +16141,13 @@ Instabiles Tochternuklid
 
 13
 
+Bi-213 / Po-213,
+Tl-209
+Bi-214
+
 45.59 min
 
-,  / ph
+β−, α / ph
 
 4.10E-08
 
@@ -16234,7 +16155,7 @@ Instabiles Tochternuklid
 
 19.9 min
 
-,  / ph
+β−, α / ph
 
 2.10E-08
 
@@ -16244,11 +16165,8 @@ Po-205
 36.7 min
 1.66 h
 
-ec, ,  / ph
-ec, ,  / ph
-
-6.10E-11
-8.90E-11
+ec, β+, α / ph 6.10E-11
+ec, β+, α / ph 8.90E-11
 
 Po-206
 Po-207
@@ -16264,19 +16182,19 @@ At-207
 138.376 d
 1.80 h
 
-ec,  / ph
-ec, ,  / ph 1.50E-10
-, ec
-, ec / ph
-
+ec, α / ph
+ec, β+, α / ph 1.50E-10
+α, ec
+α, ec / ph
+α
 2.20E-06
-ec, ,  / ph 1.90E-09
+ec, β+, α / ph 1.90E-09
 
 At-211
 
 7.214 h
 
-ec,  / ph
+ec, α / ph
 
 Rn-220
 
@@ -16408,7 +16326,7 @@ Rn-222
 
 30
 
- / ph
+α / ph
 
 <0.001
 
@@ -16418,7 +16336,7 @@ Rn-222
 
 3.8235 d
 
- / ph
+α / ph
 
 <0.001
 
@@ -16434,9 +16352,9 @@ Ra-223
 22.00 min
 11.43 d
 
- / ph
-,  / ph
- / ph
+β− / ph
+β−, α / ph
+α / ph
 
 2.10E-08
 1.30E-09
@@ -16480,8 +16398,8 @@ Ra-225
 3.66 d
 14.9 d
 
- / ph
- / ph
+α / ph
+β− / ph
 
 2.40E-06
 4.80E-06
@@ -16510,36 +16428,32 @@ Ra-225
 3
 3
 
-Bi-213 / Po-213,
-Tl-209
-Bi-214
-
 107
 
 1.10E-07
 
- Po-214->
+→ Po-214→
 Pb-210
- Bi-203 [6]
- Bi-205 [6],
+→ Bi-203 [6]
+→ Bi-205 [6],
 Pb-201
- Bi-206 [6]
- Bi-207 [6]
- Bi-208
- Pb-205
- Po-207 [6],
+→ Bi-206 [6]
+→ Bi-207 [6]
+→ Bi-208
+→ Pb-205
+→ Po-207 [6],
 Bi-203
- Po-211, Bi207 [6]
- Po-216->
+→ Po-211, Bi207 [6]
+→ Po-216→
 Pb-212
- Po-218->
+→ Po-218→
 Pb-214
- Ra-222 etc.
- Ra-223
- Rn-219
-Po-215 Pb211
- Rn-220 etc.
- Ac-225
+→ Ra-222 etc.
+→ Ra-223
+→ Rn-219→
+Po-215→ Pb211
+→ Rn-220 etc.
+→ Ac-225
 
 814.501
 
@@ -16620,7 +16534,7 @@ Ra-228
 Ac-224
 2.78 h
 
- / ph
+α / ph
 
 2.20E-06
 
@@ -16633,12 +16547,6 @@ Ac-224
 8.40E-11
 6.70E-07
 7.00E-10
-
-0.001
-0.283
-0.038
-<0.001
-0.038
 
 50
 5000
@@ -16676,10 +16584,17 @@ Ac-224
 0.3
 30
 
- Rn-222
+→ Rn-222
 
- / ph
- / ph
+β− / ph
+β− / ph
+ec, α / ph
+
+0.001
+0.283
+0.038
+<0.001
+0.038
 
 Ac-225
 Ac-226
@@ -16687,9 +16602,9 @@ Ac-226
 10.0 d
 29.37 h
 
- / ph
+α / ph
 6.50E-06
-, ec,  / ph 1.00E-06
+β−, ec, α / ph 1.00E-06
 
 2.40E-08
 1.00E-08
@@ -16719,7 +16634,7 @@ Ac-227
 
 21.772 a
 
-,  / ph
+β−, α / ph
 
 6.30E-04
 
@@ -16738,8 +16653,6 @@ Ac-227
 1.00E-02
 
 0.1
-
- / ph
 
 2.90E-08
 7.80E-08
@@ -16828,34 +16741,33 @@ Ac-227
 2.00E+02
 1.00E+01
 
-300  Ac-223
-10  Th-228, Ac224
-30  Th-230, U230, Ac-226
-
-ec,  / ph
+300 → Ac-223
+10 → Th-228, Ac224
+30 → Th-230, U230, Ac-226
 
 Ac-228
 6.15 h
+β− / ph
 Th-226
-30.57 min  / ph
+30.57 min α / ph
 Th-227
 18.68 d
- / ph
+α / ph
 Th-228
 1.9116 a
- / ph
+α / ph
 Th-229
 7.34 E3 a
- / ph
+α / ph
 Th-230
-7.538 E4 a  / ph
+7.538 E4 a α / ph
 Th-231
 25.52 h
- / ph
+β− / ph
 Th-232
-1.405 E10 a  / ph
+1.405 E10 a α / ph
 Th-234 / Pa-234m 24.10 d
- / ph
+β− / ph
 Th (+ Töchter)
 Pa-227
 Pa-228
@@ -16863,9 +16775,9 @@ Pa-228
 38.3 min
 22 h
 
-, ec / ph
+α, ec / ph
 9.70E-08
-ec, ,  / ph 5.10E-08
+ec, β+, α / ph 5.10E-08
 
 4.50E-10
 7.80E-10
@@ -16900,7 +16812,7 @@ Pa-230
 
 17.4 d
 
-ec, ,  / ph 5.70E-07
+ec, β−, α / ph 5.70E-07
 
 9.20E-10
 
@@ -16916,21 +16828,21 @@ ec, ,  / ph 5.70E-07
 
 108
 
- Ac-227
- Ac-228
- Ra-224, Fr220 etc.
- Fr-221 etc.
- Th-226, Ra226, Fr-222
- Th-227, Fr223
- Th-228
- Ra-222 etc.
- Ra-223
- Ra-224
- Ra-225
- Ra-226
- Pa-231
- Ra-228
- Pa-234
+→ Ac-227
+→ Ac-228
+→ Ra-224, Fr220 etc.
+→ Fr-221 etc.
+→ Th-226, Ra226, Fr-222
+→ Th-227, Fr223
+→ Th-228
+→ Ra-222 etc.
+→ Ra-223
+→ Ra-224
+→ Ra-225
+→ Ra-226
+→ Pa-231
+→ Ra-228
+→ Pa-234
 
 814.501
 
@@ -16954,10 +16866,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -17009,12 +16921,12 @@ U-231
 20.8 d
 4.2 d
 
- / ph
-, ec / ph
- / ph
- / ph
- / ph
-ec,  / ph
+α / ph
+β−, ec / ph
+β− / ph
+β− / ph
+α / ph
+ec, α / ph
 
 8.90E-05
 6.80E-09
@@ -17051,15 +16963,15 @@ U (+ Töchter)
 23.45 min
 14.1 h
 
- / ph
- / ph
- / ph
- / ph
- / ph
- / ph
-, fs / ph
- / ph
- / ph
+α / ph
+α / ph
+α / ph
+α / ph
+α / ph
+β− / ph
+α, fs / ph
+β− / ph
+β− / ph
 
 2.60E-05
 6.90E-06
@@ -17071,21 +16983,21 @@ U (+ Töchter)
 3.50E-11
 8.40E-10
 
- Ac-227
- U-232
- U-233
- U-234
- Th-226
- Pa-231, Th227
- Th-228
- Th-229
- Th-230
- Th-231
- Th-232
- Np-237
- Th-234
- Np-239
- Np-240
+→ Ac-227
+→ U-232
+→ U-233
+→ U-234
+→ Th-226
+→ Pa-231, Th227
+→ Th-228
+→ Th-229
+→ Th-230
+→ Th-231
+→ Th-232
+→ Np-237
+→ Th-234
+→ Np-239
+→ Np-240
 
 Np-232
 Np-233
@@ -17097,10 +17009,10 @@ Np-235
 4.4 d
 396.1 d
 
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, α / ph
+ec, β+ / ph
+ec, α / ph
 
 Np-236
 Np-236m
@@ -17288,7 +17200,7 @@ Np-236m
 
 1.54 E5 a
 
-ec, ,  / ph 2.00E-06
+ec, β−, α / ph 2.00E-06
 
 1.70E-08
 
@@ -17306,7 +17218,7 @@ ec, ,  / ph 2.00E-06
 
 22.5 h
 
-ec,  / ph
+ec, β− / ph
 
 1.90E-10
 
@@ -17322,13 +17234,13 @@ ec,  / ph
 
 2.00E+03
 
-10  U-232
-1000  U-233
-30  U-234
-1000  U-235, Pa231
+10 → U-232
+1000 → U-233
+30 → U-234
+1000 → U-235, Pa231
 3
- U-236, Pu236
-10  U-236, Pu236
+→ U-236, Pu236
+10 → U-236, Pu236
 
 3.60E-09
 
@@ -17407,11 +17319,11 @@ Np-240m
 61.9 min
 7.22 min
 
- / ph
- / ph
- / ph
- / ph
-, it / ph
+α / ph
+β− / ph
+β− / ph
+β− / ph
+β−, it / ph
 
 1.50E-05
 1.70E-09
@@ -17423,17 +17335,17 @@ Np-240m
 8.00E-10
 8.20E-11
 
- Pa-233
- Pu-238
- Pu-239
- Pu-240
- Pu-240
+→ Pa-233
+→ Pu-238
+→ Pu-239
+→ Pu-240
+→ Pu-240
 
 Pu-234
 
 8.8 h
 
-ec,  / ph
+ec, α / ph
 
 1.80E-08
 
@@ -17441,7 +17353,7 @@ Pu-235
 
 25.3 min
 
-ec,  / ph
+ec, α / ph
 
 Pu-236
 Pu-237
@@ -17530,8 +17442,8 @@ Pu-241
 
 3.00E+06
 
-, fs / ph
-ec,  / ph
+α, fs / ph
+ec, α / ph
 
 1.30E-05
 3.00E-10
@@ -17562,10 +17474,10 @@ ec,  / ph
 6564 a
 14.35 a
 
-, fs / ph
- / ph
-, fs / ph
-, a
+α, fs / ph
+α / ph
+α, fs / ph
+β−, a
 
 3.00E-05
 3.20E-05
@@ -17621,12 +17533,12 @@ Am-237
 10.84 d
 73.0 min
 
-, fs / ph
- / ph
-, fs / ph
- / ph
- / ph
-ec,  / ph
+α, fs / ph
+β− / ph
+α, fs / ph
+β− / ph
+β− / ph
+ec, α / ph
 
 3.10E-05
 1.10E-10
@@ -17688,7 +17600,7 @@ Am-238
 
 98 min
 
-ec, ,  / ph 6.60E-11
+ec, β+, α / ph 6.60E-11
 
 3.20E-11
 
@@ -17704,29 +17616,29 @@ ec, ,  / ph 6.60E-11
 
 1.00E+05
 
-1000  Np-234, U230
-1000  Np-235, U231
+1000 → Np-234, U230
+1000 → Np-235, U231
 3
- U-232
-1000  Np-237, U233
+→ U-232
+1000 → Np-237, U233
 1
- U-234
+→ U-234
 1
- U-235
+→ U-235
 1
- U-236
-30  Am-241, U237
+→ U-236
+30 → Am-241, U237
 1
- U-238
+→ U-238
 3
- Am-243
+→ Am-243
 1
- U-240
+→ U-240
 3
- Am-245
-10  Am-246
-10  Pu-237, Np233
-100  Pu-238, Np234
+→ Am-245
+10 → Am-246
+10 → Pu-237, Np233
+100 → Pu-238, Np234
 
 110
 
@@ -17752,10 +17664,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -17797,7 +17709,7 @@ Am-239
 
 11.9 h
 
-ec,  / ph
+ec, α / ph
 
 2.90E-10
 
@@ -17809,7 +17721,7 @@ Am-240
 
 50.8 h
 
-ec,  / ph
+ec, α / ph
 
 5.90E-10
 
@@ -17819,8 +17731,8 @@ Am-242
 432.2 a
 16.02 h
 
- / ph
-, ec / ph
+α / ph
+β−, ec / ph
 
 Am-242m
 
@@ -17890,7 +17802,7 @@ Cm-238
 3.00E-01
 7.00E+02
 
-it,  / ph
+it, α / ph
 
 2.40E-05
 
@@ -17916,13 +17828,13 @@ it,  / ph
 25.0 min
 2.4 h
 
- / ph
- / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
+α / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, α / ph
 
 2.70E-05
 1.50E-09
@@ -17994,8 +17906,8 @@ Cm-241
 27 d
 32.8 d
 
-, fs / ph
-ec,  / ph
+α, fs / ph
+ec, α / ph
 
 2.30E-06
 2.60E-08
@@ -18027,7 +17939,7 @@ Cm-243
 162.8 d
 29.1 a
 
-, fs / ph
+α, fs / ph
 ec / ph
 
 3.70E-06
@@ -18064,10 +17976,10 @@ Cm-247
 4.76 E3 a
 1.56 E7 a
 
-, fs / ph
-, fs / ph
-, fs / ph
- / ph
+α, fs / ph
+α, fs / ph
+α, fs / ph
+α / ph
 
 1.70E-05
 2.70E-05
@@ -18111,44 +18023,44 @@ Cm-247
 
 111
 
- Pu-239, Np235
-30  Pu-240, Np236
+→ Pu-239, Np235
+30 → Pu-240, Np236
 1
- Np-237
+→ Np-237
 3
- Cm-242, Pu242
+→ Cm-242, Pu242
 1
- Am-242,
+→ Am-242,
 Np-238
 1
- Np-239
+→ Np-239
 3
- Cm-244
+→ Cm-244
 3
- Cm-244
+→ Cm-244
 3
- Cm-245
+→ Cm-245
 1
- Cm-246
+→ Cm-246
 3
- Cm-246
-1000  Am-238,
+→ Cm-246
+1000 → Am-238,
 Pu-234
-30  Pu-236
-10  Am-241,
+30 → Pu-236
+10 → Am-241,
 Pu-237
-10  Pu-238
+10 → Pu-238
 1
- Pu-239,
+→ Pu-239,
 Am-243
 3
- Pu-240
+→ Pu-240
 1
- Pu-241
+→ Pu-241
 1
- Pu-242
+→ Pu-242
 1
- Pu-243
+→ Pu-243
 
 814.501
 
@@ -18221,12 +18133,11 @@ Cm-250 [9]
 64.15 min
 8300 a
 
-, fs / ph
+α, fs / ph
 9.50E-05
- / ph
+β− / ph
 5.10E-11
-
-,  , fs / ph 5.40E-04
+α, β−, fs / ph 5.40E-04
 
 7.70E-07
 3.10E-11
@@ -18240,7 +18151,7 @@ Bk-245
 
 4.94 d
 
-ec,  / ph
+ec, α / ph
 
 1.80E-09
 
@@ -18253,8 +18164,8 @@ Bk-249
 330 d
 
 ec / ph
- / ph
-, 
+α / ph
+β−, α
 
 Bk-250
 Cf-244
@@ -18360,15 +18271,15 @@ Es-254
 2.00E-01
 8.00E+01
 
- / ph
- / ph
-, fs / ph
-, fs / ph
-, fs / ph
-, fs / ph
- / ph
-, fs / ph
-,  / ph
+β− / ph
+α / ph
+α, fs / ph
+α, fs / ph
+α, fs / ph
+α, fs / ph
+α / ph
+α, fs / ph
+β−, α / ph
 
 7.10E-10
 1.80E-08
@@ -18454,9 +18365,9 @@ Es-254
 8.6 h
 33 h
 
-, fs / ph
+α, fs / ph
 ec / ph
-ec,  / ph
+ec, α / ph
 
 2.20E-05
 4.20E-10
@@ -18493,9 +18404,9 @@ ec,  / ph
 20.47 d
 275.7 d
 
-, fs / ph
+α, fs / ph
 2.10E-06
-, , fs / ph 6.00E-06
+α, β−, fs / ph 6.00E-06
 
 6.10E-09
 2.80E-08
@@ -18518,36 +18429,36 @@ ec,  / ph
 4.00E+00
 1.00E+00
 
- Pu-244
- Bk-249
- Pu-246, Bk250
+→ Pu-244
+→ Bk-249
+→ Pu-246, Bk250
 3
- Cm-245,
+→ Cm-245,
 Am-241
-100  Cm-246
+100 → Cm-246
 1
- Am-243
-300  Cf-249, Am245
+→ Am-243
+300 → Cf-249, Am245
 3
- Cf-250
-1000  Cm-240
-100  Cm-242
-10  Cm-244
+→ Cf-250
+1000 → Cm-240
+100 → Cm-242
+10 → Cm-244
 1
- Cm-245
+→ Cm-245
 1
- Cm-246
+→ Cm-246
 1
- Cm-247
+→ Cm-247
 3
- Cm-248
-10  Es-253, Cm249
+→ Cm-248
+10 → Es-253, Cm249
 1
- Cm-250
-100  Cf-250
-30  Cf-251, Bk247
-30  Bk-249
-10  Bk-250
+→ Cm-250
+100 → Cf-250
+30 → Cf-251, Bk247
+30 → Bk-249
+10 → Bk-250
 
 814.501
 
@@ -18571,10 +18482,10 @@ Sv/Bq
 eing
 Sv/Bq
 
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -18616,10 +18527,6 @@ Es-254m
 
 39.3 h
 
-, , ec, fs /
-
-3.70E-07
-
 4.20E-09
 
 3
@@ -18630,7 +18537,11 @@ Fm-253
 25.39 h
 3.00 d
 
+β−, α, ec, fs / 3.70E-07
+ph
+α, fs / ph
 2.60E-07
+ec, α / ph
 3.00E-07
 
 Fm-254
@@ -18643,18 +18554,15 @@ Md-257
 100.5 d
 5.2 h
 
+α, fs / ph
+α, fs / ph
+α, fs / ph
+
 Md-258
 
 55 d
 
 113
-
-ph
-, fs / ph
-ec,  / ph
-, fs / ph
-, fs / ph
-, fs / ph
 
 7
 
@@ -18751,14 +18659,14 @@ ec,  / ph
 
 2.00E+00
 
- Fm-254, Bk250
-100  Cf-248
-30  Es-253, Cf249
-1000  Cf-250
-100  Cf-251
-10  Cf-253
-1000  Fm-257, Es253
-10  Es-254
+→ Fm-254, Bk250
+100 → Cf-248
+30 → Es-253, Cf249
+1000 → Cf-250
+100 → Cf-251
+10 → Cf-253
+1000 → Fm-257, Es253
+10 → Es-254
 
 814.501
 
@@ -18782,7 +18690,7 @@ GOV2011/42, 15 August 2011; Table III-2A.
 
 3
 
-Zerfallsart/Strahlung: : Alphastrahlung; +, -: Betastrahlung; ec: Elektroneneinfang; it: isomeric transition; fs: spontane Spaltung. Für «/Strahlung»
+Zerfallsart/Strahlung: α: Alphastrahlung; β+, β-: Betastrahlung; ec: Elektroneneinfang; it: isomeric transition; fs: spontane Spaltung. Für «/Strahlung»
 ist bei jedem Radionuklid «/ph» angegeben, wenn der Zerfall unter Emission
 von Photonenstrahlung (γ oder Röntgen) mit einer Energie von mehr als 10-4
 MeV pro Zerfall erfolgt.
@@ -18792,7 +18700,7 @@ MeV pro Zerfall erfolgt.
 Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation
 (Einatmen) bzw. einer Ingestion (Essen, Trinken) eines Radionuklids
 für Erwachsene [Quelle: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August
-2011; Tabelle III-2A Spalte e(g)5 m für Inhalation und Spalte e(g) für
+2011; Tabelle III-2A Spalte e(g)5 μm für Inhalation und Spalte e(g) für
 Ingestion Dort nicht aufgeführte, einzelne Nuklide: International Commission on Radiological Protection, «ICRP Database of Dose Coefficients: Workers and Members of the Public», unter der Rubrik «Free
 Educational CD Downloads» du site http://www.icrp.org/.
 
@@ -18802,10 +18710,10 @@ Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation eines
 Radionuklids. Die Inhalation von 1 Bq führt höchstens zur angegebenen effektiven Folgedosis in Sv. Der angegebene Wert entspricht dem Maximalwert für die verschiedenen Aufnahmearten (oder -geschwindigkeiten) von
 den Lungen ins Blut (F, M oder S), mit einem AMAD von 5 μm
 Anmerkung: Für 12 Radionuklide [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] sind die einhWerte weder in den IAEA BSS noch auf der CD1 ICRP aufgeführt. Die
-Werte für diese Radionuklide waren für die StSV vom 22. Juni 199454 dem
+Werte für diese Radionuklide waren für die StSV vom 22. Juni 199458 dem
 Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht
 
-54
+58
 
 114
 
@@ -18942,7 +18850,7 @@ Instabiles Tochternuklid
 
 13
 
-Instabiles Tochternuklid;  bedeutet: zerfällt in …; bei einer Verzweigung
+Instabiles Tochternuklid; → bedeutet: zerfällt in …; bei einer Verzweigung
 in mehrere Nuklide sind diese durch ein Komma getrennt; ein zweiter Pfeil
 deutet auf eine Zerfallsreihe hin. [6]: Der Wert h10 des Tochternuklids überschreitet 0,1 (mSv/h)/GBq in 1 m Abstand (je nachdem Tochternuklid beachten!).
 
@@ -19019,7 +18927,7 @@ für die Oberflächenkontamination.
 a1
 a
 a
- 2  ...  n  1
++ 2 + ... + n < 1
 LL1 LL2
 LLn
 a1, a2, ...an: spezifische Aktivitäten der Nuklide 1, 2, ..., n in Bq/g.
@@ -19029,7 +18937,7 @@ Anhang 3 Spalte 9.
 c1
 c
 c
- 2  ...  n  1
++ 2 + ... + n < 1
 CS1 CS 2
 CS n
 c1, c2, ...cn: Kontaminationswerte der Nuklide 1, 2, ..., n in Bq/cm2.
@@ -19085,6 +18993,7 @@ Sr-90
 Sr-91
 Y-87
 Zr-86
+Zr-95
 
 -> Al-28
 -> P-32
@@ -19108,6 +19017,7 @@ Zr-86
 -> Y-91m
 -> Sr-87m
 -> Y-86m
+-> Nb-95m
 
 Mo-99
 Tc-95m
@@ -19131,6 +19041,7 @@ Sb-125
 Sb-127
 Te-127m
 Te-129m
+Te-131m
 
 -> Tc-99m
 -> Tc-95
@@ -19154,6 +19065,7 @@ Te-129m
 -> Te-127
 -> Te-127
 -> Te-129
+-> Te-131
 
 I-135
 Cs-137
@@ -19177,6 +19089,7 @@ Ir-189
 Ir-190
 Ir-194m
 Pt-191
+Pt-200
 
 -> Xe-135m
 -> Ba-137m
@@ -19200,6 +19113,7 @@ Pt-191
 -> Os-190m
 -> Ir-194
 -> Ir-191m
+-> Au-200
 
 Hg-195m
 Pb-202
@@ -19223,6 +19137,7 @@ Th-234
 U-230
 U-232
 U-235
+U-238
 
 -> Hg-195
 -> Tl-202
@@ -19246,6 +19161,7 @@ U-235
 -> Po-214
 -> Tl-208
 -> Th-231
+-> Pa-234
 
 Np-237
 Pu-239
@@ -19291,28 +19207,20 @@ Nuklid
 
 Tochternuklide
 
-Zr-95
 Zr-97
 
--> Nb-95m
 -> Nb-97
 
-Te-131m
 Te-132
 
--> Te-131
 -> I-132
 
-Pt-200
 Hg-194
 
--> Au-200
 -> Au-194
 
-U-238
 U-240
 
--> Pa-234
 -> Np-240
 
 120
@@ -19349,8 +19257,8 @@ organ)
 
 Die Energiedosis DT, gemittelt über das Gewebe oder Organ T, die gegeben ist
 durch
-=
 
+=
 wobei
 die mittlere Energie ist, die auf ein Gewebe oder Organ T übertragen
 wird, und T die Masse dieses Gewebes oder Organs.
@@ -19404,11 +19312,11 @@ Alphateilchen, Spaltfragmente, schwere Kerne
 2
 20
 
-Folge-Organ-Äquivalentdosis HT() (committed equivalent dose)
+Folge-Organ-Äquivalentdosis HT(τ) (committed equivalent dose)
 
 Zeitintegral der Äquivalentdosisleistung in einem bestimmten Gewebe oder Organ,
 die eine Referenzperson nach der Zufuhr eines radioaktiven Stoffes in den Körper
-erhalten wird, wobei  die Integrationszeit in Jahren ist.
+erhalten wird, wobei τ die Integrationszeit in Jahren ist.
 
 1.6
 
@@ -19443,6 +19351,9 @@ Gonaden
 Blase
 Leber
 Speiseröhre
+Schilddrüse
+Gehirn
+Haut
 
 0,12
 0,12
@@ -19453,6 +19364,9 @@ Speiseröhre
 0,04
 0,04
 0,04
+0,04
+0,01
+0,01
 
 122
 
@@ -19464,25 +19378,19 @@ Gewebe oder Organ
 
 Wichtungsfaktoren für Gewebe, wT
 
-Schilddrüse
-Gehirn
-Haut
 Knochen-Oberfläche
 Speicheldrüse
 Übrige
 
-0,04
-0,01
-0,01
 0,01
 0,01
 0,12
 
 1.8
 
-Effektive Folgedosis E() (committed effective dose)
+Effektive Folgedosis E(τ) (committed effective dose)
 
-Summe der Produkte aus den Organ-Folgedosen und den zugehörigen GewebeWichtungsfaktoren (wT), wobei  die Integrationszeit in Jahren nach der Aktivitätszufuhr ist. Der Folgezeitraum beträgt 50 Jahre für Erwachsene und erstreckt sich bis
+Summe der Produkte aus den Organ-Folgedosen und den zugehörigen GewebeWichtungsfaktoren (wT), wobei τ die Integrationszeit in Jahren nach der Aktivitätszufuhr ist. Der Folgezeitraum beträgt 50 Jahre für Erwachsene und erstreckt sich bis
 zum Alter von 70 Jahren für Kinder.
 
 1.9
@@ -19507,7 +19415,7 @@ Ortsdosis
 
 Mess-Äquivalentdosis, gemessen an einem bestimmten Ort. Als Ortsdosis gelten die
 Grössen Umgebungs-Äquivalentdosis H*(10) und Richtungs-Äquivalentdosis
-H’(d, ).
+H’(d, Ω).
 
 1.11
 
@@ -19519,21 +19427,22 @@ der das Personendosimeter getragen wird. Die Einheit der Personendosis ist
 das Joule durch Kilogramm (J/kg), ihr besonderer Name ist Sievert (Sv).
 1.11.2 Die Tiefen-Personendosis Hp(10) ist ein Schätzwert für die effektive Dosis.
 Die Oberflächen-Personendosis Hp(0.07) ist ein Schätzwert für die Hautdosis und die Augenlinsendosis. Alternativ kann die Augenlinsen-Personendosis Hp(3) als Schätzwert für die Augenlinsendosis verwendet werden.
-123
-
-814.501
 
 1.12
 
-Schutz des ökologischen Gleichgewichts
-
-Richtungs-Äquivalentdosis H’(d, ) (directional dose equivalent)
+Richtungs-Äquivalentdosis H’(d, Ω) (directional dose equivalent)
 
 1.12.1 Äquivalentdosis an einem Punkt im Strahlungsfeld, die im zugehörigen
-aufgeweiteten Strahlungsfeld auf einem in festgelegter Richtung  orientierten Radius der ICRU-Kugel in der Tiefe d erzeugt würde. Die Einheit der
+aufgeweiteten Strahlungsfeld auf einem in festgelegter Richtung Ω orientierten Radius der ICRU-Kugel in der Tiefe d erzeugt würde. Die Einheit der
 Richtungs-Äquivalentdosis ist das Joule durch Kilogramm (J/kg), ihr besonderer Name ist Sievert (Sv).
 1.12.2 Im speziellen Fall eines gerichteten Feldes, kann die Richtung mit dem
-Winkel  spezifiziert werden.  bezeichnet den Winkel zwischen dem Radius entgegen dem Strahlungsfeld und dem festgelegten Radius . Ist  = 0°
+Winkel α spezifiziert werden. α bezeichnet den Winkel zwischen dem Radi123
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
+us entgegen dem Strahlungsfeld und dem festgelegten Radius Ω. Ist α = 0°
 kann die Grösse H’(d, 0°) als H’(d) geschrieben werden und ist gleich
 H*(d).
 1.12.3 Die empfohlenen Werte für d sind 10 mm für durchdringende Strahlung,
@@ -19581,14 +19490,8 @@ für
 
 1.15.2 Bei der Definition der Organ-Äquivalentdosen wurde Q durch den Strahlungs-Wichtungsfaktor wR ersetzt. Q wird jedoch nach wie vor für die Definition der Mess-Äquivalentdosis verwendet.
 
-124
-
-Strahlenschutzverordnung
-
 2
 2.1
-
-814.501
 
 Methode für die Ermittlung der Strahlendosis
 Grundsatz
@@ -19605,7 +19508,16 @@ Operationelle Grössen
 Die operationellen Grössen für die Personendosimetrie bei externer Bestrahlung sind:
 a. die Tiefen-Personendosis Hp(10) mit der Kurzbezeichnung Hp;
 b. die Oberflächen-Personendosis Hp(0,07) mit der Kurzbezeichnung Hs;
-c. die Augenlinsen-Personendosis Hp(3).
+
+124
+
+Strahlenschutzverordnung
+
+c.
+
+814.501
+
+die Augenlinsen-Personendosis Hp(3).
 
 2.2.2
 
@@ -19645,13 +19557,7 @@ Die effektive Dosis wird gleichgesetzt der Summe aus:
 a. der Tiefen-Personendosis Hp (10), beziehungsweise der UmgebungsÄquivalentdosis H*(10); und
 b. der effektiven Folgedosis E50.
 
-125
-
-814.501
-
 2.4
-
-Schutz des ökologischen Gleichgewichts
 
 Personendosen oberhalb der entsprechenden Dosisgrenzwerte
 
@@ -19676,11 +19582,11 @@ b.
 die Grösse H’(0,07) (Richtungs-Äquivalentdosis) bei Strahlung geringer
 Eindringtiefe.
 
-126
+125
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 5
 (Art. 139 Abs. 2 und 194 Abs. 3)
@@ -19713,7 +19619,7 @@ Mo-99
 Tc-99m
 Ru-103
 
-127
+126
 
 Absorptionsklasse
 
@@ -19989,7 +19895,7 @@ Lu
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Nuklid
 
@@ -20026,7 +19932,7 @@ Cs-137 / Ba-137m
 Ba-140
 La-140
 
-128
+127
 
 Absorptionsklasse
 
@@ -20392,7 +20298,7 @@ ET
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Nuklid
 
@@ -20716,17 +20622,17 @@ KH
 
 Absorptionsklasse Die Absorptionsklasse beschreibt, wie schnell ein inhalierter Stoff aus der Lunge ins Blut aufgenommen wird. Typ F: schnell, Typ M.: mittel,
 Typ S: langsam, Typ V: sofort (nur bei gewissen Gasen und Dämpfen)
-einh:
 Effektive Folgedosis; Integrationszeit: 50 Jahre für Erwachsene, 70 Jahre für Kinder
+einh:
 Dosisfaktoren aus: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119. Ann. ICRP
-41(Suppl.). Anhang G1, H1 (AMAD = 1m)
+41(Suppl.). Anhang G1, H1 (AMAD = 1μm)
 Dosisfaktoren für weitere Nuklide und für weitere Alterskategorien sind in der ICRP Publikaton 119 zu finden.
 
-129
+128
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 hinh, Organ:
 
@@ -20737,7 +20643,7 @@ Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, Go: Gonaden, KM: Knochenm
 Bl: Blase, Br: Brust, Le: Leber, SR: Speiseröhre, SD: Schilddrüse, Ha: Haut, KH: Knochenhaut, Übrige (ET: Extrathorakale Atemwege,
 Ut: Uterus Ni: Niere, Mi: Milz))
 Dosisfaktoren aus: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD Downloads
-(AMAD = 1m)
+(AMAD = 1μm)
 In Form von verdunstetem Wasser
 Organisch gebundenes Tritium
 
@@ -20763,7 +20669,7 @@ Sr-89
 Sr-90
 Y-91
 
-130
+129
 
 Kleinkind (1a)
 
@@ -20968,7 +20874,7 @@ DD
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Nuklid
 
@@ -21007,7 +20913,7 @@ Pr-143
 Pb-210
 Bi-210
 
-131
+130
 
 Kleinkind (1a)
 
@@ -21338,7 +21244,7 @@ DD
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Nuklid
 
@@ -21586,24 +21492,24 @@ eing:
 
 Effektive Folgedosis; Integrationszeit: 50 Jahre für Erwachsene, 70 Jahre für Kinder
 Dosisfaktoren aus: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119. Ann. ICRP
-41(Suppl.). Anhang F1 (AMAD = 1m)
+41(Suppl.). Anhang F1 (AMAD = 1μm)
 Dosisfaktoren für weitere Nuklide und für weitere Alterskategorien sind in der ICRP Publikaton 119 zu finden.
 Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, Go: Gonaden, KM: Knochenmark (rot), DD: Dickdarm, Lu: Lunge, Ma: Magen,
 Bl: Blase, Br: Brust, Le: Leber, SR: Speiseröhre, SD: Schilddrüse, Ha: Haut, KH: Knochenhaut, Übrige(ET: Extrathorakale Atemwege,
 Ut: Uterus Ni: Niere, Mi: Milz)
 Dosisfaktoren aus: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD Downloads
-(AMAD = 1m)
+(AMAD = 1μm)
 Organisch gebundenes Tritium
 
 hing, Organ:
 
 [2]
 
-132
+131
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 6
 (Art. 139 Abs. 2 und 194 Abs. 3)
@@ -21637,7 +21543,7 @@ Kr-87
 Kr-88
 Kr-88/Rb-88
 
-133
+132
 
 Externe Bestrahlung aus
 Wolkenstrahlung
@@ -21797,7 +21703,7 @@ esol
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Nuklid
 
@@ -21832,7 +21738,7 @@ Ce-141
 Ce-144
 Ce-144/Pr-144
 
-134
+133
 
 Externe Bestrahlung aus
 Wolkenstrahlung
@@ -22004,7 +21910,7 @@ Nullwerte Werte kleiner als 4.0E-19 werden als 0.0E+00 angegeben.
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 7
 (Art. 24 Abs. 1 und 2)
@@ -22025,7 +21931,7 @@ entspricht, aufgrund der Inhalation und Immersion zu einer Jahresdosis von
 Nuklid
 
 HTO
-C-14 (org55)
+C-14 (org59)
 Na-22
 Na-24
 Mn-54
@@ -22034,7 +21940,7 @@ Zn-65
 Br-82
 Sr-90/Y-90
 Tc-99m
-I-131 (el56)
+I-131 (el60)
 Cs-137/Ba137m
 Pu-239
 1.3
@@ -22110,7 +22016,7 @@ Minimum
 
 Die Immissionsgrenzwerte für die Luft für weitere Radionuklide können mit
 folgender Formel berechnet werden:
-IGLf [Bq/m 3 ]  min(
+IGLf [Bq/m 3 ] = min(
 
 0.3 mSv/a
 0.3 mSv/a
@@ -22118,23 +22024,23 @@ IGLf [Bq/m 3 ]  min(
 ;
 ;
 )
-ARKK  einh,KK  FAbs  eimm  AS AR10J  einh,10J  FAbs  eimm  AS ARErw  einh,Erw  FAbs  eimm  AS
+ARKK ⋅ einh,KK + FAbs ⋅ eimm ⋅ AS AR10J ⋅ einh,10J + FAbs ⋅ eimm ⋅ AS ARErw ⋅ einh,Erw + FAbs ⋅ eimm ⋅ AS
 
 wobei einh,KK, einh,10J und einh,Erw [mSv/Bq] der Dosiskoeffizient für Inhalation für Kleinkinder, bzw. zehnjährige Kinder oder Erwachsene ist und eimm
 [(mSv/h)/(Bq/m3)] der Immersionsdosiskoeffizient (nicht altersabhängig).
 Die Inhalations- und Immersionsdosisfaktoren entstammen den Anhängen 5
 und 6.
-55
-56
+59
+60
+
+134
 
 org = organisch
 el = elementar
 
-135
-
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Berücksichtigt wurde für die Immersion ein Abschirmfaktor (FAbs) von 0,4
 durch partiellen Aufenthalt im Haus.
@@ -22246,7 +22152,7 @@ Minimum
 Die Immissionsgrenzwerte für Gewässer für weitere Radionuklide können
 mit folgender Formel berechnet werden:
 
-IG Gw [Bq/l]  min(
+IG Gw [Bq/l] = min(
 
 0.3 mSv/a
 0.3 mSv/a
@@ -22254,15 +22160,15 @@ IG Gw [Bq/l]  min(
 ;
 ;
 )
-eing,KK  TwK KK eing,10J  TwK 10J eing,Erw  TwK Erw
+eing,KK ⋅ TwK KK eing,10J ⋅ TwK 10J eing,Erw ⋅ TwK Erw
 
 wobei eing,KK, eing,10J und eing,Erw [mSv/Bq] der Dosiskoeffizient für Ingestion für Kleinkinder, bzw. zehnjährige Kinder oder Erwachsene ist und
 
-136
-
-Strahlenschutzverordnung
+135
 
 814.501
+
+Schutz des ökologischen Gleichgewichts
 
 TwKKK, TwK10J, TwKErw der Trinkwasserkonsum in Liter pro Jahr [l/a] für
 Kleinkinder, bzw. für zehnjährige Kinder oder für Erwachsene ist.
@@ -22281,7 +22187,7 @@ Ungleichungen erfüllt sind, so liegen die Gemische unter den Immissionsgrenzwer
 a1
 a
 a
- 2  ...  n  1
++ 2 + ... + n < 1
 IGLf 1 IGLf 2
 IGLf n
 a1, a2, … an: Luftaktivitätskonzentrationen der Nuklide 1, 2, …, n in Bq/m3.
@@ -22291,7 +22197,7 @@ IGLf1, IGLf 2, … IGLf n: Immissionsgrenzwerte für die Luft der Nuklide 1, 2,
 a1
 a
 a
- 2  ...  n  1
++ 2 + ... + n < 1
 IGGw1 IGGw 2
 IGGw n
 a1, a2, …an: Aktivitätskonzentrationen der Nuklide 1, 2, …, n im Wasser in
@@ -22299,11 +22205,11 @@ Bq/l.
 IGGw1, IGGw2, … IGGwn: Immissionsgrenzwerte für Gewässer der Nuklide 1,
 2, …, n in Bq/l.
 
-137
+136
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Anhang 8
 (Art. 46 Abs. 4 Bst. b, 80 Abs. 5 und 85 Abs. 5)
@@ -22372,17 +22278,11 @@ d.
 
 das Gefahrenzeichen.
 
-138
-
-Strahlenschutzverordnung
-
-814.501
-
 4. Gefahrenzeichen:
 
 Verhältnis der Radien: 1:1, 5:5
 
-139
+137
 
 814.501
 
@@ -22393,7 +22293,7 @@ Anhang 9
 
 Aktivitätswerte zur Definition geschlossener hoch radioaktiver
 Quellen
-Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (DWerte)) (EPR-D-VALUES 2006)57.
+Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (DWerte)) (EPR-D-VALUES 2006)61.
 Radionuklid
 
 Aktivitätswert (TBq)
@@ -22408,7 +22308,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be58
+Pu-239/Be62
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -22432,11 +22332,11 @@ Yb-169
 2×101
 3×10-1
 
-57
+61
 
-58
+62
 
-140
+138
 
 Die in dieser Verordnung genannten Veröffentlichungen der IAEO können in englischer
 Sprache kostenlos abgerufen werden auf den Internetseiten der IAEO unter www.iaea.org
@@ -22465,9 +22365,9 @@ II
 III
 IV
 
-KO < 1.CS59
+KO < 1.CS63
 
-KL < 0,05.CA60
+KL < 0,05.CA64
 0,05.CA ≤ KL < 0,1.CA
 0,05.CA ≤ KL < 0,1.CA
 0,1.CA ≤ KL < 10.CA
@@ -22497,15 +22397,15 @@ D < 0,01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-59
+63
 
 Richtwert (Bq/cm2) für Oberflächenkontamination nach Anhang 3 Spalte 12; gemittelt
 über 100 cm2.
 Richtwert (Bq/m3) für Daueraktivität in der Luft nach Anhang 3 Spalte 11.
 
-60
+64
 
-141
+139
 
 814.501
 
@@ -22516,10 +22416,10 @@ Anhang 11
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…61
+…65
 
-61
+65
 
-142
+140
 
 Die Änderungen können unter AS 2017 4261 konsultiert werden.
