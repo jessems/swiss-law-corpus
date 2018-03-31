@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/119583/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/119587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Ordnungsbussen (Kantonale Ordnungsbussenverordnung,
 KOBV)
-vom 18.09.2002 (Stand 01.01.2018)
+vom 18.09.2002 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4 des eidgenössischen Ordnungsbussengesetzes vom 24.
@@ -648,10 +648,12 @@ a JWG)
 
 28
 
-Missachtung des Leinen100
-zwangs (Art. 3 Abs. 1 Bst. e
-der Verordnung vom 26. Februar 2003 über den Wildtierschutz [WTSchV]2) i.V.m. Art.
-31 Abs. 1 Bst. c JWG)
+Missachten der Leinenpflicht
+100
+(Art. 3 Abs. 1 Bst. e der Verordnung vom 26. Februar 2003
+über den Wildtierschutz
+[WTSchV]2) i.V.m. Art. 31 Abs.
+1 Bst. c JWG) *
 
 1)
 2)
@@ -674,6 +676,13 @@ Missachten von Verboten in
 Wildschutzgebieten (Art. 3 Abs.
 1 Bst. f WTSchV i.V.m. Art. 31
 Abs. 1 Bst. c JWG)
+
+29a *
+
+Missachten von Weggeboten in 100
+Wildschutzgebieten (Art. 3
+Abs. 1 Bst. d WTSchV i.V.m.
+Art. 31 Abs. 1 Bst. c JWG)
 
 30
 
@@ -1079,6 +1088,14 @@ Inkrafttreten
 
 01.01.2018
 
+22.11.2017
+
+01.04.2018
+
+22.11.2017
+
+01.04.2018
+
 Element
 Art. A1-1 Abs. 5,
 Tabelle, "14" /
@@ -1101,6 +1118,11 @@ Art. A1-1 Abs. 5,
 Tabelle, "" / "CHF"
 Art. A1-1 Abs. 5,
 Tabelle, "" / "CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "28" /
+"Jagd und Wildtierschutz"
+Art. A1-1 Abs. 6,
+Tabelle, "29a"
 
 Änderung
 geändert
@@ -1135,6 +1157,14 @@ geändert
 geändert
 
 17-050
+
+geändert
+
+18-011
+
+eingefügt
+
+18-011
 
 15
 
@@ -1476,6 +1506,11 @@ Tabelle, "26" /
 Art. A1-1 Abs. 6,
 Tabelle, "27" /
 "CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "28" /
+"Jagd und Wildtierschutz"
+Art. A1-1 Abs. 6,
+Tabelle, "29a"
 Art. A1-1 Abs. 7
 Art. A1-1 Abs. 7,
 Tabelle, "31"
@@ -1526,6 +1561,22 @@ geändert
 geändert
 
 06-64
+
+22.11.2017
+
+01.04.2018
+
+geändert
+
+18-011
+
+22.11.2017
+
+01.04.2018
+
+eingefügt
+
+18-011
 
 17.05.2006
 17.05.2006

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/119583/fr"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/119587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les amendes d'ordre (OCAO)
-du 18.09.2002 (état au 01.01.2018)
+du 18.09.2002 (état au 01.04.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 4 de la loi fédérale du 24 juin 1970 sur les amendes d'ordre (LAO) 1)
@@ -685,7 +685,7 @@ tenir les chiens en laisse (art.
 3, al. 1, lit. e de l'ordonnance
 du 26 février 2003 sur la protection de la faune sauvage
 [OPFS]1) en relation avec l'art.
-31, al. 1, lit. c LCh)
+31, al. 1, lit. c LCh) *
 
 100
 
@@ -699,15 +699,14 @@ l'art. 31, al. 1, lit. c LCh)
 
 100
 
-30
+29a *
 
-Laisser errer des chiens sans
-surveillance (art. 7, al. 1 OPFS
-en relation avec l'art. 18, al. 1,
-lit. d LChP ainsi que l'art. 31,
-al. 1, lit. c LCh)
-
-100
+Non-respect de l'interdiction de 100
+quitter les chemins balisés
+dans les zones de protection
+de la faune sauvage (art. 3, al.
+1, lit. d OPFS en relation avec
+l'art. 31, al. 1, lit. c LCh)
 
 1)
 
@@ -719,17 +718,36 @@ CHF
 
 12
 
+F
+
+Chasse et protection de la
+faune sauvage
+
+CHF
+
+30
+
+Laisser errer des chiens sans
+surveillance (art. 7, al. 1 OPFS
+en relation avec l'art. 18, al. 1,
+lit. d LChP ainsi que l'art. 31,
+al. 1, lit. c LCh)
+
+100
+
 G
 
 Circulation hors de la voie
 publique
+
+CHF
 
 31 *
 
 Circuler sur des espaces verts 120
 ou d'autres surfaces non destinées à la circulation motorisée
 (art. 58a de l'ordonnance cantonale du 20 octobre 2004 sur
-la circulation routière [OCCR]2))
+la circulation routière [OCCR]1))
 
 32 *
 
@@ -740,11 +758,9 @@ destinées à la circulation motorisée (art. 58a OCCR)
 
 Berne, le 18 septembre 2002
 
-2)
+1)
 
 RSB 761.111
-
-CHF
 
 Au nom du Conseil-exécutif,
 la présidente: Zölch
@@ -1094,6 +1110,14 @@ Entrée en vigueur
 
 01.01.2018
 
+22.11.2017
+
+01.04.2018
+
+22.11.2017
+
+01.04.2018
+
 Elément
 
 Modification
@@ -1111,6 +1135,10 @@ Art. A1-1 al. 5, Tableau, "14.4" /
 Art. A1-1 al. 5, Tableau, "" / "CHF"
 Art. A1-1 al. 5, Tableau, "" / "CHF"
 Art. A1-1 al. 5, Tableau, "" / "CHF"
+Art. A1-1 al. 6, Tableau, "28" /
+"Chasse et protection de la
+faune sauvage"
+Art. A1-1 al. 6, Tableau, "29a"
 
 modifié
 
@@ -1139,6 +1167,14 @@ modifié
 modifié
 
 17-050
+
+modifié
+
+18-011
+
+introduit
+
+18-011
 
 324.111
 
@@ -1481,6 +1517,10 @@ Art. A1-1 al. 6, Tableau, "26" /
 "CHF"
 Art. A1-1 al. 6, Tableau, "27" /
 "CHF"
+Art. A1-1 al. 6, Tableau, "28" /
+"Chasse et protection de la
+faune sauvage"
+Art. A1-1 al. 6, Tableau, "29a"
 Art. A1-1 al. 7
 Art. A1-1 al. 7, Tableau, "31"
 Art. A1-1 al. 7, Tableau, "32"
@@ -1512,6 +1552,22 @@ modifié
 modifié
 
 06-64
+
+22.11.2017
+
+01.04.2018
+
+modifié
+
+18-011
+
+22.11.2017
+
+01.04.2018
+
+introduit
+
+18-011
 
 17.05.2006
 17.05.2006
