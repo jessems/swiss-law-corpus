@@ -4,25 +4,26 @@ sr: "747.224.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/6"
 title: "Verordnung des UVEK vom 26. September 2002 über die Geltung von rheinschifffahrtspolizeilichen Vorschriften auf der Rheinstrecke Basel-Rheinfelden"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/6/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-6-20130101-de-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/6/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-6-20180401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 747.224.211
 Verordnung des UVEK
-über die Inkraftsetzung
-der Schifffahrtspolizeiverordnung Basel-Rheinfelden
-vom 26. September 2002 (Stand am 1. Januar 2013)
+über die Geltung von rheinschifffahrtspolizeilichen
+Vorschriften auf der Rheinstrecke Basel-Rheinfelden1
+vom 26. September 2002 (Stand am 1. April 2018)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
-gestützt auf Artikel 28 Absatz 1 des Bundesgesetzes vom 3. Oktober 19751
+gestützt auf Artikel 28 Absatz 1 des Bundesgesetzes vom 3. Oktober 19752
 über die Binnenschifffahrt,
-in Ausführung der Artikel 2 und 7 der Übereinkunft vom 10. Mai 18792
+in Ausführung der Artikel 2 und 7 der Übereinkunft vom 10. Mai 18793
 zwischen der Schweiz und dem Grossherzogtum Baden betreffend
 den Wasserverkehr auf dem Rhein von Neuhausen bis unterhalb Basel,
 verordnet:
+
 Art. 1
 
 Geltungsbereich
@@ -39,28 +40,31 @@ Fassung Anwendung:
 a.
 
 der erste Teil, § 12.01 des zweiten Teils, der dritte Teil und die Anlagen 1,
-3, 6, 7, 8 und 10 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 19933;
+3, 6, 7, 8 und 10 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 19934;
 
 b.
 
-die Rheinschiffsuntersuchungsordnung vom 18. Mai 19944;
+die Rheinschiffsuntersuchungsordnung vom 18. Mai 19945;
 
-c.5 das Europäische Übereinkommen vom 26. Mai 20006 über die internationale
+c.6 das Europäische Übereinkommen vom 26. Mai 20007 über die internationale
 Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN);
 
 AS 2003 26
 1
-SR 747.201
+Fassung gemäss Ziff. I der V des UVEK vom 2. März 2018, in Kraft seit 1. April 2018
+(AS 2018 1019).
 2
-SR 0.747.224.32
+SR 747.201
 3
-SR 747.224.111
+SR 0.747.224.32
 4
-SR 747.224.131
+SR 747.224.111
 5
+SR 747.224.131
+6
 Fassung gemäss Ziff. I der V des UVEK vom 11. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3409).
-6
+7
 SR 0.747.208
 
 1
@@ -69,21 +73,17 @@ SR 0.747.208
 
 Schifffahrt
 
-d.7 Teil II der Verordnung vom 2. Juni 20108 über das Schiffspersonal auf dem
+d.8 Teil II der Verordnung vom 2. Juni 20109 über das Schiffspersonal auf dem
 Rhein;
-e.–g. …9
+e.–g.10
 h.
+
+…
 
 die auf Grund der in den Buchstaben a–c genannten Verordnungen erlassenen Anordnungen vorübergehender Art;
 
-i.
-
-…10
-
-j.
-
-…11
-
+i.11 …
+j.12 …
 2 Soweit jedoch die zu dieser Verordnung gehörende Anlage abweichende Bestim-
 
 mungen enthält, gehen diese den Regeln der in Absatz 1 genannten Verordnungen
@@ -99,10 +99,10 @@ geregelt sind, durch die Kantone wahrgenommen.
 2 Als Kleinschifffahrt gilt die Schifffahrt, die mit Kleinfahrzeugen gemäss Para-
 
 graph 1.01 Buchstabe m der Rheinschifffahrtspolizeiverordnung vom 1. Dezember
-199312 ausgeübt wird.
-3 Die gegenüber der Binnenschifffahrtsverordnung vom 8. November 197813 abwei-
+199313 ausgeübt wird.
 
-chenden Bestimmungen dieser Verordnung gehen vor.
+3 Die gegenüber der Binnenschifffahrtsverordnung vom 8. November 197814 abweichenden Bestimmungen dieser Verordnung gehen vor.
+
 Art. 4
 
 Fähren
@@ -112,22 +112,23 @@ Fähren
 
 zuständigen kantonalen Behörde erteilt, wenn die dafür erforderlichen Voraussetzungen erfüllt sind.
 
-7
 8
-
 9
+
 10
 11
 12
 13
+14
 
 2
 
 Fassung gemäss Ziff. I der V des UVEK vom 2. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6551).
-Diese Verordnung wird nicht in der AS veröffentlicht. Sie kann beim Bundesamt für
-Verkehr, Mühlestrasse 6, 3063 Ittigen, gratis eingesehen oder im Internet unter
-www.bav.admin.ch abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
+Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Er kann beim Bundesamt
+für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder auf der Internetseite
+www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Verordnung über das Schiffspersonal auf dem Rhein abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern
+(www.bundespublikationen.admin.ch) erhältlich.
 Aufgehoben durch Ziff. II der V des UVEK vom 9. Febr. 2009, mit Wirkung seit
 1. Dez. 2009 (AS 2009 1271).
 Aufgehoben durch Ziff. II der V des UVEK vom 9. Febr. 2009, mit Wirkung seit
@@ -137,7 +138,8 @@ Aufgehoben durch Ziff. I der V des UVEK vom 11. Juni 2010, mit Wirkung seit
 SR 747.224.111
 SR 747.201.1
 
-Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden
+Geltung von rheinschifffahrtspolizeilichen Vorschriften
+auf der Rheinstrecke Basel-Rheinfelden. V des UVEK
 
 Art. 5
 
@@ -162,8 +164,8 @@ Mittleren Rheinbrücke in Basel;
 
 2.
 
-Schiffsausweise nach Artikel 13 des Bundesgesetzes vom 3. Oktober 197514
-über die Binnenschifffahrt und Zulassungen nach Artikel 14.01 der Verordnung vom 13. Januar 197615 über die Schifffahrt auf dem Bodensee.
+Schiffsausweise nach Artikel 13 des Bundesgesetzes vom 3. Oktober 197515
+über die Binnenschifffahrt und Zulassungen nach Artikel 14.01 der Verordnung vom 17. März 197616 über die Schifffahrt auf dem Bodensee.
 
 2 Absatz 1 gilt nicht für Genehmigungen, die für einzelne Fahrten erteilt werden.
 
@@ -175,7 +177,7 @@ Zuständige Behörden
 
 heitsgebiet, unter Vorbehalt der folgenden Bestimmungen mit dem Vollzug dieser
 Verordnung beauftragt. Sie bezeichnen die dafür zuständige Behörde.
-2 Für den Vollzug der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199316
+2 Für den Vollzug der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199317
 
 gelten insbesondere:
 a.
@@ -183,7 +185,7 @@ a.
 Die von den kantonalen Behörden im Rahmen von § 1.22 Nummern 1 und 2
 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 getroffenen
 allgemein verbindlichen Anordnungen sind zu veröffentlichen und dem
-Bundesamt für Verkehr17 mitzuteilen.
+Bundesamt für Verkehr18 mitzuteilen.
 
 b.
 
@@ -191,104 +193,58 @@ Der Erlass von Anordnungen vorübergehender Art nach § 1.22 Nummer 3
 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 bleibt dem
 Bundesamt für Verkehr vorbehalten.
 
-3 Für den Vollzug der Rheinschiffsuntersuchungsordnung vom 18. Mai 199418 gilt
+3 Für den Vollzug der Rheinschiffsuntersuchungsordnung vom 18. Mai 199419 gilt
 insbesondere:
 
-a.19 Zuständige Behörde im Sinne von § 2.01 der Rheinschiffsuntersuchungsordnung vom 18. Mai 1994 sind die Schweizerischen Rheinhäfen.
-14
 15
 16
 17
-
 18
+
 19
 
 SR 747.201
 SR 747.223.1
 SR 747.224.111
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Änd. ist im
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 SR 747.224.131
-Fassung gemäss Ziff. I 9 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
-Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit
-1. Jan. 2008 (AS 2007 7069).
 
 3
 
 747.224.211
-b.
 
 Schifffahrt
 
-Der Erlass von Anordnungen vorübergehender Art nach § 1.06 der Rheinschiffsuntersuchungsordnung vom 18. Mai 1994 bleibt dem Bundesamt für
-Verkehr vorbehalten.20
+a.20 Zuständige Behörde im Sinne von § 2.01 der Rheinschiffsuntersuchungsordnung vom 18. Mai 1994 sind die Schweizerischen Rheinhäfen.
+b.
 
-4 Für den Vollzug des ADN21 gelten insbesondere:
+Der Erlass von Anordnungen vorübergehender Art nach § 1.06 der Rheinschiffsuntersuchungsordnung vom 18. Mai 1994 bleibt dem Bundesamt für
+Verkehr vorbehalten.21
+
+4 Für den Vollzug des ADN22 gelten insbesondere folgende Zuständigkeiten:
 
 a.
 
-Mit Ausnahme der in Buchstabe b aufgeführten Behörden sind die Schweizerischen Rheinhäfen mit dem Vollzug des ADN beauftragt;
+Mit Ausnahme der in Buchstabe b aufgeführten Behörde sind die Schweizerischen Rheinhäfen mit dem Vollzug des ADN beauftragt.
 
 b.
 
-Zuständige Behörden im Sinn der folgenden Nummern des ADN sind:
-–
-
-–
-
-–
-
-–
-
-das Bundesamt für Verkehr für die Nummern:
+Zuständige Behörde im Sinn der folgenden Nummern des ADN ist:
+– das Bundesamt für Verkehr für die Nummern:
 1.2.1
-1.5.1.1
+1.5.1
 1.8.2
 1.8.3.2
 (Inspektionsstelle,
-(in ZusammenKlassifikationsarbeit mit den
-gesellschaft)
-Schweizerischen
-Rheinhäfen)
+Klassifikationsgesellschaft)
 1.8.4
 1.8.5.2
 1.9
-1.15.2
-das Eidgenössische Starkstrominspektorat für die Nummer:
-1.2.1
-(Elektrische Einrichtung vom Typ «bescheinigte Sicherheit»)
-das Eidgenössische Nuklearsicherheitsinspektorat für die Nummern:
-1.2.1 (Klasse 7)
-1.7.1.2
-1.7.2.3
-1.7.3
-1.7.4.1
-1.7.4.2
-1.7.6.1
-2.2.7
-5.1.5
-5.2.1.7.4
-5.2.1.7.5
-5.2.2.1.11
-5.4.1.2.5
-7.1.4.3.5
-7.1.4.3.6
-7.1.4.14.7
-das Eidgenössische Gefahrgutinspektorat für die Nummern:
-9.3.2.12.7
-9.3.3.12.7
-1.2.1
-1.6.7
-(Flammendurch(Hochgeschwinschlagsicherung,
-digkeitsventil,
-ProbeentnahmeHochgeschwineinrichtung)
-digkeitsventil)
-9.1.0.40.2.7a
-9.3.1.40.2.7a
-9.3.2.40.2.7a 9.3.3.40.2.7a.22
+1.15.2.23
 
-5 …23
+5 …24
 
 Art. 8
 
@@ -296,49 +252,47 @@ Beseitigung von Schifffahrtshindernissen
 
 Die kantonalen Behörden sind berechtigt, durch die Schifffahrt verursachte Hindernisse auf Kosten des Eigentümers oder des Verursachers zu beseitigen, wenn dieser
 innerhalb einer ihm angesetzten angemessenen Frist das Hindernis nicht beseitigt.
-
-20
-21
-22
-23
-
-4
-
-Fassung gemäss Ziff. I der V des UVEK vom 9. Juni 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 4921).
-SR 0.747.208
-Fassung gemäss Ziff. I der V des UVEK vom 11. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3409).
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Juni 2010, mit Wirkung seit
-1. Juli 2011 (AS 2010 3411).
-
-Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden
-
-747.224.211
-
 Wenn Gefahr im Verzuge ist, kann die Behörde auf Einräumung einer Erfüllungsfrist verzichten.
 Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. April 199824 über die Inkraftsetzung der Schifffahrtspolizeiverordnung Basel–Rheinfelden wird aufgehoben.
+Die Verordnung vom 2. April 199825 über die Inkraftsetzung der Schifffahrtspolizeiverordnung Basel–Rheinfelden wird aufgehoben.
 Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
+20
+
+21
+22
+23
 24
+25
 
+4
+
+Fassung gemäss Ziff. I 9 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
+Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit
+1. Jan. 2008 (AS 2007 7069).
+Fassung gemäss Ziff. I der V des UVEK vom 9. Juni 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4921).
+SR 0.747.208
+Fassung gemäss Ziff. I der V des UVEK vom 2. März 2018, in Kraft seit 1. April 2018
+(AS 2018 1019).
+Aufgehoben durch Ziff. I der V des UVEK vom 11. Juni 2010, mit Wirkung seit
+1. Juli 2011 (AS 2010 3411).
 [AS 1998 1650, 1999 1570, 2000 3008]
-
-5
 
 747.224.211
 
-Schifffahrt
+Geltung von rheinschifffahrtspolizeilichen Vorschriften
+auf der Rheinstrecke Basel-Rheinfelden. V des UVEK
 
-Anlage25
+Anlage26
+(Art. 1, 2 Abs. 2, 3 Abs. 1 und 5)
 
 Abschnitt 1:
 Besondere Vorschriften für die Strecke zwischen der Mittleren
@@ -351,13 +305,24 @@ Allgemeine Vorschriften für die Fahrt
 
 dürfen zwischen der Mittleren Rheinbrücke in Basel und der Strassenbrücke Rheinfelden 110 m Länge und 11.45 m Breite nicht überschreiten. Die höchstzulässige
 Tauchtiefe der Fahrzeuge beträgt 3.20 m.
-Abweichend davon beträgt die höchstzulässige Breite auf dem Abschnitt zwischen
+2 Abweichend davon beträgt die höchstzulässige Breite auf dem Abschnitt zwischen
+
 oberem Schleusenvorhafen Birsfelden und unterem Schleusenvorhafen Augst sowie
 zwischen oberem Schleusenvorhafen Augst und der Strassenbrücke Rheinfelden
 22.90 m.
-2 Die zuständige Behörde kann unter Festlegung der erforderlichen Bedingungen
 
-Ausnahmebewilligungen für grössere Schiffslängen und Tauchtiefen erteilen.
+3 Unter Berücksichtigung der besonderen Vorschriften der Artikel 9a und 9b, darf
+
+die höchstzulässige Länge von Fahrzeugen und Schubverbänden auf dem Abschnitt
+zwischen der Mittleren Rheinbrücke in Basel und dem unteren Schleusenvorhafen
+Augst bis zu 135 m betragen.
+
+4 Bei Fahrzeugen mit einer Länge von mehr als 86 m muss sich das Steuerhaus im
+
+hinteren Drittel des Fahrzeugs befinden und das Fahrzeug muss von dort aus gesteuert werden.
+5 Die zuständige Behörde kann unter Festlegung von besonderen Bedingungen Aus-
+
+nahmebewilligungen erteilen.
 Art. 2
 
 Vermeidung von Sogwirkung und Wellenschlag
@@ -365,13 +330,29 @@ Vermeidung von Sogwirkung und Wellenschlag
 1 Auf der Strecke zwischen der Mittleren Rheinbrücke in Basel und der Strassen-
 
 brücke Rheinfelden haben die Fahrzeuge, ausgenommen Kleinfahrzeuge ohne
-eigene Triebkraft, unbeschadet des Paragraphen 6.20 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199326 zur Schonung der Ufer möglichst in der Mitte
+eigene Triebkraft, unbeschadet des Paragraphen 6.20 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199327 zur Schonung der Ufer möglichst in der Mitte
 des Stromes zu fahren, um schädliche Sogwirkungen und Wellenschlag zu vermeiden.
 2 Kleinfahrzeuge mit eigener Triebkraft haben ihre Geschwindigkeit insbesondere
-
 beim An- und Ablegen so einzurichten, dass niemand unnötig gestört, behindert,
 gefährdet oder geschädigt wird.
+
+26
+
+27
+
+Bereinigt gemäss Ziff. II der V des UVEK vom 9. Juni 2005 (AS 2005 4921), Ziff. I der
+V des UVEK vom 20. Nov. 2006 (AS 2006 4803), Ziff. I 9 der V des UVEK vom
+22. Nov. 2007 über Anpassungen im Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen (AS 2007 7069), Ziff. I der V des UVEK vom 11. Juni 2010
+(AS 2010 3409), Ziff. II der V des UVEK vom 2. Nov. 2012 (AS 2012 6551) und Ziff. I
+der V des UVEK vom 2. März 2018, in Kraft seit 1. April 2018 (AS 2018 1019 1173).
+SR 747.224.111
+
+5
+
+747.224.211
 Art. 3
+
+Schifffahrt
 
 Fahrverbot bei Hochwasser
 
@@ -380,28 +361,9 @@ Fahrverbot bei Hochwasser
 der Strecke Mittlere Rheinbrücke in Basel bis unterer Schleusenvorhafen
 Birsfelden ist die Gross- und Kleinschifffahrt bei Erreichen oder Überschreiten des
 Wasserstandes am Pegel Basel-Rheinhalle von 7.90 m verboten.
-
 2 Auf der Strecke oberer Schleusenvorhafen Birsfelden bis Strassenbrücke Rheinfel-
 
 den ist die Kleinschifffahrt bei Erreichen oder Überschreiten des Wasserstandes am
-
-25
-
-26
-
-6
-
-Bereinigt gemäss Ziff. II der V des UVEK vom 9. Juni 2005 (AS 2005 4921), Ziff. I der
-V des UVEK vom 20. Nov. 2006 (AS 2006 4803), Ziff. I 9 der V des UVEK vom
-22. Nov. 2007 über Anpassungen im Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen (AS 2007 7069), Ziff. I der V des UVEK vom 11. Juni 2010
-(AS 2010 3409) und Ziff. II der V des UVEK vom 2. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6551).
-SR 747.224.111
-
-Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden
-
-747.224.211
-
 Pegel Basel-Rheinhalle von 7.90 m, die Grossschifffahrt bei Erreichen oder Überschreiten des Wasserstandes am Pegel Basel-Rheinhalle von 8.20 m verboten.
 3 Die zuständige Behörde kann für den Bereich von Hafen- und Umschlagsanlagen
 
@@ -416,10 +378,9 @@ Besondere Wassersportarten
 «Jetbike» oder «Jetski» bezeichnet werden oder sonstige gleichartige Fahrzeuge),
 das Schleppen von Schleppgeräten (z. B. «Bananaboats»), das Schleppen von Flugdrachen, Drachenfallschirmen und ähnlichen Geräten sowie die Verwendung unbemannter Schleppgeräte sind verboten.
 2 Abweichend von Absatz 1 kann die zuständige Behörde das Wasserskilaufen auf
-
 entsprechend gekennzeichneten Wasserflächen bis zu einer Höchstgeschwindigkeit
 von 40 km/h zulassen. Die Kennzeichnung erfolgt mit den Tafelzeichen E. 17 der
-Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199327.
+Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199328.
 3 Das Fahren auf den nach Absatz 2 zugelassenen Wasserflächen ist nur zulässig:
 
 1.
@@ -444,22 +405,23 @@ andere Fahrzeuge, Ufer, Regelungsbauwerke, schwimmende oder feste Anlagen, Schif
 Die Fahrzeugführer haben dazu die Geschwindigkeit der Fahrzeuge im erforderlichen Mass zu verringern und bei der Vorbeifahrt einen ausreichenden Abstand, der
 10 m nicht unterschreiten darf, einzuhalten.
 Wasserskiläufer müssen sich während der Vorbeifahrt an Fahrzeugen, Schwimmkörpern oder Badenden im Kielwasser des schleppenden Fahrzeugs halten.
+28
+
+6
+
+SR 747.224.111
+
+Geltung von rheinschifffahrtspolizeilichen Vorschriften
+auf der Rheinstrecke Basel-Rheinfelden. V des UVEK
+
+747.224.211
+
 5 Fahrzeugführer dürfen nur dann einen Wasserskiläufer schleppen, wenn das Fahr-
 
 zeug mit einer weiteren geeigneten Person als Beobachter besetzt ist. Diese Person
 hat zur Unterrichtung des Fahrzeugführers den Wasserskiläufer und die von diesem
 zu befahrende Strecke zu beobachten.
-
-27
-
-SR 747.224.111
-
-7
-
-747.224.211
 Art. 5
-
-Schifffahrt
 
 Mitführen der Verordnung
 
@@ -478,13 +440,9 @@ Schleppende Fahrzeuge
 1 Fahrzeuge mit Maschinenantrieb dürfen nur dann zum Schleppen verwendet wer-
 
 den, wenn sie den §§ 16.05 und 16.07 der Rheinschiffsuntersuchungsordnung vom
-18. Mai 199428 entsprechen.
-2 In der Fahrt zu Tal dürfen nur Schleppboote oder zum Schleppen zugelassene
+18. Mai 199429 entsprechen und durch die Schweizerischen Rheinhäfen eine erfolgreiche Probefahrt durchgeführt wurde.
+2 Das Schleppen ist nur mit einem Anhang erlaubt.
 
-Schubboote schleppen; es darf nur mit einem Anhang gefahren werden.
-3 Erreicht oder überschreitet der Wasserstand am Pegel Basel-Rheinhalle 7.00 m,
-
-dürfen Schleppverbände zu Berg nur mit einem Anhang gefahren werden.
 Art. 7
 
 Längsseits gekuppelte Fahrzeuge
@@ -504,38 +462,110 @@ Art. 9
 
 Mindestgeschwindigkeit
 
-Fahrzeuge mit Maschinenantrieb sowie Schlepp- und Schubverbände müssen, unbeschadet des § 6.20 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199329,
+Fahrzeuge mit Maschinenantrieb sowie Schlepp- und Schubverbände müssen, unbeschadet des § 6.20 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199330,
 in der Fahrt zu Berg eine Mindestgeschwindigkeit von 4 km/h, gegen das Ufer
-gemessen, einhalten.
-
-28
+gemessen, erreichen.
 29
-
-8
+30
 
 SR 747.224.131
 SR 747.224.111
 
-Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden
-
-Art. 10
+7
 
 747.224.211
+Art. 9a
+
+Schifffahrt
+
+Besondere Vorschriften für Fahrzeuge und Schubverbände
+mit einer Länge von mehr als 110 m für die Fahrt zwischen
+der Mittleren Rheinbrücke in Basel und dem unteren
+Schleusenvorhafen Augst
+
+1 Fahrzeuge und Schubverbände, deren Länge 110 m überschreitet, dürfen zwischen
+
+der Mittleren Rheinbrücke in Basel und dem unteren Schleusenvorhafen Augst nur
+fahren, wenn sie die Bedingungen nach den Absätzen 2–4 erfüllen und von einem
+von der zuständigen Behörde als Lotsen anerkannten Inhaber des Hochrheinpatentes
+gesteuert werden.
+
+2 Die Fahrt darf nur bei Tag und guter Sicht durchgeführt werden.
+3 Vor jedem Fahrtantritt ist der Lotse durch den Schiffsführer in der Anwendung der
+
+Fahrinstrumente zu unterweisen. Dabei sind insbesondere die Notruderanlagen und
+die Sprechverbindungen zu überprüfen.
+4 Die zur Führung des Schiffes notwendigen Anzeige-, Überwachungs- und Bedie-
+
+nungseinrichtungen müssen während der Fahrt durch den Rudergänger jederzeit
+überwacht und bedient werden können.
+
+5 Die Fahrzeuge und Schubverbände nach Absatz 1 müssen in der Bergfahrt aus
+
+eigener Kraft eine Mindestgeschwindigkeit von 6 km/h, gegen das Ufer gemessen,
+erreichen. Die Zuhilfenahme von Hilfsantrieben wie Bugstrahleinrichtungen zur
+Erreichung der Mindestgeschwindigkeit ist nicht zulässig. Kann diese Mindestgeschwindigkeit nicht erreicht werden, so muss Schlepphilfe in Anspruch genommen
+werden.
+
+6 In der Talfahrt müssen Propellertunnel und Ruderblätter jederzeit vollständig unter
+
+Wasser sein.
+Art. 9b
+
+Zulässige Fahrzeug- und Schubverbandlängen für Fahrzeuge und
+Schubverbände mit einer Länge von mehr als 110 m in Abhängigkeit
+des Pegelstandes bei Basel-Rheinhalle
+
+1 Fahrzeugen und Schubverbänden nach Artikel 9a Absatz 1 ist die Fahrt ab einem
+
+Wasserstand von 6.70 m am Pegel Basel-Rheinhalle sowohl zu Berg als auch zu Tal
+verboten.
+
+2 Für
+
+Fahrzeuge gilt bis zu einem Wasserstand von 6.70 m am Pegel BaselRheinhalle sowohl in der Fahrt zu Berg als auch in der Fahrt zu Tal grundsätzlich
+eine höchstzulässige Länge von 125 m.
+
+3 Fahrzeugen mit einer Länge von mehr als 125 m und bis höchstens 135 m ist die
+
+Fahrt bis zu einem Wasserstand von 6.00 m am Pegel Basel-Rheinhalle nur mit einer
+besonderen Bewilligung der Schweizerischen Rheinhäfen gestattet. Diese Bewilligung ist auf maximal 5 Jahre befristet und wird auf Antrag unter folgenden Bedingungen erteilt:
+a.
+
+8
+
+Es wurde durch die Schweizerischen Rheinhäfen erfolgreich eine Probefahrt
+durchgeführt.
+
+Geltung von rheinschifffahrtspolizeilichen Vorschriften
+auf der Rheinstrecke Basel-Rheinfelden. V des UVEK
+
+b.
+
+747.224.211
+
+Es werden keine gefährlichen Güter nach dem Europäischen Übereinkommen vom 26. Mai 200031 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) befördert.
+
+4 Für Schubverbände gilt bis zu einem Wasserstand von 6.20 m am Pegel BaselRheinhalle eine höchstzulässige Länge in der Fahrt zu Berg von 185 m. Ab einem
+Wasserstand von 6.20 m am Pegel Basel-Rheinhalle beträgt die höchstzulässige
+Länge in der Fahrt zu Berg 125 m.
+5 Schubverbänden mit einer höchstzulässigen Länge von 185 m, die Schlepphilfe in
+Anspruch nehmen, ist die Fahrt zu Berg bis zu einem Wasserstand von 6.50 m am
+Pegel Basel Rheinhalle gestattet.
+6 Schubverbände dürfen in der Fahrt zu Tal eine höchstzulässige Länge von 125 m
+
+nicht überschreiten.
+Art. 10
 
 Schlepphilfe auf der Strecke von der Mittleren Rheinbrücke
 bis oberhalb der Eisenbahnbrücke in Basel
 
-1 Zu Berg fahrende Fahrzeuge, die die zusätzliche Bezeichnung nach § 3.14 Num-
-
-mer 1–3 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199330 führen
+1 Zu Berg fahrende Fahrzeuge, die die zusätzliche Bezeichnung nach § 3.14 Nummer 1–3 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199332 führen
 müssen, dürfen die Strecke von der Mittleren Rheinbrücke bis oberhalb der Eisenbahnbrücke in Basel nur mit Schlepphilfe befahren. Ausgenommen davon sind unbeladene Fahrzeuge und Doppelhüllenschiffe nach den Nummern 9.1.0.80–9.1.0.99
-und 9.3.2–9.3.2.99 des ADN 31.
-2 Erreicht
-
-oder übersteigt der Wasserstand am Pegel Basel-Rheinhalle 7.00 m,
+und 9.3.2–9.3.2.99 des ADN 33.
+2 Erreicht oder übersteigt der Wasserstand am Pegel Basel-Rheinhalle 7.00 m,
 dürfen Fahrzeuge mit einmotorigem Antrieb sowie Schubverbände mit einmotorigem Antrieb die Strecke von der Mittleren Rheinbrücke bis oberhalb der Eisenbahnbrücke in Basel nur mit Schlepphilfe befahren. Das zur Schlepphilfe verwendete
 Fahrzeug muss über einen mehrmotorigen Antrieb verfügen.
-
 3 Von der Schlepphilfepflicht nach Absatz 2 sind befreit: unbeladene Fahrzeuge,
 
 einmotorige Güter- und Tankmotorschiffe sowie Schubverbände, sofern pro geladene Tonne eine Antriebsleistung von 1.47 kW vorhanden ist.
@@ -544,16 +574,35 @@ Art. 10bis
 Zusätzliche Vorschriften auf der Strecke von der Mittleren
 Rheinbrücke bis unterer Schleusenvorhafen Birsfelden
 
-1 Auf Fahrzeugen, für die nach Teil II der Verordnung vom 2. Juni 201032 über das
+1 Auf Fahrzeugen, für die nach Teil II der Verordnung vom 2. Juni 201034 über das
+
 Schiffspersonal auf dem Rhein eine Mindestbesatzung von zwei Personen vorgeschrieben ist, hat sich auf der Strecke von der Mittleren Rheinbrücke bis unterer
 Schleusenvorhafen Birsfelden sowohl in der Fahrt zu Berg als auch in der Fahrt zu
 Tal die zweite Person im Steuerhaus aufzuhalten.
+
+31
+32
+33
+34
+
+SR 0.747.208
+SR 747.224.111
+SR 0.747.208
+Dieser Text wird in der AS nicht publiziert (SR 747.224.121).
+
+9
+
+747.224.211
+
+Schifffahrt
+
 2 Auf Fahrzeugen, für die nach Teil II der Verordnung vom 2. Juni 2010 über das
 
 Schiffspersonal auf dem Rhein eine Mindestbesatzung von mehr als zwei Personen
 vorgeschrieben ist, hat sich auf der Strecke von der Mittleren Rheinbrücke bis unterer Schleusenvorhafen Birsfelden sowohl in der Fahrt zu Berg als auch in der Fahrt
 zu Tal eine zweite Person im Steuerhaus und eine dritte Person bei der Ankerwinde
-auf dem Vorschiff aufzuhalten.
+auf dem Vorschiff aufzuhalten; die dritte Person dient als Ausguck und ist mittels
+Sprechverbindung mit dem Schiffs- oder Verbandsführer verbunden.
 3 Von der zuständigen Behörde als Lotsen anerkannte Inhaber des Hochrheinpatents
 
 zählen in diesem Fall nicht als Mitglied der Mindestbesatzung.
@@ -567,28 +616,12 @@ Fahrbeschränkungen
 gekuppelten Fahrzeuge mit einer Länge bis 110 m gestattet, sofern der Wasserstand
 am Pegel Basel-Rheinhalle 6.50 m oder weniger beträgt. Die zuständige Behörde
 kann Ausnahmebewilligungen erteilen.
-
-30
-31
-32
-
-SR 747.224.111
-SR 0.747.208
-SR 747.224.121
-
-9
-
-747.224.211
-
-Schifffahrt
-
 3 Bei einem Wasserstand am Pegel Basel-Rheinhalle von mehr als 6.50 m ist die
 
 Fahrt zu Tal nur eine halbe Stunde vor Sonnenaufgang bis eine halbe Stunde nach
 Sonnenuntergang gestattet.
-4 Bei entsprechend nachgewiesenem Bedarf kann die zuständige Behörde Ausnah-
 
-mebewilligungen von den Fahrbeschränkungen nach den Absätzen 1 bis 3 erteilen.
+4 Bei entsprechend nachgewiesenem Bedarf kann die zuständige Behörde Ausnahmebewilligungen von den Fahrbeschränkungen nach den Absätzen 1 bis 3 erteilen.
 5 Die Fahrbeschränkungen nach den Absätzen 1 bis 3 gelten nicht für Tagesaus-
 
 flugsschiffe, einzeln fahrende Schlepp- und Schubboote und Kleinfahrzeuge.
@@ -605,6 +638,7 @@ Fahrverhalten im Bereiche der Mündungen der Schleusenvorhäfen
 vorhäfen (bei Augst: das Fahrwasser zwischen der Ergolz-Mündung und dem oberen
 Schleusentor und der Unterwasserkanal vom unteren Schleusentor bis zu seiner
 Mündung) ist verboten.
+
 2 Die aus den Schleusenvorhäfen ausfahrenden Fahrzeuge haben Vorfahrt.
 3 Wird
 
@@ -616,7 +650,15 @@ Birsfelden für alle Fahrzeuge verboten.
 
 Rhein-km 154.86 bestehenden Signalanlage rheinaufwärts rotes Licht gezeigt, ist die
 Einfahrt in den oberen Schleusenvorhafen Augst für alle Fahrzeuge verboten.
+
+10
+
+Geltung von rheinschifffahrtspolizeilichen Vorschriften
+auf der Rheinstrecke Basel-Rheinfelden. V des UVEK
+
 Art. 13
+
+747.224.211
 
 Fahrstrecke mit vorgeschriebenem Kurs im Oberwasserbereich
 der Schleuse Birsfelden
@@ -624,9 +666,11 @@ der Schleuse Birsfelden
 1 Bergfahrer haben nach der Ausfahrt aus der Schleuse Birsfelden bis Rhein-km
 
 162.00 die rechtsrheinische Fahrwasserseite zu halten.
+
 2 Der Beginn der Strecke mit vorgeschriebenem Kurs wird beim Oberhaupt der
 
-Schleuse Birsfelden durch das Schifffahrtszeichen B. 3a der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199333 angezeigt.
+Schleuse Birsfelden durch das Schifffahrtszeichen B. 3a der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199335 angezeigt.
+
 3 Das Ende der Strecke mit vorgeschriebenem Kurs wird rechtsrheinisch bei Rhein-
 
 km 162.00 durch das Schifffahrtszeichen E. 11 der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 angezeigt.
@@ -634,16 +678,6 @@ km 162.00 durch das Schifffahrtszeichen E. 11 der Anlage 7 der Rheinschifffahrts
 
 Rhein-km 154.86 bestehenden Signalanlage rheinaufwärts rotes Licht gezeigt, ist die
 Einfahrt in den oberen Schleusenvorhafen Augst für alle Fahrzeuge verboten.
-
-33
-
-10
-
-SR 747.224.111
-
-Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden
-
-747.224.211
 
 5 Die Absätze 1 und 4 gelten nicht für Bergfahrer, die innerhalb der Kranbereiche
 
@@ -656,37 +690,57 @@ der Schleuse Augst
 1 Bergfahrer haben nach der Ausfahrt aus der Schleuse Augst bis Rhein-km 154.46
 
 (Fähre Herten–Kaiseraugst) die rechtsrheinische Fahrwasserseite zu halten.
+
 2 Der Beginn der Strecke mit vorgeschriebenem Kurs wird beim Oberhaupt der
 
-Schleuse Augst durch das Schifffahrtszeichen B. 3a der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199334 angezeigt.
+Schleuse Augst durch das Schifffahrtszeichen B. 3a der Anlage 7 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199336 angezeigt.
+
 3 Das Ende der Strecke mit vorgeschriebenem Kurs wird rechtsrheinisch bei Rhein-
 
 km 154.46 (Fähre-Steiger) durch das Schifffahrtszeichen E. 11 der Anlage 7 der
-Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199335 angezeigt.
+Rheinschifffahrtspolizeiverordnung vom 1. Dezember 199337 angezeigt.
 Art. 15
 
 Schleusenbetriebszeit
 
 1 Die Schleusen Birsfelden und Augst werden von 05.00 bis 21.00 Uhr betrieben.
-2 Fahrzeuge, die bei Ablauf der Betriebszeit schleusungsbereit in den Schleusen-
+2 Fahrzeuge, die bei Ablauf der Betriebszeit schleusungsbereit in den Schleusenvor-
 
-vorhäfen Birsfelden liegen, werden jeweils noch geschleust.
+häfen Birsfelden liegen, werden jeweils noch geschleust.
+
 3 In die Schleusenvorhäfen Birsfelden dürfen nur Fahrzeuge einfahren, die beabsich-
 
 tigen, die Schleuse unter Einhaltung ihres Schleusenranges zu durchfahren.
+
 4 Berg- und Talfahrer müssen ihre ungefähre Ankunftszeit dem Schleusenmeister
 
 mitteilen.
+
+35
+36
+37
+
+SR 747.224.111
+SR 747.224.111
+SR 747.224.111
+
+11
+
+747.224.211
 Art. 16
+
+Schifffahrt
 
 Schleusung ausserhalb der Schleusenbetriebszeit
 
 1 Sollen Fahrzeuge ausserhalb der Schleusenbetriebszeit geschleust werden, sind sie
 
 spätestens bis 19.00 Uhr beim Schleusenmeister anzumelden.
+
 2 Die Anmeldung wird hinfällig, wenn der angegebene Zeitpunkt um mehr als eine
 
 halbe Stunde überschritten wird.
+
 3 Wird die Fahrt zu einer angemeldeten Schleusung nicht angetreten oder wird sie
 
 abgebrochen, ist die Anmeldung unverzüglich zurückzuziehen.
@@ -698,21 +752,10 @@ Stillliegen in den Schleusenvorhäfen
 
 mung des Schleusenmeisters anlegen oder stillliegen; die Weiterfahrt ist dem
 Schleusenmeister unter Angabe der Abfahrtszeit mitzuteilen.
+
 2 Innerhalb der Schleusenvorhäfen Augst ist das Anlegen und Stillliegen verboten.
 
 Von diesem Verbot ausgenommen sind:
-34
-35
-
-SR 747.224.111
-SR 747.224.111
-
-11
-
-747.224.211
-
-Schifffahrt
-
 a.
 
 Fahrgastschiffe, die fahrplanmässig die im Nahbereich der oberen Schleusenausfahrt gelegene Schiffsstation anlaufen;
@@ -726,9 +769,8 @@ c.
 
 Kleinfahrzeuge, welche die Kahnrampe im unteren Schleusenvorhafen benutzen.
 
-3 In den Schleusenvorhäfen Birsfelden und Augst darf der Maschinenantrieb festge-
+3 In den Schleusenvorhäfen Birsfelden und Augst darf der Maschinenantrieb festgemachter Fahrzeuge nicht benutzt werden.
 
-machter Fahrzeuge nicht benutzt werden.
 Art. 18
 
 Gesperrte Wasserflächen
@@ -749,7 +791,15 @@ Allgemeine Liegeplätze auf der Reede Birsfelden/Au
 
 Für Fahrzeuge, die keine Zeichen nach Paragraph 3.14 der Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 führen müssen, wird als Liegeplatz bestimmt:
 Liegeplatz «Kantine», am linken Ufer, von Rhein-km 160.73 bis Rhein-km 161.09.
+
+12
+
+Geltung von rheinschifffahrtspolizeilichen Vorschriften
+auf der Rheinstrecke Basel-Rheinfelden. V des UVEK
+
 Art. 21
+
+747.224.211
 
 Liegeplätze für Fahrzeuge, die bestimmte feuergefährliche Güter
 befördern
@@ -763,14 +813,7 @@ Belegen der Liegeplätze und Umschlagstellen
 
 Bei Pegelständen über 7.90 m am Pegel Basel-Rheinhalle dürfen auf der ganzen
 Ausdehnung der Reede höchstens drei Schiffe nebeneinander liegen.
-
-12
-
-Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden
-
 Art. 23
-
-747.224.211
 
 Belegen der Ölumschlaginseln bei Rhein-km 160.38 und
 Rhein-km 162.13, linkes Ufer
