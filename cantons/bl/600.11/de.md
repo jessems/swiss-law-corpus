@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "600.11"
 title: "Verordnung über die Kulturförderung"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/600.11/versions/1703/show_as_json"
+version: "2018-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/600.11/versions/2205/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4135"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Kulturförderung
 
 (Kulturförderverordnung, KFV)
 
-Vom 20.12.2016 (Stand 01.01.2017)
+Vom 20.12.2016 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>3</sup> Der Kurator oder die Kuratorin der Kunstsammlungen des Kantons ist Mitglied der Fachkommission Kunst von Amts wegen.
 
-<sup>4</sup> Die Fachkommission Kunst arbeitet nach einem von der Bildungs-, Kultur- und Sportdirektion erlassenen Pflichtenheft.
+<sup>4</sup> Aufgehoben. \*
 
 <sup>5</sup> Im Übrigen konstituiert sich die Fachkommission Kunst selbst.
 
@@ -137,9 +137,9 @@ beschliesst:
 
 <sup>3</sup> Sie stellt namens der Bildungs-, Kultur- und Sportdirektion Antrag bei sämtlichen Gesuchen im Bereich der zeitgenössischen Kultur- und Kunstförderung an den Swisslos-Fonds.
 
-###### § 10 Förderung von Kulturelles in Schulen
+###### § 10 Förderung von Vermittlung \*
 
-<sup>1</sup> Die Hauptabteilung kulturelles.bl des Amts für Kultur entscheidet über Gesuche aus dem Bereich Kulturelles in Schulen.
+<sup>1</sup> Die Hauptabteilung kulturelles.bl des Amts für Kultur entscheidet über Gesuche aus dem Bereich der Vermittlung. \*
 
 ###### § 11 Unterstützung von Co-Produktionen
 
@@ -256,6 +256,24 @@ beschliesst:
 - k. sie überwacht und betreut ihre Sammlungen hinsichtlich konservatorischer Aspekte;
 - l. sie begutachtet wissenschaftlich einzelne Sammlungsobjekte.
 
+# 6 Verlag des Kantons Basel-Landschaft \*
+
+###### § 20 \* Fachkommissionen
+
+<sup>1</sup> Im Zusammenhang mit der Publikationstätigkeit des Verlags des Kantons Basel-Landschaft bestehen folgende Fachkommissionen:
+
+- a. Fachkommission Baselbieter Heimatbuch;
+- b. Fachkommission Quellen und Forschungen;
+- c. Fachkommission Recht und Politik.
+
+<sup>2</sup> Die Fachkommissionen werden von der Vorsteherin oder dem Vorsteher der Bildungs-, Kultur- und Sportdirektion auf eine Amtsdauer von 4 Jahren gewählt.
+
+<sup>3</sup> Sie setzen sich aus 5-7 Mitgliedern zusammen.
+
+<sup>4</sup> Die Bildungs-, Kultur- und Sportdirektion erlässt Pflichtenhefte für die Fachkommissionen.
+
+<sup>5</sup> Im Übrigen konstituieren sich die Fachkommissionen selber.
+
 GS 2016.083
 
 # Änderungstabelle - Nach Beschlussdatum
@@ -263,12 +281,22 @@ GS 2016.083
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 20.12.2016 | 01.01.2017 | Erlass | Erstfassung | GS 2016.083 |
+| 20.03.2018 | 01.04.2018 | § 4 Abs. 4 | geändert | GS 2018.023 |
+| 20.03.2018 | 01.04.2018 | § 10 | Titel geändert | GS 2018.023 |
+| 20.03.2018 | 01.04.2018 | § 10 Abs. 1 | geändert | GS 2018.023 |
+| 20.03.2018 | 01.04.2018 | Titel 6 | eingefügt | GS 2018.023 |
+| 20.03.2018 | 01.04.2018 | § 20 | eingefügt | GS 2018.023 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 20.12.2016 | 01.01.2017 | Erstfassung | GS 2016.083 |
+| § 4 Abs. 4 | 20.03.2018 | 01.04.2018 | geändert | GS 2018.023 |
+| § 10 | 20.03.2018 | 01.04.2018 | Titel geändert | GS 2018.023 |
+| § 10 Abs. 1 | 20.03.2018 | 01.04.2018 | geändert | GS 2018.023 |
+| Titel 6 | 20.03.2018 | 01.04.2018 | eingefügt | GS 2018.023 |
+| § 20 | 20.03.2018 | 01.04.2018 | eingefügt | GS 2018.023 |
 
 [^1]: GS 2016.001, SGS 600
 [^2]: GS 36.0741, SGS149.61
