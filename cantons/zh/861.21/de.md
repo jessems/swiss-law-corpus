@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "861.21"
-title: "Verordnung über die Subventionen der Gebäudeversicherungsanstalt an den Brandschutz"
+title: "Verordnung über die Subventionen der Gebäudeversicherung an den Brandschutz"
 lang: "de"
-version: "2013-05-01"
-source: "https://zh.odat.ch/cc/861.21-080.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/861.21-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21811"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Subventionen der Gebäudeversicherungsanstalt an den Brandschutz (VSGB)[^1]
+Verordnung über die Subventionen der Gebäudeversicherung an den Brandschutz (VSGB)[^1]
 
 (vom 18. September 1991)[^2]
 
@@ -22,35 +22,33 @@ beschliesst:
 
 # I. Subventionen an die Brandverhütung[^4]
 
-###### § 1 Verbesserungen des Brandschutzes
+###### § 1[^1] Verbesserung des Brandschutzes
 
-Die Gebäudeversicherungsanstalt gewährt an die Erstellungskosten freiwillig erstellter, vorschriftsgemässer Brandschutzmassnahmen eine einmalige Subvention, sofern der Personen- oder Gebäudeschutz dadurch wesentlich verbessert wird und das Gebäude bei ihr versichert ist.
+Die Gebäudeversicherung (GVZ) kann an die Kosten freiwillig erstellter, vorschriftsgemässer Brandschutzmassnahmen eine einmalige Subvention gewähren, sofern der Personen- oder Gebäudeschutz dadurch wesentlich verbessert wird und das Gebäude bei ihr versichert ist.
 
 ###### § 2 Subventionsberechtigung und -ansätze
 
 <sup>1</sup> Subventionsberechtigt sind insbesondere die Errichtung von Brandmauern, Brandunterteilungen und Fluchtwegen sowie der Einbau von Brandmelde- und automatischen Löschanlagen.
 
-<sup>2</sup> Die Subventionen betragen 40% der Erstellungskosten.[^1]
+<sup>2</sup> Die Subventionen betragen 40% der Erstellungskosten.[^5]
 
-<sup>3</sup> Die Gebäudeversicherungsanstalt setzt die weiteren Bedingungen der Subventionsleistung fest.[^4]
+<sup>3</sup> Die GVZ setzt die weiteren Bedingungen der Subventionsleistung fest.[^1]
 
-###### § 3 Ausbildung, Aufklärung
+###### § 3[^1] Ausbildung, Aufklärung
 
-Die Gebäudeversicherungsanstalt trägt die Kosten für die Ausbildung der Gemeindefeuerpolizei und die Brandschutzaufklärung, soweit sie dabei mitwirkt. Sie kann die Ausbildung im Brandschutz allgemein unterstützen.
+Die GVZ trägt die Kosten für die Ausbildung der kommunalen Brandschutzbeauftragten und die Brandschutzaufklärung, soweit sie dabei mitwirkt. Sie kann die Ausbildung im Brandschutz allgemein unterstützen.
 
 # II. Subventionen an die Brandbekämpfung[^4]
 
 ## 1. Feuerwehrwesen
 
-###### § 4[^5] Subventionsempfänger und -ansätze – a. Gemeinden
+###### § 4[^6] Subventionsempfänger und -ansätze
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt gewährt den Gemeinden an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten.
+<sup>1</sup> Die GVZ gewährt den Gemeinden an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten.
 
-<sup>2</sup> Die Gebäudeversicherungsanstalt setzt die weiteren Bedingungen der Subventionsleistung fest.
+<sup>2</sup> Sie setzt die weiteren Bedingungen der Subventionsleistung fest.[^1]
 
-###### § 5[^6] b. Betriebsfeuerwehren, Betriebslöschzüge
-
-Die Gebäudeversicherungsanstalt gewährt den Betrieben, die eine anerkannte Betriebsfeuerwehr oder einen Betriebslöschzug unterhalten, an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten, sofern die zum Betrieb gehörenden Gebäude bei ihr versichert sind.
+###### § 5[^7]
 
 ###### § 6 Subventionsberechtigung
 
@@ -58,41 +56,37 @@ Die Gebäudeversicherungsanstalt gewährt den Betrieben, die eine anerkannte Bet
 
 <sup>2</sup> An Ausrüstungen, die über die Bedürfnisse der Feuerwehr hinausgehen oder unwirtschaftlich sind, werden keine Subventionen gewährt.
 
-<sup>3</sup> Bei Auflösung einer Betriebsfeuerwehr oder eines Betriebslöschzuges sind früher ausgerichtete Subventionen an Bauten unter Berücksichtigung einer ordentlichen Amortisation zurückzuerstatten. Subventionierte Ausrüstungen gehen vollumfänglich ins Eigentum der Gebäudeversicherungsanstalt über.[^6]
+<sup>3</sup> Bei Auflösung einer Betriebsfeuerwehr oder eines Betriebslöschzuges sind früher ausgerichtete Subventionen an Bauten unter Berücksichtigung einer ordentlichen Amortisation zurückzuerstatten. Subventionierte Ausrüstungen gehen vollumfänglich ins Eigentum der GVZ über.[^1]
 
-§§ 7 und 8.[^7]
+§§ 7 und 8.[^8]
 
 ## 2. Feuerlöschwesen
 
-###### § 9[^8] Subventionsempfänger – a. Grundsatz
+###### § 9[^1] Zuständigkeiten
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt beschafft auf eigene Kosten für die Gemeinden, Wasserversorgungsgenossenschaften und -korporationen sowie Private die Überflurhydranten. Werden die Hydranten nicht durch sie beschafft, kann die Gebäudeversicherungsanstalt Pauschalabgeltungen pro Hydrant ausrichten.
+<sup>1</sup> Die Gemeinden, Wasserversorgungsgenossenschaften und -korporationen, Private und die Flughafen Zürich AG sind zuständig für den Unterhalt und die Kontrollwartung der Hydranten auf ihrem Gebiet.
 
-<sup>2</sup> Die Gebäudeversicherungsanstalt ist für die Kontrollwartung besorgt.
+<sup>2</sup> Die GVZ erlässt Richtlinien für die Ausführung der Löschwasserversorgung.
 
-<sup>3</sup> Der Unterhalt der Hydranten erfolgt durch die Gemeinden.
+###### § 10[^9][^10] Subventionen
 
-<sup>4</sup> Auf Antrag der Hydranteneigentümer kann die Kontrollwartung oder der Unterhalt an Dritte übertragen werden.
+<sup>1</sup> Die GVZ kann den Gemeinden, Wasserversorgungsgenossenschaften und -korporationen sowie Privaten pauschale Beiträge an die Kontrollwartung und den Unterhalt der Überflurhydranten sowie an besondere der Löschwasserversorgung dienende Einrichtungen wie Druckerhöhungsanlagen, Bodentanks und Entnahmevorrichtungen gewähren.
 
-###### § 10[^9]
+<sup>2</sup> Den Städten Zürich und Winterthur kann die GVZ zusätzlich pauschale Beiträge an die Kontrollwartung und den Unterhalt der Unterflurhydranten gewähren. Dies gilt ebenso für die Flughafen Zürich AG hinsichtlich der Unterflurhydranten auf ihrem Gebiet, die dem Personen- und Gebäudeschutz dienen.
 
-§§ 11–13.[^10]
+<sup>3</sup> Die GVZ erlässt Richtlinien für die weiteren Bedingungen der Subventionsleistung.
+
+§§ 11–13.[^11]
 
 # III. Gemeinsame Bestimmungen
 
-###### § 14[^4] Gesuchstellung – a. Brandverhütung
+###### § 14[^1] Gesuchstellung
 
-Das Verfahren zur Ausrichtung von Subventionen richtet sich nach dem entsprechenden Reglement der Gebäudeversicherungsanstalt.
+Das Verfahren für die Ausrichtung von Subventionen richtet sich nach den entsprechenden Reglementen der GVZ.
 
-###### § 15 b. Feuerwehrwesen
+###### § 15[^7]
 
-<sup>1</sup> Gesuche um Subventionen an die Ausrüstungen und Bauten für Gemeinde- und Betriebsfeuerwehren sowie Betriebslöschzüge sind an die Gebäudeversicherungsanstalt zu richten.[^6]
-
-<sup>2</sup> Dem Gesuch ist ein gültiger Kreditbeschluss des zuständigen Organs und ein detaillierter Kostenvoranschlag beizulegen, bei Bauvorhaben ausserdem Baubeschrieb, Projekt- und Situationspläne.
-
-<sup>3</sup> Die Ausrichtung der Subventionen erfolgt nach Eingang der Abrechnung unter Beilage der Belege.
-
-§§ 16 und 17.[^10]
+§§ 16 und 17.[^11]
 
 ###### § 18 Kürzung und Verweigerung von Subventionen
 
@@ -106,9 +100,9 @@ Bei Zweckentfremdung, vorzeitiger Veräusserung bzw. Untergang von Bauten oder A
 
 Bauzinsen, Versicherungsprämien, Anschluss- und allgemeine Gebühren, Provisorien, Reparaturen und Unterhaltsarbeiten sind nicht subventionsberechtigt.
 
-###### § 20a[^11] Verweisung
+###### § 20a[^12] Verweisung
 
-Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. April 1990[^12] sinngemäss anwendbar.
+Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. April 1990[^13] sinngemäss anwendbar.
 
 # IV. Schlussbestimmung
 
@@ -118,15 +112,18 @@ Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. Ap
 
 <sup>2</sup> Die Verordnung über die Beitragsleistungen an den Brandschutz vom 2. Dezember 1981 wird auf den gleichen Zeitpunkt aufgehoben.
 
-[^1]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 147; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
+[^1]: Fassung gemäss RRB vom 13. Dezember 2017 (OS 73, 148; ABl 2017-12-22). In Kraft seit 1. April 2018.
 [^2]: OS 51, 805.
 [^3]: LS 861.1.
 [^4]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
-[^5]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 907; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^6]: Fassung gemäss RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
-[^7]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
-[^8]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
+[^5]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 147; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
+[^6]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 907; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^7]: Aufgehoben durch RRB vom 13. Dezember 2017 (OS 73, 148; ABl 2017-12-22). In Kraft seit 1. April 2018.
+[^8]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
 [^9]: Aufgehoben durch RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
-[^10]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
-[^11]: Eingefügt durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
-[^12]: LS 132.2.
+[^10]: Eingefügt durch RRB vom 13. Dezember 2017 (OS 73, 148; ABl 2017-12-22). In Kraft seit 1. April 2018.
+[^11]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
+[^12]: Eingefügt durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
+[^13]: LS 132.2.
+[^14]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
+[^15]: Fassung gemäss RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
