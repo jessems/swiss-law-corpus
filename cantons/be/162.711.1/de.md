@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.711.1"
 title: "Organisationsreglement der Staatsanwaltschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132812/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/132817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23659"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 162.711.1
 
 Organisationsreglement der Staatsanwaltschaft (OrR StAw)
-vom 15.10.2010 (Stand 01.01.2011)
+vom 15.10.2010 (Stand 01.04.2018)
 
 Die Generalstaatsanwaltschaft des Kantons Bern,
 gestützt auf Artikel 12 des Gesetzes vom 11. Juni 2009 über die Organisation
@@ -122,7 +122,9 @@ das Strafbefehls- und das dezentrale Rechnungswesen,
 Spezialistinnen und Spezialisten für Stabsfunktionen,
 Spezialistinnen und Spezialisten für die Unterstützung von
 Strafuntersuchungen, darunter Revisorinnen und Revisoren sowie Übersetzerinnen und Übersetzer,
-Spezialistinnen und Spezialisten für die Persönlichkeits- und Umfeldabklärungen sowie den Vollzug der Urteile in Jugendstrafsachen, darunter Sozialarbeiterinnen und Sozialarbeiter sowie Sozialpädagoginnen und Sozialpädagogen,
+Spezialistinnen und Spezialisten für die Persönlichkeits- und Umfeldabklärungen sowie den Vollzug der Urteile in Jugendstrafsachen, darunter
+Sozialarbeiterinnen und Sozialarbeiter sowie Sozialpädagoginnen und
+Sozialpädagogen,
 
 3
 f
@@ -133,14 +135,15 @@ Praktikantinnen und Praktikanten,
 Lernende.
 
 Art. 5
-Teilzeitstellen für Staatsanwältinnen und Staatsanwälte
+Teilzeitstellen und Jobsharing *
 1
-Die Generalstaatsanwältin oder der Generalstaatsanwalt kann Stellen von
-Staatsanwältinnen und Staatsanwälten in Teilzeitstellen mit einem Beschäftigungsgrad von mindestens 50 Prozent aufteilen.
+Bei Neuanstellungen von Staatsanwältinnen und Staatsanwälten beträgt der
+Beschäftigungsgrad mindestens 80 Prozent. Vorbehalten bleibt ein Beschäftigungsgrad von mindestens 60 Prozent nach Geburt oder Adoption gemäss Artikel 60c der Personalverordnung vom 18. Mai 2005 (PV) 1). Ausnahmen sind
+nur aus triftigen Gründen möglich. *
 2
 
-Die leitenden Staatsanwältinnen und Staatsanwälte können Stellen von nichtjuristischem Personal in Teilzeitstellen mit einem Beschäftigungsgrad von in
-der Regel mindestens 50 Prozent aufteilen.
+Der Beschäftigungsgrad bei Teilzeitstellen der übrigen Mitarbeiterinnen und
+Mitarbeiter beträgt mindestens 50 Prozent. Ein Beschäftigungsgrad von weniger als 50 Prozent ist nur im Jobsharing möglich. *
 
 2 Führungsinstrumente
 Art. 6
@@ -166,7 +169,15 @@ Fachliche Unterstützung
 Die Mitarbeiterinnen und Mitarbeiter aller Stufen haben Anspruch auf fachliche Unterstützung durch ihre Vorgesetzten.
 2
 
+1)
+
 Die Vorgesetzten bieten diese Unterstützung auch von sich aus an.
+
+BSG 153.011.1
+
+162.711.1
+
+4
 
 Art. 10
 Mitarbeitergespräche
@@ -175,10 +186,6 @@ Die oder der Vorgesetzte führt mit jeder Staatsanwältin und jedem Staatsanwalt
 2
 
 Im Übrigen richten sich die Mitarbeitergespräche nach der Personalgesetzgebung und nach den Geschäftsreglementen der Staatsanwaltschaften.
-
-162.711.1
-
-4
 
 3 Generalstaatsanwaltschaft
 Art. 11
@@ -214,12 +221,22 @@ und Sekretäre
 1
 Die Generalstaatsanwältin oder der Generalstaatsanwalt ernennt nach Bedarf
 a
-
-der Generalstaatsanwaltschaft zugeordnete Staatsanwältinnen und
-Staatsanwälte,
 b
+
+der Generalstaatsanwaltschaft zugeordnete
+Staatsanwälte,
 juristische Sekretärinnen und Sekretäre.
+
+Staatsanwältinnen
+
+und
+
+5
+
+162.711.1
+
 2
+
 Diese unterstützen die Generalstaatsanwaltschaft in der Vertretung der Anklage vor Ober- und Bundesgericht und in ihnen besonders zugeordneten Fachbereichen.
 Art. 14
 Stab
@@ -227,22 +244,18 @@ Stab
 Die Generalstaatsanwaltschaft unterhält einen Stab für
 a
 b
+c
 
 Personalfragen,
 Finanzen, Controlling und Logistik,
-
-5
-c
+Informatik.
 2
-
+Der Stab
 a
 b
 c
 d
 
-162.711.1
-Informatik.
-Der Stab
 berät die Generalstaatsanwältin oder den Generalstaatsanwalt,
 unterstützt die leitenden Staatsanwältinnen oder die leitenden Staatsanwälte der regionalen und der kantonalen Staatsanwaltschaften,
 ist Ansprechpartner für alle Mitarbeiterinnen und Mitarbeiter,
@@ -281,6 +294,10 @@ Begleitung des Budgetprozesses und der Rechnungsablage,
 quantitative Beurteilung der Leistung der einzelnen Organisationseinheiten und ihrer Mitarbeiterinnen und Mitarbeiter (Controlling),
 Unterstützung bei der Bereitstellung von Räumen und Sachmitteln.
 
+162.711.1
+
+6
+
 Art. 17
 Informatik
 1
@@ -296,10 +313,6 @@ Unterstützung bei der Bereitstellung von Hard- und Software,
 Vergabe und Überwachung der Zugriffsberechtigungen,
 Bereitstellung von einheitlichen Dokumentvorlagen,
 Pflege des Internet- und des Intranetauftrittes.
-
-162.711.1
-
-6
 
 Art. 18
 Kanzlei
@@ -349,21 +362,21 @@ Die Generalstaatsanwaltschaft lädt wenigstens einmal jährlich alle Staatsanwä
 2
 
 a
+
+Die Tagung dient insbesondere
+der gegenseitigen Information,
+
+7
 b
 c
 d
 e
 
-Die Tagung dient insbesondere
-der gegenseitigen Information,
+162.711.1
 der Sicherstellung einer einheitlichen Praxis,
 der Diskussion von Fragen von allgemeinem Interesse,
 der Weiterbildung,
 der Pflege der Kollegialität.
-
-7
-
-162.711.1
 
 4 Regionale und kantonale Staatsanwaltschaften
 Art. 21
@@ -400,18 +413,18 @@ Grösse und Besonderheiten, insbesondere sprachlicher Art, eine, einen oder
 zwei Stellvertreterinnen oder Stellvertreter. Die Generalstaatsanwaltschaft ernennt diese nach Anhörung der Konferenz der regionalen oder der kantonalen
 Staatsanwältinnen und Staatsanwälte.
 2
-3
 
 Sie nehmen die Leitung im Verhinderungsfall wahr.
-
-Die leitende Staatsanwältin oder der leitende Staatsanwalt kann der Stellvertreterin oder dem Stellvertreter einzelne Geschäfts- oder Führungsbereiche
-übertragen. Handelt es sich dabei um die Handhabung von Führungsinstrumenten, erfolgt die Übertragung im Geschäftsreglement der regionalen oder
-der kantonalen Staatsanwaltschaft.
 
 162.711.1
 
 8
 
+3
+
+Die leitende Staatsanwältin oder der leitende Staatsanwalt kann der Stellvertreterin oder dem Stellvertreter einzelne Geschäfts- oder Führungsbereiche
+übertragen. Handelt es sich dabei um die Handhabung von Führungsinstrumenten, erfolgt die Übertragung im Geschäftsreglement der regionalen oder
+der kantonalen Staatsanwaltschaft.
 Art. 24
 Staatsanwältinnen und Staatsanwälte
 1
@@ -441,31 +454,31 @@ Mehrere Staatsanwältinnen und Staatsanwälte und mehrere Assistentinnen
 und Assistenten bilden zusammen eine Gruppe.
 2
 
-Sie behandeln innerhalb der Gruppe insbesondere
-
 a
 b
 c
+d
 
+Sie behandeln innerhalb der Gruppe insbesondere
 die gegenseitige Stellvertretung,
 die Planung von Abwesenheiten,
 Massnahmen für die Gewährleistung der gleichmässigen Belastung des
 Sekretariats durch die Staatsanwältinnen und Staatsanwälte,
-d
 Anträge an die leitende Staatsanwältin oder den leitenden Staatsanwalt
 betreffend die Umteilung von Geschäften innerhalb der Gruppe oder darüber hinaus.
+
+9
+
+162.711.1
+
 3
+
 Die leitende Staatsanwältin oder der leitende Staatsanwalt bestimmt auf Vorschlag der Gruppe eine Staatsanwältin oder einen Staatsanwalt als Ansprechperson für Fragen, welche für die Gruppe als solche von Interesse sind. Diese
 Person ist verantwortlich für die Mitarbeitergespräche mit den Assistentinnen
 und Assistenten.
 4
 
 In begründeten Fällen kann durch Reglement einer kantonalen oder einer regionalen Staatsanwaltschaft von diesen Regeln abgewichen werden.
-
-9
-
-162.711.1
-
 Art. 26
 Kanzleien der regionalen Staatsanwaltschaften
 1
@@ -511,21 +524,22 @@ und Assistenten zu einer Konferenz ein.
 2
 
 a
+
+Die Konferenz dient
+der gegenseitigen Information,
+
+162.711.1
 b
 c
 d
 
-Die Konferenz dient
-der gegenseitigen Information,
+10
+
 der Vorbereitung von Reglementen, Weisungen und Richtlinien für die
 betreffende Staatsanwaltschaft,
 der Aussprache, insbesondere über Verfahrensabläufe, Personaleinsatz
 und Arbeitslast,
 der Weiterbildung, insbesondere im Hinblick auf Neuerungen in der Gesetzgebung und Rechtsprechung.
-
-162.711.1
-
-10
 
 Art. 29
 Geschäftsreglement
@@ -575,17 +589,16 @@ die Rechte und Pflichten zur Weiterbildung,
 die Ausbildung der Lernenden,
 die Kompetenzen und Abläufe im Finanzbereich.
 
+11
+
+162.711.1
+
 6 Schlussbestimmungen
 Art. 31
 Aufhebung eines Erlasses
 1
 Das Reglement für die Staatsanwaltschaft des Kantons Bern vom 6. August
 1996 wird aufgehoben.
-
-11
-
-162.711.1
-
 Art. 32
 Inkrafttreten und Publikation
 1
@@ -606,18 +619,33 @@ Der Generalstaatsanwalt: Grädel
 Änderungstabelle - nach Beschluss
 Beschluss
 15.10.2010
+22.08.2017
+22.08.2017
+22.08.2017
 
 Inkrafttreten
 01.01.2011
+01.04.2018
+01.04.2018
+01.04.2018
 
 Element
 Erlass
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
 
 BAG-Fundstelle
 10-89
+18-018
+18-018
+18-018
 
 13
 
@@ -626,15 +654,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
 
 Beschluss
 15.10.2010
+22.08.2017
+22.08.2017
+22.08.2017
 
 Inkrafttreten
 01.01.2011
+01.04.2018
+01.04.2018
+01.04.2018
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
 
 BAG-Fundstelle
 10-89
+18-018
+18-018
+18-018
