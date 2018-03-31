@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/550.1-099.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/550.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -190,7 +190,7 @@ Wenn es zur Erfüllung polizeilicher Aufgaben notwendig ist, darf die Polizei pr
 
 <sup>4</sup> Die Beherbergungsbetriebe führen eine Gästekontrolle und stellen Meldescheine aus. Diese sind der Polizei zum Zweck der Identitätsfeststellung zur Verfügung zu stellen.[^10]
 
-<sup>5</sup> Die Polizei darf die zur Identifikation von Personen erforderlichen Angaben in den Meldescheinen der Gästekontrolle von Beherbergungsbetrieben zur Gefahrenabwehr, zur Strafverfolgung und zur Vollstreckung von Strafurteilen elektronisch abrufen sowie systematisch und automatisiert in den für die Fahndung bestimmten polizeilichen Systemen überprüfen. Der Regierungsrat regelt das Nähere.[^8]
+<sup>5</sup> Die Polizei darf die zur Identifikation von Personen erforderlichen Angaben in den Meldescheinen der Gästekontrolle von Beherbergungsbetrieben sowie in den Neuzuzugsmeldungen von Gemeinden zur Gefahrenabwehr, zur Strafverfolgung und zur Vollstreckung von Strafurteilen elektronisch abrufen sowie systematisch und automatisiert in den für die Fahndung bestimmten polizeilichen Systemen überprüfen. Der Regierungsrat regelt das Nähere.[^11]
 
 ###### § 22 Erkennungsdienstliche Massnahmen
 
@@ -230,11 +230,11 @@ Die Polizei darf eine Person in Gewahrsam nehmen, wenn
 
 <sup>2</sup> Sie gibt ihr Gelegenheit, eine Anwältin oder einen Anwalt zu bestellen, und, soweit dadurch der Zweck des polizeilichen Gewahrsams nicht gefährdet wird, eine Person ihres Vertrauens zu benachrichtigen. Ist die in Gewahrsam genommene Person dazu nicht in der Lage, hat die Polizei so schnell wie möglich Angehörige oder Familiengenossen zu benachrichtigen, soweit dies nicht dem mutmasslichen Willen der Person widerspricht.
 
-<sup>3</sup> Ist die Person minderjährig oder steht sie unter umfassender Beistandschaft, ist ohne Verzug eine für die elterliche Sorge, Obhut oder Vormundschaft oder für die Beistandschaft verantwortliche Person oder Stelle zu benachrichtigen.[^11]
+<sup>3</sup> Ist die Person minderjährig oder steht sie unter umfassender Beistandschaft, ist ohne Verzug eine für die elterliche Sorge, Obhut oder Vormundschaft oder für die Beistandschaft verantwortliche Person oder Stelle zu benachrichtigen.[^12]
 
 <sup>4</sup> Die Person muss mit den sie bewachenden Personen Kontakt aufnehmen können, wenn sie Hilfe benötigt.
 
-###### § 27[^12] Dauer, gerichtliche Überprüfung
+###### § 27[^13] Dauer, gerichtliche Überprüfung
 
 <sup>1</sup> Der Gewahrsam dauert bis zum Wegfall seines Grundes, längstens jedoch 24 Stunden. Die Rechtmässigkeit des Gewahrsams wird auf Gesuch der betroffenen Person durch die Haftrichterin oder den Haftrichter überprüft. Dem Begehren kommt keine aufschiebende Wirkung zu.
 
@@ -246,7 +246,7 @@ Die Polizei darf eine Person in Gewahrsam nehmen, wenn
 
 Auf Ersuchen der zuständigen Stelle führt die Polizei eine Person dieser Stelle vor oder einer anderen Stelle zu.
 
-###### § 29[^11] Zuführung von minderjährigen und unter umfassender Beistandschaft stehenden Personen
+###### § 29[^12] Zuführung von minderjährigen und unter umfassender Beistandschaft stehenden Personen
 
 <sup>1</sup> Die Polizei darf eine minderjährige oder unter umfassender Beistandschaft stehende Person in ihre Obhut nehmen, wenn sich die Person
 
@@ -259,7 +259,7 @@ Auf Ersuchen der zuständigen Stelle führt die Polizei eine Person dieser Stell
 
 ###### § 30 Transporte
 
-Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom 29. November 2004[^13].
+Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom 29. November 2004[^14].
 
 ###### § 31 Rückführung von ausreisepflichtigen Personen
 
@@ -329,11 +329,11 @@ Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Person
 
 <sup>4</sup> Für die Durchführung der verdeckten Vorermittlung sind im Übrigen Art. 151 und 287–298 StPO sinngemäss anwendbar, wobei an die Stelle der Staatsanwaltschaft das Polizeikommando tritt.
 
-###### § 32f[^8][^14]
+###### § 32f[^8][^15]
 
 ###### § 32g[^8] Verdeckte Registrierung
 
-Die Ausschreibung von Personen und Sachen zwecks verdeckter Registrierung im Sinne von Art. 33 und 34 der Verordnung vom 7. Mai 2008 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro[^15] ist zulässig.
+Die Ausschreibung von Personen und Sachen zwecks verdeckter Registrierung im Sinne von Art. 33 und 34 der Verordnung vom 7. Mai 2008 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro[^16] ist zulässig.
 
 ## G. Wegweisung und Fernhaltung von Personen[^8]
 
@@ -355,7 +355,7 @@ Die Polizei darf eine Person von einem Ort wegweisen oder für längstens 24 Stu
 
 <sup>3</sup> Die Verfügung legt die Dauer und den räumlichen Geltungsbereich der Massnahme fest.
 
-<sup>4</sup> In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommen keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni 2006[^16].
+<sup>4</sup> In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommen keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni 2006[^17].
 
 ## H.[^6] Durchsuchung
 
@@ -503,15 +503,15 @@ Die Polizei darf Tiere sowie Fahrzeuge und andere Gegenstände von einem Ort fer
 
 ###### § 48 Rechtsschutz und Schadenersatz
 
-<sup>1</sup> Die Gemeinden schützen die Angehörigen und Hilfskräfte ihrer Polizeien im Sinne von § 32 des Personalgesetzes vom 27. September 1998[^17].
+<sup>1</sup> Die Gemeinden schützen die Angehörigen und Hilfskräfte ihrer Polizeien im Sinne von § 32 des Personalgesetzes vom 27. September 1998[^18].
 
-<sup>2</sup> Erleiden Angehörige oder Hilfskräfte einer kommunalen Polizei im Zusammenhang mit der Dienstausübung einen Schaden, so stehen ihnen wenigstens jene Rechtsansprüche zu, über welche die Angehörigen und Hilfskräfte der Kantonspolizei gemäss § 42 lit. b des Personalgesetzes[^17] verfügen.
+<sup>2</sup> Erleiden Angehörige oder Hilfskräfte einer kommunalen Polizei im Zusammenhang mit der Dienstausübung einen Schaden, so stehen ihnen wenigstens jene Rechtsansprüche zu, über welche die Angehörigen und Hilfskräfte der Kantonspolizei gemäss § 42 lit. b des Personalgesetzes[^18] verfügen.
 
-<sup>3</sup> Hat die amtliche Tätigkeit zu ausserkantonalen Einsätzen entsandter kantonaler oder kommunaler Angehöriger der Polizei oder Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss § 28 des Haftungsgesetzes vom 14. September 1969[^18] wie bei Einsätzen im Kanton Zürich schadlos gehalten.
+<sup>3</sup> Hat die amtliche Tätigkeit zu ausserkantonalen Einsätzen entsandter kantonaler oder kommunaler Angehöriger der Polizei oder Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss § 28 des Haftungsgesetzes vom 14. September 1969[^19] wie bei Einsätzen im Kanton Zürich schadlos gehalten.
 
 # 6. Abschnitt: Private Alarmanlagen[^7]
 
-###### § 49[^19]
+###### § 49[^20]
 
 ###### § 50
 
@@ -521,7 +521,7 @@ Private Alarmanlagen, mit denen die Polizei direkt alarmiert werden kann, bedür
 
 ###### § 51[^6] Anwendung des IDG
 
-Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^20].
+Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^21].
 
 ###### § 51a[^8] Information
 
@@ -557,7 +557,7 @@ Ergreift die Polizei technische Überwachungsmassnahmen, trifft sie Vorkehrungen
 
 <sup>3</sup> Das System enthält Daten zu Personen und Sachverhalten, welche die Polizei im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben beschafft und bearbeitet hat.
 
-<sup>4</sup> Die Betreiber gewährleisten auf Gesuch weiteren kommunalen Polizeien den Zugriff auf das System, soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist, insbesondere bei Übernahme kriminalpolizeilicher Aufgaben gemäss § 20 POG[^13].
+<sup>4</sup> Die Betreiber gewährleisten auf Gesuch weiteren kommunalen Polizeien den Zugriff auf das System, soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist, insbesondere bei Übernahme kriminalpolizeilicher Aufgaben gemäss § 20 POG[^14].
 
 <sup>5</sup> Die Hauptverantwortung über den Daten- und Informationsbestand im Sinne von § 5 Abs. 1 IDG trägt die Kantonspolizei.
 
@@ -573,7 +573,7 @@ Ergreift die Polizei technische Überwachungsmassnahmen, trifft sie Vorkehrungen
 
 ###### § 54b[^8] ViCLAS-Datenbank
 
-<sup>1</sup> Die Polizei meldet der für den Justizvollzug zuständigen Direktion Personen, deren Ermittlungsdaten gemäss Art. 4 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^21] in die ViCLAS-Datenbank aufgenommen werden.
+<sup>1</sup> Die Polizei meldet der für den Justizvollzug zuständigen Direktion Personen, deren Ermittlungsdaten gemäss Art. 4 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^22] in die ViCLAS-Datenbank aufgenommen werden.
 
 <sup>2</sup> Diese Direktion teilt der Polizei den Vollzug von Freiheitsstrafen oder stationären Massnahmen gegenüber solchen Personen innert 14 Tagen nach Antritt der Freiheitsstrafe oder Beginn der Massnahme mit.
 
@@ -583,7 +583,7 @@ Ergreift die Polizei technische Überwachungsmassnahmen, trifft sie Vorkehrungen
 
 ###### § 55 Grundsatz
 
-Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes[^18].
+Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes[^19].
 
 ###### § 56 Schädigung aus rechtmässiger Tätigkeit
 
@@ -616,9 +616,9 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 - a. am Tier, am Fahrzeug oder am sonstigen Gegenstand berechtigt ist oder
 - b. die polizeiliche Massnahme verursacht hat.
 
-# 9. Abschnitt: Private Sicherheitsdienstleistungen[^22]
+# 9. Abschnitt: Private Sicherheitsdienstleistungen[^23]
 
-###### § 59a[^22] Begriff
+###### § 59a[^23] Begriff
 
 <sup>1</sup> Sicherheitsdienstleistungen umfassen die Tätigkeiten von Kontroll- und Aufsichtsdiensten, insbesondere
 
@@ -629,7 +629,7 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 
 <sup>2</sup> Nicht darunter fallen Kontroll-, Aufsichts- und Verkehrsdienste von untergeordneter Bedeutung, namentlich Ticketkontrollen, Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste.
 
-###### § 59c[^22] Bewilligungsvoraussetzungen
+###### § 59c[^23] Bewilligungsvoraussetzungen
 
 <sup>1</sup> Sicherheitsunternehmen wird die Bewilligung erteilt, wenn die gesuchstellende bzw. bei juristischen Personen die geschäftsführende Person nachweist, dass
 
@@ -646,7 +646,7 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 
 <sup>4</sup> Für die Behandlung der Bewilligungsgesuche sind kostendeckende Gebühren zu entrichten.
 
-###### § 59d[^22] Angestellte von Sicherheitsunternehmen
+###### § 59d[^23] Angestellte von Sicherheitsunternehmen
 
 Sicherheitsunternehmen dürfen für das Erbringen von Sicherheitsdienstleistungen nur Personen anstellen, die folgende Voraussetzungen erfüllen:
 
@@ -654,11 +654,11 @@ Sicherheitsunternehmen dürfen für das Erbringen von Sicherheitsdienstleistunge
 - b. Sie sind handlungsfähig.
 - c. Es erscheint keine Verurteilung wegen eines Verbrechens oder Vergehens in ihrem Strafregisterauszug für Privatpersonen.
 
-###### § 59e[^22] Aus- und Weiterbildung
+###### § 59e[^23] Aus- und Weiterbildung
 
 Die Sicherheitsunternehmen stellen sicher, dass die für sie tätigen Personen, die Sicherheitsdienstleistungen erbringen, über eine den Aufgaben entsprechende praktische und theoretische Ausbildung verfügen und sich regelmässig weiterbilden.
 
-###### § 59f[^22] Verhaltenspflichten der Sicherheitsunternehmen und ihrer Angestellten
+###### § 59f[^23] Verhaltenspflichten der Sicherheitsunternehmen und ihrer Angestellten
 
 Sicherheitsunternehmen und ihre Angestellten sind verpflichtet,
 
@@ -666,7 +666,7 @@ Sicherheitsunternehmen und ihre Angestellten sind verpflichtet,
 - b. über ihre Wahrnehmungen aus dem Bereich der Tätigkeit der Polizei Stillschweigen zu bewahren,
 - c. alles zu unterlassen, was zu ihrer Verwechslung mit Polizeiorganen führen oder die Erfüllung der Aufgabe der Polizei beeinträchtigen könnte.
 
-###### § 59g[^22] Sanktionen
+###### § 59g[^23] Sanktionen
 
 <sup>1</sup> Die Bewilligung wird befristet oder definitiv entzogen, wenn
 
@@ -681,11 +681,11 @@ Sicherheitsunternehmen und ihre Angestellten sind verpflichtet,
 
 <sup>3</sup> Erscheint ein Entzug gemäss Abs. 1 oder ein Berufsverbot gemäss Abs. 2 nicht als angemessen, kann eine Verwarnung ausgesprochen werden.
 
-###### § 59h[^22] Meldepflicht
+###### § 59h[^23] Meldepflicht
 
 Gerichts- und Verwaltungsbehörden melden der Bewilligungsbehörde Umstände, die zum Entzug der Bewilligung oder zu einem Berufsverbot führen können.
 
-###### § 59i[^22] Datenbearbeitung durch die Bewilligungsbehörde
+###### § 59i[^23] Datenbearbeitung durch die Bewilligungsbehörde
 
 <sup>1</sup> Die Bewilligungsbehörde ist befugt, zur Erfüllung ihrer Aufgaben Personendaten, einschliesslich besonderer Personendaten, zu bearbeiten.
 
@@ -693,7 +693,7 @@ Gerichts- und Verwaltungsbehörden melden der Bewilligungsbehörde Umstände, di
 
 <sup>3</sup> Sie kann den Sicherheitsunternehmen auf Ersuchen Auskunft erteilen, ob über die Person, die das Unternehmen anzustellen gedenkt, ein Berufsverbot verfügt wurde.
 
-###### § 59j[^22] Strafbestimmungen
+###### § 59j[^23] Strafbestimmungen
 
 <sup>1</sup> Mit Busse wird bestraft, wer
 
@@ -719,13 +719,13 @@ Gerichts- und Verwaltungsbehörden melden der Bewilligungsbehörde Umstände, di
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^18]: . . .[^23]
-- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^13]: . . .[^23]
+- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^19]: . . .[^24]
+- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^14]: . . .[^24]
 - c. Die
 
 # Strafprozessordnung
 
-vom 4. Mai 1919[^24]: . . .[^23]
+vom 4. Mai 1919[^25]: . . .[^24]
 
 [^1]: OS 64, 324.
 [^2]: Inkrafttreten: 1. Juli 2009.
@@ -737,17 +737,18 @@ vom 4. Mai 1919[^24]: . . .[^23]
 [^8]: Eingefügt durch G vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
 [^9]: SR 311.0.
 [^10]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
-[^11]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-[^12]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^13]: LS 551.1.
-[^14]: Aufgehoben durch Urteil des Bundesgerichts vom 1. Oktober 2014 (1C_653/ 2012) (OS 69, 476).
-[^15]: SR 362.0.
-[^16]: LS 351.
-[^17]: LS 177.10.
-[^18]: LS 170.1; heute: Haftungsgesetz.
-[^19]: Aufgehoben durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
-[^20]: LS 170.4.
-[^21]: LS 551.104.
-[^22]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
-[^23]: Text siehe OS 64, 324.
-[^24]: Aufgehoben.
+[^11]: Fassung gemäss G vom 24. Oktober 2016 (OS 73, 140; ABl 2016-01-29). In Kraft seit 1. April 2018.
+[^12]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^13]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^14]: LS 551.1.
+[^15]: Aufgehoben durch Urteil des Bundesgerichts vom 1. Oktober 2014 (1C_653/ 2012) (OS 69, 476).
+[^16]: SR 362.0.
+[^17]: LS 351.
+[^18]: LS 177.10.
+[^19]: LS 170.1; heute: Haftungsgesetz.
+[^20]: Aufgehoben durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
+[^21]: LS 170.4.
+[^22]: LS 551.104.
+[^23]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
+[^24]: Text siehe OS 64, 324.
+[^25]: Aufgehoben.
