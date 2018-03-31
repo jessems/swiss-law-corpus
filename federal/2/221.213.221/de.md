@@ -4,246 +4,161 @@ sr: "221.213.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/406_406_406"
 title: "Verordnung vom 11. Februar 1987 über die Bemessung des landwirtschaftlichen Pachtzinses (Pachtzinsverordnung, PZV)"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20080901-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20180401/de/xml/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20180401-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Bemessung
-des landwirtschaftlichen Pachtzinses
-
 221.213.221
 
-(Pachtzinsverordnung)
-vom 11. Februar 1987 (Stand am 1. September 2008)
+Verordnung<br>über die Bemessung <br>des landwirtschaftlichen Pachtzinses
+
+(Pachtzinsverordnung, PZV)[^1]
+
+vom 11. Februar 1987 (Stand am 1. April 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 36 Absatz 2 und 40 Absatz 1 des Bundesgesetzes
-vom 4. Oktober 19851 über die landwirtschaftliche Pacht (Gesetz),2
+
+gestützt auf die Artikel 36 Absatz 2 und 40 Absätze 1 und 3 des Bundesgesetzes vom 4. Oktober 1985[^2] über die landwirtschaftliche Pacht (LPG),[^3]
+
 verordnet:
 
-1. Abschnitt: Grundlagen
-Art. 13
-1 Für die Verzinsung des Ertragswertes gilt der Satz von 3,5 Prozent.4
-2 Ertragswert, Mietwert, Normalbedarf an Wohnraum, bereinigte Bodenpunktzahl
+# 1. Abschnitt: Grundlagen
 
-und Gesamtnutzungsdauer bestimmen sich nach der Verordnung vom 4. Oktober
-19935 über das bäuerliche Bodenrecht (VBB).
+###### Art. 1[^4]
 
-2. Abschnitt: Pachtzins für Gewerbe
-Art. 2
+<sup>1</sup> Für die Verzinsung des Ertragswertes gilt der Satz von 3,05 Prozent.[^5]
 
-Elemente des Pachtzinses
+<sup>2</sup> Ertragswert, Mietwert, Normalbedarf an Wohnraum, bereinigte Bodenpunktzahl und Gesamtnutzungsdauer bestimmen sich nach der Verordnung vom 4. Oktober 1993[^6] über das bäuerliche Bodenrecht (VBB).
 
-Der höchstzulässige Pachtzins für Gewerbe setzt sich aus der Verzinsung des
-Ertragswertes und der Abgeltung der Verpächterlasten zusammen.
-Art. 36
+# 2. Abschnitt: Pachtzins für Gewerbe
 
-Verzinsung
+###### Art. 2 Elemente des Pachtzinses
 
-Die Verzinsung beträgt 3,5 Prozent des Ertragswertes des Gewerbes unter Einschluss der Gebäude und allfälliger Dauerkulturen.
+Der höchstzulässige Pachtzins für Gewerbe setzt sich aus der Verzinsung des Ertragswertes und der Abgeltung der Verpächterlasten zusammen.
 
-AS 1987 406
-1
-SR 221.213.2
-2
-Fassung gemäss Ziff. I der V vom 13. Febr. 1991 (AS 1991 487).
-3
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Febr. 1996
-(AS 1995 5150).
-4
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3593).
-5
-SR 211.412.110
-6
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3593).
+###### Art. 3[^7] Verzinsung
 
-1
+Die Verzinsung beträgt 3,05 Prozent des Ertragswertes des Gewerbes unter Einschluss der Gebäude und allfälliger Dauerkulturen, einschliesslich der Grundinfrastruktur.
 
-221.213.221
-Art. 4
+###### Art. 4 Abgeltung der Verpächterlasten
 
-Ergänzungs- und Ausführungserlasse zum OR
+<sup>1</sup>
 
-Abgeltung der Verpächterlasten
+Die Abgeltung der Verpächterlasten setzt sich aus folgenden Elementen zusammen:
 
-1 Die Abgeltung der Verpächterlasten setzt sich zusammen aus:
+- a. Boden: 1,1 Prozent des Ertragswertes für Abschreibungen und Unterhalt;
+- b. Ökonomiegebäude und Grundinfrastruktur bei Dauerkulturen: 6,5 Prozent des Ertragswertes für Abschreibungen und 29 Prozent des Mietwertes für Unterhalt und Versicherungen;
+- c. Abschreibung auf Dauerkulturen, wenn die Erneuerung der Anlage dem Verpächter obliegt;
+- d. Betriebsleiterwohnung: 3,6 Prozent des Ertragswertes für Abschreibungen und 43 Prozent des Mietwertes für Unterhalt und Versicherungen.[^8]
 
-a.7 85 Prozent des Mietwertes der Gebäude;
-b.
+<sup>2</sup> Die Abschreibung auf Dauerkulturen entspricht dem Ertragswert der Anlage (ohne Boden) im ersten Vollertragsjahr bzw. zu Beginn der Vollertragsphase, geteilt durch die Gesamtnutzungsdauer in Jahren.
 
-der Abschreibung auf Dauerkulturen (wie Reben und Obstanlagen), wenn
-die Erneuerung der Anlage dem Verpächter obliegt.
+###### Art. 5[^9] Zins für zusätzliche Wohnungen
 
-2 Die Abschreibung auf Dauerkulturen entspricht dem Ertragswert der Anlage (ohne
+Der Pachtzins für zusätzliche Wohnungen zur Betriebsleiterwohnung entspricht dem effektiv erzielbaren Mietzins ohne Nebenkosten.
 
-Boden) im ersten Vollertragsjahr bzw. zu Beginn der Vollertragsphase, geteilt durch
-die Gesamtnutzungsdauer in Jahren.
-Art. 5
+# 3. Abschnitt: Pachtzins für einzelne Grundstücke
 
-Pachtzins für zusätzlichen Wohnraum
-
-Der Pachtzins für Wohnraum, der den landwirtschaftlichen Normalbedarf übersteigt,
-entspricht dem effektiv erzielbaren Mietzins ohne Nebenkosten.
-
-3. Abschnitt: Pachtzins für einzelne Grundstücke
-Art. 6
-
-Elemente des Pachtzinses
+###### Art. 6 Elemente des Pachtzinses
 
 Der höchstzulässige Pachtzins für einzelne Grundstücke setzt sich zusammen aus:
-a.
 
-dem Pachtzins für den Boden (Art. 7 und 8);
+- a. dem Pachtzins für den Boden (Art. 7 und 8);
+- b. dem Pachtzins für die Anlagen von Dauerkulturen (Art. 9);
+- c. dem Pachtzins für Gebäude (Art. 10).
 
-b.
+###### Art. 7 Pachtzins für Boden (ohne Rebboden und Sömmerungsweiden)
 
-dem Pachtzins für die Anlagen von Dauerkulturen (Art. 9);
+<sup>1</sup> Der höchstzulässige Pachtzins für Boden setzt sich zusammen aus dem Basispachtzins, bereinigt aufgrund der örtlichen Verhältnisse, und allfälligen betriebsbezogenen Zuschlägen.
 
-c.
+<sup>2</sup> Der Basispachtzins umfasst die Verzinsung, die Abgeltung der Verpächterlasten und einen Zuschlag für allgemeine Vorteile der Zupacht (Art. 38 Abs. 1 LPG). Er beträgt 7 Prozent des Bodenertragswertes der Verkehrslage 4 gemäss Anhang VBB[^10].[^11]
 
-dem Pachtzins für Gebäude (Art. 10).
+<sup>3</sup> Die kantonale Bewilligungsbehörde kann den Basispachtzins um bis zu 15 Prozent vermindern oder erhöhen, um den besonderen örtlichen Verhältnissen, das heisst den in einem Gebiet oder Gebietsabschnitt vorherrschenden Betriebsstrukturen oder Bewirtschaftungsverhältnissen, Rechnung zu tragen. Der so festgelegte Abzug oder Zuschlag gilt für jede Pachtzinsfestsetzung im betreffenden Gebiet oder Gebietsabschnitt.
 
-Art. 7
+<sup>4</sup>
 
-Pachtzins für Boden (ohne Rebboden und Sömmerungsweiden)
+Zum Pachtzins nach den Absätzen 2 und 3 sind betriebsbezogene Zuschläge von je höchstens 15 Prozent zulässig (Art. 38 Abs. 2 LPG), wenn das Grundstück:
 
-1 Der höchstzulässige Pachtzins für Boden setzt sich zusammen aus dem Basispacht-
+- a. dem Pächter eine bessere Arrondierung seines Betriebes ermöglicht;
+- b. für den Betrieb des Pächters günstig liegt, insbesondere wenn die Wegdistanz und die Höhendifferenz zwischen Betrieb und Grundstück gering sind.
 
-zins, bereinigt aufgrund der örtlichen Verhältnisse, und allfälligen betriebsbezogenen Zuschlägen.
-2 Der Basispachtzins umfasst die Verzinsung, die Abgeltung der Verpächterlasten
+###### Art. 8[^12] Pachtzins für Rebboden
 
-und einen Zuschlag für allgemeine Vorteile der Zupacht (Art. 38 Abs. 1 des Gesetzes). Er beträgt 9 Prozent des Bodenertragswertes der Verkehrslage 4 gemäss
-Anhang VBB8.9
-3 Die kantonale Bewilligungsbehörde kann den Basispachtzins um bis zu 15 Prozent
+Der höchstzulässige Pachtzins für Rebboden setzt sich zusammen aus dem Basispachtzins von 5,2 Prozent des Bodenertragswertes, bereinigt aufgrund der örtlichen Verhältnisse im Sinne von Artikel 7 Absatz 3, und allfälligen betriebsbezogenen Zuschlägen im Sinne von Artikel 7 Absatz 4.
 
-vermindern oder erhöhen, um den besonderen örtlichen Verhältnissen, das heisst den
-in einem Gebiet oder Gebietsabschnitt vorherrschenden Betriebsstrukturen oder
-Bewirtschaftungsverhältnissen, Rechnung zu tragen. Der so festgelegte Abzug oder
-Zuschlag gilt für jede Pachtzinsfestsetzung im betreffenden Gebiet oder Gebietsabschnitt.
-7
-8
-9
+###### Art. 9[^13] Pachtzins für Dauerkulturen
 
-2
+<sup>1</sup> Der höchstzulässige Pachtzins für Dauerkulturen auf einzelnen Grundstücken setzt sich zusammen aus dem Pachtzins für den Boden (Art. 7 bzw. 8) und dem Pachtzins für die Anlage einschliesslich der Grundinfrastruktur.
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 303).
-SR 211.412.110
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 303).
+<sup>2</sup>
 
-Landwirtschaftlicher Pachtzins
+Der Pachtzins für die Anlage setzt sich zusammen aus:
 
-221.213.221
+- a. der Verzinsung: Sie beträgt in der Regel 3,05 Prozent des durchschnittlichen Ertragswertes der Dauerkultur; als durchschnittlicher Ertragswert gelten 50−55 Prozent des Ertragswertes im ersten Vollertragsjahr bzw. zu Beginn der Vollertragsphase;
+- b. der Abschreibung nach Artikel 4 Absatz 2, wenn die Erneuerung der Anlage dem Verpächter obliegt.
 
-4 Zum Pachtzins nach den Absätzen 2 und 3 sind betriebsbezogene Zuschläge von je
+<sup>3</sup> Der höchstzulässige Pachtzins für die Grundinfrastruktur berechnet sich nach den Artikeln 3 und 4 Absatz 1 Buchstabe b.
 
-höchstens 15 Prozent zulässig (Art. 38 Abs. 2 des Gesetzes), wenn das Grundstück:
-a.
+###### Art. 10[^14] Pachtzins für Gebäude
 
-dem Pächter eine bessere Arrondierung seines Betriebes ermöglicht;
+<sup>1</sup> Der höchstzulässige Pachtzins für Ökonomiegebäude auf einzelnen Grundstücken berechnet sich nach den Artikeln 3 und 4 Absatz 1 Buchstabe b.
 
-b.
+<sup>2</sup> Der Pachtzins für Wohnungen entspricht dem effektiv erzielbaren Mietzins ohne Nebenkosten.
 
-für den Betrieb des Pächters günstig liegt, insbesondere wenn die Wegdistanz und die Höhendifferenz zwischen Betrieb und Grundstück gering sind.
+###### Art. 11[^15] Pachtzins für Sömmerungsbetriebe
 
-Art. 810
+<sup>1</sup>
 
-Pachtzins für Rebboden
+Der höchstzulässige Pachtzins für Sömmerungsbetriebe setzt sich zusammen aus:
 
-Der höchstzulässige Pachtzins für Rebboden setzt sich zusammen aus dem Basispachtzins von 6,5 Prozent des Bodenertragswertes, bereinigt aufgrund der örtlichen
-Verhältnisse im Sinne von Artikel 7 Absatz 3, und allfälligen betriebsbezogenen
-Zuschlägen im Sinne von Artikel 7 Absatz 4.
-Art. 9
+- a. dem Pachtzins für die Weiden;
+- b. dem Pachtzins für die Ökonomiegebäude und die Einrichtungen;
+- c. dem Pachtzins für den Wohnraum.
 
-Pachtzins für Dauerkulturen
+<sup>2</sup> Der Pachtzins für die Weiden setzt sich zusammen aus dem Basispachtzins von 6,5 Prozent des Ertragswertes der Weiden, bereinigt aufgrund der örtlichen Verhältnisse im Sinne von Artikel 7 Absatz 3, und allfälligen betriebsbezogenen Zuschlägen im Sinne von Artikel 7 Absatz 4.
 
-1 Der höchstzulässige Pachtzins für Dauerkulturen (wie Reben und Obstanlagen) auf
+<sup>3</sup> Der Pachtzins für die Ökonomiegebäude und die Einrichtungen berechnet sich nach Artikel 10 Absatz 1 und der Pachtzins für den Wohnraum nach den Artikeln 3 und 4 Absatz 1 Buchstabe d.
 
-einzelnen Grundstücken setzt sich zusammen aus dem Pachtzins für den Boden
-(Art. 7 bzw. 8) und dem Pachtzins für die Anlage.
-2 Der Pachtzins für die Anlage setzt sich zusammen aus:
+# 4. Abschnitt: Besondere Verhältnisse
 
-a.11 der Verzinsung: sie beträgt in der Regel 4 Prozent des durchschnittlichen
-Ertragswertes der Anlage während der Gesamtnutzungsdauer; als durchschnittlicher Ertragswert gelten 50–55 Prozent des Ertragswertes im ersten
-Vollertragsjahr bzw. zu Beginn der Vollertragsphase;
-b.
+###### Art. 12 Pachtzinsreduktion bei Mehrleistung des Pächters
 
-Art. 10
+Übernimmt der Pächter durch Vereinbarung Nebenleistungen wie Unterhaltspflichten, die über das gesetzliche Mass hinausgehen, so ist die im höchstzulässigen Pachtzins eingeschlossene Abgeltung der Verpächterlasten anteilmässig herabzusetzen. Bei Gebäuden auf einzelnen Grundstücken (Art. 10) darf sich der höchstzulässige Pachtzins deswegen um höchstens 50 Prozent vermindern.
 
-der Abschreibung nach Artikel 4 Absatz 2, wenn die Erneuerung der Anlage
-dem Verpächter obliegt.
-Pachtzins für Gebäude
+###### Art. 13 Zuschlag für längere Pachtdauer
 
-Der höchstzulässige Pachtzins für Gebäude auf einzelnen Grundstücken entspricht
-dem Mietwert des Gebäudes.
-Art. 11
+Verabreden die Parteien eine Fortsetzungsdauer, welche die gesetzliche Fortsetzungsdauer um mindestens drei Jahre übersteigt, so ist für die ganze Fortsetzungsdauer ein Zuschlag von 15 Prozent zum Pachtzins nach den Artikeln 2–12 zulässig (Art. 41 LPG).
 
-Pachtzins für Sömmerungsweiden
+###### Art. 14 Ausnahmeregelung bei ausserordentlichen Verhältnissen
 
-1 Der höchstzulässige Pachtzins für Sömmerungsweiden setzt sich zusammen aus:
+Ist die Berechnung des Pachtzinses nach den Artikeln 2–12 nicht möglich, weil allgemeine Grundlagen für die Schätzung des Ertragswertes fehlen oder führt diese Berechnung in Anbetracht der besondern sachlichen Verhältnisse zu einem unbilligen Ergebnis, so kann der Pachtzins anders berechnet bzw. der berechnete Pachtzins angemessen erhöht oder vermindert werden. Die Grundsätze nach den Artikeln 36–40 LPG bleiben in jedem Fall anwendbar.
 
-10
-11
+# 5. Abschnitt: Schlussbestimmungen[^16]
 
-a.
+###### Art. 14a[^17] Übergangsbestimmung zur Änderung vom 31. Januar 2018
 
-dem Pachtzins für den Boden;
+Für bestehende Pachtverhältnisse landwirtschaftlicher Gewerbe erhöht sich der Pachtzins gegenüber demjenigen vor dem Inkrafttreten um maximal 20 Prozent pro Jahr, bis der zulässige Pachtzins nach Artikel 42 LPG erreicht ist.
 
-b.
+###### Art. 15 Inkrafttreten[^18]
 
-dem Pachtzins für die Gebäude (Art. 10).
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 303).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 303).
-
-3
-
-221.213.221
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-2 Der Pachtzins für den Boden setzt sich zusammen aus dem Basispachtzins von
-
-6,5 Prozent des Bodenertragswertes, bereinigt aufgrund der örtlichen Verhältnisse
-im Sinne von Artikel 7 Absatz 3, und allfälligen betriebsbezogenen Zuschlägen im
-Sinne von Artikel 7 Absatz 4.12
-
-4. Abschnitt: Besondere Verhältnisse
-Art. 12
-
-Pachtzinsreduktion bei Mehrleistung des Pächters
-
-Übernimmt der Pächter durch Vereinbarung Nebenleistungen wie Unterhaltspflichten, die über das gesetzliche Mass hinausgehen, so ist die im höchstzulässigen
-Pachtzins eingeschlossene Abgeltung der Verpächterlasten anteilmässig herabzusetzen. Bei Gebäuden auf einzelnen Grundstücken (Art. 10) darf sich der höchstzulässige Pachtzins deswegen um höchstens 50 Prozent vermindern.
-Art. 13
-
-Zuschlag für längere Pachtdauer
-
-Verabreden die Parteien eine Fortsetzungsdauer, welche die gesetzliche Fortsetzungsdauer um mindestens drei Jahre übersteigt, so ist für die ganze Fortsetzungsdauer ein Zuschlag von 15 Prozent zum Pachtzins nach den Artikeln 2–12 zulässig
-(Art. 41 des Gesetzes).
-Art. 14
-
-Ausnahmeregelung bei ausserordentlichen Verhältnissen
-
-Ist die Berechnung des Pachtzinses nach den Artikeln 2–12 nicht möglich, weil allgemeine Grundlagen für die Schätzung des Ertragswertes fehlen oder führt diese
-Berechnung in Anbetracht der besondern sachlichen Verhältnisse zu einem unbilligen Ergebnis, so kann der Pachtzins anders berechnet bzw. der berechnete Pachtzins
-angemessen erhöht oder vermindert werden. Die Grundsätze nach den Artikeln 36–
-40 des Gesetzes bleiben in jedem Fall anwendbar.
-
-5. Abschnitt: Inkrafttreten
-Art. 15
 Diese Verordnung tritt am 25. Februar 1987 in Kraft.
 
-12
-
-4
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 303).
+[^1]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^2]: SR 221.213.2
+[^3]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^4]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Febr. 1996 (AS 1995 5150).
+[^5]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^6]: SR 211.412.110
+[^7]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^8]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^9]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^10]: SR 211.412.110
+[^11]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^12]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^13]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^14]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^15]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^16]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^17]: Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
+[^18]: Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. April 2018 (AS 2018 1003).
