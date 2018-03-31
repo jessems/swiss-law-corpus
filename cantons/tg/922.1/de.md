@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/91030/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/214231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18334"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 922.1
 
 Gesetz über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel
-vom 13. Mai 1992 (Stand 1. Januar 2016)
+Säugetiere und Vögel (JG)
+vom 13. Mai 1992 (Stand 1. April 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -21,8 +21,8 @@ Geltungsbereich
 1 Die Jagd und der Schutz wildlebender Säugetiere und Vögel richten sich unter Vorbehalt des Bundesrechtes nach diesem Gesetz.
 § 2
 Grundsätze
-1 Der Kanton beteiligt die Munizipalgemeinden an der wirtschaftlichen Nutzung der
-Jagd.
+1 Der Kanton beteiligt die Politischen Gemeinden an der wirtschaftlichen Nutzung
+der Jagd. *
 2 Die Gemeinden verleihen das Jagdrecht nach den Grundsätzen der Revierpacht.
 § 3
 Schätzungskommission
@@ -34,59 +34,71 @@ der Jäger und der Landwirtschaft an. Sie werden durch den Regierungsrat gewähl
 2. Jagdreviere
 § 4
 Einteilung
-1 Das Gebiet einer Munizipalgemeinde bildet in der Regel ein Jagdrevier.
-2 Gemeinden mit kleiner Fläche können zu einem Jagdrevier zusammengelegt werden. Grosse Gemeinden können in mehrere Jagdreviere aufgeteilt werden. Die Fläche eines Reviers soll in der Regel 500 Hektaren nicht unterschreiten.
+1 Das Gebiet einer Politischen Gemeinde bildet in der Regel ein Jagdrevier. *
+2 Gemeinden mit kleiner Fläche können zu einem Jagdrevier zusammengelegt werden. Grosse Gemeinden können in mehrere Jagdreviere aufgeteilt werden. Die Grösse eines Reviers darf in der Regel 500 Hektaren Gesamtfläche und 100 Hektaren
+Waldfläche nicht unterschreiten. *
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 922.1
-
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
-
 § 5
+
+JG
+
 Reviergrenze
-1 Vor jeder Verpachtung werden die Grenzen der Reviere auf Antrag der Schätzungskommission durch das Departement festgelegt. Es ist auf gute jagdliche Bewirtschaftsbarkeit zu achten.
-2 Jagdpächter und Gemeinden können zur Erzielung jagdlich befriedigender Reviergrenzen Vereinbarungen abschliessen, die der Genehmigung durch das Departement
-bedürfen. Kommt eine Vereinbarung nicht zustande, kann das Departement um
-einen endgültigen Entscheid angegangen werden.
+
+Vor jeder Verpachtung werden die Grenzen der Reviere auf Antrag der Schätzungskommission nach jagdlichen und wildbiologischen Grundsätzen durch das Departement festgelegt. Es ist auf gute jagdliche Bewirtschaftbarkeit zu achten. *
+2 Jagdgesellschaften und Gemeinden können zur Erzielung jagdlich befriedigender
+Reviergrenzen Vereinbarungen abschliessen, die der Genehmigung durch das Departement bedürfen. Kommt eine Vereinbarung nicht zustande, entscheidet das Departement endgültig. *
+1
+
 § 6
 Schätzung, Zahl der Pächter
 1 Vor jeder Verpachtung werden der Wert der Reviere sowie die Mindest- und
-Höchstzahl der Pächter auf Antrag der Schätzungskommission durch das Departement festgelegt. In besonderen Fällen kann das Departement während der Pachtdauer den Pachtzins und die Zahl der Pächter erhöhen oder herabsetzen.
+Höchstzahl der Pächter auf Antrag der Schätzungskommission durch das Departement festgelegt. Bei wesentlichen und dauerhaften Veränderungen der Revierverhältnisse oder des Wildbestands kann das Departement während der Pachtdauer
+nach Anhören der Schätzungskommission den Pachtzins und die Zahl der Pächter
+anpassen. *
 2 Bei der Schätzung der Reviere sind insbesondere die Reviergrösse, der Anteil und
 die Gliederung des Waldes, die Standortbedingungen für das Wild, die Nutzungsmöglichkeiten für die Jagd, der Verlauf der Reviergrenze, die Besiedlung, die Verkehrsverhältnisse, die Lärmeinwirkungen und weitere Störfaktoren sowie die Kosten
 der Massnahmen zur Verhütung von Wildschäden zu berücksichtigen.
-3 Bei der Festlegung der Pächterzahlen sind insbesondere die Reviergrösse, der Anteil und die Gliederung des Waldes sowie die Nutzungsmöglichkeiten für die Jagd zu
-berücksichtigen.
+3 Bei der Festlegung der Pächterzahlen sind insbesondere die Reviergrösse, der Anteil und die Gliederung des Waldes sowie die Nutzungsmöglichkeiten für die Jagd
+zu berücksichtigen.
 
 3. Verpachtung der Reviere
 § 7
 Pachtdauer
-1 Die Munizipalgemeinden verpachten die Jagdreviere für die Dauer von acht Jahren
-an eine Jagdgesellschaft. Das Departement erstellt den Normalpachtvertrag.
-2 Das Pachtjahr beginnt am 1. April.
+1 Die Politischen Gemeinden verpachten die Jagdreviere für die Dauer von acht
+Jahren an eine Jagdgesellschaft. Das Departement erstellt den Normalpachtvertrag. *
+2 Das Pacht- oder Jagdjahr entspricht dem Kalenderjahr. *
+§ 7a *
+Rechtsform und Haftung der Jagdgesellschaft
+1 Die Jagdgesellschaft bildet eine einfache Gesellschaft oder einen Verein.
+2 Für Verpflichtungen der Jagdgesellschaft gegenüber Kanton und Gemeinden haften
+die Mitglieder unabhängig von der Gesellschaftsform solidarisch.
+3 Die Jagdgesellschaft bezeichnet einen Vertreter gegenüber Behörden und Privaten.
+
+2
+
+922.1
+
+JG
+
 § 8
+
 Ausscheiden, Ersatz, Aufnahme von Pächtern
-1 Scheidet während der Pachtdauer ein Mitglied einer Jagdgesellschaft aus oder wird
+
+Scheidet während der Pachtdauer ein Mitglied einer Jagdgesellschaft aus oder wird
 ihm die Jagdbewilligung entzogen, setzen die übrigen Mitglieder das Pachtverhältnis
 fort.
 2 Die Jagdgesellschaft ist berechtigt, ausgeschiedene Pächter zu ersetzen, bei Kantonseinwohnern jedoch nur durch Kantonseinwohner.
 3 Sie kann auch, falls die Höchstzahl der Pächter nicht erreicht ist, neue Mitglieder
 aufnehmen.
-
-2
-
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
-
-922.1
-
-Ersatz und Neuaufnahme von Pächtern erfolgen für den Rest der Pachtdauer.
-Erhebt die Gemeinde Einwendungen gegen die Jagdberechtigung eines Pächters,
+4 Ersatz und Neuaufnahme von Pächtern erfolgen für den Rest der Pachtdauer.
+5 Erhebt die Gemeinde Einwendungen gegen die Jagdberechtigung eines Pächters,
 entscheidet das Departement.
-4
-5
+1
 
 § 9
 Unterpacht, Einschränkungen
@@ -96,21 +108,31 @@ sind nicht gestattet.
 § 10
 Voraussetzungen für Pächter, Beteiligung
 1 Um ein Jagdrevier kann sich nur bewerben, wer jagdberechtigt ist.
-2 Niemand darf an mehr als zwei thurgauischen Jagdrevieren beteiligt sein. Als Beteiligung gilt die Tätigkeit als Pächter oder Jagdaufseher.
+2 Niemand darf an mehr als zwei thurgauischen Jagdrevieren beteiligt sein. Als Be teiligung gilt die Tätigkeit als Pächter oder Jagdaufseher.
 § 11
 Vergabe
 1 Bewirbt sich für ein Revier nur eine Jagdgesellschaft, wird dieses durch die
 Gemeinde nach dem Wert gemäss § 6 verpachtet.
-2 Bewerben sich mehrere Jagdgesellschaften um das gleiche Revier, hat in erster Linie die Gesellschaft mit der grössten Zahl von Kantonseinwohnern Anspruch auf den
-Zuschlag, sodann jene mit der grösseren Zahl von Pächtern und schliesslich diejeni ge mit der grösseren Zahl bisheriger Pächter. Einem Kantonseinwohner ist gleichgestellt, wer während mindestens drei Pachtperioden als Pächter eines thurgauischen
-Reviers eingetragen war. Als bisherig gilt, wer in den letzten zwei Jahren der ablau fenden Pachtdauer als Pächter eingetragen war.
-3 Ist nach der Regelung gemäss Absatz 2 eine Vergabe nicht möglich, entscheidet die
+2 Bewerben sich mehrere Jagdgesellschaften um das gleiche Revier, hat in erster Linie die Gesellschaft mit der grössten Zahl von Kantonseinwohnern Anspruch auf
+den Zuschlag, sodann jene mit der grösseren Zahl von Pächtern und schliesslich diejenige mit der grösseren Zahl bisheriger Pächter. Einem Kantonseinwohner ist
+gleichgestellt, wer während mindestens drei Pachtperioden als Pächter eines thurgauischen Reviers eingetragen war. Als bisherig gilt, wer in den letzten zwei Jahren
+der ablaufenden Pachtdauer als Pächter eingetragen war.
+3 Ist nach der Regelung gemäss Abs. 2 eine Vergabe nicht möglich, entscheidet die
 Gemeinde, ob die Vergabe nach Ermessen oder durch Los erfolgt.
 § 12
 Pachtzins
-1 Der Pachtzins ist jährlich im voraus an die Gemeinde zu entrichten.
-2 Ein Drittel des Pachtzinses steht der Gemeinde und zwei Drittel stehen dem Kanton
+1 Der Pachtzins ist jährlich im Voraus an die Gemeinde zu entrichten. *
+
+3
+
+922.1
+
+JG
+
+Ein Drittel des Pachtzinses steht der Gemeinde und zwei Drittel stehen dem Kanton
 zu. *
+2
+
 § 13
 Erlöschen der Pacht
 1 Die Pacht eines Jagdreviers erlischt:
@@ -120,23 +142,16 @@ mit Ablauf der Pachtdauer;
 bei Nichtbezahlung des Pachtzinses;
 3.
 wenn die Mindestzahl der Pächter während mehr als sechs Monaten unterschritten wird;
-
-3
-
-922.1
-
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
-
 4.
-
 wenn ein ordnungsgemässer Jagdbetrieb oder die erforderliche Hege nicht
 gewährleistet sind.
-2 In den Fällen gemäss Ziffern 2, 3 und 4 ist die Jagdgesellschaft vorgängig zu mah nen.
+2 In den Fällen gemäss Ziff. 2 bis Ziff. 4 ist die Jagdgesellschaft vorgängig zu mahnen.
 
 4. Jagd
 § 14
 Jagdbare Tiere, Schonzeiten
-1 Für die Arten jagdbarer Tiere und deren Schonzeiten gilt Artikel 5 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel 1).
+1 Für die Arten jagdbarer Tiere und deren Schonzeiten gelten das Bundesgesetz über
+die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG) 1) sowie die Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSV) 2). *
 2 Abweichungen regelt der Regierungsrat.
 § 15
 Jagdberechtigung
@@ -150,55 +165,79 @@ keine Gefahr für die Sicherheit bilden,
 4.
 in den letzten fünf Jahren nicht wegen schwerer oder wiederholter Verstösse
 gegen jagdrechtliche Bestimmungen bestraft worden sind,
-5.
-die Jägerprüfung abgelegt haben.
+5. * eine Jägerprüfung abgelegt haben,
+6. * einen periodischen Nachweis der Treffsicherheit erbringen können. Der Regierungsrat regelt die Einzelheiten.
 2 Ist eine dieser Voraussetzungen nicht mehr gegeben, wird die Jagdberechtigung
 durch das Departement entzogen.
-§ 16
-Jagdberechtigung ohne Prüfung
-1 Ohne Prüfung sind jagdberechtigt:
-1.
-Personen, welche beim Inkrafttreten dieses Gesetzes Pächter oder Jagdaufseher eines thurgauischen Reviers sind;
-2.
-Jägerprüfungskandidaten in der Zeit zwischen bestandener Vorprüfung und
-Prüfungsende an höchstens fünf Tagen pro Jahr;
-3.
-Jagdgäste, die in einem anderen Kanton oder im Ausland jagdberechtigt sind,
-jedoch keine anerkannte Jägerprüfung bestanden haben, an höchstens fünf Tagen pro Jahr.
-§ 17
-Jagdkarten
-1 Die Jagdkarte bildet den Ausweis über die Jagdberechtigung und die Zulassung zur
-Jagd.
+
 1)
+2)
 
 4
 
 SR 922.0
-
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
+SR 922.01
 
 922.1
 
-Jagdkarten werden für ein Jahr, bei Jagdgästen auch für einzelne Tage ausgestellt.
-Der Regierungsrat legt die Höhe der Gebühren fest. Diese fallen an den Kanton.
-2
+JG
 
+§ 16
+
+Jagdberechtigung ohne Prüfung
+
+Ohne Prüfung sind jagdberechtigt:
+1.
+Personen, welche beim Inkrafttreten dieses Gesetzes Pächter oder Jagdaufseher eines thurgauischen Reviers sind;
+2. * kantonale und ausserkantonale Jägerprüfungskandidaten in der Zeit zwischen
+bestandener Schiessprüfung und Prüfungsende an höchstens fünf Tagen pro
+Jahr;
+3.
+Jagdgäste, die in einem anderen Kanton oder im Ausland jagdberechtigt sind,
+jedoch keine anerkannte Jägerprüfung bestanden haben, an höchstens fünf Tagen pro Jahr.
+1
+
+§ 17
+Jagdkarten
+1 Die Jagdkarte bildet den Ausweis über die Jagdberechtigung und die Zulassung zur
+Jagd.
+2 Jagdkarten werden für ein Jahr oder eine Pachtdauer ausgestellt, bei Jagdgästen
+auch für einzelne Tage. Der Regierungsrat legt die Höhe der Gebühren fest. Diese
+fallen an den Kanton. *
+3 Der Regierungsrat kann Jagdkarten anderer Kantone anerkennen. *
+4 Pächter und Jagdaufseher haben eine Jahresjagdkarte oder eine Jagdkarte für die
+ganze Pachtdauer zu lösen. *
 § 18
 Jägerprüfung
-1 Bewerber um eine Jagdkarte haben sich durch eine Prüfung über hinreichende Fähigkeiten zur Jagd und entsprechende Fachkenntnisse auszuweisen. Zur Prüfung
-wird nur zugelassen, wer die Voraussetzungen der Jagdberechtigung gemäss
-§ 15 Absatz 1 Ziffern 1 bis 4 erfüllt.
-2 Der Regierungsrat regelt im übrigen die Prüfung durch Verordnung 1).
+1 Bewerber um eine Jagdkarte mit Wohnsitz im Kanton Thurgau haben sich grundsätzlich durch die kantonale Prüfung über hinreichende Fähigkeiten zur Jagd und
+entsprechende Fachkenntnisse auszuweisen. Zur Prüfung wird nur zugelassen, wer
+die Voraussetzungen der Jagdberechtigung gemäss § 15 Abs. 1 Ziff. 1 bis Ziff. 4 erfüllt. *
+2 Der Regierungsrat regelt im Übrigen die Prüfung durch Verordnung 1). *
 3 Das Departement kann gleichwertige Ausweise über Jägerprüfungen anderer
 Kantone oder des Auslandes anerkennen.
 § 19
 Jagdbetrieb
-1 Jagdgäste dürfen nur in Begleitung eines Pächters oder eines Jagdaufsehers jagen.
-2 Der Regierungsrat erlässt weitere Vorschriften über den Jagdbetrieb, insbesondere
+1 Jagdgäste dürfen nur mit Zustimmung eines Pächters oder eines Jagdaufsehers jagen. *
+1bis Jagdberechtigte Mitarbeiter der für die Jagd zuständigen Fachstelle können mit
+Zustimmung der Pächter oder der Jagdaufseher kranke oder verletzte geschützte Tiere erlegen sowie behördlich angeordnete Abschüsse von geschützten Tieren ausführen. *
+1)
+
+RB 922.13
+
+5
+
+922.1
+
+JG
+
+Der Regierungsrat erlässt weitere Vorschriften über den Jagdbetrieb, insbesondere
 über die zulässigen Waffen, Munitionsarten und Hilfsmittel.
+2
+
 § 20
 Jagdverbot an Ruhetagen und während der Nacht
-1 An öffentlichen Ruhetagen und in der Nacht ist die Jagd untersagt. Der Regierungsrat kann Ausnahmen vom Nachtjagdverbot festlegen.
+1 An öffentlichen Ruhetagen und in der Nacht ist die Jagd grundsätzlich untersagt.
+Der Regierungsrat legt Ausnahmen vom Nachtjagdverbot oder Jagdverbot an Ruhetagen fest. *
 2 Das Verfolgen oder Erlegen kranker oder verletzter Tiere ist jederzeit zulässig.
 § 21
 Weitere Einschränkungen
@@ -218,117 +257,149 @@ auf allseitig eingefriedeten Grundstücken ausserhalb des Waldes.
 3 Vor der Errichtung von Ansitzbauten sind die Grundbesitzer zu orientieren.
 § 22
 Jagdhunde
-1 Jeder Jagdgesellschaft muss ein zur Nachsuche geeigneter Jagdhund zur Verfügung
-stehen.
-1)
+1 Auf beschossenes oder verletztes Wild, das nicht beigebracht werden kann, ist eine
+fach- und zeitgerechte Nachsuche mit einem auf Schweiss geprüften Hund durchzuführen. *
+2 Der Regierungsrat erlässt Vorschriften über die für die Jagd zugelassenen Hunde
+und deren Einsatz.
+3 Die Baujagd ist grundsätzlich verboten. Das Departement kann aus besonderen
+Gründen Ausnahmen bewilligen. *
+§ 23
+Wildfolge, Fallwild
+1 Die Jagd ist innerhalb der Reviergrenzen auszuüben. Angeschossenes oder angefahrenes Wild gehört derjenigen Jagdgesellschaft, in deren Revier es verendet. Die
+Jagdgesellschaften benachbarter Reviere haben Abkommen über die Wildfolge zu
+treffen. Der Regierungsrat legt die Grundsätze fest. *
+2 Fallwild im Revier gehört der Jagdgesellschaft, ausserhalb der Reviergrenzen der
+Gemeinde. *
+3 Die für die Jagd zuständige Fachstelle kann den Besitz von toten geschützten Tieren geltend machen. *
 
-922.13
-
-5
+6
 
 922.1
 
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
+JG
 
-Der Regierungsrat erlässt Vorschriften über die für die Jagd zugelassenen Hunde
-und deren Einsatz.
-2
-
-§ 23
-Wildfolge, Fallwild
-1 Die Jagd ist innerhalb der Reviergrenzen auszuüben. Angeschossenes oder verendetes Wild gehört dem Pächter desjenigen Reviers, in welchem es niederfällt. Die
-Jagdgesellschaften benachbarter Reviere haben Abkommen über die Wildfolge zu
-treffen. Der Regierungsrat legt die Grundsätze fest.
-2 Fallwild im Revier gehört dem Pächter, ausserhalb der Reviergrenzen der Gemeinde.
 § 24
+
 Jagdstatistik
-1 Das Departement führt die Jagdstatistik. Die Pächter haben die erforderlichen Angaben zu machen.
+
+Die für die Jagd zuständige Fachstelle führt die Jagdstatistik. Die Jagdgesellschaften und Jagdaufseher haben die erforderlichen Angaben zu machen. *
+1
 
 5. Schutz
 § 25
-Vogelreservate, Jagdbanngebiete
-1 Die Gemeinde kann im Einvernehmen mit dem Departement dazu geeignetes Gelände als Vogelreservat erklären und nicht verpachtetes Gebiet als Jagdbanngebiet
-ausscheiden.
-2 Die Gemeinde sorgt in ihrem Jagdbanngebiet für die Wildhut.
+Vogelreservate, Wildtierschutzgebiete *
+1 Die Gemeinde kann im Einvernehmen mit dem Departement dazu geeignetes Gelände als Vogelreservat erklären und nicht verpachtetes Gebiet als Wildtierschutzgebiet ausscheiden. *
+2 Die Gemeinde sorgt in ihrem Wildtierschutzgebiet für die Wildhut. *
 § 26
 Weitere Schutzbestimmungen
-1 Der Regierungsrat kann nach Anhören der Gemeinden Vorschriften über den ausreichenden Schutz wildlebender Säugetiere und Vögel vor übermässiger Störung erlassen. Er kann Ruhezonen ausscheiden und andere Massnahmen anordnen.
+1 Der Regierungsrat kann nach Anhören der Gemeinden Vorschriften über den ausreichenden Schutz wildlebender Säugetiere und Vögel vor übermässiger Störung erlassen. Er kann Wildruhezonen ausscheiden und andere Massnahmen anordnen. *
 2 Werden Hunde bei der Verfolgung von Wild oder verwilderte Katzen im Wald
-angetroffen, können sie durch Organe der Jagdpolizei oder durch Revierpächter abgeschossen werden.
+angetroffen, können sie durch Organe der Jagdpolizei oder durch Mitglieder der
+Jagdgesellschaft abgeschossen werden. *
+3 Nicht in Gebrauch stehende Zäune in Wald und Flur, die für Wildtiere eine Verlet zungsgefahr darstellen, sind durch den Eigentümer zu entfernen. Kommt der Eigentümer dieser Verpflichtung nicht nach, setzt ihm die für die Jagd zuständige Fach stelle eine angemessene Frist zur Entfernung der Zäune an und droht ihm die Ersatzvornahme im Sinne von § 86 des Gesetzes über die Verwaltungsrechtspflege 1) an. *
+4 Revierpächter und Jagdaufseher sind verpflichtet, verletzte oder kranke Tiere während des ganzen Jahres zu erlegen. *
 § 27
 Information, Ausbildung
 1 Der Regierungsrat kann Massnahmen treffen, durch welche die Bevölkerung über
 die Lebensweise der wildlebenden Tiere, deren Bedürfnisse und deren Schutz orientiert wird.
-2 Er regelt die Weiterbildung der Jäger sowie die Aus- und Weiterbildung der Organe
-der Jagdpolizei.
+2 Er regelt die Aus- und Weiterbildung der Jäger und der Organe der Jagdpolizei. *
+§ 28
+Haltung jagdbarer sowie nicht einheimischer Tiere *
+1 Das Halten jagdbarer sowie nicht einheimischer Tiere gemäss JSV 2) bedarf einer
+kantonalen Bewilligung. *
+1)
+2)
 
-6
+RB 170.1
+SR 922.01
 
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
+7
 
 922.1
-
-§ 28
-Haltung jagdbarer Tiere
-1 Das Halten jagdbarer Tiere bedarf einer kantonalen Bewilligung.
 § 29
+
+JG
+
 Beiträge
-1 Der Kanton kann Beiträge an Organisationen des Natur-, Wild- oder Vogelschutzes
+
+Der Kanton kann Beiträge an Organisationen des Natur-, Wild- oder Vogelschutzes
 sowie an Wildforschungsprojekte leisten.
+1
 
 6. Wildschaden
 § 30
 Bestandesregulierung
-1 Die Pächter haben für die Erhaltung eines gesunden und den örtlichen Verhältnissen angepassten Wildbestandes zu sorgen.
-2 Das Departement kann Wildzählungen anordnen. Die Pächter, Jagdaufseher und
-Förster haben mitzuwirken.
-3 Das Departement kann Abschusszahlen vorschreiben oder das Füttern von Wild
-verbieten.
+1 Die Jagdgesellschaften haben für die Erhaltung eines gesunden und den örtlichen
+Verhältnissen angepassten Wildbestandes zu sorgen. *
+2 Das Departement kann Wildzählungen anordnen. Die Jagdgesellschaften, Jagdaufseher und Revierförster haben mitzuwirken. *
+3 Das Departement kann Abschusszahlen vorschreiben. *
+4 Das Departement kann das Füttern von Wildtieren verbieten. *
 § 31
 Selbsthilfemassnahmen
-1 Grundbesitzer dürfen Füchse oder Marder, die sie bedrohen oder schädigen, in Gebäuden, Räumen und in deren allernächster Umgebung erlegen, soweit nicht die öffentliche Ordnung oder die Sicherheit von Personen oder Sachen gefährdet werden.
-2 Stare, Wacholderdrosseln und Amseln, welche zur Zeit der Frucht- und Beerenreife
-in die Weinberge und Obstanlagen einfallen, sowie Sperlinge, Ringeltauben, Türkentauben, verwilderte Haustauben, Rabenkrähen oder Nebelkrähen, welche das Saatgut
-oder Getreide schädigen, dürfen von den Grundbesitzern an Ort und Stelle abgeschossen werden.
+1 Grundbesitzer dürfen Füchse, Steinmarder, Krähen oder verwilderte Haustauben,
+die sie bedrohen oder schädigen, in Gebäuden, Räumen und in deren allernächster
+Umgebung erlegen oder fangen, soweit nicht die öffentliche Ordnung oder die Sicherheit von Personen oder Sachen gefährdet werden. *
+2 Stare und Amseln, welche zur Zeit der Frucht- und Beerenreife in die Weinberge
+und Obstanlagen einfallen, sowie Ringeltauben, Türkentauben, verwilderte Haustauben, Rabenkrähen, Saatkrähen oder Nebelkrähen, welche die landwirtschaftlichen
+Kulturen schädigen, dürfen von den Grundbesitzern an Ort und Stelle abgeschossen
+werden. *
 3 Die Grundbesitzer sind befugt, Jagdberechtigte mit der Ausübung des Selbsthilferechtes zu beauftragen.
-4 Der Abschuss darf nur mit den für die Jagd zulässigen Waffen erfolgen.
-5 Das erlegte Wild gehört im Revier dem Pächter, ausserhalb der Reviergrenzen der
-Gemeinde.
+4 Der Fang oder Abschuss darf nur mit den für die Jagd zulässigen Fallen oder Waf fen erfolgen. *
+5 Das erlegte Wild gehört im Revier der Jagdgesellschaft, ausserhalb der Reviergrenzen der Gemeinde. *
+6 Bei der Ausübung von Selbsthilfemassnahmen sind die jeweiligen Schonzeiten einzuhalten. *
 § 32
 Schutz von Wald, landwirtschaftlichen Kulturen oder Nutztieren
 1 Grundbesitzer sind verpflichtet, zum Schutz ihrer Wälder, landwirtschaftlichen
 Kulturen oder Nutztiere die zumutbaren Massnahmen zu treffen. Vor der Errichtung
 von Zäunen im Wald ist die Jagdgesellschaft zu orientieren.
 
-7
+8
 
 922.1
 
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
+JG
 
-An die Kosten notwendiger und geeigneter Schutzmassnahmen hat die Gemeinde
-einen angemessenen Beitrag zu leisten. Der Regierungsrat erlässt die erforderlichen
-Weisungen.
-3 Haben die Schutzvorkehren ihren Zweck erfüllt, sind sie zu entfernen.
+An die Kosten notwendiger und geeigneter Schutzmassnahmen hat die Gemeinde,
+zum Schutz vor Biberschäden der Kanton, einen angemessenen Beitrag zu leisten.
+Der Regierungsrat erlässt die erforderlichen Weisungen. *
+3 Haben die Schutzvorkehren ihren Zweck erfüllt, sind sie zu entfernen. Bei Nichtbefolgung gilt § 26 Abs. 3 sinngemäss. *
 2
 
 § 33
-Haftung der Pächter oder der Gemeinden
-1 Die Pächter haften solidarisch für den in ihrem Revier durch das jagdbare Wild an
-Wald, landwirtschaftlichen Kulturen oder Nutztieren angerichteten Schaden.
-2 Die Haftung entfällt für Schäden in Gebieten gemäss § 21 Absatz 2.
-3 Die Gemeinden haften für Wildschäden in den von der Jagd ausgenommenen Gebieten.
+Haftung der Jagdgesellschaften oder der Gemeinden *
+1 Die Mitglieder der Jagdgesellschaften haften solidarisch für den in ihrem Revier
+durch das jagdbare Wild an Wald, landwirtschaftlichen Kulturen oder Nutztieren
+angerichteten Schaden. *
+2 Die Haftung entfällt für Schäden in Gebieten gemäss § 21 Abs. 2.
+3 Die Gemeinden haften für Wildschäden in den gemäss § 25 von der Jagd ausge nommenen Gebieten. *
 § 34
 Haftung des Kantons
-1 Der Kanton haftet für Schäden, die durch geschützte Tiere gemäss Artikel 13 Absatz 4 des Bundesgesetzes1) oder durch Hirsche, Wildschweine oder Krähen verursacht werden.
-2 An den Aufwendungen für die von Hirschen, Wildschweinen oder Krähen verursachten Schäden hat sich die Jagdgesellschaft in der Regel mit einem Viertel zu be teiligen.
+1 Der Kanton haftet für Schäden an Wald, landwirtschaftlichen Kulturen, Nutztieren
+oder Infrastrukturanlagen, die durch geschützte Tiere gemäss Art. 13 Abs. 4 JSG1)
+oder durch Hirsche, Wildschweine, Dachse, Krähen oder durch kantonal geschützte
+Tierarten verursacht werden. *
+2 An den Aufwendungen für die von Hirschen, Wildschweinen oder Dachsen verursachten Schäden hat sich die Jagdgesellschaft in der Regel mit 15 Prozent zu beteiligen. *
 3 Der Kanton kann sich an der Deckung von Schäden, die von anderen geschützten
 Tieren verursacht werden, beteiligen.
+§ 34a * Kürzung der Entschädigung
+1 Werden keine zumutbaren Massnahmen zum Schutz der landwirtschaftlichen Kulturen und von Nutztieren getroffen, kann die Entschädigung für den verursachten
+Schaden gemäss § 33 oder § 34 gekürzt werden.
 § 35
 Schadenermittlung
 1 Wird zwischen dem Geschädigten und der Jagdgesellschaft keine Einigung erzielt,
 kann der Geschädigte die Beurteilung der Streitsache durch die Flurbehörde verlangen.
-2 Über Schadenersatzansprüche gemäss § 34 entscheidet des Departement.
+2 Über Schadenersatzansprüche gemäss § 34 entscheidet die für die Jagd zuständige
+Fachstelle. *
+
+1)
+
+SR 922.0
+
+9
+
+922.1
+
+JG
 
 7. Jagdaufsicht
 § 36
@@ -338,29 +409,17 @@ Jagdpolizei
 die Jagdaufseher;
 2.
 die Revierförster und die kantonalen Fischereiaufseher;
-3.
-die Kantonspolizei.
-
-1)
-
-8
-
-SR 922.0
-
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
-
-922.1
-
-In jedem Revier sind durch die Jagdgesellschaft ein bis zwei Jagdaufseher zu be zeichnen, die selber Pächter sein können. Sie müssen im Revier oder in dessen Nähe
-wohnen. Die Ernennung bedarf der Genehmigung durch das Departement.
+3. * die Kantonspolizei;
+4. * die Aufseher der eidgenössischen Wildtierschutzgebiete.
+2 In jedem Revier ist durch die Jagdgesellschaft mindestens ein Jagdaufseher zu bezeichnen, der selber Pächter sein kann. Dieser muss im Revier oder in dessen Nähe
+wohnen. Die Ernennung bedarf der Genehmigung durch die für die Jagd zuständige
+Fachstelle. *
 3 Der Gemeinde steht das Recht zu, gegen die Ernennung ungeeigneter Personen
-Einspruch zu erheben. Können sich Gemeinde und Pächter nicht einigen, entscheidet
-das Departement.
-4 Die Jagdaufseher müssen jagdberechtigt sein. Sie haben eine Jahresjagdkarte zu lösen.
+Einspruch zu erheben. Können sich Gemeinde und Jagdgesellschaft nicht einigen,
+entscheidet die für die Jagd zuständige Fachstelle. *
+4 Die Jagdaufseher müssen bei der Ernennung mindestens seit zwei Jahren jagdberechtigt sein. *
 5 Jagdaufseher, die sich als untauglich erweisen oder ihre Pflichten vernachlässigen,
-können durch das Departement abgesetzt werden.
-2
-
+können durch die für die Jagd zuständige Fachstelle abgesetzt werden. *
 § 37
 Aufgaben
 1 Die Organe der Jagdpolizei überwachen die Einhaltung der Vorschriften über die
@@ -368,16 +427,26 @@ Jagd. Sie sind befugt, Verdächtige anzuhalten und Ausweise oder den Inhalt von
 Fahrzeugen oder Behältnissen zu kontrollieren.
 2 Der Regierungsrat regelt die weiteren Befugnisse und Pflichten der Organe der
 Jagdpolizei.
+§ 37a * Kosten für Dienstleistungen
+1 Für Dienstleistungen der Aufsichtsorgane, Schweisshundeführer oder Jagdgesellschaften zugunsten Dritter, insbesondere für Einsätze bei Verkehrsunfällen mit Wild
+oder Nachsuchen auf verletztes Wild, kann vom Verursacher eine Entschädigung
+verlangt werden.
+2 Der Regierungsrat regelt die Einzelheiten.
+
+10
+
+922.1
+
+JG
 
 8. Straf- und Schlussbestimmungen
 § 38
 Strafbestimmungen
 1 Wer Vorschriften dieses Gesetzes oder von Ausführungsbestimmungen vorsätzlich
-verletzt, wird, soweit keine anderen Strafbestimmungen anwendbar sind, mit Haft
-oder Busse bestraft.
-2 Handelt der Täter fahrlässig, wird er mit Busse bestraft.
-3 Strafurteile, die in Anwendung dieses Gesetzes oder des Bundesgesetzes 1) ergehen,
-sind dem Departement mitzuteilen.
+oder fahrlässig verletzt, wird mit Busse bestraft, soweit keine anderen Strafbestimmungen anwendbar sind. *
+2 … *
+3 Strafurteile und Einstellungsverfügungen, die in Anwendung dieses Gesetzes oder
+des JSG1) ergehen, sind der für die Jagd zuständigen Fachstelle mitzuteilen. *
 § 39
 
 ...2)
@@ -393,14 +462,14 @@ Kraft3).
 
 SR 922.0
 Aufhebung bisherigen Rechtes, ABl. 1992, Seite 923.
-§§ 14 Abs. 2, 20, 25, 26 und 31 vom Bund genehmigt am 13. August 1992, in Kraft gesetzt
-auf den 1. Januar 1993.
+§ 14 Abs. 2, § 20, § 25, § 26 und § 31 vom Bund genehmigt am 13. August 1992, in Kraft
+gesetzt auf den 1. Januar 1993.
 
-9
+11
 
 922.1
 
-Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
+JG
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -415,17 +484,363 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+§ 2 Abs. 1
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7a
+§ 12 Abs. 1
 § 12 Abs. 2
+§ 14 Abs. 1
+§ 15 Abs. 1, 5.
+§ 15 Abs. 1, 6.
+§ 16 Abs. 1, 2.
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 17 Abs. 4
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 19 Abs. 1
+§ 19 Abs. 1bis
+§ 20 Abs. 1
+§ 22 Abs. 1
+§ 22 Abs. 3
+§ 23 Abs. 1
+§ 23 Abs. 2
+§ 23 Abs. 3
+§ 24 Abs. 1
+§ 25
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 27 Abs. 2
+§ 28
+§ 28 Abs. 1
+§ 30 Abs. 1
+§ 30 Abs. 2
+§ 30 Abs. 3
 
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
 22.04.2015
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
 
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 01.01.2016
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
-10
+12
 
 Amtsblatt
 ABl. 20/1992;
 ABl. 38/1992
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
 18/2015
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+
+922.1
+
+JG
+
+Element
+§ 30 Abs. 4
+§ 31 Abs. 1
+§ 31 Abs. 2
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 31 Abs. 6
+§ 32 Abs. 2
+§ 32 Abs. 3
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 3
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34a
+§ 35 Abs. 2
+§ 36 Abs. 1, 3.
+§ 36 Abs. 1, 4.
+§ 36 Abs. 2
+§ 36 Abs. 3
+§ 36 Abs. 4
+§ 36 Abs. 5
+§ 37a
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 3
+
+Beschluss
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+
+Inkrafttreten
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+
+Amtsblatt
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+21/2017
+
+13
