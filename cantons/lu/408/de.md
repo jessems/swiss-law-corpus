@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "408"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/408/versions/2865/show_as_json"
+version: "2018-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/408/versions/3248/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10130"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schuldienste
 
-vom 21.12.1999 (Stand 01.08.2016)
+vom 21.12.1999 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,14 +39,14 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-###### § 3 \* Richtwerte für Stellenerrichtung
+###### § 3 \* Mindestvorgaben für die Stellenerrichtung \*
 
-<sup>1</sup> Für die Errichtung einer vollamtlichen Schuldienststelle gelten folgende Richtzahlen:
+<sup>1</sup> Für die Errichtung von Stellen der Schuldienste gelten folgende Mindestvorgaben: \*
 
-- a. \* Schulpsychologischer Dienst: 1600 Lernende des Kindergartens, der Primarstufe und der Sekundarschule,
-- b. Logopädischer Dienst: 750 Lernende des Kindergartens und der Primarstufe,
-- c. Psychomotorische Therapiestelle: 1500 Lernende des Kindergartens und der Primarstufe,
-- d. \* Schulsozialarbeit: 750 Lernende des Kindergartens, der Primarstufe und der Sekundarschule.
+- a. \* Schulpsychologischer Dienst: 100 Stellenprozente für 1600 Lernende des Kindergartens, der Primarschule und der Sekundarschule,
+- b. \* Logopädischer Dienst: 100 Stellenprozente für 750 Lernende des Kindergartens und der Primarschule,
+- c. \* Psychomotorische Therapiestelle: 100 Stellenprozente für 1500 Lernende des Kindergartens und der Primarschule,
+- d. \* Schulsozialarbeit: 100 Stellenprozente für 750 Lernende des Kindergartens, der Primarschule und der Sekundarschule.
 
 ###### § 4 \* Massnahmen
 
@@ -205,7 +205,7 @@ beschliesst:
 
 <sup>1</sup> In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung[^3] gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste enthalten. \*
 
-<sup>2</sup> Für die Schulsozialarbeit werden den Standortgemeinden so lange separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet, bis diese Kosten in die Normkosten eingerechnet werden können.
+<sup>2</sup> Für die Schulsozialarbeit werden den Standortgemeinden separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet. \*
 
 ###### § 19 \* …
 
@@ -225,9 +225,11 @@ beschliesst:
 - b. Die §§ 33 und 36 der Verordnung über die Schuldienste[^7] werden auf den 1. August 2000 aufgehoben.
 - c. Die §§ 34 und 35 der Verordnung über die Schuldienste[^8] werden auf den 1. Januar 2001 aufgehoben.
 
-###### § 21a \* Übergangsbestimmung der Änderung vom 24. Mai 2016
+###### § 21a \* …
 
-<sup>1</sup> Die Bestimmung gemäss § 18 Absatz 2 über die Entrichtung von Betriebsbeiträgen für die Schulsozialarbeit gilt für die Sekundarschule bis Ende 2017 und für den Kindergarten und die Primarschule bis Ende 2022.
+###### § 21b \* Übergangsbestimmung der Änderung vom 20. Februar 2018
+
+<sup>1</sup> Die Kosten für die Schulsozialarbeit an der Sekundarschule werden bis 31. Dezember 2018 in die Betriebskosten für die Sekundarschule eingerechnet und in Form von pauschalen Pro-Kopf-Beiträgen für Lernende entrichtet.
 
 ###### § 22 Inkrafttreten
 
@@ -254,8 +256,14 @@ G 1999 392
 | § 2 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 2 Abs. 2 | 24.05.2016 | 01.08.2016 | aufgehoben | G 2016 83 |
 | § 3 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
+| § 3 | 20.02.2018 | 01.04.2018 | Titel geändert | G 2018-016 |
+| § 3 Abs. 1 | 20.02.2018 | 01.04.2018 | geändert | G 2018-016 |
 | § 3 Abs. 1, a. | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
+| § 3 Abs. 1, a. | 20.02.2018 | 01.04.2018 | geändert | G 2018-016 |
+| § 3 Abs. 1, b. | 20.02.2018 | 01.04.2018 | geändert | G 2018-016 |
+| § 3 Abs. 1, c. | 20.02.2018 | 01.04.2018 | geändert | G 2018-016 |
 | § 3 Abs. 1, d. | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
+| § 3 Abs. 1, d. | 20.02.2018 | 01.04.2018 | geändert | G 2018-016 |
 | § 4 | 19.11.2002 | 01.01.2003 | geändert | G 2002 527 |
 | § 4 Abs. 3 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
 | § 5 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
@@ -283,8 +291,11 @@ G 1999 392
 | § 17 Abs. 3 | 11.12.2007 | 01.01.2008 | aufgehoben | G 2007 501 |
 | § 18 | 11.12.2007 | 01.01.2008 | geändert | G 2007 501 |
 | § 18 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
+| § 18 Abs. 2 | 20.02.2018 | 01.04.2018 | geändert | G 2018-016 |
 | § 19 | 01.02.2011 | 01.03.2011 | aufgehoben | G 2011 70 |
 | § 21a | 24.05.2016 | 01.08.2016 | eingefügt | G 2016 83 |
+| § 21a | 20.02.2018 | 01.04.2018 | aufgehoben | G 2018-016 |
+| § 21b | 20.02.2018 | 01.04.2018 | eingefügt | G 2018-016 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -330,6 +341,15 @@ G 1999 392
 | 24.05.2016 | 01.08.2016 | § 16b Abs. 2 | geändert | G 2016 83 |
 | 24.05.2016 | 01.08.2016 | § 18 Abs. 1 | geändert | G 2016 83 |
 | 24.05.2016 | 01.08.2016 | § 21a | eingefügt | G 2016 83 |
+| 20.02.2018 | 01.04.2018 | § 3 | Titel geändert | G 2018-016 |
+| 20.02.2018 | 01.04.2018 | § 3 Abs. 1 | geändert | G 2018-016 |
+| 20.02.2018 | 01.04.2018 | § 3 Abs. 1, a. | geändert | G 2018-016 |
+| 20.02.2018 | 01.04.2018 | § 3 Abs. 1, b. | geändert | G 2018-016 |
+| 20.02.2018 | 01.04.2018 | § 3 Abs. 1, c. | geändert | G 2018-016 |
+| 20.02.2018 | 01.04.2018 | § 3 Abs. 1, d. | geändert | G 2018-016 |
+| 20.02.2018 | 01.04.2018 | § 18 Abs. 2 | geändert | G 2018-016 |
+| 20.02.2018 | 01.04.2018 | § 21a | aufgehoben | G 2018-016 |
+| 20.02.2018 | 01.04.2018 | § 21b | eingefügt | G 2018-016 |
 
 [^1]: SRL Nr. 400a
 [^2]: Gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501), wurde in den §§ 11, 13, 14, 16 und 19 die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
