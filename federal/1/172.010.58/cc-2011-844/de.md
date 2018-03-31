@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Verordnung vom 9. Dezember 2011 über die Informatik und Telekommunikation in der Bundesverwaltung (Bundesinformatikverordnung, BinfV)"
 short: "BinfV"
 lang: "de"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20161101-de-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20180401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Bundesverwaltung
 172.010.58
 
 (Bundesinformatikverordnung, BinfV)
-vom 9. Dezember 2011 (Stand am 1. November 2016)
+vom 9. Dezember 2011 (Stand am 1. April 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -62,6 +62,12 @@ d.
 bundesnahe Institutionen mit öffentlicher Zweckbestimmung, die Dienstleistungen von internen Leistungserbringern nach dem 5. Kapitel 3. Abschnitt
 beziehen wollen.
 
+Art. 3
+
+Begriffe
+
+1 Eine IKT-Strategie besteht aus folgenden Teilen:
+
 AS 2011 6093
 1
 SR 172.010
@@ -71,13 +77,8 @@ SR 172.010.1
 1
 
 172.010.58
-Art. 3
 
 Bundesrat und Bundesverwaltung
-
-Begriffe
-
-1 Eine IKT-Strategie besteht aus folgenden Teilen:
 
 a.
 
@@ -212,18 +213,15 @@ heiten führen den IKT-Einsatz in ihren Bereichen.
 
 troffenen Leistungsbezüger, der betroffenen internen Leistungserbringer sowie
 aufgrund externer Marktanalysen und Benchmarkings:
-
-3
-
-172.010.58
-
-Bundesrat und Bundesverwaltung
-
 a.
 
 ob eine IKT-Leistung intern bezogen oder extern beschafft wird;
+3
 
+172.010.58
 b.
+
+Bundesrat und Bundesverwaltung
 
 bei welchen internen Leistungserbringern die IKT-Leistung gegebenenfalls
 bezogen wird.
@@ -265,28 +263,9 @@ den Stand der Umsetzung von Sicherheitsmassnahmen.
 3 Gestützt auf diese Berichte orientiert das ISB den Bundesrat jährlich über den
 
 Stand der IKT-Sicherheit.
-Art. 12
+Art. 123
 
-Sonderstab Informationssicherung
-
-1 Das EFD setzt aus Vertretern und Vertreterinnen der Bundesverwaltung, der Kan-
-
-tone und der Wirtschaft den Sonderstab Informationssicherung ein.
-2 Der Sonderstab unterstützt die obersten Führungsorgane von Politik und Wirtschaft
-
-in Krisen, die durch schwerwiegende Störungen der Informationsstruktur ausgelöst
-werden.
-3 Der oder die Delegierte für die Informatiksteuerung führt den Vorsitz.
-4 Der Sonderstab gibt sich ein Geschäftsreglement, in dem die Einzelheiten seiner
-Organisation und seiner Arbeit geregelt sind.
-
-4
-
-Bundesinformatikverordnung
-
-172.010.58
-
-4. Kapitel:3
+4. Kapitel:4
 Beteiligung des Bundes an der Harmonisierung von Fachanwendungen
 für die Justiz und die Polizei
 Art. 13
@@ -294,6 +273,20 @@ Art. 13
 
 arbeiten mit den Kantonen zusammen mit dem Ziel, diese Fachanwendungen zu
 harmonisieren.
+
+3
+4
+
+4
+
+Aufgehoben durch Anhang 3Ziff. II 1 der V vom 2. März 2018 über den Bundesstab
+Bevölkerungsschutz, mit Wirkung seit 1. April 2018 (AS 2018 1093).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1783).
+
+Bundesinformatikverordnung
+
+172.010.58
+
 2 Die Modalitäten dieser Zusammenarbeit, insbesondere die Schaffung gemeinsamer
 
 Organe von Bund und Kantonen, werden in Vereinbarungen mit den Kantonen
@@ -314,9 +307,6 @@ Art. 14
 Bundesrat
 
 Der Bundesrat:
-
-3
-
 a.
 
 bestimmt die IKT-Strategie des Bundes;
@@ -350,14 +340,7 @@ h.
 
 bewilligt Abweichungen von seinen Vorgaben.
 
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1783).
-
-5
-
-172.010.58
 Art. 15
-
-Bundesrat und Bundesverwaltung
 
 Generalsekretärenkonferenz
 
@@ -376,11 +359,18 @@ Eidgenössisches Finanzdepartement
 1 Das EFD erarbeitet die IKT-Strategie des Bundes.
 2 Es erlässt im Rahmen seiner Aufgaben Verwaltungsverordnungen.
 
+5
+
+172.010.58
 Art. 17
+
+Bundesrat und Bundesverwaltung
 
 Informatiksteuerungsorgan des Bundes
 
 1 Das ISB hat namentlich folgende Aufgaben:
+
+5
 
 6
 
@@ -420,10 +410,6 @@ g.
 Es klärt als Sachverständigenorgan im Auftrag eines Departementes oder der
 Bundeskanzlei vermutete oder erfolgte Sicherheitsvorfälle ab.
 
-Bundesinformatikverordnung
-
-172.010.58
-
 h.
 
 Es stellt den Informatiksicherheitsbeauftragten oder die Informatiksicherheitsbeauftragte des Bundes.
@@ -443,8 +429,15 @@ Es führt die Geschäftsstelle «E-Government Schweiz».
 
 l.
 
-Es führt die Fachstelle «Informationstechnologien im öffentlichen Beschaffungswesen» (Art. 21 der V vom 22. Nov. 20064 über die Organisation des
+Es führt die Fachstelle «Informationstechnologien im öffentlichen Beschaffungswesen» (Art. 21 der V vom 22. Nov. 20065 über die Organisation des
 öffentlichen Beschaffungswesens des Bundes).
+[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093 Anhang
+Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012
+(SR 172.056.15).
+
+Bundesinformatikverordnung
+
+172.010.58
 
 2 Es arbeitet mit den Kantonen, den einschlägigen Organisationen, der Wirtschaft
 
@@ -472,7 +465,7 @@ Informatikrat des Bundes
 
 1 Der Informatikrat des Bundes (IRB) setzt sich aus dem oder der Delegierten für die
 
-IKT-Steuerung (Art. 20a der Organisationsverordnung vom 17. Febr. 20105 für das
+IKT-Steuerung (Art. 20a der Organisationsverordnung vom 17. Febr. 20106 für das
 EFD) und je einem namentlich bezeichneten Vertreter oder einer namentlich bezeichneten Vertreterin jedes Departements und der Bundeskanzlei zusammen. Der
 oder die Delegierte hat den Vorsitz.
 2 Mit beratender Stimme können je ein Vertreter oder eine Vertreterin der Eidgenös-
@@ -484,22 +477,7 @@ werden.
 che mit den Departementen und der Bundeskanzlei bedürfen, insbesondere für den
 Erlass von Vorgaben und für die Genehmigung von Ausnahmen betreffend deren
 Einhaltung.
-
-4
-
-5
-
-[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093
-Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012
-(SR 172.056.15).
-SR 172.215.1
-
-7
-
-172.010.58
 Art. 19
-
-Bundesrat und Bundesverwaltung
 
 Ausschuss Informatiksicherheit
 
@@ -515,7 +493,16 @@ Fallweise können weitere Personen beratend beigezogen werden.
 geleitet.
 4 Er ist das Konsultativorgan für das ISB zu allen IKT-Sicherheitsfragen.
 
+6
+
+SR 172.215.1
+
+7
+
+172.010.58
 Art. 20
+
+Bundesrat und Bundesverwaltung
 
 Steuerausschuss Supportprozesse
 
@@ -548,7 +535,7 @@ amtes für Informatik und Telekommunikation (BIT) sowie der Führungsunterstütz
 SASP dient der amtsübergreifenden Absprache und Entscheidfindung der
 EFV, des EPA, des BBL, der Logistik & Immobilien VBS und des ISB bezüglich
 der IKT-Unterstützung der bundesweit eingesetzten Supportprozesse Finanzen,
-Personal, Bauten, Logistik, Beschaffungscontrolling und Immobilienverwaltung.6
+Personal, Bauten, Logistik, Beschaffungscontrolling und Immobilienverwaltung.7
 
 2. Abschnitt: Leistungsbezüger
 Art. 21
@@ -560,19 +547,7 @@ Grundsätze
 
 schlüsse des Bundesrates, des EFD, des ISB und der Departemente beziehungsweise
 der Bundeskanzlei in ihrem Zuständigkeitsbereich verantwortlich.
-
-6
-
-8
-
-Fassung gemäss Ziff. III 2 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4873).
-
-Bundesinformatikverordnung
-
 Art. 22
-
-172.010.58
 
 Aufgaben der Leistungsbezüger
 
@@ -587,6 +562,17 @@ ab und erstellen ein Portfolio ihrer Studien, Projekte und Anwendungen (IKTPortf
 gewährleisten durch ein geeignetes Controlling, dass den übergeordneten
 Stellen jederzeit die erforderlichen Führungs- und Steuerungsinformationen zur
 Verfügung stehen.
+
+7
+
+8
+
+Fassung gemäss Ziff. III 2 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+
+Bundesinformatikverordnung
+
+172.010.58
 
 3. Abschnitt: Interne Leistungserbringer
 Art. 23
@@ -624,31 +610,42 @@ Verfahren
 1 Das Verfahren zum externen Bezug von IKT-Leistungen richtet sich nach den
 
 folgenden Erlassen:
+
+8
+9
+10
+
+11
+
 a.
 
-7
+Bundesgesetz vom 16. Dezember 19948 über das öffentliche Beschaffungswesen;
 
-Bundesgesetz vom 16. Dezember 19947 über das öffentliche Beschaffungswesen;
+b.
+
+Verordnung vom 11. Dezember 19959 über das öffentliche Beschaffungswesen;
+
+c.
+
+Verordnung vom 22. November 200610 über die Organisation des öffentlichen Beschaffungswesens des Bundes;
+
+d.
+
+Verordnung vom 5. Dezember 200811 über das Immobilienmanagement und
+die Logistik des Bundes.
+
 SR 172.056.1
+SR 172.056.11
+[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093
+Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012
+(SR 172.056.15).
+SR 172.010.21
 
 9
 
 172.010.58
 
 Bundesrat und Bundesverwaltung
-
-b.
-
-Verordnung vom 11. Dezember 19958 über das öffentliche Beschaffungswesen;
-
-c.
-
-Verordnung vom 22. November 20069 über die Organisation des öffentlichen Beschaffungswesens des Bundes;
-
-d.
-
-Verordnung vom 5. Dezember 200810 über das Immobilienmanagement und
-die Logistik des Bundes.
 
 2 Die IKT-Vorgaben sind beim Bezug von Leistungen bei einem externen Leis-
 
@@ -663,7 +660,7 @@ Musterverträge
 
 Der Auftraggeber orientiert sich für den externen Bezug von IKT-Leistungen an den
 bestehenden Musterverträgen.
-Art. 26a11
+Art. 26a12
 
 Zugänglichmachen von Daten für externe IKT-Leistungserbringer
 
@@ -693,32 +690,10 @@ Finanzielle Führung der IKT
 
 1 Die Budgetierung und die Verrechnung der IKT-Mittel erfolgt grundsätzlich de-
 
-zentral nach den Vorgaben des Finanzhaushaltgesetzes vom 7. Oktober 200512.
+zentral nach den Vorgaben des Finanzhaushaltgesetzes vom 7. Oktober 200513.
 2 Das ISB führt zentral eingestellte Mittel zur Bereitstellung von Standarddiensten.
 
 Der Betrieb der Standarddienste wird in der Regel dezentral durch die Leistungsbezüger budgetiert und diesen entsprechend dem Leistungsbezug verrechnet. Die
-8
-9
-
-10
-11
-12
-
-10
-
-SR 172.056.11
-[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093
-Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012
-(SR 172.056.15).
-SR 172.010.21
-Eingefügt durch Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016
-(AS 2016 3445).
-SR 611.0
-
-Bundesinformatikverordnung
-
-172.010.58
-
 Leistungsbezüger nehmen die Mengen- und Qualitätssteuerung für die Standarddienste im Rahmen der Service-Level-Agreements (Leistungsvereinbarungen) wahr.
 3 Das ISB führt zentral eingestellte Mittel für Informatikvorhaben, die gemäss Planung von den Verwaltungseinheiten nicht selber finanziert werden können.
 4 Es führt zentral eingestellte Mittel für nicht planbare Vorhaben.
@@ -729,6 +704,19 @@ Informatikrevision
 
 1 Die Informatikrevision erfolgt nach den Grundsätzen der Finanzaufsicht im Bund.
 2 Sie wird von der Eidgenössischen Finanzkontrolle (EFK) wahrgenommen.
+12
+13
+
+10
+
+Eingefügt durch Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016
+(AS 2016 3445).
+SR 611.0
+
+Bundesinformatikverordnung
+
+172.010.58
+
 3 Die Departemente und die Bundeskanzlei können der EFK einzelne Gegenstände
 
 zur Informatikrevision vorschlagen.
@@ -738,7 +726,7 @@ Art. 29
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Bundesinformatikverordnung vom 26. September 200313 wird aufgehoben.
+1 Die Bundesinformatikverordnung vom 26. September 200314 wird aufgehoben.
 2 Die Änderung bisherigen Rechts ist im Anhang geregelt.
 
 Art. 30
@@ -747,7 +735,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-13
+14
 
 [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491]
 
@@ -762,9 +750,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…14
+…15
 
-14
+15
 
 12
 
