@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.500"
 title: "Gesetz über die Finanzierung der Sonderlasten"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.500/versions/2156/show_as_json"
+version: "2018-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.500/versions/2582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1068"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Finanzierung der Sonderlasten
 
 (G Sonderlasten)
 
-Vom 16.08.2005 (Stand 01.01.2016)
+Vom 16.08.2005 (Stand 01.04.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -65,6 +65,16 @@ beschliesst:
 
 <sup>2</sup> Der Grosse Rat kann mit dem Budget den Anteil der Erträge der Schweizerischen Nationalbank gemäss Absatz 1 mit der absoluten Mehrheit seiner Mitglieder um maximal einen Viertel erhöhen oder verringern.
 
+###### § 5a \* Aussetzung der Tilgung des Vorschusses
+
+<sup>1</sup> Wenn es die finanzpolitische Lage rechtfertigt, kann der Grosse Rat mit dem Beschluss zum Budget oder zur Jahresrechnung die Tilgung des Vorschusses gegenüber der Spezialfinanzierung maximal für vier Rechnungsjahre vollständig oder teilweise aussetzen.
+
+<sup>2</sup> Die Aussetzung der Tilgung des Vorschusses gegenüber der Spezialfinanzierung darf nicht für einen Überschuss der Finanzierungsrechnung verwendet werden.
+
+<sup>3</sup> Sie darf zudem während der Jahre, für welche die Aussetzung beschlossen wurde, zu keinem Schuldenanstieg in der Spezialfinanzierung Sonderlasten führen.
+
+<sup>4</sup> Der Grosse Rat befindet über die teilweise oder vollständige Zuweisung der Heimfallverzichtsentschädigung für die Neukonzessionierung des Kraftwerks Klingnau in die ordentliche Rechnung durch entsprechende Aussetzung der Tilgung des Vorschusses gegenüber der Spezialfinanzierung gemäss Absatz 1 in einem gesonderten Beschluss.
+
 ###### § 6 Aufhebung des Gesetzes
 
 <sup>1</sup> Der Grosse Rat kann dieses Gesetz mit der Gutheissung des Jahresberichts durch einfachen Beschluss aufheben, wenn
@@ -103,6 +113,7 @@ Schmid
 | 16.08.2005 | 31.12.2005 | Erlass | Erstfassung | 2005 S. 626 |
 | 30.06.2015 | 01.01.2016 | § 4 Abs. 1, lit. g) | geändert | 2015/6-09 |
 | 30.06.2015 | 01.01.2016 | § 4 Abs. 1, lit. h) | eingefügt | 2015/6-09 |
+| 21.11.2017 | 01.04.2018 | § 5a | eingefügt | 2018/2-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -111,6 +122,7 @@ Schmid
 | Erlass | 16.08.2005 | 31.12.2005 | Erstfassung | 2005 S. 626 |
 | § 4 Abs. 1, lit. g) | 30.06.2015 | 01.01.2016 | geändert | 2015/6-09 |
 | § 4 Abs. 1, lit. h) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-09 |
+| § 5a | 21.11.2017 | 01.04.2018 | eingefügt | 2018/2-01 |
 
 [^1]: SAR 413.310
 [^2]: RRB vom 23. November 2005 (AGS 2005 S. 629)
