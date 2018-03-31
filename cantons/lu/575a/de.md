@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2017-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/575a/versions/3133/show_as_json"
+version: "2018-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/575a/versions/3251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Ausbildungsbeiträge
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 01.07.2017)
+vom 20.05.2014 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -161,9 +161,9 @@ beschliesst:
 
 <sup>1</sup> Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
 
-<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 4200 Franken und einem Zuschlag von 800 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. \*
+<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 6600 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. \*
 
-<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 20 Prozent reduziert. \*
+<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 25 Prozent reduziert. \*
 
 ###### § 18 Zumutbare Elternleistung
 
@@ -298,13 +298,11 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung zum Stipendiengesetz vom 25. März 2003[^2] wird aufgehoben.
 
-###### § 32a \* Übergangsbestimmung der Änderung vom 20. Dezember 2016
-
-<sup>1</sup> Für am 1. Januar 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in der Fassung vom 1. April 2016[^3].
+###### § 32a \* …
 
 ###### § 32b \* Übergangsbestimmung der Änderung vom 27. Juni 2017
 
-<sup>1</sup> Für am 1. Juli 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in der Fassung vom 1. Januar 2017[^4].
+<sup>1</sup> Für am 1. Juli 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in der Fassung vom 1. Januar 2017[^3].
 
 ###### § 33 Inkrafttreten
 
@@ -355,7 +353,7 @@ Zur Region 3 gehören alle übrigen Luzerner Gemeinden.
 
 ###### § A1-3 Gesundheitskosten (§ 15)
 
-<sup>1</sup> Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^5] erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
+<sup>1</sup> Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^4] erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 
 ## A1.2 Pauschalen im Budget der Person in Ausbildung (§§ 20–28)
 
@@ -411,7 +409,9 @@ G 2014 227
 | Erlass | 20.05.2014 | 19.05.2014 | Erstfassung | G 2014 227 |
 | § 17 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | G 2016-71 |
 | § 17 Abs. 2 | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
+| § 17 Abs. 2 | 13.03.2018 | 01.04.2018 | geändert | G 2018-022 |
 | § 17 Abs. 3 | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
+| § 17 Abs. 3 | 13.03.2018 | 01.04.2018 | geändert | G 2018-022 |
 | § 21 Abs. 3, a. | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
 | § 21 Abs. 3, b. | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
 | § 24 Abs. 3 | 08.03.2016 | 01.04.2016 | eingefügt | G 2016 18 |
@@ -419,6 +419,7 @@ G 2014 227
 | § 27 Abs. 1 | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § 29 Abs. 2 | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § 32a | 20.12.2016 | 01.01.2017 | eingefügt | G 2016-71 |
+| § 32a | 13.03.2018 | 01.04.2018 | aufgehoben | G 2018-022 |
 | § 32b | 27.06.2017 | 01.07.2017 | eingefügt | K 2017 1877 \| G 2017-078 |
 | § A1-6 Abs. 1, a. | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § A1-7 Abs. 1 | 08.03.2016 | 01.04.2016 | aufgehoben | G 2016 18 |
@@ -443,9 +444,11 @@ G 2014 227
 | 27.06.2017 | 01.07.2017 | § 21 Abs. 3, a. | geändert | K 2017 1877 \| G 2017-078 |
 | 27.06.2017 | 01.07.2017 | § 21 Abs. 3, b. | geändert | K 2017 1877 \| G 2017-078 |
 | 27.06.2017 | 01.07.2017 | § 32b | eingefügt | K 2017 1877 \| G 2017-078 |
+| 13.03.2018 | 01.04.2018 | § 17 Abs. 2 | geändert | G 2018-022 |
+| 13.03.2018 | 01.04.2018 | § 17 Abs. 3 | geändert | G 2018-022 |
+| 13.03.2018 | 01.04.2018 | § 32a | aufgehoben | G 2018-022 |
 
 [^1]: SRL Nr. 575 (G 2014 217)
 [^2]: G 2003 46 (SRL Nr. 575a)
-[^3]: SRL Nr. 575a, Fassung in Kraft seit dem 1. April 2016 (G 2016 18)
-[^4]: SRL Nr. 575a, Fassung in Kraft seit dem 1. Januar 2017 (G 2016-71)
-[^5]: SRL Nr. 866a
+[^3]: SRL Nr. 575a, Fassung in Kraft seit dem 1. Januar 2017 (G 2016-71)
+[^4]: SRL Nr. 866a
