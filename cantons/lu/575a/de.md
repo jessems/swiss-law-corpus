@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/52268/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/52270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 575a
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung)
-vom 20. Mai 2014 (Stand 1. Juli 2017)
+vom 20. Mai 2014 (Stand 1. April 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 20131,
@@ -285,13 +285,13 @@ Nr. 575a
 
 2
 
-Der pauschale Freibetrag besteht aus einem Grundbetrag von 4200 Franken und einem
-Zuschlag von 800 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern
+Der pauschale Freibetrag besteht aus einem Grundbetrag von 6600 Franken und einem
+Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern
 zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. *
 3
 
 Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um
-20 Prozent reduziert. *
+25 Prozent reduziert. *
 
 § 18
 
@@ -447,7 +447,8 @@ Nr. 575a
 2
 
 Lebt die Person in Ausbildung ohne eigene Familie in einem eigenen Haushalt, richtet
-sich die Anrechnung der Lebenshaltungskosten nach den im Anhang aufgeführten Pauschalen.
+sich die Anrechnung der Lebenshaltungskosten nach den im Anhang aufgeführten
+Pauschalen.
 3
 
 Lebt die Person in Ausbildung mit eigener Familie in einem gemeinsamen Haushalt,
@@ -548,11 +549,15 @@ Ausbildungsbeiträge werden in der Regel jährlich und nur in der Schweiz ausbez
 § 32
 1
 
+Die Verordnung zum Stipendiengesetz vom 25. März 20032 wird aufgehoben.
+
+§ 32a *
+
 2
 
 Aufhebung eines Erlasses
 
-Die Verordnung zum Stipendiengesetz vom 25. März 20032 wird aufgehoben.
+…
 
 G 2003 46 (SRL Nr. 575a)
 
@@ -560,18 +565,11 @@ Nr. 575a
 
 11
 
-§ 32a *
-
-Übergangsbestimmung der Änderung vom 20. Dezember 2016
-Für am 1. Januar 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung
-in der Fassung vom 1. April 20163.
-1
-
 § 32b *
 
 Übergangsbestimmung der Änderung vom 27. Juni 2017
 Für am 1. Juli 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in
-der Fassung vom 1. Januar 20174.
+der Fassung vom 1. Januar 20173.
 1
 
 § 33
@@ -600,15 +598,18 @@ e.
 4 Personen
 jede weitere Person
 
+§ A1-2
+
 Fr. 11 832.– pro Jahr
 Fr. 18 108.– pro Jahr
 Fr. 22 008.– pro Jahr
 Fr. 25 320.– pro Jahr
 + Fr. 3 312.– pro Jahr
 
-§ A1-2
-
 Wohnkosten nach Haushaltsgrösse (§ 14)
+
+1
+
 Region 1:
 a.
 1 Person
@@ -623,31 +624,18 @@ d.
 jede weitere Person
 + Fr. 600.– pro Jahr
 Zur Region 1 gehören die Luzerner Gemeinden Ebikon, Emmen, Horw, Kriens, Luzern.
-1
-
 2
 
 Region 2:
 a.
 1 Person
+Fr. 15 600.– pro Jahr
 b.
 2 Personen
+Fr. 21 000.– pro Jahr
 c.
 3 Personen
-3
-4
-
-SRL Nr. 575a, Fassung in Kraft seit dem 1. April 2016 (G 2016 18)
-SRL Nr. 575a, Fassung in Kraft seit dem 1. Januar 2017 (G 2016-71)
-
-Fr. 15 600.– pro Jahr
-Fr. 21 000.– pro Jahr
 Fr. 22 200.– pro Jahr
-
-12
-
-Nr. 575a
-
 d.
 jede weitere Person
 + Fr. 600.– pro Jahr
@@ -655,6 +643,14 @@ Zur Region 2 gehören die Luzerner Gemeinden Adligenswil, Buchrain, Dierikon, Ei
 Malters, Meggen, Meierskappel, Neuenkirch, Nottwil, Oberkirch, Root, Rothenburg,
 Ruswil, Schenkon, Sempach, Sursee, Udligenswil, Werthenstein, Wolhusen und alle
 Gemeinden ausserhalb des Kantons Luzern.
+3
+
+SRL Nr. 575a, Fassung in Kraft seit dem 1. Januar 2017 (G 2016-71)
+
+12
+
+Nr. 575a
+
 3
 
 Region 3:
@@ -677,7 +673,7 @@ Fr. 20 400.– pro Jahr
 
 Gesundheitskosten (§ 15)
 Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung
-von Prämien der Krankenversicherung vom 12. Dezember 19955 erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz
+von Prämien der Krankenversicherung vom 12. Dezember 19954 erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz
 gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 1
 
@@ -692,10 +688,6 @@ Ausbildungskosten (§ 23)
 a.
 b.
 c.
-d.
-e.
-f.
-g.
 
 Brückenangebote
 Fr. 1000.– pro Jahr
@@ -712,6 +704,11 @@ Tertiärstufe B und Weiterbildungen
 effektive Kosten
 ausserordentliche Ausbildungskosten (§ 23 Abs. 4) maximal Fr. 1000.– pro Jahr
 
+d.
+e.
+f.
+g.
+
 § A1-5
 
 Lebenshaltungskosten im elterlichen Haushalt (§ 24)
@@ -726,22 +723,26 @@ Fr. 12 000.– pro Jahr
 Mehrkosten für auswärtige Verpflegung Fr. 480.– pro Wochentag im Jahr.
 1
 
-5
-
-SRL Nr. 866a
-
-Nr. 575a
-
 § A1-6
 
-13
 Lebenshaltungskosten bei eigenem Haushalt ohne eigene Familie
 (§ 25 Abs. 1 und 2)
 
 1
 
-a. * Grundbedarf
+a. *
+4
+
+Grundbedarf
+
+SRL Nr. 866a
+
 Fr. 9060.– pro Jahr
+
+Nr. 575a
+
+13
+
 b.
 Wohnkosten
 Fr. 7800.– pro Jahr
@@ -802,20 +803,28 @@ Erstfassung
 geändert
 geändert
 
+§ 17 Abs. 2
 § 17 Abs. 3
 
+13.03.2018
 27.06.2017
 
+01.04.2018
 01.07.2017
 
 geändert
+geändert
 
+§ 17 Abs. 3
 § 21 Abs. 3, a.
 
+13.03.2018
 27.06.2017
 
+01.04.2018
 01.07.2017
 
+geändert
 geändert
 
 § 21 Abs. 3, b.
@@ -831,6 +840,7 @@ geändert
 § 27 Abs. 1
 § 29 Abs. 2
 § 32a
+§ 32a
 § 32b
 
 08.03.2016
@@ -838,6 +848,7 @@ geändert
 08.03.2016
 08.03.2016
 20.12.2016
+13.03.2018
 27.06.2017
 
 01.04.2016
@@ -845,6 +856,7 @@ geändert
 01.04.2016
 01.04.2016
 01.01.2017
+01.04.2018
 01.07.2017
 
 eingefügt
@@ -852,6 +864,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 
 § A1-6 Abs. 1, a.
@@ -874,7 +887,9 @@ Fundstelle G
 G 2014 227
 G 2016-71
 K 2017 1877 | G 2017078
+G 2018-022
 K 2017 1877 | G 2017078
+G 2018-022
 K 2017 1877 | G 2017078
 K 2017 1877 | G 2017078
 G 2016 18
@@ -882,6 +897,7 @@ G 2016 18
 G 2016 18
 G 2016 18
 G 2016-71
+G 2018-022
 K 2017 1877 | G 2017078
 G 2016 18
 G 2016 18
@@ -976,6 +992,22 @@ geändert
 
 eingefügt
 
+13.03.2018
+13.03.2018
+13.03.2018
+
+01.04.2018
+01.04.2018
+01.04.2018
+
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 32a
+
+geändert
+geändert
+aufgehoben
+
 Fundstelle G
 G 2014 227
 G 2016 18
@@ -992,3 +1024,6 @@ K 2017 1877 | G 2017078
 K 2017 1877 | G 2017078
 K 2017 1877 | G 2017078
 K 2017 1877 | G 2017078
+G 2018-022
+G 2018-022
+G 2018-022
