@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20170415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20170415-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cartella informatizzata del paziente
 816.111
 
 (OCIP-DFI)
-del 22 marzo 2017 (Stato 15 aprile 2017)
+del 22 marzo 2017 (Stato 1° aprile 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoverso 2, 10 capoversi 3–5, 11, 12 capoverso 4, 18, 19,
@@ -37,6 +37,7 @@ Condizioni tecniche e organizzative di certificazione per le comunità
 e le comunità di riferimento
 
 1 I Le condizioni tecniche e organizzative di certificazione per le comunità e le
+
 comunità di riferimento ai sensi dell’articolo 30 capoverso 2 OCIP sono stabilite
 nell’allegato 2.
 2 L’Ufficio federale della sanità pubblica (UFSP) può adeguarle allo stato della
@@ -49,6 +50,7 @@ Metadati
 1 I metadati di cui all’articolo 10 capoverso 3 lettera a OCIP sono stabiliti nell’alle-
 
 gato 3.
+
 2 L’UFSP può adeguarli allo stato della tecnica.
 
 Art. 4
@@ -114,6 +116,7 @@ di strumenti d’identificazione
 1 Le condizioni tecniche e organizzative di certificazione degli emittenti di strumenti
 
 d’identificazione ai sensi dell’articolo 31 capoverso 2 OCIP sono stabilite nell’allegato 8.
+
 2 L’UFSP può adeguare le condizioni tecniche e organizzative di certificazione degli
 
 emittenti di strumenti d’identificazione allo stato della tecnica.
@@ -590,8 +593,8 @@ Sì
 
 HPD
 
-Provider Information
 IHE IT Infrastructure
+Provider Information
 Technical Framework, Query [ITI-58]
 Supplement, Healthcare Provider Information
 Provider Directory
@@ -604,6 +607,7 @@ Delta Download
 Sì
 
 (CH:PIDD)
+
 PDQV3
 
 IHE IT Infrastructure
@@ -615,8 +619,8 @@ Revision 13.0
 PIXV3
 
 Sì
-Patient Identity Feed
 IHE IT Infrastructure
+Patient Identity Feed
 Technical Framework, HL7 V3 [ITI-44]
 Volume 2b (ITI TF-2b), PIXV3 Query [ITI-45]
 Revision 13.0
@@ -634,7 +638,7 @@ Oberstrasse 222, 9014 San Gallo, www.ihe-suisse.ch. Il testo degli adeguamenti n
 dei profili d’integrazione non è pubblicato nella RU. Può essere ottenuto presso l’UFSP,
 Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet
 www.ehealth.admin.ch. Il testo non è tradotto nelle lingue ufficiali.
-Integrating the Healthcare Enterprise
+Integrating the Healthcare Enterprise.
 
 816.111
 
@@ -661,12 +665,12 @@ Sets [ITI-60]
 
 XCA
 
-Cross Gateway Query No
 IHE IT Infrastructure
+Cross Gateway Query No
 Technical Framework, [ITI-38]
 Volume 2b (ITI TF-2b), Cross Gateway Retrieve
-[ITI-39]
 Revision 13.0
+[ITI-39]
 
 XCA-I
 
@@ -688,8 +692,8 @@ Sì
 
 XDS.b
 
-Registry Stored Query
 IHE IT Infrastructure
+Registry Stored Query
 Technical Framework, [ITI-18]
 Volume 2a (ITI TF-2a),
 Revision 13.0
@@ -742,8 +746,8 @@ Documento tecnico
 XDS Metadata
 Update
 
-IHE IT Infrastructure
 Update Document Set
+IHE IT Infrastructure
 Technical Framework [ITI-57]
 Supplement – XDS
 Delete Document Set
@@ -905,12 +909,14 @@ Cartella del paziente
 Allegato 8
 (art. 8)
 
-Condizioni tecniche e organizzative di certificazione degli
-emittenti di strumenti d’identificazione12
+Condizioni tecniche e organizzative di certificazione
+degli emittenti di strumenti d’identificazione12
 
 12
 
 14
 
-Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
-è tradotto nelle lingue ufficiali.
+Il testo non è pubblicato nella RU e non è tradotto nelle lingue ufficiali (RU 2018 1109).
+Può essere ottenuto in lingua inglese presso l’Uffico federale della sanità pubblica
+(UFSP), Schwarzenburgstrasse 157, 3003 Berna, o consultato sul sito internet
+www.ehealth.admin.ch.

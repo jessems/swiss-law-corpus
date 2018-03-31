@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordonnance du DFI du 22 mars 2017 sur le dossier électronique du patient (ODEP-DFI)"
 short: "ODEP-DFI"
 lang: "fr"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20170415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20170415-fr-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20180401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le dossier électronique du patient
 816.111
 
 (ODEP-DFI)
-du 22 mars 2017 (Etat le 15 avril 2017)
+du 22 mars 2017 (Etat le 1er avril 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2, 10, al. 3 à 5, 11, 12, al. 4, 18, 19, 22, al. 2, 28, al. 5, 30, al. 2 et 3,
@@ -38,8 +38,9 @@ aux communautés et aux communautés de référence
 
 nautés et aux communautés de référence au sens de l’art. 30, al. 2, ODEP sont définis
 dans l’annexe 2.
-2 L’Office fédéral de la santé publique (OFSP) peut les adapter aux progrès techniques.
+2 L’Office fédéral de la santé publique (OFSP) peut les adapter aux progrès tech-
 
+niques.
 Art. 3
 
 Métadonnées
@@ -109,6 +110,7 @@ Critères techniques et organisationnels de certification applicables
 aux éditeurs de moyens d’identification
 
 1 Les critères techniques et organisationnels de certification applicables aux éditeurs
+
 de moyens d’identification au sens de l’art. 31, al. 2, ODEP sont définis dans
 l’annexe 8.
 2 L’OFSP peut les adapter aux progrès techniques.
@@ -504,8 +506,8 @@ applicables aux communautés et aux communautés de référence2
 
 2
 
-Le texte n’est pas publié au RO. Commande: Office fédéral de la santé publique OFSP,
-Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
+Cette annexe n’est pas publiée au RO. Commande: Office fédéral de la santé publique
+OFSP, Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
 
 5
 
@@ -522,7 +524,7 @@ Métadonnées3
 
 6
 
-Le texte n’est pas publié au RO et n’est pas traduit dans les langues officielles.
+Cette annexe n’est pas publiée au RO et n’est pas traduit dans les langues officielles.
 Commande: Office fédéral de la santé publique OFSP, Schwarzenburgstrasse 157,
 3003 Berne. Consultation: www.ehealth.admin.ch.
 
@@ -536,8 +538,8 @@ Formats d’échange4
 
 4
 
-Le texte n’est pas publié au RO. Commande: Office fédéral de la santé publique OFSP,
-Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
+Cette annexe n’est pas publiée au RO. Commande: Office fédéral de la santé publique
+OFSP, Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
 
 7
 
@@ -580,8 +582,8 @@ Oui
 
 HPD
 
-Provider Information
 IHE IT Infrastructure
+Provider Information
 Technical Framework, Query [ITI-58]
 Supplement, Healthcare Provider Information
 Provider Directory
@@ -604,9 +606,9 @@ Revision 13.0
 
 PIXV3
 
-Oui
-Patient Identity Feed
 IHE IT Infrastructure
+Patient Identity Feed
+Oui
 Technical Framework, HL7 V3 [ITI-44]
 Volume 2b (ITI TF-2b), PIXV3 Query [ITI-45]
 Revision 13.0
@@ -657,12 +659,12 @@ Sets [ITI-60]
 
 XCA
 
-Cross Gateway Query Non
 IHE IT Infrastructure
+Cross Gateway Query Non
 Technical Framework, [ITI-38]
 Volume 2b (ITI TF-2b), Cross Gateway Retrieve
-[ITI-39]
 Revision 13.0
+[ITI-39]
 
 XCA-I
 
@@ -684,8 +686,8 @@ Oui
 
 XDS.b
 
-Registry Stored Query
 IHE IT Infrastructure
+Registry Stored Query
 Technical Framework, [ITI-18]
 Volume 2a (ITI TF-2a),
 Revision 13.0
@@ -707,17 +709,17 @@ Register On-Demand
 Document Entry [ITI-61]
 XDS-I
 
-WADO Retrieve
-IHE Radiology TechNon
-[RAD-55]
+IHE Radiology TechWADO Retrieve
+Non
 nical Framework,
+[RAD-55]
 Volume 2 (RAD-TF-2), Retrieve Imaging DocuRevision 15.0
 ment Set [RAD-69]
 
 XDM
 
-Distribute Document
 IHE IT Infrastructure
+Distribute Document
 Technical Framework, Set on Media [ITI-32]
 Volume 2a (ITI TF-2b),
 Revision 13.0
@@ -737,8 +739,8 @@ Document technique
 XDS Metadata
 Update
 
-IHE IT Infrastructure
 Update Document Set
+IHE IT Infrastructure
 Technical Framework [ITI-57]
 Supplement – XDS
 Delete Document Set
@@ -907,6 +909,7 @@ applicables aux éditeurs de moyens d’identification12
 
 14
 
-Le texte n’est pas publié au RO et n’est pas traduit dans les langues officielles.
-Commande: Office fédéral de la santé publique OFSP, Schwarzenburgstrasse 157,
-3003 Berne. Consultation: www.ehealth.admin.ch.
+Cette annexe n’est pas publiée au RO et n’est pas traduite dans les langues officielles
+(RO 2018 1109. Elle peut être commandée en langue anglaise auprès de l’Office fédéral
+de la santé publique OFSP, Schwarzenburgstrasse 157, 3003 Berne, ou consultée à
+l’adresse suivante: www.ehealth.admin.ch.
