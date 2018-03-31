@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "726"
 title: "Reglement über die Jagdprüfung"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/726/versions/2195/show_as_json"
+version: "2018-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/726/versions/3254/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11427"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Reglement<br>über die Jagdprüfung
 
-vom 05.07.2011 (Stand 01.06.2015)
+vom 05.07.2011 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 16 Absatz 2 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^1],
+gestützt auf § 13 Absatz 1 des Kantonalen Jagdgesetzes vom 4. Dezember 2017[^1],
 
-auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, \*
 
 beschliesst:
 
@@ -63,7 +63,7 @@ beschliesst:
 
 ###### § 7 Inhalt und Umfang des Jagdlehrgangs
 
-<sup>1</sup> Der Jagdlehrgang umfasst die Mitarbeit bei der Hege und der Reviergestaltung, die Mitwirkung im Jagdbetrieb sowie die Teilnahme an Kursen über Themen gemäss der Ausbildungsgrundlage der Schweizerischen Jagd- und Fischereiverwalterkonferenz und an Kursen zur Erlangung des Sachkundenachweises über Kenntnisse betreffend die Haltung von Hunden und den Umgang mit ihnen nach den Bestimmungen der eidgenössischen Tierschutzverordnung vom 23. April 2008[^4].
+<sup>1</sup> Der Jagdlehrgang umfasst die Mitarbeit bei der Hege und der Reviergestaltung, die Mitwirkung im Jagdbetrieb sowie die Teilnahme an Kursen über Themen gemäss der Ausbildungsgrundlage der Schweizerischen Jagd- und Fischereiverwalterkonferenz. \*
 
 <sup>2</sup> Der Jagdlehrgang umfasst mindestens 100 Stunden.
 
@@ -90,7 +90,7 @@ beschliesst:
 <sup>1</sup> Zur Jagdprüfung wird zugelassen, wer
 
 - a. volljährig ist,
-- b. nicht nach § 17 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^5] von der Jagd ausgeschlossen ist.
+- b. nicht nach § 16 des Kantonalen Jagdgesetzes vom 4. Dezember 2017[^4] von der Jagd ausgeschlossen ist.
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über die Zulassung zur Jagdprüfung.
 
@@ -148,7 +148,7 @@ In beiden Teilen des Schiessprogramms sind Probeschüsse nicht erlaubt.
 
 <sup>3</sup> Werden die Mindestanforderungen nicht erfüllt, kann das Schiessprogramm am selben Tag einmal wiederholt werden.
 
-<sup>4</sup> Der Kandidat oder die Kandidatin muss die Waffe selber mitbringen. Zugelassen sind alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988[^6] erlaubten Waffen. Diese dürfen keine im Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jagdprüfungskommission über die Zulassung von Waffen und Schiesshilfen.
+<sup>4</sup> Der Kandidat oder die Kandidatin muss die Waffe selber mitbringen. Zugelassen sind alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988[^5] erlaubten Waffen. Diese dürfen keine im Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jagdprüfungskommission über die Zulassung von Waffen und Schiesshilfen.
 
 <sup>5</sup> Über das Ergebnis der Schiessprüfung ist ein Standblatt auszufertigen, das von den Expertinnen und Experten zu unterzeichnen und an die Jagdprüfungskommission weiterzuleiten ist.
 
@@ -214,11 +214,11 @@ In beiden Teilen des Schiessprogramms sind Probeschüsse nicht erlaubt.
 
 ###### § 20 Rechtsmittel
 
-<sup>1</sup> Verfügungen und Entscheide im Zusammenhang mit diesem Reglement können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^7] angefochten werden.
+<sup>1</sup> Verfügungen und Entscheide im Zusammenhang mit diesem Reglement können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6] angefochten werden.
 
 ###### § 21 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Reglement über die Jägerprüfung vom 15. Juni 1993[^8] wird aufgehoben.
+<sup>1</sup> Das Reglement über die Jägerprüfung vom 15. Juni 1993[^7] wird aufgehoben.
 
 ###### § 22 Übergangsbestimmungen
 
@@ -237,7 +237,9 @@ G 2011 218
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 05.07.2011 | 01.08.2011 | Erstfassung | G 2011 218 |
+| Ingress | 23.01.2018 | 01.04.2018 | geändert | G 2018-015 |
 | § 1 Abs. 1 | 24.03.2015 | 01.06.2015 | geändert | G 2015 113 |
+| § 7 Abs. 1 | 23.01.2018 | 01.04.2018 | geändert | G 2018-015 |
 | § 11 Abs. 3 | 26.11.2013 | 01.04.2014 | eingefügt | G 2013 615 |
 | § 17 Abs. 1 | 24.03.2015 | 01.06.2015 | geändert | G 2015 113 |
 
@@ -249,12 +251,13 @@ G 2011 218
 | 26.11.2013 | 01.04.2014 | § 11 Abs. 3 | eingefügt | G 2013 615 |
 | 24.03.2015 | 01.06.2015 | § 1 Abs. 1 | geändert | G 2015 113 |
 | 24.03.2015 | 01.06.2015 | § 17 Abs. 1 | geändert | G 2015 113 |
+| 23.01.2018 | 01.04.2018 | Ingress | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 7 Abs. 1 | geändert | G 2018-015 |
 
 [^1]: SRL Nr. 725
 [^2]: SRL Nr. 40
 [^3]: SRL Nr. 73a
-[^4]: SR 455.1
-[^5]: SRL Nr. 725
-[^6]: SR 922.01
-[^7]: SRL Nr. 40
-[^8]: G 1993 257 (SRL Nr. 726)
+[^4]: SRL Nr. 725
+[^5]: SR 922.01
+[^6]: SRL Nr. 40
+[^7]: G 1993 257 (SRL Nr. 726)
