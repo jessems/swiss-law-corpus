@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20180101-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° gennaio 2018)
+del 22 settembre 1997 (Stato 1° aprile 2018)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -46,6 +46,7 @@ la trasformazione di derrate alimentari
 1 Per la trasformazione di derrate alimentari, eccettuati lievito e vino, possono essere
 
 utilizzati:8
+
 RU 1977 2519
 1
 La designazione dell’unità amministrativa è stata adattata in applicazione
@@ -97,10 +98,9 @@ e.
 minerali, compresi oligoelementi, vitamine, amminoacidi e micronutrienti,
 unicamente se la loro utilizzazione nelle derrate alimentari in cui sono contenute è prescritta dalla legge.
 
-2 Ai
-
-fini del calcolo di cui all’articolo 18 capoverso 1 lettera b dell’ordinanza
+2 Ai fini del calcolo di cui all’articolo 18 capoverso 1 lettera b dell’ordinanza
 sull’agricoltura biologica:
+
 a.
 
 gli additivi alimentari ai sensi dell’allegato 3 parte A, che nella colonna dei
@@ -259,6 +259,7 @@ animali da reddito
 1 Per quanto concerne le esigenze proprie della specie poste alla detenzione biolo-
 
 gica di animali da reddito sono applicabili le disposizioni secondo l’allegato 5.
+
 2 Le esigenze poste alla corte e all’area con clima esterno nonché altre caratteristiche
 
 relative al ricovero delle varie specie di animali sono contemplate nell’allegato 6.
@@ -298,11 +299,11 @@ quanto alla vera natura del prodotto.
 2 In mancanza di fonti alimentari naturali sono ammessi gli additivi chimici di
 
 sintesi indispensabili affinché la razione alimentare sia adeguata ai bisogni.
+
 3 L’estrazione
 
 mediante solventi organici eccettuato l’etanolo, l’indurimento dei
 grassi e la raffinazione mediante trattamento chimico sono vietati.
-
 18
 19
 20
@@ -402,6 +403,7 @@ Trasmissione dei dati da parte degli enti di certificazione
 1 I dati relativi all’anno precedente vanno trasmessi ogni anno entro il 31 gennaio
 
 all’Ufficio federale dell’agricoltura (UFAG).
+
 2 Per la trasmissione dei dati del rapporto annuale secondo l’articolo 30d capoverso
 
 3 dell’ordinanza del 22 settembre 1997 sull’agricoltura biologica, gli enti di certificazione utilizzano i modelli di cui all’allegato 12 della presente ordinanza. L’organo
@@ -423,6 +425,7 @@ Principio della globalità aziendale
 1 Qualora un apicoltore disponga di diversi apiari nella medesima regione, ognuno di
 
 essi deve adempiere le esigenze della presente ordinanza.
+
 2 Singoli apiari possono avere un’ubicazione che non soddisfa le esigenze previste
 
 all’articolo 9, a condizione che tutte le altre disposizioni siano adempiute. In tal
@@ -471,16 +474,18 @@ rare ogni anno il 10 per cento di api regine e sciami non conformi alle disposiz
 della presente ordinanza, a condizione che le api regine e gli sciami siano collocati
 in alveari con favi o fogli cerei provenienti da unità di produzione biologica. In tal
 caso non si applica il periodo di conversione.
+
 2bis Per gli esami funzionali di cui all’articolo 4 dell’ordinanza del 14 novembre
+
 200727 sull’allevamento di animali, le api che non provengono da aziende biologiche
 possono essere tenute nell’azienda biologica, a condizione che siano collocate in
 alveari con favi o fogli cerei provenienti da unità di produzione biologica. In questo
 caso non vi è un periodo di conversione.28
 3 In caso di elevata mortalità a causa di problemi sanitari o di catastrofi è possibile,
+
 dopo avere ottenuto a titolo preliminare l’autorizzazione scritta dell’ente di certificazione, ricostituire gli apiari attraverso l’acquisto di colonie provenienti da allevamenti convenzionali, se non sono disponibili colonie che soddisfano le esigenze
 della presente ordinanza; in questo caso va rispettato un periodo di conversione di un
 anno.29
-
 Art. 9
 
 Ubicazione degli apiari
@@ -533,6 +538,7 @@ trasformazione e d’imballaggio. Se il DEFR non ha designato alcuna zona o regi
 di cui all’articolo 16h capoverso 3 dell’ordinanza sull’agricoltura biologica,
 l’apicoltore è tenuto a fornire all’ente di certificazione adeguate prove documentali,
 incluse eventuali analisi appropriate, per dimostrare che le aree di bottinaggio accessibili alle sue colonie rispondono ai criteri previsti dalla presente ordinanza.31
+
 2 L’ente di certificazione deve essere informato degli spostamenti degli apiari entro
 
 un termine con esso convenuto (p. es., registro delle migrazioni).
@@ -595,10 +601,11 @@ Agricoltura biologica. O del DEFR
 910.181
 
 4 La nutrizione artificiale è autorizzata soltanto tra l’ultima raccolta di miele e i
+
 15 giorni prima dell’inizio del successivo periodo di flusso del nettare o della mielata.
 5 Nel registro degli apiari la nutrizione artificiale deve essere documentata come
-
 segue: tipo di prodotto, date, quantità e colonie nelle quali questo tipo di alimentazione è stato utilizzato.
+
 Art. 13
 
 Profilassi
@@ -618,8 +625,8 @@ distruzione del materiale contaminato o delle sue fonti, rinnovo periodico
 della cera e sufficienti scorte di polline e miele nelle arnie.
 
 2 L’uso di medicinali allopatici ottenuti per sintesi chimica per trattamenti preventivi
-è vietato.
 
+è vietato.
 Art. 14
 
 Trattamenti veterinari
@@ -629,7 +636,6 @@ Trattamenti veterinari
 dinanza del 27 giugno 199534 sulle epizoozie. Se necessario, vanno isolate in un
 apposito apiario.
 2 I medicinali veterinari possono essere utilizzati soltanto se sono stati omologati
-
 dall’Istituto svizzero per gli agenti terapeutici. Fanno eccezione l’acido formico,
 l’acido lattico, l’acido acetico e l’acido ossalico nonché il mentolo, il timolo, l’eucaliptolo o la canfora per la lotta contro la Varroa jacobsoni.
 3 Contro le malattie e le epizoozie possono essere utilizzati solo prodotti fitoterapici
@@ -661,6 +667,7 @@ eucaliptolo e canfora per la lotta contro la Varroa jacobsoni.
 modo chiaro il tipo di prodotto (indicando i principi attivi in esso contenuti), i dettagli della diagnosi, la posologia (dosaggio), il metodo di somministrazione, la durata
 del trattamento e il periodo di attesa raccomandato; queste informazioni devono
 essere trasmesse all’ente di certificazione che deve autorizzare la commercializzazione dei rispettivi prodotti quali prodotti biologici.
+
 6 Del rimanente, si applicano le direttive del Centro svizzero di ricerche apicole della
 
 Stazione federale di ricerche lattiere concernenti la lotta contro le malattie delle api.
@@ -683,19 +690,23 @@ di animali.36
 sentita. La preferenza va data a procedimenti di selezione e di riproduzione naturali.
 Al riguardo, occorre tenere conto dell’istinto sciamatorio. L’uso di api modificate
 geneticamente non è consentito.37
+
 4 La pratica della soppressione della covata maschile è ammessa solo per contenere
 
 l’infestazione da Varroa jacobsoni.
+
 5 L’uso di repellenti ottenuti per sintesi chimica durante le operazioni di smielatura è
 
 vietato.
+
 6 Si prenderà particolare cura nell’assicurare un’adeguata estrazione e trasforma-
 
 zione e un adeguato stoccaggio dei prodotti dell’apicoltura. Tutte le misure prese per
 soddisfare tali requisiti saranno registrate.
-7 L’asportazione dei melari e le operazioni di smielatura devono essere registrate nel
 
+7 L’asportazione dei melari e le operazioni di smielatura devono essere registrate nel
 registro dell’apiario.
+
 Art. 16
 
 Caratteristiche delle arnie e materiale utilizzato nell’apicoltura
@@ -703,6 +714,7 @@ Caratteristiche delle arnie e materiale utilizzato nell’apicoltura
 1 Le arnie devono essere costituite essenzialmente da materiali naturali che non pre-
 
 sentino rischi di contaminazione per l’ambiente o i prodotti dell’apicoltura.
+
 35
 36
 37
@@ -722,10 +734,12 @@ Agricoltura biologica. O del DEFR
 2 Ad eccezione dei prodotti per la lotta contro le malattie e le epizoozie, nelle arnie
 
 possono essere utilizzate solo sostanze naturali quali propoli, cera e oli vegetali.
+
 3 La cera per i nuovi telaini deve provenire da unità di produzione biologica. L’ente
 
 di certificazione può autorizzare l’uso di cera convenzionale in particolare nel caso
 di nuovi impianti o durante il periodo di conversione, qualora la cera prodotta biologicamente non sia disponibile in commercio.
+
 4 Per l’estrazione del miele è vietato l’impiego di favi che contengano covata.
 5 Per la protezione dei materiali (telaini, arnie, favi), in particolare dai parassiti, sono
 
@@ -823,7 +837,9 @@ da un ente di certificazione legittimato conformemente all’articolo 23 o
 3. effettuare un controllo fisico ove opportuno in base alla sua valutazione
 del rischio.
 
-4 L’autorità o l’ente di certificazione conferma mediante la dichiarazione nella
+4 L’autorità
+
+o l’ente di certificazione conferma mediante la dichiarazione nella
 casella 18 del certificato di controllo, che il prodotto in questione è stato ottenuto
 conformemente alle disposizioni dell’ordinanza sull’agricoltura biologica o del
 regolamento (CE) n. 834/200741.
@@ -849,14 +865,17 @@ Esigenze poste al certificato di controllo
 
 ordinanza o al modello di cui all’allegato V del regolamento (CE) n. 1235/200842.
 Deve essere redatto in tedesco, francese, italiano o inglese.43
+
 2 Modifiche successive devono essere certificate dall’autorità o dall’ente di certifica-
 
 zione emittente.
+
 3 Il certificato di controllo deve essere rilasciato in un unico esemplare originale. Il
 
 primo destinatario o l’importatore può fare una copia del certificato allo scopo di
 informare l’ente di certificazione. Ogni copia deve recare l’indicazione «COPIA» o
 «DUPLICATO».
+
 4 Per originale del certificato di controllo si intende:
 
 a.
@@ -928,6 +947,7 @@ fisici in base a una valutazione del rischio.
 2 Chiunque abbia accesso a Traces deve notificare senza indugio mediante Traces
 
 all’ente competente eventuali irregolarità e infrazioni.
+
 3 Al ricevimento dell’invio, il primo destinatario compila la casella 21 del certificato
 
 di controllo per confermare che il ricevimento dell’invio è stato effettuato in conformità dell’allegato 1 numero 8.5 dell’ordinanza sull’agricoltura biologica. Trasmette quindi l’originale all’importatore che figura nella casella 11 del certificato di
@@ -949,16 +969,20 @@ Suddivisione di un invio prima dello sdoganamento
 
 più lotti, anteriormente alla suddivisione dev’essere terminata la procedura giusta
 l’articolo 16d capoverso 1.
+
 2 Per ciascuno dei lotti risultanti dalla suddivisione, l’importatore trasmette mediante
 
 Traces all’ente di certificazione anche un estratto del certificato di controllo.50
+
 3 L’estratto del certificato di controllo è redatto in conformità dell’allegato 9 parte
 
 B.51
+
 4 Il competente ente di certificazione dell’importatore compila la casella 13 per
 
 confermare che l’estratto del certificato di controllo si riferisce al certificato di
 controllo indicato nella casella 3.52
+
 5 Una copia di ogni estratto del certificato di controllo è conservata unitamente
 
 all’originale del certificato di controllo dall’importatore. Essa deve recare l’indicazione «COPIA» o «DUPLICATO».
@@ -1152,11 +1176,12 @@ alimenti proteici non biologici fino al 31 dicembre 2015. La quota degli aliment
 proteici non provenienti da coltura biologica è limitata al 5 per cento del consumo
 alimentare totale di suini e pollame, calcolato annualmente in percentuale di sostanza secca. Le materie prime per alimenti per animali di cui all’allegato 7 parte A
 numero 2 sono considerati alimenti proteici per animali.
+
 2 Fino al 31 dicembre 2014 gli alimenti per animali possono essere prodotti confor-
 
 memente al diritto anteriore.
-3 Al 1° gennaio 2015, le giacenze di alimenti per animali prodotti conformemente al
 
+3 Al 1° gennaio 2015, le giacenze di alimenti per animali prodotti conformemente al
 diritto anteriore possono essere vendute fino ad esaurimento oppure somministrate
 agli animali fino alla scadenza della data di conservazione.
 4 Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2018.62
@@ -1331,8 +1356,8 @@ condizioni per l’uso
 Acidi grassi (preparati a base di sapone)
 Tutti gli usi autorizzati, salvo erbicida
 Anidride carbonica
-Coadiuvanti per l’aumento dell’efficacia
 Sostanze non ottenute per sintesi chimica
+Coadiuvanti per l’aumento dell’efficacia
 quali olio di resina di pino e olio di paraffina
 Composti del rame sotto forma di idrossido
 Quantitativo annuo massimo di 4 kg di ramedi rame, ossicloruro di rame, solfato di rame metallo per ettaro
@@ -1616,8 +1641,8 @@ concimi***
 2.3 Microelementi
 Microelementi*
 2.4 Colture di microrganismi per il trattamento dei suoli
-Preparati di microrganismi
 Esclusi i microrganismi geneticamente
+Preparati di microrganismi
 (funghi, batteri)*
 modificati.
 3. Preparati
@@ -1751,8 +1776,8 @@ Ammesso (escluso l’utilizzo Ammesso (escluso
 l’utilizzo come colorante o
 come colorante o per
 l’arricchimento in calcio di per l’arricchimento in
-prodotti)
 calcio di prodotti)
+prodotti)
 E 220
 Anidride solforosa
 Ammessa soltanto per i
@@ -1980,28 +2005,23 @@ E 414*
 E 415
 E 418
 
-Farina di semi di carrube
+Farina di semi di carrube Ammessa
+Ammessa
 Gomma di guar
 Gomma arabica
+Ammessa
 Gomma di xantano
+Ammessa
 Gomma di gellano
-
-E 422
-
-Glicerolo
-
-Ammessa
-Ammessa
-Ammessa
-Ammessa
 Ammessa soltanto nella
 forma ad alto tasso di acile
+E 422
+Glicerolo
 Ammesso soltanto per
 estratti vegetali e aromi
 Soltanto di origine vegetale
-Ammessa
-
 E 440*(i) Pectina
+Ammessa
 E 464
 
 E 500
@@ -2040,18 +2060,18 @@ Non ammesso
 
 Ammessa soltanto per
 prodotti lattiero-caseari
-Ammessa soltanto per la
 IdrossipropilmetilAmmessa soltanto per la
-produzione di materiale da produzione di materiale da
+Ammessa soltanto per la
 cellulosa
+produzione di materiale da produzione di materiale da
 incapsulamento per capsule incapsulamento per
 capsule
 Carbonati di sodio
 Ammessi
 Ammessi
-Carbonati di potassio
 Ammessi
 Non ammessi
+Carbonati di potassio
 Carbonati di ammonio
 Ammessi
 Non ammessi
@@ -2082,9 +2102,9 @@ Talco
 Ammesso
 agente di rivestimento per
 prodotti a base di carne
-Non ammessa
 Cera d’api
 Ammessa soltanto come
+Non ammessa
 agente di rivestimento per
 prodotti dolciari; soltanto
 da apicoltura biologica
@@ -2178,18 +2198,18 @@ docce accessibili al pubblico
 Ammesso soltanto come
 Non ammesso
 coagulante
+Non ammesso
+Ammesso
 Ammesso
 Non ammesso
 Non ammesso
-Ammesso
+Ammesso soltanto come
+coagulante
 Ammesso soltanto come
 Non ammesso
 coagulante
-Non ammesso
-Ammesso soltanto come
-coagulante
-Ammessi soltanto per
 Non ammessi
+Ammessi soltanto per
 l’essicazione dell’uva
 Ammesso
 Ammesso
@@ -2356,8 +2376,8 @@ Ammessa
 Ammessa soltanto come
 distaccante
 Soltanto da apicoltura biologica
-Non ammessa
 Ammessa soltanto come
+Non ammessa
 distaccante
 Soltanto se ottenuta da materie
 prime biologiche
@@ -2368,8 +2388,8 @@ biologica
 Per la trasformazione del
 pesce, solo da fonte biotecnologica, tranne se ottenuto
 con o a partire da OGM
-Ammessa solo nella fabbriAmmessa solo nelcazione di idromele
-la fabbricazione di vini
+Ammessa solo nelAmmessa solo nella fabbrila fabbricazione di vini
+cazione di idromele
 di frutta, compresi il sidro
 di mele e il sidro di pere
 Ammesso solo nella fabbriAmmesso solo nelcazione di idromele
@@ -2383,11 +2403,11 @@ come raccolto in modo
 come raccolto in modo
 sostenibile. Il legno deve
 sostenibile. Il legno deve
-essere esente da componenti essere esente da componentossiche (trattamento postti tossiche (trattamento
-raccolto, tossine presenti in post-raccolto, tossine
-presenti in natura o tossine
-natura o tossine da microda microorganismi)
+essere esente da componenti essere esente da componenti tossiche (trattamento
+tossiche (trattamento postraccolto, tossine presenti in post-raccolto, tossine
+natura o tossine da micropresenti in natura o tossine
 organismi)
+da microorganismi)
 
 Cera di carnauba
 
@@ -2541,10 +2561,24 @@ di lievito
 Denominazione
 
 Condizioni per l’uso
+lievito primario
 
 Cloruro di calcio
 Biossido di carbonio
 Acido citrico
+Acido lattico
+Azoto
+Ossigeno
+Fecola di patate
+
+Carbonati di sodio
+Oli vegetali
+
+74
+
+36
+
+preparazioni/formulazioni di lievito
 
 Ammesso
 Non ammesso
@@ -2565,27 +2599,11 @@ Soltanto da produzione biologica
 Ammessi soltanto per regolare il pH Ammessi soltanto per regolare
 il pH
 Ammessi soltanto come lubrificanti, Ammessi soltanto come
-distaccanti o antischiumogeni
 lubrificanti, distaccanti o
+distaccanti o antischiumogeni
 antischiumogeni
 Soltanto da produzione biologica
 Soltanto da produzione biologica
-
-lievito primario
-
-Acido lattico
-Azoto
-Ossigeno
-Fecola di patate
-
-Carbonati di sodio
-Oli vegetali
-
-74
-
-36
-
-preparazioni/formulazioni di lievito
 
 Introdotto dal n. III cpv. 3 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357). Aggiornato
 dal n. III cpv. 2 dell’O del DEFR del 1° set. 2016, in vigore dal 1° ott. 2016 (RU 2016
@@ -2661,8 +2679,8 @@ Denominazione dei prodotti o delle sostanze
 
 Numero 7: Impiego
 
-a. Il tenore massimo di anidride solforosa non
 – Anidride solforosa
+a. Il tenore massimo di anidride solforosa non
 – Disolfito di potassio o metabisolfito di potassio
 deve superare 100 mg/l per i vini rossi, se il
 tenore di zuccheri residui è inferiore a 2 g/l;
@@ -3032,33 +3050,33 @@ CA-ORG-006 Ecocert Canada
 www.ecocertcanada.com
 CA-ORG-007 Fraser Valley Organic Producers Association www.fvopa.ca
 (FVOPA)
-www.goa-online.org
 CA-ORG-008 Global Organic Alliance
+www.goa-online.org
 CA-ORG-009 International Certification Services Incorpora- www.ics-intl.com
 ted (ICS)
 CA-ORG-010 LETIS SA
 www.letis.org
-CA-ORG-011 Oregon Tilth Incorporated (OTCO)
 http://tilth.org
+CA-ORG-011 Oregon Tilth Incorporated (OTCO)
 CA-ORG-012 Organic Certifiers
 www.organiccertifiers.com
-www.ocia.org
 CA-ORG-013 Organic Crop Improvement Association
+www.ocia.org
 (OCIA)
 www.opam-mb.com
 CA-ORG-014 Organic Producers Association of Manitoba
 Cooperative Incorporated (OPAM)
-CA-ORG-015 Pacific Agricultural Certification Society
 www.pacscertifiedorganic.ca
+CA-ORG-015 Pacific Agricultural Certification Society
 (PACS)
-www.ocpro.ca
 CA-ORG-016 Pro-Cert Organic Systems Ltd (Pro-Cert)
+www.ocpro.ca
 CA-ORG-017 Quality Assurance International Incorporated www.qai-inc.com
 (QAI)
-www.qcsinfo.org
 CA-ORG-018 Quality Certification Services (QCS)
-CA-ORG-019 Organisme de Certification Québec Vrai
+www.qcsinfo.org
 www.quebecvrai.org
+CA-ORG-019 Organisme de Certification Québec Vrai
 (OCQV)
 CA-ORG-021 TransCanada Organic Certification Services www.tcocert.ca
 (TCO Cert)
@@ -3273,8 +3291,8 @@ ASAC Stands for Axis’ System for Auditing www.axis-asac.net
 and Certification and Association for Sustainable Agricultural Certification
 Environmentally Friendly Rice Network
 www.epfnetwork.org/okome
-www.d-b.ne.jp/oitayuki
-Ooita Prefecture Organic Agricultural Research Center
+Ooita Prefecture Organic Agricultural Rewww.d-b.ne.jp/oitayuki
+search Center
 AINOU
 www.ainou.or.jp/ainohtm/
 disclosure/nintei-kouhyou.htm
@@ -3287,23 +3305,23 @@ ninntei20110201.html
 Center for Eco-design Certification Co. Ltd. www.eco-de.co.jp/ list.html
 Organic Certification Association
 http://yuukinin.org/index.html
-www.npo-jefa.com
 Japan Eco-system Farming Association
+www.npo-jefa.com
 Hiroshima Environment and Health Associa- www.kanhokyo.or.jp/jigyo/
-tion
 jigyo_05A.html
+tion
 Assistant Center of Certification and Inspec- www.accis.jp
 tion for Sustainability
-Organic Certification Organization Co. Ltd.
 www.oco45.net
-http://inasaku.or.tv
+Organic Certification Organization Co. Ltd.
 Rice Research Organic Food Institute
+http://inasaku.or.tv
 Aya town miyazaki, Japan
 www.town.aya. miyazaki.jp/
 ayatown/ organicfarming/
 index.html
-Tokushima Organic Certified Association
 www.tokukaigi.or.jp/ yuuki/
+Tokushima Organic Certified Association
 Association of Certified Organic Hokkaido
 www.acohorg.org/
 NPO Kumamoto Organic Agriculture Asso- www.kumayuken.org/jas/
@@ -3311,22 +3329,22 @@ ciation
 certification/index.html
 Hokkaido Organic Promoters Association
 www.hosk.jp/CCP.html
-www8.ocn.ne.jp/~koaa/ jisseAssociation of organic agriculture certificaki.html
-tion Kochi corporation NPO
+Association of organic agriculture certificawww8.ocn.ne.jp/~koaa/ jissetion Kochi corporation NPO
+ki.html
 LIFE Co., Ltd.
 www.life-silver.com/jas/"
-www.vaw.ne.jp/aso/woca
 Wakayama Organic Certified Association
+www.vaw.ne.jp/aso/woca
 Shimane Organic Agriculture Association
 www.shimane-yuki.or.jp/
 index.html
-The Mushroom Research Institute of Japan
 www.kinoko.or.jp
+The Mushroom Research Institute of Japan
 International Nature Farming Research Center www.infrc.or.jp
 Organic Certification Center
 www.organic-cert.or.jp
-http://www.jfrl.or.jp/jas.html
 Japan Food Research Laboratories
+http://www.jfrl.or.jp/jas.html
 Leafearth Company
 http://www.leafearth.jp/
 
@@ -3403,28 +3421,28 @@ IMO Control Private Limited
 www.imocontrol.in
 Indian Organic Certification Agency (Inwww.indocert.org
 docert)
-www.iscoporganiccertification.
 ISCOP (Indian Society for Certification
-org
+www.iscoporganiccertification.
 of Organic Products)
+org
 Lacon Quality Certification Pvt. Ltd.
 www.laconindia.com
 Natural Organic Certification Agro Pvt. Ltd. www.nocaagro.com
-OneCert Asia Agri Certification Pvt. Ltd.
 www.onecertasia.in
+OneCert Asia Agri Certification Pvt. Ltd.
 SGS India Pvt. Ltd.
 www.sgsgroup.in
 Uttarakhand State Organic Certification Agen- www.organicuttarakhand.org/
-certification.html
 cy (USOCA)
+certification.html
 Vedic Organic Certification Agency
 www.vediccertification.com
-www.krishi.rajasthan.gov.in
 Rajasthan Organic Certification Agency
+www.krishi.rajasthan.gov.in
 (ROCA)
 Chhattisgarh Certification Society (CGCERT) www.cgcert.com
-www.tnocd.net
-Tamil Nadu Organic Certification Department (TNOCD)
+Tamil Nadu Organic Certification Departwww.tnocd.net
+ment (TNOCD)
 Intertek India Pvt. Ltd.
 www.intertek.com
 
@@ -3446,8 +3464,8 @@ Madhya Pradesh State Organic Certification www.mpkrishi.org
 Agency (MPSOCA)
 Faircert Certification Services Pvt. Ltd.
 www.faircert.com
-Odisha State Organic Certification Agency
 www.ossopca.nic.in
+Odisha State Organic Certification Agency
 Gujarat Organic Products Certification Agency www.gopca.in
 Uttar Pradesh State Organic Certification
 www.upsoca.org
@@ -4088,9 +4106,7 @@ In Svizzera non è disciplinata dall’ordinanza sull’agricoltura biologica (a
 dell’ordinanza sull’agricoltura biologica)
 
 2
-
 Elenco
-
 Agreco R.F. Göderz GmbH
 1. Indirizzo: Mündener Strasse 19, 37218 Witzenhausen, Germania
 2. Sito internet: www.agrecogmbh.de
@@ -4148,8 +4164,8 @@ X
 –
 –
 
-Introdotto dal n. II cpv. 3 dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6349).
+Introdotto dal n. II cpv. 3 dell’O del DEFR del 18 ott. 2017 (RU 2017 6349). Aggiornato
+dal n. I dell’O dell’UFAG del 26 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 1111).
 Regolamento (CE) della Commissione dell’8 dicembre2008 recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di
 importazione di prodotti dai paesi terzi, GU L 334 del 12.12.2008, pag. 25; modificato da
 ultimo dal regolamento di esecuzione (UE) 2017/872, GU L 134 del 23.5.2017, pag. 6.
@@ -4219,12 +4235,6 @@ Paese
 
 Numero di codice
 
-Albania
-Kosovo
-
-AL-BIO-139
-XK-BIO-139
-
 Categoria di prodotti
 A
 
@@ -4237,6 +4247,12 @@ D
 E
 
 F
+
+Albania
+Kosovo
+
+AL-BIO-139
+XK-BIO-139
 
 X
 X
@@ -4495,13 +4511,13 @@ Balkan Biocert Skopje
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Numero di codice
-
 Macedonia
 
-MK-BIO-157
-
 58
+
+Numero di codice
+
+MK-BIO-157
 
 Categoria di prodotti
 A
@@ -4543,6 +4559,19 @@ Bioagricert Srl
 Paese
 
 Numero di codice
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 Albania
 Bangladesh
@@ -4593,19 +4622,6 @@ TH-BIO-132
 TR-BIO-132
 UA-BIO-132
 VN-BIO-132
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
 
 X
 X
@@ -5272,10 +5288,6 @@ Paese
 
 Numero di codice
 
-Georgia
-
-GE-BIO-117
-
 Categoria di prodotti
 A
 
@@ -5288,6 +5300,10 @@ D
 E
 
 F
+
+Georgia
+
+GE-BIO-117
 
 X
 
@@ -6639,19 +6655,6 @@ Paese
 
 Numero di codice
 
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
 Andorra
 AD-BIO-154
 Emirati Arabi Uniti
@@ -6698,6 +6701,19 @@ Cile
 CL-BIO-154
 Camerun
 CM-BIO-154
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 X
 X
@@ -7629,33 +7645,7 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Turchia
-Taiwan
-Tanzania
-Ucraina
-Uganda
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Vanuatu
-Samoa
-Sudafrica
-
 Numero di codice
-
-TR-BIO-154
-TW-BIO-154
-TZ-BIO-154
-UA-BIO-154
-UG-BIO-154
-UY-BIO-154
-UZ-BIO-154
-VE_BIO-154
-VN-BIO-154
-VU-BIO-154
-WS-BIO-154
-ZA-BIO-154
 
 Categoria di prodotti
 A
@@ -7671,6 +7661,45 @@ E
 F
 
 X
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+
+Turchia
+Taiwan
+Tanzania
+Ucraina
+Uganda
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Vanuatu
+Samoa
+Sudafrica
+
+TR-BIO-154
+TW-BIO-154
+TZ-BIO-154
+UA-BIO-154
+UG-BIO-154
+UY-BIO-154
+UZ-BIO-154
+VE_BIO-154
+VN-BIO-154
+VU-BIO-154
+WS-BIO-154
+ZA-BIO-154
+
+X
 X
 X
 X
@@ -7732,19 +7761,6 @@ X
 –
 –
 –
-–
-X
-
-X
-–
-–
-–
-–
-–
-–
-–
-–
-X
 –
 X
 
@@ -7791,6 +7807,19 @@ Paese
 
 Numero di codice
 
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 Armenia
 Bielorussia
 Iran
@@ -7804,19 +7833,6 @@ IR-BIO-112
 PK-BIO-112
 RU-BIO-112
 UA-BIO-112
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
 
 X
 X
@@ -7869,47 +7885,6 @@ X
 
 Promovimento dell’agricoltura in generale
 
-Egyptian Center of Organic Agriculture (ECOA)
-1. Indirizzo: 15 Nadi El-Seid Street, Dokki, Cairo, Egitto
-2. Sito internet: www.ecoa.com.eg
-3. Paesi, numeri di codice e categorie di prodotti interessate:
-Paese
-
-Egitto
-
-Numero di codice
-
-EG-BIO-164
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-
-–
-
-–
-
-X
-
-–
-
-–
-
-4. Eccezioni: prodotti in conversione e vino
-5. Norme di produzione: ECOA Production standard and control measures for
-equivalent application of Reg. (EC) No. 834/2007 and Reg. 889/2008
-
 Florida Certified Organic Growers and Consumers, Inc. (FOG), DBA
 as Quality Certification Services (QCS)
 1. Indirizzo: P.O.Box 12311, Gainesville, FL 32604, USA
@@ -7917,13 +7892,6 @@ as Quality Certification Services (QCS)
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Repubblica
-Dominicana
-Ecuador
-Guatemala
-Honduras
-Messico
-
 Numero di codice
 
 Categoria di prodotti
@@ -7938,6 +7906,13 @@ D
 E
 
 F
+
+Repubblica
+Dominicana
+Ecuador
+Guatemala
+Honduras
+Messico
 
 DO-BIO-144
 
@@ -7996,13 +7971,6 @@ IBD Certificações Ltda.
 Brasile
 2. Sito Internet: www.ibd.com.br
 3. Paesi, numeri di codice e categorie di prodotti interessate:
-
-72
-
-910.181
-
-Agricoltura biologica. O del DEFR
-
 Paese
 
 Brasile
@@ -8060,6 +8028,12 @@ IMO Cert Latinoamérica Ltda.
 1. Indirizzo: Calle Pasos Kanki 2134, Cochabamba, Bolivia
 2. Sito Internet: http://www.imocert.bio
 3. Paesi, numeri di codice e categorie di prodotti interessate:
+72
+
+910.181
+
+Agricoltura biologica. O del DEFR
+
 Paese
 
 Bolivia
@@ -8193,20 +8167,12 @@ X
 5. Norme di produzione: Reglamento sobre Produccion y Etiquetado de Productos
 Ecologicos en Latinoamérica y el Caribe
 
-73
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
 IMO Control Private Limited
 1. Indirizzo: No. 3627, 1st Floor, 7th Cross, 13th «G» Main, H.A.L. 2nd Stage,
 Bangalore 560 008, India
 2. Sito Internet: www.imocontrol.in
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
-
-Numero di codice
 
 Afghanistan
 Bangladesh
@@ -8221,6 +8187,8 @@ Filippine
 Pakistan
 Tailandia
 Vietnam
+
+Numero di codice
 
 AF-BIO-147
 BD-BIO-147
@@ -8333,6 +8301,12 @@ X
 –
 –
 
+73
+
+910.181
+
+Promovimento dell’agricoltura in generale
+
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4
 5. Norme di produzione: IMO IN Organic Standard
 
@@ -8342,7 +8316,15 @@ Indocert
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
+India
+Cambogia
+Sri Lanka
+
 Numero di codice
+
+IN -BIO-148
+KH -BIO-148
+LK -BIO-148
 
 Categoria di prodotti
 A
@@ -8356,14 +8338,6 @@ D
 E
 
 F
-
-India
-Cambogia
-Sri Lanka
-
-IN -BIO-148
-KH -BIO-148
-LK -BIO-148
 
 –
 X
@@ -8392,17 +8366,26 @@ X
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4
 5. Norme di produzione: Indocert Organic Standards for non EU Country Operators
 
-74
-
-910.181
-
-Agricoltura biologica. O del DEFR
-
 Istituto Certificazione Etica e Ambientale (ICEA)
 1. Indirizzo: Via G. Brugnoli 15, 40122 Bologna, Italia
 2. Sito Internet: www.icea.info
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
+
+Numero di codice
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 Emirati arabi uniti
 Albania
@@ -8419,17 +8402,6 @@ Madagascar
 Messico
 Malaysia
 Russia
-San Marino
-Senegal
-Siria
-Tailandia
-Turchia
-Ucraina
-Uruguay
-Uzbekistan
-Vietnam
-
-Numero di codice
 
 AE-BIO-115
 AL-BIO-115
@@ -8446,6 +8418,123 @@ MG-BIO-115
 MX-BIO-115
 MY-BIO-115
 RU-BIO-115
+
+X
+X
+–
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+–
+X
+
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+74
+
+910.181
+
+Agricoltura biologica. O del DEFR
+
+Paese
+
+San Marino
+Senegal
+Siria
+Tailandia
+Turchia
+Ucraina
+Uruguay
+Uzbekistan
+Vietnam
+
+Numero di codice
+
 SM-BIO-115
 SN-BIO-115
 SY-BIO-115
@@ -8469,21 +8558,6 @@ E
 
 F
 
-X
-X
-–
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-–
-X
 –
 X
 X
@@ -8494,21 +8568,6 @@ X
 X
 –
 
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-X
 –
 –
 –
@@ -8528,37 +8587,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-–
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -8578,37 +8607,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -8626,23 +8625,9 @@ Japan Organic and Natural Foods Association
 1. Indirizzo: Takegashi Bldg. 3rd floor, 3-5-3 Kyobashi, Chuo-ku,Tokyo, Giappone
 2. Sito Internet: www.jona-japan.org
 3. Paesi, numeri di codice e categorie di prodotti interessate:
-75
-
-910.181
-
 Paese
 
-Cina
-Giappone
-Taiwan
-
-Promovimento dell’agricoltura in generale
-
 Numero di codice
-
-CN-BIO-145
-JP-BIO-145
-TW-BIO-145
 
 Categoria di prodotti
 A
@@ -8656,6 +8641,14 @@ D
 E
 
 F
+
+Cina
+Giappone
+Taiwan
+
+CN-BIO-145
+JP-BIO-145
+TW-BIO-145
 
 X
 X
@@ -8684,26 +8677,17 @@ X
 4. Eccezioni: prodotti di cui all’allegato 4
 5. Norme di produzione: JONA Organic Standard 2013
 
+75
+
+910.181
+
+Promovimento dell’agricoltura in generale
+
 Kiwa BCS Öko-Garantie GmbH
 1. Indirizzo: Marientorgraben 3-5, 90402 Nürnberg, Germania
 2. Sito Internet: www.bcs-oeko.com
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
-
-Numero di codice
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
 
 Emirati arabi uniti
 Albania
@@ -8730,6 +8714,33 @@ Ghana
 Guatemala
 Hong Kong
 Honduras
+Haiti
+Indonesia
+Iran
+Giappone
+Kenya
+Kirghizistan
+Cambogia
+Corea del Sud
+Laos
+Sri Lanka
+
+76
+
+Numero di codice
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 AE-BIO-141
 AL-BIO-141
@@ -8852,6 +8863,16 @@ GH-BIO-141
 GT-BIO-141
 HK-BIO-141
 HN-BIO-141
+HT-BIO-141
+ID-BIO-141
+IR-BIO-141
+JP-BIO-141
+KE-BIO-141
+KG-BIO-141
+KH-BIO-141
+KR-BIO-141
+LA-BIO-141
+LK-BIO-141
 
 X
 X
@@ -8862,6 +8883,16 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
 –
 X
@@ -8872,29 +8903,9 @@ X
 –
 –
 –
-
 –
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
 –
 X
-
-–
-–
 –
 –
 –
@@ -8912,8 +8923,76 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-76
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 910.181
 
@@ -8921,16 +9000,6 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Haiti
-Indonesia
-Iran
-Giappone
-Kenya
-Kirghizistan
-Cambogia
-Corea del Sud
-Laos
-Sri Lanka
 Lesotho
 Moldova
 Montenegro
@@ -8962,19 +9031,12 @@ Tanzania
 Ucraina
 Uganda
 Uruguay
+Venezuela
+Kosovo
+Sudafrica
 
 Numero di codice
 
-HT-BIO-141
-ID-BIO-141
-IR-BIO-141
-JP-BIO-141
-KE-BIO-141
-KG-BIO-141
-KH-BIO-141
-KR-BIO-141
-LA-BIO-141
-LK-BIO-141
 LS-BIO-141
 MD-BIO-141
 ME-BIO-141
@@ -9006,286 +9068,6 @@ TZ-BIO-141
 UA-BIO-141
 UG-BIO-141
 UY-BIO-141
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-X
-–
-–
-–
-–
-–
-X
-–
-–
-X
-–
-–
-X
-–
-–
-–
-X
-–
-–
-–
-–
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-77
-
-910.181
-
-Paese
-
-Venezuela
-Kosovo
-Sudafrica
-
-Promovimento dell’agricoltura in generale
-
-Numero di codice
-
 VE-BIO-141
 XK-BIO-141
 ZA-BIO-141
@@ -9306,7 +9088,69 @@ F
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
+–
+–
+–
+–
+–
+–
+X
+–
+–
+X
+–
+–
+–
+–
+–
+X
+–
+–
+X
+–
+–
+X
+–
+–
+–
+X
+–
+–
+–
+–
+X
 –
 –
 X
@@ -9314,7 +9158,69 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 X
 X
@@ -9322,7 +9228,69 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -9330,6 +9298,12 @@ X
 4. Eccezioni: prodotti in conversione e vino. Specificazione: categoria di prodotti B
 – Cuba: sono riconosciuti soltanto i prodotti dell’apicoltura.
 5. Norme di produzione: BCS Organic Production Standards
+
+77
+
+910.181
+
+Promovimento dell’agricoltura in generale
 
 LACON GmbH
 1. Indirizzo: Moltkestrasse 4, 77654 Offenburg, Germania
@@ -9361,6 +9335,17 @@ Macedonia
 Mali
 Maurizio
 Messico
+Namibia
+Nigeria
+Nepal
+Serbia
+Russia
+Senegal
+Swaziland
+Togo
+Turchia
+Tanzania
+Ucraina
 
 78
 
@@ -9469,6 +9454,17 @@ MK-BIO-134
 ML-BIO-134
 MU-BIO-134
 MX-BIO-134
+NA-BIO-134
+NG-BIO-134
+NP-BIO-134
+RS-BIO-134
+RU-BIO-134
+SN-BIO-134
+SZ-BIO-134
+TG-BIO-134
+TR-BIO-134
+TZ-BIO-134
+UA-BIO-134
 
 X
 X
@@ -9483,6 +9479,17 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
 X
 –
@@ -9497,32 +9504,15 @@ X
 –
 –
 X
-
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
 X
 –
 X
-X
-X
-X
-X
+–
+–
+–
 X
 –
 
@@ -9539,7 +9529,79 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -9560,34 +9622,12 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Namibia
-Nigeria
-Nepal
-Serbia
-Russia
-Senegal
-Swaziland
-Togo
-Turchia
-Tanzania
-Ucraina
 Uganda
 Sudafrica
 Zimbabwe
 
 Numero di codice
 
-NA-BIO-134
-NG-BIO-134
-NP-BIO-134
-RS-BIO-134
-RU-BIO-134
-SN-BIO-134
-SZ-BIO-134
-TG-BIO-134
-TR-BIO-134
-TZ-BIO-134
-UA-BIO-134
 UG-BIO-134
 ZA-BIO-134
 ZW-BIO-134
@@ -9608,29 +9648,7 @@ F
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 
-–
-–
-–
-X
-–
-X
-–
-–
-–
-X
-–
 –
 –
 –
@@ -9638,29 +9656,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-–
 X
 X
 X
@@ -9668,29 +9664,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -9796,11 +9770,6 @@ X
 
 4. Eccezioni: prodotti in conversione e vino
 5. Norme di produzione: Ecological Standards of Mayacert
-79
-
-910.181
-
-Promovimento dell’agricoltura in generale
 
 NASAA Certified Organic Pty Ltd.
 1. Indirizzo: Unit 7/3 Mount Barker Road, Stirling SA 5152, Australia
@@ -9808,7 +9777,43 @@ NASAA Certified Organic Pty Ltd.
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
+Numero di codice
+
 Australia
+
+AU-BIO-119
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+–
+
+–
+
+–
+
+X
+
+–
+
+–
+
+79
+
+910.181
+
+Paese
+
 Indonesia
 Sri Lanka
 Malaysia
@@ -9820,9 +9825,10 @@ Timor Est
 Tonga
 Samoa
 
+Promovimento dell’agricoltura in generale
+
 Numero di codice
 
-AU-BIO-119
 ID-BIO-119
 LK-BIO-119
 MY-BIO-119
@@ -9847,7 +9853,6 @@ E
 
 F
 
-–
 X
 X
 X
@@ -9869,9 +9874,7 @@ X
 –
 –
 –
-–
 
-–
 –
 –
 –
@@ -9893,7 +9896,6 @@ X
 X
 X
 X
-X
 
 –
 –
@@ -9905,9 +9907,7 @@ X
 –
 –
 –
-–
 
-–
 –
 –
 –
@@ -9938,6 +9938,13 @@ Cambogia
 Laos
 Sri Lanka
 Myanmar
+Mozambico
+Nepal
+Oman
+Russia
+Arabia Saudita
+Singapore
+Tailandia
 
 80
 
@@ -9953,6 +9960,13 @@ KH-BIO-152
 LA-BIO-152
 LK-BIO-152
 MM-BIO-152
+MZ-BIO-152
+NP-BIO-152
+OM-BIO-152
+RU-Bio-152
+SA-BIO-152
+SG-BIO-152
+TH-BIO-152
 
 Categoria di prodotti
 A
@@ -9977,38 +9991,12 @@ X
 X
 X
 X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 X
 X
 X
 X
 X
-X
-X
-X
-X
+–
 X
 
 –
@@ -10021,7 +10009,75 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -10039,13 +10095,6 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Mozambico
-Nepal
-Oman
-Russia
-Arabia Saudita
-Singapore
-Tailandia
 Tanzania
 Uganda
 Vietnam
@@ -10053,13 +10102,6 @@ Samoa
 
 Numero di codice
 
-MZ-BIO-152
-NP-BIO-152
-OM-BIO-152
-RU-Bio-152
-SA-BIO-152
-SG-BIO-152
-TH-BIO-152
 TZ-BIO-152
 UG-BIO-152
 VN-BIO-152
@@ -10082,21 +10124,7 @@ X
 X
 X
 X
-X
-–
-X
-X
-X
-X
-X
 
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -10106,21 +10134,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -10130,21 +10144,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -10234,12 +10234,6 @@ X
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4
 5. Norme di produzione: ACB EU Equivalency Standard
 
-81
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
 Organic Agriculture Certification Thailand (ACT)
 1. Indirizzo: 801/21 Soi Ngamwongwan 27, Ngamwongwan Rd. Tambon Bangkhen,
 Muang, District, Nonthaburi 11000, Tailandia
@@ -10247,18 +10241,61 @@ Muang, District, Nonthaburi 11000, Tailandia
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Numero di codice
-
 Indonesia
 Laos
+
+Numero di codice
+
+ID-BIO-121
+LA-BIO-121
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+
+–
+–
+
+–
+–
+
+X
+X
+
+–
+–
+
+–
+–
+
+81
+
+910.181
+
+Paese
+
 Myanmar
 Malaysia
 Nepal
 Tailandia
 Vietnam
 
-ID-BIO-121
-LA-BIO-121
+Promovimento dell’agricoltura in generale
+
+Numero di codice
+
 MM-BIO-121
 MY-BIO-121
 NP-BIO-121
@@ -10278,8 +10315,6 @@ E
 
 F
 
-X
-X
 –
 –
 –
@@ -10291,11 +10326,7 @@ X
 –
 –
 –
-–
-–
 
-–
-–
 –
 –
 –
@@ -10307,19 +10338,13 @@ X
 X
 X
 X
-X
-X
 
 –
 –
 –
 –
 –
-–
-–
 
-–
-–
 –
 –
 –
@@ -10374,6 +10399,86 @@ Organic Standard
 01030, Ucraina
 2. Sito Internet: www.organicstandard.com.ua
 3. Paesi, numeri di codice e categorie di prodotti interessate:
+Paese
+
+Numero di codice
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+Armenia
+Azerbaigian
+Bielorussia
+Georgia
+Kirghizistan
+Kazakistan
+Moldova
+
+AM-BIO-108
+AZ-BIO-108
+BY-BIO-108
+GE-BIO-108
+KG-BIO-108
+KZ-BIO-108
+MD-BIO-108
+
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+X
+X
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+X
+–
+–
+X
+–
+
+–
+–
+X
+–
+–
+–
+–
 
 82
 
@@ -10383,26 +10488,12 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Armenia
-Azerbaigian
-Bielorussia
-Georgia
-Kirghizistan
-Kazakistan
-Moldova
 Russia
 Ucraina
 Uzbekistan
 
 Numero di codice
 
-AM-BIO-108
-AZ-BIO-108
-BY-BIO-108
-GE-BIO-108
-KG-BIO-108
-KZ-BIO-108
-MD-BIO-108
 RU-Bio-108
 UA-BIO-108
 UZ-BIO-108
@@ -10423,21 +10514,7 @@ F
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
 
-–
-–
-X
-X
-–
-–
-–
 –
 X
 –
@@ -10445,43 +10522,15 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
 
 –
-–
-X
-–
-–
-X
-–
-–
 X
 –
 
-–
-–
-X
-–
-–
-–
-–
 –
 X
 –
@@ -10495,6 +10544,8 @@ Organización Internacional Agropecuaria
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
+Numero di codice
+
 Argentina
 Bolivia
 Brasile
@@ -10505,8 +10556,6 @@ Panama
 Perù
 Paraguay
 Uruguay
-
-Numero di codice
 
 AR-BIO-110
 BO-BIO-110
@@ -10602,19 +10651,20 @@ X
 5. Norme di produzione: Accredited Certification Bodies Equivalent European
 Union Organic Production & Processing Standard for Third Countries
 
-83
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
 Organska Kontrola (OK)
 1. Indirizzo: Dzemala Bijedića br. 2; 71000 Sarajevo, Bosnia-Erzegovina
 2. Sito Internet: www.organskakontrola.ba
 3. Paesi, numeri di codice e categorie di prodotti interessate:
+
+83
+
+910.181
+
 Paese
 
 Bosnia-Erzegovina
+
+Promovimento dell’agricoltura in generale
 
 Numero di codice
 
@@ -10694,21 +10744,7 @@ Soil Association Certification Ltd.
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Bahamas
-Belize
-Camerun
-Colombia
-Algeria
-
-84
-
 Numero di codice
-
-BS-BIO-142
-BZ-BIO-142
-CM-BIO-142
-CO-BIO-142
-DZ-BIO-142
 
 Categoria di prodotti
 A
@@ -10723,10 +10759,40 @@ E
 
 F
 
+Bahamas
+Belize
+Camerun
+Colombia
+Algeria
+Egitto
+Ghana
+Hong Kong
+Iran
+Kenya
+Malawi
+
+BS-BIO-142
+BZ-BIO-142
+CM-BIO-142
+CO-BIO-142
+DZ-BIO-142
+EG-BIO-142
+GH-BIO-142
+HK-BIO-142
+IR-BIO-142
+KE-BIO-142
+MW-BIO-142
+
 X
 X
 –
 –
+X
+X
+X
+X
+X
+X
 X
 
 –
@@ -10734,19 +10800,7 @@ X
 X
 –
 –
-
 –
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-
 –
 –
 –
@@ -10758,6 +10812,50 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+84
 
 910.181
 
@@ -10765,12 +10863,6 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Egitto
-Ghana
-Hong Kong
-Iran
-Kenya
-Malawi
 Singapore
 Tailandia
 Uganda
@@ -10781,12 +10873,6 @@ Sudafrica
 
 Numero di codice
 
-EG-BIO-142
-GH-BIO-142
-HK-BIO-142
-IR-BIO-142
-KE-BIO-142
-MW-BIO-142
 SG-BIO-142
 TH-BIO-142
 UG-BIO-142
@@ -10815,19 +10901,7 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
 
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -10843,19 +10917,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -10871,19 +10933,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -10902,11 +10952,11 @@ Suolo e Salute Srl
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Numero di codice
-
 San Marino
 Senegal
 Ucraina
+
+Numero di codice
 
 SM-BIO-150
 SN-BIO-150
@@ -11771,14 +11821,15 @@ Parte A:
 Certificato di controllo per l’importazione di prodotti
 dell’agricoltura biologica
 Confederazione Svizzera
-Certificato di controllo per l’importazione di prodotti dell’agricoltura biologica
+Certificato di controllo per l’importazione di prodotti dell’agricoltura
+biologica
 1. Ente di certificazione o autorità emittente
 (nome, indirizzo e numero di codice)
 
 2. Importazione secondo:
 ordinanza sull’agricoltura biologica,
-articolo 23 (elenco dei Paesi)
 □
+articolo 23 (elenco dei Paesi)
 ordinanza sull’agricoltura biologica,
 articolo 23a (riconoscimento degli enti di
 certificazione e delle autorità di controllo
@@ -11872,10 +11923,8 @@ Timbro
 21. Dichiarazione del primo destinatario
 Si conferma che il ricevimento delle merci è avvenuto in conformità dell’allegato 1 numero
 8.5 dell’ordinanza sull’agricoltura biologica.
-Nome della società
-93
 
-Data
+93
 
 Regolamento (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione
 biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE)
@@ -11887,6 +11936,10 @@ n. 2092/91, GU L 189 del 20 lug. 2007, pag. 1; modificato da ultimo dal regolame
 910.181
 
 Promovimento dell’agricoltura in generale
+
+Nome della società
+
+Data
 
 Nome e firma del responsabile
 
@@ -11900,8 +11953,8 @@ rilasciato il certificato di controllo di base
 
 2. Importazione secondo:
 ordinanza sull’agricoltura biologica,
-□
 articolo 23 (elenco dei Paesi)
+□
 ordinanza sull’agricoltura biologica,
 articolo 23a (riconoscimento degli enti di
 certificazione e delle autorità di controllo
