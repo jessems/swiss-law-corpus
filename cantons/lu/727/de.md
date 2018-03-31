@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "727"
 title: "Verordnung über die Abschätzung von Wildschaden"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/727/versions/2196/show_as_json"
+version: "2018-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/727/versions/3255/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11421"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die Abschätzung von Wildschaden
 
-vom 22.03.1976 (Stand 01.06.2013)
+vom 22.03.1976 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^1],
+gestützt auf § 43 Absatz 7 des Kantonalen Jagdgesetzes vom 4. Dezember 2017[^1],
 
-auf Antrag des Volkswirtschaftsdepartementes,
+auf Antrag des Volkswirtschaftsdepartementes, \*
 
 beschliesst:
 
@@ -41,11 +41,11 @@ beschliesst:
 - b. der Name des Jagdpächters, bei einer Mehrzahl von Jagdpächtern (Jagdgesellschaft) der Name desjenigen, der ins Recht gefasst werden soll,
 - c. der Schadenort,
 - d. der Forderungsbetrag,
-- e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
+- e. \* sofern der Streitwert mehr als Fr. 500.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
 
 ###### § 4 Bestellung der Schätzungskommission
 
-<sup>1</sup> Beträgt der Streitwert mehr als Fr. 100.– und hat der Geschädigte das von ihm zu ernennende Mitglied der Kommission bezeichnet, so fordert der Obmann den Jagdpächter zur Bekanntgabe des von ihm zu ernennenden Mitgliedes auf.
+<sup>1</sup> Beträgt der Streitwert mehr als Fr. 500.– und hat der Geschädigte das von ihm zu ernennende Mitglied der Kommission bezeichnet, so fordert der Obmann den Jagdpächter zur Bekanntgabe des von ihm zu ernennenden Mitgliedes auf. \*
 
 <sup>2</sup> Kommt der Jagdpächter der Aufforderung nicht nach, so ernennt der Obmann selber das Mitglied.
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 5 Ort und Zeitpunkt der Verhandlung
 
-<sup>1</sup> Die Verhandlung hat, sofern nicht besondere Gründe gegeben sind, bei Streitigkeiten bis zu Fr. 100.– innert zehn Tagen nach Geltendmachung des Schadens, bei Streitigkeiten über Fr. 100.– innert zehn Tagen nach Bestellung der Schätzungskommission am Schadenort stattzufinden.
+<sup>1</sup> Die Verhandlung hat, sofern nicht besondere Gründe gegeben sind, bei Streitigkeiten bis zu Fr. 500.– innert zehn Tagen nach Geltendmachung des Schadens, bei Streitigkeiten über Fr. 500.– innert zehn Tagen nach Bestellung der Schätzungskommission am Schadenort stattzufinden. \*
 
 ###### § 6 Vorladung der Parteien
 
@@ -115,13 +115,13 @@ beschliesst:
 
 ###### § 15 Milderung der Ersatzpflicht
 
-<sup>1</sup> Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen (§ 38 des Jagdgesetzes[^3]).
+<sup>1</sup> Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen. \*
 
 # 3 Inkrafttreten
 
 ###### § 16
 
-<sup>1</sup> Die Verordnung tritt am 1. April 1976 in Kraft und ersetzt die Verordnung des Obergerichtes über die Abschätzung von Wildschaden vom 20. Dezember 1961[^4]. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. April 1976 in Kraft und ersetzt die Verordnung des Obergerichtes über die Abschätzung von Wildschaden vom 20. Dezember 1961[^3]. Sie ist zu veröffentlichen.
 
 G 1976 42
 
@@ -130,8 +130,13 @@ G 1976 42
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.03.1976 | 01.04.1976 | Erstfassung | G 1976 42 |
+| Ingress | 23.01.2018 | 01.04.2018 | geändert | G 2018-015 |
 | § 1 | 14.12.2010 | 01.01.2011 | geändert | G 2010 358 |
+| § 3 Abs. 1, e. | 23.01.2018 | 01.04.2018 | geändert | G 2018-015 |
+| § 4 Abs. 1 | 23.01.2018 | 01.04.2018 | geändert | G 2018-015 |
+| § 5 Abs. 1 | 23.01.2018 | 01.04.2018 | geändert | G 2018-015 |
 | § 11 | 30.04.2013 | 01.06.2013 | geändert | G 2013 187 |
+| § 15 Abs. 1 | 23.01.2018 | 01.04.2018 | geändert | G 2018-015 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -140,8 +145,12 @@ G 1976 42
 | 22.03.1976 | 01.04.1976 | Erlass | Erstfassung | G 1976 42 |
 | 14.12.2010 | 01.01.2011 | § 1 | geändert | G 2010 358 |
 | 30.04.2013 | 01.06.2013 | § 11 | geändert | G 2013 187 |
+| 23.01.2018 | 01.04.2018 | Ingress | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 3 Abs. 1, e. | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 4 Abs. 1 | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 5 Abs. 1 | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 15 Abs. 1 | geändert | G 2018-015 |
 
 [^1]: SRL Nr. 725
 [^2]: SRL Nr. 40
-[^3]: SRL Nr. 725
-[^4]: V XVI 321
+[^3]: V XVI 321
