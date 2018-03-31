@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.11"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/65369/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/65370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum Planungs- und Baugesetz
 (Planungs- und Bauverordnung, PBV)
-vom 25. November 20141,2
+vom 25. November 20141
 
 Der R e g ier u ngs r a t v on N i d wa ld e n ,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 173
@@ -47,7 +47,7 @@ Information im Zonenplanungsverfahren
 über das Recht zur Erhebung von Einwendungen zu informieren.
 2 Wenn die Änderung nur wenige Grundstücke betrifft, sind nur die betroffenen Personen zu informieren.
 
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111)
@@ -143,7 +143,7 @@ für Fahrzeuge, Gewässern und Flächen für die Entsorgung;
 10. den energetischen Baustandard und die vorgesehenen Anlagen zur
 Energieerzeugung;
 11. Vorkehrungen zum Schutz vor Naturgefahren;
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -260,7 +260,7 @@ bei allen übrigen Gefährdungen.
 Allgemeine Bestimmungen
 1. Grundsatz
 
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -305,31 +305,30 @@ Geländeveränderungen und Einfriedungen sind so zu gestalten, dass:
 2. keine unerwünschte Aufstauung oder Ablenkung des Abflusses erfolgt.
 § 20
 
-Gefahrenzone 1
+Gefahrenzone 121
 
-1 In der Gefahrenzone 1 ist die Errichtung von Anlagen sowie von Neubauten, Ersatzbauten und wesentlichen Umbauten verboten.
-2
+1 In der Gefahrenzone 1 ist die Errichtung neuer Bauten und Anlagen
+verboten.
+2 Die massvolle Erweiterung, die teilweise Änderung sowie der Wiederaufbau von Bauten und Anlagen kann bewilligt werden, wenn:
 
-1.
 6
 
-Wesentliche Umbauten können bewilligt werden, wenn:
-mit baulichen Massnahmen das Schadenrisiko auf ein Minimum reduziert wird; und
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
 
 Planungs- und Bauverordnung, PBV
 
+1.
 2.
 
 611.11
 
+mit baulichen Massnahmen das Schadenrisiko auf ein Minimum reduziert wird; und
 die Anzahl der gefährdeten Personen nicht erhöht wird.
 
-3 Standortgebundene Bauten wie Wasserkraftwerke können bewilligt
-werden, wenn sie mit sichernden Massnahmen vor Zerstörung und Beschädigung geschützt werden.
-4 Für Umbauten und standortgebundene Bauten gelten zusätzlich die
-Bestimmungen für die Gefahrenzone 2.
+3 Standortgebundene Bauten und Anlagen wie Wasserkraftwerke können bewilligt werden, wenn sie mit sichernden Massnahmen vor Zerstörung oder Beschädigung geschützt werden.
+4 Für die massvolle Erweiterung, die teilweise Änderung und den Wiederaufbau von Bauten und Anlagen sowie für standortgebundene Bauten
+und Anlagen gelten zusätzlich die Bestimmungen für die Gefahrenzone 2.
 
 § 21
 
@@ -359,7 +358,7 @@ durch Naturgefahren schadlos standhalten, insbesondere bei:
 6. Rutschen des gesamten Geländes;
 7. partieller oder differentieller Rutschung.
 
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -452,7 +451,7 @@ zu achten.
 5 Die statischen Kräfte, die erforderlich sind, um eine maximal zulässige
 dynamische Verformung zu bewirken (statische Ersatzlasten), sind im
 
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -545,7 +544,7 @@ c) für die betriebseigenen Fahrzeuge sind zusätzliche Abstellplätze zu erstel
 
 1.
 
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -648,7 +647,7 @@ V.
 BAUBEWILLIGUNG UND BAUKONTROLLE
 Bewilligungspflicht
 
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -744,7 +743,7 @@ e) sämtliche Abstände und Baulinien;
 f)
 die Abstellflächen für Fahrzeuge;
 
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -847,7 +846,7 @@ Mitteilung
 1. der Nachführungsgeometerin oder dem Nachführungsgeometer;
 und
 2. den am Baubewilligungsverfahren beteiligten Instanzen.
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -959,7 +958,7 @@ Vorprüfung
 1 Vor der Einleitung eines Landumlegungsverfahrens ist bei der Direktion ein Vorprüfungsverfahren durchzuführen.
 2 Das Vorprüfungsgesuch umschreibt den Zweck der Landumlegung in
 einem Bericht und bezeichnet das Gebiet in einem Plan.
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -1065,7 +1064,7 @@ folgt geändert: …
 
 Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV) 17 wird wie folgt geändert: …
 
-Stand: 1. März 2018
+Stand: 1. April 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -1088,14 +1087,14 @@ Inkrafttreten
 Die §§ 1-5, 8 und 40-71 treten am 1. Januar 2015 in Kraft.
 
 Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG3
-gemeindeweise in Kraft2.
+gemeindeweise in Kraft20.
 2
 
 ____________________
 1
 
 A 2014, 2144
-gemeindeweises Inkrafttreten gemäss Regierungsratsbeschluss vom 25. November 2014 über das Inkrafttreten der Planungs- und Baugesetzgebung (NG 611.111)
+Aufgehoben durch FN 20
 3
 NG 611.1
 4
@@ -1131,6 +1130,13 @@ NG 831.11
 19
 Fassung gemäss Regierungsratsbeschluss vom 12. Dezember 2017, A 2018, 16; in
 Kraft seit 1. März 2018
+20
+gemeindeweises Inkrafttreten gemäss Regierungsratsbeschluss vom 6. März 2018 über
+das Inkrafttreten der Planungs- und Baugesetzgebung; A 2018, 489; Inkrafttreten am
+1. April 2018 (NG 611.111)
+21
+Fassung gemäss Regierungsratsbeschluss vom 20. März 2018, A 2018, 591; in Kraft
+seit 1. April 2018
 2
 
 22
