@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180201-fr-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er février 2018)
+du 4 avril 2007 (Etat le 1er avril 2018)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -800,12 +800,13 @@ brut
 
 —.10
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093). Mise à
-jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016 (RO
-2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016 (RO 2016
-4035), du 21 juin 2017 (RO 2017 3573), du DFF du 11 août 2017 (RO 2017 4889), du 1er
-nov. 2017 (RO 2017 6665), de la DGD du 21 déc. 2017 (RO 2017 7659) et du 26 janv.
-2018, en vigueur depuis le 1er févr. 2018 (RO 2018 273).
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093).
+Mise à jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016
+(RO 2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016
+(RO 2016 4035), du 21 juin 2017 (RO 2017 3573), du DFF du 11 août 2017
+(RO 2017 4889), du 1er nov. 2017 (RO 2017 6665), de la DGD du 21 déc. 2017
+(RO 2017 7659), du 26 janv. 2018 (RO 2018 273), du 24 mars 2018, en vigueur depuis le
+1er avr. 2018 (RO 2018 1229).
 
 11
 
@@ -1217,21 +1218,21 @@ pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
+pour la fabrication
+de denrées alimentaires
+avec résidus pour
+l’affouragement
+pour la fabrication
+de denrées alimentaires
+avec résidus pour
 l’affouragement
 pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
-l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
+pour la fabrication
+de denrées alimentaires
+avec résidus pour
 l’affouragement
 pour l’alimentation
 humaine sans résidus pour
@@ -1330,13 +1331,13 @@ exempt
 
 1.50
 
-5.50
+5.––
 
-5.50
+5.––
 
 9.––
 
-5.50
+5.––
 
 20.—
 20.—
