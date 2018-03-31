@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/12547/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/12552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,10 +15,12 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. Januar 2018)
+Vom 23. Oktober 1984 (Stand 1. April 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 20171)
-über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
+über die Organisation des Regierungsrats und der Verwaltung des Kantons
+Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz BaselLandschaft, RVOG BL), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -147,7 +149,7 @@ Sie oder er oder die Generalsekretärin oder der Generalsekretär als Beauftragt
 § 3a *
 Bereichsleiterinnen und Bereichsleiter
 1
-Die Bereichsleiterinnen und Bereichsleiter führen als Beauftragte der Direktionsvorsteherin oder des Direktionsvorstehers ihren Bereich in betrieblicher,
+Die Bereichsleiterinnen und Bereichsleiter führen als Beauftragte der Direkti onsvorsteherin oder des Direktionsvorstehers ihren Bereich in betrieblicher,
 fachlicher, finanzieller und personeller Hinsicht.
 2
 …*
@@ -183,9 +185,10 @@ RVOG BL1)). *
 2
 Die Befugnis der Abteilungen und Ressorts, Verfügungen zu erlassen, richtet
 sich nach der Gesetzgebung. Soweit ihre Abteilungen und Ressorts von der
-Dienststelle mit der selbständigen Erledigung von Aufgaben beauftragt sind, erlassen und unterzeichnen sie die Verfügungen im Namen der Dienststellen.
+Dienststelle mit der selbständigen Erledigung von Aufgaben beauftragt sind,
+erlassen und unterzeichnen sie die Verfügungen im Namen der Dienststellen.
 3
-Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Absatz 3 Buchstabe a der Verordnung vom 30. November 20042) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG
+Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbe scheinigung gemäss § 30 Absatz 3 Buchstabe a der Verordnung vom 30. November 20042) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG
 BL) aus. *
 § 5*
 Dienststellenleiterinnen und Dienststellenleiter
@@ -195,7 +198,7 @@ Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet die Verfüg
 Sie oder er kann die Unterschriftsberechtigung an Mitarbeitende delegieren,
 unter Vorbehalt von § 4 Absatz 2 2. Satz.
 3
-Sie oder er erlässt die Stellenbeschriebe für die Abteilungs- und Ressortleite rinnen und -leiter. *
+Sie oder er erlässt die Stellenbeschriebe für die Abteilungs- und Ressortleiterinnen und -leiter. *
 4
 Die Delegation der Unterschriftsberechtigung und die Stellenbeschriebe bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. *
 § 5a *
@@ -214,11 +217,11 @@ GS 28.710
 145.11
 
 5
+2
 
 An den Direktionskonferenzen nehmen die Dienststellenleiterinnen und
 Dienststellenleiter teil. Die Direktionsvorsteherin oder der Direktionsvorsteher
 kann weitere Personen einladen.
-2
 
 2 Organisation und Befugnisse der Dienststellen
 § 6*
@@ -304,8 +307,8 @@ Bewilligungen, Freiheitsentzug, Soziales:
 Verfügungen betreffend Ausweisschriften für Schweizerbürgerinnen
 und -bürger;
 2.
-Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten,
-Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland,
+Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen,
+gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland,
 Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung, öffentliche Filmvorführungen;
 3.
 Verfügungen betreffend Straf- und Massnahmenvollzug;
@@ -359,7 +362,8 @@ Militär;
 b.
 Bevölkerungsschutz.
 2
-Die vom Bundesrecht und dem kantonalen Recht übertragenen Aufgaben umfassen insbesondere:
+Die vom Bundesrecht und dem kantonalen Recht übertragenen Aufgaben
+umfassen insbesondere:
 a.
 die Erfassung und Orientierung der Stellungspflichtigen;
 b.
@@ -375,7 +379,8 @@ f.
 das Schiesswesen, insbesondere die Kontrolle der Schiesspflicht , die
 Anerkennung der Schiessvereine, die Betriebsbewilligung für Schiessanlagen, die Ernennung der kantonalen Schiesskommissionen und die Ausrichtung von Beiträgen an regionale Schiessanlagen;
 g.
-die Leitung der Planung, Umsetzung, Koordination und Steuerung der Belange des Bevölkerungsschutzes;
+die Leitung der Planung, Umsetzung, Koordination und Steuerung der
+Belange des Bevölkerungsschutzes;
 h.
 die Leitung und Sicherstellung der Einsatzbereitschaft des Kantonalen
 Krisenstabs;
@@ -410,13 +415,7 @@ GS 28.710
 § 10b * Zusammenarbeit mit anderen Dienststellen
 1
 Die Dienststellen der kantonalen Verwaltung erteilen dem Amt für Militär und
-Bevölkerungsschutz
-alle
-erforderlichen
-Auskünfte
-in
-Bezug
-auf
+Bevölkerungsschutz alle erforderlichen Auskünfte in Bezug auf
 Grossereignisse, Katastrophen, Notlagen, schwere Mangellagen und Krisen
 und stellen ihm die nötigen Unterlagen zur Verfügung.
 § 10c * Leitung Kantonaler Krisenstab
@@ -434,9 +433,8 @@ Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den
 Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 20141)
 über das Massnahmenzentrum für junge Erwachsene Arxhof. *
 2
-Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof
-gilt die Verordnung vom 21. Januar 20142) über das Massnahmenzentrum für
-junge Erwachsene Arxhof. *
+Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof gilt die Verordnung vom 21. Januar 20142) über das Massnahmenzentrum
+für junge Erwachsene Arxhof. *
 § 12
 Zivilrechtsverwaltung, Aufgaben *
 1
@@ -495,7 +493,7 @@ e. * Handelsregisteramt;
 f. * Zivilstandsamt;
 g. * Erbschaftsamt;
 h. * Abteilung Bürgerrechtswesen;
-i. * Abteilung Recht und Aufsicht, umfassend den Rechtsdienst der Dienststelle und die kantonale Aufsicht im Zivilstandswesen;
+i. * Abteilung Recht und Aufsicht, umfassend den Rechtsdienst der Dienst stelle und die kantonale Aufsicht im Zivilstandswesen;
 j. * Hauptabteilung Betreibungs- und Konkursamt, umfassend die Abteilung
 Betreibungen und die Abteilung Konkurse.
 § 12b * Zivilrechtsverwaltung, selbständige Aufgabenerledigung *
@@ -525,14 +523,14 @@ Kantonsbürgerrechts;
 *
 9.
 Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Art.
-576 sowie 587 Absatz 2 ZGB1);
+576 sowie 587 Absatz 2 ZGB 1);
 10. * Verfügungen betreffend die Führung des Handelsregisters;
 11. * von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der
 eingetragenen Partnerschaft.
 § 13 *
 Amt für Migration
 1
-Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt. Es ist auch zuständig für den Vollzug der strafrechtlichen
+Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwe sen überträgt. Es ist auch zuständig für den Vollzug der strafrechtlichen
 Landesverweisung gemäss den Art. 66a-d des Schweizerischen Strafgesetzbuches2). *
 2
 Es umfasst folgende Abteilungen:
@@ -545,7 +543,7 @@ Zentrale Dienste.
 § 14 *
 Jugendanwaltschaft
 1
-Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung im Bereich der Jugendstrafrechtspflege überträgt.
+Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetz gebung im Bereich der Jugendstrafrechtspflege überträgt.
 2
 Sie besteht aus der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, den Jugendanwältinnen und Jugendanwälten, den Untersuchungsbeauftragten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat. *
 § 15 *
@@ -557,10 +555,8 @@ der Polizei- und Strafprozessgesetzgebung.
 Die Polizei Basel-Landschaft gliedert sich wie folgt:
 a.
 Leitung (Polizeikommandantin oder Polizeikommandant),
-b.
-Hauptabteilung Sicherheit und Ordnung,
-c.
-Hauptabteilung Kriminalitätsbekämpfung,
+b. * Vizekommandantin oder Vizekommandant,
+c. * Sicherheitspolizei,
 1) SR 210
 2) SR 311.0, Stand 1. Oktober 2016.
 
@@ -572,12 +568,10 @@ GS 28.710
 
 11
 
-d.
-Hauptabteilung Verkehrssicherheit,
-e.
-Support,
-f.
-Human Resources.
+d. * Kriminalpolizei,
+e. * Verkehrspolizei,
+f. * Planung und Einsatz,
+g. * Support.
 3
 Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet seine Stellvertreterin oder seinen Stellvertreter.
 § 16 *
@@ -588,7 +582,7 @@ Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet seine Stellver
 Motorfahrzeugkontrolle
 1
 Die Motorfahrzeugkontrolle hat die Befugnisse, die ihr die Gesetzgebung
-beim Vollzug der Bundesvorschriften über den Strassenverkehr und der Vorschriften über die Verkehrsabgaben überträgt.
+beim Vollzug der Bundesvorschriften über den Strassenverkehr und der Vor schriften über die Verkehrsabgaben überträgt.
 2
 Sie umfasst folgende Bereiche: *
 a.
@@ -622,7 +616,8 @@ die Ausarbeitung von Rechtsschriften an das Kantonsgericht und an die
 Bundesbehörden in verfassungs- und verwaltungsrechtlichen Verfahren
 sowie die Vertretung des Regierungsrats und des Landrats vor dem
 Kantonsgericht in solchen Verfahren, soweit diese Aufgaben nicht von
-der sachlich zuständigen Dienststelle oder Direktion wahrgenommen werden.
+der sachlich zuständigen Dienststelle oder Direktion wahrgenommen
+werden.
 2
 Der Landrat, der Regierungsrat und die Direktionsvorsteherin oder der Direktionsvorsteher können dem Rechtsdienst von Regierungsrat und Landrat weitere Aufgaben rechtlicher Natur übertragen. *
 * Änderungstabellen am Schluss des Erlasses
@@ -632,11 +627,10 @@ GS 28.710
 145.11
 
 12
+3
 
 Die Sekretariatsarbeiten für den Rechtsdienst von Regierungsrat und Landrat
 besorgt das Sekretariat des Generalsekretariats der Sicherheitsdirektion. *
-3
-
 § 19 *
 
 …
@@ -650,7 +644,7 @@ Strafprozessordnung2).
 1
 Die Staatsanwaltschaft ist administrativ und organisatorisch der Sicherheitsdirektion zugeordnet.
 2
-Sie wird von der Ersten Staatsanwältin oder vom Ersten Staatsanwalt personell, betrieblich und fachlich geleitet.
+Sie wird von der Ersten Staatsanwältin oder vom Ersten Staatsanwalt perso nell, betrieblich und fachlich geleitet.
 § 19c * Stellvertretung
 1
 Die Direktionsvorsteherin oder der Direktionsvorsteher bezeichnet auf Antrag
@@ -690,11 +684,10 @@ GS 28.710
 145.11
 
 13
+2
 
 Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten
 Staatsanwalt geleitet.
-2
-
 § 19f
 
 …
@@ -716,9 +709,8 @@ und nicht gleichzeitig der Wirtschaftskriminalität zugeordnet werden können;
 c.
 Verfahren, in denen eine verdeckte Ermittlung angeordnet wird.
 3
-Die Hauptabteilung Wirtschaftskriminalität ist zuständig für die Verfolgung von
-Verbrechen und Vergehen, die auf dem Gebiet des kaufmännischen Verkehrs
-begangen worden sind, und
+Die Hauptabteilung Wirtschaftskriminalität ist zuständig für die Verfolgung
+von Verbrechen und Vergehen, die auf dem Gebiet des kaufmännischen Verkehrs begangen worden sind, und
 a.
 denen umfangreiche, komplizierte oder schwerwiegende Vorgänge zugrunde liegen oder
 b.
@@ -769,10 +761,10 @@ Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfah
 Änderungen bisherigen Rechts
 1
 Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung
-vom 19. September 19782) wird wie folgt geändert: ... 3)
+vom 19. September 19782) wird wie folgt geändert: ...3)
 2
 Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom
-10. Dezember 19744) wird wie folgt geändert: ... 5)
+10. Dezember 19744) wird wie folgt geändert: ...5)
 § 22
 Inkrafttreten
 1
@@ -2635,6 +2627,66 @@ geändert
 
 GS 2017.086
 
+13.03.2018
+
+01.04.2018
+
+§ 15 Abs. 2, lit. b.
+
+geändert
+
+GS 2018.012
+
+13.03.2018
+
+01.04.2018
+
+§ 15 Abs. 2, lit. c.
+
+geändert
+
+GS 2018.012
+
+13.03.2018
+
+01.04.2018
+
+§ 15 Abs. 2, lit. d.
+
+geändert
+
+GS 2018.012
+
+13.03.2018
+
+01.04.2018
+
+§ 15 Abs. 2, lit. e.
+
+geändert
+
+GS 2018.012
+
+13.03.2018
+
+01.04.2018
+
+§ 15 Abs. 2, lit. f.
+
+geändert
+
+GS 2018.012
+
+13.03.2018
+
+01.04.2018
+
+§ 15 Abs. 2, lit. g.
+
+eingefügt
+
+GS 2018.012
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -4285,6 +4337,83 @@ totalrevidiert
 
 GS 38.138
 
+§ 15 Abs. 2, lit. b.
+
+13.03.2018
+
+01.04.2018
+
+geändert
+
+GS 2018.012
+
+§ 15 Abs. 2, lit. c.
+
+13.03.2018
+
+01.04.2018
+
+geändert
+
+GS 2018.012
+
+§ 15 Abs. 2, lit. d.
+
+13.03.2018
+
+01.04.2018
+
+geändert
+
+GS 2018.012
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+24
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 15 Abs. 2, lit. e.
+
+13.03.2018
+
+01.04.2018
+
+geändert
+
+GS 2018.012
+
+§ 15 Abs. 2, lit. f.
+
+13.03.2018
+
+01.04.2018
+
+geändert
+
+GS 2018.012
+
+§ 15 Abs. 2, lit. g.
+
+13.03.2018
+
+01.04.2018
+
+eingefügt
+
+GS 2018.012
+
 § 16
 
 17.12.2002
@@ -4314,23 +4443,6 @@ GS 34.760
 totalrevidiert
 
 GS 38.138
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-24
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18
 
