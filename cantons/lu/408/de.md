@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "408"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/53886/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/53888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10130"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 408
 Verordnung
 über die Schuldienste
-vom 21. Dezember 1999 (Stand 1. August 2016)
+vom 21. Dezember 1999 (Stand 1. April 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 9 Absätze 1a und c sowie 2 des Gesetzes über die Volksschulbildung vom
@@ -61,15 +61,15 @@ Nr. 408
 
 § 3*
 
-Richtwerte für Stellenerrichtung
-Für die Errichtung einer vollamtlichen Schuldienststelle gelten folgende Richtzahlen:
-a. * Schulpsychologischer Dienst: 1600 Lernende des Kindergartens, der Primarstufe
-und der Sekundarschule,
-b.
-Logopädischer Dienst: 750 Lernende des Kindergartens und der Primarstufe,
-c.
-Psychomotorische Therapiestelle: 1500 Lernende des Kindergartens und der Primarstufe,
-d. * Schulsozialarbeit: 750 Lernende des Kindergartens, der Primarstufe und der Sekundarschule.
+Mindestvorgaben für die Stellenerrichtung *
+Für die Errichtung von Stellen der Schuldienste gelten folgende Mindestvorgaben: *
+a. * Schulpsychologischer Dienst: 100 Stellenprozente für 1600 Lernende des Kindergartens, der Primarschule und der Sekundarschule,
+b. * Logopädischer Dienst: 100 Stellenprozente für 750 Lernende des Kindergartens
+und der Primarschule,
+c. * Psychomotorische Therapiestelle: 100 Stellenprozente für 1500 Lernende des
+Kindergartens und der Primarschule,
+d. * Schulsozialarbeit: 100 Stellenprozente für 750 Lernende des Kindergartens, der
+Primarschule und der Sekundarschule.
 1
 
 § 4*
@@ -372,8 +372,8 @@ In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung 3
 
 2
 
-Für die Schulsozialarbeit werden den Standortgemeinden so lange separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet, bis diese
-Kosten in die Normkosten eingerechnet werden können.
+Für die Schulsozialarbeit werden den Standortgemeinden separate Betriebsbeiträge im
+Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet. *
 
 § 19 *
 
@@ -407,9 +407,14 @@ Die §§ 34 und 35 der Verordnung über die Schuldienste8 werden auf den 1. Janu
 
 § 21a *
 
-Übergangsbestimmung der Änderung vom 24. Mai 2016
-Die Bestimmung gemäss § 18 Absatz 2 über die Entrichtung von Betriebsbeiträgen für
-die Schulsozialarbeit gilt für die Sekundarschule bis Ende 2017 und für den Kindergarten und die Primarschule bis Ende 2022.
+…
+
+§ 21b *
+
+Übergangsbestimmung der Änderung vom 20. Februar 2018
+Die Kosten für die Schulsozialarbeit an der Sekundarschule werden bis 31. Dezember
+2018 in die Betriebskosten für die Sekundarschule eingerechnet und in Form von
+pauschalen Pro-Kopf-Beiträgen für Lernende entrichtet.
 1
 
 3
@@ -459,7 +464,13 @@ Erlass
 § 2 Abs. 1
 § 2 Abs. 2
 §3
+§3
+§ 3 Abs. 1
 § 3 Abs. 1, a.
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, b.
+§ 3 Abs. 1, c.
+§ 3 Abs. 1, d.
 § 3 Abs. 1, d.
 §4
 § 4 Abs. 3
@@ -488,8 +499,11 @@ Titel 3
 § 17 Abs. 3
 § 18
 § 18 Abs. 1
+§ 18 Abs. 2
 § 19
 § 21a
+§ 21a
+§ 21b
 
 Beschlussdatum
 21.12.1999
@@ -501,8 +515,14 @@ Beschlussdatum
 24.05.2016
 24.05.2016
 12.04.2011
+20.02.2018
+20.02.2018
 24.05.2016
+20.02.2018
+20.02.2018
+20.02.2018
 24.05.2016
+20.02.2018
 19.11.2002
 12.04.2011
 11.12.2007
@@ -530,8 +550,11 @@ Beschlussdatum
 11.12.2007
 11.12.2007
 24.05.2016
+20.02.2018
 01.02.2011
 24.05.2016
+20.02.2018
+20.02.2018
 
 Inkrafttreten
 01.01.2000
@@ -543,8 +566,14 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2011
+01.04.2018
+01.04.2018
 01.08.2016
+01.04.2018
+01.04.2018
+01.04.2018
 01.08.2016
+01.04.2018
 01.01.2003
 01.08.2011
 01.01.2008
@@ -572,8 +601,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.08.2016
+01.04.2018
 01.03.2011
 01.08.2016
+01.04.2018
+01.04.2018
 
 Änderung
 Erstfassung
@@ -584,6 +616,12 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -614,6 +652,9 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 
@@ -627,8 +668,14 @@ G 2007 501
 G 2016 83
 G 2016 83
 G 2011 135
+G 2018-016
+G 2018-016
 G 2016 83
+G 2018-016
+G 2018-016
+G 2018-016
 G 2016 83
+G 2018-016
 G 2002 527
 G 2011 135
 G 2007 501
@@ -656,8 +703,11 @@ G 2002 527
 G 2007 501
 G 2007 501
 G 2016 83
+G 2018-016
 G 2011 70
 G 2016 83
+G 2018-016
+G 2018-016
 
 10
 
@@ -705,6 +755,15 @@ Beschlussdatum
 24.05.2016
 24.05.2016
 24.05.2016
+20.02.2018
+20.02.2018
+20.02.2018
+20.02.2018
+20.02.2018
+20.02.2018
+20.02.2018
+20.02.2018
+20.02.2018
 
 Inkrafttreten
 01.01.2000
@@ -747,6 +806,15 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 
 Element
 Erlass
@@ -789,6 +857,15 @@ Titel 3
 § 16b Abs. 2
 § 18 Abs. 1
 § 21a
+§3
+§ 3 Abs. 1
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, b.
+§ 3 Abs. 1, c.
+§ 3 Abs. 1, d.
+§ 18 Abs. 2
+§ 21a
+§ 21b
 
 Änderung
 Erstfassung
@@ -830,6 +907,15 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 
 Fundstelle G
@@ -873,3 +959,12 @@ G 2016 83
 G 2016 83
 G 2016 83
 G 2016 83
+G 2018-016
+G 2018-016
+G 2018-016
+G 2018-016
+G 2018-016
+G 2018-016
+G 2018-016
+G 2018-016
+G 2018-016
