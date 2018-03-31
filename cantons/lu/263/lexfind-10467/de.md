@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/55546/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/237023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10467"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 263
 Geschäftsordnung
 für das Kantonsgericht des Kantons Luzern
 (GOKG)
-vom 26. März 2013 (Stand 1. Juni 2013)
+vom 26. März 2013 (Stand 1. April 2018)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf § 20 des Justizgesetzes vom 10. Mai 20101,
@@ -35,8 +35,8 @@ die Vertretung der Gerichte und der dem Kantonsgericht unterstehenden Dienststel
 b.
 die Besorgung der von der Geschäftsleitung zugewiesenen Geschäfte,
 c.
-den Erlass von Kosten (§ 97 Abs. 2a Justizgesetz [JusG], § 205 Abs. 2 Gesetz über
-die Verwaltungsrechtspflege 2 [VRG]),
+den Erlass von Kosten (§ 97 Abs. 2a Justizgesetz [JusG], § 205 Abs. 2 Gesetz
+über die Verwaltungsrechtspflege2 [VRG]),
 d.
 die Gewährung von Akteneinsicht ausserhalb hängiger Verfahren,
 e.
@@ -68,8 +68,8 @@ Weg erledigt wird.
 § 2
 
 Vizepräsident oder Vizepräsidentin des Kantonsgerichtes
-Der Vizepräsident oder die Vizepräsidentin vertritt und unterstützt den Präsidenten oder
-die Präsidentin des Kantonsgerichtes.
+Der Vizepräsident oder die Vizepräsidentin vertritt und unterstützt den Präsidenten
+oder die Präsidentin des Kantonsgerichtes.
 1
 
 2
@@ -96,8 +96,7 @@ Die Mitglieder der Geschäftsleitung gehören nicht derselben Abteilung an und p
 § 4
 
 Geschäftsleitung: Zuständigkeit
-Die Geschäftsleitung erfüllt alle Führungsaufgaben und besorgt die Geschäfte der Gerichtsverwaltung und der Aufsicht, die keinem anderen Organ zugewiesen sind. Bestimmte Geschäfte kann sie allgemein oder fallweise dem Präsidenten oder der Präsidentin des Kantonsgerichtes, dem Vizepräsidenten oder der Vizepräsidentin, dem Generalsekretär oder der Generalsekretärin beziehungsweise deren Stellvertretung zur Erledigung
-übertragen.
+Die Geschäftsleitung erfüllt alle Führungsaufgaben und besorgt die Geschäfte der Gerichtsverwaltung und der Aufsicht, die keinem anderen Organ zugewiesen sind. Bestimmte Geschäfte kann sie allgemein oder fallweise dem Präsidenten oder der Präsidentin des Kantonsgerichtes, dem Vizepräsidenten oder der Vizepräsidentin, dem Generalsekretär oder der Generalsekretärin beziehungsweise deren Stellvertretung zur Erledigung übertragen.
 1
 
 2
@@ -134,8 +133,7 @@ k.
 das Globalbudget und die Finanzplanung,
 l.
 die Zuweisung der finanziellen Mittel an die unterstellten Gruppen und Dienststellen,
-m.
-die Führung der unterstellten Gruppen, insbesondere die Genehmigung ihrer Geschäftsordnungen, Reglemente und Beschlüsse, soweit es die Rechtsordnung vorsieht,
+m. die Führung der unterstellten Gruppen, insbesondere die Genehmigung ihrer Geschäftsordnungen, Reglemente und Beschlüsse, soweit es die Rechtsordnung vorsieht,
 n.
 die Dienst- und Fachaufsicht über die unterstellten Gerichte und Schlichtungsbehörden,
 o.
@@ -470,9 +468,9 @@ Rechtsmittelverfahren im Zivilrecht, mit Ausnahme des Familienrechts,
 b.
 Verfahren als einzige kantonale Instanz im Zivilrecht, mit Ausnahme des Familienrechts,
 c.
-Entscheide als Beschwerdeinstanz nach den Artikeln 956a und 956b ZGB 4,
+Entscheide als Beschwerdeinstanz nach den Artikeln 956a und 956b ZGB4,
 d.
-Verfahren als oberes Gericht in Schiedsgerichtssachen (Art. 356 Abs. 1 ZPO 5),
+Verfahren als oberes Gericht in Schiedsgerichtssachen (Art. 356 Abs. 1 ZPO5),
 e.
 Beschwerdeverfahren im Strafrecht,
 f.
@@ -490,8 +488,9 @@ k.
 Verwaltungsgerichtsbeschwerden gegen Entscheide betreffend Fähigkeitsprüfungen im Justizwesen,
 l.
 Verwaltungsgerichtsbeschwerden gegen Entscheide betreffend Opferhilfeleistungen,
-m.
-Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
+m. * Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich,
+n. * die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug der
+zweiten Abteilung.
 1
 
 § 15
@@ -506,28 +505,28 @@ c.
 Berufungsverfahren im Strafrecht,
 d.
 die übrigen Revisionen im Strafrecht,
-e.
-selbständige nachträgliche Entscheide (Art. 363 ff. StPO6),
-f.
-Verwaltungsgerichtsbeschwerden betreffend Strafvollzug,
-g.
-die Aufgaben der Fachaufsicht über die Staatsanwaltschaft,
 1
 
 4
 5
-6
 
 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SR 272. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 312.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 263
+e. *
+f.
+g. *
 h.
 i.
 
 9
 
+Rechtsmittel betreffend selbständige nachträgliche Entscheide des Gerichts (Art.
+363 ff. StPO6) und Beschwerden bezüglich des Vollzugs von jugendstrafrechtlichen Sanktionen (Art. 43 JStPO7),
+Verwaltungsgerichtsbeschwerden betreffend Strafvollzug,
+die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug der
+ersten Abteilung,
 Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich,
 Entscheide, die nicht einer anderen Abteilung zugewiesen sind.
 
@@ -543,7 +542,7 @@ c.
 Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
 2
 Der Präsident oder die Präsidentin der dritten Abteilung präsidiert das Schiedsgericht
-gemäss Artikel 27bis IVG 7, Artikel 89 KVG8 und Artikel 57 UVG9. Im Verhinderungsfall überträgt er oder sie diese Aufgabe an einen anderen Richter oder eine andere Richterin.
+gemäss Artikel 27bis IVG8, Artikel 89 KVG9 und Artikel 57 UVG10. Im Verhinderungsfall überträgt er oder sie diese Aufgabe an einen anderen Richter oder eine andere Richterin.
 1
 
 § 17
@@ -555,8 +554,8 @@ Die vierte Abteilung erledigt Verwaltungsgerichtsbeschwerden und verwaltungsrech
 § 18
 
 Erlassprüfung
-Die Prüfung von Erlassen nach § 188 VRG erfolgt durch die dritte und die vierte Abteilung. Den Vorsitz führt der Präsident oder die Präsidentin derjenigen Abteilung, in deren
-Geschäftskreis die Materie des zu prüfenden Erlasses fällt.
+Die Prüfung von Erlassen nach § 188 VRG erfolgt durch die dritte und die vierte Abteilung. Den Vorsitz führt der Präsident oder die Präsidentin derjenigen Abteilung, in
+deren Geschäftskreis die Materie des zu prüfenden Erlasses fällt.
 1
 
 2
@@ -566,10 +565,28 @@ zwei weitere Richterinnen oder Richter, die bei der Erlassprüfung eingesetzt we
 3
 
 Im Regelfall wirken bei der Erlassprüfung fünf Richterinnen und Richter mit. Drei davon gehören der Abteilung an, in deren Geschäftskreis die Materie des zu prüfenden Erlasses fällt.
+
+6
+7
+8
+9
+10
+
+SR 312.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 312.1
+SR 831.20
+SR 832.10
+SR 832.20
+
+10
+
+Nr. 263
+
 4
 
 Offensichtlich unbegründete oder unzulässige Prüfungsanträge können in Dreierbesetzung erledigt werden, wovon zwei der Abteilung angehören, in deren Geschäftskreis die
-Materie des zu prüfenden Erlasses fällt. Auf Antrag eines mitwirkenden Richters oder einer mitwirkenden Richterin wird in Fünferbesetzung geurteilt.
+Materie des zu prüfenden Erlasses fällt. Auf Antrag eines mitwirkenden Richters oder
+einer mitwirkenden Richterin wird in Fünferbesetzung geurteilt.
 
 § 19
 
@@ -580,18 +597,7 @@ Einzelrichter oder die Einzelrichterin vorsieht.
 
 2
 
-7
-8
-9
-
 Jedes Mitglied des Gesamtgerichtes kann als Einzelrichter oder -richterin amten.
-SR 831.20
-SR 832.10
-SR 832.20
-
-10
-
-Nr. 263
 
 3
 
@@ -648,6 +654,11 @@ a.
 die Massnahmen nach § 22 Absätze 1 und 2,
 b.
 die Einsetzung von Ersatz- und Fachrichterinnen und -richtern (§§ 23 und 24),
+
+Nr. 263
+
+11
+
 c.
 die Leitung der Verhandlung und der Beratung (§§ 27 und 29),
 d.
@@ -655,10 +666,6 @@ die Kontrolle und die Unterzeichnung der Urteile und Entscheide (§§ 30 und 32)
 5
 Mit der Verfahrensleitung gehen die präsidialen Befugnisse auf den Instruktionsrichter
 oder die Instruktionsrichterin über.
-
-Nr. 263
-
-11
 
 § 22
 
@@ -674,13 +681,12 @@ und die Protokollberichtigung (Art. 235 Abs. 3 ZPO).
 
 Er oder sie ist zudem zuständig für Entscheide betreffend
 a.
-vorsorgliche Massnahmen nach Rechtshängigkeit des Hauptverfahrens, einschliesslich der vorsorglichen Beweisführung (Art. 158 und Art. 261 ff. ZPO ), der
-vorsorglichen Verfügungen in dringenden Fällen (§ 45 VRG) und der Vorkehren
-zur Beweissicherung nach Einleitung des Verfahrens (§ 58 Abs. 1 VRG),
+vorsorgliche Massnahmen nach Rechtshängigkeit des Hauptverfahrens, einschliesslich der vorsorglichen Beweisführung (Art. 158 und Art. 261 ff. ZPO ),
+der vorsorglichen Verfügungen in dringenden Fällen (§ 45 VRG) und der Vorkehren zur Beweissicherung nach Einleitung des Verfahrens (§ 58 Abs. 1 VRG),
 b.
 aufschiebende Wirkung (Art. 325 Abs. 2 ZPO, § 131 VRG), die Bewilligung der
-vorzeitigen Vollstreckung (Art. 315 Abs. 2 ZPO) und die Einstellung des Vollzugs
-im Revisionsverfahren (§ 178 VRG),
+vorzeitigen Vollstreckung (Art. 315 Abs. 2 ZPO) und die Einstellung des
+Vollzugs im Revisionsverfahren (§ 178 VRG),
 c.
 Streitverkündung (Art. 81 ZPO).
 3
@@ -702,15 +708,15 @@ Fachrichterinnen und -richter
 Der Präsident oder die Präsidentin kann Fachrichterinnen und -richter in den Spruchkörper aufnehmen, wenn die Behandlung des Streitfalls deren Sachkunde erfordert.
 1
 
+12
+
+Nr. 263
+
 § 24
 
 Ersatzrichterinnen und -richter
 Der Präsident oder die Präsidentin kann Ersatzrichterinnen und -richter als Referierende oder als Mitrichtende mitwirken lassen, wenn namentlich wegen Ausstands oder Vakanzen keine voll- oder hauptamtlichen Richterinnen und Richter der betreffenden Abteilung zur Verfügung stehen oder wenn es zur Bewältigung der Geschäftslast erforderlich ist.
 1
-
-12
-
-Nr. 263
 
 2
 
@@ -771,6 +777,10 @@ Entscheidungsarten
 Die Geschäfte werden, mit Ausnahme der strafrechtlichen Berufungen mit Verhandlungen, in der Regel auf dem Zirkularweg entschieden.
 1
 
+Nr. 263
+
+13
+
 2
 
 Das Geschäft ist an einer Sitzung zu beraten,
@@ -781,10 +791,6 @@ b.
 wenn es der Verfahrensleiter oder die Verfahrensleiterin anordnet,
 c.
 wenn es ein Richter oder eine Richterin beantragt.
-
-Nr. 263
-
-13
 
 § 29
 
@@ -830,6 +836,10 @@ können in Briefform ergehen.
 
 Im Übrigen sind die Richtlinien der Präsidentenkonferenz gemäss § 5 Absatz 2d zu beachten.
 
+14
+
+Nr. 263
+
 3 Spezielle Bestimmungen
 § 31
 
@@ -843,26 +853,21 @@ die Stellvertretung des Generalsekretärs oder der Generalsekretärin: der Assis
 oder die Assistentin des Generalsekretariats und danach der dienstälteste Gerichtsschreiber oder die dienstälteste Gerichtsschreiberin,
 c.
 die Leitung FRG: der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung,
-1
-
-14
-
-Nr. 263
-
 d.
-
 den oder die InfoB: der Generalsekretär oder die Generalsekretärin und danach
 deren Stellvertretung.
 2
 Es vertreten sich gegenseitig, soweit das Geschäft nicht an eine andere Person delegiert
 wurde:
 a.
-der oder die OIB und die Leitung ORIG; bei deren Verhinderung vertreten der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung die
+der oder die OIB und die Leitung ORIG; bei deren Verhinderung vertreten der
+Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung die
 ORIG,
 b.
 in der Verfahrensleitung bei Einzelrichterentscheiden die Richterinnen und Richter derselben Abteilung und bei Abteilungsentscheiden die Richterinnen und Richter des eingesetzten Spruchkörpers,
 c.
 die Gerichtsschreiberinnen und -schreiber derselben Abteilung.
+1
 
 § 32
 
@@ -891,6 +896,11 @@ Für die Geschäftsleitung zeichnen der Präsident oder die Präsidentin und der
 
 Für Finanzgeschäfte bleiben abweichende Bestimmungen des internen Kontrollsystems
 (IKS) vorbehalten.
+
+Nr. 263
+
+15
+
 5
 
 Verfahrensleitende Verfügungen sowie weitere Zwischenentscheide und Erledigterklärungen werden vom Präsidenten oder von der Präsidentin oder in deren Auftrag von einem Gerichtsschreiber oder einer Gerichtsschreiberin oder einem oder einer Mitarbeitenden der Kanzlei unterzeichnet.
@@ -908,10 +918,6 @@ Bild- und Tonaufnahmen
 Bild- und Tonaufnahmen von Gerichtsverhandlungen, einschliesslich gerichtlicher Beweisvorkehren ausserhalb des Gerichtsgebäudes, durch Parteien oder Dritte sind untersagt.
 1
 
-Nr. 263
-
-15
-
 2
 
 Der Generalsekretär oder die Generalsekretärin kann Bild- und Tonaufnahmen im Gerichtsgebäude ausserhalb der Gerichtsverhandlungen gestatten, wenn keine Gefahr der
@@ -922,20 +928,20 @@ Verletzung von Persönlichkeitsrechten besteht.
 
 Aufhebung von Erlassen
 Die Geschäftsordnung für das Verwaltungsgericht des Kantons Luzern vom 16. Mai
-197310 und die Geschäftsordnung für das Obergericht des Kantons Luzern vom 24. Juni
-201011 werden aufgehoben.
+197311 und die Geschäftsordnung für das Obergericht des Kantons Luzern vom 24. Juni
+201012 werden aufgehoben.
 1
 
 § 35
 1
 
-10
 11
 12
+13
 
 Inkrafttreten
 
-Die Geschäftsordnung tritt am 1. Juni 2013 in Kraft. 12 Sie ist zu veröffentlichen.
+Die Geschäftsordnung tritt am 1. Juni 2013 in Kraft.13 Sie ist zu veröffentlichen.
 
 V XVIII 660 (SRL Nr. 43)
 G 2010 317 (SRL Nr. 266)
@@ -949,18 +955,38 @@ Nr. 263
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 14 Abs. 1, m.
+§ 14 Abs. 1, n.
+§ 15 Abs. 1, e.
+§ 15 Abs. 1, g.
 
 Beschlussdatum
 26.03.2013
+12.03.2018
+12.03.2018
+12.03.2018
+12.03.2018
 
 Inkrafttreten
 01.06.2013
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2013 101
+G 2018-019
+G 2018-019
+G 2018-019
+G 2018-019
 
 Nr. 263
 
@@ -969,15 +995,35 @@ Nr. 263
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 26.03.2013
+12.03.2018
+12.03.2018
+12.03.2018
+12.03.2018
 
 Inkrafttreten
 01.06.2013
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 
 Element
 Erlass
+§ 14 Abs. 1, m.
+§ 14 Abs. 1, n.
+§ 15 Abs. 1, e.
+§ 15 Abs. 1, g.
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2013 101
+G 2018-019
+G 2018-019
+G 2018-019
+G 2018-019
