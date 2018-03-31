@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.2"
 title: "Feuerwehrverordnung"
 lang: "de"
-version: "2009-06-01"
-source: "https://zh.odat.ch/cc/861.2-065.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/861.2-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21697"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,9 +38,9 @@ Die Gemeinden können die Feuerwehr für Dienstleistungen einsetzen, wenn die Er
 
 # B. Organisation der Feuerwehr
 
-###### § 3 Ortsfeuerwehr
+###### § 3[^3] Ortsfeuerwehr
 
-Die Gemeinden legen die Organisation ihrer Ortsfeuerwehr entsprechend den örtlichen Verhältnissen und Bedürfnissen im Einvernehmen mit der Gebäudeversicherungsanstalt (GVZ) fest.
+Die Gemeinden legen die Organisation ihrer Ortsfeuerwehr entsprechend den örtlichen Verhältnissen und Bedürfnissen im Einvernehmen mit der Gebäudeversicherung (GVZ) fest.
 
 ###### § 4 Stützpunktfeuerwehr
 
@@ -96,7 +96,7 @@ Die GVZ kann für Einsätze bei Werken mit besonderen Risiken wie Autobahnen, Tu
 
 ###### § 11 Koordination mit Partnerorganisationen
 
-<sup>1</sup> Die Kantonale Feuerwehr koordiniert die Aufgaben der Feuerwehr mit denjenigen der Partnerorganisationen im Sinne des Bevölkerungsschutzgesetzes vom 4. Februar 2008[^3].
+<sup>1</sup> Die Kantonale Feuerwehr koordiniert die Aufgaben der Feuerwehr mit denjenigen der Partnerorganisationen im Sinne des Bevölkerungsschutzgesetzes vom 4. Februar 2008[^4].
 
 <sup>2</sup> Die Starkstromunternehmungen stellen den Feuerwehren elektrotechnisch ausgebildetes Personal für die Ausbildung von Feuerwehrleuten und den Ernstfalleinsatz zur Verfügung.
 
@@ -109,25 +109,34 @@ Die Gemeinden und Betriebe sorgen dafür, dass gegen die Folgen von Unfall und K
 
 # C. Ausbildung und Alarmierung der Feuerwehr
 
-###### § 13 Kurse und Übungen
+###### § 13[^3] Kurse, Kurskosten und Übungen
 
-<sup>1</sup> Die Ausbildung der Feuerwehrleute erfolgt nach den Weisungen der GVZ.
+<sup>1</sup> Die Ausbildung der Feuerwehrleute erfolgt nach den Weisungen der GVZ. Für Berufsfeuerwehren gelten zusätzliche Bestimmungen.
 
-<sup>2</sup> Die GVZ führt Grund-, Beförderungs-, Fach- und Weiterbildungskurse durch und kann die zu diesem Zweck erforderliche Infrastruktur beschaffen, erstellen und betreiben.
+<sup>2</sup> Die GVZ führt Grund-, Beförderungs-, Fach- und Weiterbildungskurse durch und kann die zu diesem Zweck erforderliche Infrastruktur beschaffen, erstellen und betreiben. Sie kann Kurse durch Dritte durchführen lassen.
 
 <sup>3</sup> Die Gemeinden und Betriebe sorgen für regelmässige Übungen, an denen der in den Kursen vermittelte Stoff gefestigt wird.
 
-###### § 14 Kurskosten und Entschädigungen
+<sup>4</sup> Die GVZ trägt die Kosten der Kurse gemäss Abs. 2.
 
-<sup>1</sup> Die GVZ trägt die Kosten der von ihr durchgeführten oder veranlassten Kurse.
+<sup>5</sup> Sie kann ausserkantonalen Feuerwehren und Privaten gegen Entschädigung Kurse anbieten.
 
-<sup>2</sup> Bei den von ihr durchgeführten oder veranlassten Kursen richtet die GVZ eine Ausbildungskursentschädigung an die Arbeitgeberinnen und Arbeitgeber der Kursteilnehmenden und an selbstständig erwerbende Kursteilnehmende aus. Die Entschädigung erfolgt pauschal entsprechend dem Beschäftigungsgrad und nach Massgabe der Ansätze für den Erwerbsersatz.
+###### § 14[^3] Entschädigung für Ausbildungskurse
 
-###### § 15 Alarmierung
+<sup>1</sup> Bei den Kursen gemäss § 13 Abs. 2 richtet die GVZ eine Entschädigung an die Arbeitgeberinnen und Arbeitgeber der Kursteilnehmenden und an die selbstständig erwerbenden Kursteilnehmenden aus.
 
-<sup>1</sup> Die GVZ beschafft und unterhält Alarmierungskomponenten zur raschen und sicheren Alarmierung der Einsatzkräfte. Sie errichtet die dazu erforderlichen Einsatzleitzentralen und legt das Alarmierungskonzept fest.
+<sup>2</sup> Die Entschädigung erfolgt pauschal entsprechend dem Beschäftigungsgrad und nach Massgabe der Ansätze für den Erwerbsersatz.
 
-<sup>2</sup> Sie kann anderen Organisationen Alarmierungskomponenten gegen Verrechnung der Kosten zur Verfügung stellen.
+###### § 15[^3] Alarmierung
+
+<sup>1</sup> Die GVZ
+
+- a. legt das Alarmierungskonzept fest und bestimmt dabei insbesondere die Aufgaben der Feuerwehren bei der Alarmierung,
+- b. sorgt für den Betrieb einer Einsatzzentrale und finanziert diese,
+- c. finanziert Alarmierungskomponenten für die Erstalarmierung und die Systemkosten der Alarmierungsredundanz der Feuerwehr,
+- d. beaufsichtigt die Feuerwehren bei der Erfüllung ihrer Aufgaben gemäss lit. a.
+
+<sup>2</sup> Sie kann gegen Entschädigung die Alarmierung von Partnerorganisationen und Privaten sicherstellen und erlässt hierzu einen Tarif.
 
 # D. Aufgaben Dritter
 
@@ -161,4 +170,5 @@ Diese Verordnung tritt am 1. Juni 2009 in Kraft.
 
 [^1]: OS 64, 188; Begründung siehe ABl 2009, 642.
 [^2]: LS 861.1.
-[^3]: LS 520.
+[^3]: Fassung gemäss RRB vom 13. Dezember 2017 (OS 73, 146; ABl 2017-12-22). In Kraft seit 1. April 2018.
+[^4]: LS 520.
