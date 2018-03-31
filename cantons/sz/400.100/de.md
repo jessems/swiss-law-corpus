@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/83565/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/83567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf"
 ---
@@ -186,9 +186,9 @@ diese statutengemäss zur Hauptsache dem Natur- und Heimatschutz oder verwandten
 
 3. Planungszonen
 
+1
 Das zuständige Departement kann bis zum Erlass oder während der Änderung
 von kantonalen Nutzungsplänen Planungszonen festlegen, in denen nichts unternommen werden darf, was die Nutzungsplanung erschweren könnte.
-1
 
 SRSZ 1.2.2018
 
@@ -280,7 +280,6 @@ Das Departement gewährt dem zuständigen Gemeinderat das rechtliche Gehör.
 4. Zonenplan
 a) Inhalt im Allgemeinen
 
-1
 Die Gemeinde scheidet im Zonenplan die erforderlichen Bau-, Landwirtschafts-, Schutz- und Gefahrenzonen aus und sichert den Raumbedarf der
 Fliessgewässer. Schutz- und Gefahrenzonen können andere Zonen überlagern.
 2
@@ -288,6 +287,7 @@ Es können weitere Zonenarten festgelegt werden.
 3
 Im Zonenplan können auch Gebiete mit dauernden Bodenverschiebungen
 (Art. 660a ZGB) bezeichnet werden.
+1
 
 § 18 15
 
@@ -355,6 +355,9 @@ b) den Schutz des Orts- und Landschaftsbildes;
 c) das Mass der in den einzelnen Zonen zulässigen Immissionen;
 d) die Pflicht zur Anlage von Kinderspielplätzen und von Abstellplätzen für
 Motorfahrzeuge sowie über die Höhe von Ersatzabgaben.
+3
+Die Gemeinden können Leistungen zur Wohnbau- und Eigentumsförderung
+einführen und insbesondere den Erwerb von Land für den Wohnungsbau verbilligen.
 1
 
 § 22
@@ -368,14 +371,16 @@ Verkehrsanlagen, die Wasser- und Energieversorgung und die Abwasserbeseitigung. 
 Soweit Versorgungsaufgaben nicht durch die Gemeinde oder ihre Anstalten
 erfüllt werden, sind die Träger der Versorgungswerke rechtzeitig in die Planung
 einzubeziehen.
-3
-Die Gemeinde berücksichtigt die Bedürfnisse der Landwirtschaftszonen und
-verhindert eine unnötige Belastung dieser Zone mit Erschliessungswerken.
 1
 
 6
 
 400.100
+Die Gemeinde berücksichtigt die Bedürfnisse der Landwirtschaftszonen und
+verhindert eine unnötige Belastung dieser Zone mit Erschliessungswerken.
+
+3
+
 § 23 19
 
 b) Inhalt, Angaben
@@ -419,8 +424,6 @@ grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen vorg
 sich gut in die Umgebung einfügen, ein gutes Gesamtbild ergeben, dank verdichtetem Bauen wenig Land verbrauchen und sich architektonisch besonders
 auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen
 ausgewiesen werden.
-4
-Die Gemeinden können im Zonenplan oder Baureglement für bestimmte Gebiete oder für grössere Bauten und Anlagen die Gestaltungsplanpflicht einführen.
 1
 
 SRSZ 1.2.2018
@@ -428,6 +431,9 @@ SRSZ 1.2.2018
 7
 
 400.100
+Die Gemeinden können im Zonenplan oder Baureglement für bestimmte Gebiete oder für grössere Bauten und Anlagen die Gestaltungsplanpflicht einführen.
+
+4
 
 D. Erlass kommunaler Nutzungspläne
 § 25 21
@@ -476,22 +482,19 @@ wegen Verletzung des Stimmrechts oder wegen Unregelmässigkeiten bei der
 Vorbereitung oder Durchführung der Abstimmung erhoben werden.
 1
 
+8
+
+400.100
 § 28
 
 d) Genehmigung des Regierungsrates
 
 Die Pläne und die zugehörigen Vorschriften bedürfen zu ihrer Verbindlichkeit
 der Genehmigung des Regierungsrates.
-
-1
-
-8
-
-400.100
+2
 Der Regierungsrat überprüft Pläne und Vorschriften auf ihre Rechtmässigkeit
 und auf ihre Übereinstimmung mit kantonalen Plänen.
-
-2
+1
 
 § 29 23
 
@@ -535,9 +538,7 @@ b) Aufhebung
 
 Der Gestaltungsplan kann nach Anhören der Grundeigentümer durch Verfügung
 des Gemeinderates aufgehoben werden, wenn innert fünfzehn Jahren seit Inkrafttreten nicht in wesentlichen Teilen mit der Verwirklichung begonnen wurde.
-2
-Die Gemeindeversammlung kann beim Erlass oder bei der Änderung des Zonenplanes die Aufhebung von Gestaltungsplänen beschliessen, sofern dadurch
-der Grundsatz von Treu und Glauben nicht verletzt wird.
+
 1
 
 SRSZ 1.2.2018
@@ -545,6 +546,10 @@ SRSZ 1.2.2018
 9
 
 400.100
+Die Gemeindeversammlung kann beim Erlass oder bei der Änderung des Zonenplanes die Aufhebung von Gestaltungsplänen beschliessen, sofern dadurch
+der Grundsatz von Treu und Glauben nicht verletzt wird.
+
+2
 
 E. Abtretungspflicht und Eigentumsbeschränkungen
 § 32 25
@@ -591,14 +596,17 @@ Grundstückes verlangen.
 4. Entschädigung, Zusprechung des Eigentums
 
 Das interessierte Gemeinwesen hat für Abtretungen und für Eigentumsbeschränkungen, die in ihrer Wirkung einer Enteignung gleichkommen, volle Entschädigung zu leisten.
-2
-Beträgt die Entschädigungsforderung für die Einräumung beschränkter dinglicher Rechte oder für Eigentumsbeschränkungen mehr als zwei Drittel des Verkehrswertes und kann der Rest für sich alleine nicht mehr genutzt werden, kann
-das Gemeinwesen die Zusprechung des Landes zu Eigentum verlangen.
+
 1
 
 10
 
 400.100
+Beträgt die Entschädigungsforderung für die Einräumung beschränkter dinglicher Rechte oder für Eigentumsbeschränkungen mehr als zwei Drittel des Verkehrswertes und kann der Rest für sich alleine nicht mehr genutzt werden, kann
+das Gemeinwesen die Zusprechung des Landes zu Eigentum verlangen.
+
+2
+
 § 36
 
 5. Bausperre
@@ -619,7 +627,6 @@ A. Allgemeine Bestimmungen
 
 Begriffe
 
-1
 Land ist erschlossen, wenn es für die betreffende Nutzung genügend zugänglich ist und die erforderlichen Wasser-, Energie- sowie Abwasserleitungen so
 nahe heranführen, dass ein Anschluss ohne erheblichen Aufwand möglich ist.
 2
@@ -633,6 +640,7 @@ Die Groberschliessung besteht in der Ausstattung des Baugebietes mit den
 Hauptsträngen der Strassen-, Wasser-, Energie- und Abwasseranlagen.
 5
 Die Feinerschliessung verbindet die einzelnen Baugrundstücke mit den Anlagen der Groberschliessung.
+1
 
 B. Erschliessungspflicht
 § 38
@@ -645,9 +653,6 @@ Sie bezeichnen die Anlagen der Groberschliessung in den Erschliessungsplänen.
 2
 Die Gemeinden können in den Nutzungsplänen oder den zugehörigen Vorschriften bestimmen, dass die Grundeigentümer die Groberschliessung von abgelegenen Zonen und von Ferienhauszonen nach den durch die Gemeinde genehmigten
 Plänen selbst und auf eigene Kosten durchzuführen haben.
-3
-Soweit die Versorgung mit Wasser oder Energie nicht durch die Gemeinde oder
-ihre Anstalten erfolgt, obliegt die Pflicht zur Groberschliessung dem betreffenden Versorgungswerk (z. B. öffentlich- oder privatrechtliche Wassergenossenschaft, Elektrizitätswerk).
 1
 
 SRSZ 1.2.2018
@@ -655,14 +660,16 @@ SRSZ 1.2.2018
 11
 
 400.100
+Soweit die Versorgung mit Wasser oder Energie nicht durch die Gemeinde oder
+ihre Anstalten erfolgt, obliegt die Pflicht zur Groberschliessung dem betreffenden Versorgungswerk (z. B. öffentlich- oder privatrechtliche Wassergenossenschaft, Elektrizitätswerk).
+4
 In den Fällen von Absatz 3 ist das Rechtsverhältnis zwischen Gemeinde und
 Versorgungswerk durch Konzession zu regeln. Die Konzession muss mindestens
 Bestimmungen enthalten über die Rechte zur Inanspruchnahme von Grundeigentum der Gemeinde für die Durchführung von Leitungen und die Erstellung von
 Anlagen, über das Tätigkeitsgebiet, die Leistungspflichten und die Grundsätze
 der Abgabenordnung des Konzessionärs sowie über die Dauer der Konzession
 oder das Kündigungsrecht.
-
-4
+3
 
 § 39 28
 
@@ -704,22 +711,21 @@ Zweck eine öffentlichrechtliche Flurgenossenschaft im Sinne von § 68 des Einf�
 b) Mitbenützung durch Dritte
 
 Der Gemeinderat verpflichtet die Eigentümer und direkten Anstösser bestehender privater Erschliessungsanlagen, die Mitbenützung und den Ausbau durch
-Dritte gegen volle Entschädigung zu dulden, sofern dies zumutbar und für eine
-landsparende oder zweckmässige technische Lösung notwendig ist.
 
 1
 
 12
 
 400.100
+Dritte gegen volle Entschädigung zu dulden, sofern dies zumutbar und für eine
+landsparende oder zweckmässige technische Lösung notwendig ist.
+2
 Können sich die Beteiligten nicht einigen, enteignet der Gemeinderat die erforderlichen Rechte zugunsten des interessierten Dritten und veranlasst nach
 Bezahlung der Entschädigung die Eintragung im Grundbuch.
 3
 Die Entschädigung wird, sofern sich die Beteiligten darauf nicht einigen können, auf Begehren des Enteigneten, des Dritten oder der Gemeinde von der nach
 dem Enteignungsrecht zuständigen Schätzungskommission festgesetzt. Sie legt
 auch den Beitrag des Dritten an die Kosten des Unterhalts fest.
-2
-
 § 42 31
 
 c) Ersatzvornahme
@@ -771,18 +777,17 @@ SRSZ 1.2.2018
 13
 
 400.100
+
+2
 Die Gemeinde beteiligt sich in dem Mass an den Kosten, als die Anlagen dem
 Gemeingebrauch dienen. Sie legt im Erschliessungsplan ihren Kostenanteil für
 die einzelnen Verkehrsanlagen fest oder bestimmt in einem Reglement, wie sich
 ihr Kostenanteil bemisst.
 
-2
-
 § 45 33
 
 b) Beitragsplan
 
-1
 Die Strassenerschliessungsbeiträge sind auf die Grundeigentümer nach Massgabe der ihnen erwachsenden Sondervorteile und unter Berücksichtigung allfälliger Nachteile zu verlegen. Der Kantonsrat erlässt hiezu die grundsätzlichen
 Bestimmungen.
 2
@@ -798,6 +803,7 @@ wenn ihre Adressen bekannt sind.
 Während der Auflagefrist kann gegen den Beitragsplan nach dem Verwaltungsrechtspflegegesetz Einsprache an den Gemeinderat erhoben werden.
 5
 Der rechtskräftige Beitragsplan hat die Wirkung eines vollstreckbaren gerichtlichen Urteils.
+1
 
 § 46 34
 
@@ -831,6 +837,7 @@ haben.
 14
 
 400.100
+
 Die Gemeinde hat den Grundeigentümern die geleisteten Vorschüsse im Zeitpunkt, zu dem die Verkehrsanlage gemäss Ausbauprogramm hätte erstellt werden müssen, längstens aber nach fünfzehn Jahren zurückzuerstatten.
 
 3
@@ -890,6 +897,7 @@ SRSZ 1.2.2018
 15
 
 400.100
+
 Die Gemeinden können grössere Masse als in den kantonalen Mindestvorschriften vorschreiben. Sie können zudem im Zonenplan oder in den zugehörigen
 Vorschriften geringere Masse festlegen:
 a) generell für Grenz- und Gebäudeabstände in Kernzonen sowie reinen Gewerbe- und Industriezonen;
@@ -951,6 +959,7 @@ mehr als 50 Arbeitsplätzen sind so zu gestalten, dass sie den speziellen Bedür
 16
 
 400.100
+
 dadurch unverhältnismässige Mehrkosten oder überwiegen andere Interessen, so
 kann auf Vorkehren für Menschen mit Behinderungen ganz oder teilweise verzichtet werden.
 § 58
@@ -1008,6 +1017,7 @@ SRSZ 1.2.2018
 17
 
 400.100
+
 Bei in der Höhe gestaffelten Bauten wird die Gebäudehöhe jedes Baukörpers
 gesondert bestimmt.
 
@@ -1077,6 +1087,7 @@ Fassade und Fahrbahnrand ein Abstand von mindestens 3 m einzuhalten.
 18
 
 400.100
+
 § 66 40
 
 4. Gewässerabstand
@@ -1144,6 +1155,7 @@ SRSZ 1.2.2018
 19
 
 400.100
+
 Die Bewilligungsbehörde kann Fahrenden das Aufstellen von Wohnwagen und
 deren Benützung ausserhalb von Campingplätzen an geeigneten Standorten
 gestatten.
@@ -1199,6 +1211,7 @@ Lösung erzielt werden kann;
 20
 
 400.100
+
 c) Art, Zweckbestimmung oder Dauer des Gebäudes eine Abweichung nahelegen oder
 d) dadurch ein Objekt des Natur- und Heimatschutzes besser geschützt werden
 kann.
@@ -1256,6 +1269,7 @@ SRSZ 1.2.2018
 21
 
 400.100
+
 § 76 50
 
 2. Zuständigkeit
@@ -1305,6 +1319,7 @@ gestatten, wenn es der Stand des Verfahrens erlaubt.
 22
 
 400.100
+
 § 79 53
 
 c) Vereinfachtes Verfahren
@@ -1361,10 +1376,11 @@ SRSZ 1.2.2018
 23
 
 400.100
+
+2
 Wer offensichtlich unbegründete, böswillige oder trölerische Einsprachen oder
 Rechtsmittel gegen ein Bauvorhaben erhebt, hat dem Bauherrn nach den Vorschriften des Bundeszivilrechtes (Art. 41 ff. OR) Schadenersatz zu leisten. Über
 Schadenersatzbegehren entscheidet der Zivilrichter.
-2
 
 § 83 58
 
@@ -1382,7 +1398,6 @@ Der Regierungsrat regelt die Zuständigkeiten und das Verfahren.
 
 5. Beratung und Vorentscheide
 
-1
 Die Gemeinde berät auf Anfrage den Gesuchsteller unverbindlich über die
 Anforderungen an ein Projekt und das zu beachtende Verfahren.
 2
@@ -1393,6 +1408,7 @@ Baubewilligung.
 3
 Für Dritte erlangt der Vorentscheid nur Verbindlichkeit, wenn das ordentliche
 Baubewilligungsverfahren nach §§ 78 ff. durchgeführt worden ist, was der Gesuchsteller ausdrücklich verlangen muss.
+1
 
 § 85 60
 
@@ -1431,6 +1447,7 @@ Wirkung zu.
 24
 
 400.100
+
 Die Bewilligungsbehörde verfügt auf Kosten des Bauherrn die Abänderung oder
 Entfernung von widerrechtlichen Bauten und Anlagen, sofern die Abweichung
 gegenüber den Bauvorschriften nicht bedeutungslos ist.
@@ -1496,6 +1513,7 @@ SRSZ 1.2.2018
 25
 
 400.100
+
 Der Regierungsrat erlässt die erforderlichen Vorschriften und bestimmt die
 zulässigen Datenformate. Er kann seine Befugnis an ein Departement delegieren.
 
@@ -1649,6 +1667,7 @@ innert zwei Jahren seit Inkrafttreten anzupassen. Bis dahin gehen Gemeindevorsch
 28
 
 400.100
+
 Richt- und Nutzungspläne des Kantons und der Gemeinden sowie generelle
 Kanalisationsprojekte, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben in Rechtskraft. Ihre Änderung oder Anpassung richtet sich nach den Bestimmungen dieses Gesetzes.
 4
@@ -1704,6 +1723,7 @@ SRSZ 1.2.2018
 29
 
 400.100
+
 a) die Gefahrenzonen in ihren Nutzungsplänen innert zwei Jahren nach Erstellung der Gefahrenkarten auszuscheiden. Für Gebiete mit erheblicher Gefährdung prüfen die Gemeinderäte den Erlass kommunaler Planungszonen;
 b) die Abstände von Fliessgewässern (§ 66 Abs. 2) innert zwei Jahren seit
 Inkrafttreten der Änderung vom 19. September 2007 festzulegen.
@@ -1723,14 +1743,15 @@ GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Ve
 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009
 (Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae), vom 22. April 2009
 (EntG, GS 22-72b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS
-23-80s), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und
-vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9k).
+23-80s), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom
+31. Mai 2017 (KRB über die Aufhebung des Gesetzes über die Wohnbau- und Eigentumsförderung, GS 25-2a) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und
+Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9k).
 2
 Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113
 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember
-1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19.
-September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4 429
-Nein (Abl 2007 2188).
+1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085), vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4 429 Nein
+(Abl 2007 2188) ) und vom 24. September 2017 mit 26 659 Ja gegen 20 654 Nein (Abl 2017
+2085).
 3
 Abs. 1 in der Fassung vom 8. Mai 1996.
 4
@@ -1738,8 +1759,8 @@ Abs. 3 in der Fassung vom 19. September 2007.
 5
 Abs. 2 in der Fassung vom 19. September 2007.
 6
-
 Abs. 3 in der Fassung vom 16. September 1998.
+7
 Abs. 2 aufgehoben am 19. September 2007.
 8
 Abs. 1 und 2 (neu) in der Fassung vom 19. September 2007; bisherige Abs. 2 und 3 werden zu
@@ -1748,8 +1769,6 @@ Abs. 3 und 4.
 Abs. 3 in der Fassung vom 19. September 2007.
 10
 Abs. 2 in der Fassung vom 8. Mai 1996.
-7
-
 11
 
 Abs. 2 in der Fassung vom 19. September 2007; bisheriger Abs. 2 wird neu zu Abs. 3.
@@ -1765,22 +1784,24 @@ Abs. 1 und 2 in der Fassung vom 19. September 2007.
 17
 Überschrift, Abs. 1 und 3 (neu) in der Fassung vom 19. September 2007.
 18
-Abs. Bst. a in der Fassung vom 19. September 2007.
+Abs. 2 Bst. a in der Fassung vom 19. September 2007; Abs. 3 neu eingefügt am 31. Mai
+2017.
 19
 Fassung vom 8. Mai 1996.
 20
 Abs. 2 und 3 in der Fassung vom 16. September 2009.
-21
-Abs. 1 in der Fassung vom 8. Mai 1996.
-22
-Abs. 1 in der Fassung vom 8. Mai 1996.
-23
-Abs. 2 in der Fassung vom 19. September 2007.
+30
 12
 
-30
-
 400.100
+21
+22
+23
+
+Abs. 1 in der Fassung vom 8. Mai 1996.
+Abs. 1 in der Fassung vom 8. Mai 1996.
+Abs. 2 in der Fassung vom 19. September 2007.
+
 24
 
 Abs. 1 und 5 in der Fassung vom 8. Mai 1996 und Abs. 2 und 4 in der Fassung vom 19.
@@ -1790,20 +1811,20 @@ Abs. 2 in der Fassung vom 8. Mai 1996.
 26
 Abs. 1 und 2 in der Fassung vom 22. April 2009.
 27
-Abs. 2 in der Fassung vom 22. April 2009.
-28
-29
 
+Abs. 2 in der Fassung vom 22. April 2009.
 Abs. 3, 4 und 5 neu eingefügt am 8. Mai 1996.
+29
 Abs. 1 und 2 in der Fassung vom 19. September 2007.
+28
 
 30
+31
+32
 
 Abs. 1 in der Fassung vom 19. September 2007.
 Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 19. September 2007.
-32
 Abs. 4 in der Fassung vom 19. September 2007.
-31
 
 33
 
@@ -1812,8 +1833,6 @@ Abs. 2 in der Fassung vom 26. Oktober 1994 und Abs. 3 in der Fassung vom 19. Sep
 2007.
 35
 Abs. 2 am 26. Oktober 1994 aufgehoben.
-34
-
 36
 Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 und 3 in der Fassung vom 19. September
 2007.
@@ -1821,6 +1840,8 @@ Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 und 3 in der Fassung vom 19. Se
 Abs. 2 in der Fassung vom 19. September 2007.
 38
 Fassung vom 19. September 2007 (Abs. 3 neu).
+34
+
 39
 Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 3 Bst. c in der Fassung vom 19. September
 2007.
@@ -1838,13 +1859,14 @@ Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
 Abs. 2 in der Fassung vom 8. Mai 1996.
 46
 Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
+47
+Abs. 4 in der Fassung vom 19. September 2007.
+48
+Abs. 1 bis 3 in der Fassung vom und Abs. 4 aufgehoben am 19. September 2007.
 45
 
-47
-
-Abs. 4 in der Fassung vom 19. September 2007.
-Abs. 1 bis 3 in der Fassung vom und Abs. 4 aufgehoben am 19. September 2007.
 49
+
 Abs. 3 in der Fassung vom 8. Mai 1996 und Abs. 1, 5 und 6 in der Fassung vom 19. September 2007.
 50
 Abs. 1, 2 und 3 in der Fassung vom 8. Mai 1996.
@@ -1853,17 +1875,15 @@ Abs. 3 in der Fassung vom 19. September 2007.
 52
 Abs. 2 und 3 in der Fassung vom 8. Mai 1996.
 53
+
 Abs. 1, 2 und 3 (neu) in der Fassung vom 19. September 2007.
-54
 Abs. 1 und 3 in der Fassung vom, Abs. 2 und 4 aufgehoben am 25. Oktober 2017, bisheriger
 Abs. 3 wird zu Abs. 2.
 55
 SR 272.
-48
-
 56
-
 Abs. 1 bis 3 in der Fassung vom 19. September 2007.
+57
 Überschrift und Abs. 2 (neu) in der Fassung vom 8. Mai 1996, Abs. 1 in der Fassung vom 19.
 September 2007.
 58
@@ -1876,28 +1896,28 @@ Abs. 2 neu eingefügt am 19. September 2007; Abs. 1 in der Fassung vom 25. Oktob
 Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 in der Fassung vom 19. September 2007.
 62
 Abs. 1 in der Fassung vom 19. September 2007.
-63
-SRSZ 173.111.
-64
-Abs. 1 Bst. c bis e und Abs. 2 (neu) in der Fassung vom 19. September 2007; Überschrift,
-Abs. 1 Einleitungssatz in der Fassung vom und Abs. 2 aufgehoben am 25. September 2013.
-57
+54
 
 SRSZ 1.2.2018
 
 31
 
 400.100
-65
+63
 
+SRSZ 173.111.
+Abs. 1 Bst. c bis e und Abs. 2 (neu) in der Fassung vom 19. September 2007; Überschrift,
+Abs. 1 Einleitungssatz in der Fassung vom und Abs. 2 aufgehoben am 25. September 2013.
+65
 Abs. 1 in der Fassung vom und Abs. 2 bis 4 neu eingefügt am 19. September 2007.
+66
 Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 bis 3 in der Fassung vom und Abs. 4
 neu eingefügt am 19. September 2007.
 67
 Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 in der Fassung vom 19. September 2007.
 68
 GS 16-59.
-66
+64
 
 69
 70
@@ -1914,21 +1934,21 @@ SRSZ 771.110; GS 16-789.
 72
 
 74
-75
 
 SRSZ 454.110; GS 16-681.
+
+75
+
 SRSZ 442.110; GS 19-422.
 
 76
 
 SRSZ 313.110; GS 19-329.
-
+SRSZ 451.100; GS 16-313.
+78
+SRSZ 420.110; GS 18-363.
 77
 
-SRSZ 451.100; GS 16-313.
-SRSZ 420.110; GS 18-363.
-
-78
 79
 80
 
@@ -1945,7 +1965,8 @@ Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 
 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September
 2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar 2011 (Abl 2010
 1508), vom 22. April 2009 am 1. April 2011 (Abl 2010 2648), vom 25. September 2013 am 1.
-Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
-und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
+Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974),
+vom 31. Mai 2017 am 1. April 2018 (Abl 2018 498) und vom 25. Oktober 2017 am 1. Februar
+2018 (Abl 2018 83) in Kraft getreten.
 
 32
