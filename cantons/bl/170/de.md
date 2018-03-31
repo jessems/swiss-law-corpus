@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2141/show_as_json"
+version: "2018-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.01.2018)
+Vom 22.02.2001 (Stand 01.04.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -371,6 +371,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>4</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber können vor dem Gericht, dem sie angehören, keine Parteivertretung wahrnehmen.
 
+<sup>4<sup>bis</sup></sup> Mitglieder des Kantonsgerichts sowie dessen Gerichtsschreiberinnen und Gerichtsschreiber dürfen überdies vor Gerichten und Behörden keine Parteivertretung wahrnehmen, wenn das Verfahren auf dem Rechtsmittelweg vor eine Abteilung des Kantonsgerichts gezogen werden kann, der das Gerichtsmitglied oder die Gerichtsschreiberin oder der Gerichtsschreiber zugeteilt ist. \*
+
 <sup>5</sup> Die Unvereinbarkeitsvorschriften anderer Gesetze bleiben vorbehalten.
 
 ###### § 35 Offenlegung der Interessenbindungen
@@ -663,7 +665,7 @@ GS 34.0161
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4066)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4070)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -754,6 +756,8 @@ GS 34.0161
 | 21.06.2012 | 01.01.2013 | § 53a | eingefügt | GS 37.1049 |
 | 16.01.2014 | 01.01.2015 | § 21 Abs. 3 | eingefügt | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
+| 03.12.2015 | 01.04.2018 | § 34 Abs. 4<sup>bis</sup> | eingefügt | GS 2016.031 |
+| 03.12.2015 | 01.04.2018 | Anhang 1 | Inhalt geändert | GS 2016.031 |
 | 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. c. | geändert | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. h. | geändert | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. i. | geändert | GS 2017.063 |
@@ -842,6 +846,7 @@ GS 34.0161
 | § 33 Abs. 2, Bst. c. | 23.09.2010 | 01.01.2011 | eingefügt | GS 37.266 |
 | § 34 Abs. 1 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 34 Abs. 2 <sup>bis</sup> | 21.06.2012 | 01.01.2013 | eingefügt | GS 37.1049 |
+| § 34 Abs. 4<sup>bis</sup> | 03.12.2015 | 01.04.2018 | eingefügt | GS 2016.031 |
 | § 36 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.98 |
 | § 36 Abs. 1 | 23.09.2010 | 01.01.2011 | geändert | GS 37.259 |
 | § 36 Abs. 1, Bst. f. | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
@@ -871,6 +876,7 @@ GS 34.0161
 | § 52 Abs. 3 | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
 | § 53a | 21.06.2012 | 01.01.2013 | eingefügt | GS 37.1049 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
+| Anhang 1 | 03.12.2015 | 01.04.2018 | Inhalt geändert | GS 2016.031 |
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.063 |
 
 [^1]: In der Volksabstimmung vom 10. Juni 2001 angenommen.
