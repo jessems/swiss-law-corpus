@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/11627/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/11630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation der Gerichte *
 (Gerichtsorganisationsgesetz, GOG)
-Vom 22. Februar 2001 (Stand 1. Januar 2018)
+Vom 22. Februar 2001 (Stand 1. April 2018)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Gerichte
@@ -583,6 +583,10 @@ nicht in eine Abteilung des Kantonsgerichts Einsitz nehmen, die Verfassungsund V
 4
 Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber
 können vor dem Gericht, dem sie angehören, keine Parteivertretung wahrnehmen.
+4bis
+Mitglieder des Kantonsgerichts sowie dessen Gerichtsschreiberinnen und
+Gerichtsschreiber dürfen überdies vor Gerichten und Behörden keine Parteivertretung wahrnehmen, wenn das Verfahren auf dem Rechtsmittelweg vor
+eine Abteilung des Kantonsgerichts gezogen werden kann, der das Gerichtsmitglied oder die Gerichtsschreiberin oder der Gerichtsschreiber zugeteilt ist. *
 5
 Die Unvereinbarkeitsvorschriften anderer Gesetze bleiben vorbehalten.
 § 35
@@ -595,13 +599,6 @@ b.
 die Mitgliedschaft in den Leitungs- und Aufsichtsgremien wirtschaftlicher
 Unternehmen, Körperschaften, Anstalten und Stiftungen des privaten und
 öffentlichen Rechts;
-c.
-die Mitgliedschaft in den leitenden Gremien wirtschaftlicher, beruflicher
-und politischer Organisationen;
-d.
-die Ausübung politischer Ämter in Bund, Kanton und Gemeinden.
-2
-Änderungen sind dem Gericht laufend bekannt zu geben.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -610,12 +607,19 @@ GS 34.0161
 
 170
 
+c.
+
+die Mitgliedschaft in den leitenden Gremien wirtschaftlicher, beruflicher
+und politischer Organisationen;
+d.
+die Ausübung politischer Ämter in Bund, Kanton und Gemeinden.
+2
+Änderungen sind dem Gericht laufend bekannt zu geben.
+3
 Das Gericht erstellt ein Register über die Angaben der Richterinnen und Richter sowie der Gerichtsschreiberinnen und Gerichtsschreiber. Das Register ist
 öffentlich.
 4
 Die Offenlegungspflicht gilt nicht für die Friedensrichterinnen und Friedensrichter.
-3
-
 3.2 Ausstand
 § 36 *
 Ausschlussgründe
@@ -648,11 +652,7 @@ f. * wenn sie als Verantwortungsträgerinnen oder Verantwortungsträger im
 Kindes- und Erwachsenenschutz oder in anderer Eigenschaft die Handlung, deren Gültigkeit bestritten wird, vorgenommen haben.
 2
 Für Strafverfahren gelten die Vorschriften der Schweizerischen Strafprozessordnung1).
-3
-Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung2). *
-
 1) SR 312.0
-2) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -661,6 +661,9 @@ GS 34.0161
 13
 
 170
+
+Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung1). *
+3
 
 § 37
 Ablehnungsgründe
@@ -680,7 +683,9 @@ Ist streitig, ob ein Ausschlussgrund besteht, oder wird ein Ablehnungsgrund
 geltend gemacht, entscheidet:
 a.
 der betreffende Spruchkörper des Gerichts über den Ausstand von Richterinnen und Richtern sowie von Gerichtsschreiberinnen und Gerichtsschreibern, unter Ausschluss der betroffenen Gerichtsperson;
-a.bis * sofern der Ausstand des ganzen Spruchkörpers in Frage steht:
+bis *
+a.
+sofern der Ausstand des ganzen Spruchkörpers in Frage steht:
 1.
 bei erstinstanzlichen Gerichten der in der Hauptsache zuständige
 Spruchkörper der jeweiligen Abteilung des Kantonsgerichts;
@@ -695,14 +700,9 @@ Hauptsache zuständige Spruchkörper.
 b.
 das Vizepräsidium über den Ausstand des Präsidiums als Einzelrichterin
 oder Einzelrichter;
-*
-c.
-...
+c. * ...
 d. * das Präsidium der Abteilung Zivilrecht des Kantonsgerichts über den Ausstand von Friedensrichterinnen und Friedensrichtern;
 e. * ...
-2
-Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung. Für Zivilverfahren gilt ergänzend die Schweizerische Zivilprozessordnung 1). Zuständig für
-die Beurteilung ist die Abteilung Verfassungs- und Verwaltungsrecht. *
 
 1) SR 272
 
@@ -713,6 +713,10 @@ GS 34.0161
 14
 
 170
+
+Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung. Für Zivilverfahren gilt ergänzend die Schweizerische Zivilprozessordnung 1). Zuständig für
+die Beurteilung ist die Abteilung Verfassungs- und Verwaltungsrecht. *
+2
 
 § 39
 Ersetzung eines Gerichts infolge Ausstands
@@ -742,7 +746,9 @@ Die Parteiverhandlungen der Gerichte sind unter Vorbehalt der Absätze 2 und
 In folgenden Verfahren sind ausschliesslich die Parteien zu den Parteiverhandlungen zugelassen:
 a.
 vor der Friedensrichterin oder dem Friedensrichter;
-b. * in Familienrechtssachen;
+*
+b.
+in Familienrechtssachen;
 c. * ...
 d.
 vor dem Steuergericht;
@@ -753,15 +759,8 @@ in anderen Verfahren, wenn es in privatem oder öffentlichem Interesse
 geboten erscheint. Bis zur Hauptverhandlung entscheidet darüber das
 Präsidium, während der Hauptverhandlung das Gericht. Das Präsidium
 beziehungsweise das Gericht kann die Medien unter Erteilung von Auflagen zulassen.
-3
-Für Verfahren vor Jugendgericht sind die Bestimmungen der Schweizerischen Jugendstrafprozessordnung1) massgeblich. *
-§ 41
-Öffentlichkeit der Urteilsberatungen, Ausnahmen
-1
-Öffentliche Urteilsberatungen finden unter Vorbehalt von Absatz 2 in folgenden Verfahren statt:
-a.
-in Zivilsachen;
-1) SR 312.1
+
+1) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -771,6 +770,15 @@ GS 34.0161
 
 170
 
+Für Verfahren vor Jugendgericht sind die Bestimmungen der Schweizerischen Jugendstrafprozessordnung2) massgeblich. *
+3
+
+§ 41
+Öffentlichkeit der Urteilsberatungen, Ausnahmen
+1
+Öffentliche Urteilsberatungen finden unter Vorbehalt von Absatz 2 in folgenden Verfahren statt:
+a.
+in Zivilsachen;
 b.
 in Verfassungs- und Verwaltungssachen.
 2
@@ -805,17 +813,8 @@ Weise ungebührlich verhalten. In schweren Fällen und im Wiederholungsfall
 können sie den Verantwortlichen:
 a.
 das Wort entziehen, oder
-b.
-sie von der Sitzung ausschliessen und soweit nötig von der Polizei wegführen lassen.
-3
-Die Vorsitzenden der Gerichte können Ordnungsbussen bis zu CHF 1'000
-auferlegen.
-4
-Entscheide gemäss den Absätzen 2 und 3 sind endgültig.
-5
-Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden, gelten die Bestimmungen der Schweizerischen Strafprozessordnung 1)
-über das verschuldete Fernbleiben von der Hauptverhandlung. *
-1) SR 312.0
+
+2) SR 312.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -825,9 +824,19 @@ GS 34.0161
 
 170
 
-Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung2). *
-6
+b.
 
+sie von der Sitzung ausschliessen und soweit nötig von der Polizei wegführen lassen.
+3
+Die Vorsitzenden der Gerichte können Ordnungsbussen bis zu CHF 1'000
+auferlegen.
+4
+Entscheide gemäss den Absätzen 2 und 3 sind endgültig.
+5
+Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden, gelten die Bestimmungen der Schweizerischen Strafprozessordnung 1)
+über das verschuldete Fernbleiben von der Hauptverhandlung. *
+6
+Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung2). *
 § 44
 Zurückweisung von Eingaben
 1
@@ -854,15 +863,7 @@ schweizerischen Post übergeben sein.
 4
 Bei schriftlichen Eingaben und Geldsendungen, die innert Frist erfolgen, aber
 an eine nicht zuständige basellandschaftliche Gerichts- oder Verwaltungsbehörde gerichtet sind, gilt die Frist als eingehalten. Die Weiterleitung an die zuständige Behörde erfolgt unverzüglich und von Amtes wegen.
-3.7 Gerichtsentscheid, Urteilsbegründung
-§ 47
-Spruchzahl
-1
-Das Gericht muss zur Verhandlung, Beratung und Entscheidung vollzählig
-anwesend sein.
-2
-In Zivilsachen kann mit Einwilligung aller Parteien ein rechtsgültiges Urteil
-auch dann erlassen werden, wenn das Gericht nicht vollzählig anwesend ist.
+1) SR 312.0
 2) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
@@ -872,10 +873,18 @@ GS 34.0161
 170
 
 17
+3.7 Gerichtsentscheid, Urteilsbegründung
 
-An Verhandlungen der Einzelrichterinnen und Einzelrichter für Zwangsmassnahmen im Ausländerrecht ist die Teilnahme einer Gerichtsschreiberin oder eines Gerichtsschreibers nicht zwingend erforderlich. *
+§ 47
+Spruchzahl
+1
+Das Gericht muss zur Verhandlung, Beratung und Entscheidung vollzählig
+anwesend sein.
+2
+In Zivilsachen kann mit Einwilligung aller Parteien ein rechtsgültiges Urteil
+auch dann erlassen werden, wenn das Gericht nicht vollzählig anwesend ist.
 3
-
+An Verhandlungen der Einzelrichterinnen und Einzelrichter für Zwangsmassnahmen im Ausländerrecht ist die Teilnahme einer Gerichtsschreiberin oder eines Gerichtsschreibers nicht zwingend erforderlich. *
 § 48
 
 Äusserungs- und Stimmpflicht, Reihenfolge der Wortmeldungen
@@ -905,6 +914,14 @@ schriftlich zu begründen sind.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+18
+
+170
+
 3.9 Gebühren und Entschädigungen, Kostenrechnungen,
 Nachzahlungspflicht *
 § 52
@@ -919,14 +936,6 @@ Die Gebühren können ausnahmsweise bis auf CHF 500'000 erhöht werden,
 wenn: *
 a.
 die Akten umfangreich sind,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-18
-
-170
-
 b.
 komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen,
 c.
@@ -958,7 +967,18 @@ unentgeltliche Rechtspflege oder die amtliche Verteidigung bewilligt hatte.
 Wenn die unentgeltliche Rechtspflege oder die amtliche Verteidigung auch für
 das gerichtliche Beschwerde- oder Berufungsverfahren bewilligt wurde, entscheidet das Präsidium der zuständigen Abteilung des Kantonsgerichts über
 die Nachzahlungsforderung in allen Instanzen.
-5
+
+1) SR 281.1
+2) SR 281.22
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+19
+
 Wurde im Strafverfahren für das Untersuchungsverfahren die amtliche Verteidigung bzw. die unentgeltliche Rechtspflege bewilligt, entscheidet das Präsidium des verfahrensabschliessenden Gerichts über die Nachzahlungsforderung
 aus der Untersuchung und den gerichtlichen Instanzen.
 6
@@ -971,17 +991,7 @@ der amtlichen Verteidigung gegeben sind.
 Die Gerichtsverwaltung trifft die Abklärungen betreffend Nachzahlungen. Sie
 erhält Auskünfte aus den Steuerakten, sofern ein berechtigtes Interesse vorliegt, und kann die benötigten Daten mittels eines Abrufverfahrens beziehen.
 Der Regierungsrat regelt die Einzelheiten.
-
-1) SR 281.1
-2) SR 281.22
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-19
-
-170
+5
 
 4 Aufhebung und Änderung bisherigen Rechts
 § 54
@@ -1001,37 +1011,16 @@ Gesetz betreffend Änderungen in der Organisation des Obergerichts und
 der Aufsicht über Schuldbetreibung und Konkurs: Das Gesetz vom 28.
 Juni 18974) betreffend Änderungen in der Organisation des Obergerichts
 und der Aufsicht über Schuldbetreibung und Konkurs.
-§ 55
-Änderung bisherigen Rechts
-1
-Es werden geändert:
-1.
-Einführungsgesetz zum Gleichstellungsgesetz: Das Einführungsgesetz
-vom 27. November 19975) zum Gleichstellungsgesetz (EG GlG) wird wie
-folgt geändert: ...6)
-2.
-Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht:
-Das Kantonale Gesetz vom 20. Mai 1996 7) über die Zwangsmassnahmen
-im Ausländerrecht vom wird wie folgt geändert: ... 8)
-3.
-Gesetz über die politischen Rechte: Das Gesetz vom 7. September 1981 9)
-über die politischen Rechte wird wie folgt geändert: ... 10)
-4.
-Landratsgesetz: Das Gesetz vom 21. November 1994 11) über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz) wird wie
-folgt geändert: ...12)
 
-1) GS 18.672, SGS 170
-2) GS 18.700, SGS 170.1
-3) GS 24.610, SGS 170.2
-4) GS 14.388, SGS 171
-5) GS 33.0091, SGS 108
-6) GS 34.179
-7) GS 32.581, SGS 112
-8) GS 34.179
-9) GS 27.820, SGS 120
-10) GS 34.181
-11) GS 32.58, SGS 131
-12) GS 34.181
+1)
+2)
+3)
+4)
+
+GS 18.672, SGS 170
+GS 18.700, SGS 170.1
+GS 24.610, SGS 170.2
+GS 14.388, SGS 171
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1041,65 +1030,61 @@ GS 34.0161
 
 170
 
+§ 55
+Änderung bisherigen Rechts
+1
+Es werden geändert:
+1.
+Einführungsgesetz zum Gleichstellungsgesetz: Das Einführungsgesetz
+vom 27. November 19971) zum Gleichstellungsgesetz (EG GlG) wird wie
+folgt geändert: ...2)
+2.
+Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht:
+Das Kantonale Gesetz vom 20. Mai 1996 3) über die Zwangsmassnahmen
+im Ausländerrecht vom wird wie folgt geändert: ... 4)
+3.
+Gesetz über die politischen Rechte: Das Gesetz vom 7. September 1981 5)
+über die politischen Rechte wird wie folgt geändert: ... 6)
+4.
+Landratsgesetz: Das Gesetz vom 21. November 1994 7) über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz) wird wie
+folgt geändert: ...8)
 5.
-
-Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 1) über die
-Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 2)
-Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
-19833) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ... 4)
-Personalgesetz: Das Gesetz vom 25. September 1997 5) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ... 6)
-Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 7) über den
-Ombudsman wird wie folgt geändert: ... 8)
-Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz vom
-13. Juni 19889) wird wie folgt geändert: ... 10)
-Gemeindegesetz: Das Gesetz vom 28. Mai 1970 11) über die Organisation
-und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert:...12)
-Einführungsgesetz zum ZGB: Das Gesetz vom 30. Mai 1911 13) über die
-Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ... 14)
-Einführungsgesetz zum Obligationenrecht: Das Gesetz vom 19. November 198115) über die Einführung des Obligationenrechts (EG OR) wird wie
-folgt geändert: 16)
-Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997 17) wird wie
-folgt geändert: ...18)
-Zivilprozessordnung: Das Gesetz vom 21. September 1961 19) betreffend
-die Zivilprozessordnung (ZPO) wird wie folgt geändert: 20)
-Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete
-und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 21)
-über die Behörden und das Verfahren bei Streitigkeiten aus Miete und
-Pacht von unbeweglichen Sachen wird wie folgt geändert: ... 22)
-
+Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 9) über die
+Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 10)
 6.
+Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
+198311) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ... 12)
 7.
+Personalgesetz: Das Gesetz vom 25. September 1997 13) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ... 14)
 8.
+Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 15) über den
+Ombudsman wird wie folgt geändert: ... 16)
 9.
-10.
-11.
-12.
-13.
-14.
-15.
+Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz vom
+13. Juni 198817) wird wie folgt geändert: ... 18)
+10. Gemeindegesetz: Das Gesetz vom 28. Mai 1970 19) über die Organisation
+und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert:...20)
 
-1) GS 28.436, SGS 140
-2) GS 34.183
-3) GS 28.448, SGS 140.1
-4) GS 34.183
-5) GS 32.1008, SGS 150
-6) GS 34.183
-7) GS 29.704, SGS 160
-8) GS 34.185
-9) GS 29.677, SGS 175
-10) GS 34.186
-11) GS 24.293, SGS 180
-12) GS 34.186
-13) GS 16.104, SGS 211
-14) GS 34.187
-15) GS 28.87, SGS 212
-16) GS 34.188
-17) GS 33.98, SGS 217
-18) GS 34.188
-19) GS 22.34, SGS 221
-20) GS 34.189
-21) GS 32.210, SGS 223
-22) GS 34.193
+1) GS 33.0091, SGS 108
+2) GS 34.179
+3) GS 32.581, SGS 112
+4) GS 34.179
+5) GS 27.820, SGS 120
+6) GS 34.181
+7) GS 32.58, SGS 131
+8) GS 34.181
+9) GS 28.436, SGS 140
+10) GS 34.183
+11) GS 28.448, SGS 140.1
+12) GS 34.183
+13) GS 32.1008, SGS 150
+14) GS 34.183
+15) GS 29.704, SGS 160
+16) GS 34.185
+17) GS 29.677, SGS 175
+18) GS 34.186
+19) GS 24.293, SGS 180
+20) GS 34.186
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1109,59 +1094,64 @@ GS 34.0161
 
 170
 
-16.
+11.
 
-Einführungsgesetz zum SchKG: Das Gesetz vom 19. September 1996 1)
+Einführungsgesetz zum ZGB: Das Gesetz vom 30. Mai 1911 1) über die
+Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ... 2)
+Einführungsgesetz zum Obligationenrecht: Das Gesetz vom 19. November 19813) über die Einführung des Obligationenrechts (EG OR) wird wie
+folgt geändert: 4)
+Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997 5) wird wie
+folgt geändert: ...6)
+Zivilprozessordnung: Das Gesetz vom 21. September 1961 7) betreffend
+die Zivilprozessordnung (ZPO) wird wie folgt geändert: 8)
+Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete
+und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 9)
+über die Behörden und das Verfahren bei Streitigkeiten aus Miete und
+Pacht von unbeweglichen Sachen wird wie folgt geändert: ... 10)
+Einführungsgesetz zum SchKG: Das Gesetz vom 19. September 1996 11)
 betreffend die Einführung des Bundesgesetzes über Schuldbetreibung
-und Konkurs (EG SchKG) wird wie folgt geändert: ... 2)
-Einführungsgesetz zum StGB: Das Gesetz vom 30. Oktober 19413) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie
-folgt geändert: ...4)
+und Konkurs (EG SchKG) wird wie folgt geändert: ... 12)
+Einführungsgesetz zum StGB: Das Gesetz vom 30. Oktober 194113)
+betreffend die Einführung des Schweizerischen Strafgesetzbuches wird
+wie folgt geändert: ...14)
 Gesetz über die Jugendstrafrechtspflege: Das Gesetz vom 1. Dezember
-19805) über die Jugendstrafrechtspflege wird wie folgt geändert: ... 6)
-Strafprozessordnung: Das Gesetz vom 3. Juni 1999 7) betreffend die Strafprozessordnung (StPO) wird wie folgt geändert: ... 8)
-Verordnung über internationale Rechtshilfe in Strafsachen: Die Verordnung vom 29. März 19829) über internationale Rechtshilfe in Strafsachen
-wird wie folgt geändert: ... 10)
-Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 11)
-über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ... 12)
-Finanzhaushaltsgesetz: Das Finanzhaushaltsgesetz vom 18. Juni 1987 13)
-wird wie folgt geändert: ... 14)
-Steuer- und Finanzgesetz: Das Gesetz vom 7. Februar 1974 15) über die
-Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ... 16)
-Dekret zum Steuer- und Finanzgesetz: Das Dekret zum Steuer- und Finanzgesetz vom 19. September 197417) wird wie folgt geändert: ... 18)
-Dekret zum Bundesgesetz über die Verrechnungssteuer: Das Dekret vom
-13. März 196719) zum Bundesgesetz über die Verrechnungssteuer vom
-13. Oktober 1965 wird wie folgt geändert: ... 20)
+198015) über die Jugendstrafrechtspflege wird wie folgt geändert: ... 16)
+Strafprozessordnung: Das Gesetz vom 3. Juni 1999 17) betreffend die
+Strafprozessordnung (StPO) wird wie folgt geändert: ... 18)
+Verordnung über internationale Rechtshilfe in Strafsachen: Die Verordnung vom 29. März 198219) über internationale Rechtshilfe in Strafsachen
+wird wie folgt geändert: ... 20)
 
+12.
+13.
+14.
+15.
+
+16.
 17.
 18.
 19.
 20.
-21.
-22.
-23.
-24.
-25.
 
-1) GS 32.753, SGS 233
-2) GS 34.193
-3) GS 18.592, SGS 241
-4) GS 34.194
-5) GS 27.672, SGS 242
-6) GS 34. 195
-7) GS 33.825, SGS 251
-8) GS 34.197
-9) GS 28.73, SGS 261.1
-10) GS 34.202
-11) GS 31.847, SGS 271
-12) GS 34.203
-13) GS 29.492, SGS 310
-14) GS 34.205
-15) GS 25.427, SGS 331
-16) GS 34.205
-17) GS 25.541, SGS 331.1
-18) GS 34.207
-19) GS 23.391, SGS 336.3
-20) GS 34.207
+1) GS 16.104, SGS 211
+2) GS 34.187
+3) GS 28.87, SGS 212
+4) GS 34.188
+5) GS 33.98, SGS 217
+6) GS 34.188
+7) GS 22.34, SGS 221
+8) GS 34.189
+9) GS 32.210, SGS 223
+10) GS 34.193
+11) GS 32.753, SGS 233
+12) GS 34.193
+13) GS 18.592, SGS 241
+14) GS 34.194
+15) GS 27.672, SGS 242
+16) GS 34. 195
+17) GS 33.825, SGS 251
+18) GS 34.197
+19) GS 28.73, SGS 261.1
+20) GS 34.202
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1171,66 +1161,64 @@ GS 34.0161
 
 170
 
-26.
+21.
 
-Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 1) über die
-Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ... 2)
+Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 1) über
+die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ... 2)
+Finanzhaushaltsgesetz: Das Finanzhaushaltsgesetz vom 18. Juni 1987 3)
+wird wie folgt geändert: ... 4)
+Steuer- und Finanzgesetz: Das Gesetz vom 7. Februar 1974 5) über die
+Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ... 6)
+Dekret zum Steuer- und Finanzgesetz: Das Dekret zum Steuer- und Finanzgesetz vom 19. September 19747) wird wie folgt geändert: ... 8)
+Dekret zum Bundesgesetz über die Verrechnungssteuer: Das Dekret vom
+13. März 19679) zum Bundesgesetz über die Verrechnungssteuer vom 13.
+Oktober 1965 wird wie folgt geändert: ... 10)
+Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 11) über die
+Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ... 12)
 Raumplanungs- und Baugesetz: Das Raumplanungs- und Baugesetz
-(RBG) vom 8. Januar 19983) wird wie folgt geändert: ... 4)
-Enteignungsgesetz: Das Gesetz vom 19. Juni 1950 5) über die Enteignung
-wird wie folgt geändert: ... 6)
+(RBG) vom 8. Januar 199813) wird wie folgt geändert: ... 14)
+Enteignungsgesetz: Das Gesetz vom 19. Juni 1950 15) über die Enteignung wird wie folgt geändert: ... 16)
 Gesetz über den Wasserbau und die Nutzung der Gewässer: Das Gesetz
-vom 2. September 19747) über den Wasserbau und die Nutzung der
-Gewässer wird wie folgt geändert: ... 8)
-Wirtschaftsgesetz: Das Gesetz vom 26. Februar 1959 9) über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken
-(Wirtschaftsgesetz) wird wie folgt geändert: ... 10)
-Dekret zum Wirtschaftsgesetz: Das Dekret vom 30. April 1959 11) zum
-Wirtschaftsgesetz wird wie folgt geändert: ... 12)
-Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985 13) über die
-Berufsbildung wird wie folgt geändert: ... 14)
-Polizeigesetz: Das Polizeigesetz (PolG) vom 28. November 1996 15) wird
-wie folgt geändert: ...16)
-Natur- und Landschaftsschutzgesetz: Das Gesetz vom 20. November
-199117) über den Natur- und Landschaftsschutz wird wie folgt
-geändert: ...18)
-Denkmal- und Heimatschutzgesetz: Das Gesetz vom 9. April 1992 19) über
-den Denkmal- und Heimatschutz wird wie folgt geändert: ... 20)
-Einführungsgesetz zum AHVG/IVG: Das Einführungsgesetz vom 22. September 199421) zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird
-wie folgt geändert: ...22)
+vom 2. September 197417) über den Wasserbau und die Nutzung der
+Gewässer wird wie folgt geändert: ... 18)
+Wirtschaftsgesetz: Das Gesetz vom 26. Februar 1959 19) über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken
+(Wirtschaftsgesetz) wird wie folgt geändert: ... 20)
+Dekret zum Wirtschaftsgesetz: Das Dekret vom 30. April 1959 21) zum
+Wirtschaftsgesetz wird wie folgt geändert: ... 22)
 
+22.
+23.
+24.
+25.
+26.
 27.
 28.
 29.
 30.
 31.
-32.
-33.
-34.
-35.
-36.
 
-1) GS 27.690, SGS 350
-2) GS 34.208
-3) GS 33.0289, SGS 400
-4) GS 34.208
-5) GS 20.169, SGS 410
-6) GS 34.208
-7) GS 25.653, SGS 445
-8) GS 34.211
-9) GS 21.425, SGS 540
-10) GS 34.211
-11) GS 21.454, SGS 540.1
-12) GS 34.211
-13) GS 29.124, SGS 681
-14) GS 34.211
-15) GS 32.778, SGS 700
-16) GS 34.211
-17) GS 31.59, SGS 790
-18) GS 34.212
-19) GS 31.132, SGS 791
-20) GS 34.212
-21) GS 31.882, SGS 831
-22) GS 34.212
+1) GS 31.847, SGS 271
+2) GS 34.203
+3) GS 29.492, SGS 310
+4) GS 34.205
+5) GS 25.427, SGS 331
+6) GS 34.205
+7) GS 25.541, SGS 331.1
+8) GS 34.207
+9) GS 23.391, SGS 336.3
+10) GS 34.207
+11) GS 27.690, SGS 350
+12) GS 34.208
+13) GS 33.0289, SGS 400
+14) GS 34.208
+15) GS 20.169, SGS 410
+16) GS 34.208
+17) GS 25.653, SGS 445
+18) GS 34.211
+19) GS 21.425, SGS 540
+20) GS 34.211
+21) GS 21.454, SGS 540.1
+22) GS 34.211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1240,16 +1228,32 @@ GS 34.0161
 
 170
 
-37.
+32.
 
-Ergänzungsleistungsgesetz: Das Ergänzungsleistungsgesetz vom 15. Februar 19731) zur AHV und IV wird wie folgt geändert: ... 2)
-Arbeitslosenversicherungsgesetz: Das Gesetz vom 25. März 19993) über
+Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985 1) über die
+Berufsbildung wird wie folgt geändert: ... 2)
+Polizeigesetz: Das Polizeigesetz (PolG) vom 28. November 1996 3) wird
+wie folgt geändert: ...4)
+Natur- und Landschaftsschutzgesetz: Das Gesetz vom 20. November
+19915) über den Natur- und Landschaftsschutz wird wie folgt geändert: ... 6)
+Denkmal- und Heimatschutzgesetz: Das Gesetz vom 9. April 1992 7) über
+den Denkmal- und Heimatschutz wird wie folgt geändert: ... 8)
+Einführungsgesetz zum AHVG/IVG: Das Einführungsgesetz vom 22. September 19949) zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird
+wie folgt geändert: ...10)
+Ergänzungsleistungsgesetz: Das Ergänzungsleistungsgesetz vom 15. Februar 197311) zur AHV und IV wird wie folgt geändert: ... 12)
+Arbeitslosenversicherungsgesetz: Das Gesetz vom 25. März 199913) über
 die Arbeitsvermittlung und die Arbeitslosenversicherung (AVLG) wird wie
-folgt geändert: ...4)
-Kinderzulagengesetz: Das Kinderzulagengesetz vom 5. Juni 1978 5) wird
-wie folgt geändert: ...6)
-Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 7) wird wie folgt geändert: ...8)
+folgt geändert: ...14)
+Kinderzulagengesetz: Das Kinderzulagengesetz vom 5. Juni 1978 15) wird
+wie folgt geändert: ...16)
+Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 17) wird wie folgt geändert: ...18)
 
+33.
+34.
+35.
+36.
+
+37.
 38.
 39.
 40.
@@ -1260,30 +1264,25 @@ Ausführende Bestimmungen
 1
 Der Landrat erlässt die ausführenden Bestimmungen zu diesem Gesetz im
 Dekret.
-§ 57
-Inkrafttreten
-1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 9).
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-GS 25.130, SGS 833
-GS 34.213
-GS 33.790, SGS 837
-GS 34.213
-GS 26.806, SGS 838
-GS 34.213
-GS 26.187, SGS 930
-GS 34.214
-Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
+1) GS 29.124, SGS 681
+2) GS 34.211
+3) GS 32.778, SGS 700
+4) GS 34.211
+5) GS 31.59, SGS 790
+6) GS 34.212
+7) GS 31.132, SGS 791
+8) GS 34.212
+9) GS 31.882, SGS 831
+10) GS 34.212
+11) GS 25.130, SGS 833
+12) GS 34.213
+13) GS 33.790, SGS 837
+14) GS 34.213
+15) GS 26.806, SGS 838
+16) GS 34.213
+17) GS 26.187, SGS 930
+18) GS 34.214
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1292,6 +1291,20 @@ GS 34.0161
 170
 
 24
+§ 57
+Inkrafttreten
+1
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 17).
+
+17) Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+25
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1690,7 +1703,7 @@ GS 34.0161
 
 170
 
-25
+26
 Beschluss
 
 Inkraft seit
@@ -2117,7 +2130,7 @@ GS 34.0161
 
 170
 
-26
+27
 Beschluss
 
 Inkraft seit
@@ -2187,6 +2200,26 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2014.045
+
+03.12.2015
+
+01.04.2018
+
+§ 34 Abs. 4bis
+
+eingefügt
+
+GS 2016.031
+
+03.12.2015
+
+01.04.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.031
 
 01.06.2017
 
@@ -2334,7 +2367,7 @@ GS 34.0161
 
 170
 
-27
+28
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2733,7 +2766,7 @@ GS 34.0161
 
 170
 
-28
+29
 Element
 
 Beschluss
@@ -3054,6 +3087,16 @@ eingefügt
 
 GS 37.1049
 
+§ 34 Abs. 4bis
+
+03.12.2015
+
+01.04.2018
+
+eingefügt
+
+GS 2016.031
+
 § 36
 
 12.03.2009
@@ -3144,23 +3187,13 @@ geändert
 
 GS 37.259
 
-§ 38 Abs. 1, lit. e.
-
-12.03.2009
-
-01.01.2011
-
-aufgehoben
-
-GS 37.98
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
 
 170
 
-29
+30
 Element
 
 Beschluss
@@ -3170,6 +3203,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 38 Abs. 1, lit. e.
+
+12.03.2009
+
+01.01.2011
+
+aufgehoben
+
+GS 37.98
 
 § 38 Abs. 2
 
@@ -3363,6 +3406,16 @@ GS 2014.045
 
 Anhang 1
 
+03.12.2015
+
+01.04.2018
+
+Inhalt geändert
+
+GS 2016.031
+
+Anhang 1
+
 01.06.2017
 
 01.01.2018
@@ -3405,14 +3458,6 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
-
-01.06.2017
-
-2017.063
-
-01.01.2018
-
-LRV 2015-435
 
 03.12.2015
 
