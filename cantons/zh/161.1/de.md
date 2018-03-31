@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/161.1-099.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/161.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -165,9 +165,9 @@ Das Statistische Amt des Kantons ist
 - a. kantonale Zentralstelle gemäss Art. 5 der eidgenössischen Verordnung über die politischen Rechte[^6] bei eidgenössischen Abstimmungen,
 - b. kantonales Wahlbüro gemäss Art. 7a der eidgenössischen Verordnung[^6] bei Nationalratswahlen.
 
-###### § 14a[^13] c. Bei kirchlichen Wahlen und Abstimmungen
+###### § 14a c. Bei kirchlichen Wahlen und Abstimmungen
 
-<sup>1</sup> Soweit bei kantonalen kirchlichen Erneuerungswahlen und Abstimmungen die Aufgaben der wahlleitenden Behörde dem Kanton übertragen werden (§ 18 Abs. 2 GPR), erfüllt die Direktion die Aufgaben nach § 13 Abs. 1 und 2 dieser Verordnung. Zudem setzt sie Frist nach §§ 49 Abs. 1 und 53 Abs. 1 GPR an und erklärt Vorgeschlagene als gewählt (§ 54 Abs. 1 GPR). Die übrigen übertragenen Aufgaben werden vom Statistischen Amt erfüllt.
+<sup>1</sup> Soweit bei kantonalen kirchlichen Erneuerungswahlen und Abstimmungen die Aufgaben der wahlleitenden Behörde dem Kanton übertragen werden (§ 17 a Abs. 2 lit. a und b Kirchengesetz vom 9. Juli 2007 [KiG][^13]), erfüllt die Direktion die Aufgaben nach § 13 Abs. 1 und 2 dieser Verordnung. Zudem setzt sie Frist nach §§ 49 Abs. 1 und 53 Abs. 1 GPR an und erklärt Vorgeschlagene als gewählt (§ 54 Abs. 1 GPR). Die übrigen übertragenen Aufgaben werden vom Statistischen Amt erfüllt.[^14]
 
 <sup>2</sup> Bei kantonalen kirchlichen Ersatzwahlen werden alle dem Kanton übertragenen Aufgaben vom Statistischen Amt erfüllt.
 
@@ -227,9 +227,9 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 | d. Bezirksgerichte | 6 Jahre | 2008 |
 | e. Notarinnen und Notare | 4 Jahre | 2006 |
 | f.<sup>[^3]</sup> Gemeindebehörden, Gemeindeparlament | 4 Jahre | 2006 |
-| g. Friedensrichterinnen und Friedensrichter h. . . .<sup>[^14]</sup> | 6 Jahre | 2009 |
+| g. Friedensrichterinnen und Friedensrichter h. . . .<sup>[^15]</sup> | 6 Jahre | 2009 |
 
-<sup>2</sup> Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom 17. Dezember 1976[^5]; Art. 82 Abs. 2 KV[^15]).
+<sup>2</sup> Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom 17. Dezember 1976[^5]; Art. 82 Abs. 2 KV[^16]).
 
 ## 4. Vorverfahren bei Mehrheitswahlen
 
@@ -253,7 +253,7 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 
 <sup>4</sup> Der Wahlvorschlag kann mit einer Kurzbezeichnung versehen werden.
 
-<sup>5</sup> Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 117 Abs. 3 GPR). Solche Begehren können nicht eingesehen werden.
+<sup>5</sup> Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 13 Abs. 3 KiG[^13]). Solche Begehren können nicht eingesehen werden.[^14]
 
 ###### § 25 Prüfung
 
@@ -300,7 +300,7 @@ Die wahlleitende Behörde prüft, ob
 - b. ob an einem reservierten Abstimmungstermin weder eine eidgenössische noch eine kantonale Vorlage zur Abstimmung kommt,
 - c. zusätzliche Wahl- oder Abstimmungstermine.
 
-###### § 28a[^13] Beleuchtender Bericht
+###### § 28a[^17] Beleuchtender Bericht
 
 <sup>1</sup> Für kantonale Volksabstimmungen stellt die Staatskanzlei die Beleuchtenden Berichte gemäss § 64 GPR in einer Abstimmungszeitung zusammen.
 
@@ -590,7 +590,7 @@ Die Direktion veröffentlicht:
 
 ## 10. Weitere Wahlen
 
-###### § 59[^14][^16] Ständerat
+###### § 59[^15][^18] Ständerat
 
 Der Versand des Stimmmaterials an Auslandschweizerinnen und Auslandschweizer und deren Stimmabgabe an der Urne richten sich nach Art. 12 und 13 der Auslandschweizerverordnung vom 7. Oktober 2015[^12].
 
@@ -652,15 +652,15 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 ###### § 65c[^10] Information und Terminplanung
 
-<sup>1</sup> Die Staatskanzlei teilt der zuständigen Direktion den Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist (Art. 25 Abs. 1 KV[^15]).
+<sup>1</sup> Die Staatskanzlei teilt der zuständigen Direktion den Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist (Art. 25 Abs. 1 KV[^16]).
 
 <sup>2</sup> Die Direktion der Justiz und des Innern teilt der Staatskanzlei die Einreichung der Unterschriftenlisten für eine Volksinitiative mit.
 
 <sup>3</sup> Die Staatskanzlei erstellt für jede eingereichte Volksinitiative eine Terminplanung und führt sie laufend nach. Sie setzt die zuständige Direktion über die Terminplanung in Kenntnis. Diese ist öffentlich einsehbar.
 
-<sup>4</sup> In begründeten Fällen kann die Staatskanzlei in Absprache mit der Geschäftsleitung des Kantonsrates eine von den vorstehenden Bestimmungen abweichende Terminplanung festlegen. Sie beachtet dabei die Fristvorgaben der Verfassung[^15].
+<sup>4</sup> In begründeten Fällen kann die Staatskanzlei in Absprache mit der Geschäftsleitung des Kantonsrates eine von den vorstehenden Bestimmungen abweichende Terminplanung festlegen. Sie beachtet dabei die Fristvorgaben der Verfassung[^16].
 
-§§ 65 d–65 f.[^17]
+§§ 65 d–65 f.[^19]
 
 ###### § 66 Rückzug der Volksinitiative
 
@@ -680,7 +680,7 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 # IV. Teil: Kantonales Referendum
 
-###### § 68[^18]
+###### § 68[^20]
 
 <sup>1</sup> Für Volksreferenden gelten die §§ 64 und 65 sinngemäss.
 
@@ -688,7 +688,7 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 <sup>3</sup> Referenden können nicht zurückgezogen werden.
 
-# V. Teil: Volksinitiativen in Zweckverbänden[^19]
+# V. Teil: Volksinitiativen in Zweckverbänden[^21]
 
 ###### § 69[^3] Zweckverbände ohne Delegiertenversammlung – a. Vorbereitung und Zustandekommen
 
@@ -705,43 +705,43 @@ Für die Vorbereitung und das Zustandekommen von Volksinitiativen gelten §§ 12
 
 <sup>2</sup> In dem Umfang, in dem der Verbandsvorstand die Initiative für gültig hält, unterbreitet er sie den Stimmberechtigten innert zwölf Monaten nach ihrer Einreichung zur Abstimmung an der Urne.
 
-<sup>3</sup> Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag gilt § 138 a GPR.
+<sup>3</sup> Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag gilt § 138 b GPR.[^22]
 
-###### § 71[^17][^19] c. Rückzug
+###### § 71[^19][^21] c. Rückzug
 
 <sup>1</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Volksinitiative mit schriftlicher Erklärung an den Verbandsvorstand zurückziehen.
 
 <sup>2</sup> Der Rückzug ist nicht mehr möglich, nachdem der Verbandsvorstand die Urnenabstimmung angeordnet hat.
 
-###### § 72[^19] d. Umsetzung von allgemeinen Anregungen
+###### § 72[^21] d. Umsetzung von allgemeinen Anregungen
 
 Wird die Volksinitiative oder der Gegenvorschlag in der Form der allgemeinen Anregung von den Stimmberechtigten angenommen, arbeitet der Verbandsvorstand eine Umsetzungsvorlage aus und bringt sie innert 18 Monaten nach der ersten Abstimmung zur Abstimmung.
 
-###### § 73[^19] Zweckverbände mit Delegiertenversammlung
+###### § 73 Zweckverbände mit Delegiertenversammlung
 
-Für Volksinitiativen in Zweckverbänden mit Delegiertenversammlung gelten §§ 122–138 d GPR unter Beachtung folgender Besonderheiten:
+Für Volksinitiativen in Zweckverbänden mit Delegiertenversammlung gelten §§ 122–138 e GPR unter Beachtung folgender Besonderheiten[^22]:
 
 - a. An die Stelle des Regierungsrates oder der Direktion tritt der Verbandsvorstand, an die Stelle des Kantonsrates die Delegiertenversammlung.
 - b. An die Stelle des Amtsblattes tritt das Publikationsorgan des Zweckverbands.
 - c. Das Referendum richtet sich nach § 159 Abs. 1 und 2 GPR.
 
-# VI.[^20] Teil: Straf- und Schlussbestimmungen[^10]
+# VI.[^23] Teil: Straf- und Schlussbestimmungen[^10]
 
-###### § 74[^13][^20] Strafbestimmung
+###### § 74[^17][^23] Strafbestimmung
 
 Wer eine stimmberechtigte Person durch Vorspiegelung oder Unterdrückung von Tatsachen dazu veranlasst, einen Wahlvorschlag oder eine Unterschriftenliste für eine Volksinitiative oder ein Volksreferendum zu unterzeichnen, wird mit Busse bestraft.
 
-###### § 75[^20] Aufhebung bisherigen Rechts
+###### § 75[^23] Aufhebung bisherigen Rechts
 
 Die Verordnung über die Wahlen und Abstimmungen vom 2. Mai 1984 wird aufgehoben.
 
-###### § 76[^20] Inkrafttreten
+###### § 76[^23] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 # Übergangsbestimmungen zur Änderung vom 16. April 2014
 
-(OS 69, 273)[^21]
+(OS 69, 273)[^24]
 
 <sup>1</sup> Die Gemeinden übergeben der Stadt Zürich die Daten und Akten, die zur Führung des zentralen Stimmregisters für Auslandschweizerinnen und Auslandschweizer notwendig sind, gemäss Anweisungen des Statistischen Amtes.
 
@@ -761,15 +761,17 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^10]: Fassung gemäss RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
 [^11]: SR 195.1.
 [^12]: SR 195.11.
-[^13]: Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^14]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^15]: LS 101.
-[^16]: Eingefügt durch RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22). In Kraft seit 1. Januar 2018.
-[^17]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^18]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
-[^19]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^20]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^21]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
-[^22]: Obsolet.
-[^23]: Obsolet.
-[^24]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
+[^13]: LS 180.1.
+[^14]: Fassung gemäss RRB vom 20. Dezember 2017 (OS 73, 123; ABl 2018-01-12). In Kraft seit 1. April 2018.
+[^15]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^16]: LS 101.
+[^17]: Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
+[^18]: Eingefügt durch RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22). In Kraft seit 1. Januar 2018.
+[^19]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
+[^20]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
+[^21]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^22]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In Kraft seit 1. April 2018.
+[^23]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^24]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
+[^25]: Obsolet.
+[^26]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
