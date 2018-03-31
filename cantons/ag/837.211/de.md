@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.211"
 title: "Verordnung zum Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/6459/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/6461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1733"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz zum Bundesgesetz über die
 Krankenversicherung (V KVGG)
-Vom 16. März 2016 (Stand 1. Januar 2018)
+Vom 16. März 2016 (Stand 1. April 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 1, 6 Abs. 5, 9 Abs. 3 lit. a, 10 Abs. 5, 13 Abs. 3, 17
@@ -297,6 +297,7 @@ Beschluss
 15.02.2017
 15.02.2017
 15.02.2017
+07.03.2018
 
 Inkrafttreten
 01.01.2018
@@ -311,6 +312,7 @@ Inkrafttreten
 15.03.2017
 15.03.2017
 15.03.2017
+01.04.2018
 
 Element
 § 13 Abs. 1
@@ -324,6 +326,7 @@ Element
 § 11a
 § 11a Abs. 1
 § 14a
+Anhang 01
 Anhang 01
 
 Änderung
@@ -339,6 +342,7 @@ eingefügt
 geändert
 eingefügt
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2016/3-21
@@ -353,6 +357,7 @@ AGS 2017/2-1
 AGS 2017/4-13
 AGS 2017/2-1
 AGS 2017/2-1
+AGS 2018/2-2
 
 7
 
@@ -372,6 +377,7 @@ Element
 § 13 Abs. 1
 § 14a
 Anhang 01
+Anhang 01
 
 8
 
@@ -388,6 +394,7 @@ Beschluss
 16.03.2016
 15.02.2017
 15.02.2017
+07.03.2018
 
 Inkrafttreten
 15.03.2017
@@ -402,6 +409,7 @@ Inkrafttreten
 01.01.2018
 15.03.2017
 15.03.2017
+01.04.2018
 
 Änderung
 geändert
@@ -415,6 +423,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -430,28 +439,29 @@ AGS 2017/4-13
 AGS 2016/3-21
 AGS 2017/2-1
 AGS 2017/2-1
+AGS 2018/2-2
 
 837.211
-Anhang 1 (Stand 15. März 2017)
+Anhang 1 (Stand 1. April 2018)
 
 Berechnungselemente für die Verteilung der
-Prämienverbilligung 2018
+Prämienverbilligung 2019
 
 Richtprämien
 Die Richtprämien gemäss § 5 KVGG und § 3 Abs. 1 der Verordnung zum Gesetz
 zum Bundesgesetz über die Krankenversicherung (V KVGG) betragen:
-a) für Erwachsene: Fr. 4'300.–,
-b) für junge Erwachsene: Fr. 4'100.–,
-c) für Kinder: Fr. 940.–.
+a) für Erwachsene: Fr. 4'540.–,
+b) für junge Erwachsene: Fr. 4'210.–,
+c) für Kinder: Fr. 980.–.
 
 Einkommensabzüge
 Die Einkommensabzüge gemäss § 5 KVGG betragen:
 a) für Alleinstehende: Fr. 6'000.–,
-b) für Alleinstehende mit Kind(ern): Fr. 9'000.–,
+b) für Alleinstehende mit Kind(ern): Fr. 8'500.–,
 c) für Ehepaare: Fr. 6'000.–,
-d) für Ehepaare mit Kind(ern): Fr. 9'000.–,
+d) für Ehepaare mit Kind(ern): Fr. 8'500.–,
 e) pro Kind/gemeinsam eingestuften jungen Erwachsenen in Ausbildung:
-Fr. 800.–.
+Fr. 1'000.–.
 
 Einkommenssatz
 Der Einkommenssatz gemäss § 5 KVGG beträgt 18,5 %.
