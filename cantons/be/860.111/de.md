@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/102353/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/102364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)
-vom 24.10.2001 (Stand 01.01.2018)
+vom 24.10.2001 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3,
@@ -963,37 +963,33 @@ Art. 25d *
 2 Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
 1
 Leistungsempfängerinnen und Leistungsempfänger, die das 65. Altersjahr
-vollendet haben, beteiligen sich im Rahmen ihrer finanziellen Leistungsfähigkeit an den Pflegekosten.
+vollendet haben, beteiligen sich in der nach Artikel 25a Absatz 5 KVG maximal
+zulässigen Höhe an den Pflegekosten. *
 2
 
-Die Kostenbeteiligung entspricht maximal der nach Artikel 25a Absatz 5 KVG
-zulässigen Beteiligung.
+…*
+
 3
 
-Bis zu einem massgebenden Einkommen von 50'000 Franken sind die Leistungsempfängerinnen und Leistungsempfänger von der Kostenbeteiligung befreit.
+…*
+
 4
 
-Ab einem massgebenden Einkommen von 100'000 Franken wird die maximale Kostenbeteiligung erhoben.
+…*
+
 5
 
-Das massgebende Einkommen setzt sich zusammen aus dem steuerbaren
-Einkommen zuzüglich eines Zehntels des steuerbaren Vermögens.
+…*
+
 6
 
-Die Kostenbeteiligung wird linear zwischen dem Minimalansatz von einem
-Franken bei einem massgebenden Einkommen von 50'001 Franken und dem
-Maximalansatz entsprechend dem tatsächlichen massgebenden Einkommen
-und Vermögen gemäss der im Anhang 1 enthaltenen Formel festgelegt.
+…*
+
 Art. 26
 Ausgabenbefugnisse
 1
 Die Bau- und Investitionsbeiträge des Kantons werden vom Regierungsrat
 bewilligt. *
-
-19
-
-860.111
-
 2
 
 Die GEF bewilligt die Bau- und Investitionsbeiträge des Kantons im Rahmen
@@ -1006,6 +1002,15 @@ Sie bewilligt die Betriebsbeiträge des Kantons. *
 4
 
 Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen Gemeindeorgan bewilligt. *
+
+1)
+
+BSG 621.1
+
+19
+
+860.111
+
 Art. 27
 Festsetzung der Beiträge
 1
@@ -1050,14 +1055,7 @@ Rechnungsführung
 1
 Die Leistungserbringer haben nach einheitlichen Vorschriften Rechnung zu
 führen.
-1)
-
-BSG 621.1
-
-860.111
 2
-
-20
 
 Die GEF wird zum Erlass entsprechender Vorschriften ermächtigt.
 
@@ -1067,6 +1065,10 @@ Pilotversuche
 Die GEF, oder mit ihrer Ermächtigung die Gemeinden, können im Rahmen
 von Versuchen und Pilotprojekten besondere Formen der Leistungsabgeltung
 erproben.
+
+860.111
+
+20
 
 3a Aus- und Weiterbildung *
 Art. 31a * Nicht universitäre Gesundheitsberufe
@@ -1100,6 +1102,13 @@ Anhang 4 enthält die Gewichtung der Aus- und Weiterbildungen.
 Art. 31d * Abgeltung der einzelnen Aus- und Weiterbildungen
 1
 Die Abgeltung an die Leistungserbringer für die einzelnen Aus- und Weiterbildungsplätze erfolgt in Form von Pauschalen.
+2
+
+Sie entspricht dem Aus- und Weiterbildungsaufwand, den die in Aus- oder
+Weiterbildung stehende Person verursacht.
+3
+
+Anhang 5 enthält die Abgeltungen für die einzelnen Aus- und Weiterbildungen.
 
 1)
 
@@ -1109,13 +1118,6 @@ SR 832.112.31
 
 860.111
 
-2
-
-Sie entspricht dem Aus- und Weiterbildungsaufwand, den die in Aus- oder
-Weiterbildung stehende Person verursacht.
-3
-
-Anhang 5 enthält die Abgeltungen für die einzelnen Aus- und Weiterbildungen.
 Art. 31e *
 
 Aus- und Weiterbildungsleistung
@@ -1156,27 +1158,26 @@ aus der Summe der Frankenbeträge gemäss Absatz 2 und 3.
 Sie ergibt sich für die einzelnen von einem Wohn- und Pflegeheim erbrachten
 Aus- oder Weiterbildungen aus der Multiplikation von
 a
-b
-c
 
 Anzahl Vollzeitstellen gemäss Richtstellenplan des Wohn- und Pflegeheims,
+b
 Abgeltung gemäss Artikel 31d Absatz 3,
+c
 Standard gemäss Artikel 31b Absatz 2.
-
-860.111
-
-22
-
 3
-
 Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten
 Aus- oder Weiterbildungen aus der Multiplikation von
 a
 b
-c
 
 Anzahl Stunden, die die Spitex-Organisation für die Erbringung von Leistungen nach Artikel 7 KLV aufwendet, dividiert durch tausend,
 Abgeltung gemäss Artikel 31d Absatz 3,
+
+860.111
+c
+
+22
+
 Standard gemäss Artikel 31b Absatz 3.
 
 Art. 31h * Abgeltung der Aus- und Weiterbildungsleistung
@@ -1207,16 +1208,17 @@ dem dreifachen Betrag, der sich aus der Multiplikation der prozentualen Abweichu
 
 Das Spitalamt legt die Ausgleichszahlung durch Verfügung fest. *
 
-23
-
-860.111
-
 4 Lastenausgleich (Art. 78 bis 83 SHG )
 4.1 Aufwand des Kantons
 Art. 32
 1
 Die Beiträge des Kantons an die Leistungserbringer im Bereich der institutionellen Sozialhilfe sind lastenausgleichsberechtigt im Rahmen der vorstehenden
 Bestimmungen über die Leistungsabgeltung (Artikel 25ff.).
+
+23
+
+860.111
+
 2
 
 Als lastenausgleichsberechtigte Aufwendungen für weitere Massnahmen gelten die Aufwendungen für Ombudsstellen gemäss Artikel 21 SHG 1) und für besondere Massnahmen gemäss Artikel 73 SHG.
@@ -1253,15 +1255,6 @@ Gemeinde erbrachten Bedarfsnachweises. *
 6
 
 Gemeinden, die ein eigenes Sozialinspektorat führen, können nicht gleichzeitig Kosten für an Dritte erteilte Sozialinspektionsaufträge über den Lastenausgleich abrechnen.
-
-1)
-
-BSG 860.1
-
-860.111
-
-24
-
 Art. 32b * 2 Aufträge der Gemeinden an Dritte
 1
 Das SOA vergütet den Gemeinden, die Dritte mit der Durchführung von
@@ -1278,6 +1271,14 @@ Die Sozialdienste der Gemeinden rechnen nach Abschluss der Sozialinspektion im R
 
 Das SOA vergütet die Kosten nach Prüfung der Berichterstattung und der
 Rechnungen.
+1)
+
+BSG 860.1
+
+860.111
+
+24
+
 Art. 32c * 3 Lastenausgleichsberechtigter Betrag
 1
 Die Aufwendungen des SOA gemäss Artikel 32a und 32b sowie die Abgeltungen des SOA für Leistungen Dritter, die in ihrem Auftrag Sozialinspektionen
@@ -1311,14 +1312,7 @@ Kostenersatz gemäss Artikel 26 Absatz 2 und Artikel 47 Absatz 2 SHG,
 …
 Rückerstattungen gemäss Artikel 40 Absätze 1, 2, 4 und 5 sowie Artikel
 41 und 42 SHG, und
-
-25
-
-860.111
-
-d*
-
-Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Leistungen, sofern der Sozialdienst für deren Inkasso den Rechtsweg beschreiten musste.
+d * Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Leistungen, sofern der Sozialdienst für deren Inkasso den Rechtsweg beschreiten musste.
 4
 Kann eine Gemeinde wegen Unterlassung oder Verspätung einer Unterstützungsanzeige oder einer Abrechnung eine Kostenvergütung gemäss ZUG nicht
 realisieren oder unterlässt sie es, den Kostenersatz gemäss Artikel 47 Absatz 2
@@ -1329,6 +1323,10 @@ Hilfe vom Lastenausgleich ausgeschlossen.
 Die GEF kann Richtlinien erlassen über die Zulassung von Leistungen der
 wirtschaftlichen Hilfe zum Lastenausgleich, welche zur Vergütung von Kosten
 institutioneller Leistungsangebote gewährt werden (Art. 32 Abs. 1 Bst. d SHG).
+
+25
+
+860.111
 
 4.2.2 Bestattungskosten *
 Art. 33a * *
@@ -1358,11 +1356,6 @@ Art. 34c * Fallpauschalen
 1
 Zur Abgeltung ihrer Aufwendungen für die Besoldung und Weiterbildung des
 im Bereich der individuellen Sozialhilfe tätigen Personals können die Gemeinden Fallpauschalen in den Lastenausgleich eingeben.
-
-860.111
-
-26
-
 2
 
 Zur Abgeltung ihrer Aufwendungen für die Besoldung und Weiterbildung des
@@ -1382,6 +1375,11 @@ Die Pauschale pro Fall wirtschaftlicher Hilfe beträgt 2303 Franken. *
 
 Als Fall wirtschaftlicher Hilfe gilt eine Unterstützungseinheit, der im Laufe des
 Kalenderjahres wirtschaftliche Hilfe ausgerichtet wird.
+
+860.111
+
+26
+
 3
 
 Als Unterstützungseinheit gelten folgende Personen und Personengruppen,
@@ -1404,23 +1402,17 @@ Die Pauschale pro Fall präventiver Beratung beträgt 1151 Franken. *
 
 Als Fall präventiver Beratung gilt die Unterstützung einer hilfesuchenden Person bzw. einer Unterstützungseinheit bei mindestens einer Problemlage, wenn
 a
-b
-c
-d
-e
 
 die Unterstützung in Form von Beratung oder Betreuung im Sinne von Artikel 3c Absatz 1 Buchstabe b erfolgt,
+b
 der Arbeitsaufwand im Laufe des Kalenderjahres mindestens drei Stunden betrug,
+c
 der Fall schriftlich dokumentiert wurde,
+d
 keine wirtschaftliche Hilfe ausgerichtet wurde und
+e
 die Tätigkeit nicht anderweitig abgegolten wurde.
-
-27
-
-860.111
-
 3
-
 Die maximale Anzahl der zum Lastenausgleich zugelassenen Pauschalen für
 die präventive Beratung beträgt 25 Prozent der Anzahl Pauschalen für die
 wirtschaftliche Hilfe.
@@ -1438,6 +1430,14 @@ Arbeitsaufwand im Laufe des Kalenderjahres mindestens drei Stunden beträgt.
 Art. 34g * Pauschale für die Bevorschussung von Unterhaltsbeiträgen
 1
 Die Pauschale pro Bevorschussungsfall beträgt 485 Franken. *
+1)
+
+BSG 213.22
+
+27
+
+860.111
+
 2
 
 Als Bevorschussungsfall gilt die Bevorschussung von Unterhaltsbeiträgen gestützt auf Artikel 3 des Gesetzes über Inkassohilfe und Bevorschussung von
@@ -1465,14 +1465,6 @@ für Praktikantinnen und Praktikanten dazu.
 
 Es bestimmt den lastenausgleichsberechtigten Betrag, indem es den Durchschnitt der gemäss Absatz 1 über die letzten zwei Jahre berechneten Beträge
 bestimmt.
-1)
-
-BSG 213.22
-
-860.111
-
-28
-
 Art. 37 *
 
 …*
@@ -1496,6 +1488,10 @@ Art. 40 *
 Art. 40a *
 
 …
+
+860.111
+
+28
 
 4.2.5 Übrige Aufwendungen *
 Art. 41
@@ -1523,15 +1519,9 @@ Art. 41b * Bemessung *
 Massgebend für die Ermittlung der Bonus-Malus-Ergebnisse pro Sozialdienst
 sind folgende strukturelle Faktoren:
 a
-
-der Anteil an Ausländerinnen und Ausländern an der Wohnbevölkerung,
-
-29
-
-860.111
-
 b
 
+der Anteil an Ausländerinnen und Ausländern an der Wohnbevölkerung,
 der Anteil an Ergänzungsleistungsbezügerinnen und -bezügern an der
 Wohnbevölkerung,
 c * der Anteil an Flüchtlingen und vorläufig Aufgenommenen an der Wohnbevölkerung,
@@ -1544,7 +1534,13 @@ a
 
 für die Anzahl der Ausländerinnen und Ausländer die Daten der ständigen
 Wohnbevölkerung des Bundesamtes für Statistik,
+
+29
+
+860.111
+
 b
+
 für die Anzahl der Ergänzungsleistungsbezügerinnen und -bezüger die
 Daten der Ausgleichskasse des Kantons Bern,
 c * für die Anzahl der Flüchtlinge und vorläufig Aufgenommenen die Daten
@@ -1576,11 +1572,6 @@ Art. 42
 Abrechnung mit dem Sozialamt *
 1
 Jede Gemeinde rechnet mit dem SOA den lastenausgleichsberechtigten Aufwand separat ab. *
-
-860.111
-
-30
-
 2
 
 Gemeinden mit einem gemeinsamen Sozialdienst können die Sitzgemeinde
@@ -1588,6 +1579,11 @@ oder die Trägerschaft des Sozialdienstes für allein zuständig erklären, um d
 Aufwendungen für die individuelle Sozialhilfe, den lastenausgleichsberechtigten Besoldungsaufwand oder Aufwendungen gemäss besonderer Gesetzgebung für alle angeschlossenen Gemeinden mit dem SOA abzurechnen. Wird
 die Sitzgemeinde oder die Trägerschaft des Sozialdienstes für die Abrechnung
 bestimmter Aufwendungen für allein zuständig erklärt, so werden die entsprechenden Aufwendungen ausschliesslich von der Sitzgemeinde oder der Trägerschaft abgerechnet. *
+
+860.111
+
+30
+
 3
 
 Für die Abrechnung der Aufwendungen regionaler institutioneller Leistungsangebote haben die beteiligten Gemeinden in ihrem Gesuch um Ermächtigung
@@ -1622,11 +1618,6 @@ und Halbjahresabschlüsse einfordern.
 2a
 
 Es kann von den Gemeinden Angaben über die Qualifikation ihres Sozialdienstpersonals sowie zu den effektiven Besoldungsaufwendungen einfordern. *
-
-31
-
-860.111
-
 2b
 
 Es kann von den Gemeinden Geschäftslisten mit den bearbeiteten Fällen
@@ -1639,6 +1630,11 @@ Es stellt den Gemeinden die nötigen Erhebungsbogen unentgeltlich zur Verfügung
 Sozialhilfeaufwendungen von Gemeinden, welche ihre statistischen Angaben
 trotz Mahnung nicht einreichen, können vom Lastenausgleich ausgeschlossen
 werden.
+
+31
+
+860.111
+
 5
 
 Sofern die Gemeinde die Aufgaben im Vollzug des Inkassos und der Bevorschussung von Unterhaltsbeiträgen nach Artikel 34c Absatz 2 Buchstabe a an
@@ -1670,16 +1666,20 @@ Die Besoldungs- und Weiterbildungsaufwendungen der Gemeinden für das
 Personal der Sozialdienste des Jahres 2001 werden beim Lastenausgleich im
 Jahre 2002 mit den Pauschalen gemäss Artikel 34 abgerechnet. Massgebend
 sind dabei die vom SOA für das Jahr 2001 festgelegten Fachpersonalstellen.
-
-860.111
-
-32
-
 2
 
 Die Besoldungsaufwendungen für das Personal der Jugendarbeit, die gemäss der Verordnung vom 27. Oktober 1999 über die Zulassung von Besoldungskosten zur Lastenverteilung1)lastenverteilungsberechtigt waren, bleiben
 bei gleich bleibendem Bedarf bis zur Bereitstellung der institutionellen Leistungsangebote im Bereich Jugendarbeit nach den Bestimmungen des SHG im
 bisherigen Umfang zum Lastenausgleich zugelassen.
+
+1)
+
+Aufgehoben durch Sozialhilfeverordnung vom 24.10.2001; BSG 860.111
+
+860.111
+
+32
+
 Art. 47
 
 Finanzierung der Fachhochschulen in den Fachgebieten Soziales
@@ -1695,7 +1695,7 @@ Art. 48
 Änderung eines Erlasses
 1
 Die Verordnung vom 12. Mai 1999 über die staatlichen Schulheime und die
-Kantonale Sprachheilschule Münchenbuchsee2) (Schulheimverordnung, SHV)
+Kantonale Sprachheilschule Münchenbuchsee1) (Schulheimverordnung, SHV)
 wird wie folgt geändert:
 Art. 49
 Aufhebung von Erlassen
@@ -1720,20 +1720,21 @@ Art. 50
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+2
+
+Artikel 47 gilt bis zum Inkrafttreten der Änderung von Artikel 59 des Gesetzes
+vom 6. November 1996 über die Fachhochschulen2) (FaG).
+
 1)
+
 2)
 
-Aufgehoben durch Sozialhilfeverordnung vom 24.10.2001; BSG 860.111
 Aufgehoben durch V vom 8.2.2006 über die kantonalen Schulheime und die Kantonale Sprachheilschule Münchenbuchsee, BSG 862.61
+Aufgehoben durch G vom 19.6.2003 über die Berner Fachhochschule, BSG 435.411
 
 33
 
 860.111
-
-2
-
-Artikel 47 gilt bis zum Inkrafttreten der Änderung von Artikel 59 des Gesetzes
-vom 6. November 1996 über die Fachhochschulen3) (FaG).
 
 T1 Übergangsbestimmungen der Änderung vom 21.09.2005 *
 Art. T1-1 *
@@ -1775,10 +1776,6 @@ Art. T3-1 *
 Das SOA vergütet den Gemeinden, die eigene Sozialinspektorate führen, im
 Jahre 2012 eine Besoldungskostenpauschale im Betrag von 128'200 Franken
 pro anrechenbare Stelle.
-
-3)
-
-Aufgehoben durch G vom 19.6.2003 über die Berner Fachhochschule, BSG 435.411
 
 860.111
 
@@ -1951,8 +1948,8 @@ Art. 21 Abs. 1
 Änderung
 Erstfassung
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 geändert
@@ -3956,6 +3953,13 @@ Beschluss
 13.12.2017
 13.12.2017
 13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 09.02.2018
 09.02.2018
 09.02.2018
@@ -3985,6 +3989,13 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -4013,6 +4024,13 @@ Art. 25a Abs. 1, i
 Art. 25a Abs. 1, k
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, m
+Art. 25d Abs. 1
+Art. 25d Abs. 2
+Art. 25d Abs. 3
+Art. 25d Abs. 4
+Art. 25d Abs. 5
+Art. 25d Abs. 6
+Anhang 1
 Art. 34d Abs. 1
 Art. 34e Abs. 1
 Art. 34f Abs. 1
@@ -4042,6 +4060,13 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -4069,6 +4094,13 @@ BAG-Fundstelle
 17-068
 17-068
 17-068
+17-071
+17-071
+17-071
+17-071
+17-071
+17-071
+17-071
 18-016
 18-016
 18-016
@@ -5254,6 +5286,12 @@ Art. 25a Abs. 1, m
 Art. 25b
 Art. 25c
 Art. 25d
+Art. 25d Abs. 1
+Art. 25d Abs. 2
+Art. 25d Abs. 3
+Art. 25d Abs. 4
+Art. 25d Abs. 5
+Art. 25d Abs. 6
 Art. 26 Abs. 1
 Art. 26 Abs. 2
 Art. 26 Abs. 3
@@ -5288,12 +5326,6 @@ Art. 33 Abs. 2, c
 Art. 33 Abs. 2, c
 Art. 33 Abs. 3
 Art. 33 Abs. 3, a
-Art. 33 Abs. 3, b
-Art. 33 Abs. 3, b
-Art. 33 Abs. 3, c
-Art. 33 Abs. 3, d
-Art. 33 Abs. 3, d
-Titel 4.2.2
 
 50
 Beschluss
@@ -5302,6 +5334,12 @@ Beschluss
 02.11.2011
 02.11.2011
 02.11.2011
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 21.09.2005
 21.09.2005
 21.09.2005
@@ -5336,12 +5374,6 @@ Beschluss
 02.11.2011
 20.10.2004
 20.10.2004
-20.10.2004
-04.12.2013
-20.10.2004
-20.10.2004
-02.11.2011
-19.10.2016
 
 Inkrafttreten
 01.01.2017
@@ -5349,6 +5381,12 @@ Inkrafttreten
 01.01.2012
 01.04.2012
 01.04.2012
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 01.01.2006
 01.01.2006
 01.01.2006
@@ -5383,12 +5421,6 @@ Inkrafttreten
 01.01.2012
 01.01.2005
 01.01.2005
-01.01.2005
-01.01.2015
-01.01.2005
-01.01.2005
-01.01.2012
-01.01.2017
 
 Änderung
 geändert
@@ -5396,6 +5428,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -5430,12 +5468,6 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
 
 BAG-Fundstelle
 16-065
@@ -5443,6 +5475,12 @@ BAG-Fundstelle
 11-132
 11-132 | 12-9
 11-132 | 12-9
+17-071
+17-071
+17-071
+17-071
+17-071
+17-071
 05-110
 05-110
 05-110
@@ -5477,15 +5515,15 @@ BAG-Fundstelle
 11-132
 04-82
 04-82
-04-82
-14-10
-04-82
-04-82
-11-132
-16-063
 
 51
 Element
+Art. 33 Abs. 3, b
+Art. 33 Abs. 3, b
+Art. 33 Abs. 3, c
+Art. 33 Abs. 3, d
+Art. 33 Abs. 3, d
+Titel 4.2.2
 Art. 33a
 Art. 33a
 Titel 4.2.3
@@ -5525,15 +5563,15 @@ Art. 34 Abs. 4
 Art. 34 Abs. 4
 Art. 34 Abs. 5
 Art. 34a
-Art. 34a
-Art. 34a Abs. 1
-Art. 34a Abs. 1, a
-Art. 34a Abs. 1, b
-Art. 34a Abs. 3
-Art. 34a Abs. 3
 
 860.111
 Beschluss
+20.10.2004
+04.12.2013
+20.10.2004
+20.10.2004
+02.11.2011
+19.10.2016
 20.10.2004
 19.10.2016
 19.10.2016
@@ -5573,14 +5611,14 @@ Beschluss
 02.11.2011
 04.12.2013
 04.12.2013
-19.10.2016
-29.10.2014
-29.10.2014
-29.10.2014
-04.05.2015
-25.01.2016
 
 Inkrafttreten
+01.01.2005
+01.01.2015
+01.01.2005
+01.01.2005
+01.01.2012
+01.01.2017
 01.01.2005
 01.01.2017
 01.01.2017
@@ -5620,15 +5658,15 @@ Inkrafttreten
 01.01.2013
 01.01.2015
 01.01.2015
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
 
 Änderung
 eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 Titel geändert
 eingefügt
 eingefügt
@@ -5667,14 +5705,14 @@ geändert
 geändert
 geändert
 eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
+04-82
+14-10
+04-82
+04-82
+11-132
+16-063
 04-82
 16-063
 16-063
@@ -5714,15 +5752,15 @@ BAG-Fundstelle
 11-132
 14-10
 14-10
-16-063
-14-107
-14-107
-14-107
-15-40
-16-009
 
 860.111
 Element
+Art. 34a
+Art. 34a Abs. 1
+Art. 34a Abs. 1, a
+Art. 34a Abs. 1, b
+Art. 34a Abs. 3
+Art. 34a Abs. 3
 Art. 34a Abs. 4
 Art. 34a Abs. 5
 Art. 34b
@@ -5762,15 +5800,15 @@ Art. 38 Abs. 3
 Art. 38 Abs. 3
 Art. 38 Abs. 4
 Art. 38 Abs. 4
-Art. 38 Abs. 4
-Art. 38 Abs. 5
-Art. 38 Abs. 5
-Art. 38a
-Art. 38a
-Art. 38a Abs. 1
 
 52
 Beschluss
+19.10.2016
+29.10.2014
+29.10.2014
+29.10.2014
+04.05.2015
+25.01.2016
 29.10.2014
 29.10.2014
 29.10.2014
@@ -5810,14 +5848,14 @@ Beschluss
 04.12.2013
 20.10.2004
 02.11.2011
-04.12.2013
-04.03.2009
-02.11.2011
-02.11.2011
-19.10.2016
-04.12.2013
 
 Inkrafttreten
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -5857,14 +5895,14 @@ Inkrafttreten
 01.01.2015
 01.01.2005
 01.01.2013
-01.01.2015
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2017
-01.01.2015
 
 Änderung
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -5904,14 +5942,14 @@ geändert
 geändert
 eingefügt
 aufgehoben
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
 
 BAG-Fundstelle
+16-063
+14-107
+14-107
+14-107
+15-40
+16-009
 14-107
 14-107
 14-107
@@ -5951,15 +5989,15 @@ BAG-Fundstelle
 14-10
 04-82
 11-132
-14-10
-09-31
-11-132
-11-132
-16-063
-14-10
 
 53
 Element
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 5
+Art. 38a
+Art. 38a
+Art. 38a Abs. 1
 Art. 38a Abs. 1, a
 Art. 38a Abs. 1, b
 Art. 38a Abs. 1, c
@@ -5999,15 +6037,15 @@ Art. 42 Abs. 1
 Art. 42 Abs. 2
 Art. 42 Abs. 2
 Art. 42 Abs. 3
-Art. 42 Abs. 4
-Art. 44 Abs. 1
-Art. 44 Abs. 2a
-Art. 44 Abs. 2b
-Art. 44 Abs. 3
-Art. 44 Abs. 5
 
 860.111
 Beschluss
+04.12.2013
+04.03.2009
+02.11.2011
+02.11.2011
+19.10.2016
+04.12.2013
 04.12.2013
 04.12.2013
 04.12.2013
@@ -6047,14 +6085,14 @@ Beschluss
 20.10.2004
 27.10.2010
 20.10.2004
-20.10.2004
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
 
 Inkrafttreten
+01.01.2015
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -6094,15 +6132,15 @@ Inkrafttreten
 01.01.2005
 01.01.2011
 01.01.2005
-01.01.2005
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 
 Änderung
 geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -6139,16 +6177,16 @@ Titel geändert
 Titel geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 
 BAG-Fundstelle
+14-10
+09-31
+11-132
+11-132
+16-063
+14-10
 14-10
 14-10
 14-10
@@ -6188,15 +6226,15 @@ BAG-Fundstelle
 04-82
 10-100
 04-82
-04-82
-16-063
-16-063
-16-063
-16-063
-16-063
 
 860.111
 Element
+Art. 42 Abs. 4
+Art. 44 Abs. 1
+Art. 44 Abs. 2a
+Art. 44 Abs. 2b
+Art. 44 Abs. 3
+Art. 44 Abs. 5
 Art. 45 Abs. 3
 Art. 45 Abs. 4
 Titel T1
@@ -6211,6 +6249,7 @@ Titel T5
 Art. T5-1
 Titel T6
 Art. T6-1
+Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
@@ -6227,6 +6266,12 @@ Anhang 6
 54
 Beschluss
 20.10.2004
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+20.10.2004
 20.10.2004
 21.09.2005
 21.09.2005
@@ -6241,6 +6286,7 @@ Beschluss
 19.10.2016
 19.10.2016
 02.11.2011
+13.12.2017
 02.11.2011
 23.10.2013
 16.09.2015
@@ -6255,6 +6301,12 @@ Beschluss
 
 Inkrafttreten
 01.01.2005
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2005
 01.01.2005
 01.01.2006
 01.01.2006
@@ -6269,6 +6321,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2012
+01.04.2018
 01.01.2012
 01.01.2014
 01.12.2015
@@ -6282,6 +6335,12 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -6297,6 +6356,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -6311,6 +6371,12 @@ Inhalt geändert
 
 BAG-Fundstelle
 04-82
+16-063
+16-063
+16-063
+16-063
+16-063
+04-82
 04-82
 05-110
 05-110
@@ -6325,6 +6391,7 @@ BAG-Fundstelle
 16-063
 16-063
 11-132
+17-071
 11-132
 13-91
 15-69
@@ -6336,33 +6403,6 @@ BAG-Fundstelle
 13-91
 16-077
 13-92
-
-1
-
-860.111-A1
-
-Anhang 1 zu Artikel 25d Absatz 6
-(Stand 01.01.2012)
-
-LB = (EKp – EKfrei) ×
-
-LB =
-
-KBmax – KBmin
-+ KBmin
-EKmax – EKfrei
-
-Beitrag der Leistungsempfängerin oder des Leistungsempfängers
-(kaufmännisch gerundet)
-KBmin = minimale Kostenbeteiligung pro Tag (CHF 1.00)
-KBmax = maximale Kostenbeteiligung pro Tag (CHF 15.95)
-EKp =
-massgebendes Einkommen der Leistungsempfängerin oder des
-Leistungsempfängers
-EKfrei = höchstes massgebendes Einkommen, bis zu welchem keine Kostenbeteiligung zu entrichten ist (CHF 50 000)
-EKmin = untere Grenze massgebendes Einkommen, ab welcher eine Kostenbeteiligung erhoben wird (CHF 50 001)
-EKmax = obere Grenze massgebendes Einkommen, ab welcher die maximale
-Kostenbeteiligung erhoben wird (CHF 100 000)
 
 1
 
