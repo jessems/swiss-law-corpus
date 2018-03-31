@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/282/versions/2579/show_as_json"
+version: "2018-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/282/versions/3250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10398"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Anwaltspraktikum und die für die Ausübung des Anwaltsb
 
 (APV)
 
-vom 16.05.2002 (Stand 01.01.2016)
+vom 16.05.2002 (Stand 01.04.2018)
 
 Das Obergericht des Kantons Luzern,
 
@@ -209,6 +209,8 @@ beschliesst:
 
 <sup>3</sup> Hat die Kandidatin oder der Kandidat den mündlichen Teil nicht bestanden, ist die gesamte mündliche Prüfung zu wiederholen.
 
+<sup>4</sup> Die Prüfungskommission kann eine Tonaufnahme anordnen. Sie gibt dies den anwesenden Personen vorgängig bekannt. \*
+
 ###### § 24 Eröffnung der Prüfungsergebnisse
 
 <sup>1</sup> Die Bewertung der schriftlichen Arbeiten wird der Kandidatin oder dem Kandidaten schriftlich eröffnet. Bei der Eröffnung wird auf das Recht auf Akteneinsicht gemäss § 26 hingewiesen.
@@ -355,6 +357,7 @@ G 2002 155
 | § 14 Abs. 1 | 23.03.2010 | 28.03.2010 | geändert | G 2010 59 |
 | § 14 Abs. 2 | 23.03.2010 | 28.03.2010 | geändert | G 2010 59 |
 | § 20 Abs. 2 | 23.03.2010 | 28.03.2010 | geändert | G 2010 59 |
+| § 23 Abs. 4 | 12.03.2018 | 01.04.2018 | eingefügt | G 2018-020 |
 | § 29 Abs. 1 | 14.12.2012 | 01.01.2013 | geändert | G 2012 429 |
 | § 33 Abs. 1 | 14.12.2012 | 01.01.2013 | geändert | G 2012 429 |
 | § 36 Abs. 1 | 12.10.2015 | 01.01.2016 | geändert | G 2015 247 |
@@ -374,6 +377,7 @@ G 2002 155
 | 14.12.2012 | 01.01.2013 | § 29 Abs. 1 | geändert | G 2012 429 |
 | 14.12.2012 | 01.01.2013 | § 33 Abs. 1 | geändert | G 2012 429 |
 | 12.10.2015 | 01.01.2016 | § 36 Abs. 1 | geändert | G 2015 247 |
+| 12.03.2018 | 01.04.2018 | § 23 Abs. 4 | eingefügt | G 2018-020 |
 
 [^1]: SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 40
