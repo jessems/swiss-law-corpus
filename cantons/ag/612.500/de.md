@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.500"
 title: "Gesetz über die Finanzierung der Sonderlasten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/3568/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/193719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1068"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Finanzierung der Sonderlasten (G Sonderlasten)
-Vom 16. August 2005 (Stand 1. Januar 2016)
+Vom 16. August 2005 (Stand 1. April 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 117 Abs. 1 der Kantonsverfassung,
@@ -53,7 +53,7 @@ der einmalige Aufwand für einen allfälligen Systemwechsel vom Leistungszum Bei
 SAR 413.310
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2005 S. 626
+2005 S. 626
 
 1
 
@@ -95,6 +95,26 @@ Schweizerischen Nationalbank vom 5. April 2002 stützt.
 2
 Der Grosse Rat kann mit dem Budget den Anteil der Erträge der Schweizerischen
 Nationalbank gemäss Absatz 1 mit der absoluten Mehrheit seiner Mitglieder um ma ximal einen Viertel erhöhen oder verringern.
+§ 5a * Aussetzung der Tilgung des Vorschusses
+1
+Wenn es die finanzpolitische Lage rechtfertigt, kann der Grosse Rat mit dem Beschluss zum Budget oder zur Jahresrechnung die Tilgung des Vorschusses gegenüber
+der Spezialfinanzierung maximal für vier Rechnungsjahre vollständig oder teilweise
+aussetzen.
+2
+Die Aussetzung der Tilgung des Vorschusses gegenüber der Spezialfinanzierung
+darf nicht für einen Überschuss der Finanzierungsrechnung verwendet werden.
+
+2
+
+612.500
+3
+
+Sie darf zudem während der Jahre, für welche die Aussetzung beschlossen wurde,
+zu keinem Schuldenanstieg in der Spezialfinanzierung Sonderlasten führen.
+4
+Der Grosse Rat befindet über die teilweise oder vollständige Zuweisung der Heimfallverzichtsentschädigung für die Neukonzessionierung des Kraftwerks Klingnau in
+die ordentliche Rechnung durch entsprechende Aussetzung der Tilgung des Vorschusses gegenüber der Spezialfinanzierung gemäss Absatz 1 in einem gesonderten
+Beschluss.
 § 6
 Aufhebung des Gesetzes
 1
@@ -108,9 +128,6 @@ Verpflichtung gegenüber der Spezialfinanzierung sichergestellt sind.
 2
 Die Verpflichtung gegenüber der Spezialfinanzierung wird bei Aufhebung dieses
 Gesetzes der Verwaltungsrechnung gutgeschrieben.
-2
-
-612.500
 § 7
 Übergangsbestimmung
 1
@@ -142,24 +159,29 @@ RRB vom 23. November 2005 (AGS 2005 S. 629)
 Beschluss
 30.06.2015
 30.06.2015
+21.11.2017
 
 4
 
 Inkrafttreten
 01.01.2016
 01.01.2016
+01.04.2018
 
 Element
 § 4 Abs. 1, lit. g)
 § 4 Abs. 1, lit. h)
+§ 5a
 
 Änderung
 geändert
 eingefügt
+eingefügt
 
 AGS Fundstelle
-AGS 2015/6-9
-AGS 2015/6-9
+2015/6-09
+2015/6-09
+2018/2-01
 
 612.500
 
@@ -167,21 +189,26 @@ AGS 2015/6-9
 Element
 § 4 Abs. 1, lit. g)
 § 4 Abs. 1, lit. h)
+§ 5a
 
 Beschluss
 30.06.2015
 30.06.2015
+21.11.2017
 
 Inkrafttreten
 01.01.2016
 01.01.2016
+01.04.2018
 
 Änderung
 geändert
 eingefügt
+eingefügt
 
 AGS Fundstelle
-AGS 2015/6-9
-AGS 2015/6-9
+2015/6-09
+2015/6-09
+2018/2-01
 
 5
