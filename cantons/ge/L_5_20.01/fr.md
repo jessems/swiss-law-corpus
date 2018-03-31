@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20.01"
 title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2017-12-01"
-source: "https://www.lexfind.ch/tolv/172559/fr"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/172560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
@@ -41,6 +41,8 @@ Art. 4 Résidences meublées
 2 Les appartements meublés loués par un employeur au profit de ses employés ne sont pas assimilés à des résidences meublées dans la mesure où cette location n’implique pas de
 prise de bénéfice.
 3 L’autorisation de remplacer des locaux à destination de logements par une résidence meublée est limitée à la durée maximum de 10 ans. Elle est renouvelable.
+Art. 4A (13) Plates-formes de location
+La location de tout ou partie de logements au travers de plates-formes de location est considérée comme un changement d'affectation au sens de la loi si elle excède 60 jours par an.
 
 Section 2 Procédure
 Art. 5 (2) Pièces à fournir
@@ -89,6 +91,7 @@ Art. 7C (2) Sommation
 A l’expiration du délai fixé à l’article 7B, si le propriétaire ne donne pas suite à la demande de renseignements ou s’il n’apporte pas la preuve d’un motif légitime quant au maintien de
 locaux vides depuis plus de 24 mois, le département peut lui adresser une sommation, en l’invitant à relouer lesdits locaux vides dans un délai de 3 mois à un loyer correspondant à
 celui du marché.
+
 Art. 7D (2) Décision
 A l’échéance du délai prévu à l’article 7C, le département peut ordonner au propriétaire de réaffecter en logements les locaux vides.
 
@@ -138,8 +141,7 @@ b) l’appartement vide ou vacant lors du dépôt de la requête en autorisation
 c) l’appartement occupé, lors du dépôt de la requête en autorisation d’aliéner, par son propriétaire, si celui-ci a précédemment loué l’appartement considéré. (2)
 4 Nonobstant la teneur de l’alinéa 3, une autorisation d’aliéner doit impérativement être requise en cas de vente d’un ou plusieurs appartement(s) acquis par voie d’adjudication. (2)
 
-Section 2 Procédure relative à l’aliénation
-des appartements destinés à la location
+Section 2 Procédure relative à l’aliénation des appartements destinés à la location
 Art. 12 Requête
 1 Le vendeur, qui a l’obligation de solliciter l’autorisation prévue à l’article 39, alinéa 1, de la loi, adresse, à l’aide du formulaire ad hoc et avant la conclusion de l’aliénation, une requête
 au département. (2)
@@ -175,8 +177,8 @@ Les agents immobiliers, les notaires ou autres mandataires professionnels, dont 
 en location, ont l’obligation de s’assurer préalablement de la délivrance par le département de l’autorisation d’aliéner.
 Art. 17(8) Registre foncier
 1 Toute réquisition à l'office du registre foncier et de la mensuration officielle (10) de constitution d’une copropriété par étages ou de mutation d’une part de copropriété par étages déjà
-existante portant sur un appartement jusque-là offert en location doit être communiquée sans délai par l'office du registre foncier et de la mensuration officielle(10) au département.
 
+existante portant sur un appartement jusque-là offert en location doit être communiquée sans délai par l'office du registre foncier et de la mensuration officielle(10) au département.
 2 Le conservateur du registre foncier écarte toute réquisition d’inscription d’une aliénation d’une part de copropriété par étages portant sur un appartement qui n’est pas assortie d’une
 autorisation du département au sens de l’article 39 de la loi, ou d’une attestation du notaire établie conformément à l'article 11, alinéa 2, ou à l'article 12A du présent règlement, ou
 encore d'une mention au sens de l'article 12A, alinéa 1, du présent règlement.(12)
@@ -234,6 +236,10 @@ Entrée en vigueur
 02.07.2014
 01.12.2017
 
+07.03.2018
+
+01.04.2018
+
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
 2. n. : 5A, section 3 du chap. I, 7A-7D, 11/3, 11/3 (sous-note), 11/4;
@@ -251,3 +257,4 @@ n.t. : 5/1, 8/1, 8/2, 8/3
 11. n.t. : 8/1
 12. n. : cons., 12A, 14 (note);
 n.t. : 3, 13/3, 17/2
+13. n. : 4A
