@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/132224/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/132227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 10. 17 - 98
+1. 4. 18 - 100
 
 1
 
@@ -154,7 +154,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 10. 17 - 98
+1. 4. 18 - 100
 
 3
 
@@ -245,7 +245,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 10. 17 - 98
+1. 4. 18 - 100
 
 5
 
@@ -328,7 +328,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 10. 17 - 98
+1. 4. 18 - 100
 
 7
 
@@ -413,7 +413,7 @@ für Leasing
 rend, jene für Finanzierungsleasing als einmalig behandelt.14
 2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
-1. 10. 17 - 98
+1. 4. 18 - 100
 
 9
 
@@ -502,7 +502,7 @@ durch Verfügung der zuständigen Stelle oder durch Unterzeichnung Ausgabenbewil
 des Rechnungsbelegs durch die berechtigte Person bewilligt.
 2 Die Direktionen und die Staatskanzlei legen fest, wie die Ausgaben zu bewilligen sind, und melden dies der Finanzdirektion.
 
-1. 10. 17 - 98
+1. 4. 18 - 100
 
 11
 
@@ -600,7 +600,7 @@ ist oder
 c. dem Kanton Liegenschaften zukommen.
 3 In den übrigen Fällen entscheidet die Direktion oder die Staatskanzlei, je nach Zuständigkeit.
 
-1. 10. 17 - 98
+1. 4. 18 - 100
 
 13
 
@@ -678,7 +678,9 @@ In Kraft seit 1. Januar 2017.
 Kraft seit 1. August 2017.
 18 Aufgehoben durch RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In
 Kraft seit 1. August 2017.
-1. 10. 17 - 98
+19 Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In
+Kraft seit 1. April 2018.
+1. 4. 18 - 100
 
 15
 
@@ -744,10 +746,29 @@ Bestimmungen gemäss § 39 lit. d
 Nr.
 
 Erlass
+19
 
-Bestimmungen
+LS 131.1
 
 SR 312.0
+LS 410.3
+
+Gemeindegesetz
+– Beitrag an die Projektkosten
+(i. V. m. §§ 41 f. Gemeindeverordnung)
+– Zusammenschlussbeitrag
+(i. V. m. § 43 Gemeindeverordnung)
+– Entschuldungsbeitrag
+(i. V. m. § 44 Gemeindeverordnung)
+– Beitrag zum Ausgleich von Einbussen
+beim Finanzausgleich
+(i. V. m. § 46 Gemeindeverordnung)
+
+Bestimmungen
+§ 156
+§ 157
+§ 158
+§ 159
 
 Schweizerische Strafprozessordnung
 – Verfahrenskosten
@@ -759,8 +780,6 @@ zum Konkordat über die Schulkoordination
 – Beitrag an die Kosten des Konkordats
 
 Art. 5 Abs. 3
-
-LS 410.3
 
 LS 412.100
 
@@ -783,9 +802,21 @@ Mittelschulgesetz
 – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit
 anderen Kantonen
 
-LS 413.31
+1. 4. 18 - 100
 
-1. 10. 17 - 98
+§ 34
+
+17
+
+611.2
+
+Finanzcontrollingverordnung (FCV)
+
+Nr.
+
+Erlass
+
+LS 413.31
 
 Einführungsgesetz zum Bundesgesetz über
 die Berufsbildung
@@ -800,19 +831,13 @@ für die eidgenössischen Berufsprüfungen
 und eidgenössischen höheren Fachprüfungen (i. V. m. Übergangsbestimmung
 zur Änderung vom 2. November 2016
 VFin BBG)
-
-§ 34
-
-§ 36 Abs. 2 lit. b
-
-§ 36 Abs. 2 lit. d
-
-§ 37 Abs. 1 lit. a
-
-17
-
-611.2
-Nr.
+– Staatsbeiträge an die Bildungsgänge an
+höheren Fachschulen (i. V. m. § 5 b
+VFin BBG)
+– Beitragsleistungen an ausserkantonale
+Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder
+i. V. m. Art. 12 Abs. 2 lit. a Interkantonale
+Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen)
 
 LS 414.12
 
@@ -822,28 +847,7 @@ LS 415.17
 
 LS 415.171
 
-LS 415.22
-
-LS 440.2
-
-SR 613.2
-
 18
-
-Finanzcontrollingverordnung (FCV)
-Erlass
-
-Bestimmungen
-
-– Staatsbeiträge an die Bildungsgänge an
-höheren Fachschulen (i. V. m. § 5 b
-VFin BBG)
-– Beitragsleistungen an ausserkantonale
-Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder
-i. V. m. Art. 12 Abs. 2 lit. a Interkantonale
-Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen)
-
-§ 37 Abs. 1 lit. b
 
 Interkantonale Fachhochschulvereinbarung
 ab 2005
@@ -859,17 +863,16 @@ Interkantonale Vereinbarung über den
 schweizerischen Hochschulbereich
 – Beitrag an die Kosten der Schweizerischen
 Hochschulkonferenz
-Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität
-Zürich
-– Ruhegehälter und Freizügigkeitsleistungen
-für Professorinnen und Professoren
-Opernhausgesetz
-– Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur
-Bundesgesetz über den Finanz- und Lastenausgleich
-– Ressourcenausgleich (i.V. m. Anhang 8
-der Verordnung über den Finanz- und
-Lastenausgleich [FiLaV])
-– Härteausgleich (i. V. m. Anhang 18 FiLaV)
+
+Bestimmungen
+
+§ 36 Abs. 2 lit. b
+
+§ 36 Abs. 2 lit. d
+
+§ 37 Abs. 1 lit. a
+
+§ 37 Abs. 1 lit. b
 
 § 39 lit. d
 
@@ -880,14 +883,6 @@ Art. 3
 
 Art. 8 Abs. 1
 
-§§ 2–8
-
-§ 4 Abs. 4
-
-Art. 4
-
-Art. 19
-
 611.2
 
 Finanzcontrollingverordnung (FCV)
@@ -895,21 +890,38 @@ Nr.
 
 Erlass
 
+LS 415.22
+
+Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität
+Zürich
+– Ruhegehälter und Freizügigkeitsleistungen
+für Professorinnen und Professoren
+
+LS 440.2
+
+SR 613.2
+
 LS 722.1
 
+SR 742.101
+
+LS 832.01
+
+1. 4. 18 - 100
+
+Opernhausgesetz
+– Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur
+Bundesgesetz über den Finanz- und Lastenausgleich
+– Ressourcenausgleich (i.V. m. Anhang 8
+der Verordnung über den Finanz- und
+Lastenausgleich [FiLaV])
+– Härteausgleich (i. V. m. Anhang 18 FiLaV)
 Strassengesetz
 – Beitrag an den geografisch-topografischen
 Sonderlastenausgleich (i. V. m. § 43 Finanzausgleichsverordnung)
 – Staatsbeiträge an die Städte Zürich und
 Winterthur für den Bau und Unterhalt von
 Strassen mit überkommunaler Bedeutung
-
-SR 742.101
-
-LS 832.01
-
-SR 836.1
-
 Eisenbahngesetz
 – Einlage in den Bahninfrastruktur-Fonds
 (i. V. m. Art. 23 Verordnung über die
@@ -921,12 +933,16 @@ Bezügerinnen und Bezüger von Ergänzungsleistungen
 Personen unter dem Existenzminimum
 – Entschädigung für Verlustscheine
 aufgrund unbezahlter Prämien und Kostenbeteiligungen
-Bundesgesetz über die Familienzulagen
-in der Landwirtschaft
-– Beitrag an den Bund für Familienzulagen
-in der Landwirtschaft
 
 Bestimmungen
+
+§§ 2–8
+
+§ 4 Abs. 4
+
+Art. 4
+
+Art. 19
 § 29
 
 §§ 46 und 47
@@ -937,6 +953,25 @@ Art. 57
 
 § 18 Abs. 4
 § 18 a Abs. 6
+
+19
+
+611.2
+
+Finanzcontrollingverordnung (FCV)
+
+Nr.
+
+Erlass
+
+SR 836.1
+
+Bundesgesetz über die Familienzulagen
+in der Landwirtschaft
+– Beitrag an den Bund für Familienzulagen
+in der Landwirtschaft
+
+Bestimmungen
 
 Art. 21
 
@@ -953,23 +988,7 @@ LS 851.1
 Sozialhilfegesetz
 – Wirtschaftliche Hilfe (i. V. m. § 17 Sozialhilfeverordnung)
 
-1. 10. 17 - 98
-
 § 44
-
-19
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-Nr.
-
-Erlass
-
-Bestimmungen
-
-LS 852.2
 
 Gesetz über die Jugendheime und die Pflegekinderfürsorge
 – Beiträge für zürcherische Kinder und
@@ -986,6 +1005,8 @@ Leistungen von ausserkantonalen Einrichtungen (i. V. m. Art. 19 Interkantonale
 Vereinbarung für soziale Einrichtungen)
 
 § 16 Abs. 1 lit. b
+
+LS 852.2
 
 LS 855.2
 
