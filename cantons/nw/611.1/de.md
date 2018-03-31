@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/65405/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/65408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ vom 22. September 2005 über die Harmonisierung der Baubegriffe
 1. massgebendes Terrain (Ziff. 1.1);
 2. Gebäude (Ziff. 2.1);
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -174,7 +174,7 @@ Planungsgrundsätze
 die Planungsgrundsätze im Sinne des RPG2.
 2 Sie achten auf die natürlichen Gegebenheiten sowie auf die Bedürfnisse der Bevölkerung und der Wirtschaft.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -316,7 +316,7 @@ die zulässige Nutzung nach dieser Gesetzgebung;
 die Umgebungsgestaltung, insbesondere über Terraingestaltung,
 Mauern und Bepflanzung;
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -409,7 +409,7 @@ bekanntzugeben und zu begründen.
 3 Nicht stimmberechtigte Personen, die Einwendungen erhoben haben
 oder deren Grundeigentum durch Einwendungen oder Abänderungsanträge direkt betroffen ist, sind berechtigt, sich an der Gemeindeversamm-
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -518,7 +518,7 @@ betroffen sind.
 
 1.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -624,7 +624,7 @@ Zweck, Inhalt
 
 1 Der Bebauungsplan bezweckt die Festlegung massgeblicher Elemente einer Überbauung, die weitere Unterteilung der Bauzonen, die
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -726,7 +726,7 @@ erscheint;
 2. der Zonencharakter gewahrt bleibt;
 3. die geplante Überbauung gegenüber der Normalbauweise wesentliche Vorteile aufweist;
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -833,7 +833,7 @@ Zweck, provisorische Bestimmungen
 Nutzungsplanung; sie soll Vorkehren verhindern, welche deren Verwirklichung erschweren.
 2 Mit dem Erlass einer Planungszone sind gleichzeitig die provisorischen Bau- und Nutzungsvorschriften festzulegen. Sie treten mit der Veröffentlichung in Kraft.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -981,7 +981,7 @@ Zonen können sich überlagern, wenn:
 sich ihre Zwecke nicht ausschliessen; oder
 die Nutzung zeitlich gestaffelt erfolgt.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1093,7 +1093,7 @@ Zone für öffentliche Zwecke
 dienenden Bauten und Anlagen bestimmt, für die ein voraussehbares Bedürfnis besteht. Die zulässige Nutzung ist im Bau- und Zonenreglement
 konkret zu umschreiben.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1192,7 +1192,7 @@ des gemeinnützigen Wohnbaus abtreten, wenn:
 1. die Anerkennung gemäss Art. 5 WRFG51 entzogen wurde; und
 2. die Ausübung des Kaufrechts sichergestellt ist.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1276,7 +1276,7 @@ Art. 62
 
 Landwirtschaftszone
 
-Die Landwirtschaftszone dient den in der Raumplanungsgesetzgebung 2
+Die Landwirtschaftszone dient den in der Raumplanungsgesetzgebung2
 aufgeführten Zielen.
 Art. 63
 
@@ -1310,7 +1310,7 @@ das keiner Nutzung zugewiesen werden kann, wie insbesondere Ödland oder Geröll
 
 1.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1418,7 +1418,7 @@ der Gefahrenzone 1 (Bauverbot);
 der Gefahrenzone 2 (Bauen mit Auflagen); oder
 der Gefahrenzone 3 (Hinweisbereich).
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1527,7 +1527,7 @@ die Erschliessungskosten.
 im Verhältnis zu dem aus der Erschliessung erwachsenden Vorteil.
 3 Die Beiträge sind zu leisten, wenn die Erschliessungsanlagen benutzbar sind.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1628,7 +1628,7 @@ auszugleichen. Durch Dienstbarkeiten Betroffene haben einen angemessenen Vorteil
 3 Reicht der Anteil einer Grundeigentümerin oder eines Grundeigentümers an der Verteilmasse zur Bildung eines überbaubaren Grundstücks
 nicht aus, ist eine finanzielle Abgeltung zu entrichten.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1732,7 +1732,7 @@ die allfällig zu leistenden Entschädigungen; und
 die Verteilung der Kosten.
 Im Übrigen gelten die Bestimmungen über die Landumlegung.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1836,7 +1836,7 @@ Zeichen und Einrichtungen auf privatem Grund
 Der Kanton, die Gemeinden und die Unternehmen der Kommunikation
 sowie der Wasser- und Energieversorgung sind berechtigt, auf eigene
 Kosten an Grundstücken und Bauten unentgeltlich Zeichen und Einrichtungen anzubringen, soweit es das öffentliche Interesse erfordert.
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1850,7 +1850,7 @@ Planungs- und Baugesetz, PBG
 Strassenbenennung, Häusernummerierung
 
 1 Die Benennung von Strassen gemäss Art. 3 lit. f der eidgenössischen
-Verordnung über die geografischen Namen (GeoNV)14 und die Häusernummerierung ist Sache des Gemeinderates.
+Verordnung über die geografischen Namen (GeoNV) 14 und die Häusernummerierung ist Sache des Gemeinderates.
 2 Er berücksichtigt nach Möglichkeit begründete Wünsche; wo möglich
 sind geografische Namen der amtlichen Vermessung zu übernehmen.
 3 Sofern für die Schreibweise der Strassennamen Elemente geografischer Namen der amtlichen Vermessung übernommen werden, entscheidet die Direktion nach den Vorschriften der Geoinformationsgesetzgebung15.
@@ -1942,7 +1942,7 @@ Abstand gemäss Art. 118 ff. oder der Spezialgesetzgebung zu berücksichtigen is
 Ausnahme von:
 1. Kamine um höchstens 2 m;
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2046,7 +2046,7 @@ dem Gemeinderat davon Kenntnis zu geben.
 der einzelnen Grundstücke fest. Er verfügt die erforderlichen Nutzungsübertragungen, wenn die zulässige Nutzungsziffer bei einzelnen Grundstücken überschritten ist; die Beschränkung gemäss Art. 105 ist nicht anwendbar.
 3 Die Nutzungsübertragung ist gemäss Art. 107 im Grundbuch anzumerken.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2159,7 +2159,7 @@ Ausnahmebewilligung
 3. bei schwierigem Baugelände;
 4. zur Erhaltung architektonisch oder historisch wertvoller Ortsteile;
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2277,7 +2277,7 @@ Verhältnisse mit Genehmigung des für den Wald zuständigen Amtes in
 Abweichung von Abs. 1 Ziff. 1 einen geringeren Abstand bewilligen.
 3 Die Genehmigung darf nur erteilt werden, wenn:
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2388,7 +2388,7 @@ von Wohngebieten, Luft, Gewässern oder geschützten Objekten der
 Schaffung von Abstellplätzen auf den einzelnen Grundstücken entgegensteht; oder
 2. wenn die Schaffung von Abstellplätzen wegen der örtlichen Verhältnisse nicht möglich oder nicht zumutbar ist.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2487,7 +2487,7 @@ Stand der Technik entsprechenden Massnahmen zu treffen, die:
 1. zum Schutze von Menschen, Tieren und Sachen erforderlich sind;
 oder
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2593,7 +2593,7 @@ Zweck der Nutzungszone oder den baupolizeilichen Bestimmungen widersprechen, dü
 1. bestehende Bauten und Anlagen, die dem Zweck der Nutzungszone
 widersprechen, massvoll erweitert werden;
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2717,7 +2717,7 @@ sofern sie neu erstellt werden oder sich ihre äussere Form verändert.
 
 Der Regierungsrat regelt in einer Verordnung:
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2823,7 +2823,7 @@ keine besonderen Auflagen und Bedingungen festgelegt werden.
 2 Soweit Ausnahmebewilligungen erteilt werden, sind sie in der Baubewilligung samt Auflagen und Bedingungen ausdrücklich festzuhalten und
 zu begründen.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2928,18 +2928,16 @@ Art. 159
 Grundsatz
 
 Die Baubewilligung erlischt, wenn:
-die Baute oder Anlage nicht binnen Jahresfrist, vom Tage des Eintritts der Rechtskraft der Baubewilligung oder im Falle einer Zivilklage vom Tage der rechtskräftigen Erledigung an gerechnet, begonnen wird; oder
+1. die Baute oder Anlage nicht binnen Jahresfrist, vom Tage des Eintritts der Rechtskraft der Baubewilligung oder im Falle einer Zivilklage vom Tage der rechtskräftigen Erledigung an gerechnet, begonnen wird; oder
 2. die Bauarbeiten unterbrochen beziehungsweise über unverhältnismässig lange Zeit erstreckt wurden und innerhalb einer vom Gemeinderat mittels Verfügung festzusetzenden Frist nicht vollendet
 werden.
 1
-
-1.
 
 2 Der Gemeinderat kann die Gültigkeit einer Baubewilligung höchstens
 zweimal um höchstens je ein Jahr erstrecken; der Regierungsrat regelt in
 einer Verordnung die Voraussetzungen für die Verlängerung der Geltungsdauer.
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3047,10 +3045,10 @@ Art. 166
 Anmerkung öffentlich-rechtlicher
 Eigentumsbeschränkungen
 
-Zum Zwecke des Vollzugs der Raumplanungsgesetzgebung2, dieses
+Zum Zwecke des Vollzugs der Raumplanungsgesetzgebung 2, dieses
 Gesetzes oder der sich darauf stützenden Bestimmungen hat die Behörde oder Amtsstelle ihre Massnahmen, Auflagen und Bedingungen als
 öffentlich-rechtliche Eigentumsbeschränkungen gemäss Art. 20 Abs. 1
-des Gesetzes über das Grundbuch19 auf Kosten der Gesuchstellerin oder
+des Gesetzes über das Grundbuch 19 auf Kosten der Gesuchstellerin oder
 des Gesuchstellers im Grundbuch des Baugrundstücks anmerken zu lassen.
 1
 
@@ -3067,7 +3065,7 @@ Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu
 beseitigen.
 1
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3141,7 +3139,7 @@ Art. 170
 Legitimation, Behördenbeschwerde
 
 1 Die Befugnis zur Einreichung von Einwendungen und Beschwerden
-richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege 20.
+richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege20.
 2
 
 ...49
@@ -3174,7 +3172,7 @@ ohne Bewilligung bewilligungspflichtige Bauten oder Anlagen errichtet, ändert o
 
 4 Anstelle einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3215,9 +3213,11 @@ Art. 175
 
 2. Auszonung von eingezontem Bauland
 
-1 Bauland mit einer Fläche von 3‘000 m 2, das rechtskräftig einer Wohnzone oder einer Wohn- und Gewerbezone zugewiesen ist und auf dem
+Bauland mit einer Fläche von 3‘000 m2, das rechtskräftig einer Wohnzone oder einer Wohn- und Gewerbezone zugewiesen ist und auf dem
 mit dem Bau nicht binnen zehn Jahren nach dem gemeindeweisen Inkrafttreten dieses Gesetzes begonnen wird, ist im Rahmen der nächsten,
 ordentlichen Revision der Zonenplanung einer Nichtbauzone zuzuweisen.
+1
+
 2 Diese Frist steht still, wenn sich der Baubeginn aus Gründen verzögert,
 welche die Bauherrschaft nicht zu vertreten hat, insbesondere wegen
 Rechtsmittelverfahren in Sondernutzungsplan- oder Baubewilligungsverfahren.
@@ -3274,7 +3274,7 @@ Aufhebung bisherigen Rechts
 Mit dem gemeindeweisen Inkrafttreten dieses Gesetzes gemäss Art. 207
 Abs. 2 werden für die entsprechende Gemeinde jeweils aufgehoben:
 1. das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz; BauG)21;
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3397,7 +3397,7 @@ Art. 194
 Das Einführungsgesetz vom 29. April 1990 zur Bundesgesetzgebung
 über Fuss- und Wanderwege (Fuss- und Wanderweggesetz)36 wird wie
 folgt geändert: …
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3493,7 +3493,7 @@ Inkrafttreten
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Es tritt gemeindeweise48 mit dem Inkrafttreten der neurechtlichen kommunalen Zonenpläne sowie Bau- und Zonenreglemente, spätestens am
+Es tritt gemeindeweise52 mit dem Inkrafttreten der neurechtlichen kommunalen Zonenpläne sowie Bau- und Zonenreglemente, spätestens am
 1. Januar 2019 in Kraft.
 2
 
@@ -3518,7 +3518,7 @@ NG 266.1
 NG 622.1
 2
 
-Stand: 1. August 2017
+Stand: 1. April 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3608,7 +3608,7 @@ NG 854.11
 47
 NG 863.1
 48
-Gemeindeweises Inkrafttreten gemäss dem Regierungsratsbeschluss vom 25. November 2014 über das Inkrafttreten der Planungs- und Baugesetzgebung; NG 611.111
+Aufgehoben durch FN 52
 49
 Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
 1. Januar 2016
@@ -3617,6 +3617,10 @@ Fassung gemäss Landratsbeschluss vom 12. April 2017, A 2017, 580, 1263; in Kraf
 1. August 2017
 51
 NG 751.3
+52
+Gemeindeweises Inkrafttreten gemäss Regierungsratsbeschluss vom 6. März 2018 über
+das Inkrafttreten der Planungs- und Baugesetzgebung; A 2018, 489; Inkrafttreten am
+1. April 2018 (NG 611.111)
 9
 
 10
