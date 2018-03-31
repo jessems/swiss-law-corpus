@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/611.2-098.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/611.2-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -542,12 +542,17 @@ Bestimmungen gemäss § 39 lit. d
 
 | Nr. | Erlass | Bestimmungen |
 |---|---|---|
+| LS 131.1<sup>[^12]</sup> | Gemeindegesetz – Beitrag an die Projektkosten (i.V. m. §§ 41f. Gemeindeverordnung) | § 156 |
+| – Zusammenschlussbeitrag (i.V. m. § 43 Gemeindeverordnung) | § 157 |  |
+| – Entschuldungsbeitrag (i.V. m. § 44 Gemeindeverordnung) | § 158 |  |
+| – Beitrag zum Ausgleich von Einbussen beim Finanzausgleich (i.V. m. § 46 Gemeindeverordnung) | § 159 |  |
 | SR 312.0 | Schweizerische Strafprozessordnung – Verfahrenskosten | Art. 422 ff. |
 | LS 410.3 | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination – Beitrag an die Kosten des Konkordats | Art. 5 Abs. 3 |
-| LS 412.100 | Volksschulgesetz – Staatsbeitrag an die Besoldung der Volksschullehrkräfte – Staatsbeiträge an Schulen mit einem hohen Anteil Fremdsprachiger (i.V. m. § 15 Finanzverordnung zum Volksschulgesetz) – Staatsbeiträge an die Schulung von Kindern von Asylsuchenden (i.V. m. § 16 Finanzverordnung zum Volksschulgesetz) – Staatsbeiträge an die Musikschulen (i.V. m. § 3 Musikschulverordnung) | § 61 Abs. 1 § 62 Abs. 2 § 62 Abs. 3 Satz 1 § 63 |
+| LS 412.100 | Volksschulgesetz – Staatsbeitrag an die Besoldung der Volksschullehrkräfte | § 61 Abs. 1 |
+| – Staatsbeiträge an Schulen mit einem hohen Anteil Fremdsprachiger (i.V. m. § 15 Finanzverordnung zum Volksschulgesetz) – Staatsbeiträge an die Schulung von Kindern von Asylsuchenden (i.V. m. § 16 Finanzverordnung zum Volksschulgesetz) | § 62 Abs. 2 § 62 Abs. 3 Satz 1 |  |
+| – Staatsbeiträge an die Musikschulen (i.V. m. § 3 Musikschulverordnung) | § 63 |  |
 | LS 413.21 | Mittelschulgesetz – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit anderen Kantonen | § 34 |
-| LS 413.31 | Einführungsgesetz zum Bundesgesetz über die Berufsbildung – Staatsbeiträge an Berufsvorbereitungsjahre (i.V. m. § 5 e Verordnung über die Finanzierung von Leistungen der Berufsbildung [VFin BBG]) – Staatsbeiträge für überbetriebliche Kurse und vergleichbare dritte Lernorte (i.V. m. § 5 a VFin BBG) – Staatsbeiträge an vorbereitende Kurse für die eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen (i.V. m. Übergangsbestimmung zur Änderung vom 2. November 2016 VFin BBG) | § 36 Abs. 2 lit. b § 36 Abs. 2 lit. d § 37 Abs. 1 lit. a |
-|  | – Staatsbeiträge an die Bildungsgänge an höheren Fachschulen (i.V. m. § 5 b VFin BBG) – Beitragsleistungen an ausserkantonale Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder i.V. m. Art. 12 Abs. 2 lit. a Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen) | § 37 Abs. 1 lit. b § 39 lit. d |
+| LS 413.31 | Einführungsgesetz zum Bundesgesetz über die Berufsbildung – Staatsbeiträge an Berufsvorbereitungsjahre (i.V. m. § 5 e Verordnung über die Finanzierung von Leistungen der Berufsbildung [VFin BBG]) – Staatsbeiträge für überbetriebliche Kurse und vergleichbare dritte Lernorte (i.V. m. § 5 a VFin BBG) – Staatsbeiträge an vorbereitende Kurse für die eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen (i.V. m. Übergangsbestimmung zur Änderung vom 2. November 2016 VFin BBG) – Staatsbeiträge an die Bildungsgänge an höheren Fachschulen (i.V. m. § 5 b VFin BBG) – Beitragsleistungen an ausserkantonale Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder i.V. m. Art. 12 Abs. 2 lit. a Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen) | § 36 Abs. 2 lit. b § 36 Abs. 2 lit. d § 37 Abs. 1 lit. a § 37 Abs. 1 lit. b § 39 lit. d |
 | LS 414.12 | Interkantonale Fachhochschulvereinbarung ab 2005 – Beiträge an die Ausbildungskosten der Studierenden | Art. 3 |
 | LS 414.418 | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich – Jährlicher Beitrag an die Hochschule | § 33 Ziff. 1 |
 | LS 415.17 | Interkantonale Universitätsvereinbarung – Beitrag an die Ausbildungskosten der Studierenden | Art. 3 |
@@ -575,10 +580,11 @@ Bestimmungen gemäss § 39 lit. d
 [^9]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
 [^10]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
 [^11]: LS 101.
-[^12]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^13]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
-[^14]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
-[^15]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^16]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^17]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
-[^18]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^12]: Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In Kraft seit 1. April 2018.
+[^13]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^14]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
+[^15]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
+[^16]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^17]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^18]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^19]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
