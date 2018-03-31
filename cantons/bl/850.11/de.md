@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2017-04-08"
-source: "https://www.lexfind.ch/tolv/14351/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/14358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Sozialhilfeverordnung (SHV)
-Vom 25. September 2001 (Stand 8. April 2017)
+Vom 25. September 2001 (Stand 1. April 2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung1) sowie gestützt auf die
@@ -552,6 +552,12 @@ CHF 15'000.
 7
 Im Rahmen der Rückerstattungsüberprüfung gilt die Mitwirkungspflicht der
 unterstützten Person gemäss § 11 Absatz 2 SHG sinngemäss. *
+8
+Es kommt das im Zeitpunkt der Überprüfung geltende Recht zur Anwendung.
+Ausgeschlossen sind Rückforderungen, die nach Massgabe des bis
+Ende 2015 geltenden Rechts bereits verjährt waren. *
+9
+Die Rückerstattung kann auch mit einer Vereinbarung erfolgen. *
 § 24a * Aufwandsentschädigung (§ 33 Abs. 4 SHG) *
 1
 Der Tarif nach Zeitaufwand beträgt CHF 90 pro Stunde. *
@@ -560,6 +566,13 @@ Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für
 Fotokopien wird CHF 1 pro Kopie erhoben. Die Auslagen für Porti werden
 nach effektiven Kosten festgelegt. *
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+11
 3 Eingliederung
 § 25 *
 
@@ -569,16 +582,7 @@ SHG))
 Die Sozialhilfebehörden teilen dem Amt die Personen, für die Anreizbeiträge
 ausgerichtet werden sollen, mit und reichen den Entwurf des entsprechenden
 Arbeitsvertrags ein.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-11
 2
-
 Das Amt holt die Stellungnahme der «Dachorganisationen der Sozialpartner
 Basel-Landschaft» ein.
 3
@@ -613,41 +617,35 @@ Vollumfänglich gutgeheissene Anträge gestützt auf die §§ 13, 14a, 14d und
 15 können ohne Verfügung ausgerichtet werden, sofern diese nicht an andere
 Kantone oder an das Ausland weiterverrechenbar sind. *
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+12
 4 Aufsicht und Fortbildung
+
 § 27
 Meldung der Unterstützungen (§ 42 Abs. 1 SHG))
 1
 Die Sozialhilfebehörden teilen folgende Verfügungen innert 2 Wochen dem
 Amt mit: *
 a. * …
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-12
-
-850.11
-
-b. *
-c. *
-d. *
-
-…
-…
-Verfügungen über Förderungsprogramme und Beschäftigungen sowie
+b. * …
+c. * …
+d. * Verfügungen über Förderungsprogramme und Beschäftigungen sowie
 über die Ausrichtung von Anreizbeiträgen;
+*
+e.
 alle Verfügungen betreffend Drogentherapien gemäss § 21 SHG sowie
 alle Verfügungen, wenn der Kanton Kostenträger ist.
-
-e. *
 2
-
 …*
+2bis
 …*
 3
 …*
-2bis
-
 § 28 *
 
 …
@@ -673,6 +671,15 @@ Fortbildung (§ 42 Abs. 2 SHG))
 Das Amt sorgt für die Fortbildung der Personen, die in den Gemeinden mit
 dem Vollzug der Unterstützung bedürftiger Personen und mit der Eingliederung
 unterstützungsberechtigter Personen betraut sind. Die Fortbildung erfolgt insbesondere durch Schulung und Beratung. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+13
+
+850.11
+
 § 31a * Modalitäten der Leistungsabklärung (§ 42a SHG))
 1
 Personen, die mit der Leistungsabklärung betraut sind, verfügen über die erforderlichen Rechtskenntnisse, insbesondere im Bereich des Sozialhilferechts
@@ -683,20 +690,11 @@ Aufträge für Leistungsabklärungen werden schriftlich durch die Sozialhilfebeh
 Sie müssen namentlich folgende Angaben enthalten:
 a.
 die erforderlichen Personendaten der betroffenen Person;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-13
-
-850.11
-
 b.
-c.
-d.
-
 eine Beschreibung des Verdachts und die ihn begründenden Tatsachen;
+c.
 die Ergebnisse der bereits erfolgten Abklärungen;
+d.
 eine klare Umschreibung der erforderlichen Abklärungen und der Beweismittel, die eingesetzt werden dürfen;
 e.
 bei Beweismittel gemäss § 42a Absatz 6 SHG) eine zeitliche Begrenzung.
@@ -729,17 +727,6 @@ zur Deckung eines Aufwandüberschusses im Fürsorgebereich verwendet
 werden,
 b.
 ins Eigenkapital überführt werden, oder
-c.
-in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November 19981) über den Finanzhaushalt und das Rechnungswesen der
-Gemeinden (Gemeindefinanzverordnung) überführt werden.
-§ 33
-Änderung der Genehmigungsverordnung
-1
-Die Verordnung vom 9. März 19992) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...3)
-1) GS 33.414, SGS 180.10
-2) GS 33.0634, SGS 140.25
-3) GS 34.271
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -748,53 +735,54 @@ GS 34.0262
 
 850.11
 
+c.
+
+in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November 19981) über den Finanzhaushalt und das Rechnungswesen der
+Gemeinden (Gemeindefinanzverordnung) überführt werden.
+
+§ 33
+Änderung der Genehmigungsverordnung
+1
+Die Verordnung vom 9. März 19992) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...3)
 § 34
 Änderung der Dienstordnung der Finanz- und Kichendirektion
 1
-Die Dienstordnung vom 21. Dezember 1999 1) der Finanz- und Kirchendirektion wird wie folgt geändert: ... 2)
+Die Dienstordnung vom 21. Dezember 1999 4) der Finanz- und Kirchendirektion wird wie folgt geändert: ... 5)
 § 35
 Änderung der Personalverordnung
 1
-Die Verordnung vom 19. Dezember 2000 3) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...4)
+Die Verordnung vom 19. Dezember 2000 6) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...7)
 § 36
 Änderung von Bezeichnungen in weiteren Erlassen
 1
 Die Bezeichnung «Fürsorgeamt» wird in folgenden Bestimmungen durch
 "Kantonales Sozialamt" ersetzt:
 a.
-§ 1 der Verordnung vom 6. April 1999 5) über die Zuordnung der Dienststellen,
+§ 1 der Verordnung vom 6. April 1999 8) über die Zuordnung der Dienststellen,
 b.
 §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar
-20016).
+20019).
 2
-Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 19517) betreffend Bezeichnung der zuständigen Behörden gemäss Artikel 217 Ziffer 2 des Schweizerischen Strafgesetzbuches durch
-«Kantonales Sozialamt» ersetzt.
+Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 195110) betreffend Bezeichnung der zuständigen Behörden gemäss Artikel 217 Ziffer 2 des Schweizerischen Strafgesetzbuches
+durch «Kantonales Sozialamt» ersetzt.
 § 37
 Änderung der Gemeindefinanzverordnung
 1
-Die Verordnung vom 24. November 1998 8) über den Finanzhaushalt und das
+Die Verordnung vom 24. November 1998 11) über den Finanzhaushalt und das
 Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird wie folgt
-geändert: ...9)
-§ 38
-Änderung der Finanzausgleichsverordnung
-1
-Die Regierungsratsverordnung vom 21. Dezember 1982 10) über die Durchführung des Finanzausgleichs wird wie folgt geändert: ... 11)
-§ 39
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 25. November 1997 12) über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
-1) GS 33.0996, SGS 142.11
-2) GS 34.271
-3) GS 33.1471, SGS 150.11
-4) GS 34.272
-5) GS 33.0641, SGS 140.11
-6) GS 34.49, SGS 850.19
-7) A 1951 I 106, SGS 241.11
-8) GS 33.414, SGS 180.10
-9) GS 34.272
-10) GS 28.274, SGS 331.14
-11) GS 34.273
-12) GS 32.950, SGS 851.12
+geändert: ...12)
+1) GS 33.414, SGS 180.10
+2) GS 33.0634, SGS 140.25
+3) GS 34.271
+4) GS 33.0996, SGS 142.11
+5) GS 34.271
+6) GS 33.1471, SGS 150.11
+7) GS 34.272
+8) GS 33.0641, SGS 140.11
+9) GS 34.49, SGS 850.19
+10) A 1951 I 106, SGS 241.11
+11) GS 33.414, SGS 180.10
+12) GS 34.272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -804,10 +792,22 @@ GS 34.0262
 
 850.11
 
+§ 38
+Änderung der Finanzausgleichsverordnung
+1
+Die Regierungsratsverordnung vom 21. Dezember 1982 3) über die Durchführung des Finanzausgleichs wird wie folgt geändert: ... 4)
+§ 39
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 25. November 1997 5) über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
 § 40
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+3) GS 28.274, SGS 331.14
+4) GS 34.273
+5) GS 32.950, SGS 851.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2279,6 +2279,26 @@ geändert
 
 GS 2017.002
 
+20.03.2018
+
+01.04.2018
+
+§ 24 Abs. 8
+
+eingefügt
+
+GS 2018.022
+
+20.03.2018
+
+01.04.2018
+
+§ 24 Abs. 9
+
+eingefügt
+
+GS 2018.022
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -3352,6 +3372,26 @@ eingefügt
 
 GS 2015.072
 
+§ 24 Abs. 8
+
+20.03.2018
+
+01.04.2018
+
+eingefügt
+
+GS 2018.022
+
+§ 24 Abs. 9
+
+20.03.2018
+
+01.04.2018
+
+eingefügt
+
+GS 2018.022
+
 § 24a
 
 18.10.2005
@@ -3512,6 +3552,23 @@ eingefügt
 
 GS 2015.072
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+23
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 27 Abs. 1, lit. a.
 
 10.01.2017
@@ -3531,23 +3588,6 @@ GS 2017.002
 eingefügt
 
 GS 2015.072
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-23
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 27 Abs. 1, lit. b.
 
