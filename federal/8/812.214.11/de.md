@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180101-de-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Januar 2018)
+vom 9. November 2001 (Stand am 1. April 2018)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -36,7 +36,8 @@ Pharmacopoea Europaea, 9. Ausgabe7 (Ph. Eur. 9), vom November 2015,
 Nachtrag 9.1 zur Pharmacopoea Europaea vom März 2016, die dringliche
 Änderung der Monografie Erythromycinethylsuccinat zur Pharmacopoea
 Europaea vom März 20178, Nachtrag 9.2 zur Pharmacopoea Europaea vom
-Juni 2016 und Nachtrag 9.3 zur Pharmacopoea Europaea vom November 2016;
+Juni 2016, Nachtrag 9.3 zur Pharmacopoea Europaea vom November 2016,
+Nachtrag 9.4 zur Pharmacopoea Europaea vom März 2017 und die dringliche Änderung der Monografie Fermentationsprodukte vom Februar 20189;
 
 AS 2001 3008
 1
@@ -52,8 +53,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 15. Sept. 2017, in Kraft seit
-1. Jan. 2018 (AS 2017 5233).
+Fassung gemäss Ziff. I der V des Instituts vom 14. Febr. 2018, in Kraft seit 1. April 2018
+(AS 2018 1107).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
@@ -64,6 +65,9 @@ können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pha
 8
 Der volle Wortlaut kann bei der Abteilung Pharmakopöe der Swissmedic bezogen oder
 unter der Internet-Adresse www.swissmedic.ch abgerufen werden.
+9
+Der volle Wortlaut kann bei der Abteilung Pharmakopöe der Swissmedic bezogen oder
+unter der Internet-Adresse www.swissmedic.ch abgerufen werden.
 
 1
 
@@ -72,10 +76,10 @@ b.
 
 Heilmittel
 
-Pharmacopoea Helvetica, 11. Ausgabe9 (Ph. Helv. 11) vom März 2012,
+Pharmacopoea Helvetica, 11. Ausgabe10 (Ph. Helv. 11) vom März 2012,
 Supplement 11.1 zur Pharmacopoea Helvetica vom Juni 2013 und Supplement 11.2 zur Pharmacopoea Helvetica vom Mai 2015.
 
-Art. 1a10
+Art. 1a11
 
 Anerkannte Arzneibücher
 
@@ -87,9 +91,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-9
-
 10
+
+11
 
 2
 
@@ -104,32 +108,32 @@ V des Schweizerischen Heilmittelinstituts
 
 812.214.11
 
-Anhang11
+Anhang12
 (Art. 1a)
 
 Anerkannte Arzneibücher
 Als Arzneibücher oder speziell gekennzeichnete Teile davon sind anerkannt:
 
-11
 12
-
 13
+
 14
+15
 
 a.
 
-Aus Deutschland: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche Ausgabe, bekannt gemacht vom deutschen Bundesministerium für Gesundheit und Soziale Sicherheit12;
+Aus Deutschland: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche Ausgabe, bekannt gemacht vom deutschen Bundesministerium für Gesundheit und Soziale Sicherheit13;
 
 b.
 
 Aus Frankreich: Pharmacopée Française, 10e édition (Ph.F) in der Fassung
-vom Oktober 2005, Edition Collection Afssaps; Teil «Monographies de souches pour préparations homéopathiques»13;
+vom Oktober 2005, Edition Collection Afssaps; Teil «Monographies de souches pour préparations homéopathiques»14;
 
 c.
 
 Aus Grossbritannien: British Homoeopathic Pharmacopoeia 1999
 (B.Hom.P), published by the British Association of Homoeopathic Manufacturers (BAHM) and produced by the Association’s Scientific Committee;
-Herstellungsvorschriften Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 und 1214.
+Herstellungsvorschriften Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 und 1215.
 
 Eingefügt durch Anhang 7 Ziff. II der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).

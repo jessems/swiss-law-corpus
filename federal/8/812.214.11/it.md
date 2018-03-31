@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180101-it-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° gennaio 2018)
+del 9 novembre 2001 (Stato 1° aprile 2018)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -37,8 +37,8 @@ a.
 Pharmacopoea Europaea, 9a edizione7 (Ph. Eur. 9), del novembre 2015, il
 supplemento 9.1 alla Pharmacopoea Europaea del marzo 2016, la modifica
 urgente della monografia Eritromicina etilsuccinato alla Pharmacopoea
-Europaea del marzo 20178, il supplemento 9.2 alla Pharmacopoea Europaea del giugno 2016 e il supplemento 9.3 alla Pharmacopoea Europaea del
-novembre 2016;
+Europaea del marzo 20178, il supplemento 9.2 alla Pharmacopoea Europaea del giugno 2016, il supplemento 9.3 alla Pharmacopoea Europaea del
+novembre 2016, il supplemento 9.4 alla Pharmacopoea Europaea del marzo
 
 RU 2001 3008
 1
@@ -54,8 +54,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 15 set. 2017, in vigore dal
-1° gen. 2018 (RU 2017 5233).
+Nuovo testo giusta il n. I dell’O dell’Istituto del 14 feb. 2018, in vigore dal 1° apr. 2018
+(RU 2018 1107).
 7
 La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa.
 L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle
@@ -71,14 +71,17 @@ I testi integrali possono essere ottenuti presso la divisione della Farmacopea d
 1
 
 812.214.11
-b.
 
 Sostanze terapeutiche
 
-Pharmacopoea Helvetica, 11a edizione9 (Ph. Helv. 11), del marzo 2012, il
+2017 e la modifica urgente della monografia Prodotti di fermentazione alla
+Pharmacopoea Europaea del febbraio 20189;
+b.
+
+Pharmacopoea Helvetica, 11a edizione10 (Ph. Helv. 11), del marzo 2012, il
 supplemento 11.1 alla Pharmacopoea Helvetica del giugno 2013 e il supplemento 11.2 alla Pharmacopoea Helvetica del maggio 2015.
 
-Art. 1a10
+Art. 1a11
 
 Farmacopee riconosciute
 
@@ -90,11 +93,13 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
 9
-
 10
+
+11
 
 2
 
+I testi integrali possono essere ottenuti presso la divisione della Farmacopea di Swissmedic o consultati all’indirizzo Internet www.swissmedic.ch.
 La Pharmacopoea Helvetica è edita da Swissmedic e può essere ottenuta presso l’UFCL,
 Vendita di pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle
 condizioni previste dall’OEm-Pub.
@@ -106,33 +111,33 @@ O dell’Istituto svizzero per gli agenti terapeutici
 
 812.214.11
 
-Allegato11
+Allegato12
 (art. 1a)
 
 Farmacopee riconosciute
 Sono riconosciute come farmacopee o loro parti specialmente designate:
 
-11
 12
-
 13
+
 14
+15
 
 a.
 
 dalla Germania: Homöopathisches Arzneibuch 2005 (HAB 2005), edizione
-ufficiale, pubblicata dal Ministero federale tedesco per la salute e la sicurezza12;
+ufficiale, pubblicata dal Ministero federale tedesco per la salute e la sicurezza13;
 
 b.
 
 dalla Francia: Pharmacopée Française, 10e édition (Ph.F) nella stesura
-dell’ottobre 2005, Edition Collection Afssaps; parte «Monographies de souches pour préparations homéopathiques»13;
+dell’ottobre 2005, Edition Collection Afssaps; parte «Monographies de souches pour préparations homéopathiques»14;
 
 c.
 
 dalla Gran Bretagna: British Homoeopathic Pharmacopoeia 1999
 (B.Hom.P), published by the British Association of Homoeopathic Manufacturers (BAHM) and produced by the Association’s Scientific Committee;
-prescrizioni di fabbricazione Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 e 1214.
+prescrizioni di fabbricazione Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 e 1215.
 
 Introdotto dal n. II dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari e
 fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
