@@ -1,19 +1,21 @@
 ---
 jurisdiction: "AG"
 number: "759.111"
-title: "Verordnung über Fuss- und Wanderwege"
+title: "Kantonale Verordnung über Fuss- und Wanderwege"
 lang: "de"
-version: "2011-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/759.111/versions/1371/show_as_json"
+version: "2018-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/759.111/versions/2576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/365"
 format: "lexwork"
 ---
 
 759.111
 
-Verordnung<br>über Fuss- und Wanderwege
+Kantonale Verordnung über Fuss- und Wanderwege \*
 
-Vom 03.04.1989 (Stand 01.09.2011)
+(VFW-AG)
+
+Vom 03.04.1989 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -67,7 +69,7 @@ beschliesst:
 
 ###### § 7 \* Kantonale Fachstelle
 
-<sup>1</sup> Fachstelle für Fuss- und Wanderwege ist die Abteilung Raumentwicklung des Departements Bau, Verkehr und Umwelt.
+<sup>1</sup> Fachstelle für Fuss- und Wanderwege ist die Abteilung Verkehr des Departements Bau, Verkehr und Umwelt. \*
 
 ###### § 8 \* Koordination
 
@@ -154,12 +156,15 @@ Bd. 13 S. 45
 | 10.08.2005 | 01.09.2005 | § 11 Abs. 3 | geändert | 2005 S. 431 |
 | 10.08.2005 | 01.09.2005 | § 12 | totalrevidiert | 2005 S. 432 |
 | 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
+| 13.12.2017 | 01.04.2018 | Erlasstitel | geändert | 2018/1-10 |
+| 13.12.2017 | 01.04.2018 | § 7 Abs. 1 | geändert | 2018/1-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.04.1989 | 01.07.1989 | Erstfassung | Bd. 13 S. 45 |
+| Erlasstitel | 13.12.2017 | 01.04.2018 | geändert | 2018/1-10 |
 | Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 3 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
 | § 3 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
@@ -167,6 +172,7 @@ Bd. 13 S. 45
 | § 6 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
 | § 6 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
 | § 7 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 431 |
+| § 7 Abs. 1 | 13.12.2017 | 01.04.2018 | geändert | 2018/1-10 |
 | § 8 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 431 |
 | § 9 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
 | § 10 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
