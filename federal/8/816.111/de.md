@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Verordnung des EDI vom 22. März 2017 über das elektronische Patientendossier (EPDV-EDI)"
 short: "EPDV-EDI"
 lang: "de"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20170415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20170415-de-pdf-a.pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20180401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 816.111
 
 (EPDV-EDI)
-vom 22. März 2017 (Stand am 15. April 2017)
+vom 22. März 2017 (Stand am 1. April 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absatz 2, 10 Absätze 3–5, 11, 12 Absatz 4, 18, 19, 22
@@ -52,6 +52,7 @@ Metadaten
 1 Die Metadaten nach Artikel 10 Absatz 3 Buchstabe a EPDV sind in Anhang 3
 
 festgelegt.
+
 2 Das BAG kann die Metadaten dem Stand der Technik anpassen.
 
 Art. 4
@@ -61,6 +62,7 @@ Austauschformate
 1 Die Austauschformate nach Artikel 10 Absatz 3 Buchstabe b EPDV sind in An-
 
 hang 4 festgelegt.
+
 2 Das BAG kann die Austauschformate dem Stand der Technik anpassen.
 
 AS 2017 2225
@@ -79,6 +81,7 @@ Integrationsprofile
 1 Anhang 5 legt in Anwendung von Artikel 10 Absatz 3 Buchstaben c und d EPDV
 
 fest:
+
 a.
 
 die Integrationsprofile;
@@ -94,6 +97,7 @@ die nationalen Integrationsprofile.
 2 Das BAG kann die Anforderungen nach Absatz 1 dem Stand der Technik anpas-
 
 sen.
+
 Art. 6
 
 Evaluation und Forschung
@@ -101,6 +105,7 @@ Evaluation und Forschung
 1 Anhang 6 enthält die nach Artikel 22 Absatz 2 EPDV durch Gemeinschaften und
 
 Stammgemeinschaften zu liefernden Daten und die einzuhaltenden Fristen.
+
 2 Das BAG kann die Daten nach Absatz 1 dem Stand der Technik anpassen.
 
 Art. 7
@@ -117,6 +122,7 @@ für Herausgeber von Identifikationsmitteln
 
 geber von Identifikationsmitteln nach Artikel 31 Absatz 2 EPDV sind in Anhang 8
 festgelegt.
+
 2 Das BAG kann die technischen und organisatorischen Zertifizierungsvorausset-
 
 zungen für Herausgeber von Identifikationsmitteln dem Stand der Technik anpassen.
@@ -591,8 +597,8 @@ Ja
 
 HPD
 
-Provider Information
 IHE IT Infrastructure
+Provider Information
 Technical Framework, Query [ITI-58]
 Supplement, Healthcare Provider Information
 Provider Directory
@@ -605,6 +611,7 @@ Delta Download
 Ja
 
 (CH:PIDD)
+
 PDQV3
 
 IHE IT Infrastructure
@@ -616,8 +623,8 @@ Revision 13.0
 PIXV3
 
 Ja
-Patient Identity Feed
 IHE IT Infrastructure
+Patient Identity Feed
 Technical Framework, HL7 V3 [ITI-44]
 Volume 2b (ITI TF-2b), PIXV3 Query [ITI-45]
 Revision 13.0
@@ -661,12 +668,12 @@ Sets [ITI-60]
 
 XCA
 
-Cross Gateway Query Nein
 IHE IT Infrastructure
+Cross Gateway Query Nein
 Technical Framework, [ITI-38]
 Volume 2b (ITI TF-2b), Cross Gateway Retrieve
-[ITI-39]
 Revision 13.0
+[ITI-39]
 
 XCA-I
 
@@ -687,8 +694,8 @@ Ja
 
 XDS.b
 
-Registry Stored Query
 IHE IT Infrastructure
+Registry Stored Query
 Technical Framework, [ITI-18]
 Volume 2a (ITI TF-2a),
 Revision 13.0
@@ -741,8 +748,8 @@ Technisches Dokument
 XDS Metadata
 Update
 
-IHE IT Infrastructure
 Update Document Set
+IHE IT Infrastructure
 Technical Framework [ITI-57]
 Supplement – XDS
 Delete Document Set
@@ -846,6 +853,7 @@ Die Zertifizierungsstelle muss nachweisen, dass Personen verfügbar sind
 mit:
 2.1.1 Kenntnissen im Bereich von Identifikation und Authentifizierung:
 Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit
+im Bereich der Identifikation und Authentifizierung oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fach-
 
 8
 9
@@ -873,7 +881,7 @@ Elektronisches Patientendossier. V des EDI
 
 816.111
 
-im Bereich der Identifikation und Authentifizierung oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit Schwerpunkt
+hochschule von mindestens einem Jahr Dauer mit Schwerpunkt
 Identifikation und Authentifizierung;
 Kenntnissen des Datenschutzrechts: Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit im Bereich des Datenschutzes
 oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit
@@ -912,5 +920,4 @@ für Herausgeber von Identifikationsmitteln12
 
 14
 
-Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
-werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
+Dieser Text wird in der AS nicht publiziert (AS 2018 1109). Er kann in englischer Sprache beim Bundesamt für Gesundheit (BAG), Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
