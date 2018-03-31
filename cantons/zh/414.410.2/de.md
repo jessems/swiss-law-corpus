@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.2"
 title: "Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2008-09-01"
-source: "https://zh.odat.ch/cc/414.410.2-062.html"
+version: "2018-04-01"
+source: "https://zh.odat.ch/cc/414.410.2-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23561"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -73,29 +73,54 @@ Bei Streitigkeiten zwischen Schöpferin oder Schöpfer und PHZH kann die Hochsch
 
 <sup>3</sup> Bei Dissertationen und Habilitationsschriften verbleiben sämtliche Rechte bei der Verfasserin oder dem Verfasser.
 
+###### § 8a[^3] Repositorium
+
+Die PHZH stellt zur Veröffentlichung der in Ausübung der dienstlichen Tätigkeit geschaffenen, für die Öffentlichkeit bestimmten Werke ein Repositorium zur Verfügung. Dieses gewährleistet den öffentlichen Zugang (Open Access) zu diesen Werken sowie deren langfristige Verfügbarkeit.
+
+###### § 8b[^3] Im Repositorium zu hinterlegende Werke
+
+Die Mitarbeitenden sind verpflichtet, in Ausübung der dienstlichen Tätigkeit geschaffene, für die Öffentlichkeit bestimmte Werke im Repositorium zu hinterlegen.
+
+###### § 8c[^3] Rechte Dritter
+
+<sup>1</sup> Die Mitarbeitenden stellen sicher, dass das hinterlegte Werk den Qualitätsstandards entspricht und keine Rechte Dritter verletzt. Sie informieren die Bibliothek der PHZH umgehend über allfällige Rechtshindernisse, namentlich Sperrfristen, die einer Veröffentlichung des Volltextes entgegenstehen.
+
+<sup>2</sup> Werke, die nicht den Qualitätsstandards entsprechen oder Rechte Dritter verletzen, werden nicht veröffentlicht oder aus dem öffentlich zugänglichen Bereich des Repositoriums entfernt.
+
+###### § 8d[^3] Betrieb des Repositoriums
+
+<sup>1</sup> Die Bibliothek der PHZH betreibt und verwaltet das Repositorium.
+
+<sup>2</sup> Sie nimmt namentlich folgende Aufgaben wahr:
+
+- a. Erfassen der hinterlegten Werke, insbesondere der Metadaten;
+- b. Abklärung der Urheberrechte, allfälliger rechtlicher Hindernisse und Auflagen sowie der zu gewährenden Endnutzer-Lizenz;
+- c. Aufschaltung der Publikation und Metadaten im Repositorium;
+- d. Beratung des Hochschulpersonals bei Fragen zum Repositorium.
+
 ###### § 9 Hochschulinterne Verwendung
 
 <sup>1</sup> An der PHZH geschaffene immaterielle Güter dürfen von der Schöpferin oder vom Schöpfer hochschulintern verwendet werden.
 
-<sup>2</sup> Mit Ausnahme von Skripten und dergleichen gilt diese Regelung auch für den Unterricht an anderen Bildungseinrichtungen, wobei die PHZH auf den entsprechenden Materialien, z. B. durch einen Copyright-Hinweis, deutlich als am geistigen Eigentum Berechtigte zu vermerken ist. Die vorgesehene Verwendung ist der zuständigen Departementsleitung zu melden.
+<sup>2</sup> Mit Ausnahme von Skripten und dergleichen gilt diese Regelung auch für den Unterricht an anderen Bildungseinrichtungen, wobei die PHZH auf den entsprechenden Materialien, z.B. durch einen Copyright-Hinweis, deutlich als am geistigen Eigentum Berechtigte zu vermerken ist. Die vorgesehene Verwendung ist der zuständigen Abteilungs- bzw. Zentrumsleitung zu melden.[^4]
 
 <sup>3</sup> Bei immateriellen Gütern, die durch mehrere Beteiligte geschaffen wurden, haben die einzelnen Schöpferinnen und Schöpfer das geistige Eigentum der Mitbeteiligten zu achten.
 
-###### § 10 Entscheid über die Verwendung
+###### § 10[^4] Entscheid über die Verwendung
 
-Ist die Verwendung eines immateriellen Gutes nicht zum Vornherein klar, entscheidet die zuständige Departementsleitung bzw. Abteilungsleitung der Verwaltungsdirektion nach Anhörung der Schöpferin oder des Schöpfers. Gegebenenfalls wird in Zusammenarbeit mit der Schöpferin oder dem Schöpfer ein Konzept für die kommerzielle Verwertung festgelegt. Dieses bedarf der Zustimmung der Verwaltungsdirektorin oder des Verwaltungsdirektors.
+Ist die Verwendung eines immateriellen Gutes nicht von vornherein klar, entscheidet die zuständige Abteilungs- bzw. Zentrumsleitung oder die Verwaltungsdirektorin oder der Verwaltungsdirektor nach Anhörung der Schöpferin oder des Schöpfers. Gegebenenfalls wird in Zusammenarbeit mit der Schöpferin oder dem Schöpfer ein Konzept für die kommerzielle Verwertung festgelegt.
 
 ###### § 11 Mitwirkung
 
 Die Schöpferin oder der Schöpfer unterstützt die PHZH bei der optimalen Verwendung des immateriellen Gutes sowie bei Schutzvorkehrungen und Verfolgung von Rechtsverletzungen.
 
-###### § 12[^3] Verträge mit Dritten
+###### § 12[^4] Verträge mit Dritten
 
-<sup>1</sup> Verträge, in denen die PHZH Dritten Befugnisse an immateriellen Gütern einräumt (Lizenzverträge, Autorenverträge usw.), werden vorbehältlich Abs. 2 von der Verwaltungsdirektion unter Einbezug der Schöpferin bzw. des Schöpfers ausgehandelt. Sie sind vor ihrer Unterzeichnung dem Rechtsdienst vorzulegen.
+<sup>1</sup> Verträge, in denen die PHZH Dritten Befugnisse an immateriellen Gütern einräumt (Lizenzverträge, Autorenverträge usw.), werden vorbehältlich Abs. 2 von der zuständigen Abteilungs- bzw. Zentrumsleitung oder der Verwaltungsdirektorin oder dem Verwaltungsdirektor unter Einbezug der Schöpferin bzw. des Schöpfers ausgehandelt. Dabei ist nach Möglichkeit das Recht zur Veröffentlichung im Repositorium der PHZH vorzubehalten. Die Verträge sind vor ihrer Unterzeichnung dem Rechtsdienst vorzulegen.
 
-<sup>2</sup> Die Schöpferin oder der Schöpfer meldet der zuständigen Abteilungs- bzw. Departementsleitung geplante Publikationen in Fachzeitschriften oder anderen Periodika, in Festschriften oder vergleichbaren Sammelbänden. Die Abteilungs- bzw. Departementsleitung zieht bei Bedarf weitere Stellen bei.
+<sup>2</sup> Die Schöpferin oder der Schöpfer meldet der zuständigen Abteilungs- bzw. Zentrumsleitung geplante Publikationen in Fachzeitschriften oder anderen Periodika, in Festschriften oder vergleichbaren Sammelbänden. Die Abteilungs- bzw. Zentrumsleitung zieht bei Bedarf weitere Stellen bei.
 
-<sup>3</sup> Verträge mit Sponsorinnen und Sponsoren bedürfen der vorgängigen Genehmigung der Hochschulleitung.
+<sup>3</sup> Fördermittelverträge bedürfen der vorgängigen Genehmigung der Hochschulleitung.
 
 ###### § 13 Abweichende Vereinbarungen
 
@@ -104,7 +129,7 @@ Die Schöpferin oder der Schöpfer unterstützt die PHZH bei der optimalen Verwe
 - a. auf die Verwendung des immateriellen Gutes zugunsten einer Verwendung durch die Schöpferin oder den Schöpfer verzichten,
 - b. der Schöpferin oder dem Schöpfer die parallele Werkverwendung gestatten.
 
-<sup>2</sup> Eine kommerzielle Nutzung durch die Schöpferin oder den Schöpfer bedarf der Genehmigung der Hochschulleitung. Die Hochschulleitung legt die Abgabe fest, die von der oder dem Mitarbeitenden aus den Einnahmen der Verwertung zu leisten ist. § 16 ist analog anwendbar. Im Übrigen ist der Vertragsschluss Sache der Verwaltungsdirektion.
+<sup>2</sup> Eine kommerzielle Nutzung durch die Schöpferin oder den Schöpfer bedarf der Genehmigung der Hochschulleitung. Die Hochschulleitung legt die Abgabe fest, die von der oder dem Mitarbeitenden aus den Einnahmen der Verwertung zu leisten ist. § 16 ist analog anwendbar. Im Übrigen richtet sich die Kompetenz zum Vertragsschluss nach der Weisung über Drittmittel an der Pädagogischen Hochschule Zürich.[^4]
 
 <sup>3</sup> Der Rechtsdienst stellt Musterverträge bereit.
 
@@ -118,7 +143,7 @@ Die Schöpferin oder der Schöpfer unterstützt die PHZH bei der optimalen Verwe
 
 ###### § 15 Bearbeitung und Sammlung von Werken im Sinne des Urheberrechtsgesetzes
 
-<sup>1</sup> Die Bearbeitung von urheberrechtlich geschützten Werken und deren Aufnahme in Sammlungen setzen in der Regel die Einwilligung der Urheberin oder des Urhebers voraus. In begründeten Fällen, insbesondere nach Beendigung des Arbeitsverhältnisses, kann von einer Einwilligung abgesehen werden.
+<sup>1</sup> Die Bearbeitung von urheberrechtlich geschützten Werken und deren Aufnahme in Sammlungen setzen in der Regel die Einwilligung der Urheberin oder des Urhebers voraus. In begründeten Fällen, insbesondere nach Beendigung des Arbeitsverhältnisses sowie der Veröffentlichung des Werkes im Repositorium, kann von einer Einwilligung abgesehen werden.[^4]
 
 <sup>2</sup> Ein freies Bearbeitungsrecht, das ohne Rücksprache mit der Urheberin oder dem Urheber ausgeübt werden kann, hat die PHZH bei:
 
@@ -138,7 +163,7 @@ Der Gewinn ergibt sich aus der Differenz zwischen den Bruttoeinnahmen, bestehend
 - a. für die Entwicklung, den Schutz und die Verwertung von immateriellen Gütern und
 - b. allfälligen Steuern.
 
-###### § 17[^3] Verteilungsgrundsätze
+###### § 17[^5] Verteilungsgrundsätze
 
 <sup>1</sup> Der bei der Verwertung von immateriellen Gütern durch die PHZH erzielte Gewinn wird in der Regel wie folgt verteilt:
 
@@ -161,15 +186,15 @@ Der Gewinn ergibt sich aus der Differenz zwischen den Bruttoeinnahmen, bestehend
 
 <sup>5</sup> Über Abweichungen vom Grundsatz gemäss Abs. 1 entscheidet die Hochschulleitung.
 
-###### § 18 Abrechnung
+###### § 18[^4] Abrechnung
 
-Die Verwaltungsdirektion berechnet den Gewinn und stellt der Hochschulleitung Antrag auf Festlegung der Gewinnbeteiligung. Sie lässt der Schöpferin bzw. dem Schöpfer eine jährliche Abrechnung zukommen und zahlt die Gewinnbeteiligung einmal jährlich aus.
+Die Verwaltungsdirektion berechnet den Gewinn und stellt der Hochschulleitung Antrag auf Festlegung der Gewinnbeteiligung. Sie lässt der Schöpferin bzw. dem Schöpfer in regelmässigen Abständen eine Abrechnung zukommen und zahlt die Gewinnbeteiligung aus.
 
 # D. Marke «Pädagogische Hochschule Zürich» und Corporate Design
 
 ###### § 19 Eintragung ins Markenregister
 
-<sup>1</sup> Die Marken «Pädagogische Hochschule Zürich» und «Verlag Pestalozzianum» sind mit den entsprechenden Logos im schweizerischen Markenregister einzutragen.
+<sup>1</sup> Die Marke «Pädagogische Hochschule Zürich» ist mit dem Logo im schweizerischen Markenregister einzutragen.[^4]
 
 <sup>2</sup> Die Verantwortung für die Eintragung und Verlängerung liegt beim Rechtsdienst.
 
@@ -177,7 +202,7 @@ Die Verwaltungsdirektion berechnet den Gewinn und stellt der Hochschulleitung An
 
 <sup>1</sup> Für den visuellen Auftritt gelten die Vorgaben zum Corporate Design der PHZH.
 
-<sup>2</sup> Ausgenommen sind der Verlag Pestalozzianum, die Versammlung der Studierenden oder weitere durch die Hochschulleitung ermächtigte Organisationseinheiten.
+<sup>2</sup> Ausgenommen sind durch die Hochschulleitung ermächtigte Organisationseinheiten.[^4]
 
 # E. Schlussbestimmung
 
@@ -185,6 +210,12 @@ Die Verwaltungsdirektion berechnet den Gewinn und stellt der Hochschulleitung An
 
 Diese Weisung tritt auf den 1. Juni 2008 in Kraft und wird in der kantonalen Gesetzessammlung und im Intranet publiziert.
 
+###### § 22[^3] Übergangsbestimmung zur Änderung vom 7. Februar 2018
+
+Im Repositorium zu hinterlegen sind alle ab dem 1. Januar 2018 in Ausübung der dienstlichen Tätigkeit geschaffenen, für die Öffentlichkeit bestimmten Werke.
+
 [^1]: OS 63, 307.
 [^2]: LS 414.10.
-[^3]: Fassung gemäss B vom 25. August 2008 (OS 63, 495). In Kraft seit 1. September 2008.
+[^3]: Eingefügt durch B vom 7. Februar 2018 (OS 73, 128; ABl 2018-02-16). In Kraft seit 1. April 2018.
+[^4]: Fassung gemäss B vom 7. Februar 2018 (OS 73, 128; ABl 2018-02-16). In Kraft seit 1. April 2018.
+[^5]: Fassung gemäss B vom 25. August 2008 (OS 63, 495). In Kraft seit 1. September 2008.
