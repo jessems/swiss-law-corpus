@@ -2,717 +2,379 @@
 jurisdiction: "CH"
 sr: "451.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/743"
-title: "Verordnung vom 7. November 2007 über die Pärke von nationaler Bedeutung (Pärkeverordnung, PäV)"
+title: "Ordinance of 7 November 2007 on Parks of National Importance (Parks Ordinance, ParkO)"
+short: "ParkO"
 lang: "en"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20140901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20140901-en-pdf-a.pdf"
-format: "pdf"
+version: "2018-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20180401/en/xml/fedlex-data-admin-ch-eli-cc-2007-743-20180401-en-xml-6.xml"
+format: "akn"
 ---
 
 451.36
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Ordinance
-on Parks of National Importance
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Ordinance<br>on Parks of National Importance
+
 (Parks Ordinance, ParkO)
-of 7 November 2007 (Status as of 1 September 2014)
+
+of 7 November 2007 (Status as of 1 April 2018)
 
 The Swiss Federal Council,
-based on Articles 23l and 26 of the Federal Act of 1 July 19961
-on the Protection of Nature and Cultural Heritage (NCHA),
+
+based on Articles 23*l* and 26 of the Federal Act of 1 July 1966[^1]<br>on the Protection of Nature and Cultural Heritage (NCHA),
+
 ordains:
 
-Chapter 1: Subject Matter and Principles
-Art. 1
-1 This Ordinance regulates the procedure and the requirements for promoting the
+# Chapter 1 Subject Matter and Principles
 
-establishment, operation and quality assurance of parks of national importance.
-2 Such promotion shall take equitable account of the biogeographical regions.
+###### Art. 1
 
-Chapter 2: Global Financial Aid, Park Label and Product Label
-Section 1: Global Financial Aid
-Art. 2
+<sup>1</sup> This Ordinance regulates the procedure and the requirements for promoting the establishment, operation and quality assurance of parks of national importance.
 
-Requirements
+<sup>2</sup> Such promotion shall take equitable account of the biogeographical regions.
 
-1 Global financial aid shall be granted:
+# Chapter 2 Global Financial Aid, Park Label and Product Label
 
-a.
+## Section 1 Global Financial Aid
 
-for the establishment of a park of national importance, provided a park authority (Art. 25) is designated and the feasibility of establishing, operating
-and ensuring the quality of the park in accordance with the requirements for
-the park are demonstrated;
+###### Art. 2 Requirements
 
-b.
+<sup>1</sup>
 
-for managing and ensuring the quality of a park of national importance provided the requirements for the park are fulfilled.
+Global financial aid shall be granted:
 
-2 Financial aid shall be granted only if the canton and the communes whose territory
-is included in the park, as well as any third parties, participate in an equitable manner in financing the establishment, operation and quality assurance of the park.
+- a. for the establishment of a park of national importance, provided a park authority (Art. 25) is designated and the feasibility of establishing, operating and ensuring the quality of the park in accordance with the requirements for the park are demonstrated;
+- b. for managing and ensuring the quality of a park of national importance provided the requirements for the park are fulfilled.
 
-AS 2007 5241
-1
-SR 451
+<sup>2</sup> Financial aid shall be granted only if the canton and the communes whose territory is included in the park, as well as any third parties, participate in an equitable manner in financing the establishment, operation and quality assurance of the park.
 
-1
+###### Art. 3 Application
 
-451.36
+<sup>1</sup>
 
-Protection of Nature and Cultural Heritage
+The application by the canton for global financial aid must in particular contain:
 
-Art. 3
+- a. a summary of all efforts made on the territory of the canton to establish and operate parks of national importance;
+- b. for the establishment of a park, a management plan and the constitution of the park authority;
+- c. for the operation of a park, the charter on park management and quality assurance (Art. 26), the constitution of the park authority and proof of the spatial planning safeguards for the park (Art. 27).
 
-Application
+<sup>2</sup> In the case of supra-cantonal park projects, the cantons concerned shall coordinate their applications.
 
-1 The application by the canton for global financial aid must in particular contain:
+###### Art. 4 Assessment
 
-a.
+<sup>1</sup>
 
-a summary of all efforts made on the territory of the canton to establish and
-operate parks of national importance;
+The amount of global financial aid is determined by:
 
-b.
+- a. the extent and the quality of the services that will be provided in order to fulfil the requirements for the park;
+- b. the quality of the provision of those services.
 
-for the establishment of a park, a management plan and the constitution of
-the park authority;
+<sup>2</sup> The amount of global financial aid shall be negotiated between the Federal Office for the Environment (FOEN) and the canton.
 
-c.
+###### Art. 5 Programme agreement
 
-for the operation of a park, the charter on park management and quality assurance (Art. 26), the constitution of the park authority and proof of the spatial planning safeguards for the park (Art. 27).
+<sup>1</sup> The FOEN shall enter into a programme agreement with the cantonal authority concerned.
 
-2 In the case of supra-cantonal park projects, the cantons concerned shall coordinate
+<sup>2</sup> The programme agreement shall have a maximum term of four years (the programme term).
 
-their applications.
-Art. 4
+<sup>3</sup> Financial aid for the establishment of a park shall be granted in the case of national parks for a maximum of two programme terms and in the case of regional natural parks and nature discovery parks for one programme term.
 
-Assessment
+###### Art. 6[^2] Further procedural provisions
 
-1 The amount of global financial aid is determined by:
+In relation to payments, reporting and controls as well as failure to adequately fulfil the reporting obligation or the obligation to provide services, Articles 10–11 of the Ordinance of 16 January 1991[^3] on the Protection of Nature and Cultural Heritage apply by analogy.
 
-a.
+## Section 2 Park Label
 
-the extent and the quality of the services that will be provided in order to fulfil the requirements for the park;
-
-b.
-
-the quality of the provision of those services.
-
-2 The amount of global financial aid shall be negotiated between the Federal Office
-
-for the Environment (the FOEN) and the canton.
-Art. 5
-
-Programme agreement
-
-1 The FOEN shall enter into a programme agreement with the cantonal authority
-
-concerned.
-2 The programme agreement shall have a maximum term of four years (the pro-
-
-gramme term).
-3 Financial aid for the establishment of a park shall be granted in the case of national
-
-parks for a maximum of two programme terms and in the case of regional natural
-parks and nature discovery parks for one programme term.
-Art. 62
-
-Further procedural provisions
-
-In relation to payments, reporting and controls as well as failure to adequately fulfil
-the reporting obligation or the obligation to provide services, Articles 10–11 of the
-Ordinance of 16 January 19913 on the Protection of Nature and Cultural Heritage
-apply by analogy.
-
-2
-
-3
-
-2
-
-Amended by No I 25 of the Ordinance of 7 Nov. 2007 on the New System of Financial
-Equalisation and Division of Tasks between the Confederation and the Cantons, in force
-since 1 Jan. 2008 (AS 2007 5823).
-SR 451.1
-
-451.36
-
-Parks Ordinance
-
-Section 2: Park Label
-Art. 7
-
-Requirement
+###### Art. 7 Requirement
 
 The park label shall be awarded if the requirements for the park are fulfilled.
-Art. 8
 
-Application
+###### Art. 8 Application
 
-1 An application for the award of the park label must contain the charter on park
+<sup>1</sup> An application for the award of the park label must contain the charter on park operation and quality assurance, the constitution of the park authority and proof of the spatial planning safeguards applicable to the park.
 
-operation and quality assurance, the constitution of the park authority and proof of
-the spatial planning safeguards applicable to the park.
-2 An application for renewal of the park label must also contain a report on the
+<sup>2</sup> An application for renewal of the park label must also contain a report on the services that have been provided in fulfilment of the park requirements.
 
-services that have been provided in fulfilment of the park requirements.
-3 The park authority must submit the application to the canton. In the case of supra-
+<sup>3</sup> The park authority must submit the application to the canton. In the case of supra-cantonal projects, it must submit the application to all the cantons concerned.
 
-cantonal projects, it must submit the application to all the cantons concerned.
-4 The cantons shall examine the application documents and the requirements for the
+<sup>4</sup> The cantons shall examine the application documents and the requirements for the award and forward the application together with their proposals to the FOEN.
 
-award and forward the application together with their proposals to the FOEN.
-Art. 9
+###### Art. 9 Award
 
-Award
+<sup>1</sup> The FOEN shall award the park label to the park authority.
 
-1 The FOEN shall award the park label to the park authority.
-2 The park label shall be awarded for a period of ten years.
+<sup>2</sup> The park label shall be awarded for a period of ten years.
 
-Art. 10
+###### Art. 10 Exploitation
 
-Exploitation
+<sup>1</sup> The park authority may exploit the park label only to publicise the park.
 
-1 The park authority may exploit the park label only to publicise the park.
-2 The exploitation of the park label in order to advertise individual goods or services
+<sup>2</sup> The exploitation of the park label in order to advertise individual goods or services is prohibited.
 
-is prohibited.
-3 If the requirements for the award or the requirements for exploitation are no longer
+<sup>3</sup> If the requirements for the award or the requirements for exploitation are no longer fulfilled, the FOEN shall allow a period within which to remedy the deficiencies. If the deficiencies are not remedied within the period allowed, the park label shall be revoked.
 
-fulfilled, the FOEN shall allow a period within which to remedy the deficiencies. If
-the deficiencies are not remedied within the period allowed, the park label shall be
-revoked.
+## Section 3 Product Label
 
-Section 3: Product Label
-Art. 11
-
-Requirements
+###### Art. 11 Requirements
 
 The product label shall be awarded if:
-a.
 
-the product or service is primarily manufactured or provided in the park using local resources and in accordance with the principles of sustainable development;
+- a. the product or service is primarily manufactured or provided in the park using local resources and in accordance with the principles of sustainable development;
+- b. a specification for the product or service is provided that has been approved by the park authority in consultation with the FOEN, attesting to the fulfilment of the requirements for the award.
 
-b.
+###### Art. 12 Application
 
-a specification for the product or service is provided that has been approved
-by the park authority in consultation with the FOEN, attesting to the fulfilment of the requirements for the award.
-3
+<sup>1</sup> The application must contain the designation of the product or service and the approved specifications.
 
-451.36
+<sup>2</sup> Individual persons and businesses or groups of persons and businesses that wish to mark specific goods or designate specific services with the product label may submit an application for the award of the product label to the park authority.
 
-Protection of Nature and Cultural Heritage
+###### Art. 13 Award
 
-Art. 12
+<sup>1</sup> The park authority shall award the product label provided a certification agency that is accredited for the field of application of this Ordinance under Article 14 of the Accreditation and Designation Ordinance of 17 June 1996[^4] has certified compliance with the requirements for the award.
 
-Application
+<sup>2</sup> It shall award the product label for the term of certification.
 
-1 The application must contain the designation of the product or service and the
+<sup>3</sup> If certification is revoked during this term, the park authority shall revoke the product label.
 
-approved specifications.
-2 Individual persons and businesses or groups of persons and businesses that wish to
-
-mark specific goods or designate specific services with the product label may submit
-an application for the award of the product label to the park authority.
-Art. 13
-
-Award
-
-1 The park authority shall award the product label provided a certification agency
-
-that is accredited for the field of application of this Ordinance under Article 14 of
-the Accreditation and Designation Ordinance of 17 June 19964 has certified compliance with the requirements for the award.
-2 It shall award the product label for the term of certification.
-3 If certification is revoked during this term, the park authority shall revoke the product
-
-label.
-Art. 14
-
-Exploitation
+###### Art. 14 Exploitation
 
 The product label may only be used for marking and marketing the goods and services for which it was awarded.
 
-Chapter 3: Requirements for Parks of National Importance
-Section 1: High Natural and Landscape Values
-Art. 15
-1 The territory of a park of national importance shall be characterised by its high
+# Chapter 3 Requirements for Parks of National Importance
 
-natural and landscape values, and in particular by:
-a.
+## Section 1 High Natural and Landscape Values
 
-the diversity and rarity of the indigenous animal and plant species as well as
-their habitats;
+###### Art. 15
 
-b.
+<sup>1</sup>
 
-the exceptional beauty and the character of the landscape;
+The territory of a park of national importance shall be characterised by its high natural and landscape values, and in particular by:
 
-c.
+- a. the diversity and rarity of the indigenous animal and plant species as well as their habitats;
+- b. the exceptional beauty and the character of the landscape;
+- c. a low level of disturbance, by buildings, installations and uses, of the habitats of indigenous animal and plant species as well as of the landscapes and sites of local character.
 
-a low level of disturbance, by buildings, installations and uses, of the habitats of indigenous animal and plant species as well as of the landscapes and
-sites of local character.
+<sup>2</sup> The territory of regional natural parks and of buffer zones in national parks shall also be characterised by the uniqueness and special quality of the cultural landscape as well as by historically significant sites and monuments.
 
-2 The territory of regional natural parks and of buffer zones in national parks shall
+## Section 2 National Parks
 
-also be characterised by the uniqueness and special quality of the cultural landscape
-as well as by historically significant sites and monuments.
+###### Art. 16 Area
 
-4
+<sup>1</sup>
 
-4
+The area of the core zone of a national park shall amount to at least:
 
-SR 946.512
+- a. 100 km<sup>2</sup> in the Alpine foothills and Alps;
+- b. 75 km<sup>2</sup> in the Jura and on the south side of the Alps;
+- c. 50 km<sup>2</sup> on the Swiss Plateau (Mittelland).
 
-451.36
+<sup>2</sup>
 
-Parks Ordinance
+The core zone may be made up of unconnected sub-areas provided:
 
-Section 2: National Parks
-Art. 16
+- a. the total surface area of the core zone exceeds the minimum area in terms of paragraph 1 by at least 10 per cent; and
+- b. free natural development is guaranteed.
 
-Area
+<sup>3</sup> At least 25 km<sup>2</sup> of the core zone shall be located below the tree line.
 
-1 The area of the core zone of a national park shall amount to at least:
+<sup>3bis</sup> Part of the core zone may lie in a neighbouring foreign country provided half of the minimum area is located in Switzerland and the other requirements of this Article for the core zone are met.[^5]
 
-a.
+<sup>4</sup> The buffer zone shall, as far as possible, surround the core zone completely. It shall have an area that is in appropriate proportion to the area of the core zone.
 
-100 km2 in the Alpine foothills and Alps;
+###### Art. 17 Core zone
 
-b.
+<sup>1</sup>
 
-75 km2 in the Jura and on the south side of the Alps;
+To enable free natural development, the following are prohibited in the core zone:
 
-c.
+- a. leaving the paths and routes provided, and bringing in animals;
+- b. the use of any vehicles;
+- c.[^6] taking-off or landing using any civilian, manned aircraft, unless authorisation has been granted under Article 19 paragraph 3 letter a or 28 paragraph 1 of the Off-Airport Landing Ordinance of 14 May 2014[^7].
+- c<sup>bis</sup>.[^8] the operation of unmanned civilian aircraft;
+- d. the construction of buildings and installations as well as terrain modification;
+- e. use for agriculture or forestry, with the exception of traditional grazing use in clearly defined areas;
+- f. fishing and hunting, with the exception of the regulation of stocks of game species in order to prevent significant damage caused by game;
+- g. the collection of rocks, minerals, fossils, plants and fungi as well as the trapping of animals.
 
-50 km2 on the Swiss Plateau (Mittelland).
+<sup>2</sup> Derogations from the regulations in paragraph 1 are permitted, provided they are minor and are made for good cause.
 
-2 The core zone may be made up of unconnected sub-areas provided:
+<sup>3</sup> The continued existence of existing buildings and installations is guaranteed. If an existing building or installation is not in the public interest, it must be removed when the opportunity arises. There is a public interest in particular if the existing building or installation has been made subject to a preservation order by the responsible authority.
 
-a.
+<sup>4</sup> ...[^9]
 
-the total surface area of the core zone exceeds the minimum area in terms of
-paragraph 1 by at least 10 per cent; and
+###### Art. 18 Buffer zone
 
-b.
+<sup>1</sup>
 
-free natural development is guaranteed.
+Within the buffer zone, for the maintenance and near-natural management of the countryside and for its protection against detrimental intrusions:
 
-3 At least 25 km2 of the core zone shall be located below the tree line.
-4 The buffer zone shall, as far as possible, surround the core zone completely. It shall
+- a. the ecological functions of the areas used for agriculture, the forest and the watercourses must be preserved and encouraged;
+- b. use for the purposes of tourism and recreation must be organised in an ecological manner;
+- c. the landscapes and sites of local character must be preserved and as far as possible enhanced;
+- d. the habitats of indigenous animal and plant species that are worthy of protection must be enhanced and linked;
+- e. in the case of new buildings, installations and uses, the character of the landscapes and sites of local character must be preserved and enhanced;
+- f. existing disturbances to the landscapes and sites of local character by buildings, installations or uses must be minimised or eliminated when the opportunity arises.
 
-have an area that is in appropriate proportion to the area of the core zone.
-Art. 17
+<sup>2</sup> The sustainable use of the natural resources of the buffer zone must be encouraged.
 
-Core zone
+## Section 3 Regional Nature Parks
 
-1 To enable free natural development, the following are prohibited in the core zone:
+###### Art. 19 Area
 
-a.
+<sup>1</sup> The area of a regional natural park shall amount to at least 100 km<sup>2</sup>.
 
-leaving the paths and routes provided, and bringing in animals;
+<sup>2</sup>
 
-b.
+It shall include the entire territory of the communes concerned. Derogation from this principle is permitted if:
 
-the use of any vehicles;
+- a. a large area that is delimited naturally is being incorporated into the area of a regional nature park;
+- b. the rural part of an extended agglomeration commune with urban residential character contributes to rounding off the area of a regional nature park.
 
-c.5 taking-off or landing using any civilian, manned aircraft, unless authorisation has been granted under Article 19 paragraph 3 letter a or 28 paragraph 1
-of the Off-Airport Landing Ordinance of 14 May 20146.
-d.
+###### Art. 20 Preservation and enhancement of nature and landscape
 
-the construction of buildings and installations as well as terrain modification;
+In a regional natural park, in order to preserve and enhance the quality of nature and the landscape:
 
-e.
+- a. the diversity of the indigenous animal and plant species, the types of habitat as well as the landscapes and sites of local character must be preserved and as far as possible enhanced;
+- b. the habitats of indigenous animal and plant species that are worthy of protection must be enhanced and linked;
+- c. in the case of new buildings, installations and uses, the character of the landscapes and sites of local character must be preserved and enhanced;
+- d. existing impairments to the landscapes and sites of local character by buildings, installations or uses must be minimised or eliminated when the opportunity arises.
 
-use for agriculture or forestry, with the exception of traditional grazing use
-in clearly defined areas;
+###### Art. 21 Encouraging sustainable business activities
 
-f.
+In regional nature parks, in order to encourage sustainable business activities, the following shall be required in particular:
 
-fishing and hunting, with the exception of the regulation of stocks of game
-species in order to prevent significant damage caused by game;
+- a. the use of local natural resources in an environmentally sound manner;
+- b. the strengthening of regional production and of the marketing of products produced in the park;
+- c. the encouraging of services directed towards near-natural tourism and environmental education;
+- d. support for the use of environmentally sound technologies.
 
-g.
+## Section 4 Nature Discovery Parks
 
-the collection of rocks, minerals, fossils, plants and fungi as well as the trapping of animals.
+###### Art. 22 Area and location
 
-2 Derogations from the regulations in paragraph 1 are permitted, provided they are
+<sup>1</sup> The area of the core zone of a nature discovery park shall amount to at least 4 km<sup>2</sup>.
 
-minor and are made for good cause.
-3 The continued existence of existing buildings and installations is guaranteed. If an
+<sup>2</sup>
 
-existing building or installation is not in the public interest, it must be removed when
-the opportunity arises. There is a public interest in particular if the existing building
+The core zone may be composed of unconnected sub-areas provided:
 
-5
-6
+- a. the total surface area of the core zone exceeds the minimum area in terms of paragraph 1 by at least 10 per cent; and
+- b. free natural development is guaranteed.
 
-Amended by Annex No 1 of the Off-Airport Landing Ordinance of 14 May 2014, in force
-since 1 Sept. 2014 (AS 2014 1339).
-SR 748.132.3
+<sup>3</sup> The transition zone shall, as far as possible, surround the core zone completely. It shall have an area that is in appropriate proportion to the area of the core zone.
 
-5
+<sup>4</sup> A nature discovery park shall be located within a maximum radius of 20 kilometres from the centre of an agglomeration and at a similar elevation.
 
-451.36
+<sup>5</sup> It shall be easily accessible using public transport.
 
-Protection of Nature and Cultural Heritage
+###### Art. 23 Core zone
 
-or installation has been made subject to a preservation order by the responsible
-authority.
-4 The core zone shall be recorded on the aeronautical chart in accordance with
+<sup>1</sup>
 
-Article 61 letter a of the Ordinance of 23 November 19947 on Aviation Infrastructure, and reference shall be made to the caution that must be exercised when overflying the zone.
-Art. 18
+To enable free natural development, the following are prohibited in the core zone:
 
-Buffer zone
+- a. leaving the paths and routes provided and bringing in animals, with the exception of dogs, which must be kept on a leash;
+- b. the use of any vehicle with exception of non-motorised vehicles on routes marked in accordance with Article 54*a* of the Road Signs Ordinance of 5 September 1979[^10];
+- c. the construction of buildings and installations as well as terrain modification;
+- d. use for agriculture or forestry;
+- e. fishing and hunting, with the exception of the regulation of stocks of game species in order to prevent significant damage caused by game;
+- f. the collection of rocks, minerals, fossils, plants and fungi as well as the trapping of animals.
 
-1 Within the buffer zone, for the maintenance and near-natural management of the
+<sup>2</sup> Derogations from the regulations in paragraph 1 are permitted, provided they are minor and are made for good cause.
 
-countryside and for its protection against detrimental intrusions:
-a.
+<sup>3</sup> The continued existence of existing buildings and installations is guaranteed. If an existing building or installation is not in the public interest, it must be removed when the opportunity arises. There is a public interest in particular if the existing building or installation has been made subject to a preservation order by the responsible authority.
 
-the ecological functions of the areas used for agriculture, the forest and the
-watercourses must be preserved and encouraged;
+###### Art. 24 Transition zone
 
-b.
+In the transition zone, to make it possible for nature to be experienced and to ensure that the transition zone fulfils its buffer function in relation to the core zone:
 
-use for the purposes of tourism and recreation must be organised in an ecological manner;
+- a. suitable measures must be taken for the environmental education of the visitors;
+- b. agricultural and forestry uses as well as new buildings and installations that prejudice the development of unspoiled habitats for indigenous animal and plant species are prohibited;
+- c. habitats for indigenous animal and plant species that are worthy of protection must be enhanced and linked;
+- d. access must be limited and the collection of rocks, minerals, fossils, plants and fungi as well as the trapping of animals must be restricted if this is required to protect indigenous animal and plant species.
 
-c.
+## Section 5 Long-Term Guarantee
 
-the landscapes and sites of local character must be preserved and as far as
-possible enhanced;
+###### Art. 25 Park authority
 
-d.
+<sup>1</sup> The park authority must have the legal form, organisation and financial resources that guarantee the establishment, operation and quality assurance of the park.
 
-the habitats of indigenous animal and plant species that are worthy of protection must be enhanced and linked;
+<sup>2</sup> Communes located within the perimeter of the park must be properly represented in the park authority.
 
-e.
+<sup>3</sup>
 
-in the case of new buildings, installations and uses, the character of the landscapes and sites of local character must be preserved and enhanced;
+In relation to the establishment and management of the park, the park authority must:
 
-f.
+- a. guarantee the participation of the local population;
+- b. enable the participation of interested businesses and organisations in the region.
 
-existing disturbances to the landscapes and sites of local character by buildings, installations or uses must be minimised or eliminated when the opportunity arises.
+###### Art. 26 Charter
 
-2 The sustainable use of the natural resources of the buffer zone must be encouraged.
+<sup>1</sup> The park authority and the communes concerned must, in consultation with the canton, draw up and implement a charter on park management and quality assurance.
 
-Section 3: Regional Nature Parks
-Art. 19
+<sup>2</sup>
 
-Area
+The charter shall regulate:
 
-1 The area of a regional natural park shall amount to at least 100 km2.
-2 It shall include the entire territory of the communes concerned. Derogation from
+- a. the maintenance of the natural, landscape and cultural values of the park;
+- b. the enhancement and development measures in the territory of the park;
+- c. the alignment of activities carried out by the communes and that affect land use with the requirements to be fulfilled by the park;
+- d. the investment planning for the provision of human and financial resources as well as the required infrastructure for park management and quality assurance.
 
-this principle is permitted if:
+<sup>3</sup> The charter must be concluded for a term of at least ten years.
 
-7
+###### Art. 27 Spatial planning safeguards and co-ordination of activities affecting land use
 
-6
+<sup>1</sup> The park must be marked on the structure plan approved in accordance with Article 11 paragraph 1 of the Spatial Planning Act of 22 June 1979[^11].
 
-a.
+<sup>2</sup>
 
-a large area that is delimited naturally is being incorporated into the area of a
-regional nature park;
+The authorities responsible for planning matters under the Spatial Planning Act of 22 June 1979 must:
 
-b.
+- a. adapt the land use plans in accordance with the Spatial Planning Act to the extent required by the guarantee of the fulfilment of park requirements;
+- b. publicise in an appropriate manner the regulations on the protection of core zones of national parks and nature discovery parks.
 
-the rural part of an extended agglomeration commune with urban residential
-character contributes to rounding off the area of a regional nature park.
+# Chapter 4 Research and Cooperation between Parks
 
-SR 748.131.1
+###### Art. 28
 
-451.36
+<sup>1</sup> The FOEN, together with the park authorities, the cantons concerned and institutions responsible for the promotion of research shall ensure the coordination of research on parks, where such research relates to several parks. It may issue recommendations on research in parks.
 
-Parks Ordinance
+<sup>2</sup> It shall ensure cooperation and knowledge transfer among parks and with parks abroad. It may delegate these tasks to an umbrella organisation for Swiss Parks.[^12]
 
-Art. 20
+# Chapter 5 Final Provisions
 
-Preservation and enhancement of nature and landscape
+###### Art. 29 Implementation
 
-In a regional natural park, in order to preserve and enhance the quality of nature and
-the landscape:
-a.
+<sup>1</sup> The FOEN shall be the federal office responsible for parks of national importance.
 
-the diversity of the indigenous animal and plant species, the types of habitat
-as well as the landscapes and sites of local character must be preserved and
-as far as possible enhanced;
+<sup>2</sup> It shall implement this Ordinance.
 
-b.
+<sup>3</sup> While fulfilling its tasks, it shall work in close cooperation in particular with the federal agencies responsible for agriculture, spatial development, regional policy, infrastructure facilities, national defence, sport, cultural heritage and preservation of historic monuments as well as with the cantons.
 
-the habitats of indigenous animal and plant species that are worthy of protection must be enhanced and linked;
+<sup>4</sup> It shall ensure the protection under trademark law of park label and the product label in accordance with the Trademark Protection Act of 28 August 1992[^13], the control of the exploitation of the park label and of the product label as well as their publication.
 
-c.
+<sup>5</sup> After consulting the cantons, it shall issue guidelines on the award and exploitation of the park label and the product label as well as on the granting of global financial aid. It shall issue the guidelines on the award and exploitation of the product label in agreement with the Federal Office for Agriculture and the State Secretariat for Economic Affairs.
 
-in the case of new buildings, installations and uses, the character of the landscapes and sites of local character must be preserved and enhanced;
+###### Art. 30 Transitional provision
 
-d.
+The requirement contained in Article 27 paragraph 1 is regarded as fulfilled if the canton submits the amendment to the cantonal structure plan to the federal office concerned for approval by 31 December 2009.
 
-existing impairments to the landscapes and sites of local character by buildings, installations or uses must be minimised or eliminated when the opportunity arises.
-
-Art. 21
-
-Encouraging sustainable business activities
-
-In regional nature parks, in order to encourage sustainable business activities, the
-following shall be required in particular:
-a.
-
-the use of local natural resources in an environmentally sound manner;
-
-b.
-
-the strengthening of regional production and of the marketing of products
-produced in the park;
-
-c.
-
-the encouraging of services directed towards near-natural tourism and environmental education;
-
-d.
-
-support for the use of environmentally sound technologies.
-
-Section 4: Nature Discovery Parks
-Art. 22
-
-Area and location
-
-1 The area of the core zone of a nature discovery park shall amount to at least 4 km2.
-2 The core zone may be composed of unconnected sub-areas provided:
-
-a.
-
-the total surface area of the core zone exceeds the minimum area in terms of
-paragraph 1 by at least 10 per cent; and
-
-b.
-
-free natural development is guaranteed.
-
-3 The transition zone shall, as far as possible, surround the core zone completely. It
-
-shall have an area that is in appropriate proportion to the area of the core zone.
-4 A nature discovery park shall be located within a maximum radius of 20 kilometres
-
-from the centre of an agglomeration and at a similar elevation.
-5 It shall be easily accessible using public transport.
-
-7
-
-451.36
-
-Protection of Nature and Cultural Heritage
-
-Art. 23
-
-Core zone
-
-1 To enable free natural development, the following are prohibited in the core zone:
-
-a.
-
-leaving the paths and routes provided and bringing in animals, with the exception of dogs, which must be kept on a leash;
-
-b.
-
-the use of any vehicle with exception of non-motorised vehicles on routes
-marked in accordance with Article 54a of the Road Signs Ordinance of 5
-September 19798;
-
-c.
-
-the construction of buildings and installations as well as terrain modification;
-
-d.
-
-use for agriculture or forestry;
-
-e.
-
-fishing and hunting, with the exception of the regulation of stocks of game
-species in order to prevent significant damage caused by game;
-
-f.
-
-the collection of rocks, minerals, fossils, plants and fungi as well as the trapping of animals.
-
-2 Derogations from the regulations in paragraph 1 are permitted, provided they are
-
-minor and are made for good cause.
-3 The continued existence of existing buildings and installations is guaranteed. If an
-
-existing building or installation is not in the public interest, it must be removed when
-the opportunity arises. There is a public interest in particular if the existing building
-or installation has been made subject to a preservation order by the responsible
-authority.
-Art. 24
-
-Transition zone
-
-In the transition zone, to make it possible for nature to be experienced and to ensure
-that the transition zone fulfils its buffer function in relation to the core zone:
-
-8
-
-8
-
-a.
-
-suitable measures must be taken for the environmental education of the visitors;
-
-b.
-
-agricultural and forestry uses as well as new buildings and installations that
-prejudice the development of unspoiled habitats for indigenous animal and
-plant species are prohibited;
-
-c.
-
-habitats for indigenous animal and plant species that are worthy of protection must be enhanced and linked;
-
-d.
-
-access must be limited and the collection of rocks, minerals, fossils, plants
-and fungi as well as the trapping of animals must be restricted if this is required to protect indigenous animal and plant species.
-
-SR 741.21
-
-451.36
-
-Parks Ordinance
-
-Section 5: Long-Term Guarantee
-Art. 25
-
-Park authority
-
-1 The park authority must have the legal form, organisation and financial resources
-
-that guarantee the establishment, operation and quality assurance of the park.
-2 Communes located within the perimeter of the park must be properly represented
-
-in the park authority.
-3 In relation to the establishment and management of the park, the park authority
-
-must:
-a.
-
-guarantee the participation of the local population;
-
-b.
-
-enable the participation of interested businesses and organisations in the region.
-
-Art. 26
-
-Charter
-
-1 The park authority and the communes concerned must, in consultation with the
-
-canton, draw up and implement a charter on park management and quality assurance.
-2 The charter shall regulate:
-
-a.
-
-the maintenance of the natural, landscape and cultural values of the park;
-
-b.
-
-the enhancement and development measures in the territory of the park;
-
-c.
-
-the alignment of activities carried out by the communes and that affect land
-use with the requirements to be fulfilled by the park;
-
-d.
-
-the investment planning for the provision of human and financial resources
-as well as the required infrastructure for park management and quality assurance.
-
-3 The charter must be concluded for a term of at least ten years.
-
-Art. 27
-
-Spatial planning safeguards and co-ordination of activities affecting
-land use
-
-1 The park must be marked on the structure plan approved in accordance with Arti-
-
-cle 11 paragraph 1 of the Spatial Planning Act of 22 June 19799.
-2 The authorities responsible for planning matters under the Spatial Planning Act of
-
-22 June 1979 must:
-
-9
-
-a.
-
-adapt the land use plans in accordance with the Spatial Planning Act to the
-extent required by the guarantee of the fulfilment of park requirements;
-
-b.
-
-publicise in an appropriate manner the regulations on the protection of core
-zones of national parks and nature discovery parks.
-
-SR 700
-
-9
-
-451.36
-
-Protection of Nature and Cultural Heritage
-
-Chapter 4: Research and Cooperation between Parks
-Art. 28
-1 The FOEN, together with the park authorities, the cantons concerned and institu-
-
-tions responsible for the promotion of research shall ensure the coordination of
-research on parks, where such research relates to several parks. It may issue recommendations on research in parks.
-2 It shall ensure cooperation and knowledge transfer among parks and with parks
-
-abroad.
-
-Chapter 5: Final Provisions
-Art. 29
-
-Implementation
-
-1 The FOEN shall be the federal office responsible for parks of national importance.
-2 It shall implement this Ordinance.
-3 While fulfilling its tasks, it shall work in close cooperation in particular with the
-
-federal agencies responsible for agriculture, spatial development, regional policy,
-infrastructure facilities, national defence, sport, cultural heritage and preservation of
-historic monuments as well as with the cantons.
-4 It shall ensure the protection under trademark law of park label and the product
-
-label in accordance with the Trademark Protection Act of 28 August 199210, the
-control of the exploitation of the park label and of the product label as well as their
-publication.
-5 After consulting the cantons, it shall issue guidelines on the award and exploitation
-
-of the park label and the product label as well as on the granting of global financial
-aid. It shall issue the guidelines on the award and exploitation of the product label in
-agreement with the Federal Office for Agriculture and the State Secretariat for
-Economic Affairs.
-Art. 30
-
-Transitional provision
-
-The requirement contained in Article 27 paragraph 1 is regarded as fulfilled if the
-canton submits the amendment to the cantonal structure plan to the federal office
-concerned for approval by 31 December 2009.
-Art. 31
-
-Commencement
+###### Art. 31 Commencement
 
 This Ordinance comes into force on 1 December 2007.
 
-10
-
-10
-
-SR 232.11
+[^1]: SR 451
+[^2]: Amended by No I 25 of the O of 7 Nov. 2007 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^3]: SR 451.1
+[^4]: SR 946.512
+[^5]: Inserted by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 959).
+[^6]: Amended by Annex No 1 of the Off-Airport Landing Ordinance of 14 May 2014, in force since 1 Sept. 2014 (AS 2014 1339).
+[^7]: SR 748.132.3
+[^8]: Inserted by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 959).
+[^9]: Repealed by No I of the O of 21 Feb. 2018, with effect from 1 April 2018 (AS 2018 959).
+[^10]: SR 741.21
+[^11]: SR 700
+[^12]: Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 959).
+[^13]: SR 232.11
