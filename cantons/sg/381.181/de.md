@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/181116/de"
+version: "2018-04-01"
+source: "https://www.lexfind.ch/tolv/181121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Februar 2018)
+vom 20. Dezember 2011 (Stand 1. April 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-gestützt auf Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des Bundesgesetzes über
-die Krankenversicherung vom 18. März 19941
+gestützt auf Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des Bundesgesetzes
+über die Krankenversicherung vom 18. März 19941
 als Beschluss: 2
 Art. 1
 
@@ -40,9 +40,8 @@ Krankenversicherung vom 3. Juli 20023 über alle Pflegestufen nach Art. 7a Abs. 
 der Krankenpflege-Leistungsverordnung vom 29. September 19954 zu erbringen.
 1
 
-Die beauftragten Leistungserbringer können zusätzlich Leistungen der Akut- und
-Übergangspflege nach Art. 7 Abs. 3 der Krankenpflege-Leistungsverordnung vom
-29. September 19955 erbringen.
+Die beauftragten Leistungserbringer können zusätzlich Leistungen der Akutund Übergangspflege nach Art. 7 Abs. 3 der Krankenpflege-Leistungsverordnung
+vom 29. September 19955 erbringen.
 2
 
 Art. 3
@@ -104,9 +103,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -128,6 +129,7 @@ nGS-Fundstelle
 2017-048
 2017-065
 2018-023
+2018-035
 
 Erlassdatum
 20.12.2011
@@ -140,6 +142,7 @@ Erlassdatum
 20.06.2017
 12.09.2017
 12.12.2017
+06.03.2018
 
 Vollzugsbeginn
 01.01.2012
@@ -152,9 +155,11 @@ Vollzugsbeginn
 01.07.2017
 01.10.2017
 01.02.2018
+01.04.2018
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -176,6 +181,7 @@ nGS-Fundstelle
 2017-048
 2017-065
 2018-023
+2018-035
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -189,6 +195,7 @@ Erlassdatum
 20.06.2017
 12.09.2017
 12.12.2017
+06.03.2018
 
 Vollzugsbeginn
 01.01.2012
@@ -201,9 +208,11 @@ Vollzugsbeginn
 01.07.2017
 01.10.2017
 01.02.2018
+01.04.2018
 
 Bestimmung
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -227,7 +236,7 @@ Name der Einrichtung
 
 1 Wahlkreis St.Gallen
 1.011
-Alters- und Pflegeheim Wiborada
+Wohn- und Pflegezentrum Wiborada
 1.02
 Senioren- und Spitex-Zentrum
 1.03
@@ -258,21 +267,21 @@ Alterszentrum am Schäflisberg
 Betagtenheim Halden
 1.16
 Evang. Pflegeheim Bruggen
-1.17
+1.171
 Evang. Pflegeheim Heiligkreuz
-1.181
+1.185
 GHG Marthaheim
-1.195
+1.196
 Josefshaus Pflege- und Betagtenheim
 1.20
 Kursana Residenz
 1.214
 obvita Wohnen im Seniorenalter
-1.226
+1.221
 Pflegeheim St.Otmar
 1.23
 Riederenholz, Wohnheim für Betagte
-1.246
+1.247
 Verein Altersheime Sömmerli
 1.25
 Wienerberg Wohn- und Pflegehaus
@@ -283,6 +292,7 @@ Wienerberg Wohn- und Pflegehaus
 4
 5
 6
+7
 
 Standort
 
@@ -330,20 +340,21 @@ St.Gallen
 108
 63
 92
-82
+100
 42
 70
 64
 60
-85
+93
 25
 117
 63
 
-Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
+Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch VII. Nachtrag vom 5. April 2016, nGS 2016-066.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
+Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 
@@ -382,8 +393,8 @@ Plätze
 Regionales Pflegeheim Sonnhalden
 2.024
 «la vita» Seniorenzentrum
-2.03
-Alters- und Pflegeheim Horn
+2.035
+Seniorenzentrum Horn
 2.04
 Altersheim der Stadt Rorschach
 2.05
@@ -431,13 +442,13 @@ Thal
 3 Wahlkreis Rheintal
 3.01
 Alters- und Betreuungsheim Forst
-3.025
+3.026
 Haus Viva, Wohnen im Alter
-3.036
+3.037
 Haus Sonnengarten
 3.04
 Alters- und Pflegeheim Hof Haslach
-3.057
+3.058
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
@@ -447,7 +458,7 @@ Alters- und Pflegeheim Rheinauen
 Altersheim Feldhof
 3.09
 Altersheim Geserhus Rebstein-Marbach
-3.106
+3.107
 Alterswohnsitz Salvia
 
 Altstätten
@@ -479,11 +490,13 @@ Rebstein
 5
 6
 7
+8
 
 Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
+Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
@@ -635,6 +648,14 @@ Name der Einrichtung
 
 Standort
 
+5.131
+
+Tertianum Blumenaupark
+
+Unterterzen
+
+60
+
 Plätze
 
 6 Wahlkreis See-Gaster
@@ -642,10 +663,10 @@ Plätze
 Alters- und Pflegeheim Aeschen
 6.02
 Altersheim Tschächli
-6.03 1
+6.03 2
 Pension Mürtschen
-6.04
-Alters- und Pflegeheim Haldrain
+6.043
+…
 6.05
 Alters- und Pflegeheim Schönau
 6.06
@@ -659,31 +680,31 @@ strasse
 RaJoVita Pflegezentrum Bühl
 6.10
 RaJoVita Pflegezentrum Meienberg
-6.112
-Alters- und Pflegeheim Bellevue AG
+6.113
+…
 6.12
 Pflegeheim Harder
 6.13
 Alters- und Pflegezentrum Kreuzstift
-6.143
+6.144
 Pension Obersee
-6.151
+6.152
 Altersheim Berg
 6.16
 Altersheim Städtli
 6.17
 Pflegezentrum Linthgebiet
 6.183
-Wohn- und Pflegezentrum Wismetpark
+Tertianum Wismetpark
 6.19
 Alters- und Pflegeheim St.Josef
-6.204
+6.205
 Tertianum Park Ramendingen
 
 Amden
 Benken
 Eschenbach
-Gommiswald
+…
 Kaltbrunn
 Rapperswil-Jona
 Rapperswil-Jona
@@ -691,7 +712,7 @@ Rapperswil-Jona
 22
 29
 50
-26
+…
 44
 41
 8
@@ -699,7 +720,7 @@ Rapperswil-Jona
 Rapperswil-Jona
 Rapperswil-Jona
 Rapperswil-Jona
-Rieden
+…
 Rieden
 Schänis
 Schmerikon
@@ -713,10 +734,10 @@ Gommiswald
 8
 70
 69
-4
+…
 12
 69
-46
+57
 32
 32
 75
@@ -725,66 +746,69 @@ Gommiswald
 60
 
 7 Wahlkreis Toggenburg
-7.015
+7.016
 Im Horb, Wohnen im Alter
-7.023
+7.027
 Alters- und Pflegeheim
 7.03
 Seniorenzentrum Solino
 7.04
 Alters- und Pflegeheime Ebnat-Kappel
-7.05
-Perlavita Rosenau
 
 Alt St.Johann
 Brunnadern
 Bütschwil
 Ebnat-Kappel
-Kirchberg
 
 35
 68
 103
 117
-71
 
 1
 2
 3
 4
 5
+6
+7
 
+Eingefügt durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
-Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 
 381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
+
+Plätze
 
 Name der Einrichtung
 
 Standort
 
 7.06
-7.071
-7.08 2
-7.09 3
-7.10 4
+7.072
+7.08 3
+7.09 4
+7.10 5
 
+Tertianum Rosenau
 Sonnegrund, Haus für Betagte
 Pflegeheim Rosengarten
 …
 Alters- und Pflegeheim Hofwis
 Alterszentrum Churfirsten
 
-7.115
+7.116
 7.12
-7.136
-7.141
-7.157
+7.137
+7.142
+7.158
 
 …
 Dorfplatz Pflege und Kur für Betagte
@@ -792,6 +816,7 @@ Dorfplatz Pflege und Kur für Betagte
 Alters- und Pflegeheim Risi
 Tertianum Krone
 
+Kirchberg
 Kirchberg
 Lichtensteig
 …
@@ -840,33 +865,34 @@ Wil
 88
 15
 
+7.051
+
 8 Wahlkreis Wil
-8.01
-Wohn- und Pflegeheime Steinegg und
-Feldegg
+8.011
+Tertianum Steinegg und Feldegg
 8.02
 Wohn- und Pflegeheim Flawil
-8.038
+8.039
 Seniorenzentrum Uzwil, Sonnmatt
-8.048
+8.049
 Seniorenzentrum Uzwil, Marienfried
-8.051
+8.052
 Betreuungs- und Pflegezentrum
 Wolfgang
-8.06
-Wohn- und Pflegeheim Christa
-8.071
+8.061
+Tertianum Christa
+8.072
 Alters- und Pflegeheim Rosengarten,
 Thurvita AG
 8.08
 Dörfli Seniorenwohnsitz AG
-8.091
+8.092
 Alterszentrum Sonnenhof, Thurvita AG
-8.101
+8.102
 Pflegezentrum Fürstenau, Thurvita AG
-8.119
-Pflegeheim Eggfeld
-8.121
+8.111
+Spezialwohnheim Eggfeld
+8.122
 Pflegewohnung Flurhofstrasse,
 Thurvita AG
 1
@@ -879,18 +905,17 @@ Thurvita AG
 8
 9
 
+Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
-Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48-62.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
-Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48-62.
 
-Plätze
-
+71
 80
 20
 …
