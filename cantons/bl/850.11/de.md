@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2017-04-08"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/2148/show_as_json"
+version: "2018-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/2167/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 08.04.2017)
+Vom 25.09.2001 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -324,6 +324,10 @@ beschliesst:
 
 <sup>7</sup> Im Rahmen der Rückerstattungsüberprüfung gilt die Mitwirkungspflicht der unterstützten Person gemäss § 11 Absatz 2 SHG sinngemäss. \*
 
+<sup>8</sup> Es kommt das im Zeitpunkt der Überprüfung geltende Recht zur Anwendung. Ausgeschlossen sind Rückforderungen, die nach Massgabe des bis Ende 2015 geltenden Rechts bereits verjährt waren. \*
+
+<sup>9</sup> Die Rückerstattung kann auch mit einer Vereinbarung erfolgen. \*
+
 ###### § 24a \* Aufwandsentschädigung (§ 33 Abs. 4 SHG) \*
 
 <sup>1</sup> Der Tarif nach Zeitaufwand beträgt CHF 90 pro Stunde. \*
@@ -624,6 +628,8 @@ GS 34.0262
 | 10.01.2017 | 08.04.2017 | § 30 Abs. 1 | geändert | GS 2017.002 |
 | 10.01.2017 | 08.04.2017 | § 30 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.002 |
 | 10.01.2017 | 08.04.2017 | § 31 Abs. 1 | geändert | GS 2017.002 |
+| 20.03.2018 | 01.04.2018 | § 24 Abs. 8 | eingefügt | GS 2018.022 |
+| 20.03.2018 | 01.04.2018 | § 24 Abs. 9 | eingefügt | GS 2018.022 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -731,6 +737,8 @@ GS 34.0262
 | § 24 Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 24 Abs. 6 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 24 Abs. 7 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 24 Abs. 8 | 20.03.2018 | 01.04.2018 | eingefügt | GS 2018.022 |
+| § 24 Abs. 9 | 20.03.2018 | 01.04.2018 | eingefügt | GS 2018.022 |
 | § 24a | 18.10.2005 | 01.01.2006 | eingefügt | GS 35.708 |
 | § 24a | 24.11.2015 | 01.01.2016 | Titel geändert | GS 2015.072 |
 | § 24a Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
