@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2018-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180324-fr-pdf-a.pdf"
+version: "2018-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 24 mars 2018)
+du 21 novembre 2016 (Etat le 4 avril 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -31,9 +31,9 @@ But et objet
 
 Suisse.
 2 Elle réglemente l’importation de volailles vivantes, de poussins d’un jour, d’œufs à
+
 couver, de viande de volaille et d’œufs de table en provenance de certains États
 membres de l’Union européenne (UE).3
-
 Art. 24
 
 Importation de volailles vivantes, de poussins d’un jour et d’œufs
@@ -312,6 +312,7 @@ Annexe18
 
 États membres de l’UE concernés
 
+Allemagne
 Bulgarie
 Italie
 Pays-Bas
@@ -334,28 +335,20 @@ Décision d’exécution (UE) 2017/247 de la Commission du
 9 février 2017 concernant des mesures de protection motivées par
 l’apparition de foyers d’influenza aviaire hautement pathogène dans
 certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
-dernier lieu par la décision d’exécution (UE) 2018/418, JO L 75
-du 19.3.2018, p. 27.
+dernier lieu par la décision d’exécution (UE) 2018/510, JO L 83
+du 27.3.2018, p. 16.
 
-Dans son annexe, la décision d’exécution (UE) 2017/247 liste les zones de protection, zones de surveillance et les autres zones réglementées comme suit:
-Partie A
-
-Zones de protection
-
-Partie B
-
-Zones de surveillance
-
-Partie C
-
-Autres zones réglementées
-
+Dans son annexe, la décision d’exécution (UE) 2017/247 énumère les zones de
+protection, les zones de surveillance et les autres zones réglementées comme suit:
+Partie A Zones de protection
+Partie B Zones de surveillance
+Partie C Autres zones réglementées
 Pour le moment, aucun des États membres n’a d’autres zones réglementées.
 
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 mars 2018, en vigueur depuis le
-24 mars 2018 (RO 2018 1179).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 29 mars 2018, en vigueur depuis le
+4 avr. 2018 (RO 2018 1227).
 
 5
 
