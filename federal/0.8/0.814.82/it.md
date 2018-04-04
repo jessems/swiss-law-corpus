@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170908/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170908-it-pdf-a.pdf"
+version: "2018-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20180405/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20180405-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 25 maggio 2017
 Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 8 settembre 2017)
+(Stato 5 aprile 2018)
 
 Le parti della presente convenzione,
 riconoscendo che il mercurio è una sostanza chimica che suscita preoccupazioni a
@@ -2287,7 +2287,7 @@ delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
 Mercurio. Conv. di Minamata
 
-Campo d’applicazione dell’8 settembre 20176
+Campo d’applicazione del 5 aprile 20186
 Stati partecipanti
 
 Ratifica
@@ -2296,7 +2296,9 @@ Adesione (A)
 Afghanistan
 Antigua e Barbuda
 Argentina*
+Armenia*
 Austria*
+Belgio
 Benin
 Bolivia
 Botswana
@@ -2311,7 +2313,9 @@ Hong Kong
 Macao
 Costa Rica
 Croazia
+Cuba*
 Danimarca a
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
@@ -2328,15 +2332,13 @@ Gibuti
 Giordania
 Guinea
 Guyana
-Honduras
-Indonesia
-Iran*
-Kiribati
 
 2 maggio
 23 settembre
 25 settembre
+13 dicembre
 12 giugno
+26 febbraio
 7 novembre
 26 gennaio
 3 giugno
@@ -2351,7 +2353,9 @@ Kiribati
 31 agosto
 19 gennaio
 25 settembre
+30 gennaio
 18 maggio
+20 marzo
 29 luglio
 20 giugno
 27 aprile
@@ -2368,10 +2372,6 @@ Kiribati
 12 novembre
 21 ottobre
 24 settembre
-22 marzo
-22 settembre
-16 giugno
-28 luglio
 
 6
 
@@ -2381,6 +2381,8 @@ Entrata in vigore
 2016 A
 2017
 2017
+2017
+2018
 2016
 2016
 2016 A
@@ -2395,7 +2397,9 @@ Entrata in vigore
 2016
 2017
 2017
+2018 A
 2017
+2018
 2016
 2017 A
 2015
@@ -2412,15 +2416,13 @@ Entrata in vigore
 2015
 2014
 2014
-2017
-2017
-2017
-2017 A
 
 16 agosto
 16 agosto
 24 dicembre
+13 marzo
 10 settembre
+27 maggio
 16 agosto
 16 agosto
 16 agosto
@@ -2435,7 +2437,9 @@ Entrata in vigore
 16 agosto
 16 agosto
 24 dicembre
+30 aprile
 16 agosto
+18 giugno
 16 agosto
 18 settembre
 16 agosto
@@ -2452,14 +2456,13 @@ Entrata in vigore
 16 agosto
 16 agosto
 16 agosto
-16 agosto
-21 dicembre
-14 settembre
-26 ottobre
 
 2017
 2017
 2017
+2018
+2017
+2018
 2017
 2017
 2017
@@ -2474,12 +2477,9 @@ Entrata in vigore
 2017
 2017
 2017
+2018
 2017
-2017
-2017
-2017
-2017
-2017
+2018
 2017
 2017
 2017
@@ -2497,7 +2497,7 @@ Entrata in vigore
 2017
 2017
 
-RU 2017 3917 5133.
+RU 2017 3917 5133 e 2018 1353.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -2514,11 +2514,17 @@ Adesione (A)
 
 Entrata in vigore
 
+Honduras
+Indonesia
+Iran*
+Kiribati
 Kuwait
 Laos
 Lesotho
 Lettonia
+Libano
 Liechtenstein
+Lituania
 Lussemburgo
 Madagascar
 Mali
@@ -2532,11 +2538,13 @@ Mongolia
 Namibia*
 Nicaragua
 Niger
+Nigeria
 Norvegia*
 Paesi Bassi* b
 Palau
 Panama
 Perù*
+Regno Unito
 Romania
 Ruanda
 Saint Kitts e Nevis
@@ -2551,21 +2559,24 @@ Slovenia
 Sri Lanka
 Stati Uniti*
 Svezia
-Svizzera
-Swaziland
-Thailandia*
-Togo
-Ungheria
-Unione europea*
-Uruguay
-Vietnam
 
+22 marzo
+2017
+22 settembre 2017
+16 giugno
+2017
+28 luglio
+2017 A
 3 dicembre 2015
 21 settembre 2017 A
 12 novembre 2014 A
 20 giugno
 2017
+13 ottobre
+2017 A
 1° febbraio 2017 A
+15 gennaio
+2018
 21 settembre 2017
 13 maggio
 2015
@@ -2586,6 +2597,7 @@ Vietnam
 2014
 9 giugno
 2017
+1° febbraio 2018
 12 maggio
 2017
 18 maggio
@@ -2595,6 +2607,8 @@ Vietnam
 29 settembre 2015
 21 gennaio
 2016
+23 marzo
+2018
 18 maggio
 2017
 29 giugno
@@ -2619,26 +2633,18 @@ Vietnam
 6 novembre 2013
 18 maggio
 2017
-25 maggio
-2016
-21 settembre 2016 A
-22 giugno
-2017 A
-3 febbraio
-2017
-18 maggio
-2017
-18 maggio
-2017
-24 settembre 2014
-23 giugno
-2017
 
+16 agosto
+21 dicembre
+14 settembre
+26 ottobre
 16 agosto
 20 dicembre
 16 agosto
 18 settembre
+11 gennaio
 16 agosto
+15 aprile
 20 dicembre
 16 agosto
 16 agosto
@@ -2652,11 +2658,13 @@ Vietnam
 5 dicembre
 16 agosto
 7 settembre
+2 maggio
 16 agosto
 16 agosto
 19 settembre
 16 agosto
 16 agosto
+21 giugno
 16 agosto
 27 settembre
 22 agosto
@@ -2671,14 +2679,6 @@ Vietnam
 17 settembre
 16 agosto
 16 agosto
-16 agosto
-16 agosto
-20 settembre
-16 agosto
-16 agosto
-16 agosto
-16 agosto
-21 settembre
 
 44
 
@@ -2690,6 +2690,9 @@ Vietnam
 2017
 2017
 2017
+2018
+2017
+2018
 2017
 2017
 2017
@@ -2703,16 +2706,13 @@ Vietnam
 2017
 2017
 2017
+2018
 2017
 2017
 2017
 2017
 2017
-2017
-2017
-2017
-2017
-2017
+2018
 2017
 2017
 2017
@@ -2737,16 +2737,56 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svizzera
+Swaziland
+Thailandia*
+Togo
+Ungheria
+Unione europea*
+Uruguay
+Vietnam
 Zambia
 
+25 maggio
+21 settembre
+22 giugno
+3 febbraio
+18 maggio
+18 maggio
+24 settembre
+23 giugno
 11 marzo
 
 Entrata in vigore
 
 2016
+2016 A
+2017 A
+2017
+2017
+2017
+2014
+2017
+2016
 
 16 agosto
+16 agosto
+20 settembre
+16 agosto
+16 agosto
+16 agosto
+16 agosto
+21 settembre
+16 agosto
 
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
 2017
 
 * Riserve e dichiarazioni
