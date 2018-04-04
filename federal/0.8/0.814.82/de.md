@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170908/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170908-de-pdf-a.pdf"
+version: "2018-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20180405/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20180405-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2017
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 8. September 2017)
+(Stand am 5. April 2018)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Quecksilber aufgrund seines weiträumigen Transports in der
@@ -2294,7 +2294,7 @@ alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
 Quecksilber. Übereink. von Minamata
 
-Geltungsbereich am 8. September 20178
+Geltungsbereich am 5. April 20188
 Vertragsstaaten
 
 Ratifikation
@@ -2305,7 +2305,9 @@ Inkrafttreten
 Afghanistan
 Antigua und Barbuda
 Argentinien*
+Armenien*
 Benin
+Belgien
 Bolivien
 Botsuana
 Brasilien
@@ -2316,6 +2318,7 @@ Hongkong
 Macau
 Costa Rica
 Deutschland*
+Dominikanische Republik
 Dschibuti
 Dänemark a
 Ecuador
@@ -2338,15 +2341,16 @@ Jordanien
 Kanada*
 Kiribati
 Kroatien
-Kuwait
-Laos
-Lesotho
+Kuba*
 
 2. Mai
 2017 B
 23. September 2016 B
 25. September 2017
+13. Dezember 2017
 7. November 2016
+26. Februar
+2018
 26. Januar
 2016
 3. Juni
@@ -2366,6 +2370,8 @@ Lesotho
 19. Januar
 2017
 15. September 2017
+20. März
+2018
 23. September 2014
 18. Mai
 2017
@@ -2403,17 +2409,20 @@ Lesotho
 28. Juli
 2017 B
 25. September 2017
-3. Dezember 2015
-21. September 2017 B
-12. November 2014 B
+30. Januar
+2018 B
 
 16. August
 2017
 16. August
 2017
 24. Dezember 2017
+13. März
+2018
 16. August
 2017
+27. Mai
+2018
 16. August
 2017
 16. August
@@ -2432,6 +2441,8 @@ Lesotho
 16. August
 2017
 14. Dezember 2017
+18. Juni
+2018
 16. August
 2017
 16. August
@@ -2470,16 +2481,13 @@ Lesotho
 26. Oktober
 2017
 24. Dezember 2017
-16. August
-2017
-20. Dezember 2017
-16. August
-2017
+30. April
+2018
 
 8
 
-AS 2017 3917 5133. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 3917 5133, 2018 1353. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 47
 
@@ -2494,8 +2502,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kuwait
+Laos
+Lesotho
 Lettland
+Libanon
 Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Mali
@@ -2510,6 +2523,7 @@ Namibia*
 Nicaragua
 Niederlande* b
 Niger
+Nigeria
 Norwegen*
 Österreich*
 Palau
@@ -2533,17 +2547,18 @@ Swasiland
 Syrien
 Thailand*
 Togo
-Tschad
-Tschechische Republik*
-Ungarn
-Uruguay
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
 
+3. Dezember 2015
+21. September 2017 B
+12. November 2014 B
 20. Juni
 2017
+13. Oktober
+2017 B
 1. Februar
 2017 B
+15. Januar
+2018
 21. September 2017
 13. Mai
 2015
@@ -2566,6 +2581,8 @@ Vereinigte Staaten*
 2017
 9. Juni
 2017
+1. Februar
+2018
 12. Mai
 2017
 12. Juni
@@ -2607,19 +2624,19 @@ Vereinigte Staaten*
 2017 B
 3. Februar
 2017
-24. September 2015
-19. Juni
-2017
-18. Mai
-2017
-24. September 2014
-27. April
-2015
-6. November 2013
 
-18. September 2017
 16. August
 2017
+20. Dezember 2017
+16. August
+2017
+18. September 2017
+11. Januar
+2018
+16. August
+2017
+15. April
+2018
 20. Dezember 2017
 16. August
 2017
@@ -2643,6 +2660,8 @@ Vereinigte Staaten*
 16. August
 2017
 7. September 2017
+2. Mai
+2018
 16. August
 2017
 10. September 2017
@@ -2682,17 +2701,6 @@ Vereinigte Staaten*
 20. September 2017
 16. August
 2017
-16. August
-2017
-17. September 2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
 
 48
 
@@ -2705,14 +2713,44 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Vietnam
-
-23. Juni
-
 Inkrafttreten
 
+Tschad
+Tschechische Republik*
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Vereinigte Staaten*
+Vietnam
+
+24. September 2015
+19. Juni
+2017
+18. Mai
+2017
+24. September 2014
+27. April
+2015
+23. März
+2018
+6. November 2013
+23. Juni
 2017
 
+16. August
+2017
+17. September 2017
+16. August
+2017
+16. August
+2017
+16. August
+2017
+21. Juni
+2018
+16. August
+2017
 21. September 2017
 
 * Vorbehalte und Erklärungen.
