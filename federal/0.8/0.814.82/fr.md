@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170908/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170908-fr-pdf-a.pdf"
+version: "2018-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20180405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20180405-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 mai 2017
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 8 septembre 2017)
+(Etat le 5 avril 2018)
 
 Les Parties à la présente Convention,
 reconnaissant que le mercure est une substance chimique préoccupante à l’échelle
@@ -2377,7 +2377,7 @@ relevé de tous ses frais et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 8 septembre 20176
+Champ d’application le 5 avril 20186
 Etats parties
 
 Ratification
@@ -2387,7 +2387,9 @@ Afghanistan
 Allemagne*
 Antigua-et-Barbuda
 Argentine*
+Arménie*
 Autriche*
+Belgique
 Bolivie
 Botswana
 Brésil
@@ -2400,6 +2402,7 @@ Hong Kong
 Macao
 Costa Rica
 Croatie
+Cuba*
 Danemark a
 Djibouti
 El Salvador
@@ -2419,15 +2422,14 @@ Hongrie
 Indonésie
 Iran*
 Jamaïque*
-Japon
-Jordanie
-Kiribati
 
 2 mai
 15 septembre
 23 septembre
 25 septembre
+13 décembre
 12 juin
+26 février
 26 janvier
 3 juin
 8 août
@@ -2440,6 +2442,7 @@ Kiribati
 31 août
 19 janvier
 25 septembre
+30 janvier
 18 mai
 23 septembre
 20 juin
@@ -2459,9 +2462,6 @@ Kiribati
 22 septembre
 16 juin
 19 juillet
-2 février
-12 novembre
-28 juillet
 
 6
 
@@ -2474,6 +2474,8 @@ Entrée en vigueur
 2016 A
 2017
 2017
+2017
+2018
 2016
 2016 A
 2017
@@ -2486,6 +2488,7 @@ Entrée en vigueur
 2016
 2017
 2017
+2018 A
 2017
 2014
 2017 A
@@ -2505,15 +2508,14 @@ Entrée en vigueur
 2017
 2017
 2017
-2016
-2015
-2017 A
 
 16 août
 14 décembre
 16 août
 24 décembre
+13 mars
 10 septembre
+27 mai
 16 août
 16 août
 6 novembre
@@ -2526,6 +2528,7 @@ Entrée en vigueur
 16 août
 16 août
 24 décembre
+30 avril
 16 août
 16 août
 18 septembre
@@ -2545,14 +2548,14 @@ Entrée en vigueur
 21 décembre
 14 septembre
 17 octobre
-16 août
-16 août
-26 octobre
 
 2017
 2017
 2017
 2017
+2018
+2017
+2018
 2017
 2017
 2017
@@ -2565,10 +2568,7 @@ Entrée en vigueur
 2017
 2017
 2017
-2017
-2017
-2017
-2017
+2018
 2017
 2017
 2017
@@ -2589,7 +2589,7 @@ Entrée en vigueur
 2017
 2017
 
-RO 2017 3917 5133.
+RO 2017 3917 5133, 2018 1353.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2602,11 +2602,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Japon
+Jordanie
+Kiribati
 Koweït
 Laos
 Lesotho
 Lettonie
+Liban
 Liechtenstein
+Lituanie
 Luxembourg
 Madagascar
 Mali
@@ -2620,12 +2625,15 @@ Mongolie
 Namibie*
 Nicaragua
 Niger
+Nigéria
 Norvège*
 Palaos
 Panama
 Pays-Bas* b
+République dominicaine
 Pérou*
 Roumanie
+Royaume-Uni
 Rwanda
 République tchèque*
 Saint-Kitts-et-Nevis
@@ -2639,20 +2647,17 @@ Slovénie
 Sri Lanka
 Suisse
 Suède
-Swaziland
-Syrie
-Tchad
-Thaïlande*
-Togo
-Union européenne*
-Uruguay
-Vietnam
 
+2 février
+12 novembre
+28 juillet
 3 décembre
 21 septembre
 12 novembre
 20 juin
+13 octobre
 1er février
+15 janvier
 21 septembre
 13 mai
 27 mai
@@ -2666,12 +2671,15 @@ Vietnam
 6 septembre
 29 octobre
 9 juin
+1er février
 12 mai
 21 juin
 29 septembre
 18 mai
+20 mars
 21 janvier
 18 mai
+23 mars
 29 juin
 19 juin
 24 mai
@@ -2685,22 +2693,19 @@ Vietnam
 19 juin
 25 mai
 18 mai
-21 septembre
-26 juillet
-24 septembre
-22 juin
-3 février
-18 mai
-24 septembre
-23 juin
 
 Entrée en vigueur
 
+2016
+2015
+2017 A
 2015
 2017 A
 2014 A
 2017
 2017 A
+2017 A
+2018
 2017
 2015
 2016
@@ -2714,12 +2719,15 @@ Entrée en vigueur
 2017 A
 2014
 2017
+2018
 2017
 2017
 2015
 2017
+2018
 2016
 2017
+2018
 2017 A
 2017
 2017 A
@@ -2732,21 +2740,18 @@ Entrée en vigueur
 2017
 2017
 2016
-2017
-2016 A
-2017
-2015
-2017 A
-2017
-2017
-2014
 2017
 
+16 août
+16 août
+26 octobre
 16 août
 20 décembre
 16 août
 18 septembre
+11 janvier
 16 août
+15 avril
 20 décembre
 16 août
 16 août
@@ -2760,12 +2765,15 @@ Entrée en vigueur
 5 décembre
 16 août
 7 septembre
+2 mai
 16 août
 19 septembre
 16 août
 16 août
+18 juin
 16 août
 16 août
+21 juin
 27 septembre
 17 septembre
 22 août
@@ -2779,14 +2787,6 @@ Entrée en vigueur
 17 septembre
 16 août
 16 août
-16 août
-24 octobre
-16 août
-20 septembre
-16 août
-16 août
-16 août
-21 septembre
 
 2017
 2017
@@ -2795,6 +2795,9 @@ Entrée en vigueur
 2017
 2017
 2017
+2018
+2017
+2018
 2017
 2017
 2017
@@ -2808,18 +2811,15 @@ Entrée en vigueur
 2017
 2017
 2017
+2018
 2017
 2017
 2017
 2017
+2018
 2017
 2017
-2017
-2017
-2017
-2017
-2017
-2017
+2018
 2017
 2017
 2017
@@ -2844,16 +2844,56 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Swaziland
+Syrie
+Tchad
+Thaïlande*
+Togo
+Union européenne*
+Uruguay
+Vietnam
 Zambie
 
+21 septembre
+26 juillet
+24 septembre
+22 juin
+3 février
+18 mai
+24 septembre
+23 juin
 11 mars
 
 Entrée en vigueur
 
+2016 A
+2017
+2015
+2017 A
+2017
+2017
+2014
+2017
 2016
 
 16 août
+24 octobre
+16 août
+20 septembre
+16 août
+16 août
+16 août
+21 septembre
+16 août
 
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
 2017
 
 * Réserves et déclarations
