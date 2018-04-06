@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.31"
 title: "Règlement de l'enseignement secondaire II et tertiaire B"
 lang: "fr"
-version: "2017-08-29"
-source: "https://www.lexfind.ch/tolv/180410/fr"
+version: "2018-04-07"
+source: "https://www.lexfind.ch/tolv/180411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32006"
 format: "pdf"
 ---
@@ -579,7 +579,8 @@ Formation professionnelle initiale, voie plein temps
 1 En application de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, les élèves au bénéfice d'un contrat d'apprentissage, en filière plein temps, sont assurés auprès de la
 caisse nationale suisse d'assurance en cas d'accidents, contre les risques d'accidents professionnels et non professionnels, et de maladie professionnelle.
 2 La prime afférente aux accidents et maladies professionnels est entièrement à la charge de l'Etat.
-3 La prime afférente aux accidents non professionnels est à la charge de l'élève. Elle est facturée par l'école au début de chaque année scolaire.
+3 La prime afférente aux accidents non professionnels est à la charge de l'élève et est facturée par l'école. Le montant est calculé par l'assureur sur la base du revenu théorique fixé par
+l'ordonnance fédérale sur l'assurance-accidents, du 20 décembre 1982.(3)
 Formation professionnelle initiale, voie duale
 
 4 Les élèves au bénéfice d'un contrat d'apprentissage, voie duale, sont assurés contre les risques d'accidents professionnels et non professionnels, et de maladie professionnelle,
@@ -587,7 +588,7 @@ conformément aux prescriptions de la loi fédérale sur l'assurance-accidents, 
 Autres filières
 
 5 Pour tous les autres élèves inscrits dans une formation du degré secondaire II ou tertiaire B, les prescriptions concernant l’assurance-accidents sont fixées par le règlement
-concernant les prestations aux élèves et étudiants victimes d’accidents, du 28 janvier 1969.
+concernant les prestations aux élèves victimes d’accidents, du 28 mars 2018. (3)
 Art. 59 Fournitures et matériel scolaire
 1 Les dispositions communes aux établissements d'une même filière listent les fournitures et le matériel prêtés aux élèves.
 2 Un dépôt de garantie peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaires mis à disposition des élèves.
@@ -636,8 +637,8 @@ cantonal;
 e) les écoles supérieures;
 f) les formations complémentaires à un titre du degré secondaire II. (2)
 2 Le service de l'accueil du degré secondaire II et le centre de la transition professionnelle font également l'objet d'un règlement ad hoc du Conseil d'Etat.
-Art. 67 Dispositions communes aux établissements d’une même filière
 
+Art. 67 Dispositions communes aux établissements d’une même filière
 1 Des dispositions communes aux établissements dispensant l’enseignement d’une même filière, approuvées par la direction générale de l’enseignement secondaire II, complètent le
 règlement de formation ou d’études.
 2 Les dispositions communes sont publiées.
@@ -680,8 +681,13 @@ Entrée en vigueur
 29.08.2016
 28.08.2017
 
-Modification :
+28.03.2018
+
+07.04.2018
+
+Modifications :
 1. n.t. : 34/2
 2. n. : 22A, 22B, 22C, 22D, 22E, 22F, 22G, 22H;
 n.t. : 1/g, 22, 28/4, 66/1f;
 a. : 23
+3. n.t. : 58/3, 58/5
