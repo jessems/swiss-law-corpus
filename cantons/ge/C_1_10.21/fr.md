@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2018-02-14"
-source: "https://www.lexfind.ch/tolv/174885/fr"
+version: "2018-04-07"
+source: "https://www.lexfind.ch/tolv/174887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -372,7 +372,7 @@ Section 5 Assurances et réparation de dommages causés par les enfants
 Art. 33 Assurances
 1 Les enfants domiciliés dans le canton et qui fréquentent l’enseignement primaire doivent être assurés pour les soins en cas de maladie auprès d’un assureur autorisé par l’office
 fédéral des assurances sociales à pratiquer l’assurance-maladie sociale, conformément à la loi fédérale sur l’assurance-maladie, du 18 mars 1994.(7)
-2 Les prescriptions concernant l’assurance-accidents des élèves sont fixées par le règlement fixant les prestations aux élèves et étudiants victimes d’accidents, du 28 janvier 1969.
+2 Les prescriptions concernant l’assurance-accidents des élèves sont fixées par le règlement concernant les prestations aux élèves victimes d’accidents, du 28 mars 2018. (37)
 Art. 34 Responsabilité civile des parents
 1 Les parents peuvent être responsables du dommage que cause leur enfant dans le cadre de l’école.
 2 Leur responsabilité peut être engagée, en particulier lorsque les enfants commettent des dégâts aux locaux, au matériel et aux fournitures scolaires ou lorsqu’ils détériorent, égarent
@@ -703,7 +703,7 @@ Locaux et mobiliers scolaires
 
 b) elles mettent à disposition les locaux et le mobilier scolaires nécessaires à l'enseignement primaire selon les indications fournies par les directeurs d'établissement scolaire
 (division régulière) ou les directeurs de la scolarité spécialisée et de l'intégration et en conformité avec le règlement relatif à la construction, à la rénovation et à la transformation
-des locaux scolaires de l'enseignement primaire, du 28 juin 1989; (32)
+des locaux de l'enseignement primaire régulier et spécialisé, du 23 mai 2018;(38)
 Entretien et énergie
 
 c) elles entretiennent notamment les terrains, les bâtiments, le mobilier et les installations fixes nécessaires à l’enseignement et aux activités parascolaires. Elles en assument
@@ -854,6 +854,7 @@ a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 35. n.t. : 12B
 36. n. : (d. : 23 >> 23A) 23, ( d. : 75 >> 74) 75;
 n.t. : 23A (note)
+37. n.t. : 33/2
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
@@ -867,3 +868,4 @@ n.t. : 23A (note)
 26.04.2017 03.05.2017
 14.06.2017 21.06.2017
 07.02.2018 14.02.2018
+28.03.2018 07.04.2018
