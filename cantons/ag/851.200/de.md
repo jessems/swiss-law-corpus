@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/2508/show_as_json"
+version: "2018-04-08"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/2970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe und die soziale Prävention
 
 (Sozialhilfe- und Präventionsgesetz, SPG)
 
-Vom 06.03.2001 (Stand 01.01.2018)
+Vom 06.03.2001 (Stand 08.04.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -427,7 +427,7 @@ beschliesst:
 
 <sup>1</sup> Die Höhe der Bevorschussung richtet sich nach dem massgeblichen Rechtstitel. Sie darf den Betrag der maximalen einfachen Waisenrente nach der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung nicht überschreiten.
 
-<sup>2</sup> DieBevorschussung und die voraussichtlichen Jahreseinkünfte dürfen zusammen den vom Regierungsrat gemäss § 33 lit. d festgesetzten Einkommensgrenzbetrag nicht überschreiten. Andernfalls wird die Bevorschussung entsprechend gekürzt.
+<sup>2</sup> Die Bevorschussung und die voraussichtlichen Jahreseinkünfte dürfen zusammen den vom Regierungsrat gemäss § 33 lit. d festgesetzten Einkommensgrenzbetrag nicht überschreiten. Andernfalls wird die Bevorschussung entsprechend gekürzt.
 
 ###### § 36 Zuständigkeit und Verfahren
 
@@ -601,7 +601,7 @@ beschliesst:
 <sup>1</sup> Der Kanton trägt nach Abzug allfälliger Einnahmen die Kosten für
 
 - a) die Infrastruktur und den Betrieb des Kantonalen Sozialdienstes,
-- b) die materielle Hilfe im Rahmen des ZUG sowie internationaler Abkommen,
+- b) \* die materielle Hilfe im Rahmen internationaler Abkommen,
 - c) die materielle Hilfe an Personen ohne Unterstützungswohnsitz,
 - d) die im Rahmen von § 17 Abs. 2 ausgerichtete materielle Hilfe an Personen gemäss § 16 Abs. 1, soweit sie nicht vom Bund getragen wird,
 - e) Projekte gemäss § 25,
@@ -843,6 +843,7 @@ i.V. Meier
 | 27.06.2017 | 01.01.2018 | § 46 | Titel geändert | 2017/9-10 |
 | 27.06.2017 | 01.01.2018 | § 46 Abs. 3 | geändert | 2017/9-10 |
 | 27.06.2017 | 01.01.2018 | § 46 Abs. 3<sup>bis</sup> | eingefügt | 2017/9-10 |
+| 27.06.2017 | 08.04.2018 | § 51 Abs. 1, lit. b) | geändert | 2017/9-10 |
 | 27.06.2017 | 01.01.2018 | § 52 Abs. 1, lit. b) | geändert | 2017/9-10 |
 
 # Änderungstabelle - Nach Paragraph
@@ -934,6 +935,7 @@ i.V. Meier
 | § 50 Abs. 2 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
 | § 50 Abs. 3 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
 | § 50 Abs. 4 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 51 Abs. 1, lit. b) | 27.06.2017 | 08.04.2018 | geändert | 2017/9-10 |
 | § 51 Abs. 2 | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
 | § 51 Abs. 3 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 392 |
 | § 51 Abs. 4 | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
