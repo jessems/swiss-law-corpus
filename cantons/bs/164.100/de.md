@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180642/de"
+version: "2018-04-10"
+source: "https://www.lexfind.ch/tolv/180644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2018)
+Vom 18. Januar 1995 (Stand 10. April 2018)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -582,16 +582,16 @@ Gerichtspräsidenten.
 
 Ruhegehalt für Magistratspersonen
 
-Scheidet eine Magistratsperson aus dem Amt, so besteht Anspruch
-auf ein Ruhegehalt. Das Ruhegehalt erlischt spätestens mit Erreichen
-des ordentlichen Rücktrittsalters oder im Todesfall.
+Scheidet eine Magistratsperson aus dem Amt, so besteht ab dem
+vollendeten vierten Amtsjahr ein Anspruch auf ein Ruhegehalt. 33)
 1
 
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+33)
+Fassung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
 31)
 32)
-
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 
 9
 
@@ -600,7 +600,14 @@ Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 Staatspersonal: Lohn und Entschädigungen
 
 Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem
-Ausscheiden aus dem Amt folgt und besteht für Mitglieder des Regierungsrates in Abhängigkeit vom Alter zum Zeitpunkt des Ausscheidens aus dem Amt und den geleisteten Amtsjahren während der Dauer gemäss Tabelle 1 Anhang 3 zu diesem Gesetz, für die übrigen Magistratspersonen für die Dauer von zwei Jahren.
+Ausscheiden aus dem Amt folgt und besteht 34)
+a) 35) bei Ausscheiden nach Vollendung des vierten und vor Vollendung des achten Amtsjahres längstens für zwölf Monate;
+b) 36) bei Ausscheiden nach Vollendung des achten und vor Vollendung des zwölften Amtsjahres längstens für 24 Monate und
+c) 37) bei Ausscheiden nach Vollendung des zwölften Amtsjahres
+längstens für 36 Monate.
+Der Anspruch endet in jedem Fall am Ende des Monats, in welchem
+das ordentliche Rücktrittsalter erreicht wird. Bei Tod vor Erreichen
+des Rücktrittsalters oder mit Beginn des Anspruchs auf Vorsorgeleistungen der Pensionskasse erlischt das Ruhegehalt.
 3
 Die Höhe des Ruhegehalts beträgt 65% des zum Zeitpunkt des
 Amtsrücktritts in der Pensionskasse versicherten Lohnes ohne Berücksichtigung des Koordinationsabzugs. Der Kanton Basel-Stadt
@@ -609,18 +616,38 @@ Amtsrücktritts in der Pensionskasse versicherten Lohnes ohne Berücksichtigung 
 Für Magistratspersonen mit während der Amtszeit variierendem Beschäftigungsgrad ist der versicherte Lohn bei 100% multipliziert mit
 dem über die geleistete Amtszeit durchschnittlichen Beschäftigungsgrad massgebend.
 5
-Für diejenigen Magistratspersonen, welche zum Zeitpunkt des Wirksamwerdens dieses Paragraphen Anrecht auf ein Ruhegehalt haben,
-gelten die bisherigen Regelungen bezüglich Ruhegehalt.
+Für diejenigen Magistratspersonen, welche zum Zeitpunkt des Wirksamwerdens dieses Paragraphen bereits in ihr Amt gewählt sind oder
+ein Anrecht auf ein Ruhegehalt haben, gelten die bisherigen Regelungen bezüglich Ruhegehalt weiter, sofern diese gegenüber den neuen
+Regelungen vorteilhafter sind. 38)
 6
 Erzielt die ehemalige Magistratsperson ein Erwerbs- oder Renteneinkommen, das zusammen mit dem Ruhegehalt den früheren, als
 Magistratsperson erzielten Lohn übersteigt, so wird das Ruhegehalt
-um den Mehrbetrag gekürzt resp. im Folgejahr zurück gefordert. Für
-Magistratspersonen mit einem Ruhegehalt auf der Basis eines Beschäftigungsgrades unter 100% wird das Erwerbs- und Renteneinkommen anteilsmässig zu diesem Beschäftigungsgrad angerechnet.
+um den Mehrbetrag gekürzt resp. im Folgejahr zurückgefordert. Für
+Magistratspersonen mit einem Ruhegehalt auf der Basis eines Beschäftigungsgrades unter 100% wird das Erwerbs- und Renteneinkommen anteilsmässig zu diesem Beschäftigungsgrad angerechnet. 39)
 7
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 2
 
-§ 24e 33)
+Fassung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
+Eingefügt am 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
+Eingefügt am 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
+37)
+Eingefügt am 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
+38)
+Fassung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
+39)
+Fassung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
+34)
+35)
+36)
+
+10
+
+164.100
+
+Lohngesetz
+
+§ 24e 40)
 
 Versicherung der Magistratspersonen bei der Pensionskasse des Kantons Basel-Stadt
 
@@ -638,18 +665,7 @@ für das Alterssparen dem gemäss § 24d Abs. 6 allfällig gekürzten Ruhegehalt
 b)
 für das Risiko Tod und Invalidität dem gemäss § 24a zum
 Zeitpunkt des Ausscheidens aus dem Amt berechneten versicherten Lohn.
-1
-
-33)
-
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-
-10
-
-164.100
-
-Lohngesetz
-
+4
 Die Höhe der ordentlichen Sparbeiträge nach Alter auf Basis des
 versicherten Lohnes gemäss Abs. 3 lit. a richtet sich nach § 24b Abs. 4,
 der Beitrag zur Finanzierung der Risikoleistungen und der übrigen
@@ -657,9 +673,9 @@ Leistungen auf Basis des versicherten Lohnes gemäss Abs. 3 lit. b nach
 § 24b Abs. 6. Die gesamten Sparbeiträge werden im Folgejahr auf der
 Basis der Abrechnung gemäss § 24d Abs. 6 in einem Betrag vom
 Kanton geleistet und als Einmaleinlage gutgeschrieben.
-4
+1
 
-§ 24f 34)
+§ 24f 41)
 
 Übergangsbestimmung für ehemalige Magistratspersonen
 
@@ -678,66 +694,89 @@ Ausführungsbestimmungen
 Nach Anhören der Paritätischen Kommission für Personalangelegenheiten erlässt der Regierungsrat die zur Handhabung dieses Gesetzes
 erforderlichen Ausführungsbestimmungen.
 2
-Er ist befugt, das Personalamt 35) zum Erlass von Richtlinien für die
+Er ist befugt, das Personalamt 42) zum Erlass von Richtlinien für die
 Behandlung von Einzelfragen zu ermächtigen.
 1
 
-5. Abschnitt : Übergangsordnung, Abänderung anderer Gesetze,
-Schlussbestimmungen
-§ 26 36)
+40)
+41)
+42)
 
-Beamtenstellung
-
-§ 27 37)
-
-Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung 38)
-
-Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter wird wie
-folgt geändert:
-In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mitarbeiterinnen und Mitarbeiter im Jahr
-2025 im Umfang von einem Prozentpunkt erhöht. 39)
-1
-
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 § 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
 «Zentraler Personaldienst».
-36)
-§ 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirk sam seit 1. 7. 2000, SG 162.100).
-37)
-§ 27 in der Fassung von § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
-28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-38)
-§ 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005;
-Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-39)
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-34)
-35)
 
 11
 
 164.100
-2
 
 Staatspersonal: Lohn und Entschädigungen
 
-… 40)
+5. Abschnitt : Übergangsordnung, Abänderung anderer Gesetze,
+Schlussbestimmungen
+§ 26 43)
 
-§ 27a 41)
+Beamtenstellung
+
+§ 27 44)
+
+Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung 45)
+
+Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter wird wie
+folgt geändert:
+In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mitarbeiterinnen und Mitarbeiter im Jahr
+2025 im Umfang von einem Prozentpunkt erhöht. 46)
+2
+… 47)
+1
+
+§ 27a 48)
 
 Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung und einmaliger Verzicht auf den
 Stufenaufstieg
 
-§ 27b 42)
-§ 27c 43)
+§ 27b 49)
+§ 27c 50)
 
 Aufhebung der Sistierung der Teuerungsausgleichsregelung
 
-§ 28 44)
+§ 28 51)
 
 Versicherung der Lohnerhöhung
 
-§ 29 45)
+§ 29 52)
+
+§ 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirk sam seit 1. 7. 2000, SG 162.100).
+44)
+§ 27 in der Fassung von § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
+28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+45)
+§ 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005;
+Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+46)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+47)
+Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+48)
+§ 27a aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+49)
+§ 27b aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+50)
+§ 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+51)
+§ 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
+6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+52)
+§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
+43)
+
+12
+
+164.100
+
+Lohngesetz
+
 § 30
 
 Zulagen
@@ -759,39 +798,18 @@ Dienstjahre aufweisen, haben Anspruch auf die Bezüge nach bisherigem Recht, wob
 2
 In Härtefällen entscheidet der Departementsvorsteher bzw. die Departementsvorsteherin, ob von der Forderung der Freizeitabgeltung
 für den das neue Recht übersteigenden Anspruch gemäss Abs. 1 Umgang genommen werden kann.
-1
-
-Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-§ 27a aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-42)
-§ 27b aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-43)
-§ 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-44)
-§ 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
-6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-45)
-§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
-40)
-41)
-
-12
-
-164.100
-
-Lohngesetz
-
+3
 Bei Mitarbeitenden, welche vor dem 1. Januar 2017 angestellt waren,
 wird das nächstfolgende Dienstjubiläum nach alter Regelung gewährt,
-sofern diese für sie vorteilhafter ist. 46)
+sofern diese für sie vorteilhafter ist. 53)
 4
 Alle Ansprüche aus dieser Bestimmung enden am 31. Dezember
-2021. 47)
-3
+2021. 54)
+1
 
 § 32
 
-Änderung anderer Gesetze 48)
+Änderung anderer Gesetze 55)
 
 § 33
 
@@ -817,10 +835,10 @@ wird nach Eintritt der Rechtskraft vom Regierungsrat auf den 1. Juli
 
 Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
 Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
-48)
+55)
 § 32: Diese Änderungen werden hier nicht abgedruckt.
-46)
-47)
+53)
+54)
 
 13
 
