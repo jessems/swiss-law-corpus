@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/111146/it"
+version: "2018-04-13"
+source: "https://www.lexfind.ch/tolv/111154/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
 
-7.5.1.1
+941.100
+
 Legge
 sul turismo (LTur)
 (del 25 giugno 2014)
@@ -69,7 +70,9 @@ Art. 5
 2La composizione del consiglio di amministrazione deve tener conto, oltre che delle competenze
 specifiche delle persone proposte, di un’equa rappresentanza delle diverse componenti territoriali
 e delle associazioni di categoria del settore turistico.
+1
 
+941.100
 3I consiglieri di amministrazione delle OTR possono rimanere in carica per un periodo massimo di
 
 12 anni.
@@ -84,6 +87,11 @@ d’amministrazione. I contenuti minimi del rapporto sono stabiliti dal Consigli
 discussione in assemblea.
 4Nelle OTR i rapporti d’impiego sono regolati dal diritto privato.
 5Per il resto, il funzionamento e le competenze delle OTR sono stabiliti nei rispettivi statuti.
+6Nell’assunzione del personale le OTR, a parità di requisiti e qualifiche e salvaguardando gli
+obiettivi aziendali, danno la precedenza alle persone residenti, purché idonee a occupare il posto
+di lavoro offerto.
+Esse tengono in debita considerazione candidature di chi si trova in disoccupazione o al beneficio
+dell’assistenza.1
 B. Agenzia turistica ticinese (ATT)
 In generale
 1L’ATT è una società anonima ai sensi dell’art. 620 del Codice delle obbligazioni.
@@ -105,6 +113,11 @@ Funzionamento
 1L’ATT è sottoposta alla revisione limitata ai sensi del Codice delle obbligazioni.
 Art. 9
 2Nell’assemblea ogni azione corrisponde a un voto.
+3Nell’assunzione del personale l’ATT, a parità di requisiti e qualifiche e salvaguardando gli obiettivi
+aziendali, dà la precedenza alle persone residenti, purché idonee a occupare il posto di lavoro
+offerto.
+Essa tiene in debita considerazione candidature di chi si trova in disoccupazione o al beneficio
+dell’assistenza.2
 Consiglio d’amministrazione
 1I membri del consiglio di amministrazione devono disporre di competenze specifiche.
 Art. 10
@@ -116,6 +129,16 @@ di amministrazione.
 6I consiglieri di amministrazione dell’ATT possono rimanere in carica per un periodo massimo di
 12 anni.
 C. Commissioni permanenti
+
+1
+2
+
+2
+
+Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 119.
+Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 119.
+
+941.100
 Commissione marketing
 1L’ATT costituisce e gestisce una commissione marketing, con lo scopo di elaborare la
 Art. 11
@@ -128,7 +151,6 @@ Gli statuti dell’ATT e delle OTR possono prevedere ulteriori commissioni.
 Capitolo secondo
 Compiti e competenze
 Stato
-
 Art. 13
 Il Consiglio di Stato ha i seguenti compiti:
 a) sostenere la politica turistica cantonale e seguirne regolarmente lo sviluppo;
@@ -183,7 +205,12 @@ j)
 fissare l’aliquota per gli importi annuali fissi secondo l’offerta turistica esistente nel
 comprensorio di cui all’art. 21 cpv. 5 e la percentuale per il calcolo dei contributi comunali di
 cui all’art. 24 cpv. 4;
-k) fatturare, incassare e amministrare la tassa di soggiorno, la tassa di promozione sull’alloggio
+3
+
+941.100
+k)
+
+fatturare, incassare e amministrare la tassa di soggiorno, la tassa di promozione sull’alloggio
 e il contributo comunale;
 l)
 assicurare il riversamento all’ATT del 20% della tassa di promozione;
@@ -198,34 +225,22 @@ Agenzia turistica ticinese (ATT)
 1L’ATT elabora e attua, su mandato del Consiglio di Stato e delle OTR, la strategia
 Art. 15
 turistica cantonale, basandosi sui piani strategici regionali delle OTR.
-
 2Essa ha in particolare i seguenti compiti:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-elaborare un piano strategico e finanziario quadriennale, aggiornandolo annualmente;
-svolgere attività di marketing e coordinare quelle delle OTR;
-sviluppare e realizzare progetti turistici strategici cantonali;
-svolgere analisi di mercato, consulenza e supporto per lo sviluppo di strategie, avvalendosi
+a) elaborare un piano strategico e finanziario quadriennale, aggiornandolo annualmente;
+b) svolgere attività di marketing e coordinare quelle delle OTR;
+c) sviluppare e realizzare progetti turistici strategici cantonali;
+d) svolgere analisi di mercato, consulenza e supporto per lo sviluppo di strategie, avvalendosi
 delle analisi dell’osservatorio del turismo;
-gestire il marchio turistico cantonale e promuovere i marchi regionali e locali, in accordo con
+e) gestire il marchio turistico cantonale e promuovere i marchi regionali e locali, in accordo con
 le OTR;
-sviluppare e gestire la banca dati turistica cantonale, alimentata dalle OTR;
-sviluppare e gestire prodotti turistici, attività di marketing e servizi su specifico mandato;
-gestire i rapporti con organizzazioni cantonali, nazionali e internazionali;
+f) sviluppare e gestire la banca dati turistica cantonale, alimentata dalle OTR;
+g) sviluppare e gestire prodotti turistici, attività di marketing e servizi su specifico mandato;
+h) gestire i rapporti con organizzazioni cantonali, nazionali e internazionali;
+i)
 affiancare le OTR e assisterle, se richiesto, nell’elaborazione e nello sviluppo dei prodotti
 turistici strategici e/o sovraregionali.
 Capitolo terzo
 Finanziamento
-
 OTR
 Art. 16
 Le OTR sono finanziate:
@@ -257,7 +272,11 @@ strategici e finanziari regionali.
 2Il fondo è alimentato da un prelevamento del 5% massimo della tassa di soggiorno.
 3Il fondo è gestito dall’ATT, che valuta annualmente la percentuale di prelevamento, tenendo
 conto del fabbisogno del fondo.
+4
+
+941.100
 4Le OTR possono ricorrere al fondo soltanto per far fronte a bisogni reali corrispondenti agli
+
 obiettivi della strategia turistica regionale e cantonale.
 5L’eventuale saldo del fondo è ripartito annualmente fra le OTR, in funzione del loro contributo al
 fondo.
@@ -271,7 +290,6 @@ b) la tassa di promozione;
 c) il contributo comunale per il turismo.
 2Le modalità di addebitamento e di riscossione delle tasse, l’elenco delle diverse categorie di
 alloggio che vi sono assoggettate e gli importi fissi per categoria sono stabiliti dal regolamento.
-
 Notifica dei pernottamenti
 1I datori di alloggio sono tenuti a notificare, di regola in formato elettronico, il conteggio
 Art. 20
@@ -318,7 +336,11 @@ Art. 23
 prodotto turistico.
 2Sono soggetti al pagamento della tassa tutti i datori di alloggio e gli esercizi pubblici senza
 alloggio.
+5
+
+941.100
 3L’importo della tassa, differenziato in funzione delle categorie di alloggio, è di fr. 0.20 al minimo e
+
 di fr. 2.– al massimo per pernottamento assoggettato alla tassa di soggiorno.
 4L’importo della tassa per gli esercizi di cui all’art. 6 cpv. 1 lett. b e c della legge sugli esercizi
 alberghieri e sulla ristorazione del 1° giugno 2010 è compreso tra fr. 0.50 e fr. 1.50 per ogni
@@ -333,9 +355,7 @@ differenziato in funzione della categoria di alloggio.
 4L’aliquota sugli importi annuali fissi varia, a dipendenza dell’offerta turistica esistente e della
 categoria di alloggio, da un minimo del 5% fino a un massimo del 30% dell’importo incassato dalle
 OTR nel Comune.
-
 5Il contributo comunale minimo deve comunque essere di fr. 200.– all’anno.
-
 Tassazione d’ufficio
 1Le OTR possono tassare d’ufficio chi, nonostante diffida, non adempie ai propri
 Art. 25
@@ -380,6 +400,9 @@ Art. 30
 a) la concordanza del progetto con gli obiettivi della strategia turistica cantonale;
 b) l’importanza del progetto per il turismo ticinese;
 c) la sostenibilità finanziaria del progetto;
+6
+
+941.100
 d) il piano di finanziamento;
 e) la disponibilità finanziaria.
 2I criteri sono di regola cumulativi. Le eccezioni sono stabilite dal regolamento.
@@ -394,7 +417,6 @@ Art. 32
 I sussidi vengono concessi dal Consiglio di Stato che ne stabilisce la forma, le
 condizioni, gli oneri, l’ammortamento e le eventuali garanzie e/o contropartite richieste al
 beneficiario.
-
 Obbligo di informazione
 Art. 33
 Chiunque propone o domanda un aiuto secondo la presente legge deve fornire
@@ -439,7 +461,12 @@ Contratti e rapporti d’impiego
 Art. 40
 2Allo scioglimento dell’ETT, il Cantone riprende gli attivi e i passivi dell’ETT, fatti salvi i rapporti di
 cui ai cpv. 3 e 4.
+
+7
+
+941.100
 3L’ATT subentra, alla data fissata dal Consiglio di Stato, nei contratti sottoscritti dall’ETT per le
+
 attività previste dalla legge.
 4L’ATT, entro i limiti imposti dalle necessità aziendali, s’impegna ad assumere la continuazione dei
 rapporti d’impiego con i dipendenti dell’ETT.
@@ -456,11 +483,12 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, con il suo
 Art. 43
 allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.3
 
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. 1
+Pubblicata nel BU 2014, 431.
 
-Pubblicato nel BU 2014, 431.
+3
 
-1
+8
 
 Entrata in vigore: 1° gennaio 2015 - BU 2014, 431.
