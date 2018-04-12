@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "832.100"
 title: "Legge concernente l’istituzione dell’azienda cantonale dei rifiuti"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/108121/it"
+version: "2018-04-13"
+source: "https://www.lexfind.ch/tolv/108122/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20408"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ DELLA REPUBBLICA E CANTONE TICINO
 
 visto il messaggio 5 febbraio 2002 n. 4998A del Consiglio di Stato;
 visto il rapporto di maggioranza 10 marzo 2004 n. 4998/4998A R1 della Commissione della
-legislazione,
+legislazione;
 decreta:
 Capitolo I
 Generalità
@@ -59,27 +59,32 @@ Esenzione fiscale
 Art. 5
 L’ACR è esente da imposte cantonali e comunali.
 Rapporti di lavoro
+1I rapporti di lavoro dell’ACR con i propri dipendenti sono retti dal diritto privato.
 Art. 6
-I rapporti di lavoro dell’ACR con i propri dipendenti sono retti dal diritto privato.
+2Nell’assunzione del personale, l’ACR, a parità di requisiti e qualifiche e salvaguardando gli
+obiettivi aziendali, dà la precedenza alle persone residenti, purché idonee a occupare il posto di
+lavoro offerto.
+Essa tiene in debita considerazione candidature di chi si trova in disoccupazione o al beneficio
+3
+dell’assistenza.
+
+1
+
+Cpv. introdotto dalla L 9.11.2010; in vigore dal 1.2.2011 - BU 2011, 37.
+Cpv. modificato dalla L 9.11.2010; in vigore dal 1.2.2011 - BU 2011, 37.
+3
+Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 121.
+2
+
 Capitolo II
 Organizzazione
 Organi
 Art. 7
 Gli organi dell’ACR sono:
 a) il Consiglio di amministrazione;
-1
-2
-
-Cpv. introdotto dalla L 9.11.2010; in vigore dal 1.2.2011 - BU 2011, 37.
-Cpv. modificato dalla L 9.11.2010; in vigore dal 1.2.2011 - BU 2011, 37.
-
-b)
-c)
-
-la Direzione;
-l’Ufficio di revisione.
+b) la Direzione;
+c) l’Ufficio di revisione.
 A. Il Consiglio di amministrazione
-
 Composizione
 1Il Consiglio di amministrazione si compone di cinque membri.
 Art. 8
@@ -130,16 +135,14 @@ c) elabora la relazione annuale sulla gestione e la trasmette al Gran Consiglio 
 d) contrae i prestiti necessari;
 e) decide circa l’alienazione di beni patrimoniali, riservata, per gli immobili, l’approvazione del
 Consiglio di Stato giusta l’art. 21 lett. i).
-2L’ACR versa allo Stato un contributo annuo di fr. 2’000’000.– per la pianificazione cantonale dello
+
+2L’ACR versa allo Stato un contributo annuo di fr. 2’000’000.-- per la pianificazione cantonale dello
+
 smaltimento dei rifiuti e a compensazione dei vantaggi derivanti dalla sua forma giuridica di
-3
+4
 azienda cantonale.
 
 Convocazione e sedute
-3
-
-Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71.
-
 1Il Consiglio di amministrazione si riunisce, su convocazione del Presidente, ogni
 Art. 15
 qualvolta gli affari lo richiedono o a seguito di una richiesta scritta e motivata di almeno due
@@ -149,7 +152,6 @@ membri del Consiglio o del Direttore.
 possono astenersi dal voto.
 4In caso di parità decide il voto del Presidente o chi ne fa le veci.
 5Le deliberazioni del Consiglio sono consegnate in un verbale.
-
 Responsabilità
 Art. 16
 In deroga alla legge sulla responsabilità civile dello Stato gli art. 752 a 761 CO sono
@@ -192,22 +194,25 @@ e) propone al Gran Consiglio la nomina dei membri del Consiglio di amministrazio
 f) designa l’organo di revisione;
 g) fissa gli emolumenti e le indennità dei membri del Consiglio di amministrazione e dell’organo
 di revisione;
-h) designa il Dipartimento preposto al controllo dei contratti di prestazione;
-i)
-approva l’alienazione dei beni immobili di cui all’art. 14 lett. e);
-l)
-fissa le tasse come all’art. 24;
-m) accorda all’ACR le necessarie fideiussioni.
 4
+
+Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71.
+
+h)
+i)
+l)
+m)
+
+designa il Dipartimento preposto al controllo dei contratti di prestazione;
+approva l’alienazione dei beni immobili di cui all’art. 14 lett. e);
+fissa le tasse come all’art. 24;
+accorda all’ACR le necessarie fideiussioni.
+5
 
 Capitolo IIIa
 Rimedi di diritto
-4
-
-Capitolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
-
 Autorità di ricorso
-5
+6
 Art. 21a Contro le decisioni di diritto amministrativo dell’ACR è dato ricorso al Tribunale
 cantonale amministrativo.
 Capitolo IV
@@ -233,9 +238,8 @@ industriali comparabili per genere ai rifiuti urbani e agli altri rifiuti il cui
 all’ACR.
 Capitolo V
 Disposizioni transitorie e finali
-Costituzione dell’ACR - Scioglimento
-dei Consorzi e dell’Ente smaltimento
-dei rifiuti del Sottoceneri
+Costituzione dell’ACR - Scioglimento dei Consorzi
+e dell’Ente smaltimento dei rifiuti del Sottoceneri
 1La data di costituzione dell’ACR e dello scioglimento del Consorzio distruzione rifiuti di
 Art. 25
 Riazzino (CIR) e dell’Ente per lo smaltimento dei rifiuti del Sottoceneri di Bioggio (ESR) è fissata
@@ -256,18 +260,21 @@ di quelli ad essi assimilabili.
 ed ESR per lo smaltimento dei rifiuti solidi urbani fino all’entrata in esercizio dell’impianto di
 termodistruzione.
 Rapporti d’impiego
+5
+6
+
+Capitolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
+
 Art. 27
 L’ACR, entro i limiti imposti dal proprio regolamento e dalle necessità aziendali,
 s’impegna ad assumere la continuazione dei rapporti d’impiego con gli attuali dipendenti dei
 Consorzi e dell’ESR.
+
 Sussidio speciale
 1Il Consiglio di Stato entro 60 giorni dall’entrata in vigore della presente legge - con la
 Art. 28
 presentazione dei preventivi di spesa e i piani di finanziamento per la costruzione del nuovo
-5
-
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
-
 impianto cantonale di termodistruzione dei rifiuti urbani non riciclabili e di quelli ad essi assimilabili
 - provvederà a richiedere un sussidio speciale per la costruzione del nuovo impianto cantonale di
 termodistruzione dei rifiuti urbani non riciclabili e di quelli ad essi assimilabili che verrà stanziato
@@ -275,7 +282,7 @@ dal Gran Consiglio con decreto legislativo sottoposto a referendum facoltativo.
 2L’inizio dei lavori dell’impianto potrà aver luogo solo dopo lo stanziamento del sussidio speciale di
 cui al cpv. 1.
 Abrogazione di legge
-6
+7
 Art. 29
 La legge concernente l’istituzione di un Ente per lo smaltimento dei rifiuti del
 Sottoceneri del 20 giugno 1988 è abrogata a far tempo della decisione del Consiglio di Stato di cui
@@ -284,14 +291,14 @@ Entrata in vigore
 Art. 30
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
-7
+8
 vigore.
 
 Pubblicata nel BU 2004, 219.
 
-6
+7
 
 Abrogazione formale con effetto 1° gennaio 2007 della L concernente l’istituzione di un Ente per lo
 smaltimento dei rifiuti del Sottoceneri del 20 giugno 1988 - BU 2007, 487.
-7
+8
 Entrata in vigore: 21 maggio 2004 - BU 2004, 219.
