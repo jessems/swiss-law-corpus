@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "811.100"
 title: "Legge sull’EOC (Ente ospedaliero cantonale)"
 lang: "it"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/120051/it"
+version: "2018-04-13"
+source: "https://www.lexfind.ch/tolv/120056/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21737"
 format: "pdf"
 ---
@@ -65,9 +65,17 @@ Esenzione fiscale
 Art. 7
 L’EOC è esente da imposte e tasse cantonali e comunali.
 Rapporti di lavoro
+1I rapporti di lavoro dell’EOC con i medici e il personale sono retti dal diritto privato.
 Art. 8
-I rapporti di lavoro dell’EOC con i medici e il personale sono retti dal diritto privato.
 
+2Nell’assunzione
+
+del personale, l’EOC, a parità di requisiti e qualifiche e salvaguardando gli
+obiettivi aziendali, dà la precedenza alle persone residenti, purché idonee a occupare il posto di
+lavoro offerto.
+Esso tiene in debita considerazione candidature di chi si trova in disoccupazione o al beneficio
+1
+dell’assistenza.
 TITOLO II
 Organizzazione
 Capitolo I
@@ -105,7 +113,7 @@ proposta del Consiglio di Stato per un periodo di quattro anni.
 massimo due volte.
 Art. 14
 
-1
+2
 
 …
 
@@ -121,6 +129,13 @@ a) decide la politica e la strategia dell’EOC;
 b) adotta i regolamenti relativi all’organizzazione e alla gestione dell’EOC;
 c) stabilisce le deleghe di competenza e le attribuzioni alla Direzione generale e agli altri organi;
 d) stabilisce i diritti di firma.
+
+1
+2
+
+Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 118.
+Art. abrogato dalla L 6.11.2012; in vigore dal 1.2.2013 - BU 2013, 13.
+
 Compiti amministrativi
 Art. 17
 Il Consiglio di amministrazione in particolare:
@@ -129,10 +144,6 @@ b) assume, sospende, revoca i membri della Direzione generale, i membri delle Di
 l’ispettore del controllo, i medici primari e vice-primari;
 c) esercita l’alta sorveglianza sulle persone incaricate della gestione.
 Compiti finanziari
-1
-
-Art. abrogato dalla L 6.11.2012; in vigore dal 1.2.2013 - BU 2013, 13.
-
 Art. 18
 Il Consiglio di amministrazione in particolare:
 a) stipula con il Consiglio di Stato i mandati di prestazione;
@@ -182,22 +193,23 @@ TITOLO III
 Autorità superiori
 Autorità
 Art. 24
+
 Le autorità superiori dell’EOC sono:
-a) il Gran Consiglio;
-b) il Consiglio di Stato.
+
+a)
+b)
+
+il Gran Consiglio;
+il Consiglio di Stato.
+
 Competenze del Gran Consiglio
 Art. 25
 Il Gran Consiglio, su proposta del Consiglio di Stato:
 a) nomina i membri del Consiglio di amministrazione dell’EOC;
-
-b)
-c)
-
-approva l’ammontare del contributo globale ai sensi dell’art. 66d della Legge di applicazione
-2
+b) approva l’ammontare del contributo globale ai sensi dell’art. 66d della Legge di applicazione
+3
 della Legge federale sull’assicurazione malattie (LCAMal).
-approva la relazione annuale sulla gestione dell’EOC.
-
+c) approva la relazione annuale sulla gestione dell’EOC.
 Competenze del Consiglio di Stato
 - Generali
 Art. 26
@@ -217,18 +229,18 @@ Il Consiglio di Stato:
 a) designa l’organo di revisione;
 b) designa l’organo del Dipartimento preposto al controlling dei mandati di prestazione;
 c) fissa gli emolumenti e le indennità dei membri del Consiglio di amministrazione.
-3
+4
 
 TITOLO IIIA
 Rimedi di diritto
 Autorità di ricorso
-4
+5
 Art. 28a Contro le decisioni di diritto amministrativo dell’EOC è dato ricorso al Tribunale
 cantonale amministrativo.
 TITOLO IV
 Finanziamento
 Principi
-5
+6
 1Il finanziamento delle prestazioni dell’EOC ai sensi dell’art. 66c della LCAMal, è
 Art. 29
 assicurato da tutte le entrate d’esercizio connesse ai mandati e dal contributo globale dello Stato.
@@ -236,7 +248,7 @@ assicurato da tutte le entrate d’esercizio connesse ai mandati e dal contribut
 dalle entrate d’esercizio ad esse relative, compresi gli utili delle gestioni estranee.
 Art. 30
 
-6
+7
 
 ...
 
@@ -247,37 +259,38 @@ Art. 31
 La Legge sugli ospedali pubblici del 20 dicembre 1982, il Decreto legislativo
 concernente le assunzioni di ospedali da parte dell’Ente ospedaliero cantonale del 20 dicembre
 1983, il Decreto legislativo concernente l’organico del personale dell’Ente ospedaliero cantonale
+
+3
+
+Lett. modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
+Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
+5
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
+6
+Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
+7
+Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
+4
+
 del 20 dicembre 1993 e il Decreto legislativo concernente i contratti con i medici e l’organico del
 personale dell’Ente ospedaliero cantonale del 22 aprile 1986 sono abrogati.
 Art. 32
 
-2
-
-7
+8
 
 ...
-
-Lett. modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
-Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
-4
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
-5
-Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
-6
-Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307.
-7
-Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307; precedente modifica: BU 2001,
-33.
-3
 
 Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, questa Legge è pubblicata nel
 Art. 33
 Bollettino ufficiale delle Leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.8
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.9
 
 Pubblicata nel BU 2001, 33 e 50.
 
 8
 
+Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 307; precedente modifica: BU 2001,
+33.
+9
 Entrata in vigore: 13 febbraio 2001 - BU 2001, 37.
