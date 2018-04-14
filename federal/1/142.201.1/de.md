@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/518"
 title: "Verordnung des EJPD vom 13. August 2015 über die dem Zustimmungsverfahren unterliegenden ausländerrechtlichen Bewilligungen und Vorentscheide"
 short: "ZV-EJPD"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-518-20150901-de-pdf-a.pdf"
+version: "2018-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20180415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-518-20180415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,33 +14,32 @@ format: "pdf"
 Verordnung des EJPD
 über die dem Zustimmungsverfahren unterliegenden
 ausländerrechtlichen Bewilligungen und Vorentscheide
-vom 13. August 2015 (Stand am 1. September 2015)
+vom 13. August 2015 (Stand am 15. April 2018)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
-gestützt auf die Artikel 30 Absatz 2 und 99 des Ausländergesetzes
-vom 16. Dezember 20051 (AuG)
-und auf Artikel 85 der Verordnung vom 24. Oktober 20072 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE),
+gestützt auf die Artikel 30 Absatz 2 und 99 des Ausländer- und Integrationsgesetzes
+vom 16. Dezember 20051 (AIG)2
+und auf Artikel 85 der Verordnung vom 24. Oktober 20073 über Zulassung,
+Aufenthalt und Erwerbstätigkeit (VZAE),
 verordnet:
 
-Art. 1
+Art. 14
 
 Aufenthalt mit Erwerbstätigkeit
 
-Dem Staatssekretariat für Migration (SEM) sind arbeitsmarktliche Vorentscheide in
-Bezug auf Staatsangehörige von Nichtmitgliedstaaten der Europäischen Union (EU)
-oder der Europäischen Freihandelsassoziation (EFTA) zur Zustimmung zu unterbreiten, wenn sie sich auf folgende Fälle beziehen:
+Dem Staatssekretariat für Migration (SEM) sind zur Zustimmung zu unterbreiten:
 a.
 
-die Erteilung einer Kurzaufenthaltsbewilligung gestützt auf Artikel 19 Absatz 1 VZAE;
+Vorentscheide der kantonalen Arbeitsmarktbehörden in Bezug auf Staatsangehörige von Nichtmitgliedstaaten der Europäischen Union (EU) oder der
+Europäischen Freihandelsassoziation (EFTA) betreffend:
+1. die Erteilung einer Kurzaufenthaltsbewilligung gestützt auf Artikel 19
+Absatz 1 VZAE,
+2. die Erteilung einer Aufenthaltsbewilligung gestützt auf Artikel 20 Absatz 1 VZAE;
 
 b.
 
-die Erteilung einer Kurzaufenthaltsbewilligung gestützt auf Artikel 19 Absatz 4 Buchstabe a VZAE;
-
-c.
-
-die Erteilung einer Aufenthaltsbewilligung gestützt auf Artikel 20 Absatz 1
-VZAE.
+die Erteilung und die Erneuerung von Kurzaufenthaltsbewilligungen, wenn
+die Bewilligung zur Erwerbstätigkeit gemäss den Bestimmungen von Artikel 19 Absatz 4 Buchstabe a VZAE für längstens vier Monate erteilt wird.
 
 Art. 2
 
@@ -51,19 +50,20 @@ Dem SEM ist die Erteilung folgender Bewilligungen an Staatsangehörige von
 Nichtmitgliedstaaten der EU oder der EFTA zur Zustimmung zu unterbreiten:
 a.
 
-Aufenthaltsbewilligungen für Schülerinnen und Schüler, Studierende, Doktorandinnen und Doktoranden, Postdoktorandinnen und -doktoranden,
-akademische Gäste, Personen im Forschungs- oder Weiterbildungsurlaub
-(Sabbatical) und Bundesstipendiatinnen und -stipendiaten, falls es sich um
-Staatsangehörige eines Staates handelt, mit dem ein erhöhtes Risiko einer
-Gefährdung der inneren oder äusseren Sicherheit der Schweiz oder einer
-Umgehung der Aufenthaltsbestimmungen verbunden ist; das SEM erstellt
-eine Liste dieser Länder und passt sie laufend an;
+Aufenthaltsbewilligungen für Schülerinnen und Schüler, Studierende, Doktorandinnen und Doktoranden, Postdoktorandinnen und -doktoranden, akademische Gäste, Personen im Forschungs- oder Weiterbildungsurlaub (Sabbatical) und Bundesstipendiatinnen und -stipendiaten, falls es sich um
 
 AS 2015 2741
 1
 SR 142.20
 2
+Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im
+ganzen Text vorgenommen.
+3
 SR 142.201
+4
+Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
 
 1
 
@@ -71,18 +71,22 @@ SR 142.201
 
 Migration
 
+Staatsangehörige eines Staates handelt, mit dem ein erhöhtes Risiko einer
+Gefährdung der inneren oder äusseren Sicherheit der Schweiz oder einer
+Umgehung der Aufenthaltsbestimmungen verbunden ist; das SEM erstellt
+eine Liste dieser Länder und passt sie laufend an;
 b.
 
 Aufenthaltsbewilligungen für eine medizinische Behandlung, falls bei Einreichung des Gesuches absehbar ist, dass der Aufenthalt ein Jahr oder länger
-dauern wird (Art. 29 AuG);
+dauern wird (Art. 29 AIG);
 
 c.
 
-Aufenthaltsbewilligungen für Rentnerinnen und Rentner (Art. 28 AuG);
+Aufenthaltsbewilligungen für Rentnerinnen und Rentner (Art. 28 AIG);
 
 d.
 
-Aufenthaltsbewilligungen für Pflegekinder zur Adoption (Art. 48 AuG);
+Aufenthaltsbewilligungen für Pflegekinder zur Adoption (Art. 48 AIG);
 
 e.
 
@@ -91,17 +95,16 @@ dauern wird.
 
 Art. 3
 
-Erteilung von Kurzaufenthalts-, Aufenthalts- und Niederlassungsbewilligungen in speziellen Fällen
+Erteilung von Kurzaufenthalts-, Aufenthalts- und
+Niederlassungsbewilligungen in speziellen Fällen
 
 Dem SEM ist zur Zustimmung zu unterbreiten:
 a.
 
 die Erteilung einer Aufenthaltsbewilligung an Ausländerinnen und Ausländer ohne gültigen heimatlichen Pass;
 
-b.
-
-die Erteilung einer Aufenthaltsbewilligung an Ausländerinnen und Ausländer, die in schwerwiegender Weise oder wiederholt gegen die schweizerische Rechtsordnung verstossen haben oder bei denen die kantonalen Behörden Erkenntnisse im Bereich der Staatssicherheit besitzen;
-
+b.5 die Erteilung einer Aufenthaltsbewilligung an Ausländerinnen und Ausländer, die erheblich oder wiederholt gegen die öffentliche Sicherheit und Ordnung in der Schweiz oder im Ausland verstossen oder diese gefährden oder
+die innere oder die äussere Sicherheit gefährden;
 c.
 
 die Erteilung einer Aufenthalts- oder Niederlassungsbewilligung nach
@@ -109,12 +112,17 @@ rechtskräftigem Widerruf des Schweizer Bürgerrechts;
 
 d.
 
-die vorzeitige Erteilung der Niederlassungsbewilligung nach Artikel 34 Absätze 3 und 4 AuG;
+die vorzeitige Erteilung der Niederlassungsbewilligung nach Artikel 34 Absätze 3 und 4 AIG;
 
 e.
 
 die sofortige Erteilung der Niederlassungsbewilligung an Professorinnen und
-Professoren.
+Professoren;
+
+f.6
+
+die Erteilung einer Aufenthaltsbewilligung gestützt auf Artikel 8 der Konvention vom 4. November 19507 zum Schutze der Menschenrechte und
+Grundfreiheiten.
 
 Art. 4
 
@@ -122,7 +130,22 @@ Verlängerung von Aufenthaltsbewilligungen in speziellen Fällen
 
 Dem SEM ist zur Zustimmung zu unterbreiten:
 
+5
+6
+7
+
 2
+
+Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
+Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
+SR 0.101
+
+Dem Zustimmungsverfahren unterliegende
+ausländerrechtliche Bewilligungen und Vorentscheide. V des EJPD
+
+142.201.1
 
 a.
 
@@ -137,30 +160,49 @@ Forschungs- oder Weiterbildungsurlaub, Bundesstipendiatinnen und -stipendiaten u
 1. der Aufenthalt im Rahmen einer Aus- oder Weiterbildung voraussichtlich länger als acht Jahre dauert (Art. 23 Abs. 3 VZAE),
 2. die Ausländerin oder der Ausländer der Ausbildung nicht mehr die Zeit
 widmet oder widmen kann, die üblicherweise nötig ist, um die Ausbildung abzuschliessen, oder
+3. begründete Anhaltspunkte bestehen, dass die Ausländerin oder der Ausländer durch wiederholte Wechsel des Ausbildungsziels einen dauernden Aufenthalt in der Schweiz anstrebt;
 
-Dem Zustimmungsverfahren unterliegende
-ausländerrechtliche Bewilligungen und Vorentscheide. V des EJPD
+c.8 die Verlängerung der Aufenthaltsbewilligung von Ausländerinnen und Ausländern, die erheblich oder wiederholt gegen die öffentliche Sicherheit und
+Ordnung in der Schweiz oder im Ausland verstossen oder diese gefährden
+oder die innere oder die äussere Sicherheit gefährden;
+d.9 die Verlängerung der Aufenthaltsbewilligung nach der Auflösung der ehelichen Gemeinschaft oder nach dem Tod des schweizerischen oder ausländischen Ehegatten (Art. 50 AIG; Art. 77 VZAE);
+e.10 die Verlängerung der Aufenthaltsbewilligung von Staatsangehörigen eines
+Mitgliedstaats der EU oder der EFTA und ihrer Familienangehörigen, die
+ein Recht auf Verbleib in der Schweiz haben (Anhang I Art. 4 des Abk. vom
+21. Juni 199911 zwischen der Schweizerischen Eidgenossenschaft einerseits
+und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits
+über die Freizügigkeit [FZA]);
+f.12 die Verlängerung der Aufenthaltsbewilligung von Kindern von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA, die in der Schweiz eine
+Erwerbstätigkeit ausgeübt haben, oder von deren Ehegatten, um hier eine
+Ausbildung zu beenden (Anhang I Art. 3 Abs. 6 FZA), sowie die Verlänge-
 
-3.
+8
+9
+10
+11
+12
+
+Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
+Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
+Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
+SR 0.142.112.681
+Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
+
+3
 
 142.201.1
 
-begründete Anhaltspunkte bestehen, dass die Ausländerin oder der Ausländer durch wiederholte Wechsel des Ausbildungsziels einen dauernden Aufenthalt in der Schweiz anstrebt;
+Migration
 
-c.
-
-die Verlängerung der Aufenthaltsbewilligung von Ausländerinnen und Ausländern, die in schwerwiegender Weise oder wiederholt gegen die schweizerische Rechtsordnung verstossen haben oder bei denen die kantonalen
-Behörden Erkenntnisse im Bereich der Staatssicherheit besitzen;
-
-d.
-
-die Verlängerung der Aufenthaltsbewilligung nach der Auflösung der ehelichen Gemeinschaft oder nach dem Tod des schweizerischen oder ausländischen Ehegatten, falls die Ausländerin oder der Ausländer nicht aus einem
-Mitgliedstaat der EU oder der EFTA stammt (Art. 50 AuG; Art. 77 VZAE).
-
+rung der Aufenthaltsbewilligung des Elternteils, der die elterliche Sorge tatsächlich wahrnimmt.
 Art. 5
 
 Abweichungen von den Zulassungsvoraussetzungen
-(Art. 30 Abs. 2 AuG)
+(Art. 30 Abs. 2 AIG)
 
 Dem SEM sind zur Zustimmung zu unterbreiten:
 a.
@@ -213,12 +255,8 @@ k.
 
 die Erteilung einer Aufenthaltsbewilligung an Korrespondentinnen und Korrespondenten sowie an Journalistinnen und Journalisten, die für Medien mit
 Sitz im Ausland tätig sind (Art. 43 Abs. 1 Bst. f VZAE).
-3
 
-142.201.1
 Art. 6
-
-Migration
 
 Familiennachzug von Staatsangehörigen von Nichtmitgliedstaaten
 der EU oder der EFTA
@@ -227,26 +265,29 @@ Dem SEM ist die Erteilung folgender Bewilligungen im Hinblick auf einen Familien
 zur Zustimmung zu unterbreiten:
 a.
 
+4
+
 Aufenthaltsbewilligungen nach Ablauf der Frist für den Familiennachzug
-nach Artikel 47 AuG und Artikel 73 VZAE;
+nach Artikel 47 AIG und Artikel 73 VZAE;
+
+Dem Zustimmungsverfahren unterliegende
+ausländerrechtliche Bewilligungen und Vorentscheide. V des EJPD
+
+142.201.1
 
 b.
 
 Aufenthaltsbewilligungen für die Nachkommen von Schweizerinnen und
 Schweizern oder von deren Ehegatten, die älter als 18 Jahre sind (Art. 42
-Abs. 2 AuG);
+Abs. 2 AIG);
 
 c.
 
 Aufenthaltsbewilligungen für die Familienangehörigen von Schweizerinnen
 und Schweizern sowie von deren Ehegatten in aufsteigender Linie (Art. 42
-Abs. 2 AuG);
+Abs. 2 AIG);
 
-d.
-
-Aufenthaltsbewilligungen für über 21-jährige Nachkommen von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA sowie von deren Ehegatten (Art. 3 Abs. 1 und 2 Bst. a von Anhang I des Abk. vom 21. Juni 19993
-zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit [FZA]);
-
+d.13 Aufenthaltsbewilligungen für über 21-jährige Nachkommen von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA sowie von deren Ehegatten (Anhang I Art. 3 Abs. 1 und 2 Bst. a FZA14);
 e.
 
 Aufenthaltsbewilligungen für zwischen 18 und 21 Jahre alte Nachkommen
@@ -258,17 +299,29 @@ FZA);
 f.
 
 Aufenthaltsbewilligungen für Familienangehörige in aufsteigender Linie von
-Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA sowie von
-deren Ehegatten (Art. 3 Abs. 1 und 2 Bst. b von Anhang I FZA).
+Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA sowie von deren Ehegatten (Art. 3 Abs. 1 und 2 Bst. b von Anhang I FZA);
 
+g.15 Aufenthaltsbewilligungen für die Eltern von minderjährigen Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA, wenn sie die elterliche Sorge tatsächlich wahrnehmen und über ausreichende finanzielle Mittel verfügen (Anhang I Art. 24 Abs. 1 FZA; umgekehrter Familiennachzug).
 Art. 7
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2015 in Kraft.
 
-3
+13
+14
+15
 
-4
-
+Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
 SR 0.142.112.681
+Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1237).
+
+5
+
+142.201.1
+
+6
+
+Migration
