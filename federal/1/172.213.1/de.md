@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20180301-de-pdf-a.pdf"
+version: "2018-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20180415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20180415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Justiz- und Polizeidepartement
 (OV-EJPD)
-vom 17. November 1999 (Stand am 1. März 2018)
+vom 17. November 1999 (Stand am 15. April 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -706,15 +706,13 @@ gefährden; es hört den Nachrichtendienst des Bundes (NDB) vorgängig an. Polit
 bedeutsame Fälle sowie Anträge auf Ausweisung aus der Schweiz nach Artikel 121
 Absatz 2 der Bundesverfassung59 legt es nach Rücksprache mit dem EDA und dem
 NDB dem Departement vor; dieses kann sie dem Bundesrat zum Entscheid unterbreiten.60
-2 Es leitet Nachforschungen nach dem Aufenthalt von Personen und Sachen sowie
-
-nach vermissten Personen im In- und Ausland.
+2 …61
 3 Es ist die verfügende Behörde für im Ausland beantragte Ausweise gemäss Aus-
 
-weisgesetz vom 22. Juni 200161.
+weisgesetz vom 22. Juni 200162.
 4 Es trifft in Zusammenarbeit mit den Kantonen Massnahmen zur Verhinderung von
 
-Gewalt anlässlich von Sportveranstaltungen.62
+Gewalt anlässlich von Sportveranstaltungen.63
 
 54
 55
@@ -725,6 +723,7 @@ Gewalt anlässlich von Sportveranstaltungen.62
 60
 61
 62
+63
 
 Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4787).
@@ -739,6 +738,8 @@ Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
 SR 101
 Fassung gemäss Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst
 des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+Aufgehoben durch Ziff. I der V vom 2. März 2018, mit Wirkung seit 15. April 2018
+(AS 2018 1241).
 SR 143.1
 Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4787).
@@ -751,9 +752,19 @@ Bundesrat und Bundesverwaltung
 
 5 Es ist zuständig für die Beschlagnahme und Einziehung von Propagandamaterial
 
-mit zu Gewalt aufrufendem Inhalt; es hört den NDB vorgängig an.63
+mit zu Gewalt aufrufendem Inhalt; es hört den NDB vorgängig an.64
+Art. 11a65
 
-5. Abschnitt:64 Staatssekretariat für Migration65
+Vereinbarungen mit den Kantonen im polizeilichen Bereich
+
+1 Der Bund kann mit den Kantonen im Rahmen von Organisationen für die Beratung
+
+und Ausbildung im polizeilichen Bereich zusammenarbeiten und gemeinsame Einrichtungen betreiben. Er kann die Kantone operativ unterstützen.
+2 Der Bundesrat vereinbart mit den Kantonen die Einzelheiten der Zusammenarbeit
+
+nach Absatz 1, insbesondere zur Aufgabenwahrnehmung, Organisation und Finanzierung.
+
+5. Abschnitt:66 Staatssekretariat für Migration67
 Art. 12
 
 Ziele und Funktionen
@@ -761,7 +772,17 @@ Ziele und Funktionen
 1 Das Staatsekretariat für Migration (SEM) ist die Fachbehörde des Bundes für die
 
 Belange der Ein- und Auswanderung, des Ausländerrechts, des Asyl- und Flüchtlingsrechts sowie des Schweizer Bürgerrechts. Es verfolgt insbesondere folgende
-Ziele:66
+Ziele:68
+
+64
+
+65
+66
+67
+68
+
+12
+
 a.
 
 Gewährleistung einer kohärenten Ausländerpolitik; dazu gehören namentlich:
@@ -776,7 +797,23 @@ b.
 Umsetzung der schweizerischen Asyl- und Flüchtlingspolitik gemäss den
 Vorgaben der eidgenössischen Räte und des Bundesrates; dazu gehört insbesondere die Gewährleistung einer kohärenten Aufnahme- und Rückkehrpolitik;
 
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Fassung gemäss
+Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in
+Kraft seit 1. Jan. 2010 (AS 2009 6937).
+Eingefügt durch Ziff. I der V vom 2. März 2018, in Kraft seit 15. April 2018
+(AS 2018 1241).
+Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
+Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4451).
+Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4451).
+
+Organisationsverordnung für das EJPD
+
 c.
+
+172.213.1
 
 Schaffung günstiger Rahmenbedingungen für die Integration der in der
 Schweiz lebenden ausländischen Bevölkerung und für eine ausgeglichene
@@ -784,35 +821,11 @@ demografische und soziale Entwicklung.
 
 2 Zur Verfolgung der Ziele nach Absatz 1 im Ausländerbereich und im Bereich des
 
-Schweizer Bürgerrechts nimmt das SEM67 folgende Funktionen wahr:
+Schweizer Bürgerrechts nimmt das SEM69 folgende Funktionen wahr:
 a.
-
-63
-
-64
-65
-66
-67
-
-12
 
 In Zusammenarbeit mit dem EDA und weiteren interessierten Bundesstellen
 erarbeitet es die Grundlagen der schweizerischen Visumspolitik und entwickelt Strategien zur Missbrauchsbekämpfung im Bereich des Ausländerrechts unter Berücksichtigung der internationalen Lage und setzt diese um.
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4787). Fassung gemäss
-Anhang 4 Ziff. II 9 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in
-Kraft seit 1. Jan. 2010 (AS 2009 6937).
-Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4813).
-Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4451).
-Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4451).
-Ausdruck gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4451). Die Anpassung wurde im ganzen Text vorgenommen.
-
-Organisationsverordnung für das EJPD
-
-172.213.1
 
 b.
 
@@ -866,7 +879,18 @@ Es unterstützt die Kantone beim Vollzug von Wegweisungen.
 
 nationaler und internationaler Ebene und erarbeitet Entscheidgrundlagen für die
 Migrationspolitik des Bundesrates.
+
+69
+
+Ausdruck gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4451). Die Anpassung wurde im ganzen Text vorgenommen.
+
+13
+
+172.213.1
 Art. 13
+
+Bundesrat und Bundesverwaltung
 
 Besondere Aufgaben
 
@@ -875,23 +899,11 @@ Besondere Aufgaben
 rechtlichen Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen.
 2 Es bereitet in Absprache mit dem EDA Staatsverträge über die Rückübernahme
 
-und den Transit sowie über Migrationspartnerschaften vor und vollzieht sie.68
+und den Transit sowie über Migrationspartnerschaften vor und vollzieht sie.70
 3 Es stellt Ausweisschriften für Flüchtlinge, Schriften- und Staatenlose aus.
-
-68
-
-Fassung gemäss Ziff. I 3 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
-
-13
-
-172.213.1
-
-Bundesrat und Bundesverwaltung
-
 4 Es unterhält einen Informations- und Beratungsdienst für die Vermittlung von
 
-Stagiaires.69
+Stagiaires.71
 Art. 14
 
 Besondere Zuständigkeiten
@@ -901,31 +913,27 @@ Besondere Zuständigkeiten
 Bürgerrecht ermächtigt.
 2 Es ist in den Bereichen des Ausländer- und Bürgerrechts berechtigt, gegen letzt-
 
-instanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.70
+instanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.72
 3 Es ist zuständig für die Anerkennung von Staatenlosen.
 
 6. Abschnitt: …
-Art. 15–1671
+Art. 15–1673
 
 7. Abschnitt: …
-Art. 17–1872
+Art. 17–1874
 
-8. Abschnitt: …
-Art. 19–2173
-
-9. Abschnitt: …
-Art. 22–2474
-
-69
 70
 
 71
 72
+
 73
 74
 
 14
 
+Fassung gemäss Ziff. I 3 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 Fassung gemäss Art. 76 Ziff. 2 der Auslandschweizerverordnung vom 7. Okt. 2015, in
 Kraft seit 1. Nov. 2015 (AS 2015 3879).
 Fassung gemäss Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
@@ -934,21 +942,23 @@ Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003, mit Wirkung seit 1. Juli 20
 (AS 2003 2122).
 Aufgehoben durch Ziff. I der V vom 28. Juni 2000, mit Wirkung seit 1. Juli 2000
 (AS 2000 1849).
-Aufgehoben durch Anhang Ziff. 3 der V vom 21. Nov. 2012 über das Eidgenössische
-Institut für Metrologie, mit Wirkung seit 1. Jan. 2013 (AS 2012 6887).
-Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4813).
 
 Organisationsverordnung für das EJPD
 
 172.213.1
 
+8. Abschnitt: …
+Art. 19–2175
+
+9. Abschnitt: …
+Art. 22–2476
+
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
-1. Abschnitt:75
+1. Abschnitt:77
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
-Art. 2576
+Art. 2578
 Der mit der Überwachung des Post- und Fernmeldeverkehrs betraute Dienst im
-Sinne von Artikel 3 des Bundesgesetzes vom 18. März 201677 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
+Sinne von Artikel 3 des Bundesgesetzes vom 18. März 201679 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
 Art. 26 und 27
 Aufgehoben
 
@@ -961,17 +971,7 @@ internationales Recht den Behörden und Privaten den Zugang zu Informationen üb
 ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
 2 Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem
 
-Bundesgesetz vom 6. Oktober 197878 über das Schweizerische Institut für Rechtsvergleichung.
-
-3. Abschnitt: Eidgenössisches Institut für Geistiges Eigentum
-Art. 29
-1 Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundes-
-
-gesetz vom 24. März 199579 über Statut und Aufgaben des IGE die Fachbehörde des
-Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen80.
-2 Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom
-
-Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
+Bundesgesetz vom 6. Oktober 197880 über das Schweizerische Institut für Rechtsvergleichung.
 75
 76
 77
@@ -979,13 +979,15 @@ Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 79
 80
 
+Aufgehoben durch Anhang Ziff. 3 der V vom 21. Nov. 2012 über das Eidgenössische
+Institut für Metrologie, mit Wirkung seit 1. Jan. 2013 (AS 2012 6887).
+Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4813).
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5051).
 Fassung gemäss Art. 73 Ziff. 1 der V vom 15. Nov. 2017 über die Überwachung des Postund Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 147).
 SR 780.1
 SR 425.1
-SR 172.010.31
-SR 231.1–232.23, 0.231.0–0.232.163.
 
 15
 
@@ -993,11 +995,20 @@ SR 231.1–232.23, 0.231.0–0.232.163.
 
 Bundesrat und Bundesverwaltung
 
+3. Abschnitt: Eidgenössisches Institut für Geistiges Eigentum
+Art. 29
+1 Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundes-
+
+gesetz vom 24. März 199581 über Statut und Aufgaben des IGE die Fachbehörde des
+Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen82.
+2 Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom
+
+Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 3 Das IGE ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht
 
-berechtigt.81
+berechtigt.83
 
-4. Abschnitt:82 Eidgenössische Revisionsaufsichtsbehörde
+4. Abschnitt:84 Eidgenössische Revisionsaufsichtsbehörde
 Art. 29a
 1 Die Eidgenössische Revisionsaufsichtsbehörde ist die Fachbehörde des Bundes für
 
@@ -1007,27 +1018,27 @@ Revisionsstellen von Publikumsgesellschaften und die Gewährung von Amts- und
 Rechtshilfe im Bereich der Revisionsaufsicht.
 2 Ihre Stellung, ihre Aufgaben und Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200583, der Revisionsaufsichtsverordnung vom 22. August 200784 und nach den massgeblichen internationalen Abkommen.
+sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200585, der Revisionsaufsichtsverordnung vom 22. August 200786 und nach den massgeblichen internationalen Abkommen.
 
-5. Abschnitt:85 Eidgenössische Spielbankenkommission
+5. Abschnitt:87 Eidgenössische Spielbankenkommission
 Art. 29b
 1 Organisation und Aufgaben der Eidgenössischen Spielbankenkommission richten
 
-sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199886.
-2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
-
-zugeordnet.
-
+sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199888.
 81
-
 82
 83
+
 84
 85
 86
+87
+88
 
 16
 
+SR 172.010.31
+SR 231.1–232.23, 0.231.0–0.232.163.
 Eingefügt durch Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 Eingefügt durch Anhang Ziff. II 2 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
@@ -1042,7 +1053,11 @@ Organisationsverordnung für das EJPD
 
 172.213.1
 
-6. Abschnitt:87
+2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
+
+zugeordnet.
+
+6. Abschnitt:89
 Eidgenössische Schiedskommission für die Verwertung
 von Urheberrechten und verwandten Schutzrechten
 Art. 29c
@@ -1050,13 +1065,13 @@ Art. 29c
 
 und Aufgaben der Eidgenössischen Schiedskommission für die
 Verwertung von Urheberrechten und verwandten Schutzrechten richten sich nach
-den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199288.
+den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199290.
 
 2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
 
 zugeordnet.
 
-7. Abschnitt:89 Eidgenössisches Institut für Metrologie
+7. Abschnitt:91 Eidgenössisches Institut für Metrologie
 Art. 29d
 1 Das
 
@@ -1065,7 +1080,7 @@ Bundes für das Messwesen.
 
 2 Seine Organisation und seine Aufgaben richten sich nach dem Messgesetz vom
 
-17. Juni 201190 und dem Bundesgesetz vom 17. Juni 201191 über das Eidgenössische
+17. Juni 201192 und dem Bundesgesetz vom 17. Juni 201193 über das Eidgenössische
 Institut für Metrologie.
 3 Das METAS ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundes-
 
@@ -1082,12 +1097,11 @@ Art. 31
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
-
-87
-88
 89
 90
 91
+92
+93
 
 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5051).
@@ -1109,15 +1123,15 @@ Anhang
 Aufhebung und Änderung bisherigen Rechts
 I
 Der nachfolgende Erlass wird aufgehoben:
-Verordnung vom 7. September 197792 über die Vertretung des Bundesrates vor der
+Verordnung vom 7. September 197794 über die Vertretung des Bundesrates vor der
 Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für
 Menschenrechte
 II
 Die nachfolgenden Erlasse werden wie folgt geändert:
-…93
+…95
 
-92
-93
+94
+95
 
 18
 
