@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordonnance du 16 janvier 1991 sur le service de l'emploi et la location de services (Ordonnance sur le service de l'emploi, OSE)"
 short: "OSE"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20140101-fr-pdf-a.pdf"
+version: "2018-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20180417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20180417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,16 +19,18 @@ sur le service de l’emploi et la location de services
 du 16 janvier 1991 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
-vu l’art. 41, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi
-et la location de services (LSE)1,
+vu l’art. 41, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi et la
+location de services (LSE)1,
 arrête:
 
 Chapitre 1
 Section 1
-Art. 1
 
 Le placement privé
 Délimitation des activités soumises à autorisation
+
+Art. 1
+
 Activité de placement
 (art. 2, al. 1, LSE)
 
@@ -71,7 +73,7 @@ Introduite par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc.
 823.111
 Art. 1a4
 
-Marché du travail et possibilités de travail
+Marché du travail et possibilité de travail
 
 Canaux de placement
 (art. 2, al. 1, LSE)
@@ -194,18 +196,17 @@ Une succursale sise dans le même canton que la maison mère est autorisée à e
 des activités de placement dès que la maison mère en a déclaré l’ouverture a l’autorité compétente.
 
 Section 2
-Art. 8
 
 Conditions d’octroi de l’autorisation
+
+Art. 8
+
 Conditions auxquelles doit répondre l’entreprise
 (art. 3, al. 1, let. c, LSE)
 
 1 Une autorisation ne sera pas accordée lorsque l’activité de placement est suscepti-
 
 ble d’être liée à d’autres affaires:
-
-5
-
 a.
 
 qui entravent la liberté de décision des demandeurs d’emploi ou des
@@ -216,16 +217,21 @@ b.
 qui accroissent, en leur imposant des obligations supplémentaires, leur
 dépendance à l’égard du placeur.
 
+2 Ne peuvent obtenir d’autorisation notamment:6
+
+5
+6
+
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5321).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
 
 3
 
 823.111
 
-Marché du travail et possibilités de travail
-
-2 Ne peuvent obtenir d’autorisation notamment:6
+Marché du travail et possibilité de travail
 
 a.
 
@@ -239,17 +245,13 @@ c.
 
 les établissements de crédit;
 
-d.7
-
-les personnes qui dirigent un établissement de ce genre ou y travaillent.
-
+d.7 les personnes qui dirigent un établissement de ce genre ou y travaillent.
 3 L’autorisation peut faire l’objet d’un refus, lorsque l’auteur de la demande veut
 
 placer des demandeurs d’emploi auprès de personnes dont il n’est pas indépendant.8
-Conditions auxquelles doivent répondre les personnes responsables
-
 Art. 99
 
+Conditions auxquelles doivent répondre les personnes responsables
 (art. 3, al. 2, let. b, LSE)
 
 Les personnes titulaires d’un certificat de fin d’apprentissage ou d’une formation
@@ -287,7 +289,7 @@ Examen du modèle du contrat de placement
 L’autorité qui délivre l'autorisation examine le modèle du contrat de placement des
 entreprises qui exigent une taxe d'inscription ou une commission de placement de la
 part des demandeurs d’emploi.
-6
+
 7
 8
 9
@@ -295,8 +297,6 @@ part des demandeurs d’emploi.
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
 Introduite par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
 Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
@@ -346,9 +346,11 @@ le dossier de sa propre demande d’autorisation.
 3 L’art. 11 est applicable par analogie.
 
 Section 3
-Art. 13
 
 Octroi, retrait et suppression de l’autorisation
+
+Art. 13
+
 Autorisation
 (art. 4, LSE)
 
@@ -369,11 +371,14 @@ b.
 
 les noms des responsables du placement;
 
+c.
+
+l’adresse des locaux commerciaux qui ne sont pas situés au siège de l’entreprise;
 Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5321).
 Nouvelle dénomination selon l’art. 22 al. 1 ch. 13 de l’O du 17 nov. 1999, en vigueur
-depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le
-texte.
+depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout
+le texte.
 RS 172.010.14
 Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5321).
@@ -381,14 +386,9 @@ Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 
 5
 
 823.111
-
-Marché du travail et possibilités de travail
-
-c.
-
-l’adresse des locaux commerciaux qui ne sont pas situés au siège de l’entreprise;
-
 d.
+
+Marché du travail et possibilité de travail
 
 le champ d’application géographique et matériel de l’autorisation.
 
@@ -437,6 +437,16 @@ a cessé toute activité de placement.
 
 placements durant toute une année civile.
 
+Section 4
+
+Droits et obligations du placeur
+
+Art. 17
+
+Comptabilité
+
+Le placeur tient la comptabilité des taxes d’inscription et des commissions de placement encaissées pour chaque demandeur d’emploi.
+
 15
 
 6
@@ -446,18 +456,9 @@ Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1e
 
 O sur le service de l’emploi
 
-Section 4
-
-Droits et obligations du placeur
-
-Art. 17
-
-Comptabilité
+Art. 18
 
 823.111
-
-Le placeur tient la comptabilité des taxes d’inscription et des commissions de placement encaissées pour chaque demandeur d’emploi.
-Art. 18
 
 Observation du marché du travail
 (art. 7, al. 2, LSE)
@@ -515,13 +516,7 @@ après résiliation du mandat de placement, qu’avec l’assentiment de la pers
 4 Les intéressés doivent avoir donné leur assentiment par écrit et peuvent le retirer en
 
 tout temps. La personne concernée doit être informée de ce droit.
-
-7
-
-823.111
 Art. 20
-
-Marché du travail et possibilités de travail
 
 Commission de placement à charge des demandeurs d’emploi
 (art. 9, al. 1, LSE)
@@ -529,6 +524,13 @@ Commission de placement à charge des demandeurs d’emploi
 1 La commission de placement est calculée en pour-cent du salaire annuel brut con-
 
 venu avec le travailleur placé.
+
+7
+
+823.111
+
+Marché du travail et possibilité de travail
+
 2 La commission de placement pour la fourniture d’un rapport de travail de durée
 
 déterminée ne dépassant pas douze mois est calculée en pour-cent du salaire brut
@@ -618,9 +620,9 @@ Art. 25
 Frais d’exploitation à prendre en compte
 (art. 11, al. 2, LSE)
 
-1 Les frais de personnel et les frais d’exploitation proprement dits sont pris en comp-
+1 Les frais de personnel et les frais d’exploitation proprement dits sont pris en
 
-te à titre de frais d’exploitation.
+compte à titre de frais d’exploitation.
 2 Lorsque le déficit d’exploitation dépasse 30 % des frais d’exploitation, la Confédé-
 
 ration peut exceptionnellement couvrir la totalité de ce déficit, si aucune autre solution n’est envisageable et que l’existence même de l’institution est de ce fait sérieusement menacée. On tiendra compte en l’occurrence de la force économique de
@@ -629,10 +631,12 @@ contributions.
 
 Chapitre 2
 Section 1
-Art. 26
 
 La location de services
 Principes
+
+Art. 26
+
 Activité de location de services
 (art. 12, al. 1, LSE)
 
@@ -667,7 +671,7 @@ Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 
 
 823.111
 
-Marché du travail et possibilités de travail
+Marché du travail et possibilité de travail
 
 3 La location de services de travailleurs dont les services ont déjà été loués (sous-
 
@@ -743,14 +747,16 @@ Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 
 O sur le service de l’emploi
 
 Section 2
+
+Délimitation des activités soumises à autorisation
+
 Art. 28
+
+Formes de location de services soumises à autorisation
 
 823.111
 
-Délimitation des activités soumises à autorisation
-Formes de location de services soumises à autorisation
 (art. 12, al. 1, LSE)
-
 1 La location de services n’est soumise à autorisation que sous la forme du travail
 
 temporaire et de la mise à disposition de travailleurs à titre principal (travail en
@@ -803,7 +809,7 @@ Abrogé par le ch. I de l’O du 16 juin 2006, avec effet au 1er juil. 2006 (RO 
 
 823.111
 
-Marché du travail et possibilités de travail
+Marché du travail et possibilité de travail
 
 Section 3
 
@@ -954,7 +960,7 @@ Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 
 
 823.111
 
-Marché du travail et possibilités de travail
+Marché du travail et possibilité de travail
 
 équivalente des sûretés sera bloquée jusqu’à ce que ces créances aient été honorées
 ou éteintes.
@@ -1045,9 +1051,11 @@ le dossier de sa propre demande d’autorisation.
 3 L’art. 40 est applicable par analogie.
 
 Section 4
-Art. 42
 
 Octroi, retrait et suppression de l’autorisation
+
+Art. 42
+
 Autorisation
 (art. 15, LSE)
 
@@ -1098,7 +1106,7 @@ Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 
 823.111
 a.
 
-Marché du travail et possibilités de travail
+Marché du travail et possibilité de travail
 
 lui retirer l’autorisation sans lui impartir de délai pour régulariser sa situation;
 
@@ -1245,7 +1253,7 @@ Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 
 
 823.111
 
-Marché du travail et possibilités de travail
+Marché du travail et possibilité de travail
 
 abis.36 les frais;
 b.
@@ -1336,7 +1344,7 @@ a.
 Introduite par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5321).
 RS 220
-Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 965).
 
 O sur le service de l’emploi
@@ -1354,6 +1362,7 @@ Retraite anticipée
 (art. 20, al. 3, LSE)
 
 1 Si une convention collective de travail déclarée de force obligatoire prévoit une
+
 obligation de verser une contribution de retraite anticipée, cette obligation naît le
 jour où un travailleur entre dans le champ d’application de cette convention collective.
 2 Sont exemptés de l’obligation de verser la contribution les travailleurs:
@@ -1399,9 +1408,9 @@ travail41 est applicable par analogie.
 40
 41
 
-Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 965).
-Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 965).
 RS 221.215.311
 
@@ -1410,14 +1419,14 @@ RS 221.215.311
 823.111
 Art. 48e42
 
-Marché du travail et possibilités de travail
+Marché du travail et possibilité de travail
 
 Obligation de rendre compte et de présenter un rapport
 (art. 20 LSE)
 
-1 Les organes paritaires sont tenus d’informer en tout temps l’autorité de surveillan-
+1 Les organes paritaires sont tenus d’informer en tout temps l’autorité de surveil-
 
-ce, soit le SECO, de la situation en matière de formation continue des travailleurs
+lance, soit le SECO, de la situation en matière de formation continue des travailleurs
 dont les services sont loués, d’application des régimes de retraite anticipée à ces
 travailleurs et des peines conventionnelles et frais de contrôle imposés aux bailleurs
 de services fautifs. Ils établissent chaque année un rapport à l’intention de l’autorité
@@ -1462,7 +1471,7 @@ concernée ne peut être exercée que par une personne d’un sexe donné.
 
 20
 
-Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 965).
 
 O sur le service de l’emploi
@@ -1544,12 +1553,13 @@ Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1e
 21
 
 823.111
+
+Marché du travail et possibilité de travail
+
 Art. 5546
 
-Marché du travail et possibilités de travail
-
-Collaboration des autorités dont relève le marché du travail avec
-les placeurs privés et les bailleurs de services
+Collaboration des autorités dont relève le marché du travail avec les
+placeurs privés et les bailleurs de services
 (art. 35a, al. 2, LSE)
 
 Les données au sens de l’art. 33a, al. 2, LSE qui sont enregistrées dans le système
@@ -1698,7 +1708,7 @@ ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 290
 823.111
 Art. 60
 
-Marché du travail et possibilités de travail
+Marché du travail et possibilité de travail
 
 Rapports des cantons sur le marché du travail
 (art. 36, al. 2, LSE)
