@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Bundesgesetz vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)"
 short: "AVG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20170101-de-pdf-a.pdf"
+version: "2018-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20180417/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20180417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -622,7 +622,7 @@ muss der Verleiher anrechnen.
 vertrag nichtig. In diesem Fall sind die Bestimmungen des Obligationenrechts10 über
 unerlaubte Handlungen und ungerechtfertigte Bereicherung anwendbar.
 
-3. Kapitel: …
+3. Abschnitt: …
 Art. 2311
 
 4. Kapitel: Öffentliche Arbeitsvermittlung

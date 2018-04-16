@@ -5,14 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (Legge sul collocamento, LC)"
 short: "LC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20170101-it-pdf-a.pdf"
+version: "2018-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20180417/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20180417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-823.11
 Legge federale
 sul collocamento e il personale a prestito
+
+823.11
+
 (Legge sul collocamento, LC)
 del 6 ottobre 1989 (Stato 1° gennaio 2017)
 
@@ -70,12 +72,13 @@ FF 1985 III 503
 
 Mercato del lavoro e occasioni di lavoro
 
-3 Chiunque si occupa regolarmente del collocamento all’estero o dall’estero (collo-
-
-camento in relazione con l’estero) deve chiedere, oltre all’autorizzazione cantonale,
+3 Chiunque si occupa regolarmente del collocamento all’estero o dall’estero (collocamento in relazione con l’estero) deve chiedere, oltre all’autorizzazione cantonale,
 un’autorizzazione della Segreteria di Stato dell’economia4 (SECO)5.
-4 È considerato collocamento dall’estero anche il collocamento di uno straniero
+4È
+
+considerato collocamento dall’estero anche il collocamento di uno straniero
 dimorante in Svizzera, ma non ancora autorizzato ad esercitare un’attività lucrativa.
+
 5 Per le succursali che hanno la sede in un Cantone diverso da quello della sede
 
 principale, dev’essere chiesta un’autorizzazione d’esercizio; se hanno la sede nello
@@ -92,7 +95,7 @@ a.
 
 b.
 
-dispone di un locale d’affari adeguato; w
+dispone di un locale d’affari adeguato;
 
 c.
 
@@ -117,6 +120,7 @@ godere di buona reputazione.
 l’autorizzazione di esercitare un’attività di collocamento in relazione con
 l’estero è inoltre necessario che le persone responsabili della gestione assicurino che
 l’azienda dispone di conoscenze sufficienti sulle condizioni negli Stati interessati.
+
 4 L’autorizzazione per uffici di collocamento di istituzioni professionali e di utilità pubblica è rilasciata se sono adempiuti i presupposti di cui ai capoversi 1 lettera c, 2 e 3.
 5 Il Consiglio federale disciplina i particolari.
 
@@ -190,7 +194,6 @@ Obblighi specifici del collocatore
 indicare il suo nome e il suo indirizzo esatto. Gli annunci devono corrispondere alle
 condizioni effettive.
 2 Al fine di seguire l’andamento del mercato del lavoro, l’autorità di rilascio può
-
 obbligare il collocatore a fornirle dati statistici impersonali sulla sua attività.
 3 Il collocatore può elaborare i dati concernenti le persone in cerca d’impiego e i posti
 
@@ -240,7 +243,7 @@ di esercitare un’attività lucrativa. Il collocatore può però esigere, già 
 contratto di lavoro, un congruo indennizzo per le spese e gli oneri effettivi.
 4 Il Consiglio federale stabilisce le tasse d’iscrizione e le provvigioni di collocamento.
 
-Sezione 3: …
+Sezione 3: ...
 Art. 106
 
 Sezione 4: Contributi finanziari in favore del collocamento privato
@@ -435,7 +438,6 @@ Obblighi specifici del prestatore
 e il suo indirizzo esatto. Negli annunci deve menzionare chiaramente che i lavoratori
 sono assunti per la fornitura di personale a prestito.
 2 Al fine di seguire l’andamento del mercato del lavoro, l’autorità di rilascio può
-
 obbligare il prestatore a fornirle dati statistici impersonali sulla sua attività.
 3 Il prestatore può elaborare i dati concernenti i lavoratori e trasmetterli ad imprese
 
@@ -529,9 +531,9 @@ formazione continua e d’esecuzione, le pertinenti disposizioni si applicano an
 prestatore, nel qual caso i contributi devono essere versati in funzione della durata
 dell’impiego.10 Il Consiglio federale disciplina i particolari.
 2 L’organo paritetico di controllo previsto nel contratto collettivo di obbligatorietà
+
 generale ha il diritto di controllare il prestatore. Se accerta infrazioni che non siano di
 lieve entità, deve darne comunicazione all’ufficio cantonale del lavoro e può:
-
 a.
 
 infliggere al prestatore una pena convenzionale secondo quanto disposto dal
@@ -609,9 +611,7 @@ f.
 il costo della fornitura di personale a prestito, comprese le prestazioni sociali,
 gli assegni, le spese e le prestazioni accessorie.
 
-2 Sono nulli gli accordi che intralciano o impediscono l’impresa acquisitrice di con-
-
-cludere con il lavoratore un contratto di lavoro al termine dell’impiego.
+2 Sono nulli gli accordi che intralciano o impediscono l’impresa acquisitrice di concludere con il lavoratore un contratto di lavoro al termine dell’impiego.
 3 Sono nondimeno ammessi gli accordi secondo i quali il prestatore può esigere
 
 un’indennità dall’impresa acquisitrice qualora l’impiego sia durato meno di tre mesi e
@@ -628,7 +628,7 @@ delle obbligazioni12 sugli atti illeciti e sull’indebito arricchimento.
 
 Section 3:
 
-…
+...
 
 Art. 2313
 
@@ -643,7 +643,6 @@ notificano ed i posti vacanti annunciati. Consigliano le persone in cerca d’im
 datori di lavoro nella scelta o nell’occupazione di un posto di lavoro e si adoperano per
 procurare posti di lavoro e manodopera adeguati.
 2 Per il collocamento, tengono conto dei desideri individuali, delle qualità e delle
-
 capacità professionali delle persone in cerca d’impiego, come pure dei bisogni e della
 situazione aziendale del datore di lavoro nonché della situazione generale del mercato
 del lavoro.
@@ -674,13 +673,11 @@ persone che desiderano esercitare un’attività lucrativa all’estero.14
 derano rimpatriare e coordina gli sforzi degli uffici del lavoro per il collocamento
 degli Svizzeri rimpatriati.15
 2bis La Confederazione può sostenere la ricerca di posti di lavoro all’estero con altri
-
 provvedimenti.16
-3 La
-
-Segreteria di Stato della migrazione (SEM) 17 colloca praticanti stranieri e
+3 La Segreteria di Stato della migrazione (SEM) 17 colloca praticanti stranieri e
 svizzeri sul fondamento degli accordi interstatali sullo scambio di praticanti. A tal
 fine, può chiedere la cooperazione degli uffici del lavoro.
+
 Art. 26
 
 Obbligo di collocare e imparzialità
@@ -753,9 +750,7 @@ Art. 29
 Obbligo dei datori di lavoro di annunciare i licenziamenti e le chiusure
 d’impresa
 
-1 Il datore di lavoro è tenuto ad annunciare al più presto all’ufficio del lavoro compe-
-
-tente, ma al più tardi al momento in cui notifica le disdette, qualsiasi licenziamento di
+1 Il datore di lavoro è tenuto ad annunciare al più presto all’ufficio del lavoro competente, ma al più tardi al momento in cui notifica le disdette, qualsiasi licenziamento di
 un numero importante di lavoratori e qualsiasi chiusura d’impresa.
 2 Il Consiglio federale determina le eccezioni all’obbligo di annunciare.
 
@@ -792,11 +787,9 @@ RS 837.0
 Mercato del lavoro e occasioni di lavoro
 
 3 Sorveglia il collocamento privato in relazione con l’estero e la fornitura all’estero di
-
 personale a prestito.
-4 Può organizzare, in collaborazione con i Cantoni, corsi di formazione e di forma-
+4 Può organizzare, in collaborazione con i Cantoni, corsi di formazione e di formazione continua per il personale delle autorità preposte al mercato del lavoro.21
 
-zione continua per il personale delle autorità preposte al mercato del lavoro.21
 Art. 32
 
 Cantoni
@@ -815,12 +808,11 @@ Collaborazione
 equilibrarlo a livello nazionale. Nelle singole regioni economiche, le autorità dei
 Cantoni interessati collaborano direttamente.
 2 Gli uffici del lavoro si adoperano affinché le associazioni dei datori di lavoro e dei
-
 lavoratori, come anche le altre organizzazioni attive nel settore del collocamento
 cooperino efficacemente all’esecuzione dei provvedimenti in questo campo.
 3 Il Consiglio federale disciplina la competenza delle autorità preposte al mercato del
-
 lavoro e quella delle istituzioni dell’assicurazione invalidità in materia di collocamento degli invalidi e degli andicappati.
+
 Art. 33a22
 
 Trattamento di dati personali
@@ -964,7 +956,6 @@ d.
 alle autorità istruttorie penali, qualora sia necessario per denunciare o impedire un crimine.
 
 3 I dati d’interesse generale in relazione all’applicazione della presente legge possono
-
 essere pubblicati. L’anonimato delle persone in cerca di lavoro e dei datori di lavoro è
 garantito.
 4 Negli altri casi i dati possono essere comunicati a terzi alle condizioni seguenti:
@@ -982,7 +973,6 @@ persona in cerca di lavoro.
 
 5 Possono essere comunicati solo i dati necessari per l’obiettivo perseguito.
 6 Il Consiglio federale disciplina le modalità di comunicazione e d’informazione della
-
 persona interessata.
 7 I dati sono di norma comunicati per scritto e gratuitamente. Il Consiglio federale può
 
@@ -1015,7 +1005,6 @@ le autorità competenti in caso di ricorso contro decisioni prese in virtù dell
 presente legge, per i dati necessari all’adempimento di tale compito.
 
 2 Nel caso di dati relativi alla salute, la cui comunicazione potrebbe ripercuotersi
-
 negativamente sulla salute della persona autorizzata a consultare gli atti, questa può
 essere tenuta a designare un medico che glieli comunichi.
 
@@ -1058,12 +1047,10 @@ l’invalidità e dell’orientamento professionale;
 
 e.33 agevolare la collaborazione fra gli organi dell’assicurazione contro la disoccupazione, il servizio pubblico di collocamento, i collocatori privati e i datori
 di lavoro.
-2 Il sistema d’informazione può trattare dati personali, compresi quelli degni di par-
-
-ticolare protezione conformemente all’articolo 33a capoverso 2, e profili della personalità.
+2 Il sistema d’informazione può trattare dati personali, compresi quelli degni di particolare protezione conformemente all’articolo 33a capoverso 2, e profili della personalità.
 3 I seguenti uffici possono accedere al sistema d’informazione mediante procedura di
-
 richiamo al fine di adempiere i loro compiti legali:
+
 a.
 
 la SECO;
@@ -1168,13 +1155,13 @@ Collaborazione interistituzionale e collaborazione con collocatori
 privati38
 
 1 Ai fini della collaborazione interistituzionale prevista nell’articolo 85f della legge
+
 del 25 giugno 1982 39 sull’assicurazione contro la disoccupazione, gli uffici di
 orientamento professionale, i servizi sociali dei Cantoni e dei Comuni, gli organi di
 esecuzione delle leggi cantonali di aiuto ai disoccupati, dell’assicurazione invalidità,
 dell’assicurazione contro le malattie e della legislazione sull’asilo, le autorità cantonali incaricate della formazione professionale, l’Istituto nazionale svizzero di assicurazione contro gli infortuni, nonché altre istituzioni private o pubbliche importanti
 per la reintegrazione degli assicurati possono essere autorizzati nel caso specifico a
 consultare i dati utili del sistema d’informazione se:
-
 a.
 
 la persona interessata riceve prestazioni da uno di questi organi e dà il suo
@@ -1186,9 +1173,9 @@ gli organi menzionati accordano la reciprocità agli organi di esecuzione
 dell’assicurazione contro la disoccupazione.40
 
 1bis Gli organi di esecuzione dell’assicurazione contro la disoccupazione e gli uffici
+
 dell’assicurazione invalidità sono reciprocamente esonerati dall’obbligo del segreto
 nell’ambito della collaborazione interistituzionale nella misura in cui:
-
 a.
 
 36
@@ -1206,10 +1193,10 @@ in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
 FF 2000 205).
 Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 254).
+(RU 2003 1728; FF 2001 1967).
 RS 837.0
 Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 254).
+(RU 2003 1728; FF 2001 1967).
 
 L sul collocamento
 
@@ -1228,10 +1215,10 @@ contro la disoccupazione e dell’assicurazione invalidità.41
 consenso dell’interessato e, in casi specifici, anche oralmente. Occorre in seguito
 informare l’interessato sullo scambio di dati e sul suo contenuto.42
 2 I collocatori privati che dispongono di un’autorizzazione di collocamento possono
-
 accedere ai dati del sistema d’informazione mediante un’adeguata procedura di
 richiamo. A tal fine i dati devono essere resi anonimi. L’obbligo d’anonimato viene
 meno soltanto se la persona in cerca di lavoro dà il proprio consenso scritto.
+
 Art. 35b43
 
 Elenco delle imprese private di collocamento e di fornitura di
@@ -1256,9 +1243,10 @@ del lavoro.44
 nel loro Cantone. Presentano rapporto alla SECO sulla situazione del mercato del
 lavoro, come anche sul collocamento pubblico e privato e sulla fornitura di personale
 a prestito.
-3 I risultati sono pubblicati in modo tale da escludere qualsiasi riferimento alle persone interessate.45
-4 I dati raccolti per l’osservazione del mercato del lavoro possono essere utilizzati
+3 I risultati sono pubblicati in modo tale da escludere qualsiasi riferimento alle per-
 
+sone interessate.45
+4 I dati raccolti per l’osservazione del mercato del lavoro possono essere utilizzati
 soltanto a scopi statistici.
 
 41
@@ -1268,9 +1256,9 @@ soltanto a scopi statistici.
 45
 
 Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 254).
+FF 2001 1967).
 Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 254).
+FF 2001 1967).
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
 FF 2000 205).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 9 ott. 1992 sulla statistica federale,
@@ -1305,7 +1293,7 @@ b.47 il Tribunale amministrativo federale per le decisioni di prima istanza dell
 autorità federali;
 c.48 il Tribunale federale conformemente alla legge del 17 giugno 2005 49 sul
 Tribunale federale.
-d.50 …
+d.50 ...
 3 Il procedimento dinanzi alle autorità cantonali è retto dal diritto procedurale canto-
 
 nale, sempreché il diritto federale non disponga altrimenti. La procedura davanti alle
@@ -1337,7 +1325,7 @@ in qualità di collocatore o prestatore, colloca stranieri o li assume come lavo
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 219; FF 2001 3764).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 RS 173.110
@@ -1380,7 +1368,6 @@ f.
 viola l’obbligo del segreto (art. 7, 18 e 34).
 
 3 Chiunque commette, per negligenza, un’infrazione di cui ai capoversi 1 o 2 lettere
-
 b–f è punito con la multa sino a 20000 franchi. Nei casi poco gravi si può prescindere
 da ogni pena.
 4 Chiunque ottiene un’autorizzazione fornendo indicazioni inesatte o fallaci o dissi-
@@ -1388,7 +1375,6 @@ da ogni pena.
 mulando fatti essenziali è punito con una pena detentiva sino a tre anni o con una pena
 pecuniaria.53
 5 Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge
-
 del 22 marzo 197454 sul diritto penale amministrativo.
 6 Il perseguimento penale incombe ai Cantoni.
 
@@ -1433,7 +1419,7 @@ Art. 42
 
 Modificazioni e abrogazioni
 
-1 …55
+1 ...55
 2 Sono abrogate:
 
 a.
