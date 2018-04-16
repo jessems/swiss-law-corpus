@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Verordnung vom 16. Januar 1991 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsverordnung, AVV)"
 short: "AVV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20140101-de-pdf-a.pdf"
+version: "2018-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20180417/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20180417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
