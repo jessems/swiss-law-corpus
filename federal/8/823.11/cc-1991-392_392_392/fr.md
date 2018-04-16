@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services (LSE)"
 short: "LSE"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20170101-fr-pdf-a.pdf"
+version: "2018-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20180417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20180417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -58,9 +58,7 @@ Activités soumises à l’autorisation
 activité de placeur, qui consiste à mettre employeurs et demandeurs d’emploi en
 contact afin qu’ils puissent conclure des contrats de travail, doit avoir obtenu une
 autorisation de l’office cantonal du travail.
-2 Est en outre soumis à autorisation le placement de personnes pour des représenta-
-
-tions artistiques ou des manifestations semblables.
+2 Est en outre soumis à autorisation le placement de personnes pour des représentations artistiques ou des manifestations semblables.
 
 RO 1991 392
 1
@@ -82,7 +80,7 @@ Marché du travail et possibilité de travail
 3 Celui qui s’occupe régulièrement de placement de personnel de l’étranger ou à
 
 l’étranger (placement intéressant l’étranger) doit avoir obtenu une autorisation du
-Secrétariat d’Etat à l’économie (SECO)4 en sus de l’autorisation cantonale.
+Secrétariat d’État à l’économie (SECO)4 en sus de l’autorisation cantonale.
 4 Est assimilé au placement de personnel de l’étranger le placement d’un étranger
 
 qui séjourne en Suisse, mais n’est pas encore autorisé à exercer une activité lucrative.
@@ -248,6 +246,7 @@ tion et d’une commission de placement. Pour les prestations de service faisant
 l’objet d’un arrangement spécial, le placeur peut exiger du demandeur d’emploi le
 versement d’une indemnité supplémentaire.
 2 La commission n’est due par le demandeur d’emploi qu’à partir du moment où le
+
 placement a abouti à la conclusion d’un contrat.
 3 En cas de placement intéressant l’étranger, la commission de placement n’est due
 
@@ -257,11 +256,11 @@ contrat de travail a été signé, exiger un dédommagement équitable pour couv
 dépenses et les frais effectifs.
 4 Le Conseil fédéral fixe les taxes d’inscription et les commissions de placement.
 
-Section 35
+Section 3
 
-…
+...
 
-Art. 10
+Art. 105
 
 Section 4
 
@@ -277,8 +276,7 @@ Art. 11
 a.
 
 aux offices paritaires de placement dépendant d’associations d’employeurs
-et de travailleurs dont l’activité s’étend à l’ensemble du pays, lorsque ces
-offices exercent des activités de placement à la demande du SECO;
+et de travailleurs dont l’activité s’étend à l’ensemble du pays, lorsque ces offices exercent des activités de placement à la demande du SECO;
 
 b.
 
@@ -290,19 +288,17 @@ c.
 aux institutions collaborant à l’application d’arrangements bilatéraux ou
 multilatéraux, notamment en matière d’échanges de stagiaires.
 
-Abrogée par le ch. II 28 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au
-1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Abrogée par l’annexe 1 ch. II 28 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011
+(RO 2010 1739; FF 2006 6841).
 
 Service de l’emploi et location de services. LF
 
 823.11
 
 2 En règle générale, les contributions financières atteignent au maximum 30 % des
-
 frais d’exploitation à prendre en compte; elles ne peuvent dépasser le montant du
 déficit d’exploitation.
 3 Le Conseil fédéral règle les détails; il fixe notamment les frais d’exploitation à
-
 prendre en compte et désigne les institutions ayant droit aux contributions.
 
 Chapitre 3
@@ -320,7 +316,6 @@ Autorisation obligatoire
 (entreprises locataires de services) les services de travailleurs doivent avoir obtenu
 une autorisation de l’office cantonal du travail.
 2 Outre l’autorisation cantonale, une autorisation du SECO est nécessaire pour louer
-
 les services de travailleurs vers l’étranger. La location en Suisse de services de personnel recruté à l’étranger n’est pas autorisée.
 3 Si une succursale n’a pas son siège dans le même canton que la maison mère, elle
 
@@ -429,7 +424,6 @@ Obligation de renseigner
 
 de fournir tous les renseignements nécessaires ainsi que les documents requis.
 2 Lorsqu’il y a présomption sérieuse qu’une personne procure professionnellement
-
 les services de travailleurs à des tiers sans autorisation, l’autorité qui délivre les
 autorisations peut également exiger des renseignements de toutes les personnes et
 entreprises intéressées.
@@ -514,7 +508,7 @@ tions de travail selon les usages locaux et professionnels ou les dispositions l
 
 Introduit par l’art. 2 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et
-ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats
+ses États membres, d’autre part, sur la libre circulation des personnes aux nouveaux États
 membres de la CE et portant approbation de la révision des mesures d’accompagnement
 concernant la libre circulation des personnes, en vigueur depuis le 1er avr. 2006
 (RO 2006 979; FF 2004 5523 6187).
@@ -568,9 +562,9 @@ frais de formation continue et aux frais d’exécution, les dispositions concer
 s’appliquent aussi au bailleur de services, auquel cas les contributions doivent être
 versées au prorata de la durée de l’engagement. Le Conseil fédéral règle les modalités.
 2 L’organe paritaire de contrôle prévu par la convention collective de travail étendue
+
 est habilité à contrôler le bailleur de services. En cas d’infraction grave, il doit en
 informer l’office cantonal du travail et peut:
-
 a.
 
 infliger au bailleur de services une peine prévue par la convention collective
@@ -592,8 +586,7 @@ bailleur de service est également tenu de respecter ce régime envers le travai
 RS 220
 Nouvelle teneur selon l’art. 2 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise
 en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
-nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+la CE et ses États membres, d’autre part, sur la libre circulation des personnes aux nouveaux États membres de la CE et portant approbation de la révision des mesures
 d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
 1er avr. 2006 (RO 2006 979; FF 2004 5523 6187).
 
@@ -648,11 +641,12 @@ le coût de la location de services, y compris les prestations sociales, les all
 taire de services de conclure un contrat de travail avec le travailleur une fois que le
 contrat de location de services arrive à son terme.
 3 Sont toutefois admissibles les accords selon lesquels le bailleur de services peut
-
 exiger de l’entreprise locataire de services le versement d’une indemnité lorsque la
 location de services a duré moins de trois mois et que le travailleur a repris son activité au sein de l’entreprise locataire de services moins de trois mois après la fin de la
 location de ses services à cette entreprise.
-4 L’indemnité atteindra au maximum le montant que l’entreprise locataire de services aurait eu à payer au bailleur de services à titre de frais d’administration et de
+4 L’indemnité atteindra au maximum le montant que l’entreprise locataire de servi-
+
+ces aurait eu à payer au bailleur de services à titre de frais d’administration et de
 bénéfice pour un engagement de trois mois. Le bailleur de services doit imputer sur
 l’indemnité le montant déjà versé au titre de frais d’administration et de bénéfice.
 5 Si le bailleur de services ne possède pas l’autorisation nécessaire, le contrat de
@@ -663,21 +657,21 @@ obligations10 concernant les actes illicites et l’enrichissement illégitime s
 9
 10
 
-Nouvelle teneur selon le ch. II 8 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+Nouvelle teneur selon l’annexe ch. II 8 de la LF du 16 déc. 2005 sur les étrangers, en
+vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
 RS 220
 
 9
 
 823.11
 
-Section 311
+Section 3
 
 Marché du travail et possibilité de travail
 
-…
+...
 
-Art. 23
+Art. 2311
 
 Chapitre 4
 
@@ -694,9 +688,9 @@ et les employeurs lors du choix de l’emploi à occuper ou de la personne à en
 s’efforcent de pourvoir les places vacantes et de placer la main-d’oeuvre de manière
 appropriée.
 2 En plaçant les demandeurs d’emploi, ils tiennent compte de leurs dispositions et
-
 goûts personnels, de leurs aptitudes professionnelles, des besoins de l’employeur et
 de la situation de l’entreprise ainsi que de la conjoncture sur le marché de travail.
+
 Art. 25
 
 Placement intéressant l’étranger
@@ -708,10 +702,12 @@ lucrative à l’étranger sur les prescriptions d’entrée, les possibilités 
 conditions d’existence dans les pays étrangers, sans garantie quant à l’exactitude des
 informations fournies.12
 2 Le SECO soutient les ressortissants suisses voulant rentrer au pays dans leurs
+
 recherches d’emploi et coordonne les efforts des offices du travail tendant au placement des émigrés suisses rentrant au pays.13
 2bis La Confédération peut appuyer, par d’autres mesures, la recherche d’emploi à
+
 l’étranger.14
-3 Le Secrétariat d’Etat aux migrations (SEM)15 place des stagiaires étrangers et
+3 Le Secrétariat d’État aux migrations (SEM)15 place des stagiaires étrangers et
 suisses en application des arrangements, bilatéraux ou multilatéraux sur l’échange de
 stagiaires. Il peut demander le concours des offices du travail pour le placement de
 stagiaires étrangers.
@@ -724,14 +720,14 @@ stagiaires étrangers.
 
 10
 
-Abrogée par le ch. II 28 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au
-1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon le ch. III 5 de l’annexe à la L du 26 sept. 2014 sur les Suisses de
+Abrogée par l’annexe 1 ch. II 28 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011
+(RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de
 l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
-Nouvelle teneur selon le ch. III 5 de l’annexe à la L du 26 sept. 2014 sur les Suisses de
+Nouvelle teneur selon l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de
 l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
-Introduit par le ch. III 5 de l’annexe à la L du 26 sept. 2014 sur les Suisses de l’étranger,
-en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+Introduit par l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de l’étranger, en
+vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
 l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
@@ -779,7 +775,6 @@ Mesures spéciales de lutte contre le chômage
 sible ou très difficile à choisir un mode de reconversion ou de formation continue
 adéquat.16
 2 Les cantons peuvent organiser des cours de reconversion, de formation continue et
-
 d’intégration pour les demandeurs d’emploi dont le placement est impossible ou très
 difficile.17
 3 Ils peuvent organiser des programmes de travail aux conditions fixées à l’art. 72 de
@@ -795,10 +790,10 @@ l’assurance-chômage.
 17
 18
 
-Nouvelle teneur selon le ch. 35 de l’annexe à la LF du 20 juin 2014 sur la formation
-continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-Nouvelle teneur selon le ch. 35 de l’annexe à la LF du 20 juin 2014 sur la formation
-continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue,
+en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue,
+en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 RS 837.0
 
 11
@@ -812,7 +807,6 @@ Obligation des employeurs de déclarer les licenciements et
 fermetures d’entreprise
 
 1 L’employeur est tenu d’annoncer à l’office du travail compétent tout licenciement
-
 d’un nombre important de travailleurs ainsi que toute fermeture d’entreprise; il doit
 l’annoncer dès que possible, au plus tard au moment où les congés sont donnés.
 2 Le Conseil fédéral fixe les dérogations à l’obligation d’annoncer.
@@ -866,19 +860,20 @@ diverses régions économiques, les autorités cantonales intéressées coopère
 
 12
 
-Nouvelle teneur selon le ch. 35 de l’annexe à la LF du 20 juin 2014 sur la formation
-continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue,
+en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 Service de l’emploi et location de services. LF
 
 823.11
 
 2 Lors de l’exécution de mesures dans ce domaine, les offices du travail s’efforcent
+
 d’associer à l’exécution les associations d’employeurs et de travailleurs, ainsi que
 d’autres organisations s’occupant de placement.
 3 Le Conseil fédéral règle les compétences des autorités dont relève le marché du
-
 travail ainsi que celles des institutions de l’assurance-invalidité en matière de placement des invalides et des handicapés.
+
 Art. 33a20
 
 Traitement de données personnelles
@@ -980,8 +975,8 @@ sont nécessaires pour établir les faits en cas de crime ou de délit;
 e.25 aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4,
 du code civil26;
 2 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
-
 peuvent être communiquées:
+
 a.
 
 aux autres organes chargés d’appliquer la présente loi ou d’en contrôler ou
@@ -1032,8 +1027,8 @@ quées.
 14
 
 RS 831.20
-Introduite par le ch. 25 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit
-des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725;
+Introduite par l’annexe ch. 25 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des
+personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725;
 FF 2006 6635).
 RS 210
 RS 431.01
@@ -1078,9 +1073,9 @@ sur la présente loi, pour les données nécessaires à l’accomplissement de c
 tâche.
 
 2 S’il s’agit de données sur la santé dont la communication pourrait entraîner une
-
 atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être
 tenue de désigner un médecin qui les lui communiquera.
+
 Art. 3529
 
 Système d’information
@@ -1179,7 +1174,6 @@ et ceux de l’assurance-chômage (art. 83, al. 1, let. i, de la loi du 25 juin 
 l’assurance-chômage34) est autorisé dans la mesure où il est nécessaire à l’exécution
 de la présente loi et de la loi du 25 juin 1982 sur l’assurance-chômage.35
 4 La Confédération participe aux frais dans la mesure où ceux-ci sont occasionnés
-
 par l’accomplissement de tâches qui lui incombent.
 5 Le Conseil fédéral règle:
 
@@ -1221,8 +1215,8 @@ la sécurité des données.
 
 Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le
 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-Introduite par le ch. III 5 de l’annexe à la L du 26 sept. 2014 sur les Suisses de l’étranger,
-en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+Introduite par l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de l’étranger, en
+vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
 RS 837.0
 Introduit par le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011
 (RO 2011 1167; FF 2008 7029).
@@ -1323,10 +1317,10 @@ Observation du marché du travail
 
 l’emploi.43
 2 Les offices du travail observent la situation et l’évolution du marché du travail
-
 dans leur canton. Ils font rapport au SECO sur la situation du marché du travail ainsi
 que sur le service public de l’emploi, le placement privé et la location de services.
 3 Les résultats des observations sont diffusés sous une forme qui ne permette pas
+
 d’identifier les personnes concernées.44
 4 Les données recueillies au titre de l’observation du marché du travail ne peuvent
 
@@ -1360,10 +1354,10 @@ travail;
 
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2744; FF 2000 219).
-Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 9 oct. 1992 sur la statistique
-fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
-Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 9 oct. 1992 sur la statistique
-fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
+Nouvelle teneur selon l’annexe ch. 14 de la loi du 9 oct. 1992 sur la statistique fédérale,
+en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
+Nouvelle teneur selon l’annexe ch. 14 de la loi du 9 oct. 1992 sur la statistique fédérale,
+en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
 de cette modification dans tout le présent texte.
@@ -1373,11 +1367,10 @@ Service de l’emploi et location de services. LF
 823.11
 
 b.46 le Tribunal administratif fédéral pour les décisions prises en première instance par des autorités fédérales;
-c.47 le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal
-fédéral48.
+c.47 le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral48.
 d.
 
-…49
+...49
 
 3 La procédure devant les autorités cantonales est régie par le droit cantonal, pour
 
@@ -1394,19 +1387,15 @@ Art. 39
 ment,
 a.
 
-aura procuré du travail ou loué des services sans posséder l’autorisation
-nécessaire;
+aura procuré du travail ou loué des services sans posséder l’autorisation nécessaire;
 
 b.
 
 aura placé des étrangers ou les aura engagés pour en louer les services sans
 observer les prescriptions légales en matière de main-d’oeuvre étrangère. Est
-réservée une sanction supplémentaire en application de l’art. 23 de la loi
-fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers51.
+réservée une sanction supplémentaire en application de l’art. 23 de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers51.
 
-2 Sera puni d’une amende de 40 000 francs au maximum celui qui, intentionnelle-
-
-ment,
+2 Sera puni d’une amende de 40 000 francs au maximum celui qui, intentionnellement,
 
 46
 47
@@ -1426,24 +1415,23 @@ aura enfreint l’obligation d’annoncer et de renseigner (art. 6, 7, 17, 18 et
 
 c.
 
-n’aura pas communiqué par écrit, en sa qualité de bailleur de services, la
-teneur essentielle du contrat de travail ou ne l’aura fait qu’incomplètement
-ou encore aura conclu un arrangement illicite (art. 19 et 22);
+n’aura pas communiqué par écrit, en sa qualité de bailleur de services, la teneur essentielle du contrat de travail ou ne l’aura fait qu’incomplètement ou
+encore aura conclu un arrangement illicite (art. 19 et 22);
 
-Nouvelle teneur selon le ch. 101 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4202).
-Nouvelle teneur selon le ch. 101 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4202).
+Nouvelle teneur selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 RS 173.110
-Abrogée par le ch. 101 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197; FF 2001 4202).
-Nouvelle teneur de la phrase selon le ch. 101 de l’annexe à la loi du 17 juin 2005 sur le
-TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197).
+Abrogée par l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur de la phrase selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197).
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
-ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch.
-3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
+ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe
+ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
 ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
 
 19
@@ -1469,9 +1457,7 @@ aura enfreint l’obligation de garder le secret (art. 7, 18 et 34).
 
 aura enfreint l’al. 1 ou 2, let. b à f. Dans les cas de peu de gravité, la peine pourra
 être remise.
-4 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
-
-niaire quiconque obtient une autorisation en donnant des indications inexactes ou
+4 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque obtient une autorisation en donnant des indications inexactes ou
 fallacieuses ou en taisant des faits importants.52
 5 Si des infractions sont commises dans la gestion d’entreprises ou d’autres établis-
 
@@ -1503,7 +1489,7 @@ Art. 42
 
 Modification et abrogation du droit en vigueur
 
-1 …54
+1 ...54
 2 Sont abrogées:
 
 a.
@@ -1515,8 +1501,8 @@ a.
 20
 
 la loi fédérale du 22 juin 1951 sur le service de l’emploi55;
-Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1979).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1979).
 RS 313.0
 Abrogé par le ch. II 36 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
