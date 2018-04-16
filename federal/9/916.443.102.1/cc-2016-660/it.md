@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2018-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180404-it-pdf-a.pdf"
+version: "2018-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 4 aprile 2018)
+del 21 novembre 2016 (Stato 17 aprile 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -331,8 +331,8 @@ Decisione di esecuzione Decisione di esecuzione (UE) 2017/247 della Commissione,
 del 9 febbraio 2017, relativa a misure di protezione contro i focolai
 di influenza aviaria ad alta patogenicità in alcuni Stati membri,
 GU L 36 dell’11.2.2017, pag. 62; modificata da ultimo dalla
-decisione di esecuzione (UE) 2018/510, GU L 83 del 27.3.2018,
-pag. 16.
+decisione di esecuzione (UE) 2018/560, GU L 93 dell’11.4.2018,
+pag. 11.
 
 L’allegato della decisione di esecuzione (UE) 2017/247 elenca le zone di protezione,
 le zone di sorveglianza e le ulteriori zone di restrizione come segue:
@@ -348,12 +348,12 @@ Parte C
 
 ulteriori zone di restrizione
 
-Al momento non vi sono Stati membri con ulteriori zoni di restrizione.
+Al momento non vi sono Stati membri con ulteriori zone di restrizione.
 
 18
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 29 mar. 2018, in vigore dal 4 apr. 2018
-(RU 2018 1227).
+Nuovo testo giusta il n. I dell’O dell’USAV del 13 apr. 2018, in vigore dal 17 apr. 2018
+(RU 2018 1263).
 
 5
 
