@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/169616/fr"
+version: "2018-04-18"
+source: "https://www.lexfind.ch/tolv/169618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -125,10 +125,10 @@ c) la procédure ne soit pas dirigée contre l'Etat.
 3 Les frais de procédure et honoraires d'avocat liés à une procédure initiée par un membre du personnel contre un autre membre du personnel ne sont pas pris en charge.
 4 La prise en charge des frais de procédure et honoraires d’avocat intervient en principe sous forme d’avances en cours de procédure, sur la base d’une décision du département
 concerné.
-5 La prise en charge s'élève au maximum à 100 000 F par cas, comprenant :
+5 La prise en charge s'élève au maximum à 100 000 francs par cas, comprenant :
 a) les frais de procédure;
-b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 F et un montant maximal de 25 000 F par instance.
-6 Dans des cas exceptionnels, un montant supérieur à 100 000 F par cas peut être alloué après accord du chef du département.
+b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 francs et un montant maximal de 25 000 francs par instance.
+6 Dans des cas exceptionnels, un montant supérieur à 100 000 francs par cas peut être alloué après accord du chef du département.
 7 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à leur couverture par une éventuelle assurance de l'Etat ou du membre du personnel concerné, par un
 syndicat ou une association professionnelle ou par un autre tiers.
 8 La personne bénéficiaire de la prise en charge cède à l'Etat les dépens qui lui ont été alloués. L'Etat procède par compensation sur le traitement selon l'article 40. L'Etat rembourse à
@@ -284,7 +284,8 @@ Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
-5 jours (9)
+5
+jours (9)
 
 b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint ou du partenaire enregistré
 
@@ -292,52 +293,68 @@ b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint
 
 c) pour le père : naissance ou adoption d’un enfant, durant l’année qui suit la naissance ou l’accueil de l’enfant
 
-10 jours (17)
+10
+jours (17)
 
-d) dècès du conjoint ou partenaire enregistré
+d) accueil avec hébergement de manière permanente d'un enfant de moins de 8 ans révolus, pour autant que ce dernier ne s'absente pas plus de 10 jours par mois
 
-5 jours (9)
+10
+jours (33)
 
-e) décès d’un ascendant ou d’un descendant au 1 er degré
+e) dècès du conjoint ou partenaire enregistré
 
-5 jours
+5
+jours (33)
 
-f) décès d’un ascendant ou descendant au 2 e degré
+f) décès d’un ascendant ou d’un descendant au 1 er degré
 
-3 jours
+5
 
-g) décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
+g) décès d’un ascendant ou descendant au 2 e degré
 
-2 jours (9)
+3
 
-h) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
+h) décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-1 jour (9)
+2
 
-i) décès d’un frère ou d’une sœur
+i) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
-2 jours
+1
 
-j) décès d’un beau-frère ou d’une belle-sœur
+j) décès d’un frère ou d’une sœur
 
-2 jours
+2
 
-k) décès d’un oncle, d’une tante, d’un neveu, d’une nièce
+jours (33)
+jours (33)
+jours (33)
+jour (33)
+jours (33)
 
-1 jour
+k) décès d’un beau-frère ou d’une belle-sœur
 
-l) décès d’une bru ou d’un gendre
+2
+jours (33)
 
-2 jours
+l) décès d’un oncle, d’une tante, d’un neveu, d’une nièce
 
-m) déménagement (une seule fois par an)
+1
+jour (33)
 
-2 jours
+m) décès d’une bru ou d’un gendre
 
-n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
-obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
-6 ans)
-ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
+2
+jours (33)
+
+n) déménagement (une seule fois par an)
+
+2
+jours (33)
+
+o) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une obligation
+d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6 ans)
+ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (33)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
 1 En cas de maternité, l’intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu’elle exerce une activité régulière faisant l’objet d’une rétribution
@@ -369,6 +386,7 @@ Un congé extraordinaire, sans traitement, n'excédant pas 3 mois peut être acc
 Art. 37 Congés sans salaire d’un an
 1 Si la bonne marche du service le permet, un congé sans traitement d'une durée d'une année, renouvelable trois fois au cours d'une carrière et à des intervalles de 4 ans au minimum,
 peut être accordé par le secrétaire général, respectivement le directeur général, à tout fonctionnaire nommé depuis 1 an au moins.(15)
+
 2 La demande de congé doit être présentée 6 mois d’avance, par la voie hiérarchique, sauf cas d’urgence.
 3 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès le retour
 en fonction. (16)
@@ -379,7 +397,6 @@ en fonction. (16)
 Titre V Dispositions générales
 Chapitre I Remise des pièces
 Art. 38 Remise des pièces
-
 1 Le membre du personnel régulier et l’agent spécialisé reçoivent, au moment de leur engagement, un exemplaire de toute loi et tout règlement fixant le statut et la rémunération du
 personnel de l’administration ainsi que les prestations sociales.
 2 Chaque membre du personnel reçoit tout document pouvant lui être utile pour l’accomplissement de sa tâche.
@@ -447,6 +464,7 @@ Art. 46A(11) Reclassement
 autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour l’occuper.
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
+
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
 5 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa nouvelle fonction.
 6 En cas de refus, d’échec ou d'absence du reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
@@ -458,7 +476,6 @@ Art. 47(15) Procédure
 2 La nomination peut cependant être proposée ou sollicitée en tout temps dès le début de l'engagement au service de l'Etat.
 3 L'auxiliaire ayant occupé un poste sans interruption depuis 3 ans peut également être nommé.
 4 La décision de nomination fait l'objet d'une lettre à l'intéressé.
-
 Art. 48(15) Lettre de nomination
 1 La lettre de nomination mentionne notamment :
 a) la fonction occupée par le fonctionnaire;
@@ -528,6 +545,7 @@ Art. 56(15) Engagement
 L'engagement fait l'objet d'une lettre qui mentionne notamment :
 a) la fonction occupée par l'employé;
 b) le taux d'activité;
+
 c) l'indication du traitement et, éventuellement, des indemnités spéciales qui sont attribuées;
 d) la durée des vacances;
 e) les délais de congé.
@@ -539,7 +557,6 @@ Art. 58 Principe
 1 Le traitement de l'employé est fixé conformément aux dispositions applicables aux fonctionnaires. (15)
 2 L’employé a droit à son traitement dès le jour où il occupe son emploi et jusqu’au jour où il cesse de l’occuper pour cause de démission ou pour toute autre cause.
 Art. 59 Absence pour cause de maladie ou d’accident
-
 1 Pendant la première année de service, le traitement est :
 a) réduit de moitié, en cas d’absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
@@ -604,6 +621,7 @@ professionnelle et continue.(5)
 
 Chapitre IV Indemnités
 Art. 72 Principe
+
 1 L'indemnité mensuelle de l'apprenti est fixée par l'office du personnel, d'entente avec l'office pour l'orientation, la formation professionnelle et continue. (5)
 2 L’apprenti a droit à son indemnité tant que dure effectivement son apprentissage.
 Art. 73 Absence
@@ -614,7 +632,6 @@ Chapitre I Conditions
 Art. 74 Conditions
 Peut être engagée comme stagiaire toute personne, définie à l’article 9, alinéa 2, de la loi, capable, en règle générale, d’exercer ses droits civils.
 Art. 75 Durée
-
 1 La durée du stage est de 6 mois à 2 ans au maximum.
 2 Elle est fixée au début du stage par l’office du personnel qui, dans des cas spéciaux, peut la prolonger ou l’abréger sur préavis du directeur de stage.
 3 En principe, le stagiaire doit tout son temps à l’Etat.
@@ -682,6 +699,7 @@ a) réduit de moitié, en cas d’absence pour cause de maladie établie par cer
 du premier jour d’absence;
 b) réduit de moitié après 5 jours ouvrables d’absence au total, non justifiée par certificat médical, sur une période de 6 mois, à compter du premier jour d’absence;
 c) supprimé après 3 mois consécutifs d’absence.
+
 2 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, les dispositions de l’article 54 sont applicables.
 
 Titre XII Commission paritaire
@@ -695,7 +713,6 @@ a) veiller à la diffusion de toute information concernant les objectifs et le f
 b) (3)
 c) définir les objectifs et les modalités de la formation et du perfectionnement professionnel;
 d) faire toute remarque, critique ou suggestion propre à atteindre les buts assignés à l’organisation du travail;
-
 e) s’assurer que les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des dispositions relatives aux inventions, aux suggestions, aux horaires, aux heures supplémentaires ainsi qu’aux dossiers administratifs;
 g) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents;
@@ -808,6 +825,7 @@ vigueur
 14.01.2015
 16.12.2015
 31.08.2016
+11.04.2018
 
 31.08.2010
 15.03.2011
@@ -823,6 +841,7 @@ vigueur
 21.01.2015
 19.12.2015
 01.09.2016
+18.04.2018
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -868,3 +887,4 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 30. n.t. : 10A
 31. n.t. : 92/1
 32. n.t. : 14A
+33. n. : (d. : 33/1d-n >> 33/1e-o) 33/1d
