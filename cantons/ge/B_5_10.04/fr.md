@@ -3,14 +3,14 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2017-05-03"
-source: "https://www.lexfind.ch/tolv/173817/fr"
+version: "2018-04-18"
+source: "https://www.lexfind.ch/tolv/173819/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
 
 Règlement fixant le statut des membres du corps
-enseignant primaire, secondaire et tertiaire B(45)
+enseignant primaire, secondaire et tertiaire B(46)
 (RStCE)
 
 B 5 10.04
@@ -37,20 +37,20 @@ b) les chargées et chargés d'enseignement;
 c) les membres du personnel enseignant en formation :
 1° les maîtresses et maîtres en formation dans l'enseignement professionnel,
 2° les maîtresses et maîtres stagiaires en responsabilité dans l'enseignement général secondaire et tertiaire B (ci-après : maîtresses ou maîtres stagiaires en
-responsabilité); (45)
+responsabilité); (46)
 d) les suppléantes et suppléants :
 1° dans l'enseignement primaire,
 2° dans l'enseignement secondaire,
 3° auxiliaires dans l'enseignement secondaire; (20)
 e) les remplaçantes et remplaçants;
 f) les vacataires dans l'enseignement professionnel. (20)
-Art. 1A (20) Composition du corps enseignant secondaire et tertiaire B (45)
-Le corps enseignant secondaire et tertiaire B est constitué : (45)
+Art. 1A (20) Composition du corps enseignant secondaire et tertiaire B (46)
+Le corps enseignant secondaire et tertiaire B est constitué : (46)
 a) par des maîtresses et maîtres d'enseignement général, titulaires d'un grade universitaire et du diplôme d'enseignement requis par :
 1° le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité, du 4 juin 1998,
 et, pour les disciplines enseignées dans les 2 degrés du secondaire :
 2° les dispositions concernant l'obtention du diplôme combiné (secondaire I et écoles de maturité) du règlement concernant la reconnaissance des diplômes de hautes
-écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence suisse des directeurs cantonaux de l'instruction publique;(45)
+écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence suisse des directeurs cantonaux de l'instruction publique;(46)
 b) par des maîtresses et maîtres d'enseignement professionnel, titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation
 fédérale sur la formation professionnelle;
 c) par des maîtresses et maîtres de discipline spéciale pour l'économie familiale et les travaux manuels, titulaires d'un diplôme professionnel, du diplôme de culture générale et
@@ -63,7 +63,7 @@ Conférence suisse des directeurs cantonaux de l'instruction publique;
 e) par des maîtresses et maîtres de métier titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation
 professionnelle;
 f) par des maîtresses et maîtres de formation professionnelle, titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation fédérale
-sur la formation professionnelle.(47)
+sur la formation professionnelle.(48)
 
 Chapitre II Conditions générales de travail
 Art. 1B (20) Autorité compétente
@@ -88,8 +88,8 @@ Art. 3 (9)
 Art. 4 (26)
 Art. 5 Etat de santé
 1 Le membre du personnel doit jouir d’un état de santé lui permettant de remplir les devoirs de sa fonction. (37)
-2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du personnel de l’Etat. (48)
-3 Suite à un examen médical, le service de santé du personnel de l’Etat émet un préavis médical spécifiant, s'il y a lieu, les limitations fonctionnelles. (48)
+2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du personnel de l’Etat. (49)
+3 Suite à un examen médical, le service de santé du personnel de l’Etat émet un préavis médical spécifiant, s'il y a lieu, les limitations fonctionnelles. (49)
 4 Les maladies professionnelles de caractère temporaire, d’origine physique ou mentale, ne peuvent conduire à la suppression ou à la diminution du salaire. (37)
 Art. 5A (43) Conditions de réputation et extrait des casiers judiciaires
 Les membres du corps enseignant doivent apporter la preuve de leur bonne réputation et fournir un extrait des casiers judiciaires avant tout engagement.
@@ -115,24 +115,36 @@ tous les 15 jours.(43)
 Art. 7B (32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement secondaire I et II
 1 La charge de travail est fixée selon le système des postes lorsque la charge d'enseignement s'élève à 10 périodes ou plus par semaine.
 2 Conformément à l'article 25 de la loi sur le traitement, le taux d'activité des maîtresses et maîtres de l'enseignement secondaire I et II est défini selon le système des postes.
-3 Le système des postes comprend 4 niveaux avec une charge d'enseignement variant selon les fourchettes de périodes suivantes :
+3 Le système des postes comprend, pour les maîtresses et maîtres jusqu'à 60 ans, 4 niveaux avec une charge d'enseignement variant selon les fourchettes de périodes suivantes :
 a) de 20 périodes à 24 périodes – poste complet;
 b) de 16 périodes à 19 périodes – poste à 80% du temps plein;
 c) de 13 périodes à 15 périodes – poste à 63% du temps plein;
-d) de 10 périodes à 12 périodes – poste à 50% du temps plein. (44)
-4 La moyenne de carrière, calculée dès le premier engagement d'un poste, correspond aux moyennes suivantes :
+d) de 10 périodes à 12 périodes – poste à 50% du temps plein. (45)
+4 Pour les maîtresses et maîtres dès l'âge de 60 ans, les fourchettes d'heures sont les suivantes :
+a) de 19 périodes à 23 périodes – poste complet;
+b) de 15 périodes à 18 périodes – poste à 80% du temps plein;
+c) de 12,5 périodes à 14,5 périodes – poste à 63% du temps plein;
+d) de 9,5 périodes à 11,5 périodes – poste à 50% du temps plein. (45)
+5 La moyenne de carrière, calculée dès le premier engagement d'un poste, correspond aux moyennes suivantes pour les maîtresses et maîtres jusqu'à 60 ans :
 a) de 22 périodes pour le poste complet;
 b) de 17,5 périodes pour le poste à 80% du temps plein;
 c) de 14 périodes pour le poste à 63% du temps plein;
-d) de 11 périodes pour le poste à 50% du temps plein. (44)
-5 Les postes sont calculés aux 100 es de période. A titre exceptionnel, la fourchette d'un poste peut être dépassée comme suit :
-a) la fourchette d'un poste à temps partiel peut être dépassée d'une demi‑période au maximum; au-delà de cette limite, le taux d'activité est augmenté;
-b) la fourchette d'un poste à temps complet peut être dépassée d'une période au maximum; le dépassement est résorbé l'année suivante. (44)
-6 Pour les maîtresses et maîtres d'ateliers et de métiers, la durée moyenne d'enseignement pour un poste à temps complet est de 34 périodes. La gestion du poste s'effectue comme
-celle de maîtresse ou maître d'enseignement général après avoir appliqué un rapport de conversion de périodes de 22 sur 34. (44)
-7 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière prévue à l’alinéa 4, est égale à zéro au minimum tous les 5 ans et au moment du départ à la retraite
-planifié. Dans tous les cas, la réserve individuelle de carrière ne peut être supérieure à 4 périodes.(44)
-8 La durée d'une période d'enseignement correspond à 45 minutes. (44)
+d) de 11 périodes pour le poste à 50% du temps plein. (45)
+6 La moyenne de carrière, calculée dès le premier engagement d'un poste et jusqu'à l'âge légal de la retraite, correspond aux moyennes suivantes pour les maîtresses et maîtres dès
+l'âge de 60 ans :
+a) de 21 périodes pour le poste complet;
+b) de 16,5 périodes pour le poste à 80% du temps plein;
+c) de 13,5 périodes pour le poste à 63% du temps plein;
+d) de 10,5 périodes pour le poste à 50% du temps plein. (45)
+7 Les postes sont calculés aux 100 es de période. A titre exceptionnel, la fourchette d'un poste peut être dépassée comme suit :
+a) la fourchette d'un poste à temps partiel peut être dépassée d'une demi-période au maximum; au-delà de cette limite, le taux d'activité est augmenté;
+b) la fourchette d'un poste à temps complet peut être dépassée d'une période au maximum; le dépassement est résorbé l'année suivante, sauf exception au-dessous de la
+moyenne du poste.(45)
+8 Pour les maîtresses et maîtres d'ateliers et de métiers, la durée moyenne d'enseignement pour un poste à temps complet est de 34 périodes. La gestion du poste s'effectue comme
+celle de maîtresse ou maître d'enseignement général après avoir appliqué un rapport de conversion de périodes de 22 sur 34. (45)
+9 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière prévue aux alinéas 5 et 6, est égale à zéro au minimum tous les 5 ans et au moment du départ à la
+retraite planifié. Dans tous les cas, la réserve individuelle de carrière ne peut être supérieure à 4 périodes.(45)
+10 La durée d'une période d'enseignement correspond à 45 minutes. (45)
 Art. 7C (32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement spécialisé
 1 Pour les classes spécialisées, le temps de travail en présence des élèves est de 24 heures hebdomadaires pleines, pour un temps plein, durant les 38,5 semaines d'enseignement.
 Les heures de présence pour les postes à temps partiel sont proportionnelles à celles des postes à temps complet. Les temps d'accueil, les périodes d'enseignement et la surveillance
@@ -166,6 +178,7 @@ Art. 12(35) Exercice d’un mandat électif
 1 Les membres du corps enseignant ne peuvent exercer un mandat électif incompatible avec leur fonction ou qui porte préjudice à l'accomplissement des devoirs de service.
 2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail. L'absence doit être compensée. L'autorisation fixe les modalités de la
 compensation qui peut être de nature pédagogique ou administrative.
+
 3 Si la compensation s'avère impossible, l'autorité compétente fixe soit un congé sans traitement soit le taux et la durée de la diminution d'activité avec réduction proportionnelle du
 traitement.
 Art. 13 Responsabilité civile
@@ -176,8 +189,7 @@ l’assignation.
 Art. 14 Responsabilité pénale
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent statut, les membres du corps enseignant qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
-
-Art. 14A(46)Prise en charge des frais de procédure et honoraires d'avocat
+Art. 14A(47) Prise en charge des frais de procédure et honoraires d'avocat
 1 Les frais de procédure et honoraires d'avocat effectifs à la charge d'un membre du personnel en raison d'une procédure de nature civile, pénale ou administrative initiée contre lui par
 des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par l'Etat pour autant que, cumulativement :
 a) le membre du personnel concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui quant à ladite prise en charge;
@@ -250,6 +262,7 @@ Art. 21A Utilisation du téléphone et des ressources informatiques (19)
 communication électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(19)
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
+
 décence.
 3 Toute propagande politique ou religieuse est interdite.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
@@ -260,7 +273,6 @@ général. Ces mesures respectent, dans toute la mesure du possible, la sphère 
 Art. 22 Absences
 1 Un membre du corps enseignant empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
 2 Tout accident doit être signalé dans le plus bref délai au service des assurances de l’Etat.
-
 3 Un certificat médical peut être exigé.
 4 Les absences sont contrôlées par l’autorité scolaire.
 Art. 23 Interdiction d’accepter des dons
@@ -278,7 +290,7 @@ Art. 25 Vacances
 1 L'enseignement scolaire est dispensé sur 38,5 semaines. Les vacances des membres du corps enseignant ont une durée de 5 semaines. Le corps enseignant prend librement ses
 vacances durant les vacances scolaires. Pendant le reste des périodes de vacances scolaires, il organise librement son travail et ne peut être convoqué que dans le cadre de l’alinéa 3.
 C’est également dans cette période que la maîtresse ou le maître réalise la compensation des heures effectuées.(32)
-2 Les vacances et la compensation des heures sont fixées proportionnellement à la durée des rapports de service lorsque l’année de service n’est pas complète. (47)
+2 Les vacances et la compensation des heures sont fixées proportionnellement à la durée des rapports de service lorsque l’année de service n’est pas complète. (48)
 3 Durant la semaine qui précède la rentrée scolaire, les maîtresses et maîtres de l’enseignement primaire, secondaire et spécialisé peuvent être convoqués pour préparer la rentrée,
 participer à l’évaluation d’élèves en vue de leur admission ou participer à des séances organisées par l'établissement ou l’autoritéscolaire.(32)
 4 Durant la semaine qui précède la rentrée scolaire, les maîtresses et maîtres en formation dans l'enseignement professionnel, les maîtresses et maîtres stagiaires en responsabilité,
@@ -294,7 +306,8 @@ Chapitre V Congés
 Art. 27 Principe
 1 Les congés ont pour but de libérer un membre du corps enseignant de ses obligations professionnelles afin qu’il puisse satisfaire à certains devoirs, tâches ou obligations non
 professionnelles.
-2 Si une cause de congé, définie à l’article 29, survient pendant une période de vacances scolaires, le droit au congé ne naît pas. (38)
+2 Si une cause de congé, définie à l'article 29, survient pendant une période de vacances scolaires, le droit au congé ne naît pas, à l'exception des congés prévus à l'article 29, alinéa 1,
+lettres c et d. Dans ces cas, le droit au congé court pendant la période de vacances scolaires, et l'éventuel congé résiduel est pris de manière consécutive.(50)
 Art. 28 Congés officiels
 1 Les jours de congés officiels sont :
 a) le 1 er janvier ou le 2 janvier, si le 1 er janvier tombe un dimanche;
@@ -315,79 +328,107 @@ a) mariage ou partenariat enregistré
 b) mariage ou partenariat enregistré
 d’un enfant, d’un frère, d’une sœur,
 d’un beau-frère, d’une belle-sœur,
-d’un enfant du conjoint ou partenaire enregistré
-Dans les autres cas d’invitation à un mariage ou à un partenariat enregistré, une retenue de la
-moitié du traitement est opérée
+d’un enfant du conjoint ou partenaire
+enregistré
+Dans les autres cas d’invitation à un
+mariage ou à un partenariat enregistré, une
+retenue de la moitié du traitement est
+opérée
 
 1 jour (5)
 
-c) pour le père : naissance ou adoption d’un enfant
+c) pour le père : naissance ou adoption d’un
+enfant
 
 2 semaines (15)
 
-d) dècès du conjoint, du partenaire enregistré, du père, de la mère,
+d) accueil avec hébergement de manière
+permanente d'un enfant de moins de 8 ans
+révolus, pour autant que ce dernier ne
+s'absente pas plus de 10 jours par mois
+
+2 semaines (50)
+
+e) dècès du conjoint, du partenaire enregistré,
+du père, de la mère,
 d’un enfant
 
-1 semaine (5)
+1 semaine (50)
 
-e) décès d’un ascendant ou d’un descendant au 2 e degré
+f) décès d’un ascendant ou d’un descendant
+au 2e degré
 
-3 jours
+3 jours (50)
 
-f) décès d’un ascendant ou d’un descendant au 1 er degré du conjoint
+g) décès d’un ascendant ou d’un descendant
+au 1er degré du conjoint
 
-2 jours (5)
+2 jours (50)
 
 ou du partenaire enregistré
-g) décès d’un ascendant ou descendant
-au 2 e degré du conjoint ou du partenaire enregistré, d’un oncle, d’une tante,
 
-1 jour (5)
+h) décès d’un ascendant ou descendant
+au 2 e degré du conjoint ou du partenaire
 
+1 jour (50)
+
+enregistré, d’un oncle, d’une tante,
 d’un neveu, d’une nièce
-h) décès d’un frère, d’une soeur, d’un beau-frère, d’une belle-soeur, d’un gendre, d’une bru
+i) décès d’un frère, d’une soeur, d’un beaufrère, d’une belle-soeur, d’un gendre, d’une
+bru
 
-2 jours
+2 jours (50)
 
-i) décès d’autres personnes : temps nécessaire pour assister aux obsèques
+j) décès d’autres personnes : temps
+nécessaire pour assister aux obsèques
 
-½ jour à 1 jour
+½ jour à 1 jour (50)
 
-j) maladie grave de père, mère, conjoint
+k) maladie grave de père, mère, conjoint
 ou partenaire enregistré, enfant ou
 d’une personne en faveur de laquelle
-le membre du personnel remplit une obligation d’entretien, et qui fait
+le membre du personnel remplit une
+obligation d’entretien, et qui fait
 ménage commun avec lui
 
-3 semaines par année moyennant certificat médical dès le 1 er jour (sauf pour
-les enfants jusqu’à 6 ans)
+3 semaines par année moyennant certificat médical dès le 1 er jour (sauf pour les enfants jusqu’à 6 ans)
 
-ou lorsque ces personnes ne font pas ménage commun avec l’intéressé
+ou lorsque ces personnes ne font pas ménage
+commun avec l’intéressé
 
-2 semaines par année, avec retenue d’un quart du traitement (5)
+2 semaines par année, avec retenue d’un quart du traitement (50)
 
-k) déménagement (une seule fois par an)
+l) déménagement (une seule fois par an)
 
-2 jours (33)
+2 jours (50)
 
-l) titres universitaires
+m) titres universitaires
 
-2 semaines avec traitement plein; la 3 e semaine, retenue d’un quart du
-traitement;
+2 semaines avec traitement plein; la 3 e semaine, retenue d’un quart du traitement;
 
-1° En cas d’examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue d'obtenir un titre exigé, un congé de 2 semaines avec maintien
-du traitement plein peut être accordé; une 3e semaine de congé peut être accordée mais elle entraîne une retenue d’un quart de traitement; à partir de la 4 e semaine, le
-traitement est supprimé. Les différents congés pris dans le courant d’une année scolaire s’additionnent pour le calcul de la retenue;
+1°
 
-2° En cas d'examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue de l'obtention d'un titre auprès de l'IUFE, ou d'une autre haute
-école pédagogique équivalente, un congé peut être accordé sur présentation d'une attestation de l'institut ou de la haute école concerné-e :
+En cas d’examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue d'obtenir un titre exigé, un
+congé de 2 semaines avec maintien du traitement plein peut être accordé; une 3e semaine de congé peut être accordée mais elle entraîne une
+retenue d’un quart de traitement; à partir de la 4e semaine, le traitement est supprimé. Les différents congés pris dans le courant d’une année
+scolaire s’additionnent pour le calcul de la retenue;
+
+2°
+
+En cas d'examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue de l'obtention d'un titre
+auprès de l'IUFE, ou d'une autre haute école pédagogique équivalente, un congé peut être accordé sur présentation d'une attestation de
+l'institut ou de la haute école concerné-e :
 – 2 jours avec maintien du traitement plein pour un examen,
 – 1 semaine avec maintien du traitement plein pour 2 examens,
 – 2 semaines avec maintien du traitement plein au maximum s'il y a 3 examens ou plus.
 Les différents congés pris dans le courant d'une année scolaire s'additionnent pour le calcul de la retenue, comme indiqué sous chiffre 1.
-3° Lorsqu’il s’agit d’examens en vue de l’obtention d’un titre qui n’est pas nécessaire à la carrière de la maîtresse ou du maître, les congés sont accordés à raison de 2 jours par
-examen, jusqu’à concurrence du maximum annuel prévu sous chiffre 1. (33)
-m) un congé sans retenue de traitement est accordé pour assister aux séances convoquées par l’autorité scolaire, politique ou judiciaire concernant un tiers.
+
+3°
+
+Lorsqu’il s’agit d’examens en vue de l’obtention d’un titre qui n’est pas nécessaire à la carrière de la maîtresse ou du maître, les congés sont
+accordés à raison de 2 jours par examen, jusqu’à concurrence du maximum annuel prévu sous chiffre 1.(50)
+
+n) un congé sans retenue de traitement est accordé pour assister aux séances convoquées par l’autorité scolaire, politique ou judiciaire concernant un tiers. (50)
 2 La date du congé coïncide avec l’événement qui le justifie.
 3 L’autorité scolaire est compétente pour fixer, d’entente avec l’intéressé, les modalités du congé.
 Art. 30 Congé maternité
@@ -424,7 +465,7 @@ semestre d'enseignement, aux conditions fixées par voie de directive.(40)
 cours d'une carrière. (32)
 4 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir aux directions générales concernées avant le 28 février. (32)
 5 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances et à la compensation des heures sont interrompues.
-Elles reprennent dès le retour en fonction.(47)
+Elles reprennent dès le retour en fonction.(48)
 6 Les bénéficiaires d’un congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
 département.(40)
 7 A l’expiration du congé, le droit au travail est garanti. (32)
@@ -440,6 +481,7 @@ rentrée scolaire et le 31 décembre de l'année concernée.(32)
 
 Chapitre VI Remise des pièces
 Art. 34 Remise des pièces
+
 1 Le membre du personnel enseignant faisant l’objet d’une rétribution mensuelle reçoit, au moment de son engagement, un exemplaire de toute loi et tout règlement fixant le statut et la
 rémunération du personnel enseignant ainsi que les prestations sociales.
 2 Chaque membre du personnel enseignant reçoit tout document pouvant lui être utile pour l’accomplissement de sa tâche.
@@ -463,7 +505,6 @@ subit une peine d'arrêts en dehors du service, ou si l'Etat devait être mis ab
 ans après cette période.
 
 Chapitre VIII Assurances
-
 Art. 38(4)
 Art. 39 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel enseignant contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur
@@ -491,7 +532,7 @@ Art. 40A(7) Résiliation en temps inopportun
 2 Après l'accouchement, le délai de protection de la mère est de 20 semaines.
 3 Les cas de révocation, selon l'article 142, alinéa 1, lettre c, chiffre 2, de la loi sur l'instruction publique, et de résiliation pour motif fondé (période probatoire), avec effet immédiat,
 demeurent réservés. (42)
-Art. 40B(47)
+Art. 40B(48)
 Art. 41 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour fait syndical.
 
@@ -513,11 +554,12 @@ autant qu'elle remplisse les conditions suivantes, être nommée fonctionnaire t
 a) est titulaire d'une maîtrise universitaire;
 b) est au bénéfice des niveaux de langues requis pour l'enseignement primaire;
 c) a suivi avec succès une formation pédagogique complémentaire en emploi en vue d'exercer une activité de maîtresse ou maître dans l'enseignement primaire ou spécialisé;
-d) satisfait aux conditions prévues par l’alinéa 1, lettres b et c. (47)
+d) satisfait aux conditions prévues par l’alinéa 1, lettres b et c. (48)
 Art. 46(37) Procédure
 1 En principe, la nomination intervient après 2 années passées au service du département. Dans l'enseignement secondaire, elle intervient de surcroît une année scolaire après
 l'obtention du titre professionnel requis, acquis en emploi.
 2 La conseillère ou le conseiller d'Etat chargé du département adresse, s’il y a lieu, une lettre de nomination à l'intéressée ou l’intéressé. (43)
+
 Art. 47(11) Lettre de nomination
 1 La lettre de nomination mentionne notamment : (43)
 a) la fonction occupée par le fonctionnaire;
@@ -538,11 +580,10 @@ Art. 49 Affectation
 1 La lettre de nomination ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre école ou, le cas échéant, dans
 un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire B) que celui pour lequel il a été nommé. En principe, un changement d'affectation ne peut entraîner de
 diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la résiliation des rapports de service pour motif fondé au sens de
-l'article 141, alinéa 3, de la loi sur l'instruction publique.(45)
+l'article 141, alinéa 3, de la loi sur l'instruction publique.(46)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
 Chapitre II Mise au concours des fonctions permanentes
-
 Art. 50(29) Renseignements complémentaires
 1 Lorsque les documents fournis par les candidats ne donnent pas tous les renseignements nécessaires à l’évaluation des candidatures, des tests de la personnalité ou des tests
 d’évaluation des potentiels peuvent être effectués.
@@ -599,6 +640,7 @@ a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec s
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
+
 3° la réduction du traitement à l'intérieur de la classe de fonction;
 c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé :
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
@@ -626,7 +668,6 @@ Art. 58(7) Suspension provisoire
 provisoirement le membre du personnel enseignant auquel une faute, de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction, est reprochée.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire peut entraîner la suppression de toutes prestations à la charge de l'Etat.
-
 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
 devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.
 Art. 59 Autorité disciplinaire
@@ -686,15 +727,16 @@ l’occuper.(42)
 
 Chapitre VII Voies de recours
 Art. 65(16) Recours
+
 1 Dans les cas prévus par les articles 139, 140, 141, 142, alinéa 1, lettres b et c, et 144, alinéa 1, de la loi sur l'instruction publique (respectivement les articles 63, 62, 64, 56, alinéa 1,
 lettres b et c, et 58, alinéa 1, du présent règlement), ainsi que par l'article 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir auprès de la chambre administrative
-de la Cour de justice.(47)
+de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice.(47)
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
+décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice.(48)
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (48)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (48)
 
 Titre III Dispositions relatives aux chargées et chargés d’enseignement
 Chapitre I Définition, engagement, affectation
@@ -704,11 +746,10 @@ professionnelle exigée :
 1° qui est en période probatoire en vue d'une nomination;
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
-4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, dans des situations particulières justifiées. (48)
+4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, dans des situations particulières justifiées. (49)
 Art. 67(27) Autorité d’engagement
 1 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité).
-
 Art. 67A(20) Inscription avant engagement – formation professionnelle
 Lorsqu’une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
 pourvoir, la direction de l'établissement scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre aux candidates et candidats de
@@ -770,10 +811,11 @@ Les faits sont établis conformément à la loi sur la procédure administrative
 
 Chapitre IV Fin des rapports de service
 Art. 76(43) Principe
+
 Les rapports de service d'une chargée ou d'un chargé d'enseignement ne peuvent prendre fin que dans les cas suivants :
 a) résiliation des rapports de service (art. 78);
 b) invalidité (art. 79);
-c) démission (art. 79A). (47)
+c) démission (art. 79A). (48)
 Art. 77(43)
 Art. 78(43) Résiliation des rapports de service
 1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut mettre fin aux rapports de service avec préavis
@@ -795,21 +837,20 @@ raisons de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la chargée ou le chargé
 d’enseignement, doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et
 le ou les médecins traitants de l’intéressé.
-
-Art. 79A(47) Démission
+Art. 79A(48) Démission
 La chargée ou le chargé d'enseignement peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d’un mois durant la première année de service, de 3 mois
 à l'avance pour la fin d'un mois ultérieurement.
 
 Chapitre V Voies de recours
 Art. 80(16) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 75, lettre b, 78, alinéa 3, et 79 du présent règlement, l'intéressée ou l'intéressé a le droit de
-recourir auprès de la chambre administrative de la Cour de justice.(47)
+recourir auprès de la chambre administrative de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice.(47)
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
+décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice.(48)
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (48)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (48)
 
 Titre IV Dispositions générales relatives à la formation professionnelle initiale et au perfectionnement
 professionnel des maîtresses et maîtres
@@ -840,7 +881,7 @@ professionnelles concernées pour les écoles professionnelles.(37)
 
 Titre V(20) Dispositions relatives aux maîtresses et maîtres en formation dans l'enseignement professionnel
 Chapitre I Définition, engagement
-Art. 84(47) Maîtresse ou maître en formation dans l'enseignement professionnel
+Art. 84(48) Maîtresse ou maître en formation dans l'enseignement professionnel
 Est une maîtresse ou un maître en formation dans l'enseignement professionnel la maîtresse ou le maître de l'enseignement secondaire et tertiaire B chargé d'un enseignement
 professionnel ou la maîtresse ou le maître de formation professionnelle ou de métier, qui est au bénéfice du titre professionnel reconnu selon l'article 129, alinéa 7, de la loi sur
 l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la législation fédérale sur la formation
@@ -852,6 +893,7 @@ directives du département. Celles-ci précisent en particulier les conditions d
 Art. 85A(20) Inscription avant engagement
 Lorsqu'une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
 pourvoir, la direction de l'établissement scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre aux candidates et candidats de
+
 prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la fonction.
 Art. 86 Nature de l'engagement
 Le contrat d'engagement est un contrat de droit public. Les maîtresses et maîtres en formation ont les mêmes droits et les mêmes devoirs que les fonctionnaires.
@@ -875,7 +917,6 @@ identique d’une année scolaire à l’autre.(43)
 
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
 Art. 89 Traitement
-
 Le traitement est fixé par la loi sur le traitement.
 Art. 90 Absence pour cause de maladie ou d'accident
 1 Pendant la première année de service à l’Etat de Genève, le traitement est :
@@ -910,7 +951,7 @@ Les rapports de service d'une maîtresse ou d'un maître en formation dans l'ens
 a) suspension, arrêt, ainsi qu'élimination et échec définitif de la formation (art. 93A);
 b) résiliation des rapports de service (art. 95);
 c) invalidité (art. 96);
-d) démission (art. 96A). (47)
+d) démission (art. 96A). (48)
 Art. 93A(20) Fin des rapports de service en lien avec la fin de la formation
 La suspension, l'arrêt, ainsi que l'élimination et l'échec définitif de la formation entraînent, en principe, la fin immédiate des rapports de service.
 Art. 94(43)
@@ -934,20 +975,21 @@ raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.(11)
 3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par le département, la caisse de prévoyance et la maîtresse ou le maître en
 formation, doit être constatée par le médecin-conseil de l'Etat, à la suite d'un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou
 les médecins traitants de l'intéressé.
-Art. 96A(47) Démission
+
+Art. 96A(48) Démission
 La maîtresse ou le maître en formation peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d’un mois durant la première année de service, de 3 mois à
 l'avance pour la fin d'un mois ultérieurement.
 
 Chapitre V Voies de recours
 Art. 97(16) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 92, lettre b, 95, alinéa 3, et 96 du présent règlement, l'intéressée ou l'intéressé a le droit de
-recourir auprès de la chambre administrative de la Cour de justice.(47)
+recourir auprès de la chambre administrative de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (48)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (48)
 
 Titre VI(37) Dispositions relatives aux maîtresses et maîtres stagiaires en responsabilité dans
 l'enseignement secondaire I et II ne relevant pas de l’enseignement professionnel
@@ -955,7 +997,6 @@ Chapitre I(20) Définition, engagement, modalités du stage
 Art. 98(20) Conditions
 1 Peuvent être engagées en tant que maîtresses et maîtres stagiaires en responsabilité toutes les personnes inscrites à la maîtrise universitaire spécialisée en enseignement
 secondaire à l'Université de Genève, ou dans tout institut de formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département.
-
 2 Peuvent également être engagées en tant que maîtresses et maîtres stagiaires en responsabilité les personnes inscrites au diplôme de formation continue pour l’enseignement
 secondaire, s’agissant des disciplines concernées par ce diplôme.(37)
 Art. 99(20) Autorité d'engagement
@@ -1010,6 +1051,7 @@ enseignant.
 
 Chapitre III(20) Responsabilité disciplinaire et sanctions
 Art. 108 (20) Responsabilité disciplinaire pour faute
+
 1 Les maîtresses ou maîtres stagiaires en responsabilité qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet d'une
 sanction disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la maîtresse ou le maître stagiaire en responsabilité et sur les poursuites pénales dont elle ou il
@@ -1033,20 +1075,19 @@ maîtresses et maîtres stagiaires en responsabilité peuvent résilier les rapp
 3 Si le contrat a été renouvelé et s'il a duré 1 an ou plus, le délai de résiliation est de 3 mois pour la fin d'un mois.
 4 En cas de violation grave des devoirs de service ou de fonction, la direction de l'établissement scolaire, agissant d'entente avec la direction des ressources humaines compétente du
 département, peut résilier avec effet immédiat les rapports de service.(43)
-
 5 Le contrat est résilié avec effet immédiat en cas de suspension, d'arrêt, ainsi que d'élimination et d'échec définitif de la formation universitaire. (37)
 6 Dans tous les cas, le département renonce en principe immédiatement aux services de la maîtresse ou du maître stagiaire en responsabilité. (37)
 
 Chapitre V(20) Voies de recours
 Art. 112 (20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès
-de la chambre administrative de la Cour de justice.(47)
+de la chambre administrative de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (48)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (48)
 
 Titre VII(27) Dispositions relatives aux suppléantes et suppléants dans l'enseignement primaire et dans
 l'enseignement spécialisé
@@ -1059,8 +1100,8 @@ chargées et chargés d'enseignement.
 3 Pour être engagés, les suppléantes et les suppléants dans l’enseignement primaire ou dans l’enseignement spécialisé doivent :
 a) être titulaires d'une maîtrise universitaire;
 b) être au bénéfice d'une expérience professionnelle dans l'enseignement public primaire ou spécialisé;
-c) être au bénéfice des niveaux de langues requis pour l'enseignement primaire. (47)
-4 Tant que la formation pédagogique complémentaire n'est pas acquise, l'activité s'exerce à temps partiel. (47)
+c) être au bénéfice des niveaux de langues requis pour l'enseignement primaire. (48)
+4 Tant que la formation pédagogique complémentaire n'est pas acquise, l'activité s'exerce à temps partiel. (48)
 Art. 114 (27) Autorité d’engagement
 1 L'engagement d'une suppléante ou d'un suppléant est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité) et les conditions de formation
@@ -1088,6 +1129,7 @@ Art. 119 (20) Absence pour cause de maladie ou d’accident
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
+
 b) supprimé après 3 mois d'absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d'abus ou lorsque la maladie est due à une faute grave du membre du personnel
 enseignant.
@@ -1110,7 +1152,6 @@ Art. 122 (20) Procédure
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV Fin des rapports de service
-
 Art. 123 (43)
 Art. 124 (43) Résiliation des rapports de service
 1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut mettre fin aux rapports de service avec préavis
@@ -1128,7 +1169,7 @@ ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé d
 Art. 125 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 Le département peut compenser les indemnités pour vacances non prises en nature et pour compensation des heures par la créance qu’il possède, pour rupture injustifiée, contre la
-suppléante ou le suppléant qui abandonne son poste en cours d’année sans raison valable.(47)
+suppléante ou le suppléant qui abandonne son poste en cours d’année sans raison valable.(48)
 Art. 126 (20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir ses devoirs de fonction.(11)
@@ -1136,20 +1177,20 @@ santé ou d'invalidité, de remplir ses devoirs de fonction.(11)
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la suppléante ou le suppléant,
 doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou les
 médecins traitants de l'intéressé.
-Art. 126A(47) Démission
+Art. 126A(48) Démission
 La suppléante ou le suppléant peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d’un mois lors du premier contrat de suppléance, de 3 mois à
 l'avance pour la fin d'un mois ultérieurement.
 
 Chapitre V Voies de recours
 Art. 127 (20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 121, lettre b, 124, alinéa 3, et 126 du présent règlement, l'intéressée ou l'intéressé a le droit de
-recourir auprès de la chambre administrative de la Cour de justice.(47)
+recourir auprès de la chambre administrative de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (48)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (48)
 
 Titre VIII(20) Dispositions relatives aux suppléantes et suppléants dans l'enseignement secondaire
 Chapitre I(20) Définition, engagement
@@ -1165,6 +1206,7 @@ conditions d’engagement (titres et taux d’activité) de la suppléante ou du
 Art. 130 (20) Nature de l'engagement
 Le contrat d’engagement est un contrat de droit public. Les suppléantes et les suppléants ont les mêmes droits et les mêmes devoirs que les fonctionnaires.
 Art. 131 (37)
+
 Art. 132 (20) Contrat
 1 Le contrat d’engagement fait l’objet d’une lettre adressée à l'intéressée ou l'intéressé par l’autorité d’engagement.
 2 La lettre d’engagement mentionne notamment :
@@ -1188,7 +1230,6 @@ Art. 134 (20) Absence pour cause de maladie ou d'accident
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
-
 b) supprimé après 3 mois d'absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d'abus ou lorsque la maladie est due à une faute grave du membre du personnel
 enseignant.
@@ -1225,9 +1266,9 @@ ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé d
 Art. 139 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 La suppléante ou le suppléant peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d'un mois lors du premier contrat de suppléance, de 3 mois à
-l'avance pour la fin d'un mois ultérieurement.(47)
+l'avance pour la fin d'un mois ultérieurement.(48)
 3 Le département peut compenser les indemnités pour vacances non prises en nature et pour compensation des heures par la créance qu’il possède, pour rupture injustifiée, contre la
-suppléante ou le suppléant qui abandonne son poste en cours d’année sans raison valable.(47)
+suppléante ou le suppléant qui abandonne son poste en cours d’année sans raison valable.(48)
 Art. 140 (20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir ses devoirs de fonction.
@@ -1239,13 +1280,13 @@ médecins traitants de l'intéressé.
 Chapitre V(20) Voies de recours
 Art. 141 (20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 136, lettre b, et 138, alinéa 3, et 140 du présent règlement, l'intéressée ou l'intéressé a le droit
-de recourir auprès de la chambre administrative de la Cour de justice.(47)
+de recourir auprès de la chambre administrative de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (48)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (48)
 
 Titre IX(20) Dispositions relatives aux suppléantes et suppléants auxiliaires dans l'enseignement secondaire
 Chapitre I(20) Définition, engagement
@@ -1317,6 +1358,7 @@ Art. 157 (20) Fin des rapports de service
 
 Chapitre IV(20) Voie judiciaire
 Art. 158 (20) Juridiction compétente
+
 Les litiges éventuels pouvant naître entre une remplaçante ou un remplaçant et le département sont de la compétence des Tribunaux des prud’hommes.
 
 Chapitre V(20) Vacataires dans un centre de formation professionnelle
@@ -1340,7 +1382,6 @@ c) examiner les problèmes relatifs à la formation et au perfectionnement profe
 d) faire toute remarque, critique ou suggestion propre à atteindre les buts assignés à l’organisation de l’administration scolaire;
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des dispositions relatives aux inventions, aux suggestions, aux horaires, aux heures supplémentaires ainsi qu’aux dossiers administratifs des membres du
-
 corps enseignant;
 g) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents en relation avec la commission de coordination pour la prévention des risques
 professionnels au sein de l'Etat;
@@ -1394,145 +1435,375 @@ s’agissant des règles concernant le non-renouvellement et la résiliation des
 4 Les dispositions du présent règlement concernant les collaborateurs nommés s’appliquent aux collaborateurs stabilisés avant l’entrée en vigueur de la loi sur l’instruction publique, du
 17 septembre 2015.(43)
 
-RSG
-
-Intitulé
-
 Date
+d'adoption
+
 Entrée en
-d'adoption vigueur
+vigueur
+
+12.06.2002
+
+01.09.2002
+
+1. n. : (d. : 94/4 >> 94/5) 94/4;
+n.t. : 94/3;
+a. : 94/2c
+
+21.04.2004
+
+29.04.2004
+
+2. n.t. : 30/2a
+
+11.05.2005
+
+01.07.2005
+
+3. n.t. : 1/2
+
+18.05.2005
+
+26.05.2005
+
+4. a. : 38, 118
+
+23.11.2005
+
+01.01.2006
+
+5. n.t. : 29/1a, 29/1b, 29/1d, 29/1f, 29/1g, 29/1j
+
+01.11.2006
+
+01.01.2007
+
+6. n. : 128; n.t. : 46/2, titre IX
+
+27.06.2007
+
+01.09.2007
+
+7. n. : (d. : 40 >> 40A) 40, 40B, 55A, 64A, 75A, 92A, 106A;
+n.t. : 4°cons., 17/4, chap. IX du titre I, 40A/3, 49/1, 55 (note), 55/1, 56, 57, 58, 62, 64, 65/1 phr. 1,
+65/5, 65/6, 74, 75, 77/2c, 77/3, 78, 80/1 phr. 1, 80/5, 80/6, 91, 92, 94/3, 95, 97/1 phr. 1, 97/5, 97/6,
+105, 106, 107/2 phr. 1, 107/2d, 107/3, 108, 111/1 phr. 1, 111/5, 111/6, 119/2
+
+03.10.2007
+
+11.10.2007
+
+8. n.t. : 1°cons.
+
+17.03.2008
+
+01.04.2008
+
+9. n.t. : 80/6, 97/6, 111/6; a. : 3
+
+18.06.2008
+
+01.01.2009
+
+10. n. : 6/3, 25/4, 51A, 51B, 67A, 82/3, 85A, chap. VI du titre VII, 120A, 126/c;
+n.t. : intitulé du règlement, 7, 51 (note), 51/1, 67, 82 (note), titre V, 84/b, titre VII;
+a. : 1/2, 51/4
+
+25.06.2008
+
+03.07.2008
+
+11. n. : 1A;
+n.t. : 10/1, 10/2, 10/3, 15/2, 15/4, 15/5, 16/2, 16/3, 33/2, 33/5, 37/3, 42, 43, 46/1, 46/3, 47, 49/1, 52,
+61/2, 63/1, 63/3, 64/1, 79/1, 96/1, 110/1;
+a. : 48, 50
+
+25.06.2008
+
+01.10.2008
+
+12. n. : 21A
+
+23.07.2008
+
+31.07.2008
+
+13. n.t. : 94/4
+
+23.07.2008
+
+01.09.2008
+
+14. n.t. : 31/2, 33/4
+
+18.12.2008
+
+01.01.2009
+
+15. n. : 30A; n.t. : 29/1c
+
+01.04.2009
+
+09.04.2009
+
+16. n.t. : 4/3, 65, 80, 97, 111
+
+29.04.2009
+
+07.05.2009
+
+17. a. : 51B
+
+10.03.2010
+
+01.06.2010
+
+18. n.t. : rectification selon 7C/1, B 2 05 (1A/1)
+
+18.05.2010
+
+18.05.2010
+
+RSG
 
 B 5 10.04
 
-R fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B
+Intitulé
 
-12.06.2002 01.09.2002
+R fixant le statut des membres du corps enseignant primaire,
+secondaire et tertiaire B
 
-a. ad 28/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et les
-jours fériés du 10.05.1844)
+a. ad 28/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre
+(loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et les jours fériés du 10.05.1844)
 Modifications et commentaire :
-1. n. : (d. : 94/4 >> 94/5) 94/4;
-21.04.2004 29.04.2004
-n.t. : 94/3;
-a. : 94/2c
-2. n.t. : 30/2a
-11.05.2005 01.07.2005
-3. n.t. : 1/2
-18.05.2005 26.05.2005
-4. a. : 38, 118
-23.11.2005 01.01.2006
-5. n.t. : 29/1a, 29/1b, 29/1d, 29/1f, 29/1g, 29/1j
-01.11.2006 01.01.2007
-6. n. : 128; n.t. : 46/2, titre IX
-27.06.2007 01.09.2007
-7. n. : (d. : 40 >> 40A) 40, 40B, 55A, 64A, 75A, 92A, 106A;
-03.10.2007 11.10.2007
-n.t. : 4°cons., 17/4, chap. IX du titre I, 40A/3, 49/1, 55 (note), 55/1, 56, 57, 58, 62, 64, 65/1 phr. 1, 65/5, 65/6, 74, 75, 77/2c, 77/3, 78, 80/1 phr. 1, 80/5, 80/6, 91, 92, 94/3, 95,
-97/1 phr. 1, 97/5, 97/6, 105, 106, 107/2 phr. 1, 107/2d, 107/3, 108, 111/1 phr. 1, 111/5, 111/6, 119/2
-8. n.t. : 1°cons.
-17.03.2008 01.04.2008
-9. n.t. : 80/6, 97/6, 111/6; a. : 3
-18.06.2008 01.01.2009
-10. n. : 6/3, 25/4, 51A, 51B, 67A, 82/3, 85A, chap. VI du titre VII, 120A, 126/c;
-25.06.2008 03.07.2008
-n.t. : intitulé du règlement, 7, 51 (note), 51/1, 67, 82 (note), titre V, 84/b, titre VII;
-a. : 1/2, 51/4
-11. n. : 1A;
-25.06.2008 01.10.2008
-n.t. : 10/1, 10/2, 10/3, 15/2, 15/4, 15/5, 16/2, 16/3, 33/2, 33/5, 37/3, 42, 43, 46/1, 46/3, 47, 49/1, 52, 61/2, 63/1, 63/3, 64/1, 79/1, 96/1, 110/1;
-a. : 48, 50
-12. n. : 21A
-23.07.2008 31.07.2008
-13. n.t. : 94/4
-23.07.2008 01.09.2008
-14. n.t. : 31/2, 33/4
-18.12.2008 01.01.2009
-15. n. : 30A; n.t. : 29/1c
-01.04.2009 09.04.2009
-16. n.t. : 4/3, 65, 80, 97, 111
-29.04.2009 07.05.2009
-17. a. : 51B
-10.03.2010 01.06.2010
-18. n.t. : rectification selon 7C/1, B 2 05 (1A/1)
-18.05.2010 18.05.2010
+
 19. n.t. : 21A (note), 21A/1, 21A/5, 21A/6
-26.05.2010 03.06.2010
-20. n. : 1/f, (d. : 1A >> 1B) 1A, 70/3, 88/3, 93A, ( d. : titre VI >> titre VII, titre VII >> titre X) titre VI, chap. I du titre VI, ( d. : 98-111 >> 113-127) 98, 99, 100, 101, 102, 103, 104, 09.06.2010 15.08.2010
-105, chap. II du titre VI, 106, 107, chap. III du titre VI, 108, 109, 110, chap. IV du titre VI, 111, chap. V du titre VI, (d. : 112-120A >> 151-159) 112, 117/3, ( d. : titre VIII >> titre
-XI) titre VIII, chap. I du titre VIII, 128, 129, 130, 131, 132, chap. II du titre VIII, 133, 134, chap. III du titre VIII, 135, 136, 137, chap. IV du titre VIII, 138, 139, 140, chap. V du titre
-VIII, 141, (d. : titre IX >> titre XII) titre IX, chap. I du titre IX, 142, 143, 144, 145, 146, chap. II du titre IX, 147, 148, chap. III du titre IX, 149, chap. IV du titre IX, 150, 165/d,
+
+26.05.2010
+
+03.06.2010
+
+20. n. : 1/f, (d. : 1A >> 1B) 1A, 70/3, 88/3, 93A, (d. : titre VI >> titre VII, titre VII >> titre X) titre VI,
+chap. I du titre VI, (d. : 98-111 >> 113-127) 98, 99, 100, 101, 102, 103, 104, 105, chap. II du titre
+VI, 106, 107, chap. III du titre VI, 108, 109, 110, chap. IV du titre VI, 111, chap. V du titre VI, (d. :
+112-120A >> 151-159) 112, 117/3, (d. : titre VIII >> titre XI) titre VIII, chap. I du titre VIII, 128, 129,
+130, 131, 132, chap. II du titre VIII, 133, 134, chap. III du titre VIII, 135, 136, 137, chap. IV du titre
+VIII, 138, 139, 140, chap. V du titre VIII, 141, (d. : titre IX >> titre XII) titre IX, chap. I du titre IX,
+142, 143, 144, 145, 146, chap. II du titre IX, 147, 148, chap. III du titre IX, 149, chap. IV du titre IX,
+150, 165/d,
 (d. : chap. IV-VI du titre X >> chap. III-V du titre X) chap. III du titre X;
-n.t. : chap. I du titre I, 1/c, 1/d, , 6/2, 9/5, 25/2, 25/4, 33/3, 35/2, 46/2, 54/2, 67A, 77/1, 82/2, 83/2c, titre V, 84, 85, 85A, 88/2b, 88/2g, 88/2h, 93 phr. 1, 93/a, 94, titre VII, 113,
-114, 117/2f, 117/2g, 123, 127/1, 167;
+n.t. : chap. I du titre I, 1/c, 1/d, , 6/2, 9/5, 25/2, 25/4, 33/3, 35/2, 46/2, 54/2, 67A, 77/1, 82/2, 83/2c,
+titre V, 84, 85, 85A, 88/2b, 88/2g, 88/2h, 93 phr. 1, 93/a, 94, titre VII, 113, 114, 117/2f, 117/2g, 123,
+127/1, 167;
 Renumérotation des articles :
 (d. : 121-128 >> 160-167)
+
+09.06.2010
+
+15.08.2010
+
 21. n.t. : rectification selon 7C/1, B 2 05 (5°cons., 24/1, 62/7)
-31.08.2010 31.08.2010
+
+31.08.2010
+
+31.08.2010
+
 22. n.t. : 167/2
-10.11.2010 24.11.2010
-23. n.t. : rectification selon 7C/1, B 2 05 (4/3, 65/1, 65/2, 65/4, 65/6, 80/1, 80/2, 80/4, 80/6, 97/1, 97/2, 97/4, 97/6, 112/1, 112/2, 112/4, 112/6, 127/1, 127/2, 127/4, 127/6, 141/1, 01.01.2011 01.01.2011
-141/2, 141/4, 141/6, 167/2)
+
+10.11.2010
+
+24.11.2010
+
+23. n.t. : rectification selon 7C/1, B 2 05 (4/3, 65/1, 65/2, 65/4, 65/6, 80/1, 80/2, 80/4, 80/6, 97/1,
+97/2, 97/4, 97/6, 112/1, 112/2, 112/4, 112/6, 127/1, 127/2, 127/4, 127/6, 141/1, 141/2, 141/4,
+141/6, 167/2)
+
+01.01.2011
+
+01.01.2011
+
 24. n. : 33/8, 33/9
-09.02.2011 17.02.2011
+
+09.02.2011
+
+17.02.2011
+
 25. n. : 40/6, 40/7; n.t. : 40/3, 40/5
-02.03.2011 15.03.2011
+
+02.03.2011
+
+15.03.2011
+
 26. a. : 4
-06.04.2011 14.04.2011
+
+06.04.2011
+
+14.04.2011
+
 27. n. : (d. : 101/a-k >> 101/b-l) 101/a;
-02.11.2011 10.11.2011
 n.t. : 67, titre VII, 113, 114, 152, 159 (note), 159/3
+
+02.11.2011
+
+10.11.2011
+
 28. n. : 14A
-14.12.2011 17.12.2011
+
+14.12.2011
+
+17.12.2011
+
 29. n. : 50
-21.12.2011 29.12.2011
+
+21.12.2011
+
+29.12.2011
+
 30. n.t. : 57/2, 57/5, 75A, 78/2, 82/1, 92A/2, 95/2, 110/2, 122/2, 124/2, 137/2, 138/2
-18.01.2012 25.01.2012
+
+18.01.2012
+
+25.01.2012
+
 31. n.t. : 54/3
-02.10.2013 09.10.2013
-32. n. : 7A, 7B, 7C, ( d. : 33/2-9 >> 33/3-10) 33/2;
-27.11.2013 25.08.2014
+
+02.10.2013
+
+09.10.2013
+
+32. n. : 7A, 7B, 7C, (d. : 33/2-9 >> 33/3-10) 33/2;
 n.t. : 6, 7, 25/1, 25/2, 25/3, 33/1, 33/9;
 a. : 8
-b. ad 7B/4, 7B/6 : (autre date d’entrée en vigueur)
-27.11.2013 29.08.2016
+
+27.11.2013
+
+25.08.2014
+
+b. ad 7B/4, 7B/6 : (autre date d​entrée en vigueur)
+
+27.11.2013
+
+29.08.2016
+
 33. n.t. : 29/1k, 29/1l
-26.02.2014 05.03.2014
+
+26.02.2014
+
+05.03.2014
+
 34. a. : 61/1 (d. : 61/2 >> 61/1)
-26.02.2014 05.03.2014
+
+26.02.2014
+
+05.03.2014
+
 35. n.t. : 12
-26.03.2014 02.04.2014
+
+26.03.2014
+
+02.04.2014
+
 36. n.t. : 31
-26.03.2014 02.04.2014
+
+26.03.2014
+
+02.04.2014
+
 37. n. : (d. : 5/1-3 >> 5/2-4) 5/1, 5A, 48, 111/5, 111/6;
-11.06.2014 25.08.2014
-n.t. : 1B/4, 26, 44, 46, 47/1d, 65/1, 70/2a, 70/2f, 70/2g, 70/3, 80/1, 83/2, 88/2a, 88/2f, 88/2h, 88/3, 97/1, titre VI, 98/2, 100/2, 100/3, 101/a, 101/g, 101/h, 101/i, 101/j, 101/k,
-111/4, 112/1, 117/2a, 117/2g, 117/3, 128/1, 128/3, 132/2a, 132/2f, 132/2g, 132/3, 132/4, 141/1, 167/2;
-a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 98/3, 100/4, 101/l, 116, 126/4, 131, 140/4, 146
+n.t. : 1B/4, 26, 44, 46, 47/1d, 65/1, 70/2a, 70/2f, 70/2g, 70/3, 80/1, 83/2, 88/2a, 88/2f, 88/2h, 88/3,
+97/1, titre VI, 98/2, 100/2, 100/3, 101/a, 101/g, 101/h, 101/i, 101/j, 101/k, 111/4, 112/1, 117/2a,
+117/2g, 117/3, 128/1, 128/3, 132/2a, 132/2f, 132/2g, 132/3, 132/4, 141/1, 167/2;
+a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 98/3, 100/4, 101/l, 116,
+126/4, 131, 140/4, 146
+
+11.06.2014
+
+25.08.2014
+
 38. n.t. : 27/2
-12.11.2014 19.11.2014
+
+12.11.2014
+
+19.11.2014
+
 39. n.t. : 81/1, 81/2
-14.01.2015 21.01.2015
+
+14.01.2015
+
+21.01.2015
+
 40. n.t. : 33/1, 33/2, 33/6
-13.05.2015 20.05.2015
+
+13.05.2015
+
+20.05.2015
+
 41. n.t. : 164/1
-16.12.2015 19.12.2015
+
+16.12.2015
+
+19.12.2015
+
 42. n.t. : 4°cons., 17/4, 40A/3, 49/1, 57/3, 64A/1, 65/1, 80/1, 84, 97/1, 112/1, 141/1, 157/2, 167/2
-20.01.2016 27.01.2016
+
+20.01.2016
+
+27.01.2016
+
 43. n. : 167/3, 167/4;
-24.02.2016 02.03.2016
-n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7, 7C/3, 40B/2, chap. I du titre II, 42, 43, 44, 46/2, 47/1 phr. 1, 49/1, 51A (note), 51A/1, 56/1c, 62/2, 67/1, 70/2c, 70/2e, 70/3, 76, 78, 80/1,
-85/1, 88/1, 88/2c, 88/2e, 88/3, 93, 95, 97/1, 111/1, 111/4, 113/1, 114/1, 117/2e, 117/3, 124, 127/1, 129, 132/2e, 132/4, 138, 141/1, 143, titre X, 152/1;
+n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7, 7C/3, 40B/2, chap. I du titre II, 42, 43, 44, 46/2, 47/1 phr. 1,
+49/1, 51A (note), 51A/1, 56/1c, 62/2, 67/1, 70/2c, 70/2e, 70/3, 76, 78, 80/1, 85/1, 88/1, 88/2c, 88/2e,
+88/3, 93, 95, 97/1, 111/1, 111/4, 113/1, 114/1, 117/2e, 117/3, 124, 127/1, 129, 132/2e, 132/4, 138,
+141/1, 143, titre X, 152/1;
 a. : 6°cons., 51, 77, 94, 123
+
+24.02.2016
+
+02.03.2016
+
 44. n.t. : 7B/3, 7B/4, 7B/5, 7B/6, 7B/7, 7B/8;
-22.06.2016 29.08.2016
 a. : 7B/9, 7B/10
-45. n.t. : intitulé du règlement, 1/c 2°, 1A (note), 1A phr. 1, 1A/a, 49/1, 84
-27.07.2016 29.08.2016
-46. n.t. : 14A
-31.08.2016 01.09.2016
-47. n. : 45/2, 76/c, 79A, 93/d, 96A, 113/3, 113/4, 126A;
-09.11.2016 16.11.2016
-n.t. : 25/2, 33/5, 65/1, 65/4, 65/5, 65/6, 80/1, 80/4, 80/5, 80/6, 84, 97/1, 97/5, 97/6, 112/1, 112/5, 112/6, 125/2, 127/1, 127/5, 127/6, 139/2, 139/3, 141/1, 141/5, 141/6;
-a. : 1A/f, 1A/g ( d. : 1A/h >> 1A/f), 40B, 125/2 ( d. : 125/3 >> 125/2)
-48. n.t. : 5/2, 5/3, 66/4°
-26.04.2017 03.05.2017
+
+22.06.2016
+
+29.08.2016
+
+45. n. : 7B/9, 7B/10;
+n.t. : 7B/3, 7B/4, 7B/5, 7B/6, 7B/7, 7B/8
+
+22.06.2016
+
+27.08.2018
+
+46. n.t. : intitulé du règlement, 1/c 2°, 1A (note), 1A phr. 1, 1A/a, 49/1, 84
+
+27.07.2016
+
+29.08.2016
+
+47. n.t. : 14A
+
+31.08.2016
+
+01.09.2016
+
+48. n. : 45/2, 76/c, 79A, 93/d, 96A, 113/3, 113/4, 126A;
+n.t. : 25/2, 33/5, 65/1, 65/4, 65/5, 65/6, 80/1, 80/4, 80/5, 80/6, 84, 97/1, 97/5, 97/6, 112/1, 112/5,
+112/6, 125/2, 127/1, 127/5, 127/6, 139/2, 139/3, 141/1, 141/5, 141/6;
+a. : 1A/f, 1A/g (d. : 1A/h >> 1A/f), 40B, 125/2 (d. : 125/3 >> 125/2)
+
+09.11.2016
+
+16.11.2016
+
+49. n.t. : 5/2, 5/3, 66/4°
+
+26.04.2017
+
+03.05.2017
+
+50. n. : (d. : 29/1d-m >> 29/1e-n) 29/1d;
+n.t. : 27/2
+
+11.04.2018
+
+18.04.2018
