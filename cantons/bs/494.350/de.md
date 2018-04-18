@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "494.350"
 title: "Verordnung für die Verleihung des Kulturpreises des Kantons Basel-Stadt"
 lang: "de"
-version: "2014-07-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.350/versions/2978/show_as_json"
+version: "2018-04-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.350/versions/4410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4747"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung für die Verleihung des Kulturpreises des Kantons Basel-Stadt
 
-Vom 17. August 2010 (Stand 6. Juli 2014)
+Vom 17. August 2010 (Stand 19. April 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -38,10 +38,10 @@ beschliesst:
 <sup>1</sup> Der Preis wird vom Regierungsrat auf Empfehlung einer Kommission zuerkannt. Diese setzt sich aus 9 Mitgliedern wie folgt zusammen:[^2] \*
 
 - a) \* …
-- b) \* Eine Vertreterin und ein Vertreter der Abteilung Kultur des Präsidialdepartements wobei eine dieser Personen den Vorsitz einnimmt.
+- b) \* Zwei Mitglieder als Vertretung der Abteilung Kultur des Präsidialdepartements, wobei eine dieser Personen den Vorsitz einnimmt.
 - c) \* Sieben Mitglieder aus möglichst unterschiedlichen Kultursparten.
 
-<sup>2</sup> Die Mitglieder werden von der Vorsteherin oder vom Vorsteher des Präsidialdepartements gewählt. Die Abteilung Kultur kann Empfehlungen hinsichtlich der Zusammensetzung der Kommission abgeben.
+<sup>2</sup> Die Mitglieder werden von der Vorsteherin oder vom Vorsteher des Präsidialdepartements gewählt. Die Abteilung Kultur kann Empfehlungen hinsichtlich der Zusammensetzung der Kommission abgeben. Bei der Wahl der Mitglieder gemäss § 4 Abs. 1 Bst. c wird eine ausgewogene Vertretung der Geschlechter angestrebt. \*
 
 <sup>3</sup> Die Kommission konstituiert sich selbst; ihre Amtsdauer beträgt vier Jahre. Wiederwahl ist nicht möglich. \*
 
@@ -61,9 +61,10 @@ KB 21.08.2010
 | 01.07.2014 | 06.07.2014 | § 1 | totalrevidiert | - |
 | 01.07.2014 | 06.07.2014 | § 4 Abs. 1 | geändert | - |
 | 01.07.2014 | 06.07.2014 | § 4 Abs. 1, lit. a) | aufgehoben | - |
-| 01.07.2014 | 06.07.2014 | § 4 Abs. 1, lit. b) | geändert | - |
 | 01.07.2014 | 06.07.2014 | § 4 Abs. 1, lit. c) | geändert | - |
 | 01.07.2014 | 06.07.2014 | § 4 Abs. 3 | geändert | - |
+| 10.04.2018 | 19.04.2018 | § 4 Abs. 1, lit. b) | geändert | KB 14.04.2018 |
+| 10.04.2018 | 19.04.2018 | § 4 Abs. 2 | geändert | KB 14.04.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -73,8 +74,9 @@ KB 21.08.2010
 | § 1 | 01.07.2014 | 06.07.2014 | totalrevidiert | - |
 | § 4 Abs. 1 | 01.07.2014 | 06.07.2014 | geändert | - |
 | § 4 Abs. 1, lit. a) | 01.07.2014 | 06.07.2014 | aufgehoben | - |
-| § 4 Abs. 1, lit. b) | 01.07.2014 | 06.07.2014 | geändert | - |
+| § 4 Abs. 1, lit. b) | 10.04.2018 | 19.04.2018 | geändert | KB 14.04.2018 |
 | § 4 Abs. 1, lit. c) | 01.07.2014 | 06.07.2014 | geändert | - |
+| § 4 Abs. 2 | 10.04.2018 | 19.04.2018 | geändert | KB 14.04.2018 |
 | § 4 Abs. 3 | 01.07.2014 | 06.07.2014 | geändert | - |
 
 [^1]: SG 494.300.
