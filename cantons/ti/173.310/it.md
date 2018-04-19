@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/115285/it"
+version: "2018-04-20"
+source: "https://www.lexfind.ch/tolv/115294/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -2502,8 +2502,8 @@ Area della gestione amministrativa
 Ufficio degli stipendi e delle assicurazioni
 Ufficio dello sviluppo manageriale
 Ufficio del medico del personale
-Medico del personale responsabile
 Capo sezione I
+Medico del personale responsabile
 Medico del personale
 Capo area IV
 Capo ufficio III
@@ -2583,8 +2583,8 @@ FD
 FD
 FD
 
-16
 15
+16
 16
 12
 12
@@ -3093,4 +3093,4 @@ il 1° gennaio 2018.
 
 Pubblicato nel BU 2017, 253.
 
-Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5 e 6.
+Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6 e 138.
