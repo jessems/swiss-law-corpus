@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/172656/fr"
+version: "2018-04-21"
+source: "https://www.lexfind.ch/tolv/172657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -386,34 +386,38 @@ canalisations des services publics. (16)
 3 Lors de la pose de nouvelles canalisations, les installations des services publics sont prioritaires sur les installations de bénéficiaires privés. Les modifications apportées aux
 installations préexistantes sont à la charge du service public intéressé.
 Art. 59(16) Emoluments, redevances et taxes
-1 Les permissions ne sont délivrées que contre paiement d’un émolument administratif et d’une taxe fixe ou d’une redevance annuelle.
+1 Les permissions ne sont délivrées que contre paiement d’un émolument administratif et d’une taxe fixe, d’une redevance annuelle ou d’une redevance périodique. (47)
 2 Les taxes fixes ne sont perçues qu’une fois, lors de la délivrance de la permission. Elles sont, toutefois, exigibles à nouveau lorsque les objets donnant lieu à taxation sont remplacés,
 reconstruits ou modifiés; elles ne se fractionnent pas.
 3 Les redevances annuelles sont dues chaque année pendant toute la durée d’occupation de la voie publique. Elles se fractionnent par trimestre de l’année civile pour la première
 année. Pour les années suivantes, elles restent dues pour l’année entière, même si cette occupation n’a subsisté qu’une partie de l’année.
-4 Le montant de l’émolument administratif varie de 10 F à 500 F en fonction de la complexité ou de la durée d’examen du dossier. Il n’est, toutefois, pas prélevé d’émolument pour des
-permissions concernant des projets d’intérêt général présentés par le canton, les communes ou la Confédération, ou par des établissements publics qui en dépendent.
-5 Les montants des taxes fixes et des redevances annuelles varient entre 10 F et 1000 F au m 2 ou ml pour les empiétements ou occupations temporaires ou permanents du domaine
-public au sens de l’article 56, tels que les travaux sur ou sous les voies publiques, notamment les fouilles, les saillies et écriteaux, les dépôts, les tentes mobiles, les marquises, les
-expositions de marchandises, les terrasses d’établissements publics, les garages pour cycles, tremplins et attributs de commerces divers, les distributeurs d’essence, les ancrages, les
-parois moulées, l’usage d’accessoires du domaine public. Ces montants peuvent être augmentés pour des fouilles dans une chaussée neuve exécutée depuis moins de 5 ans, selon la
-nature de la chaussée.(24)
-6 Le règlement d’application fixe le détail des taxes et redevances pour empiétement sur la voie publique dans le cadre des montants prévus à l’alinéa 5; celles-ci sont différenciées en
+4 Les redevances périodiques sont dues pendant toute la durée d’occupation de la voie publique. Le règlement d’exécution fixe les unités de fractionnement. (47)
+5 Le montant de l’émolument administratif varie de 10 F à 500 F en fonction de la complexité ou de la durée d’examen du dossier. Il n’est, toutefois, pas prélevé d’émolument pour des
+permissions concernant des projets d’intérêt général présentés par le canton, les communes ou la Confédération, ou par des établissements publics qui en dépendent. (47)
+6 Les montants des taxes fixes, des redevances annuelles et des redevances périodiques varient entre 1 F et 1 000 F au m 2 ou ml pour les empiétements ou occupations temporaires
+ou permanents du domaine public au sens de l’article 56, tels que les travaux sur ou sous les voies publiques, notamment les fouilles, les saillies et écriteaux, les dépôts, les tentes
+mobiles, les marquises, les expositions de marchandises, les terrasses d’établissements publics, les garages pour cycles, tremplins et attributs de commerces divers, les distributeurs
+d’essence, les ancrages, les parois moulées, l’usage d’accessoires du domaine public. Ces montants peuvent être augmentés pour des fouilles dans une chaussée neuve exécutée
+depuis moins de 5 ans, selon la nature de la chaussée.(47)
+7 Une majoration pro rata temporis des taxes et redevances pour les empiétements et occupations temporaires peut être appliquée pour justes motifs en vue de limiter la durée
+d’utilisation du domaine public dans les limites du montant maximum fixé.(47)
+8 Le montant des taxes fixes mensuelles pour les chantiers ne peut excéder 20 F au m 2 .(47)
+9 Le règlement d’application fixe le détail des taxes et redevances pour empiétement sur la voie publique dans le cadre des montants prévus à l’alinéa 5; celles-ci sont différenciées en
 fonction de trois tarifs maximums correspondant aux trois secteurs suivants, délimités par l’autorité communale d’entente avec l’Etat :
 a) le secteur 1 correspondant au centre urbain communal;
 b) le secteur 2 correspondant aux quartiers adjacents;
 c) le secteur 3 correspondant aux autres quartiers.
-Sur leur domaine public respectif, l’Etat et les communes déterminent librement les modalités d’application de la taxation.
-7 Les aménagements suivants sont toutefois exonérés de toute taxe fixe ou redevance :
+Sur leur domaine public respectif, l’Etat et les communes déterminent librement les modalités d’application de la taxation, notamment la majoration prévue à l’alinéa 7. (47)
+10 Les aménagements suivants sont toutefois exonérés de toute taxe fixe ou redevance :
 a) empiétements pour faciliter l’accès aux personnes handicapées, aux voitures d’enfants et aux personnes âgées;
 b) empiétements mineurs (n’excédant pas 10 centimètres);
 c) empiétements visant à améliorer l’esthétique des bâtiments (tels que fresques, pilastres, colonnes, bow-windows, etc.);
 d) décorations florales et végétales, drapeaux et oriflammes;
 e) tout aménagement imposé par la loi (tels que : sorties de secours exigées par la protection civile);
-f) autres cas d’exonération prévus par les communes.
-8 Le produit des émoluments, des taxes et redevances provenant des permissions appartient aux communes s’il s’agit de voies communales et à l’Etat dans tous les autres cas.
-9 Le requérant et le propriétaire de l’ouvrage empiétant sur le domaine public ou l’utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et
-redevances.
+f) autres cas d’exonération prévus par les communes. (47)
+11 Le produit des émoluments, des taxes et redevances provenant des permissions appartient aux communes s’il s’agit de voies communales et à l’Etat dans tous les autres cas. (47)
+12 Le requérant et le propriétaire de l’ouvrage empiétant sur le domaine public ou l’utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et
+redevances.(47)
 Art. 60(16) Caducité de l’autorisation
 1 Le défaut de paiement des redevances annuelles entraîne de plein droit la caducité de la permission. L’autorité compétente fait enlever d’office, aux frais, risques et périls de
 l’intéressé, tous objets ou installations dont la redevance annuelle n’a pas été acquittée après une mise en demeure et dans un délai maximum de 30 jours.
@@ -421,12 +425,12 @@ l’intéressé, tous objets ou installations dont la redevance annuelle n’a p
 Art. 61(16) Conditions générales
 1 Les bénéficiaires de permissions ou de concessions, ainsi que le maître de l’ouvrage, doivent se conformer aux conditions fixées et prendre toutes les mesures utiles pour éviter des
 accidents.
+
 2 Ils sont seuls responsables de tous dommages directs ou indirects causés à la propriété publique ou aux tiers et résultant soit de l’octroi de la permission ou de la concession, soit de
 l’occupation du domaine public, soit encore de l’exécution des travaux.
 3 Après l’achèvement des travaux, ils doivent remettre les lieux en état.
 Art. 62 Modification ou suppression d’ouvrages
 1 Lorsque l’exécution de travaux publics ou d’autres motifs d’utilité publique rendent indispensable la suppression ou la modification d’ouvrages existant sur ou dans la voie publique,
-
 les frais qui en résultent sont entièrement à la charge des bénéficiaires de permissions ou de concessions.(16)
 2 En ce qui concerne les installations des concessionnaires des services publics, l’autorité qui modifie une voie publique peut prendre à sa charge tout ou partie des frais qui en résultent
 si le déplacement a lieu moins de 10 ans après l’établissement des ouvrages existants.
@@ -502,11 +506,11 @@ Ces mesures peuvent être ordonnées par l’autorité compétente lorsque l’�
 prescriptions de la présente loi, des règlements qu’elle prévoit ou des permissions et concessions accordées en application de ces dispositions légales ou réglementaires.
 Art. 79 Autorité compétente
 1 Le Conseil d’Etat, le département et les communes peuvent ordonner les mesures qui relèvent de leur compétence.
+
 2 Seul le Conseil d’Etat peut ordonner des mesures administratives aux communes.
 Art. 80 Procédure
 L’autorité compétente notifie aux intéressés, par lettre recommandée, les mesures qu’elle ordonne. Elle fixe un délai pour leur exécution, à moins qu’elle n’invoque l’urgence.
 Art. 81 Surveillance et accès
-
 1 Les propriétaires, les titulaires de servitudes ou leurs mandataires, les entrepreneurs et les bénéficiaires de permissions ou de concessions doivent se conformer aux décisions et
 ordonnances de l’autorité compétente. (16)
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements; ils doivent répondre sans délai à toute demande de
@@ -579,12 +583,12 @@ Art. 96 Règlements
 3 Le Conseil d’Etat arrête le tarif des émoluments, taxes et redevances auxquels sont soumises les permissions d’utiliser les voies publiques en respectant les limites fixées à l’article
 59.(16)
 Art. 97 Restrictions du droit de propriété
+
 1 (15)
 2 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une mention au registre foncier, notamment lorsque sont entrepris des travaux
 aux frais desquels les propriétaires sont obligés de participer.
 Art. 98 Dispositions légales réservées
 Aucune autorisation donnée en vertu de la présente loi ne peut être invoquée contre l’application de lois et règlements fédéraux, cantonaux et communaux ou contre les droits des tiers.
-
 Art. 99 Clause abrogatoire
 Sont abrogés :
 a) la loi générale, du 15 juin 1895, sur les routes, la voirie et les cours d’eau (et son annexe);
@@ -694,6 +698,7 @@ Entrée en vigueur
 01.09.2016
 23.09.2016
 12.05.2017
+23.02.2018
 
 01.01.2009
 18.05.2010
@@ -711,6 +716,7 @@ Entrée en vigueur
 01.01.2017
 19.11.2016
 29.07.2017
+21.04.2018
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -768,3 +774,6 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 44. n.t. : 30
 45. n.t. : section 2 du chap. I, 2, 3B/2
 46. n. : 8A
+47. n. : (d. : 59/4-9 >> 59/5-10) 59/4,
+(d. : 59/7-10 >> 59/9-12) 59/7, 59/8;
+n.t. : 59/1, 59/6, 59/9 phr. 2
