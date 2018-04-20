@@ -5,57 +5,161 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/635"
 title: "Verordnung vom 25. Oktober 2017 über die Sicherheit von persönlichen Schutzausrüstungen (PSA-Verordnung, PSAV)"
 short: "PSAV"
 lang: "de"
-version: "2017-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/635/20171106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-635-20171106-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/635/20180421/de/xml/fedlex-data-admin-ch-eli-cc-2017-635-20180421-de-xml-5.xml"
+format: "akn"
 ---
 
 930.115
-Verordnung
-über die Sicherheit von persönlichen Schutzausrüstungen
+
+Verordnung<br>über die Sicherheit von persönlichen Schutzausrüstungen
+
 (PSA-Verordnung, PSAV)
-vom 25. Oktober 2017 (Stand am 6. November 2017)
+
+vom 25. Oktober 2017 (Stand am 21. April 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 4 des Bundesgesetzes vom 12. Juni 20091
-über die Produktesicherheit (PrSG)
-und auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 19812
-über die Unfallversicherung,
-in Ausführung des Bundesgesetzes vom 6. Oktober 19953 über die technischen
-Handelshemmnisse,
+
+gestützt auf Artikel 4 des Bundesgesetzes vom 12. Juni 2009[^1] <br>über die Produktesicherheit (PrSG) <br>und auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 1981[^2] <br>über die Unfallversicherung, <br>in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^3] <br>über die technischen Handelshemmnisse,
+
 verordnet:
 
-Art. 1 und 2
-Art. 3
+###### Art. 1 Gegenstand, Geltungsbereich, Begriffe und anwendbares Recht
 
-Einstufung von PSA, Konformität, Konformitätsbewertungsstellen
-und Bezeichnungsbehörden
+<sup>1</sup> Diese Verordnung regelt das Inverkehrbringen, die spätere Bereitstellung auf dem Markt sowie die Anforderungen an den Entwurf und die Herstellung von persönlichen Schutzausrüstungen (PSA) nach der Verordnung (EU) 2016/425[^4] (EU-PSA-Verordnung) sowie die Marktüberwachung betreffend diese Produkte.
 
-1-4 …
-5 Die Voraussetzungen und das Verfahren zur Bezeichnung von Konformitätsbewer-
+<sup>2</sup> Der Geltungsbereich richtet sich nach Artikel 2 der EU-PSA-Verordnung.
 
-tungsstellen und zum Entzug der Bezeichnung, die Rechte und Pflichten der bezeichneten Stellen sowie die Anforderungen an die Bezeichnungsbehörden richten
-sich nach dem 3. Kapitel (Art. 24–34c) der AkkBV.
-Art. 4–7
-Art. 8
+<sup>3</sup> Es gelten die Begriffe nach Artikel 3 der EU-PSA-Verordnung. Die in Artikel 3 Nummern 10–12 genannten Begriffe sind gemäss der schweizerischen Gesetzgebung über Produktesicherheit und Akkreditierung zu verstehen. Zudem gelten die Ausdrucksentsprechungen nach dem Anhang Ziffer 1.
 
-Inkrafttreten
+<sup>4</sup> Wird in dieser Verordnung auf Bestimmungen der EU-PSA-Verordnung verwiesen, die ihrerseits auf anderes EU-Recht verweisen, so gilt statt dieses EU-Rechts das schweizerische Recht nach dem Anhang Ziffer 2.
 
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 21. April 2018 in Kraft.
-2 Artikel 3 Absatz 5 tritt am 6. November 2017 in Kraft.
+<sup>5</sup> Soweit diese Verordnung keine besonderen Bestimmungen enthält, gelten für PSA die Bestimmungen der Verordnung vom 19. Mai 2010[^5] über die Produktesicherheit (PrSV).
 
-AS 2017 5859
-1
-SR 930.11
-2
-SR 832.20
-3
-SR 946.51
+###### Art. 2 Voraussetzungen für das Inverkehrbringen und die Bereitstellung auf dem Markt
 
-1
+PSA dürfen nur in Verkehr gebracht und auf dem Markt bereitgestellt werden, wenn:
 
-930.115
+- a. sie bei angemessener Wartung und bei bestimmungsgemässer oder vernünftigerweise vorhersehbarer Verwendung die Sicherheit und die Gesundheit von Menschen sowie die Sicherheit von Haustieren und Eigentum nicht gefährden; und
+- b. die zum Zeitpunkt ihres Inverkehrbringens geltenden grundlegenden Gesundheitsschutz- und Sicherheitsanforderungen nach Artikel 5 der EU-PSA-Verordnung[^6] und nach dem in dieser Bestimmung genannten Anhang II erfüllt sind.
 
-2
+###### Art. 3 Einstufung von PSA, Konformität, Konformitätsbewertungsstellen und Bezeichnungsbehörden
 
-Industrie und Gewerbe im Allgemeinen
+<sup>1</sup> Die Einstufung von PSA richtet sich nach Artikel 18 der EU-PSA-Verordnung[^7] sowie dem in dieser Bestimmung genannten Anhang I. Wird der Anhang I der EU-PSA-Verordnung geändert, so obliegt es dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung, den Verweis auf die entsprechende Fassung der EU-PSA-Verordnung in der Fussnote zu Artikel 1 Absatz 1 anzupassen.
+
+<sup>2</sup> Für die Konformitätsbewertung von PSA gelten die Grundsätze und die Verfahren nach den Artikeln 14, 15 und 19 der EU-PSA-Verordnung und nach den in diesen Bestimmungen genannten Anhängen I–IX.
+
+<sup>3</sup> Die Pflicht, die CE-Kennzeichnung anzubringen, gilt nicht. Sofern die CE-Kennzeichnung in Übereinstimmung mit den Vorschriften der EU bereits angebracht ist, kann sie belassen werden. Für das Anbringen weiterer Angaben und Kennzeichen gilt Artikel 17 Absätze 3 und 4 der EU-PSA-Verordnung.
+
+<sup>4</sup>
+
+Die Konformitätsbewertungsstellen müssen für den betreffenden Fachbereich:
+
+- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^8] (AkkBV) akkreditiert sein;
+- b. von der Schweiz im Rahmen eines internationalen Abkommens anerkannt sein; oder
+- c. durch Bundesrecht anderweitig ermächtigt sein.
+
+<sup>5</sup> Die Voraussetzungen und das Verfahren zur Bezeichnung von Konformitätsbewertungsstellen und zum Entzug der Bezeichnung, die Rechte und Pflichten der bezeichneten Stellen sowie die Anforderungen an die Bezeichnungsbehörden richten sich nach dem 3. Kapitel (Art. 24–34*c*) der AkkBV.
+
+###### Art. 4 Bestimmungen über die Wirtschaftsakteure
+
+<sup>1</sup>
+
+Die Pflichten der folgenden Wirtschaftsakteure richten sich nach den nachstehenden Bestimmungen der EU-PSA-Verordnung[^9]:
+
+- a. Hersteller: Artikel 8;
+- b. Bevollmächtigte: Artikel 9;
+- c. Importeure: Artikel 10;
+- d. Händler: Artikel 11.
+
+<sup>2</sup> Die Geltung der Pflichten des Herstellers für die Importeure und die Händler richtet sich nach Artikel 12 der EU-PSA-Verordnung.
+
+<sup>3</sup> Die Identifizierung der Wirtschaftsakteure gegenüber den Marktüberwachungsbehörden richtet sich nach Artikel 13 der EU-PSA-Verordnung.
+
+###### Art. 5 Bezeichnung technischer Normen
+
+Die Bezeichnung technischer Normen richtet sich nach Artikel 6 PrSG. Zuständig ist das Staatssekretariat für Wirtschaft.
+
+###### Art. 6 Marktüberwachung
+
+Die Marktüberwachung betreffend PSA richtet sich nach den Artikeln 19–29 PrSV[^10].
+
+###### Art. 7 Übergangsbestimmungen
+
+<sup>1</sup> Die Bereitstellung auf dem Markt von PSA, die nach bisherigem Recht konform sind und vor dem 21. April 2019 in Verkehr gebracht werden, wird nicht behindert.
+
+<sup>2</sup> Baumusterprüfbescheinigungen und Zulassungen, die nach bisherigem Recht ausgestellt wurden, gelten bis zum 21. April 2023, sofern sie nicht vor diesem Zeitpunkt ungültig werden.
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 21. April 2018 in Kraft.
+
+<sup>2</sup> Artikel 3 Absatz 5 tritt am 6. November 2017 in Kraft.
+
+Anhang
+
+(Art. 1 Abs. 3 und 4)
+
+# Entsprechungen von Ausdrücken und anwendbares Recht
+
+1. Für die korrekte Auslegung der Ausdrücke, die in der EU-PSA-Verordnung<sup>[^11]</sup> genannt werden und auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen:
+
+- a. Deutsche Ausdrücke
+
+| EU | Schweiz |
+|---|---|
+| Union | Schweiz |
+| Mitgliedstaat | Schweiz |
+| Drittstaat | Anderer Staat |
+| Amtsblatt der Europäischen Union | Bundesblatt |
+| Notifizierte Stelle | Konformitätsbewertungsstelle |
+| Notifizierende Behörde | Bezeichnungsbehörde |
+| Einführer | Importeur |
+| EU-Konformitätserklärung | Konformitätserklärung |
+| EU-Baumusterprüfung | Baumusterprüfung |
+| EU-Baumusterprüfbescheinigung | Baumusterprüfbescheinigung |
+
+- b. Französische Ausdrücke
+
+| EU | Schweiz |
+|---|---|
+| Union | Suisse |
+| État membre | Suisse |
+| Pays tiers | Autre pays |
+| Journal officiel de l’Union européenne | Feuille fédérale |
+| Organisme notifié | Organisme d’évaluation de la conformité |
+| Autorité notifiante | Autorité de désignation |
+| Déclaration UE de conformité | Déclaration de conformité |
+| Examen UE de type | Examen de type |
+| Attestation d’examen UE de type | Attestation d’examen de type |
+
+- c. Italienische Ausdrücke
+
+| EU | Schweiz |
+|---|---|
+| Unione | Svizzera |
+| Stato membro | Svizzera |
+| Paese terzo | Altro paese |
+| Gazzetta ufficiale dell’Unione europea | Foglio federale |
+| Organismo notificato | Organismo di valutazione della conformità |
+| Autorità di notifica | Autorità di designazione |
+| Dichiarazione di conformità UE | Dichiarazione di conformità |
+| Esame UE del tipo | Esame del tipo |
+| Certificato di esame UE del tipo | Certificato di esame del tipo |
+
+2. Wird in dieser Verordnung auf Bestimmungen der EU-PSA-Verordnung verwiesen, die ihrerseits auf anderes EU-Recht verweisen, so gilt statt dieses EU‑Rechts das folgende schweizerische Recht:
+
+| *Richtlinie 2003/10/EG:* Richtlinie 2003/10/EG des Europäischen Parlaments und des Rates vom 6. Februar 2003 über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer vor der Gefährdung durch physikalische Einwirkungen (Lärm) (17. Einzelrichtlinie im Sinne des Artikels 16 Absatz 1 der Richtlinie 89/391/EWG), ABl. L 42 vom 15.2.2003, S. 38. | Verordnung 3 vom 18. August 1993 zum Arbeitsgesetz (ArGV 3, Gesundheitsschutz, SR *822.113*) und Verordnung 4 vom 18. August 1993 zum Arbeitsgesetz (ArGV 4, Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung, SR *822.114*). |
+|---|---|
+
+[^1]: SR 930.11
+[^2]: SR 832.20
+[^3]: SR 946.51
+[^4]: Verordnung (EU) 2016/425 des Europäischen Parlaments und des Rates vom 9. März 2016 über persönliche Schutzausrüstungen und zur Aufhebung der Richtlinie 89/686/EWG des Rates, Fassung gemäss ABl. L 81 vom 31.3.2016, S. 51.
+[^5]: SR 930.111
+[^6]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^7]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^8]: SR 946.512
+[^9]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^10]: SR 930.111
+[^11]: Siehe Fussnote zu Art. 1 Abs. 1.
