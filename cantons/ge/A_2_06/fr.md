@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 06"
 title: "Loi sur la répartition des tâches entre les communes et le canton en matière de culture (2e train)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180437/fr"
+version: "2018-04-21"
+source: "https://www.lexfind.ch/tolv/180438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32020"
 format: "pdf"
 ---
@@ -70,6 +70,7 @@ c) le canton et les communes développent ces mesures d'accès selon les princip
 pratiquent des tarifications différenciées et élaborent lesdites mesures d’accès;
 d) le canton crée une commission cantonale consultative d'accès à la culture à des fins de coordination.
 4 Le subventionnement annuel de la Fondation de droit public du musée d'art moderne et contemporain – Fondamco est une tâche conjointe.
+5 Le subventionnement annuel de la Fondation de droit privé de l’Orchestre de la Suisse Romande est une tâche conjointe. (1)
 Art. 5 Compétences complémentaires
 1 Le canton et les communes conservent et valorisent leur patrimoine matériel et leur patrimoine culturel immatériel respectif.
 2 Le canton et les communes peuvent allouer des bourses et des prix, et mettre à disposition des ateliers et résidences d’artistes en Suisse ou à l’étranger.
@@ -100,10 +101,17 @@ A 2 06
 
 L sur la répartition des tâches entre les communes et le canton en matière de culture (2e train)
 
-Modification : néant
-
 Date d'adoption
-01.09.2016
 
 Entrée en vigueur
+
+01.09.2016
+
 01.01.2017
+
+23.02.2018
+
+21.04.2018
+
+Modification :
+1. n. : 4/5
