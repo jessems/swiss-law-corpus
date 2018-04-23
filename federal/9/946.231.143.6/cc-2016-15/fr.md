@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2017-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20170502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20170502-fr-pdf-a.pdf"
+version: "2018-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20180424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20180424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 2 mai 2017)
+du 11 novembre 2015 (Etat le 24 avril 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -1464,8 +1464,8 @@ b. obtenues à partir d’acier inoxydable et d’un ou plusieurs des matériaux
 Note technique: les matériaux utilisés pour les joints et
 d’autres applications d’étanchéité ne déterminent pas le
 statut de la pompe au regard du contrôle.
-II.A2.017 Machines d’électroérosion (EDM) destinées à enlever
 2B001d
+II.A2.017 Machines d’électroérosion (EDM) destinées à enlever
 ou à découper des métaux, de la céramique ou des «composites», comme suit, et électrodes spécialement conçues
 pour l’électroérosion par enfonçage ou par fil:
 a) machines d’électroérosion par enfonçage;
@@ -2360,8 +2360,8 @@ Personnes physiques visées par les sanctions financières
 
 44
 
-Cette annexe n’est pas publiée au RO (RO 2016 1477, 2017 2697). Le texte de l’annexe
-peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
-consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique >
-Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos >
-Sanctions de la Suisse.
+Cette annexe n’est pas publiée au RO (RO 2016 1477, 2017 2697, 2018 1657). Le texte
+de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
+Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
+économique > Relations économiques > Contrôles à l’exportation et sanctions >
+Sanctions/Embargos > Sanctions de la Suisse.
