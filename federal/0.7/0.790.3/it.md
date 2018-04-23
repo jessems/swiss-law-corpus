@@ -4,12 +4,12 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convenzione del 12 novembre 1974 sull'immatricolazione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2016-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20160224/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20160224-it-pdf-a.pdf"
+version: "2018-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20180424/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20180424-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.790.3
 
@@ -17,25 +17,25 @@ Convenzione
 sull’immatricolazione degli oggetti lanciati
 nello spazio extra-atmosferico
 Conchiusa a New York il 12 novembre 1974
-Approvata dall’Assemblea federale il 5 dicembre 19772
+Approvata dall’Assemblea federale il 5 dicembre 19771
 Ratificata con strumento depositato dalla Svizzera il 15 febbraio 1978
 Entrata in vigore per la Svizzera il 15 febbraio 1978
 
-(Stato 24 febbraio 2016)
+(Stato 24 aprile 2018)
 
 Gli Stati partecipi della presente Convenzione,
 Riconoscendo che è interesse comune dell’umanità favorire l’esplorazione e l’impiego dello spazio extra-atmosferico per scopi pacifici;
 Richiamando che il Trattato sulle norme d’esplorazione e utilizzazione dello spazio
-extra-atmosferico, compresi la Luna e gli altri corpi celesti, del 27 gennaio 19673,
+extra-atmosferico, compresi la Luna e gli altri corpi celesti, del 27 gennaio 19672,
 afferma che gli Stati assumono la responsabilità internazionale per le attività nazionali nello spazio extra-atmosferico e menziona lo Stato sul cui registro è iscritto un
 oggetto lanciato nello spazio;
 Richiamando parimente che l’Accordo sul salvataggio ed il ricupero dei cosmonauti
 nonché sulla restituzione degli oggetti lanciati nello spazio extra-atmosferico, del 22
-aprile 19684 prevede che l’autorità di lancio deve fornire, a domanda, i dati per
+aprile 19683 prevede che l’autorità di lancio deve fornire, a domanda, i dati per
 l’identificazione, se vuole che un oggetto da essa lanciato nello spazio e trovato oltre
 i suoi limiti territoriali gli sia restituito;
 Richiamando inoltre che la Convenzione sulla responsabilità internazionale per
-danni cagionati da oggetti spaziali, del 29 marzo 19725 stabilisce norme e procedure
+danni cagionati da oggetti spaziali, del 29 marzo 19724 stabilisce norme e procedure
 internazionali concernenti la responsabilità assunta dagli Stati di lancio per danni
 cagionati dai loro oggetti speziali;
 Desiderosi, tenuto conto del Trattato sulle norme d’esplorazione e utilizzazione dello
@@ -49,14 +49,12 @@ aiutarli ad identificare gli oggetti speziali;
 
 RU 1978 240; FF 1977 II 345
 1
-Dal testo originale francese.
-2
 RU 1978 239
-3
+2
 RS 0.790
-4
+3
 RS 0.790.1
-5
+4
 RS 0.790.2
 
 1
@@ -250,7 +248,7 @@ hanno firmato la presente Convenzione, aperta alla firma in Nuova York il quatto
 
 Diritto spaziale
 
-Campo d’applicazione il 24 febbraio 20166
+Campo d’applicazione il 24 aprile 20185
 Stati partecipanti
 
 Ratifica
@@ -263,6 +261,7 @@ Algeria
 Antigua e Barbuda
 Arabia Saudita
 Argentina
+Armenia
 Australia
 Austria
 Belarus
@@ -273,7 +272,7 @@ Canada
 Ceca, Repubblica
 Cile
 Cina
-Hong Konga
+Hong Kong a
 Cipro**
 Corea (Sud)
 Corea (Nord)
@@ -283,6 +282,7 @@ Cuba
 Danimarca
 Emirati Arabi Uniti
 EUMETSAT
+Finlandia
 Francia
 Germania
 Giappone
@@ -299,6 +299,7 @@ Libano
 13 dicembre
 18 luglio
 5 maggio
+19 gennaio
 11 marzo
 6 marzo
 26 gennaio
@@ -319,6 +320,7 @@ Libano
 1° aprile
 7 novembre
 10 luglio
+15 gennaio
 17 dicembre
 16 ottobre
 20 giugno
@@ -330,7 +332,7 @@ Libano
 28 aprile
 12 aprile
 
-6
+5
 
 6
 
@@ -341,6 +343,7 @@ Entrata in vigore
 1988 S
 2012 A
 1993
+2018 A
 1986 A
 1980
 1978
@@ -361,6 +364,7 @@ Entrata in vigore
 1977
 2000 A
 1997
+2018 A
 1975
 1979
 1983 A
@@ -381,6 +385,8 @@ Entrata in vigore
 2012
 5 maggio
 1993
+19 gennaio
+2018
 11 marzo
 1986
 6 marzo
@@ -400,7 +406,7 @@ Entrata in vigore
 1997
 6 luglio
 1978
-14 ottobre
+14 otto+bre
 1981
 10 marzo
 2009
@@ -415,6 +421,8 @@ Entrata in vigore
 7 novembre 2000
 10 luglio
 1997
+15 gennaio
+2018
 15 settembre 1976
 16 ottobre
 1979
@@ -435,13 +443,15 @@ Entrata in vigore
 2006
 
 RU 1978 240, 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115,
-2007 5197, 2012 2027 6037 e 2016 797.
+2007 5197, 2012 2027 6037, 2016 797 e 2018 1753.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 Immatricolazione degli oggetti lanciati nello spazio extra-atmosferico. Conv.
 
 Stati partecipanti
+
+Entrata in vigore
 
 Ratifica
 Adesione (A)
@@ -462,17 +472,21 @@ Mongolia
 10 aprile
 Montenegro
 23 ottobre
+Nicaragua
+11 luglio
 Niger
 22 dicembre
 Nigeria
 6 luglio
 Norvegia
 28 giugno
+Nuova Zelanda b
+23 gennaio
 Organizzazione europea per le
 telecomunicazioni a mezzo satellite
 (EUTELSAT)
 10 giugno
-Paesi Bassib
+Paesi Bassi c
 Aruba
 26 gennaio
 Curaçao
@@ -524,8 +538,6 @@ Ucraina
 
 0.790.3
 
-Entrata in vigore
-
 2010 A
 1999 A
 2013 A
@@ -533,9 +545,11 @@ Entrata in vigore
 1977
 1985
 2006 S
+2017
 1976
 2009 A
 1995 A
+2018 A
 
 8 gennaio
 26 febbraio
@@ -544,9 +558,11 @@ Entrata in vigore
 1° marzo
 10 aprile
 3 giugno
+11 luglio
 22 dicembre
 6 luglio
 28 giugno
+23 gennaio
 
 2010
 1999
@@ -555,9 +571,11 @@ Entrata in vigore
 1977
 1985
 2006
+2017
 1976
 2009
 1995
+2018
 
 2014
 
@@ -658,20 +676,25 @@ successione (S)
 
 Ungheria
 Uruguay
+Venezuela
 
 26 ottobre
 18 agosto
+3 novembre
 
 Entrata in vigore
 
 1977
 1977 A
+2016 A
 
 26 ottobre
 18 agosto
+3 novembre
 
 1977
 1977
+2016
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
@@ -683,6 +706,7 @@ dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Ho
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-b Per il Regno in Europa.
+b La Conv. non si applica a Tokelau.
+c Per il Regno in Europa.
 
 8
