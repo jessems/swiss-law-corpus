@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180101-fr-pdf-a.pdf"
+version: "2018-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’air
 814.318.142.1
 
 (OPair)
-du 16 décembre 1985 (Etat le 1er janvier 2018)
+du 16 décembre 1985 (Etat le 24 avril 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 13, 16 et 39 de la loi du 7 octobre 1983 sur la protection de
@@ -2849,7 +2849,7 @@ l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de déchets (RO 2005 41
 des O du 4 juil. 2007 (RO 2007 3875), du 18 juin 2010 (RO 2010 2965), du 14 oct. 2015
 (RO 2015 4171), le ch. 7 de l’annexe 6 de l’O du 4 déc. 2015 sur les déchets
 (RO 2015 5699) et le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
-(RO 2017 715).
+(RO 2017 715). Erratum du 24 avr. 2018 (RO 2018 1651).
 
 Protection de l’air. O
 
@@ -3563,11 +3563,13 @@ fixe avec membrane flottante ou des réservoirs à toit flottant munis de joints
 
 Installations pour le transvasement de l’essence
 
-1 Le remplissage de camions-citernes, de wagons-citernes et autres conteneurs simi-
+1 Le
 
-laires avec de l’essence ou du kérosène doit s’effectuer par le bas de la citerne, ou à
-l’aide de toute autre méthode équivalente permettant de diminuer les émissions de
-vapeur.
+remplissage de camions-citernes, de wagons-citernes et d’autres conteneurs
+similaires avec de l’essence pour moteurs ou de l’essence pour avions doit
+s’effectuer par le bas de la citerne, ou à l’aide de toute autre méthode équivalente
+permettant de diminuer les émissions de vapeur.
+
 2 Les limitations des émissions au sens de l’annexe 1, ch. 7 et 8, ne sont pas applica-
 
 bles aux postes de distribution d’essence.
@@ -7295,16 +7297,16 @@ Substances selon l’annexe 1, ch. 8:
 
 Poussières fines en suspension dont le diamètre aérodynomique est inférieur à 10m).
 
+Détermination du paramètre Ho pour les cheminées industrielles
+Diagramme 1
+
 89
 
 814.318.142.1
 
-Protection de l’équilibre écologique
-
-Détermination du paramètre Ho pour les cheminées industrielles
-Diagramme 1
-
 90
+
+Protection de l’équilibre écologique
 
 Protection de l’air. O
 
