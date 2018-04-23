@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo"
 lang: "de"
-version: "2018-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20180221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20180221-de-pdf-a.pdf"
+version: "2018-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20180424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20180424-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Republik Kongo
 
 946.231.12
 
-vom 22. Juni 2005 (Stand am 21. Februar 2018)
+vom 22. Juni 2005 (Stand am 24. April 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),2
@@ -327,5 +327,6 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 
 6
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 21. Febr. 2018, in Kraft seit 21. Febr. 2018
-(AS 2018 863).
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2018 863 1655). Er kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
