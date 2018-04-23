@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Strahlenschutzverordnung vom 26. April 2017 (StSV)"
 short: "StSV"
 lang: "de"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180401-de-pdf-a.pdf"
+version: "2018-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180424-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strahlenschutzverordnung
 814.501
 
 (StSV)
-vom 26. April 2017 (Stand am 1. April 2018)
+vom 26. April 2017 (Stand am 24. April 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Strahlenschutzgesetz vom 22. März 19911 (StSG)
@@ -79,7 +79,9 @@ SR 832.20
 
 Schutz des ökologischen Gleichgewichts
 
-2 Sie gilt bei allen Expositionssituationen für künstliche und für natürliche ionisierende Strahlung.
+2 Sie gilt bei allen Expositionssituationen für künstliche und für natürliche ionisie-
+
+rende Strahlung.
 3 Sie gilt nicht für:
 
 a.
@@ -267,9 +269,9 @@ Optimierung
 1 Der Strahlenschutz ist für alle Expositionssituationen zu optimieren.
 2 Bei der Optimierung soll so weit als möglich und sinnvoll reduziert werden:
 
-a.
-
 4
+
+a.
 
 die Wahrscheinlichkeit der Exposition;
 
@@ -315,13 +317,12 @@ mehrere Strahlungsquellen den Dosisgrenzwert nicht überschreitet.
 2 Die Bewilligungsinhaberin oder der Bewilligungsinhaber legt in seinem Betrieb
 
 die Dosisrichtwerte für die beruflich strahlenexponierten Personen fest.
-
 3 Die Bewilligungsbehörde (Art. 11) entscheidet, ob quellenbezogene Dosisricht-
 
 werte für die Bevölkerung erforderlich sind, und legt diese in der Bewilligung fest.
 Ist dies bei bereits bewilligten Tätigkeiten nicht erfolgt, so kann die Aufsichtsbehörde (Art. 184) quellenbezogene Dosisrichtwerte festlegen.
-
 4 Dosisrichtwerte sind Optimierungsinstrumente. Bei ihrer Festlegung ist der Stand
+
 von Wissenschaft und Technik zu berücksichtigen.
 5 Wird ein Dosisrichtwert überschritten, so sind Massnahmen zu ergreifen.
 
@@ -518,7 +519,6 @@ Bewilligungsbehörden
 1 Das Bundesamt für Gesundheit (BAG) ist, unter dem Vorbehalt von Absatz 2,
 
 Bewilligungsbehörde für alle bewilligungspflichtigen Tätigkeiten und Strahlungsquellen nach dieser Verordnung.
-
 2 Das Eidgenössische Nuklearsicherheitsinspektorat (ENSI) ist Bewilligungsbehörde
 
 für:
@@ -593,11 +593,9 @@ Ordentliches Bewilligungsverfahren
 1 Die Bewilligungsbehörde beurteilt bewilligungspflichtige Tätigkeiten und Strah-
 
 lungsquellen unter Vorbehalt der Artikel 14 und 15 im ordentlichen Verfahren.
-
 2 Sie prüft die eingereichten Gesuchsunterlagen auf Vollständigkeit, Form, Inhalt
 
 und Umfang.
-
 3 Sie entscheidet, ob quellenbezogene Dosisrichtwerte für die Bevölkerung erforder-
 
 lich sind, und legt diese in der Bewilligung fest.
@@ -673,8 +671,9 @@ Art. 16
 Befristung und Mitteilung
 
 1 Die Bewilligungsbehörde befristet die Bewilligung auf höchstens zehn Jahre.
-2 Sie teilt ihren Entscheid der Gesuchstellerin oder dem Gesuchsteller, den betroffenen Kantonen und der Aufsichtsbehörde mit.
+2 Sie teilt ihren Entscheid der Gesuchstellerin oder dem Gesuchsteller, den betroffe-
 
+nen Kantonen und der Aufsichtsbehörde mit.
 Art. 17
 
 Vorgehen bei Unklarheiten über die Zuständigkeit im
@@ -685,11 +684,8 @@ Bewilligungsverfahren
 eine Tätigkeit beide Bewilligungsbehörden, so können die Verfahren
 zusammengelegt werden.
 
-2 Als
-
-Leitbehörde gilt, wer nach Massgabe der Gesuchsunterlagen überwiegend
+2 Als Leitbehörde gilt, wer nach Massgabe der Gesuchsunterlagen überwiegend
 betroffen ist.
-
 3 Die
 
 Leitbehörde legt in Absprache mit der anderen Bewilligungsbehörde das
@@ -778,7 +774,6 @@ Strahlenschutz-
 4 Überdies können in der Datenbank technische Angaben über Strahlungsquellen
 
 gespeichert werden.
-
 5 Es gelten folgende individuellen Zugriffsberechtigungen:
 
 a.
@@ -884,7 +879,9 @@ Art. 23
 Ermittlung der Dosen in der Umgebung von Betrieben mit einer
 Bewilligung für die Abgabe an die Umwelt
 
-1 Die Bewilligungsbehörde kann von Betrieben mit einer Bewilligung für die Abgabe an die Umwelt nach den Artikeln 111–116 eine jährliche Ermittlung der Dosis für
+1 Die Bewilligungsbehörde kann von Betrieben mit einer Bewilligung für die Abga-
+
+be an die Umwelt nach den Artikeln 111–116 eine jährliche Ermittlung der Dosis für
 die durch den Betrieb am meisten exponierten Personen aus der Bevölkerung verlangen und die Vorgaben zur Ermittlung der Strahlendosen festlegen.
 
 12
@@ -974,7 +971,6 @@ Folgen der Verfahren vorliegen.
 
 bänden Empfehlungen zur Rechtfertigung der Verfahren nach den Absätzen 1 und 2
 und veröffentlicht diese.19
-
 Art. 29
 
 Rechtfertigung der individuellen Anwendung
@@ -983,7 +979,6 @@ Rechtfertigung der individuellen Anwendung
 
 tische Informationen und die Krankengeschichte berücksichtigen, um unnötige
 Strahlenexpositionen zu vermeiden.
-
 2 Wer Anwendungen verschreibt, muss eine Indikation erstellen, diese dokumentie-
 
 ren und an die durchführende Ärztin oder den durchführenden Arzt weiterleiten.
@@ -992,13 +987,11 @@ ren und an die durchführende Ärztin oder den durchführenden Arzt weiterleiten
 gen nach dem Stand von Wissenschaft und Technik verschreiben. Den Stand von
 Wissenschaft und Technik geben insbesondere Zuweisungsrichtlinien wieder, die
 auf nationalen oder internationalen Richtlinien oder Empfehlungen basieren.
-4 Jede Anwendung muss vorgängig und unter Berücksichtigung des Stands
+4 Jede Anwendung muss vorgängig und unter Berücksichtigung des Stands von
 
-von
 Wissenschaft und Technik, der Indikation und der individuellen Charakteristik des
 betroffenen Individuums von der durchführenden Ärztin oder vom durchführenden
 Arzt gerechtfertigt werden.
-
 5 Ein
 
 diagnostisches oder therapeutisches Verfahren, das nach Artikel 28 nicht
@@ -1024,11 +1017,9 @@ Strahlenschutzverordnung
 814.501
 
 heit, ohne dass bei der einzelnen Person ein individueller Krankheitsverdacht besteht. Nicht darunter fallen arbeitsmedizinische Vorsorgeuntersuchungen.
-2 Radiologische
+2 Radiologische Reihenuntersuchungen dürfen nur im Rahmen eines Programms
 
-Reihenuntersuchungen dürfen nur im Rahmen eines Programms
 durchgeführt werden. Sie müssen von einer Gesundheitsbehörde veranlasst werden.
-
 3 Sie müssen den von der zuständigen Gesundheitsbehörde für das Programm festge-
 
 legten Qualitätsanforderungen genügen.
@@ -1046,13 +1037,11 @@ Verfahrens und der Merkmale der betroffenen Person gerechtfertigt werden.
 2 Expositionen im mittleren Dosisbereich oder im Hochdosisbereich für Eignungs-
 
 untersuchungen sind verboten.
-
 3 Wird eine Exposition durch die Strafverfolgungs-, Sicherheits- oder Zollbehörden
 
 veranlasst, so muss das bildgebende Verfahren mit der niedrigsten möglichen Dosis
 durchgeführt werden, mit der die Fragestellung beantwortet werden kann. Kann eine
 Exposition nicht im Niedrigdosisbereich durchgeführt werden, so muss dies begründet und dokumentiert werden.
-
 4 Werden Expositionen aus Sicherheitsgründen routinemässig durchgeführt, so muss
 
 den untersuchten Personen die Möglichkeit gegeben werden, eine andere Untersuchungsart ohne ionisierende Strahlung zu wählen.
@@ -1067,14 +1056,13 @@ Optimierung medizinischer Expositionen
 Untersuchungen, bei Untersuchungen in der interventionellen Radiologie und bei
 Untersuchungen in der Nuklearmedizin alle Strahlendosen so niedrig halten, wie
 dies für die Gewinnung der benötigten Bildinformation möglich ist.
-
 2 Sie oder er muss bei allen therapeutischen Expositionen eine individuelle dosimet-
 
 rische Planung durchführen. Die Dosen für Risikoorgane müssen unter Berücksichtigung des beabsichtigten radiotherapeutischen Zwecks so niedrig wie möglich
 gehalten werden.
 3 Der Optimierungsprozess beinhaltet zum Schutz der Patientinnen und Patienten
-insbesondere:
 
+insbesondere:
 a.
 
 die Auswahl der geeigneten Ausrüstung einschliesslich der Software;
@@ -1163,8 +1151,8 @@ Anzahl der einzelnen Expositionen pro Anwendung, unterteilt in Art und
 anatomische Region.
 
 3 Es kann Dritte mit dem Erstellen von Statistiken beauftragen. Es gibt ihnen hierzu
-die notwendigen Daten bekannt.
 
+die notwendigen Daten bekannt.
 Art. 35
 1 Das
 
@@ -1182,11 +1170,10 @@ Strahlenschutzverordnung
 2 Es führt dazu auf der Basis der Daten nach Artikel 34 Absatz 2 nationale Erhebun-
 
 gen durch, berücksichtigt internationale Empfehlungen und publiziert die Ergebnisse.
-
 3 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss die eigene Praxis
+
 regelmässig analysieren und Abweichungen von diagnostischen Referenzwerten
 begründen.
-
 Art. 36
 
 Einbezug von Medizinphysikerinnen und -physikern
@@ -1218,8 +1205,8 @@ Nichtberuflich pflegende Personen
 
 Personen, die nichtberuflich bei der Unterstützung und Pflege von Patientinnen und
 Patienten helfen, über ihre Exposition und deren Risiken informiert sind.
-
 2 Für nichtberuflich pflegende Personen gilt ein Dosisrichtwert von 5 mSv effektiver
+
 Dosis pro Jahr.
 3 Bei Feststellung einer Überschreitung des Dosisrichtwertes muss die Bewilligungs-
 
@@ -1266,7 +1253,6 @@ Schwangere und stillende Patientinnen
 
 therapeutischen Expositionen einer Patientin muss die durchführende Ärztin oder
 der durchführende Arzt abklären, ob die Patientin schwanger ist.
-
 2 Besteht eine Schwangerschaft oder kann eine solche nicht ausgeschlossen werden,
 
 so ist bei der Rechtfertigung dieser Umstand gegenüber der Notwendigkeit der
@@ -1274,7 +1260,6 @@ Exposition abzuwägen. Bei der Optimierung muss sowohl die Dosis für das ungebo
 3 Liegt der Uterus einer schwangeren Patientin im Untersuchungsbereich, so ist die
 
 Uterusdosis zu dokumentieren.
-
 4 Stillende
 
 Patientinnen müssen bei nuklearmedizinischen Expositionen über die
@@ -1290,18 +1275,17 @@ Zweck, Inhalt und Objekt
 nen nach dem Stand von Wissenschaft und Technik gerechtfertigt und optimiert sind
 und sich die Qualität und das Ergebnis der Patientenversorgung kontinuierlich
 verbessern.
-
 2 Klinische Audits beinhalten die systematische Überprüfung der patienten- und der
 
 personalbezogenen Prozesse von Verfahren mit ionisierender Strahlung in Diagnostik und Therapie und deren Vergleich mit dem Stand von Wissenschaft und Technik.
-
 3 Das BAG kann bei der Bewilligungsinhaberin oder dem Bewilligungsinhaber für
+
 die folgenden medizinischen Strahlenanwendungen alle fünf Jahre ein klinisches
 Audit veranlassen:
 
-a.
-
 18
+
+a.
 
 Computertomografie;
 
@@ -1329,7 +1313,6 @@ Koordination, Vorbereitung und Durchführung
 
 (Art. 189), so müssen diese Dritten Expertinnen und Experten aus unterschiedlichen
 Institutionen und Fachgesellschaften sein.
-
 2 Zieht das BAG zur Durchführung klinischer Audits Dritte bei (Art. 189), so müs-
 
 sen diese Auditorinnen und Auditoren über langjährige Berufserfahrung in ihrem
@@ -1337,7 +1320,6 @@ Fachgebiet verfügen und von den auditierten Bewilligungsinhaberinnen und -inhab
 3 Das BAG stellt den beigezogenen Dritten die notwendigen Daten über die Bewilli-
 
 gungsinhaberinnen und -inhaber zur Verfügung.
-
 4 Stellen die beigezogenen Dritten bei der Auswertung von Audits erhebliche Ab-
 
 weichungen von den Vorschriften dieser Verordnung oder vom Stand der Wissenschaft und Technik fest, so informieren sie das BAG.
@@ -1349,7 +1331,6 @@ Bewilligungsinhaberinnen und -inhaber
 1 Sämtliche Inhaberinnen und Inhaber von Bewilligungen für Strahlenanwendungen
 
 nach Artikel 41 Absatz 3 führen jährlich eine Eigenevaluation ihrer Prozesse durch.
-
 2 Sie erstellen ein Qualitätshandbuch und legen dieses im Rahmen des Audits vor.
 3 Das Qualitätshandbuch muss mindestens eine detaillierte Beschreibung der folgen-
 
@@ -1406,7 +1387,6 @@ Bewilligungen
 1 Die Durchführung von Forschungsprojekten mit Anwendung von Strahlungsquel-
 
 len am Menschen bedarf einer Bewilligung nach Artikel 45 des Humanforschungsgesetzes vom 30. September 201120 (HFG).
-
 2 Für die Durchführung von klinischen Versuchen mit Heilmitteln, die ionisierende
 
 Strahlen aussenden können, ist zudem eine Bewilligung nach Artikel 54 des Heilmittelgesetzes vom 15. Dezember 200021 (HMG) erforderlich.
@@ -1423,7 +1403,6 @@ des Alters, der Fortpflanzungsfähigkeit, der Lebenserwartung und des Gesundheit
 3 Bei kombinierten Verfahren müssen bei der Berechnung oder der Abschätzung der
 
 Dosis teilnehmender Personen alle Strahlungsquellen berücksichtigt werden.
-
 4 Bei der Dosisberechnung oder der Dosisabschätzung muss der Unsicherheitsfaktor
 
 berücksichtigt werden.
@@ -1453,7 +1432,9 @@ c.
 die befristete Bewilligung von Radiopharmazeutika nach Artikel 9 Absatz 4
 HMG.
 
-3 Das BAG erteilt seine Zustimmung gestützt auf die im Rahmen des Zulassungsgesuches erhaltenen Unterlagen sowie auf die Beurteilung und Begründung durch die
+3 Das BAG erteilt seine Zustimmung gestützt auf die im Rahmen des Zulassungsge-
+
+suches erhaltenen Unterlagen sowie auf die Beurteilung und Begründung durch die
 Fachkommission für Radiopharmazeutika.
 
 20
@@ -1502,11 +1483,9 @@ Zubereitung und Qualitätskontrolle
 1 Wer Radiopharmazeutika zubereitet, muss die in den Fachinformationen beschrie-
 
 benen Qualitätskontrollen durchführen.
-
 2 Das BAG kann jederzeit Proben erheben, um festzustellen, ob die Anforderungen
 
 nach Artikel 46 noch erfüllt sind. Es kann dafür spezialisierte Laboratorien beiziehen.
-
 3 Das EDI kann Anforderungen an die Zubereitung und an die Anwendung von
 
 Radiopharmazeutika festlegen; dabei berücksichtigt es nationale und internationale
@@ -1520,7 +1499,6 @@ Fachkommission für Radiopharmazeutika
 1 Die Fachkommission für Radiopharmazeutika (FKRP) ist eine ständige Verwal-
 
 tungskommission im Sinne von Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199825 (RVOV).
-
 2 Sie berät das Schweizerische Heilmittelinstitut und das BAG in Fragen der Radio-
 
 pharmazie. Sie erarbeitet Gutachten zu:
@@ -1569,8 +1547,9 @@ Pflichten
 1 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss über die medizini-
 
 schen Strahlenereignisse Buch führen.
+2 Sie oder er muss mit einer interdisziplinären Arbeitsgruppe regelmässig die vorge-
 
-2 Sie oder er muss mit einer interdisziplinären Arbeitsgruppe regelmässig die vorgefallenen medizinischen Strahlenereignisse analysieren und die notwendigen betrieblichen Anpassungen zur Verhinderung ähnlicher Ereignisse vornehmen.
+fallenen medizinischen Strahlenereignisse analysieren und die notwendigen betrieblichen Anpassungen zur Verhinderung ähnlicher Ereignisse vornehmen.
 3 Sie oder er muss die folgenden medizinischen Strahlenereignisse innert 30 Tagen
 
 der Aufsichtsbehörde melden:
@@ -1631,13 +1610,9 @@ Dosis von über 10 mSv pro Jahr akkumulieren können (Art. 167 Abs. 3).
 
 die Luftfahrzeugbetreiberin oder der Luftfahrzeugbetreiber bezeichnen alle beruflich
 strahlenexponierten Personen des Betriebs.
-
-4 Sie
+4 Sie oder er informiert ihre beruflich strahlenexponierten Personen regelmässig
 
 über:
-
-oder er informiert ihre beruflich strahlenexponierten Personen regelmässig
-
 a.
 
 die bei ihrer Tätigkeit zu erwartenden Strahlendosen;
@@ -1665,7 +1640,6 @@ Kategorien
 1 Die Bewilligungsinhaberin oder der Bewilligungsinhaber teilt die beruflich strah-
 
 lenexponierten Personen nach den Absätzen 2–4 für die Überwachung in die Kategorien A und B ein.
-
 2 Zur Kategorie A gehören Personen, die:
 
 a.
@@ -1756,6 +1730,7 @@ Medizinische Überwachung
 Bewilligungsinhaberin oder der Bewilligungsinhaber muss medizinische
 Abklärungen nach Artikel 11a der Verordnung vom 19. Dezember 198326 über die
 Unfallverhütung (VUV) durchführen lassen.
+
 2 Die Suva kann Arbeitnehmende den Vorschriften über die arbeitsmedizinische
 
 Vorsorge nach den Artikeln 70–89 VUV unterstellen.
@@ -1778,7 +1753,6 @@ Dosisgrenzwerte
 1 Für beruflich strahlenexponierte Personen darf die effektive Dosis den Grenzwert
 
 von 20 mSv pro Kalenderjahr nicht überschreiten.
-
 2 Für sie darf der Grenzwert für die effektive Dosis ausnahmsweise und mit Zu-
 
 stimmung der Aufsichtsbehörde bis 50 mSv pro Kalenderjahr betragen, sofern die
@@ -1806,11 +1780,10 @@ Dosisgrenzwert für junge Personen und schwangere Frauen
 1 Für Personen im Alter von 16–18 Jahren darf die effektive Dosis den Grenzwert
 
 von 6 mSv pro Kalenderjahr nicht überschreiten.
-
 2 Schwangere Frauen dürfen nur als beruflich strahlenexponierte Personen eingesetzt
+
 werden, wenn gewährleistet ist, dass ab Kenntnis einer Schwangerschaft bis zu
 ihrem Ende die effektive Dosis von 1 mSv für das ungeborene Kind nicht überschritten wird.
-
 Art. 58
 
 Massnahmen bei einer Überschreitung von Dosisgrenzwerten
@@ -1828,7 +1801,9 @@ b.
 eine Äquivalentdosis von 15 mSv für die Augenlinse und von 50 mSv für
 die Haut, die Hände und die Füsse.
 
-2 Vorbehalten bleibt die Zustimmung der Aufsichtsbehörde nach Artikel 56 Absatz 2.
+2 Vorbehalten bleibt die Zustimmung der Aufsichtsbehörde nach Artikel 56 Ab-
+
+satz 2.
 3 Schwangere Frauen dürfen bei einer Überschreitung des Grenzwertes nach Artikel
 
 57 Absatz 2 während des weiteren Verlaufs der Schwangerschaft nicht mehr im
@@ -1847,7 +1822,6 @@ Art. 59
 1 Überschreitet eine Person einen Dosisgrenzwert nach Artikel 56 oder 57, so ent-
 
 scheidet die Aufsichtsbehörde, ob die Person unter ärztliche Kontrolle gestellt werden muss.
-
 2 Die Ärztin oder der Arzt teilt das Ergebnis ihrer oder seiner Untersuchung dem
 
 oder der Betroffenen und der Aufsichtsbehörde mit und schlägt die zu treffenden
@@ -1870,7 +1844,6 @@ Daten der biologischen Dosimetrie.
 4 Handelt es sich um eine Arbeitnehmerin oder einen Arbeitnehmer, so gibt die
 
 Ärztin oder der Arzt die Daten auch der Suva bekannt.
-
 5 Die Suva, oder bei Personen, die in keinem Arbeitsverhältnis stehen, die Auf-
 
 sichtsbehörde, trifft die erforderlichen Massnahmen. Sie kann einen befristeten oder
@@ -1887,7 +1860,6 @@ des Strahlenschutzes Dosisrichtwerte für beruflich strahlenexponierte Personen 
 
 strahlenexponierte Personen nicht zu einer effektiven Dosis von mehr als 100 µSv
 pro Kalenderjahr führen.
-
 3 Bei der Überschreitung eines Dosisrichtwertes muss die Arbeitspraxis überprüft
 
 und der Strahlenschutz verbessert werden.
@@ -1900,7 +1872,6 @@ Dosimetrie bei beruflich strahlenexponierten Personen
 1 Bei beruflich strahlenexponierten Personen ist die Strahlenexposition individuell
 
 und nach Anhang 4 zu ermitteln (Personendosimetrie).
-
 2 Die externe Strahlenexposition ist monatlich zu ermitteln.
 3 Die Aufsichtsbehörde kann Ausnahmen von den Absätzen 1 und 2 erlauben, wenn:
 
@@ -1924,7 +1895,6 @@ jedoch erhöhte Strahlenschutzmassnahmen getroffen werden.
 
 ständen die interne Strahlenexposition zu ermitteln ist. Es berücksichtigt dabei die
 Arbeitsbedingungen und die Art der verwendeten Radionuklide.
-
 5 Es regelt im Einvernehmen mit dem ENSI, wann ein zweites, unabhängiges Dosi-
 
 metriesystem, das eine zusätzliche Funktion erfüllt, eingesetzt werden muss.
@@ -1939,7 +1909,6 @@ ermitteln; dies bedarf der Zustimmung der Aufsichtsbehörde.
 2 Das EDI erlässt im Einvernehmen mit dem ENSI Bestimmungen zur rechnerischen
 
 Ermittlung der Strahlendosen.
-
 3 Beim Flugpersonal kann eine rechnerische Ermittlung der Strahlendosis durch die
 
 Luftfahrzeugbetreiberin oder den Luftfahrzeugbetreiber selbst erfolgen. Die dazu
@@ -1972,7 +1941,9 @@ Pflichten der Bewilligungsinhaberinnen und -inhaber oder
 der Luftfahrzeugbetreiberinnen und -betreiber bei
 der Personendosimetrie
 
-1 Die Bewilligungsinhaberinnen und -inhaber oder beim Flugpersonal die Luftfahrzeugbetreiberinnen und -betreiber müssen die Strahlenexposition aller in ihrem
+1 Die Bewilligungsinhaberinnen und -inhaber oder beim Flugpersonal die Luftfahr-
+
+zeugbetreiberinnen und -betreiber müssen die Strahlenexposition aller in ihrem
 Betrieb tätigen beruflich strahlenexponierten Personen von einer anerkannten Personendosimetriestelle ermitteln lassen. Eine rechnerische Ermittlung der Dosen nach
 Artikel 62 oder Triagemessungen zur Feststellung einer internen Strahlenexposition
 können sie auch selber durchführen.
@@ -2023,9 +1994,10 @@ Pflichten der Bewilligungsinhaberinnen und -inhaber oder der
 Luftfahrzeugbetreiberinnen und -betreiber bei einer rechnerischen
 Ermittlung der Strahlendosis
 
-1 Die Bewilligungsinhaberinnen und -inhaber oder beim Flugpersonal die Luftfahrzeugbetreiberinnen und -betreiber müssen im Falle einer im Betrieb durchgeführten
-rechnerischen Ermittlung der Strahlendosis nach Artikel 62 melden:
+1 Die Bewilligungsinhaberinnen und -inhaber oder beim Flugpersonal die Luftfahr-
 
+zeugbetreiberinnen und -betreiber müssen im Falle einer im Betrieb durchgeführten
+rechnerischen Ermittlung der Strahlendosis nach Artikel 62 melden:
 a.
 
 die Daten nach Artikel 73: dem zentralen Dosisregister (Art. 72);
@@ -2085,8 +2057,8 @@ d.
 Das Messsystem entspricht dem Stand der Technik und ist durch eine ununterbrochene Kette von Vergleichsmessungen auf geeignete Normale rückführbar.
 
 3 Ist eine Personendosimetriestelle für die Personendosimetrie akkreditiert, so gelten
-die Voraussetzungen nach Absatz 2 Buchstaben c und d als erfüllt.
 
+die Voraussetzungen nach Absatz 2 Buchstaben c und d als erfüllt.
 Art. 67
 
 Verfahren und Geltung der Anerkennung
@@ -2116,7 +2088,6 @@ in seinem Aufsichtsbereich tätig sein will.
 
 so sprechen sich die anerkennenden Behörden darüber ab, welche von ihnen für die
 Anerkennung zuständig ist.
-
 3 Die anerkennenden Behörden dürfen keine Personendosimetriestelle betreiben.
 
 Art. 69
@@ -2162,16 +2133,13 @@ Weitere Pflichten der Personendosimetriestelle
 
 Rohdaten, die für eine nachträgliche Berechnung der zu meldenden Dosen notwendig sind, während zweier Jahre nach Ablieferung an das zentrale Dosisregister
 aufbewahren.
-
 2 Sie muss sich nach den Weisungen der anerkennenden Behörde auf eigene Kosten
 
 an Vergleichsmessungen beteiligen.
-
 3 Will eine Personendosimetriestelle ihre Tätigkeit einstellen, so muss sie dies der
 
 anerkennenden Behörde, ihren Auftraggeberinnen und Auftraggebern und den für
 ihre Auftraggeberinnen und Auftraggeber zuständigen Aufsichtsbehörden mindestens sechs Monate im Voraus ankündigen.
-
 4 Die Personendosimetriestelle, die ihre Tätigkeit einstellt, übergibt ihr archiviertes
 
 Datenmaterial den von ihren Auftraggeberinnen oder Auftraggebern bestimmten
@@ -2226,7 +2194,6 @@ Verantwortliche Behörde und Zweck
 
 strahlenexponierte Person ermittelte Dosis zu registrieren, um auf dieser Grundlage
 mögliche Versicherungsansprüche abzuklären.
-
 3 Ausserdem ermöglicht das Register den Aufsichtsbehörden:
 
 a.
@@ -2326,7 +2293,6 @@ Berichterstattung
 1 Die Aufsichtsbehörden erarbeiten jährlich einen Bericht über die Ergebnisse der
 
 Personendosimetrie.
-
 2 Das BAG veröffentlicht den Bericht. Dabei sorgt es dafür, dass die betroffenen
 
 Personen nicht bestimmbar sind.
@@ -2339,7 +2305,6 @@ Verwendung der Daten für Forschungsprojekte
 Forschungsprojekte über Strahlenwirkungen und Strahlenschutz verwenden oder
 Dritten auf Gesuch hin zur Verfügung stellen. Die Bestimmungen des HFG28 sind
 anwendbar.
-
 2 Das BAG stellt die Personendaten nur in anonymisierter Form zur Verfügung, es
 
 sei denn, die Gesuchstellerin oder der Gesuchsteller weist nach, dass:
@@ -2357,7 +2322,6 @@ Art. 77
 1 Das EDI erlässt im Einvernehmen mit dem ENSI und nach Anhörung des Eidge-
 
 nössischen Instituts für Metrologie (METAS) technische Bestimmungen zur Personendosimetrie.
-
 2 Die technischen Bestimmungen enthalten insbesondere:
 
 28
@@ -2412,16 +2376,13 @@ Grenzwerte überschritten werden.
 
 denen sich Personen aus der Bevölkerung dauernd aufhalten können, darf die Ortsdosis 0,02 mSv in einer Woche nicht überschreiten. An Orten, an denen sich Personen nicht dauernd aufhalten, kann dieser Wert bis zum Fünffachen überschritten
 werden.
-
 3 Handelt es sich bei Orten nach Absatz 2 um Arbeitsplätze, so darf die Ortsdosis
 
 entsprechend einer angenommenen arbeitsbedingten Anwesenheit von 40 Stunden
 pro Woche höher sein.
-
 4 Die Einwirkung mehrerer Strahlungsquellen auf einen zu schützenden Ort muss
 
 berücksichtigt werden.
-
 5 Das EDI legt im Einvernehmen mit dem ENSI Richtwerte für die Ortsdosis inner-
 
 halb und ausserhalb von Kontroll- und Überwachungsbereichen fest.
@@ -2436,7 +2397,6 @@ Begriff
 render Strahlung sowie zur Verhinderung der Ausbreitung einer Kontamination
 besonderen Anforderungen unterliegen. Im Aufsichtsbereich des ENSI kann für
 Kontrollbereiche weiterhin der Begriff «kontrollierte Zone» verwendet werden.
-
 2 Als Kontrollbereich einzurichten sind:
 
 a.
@@ -2461,11 +2421,9 @@ Spalte 12 liegen kann.
 3 Die Aufsichtsbehörde kann die Einrichtung weiterer Bereiche als Kontrollbereiche
 
 verlangen, wenn dies aus organisatorischen Gründen sinnvoll ist.
-
 4 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss dafür sorgen, dass
 
 nur berechtigten Personen der Zutritt zu Kontrollbereichen möglich ist.
-
 5 Kontrollbereiche sind deutlich zu begrenzen und nach Anhang 8 zu kennzeichnen.
 6 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss die Einhaltung der
 
@@ -2496,18 +2454,18 @@ die im Bewilligungsverfahren festgelegt wird.
 3 Die Aufsichtsbehörde kann zur Lagerung radioaktiver Materialien in Arbeitsberei-
 
 chen die Werte nach Absatz 2 um einen Faktor bis 100 erhöhen.
-
 4 Sie kann Ausnahmen von Absatz 1 gestatten, wenn betriebstechnische Gründe
 
 vorliegen und der Strahlenschutz gewährleistet bleibt.
-
 5 Sie kann in Ausnahmefällen für Handhabungen mit geringen Inkorporationsrisiken
 
 die Werte nach Absatz 2 um einen Faktor bis 10 erhöhen, sofern der Strahlenschutz
 gewährleistet bleibt.
+6 Sie
 
-6 Sie kann im Einzelfall und unter Berücksichtigung des Inkorporationsrisikos
+kann im Einzelfall und unter Berücksichtigung des Inkorporationsrisikos
 Arbeitsbereiche einem anderen Typ als nach Absatz 2 zuordnen, sofern darin ausschliesslich Arbeiten mit geringer Inhalationsgefahr ausgeführt werden.
+
 7 Das EDI erlässt im Einvernehmen mit dem ENSI die erforderlichen Vorschriften
 
 über Schutzmassnahmen.
@@ -2518,7 +2476,6 @@ Zonen
 1 Zonen werden je nach vorhandenem oder zu erwartendem Kontaminationsgrad in
 
 Zonentypen nach Anhang 10 eingeteilt.
-
 34
 
 Strahlenschutzverordnung
@@ -2529,8 +2486,9 @@ Strahlenschutzverordnung
 
 rung der Personendosen Gebiete mit maximal zulässigen Ortsdosisleistungen nach
 Anhang 10 einzurichten und zu bezeichnen.
+3 Die Aufsichtsbehörde kann in Einzelfällen andere Zonen- und Gebietstypen zulas-
 
-3 Die Aufsichtsbehörde kann in Einzelfällen andere Zonen- und Gebietstypen zulassen, wenn der Strahlenschutz gleich gut oder besser gewährleistet ist.
+sen, wenn der Strahlenschutz gleich gut oder besser gewährleistet ist.
 4 Das EDI erlässt im Einvernehmen mit dem ENSI Vorschriften über Schutzmass-
 
 nahmen für die verschiedenen Zonen- und Gebietstypen.
@@ -2547,7 +2505,6 @@ werden.
 2 Sie oder er muss der Aufsichtsbehörde nachweisen, dass der Pflicht nach Absatz 1
 
 nachgekommen wird.
-
 3 Sie oder er darf die betroffenen Kontrollbereiche nur nach Zustimmung durch die
 
 Aufsichtsbehörde zu anderen Zwecken verwenden.
@@ -2559,7 +2516,6 @@ Richtwerte für Kontaminationen
 
 genommen, so muss zuvor sichergestellt werden, dass der Richtwert nach Anhang 3
 Spalte 12 für die Oberflächenkontamination nicht überschritten ist. Für die Befreiung von Materialien gelten die Anforderungen nach Artikel 106.
-
 2 Liegt in Kontrollbereichen die Kontamination von Materialien und Oberflächen
 
 über dem zehnfachen Richtwert nach Anhang 3 Spalte 12, so müssen Dekontaminationsmassnahmen durchgeführt oder andere geeignete Schutzmassnahmen getroffen
@@ -2580,9 +2536,10 @@ geschlossenen radioaktiven Quellen besonderen Anforderungen unterliegen.
 35
 
 814.501
-a.
 
 Schutz des ökologischen Gleichgewichts
+
+a.
 
 Räume und angrenzende Bereiche, in denen Anlagen ohne Voll- oder Teilschutzeinrichtung betrieben werden;
 
@@ -2599,7 +2556,6 @@ Dosis von mehr als 1 mSv pro Kalenderjahr akkumulieren können.
 
 wenn während des Betriebs von Anlagen oder der Handhabung mit geschlossenen
 radioaktiven Quellen erhöhte Ortsdosisleistungen auftreten, sich in Überwachungsbereichen nur berechtigte Personen aufhalten können.
-
 4 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss die Einhaltung der
 
 Richtwerte für Ortsdosisleistungen sowie die Einhaltung der Schutzmassnahmen
@@ -2620,11 +2576,9 @@ Inventar-, Buchführungs- und Berichterstattungspflicht
 1 Die Bewilligungsinhaberinnen und -inhaber müssen beim Umgang mit geschlosse-
 
 nen radioaktiven Quellen ein Inventar führen.
-
 2 Sie müssen über den Einkauf, die Verwendung, die Weitergabe und die Entsor-
 
 gung radioaktiver Materialien Buch führen.
-
 3 Sie müssen der Aufsichtsbehörde jährlich Bericht über den Handel mit Strahlungs-
 
 quellen erstatten und folgende Angaben machen:
@@ -2699,7 +2653,6 @@ Messmittel für ionisierende Strahlung
 
 über die notwendige Anzahl an geeigneten Messmitteln für ionisierende Strahlung
 verfügt.
-
 2 In
 
 Räumen oder Bereichen, in denen mit Strahlungsquellen umgegangen oder
@@ -2745,7 +2698,6 @@ Pflichten der Bewilligungsinhaberinnen und -inhaber
 
 Strahlung in angemessenen Zeitabständen mit geeigneten Strahlungsquellen auf ihre
 Funktionstüchtigkeit überprüfen.
-
 2 Die Aufsichtsbehörde kann die Bewilligungsinhaberinnen und -inhaber verpflich-
 
 ten, an Vergleichsmessungen teilzunehmen.
@@ -2772,14 +2724,14 @@ Kennzeichnung
 1 Geschlossene radioaktive Quellen und deren Behälter sind so zu kennzeichnen,
 
 dass die Identifikation der Quelle jederzeit möglich ist.
-
 2 Die Herstellerin oder der Hersteller sowie die Lieferantin oder der Lieferant einer
 
 geschlossenen hoch radioaktiven Quelle nach Artikel 96 müssen sicherstellen, dass
 diese durch eine eindeutige Nummer identifiziert werden kann. Diese Nummer muss
 auf der Quelle und auf dem Quellenbehälter eingraviert oder eingeprägt werden.
+3 Aus der Kennzeichnung müssen Radionuklid, Aktivität, Herstellungs- und Mess-
 
-3 Aus der Kennzeichnung müssen Radionuklid, Aktivität, Herstellungs- und Messdatum und gegebenenfalls die Klassifikation nach ISO-Norm 291930 ersichtlich oder
+datum und gegebenenfalls die Klassifikation nach ISO-Norm 291930 ersichtlich oder
 ableitbar sein.
 
 30
@@ -2811,7 +2763,6 @@ geschehen.
 2 Die Quellenkapselung geschlossener radioaktiver Quellen, deren Aktivität ober-
 
 halb des hundertfachen Werts der Bewilligungsgrenze liegt, muss für die vorgesehene Anwendung den Anforderungen der ISO-Norm 291931 genügen und entsprechend klassifiziert sein.
-
 3 Die Aufsichtsbehörde kann in begründeten Fällen Ausnahmen von den Absätzen 1
 
 und 2 zulassen oder zusätzliche Qualitätsprüfungen verlangen.
@@ -2876,13 +2827,12 @@ Anforderungen
 
 für den Umgang mit geschlossenen hoch radioaktiven Quellen nachweisen, dass für
 eine spätere Entsorgung die entsprechende Vorsorge getroffen ist.
-
 2 Die Bewilligungsinhaberin oder der Bewilligungsinhaber prüft mindestens einmal
+
 jährlich, ob sich jede geschlossene hoch radioaktive Quelle und gegebenenfalls der
 Schutzbehälter, der die Quelle enthält, in gutem Zustand ist und sich tatsächlich am
 Verwendungs- bzw. Lagerungsort befindet. Sie oder er meldet das Ergebnis der
 Überprüfung der Bewilligungsbehörde.
-
 Art. 99
 
 Sicherheit und Sicherung
@@ -2892,7 +2842,6 @@ Sicherheit und Sicherung
 ne hoch radioaktive Quelle geeignete Massnahmen und Verfahren fest, die den
 unbefugten Zugang, den Verlust, den Diebstahl oder die Beschädigung der Quelle
 durch Brand verhindern sollen, und dokumentiert die Massnahmen und Verfahren.
-
 2 Das EDI legt im Einvernehmen mit dem ENSI die Grundsätze für die baulichen,
 
 technischen, organisatorischen und administrativen Anforderungen an die Sicherheits- und Sicherungsmassnahmen fest.
@@ -2913,7 +2862,6 @@ regelmässig überprüft und gewartet werden.
 2 Absatz 1 gilt auch für dazugehörige medizinische Bildempfangssysteme, Bildwie-
 
 dergabe- und Bilddokumentationsgeräte, nuklearmedizinische Untersuchungssysteme sowie Aktivimeter.
-
 3 Das EDI kann im Einvernehmen mit dem ENSI den Mindestumfang und die Peri-
 
 odizität der Prüfung, den Mindestumfang des Qualitätssicherungsprogramms sowie
@@ -2929,7 +2877,6 @@ Transport ausserhalb des Betriebsareals
 1 Wer radioaktives Material ausserhalb des Betriebsareals transportiert oder trans-
 
 portieren lässt, muss:
-
 40
 
 Strahlenschutzverordnung
@@ -2974,7 +2921,6 @@ Ein-, Aus- und Durchfuhr
 1 Radioaktives Material darf nur über die von der Oberzolldirektion bezeichneten
 
 Zollstellen ein-, aus- oder durchgeführt werden.
-
 2 In der Zollanmeldung für die Ein-, Aus- oder Durchfuhr müssen folgende Angaben
 
 enthalten sein:
@@ -3098,9 +3044,9 @@ eine der folgenden Voraussetzungen erfüllt ist:
 satz 1 kontaminieren können, muss zusätzlich durch eine Messung sichergestellt
 werden, dass der Richtwert für Oberflächenkontamination nach Anhang 3 Spalte 12
 eingehalten wird.
+3 Für die Mittelung der nach den Absätzen 1 und 2 gemessenen Werte zur Sicher-
 
-3 Für die Mittelung der nach den Absätzen 1 und 2 gemessenen Werte zur Sicherstellung der Unterschreitung der Befreiungsgrenze oder der Richtwerte für Oberflächenkontamination nach Anhang 3 Spalte 12 sind folgende Grössen einzuhalten:
-
+stellung der Unterschreitung der Befreiungsgrenze oder der Richtwerte für Oberflächenkontamination nach Anhang 3 Spalte 12 sind folgende Grössen einzuhalten:
 a.
 
 für die Messung der Aktivität: 100 kg;
@@ -3195,17 +3141,15 @@ Grundsätze
 1 Als Abgabe an die Umwelt gelten insbesondere die Ablagerung auf einer Deponie,
 
 die Entsorgung im Hausmüll, die Abgabe über Abluft und Abwasser, die Verbrennung, die Verwertung oder die Abgabe an eine Recyclingstelle.
-
 2 Es dürfen nur radioaktive Abfälle mit geringer Aktivität an die Umwelt abgegeben
 
 werden.
-
 3 Radioaktive Abfälle dürfen nur mit einer Bewilligung und unter Kontrolle durch
 
 die Bewilligungsinhaberin oder den Bewilligungsinhaber an die Umwelt abgegeben
 werden.
-
 4 Sie dürfen durch die Bewilligungsinhaberin oder den Bewilligungsinhaber ohne
+
 Zustimmung der Bewilligungsbehörde und ohne spezifische Bewilligung nach
 Artikel 112 Absatz 2 an die Umwelt abgegeben werden, wenn:
 
@@ -3243,11 +3187,9 @@ werden.
 2 Die Bewilligungsbehörde legt im Einzelfall für jede Abgabestelle maximal zuläs-
 
 sige Abgaberaten und gegebenenfalls Abgabeaktivitätskonzentrationen fest.
-
 3 Sie legt die Abgaberaten und die Abgabeaktivitätskonzentrationen so fest, dass der
 
 quellenbezogene Dosisrichtwert nach Artikel 13 Absatz 3 und die Immissionsgrenzwerte nach Artikel 24 nicht überschritten werden.
-
 4 Sie kann die Abgabeaktivitätskonzentration nach den Absätzen 2 und 3 bei der
 
 Einleitung in die Kanalisation um einen Faktor bis drei erhöhen, wenn sichergestellt
@@ -3262,12 +3204,12 @@ Kontrollmassnahmen
 eine Emissionsüberwachung fest. Sie kann in der Bewilligung eine Meldepflicht
 vorsehen.
 2 Die Immissionsüberwachung richtet sich nach Artikel 191.
-
 3 Die Aufsichtsbehörde kann die Bewilligungsinhaberin oder den Bewilligungsinha-
 
 ber dazu verpflichten, zusätzliche oder besondere Messungen im Rahmen der Immissionsüberwachung durchzuführen und ihr die Resultate zu melden.
+4 Die Aufsichtsbehörde kann verlangen, dass vor der Betriebsaufnahme meteorolo-
 
-4 Die Aufsichtsbehörde kann verlangen, dass vor der Betriebsaufnahme meteorologische Gutachten erstellt und Nullpegelmessungen durchgeführt werden.
+gische Gutachten erstellt und Nullpegelmessungen durchgeführt werden.
 5 Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann mit Zustimmung
 
 der Aufsichtsbehörde für Überwachungsmessungen externe Stellen beiziehen.
@@ -3296,14 +3238,12 @@ Schutz des ökologischen Gleichgewichts
 2 Das BAG überwacht im Rahmen des Probenahme- und Messprogramms nach
 
 Artikel 193 die Einhaltung der zulässigen effektiven Dosis.
-
 3 Die spezifische Aktivität der radioaktiven Abfälle darf bei einer Abgabe das Hun-
 
 dertfache der Befreiungsgrenze und für Abfälle mit künstlichem Radium das Tausendfache der Befreiungsgrenze nicht überschreiten.
-
 4 Für die Abgabe von radioaktiven Abfällen mit technisch angereichertem Radium
-müssen zusätzlich die folgenden Voraussetzungen erfüllt sein:
 
+müssen zusätzlich die folgenden Voraussetzungen erfüllt sein:
 a.
 
 Die Abfälle sind vor dem 1. Oktober 1994 entstanden.
@@ -3374,7 +3314,6 @@ Abklinglagerung
 100 Tagen oder weniger enthalten, müssen wenn immer möglich in den Betrieben,
 in denen sie anfallen, zurückbehalten werden, bis ihre Aktivität so weit abgeklungen
 ist, dass sie nach Artikel 106 freigemessen oder im Rahmen der bewilligten Abgaberate nach Artikel 112 Absatz 2 abgegeben werden können.
-
 2 Radioaktive Abfälle, deren Aktivität aufgrund des radioaktiven Zerfalls spätestens
 
 30 Jahre nach dem Ende der Verwendung des ursprünglichen Materials so weit
@@ -3382,7 +3321,6 @@ abgeklungen ist, dass sie nach Artikel 106 freigemessen oder nach Artikel 115
 verwertet werden können, müssen bis zum Erreichen dieses Zeitpunktes gelagert
 werden, wenn keine gesamthaft günstigere Alternative für Mensch und Umwelt zur
 Verfügung steht. Sie sind von den radioaktiven Abfällen, welche diese Voraussetzung nicht erfüllen, zu trennen.
-
 3 Die Abfälle nach den Absätzen 1 und 2 sind während der Abklingzeit:
 
 a.
@@ -3405,10 +3343,11 @@ Gase, Staub, Aerosole und Flüssigkeiten
 1 Radioaktive Abfälle in Form von Gasen, von Staub oder von Aerosolen, die nicht
 
 an die Umwelt abgegeben werden dürfen, sind durch geeignete technische Vorrichtungen zurückzuhalten.
-
 2 Flüssige radioaktive Abfälle, die nicht an die Umwelt abgegeben werden dürfen,
+
 sind in eine chemisch stabile, feste Form zu überführen.
 3 Die Aufsichtsbehörde kann Ausnahmen von den Absätzen 1 und 2 oder zusätzliche
+
 Behandlungsmöglichkeiten zulassen, sofern damit für Mensch und Umwelt eine
 bessere Alternative realisiert werden kann.
 
@@ -3446,10 +3385,9 @@ Art. 120
 Bezeichnung und Aufgaben der Sammelstelle des Bundes
 
 1 Die Sammelstelle des Bundes wird vom Paul-Scherrer-Institut (PSI) betrieben.
-2 Das
-
-PSI nimmt die ablieferungspflichtigen radioaktiven Abfälle entgegen und
+2 Das PSI nimmt die ablieferungspflichtigen radioaktiven Abfälle entgegen und
 sorgt für die Stapelung, die Behandlung und die Zwischenlagerung.
+
 Art. 121
 
 Koordinationsgruppe
@@ -3484,7 +3422,6 @@ Auslegung von Betrieben
 1 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss geeignete Mass-
 
 nahmen zur Vermeidung von Störfällen treffen.
-
 2 Der Betrieb muss so ausgelegt sein, dass die folgenden Anforderungen erfüllt sind:
 
 a.
@@ -3518,7 +3455,6 @@ Personen aus der Bevölkerung höchstens 100 mSv betragen; die Bewilligungsbehö
 3 Der Betrieb muss so ausgelegt sein, dass nur wenige Störfälle nach Absatz 2 Buch-
 
 staben c oder d auftreten können.
-
 4 Die Aufsichtsbehörde verlangt vom Betrieb für Störfälle nach Absatz 2 Buchsta-
 
 ben c und d sowie für Störfälle, deren Eintretenshäufigkeit kleiner ist als 10–6 pro
@@ -3588,17 +3524,14 @@ Vorsorgliche Massnahmen
 
 ternen Vorbereitungen treffen, damit Störfälle und deren Auswirkungen bewältigt
 werden können.
-
 2 Sie müssen Weisungen über die zu treffenden Sofortmassnahmen erlassen.
 3 Sie müssen dafür sorgen, dass für die Bewältigung von Störfällen und deren Aus-
 
 wirkungen jederzeit geeignete Mittel verfügbar sind; in Räumen, in denen mit radioaktiven Materialien umgegangen wird, gilt dies auch für die Brandbekämpfung.
-
 4 Sie müssen dafür sorgen, dass das Personal regelmässig über die Verhaltensregeln
 
 instruiert, in den Sofortmassnahmen ausgebildet und mit dem Standort und dem
 Gebrauch der Mittel vertraut gemacht wird.
-
 5 Sie müssen durch geeignete Massnahmen dafür sorgen, dass für die Bewältigung
 
 von Störfallen und deren Auswirkungen die eingesetzten Personen im Einzelfall
@@ -3607,7 +3540,6 @@ von mehr als 250 mSv erhalten.
 6 Sie müssen die zuständigen kantonalen Stellen und Ereignisdienste über die in
 
 ihrem Betrieb vorhandenen radioaktiven Materialien informieren.
-
 7 Die Aufsichtsbehörde kann verlangen, dass die Meldewege, die Funktionstüchtig-
 
 keit der Mittel und die notwendige Kompetenz des Personals in Übungen überprüft
@@ -3621,7 +3553,6 @@ Sofortmassnahmen der Bewilligungsinhaberinnen und -inhaber
 1 Die Bewilligungsinhaberinnen und -inhaber müssen alle Anstrengungen unterneh-
 
 men, um Störfälle und deren Auswirkungen zu bewältigen.
-
 2 Insbesondere müssen sie unverzüglich:
 
 50
@@ -3689,11 +3620,9 @@ Pflichten der Aufsichtsbehörde
 1 Die Aufsichtsbehörde beurteilt den Störfall. Im Aufsichtsbereich der Suva ist das
 
 BAG über die Beurteilung zu informieren.
-
 2 Die Aufsichtsbehörde leitet an die betroffenen Behörden diejenigen Informationen
 
 zu den Störfällen weiter, die für den Vollzug einer Aufgabe erforderlich sind.
-
 3 Das ENSI meldet der IAEO die Einstufung eines Störfalls nach der Internationalen
 
 Bewertungsskala für nukleare Ereignisse (INES)35 ab der Stufe 2.
@@ -3705,7 +3634,6 @@ und -inhaber
 1 Die Bewilligungsinhaberinnen und -inhaber müssen nach einem Störfall unverzüg-
 
 lich eine Untersuchung durchführen.
-
 2 Das Ergebnis der Untersuchung ist in einem Bericht festzuhalten. Der Bericht
 
 muss enthalten:
@@ -3762,12 +3690,10 @@ Referenzwerte für die Bevölkerung
 1 In Notfall-Expositionssituationen gilt für Personen aus der Bevölkerung ein Refe-
 
 renzwert von 100 mSv im ersten Jahr.
-
 2 Der für bevölkerungsschutzrelevante Ereignisse von nationaler Tragweite zustän-
 
 dige Bundesstab Bevölkerungsschutz (BSTB) nach Artikel 2 Absatz 1 der Verordnung vom 2. März 201836 über den Bundesstab Bevölkerungsschutz (VBSTB) kann
 dem Bundesrat situationsspezifisch einen tiefen Referenzwert beantragen.37
-
 Art. 134
 
 Referenzwerte für verpflichtete Personen
@@ -3808,34 +3734,38 @@ Umsetzung der Notfallvorsorge
 
 gen Stellen und den Kantonen, verantwortlich für die Erarbeitung des nationalen
 Notfallplans.
-
 2 Das BAG erarbeitet in Zusammenarbeit mit dem BABS die Strahlenschutzstrategie
 
 für den nationalen Notfallplan. Diese muss auf Referenzwerten basieren. Für Kernkraftwerkszenarien liefert das ENSI die notwendigen Grundlagen.
+3 Das BABS sorgt zusammen mit dem BAG für die Vorbereitungen der Probenah-
 
-3 Das BABS sorgt zusammen mit dem BAG für die Vorbereitungen der Probenahme- und Messorganisation nach Artikel 4a der Verordnung vom 17. Oktober 200739
+me- und Messorganisation nach Artikel 4a der Verordnung vom 17. Oktober 200739
 über die Nationale Alarmzentrale (VNAZ).
 4 Das BAG ist verantwortlich für die Vorbereitung der zum Schutz der Gesundheit
 
 der Bevölkerung erforderlichen Massnahmen. Vorbehalten bleiben die Vorbereitungen zu den Schutzmassnahmen während der Akutphase nach der VBSTB40.
-
 5 Das BAG sorgt für den Erhalt des Wissens über die Behandlung stark bestrahlter
+
 Personen.
 6 Das BAG und das ENSI erarbeiten gemeinsam mit der NAZ die Methoden und
-Modelle für die Ermittlung der Strahlendosen.
 
+Modelle für die Ermittlung der Strahlendosen.
 Art. 136
 
 Vorbereitung von Notfallschutzmassnahmen in der Umgebung
 von Betrieben
 
 1 Die Bewilligungsbehörde legt für Betriebe, bei denen aufgrund der bewilligten
+
 Menge und Aktivität von Radionukliden ein Notfall eintreten kann, im Einzelfall
 fest, in welchem Umfang sie sich an der Vorbereitung und Durchführung von Notfallschutzmassnahmen in ihrer Umgebung beteiligen oder solche Massnahmen
 selber treffen müssen.
-2 Sie zieht bei der Vorbereitung von Notfallschutzmassnahmen die zuständigen
+2 Sie
+
+zieht bei der Vorbereitung von Notfallschutzmassnahmen die zuständigen
 kantonalen Stellen und Ereignisdienste bei und informiert sie über die getroffenen
 Massnahmen.
+
 3 Für die Warnung und Alarmierung sowie die Vorbereitung und Durchführung von
 
 Schutzmassnahmen für den Fall erhöhter Radioaktivität in der Umgebung von
@@ -3883,7 +3813,6 @@ Ermittlung der Strahlendosen
 
 der Bevölkerung verantwortlich. In der Akutphase eines Ereignisses übernimmt
 diese Aufgabe die NAZ nach der VBSTB44.
-
 2 Für vereinfachte Dosisberechnungen gelten die Dosisfaktoren nach den Anhängen
 
 5 und 6.
@@ -3900,7 +3829,6 @@ nach Artikel 135.
 2 Im Ereignisfall setzt die NAZ die Probenahme- und Messorganisation nach Arti-
 
 kel 4a Absatz 4 VNAZ46 ein.
-
 3 Das BAG unterstützt die NAZ bei der Erarbeitung der Messprogramme.
 4 Es berät den BSTB bei der Anordnung von Massnahmen zum Schutz der Gesund-
 
@@ -3976,7 +3904,6 @@ Personen und Unternehmen, die unerlässliche öffentliche Dienste aufrechterhalt
 2 Zum Schutz von Angehörigen der Milizfeuerwehr sind die Artikel 134 und 143–
 
 146 anwendbar.
-
 3 Von Aufgaben nach Absatz 1 befreit sind Personen unter 18 Jahren und schwan-
 
 gere Frauen.
@@ -3987,11 +3914,9 @@ Schutz der Gesundheit
 1 Die Strahlenexposition der verpflichteten Personen ist in angemessenen Zeitab-
 
 ständen und durch geeignete Messungen zu ermitteln.
-
 2 Hat eine verpflichtete Person eine effektive Dosis von mehr als 250 mSv erhalten,
 
 so ist sie unter ärztliche Kontrolle zu stellen.
-
 3 Die ärztlichen Kontrollen und Aufgaben bei einer Überschreitung richten sich nach
 
 Artikel 59 Absätze 2–5.
@@ -4067,11 +3992,9 @@ Art. 147
 einer Notfall-Expositionssituation oder in der folgenden bestehenden Expositionssituation eine Überschreitung eines Höchstgehalts für Radionuklide in Lebensmitteln
 fest, so treffen sie Massnahmen nach der Lebensmittelgesetzgebung und informieren
 das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV).
-
 2 Das BLV informiert das BAG und die anderen Kantone über die bei ihm einge-
 
 gangenen Meldungen nach Absatz 1.
-
 47
 
 56
@@ -4089,7 +4012,6 @@ Art. 148
 
 lenderjahr. Vorbehalten bleiben der Radonreferenzwert nach Artikel 155 sowie der
 Schwellenwert nach Artikel 156.
-
 2 Das BAG kann dem Bundesrat im Einzelfall Referenzwerte bis 20 mSv pro Kalen-
 
 derjahr vorschlagen, insbesondere wenn Massnahmen nach Artikel 171 erforderlich
@@ -4116,8 +4038,11 @@ Anforderungen nach dieser Verordnung nicht erfüllt sind.
 
 2. Abschnitt: Gegenstände
 Art. 150
-1 Das BAG sorgt für die Entsorgung radiologischer Altlasten in Form von Gegenständen. Diese Entsorgung richtet sich im Übrigen nach den Artikeln 108–121.
+1 Das BAG sorgt für die Entsorgung radiologischer Altlasten in Form von Gegen-
+
+ständen. Diese Entsorgung richtet sich im Übrigen nach den Artikeln 108–121.
 2 Diese Gegenstände können weiterverwendet werden, wenn dafür eine Bewilligung
+
 vorliegt.
 
 3. Abschnitt: Liegenschaften
@@ -4178,6 +4103,7 @@ BAG veranlasst eine Untersuchung der Liegenschaften nach Artikel 151,
 wenn eine Gefährdung von Mensch und Umwelt durch ionisierende Strahlung nicht
 ausgeschlossen werden kann. Es informiert vorgängig den betroffenen Kanton sowie
 die betroffene Gemeinde.
+
 2 Die Eigentümerin oder der Eigentümer und die Benutzerin oder der Benutzer sind
 
 verpflichtet, dem BAG zur Untersuchung Zugang zu den betroffenen Liegenschaften
@@ -4214,7 +4140,6 @@ Informationsaustausch
 1 Das BAG informiert die betroffenen Kantone über mögliche radiologische Altlas-
 
 ten.
-
 2 Die
 
 Kantone informieren das BAG über geplante Untersuchungen, Überwachungsmassnahmen und Sanierungen von belasteten Standorten, wenn eine erhöhte
@@ -4230,6 +4155,7 @@ Radonreferenzwert
 1 Der
 
 Radonreferenzwert entspricht der Radongaskonzentration, bei deren Überschreitung Massnahmen nach Artikel 166 zu treffen sind.
+
 2 Für die über ein Jahr gemittelte Radongaskonzentration in Räumen, in denen sich
 
 Personen regelmässig während mehrerer Stunden pro Tag aufhalten, gilt ein Radonreferenzwert von 300 Bq/m3. Vorbehalten bleiben die Bestimmungen nach Artikel 156.
@@ -4241,11 +4167,11 @@ Schwellenwert an radonexponierten Arbeitsplätzen
 
 konzentration, bei deren Überschreitung Massnahmen nach Artikel 167 zu treffen
 sind.
-
 2 Für
 
 die über ein Jahr gemittelte Radongaskonzentration an radonexponierten
 Arbeitsplätzen gilt ein Schwellenwert von 1000 Bq/m3.
+
 3 Als radonexponiert gelten Arbeitsplätze, an denen der Schwellenwert sicher oder
 
 vermutungsweise überschritten ist. Dies sind insbesondere Arbeitsplätze in unterirdischen Bauten, Bergwerken, Höhlen und Wasserversorgungsanlagen sowie solche,
@@ -4334,9 +4260,8 @@ Gewähr für einwandfreie Aufgabenerfüllung bietet, namentlich wenn keine
 Interessenskonflikte bestehen.
 
 3 Es befristet die Anerkennung auf höchstens fünf Jahre.
-4 Das EJPD
+4 Das EJPD regelt die technischen Anforderungen an die Messsysteme und die
 
-regelt die technischen Anforderungen an die Messsysteme und die
 Verfahren für die Erhaltung von deren Messbeständigkeit.
 Art. 160
 
@@ -4366,7 +4291,6 @@ Radonfachpersonen
 
 fachleute, Gebäudeeigentümerinnen und Gebäudeeigentümer und weitere interessierte Personen bei der Umsetzung von präventiven Radonschutzmassnahmen und
 von Radonsanierungen nach dem Stand der Technik.
-
 2 Das BAG führt eine Liste, in der in der Schweiz tätige, nach Artikel 183 Buchstabe
 
 c aus- und fortgebildete Radonfachpersonen auf Antrag aufgenommen werden. Es
@@ -4378,10 +4302,9 @@ Radondatenbank
 1 Das BAG führt eine zentrale Radondatenbank. Es speichert darin die Daten, die
 
 notwendig sind, um den Vollzug der Messungen und der Sanierungen laufend beurteilen zu können und um statistische und wissenschaftliche Erkenntnisse zu gewinnen.
-
 2 In der zentralen Radondatenbank werden zu einzelnen Gebäuden folgende Daten
-gespeichert:
 
+gespeichert:
 a.
 
 Standort (Koordinaten, Parzellennummer);
@@ -4415,7 +4338,6 @@ Jahr der Errichtung.
 3 Die Mitarbeiterinnen und Mitarbeiter der Fach- und Informationsstelle Radon des
 
 BAG sind berechtigt, die Daten in der Datenbank zu bearbeiten.
-
 4 Zur Erfüllung der ihnen übertragenen Aufgaben haben die folgenden Stellen elekt-
 
 ronisch Zugriff auf die nachstehenden Daten der Datenbank:
@@ -4434,7 +4356,6 @@ die Suva: auf alle an Arbeitsplätzen erhobenen Daten.
 5 Das BAG kann Dritten gestützt auf eine Datenschutzvereinbarung Daten aus der
 
 Radondatenbank für Forschungszwecke unter den folgenden Auflagen und Bedingungen zur Verfügung stellen:
-
 48
 
 49
@@ -4447,9 +4368,10 @@ SR 431.841
 61
 
 814.501
-a.
 
 Schutz des ökologischen Gleichgewichts
+
+a.
 
 Die Daten werden anonymisiert, sobald es der Zweck des Bearbeitens erlaubt.
 
@@ -4472,7 +4394,6 @@ Radonschutz bei Neu- und Umbauten
 eigentümer oder bei Neubauten die Bauherrin oder den Bauherrn im Rahmen des
 Baubewilligungsverfahrens für Neu- und Umbauten auf die Anforderungen dieser
 Verordnung betreffend Radonschutz aufmerksam, soweit dies sinnvoll ist.
-
 2 Die Gebäudeeigentümerin oder der Gebäudeeigentümer oder bei Neubauten die
 
 Bauherrin oder der Bauherr ist dafür besorgt, dass dem Stand der Technik entsprechende präventive bauliche Massnahmen getroffen werden, um eine Radongaskonzentration zu erreichen, die unter dem Referenzwert nach Artikel 155 Absatz 2 liegt.
@@ -4486,16 +4407,13 @@ Radonmessungen durch den Kanton
 
 verlangen, dass in Räumen, in denen sich Personen regelmässig während mehrerer
 Stunden pro Tag aufhalten, Radonmessungen durchgeführt werden.
-
 2 Er sorgt dafür, dass in Schulen und Kindergärten Radonmessungen nach Arti-
 
 kel 159 Absatz 1 durchgeführt werden.
-
 3 Er kann weitere Radonmessungen durchführen.
 4 Bei militärischen Bauten ist das VBS zuständig zur Anordnung von Radonmes-
 
 sungen.
-
 Art. 165
 
 Radonmessungen an radonexponierten Arbeitsplätzen
@@ -4523,9 +4441,7 @@ Radonsanierung
 
 bäudeeigentümerin oder der Gebäudeeigentümer die notwendigen Sanierungsmassnahmen. Ihr oder ihm werden Empfehlungen des BAG und der Kantone über die
 Dringlichkeit der Sanierungsmassnahmen abgegeben.
-
 2 Bleibt die Gebäudeeigentümerin oder der Gebäudeeigentümer untätig, so kann der
-
 Kanton die Radonsanierung anordnen.
 3 Wird bei einer Schule oder einem Kindergarten festgestellt, dass der Referenzwert
 
@@ -4534,7 +4450,6 @@ Radonsanierung an.
 4 Die Kosten der Sanierung trägt die Gebäudeeigentümerin oder der Gebäudeeigen-
 
 tümer.
-
 Art. 167
 
 Massnahmen am Arbeitsplatz
@@ -4547,11 +4462,12 @@ und diese mindestens alle fünf Jahre überprüfen.
 
 jahr, so trifft der Betrieb so rasch als möglich organisatorische oder technische
 Massnahmen, um die Dosis zu reduzieren.
-
 3 Liegt trotz Massnahmen die effektive Dosis einer Person am Arbeitsplatz über
 
 10 mSv pro Kalenderjahr, so gilt diese Person als beruflich strahlenexponiert.
-4 Das EDI legt nach Anhörung der Suva fest, wie die jährlich durch Radon verursachte effektive Dosis zu ermitteln ist.
+4 Das EDI legt nach Anhörung der Suva fest, wie die jährlich durch Radon verur-
+
+sachte effektive Dosis zu ermitteln ist.
 
 4. Kapitel: Natürlich vorkommende radioaktive Materialien (NORM)
 Art. 168
@@ -4594,8 +4510,8 @@ Tunnelbau in Gesteinsformationen mit erhöhtem Uran- oder Thoriumgehalt.
 Schutz des ökologischen Gleichgewichts
 
 2 In den von NORM betroffenen Industriezweigen ermitteln die Betriebe mittels
-
 repräsentativer Messungen, ob:
+
 a.
 
 bei den abgegebenen Materialien die NORM-Befreiungsgrenze überschritten
@@ -4613,11 +4529,9 @@ führen kann, die aus Sicht des Strahlenschutzes nicht zu vernachlässigen ist.
 3 Die Betriebe melden die Nachweise der Prüfungen nach Absatz 2 und deren Er-
 
 gebnisse dem BAG.
-
 4 Das BAG unterstützt die Betriebe bei der Bestimmung der Sachverhalte nach
 
 Absatz 2 Buchstaben b und c.
-
 5 Das BAG und die Suva können in Industriezweigen, die von NORM betroffen
 
 sind, stichprobenweise Messungen durchführen.
@@ -4641,7 +4555,6 @@ für Personen aus der Bevölkerung unter 0,3 mSv pro Kalenderjahr bleibt.
 2 Das BAG überwacht im Rahmen des Probenahme- und Messprogramms nach
 
 Artikel 193 die Einhaltung der zulässigen effektiven Dosis.
-
 3 NORM dürfen nur zur Abgabe an die Umwelt ausgeführt werden, wenn die zu-
 
 ständige Behörde des Empfängerstaates ihre Zustimmung gegeben hat und die
@@ -4653,7 +4566,9 @@ Baumaterialien
 1 Bei Baumaterialien, die unter Strahlenschutzgesichtspunkten als bedenklich einge-
 
 stuft sind, prüft das BAG zur Ermittlung der Exposition der Bevölkerung stichprobenartig, ob der Aktivitätskonzentrationsindex über 1 liegt.
-2 Liegt der Aktivitätskonzentrationsindex über 1, so führt das BAG eine Dosisabschätzung durch, um sicherzustellen, dass der Referenzwert nach Artikel 148 eingehalten wird.
+2 Liegt der Aktivitätskonzentrationsindex über 1, so führt das BAG eine Dosisab-
+
+schätzung durch, um sicherzustellen, dass der Referenzwert nach Artikel 148 eingehalten wird.
 3 Das BAG informiert die Bevölkerung über die Ergebnisse.
 
 64
@@ -4742,7 +4657,6 @@ zin, Industrie und Kernanlagen tätig sind, benötigen eine anerkannte Strahlens
 2 Das EDI bestimmt im Einvernehmen mit dem ENSI und dem VBS, welche Perso-
 
 nen welche Ausbildung benötigen.
-
 3 Es legt im Einvernehmen mit dem ENSI und dem VBS fest, ob die Ausbildung für
 
 Personen nach Artikel 172 Absatz 1 Buchstabe a und e einer Anerkennung bedarf.
@@ -4755,7 +4669,6 @@ Fortbildung
 lich einer Ausbildung erworben wurden. Die Fortbildung muss sicherstellen, dass
 die Kompetenzen, das Wissen und die Kenntnisse zum Stand der Technik und deren
 Umsetzung in die Praxis erhalten bleiben und aktualisiert werden.
-
 2 Fortbildungspflichtige Personen müssen mindestens alle fünf Jahre eine Fortbil-
 
 dung absolvieren.
@@ -4777,17 +4690,16 @@ Aus- und Fortbildungslehrgänge
 1 Die Aufsichtsbehörden und das PSI führen bei Bedarf Aus- und Fortbildungslehr-
 
 gänge durch.
-
 2 Die Aufsichtsbehörden können andere Stellen oder Institutionen mit der Durchfüh-
 
 rung von Aus- und Fortbildungslehrgängen beauftragen.
-
 3 Das VBS koordiniert die Aus- und Fortbildungslehrgänge für Personen, die im
 
 Stör- oder Notfall Umgang mit ionisierender Strahlung haben, dieser ausgesetzt sein
 können oder den Umgang damit planen oder anordnen oder die kritische Infrastrukturen betreiben oder öffentliche Dienste erbringen.
+4 Die
 
-4 Die Aufsichtsbehörden und das VBS können in ihrem Zuständigkeitsbereich
+Aufsichtsbehörden und das VBS können in ihrem Zuständigkeitsbereich
 verlangen, dass die nach Artikel 173 für die Aus- und Fortbildung verantwortlichen
 Personen das Datum der Durchführung sowie Form, Inhalt und Umfang der Ausund Fortbildung aus- und fortbildungspflichtiger Personen melden.
 
@@ -4805,11 +4717,9 @@ Finanzhilfen
 
 oder Fortbildungslehrgänge im Strahlenschutz, die von Dritten, insbesondere von
 Schulen, von Fachorganisationen und der Industrie, durchgeführt werden.
-
 2 Die Finanzhilfen werden nur gewährt, wenn die Aus- oder Fortbildung von der
 
 Aufsichtsbehörde anerkannt ist.
-
 3 Die Finanzhilfen sind so zu bemessen, dass sie zusammen mit den übrigen Ein-
 
 nahmen des Veranstalters dessen nachgewiesene Kosten nicht übersteigen.
@@ -4861,8 +4771,9 @@ c.
 die Aufsicht durch die Behörden im Bereich der individuellen Aus- und
 Fortbildung zu vereinfachen.
 
-3 Die folgenden Daten der nach Absatz 1 erfassten Personen werden in der Datenbank gespeichert:
+3 Die folgenden Daten der nach Absatz 1 erfassten Personen werden in der Daten-
 
+bank gespeichert:
 a.
 
 Name, früherer Name, Vorname;
@@ -4897,9 +4808,12 @@ g.
 
 bei individuellen Aus- und Fortbildungen nach Artikel 178: Datum der Anerkennung der Gleichwertigkeit.
 
-4 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Aufsichtsbehörden sind
+4 Die
+
+zuständigen Mitarbeiterinnen und Mitarbeiter der Aufsichtsbehörden sind
 berechtigt, die Daten von Personen in ihrem Aufsichtsbereich im Online-Verfahren
 zu bearbeiten.
+
 5 Ausbildungsinstitutionen, die anerkannte Strahlenschutzlehrgänge anbieten, kön-
 
 nen im Online-Verfahren die Daten derjenigen Personen erfassen und abfragen, die
@@ -4983,7 +4897,9 @@ Art. 182
 Kategorien von aus- und fortbildungspflichtigen Personen im
 Bereich der Medizin
 
-1 Die Anforderungen des EDI an die Aus- und Fortbildung im Strahlenschutz werden im Bereich Medizin nach folgenden Kategorien von Personen, die für den
+1 Die Anforderungen des EDI an die Aus- und Fortbildung im Strahlenschutz wer-
+
+den im Bereich Medizin nach folgenden Kategorien von Personen, die für den
 Strahlenschutz von Patientinnen und Patienten oder von Tieren verantwortlich sind,
 differenziert:
 
@@ -5132,8 +5048,9 @@ Aufsichtsbehörden
 1 Für die Aufsicht nach dieser Verordnung sind das BAG, die Suva und das ENSI
 
 zuständig.
-2 Das BAG beaufsichtigt die Betriebe, die nicht von der Suva oder dem ENSI beaufsichtigt werden, insbesondere:
+2 Das BAG beaufsichtigt die Betriebe, die nicht von der Suva oder dem ENSI beauf-
 
+sichtigt werden, insbesondere:
 a.
 
 die medizinischen Betriebe;
@@ -5213,7 +5130,6 @@ Mitwirkungspflichten
 
 erteilen und alle Apparate, Gegenstände und Unterlagen zur Verfügung zu stellen,
 die für die Kontrollen erforderlich sind.
-
 2 Ihnen ist Zutritt zu Anlagen, Einrichtungen und Bereichen zu gewähren, soweit
 
 dies für die Durchführung der Kontrollen erforderlich ist.
@@ -5237,16 +5153,13 @@ Kontrolle von Ein-, Aus- und Durchfuhr
 1 Die Zollstellen überprüfen im Rahmen ihrer Kontrollen bei der Ein-, Aus- und
 
 Durchfuhr, ob für den Transport von radioaktivem Material eine Bewilligung vorliegt.
-
 2 Sie kontrollieren auf Ersuchen der Bewilligungsbehörde, ob Waren bei der Ein-,
 
 Aus- und Durchfuhr den Bestimmungen dieser Verordnung entsprechen.
-
 3 Das BAG organisiert die Durchführung periodischer Schwerpunktkontrollen zur
 
 Überprüfung von Waren bei der Ein-, Aus- und Durchfuhr sowie von Personen bei
 der Einreise; es spricht sich dafür insbesondere mit der Oberzolldirektion ab.
-
 4 Es koordiniert, insbesondere mit dem Labor Spiez, den Bedarf, die Beschaffung
 
 sowie den Unterhalt an erforderlichen Messeinrichtungen und bereitet den Einsatz in
@@ -5254,7 +5167,6 @@ besonderen Situationen vor.
 5 Es ist für die Zustimmung zu Vereinbarungen über eine allfällige Rücknahme
 
 ausgeführter radioaktiver Abfälle nach Artikel 25 Absatz 3 Buchstabe d StSG zuständig.
-
 6 Die
 
 Oberzolldirektion erlässt im Einvernehmen mit den Bewilligungsbehörden
@@ -5290,10 +5202,7 @@ in der Umgebung der Kernanlagen.
 
 Umwelt führt das BAG Messungen in hierfür geeigneten Probemedien wie luftgetragenen Teilchen, Wasser für den menschlichen Gebrauch oder Nahrungsmitteln
 durch. Es kann zu diesem Zweck mit den Kantonen zusammenarbeiten.
-4 Die Kantone überwachen die Radioaktivität in Lebensmitteln und in Gebrauchsge-
-
-genständen zum Schutz der Gesundheit der Konsumentinnen und Konsumenten.
-
+4 Die Kantone überwachen die Radioaktivität in Lebensmitteln und in Gebrauchsgegenständen zum Schutz der Gesundheit der Konsumentinnen und Konsumenten.
 5 Das EDI erlässt im Einvernehmen mit dem ENSI und nach Anhörung des METAS
 
 technische Bestimmungen zur Umgebungsdosimetrie.
@@ -5308,16 +5217,16 @@ Radioaktivität in der Umwelt. Dieses erfasst auch die Immissionen von Betrieben
 die radioaktive Stoffe an die Umwelt abgeben oder in grösseren Mengen abgeben
 können, in deren Umgebung.
 2 Das BAG formuliert in Zusammenarbeit mit der zuständigen Aufsichtsbehörde die
-
 Anforderungen an das Messnetz hinsichtlich der Überwachung der Umgebung der
 Betriebe nach Absatz 1.
-
 3 Betriebe, bei denen eine erhebliche Freisetzung von Radioaktivität nicht ausge-
 
 schlossen werden kann, tragen die Kosten für die Anschaffung und für den Betrieb
 derjenigen Messstationen des automatischen Messnetzes, die der Überwachung der
 Radioaktivität in ihrer Umgebung dienen.
-4 Als Anschaffungskosten gelten die Kosten für den Kauf der Geräte ohne Planungskosten. Als Betriebskosten gelten die Kosten für die Standortmiete, für die
+4 Als Anschaffungskosten gelten die Kosten für den Kauf der Geräte ohne Pla-
+
+nungskosten. Als Betriebskosten gelten die Kosten für die Standortmiete, für die
 Gewährleistung der Informationssicherung, für die Wartung und Reparatur sowie für
 die Elektrizität.
 5 Das BAG auferlegt den einzelnen Betrieben jährlich die Kosten aus dem Vorjahr
@@ -5337,8 +5246,8 @@ Probenahme- und Messprogramm
 
 Kantonen ein Probenahme- und Messprogramm für geplante und für bestehende
 Expositionssituationen.
-
 2 Für die Durchführung des Probenahme- und Messprogramms sind die Laboratorien
+
 des Bundes, namentlich das PSI, die Eidgenössische Anstalt für Wasserversorgung,
 Abwasserreinigung und Gewässerschutz (Eawag) sowie das Labor Spiez, zur Mitarbeit und zur ständigen Bereithaltung der dazu erforderlichen personellen und materiellen Mittel verpflichtet.
 3 Für die Durchführung des Probenahme- und Messprogramms können Dritte beige-
@@ -5354,6 +5263,7 @@ Berichterstattung
 stellen dem BAG die aus der Überwachung anfallenden Daten interpretiert zur
 Verfügung.
 2 Basierend auf den Resultaten des Probenahme- und Messprogramms nach Artikel
+
 193 beurteilt das BAG die radiologische Lage. Es berechnet und überprüft die von
 der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der VBSTB54.
 3 Das BAG ermittelt die Strahlenexposition der Bevölkerung nach den Anhängen
@@ -5368,7 +5278,7 @@ Untersuchungsschwellen bei der Umweltüberwachung
 
 1 Werden Konzentrationen von künstlichen Radionukliden in der Umwelt festge-
 
-stellt, die zu einer effektiven Dosis von mehr als 10 μSv pro Jahr für einen bestimmten Expositionspfad und für Personen aus der Bevölkerung führen können, so sucht
+stellt, die zu einer effektiven Dosis von mehr als 10 Sv pro Jahr für einen bestimmten Expositionspfad und für Personen aus der Bevölkerung führen können, so sucht
 das BAG nach der Ursache.
 
 2 Wurden Radionuklide von einem Betrieb abgegeben, der über eine Bewilligung
@@ -5376,7 +5286,6 @@ das BAG nach der Ursache.
 verfügt, so informiert das BAG die betroffene Aufsichtsbehörde. Diese veranlasst
 wenn möglich und sinnvoll die Durchführung von Optimierungsmassnahmen für die
 Reduktion der Abgabe.
-
 3 Wurden Radionuklide von einem Betrieb abgegeben, der über keine Bewilligung
 
 verfügt, stammen die Radionuklide aus dem Ausland oder ist die Ursache unklar, so
@@ -5452,8 +5361,9 @@ Schutz des ökologischen Gleichgewichts
 
 und der Kommission für nukleare Sicherheit (KNS) zusammen. Dabei werden
 insbesondere gemeinsame Aufgaben auf dem Gebiet des Strahlenschutzes behandelt.
+5 Die KSR und ihre Ausschüsse können für die Prüfung besonderer Fragen aussen-
 
-5 Die KSR und ihre Ausschüsse können für die Prüfung besonderer Fragen aussenstehende Expertinnen und Experten beiziehen.
+stehende Expertinnen und Experten beiziehen.
 
 7. Titel: Strafbestimmungen
 Art. 199
@@ -5521,16 +5431,13 @@ Art. 202
 1 Bewilligungen, die vor dem Inkrafttreten dieser Verordnung erteilt wurden, bleiben
 
 bis zu ihrer Erneuerung oder bis zu ihrem Ablauf gültig. Die sich aus einer Bewilligung ergebenden Pflichten richten sich nach den Vorschriften dieser Verordnung.
-
 2 Auf Verfahren, die beim Inkrafttreten dieser Verordnung hängig sind, finden die
 
 Vorschriften dieser Verordnung Anwendung.
-
 3 Der Grenzwert für die Äquivalentdosis der Augenlinse nach Artikel 56 Absatz 3
 
 Buchstabe a gilt ab dem 1. Januar 2019; davor gilt der Grenzwert nach bisherigem
 Recht.
-
 4 Artikel 43 (Eigenevaluation und Qualitätshandbuch der Bewilligungsinhaberinnen
 
 und -inhaber) muss spätestens zwei Jahre nach Inkrafttreten dieser Verordnung
@@ -5553,20 +5460,16 @@ festgelegt wurden.
 ber eines Betriebs ist, in dem eine erhöhte Wahrscheinlichkeit des Auftretens von
 herrenlosen radioaktiven Materialien besteht, muss die Massnahmen nach Artikel
 104 bis drei Jahre nach Inkrafttreten dieser Verordnung umsetzen und für die Tätigkeit eine Bewilligung beantragen.
-
 7 Radioaktive Abfälle, die sich bei Inkrafttreten dieser Verordnung bereits in Ab-
 
 klinglagerung nach Artikel 117 Absatz 2 befinden, dürfen nach einer neuen Beurteilung aufgrund der neuen Befreiungsgrenzen höchstens weitere dreissig Jahre gelagert werden. Die Beurteilung ist spätestens zwei Jahre nach Inkrafttreten dieser
 Verordnung der Aufsichtsbehörde vorzulegen.
-
 8 Die Kantone passen das Baubewilligungsverfahren innert zweier Jahre nach In-
 
 krafttreten dieser Verordnung so an, dass es die Anforderungen nach Artikel 163
 Absatz 1 erfüllt.
+9 Artikel 171 (Langfristige Kontamination nach einem Notfall) kommt erst drei
 
-9 Artikel
-
-171 (Langfristige Kontamination nach einem Notfall) kommt erst drei
 Jahre nach Inkrafttreten dieser Verordnung zur Anwendung.
 Art. 203
 
@@ -5698,7 +5601,7 @@ befinden:
 
 Strahlenschutzverordnung
 
-Anhang 3
+Anhang 358
 (Art. 2 Abs. 1 Bst. j, l und m sowie 194 Abs. 3)
 
 Daten für den operationellen Strahlenschutz, Befreiungsgrenzen, Bewilligungsgrenzen und Richtwerte
@@ -5721,10 +5624,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -5770,9 +5673,9 @@ Instabiles Tochternuklid
 
 12.32 a
 
-β−
-β−
-β−
+
+
+
 
 4.10 E-11
 1.80 E-11
@@ -5830,28 +5733,20 @@ Instabiles Tochternuklid
 9.30 E-11
 2.00 E-09
 5.30 E-10
-1.70 E-09
-1.40 E-08
 
 4.90 E-11
 3.20 E-09
 4.30 E-10
-2.20 E-09
-3.50 E-09
 
 0.160
 0.161
 0.160
 0.330
 0.506
-0.529
-0.382
 
 1000
 1000
 2000
-2000
-1000
 2000
 1000
 
@@ -5860,16 +5755,12 @@ Instabiles Tochternuklid
 1.7
 1.6
 1.9
-3.1
-1.5
 
 1.E+02
 1.E+02
 1.E+01
 1.E-01
 1.E+00
-1.E+01
-1.E-01
 
 H-3, OBT
 H-3, HTO
@@ -5887,8 +5778,7 @@ O-15
 F-18
 Na-22
 Na-24
-Mg-28 / Al-28
-Al-26
+58
 
 81
 
@@ -5896,29 +5786,24 @@ Al-26
 1.51 E6 a
 20.39 min
 
-ec / ph
-β−
-ec, β+ / ph
-
+ec / ph
+
+ec,  / ph
+
+
 5.70 E3 a
-
-β−
-
-9.965 min
+
+
+
+9.965 min ec,  / ph
 122.24 s
-109.77 min
+ec,  / ph
+109.77 min ec,  / ph
 2.6019 a
-14.9590 h
-20.915 h
-7.17 E5 a
+ec,  / ph
+14.9590 h  / ph
 
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-β− / ph
-β− / ph
-ec, β+ / ph
+Die Berichtigung vom 24. April 2018 betrifft nur den französischen Text (AS 2018 1653).
 
 1.E+01
 1.E+02
@@ -5940,8 +5825,6 @@ ec, β+ / ph
 [1] 7.00E+07
 3.00E+06
 9.00E+06
-[2] 3.00E+06
-4.00E+05
 
 2.00 E+05
 1000
@@ -5965,10 +5848,6 @@ ec, β+ / ph
 4.00 E+03
 3
 2.00 E+04
-3
-5.00 E+03
-3
-6.00 E+02
 3
 
 814.501
@@ -6040,34 +5919,8 @@ Instabiles Tochternuklid
 
 13
 
-Si-31
-Si-32
-P-30
-P-32
-P-33
-S-35 (inorg.)
-S-35 (org.)
-Cl-36
-Cl-38
-Cl-39
-Ar-37
-Ar-39
-Ar-41
-K-38
-K-40 [10]
-K-42
-K-43
-K-44
-K-45
-Ca-41
-Ca-45
-Ca-47
-Sc-43
-Sc-44
-Sc-44m
-Sc-46
-Sc-47
-
+20.915 h
+7.17 E5 a
 157.3 min
 132 a
 2.498 min
@@ -6093,60 +5946,46 @@ Sc-47
 3.891 h
 3.97 h
 58.61 h
-83.79 d
-3.3492 d
 
-β− / ph
+ / ph
+1.70 E-09
+ec,  / ph
+1.40 E-08
+
+ / ph
 1.10 E-10
-β−
+
+
 5.50 E-08
-ec, β+ / ph
-β−
+
+ec,  / ph
+
+
 2.90E-09
-β−
+
 1.30E-09
-β−
+
+
 1.10E-09
-β−
+
+
 1.20E-10
-β−, ec, β+ / ph 5.10E-09
-β− / ph
+
+
+ , ec,  / ph 5.10E-09
+
+ / ph
 7.30E-11
-β− / ph
+ / ph
 7.60E-11
-ec / ph
-β−
-β− / ph
-ec, β+ / ph
-β−, ec, β+ / ph 3.00E-09
-β− / ph
-2.00E-10
-β− / ph
-2.60E-10
-β− / ph
-3.70E-11
-β− / ph
-2.80E-11
-ec / ph
-1.90E-10
-β−
-2.30E-09
-β− / ph
-2.10E-09
-ec, β+ / ph
-1.80E-10
-ec, β+ / ph
-3.00E-10
-it, ec / ph
-2.00E-09
-β− / ph
-4.80E-09
-β− / ph
-7.30E-10
 
+2.20 E-09
+3.50 E-09
 1.60 E-10
 5.60 E-10
 
+0.529
+0.382
 <0.001
 <0.001
 0.371
@@ -6172,9 +6011,9 @@ it, ec / ph
 0.174
 0.324
 0.045
-0.299
-0.017
 
+2000
+1000
 1000
 500
 900
@@ -6200,9 +6039,9 @@ it, ec / ph
 1000
 1000
 200
-1000
-1000
 
+3.1
+1.5
 1.6
 0.6
 1.7
@@ -6228,12 +6067,14 @@ it, ec / ph
 1.4
 1.7
 0.2
-1.2
-1.3
 
+1.E+01
+1.E-01
 1.E+03
 1.E+02
 
+[2] 3.00E+06
+4.00E+05
 5.00E+07
 [2] 9.00E+04
 
@@ -6267,8 +6108,6 @@ it, ec / ph
 1.E+01
 1.E+01
 1.E+01
-1.E-01
-1.E+02
 
 2.00E+06
 3.00E+07
@@ -6281,10 +6120,68 @@ it, ec / ph
 [1] 3.00E+07
 [1] 2.00E+07
 [2] 3.00E+06
-1.00E+06
-7.00E+06
+
+Mg-28 / Al-28
+Al-26
+Si-31
+Si-32
+P-30
+P-32
+P-33
+S-35 (inorg.)
+S-35 (org.)
+Cl-36
+Cl-38
+Cl-39
+Ar-37
+Ar-39
+Ar-41
+K-38
+K-40 [10]
+K-42
+K-43
+K-44
+K-45
+Ca-41
+Ca-45
+Ca-47
+Sc-43
+Sc-44
+Sc-44m
 
 82
+
+ec / ph
+
+ / ph
+ec,  / ph
+, ec,  / ph 3.00E-09
+ / ph
+2.00E-10
+ / ph
+2.60E-10
+
+ / ph
+3.70E-11
+
+ / ph
+2.80E-11
+ec / ph
+1.90E-10
+
+
+2.30E-09
+
+ / ph
+2.10E-09
+
+ec,  / ph
+1.80E-10
+
+ec,  / ph
+3.00E-10
+it, ec / ph
+2.00E-09
 
 2.40E-09
 2.40E-10
@@ -6305,14 +6202,16 @@ it, ec / ph
 1.90E-10
 3.50E-10
 2.40E-09
-1.50E-09
-5.40E-10
 
+5.00 E+03
+6.00 E+02
 8.00 E+04
 2.00 E+02
 
 3
-10 → P-32
+3
+3
+10  P-32
 3
 3.00E+03
 3
@@ -6327,7 +6226,7 @@ it, ec / ph
 4.00E+04 [3] 3
 1.00E+05
 3
-→ Ar-39
+ Ar-39
 6.00E+10
 6.00E+06 [4]
 5.00E+04
@@ -6348,17 +6247,13 @@ it, ec / ph
 10
 4.00E+03
 3
-→ Sc-47
+ Sc-47
 5.00E+04
 3
 3.00E+04
 3
 4.00E+03
-30 → Sc-44 [6]
-2.00E+03
-3
-1.00E+04
-3
+30  Sc-44 [6]
 
 814.501
 
@@ -6382,10 +6277,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -6429,6 +6324,8 @@ Instabiles Tochternuklid
 
 13
 
+Sc-46
+Sc-47
 Sc-48
 Sc-49
 Ti-44
@@ -6447,6 +6344,8 @@ Mn-54
 Mn-56
 Fe-52
 
+83.79 d
+3.3492 d
 43.67 h
 57.2 min
 60.0 a
@@ -6465,39 +6364,55 @@ Fe-52
 2.5789 h
 8.275 h
 
-β− / ph
+ / ph
+ / ph
+ / ph
+ / ph
+
+4.80E-09
+7.30E-10
 1.60E-09
-β− / ph
 6.10E-11
 ec / ph
 7.20E-08
-ec, β+ / ph
+
+ec,  / ph
 1.50E-10
-ec, β+ / ph
+
+ec,  / ph
 5.00E-11
-ec, β+ / ph
+
+ec,  / ph
 2.70E-09
 ec / ph
 2.60E-11
-ec, β+ / ph
+
+ec,  / ph
 2.50E-10
-ec, β+ / ph
+
+ec,  / ph
 5.90E-11
 ec / ph
 3.60E-11
-ec, β+ / ph
+
+ec,  / ph
 6.80E-11
-ec, β+ / ph
+
+ec,  / ph
 1.80E-09
-ec, β+, it / ph 5.00E-11
+
+ec,  , it / ph 5.00E-11
 ec / ph
 3.60E-11
-ec, β+, β− / ph 1.20E-09
-β− / ph
+ec, ,  / ph 1.20E-09
+
+ / ph
 2.00E-10
-ec, β+ / ph
+ec,  / ph
 9.50E-10
 
+1.50E-09
+5.40E-10
 1.70E-09
 8.20E-11
 5.80E-09
@@ -6516,6 +6431,8 @@ ec, β+ / ph
 2.50E-10
 1.40E-09
 
+0.299
+0.017
 0.495
 0.001
 0.026
@@ -6534,6 +6451,8 @@ ec, β+ / ph
 0.275
 0.116
 
+1000
+1000
 2000
 1000
 2
@@ -6552,6 +6471,8 @@ ec, β+ / ph
 1000
 900
 
+1.2
+1.3
 1.7
 1.6
 <0.1
@@ -6570,6 +6491,8 @@ ec, β+ / ph
 1.7
 1
 
+1.E-01
+1.E+02
 1.E+00
 1.E+03
 1.E-01
@@ -6588,6 +6511,8 @@ ec, β+ / ph
 1.E+01
 1.E+01
 
+1.00E+06
+7.00E+06
 3.00E+06
 [1] 8.00E+07
 [2] 7.00E+04
@@ -6606,6 +6531,8 @@ ec, β+ / ph
 [1] 3.00E+07
 [2] 5.00E+06
 
+2.00E+03
+1.00E+04
 5.00E+03
 1.00E+05
 1.00E+02
@@ -6633,8 +6560,8 @@ Fe-60
 1.5 E6 a
 
 ec / ph
-β− / ph
-β−
+ / ph
+
 
 9.20E-10
 3.20E-09
@@ -6671,102 +6598,80 @@ ec / ph
 Co-55
 Co-56
 Co-57
-Co-58
-Co-58m
 
 17.53 h
 77.23 d
 271.74 d
-70.86 d
-9.04 h
 
-ec, β+ / ph
-ec, β+ / ph
+ec,  / ph
+ec,  / ph
 ec / ph
-ec, β+ / ph
-it / ph
 
 8.30E-10
 4.90E-09
 6.00E-10
-1.70E-09
-1.70E-11
 
 1.10E-09
 2.50E-09
 2.10E-10
-7.40E-10
-2.40E-11
 
 0.302
 0.485
 0.021
-0.147
-<0.001
 
 1000
 300
 100
-300
-10
 
 1.4
 0.6
 0.1
-0.3
-<0.1
 
 1.E+01
 1.E-01
 1.E+00
-1.E+00
-1.E+04
 
 6.00E+06
 1.00E+06
 8.00E+06
-3.00E+06
-3.00E+08
 
 1.00E+04
 2.00E+03
 1.00E+04
-5.00E+03
-5.00E+05
 
 3
 3
-30 → Sc-44 [6]
+3
+3
+30  Sc-44 [6]
 3
 3
 10
 1000
-100 → V-48 [6]
+100  V-48 [6]
 3
-→ V-49
+ V-49
 1000
 3
-→ Cr-51
+ Cr-51
 10
 3
-→ Mn-52
+ Mn-52
 1000
 100
 3
 10
-→ Mn-52m
+ Mn-52m
 [6]
 1000
 3
 3
-→ Co-60m
+ Co-60m
 [10]
 3
-→ Fe-55
+ Fe-55
 10
 100
-30
-1000 → Co-58 [6]
 
 83
 
@@ -6839,34 +6744,8 @@ Instabiles Tochternuklid
 
 13
 
-Co-60
-Co-60m
-Co-61
-Co-62m
-Ni-56
-Ni-57
-Ni-59
-Ni-63
-Ni-65
-Ni-66 / Cu-66
-Cu-60
-Cu-61
-Cu-64
-Cu-67
-Zn-62 / Cu-62
-Zn-63
-Zn-65
-Zn-69
-Zn-69m
-Zn-71m
-Zn-72
-Ga-65
-Ga-66
-Ga-67
-Ga-68
-Ga-70
-Ga-72
-
+70.86 d
+9.04 h
 5.2713 a
 10.467 min
 1.650 h
@@ -6892,63 +6771,11 @@ Ga-72
 9.49 h
 3.2612 d
 67.71 min
-21.14 min
-14.10 h
 
-β− / ph
-1.70E-08
-it, β− / ph
-1.20E-12
-β− / ph
-7.50E-11
-β− / ph
-3.70E-11
-ec, β+ / ph
-9.60E-10
-ec, β+ / ph
-7.60E-10
-ec, β+ / ph
-2.20E-10
-β−
-5.20E-10
-β− / ph
-1.30E-10
-β− / ph
-1.90E-09
-ec, β+ / ph
-6.20E-11
-ec, β+ / ph
-1.20E-10
-ec, β+, β− / ph 1.50E-10
-β− / ph
-5.80E-10
-ec, β+ / ph
-6.60E-10
-ec, β+ / ph
-6.10E-11
-ec, β+ / ph
-2.80E-09
-β−
-4.30E-11
-it, β−/ ph
-3.30E-10
-β−/ ph
-2.40E-10
-β−/ ph
-1.50E-09
-ec, β+ / ph
-2.90E-11
-ec, β+ / ph
-7.10E-10
-ec / ph
-2.80E-10
-ec, β+ / ph
-8.10E-11
-β−, ec / ph
-2.60E-11
-β− / ph
-8.40E-10
+ec,  / ph
 
+7.40E-10
+2.40E-11
 3.40E-09
 1.70E-12
 7.40E-11
@@ -6974,9 +6801,9 @@ ec, β+ / ph
 1.20E-09
 1.90E-10
 1.00E-10
-3.10E-11
-1.10E-09
 
+0.147
+<0.001
 0.366
 0.001
 0.017
@@ -7002,9 +6829,9 @@ ec, β+ / ph
 0.877
 0.025
 0.149
-0.001
-0.386
 
+300
+10
 1000
 20
 1000
@@ -7030,9 +6857,9 @@ ec, β+ / ph
 600
 30
 1000
-1000
-1000
 
+0.3
+<0.1
 1.1
 <0.1
 1.6
@@ -7058,9 +6885,9 @@ ec, β+ / ph
 1.1
 0.3
 1.5
-1.6
-1.7
 
+1.E+00
+1.E+04
 1.E-01
 1.E+03
 1.E+02
@@ -7086,9 +6913,9 @@ ec, β+ / ph
 1.E+01
 1.E+02
 1.E+01
-1.E+02
-1.E+01
 
+5.00E+03
+5.00E+05
 5.00E+02
 7.00E+06
 1.00E+05
@@ -7114,15 +6941,15 @@ ec, β+ / ph
 1.00E+04
 3.00E+04
 1.00E+05
-3.00E+05
-1.00E+04
 
+30
+1000  Co-58 [6]
 3
-1000 → Co-60 [6]
+1000  Co-60 [6]
 3
 3
-100 → Co-56 [6]
-10 → Co-57
+100  Co-56 [6]
+10  Co-57
 1000
 1000
 3
@@ -7135,19 +6962,124 @@ ec, β+ / ph
 3
 100
 3
-100 → Zn-69
+100  Zn-69
 3
-10 → Ga-72 [6]
+10  Ga-72 [6]
 3
-→ Zn-65
+ Zn-65
 3
 30
 3
-3
-3
+
+Co-58
+Co-58m
+Co-60
+Co-60m
+Co-61
+Co-62m
+Ni-56
+Ni-57
+Ni-59
+Ni-63
+Ni-65
+Ni-66 / Cu-66
+Cu-60
+Cu-61
+Cu-64
+Cu-67
+Zn-62 / Cu-62
+Zn-63
+Zn-65
+Zn-69
+Zn-69m
+Zn-71m
+Zn-72
+Ga-65
+Ga-66
+Ga-67
+Ga-68
 
 84
 
+1.70E-09
+it / ph
+1.70E-11
+
+ / ph
+1.70E-08
+
+it,  / ph
+1.20E-12
+
+ / ph
+7.50E-11
+
+ / ph
+3.70E-11
+
+ec,  / ph
+9.60E-10
+
+ec,  / ph
+7.60E-10
+
+ec,  / ph
+2.20E-10
+
+
+5.20E-10
+
+ / ph
+1.30E-10
+
+ / ph
+1.90E-09
+
+ec,  / ph
+6.20E-11
+
+ec,  / ph
+1.20E-10
+
+
+ec,  ,  / ph 1.50E-10
+
+ / ph
+5.80E-10
+ec,  / ph
+6.60E-10
+
+ec,  / ph
+6.10E-11
+
+ec,  / ph
+2.80E-09
+
+
+4.30E-11
+
+it,  / ph
+3.30E-10
+
+ / ph
+2.40E-10
+
+ / ph
+1.50E-09
+
+ec,  / ph
+2.90E-11
+
+ec,  / ph
+7.10E-10
+ec / ph
+2.80E-10
+
+ec,  / ph
+8.10E-11
+
+3.00E+06
+3.00E+08
 3.00E+05
 4.00E+09
 [1] 7.00E+07
@@ -7173,8 +7105,6 @@ ec, β+ / ph
 7.00E+06
 2.00E+07
 [1] 6.00E+07
-[1] 2.00E+08
-6.00E+06
 
 814.501
 
@@ -7198,10 +7128,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -7245,34 +7175,8 @@ Instabiles Tochternuklid
 
 13
 
-Ga-73
-Ge-66
-Ge-67
-Ge-68
-Ge-69
-Ge-71
-Ge-75
-Ge-77
-Ge-78
-As-69
-As-70
-As-71
-As-72
-As-73
-As-74
-As-76
-As-77
-As-78
-Se-70
-Se-73
-Se-73m
-Se-75
-Se-79
-Se-81
-Se-81m
-Se-83
-Br-74
-
+21.14 min
+14.10 h
 4.86 h
 2.26 h
 18.9 min
@@ -7298,62 +7202,15 @@ Br-74
 2.95 E5 a
 18.45 min
 57.28 min
-22.3 min
-25.4 min
 
-β− / ph
-2.00E-10
-ec, β+ / ph
-1.30E-10
-ec, β+ / ph
-4.20E-11
-ec / ph
-7.90E-09
-ec, β+ / ph
-3.70E-10
-ec / ph
-1.10E-11
-β− / ph
-5.40E-11
-β− / ph
-4.50E-10
-β− / ph
-1.40E-10
-ec, β+ / ph
-3.50E-11
-ec, β+ / ph
-1.20E-10
-ec, β+ / ph
-5.00E-10
-ec, β+ / ph
-1.30E-09
-ec / ph
-6.50E-10
-ec, β+, β− / ph 1.80E-09
-β− / ph
-9.20E-10
-β− / ph
-4.20E-10
-β− / ph
-1.40E-10
-ec, β+ / ph
-1.20E-10
-ec, β+ / ph
-2.40E-10
-it, ec, β+ / ph 2.70E-11
-ec / ph
-1.70E-09
-β−
-3.10E-09
-β− / ph
-2.40E-11
-it, β−
-6.80E-11
-β− / ph
-5.30E-11
-ec, β+ / ph
-6.80E-11
+, ec / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
 
+3.10E-11
+1.10E-09
 2.60E-10
 1.00E-10
 6.50E-11
@@ -7379,9 +7236,9 @@ ec, β+ / ph
 2.90E-09
 2.70E-11
 5.90E-11
-5.10E-11
-8.40E-11
 
+0.001
+0.386
 0.052
 0.108
 0.407
@@ -7407,9 +7264,9 @@ ec, β+ / ph
 <0.001
 0.002
 0.004
-0.362
-1.022
 
+1000
+1000
 1000
 400
 1000
@@ -7435,9 +7292,9 @@ ec, β+ / ph
 200
 1000
 100
-1000
-1000
 
+1.6
+1.7
 1.6
 0.5
 1.7
@@ -7463,9 +7320,9 @@ ec, β+ / ph
 0.4
 1.6
 1.1
-1.7
-1.8
 
+1.E+02
+1.E+01
 1.E+02
 1.E+01
 1.E+01
@@ -7491,9 +7348,9 @@ ec, β+ / ph
 1.E-01
 1.E+03
 1.E+03
-1.E+01
-1.E+01
 
+3.00E+05
+1.00E+04
 4.00E+04
 6.00E+04
 2.00E+05
@@ -7519,24 +7376,24 @@ ec, β+ / ph
 3.00E+03
 3.00E+05
 1.00E+05
-2.00E+05
-1.00E+05
 
 3
-10 → Ga-66 [6]
 3
-→ Ga-67
-300 → Ga-68 [6]
+3
+10  Ga-66 [6]
+3
+ Ga-67
+300  Ga-68 [6]
 10
 1000
 3
 3
 3
-→ As-78 [6]
+ As-78 [6]
 3
-→ Ge-69
+ Ge-69
 3
-10 → Ge-71
+10  Ge-71
 3
 1000
 3
@@ -7544,21 +7401,113 @@ ec, β+ / ph
 3
 3
 3
-→ As-70 [6]
+ As-70 [6]
 3
-→ As-73
-10 → Se-73
+ As-73
+10  Se-73
 100
 10
 3
 3
-→ Se-81
-3
-→ Br-83
-3
+ Se-81
+
+Ga-70
+Ga-72
+Ga-73
+Ge-66
+Ge-67
+Ge-68
+Ge-69
+Ge-71
+Ge-75
+Ge-77
+Ge-78
+As-69
+As-70
+As-71
+As-72
+As-73
+As-74
+As-76
+As-77
+As-78
+Se-70
+Se-73
+Se-73m
+Se-75
+Se-79
+Se-81
+Se-81m
 
 85
 
+2.60E-11
+8.40E-10
+2.00E-10
+1.30E-10
+4.20E-11
+ec / ph
+7.90E-09
+
+ec,  / ph
+3.70E-10
+ec / ph
+1.10E-11
+
+ / ph
+5.40E-11
+
+ / ph
+4.50E-10
+
+ / ph
+1.40E-10
+
+ec,  / ph
+3.50E-11
+
+ec,  / ph
+1.20E-10
+
+ec,  / ph
+5.00E-10
+
+ec,  / ph
+1.30E-09
+ec / ph
+6.50E-10
+
+
+ec,  ,  / ph 1.80E-09
+
+ / ph
+9.20E-10
+ / ph
+4.20E-10
+
+ / ph
+1.40E-10
+
+ec,  / ph
+1.20E-10
+
+ec,  / ph
+2.40E-10
+
+it, ec,  / ph 2.70E-11
+ec / ph
+1.70E-09
+
+3.10E-09
+
+ / ph
+2.40E-11
+
+it, 
+6.80E-11
+
+[1] 2.00E+08
+6.00E+06
 [1] 3.00E+07
 [1] 4.00E+07
 [1] 1.00E+08
@@ -7583,8 +7532,6 @@ ec, β+ / ph
 3.00E+06
 2.00E+06
 [1] 2.00E+08
-[1] 7.00E+07
-[1] 9.00E+07
 [1] 7.00E+07
 
 814.501
@@ -7650,6 +7597,8 @@ Instabiles Tochternuklid
 
 13
 
+Se-83
+Br-74
 Br-74m
 Br-75
 Br-76
@@ -7664,6 +7613,8 @@ Kr-81
 Kr-83m
 Kr-85
 
+22.3 min
+25.4 min
 46 min
 96.7 min
 16.2 h
@@ -7678,27 +7629,25 @@ Kr-85
 1.83 h
 10.756 a
 
-ec, β+ / ph
+ / ph
+5.30E-11
+ec,  / ph
+6.80E-11
+
+ec,  / ph
 1.10E-10
-ec, β+ / ph
+
+ec,  / ph
 8.50E-11
-ec, β+ / ph
+
+ec,  / ph
 5.80E-10
-ec, β+ / ph
+
+ec,  / ph
 1.30E-10
-β−, ec, β+ / ph 1.70E-11
-it / ph
-1.00E-10
-β− / ph
-8.80E-10
-β− / ph
-6.70E-11
-β− / ph
-6.20E-11
-ec, β+ / ph
-ec / ph
-it / ph
-β− / ph
+
+
+ , ec,  / ph 1.70E-11
 
 Kr-85m
 Kr-87
@@ -7711,43 +7660,59 @@ Rb-82m
 Rb-83
 Rb-84
 Rb-86
-Rb-87
-Rb-88
 
 4.480 h
-β−, it / ph
 76.3 min
-β− / ph
 2.84 h
-β− / ph
 3.15 min
-β− / ph
 22.9 min
-ec, β+ / ph
-3.00E-11
 4.576 h
-ec, β+ / ph
-6.80E-11
 30.5 min
-it, ec, β+ / ph 1.30E-11
 6.472 h
-ec, β+ / ph
-2.20E-10
 86.2 d
+32.77 d
+18.642 d
+
+, it / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+3.00E-11
+ec,  / ph
+6.80E-11
+
+it, ec,  / ph 1.30E-11
+
+ec,  / ph
+2.20E-10
 ec / ph
 1.00E-09
-32.77 d
-ec, β+, β− / ph 1.50E-09
-18.642 d
-β−, ec / ph
+
+
+ec,  ,  / ph 1.50E-09
+
+ , ec / ph
 1.30E-09
-4.923 E10 a β−
-7.60E-10
-17.78 min β− / ph
-2.80E-11
 
 86
 
+it / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec / ph
+it / ph
+ / ph
+
+1.00E-10
+8.80E-10
+6.70E-11
+6.20E-11
+
+5.10E-11
+8.40E-11
 1.40E-10
 7.90E-11
 4.60E-10
@@ -7765,8 +7730,6 @@ ec, β+, β− / ph 1.50E-09
 1.90E-09
 2.80E-09
 2.80E-09
-1.50E-09
-9.00E-11
 
 7
 
@@ -7774,6 +7737,8 @@ ec, β+, β− / ph 1.50E-09
 
 9
 
+0.362
+1.022
 1.347
 0.189
 0.503
@@ -7788,6 +7753,8 @@ ec, β+, β− / ph 1.50E-09
 0.002
 0.001
 
+1000
+1000
 900
 900
 700
@@ -7802,6 +7769,8 @@ ec, β+, β− / ph 1.50E-09
 3
 1000
 
+1.7
+1.8
 1.8
 1.3
 1.1
@@ -7816,6 +7785,8 @@ ec, β+, β− / ph 1.50E-09
 <0.1
 1.5
 
+1.E+01
+1.E+01
 1.E+01
 1.E+01
 1.E+01
@@ -7837,8 +7808,6 @@ ec, β+, β− / ph 1.50E-09
 0.082
 0.141
 0.014
-<0.001
-2.314
 
 1000
 1000
@@ -7851,8 +7820,6 @@ ec, β+, β− / ph 1.50E-09
 20
 400
 1000
-1000
-900
 
 1.4
 1.7
@@ -7865,8 +7832,6 @@ ec, β+, β− / ph 1.50E-09
 <0.1
 0.6
 1.6
-1.2
-1.7
 
 1.E+01
 1.E+01
@@ -7875,9 +7840,9 @@ ec, β+, β− / ph 1.50E-09
 1.E+00
 1.E+00
 1.E+02
-1.E+01
-1.E+02
 
+[1] 9.00E+07
+[1] 7.00E+07
 [1] 5.00E+07
 [1] 6.00E+07
 9.00E+06
@@ -7903,14 +7868,17 @@ ec, β+, β− / ph 1.50E-09
 [2] 5.00E+06
 3.00E+06
 4.00E+06
-7.00E+06
-[1] 2.00E+08
 
+2.00E+05
+3
+ Br-83
+1.00E+05
+3
 8.00E+04
 3
 1.00E+05
 3
-→ Se-75
+ Se-75
 1.00E+04
 3
 6.00E+04
@@ -7918,7 +7886,7 @@ ec, β+, β− / ph 1.50E-09
 5.00E+05
 3
 8.00E+04
-1000 → Br-80
+1000  Br-80
 9.00E+03
 3
 1.00E+05
@@ -7947,18 +7915,14 @@ ec, β+, β− / ph 1.50E-09
 10
 6.00E+03
 3
-1.00E+04
-3
-3.00E+05
-3
 
-→ Kr-85
-→ Rb-87
-→ Rb-88 [6]
-→ Rb-89 [6]
-→ Kr-79
-→ Kr-81
-→ Rb-81 [6]
+ Kr-85
+ Rb-87
+ Rb-88 [6]
+ Rb-89 [6]
+ Kr-79
+ Kr-81
+ Rb-81 [6]
 
 814.501
 
@@ -7982,10 +7946,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -8007,8 +7971,6 @@ Instabiles Tochternuklid
 
 2
 
-3
-
 4
 
 5
@@ -8029,6 +7991,8 @@ Instabiles Tochternuklid
 
 13
 
+Rb-87
+Rb-88
 Rb-89
 Sr-80 / Rb-80
 Sr-81
@@ -8041,9 +8005,12 @@ Sr-89
 Sr-90
 Sr-91
 
-15.15 min
-106.3 min
+4.923 E10 a 
+17.78 min  / ph
+15.15 min  / ph
+106.3 min ec,  / ph
 22.3 min
+ec,  / ph
 25.36 d
 32.41 h
 64.84 d
@@ -8053,30 +8020,33 @@ Sr-91
 28.79 a
 9.63 h
 
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-ec / ph
-it, ec, β+ / ph
-it, ec / ph
-β−
-β−
-β− / ph
-
+7.60E-10
+2.80E-11
 2.50E-11
 2.10E-10
 6.10E-11
+ec / ph
 7.70E-09
+
+ec,  / ph
 4.90E-10
+ec / ph
 6.40E-10
-7.40E-12
+
+it, ec,  / ph 7.40E-12
+it, ec / ph
 3.50E-11
+
 5.60E-09
+
+
 7.70E-08
+
+ / ph
 5.70E-10
 
+1.50E-09
+9.00E-11
 4.70E-11
 3.50E-10
 7.80E-11
@@ -8089,6 +8059,8 @@ it, ec / ph
 2.80E-08
 7.60E-10
 
+<0.001
+2.314
 0.659
 1.750
 0.247
@@ -8105,6 +8077,8 @@ it, ec / ph
 900
 1000
 900
+1000
+900
 400
 20
 70
@@ -8113,6 +8087,8 @@ it, ec / ph
 1000
 1000
 
+1.2
+1.7
 1.8
 1.7
 1.6
@@ -8125,6 +8101,8 @@ it, ec / ph
 1.4
 1.6
 
+1.E+01
+1.E+02
 1.E+02
 1.E+03
 1.E+01
@@ -8137,6 +8115,8 @@ it, ec / ph
 1.E+00
 1.E+01
 
+7.00E+06
+[1] 2.00E+08
 [1] 2.00E+08
 [2] 2.00E+07
 [1] 8.00E+07
@@ -8149,6 +8129,8 @@ it, ec / ph
 [2] 6.00E+04
 [2] 9.00E+06
 
+1.00E+04
+3.00E+05
 3.00E+05
 4.00E+04
 1.00E+05
@@ -8165,6 +8147,8 @@ it, ec / ph
 3
 3
 3
+3
+3
 10
 100
 100
@@ -8172,8 +8156,6 @@ it, ec / ph
 3
 3
 3
-
-→ Sr-89
 
 Sr-92
 Y-86
@@ -8188,8 +8170,6 @@ Y-92
 Y-93
 Y-94
 Y-95
-Zr-86
-Zr-88
 
 2.66 h
 14.74 h
@@ -8204,40 +8184,20 @@ Zr-88
 10.18 h
 18.7 min
 10.3 min
-16.5 h
-83.4 d
 
-β− / ph
-ec, β+ / ph
-it, ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-β−
-it, β− / ph
-β− / ph
+ / ph
+ec,  / ph
+it, ec,  / ph
+ec,  / ph
+ec, + / ph
+
+it,  / ph
+ / ph
 it / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec / ph
-
-3.40E-10
-8.10E-10
-4.90E-11
-5.30E-10
-3.30E-09
-1.70E-09
-1.30E-10
-6.10E-09
-1.50E-11
-2.80E-10
-6.00E-10
-4.60E-11
-2.60E-11
-7.00E-10
-4.10E-09
+ / ph
+ / ph
+ / ph
+ / ph
 
 4.90E-10
 9.60E-10
@@ -8252,8 +8212,6 @@ ec / ph
 1.20E-09
 8.10E-11
 4.60E-11
-8.60E-10
-3.30E-10
 
 0.194
 0.515
@@ -8268,8 +8226,6 @@ ec / ph
 0.098
 1.111
 1.219
-0.069
-0.076
 
 1000
 500
@@ -8284,8 +8240,6 @@ ec / ph
 1000
 900
 1000
-100
-50
 
 1.4
 0.8
@@ -8300,8 +8254,6 @@ ec / ph
 1.6
 1.7
 1.7
-0.1
-0.1
 
 1.E+01
 1.E+00
@@ -8316,8 +8268,6 @@ ec / ph
 1.E+02
 1.E+01
 1.E+01
-1.E+01
-1.E+00
 
 [1] 1.00E+07
 6.00E+06
@@ -8332,8 +8282,6 @@ ec / ph
 8.00E+06
 [1] 1.00E+08
 [1] 2.00E+08
-[2] 7.00E+06
-1.00E+06
 
 2.00E+04
 1.00E+04
@@ -8348,8 +8296,6 @@ ec / ph
 1.00E+04
 2.00E+05
 3.00E+05
-1.00E+04
-2.00E+03
 
 3
 10
@@ -8364,26 +8310,39 @@ ec / ph
 3
 3
 3
-100
-100
 
 87
 
-→ Rb-81 [6]
-→ Rb-83
-→ Sr-85
-→ Rb-87
-→ Y-90 [6]
-→ Y-91m, Y91
-→ Y-92 [6]
-→ Y-86 [6]
+3
 
-→ Y-90
-→ Y-91
-→ Zr-93
-→ Zr-95 [6]
-→ Y-86 [6]
-→ Y-88 [6]
+3.40E-10
+8.10E-10
+4.90E-11
+5.30E-10
+3.30E-09
+1.70E-09
+1.30E-10
+6.10E-09
+1.50E-11
+2.80E-10
+6.00E-10
+4.60E-11
+2.60E-11
+
+ Sr-89
+ Rb-81 [6]
+ Rb-83
+ Sr-85
+ Rb-87
+ Y-90 [6]
+ Y-91m, Y91
+ Y-92 [6]
+ Y-86 [6]
+
+ Y-90
+ Y-91
+ Zr-93
+ Zr-95 [6]
 
 814.501
 
@@ -8454,6 +8413,8 @@ Instabiles Tochternuklid
 
 13
 
+Zr-86
+Zr-88
 Zr-89
 Zr-93
 Zr-95
@@ -8477,6 +8438,8 @@ Mo-93
 Mo-93m
 Mo-99
 
+16.5 h
+83.4 d
 78.41 h
 1.53 E6 a
 64.032 d
@@ -8500,29 +8463,10 @@ Mo-99
 6.85 h
 65.94 h
 
-ec, β+ / ph
-β−
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-it, ec, β+ / ph
-ec, β+ / ph
-it / ph
-β− / ph
-β− / ph
-it, β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec / ph
-it, ec / ph
-β− / ph
+ec,  / ph
 
+7.00E-10
+4.10E-09
 7.50E-10
 2.90E-08
 4.20E-09
@@ -8532,6 +8476,8 @@ it, ec / ph
 1.20E-10
 1.10E-09
 
+8.60E-10
+3.30E-10
 7.90E-10
 2.80E-10
 8.80E-10
@@ -8541,6 +8487,8 @@ it, ec / ph
 1.40E-10
 1.20E-09
 
+0.069
+0.076
 0.182
 <0.001
 0.112
@@ -8550,6 +8498,8 @@ it, ec / ph
 0.306
 0.574
 
+100
+50
 400
 <1
 1000
@@ -8559,6 +8509,8 @@ it, ec / ph
 900
 2000
 
+0.1
+0.1
 0.5
 <0.1
 1.1
@@ -8629,6 +8581,8 @@ it, ec / ph
 1.6
 
 1.E+01
+1.E+00
+1.E+01
 1.E+01
 1.E+00
 1.E+01
@@ -8651,6 +8605,8 @@ it, ec / ph
 1.E+01
 1.E+01
 
+[2] 7.00E+06
+1.00E+06
 [1] 7.00E+06
 2.00E+05
 [2] 1.00E+06
@@ -8674,6 +8630,8 @@ it, ec / ph
 2.00E+07
 [2] 5.00E+06
 
+1.00E+04
+2.00E+03
 1.00E+04
 3.00E+02
 2.00E+03
@@ -8699,58 +8657,51 @@ it, ec / ph
 
 Mo-101
 Tc-93
-Tc-93m
 
 14.61 min
 2.75 h
-43.5 min
 
-β− / ph
+ / ph
+ec,  / ph
+
 4.50E-11
-ec, β+ / ph
 6.50E-11
-it, ec, β+ / ph 3.10E-11
 
 4.20E-11
 4.90E-11
-2.40E-11
 
 0.196
 0.222
-0.098
 
 1000
 20
-300
 
 1.7
 0.1
-0.4
 
-1.E+01
 1.E+01
 1.E+01
 
 [1] 1.00E+08
 [1] 8.00E+07
-[1] 2.00E+08
 
 2.00E+05
 1.00E+05
-3.00E+05
 
+100  Y-86 [6]
+100  Y-88 [6]
 10
-1000 → Nb-93m
+1000  Nb-93m
 3
-→ Nb-95 [6]
+ Nb-95 [6]
 3
-→ Nb-97
+ Nb-97
 3
-→ Zr-88
+ Zr-88
 3
-→ Zr-89
+ Zr-89
 3
-→ Zr-89
+ Zr-89
 3
 1000
 300
@@ -8759,22 +8710,45 @@ it, ec, β+ / ph 3.10E-11
 3
 30
 3
-→ Nb-95 [6]
+ Nb-95 [6]
 3
 3
 3
 3
-→ Nb-90 [6]
+ Nb-90 [6]
 100
-10 → Mo-93
+10  Mo-93
 3
-→ Tc-99m, Tc99
+ Tc-99m, Tc99
 3
-→ Tc-101
-100 → Mo-93
-10 → Tc-93, Mo93
+ Tc-101
+100  Mo-93
 
 88
+
+ec / ph
+ec,  / ph
+
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+it, ec,  / ph
+ec,  / ph
+it / ph
+ / ph
+ / ph
+it,  / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec / ph
+it, ec / ph
+ / ph
 
 814.501
 
@@ -8798,10 +8772,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -8831,12 +8805,6 @@ Instabiles Tochternuklid
 
 6
 
-7
-
-8
-
-9
-
 10
 
 11
@@ -8845,33 +8813,13 @@ Instabiles Tochternuklid
 
 13
 
-Tc-94
-Tc-94m
-Tc-95
-Tc-95m
-Tc-96
-Tc-96m
-Tc-97
-Tc-97m
-Tc-98
-Tc-99
-Tc-99m
-Tc-101
-Tc-104
-Ru-94
-Ru-97
-Ru-103
-Ru-105
-Ru-106 / Rh-106
-Rh-99
-Rh-99m
-Rh-100
-Rh-101
-Rh-101m
-Rh-102
-Rh-102m
-Rh-103m
-Rh-105
+43.5 min
+
+it, ec,  / ph
+
+3.10E-11
+
+2.40E-11
 
 293 min
 52.0 min
@@ -8898,59 +8846,70 @@ Rh-105
 4.34 d
 207 d
 3.742 a
-56.114 min
-35.36 h
 
-ec, β+ / ph
+ec,  / ph
+ec,  / ph
+
 2.20E-10
-ec, β+ / ph
 8.00E-11
 ec / ph
 1.80E-10
-ec, β+, it / ph 8.60E-10
+
+ec,  , it / ph 8.60E-10
 ec / ph
 1.00E-09
-it, ec, β+ / ph 1.10E-11
+it, ec,  / ph 1.10E-11
 ec / ph
 1.60E-10
 it / ph
 2.70E-09
-β− / ph
+
+ / ph
 6.10E-09
-β−
+
+
 3.20E-09
-it, β−/ ph
+
+it,  / ph
 2.90E-11
-β− / ph
+
+ / ph
 2.10E-11
-β− / ph
+
+ / ph
 4.80E-11
-ec, β+ / ph
+
+ec,  / ph
 7.40E-11
 ec / ph
 1.60E-10
-β− / ph
+
+ / ph
 2.20E-09
-β− / ph
+
+ / ph
 2.50E-10
-β− / ph
+
+ / ph
 3.50E-08
-ec, β+ / ph
+
+ec,  / ph
 8.90E-10
-ec, β+ / ph
+
+ec,  / ph
 7.30E-11
-ec, β+ / ph
+
+ec,  / ph
 6.30E-10
 ec / ph
 3.10E-09
 ec,it / ph
 2.70E-10
-ec, β+, β− / ph 4.20E-09
-ec, β+, it / ph 9.00E-09
-it / ph
-2.50E-12
-β− / ph
-4.40E-10
+
+
+ec,  ,  / ph 4.20E-09
+
+ec,  , it / ph 9.00E-09
 
 1.80E-10
 1.10E-10
@@ -8977,8 +8936,57 @@ it / ph
 2.20E-10
 1.20E-09
 2.60E-09
-3.80E-12
-3.70E-10
+
+ Tc-93, Mo93
+
+Tc-93m
+Tc-94
+Tc-94m
+Tc-95
+Tc-95m
+Tc-96
+Tc-96m
+Tc-97
+Tc-97m
+Tc-98
+Tc-99
+Tc-99m
+Tc-101
+Tc-104
+Ru-94
+Ru-97
+Ru-103
+Ru-105
+Ru-106 / Rh-106
+Rh-99
+Rh-99m
+Rh-100
+Rh-101
+Rh-101m
+Rh-102
+Rh-102m
+
+89
+
+7
+
+8
+
+9
+
+0.098
+
+300
+
+0.4
+
+1.E+01
+
+[1] 2.00E+08
+
+3.00E+05
+
+10
 
 0.414
 0.285
@@ -9005,8 +9013,6 @@ it / ph
 0.066
 0.085
 0.339
-0.002
-0.013
 
 200
 700
@@ -9033,8 +9039,6 @@ it / ph
 200
 400
 50
-<1
-1000
 
 0.4
 1.3
@@ -9061,8 +9065,6 @@ it / ph
 0.2
 0.6
 0.2
-<0.1
-1.2
 
 1.E+01
 1.E+01
@@ -9089,67 +9091,6 @@ it / ph
 1.E+01
 1.E-01
 1.E+00
-1.E+04
-1.E+02
-
-4.00E+04
-1.00E+05
-5.00E+04
-1.00E+04
-8.00E+03
-8.00E+05
-5.00E+04
-3.00E+03
-1.00E+03
-3.00E+03
-3.00E+05
-4.00E+05
-2.00E+05
-1.00E+05
-5.00E+04
-4.00E+03
-3.00E+04
-2.00E+02
-9.00E+03
-1.00E+05
-1.00E+04
-3.00E+03
-3.00E+04
-2.00E+03
-9.00E+02
-3.00E+06
-2.00E+04
-
-10
-3
-100
-100 → Tc-95
-30
-1000 → Tc-96
-1000
-10 → Tc-97
-3
-3
-30 → Tc-99
-3
-3
-100 → Tc-94
-100 → Tc-97
-10
-3
-→ Rh-105
-3
-30
-30
-30
-10
-30 → Rh-101
-10
-30 → Rh-102
-1000
-3
-
-89
 
 [1] 2.00E+07
 [1] 6.00E+07
@@ -9176,8 +9117,59 @@ it / ph
 2.00E+07
 1.00E+06
 6.00E+05
-[1] 2.00E+09
-1.00E+07
+
+4.00E+04
+1.00E+05
+5.00E+04
+1.00E+04
+8.00E+03
+8.00E+05
+5.00E+04
+3.00E+03
+1.00E+03
+3.00E+03
+3.00E+05
+4.00E+05
+2.00E+05
+1.00E+05
+5.00E+04
+4.00E+03
+3.00E+04
+2.00E+02
+9.00E+03
+1.00E+05
+1.00E+04
+3.00E+03
+3.00E+04
+2.00E+03
+9.00E+02
+
+10
+3
+100
+100  Tc-95
+30
+1000  Tc-96
+1000
+10  Tc-97
+3
+3
+30  Tc-99
+3
+3
+100  Tc-94
+100  Tc-97
+10
+3
+ Rh-105
+3
+30
+30
+30
+10
+30  Rh-101
+10
+30  Rh-102
 
 814.501
 
@@ -9246,18 +9238,20 @@ Instabiles Tochternuklid
 
 13
 
-3
-3
-→ Pd-107
-100 → Rh-100 [6]
-30 → Rh-101m
-1000 → Rh-103m
 1000
 3
 3
-10 → Pd-103
+3
+ Pd-107
+100  Rh-100 [6]
+30  Rh-101m
+1000  Rh-103m
+1000
+3
+3
+10  Pd-103
 10
-10 → Ag-104 [6]
+10  Ag-104 [6]
 100
 10
 30
@@ -9266,19 +9260,19 @@ Instabiles Tochternuklid
 3
 3
 3
-→ Cd-115, Cd115m
-100 → Ag-104 [6]
+ Cd-115, Cd115m
+100  Ag-104 [6]
 10
 10
 10
 3
-3
-→ In-115
-3
-→ In-115
 
 3
 
+Rh-103m
+56.114 min
+Rh-105
+35.36 h
 Rh-106m
 131 min
 Rh-107
@@ -9316,43 +9310,62 @@ Ag-112
 Ag-115
 20.0 min
 
-β− / ph
+it / ph
+2.50E-12
+ / ph
+4.40E-10
+
+ / ph
 1.90E-10
-β− / ph
+
+ / ph
 2.80E-11
 ec / ph
 9.70E-10
-ec, β+ / ph
+
+ec,  / ph
 1.00E-10
 ec / ph
 3.00E-10
-β−
+
+
 2.90E-10
-β− / ph
+
+ / ph
 5.00E-10
-ec, β+ / ph
+
+ec,  / ph
 3.20E-11
-ec, β+ / ph
+
+ec,  / ph
 4.50E-11
-ec, β+ / ph
+
+ec,  / ph
 7.10E-11
-ec, β+, it / ph 4.50E-11
+
+ec,  , it / ph 4.50E-11
 ec / ph
 8.00E-10
-ec, β+, b- / ph 2.70E-11
+ec, , b- / ph 2.70E-11
 ec / ph
 1.60E-09
 ec, it / ph
 1.90E-08
-β−, it / ph
+
+ , it / ph
 7.30E-09
-β− / ph
+
+ / ph
 1.60E-09
-β− / ph
+
+ / ph
 2.60E-10
-β− / ph
+
+ / ph
 4.40E-11
 
+3.80E-12
+3.70E-10
 1.60E-10
 2.40E-11
 9.40E-10
@@ -9373,6 +9386,8 @@ ec, it / ph
 4.30E-10
 6.00E-11
 
+0.002
+0.013
 0.436
 0.051
 0.050
@@ -9393,6 +9408,8 @@ ec, it / ph
 0.640
 0.181
 
+<1
+1000
 1000
 1000
 20
@@ -9413,6 +9430,8 @@ ec, it / ph
 1000
 1000
 
+<0.1
+1.2
 1.7
 1.6
 0.1
@@ -9433,6 +9452,8 @@ ec, it / ph
 1.7
 1.7
 
+1.E+04
+1.E+02
 1.E+01
 1.E+02
 1.E+00
@@ -9453,6 +9474,8 @@ ec, it / ph
 1.E+01
 1.E+01
 
+[1] 2.00E+09
+1.00E+07
 [1] 3.00E+07
 [1] 2.00E+08
 [2] 5.00E+06
@@ -9473,6 +9496,8 @@ ec, it / ph
 [1] 2.00E+07
 [1] 1.00E+08
 
+3.00E+06
+2.00E+04
 4.00E+04
 3.00E+05
 9.00E+03
@@ -9498,38 +9523,28 @@ Cd-107
 Cd-109
 Cd-113
 Cd-113m
-Cd-115
-Cd-115m
 
 ec / ph
-ec, β+ / ph
+ec,  / ph
 ec / ph
-β−
-β−, it
-β− / ph
-β− / ph
+
+, it
 
 5.80E-11
 6.20E-11
 2.00E-09
 2.50E-08
 2.30E-08
-1.40E-09
-3.30E-09
 
 0.062
 0.030
 0.027
 <0.001
 <0.001
-0.037
-0.003
 
 20
 20
 5
-1000
-1000
 1000
 1000
 
@@ -9538,32 +9553,24 @@ ec / ph
 0.4
 0.9
 1.4
-1.5
-1.6
 
 1.E+02
 1.E+03
 1.E+00
 1.E-01
 1.E-01
-1.E+01
-1.E+02
 
 [1] 8.00E+07
 [1] 5.00E+07
 [2] 5.00E+05
 4.00E+04
 [2] 4.00E+04
-[2] 4.00E+06
-[2] 8.00E+05
 
 1.00E+05
 8.00E+04
 9.00E+02
 6.00E+01
 6.00E+01
-6.00E+03
-1.00E+03
 
 90
 
@@ -9572,16 +9579,12 @@ ec / ph
 461.4 d
 7.7 E15 a
 14.1 a
-53.46 h
-44.6 d
 
 6.30E-11
 1.10E-10
 9.60E-09
 1.40E-07
 1.30E-07
-1.30E-09
-6.40E-09
 
 814.501
 
@@ -9605,10 +9608,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -9646,47 +9649,33 @@ Instabiles Tochternuklid
 
 13
 
+Cd-115
+Cd-115m
 Cd-117
 
+53.46 h
+44.6 d
 2.49 h
 
-β− / ph
+ / ph
+ / ph
+ / ph
 
+1.30E-09
+6.40E-09
 2.50E-10
 
+1.40E-09
+3.30E-09
 2.80E-10
 
 Cd-117m
 
 3.36 h
 
-β− / ph
+ / ph
 
 3.20E-10
-
-In-109
-In-110
-In-110m
-In-111
-In-112
-In-113m
-In-114m / In-114
-In-115
-In-115m
-In-116m
-In-117
-In-117m
-In-119m / In-119
-Sn-110
-Sn-111
-Sn-113
-Sn-117m
-Sn-119m
-Sn-121
-Sn-121m
-Sn-123
-Sn-123m
-Sn-125
 
 4.2 h
 4.9 h
@@ -9709,37 +9698,45 @@ Sn-125
 27.03 h
 43.9 a
 129.2 d
-40.06 min
-9.64 d
 
-ec, β+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+
 7.30E-11
-ec, β+ / ph
 2.50E-10
-ec, β+ / ph
 8.10E-11
 ec / ph
 3.10E-10
-ec, β+, β− / ph 1.30E-11
+
+
+ec,  ,  / ph 1.30E-11
 it / ph
 3.20E-11
 it, ec / ph
 1.10E-08
-β−
+
+
 4.50E-07
-it, β− / ph
+
+it,  / ph
 8.70E-11
-β− / ph
+
+ / ph
 8.00E-11
-β− / ph
+
+ / ph
 4.80E-11
-β−, it / ph
+
+ , it / ph
 1.10E-10
-β−, it / ph
+
+ , it / ph
 2.90E-11
 ec / ph
 2.60E-10
-ec, β+ / ph
+
+ec,  / ph
 2.20E-11
 ec / ph
 1.90E-09
@@ -9747,20 +9744,43 @@ it / ph
 2.20E-09
 it / ph
 1.50E-09
-β−
+
+
 2.80E-10
-it, β− / ph
+
+it,  / ph
 3.30E-09
-β− / ph
+
+ / ph
 5.60E-09
-β− / ph
-4.40E-11
-β− / ph
-2.80E-09
 
-→ In-117m, In117
-→ In-117, In117m
-→ Cd-109
+ In-115
+ In-115
+ In-117m, In117
+ In-117, In117m
+ Cd-109
+
+In-109
+In-110
+In-110m
+In-111
+In-112
+In-113m
+In-114m / In-114
+In-115
+In-115m
+In-116m
+In-117
+In-117m
+In-119m / In-119
+Sn-110
+Sn-111
+Sn-113
+Sn-117m
+Sn-119m
+Sn-121
+Sn-121m
+Sn-123
 
 91
 
@@ -9770,18 +9790,32 @@ it, β− / ph
 
 9
 
+0.037
+0.003
 0.158
 
 1000
+1000
+1000
 
+1.5
+1.6
 1.5
 
 1.E+01
+1.E+02
+1.E+01
 
+[2] 4.00E+06
+[2] 8.00E+05
 [1] 2.00E+07
 
+6.00E+03
+1.00E+03
 3.00E+04
 
+3
+3
 3
 
 2.80E-10
@@ -9821,8 +9855,6 @@ it, β− / ph
 2.30E-10
 3.80E-10
 2.10E-09
-3.80E-11
-3.10E-09
 
 0.117
 0.468
@@ -9845,8 +9877,6 @@ it, β− / ph
 <0.001
 0.004
 0.001
-0.024
-0.053
 
 300
 60
@@ -9868,8 +9898,6 @@ it, β− / ph
 1
 1000
 300
-1000
-2000
 1000
 
 0.3
@@ -9893,8 +9921,6 @@ it, β− / ph
 1.1
 0.3
 1.6
-1.9
-1.5
 
 1.E+01
 1.E+01
@@ -9917,8 +9943,6 @@ it, β− / ph
 1.E+03
 1.E+00
 1.E+02
-1.E+02
-1.E+01
 
 [1] 7.00E+07
 [1] 2.00E+07
@@ -9941,8 +9965,6 @@ it, β− / ph
 2.00E+07
 [2] 2.00E+06
 9.00E+05
-[1] 1.00E+08
-2.00E+06
 
 1.00E+05
 3.00E+04
@@ -9965,8 +9987,6 @@ it, β− / ph
 3.00E+04
 3.00E+03
 1.00E+03
-2.00E+05
-3.00E+03
 
 30
 30
@@ -9976,23 +9996,20 @@ it, β− / ph
 10
 3
 3
-10 → In-115
+10  In-115
 3
 3
 3
-→ In-117 [6]
+ In-117 [6]
 3
-100 → In-110S [6]
-10 → In-111
-300 → In-113m
+100  In-110S [6]
+10  In-111
+300  In-113m
 3
 1000
 3
-30 → Sn-121
+30  Sn-121
 3
-3
-3
-→ Sb-125
 
 814.501
 
@@ -10063,6 +10080,8 @@ Instabiles Tochternuklid
 
 13
 
+Sn-123m
+Sn-125
 Sn-126
 Sn-127
 Sn-128
@@ -10082,6 +10101,8 @@ Sb-126
 Sb-126m
 Sb-127
 
+40.06 min
+9.64 d
 2.30 E5 a
 2.10 h
 59.07 min
@@ -10101,42 +10122,57 @@ Sb-127
 19.15 min
 3.85 d
 
-β− / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+
+4.40E-11
+2.80E-09
 1.80E-08
-β− / ph
 2.00E-10
-β− / ph
 1.50E-10
-ec, β+ / ph
 2.30E-11
-ec, β+ / ph
 2.30E-11
-ec, β+ / ph
 8.50E-11
-ec, β+ / ph
 2.70E-11
-ec, β+ / ph
 2.30E-10
 ec / ph
 5.90E-11
-ec, β+ / ph
+
+ec,  / ph
 1.20E-11
 ec / ph
 1.30E-09
-β−, ec, β+ / ph 1.20E-09
-β− / ph
+
+
+ , ec,  / ph 1.20E-09
+
+ / ph
 4.70E-09
 it / ph
 8.30E-12
-β− / ph
+
+ / ph
 3.30E-09
-β− / ph
+
+ / ph
 3.20E-09
-β−, it / ph
+
+ , it / ph
 3.30E-11
-β− / ph
+
+ / ph
 1.70E-09
 
+3.80E-11
+3.10E-09
 4.70E-09
 2.00E-10
 1.50E-10
@@ -10156,6 +10192,8 @@ it / ph
 3.60E-11
 1.70E-09
 
+0.024
+0.053
 0.017
 0.313
 0.138
@@ -10175,6 +10213,8 @@ it / ph
 0.239
 0.106
 
+2000
+1000
 1000
 1000
 1000
@@ -10194,6 +10234,8 @@ it / ph
 1000
 1000
 
+1.9
+1.5
 1.2
 1.6
 1.5
@@ -10213,6 +10255,8 @@ it / ph
 1.5
 1.6
 
+1.E+02
+1.E+01
 1.E-01
 1.E+01
 1.E+01
@@ -10232,6 +10276,8 @@ it / ph
 1.E+01
 1.E+01
 
+[1] 1.00E+08
+2.00E+06
 [2] 3.00E+05
 [1] 3.00E+07
 [1] 3.00E+07
@@ -10251,6 +10297,8 @@ it / ph
 [1] 2.00E+08
 [2] 3.00E+06
 
+2.00E+05
+3.00E+03
 5.00E+02
 4.00E+04
 6.00E+04
@@ -10278,9 +10326,9 @@ Sb-129
 10.4 min
 4.40 h
 
-β− / ph
-β−, it / ph
-β− / ph
+ / ph
+, it / ph
+ / ph
 
 6.70E-10
 2.60E-11
@@ -10315,66 +10363,36 @@ Sb-129
 2.00E+04
 
 Sb-130
-Sb-131
 
 39.5 min
-23.03 min
 
-β− / ph
-β− / ph
+ / ph
 
 9.10E-11
-8.30E-11
 
 9.10E-11
-1.00E-10
 
 0.505
-0.278
 
 2000
-1000
 
 2.1
-1.7
 
-1.E+01
 1.E+01
 
 [1] 5.00E+07
-[1] 6.00E+07
 
 9.00E+04
-1.00E+05
-
-Te-116
-
-2.49 h
-
-ec, β+ / ph
-
-1.70E-10
-
-1.70E-10
-
-0.033
-
-8
-
-0.2
-
-1.E+02
-
-[1] 3.00E+07
-
-5.00E+04
 
 3
-→ Sb-126 [6]
 3
-→ Sb-127 [6]
+ Sb-125
 3
-→ Sb-128S [6]
+ Sb-126 [6]
+3
+ Sb-127 [6]
+3
+ Sb-128S [6]
 10
 10
 10
@@ -10385,21 +10403,18 @@ ec, β+ / ph
 10
 3
 3
-1000 → Sb-124 [6]
-10 → Te-125m
+1000  Sb-124 [6]
+10  Te-125m
 3
 3
-→ Sb-126 [6]
+ Sb-126 [6]
 3
-→ Te-127, Te127m
-3
-3
-3
-→ Te-129, Te129m
+ Te-127, Te127m
 3
 3
-→ Te-131, Te131m
-30 → Sb-116 [6]
+3
+ Te-129, Te129m
+3
 
 92
 
@@ -10425,10 +10440,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -10466,6 +10481,15 @@ Instabiles Tochternuklid
 
 13
 
+23.03 min
+
+ / ph
+
+8.30E-11
+
+1.00E-10
+
+Te-116
 Te-119m
 Te-121
 Te-121m
@@ -10479,6 +10503,7 @@ Te-129m
 Te-131
 Te-131m
 
+2.49 h
 4.70 d
 19.16 d
 154 d
@@ -10492,18 +10517,81 @@ Te-131m
 25.0 min
 30 h
 
-ec, β+ / ph
+ec,  / ph
+ec,  / ph
+
+1.70E-10
+
+ Te-131, Te131m
+ Sb-116 [6]
+
 ec / ph
 it, ec / ph
 ec / ph
 it / ph
 it / ph
-β− / ph
-it, β− / ph
-β− / ph
-it, β− / ph
-β− / ph
-β−, it / ph
+ / ph
+it,  / ph
+ / ph
+it,  / ph
+ / ph
+, it / ph
+
+Te-132
+Te-133
+Te-133m
+
+3.204 d
+12.5 min
+55.4 min
+
+Te-134
+I-120
+I-120m
+I-121
+I-123
+I-124
+I-125
+
+41.8 min
+81.6 min
+53 min
+2.12 h
+13.27 h
+4.1760 d
+59.400 d
+
+Sb-131
+
+93
+
+7
+
+8
+
+9
+
+0.278
+
+1000
+
+1.7
+
+1.E+01
+
+[1] 6.00E+07
+
+1.00E+05
+
+3
+
+1.70E-10
+
+0.033
+
+8
+
+0.2
 
 4.40E-10
 3.60E-09
@@ -10528,71 +10616,6 @@ it, β− / ph
 3.00E-09
 8.70E-11
 1.90E-09
-
-Te-132
-Te-133
-Te-133m
-
-3.204 d
-12.5 min
-55.4 min
-
-β− / ph
-β− / ph
-β−, it / ph
-
-3.00E-09
-4.40E-11
-1.90E-10
-
-Te-134
-I-120
-I-120m
-I-121
-I-123
-I-124
-I-125
-I-126
-I-128
-I-129
-
-41.8 min
-81.6 min
-53 min
-2.12 h
-13.27 h
-4.1760 d
-59.400 d
-12.93 d
-24.99 min
-1.57 E7 a
-
-β− / ph
-1.10E-10
-ec, β+ / ph
-1.90E-10
-ec, β+ / ph
-1.40E-10
-ec, β+ / ph
-3.90E-11
-ec / ph
-1.10E-10
-ec, β+ / ph
-6.30E-09
-ec / ph
-7.30E-09
-ec, β+, β− / ph 1.40E-08
-β−, ec, β+ / ph 2.20E-11
-β− / ph
-5.10E-08
-
-93
-
-7
-
-8
-
-9
 
 0.104
 0.043
@@ -10630,6 +10653,7 @@ ec, β+, β− / ph 1.40E-08
 2
 1.5
 
+1.E+02
 1.E+00
 1.E+01
 1.E+00
@@ -10643,6 +10667,7 @@ ec, β+, β− / ph 1.40E-08
 1.E+02
 1.E+01
 
+[1] 3.00E+07
 8.00E+06
 1.00E+07
 1.00E+06
@@ -10656,6 +10681,7 @@ ec, β+, β− / ph 1.40E-08
 8.00E+07
 [2] 3.00E+06
 
+5.00E+04
 1.00E+04
 2.00E+04
 2.00E+03
@@ -10669,6 +10695,7 @@ ec, β+, β− / ph 1.40E-08
 1.00E+05
 5.00E+03
 
+30
 300
 100
 10
@@ -10681,6 +10708,14 @@ ec, β+, β− / ph 1.40E-08
 3
 3
 3
+
+ / ph
+ / ph
+, it / ph
+
+3.00E-09
+4.40E-11
+1.90E-10
 
 3.70E-09
 7.20E-11
@@ -10714,6 +10749,22 @@ ec, β+, β− / ph 1.40E-08
 3
 3
 
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+ec / ph
+
+1.10E-10
+1.90E-10
+1.40E-10
+3.90E-11
+1.10E-10
+6.30E-09
+7.30E-09
+
 1.10E-10
 3.40E-10
 2.10E-10
@@ -10721,9 +10772,6 @@ ec, β+, β− / ph 1.40E-08
 2.10E-10
 1.30E-08
 1.50E-08
-2.90E-08
-4.60E-11
-1.10E-07
 
 0.142
 1.155
@@ -10732,9 +10780,6 @@ ec, β+, β− / ph 1.40E-08
 0.043
 0.170
 0.033
-0.078
-0.016
-0.016
 
 2000
 800
@@ -10743,9 +10788,6 @@ ec, β+, β− / ph 1.40E-08
 400
 300
 4
-700
-1000
-100
 
 1.7
 1.5
@@ -10754,9 +10796,6 @@ ec, β+, β− / ph 1.40E-08
 0.3
 0.5
 <0.1
-0.7
-1.5
-0.3
 
 1.E+01
 1.E+01
@@ -10765,9 +10804,6 @@ ec, β+, β− / ph 1.40E-08
 1.E+02
 1.E+01
 1.E+02
-1.E+01
-1.E+02
-1.E-02
 
 [1] 5.00E+07
 [1] 3.00E+07
@@ -10776,9 +10812,6 @@ ec, β+, β− / ph 1.40E-08
 5.00E+07
 8.00E+05
 7.00E+05
-4.00E+05
-[1] 2.00E+08
-1.00E+05
 
 8.00E+04
 4.00E+04
@@ -10787,9 +10820,6 @@ ec, β+, β− / ph 1.40E-08
 8.00E+04
 1.00E+03
 1.00E+03
-6.00E+02
-4.00E+05
-2.00E+02
 
 3
 3
@@ -10798,25 +10828,20 @@ ec, β+, β− / ph 1.40E-08
 30
 10
 10
-10
-3
-3
 
-→ Te-121 [6]
-→ Te-123
-→ Te-127
-→ I-129
-→ Te-129
-→ I-131
-→ I-131, Te131
-→ I-132 [6]
-→ I-133
-→ I-133, Te133
-→ I-134 [6]
-→ Te-121
-→ Te-123
-
-→ Xe-129
+ Te-121 [6]
+ Te-123
+ Te-127
+ I-129
+ Te-129
+ I-131
+ I-131, Te131
+ I-132 [6]
+ I-133
+ I-133, Te133
+ I-134 [6]
+ Te-121
+ Te-123
 
 814.501
 
@@ -10881,30 +10906,46 @@ Instabiles Tochternuklid
 
 13
 
+I-126
+I-128
+I-129
 I-130
 I-131
 I-132
 I-132m
 I-133
 
+12.93 d
+24.99 min
+1.57 E7 a
 12.36 h
 8.02070 d
 2.295 h
 1.387 h
 20.8 h
 
-β− / ph
-β− / ph
-β− / ph
-it, β− / ph
-β− / ph
-
+ec, ,  / ph 1.40E-08
+, ec,  / ph 2.20E-11
+ / ph
+5.10E-08
+ / ph
 9.60E-10
+
+ / ph
 1.10E-08
+
+ / ph
 2.00E-10
+
+it,  / ph
 1.10E-10
+
+ / ph
 2.10E-09
 
+2.90E-08
+4.60E-11
+1.10E-07
 2.00E-09
 2.20E-08
 2.90E-10
@@ -10917,30 +10958,8 @@ I-135
 52.5 min
 6.57 h
 
-β− / ph
-β− / ph
-
-7.90E-11
-4.60E-10
-
-Xe-122 / I-122
-Xe-123
-Xe-125
-Xe-127
-Xe-129m
-Xe-131m
-Xe-133
-Xe-133m
-Xe-135
-Xe-135m
-Xe-137
-Xe-138
-Cs-125
-Cs-127
-Cs-129
-Cs-130
-Cs-131
-Cs-132
+ / ph
+ / ph
 
 20.1 h
 2.08 h
@@ -10957,34 +10976,48 @@ Cs-132
 45 min
 6.25 h
 32.06 h
-29.21 min
-9.689 d
-6.479 d
 
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-it / ph
-it / ph
-β− / ph
-it / ph
-β− / ph
-it, β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-2.30E-11
-ec, β+ / ph
-4.00E-11
-ec, β+ / ph
-8.10E-11
-ec, β+, β− / ph 1.50E-11
-ec / ph
-4.50E-11
-ec, β+, β− / ph 3.80E-10
+ec,  / ph
+ec,  / ph
+ec,  / ph
+
+Xe-122 / I-122
+Xe-123
+Xe-125
+Xe-127
+Xe-129m
+Xe-131m
+Xe-133
+Xe-133m
+Xe-135
+Xe-135m
+Xe-137
+Xe-138
+Cs-125
+Cs-127
+Cs-129
 
 94
+
+ec / ph
+it / ph
+it / ph
+ / ph
+it / ph
+ / ph
+it,  / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+
+7.90E-11
+4.60E-10
+
+2.30E-11
+4.00E-11
+8.10E-11
 
 7
 
@@ -10992,18 +11025,27 @@ ec, β+, β− / ph 3.80E-10
 
 9
 
+0.078
+0.016
+0.016
 0.325
 0.062
 0.338
 0.055
 0.093
 
+700
+1000
+100
 1000
 1000
 1000
 300
 1000
 
+0.7
+1.5
+0.3
 1.6
 1.4
 1.7
@@ -11011,23 +11053,35 @@ ec, β+, β− / ph 3.80E-10
 1.6
 
 1.E+01
+1.E+02
+1.E-02
+1.E+01
 1.E+01
 1.E+01
 1.E+02
 1.E+01
 
+4.00E+05
+[1] 2.00E+08
+1.00E+05
 5.00E+06
 5.00E+05
 [1] 3.00E+07
 5.00E+07
 2.00E+06
 
+6.00E+02
+4.00E+05
+2.00E+02
 9.00E+03
 8.00E+02
 4.00E+04
 8.00E+04
 4.00E+03
 
+10
+3
+3
 3
 3
 3
@@ -11061,9 +11115,6 @@ ec, β+, β− / ph 3.80E-10
 3.50E-11
 2.40E-11
 6.00E-11
-2.80E-11
-5.80E-11
-5.00E-10
 
 0.284
 0.107
@@ -11080,9 +11131,6 @@ ec, β+, β− / ph 3.80E-10
 0.114
 0.079
 0.063
-0.087
-0.016
-0.119
 
 800
 800
@@ -11099,9 +11147,6 @@ ec, β+, β− / ph 3.80E-10
 500
 100
 30
-500
-2
-50
 
 1.3
 0.9
@@ -11118,15 +11163,9 @@ ec, β+, β− / ph 3.80E-10
 0.7
 0.2
 <0.1
-0.8
-<0.1
-0.1
 
 1.E+01
 1.E+02
-1.E+01
-1.E+02
-1.E+03
 1.E+01
 
 7.00E+07
@@ -11144,9 +11183,6 @@ ec, β+, β− / ph 3.80E-10
 [1] 2.00E+08
 1.00E+08
 6.00E+07
-[1] 3.00E+08
-[1] 1.00E+08
-1.00E+07
 
 7.00E+04
 1.00E+05
@@ -11163,27 +11199,22 @@ ec, β+, β− / ph 3.80E-10
 4.00E+05
 2.00E+05
 1.00E+05
-6.00E+05
-2.00E+05
-2.00E+04
 
-→ Xe-131m
-→ I-132 [6]
-→ Xe-133, Xe133m
-→ Xe-135, Xe135m
-→ I-123
-→ I-125
+ Xe-129
+ Xe-131m
+ I-132 [6]
+ Xe-133, Xe133m
+ Xe-135, Xe135m
+ I-123
+ I-125
 
-→ Xe-133
-→ Cs-135
-→ Cs-135
-→ Cs-138 [6]
-10 → Xe-125
-30 → Xe-127
+ Xe-133
+ Cs-135
+ Cs-135
+ Cs-138 [6]
+10  Xe-125
+30  Xe-127
 1000
-10
-1000
-100
 
 814.501
 
@@ -11207,10 +11238,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -11232,8 +11263,6 @@ Instabiles Tochternuklid
 
 2
 
-3
-
 4
 
 5
@@ -11248,90 +11277,9 @@ Instabiles Tochternuklid
 
 13
 
-β−, ec / ph
-it / ph
-β−
-it / ph
-β− / ph
-β−, it / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-it / ph
-ec / ph
-it, ec / ph
-it / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-ec, β− / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-
-9.60E-09
-2.60E-11
-9.90E-10
-2.40E-11
-1.90E-09
-6.70E-09
-4.60E-11
-1.20E-10
-1.30E-09
-3.50E-10
-6.40E-12
-1.80E-09
-2.80E-10
-2.30E-10
-5.50E-11
-1.60E-09
-3.50E-11
-2.70E-11
-3.60E-11
-2.80E-10
-2.50E-11
-1.00E-08
-1.80E-07
-1.50E-09
-2.20E-10
-1.50E-10
-3.30E-11
-
-1.90E-08
-2.00E-11
-2.00E-09
-1.90E-11
-3.00E-09
-1.30E-08
-9.20E-11
-2.60E-10
-2.70E-09
-4.50E-10
-4.90E-12
-1.00E-09
-5.50E-10
-4.50E-10
-1.20E-10
-2.50E-09
-7.00E-11
-3.50E-11
-3.50E-11
-3.90E-10
-3.00E-11
-8.10E-11
-1.10E-09
-2.00E-09
-3.60E-10
-1.80E-10
-5.60E-11
-
+6.00E+05
+2.00E+05
+2.00E+04
 9.00E+02
 3.00E+05
 8.00E+03
@@ -11356,45 +11304,46 @@ ec, β− / ph
 8.00E+02
 5.00E+01
 6.00E+03
-4.00E+04
-6.00E+04
-3.00E+05
 
-3
-3
-→ Cs-134 [6]
 10
-30 → Cs-135
-3
-3
-3
-3
-3
-10 → Cs-131
-10 → Ba-131
+1000
 100
 3
-→ Ba-133
+3
+ Cs-134 [6]
+10
+30  Cs-135
 3
 3
 3
-→ La-140 [6]
 3
-→ La-141
 3
-→ La-142 [6]
-10 → Ba-131
+10  Cs-131
+10  Ba-131
+100
+3
+ Ba-133
+3
+3
+3
+ La-140 [6]
+3
+ La-141
+3
+ La-142 [6]
+10  Ba-131
 10
 1000
 1000
 10
 3
-3
-→ Ce-141
-3
-3
-→ Ce-143
 
+Cs-130
+29.21 min
+Cs-131
+9.689 d
+Cs-132
+6.479 d
 Cs-134
 2.0648 a
 Cs-134m
@@ -11440,15 +11389,111 @@ La-138
 1.02 E11 a
 La-140
 1.6781 d
-La-141
-3.92 h
-La-142
-91.1 min
-La-143
-14.2 min
 
 95
 
+3
+
+ec, ,  / ph 1.50E-11
+ec / ph
+4.50E-11
+ec, ,  / ph 3.80E-10
+
+ , ec / ph
+9.60E-09
+it / ph
+2.60E-11
+
+
+9.90E-10
+it / ph
+2.40E-11
+
+ / ph
+1.90E-09
+
+ , it / ph
+6.70E-09
+
+ / ph
+4.60E-11
+
+ec,  / ph
+1.20E-10
+
+ec,  / ph
+1.30E-09
+ec / ph
+3.50E-10
+it / ph
+6.40E-12
+ec / ph
+1.80E-09
+it, ec / ph
+2.80E-10
+it / ph
+2.30E-10
+
+ / ph
+5.50E-11
+
+ / ph
+1.60E-09
+
+ / ph
+3.50E-11
+
+ / ph
+2.70E-11
+
+ec,  / ph
+3.60E-11
+
+ec,  / ph
+2.80E-10
+
+ec,  / ph
+2.50E-11
+ec / ph
+1.00E-08
+
+ec,  / ph
+1.80E-07
+
+ / ph
+1.50E-09
+
+2.80E-11
+5.80E-11
+5.00E-10
+1.90E-08
+2.00E-11
+2.00E-09
+1.90E-11
+3.00E-09
+1.30E-08
+9.20E-11
+2.60E-10
+2.70E-09
+4.50E-10
+4.90E-12
+1.00E-09
+5.50E-10
+4.50E-10
+1.20E-10
+2.50E-09
+7.00E-11
+3.50E-11
+3.50E-11
+3.90E-10
+3.00E-11
+8.10E-11
+1.10E-09
+2.00E-09
+
+0.087
+0.016
+0.119
 0.236
 0.009
 0.000
@@ -11473,9 +11518,6 @@ La-143
 0.014
 0.185
 0.332
-0.016
-0.490
-0.219
 
 7
 
@@ -11483,6 +11525,9 @@ La-143
 
 9
 
+500
+2
+50
 1000
 1000
 600
@@ -11507,10 +11552,10 @@ La-143
 2
 400
 1000
-1000
-1000
-1000
 
+0.8
+<0.1
+0.1
 1.1
 1.5
 0.7
@@ -11535,10 +11580,10 @@ La-143
 <0.1
 0.4
 1.8
-1.6
-1.8
-1.6
 
+1.E+02
+1.E+03
+1.E+01
 1.E-01
 1.E+03
 1.E+02
@@ -11563,10 +11608,10 @@ La-143
 1.E+02
 1.E-01
 1.E+00
-1.E+02
-1.E+01
-1.E+02
 
+[1] 3.00E+08
+[1] 1.00E+08
+1.00E+07
 5.00E+05
 2.00E+08
 5.00E+06
@@ -11591,9 +11636,6 @@ La-143
 5.00E+05
 3.00E+04
 3.00E+06
-[1] 2.00E+07
-[1] 3.00E+07
-[1] 2.00E+08
 
 814.501
 
@@ -11658,30 +11700,134 @@ Instabiles Tochternuklid
 
 13
 
-Ce-134 / La -134
-Ce-135
-Ce-137
-Ce-137m
-
+3.92 h
+91.1 min
+14.2 min
 3.16 d
 17.7 h
 9.0 h
 34.4 h
 
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
 it, ec / ph
 
+2.20E-10
+1.50E-10
+3.30E-11
 1.60E-09
 7.60E-10
 1.90E-11
 5.90E-10
 
+3.60E-10
+1.80E-10
+5.60E-11
 2.50E-09
 7.90E-10
 2.50E-11
 5.40E-10
+
+ec / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+, ec / ph
+it / ph
+
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+ec, , it / ph
+
+1.40E-09
+3.10E-09
+1.00E-09
+2.90E-08
+2.50E-11
+3.50E-11
+1.30E-10
+3.00E-11
+7.40E-10
+9.40E-12
+2.20E-09
+3.00E-11
+2.60E-10
+3.00E-11
+8.90E-11
+3.80E-10
+1.70E-11
+2.50E-10
+
+2.60E-10
+7.10E-10
+1.10E-09
+5.20E-09
+3.30E-11
+4.00E-11
+1.30E-10
+3.10E-11
+1.30E-09
+1.70E-11
+1.20E-09
+5.00E-11
+3.90E-10
+3.30E-11
+9.90E-11
+6.40E-10
+2.00E-11
+2.50E-10
+
+3
+ Ce-141
+3
+3
+ Ce-143
+10
+3
+ La-135
+1000  La-137
+3
+ Ce-137, La137
+10
+3
+3
+ Pr-143
+10  Pr-144
+3
+10  Ce-137
+10
+100  Ce-139
+3
+1000  Pr-142
+3
+3
+3
+3
+ Nd-147
+30  Pr-136 [6]
+3
+10  Pr-139
+10  Pr-139, Nd139
+
+La-141
+La-142
+La-143
+Ce-134 / La -134
+Ce-135
+Ce-137
+Ce-137m
 
 Ce-139
 137.641 d
@@ -11718,91 +11864,7 @@ Nd-139
 Nd-139m
 5.50 h
 
-ec / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-β−, ec / ph
-it / ph
-β−
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-ec, β+, it / ph
-
-1.40E-09
-3.10E-09
-1.00E-09
-2.90E-08
-2.50E-11
-3.50E-11
-1.30E-10
-3.00E-11
-7.40E-10
-9.40E-12
-2.20E-09
-3.00E-11
-2.60E-10
-3.00E-11
-8.90E-11
-3.80E-10
-1.70E-11
-2.50E-10
-
-Nd-140
-Nd-141
-Nd-147
-
-ec / ph
-ec, β+ / ph
-β− / ph
-
-8.80E-12
-2.10E-09
-
-10
-3
-→ La-135
-1000 → La-137
-3
-→ Ce-137, La137
-10
-3
-3
-→ Pr-143
-10 → Pr-144
-3
-10 → Ce-137
-10
-100 → Ce-139
-3
-1000 → Pr-142
-3
-3
-3
-3
-→ Nd-147
-30 → Pr-136 [6]
-3
-10 → Pr-139
-10 → Pr-139, Nd139
-100
-100
-3
-→ Pm-147
-
 96
-
-3.37 d
-2.49 h
-10.98 d
 
 7
 
@@ -11810,54 +11872,53 @@ ec, β+ / ph
 
 9
 
+0.016
+0.490
+0.219
 0.149
 0.271
 0.016
 0.016
 
+1000
+1000
+1000
 600
 2000
 10
 2000
 
+1.6
+1.8
+1.6
 1
 1.8
 <0.1
 1.6
 
+1.E+02
+1.E+01
+1.E+02
 1.E+03
 1.E+01
 1.E+03
 1.E+02
 
+[1] 2.00E+07
+[1] 3.00E+07
+[1] 2.00E+08
 [2] 3.00E+06
 7.00E+06
 3.00E+08
 [2] 8.00E+06
 
+4.00E+04
+6.00E+04
+3.00E+05
 5.00E+03
 1.00E+04
 4.00E+05
 1.00E+04
-
-2.60E-10
-7.10E-10
-1.10E-09
-5.20E-09
-3.30E-11
-4.00E-11
-1.30E-10
-3.10E-11
-1.30E-09
-1.70E-11
-1.20E-09
-5.00E-11
-3.90E-10
-3.30E-11
-9.90E-11
-6.40E-10
-2.00E-11
-2.50E-10
 
 0.036
 0.014
@@ -11973,30 +12034,6 @@ ec, β+ / ph
 5.00E+05
 3.00E+04
 
-8.30E-12
-1.10E-09
-
-0.021
-0.027
-
-50
-1000
-
-0.1
-1.5
-
-1.E+04
-1.E+02
-1.E+02
-
-[2] 3.00E+06
-[1] 6.00E+08
-2.00E+06
-
-4.00E+03
-9.00E+05
-4.00E+03
-
 814.501
 
 Strahlenschutzverordnung
@@ -12019,10 +12056,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -12060,22 +12097,35 @@ Instabiles Tochternuklid
 
 13
 
+Nd-140
+Nd-141
+Nd-147
 Nd-149
 Nd-151
 Pm-141
 
+3.37 d
+2.49 h
+10.98 d
 1.728 h
 12.44 min
 20.90 min
 
-β− / ph
-β− / ph
-ec, β+ / ph
+ec / ph
+ec,  / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
 
+8.80E-12
+2.10E-09
 1.30E-10
 2.90E-11
 2.50E-11
 
+8.30E-12
+1.10E-09
 1.20E-10
 3.00E-11
 3.60E-11
@@ -12109,15 +12159,15 @@ Sm-141m
 ec / ph
 ec / ph
 ec, α / ph
-ec, β− / ph
-β−
-β− / ph
-β−, it / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+, it / ph
+ec,  / ph
+
+ / ph
+, it / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec, , it / ph
 
 9.60E-10
 5.40E-09
@@ -12131,11 +12181,6 @@ ec, β+, it / ph
 6.40E-10
 2.70E-11
 5.60E-11
-
-→ Pm-149
-→ Pm-151
-→ Nd-141, Nd141m
-
 1.10E-10
 1.10E-09
 6.70E-06
@@ -12143,11 +12188,8 @@ ec, β+, it / ph
 2.60E-09
 6.80E-10
 2.80E-11
-2.80E-10
-7.30E-10
-1.20E-09
 
-Sm-142 / Pm-142 72.49 min ec, β+ / ph
+Sm-142 / Pm-142 72.49 min ec,  / ph
 Sm-145
 340 d
 ec / ph
@@ -12158,22 +12200,13 @@ Sm-147
 1.060 E11 a α
 Sm-151
 90 a
-β−
+
 Sm-153
 46.50 h
-β− / ph
+ / ph
 Sm-155
 22.3 min
-β− / ph
-Sm-156
-9.4 h
-β− / ph
-Eu-145
-5.93 d
-ec, β+ / ph
-Eu-146
-4.61 d
-ec, β+ / ph
+ / ph
 
 97
 
@@ -12183,30 +12216,48 @@ ec, β+ / ph
 
 9
 
+0.021
+0.027
 0.063
 0.137
 0.137
 
+50
+1000
 2000
 1000
 500
 
+0.1
+1.5
 1.8
 1.7
 0.9
 
+1.E+04
+1.E+02
+1.E+02
 1.E+02
 1.E+01
 1.E+01
 
+[2] 3.00E+06
+[1] 6.00E+08
+2.00E+06
 [1] 4.00E+07
 [1] 2.00E+08
 [1] 2.00E+08
 
+4.00E+03
+9.00E+05
+4.00E+03
 6.00E+04
 3.00E+05
 3.00E+05
 
+100
+100
+3
 3
 3
 10
@@ -12309,9 +12360,6 @@ ec, β+ / ph
 9.80E-11
 7.40E-10
 2.90E-11
-2.50E-10
-7.50E-10
-1.30E-09
 
 0.752
 0.026
@@ -12320,9 +12368,6 @@ ec, β+ / ph
 <0.001
 0.016
 0.019
-0.022
-0.217
-0.375
 
 800
 20
@@ -12331,9 +12376,6 @@ ec, β+ / ph
 <1
 1000
 1000
-1000
-60
-100
 
 1.5
 <0.1
@@ -12342,9 +12384,6 @@ ec, β+ / ph
 <0.1
 1.6
 1.6
-1.4
-0.2
-0.3
 
 1.E+02
 1.E+02
@@ -12353,9 +12392,6 @@ ec, β+ / ph
 1.E+03
 1.E+02
 1.E+02
-1.E+02
-1.E+00
-1.E+00
 
 [1] 5.00E+07
 5.00E+06
@@ -12364,9 +12400,6 @@ ec, β+ / ph
 2.00E+06
 7.00E+06
 [1] 2.00E+08
-2.00E+07
-7.00E+06
-4.00E+06
 
 8.00E+04
 8.00E+03
@@ -12375,38 +12408,36 @@ ec, β+ / ph
 3.00E+03
 1.00E+04
 3.00E+05
-3.00E+04
-1.00E+04
-7.00E+03
 
 1000
 100
 1000
-10 → Sm-146
-10 → Sm-147
+10  Sm-146
+10  Sm-147
 3
 3
-→ Sm-148
+ Sm-148
 3
 3
 3
-→ Sm-151
-10 → Pm-141 [6]
+ Sm-151
+10  Pm-141 [6]
 3
-→ Pm-141,
+ Pm-141,
 Sm-141
 3
-1000 → Pm-145
+1000  Pm-145
 3
 3
 1000
 3
 3
-→ Eu-155
-3
-→ Eu-156 [6]
-30 → Sm-145
-30 → Sm-146
+ Eu-155
+
+ Pm-147
+ Pm-149
+ Pm-151
+ Nd-141, Nd141m
 
 814.501
 
@@ -12463,12 +12494,29 @@ Instabiles Tochternuklid
 
 6
 
+Sm-156
+Eu-145
+Eu-146
 Eu-147
 
+9.4 h
+5.93 d
+4.61 d
 24.1 d
 
-ec, β+, α / ph 1.00E-09
+ / ph
+ec,  / ph
+ec,  / ph
+ec, ,  / ph
 
+2.80E-10
+7.30E-10
+1.20E-09
+1.00E-09
+
+2.50E-10
+7.50E-10
+1.30E-09
 4.40E-10
 
 Eu-148
@@ -12492,7 +12540,6 @@ Gd-152
 Gd-153
 Gd-159
 Tb-147
-Tb-149
 
 54.5 d
 93.1 d
@@ -12515,83 +12562,57 @@ Tb-149
 240.4 d
 18.479 h
 1.64 h
-4.118 h
 
-ec, β+, α / ph 2.30E-09
+ec, ,  / ph 2.30E-09
 ec / ph
 2.30E-10
-ec, β+ / ph
+ec,  / ph
 3.40E-08
-β−, ec, β+ / ph 2.80E-10
-ec, β+, β− / ph 2.70E-08
-β−, ec, β+ / ph 3.20E-10
-β−, ec / ph
+
+
+ , ec,  / ph 2.80E-10
+
+
+ec,  ,  / ph 2.70E-08
+, ec,  / ph 3.20E-10
+, ec / ph
 3.50E-08
-β− / ph
+ / ph
 4.70E-09
-β− / ph
+
+ / ph
 3.00E-09
-β− / ph
+
+ / ph
 4.40E-10
-β− / ph
+
+ / ph
 7.50E-11
-ec, β+ / ph
+
+ec,  / ph
 3.50E-11
 ec / ph
 5.20E-09
-ec, β+ / ph
+
+ec,  / ph
 5.90E-10
-α
+
 3.00E-05
-ec, β+ / ph
+
+ec,  / ph
 7.90E-10
-ec, αα / ph
+ec,  / ph
 9.30E-10
-α
+
 2.20E-05
 ec / ph
 2.50E-09
-β− / ph
+
+ / ph
 3.90E-10
-ec, β+ / ph
+
+ec,  / ph
 1.20E-10
-ec, β+, α / ph 3.10E-09
-
-Tb-150
-
-3.48 h
-
-ec, β+, α / ph 1.80E-10
-
-98
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-0.085
-
-300
-
-0.3
-
-1.E+01
-
-5.00E+06
-
-8.00E+03
-
-30
 
 1.30E-09
 1.00E-10
@@ -12614,7 +12635,57 @@ ec, β+, α / ph 1.80E-10
 2.70E-10
 4.90E-10
 1.60E-10
-2.50E-10
+
+98
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+0.022
+0.217
+0.375
+0.085
+
+1000
+60
+100
+300
+
+1.4
+0.2
+0.3
+0.3
+
+1.E+02
+1.E+00
+1.E+00
+1.E+01
+
+2.00E+07
+7.00E+06
+4.00E+06
+5.00E+06
+
+3.00E+04
+1.00E+04
+7.00E+03
+8.00E+03
+
+3
+30
+30
+30
 
 0.327
 0.018
@@ -12637,7 +12708,6 @@ ec, β+, α / ph 1.80E-10
 0.029
 0.010
 0.356
-0.241
 
 70
 20
@@ -12659,7 +12729,6 @@ ec, β+, α / ph 1.80E-10
 <1
 30
 1000
-400
 400
 
 0.2
@@ -12683,7 +12752,6 @@ ec, β+, α / ph 1.80E-10
 0.1
 1.5
 0.8
-0.6
 
 1.E+00
 1.E+01
@@ -12706,7 +12774,6 @@ ec, β+, α / ph 1.80E-10
 1.E+01
 1.E+02
 1.E+01
-1.E-01
 
 2.00E+06
 2.00E+07
@@ -12729,7 +12796,6 @@ ec, β+, α / ph 1.80E-10
 2.00E+06
 1.00E+07
 [1] 4.00E+07
-2.00E+06
 
 4.00E+03
 4.00E+04
@@ -12752,50 +12818,36 @@ ec, β+, α / ph 1.80E-10
 3.00E+03
 2.00E+04
 7.00E+04
-3.00E+03
 
-→ Sm-147,
+ Eu-156 [6]
+ Sm-145
+ Sm-146
+ Sm-147,
 Pm-143
-→ Pm-144
-
-2.50E-10
-
-0.346
-
-400
-
-0.8
-
-1.E+01
-
-[1] 3.00E+07
-
-5.00E+04
+ Pm-144
 
 30
 1000
 30
 3
-10 → Gd-152
+10  Gd-152
 3
-→ Gd-152
+ Gd-152
 3
 30
 3
 3
 3
-10 → Eu-145 [6]
-10 → Eu-146 [6]
-10 → Eu-147
+10  Eu-145 [6]
+10  Eu-146 [6]
+10  Eu-147
 3
-10 → Eu-149
-30 → Sm-147
+10  Eu-149
+30  Sm-147
 3
 100
 3
-10 → Gd-147 [6]
-10 → Gd-149, Eu145
-10
+10  Gd-147 [6]
 
 814.501
 
@@ -12819,10 +12871,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -12852,41 +12904,22 @@ Instabiles Tochternuklid
 
 6
 
-13
+4.118 h
 
-Tb-151
+ec, ,  / ph
 
+3.10E-09
+
+2.50E-10
+
+3.48 h
 17.609 h
 
-ec, β+, α / ph 3.30E-10
+ec, ,  / ph
+ec, ,  / ph
 
-3.40E-10
-
-Tb-153
-Tb-154
-Tb-155
-Tb-156
-Tb-156m
-Tb-156n
-Tb-157
-Tb-158
-Tb-160
-Tb-161
-Dy-155
-Dy-157
-Dy-159
-Dy-165
-Dy-166
-Ho-155
-Ho-157
-Ho-159
-Ho-161
-Ho-162
-Ho-162m
-Ho-164
-Ho-164m
-Ho-166
-Ho-166m
+1.80E-10
+3.30E-10
 
 2.34 d
 21.5 h
@@ -12910,35 +12943,145 @@ Ho-166m
 15.0 min
 67.0 min
 29 min
-38.0 min
-26.80 h
-1.20 E3 a
 
-ec, β+ / ph
-ec, β+ / ph
+ec,  / ph
+ec,  / ph
+
+2.40E-10
+6.00E-10
 ec / ph
+2.50E-10
 ec / ph
+1.40E-09
 it / ph
+2.30E-10
 it / ph
+1.30E-10
 ec / ph
-ec, β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
+7.90E-10
+
+ec,  / ph
+3.00E-08
+
+ / ph
+5.40E-09
+
+ / ph
+1.20E-09
+
+ec,  / ph
+1.20E-10
 ec / ph
+5.50E-11
 ec / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
+2.50E-10
+
+ / ph
+8.70E-11
+
+ / ph
+1.80E-09
+
+ec,  / ph
+3.20E-11
+
+ec,  / ph
+7.60E-12
+
+ec,  / ph
+1.00E-11
 ec / ph
-ec, β+ / ph
-it, ec, β+ / ph
-ec, β− / ph
-it / ph
-β− / ph
-β− / ph
+1.00E-11
+
+ec,  / ph
+4.50E-12
+
+it, ec,  / ph 3.30E-11
+
+ec,  / ph
+1.30E-11
+
+Tb-149
+Tb-150
+Tb-151
+Tb-153
+Tb-154
+Tb-155
+Tb-156
+Tb-156m
+Tb-156n
+Tb-157
+Tb-158
+Tb-160
+Tb-161
+Dy-155
+Dy-157
+Dy-159
+Dy-165
+Dy-166
+Ho-155
+Ho-157
+Ho-159
+Ho-161
+Ho-162
+Ho-162m
+Ho-164
+
+99
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+0.241
+
+400
+
+0.6
+
+1.E-01
+
+2.00E+06
+
+3.00E+03
+
+10
+
+2.50E-10
+3.40E-10
+
+0.346
+0.147
+
+400
+400
+
+0.8
+0.6
+
+1.E+01
+1.E+01
+
+[1] 3.00E+07
+2.00E+07
+
+5.00E+04
+3.00E+04
+
+10
+10
+
+ Gd-149, Eu145
 
 2.50E-10
 6.50E-10
@@ -12962,63 +13105,6 @@ it / ph
 3.30E-12
 2.60E-11
 9.50E-12
-1.60E-11
-1.40E-09
-2.00E-09
-
-99
-
-2.40E-10
-6.00E-10
-2.50E-10
-1.40E-09
-2.30E-10
-1.30E-10
-7.90E-10
-3.00E-08
-5.40E-09
-1.20E-09
-1.20E-10
-5.50E-11
-2.50E-10
-8.70E-11
-1.80E-09
-3.20E-11
-7.60E-12
-1.00E-11
-1.00E-11
-4.50E-12
-3.30E-11
-1.30E-11
-1.60E-11
-8.30E-10
-7.80E-08
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-0.147
-
-400
-
-0.6
-
-1.E+01
-
-2.00E+07
-
-3.00E+04
-
-10
 
 0.045
 0.313
@@ -13042,9 +13128,6 @@ it / ph
 0.032
 0.094
 0.009
-0.014
-0.005
-0.268
 
 100
 400
@@ -13068,9 +13151,6 @@ it / ph
 70
 300
 600
-20
-1000
-800
 
 0.1
 0.6
@@ -13094,9 +13174,6 @@ it / ph
 0.2
 0.3
 0.7
-<0.1
-1.7
-0.9
 
 1.E+01
 1.E+01
@@ -13120,9 +13197,6 @@ it / ph
 1.E+02
 1.E+01
 1.E+03
-1.E+03
-1.E+02
-1.E-01
 
 2.00E+07
 [1] 8.00E+06
@@ -13146,9 +13220,6 @@ it / ph
 [1] 1.00E+09
 [1] 2.00E+08
 [1] 4.00E+08
-[1] 3.00E+08
-6.00E+06
-6.00E+04
 
 3.00E+04
 1.00E+04
@@ -13172,36 +13243,30 @@ it / ph
 2.00E+06
 3.00E+05
 6.00E+05
-5.00E+05
-1.00E+04
-1.00E+02
 
-→ Gd-151, Eu147
-100 → Gd-153
+ Gd-151, Eu147
+100  Gd-153
 10
 30
 10
 1000
-10 → Tb-156 [6]
+10  Tb-156 [6]
 1000
 10
 3
 3
-100 → Tb-155
-100 → Tb-157
+100  Tb-155
+100  Tb-157
 1000
 3
 3
-→ Ho-166
-10 → Dy-155
-30 → Dy-157
-30 → Dy-159
+ Ho-166
+10  Dy-155
+30  Dy-157
+30  Dy-159
 1000
 30
-30 → Ho-162
-10
-1000 → Ho-164
-3
+30  Ho-162
 10
 
 814.501
@@ -13273,6 +13338,9 @@ Instabiles Tochternuklid
 
 13
 
+Ho-164m
+Ho-166
+Ho-166m
 Ho-167
 Er-161
 Er-165
@@ -13297,10 +13365,10 @@ Yb-178
 Lu-169
 Lu-170
 Lu-171
-Lu-172
-Lu-173
-Lu-174
 
+38.0 min
+26.80 h
+1.20 E3 a
 3.1 h
 3.21 h
 10.36 h
@@ -13325,38 +13393,38 @@ Lu-174
 34.06 h
 2.012 d
 8.24 d
-6.70 d
-1.37 a
-3.31 a
 
-β− / ph
-ec, β+
+it / ph
+ / ph
+ / ph
+ / ph
+ec, 
 ec
-β−
-β−
-β−
-ec, β+ / ph
-ec, β+ / ph
+
+
+
+ec,  / ph
+ec,  / ph
 ec / ph
-β−, ec / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
+, ec / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
 ec / ph
-ec, β+ / ph
+ec,  / ph
 ec / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
 
+1.60E-11
+8.30E-10
+7.80E-08
 1.00E-10
 8.50E-11
 1.40E-11
@@ -13381,10 +13449,10 @@ ec, β+ / ph
 4.90E-10
 9.50E-10
 9.30E-10
-1.80E-09
-1.50E-09
-2.90E-09
 
+1.60E-11
+1.40E-09
+2.00E-09
 8.30E-11
 8.00E-11
 1.90E-11
@@ -13409,10 +13477,10 @@ ec, β+ / ph
 4.60E-10
 9.90E-10
 6.70E-10
-1.30E-09
-2.60E-10
-2.70E-10
 
+0.014
+0.005
+0.268
 0.061
 0.139
 0.011
@@ -13437,10 +13505,10 @@ ec, β+ / ph
 0.154
 0.281
 0.115
-0.283
-0.028
-0.024
 
+20
+1000
+800
 1000
 400
 7
@@ -13465,10 +13533,10 @@ ec, β+ / ph
 100
 60
 30
-300
-30
-10
 
+<0.1
+1.7
+0.9
 1.4
 0.4
 <0.1
@@ -13493,10 +13561,10 @@ ec, β+ / ph
 0.2
 0.3
 0.1
-0.5
-0.1
-<0.1
 
+1.E+03
+1.E+02
+1.E-01
 1.E+02
 1.E+01
 1.E+03
@@ -13521,10 +13589,10 @@ ec, β+ / ph
 1.E+01
 1.E+01
 1.E+01
-1.E+00
-1.E+00
-1.E+00
 
+5.00E+05
+1.00E+04
+1.00E+02
 8.00E+04
 1.00E+05
 6.00E+05
@@ -13549,17 +13617,17 @@ ec, β+ / ph
 2.00E+04
 9.00E+03
 9.00E+03
-5.00E+03
-6.00E+03
-3.00E+03
 
+1000  Ho-164
 3
-10 → Ho-161
+10
+3
+10  Ho-161
 1000
 10
 3
-→ Tm-171
-10 → Tm-172
+ Tm-171
+10  Tm-172
 10
 10
 3
@@ -13568,25 +13636,25 @@ ec, β+ / ph
 3
 3
 3
-→ Yb-175
-100 → Tm-162 [6]
-100 → Tm-166 [6]
-10 → Tm-167
+ Yb-175
+100  Tm-162 [6]
+100  Tm-166 [6]
+10  Tm-167
 10
 3
 3
-→ Lu-177
+ Lu-177
 3
-→ Lu-178
-30 → Yb-169
+ Lu-178
+30  Yb-169
 30
 100
-10
-100
-1000
 
 100
 
+[1] 3.00E+08
+6.00E+06
+6.00E+04
 [1] 5.00E+07
 [1] 6.00E+07
 [1] 4.00E+08
@@ -13611,9 +13679,6 @@ ec, β+ / ph
 [1] 1.00E+07
 [1] 5.00E+06
 5.00E+06
-3.00E+06
-3.00E+06
-2.00E+06
 
 814.501
 
@@ -13637,10 +13702,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -13678,6 +13743,9 @@ Instabiles Tochternuklid
 
 13
 
+Lu-172
+Lu-173
+Lu-174
 Lu-174m
 Lu-176
 Lu-176m
@@ -13698,6 +13766,9 @@ Hf-181
 Hf-182
 Hf-182m
 
+6.70 d
+1.37 a
+3.31 a
 142 d
 3.85 E10 a
 3.635 h
@@ -13718,26 +13789,32 @@ Hf-182m
 9E6 a
 61.5 min
 
+ec,  / ph
+ec / ph
+ec,  / ph
 it, ec / ph
-β− / ph
-β−, ec / ph
-β− / ph
-β−, it / ph
-β− / ph
-β− / ph
-β− / ph
+ / ph
+, ec / ph
+ / ph
+, it / ph
+ / ph
+ / ph
+ / ph
 ec / ph
 ec / ph
-ec, β+ / ph
+ec,  / ph
 ec / ph
 it / ph
 it / ph
 it / ph
-it, β− / ph
-β− / ph
-β− / ph
-β−, it / ph
+it,  / ph
+ / ph
+ / ph
+, it / ph
 
+1.80E-09
+1.50E-09
+2.90E-09
 2.60E-09
 4.60E-08
 1.60E-10
@@ -13758,6 +13835,9 @@ it, β− / ph
 3.60E-07
 7.10E-11
 
+1.30E-09
+2.60E-10
+2.70E-10
 5.30E-10
 1.80E-09
 1.70E-10
@@ -13778,47 +13858,63 @@ it, β− / ph
 3.00E-09
 4.20E-11
 
-→ Lu-174
-
 Hf-183
 Hf-184
 Ta-172
 Ta-173
-Ta-174
-Ta-175
-Ta-176
 
 1.067 h
 4.12 h
 36.8 min
 3.14 h
-1.14 h
-10.5 h
-8.09 h
 
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
 
 8.30E-11
 4.50E-10
 5.70E-11
 1.60E-10
-6.60E-11
-2.00E-10
-3.30E-10
 
 7.30E-11
 5.20E-10
 5.30E-11
 1.90E-10
-5.70E-11
-2.10E-10
-3.10E-10
+
+10
+100
+1000
+300  Lu-174
+3
+3
+3
+3
+ Lu-177
+3
+3
+3
+30  Lu-170 [6]
+100  Lu-172 [6]
+30  Lu-173
+30
+1
+3
+3
+3
+3
+10  Ta-182 [6]
+3
+ Ta-182 [6],
+Hf-182
+3
+ Ta-183
+3
+ Ta-184
+3
+ Hf-172 [6]
+10  Hf-173
 
 101
 
@@ -13828,6 +13924,9 @@ ec, β+ / ph
 
 9
 
+0.283
+0.028
+0.024
 0.015
 0.081
 0.003
@@ -13848,6 +13947,9 @@ ec, β+ / ph
 0.039
 0.150
 
+300
+30
+10
 30
 2000
 1000
@@ -13868,6 +13970,9 @@ ec, β+ / ph
 500
 1000
 
+0.5
+0.1
+<0.1
 <0.1
 2.3
 1.8
@@ -13888,6 +13993,9 @@ ec, β+ / ph
 0.6
 1.8
 
+1.E+00
+1.E+00
+1.E+00
 1.E+01
 1.E-01
 1.E+03
@@ -13908,6 +14016,9 @@ ec, β+ / ph
 1.E-01
 1.E+01
 
+3.00E+06
+3.00E+06
+2.00E+06
 2.00E+06
 1.00E+05
 3.00E+07
@@ -13928,6 +14039,9 @@ ec, β+ / ph
 [2] 1.00E+04
 [1] 7.00E+07
 
+5.00E+03
+6.00E+03
+3.00E+03
 3.00E+03
 2.00E+02
 5.00E+04
@@ -13948,55 +14062,23 @@ ec, β+ / ph
 2.00E+01
 1.00E+05
 
-300
-3
-3
-3
-3
-3
-3
-3
-30
-100
-30
-30
-1
-3
-3
-3
-3
-10
-3
-
 0.116
 0.043
 0.244
 0.098
-0.106
-0.137
-0.280
 
 1000
 2000
 700
 500
-700
-200
-100
 
 1.6
 2.2
 1.5
 0.7
-1.2
-0.3
-0.5
 
 1.E+01
 1.E+02
-1.E+01
-1.E+01
-1.E+01
 1.E+01
 1.E+01
 
@@ -14004,41 +14086,11 @@ ec, β+ / ph
 [1] 1.00E+07
 [1] 9.00E+07
 [1] 3.00E+07
-[1] 8.00E+07
-[1] 3.00E+07
-2.00E+07
 
 1.00E+05
 2.00E+04
 1.00E+05
 5.00E+04
-1.00E+05
-4.00E+04
-3.00E+04
-
-3
-3
-3
-10
-3
-30
-10
-
-→ Lu-177
-
-→ Lu-170 [6]
-→ Lu-172 [6]
-→ Lu-173
-
-→ Ta-182 [6]
-→ Ta-182 [6],
-Hf-182
-→ Ta-183
-→ Ta-184
-→ Hf-172 [6]
-→ Hf-173
-→ Hf-174
-→ Hf-175
 
 814.501
 
@@ -14103,18 +14155,28 @@ Instabiles Tochternuklid
 
 13
 
-Ta-177
-Ta-178
-
+1.14 h
+10.5 h
+8.09 h
 56.56 h
 9.31 min
 
-ec / ph
-ec, β+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
 
+6.60E-11
+2.00E-10
+3.30E-10
 1.30E-10
 
+5.70E-11
+2.10E-10
+3.10E-10
 1.10E-10
+
+ Hf-174
+ Hf-175
 
 Ta-178m
 2.36 h
@@ -14157,16 +14219,10 @@ Re-178
 13.2 min
 Re-181
 19.9 h
-Re-182
-64.0 h
-Re-182m
-12.7 h
-Re-183
-70.0 d
 
 ec / ph
 ec / ph
-ec, β− / ph
+ec,  / ph
 
 1.10E-10
 2.90E-10
@@ -14189,8 +14245,6 @@ ec, β− / ph
 2.20E-11
 2.40E-11
 3.70E-10
-1.70E-09
-3.00E-10
 
 7.80E-11
 6.50E-11
@@ -14213,29 +14267,33 @@ ec, β− / ph
 2.20E-11
 2.50E-11
 4.20E-10
-1.40E-09
-2.70E-10
+
+Ta-174
+Ta-175
+Ta-176
+Ta-177
+Ta-178
 
 102
 
-β− / ph
+ec / ph
+ec,  / ph
+
+ / ph
 it / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
 ec / ph
 ec / ph
 ec / ph
-β−
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-ec / ph
+
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
 
 7
 
@@ -14243,23 +14301,44 @@ ec / ph
 
 9
 
+0.106
+0.137
+0.280
 0.015
 0.021
 
+700
+200
+100
 100
 10
 
+1.2
+0.3
+0.5
 0.2
 0.2
 
+1.E+01
+1.E+01
+1.E+01
 1.E+02
 1.E+01
 
+[1] 8.00E+07
+[1] 3.00E+07
+2.00E+07
 [1] 4.00E+07
 [1]
 
+1.00E+05
+4.00E+04
+3.00E+04
 6.00E+04
 
+3
+30
+10
 30
 30
 
@@ -14284,8 +14363,6 @@ ec / ph
 0.100
 0.256
 0.124
-0.177
-0.282
 
 700
 6
@@ -14308,8 +14385,6 @@ ec / ph
 300
 700
 500
-80
-900
 
 1.2
 <0.1
@@ -14332,8 +14407,6 @@ ec / ph
 0.8
 1.6
 0.6
-0.6
-1.7
 
 1.E+01
 1.E+01
@@ -14353,9 +14426,6 @@ ec / ph
 1.E+01
 1.E+01
 1.E+01
-1.E+01
-1.E+01
-1.E+00
 1.E+01
 1.E+01
 
@@ -14380,9 +14450,6 @@ ec / ph
 [1] 2.00E+08
 [1] 2.00E+08
 1.00E+07
-3.00E+06
-2.00E+07
-3.00E+06
 
 8.00E+04
 3.00E+04
@@ -14405,9 +14472,6 @@ ec / ph
 4.00E+05
 3.00E+05
 2.00E+04
-5.00E+03
-3.00E+04
-5.00E+03
 
 3
 1000
@@ -14415,28 +14479,25 @@ ec / ph
 10
 3
 3
-→ Ta-182 [6]
+ Ta-182 [6]
 3
 3
 3
-→ W-185
+ W-185
 3
-100 → Ta-176 [6]
-10 → Ta-177
+100  Ta-176 [6]
+10  Ta-177
 30
-1000 → Ta-179
+1000  Ta-179
 1000
 3
 3
-→ Re-187
-10 → Re-188
-10 → W-177 [6]
+ Re-187
+10  Re-188
+10  W-177 [6]
 3
-→ W-178
-10 → W-181
-10
-3
-300
+ W-178
+10  W-181
 
 814.501
 
@@ -14460,10 +14521,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -14493,12 +14554,6 @@ Instabiles Tochternuklid
 
 6
 
-7
-
-8
-
-9
-
 10
 
 11
@@ -14507,6 +14562,9 @@ Instabiles Tochternuklid
 
 13
 
+Re-182
+Re-182m
+Re-183
 Re-184
 Re-184m
 Re-186
@@ -14531,10 +14589,10 @@ Ir-186
 Ir-186m
 Ir-187
 Ir-188
-Ir-189
-Ir-190
-Ir-190m
 
+64.0 h
+12.7 h
+70.0 d
 38.0 d
 169 d
 3.7183 d
@@ -14559,37 +14617,40 @@ Ir-190m
 1.92 h
 10.5 h
 41.5 h
-13.2 d
-11.78 d
-1.120 h
 
-ec, β+ / ph
+ec / ph
+ec,  / ph
+ec / ph
+ec,  / ph
 it, ec / ph
-β−, ec / ph
+, ec / ph
 it / ph
-β−
-β− / ph
+
+ / ph
 it / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
 ec / ph
 ec / ph
 it / ph
-β− / ph
+ / ph
 it / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+, it / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-ec / ph
-it / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec, , it / ph
+ec,  / ph
+ec,  / ph
+
+1.70E-09
+3.00E-10
+
+1.40E-09
+2.70E-10
 
 1.80E-09
 4.80E-09
@@ -14615,9 +14676,6 @@ it / ph
 7.10E-11
 1.20E-10
 6.20E-10
-4.60E-10
-2.50E-09
-1.10E-11
 
 1.00E-09
 1.50E-09
@@ -14643,9 +14701,81 @@ it / ph
 6.10E-11
 1.20E-10
 6.30E-10
-2.40E-10
-1.20E-09
-8.00E-12
+
+5.00E+03
+3.00E+04
+5.00E+03
+5.00E+03
+2.00E+03
+7.00E+03
+1.00E+03
+2.00E+06
+1.00E+04
+4.00E+05
+1.00E+04
+3.00E+05
+8.00E+04
+2.00E+04
+6.00E+03
+1.00E+06
+6.00E+03
+6.00E+04
+1.00E+04
+2.00E+02
+2.00E+05
+4.00E+04
+3.00E+04
+2.00E+04
+1.00E+05
+7.00E+04
+1.00E+04
+
+10
+3
+300
+10
+10  Re-184 [6]
+3
+100  Re-186
+1000
+3
+30  Re-188
+3
+ Os-189m
+10
+10  Re-181 [6]
+30  Re-182-1 [6]
+100
+1000
+10
+100  Os-191
+3
+100  Ir-194
+3
+ Os-182
+3
+10  Os-185 [6]
+10
+10
+100
+10
+
+103
+
+7
+
+8
+
+9
+
+0.177
+0.282
+
+80
+900
+
+0.6
+1.7
 
 0.138
 0.063
@@ -14671,9 +14801,6 @@ it / ph
 0.152
 0.059
 0.223
-0.016
-0.228
-<0.001
 
 300
 300
@@ -14699,9 +14826,6 @@ it / ph
 900
 100
 500
-50
-800
-5
 
 0.6
 0.8
@@ -14727,10 +14851,10 @@ it / ph
 0.9
 0.1
 0.5
-0.1
-1.3
-<0.1
 
+1.E+00
+1.E+01
+1.E+01
 1.E+00
 1.E-01
 1.E+03
@@ -14755,70 +14879,10 @@ it / ph
 1.E+01
 1.E+02
 1.E+01
-1.E+02
-1.E+00
-1.E+04
 
-5.00E+03
-2.00E+03
-7.00E+03
-1.00E+03
-2.00E+06
-1.00E+04
-4.00E+05
-1.00E+04
-3.00E+05
-8.00E+04
-2.00E+04
-6.00E+03
-1.00E+06
-6.00E+03
-6.00E+04
-1.00E+04
-2.00E+02
-2.00E+05
-4.00E+04
-3.00E+04
-2.00E+04
-1.00E+05
-7.00E+04
-1.00E+04
-2.00E+04
-3.00E+03
-8.00E+05
-
-10
-10 → Re-184 [6]
-3
-100 → Re-186
-1000
-3
-30 → Re-188
-3
-→ Os-189m
-10
-10 → Re-181 [6]
-30 → Re-182-1 [6]
-100
-1000
-10
-100 → Os-191
-3
-100 → Ir-194
-3
-→ Os-182
-3
-10 → Os-185 [6]
-10
-10
-100
-10
-100
-3
-1000 → Ir-190 [6]
-
-103
-
+3.00E+06
+2.00E+07
+3.00E+06
 3.00E+06
 1.00E+06
 4.00E+06
@@ -14843,9 +14907,6 @@ it / ph
 [1] 7.00E+07
 4.00E+07
 [1] 8.00E+06
-[2] 1.00E+07
-[2] 2.00E+06
-[1] 5.00E+08
 
 814.501
 
@@ -14916,6 +14977,9 @@ Instabiles Tochternuklid
 
 13
 
+Ir-189
+Ir-190
+Ir-190m
 Ir-190n
 Ir-192
 Ir-192n
@@ -14926,6 +14990,9 @@ Ir-195
 Ir-195m
 Pt-186
 
+13.2 d
+11.78 d
+1.120 h
 3.087 h
 73.827 d
 241 a
@@ -14936,16 +15003,22 @@ Pt-186
 3.8 h
 2.08 h
 
+ec / ph
+ec / ph
+it / ph
 ec, it / ph
-β−, ec / ph
+, ec / ph
 it / ph
 it / ph
-β− / ph
-β− / ph
-β− / ph
-β−, it / ph
-ec, α / ph
+ / ph
+ / ph
+ / ph
+, it / ph
+ec,  / ph
 
+4.60E-10
+2.50E-09
+1.10E-11
 1.40E-10
 4.90E-09
 1.90E-08
@@ -14956,6 +15029,9 @@ ec, α / ph
 2.40E-10
 6.60E-11
 
+2.40E-10
+1.20E-09
+8.00E-12
 1.20E-10
 1.40E-09
 3.10E-10
@@ -14966,14 +15042,23 @@ ec, α / ph
 2.10E-10
 9.30E-11
 
+0.016
+0.228
+<0.001
 0.247
 0.131
 0.025
 
+50
+800
+5
 900
 2000
 2
 
+0.1
+1.3
+<0.1
 0.9
 1.6
 <0.1
@@ -14996,6 +15081,9 @@ ec, α / ph
 2.6
 0.1
 
+1.E+02
+1.E+00
+1.E+04
 1.E+01
 1.E+00
 1.E+02
@@ -15006,6 +15094,9 @@ ec, α / ph
 1.E+02
 1.E+01
 
+[2] 1.00E+07
+[2] 2.00E+06
+[1] 5.00E+08
 [1] 4.00E+07
 1.00E+06
 [1] 3.00E+05
@@ -15016,6 +15107,9 @@ ec, α / ph
 [1] 2.00E+07
 [1] 8.00E+07
 
+2.00E+04
+3.00E+03
+8.00E+05
 6.00E+04
 2.00E+03
 4.00E+02
@@ -15040,9 +15134,6 @@ Pt-200
 Au-193
 Au-194
 Au-195
-Au-196
-Au-198
-Au-198m
 
 10.2 d
 10.87 h
@@ -15058,27 +15149,21 @@ Au-198m
 17.65 h
 38.02 h
 186.098 d
-6.183 d
-2.69517 d
-2.27 d
 
-ec, α / ph
-ec, β+ / ph
-α
+ec,  / ph
+ec,  / ph
+
 ec / ph
 ec / ph
 it / ph
 it / ph
-β− / ph
-it, β− / ph
-β− / ph
-β− / ph
+ / ph
+it,  / ph
+ / ph
+ / ph
 ec / ph
-ec, β+ / ph
+ec,  / ph
 ec / ph
-ec, β− / ph
-β− / ph
-it / ph
 
 6.30E-10
 7.30E-11
@@ -15155,21 +15240,6 @@ it / ph
 0.2
 0.2
 
-1.10E-09
-2.00E-09
-
-1.00E-09
-1.30E-09
-
-0.065
-0.094
-
-1000
-3000
-
-1.6
-3.9
-
 1.E+01
 1.E+02
 1.E+00
@@ -15182,9 +15252,6 @@ it / ph
 1.E+02
 1.E+02
 1.E+02
-1.E+01
-1.E+01
-1.E+01
 1.E+01
 1.E+01
 
@@ -15202,9 +15269,6 @@ it / ph
 3.00E+07
 1.00E+07
 4.00E+06
-1.00E+07
-5.00E+06
-3.00E+06
 
 1.00E+04
 1.00E+05
@@ -15220,43 +15284,39 @@ it / ph
 5.00E+04
 2.00E+04
 7.00E+03
-2.00E+04
-8.00E+03
-4.00E+03
 
-10 → Ir-190
+100
 3
-1000 → Ir-192 [6]
+1000  Ir-190 [6]
+10  Ir-190
+3
+1000  Ir-192 [6]
 1000
 3
 3
 3
 3
-→ Ir-195
-100 → Ir-186-1 [6],
+ Ir-195
+100  Ir-186-1 [6],
 Os-182
-10 → Ir-188 [6]
-30 → Ir-189
+10  Ir-188 [6]
+30  Ir-189
 30
 30
 1000
 3
-→ Pt-193
+ Pt-193
 3
 3
 3
-→ Pt-197
+ Pt-197
 3
-→ Au-199
+ Au-199
 3
-→ Au-200
-10 → Pt-193
+ Au-200
+10  Pt-193
 30
 30
-1000
-3
-1
-→ Au-198
 
 104
 
@@ -15282,10 +15342,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -15329,6 +15389,9 @@ Instabiles Tochternuklid
 
 13
 
+Au-196
+Au-198
+Au-198m
 Au-199
 Au-200
 Au-200m
@@ -15339,6 +15402,9 @@ Hg-194
 Hg-195
 Hg-195m
 
+6.183 d
+2.69517 d
+2.27 d
 3.139 d
 48.4 min
 18.7 h
@@ -15349,26 +15415,38 @@ Hg-195m
 10.53 h
 41.6 h
 
-β− / ph
-β− / ph
-β−, it / ph
-β− / ph
-ec, β+ / ph
-ec, β+, it / ph
-ec / ph
-ec, β+ / ph
-it, ec, β+ / ph
+ec,  / ph
+ / ph
 
+1.10E-09
+it / ph
+2.00E-09
+
+ / ph
 7.60E-10
+
+ / ph
 5.60E-11
+
+ , it / ph
 1.00E-09
+
+ / ph
 2.90E-11
+
+ec,  / ph
 1.00E-10
-3.80E-10
+
+ec,  , it / ph 3.80E-10
+ec / ph
 1.90E-08
+ec,  / ph
 9.20E-11
-6.50E-10
+
+it, ec,  / ph 6.50E-10
 
+1.00E-09
+1.30E-09
 4.40E-10
 6.80E-11
 1.10E-09
@@ -15379,6 +15457,8 @@ it, ec, β+ / ph
 9.70E-11
 5.60E-10
 
+0.065
+0.094
 0.015
 0.044
 0.323
@@ -15389,6 +15469,8 @@ it, ec, β+ / ph
 0.034
 0.037
 
+1000
+3000
 2000
 1000
 2000
@@ -15399,6 +15481,8 @@ it, ec, β+ / ph
 60
 1000
 
+1.6
+3.9
 1.5
 1.6
 2.1
@@ -15409,6 +15493,9 @@ it, ec, β+ / ph
 0.1
 1.3
 
+1.E+01
+1.E+01
+1.E+01
 1.E+02
 1.E+02
 1.E+01
@@ -15419,6 +15506,9 @@ it, ec, β+ / ph
 1.E+02
 1.E+02
 
+1.00E+07
+5.00E+06
+3.00E+06
 7.00E+06
 [1] 9.00E+07
 [1] 5.00E+06
@@ -15429,6 +15519,9 @@ it, ec, β+ / ph
 5.00E+07
 [2] 8.00E+06
 
+2.00E+04
+8.00E+03
+4.00E+03
 1.00E+04
 1.00E+05
 8.00E+03
@@ -15438,16 +15531,6 @@ it, ec, β+ / ph
 4.00E+02
 9.00E+04
 1.00E+04
-
-3
-3
-3
-3
-3
-10
-3
-100
-3
 
 Hg-197
 Hg-197m
@@ -15463,9 +15546,6 @@ Tl-199
 Tl-200
 Tl-201
 Tl-202
-Tl-204
-Tl-209
-Pb-195m
 
 64.94 h
 23.8 h
@@ -15481,43 +15561,21 @@ Pb-195m
 26.1 h
 72.912 h
 12.23 d
-3.78 a
-2.161 min
-15 min
 
 ec / ph
 it, ec / ph
 it / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+, it / ph
-ec, β+ / ph
-ec, β+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec, , it / ph
+ec,  / ph
+ec,  / ph
 ec / ph
 ec / ph
-β−, ec / ph
-β− / ph
-ec, β+ / ph
-
-2.80E-10
-6.60E-10
-5.20E-11
-1.90E-09
-8.90E-12
-3.60E-11
-3.00E-11
-2.70E-11
-1.20E-10
-7.30E-11
-3.70E-11
-2.50E-10
-7.60E-11
-3.10E-10
-6.20E-10
 
 2.30E-10
 4.70E-10
@@ -15533,95 +15591,6 @@ ec, β+ / ph
 2.00E-10
 9.50E-11
 4.50E-10
-1.30E-09
-
-0.1
-2.7
-2.3
-0.9
-0.1
-1.3
-0.3
-0.3
-0.2
-1.5
-0.5
-0.2
-0.2
-0.1
-1.4
-1.9
-1.9
-
-2.00E+07
-8.00E+06
-[1] 1.00E+08
-3.00E+06
-[1] 6.00E+08
-[1] 1.00E+08
-[1] 2.00E+08
-[1] 2.00E+08
-[1] 4.00E+07
-[1] 7.00E+07
-1.00E+08
-2.00E+07
-7.00E+07
-2.00E+07
-8.00E+06
-
-3.00E+04
-1.00E+04
-2.00E+05
-4.00E+03
-9.00E+05
-2.00E+05
-3.00E+05
-3.00E+05
-7.00E+04
-1.00E+05
-2.00E+05
-3.00E+04
-1.00E+05
-3.00E+04
-1.00E+04
-
-2.90E-11
-
-20
-3000
-2000
-800
-90
-700
-200
-300
-100
-2000
-600
-100
-100
-60
-1000
-1000
-600
-
-1.E+02
-1.E+02
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-1.E+02
-1.E+01
-1.E+00
-
-3.00E-11
 
 0.014
 0.017
@@ -15637,52 +15606,133 @@ ec, β+ / ph
 0.198
 0.018
 0.077
-<0.001
-0.296
-0.254
 
+20
+3000
+2000
+800
+90
+700
+200
+300
+100
+2000
+600
+100
+100
+60
+
+0.1
+2.7
+2.3
+0.9
+0.1
+1.3
+0.3
+0.3
+0.2
+1.5
+0.5
+0.2
+0.2
+0.1
+
+1.E+02
+1.E+02
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+1.E+02
 1.E+01
 
+2.00E+07
+8.00E+06
+[1] 1.00E+08
+3.00E+06
+[1] 6.00E+08
+[1] 1.00E+08
 [1] 2.00E+08
+[1] 2.00E+08
+[1] 4.00E+07
+[1] 7.00E+07
+1.00E+08
+2.00E+07
+7.00E+07
+2.00E+07
 
+3.00E+04
+1.00E+04
+2.00E+05
+4.00E+03
+9.00E+05
+2.00E+05
 3.00E+05
+3.00E+05
+7.00E+04
+1.00E+05
+2.00E+05
+3.00E+04
+1.00E+05
+3.00E+04
 
+1000
+3
+1
+ Au-198
+3
+3
+3
+ Au-200
+3
+3
+ Au-193
+10  Hg-193
+3
+ Au-194 [6]
+100  Au-195
+3
+ Hg-195, Au195
 100
 3
+ Hg-197
 3
 10
-100
+100  Hg-194
 3
-30
-30
+ Hg-194
+30  Hg-195
+30  Hg-197
 30
 3
+ Tl-198 [6]
 10
 30
 30
 100
-3
-3
-3
 
 105
 
-→ Au-200
-→ Au-193
-→ Hg-193
-→ Au-194 [6]
-→ Au-195
-→ Hg-195, Au195
-→ Hg-197
-→ Hg-194
-→ Hg-194
-→ Hg-195
-→ Hg-197
-→ Tl-198 [6]
-
-→ Pb-204
-→ Pb-209
-→ Tl-195 [6]
+2.80E-10
+6.60E-10
+5.20E-11
+1.90E-09
+8.90E-12
+3.60E-11
+3.00E-11
+2.70E-11
+1.20E-10
+7.30E-11
+3.70E-11
+2.50E-10
+7.60E-11
+3.10E-10
 
 814.501
 
@@ -15739,6 +15789,12 @@ Instabiles Tochternuklid
 
 6
 
+7
+
+8
+
+9
+
 10
 
 11
@@ -15747,6 +15803,9 @@ Instabiles Tochternuklid
 
 13
 
+Tl-204
+Tl-209
+Pb-195m
 Pb-198
 Pb-199
 Pb-200
@@ -15754,6 +15813,9 @@ Pb-201
 Pb-202
 Pb-202m
 
+3.78 a
+2.161 min
+15 min
 2.4 h
 90 min
 21.5 h
@@ -15761,13 +15823,49 @@ Pb-202m
 5.25 E4 a
 3.53 h
 
-ec / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-ec, α / ph
-it, ec / ph
+, ec / ph
+ / ph
+ec,  / ph
 
+6.20E-10
+
+1.30E-09
+
+1.4
+1.9
+1.9
+0.6
+0.3
+1
+0.3
+<0.1
+1
+
+8.00E+06
+
+1.00E+04
+
+2.90E-11
+1.00E-10
+5.40E-11
+4.00E-10
+1.60E-10
+8.70E-09
+1.30E-10
+
+1000
+1000
+600
+600
+200
+1000
+300
+4
+900
+
+1.E+00
+
+3.00E-11
 8.70E-11
 4.80E-11
 2.60E-10
@@ -15775,12 +15873,49 @@ it, ec / ph
 1.40E-08
 1.20E-10
 
-1.00E-10
-5.40E-11
-4.00E-10
-1.60E-10
-8.70E-09
-1.30E-10
+<0.001
+0.296
+0.254
+0.073
+0.218
+0.037
+0.120
+0.001
+0.310
+
+1.E+01
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E-01
+1.E+01
+
+[1] 2.00E+08
+[1] 6.00E+07
+[1] 1.00E+08
+2.00E+07
+4.00E+07
+[2] 4.00E+05
+[1] 4.00E+07
+
+3.00E+05
+1.00E+05
+2.00E+05
+3.00E+04
+7.00E+04
+6.00E+02
+7.00E+04
+
+3
+3
+3
+10
+30
+10
+30
+30
+10
 
 Pb-203
 Pb-205
@@ -15799,8 +15934,6 @@ Bi-207
 Bi-208
 Bi-210
 Bi-210m
-Bi-212 / Po-212,
-Tl-208
 
 51.873 h
 1.53 E7 a
@@ -15819,26 +15952,24 @@ Tl-208
 3.68 E5 a
 5.013 d
 3.04 E6 a
-60.55 min
 
 ec / ph
 ec / ph
-β−
-β−, α / ph
-β−, α / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
+
+,  / ph
+,  / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
 ec / ph
-β−, α
-α / ph
-β−, α / ph
+, 
+ / ph
 
 1.60E-10
 4.10E-10
@@ -15854,74 +15985,6 @@ ec / ph
 1.00E-09
 2.10E-09
 3.20E-09
-
-→ Tl-198 [6]
-→ Tl-199
-→ Tl-200 [6]
-→ Tl-201
-→ Tl-202
-→ Pb-202, Tl202
-
-6.00E-08
-2.10E-06
-3.90E-08
-
-106
-
-7
-
-8
-
-9
-
-0.073
-0.218
-0.037
-0.120
-0.001
-0.310
-
-600
-200
-1000
-300
-4
-900
-
-0.6
-0.3
-1
-0.3
-<0.1
-1
-
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E-01
-1.E+01
-
-[1] 6.00E+07
-[1] 1.00E+08
-2.00E+07
-4.00E+07
-[2] 4.00E+05
-[1] 4.00E+07
-
-1.00E+05
-2.00E+05
-3.00E+04
-7.00E+04
-6.00E+02
-7.00E+04
-
-10
-30
-10
-30
-30
-10
 
 2.40E-10
 2.80E-10
@@ -15983,21 +16046,20 @@ ec / ph
 1
 0.3
 
+6.00E-08
+2.10E-06
+
 1.30E-09
 1.50E-08
-2.60E-10
 
 <0.001
 0.042
-0.180
 
 1000
 500
-1000
 
 1.6
 0.4
-1.7
 
 1.E+01
 1.E+01
@@ -16016,7 +16078,6 @@ ec / ph
 1.E-02
 1.E+03
 1.E-01
-1.E+01
 
 3.00E+07
 1.00E+07
@@ -16035,7 +16096,6 @@ ec / ph
 1.00E+06
 8.00E+04
 [2] 2.00E+03
-[1] 1.00E+05
 
 5.00E+04
 2.00E+04
@@ -16054,29 +16114,46 @@ ec / ph
 2.00E+03
 1.00E+02
 4.00E+00
-2.00E+02
+
+ Pb-204
+ Pb-209
+ Tl-195 [6]
+ Tl-198 [6]
+ Tl-199
+ Tl-200 [6]
+ Tl-201
+ Tl-202
+ Pb-202, Tl202
 
 10
 1000
 3
-0.3 → Bi-210
+0.3  Bi-210
 3
 3
-→ Bi-212 [6]
+ Bi-212 [6]
 3
-→ Bi-214 [6]
-10 → Pb-200
-10 → Pb-201 [6]
-10 → Pb-202
-10 → Pb-203
-30 → Pb-205
+ Bi-214 [6]
+10  Pb-200
+10  Pb-201 [6]
+10  Pb-202
+10  Pb-203
+30  Pb-205
 10
 30
 300
 3
-→ Po-210
-10 → Tl-206
-3
+ Po-210
+10  Tl-206
+
+106
+
+ec / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+ec,  / ph
+it, ec / ph
 
 814.501
 
@@ -16100,10 +16177,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -16141,23 +16218,23 @@ Instabiles Tochternuklid
 
 13
 
-Bi-213 / Po-213,
-Tl-209
-Bi-214
+60.55 min
+
+,  / ph
+
+3.90E-08
+
+2.60E-10
 
 45.59 min
 
-β−, α / ph
+,  / ph
 
 4.10E-08
 
-2.00E-10
-
 19.9 min
 
-β−, α / ph
-
-2.10E-08
+,  / ph
 
 Po-203
 Po-205
@@ -16165,8 +16242,8 @@ Po-205
 36.7 min
 1.66 h
 
-ec, β+, α / ph 6.10E-11
-ec, β+, α / ph 8.90E-11
+ec, ,  / ph
+ec, ,  / ph
 
 Po-206
 Po-207
@@ -16182,19 +16259,19 @@ At-207
 138.376 d
 1.80 h
 
-ec, α / ph
-ec, β+, α / ph 1.50E-10
-α, ec
-α, ec / ph
-α
+ec,  / ph
+ec, ,  / ph 1.50E-10
+, ec
+, ec / ph
+
 2.20E-06
-ec, β+, α / ph 1.90E-09
+ec, ,  / ph 1.90E-09
 
 At-211
 
 7.214 h
 
-ec, α / ph
+ec,  / ph
 
 Rn-220
 
@@ -16202,11 +16279,39 @@ Rn-220
 
 Rn-222
 
+Bi-212 / Po-212,
+Tl-208
+Bi-213 / Po-213,
+Tl-209
+Bi-214
+
+Fr-222
+Fr-223
+Ra-223
+
+107
+
 7
 
 8
 
 9
+
+0.180
+
+1000
+
+1.7
+
+1.E+01
+
+[1] 1.00E+05
+
+2.00E+02
+
+3
+
+2.00E-10
 
 0.027
 
@@ -16221,6 +16326,8 @@ Rn-222
 2.00E+02
 
 3
+
+2.10E-08
 
 1.10E-10
 
@@ -16237,6 +16344,9 @@ Rn-222
 4.00E+02
 
 3
+
+6.10E-11
+8.90E-11
 
 5.20E-11
 5.90E-11
@@ -16326,7 +16436,7 @@ Rn-222
 
 30
 
-α / ph
+ / ph
 
 <0.001
 
@@ -16336,7 +16446,7 @@ Rn-222
 
 3.8235 d
 
-α / ph
+ / ph
 
 <0.001
 
@@ -16344,25 +16454,12 @@ Rn-222
 
 <0.1
 
-Fr-222
-Fr-223
-Ra-223
-
 14.2 min
 22.00 min
 11.43 d
 
-β− / ph
-β−, α / ph
-α / ph
-
-2.10E-08
-1.30E-09
-5.70E-06
-
-7.10E-10
-2.30E-09
-1.00E-07
+ / ph
+,  / ph
 
 0.001
 0.017
@@ -16392,68 +16489,38 @@ Ra-223
 3
 3
 
-Ra-224
-Ra-225
-
-3.66 d
-14.9 d
-
-α / ph
-β− / ph
-
-2.40E-06
-4.80E-06
-
-6.50E-08
-9.50E-08
-
-0.002
-0.007
-
-30
-1000
-
-<0.1
-0.9
-
-1.E+00
-1.E+01
-
-[2] 2.00E+03
-1.00E+03
-
-3.00E+00
-2.00E+00
-
-3
-3
-
-107
+ / ph
 
 1.10E-07
 
-→ Po-214→
+2.10E-08
+1.30E-09
+5.70E-06
+
+7.10E-10
+2.30E-09
+1.00E-07
+
+ Po-214
 Pb-210
-→ Bi-203 [6]
-→ Bi-205 [6],
+ Bi-203 [6]
+ Bi-205 [6],
 Pb-201
-→ Bi-206 [6]
-→ Bi-207 [6]
-→ Bi-208
-→ Pb-205
-→ Po-207 [6],
+ Bi-206 [6]
+ Bi-207 [6]
+ Bi-208
+ Pb-205
+ Po-207 [6],
 Bi-203
-→ Po-211, Bi207 [6]
-→ Po-216→
+ Po-211, Bi207 [6]
+ Po-216
 Pb-212
-→ Po-218→
+ Po-218
 Pb-214
-→ Ra-222 etc.
-→ Ra-223
-→ Rn-219→
-Po-215→ Pb211
-→ Rn-220 etc.
-→ Ac-225
+ Ra-222 etc.
+ Ra-223
+ Rn-219
+Po-215 Pb211
 
 814.501
 
@@ -16524,6 +16591,10 @@ Instabiles Tochternuklid
 
 13
 
+Ra-224
+3.66 d
+Ra-225
+14.9 d
 Ra-226
 1600 a
 Ra-226 (+ Töchter)
@@ -16534,10 +16605,16 @@ Ra-228
 Ac-224
 2.78 h
 
-α / ph
+ / ph
+ / ph
+ / ph
 
+2.40E-06
+4.80E-06
 2.20E-06
 
+6.50E-08
+9.50E-08
 2.80E-07
 
 2.10E-10
@@ -16548,6 +16625,8 @@ Ac-224
 6.70E-07
 7.00E-10
 
+30
+1000
 50
 5000
 2000
@@ -16555,11 +16634,15 @@ Ac-224
 100
 
 <0.1
+0.9
+<0.1
 5.2
 1.8
 <0.1
 0.2
 
+1.E+00
+1.E+01
 1.E-02
 1.E-02
 1.E+02
@@ -16567,29 +16650,39 @@ Ac-224
 1.E+02
 
 [2] 2.00E+03
+1.00E+03
+[2] 2.00E+03
 2.00E+03
 [1] 2.00E+07
 [2] 3.00E+03
 [1] 5.00E+04
 
+3.00E+00
+2.00E+00
 4.00E+00
 4.00E+00
 4.00E+04
 5.00E+00
 8.00E+01
 
+3
+3
 1
 1
 3
 0.3
 30
 
-→ Rn-222
+ Rn-220 etc.
+ Ac-225
+ Rn-222
 
-β− / ph
-β− / ph
-ec, α / ph
+ / ph
+ / ph
+ec,  / ph
 
+0.002
+0.007
 0.001
 0.283
 0.038
@@ -16602,9 +16695,9 @@ Ac-226
 10.0 d
 29.37 h
 
-α / ph
+ / ph
 6.50E-06
-β−, ec, α / ph 1.00E-06
+, ec,  / ph 1.00E-06
 
 2.40E-08
 1.00E-08
@@ -16634,7 +16727,7 @@ Ac-227
 
 21.772 a
 
-β−, α / ph
+,  / ph
 
 6.30E-04
 
@@ -16653,6 +16746,8 @@ Ac-227
 1.00E-02
 
 0.1
+
+ / ph
 
 2.90E-08
 7.80E-08
@@ -16737,47 +16832,9 @@ Ac-227
 1
 3
 
-9.00E+01
-2.00E+02
-1.00E+01
-
-300 → Ac-223
-10 → Th-228, Ac224
-30 → Th-230, U230, Ac-226
-
-Ac-228
-6.15 h
-β− / ph
-Th-226
-30.57 min α / ph
-Th-227
-18.68 d
-α / ph
-Th-228
-1.9116 a
-α / ph
-Th-229
-7.34 E3 a
-α / ph
-Th-230
-7.538 E4 a α / ph
-Th-231
-25.52 h
-β− / ph
-Th-232
-1.405 E10 a α / ph
-Th-234 / Pa-234m 24.10 d
-β− / ph
-Th (+ Töchter)
-Pa-227
-Pa-228
-
-38.3 min
-22 h
-
-α, ec / ph
+, ec / ph
 9.70E-08
-ec, β+, α / ph 5.10E-08
+ec, ,  / ph 5.10E-08
 
 4.50E-10
 7.80E-10
@@ -16808,41 +16865,58 @@ ec, β+, α / ph 5.10E-08
 [1] 5.00E+04
 1.00E+05
 
-Pa-230
+9.00E+01
+2.00E+02
 
-17.4 d
+300  Ac-223
+10  Th-228, Ac224
 
-ec, β−, α / ph 5.70E-07
-
-9.20E-10
-
-0.108
-
-200
-
-0.3
-
-1.E+01
-
-9.00E+03
+Ac-228
+6.15 h
+Th-226
+30.57 min  / ph
+Th-227
+18.68 d
+ / ph
+Th-228
+1.9116 a
+ / ph
+Th-229
+7.34 E3 a
+ / ph
+Th-230
+7.538 E4 a  / ph
+Th-231
+25.52 h
+ / ph
+Th-232
+1.405 E10 a  / ph
+Th-234 / Pa-234m 24.10 d
+ / ph
+Th (+ Töchter)
+Pa-227
+Pa-228
 
 108
 
-→ Ac-227
-→ Ac-228
-→ Ra-224, Fr220 etc.
-→ Fr-221 etc.
-→ Th-226, Ra226, Fr-222
-→ Th-227, Fr223
-→ Th-228
-→ Ra-222 etc.
-→ Ra-223
-→ Ra-224
-→ Ra-225
-→ Ra-226
-→ Pa-231
-→ Ra-228
-→ Pa-234
+38.3 min
+22 h
+
+ Ac-227
+ Ac-228
+ Ra-224, Fr220 etc.
+ Fr-221 etc.
+ Th-226, Ra226, Fr-222
+ Th-227, Fr223
+ Th-228
+ Ra-222 etc.
+ Ra-223
+ Ra-224
+ Ra-225
+ Ra-226
+ Pa-231
+ Ra-228
+ Pa-234
 
 814.501
 
@@ -16866,10 +16940,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -16899,13 +16973,15 @@ Instabiles Tochternuklid
 
 6
 
-10
-
-11
-
-12
-
 13
+
+Pa-230
+
+17.4 d
+
+ec, ,  / ph 5.70E-07
+
+9.20E-10
 
 Pa-231
 Pa-232
@@ -16921,12 +16997,12 @@ U-231
 20.8 d
 4.2 d
 
-α / ph
-β−, ec / ph
-β− / ph
-β− / ph
-α / ph
-ec, α / ph
+ / ph
+, ec / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
 
 8.90E-05
 6.80E-09
@@ -16934,13 +17010,6 @@ ec, α / ph
 5.80E-10
 1.20E-05
 4.00E-10
-
-7.10E-07
-7.20E-10
-8.70E-10
-5.10E-10
-5.50E-08
-2.80E-10
 
 U-232
 U-233
@@ -16963,41 +17032,15 @@ U (+ Töchter)
 23.45 min
 14.1 h
 
-α / ph
-α / ph
-α / ph
-α / ph
-α / ph
-β− / ph
-α, fs / ph
-β− / ph
-β− / ph
-
-2.60E-05
-6.90E-06
-6.80E-06
-6.10E-06
-6.30E-06
-1.70E-09
-5.70E-06
-3.50E-11
-8.40E-10
-
-→ Ac-227
-→ U-232
-→ U-233
-→ U-234
-→ Th-226
-→ Pa-231, Th227
-→ Th-228
-→ Th-229
-→ Th-230
-→ Th-231
-→ Th-232
-→ Np-237
-→ Th-234
-→ Np-239
-→ Np-240
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+, fs / ph
+ / ph
+ / ph
 
 Np-232
 Np-233
@@ -17009,13 +17052,14 @@ Np-235
 4.4 d
 396.1 d
 
-ec, β+ / ph
-ec, α / ph
-ec, β+ / ph
-ec, α / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
 
 Np-236
-Np-236m
+
+1.54 E5 a
 
 109
 
@@ -17024,6 +17068,33 @@ Np-236m
 8
 
 9
+
+10
+
+11
+
+12
+
+0.108
+
+200
+
+0.3
+
+1.E+01
+
+9.00E+03
+
+1.00E+01
+
+30
+
+7.10E-07
+7.20E-10
+8.70E-10
+5.10E-10
+5.50E-08
+2.80E-10
 
 0.020
 0.151
@@ -17067,12 +17138,15 @@ Np-236m
 7.00E-01
 2.00E+04
 
-0.3
-3
-3
-3
-3
-100
+2.60E-05
+6.90E-06
+6.80E-06
+6.10E-06
+6.30E-06
+1.70E-09
+5.70E-06
+3.50E-11
+8.40E-10
 
 3.30E-07
 5.00E-08
@@ -17137,16 +17211,6 @@ Np-236m
 2.00E+05
 1.00E+04
 
-1
-3
-3
-3
-3
-3
-10
-3
-10
-
 3.50E-11
 3.00E-12
 7.30E-10
@@ -17193,14 +17257,7 @@ Np-236m
 7.00E+06
 2.00E+07
 
-2.00E+05
-3.00E+06
-1.00E+04
-3.00E+04
-
-1.54 E5 a
-
-ec, β−, α / ph 2.00E-06
+ec, ,  / ph 2.00E-06
 
 1.70E-08
 
@@ -17216,33 +17273,44 @@ ec, β−, α / ph 2.00E-06
 
 4.00E+00
 
-22.5 h
+2.00E+05
+3.00E+06
+1.00E+04
+3.00E+04
 
-ec, β− / ph
-
-1.90E-10
-
-0.013
-
-600
-
-0.6
-
-1.E+02
-
-1.00E+06
-
-2.00E+03
-
-10 → U-232
-1000 → U-233
-30 → U-234
-1000 → U-235, Pa231
+ Th-230, U230, Ac-226
+0.3  Ac-227
 3
-→ U-236, Pu236
-10 → U-236, Pu236
-
-3.60E-09
+ U-232
+3
+ U-233
+3
+ U-234
+3
+ Th-226
+100  Pa-231, Th227
+1
+ Th-228
+3
+ Th-229
+3
+ Th-230
+3
+ Th-231
+3
+ Th-232
+3
+ Np-237
+10  Th-234
+3
+ Np-239
+10  Np-240
+10  U-232
+1000  U-233
+30  U-234
+1000  U-235, Pa231
+3
+ U-236, Pu236
 
 814.501
 
@@ -17299,13 +17367,15 @@ Instabiles Tochternuklid
 
 6
 
-10
+Np-236m
 
-11
+22.5 h
 
-12
+ec,  / ph
 
-13
+3.60E-09
+
+1.90E-10
 
 Np-237
 Np-238
@@ -17319,58 +17389,62 @@ Np-240m
 61.9 min
 7.22 min
 
-α / ph
-β− / ph
-β− / ph
-β− / ph
-β−, it / ph
+ / ph
+ / ph
+ / ph
+ / ph
+, it / ph
 
 1.50E-05
 1.70E-09
 1.10E-09
 1.30E-10
 
-1.10E-07
-9.10E-10
-8.00E-10
-8.20E-11
-
-→ Pa-233
-→ Pu-238
-→ Pu-239
-→ Pu-240
-→ Pu-240
-
 Pu-234
 
 8.8 h
 
-ec, α / ph
-
-1.80E-08
+ec,  / ph
 
 Pu-235
 
 25.3 min
 
-ec, α / ph
-
 Pu-236
 Pu-237
-
-2.858 a
-45.2 d
-
-Pu-238
-Pu-239
-Pu-240
-Pu-241
 
 7
 
 8
 
 9
+
+10
+
+11
+
+12
+
+13
+
+0.013
+
+600
+
+0.6
+
+1.E+02
+
+1.00E+06
+
+2.00E+03
+
+10
+
+1.10E-07
+9.10E-10
+8.00E-10
+8.20E-11
 
 0.018
 0.089
@@ -17412,6 +17486,15 @@ Pu-241
 1
 3
 
+ U-236, Pu236
+ Pa-233
+ Pu-238
+ Pu-239
+ Pu-240
+ Pu-240
+
+1.80E-08
+
 1.60E-10
 
 0.018
@@ -17425,6 +17508,8 @@ Pu-241
 [1] 3.00E+05
 
 5.00E+02
+
+ec,  / ph
 
 2.60E-12
 
@@ -17442,8 +17527,11 @@ Pu-241
 
 3.00E+06
 
-α, fs / ph
-ec, α / ph
+2.858 a
+45.2 d
+
+, fs / ph
+ec,  / ph
 
 1.30E-05
 3.00E-10
@@ -17469,15 +17557,20 @@ ec, α / ph
 6.00E-01
 3.00E+04
 
+Pu-238
+Pu-239
+Pu-240
+Pu-241
+
 87.7 a
 2.411 E4 a
 6564 a
 14.35 a
 
-α, fs / ph
-α / ph
-α, fs / ph
-β−, a
+, fs / ph
+ / ph
+, fs / ph
+, a
 
 3.00E-05
 3.20E-05
@@ -17533,12 +17626,12 @@ Am-237
 10.84 d
 73.0 min
 
-α, fs / ph
-β− / ph
-α, fs / ph
-β− / ph
-β− / ph
-ec, α / ph
+, fs / ph
+ / ph
+, fs / ph
+ / ph
+ / ph
+ec,  / ph
 
 3.10E-05
 1.10E-10
@@ -17596,49 +17689,28 @@ ec, α / ph
 1.00E+03
 2.00E+05
 
-Am-238
-
-98 min
-
-ec, β+, α / ph 6.60E-11
-
-3.20E-11
-
-0.145
-
-60
-
-0.1
-
-1.E+01
-
-[1] 8.00E+07
-
-1.00E+05
-
-1000 → Np-234, U230
-1000 → Np-235, U231
+1000  Np-234, U230
+1000  Np-235, U231
 3
-→ U-232
-1000 → Np-237, U233
+ U-232
+1000  Np-237, U233
 1
-→ U-234
+ U-234
 1
-→ U-235
+ U-235
 1
-→ U-236
-30 → Am-241, U237
+ U-236
+30  Am-241, U237
 1
-→ U-238
+ U-238
 3
-→ Am-243
+ Am-243
 1
-→ U-240
+ U-240
 3
-→ Am-245
-10 → Am-246
-10 → Pu-237, Np233
-100 → Pu-238, Np234
+ Am-245
+10  Am-246
+10  Pu-237, Np233
 
 110
 
@@ -17664,10 +17736,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -17705,25 +17777,29 @@ Instabiles Tochternuklid
 
 13
 
+Am-238
+
+98 min
+
+ec, ,  / ph
+
+6.60E-11
+
+3.20E-11
+
 Am-239
 
 11.9 h
 
-ec, α / ph
+ec,  / ph
 
 2.90E-10
-
-2.40E-10
-
-3
 
 Am-240
 
 50.8 h
 
-ec, α / ph
-
-5.90E-10
+ec,  / ph
 
 Am-241
 Am-242
@@ -17731,26 +17807,64 @@ Am-242
 432.2 a
 16.02 h
 
-α / ph
-β−, ec / ph
-
 Am-242m
 
-141 a
-
+100  Pu-238, Np234
+3
+ Pu-239, Np235
+30  Pu-240, Np236
+1
+ Np-237
+3
+ Cm-242, Pu242
+1
+ Am-242,
+Np-238
+1
+ Np-239
+3
+ Cm-244
+3
+ Cm-244
+3
+ Cm-245
+1
+ Cm-246
+3
+ Cm-246
+1000  Am-238,
+Pu-234
+30  Pu-236
+10  Am-241,
+Pu-237
+10  Pu-238
+1
+ Pu-239,
 Am-243
-Am-244
-Am-244m
-Am-245
-Am-246
-Am-246m
-Cm-238
+3
+ Pu-240
+1
+ Pu-241
 
 7
 
 8
 
 9
+
+0.145
+
+60
+
+0.1
+
+1.E+01
+
+[1] 8.00E+07
+
+1.00E+05
+
+2.40E-10
 
 0.059
 
@@ -17763,6 +17877,8 @@ Cm-238
 [1] 2.00E+07
 
 3.00E+04
+
+5.90E-10
 
 5.80E-10
 
@@ -17777,6 +17893,9 @@ Cm-238
 8.00E+06
 
 1.00E+04
+
+ / ph
+, ec / ph
 
 2.70E-05
 1.20E-08
@@ -17802,7 +17921,9 @@ Cm-238
 3.00E-01
 7.00E+02
 
-it, α / ph
+141 a
+
+it,  / ph
 
 2.40E-05
 
@@ -17820,6 +17941,14 @@ it, α / ph
 
 3.00E-01
 
+Am-243
+Am-244
+Am-244m
+Am-245
+Am-246
+Am-246m
+Cm-238
+
 7.37 E3 a
 10.1 h
 26 min
@@ -17828,13 +17957,13 @@ it, α / ph
 25.0 min
 2.4 h
 
-α / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, α / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
 
 2.70E-05
 1.50E-09
@@ -17906,8 +18035,8 @@ Cm-241
 27 d
 32.8 d
 
-α, fs / ph
-ec, α / ph
+, fs / ph
+ec,  / ph
 
 2.30E-06
 2.60E-08
@@ -17939,7 +18068,7 @@ Cm-243
 162.8 d
 29.1 a
 
-α, fs / ph
+, fs / ph
 ec / ph
 
 3.70E-06
@@ -17968,99 +18097,38 @@ ec / ph
 
 Cm-244
 Cm-245
-Cm-246 [9]
-Cm-247
 
 18.10 a
 8.5 E3 a
-4.76 E3 a
-1.56 E7 a
 
-α, fs / ph
-α, fs / ph
-α, fs / ph
-α / ph
+, fs / ph
+, fs / ph
 
 1.70E-05
 2.70E-05
-2.70E-05
-2.50E-05
 
 1.20E-07
 2.10E-07
-2.10E-07
-1.90E-07
 
 0.002
 0.028
-0.013
-0.053
 
 <1
 400
-<1
-100
 
 <0.1
 0.4
-<0.1
-0.1
 
 1.E+00
-1.E-01
-1.E-01
 1.E-01
 
 3.00E+02
 2.00E+02
-2.00E+02
-[2] 2.00E+02
 
 5.00E-01
 3.00E-01
-3.00E-01
-3.00E-01
 
 111
-
-→ Pu-239, Np235
-30 → Pu-240, Np236
-1
-→ Np-237
-3
-→ Cm-242, Pu242
-1
-→ Am-242,
-Np-238
-1
-→ Np-239
-3
-→ Cm-244
-3
-→ Cm-244
-3
-→ Cm-245
-1
-→ Cm-246
-3
-→ Cm-246
-1000 → Am-238,
-Pu-234
-30 → Pu-236
-10 → Am-241,
-Pu-237
-10 → Pu-238
-1
-→ Pu-239,
-Am-243
-3
-→ Pu-240
-1
-→ Pu-241
-1
-→ Pu-242
-1
-→ Pu-243
 
 814.501
 
@@ -18125,24 +18193,38 @@ Instabiles Tochternuklid
 
 13
 
+Cm-246 [9]
+Cm-247
 Cm-248 [9]
 Cm-249
 Cm-250 [9]
 
+4.76 E3 a
+1.56 E7 a
 3.48 E5 a
 64.15 min
 8300 a
 
-α, fs / ph
-9.50E-05
-β− / ph
-5.10E-11
-α, β−, fs / ph 5.40E-04
+, fs / ph
+ / ph
+, fs / ph
+ / ph
+, , fs / ph
 
+2.70E-05
+2.50E-05
+9.50E-05
+5.10E-11
+5.40E-04
+
+2.10E-07
+1.90E-07
 7.70E-07
 3.10E-11
 4.40E-06
 
+1
+1
 0.3
 3
 0.1
@@ -18151,7 +18233,7 @@ Bk-245
 
 4.94 d
 
-ec, α / ph
+ec,  / ph
 
 1.80E-09
 
@@ -18164,8 +18246,8 @@ Bk-249
 330 d
 
 ec / ph
-α / ph
-β−, α
+ / ph
+, 
 
 Bk-250
 Cf-244
@@ -18191,7 +18273,6 @@ Cf-254 [9]
 Es-250
 Es-251
 Es-253
-Es-254
 
 112
 
@@ -18201,26 +18282,38 @@ Es-254
 
 9
 
+0.013
+0.053
 3.8
 0.003
 36
 
 <1
+100
+<1
 1000
 <1
 
+<0.1
+0.1
 <0.1
 1.5
 <0.1
 
 1.E-01
+1.E-01
+1.E-01
 1.E+03
 1.E-02
 
+2.00E+02
+[2] 2.00E+02
 5.00E+01
 1.00E+08
 [2] 9.00E+00
 
+3.00E-01
+3.00E-01
 9.00E-02
 2.00E+05
 2.00E-02
@@ -18271,15 +18364,15 @@ Es-254
 2.00E-01
 8.00E+01
 
-β− / ph
-α / ph
-α, fs / ph
-α, fs / ph
-α, fs / ph
-α, fs / ph
-α / ph
-α, fs / ph
-β−, α / ph
+ / ph
+ / ph
+, fs / ph
+, fs / ph
+, fs / ph
+, fs / ph
+ / ph
+, fs / ph
+,  / ph
 
 7.10E-10
 1.80E-08
@@ -18365,9 +18458,9 @@ Es-254
 8.6 h
 33 h
 
-α, fs / ph
+, fs / ph
 ec / ph
-ec, α / ph
+ec,  / ph
 
 2.20E-05
 4.20E-10
@@ -18402,63 +18495,56 @@ ec, α / ph
 5.00E+03
 
 20.47 d
-275.7 d
 
-α, fs / ph
+, fs / ph
+
 2.10E-06
-α, β−, fs / ph 6.00E-06
 
 6.10E-09
-2.80E-08
 
 0.001
-0.021
 
 1
-6
 
-<0.1
 <0.1
 
 1.E+02
-1.E-01
 
 2.00E+03
-[2] 8.00E+02
 
 4.00E+00
-1.00E+00
 
-→ Pu-244
-→ Bk-249
-→ Pu-246, Bk250
+ Pu-242
+ Pu-243
+ Pu-244
+ Bk-249
+ Pu-246, Bk250
 3
-→ Cm-245,
+ Cm-245,
 Am-241
-100 → Cm-246
+100  Cm-246
 1
-→ Am-243
-300 → Cf-249, Am245
+ Am-243
+300  Cf-249, Am245
 3
-→ Cf-250
-1000 → Cm-240
-100 → Cm-242
-10 → Cm-244
+ Cf-250
+1000  Cm-240
+100  Cm-242
+10  Cm-244
 1
-→ Cm-245
+ Cm-245
 1
-→ Cm-246
+ Cm-246
 1
-→ Cm-247
+ Cm-247
 3
-→ Cm-248
-10 → Es-253, Cm249
+ Cm-248
+10  Es-253, Cm249
 1
-→ Cm-250
-100 → Cf-250
-30 → Cf-251, Bk247
-30 → Bk-249
-10 → Bk-250
+ Cm-250
+100  Cf-250
+30  Cf-251, Bk247
+30  Bk-249
 
 814.501
 
@@ -18482,10 +18568,10 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 GBq in 1 m GBq in (kBq/cm2)
 Abstand 10 cm
@@ -18523,12 +18609,22 @@ Instabiles Tochternuklid
 
 13
 
+Es-254
 Es-254m
 
+275.7 d
 39.3 h
 
+, , fs / ph
+, , ec, fs /
+
+6.00E-06
+3.70E-07
+
+2.80E-08
 4.20E-09
 
+10
 3
 
 Fm-252
@@ -18537,11 +18633,7 @@ Fm-253
 25.39 h
 3.00 d
 
-β−, α, ec, fs / 3.70E-07
-ph
-α, fs / ph
 2.60E-07
-ec, α / ph
 3.00E-07
 
 Fm-254
@@ -18554,15 +18646,18 @@ Md-257
 100.5 d
 5.2 h
 
-α, fs / ph
-α, fs / ph
-α, fs / ph
-
 Md-258
 
 55 d
 
 113
+
+ph
+, fs / ph
+ec,  / ph
+, fs / ph
+, fs / ph
+, fs / ph
 
 7
 
@@ -18570,16 +18665,22 @@ Md-258
 
 9
 
+0.021
 0.077
 
+6
 1000
 
+<0.1
 1.4
 
+1.E-01
 1.E+01
 
+[2] 8.00E+02
 [2] 1.00E+04
 
+1.00E+00
 2.00E+01
 
 2.70E-09
@@ -18659,14 +18760,15 @@ Md-258
 
 2.00E+00
 
-→ Fm-254, Bk250
-100 → Cf-248
-30 → Es-253, Cf249
-1000 → Cf-250
-100 → Cf-251
-10 → Cf-253
-1000 → Fm-257, Es253
-10 → Es-254
+ Bk-250
+ Fm-254, Bk250
+100  Cf-248
+30  Es-253, Cf249
+1000  Cf-250
+100  Cf-251
+10  Cf-253
+1000  Fm-257, Es253
+10  Es-254
 
 814.501
 
@@ -18690,7 +18792,7 @@ GOV2011/42, 15 August 2011; Table III-2A.
 
 3
 
-Zerfallsart/Strahlung: α: Alphastrahlung; β+, β-: Betastrahlung; ec: Elektroneneinfang; it: isomeric transition; fs: spontane Spaltung. Für «/Strahlung»
+Zerfallsart/Strahlung: : Alphastrahlung; +, -: Betastrahlung; ec: Elektroneneinfang; it: isomeric transition; fs: spontane Spaltung. Für «/Strahlung»
 ist bei jedem Radionuklid «/ph» angegeben, wenn der Zerfall unter Emission
 von Photonenstrahlung (γ oder Röntgen) mit einer Energie von mehr als 10-4
 MeV pro Zerfall erfolgt.
@@ -18700,7 +18802,7 @@ MeV pro Zerfall erfolgt.
 Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation
 (Einatmen) bzw. einer Ingestion (Essen, Trinken) eines Radionuklids
 für Erwachsene [Quelle: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August
-2011; Tabelle III-2A Spalte e(g)5 μm für Inhalation und Spalte e(g) für
+2011; Tabelle III-2A Spalte e(g)5 m für Inhalation und Spalte e(g) für
 Ingestion Dort nicht aufgeführte, einzelne Nuklide: International Commission on Radiological Protection, «ICRP Database of Dose Coefficients: Workers and Members of the Public», unter der Rubrik «Free
 Educational CD Downloads» du site http://www.icrp.org/.
 
@@ -18710,10 +18812,10 @@ Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation eines
 Radionuklids. Die Inhalation von 1 Bq führt höchstens zur angegebenen effektiven Folgedosis in Sv. Der angegebene Wert entspricht dem Maximalwert für die verschiedenen Aufnahmearten (oder -geschwindigkeiten) von
 den Lungen ins Blut (F, M oder S), mit einem AMAD von 5 μm
 Anmerkung: Für 12 Radionuklide [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] sind die einhWerte weder in den IAEA BSS noch auf der CD1 ICRP aufgeführt. Die
-Werte für diese Radionuklide waren für die StSV vom 22. Juni 199458 dem
+Werte für diese Radionuklide waren für die StSV vom 22. Juni 199459 dem
 Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht
 
-58
+59
 
 114
 
@@ -18850,7 +18952,7 @@ Instabiles Tochternuklid
 
 13
 
-Instabiles Tochternuklid; → bedeutet: zerfällt in …; bei einer Verzweigung
+Instabiles Tochternuklid;  bedeutet: zerfällt in …; bei einer Verzweigung
 in mehrere Nuklide sind diese durch ein Komma getrennt; ein zweiter Pfeil
 deutet auf eine Zerfallsreihe hin. [6]: Der Wert h10 des Tochternuklids überschreitet 0,1 (mSv/h)/GBq in 1 m Abstand (je nachdem Tochternuklid beachten!).
 
@@ -18927,7 +19029,7 @@ für die Oberflächenkontamination.
 a1
 a
 a
-+ 2 + ... + n < 1
+ 2  ...  n  1
 LL1 LL2
 LLn
 a1, a2, ...an: spezifische Aktivitäten der Nuklide 1, 2, ..., n in Bq/g.
@@ -18937,7 +19039,7 @@ Anhang 3 Spalte 9.
 c1
 c
 c
-+ 2 + ... + n < 1
+ 2  ...  n  1
 CS1 CS 2
 CS n
 c1, c2, ...cn: Kontaminationswerte der Nuklide 1, 2, ..., n in Bq/cm2.
@@ -19257,8 +19359,8 @@ organ)
 
 Die Energiedosis DT, gemittelt über das Gewebe oder Organ T, die gegeben ist
 durch
-
 =
+
 wobei
 die mittlere Energie ist, die auf ein Gewebe oder Organ T übertragen
 wird, und T die Masse dieses Gewebes oder Organs.
@@ -19312,11 +19414,11 @@ Alphateilchen, Spaltfragmente, schwere Kerne
 2
 20
 
-Folge-Organ-Äquivalentdosis HT(τ) (committed equivalent dose)
+Folge-Organ-Äquivalentdosis HT() (committed equivalent dose)
 
 Zeitintegral der Äquivalentdosisleistung in einem bestimmten Gewebe oder Organ,
 die eine Referenzperson nach der Zufuhr eines radioaktiven Stoffes in den Körper
-erhalten wird, wobei τ die Integrationszeit in Jahren ist.
+erhalten wird, wobei  die Integrationszeit in Jahren ist.
 
 1.6
 
@@ -19388,9 +19490,9 @@ Speicheldrüse
 
 1.8
 
-Effektive Folgedosis E(τ) (committed effective dose)
+Effektive Folgedosis E() (committed effective dose)
 
-Summe der Produkte aus den Organ-Folgedosen und den zugehörigen GewebeWichtungsfaktoren (wT), wobei τ die Integrationszeit in Jahren nach der Aktivitätszufuhr ist. Der Folgezeitraum beträgt 50 Jahre für Erwachsene und erstreckt sich bis
+Summe der Produkte aus den Organ-Folgedosen und den zugehörigen GewebeWichtungsfaktoren (wT), wobei  die Integrationszeit in Jahren nach der Aktivitätszufuhr ist. Der Folgezeitraum beträgt 50 Jahre für Erwachsene und erstreckt sich bis
 zum Alter von 70 Jahren für Kinder.
 
 1.9
@@ -19415,7 +19517,7 @@ Ortsdosis
 
 Mess-Äquivalentdosis, gemessen an einem bestimmten Ort. Als Ortsdosis gelten die
 Grössen Umgebungs-Äquivalentdosis H*(10) und Richtungs-Äquivalentdosis
-H’(d, Ω).
+H’(d, ).
 
 1.11
 
@@ -19430,19 +19532,19 @@ Die Oberflächen-Personendosis Hp(0.07) ist ein Schätzwert für die Hautdosis u
 
 1.12
 
-Richtungs-Äquivalentdosis H’(d, Ω) (directional dose equivalent)
+Richtungs-Äquivalentdosis H’(d, ) (directional dose equivalent)
 
 1.12.1 Äquivalentdosis an einem Punkt im Strahlungsfeld, die im zugehörigen
-aufgeweiteten Strahlungsfeld auf einem in festgelegter Richtung Ω orientierten Radius der ICRU-Kugel in der Tiefe d erzeugt würde. Die Einheit der
+aufgeweiteten Strahlungsfeld auf einem in festgelegter Richtung  orientierten Radius der ICRU-Kugel in der Tiefe d erzeugt würde. Die Einheit der
 Richtungs-Äquivalentdosis ist das Joule durch Kilogramm (J/kg), ihr besonderer Name ist Sievert (Sv).
 1.12.2 Im speziellen Fall eines gerichteten Feldes, kann die Richtung mit dem
-Winkel α spezifiziert werden. α bezeichnet den Winkel zwischen dem Radi123
+Winkel  spezifiziert werden.  bezeichnet den Winkel zwischen dem Radi123
 
 814.501
 
 Schutz des ökologischen Gleichgewichts
 
-us entgegen dem Strahlungsfeld und dem festgelegten Radius Ω. Ist α = 0°
+us entgegen dem Strahlungsfeld und dem festgelegten Radius . Ist  = 0°
 kann die Grösse H’(d, 0°) als H’(d) geschrieben werden und ist gleich
 H*(d).
 1.12.3 Die empfohlenen Werte für d sind 10 mm für durchdringende Strahlung,
@@ -20622,10 +20724,10 @@ KH
 
 Absorptionsklasse Die Absorptionsklasse beschreibt, wie schnell ein inhalierter Stoff aus der Lunge ins Blut aufgenommen wird. Typ F: schnell, Typ M.: mittel,
 Typ S: langsam, Typ V: sofort (nur bei gewissen Gasen und Dämpfen)
-Effektive Folgedosis; Integrationszeit: 50 Jahre für Erwachsene, 70 Jahre für Kinder
 einh:
+Effektive Folgedosis; Integrationszeit: 50 Jahre für Erwachsene, 70 Jahre für Kinder
 Dosisfaktoren aus: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119. Ann. ICRP
-41(Suppl.). Anhang G1, H1 (AMAD = 1μm)
+41(Suppl.). Anhang G1, H1 (AMAD = 1m)
 Dosisfaktoren für weitere Nuklide und für weitere Alterskategorien sind in der ICRP Publikaton 119 zu finden.
 
 128
@@ -20643,7 +20745,7 @@ Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, Go: Gonaden, KM: Knochenm
 Bl: Blase, Br: Brust, Le: Leber, SR: Speiseröhre, SD: Schilddrüse, Ha: Haut, KH: Knochenhaut, Übrige (ET: Extrathorakale Atemwege,
 Ut: Uterus Ni: Niere, Mi: Milz))
 Dosisfaktoren aus: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD Downloads
-(AMAD = 1μm)
+(AMAD = 1m)
 In Form von verdunstetem Wasser
 Organisch gebundenes Tritium
 
@@ -21492,13 +21594,13 @@ eing:
 
 Effektive Folgedosis; Integrationszeit: 50 Jahre für Erwachsene, 70 Jahre für Kinder
 Dosisfaktoren aus: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119. Ann. ICRP
-41(Suppl.). Anhang F1 (AMAD = 1μm)
+41(Suppl.). Anhang F1 (AMAD = 1m)
 Dosisfaktoren für weitere Nuklide und für weitere Alterskategorien sind in der ICRP Publikaton 119 zu finden.
 Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, Go: Gonaden, KM: Knochenmark (rot), DD: Dickdarm, Lu: Lunge, Ma: Magen,
 Bl: Blase, Br: Brust, Le: Leber, SR: Speiseröhre, SD: Schilddrüse, Ha: Haut, KH: Knochenhaut, Übrige(ET: Extrathorakale Atemwege,
 Ut: Uterus Ni: Niere, Mi: Milz)
 Dosisfaktoren aus: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD Downloads
-(AMAD = 1μm)
+(AMAD = 1m)
 Organisch gebundenes Tritium
 
 hing, Organ:
@@ -21903,8 +22005,8 @@ esol
 
 Dosisfaktoren für externe Bestrahlung in einer Wolke
 grosser halbkugelförmiger Ausdehnung im Freien.
-esol
 Dosisfaktoren für externe Bestrahlung einer grossen
+esol
 flächenhaften Bodendeposition.
 Nullwerte Werte kleiner als 4.0E-19 werden als 0.0E+00 angegeben.
 
@@ -21931,7 +22033,7 @@ entspricht, aufgrund der Inhalation und Immersion zu einer Jahresdosis von
 Nuklid
 
 HTO
-C-14 (org59)
+C-14 (org60)
 Na-22
 Na-24
 Mn-54
@@ -21940,7 +22042,7 @@ Zn-65
 Br-82
 Sr-90/Y-90
 Tc-99m
-I-131 (el60)
+I-131 (el61)
 Cs-137/Ba137m
 Pu-239
 1.3
@@ -22016,7 +22118,7 @@ Minimum
 
 Die Immissionsgrenzwerte für die Luft für weitere Radionuklide können mit
 folgender Formel berechnet werden:
-IGLf [Bq/m 3 ] = min(
+IGLf [Bq/m 3 ]  min(
 
 0.3 mSv/a
 0.3 mSv/a
@@ -22024,14 +22126,14 @@ IGLf [Bq/m 3 ] = min(
 ;
 ;
 )
-ARKK ⋅ einh,KK + FAbs ⋅ eimm ⋅ AS AR10J ⋅ einh,10J + FAbs ⋅ eimm ⋅ AS ARErw ⋅ einh,Erw + FAbs ⋅ eimm ⋅ AS
+ARKK  einh,KK  FAbs  eimm  AS AR10J  einh,10J  FAbs  eimm  AS ARErw  einh,Erw  FAbs  eimm  AS
 
 wobei einh,KK, einh,10J und einh,Erw [mSv/Bq] der Dosiskoeffizient für Inhalation für Kleinkinder, bzw. zehnjährige Kinder oder Erwachsene ist und eimm
 [(mSv/h)/(Bq/m3)] der Immersionsdosiskoeffizient (nicht altersabhängig).
 Die Inhalations- und Immersionsdosisfaktoren entstammen den Anhängen 5
 und 6.
-59
 60
+61
 
 134
 
@@ -22152,7 +22254,7 @@ Minimum
 Die Immissionsgrenzwerte für Gewässer für weitere Radionuklide können
 mit folgender Formel berechnet werden:
 
-IG Gw [Bq/l] = min(
+IG Gw [Bq/l]  min(
 
 0.3 mSv/a
 0.3 mSv/a
@@ -22160,7 +22262,7 @@ IG Gw [Bq/l] = min(
 ;
 ;
 )
-eing,KK ⋅ TwK KK eing,10J ⋅ TwK 10J eing,Erw ⋅ TwK Erw
+eing,KK  TwK KK eing,10J  TwK 10J eing,Erw  TwK Erw
 
 wobei eing,KK, eing,10J und eing,Erw [mSv/Bq] der Dosiskoeffizient für Ingestion für Kleinkinder, bzw. zehnjährige Kinder oder Erwachsene ist und
 
@@ -22187,7 +22289,7 @@ Ungleichungen erfüllt sind, so liegen die Gemische unter den Immissionsgrenzwer
 a1
 a
 a
-+ 2 + ... + n < 1
+ 2  ...  n  1
 IGLf 1 IGLf 2
 IGLf n
 a1, a2, … an: Luftaktivitätskonzentrationen der Nuklide 1, 2, …, n in Bq/m3.
@@ -22197,7 +22299,7 @@ IGLf1, IGLf 2, … IGLf n: Immissionsgrenzwerte für die Luft der Nuklide 1, 2,
 a1
 a
 a
-+ 2 + ... + n < 1
+ 2  ...  n  1
 IGGw1 IGGw 2
 IGGw n
 a1, a2, …an: Aktivitätskonzentrationen der Nuklide 1, 2, …, n im Wasser in
@@ -22293,7 +22395,7 @@ Anhang 9
 
 Aktivitätswerte zur Definition geschlossener hoch radioaktiver
 Quellen
-Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (DWerte)) (EPR-D-VALUES 2006)61.
+Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (DWerte)) (EPR-D-VALUES 2006)62.
 Radionuklid
 
 Aktivitätswert (TBq)
@@ -22308,7 +22410,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be62
+Pu-239/Be63
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -22332,9 +22434,9 @@ Yb-169
 2×101
 3×10-1
 
-61
-
 62
+
+63
 
 138
 
@@ -22365,9 +22467,9 @@ II
 III
 IV
 
-KO < 1.CS63
+KO < 1.CS64
 
-KL < 0,05.CA64
+KL < 0,05.CA65
 0,05.CA ≤ KL < 0,1.CA
 0,05.CA ≤ KL < 0,1.CA
 0,1.CA ≤ KL < 10.CA
@@ -22397,13 +22499,13 @@ D < 0,01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-63
+64
 
 Richtwert (Bq/cm2) für Oberflächenkontamination nach Anhang 3 Spalte 12; gemittelt
 über 100 cm2.
 Richtwert (Bq/m3) für Daueraktivität in der Luft nach Anhang 3 Spalte 11.
 
-64
+65
 
 139
 
@@ -22416,9 +22518,9 @@ Anhang 11
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…65
+…66
 
-65
+66
 
 140
 
