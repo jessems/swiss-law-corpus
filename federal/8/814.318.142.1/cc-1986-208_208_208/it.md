@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180101-it-pdf-a.pdf"
+version: "2018-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180424/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180424-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento atmosferico
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 1° gennaio 2018)
+del 16 dicembre 1985 (Stato 24 aprile 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione
@@ -3068,10 +3068,6 @@ Fonderie
 
 Cubilotti
 
-43
-
-Impianti per la produzione di alluminio
-
 73
 
 Aggiornato dal n. II dell’O del 20 nov. 1991 (RU 1992 124), dal n. II dell’O
@@ -3080,13 +3076,18 @@ dal n. II dell’O del 30 apr. 2003 (RU 2003 1345), dal n. II 5 dell’all. 3 al
 22 giu. 2005 sul traffico di rifiuti (RU 2005 4199), dai n. II delle O del 4 lug. 2007
 (RU 2007 3875), del 18 giu. 2010 (RU 2010 2965), del 14 ott. 2015 (RU 2015 4171), dal
 n. 7 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti (RU 2015 5699) e dal n. I dell’O del 3 mar.
-2017, in vigore dal 1° apr. 2017 (RU 2017 715).
+2017, in vigore dal 1° apr. 2017 (RU 2017 715). La correzione del 24 apr. 2018 concerne
+soltanto il testo francese (RU 2018 1651).
 
 35
 
 814.318.142.1
 
 Protezione dell’equilibrio ecologico
+
+43
+
+Impianti per la produzione di alluminio
 
 44
 
@@ -3264,7 +3265,6 @@ Mercurio e cadmio
 
 Le emissioni di mercurio e cadmio e i loro composti, indicati come metalli, non
 devono superare rispettivamente 0,05 mg/m3.
-
 74
 
 RS 814.600
