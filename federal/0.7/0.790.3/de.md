@@ -4,12 +4,12 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Übereinkommen vom 12. November 1974 über die Registrierung von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2016-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20160224/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20160224-de-pdf-a.pdf"
+version: "2018-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20180424/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20180424-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.790.3
 
@@ -17,23 +17,23 @@ format: "pdf"
 über die Registrierung von in den Weltraum gestarteten
 Gegenständen
 Abgeschlossen in New York am 12. November 1974
-Von der Bundesversammlung genehmigt am 5. Dezember 19772
+Von der Bundesversammlung genehmigt am 5. Dezember 19771
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Februar 1978
 In Kraft getreten für die Schweiz am 15. Februar 1978
 
-(Stand am 24. Februar 2016)
+(Stand am 24. April 2018)
 
 Die Vertragsstaaten,
 In Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken,
-Eingedenk dessen, dass der Vertrag vom 27. Januar 19673 über die Grundsätze zur
+Eingedenk dessen, dass der Vertrag vom 27. Januar 19672 über die Grundsätze zur
 Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper bestimmt, dass die
 Staaten für ihre nationalen Tätigkeiten im Weltraum völkerrechtlich verantwortlich
 sind, und auf den Staat Bezug nimmt, in dessen Register ein in den Weltraum gestarteter Gegenstand eingetragen ist,
-Eingedenk auch dessen, dass das Übereinkommen vom 22. April 19684 über die
+Eingedenk auch dessen, dass das Übereinkommen vom 22. April 19683 über die
 Rettung und Rückführung von Raumfahrern sowie die Rückgabe von in den Weltraum gestarteten Gegenständen vorsieht, dass eine Startbehörde auf Ersuchen vor
 der Rückgabe eines von ihr in den Weltraum gestarteten Gegenstands, der jenseits
 der für die Startbehörde massgebenden Gebietsgrenzen aufgefunden wird, Erkennungsmerkmale mitzuteilen hat,
-Eingedenk ferner dessen, dass das Übereinkommen vom 29. März 19725 über die
+Eingedenk ferner dessen, dass das Übereinkommen vom 29. März 19724 über die
 völkerrechtliche Haftung für Schäden durch Weltraumgegenstände völkerrechtliche
 Regeln und Verfahren hinsichtlich der Haftung der Startstaaten für durch ihre Weltraumgegenstände verursachte Schäden festlegt,
 In dem Wunsch, angesichts des Vertrags über die Grundsätze zur Regelung der
@@ -45,14 +45,12 @@ Gegenständen einzurichten,
 
 AS 1978 240; BBl 1977 II 385
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1978 239
-3
+2
 SR 0.790
-4
+3
 SR 0.790.1
-5
+4
 SR 0.790.2
 
 1
@@ -95,12 +93,12 @@ den Generalsekretär der Vereinten Nationen von der Einrichtung dieses Registers
 2 Gibt es in Bezug auf einen solchen Weltraumgegenstand zwei oder mehr Start-
 
 staaten, so legen sie gemeinsam fest, welcher von ihnen den Gegenstand in Übereinstimmung mit Absatz 1 registriert, wobei Artikel VIII des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung
-des Weltraums einschliesslich des Mondes und anderer Himmelskörper6 zu berücksichtigen ist; entsprechende Übereinkünfte, die zwischen den Startstaaten hinsichtlich Hoheitsgewalt und Kontrolle über den Weltraumgegenstand und dessen Besatzung geschlossen worden sind oder künftig geschlossen werden, bleiben unberührt.
+des Weltraums einschliesslich des Mondes und anderer Himmelskörper5 zu berücksichtigen ist; entsprechende Übereinkünfte, die zwischen den Startstaaten hinsichtlich Hoheitsgewalt und Kontrolle über den Weltraumgegenstand und dessen Besatzung geschlossen worden sind oder künftig geschlossen werden, bleiben unberührt.
 3 Der Inhalt des Registers und die Bedingungen, unter denen es geführt wird, wer-
 
 den vom jeweiligen Registerstaat bestimmt.
 
-6
+5
 
 2
 
@@ -182,7 +180,7 @@ Rechte und Pflichten aus diesem Übereinkommen annimmt, und sofern die Mehrheit
 der Mitgliedstaaten der Organisation Vertragsstaaten dieses Übereinkommens und
 des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der
 Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer
-Himmelskörper7 sind.
+Himmelskörper6 sind.
 2 Mitgliedstaaten einer solchen Organisation, die Vertragsstaaten dieses Überein-
 
 kommens sind, unternehmen alle geeigneten Schritte, um sicherzustellen, dass die
@@ -209,7 +207,7 @@ dieses Übereinkommens hinterlegt werden, tritt es mit Hinterlegung ihrer Ratifi
 zeichnerstaaten und alle beitretenden Staaten über den Zeitpunkt jeder Unterzeichnung und jeder Hinterlegung einer Ratifikations- oder Beitrittsurkunde zu diesem
 Übereinkommen, den Zeitpunkt seines Inkrafttretens und über sonstige Mitteilungen.
 
-7
+6
 
 4
 
@@ -246,7 +244,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Weltraumrecht
 
-Geltungsbereich am 24. Februar 20168
+Geltungsbereich am 24. April 20187
 Vertragsstaaten
 
 Ratifikation
@@ -258,6 +256,7 @@ Inkrafttreten
 Algerien
 Antigua und Barbuda
 Argentinien
+Armenien
 Australien
 Belarus
 Belgien
@@ -272,6 +271,7 @@ Deutschland
 EUMETSAT
 Europäische FernmeldesatellitenOrganisation (EUTELSAT)
 Europäische WeltraumOrganisation (ESA)
+Finnland
 Frankreich
 Griechenland
 Indien
@@ -288,14 +288,14 @@ Kuba
 Kuwait
 Libanon
 Libyen
-Liechtenstein
-Litauen
 
 9. März
 2007 B
 13. Dezember 1988 N
 5. Mai
 1993
+19. Januar
+2018 B
 11. März
 1986 B
 26. Januar
@@ -324,6 +324,8 @@ Litauen
 1. November 1981
 5. Mai
 1993
+19. Januar
+2018
 11. März
 1986
 26. Januar
@@ -350,7 +352,7 @@ Litauen
 
 10. Juni
 
-8
+7
 
 6
 
@@ -358,6 +360,8 @@ Litauen
 
 2. Januar
 1979
+15. Januar
+2018 B
 17. Dezember 1975
 27. Mai
 2003
@@ -388,15 +392,13 @@ Litauen
 2006 B
 8. Januar
 2010 B
-26. Februar
-1999 B
-8. März
-2013 B
 
 2014
 
 2. Januar
 1979
+15. Januar
+2018
 15. September 1976
 27. Mai
 2003
@@ -426,13 +428,11 @@ Litauen
 2006
 8. Januar
 2010
-26. Februar
-1999
-8. März
-2013
 
 AS 1978 240, 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115,
-2007 5197, 2012 2027 6037 und 2016 797. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2007 5197, 2012 2027 6037, 2016 797 und 2018 1753.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 Registrierung von in den Weltraum gestarteten Gegenständen. Übereink.
 
@@ -446,11 +446,15 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Liechtenstein
+Litauen
 Marokko
 Mexiko
 Mongolei
 Montenegro
-Niederlande b
+Neuseeland b
+Nicaragua
+Niederlande c
 Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
@@ -478,6 +482,7 @@ Türkei*
 Ukraine
 Ungarn
 Uruguay
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
@@ -486,6 +491,10 @@ Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
 
+26. Februar
+1999 B
+8. März
+2013 B
 19. September 2012 B
 1. März
 1977
@@ -493,7 +502,15 @@ Königreichs
 1985
 23. Oktober
 2006 N
+23. Januar
+2018 B
+11. Juli
+2017
 
+26. Februar
+1999
+8. März
+2013
 19. September 2012
 1. März
 1977
@@ -501,6 +518,10 @@ Königreichs
 1985
 3. Juni
 2006
+23. Januar
+2018
+11. Juli
+2017
 
 26. Januar
 26. Januar
@@ -557,6 +578,7 @@ Königreichs
 1977
 18. August
 1977 B
+3. November 2016 B
 7. November 2000 B
 15. September 1976
 30. März
@@ -606,6 +628,7 @@ Königreichs
 1977
 18. August
 1977
+3. November 2016
 7. November 2000
 15. September 1976
 30. März
@@ -620,7 +643,6 @@ Königreichs
 1978
 
 1978
-
 7
 
 0.790.3
@@ -654,6 +676,7 @@ Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit d
 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
 seit dem 1. Juli 1997 auch in der SAR Hongkong.
-b Für das Königreich in Europa.
+b Das Übereinkommen gilt nicht für Tokelau.
+c Für das Königreich in Europa.
 
 8

@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convention du 12 novembre 1974 sur l'immatriculation des objets lancés dans l'espace extra-atmosphérique"
 lang: "fr"
-version: "2016-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20160224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20160224-fr-pdf-a.pdf"
+version: "2018-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20180424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20180424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 5 décembre 19771
 Instrument de ratification déposé par la Suisse le 15 février 1978
 Entrée en vigueur pour la Suisse le 15 février 1978
 
-(Etat le 24 février 2016)
+(Etat le 24 avril 2018)
 
 Les Etats parties à la présente Convention,
 reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
@@ -251,13 +251,7 @@ respectifs, ont signé la présente Convention, ouverte à la signature à New Y
 quatorze janvier mil neuf cent soixante-quinze.
 Suivent les signatures
 
-5
-
-0.790.3
-
-Droit spatial
-
-Champ d’application le 24 février 20165
+Champ d’application le 24 avril 20185
 Etats parties
 
 Ratification
@@ -266,12 +260,44 @@ Déclaration de
 succession (S)
 
 Afrique du Sud
+
+27 janvier
+
+5
+
+Entrée en vigueur
+
+2012 A
+
+27 janvier
+
+2012
+
+RO 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115, 2007 5197,
+2012 2027 6037, 2016 797, 2018 1753.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+5
+
+0.790.3
+
+Droit spatial
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Agence spatiale européenne (ASE)
 Algérie
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Autriche
 Bélarus
@@ -293,19 +319,30 @@ Emirats arabes unis
 Espagne
 Etats-Unis
 EUMETSAT
+Finlande
 France
 Grèce
 Hongrie
 Inde
 Indonésie
+Italie
+Japon
+Kazakhstan
+Koweït
+Liban
+Libye
+Liechtenstein
+Lituanie
+Maroc
+Mexique
 
-27 janvier
 2 janvier
 9 mars
 16 octobre
 13 décembre
 18 juillet
 5 mai
+19 janvier
 11 mars
 6 mars
 26 janvier
@@ -327,25 +364,34 @@ Indonésie
 20 décembre
 15 septembre
 10 juillet
+15 janvier
 17 décembre
 27 mai
 26 octobre
 18 janvier
 16 juillet
-
-5
+8 décembre
+20 juin
+11 janvier
+28 avril
+12 avril
+8 janvier
+26 février
+8 mars
+19 septembre
+1er mars
 
 6
 
 Entrée en vigueur
 
-2012 A
 1979
 2007 A
 1979
 1988 S
 2012 A
 1993
+2018 A
 1986 A
 1980
 1978
@@ -367,19 +413,30 @@ Entrée en vigueur
 1978 A
 1976
 1997
+2018 A
 1975
 2003
 1977
 1982 A
 1997 A
+2005 A
+1983 A
+2001 A
+2014 A
+2006 A
+2010 A
+1999 A
+2013 A
+2012 A
+1977
 
-27 janvier
 2 janvier
 9 mars
 16 octobre
 1er novembre
 18 juillet
 5 mai
+19 janvier
 11 mars
 6 mars
 26 janvier
@@ -401,19 +458,30 @@ Entrée en vigueur
 20 décembre
 15 septembre
 10 juillet
+15 janvier
 15 septembre
 27 mai
 26 octobre
 18 janvier
 16 juillet
+8 décembre
+20 juin
+11 janvier
+28 avril
+12 avril
+8 janvier
+26 février
+8 mars
+19 septembre
+1er mars
 
-2012
 1979
 2007
 1979
 1981
 2012
 1993
+2018
 1986
 1980
 1978
@@ -435,20 +503,28 @@ Entrée en vigueur
 1978
 1976
 1997
+2018
 1976
 2003
 1977
 1982
 1997
-
-RO 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115, 2007 5197,
-2012 2027 6037, 2016 797.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+2005
+1983
+2001
+2014
+2006
+2010
+1999
+2013
+2012
+1977
 
 Immatriculation des objets lancés dans l’espace extra-atmosphérique. Conv.
 
 0.790.3
+
+Entrée en vigueur
 
 Etats parties
 
@@ -457,28 +533,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Italie
-Japon
-Kazakhstan
-Koweït
-Liban
-Libye
-Liechtenstein
-Lituanie
-Maroc
-Mexique
 Mongolie
 Monténégro
+Nicaragua
 Niger
 Nigéria
 Norvège
+Nouvelle-Zélande b
 Organisation européenne de
 télécommunications par satellite
 (EUTELSAT)
 Pakistan
-Pays-Bas b
+Pays-Bas c
 Aruba
 Curaçao
 Partie caraïbe (Bonaire,
@@ -499,70 +565,42 @@ Seychelles
 Slovaquie
 Suède
 Suisse
+Turquie*
+Ukraine
+Uruguay
+Venezuela
 
-8 décembre
-20 juin
-11 janvier
-28 avril
-12 avril
-8 janvier
-26 février
-8 mars
-19 septembre
-1er mars
 10 avril
 23 octobre
+11 juillet
 22 décembre
 6 juillet
 28 juin
+23 janvier
 
-2005 A
-1983 A
-2001 A
-2014 A
-2006 A
-2010 A
-1999 A
-2013 A
-2012 A
-1977
 1985
 2006 S
+2017
 1976
 2009 A
 1995 A
+2018 A
 
-8 décembre
-20 juin
-11 janvier
-28 avril
-12 avril
-8 janvier
-26 février
-8 mars
-19 septembre
-1er mars
 10 avril
 3 juin
+11 juillet
 22 décembre
 6 juillet
 28 juin
+23 janvier
 
-2005
-1983
-2001
-2014
-2006
-2010
-1999
-2013
-2012
-1977
 1985
 2006
+2017
 1976
 2009
 1995
+2018
 
 10 juin
 27 février
@@ -632,6 +670,10 @@ Suisse
 28 mai
 9 juin
 15 février
+21 juin
+14 septembre
+18 août
+3 novembre
 
 1978
 1978
@@ -641,6 +683,10 @@ Suisse
 1993 S
 1976
 1978
+2006 A
+1977
+1977 A
+2016 A
 
 30 mars
 13 janvier
@@ -650,6 +696,10 @@ Suisse
 1er janvier
 15 septembre
 15 février
+21 juin
+14 septembre
+18 août
+3 novembre
 
 1978
 1978
@@ -659,14 +709,18 @@ Suisse
 1993
 1976
 1978
+2006
+1977
+1977
+2016
 
 7
 
 0.790.3
 
-Droit spatial
-
 Etats parties
+
+Droit spatial
 
 Ratification
 Adhésion (A)
@@ -674,22 +728,6 @@ Déclaration de
 succession (S)
 
 Entrée en vigueur
-
-Turquie*
-Ukraine
-Uruguay
-
-21 juin
-2006 A
-14 septembre 1977
-18 août
-1977 A
-
-21 juin
-2006
-14 septembre 1977
-18 août
-1977
 
 * Réserves et déclarations
 ** Objections
@@ -700,7 +738,8 @@ a Du 30 mars 1978 au 30 juin 1997, la Convention était applicable à Hong Kong 
 d’une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997
-b Pour le Royaume en Europe
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+b La Convention ne s’applique pas aux Tokélaou.
+c Pour le Royaume en Europe.
 
 8
