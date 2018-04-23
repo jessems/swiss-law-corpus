@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/2130/show_as_json"
+version: "2018-04-24"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/2414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Berufsbildung
 
 (EG-BB)
 
-vom 23.09.2007 (Stand 01.08.2016)
+vom 23.09.2007 (Stand 24.04.2018)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -77,9 +77,9 @@ als Gesetz:[^3]
 - b) die Vorlehre;
 - c) den Integrationskurs. Vorbehalten bleibt der Integrationskurs für fremdsprachige Jugendliche nach der Gesetzgebung über die Volksschule.[^6]
 
-<sup>2</sup> Die Regierung erlässt ein Aufnahmekonzept.
+<sup>2</sup> …\*
 
-<sup>3</sup> Sie kann die Zahl der Klassen beschränken, wenn die Nachfrage das Angebot an Ausbildungsplätzen übersteigt.
+<sup>3</sup> Die zuständige Stelle des Kantons kann die Zahl der Klassen des Vorkurses für Gestaltung beschränken, wenn die Nachfrage das Angebot an Ausbildungsplätzen übersteigt.\*
 
 ###### Art. 6 Inhalt
 
@@ -435,6 +435,8 @@ nGS 42-115
 | Erlass | Grunderlass | 42-115 | 23.09.2007 | 01.01.2008 |
 | Art. 1, Abs. 1, c) | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
 | Art. 4a | eingefügt | 2016-071 | 09.08.2016 | 01.08.2016 |
+| Art. 5, Abs. 2 | aufgehoben | 2018-047 | 24.04.2018 | 24.04.2018 |
+| Art. 5, Abs. 3 | geändert | 2018-047 | 24.04.2018 | 24.04.2018 |
 | Art. 9, Abs. 2 | geändert | 2014–051 | 29.04.2014 | 01.08.2014 |
 | Art. 18 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Gliederungstitel 4.1 | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
@@ -463,6 +465,8 @@ nGS 42-115
 | 09.08.2016 | 01.08.2016 | Art. 4a | eingefügt | 2016-071 |
 | 09.08.2016 | 01.08.2016 | Gliederungstitel 5.4. | eingefügt | 2016-071 |
 | 09.08.2016 | 01.08.2016 | Art. 39a | eingefügt | 2016-071 |
+| 24.04.2018 | 24.04.2018 | Art. 5, Abs. 2 | aufgehoben | 2018-047 |
+| 24.04.2018 | 24.04.2018 | Art. 5, Abs. 3 | geändert | 2018-047 |
 
 [^1]: ABl 2006, 2733 ff.
 [^2]: Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR 412.10; abgekürzt BBG); eidgenössische Verordnung über die Berufsbildung vom 19. November 2003 (SR 412.101; abgekürzt BBV).
