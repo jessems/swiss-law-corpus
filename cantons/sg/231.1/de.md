@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/78009/de"
+version: "2018-04-24"
+source: "https://www.lexfind.ch/tolv/185311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Bundesgesetzgebung über die Berufsbildung
-vom 23. September 2007 (Stand 1. August 2016)
+vom 23. September 2007 (Stand 24. April 2018)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 3. Oktober 20061 Kenntnis genommen
@@ -37,6 +37,22 @@ b) die allgemeine Weiterbildung;
 c)* den Gestalterischen Vorkurs für Erwachsene.
 1
 
+1
+2
+3
+
+ABl 2006, 2733 ff.
+Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR 412.10; abgekürzt BBG);
+eidgenössische Verordnung über die Berufsbildung vom 19. November 2003 (SR 412.101;
+abgekürzt BBV).
+Abgekürzt EG-BB. Vom Kantonsrat erlassen am 24. April 2007, in der Volksabstimmung
+angenommen und rechtsgültig geworden am 23. September 2007; in Vollzug ab 1. Januar
+2008.
+
+nGS 42-115
+
+231.1
+
 II. Berufliche Grundbildung
 
 (2.)
@@ -52,18 +68,6 @@ Lehrortsprinzip
 Für die Anwendung dieses Erlasses ist der Ort des Lehrbetriebs oder der Lehrwerkstätte massgebend.
 1
 
-1
-2
-3
-
-ABl 2006, 2733 ff.
-Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR 412.10; abgekürzt BBG);
-eidgenössische Verordnung über die Berufsbildung vom 19. November 2003 (SR 412.101; abgekürzt BBV).
-Abgekürzt EG-BB. Vom Kantonsrat erlassen am 24. April 2007, in der Volksabstimmung angenommen und rechtsgültig geworden am 23. September 2007; in Vollzug ab 1. Januar 2008.
-
-nGS 42-115
-
-231.1
 2
 
 Für Lernende in Brückenangeboten ist der Wohnsitz massgebend.
@@ -72,7 +76,7 @@ Art. 3
 
 Anlehre
 
-Der Kanton kann eine Anlehre regeln, wenn im betreffenden Beruf oder Berufsfeld keine Grundbildung mit Attest 4 besteht. Die Anlehre führt zum kantonalen
+Der Kanton kann eine Anlehre regeln, wenn im betreffenden Beruf oder Berufsfeld keine Grundbildung mit Attest4 besteht. Die Anlehre führt zum kantonalen
 Anlehrausweis.
 1
 
@@ -106,6 +110,13 @@ Die zuständige Stelle des Kantons regelt Organisation, Aufnahmeverfahren und
 Promotion, soweit diese nicht durch Bundesrecht geregelt sind.
 2
 
+4
+
+2
+
+Vgl. Art. 17 Abs. 2 BBG.
+
+231.1
 2. Brückenangebote
 Art. 5
 
@@ -117,26 +128,16 @@ Der Kanton bietet zur gezielten Vorbereitung auf eine berufliche Grundbildung 5
 im Anschluss an die Volksschule an:
 a) das allgemeine Berufsvorbereitungsjahr und den Vorkurs für Gestaltung;
 b) die Vorlehre;
-c) den Integrationskurs. Vorbehalten bleibt der Integrationskurs für fremdsprachige Jugendliche nach der Gesetzgebung über die Volksschule. 6
+c) den Integrationskurs. Vorbehalten bleibt der Integrationskurs für fremdsprachige Jugendliche nach der Gesetzgebung über die Volksschule.6
 1
 
 2
 
-4
-5
-6
+…*
 
-2
-
-Die Regierung erlässt ein Aufnahmekonzept.
-
-Vgl. Art. 17 Abs. 2 BBG.
-Vgl. Art. 12 BBG.
-sGS 213.1.
-
-231.1
-Sie kann die Zahl der Klassen beschränken, wenn die Nachfrage das Angebot an
-Ausbildungsplätzen übersteigt.
+Die zuständige Stelle des Kantons kann die Zahl der Klassen des Vorkurses für
+Gestaltung beschränken, wenn die Nachfrage das Angebot an Ausbildungsplätzen
+übersteigt.*
 3
 
 Art. 6
@@ -168,8 +169,21 @@ Die zuständige Stelle des Kantons erteilt die Bildungsbewilligung 8, wenn die p
 
 2
 
+5
+6
+7
+8
+
 Sie kann Bedingungen stellen und Auflagen machen.
 
+Vgl. Art. 12 BBG.
+sGS 213.1.
+Vgl. Art. 16 Abs. Bst. a und Art. 20 BBG.
+Vgl. Art. 20 Abs. 2 BBG.
+
+3
+
+231.1
 Art. 8
 
 Berufsbildnerinnen und Berufsbildner in Lehrbetrieben
@@ -185,21 +199,12 @@ Die zuständige Stelle des Kantons kann die Führung der Ausbildungsgänge Dritt
 Art. 9
 1
 
-7
-8
-
 (2.4.)
 
 Grundsätze
 
 Der Kanton führt Berufsfachschulen. Die Regierung bestimmt die Standorte.
 
-Vgl. Art. 16 Abs. Bst. a und Art. 20 BBG.
-Vgl. Art. 20 Abs. 2 BBG.
-
-3
-
-231.1
 Die Berufsfachschule kann höhere Berufsbildung und Weiterbildung anbieten.
 Die zuständige Stelle des Kantons kann die Durchführung des Gestalterischen
 Vorkurses für Erwachsene einer Berufsfachschule übertragen.*
@@ -241,13 +246,22 @@ Art. 12
 Unentgeltlichkeit des Unterrichts
 
 Für Lernende, die ihre Qualifikationen ausserhalb eines geregelten Bildungsgangs
-erworben haben und sich ohne Lehrvertrag auf ein Qualifikationsverfahren vorbe reiten9, ist der obligatorische Unterricht unentgeltlich. Massgebend ist der stipendienrechtliche Wohnsitz der Lernenden.
+erworben haben und sich ohne Lehrvertrag auf ein Qualifikationsverfahren vorbereiten9, ist der obligatorische Unterricht unentgeltlich. Massgebend ist der stipendienrechtliche Wohnsitz der Lernenden.
 1
 
 2
 
 Stütz- und Freikurse10 an Berufsfachschulen sind in der Regel unentgeltlich.
 
+9
+10
+
+4
+
+Vgl. Art. 32 BBV.
+Vgl. Art. 22 Abs. 3 und 4 BBG.
+
+231.1
 Die Lernenden tragen die Kosten für Lehrmittel, Schulmaterial, Exkursionen und
 Schulweg, soweit der Lehrvertrag nichts anderes bestimmt.
 3
@@ -264,15 +278,6 @@ Vorbehalten bleibt eine Mitfinanzierung durch den Kanton. Sie richtet sich nach
 Art. 32 dieses Erlasses.
 2
 
-9
-10
-
-4
-
-Vgl. Art. 32 BBV.
-Vgl. Art. 22 Abs. 3 und 4 BBG.
-
-231.1
 Art. 14
 
 Schulbetrieb
@@ -316,6 +321,13 @@ Als schwerste Disziplinarmassnahmen können verfügen:
 2. die Berufsfachschule den Ausschluss von Lernenden, welche die Schule unabhängig von einem Lehrvertrag besuchen.
 3
 
+11
+
+Vgl. Art. 24 Abs. 5 Bst. b BBG.
+
+5
+
+231.1
 Art. 17
 
 Berufsfachschulkommission
@@ -332,13 +344,6 @@ nach Art. 9 Abs. 3 dieses Erlasses.
 
 Die Organisationen der Arbeitswelt sind angemessen vertreten.
 
-11
-
-Vgl. Art. 24 Abs. 5 Bst. b BBG.
-
-5
-
-231.1
 Art. 18*
 
 b) Aufgaben
@@ -349,7 +354,7 @@ Die Berufsfachschulkommission übt die unmittelbare Aufsicht über die Berufsfac
 Sie erlässt ein Schulreglement sowie ein Benützungsreglement, legt die Schulorganisation fest und stellt die Qualitätsentwicklung sicher.
 2
 
-Sie wählt die Rektorin oder den Rektor und ist für die Begründung des Arbeits verhältnisses der Lehrpersonen zuständig. Die Zuständigkeit für die Begründung
+Sie wählt die Rektorin oder den Rektor und ist für die Begründung des Arbeitsverhältnisses der Lehrpersonen zuständig. Die Zuständigkeit für die Begründung
 des Arbeitsverhältnisses der Lehrpersonen kann im Schulreglement an untere Organe delegiert werden.
 3
 
@@ -365,7 +370,8 @@ Die Präsidentinnen und Präsidenten der Berufsfachschulkommissionen bilden
 eine Konferenz.
 1
 
-Die Vorsteherin oder der Vorsteher des zuständigen Departementes hat den Vorsitz.
+Die Vorsteherin oder der Vorsteher des zuständigen Departementes hat den
+Vorsitz.
 2
 
 Die Konferenz berät das zuständige Departement in Angelegenheiten der Berufsfachschulen. Sie dient insbesondere dem Informationsaustausch.
@@ -379,10 +385,6 @@ Private Anbieterinnen und Anbieter der schulisch organisierten Grundbildung,
 die Lernende auf das Qualifikationsverfahren zum eidgenössischen Fähigkeitszeugnis oder Berufsattest vorbereiten, bedürfen einer Anerkennung 12 der zuständigen Stelle des Kantons.
 1
 
-Die Anerkennung setzt voraus, dass bundesrechtliche Vorgaben, insbesondere die
-Anforderungen an die Berufsbildungsverantwortlichen und an das Bildungsangebot, eingehalten werden und die Mitwirkung im Qualifikationsverfahren sichergestellt ist.
-2
-
 12
 
 6
@@ -390,6 +392,10 @@ Anforderungen an die Berufsbildungsverantwortlichen und an das Bildungsangebot, 
 Vgl. Art. 16 Abs. 2 Bst. a BBG.
 
 231.1
+Die Anerkennung setzt voraus, dass bundesrechtliche Vorgaben, insbesondere
+die Anforderungen an die Berufsbildungsverantwortlichen und an das Bildungsangebot, eingehalten werden und die Mitwirkung im Qualifikationsverfahren sichergestellt ist.
+2
+
 5. Abschlussprüfung13
 Art. 21
 
@@ -403,8 +409,9 @@ Die Regierung kann die Durchführung von Abschlussprüfungen 14 Dritten übertra
 Diese erlassen ein Reglement über die Organisation der Prüfungen. Das Reglement bedarf der Genehmigung durch das zuständige Departement.
 2
 
-Der Kanton trägt die Kosten für Organisation und Durchführung von Abschlussprüfungen. Ausgenommen sind Raum- und Materialkosten sowie Kosten von Prüfungsteilen, die durch die Anbieterinnen und Anbieter in beruflicher Praxis oder
-die Organisationen der Arbeitswelt durchgeführt werden.
+Der Kanton trägt die Kosten für Organisation und Durchführung von Abschlussprüfungen. Ausgenommen sind Raum- und Materialkosten sowie Kosten von
+Prüfungsteilen, die durch die Anbieterinnen und Anbieter in beruflicher Praxis
+oder die Organisationen der Arbeitswelt durchgeführt werden.
 3
 
 Art. 22
@@ -451,8 +458,8 @@ Der Kanton fördert die Weiterbildung durch Information und Beratung.
 Vgl. Art. 33 ff. BBG.
 Vgl. Art. 37 ff. BBG.
 Vgl. Art. 33 BBV.
-Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung vom 30. November 1998
-(SR 412.103.1).
+Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung vom 30. November
+1998 (SR 412.103.1).
 Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
 
 7
@@ -518,16 +525,19 @@ Wer den Gestalterischen Vorkurs für Erwachsene absolviert, entrichtet ein Schul
 231.1
 
 V. Finanzierung
-1. Kostenbeteiligung
-Art. 28
 
 (5.)
+
+1. Kostenbeteiligung
+
 (5.1.)
+
+Art. 28
 
 Kostentragung
 a) private Berufsfachschulen
 
-Der Kanton trägt nach Abzug der Einnahmen und eines angemessenen Trägerbeitrags die Kosten für den Pflichtunterricht sowie die Stütz- und Freikurse an pri vaten Berufsfachschulen.18
+Der Kanton trägt nach Abzug der Einnahmen und eines angemessenen Trägerbeitrags die Kosten für den Pflichtunterricht sowie die Stütz- und Freikurse an privaten Berufsfachschulen.18
 1
 
 Art. 29
@@ -543,8 +553,10 @@ Beiträge
 a) Grundbildung
 
 Der Kanton leistet nach Massgabe der vom Kantonsrat bewilligten Kredite Beiträge an:
-a) ausserkantonale Lehrwerkstätten, wenn im Kanton kein gleichwertiges Angebot besteht und der Beruf nicht in einer Betriebslehre erlernt werden kann.
-Die zuständige Stelle des Kantons bezeichnet die beitragsberechtigten Lehrwerkstätten. Ein Beitrag beträgt höchstens 90 Prozent der Kosten;
+a) ausserkantonale Lehrwerkstätten, wenn im Kanton kein gleichwertiges
+Angebot besteht und der Beruf nicht in einer Betriebslehre erlernt werden
+kann. Die zuständige Stelle des Kantons bezeichnet die beitragsberechtigten
+Lehrwerkstätten. Ein Beitrag beträgt höchstens 90 Prozent der Kosten;
 b) überbetriebliche Kurse. Ein Beitrag beträgt höchstens 40 Prozent der Kosten.
 1
 
@@ -644,8 +656,8 @@ c) Aufnahmeverfahren für den Berufsmaturitätsunterricht;
 231.1
 d) Angebote an kantonalen Höheren Fachschulen. In begründeten Fällen kann
 auf die Erhebung einer Gebühr verzichtet werden.
-Für Frei- und Stützkurse kann er im Ausnahmefall Gebühren zwischen 10 und 20
-Prozent der Kosten erheben.
+Für Frei- und Stützkurse kann er im Ausnahmefall Gebühren zwischen 10 und
+20 Prozent der Kosten erheben.
 2
 
 Art. 36a*
@@ -740,8 +752,8 @@ Art. 42
 b) Berufsfachschulkommission
 
 Verfügungen und Entscheide der Rektorin oder des Rektors können mit Rekurs
-bei der Berufsfachschulkommission angefochten werden, soweit dieser Erlass nicht
-die Anfechtung beim zuständigen Departement vorsieht.
+bei der Berufsfachschulkommission angefochten werden, soweit dieser Erlass
+nicht die Anfechtung beim zuständigen Departement vorsieht.
 1
 
 Die Berufsfachschulkommission entscheidet endgültig über:
@@ -757,7 +769,8 @@ c) Departement
 Mit Rekurs beim zuständigen Departement können angefochten werden:
 a) Verfügungen und Entscheide der Berufsfachschulkommission;
 b) Verfügungen über die Aufnahme in die Berufsmittelschule und den Ausschluss davon;
-c) Verfügungen über das Ergebnis der Abschlussprüfung der beruflichen Grundbildung und der Berufsmittelschule, einschliesslich Noten.
+c) Verfügungen über das Ergebnis der Abschlussprüfung der beruflichen
+Grundbildung und der Berufsmittelschule, einschliesslich Noten.
 1
 
 21
@@ -839,6 +852,8 @@ Bestimmung
 Erlass
 Art. 1, Abs. 1, c)
 Art. 4a
+Art. 5, Abs. 2
+Art. 5, Abs. 3
 Art. 9, Abs. 2
 Art. 18
 Gliederungstitel 4.1
@@ -854,6 +869,8 @@ Art. 39a
 Grunderlass
 eingefügt
 eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
@@ -869,6 +886,8 @@ nGS-Fundstelle
 42-115
 2014–051
 2016-071
+2018-047
+2018-047
 2014–051
 47–31
 2014–051
@@ -884,6 +903,8 @@ Erlassdatum
 23.09.2007
 29.04.2014
 09.08.2016
+24.04.2018
+24.04.2018
 29.04.2014
 25.01.2011
 29.04.2014
@@ -899,6 +920,8 @@ Vollzugsbeginn
 01.01.2008
 01.08.2014
 01.08.2016
+24.04.2018
+24.04.2018
 01.08.2014
 keine Angabe
 01.08.2014
@@ -924,6 +947,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
 
 nGS-Fundstelle
 42-115
@@ -939,6 +964,8 @@ nGS-Fundstelle
 2016-071
 2016-071
 2016-071
+2018-047
+2018-047
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -955,6 +982,8 @@ Erlassdatum
 09.08.2016
 09.08.2016
 09.08.2016
+24.04.2018
+24.04.2018
 
 14
 
@@ -972,6 +1001,8 @@ keine Angabe
 01.08.2016
 01.08.2016
 01.08.2016
+24.04.2018
+24.04.2018
 
 Bestimmung
 Erlass
@@ -987,3 +1018,5 @@ Art. 37a
 Art. 4a
 Gliederungstitel 5.4.
 Art. 39a
+Art. 5, Abs. 2
+Art. 5, Abs. 3
