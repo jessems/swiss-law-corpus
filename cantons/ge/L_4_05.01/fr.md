@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/172251/fr"
+version: "2018-04-25"
+source: "https://www.lexfind.ch/tolv/172252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -58,17 +58,12 @@ diverses, du 14 avril 1988, qui demeurent de la compétence du département;
 c) des articles 50 à 61 de la loi, dans les limites des attributions qui lui sont conférées par les lettres a et b ci-dessus.
 
 Section 2 Commission des monuments, de la nature et des sites
-Art. 3 Organisation
-1 La commission des monuments, de la nature et des sites (ci-après : la commission) comporte 3 sous-commissions dont les membres sont désignés par le Conseil d’Etat sur
-proposition de la commission plénière :
-a) une sous-commission architecture;
-b) une sous-commission monuments et antiquités;
-c) une sous-commission nature et sites,
-auxquelles elle délègue certaines de ses attributions, selon liste dressée au début de chaque législature. (12)
+Art. 3 (30) Organisation
+1 La commission des monuments, de la nature et des sites (ci-après : la commission) s'organise librement et peut déléguer certaines de ses attributions à des sous-commissions. Une
+liste des sous-commissions et des attributions qui leur sont déléguées est dressée en début de chaque législature.
 2 Les sous-commissions s’organisent librement. Le président de la commission peut assister à leurs travaux. En cas d’empêchement, les membres d’une sous-commission doivent se
-faire représenter par un autre membre ou membre suppléant de la commission.(11)
-3 (11)
-4 La commission choisit en son sein un vice-président qui supplée le président en l’absence de ce dernier.
+faire représenter par un autre membre ou membre suppléant de la commission.
+3 La commission choisit en son sein un vice-président qui supplée le président en l’absence de ce dernier.
 Art. 4 Fonctionnement
 1 La commission est convoquée en séance plénière par le département; elle doit se réunir, en outre, lorsque 3 membres en font la demande par écrit. (11)
 2 (21)
@@ -85,27 +80,29 @@ Attributions spécifiques
 2 Elle a principalement les attributions suivantes :
 a) donner son préavis sur les dérogations prévues à l’article 3, alinéa 2, de la loi;
 b) formuler ou examiner les propositions d’inscription ou de radiation d’immeubles à l’inventaire (art. 7 de la loi);
-c) donner son préavis sur tout projet de travaux concernant un immeuble porté à l’inventaire (art. 9 de la loi);
-d) formuler des propositions ou examiner les demandes ou propositions de classement ou de déclassement d’un immeuble ou meuble (art. 10, 11, 18 et 26 de la loi); (1)
+c) donner son préavis sur tout projet de travaux concernant un immeuble porté à l'inventaire (art. 9 de la loi), à l'exception des travaux soumis à une demande d'autorisation de
+construire instruite en procédure accélérée au sens de l'article 3, alinéa 7, de la loi sur les constructions et les installations diverses, du 14 avril 1988;
+d) formuler des propositions ou examiner les demandes ou propositions de classement ou de déclassement d’un immeuble ou meuble (art. 10, 11, 18 et 26 de la loi);
 e) donner son préavis sur tout projet de travaux concernant un immeuble classé (art. 15 de la loi);
-f) (12)
-g) donner son préavis, conformément à la loi sur les constructions et les installations diverses, sur tout projet de travaux concernant un immeuble situé en zone protégée;
-h) donner son préavis sur les aliénations d’immeubles classés (art. 24 de la loi);
-i) formuler ou examiner les propositions de travaux à entreprendre ou projetés pour la recherche ou la conservation d’antiquités ou de curiosités naturelles; (12)
-j) formuler ou examiner les propositions de mesures destinées à la conservation et à l’étude des vestiges archéologiques (art. 34 de la loi);
-k) donner son préavis sur les décisions d’application des dispositions édictées par le Conseil d’Etat en vertu de l’article 36 de la loi;
-l) donner son préavis sur les projets de plans de site établis par l’un des départements compétents (art. 38 à 41 de la loi);
-m) donner son préavis sur tout projet de travaux concernant un immeuble situé dans le périmètre d’un plan de site;
-n) donner son préavis sur tout projet d’emploi de procédés publicitaires sur un immeuble classé ou protégé; (6)
-o) donner son préavis sur les mesures conservatoires nécessaires (art. 5 et 32 de la loi);
-p) intéresser par divers moyens l’opinion publique à la protection des monuments, de la nature et des sites (art. 1 de la loi);
-q) donner son préavis sur les attributions de subvention à la restauration (art. 42E de la loi). (29)
+f) donner son préavis sur tout projet de travaux concernant un immeuble situé en zone protégée, à l'exception des travaux soumis à une demande d'autorisation de construire
+instruite en procédure accélérée au sens de l'article 3, alinéa 7, de la loi sur les constructions et les installations diverses, du 14 avril 1988;
+g) donner son préavis sur les aliénations d’immeubles classés (art. 24 de la loi);
+h) formuler ou examiner les propositions de travaux à entreprendre ou projetés pour la recherche ou la conservation d’antiquités ou de curiosités naturelles;
+i) formuler ou examiner les propositions de mesures destinées à la conservation et à l’étude des vestiges archéologiques (art. 34 de la loi);
+j) donner son préavis sur les décisions d’application des dispositions édictées par le Conseil d’Etat en vertu de l’article 36 de la loi;
+k) donner son préavis sur les projets de plans de site établis par l’un des départements compétents (art. 38 à 41 de la loi);
+l) donner son préavis sur tout projet de travaux concernant un immeuble situé dans le périmètre d'un plan de site, à l'exception des travaux soumis à une demande d'autorisation
+de construire instruite en procédure accélérée au sens de l'article 3, alinéa 7, de la loi sur les constructions et les installations diverses, du 14 avril 1988;
+m) donner son préavis sur les mesures conservatoires nécessaires (art. 5 et 32 de la loi);
+n) intéresser par divers moyens l’opinion publique à la protection des monuments, de la nature et des sites (art. 1 de la loi);
+o) élaborer et publier, en collaboration avec l'autorité compétente, des règles de bonnes pratiques en matière de protection du patrimoine destinées à l'ensemble des
+professionnels concernés ainsi que, à titre didactique, à l'ensemble de la population genevoise intéressée.(30)
 3 Il appartient au département de saisir la commission ou les sous-commissions concernées des projets pour lesquels un préavis ou des propositions sont requis en application de
 l’alinéa 2.(6)
-4 Lorsqu'une demande d'autorisation est soumise à la procédure d'autorisation accélérée, la commission délègue d'office ses pouvoirs au service compétent, à l'exception des
-
-demandes d'autorisation portant sur des constructions, installations ou sites classés. Le département peut toutefois consulter la commission lorsque l'importance du dossier l'exige. (28)
+4 Lorsqu'une demande d'autorisation est soumise à la procédure d'autorisation accélérée, l'office du patrimoine et des sites est compétent pour rendre le préavis, à l'exception des
+demandes d'autorisation portant sur des constructions, installations ou sites classés.(30)
 [Art. 6, 7] (11)
+
 Art. 8 (21)
 
 Section 3 Tâches spéciales
@@ -183,11 +180,11 @@ a) la situation et la propriété de l’immeuble ou du meuble;
 b) les motifs de protection;
 c) l’état de conservation de l’objet de la proposition.
 2 Elle est accompagnée des pièces justificatives utiles.
-
 Art. 22(1) Examen et préavis
 1 La procédure de classement au sens de l’article 12 de la loi est ouverte :
 a) sans autre, lorsqu’il s’agit d’une demande de classement au sens de l’article 10, alinéa 2, de la loi;
 b) sur décision du département, lorsque la proposition émane de la commission ou d’une personne n’ayant pas qualité pour déposer une demande. Dans ce dernier cas, la
+
 proposition est soumise préalablement à la commission pour examen.
 2 Dès l’ouverture de la procédure de classement, le département informe personnellement du projet le propriétaire en l’invitant à communiquer ses observations éventuelles dans le
 délai de 30 jours à compter de la réception de l’avis.
@@ -205,11 +202,9 @@ secondaire qui, sans modifier l’aspect de l’immeuble ou du meuble, sont néc
 cas échéant, elle mentionne l’autorisation de construire requise.
 3 D’office ou à sa demande, le requérant est convoqué par le département pour commenter son projet en présence d’un ou plusieurs membres délégués de la commission.
 4 L’autorisation visée à l’alinéa 1 ne dispense pas de l’autorisation prescrite par la loi sur les constructions et les installations diverses.
-Art. 25 Publicité
-1 L’emploi de procédés publicitaires sur un immeuble classé est soumis à une autorisation du Conseil d’Etat conformément au règlement concernant les enseignes et réclames, du 6
-décembre 1976.
-2 Une requête doit être adressée, à cet effet, au département, accompagnée d’un descriptif approprié de l’installation projetée.
-3 Les dispositions de l’article 22, alinéas 3 et 4, sont au surplus applicables.
+Art. 25(30) Procédés de réclame
+1 La commune du lieu de situation de l'immeuble est compétente en matière d'autorisation de procédés de réclame conformément à la loi sur les procédés de réclame, du 9 juin 2000.
+2 La procédure en matière de protection du patrimoine et des sites est régie par l'article 7 de la loi sur les procédés de réclame, du 9 juin 2000.
 Art. 26 Aliénation
 1 En cas d’aliénation, à titre onéreux, d’un immeuble classé, une copie certifiée conforme de l’acte doit être adressée simultanément à la commune du lieu de situation et au
 département à l’intention du Conseil d’Etat.
@@ -273,10 +268,11 @@ a) 2 membres désignés par chacun des départements;
 b) 3 membres désignés par la commission des monuments, de la nature et des sites.
 4 Le conseil, qui désigne son président, s’organise librement.
 Art. 38 Comptabilité
+
 La comptabilité du fonds est tenue par le département.
 Art. 38A(16)Demande de subvention
-1 Sous réserve des alinéas 2 et 3 ci-après, les articles 39C et 39D du présent règlement sont applicables aux demandes de subventions sollicitées au titre des mesures instituées par le
-fonds cantonal des monuments, de la nature et des sites.
+1 Sous réserve des alinéas 2 et 3 ci-après, les articles 39B et 39C du présent règlement sont applicables aux demandes de subventions sollicitées au titre des mesures instituées par le
+fonds cantonal des monuments, de la nature et des sites.(30)
 2 Le département enregistre les demandes de subvention et les transmet au service compétent pour traitement.
 3 En cas de modification de programme en cours de travaux ou d'imprévus, une demande de subvention complémentaire peut être adressée au département. Cette demande doit en
 règle générale lui être adressée avant la réalisation des nouveaux travaux.
@@ -287,29 +283,24 @@ Section 6A (15) Subvention à la restauration de bâtiments à vocation d'habita
 Art. 39A(29) Affectation
 Le crédit ouvert au titre de subvention cantonale est mis à la disposition du département pour encourager la restauration et/ou la réhabilitation de bâtiments à vocation d'habitation
 dignes d'intérêt au sens de l'article 42C de la loi. Le département tient la comptabilité du crédit de subvention.
-Art. 39B(29) Commission d'attribution
-La commission donne son préavis sur toutes les demandes de subvention à la restauration adressées au département, ainsi que sur les propositions de subvention que celui-ci
-formule.
-Art. 39C(15) Demande de subvention
+Art. 39B(30) Demande de subvention
 1 Ne peuvent faire l'objet d'une subvention que les travaux au bénéfice d'une autorisation de construire.
 2 Les demandes de subvention sont établies en fonction de la valeur patrimoniale du bâtiment et doivent être accompagnées de toutes pièces utiles et complémentaires à celles déjà
 fournies dans le cadre de la requête en autorisation de construire.
 3 Les demandes de subvention doivent en outre être accompagnées d'un dossier photographique, avec devis et descriptif détaillés des travaux projetés pour lesquels une subvention
 est demandée.
-Art. 39D(15) Procédure
+Art. 39C(30) Procédure
 1 Les demandes de subvention sont adressées au département au plus tôt lors du dépôt de la requête en autorisation de construire portant sur des travaux de restauration et/ou de
 réhabilitation, mais en tous les cas avant l'ouverture du chantier.
-2 Le département enregistre les demandes de subvention et les transmet à la commission, pour préavis.
-3 La décision du département est notifiée au requérant. Elle n'est pas publiée.
-4 Au terme des travaux, un dossier de pièces justificatives est remis au département. Il est accompagné d'un rapport final et d'un dossier documentaire détaillé, comprenant notamment
-un reportage photographique (état des lieux avant et après les travaux). (16)
-5 Les propriétaires qui ne communiquent pas au département les pièces justificatives dans un délai d'un an après en avoir été requis sont réputés renoncer au versement de la
-subvention.(25)
-6 La subvention est versée après contrôle, par le département, de la conformité des travaux exécutés au projet soumis lors de la demande et après vérification des factures qui s'y
-rapportent.(25)
-Art. 39E (15) Autre subvention
-L'octroi d'une subvention au sens des articles 42A à 42H de la loi exclut, en principe, le bénéfice de celle instituée par l'article 22 de ladite loi.
-Art. 39F(29)
+2 La décision du département est notifiée au requérant. Elle n'est pas publiée. (30)
+3 Au terme des travaux, un dossier de pièces justificatives est remis au département. Il est accompagné d'un rapport final et d'un dossier documentaire détaillé, comprenant notamment
+un reportage photographique (état des lieux avant et après les travaux). (30)
+4 Les propriétaires qui ne communiquent pas au département les pièces justificatives dans un délai d'un an après en avoir été requis sont réputés renoncer au versement de la
+subvention.(30)
+5 La subvention est versée après contrôle, par le département, de la conformité des travaux exécutés au projet soumis lors de la demande et après vérification des factures qui s'y
+rapportent.(30)
+Art. 39D(30) Autre subvention
+L'octroi d'une subvention au sens des articles 42A à 42D et 42F à 42H de la loi exclut, en principe, le bénéfice de celle instituée par l'article 22 de la loi.
 
 Chapitre III Dispositions finales et transitoires
 Art. 40 Clause abrogatoire
@@ -393,6 +384,7 @@ Entrée en vigueur
 15.05.2014
 28.01.2015
 16.12.2015
+18.04.2018
 
 18.05.2010
 14.04.2011
@@ -402,6 +394,7 @@ Entrée en vigueur
 15.05.2014
 04.02.2015
 19.12.2015
+25.04.2018
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -439,3 +432,5 @@ a. : 4/2, 4/5, 8
 27. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
 28. n. : 5/4
 29. n. : 5/2q; n.t. : 39A, 39B; a. : 39F
+30. n.t. : 3, 5/2, 5/4, 25, 38A/1, 39D;
+a. : 39B (d. : 39C-E >> 39B-D), 39C/2 ( d. : 39C/3-6 >> 39C/2-5)
