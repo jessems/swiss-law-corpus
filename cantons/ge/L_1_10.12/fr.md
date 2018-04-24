@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/173572/fr"
+version: "2018-04-25"
+source: "https://www.lexfind.ch/tolv/173573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -36,8 +36,7 @@ c) le département de l’environnement, des transports et de l’agriculture (1
 lorsqu’aucun intérêt prépondérant ne s’y oppose.
 3 Lors de l’octroi de la permission, l’autorité compétente tient compte des intérêts légitimes du requérant, de ceux des autres usagers du domaine public et des voisins, de ceux
 découlant des concessions ou droits d’usage exclusifs concédés par les autorités compétentes, ainsi que du besoin d’animation de la zone concernée.
-4 La commission des monuments, de la nature et des sites ou la commission du Vieux Carouge doit, dans les limites de ses compétences, être consultée préalablement pour les
-immeubles suivants :
+4 L'office du patrimoine et des sites doit, dans les limites de ses compétences, être consulté préalablement pour les immeubles suivants : (14)
 a) immeubles classés ou inscrits à l’inventaire ainsi que les immeubles situés dans les périmètres des plans de sites, au sens des articles 7, 10 et 38 de la loi sur la protection
 des monuments, de la nature et des sites, du 4 juin 1976;
 b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
@@ -332,6 +331,7 @@ R concernant l’utilisation du domaine public
 24.07.2013
 15.05.2014
 25.06.2014
+18.04.2018
 
 15.11.2001
 15.09.2005
@@ -343,6 +343,7 @@ R concernant l’utilisation du domaine public
 31.07.2013
 15.05.2014
 02.07.2014
+25.04.2018
 
 Modifications :
 1. n.t. : dénomination du département (1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
@@ -362,3 +363,4 @@ a. : 2, 12-17
 11. n. : 1/1c, 2; n.t. : 50/2
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1c, 2 (note), 2/1 phr. 1, 2/2, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 49B/1, 49C/1, 49C/2, 49/3, 50/2, 56/2, 57)
 13. n.t. : 1/1a
+14. n.t. : 1/4 phr. 1
