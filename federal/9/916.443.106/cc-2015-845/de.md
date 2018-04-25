@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180309/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180309-de-pdf-a.pdf"
+version: "2018-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 9. März 2018)
+vom 18. November 2015 (Stand am 26. April 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -259,12 +259,12 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 (AS 2016 1661), vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441),
 vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017
 (AS 2017 107), vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703),
-vom 24. März 2017 (AS 2017 1679), vom 30. Mai 2017 (AS 2017 3269), vom
-27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 16. Aug. 2017
-(AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017
-(AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 8. Febr. 2018 (AS 2018 557), vom
-20. Febr. 2018 (AS 2018 861), vom 22. Febr. 2018 (AS 2018 867) und vom
-7. März 2018, in Kraft seit 9. März 2018 (AS 2018 997).
+vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom
+8. Aug. 2017 (AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017
+(AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
+vom 8. Febr. 2018 (AS 2018 557), vom 20. Febr. 2018 (AS 2018 861), vom
+22. Febr. 2018 (AS 2018 867), vom 7. März 2018 (AS 2018 997) und vom
+24. April 2018, in Kraft seit 26. April 2018 (AS 2018 1659).
 
 4
 
@@ -301,7 +301,7 @@ Entscheidung 93/195/EWG der Kommission vom 2. Februar 1993
 über die tierseuchenrechtlichen Bedingungen und die Beurkundung
 für die Wiedereinfuhr von registrierten Renn-, Turnier- und für
 kulturelle Veranstaltungen bestimmten Pferden nach vorübergehender
-Ausfuhr, ABl. L 86 vom 6.4.1993, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/218, ABl. L 42 vom 15.2.2018, S. 54.
+Ausfuhr, ABl. L 86 vom 6.4.1993, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/518, ABl. L 84 vom 28.3.2018, S. 27.
 
 8.
 
@@ -461,7 +461,7 @@ denen die Mitgliedstaaten die Einfuhr von lebenden Equiden sowie
 von Equidensperma, -eizellen und -embryonen zulassen, und zur
 Änderung der Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73
 vom 11.3.2004, S. 1; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2018/218, ABl. L 42 vom 15.2.2018, S. 54.
+(EU) 2018/518, ABl. L 84 vom 28.3.2018, S. 27.
 
 25. Verordnung (EG)
 Nr. 136/2004
@@ -1039,7 +1039,7 @@ Publikationsdaten
 Durchführungsbeschluss (EU) 2017/675 der Kommission vom
 7. April 2017 über Massnahmen zum Schutz der Union gegen die
 Einschleppung des Maul- und Klauenseuche-Virus aus Algerien,
-ABl. L 97 vom 8.4.2017, S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/887, ABl. L 135, vom 24.5.2017, S. 25.
+ABl. L 97 vom 8.4.2017, S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/489, ABl. L 81 vom 23.3.2018, S. 20.
 
 85. Durchführungsbeschluss (EU)
 2017/2181

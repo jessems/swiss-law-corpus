@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180309-fr-pdf-a.pdf"
+version: "2018-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 9 mars 2018)
+du 18 novembre 2015 (Etat le 26 avril 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -265,12 +265,11 @@ du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
 (RO 2016 1661), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
-du 24 mars 2017 (RO 2017 1679), du 30 mai 2017 (RO 2017 3269), du 27 juin 2017
-(RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017 (RO 2017 4039), du
-28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017
-(RO 2018 1), du 8 févr. 2018 (RO 2018 557), du 20 fév. 2018 (RO 2018 861), du
-22 fév. 2018 (RO 2018 867) et du 7 mars 2018, en vigueur depuis le 9 mars 2018
-(RO 2018 997).
+du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO
+2017 3969), du 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27
+nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 8 févr. 2018 (RO 2018
+557), du 20 fév. 2018 (RO 2018 861), du 22 fév. 2018 (RO 2018 867), du 7 mars 2018
+(RO 2018 997) et du 24 avr. 2018, en vigueur depuis le 26 avr. 2018 (RO 2018 1659).
 
 4
 
@@ -307,7 +306,7 @@ Décision 93/195/CEE de la Commission du 2 février 1993 relative aux
 conditions sanitaires et à la certification sanitaire requises pour la
 réadmission de chevaux enregistrés en vue des courses, de la compétition et de manifestations culturelles après exportation temporaire,
 JO L 86 du 6.4.1993, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2018/218, JO L 42 du 15.2.2018, p. 54.
+d’exécution (UE) 2018/518, JO L 84 du 28.3.2018, p. 27.
 
 8.
 
@@ -461,7 +460,7 @@ la liste des pays tiers et des parties de territoires de ces pays en provenance 
 d’équidés vivants et de sperme, d’ovules et d’embryons de l’espèce
 équine, et modifiant les décisions 93/195/CEE et 94/63/CE, JO L 73
 du 11.3.2004, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2018/218, JO L 42 du 15.2.2018, p. 54.
+d’exécution (UE) 2018/518, JO L 84 du 28.3.2018, p. 27.
 
 25. Règlement (CE)
 no 136/2004
@@ -1054,7 +1053,7 @@ Décision d’exécution (UE) 2017/675 de la Commission du
 7 avril 2017 relative à des mesures visant à prévenir l’introduction du
 virus de la fièvre aphteuse dans l’Union à partir de l’Algérie, JO L 97
 du 8.4.2017, p. 31; modifiée en dernier lieu par la décision
-d’exécution (UE) 2017/887, JO L 135 du 24.5.2017, p. 25.
+d’exécution (UE) 2018/489, JO L 81 du 23.3.2018, p. 20.
 
 85. Décision
 d’exécution (UE)
