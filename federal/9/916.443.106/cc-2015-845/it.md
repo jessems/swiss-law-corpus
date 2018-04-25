@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180309/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180309-it-pdf-a.pdf"
+version: "2018-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 9 marzo 2018)
+del 18 novembre 2015 (Stato 26 aprile 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -257,11 +257,11 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 2016 1661), dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3
 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017
 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017
-(RU 2017 1679), del 30 mag. 2017 (RU 2017 3269), del 27 giu. 2017 (RU 2017 3635),
-dell’8 ago. 2017 (RU 2017 3969), del 16 ago. 2017 (RU 2017 4039), del 28 nov. 2017
-(RU 2017 6511), del 27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1), dell’8
-feb. 2018 (RU 2018 557), del 20 feb. 2018 (RU 2018 861), del 22 feb. 2018 (RU 2018
-867) e del 7 mar. 2018, in vigore dal 9 mar. 2018 (RU 2018 997).
+(RU 2017 1679), del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del
+16 ago. 2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU
+2017 6507), del 29 dic. 2017 (RU 2018 1), dell’8 feb. 2018 (RU 2018 557), del 20 feb.
+2018 (RU 2018 861), del 22 feb. 2018 (RU 2018 867) del 7 mar. 2018 (RU 2018 997) e
+del 24 apr. 2018, in vigore dal 26 apr. 2018 (RU 2018 1659).
 
 4
 
@@ -295,12 +295,10 @@ Decisione
 93/195/CEE
 
 Decisione 93/195/CEE della Commissione, del 2 febbraio 1993,
-relativa alle condizioni di polizia sanitaria e alla certificazione
-veterinaria cui è subordinata la reintroduzione di cavalli registrati per
-corse, competizioni e manifestazioni culturali dopo un’esportazione
-temporanea, GU L 86 del 6.4.1993, pag. 1; modificata da ultimo dalla
-decisione di esecuzione (UE) 2018/218, GU L 42 del 15.2.2018,
-pag. 54.
+relativa alle condizioni di polizia sanitaria e alla certificazione veterinaria cui è subordinata la reintroduzione di cavalli registrati per corse,
+competizioni e manifestazioni culturali dopo un’esportazione temporanea, GU L 86 del 6.4.1993, pag. 1; modificata da ultimo dalla
+decisione di esecuzione (UE) 2018/518, GU L 84 del 28.3.2018,
+pag. 27.
 
 8.
 
@@ -445,7 +443,7 @@ stabilisce l’elenco dei paesi terzi e delle parti di territorio dei paesi
 terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi
 nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004,
 pag. 1; modificata da ultimo dalla decisione di esecuzione (UE)
-2018/218, GU L 42 del 15.2.2018, pag. 54.
+2018/518, GU L 84 del 28.3.2018, pag. 27.
 
 25. Regolamento (CE) Regolamento (CE) n. 136/2004 della Commissione, del 22 gennaio
 n. 136/2004
@@ -976,10 +974,10 @@ Parlamento europeo e del Consiglio, GU L 29 del 3.2.2017, pag. 21.
 esecuzione (UE)
 2017/675
 
-Decisione di esecuzione (UE) 2017/675 della Commissione,
-del 7 aprile 2017, relativa a misure volte a prevenire l’introduzione
+Decisione di esecuzione (UE) 2017/675 della Commissione, del
+7 aprile 2017, relativa a misure volte a prevenire l’introduzione
 nell’Unione del virus dell’afta epizootica dall’Algeria, GU L 97
-dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE) 2017/887; GU L 135 del 24.5.2017, pag. 25.
+dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE) 2018/489; GU L 81 del 23.3.2018, pag. 20
 
 85. Decisione di
 esecuzione (UE)
