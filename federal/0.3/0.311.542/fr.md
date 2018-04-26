@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2015-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20151223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20151223-fr-pdf-a.pdf"
+version: "2018-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20180427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20180427-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 23 décembre 2015)
+(Etat le 27 avril 2018)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -543,7 +543,7 @@ des femmes et des enfants. Prot. add.
 
 0.311.542
 
-Champ d’application le 23 décembre 20155
+Champ d’application le 27 avril 20185
 Etats parties
 
 Ratification
@@ -741,7 +741,7 @@ Entrée en vigueur
 2004
 
 RO 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465,
-2014 3197, 2016 45.
+2014 3197, 2016 45, 2018 1781.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -776,6 +776,7 @@ Espagne
 Estonie
 Etats-Unis*
 Ethiopie*
+Fidji*
 Finlande
 France
 Gabon
@@ -797,10 +798,9 @@ Indonésie*
 Iraq
 Irlande
 Islande
-Israël
+Israël*
 Italie
 Jamaïque
-Jordanie
 
 28 octobre
 5 novembre
@@ -820,6 +820,7 @@ Jordanie
 12 mai
 3 novembre
 22 juin
+19 septembre
 7 septembre
 29 octobre
 22 septembre
@@ -844,7 +845,6 @@ Jordanie
 23 juillet
 2 août
 29 septembre
-11 juin
 
 12
 
@@ -868,6 +868,7 @@ Entrée en vigueur
 2004
 2005
 2012 A
+2017 A
 2006
 2002
 2010 A
@@ -892,7 +893,6 @@ Entrée en vigueur
 2008
 2006
 2003
-2009 A
 
 27 novembre
 5 décembre
@@ -912,6 +912,7 @@ Entrée en vigueur
 11 juin
 3 décembre
 22 juillet
+19 octobre
 7 octobre
 25 décembre
 22 octobre
@@ -936,7 +937,6 @@ Entrée en vigueur
 22 août
 1er septembre
 25 décembre
-11 juillet
 
 2005
 2015
@@ -956,6 +956,7 @@ Entrée en vigueur
 2004
 2005
 2012
+2017
 2006
 2003
 2010
@@ -980,7 +981,6 @@ Entrée en vigueur
 2008
 2006
 2003
-2009
 
 Prévention, répression et punition de la traite des personnes, en particulier
 des femmes et des enfants. Prot. add.
@@ -992,6 +992,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Japon
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
@@ -1010,6 +1012,7 @@ Macédoine
 Madagascar
 Malaisie*
 Malawi*
+Maldives
 Mali
 Malte
 Maroc
@@ -1032,9 +1035,9 @@ Norvège
 Nouvelle-Zélande b
 Oman
 Ouzbékistan*
-Panama
-Paraguay
 
+11 juillet
+11 juin
 31 juillet
 5 janvier
 2 octobre
@@ -1053,6 +1056,7 @@ Paraguay
 15 septembre
 26 février
 17 mars
+14 septembre
 12 avril
 24 septembre
 25 avril
@@ -1075,13 +1079,13 @@ Paraguay
 19 juillet
 13 mai
 12 août
-18 août
-22 septembre
 
 0.311.542
 
 Entrée en vigueur
 
+2017
+2009 A
 2008 A
 2005 A
 2003
@@ -1100,6 +1104,7 @@ Entrée en vigueur
 2005
 2009 A
 2005 A
+2016 A
 2002
 2003
 2011 A
@@ -1122,9 +1127,9 @@ Entrée en vigueur
 2002
 2005 A
 2008
-2004
-2004
 
+10 août
+11 juillet
 30 août
 4 février
 25 décembre
@@ -1143,6 +1148,7 @@ Entrée en vigueur
 15 octobre
 28 mars
 16 avril
+14 octobre
 25 décembre
 25 décembre
 25 mai
@@ -1165,9 +1171,9 @@ Entrée en vigueur
 25 décembre
 12 juin
 11 septembre
-17 septembre
-22 octobre
 
+2017
+2009
 2008
 2005
 2003
@@ -1186,6 +1192,7 @@ Entrée en vigueur
 2005
 2009
 2005
+2016
 2003
 2003
 2011
@@ -1208,14 +1215,13 @@ Entrée en vigueur
 2003
 2005
 2008
-2004
-2004
-
 13
 
 0.311.542
 
 Répression de certains délits
+
+Entrée en vigueur
 
 Etats parties
 
@@ -1224,6 +1230,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Palestine
+Panama
+Paraguay
 Pays-Bas c
 Aruba
 Partie caraïbe (Bonaire,
@@ -1264,19 +1273,28 @@ Tanzanie
 Tchad
 Thaïlande*
 Timor-Leste
-Togo
-Trinité-et-Tobago
-Tunisie*
 
+29 décembre
+18 août
+22 septembre
 27 juillet
 18 janvier
 
+2017 A
+2004
+2004
 2005
 2007
 
+28 janvier
+17 septembre
+22 octobre
 26 août
 18 janvier
 
+2018
+2004
+2004
 2005
 2007
 
@@ -1317,9 +1335,6 @@ Tunisie*
 18 août
 17 octobre
 9 novembre
-8 mai
-6 novembre
-14 juillet
 
 2010
 2002
@@ -1358,9 +1373,6 @@ Tunisie*
 2009 A
 2013
 2009 A
-2009
-2007
-2003
 
 10 octobre
 25 décembre
@@ -1399,9 +1411,6 @@ Tunisie*
 17 septembre
 16 novembre
 9 décembre
-7 juin
-6 décembre
-25 décembre
 
 2010
 2003
@@ -1440,13 +1449,8 @@ Tunisie*
 2009
 2013
 2009
-2009
-2007
-2003
 
 14
-
-Entrée en vigueur
 
 Prévention, répression et punition de la traite des personnes, en particulier
 des femmes et des enfants. Prot. add.
@@ -1458,6 +1462,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Togo
+Trinité-et-Tobago
+Tunisie*
 Turkménistan
 Turquie
 Ukraine*
@@ -1468,6 +1475,9 @@ Vietnam*
 Zambie
 Zimbabwe*
 
+8 mai
+6 novembre
+14 juillet
 28 mars
 25 mars
 21 mai
@@ -1482,6 +1492,9 @@ Zimbabwe*
 
 Entrée en vigueur
 
+2009
+2007
+2003
 2005 A
 2003
 2004
@@ -1492,6 +1505,9 @@ Entrée en vigueur
 2005 A
 2013 A
 
+7 juin
+6 décembre
+25 décembre
 27 avril
 25 décembre
 20 juin
@@ -1502,6 +1518,9 @@ Entrée en vigueur
 24 mai
 12 janvier
 
+2009
+2007
+2003
 2005
 2003
 2004
@@ -1514,7 +1533,7 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Le Prot. ne s’applique pas aux Iles Féroé et au Groenland.
 b Le Prot. ne s’applique pas à Tokélaou.

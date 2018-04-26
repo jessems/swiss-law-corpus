@@ -4,12 +4,12 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2015-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20151223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20151223-de-pdf-a.pdf"
+version: "2018-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20180427/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20180427-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.311.542
 
@@ -18,11 +18,11 @@ zur Verhütung, Bekämpfung und Bestrafung des
 Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen
 gegen die grenzüberschreitende organisierte Kriminalität
 Abgeschlossen in New York am 15. November 2000
-Von der Bundesversammlung genehmigt am 23. Juni 20062
+Von der Bundesversammlung genehmigt am 23. Juni 20061
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 23. Dezember 2015)
+(Stand am 27. April 2018)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -44,13 +44,12 @@ im Hinblick auf die Resolution 53/111 der Generalversammlung vom 9. Dezember
 Kriminalität auszuarbeiten und unter anderem die Ausarbeitung einer internationalen
 Übereinkunft zur Bekämpfung des Frauen- und Kinderhandels zu erörtern,
 überzeugt, dass die Ergänzung des Übereinkommens der Vereinten Nationen gegen
-die grenzüberschreitende organisierte Kriminalität3 durch eine internationale ÜberAS 2006 5917; BBl 2005 6693
+die grenzüberschreitende organisierte Kriminalität2 durch eine internationale Übereinkunft zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, ins-
+
+AS 2006 5917; BBl 2005 6693
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 Bst. b des BB vom 23. Juni 2006 (AS 2006 5859)
-3
+2
 SR 0.311.54
 
 1
@@ -59,7 +58,7 @@ SR 0.311.54
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-einkunft zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels, für die Verhütung und Bekämpfung
+besondere des Frauen- und Kinderhandels, für die Verhütung und Bekämpfung
 dieser Art der Kriminalität von Nutzen sein wird,
 sind wie folgt übereingekommen:
 
@@ -385,8 +384,8 @@ Vorbehaltsklausel
 
 (1) Dieses Protokoll berührt nicht die Rechte, Verpflichtungen und Verantwortlichkeiten von Staaten und Einzelpersonen nach dem Völkerrecht, namentlich dem
 humanitären Völkerrecht und dem Völkerrecht auf dem Gebiet der Menschenrechte
-und insbesondere, soweit anwendbar, dem Abkommen von 19514 und dem Protokoll
-von 19675 über die Rechtsstellung der Flüchtlinge und dem darin verankerten
+und insbesondere, soweit anwendbar, dem Abkommen von 19513 und dem Protokoll
+von 19674 über die Rechtsstellung der Flüchtlinge und dem darin verankerten
 Grundsatz der Nichtzurückweisung.
 (2) Die in diesem Protokoll genannten Massnahmen sind so auszulegen und anzuwenden, dass Personen nicht auf Grund dessen, dass sie Opfer des Menschenhandels
 sind, diskriminiert werden. Die Auslegung und Anwendung dieser Massnahmen
@@ -411,8 +410,8 @@ Absatz 2 nicht gebunden.
 (4) Ein Vertragsstaat, der einen Vorbehalt nach Absatz 3 angebracht hat, kann diesen
 Vorbehalt jederzeit durch eine an den Generalsekretär der Vereinten Nationen gerichtete Notifikation zurückziehen.
 
+3
 4
-5
 
 8
 
@@ -435,7 +434,7 @@ Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär 
 hinterlegen, wenn dies mindestens einer ihrer Mitgliedstaaten getan hat. In dieser
 Ratifikations-, Annahme- oder Genehmigungsurkunde erklärt die Organisation den
 Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Protokoll erfassten
-Angelegenheiten. Die Organisation teilt dem Verwahrer6 auch jede massgebliche
+Angelegenheiten. Die Organisation teilt dem Verwahrer5 auch jede massgebliche
 Änderung des Umfangs ihrer Zuständigkeiten mit.
 (4) Dieses Protokoll steht jedem Staat und jeder Organisation der regionalen Wirtschaftsintegration, von der mindestens ein Mitgliedstaat Vertragspartei dieses Protokolls ist, zum Beitritt offen. Die Beitrittsurkunden werden beim Generalsekretär der
 Vereinten Nationen hinterlegt. Bei ihrem Beitritt erklärt eine Organisation der regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeiten in Bezug auf die
@@ -453,7 +452,7 @@ beziehungsweise die dieses Protokoll nach Hinterlegung der vierzigsten entsprech
 diesen Staat beziehungsweise diese Organisation oder zum Zeitpunkt des Inkrafttretens dieses Protokolls nach Absatz 1 in Kraft, je nachdem, welcher Zeitpunkt der
 spätere ist.
 
-6
+5
 
 Für Österreich (durchgehend): Depositär
 
@@ -470,10 +469,10 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 Vertragsstaat des Protokolls eine Änderung vorschlagen und sie beim Generalsekretär der Vereinten Nationen einreichen; dieser leitet die vorgeschlagene Änderung den
 Vertragsstaaten und der Konferenz der Vertragsparteien des Übereinkommens zu,
 damit diese den Vorschlag prüfen und darüber beschliessen können. Die Vertragsstaaten dieses Protokolls, die in der Konferenz der Vertragsparteien zusammentreten,
-bemühen sich nach Kräften um eine Einigung durch Konsens über jede Änderung. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung
-erzielt, so ist als letztes Mittel eine Zweidrittelmehrheit der auf der Sitzung der
-Konferenz der Vertragsparteien anwesenden und abstimmenden Vertragsstaaten
-dieses Protokolls erforderlich, um die Änderung zu beschliessen.
+bemühen sich nach Kräften um eine Einigung durch Konsens über jede Änderung.
+Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt,
+so ist als letztes Mittel eine Zweidrittelmehrheit der auf der Sitzung der Konferenz
+der Vertragsparteien anwesenden und abstimmenden Vertragsstaaten dieses Protokolls erforderlich, um die Änderung zu beschliessen.
 (2) Organisationen der regionalen Wirtschaftsintegration üben in Angelegenheiten
 ihrer Zuständigkeit ihr Stimmrecht nach diesem Artikel mit der Anzahl von Stimmen aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses
 Protokolls sind. Diese Organisationen üben ihr Stimmrecht nicht aus, wenn ihre
@@ -500,11 +499,11 @@ Art. 20
 Verwahrer und Sprachen
 
 (1) Der Generalsekretär der Vereinten Nationen wird zum Verwahrer dieses Protokolls bestimmt.
-(2) Die Urschrift7 dieses Protokolls, dessen arabischer, chinesischer, englischer,
+(2) Die Urschrift6 dieses Protokolls, dessen arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist,
 wird beim Generalsekretär der Vereinten Nationen hinterlegt.
 
-7
+6
 
 10
 
@@ -525,7 +524,7 @@ befugten Bevollmächtigten dieses Protokoll unterschrieben.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 23. Dezember 20158
+Geltungsbereich am 27. April 20187
 Vertragsstaaten
 
 Ratifikation
@@ -696,13 +695,13 @@ El Salvador*
 17. April
 2004
 
-8
+7
 
 12
 
 AS 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465,
-2014 3197 und 2016 45. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2014 3197, 2016 45, 2018 1781. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.311.542
 
@@ -720,6 +719,7 @@ Inkrafttreten
 Eritrea*
 Estland
 Europäische Union*
+Fidschi*
 Finnland
 Frankreich
 Gabun
@@ -739,9 +739,10 @@ Indonesien*
 Irak
 Irland
 Island
-Israel
+Israel*
 Italien
 Jamaika
+Japan
 Jordanien
 Kambodscha
 Kamerun
@@ -757,14 +758,12 @@ Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba*
-Kuwait
-Laos*
-Lesotho
 
 25. September 2014 B
 12. Mai
 2004
 6. September 2006
+19. September 2017 B
 7. September 2006
 29. Oktober
 2002
@@ -801,6 +800,8 @@ Lesotho
 2. August
 2006
 29. September 2003
+11. Juli
+2017
 11. Juni
 2009 B
 2. Juli
@@ -829,10 +830,6 @@ Lesotho
 2003
 20. Juni
 2013 B
-12. Mai
-2006 B
-26. September 2003 B
-24. September 2003
 
 25. Oktober
 2014
@@ -840,6 +837,8 @@ Lesotho
 2004
 6. Oktober
 2006
+19. Oktober
+2017
 7. Oktober
 2006
 25. Dezember 2003
@@ -878,6 +877,8 @@ Lesotho
 2008
 1. September 2006
 25. Dezember 2003
+10. August
+2017
 11. Juli
 2009
 1. August
@@ -902,10 +903,7 @@ Lesotho
 25. Dezember 2003
 20. Juli
 2013
-11. Juni
-2006
-25. Dezember 2003
-25. Dezember 2003
+
 13
 
 0.311.542
@@ -920,6 +918,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kuwait
+Laos*
+Lesotho
 Lettland
 Libanon
 Liberia
@@ -930,6 +931,7 @@ Luxemburg
 Madagaskar
 Malawi*
 Malaysia*
+Malediven
 Mali
 Malta
 Marokko
@@ -957,13 +959,13 @@ Nigeria
 Norwegen
 Oman
 Österreich
+Palästina
 Panama
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
 
+12. Mai
+2006 B
+26. September 2003 B
+24. September 2003
 25. Mai
 2004
 5. Oktober
@@ -981,6 +983,7 @@ Portugal
 2005 B
 26. Februar
 2009 B
+14. September 2016 B
 12. April
 2002
 24. September 2003
@@ -1017,6 +1020,10 @@ Portugal
 18. Januar
 2007
 
+11. Juni
+2006
+25. Dezember 2003
+25. Dezember 2003
 24. Juni
 2004
 4. November 2005
@@ -1035,6 +1042,8 @@ Portugal
 2005
 28. März
 2009
+14. Oktober
+2016
 25. Dezember 2003
 25. Dezember 2003
 25. Mai
@@ -1076,15 +1085,8 @@ Portugal
 13. Mai
 2005 B
 15. September 2005
+29. Dezember 2017 B
 18. August
-2004
-22. September 2004
-23. Januar
-2002
-28. Mai
-2002
-26. September 2003
-10. Mai
 2004
 
 10. Oktober
@@ -1097,14 +1099,9 @@ Portugal
 2005
 15. Oktober
 2005
+28. Januar
+2018
 17. September 2004
-22. Oktober
-2004
-25. Dezember 2003
-25. Dezember 2003
-25. Dezember 2003
-9. Juni
-2004
 
 14
 
@@ -1121,6 +1118,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
 Ruanda
 Rumänien
 Russland
@@ -1159,12 +1161,15 @@ Tschechische Republik
 Tunesien*
 Türkei
 Turkmenistan
-Ukraine*
-Ungarn
-Uruguay
-Usbekistan*
-Venezuela
 
+22. September 2004
+23. Januar
+2002
+28. Mai
+2002
+26. September 2003
+10. Mai
+2004
 26. September 2003
 4. Dezember 2002
 26. Mai
@@ -1230,16 +1235,14 @@ Venezuela
 2003
 28. März
 2005 B
-21. Mai
-2004
-22. Dezember 2006
-4. März
-2005
-12. August
-2008
-13. Mai
-2002
 
+22. Oktober
+2004
+25. Dezember 2003
+25. Dezember 2003
+25. Dezember 2003
+9. Juni
+2004
 25. Dezember 2003
 25. Dezember 2003
 25. Juni
@@ -1300,14 +1303,6 @@ Venezuela
 25. Dezember 2003
 27. April
 2005
-20. Juni
-2004
-21. Januar
-2007
-3. April
-2005
-11. September 2008
-25. Dezember 2003
 15
 
 0.311.542
@@ -1322,6 +1317,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ukraine*
+Ungarn
+Uruguay
+Usbekistan*
+Venezuela
 Vereinigte Arabische Emirate*
 Vereinigte Staaten*
 Vereinigtes Königreich
@@ -1329,6 +1329,15 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+21. Mai
+2004
+22. Dezember 2006
+4. März
+2005
+12. August
+2008
+13. Mai
+2002
 21. Januar
 2009 B
 3. November 2005
@@ -1341,6 +1350,14 @@ Zypern
 6. August
 2003
 
+20. Juni
+2004
+21. Januar
+2007
+3. April
+2005
+11. September 2008
+25. Dezember 2003
 20. Februar
 2009
 3. Dezember 2005

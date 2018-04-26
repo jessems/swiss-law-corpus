@@ -4,12 +4,12 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2015-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20151223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20151223-it-pdf-a.pdf"
+version: "2018-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20180427/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20180427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.311.542
 
@@ -18,11 +18,11 @@ della Convenzione delle Nazioni Unite contro la criminalità
 organizzata transnazionale per prevenire, reprimere e punire la
 tratta di persone, in particolare di donne e bambini
 Concluso a New York il 15 novembre 2000
-Approvato dall’Assemblea federale il 23 giugno 20062
+Approvato dall’Assemblea federale il 23 giugno 20061
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 23 dicembre 2015)
+(Stato 27 aprile 2018)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -39,7 +39,7 @@ ricordando la risoluzione dell’Assemblea Generale 53/111 del 9 dicembre 1998, 
 la quale l’Assemblea ha deciso di istituire un comitato intergovernativo ad hoc a
 composizione universale al fine di elaborare una convenzione internazionale generale contro la criminalità organizzata trasnazionale e di esaminare l’elaborazione, tra
 gli altri, di uno strumento internazionale in materia di tratta di donne e bambini,
-convinti del fatto che l’integrazione della Convenzione3 delle Nazioni Unite contro
+convinti del fatto che l’integrazione della Convenzione2 delle Nazioni Unite contro
 la criminalità organizzata transnazionale con uno strumento internazionale per la
 prevenzione, repressione e punizione della tratta di persone, in particolare di donne e
 bambini, sarà utile nel prevenire e combattere tale tipo di reato,
@@ -47,10 +47,8 @@ hanno convenuto quanto segue:
 
 RU 2006 5917; FF 2005 5961
 1
-Dal testo originale francese.
-2
 Art.1 cpv. 1 lett. b del DF del 23 giu. 2006 (RU 2006 5859).
-3
+2
 RS 0.311.54
 
 1
@@ -126,8 +124,8 @@ d)
 
 «bambino» indica qualsiasi persona al di sotto di 18 anni.
 
-Prevenire, reprimere e punire la tratta di persone, in particolare di donne
-e bambini. Prot. add.
+Prevenizione, repressione e punizione della tratta di persone,
+in particolare di donne e bambini. Prot. add.
 
 Art. 4
 
@@ -248,8 +246,8 @@ all’epoca dell’ingresso nel territorio dello Stato Parte d’accoglienza.
 (4) Al fine di facilitare il ritorno della vittima della tratta di persone che non possieda l’adeguata documentazione, lo Stato Parte di cui quella persona è cittadina o
 4
 
-Prevenire, reprimere e punire la tratta di persone, in particolare di donne
-e bambini. Prot. add.
+Prevenizione, repressione e punizione della tratta di persone,
+in particolare di donne e bambini. Prot. add.
 
 0.311.542
 
@@ -354,8 +352,8 @@ comunicazione.
 
 6
 
-Prevenire, reprimere e punire la tratta di persone, in particolare di donne
-e bambini. Prot. add.
+Prevenizione, repressione e punizione della tratta di persone,
+in particolare di donne e bambini. Prot. add.
 
 Art. 12
 
@@ -391,7 +389,7 @@ Clausola di salvaguardia
 (1) Nessuna disposizione del presente Protocollo pregiudica i diritti, gli obblighi e
 le responsabilità degli Stati ed individui ai sensi del diritto internazionale, compreso
 il diritto internazionale umanitario e il diritto internazionale dei diritti umani e, in
-particolare, laddove applicabile, la Convenzione del 19514 e il Protocollo del 19675
+particolare, laddove applicabile, la Convenzione del 19513 e il Protocollo del 19674
 relativi allo Status dei Rifugiati e il principio di non allontanamento.
 (2) Le misure di cui al presente Protocollo sono interpretate ed applicate in modo
 non discriminatorio alle persone sulla base del fatto che sono vittime della tratta di
@@ -409,8 +407,8 @@ negoziale in un lasso di tempo ragionevole, è oggetto, su richiesta di uno di q
 Stati Parte, di arbitrato. Se, sei mesi dopo la data della richiesta di arbitrato, gli Stati
 Parte non riescono ad accordarsi sull’organizzazione dell’arbitrato, uno qualunque di
 
+3
 4
-5
 
 RS 0.142.30
 RS 0.142.301
@@ -464,8 +462,8 @@ organizzazione regionale d’integrazione economica è considerato come strument
 integrativo degli strumenti già depositati dagli Stati membri di tale organizzazione.
 8
 
-Prevenire, reprimere e punire la tratta di persone, in particolare di donne
-e bambini. Prot. add.
+Prevenizione, repressione e punizione della tratta di persone,
+in particolare di donne e bambini. Prot. add.
 
 0.311.542
 
@@ -524,12 +522,12 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 10
 
-Prevenire, reprimere e punire la tratta di persone, in particolare di donne
-e bambini. Prot. add.
+Prevenizione, repressione e punizione della tratta di persone,
+in particolare di donne e bambini. Prot. add.
 
 0.311.542
 
-Campo d’applicazione il 23 dicembre 20156
+Campo d’applicazione il 27 aprile 20185
 Stati partecipanti
 
 Ratifica
@@ -611,7 +609,7 @@ Colombia*
 6 agosto
 4 agosto
 
-6
+5
 
 Entrata in vigore
 
@@ -727,9 +725,9 @@ Entrata in vigore
 2004
 
 RU 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465,
-2014 3197 e 2016 45.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+2014 3197, 2016 45 e 2018 1781.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -750,7 +748,7 @@ Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
-Danimarcaa
+Danimarca a
 Dominica
 Dominicana, Repubblica
 Ecuador*
@@ -760,6 +758,7 @@ Emirati Arabi Uniti*
 Eritrea*
 Estonia
 Etiopia*
+Figi*
 Filippine
 Finlandia
 Francia
@@ -769,6 +768,7 @@ Georgia
 Germania
 Ghana
 Giamaica
+Giappone
 Gibuti
 Giordania
 Grecia*
@@ -785,8 +785,6 @@ Indonesia*
 Iraq
 Irlanda
 Islanda
-Israele
-Italia
 
 28 ottobre
 5 novembre
@@ -804,6 +802,7 @@ Italia
 25 settembre
 12 maggio
 22 giugno
+19 settembre
 28 maggio
 7 settembre
 29 ottobre
@@ -813,6 +812,7 @@ Italia
 14 giugno
 21 agosto
 29 settembre
+11 luglio
 20 aprile
 11 giugno
 11 gennaio
@@ -829,8 +829,6 @@ Italia
 9 febbraio
 17 giugno
 22 giugno
-23 luglio
-2 agosto
 
 12
 
@@ -852,6 +850,7 @@ Entrata in vigore
 2014 A
 2004
 2012 A
+2017 A
 2002
 2006
 2002
@@ -861,6 +860,7 @@ Entrata in vigore
 2006
 2012 A
 2003
+2017
 2005 A
 2009 A
 2011
@@ -877,8 +877,6 @@ Entrata in vigore
 2009 A
 2010
 2010
-2008
-2006
 
 27 novembre
 5 dicembre
@@ -896,6 +894,7 @@ Entrata in vigore
 25 ottobre
 11 giugno
 22 luglio
+19 ottobre
 25 dicembre
 7 ottobre
 25 dicembre
@@ -905,6 +904,7 @@ Entrata in vigore
 14 luglio
 20 settembre
 25 dicembre
+10 agosto
 20 maggio
 11 luglio
 10 febbraio
@@ -921,8 +921,6 @@ Entrata in vigore
 11 marzo
 17 luglio
 22 luglio
-22 agosto
-1° settembre
 
 2005
 2015
@@ -940,6 +938,7 @@ Entrata in vigore
 2014
 2004
 2012
+2017
 2003
 2006
 2003
@@ -949,6 +948,7 @@ Entrata in vigore
 2006
 2012
 2003
+2017
 2005
 2009
 2011
@@ -965,13 +965,9 @@ Entrata in vigore
 2009
 2010
 2010
-2008
-2006
 
-Prevenire, reprimere e punire la tratta di persone, in particolare di donne
-e bambini. Prot. add.
-
-0.311.542
+Prevenizione, repressione e punizione della tratta di persone,
+in particolare di donne e bambini. Prot. add.
 
 Stati partecipanti
 
@@ -980,8 +976,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Israele*
+Italia
 Kazakistan
 Kenya
 Kirghizistan
@@ -1000,6 +996,7 @@ Macedonia
 Madagascar
 Malawi*
 Malaysia*
+Maldive
 Mali
 Malta
 Marocco
@@ -1019,13 +1016,11 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelandab
+Nuova Zelanda b
 Oman
-Paesi Bassic
-Aruba
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
 
+23 luglio
+2 agosto
 31 luglio
 5 gennaio
 2 ottobre
@@ -1044,6 +1039,7 @@ Sant’Eustachio e Saba)
 15 settembre
 17 marzo
 26 febbraio
+14 settembre
 12 aprile
 24 settembre
 25 aprile
@@ -1065,9 +1061,13 @@ Sant’Eustachio e Saba)
 23 settembre
 19 luglio
 13 maggio
-27 luglio
-18 gennaio
 
+0.311.542
+
+Entrata in vigore
+
+2008
+2006
 2008 A
 2005 A
 2003
@@ -1086,6 +1086,7 @@ Sant’Eustachio e Saba)
 2005
 2005 A
 2009 A
+2016 A
 2002
 2003
 2011 A
@@ -1107,9 +1108,9 @@ Sant’Eustachio e Saba)
 2003
 2002
 2005 A
-2005
-2007
 
+22 agosto
+1° settembre
 30 agosto
 4 febbraio
 25 dicembre
@@ -1128,6 +1129,7 @@ Sant’Eustachio e Saba)
 15 ottobre
 16 aprile
 28 marzo
+14 ottobre
 25 dicembre
 25 dicembre
 25 maggio
@@ -1149,9 +1151,9 @@ Sant’Eustachio e Saba)
 25 dicembre
 25 dicembre
 12 giugno
-26 agosto
-18 gennaio
 
+2008
+2006
 2008
 2005
 2003
@@ -1170,6 +1172,7 @@ Sant’Eustachio e Saba)
 2005
 2005
 2009
+2016
 2003
 2003
 2011
@@ -1191,21 +1194,14 @@ Sant’Eustachio e Saba)
 2003
 2003
 2005
-2005
-2007
 
-10 ottobre
-
-2010
-
-10 ottobre
-
-2010
 13
 
 0.311.542
 
 Repressione di taluni reati
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -1214,6 +1210,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paesi Bassi c
+Aruba
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Palestina
 Panama
 Paraguay
 Perù
@@ -1252,12 +1253,21 @@ Tanzania
 Thailandia*
 Timor-Leste
 Togo
-Trinidad e Tobago
-Tunisia*
-Turchia
-Turkmenistan
-Ucraina*
 
+27 luglio
+18 gennaio
+
+2005
+2007
+
+26 agosto
+18 gennaio
+
+2005
+2007
+
+10 ottobre
+29 dicembre
 18 agosto
 22 settembre
 23 gennaio
@@ -1296,16 +1306,9 @@ Ucraina*
 17 ottobre
 9 novembre
 8 maggio
-6 novembre
-14 luglio
-25 marzo
-28 marzo
-21 maggio
 
-14
-
-Entrata in vigore
-
+2010
+2017 A
 2004
 2004
 2002
@@ -1344,12 +1347,9 @@ Entrata in vigore
 2013
 2009 A
 2009
-2007
-2003
-2003
-2005 A
-2004
 
+10 ottobre
+28 gennaio
 17 settembre
 22 ottobre
 25 dicembre
@@ -1388,12 +1388,9 @@ Entrata in vigore
 16 novembre
 9 dicembre
 7 giugno
-6 dicembre
-25 dicembre
-25 dicembre
-27 aprile
-20 giugno
 
+2010
+2018
 2004
 2004
 2003
@@ -1432,14 +1429,11 @@ Entrata in vigore
 2013
 2009
 2009
-2007
-2003
-2003
-2005
-2004
 
-Prevenire, reprimere e punire la tratta di persone, in particolare di donne
-e bambini. Prot. add.
+14
+
+Prevenizione, repressione e punizione della tratta di persone,
+in particolare di donne e bambini. Prot. add.
 
 Stati partecipanti
 
@@ -1448,6 +1442,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Trinidad e Tobago
+Tunisia*
+Turchia
+Turkmenistan
+Ucraina*
 Ungheria
 Unione Europea*
 Uruguay
@@ -1457,6 +1456,11 @@ Vietnam*
 Zambia
 Zimbabwe*
 
+6 novembre
+14 luglio
+25 marzo
+28 marzo
+21 maggio
 22 dicembre
 6 settembre
 4 marzo
@@ -1470,6 +1474,11 @@ Zimbabwe*
 
 Entrata in vigore
 
+2007
+2003
+2003
+2005 A
+2004
 2006
 2006
 2005
@@ -1479,6 +1488,11 @@ Entrata in vigore
 2005 A
 2013 A
 
+6 dicembre
+25 dicembre
+25 dicembre
+27 aprile
+20 giugno
 21 gennaio
 6 ottobre
 3 aprile
@@ -1488,6 +1502,11 @@ Entrata in vigore
 24 maggio
 12 gennaio
 
+2007
+2003
+2003
+2005
+2004
 2007
 2006
 2005
@@ -1503,7 +1522,7 @@ Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+(DDIP), Sezione Trattati internazionali, 3003 Berna..
 a Il Prot. non vale per la Groenlandia né per le Isole Faeröer.
 b Il Prot. non vale per Tokelau.
 c Per il Regno in Europa.
