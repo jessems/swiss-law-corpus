@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2016-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20160331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20160331-fr-pdf-a.pdf"
+version: "2018-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20180427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20180427-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,12 +22,12 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 31 mars 2016)
+(Etat le 27 avril 2018)
 
-Les Etats Parties au présent Protocole,
+Les États Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
 relative aux droits de l’enfant2 et l’application de ses dispositions, en particulier des
-art. 1, 11, 21 et 32 à 36, il serait approprié d’élargir les mesures que les Etats Parties
+art. 1, 11, 21 et 32 à 36, il serait approprié d’élargir les mesures que les États Parties
 devraient prendre pour garantir la protection de l’enfant contre la vente d’enfants, la
 prostitution des enfants et la pornographie mettant en scène des enfants,
 considérant également que la Convention relative aux droits de l’enfant consacre le
@@ -117,7 +117,7 @@ mettant en scène des enfants. Prot. facultatif
 0.107.2
 
 Art. 1
-Les Etats Parties interdisent la vente d’enfants, la prostitution des enfants et la
+Les États Parties interdisent la vente d’enfants, la prostitution des enfants et la
 pornographie mettant en scène des enfants conformément aux dispositions du présent Protocole.
 Art. 2
 Aux fins du présent Protocole:
@@ -139,7 +139,7 @@ sexuelles explicites, réelles ou simulées, ou toute représentation des organe
 sexuels d’un enfant, à des fins principalement sexuelles.
 
 Art. 3
-1. Chaque Etat Partie veille à ce que, au minimum, les actes et activités suivants
+1. Chaque État Partie veille à ce que, au minimum, les actes et activités suivants
 soient pleinement couverts par son droit pénal, que ces infractions soient commises
 au plan interne ou transnational, par un individu ou de façon organisée:
 a)
@@ -163,10 +163,10 @@ c)
 le fait de produire, de distribuer, de diffuser, d’importer, d’exporter, d’offrir,
 de vendre ou de détenir aux fins susmentionnées, des matériels pornographiques mettant en scène des enfants, tels que définis à l’art. 2.
 
-2. Sous réserve du droit interne d’un Etat Partie, les mêmes dispositions valent en
+2. Sous réserve du droit interne d’un État Partie, les mêmes dispositions valent en
 cas de tentative de commission de l’un quelconque de ces actes, de complicité dans
 sa commission ou de participation à celle-ci.
-3. Tout Etat Partie rend ces infractions passibles de peines appropriées tenant
+3. Tout État Partie rend ces infractions passibles de peines appropriées tenant
 compte de leur gravité.
 3
 
@@ -174,45 +174,45 @@ compte de leur gravité.
 
 Droits de l’homme et libertés fondamentales
 
-4. Sous réserve des dispositions de son droit interne, tout Etat Partie prend, s’il y a
+4. Sous réserve des dispositions de son droit interne, tout État Partie prend, s’il y a
 lieu, les mesures qui s’imposent, afin d’établir la responsabilité des personnes morales pour les infractions visées au par. 1 du présent article. Selon les principes
-juridiques de l’Etat Partie, cette responsabilité peut être pénale, civile ou administrative.
-5. Les Etats Parties prennent toutes les mesures juridiques et administratives appropriées pour s’assurer que toutes les personnes intervenant dans l’adoption d’un
+juridiques de l’État Partie, cette responsabilité peut être pénale, civile ou administrative.
+5. Les États Parties prennent toutes les mesures juridiques et administratives appropriées pour s’assurer que toutes les personnes intervenant dans l’adoption d’un
 enfant agissent conformément aux dispositions des instruments juridiques internationaux applicables.
 Art. 4
-1. Tout Etat Partie prend les mesures nécessaires pour établir sa compétence aux
+1. Tout État Partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions visées au par. 1 de l’art. 3, lorsque ces infractions
 ont été commises sur son territoire ou à bord de navires ou d’aéronefs immatriculés
-dans cet Etat.
-2. Tout Etat Partie peut prendre les mesures nécessaires pour établir sa compétence
+dans cet État.
+2. Tout État Partie peut prendre les mesures nécessaires pour établir sa compétence
 aux fins de connaître des infractions visées au par. 1 de l’art. 3, dans les cas suivants:
 a)
 
-lorsque l’auteur présumé de l’infraction est un ressortissant dudit Etat, ou a
+lorsque l’auteur présumé de l’infraction est un ressortissant dudit État, ou a
 sa résidence habituelle sur le territoire de celui-ci;
 
 b)
 
-lorsque la victime est un ressortissant dudit Etat.
+lorsque la victime est un ressortissant dudit État.
 
-3. Tout Etat Partie prend également les mesures propres à établir sa compétence aux
+3. Tout État Partie prend également les mesures propres à établir sa compétence aux
 fins de connaître des infractions susmentionnées lorsque l’auteur présumé de
-l’infraction est présent sur son territoire et qu’il ne l’extrade pas vers un autre Etat
+l’infraction est présent sur son territoire et qu’il ne l’extrade pas vers un autre État
 Partie au motif que l’infraction a été commise par l’un de ses ressortissants.
 4. Le présent Protocole n’exclut aucune compétence pénale exercée conformément
 aux lois nationales.
 Art. 5
 1. Les infractions visées au par. 1 de l’art. 3 sont de plein droit comprises dans tout
-traité d’extradition en vigueur entre les Etats Parties et sont comprises dans tout
+traité d’extradition en vigueur entre les États Parties et sont comprises dans tout
 traité d’extradition qui sera conclu ultérieurement entre eux, conformément aux
 conditions énoncées dans lesdits traités.
-2. Si un Etat Partie qui subordonne l’extradition à l’existence d’un traité est saisi
-d’une demande d’extradition par un autre Etat Partie avec lequel il n’est pas lié par
+2. Si un État Partie qui subordonne l’extradition à l’existence d’un traité est saisi
+d’une demande d’extradition par un autre État Partie avec lequel il n’est pas lié par
 un traité d’extradition, il peut considérer le présent Protocole comme constituant la
 base juridique de l’extradition en ce qui concerne lesdites infractions. L’extradition
-est subordonnée aux conditions prévues par le droit de l’Etat requis.
-3. Les Etats Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
-reconnaissent lesdites infractions comme cas d’extradition entre eux dans les conditions prévues par le droit de l’Etat requis.
+est subordonnée aux conditions prévues par le droit de l’État requis.
+3. Les États Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
+reconnaissent lesdites infractions comme cas d’extradition entre eux dans les conditions prévues par le droit de l’État requis.
 
 4
 
@@ -221,25 +221,25 @@ mettant en scène des enfants. Prot. facultatif
 
 0.107.2
 
-4. Entre Etats Parties, lesdites infractions sont considérées aux fins d’extradition
+4. Entre États Parties, lesdites infractions sont considérées aux fins d’extradition
 comme ayant été commises non seulement au lieu de leur perpétration, mais aussi
-sur le territoire placé sous la juridiction des Etats tenus d’établir leur compétence en
+sur le territoire placé sous la juridiction des États tenus d’établir leur compétence en
 vertu de l’art. 4.
 5. Si une demande d’extradition est présentée au motif d’une infraction visée au
-par. 1 de l’art. 3, et si l’Etat requis n’extrade pas ou ne veut pas extrader, à raison de
-la nationalité de l’auteur de l’infraction, cet Etat prend les mesures voulues pour
+par. 1 de l’art. 3, et si l’État requis n’extrade pas ou ne veut pas extrader, à raison de
+la nationalité de l’auteur de l’infraction, cet État prend les mesures voulues pour
 saisir ses autorités compétentes aux fins de poursuites.
 Art. 6
-1. Les Etats Parties s’accordent l’entraide la plus large possible pour toute enquête,
+1. Les États Parties s’accordent l’entraide la plus large possible pour toute enquête,
 procédure pénale ou procédure d’extradition relative aux infractions visées au par. 1
 de l’art. 3, y compris pour l’obtention des éléments de preuve dont ils disposent et
 qui sont nécessaires aux fins de la procédure.
-2. Les Etats Parties s’acquittent de leurs obligations en vertu du par. 1 du présent
+2. Les États Parties s’acquittent de leurs obligations en vertu du par. 1 du présent
 article en conformité avec tout traité ou accord d’entraide judiciaire qui peut exister
-entre eux. En l’absence d’un tel traité ou accord, les Etats Parties s’accordent cette
+entre eux. En l’absence d’un tel traité ou accord, les États Parties s’accordent cette
 entraide conformément à leur droit interne.
 Art. 7
-Sous réserve des dispositions de leur droit interne, les Etats Parties:
+Sous réserve des dispositions de leur droit interne, les États Parties:
 a)
 
 prennent des mesures appropriées pour permettre la saisie et la confiscation,
@@ -251,7 +251,7 @@ faciliter la commission,
 
 b)
 
-donnent effet aux demandes de saisie ou de confiscation des biens ou produits visés au paragraphe a) émanant d’un autre Etat Partie;
+donnent effet aux demandes de saisie ou de confiscation des biens ou produits visés au paragraphe a) émanant d’un autre État Partie;
 
 c)
 
@@ -259,7 +259,7 @@ prennent des mesures en vue de fermer provisoirement ou définitivement les
 locaux utilisés pour commettre lesdites infractions.
 
 Art. 8
-1. Les Etats Parties adoptent à tous les stades de la procédure pénale les mesures
+1. Les États Parties adoptent à tous les stades de la procédure pénale les mesures
 nécessaires pour protéger les droits et les intérêts des enfants victimes des pratiques
 proscrites par le présent Protocole, en particulier:
 a)
@@ -304,26 +304,26 @@ g)
 en évitant tout retard indu dans le prononcé du jugement et l’exécution des
 ordonnances ou des décisions accordant une indemnisation aux enfants victimes.
 
-2. Les Etats Parties veillent à ce qu’une incertitude quant à l’âge réel de la victime
+2. Les États Parties veillent à ce qu’une incertitude quant à l’âge réel de la victime
 n’empêche pas l’ouverture d’enquêtes pénales, notamment d’enquêtes visant à
 déterminer cet âge.
-3. Les Etats Parties veillent à ce que, dans la manière dont le système de justice
+3. Les États Parties veillent à ce que, dans la manière dont le système de justice
 pénale traite les enfants victimes des infractions décrites dans le présent Protocole,
 l’intérêt supérieur de l’enfant soit la considération première.
-4. Les Etats Parties prennent des mesures pour dispenser une formation appropriée,
+4. Les États Parties prennent des mesures pour dispenser une formation appropriée,
 en particulier dans les domaines juridique et psychologique, aux personnes qui
 s’occupent des victimes des infractions visées dans le présent Protocole.
-5. S’il y a lieu, les Etats Parties font le nécessaire pour garantir la sécurité et
+5. S’il y a lieu, les États Parties font le nécessaire pour garantir la sécurité et
 l’intégrité des personnes et/ou des organismes de prévention et/ou de protection et
 de réadaptation des victimes de telles infractions.
 6. Aucune des dispositions du présent article ne porte atteinte au droit de l’accusé à
 un procès équitable et impartial ou n’est incompatible avec ce droit.
 Art. 9
-1. Les Etats Parties adoptent ou renforcent, appliquent et diffusent des lois, mesures
+1. Les États Parties adoptent ou renforcent, appliquent et diffusent des lois, mesures
 administratives, politiques et programmes sociaux pour prévenir les infractions
 visées dans le présent Protocole. Une attention spéciale est accordée à la protection
 des enfants particulièrement exposés à de telles pratiques.
-2. Par l’information à l’aide de tous les moyens appropriés, l’éducation et la formation, les Etats Parties sensibilisent le grand public, y compris les enfants, aux mesures propres à prévenir les pratiques proscrites par le présent Protocole et aux effets
+2. Par l’information à l’aide de tous les moyens appropriés, l’éducation et la formation, les États Parties sensibilisent le grand public, y compris les enfants, aux mesures propres à prévenir les pratiques proscrites par le présent Protocole et aux effets
 néfastes de ces dernières. Pour s’acquitter de leurs obligations en vertu du présent
 6
 
@@ -332,28 +332,28 @@ mettant en scène des enfants. Prot. facultatif
 
 0.107.2
 
-article, les Etats Parties encouragent la participation de la collectivité et, en particulier, des enfants et des enfants victimes, à ces programmes d’information, d’éducation et de formation, y compris au niveau international.
-3. Les Etats Parties prennent toutes les mesures matériellement possibles pour
+article, les États Parties encouragent la participation de la collectivité et, en particulier, des enfants et des enfants victimes, à ces programmes d’information, d’éducation et de formation, y compris au niveau international.
+3. Les États Parties prennent toutes les mesures matériellement possibles pour
 assurer toute l’assistance appropriée aux victimes des infractions visées dans le
 présent Protocole, notamment leur pleine réinsertion sociale, et leur plein rétablissement physique et psychologique.
-4. Les Etats Parties veillent à ce que tous les enfants victimes des infractions décrites dans le présent Protocole aient accès à des procédures leur permettant, sans
+4. Les États Parties veillent à ce que tous les enfants victimes des infractions décrites dans le présent Protocole aient accès à des procédures leur permettant, sans
 discrimination, de réclamer réparation du préjudice subi aux personnes juridiquement responsables.
-5. Les Etats Parties prennent des mesures appropriées pour interdire efficacement la
+5. Les États Parties prennent des mesures appropriées pour interdire efficacement la
 production et la diffusion de matériels qui font la publicité des pratiques proscrites
 dans le présent Protocole.
 Art. 10
-1. Les Etats Parties prennent toutes les mesures nécessaires pour renforcer la coopération internationale par des accords multilatéraux, régionaux et bilatéraux ayant
+1. Les États Parties prennent toutes les mesures nécessaires pour renforcer la coopération internationale par des accords multilatéraux, régionaux et bilatéraux ayant
 pour objet de prévenir, identifier, poursuivre et punir les responsables d’actes liés à
 la vente d’enfants, à la prostitution des enfants, à la pornographie et au tourisme
-pédophiles, ainsi que d’enquêter sur de tels actes. Les Etats Parties favorisent également la coopération et la coordination internationales entre leurs autorités, les
+pédophiles, ainsi que d’enquêter sur de tels actes. Les États Parties favorisent également la coopération et la coordination internationales entre leurs autorités, les
 organisations non gouvernementales nationales et internationales et les organisations
 internationales.
-2. Les Etats Parties encouragent la coopération internationale pour aider à la réadaptation physique et psychologique des enfants victimes, à leur réinsertion sociale et à
+2. Les États Parties encouragent la coopération internationale pour aider à la réadaptation physique et psychologique des enfants victimes, à leur réinsertion sociale et à
 leur rapatriement.
-3. Les Etats Parties s’attachent à renforcer la coopération internationale pour éliminer les principaux facteurs, notamment la pauvreté et le sous-développement, qui
+3. Les États Parties s’attachent à renforcer la coopération internationale pour éliminer les principaux facteurs, notamment la pauvreté et le sous-développement, qui
 rendent les enfants vulnérables à la vente, à la prostitution, à la pornographie et au
 tourisme pédophiles.
-4. Les Etats Parties qui sont en mesure de le faire fournissent une aide financière,
+4. Les États Parties qui sont en mesure de le faire fournissent une aide financière,
 technique ou autre dans le cadre des programmes existants, multilatéraux, régionaux,
 bilatéraux ou autres.
 Art. 11
@@ -361,11 +361,11 @@ Aucune des dispositions du présent Protocole ne porte atteinte aux dispositions
 propices à la réalisation des droits de l’enfant qui peuvent figurer:
 a)
 
-dans la législation d’un Etat Partie;
+dans la législation d’un État Partie;
 
 b)
 
-dans le droit international en vigueur pour cet Etat.
+dans le droit international en vigueur pour cet État.
 
 7
 
@@ -374,35 +374,35 @@ dans le droit international en vigueur pour cet Etat.
 Droits de l’homme et libertés fondamentales
 
 Art. 12
-1. Chaque Etat Partie présente, dans les deux ans à compter de l’entrée en vigueur
+1. Chaque État Partie présente, dans les deux ans à compter de l’entrée en vigueur
 du présent Protocole à son égard, un rapport au Comité des droits de l’enfant contenant des renseignements détaillés sur les mesures qu’il a prises pour donner effet aux
 dispositions du Protocole.
-2. Après la présentation de son rapport détaillé, chaque Etat Partie inclut dans les
+2. Après la présentation de son rapport détaillé, chaque État Partie inclut dans les
 rapports qu’il présente au Comité des droits de l’enfant, conformément à l’art. 44 de
 la Convention, tous nouveaux renseignements concernant l’application du présent
-Protocole. Les autres Etats Parties au Protocole présentent un rapport tous les cinq
+Protocole. Les autres États Parties au Protocole présentent un rapport tous les cinq
 ans.
-3. Le Comité des droits de l’enfant peut demander aux Etats Parties un complément
+3. Le Comité des droits de l’enfant peut demander aux États Parties un complément
 d’information concernant l’application du présent Protocole.
 Art. 13
-1. Le présent Protocole est ouvert à la signature de tout Etat qui est Partie à la
+1. Le présent Protocole est ouvert à la signature de tout État qui est Partie à la
 Convention ou qui l’a signée.
 2. Le présent Protocole est soumis à la ratification et est ouvert à l’adhésion de tout
-Etat qui est Partie à la Convention ou qui l’a signée. Les instruments de ratification
+État qui est Partie à la Convention ou qui l’a signée. Les instruments de ratification
 ou d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des
 Nations Unies.
 Art. 14
 1. Le présent Protocole entrera en vigueur trois mois après la date du dépôt du
 dixième instrument de ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront le présent Protocole ou y adhéreront après
+2. Pour chacun des États qui ratifieront le présent Protocole ou y adhéreront après
 son entrée en vigueur, le Protocole entrera en vigueur un mois après la date du dépôt
-par cet Etat de son instrument de ratification ou d’adhésion.
+par cet État de son instrument de ratification ou d’adhésion.
 Art. 15
-1. Tout Etat Partie peut, à tout moment, dénoncer le présent Protocole par notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies, qui en
-informe les autres Etats Parties à la Convention et tous les Etats qui l’ont signée. La
+1. Tout État Partie peut, à tout moment, dénoncer le présent Protocole par notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies, qui en
+informe les autres États Parties à la Convention et tous les États qui l’ont signée. La
 dénonciation prend effet un an après la date à laquelle la notification a été reçue par
 le Secrétaire général.
-2. La dénonciation ne dégage pas l’Etat Partie qui en est l’auteur des obligations
+2. La dénonciation ne dégage pas l’État Partie qui en est l’auteur des obligations
 que lui impose le Protocole au regard de toute infraction survenue avant la date à
 laquelle la dénonciation prend effet, pas plus qu’elle n’entrave en aucune manière la
 poursuite de l’examen de toute question dont le Comité des droits de l’enfant serait
@@ -416,27 +416,27 @@ mettant en scène des enfants. Prot. facultatif
 0.107.2
 
 Art. 16
-1. Tout Etat Partie peut proposer un amendement et en déposer le texte auprès du
+1. Tout État Partie peut proposer un amendement et en déposer le texte auprès du
 Secrétaire général de l’Organisation des Nations Unies. Celui-ci communique alors
-la proposition d’amendement aux Etats Parties, en leur demandant de lui faire savoir
-s’ils sont favorables à la convocation d’une conférence des Etats Parties en vue de
+la proposition d’amendement aux États Parties, en leur demandant de lui faire savoir
+s’ils sont favorables à la convocation d’une conférence des États Parties en vue de
 l’examen de la proposition et de sa mise aux voix. Si, dans les quatre mois qui
-suivent la date de cette communication, un tiers au moins des Etats Parties se prononcent en faveur de la convocation d’une telle conférence, le Secrétaire général
+suivent la date de cette communication, un tiers au moins des États Parties se prononcent en faveur de la convocation d’une telle conférence, le Secrétaire général
 convoque la conférence sous les auspices de l’Organisation des Nations Unies. Tout
-amendement adopté par la majorité des Etats Parties présents et votants à la conférence est soumis à l’Assemblée générale des Nations Unies pour approbation.
+amendement adopté par la majorité des États Parties présents et votants à la conférence est soumis à l’Assemblée générale des Nations Unies pour approbation.
 2. Tout amendement adopté conformément aux dispositions du par. 1 du présent
 article entre en vigueur lorsqu’il a été approuvé par l’Assemblée générale et accepté
-par une majorité des deux tiers des Etats Parties.
-3. Lorsqu’un amendement entre en vigueur, il a force obligatoire pour les Etats
-Parties qui l’ont accepté, les autres Etats Parties demeurant liés par les dispositions
+par une majorité des deux tiers des États Parties.
+3. Lorsqu’un amendement entre en vigueur, il a force obligatoire pour les États
+Parties qui l’ont accepté, les autres États Parties demeurant liés par les dispositions
 du présent Protocole et par tous amendements antérieurs acceptés par eux.
 Art. 17
 1. Le présent Protocole, dont les textes anglais, arabe, chinois, espagnol, français et
 russe font également foi, sera déposé aux archives de l’Organisation des Nations
 Unies.
 2. Le Secrétaire général de l’Organisation des Nations Unies transmettra une copie
-certifiée conforme du présent Protocole à tous les Etats Parties à la Convention et à
-tous les Etats qui l’ont signée.
+certifiée conforme du présent Protocole à tous les États Parties à la Convention et à
+tous les États qui l’ont signée.
 (Suivent les signatures)
 
 9
@@ -445,8 +445,8 @@ tous les Etats qui l’ont signée.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 31 mars 20167
-Etats parties
+Champ d’application le 27 avril 20187
+États parties
 
 Ratification
 Adhésion (A)
@@ -649,8 +649,8 @@ Entrée en vigueur
 2003
 2006
 
-RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033,
-2014 289, 2016 1183.
+RO 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033,
+2014 289, 2016 1183, 2017 31, 2018 1779.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -659,7 +659,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 Vente d’enfants, prostitution des enfants et pornographie
 mettant en scène des enfants. Prot. facultatif
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -679,15 +679,15 @@ Cuba
 Danemark* c
 Djibouti
 Dominique
-Egypte
+Égypte
 El Salvador*
-Emirats arabes unis*
-Equateur
-Erythrée
+Émirats arabes unis*
+Équateur
+Érythrée
 Espagne**
 Estonie
-Etats-Unis*
-Ethiopie
+États-Unis*
+Éthiopie
 Finlande
 France**
 Gabon
@@ -708,7 +708,7 @@ Indonésie
 Iran
 Iraq
 Islande
-Israël
+Israël*
 
 11 novembre
 23 février
@@ -893,7 +893,7 @@ Entrée en vigueur
 
 Droits de l’homme et libertés fondamentales
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -1129,17 +1129,18 @@ Entrée en vigueur
 Vente d’enfants, prostitution des enfants et pornographie
 mettant en scène des enfants. Prot. facultatif
 
-Etats parties
+Entrée en vigueur
+
+États parties
 
 Ratification
 Adhésion (A)
 Déclaraion de
 succession (S)
 
-Entrée en vigueur
-
 Ouzbékistan
 Pakistan
+Palestine
 Panama
 Paraguay
 Pays-Bas e
@@ -1155,7 +1156,7 @@ République centrafricaine
 République dominicaine
 République tchèque**
 Roumanie
-Royaume-Uni
+Royaume-Uni**
 Jersey
 Russie
 Rwanda
@@ -1163,6 +1164,7 @@ Sainte-Lucie
 Saint-Marin
 Saint-Siège
 Saint-Vincent-et-les Grenadines
+Samoa
 Sénégal
 Serbie
 Seychelles
@@ -1179,11 +1181,10 @@ Syrie*
 Tadjikistan
 Tanzanie
 Tchad
-Thaïlande
-Timor-Leste
 
 23 décembre
 5 juillet
+29 décembre
 9 février
 18 août
 23 août
@@ -1191,6 +1192,7 @@ Timor-Leste
 
 2008 A
 2011
+2017 A
 2001
 2003
 2005
@@ -1198,6 +1200,7 @@ Timor-Leste
 
 23 janvier
 5 août
+29 janvier
 18 janvier
 18 septembre
 23 septembre
@@ -1205,6 +1208,7 @@ Timor-Leste
 
 2009
 2011
+2018
 2002
 2003
 2005
@@ -1228,6 +1232,7 @@ Timor-Leste
 26 septembre
 24 octobre
 15 septembre
+29 avril
 5 novembre
 10 octobre
 11 décembre
@@ -1244,8 +1249,6 @@ Timor-Leste
 5 août
 24 avril
 28 août
-11 janvier
-16 avril
 
 2010
 2002
@@ -1265,6 +1268,7 @@ Timor-Leste
 2011
 2001
 2005 A
+2016 A
 2003
 2002
 2012
@@ -1281,8 +1285,6 @@ Timor-Leste
 2002 A
 2003 A
 2002
-2006 A
-2003 A
 
 10 octobre
 8 juin
@@ -1302,6 +1304,7 @@ Timor-Leste
 26 octobre
 18 janvier
 15 octobre
+29 mai
 5 décembre
 10 novembre
 11 janvier
@@ -1318,8 +1321,6 @@ Timor-Leste
 5 septembre
 24 mai
 28 septembre
-11 février
-16 mai
 
 2010
 2002
@@ -1339,6 +1340,7 @@ Timor-Leste
 2011
 2002
 2005
+2016
 2003
 2002
 2013
@@ -1355,21 +1357,21 @@ Timor-Leste
 2002
 2003
 2002
-2006
-2003
 13
 
 0.107.2
 
 Droits de l’homme et libertés fondamentales
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Déclaraion de
 succession (S)
 
+Thaïlande
+Timor-Leste
 Togo
 Tunisie
 Turkménistan
@@ -1382,6 +1384,8 @@ Vietnam
 Yémen
 Zimbabwe
 
+11 janvier
+16 avril
 2 juillet
 13 septembre
 28 mars
@@ -1396,6 +1400,8 @@ Zimbabwe
 
 Entrée en vigueur
 
+2006 A
+2003 A
 2004
 2002
 2005 A
@@ -1408,6 +1414,8 @@ Entrée en vigueur
 2004 A
 2012 A
 
+11 février
+16 mai
 2 août
 13 octobre
 28 avril
@@ -1420,6 +1428,8 @@ Entrée en vigueur
 15 janvier
 14 mars
 
+2006
+2003
 2004
 2002
 2005
@@ -1434,12 +1444,12 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Pour le Royaume de Belgique.
 b Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.
-c Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
+c Le Protocole s’applique aux îles Féroé et au Groenland.
 d Le Protocole ne s'applique pas au Tokélaou.
 e Pour le Royaume en Europe.
 
