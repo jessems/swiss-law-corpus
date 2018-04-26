@@ -4,12 +4,12 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia"
 lang: "it"
-version: "2016-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20160331/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20160331-it-pdf-a.pdf"
+version: "2018-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20180427/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20180427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.107.2
 
@@ -18,15 +18,15 @@ alla Convenzione sui diritti del fanciullo
 concernente la vendita di fanciulli, la prostituzione
 infantile e la pedopornografia
 Concluso a New York il 25 maggio 2000
-Approvato dall’Assemblea federale il 24 marzo 20062
+Approvato dall’Assemblea federale il 24 marzo 20061
 Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006
 Entrato in vigore per la Svizzera il 19 ottobre 2006
 
-(Stato 31 marzo 2016)
+(Stato 27 aprile 2018)
 
 Gli Stati parti al presente Protocollo,
 considerato che per proseguire nella realizzazione degli obiettivi della Convenzione
-sui diritti del fanciullo3 e nell’attuazione delle relative disposizioni, in particolare
+sui diritti del fanciullo2 e nell’attuazione delle relative disposizioni, in particolare
 degli articoli 1, 11, 21 e 32–36, sarebbe opportuno ampliare i provvedimenti che gli
 Stati parti devono prendere per garantire la protezione del fanciullo contro la vendita
 di fanciulli, la prostituzione infantile e la pedopornografia,
@@ -48,13 +48,12 @@ preoccupati dalla crescente offerta di materiale pornografico infantile in Inter
 mediante altri supporti tecnologici e rammentando che, nelle conclusioni, la Conferenza internazionale per la lotta alla pedopornografia in Internet, svoltasi nel 1999 a
 Vienna, ha segnatamente chiesto che in tutto il mondo siano criminalizzati la produzione, la distribuzione, l’esportazione, l’importazione, la trasmissione, il possesso
 intenzionale e la pubblicità di materiale pornografico che coinvolge fanciulli, e
-
+ribadendo l’importanza di una cooperazione e di un partenariato più intensi fra gli
+enti pubblici e l’industria di Internet,
 RU 2006 5441; FF 2005 2513
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 del DF del 24 mar. 2006 (RU 2006 5437).
-3
+2
 RS 0.107
 
 1
@@ -63,8 +62,6 @@ RS 0.107
 
 Diritto dell’uomo e libertà fondamentali
 
-ribadendo l’importanza di una cooperazione e di un partenariato più intensi fra gli
-enti pubblici e l’industria di Internet,
 convinti che la vendita di fanciulli, la prostituzione infantile e la pedopornografia
 saranno sconfitte più facilmente con l’adozione di un approccio globale che tiene
 conto dei fattori corresponsabili di tali fenomeni, quali il sottosviluppo, la povertà, le
@@ -78,13 +75,13 @@ infantile e della pedopornografia, e che occorre rafforzare il partenariato mond
 fra tutti gli attori, nonché migliorare l’applicazione delle leggi a livello nazionale,
 tenuto conto delle disposizioni previste dagli strumenti giuridici internazionali
 concernenti la protezione dei fanciulli, segnatamente la Convenzione dell’Aia sulla
-protezione dei minori e sulla cooperazione in materia di adozione internazionale4, la
-Convenzione dell’Aia sugli aspetti civili del rapimento internazionale dei minori5, la
+protezione dei minori e sulla cooperazione in materia di adozione internazionale3, la
+Convenzione dell’Aia sugli aspetti civili del rapimento internazionale dei minori4, la
 Convenzione dell’Aia concernente la competenza giurisdizionale, la legge applicabile, il riconoscimento e l’esecuzione delle decisioni, nonché la cooperazione, in
-materia di potestà dei genitori e di misure per la tutela dei minori6, e la Convenzione
+materia di potestà dei genitori e di misure per la tutela dei minori5, e la Convenzione
 numero 182 dell’Organizzazione internazionale del lavoro concernente le forme più
 manifeste di sfruttamento del fanciullo sul lavoro e l’azione immediata volta alla
-loro abolizione7,
+loro abolizione6,
 stimolati dall’ampio consenso raccolto dalla Convenzione relativa ai diritti del
 fanciullo, che rivela una volontà generale di promuovere e proteggere i diritti del
 fanciullo,
@@ -98,10 +95,12 @@ tenuto debitamente conto dell’importanza delle tradizioni e dei valori cultura
 ogni popolo nell’ambito della protezione e dello sviluppo armonioso dei fanciulli,
 hanno convenuto quanto segue:
 
+Art. 1
+Gli Stati parti vietano la vendita di fanciulli, la prostituzione infantile e la pedopornografia conformemente alle disposizioni del presente Protocollo.
+3
 4
 5
 6
-7
 
 2
 
@@ -115,8 +114,6 @@ Prot. facoltativo
 
 0.107.2
 
-Art. 1
-Gli Stati parti vietano la vendita di fanciulli, la prostituzione infantile e la pedopornografia conformemente alle disposizioni del presente Protocollo.
 Art. 2
 Ai fini del presente Protocollo si intende:
 a)
@@ -164,6 +161,10 @@ conformemente alla definizione dell’articolo 2.
 applicano in caso di tentata perpetrazione di tali atti, di complicità e di partecipazione.
 3. Ogni Stato parte commina per questi reati pene adeguate, che tengono conto della
 gravità dell’atto.
+4. Fatte salve le relative disposizioni interne, ogni Stato parte adotta i provvedimenti
+del caso al fine di stabilire la responsabilità delle persone giuridiche per i reati di cui
+al paragrafo 1 del presente articolo. Conformemente ai principi giuridici dello Stato
+parte, la responsabilità può essere penale, civile o amministrativa.
 
 3
 
@@ -171,10 +172,6 @@ gravità dell’atto.
 
 Diritto dell’uomo e libertà fondamentali
 
-4. Fatte salve le relative disposizioni interne, ogni Stato parte adotta i provvedimenti
-del caso al fine di stabilire la responsabilità delle persone giuridiche per i reati di cui
-al paragrafo 1 del presente articolo. Conformemente ai principi giuridici dello Stato
-parte, la responsabilità può essere penale, civile o amministrativa.
 5. Gli Stati parti adottano tutti i provvedimenti giuridici e amministrativi atti ad
 assicurare che tutte le persone coinvolte nell’adozione di un fanciullo agiscano nel
 rispetto delle disposizioni previste dagli strumenti giuridici internazionali applicabili.
@@ -211,17 +208,17 @@ dello Stato richiesto.
 estradizione riconoscono tali reati in quanto caso di estradizione fra di loro alle
 condizioni previste dalla normativa dello Stato richiesto.
 4. Fra gli Stati parti, ai fini dell’estradizione tali reati sono considerati come se
-fossero stati commessi non solo nel luogo della perpetrazione, ma anche sul territo4
+fossero stati commessi non solo nel luogo della perpetrazione, ma anche sul territorio posto sotto la giurisdizione dello Stato tenuto a stabilire la propria giurisdizione
+conformemente all’articolo 4.
+5. Se viene presentata una domanda di estradizione in relazione a un reato di cui
+all’articolo 3 paragrafo 1 e lo Stato parte richiesto non consegna o non vuole conse4
 
 Vendita di fanciulli, prostituzione infantile e pedopornografia.
 Prot. facoltativo
 
 0.107.2
 
-rio posto sotto la giurisdizione dello Stato tenuto a stabilire la propria giurisdizione
-conformemente all’articolo 4.
-5. Se viene presentata una domanda di estradizione in relazione a un reato di cui
-all’articolo 3 paragrafo 1 e lo Stato parte richiesto non consegna o non vuole consegnare l’autore in ragione della sua cittadinanza, tale Stato adotta i provvedimenti
+gnare l’autore in ragione della sua cittadinanza, tale Stato adotta i provvedimenti
 necessari per sottoporre il caso alle autorità preposte all’azione.
 Art. 6
 1. Gli Stati parti si accordano reciprocamente la massima assistenza giudiziaria
@@ -266,17 +263,17 @@ b)
 
 informano i fanciulli vittime dei loro diritti, del loro ruolo, della portata, delle scadenze e dello svolgimento del procedimento e della decisione pronunciata nella loro causa;
 
-5
-
-0.107.2
-
-Diritto dell’uomo e libertà fondamentali
-
 c)
 
 permettono che le opinioni, i bisogni o le preoccupazioni dei fanciulli vittime siano presentati ed esaminati durante il procedimento se sono in gioco i
 loro interessi personali, conformemente alle norme procedurali previste dal
 diritto interno;
+
+5
+
+0.107.2
+
+Diritto dell’uomo e libertà fondamentali
 
 d)
 
@@ -317,6 +314,8 @@ previsti dal presente Protocollo. Prestano un’attenzione speciale ai fanciulli
 formazione, gli Stati parti sensibilizzano il grande pubblico, compresi i fanciulli, sui
 provvedimenti atti a prevenire le pratiche bandite dal presente Protocollo e sugli
 effetti nefasti che derivano da tali pratiche. Per adempiere gli obblighi che scaturiscono dal presente articolo, gli Stati parti promuovono la partecipazione delle collettività, e in particolare dei fanciulli e dei fanciulli vittime, ai programmi di informazione, di educazione e di formazione, anche a livello internazionale.
+3. Gli Stati parti adottano tutti i provvedimenti materialmente possibili per assicurare la massima assistenza alle vittime dei reati previsti dal presente Protocollo, segnatamente una completa reintegrazione sociale e un completo ristabilimento fisico e
+psicologico.
 
 6
 
@@ -325,8 +324,6 @@ Prot. facoltativo
 
 0.107.2
 
-3. Gli Stati parti adottano tutti i provvedimenti materialmente possibili per assicurare la massima assistenza alle vittime dei reati previsti dal presente Protocollo, segnatamente una completa reintegrazione sociale e un completo ristabilimento fisico e
-psicologico.
 4. Gli Stati parti vigilano affinché tutti i fanciulli vittime dei reati previsti dal presente Protocollo abbiano accesso ai procedimenti che consentono loro, senza discriminazione alcuna, di chiedere alle persone giuridicamente responsabili la riparazione del danno subito.
 5. Gli Stati parti prendono tutti i provvedimenti adeguati per vietare in modo efficace la produzione e la diffusione di materiale che pubblicizza pratiche bandite dal
 presente Protocollo.
@@ -358,15 +355,16 @@ Art. 12
 1. Ogni Stato parte presenta, entro due anni a contare dall’entrata in vigore del
 presente Protocollo nei suoi riguardi, un rapporto al Comitato dei diritti del fanciullo
 che informa in modo dettagliato sui provvedimenti adottati per attuare le disposizioni del presente Protocollo.
+2. Dopo aver presentato il rapporto dettagliato, ogni Stato parte allega ai rapporti
+che presenta al Comitato dei diritti del fanciullo conformemente all’articolo 44 della
+Convenzione qualsiasi complemento d’informazione relativo all’applicazione del
+
 7
 
 0.107.2
 
 Diritto dell’uomo e libertà fondamentali
 
-2. Dopo aver presentato il rapporto dettagliato, ogni Stato parte allega ai rapporti
-che presenta al Comitato dei diritti del fanciullo conformemente all’articolo 44 della
-Convenzione qualsiasi complemento d’informazione relativo all’applicazione del
 presente Protocollo. Gli altri Stati parti al Protocollo presentano un rapporto ogni
 cinque anni.
 3. Il Comitato dei diritti del fanciullo può chiedere agli Stati parti un complemento
@@ -400,14 +398,15 @@ sapere se siano favorevoli ad una Conferenza degli Stati parti al fine dell’es
 delle proposte e della loro votazione. Se, entro quattro mesi a decorrere dalla data di
 questa comunicazione, almeno un terzo degli Stati parti si pronuncia a favore di
 tale Conferenza, il Segretario Generale convoca la Conferenza sotto gli auspici
-dell’Organizzazione delle Nazioni Unite. Ogni emendamento adottato da una mag8
+dell’Organizzazione delle Nazioni Unite. Ogni emendamento adottato da una maggioranza degli Stati parti presenti e votanti alla Conferenza è sottoposto per approvazione all’Assemblea Generale.
+
+8
 
 Vendita di fanciulli, prostituzione infantile e pedopornografia.
 Prot. facoltativo
 
 0.107.2
 
-gioranza degli Stati parti presenti e votanti alla Conferenza è sottoposto per approvazione all’Assemblea Generale.
 2. Ogni emendamento adottato in conformità con le disposizioni del paragrafo 1 del
 presente articolo entra in vigore dopo essere stato approvato dall’Assemblea Generale delle Nazioni Unite ed accettato da una maggioranza di due terzi degli Stati parti.
 3. L’emendamento che entra in vigore ha valore obbligatorio per gli Stati parti che
@@ -427,7 +426,7 @@ Stati che l’hanno firmata.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 31 marzo 20168
+Campo d’applicazione il 27 aprile 20187
 Stati partecipanti
 
 Ratifica
@@ -511,7 +510,7 @@ Macao
 3 dicembre
 3 dicembre
 
-8
+7
 
 10
 
@@ -631,8 +630,8 @@ Entrata in vigore
 2003
 2003
 
-RU 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033 e 2014
-289 e 2016 1183.
+RU 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033, 2014
+289, 2016 1183, 2017 31 e 2018 1779.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -861,7 +860,7 @@ successione (S)
 Iran
 Iraq
 Islanda
-Israele
+Israele*
 Italia
 Kazakstan
 Kirghizistan
@@ -1087,6 +1086,8 @@ Entrata in vigore
 Vendita di fanciulli, prostituzione infantile e pedopornografia.
 Prot. facoltativo
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1094,25 +1095,25 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
 Paesi Bassi e
 Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Pakistan
+Palestina
 Panama
 Paraguay
 Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito
+Regno Unito**
 Jersey
 Romania
 Ruanda
 Russia
 Saint Vincent e Grenadine
+Samoa
 San Marino
 Santa Lucia
 Santa Sede
@@ -1137,8 +1138,6 @@ Tanzania
 Thailandia
 Timor-Leste
 Togo
-Tunisia
-Turchia*
 
 23 agosto
 17 ottobre
@@ -1154,6 +1153,7 @@ Turchia*
 
 10 ottobre
 5 luglio
+29 dicembre
 9 febbraio
 18 agosto
 8 maggio
@@ -1166,6 +1166,7 @@ Turchia*
 14 marzo
 24 settembre
 15 settembre
+29 aprile
 26 settembre
 8 ottobre
 24 ottobre
@@ -1190,11 +1191,10 @@ Turchia*
 11 gennaio
 16 aprile
 2 luglio
-13 settembre
-19 agosto
 
 2010
 2011
+2017 A
 2001
 2003
 2002
@@ -1207,6 +1207,7 @@ Turchia*
 2002 A
 2013
 2005 A
+2016 A
 2011
 2013
 2001
@@ -1231,11 +1232,10 @@ Turchia*
 2006 A
 2003 A
 2004
-2002
-2002
 
 10 ottobre
 5 agosto
+29 gennaio
 18 gennaio
 18 settembre
 8 giugno
@@ -1248,6 +1248,7 @@ Turchia*
 14 aprile
 24 ottobre
 15 ottobre
+29 maggio
 26 ottobre
 8 novembre
 18 gennaio
@@ -1272,11 +1273,10 @@ Turchia*
 11 febbraio
 16 maggio
 2 agosto
-13 ottobre
-19 settembre
 
 2010
 2011
+2018
 2002
 2003
 2002
@@ -1289,6 +1289,7 @@ Turchia*
 2002
 2013
 2005
+2016
 2011
 2013
 2002
@@ -1313,8 +1314,6 @@ Turchia*
 2006
 2003
 2004
-2002
-2002
 13
 
 0.107.2
@@ -1328,6 +1327,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tunisia
+Turchia*
 Turkmenistan
 Ucraina
 Uganda
@@ -1340,6 +1341,8 @@ Vietnam
 Yemen
 Zimbabwe
 
+13 settembre
+19 agosto
 28 marzo
 3 luglio
 30 novembre
@@ -1354,6 +1357,8 @@ Zimbabwe
 
 Entrata in vigore
 
+2002
+2002
 2005 A
 2003
 2001 A
@@ -1366,6 +1371,8 @@ Entrata in vigore
 2004 A
 2012 A
 
+13 ottobre
+19 settembre
 28 aprile
 3 agosto
 18 gennaio
@@ -1378,6 +1385,8 @@ Entrata in vigore
 15 gennaio
 14 marzo
 
+2002
+2002
 2005
 2003
 2002
@@ -1392,13 +1401,13 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in francese e
-inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese
+e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Per il Regno del Belgio.
 b Il Prot. non si applica alla Regione amministrativa speciale (RAS) di Hong Kong.
-c Il Prot. non si applica né alle Isole Faroer né alla Groenlandia.
+c Il Prot. facoltativo è applicabile alle Isole Faeröer e alla Groenlandia.
 d Il Prot. non si applica a Tokelau.
 e Per il Regno in Europa.
 
