@@ -4,12 +4,12 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2016-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20160331/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20160331-de-pdf-a.pdf"
+version: "2018-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20180427/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20180427-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.107.2
 
@@ -18,15 +18,15 @@ zum Übereinkommen über die Rechte des Kindes
 betreffend den Verkauf von Kindern,
 die Kinderprostitution und die Kinderpornografie
 Abgeschlossen in New York am 25. Mai 2000
-Von der Bundesversammlung genehmigt am 24. März 20062
+Von der Bundesversammlung genehmigt am 24. März 20061
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 31. März 2016)
+(Stand am 27. April 2018)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
-über die Rechte des Kindes3 und zur weiteren Durchführung seiner Bestimmungen,
+über die Rechte des Kindes2 und zur weiteren Durchführung seiner Bestimmungen,
 insbesondere der Artikel 1, 11, 21 und 32–36, angebracht wäre, die Massnahmen zu
 erweitern, welche die Vertragsstaaten ergreifen sollen, um den Schutz des Kindes vor
 Verkauf von Kindern, Kinderprostitution und Kinderpornografie zu gewährleisten,
@@ -45,13 +45,12 @@ besorgt über die zunehmende Verfügbarkeit von Kinderpornografie über das Inte
 und andere neue Technologien und unter Hinweis auf die 1999 in Wien abgehaltene
 Internationale Konferenz zur Bekämpfung der Kinderpornografie im Internet und
 insbesondere auf die Schlussfolgerung der Konferenz, in der sie fordert, die Herstellung, den Vertrieb, die Ausfuhr, die Übermittlung, die Einfuhr und den vorsätzlichen Besitz von Kinderpornografie sowie die Werbung dafür weltweit unter Strafe
+zu stellen, und unter Hinweis auf die Bedeutung einer engeren Zusammenarbeit und
+Partnerschaft zwischen den Regierungen und der Internetindustrie,
 AS 2006 5441; BBl 2005 2807
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
-Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 des BB vom 24. März 2006 (AS 2006 5437)
-3
+2
 SR 0.107
 
 1
@@ -60,8 +59,6 @@ SR 0.107
 
 Menschenrechte und Grundfreiheiten
 
-zu stellen, und unter Hinweis auf die Bedeutung einer engeren Zusammenarbeit und
-Partnerschaft zwischen den Regierungen und der Internetindustrie,
 in der Überzeugung, dass die Beseitigung des Verkaufs von Kindern, der Kinderprostitution und der Kinderpornografie durch einen ganzheitlichen Ansatz erleichtert
 werden wird, der die begünstigenden Umstände wie Unterentwicklung, Armut, wirtschaftliche Ungleichheiten, ungerechte sozioökonomische Strukturen, gestörte Familienverhältnisse, fehlende Bildung, Landflucht, Diskriminierung aufgrund des Geschlechts, verantwortungsloses Sexualverhalten Erwachsener, schädliche traditionelle Praktiken, bewaffnete Konflikte und Kinderhandel einbezieht,
 sowie in der Überzeugung, dass Anstrengungen zur Sensibilisierung der Öffentlichkeit unternommen werden müssen, um die Nachfrage, die zum Verkauf von Kindern,
@@ -70,12 +67,12 @@ der Überzeugung, dass es wichtig ist, die weltweite Partnerschaft zwischen alle
 Handelnden zu fördern und die Rechtsdurchsetzung auf nationaler Ebene zu verbessern,
 unter Hinweis auf die internationalen Übereinkünfte betreffend den Schutz von
 Kindern, einschliesslich des Haager Übereinkommens über den Schutz von Kindern
-und die Zusammenarbeit auf dem Gebiet der internationalen Adoption4, des Haager
-Übereinkommens über die zivilrechtlichen Aspekte internationaler Kindesentführung 5 , des Haager Übereinkommens über die Zuständigkeit, das anzuwendende
+und die Zusammenarbeit auf dem Gebiet der internationalen Adoption3, des Haager
+Übereinkommens über die zivilrechtlichen Aspekte internationaler Kindesentführung 4 , des Haager Übereinkommens über die Zuständigkeit, das anzuwendende
 Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der
-elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern6 sowie des
+elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern5 sowie des
 Übereinkommens Nr. 182 der Internationalen Arbeitsorganisation über das Verbot
-und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit7,
+und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit6,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
 Rechte des Kindes, in der die allgemeine Entschlossenheit zum Ausdruck kommt, auf
 die Förderung und den Schutz der Rechte des Kindes hinzuwirken,
@@ -89,10 +86,10 @@ unter gebührender Beachtung der Bedeutung der Traditionen und kulturellen Werte
 jedes Volkes für den Schutz und die harmonische Entwicklung des Kindes,
 haben Folgendes vereinbart:
 
+3
 4
 5
 6
-7
 
 2
 
@@ -227,7 +224,7 @@ leisten die Vertragsstaaten einander Hilfe nach ihrem innerstaatlichen Recht.
 Art. 7
 Vorbehaltlich ihrer innerstaatlichen Rechtsvorschriften werden die Vertragsstaaten:
 
-8
+7
 
 a)
 
@@ -235,7 +232,7 @@ Massnahmen treffen, um gegebenenfalls die Beschlagnahme und Einziehung
 in Bezug auf Folgendes vorzusehen:
 (i) Güter, wie Dokumente, Vermögenswerte und andere Hilfsmittel, die
 verwendet wurden, um Straftaten nach diesem Protokoll zu begehen oder
-ihre Begehung zu erleichtern,8
+ihre Begehung zu erleichtern,7
 (ii) Erträge aus solchen Straftaten;
 
 b)
@@ -440,7 +437,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 31. März 20169
+Geltungsbereich am 27. April 20188
 Vertragsstaaten
 
 Ratifikation
@@ -486,6 +483,7 @@ Côte d’Ivoire
 Dänemark* c
 Deutschland**
 Dominica
+Dominikanische Republik
 
 19. September 2002 B
 5. Februar
@@ -546,6 +544,7 @@ Dominica
 15. Juli
 2009
 20. September 2002 B
+6. Dezember 2006 B
 
 19. Oktober
 2002
@@ -618,13 +617,16 @@ Dominica
 2009
 20. Oktober
 2002
+6. Januar
+2007
 
-9
+8
 
 10
 
-AS 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033, 2014 289
-und 2016 1183. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033, 2014 289,
+2016 1183, 2017 31 und 2018 1779. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.107.2
 
@@ -639,7 +641,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador*
@@ -664,7 +665,7 @@ Indonesien
 Irak
 Iran
 Island
-Israel
+Israel*
 Italien
 Jamaika
 Japan
@@ -682,8 +683,8 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
+Korea (Süd-)*
 
-6. Dezember 2006 B
 27. April
 2011
 30. Januar
@@ -755,9 +756,8 @@ Korea (Nord-)
 2009 B
 11. November 2001 B
 10. November 2014
+24. September 2004
 
-6. Januar
-2007
 27. Mai
 2011
 29. Februar
@@ -833,6 +833,8 @@ Korea (Nord-)
 18. Januar
 2002
 10. Dezember 2014
+24. Oktober
+2004
 11
 
 0.107.2
@@ -847,7 +849,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Korea (Süd-)*
 Kroatien
 Kuba
 Kuwait*
@@ -890,8 +891,8 @@ Nigeria
 Norwegen**
 Oman*
 Österreich**
+Pakistan
 
-24. September 2004
 13. Mai
 2002
 25. September 2001
@@ -953,8 +954,6 @@ Oman*
 17. Oktober
 2006
 
-24. Oktober
-2004
 13. Juni
 2002
 18. Januar
@@ -1030,6 +1029,8 @@ Oman*
 17. September 2004 B
 6. Mai
 2004
+5. Juli
+2011
 
 10. Oktober
 2010
@@ -1042,6 +1043,8 @@ Oman*
 2004
 6. Juni
 2004
+5. August
+2011
 
 12
 
@@ -1058,7 +1061,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Pakistan
+Palästina
 Panama
 Paraguay
 Peru
@@ -1068,6 +1071,7 @@ Portugal
 Ruanda
 Rumänien
 Russland
+Samoa
 San Marino
 Saudi-Arabien
 Schweden* **
@@ -1100,10 +1104,8 @@ Türkei*
 Turkmenistan
 Uganda
 Ukraine
-Ungarn**
 
-5. Juli
-2011
+29. Dezember 2017 B
 9. Februar
 2001
 18. August
@@ -1121,6 +1123,8 @@ Ungarn**
 18. Oktober
 2001
 24. September 2013
+29. April
+2016 B
 26. September 2011
 18. August
 2010 B
@@ -1172,11 +1176,9 @@ Ungarn**
 30. November 2001 B
 3. Juli
 2003
-24. Februar
-2010
 
-5. August
-2011
+29. Januar
+2018
 18. Januar
 2002
 18. September 2003
@@ -1194,6 +1196,8 @@ Ungarn**
 2002
 24. Oktober
 2013
+29. Mai
+2016
 26. Oktober
 2011
 18. September 2010
@@ -1249,8 +1253,6 @@ Ungarn**
 2002
 3. August
 2003
-24. März
-2010
 13
 
 0.107.2
@@ -1265,18 +1267,21 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ungarn**
 Uruguay
 Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate*
-Vereinigtes Königreich
+Vereinigtes Königreich**
 Jersey
 Vereinigte Staaten*
 Vietnam
 Zentralafrikanische Republik
 Zypern**
 
+24. Februar
+2010
 3. Juli
 2003
 23. Dezember 2008 B
@@ -1297,6 +1302,8 @@ Zypern**
 6. April
 2006
 
+24. März
+2010
 3. August
 2003
 23. Januar
@@ -1326,7 +1333,7 @@ und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Für das Königreich Belgien.
 b Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
-c Das Protokoll gilt nicht für die Färöer und Grönland.
+c Das Fakultativprotokoll gilt für die Färöer und Grönland.
 d Das Protokoll gilt nicht für Tokelau.
 e Für das Königreich in Europa.
 
