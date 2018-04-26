@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2018-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180417-de-pdf-a.pdf"
+version: "2018-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180427/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180427-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 17. April 2018)
+vom 21. November 2016 (Stand am 27. April 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -301,9 +301,7 @@ Betroffene Mitgliedstaaten und Gebiete
 Betroffene Mitgliedstaaten der EU
 
 Bulgarien
-Deutschland
 Italien
-Niederlande
 
 2
 
@@ -321,8 +319,8 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
 9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
 Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2018/560, ABl. L 93 vom
-11.4.2018, S. 11.
+durch Durchführungsbeschluss (EU) 2018/623, ABl. L 102 vom
+23.4.2018, S. 81.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
@@ -342,8 +340,8 @@ Zurzeit gibt es keine Mitgliedstaaten mit weiteren Restriktionsgebieten.
 
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 13. April 2018, in Kraft seit 17. April 2018
-(AS 2018 1263).
+Fassung gemäss Ziff. I der V des BLV vom 25. April 2018, in Kraft seit 27. April 2018
+(AS 2018 1671).
 
 5
 
