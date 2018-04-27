@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2017-01-28"
-source: "https://www.lexfind.ch/tolv/169889/fr"
+version: "2018-04-28"
+source: "https://www.lexfind.ch/tolv/169890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -677,13 +677,18 @@ Art. 88 Mise à disposition des listes
 Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au service des votations et élections (40) et aux mairies pour être tenues à la disposition des
 électeurs.
 Art. 89(53) Dépôt des listes
-1 Le dépôt des listes doit être effectué en une seule fois par le mandataire ou son remplaçant, le cas échéant par un groupement auteur d’une initiative ou d’un référendum, au service
-des votations et élections, avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012.
-2 Pour une initiative populaire cantonale, le délai court dès la publication du lancement dans la Feuille d’avis officielle.
-3 Pour un référendum cantonal, le délai court dès la publication de l’acte dans la Feuille d’avis officielle.
-4 Pour une initiative populaire communale, le délai court dès la publication du lancement dans la Feuille d’avis officielle. (72)
-5 Pour un référendum communal, le délai court dès l’affichage de la délibération dans la commune, selon l’article 28 de la loi sur l’administration des communes, du 13 avril 1984.
-6 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable.
+1 Le dépôt des listes peut être effectué au service des votations et élections en trois fois pour les initiatives populaires et en deux fois pour les demandes de référendum, par le
+mandataire ou son remplaçant. (74)
+2 Le service des votations et élections procède à un comptage intermédiaire des signatures valides après le dépôt partiel. Il communique ensuite le résultat au mandataire ou à son
+remplaçant.(74)
+3 Le service des votations et élections peut facturer au mandataire ou à son remplaçant les frais effectifs découlant de l'organisation du comptage intermédiaire prévu lorsqu'il n'est pas
+procédé au dépôt partiel convenu ou lorsque celui-ci a lieu avec retard.(74)
+4 Le dernier dépôt des listes doit être effectué avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012. (74)
+5 Pour une initiative populaire cantonale, le délai court dès la publication du lancement dans la Feuille d’avis officielle. (74)
+6 Pour un référendum cantonal, le délai court dès la publication de l’acte dans la Feuille d’avis officielle. (74)
+7 Pour une initiative populaire communale, le délai court dès la publication du lancement dans la Feuille d’avis officielle. (74)
+8 Pour un référendum communal, le délai court dès l’affichage de la délibération dans la commune, selon l’article 28 de la loi sur l’administration des communes, du 13 avril 1984. (74)
+9 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable. (74)
 Art. 90 Nullité
 L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 entraîne la nullité du référendum ou de l’initiative.
 Art. 91 Contrôle des signatures
@@ -737,11 +742,11 @@ Chapitre II Elections majoritaires
 Section 1 Système majoritaire
 Art. 95(53) Majorité absolue
 La majorité absolue est le nombre entier immédiatement supérieur à la moitié du nombre des bulletins valables.
+
 Art. 96(53) Majorité relative
 La majorité relative est le nombre entier immédiatement supérieur à celui des suffrages obtenus par chacun des autres candidats à la même élection.
 Art. 97(9)
 Art. 98(53)
-
 Art. 99(64) Egalité des suffrages
 En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.
 Art. 100 (64) Second tour
@@ -813,12 +818,12 @@ par taux d’activité et leur nom et profession sont indiqués en regard de cha
 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas.
 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls.
 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
+
 5 L’article 65, alinéa 1, lettre a, de la présente loi n’est pas applicable si le nombre de candidatures nécessite l’utilisation de bulletins recto verso. (59)
 Art. 118 (53)
 Art. 119 Remplacement
 1 En cas de non-acceptation, de démission, de vacance, de décès ou d'augmentation légale de l'effectif d'une juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de
 titulaires les sièges vacants.(36)
-
 2 Toutefois, si une juridiction est nouvellement créée, il est procédé à une élection par l’ensemble des électeurs cantonaux réunis en Conseil général, comme pour l’élection
 générale. (54)
 3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30)
@@ -887,6 +892,7 @@ Art. 139 (73) Election complémentaire
 le Tribunal des prud’hommes en informe la commission de gestion du pouvoir judiciaire, laquelle peut, après consultation des organisations professionnelles, demander au Grand
 Conseil de procéder à un scrutin complémentaire.
 2 Il est procédé de même si le Tribunal des prud’hommes constate, en cours de législature, que le nombre de juges conciliateurs ou de juges conciliateurs-assesseurs s’avère
+
 insuffisant, en raison de vacance de postes ou d’une augmentation importante du nombre de litiges.
 Art. 140 (73) Fin de la fonction
 1 Le juge prud’homme, le juge conciliateur ou le juge conciliateur-assesseur du Tribunal des prud’hommes qui ne satisfait plus aux conditions définies aux articles 5, 6 et 10 de la loi
@@ -894,7 +900,6 @@ sur l’organisation judiciaire, du 26 septembre 2010, en avise aussitôt la pr�
 justice.
 2 Le Tribunal des prud’hommes, respectivement la chambre des prud’hommes de la Cour de justice, informe d’office et sans délai la commission de gestion du pouvoir judiciaire des
 cas de fin de fonction dont il ou elle a connaissance.
-
 3 La commission de gestion du pouvoir judiciaire informe l’intéressé que sa fonction prend fin immédiatement.
 
 § 7(31) Cour des comptes
@@ -973,7 +978,6 @@ lieu.(66)
 4 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la représentation proportionnelle sont applicables; si un seul siège est vacant, l’élection
 a lieu selon le système majoritaire.(66)
 5 Une élection complémentaire n'est toutefois pas organisée dans les 6 mois qui précèdent la date de l'élection générale. (72)
-
 Art. 165 Ordre de remplacement
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s’est produite est élu en remplacement.
 Art. 166 (46) Liste épuisée en cours de législature
@@ -1038,16 +1042,15 @@ Art. 183 Dispositions générales
 Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal, quiconque : (38)
 a) concernant l’exercice du droit de vote :
 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur,
+
 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux, (9)
 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il
 connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-(9)
-b)
+b) (9)
 c) concernant le bulletin :
-
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne, (9)
@@ -1318,6 +1321,8 @@ a. :188/2 (d. : 188/3 >> 188/2)
 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8;
 n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140;
 a. :sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
+74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4;
+n.t. : 89/1
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
@@ -1335,3 +1340,5 @@ a. :sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131
 04.11.2016 14.01.2017
 
 25.11.2016 28.01.2017
+
+01.03.2018 28.04.2018
