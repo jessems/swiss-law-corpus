@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.200"
 title: "Heilmittelverordnung"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/99233/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/99236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19416"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordonnance
 sur les produits thérapeutiques
-du 04.03.2009 (état 01.07.2009)
+du 04.03.2009 (état 01.05.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les produits thérapeutiques du 15 décembre 2000 et
@@ -646,6 +646,38 @@ pas l'objet de restriction de publicité par Swissmedic en raison d'un risque
 d'accoutumance, de dépendance ou d'usage abusif.
 2
 
+Art. 36a * Utilisation de médicaments soumis à ordonnance dans le cadre
+professionnel
+Toute personne utilisant, dans le cadre de sa profession, des médicaments soumis à ordonnance doit être au bénéfice d'une autorisation délivrée par le département.
+1
+
+Outre les personnes exerçant une profession médicale, les personnes
+suivantes peuvent obtenir une telle autorisation:
+2
+
+a)
+b)
+c)
+d)
+e)
+
+12
+
+les sages-femmes diplômées;
+les hygiénistes dentaires diplômés;
+les chiropraticiens diplômés;
+les ambulanciers diplômés;
+les personnes titulaires d'un diplôme fédéral en médecine complémentaire.
+
+812.200
+Le département précise par voie de directives les médicaments que les
+personnes visées à l’alinéa 2 peuvent utiliser.
+3
+
+Le service de la santé publique exerce la surveillance et peut procéder à
+des contrôles. Il peut déléguer ces derniers à des institutions appropriées.
+4
+
 4 Inspections et contrôles
 Art. 37
 
@@ -662,9 +694,6 @@ s'assurer de la bonne tenue des entreprises et du respect des législations
 fédérale et cantonale en vigueur.
 2
 
-12
-
-812.200
 Une inspection complémentaire doit être effectuée si des insuffisances et
 des contestations émanent d'une inspection périodique. Les frais inhérents
 à ce nouveau contrôle sont à la charge de la personne inspectée.
@@ -692,6 +721,9 @@ Une quittance est délivrée sur demande au propriétaire de la marchandise, et 
 d'une contre-expertise.
 2
 
+13
+
+812.200
 L'examen de prélèvements peut être confié au Laboratoire cantonal ou à
 des instituts spécialisés reconnus.
 3
@@ -719,9 +751,6 @@ Confiscation et destruction
 Le pharmacien cantonal peut confisquer par voie administrative les substances et objets qui ont donné lieu à contestation ou à plainte.
 1
 
-13
-
-812.200
 Si aucune confiscation n'a lieu par voie pénale, le pharmacien cantonal
 décide de l'utilisation ultérieure ou de la destruction des substances ou objets.
 2
@@ -744,6 +773,9 @@ Les personnes qui ne respectent pas les dispositions de la présente ordonnance 
 par la législation fédérale et cantonale en la matière.
 1
 
+14
+
+812.200
 Art. 44
 
 Abrogation
@@ -764,17 +796,12 @@ Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur en même
 temps que la loi sur la santé du 14 février 2008.
 2
 
-14
+15
 
 812.200
 
 Tableau des modifications par date de décision
 Décision
-04.03.2009
-
-Entrée en
-vigueur
-01.07.2009
 
 Elément
 
@@ -782,14 +809,29 @@ Modification
 
 Source publication
 
-Acte législatif
+04.03.2009
 
-première
-version
+Entrée en
+vigueur
+01.07.2009
+
+Acte législatif
 
 BO/Abl. 17/2009
 
-15
+21.03.2018
+
+01.05.2018
+
+Art. 36a
+
+première
+version
+introduit
+
+16
+
+BO/Abl. 13/2018
 
 812.200
 
@@ -802,11 +844,15 @@ Acte législatif
 
 04.03.2009
 
-16
-
 Entrée en
 vigueur
 01.07.2009
+
+Art. 36a
+
+21.03.2018
+
+01.05.2018
 
 Modification
 
@@ -814,5 +860,9 @@ Source publication
 
 première
 version
+introduit
 
 BO/Abl. 17/2009
+BO/Abl. 13/2018
+
+17

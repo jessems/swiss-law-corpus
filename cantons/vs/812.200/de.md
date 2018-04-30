@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.200"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/99233/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/99236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19416"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 812.200
 
 Heilmittelverordnung
-vom 04.03.2009 (Stand 01.07.2009)
+vom 04.03.2009 (Stand 01.05.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über Arzneimittel und Medizinprodukte vom
@@ -646,6 +646,38 @@ wenn sie nicht Gegenstand einer Werbebeschränkung durch Swissmedic
 bilden, weil sie das Risiko von Angewöhnung, Abhängigkeit oder Missbrauch in sich bergen.
 2
 
+Art. 36a * Anwendung von verschreibungspflichtigen Medikamenten im
+Rahmen der Berufsausübung
+Wer im Rahmen der Berufsausübung verschreibungspflichtige Arzneimittel
+anwenden will, bedarf einer Bewilligung des Departements.
+1
+
+Neben Medizinalpersonen können auch Personen folgender Berufskategorien eine solche Bewilligung erhalten:
+2
+
+a)
+b)
+c)
+d)
+12
+
+diplomierte Hebammen;
+diplomierte Dentalhygienikerinnen und Dentalhygieniker;
+diplomierte Chiropraktorinnen und Chiropraktoren;
+diplomierte Rettungssanitäterinnen und -sanitäter;
+
+812.200
+e)
+
+Personen mit einem Diplom einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin.
+
+Das Departement kann die Arzneimittel in einer Richtlinie festlegen, welche durch die in Absatz 2 genannten Personen angewendet werden dürfen.
+3
+
+Die Dienststelle für Gesundheitswesen übt die Aufsicht aus und kann
+Kontrollen durchführen. Sie kann diese an zu diesem Zweck geeignete Einrichtungen delegieren.
+4
+
 4 Inspektionen und Kontrollen
 Art. 37
 
@@ -657,9 +689,6 @@ die Kompetenzen des tierärztlichen Dienstes im Bereich der Kontrolle der
 arzneihaltigen Futtermittel vorbehalten bleiben.
 1
 
-12
-
-812.200
 Die Inspektionen und Kontrollen werden periodisch vorgenommen, um
 sich der guten Führung der Unternehmen und der Einhaltung der geltenden
 Gesetzgebung von Bund und Kanton zu vergewissern.
@@ -680,6 +709,9 @@ benutzen.
 Der Kantonsarzt führt die Kontrolle der medizinischen Benutzung der Betäubungsmittel durch.
 2
 
+13
+
+812.200
 Art. 39
 
 Entnahme von Proben
@@ -710,9 +742,7 @@ Art. 40
 Amtsgeheimnis
 
 Die Kontrollorgane sind an das Amtsgeheimnis gebunden.
-13
 
-812.200
 Art. 41
 
 Einziehung und Vernichtung
@@ -725,6 +755,9 @@ Falls keine strafrechtliche Einziehung erfolgt, entscheidet der Kantonsapotheker
 oder Gegenstände.
 2
 
+14
+
+812.200
 5 Verschiedene Bestimmungen und Schlussbestim-mungen
 Art. 42
 
@@ -762,44 +795,54 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit
 dem Gesundheitsgesetz vom 14. Februar 2008 in Kraft.
 2
 
-14
+15
 
 812.200
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 04.03.2009
+21.03.2018
+
+16
 
 Inkrafttreten
 01.07.2009
+01.05.2018
 
 Element
 Erlass
+Art. 36a
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
 BO/Abl. 17/2009
-
-15
+BO/Abl. 13/2018
 
 812.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-16
+Art. 36a
 
 Beschluss
 04.03.2009
+21.03.2018
 
 Inkrafttreten
 01.07.2009
+01.05.2018
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
 BO/Abl. 17/2009
+BO/Abl. 13/2018
+
+17
