@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.211"
 title: "Tourismusentwicklungsgesetz"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/99724/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/99725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19493"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le développement du tourisme (LDT)
-du 20.06.2005 (état au 01.07.2012)
+du 20.06.2005 (état au 01.05.2018)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 50 de la Constitution du canton de Berne 1),
@@ -26,8 +26,7 @@ arrête:
 Art. 1
 Objectifs d'effet
 1
-Le canton encourage l’exploitation et le développement de ses potentiels
-touristiques.
+Le canton encourage l’exploitation et le développement de ses potentiels touristiques.
 2
 
 Il vise un développement durable pour lui-même et ses régions.
@@ -54,12 +53,10 @@ f
 1)
 
 crée des conditions générales plus favorables pour le tourisme bernois;
-encourage la collaboration dans le monde du tourisme au-delà des
-frontières politiques et institutionnelles;
+encourage la collaboration dans le monde du tourisme au-delà des frontières politiques et institutionnelles;
 facilite la réalisation de projets novateurs;
 participe à la prospection générale du marché;
-peut présenter sa candidature à des manifestations et participer à leur
-organisation;
+peut présenter sa candidature à des manifestations et participer à leur organisation;
 se procure des bases conceptuelles telles que des statistiques, des
 études sur la valeur ajoutée et des études de faisabilité. 2)
 
@@ -106,18 +103,17 @@ soutien de la prospection du marché dans le tourisme.
 Art. 4a *
 Société pour la prospection du marché
 1
-Le canton fonde, avec les destinations au sens de l’article 5, alinéa 3, une
-société anonyme au sens de l’article 620 du Code des obligations, dont il
-détient une participation d’au plus 49 pour cent du capital et des voix.
+Le canton fonde, avec les destinations au sens de l’article 5, alinéa 1a, lettre
+a, une société anonyme au sens de l’article 620 du Code des obligations
+(CO)2), dont il détient une participation d’au plus 49 pour cent du capital et des
+voix. *
 2
 
-La société a pour but principal une prospection générale du marché dont
-l’impact dépasse le cadre d’une destination. Elle peut assumer d’autres tâches
+La société a pour but principal une prospection générale du marché dont l’impact dépasse le cadre d’une destination. Elle peut assumer d’autres tâches
 dans le cadre de la promotion du site économique et touristique.
 3
 
-Elle recourt aux prestations d’organisations touristiques actives au niveau
-national.
+Elle recourt aux prestations d’organisations touristiques actives au niveau national.
 4
 
 L’autorité compétente pour délivrer l’autorisation de dépenses décide de la
@@ -126,6 +122,10 @@ participation et de son augmentation dans le cadre de l’alinéa 1.
 
 Le canton est représenté au conseil d’administration conformément à l’article
 762 du Code des obligations.
+
+2)
+
+RS 220
 
 3
 
@@ -140,8 +140,7 @@ a
 rechercher des manifestations adaptées et de rayonnement international,
 ou charger des tiers de cette recherche;
 b
-soutenir les candidatures ou se présenter comme candidat avec les
-requérants et les requérantes;
+soutenir les candidatures ou se présenter comme candidat avec les requérants et les requérantes;
 c
 participer à l’organisation de la manifestation.
 2
@@ -153,18 +152,26 @@ cadre de manifestations.
 Art. 5
 Prospection du marché par les destinations
 1
-Le canton soutient la prospection du marché par les destinations en leur
-attribuant une part de 75 pour cent au moins du produit de la taxe
-d’hébergement prélevée dans leur région. *
-2
+Le canton soutient la prospection du marché par les destinations en leur attribuant une part de 75 pour cent au moins du produit de la taxe d’hébergement
+prélevée dans leur région. *
+1a
 
-Le Conseil-exécutif fixe périodiquement cette part. Elle peut être différenciée
-en fonction du développement de la destination et de la participation à la
-prospection commune du marché. *
+Le Conseil-exécutif *
+
+a
+b
+
+désigne par voie d'ordonnance les destinations ayant droit à un soutien;
+fixe périodiquement la part du produit de la taxe d'hébergement qui leur
+est attribuée;
+c
+est seul compétent pour arrêter les dépenses.
+2
+…*
 3
 
-Le Conseil-exécutif désigne par voie d’ordonnance les destinations ayant
-droit à un soutien. *
+…*
+
 Art. 6 *
 Projets
 1
@@ -173,23 +180,25 @@ projets touristiques, tels que
 a
 b
 c
+d
+e
 
 le développement et l’introduction de produits nouveaux;
 la promotion d’offres dont l’impact dépasse le cadre d’une destination;
 le développement de la collaboration entre organisations touristiques et
 prestataires de services;
-d
 des mesures de qualification ou d’assurance-qualité dans le domaine du
 tourisme;
-e
 des mesures de développement du tourisme proche de la nature.
-2
-Les projets qui relèvent des tâches ordinaires des destinations ne sont pas
-encouragés.
 
 935.211
 
 4
+
+2
+
+Les projets qui relèvent des tâches ordinaires des destinations ne sont pas
+encouragés.
 
 2.2 Financement par les fonds publics
 Art. 7 *
@@ -199,8 +208,7 @@ Art. 7 *
 Art. 8
 Prospection du marché *
 1
-Le canton soutient la prospection du marché avec des contributions
-annuelles *
+Le canton soutient la prospection du marché avec des contributions annuelles *
 a
 b
 
@@ -209,8 +217,7 @@ aux destinations dans les régions où le produit de la taxe d’hébergement
 résultant du tourisme de séjour ne suffit pas pour prospecter le marché et
 que la prospection du marché sert l’exploitation de potentiels régionaux.
 2
-Le Conseil-exécutif fixe les subventions sous forme de crédits-cadres
-pluriannuels.
+Le Conseil-exécutif fixe les subventions sous forme de crédits-cadres pluriannuels.
 3
 
 Il est seul compétent pour arrêter les dépenses selon l’alinéa 2.
@@ -218,11 +225,10 @@ Il est seul compétent pour arrêter les dépenses selon l’alinéa 2.
 Art. 9
 Manifestations
 1
-Le canton peut soutenir des manifestations qui contribuent de manière
-essentielle soit à la création de valeur ajoutée, soit à la promotion du site.
+Le canton peut soutenir des manifestations qui contribuent de manière essentielle soit à la création de valeur ajoutée, soit à la promotion du site.
 2
 
-Il est possible de soutenir des manifestations pour
+Il est possible de soutenir des manifestations au cas par cas pour *
 
 a
 
@@ -233,12 +239,16 @@ garantir leur poursuite en cas d’événements particuliers imprévisibles;
 c
 briguer leur organisation lorsqu’elles se déroulent à chaque fois dans des
 endroits différents.
+2a
+Les manifestations importantes qui fournissent une contribution essentielle à
+la création de valeur et ont des effets publicitaires notables au niveau interna tional peuvent bénéficier d'un soutien régulier. *
 3
-Aucun soutien n’est accordé pour
+
 a
 b
 c
 
+Aucun soutien n’est accordé pour
 les manifestations d’importance régionale ou locale;
 les manifestations qui relèvent des tâches ordinaires des destinations;
 les prix en espèces et les cachets.
@@ -248,17 +258,15 @@ Bases conceptuelles
 1
 Le canton peut soutenir l’acquisition de bases conceptuelles telles que des
 statistiques, des études sur la valeur ajoutée et des études de faisabilité.
-Art. 11
-Participation à des mesures de la Confédération
-1
-Le Conseil-exécutif peut, par voie d’ordonnance, prendre en charge des
-programmes fédéraux de politique touristique impliquant une participation
-cantonale.
 
 5
 
 935.211
 
+Art. 11
+Participation à des mesures de la Confédération
+1
+Le Conseil-exécutif peut, par voie d’ordonnance, prendre en charge des programmes fédéraux de politique touristique impliquant une participation cantonale.
 2
 
 L’ordonnance contient en particulier les dispositions d’exécution concernant
@@ -306,33 +314,32 @@ c
 de subventions,
 de subventions remboursables sous condition,
 de garanties de couverture du déficit.
-
+2
+Pour les subventions visées à l'article 9, alinéa 2a, les aides financières
+peuvent également consister en la prise en charge des coûts du soutien apporté par l'armée ou la protection civile. *
 Art. 14
 Taux
 1
 Le taux est de 50 pour cent au maximum des frais déterminants.
+
+935.211
 2
 
 a
 b
 c
 
+6
+
 Il peut exceptionnellement atteindre 80 pour cent si le projet
 est d’importance cantonale;
-fournit des informations importantes ou clarifie des questions
-fondamentales ou
-contribue dans une mesure supérieure à la moyenne à atteindre les
-objectifs de la présente loi.
-
-935.211
-
-6
+fournit des informations importantes ou clarifie des questions fondamentales ou
+contribue dans une mesure supérieure à la moyenne à atteindre les objectifs de la présente loi.
 
 Art. 15
 Calcul
 1
-Les aides financières sont calculées dans chaque cas en fonction des
-caractéristiques suivantes du projet:
+Les aides financières sont calculées dans chaque cas en fonction des caractéristiques suivantes du projet:
 a
 b
 
@@ -351,8 +358,7 @@ g
 les prestations de tiers.
 2
 En ce qui concerne les aides financières à la prospection du marché dans les
-régions à faible tourisme de séjour, il faut en outre tenir compte des besoins
-financiers pour le développement du tourisme.
+régions à faible tourisme de séjour, il faut en outre tenir compte des besoins financiers pour le développement du tourisme.
 Art. 16
 Conditions et charges
 1
@@ -374,46 +380,36 @@ c
 
 interdiction de distribuer des bénéfices ou obligation d’associer le canton,
 en proportion de ses prestations à la somme globale des moyens utilisés,
-lorsque l’entreprise distribue des bénéfices ou augmente les
-prélèvements sur le bénéfice à son propre profit;
+lorsque l’entreprise distribue des bénéfices ou augmente les prélèvements sur le bénéfice à son propre profit;
 respect des conventions collectives de travail ou des conditions de travail
 usuelles dans la région ou dans la branche;
 tenue d’une comptabilité commerciale.
-
-Art. 17
-Objectifs de prestation
-1
-Le service compétent de laDirection de l’économie publique fixe
-régulièrement les objectifs de prestation pour les aides financières versées
-périodiquement.
 
 7
 
 935.211
 
+Art. 17
+Objectifs de prestation
+1
+Le service compétent de laDirection de l’économie publique fixe régulièrement les objectifs de prestation pour les aides financières versées périodiquement.
 Art. 18
 Demandes déposées après le début de l’exécution du projet
 1
-Lorsque l’exécution d’un projet a déjà débuté au moment du dépôt de la
-demande, les aides financières peuvent être accordées uniquement si
+Lorsque l’exécution d’un projet a déjà débuté au moment du dépôt de la demande, les aides financières peuvent être accordées uniquement si
 a
 b
 
-le service compétent de la Direction de l’économie publique a
-préalablement approuvé l’exécution ou
-des circonstances imprévisibles rendent a posteriori nécessaire un
-soutien cantonal.
+le service compétent de la Direction de l’économie publique a préalablement approuvé l’exécution ou
+des circonstances imprévisibles rendent a posteriori nécessaire un soutien cantonal.
 
 Art. 19
 Garantie de l’affectation
 1
-La législation sur les subventions cantonales s’applique à la garantie de
-l’affectation.
+La législation sur les subventions cantonales s’applique à la garantie de l’affectation.
 2
 
-Lorsqu’une destination n’affecte pas ou pas intégralement sa part à la taxe
-d’hébergement à la prospection du marché, le service compétent de la
-Direction de l’économie publique peut la réduire provisoirement.
+Le service compétent de la Direction de l’économie publique peut réduire provisoirement la part du produit de la taxe d’hébergement attribuée à une destination lorsque celle-ci n'a pas apporté intégralement sa contribution à la société au sens de l'article 4a ou n'affecte pas intégralement la part dont elle dispose à la prospection du marché. *
 
 3 Taxe d’hébergement et Fonds du tourisme
 Art. 20
@@ -437,6 +433,11 @@ dans des logements de vacances, des maisons de vacances et des
 chambres privées.
 3
 Les assujettis à la taxe sont les logeurs et les logeuses.
+
+935.211
+
+8
+
 Art. 21
 Exceptions
 1
@@ -445,25 +446,16 @@ a
 b
 c
 d
-
-des enfants et des adolescents de moins de 16 ans;
-des personnes enregistrées comme résidents et résidentes
-hebdomadaires ou résidents et résidentes de courte durée;
-des militaires et des membres de la protection civile cantonnés dans la
-localité;
-des personnes qui séjournent à des fins de formation dans les
-établissements de formation locaux;
-
-935.211
 e
 f
 g
 h
 
-8
-
-des propriétaires, des locataires durables et de leurs proches, faisant
-ménage commun avec eux;
+des enfants et des adolescents de moins de 16 ans;
+des personnes enregistrées comme résidents et résidentes hebdomadaires ou résidents et résidentes de courte durée;
+des militaires et des membres de la protection civile cantonnés dans la localité;
+des personnes qui séjournent à des fins de formation dans les établissements de formation locaux;
+des propriétaires, des locataires durables et de leurs proches, faisant ménage commun avec eux;
 des visiteurs qui passent la nuit dans le foyer de leur hôte ou hôtesse;
 dans les hôpitaux, établissements de santé, foyers pour personnes âgées
 et foyers médicalisés;
@@ -474,58 +466,61 @@ Art. 22
 Montant de la taxe d’hébergement
 1
 La taxe d’hébergement est de 50 centimes à 1,50 franc par nuitée.
+1a
+
+Elle est d'au moins 50 à 150 francs par an. *
+
+1b
+
+Le montant minimal selon l’alinéa 1a est abandonné si la taxe est perçue par
+des organisations professionnelles du tourisme social et du tourisme destiné
+aux jeunes. *
 2
 
-Le Conseil-exécutif fixe le montant de la taxe. Il consulte au préalable les
-destinations et les organisations professionnelles des assujettis.
+Le Conseil-exécutif fixe les montants conformément aux alinéas 1 et 1a. Il
+consulte au préalable les destinations et les organisations professionnelles des
+assujettis. *
 Art. 23
 Perception
 1
-Le service compétent de la Direction de l’économie publique prélève la taxe
-d’hébergement.
+Le Conseil-exécutif définit par voie d'ordonnance les services chargés de prélever la taxe d’hébergement. *
 2
 
 Les assujettis fournissent les informations nécessaires à la perception de la
 taxe.
-Art. 24
-Perception commune
+Art. 23a * Indemnité de perception
 1
-Le service compétent de la Direction de l’économie publique peut convenir
-avec la commune ou l’organisation du tourisme que la taxe d’hébergement
-sera perçue avec la taxe de séjour.
-2
-
-Il est versé à la commune ou à l’organisation du tourisme, pour la perception
-commune, une indemnité équivalant à cinq pour cent au plus de la taxe
-d’hébergement perçue.
-3
-
-La convention doit de plus régler en particulier la taxation, la perception, les
-décomptes, le contrôle et les statistiques.
-4
-
-La convention est soumise à l’approbation de la Direction de l’économie
-publique et de l’organe communal compétent.
-Art. 25
-Communication des données
-1
-Les services chargés d’exécuter la législation sur l’hôtellerie et la restauration
-communiquent au service compétent les noms des établissements
-d’hébergement qui disposent de lits.
-2
-
-Ils peuvent à cet effet rendre les données nécessaires accessibles au moyen
-de systèmes d’information communs.
+Les services chargés de prélever la taxe d'hébergement reçoivent une indemnité de cinq pour cent des taxes perçues.
 
 9
 
 935.211
 
+Art. 23b * Transfert
+1
+Les services chargés de prélever la taxe d'hébergement transfèrent régulièrement la part du canton au Fonds du tourisme (art. 27 s.).
+2
+
+De plus, ils transfèrent régulièrement à la destination la part qui lui revient.
+
+Art. 24 *
+
+…
+
+Art. 25
+Communication des données
+1
+Les services chargés d’exécuter la législation sur l’hôtellerie et la restauration
+communiquent au service compétent les noms des établissements d’hébergement qui disposent de lits.
+2
+
+Ils peuvent à cet effet rendre les données nécessaires accessibles au moyen
+de systèmes d’information communs.
 Art. 26
 Violation des obligations
 1
 Les logeurs et logeuses qui violent leurs obligations, intentionnellement ou
-par négligence, sont passibles d’une taxe répressive.
+par négligence, sont passibles d’une taxe répressive. *
 2
 
 Sont réputés violations des obligations en particulier le refus de donner des
@@ -533,37 +528,31 @@ renseignements, le fait de fournir des indications erronées ou le refus de paye
 la taxe en dépit d’une sommation écrite.
 3
 
-La taxe répressive peut atteindre au maximum le triple de la taxe
-d’hébergement normale et s’ajoute à celle-ci.
+La taxe répressive peut atteindre au maximum le triple de la taxe d’hébergement normale et s’ajoute à celle-ci.
 4
 
-Le service compétent de la Direction de l’économie publique fixe le montant
-de la taxe d’hébergement selon son appréciation et détermine le montant de la
-taxe répressive.
+Les services chargés de prélever la taxe d'hébergement fixent le montant de
+cette dernière selon leur appréciation et déterminent le montant de la taxe répressive. *
 Art. 27
 Fonds du tourisme
 1
-Le Fonds du tourisme constitue un financement spécial au sens de la
-législation sur le pilotage des finances et des prestations.
+Le Fonds du tourisme constitue un financement spécial au sens de la législation sur le pilotage des finances et des prestations.
 2
 
-Il est alimenté par les taxes et par les intérêts.
+Il est alimenté par la part du canton aux taxes et par les intérêts. *
 
 3
 
 La part des destinations selon l’article 5 doit être fixée de manière à ce que
 les moyens disponibles ne soient pas supérieurs à trois millions de francs
 après déduction des subventions promises. *
-Art. 28
-Part des destinations
-1
-La part des destinations est portée au crédit d’un compte particulier du Fonds
-du tourisme qui n’est pas pris en compte pour le calcul de l’avoir du fonds
-selon l’article 27, alinéa 3.
-2
+Art. 28 *
 
-Le service compétent de la Direction de l’économie publique verse
-régulièrement aux destinations leur part au revenu de la taxe d’hébergement.
+…
+
+935.211
+
+10
 
 4 Exécution et voies de recours
 Art. 29
@@ -575,11 +564,6 @@ Procédure et voies de recours
 1
 Les décisions du service compétent sont susceptibles de recours auprès de
 la Direction de l’économie publique.
-
-935.211
-
-10
-
 2
 
 La procédure et les voies de recours sont au surplus régies par la loi du 23
@@ -591,8 +575,7 @@ Fonds de l’hôtellerie
 1
 Les travaux de base ainsi que les mesures portant sur le perfectionnement
 professionnel et l’information en faveur de l’hôtellerie peuvent être financés par
-le Fonds de l’hôtellerie jusqu’au 31 décembre 2010, conformément aux
-prescriptions de la présente loi.
+le Fonds de l’hôtellerie jusqu’au 31 décembre 2010, conformément aux prescriptions de la présente loi.
 2
 
 Une fois que toutes les affaires auront été définitivement réglées, le Fonds de
@@ -601,8 +584,7 @@ l’hôtellerie sera dissous par la Direction de l’économie publique; le sold
 Art. 32
 Modification d’un acte législatif
 1
-La loi du 16 juin 1997 portant introduction de la loi fédérale sur l’aide aux
-investissements dans les régions de montagne (LiLIM) 2) est modifiée comme
+La loi du 16 juin 1997 portant introduction de la loi fédérale sur l’aide aux in vestissements dans les régions de montagne (LiLIM) 2) est modifiée comme
 suit:
 Art. 33
 Abrogation d’un acte législatif
@@ -614,15 +596,6 @@ Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
-Berne, le 20 juin 2005
-
-Au nom du Grand Conseil,
-le président: Koch
-le chancelier: Nuspliger
-
-ACE n° 3442 du 16 novembre 2005:
-entrée en vigueur le 1er janvier 2006
-
 1)
 2)
 
@@ -630,8 +603,19 @@ RSB 155.21
 RSB 902.1
 
 11
+Berne, le 20 juin 2005
 
 935.211
+Au nom du Grand Conseil,
+le président: Koch
+le chancelier: Nuspliger
+
+ACE n° 3442 du 16 novembre 2005:
+entrée en vigueur le 1er janvier 2006
+
+935.211
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -650,9 +634,27 @@ Décision
 23.11.2011
 23.11.2011
 23.11.2011
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2006
 01.07.2012
 01.07.2012
@@ -668,6 +670,25 @@ vigueur
 01.07.2012
 01.07.2012
 01.07.2012
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 
 Elément
 
@@ -690,6 +711,25 @@ Art. 7
 Art. 8
 Art. 8 al. 1
 Art. 27 al. 3
+Art. 4a al. 1
+Art. 5 al. 1a
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 9 al. 2
+Art. 9 al. 2a
+Art. 13 al. 2
+Art. 19 al. 2
+Art. 22 al. 1a
+Art. 22 al. 1b
+Art. 22 al. 2
+Art. 23 al. 1
+Art. 23a
+Art. 23b
+Art. 24
+Art. 26 al. 1
+Art. 26 al. 4
+Art. 27 al. 2
+Art. 28
 
 première version
 titre modifié
@@ -706,6 +746,25 @@ abrogé
 titre modifié
 modifié
 modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+abrogé
 
 05-139
 12-37
@@ -722,10 +781,29 @@ modifié
 12-37
 12-37
 12-37
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+
+13
 
 935.211
-
-12
 
 Tableau des modifications par disposition
 Elément
@@ -738,15 +816,34 @@ Art. 2 al. 1, d
 Art. 2 al. 1, e
 Titre 1a
 Art. 4a
+Art. 4a al. 1
 Art. 4b
 Art. 5 al. 1
+Art. 5 al. 1a
 Art. 5 al. 2
+Art. 5 al. 2
+Art. 5 al. 3
 Art. 5 al. 3
 Art. 6
 Art. 7
 Art. 8
 Art. 8 al. 1
+Art. 9 al. 2
+Art. 9 al. 2a
+Art. 13 al. 2
+Art. 19 al. 2
+Art. 22 al. 1a
+Art. 22 al. 1b
+Art. 22 al. 2
+Art. 23 al. 1
+Art. 23a
+Art. 23b
+Art. 24
+Art. 26 al. 1
+Art. 26 al. 4
+Art. 27 al. 2
 Art. 27 al. 3
+Art. 28
 
 20.06.2005
 23.11.2011
@@ -754,33 +851,70 @@ Art. 27 al. 3
 23.11.2011
 23.11.2011
 23.11.2011
+12.09.2017
+23.11.2011
+23.11.2011
+12.09.2017
+23.11.2011
+12.09.2017
+23.11.2011
+12.09.2017
 23.11.2011
 23.11.2011
 23.11.2011
 23.11.2011
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
 23.11.2011
-23.11.2011
-23.11.2011
-23.11.2011
-23.11.2011
+12.09.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2006
 01.07.2012
 01.07.2012
 01.07.2012
 01.07.2012
 01.07.2012
+01.05.2018
+01.07.2012
+01.07.2012
+01.05.2018
+01.07.2012
+01.05.2018
+01.07.2012
+01.05.2018
 01.07.2012
 01.07.2012
 01.07.2012
 01.07.2012
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
+01.05.2018
 
 Modification
 
@@ -792,15 +926,34 @@ modifié
 introduit
 introduit
 introduit
+modifié
 introduit
 modifié
+introduit
 modifié
+abrogé
 modifié
+abrogé
 modifié
 abrogé
 titre modifié
 modifié
 modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
 
 05-139
 12-37
@@ -808,12 +961,31 @@ modifié
 12-37
 12-37
 12-37
+18-031
+12-37
+12-37
+18-031
+12-37
+18-031
+12-37
+18-031
 12-37
 12-37
 12-37
 12-37
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
 12-37
-12-37
-12-37
-12-37
-12-37
+18-031
