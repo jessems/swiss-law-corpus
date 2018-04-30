@@ -3,477 +3,307 @@ jurisdiction: "AI"
 number: "721.000"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/5248/de"
+version: "2018-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/721.000/versions/1489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1408"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2016
-1
-
 721.000
 
-Wasserbaugesetz (WBauG)
-vom 29. April 20011
+Wasserbaugesetz \*
+
+(WBauG)
+
+vom 29.04.2001 (Stand 01.05.2018)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-in Vollziehung des Bundesgesetzes über den Wasserbau vom 21. Juni 1991 und
-der dazugehörenden Verordnung vom 2. November 1994 sowie gestützt auf Art. 20
-Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+in Vollziehung des Bundesgesetzes über den Wasserbau vom 21. Juni 1991 und der dazugehörenden Verordnung vom 2. November 1994 sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
+# I. Allgemeine Bestimmungen
 
-Art. 13
-1
+###### Art. 1 Zweck
 
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wasserbau. Es
-regelt ferner die Wasserbaupolizei und die Festlegung des Gewässerraums gemäss dem eidgenössischen Gewässerschutzrecht.
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wasserbau. Es regelt ferner die Wasserbaupolizei und die Festlegung des Gewässerraums gemäss dem eidgenössischen Gewässerschutzrecht. \*
 
-Zweck
+<sup>2</sup> Das Gesetz bezweckt namentlich den Schutz von Menschen und erheblichen Sachwerten vor schädlichen Auswirkungen des Wassers, insbesondere vor Überschwemmungen, Erosionen und Feststoffablagerungen (Hochwasserschutz).
 
-2
+<sup>3</sup> Der Hochwasserschutz erfolgt in erster Linie durch einen sachgerechten Unterhalt der Gewässer und durch raumplanerische Massnahmen. Sind bauliche Schutzmassnahmen in oder an Gewässern erforderlich, sind diese unter Wahrung oder Wiederherstellung möglichst naturnaher Verhältnisse vorzunehmen.
 
-Das Gesetz bezweckt namentlich den Schutz von Menschen und erheblichen
-Sachwerten vor schädlichen Auswirkungen des Wassers, insbesondere vor Überschwemmungen, Erosionen und Feststoffablagerungen (Hochwasserschutz).
-3
+###### Art. 2 Geltungsbereich
 
-Der Hochwasserschutz erfolgt in erster Linie durch einen sachgerechten Unterhalt
-der Gewässer und durch raumplanerische Massnahmen. Sind bauliche Schutzmassnahmen in oder an Gewässern erforderlich, sind diese unter Wahrung oder Wiederherstellung möglichst naturnaher Verhältnisse vorzunehmen.
-Art. 24
-1
+<sup>1</sup> Dieses Gesetz gilt für alle oberirdischen Gewässer. \*
 
-Dieses Gesetz gilt für alle öffentlichen, oberirdischen Gewässer.
+<sup>2</sup> Oberirdische Gewässer sind im Sinne von Art. 66 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 29. April 2012 (EG ZGB) öffentlich. \*
 
-2
+<sup>3</sup> Als oberirdische Gewässer gelten alle dauernd oder zeitweilig Wasser führenden, fliessenden oder stehenden Gewässer, auch wenn sie eingedolt sind und wenn sie gemäss Gewässerschutzgesetzgebung nicht als Meteorwasserkanäle bezeichnet sind.
 
-Oberirdische Gewässer sind im Sinne von Art. 66 des Einführungsgesetzes zum
-Schweizerischen Zivilgesetzbuch vom 29. April 2012 (EG ZGB) öffentlich.
-3
+###### Art. 3 Zuständigkeit
 
-Als oberirdische Gewässer gelten alle dauernd oder zeitweilig Wasser führenden,
-fliessenden oder stehenden Gewässer, auch wenn sie eingedolt sind und wenn sie
-gemäss Gewässerschutzgesetzgebung nicht als Meteorwasserkanäle bezeichnet
-sind.
+<sup>1</sup> Der Standeskommission obliegt die Oberaufsicht über den Vollzug des Bundesgesetzes über den Wasserbau und der zugehörigen kantonalen Bestimmungen.
 
-1 Mit Revisionen vom 25. April 2004, 24. April 2005, 26. April 2009, 29. April 2012, 26. April 2015 und
-24. April 2016
-2 Titel und Ingress abgeändert durch LdsgB vom 25. April 2004.
-3 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2016 (Inkrafttreten 1. Januar 2017).
-4 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004 und 26. April 2015.
+<sup>2</sup> Sie bezeichnet das für den Vollzug zuständige Departement.
 
-Geltungsbereich
+###### Art. 4 Duldungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – April 2016
+<sup>1</sup> Die Grundeigentümer[^1] haben das Befahren, Betreten und vorübergehende Benützen ihrer Liegenschaften durch die Wasserbauorgane und deren Beauftragte sowie durch die Wasserwehr jederzeit zu gestatten, soweit es für die Erfüllung der öffentlichen Aufgaben nötig ist.
 
-721.000
+# II. Planerischer Hochwasserschutz
 
-2
+###### Art. 5 Schutzziele und -massnahmen
 
-Art. 3
-Zuständigkeit
+<sup>1</sup> Das Departement erarbeitet in Zusammenarbeit mit den betroffenen Amtsstellen Schutzziele, welche von der Standeskommission erlassen werden.
 
-1
+<sup>2</sup> Massnahmen zum Schutz vor Hochwasser sind auf diese Schutzziele auszurichten.
 
-Der Standeskommission obliegt die Oberaufsicht über den Vollzug des Bundesgesetzes über den Wasserbau und der zugehörigen kantonalen Bestimmungen.
-2
+###### Art. 6 Gefahrenkataster und -karte
 
-Sie bezeichnet das für den Vollzug zuständige Departement.
-Art. 4
+<sup>1</sup> Das Departement führt einen Gefahrenkataster (Ereigniskataster) im Sinne der Wasserbau- und der Waldgesetzgebung.
 
-Duldungspflicht
+<sup>2</sup> Es erstellt Karten über die Naturgefahren gemäss Wasserbau- und Waldgesetzgebung und führt diese periodisch nach.
 
-Die Grundeigentümer* haben das Befahren, Betreten und vorübergehende Benützen ihrer Liegenschaften durch die Wasserbauorgane und deren Beauftragte sowie
-durch die Wasserwehr jederzeit zu gestatten, soweit es für die Erfüllung der öffentlichen Aufgaben nötig ist.
-II. Planerischer Hochwasserschutz
+<sup>3</sup> Bei der Erstellung und Nachführung von Gefahrenkataster und -karten arbeitet das Departement bezüglich der in der Waldgesetzgebung geregelten Naturgefahren mit dem Land- und Forstwirtschaftsdepartement zusammen.
 
-Art. 5
-Schutzziele und
--massnahmen
+###### Art. 7 Berücksichtigung von Gefahrengebieten
 
-1
+<sup>1</sup> Die Ergebnisse von Gefahrenkarten und weiteren Gefahren- und Risikoabklärungen sind im Rahmen der Richt- und Nutzungsplanung und bei der Erteilung von Baubewilligungen zu berücksichtigen.
 
-Das Departement erarbeitet in Zusammenarbeit mit den betroffenen Amtsstellen
-Schutzziele, welche von der Standeskommission erlassen werden.
-2
+<sup>2</sup> Die Bezirke und die Feuerschaugemeinde Appenzell berücksichtigen in ihren Nutzungsplänen die Gefahrengebiete durch die Ausscheidung überlagerter Gefahrenzonen. In diesen Zonen muss die Nutzung dem vorhandenen Gefahrenpotential angepasst sein.
 
-Massnahmen zum Schutz vor Hochwasser sind auf diese Schutzziele auszurichten.
-Art. 6
-Gefahrenkataster und -karte
+<sup>3</sup> Beschränkungen gemäss Abs. 2 dieses Artikels können aufgehoben werden, wenn die Schutzziele durch sichernde Massnahmen an der Gefahrenquelle erreicht werden. \*
 
-1
+###### Art. 8 Baubewilligungen in Gefahrengebieten
 
-Das Departement führt einen Gefahrenkataster (Ereigniskataster) im Sinne der
-Wasserbau- und der Waldgesetzgebung.
-2
+<sup>1</sup> Die Erstellung oder Änderung von Bauten und Anlagen in Gefahrengebieten bedürfen einer Bewilligung des Departementes. Bewilligungen nach der übrigen Gesetzgebung bleiben vorbehalten.
 
-Es erstellt Karten über die Naturgefahren gemäss Wasserbau- und Waldgesetzgebung und führt diese periodisch nach.
-3
+<sup>2</sup> Das Departement kann Richtlinien für das Bauen in Gefahrengebieten erlassen.
 
-Bei der Erstellung und Nachführung von Gefahrenkataster und -karten arbeitet das
-Departement bezüglich der in der Waldgesetzgebung geregelten Naturgefahren mit
-dem Land- und Forstwirtschaftsdepartement zusammen.
-Art. 71
-Berücksichtigung
-von Gefahrengebieten
+###### Art. 9 \* Gewässerraumlinien
 
-1
+<sup>1</sup> Das Departement legt nach Anhörung der Planungsbehörde den Gewässerraum der oberirdischen Gewässer fest und erlässt einen Gewässerraumlinienplan.
 
-Die Ergebnisse von Gefahrenkarten und weiteren Gefahren- und Risikoabklärungen sind im Rahmen der Richt- und Nutzungsplanung und bei der Erteilung von
-Baubewilligungen zu berücksichtigen.
-2
+<sup>2</sup> Das Departement schreibt Gewässerraumlinien oder Planänderungen amtlich aus und legt sie 30 Tage öffentlich auf.
 
-Die Bezirke und die Feuerschaugemeinde Appenzell berücksichtigen in ihren Nutzungsplänen die Gefahrengebiete durch die Ausscheidung überlagerter Gefahren-
+<sup>3</sup> Die Einspracheberechtigung richtet sich nach dem Verwaltungsverfahrensgesetz vom 30. April 2000 (VerwVG). Zusätzlich sind bei Vorhaben auf ihrem Planungsgebiet die Planungsbehörden berechtigt, Einsprache zu führen und daran anschliessend Rekurs und Beschwerde zu erheben.
 
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
+<sup>4</sup> Gewässerraumlinien gehen allen anderen Abstandsvorschriften vor. Im Übrigen gilt die Regelung zu den Baulinien gemäss Baugesetz sinngemäss.
 
-Gesetzessammlung Appenzell I. Rh. – April 2016
-3
+# III. Gewässerunterhalt und -bau
 
-721.000
+###### Art. 10 Begriffe a) Gewässerunterhalt
 
-zonen. In diesen Zonen muss die Nutzung dem vorhandenen Gefahrenpotential
-angepasst sein.
-3
+<sup>1</sup> Mit einem sachgerechten Gewässerunterhalt sind die Abflusskapazität und die Wirksamkeit baulicher und anderer Schutzmassnahmen sicher zu stellen.
 
-Beschränkungen gemäss Abs. 2 dieses Artikels können aufgehoben werden, wenn
-die Schutzziele durch sichernde Massnahmen an der Gefahrenquelle erreicht werden.
-Art. 8
-1
+<sup>2</sup> Der Unterhalt umfasst insbesondere das Schneiden des Uferbewuchses, welcher das Durchflussprofil einengt, die Entfernung von Wildholz und Auflandungen, die Leerung von Geschiebesammlern und die Behebung von kleineren Schäden an den Verbauungswerken.
 
-Die Erstellung oder Änderung von Bauten und Anlagen in Gefahrengebieten bedürfen einer Bewilligung des Departementes. Bewilligungen nach der übrigen Gesetzgebung bleiben vorbehalten.
+<sup>3</sup> Bei Unterhaltsarbeiten sind die regionalen und überregionalen Anliegen des Natur- und Landschaftsschutzes, des Gewässerschutzes, der Fischerei und des Waldes angemessen zu berücksichtigen.
 
-Baubewilligungen in Gefahrengebieten
+###### Art. 11 b) Gewässerbau
 
-2
+<sup>1</sup> Zum Gewässerbau gehören alle über den Unterhalt hinausgehenden Arbeiten, insbesondere alle baulichen Massnahmen zur Sicherung der Sohle und der Ufer sowie für den Geschieberückhalt.
 
-Das Departement kann Richtlinien für das Bauen in Gefahrengebieten erlassen.
-Art. 91
+<sup>2</sup> Unter den Begriff Gewässerbau fallen auch Wiederherstellungsarbeiten an Schutzanlagen, die trotz sorgfältigem Unterhalt durch Naturereignisse zerstört worden sind, die Erneuerung, die Offenlegung oder der Ersatz von Eindolungen, die Entwässerung von Rutschgebieten, die Aufforstung und Neubepflanzung von Hängen und Böschungen im Bereiche von Gewässern sowie die Wiederherstellung naturnaher Verhältnisse bei wasserbaulich belasteten Gewässern.
 
-1
+<sup>3</sup> Beim Gewässerbau sind die Anliegen gemäss Art. 10 Abs. 3 dieses Gesetzes zu berücksichtigen.
 
-Das Departement legt nach Anhörung der Planungsbehörde den Gewässerraum
-der oberirdischen Gewässer fest und erlässt einen Gewässerraumlinienplan.
+###### Art. 12 Unterhalts- und Baupflicht a) Grundsatz
 
-Gewässerraumlinien
+<sup>1</sup> Der Gewässerunterhalt und der Gewässerbau obliegen den Anstössern.
 
-2
+<sup>2</sup> Der Kreis der Unterhalts- und Baupflichtigen kann im Perimeterverfahren auf nicht unmittelbar an ein Gewässer stossende Grundstücke ausgedehnt werden, wenn diese von den Unterhalts- oder Baumassnahmen mittelbar einen Nutzen haben.
 
-Das Departement schreibt Gewässerraumlinien oder Planänderungen amtlich aus
-und legt sie 30 Tage öffentlich auf.
-3
+<sup>3</sup> Die Unterhalts- und Baupflicht kann auf ein anderes Grundstück übertragen werden, was im Grundbuch anzumerken ist.
 
-Die Einspracheberechtigung richtet sich nach dem Verwaltungsverfahrensgesetz
-vom 30. April 2000 (VerwVG). Zusätzlich sind bei Vorhaben auf ihrem Planungsgebiet die Planungsbehörden berechtigt, Einsprache zu führen und daran anschliessend Rekurs und Beschwerde zu erheben.
-4
+###### Art. 13 b) Bei Gewässereinbauten
 
-Gewässerraumlinien gehen allen anderen Abstandsvorschriften vor. Im Übrigen gilt
-die Regelung zu den Baulinien gemäss Baugesetz sinngemäss.
-III. Gewässerunterhalt und -bau
+<sup>1</sup> Der Unterhalt eines nicht zu wasserbaulichen Zwecken erstellten Bauwerkes, das sich im Hochwasserprofil eines Gewässers befindet, ist Sache des Eigentümers.
 
-Art. 10
-1
+<sup>2</sup> Erschwert ein neu zu errichtendes Bauwerk den Gewässerunterhalt, so hat dessen Eigentümer dem Unterhaltspflichtigen die entstehenden Mehrkosten zu vergüten.
 
-Mit einem sachgerechten Gewässerunterhalt sind die Abflusskapazität und die
-Wirksamkeit baulicher und anderer Schutzmassnahmen sicher zu stellen.
-2
+###### Art. 14 c) Sofort- und Hilfsmassnahmen
 
-Der Unterhalt umfasst insbesondere das Schneiden des Uferbewuchses, welcher
-das Durchflussprofil einengt, die Entfernung von Wildholz und Auflandungen, die
-Leerung von Geschiebesammlern und die Behebung von kleineren Schäden an den
-Verbauungswerken.
-3
+<sup>1</sup> Bei drohenden Naturereignissen kann die Standeskommission die notwendigen vorsorglichen Massnahmen wie Evakuationen und provisorische Schutzbauten anordnen. Nach eingetretenen Naturereignissen kann sie die erforderlichen Hilfsmassnahmen, Aufräumarbeiten und dergleichen einleiten.
 
-Bei Unterhaltsarbeiten sind die regionalen und überregionalen Anliegen des Naturund Landschaftsschutzes, des Gewässerschutzes, der Fischerei und des Waldes
-angemessen zu berücksichtigen.
-1 Abgeändert (Abs. 2 und 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2) durch Baugesetz
-vom 29. April 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert durch LdsgB vom 24. April 2016 (Inkrafttreten 1. Januar 2017).
+###### Art. 15 Gewässerbauprojekt a) Zuständigkeit
 
-Begriffe
-a) Gewässerunterhalt
+<sup>1</sup> Die Ausarbeitung eines Gewässerbauprojektes und dessen Ausführung sind Sache des Departementes.
 
-Gesetzessammlung Appenzell I. Rh. – April 2016
+<sup>2</sup> Mit Zustimmung des Departementes können Ausarbeitung und Ausführung von Gewässerbauprojekten auch von den Baupflichtigen gemäss Art. 12 dieses Gesetzes übernommen werden. \*
 
-721.000
+###### Art. 16 b) Auflage
 
-4
+<sup>1</sup> Das Projekt wird vom Departement gleichzeitig mit einem allfälligen Perimeterplan während 30 Tagen öffentlich aufgelegt. Die betroffenen Grundeigentümer sind von der Auflage schriftlich zu benachrichtigen.
 
-Art. 11
-b) Gewässerbau
+###### Art. 17 \* Popularbeschwerde
 
-1
+<sup>1</sup> Die Einspracheberechtigung richtet sich nach dem VerwVG. Zusätzlich ist jede im Kanton wohnhafte natürliche Person berechtigt, Einsprache zu führen und daran anschliessend Rekurs und Beschwerde zu erheben.
 
-Zum Gewässerbau gehören alle über den Unterhalt hinausgehenden Arbeiten,
-insbesondere alle baulichen Massnahmen zur Sicherung der Sohle und der Ufer
-sowie für den Geschieberückhalt.
-2
+# IV. Kostentragung
 
-Unter den Begriff Gewässerbau fallen auch Wiederherstellungsarbeiten an
-Schutzanlagen, die trotz sorgfältigem Unterhalt durch Naturereignisse zerstört worden sind, die Erneuerung, die Offenlegung oder der Ersatz von Eindolungen, die
-Entwässerung von Rutschgebieten, die Aufforstung und Neubepflanzung von Hängen und Böschungen im Bereiche von Gewässern sowie die Wiederherstellung naturnaher Verhältnisse bei wasserbaulich belasteten Gewässern.
-3
+###### Art. 18 Grundsatz
 
-Beim Gewässerbau sind die Anliegen gemäss Art. 10 Abs. 3 dieses Gesetzes zu
-berücksichtigen.
-Art. 12
-Unterhalts- und
-Baupflicht
-a) Grundsatz
+<sup>1</sup> Die Kosten für Gewässerbau und -unterhalt sowie für die Durchführung eines allfälligen Perimeterverfahrens nach Art. 22 dieses Gesetzes sind von den Unterhalts- und Baupflichtigen zu tragen. \*
 
-1
+<sup>2</sup> Der Kanton leistet nach Massgabe des öffentlichen Interesses Beiträge, wenn die Kosten die finanzielle Leistungsfähigkeit der Unterhalts- und Baupflichtigen übersteigen und nicht nach dem Verursacherprinzip gedeckt werden können.
 
-Der Gewässerunterhalt und der Gewässerbau obliegen den Anstössern.
+###### Art. 19 Beiträge a) Unterhalt
 
-2
+<sup>1</sup> An die Kosten von Massnahmen des Gewässerunterhaltes kann der Kanton einen Beitrag bis zu 50% der beitragsberechtigten Kosten leisten.
 
-Der Kreis der Unterhalts- und Baupflichtigen kann im Perimeterverfahren auf nicht
-unmittelbar an ein Gewässer stossende Grundstücke ausgedehnt werden, wenn
-diese von den Unterhalts- oder Baumassnahmen mittelbar einen Nutzen haben.
-3
+###### Art. 20 b) Gewässerbau
 
-Die Unterhalts- und Baupflicht kann auf ein anderes Grundstück übertragen werden, was im Grundbuch anzumerken ist.
-Art. 13
-b) Bei Gewässereinbauten
+<sup>1</sup> Bei Massnahmen des Gewässerbaus kann der Kanton einen Beitrag bis zu 80% der nach Abzug allfälliger Bundesbeiträge verbleibenden beitragsberechtigten Kosten leisten. Ein analoger Beitrag kann an Aufräumarbeiten nach Naturereignissen geleistet werden.
 
-1
+###### Art. 21 c) Ausserordentliche Beiträge
 
-Der Unterhalt eines nicht zu wasserbaulichen Zwecken erstellten Bauwerkes, das
-sich im Hochwasserprofil eines Gewässers befindet, ist Sache des Eigentümers.
-2
+<sup>1</sup> Bei Hochwasserkatastrophen kann die Standeskommission ausserordentliche Beiträge gewähren, um die sofortige Einleitung sichernder Massnahmen und den unverzüglichen Beginn der Wiederinstandstellungsarbeiten zu erleichtern.
 
-Erschwert ein neu zu errichtendes Bauwerk den Gewässerunterhalt, so hat dessen
-Eigentümer dem Unterhaltspflichtigen die entstehenden Mehrkosten zu vergüten.
-Art. 14
-c) Sofort- und
-Hilfsmassnahmen
+###### Art. 22 Perimeterverfahren a) Grundsatz
 
-Bei drohenden Naturereignissen kann die Standeskommission die notwendigen
-vorsorglichen Massnahmen wie Evakuationen und provisorische Schutzbauten anordnen. Nach eingetretenen Naturereignissen kann sie die erforderlichen Hilfsmassnahmen, Aufräumarbeiten und dergleichen einleiten.
-Art. 151
+<sup>1</sup> Die nach Abzug allfälliger Beiträge von Bund und Kanton verbleibenden Kosten des Gewässerbaus werden im Perimeterverfahren auf die Baupflichtigen verteilt, wenn sich die Beteiligten über die Kostenaufteilung nicht anders einigen können.
 
-Gewässerbauprojekt
-a) Zuständigkeit
+<sup>2</sup> Das Perimeterverfahren wird in der Verordnung geregelt.
 
-1
+###### Art. 23 b) Anmerkung im Grundbuch
 
-Die Ausarbeitung eines Gewässerbauprojektes und dessen Ausführung sind Sache des Departementes.
+<sup>1</sup> Die Perimeterpflicht der einzelnen Grundstücke wird im Grundbuch angemerkt, ebenso allfällige Änderungen aufgrund einer Nachführung eines Perimeterplanes.
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+###### Art. 24 c) Unterhaltsperimeter
 
-Gesetzessammlung Appenzell I. Rh. – April 2016
-5
+<sup>1</sup> Das Perimeterverfahren im Sinne von Art. 22 dieses Gesetzes kann sinngemäss für die Erstellung eines Perimeters für die Kosten des Gewässerunterhaltes angewendet werden.
 
-721.000
+# V. Wasserbaupolizei
 
-2
+###### Art. 25 Eingriffe
 
-Mit Zustimmung des Departementes können Ausarbeitung und Ausführung von
-Gewässerbauprojekten auch von den Baupflichtigen gemäss Art. 12 dieses Gesetzes übernommen werden.
-Art. 16
-Das Projekt wird vom Departement gleichzeitig mit einem allfälligen Perimeterplan
-während 30 Tagen öffentlich aufgelegt. Die betroffenen Grundeigentümer sind von
-der Auflage schriftlich zu benachrichtigen.
+<sup>1</sup> Verrichtungen und Vorkehrungen, welche die Benützung der öffentlichen Gewässer oder die Zugänglichkeit der Ufer gefährden oder beeinträchtigen, sind verboten.
 
-b) Auflage
+<sup>2</sup> Der freie Abfluss eines öffentlichen Gewässers darf nicht durch Bauten, Anlagen, Ablagerungen von Material oder sonstwie behindert oder gefährdet werden.
 
-Art. 171
-Die Einspracheberechtigung richtet sich nach dem VerwVG. Zusätzlich ist jede im
-Kanton wohnhafte natürliche Person berechtigt, Einsprache zu führen und daran
-anschliessend Rekurs und Beschwerde zu erheben.
+###### Art. 26 Bewilligungspflicht a) Bauwerke
 
-Popularbeschwerde
+<sup>1</sup> Die Erstellung, Änderung und Beseitigung von Bauwerken in oder senkrecht über dem Hochwasserprofil eines Gewässers sowie andere Massnahmen, die auf den Wasserstand, den Lauf des Gewässers oder die Sicherheit von Sohle und Ufer einen Einfluss haben können, bedürfen einer wasserbaupolizeilichen Bewilligung durch das Departement.
 
-IV. Kostentragung
+<sup>2</sup> Bewilligungen aufgrund anderer Rechtserlasse bleiben vorbehalten.
 
-Art. 182
-1
+###### Art. 27 \* b) Materialbezug
 
-Die Kosten für Gewässerbau und -unterhalt sowie für die Durchführung eines allfälligen Perimeterverfahrens nach Art. 22 dieses Gesetzes sind von den Unterhaltsund Baupflichtigen zu tragen.
+<sup>1</sup> Der regelmässige Bezug von Material aus Rüfen, Flüssen und Bächen, welcher über einen Gewässerunterhalt im Sinne von Art. 10 Abs. 2 dieses Gesetzes hinausgeht, bedarf der Bewilligung durch das Departement, wofür unter Berücksichtigung der Entnahmemenge eine angemessene Gebühr erhoben werden kann.
 
-Grundsatz
+<sup>2</sup> Die Bewilligung kann erteilt werden, wenn die Materialentnahmen den Geschiebehaushalt des Gewässers nicht nachteilig beeinflussen und mit den Anliegen nach Art. 10 Abs. 3 dieses Gesetzes vereinbar sind.
 
-2
+###### Art. 28 Eindolungen
 
-Der Kanton leistet nach Massgabe des öffentlichen Interesses Beiträge, wenn die
-Kosten die finanzielle Leistungsfähigkeit der Unterhalts- und Baupflichtigen übersteigen und nicht nach dem Verursacherprinzip gedeckt werden können.
-Art. 19
-An die Kosten von Massnahmen des Gewässerunterhaltes kann der Kanton einen
-Beitrag bis zu 50 % der beitragsberechtigten Kosten leisten.
+<sup>1</sup> Das Eindecken von Gewässern ist grundsätzlich verboten.
 
-Beiträge a) Unterhalt
+<sup>2</sup> Das Departement kann unter Abwägung der öffentlichen Interessen, wie Natur- und Landschaftsschutz, Gewässerschutz, Fischerei und Wald, Ausnahmen bewilligen.
 
-Art. 20
-Bei Massnahmen des Gewässerbaus kann der Kanton einen Beitrag bis zu 80 %
-der nach Abzug allfälliger Bundesbeiträge verbleibenden beitragsberechtigten Kosten leisten. Ein analoger Beitrag kann an Aufräumarbeiten nach Naturereignissen
-geleistet werden.
+<sup>3</sup> Die Erneuerung und der Ersatz bestehender Eindolungen bedürfen einer Bewilligung des Departementes.
 
-1 Neue Fassung durch LdsgB vom 25. April 2004. Abgeändert durch LdsgB vom 24. April 2016 (Inkrafttreten 1. Januar 2017).
-2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
+# VI. Verschiedene Bestimmungen
 
-b) Gewässerbau
+###### Art. 29 Enteignung
 
-Gesetzessammlung Appenzell I. Rh. – April 2016
+<sup>1</sup> Das Enteignungsrecht steht der Standeskommission zu.
 
-721.000
+<sup>2</sup> Im Übrigen sind die Bestimmungen des kantonalen Enteignungsrechtes anwendbar, soweit nicht Bundesrecht gilt.
 
-6
+###### Art. 30 Grundpfandrecht
 
-Art. 21
-c) Ausserordentliche Beiträge
+<sup>1</sup> Dem Departement steht für Forderungen aus dem Hochwasserschutz gegenüber Grundeigentümern ein gesetzliches Pfandrecht zu, das allen anderen eingetragenen Pfandrechten vorangeht.
 
-Bei Hochwasserkatastrophen kann die Standeskommission ausserordentliche Beiträge gewähren, um die sofortige Einleitung sichernder Massnahmen und den unverzüglichen Beginn der Wiederinstandstellungsarbeiten zu erleichtern.
-Art. 22
+###### Art. 31 Strafbestimmungen
 
-Perimeterverfahren
-a) Grundsatz
+<sup>1</sup> Widerhandlungen gegen Vorschriften der kantonalen Wasserbaugesetzgebung und der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung. \*
 
-1
+<sup>2</sup> Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für diese gehandelt haben oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder Gesellschaft.
 
-Die nach Abzug allfälliger Beiträge von Bund und Kanton verbleibenden Kosten
-des Gewässerbaus werden im Perimeterverfahren auf die Baupflichtigen verteilt,
-wenn sich die Beteiligten über die Kostenaufteilung nicht anders einigen können.
-2
+<sup>3</sup> … \*
 
-Das Perimeterverfahren wird in der Verordnung geregelt.
-Art. 23
+###### Art. 32 Ersatzvornahme
 
-b) Anmerkung
-im Grundbuch
+<sup>1</sup> Wird eine gestützt auf die eidgenössische oder kantonale Wasserbaugesetzgebung erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen Massnahmen auf Kosten des Pflichtigen ergreifen oder von einem Dritten durchführen lassen.
 
-Die Perimeterpflicht der einzelnen Grundstücke wird im Grundbuch angemerkt,
-ebenso allfällige Änderungen aufgrund einer Nachführung eines Perimeterplanes.
-Art. 24
+<sup>2</sup> Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung einer angemessenen Frist und unter Angabe der zu erwartenden Kosten angedroht werden.
 
-c) Unterhaltsperimeter
+# VII. Schlussbestimmungen
 
-Das Perimeterverfahren im Sinne von Art. 22 dieses Gesetzes kann sinngemäss für
-die Erstellung eines Perimeters für die Kosten des Gewässerunterhaltes angewendet werden.
-V. Wasserbaupolizei
+###### Art. 33 Ausführungsbestimmungen
 
-Art. 25
-Eingriffe
+<sup>1</sup> Der Grosse Rat erlässt die erforderlichen Ausführungsbestimmungen.
 
-1
+###### Art. 34 \* …
 
-Verrichtungen und Vorkehrungen, welche die Benützung der öffentlichen Gewässer oder die Zugänglichkeit der Ufer gefährden oder beeinträchtigen, sind verboten.
-2
+###### Art. 35 \* …
 
-Der freie Abfluss eines öffentlichen Gewässers darf nicht durch Bauten, Anlagen,
-Ablagerungen von Material oder sonstwie behindert oder gefährdet werden.
-Art. 26
-Bewilligungspflicht a) Bauwerke
+###### Art. 36 \* …
 
-1
+###### Art. 37 \* …
 
-Die Erstellung, Änderung und Beseitigung von Bauwerken in oder senkrecht über
-dem Hochwasserprofil eines Gewässers sowie andere Massnahmen, die auf den
-Wasserstand, den Lauf des Gewässers oder die Sicherheit von Sohle und Ufer einen Einfluss haben können, bedürfen einer wasserbaupolizeilichen Bewilligung
-durch das Departement.
-2
+###### Art. 38 Inkrafttreten
 
-Bewilligungen aufgrund anderer Rechtserlasse bleiben vorbehalten.
+<sup>1</sup> Der Grosse Rat bestimmt, unter Vorbehalt der Genehmigung von Art. 12 Abs. 3 und Art. 23 durch den Bundesrat, das Inkrafttreten dieses Gesetzes.[^2]
 
-Gesetzessammlung Appenzell I. Rh. – April 2016
-7
+cGS -
 
-721.000
+# Änderungstabelle – Nach Beschluss
 
-Art. 271
-1
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 29.04.2001 | 01.01.2002 | Erlass | Erstfassung | - |
+| 25.04.2004 | 25.04.2004 | Erlasstitel | geändert | - |
+| 25.04.2004 | 25.04.2004 | Ingress | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 2 Abs. 2 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 7 Abs. 3 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 9 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 15 Abs. 2 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 17 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 18 Abs. 1 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 27 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 31 Abs. 3 | aufgehoben | - |
+| 25.04.2004 | 25.04.2004 | Art. 34 | aufgehoben | - |
+| 25.04.2004 | 25.04.2004 | Art. 35 | aufgehoben | - |
+| 25.04.2004 | 25.04.2004 | Art. 36 | aufgehoben | - |
+| 25.04.2004 | 25.04.2004 | Art. 37 | aufgehoben | - |
+| 24.04.2005 | 01.01.2007 | Art. 31 Abs. 1 | geändert | - |
+| 26.04.2009 | 01.01.2011 | Art. 31 Abs. 1 | geändert | - |
+| 29.04.2012 | 01.01.2013 | Art. 9 | geändert | - |
+| 26.04.2015 | 26.04.2015 | Art. 2 Abs. 2 | geändert | - |
+| 24.04.2016 | 01.01.2017 | Art. 1 Abs. 1 | geändert | - |
+| 24.04.2016 | 01.01.2017 | Art. 9 | geändert | - |
+| 24.04.2016 | 01.01.2017 | Art. 17 | geändert | - |
+| 29.04.2018 | 01.05.2018 | Art. 2 Abs. 1 | geändert | - |
 
-Der regelmässige Bezug von Material aus Rüfen, Flüssen und Bächen, welcher
-über einen Gewässerunterhalt im Sinne von Art. 10 Abs. 2 dieses Gesetzes hinausgeht, bedarf der Bewilligung durch das Departement, wofür unter Berücksichtigung
-der Entnahmemenge eine angemessene Gebühr erhoben werden kann.
+# Änderungstabelle – Nach Artikel
 
-b) Materialbezug
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 29.04.2001 | 01.01.2002 | Erstfassung | - |
+| Erlasstitel | 25.04.2004 | 25.04.2004 | geändert | - |
+| Ingress | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 1 Abs. 1 | 24.04.2016 | 01.01.2017 | geändert | - |
+| Art. 2 Abs. 1 | 29.04.2018 | 01.05.2018 | geändert | - |
+| Art. 2 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 2 Abs. 2 | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 7 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 9 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 9 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 9 | 24.04.2016 | 01.01.2017 | geändert | - |
+| Art. 15 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 17 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 17 | 24.04.2016 | 01.01.2017 | geändert | - |
+| Art. 18 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 27 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 31 Abs. 1 | 24.04.2005 | 01.01.2007 | geändert | - |
+| Art. 31 Abs. 1 | 26.04.2009 | 01.01.2011 | geändert | - |
+| Art. 31 Abs. 3 | 25.04.2004 | 25.04.2004 | aufgehoben | - |
+| Art. 34 | 25.04.2004 | 25.04.2004 | aufgehoben | - |
+| Art. 35 | 25.04.2004 | 25.04.2004 | aufgehoben | - |
+| Art. 36 | 25.04.2004 | 25.04.2004 | aufgehoben | - |
+| Art. 37 | 25.04.2004 | 25.04.2004 | aufgehoben | - |
 
-2
-
-Die Bewilligung kann erteilt werden, wenn die Materialentnahmen den Geschiebehaushalt des Gewässers nicht nachteilig beeinflussen und mit den Anliegen nach
-Art. 10 Abs. 3 dieses Gesetzes vereinbar sind.
-Art. 28
-1
-
-Das Eindecken von Gewässern ist grundsätzlich verboten.
-
-Eindolungen
-
-2
-
-Das Departement kann unter Abwägung der öffentlichen Interessen, wie Naturund Landschaftsschutz, Gewässerschutz, Fischerei und Wald, Ausnahmen bewilligen.
-3
-
-Die Erneuerung und der Ersatz bestehender Eindolungen bedürfen einer Bewilligung des Departementes.
-VI. Verschiedene Bestimmungen
-
-Art. 29
-1
-
-Das Enteignungsrecht steht der Standeskommission zu.
-
-Enteignung
-
-2
-
-Im Übrigen sind die Bestimmungen des kantonalen Enteignungsrechtes anwendbar, soweit nicht Bundesrecht gilt.
-Art. 30
-Dem Departement steht für Forderungen aus dem Hochwasserschutz gegenüber
-Grundeigentümern ein gesetzliches Pfandrecht zu, das allen anderen eingetragenen Pfandrechten vorangeht.
-
-Grundpfandrecht
-
-Art. 312
-1
-
-Widerhandlungen gegen Vorschriften der kantonalen Wasserbaugesetzgebung
-und der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das
-Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung.
-
-1 Abgeändert durch LdsgB vom 25. April 2004.
-2 Aufgehoben (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
-24. April 2005 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1) durch EG StPO vom 26. April
-2009 (Inkrafttreten: 1. Januar 2011).
-
-Strafbestimmungen
-
-Gesetzessammlung Appenzell I. Rh. – April 2016
-
-721.000
-
-8
-
-2
-
-Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für diese gehandelt haben
-oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder Gesellschaft.
-Art. 32
-Ersatzvornahme
-
-1
-
-Wird eine gestützt auf die eidgenössische oder kantonale Wasserbaugesetzgebung erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen Massnahmen auf Kosten des Pflichtigen ergreifen oder von einem Dritten
-durchführen lassen.
-2
-
-Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung
-einer angemessenen Frist und unter Angabe der zu erwartenden Kosten angedroht
-werden.
-VII. Schlussbestimmungen
-
-Art. 33
-Ausführungsbestimmungen
-
-Der Grosse Rat erlässt die erforderlichen Ausführungsbestimmungen.
-Art. 34 - Art. 371
-Art. 38
-
-Inkrafttreten
-
-Der Grosse Rat bestimmt, unter Vorbehalt der Genehmigung von Art. 12 Abs. 3 und
-Art. 23 durch den Bundesrat, das Inkrafttreten dieses Gesetzes.
-Vom Grossen Rat am 19. November 2001 per 1. Januar 2002 in Kraft gesetzt.
-
-1 Aufgehoben durch LdsgB vom 25. April 2004. Abgeändert und aufgehoben (Art. 34) durch LdsgB
-vom 24. April 2016 (Inkrafttreten 1. Januar 2017).
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Grossen Rat am 19. November 2001 per 1. Januar 2002 in Kraft gesetzt.
