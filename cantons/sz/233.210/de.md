@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.210"
 title: "Kantonales Ordnungsbussengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85950/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/85957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17485"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ Ausnahmen
 
 Die Ausfällung einer Ordnungsbusse ist ausgeschlossen:
 a) bei Widerhandlungen, durch welche ein Sachschaden verursacht oder Personen verletzt oder gefährdet wurden;
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
@@ -130,6 +130,7 @@ Kompetenzdelegation
 
 Der Regierungsrat ist befugt, im Bussenkatalog die Verweise auf die gesetzlichen
 Bestimmungen nötigenfalls anzupassen.
+
 2
 
 233.210
@@ -186,7 +187,8 @@ Geltungsbereich
 3
 Vorbehalten bleiben Bundesrecht und Staatsverträge sowie die Vorschriften der
 kantonalen Ordnungsbussenverordnung vom 18. Februar 2009
-SRSZ 1.1.2015
+
+SRSZ 1.2.2019
 
 3
 
@@ -319,7 +321,7 @@ vom 15. September 1999 15)
 
 1.11
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 5
 
@@ -363,108 +365,128 @@ Dreifache (§ 9b i.V.m.§ 26 BSG)
 
 Kantonale Naturschutzgebiete
 
-3.1
+3.1 20
 
 Verstoss gegen das Lagerungs- oder Campierverbot
 (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum
-Schutze des Frauenwinkels vom 5. Mai 1980 [VSF] 20;
-§ 3 Abs. 2 Bst. b i.V.m. § 12 der Verordnung zum
-Schutze des Aahorns vom 5. Mai 1980 [VSA] 21;
-§ 3 Abs. 3 Bst. b § 12 der Verordnung zum Schutze
-des Nuoler Riedes vom 5. Mai 1980 [VSN] 22;
+Schutze des Frauenwinkels vom 5. Mai 1980 [VSF] 21;
+§ 4 Bst. a i.V.m. § 15 Bst. a der Verordnung zum Schutze
+des Aahorns vom 18. Februar 2009 [VSA] 22;
+§ 3 Abs. 3 Bst. b i.V.m. § 12 der Verordnung zum
+Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN] 23;
 § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum
-Schutze der Bätzimatt vom 11. Oktober 1983 [VSB] 23;
-§ 3 Abs. 2 Bst. b i.V.m § 14 Abs. 1 der Verordnung
+Schutze der Bätzimatt vom 11. Oktober 1983 [VSB] 24;
+§ 3 Abs. 2 Bst. b i.V.m. § 14 Abs. 1 der Verordnung
 zum Schutze der Gebiete Sägel und Schutt sowie des
-Lauerzersees vom 16. Dezember 1986 [VSS] 24;
+Lauerzersees vom 16. Dezember 1986 [VSS] 25;
 § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung
 betreffend die Moorlandschaft Rothenthurm
-vom 6. September 2007 [VMR] 25; § 4 Bst. a i.V.m. § 21
-der Verordnung zum Schutze der Gebiete Schwantenau,
-Roblosen, Breitried, Schützenried, Oberer Sihlsee und
-Allmig vom 29. August 1994 [VSR] 26)
-
-150.--
-
-Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d
-i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m. § 26
-Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR)
-
-250.--
-
-3.2
+vom 6. September 2007 [VMR] 26;
+§ 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze
+der Gebiete Schwantenau, Roblosen, Breitried,
+Schützenried, Oberer Sihlsee und Allmig
+vom 29. August 1994 [VSR] 27;
+§ 4 Abs. 1 Bst. b i.V.m. § 21 Bst. d der Verordnung
+betreffend Nutzung und Schutz der Ibergeregg
+vom 18. Dezember 2008 [VSI] 28)
 
 6
 
+150.--
+
 233.210
-3.3
+3.2 29
 
-3.4
+3.3 30
 
-3.5
+3.4 31
 
-3.6
+3.5 32
 
-3.7
+3.6 33
 
-3.8
+3.7 34
 
-3.9
+3.8 35
+
+Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d
+i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m.
+§ 26 Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR; § 4 Bst. b
+i.V.m. § 15 Bst. a VSA)
+
+250.--
 
 Verstoss gegen die Hundeleinenpflicht (§ 3 Abs. 2 Bst. f
-i.V.m. § 19 Bst. a VSF; § 3 Abs. 2 Bst. d i.V.m.
-§ 12 VSA; § 3 Abs. 3 Bst. d i.V.m. § 12 VSN; § 3
-Abs. 4 Bst. d i.V.m. § 12 VSB; § 3 Abs. 2 Bst. f
-i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. d i.V.m.
-§ 26 Bst. c VMR; § 4 Bst. e i.V.m. § 21 VSR)
+i.V.m. § 19 Bst. a VSF; § 4 Bst. d i.V.m. § 15 Bst. a VSA;
+§ 3 Abs. 3 Bst. d i.V.m. § 12 VSN; § 3 Abs. 4 Bst. d
+i.V.m. § 12 VSB; § 3 Abs. 2 Bst. f i.V.m.
+§ 14 Abs. 1 VSS; § 4 Abs. 1 Bst. d i.V.m.
+§ 26 Bst. c VMR; § 4 Bst. e i.V.m. § 21 VSR;
+§ 4 Abs. 1 Bst. d i.V.m. § 21 Bst. d VSI)
 
 100.--
 
-Verstoss gegen das Reitverbot (§ 3 Abs. 2 Bst. e i.V.m.
-§ 12 VSA; § 4 Abs. 1 Bst. e i.V.m. § 26 Bst. c VMR;
-§ 4 Bst. f i.V.m. § 21 VSR)
+Verstoss gegen das Reitverbot (§ 4 Bst. e i.V.m.
+§ 15 Bst. a VSA; § 4 Abs. 1 Bst. e i.V.m.
+§ 26 Bst. c VMR; § 4 Bst. f i.V.m. § 21 VSR;
+§ 4 Abs. 1 Bst. e i.V.m. § 21 Bst. d VSI)
 
 100.--
 
-Verstoss gegen das Betretungsverbot oder das Befahrungsverbot mit einem nichtmotorisierten Fahrzeug (§ 3 Abs. 3
-i.V.m. § 19 Bst. b und c VSF; § 6 Abs. 2 i.V.m.
-§ 12 VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m.
-§ 12 VSB; § 3 Abs. 2 Bst. k und § 4 Abs. 1 und
-2 i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. e i.V.m. § 26
-Bst. c VMR; § 5 Abs. 1, 2 und 3 i.V.m. § 21 VSR)
+Verstoss gegen das Betretungsverbot oder das
+Befahrungsverbot mit einem nicht motorisierten
+Fahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF;
+§ 4 Bst. f und § 7 Abs. 2 und 3 i.V.m.
+§ 15 Bst. a und c VSA; § 6 Abs. 3 i.V.m. § 12 VSN;
+§ 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k und
+§ 4 Abs. 1 und 2 i.V.m. § 14 Abs. 1 VSS;
+§ 4 Abs. 1 Bst. e und § 13 i.V.m. § 26 Bst. b und c
+VMR; § 5 Abs. 1, 2 und 3 i.V.m. § 21 VSR;
+§ 4 Abs. 1 Bst. e und § 10 i.V.m. § 21 Bst. c und d VSI)
 
 50.--
 
-Verstoss gegen das Befahrungsverbot mit einem Motorfahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF;
-§ 6 Abs. 2 i.V.m. § 12 VSA; § 6 Abs. 3 i.V.m.
-§ 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2
-Bst. k i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 2 i.V.m.
-§ 26 Bst. c VMR; § 5 Abs. 3 i.V.m. § 21 VSR)
+Verstoss gegen das Befahrungsverbot mit einem
+Motorfahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c
+VSF; § 7 Abs. 2 i.V.m. § 15 Bst. c VSA; § 6 Abs. 3
+i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB;
+§ 3 Abs. 2 Bst. k i.V.m. § 14 Abs. 1 VSS;
+§ 4 Abs. 2 i.V.m. § 26 Bst. c VMR;
+§ 5 Abs. 3 i.V.m. § 21 VSR; § 4 Abs. 1 Bst. a und
+§ 10 i.V.m. § 21 Bst. c und d VSI)
 
 100.--
 
 Verstoss gegen das Badeverbot (§ 5 Abs. 2 i.V.m.
-§ 19 Bst. c VSF; § 5 Abs. 3 i.V.m. § 12 VSA; § 5
-Abs. 3 i.V.m. § 12 VSN; § 5 Abs. 3 i.V.m.
-§ 12 VSB; § 3 Abs. 2 Bst. c i.V.m. § 14 Abs. 1 VSS;
+§ 19 Bst. c VSF; § 10 Abs. 2 i.V.m. § 15 Bst. d VSA;
+§ 5 Abs. 3 i.V.m. § 12 VSN; § 5 Abs. 3 i.V.m. § 12 VSB;
+§ 3 Abs. 2 Bst. c i.V.m. § 14 Abs. 1 VSS;
 § 4 Bst. c i.V.m. § 21 VSR)
 
 50.--
 
 Verstoss gegen das Anlegungs-, Stationierungs- und
 Durchfahrverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF;
-§ 5 Abs. 2 i.V.m. § 12 VSA; § 5 Abs. 2 i.V.m.
-§ 12 VSN; § 5 Abs. 2 i.V.m. § 12 VSB; § 6 Abs. 2
-i.V.m. § 14 Abs. 1 VSS)
+§ 10 Abs. 2 i.V.m. § 15 Bst. d VSA; § 5 Abs. 2 i.V.m.
+§ 12 VSN; § 5 Abs. 2 i.V.m. § 12 VSB;
+§ 6 Abs. 2 i.V.m.§ 14 Abs. 1 VSS)
 
 100.--
 
+SRSZ 1.2.2019
+
+7
+
+233.210
+3.9 36
+
 Verstoss gegen das Pflückverbot für Pflanzen, Pilze und
-Beeren (§ 6 Abs. 2 Bst. e i.V.m. § 19 Bst. c VSF; § 6
-Abs. 2 Bst. e i.V.m. § 12 VSN; § 6 Abs. 2 Bst. e
-i.V.m. § 12 VSB; § 7 Abs. 2 Bst. e i.V.m. § 14 Abs. 1
-VSS; § 4 Abs. 1 Bst. g und § 11 Abs. 2 Bst. g i.V.m.
-§ 26 Bst. c VMR; § 4 Bst. h i.V.m. § 21 VSR)
+Beeren (§ 6 Abs. 2 Bst. e i.V.m. § 19 Bst. c VSF;
+§ 6 Abs. 2 Bst. e i.V.m. § 12 VSN; § 6 Abs. 2 Bst. e i.V.m.
+§ 12 VSB; § 7 Abs. 2 Bst. e i.V.m. § 14 Abs. 1 VSS;
+§ 4 Abs. 1 Bst. g und § 11 Abs. 2 Bst. g i.V.m.
+§ 26 Bst. c VMR; § 4 Bst. h i.V.m. § 21 VSR;
+§ 4 Abs. 1 Bst. g i.V.m. § 21 Bst. d VSI)
 
 50.--
 
@@ -472,159 +494,170 @@ VSS; § 4 Abs. 1 Bst. g und § 11 Abs. 2 Bst. g i.V.m.
 
 Jagd
 
-4.1
+4.1 37
 
-Nichtmitführen des Jagdpatents oder der Gästekarte bei
+Nichtmitführen des Jagdpatents oder der
+Gästekarte bei der Jagdausübung (§§ 14 Abs. 3 und 21
+i.V.m. § 62 Abs. 1 Bst. a des Jagd- und
+Wildschutzgesetzes vom 25. Mai 2016 [JWG] 38)
 
-SRSZ 1.1.2015
+50.--
 
-7
+Unterlassung der rechtzeitigen Abschussmeldung
+(§ 19 Bst. a i.V.m. § 62 Abs. 1 Bst. c JWG)
+
+50.--
+
+Unvollständiges oder fehlerhaftes Ausfüllen der
+Abschussmeldung (§ 19 Bst. a i.V.m.
+§ 62 Abs. 1 Bst. d JWG)
+
+50.--
+
+Nicht vorschriftsgemässe Kennzeichnung der
+Jagdteilnehmenden (§ 31 i.V.m. § 62 Abs. 1 Bst. hJWG)
+
+100.--
+
+Unerlaubtes Mitführen eines nicht zugelassenen
+Hundes auf der Jagd (§ 33 i.V.m.
+§ 62 Abs. 1 Bst. i JWG)
+
+150.--
+
+Unerlaubtes Jagenlassen eines Hundes während
+der Jagdausübung (§ 33 i.V.m.
+§ 62 Abs. 1 Bst. j JWG)
+
+150.--
+
+Mitnehmen eines Hundes auf die Jagd, der im
+Jagdpatent nicht eingetragen oder nicht
+vorschriftsgemäss gekennzeichnet ist (§§ 31und
+33 Abs. 2 i.V.m. § 62 Abs. 1 Bst. k JWG)
+
+150.--
+
+Missachtung des Verbots der Beizjagd oder des freien
+Fliegenlassens von Greifvögeln
+(§ 35 i.V.m. § 62 Abs. 1 Bst. l JWG)
+
+100.--
+
+Nichtkennzeichnen des Motorfahrzeuges bei der
+Ausübung der Jagd (§ 37 Abs. 1 i.V.m.
+§ 62 Abs. 1 Bst. m JWG)
+
+50.--
+
+4.2 39
+4.3 40
+
+4.4 41
+4.5 42
+
+4.6 43
+
+4.7 44
+
+4.8 45
+
+4.9 46
+
+8
 
 233.210
-
-4.2
-4.3
-
-4.4
-
-4.5
-
-4.6
-4.7
-
-4.8
-
-4.9
-
-4.10
-
-der Jagdausübung (§ 17 i.V.m. § 55 Abs. 1 Bst. a des
-Jagd- und Wildschutzgesetzes vom 20. Dezember 1989
-[JWG] 27)
+4.10 47 Missachtung der Verwendungsvorschriften für Transportmittel
+hinsichtlich der Verwendung bestimmter Fahrzeuge, des
+Verwendungszeitpunkts oder des Verwendungsorts
+(§§ 37 und 38i.V.m. § 62 Abs. 1 Bst. m JWG)
 
 50.--
 
-Unerlaubtes Mitführen eines Hundes auf der
-Hochwildjagd (§ 26 i.V.m. § 55 Abs. 1 Bst. a JWG)
-
-150.--
-
-Unerlaubtes Jagenlassen eines Hundes während der
-Jagdausübung (inklusive Anlernen) (§ 1 JWG sowie Jährliche Jagdvorschriften [JVJagd] i.V.m. § 55 Abs. 1 Bst. a
-JWG)
-
-150.--
-
-Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent
-nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§ 28 i.V.m. § 55 Abs. 1 Bst. a JWG)
-
-150.--
-
-Nichtkennzeichnen des Motorfahrzeuges bei der Ausübung
-der Jagd (§ 1 und § 31 Abs. 4 sowie JVJagd i.V.m.
-§ 55 Abs. 1 Bst. a JWG)
+4.11 48 Verwendung von verbotenen Methoden oder Hilfsmitteln
+bei der Selbsthilfe (§ 44 i.V.m.
+§ 62 Abs. 1 Bst. r JWG)
 
 50.--
 
-Nicht sofortiges Einholen des erlegten Wasserwildes
-(§ 1 KJWV sowie JVJagd i.V.m. § 55 Abs. 1 Bst. a JWG)
-
-100.--
-
-Unterlassung der rechtzeitigen Abschussmeldung (§ 1
-und § 32 Abs. 2 KJWV sowie JVJagd i.V.m. § 55 Abs. 1
-Bst. a JWG)
+4.12 49 Mutwillige Störung von Wildtieren (§ 52 Abs. 2 i.V.m.
+§ 62 Abs. 1 Bst. s JWG)
 
 50.--
-
-Unvollständiges oder fehlerhaftes Ausfüllen der Abschussmeldung (§ 1 und § 32 Abs. 2 KJWV sowie JVJagd i.V.m.
-§ 55 Abs. 1 Bst. a JWG)
-
-50.--
-
-Nichtabgabe der nicht gebrauchten Abschussmeldungen
-und Wildabschussmarken (§ 1 KJWV sowie JVJagd i.V.m.
-§ 55 Abs. 1 Bst. a JWG)
-
-50.--
-
-Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 1 KJWV sowie JVJagd i.V.m. § 55 Abs. 1
-Bst. a JWG)
-
-100.--
 
 5.
 
 Fischerei
 
-5.1
+5.1 50
 
 Nichtmitführen des Fischereipatents oder der Gästekarte
-bei der Fischereiausübung (§ 19 des Kantonalen Fischereigesetzes vom 18. März 2009 [KFG] 28 i.V.m. § 39
-Abs. 1 KFV)
-
-5.2
-
-8
-
-Nicht fachgerechte oder vorschriftsgemässe Handhabung
-und Verwendung von Köderfischen sowie untermassiger
+bei der Fischereiausübung (§ 11 des Kantonalen
+Fischereigesetzes vom 18. März 2009 [KFG] 51
+i.V.m. § 33 Abs. 1 Bst. l KFG)
 
 50.--
+
+Nicht fachgerechte oder vorschriftsgemässe
+Handhabung und Verwendung von Köderfischen
+sowie untermassiger und gefangener Fische
+(§ 19 Abs. 2, § 20 Bst. b und § 33 Abs. 1 Bst. e KFG
+und Ausführungsbestimmungen der Konkordate i.V.m.
+§ 2 Abs. 2 KFG)
+
+100.--
+
+Fischen mit unerlaubten Gerätschaften oder
+mittels unerlaubter Fangmethoden (§ 20 Bst. a i.V.m.
+§ 33 Abs. 1 Bst. f KFG und Ausführungsbestimmungen
+der Konkordate i.V.m. § 2 Abs. 2 KFG)
+
+100.--
+
+Fischen während der Schonzeiten, in Schutz- oder
+Schongebieten oder unter Missachtung der Schonmasse
+(§ 20 Bst. c i.V.m. § 33 Abs. 1 Bst. c KFG und
+Ausführungsbestimmungen der Konkordate i.V.m.
+§ 2 Abs. 2 KFG)
+
+200.--
+
+Nichteinhalten der maximalen Tagesfangzahlen
+(§ 20 Bst. e i.V.m. § 33 Abs. 1 Bst. m KFG und
+Ausführungsbestimmungen der Konkordate
+i.V.m. § 2 Abs. 2 KFG)
+
+200.--
+
+5.2 52
+
+5.3 53
+
+5.4 54
+
+5.5 55
+
+5.6 56
+
+Aufgehoben
+
+5.7 57
+
+Nicht oder nicht vorschriftsgemässes Führen der
+Fangstatistik bei der Ausübung der Fischerei
+(§ 20 Bst. h i.V.m. § 33 Abs. 1 Bst. h KFG)
+
+SRSZ 1.2.2019
+
+50.-9
 
 233.210
-
-5.3
-
-5.4
-
-5.5
-
-5.6
-
-5.7
-
-und gefangener Fische (§ 3, § 20 Abs. 2 und § 31 Abs. 4
-KFV sowie der Jährlichen Fischereivorschriften [JVFischerei]
-und Ausführungsbestimmungen der Konkordate i.V.m.
-§ 39 Abs. 1 KFV)
-
-100.--
-
-Fischen mit unerlaubten oder zu vielen Gerätschaften
-in der See- und Bachfischerei (§ 3 und § 28 Abs. 1 Bst. a
-und b KFV sowie JVFischerei und Ausführungsbestimmungen der Konkordate i.V.m. § 39 Abs. 1 KFV)
-
-100.--
-
-Fischen in Schonstrecken (§ 3 KFV sowie JVFischerei und
-Ausführungsbestimmungen der Konkordate i.V.m. 39
-Abs. 1 KFV)
-
-200.--
-
-Nichteinhalten der maximalen Tagesfangzahlen und der
-Mindestfangmasse (§ 3 KFV sowie JVFischerei und Ausführungsbestimmungen der Konkordate i.V.m. § 39 Abs. 1
-KFV)
-
-200.--
-
-Nichtbeaufsichtigung der verwendeten Gerätschaften (§ 3
-KFV sowie JVFischerei und Ausführungsbestimmungen der
-Konkordate i.V.m. § 39 Abs. 1 KFV)
-
-50.--
-
-Nicht oder nicht vorschriftsgemässes Führen der Fischereistatistik bei der Ausübung der Fischerei (§ 16 und
-§ 20 Abs. 1 i.V.m. § 39 Abs. 1 KFV)
-
-50.--
-
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
-22-60 mit Änderungen vom 18. November 2009 (BiotopschutzV, GS 22-81a) und vom 17.
-Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+22-60 mit Änderungen vom 18. November 2009 (BiotopschutzV, GS 22-81a), vom 17. Dezember
+2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Mai 2016 (JWG, GS
+24-72d).
 2
 SRSZ 220.100.
 3
@@ -643,8 +676,8 @@ SRSZ 761.110; GS 18-1.
 Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
 10
 1. September 2009 (Abl 2009 1986). Änderungen vom 18. November 2009 am 1. Januar
-2010 (Abl 2010 66) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
-getreten.
+2010 (Abl 2010 66), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom
+25. Mai 2016 am 1. Mai 2018 (Abl 2018 689) in Kraft getreten.
 11
 SRSZ 220.100.
 12
@@ -657,35 +690,94 @@ SRSZ 782.120.
 SRSZ 442.110.
 16
 SRSZ 711.110.
-9
-
-SRSZ 1.1.2015
-
-233.210
 17
-
 SRSZ 313.110.
+18
 Fassung vom 18. November 2009.
 19
 Fassung vom 18. November 2009.
 20
-SRSZ 722.111.
+Fassung vom 25. Mai 2016.
 21
-SRSZ 722.112.
+SRSZ 722.111.
 22
-SRSZ 722.113.
+SRSZ 722.112.
 23
-SRSZ 722.114.
+SRSZ 722.113.
 24
-SRSZ 722.211.
+SRSZ 722.114.
 25
-SRSZ 722.311.
+SRSZ 722.211.
 26
-SRSZ 722.313.
+SRSZ 722.311.
 27
-SRSZ 761.110.
+SRSZ 722.313.
 28
-SRSZ 771.110.
-18
+SRSZ 722.314.
+29
+Fassung vom 25. Mai 2016.
+30
+Fassung vom 25. Mai 2016.
+31
+Fassung vom 25. Mai 2016.
+32
+Fassung vom 25. Mai 2016.
+33
+Fassung vom 25. Mai 2016.
+34
+Fassung vom 25. Mai 2016.
+35
+Fassung vom 25. Mai 2016.
+36
+Fassung vom 25. Mai 2016.
+37
+Fassung vom 25. Mai 2016.
+38
+SRSZ 761.100.
+39
+Fassung vom 25. Mai 2016.
+40
+Fassung vom 25. Mai 2016.
+41
+Fassung vom 25. Mai 2016.
+42
+Fassung vom 25. Mai 2016.
+43
+Fassung vom 25. Mai 2016.
 
 10
+
+233.210
+44
+
+Fassung vom 25. Mai 2016.
+Fassung vom 25. Mai 2016.
+46
+Fassung vom 25. Mai 2016.
+47
+Fassung vom 25. Mai 2016.
+48
+Fassung vom 25. Mai 2016.
+49
+Fassung vom 25. Mai 2016.
+50
+Fassung vom 25. Mai 2016.
+51
+SRSZ 771.110.
+52
+Fassung vom 25. Mai 2016.
+53
+Fassung vom 25. Mai 2016.
+54
+Fassung vom 25. Mai 2016.
+55
+Fassung vom 25. Mai 2016.
+56
+Fassung vom 25. Mai 2016.
+57
+Fassung vom 25. Mai 2016.
+45
+
+SRSZ 1.2.2019
+
+11
