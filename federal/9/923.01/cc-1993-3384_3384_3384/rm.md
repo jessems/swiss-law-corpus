@@ -4,8 +4,8 @@ sr: "923.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 lang: "rm"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180101-rm-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180501/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180501-rm-pdf-a.pdf"
 format: "pdf"
 ---
 

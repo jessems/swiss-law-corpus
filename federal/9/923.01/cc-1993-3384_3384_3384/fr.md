@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)"
 short: "OLFP"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180101-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur la pêche
 923.01
 
 (OLFP1)
-du 24 novembre 1993 (Etat le 1er janvier 2018)
+du 24 novembre 1993 (Etat le 1er mai 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 1 et 2, 5, al. 1, 6, al. 3, et 21, al. 1, de la loi fédérale du 21 juin 1991
@@ -562,8 +562,7 @@ d’assainissement en vue de mettre en œuvre la planification.
 sement ne sont pas encore définitivement inscrites dans la planification établie,
 l’autorité consulte l’Office fédéral avant de prendre une décision concernant le
 projet d’assainissement. En prévision de la demande à déposer en vertu de l’art. 30,
-al. 1, de l’ordonnance du 1er novembre 2017 sur l’énergie (OEne)39, l’Office fédéral
-vérifie si le projet respecte les exigences de l’annexe 3, ch. 2, OEne.40
+al. 1, de l’ordonnance du 1er novembre 2017 sur l’énergie (OEne)39, l’Office fédéral vérifie si le projet respecte les exigences de l’annexe 3, ch. 2, OEne.40
 3 Sur
 
 ordre de l’autorité, les détenteurs de centrales hydroélectriques vérifient
@@ -656,19 +655,23 @@ le mode d’exploitation des données.
 des affaires vétérinaires, des directives relatives aux méthodes de marquage qui ne
 sont pas soumises au régime de l’autorisation selon l’art. 18 de la loi fédérale du
 16 décembre 2005 sur la protection des animaux42.43
-3 Les appareils électriques employés pour les relevés ne doivent être utilisés qu’avec
+3 Les appareils de pêche électriques ne doivent être utilisés qu’avec du courant
 
-du courant continu ou à impulsions.
+continu, dont l’ondulation résiduelle par rapport à la tension arithmétique moyenne
+(ripple) ne dépasse pas le seuil de 10 %.44
 
 41
 42
 43
+44
 
 Nouvelle teneur selon le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 RS 455
 Nouvelle teneur selon le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3709).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2018
+(RO 2017 2613).
 
 9
 
@@ -676,7 +679,7 @@ Nouvelle teneur selon le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 
 
 Pêche
 
-Art. 1244
+Art. 1245
 
 Aides financières
 
@@ -735,7 +738,7 @@ la répartition des coûts et la date de réalisation. Pour les demandes soumise
 tiers, il convient de joindre aussi l’avis du service cantonal de la pêche.
 5 Les aides financières sont octroyées par l’Office fédéral.
 
-Section 445
+Section 446
 
 Eaux internationales
 
@@ -747,9 +750,9 @@ Représentation de la Suisse dans les organes internationaux
 
 les accords sur la pêche dans les eaux frontière suisses, selon l’art. 25 de la loi fédérale sur la pêche (accords sur la pêche):
 
-44
-
 45
+
+46
 
 10
 
@@ -765,28 +768,28 @@ LF sur la pêche. O
 
 a.
 
-Lac Léman46:
+Lac Léman47:
 
 b.
 
 dans la Commission consultative, par une personne nommée par la Confédération et par une personne nommée par chacun des cantons de Vaud, du
 Valais et de Genève;
-Doubs47:
+Doubs48:
 
 c.
 
 dans la Commission mixte, par une personne nommée par la Confédération
 et par une personne nommée par chacun des cantons de Neuchâtel et du
 Jura;
-Lac Supérieur de Constance48:
+Lac Supérieur de Constance49:
 
 dans la Conférence plénipotentiaire internationale, par une personne nommée par la Confédération et par une personne nommée par chacun des cantons de Saint-Gall et Thurgovie;
-d. Lac Inférieur de Constance et Rhin lacustre49:
+d. Lac Inférieur de Constance et Rhin lacustre50:
 1. par une personne nommée par la Confédération,
 2. dans la Commission de pêche, par une personne compétente en matière
 de surveillance de la pêche et nommée par le canton de Thurgovie, ainsi
-que par les autres personnes selon le paragraphe 33 de l’accord50;
-e.51 Haut Rhin52;
+que par les autres personnes selon le paragraphe 33 de l’accord51;
+e.52 Haut Rhin53;
 1. par une personne nommée par la Confédération,
 2. dans la Commission de pêche pour le Haut-Rhin, par une personne
 représentant la Confédération et par une personne nommée par chacun
@@ -794,14 +797,14 @@ des cantons de Zurich, Bâle-Ville, Bâle-Campagne, Argovie, Schaffhouse et Thur
 3. dans le Comité de contingentement de la pêche dans les retenues près
 de l’usine de Rheinau, par une personne nommée par chacun des cantons de Zurich et Schaffhouse;
 
-46
 47
-
 48
+
 49
 50
 51
 52
+53
 
 Ac. du 20 nov. 1980 entre le Conseil fédéral suisse et le Gouvernement de la République
 française concernant la pêche dans le lac Léman (RS 0.923.21).
@@ -830,7 +833,7 @@ l’Allemagne et les Pays-Bas pour régulariser la pêche du saumon dans le bass
 
 Pêche
 
-Lac Majeur, lac de Lugano et Tresa53:
+Lac Majeur, lac de Lugano et Tresa54:
 1. dans la Commission de pêche italo-suisse, par une personne nommée
 par la Confédération et par deux personnes représentant le canton du
 Tessin,
@@ -841,7 +844,7 @@ f.
 
 2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication54 (Département) nomme la personne représentant la Confédération
+communication55 (Département) nomme la personne représentant la Confédération
 et communique son nom aux parties. La personne qui représente la Confédération
 communique aux parties les noms des personnes nommées par les cantons.
 3 La personne qui représente la Confédération a pleins pouvoirs en matière de négo-
@@ -880,8 +883,8 @@ Application du droit fédéral
 
 La loi et la présente ordonnance sont applicables pour autant qu’elles n’entrent pas
 en contradiction avec les accords sur la pêche et leurs dispositions d’application.
-53
 54
+55
 
 12
 
@@ -894,7 +897,7 @@ LF sur la pêche. O
 
 923.01
 
-Art. 1655
+Art. 1656
 Art. 17
 
 Dispositions pénales
@@ -905,10 +908,10 @@ d’exécution ainsi qu’aux prescriptions du Département et des cantons selon
 al. 3 à 5, sont régies par les art. 16 à 19 de la loi.
 2 La poursuite pénale incombe aux cantons.
 
-Section 4a56 Exécution
+Section 4a57 Exécution
 Art. 17a
 
-Exécution par les cantons et la Confédération57
+Exécution par les cantons et la Confédération58
 
 1 Les cantons exécutent la présente ordonnance et les accords sur la pêche, à moins
 
@@ -935,14 +938,14 @@ pêche.
 
 tation minimaux pour les géodonnées de base visées par la présente ordonnance,
 lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1
-de l’ordonnance du 21 mai 2008 sur la géoinformation58.59
+de l’ordonnance du 21 mai 2008 sur la géoinformation59.60
 
-55
 56
-
 57
+
 58
 59
+60
 
 Abrogé par le ch. II 22 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
 simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
@@ -961,7 +964,7 @@ vigueur depuis le 1er juil. 2008 (RO 2008 2809).
 
 Pêche
 
-Art. 17b60
+Art. 17b61
 
 Information
 
@@ -974,11 +977,11 @@ mettent les données nécessaires à sa disposition.
 territoire; ce faisant, ils fournissent des informations sur les mesures en faveur des
 poissons et des écrevisses et sur leur efficacité.
 
-Section 561
+Section 562
 
 Dispositions finales
 
-Art. 1862
+Art. 1863
 
 Abrogation et modification du droit en vigueur
 
@@ -986,31 +989,30 @@ Abrogation et modification du droit en vigueur
 
 a.
 
-l’ordonnance du 8 décembre 197563 relative à la loi fédérale sur la pêche;
+l’ordonnance du 8 décembre 197564 relative à la loi fédérale sur la pêche;
 
 b.
 
-l’ordonnance du 27 septembre 197664 réglant l’immersion de poissons herbivores dans les eaux suisses;
+l’ordonnance du 27 septembre 197665 réglant l’immersion de poissons herbivores dans les eaux suisses;
 
 c.
 
-l’ordonnance du DFI du 11 novembre 197665 concernant l’amélioration de la
+l’ordonnance du DFI du 11 novembre 197666 concernant l’amélioration de la
 formation des pêcheurs professionnels;
 
 d.
 
-l’ordonnance du DFI du 7 novembre 197766 sur la pêche au moyen
+l’ordonnance du DFI du 7 novembre 197767 sur la pêche au moyen
 d’appareils électriques.
 
-2 …67
+2 …68
 
-Art. 1968
+Art. 1969
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
-60
 61
 62
 63
@@ -1019,6 +1021,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1994.
 66
 67
 68
+69
 
 14
 
@@ -1038,7 +1041,7 @@ Anciennement art. 14.
 
 LF sur la pêche. O
 
-Annexe 169
+Annexe 170
 (art. 2a, 5, 5b, 6 à 8)
 
 Espèces indigènes de poissons et d’écrevisses
@@ -1186,7 +1189,7 @@ Parachondrostoma toxostoma Doubs
 Phoxinus lumaireul
 Tessin
 
-69
+70
 
 NM
 3, E
@@ -1499,7 +1502,7 @@ E = protégée à l’échelle européenne selon la Convention de Berne, S = str
 
 Pêche
 
-Annexe 270
+Annexe 271
 (art. 7 et 8)
 
 Poissons pour lesquels l’obligation de requérir une
@@ -1590,7 +1593,7 @@ Leuciscus idus
 Installations de pisciculture et bassins
 de stockage; petits plans d’eau artificiels
 
-70
+71
 
 18
 
@@ -1601,7 +1604,7 @@ Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur 
 
 LF sur la pêche. O
 
-Annexe 371
+Annexe 372
 (art. 7, 8 et 9a)
 
 Espèces, races et variétés de poissons et d’écrevisses dont la
@@ -1645,7 +1648,7 @@ Neogobius gymnotrachelus
 Proterorhinus semilunaris
 Reptantia sauf Astacus astacus, Austropotamobius pallipes et Austropotamobius torrentium
 
-71
+72
 
 Nouvelle teneur selon le ch. II de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
 (RO 2017 2613).
@@ -1656,7 +1659,7 @@ Nouvelle teneur selon le ch. II de l’O du 22 mars 2017, en vigueur depuis le 1
 
 Pêche
 
-Annexe 472
+Annexe 473
 (art. 9b)
 
 Planification des mesures dans le cas de centrales
@@ -1684,7 +1687,7 @@ des indications sur l’éventuelle nécessité de prendre des mesures d’assai
 
 Celle-ci comprend:
 
-72
+73
 
 20
 
