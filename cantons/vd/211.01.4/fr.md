@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.01.4"
 title: "RÈGLEMENT sur les médiateurs civils agréés"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/752e124d-5f04-4c8a-8014-509bd8053dff/html"
+version: "2018-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ad0bfeb7-8e40-41d4-8626-9246624fa3cd/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24259"
 format: "portal-html"
 ---
@@ -108,6 +108,16 @@ arrête
 
 <sup>3</sup> La Cour administrative statue en cas de demande de récusation d'un membre de la commission de préavis, les articles 9, 10 et 12 LPA-VD[^8] étant pour le surplus applicables par analogie.
 
+# Chapitre IVbis Permanence de médiation de l'Ordre judiciaire vaudois[^9]
+
+###### Art. 12a Organisation[^10]
+
+<sup>1</sup> L'Ordre judiciaire vaudois met gratuitement à la disposition des justiciables un bureau d'information à la médiation (permanence) dont les modalités d'organisation et de fonctionnement sont réglées par le Tribunal cantonal.
+
+<sup>2</sup> Une Commission de liaison, composée d'un juge cantonal, d'un magistrat de première instance et du coordinateur de la permanence, est chargée du suivi et de l'évaluation du bureau d'information à la médiation. Elle désigne les médiateurs de la permanence.
+
+<sup>3</sup> Les médiateurs et le coordinateur sont indemnisés par le Tribunal cantonal selon un tarif arrêté par ce dernier[^11] .
+
 # Chapitre V Sanctions disciplinaires et radiation
 
 ###### Art. 13 Conditions et procédure
@@ -120,9 +130,9 @@ arrête
 
 <sup>4</sup> En cas de manquement aux articles 4 et 5 du présent règlement, la Cour administrative peut procéder à la radiation du médiateur du tableau, voire prononcer un avertissement si le manquement est de peu de gravité. Le médiateur est entendu. La commission de préavis peut être consultée.
 
-# Chapitre VI Tarif des médiations gratuites[^9]
+# Chapitre VI Tarif des médiations gratuites[^12]
 
-###### Art. 14 Tarif horaire[^10]
+###### Art. 14 Tarif horaire[^13]
 
 <sup>1</sup> La rémunération des médiateurs dans les affaires relevant de l'article 218, alinéa 2 CPC[^4] est fixée par le juge compétent au fond sur la base d'un tarif horaire compris entre 150 et 180 francs. Si le médiateur est assujetti à la TVA, la taxe correspondante est versée en sus.
 
@@ -138,7 +148,7 @@ arrête
 
 <sup>1</sup> Le présent règlement entre en vigueur le 1er janvier 2011.
 
-[^1]: Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
+[^1]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [^2]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
 [^3]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
 [^4]: Code de procédure civile suisse du 19.12.2008 (RS 272)
@@ -146,7 +156,9 @@ arrête
 [^6]: Historique: Modif. 2 du 25.06.2024 (Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
 [^7]: Historique: Modif. 2 du 25.06.2024 (Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
 [^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^9]: Historique: Modif. 2 du 25.06.2024 (Modification ; entrée en vigueur au 15.07.2024)
-[^10]: Historique: Modif. 2 du 25.06.2024 (Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1, a-c; entrée en vigueur au 15.07.2024; Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 3-5; entrée en vigueur au 15.07.2024) / Modif. 3 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.06.2025; Abrogation Al. 1, a-c; entrée en vigueur au 01.06.2025; Modification Al. 2; entrée en vigueur au 01.06.2025)
-[^11]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^12]: Il s'agit de directives établies par le Tribunal cantonal
+[^9]: Historique: Modif. 1 du 01.05.2018 (Introduction ; entrée en vigueur au 01.05.2018) / Modif. 4 du 15.04.2026 (Abrogation ; entrée en vigueur au 01.05.2026)
+[^10]: Historique: Modif. 1 du 01.05.2018 (Introduction Art. 12a; entrée en vigueur au 01.05.2018) / Modif. 4 du 15.04.2026 (Abrogation tArt; entrée en vigueur au 01.05.2026; Abrogation Al. 1-3; entrée en vigueur au 01.05.2026)
+[^11]: Il s'agit de directives établies par le Tribunal cantonal
+[^12]: Historique: Modif. 2 du 25.06.2024 (Modification ; entrée en vigueur au 15.07.2024)
+[^13]: Historique: Modif. 2 du 25.06.2024 (Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1, a-c; entrée en vigueur au 15.07.2024; Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 3-5; entrée en vigueur au 15.07.2024) / Modif. 3 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.06.2025; Abrogation Al. 1, a-c; entrée en vigueur au 01.06.2025; Modification Al. 2; entrée en vigueur au 01.06.2025)
+[^14]: Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
