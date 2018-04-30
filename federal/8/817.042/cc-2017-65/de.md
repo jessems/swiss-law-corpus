@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/65"
 title: "Verordnung vom 16. Dezember 2016 über den Vollzug der Lebensmittelgesetzgebung (LMVV)"
 short: "LMVV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/65/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-65-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/65/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-65-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.042
 
 (LMVV)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 20. Juni 2014 (LMG)1,
@@ -555,9 +555,9 @@ Art. 12
 
 Listen der gemeldeten und der bewilligten Betriebe
 
-1 Die kantonalen Vollzugsbehörden führen Listen der nach Artikel 20 LGV18 ge-
+1 Die kantonalen Vollzugsbehörden führen Listen der nach Artikel 20 und 62 LGV18
 
-meldeten sowie der nach den Artikeln 21 und 62 LGV bewilligten Betriebe.
+gemeldeten sowie der nach dem Artikel 21 LGV bewilligten Betriebe.19
 2 Die
 
 einem bewilligten Betrieb zugeteilte Nummer kann durch Codes ergänzt
@@ -568,7 +568,7 @@ werden, die die Art der Erzeugnisse tierischer Herkunft bezeichnen.
 werden, die Betriebseinheiten oder Gruppen von Betriebseinheiten bezeichnen, die
 Erzeugnisse tierischer Herkunft verkaufen oder herstellen.
 4 Die kantonale Vollzugsbehörde gibt die Bewilligungsnummer in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung
-vom 6. Juni 201419 über die Informationssysteme für den öffentlichen Veterinärdienst ein.
+vom 6. Juni 201420 über die Informationssysteme für den öffentlichen Veterinärdienst ein.
 
 Art. 13
 
@@ -578,22 +578,25 @@ Bewilligungspflicht
 
 Vollzugsbehörden vor Ort inspiziert. Sind die für die betreffende Tätigkeit massgebenden Anforderungen der Lebensmittel- und Gebrauchsgegenständegesetzgebung
 erfüllt, so erteilt die kantonale Vollzugsbehörde dem Betrieb die Bewilligung.
-2 Werden bei der Inspektion Mängel festgestellt, so können die kantonalen Voll-
-
-zugsbehörden die Bewilligung mit der Auflage erteilen, die Mängel innert sechs
 
 18
 19
+20
 
 8
 
 SR 817.02
+Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Mai 2017 angepasst.
 SR 916.408
 
 Vollzug der Lebensmittelgesetzgebung. V
 
 817.042
 
+2 Werden bei der Inspektion Mängel festgestellt, so können die kantonalen Voll-
+
+zugsbehörden die Bewilligung mit der Auflage erteilen, die Mängel innert sechs
 Monaten zu beheben. Werden sie nicht fristgemäss behoben, so fällt die Bewilligung
 dahin.
 Art. 14
@@ -619,7 +622,7 @@ technischen Unterlagen, vorzulegen.
 terprüfbescheinigung zu überprüfen.
 3 Stellen die kantonalen Vollzugsbehörden fest, dass ein Spielzeug die allgemeinen
 
-Sicherheitsanforderungen nach Artikel 66 Absatz 1–3 LGV20 und die vom EDI
+Sicherheitsanforderungen nach Artikel 66 Absatz 1–3 LGV21 und die vom EDI
 gestützt auf Artikel 66 Absatz 4 Buchstabe b LGV festgelegten besonderen Sicherheitsanforderungen nicht erfüllt, so können sie die Konformitätsbewertungsstelle
 anweisen, die Baumusterprüfbescheinigung für dieses Spielzeug zurückzunehmen.
 Art. 16
@@ -635,7 +638,7 @@ Meldepflicht gegenüber dem BLV
 
 Die kantonalen Vollzugsbehörden übermitteln dem BLV im Falle einer Beanstandung folgende Informationen:
 
-20
+21
 
 a.
 
@@ -833,7 +836,7 @@ Art. 26
 
 Fehlen von Begleitdokumenten
 
-1 Die EZV prüft bei der Zollveranlagung die nach Artikel 86 Absatz 2 LGV21 erfor-
+1 Die EZV prüft bei der Zollveranlagung die nach Artikel 86 Absatz 2 LGV22 erfor-
 
 derlichen Begleitdokumente.
 2 Sendungen, denen bei der Einfuhr die nach Artikel 86 Absatz 2 LGV erforderli-
@@ -846,7 +849,7 @@ Einfuhrverbot
 
 Die EZV vollzieht die vom Bundesrat und vom EDI erlassenen Einfuhrverbote.
 
-21
+22
 
 12
 
@@ -936,7 +939,7 @@ Verstärkte Kontrollen
 1 Das BLV führt bei der Einfuhr für bestimmte Lebensmittel aus bestimmten Ur-
 
 sprungs- und Herkunftsländern sowie für verarbeitete und zusammengesetzte Lebensmittel, die solche Lebensmittel enthalten, verstärkte Kontrollen nach den Vorgaben und Bedingungen in den Anhängen 1 und 3 durch.
-2 Wenn den Lebensmitteln eine Bescheinigung nach Artikel 86 Absatz 2 LGV22
+2 Wenn den Lebensmitteln eine Bescheinigung nach Artikel 86 Absatz 2 LGV23
 
 beiliegt, kann das BLV von den vorgesehenen Kontrollfrequenzen abweichen.
 Art. 33
@@ -976,7 +979,7 @@ der Durchführung der Laboranalysen für die Waren beauftragen.
 
 Schritte:
 
-22
+23
 
 14
 
@@ -1071,11 +1074,11 @@ Art. 39
 
 amtlichen Laboratorien, die Referenzlaboratorien sowie die mit amtlichen
 Untersuchungen beauftragten privaten Laboratorien müssen nach der europäischen
-Norm «EN ISO/IEC 17025, Allgemeine Anforderungen an die Kompetenz von Prüfund Kalibrierlaboratorien»23 bewertet und akkreditiert sein und betrieben werden.
+Norm «EN ISO/IEC 17025, Allgemeine Anforderungen an die Kompetenz von Prüfund Kalibrierlaboratorien»24 bewertet und akkreditiert sein und betrieben werden.
 
 2 Die Akkreditierung und die Bewertung von Prüflaboratorien richtet sich nach der
 
-Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199624.
+Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199625.
 
 2. Kapitel: Probenahme
 Art. 40
@@ -1092,6 +1095,13 @@ Art. 41
 Probenahme
 
 Die Vollzugsbehörden können Proben erheben namentlich von:
+
+24
+
+25
+
+16
+
 a.
 
 Lebensmitteln (Zwischenprodukten, Halbfabrikaten und Endprodukten);
@@ -1121,26 +1131,22 @@ g.
 
 landwirtschaftlich genutzten Böden.
 
+Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden
+bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+SR 946.512
+
+Vollzug der Lebensmittelgesetzgebung. V
+
 Art. 42
+
+817.042
 
 Durchführung der Probenahme
 
 1 Die Vollzugsbehörden können eine Einzelprobe oder Proben nach einem Stichpro-
 
 benplan entnehmen.
-23
-24
-
-16
-
-Die aufgeführte Norm kann eingesehen und bezogen werden bei der Schweizerischen
-Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-SR 946.512
-
-Vollzug der Lebensmittelgesetzgebung. V
-
-817.042
-
 2 Die Probenahme erfolgt durch die Entnahme einer bestimmten Menge eines Le-
 
 bensmittels, eines Gebrauchsgegenstandes oder eines Stoffs (auch aus der Umwelt),
@@ -1191,16 +1197,17 @@ dem Untersuchungsziel.
 2 Die Vollzugsbehörde geht nach den Empfehlungen und den Richtlinien des zu-
 
 ständigen Bundesamtes vor.
-3 Fehlen
-
-Bestimmungen und Richtlinien darüber, wie ein bestimmtes Untersuchungsziel erreicht werden kann, so wendet die Vollzugsbehörde eine von Wissenschaft und Technik anerkannte Methode an.
 
 17
 
 817.042
-Art. 46
 
 Lebensmittel und Gebrauchsgegenstände
+
+3 Fehlen
+
+Bestimmungen und Richtlinien darüber, wie ein bestimmtes Untersuchungsziel erreicht werden kann, so wendet die Vollzugsbehörde eine von Wissenschaft und Technik anerkannte Methode an.
+Art. 46
 
 Abfüllung und Verpackung
 
@@ -1281,6 +1288,13 @@ an Sammelstellen, in Lagerhäusern oder bei Grossverteilern, können Sammelrappo
 4 Das BLV kann für Probenahmen bei der Ein-, Durch- und Ausfuhr einen verein-
 
 fachten Probenahmerapport vorsehen.
+
+18
+
+Vollzug der Lebensmittelgesetzgebung. V
+
+817.042
+
 5 Die Vollzugsbehörde und, falls anwesend, die Warenbesitzerin, der Warenbesitzer
 
 oder ihre Vertretung unterzeichnen den Probenahmerapport.
@@ -1288,12 +1302,6 @@ oder ihre Vertretung unterzeichnen den Probenahmerapport.
 
 Vollzugsbehörde bescheinigt mit ihrer Unterschrift, dass die Probe vorschriftsgemäss genommen worden ist, keine Verwechslung stattgefunden hat und
 der Probenahmerapport den Tatsachen entspricht.
-
-18
-
-Vollzug der Lebensmittelgesetzgebung. V
-
-817.042
 
 7 Die Warenbesitzerin, der Warenbesitzer oder ihre Vertretung bestätigt mit der
 Unterschrift die Richtigkeit des Probenahmerapports. Wird die Unterschrift verweigert, so hält die Vollzugsbehörde die Verweigerung und eine allfällige Begründung
@@ -1342,19 +1350,17 @@ Vergütung des Wertes der Probe
 Warenbesitzerin oder des Warenbesitzers den Wert der Probe zu vergüten.
 2 Proben mit einem Ankaufswert unter 10 Franken werden nicht vergütet.
 
-3. Kapitel: Empfehlungen und Weisungen für Analyseverfahren
-Art. 54
-1 Die Analysen werden nach den Empfehlungen und den Weisungen des zuständi-
-
-gen Bundesamtes oder den international anerkannten Regeln und Protokollen, na-
-
 19
 
 817.042
 
 Lebensmittel und Gebrauchsgegenstände
 
-mentlich denjenigen des Europäischen Komitees für Normung (CEN), der ISO oder
+3. Kapitel: Empfehlungen und Weisungen für Analyseverfahren
+Art. 54
+1 Die Analysen werden nach den Empfehlungen und den Weisungen des zuständi-
+
+gen Bundesamtes oder den international anerkannten Regeln und Protokollen, namentlich denjenigen des Europäischen Komitees für Normung (CEN), der ISO oder
 des Codex Alimentarius, durchgeführt.
 2 Werden andere Analyseverfahren angewendet, so sind solche zu bevorzugen, deren
 
@@ -1402,6 +1408,10 @@ b.
 
 Sie koordinieren die Tätigkeiten der mit den amtlichen Kontrollen beauftragten Laboratorien.
 
+Vollzug der Lebensmittelgesetzgebung. V
+
+817.042
+
 c.
 
 Sie führen gegebenenfalls vergleichende Tests zwischen den amtlichen Laboratorien durch und sorgen dafür, dass im Anschluss an solche vergleichenden Tests entsprechende Folgemassnahmen ergriffen werden.
@@ -1411,11 +1421,7 @@ d.
 Sie stellen sicher, dass die von den europäischen Gemeinschaftsreferenzlaboratorien gelieferten Informationen an das BLV und an die mit der Analyse
 amtlicher Proben betrauten Laboratorien in der Schweiz weitergeleitet werden.
 
-Vollzug der Lebensmittelgesetzgebung. V
-
 e.
-
-817.042
 
 Sie leisten der zuständigen Behörde wissenschaftliche und technische Unterstützung bei der Umsetzung der nationalen Kontrollpläne.
 
@@ -1474,19 +1480,19 @@ h.
 
 die Forschung auf nationaler und EU-Ebene berücksichtigen.
 
+21
+
+817.042
+
+Lebensmittel und Gebrauchsgegenstände
+
 5. Titel: Beziehung zu Drittstaaten
 Art. 59
 
 Prüfungen durch ausländische Behörden
 
 Das BLV ist die zuständige Behörde für die Erteilung von Bewilligungen an ausländische Behörden, die einen Schweizer Betrieb, der Lebensmittel oder Gebrauchsgegenstände in ihr Land ausführt, kontrollieren wollen.
-
-21
-
-817.042
 Art. 60
-
-Lebensmittel und Gebrauchsgegenstände
 
 Internationaler Datenaustausch
 
@@ -1523,19 +1529,12 @@ mit den amtlichen Kontrollen in den Kantonen betraut werden. Sie müssen ihre
 Kenntnisse zudem auf dem aktuellsten Stand halten und bei Bedarf eine Nachschulung absolvieren.
 3 Die mit der amtlichen Kontrolle betrauten Personen müssen von den Betrieben, die
 
-sie inspizieren oder kontrollieren, unabhängig sein. Für sie gelten die Ausstandsgründe nach Artikel 10 Absatz 1 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196825.
-4 Zerlegebetriebe, die einer Bewilligung nach Artikel 21 LGV26 bedürfen, sind
-durch Personen zu kontrollieren, die über ein Fähigkeitszeugnis als amtliche Tierärztin oder amtlicher Tierarzt nach der Verordnung vom 16. November 201127 über die
-Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen verfügen.
-5 Das BLV und die Oberzolldirektion führen gemeinsam Ausbildungskurse für die
-
-mit der Kontrolle an der Grenze betrauten Personen durch. Sie sorgen dafür, dass der
-in diesen Kursen vermittelte Stoff jeweils dem neuesten Stand der Wissenschaft
-entspricht.
-
-25
+sie inspizieren oder kontrollieren, unabhängig sein. Für sie gelten die Ausstandsgründe nach Artikel 10 Absatz 1 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196826.
+4 Zerlegebetriebe, die einer Bewilligung nach Artikel 21 LGV27 bedürfen, sind
+durch Personen zu kontrollieren, die über ein Fähigkeitszeugnis als amtliche Tierärztin oder amtlicher Tierarzt nach der Verordnung vom 16. November 201128 über die
 26
 27
+28
 
 22
 
@@ -1546,6 +1545,13 @@ SR 916.402
 Vollzug der Lebensmittelgesetzgebung. V
 
 817.042
+
+Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen verfügen.
+5 Das BLV und die Oberzolldirektion führen gemeinsam Ausbildungskurse für die
+
+mit der Kontrolle an der Grenze betrauten Personen durch. Sie sorgen dafür, dass der
+in diesen Kursen vermittelte Stoff jeweils dem neuesten Stand der Wissenschaft
+entspricht.
 
 2. Kapitel:
 Ausbildung der mit der kantonalen amtlichen Kontrolle betrauten
@@ -1599,29 +1605,27 @@ ein philosophisch-naturwissenschaftliches Masterdiplom in Chemie, Biochemie oder
 
 b.
 
-ein Diplom nach dem Medizinalberufegesetz vom 23. Juni 200628.
+ein Diplom nach dem Medizinalberufegesetz vom 23. Juni 200629.
 
 2 Das Diplom nach Absatz 1 Buchstabe a muss von einer Hochschule nach Artikel 2
 
 Absatz 2 des Hochschulförderungs- und -koordinationsgesetzes vom 30. September
-201129 oder von einer staatlich anerkannten oder akkreditierten ausländischen Hochschule stammen.
-3 In Ausnahmefällen kann der Nachweis der theoretischen Vorbildung auch durch
-
-andere Studienabschlüsse erbracht werden. Über die Anerkennung entscheidet die
-Prüfungskommission für das LMCD (PK-LMCD).
-
-28
 29
 
 SR 811.11
-SR 414.20
 
 23
 
 817.042
-Art. 65
 
 Lebensmittel und Gebrauchsgegenstände
+
+201130 oder von einer staatlich anerkannten oder akkreditierten ausländischen Hochschule stammen.
+3 In Ausnahmefällen kann der Nachweis der theoretischen Vorbildung auch durch
+
+andere Studienabschlüsse erbracht werden. Über die Anerkennung entscheidet die
+Prüfungskommission für das LMCD (PK-LMCD).
+Art. 65
 
 Ausbildung
 
@@ -1707,6 +1711,17 @@ mindestens 20 besuchte Lektionen für jedes einzelne Fachgebiet.
 
 Bewerberin oder der Bewerber muss weiter eine mindestens zweijährige
 Berufserfahrung vorweisen:
+
+30
+
+24
+
+SR 414.20
+
+Vollzug der Lebensmittelgesetzgebung. V
+
+817.042
+
 a.
 
 in einem Betrieb der Lebensmittel- oder Gebrauchsgegenständeherstellung;
@@ -1726,13 +1741,7 @@ im Vollzug der Lebensmittel- oder Gebrauchsgegenständegesetzgebung.
 5 In Ausnahmefällen kann der Nachweis der erforderlichen Berufserfahrung anders
 
 erbracht werden. Über die Anerkennung entscheidet die PK-LMCD.
-24
-
-Vollzug der Lebensmittelgesetzgebung. V
-
 Art. 66
-
-817.042
 
 Diplom
 
@@ -1779,22 +1788,22 @@ Entschädigung
 
 Die Entschädigung der Mitglieder der PK-LMCD richtet sich nach den Artikeln
 8l–8t der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November
-199830 (RVOV).
-Art. 69
+199831 (RVOV).
 
-Sekretariat
-
-Das BLV besorgt das Sekretariat für die PK-LMCD.
-
-30
+31
 
 SR 172.010.1
 
 25
 
 817.042
+Art. 69
 
 Lebensmittel und Gebrauchsgegenstände
+
+Sekretariat
+
+Das BLV besorgt das Sekretariat für die PK-LMCD.
 
 4. Kapitel: Eidgenössisches Lebensmittelinspektorendiplom
 1. Abschnitt: Erwerb des Diploms
@@ -1870,6 +1879,10 @@ e.
 
 Toxikologie in den Bereichen Lebensmittel und Gebrauchsgegenstände;
 
+Vollzug der Lebensmittelgesetzgebung. V
+
+817.042
+
 f.
 
 in der Schweiz anwendbares Recht in den Bereichen Lebensmittel und Gebrauchsgegenstände;
@@ -1877,10 +1890,6 @@ in der Schweiz anwendbares Recht in den Bereichen Lebensmittel und Gebrauchsgege
 g.
 
 Sicherheit in der Lebensmittelkette.
-
-Vollzug der Lebensmittelgesetzgebung. V
-
-817.042
 
 2 Die Bewerberin oder der Bewerber muss in den folgenden Fachgebieten Leistungs-
 
@@ -1974,6 +1983,12 @@ Diplomprüfung
 
 1 Die Diplomprüfung besteht aus praktischen Prüfungen in den folgenden Bereichen:
 
+27
+
+817.042
+
+Lebensmittel und Gebrauchsgegenstände
+
 a.
 
 Beurteilung von Lebensmitteln und Gebrauchsgegenständen anhand von
@@ -1982,12 +1997,8 @@ praktischen Beispielen;
 b.
 
 Beurteilung von Anpreisungen und Kennzeichnungen;
-27
 
-817.042
 c.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Inspektionstätigkeit.
 
@@ -2053,9 +2064,14 @@ Ergebnis der Diplomprüfung
 
 1 Für jede praktische Prüfung gibt es eine Fachnote.
 2 Aus den einzelnen Fachnoten wird eine Durchschnittsnote errechnet.
-3 Die Diplomprüfung ist bestanden, wenn:
 
 28
+
+Vollzug der Lebensmittelgesetzgebung. V
+
+817.042
+
+3 Die Diplomprüfung ist bestanden, wenn:
 
 a.
 
@@ -2065,11 +2081,7 @@ b.
 
 nicht mehr als eine Note unter 4 erteilt wird; und
 
-Vollzug der Lebensmittelgesetzgebung. V
-
 c.
-
-817.042
 
 keine Note unter 3 erteilt wird.
 
@@ -2128,22 +2140,21 @@ der Bewerber die Voraussetzungen der Prüfungskommission für das Lebensmittelin
 d.
 
 Sie entscheidet über die Anerkennung gleichwertiger inländischer und ausländischer Ausbildungen.
+29
+
+817.042
+
+Lebensmittel und Gebrauchsgegenstände
 
 2 Die Leiterin oder der Leiter der Abteilung Lebensmittel und Ernährung des BLV
 
 führt den Vorsitz der PK-LMID.
-
-29
-
-817.042
 Art. 82
-
-Lebensmittel und Gebrauchsgegenstände
 
 Entschädigung
 
 Die Entschädigung der Mitglieder der PK-LMID richtet sich nach den Artikeln 8l–8t
-RVOV31.
+RVOV32.
 Art. 83
 
 Sekretariat
@@ -2196,11 +2207,7 @@ Ausbildung
 1 Die Ausbildung zur Lebensmittelkontrolleurin oder zum Lebensmittelkontrolleur
 
 dauert mindestens drei Monate. Sie steht unter der Leitung der zuständigen Kantonschemikerin oder des zuständigen Kantonschemikers.
-2 Die Ausbildung zur Lebensmittelkontrolleurin oder zum Lebensmittelkontrolleur
-
-umfasst die folgenden Bereiche:
-
-31
+32
 
 30
 
@@ -2210,6 +2217,9 @@ Vollzug der Lebensmittelgesetzgebung. V
 
 817.042
 
+2 Die Ausbildung zur Lebensmittelkontrolleurin oder zum Lebensmittelkontrolleur
+
+umfasst die folgenden Bereiche:
 a.
 
 in der Schweiz anwendbares Recht in den Bereichen Lebensmittel und Gebrauchsgegenstände;
@@ -2290,16 +2300,18 @@ Anmeldung und Zulassung zur Diplomprüfung
 beim BLV an.
 2 Der Anmeldung sind beizulegen:
 
+31
+
+817.042
+
+Lebensmittel und Gebrauchsgegenstände
+
 a.
 
 ein Lebenslauf mit einer Beschreibung der Ausbildung und des beruflichen
 Werdegangs;
-31
 
-817.042
 b.
-
-Lebensmittel und Gebrauchsgegenstände
 
 die Nachweise über die Vor- und die Ausbildung nach den Artikeln 85 und
 86.
@@ -2359,16 +2371,17 @@ Art. 93
 Diplom
 
 1 Ist die Diplomprüfung bestanden, so stellt die PK-LMKD das Diplom aus.
-2 Wurde die Bewerberin oder der Bewerber von der Diplomprüfung befreit, so stellt
 
-die PK-LMKD das Diplom aus, wenn die Ausbildung nach Artikel 86 abgeschlossen
-ist.
 32
 
 Vollzug der Lebensmittelgesetzgebung. V
 
 817.042
 
+2 Wurde die Bewerberin oder der Bewerber von der Diplomprüfung befreit, so stellt
+
+die PK-LMKD das Diplom aus, wenn die Ausbildung nach Artikel 86 abgeschlossen
+ist.
 3 Die Urkunde wird von der Präsidentin oder vom Präsidenten der PK-LMKD unter-
 
 zeichnet.
@@ -2421,14 +2434,14 @@ Art. 95
 Entschädigung
 
 Die Entschädigung der Mitglieder der PK-LMKD richtet sich nach den Artikeln
-8l–8t RVOV32.
+8l–8t RVOV33.
 Art. 96
 
 Sekretariat
 
 Das BLV besorgt das Sekretariat für die PK-LMKD.
 
-32
+33
 
 SR 172.010.1
 
@@ -2542,7 +2555,7 @@ Anforderungen der Lebensmittel- und Gebrauchsgegenständegesetzgebung entspricht
 
 behörden dem Bundesamt für Landwirtschaft die Täuschungsfälle betreffend die
 Produkte nach den Artikeln 14–16b des Landwirtschaftsgesetzes vom 29. April
-199833 (LwG) und betreffend die Bezeichnungen von landwirtschaftlichen Erzeugnissen, die nach einem völkerrechtlichen Vertrag mit der Schweiz geschützt sind.
+199834 (LwG) und betreffend die Bezeichnungen von landwirtschaftlichen Erzeugnissen, die nach einem völkerrechtlichen Vertrag mit der Schweiz geschützt sind.
 4 Das BLV regelt die genauen Anforderungen an die Daten und an die technischen
 Aspekte der Datenübermittlung.
 
@@ -2552,7 +2565,7 @@ Datenaustausch innerhalb des Bundes
 
 Die Bundesbehörden tauschen Personendaten aus:
 
-33
+34
 
 a.
 
@@ -2597,7 +2610,7 @@ nicht einhält.
 c.
 
 wenn sie feststellen, dass eine Bezeichnung nach den Artikeln 14–16a und
-63 LwG34 oder eine Bezeichnung betreffend landwirtschaftliche Erzeugnisse, die nach einem völkerrechtlichen Vertrag mit der Schweiz geschützt ist,
+63 LwG35 oder eine Bezeichnung betreffend landwirtschaftliche Erzeugnisse, die nach einem völkerrechtlichen Vertrag mit der Schweiz geschützt ist,
 die Anforderungen nach den entsprechenden Verordnungen oder dem entsprechenden völkerrechtlichen Vertrag nicht entspricht.
 
 Art. 104
@@ -2613,7 +2626,7 @@ bewahren die Personendaten nach ihrer Erhebung während mindestens 5 Jahren auf.
 
 Erfüllung der gesetzlichen Aufgaben benötigt werden. In jedem Fall werden sie
 spätestens 30 Jahre nach ihrer Erhebung vernichtet oder anonymisiert.
-3 Das Archivierungsgesetz vom 26. Juni 199835 sowie die kantonalen Gesetzgebun-
+3 Das Archivierungsgesetz vom 26. Juni 199836 sowie die kantonalen Gesetzgebun-
 
 gen über die Archivierung bleiben vorbehalten.
 
@@ -2631,8 +2644,8 @@ zu Risikoanalysezwecken bearbeiteten Daten beinhalten insbesondere die
 Daten:
 a.
 
-34
 35
+36
 
 36
 
@@ -2698,7 +2711,7 @@ sie Gegenrecht halten, müssen keine Gebühren bezahlen, wenn sie Dienstleistung
 für sich selbst in Anspruch nehmen.
 4 Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die
 
-Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200436.
+Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200437.
 Art. 109
 
 Gebührenbemessung
@@ -2709,7 +2722,7 @@ Gebühren für amtliche Kontrollen und Dienstleistungen werden nach den
 festen Gebührenansätzen oder nach Aufwand innerhalb des Gebührenrahmens nach
 Anhang 6 Ziffer 1 bemessen.
 
-36
+37
 
 SR 172.041.1
 
@@ -2740,10 +2753,10 @@ Art. 111
 
 Auslagen
 
-Als Auslagen gelten die Kosten, die für die einzelnen Kontrollen oder Dienstleistungen zusätzlich anfallen; zusätzlich zu den Kosten nach Artikel 6 Absatz 2 der Allgemeinen Gebührenverordnung vom 8. September 200437 sind dies namentlich:
+Als Auslagen gelten die Kosten, die für die einzelnen Kontrollen oder Dienstleistungen zusätzlich anfallen; zusätzlich zu den Kosten nach Artikel 6 Absatz 2 der Allgemeinen Gebührenverordnung vom 8. September 200438 sind dies namentlich:
 a.
 
-Honorare nach den Artikeln 8l–8t RVOV38;
+Honorare nach den Artikeln 8l–8t RVOV39;
 
 b.
 
@@ -2778,8 +2791,8 @@ für Probenuntersuchungen: höchstens 6000 Franken pro Probe.
 
 Apparaten und Material Rechnung zu tragen.
 
-37
 38
+39
 
 38
 
@@ -2795,7 +2808,7 @@ Vollzug der Lebensmittelgesetzgebung. V
 verzichtet.
 4 Die Kantone erheben für die amtliche Kontrolle von Zerlegebetrieben, die einer
 
-Bewilligung nach Artikel 21 LGV39 bedürfen, Gebühren. Diese werden nach dem
+Bewilligung nach Artikel 21 LGV40 bedürfen, Gebühren. Diese werden nach dem
 Grundsatz von Absatz 2 bemessen.
 5 Für
 
@@ -2828,17 +2841,17 @@ Aufhebung anderer Erlasse
 
 Die folgenden Erlasse werden aufgehoben:
 
-39
 40
 41
+42
 
 1.
 
-Verordnung vom 9. November 201140 über die Vollzugspersonen im Lebensmittelbereich;
+Verordnung vom 9. November 201141 über die Vollzugspersonen im Lebensmittelbereich;
 
 2.
 
-Verordnung des EDI vom 23. November 200541 über den Vollzug der Lebensmittelgesetzgebung.
+Verordnung des EDI vom 23. November 200542 über den Vollzug der Lebensmittelgesetzgebung.
 
 SR 817.02
 [AS 2011 5273, 2015 4249]
@@ -2848,13 +2861,13 @@ Anhang 3 Ziff. II 5]
 39
 
 817.042
-Art. 117
+Art. 11743
 
 Lebensmittel und Gebrauchsgegenstände
 
 Übergangsbestimmungen
 
-Für die Umsetzung der Artikel 32–38 gilt eine Übergangsfrist von einem Jahr ab
+Für die Umsetzung der Artikel 32–38 gilt eine Übergangsfrist von drei Jahren ab
 Inkrafttreten dieser Verordnung.
 Art. 118
 
@@ -2862,7 +2875,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
+43
+
 40
+
+Fassung gemäss Ziff. I der V vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1251).
 
 817.042
 
@@ -2916,20 +2934,6 @@ tige geniessbare Kohlarten der Gattung Brassica,
 (frisch oder gekühlt)
 Tee, auch aromatisiert
 0902
-Spargelbohnen (Vigna
-unguiculata spp.
-sesquipedalis) (frisch,
-gekühlt oder gefroren)
-Paprika (Gemüsepaprika
-und andere Sorten)
-(Capsicum spp.) (frisch,
-gekühlt oder gefroren)
-Erdbeeren (frisch oder
-gekühlt)
-Paprika (Gemüsepaprika
-und andere Sorten)
-(Capsicum spp.) (frisch,
-gekühlt oder gefroren)
 
 Kambodscha (KH) Rückstände von
 Schädlingsbekämpfungsmitteln
@@ -2946,25 +2950,29 @@ Schädlingsbekämpfungsmitteln
 
 China
 
-Rückstände von
-Schädlingsbekämpfungsmitteln
-Rückstände von
-Schädlingsbekämpfungsmitteln
-
 10
 
-Rückstände von
-Schädlingsbekämpfungsmitteln
-Rückstände von
-Schädlingsbekämpfungsmitteln
-
-10
+Spargelbohnen (Vigna
+unguiculata spp.
+sesquipedalis) (frisch,
+gekühlt oder gefroren)
+Paprika (Gemüsepaprika
+und andere Sorten)
+(Capsicum spp.) (frisch,
+gekühlt oder gefroren)
+Erdbeeren (frisch oder
+gekühlt)
 
 ex 0708.20
 ex 0710.22
 
 Dominikanische
 Republik (DO)
+
+Rückstände von
+Schädlingsbekämpfungsmitteln
+Rückstände von
+Schädlingsbekämpfungsmitteln
 
 0709.60
 0710.80
@@ -2973,6 +2981,18 @@ ex 0710.80
 0810.10
 
 Ägypten (EG)
+
+Rückstände von
+Schädlingsbekämpfungsmitteln
+Rückstände von
+Schädlingsbekämpfungsmitteln
+
+10
+
+Paprika (Gemüsepaprika
+und andere Sorten)
+(Capsicum spp.) (frisch,
+gekühlt oder gefroren)
 
 0709.60
 0710.80
@@ -3265,8 +3285,8 @@ Aprikosen (getrocknet) 0813.10
 Aprikosen (in anderer
 Weise zubereitet oder
 haltbar gemacht)
-ex 0709.99
 Korianderblätter
+ex 0709.99
 Basilikum (Ocimum
 ex 1211.90
 basilicum) und indisches ex 2008.99
@@ -3641,8 +3661,8 @@ folgende Möglichkeiten:
 
 Richtlinien des BLV oder international anerkanntes Protokoll (z. B. «ISO
 5725, 1994, Genauigkeit (Richtigkeit und Präzision) von Messverfahren und
-Messergebnissen – Teil 1: Allgemeine Grundlagen und Begriffe»42 oder
-IUPAC43-International Harmonised Protocol).
+Messergebnissen – Teil 1: Allgemeine Grundlagen und Begriffe»44 oder
+IUPAC45-International Harmonised Protocol).
 
 2.2
 
@@ -3653,13 +3673,15 @@ Feststellung der Einhaltung dieser Kriterien.
 
 Die Ergebnisse aus den Eignungs- und Vergleichsprüfungen sind zu veröffentlichen oder frei zur Verfügung zu stellen.
 
-42
-43
+44
+
+45
 
 48
 
-Die aufgeführte Norm kann eingesehen und bezogen werden bei der Schweizerischen
-Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden
+bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 IUPAC = International Union of Pure and Applied Chemistry (Internationale Union für
 reine und angewandte Chemie), www.iupac.org. Dieses Dokument existiert nur in englischer Sprache.
 
@@ -3690,7 +3712,7 @@ Laboratorium für die Kontrolle mariner Biotoxine
 4.
 
 Laboratorium für die Kontrolle der bakteriellen und viralen Kontamination
-von Muscheln und der viralen Kontamination anderer Lebensmittel
+von Muscheln und der viralen Kontamination anderer Lebensmittel46
 
 5.
 
@@ -3727,13 +3749,25 @@ der Produkte mit hohem Wasser- und Säuregehalt
 18. Laboratorium für chemische Elemente
 19. Laboratorium für Mykotoxine
 20. Laboratorium für polyzyklische aromatische Kohlenwasserstoffe
-21. Laboratorium für Dioxine und Polychlorierte Biphenyle
+46
+
+Ab 1. Januar 2019: Referenzlaboratorium für durch Lebensmittel übertragbare Viren
 
 49
 
 817.042
 
 Lebensmittel und Gebrauchsgegenstände
+
+Bereich
+
+21. Laboratorium für Dioxine und Polychlorierte Biphenyle
+
+50
+
+817.042
+
+Vollzug der Lebensmittelgesetzgebung. V
 
 Anhang 6
 (Art. 66 Abs. 3, 74 Abs. 3, 75 Abs. 4, 80 Abs. 3, 87 Abs. 4, 89 Abs. 4, 93 Abs. 4,
@@ -3768,7 +3802,7 @@ Franken
 2.1
 
 Bewilligungen nach den Artikeln 17, 29, 31, 35, 38 und 50
-LGV44
+LGV47
 
 2.2
 
@@ -3812,15 +3846,15 @@ Ausstellung des Diploms
 100
 50
 
-44
-
-50
+47
 
 SR 817.02
 
+51
+
 817.042
 
-Vollzug der Lebensmittelgesetzgebung. V
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 7
 (Art. 99 Abs. 1)
@@ -3896,10 +3930,4 @@ Daten und Inspektionsberichte
 
 Art der Beanstandung und entsprechende gesetzliche Grundlage
 
-51
-
-817.042
-
 52
-
-Lebensmittel und Gebrauchsgegenstände

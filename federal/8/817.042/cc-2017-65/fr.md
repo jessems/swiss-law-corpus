@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/65"
 title: "Ordonnance du 16 décembre 2016 sur l'exécution de la législation sur les denrées alimentaires (OELDAl)"
 short: "OELDAl"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/65/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-65-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/65/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-65-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’exécution de la législation sur les denrées alimentaires
 (OELDAl)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 2014 sur les denrées alimentaires (LDAl)1,
@@ -586,8 +586,8 @@ Listes des établissements annoncés et autorisés
 
 1 Les autorités d’exécution cantonales tiennent une liste des établissements annoncés
 
-en vertu de l’art. 20 ODAlOUs18 et une liste des établissements autorisés sur la base
-des art. 21 et 62 ODAlOUs.
+en vertu des art. 20 et 62 ODAlOUs18 et une liste des établissements autorisés sur la
+base de l’art. 21 ODAlOUs.19
 2 Le numéro attribué à l’établissement autorisé peut être complété par des codes
 
 spécifiant le type de produits d’origine animale.
@@ -599,7 +599,7 @@ qui vendent ou fabriquent des produits d’origine animale.
 
 d’information pour les données d’exécution du service vétérinaire public visé dans
 l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service
-vétérinaire public19.
+vétérinaire public20.
 Art. 13
 
 Régime de l’autorisation
@@ -612,22 +612,26 @@ les objets usuels pour l’activité concernée sont satisfaites.
 2 Si
 
 les autorités d’exécution cantonales constatent des manquements lors de
-l’inspection, elles peuvent lier l’octroi de l’autorisation à la condition que ces manquements soient corrigés dans un délai de six mois. L’autorisation devient caduque
-s’ils ne sont pas corrigés dans le délai imparti.
+l’inspection, elles peuvent lier l’octroi de l’autorisation à la condition que ces man-
 
 18
 19
+20
 
 8
 
 RS 817.02
+Les renvois ont été adaptés au 1er mai 2017 en application de l’art. 12 al. 2 de la L du 18
+juin 2004 sur les publications officielles (RS 170.512).
 RS 916.408
 
 Exécution de la législation sur les denrées alimentaires. O
 
-Art. 14
-
 817.042
+
+quements soient corrigés dans un délai de six mois. L’autorisation devient caduque
+s’ils ne sont pas corrigés dans le délai imparti.
+Art. 14
 
 Attribution d’un numéro d’autorisation
 
@@ -654,7 +658,7 @@ revoir l’attestation d’examen de type.
 
 3 Lorsque les autorités d’exécution cantonales constatent qu’un jouet ne satisfait pas
 
-aux exigences de sécurité générales définies à l’art. 66, al. 1 à 3, ODAlOUs20 ni aux
+aux exigences de sécurité générales définies à l’art. 66, al. 1 à 3, ODAlOUs21 ni aux
 exigences de sécurité particulières fixées par le DFI en vertu de l’art. 66, al. 4, let. b,
 ODAlOUs, elles ordonnent à l’organisme d’évaluation de la conformité de retirer
 l’attestation d’examen de type concernant le jouet en question.
@@ -672,7 +676,7 @@ Devoir de communication à l’OSAV
 En cas de contestation, les autorités d’exécution cantonales communiquent à
 l’OSAV notamment ce qui suit:
 
-20
+21
 
 a.
 
@@ -691,6 +695,14 @@ d.
 
 la nature et la durée des mesures prises;
 
+RS 817.02
+
+9
+
+817.042
+
+Denrées alimentaires et objets usuels
+
 e.
 
 les arguments allégués par le fabricant, son mandataire, l’importateur ou le
@@ -700,14 +712,8 @@ f.
 
 la non-conformité ou, le cas échéant, la conformité partielle aux normes
 techniques applicables;
-RS 817.02
 
-9
-
-817.042
 g.
-
-Denrées alimentaires et objets usuels
 
 le cas échéant, leurs soupçons ou leur certitude que la non-conformité n’est
 pas limitée au territoire suisse.
@@ -763,15 +769,18 @@ Art. 20
 Annonce
 
 L’AFD peut annoncer les importations, les transits et les exportations de marchandises aux autorités d’exécution cantonales.
-Art. 21
-
-Renseignements
-
-L’AFD communique à l’OSAV, à sa demande, les informations de taxation douanière nécessaires à l’exécution de la présente ordonnance.
 
 10
 
 Exécution de la législation sur les denrées alimentaires. O
+
+Art. 21
+
+817.042
+
+Renseignements
+
+L’AFD communique à l’OSAV, à sa demande, les informations de taxation douanière nécessaires à l’exécution de la présente ordonnance.
 
 Section 2
 
@@ -780,8 +789,6 @@ Importation
 Art. 22
 
 Contrôle des marchandises
-
-817.042
 
 1 L’AFD contrôle par sondage si les marchandises sont conformes aux exigences de
 
@@ -825,7 +832,13 @@ vertu de la législation sur les douanes les raisons de la contestation, le type
 
 les marchandises sont contestées par l’autorité cantonale d’exécution, cette
 dernière peut percevoir les émoluments visés à l’al. 2. directement auprès la personne assujettie à l’obligation de déclarer en vertu de la législation sur les douanes.
+
+11
+
+817.042
 Art. 25
+
+Denrées alimentaires et objets usuels
 
 Mesures
 
@@ -836,11 +849,6 @@ a.
 transmettre les marchandises contestées, pour examen approfondi, à l’autorité cantonale d’exécution; la personne assujettie à l’obligation de déclarer
 en vertu de la législation sur les douanes est tenue d’acheminer les marchandises à l’autorité d’exécution cantonale, sans les modifier, dans un délai
 déterminé, à ses risques et à ses propres frais;
-11
-
-817.042
-
-Denrées alimentaires et objets usuels
 
 b.
 
@@ -880,7 +888,7 @@ Documents d’accompagnement manquants
 
 1 Lors de la taxation douanière, l’AFD vérifie les documents d’accompagnement
 
-requis visés à l’art. 86, al. 2, ODAlOUs21.
+requis visés à l’art. 86, al. 2, ODAlOUs22.
 2 Les envois pour lesquels des documents d’accompagnement requis visés à l’art. 86,
 
 al. 2, ODAlOUs font défaut lors de l’importation peuvent être refoulés à la frontière
@@ -892,7 +900,17 @@ Interdiction d’importation
 L’AFD exécute les interdictions d’importation édictées par le Conseil fédéral et le
 DFI.
 
+22
+
+12
+
+RS 817.02
+
+Exécution de la législation sur les denrées alimentaires. O
+
 Section 3
+
+817.042
 
 Transit
 
@@ -903,16 +921,6 @@ manifestement préjudiciables à la santé.
 2 Les art. 23 et 25, al. 1, let. a, et 2, sont applicables par analogie au contrôle des
 
 marchandises en transit.
-
-21
-
-12
-
-RS 817.02
-
-Exécution de la législation sur les denrées alimentaires. O
-
-817.042
 
 Section 4
 
@@ -968,6 +976,12 @@ tation qui sont manifestement dangereuses pour la santé.
 
 marchandises destinées à l’exportation.
 
+13
+
+817.042
+
+Denrées alimentaires et objets usuels
+
 Chapitre 4
 Contrôles renforcés de certaines denrées alimentaires au moment
 de leur importation
@@ -982,16 +996,10 @@ provenant de certains pays d’origine ou de provenance et des denrées alimenta
 transformées ou composées qui contiennent ces aliments; ces contrôles sont effectués au moment de l’importation et conformément aux règles et conditions fixées
 dans les annexes 1 et 3.
 
-13
-
-817.042
-
-Denrées alimentaires et objets usuels
-
 2 L’OSAV peut fixer des fréquences de contrôle différentes de celles prévues lors-
 
 que les denrées alimentaires sont accompagnées d’un certificat conformément à
-l’art. 86, al. 2, ODAlOUs22.
+l’art. 86, al. 2, ODAlOUs23.
 Art. 33
 
 Tâches du bureau de douane
@@ -1030,8 +1038,16 @@ pour effectuer les analyses de laboratoire des marchandises.
 
 a.
 
+23
+
+14
+
 complète les champs pertinents de la partie II du document commun
 d’entrée;
+
+RS 817.02
+
+Exécution de la législation sur les denrées alimentaires. O
 
 b.
 
@@ -1040,6 +1056,8 @@ joint les résultats du contrôle;
 c.
 
 fait une copie du document commun d’entrée signé et cacheté.
+
+817.042
 
 4 L’original du document commun d’entrée accompagne le lot durant son achemi-
 
@@ -1052,17 +1070,7 @@ pour que le lot reste sous le contrôle permanent de l’OSAV et ne puisse être
 6 Si le lot poursuit sa route avant que les résultats du contrôle physique soient con-
 
 nus, une copie de l’original du DCE certifiée conforme est jointe au lot à cette fin.
-22
-
-14
-
-RS 817.02
-
-Exécution de la législation sur les denrées alimentaires. O
-
 Art. 35
-
-817.042
 
 Exigences minimales applicables aux PCD
 
@@ -1110,8 +1118,14 @@ Libération définitive des lots
 Les lots ne peuvent être libérés définitivement que lorsque tous les contrôles requis à
 l’art. 34 ont été effectués et que les résultats des contrôles physiques sont satisfaisants.
 
+15
+
+817.042
+
 Titre 3
 Chapitre 1
+
+Denrées alimentaires et objets usuels
 
 Echantillonnage et méthodes d’analyse
 Exigences applicables aux laboratoires
@@ -1121,23 +1135,10 @@ Art. 39
 
 mandatés pour effectuer des analyses officielles doivent être évalués, accrédités et
 exploités conformément à la norme européenne EN ISO/IEC 17025 «Prescriptions
-générales concernant la compétence des laboratoires d’étalonnage et d’essais»23.
+générales concernant la compétence des laboratoires d’étalonnage et d’essais»24.
 2 L’accréditation et l’évaluation des laboratoires d’essais sont régies par l’ordon-
 
-nance du 17 juin 1996 sur l’accréditation et la désignation24.
-
-23
-24
-
-La norme mentionnée peut être consultée et obtenue auprès de l’Association suisse de
-normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
-RS 946.512
-
-15
-
-817.042
-
-Denrées alimentaires et objets usuels
+nance du 17 juin 1996 sur l’accréditation et la désignation25.
 
 Chapitre 2
 
@@ -1194,6 +1195,21 @@ Procédure de prélèvement
 1 Les autorités d’exécution peuvent prélever un échantillon unitaire ou une série
 
 d’échantillons selon un plan d’échantillonnage.
+24
+
+25
+
+16
+
+La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
+RS 946.512
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
 2 L’échantillonnage s’effectue par le prélèvement d’une quantité donnée de denrée
 
 alimentaire, d’objet usuel ou de substance (y compris dans l’environnement) significative pour la production, la transformation ou la distribution de la denrée alimentaire.
@@ -1209,14 +1225,7 @@ prélèvement. Si ce n’est pas possible en raison de la nature de la marchandi
 prélèvements partiels sont effectués à différents endroits. On peut renoncer à ce
 mélange et à ces prélèvements partiels s’ils ne répondent pas au but de l’analyse
 envisagée.
-
-16
-
-Exécution de la législation sur les denrées alimentaires. O
-
 Art. 43
-
-817.042
 
 Plans d’échantillonnage
 
@@ -1256,7 +1265,13 @@ de l’office fédéral compétent.
 
 parvenir à un but d’analyse donné, l’autorité d’exécution applique une méthode
 reconnue sur les plans scientifique et technique.
+
+17
+
+817.042
 Art. 46
+
+Denrées alimentaires et objets usuels
 
 Remplissage et emballage
 
@@ -1286,11 +1301,6 @@ la dénomination spécifique et, le cas échéant, le nom de fantaisie de la mar
 c.
 
 le lieu, la date et l’heure du prélèvement;
-17
-
-817.042
-
-Denrées alimentaires et objets usuels
 
 d.
 
@@ -1345,6 +1355,13 @@ rapport de prélèvement collectif peut être établi.
 4 L’OSAV peut prévoir un rapport de prélèvement simplifié dans les cas d’échantil-
 
 lonnage au moment de l’importation, du transit ou de l’exportation de marchandises.
+
+18
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
 5 L’autorité d’exécution et, s’il est présent, le propriétaire de la marchandise ou son
 
 représentant signent le rapport de prélèvement.
@@ -1370,14 +1387,7 @@ moyen d’empêcher toute modification ultérieure de ceux-ci.
 
 groupés dans un second emballage (caisse, panier, etc.), qui sera ensuite ficelé et
 scellé ou plombé.
-
-18
-
-Exécution de la législation sur les denrées alimentaires. O
-
 Art. 50
-
-817.042
 
 Récépissé
 
@@ -1411,6 +1421,12 @@ demande du propriétaire, lui rembourser la valeur de l’échantillon.
 
 sés.
 
+19
+
+817.042
+
+Denrées alimentaires et objets usuels
+
 Chapitre 3
 Recommandations et directives concernant les méthodes d’analyse
 Art. 54
@@ -1422,12 +1438,6 @@ ou du Codex Alimentarius.
 2 A défaut, elles doivent être exécutées en priorité selon des méthodes dont la fiabili-
 
 té répond aux critères de l’annexe 4.
-
-19
-
-817.042
-
-Denrées alimentaires et objets usuels
 
 Chapitre 4
 Recommandations et directives concernant les procédures
@@ -1464,6 +1474,9 @@ Tâches des laboratoires de référence
 1 Les laboratoires nationaux de référence sont chargés d’effectuer les tâches sui-
 
 vantes dans leur domaine de compétence:
+
+20
+
 a.
 
 collaborer avec les laboratoires communautaires européens de référence;
@@ -1471,6 +1484,10 @@ collaborer avec les laboratoires communautaires européens de référence;
 b.
 
 coordonner les activités des laboratoires chargés des contrôles officiels;
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
 
 c.
 
@@ -1495,13 +1512,6 @@ réaliser.
 3 L’activité de chaque laboratoire national de référence est soumise régulièrement à
 
 une évaluation effectuée sous la direction de l’OSAV.
-
-20
-
-Exécution de la législation sur les denrées alimentaires. O
-
-817.042
-
 4 L’OSAV peut retirer à tout moment la désignation de laboratoire national de
 
 référence à un laboratoire qui n’accomplit plus une ou plusieurs de ses tâches, qui ne
@@ -1552,6 +1562,12 @@ h.
 prendre en compte les travaux de recherche menés à l’échelle nationale et de
 l’Union européenne.
 
+21
+
+817.042
+
+Denrées alimentaires et objets usuels
+
 Titre 5
 
 Relations avec les pays tiers
@@ -1578,13 +1594,8 @@ b.
 
 afin de maîtriser les situations d’urgence ou de crise.
 
-21
-
-817.042
-
-Denrées alimentaires et objets usuels
-
 2 Il peut participer à des réseaux informatiques étrangers pour le traitement des
+
 données échangées ou mettre en place son propre système de réseaux informatiques.
 3 Les autorités d’exécution transmettent les données et informations nécessaires à
 l’OSAV dans une forme adaptée au système de réseaux informatiques.
@@ -1606,12 +1617,26 @@ complémentaire.
 
 sements qu’elles inspectent ou contrôlent. Elles sont tenues de se récuser dans les
 cas prévus à l’art. 10, al. 1, de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative25.
+administrative26.
 4 Les établissements de découpe soumis à une autorisation en vertu de l’art. 21
 
-ODAlOUs26 doivent être contrôlés par des personnes titulaires d’un certificat de
-capacité de vétérinaire officiel au sens de l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des
-personnes travaillant dans le secteur vétérinaire public27.
+ODAlOUs27 doivent être contrôlés par des personnes titulaires d’un certificat de
+capacité de vétérinaire officiel au sens de l’ordonnance du 16 novembre 2011 con-
+
+26
+27
+
+22
+
+RS 172.021
+RS 817.02
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
+cernant la formation de base, la formation qualifiante et la formation continue des
+personnes travaillant dans le secteur vétérinaire public28.
 5 L’OSAV et la Direction générale des douanes organisent un programme commun
 
 de formation pour les personnes chargées des contrôles officiels à la frontière. Ils
@@ -1626,18 +1651,6 @@ Condition pour exercer une fonction officielle
 
 Toute personne souhaitant exercer une des activités suivantes doit posséder un
 diplôme sanctionnant la formation correspondante:
-25
-26
-27
-
-22
-
-RS 172.021
-RS 817.02
-RS 916.402
-
-Exécution de la législation sur les denrées alimentaires. O
-
 a.
 
 chimiste cantonal;
@@ -1649,8 +1662,6 @@ inspecteur des denrées alimentaires;
 c.
 
 contrôleur des denrées alimentaires.
-
-817.042
 
 Chapitre 3
 Section 1
@@ -1691,12 +1702,24 @@ générales, avec la chimie ou la biochimie comme branche d’examen, ou
 
 b.
 
-un diplôme selon la loi du 23 juin 2006 sur les professions médicales28.
+un diplôme selon la loi du 23 juin 2006 sur les professions médicales29.
 
 2 Le diplôme visé à l’al. 1, let. a, doit avoir été délivré par une haute école au sens de
 
 l’art. 2, al. 2, de la loi du 30 septembre 2011 sur l’encouragement et la coordination
-des hautes écoles29 ou par une haute école étrangère accréditée ou reconnue par
+28
+29
+
+RS 916.402
+RS 811.11
+
+23
+
+817.042
+
+Denrées alimentaires et objets usuels
+
+des hautes écoles30 ou par une haute école étrangère accréditée ou reconnue par
 l’Etat.
 3 Exceptionnellement, d’autres diplômes de fin d’études peuvent aussi constituer une
 
@@ -1710,10 +1733,6 @@ Formation
 titulaire d’un diplôme ou d’un certificat délivré par une haute école ou qu’elle a
 suivi la formation commune dispensée par la Confédération et les cantons dans les
 disciplines suivantes:
-
-28
-29
-
 a.
 
 technologie des denrées alimentaires;
@@ -1721,15 +1740,6 @@ technologie des denrées alimentaires;
 b.
 
 microbiologie des denrées alimentaires;
-
-RS 811.11
-RS 414.20
-
-23
-
-817.042
-
-Denrées alimentaires et objets usuels
 
 c.
 
@@ -1791,6 +1801,10 @@ nutrition.
 
 3 Elle doit prouver en outre:
 
+30
+
+24
+
 a.
 
 qu’elle a assisté à 350 leçons au moins;
@@ -1798,6 +1812,12 @@ qu’elle a assisté à 350 leçons au moins;
 b.
 
 qu’elle a suivi au moins 20 leçons dans chacune de ces disciplines.
+
+RS 414.20
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
 
 4 Elle doit avoir, en outre, une expérience professionnelle d’au moins deux ans
 
@@ -1830,13 +1850,6 @@ Diplôme
 1 Pour obtenir le DChDAl, le candidat doit apporter la preuve qu’il remplit les
 
 conditions préalables.
-
-24
-
-Exécution de la législation sur les denrées alimentaires. O
-
-817.042
-
 2 Il est tenu de remettre à l’OSAV tous les documents pertinents et notamment un
 
 curriculum vitæ présentant sa formation et son parcours professionnel.
@@ -1874,13 +1887,19 @@ statuer sur la reconnaissance de formations nationales ou étrangères équivale
 2 Le responsable de la division Denrées alimentaires et nutrition de l’OSAV préside
 
 la CE-DChDAl.
+
+25
+
+817.042
 Art. 68
+
+Denrées alimentaires et objets usuels
 
 Indemnisation
 
 L’indemnisation des membres de la CE-DChDAl est fixée aux art. 8l à 8t de
 l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration (OLOGA)30.
+l’administration (OLOGA)31.
 Art. 69
 
 Secrétariat
@@ -1904,15 +1923,6 @@ les titulaires du diplôme fédéral d’inspecteur des denrées alimentaires
 ce poste.
 
 2 Toute personne souhaitant obtenir le DIDAl doit remplir les conditions suivantes:
-30
-
-RS 172.010.1
-
-25
-
-817.042
-
-Denrées alimentaires et objets usuels
 
 a.
 
@@ -1956,6 +1966,17 @@ Formation théorique
 titulaire d’un diplôme ou d’une attestation délivrée par une haute école ou qu’elle a
 suivi la formation commune dispensée par la Confédération et les cantons dans les
 disciplines suivantes:
+
+31
+
+26
+
+RS 172.010.1
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
 a.
 
 technologie des denrées alimentaires;
@@ -1999,8 +2020,6 @@ assurance-qualité.
 
 3 Elle doit prouver:
 
-26
-
 a.
 
 qu’elle a assisté à au moins 225 leçons;
@@ -2009,11 +2028,7 @@ b.
 
 qu’elle a suivi au moins 20 leçons dans chacune de ces disciplines.
 
-Exécution de la législation sur les denrées alimentaires. O
-
 Art. 73
-
-817.042
 
 Formation pratique
 
@@ -2070,7 +2085,12 @@ e.
 
 appréciation de l’étiquetage et de la publicité relative aux denrées alimentaires et aux objets usuels;
 
+27
+
+817.042
 f.
+
+Denrées alimentaires et objets usuels
 
 appréciation des projets de construction des établissements du secteur alimentaire.
 
@@ -2113,12 +2133,7 @@ heures.
 
 3 Les émoluments perçus pour l’examen sont calculés selon l’annexe 6, ch. 3.2.
 
-27
-
-817.042
 Art. 75
-
-Denrées alimentaires et objets usuels
 
 Inscription et admission à l’examen de diplôme
 
@@ -2145,12 +2160,36 @@ Appréciation
 
 1 La prestation du candidat est appréciée selon le barème suivant:
 
-6 = très bien
-5 = bien
-4 = suffisant
-3 = insuffisant
-2 = mauvais
-1 = très mauvais
+28
+
+6
+
+= très bien
+
+5
+
+= bien
+
+4
+
+= suffisant
+
+3
+
+= insuffisant
+
+2
+
+= mauvais
+
+1
+
+= très mauvais
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
 2 Les demi-notes sont admises.
 
 Art. 77
@@ -2190,13 +2229,7 @@ Comportement déloyal
 recouru à des moyens illicites lors de celui-ci.
 2 Celui qui est exclu provisoirement est considéré avoir échoué à l’examen.
 
-28
-
-Exécution de la législation sur les denrées alimentaires. O
-
 Art. 79
-
-817.042
 
 Répétition
 
@@ -2229,6 +2262,11 @@ préparer les examens et en définir les épreuves;
 b.
 
 faire passer les examens et faire appel à des experts si elle le souhaite;
+29
+
+817.042
+
+Denrées alimentaires et objets usuels
 
 c.
 
@@ -2247,22 +2285,12 @@ Art. 82
 Indemnisation
 
 L’indemnisation des membres de la CE-DIDAl est régie par les art. 8l à 8t
-OLOGA31.
+OLOGA32.
 Art. 83
 
 Secrétariat
 
 L’OSAV assure le secrétariat de la CE-DIDAl.
-
-31
-
-RS 172.010.1
-
-29
-
-817.042
-
-Denrées alimentaires et objets usuels
 
 Chapitre 5
 Section 1
@@ -2313,9 +2341,17 @@ Formation
 1 La formation de contrôleur des denrées alimentaires a une durée minimale de trois
 
 mois. Elle est dirigée par le chimiste cantonal compétent.
-2 Elle comporte les matières suivantes:
+32
 
 30
+
+RS 172.010.1
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
+2 Elle comporte les matières suivantes:
 
 a.
 
@@ -2358,14 +2394,12 @@ j.
 connaissances des principales méthodes d’analyse utilisées par l’autorité
 dispensant la formation;
 
-Exécution de la législation sur les denrées alimentaires. O
-
 k.
-Art. 87
-
-817.042
 
 formation au service externe.
+
+Art. 87
+
 Partie théorique de l’examen de diplôme
 
 1 La partie théorique de l’examen de diplôme est organisée par la CE-DCDAl.
@@ -2402,6 +2436,11 @@ b.
 
 les documents attestant de sa formation préalable et de sa formation au sens
 des art. 85 et 86.
+31
+
+817.042
+
+Denrées alimentaires et objets usuels
 
 3 La CE-DCDAl décide de l’admission à l’examen.
 4 Les émoluments fixés à l’annexe 6, ch. 3.3 doivent être acquittés avant l’examen.
@@ -2432,12 +2471,6 @@ ou supérieures à 4,0, et
 b.
 
 si aucune note n’est inférieure à 3.
-
-31
-
-817.042
-
-Denrées alimentaires et objets usuels
 
 6 La CE-DCDAl communique les résultats au candidat par écrit, sous forme de
 
@@ -2474,6 +2507,12 @@ diplôme dès que la formation au sens de l’art. 86 a été achevée.
 
 ch. 3.3.
 
+32
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
 Section 2
 Commission d’examen pour le diplôme de contrôleur
 des denrées alimentaires
@@ -2482,8 +2521,6 @@ Art. 94
 Tâches et compétences
 
 1 La CE-DCDAl a notamment les tâches et compétences suivantes:
-
-32
 
 a.
 
@@ -2512,11 +2549,7 @@ f.
 vérifier sur la base des documents remis par le candidat que celui-ci remplit
 les conditions définies aux art. 85 et 86;
 
-Exécution de la législation sur les denrées alimentaires. O
-
 g.
-
-817.042
 
 statuer sur la reconnaissance de formations nationales ou étrangères équivalentes.
 
@@ -2528,7 +2561,7 @@ Art. 95
 Indemnisation
 
 L’indemnisation des membres de la CE-DCDAl est régie par les art. 8l à 8t
-OLOGA32.
+OLOGA33.
 Art. 96
 
 Secrétariat
@@ -2549,6 +2582,17 @@ Traitement et nature des données personnelles
 
 visés aux art. 55 et 60 LDAl sont autorisés à traiter les données personnelles nécessaires à l’accomplissement des tâches qui leur incombent en vertu de la législation
 sur les denrées alimentaires et les objets usuels.
+
+33
+
+RS 172.010.1
+
+33
+
+817.042
+
+Denrées alimentaires et objets usuels
+
 2 Les autorités cantonales d’exécution traitent les données personnelles:
 
 a.
@@ -2579,17 +2623,6 @@ Forme du traitement
 1 Les données personnelles sont contenues dans des fichiers sécurisés. Lorsqu’il
 
 s’agit de fichiers informatisés, des droits d’accès individuels sont octroyés.
-
-32
-
-RS 172.010.1
-
-33
-
-817.042
-
-Denrées alimentaires et objets usuels
-
 2 Les
 
 données personnelles sont anonymisées, dans la mesure où cette action
@@ -2619,7 +2652,14 @@ un système d’information prédéfini par l’OSAV.
 4 Lorsqu’un document contient plusieurs données personnelles, celles qui ne sont
 
 pas indispensables au destinataire sont supprimées ou rendues illisibles.
+
+34
+
+Exécution de la législation sur les denrées alimentaires. O
+
 Art. 100
+
+817.042
 
 Echange de données entre les cantons
 
@@ -2652,14 +2692,7 @@ objets usuels.
 3 Dans un but de coordination de l’exécution du droit alimentaire, les autorités
 
 cantonales d’exécution déclarent à l’Office fédéral de l’agriculture les cas de tromperie concernant les produits visés aux art. 14 à 16b de la loi du 29 avril 1998 sur
-
-34
-
-Exécution de la législation sur les denrées alimentaires. O
-
-817.042
-
-l’agriculture (LAgr)33 et les désignations de produits agricoles protégées par un
+l’agriculture (LAgr)34 et les désignations de produits agricoles protégées par un
 traité international ratifié par la Suisse.
 4 L’OSAV règle les exigences précises que les données doivent satisfaire et les
 
@@ -2693,6 +2726,16 @@ Dans le cadre des procédures de contrôle, de certification, de contrôle de ce
 de la délégation de tâches conformément à l’art. 55 LDAl, les autorités fédérales, les
 autorités cantonales d’exécution et les tiers échangent, dans un but de coordination
 de l’exécution du droit alimentaire, des données personnelles:
+34
+
+RS 910.1
+
+35
+
+817.042
+
+Denrées alimentaires et objets usuels
+
 a.
 
 lorsqu’elles constatent ou ont des raisons de supposer qu’un produit n’est
@@ -2708,7 +2751,7 @@ les objets usuels.
 c.
 
 lorsqu’elles constatent qu’une désignation au sens des art. 14 à 16a et 63
-LAgr34 ou qu’une désignation de produits agricoles protégée par un traité
+LAgr35 ou qu’une désignation de produits agricoles protégée par un traité
 international ratifié par la Suisse ne répond pas aux exigences des ordonnances correspondantes ou du traité international concerné.
 
 Art. 104
@@ -2722,20 +2765,7 @@ les données personnelles pendant cinq ans au moins à compter de leur collecte.
 
 nécessaires à l’accomplissement des tâches légales. Dans tous les cas, elles sont
 détruites ou anonymisées au plus tard 30 ans après leur collecte.
-
-33
-34
-
-RS 910.1
-RS 910.1
-
-35
-
-817.042
-
-Denrées alimentaires et objets usuels
-
-3 La loi fédérale du 26 juin 1998 sur l’archivage35 et les législations cantonales en la
+3 La loi fédérale du 26 juin 1998 sur l’archivage36 et les législations cantonales en la
 matière demeurent réservées.
 
 Section 2
@@ -2776,6 +2806,19 @@ Forme du traitement et de l’échange de données
 1 Les autorités fédérales, les autorités cantonales d’exécution et les tiers transmettent
 
 leurs données conformément aux directives de l’OSAV.
+
+35
+36
+
+36
+
+RS 910.1
+RS 152.1
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
 2 Les données sont échangées sur tout support approprié permettant de garantir leur
 
 sécurité.
@@ -2804,16 +2847,6 @@ Régime des émoluments
 
 décision ou une prestation auprès d’une autorité fédérale. Les débours sont calculés
 à part.
-35
-
-36
-
-RS 152.1
-
-Exécution de la législation sur les denrées alimentaires. O
-
-817.042
-
 2 Les autorités fédérales ne perçoivent des émoluments pour les contrôles officiels
 que s’ils ont donné lieu à contestation.
 3 Lorsqu’elles sollicitent des prestations en leur propre faveur, les autorités fédé-
@@ -2822,7 +2855,7 @@ rales, les autorités cantonales et les autorités communales sont exonérées d
 émolument dans la mesure où elles accordent la réciprocité.
 4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
 
-ments36 s’appliquent pour autant que la présente ordonnance n’en dispose autrement.
+ments37 s’appliquent pour autant que la présente ordonnance n’en dispose autrement.
 Art. 109
 
 Calcul des émoluments
@@ -2841,7 +2874,17 @@ Les travaux de moins d’une heure ne sont pas facturés.
 
 males de travail peuvent donner lieu à des suppléments jusqu’à concurrence de 50 %
 de l’émolument ordinaire.
+
+37
+
+RS 172.041.1
+
+37
+
+817.042
 Art. 110
+
+Denrées alimentaires et objets usuels
 
 Emoluments pour des contrôles particuliers
 
@@ -2857,10 +2900,10 @@ Art. 111
 Débours
 
 Sont réputés débours les frais supplémentaires afférant à un contrôle ou à une prestation donnés; outre les frais visés à l’art. 6, al. 2, de l’ordonnance générale du 8
-septembre 2004 sur les émoluments37, il s’agit notamment:
+septembre 2004 sur les émoluments38, il s’agit notamment:
 a.
 
-des indemnités au sens des art. 8l à 8t OLOGA38;
+des indemnités au sens des art. 8l à 8t OLOGA39;
 
 b.
 
@@ -2874,21 +2917,7 @@ Encaissement
 Les émoluments jusqu’à concurrence de 200 francs peuvent être perçus d’avance ou
 contre remboursement.
 
-36
-37
-38
-
-RS 172.041.1
-RS 172.041.1
-RS 172.010.1
-
-37
-
-817.042
-
 Chapitre 2
-
-Denrées alimentaires et objets usuels
 
 Emoluments perçus par les cantons
 
@@ -2916,12 +2945,27 @@ requis et du matériel utilisé.
 sur des faits de peu de gravité.
 4 Les cantons perçoivent des émoluments pour le contrôle officiel des ateliers de
 
-découpe qui nécessitent une autorisation en vertu de l’art. 21 ODAlOUs39. Ces
+découpe qui nécessitent une autorisation en vertu de l’art. 21 ODAlOUs40. Ces
 émoluments sont calculés selon le principe de l’al. 2.
 5 Les prestations spéciales et autres contrôles qui sont effectués sur demande et qui
 
 occasionnent un surcroît de travail dépassant le cadre des contrôles ordinaires font
 l’objet d’émoluments calculés selon le principe de l’al. 2.
+
+38
+39
+40
+
+38
+
+RS 172.041.1
+RS 172.010.1
+RS 817.02
+
+Exécution de la législation sur les denrées alimentaires. O
+
+817.042
+
 6 Le tarif horaire est régi par le droit cantonal.
 7 Les débours peuvent être facturés à part.
 
@@ -2947,14 +2991,6 @@ techniques ainsi que des législations des principaux partenaires commerciaux de
 Suisse.
 2 Il peut fixer des dispositions transitoires.
 
-39
-
-38
-
-RS 817.02
-
-Exécution de la législation sur les denrées alimentaires. O
-
 Titre 10
 
 Dispositions finales
@@ -2963,35 +2999,37 @@ Art. 116
 
 Abrogation d’autres actes
 
-817.042
-
 Sont abrogées:
 1.
 
-l’ordonnance du 9 novembre 2011 sur la formation et l’examen des personnes chargées de l’exécution de la législation sur les denrées alimentaires40;
+l’ordonnance du 9 novembre 2011 sur la formation et l’examen des personnes chargées de l’exécution de la législation sur les denrées alimentaires41;
 
 2.
 
 l’ordonnance du DFI du 23 novembre 2005 sur l’exécution de la législation
-sur les denrées alimentaires41.
+sur les denrées alimentaires42.
 
-Art. 117
+Art. 11743
 
 Dispositions transitoires
 
-Un délai transitoire d’un an à compter de l’entrée en vigueur de la présente ordonnance est prévu pour la mise en œuvre des art. 32 à 38.
+Un délai transitoire de trois ans à compter de l’entrée en vigueur de la présente
+ordonnance est prévu pour la mise en œuvre des art. 32 à 38.
 Art. 118
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2017.
 
-40
 41
+42
+43
 
 [RO 2011 5273, 2015 4249]
 [RO 2005 6555, 2006 5151, 2008 1181, 2010 4783, 2011 5657, 2012 4855, 2014 1691
 annexe 3 ch. II 5]
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018
+(RO 2018 1251).
 
 39
 
@@ -3116,6 +3154,13 @@ ex 0710.80
 
 Egypte (EG)
 
+résidus de
+pesticides
+résidus de
+pesticides
+
+10
+
 40
 
 0709.30
@@ -3128,14 +3173,8 @@ ex 0710.80
 
 Egypte (EG)
 
-résidus de
-pesticides
-résidus de
-pesticides
-
 20
 
-10
 10
 
 817.042
@@ -3264,6 +3303,8 @@ aflatoxines
 
 50
 
+ex 0709.60
+
 Thaïlande (TH)
 
 résidus de
@@ -3309,8 +3350,6 @@ réfrigérés ou congelés)
 Aubergines/melenzane
 (fraîches, réfrigérées
 ou congelées)
-
-ex 0709.60
 
 ex 0708. 20 Thaïlande
 ex 0710.22
@@ -3727,8 +3766,6 @@ Brésil (BR)
 
 10
 
-0904.21
-
 Inde (IN)
 
 20
@@ -3759,6 +3796,7 @@ Noix muscade (Myristica fragrans)
 
 46
 
+0904.21
 ex 0904.22
 0904.21
 0908.11
@@ -3830,7 +3868,7 @@ sont:
 2.1
 
 les directives de l’OSAV ou les protocoles internationalement reconnus
-(par ex. ISO 5725, 1994 «Exactitude (jutesse et fidélité) des résultats et méthodes de mesure – partie 1: Principes généraux et définitions»42 ou le protocole harmonisé de l’UICPA43)
+(par ex. ISO 5725, 1994 «Exactitude (jutesse et fidélité) des résultats et méthodes de mesure – partie 1: Principes généraux et définitions»44 ou le protocole harmonisé de l’UICPA45)
 
 2.2
 
@@ -3842,12 +3880,14 @@ ces critères
 les résultats des essais de validation et de comparaison doivent être publiés
 ou mis librement à disposition
 
-42
-43
+44
 
-Les normes mentionnées peuvent être consultées et obtenues auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
-Union internationale de chimie pure et appliquée ( International Union of Pure and
+45
+
+La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
+Union internationale de chimie pure et appliquée (International Union of Pure and
 Applied Chemistry, IUPAC). Ce document n’est disponible qu’en anglais sur
 www.iupac.org.
 
@@ -3880,7 +3920,7 @@ Laboratoire pour le contrôle des biotoxines marines
 
 Laboratoire pour le contrôle des contaminations bactériologiques et virales
 des mollusques bivalves et des contaminations virales des autres denrées
-alimentaires
+alimentaires46
 
 5.
 
@@ -3916,13 +3956,27 @@ alimentaires
 17. Laboratoire pour les méthodes de détection de monorésidus de pesticides
 18. Laboratoire pour les éléments chimiques
 19. Laboratoire pour les mycotoxines
-20. Laboratoire pour les hydrocarbures aromatiques polycycliques
-21. Laboratoire pour les dioxines et les polychlorobiphényles
+
+46
+
 48
+
+Depuis 1er janvier 2019: Laboratoire de référence pour les virus d'origine alimentaire
+
+Exécution de la législation sur les denrées alimentaires. O
 
 817.042
 
-Exécution de la législation sur les denrées alimentaires. O
+Domaine
+
+20. Laboratoire pour les hydrocarbures aromatiques polycycliques
+21. Laboratoire pour les dioxines et les polychlorobiphényles
+
+49
+
+817.042
+
+Denrées alimentaires et objets usuels
 
 Annexe 6
 (art. 66, al. 3, 74, al. 3, 75, al. 4, 80, al. 3, 87, al. 4, 89, al. 4, 93, al. 4, et
@@ -3957,7 +4011,7 @@ Francs
 2.1
 
 Autorisations selon les art. 17, 29, 31, 35, 38 et 50
-ODAlOUs44
+ODAlOUs47
 
 200–50 000
 
@@ -3999,20 +4053,20 @@ Délivrance du diplôme
 3.3.1
 3.3.2
 
-44
+47
+
+50
+
+RS 817.02
 
 50
 
 100
 50
 
-RS 817.02
-
-49
-
 817.042
 
-Denrées alimentaires et objets usuels
+Exécution de la législation sur les denrées alimentaires. O
 
 Annexe 7
 (art. 99, al. 1)
@@ -4088,4 +4142,10 @@ les dates et rapports d’inspection
 
 la nature de la contestation et la base légale concernée
 
-50
+51
+
+817.042
+
+52
+
+Denrées alimentaires et objets usuels
