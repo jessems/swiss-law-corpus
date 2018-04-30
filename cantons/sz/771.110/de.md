@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "771.110"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83765/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/83770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16962"
 format: "pdf"
 ---
@@ -22,6 +22,7 @@ in Ausführung von Art. 22 des Bundesgesetzes über die Fischerei (BGF) vom
 1965, 3 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §14
 
@@ -68,8 +69,7 @@ a) die das 14. Altersjahr vollendet haben;
 b) die nach § 7 über ausreichende Kenntnisse über Fische und Krebse und die
 tierschutzgerechte Ausübung der Fischerei verfügen;
 c) gegen die keine Verweigerungsgründe vorliegen.
-
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
@@ -78,7 +78,6 @@ SRSZ 1.1.2015
 
 b) Jugendfischereipatente
 
-1
 Jugendfischereipatente für die Patentarten nach § 3 Abs. 1 Bst. a, b oder c
 werden an Jugendliche erteilt:
 a) die zwischen dem vollendeten 10. und 14. Altersjahr sind;
@@ -89,6 +88,7 @@ c) gegen die keine Verweigerungsgründe vorliegen.
 Das Jugendfischereipatent berechtigt zur Seefischerei vom Ufer aus. Vom Boot
 aus oder in Bächen darf die Patentinhaberin oder der Patentinhaber nur unter
 Aufsicht und Verantwortung einer Inhaberin oder eines Inhabers eines ordentlichen Patentes fischen.
+1
 
 §6
 
@@ -179,6 +179,7 @@ können befristete Ausnahmen bewilligt werden.
 6. Patentgebühren
 a) Grundsatz
 
+1
 Der Regierungsrat legt die Gebühren für Fischereipatente und Gästekarten
 innerhalb der Bandbreiten nach §§ 14 bis 16 fest.
 2
@@ -191,9 +192,8 @@ Gebühr.
 4
 Die Gebühreneinnahmen haben die Aufwendungen des Kantons für die Fischereiaufsicht, das Patentwesen sowie die Bewirtschaftung der Patentgewässer zu
 decken.
-1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 3
 
@@ -229,11 +229,13 @@ d) Berufsfischerei
 
 Für die Berufsfischerei werden folgende Gebühren pro Jahr erhoben:
 Grundgebühr
-Fr. 170.- bis Fr. 260.Fr. 120.- bis Fr. 190.1 Satz Grundnetze
-1 Satz Schwebnetze
+Fr. 170.- bis Fr. 260.1 Satz Grundnetze
+Fr. 120.- bis Fr. 190.1 Satz Schwebnetze
 Fr. 240.- bis Fr. 450.Ankersatz
 Fr. 80.- bis Fr. 130.Landgarn
-Fr. 90.- bis Fr. 150.III. Pachtfischerei
+Fr. 90.- bis Fr. 150.-
+
+III. Pachtfischerei
 § 17
 
 Pachtverträge
@@ -279,7 +281,7 @@ zu behandeln und zu töten.
 Bei der Ausübung der Fischerei dürfen weder Menschen noch Sachwerte geschädigt oder gefährdet werden. Auf die Umwelt ist Rücksicht zu nehmen.
 1
 
-§ 20
+§ 20 6
 
 Schutzbestimmungen und Gerätschaften
 
@@ -293,7 +295,9 @@ e) die maximale Fangzahl pro Tag für Edelfische;
 f) die Anordnung von Fischereiverboten für bestimmte Gewässer, Zeiten oder
 Fischarten;
 g) die Einschränkung von sportlichen Betätigungen, wenn dies zum Schutz der
-Fische, Krebse und Fischnährtiere sowie deren Lebensräume erforderlich ist.
+Fische, Krebse und Fischnährtiere sowie deren Lebensräume erforderlich ist;
+h) die Führung der Fangstatistik.
+
 V. Förderung der Fischerei
 § 21
 
@@ -302,6 +306,12 @@ a) Grundsatz
 
 Der Kanton sorgt dafür, dass die Lebensräume von Fischen, Krebsen und
 Fischnährtieren erhalten und nach Möglichkeit verbessert werden.
+
+SRSZ 1.2.2019
+
+5
+
+771.110
 § 22
 
 b) Kantonsbeiträge
@@ -309,28 +319,20 @@ b) Kantonsbeiträge
 Der Kantonsrat kann im Rahmen des Voranschlages Beiträge an Massnahmen
 zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur lokalen
 Wiederherstellung oder Verbesserung ihrer Lebensräume gewähren.
-
-1
-
-SRSZ 1.1.2015
-
-5
-
-771.110
+2
 Die Beitragsgewährung setzt voraus, dass:
 a) ein erheblicher fischereilicher Nutzen resultiert,
 b) Laichgebiete und Lebensräume geschaffen, zugänglich gemacht oder vernetzt werden,
 c) die Artenvielfalt erhöht wird oder
 d) bedrohte Arten gefördert werden.
-
-2
+1
 
 § 23
 
 c) Technische Eingriffe in Gewässer
 
 Technische Eingriffe in Gewässer (Art. 8 ff. BGF) erfordern eine Stellungnahme
-der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz. 6
+der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz. 7
 § 24
 
 2. Bewirtschaftung
@@ -370,15 +372,16 @@ einer eigenen Fischzucht ermächtigen.
 Das zuständige Amt kann Dienstleistungen Dritter beiziehen.
 1
 
+6
+
+771.110
 § 27
 
 3. Information und Beratung
 
 Das zuständige Amt sorgt für die Information und Beratung der Behörden sowie
 für die Information der Bevölkerung über die Pflanzen- und Tierwelt der Gewässer.
-6
 
-771.110
 VI. Organisation
 § 28
 
@@ -425,22 +428,22 @@ in der Kommission.
 1
 2
 
+SRSZ 1.2.2019
+
+7
+
+771.110
 VII. Verfahren und Rechtsschutz
 § 31
 
 1. Verwaltungsverfahren
 
-Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz. 7
+Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz. 8
 2
 Abweichende Bestimmungen dieses Gesetzes und des Bundesrechts bleiben
 vorbehalten.
 1
 
-SRSZ 1.1.2015
-
-7
-
-771.110
 § 32
 
 2. Verwaltungsmassnahmen und polizeiliche Befugnisse
@@ -463,7 +466,7 @@ sicherzustellen;
 1
 
 VIII. Straf-, Übergangs- und Schlussbestimmungen
-§ 33
+§ 33 9
 
 1. Strafbestimmungen
 a) Strafbare Widerhandlungen
@@ -480,25 +483,29 @@ g) ohne Ermächtigung des zuständigen Amtes Sonderfänge durchführt;
 h) die Fangstatistik nicht oder unzureichend führt;
 i) die Begehung eines Privatgrundstückes entlang der Wasserlinie zur Ausübung der Fischerei verhindert.
 j) die Kontrolle durch die Fischereiaufsichtsorgane behindert;
+
+1
+
+8
+
+771.110
 k) zum Schutz der Fische, Krebse und Fischnährtiere sowie deren Lebensräume
 angeordnete Einschränkungen von sportlichen Aktivitäten missachtet.
+l) bei der Fischereiausübung das Fischereipatent oder die Gästekarte nicht
+mitführt;
+m) die maximalen Tagesfangzahlen missachtet.
 2
 Versuch und Gehilfenschaft sind strafbar.
 3
 Die mit der Fischereiaufsicht betrauten Mitarbeiterinnen und Mitarbeiter des
 zuständigen Amtes zeigen Widerhandlungen bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung
 gelangt.
-1
-
 § 34
 
 b) Mitteilungspflicht
 
 Alle richterlichen Verfügungen und Urteile, die Widerhandlungen gegen die
 Fischereigesetzgebung betreffen, sind dem zuständigen Amt zuzustellen.
-8
-
-771.110
 § 35
 
 2. Übergangsbestimmung
@@ -510,8 +517,8 @@ Sachkundenachweis nach § 7 befreit.
 
 3. Aufhebung bisherigen Rechts
 
-Die Kantonale Fischereiverordnung vom 9. September 1976 8 wird aufgehoben.
-§ 37 9
+Die Kantonale Fischereiverordnung vom 9. September 1976 10 wird aufgehoben.
+§ 37 11
 
 4. Referendum, Publikation, Inkrafttreten
 
@@ -520,14 +527,15 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 10
+des Inkrafttretens. 12
 1
 
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 22-62 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung,
-GS 23-80as) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
+GS 23-80as), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97)
+und vom 25. Mai 2016 (JWG, GS 24-72c).
 2
 SR 923.0.
 3
@@ -537,19 +545,28 @@ Fassung vom 25. September 2013.
 5
 Abs. 1 in der Fassung vom 25. September 2013.
 6
-SRSZ 400.100.
+Bst. g in der Fassung vom und Bst. h neu eingefügt am 25. Mai 2016.
 7
-SRSZ 234.110.
+SRSZ 400.100.
 8
-GS 16-789.
+SRSZ 234.110.
 9
+Abs. 1 Bst. l und m neu eingefügt am 25. Mai 2016.
+10
+GS 16-789.
+
+SRSZ 1.2.2019
+
+9
+
+771.110
+11
+
 Abs. 1 und 2 in der Fassung vom 25. September 2013, Überschrift in der Fassung vom 17.
 Dezember 2013.
-10
+12
 1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014
-(Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
-getreten.
+(Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25.
+Mai 2016 am 1. Mai 2018 (Abl 2018 689) in Kraft getreten.
 
-SRSZ 1.1.2015
-
-9
+10
