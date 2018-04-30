@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/176397/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/176398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -481,6 +481,7 @@ Art. 69 Direction de la fondation (5)
 1 La fondation (5) est gérée par un organe tripartite formé de personnes représentant l’Etat, les associations professionnelles d’employeurs et d'employeuses ainsi que de travailleurs et
 de travailleuses.
 2 Un règlement fixe les conditions de constitution et de fonctionnement de cet organe.
+3 Les articles 10 à 12, 14 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables. (18)
 Art. 70 Conditions de prise en charge des mesures
 1 La direction de la fondation (5) reçoit les demandes en vue des participations financières prévues à l’article 60, alinéa 2.
 2 L’unanimité des parties est requise pour l’acceptation par la direction de la fondation (5) des requêtes présentées.
@@ -512,8 +513,8 @@ prendre toutes les mesures facilitant leur qualification;
 j) de développer des projets dans le domaine de la formation, après consultation du conseil interprofessionnel pour la formation.
 Art. 74 Conseil interprofessionnel pour la formation (CIF)
 1 Il est institué un conseil interprofessionnel pour la formation, organe consultatif, chargé de donner des avis sur toutes les questions d’orientation, de formation professionnelle et de
-formation continue des adultes.
 
+formation continue des adultes.
 2 Les compétences du conseil interprofessionnel pour la formation s’étendent à l’ensemble des professions et des filières de formation régies par la loi fédérale ainsi que par la
 présente loi.
 3 Le conseil interprofessionnel pour la formation est composé de 30 membres et d’un nombre égal de suppléants et de suppléantes nommés par le Conseil d’Etat, soit : (16)
@@ -598,8 +599,8 @@ différends de droit civil entre un employeur ou une employeuse et une personne 
 
 Chapitre II Dispositions pénales et disciplinaires
 Art. 85 Infractions à la loi et abus de titres
-1 Est puni de l’amende quiconque :
 
+1 Est puni de l’amende quiconque :
 a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’office;
 b) forme des personnes sans avoir conclu un contrat d’apprentissage, sans avoir soumis le contrat d’apprentissage à l’approbation de l’office ou en le lui soumettant tardivement;
 c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
@@ -669,6 +670,7 @@ L sur la formation professionnelle
 27.08.2015
 15.10.2015
 24.02.2017
+22.09.2017
 
 01.01.2011
 01.01.2011
@@ -678,6 +680,7 @@ L sur la formation professionnelle
 01.09.2013
 19.12.2015
 01.05.2017
+01.05.2018
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -700,3 +703,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 15. n.t. : 71A
 16. n.t. : 74/3 phr. 1, 75/1, 75/2
 17. n. : (d. : 17/4 >> 17/6) 17/4, 17/5; n.t. : 18
+18. n. : 69/3
