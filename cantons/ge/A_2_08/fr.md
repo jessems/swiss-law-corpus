@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/175055/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/175056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Art. 3 (2) Champ d’application
 1 La présente loi s’applique aux institutions publiques suivantes (ci-après : institutions publiques), sous réserve des alinéas 3 et 5 :
 a) les pouvoirs exécutif, législatif et judiciaire cantonaux, ainsi que leurs administrations et les commissions qui en dépendent;
 b) les communes, ainsi que leurs administrations et les commissions qui en dépendent;
-c) les établissements et corporations de droit public cantonaux et communaux, ainsi que leurs administrations et les commissions qui en dépendent;
+c) les institutions, établissements et corporations de droit public cantonaux et communaux, ainsi que leurs administrations et les commissions qui en dépendent; (13)
 d) les groupements formés d’institutions visées aux lettres a à c.
 2 Elle s’applique également, sous réserve des alinéas 4 et 5 :
 a) aux personnes morales et autres organismes de droit privé sur lesquels une ou plusieurs des institutions visées à l’alinéa 1 exercent une maîtrise effective par le biais,
@@ -95,8 +95,8 @@ pour autant qu’aucune loi ne le lui interdise et qu’un intérêt prépondér
 Art. 7 (2) Huis clos
 1 Lorsque les séances d’une institution ont lieu à huis clos, les délibérations et votes doivent rester secrets, sauf disposition légale contraire.
 2 Une institution peut décider de cas en cas d’admettre la présence de tierces personnes à des séances à huis clos lorsqu’une loi le lui permet et qu’un intérêt prépondérant le justifie.
-Elle assortit cette décision des charges nécessaires à la sauvegarde des intérêts justifiant le huis clos.
 
+Elle assortit cette décision des charges nécessaires à la sauvegarde des intérêts justifiant le huis clos.
 3 Dans la mesure où un intérêt public ou privé prépondérant le justifie, les décisions prises à huis clos font l’objet d’une information adéquate respectueuse des intérêts justifiant le huis
 clos.
 
@@ -174,8 +174,8 @@ requiert impérativement, en veillant au respect des intérêts légitimes des p
 légitimes des parties.
 4 Les arrêts et décisions définitifs et exécutoires des juridictions de jugement, du conseil supérieur de la magistrature et des autres autorités judiciaires doivent être accessibles au
 public auprès d’un service central dépendant du pouvoir judiciaire ou du greffe des institutions dont ils émanent, dans une version ne permettant pas de connaître les données
-personnelles des parties et des tiers qui y sont mentionnés. Le caviardage de ces données n’est pas nécessaire s’il ne répond, dans l’immédiat ou à terme, à aucun intérêt digne de
 
+personnelles des parties et des tiers qui y sont mentionnés. Le caviardage de ces données n’est pas nécessaire s’il ne répond, dans l’immédiat ou à terme, à aucun intérêt digne de
 protection.
 5 Les arrêts et décisions des juridictions de jugement, du conseil supérieur de la magistrature et des autres autorités judiciaires sont publiés sous une forme appropriée respectueuse
 des intérêts légitimes des parties, si et dans la mesure où la discussion et le développement de la jurisprudence le requièrent.
@@ -261,7 +261,6 @@ régi par la loi sur les archives publiques, du 1 er décembre 2000.(2)
 3 L’alinéa 2 s’applique également aux documents archivés avant l’entrée en vigueur de la présente loi.
 
 Chapitre IV(2) Médiation
-
 Art. 30(2) Procédure de médiation ou de préavis
 1 Le préposé cantonal est saisi par une requête écrite de médiation sommairement motivée, à l’initiative :
 a) d’un requérant dont la demande d’accès à un document n’est pas satisfaite;
@@ -340,9 +339,9 @@ Art. 39(2) Communication
 A une autre institution publique soumise à la loi
 
 1 Sans préjudice, le cas échéant, de son devoir de renseigner les instances hiérarchiques supérieures dont elle dépend, une institution publique ne peut communiquer des données
+
 personnelles en son sein ou à une autre institution publique que si, cumulativement :
 a) l’institution requérante démontre que le traitement qu’elle entend faire des données sollicitées satisfait aux exigences prévues aux articles 35 à 38;
-
 b) la communication des données considérées n’est pas contraire à une loi ou un règlement.
 2 L'organe requis est tenu de s’assurer du respect des conditions posées à l’alinéa 1 et, une fois la communication effectuée, d’en informer le responsable sous la surveillance duquel il
 est placé, à moins que le droit de procéder à cette communication ne résulte déjà explicitement d’une loi ou d’un règlement.
@@ -433,8 +432,8 @@ b) sur demande, les informations relatives au fichier considéré contenues dans
 3 La satisfaction d’une demande impliquant un travail disproportionné peut être subordonnée au paiement préalable d’un émolument.
 Art. 45(2) Modalités
 La communication de ces données et informations doit être faite sous une forme intelligible et, en règle générale, par écrit et gratuitement.
-Art. 46(2) Restrictions
 
+Art. 46(2) Restrictions
 1 L’accès aux données personnelles ne peut être refusé que si un intérêt public ou privé prépondérant le justifie, en particulier lorsque :
 a) il rendrait inopérantes les restrictions au droit d’accès à des dossiers qu’apportent les lois régissant les procédures judiciaires et administratives;
 b) la protection de données personnelles sensibles de tiers l’exige impérativement;
@@ -522,8 +521,8 @@ consignent dans un procès-verbal les interventions qu'ils sont amenés à effec
 Chapitre II(2) Préposé cantonal à la protection des données et à la transparence
 Art. 52(2) Coordination
 Afin de garantir une application coordonnée des principes applicables en matière d’information relative aux activités des institutions et de ceux régissant la protection des données
-personnelles, il est institué la fonction de préposé cantonal à la protection des données et à la transparence.
 
+personnelles, il est institué la fonction de préposé cantonal à la protection des données et à la transparence.
 Art. 53(8) Désignation
 1 Le Grand Conseil élit pour 5 ans, sur proposition du Conseil d’Etat, un préposé cantonal à la protection des données et à la transparence ainsi qu’un préposé adjoint. Ils sont
 immédiatement rééligibles.
@@ -615,13 +614,13 @@ Art. 58(2) Composition et fonctionnement
 1 La commission consultative en matière de protection des données, de transparence et d’archives publiques est composée de 12 membres :
 a) le Grand Conseil élit un membre par parti représenté en son sein;
 b) les autres membres sont nommés par le Conseil d’Etat pour leurs compétences en matière de protection des données, de transparence ou d’archives.
-2 Les membres de la commission consultative sont désignés pour 4 ans au début de chaque législature. Ils sont rééligibles deux fois.
+2 Les membres de la commission consultative sont rééligibles deux fois. (13)
 3 La commission consultative désigne son président en son sein.
 4 Elle délibère valablement en présence d’au moins 8 de ses membres.
 5 Le préposé cantonal et l'archiviste d’Etat assistent de droit aux séances de la commission consultative, au sein de laquelle ils disposent tous deux d’une voix consultative.
 6 Le secrétariat de la commission consultative est assuré par celui du préposé cantonal.
-Art. 59(2) Attributions
 
+Art. 59(2) Attributions
 La commission consultative a pour attributions :
 a) sur requête des instances visées à l’article 50, alinéa 2, d’étudier et donner son avis sur tout objet touchant aux domaines de la protection des données, de la transparence et
 de l’archivage;
@@ -706,8 +705,8 @@ d'investissement de 26 350 000 F pour le développement de l'administration en l
 a) l’exigence de tâches « légales », en application de l’article 35, alinéa 1 in fine;
 b) le caractère « nécessaire » du traitement en vue de l’accomplissement des tâches légales, au sens des articles 35, alinéas 1 et 2, 36, alinéa 1, lettre a, et 41, alinéa 1, lettre a;
 c) le caractère « absolument indispensable » du traitement pour l’accomplissement de la tâche légale, en application de l’article 35, alinéa 2;
-d) l’exigence d’un « lien matériel étroit » entre différentes tâches prévues par des législations différentes en vue de permettre l’utilisation du numéro AVS, au sens de l’article 35,
 
+d) l’exigence d’un « lien matériel étroit » entre différentes tâches prévues par des législations différentes en vue de permettre l’utilisation du numéro AVS, au sens de l’article 35,
 alinéa 4, 2e phrase;
 e) le caractère « reconnaissable » de la collecte prévue par l’article 38, alinéa 1;
 f) la démonstration par l’institution requérante d’un traitement conforme aux articles 35 à 38 entre institutions publiques soumises à la loi, en application de l’article 39, alinéa 1,
@@ -802,3 +801,5 @@ n.t. : 54/1, 55/3
 13.03.2014 01.06.2014
 12. n.t. : 54/2, 69/3 phr. 1, 69/3a
 23.01.2015 21.03.2015
+13. n.t. : 3/1c, 58/2
+22.09.2017 01.05.2018
