@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.170"
 title: "Verordnung über die Gebühren im Gesundheitswesen"
 lang: "de"
-version: "2015-07-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.170/versions/3513/show_as_json"
+version: "2018-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.170/versions/4432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4468"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren im Gesundheitswesen
 
-Vom 22. Oktober 2013 (Stand 16. Juli 2015)
+Vom 22. Oktober 2013 (Stand 1. Mai 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -23,9 +23,9 @@ beschliesst:
 
 # I. Bewilligungspflichtige Tätigkeiten und Betriebe
 
-###### § 1 Selbstständige Berufsausübung
+###### § 1 Berufsausübung \*
 
-<sup>1</sup> Die Gebühr für die Bewilligung zur selbstständigen Berufsausübung gemäss § 30 GesG beträgt für:
+<sup>1</sup> Die Gebühr für die Bewilligung zur Berufsausübung gemäss § 30 GesG beträgt für: \*
 
 - a) universitäre Medizinalberufe gemäss Art. 2 Bundesgesetz über die universitären Medizinalberufe (MedBG) vom 23. Juni 2006 sowie Psychologieberufe gemäss Art. 2 Bundesgesetz über die Psychologieberufe (PsyG) vom 18. März 2011
 - b) Berufe und Tätigkeiten in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Gesundheits- und Krankenpflege, Zahnprothetik, Geburtshilfe sowie des Rettungswesens
@@ -101,7 +101,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr für die Änderung einer Bewilligung aufgrund von veränderten Verhältnissen nach § 20 Abs. 2 Bewilligungsverordnung beträgt:
 
-- a) für die selbstständige Berufsausübung
+- a) \* für die Berufsausübung gemäss § 30 GesG
 - b) für Betriebsbewilligungen
 
 # III. Meldungen und Bescheinigungen
@@ -117,6 +117,8 @@ beschliesst:
 <sup>1</sup> Die Gebühr für die Ausstellung einer Unbedenklichkeitsbescheinigung (Certificate of good standing) beträgt Fr. 75.
 
 <sup>2</sup> Die Gebühr für die Beglaubigung von ärztlichen Zeugnissen oder Rezepten beträgt Fr. 30.
+
+<sup>3</sup> Die Gebühr für das Ausstellen eines Bewilligungsdokuments beträgt Fr. 50. \*
 
 # IV. Inspektionen, Kontrollen \*
 
@@ -169,12 +171,20 @@ KB 26.10.2013
 | 22.10.2013 | 27.10.2013 | Erlass | Erstfassung | KB 26.10.2013 |
 | 07.07.2015 | 16.07.2015 | Titel IV. | geändert | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 15 | aufgehoben | KB 15.07.2015 |
+| 24.04.2018 | 01.05.2018 | § 1 | Titel geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 1 Abs. 1 | geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 11 Abs. 1, lit. a) | geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 13 Abs. 3 | eingefügt | KB 28.04.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.10.2013 | 27.10.2013 | Erstfassung | KB 26.10.2013 |
+| § 1 | 24.04.2018 | 01.05.2018 | Titel geändert | KB 28.04.2018 |
+| § 1 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 11 Abs. 1, lit. a) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 13 Abs. 3 | 24.04.2018 | 01.05.2018 | eingefügt | KB 28.04.2018 |
 | Titel IV. | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 15 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 
