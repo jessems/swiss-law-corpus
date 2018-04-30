@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/4524/show_as_json"
+version: "2018-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/4531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-,
 
 (VELG)
 
-Vom 12. Dezember 1989 (Stand 1. Juli 2017)
+Vom 12. Dezember 1989 (Stand 1. Mai 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -43,11 +43,11 @@ beschliesst:
 
 ###### § 4
 
-<sup>1</sup> Spitalkosten werden als Ausgaben berücksichtigt in der Höhe der im Tarifvertrag zwischen den Basler Spitälern und den Krankenkassen für Patientinnen und Patienten in der Allgemeinabteilung vereinbarten Eigenleistung für Pflege, Unterkunft und Verpflegung. Besteht kein Tarifvertrag zwischen den Basler Spitälern und den Krankenkassen für Patientinnen und Patienten in der Allgemeinabteilung, ist der zu berücksichtigende Betrag beschränkt auf die Taxen der Allgemeinabteilung gemäss der Tarifordnung des Gesundheitsdepartements für die staatlichen Spitäler des Kantons Basel-Stadt. \*
+<sup>1</sup> Als Spitalkosten im Bereich der Langzeitpflege gemäss Art. 49 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 werden als Ausgaben die anerkannten Kosten nach Massgabe der geltenden Pflegeheimtaxe für Pension und Betreuung in Vertragsheimen sowie der Eigenbeitrag gemäss Art. 25a Abs. 5 KVG für die Pflege berücksichtigt. \*
 
-<sup>2</sup> Für Patientinnen und Patienten, welche nicht mindestens für die Behandlung in der Allgemeinabteilung der öffentlichen Spitäler des Kantons Basel-Stadt versichert sind, werden die Taxen der Allgemeinabteilung gemäss der Tarifordnung des Gesundheitsdepartements für die staatlichen Spitäler des Kantons Basel-Stadt als Ausgabe berücksichtigt. Werden Aufenthalte solcher Patientinnen und Patienten in der Privatabteilung eines Spitals durch Versicherung oder Dritte gedeckt, ist diese Deckung als Einnahme anzurechnen im Ausmass der Differenz zwischen der Taxe der Allgemeinabteilung und der Eigenleistung gemäss Abs. 1. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Für Behandlungen in auswärtigen Heilanstalten wird die für die Krankenkassen massgebende Taxe (Allgemeinabteilung) berücksichtigt.
+<sup>3</sup> … \*
 
 <sup>4</sup> … \*
 
@@ -55,9 +55,9 @@ beschliesst:
 
 ###### § 5 \*
 
-<sup>1</sup> Als Heimtaxen, welche bei der Berechnung von Ergänzungsleistungen berücksichtigt werden, gelten bei Vertragsheimen mit Alterspflege die durch die Abteilung Langzeitpflege des Gesundheitsdepartements vereinbarten Taxen, bei gemäss dem Gesetz über die Behindertenhilfe (BHG) vom 14. September 2016 anerkannten Heimen, für Personen mit Behinderung im Sinne von § 4 BHG die Kosten für die nicht personalen Leistungen und für alle übrigen Personen die Kosten für die personalen und nicht personalen Leistungen und bei den übrigen Heimen (Nichtvertragsheime) die als Höchstbetrag festgesetzten Taxen gemäss § 8 dieser Verordnung. \*
+<sup>1</sup> Als Heimtaxen, welche bei der Berechnung von Ergänzungsleistungen berücksichtigt werden, gelten bei Vertragsheimen mit Alterspflege die vom Kanton anerkannten Kosten für Pension und Betreuung sowie der Eigenbeitrag gemäss Art. 25a Abs. 5 KVG für die Pflege, bei gemäss dem Gesetz über die Behindertenhilfe (BHG) vom 14. September 2016 anerkannten Heimen, für Personen mit Behinderung im Sinne von § 4 BHG die Kosten für die nicht personalen Leistungen und für alle übrigen Personen die Kosten für die personalen und nicht personalen Leistungen und bei den übrigen Heimen (Nichtvertragsheime) die als Höchstbetrag festgesetzten Taxen gemäss § 8 dieser Verordnung. \*
 
-<sup>2</sup> In den Vertragsheimen mit Alterspflege kann das Amt für Sozialbeiträge die Berücksichtigung der nach Pflegestufen differenzierten Taxen von der Beurteilung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig machen. In den anerkannten Heimen ist eine Bewilligung des Leistungsbezugs gemäss § 14 BHG erforderlich. \*
+<sup>2</sup> In den Vertragsheimen mit Alterspflege ist für die Berücksichtigung der Taxen ein Pflegebedürftigkeitsnachweis erforderlich. In den anerkannten Heimen ist eine Bewilligung des Leistungsbezugs gemäss § 14 BHG erforderlich. \*
 
 <sup>3</sup> Versicherungsleistungen für Pflege, Unterkunft und Verpflegung werden als Einkünfte angerechnet, Hilflosenentschädigungen nur, wenn in der Taxe auch die Kosten für die Pflege einer hilflosen Person enthalten sind.
 
@@ -75,17 +75,17 @@ beschliesst:
 
 ###### § 8 Nichtvertragsheime \*
 
-<sup>1</sup> Für Aufenthalte in Nichtvertragsheimen kann für Unterkunft, Verpflegung und Betreuung höchstens 130 Franken pro Tag und für die Pflege ein allfälliger Eigenbeitrag von höchstens 21.60 Franken pro Tag berücksichtigt werden. \*
+<sup>1</sup> Für Aufenthalte in Nichtvertragsheimen können für Unterkunft, Verpflegung und Betreuung höchstens Fr. 130 pro Tag sowie für die Pflege der Eigenbeitrag gemäss Art. 25a Abs. 5 KVG berücksichtigt werden. \*
 
-<sup>2</sup> Der Pflegebedarf gemäss Abs. 1 ist anhand eines anerkannten Pflegebedarfserfassungssystems nachzuweisen. Das Amt für Sozialbeiträge kann die Berücksichtigung der erhöhten Taxe von der Zustimmung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig machen. \*
+<sup>2</sup> Für die Berücksichtigung der Taxen gemäss Abs. 1 ist ein Pflegebedürftigkeitsnachweis erforderlich. \*
 
 ###### § 9 \* …
 
 ## (I.)VI. Persönliche Auslagen
 
-###### § 10 \*
+###### § 10
 
-<sup>1</sup> Der Betrag für persönliche Auslagen in Heimen und Spitälern wird auf CHF 385 pro Monat festgesetzt.
+<sup>1</sup> Der Betrag für persönliche Auslagen in Heimen und Spitälern wird auf Fr. 385 pro Monat festgesetzt. \*
 
 ## (I.)VII. Taxe für ambulante Pflege
 
@@ -127,7 +127,7 @@ beschliesst:
 
 <sup>3</sup> Die Mietzinsbeihilfe wird während längstens insgesamt sechs Monaten ausgerichtet. Auf begründetes Gesuch hin kann sie um höchstens weitere sechs Monate verlängert werden.
 
-<sup>4</sup> Solange ein Anspruch auf Mietzinsbeihilfe besteht, erhöht sich der maximal anerkannte Mietzins einschliesslich Nebenkosten um höchstens CHF 1'800 pro Jahr bei Alleinstehenden und um höchstens CHF 3'000 pro Jahr bei Ehepaaren, in eingetragener Partnerschaft lebenden Paaren und Personen mit rentenberechtigten oder an der Rente beteiligten Kindern. \*
+<sup>4</sup> Solange ein Anspruch auf Mietzinsbeihilfe besteht, erhöht sich der maximal anerkannte Mietzins einschliesslich Nebenkosten um höchstens Fr. 1'800 pro Jahr bei Alleinstehenden und um höchstens Fr. 3'000 pro Jahr bei Ehepaaren, in eingetragener Partnerschaft lebenden Paaren und Personen mit rentenberechtigten oder an der Rente beteiligten Kindern. \*
 
 ## (I.)XI. Beiträge an die Kosten des Umweltschutzabonnementes \*
 
@@ -135,7 +135,7 @@ beschliesst:
 
 <sup>1</sup> Die Beiträge an die Kosten des Umweltschutzabonnementes gemäss § 25a EG/ELG werden einmal jährlich in Form einer Teilrückerstattung ausgerichtet. Die Zahlung erfolgt aufgrund der von den Berechtigten im vergangenen Jahr gekauften Umweltschutzabonnemente.
 
-<sup>2</sup> Der Beitrag an das Monatsabonnement beträgt 6 Franken.
+<sup>2</sup> Der Beitrag an das Monatsabonnement beträgt Fr. 6. \*
 
 # II. Organisation und Verfahren
 
@@ -147,13 +147,13 @@ beschliesst:
 
 <sup>2</sup> Zuständig für den Abschluss der durch den Regierungsrat zu genehmigenden Subventionsverträge sind für den Bereich der Alters- und Pflegeheime das Gesundheitsdepartement, für den Bereich der Behindertenheime das Departement für Wirtschaft, Soziales und Umwelt. \*
 
-###### § 16 \* Aufsicht
+###### § 16 Aufsicht
 
-<sup>1</sup> Das Gesundheitsdepartement überwacht die Leistungen für Pflege, Unterkunft und Verpflegung und die Einhaltung vertraglicher Abmachungen; es kontrolliert die Voraussetzungen für Leistungen gemäss den Bestimmungen des EG/ELG im Bereich der Alters- und Pflegeheime, der Spitäler sowie der ambulanten Leistungen für Betagte. Das Departement für Wirtschaft, Soziales und Umwelt erfüllt dieselben Funktionen im Bereich der Behindertenheime und der ambulanten Leistungen für Behinderte.
+<sup>1</sup> Das Gesundheitsdepartement überwacht die Leistungen für Pflege, Pension und Betreuung sowie die Einhaltung vertraglicher Abmachungen; es kontrolliert die Voraussetzungen für Leistungen gemäss den Bestimmungen des EG/ELG im Bereich der Alters- und Pflegeheime, der Spitäler sowie der ambulanten Leistungen für Betagte. Das Departement für Wirtschaft, Soziales und Umwelt erfüllt dieselben Funktionen im Bereich der Behindertenheime und der ambulanten Leistungen für Behinderte. \*
 
 ###### § 17 \* Pflegeberatung \*
 
-<sup>1</sup> Die Pflegeberatung der Abteilung Langzeitpflege des Gesundheitsdepartements führt eine Bedarfsabklärung über die Pflegebedürftigkeit der Betagten durch und stellt einen Pflegebedarfsnachweis aus. Für Betagte mit Wohnsitz in den Gemeinden Riehen und Bettingen wird der Pflegebedarfsnachweis durch deren Pflegeberatungsstelle erbracht.
+<sup>1</sup> Die Pflegeberatung der Abteilung Langzeitpflege des Gesundheitsdepartements führt eine Bedarfsabklärung über die Pflegebedürftigkeit der Betagten durch und stellt einen Pflegebedürftigkeitsnachweis aus. Für Betagte mit Wohnsitz in den Gemeinden Riehen und Bettingen wird der Pflegebedürftigkeitsnachweis durch deren Pflegeberatungsstelle erbracht. \*
 
 <sup>2</sup> Die Abteilung Langzeitpflege des Gesundheitsdepartements ist berechtigt, die Pflegebedürftigkeit der Betagten, die Sicherstellung der fachgerechten Betreuung und die Angemessenheit der Kosten zu überprüfen.
 
@@ -167,11 +167,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-###### § 19 \* Fristen bei Heimtaxen
-
-<sup>1</sup> Heimtaxen können rückwirkend ab dem Tag des Heimeintrittes als Ausgaben berücksichtigt werden.
-
-<sup>2</sup> Bei Verminderung der Pflegebedürftigkeit, bei Austritt aus der Pflegeabteilung oder Übertritt in ein Spital ändert sich der zu berücksichtigende Ausgabenbetrag unmittelbar auf den Zeitpunkt der Veränderung der Verhältnisse. Die Mutationen sind der Abteilung Langzeitpflege des Gesundheitsdepartements innert zehn Tagen zu melden.
+###### § 19 \* …
 
 ###### § 20 Akten
 
@@ -225,7 +221,6 @@ KB 30.12.1989
 | 18.12.2007 | 01.01.2008 | § 8 | Titel geändert | - |
 | 18.12.2007 | 01.01.2008 | § 8 Abs. 2 | geändert | - |
 | 18.12.2007 | 01.01.2008 | § 9 | aufgehoben | - |
-| 18.12.2007 | 01.01.2008 | § 10 | eingefügt | - |
 | 18.12.2007 | 01.01.2008 | § 11 | aufgehoben | - |
 | 18.12.2007 | 01.01.2008 | § 13 | aufgehoben | - |
 | 18.12.2007 | 01.01.2008 | § 17 | eingefügt | - |
@@ -235,12 +230,24 @@ KB 30.12.1989
 | 09.12.2008 | 01.01.2009 | § 6 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 7 Abs. 2 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 15 Abs. 2 | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 16 | eingefügt | - |
 | 20.12.2011 | 01.01.2012 | Titel (I.)VIII. | eingefügt | - |
 | 09.12.2014 | 01.01.2015 | § 12 | totalrevidiert | - |
 | 29.11.2016 | 01.01.2017 | § 5 Abs. 2 | geändert | KB 29.12.2016 |
 | 27.06.2017 | 01.01.2017 | § 5 Abs. 1 | geändert | KB 13.09.2017 |
 | 27.06.2017 | 01.07.2017 | § 8 Abs. 1 | geändert | KB 13.09.2017 |
+| 24.04.2018 | 01.05.2018 | § 4 Abs. 1 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 4 Abs. 2 | aufgehoben | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 4 Abs. 3 | aufgehoben | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 5 Abs. 1 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 5 Abs. 2 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 8 Abs. 1 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 8 Abs. 2 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 10 Abs. 1 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 14 Abs. 4 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 14a Abs. 2 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 16 Abs. 1 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 17 Abs. 1 | geändert | KB 07.11.2018 |
+| 24.04.2018 | 01.05.2018 | § 19 | aufgehoben | KB 07.11.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -253,18 +260,25 @@ KB 30.12.1989
 | § 2 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | § 3 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | § 4 Abs. 1 | 18.12.2007 | 01.01.2008 | geändert | - |
+| § 4 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 4 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | - |
+| § 4 Abs. 2 | 24.04.2018 | 01.05.2018 | aufgehoben | KB 07.11.2018 |
+| § 4 Abs. 3 | 24.04.2018 | 01.05.2018 | aufgehoben | KB 07.11.2018 |
 | § 4 Abs. 4 | 15.10.2002 | 01.01.2003 | aufgehoben | - |
 | § 5 | 18.12.2007 | 01.01.2008 | eingefügt | - |
 | § 5 Abs. 1 | 27.06.2017 | 01.01.2017 | geändert | KB 13.09.2017 |
+| § 5 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 5 Abs. 2 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
+| § 5 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 6 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 7 Abs. 2 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 8 | 18.12.2007 | 01.01.2008 | Titel geändert | - |
 | § 8 Abs. 1 | 27.06.2017 | 01.07.2017 | geändert | KB 13.09.2017 |
+| § 8 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 8 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | - |
+| § 8 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 9 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
-| § 10 | 18.12.2007 | 01.01.2008 | eingefügt | - |
+| § 10 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 11 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | Titel (I.)VIII. | 20.12.2011 | 01.01.2012 | eingefügt | - |
 | § 12 | 09.12.2014 | 01.01.2015 | totalrevidiert | - |
@@ -272,15 +286,19 @@ KB 30.12.1989
 | § 14 Abs. 2, lit. b) | 04.05.1993 | 01.01.1993 | aufgehoben | - |
 | § 14 Abs. 2, lit. c) | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 14 Abs. 4 | 11.07.2006 | 10.12.2006 | geändert | - |
+| § 14 Abs. 4 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | Titel (I.)XI. | 15.10.2002 | 01.01.2003 | eingefügt | - |
 | § 14a | 15.10.2002 | 01.01.2003 | eingefügt | - |
+| § 14a Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 15 Abs. 2 | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 16 | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 16 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 17 | 15.10.2002 | 01.01.2003 | Titel geändert | - |
 | § 17 | 18.12.2007 | 01.01.2008 | eingefügt | - |
+| § 17 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 18 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | - |
 | § 18 Abs. 3 | 15.10.2002 | 01.01.2003 | aufgehoben | - |
 | § 19 | 18.12.2007 | 01.01.2008 | eingefügt | - |
+| § 19 | 24.04.2018 | 01.05.2018 | aufgehoben | KB 07.11.2018 |
 | § 22 | 18.12.2007 | 01.01.2008 | eingefügt | - |
 
 [^1]: Genehmigt vom Eidgenössischen Departement des Innern am 2. 2. 1990
