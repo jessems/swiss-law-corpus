@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/138"
 title: "Vorsorgereglement vom 20. November 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks der Eidgenössischen Revisionsaufsichtsbehörde (RAB) (VR-RAB)"
 short: "VR-RAB"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/138/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-138-20170101-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/138/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-138-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,16 @@ für die Angestellten und die Rentenbeziehenden des
 Vorsorgewerks der Eidgenössischen
 Revisionsaufsichtsbehörde (RAB)1
 (VR-RAB)
-vom 20. November 2007 (Stand am 1. Januar 2017)
+vom 20. November 2007 (Stand am 1. Mai 2018)
 
 Inkrafttreten: 1. Juli 2012
 
 1
 
 Dieses Vorsorgereglement bildet Bestandteil des Anschlussvertrages vom 20. Nov. 2007
-für das Vorsorgewerk der RAB (BBl 2008 6007, 2010 9119).
+für das Vorsorgewerk der RAB (BBl 2008 6007, 2010 9119, 2012 1542).
 Es wird in der AS nicht veröffentlicht (AS 2012 883, 2013 1009, 2014 3453, 2015 5925,
-2016 4151 und 2017 3315). Es kann bei PUBLICA bezogen werden.
+2016 4151, 2017 3315, 2018 2509) und kann bei PUBLICA bezogen werden.
 Der Text steht auch im Internet unter der Adresse www.publica.ch > Vorsorgewerke
 zur Verfügung.
 
