@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "952.111"
 title: "Ausführungsbestimmungen zum Bundesgesetz über das Messwesen"
 lang: "de"
-version: "2005-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/952.111/versions/735/show_as_json"
+version: "2018-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/952.111/versions/1282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12641"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Bundesgesetz über das Messwesen
 
-vom 21.12.2004 (Stand 01.03.2005)
+vom 21.12.2004 (Stand 01.05.2018)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -35,13 +35,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Arbeit übt die Aufsicht über das Messwesen aus.
 
-###### Art. 4 Öffentliche Waagen
-
-<sup>1</sup> Die kantonale Eichstätte führt ein Verzeichnis über die öffentlichen Waagen und die Waagmeister.
-
-<sup>2</sup> Die Waagmeister und Waagmeisterinnen und ihre Stellvertreter unterstehen in fachlicher Hinsicht der kantonalen Eichstätte.
-
-<sup>3</sup> Die Waaggebühren werden vom Volkswirtschaftsdepartement festgesetzt.
+###### Art. 4 \* …
 
 ###### Art. 5 Rechtsschutz
 
@@ -55,6 +49,22 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten unter Vorbehalt der Genehmigung durch den Bund[^9] am 1. März 2005 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2004, 92
+
+Ursprüngliches Inkrafttreten: 1. März 2005
+
+Geändert durch:
+
+- Nachtrag vom 13. März 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 5)
+
+Aufgehobene Erlasse:
+
+Die Ausführungsbestimmungen zum Bundesgesetz über Mass und Gewicht vom 25. März 1975 (OGS 1976, 44),
+
+Gebührentarif für Wägungen auf öffentlichen Brücken- und Viehwaagen vom 22. Dezember 1988 (OGS 1989, 103) (OGS 2018, 5)
+
 OGS 2004, 92
 
 # Änderungstabelle - Nach Beschluss
@@ -62,12 +72,14 @@ OGS 2004, 92
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.12.2004 | 01.03.2005 | Erlass | Erstfassung | OGS 2004, 92 |
+| 13.03.2018 | 01.05.2018 | Art. 4 | aufgehoben | OGS 2018, 5 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2004 | 01.03.2005 | Erstfassung | OGS 2004, 92 |
+| Art. 4 | 13.03.2018 | 01.05.2018 | aufgehoben | OGS 2018, 5 |
 
 [^1]: SR 941.20
 [^2]: SR 941.292
