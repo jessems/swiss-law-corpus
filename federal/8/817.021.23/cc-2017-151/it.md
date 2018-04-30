@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA)"
 short: "OAOVA"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-151-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-151-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente i livelli massimi per i residui di antiparassitari
 nei o sui prodotti di origine vegetale e animale
 (OAOVA)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera e nonché 95 capoverso 3 dell’ordinanza
@@ -370,6 +370,13 @@ Le sostanze attive autorizzate dall’Ufficio federale dell’agricoltura ai sen
 dell’OPF14 e per le quali sono stati stabiliti livelli massimi di residui possono essere
 rilevate fino al 30 aprile 2019 in o su derrate alimentari nei livelli massimi fissati dal
 diritto anteriore.
+Art. 13a15
+
+Disposizioni transitorie della modifica del 12 marzo 2018
+
+Le derrate alimentari che non soddisfano i requisiti della modifica del 12 marzo
+2018 possono essere importate e fabbricate secondo il diritto anteriore fino al 30
+aprile 2019 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 Art. 14
 
 Entrata in vigore
@@ -378,12 +385,15 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 
 13
 14
+15
 
 6
 
 [RU 1995 2893, 2002 955, 2005 5749, 2008 793 4475 6027, 2009 4741, 2011 1985,
 2012 2147, 2013 4715, 2015 3219]
 RS 916.161
+Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1281).
 
 817.021.23
 
@@ -400,7 +410,7 @@ massimi per i residui
 Nota esplicativa
 
 Si applica la lista dei prodotti di origine vegetale e animale di cui all’allegato I, parte
-A e parte B, del regolamento (CE) n. 396/200515. I prodotti non elencati in tale lista
+A e parte B, del regolamento (CE) n. 396/200516. I prodotti non elencati in tale lista
 sono elencati nella tabella del presente allegato.
 
 2
@@ -462,7 +472,7 @@ Ortaggi essiccati
 Frutta secca
 Vino
 
-15
+16
 
 Regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 febbraio
 2005, concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del
@@ -475,7 +485,7 @@ Consiglio; GU L 70 del 16.3.2005, pag. 1, modificato da ultimo dal regolamento (
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 2
+Allegato 217
 (art. 3 cpv. 3, 5 nonché 8 cpv. 1 lett. a e 3 lett. c)
 
 Livelli massimi consentiti per i residui di antiparassitari
@@ -492,7 +502,7 @@ allo stato grezzo o congelato ma non trasformato, salvo diversa indicazione.
 
 Se nella colonna 5 non sono elencati livelli massimi per i residui, a quelle
 combinazioni di sostanza attiva e derrata alimentare si applicano i livelli
-massimi per i residui del regolamento (CE) n. 396/200516. Per agevolare,
+massimi per i residui del regolamento (CE) n. 396/200518. Per agevolare,
 nella colonna 6 della combinazione di sostanza attiva e derrata alimentare interessata sono elencati i regolamenti determinanti che hanno modificato il
 regolamento (CE) n. 396/2005 e con cui sono stati introdotti i livelli massimi
 di residui da impiegare per la sostanza attiva. In questi casi si applicano anche le definizioni del residuo indicate nei rispettivi regolamenti. Se gli atti
@@ -508,10 +518,13 @@ Le sostanze attive contrassegnate nella colonna 2 dalla lettera F sono considera
 Un * accanto al livello massimo per i residui nella colonna 5 significa che
 quel valore è un limite di determinazione.
 
-16
+17
+18
 
 8
 
+Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1281).
 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 2 lett. k.
 
 817.021.23
@@ -634,18 +647,6 @@ n. 1004/2013
 allegato del regolamento (UE)
 n. 508/2011
 
-0210000
-0220000
-0231000
-0231010
-0231020
-0231030
-0232000
-
-"
-"
-altre
-
 ortaggi a radice e tubero
 ortaggi a bulbo
 solanacee
@@ -656,6 +657,18 @@ cucurbitacee con buccia
 commestibile
 0233000 cucurbitacee con buccia
 non commestibile
+
+"
+"
+altre
+
+0210000
+0220000
+0231000
+0231010
+0231020
+0231030
+0232000
 
 0234000
 0239000
@@ -695,31 +708,14 @@ Derrate alimentari e oggetti d’uso
 
 2
 
-4
-
-5
-
-6
-
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
-3
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
 "
 
 F
-
-0270000 ortaggi a stelo
 
 "
 "
@@ -727,14 +723,9 @@ F
 F
 F
 
-0270030
-0280000
-
 "
 
 F
-
-0290000
 
 "
 "
@@ -745,11 +736,6 @@ F
 F
 F
 F
-
-0300000
-0400000
-0500000
-0600000
 
 "
 "
@@ -760,35 +746,64 @@ F
 F
 F
 
-0700000
-0800000
-0900000
+Acefato
+Acetamiprid
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+10
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0270000 ortaggi a stelo
 
 0.01 (*) eccetto sedano a
 gambo
-sedano a gambo
+0270030 sedano a gambo
 0.05
-funghi, muschi e licheni
+0280000 funghi, muschi e licheni
 allegato del regolamento (UE)
 n. 508/2011
 "
-alghe e organismi
+0290000 alghe e organismi
 procarioti
-leguminose secche
+0300000 leguminose secche
 "
 "
-semi e frutti oleaginosi
-cereali
+0400000 semi e frutti oleaginosi
+0500000 cereali
 "
-tè, caffè, infusioni
+0600000 tè, caffè, infusioni
 "
 di erbe e cacao
-luppolo
+0700000 luppolo
 "
-spezie
+0800000 spezie
 "
-piante da zucchero
 "
+0900000 piante da zucchero
 tutte le derrate alimentari
 allegato del regosecondo l’atto UE della
 lamento (UE)
@@ -799,74 +814,37 @@ allegato del regosecondo l’atto UE della
 lamento (UE)
 colonna 6
 n. 899/2012
-agrumi
+0110000 agrumi
 allegato del regolamento (UE)
 n. 87/2014
-frutta con guscio
+0120000 frutta con guscio
 0.06
 eccetto noci
 comuni
-noci comuni
+0120110 noci comuni
 0.07
-frutta a granelli
+0130000 frutta a granelli
 allegato del regolamento (UE)
 n. 87/2014
-frutta a nocciolo
+0140000 frutta a nocciolo
 "
-bacche e piccola frutta
+0150000 bacche e piccola frutta
 "
-frutta varia
+0160000 frutta varia
 "
-patate
+0211000 patate
 0.05
-ortaggi a radice e tubero
+0212000 ortaggi a radice e tubero
 allegato del regotropicali
 lamento (UE)
 n. 87/2014
-altri ortaggi a radice
 "
-e ubero, escluse
-le barbabietole
-da zucchero
-ortaggi a bulbo
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0220000 ortaggi a bulbo
 0.01 (*) altri
-
-Acefato
-Acetamiprid
-
-0110000
-
-"
-
-0120000
-
-"
-"
-
-0120110
-0130000
-
-"
-"
-"
-"
-"
-
-0140000
-0150000
-0160000
-0211000
-0212000
-
-"
-
-0213000
-
-"
-
-0220000
-
-10
+0.02
+0220010 aglio
 
 817.021.23
 
@@ -882,6 +860,8 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+3
+
 4
 
 5
@@ -896,23 +876,29 @@ mg/kg
 Osservazioni
 
 "
-"
-"
 
-0220010 aglio
 0220020 cipolle
-0230000 ortaggi a frutto
 
-0.02
 0.05
 
+"
+
+0230000 ortaggi a frutto
+
+"
+"
+"
+"
 "
 "
 "
 
 0240000 cavoli
-0251000 lattughe e insalate
-5
+0241000 cavoli a infiorescenza
+0242010 cavoli di Bruxelles
+0242020 cavoli cappucci
+0243000 cavoli a foglia
+0251000 lattughe e altre insalate
 0252000 foglie di spinaci e simili
 
 "
@@ -920,10 +906,32 @@ Osservazioni
 "
 "
 
-0253000
-0254000
-0255000
-0256000
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori
+commestibili
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0270030 sedano a gambo
+0270050 carciofi
+0270060 porri
+0280000 funghi, muschi e licheni
+
+allegato del regolamento (UE)
+n. 87/2014
+0.01 (*) altri
+0.4
+0.05
+0.7
+0.6
+5
+allegato del regolamento (UE)
+n. 87/2014
+"
+"
+"
+"
 
 "
 "
@@ -931,14 +939,14 @@ Osservazioni
 "
 "
 "
-
-0260000
-0270000
-0270030
-0270050
-0270060
-0280000
-
+"
+"
+"
+"
+"
+"
+"
+"
 "
 
 0290000 alghe e organismi
@@ -951,45 +959,7 @@ di erbe e cacao
 0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
-1000000 prodotti di origine
-animale (animali terrestri) (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-"
-"
-"
-"
-"
-"
-"
-"
-Acetocloro
-
-3
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-legumi (freschi)
-ortaggi a stelo
-sedano a gambo
-carciofi
-porri
-funghi, muschi e licheni
-
-allegato del regolamento (UE)
-n. 87/2014
-"
-allegato del regolamento (UE)
-n. 87/2014
-"
-"
-"
-"
+1000000 prodotti di origine animale – animali terrestri
 
 "
 0.01 (*) altri
@@ -1007,8 +977,6 @@ n. 87/2014
 "
 "
 "
-allegato del regolamento (CE)
-n. 149/2008
 
 11
 
@@ -1025,6 +993,8 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+Acetocloro
+
 3
 
 4
@@ -1040,11 +1010,21 @@ mg/kg
 
 Osservazioni
 
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0110000 agrumi
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 703/2014
+
 Acibenzolar-Smetile (somma di
 acibenzolar-S-metile
 e di acibenzolar
 (acido), espresso
-come acibenzolarS-metile)
+come acibenzolar-Smetile)
 "
 "
 
@@ -1056,30 +1036,62 @@ come acibenzolarS-metile)
 "
 "
 
-0130010
-0130020
-0130030
-0140000
+0130010 mele
+0130020 pere
+0130030 cotogne
+0140000 frutta a nocciolo
 
 "
 "
+
+0150000 bacche e piccola frutta
+0161000 frutta varia con buccia
+commestibile
+0.01 (*) eccetto kiwi
+0162000 altri frutti piccoli con
+buccia non commestibile
+0162010 kiwi
+0.4
+0163000 altri frutti grandi con
+allegato del regobuccia non commestibile
+lamento (UE)
+n. 703/2014
+0211000 patate
 "
 "
-
-0150000
-0160000
-0211000
-0212000
-
-0110000 agrumi
-
-mele
-pere
-cotogne
-frutta a nocciolo
-
+0212000 ortaggi a radice e tubero
+tropicali
+0.01
+eccetto ramolac0213000 altri ortaggi a radice e
+cio; acido libero
+tubero, escluse le barbabietole da zucchero
+compreso
+0213080 ramolaccio
+0.02
+0220000 ortaggi a bulbo
 allegato del regolamento (UE)
 n. 703/2014
+0231000 solanacee
+"
+0232000 cucurbitacee con buccia
+"
+commestibile
+0233000 cucurbitacee con buccia 0.08
+non commestibile
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+12
 
 0.01
 
@@ -1095,66 +1107,6 @@ allegato del regolamento (UE)
 n. 703/2014
 "
 "
-"
-"
-
-"
-"
-
-bacche e piccola frutta
-frutta varia
-patate
-ortaggi a radice e tubero
-tropicali
-0.01
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213080 ramolaccio
-0.02
-0220000 ortaggi a bulbo
-
-"
-"
-"
-
-0230000 ortaggi a frutto
-0240000 cavoli
-0251000 lattughe e insalate
-
-"
-
-0251080 prodotti baby leaf (com- 0.5
-prese le brassicacee)
-0252000 foglie di spinaci e simili 0.01 (*) eccetto spinaci;
-acido libero
-compreso
-0.5
-0252010 spinaci
-0253000 foglie di vite
-allegato del regolamento (UE)
-n. 703/2014
-0254000 crescione acquatico
-"
-
-"
-
-"
-"
-"
-"
-
-12
-
-0.3
-
-eccetto ramolaccio; acido libero
-compreso
-allegato del regolamento (UE)
-n. 703/2014
-"
-"
-ecceto prodotti
-baby leaf (comprese le brassicacee)
 
 817.021.23
 
@@ -1170,21 +1122,9 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
+3
 
-"
-"
-"
-"
-"
-"
-"
-"
-Acido fosfonico
-"
-"
-Acido gibberellico
+4
 
 5
 
@@ -1198,70 +1138,181 @@ mg/kg
 Osservazioni
 
 "
+
+0234000 mais dolce
+
 "
 "
 "
+
+0239000 altri ortaggi a frutto
+0240000 cavoli
+0251000 lattughe e altre insalate
+
+"
+
+0251080 prodotti baby leaf (com- 0.5
+prese le brassicacee)
+0252000 foglie di spinaci e simili 0.01 (*) eccetto spinaci;
+acido libero
+compreso
+0252010 spinaci
+0.5
+0253000 foglie di vite
+allegato del regolamento (UE)
+n. 703/2014
+0254000 crescione acquatico
+"
+0255000 cicoria Witloof
+"
+0256000 erbe fresche e fiori
+"
+commestibili
+0260000 legumi (freschi)
+"
+0270000 ortaggi a stelo
+"
+0280000 funghi, muschi e licheni
 "
 "
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
 "
 "
+0400000 semi e frutti oleaginosi
+0500000 cereali
+"
+0600000 tè, caffè, infusioni
+"
+di erbe e cacao
+0700000 luppolo
+"
+0800000 spezie
 "
 "
-"
-"
-"
-"
+0900000 piante da zucchero
+1000000 prodotti di origine ani"
+male – animali terrestri
 v. anche fosetil-Al
+0151000 uve da tavola e da vino 50
+vino
+100
+tutte le derrate alimentari
+allegato del regosecondo l’atto UE della
+lamento (CE)
+colonna 6
+n. 149/2008
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Acido fosfonico
+"
+"
+Acido gibberellico
+
+0.3
+
+allegato del regolamento (UE)
+n. 703/2014
+"
+"
+ecceto prodotti
+baby leaf (comprese le brassicacee)
+
+13
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
 
 Acido naftilacetico,
 1Aclonifen
+Acrinatrina
+"
+Alaclor
+
+F
+F
 
 Aldicarb (somma
 di Aldicarb e suo
 solfossido e solfone,
 espressa in aldicarb)
-
-4
-
-0255000 cicoria Witloof
-0256000 erbe fresche e fiori
-commestibili
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine
-animale (animali terrestri) (animali terrestri)
-
+Alossifop (somma F
+di alossifop, alossifop-R, estere metilico di alossifop-R e
+coniugati di alossifop-R, espressi in
+alossifop-R)
+"
+"
+"
+"
+"
 "
 "
 "
 "
 
-Acrinatrina
+F
+F
+F
+F
+F
+
 "
-Alaclor
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+14
 
 3
 
-F
-F
+4
 
-0151000 uve da tavola e da vino 50
-vino
-100
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -1281,49 +1332,9 @@ allegato del regolamento (CE)
 n. 149/2008
 allegato del regolamento (CE)
 n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
 
 allegato del regolamento (UE)
 n. 899/2012
-
-13
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-Alossifop (somma F
-di alossifop, alossifop-R, estere metilico di alossifop-R e
-coniugati di alossifop-R, espressi in
-alossifop-R)
-"
-"
-"
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
 
 0100000 frutta
 
@@ -1353,43 +1364,41 @@ commestibile
 "
 "
 
-altri
-
-"
-"
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
 0233000 cucurbitacee con buccia
 non commestibile
 0234000 mais dolce
 0239000 altri ortaggi a frutto
 0240000 cavoli
+
+altri
+
+eccetto pomodori
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+
+0.1
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+
+F
+
 0251000 lattughe e insalate
 
 F
@@ -1408,68 +1417,9 @@ prese le brassicacee)
 "
 "
 "
-"
-
-14
-
-0253000
-0254000
-0255000
-0256000
-F
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-0260000 legumi (freschi)
-
-0.1
-0.05
-
-eccetto pomodori
-allegato del regolamento (CE)
-n. 149/2008
-"
-
-eccetto insalata,
-Lactuca sativa L.,
-prodotti baby leaf
-(comprese le
-brassicacee)
-
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-"
-
 F
 F
-
-0270000 ortaggi a stelo
-0.1
-0280000 funghi, muschi e licheni
+F
 
 "
 
@@ -1494,6 +1444,53 @@ F
 F
 F
 
+Aminopiralid
+Amisulbrom
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0.05
+
+eccetto insalata,
+Lactuca sativa L.,
+prodotti baby leaf
+(comprese le
+brassicacee)
+
+foglie di vite
+crescione acquatico
+cicoria Witloof
+erbe fresche e fiori
+commestibili
+0260000 legumi (freschi)
+0.1
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
+
+0253000
+0254000
+0255000
+0256000
+
+"
+"
+"
+
+Amidosulfuron
+
+3
+
 0290000 alghe e organismi
 procarioti
 0300000 leguminose secche
@@ -1516,10 +1513,21 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
 
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
 "
 "
 "
@@ -1531,11 +1539,80 @@ allegato del regolamento (UE)
 n. 36/2014
 allegato del regolamento (UE)
 n. 897/2012
+
+15
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+Amitraz (amitraz
+compresi i metaboliti
+contenenti la frazione di 2,4 dimetilanilina espressi in
+amitraz)
+Amitrolo
+Anilazina
+Antrachinone
+Aramite
+
+F
+
+Asulam
+Atrazina
+
+F
+
+Azadiractina
+Azimsulfuron
+Azinfos etile
+
+F
+
+Azinfos metile
+
+F
+
+16
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
 allegato del regolamento (CE)
 n. 149/2008
 
 tutte le derrate alimentari
 secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo il decreto della
 colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
@@ -1552,112 +1629,11 @@ n. 149/2008
 allegato del regolamento (UE)
 n. 899/2012
 allegato del regolamento (CE)
+n. 1146/2014
+allegato del regolamento (CE)
 n. 149/2008
 allegato del regolamento (CE)
 n. 149/2008
-
-Amidosulfuron
-Aminopiralid
-Amisulbrom
-Amitraz (amitraz
-compresi i metaboliti
-contenenti la frazione di 2,4 dimetilanilina espressi in
-amitraz)
-Amitrolo
-Anilazina
-Aramite
-Asulam
-
-F
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-
-15
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-4
-
-5
-
-6
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-Atrazina
-
-F
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-Azadiractina
-Azimsulfuron
-Azinfos etile
-
-F
-
-Azinfos metile
-
-F
-
-Azocyclotin e
-cyhexatin (somma
-delle sostanze
-azocyclotin e cyhexatin, cacolata
-come cyhexatin)
-Azossistrobina
-Barbano
-Beflubutamid
-
-16
-
-F
-
-3
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
 allegato del regolamento (CE)
 n. 839/2008
 (modifica dell’allegato II) e allegato
@@ -1676,25 +1652,6 @@ n. 149/2008
 del regolamento
 (CE) n. 839/2008
 (modifica dell’allegato IIIB)
-allegato del regolamento (UE)
-n. 899/2012
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-allegato del regolamento (UE)
-n. 491/2014
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 1317/2013
 
 tutte le derrate alimentari
 secondo l’atto UE della
@@ -1723,6 +1680,17 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+Azocyclotin e
+cyhexatin (somma
+delle sostanze
+azocyclotin e cyhexatin, cacolata
+come cyhexatin)
+Azossistrobina
+Barbano
+
+F
+
+Beflubutamid
 Benalaxil
 
 Benfluralin
@@ -1741,7 +1709,8 @@ R-L) e relativi
 enantiomero (KIF230 S-D) e diastereomeri (KIF-230
 R-L e KIF-230 S-D)
 "
-"
+
+F
 
 3
 
@@ -1762,7 +1731,8 @@ tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 
-F
+allegato del regolamento (UE)
+n. 899/2012
 
 tutte le derrate alimentari
 secondo l’atto UE della
@@ -1773,7 +1743,16 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
+allegato del regolamento (UE)
+n. 491/2014
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 1317/2013
 allegato del regolamento (UE)
 n. 520/2011
 (modifica dell’allegato II) e allegato
@@ -1781,51 +1760,30 @@ del regolamento
 (CE) n. 149/2008
 (modifica dell’allegato IIIB)
 allegato del regolamento (CE)
-n. 149/2008
+n. 1146/2014
 allegato del regolamento (UE)
 n. 899/2012
 v. carbendazim
 allegato del regolamento (UE)
 n. 270/2012
 
+tutte le derrate alimentari
+secondo il decreto della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
 0100000 frutta
 
 allegato del regolamento (CE)
 n. 149/2008
 
-"
-"
-
-"
-"
-"
-"
-"
-
 0211000 patate
-0212000 ortaggi a radice e tubero
-tropicali
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213020 carote
-0220000 ortaggi a bulbo
-0220020 cipolle
-0220030 scalogni
-0230000 ortaggi a frutto
 
-"
-
-0240000 cavoli
-
-"
-
-0.01 (*) eccetto carote
-0.02
-0.01 (*) altri
-0.02
-0.02
-allegato del regolamento (CE)
-n. 149/2008
 "
 
 17
@@ -1843,6 +1801,34 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+18
+
 3
 
 4
@@ -1858,52 +1844,81 @@ mg/kg
 
 Osservazioni
 
-"
-"
+0212000 ortaggi a radice e tubero
+tropicali
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213020 carote
+0220000 ortaggi a bulbo
+0220020 cipolle
+0220030 scalogni
+0230000 ortaggi a frutto
 
+"
+0.01 (*) eccetto carote
+
+0.02
+0.01 (*) altri
+0.02
+0.02
+allegato del regolamento (CE)
+n. 149/2008
+0240000 cavoli
+"
 0251000 lattughe e insalate
 0.2
 0252000 foglie di spinaci e simili
+allegato del regolamento (CE)
+n. 149/2008
+0253000 foglie di vite
+"
+"
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0.2
+0256000 erbe fresche e fiori
+allegato del regocommestibili
+lamento (CE)
+n. 149/2008
+0260000 legumi (freschi)
+"
+"
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
+"
+"
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+"
+0400000 semi e frutti oleaginosi
+"
+0500000 cereali
+"
+0600000 tè, caffè, infusioni
+"
+di erbe e cacao
+0700000 luppolo
+"
+0800000 spezie
+"
+0900000 piante da zucchero
+"
 
-"
-"
-"
-"
+817.021.23
 
-0253000
-0254000
-0255000
-0256000
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
+1
 
-"
-"
-"
-"
+2
 
-0260000
-0270000
-0280000
-0290000
+Sostanza attiva
 
-"
-"
-"
-"
+Liposo- Codice
+lubile dell’UE
 
-0300000
-0400000
-0500000
-0600000
-
-"
-"
-"
 Benzalconio cloruro
 (miscela di cloruri
 di alchilbenzildimetilammonio con
@@ -1921,28 +1936,24 @@ espressa in
 bifenazato)
 Bifenile
 
-0700000
-0800000
-0900000
+3
 
-legumi (freschi)
-ortaggi a stelo
-funghi, muschi e licheni
-alghe e organismi
-procarioti
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-
-18
 
 0130000
 0500010
@@ -1950,27 +1961,17 @@ colonna 6
 0500070
 0500090
 
-allegato del regolamento (CE)
-n. 149/2008
 "
 "
+"
+"
+Bifenox
 
-0.2
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 1119/2014
+F
+
+Bifentrin
+
+F
 
 frutta a granelli
 0.01 (*)
@@ -1988,51 +1989,8 @@ lamento (UE)
 colonna 6
 n. 79/2014
 
-0154050 rose canine (cinorrodonti)
-
 0.02
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-"
-"
-"
-Bifenox
-
-F
-
-Bifentrin
-
-F
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
+0154050 rose canine (cinorrodonti)
 0256000 erbe fresche e fiori
 0.1
 commestibili
@@ -2068,27 +2026,12 @@ colonna 6
 0154000 altra piccola frutta e
 bacche
 0160000 frutta varia
-0210000 ortaggi a radice e tubero
-0211000 patate
-0220000 ortaggi a bulbo
-0231000 solanacee
-0231010 pomodori
-0231020 peperoni
-0231030 melanzane
-0232000 cucurbitacee con buccia
-commestibile
 
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
+
+allegato del regolamento (UE)
+n. 1119/2014
 
 frutta con guscio
 frutta a granelli
@@ -2111,44 +2054,7 @@ allegato del regolamento (UE)
 n. 441/2012
 "
 "
-
-0.1
-0.05
-0.1
-0.2
-0.3
-0.4
-0.3
-
 "
-eccetto patate
-
-altre
-
-allegato del regolamento (UE)
-n. 441/2012
-0.1
-
-"
-"
-"
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0241000 cavoli a infiorescenza
-
-"
-
-0242000 cavoli a testa
-
-1
-
-0.1
-0.1
-allegato del regolamento (UE)
-n. 441/2012
 
 19
 
@@ -2165,36 +2071,9 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
-"
-"
-"
-"
-"
-"
+3
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Binapacril
-
-F
-
-Bitertanolo
-
-F
-
-Bixafen
-
-20
+4
 
 5
 
@@ -2207,6 +2086,103 @@ mg/kg
 
 Osservazioni
 
+eccetto patate
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+0210000
+0211000
+0220000
+0231000
+0231010
+0231020
+0231030
+0232000
+
+ortaggi a radice e tubero
+patate
+ortaggi a bulbo
+solanacee
+pomodori
+peperoni
+melanzane
+cucurbitacee con buccia
+commestibile
+
+0.1
+0.05
+0.1
+0.2
+0.3
+0.4
+0.3
+
+"
+
+0.1
+
+"
+"
+"
+
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0241000 cavoli a infiorescenza
+
+0.1
+0.1
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0242000
+0243000
+0244000
+0251000
+0252000
+0253000
+0254000
+0255000
+0256000
+
+1
+0.1
+0.1
+2
+0.1
+0.1
+0.1
+2
+0.1
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+20
+
+cavoli a testa
 cavoli a foglia
 cavoli rapa
 lattughe e insalate
@@ -2218,14 +2194,12 @@ erbe fresche e fiori
 commestibili
 0260000 legumi (freschi)
 
-0.1
-0.1
-2
-0.1
-0.1
-0.1
-2
-0.1
+allegato del regolamento (UE)
+n. 441/2012
+
+allegato del regolamento (UE)
+n. 441/2012
+
 0.1
 
 0.5
@@ -2235,52 +2209,12 @@ con baccello
 0.1
 0280000 funghi, muschi e licheni 0.1
 0300000 leguminose secche
-
-"
-
-"
-"
-
-4
-
-0243000
-0244000
-0251000
-0252000
-0253000
-0254000
-0255000
-0256000
-
-"
-
-Boscalid
-
-3
-
-F
-
 0400000 semi e frutti oleaginosi
 0500000 cereali
 0600000 tè, caffè, infusioni
 di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine
-animale (animali terrestri) (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0100000 frutta
-0210000 ortaggi a radice e tubero
-0220000 ortaggi a bulbo
+
+altre
 
 eccetto fagioli
 freschi,
@@ -2289,20 +2223,6 @@ con baccello
 allegato del regolamento (UE)
 n. 441/2012
 "
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 1138/2013
-allegato del regolamento (UE)
-n. 834/2013
-allegato del regolamento (UE)
-n. 441/2012
 "
 "
 
@@ -2324,6 +2244,58 @@ lubile dell’UE
 "
 "
 "
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0700000
+0800000
+0900000
+1000000
+
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+
+0210000
+0220000
+0230000
+0240000
+0250000
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 1138/2013
+allegato del regolamento (UE)
+n. 834/2013
+allegato del regolamento (UE)
+n. 441/2012
+"
+"
+"
+"
+"
+
 "
 "
 "
@@ -2332,21 +2304,112 @@ lubile dell’UE
 "
 "
 "
+
+0260000
+0270000
+0270010
+0270030
+0270040
+0270050
+0270060
+0280000
+
+"
+
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+
+Binapacril
+
+F
+
+Bitertanolo
+
+F
+
+Bixafen
+Boscalid
+
+"
+"
+"
+"
+"
+
+F
+
+luppolo
+spezie
+piante da zucchero
+prodotti di origine
+animale (animali terrestri) (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0100000 frutta
+ortaggi a radice e tubero
+ortaggi a bulbo
+ortaggi a frutto
+cavoli
+ortaggi a foglia ed erbe
+fresche
+legumi (freschi)
+ortaggi a stelo
+asparagi
+sedano a gambo
+finocchi
+carciofi
+porri
+funghi, muschi e licheni
+
+0.5
+0.05
+30
+30
+4
+5
+
+"
+altri
+
+allegato del regolamento (UE)
+n. 441/2012
 "
 "
 "
 "
 "
 "
+
+21
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
 "
 "
-Bromofos-etile
-Bromopropilato
-Bromoxynil e suoi
-sali, espresso come
-bromoxynil
-Bromuconazolo
-Bromuro ione
 "
 
 3
@@ -2364,38 +2427,9 @@ mg/kg
 
 Osservazioni
 
-0230000 ortaggi a frutto
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0270010 asparagi
-0270030 sedano a gambo
-0270040 finocchi
-0270050 carciofi
-0270060 porri
-0280000 funghi, muschi e licheni
-
-"
-"
+Bromuro ione
 "
 
-0.5
-0.05
-30
-30
-4
-5
-
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
 1000000 prodotti di origine
@@ -2417,62 +2451,6 @@ colonna 6
 0110000 agrumi
 
 "
-altri
-
-allegato del regolamento (UE)
-n. 441/2012
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 310/2011
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-altra, fresca
-allegato del regolamento (CE)
-n. 839/2008
-
-21
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
 "
 "
 "
@@ -2487,11 +2465,16 @@ frutta essiccata
 
 "
 
-"
-
 ortaggi essiccati
 
 100
+
+Bromofos-etile
+Bromopropilato
+Bromoxynil e suoi
+sali, espresso come
+bromoxynil
+Bromuconazolo
 
 "
 
@@ -2515,12 +2498,78 @@ di erbe e cacao
 0110000 agrumi
 
 "
-"
 
 0120000 frutta con guscio
+
+22
+
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 310/2011
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+altra, fresca
+allegato del regolamento (CE)
+n. 839/2008
+"
+
+allegato del regolamento (CE)
+n. 839/2008
+eccetto boleti
+secchi
+allegato del regolamento (CE)
+n. 839/2008
+"
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+"
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+
 0130000 frutta a granelli
 
 0.05
+
+altra; etirimol
+compreso, calcolato come bupirimate
 
 "
 "
@@ -2553,8 +2602,17 @@ di erbe e cacao
 
 "
 "
+"
+Buprofezin
 
-22
+0700000
+0800000
+0900000
+0110000
+
+F
+
+3
 
 bacche e piccola frutta
 frutta varia
@@ -2564,78 +2622,13 @@ semi e frutti oleaginosi
 cereali
 tè, caffè, infusioni
 di erbe e cacao
-0700000 luppolo
-0800000 spezie
-
-allegato del regolamento (CE)
-n. 839/2008
-eccetto boleti
-secchi
-allegato del regolamento (CE)
-n. 839/2008
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-"
-altra; etirimol
-compreso, calcolato come bupirimate
-etirimol compreso,
-calcolato come
-bupirimate
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
+luppolo
+spezie
+piante da zucchero
+agrumi
 
 "
-Buprofezin
-
-F
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-0900000 piante da zucchero
-0110000 agrumi
-
+"
 "
 allegato del regolamento (UE)
 n. 520/2011
@@ -2669,78 +2662,36 @@ vino
 0154000 altra piccola frutta e
 bacche
 
+"
+"
+"
+"
+"
+"
+
 0120000
 0130000
 0140000
 0151000
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
+0160000 frutta varia
+0200000 ortaggi
+0300000 leguminose secche
 
-0160000
-0200000
-0300000
-0400000
-0500000
-0600000
-
+etirimol compreso,
+calcolato come
+bupirimate
+allegato del regolamento (CE)
+n. 149/2008
 "
 "
 "
-Butilato
 "
-Butraline
-
-0700000
-0800000
-0900000
-0700000
-0800000
-
-0.05
-
-frutta varia
-ortaggi
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-luppolo
-0.05
-0.05
-spezie
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-cereali
-0.1
-
-Camfecloro
-
-F
-
-0500000
-
+"
 "
 "
 
-F
-F
-
-0700000 luppolo
-0800000 spezie
-
+0.05
 allegato del regolamento (UE)
 n. 520/2011
 altri
@@ -2750,21 +2701,6 @@ n. 520/2011
 "
 "
 "
-"
-"
-"
-"
-"
-"
-
-allegato del regolamento (UE)
-n. 87/2014
-camfene clorato
-con il 67–69 %
-di cloro
-
-0.1
-0.1
 
 23
 
@@ -2781,6 +2717,16 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+"
+"
+Butilato
+"
+Butraline
+
 3
 
 4
@@ -2796,21 +2742,47 @@ mg/kg
 
 Osservazioni
 
-"
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+0700000 luppolo
+0.05
+0800000 spezie
+0.05
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0500000 cereali
+0.1
+
+Camfecloro
 
 F
 
+"
+"
+"
+
+F
+F
+F
+
+0700000 luppolo
+0800000 spezie
 1010000 carni, preparazioni a
 base di carne, frattaglie,
 sangue, grassi animali
 
-0.05
-
 "
 
 F
 
-1020000
+1020000 latte, panna, burro e
+formaggio
 
 Captafol
 "
@@ -2819,9 +2791,9 @@ Captano
 F
 F
 
-0700000
-0800000
-0110000
+0700000 luppolo
+0800000 spezie
+0110000 agrumi
 
 "
 "
@@ -2831,6 +2803,8 @@ F
 "
 "
 "
+
+24
 
 0120000
 0130000
@@ -2841,41 +2815,31 @@ F
 0140990
 0151000
 
-"
+frutta con guscio
+frutta a granelli
+albicocche
+ciliege
+pesche
+prugne
+altra frutta a nocciolo
+uve da tavola e da vino
 
-0152000
-
-"
-
-0153000
-
-"
-
-0154000
-
-"
-"
-"
-"
-"
-
-0160000
-0210000
-0220000
-0231000
-0231010
+0.1
+0.1
+0.05
 
 "
 "
-
-0231020
-0231030
-
+"
+"
+"
 "
 
-0232000
-
-24
+allegato del regolamento (UE)
+n. 87/2014
+camfene clorato
+con il 67–69 %
+di cloro
 
 eccetto carni di
 volatili; riferito al
@@ -2883,68 +2847,24 @@ grasso; somma dei
 tre composti
 indicatori Parlar
 26, 50 e 62
-latte, panna, burro e
 0.01 (*) riferito al grasso;
-formaggio
 somma dei tre
 composti indicatori
 Parlar 26, 50 e 62
-luppolo
 0.1
-spezie
 0.1
-agrumi
 allegato del regolamento (UE)
 n. 251/2013
 "
-frutta con guscio
-frutta a granelli
 "
-albicocche
 4
-ciliege
 5
-pesche
 4
-prugne
 7
-altra frutta a nocciolo
 1
-uve da tavola e da vino 0.03
+0.03
 singolarmente o
 insieme a folpet
-fragole
-allegato del regolamento (UE)
-n. 251/2013
-"
-frutti di piante arbustive
-(specie di Rubus)
-"
-altra piccola frutta e
-bacche
-frutta varia
-"
-ortaggi a radice e tubero
-"
-"
-ortaggi a bulbo
-solanacee
-0.02
-altre
-pomodori
-2
-singolarmente o
-insieme a folpet
-peperoni
-0.1
-melanzane
-2
-singolarmente o
-insieme a folpet
-cucurbitacee con buccia
-allegato del regocommestibile
-lamento (UE)
-n. 251/2013
 
 817.021.23
 
@@ -2960,41 +2880,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Carbaril
-Carbendazim e
-benomil (somma
-di benomil e
-carbendazim,
-espressa in
-carbendazim)
-
-"
-"
-"
-"
-"
-"
-"
-
-F
-
 3
 
 4
@@ -3009,6 +2894,43 @@ LMR
 mg/kg
 
 Osservazioni
+
+"
+
+0152000 fragole
+
+"
+
+"
+"
+"
+"
+"
+
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0231000 solanacee
+0.02
+0231010 pomodori
+2
+
+"
+"
+
+0231020 peperoni
+0231030 melanzane
+
+"
+
+0232000 cucurbitacee con buccia
+commestibile
+
+"
 
 0233000 cucurbitacee con buccia
 non commestibile
@@ -3032,26 +2954,8 @@ di erbe e cacao
 0900000 piante da zucchero
 1000000 prodotti di origine
 animale (animali terrestri) (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-110000 agrumi
 
-120000
-130000
-130010
-130020
-130050
-140010
-140020
-
-frutta con guscio
-frutta a granelli
-mele
-pere
-nespole del giappone
-albicocche
-ciliege
+"
 
 "
 "
@@ -3069,24 +2973,37 @@ ciliege
 "
 "
 "
-"
 
-0.2
-0.2
-0.2
+0.1
 2
-0.2
-0.5
 
 allegato del regolamento (UE)
-n. 899/2012
-allegato del regolamento (UE)
-n. 559/2011 (modifica del allegato II)
-e allegato del regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
+n. 251/2013
 "
-altra
+"
+"
+"
+"
+altre
+singolarmente o
+insieme a folpet
+singolarmente o
+insieme a folpet
+allegato del regolamento (UE)
+n. 251/2013
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -3102,18 +3019,18 @@ Derrate alimentari e oggetti d’uso
 
 2
 
+4
+
+5
+
+6
+
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
 3
-
-4
-
-5
-
-6
 
 Derrata alimentare
 
@@ -3122,34 +3039,57 @@ mg/kg
 
 Osservazioni
 
-0.2
-0.5
-0.1
-0.5
+Carbaril
+
+F
+
+Carbendazim e
+benomil (somma
+di benomil e
+carbendazim,
+espressa in
+carbendazim)
+
+110000
+
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+agrumi
 
 "
 "
 "
 "
-allegato del regolamento (UE)
-n. 559/2011 (modifica del allegato II)
-e allegato del regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
 "
-
+"
+"
 "
 "
 "
 "
 "
 
+120000
+130000
+130010
+130020
+130050
+140010
+140020
 140030
 140040
 140990
 151000
 152000
 
+frutta con guscio
+frutta a granelli
+mele
+pere
+nespole del giappone
+albicocche
+ciliege
 pesche
 prugne
 altra frutta a nocciolo
@@ -3177,12 +3117,8 @@ fragole
 163000
 
 "
-"
-"
 
 163030
-163040
-210000
 
 frutti di piante arbustive
 (specie di Rubus)
@@ -3197,50 +3133,50 @@ piccola
 frutta varia con buccia
 non commestibile,
 grande
-0.5
 manghi
-papaie
-0.2
-ortaggi a radice e tubero
-
-"
-"
-"
-"
-"
-
-220000
-231000
-231010
-231030
-231040
-
-ortaggi a bulbo
-solanacee
-pomodori
-melanzane
-okra, gombo
+0.5
 
 26
 
+0.2
+0.2
+0.2
+2
+0.2
+0.5
+0.2
+0.5
 0.1
 0.5
-0.5
-2
 
-"
-"
-"
-eccetto manghi,
-papaie
-
+allegato del regolamento (UE)
+n. 899/2012
 allegato del regolamento (UE)
 n. 559/2011 (modifica del allegato II)
 e allegato del regolamento (CE)
 n. 149/2008 (modifica dell’allegato
 IIIB)
 "
-altre
+altra
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 559/2011 (modifica del allegato II)
+e allegato del regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+IIIB)
+"
+"
+"
+"
+eccetto manghi,
+papaie
 
 817.021.23
 
@@ -3272,9 +3208,34 @@ mg/kg
 Osservazioni
 
 "
+"
 
+163040
+210000
+
+papaie
+0.2
+ortaggi a radice e tubero
+
+"
+"
+"
+"
+"
+"
+
+220000
+231000
+231010
+231030
+231040
 232000
 
+ortaggi a bulbo
+solanacee
+pomodori
+melanzane
+okra, gombo
 cucurbitacee con buccia
 commestibile
 
@@ -3318,36 +3279,25 @@ foglie di spinaci e simili
 
 "
 "
-"
-"
 
 253000
 254000
-255000
-256000
 
 foglie di vite
 crescione acquatico
-cicoria Witloof
-erbe aromatiche fresche
 
-"
-"
-"
-"
-"
+0.1
+0.5
+0.5
+2
 
-260000
-270000
-280000
-300000
-400000
-
-legumi (freschi)
-ortaggi a stelo
-funghi commestibili
-leguminose secche
-semi e frutti oleaginosi
+allegato del regolamento (UE)
+n. 559/2011 (modifica del allegato II)
+e allegato del regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+IIIB)
+"
+altre
 
 allegato del regolamento (UE)
 n. 559/2011 (modifica del allegato II)
@@ -3366,18 +3316,6 @@ n. 559/2011 (modifica del allegato II)
 e allegato del regolamento (CE)
 n. 149/2008 (modifica dell’allegato
 IIIB)
-"
-"
-
-1
-allegato del regolamento (UE)
-n. 559/2011 (modifica del allegato II)
-e allegato del regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-"
-"
-"
 "
 "
 
@@ -3398,43 +3336,6 @@ lubile dell’UE
 
 3
 
-"
-"
-"
-"
-"
-"
-
-500000
-500010
-500050
-500070
-500090
-600000
-
-"
-"
-"
-"
-
-700000
-800000
-900000
-1000000
-
-Carbetamide
-Carbossina
-Carfentrazone etile
-Cartap
-Carvone, dCarvone, lCialofop butile
-Cianamide inclusi
-sali, espressi in
-cianamide
-Cianuro di idrogeno
-"
-
-28
-
 4
 
 5
@@ -3448,6 +3349,46 @@ mg/kg
 
 Osservazioni
 
+1
+
+"
+"
+
+255000
+256000
+
+cicoria Witloof
+erbe aromatiche fresche
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+260000
+270000
+280000
+300000
+400000
+500000
+500010
+500050
+500070
+500090
+600000
+
+legumi (freschi)
+ortaggi a stelo
+funghi commestibili
+leguminose secche
+semi e frutti oleaginosi
 cereali
 orzo
 avena
@@ -3456,6 +3397,39 @@ frumento
 tè, caffè, infusioni
 di erbe e cacao
 
+"
+"
+"
+"
+
+700000
+800000
+900000
+1000000
+
+luppolo
+spezie
+piante da zucchero
+prodotti di origine
+animale (animali terrestri) (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
+Carbetamide
+
+28
+
+allegato del regolamento (UE)
+n. 559/2011 (modifica del allegato II)
+e allegato del regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+IIIB)
+"
+"
+"
+"
+"
 0.01 (*) altri
 1.5
 1.5
@@ -3473,50 +3447,6 @@ IIIB)
 "
 "
 "
-
-luppolo
-spezie
-piante da zucchero
-prodotti di origine
-animale (animali terrestri) (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0211000 patate
-5
-3
-0211000 patate
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-farina di cereali
-6
-0500000 cereali
-15
-
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-
-allegato del regolamento (CE)
-n. 149/2008
 allegato del regolamento (CE)
 n. 149/2008
 
@@ -3529,55 +3459,28 @@ di origine vegetale e animale. O del DFI
 
 2
 
-4
-
-5
-
-6
-
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
-3
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
+Carbofurano (somma di carbofurano
+(incluso carbofurano
+generato da carbosulfan, benfuracarb o
+furatiocarb) e
+3-idrossi-carbofurano espressa in
+carbofurano)
+Carbossina
+Carfentrazone etile
+Cartap
+Carvone, dCarvone, lCialofop butile
+Cianamide inclusi
+sali, espressi in
+cianamide
+Cianuro di idrogeno
+"
 Ciclanilide
-
 F
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-allegato del regolamento (UE)
-n. 1317/2013
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 491/2014
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-v. azociclotin
-allegato del regolamento (UE)
-n. 737/2014
-
 Ciclopropene, 1MetilCiclossidim inclusi
 prodotti di degradazione e di reazione
 che possono essere
@@ -3589,74 +3492,80 @@ e/o S-diossido di
 acido 3-idrossi-3(3-tienil)glutarico
 (BH 517-5-OHTGSO2) o i relativi
 esteri di meti
-Ciexatin
-Ciflufenamid (somma di ciflufenamid
-(isomero Z) e del
-relativo isomero E)
-Ciflutrin incluse
-F
-altre miscele degli
-isomeri costituenti
-(somma degli
-isomeri)
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
+3
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
+4
 
-0110000 agrumi
+5
 
-0120000
-0130000
-0140010
-0140020
-0140030
-0140040
-0140990
-0151010
-0151020
+6
 
-frutta con guscio
-frutta a granelli
-albicocche
-ciliege
-pesche
-prugne
-altra frutta a nocciolo
-uve da tavola
-uve da vino
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+tutte le derrate alimentari
+secondo il decreto della
+colonna 6
+
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0211000 patate
+5
+0211000 patate
+3
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+farina di cereali
+6
+0500000 cereali
+15
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
 allegato del regolamento (UE)
-n. 737/2014 (modifica dell’allegato
-II) e allegato del
-regolamento (UE)
-n. 491/2014 (modifica dell’allegato
-IIIB)
-"
-"
-0.3
-0.2
-0.3
-0.2
-0.02
-0.2
-0.3
+n. 2015/399
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+
+allegato del regolamento (UE)
+n. 1317/2013
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 491/2014
 
 29
 
@@ -3673,16 +3582,71 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+Ciexatin
+Ciflufenamid (somma di ciflufenamid
+(isomero Z) e del
+relativo isomero E)
+Ciflutrin incluse
+F
+altre miscele degli
+isomeri costituenti
+(somma degli
+isomeri)
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0110000 agrumi
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+0120000
+0130000
+0140010
+0140020
+0140030
+0140040
+0140990
+0151010
+0151020
+0152000
+
 "
 
 F
 
-0152000 fragole
-
-"
-
-F
-
 "
 
 F
@@ -3694,9 +3658,7 @@ F
 "
 "
 "
-"
 
-F
 F
 F
 F
@@ -3716,39 +3678,43 @@ bacche
 0231010 pomodori
 0231020 peperoni
 0231030 melanzane
-0232000 cucurbitacee con buccia
-commestibile
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
 
 30
 
-3
+v. azociclotin
+allegato del regolamento (UE)
+n. 737/2014
 
-4
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
-5
+frutta con guscio
+frutta a granelli
+albicocche
+ciliege
+pesche
+prugne
+altra frutta a nocciolo
+uve da tavola
+uve da vino
+fragole
 
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
+allegato del regolamento (UE)
+n. 737/2014 (modifica dell’allegato
+II) e allegato del
+regolamento (UE)
+n. 491/2014 (modifica dell’allegato
+IIIB)
+"
+"
+0.3
+0.2
+0.3
+0.2
+0.02
+0.2
+0.3
 allegato del regolamento (UE)
 n. 737/2014 (modifica dell’allegato
 II) e allegato del
@@ -3763,59 +3729,10 @@ IIIB)
 0.3
 0.1
 
-allegato del regolamento (UE)
-n. 737/2014 (modifica dell’allegato
-II) e allegato del
-regolamento (UE)
-n. 491/2014 (modifica dell’allegato
-IIIB)
-"
-
-F
-F
-F
-F
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0241000 cavoli a infiorescenza
-0242000 cavoli a testa
-
-0.2
-
-F
-F
-F
-F
-
-0242020
-0243000
-0243010
-0243020
-
-0.3
-0.3
-0.3
-0.3
-
-cavoli cappucci
-cavoli a foglia
-cavoli cinesi
-cavoli ricci
-
 "
 "
 "
 altre
-
-"
-"
-"
-eccetto cavolo a
-testa
-altri
 
 817.021.23
 
@@ -3850,7 +3767,47 @@ Osservazioni
 
 F
 
-0244000 cavoli rapa
+0232000 cucurbitacee con buccia
+commestibile
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0241000 cavoli a infiorescenza
+0242000 cavoli a testa
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+0242020
+0243000
+0243010
+0243020
+0244000
 
 "
 "
@@ -3876,82 +3833,41 @@ sativa L.
 "
 "
 "
-"
 
 F
 F
 F
-F
 
-0253000
-0254000
-0255000
-0256000
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
 
-"
-"
-"
-"
+cavoli cappucci
+cavoli a foglia
+cavoli cinesi
+cavoli ricci
+cavoli rapa
 
-F
-F
-F
-F
-
-0260000
-0270000
-0280000
-0290000
-
-"
-"
-"
+allegato del regolamento (UE)
+n. 737/2014 (modifica dell’allegato
+II) e allegato del
+regolamento (UE)
+n. 491/2014 (modifica dell’allegato
+IIIB)
 "
 
-F
-F
-F
-F
-
-0300000
-0400000
-0500000
-0600000
+0.2
+0.3
+0.3
+0.3
+0.3
 
 "
 "
 "
-"
-
-F
-F
-F
-F
-
-0700000
-0800000
-0900000
-1000000
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-legumi (freschi)
-ortaggi a stelo
-funghi, muschi e licheni
-alghe e organismi
-procarioti
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
+eccetto cavolo a
+testa
+altri
 
 allegato del regolamento (UE)
 n. 737/2014 (modifica dell’allegato
@@ -3967,19 +3883,6 @@ II) e allegato del
 regolamento (UE)
 n. 491/2014 (modifica dell’allegato
 IIIB)
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 "
 "
 "
@@ -3999,9 +3902,48 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-3
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
 
 Cimoxanil
+Cinidon-etile
+(somma di cinidonetile e del relativo
+E-isomero)
+Cipermetrina
+F
+
+3
 
 4
 
@@ -4016,20 +3958,41 @@ mg/kg
 
 Osservazioni
 
+0256000 erbe fresche e fiori
+commestibili
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-
-Cinidon-etile
-(somma di cinidonetile e del relativo
-E-isomero)
-Cipermetrina
-F
-
 0100000 frutta
+ortaggi a radice e tubero
+ortaggi a bulbo
+ortaggi a frutto
+cavoli
+lattughe e insalate
+foglie di spinaci e simili
+foglie di vite
+crescione acquatico
+cicoria Witloof
+2
+erbe fresche e fiori
+commestibili
 
 "
 "
@@ -4064,97 +4027,30 @@ F
 0255000
 0256000
 
-ortaggi a radice e tubero
-ortaggi a bulbo
-ortaggi a frutto
-cavoli
-lattughe e insalate
-foglie di spinaci e simili
-foglie di vite
-crescione acquatico
-cicoria Witloof
-2
-erbe fresche e fiori
-commestibili
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0260000
-0270000
-0280000
-0290000
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0300000
-0400000
-0500000
-0600000
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0700000
-0800000
-0900000
-1000000
-
-Ciproconazolo
-
-F
-
-0110000
-
-legumi (freschi)
-ortaggi a stelo
-funghi, muschi e licheni
-alghe e organismi
-procarioti
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-agrumi
-
 "
 "
 
 F
 F
 
-0120000 frutta con guscio
-0130000 frutta a granelli
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
 
 32
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 allegato del regolamento (UE)
 n. 978/2011
 allegato del regolamento (CE)
@@ -4173,20 +4069,6 @@ allegato del regolamento (UE)
 n. 520/2011
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 1004/2013
-"
-"
 
 817.021.23
 
@@ -4197,18 +4079,18 @@ di origine vegetale e animale. O del DFI
 
 2
 
-4
-
-5
-
-6
-
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
 3
+
+4
+
+5
+
+6
 
 Derrata alimentare
 
@@ -4219,6 +4101,12 @@ Osservazioni
 
 "
 "
+
+F
+F
+
+"
+"
 "
 "
 
@@ -4227,18 +4115,54 @@ F
 F
 F
 
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Ciproconazolo
+
+F
+
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+0110000 agrumi
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+0120000
+0130000
 0140000
 0151010
 0151020
 0152000
-
-frutta a nocciolo
-uve da tavola
-uve da vino
-fragole
-
-0.2
-0.2
 
 "
 
@@ -4284,85 +4208,39 @@ bacche
 "
 "
 "
-"
 
 F
 F
 F
-F
 
-0253000
-0254000
-0255000
-0256000
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
 
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-
-0260000
-0270000
-0270010
-0270030
-0270050
-0270060
-0280000
-
-"
-
-F
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola
+uve da vino
+fragole
 
 "
 "
 "
 "
-
-F
-F
-F
-F
-
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-legumi (freschi)
-ortaggi a stelo
-asparagi
-sedano a gambo
-carciofi
-porri
-funghi, muschi e licheni
-
 "
-
-0.05
-0.1
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 1004/2013
+"
+"
+"
 0.2
-0.1
-0.5
-
+0.2
 allegato del regolamento (UE)
 n. 1004/2013
 "
@@ -4375,17 +4253,6 @@ n. 1004/2013
 eccetto valerianella
 allegato del regolamento (UE)
 n. 1004/2013
-"
-"
-"
-"
-"
-altri
-
-allegato del regolamento (UE)
-n. 1004/2013
-"
-"
 "
 "
 "
@@ -4406,6 +4273,40 @@ Liposo- Codice
 lubile dell’UE
 
 "
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
 "
 "
 "
@@ -4419,39 +4320,37 @@ Ciprodinil
 
 F
 
-Ciprosulfamide
-Ciromazina
 "
 "
 "
 "
 "
 "
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
 "
 "
+
+F
+F
+
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+
+F
 
 34
 
 3
-
-0700000
-0800000
-0900000
-1000000
 
 4
 
@@ -4466,82 +4365,259 @@ mg/kg
 
 Osservazioni
 
-luppolo
-"
-spezie
-"
-piante da zucchero
-"
-prodotti di origine ani"
-male (animali terrestri)
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (UE)
-colonna 6
-n. 1004/2013
-0500030 mais
-0.01 (*)
-0100000 frutta
-allegato del regolamento (UE)
-n. 61/2014
-"
-0210000 ortaggi a radice e tubero
-0220000 ortaggi a bulbo
-"
-0231000 solanacee
-0.05
-altre
-0231010 pomodori
-0.6
-0231020 peperoni
-1.5
-0231030 melanzane
-0.6
-0232000 cucurbitacee con buccia 2
-eccetto cetrioli,
-commestibile
-zucchine
-0232010 cetrioli
-1.5
-0232030 zucchine
-1.7
-0233000 cucurbitacee con buccia
-allegato del regonon commestibile
-lamento (UE)
-n. 61/2014
-0234000 mais dolce
-"
-0239000 altri ortaggi a frutto
-"
-0240000 cavoli
-"
-0251000 lattughe e insalate
-0.05
-altre
-0251010 valerianella
-12
-0251020 insalata, Lactuca
-2.4
-sativa L.
-0251060 rucola
-3
-0252000 foglie di spinaci e simili
-allegato del regolamento (UE)
-n. 61/2014
-0253000 foglie di vite
-"
-0254000 crescione acquatico
-"
-0255000 cicoria Witloof
-"
 0256000 erbe fresche e fiori
-"
 commestibili
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0270010 asparagi
+0270030 sedano a gambo
+0270050 carciofi
+0270060 porri
+0280000 funghi, muschi e licheni
+
+"
+
+0.05
+0.1
+0.2
+0.1
+0.5
+
+allegato del regolamento (UE)
+n. 1004/2013
+"
+
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+0110000 agrumi
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0151000 uve da tavola e da vino
+0152000 fragole
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0154010 mirtilli
+0154030 ribes a grappoli (rosso,
+nero e bianco)
+0154040 uva spina
+
+"
+altri
+
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 1004/2013
+"
+"
+"
+"
+"
+"
+3
+5
+5
+5
+
+altra
 
 817.021.23
 
 Livelli massimi per i residui di antiparassitari nei o sui prodotti
 di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+
+F
+
+0160000 frutta varia
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+0200000 ortaggi
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Ciprosulfamide
+Ciromazina
+
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
+0500030 mais
+0100000 frutta
+
+"
+"
+"
+"
+"
+"
+"
+
+0210000
+0220000
+0231000
+0231010
+0231020
+0231030
+0232000
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+ortaggi a radice e tubero
+ortaggi a bulbo
+solanacee
+pomodori
+peperoni
+melanzane
+cucurbitacee con buccia
+commestibile
+0232010 cetrioli
+0232030 zucchine
+0233000 cucurbitacee con buccia
+non commestibile
+0234000
+0239000
+0240000
+0251000
+0251010
+0251020
+
+mais dolce
+altri ortaggi a frutto
+cavoli
+lattughe e insalate
+valerianella
+insalata, Lactuca
+sativa L.
+0251060 rucola
+
+allegato del regolamento (UE)
+n. 1004/2013
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+0.01 (*)
+
+0.05
+0.6
+1.5
+0.6
+2
+
+allegato del regolamento (UE)
+n. 61/2014
+"
+"
+altre
+
+eccetto cetrioli,
+zucchine
+
+1.5
+1.7
+
+0.05
+12
+2.4
+
+allegato del regolamento (UE)
+n. 61/2014
+"
+"
+"
+altre
+
+3
+
+35
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -4567,23 +4643,43 @@ mg/kg
 
 Osservazioni
 
-0.05
-
 "
-eccetto sedano a
-gambo
+
+0252000 foglie di spinaci e simili
 
 "
 "
+"
+"
 
+0253000
+0254000
+0255000
+0256000
+
+allegato del regolamento (UE)
+n. 61/2014
+"
+"
+"
+"
+
+"
+"
+
+foglie di vite
+crescione acquatico
+cicoria Witloof
+erbe fresche e fiori
+commestibili
 0260000 legumi (freschi)
 0270000 ortaggi a stelo
 
 "
 "
 
-1.5
 0270030 sedano a gambo
+1.5
 0280000 funghi, muschi e licheni 0.05
 
 "
@@ -4626,8 +4722,6 @@ come setossidim)
 "
 "
 "
-"
-"
 
 0100000
 
@@ -4650,8 +4744,6 @@ frutta
 0401050
 0401060
 0401070
-0401090
-0402000
 
 ortaggi
 leguminose secche
@@ -4661,18 +4753,14 @@ arachidi
 semi di girasole
 semi di colza
 semi di soia
-semi di cotone
-frutti oleaginosi
+
+36
+
+0.05
 
 "
-"
-"
-
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-
+eccetto sedano a
+gambo
 eccetto funghi
 coltivati
 
@@ -4696,23 +4784,15 @@ n. 839/2008
 0.5
 1
 10
-0.5
 
 "
 "
 altri
 
-allegato del regolamento (CE)
-n. 839/2008
-"
-"
-"
-
-35
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -4722,12 +4802,6 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
-
-"
-"
-Clodinafop
-
-F
 
 3
 
@@ -4744,9 +4818,29 @@ mg/kg
 
 Osservazioni
 
+"
+"
+
+0401090 semi di cotone
+0402000 frutti oleaginosi
+
+"
+"
+
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
 0100000 frutta
+
+"
+"
+"
+Clodinafop
+
+F
 
 "
 "
@@ -4780,15 +4874,17 @@ Clofentezine
 "
 "
 "
-"
-"
-
-36
 
 ortaggi
 leguminose secche
 semi e frutti oleaginosi
 cereali
+
+0.5
+allegato del regolamento (CE)
+n. 839/2008
+"
+"
 
 0.1
 
@@ -4804,9 +4900,8 @@ prodotti di origine animale (animali terrestri)
 0151010 uve da tavola
 0151010- mini kiwi
 001
-0151020 uve da vino
-0152000 fragole
 
+"
 "
 "
 allegato del regolamento (UE)
@@ -4838,18 +4933,11 @@ IIIB)
 
 eccetto mini kiwi
 
-1
-allegato del regolamento (CE)
-n. 839/2008 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
+37
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -4859,8 +4947,6 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
-
-"
 
 3
 
@@ -4876,6 +4962,14 @@ LMR
 mg/kg
 
 Osservazioni
+
+"
+"
+
+0151020 uve da vino
+0152000 fragole
+
+"
 
 "
 
@@ -4909,11 +5003,6 @@ IIIB)
 "
 eccetto cetrioli
 
-"
-"
-"
-"
-
 0234000
 0239000
 0240000
@@ -4932,29 +5021,19 @@ IIIB)
 
 "
 "
-"
-"
-"
-"
-"
-
-0260000
-0270000
-0280000
-0300000
-0400000
-0500000
-0600000
-
-"
-
-0700000
 
 "
 "
 
 "
 "
+"
+"
+"
+
+38
+
+1
 
 ortaggi a radice e tubero
 ortaggi a bulbo
@@ -4971,33 +5050,23 @@ altri ortaggi a frutto
 cavoli
 ortaggi a foglia ed erbe
 fresche
-legumi (freschi)
-ortaggi a stelo
-funghi, muschi e licheni
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
+0260000 legumi (freschi)
 
+allegato del regolamento (CE)
+n. 839/2008 (modifica dell’allegato
+II) e allegato del
+regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+IIIB)
 "
 altre
 
 "
-"
-"
-"
-"
-"
-"
-"
-
-37
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -5010,77 +5079,22 @@ lubile dell’UE
 
 "
 "
+"
+"
+"
+"
+
+0270000
+0280000
+0300000
+0400000
+0500000
+0600000
+
+"
+"
+"
 Clomazone
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-Clormequat
-
-0800000 spezie
-0900000 piante da zucchero
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0.02
-0700000 luppolo
-0.02
-0800000 spezie
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0110000 agrumi
-
-"
-"
-"
-"
-
-0120000
-0130000
-0130020
-0140000
-
-"
-
-0150000 bacche e piccola frutta
-
 Clopiralid
 Clorantraniliprolo
 
@@ -5113,68 +5127,6 @@ F
 
 Cloridazon
 
-38
-
-frutta con guscio
-frutta a granelli
-pere
-frutta a nocciolo
-
-0.05
-0.2
-
-"
-"
-allegato del regolamento (UE)
-n. 777/2013
-allegato del regolamento (UE)
-n. 322/2012
-allegato del regolamento (UE)
-n. 36/2014
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-
-allegato del regolamento (UE)
-n. 899/2012
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 1138/2013
-allegato del regolamento (CE)
-n. 839/2008
-allegato del regolamento (UE)
-n. 737/2014
-"
-eccetto pere
-allegato del regolamento (UE)
-n. 737/2014
-"
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-"
-"
-"
-"
-"
-
 3
 
 4
@@ -5190,137 +5142,81 @@ mg/kg
 
 Osservazioni
 
-0160000
-0210000
-0220000
-0230000
-0240000
-0250000
-
-frutta varia
-ortaggi a radice e tubero
-ortaggi a bulbo
-ortaggi a frutto
-cavoli
-ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni 0.05
-
-"
-"
-"
-"
-"
-
-0280010 funghi coltivati
-0290000 alghe e organismi
-procarioti
-
-"
-"
-"
-
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-
-"
-"
-"
-"
-"
-
-0500010
-0500050
-0500070
-0500090
-0600000
-
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-1000000
-
-orzo
-avena
-segale
-frumento
+ortaggi a stelo
+funghi, muschi e licheni
+leguminose secche
+semi e frutti oleaginosi
+cereali
 tè, caffè, infusioni
 di erbe e cacao
-
-0.05
-
-allegato del regolamento (UE)
-n. 737/2014
-"
-"
-eccetto avena,
-frumento, orzo,
-segale
-
-2
-5
-3
-2
-
-Cloropicrin
-"
-Clorotalonil
-"
-
-0211000 patate
-
-F
-
-"
-"
-eccetto funghi
-coltivati
-
-10
-
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo il decreto della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0.02
 0700000 luppolo
-0.02
-0.02
 0800000 spezie
-0100000 frutta
+0.02
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
-Clorobenzilato
-
 "
 "
 "
 "
 "
 "
-
+"
+"
+"
 allegato del regolamento (UE)
-n. 737/2014
-"
-"
-"
-"
+n. 777/2013
+allegato del regolamento (UE)
+n. 322/2012
+allegato del regolamento (CE)
+n. 2017/1016
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
 allegato del regolamento (CE)
 n. 149/2008
 
 allegato del regolamento (UE)
-n. 441/2012
-
-0.05
+n. 899/2012
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 1138/2013
+allegato del regolamento (CE)
+n. 839/2008
 
 39
 
@@ -5352,8 +5248,204 @@ mg/kg
 
 Osservazioni
 
+Clormequat
+
+0110000 agrumi
+
+"
+"
+"
 "
 
+0120000
+0130000
+0130020
+0140000
+
+"
+"
+"
+"
+"
+"
+"
+
+0150000
+0160000
+0210000
+0220000
+0230000
+0240000
+0250000
+
+"
+"
+"
+
+frutta con guscio
+frutta a granelli
+pere
+frutta a nocciolo
+
+bacche e piccola frutta
+frutta varia
+ortaggi a radice e tubero
+ortaggi a bulbo
+ortaggi a frutto
+cavoli
+ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni 0.05
+
+"
+"
+
+0280010 funghi coltivati
+0290000 alghe e organismi
+procarioti
+
+"
+"
+"
+
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+
+"
+"
+"
+"
+"
+
+0500010
+0500050
+0500070
+0500090
+0600000
+
+"
+"
+"
+
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+
+40
+
+0.05
+0.2
+
+orzo
+avena
+segale
+frumento
+tè, caffè, infusioni
+di erbe e cacao
+
+allegato del regolamento (UE)
+n. 737/2014
+"
+eccetto pere
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+"
+"
+"
+"
+"
+"
+"
+eccetto funghi
+coltivati
+
+10
+
+0.05
+
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+eccetto avena,
+frumento, orzo,
+segale
+
+2
+5
+3
+2
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+"
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+Clorobenzilato
+
+F
+
+Cloropicrin
+"
+Clorotalonil
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+1000000 prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0700000 luppolo
+0.02
+0.02
+0800000 spezie
+0100000 frutta
+
+"
+allegato del regolamento (CE)
+n. 149/2008
+
+allegato del regolamento (UE)
+n. 441/2012
+
+"
+"
+
+0211000 patate
+0.05
 0212000 ortaggi a radice e tubero
 tropicali
 
@@ -5361,10 +5453,10 @@ tropicali
 
 0213000 altri ortaggi a radice e
 tubero, escluse le barbabietole da zucchero
-"
 0220000 ortaggi a bulbo
-0230000 ortaggi a frutto
 "
+"
+0230000 ortaggi a frutto
 0240000 cavoli
 "
 0250000 ortaggi a foglia ed erbe
@@ -5377,18 +5469,18 @@ fresche
 sedano a gambo
 0270030 sedano a gambo
 10
-10
 0270060 porri
+10
 0280000 funghi, muschi e licheni
 allegato del regolamento (UE)
 n. 441/2012
+"
 0290000 alghe e organismi
-"
 procarioti
-"
 0300000 leguminose secche
-0400000 semi e frutti oleaginosi
 "
+"
+0400000 semi e frutti oleaginosi
 0500000 cereali
 "
 0600000 tè, caffè, infusioni
@@ -5396,34 +5488,15 @@ procarioti
 di erbe e cacao
 0700000 luppolo
 "
-"
 0800000 spezie
-0900000 piante da zucchero
 "
+"
+0900000 piante da zucchero
 tutte le derrate alimentari
 allegato del regosecondo l’atto UE della
 lamento (CE)
 colonna 6
 n. 149/2008
-0110000 agrumi
-allegato del regolamento (CE)
-n. 839/2008
-0120000 frutta con guscio
-"
-0.5
-altri
-0130000 frutta a granelli
-0130010 mele
-0.01
-0130020 pere
-0.01
-0.2
-0130030 cotogne
-0140000 frutta a nocciolo
-0.05
-altri
-0140020 ciliege
-0.2
 
 "
 "
@@ -5446,36 +5519,15 @@ Cloroxuron
 
 F
 
-Clorpirifos
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-
-40
-
 allegato del regolamento (UE)
 n. 441/2012
 "
 
+41
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -5485,6 +5537,109 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+Clorpirifos
+
+F
+
+0110000 agrumi
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+0120000
+0130000
+0130010
+0130020
+0130030
+0140000
+0140020
+0140030
+0140040
+0151010
+0151020
+0152000
+0153000
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+0.03
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+
+"
+
+F
+
+"
+
+F
+
+0.05
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213020 carote
+0.07
+
+42
 
 3
 
@@ -5501,20 +5656,13 @@ mg/kg
 
 Osservazioni
 
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
+frutta con guscio
+frutta a granelli
+mele
+pere
+cotogne
+frutta a nocciolo
+ciliege
 pesche
 prugne
 uve da tavola
@@ -5527,106 +5675,21 @@ frutti di piante arbustive
 0154000 altra piccola frutta e
 bacche
 
+0.5
+0.01
+0.01
+0.2
+0.05
+0.2
 0.01
 0.1
 0.05
 0.5
 0.2
 0.05
-
-altre
-
-"
-"
-"
-
-F
-F
-F
-
 0.01
 0.5
 0.05
-
-altri
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-0211000 patate
-0.03
-0212000 ortaggi a radice e tubero
-tropicali
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213020 carote
-0213080 ramolaccio
-0220000 ortaggi a bulbo
-0220020 cipolle
-0220030 scalogni
-0231000 solanacee
-0231010 pomodori
-0231020 peperoni
-0231030 melanzane
-0232000 cucurbitacee con buccia
-commestibile
-
-0140030
-0140040
-0151010
-0151020
-0152000
-0153000
 
 0154030 ribes a grappoli (rosso,
 nero e bianco)
@@ -5644,6 +5707,17 @@ non commestibile
 
 0.05
 
+allegato del regolamento (CE)
+n. 839/2008
+"
+altri
+
+altri
+
+altre
+
+altri
+
 0.01
 allegato del regolamento (CE)
 n. 839/2008
@@ -5652,9 +5726,80 @@ altra
 0.01
 allegato del regolamento (CE)
 n. 839/2008
+allegato del regolamento (CE)
+n. 839/2008
+altri
 
-0.05
-0.07
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+4
+
+5
+
+6
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+0213080
+0220000
+0220020
+0220030
+0231000
+0231010
+0231020
+0231030
+0232000
+
+ramolaccio
+ortaggi a bulbo
+cipolle
+scalogni
+solanacee
+pomodori
+peperoni
+melanzane
+cucurbitacee con buccia
+commestibile
+
 0.08
 0.05
 0.1
@@ -5664,32 +5809,6 @@ n. 839/2008
 0.07
 0.07
 
-allegato del regolamento (CE)
-n. 839/2008
-altri
-
-altri
-
-altre
-
-allegato del regolamento (CE)
-n. 839/2008
-
-41
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
 "
 
 F
@@ -5711,6 +5830,17 @@ F
 F
 F
 F
+
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0241000 cavoli a infiorescenza
+0242000 cavoli a testa
+0242020 cavoli cappucci
+0243000 cavoli a foglia
+0243010 cavoli cinesi
+0244000 cavoli rapa
 
 "
 
@@ -5730,8 +5860,8 @@ F
 0250000 ortaggi a foglia ed erbe
 fresche
 0260000 legumi (freschi)
-0.05
 0270000 ortaggi a stelo
+0.05
 0270050 carciofi
 0.1
 0270060 porri
@@ -5756,69 +5886,26 @@ F
 "
 "
 "
-"
 
 F
 F
 F
-F
-
-0700000
-0800000
-0900000
-1000000
-
-Clorpirifos metile
-
-F
-
-Clorprofam
-
-F
-
-42
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0241000 cavoli a infiorescenza
-0242000 cavoli a testa
-0242020 cavoli cappucci
-0243000 cavoli a foglia
-0243010 cavoli cinesi
-0244000 cavoli rapa
 
 leguminose secche
 semi e frutti oleaginosi
 cereali
 tè, caffè, infusioni
 di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
 
-0100000 frutta
+altri
 
+altre
+
+allegato del regolamento (CE)
+n. 839/2008
 "
 
 0.05
@@ -5846,20 +5933,12 @@ n. 839/2008
 "
 "
 "
-"
-allegato del regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 839/2008 (modifica dell’allegato
-IIIB)
-allegato del regolamento (UE)
-n. 79/2014
+
+43
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -5869,6 +5948,25 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+"
+
+F
+
+Clorpirifos metile
+
+F
+
+1000000 prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
+Clorprofam
+
+F
+
+0100000 frutta
 
 "
 "
@@ -5925,10 +6023,6 @@ F
 F
 F
 
-Clortiamid
-"
-Clortoluron
-
 0213000 altri ortaggi a radice e
 tubero, escluse le barbabietole da zucchero
 0220000 ortaggi a bulbo
@@ -5953,27 +6047,10 @@ di erbe e cacao
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0700000 luppolo
-0.05
-0800000 spezie
-0.05
-0100000 frutta
-
-"
-"
-"
-"
-
-0200000
-0300000
-0400000
-0500000
 
 Clorsulfuron
-Clortal-dimetile
+
+44
 
 3
 
@@ -5990,11 +6067,15 @@ mg/kg
 
 Osservazioni
 
-ortaggi
-leguminose secche
-semi e frutti oleaginosi
-cereali
-
+"
+allegato del regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+II) e allegato del
+regolamento (CE)
+n. 839/2008 (modifica dell’allegato
+IIIB)
+allegato del regolamento (UE)
+n. 79/2014
 allegato del regolamento (UE)
 n. 79/2014
 "
@@ -6016,22 +6097,11 @@ n. 79/2014
 "
 allegato del regolamento (CE)
 n. 149/2008
-allegato del regolamento (UE)
-n. 899/2012
-
-allegato del regolamento (UE)
-n. 87/2014
-"
-"
-"
-
-0.1
-
-43
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -6041,6 +6111,8 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+Clortal-dimetile
 
 3
 
@@ -6057,9 +6129,36 @@ mg/kg
 
 Osservazioni
 
+Clortiamid
+"
+Clortoluron
+
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0700000 luppolo
+0.05
+0800000 spezie
+0.05
+0100000 frutta
+
+"
+"
+"
+"
 "
 
-0600000 tè, caffè, infusioni
+0200000
+0300000
+0400000
+0500000
+0600000
+
+ortaggi
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
 di erbe e cacao
 
 "
@@ -6113,31 +6212,17 @@ Clotianidina
 
 0250000 ortaggi a foglia ed erbe
 fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
 
-"
-"
-"
-"
-"
-"
-"
+allegato del regolamento (UE)
+n. 899/2012
+
+allegato del regolamento (UE)
+n. 87/2014
 "
 "
 "
 
-44
+0.1
 
 ortaggi a radice e tubero
 ortaggi a bulbo
@@ -6170,6 +6255,88 @@ n. 500/2013
 allegato del regolamento (UE)
 n. 500/2013
 "
+
+45
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+"
+
+"
+"
+"
+"
+
+Composti del
+mercurio
+Composti del rame
+(rame)
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0260000
+0270000
+0280000
+0290000
+
+"
+"
+"
+"
+
+Clozolinate
+
+3
+
+F
+
+legumi (freschi)
+ortaggi a stelo
+funghi, muschi e licheni
+alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0110000 agrumi
+
 "
 "
 "
@@ -6178,6 +6345,74 @@ n. 500/2013
 "
 "
 "
+"
+"
+"
+"
+
+15
+15
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+"
+come Cu
+"
+allegato del regolamento (CE)
+n. 149/2008
+come Cu
+"
+
+15
+
+"
+
+"
+"
+"
+"
+
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0151000 uve da tavola e da vino
+
+"
+"
+
+"
+
+0152000 fragole
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+
+"
+"
+"
+
+0210000 ortaggi a radice e tubero 15
+15
+0220000 ortaggi a bulbo
+0230000 ortaggi a frutto
+15
+
+"
+
+46
+
+15
+15
+
+allegato del regolamento (CE)
+n. 149/2008
+come Cu
 "
 "
 
@@ -6195,15 +6430,199 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
-Clozolinate
-Composti del
-mercurio
-Composti del rame
-(rame)
+3
 
-F
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+
+0240000 cavoli
+
+"
+"
+"
+
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+
+"
+"
+
+0270010 asparagi
+0280000 funghi, muschi e licheni
+
+"
+
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0900010 barbabietole da zucchero
+1011010 carne muscolare suina
+1011020 grasso suino
+1011030 fegato di suini
+1011040 rognoni di suini
+1011050 frattaglie commestibili
+(diverse da fegato e
+rognoni) di suini
+1011990 altri «carni suine»
+1012010 carne muscolare
+di bovini
+1012020 tessuto adiposo di bovini
+1012030 fegato di bovini
+1012040 rognoni di bovini
+1012050 frattaglie commestibili
+bovine
+1012990 altre carni di bovini
+1013010 carne muscolare ovina
+
+allegato del regolamento (CE)
+n. 149/2008
+"
+
+20
+15
+
+"
+eccetto asparagi;
+come Cu
+come Cu
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
+
+15
+5
+5
+30
+30
+30
+
+"
+"
+eccetto barbabietole da zucchero;
+come Cu
+come Cu
+"
+"
+"
+"
+"
+
+5
+5
+
+"
+"
+
+5
+30
+30
+30
+
+"
+"
+"
+"
+
+5
+5
+
+"
+"
+
+5
+
+47
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+48
 
 3
 
@@ -6220,127 +6639,131 @@ mg/kg
 
 Osservazioni
 
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0110000 agrumi
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola e da vino
+1013020 grasso ovino
+1013030 fegato ovino
+1013040 rognone ovino
+1013050 frattaglie commestibili
+ovine
+1013990 altri «carni ovine»
+1014010 carne muscolare caprina
+1014020 grasso caprino
+1014030 fegato caprino
+1014040 rognone caprino
+1014050 frattaglie commestibili
+caprine
+1014990 altri «carni caprine»
+1015010 carne muscolare
+di equini
+1015020 tessuto adiposo di equini
+1015030 fegato di equini
+1015040 rognoni di equidi
+1015050 frattaglie commestibili
+di cavalli, asini, muli
+e bardotti
+1015990 altre carni di equini
+1016010 carne muscolare
+di pollame
+1016020 tessuto adiposo
+di pollame
+1016030 fegato di pollame
+1016040 rognoni di volatili
+1016050 frattaglie commestibili
+di volatili
+1017010 carne muscolare di altri
+animali terrestri
+d’allevamento
+1017020 tessuto adiposo di altri
+animali terrestri
+d’’allevamento
+1017030 fegato di altri animali
+terrestri d’allevamento
+1017040 rognoni di altri animali
+terrestri d’allevamento
+1017050 frattaglie commestibili
+d’altri animali domestici
+
+5
+30
+30
+30
 
 "
-"
-
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0151000
-
-"
-"
-
-"
-
-15
-0152000 fragole
-0153000 frutti di piante arbustive 15
-(specie di Rubus)
-15
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-
-"
-"
-"
-"
-
-0210000
-0220000
-0230000
-0240000
-
 "
 "
 "
 
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
+5
+5
+5
+30
+30
+30
+
+"
+"
+"
+"
+"
+"
+
+5
+5
 
 "
 "
 
-0270010 asparagi
-15
-0280000 funghi, muschi e licheni
+5
+30
+30
+30
+
+"
+"
+"
+"
+
+5
+5
+
+"
+"
+
+5
 
 "
 
-0290000 alghe e organismi
-procarioti
+30
+30
+30
+
+"
+"
+"
+
+5
 
 "
 
-15
-15
+5
 
-ortaggi a radice e tubero 15
-ortaggi a bulbo
-15
-ortaggi a frutto
-15
-cavoli
-
-20
-
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-"
-come Cu
-"
-allegato del regolamento (CE)
-n. 149/2008
-come Cu
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-come Cu
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-eccetto asparagi;
-come Cu
-come Cu
-allegato del regolamento (CE)
-n. 149/2008
 "
 
-45
+30
+
+"
+
+30
+
+"
+
+30
+
+"
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -6351,27 +6774,34 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+
 3
 
-"
-"
-"
-"
+4
 
-0300000
-0400000
-0500000
-0600000
+5
 
-"
-"
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 "
 Cyazofamid
 
-0700000
-0800000
-0900010
-0100000
+1017990 altre carni di altri animali 5
+terrestri d’allevamento
+2
+1020000 latte, panna, burro e
+formaggio
+1030000 uova di volatili
+2
+0100000 frutta
 
 "
 "
@@ -6426,48 +6856,29 @@ Cyazofamid
 "
 "
 "
+"
 
 0700000
 0800000
 0900000
+1000000
 
-46
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-barbabietole da zucchero 15
-frutta
-
+Dalapon
 "
-"
-"
+
+0700000
+0800000
+
 "
 
 "
 "
-come Cu
+
+"
 allegato del regolamento (UE)
 n. 897/2012
-"
 ortaggi a radice e tubero
+"
 "
 ortaggi a bulbo
 solanacee
@@ -6518,11 +6929,18 @@ luppolo
 spezie
 piante da zucchero
 "
+"
+prodotti di origine animale (animali terrestri)
+luppolo
+0.1
+spezie
+0.1
+
+49
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -6533,9 +6951,13 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-
 3
+
+Daminozide (somma di daminozide e
+1,1-dimetilidrazina
+(UDHM) espressa
+in daminozide)
+Dazomet
 
 4
 
@@ -6550,22 +6972,17 @@ mg/kg
 
 Osservazioni
 
-1000000 prodotti di origine animale (animali terrestri)
-0700000 luppolo
-0.1
-0.1
-0800000 spezie
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 
-Dalapon
-"
-Daminozide (somma di daminozide e
-1,1-dimetilidrazina
-(UDHM) espressa
-in daminozide)
-Dazomet
+allegato del regolamento (UE)
+n. 87/2014
+allegato del regolamento (CE)
+n. 149/2008
+riferito alla parte
+commestibile
+
 DDT (somma di
 tutti gli isomeri e
 di DDE + TDE)
@@ -6626,10 +7043,22 @@ F
 0140000
 
 "
+"
+
+F
+F
+
+"
 
 F
 
 0152000 fragole
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+
+50
 
 frutta con guscio
 frutta a granelli
@@ -6642,15 +7071,6 @@ frutta a nocciolo
 
 0.1
 0.2
-
-"
-
-allegato del regolamento (UE)
-n. 87/2014
-allegato del regolamento (CE)
-n. 149/2008
-riferito alla parte
-commestibile
 
 riferito alla parte
 commestibile
@@ -6672,43 +7092,51 @@ e allegato del regolamento (UE)
 n. 441/2012 (modifica dell’allegato
 IIIB)
 "
-
-47
+"
+"
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
 2
+
+4
+
+5
+
+6
 
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
+3
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 
 F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
 F
 F
 F
@@ -6720,21 +7148,29 @@ F
 F
 F
 
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0210000 ortaggi a radice e tubero
-0220000 ortaggi a bulbo
-0230000 ortaggi a frutto
-0231010 pomodori
-0231020 peperoni
-0231030 melanzane
-0231040 okra, gombo
-0232010 cetrioli
-0232030 zucchine
-0241000 cavoli a infiorescenza
+0160000
+0210000
+0220000
+0230000
+0231010
+0231020
+0231030
+0231040
+0232010
+0232030
+0241000
+
+frutta varia
+ortaggi a radice e tubero
+ortaggi a bulbo
+ortaggi a frutto
+pomodori
+peperoni
+melanzane
+okra, gombo
+cetrioli
+zucchine
+cavoli a infiorescenza
 
 "
 "
@@ -6753,6 +7189,12 @@ F
 0243010
 0243020
 0244000
+
+cavoli a testa
+cavoli a foglia
+cavoli cinesi
+cavoli ricci
+cavoli rapa
 
 "
 "
@@ -6774,32 +7216,6 @@ sativa L.
 0251030 indivia
 0252000 foglie di spinaci e simili
 0252010 spinaci
-
-48
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-cavoli a testa
-cavoli a foglia
-cavoli cinesi
-cavoli ricci
-cavoli rapa
-
-"
-"
 
 0.2
 0.3
@@ -6841,10 +7257,11 @@ altre
 
 eccetto spinaci
 
+51
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -6854,21 +7271,6 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
 
 "
 
@@ -6930,6 +7332,23 @@ di erbe e cacao
 
 F
 
+52
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 allegato del regolamento (UE)
 n. 524/2011 (modifica del allegato II)
 e allegato del regolamento (UE)
@@ -6973,11 +7392,10 @@ n. 441/2012 (modifica dell’allegato
 IIIB)
 "
 
-49
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -7101,8 +7519,6 @@ Dicamba
 
 "
 
-50
-
 frutta con guscio
 frutta a granelli
 frutta a nocciolo
@@ -7110,10 +7526,11 @@ uve da tavola e da vino
 
 1.5
 
+53
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -7186,6 +7603,8 @@ Diclorvos
 
 Dicofol
 
+54
+
 ortaggi
 leguminose secche
 semi e frutti oleaginosi
@@ -7253,11 +7672,10 @@ IIIB)
 allegato del regolamento (UE)
 n. 899/2012
 
-51
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -7330,6 +7748,20 @@ non commestibile
 0232030
 0233000
 
+0.01 (*)
+0.02
+eccetto semi di
+zucca
+0.15
+0.25
+0.01 (*)
+0.02
+0.05
+0.02
+0.1
+0.2
+riferito al grasso
+
 "
 "
 
@@ -7348,6 +7780,9 @@ formaggio
 1030000 uova di volatili
 pesci
 
+0.02
+0.05
+
 "
 "
 "
@@ -7356,27 +7791,11 @@ fegato di pesce
 uova di pesce
 crostacei
 
-"
+0.2
+0.2
+0.05
 
-0.01 (*)
-0.02
-eccetto semi di
-zucca
-0.15
-0.25
-0.01 (*)
-0.02
-0.05
-0.02
-0.1
-0.2
-riferito al grasso
-0.15
-0.02
-0.05
-0.2
-0.2
-0.05
+"
 
 "
 "
@@ -7389,17 +7808,25 @@ molluschi
 "
 "
 "
+"
 
-0210000 ortaggi a radice e tubero
+0210000
+0220000
+0220020
+0220030
+
+0.15
+
 0.05
-0220000 ortaggi a bulbo
-0220020 cipolle
+0.05
+
+ortaggi a radice e tubero
+0.05
+ortaggi a bulbo
+cipolle
 0.1
-
-52
-
-0.05
-0.05
+scalogni
+0.2
 
 "
 
@@ -7415,10 +7842,11 @@ n. 149/2008
 "
 altri
 
+55
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -7445,9 +7873,7 @@ mg/kg
 Osservazioni
 
 "
-"
 
-0220030 scalogni
 0230000 ortaggi a frutto
 
 "
@@ -7466,16 +7892,6 @@ Osservazioni
 0255000
 0256000
 
-cavoli
-lattughe e insalate
-foglie di spinaci e simili
-foglie di vite
-crescione acquatico
-cicoria Witloof
-0.1
-erbe fresche e fiori
-commestibili
-
 "
 "
 "
@@ -7490,69 +7906,57 @@ commestibili
 "
 "
 "
-
-0300000
-0400000
-0500000
-0600000
-
 "
 "
 "
 Difenilammina
-
-0700000
-0800000
-0900000
-
 Difenoconazolo
+"
+"
+"
+"
+"
+"
+"
 
-0100000
+56
+
+cavoli
+lattughe e insalate
+foglie di spinaci e simili
+foglie di vite
+crescione acquatico
+cicoria Witloof
+0.1
+erbe fresche e fiori
+commestibili
 
 legumi (freschi)
 ortaggi a stelo
 funghi, muschi e licheni
 alghe e organismi
 procarioti
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
 di erbe e cacao
-luppolo
-spezie
-piante da zucchero
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-frutta
-
-"
-"
-"
-"
-"
-"
-"
-
-0210000
-0220000
-0231000
-0231010
-0231020
-0231030
-0232000
-
-ortaggi a radice e tubero
-ortaggi a bulbo
-solanacee
-pomodori
-peperoni
-melanzane
-cucurbitacee con buccia
+0100000 frutta
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0231000 solanacee
+0231010 pomodori
+0231020 peperoni
+0231030 melanzane
+0232000 cucurbitacee con buccia
 commestibile
 
-0.2
 allegato del regolamento (CE)
 n. 149/2008
 "
@@ -7590,11 +7994,10 @@ altre
 allegato del regolamento (UE)
 n. 834/2013
 
-53
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -7636,84 +8039,96 @@ non commestibile
 "
 "
 "
-
-0241010
-0243000
-0251000
-0251020
-
-"
-
-0.5
-
 "
 "
 
-broccoli
-cavoli a foglia
-lattughe e insalate
-insalata, Lactuca
-sativa L.
-0251060 rucola
+0241010 broccoli
+0243000 cavoli a foglia
+0251000 lattughe e altre insalate
+0251010 valerianella
+0251030 indivia
 0252000 foglie di spinaci e simili
 
 "
 "
 "
 "
+"
+"
+"
+"
+"
 
-0253000
-0254000
-0255000
-0256000
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori commestibili
+0256010 cerfoglio
+0256030 foglie di sedano
+0256040 prezzemolo
+0256080 basilico
+0260000 legumi (freschi)
 
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
+0270010 asparagi
+0270020 cardi
+0270030 sedano a gambo
+0270040 finocchi
+0270050 carciofi
+0270060 porri
+0270070 rabarbaro
+0270080 germogli di bambù
+0270090 cuori di palma
+0270990 altri «ortaggi a stelo»
+0280000 funghi, muschi e licheni
+
+"
+
+0290000 alghe e organismi
+procarioti
+
+"
+
+0.5
 1
+2
+3
+7
+0.7
 
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+eccetto broccoli,
+cavoli a foglia
 
-0260000
-0270010
-0270020
-0270030
-0270040
-0270050
-0270060
-0270070
-0270080
-0270090
-0270990
-0280000
+altre
 
-legumi (freschi)
-asparagi
-cardi
-sedano a gambo
-finocchi
-carciofi
-porri
-rabarbaro
-germogli di bambù
-cuori di palma
-altri ortaggi a stelo
-funghi, muschi e licheni
+allegato del regolamento (UE)
+n. 834/2013
+"
+"
+1
+3
 
+altri
+
+10
+10
+10
+10
+allegato del regolamento (UE)
+n. 834/2013
 0.05
 4
 2.5
@@ -7724,53 +8139,15 @@ funghi, muschi e licheni
 0.05
 0.05
 0.05
-
-"
-
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-
-"
-"
-"
-
-54
-
-1
-2
-1
-3
-
-"
-"
-eccetto broccoli,
-cavoli a foglia
-
-altre
-
-2
-allegato del regolamento (UE)
-n. 834/2013
-"
-"
 allegato del regolamento (UE)
 n. 834/2013
 "
 
-allegato del regolamento (UE)
-n. 834/2013
-"
-"
-"
-"
+57
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -7781,6 +8158,9 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
 "
 
 3
@@ -7802,12 +8182,15 @@ Diflubenzuron
 
 F
 
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
 0600000 tè, caffè, infusioni
 di erbe e cacao
 0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
+1000000 prodotti di origine animale – animali terrestri
 0110000 agrumi
 
 "
@@ -7872,7 +8255,8 @@ F
 Diflufenican
 Dimetaclor
 Dimetenamid
-Dimetipin
+
+58
 
 frutta varia
 ortaggi
@@ -7894,10 +8278,10 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
 
+"
+"
+"
 "
 "
 "
@@ -7930,14 +8314,11 @@ allegato del regolamento (CE)
 n. 149/2008
 allegato del regolamento (CE)
 n. 149/2008
-allegato del regolamento (UE)
-n. 899/2012
-
-55
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -7947,6 +8328,11 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+Dimetipin
+Dimetoato (somma
+di dimetoato e
+ometoato)
 
 3
 
@@ -7963,11 +8349,16 @@ mg/kg
 
 Osservazioni
 
-Dimetoato (somma
-di dimetoato e
-ometoato)
-
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 0110000 agrumi
+
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+ciliege
+bacche e piccola frutta
 
 "
 "
@@ -8008,20 +8399,14 @@ ometoato)
 
 2
 
-56
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-ciliege
-bacche e piccola frutta
-
 0.02
 0.2
 0.5
 
 0.02
 
+allegato del regolamento (UE)
+n. 899/2012
 allegato del regolamento (CE)
 n. 1097/2009 (modifica dell’allegato
 II) e allegato del
@@ -8050,10 +8435,11 @@ IIIB)
 eccetto cipolline
 verdi
 
+59
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -8137,6 +8523,8 @@ di erbe e cacao
 0151000
 0152000
 
+60
+
 frutta con guscio
 frutta a granelli
 frutta a nocciolo
@@ -8176,11 +8564,10 @@ n. 51/2014
 "
 "
 
-57
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -8217,8 +8604,6 @@ lubile dell’UE
 "
 "
 "
-
-58
 
 3
 
@@ -8302,10 +8687,11 @@ n. 51/2014
 0253000 foglie di vite
 "
 
+61
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -8319,6 +8705,34 @@ lubile dell’UE
 "
 "
 "
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Dimossistrobina
+Diniconazolo
+Dinocap
+"
+
+F
+F
+
+"
+"
+"
+Dinoseb
+
+F
+F
+F
+
+62
 
 4
 
@@ -8350,31 +8764,6 @@ commestibili
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Dimossistrobina
-Diniconazolo
-Dinocap
-"
-
-F
-F
-
-"
-"
-"
-Dinoseb
-
-F
-F
-F
 
 Dinotefuran
 
@@ -8412,7 +8801,6 @@ colonna 6
 0100000 frutta
 0.05
 0151020 uve da vino
-
 0232010 cetrioli
 0.05
 0700000 luppolo
@@ -8445,11 +8833,10 @@ n. 149/2008
 allegato del regolamento (UE)
 n. 491/2014
 
-59
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -8590,8 +8977,6 @@ F
 
 Dioxation
 
-60
-
 F
 
 0.02
@@ -8634,10 +9019,11 @@ n. 899/2012
 "
 "
 
+63
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -8718,6 +9104,19 @@ di erbe e cacao
 "
 "
 "
+"
+"
+"
+Ditiocarbammati
+(Dimetil-, Etilenbis-, Propilen-bis-)
+"
+"
+"
+"
+"
+"
+
+64
 
 frutta a granelli
 albicocche
@@ -8741,40 +9140,21 @@ n. 839/2008
 0.01 (*)
 3
 
-"
-"
-"
-Ditiocarbammati
-(Dimetil-, Etilenbis-, Propilen-bis-)
-"
-
 0110000 agrumi
 
 5
 
-"
-"
-"
-"
-"
-
-0120110
-0130000
-0140000
-0151000
-0152000
+0120110 noci comuni
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0151000 uve da tavola e da vino
+0152000 fragole
 
 0.1
 5
 2
 5
 10
-
-noci comuni
-frutta a granelli
-frutta a nocciolo
-uve da tavola e da vino
-fragole
 
 allegato del regolamento (CE)
 n. 839/2008
@@ -8799,11 +9179,10 @@ CS2
 "
 "
 
-61
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -8845,7 +9224,7 @@ Osservazioni
 0154030 ribes a grappoli (rosso,
 nero e bianco)
 0154040 uva spina
-olive
+0161030 olive
 0163020 banane
 0163030 manghi
 0163040 papaie
@@ -8871,58 +9250,12 @@ olive
 "
 "
 
-0213010
-0213020
-0213030
-0213040
-0213060
-0213070
-
 0.5
 0.2
 0.3
 0.2
 0.2
 0.2
-
-"
-"
-"
-"
-"
-altri; determinato
-come CS2
-determinato come
-CS2
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0213080
-0213090
-0220010
-0220020
-0220030
-0231010
-0231020
-0231030
-0231040
-0232000
-
 2
 0.2
 0.5
@@ -8945,41 +9278,39 @@ CS2
 "
 "
 
-"
-
-0233000
-
 1
 
 "
 
 "
 
-0240000
-
-1
+0213010 barbabietole rosse
+0213020 carote
+0213030 sedani-rapa
+0213040 rafano (cren)
+0213060 pastinaca
+0213070 prezzemolo a grossa
+radice
+0213080 ramolaccio
+0213090 scorzonere
+0220010 aglio
+0220020 cipolle
+0220030 scalogni
+0231010 pomodori
+0231020 peperoni
+0231030 melanzane
+0231040 okra, gombo
+0232000 cucurbitacee con buccia
+commestibile
+0233000 cucurbitacee con buccia
+non commestibile
+0240000 cavoli
 
 "
-
-0241010 broccoli
-
-1
-
 "
 "
 "
 "
-
-0241020
-0242010
-0242020
-0243000
-
-1
-2
-3
-0.5
-
 altri; determinato
 come CS2
 determinato come
@@ -8987,43 +9318,61 @@ CS2
 "
 "
 "
+"
+"
+"
+
+1
+
+"
+
+0242010 cavoli di Bruxelles
+
+2
+
+"
+"
+
+0242020 cavoli cappucci
+0243000 cavoli a foglia
+
+3
+0.5
+
+"
+
+0243020 cavoli ricci
+
+2
+
+altri; determinato
+come CS2
+determinato come
+CS2
+"
 eccetto cavoli
 ricci; determinato
 come CS2
+determinato come
+CS2
 
-62
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
-barbabietole rosse
-carote
-sedani-rapa
-rafano (cren)
-pastinaca
-prezzemolo a grossa
-radice
-ramolaccio
-scorzonere
-aglio
-cipolle
-scalogni
-pomodori
-peperoni
-melanzane
-okra, gombo
-cucurbitacee con buccia
-commestibile
-cucurbitacee con buccia
-non commestibile
-cavoli
-
-cavolfiori
-cavoli di Bruxelles
-cavoli cappucci
-cavoli a foglia
+65
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -9033,6 +9382,12 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+"
+"
+"
+"
+"
 
 3
 
@@ -9049,69 +9404,29 @@ mg/kg
 
 Osservazioni
 
-"
-
-0243020 cavoli ricci
-
-2
-
-"
-"
-"
-"
-"
-"
-
-0244000
-0251000
-0252010
-0254000
-0255000
-0256000
-
-1
 5
 2
 0.3
 0.5
 5
 
-determinato come
-CS2
 "
 "
 "
 "
 "
-"
-
-"
-
-0260010
 
 1
 
 "
-
-"
-
-0260020
 
 0.1
 
 "
 
-"
-
-0260030
-
 1
 
 "
-
-"
-
-0260040
 
 0.1
 
@@ -9122,15 +9437,32 @@ CS2
 "
 "
 "
+"
 
-0270010
-0270030
-0270060
-0270070
-0300000
+0251000 lattughe e altre insalate
+0252010 spinaci
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori
+commestibili
+0260010 fagioli freschi,
+con baccello
+0260020 fagioli freschi,
+senza baccello
+0260030 piselli freschi,
+con baccello
+0260040 piselli freschi, senza
+baccello
+0270010 asparagi
+0270030 sedano a gambo
+0270040 finocchi
+0270060 porri
+0270070 rabarbaro
+0300000 leguminose secche
 
 0.5
 0.5
+0.05
 3
 0.5
 0.05
@@ -9174,21 +9506,25 @@ CS2
 "
 "
 "
+Diuron
 
-0500050
-0500070
-0500090
-0610000
-0700000
-0800000
-
+0500050 avena
 2
+0500070 segale
 1
+0500090 frumento
 1
+0610000 tè
 0.1
+0700000 luppolo
 25
+0800000 spezie
 25
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
+"
 "
 "
 "
@@ -9213,40 +9549,20 @@ CS2
 "
 "
 "
+allegato del regolamento (UE)
+n. 777/2013
 
-cavoli rapa
-lattughe e insalate
-spinaci
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-fagioli freschi, con
-baccello
-fagioli freschi, senza
-baccello
-piselli freschi, con
-baccello
-piselli freschi, senza
-baccello
-asparagi
-sedano a gambo
-porri
-rabarbaro
-leguminose secche
+"
+"
+"
+"
 
-avena
-segale
-frumento
-tè
-luppolo
-spezie
-
-63
+66
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -9257,7 +9573,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-Diuron
 DNOC
 
 3
@@ -9275,11 +9590,6 @@ mg/kg
 
 Osservazioni
 
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (UE)
-colonna 6
-n. 777/2013
 tutte le derrate alimentari
 allegato del regosecondo l’atto UE della
 lamento (CE)
@@ -9362,11 +9672,14 @@ foglie di vite
 commestibili
 0260000 legumi (freschi)
 0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
 
 "
 "
-
-64
+"
+"
 
 0130010 mele
 
@@ -9400,11 +9713,14 @@ n. 1138/2013
 "
 "
 "
+"
+"
+
+67
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -9414,18 +9730,6 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Emamectina benzoato
 
 3
 
@@ -9442,30 +9746,29 @@ mg/kg
 
 Osservazioni
 
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-0110000 agrumi
+"
+"
+"
+"
+
+0300000
+0400000
+0500000
+0600000
 
 "
 "
 "
 "
-"
-"
-"
-"
-"
-"
+
+0700000
+0800000
+0900000
+1000000
+
+Emamectina benzoato
+
+0110000
 
 "
 "
@@ -9508,6 +9811,33 @@ di erbe e cacao
 0240000
 0251000
 
+"
+
+0251020 insalata, Lactuca
+sativa L.
+
+68
+
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
+di erbe e cacao
+luppolo
+spezie
+piante da zucchero
+prodotti di origine animale (animali terrestri)
+agrumi
+
+"
+"
+"
+"
+"
+"
+"
+"
+
 frutta varia
 ortaggi a radice e tubero
 ortaggi a bulbo
@@ -9515,6 +9845,8 @@ ortaggi a frutto
 cavoli
 lattughe e insalate
 1
+
+0.25
 
 allegato del regolamento (UE)
 n. 293/2013
@@ -9539,12 +9871,14 @@ eccetto indivia,
 insalata, Lactuca
 sativa L.; emamectina benzoato B1a,
 espressa in emamectina
-
-65
+emamectina
+benzoato B1a,
+espressa in emamectina
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -9569,24 +9903,6 @@ LMR
 mg/kg
 
 Osservazioni
-
-0.25
-
-emamectina
-benzoato B1a,
-espressa in emamectina
-"
-allegato del regolamento (UE)
-n. 293/2013
-"
-"
-"
-"
-
-"
-
-0251020 insalata, Lactuca
-sativa L.
 
 "
 "
@@ -9635,8 +9951,8 @@ sativa L.
 0900000
 1000000
 
-Endosulfan
 F
+Endosulfan
 (somma degli
 isomeri alfa e beta
 e del solfato di
@@ -9650,11 +9966,14 @@ F
 
 Eptacloro/Eptacloro epossido
 "
+"
+"
+"
 
 F
-
-66
-
+F
+F
+F
 F
 
 foglie di vite
@@ -9680,6 +9999,13 @@ tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 
+"
+allegato del regolamento (UE)
+n. 293/2013
+"
+"
+"
+"
 "
 "
 "
@@ -9708,13 +10034,21 @@ n. 978/2011
 0100000 frutta
 0.01 (*) calcolato come
 eptacloro
-0.01 (*) "
 0200000 ortaggi
+0.01 (*) "
+0500000 cereali
+0.01 (*) "
+prodotti cereali
+0.002 (*) "
+0610000 tè
+0.02
+"
+
+69
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -9729,13 +10063,7 @@ lubile dell’UE
 "
 "
 "
-"
-"
-"
 
-F
-F
-F
 F
 F
 F
@@ -9818,8 +10146,14 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
 Esaconazolo
+Essitiazox
+
+70
 
 3
 
@@ -9836,35 +10170,35 @@ mg/kg
 
 Osservazioni
 
-0500000 cereali
-prodotti cereali
-0610000 tè
-0640000 semi di cacao
-0700000 luppolo
-0800000 spezie
-1010000 carni, preparazioni a
+semi di cacao
+luppolo
+spezie
+carni, preparazioni a
 base di carne, frattaglie,
 sangue, grassi animali
 1020000 latte, panna, burro e
 formaggio
 1030000 uova di volatili
 
-0.01 (*) "
-0.002 (*) "
 0.02
-"
 0.02
-"
-0.02
-"
 0.1
-"
 0.2
+
+"
+"
+"
 riferito al grasso;
 calcolato come
 eptacloro
-0.1
 "
+
+0640000
+0700000
+0800000
+1010000
+
+0.1
 0.02
 
 0.5
@@ -9899,12 +10233,13 @@ allegato del regolamento (CE)
 n. 149/2008
 allegato del regolamento (UE)
 n. 899/2012
-
-67
+allegato del regolamento (UE)
+n. 592/2012
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -9915,7 +10250,7 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-Essitiazox
+Etalfluralina
 
 3
 
@@ -9934,9 +10269,6 @@ Osservazioni
 
 Etefon
 
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -9967,8 +10299,6 @@ colonna 6
 0154000 altra piccola frutta e
 0.05
 bacche
-
-Etalfluralina
 
 "
 
@@ -10009,14 +10339,16 @@ non commestibile
 0250000 ortaggi a foglia ed erbe
 fresche
 0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
 
 "
 "
 "
 "
 "
-
-68
+"
+"
 
 0.05
 0.6
@@ -10025,8 +10357,6 @@ fresche
 0.5
 1
 
-allegato del regolamento (UE)
-n. 592/2012
 allegato del regolamento (UE)
 n. 777/2013
 allegato del regolamento (UE)
@@ -10066,11 +10396,14 @@ n. 559/2011
 "
 "
 "
+"
+"
+
+71
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -10081,8 +10414,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
 "
 
 "
@@ -10106,6 +10437,8 @@ in etofumesate)
 "
 "
 
+72
+
 4
 
 5
@@ -10119,8 +10452,6 @@ mg/kg
 
 Osservazioni
 
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
 0290000 alghe e organismi
 procarioti
 0300000 leguminose secche
@@ -10149,8 +10480,6 @@ Etofenprox
 
 F
 
-"
-"
 "
 "
 "
@@ -10190,6 +10519,11 @@ lattughe e insalate
 0252030 foglie di bietole da costa
 e di barbabietole
 
+0.1
+0.1
+1
+0.1
+
 allegato del regolamento (UE)
 n. 293/2013
 allegato del regolamento (UE)
@@ -10202,16 +10536,10 @@ n. 524/2011
 eccetto prodotti
 baby leaf (comprese le brassicacee)
 
-0.1
-0.1
-1
-0.1
-
-69
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -10287,8 +10615,6 @@ Etossichina
 Etossisulfuron
 Etridiazolo
 
-70
-
 F
 
 tutte le derrate alimentari
@@ -10331,10 +10657,11 @@ n. 617/2014
 allegato del regolamento (CE)
 n. 149/2008
 
+73
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -10408,6 +10735,8 @@ fresche
 "
 "
 
+74
+
 frutta con guscio
 frutta a granelli
 frutta a nocciolo
@@ -10443,11 +10772,10 @@ n. 1050/2009, rettifica del 19.12.2009
 "
 altri
 
-71
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -10498,32 +10826,34 @@ procarioti
 0500090
 0600000
 
-orzo
-segale
-frumento
-tè, caffè, infusioni
-di erbe e cacao
-
 "
 "
 "
 Fenamidona
 
-0700000
-0800000
-0900000
-0100000
-
-luppolo
-spezie
-piante da zucchero
-frutta
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+0100000 frutta
 
 "
 
-72
+0151020 vino
 
-vino
+"
+
+0211000 patate
+
+"
+
+0212000 ortaggi a radice e tubero
+tropicali
+
+orzo
+segale
+frumento
+tè, caffè, infusioni
+di erbe e cacao
 
 allegato del regolamento (CE)
 n. 839/2008 (modifica dell’allegato
@@ -10556,134 +10886,13 @@ n. 1050/2009, rettifica del 19.12.2009
 "
 "
 allegato del regolamento (UE)
-n. 893/2010 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-5-Metil-5-phenyl3-phenylaminoimidazolidin-2,4-dione
-compreso
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-
-0210000 ortaggi a radice e tubero
-
-"
-
-0220000 ortaggi a bulbo
-
-0.1
-
-"
-"
-"
-"
-"
-"
-"
-
-0220040
-0231010
-0231020
-0231030
-0231040
-0231990
-0232000
-
-0.5
-0.5
-0.02
-0.5
-0.02
-0.02
-
-"
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0241010 broccoli
-0241020 cavolfiori
-0241990 altri cavoli a
-infiorescenza
-0242010 cavoli di Bruxelles
-0242020 cavoli cappucci
-0242990 altri cavoli a testa
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-cipolline verdi
-pomodori
-peperoni
-melanzane
-okra, gombo
-altre solanacee
-cucurbitacee con buccia
-commestibile
-
+n. 2016/567
+5-Metil-5-phenyl3-phenylaminoimidazolidin-2,4dione compreso
 allegato del regolamento (UE)
-n. 893/2010 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-eccetto cipolline
-verdi
+n. 2016/567
+"
 
-allegato del regolamento (UE)
-n. 893/2010 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-"
-"
-"
-0.2
-0.2
-0.02
-0.02
-0.1
-0.02
-
-73
+75
 
 817.021.23
 
@@ -10698,6 +10907,40 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Fenarimol
+"
+"
+"
+"
+"
+"
+"
+"
+
+76
+
 3
 
 4
@@ -10713,121 +10956,75 @@ mg/kg
 
 Osservazioni
 
+0213000 altri ortaggi a radice e
 "
-
+tubero, escluse le barbabietole da zucchero
+0220000 ortaggi a bulbo
+"
+0230000 ortaggi a frutto
+"
+0241000 cavoli a infiorescenza
+0.02 (*) altri
+5
+0241010 broccoli
+0241020 cavolfiori
+0.2
+0242000 cavoli a testa
+allegato del regolamento (UE)
+n. 2016/567
 0243000 cavoli a foglia
-
 "
 "
-"
-"
-"
-"
-
 0244000 cavoli rapa
 0250000 ortaggi a foglia ed erbe
+"
 fresche
 0260000 legumi (freschi)
+"
 0270000 ortaggi a stelo
-0.02
-0270060 porri
-0.2
+"
 0280000 funghi, muschi e licheni
-
 "
 "
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
 "
 "
-
-0300000
-0400000
-0500000
-0600000
-
+0400000 semi e frutti oleaginosi
+0500000 cereali
 "
+0600000 tè, caffè, infusioni
 "
-"
-Fenarimol
-
-0700000
-0800000
-0900000
-0110000
-
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
 di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-agrumi
-
+0700000 luppolo
+"
+0800000 spezie
 "
 "
-"
-"
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0140010
-0140020
-0140030
-0151010
-0151020
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-albicocche
-ciliege
-pesche
-uve da tavola
-uve da vino
-
-74
-
-0.02
-0.5
-1
-0.3
-0.2
-0.3
-
-allegato del regolamento (UE)
-n. 893/2010 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-"
-"
-"
-eccetto porri
-allegato del regolamento (UE)
-n. 893/2010 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-"
-"
-"
-"
-"
-"
-"
+0900000 piante da zucchero
+1000000 prodotti di origine ani"
+male – animali terrestri
+0110000 agrumi
 allegato del regolamento (UE)
 n. 318/2014
 "
+0120000 frutta con guscio
+0130000 frutta a granelli
 "
+0140000 frutta a nocciolo
+0.02
 altra
+0140010 albicocche
+0.5
+0140020 ciliege
+1
+0140030 pesche
+0.3
+0151010 uve da tavola
+0.2
+0151020 uve da vino
+0.3
 
 817.021.23
 
@@ -10901,8 +11098,8 @@ di erbe e cacao
 0152000 fragole
 0153000 frutti di piante arbustive 0.2
 (specie di Rubus)
-0.2
 0154000 altra piccola frutta e
+0.2
 bacche
 0160000 frutta varia
 
@@ -10970,7 +11167,7 @@ n. 893/2010
 "
 "
 
-75
+77
 
 817.021.23
 
@@ -10991,6 +11188,23 @@ lubile dell’UE
 Fenbuconazolo
 Fenbutatin ossido
 
+Fenclorfos (somma
+di fenclorfos e
+fenclorfosoxon,
+espressa in
+fenclorfos)
+Fenexamid
+
+"
+"
+"
+"
+
+"
+"
+
+78
+
 F
 
 3
@@ -11020,58 +11234,7 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-
-Fenclorfos (somma
-di fenclorfos e
-fenclorfosoxon,
-espressa in
-fenclorfos)
-Fenexamid
-
 0100000 frutta
-
-"
-"
-"
-"
-"
-"
-
-0210000
-0220000
-0230000
-0240000
-0251000
-0252000
-
-"
-"
-"
-"
-
-0253000
-0254000
-0255000
-0256000
-
-"
-
-76
-
-ortaggi a radice e tubero
-ortaggi a bulbo
-ortaggi a frutto
-cavoli
-lattughe e insalate
-50
-foglie di spinaci e simili
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-0300000 leguminose secche
 
 "
 "
@@ -11084,25 +11247,29 @@ rettifica del
 19.12.2009
 allegato del regolamento (CE)
 n. 149/2008
+
 allegato del regolamento (UE)
 n. 834/2013 (modifica del allegato II)
-e allegato del regolamento (UE)
+e allegato del
+regolamento (UE)
 n. 508/2011 (modifica dell’allegato
 IIIB)
+0210000 ortaggi a radice e tubero
 "
-"
-"
-"
+0220000 ortaggi a bulbo
+0.05 (*) eccetto cipolle
+0.8
+0220020 cipolle
+0230000 ortaggi a frutto
 allegato del regolamento (UE)
 n. 834/2013 (modifica del allegato II)
-e allegato del regolamento (UE)
+e allegato del
+regolamento (UE)
 n. 508/2011 (modifica dell’allegato
 IIIB)
+0240000 cavoli
 "
-"
-"
-"
-"
+0251000 lattughe e altre insalate 50
 
 817.021.23
 
@@ -11118,52 +11285,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
-"
-"
-"
-"
-"
-Fenitrotion
-Fenmedifam
-Fenotrina
-
-F
-
-Fenoxaprop-etile
-"
-"
-"
-"
-Fenoxaprop-P
-Fenoxicarb
-Fenpiroximate
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
 3
 
 4
@@ -11179,21 +11300,75 @@ mg/kg
 
 Osservazioni
 
+"
+
+0252000 foglie di spinaci e simili
+
+"
+"
+"
+"
+
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori
+commestibili
+0260010 fagioli freschi,
+con baccello
+0300000 leguminose secche
+
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+Fenitrotion
+Fenmedifam
+Fenotrina
+Fenoxaprop-etile
+"
+
+F
+
+allegato del regolamento (UE)
+n. 834/2013 (modifica del allegato II)
+e allegato del
+regolamento (UE)
+n. 508/2011 (modifica dell’allegato
+IIIB)
+"
+"
+"
+"
+5
+allegato del regolamento (UE)
+n. 834/2013 (modifica del allegato II)
+e allegato del
+regolamento (UE)
+n. 508/2011 (modifica dell’allegato
+IIIB)
+"
+"
+"
+
 0400000 semi e frutti oleaginosi
-"
 0500000 cereali
-"
 0600000 tè, caffè, infusioni
-"
 di erbe e cacao
 0700000 luppolo
 "
+"
 0800000 spezie
-"
-"
 0900000 piante da zucchero
-1000000 prodotti di origine ani"
-male (animali terrestri)
+"
+"
+1000000 prodotti di origine animale – animali terrestri
 allegato del regotutte le derrate alimentari
 secondo l’atto UE della
 lamento (UE)
@@ -11213,6 +11388,102 @@ n. 149/2008
 0.01 (*) eccetto patate
 0211000 patate
 0.05
+
+79
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+Fenoxaprop-P
+Fenoxicarb
+Fenpiroximate
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+80
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 0401060 semi di colza
 0.02
 0500000 cereali
@@ -11233,9 +11504,9 @@ allegato del regolamento (UE)
 n. 364/2014
 "
 0120000 frutta con guscio
+0130000 frutta a granelli
 0.5
 altra
-0130000 frutta a granelli
 0130010 mele
 0.2
 0130020 pere
@@ -11244,190 +11515,47 @@ altra
 0.3
 0140020 ciliege
 0.5
+0.3
 0140030 pesche
-0.3
-0.3
 0140040 prugne
+0.3
 0140990 altra frutta a nocciolo
 0.1
 0151010 uve da tavola
 0.2
 eccetto mini kiwi
-
-77
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-78
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
 0151010- mini kiwi
 0.5
 001
 0151020 uve da vino
 0.2
-1
 0152000 fragole
+1
 0153000 frutti di piante arbustive
-(specie di Rubus)
+allegato del rego(specie di Rubus)
+lamento (UE)
+n. 364/2014
+"
 0154000 altra piccola frutta e
 bacche
 0160000 frutta varia
+"
 0210000 ortaggi a radice e tubero
+"
+"
 0220000 ortaggi a bulbo
 0231000 solanacee
 0.2
+eccetto peperoni
 0231020 peperoni
 0.3
 0232000 cucurbitacee con buccia
-commestibile
+allegato del regocommestibile
+lamento (UE)
+n. 364/2014
 0233000 cucurbitacee con buccia
+"
 non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-
-allegato del regolamento (UE)
-n. 364/2014
-"
-"
-"
-"
-eccetto peperoni
-allegato del regolamento (UE)
-n. 364/2014
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 817.021.23
 
@@ -11443,7 +11571,68 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Fenpropatrin
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
 3
+
+0234000
+0239000
+0240000
+0250000
 
 4
 
@@ -11458,119 +11647,79 @@ mg/kg
 
 Osservazioni
 
-Fenpropatrin
-
-0120000 frutta con guscio
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-0130000
-0140000
-0150000
-0160000
-0210000
-0220000
-0231000
-0232000
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Fenpropidin
-"
-"
-"
-"
-
-allegato del regolamento (CE)
-n. 839/2008
-"
-"
-"
-"
-"
-"
-"
-"
-
-frutta a granelli
-frutta a nocciolo
-bacche e piccola frutta
-frutta varia
-ortaggi a radice e tubero
-ortaggi a bulbo
-solanacee
-cucurbitacee con buccia
-commestibile
-0233000 cucurbitacee con buccia 0.01 (*) eccetto meloni
-non commestibile
-0234000 mais dolce
-allegato del regolamento (CE)
-n. 839/2008
-0239000 altri ortaggi a frutto
-"
-0240000 cavoli
-"
-0250000 ortaggi a foglia ed erbe
-"
+mais dolce
+altri ortaggi a frutto
+cavoli
+ortaggi a foglia ed erbe
 fresche
 0260000 legumi (freschi)
-"
 0270000 ortaggi a stelo
-"
 0280000 funghi, muschi e licheni
-"
-"
 0290000 alghe e organismi
 procarioti
 0300000 leguminose secche
-"
-"
 0400000 semi e frutti oleaginosi
 0500000 cereali
-"
 0600000 tè, caffè, infusioni
-"
 di erbe e cacao
 0700000 luppolo
-"
 0800000 spezie
-"
-"
 0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
 0110000 agrumi
-allegato del regolamento (UE)
-n. 61/2014
+0.2
 0120000 frutta con guscio
-"
-0130000 frutta a granelli
-"
-0140000 frutta a nocciolo
-"
-0151010 uve da tavola
-0.05
 
-79
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+allegato del regolamento (CE)
+n. 839/2008
+"
+"
+"
+"
+"
+"
+"
+"
+
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0150000 bacche e piccola frutta
+0160000 frutta varia
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0231000 solanacee
+0232000 cucurbitacee con buccia
+commestibile
+0233000 cucurbitacee con buccia 0.01 (*) eccetto meloni
+non commestibile
+0233010 meloni
+1
+0234000 mais dolce
+allegato del regolamento (CE)
+n. 839/2008
+"
+0239000 altri ortaggi a frutto
+0240000 cavoli
+"
+
+81
 
 817.021.23
 
@@ -11585,6 +11734,8 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+
 3
 
 4
@@ -11600,21 +11751,45 @@ mg/kg
 
 Osservazioni
 
-solo per la produzione di vino
+"
+"
+"
+Fenpropidin
+
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+0110000 agrumi
 
 "
+"
+"
+"
+"
 
-0151020 uve da vino
-
-2
+0120000
+0130000
+0140000
+0151010
+0151020
 
 "
 "
 
 vino
 0152000 fragole
-
-0.5
 
 "
 
@@ -11631,8 +11806,15 @@ bacche
 0500050 avena
 0500070 segale
 0500090 frumento
-0600000 tè, caffè, infusioni
-di erbe e cacao
+
+"
+"
+"
+"
+"
+"
+"
+"
 
 "
 "
@@ -11644,46 +11826,38 @@ di erbe e cacao
 "
 "
 "
-"
-"
-"
-"
-"
-Fenpropimorf
-"
-"
-"
-"
-"
-"
-"
-"
 
-80
-
-0700000
-0800000
-0900000
-1000000
-
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-0110000 agrumi
+82
 
 frutta con guscio
 frutta a granelli
 frutta a nocciolo
-bacche e piccola frutta
-frutta varia con buccia
-commestibile
-0162000 frutti piccoli con buccia
-non commestibile
-0163000 frutti grandi con buccia
-non commestibile
-0163020 banane
+uve da tavola
+uve da vino
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 61/2014
+"
+"
+"
+0.05
+2
+
+solo per la produzione di vino
+
+0.5
 allegato del regolamento (UE)
 n. 61/2014
 "
@@ -11697,30 +11871,6 @@ n. 61/2014
 0.3
 0.2
 0.2
-allegato del regolamento (UE)
-n. 61/2014
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0150000
-0161000
-
-"
-0.05
-
-eccetto banane
 
 817.021.23
 
@@ -11753,57 +11903,158 @@ Osservazioni
 
 "
 
+0600000 tè, caffè, infusioni
+di erbe e cacao
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+Fenpropimorf
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+allegato del regolamento (UE)
+n. 61/2014
+"
+"
+"
+"
+
+luppolo
+spezie
+piante da zucchero
+prodotti di origine animale (animali terrestri)
+0110000 agrumi
+
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0150000 bacche e piccola frutta
+0161000 frutta varia con buccia
+commestibile
+0162000 altri frutti piccoli con
+buccia non commestibile
+0163000 altri frutti grandi con
+0.05
+buccia non commestibile
+2
+0163020 banane
 0210000 ortaggi a radice e tubero
 
 "
 "
 "
+
+0220000 ortaggi a bulbo
+0230000 ortaggi a frutto
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0270060 porri
+
 "
 
-0220000
-0230000
-0240000
-0250000
-
-"
-"
-"
-"
-
-0260000
-0270000
-0270060
-0280000
+0280000 funghi, muschi e licheni
 
 "
 "
 "
+
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+
+0.05
+
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
+"
+eccetto banane
+
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
+eccetto porri
+allegato del regolamento (UE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
 "
 
-0300000
-0400000
-0500000
-0600000
+83
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
 
 "
 "
 "
 Fenpyrazamine
 
-0700000
-0800000
-0900000
-0110000
-
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
+0600000 tè, caffè, infusioni
 di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-agrumi
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+0110000 agrumi
 
 "
 "
@@ -11827,6 +12078,39 @@ agrumi
 0151020
 0152000
 
+"
+
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0231000 solanacee
+0231010 pomodori
+0231020 peperoni
+0231030 melanzane
+0232000 cucurbitacee con buccia
+commestibile
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+84
+
 frutta con guscio
 frutta a granelli
 albicocche
@@ -11838,39 +12122,14 @@ uve da tavola
 uve da vino
 fragole
 
-"
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-
-"
-
-ortaggi a bulbo
-ortaggi a frutto
-cavoli
-ortaggi a foglia ed erbe
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
 fresche
-legumi (freschi)
-0.05
-ortaggi a stelo
-porri
-funghi, muschi e licheni
 
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-eccetto porri
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
 "
 "
 "
@@ -11879,7 +12138,6 @@ allegato del regolamento (UE)
 n. 500/2013
 "
 "
-
 5
 4
 3
@@ -11891,47 +12149,6 @@ allegato del regolamento (UE)
 n. 500/2013
 "
 "
-
-81
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-frutta varia
-ortaggi a radice e tubero
-ortaggi a bulbo
-solanacee
-pomodori
-peperoni
-melanzane
-cucurbitacee con buccia
-commestibile
-
 "
 "
 "
@@ -11942,101 +12159,10 @@ commestibile
 allegato del regolamento (UE)
 n. 500/2013
 "
-
 "
 "
 "
 "
-"
-"
-"
-"
-
-0160000
-0210000
-0220000
-0231000
-0231010
-0231020
-0231030
-0232000
-
-"
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Fentin acetato
-
-F
-
-Fentin idrossido
-
-F
-
-82
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
 
 817.021.23
 
@@ -12053,6 +12179,44 @@ Liposo- Codice
 lubile dell’UE
 
 3
+
+"
+"
+"
+"
+
+0260000
+0270000
+0280000
+0290000
+
+"
+"
+"
+"
+
+0300000
+0400000
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+Fentin acetato
+
+F
+
+Fentin idrossido
+
+F
 
 Fention (fention e F
 il suo analogo
@@ -12074,10 +12238,46 @@ mg/kg
 
 Osservazioni
 
+legumi (freschi)
+ortaggi a stelo
+funghi, muschi e licheni
+alghe e organismi
+procarioti
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
+di erbe e cacao
+luppolo
+spezie
+piante da zucchero
+prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
 allegato del regolamento (UE)
 n. 310/2011
 
@@ -12088,7 +12288,7 @@ tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 tutte le derrate alimentari
-secondo l’atto UE della
+secondo il decreto della
 colonna 6
 
 allegato del regolamento (CE)
@@ -12096,117 +12296,38 @@ n. 839/2008
 allegato del regolamento (UE)
 n. 491/2014
 allegato del regolamento (UE)
-n. 750/2010
+n. 1127/2014
 
 Flonicamid
 
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-0100000 frutta
+0110000 agrumi
 
 "
-"
-"
-"
 
-0210000
-0220000
-0231000
-0232000
+0120000 frutta con guscio
 
 allegato del regolamento (UE)
 n. 289/2014
 allegato del regolamento (UE)
 n. 893/2010
 "
-"
-"
-"
-
-"
-"
-"
-"
-
-0234000
-0239000
-0240000
-0250000
-
-"
-"
-"
-"
-
-0260000
-0270000
-0280000
-0290000
-
-"
-"
-"
-
-0300000
-0400000
-0600000
-
-"
-"
-
-0700000
-0800000
 
 Fenvalerate
 
 F
 
-F
 Fipronil (somma
+F
 di fipronil e del
 metabolita solfone
 (MB46136),
 espressi in fipronil)
 Flazasulfuron
 
-ortaggi a radice e tubero
-ortaggi a bulbo
-solanacee
-cucurbitacee con buccia
-commestibile
-mais dolce
-altri ortaggi a frutto
-cavoli
-ortaggi a foglia ed erbe
-fresche
-legumi (freschi)
-ortaggi a stelo
-funghi, muschi e licheni
-alghe e organismi
-procarioti
-leguminose secche
-semi e frutti oleaginosi
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-83
+85
 
 817.021.23
 
@@ -12222,6 +12343,131 @@ Liposo- Codice
 lubile dell’UE
 
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+86
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0140020 ciliege
+0140030 pesche
+0140990 altra «frutta a nocciolo»
+0150000 bacche e piccola frutta
+
+"
+0.3
+altra
+0.4
+0.4
+0.05 (*)
+allegato del regolamento (UE)
+n. 893/2010
+0160000 frutta varia
+"
+0210000 ortaggi a radice e tubero
+"
+0220000 ortaggi a bulbo
+"
+0231000 solanacee
+"
+0232000 cucurbitacee con buccia
+"
+commestibile
+0233000 cucurbitacee con buccia 0.1
+non commestibile
+0234000 mais dolce
+allegato del regolamento (UE)
+n. 893/2010
+0239000 altri ortaggi a frutto
+"
+0240000 cavoli
+"
+0250000 ortaggi a foglia ed erbe
+"
+fresche
+0260000 legumi (freschi)
+0.05 (*) eccetto piselli
+freschi, senza
+baccello
+0.7
+0260040 piselli freschi,
+senza baccello
+0270000 ortaggi a stelo
+allegato del regolamento (UE)
+n. 893/2010
+0280000 funghi, muschi e licheni
+"
+"
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+"
+0400000 semi e frutti oleaginosi
+"
+0600000 tè, caffè, infusioni
+"
+di erbe e cacao
+0700000 luppolo
+"
+"
+0800000 spezie
+0900000 piante da zucchero
+"
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
 Florasulam
 Fluazifop-p-butile
 (fluazifop acido
@@ -12251,8 +12497,8 @@ Fluazifop-p-butile
 "
 "
 "
-
-84
+"
+"
 
 3
 
@@ -12269,7 +12515,6 @@ mg/kg
 
 Osservazioni
 
-0900000 piante da zucchero
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -12304,8 +12549,9 @@ e di barbabietole
 0256000 erbe fresche e fiori
 commestibili
 0260000 legumi (freschi)
+0270020 cardi
+0270040 finocchi
 
-"
 allegato del regolamento (UE)
 n. 1317/2013
 allegato del regolamento (CE)
@@ -12341,10 +12587,14 @@ allegato del regolamento (CE)
 n. 839/2008
 "
 
+0.2
+0.1
+
+87
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -12370,16 +12620,12 @@ mg/kg
 
 Osservazioni
 
-cardi
-finocchi
 porri
 semi di girasole
 semi di colza
 semi di soia
 cereali
 
-0.2
-0.1
 0.1
 0.2
 1
@@ -12390,11 +12636,7 @@ cereali
 "
 "
 "
-"
-"
 
-0270020
-0270040
 0270060
 0401050
 0401060
@@ -12467,7 +12709,11 @@ F
 F
 
 "
+"
+"
 
+F
+F
 F
 
 0153000 frutti di piante arbustive
@@ -12482,6 +12728,10 @@ bacche
 0600000 tè, caffè, infusioni
 di erbe e cacao
 0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+
+88
 
 frutta con guscio
 frutta a granelli
@@ -12517,12 +12767,13 @@ n. 251/2013
 "
 "
 "
-
-85
+"
+"
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -12533,20 +12784,29 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 "
 
-F
-F
 F
 
 Flubendiamide
 
 F
 
-0800000 spezie
-0900000 piante da zucchero
 1000000 prodotti di origine animale (animali terrestri)
 0110000 agrumi
 
@@ -12619,7 +12879,9 @@ F
 
 "
 "
+"
 
+F
 F
 F
 
@@ -12632,8 +12894,8 @@ bacche
 "
 0210000 ortaggi a radice e tubero
 "
-"
 0220000 ortaggi a bulbo
+"
 0230000 ortaggi a frutto
 "
 0241000 cavoli a infiorescenza
@@ -12641,13 +12903,13 @@ bacche
 0242000 cavoli a testa
 0.01 (*) eccetto cavoli
 cappucci
-0242020 cavoli cappucci
 1.5
+0242020 cavoli cappucci
 0243000 cavoli a foglia
 allegato del regolamento (UE)
 n. 364/2014
-"
 0244000 cavoli rapa
+"
 0251000 lattughe e insalate
 0.01 (*) eccetto insalata,
 Lactuca sativa L.
@@ -12655,8 +12917,8 @@ Lactuca sativa L.
 2.5
 sativa L.
 0252000 foglie di spinaci e simili 0.01 (*) eccetto spinaci
-7.5
 0252010 spinaci
+7.5
 0253000 foglie di vite
 allegato del regolamento (UE)
 n. 364/2014
@@ -12664,23 +12926,9 @@ n. 364/2014
 "
 0255000 cicoria Witloof
 "
-
-86
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
+0256000 erbe fresche e fiori
+"
+commestibili
 
 frutta con guscio
 frutta a granelli
@@ -12690,8 +12938,6 @@ uve da vino
 fragole
 
 "
-"
-"
 allegato del regolamento (UE)
 n. 364/2014
 "
@@ -12702,563 +12948,6 @@ n. 364/2014
 allegato del regolamento (UE)
 n. 364/2014
 "
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-0256000 erbe fresche e fiori
-commestibili
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-
-"
-"
-
-F
-F
-
-0270030
-0280000
-
-"
-
-F
-
-0290000
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0300000
-0400000
-0500000
-0600000
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0700000
-0800000
-0900000
-1000000
-
-Flucicloxuron
-
-F
-
-Flucitrinate
-
-F
-
-Fludioxonil
-
-F
-
-0110000
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-0120000
-0130000
-0140000
-0151000
-0152000
-0153000
-
-"
-"
-"
-
-F
-F
-F
-
-0154010
-0154020
-0154030
-
-"
-
-F
-
-0154040
-
-"
-
-"
-0.01 (*) eccetto sedano a
-gambo
-sedano a gambo
-1.5
-funghi, muschi e licheni
-allegato del regolamento (UE)
-n. 364/2014
-"
-alghe e organismi
-procarioti
-leguminose secche
-"
-"
-semi e frutti oleaginosi
-cereali
-"
-tè, caffè, infusioni
-"
-di erbe e cacao
-luppolo
-"
-spezie
-"
-piante da zucchero
-"
-prodotti di origine ani"
-male (animali terrestri)
-allegato del regotutte le derrate alimentari
-secondo l’atto UE della
-lamento (CE)
-colonna 6
-n. 149/2008
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (CE)
-colonna 6
-n. 149/2008
-agrumi
-allegato del regolamento (UE)
-n. 79/2014
-"
-frutta con guscio
-frutta a granelli
-"
-frutta a nocciolo
-"
-uve da tavola e da vino
-"
-fragole
-"
-frutti di piante arbustive
-"
-(specie di Rubus)
-mirtilli
-2
-mirtilli giganti americani 2
-ribes a grappoli (rosso, 3
-nero e bianco)
-uva spina
-2
-
-87
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-0211000 patate
-1
-0212000 ortaggi a radice e tubero
-tropicali
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-"
-"
-
-F
-F
-
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0220000 ortaggi a bulbo
-0231000 solanacee
-0231010 pomodori
-0231020 peperoni
-0231030 melanzane
-0232000 cucurbitacee con buccia
-commestibile
-0232010 cetrioli
-0233000 cucurbitacee con buccia
-non commestibile
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-0234000
-0239000
-0240000
-0251000
-0252000
-0253000
-0254000
-0255000
-0256000
-
-"
-
-F
-
-0260010 fagioli freschi,
-con baccello
-
-88
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-0154050 rose canine (cinorrodonti)
-0154060 more di gelso (Morus
-spp.)
-0154070 azzeruoli
-0154080 bacche di sambuco
-0154990 altre bacche e altra
-piccola frutta
-0160000 frutta varia
-
-0.01 (*)
-0.01 (*)
-0.01 (*)
-0.8
-0.01 (*)
-allegato del regolamento (UE)
-n. 79/2014
-allegato del regolamento (UE)
-n. 79/2014
-"
-
-"
-0.01 (*) altre
-1
-1
-1
-0.4
-eccetto cetrioli
-1
-
-mais dolce
-altri ortaggi a frutto
-cavoli
-lattughe e insalate
-foglie di spinaci e simili
-foglie di vite
-crescione acquatico
-cicoria Witloof
-3
-erbe fresche e fiori
-commestibili
-1
-
-allegato del regolamento (UE)
-n. 79/2014
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 79/2014
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-Flufenacet (somma
-di tutti i composti
-contenenti la frazione N fluorofenil-Nisopropile, espressa
-in flufenacet)
-Flufenoxuron
-F
-Flufenzin
-"
-Flumioxazina
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-0260020 fagioli freschi,
-senza baccello
-0260030 piselli freschi,
-con baccello
-0260040 piselli freschi,
-senza baccello
-0260050 lenticchie fresche
-0260990 altri legumi (freschi)
-0270000 ortaggi a stelo
-
-0.2
-1
-0.05
-0.05
-0.01 (*)
-allegato del regolamento (UE)
-n. 79/2014
-"
-"
-
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-"
-"
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0.01 (*) eccetto frumento,
-mais
-0500030 mais
-0.1
-0500090 frumento
-0.2
-0600000 tè, caffè, infusioni
-allegato del regodi erbe e cacao
-lamento (UE)
-n. 79/2014
-0700000 luppolo
-"
-"
-0800000 spezie
-0900000 piante da zucchero
-"
-1000000 prodotti di origine ani"
-male (animali terrestri)
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (CE)
-colonna 6
-n. 149/2008
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0.05
-0700000 luppolo
-0800000 spezie
-0.05
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-allegato del regolamento (CE)
-n. 1050/2009
-
-allegato del regolamento (CE)
-n. 149/2008
 
 89
 
@@ -13275,7 +12964,543 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-Fluometuron
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Flucicloxuron
+
+F
+
+Flucitrinate
+
+F
+
+Fludioxonil
+
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+
+F
+F
+
+90
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+
+"
+0.01 (*) eccetto sedano a
+gambo
+1.5
+0270030 sedano a gambo
+0280000 funghi, muschi e licheni
+allegato del regolamento (UE)
+n. 364/2014
+0290000 alghe e organismi
+"
+procarioti
+"
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+"
+0500000 cereali
+"
+0600000 tè, caffè, infusioni
+"
+di erbe e cacao
+0700000 luppolo
+"
+"
+0800000 spezie
+0900000 piante da zucchero
+"
+"
+1000000 prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+allegato del regosecondo l’atto UE della
+lamento (CE)
+colonna 6
+n. 149/2008
+tutte le derrate alimentari
+allegato del regosecondo l’atto UE della
+lamento (CE)
+colonna 6
+n. 149/2008
+0110000 agrumi
+allegato del regolamento (UE)
+n. 79/2014
+"
+0120000 frutta con guscio
+0130000 frutta a granelli
+"
+0140000 frutta a nocciolo
+"
+0151000 uve da tavola e da vino
+"
+0152000 fragole
+"
+"
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154010 mirtilli
+2
+0154020 mirtilli giganti americani 2
+0154030 ribes a grappoli (rosso,
+3
+nero e bianco)
+2
+0154040 uva spina
+0154050 rose canine
+0.01 (*)
+(cinorrodonti)
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0154060 more di gelso
+(Morus spp.)
+0154070 azzeruoli
+0154080 bacche di sambuco
+0154990 altri «altre bacche e
+piccola frutta»
+0161000 frutta varia con buccia
+commestibile
+0162000 altri frutti piccoli con
+buccia non commestibile
+0163000 altri frutti grandi con
+buccia non commestibile
+0163010 avocadi
+0163030 manghi
+0163050 melograni
+0163080 ananas
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0220000 ortaggi a bulbo
+0231000 solanacee
+0231010 pomodori
+0231020 peperoni
+0231030 melanzane
+0232000 cucurbitacee con buccia
+commestibile
+0232010 cetrioli
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0240000 cavoli
+0251000 lattughe e altre insalate
+0252000 foglie di spinaci e simili
+0253000 foglie di vite
+0254000 crescione acquatico
+
+0.01 (*)
+0.01 (*)
+0.8
+0.01 (*)
+allegato del regolamento (UE)
+n. 79/2014
+"
+0.01 (*) altri
+0.4
+2
+3
+7
+1
+allegato del regolamento (UE)
+n. 79/2014
+"
+"
+0.01 (*) altre
+1
+1
+1
+0.4
+eccetto cetrioli
+1
+allegato del regolamento (UE)
+n. 79/2014
+"
+"
+"
+"
+"
+"
+"
+
+91
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+
+F
+F
+
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori
+commestibili
+
+3
+
+"
+
+F
+
+1
+
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+0260010 fagioli freschi,
+con baccello
+0260020 fagioli freschi,
+senza baccello
+0260030 piselli freschi,
+con baccello
+0260040 piselli freschi,
+senza baccello
+0260050 lenticchie fresche
+0260990 altri «legumi (freschi)»
+0270000 ortaggi a stelo
+
+"
+"
+
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+0500030 mais
+0500090 frumento
+0600000 tè, caffè, infusioni
+di erbe e cacao
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
+0100000 frutta
+
+Flufenacet (somma
+di tutti i composti
+contenenti la frazione N fluorofenil-Nisopropile, espressa
+in flufenacet)
+"
+"
+"
+
+92
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+
+0200000 ortaggi
+0211000 patate
+0300000 leguminose secche
+
+allegato del regolamento (UE)
+n. 79/2014
+
+0.2
+1
+0.05
+0.05
+0.01 (*)
+allegato del regolamento (UE)
+n. 79/2014
+"
+"
+"
+"
+0.01 (*) eccetto frumento,
+mais
+0.1
+0.2
+allegato del regolamento (UE)
+n. 79/2014
+"
+"
+"
+"
+0.05
+
+0.05
+0.1
+0.05
+
+eccetto patate
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+"
+"
 
 3
 
@@ -13294,6 +13519,33 @@ Osservazioni
 
 Fluopicolide
 
+0400000 semi e frutti oleaginosi
+0.05
+0500000 cereali
+0.05
+0500010 orzo
+0.1
+0500090 frumento
+0.1
+0600000 tè, caffè, infusioni
+0.05
+di erbe e cacao
+0700000 luppolo
+0.05
+0800000 spezie
+0.05
+0900000 piante da zucchero
+0.05
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0.05
+0700000 luppolo
+0800000 spezie
+0.05
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -13315,13 +13567,6 @@ colonna 6
 
 "
 
-"
-"
-"
-"
-"
-"
-
 0153000 frutti di piante arbustive
 (specie di Rubus)
 0154000 altra piccola frutta e
@@ -13332,6 +13577,90 @@ bacche
 0230000 ortaggi a frutto
 0241000 cavoli a infiorescenza
 2
+
+"
+"
+"
+Flufenoxuron
+Flufenzin
+"
+Flumioxazina
+Fluometuron
+
+"
+"
+"
+"
+"
+"
+
+F
+
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola
+uve da vino
+fragole
+
+altri
+
+allegato del regolamento (CE)
+n. 1050/2009
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 839/2008
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+"
+
+1
+2
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+"
+"
+"
+"
+
+93
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+
 0242000 cavoli a testa
 
 "
@@ -13349,8 +13678,8 @@ bacche
 "
 "
 
-0251000 lattughe e insalate
 9
+0251000 lattughe e insalate
 0251020 insalata, Lactuca
 4
 sativa L.
@@ -13361,94 +13690,24 @@ sativa L.
 "
 "
 "
-
-0253000 foglie di vite
-0254000 crescione acquatico
-0255000 cicoria Witloof
-
 "
 
-90
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola
-uve da vino
-fragole
+0253000
+0254000
+0255000
+0256000
 
 cavoli cinesi
 cavoli ricci
 altri cavoli a foglia
 cavoli rapa
 
-allegato del regolamento (CE)
-n. 839/2008
-allegato del regolamento (UE)
-n. 737/2014
-"
-"
-"
-1
-2
-allegato del regolamento (UE)
-n. 737/2014
-"
-"
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 737/2014
-
-2
-2
-0.1
-allegato del regolamento (UE)
-n. 737/2014
-altre
-
-allegato del regolamento (UE)
-n. 737/2014
-"
-"
-"
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
 Fluopyram
 
-0256000 erbe fresche e fiori
+foglie di vite
+crescione acquatico
+cicoria Witloof
+erbe fresche e fiori
 commestibili
 0260000 legumi (freschi)
 0270000 ortaggi a stelo
@@ -13468,43 +13727,9 @@ di erbe e cacao
 
 "
 "
-"
-"
-"
-"
-"
-"
 
-0120000
-0130000
-0140010
-0140020
-0140030
-0140040
-0140990
-0150000
-
-"
-"
-"
-
-0151000
-0152000
-0160000
-
-"
-"
-"
-"
-"
-"
-
-0210000
-0220000
-0231010
-0231020
-0231030
-0231040
+0120000 frutta con guscio
+0130000 frutta a granelli
 
 "
 "
@@ -13519,228 +13744,37 @@ di erbe e cacao
 "
 "
 
-frutta con guscio
-frutta a granelli
-albicocche
-ciliege
-pesche
-prugne
-altra frutta a nocciolo
-bacche e piccola frutta
+94
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 allegato del regolamento (UE)
-n. 491/2014
-"
-"
-
-0.7
-1.5
-0.7
-0.4
-0.01 (*)
-3
-eccetto uve da
-tavola e da vino,
-fragole
-uve da tavola e da vino 1.5
-fragole
+n. 737/2014
 2
-frutta varia
-allegato del regolamento (UE)
-n. 491/2014
-ortaggi a radice e tubero
-"
-"
-ortaggi a bulbo
-pomodori
-0.9
-peperoni
-0.8
-melanzane
-0.9
-okra, gombo
-0.01 (*)
-
-91
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
 2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-"
-
-0231990 altre solanacee
-0232000 cucurbitacee con buccia
-commestibile
-
 0.1
-
-"
-
-"
-"
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0240000 cavoli
-0251000 lattughe e insalate
-15
-0251020 insalata, Lactuca
-11
-sativa L.
-0251030 indivia
-1.5
-0252000 foglie di spinaci e simili
-
-"
-"
-"
-"
-
-0253000
-0254000
-0255000
-0256000
-
-"
-"
-
-0260000
-0260010
-
-"
-
-0260030
-
-"
-
-0260040
-
-"
-"
-"
-"
-"
-"
-"
-
-0270000
-0270010
-0270050
-0270060
-0270080
-0270090
-0280000
-
-"
-
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-
-"
-"
-"
-"
-"
-
-"
-"
-
-92
-
-3
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-legumi (freschi)
-fagioli freschi, con
-baccello
-piselli freschi, con
-baccello
-piselli freschi, senza
-baccello
-ortaggi a stelo
-asparagi
-carciofi
-porri
-germogli di bambù
-cuori di palma
-funghi, muschi e licheni
-
-0.1
-0.9
-
 allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-"
+n. 737/2014
 altre
 
 allegato del regolamento (UE)
-n. 491/2014
+n. 737/2014
 "
 "
 "
 "
-altri
-
-0.9
-0.15
-0.1
-altri
-0.01 (*)
-0.5
-0.7
-0.01 (*)
-0.01 (*)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 allegato del regolamento (UE)
 n. 491/2014
-"
 "
 "
 
@@ -13758,81 +13792,38 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
 3
-
-"
-"
-"
-"
-"
-"
-
-0500000
-0500060
-0500070
-0500080
-0500090
-0600000
-
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-1000000
-
-Fluoroglicofen
-"
-"
-Fluoruri
-
-0500000
-0700000
-0800000
-
-Fluoruro di solforile
-"
-Fluoxastrobin
-Flupirsulfuron
-metile
-Fluquinconazol
-
-F
-
-0110000
-
-"
-"
-"
-
-F
-F
-F
-
-0120000
-0130000
-0140000
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-0150000
-0160000
-0200000
-0300000
-0400000
 
 4
 
@@ -13847,80 +13838,78 @@ mg/kg
 
 Osservazioni
 
-cereali
-riso
-segale
-sorgo
-frumento
-tè, caffè, infusioni
-di erbe e cacao
+0140010 albicocche
+0140020 ciliege
+0140030 pesche
+0140040 prugne
+0140990 altra «frutta a nocciolo»
+0150000 bacche e piccola frutta
 
-0.1
-altri
-0.01 (*)
-0.8
+0.7
 1.5
-0.8
+0.7
+0.4
+0.01 (*)
+3
+eccetto uve da
+tavola e da vino,
+fragole
+0151000 uve da tavola e da vino 1.5
+0152000 fragole
+2
+0160000 frutta varia
 allegato del regolamento (UE)
 n. 491/2014
-luppolo
+0210000 ortaggi a radice e tubero
 "
+0220000 ortaggi a bulbo
 "
-spezie
-piante da zucchero
+0.9
+0231010 pomodori
+0231020 peperoni
+0.8
+0231030 melanzane
+0.9
+0231040 okra, gombo
+0.01 (*)
+0231990 altri «solanacee»
+0.1
+0232000 cucurbitacee con buccia
+allegato del regocommestibile
+lamento (UE)
+n. 491/2014
+0233000 cucurbitacee con buccia
 "
-prodotti di origine anima"
-le (animali terrestri)
-cereali
-0.005 (*)
-luppolo
-0.02
-0.02
-spezie
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (CE)
-colonna 6
-n. 839/2008
-frutta essiccata
-0.05
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (CE)
-colonna 6
-n. 839/2008
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (CE)
-colonna 6
-n. 839/2008
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (CE)
-colonna 6
-n. 149/2008
-agrumi
-allegato del regolamento (CE)
-n. 149/2008
+non commestibile
+0234000 mais dolce
 "
-frutta con guscio
-0.2
-frutta a granelli
-frutta a nocciolo
-allegato del regolamento (CE)
-n. 149/2008
-bacche e piccola frutta
+0239000 altri ortaggi a frutto
 "
-frutta varia
+0240000 cavoli
 "
-ortaggi
+0251000 lattughe e altre insalate 15
+altre
+0251020 insalata, Lactuca sativa L. 11
+0251030 indivia
+1.5
+0252000 foglie di spinaci e simili
+allegato del regolamento (UE)
+n. 491/2014
+0253000 foglie di vite
 "
-leguminose secche
+0254000 crescione acquatico
 "
-semi e frutti oleaginosi
-"
+0255000 cicoria Witloof
+0.3
+0256000 erbe fresche e fiori
+allegato del regocommestibili
+lamento (UE)
+n. 491/2014
+0.1
+altri
+0260000 legumi (freschi)
 
-93
+95
 
 817.021.23
 
@@ -13935,6 +13924,42 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Fluoroglicofen
+"
+"
+
+96
+
+3
+
 4
 
 5
@@ -13948,16 +13973,172 @@ mg/kg
 
 Osservazioni
 
+0260010 fagioli freschi,
+con baccello
+0260030 piselli freschi,
+con baccello
+0260040 piselli freschi,
+senza baccello
+0270000 ortaggi a stelo
+0270010 asparagi
+0270050 carciofi
+0270060 porri
+0270080 germogli di bambù
+0270090 cuori di palma
+0280000 funghi, muschi e licheni
+
+0.9
+
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0401020 arachidi
+0401060 semi di colza
+0401070 semi di soia
+0401090 semi di cotone
+0401990 altri «semi oleaginosi»
+0500000 cereali
+0500060 riso
+0500070 segale
+0500080 sorgo
+0500090 frumento
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
+0500000 cereali
+0700000 luppolo
+0800000 spezie
+
+0.9
+0.15
+0.1
+altri
+0.01 (*)
+0.5
+0.7
+0.01 (*)
+0.01 (*)
+allegato del regolamento (UE)
+n. 491/2014
 "
+"
+0.3
+altri
+0.03
+1
+0.2
+0.1
+0.1
+0.1
+altri
+0.01 (*)
+0.8
+1.5
+0.8
+allegato del regolamento (UE)
+n. 491/2014
+"
+"
+"
+"
+0.005 (*)
+0.02
+0.02
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+Fluoruri
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+Fluquinconazol
 
 F
 
-0500000 cereali
-
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+frutta essiccata
 0.05
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0110000 agrumi
 
-eccetto frumento,
-orzo, segale
+"
+"
+"
+
+F
+F
+F
+
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+0150000
+0160000
+0200000
+0300000
+0400000
+0500000
+
+bacche e piccola frutta
+frutta varia
+ortaggi
+leguminose secche
+semi e frutti oleaginosi
+cereali
 
 "
 "
@@ -13974,9 +14155,11 @@ F
 0500090
 0600000
 
-0.1
-0.1
-0.1
+orzo
+segale
+frumento
+tè, caffè, infusioni
+di erbe e cacao
 
 "
 "
@@ -13994,20 +14177,89 @@ tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 
+Fluoruro di solforile
+"
+Fluoxastrobin
+Flupirsulfuron
+metile
+
 Flurossipir (somma
 di flurossipir, i suoi
 sali, gli esteri e i
 coniugati, espressa
 come flurossipir)
+
+allegato del regolamento (CE)
+n. 839/2008
+allegato del regolamento (CE)
+n. 839/2008
+allegato del regolamento (CE)
+n. 839/2008
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+"
+
+0.2
+
+0.05
+
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
+eccetto frumento,
+orzo, segale
+
+0.1
+0.1
+0.1
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 822/2009,
+rettifica del
+10.03.2010
+
+97
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
 Flurprimidolo
 
 3
 
-orzo
-segale
-frumento
-tè, caffè, infusioni
-di erbe e cacao
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
 
 Flusilazol
 
@@ -14053,33 +14305,87 @@ F
 "
 "
 "
+"
 
 F
 F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
 F
 
 0153000 frutti di piante arbustive
 (specie di Rubus)
+"
 0154000 altra piccola frutta e
 bacche
 0160000 frutta varia
+"
 0200000 ortaggi
+"
+"
 0300000 leguminose secche
+0401000 semi oleaginosi
+0.01 (*) eccetto semi di
+colza
+0401060 semi di colza
+0.1
+0402000 frutti oleaginosi
+allegato del regolamento (UE)
+n. 703/2014
+0500000 cereali
+0.01 (*) altri
+0500010 orzo
+0.2
+0500070 segale
+0.1
+0500090 frumento
+0.1
+0600000 tè, caffè, infusioni
+allegato del regodi erbe e cacao
+lamento (UE)
+n. 703/2014
+0700000 luppolo
+"
+"
+0800000 spezie
+0900000 piante da zucchero
+0.01 (*) eccetto bietole da
+zucchero
+0900010 barbabietole da zucchero 0.05
 
 Flurtamone
 
-94
+98
 
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 822/2009,
-rettifica del
-10.03.2010
 allegato del regolamento (CE)
 n. 839/2008
 allegato del regolamento (CE)
@@ -14094,10 +14400,6 @@ n. 703/2014
 allegato del regolamento (UE)
 n. 703/2014
 "
-"
-"
-"
-"
 
 817.021.23
 
@@ -14108,18 +14410,20 @@ di origine vegetale e animale. O del DFI
 
 2
 
-4
-
-5
-
-6
-
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
+Flutolanil
+
 3
+
+4
+
+5
+
+6
 
 Derrata alimentare
 
@@ -14128,129 +14432,12 @@ mg/kg
 
 Osservazioni
 
-"
-
-F
-
-0401000 semi oleaginosi
-
-"
-"
-
-F
-F
-
-0401060
-0402000
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-0500000
-0500010
-0500070
-0500090
-0600000
-
-"
-"
-"
-
-F
-F
-F
-
-0700000
-0800000
-0900000
-
-"
-Flutolanil
-
-F
-
-0900010
-
-0.01 (*) eccetto semi di
-colza
-semi di colza
-0.1
-frutti oleaginosi
-allegato del regolamento (UE)
-n. 703/2014
-cereali
-0.01 (*) altri
-orzo
-0.2
-segale
-0.1
-frumento
-0.1
-tè, caffè, infusioni
-allegato del regodi erbe e cacao
-lamento (UE)
-n. 703/2014
-luppolo
-"
-spezie
-"
-piante da zucchero
-0.01 (*) eccetto bietole da
-zucchero
-barbabietole da zucchero 0.05
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (CE)
-colonna 6
-n. 149/2008
-agrumi
-allegato del regolamento (UE)
-n. 737/2014
-"
-frutta con guscio
-frutta a granelli
-"
-frutta a nocciolo
-"
-uve da tavola
-0.5
-uve da vino
-1
-fragole
-allegato del regolamento (UE)
-n. 737/2014
-frutti di piante arbustive
-"
-(specie di Rubus)
-"
-altra piccola frutta e
-bacche
-frutta varia
-"
-ortaggi a radice e tubero
-"
-ortaggi a bulbo
-"
-solanacee
-0.05
-altre
-pomodori
-0.3
-peperoni
-0.7
-
 Flutriafol
 
-0110000
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0110000 agrumi
 
 "
 "
@@ -14268,64 +14455,47 @@ Flutriafol
 
 "
 
-0153000
-
-"
-
-0154000
-
-"
-"
-"
-"
-"
-"
-
-0160000
-0210000
-0220000
-0231000
-0231010
-0231020
-
-95
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-"
-
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0231000 solanacee
+0231010 pomodori
+0231020 peperoni
 0231030 melanzane
 0232000 cucurbitacee con buccia
 commestibile
 
-0.3
-
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola
+uve da vino
+fragole
 
 0233000 cucurbitacee con buccia
 non commestibile
@@ -14341,32 +14511,30 @@ fresche
 procarioti
 0300000 leguminose secche
 0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+"
+0.5
+1
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+
+0.05
+0.3
+0.7
+0.3
 
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-3
+altre
 
 allegato del regolamento (UE)
 n. 737/2014
@@ -14381,429 +14549,6 @@ n. 737/2014
 "
 "
 "
-"
-"
-"
-"
-"
-"
-
-Fluvalinato
-Fluvalinato, tauFluxapyroxad
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0110000 agrumi
-
-"
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0151000
-0152000
-
-96
-
-F
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola e da vino
-fragole
-
-sono valevoli i
-valori di taufluvalinato
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-0.5
-allegato del regolamento (UE)
-n. 491/2014
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-"
-"
-"
-"
-"
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0211000 patate
-0.07
-0212000 ortaggi a radice e tubero
-tropicali
-
-Folpet
-
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0220000 ortaggi a bulbo
-0230000 ortaggi a frutto
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-0110000 agrumi
-
-"
-
-0120000 frutta con guscio
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 251/2013 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-"
-
-97
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-singolarmente o
-insieme a captano
-eccetto ciliege
-
-"
-
-0130000 frutta a granelli
-
-3
-
-"
-"
-"
-
-0140000 frutta a nocciolo
-0140020 ciliege
-0151010 uve da tavola
-
-1
-2
-3
-
-"
-"
-
-0151020 uve da vino
-0152000 fragole
-
-5
-
-"
-
-"
-"
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0211000 patate
-0212000 ortaggi a radice e tubero
-tropicali
-0.02
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0.1
-0213030 sedani-rapa
-0220000 ortaggi a bulbo
-
-"
-"
-
-0231000 solanacee
-0231010 pomodori
-
-0.02
-2
-
-"
-
-0231030 melanzane
-
-2
-
-"
-"
-"
-"
-"
-
-98
-
-singolarmente o
-insieme a captano
-"
-allegato del regolamento (UE)
-n. 251/2013 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-"
-"
-"
-"
-"
-eccetto sedani-rapa
-
-allegato del regolamento (UE) n.
-251/2013 (modifica dell’allegato II)
-e allegato del
-regolamento (CE)
-n. 149/2008
-(modifica
-dell’allegato IIIB)
-altre
-singolarmente o
-insieme a captano
-"
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-
-0232000 cucurbitacee con buccia
-commestibile
-
-"
-
-"
-"
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-
-"
-"
-
-0270030 sedano a gambo
-1
-0280000 funghi, muschi e licheni
-
-"
-"
-"
-"
-
-0300000
-0400000
-0500000
-0600000
-
-"
-"
-"
-"
-
-"
-"
-"
-Foramsulfuron
-
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-allegato del regolamento (UE)
-n. 251/2013 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-"
-"
-"
-"
-"
-
-0.02
-
-"
-eccetto sedano a
-gambo
-allegato del regolamento (UE)
-n. 251/2013 (modifica dell’allegato
-II) e allegato del
-regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-IIIB)
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 289/2014
 
 99
 
@@ -14820,24 +14565,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-Forate (somma di
-forate, del suo
-analogo ossigenato
-e dei loro solfoni e
-solfossidi, espressa
-in forate)
-Forclorfenuron
-Formetanato
-(somma di formetanato e relativi
-sali, espresso in
-(cloridato di)
-formetanato)
-"
-"
-"
-"
-"
-"
 "
 "
 
@@ -14856,45 +14583,59 @@ mg/kg
 
 Osservazioni
 
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
 
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+
+Fluvalinato
+Fluvalinato, tauFluxapyroxad
+
+F
+
+sono valevoli i
+valori di taufluvalinato
+allegato del regolamento (CE)
+n. 149/2008
 allegato del regolamento (UE)
-n. 899/2012
+n. 491/2014
+"
+"
+"
 
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 0110000 agrumi
 
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 61/2014
-
-0120000
-0130000
-0140000
-0151010
-0151020
-0152000
-0153000
-
+"
+"
+"
 "
 "
 "
 
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola
-0.05
-uve da vino
-0.1
-fragole
-0.3
-frutti di piante arbustive
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0151000 uve da tavola e da vino
+0152000 fragole
+0153000 frutti di piante arbustive
 (specie di Rubus)
 
 "
@@ -14902,23 +14643,10 @@ frutti di piante arbustive
 0154000 altra piccola frutta e
 bacche
 0160000 frutta varia
-0210000 ortaggi a radice e tubero
-0220000 ortaggi a bulbo
-0231000 solanacee
-0231010 pomodori
-0231030 melanzane
-0232000 cucurbitacee con buccia
-commestibile
-0232020 cetriolini
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-
-"
-"
-
-0239000 altri ortaggi a frutto
-0240000 cavoli
+0211000 patate
+0.07
+0212000 ortaggi a radice e tubero
+tropicali
 
 "
 "
@@ -14932,23 +14660,35 @@ non commestibile
 
 100
 
-allegato del regolamento (UE)
-n. 61/2014
-"
+0.5
+4
 
-"
-"
-"
-0.01 (*) altre
-0.07
-0.07
-0.01 (*) eccetto cetriolini
-0.2
 0.3
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0220000 ortaggi a bulbo
+0.1
+0220040 cipolline verdi
+0231000 solanacee
+0232000 cucurbitacee con buccia
+commestibile
+0233000 cucurbitacee con buccia
+non commestibile
+
+0.7
+0.6
+0.2
+0.15
+
 allegato del regolamento (UE)
-n. 61/2014
+n. 491/2014
 "
 "
+allegato del regolamento (UE)
+n. 491/2014
+
+eccetto cipolline
+verdi
 
 817.021.23
 
@@ -14965,6 +14705,35 @@ Liposo- Codice
 lubile dell’UE
 
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 3
 
@@ -14981,12 +14750,34 @@ mg/kg
 
 Osservazioni
 
-Fosalone
-
-0250000 ortaggi a foglia ed erbe
-fresche
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0241000 cavoli a infiorescenza
+0241010 broccoli
+0242000 cavoli a testa
+0242010 cavoli di Bruxelles
+0242020 cavoli cappucci
+0243000 cavoli a foglia
+0244000 cavoli rapa
+0251000 lattughe e altre insalate
+0251030 indivia
+0252000 foglie di spinaci e simili
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori
+commestibili
 0260000 legumi (freschi)
+0260010 fagioli freschi,
+con baccello
+0260020 fagioli freschi,
+senza baccello
+0260030 piselli freschi,
+con baccello
+0260040 piselli freschi,
+senza baccello
 0270000 ortaggi a stelo
+0270060 porri
 0280000 funghi, muschi e licheni
 0290000 alghe e organismi
 procarioti
@@ -14995,104 +14786,43 @@ procarioti
 0500000 cereali
 0600000 tè, caffè, infusioni
 di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0110000 agrumi
+0633000 radici «tè di erbe»
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0120000
-0130000
-0150000
-0160000
-0200000
-0300000
-0400000
-0500000
-0600000
-
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-1000000
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Formotion
-
-frutta con guscio
-frutta a granelli
-bacche e piccola frutta
-frutta varia
-ortaggi
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
+0.15
+0.01 (*)
+0.07
+eccetto broccoli
+2
+0.07
+altri
+0.3
+0.4
+0.07
+0.07
+4
+eccetto indivia
+0.03
+0.03
+0.03
+0.03
+0.03
+4
+0.01 (*) altri
+2
+0.09
+2
+0.3
+0.01 (*) eccetto porri
+0.7
 allegato del regolamento (UE)
-n. 899/2012
+n. 491/2014
 "
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
+0.01 (*) eccetto radici
+«tè di erbe»
+0.3
 
 101
 
@@ -15124,20 +14854,63 @@ mg/kg
 
 Osservazioni
 
+"
+
+0700000 luppolo
+
+"
+"
+"
+Folpet
+
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
 0110000 agrumi
 
-Fosetil-Al (somma
-di fosetil, acido
-fosfonico e dei loro
-sali, espressa in
-fosetil)
-"
 "
 "
 
 0120000 frutta con guscio
 0130000 frutta a granelli
+
+3
+
+"
+"
+"
+
 0140000 frutta a nocciolo
+0140020 ciliege
+0151010 uve da tavola
+
+1
+2
+3
+
+"
+"
+
+0151020 uve da vino
+0152000 fragole
+
+5
+
+"
+
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+0.02
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213030 sedani-rapa
+0.1
 
 "
 "
@@ -15145,95 +14918,39 @@ fosetil)
 "
 "
 "
-"
-
-0150000
-0160000
-0200000
-0300000
-0400000
-0500000
-0600000
-
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-1000000
-
-Fosfamidone
-
-"
-120
-
-bacche e piccola frutta
-frutta varia
-ortaggi
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-frutta
-0.05
-
-Fosfina e fosfuri
-
-0100000
-
-"
-"
-
-frutta essiccata
-0200000 ortaggi
 
 102
 
 allegato del regolamento (UE)
-n. 737/2014
-
+n. 491/2014
+"
+"
+"
 allegato del regolamento (UE)
-n. 737/2014
+n. 251/2013 (modifica dell’allegato
+II) e allegato del
+regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+IIIB)
+"
+singolarmente o
+insieme a captano
+eccetto ciliege
+singolarmente o
+insieme a captano
+"
+allegato del regolamento (UE)
+n. 251/2013 (modifica dell’allegato
+II) e allegato del
+regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+IIIB)
 "
 "
 "
 "
 "
-"
-"
-"
-"
-"
-"
-
-allegato del regolamento (CE)
-n. 149/2008
-somma di fosfuro
-d’alluminio,
-fosfuro di calcio,
-fosfuro di magnesio e fosfuro di
-zinco, espresso
-come fosfina
-0.01 (*) "
-0.05
-eccetto patate;
-somma di fosfuro
-d’alluminio,
-fosfuro di calcio,
-fosfuro di magnesio e fosfuro di
-zinco, espresso
-come fosfina
+eccetto sedani-rapa
 
 817.021.23
 
@@ -15248,8 +14965,6 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
-
-"
 
 3
 
@@ -15266,96 +14981,100 @@ mg/kg
 
 Osservazioni
 
-ortaggi essiccati
+"
 
-0.01 (*) somma di fosfuro
-d’alluminio,
-fosfuro di calcio,
-fosfuro di magnesio e fosfuro di
-zinco, espresso
-come fosfina
-0.01 (*) "
-0.05
-eccetto piselli
-essiccati; somma
-di fosfuro
-d’alluminio,
-fosfuro di calcio,
-fosfuro di magnesio e fosfuro di
-zinco, espresso
-come fosfina
-0.1
-somma di fosfuro
-d’alluminio,
-fosfuro di calcio,
-fosfuro di magnesio e fosfuro di
-zinco, espresso
-come fosfina
-0.05
-eccetto semi di
-colza, semi di
-girasole; somma di
-fosfuro d’alluminio, fosfuro di
-calcio, fosfuro di
-magnesio e fosfuro
-di zinco, espresso
-come fosfina
-0.1
-somma di fosfuro
-d’alluminio,
-fosfuro di calcio,
-fosfuro di magnesio e fosfuro di
-zinco, espresso
-come fosfina
-0.1
+0220000 ortaggi a bulbo
+
 "
-0.1
 "
-0.01 (*) "
-0.05
+
+0231000 solanacee
+0231010 pomodori
+
+0.02
+2
+
+"
+"
+
+0231030 melanzane
+0232000 cucurbitacee con buccia
+commestibile
+
+2
+
 "
 
 "
 "
 
-0211000 patate
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+
+"
+"
+
+0270030 sedano a gambo
+1
+0280000 funghi, muschi e licheni
+
+"
+"
+"
+
 0300000 leguminose secche
-
-"
-
-0300030 piselli secchi
-
-"
-
 0400000 semi e frutti oleaginosi
-
-"
-
-0401050 semi di girasole
-
-"
-"
-"
-"
-
-0401060 semi di colza
 0500000 cereali
-prodotti cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
 
+"
+"
+"
+"
+
+allegato del regolamento (UE) n.
+251/2013 (modifica dell’allegato II)
+e allegato del
+regolamento (CE)
+n. 149/2008
+(modifica
+dell’allegato IIIB)
+altre
+singolarmente o
+insieme a captano
+"
+allegato del regolamento (UE)
+n. 251/2013 (modifica dell’allegato
+II) e allegato del
+regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+IIIB)
+"
+"
 "
 "
 "
 
 0.02
+
 "
-0.05
+eccetto sedano a
+gambo
+allegato del regolamento (UE)
+n. 251/2013 (modifica dell’allegato
+II) e allegato del
+regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+IIIB)
 "
-0.01 (*) "
+"
+"
 
 103
 
@@ -15373,20 +15092,22 @@ Liposo- Codice
 lubile dell’UE
 
 "
-Fosfito
-Fosmet (fosmet e
-fosmetozono
-expresso in fosmet)
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
+Foramsulfuron
+Forate (somma di
+forate, del suo
+analogo ossigenato
+e dei loro solfoni e
+solfossidi, espressa
+in forate)
+Forclorfenuron
+Formetanato
+(somma di formetanato e relativi
+sali, espresso in
+(cloridato di)
+formetanato)
 "
 "
 "
@@ -15421,88 +15142,358 @@ mg/kg
 
 Osservazioni
 
-1000000 prodotti di origine animale (animali terrestri)
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
-0.01 (*) "
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 289/2014
+allegato del regolamento (UE)
+n. 899/2012
 
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 0110000 agrumi
+
 0120000
 0130000
-0130010
-0130020
 0140000
-0140020
-0140030
-0140040
-0151000
+0151010
+0151020
+0152000
+0153000
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 61/2014
 
 frutta con guscio
 frutta a granelli
-mele
-pere
 frutta a nocciolo
-ciliege
-pesche
-prugne
-uve da tavola e da vino
-
-0.5
-0.5
-0.5
+uve da tavola
 0.05
-1
-0.5
-0.6
-
-0152000 fragole
-0153000 frutti di piante arbustive
+uve da vino
+0.1
+fragole
+0.3
+frutti di piante arbustive
 (specie di Rubus)
-2
+
 0154000 altra piccola frutta e
 bacche
-0154010 mirtilli
-4
-0154020 mirtilli giganti americani 4
-0.05
-0154040 uva spina
-0161000 frutta varia con buccia
-2
+0160000 frutta varia
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0231000 solanacee
+0231010 pomodori
+0231030 melanzane
+0232000 cucurbitacee con buccia
 commestibile
-0161010 datteri
-0.05
-0161020 fichi
-1.4
-0161030 olive da tavola
+0232020 cetriolini
+
+"
+"
+"
+
+allegato del regolamento (UE)
+n. 61/2014
+"
+
+"
+"
+"
+0.01 (*) altre
+0.07
+0.07
+0.01 (*) eccetto cetriolini
+0.2
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+
 3
-0161060 cachi
-0.05
-0162000 frutti piccoli con buccia
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0233000 cucurbitacee con buccia
 non commestibile
-0163000 frutti grandi con buccia
-non commestibile
-0200000 ortaggi
+0234000 mais dolce
+
+0.3
+
+Fosalone
+
+0239000 altri ortaggi a frutto
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
 0300000 leguminose secche
 0400000 semi e frutti oleaginosi
 0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0110000 agrumi
 
-v. acido fosfonico
-allegato del regolamento (UE)
-n. 737/2014
 "
-eccetto mele, pere
-
-altra
-
-allegato del regolamento (UE)
-n. 737/2014
 "
 "
-altre
+"
+"
+"
+"
+"
+"
 
-altra
+0120000
+0130000
+0150000
+0160000
+0200000
+0300000
+0400000
+0500000
+0600000
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Formotion
+
+"
+
+frutta con guscio
+frutta a granelli
+bacche e piccola frutta
+frutta varia
+ortaggi
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
 
 allegato del regolamento (UE)
-n. 737/2014
+n. 61/2014
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 899/2012
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+105
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+Fosetil-Al (somma
+di fosetil, acido
+fosfonico e dei loro
+sali, espressa in
+fosetil)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+106
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+0110000 agrumi
+
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0150000 bacche e piccola frutta
+0160000 frutta varia
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213030 sedani-rapa
+0213040 rafano (cren)
+0213080 ramolaccio
+0220000 ortaggi a bulbo
+0230000 ortaggi a frutto
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+
+"
+"
+"
+allegato del regolamento (UE)
+n. 2016/1003
+"
+120
+allegato del regolamento (UE)
+n. 2016/1003
+"
+"
+"
+"
+2
+
+(*) altri
+
+8
+4
+25
+allegato del regolamento (UE)
+n. 2016/1003
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -15527,12 +15518,405 @@ lubile dell’UE
 "
 "
 "
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+Fosfina e fosfuri
+
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0100000 frutta
+0.05
+
+"
+"
+
+frutta essiccata
+0200000 ortaggi
+
+0.01
+0.05
+
+"
+
+ortaggi essiccati
+
+0.01
+
+Fosfamidone
+
+"
+"
+
+0211000 patate
+0300000 leguminose secche
+
+0.01
+0.05
+
+"
+
+0300030 piselli secchi
+
+0.1
+
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+somma di fosfuro
+d’alluminio,
+fosfuro di calcio,
+fosfuro di magnesio e fosfuro di
+zinco, espresso
+come fosfina
+(*) "
+eccetto patate;
+somma di fosfuro
+d’alluminio,
+fosfuro di calcio,
+fosfuro di magnesio e fosfuro di
+zinco, espresso
+come fosfina
+(*) somma di fosfuro
+d’alluminio,
+fosfuro di calcio,
+fosfuro di magnesio e fosfuro di
+zinco, espresso
+come fosfina
+(*) "
+eccetto piselli
+essiccati; somma
+di fosfuro
+d’alluminio,
+fosfuro di calcio,
+fosfuro di magnesio e fosfuro di
+zinco, espresso
+come fosfina
+somma di fosfuro
+d’alluminio,
+fosfuro di calcio,
+fosfuro di magnesio e fosfuro di
+zinco, espresso
+come fosfina
+
+107
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+
+0400000 semi e frutti oleaginosi
+
+0.05
+
+"
+
+0401050 semi di girasole
+
+"
+"
+"
+"
+
+0401060 semi di colza
+0500000 cereali
+prodotti cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+
+"
+"
+"
+"
+Fosfito
+Fosmet (fosmet e
+fosmetozono expresso in fosmet)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+108
+
+3
+
+eccetto semi di
+colza, semi di
+girasole; somma di
+fosfuro d’alluminio, fosfuro di
+calcio, fosfuro di
+magnesio e fosfuro
+di zinco, espresso
+come fosfina
+0.1
+somma di fosfuro
+d’alluminio,
+fosfuro di calcio,
+fosfuro di magnesio e fosfuro di
+zinco, espresso
+come fosfina
+0.1
+"
+0.1
+"
+0.01 (*) "
+0.05
+"
+
+0.02
+"
+0.05
+"
+0.01 (*) "
+0.01 (*) "
+
+0110000 agrumi
+0120000 frutta con guscio
+0130000 frutta a granelli
+0130010 mele
+0130020 pere
+0140000 frutta a nocciolo
+0140020 ciliege
+0140030 pesche
+0140040 prugne
+0151000 uve da tavola e da vino
+0152000 fragole
+0153000 frutti di piante arbustive
+(specie di Rubus)
+
+0.5
+0.4
+0.4
+0.05
+1
+0.5
+0.6
+
+v. acido fosfonico
+allegato del regolamento (UE)
+n. 737/2014
+"
+eccetto mele, pere
+
+altra
+
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 Fostiazato
-Foxim
+
 Fuberidazolo
 Furatiocarb
-Glifosate
+Glifosato
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+2
+
+altra
+
+10
+4
+0.05
+2
+
+altra
+
+0154000 altra piccola frutta e
+bacche
+0154010 mirtilli
+0154020 mirtilli giganti americani
+0154040 uva spina
+0161000 frutta varia con buccia
+commestibile
+0161010 datteri
+0161020 fichi
+0161030 olive da tavola
+0161060 cachi
+0162000 altri frutti piccoli con
+buccia non commestibile
+
+"
+"
+"
+"
+
+Foxim
+
+3
+
+F
+
+0163000 altri frutti grandi con
+buccia non commestibile
+0200000 ortaggi
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
+0.05
+1.4
+3
+0.05
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 899/2012
+allegato del regolamento (UE)
+n. 293/2013
+
+109
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
 Glufosinato (somma
 di glufosinato, dei
 suoi sali, MPP e
@@ -15549,8 +15933,7 @@ glufosinato)
 "
 "
 "
-
-F
+"
 
 3
 
@@ -15567,28 +15950,10 @@ mg/kg
 
 Osservazioni
 
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
 0110000 agrumi
+
+allegato del regolamento (UE)
+n. 491/2014
 
 0120000
 0130000
@@ -15597,6 +15962,10 @@ colonna 6
 0140030
 0140040
 0150000
+
+"
+"
+altra
 
 frutta con guscio
 frutta a granelli
@@ -15611,77 +15980,21 @@ commestibile
 0162000 frutti piccoli con buccia
 non commestibile
 0162010 kiwi
-
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 899/2012
-allegato del regolamento (UE)
-n. 293/2013
-allegato del regolamento (UE)
-n. 491/2014
-
-0.5
-0.5
-0.1
-0.5
-
-"
-"
-altra
-
-allegato del regolamento (UE)
-n. 491/2014
-"
-0.1
-
-eccetto kiwi
-
-0.5
-
-105
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-
 0163000 frutti grandi con buccia
 non commestibile
+
+0.5
+0.5
+0.1
+0.5
+
+allegato del regolamento (UE)
+n. 491/2014
+"
+0.1
+0.5
+allegato del regolamento (UE)
+n. 491/2014
 
 "
 "
@@ -15691,6 +16004,14 @@ non commestibile
 0212000 ortaggi a radice e tubero
 tropicali
 
+"
+"
+"
+"
+"
+"
+"
+"
 "
 
 0213000 altri ortaggi a radice e
@@ -15709,10 +16030,19 @@ tubero, escluse le barbabietole da zucchero
 
 "
 "
-"
-"
-"
-"
+
+0251000 lattughe e insalate
+0251010 valerianella
+
+110
+
+eccetto kiwi
+
+0.1
+0.5
+
+allegato del regolamento (UE)
+n. 491/2014
 "
 "
 "
@@ -15721,13 +16051,41 @@ tubero, escluse le barbabietole da zucchero
 
 allegato del regolamento (UE)
 n. 491/2014
+altre
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
 
 "
 
-0251000 lattughe e insalate
-0.1
-0251010 valerianella
-0.5
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+
 0251020 insalata, Lactuca
 0.5
 sativa L.
@@ -15759,90 +16117,12 @@ sativa L.
 
 "
 "
+"
 
 0280000 funghi, muschi e licheni
 0290000 alghe e organismi
 procarioti
-
-106
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-legumi (freschi)
-fagioli freschi,
-con baccello
-fagioli freschi,
-senza baccello
-ortaggi a stelo
-
-0.1
-0.5
-
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-"
-"
-
-allegato del regolamento (UE)
-n. 491/2014
-altre
-
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-"
-altri
-
-1.5
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-eccetto fagioli
-secchi
-
-"
-
 0300000 leguminose secche
-
 3
 
 "
@@ -15850,8 +16130,6 @@ secchi
 
 0300010 fagioli secchi
 0400000 semi e frutti oleaginosi
-
-0.1
 
 "
 "
@@ -15878,10 +16156,39 @@ Guazatina
 Halauxifen-methyl F
 (somma di halauxifen-methyl e halauxifen, espresso in
 halauxifen-methyl)
-HCH (isomero
-F
-gamma, Lindano)
 
+foglie di vite
+crescione acquatico
+cicoria Witloof
+erbe fresche e fiori
+commestibili
+legumi (freschi)
+fagioli freschi,
+con baccello
+fagioli freschi,
+senza baccello
+ortaggi a stelo
+
+0.1
+0.5
+
+allegato del regolamento (UE)
+n. 491/2014
+"
+"
+"
+"
+altri
+
+1.5
+allegato del regolamento (UE)
+n. 491/2014
+"
+"
+eccetto fagioli
+secchi
+
+0.1
 allegato del regolamento (UE)
 n. 491/2014
 "
@@ -15896,6 +16203,41 @@ n. 491/2014
 allegato del regolamento (UE)
 n. 2016/67
 
+111
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+4
+
+5
+
+6
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+HCH (isomero
+gamma, Lindano)
+
+F
+
 HCH (somma
 degli isomeri senza
 isomero gamma)
@@ -15905,6 +16247,7 @@ tutti gli isomeri)
 "
 "
 
+F
 F
 
 tutte le derrate alimentari
@@ -15936,6 +16279,12 @@ HCH, beta-
 
 F
 
+0.5
+0.5
+0.1
+
+Imazalil
+
 echinodermi
 0.1
 molluschi
@@ -15946,63 +16295,6 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-
-F
-
-0.5
-0.5
-0.1
-
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-riferito alla parte
-commestibile
-
-riferito alla parte
-commestibile
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-
-107
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-Idrazide maleica
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-Imazalil
-
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -16052,7 +16344,95 @@ patate
 ortaggi a radice e tubero
 tropicali
 
+Idrazide maleica
+
+112
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+riferito alla parte
+commestibile
+
+riferito alla parte
+commestibile
 "
+"
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 777/2013
+allegato del regolamento (UE)
+n. 750/2010
+"
+
+0.7
+0.7
+2
+2
+5
+2
+allegato del regolamento (UE)
+n. 750/2010
+"
+"
+allegato del regolamento (UE)
+n. 750/2010
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Imazamox (Somma
+di imazamox e suoi
+sali, espressa come
+imazamox)
+Imazaquin
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
 
 0213000 altri ortaggi a radice e
 tubero, escluse le barbabietole da zucchero
@@ -16072,98 +16452,12 @@ procarioti
 0600000 tè, caffè, infusioni
 di erbe e cacao
 0700000 luppolo
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-108
-
-allegato del regolamento (UE)
-n. 777/2013
-allegato del regolamento (UE)
-n. 750/2010
-"
-0.7
-0.7
-2
-2
-5
-2
-allegato del regolamento (UE)
-n. 750/2010
-"
-"
-allegato del regolamento (UE)
-n. 750/2010
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-"
-"
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
 0800000 spezie
 0900000 piante da zucchero
 1000000 prodotti di origine animale (animali terrestri)
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-
-"
-"
-"
 
 Imidacloprid
 
@@ -16182,16 +16476,39 @@ colonna 6
 "
 "
 "
-"
-"
 
 0120000
 0130000
 0140000
 0151010
-0151020
-0152000
 
+Imazosulfuron
+Imexazol
+
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
 allegato del regolamento (CE)
 n. 149/2008
 allegato del regolamento (UE)
@@ -16203,68 +16520,9 @@ n. 491/2014
 "
 "
 "
-
-"
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0210000 ortaggi a radice e tubero
-0220000 ortaggi a bulbo
-0230000 ortaggi a frutto
-0240000 cavoli
-0251000 lattughe e insalate
-2
-0251020 insalata, Lactuca
-2
-sativa L.
-0251030 indivia
-1
-
-Imazamox (Somma
-di imazamox e suoi
-sali, espressa come
-imazamox)
-Imazaquin
-Imazosulfuron
-Imexazol
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola
-uve da vino
-fragole
-
-allegato del regolamento (CE)
-n. 149/2008
-
 0.8
-1
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-"
-"
-"
-"
-altre
 
-109
+113
 
 817.021.23
 
@@ -16295,7 +16553,32 @@ mg/kg
 Osservazioni
 
 "
+"
 
+0151020 uve da vino
+0152000 fragole
+
+"
+
+"
+"
+
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0230000 ortaggi a frutto
+0240000 cavoli
+0251000 lattughe e insalate
+2
+0251020 insalata, Lactuca
+2
+sativa L.
+0251030 indivia
+1
 0252000 foglie di spinaci e simili
 
 "
@@ -16324,6 +16607,32 @@ Osservazioni
 
 "
 
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+
+114
+
 foglie di vite
 crescione acquatico
 cicoria Witloof
@@ -16336,6 +16645,75 @@ sedano a gambo
 carciofi
 funghi, muschi e licheni
 
+1
+
+0.05
+0.5
+1.2
+0.5
+
+allegato del regolamento (UE)
+n. 491/2014
+"
+"
+"
+"
+"
+"
+"
+altre
+
+allegato del regolamento (UE)
+n. 491/2014
+"
+"
+"
+"
+"
+altri
+
+allegato del regolamento (UE)
+n. 491/2014
+"
+"
+"
+"
+"
+"
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 Indoxacarb (somma degli isomeri
 S e R)
 "
@@ -16346,14 +16724,6 @@ S e R)
 
 F
 
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
 1000000 prodotti di origine animale (animali terrestri)
@@ -16379,94 +16749,6 @@ F
 
 0151000 uve da tavola e da vino
 0152000 fragole
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-110
-
-frutta con guscio
-frutta a granelli
-mele
-pere
-frutta a nocciolo
-
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-"
-
-0.05
-0.5
-1.2
-0.5
-
-"
-altri
-
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0.3
-0.5
-0.5
-
-allegato del regolamento (UE)
-n. 737/2014
-"
-eccetto mele, pere
-
-allegato del regolamento (UE)
-n. 737/2014
-2
-allegato del regolamento (UE)
-n. 737/2014
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
 
 "
 
@@ -16534,12 +16816,6 @@ F
 3
 
 "
-"
-
-F
-F
-
-"
 
 F
 
@@ -16548,7 +16824,76 @@ F
 0251020 insalata, Lactuca
 sativa L.
 0251060 rucola
-0251080 prodotti baby leaf (comprese le brassicacee)
+
+frutta con guscio
+frutta a granelli
+mele
+pere
+frutta a nocciolo
+
+"
+"
+"
+
+0.3
+0.5
+0.5
+
+allegato del regolamento (UE)
+n. 737/2014
+"
+eccetto mele, pere
+
+allegato del regolamento (UE)
+n. 737/2014
+2
+allegato del regolamento (UE)
+n. 737/2014
+"
+"
+"
+"
+"
+"
+"
+0.1
+3
+0.02
+0.4
+
+eccetto cavoli
+cinesi
+allegato del regolamento (UE)
+n. 737/2014
+altre
+
+2
+
+115
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+
+F
+
+"
+
+F
+
+0251080 prodotti baby leaf (com- 2
+prese le brassicacee)
 0252000 foglie di spinaci e simili
 
 "
@@ -16573,7 +16918,9 @@ F
 "
 "
 "
+"
 
+F
 F
 F
 F
@@ -16589,77 +16936,7 @@ F
 0270040
 0270050
 0270070
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-legumi (freschi)
-ortaggi a stelo
-cardi
-sedano a gambo
-finocchi
-carciofi
-rabarbaro
-
-"
-"
-"
-"
-"
-"
-"
-0.1
-3
-0.02
-0.4
-
-eccetto cavoli
-cinesi
-allegato del regolamento (UE)
-n. 737/2014
-altre
-
-2
-2
-allegato del regolamento (UE)
-n. 737/2014
-"
-"
-"
-"
-
-0.02
-3
-2
-2
-0.2
-3
-
-"
-altri
-
-111
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-"
-
-F
-
-0280000 funghi, muschi e licheni
+0280000
 
 "
 
@@ -16700,6 +16977,19 @@ colonna 6
 
 F
 
+Iodosulfuron-metil
+(somma di iodosulfuron-metil e
+dei relativi sali,
+espressi in iodosulfuron-metil)
+F
+Ioxynil (somma
+di ioxynil, i suoi
+sali e i suoi esteri,
+espressi come
+ioxynil)
+
+116
+
 3
 
 4
@@ -16715,73 +17005,37 @@ mg/kg
 
 Osservazioni
 
-Iodosulfuron-metil
-(somma di iodosulfuron-metil e
-dei relativi sali,
-espressi in iodosulfuron-metil)
-Ioxynil (somma
-di ioxynil, i suoi
-sali e i suoi esteri,
-espressi come
-ioxynil)
-"
-"
-"
-"
-"
-"
-"
-
-F
+foglie di vite
+crescione acquatico
+cicoria Witloof
+erbe fresche e fiori
+commestibili
+legumi (freschi)
+ortaggi a stelo
+cardi
+sedano a gambo
+finocchi
+carciofi
+rabarbaro
+funghi, muschi e licheni
 
 0100000 frutta
 
-F
-F
-F
-F
-F
-F
-F
+0.02
+3
+2
+2
+0.2
+3
 
-0210000
-0220010
-0220020
-0220030
-0220040
-0220990
-0230000
-
-"
-"
-
-F
-F
-
+allegato del regolamento (UE)
+n. 737/2014
 "
 "
 "
-
-F
-F
-F
-
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0270060 porri
-
-112
-
-ortaggi a radice e tubero
-aglio
-cipolle
-scalogni
-cipolline verdi
-altri ortaggi a bulbo
-ortaggi a frutto
+"
+"
+altri
 
 allegato del regolamento (UE)
 n. 737/2014
@@ -16799,24 +17053,185 @@ n. 289/2014
 
 allegato del regolamento (UE)
 n. 777/2013
-"
-0.2
-0.2
-0.2
-3
-0.01 (*)
-allegato del regolamento (UE)
-n. 777/2013
-"
-"
-"
-0.01 (*) eccetto porri
-0.5
 
 817.021.23
 
 Livelli massimi per i residui di antiparassitari nei o sui prodotti
 di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+4
+
+5
+
+6
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
+0210000
+0220010
+0220020
+0220030
+0220040
+0220990
+0230000
+
+ortaggi a radice e tubero
+aglio
+cipolle
+scalogni
+cipolline verdi
+altri ortaggi a bulbo
+ortaggi a frutto
+
+0.2
+0.2
+0.2
+3
+0.01 (*)
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
+fresche
+"
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0.01 (*) eccetto porri
+0270060 porri
+0.5
+0280000 funghi, muschi e licheni
+allegato del regolamento (UE)
+n. 777/2013
+"
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+"
+"
+0400000 semi e frutti oleaginosi
+0500000 cereali
+"
+0600000 tè, caffè, infusioni
+"
+di erbe e cacao
+0700000 luppolo
+"
+0800000 spezie
+"
+"
+0900000 piante da zucchero
+1000000 prodotti di origine ani"
+male (animali terrestri)
+0100000 frutta
+allegato del regolamento (CE)
+n. 149/2008
+"
+0211000 patate
+0212000 ortaggi a radice e tubero
+"
+tropicali
+0.02
+altri
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213020 carote
+0.5
+0213030 sedani-rapa
+0.3
+0213040 rafano (cren)
+0.5
+
+Iprodione
+"
+"
+"
+"
+"
+"
+
+3
+
+"
+
+allegato del regolamento (UE)
+n. 777/2013
+"
+"
+
+117
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -16828,49 +17243,7 @@ Liposo- Codice
 lubile dell’UE
 
 "
-
-F
-
-0280000 funghi, muschi e licheni
-
 "
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-0100000 frutta
-
-Iprodione
 
 3
 
@@ -16890,14 +17263,6 @@ Osservazioni
 "
 "
 
-0211000 patate
-0212000 ortaggi a radice e tubero
-tropicali
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213020 carote
-0213030 sedani-rapa
-0213040 rafano (cren)
 0213060 pastinaca
 0213070 prezzemolo a grossa
 radice
@@ -16914,100 +17279,25 @@ radice
 0241020
 0242000
 
-"
-"
-"
-
-0242010 cavoli di Bruxelles
-0243010 cavoli cinesi
-0244000 cavoli rapa
-
-"
-"
-"
-"
-"
-"
-"
-"
-
 ortaggi a frutto
 broccoli
 cavolfiori
 cavoli a testa
 
-allegato del regolamento (UE)
-n. 777/2013
 "
 "
 "
 "
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-0.02
 
-altri
+0242010
+0243010
+0244000
+0250000
 
-0.5
-0.3
-0.5
-0.5
-0.5
-0.3
-allegato del regolamento (CE)
-n. 149/2008
-"
-0.1
-0.1
-5
-
-eccetto cavoli di
-Bruxelles
-
-0.5
-5
-0.1
-
-113
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-
-0250000 ortaggi a foglia ed erbe
+cavoli di Bruxelles
+cavoli cinesi
+cavoli rapa
+ortaggi a foglia ed erbe
 fresche
 
 "
@@ -17039,42 +17329,10 @@ colonna 6
 "
 "
 "
-"
-"
 
-0200000
-0300000
-0400000
-0500000
-0600000
-
-ortaggi
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-1000000
-
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
+0200000 ortaggi
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
 
 "
 "
@@ -17086,11 +17344,24 @@ colonna 6
 Iprovalicarb
 Isoprotiolano
 
-Isopyrazam
-Isoxaben
+118
 
-114
+0.5
+0.5
+0.3
+allegato del regolamento (CE)
+n. 149/2008
+"
+0.1
+0.1
+5
 
+eccetto cavoli di
+Bruxelles
+
+0.5
+5
+0.1
 allegato del regolamento (CE)
 n. 149/2008
 "
@@ -17112,17 +17383,6 @@ n. 87/2014
 "
 "
 "
-0.05
-allegato del regolamento (UE)
-n. 87/2014
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 364/2014
-allegato del regolamento (CE)
-n. 149/2008
 
 817.021.23
 
@@ -17153,6 +17413,38 @@ mg/kg
 
 Osservazioni
 
+"
+"
+
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+Isopyrazam
+Isoxaben
+
+0.05
+
+luppolo
+spezie
+piante da zucchero
+prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -17190,10 +17482,6 @@ F
 
 F
 
-"
-
-F
-
 frutta con guscio
 frutta a granelli
 frutta a nocciolo
@@ -17201,9 +17489,54 @@ uve da tavola e da vino
 fragole
 frutti di piante arbustive
 (specie di Rubus)
-1
 0154000 altra piccola frutta e
+1
 bacche
+
+allegato del regolamento (UE)
+n. 87/2014
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 364/2014
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 703/2014
+
+allegato del regolamento (UE)
+n. 251/2013 (modifica del allegato II)
+e allegato del regolamento (UE)
+n. 364/2014 (modifica dell’allegato
+IIIB)
+"
+"
+"
+"
+"
+"
+
+119
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+
+F
+
 0160000 frutta varia
 
 "
@@ -17224,72 +17557,6 @@ F
 "
 
 F
-
-ortaggi a radice e tubero
-ortaggi a bulbo
-solanacee
-cucurbitacee con buccia 0.5
-commestibile
-0233000 cucurbitacee con buccia
-non commestibile
-
-allegato del regolamento (UE)
-n. 703/2014
-
-allegato del regolamento (UE)
-n. 251/2013 (modifica del allegato II)
-e allegato del regolamento (UE)
-n. 364/2014 (modifica dell’allegato
-IIIB)
-"
-"
-"
-"
-"
-"
-
-allegato del regolamento (UE)
-n. 251/2013 (modifica del allegato II)
-e allegato del regolamento (UE)
-n. 364/2014 (modifica dell’allegato
-IIIB)
-"
-"
-"
-
-allegato del regolamento (UE)
-n. 251/2013 (modifica del allegato II)
-e allegato del regolamento (UE)
-n. 364/2014 (modifica dell’allegato
-IIIB)
-
-115
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-4
-
-5
-
-6
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
 
 "
 "
@@ -17352,12 +17619,33 @@ F
 1000000
 
 Lactofen
-"
-Lambda-Cialotrina F
+
+120
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+ortaggi a radice e tubero
+ortaggi a bulbo
+solanacee
+cucurbitacee con buccia 0.5
+commestibile
+0233000 cucurbitacee con buccia
+non commestibile
 
 0700000
-0800000
-0110000
 
 mais dolce
 altri ortaggi a frutto
@@ -17380,9 +17668,72 @@ piante da zucchero
 prodotti di origine animale (animali terrestri)
 luppolo
 0.02
-0.02
-spezie
-agrumi
+
+allegato del regolamento (UE)
+n. 251/2013 (modifica del allegato II)
+e allegato del regolamento (UE)
+n. 364/2014 (modifica dell’allegato
+IIIB)
+"
+"
+"
+
+allegato del regolamento (UE)
+n. 251/2013 (modifica del allegato II)
+e allegato del regolamento (UE)
+n. 364/2014 (modifica dell’allegato
+IIIB)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+Lambda-Cialotrina F
+
+0800000 spezie
+0110000 agrumi
 
 "
 "
@@ -17424,12 +17775,63 @@ F
 
 F
 
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
 0154000 altra piccola frutta e
 bacche
+0161000 frutta varia con buccia
+commestibile
+0162000 frutti piccoli con buccia
+non commestibile
+0163000 frutti grandi con buccia 0.02
+non commestibile
+0163020 banane
+0.1
+0163030 manghi
+0.1
+0210000 ortaggi a radice e tubero
 
-116
+"
+"
+"
+"
+"
+"
+"
+"
 
-3
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+
+F
+F
 
 frutta con guscio
 frutta a granelli
@@ -17444,28 +17846,31 @@ fragole
 frutti di piante arbustive
 (specie di Rubus)
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+ortaggi a bulbo
+cipolle
+pomodori
+peperoni
+melanzane
+okra, gombo
+altre solanacee
+cucurbitacee con buccia
+commestibile
+0232010 cetrioli
+0232030 zucchine
+0220000
+0220020
+0231010
+0231020
+0231030
+0231040
+0231990
+0232000
 
+0.02
 allegato del regolamento (UE)
 n. 834/2013
 "
 "
-
 0.2
 0.3
 0.2
@@ -17474,14 +17879,39 @@ n. 834/2013
 0.2
 0.2
 0.5
+
+0.2
+0.2
+0.1
+0.1
+0.5
+0.3
+0.3
+0.1
+
 allegato del regolamento (UE)
 n. 834/2013
 "
+"
+"
+eccetto banane,
+manghi
+
+allegato del regolamento (UE)
+n. 834/2013
+eccetto cipolle
+
+eccetto cetrioli,
+zucchine
+
+0.1
+0.1
+
+121
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -17511,96 +17941,20 @@ Osservazioni
 
 F
 
-"
-
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-0161000 frutta varia con buccia
-commestibile
-0162000 frutti piccoli con buccia
-non commestibile
-0163000 frutti grandi con buccia 0.02
-non commestibile
-0.1
-0163020 banane
-0163030 manghi
-0.1
-0210000 ortaggi a radice e tubero
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-0220000
-0220020
-0231010
-0231020
-0231030
-0231040
-0231990
-0232000
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-
-ortaggi a bulbo
-cipolle
-pomodori
-peperoni
-melanzane
-okra, gombo
-altre solanacee
-cucurbitacee con buccia
-commestibile
-0232010 cetrioli
-0232030 zucchine
 0233000 cucurbitacee con buccia
 non commestibile
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
 
 0234000
 0239000
@@ -17608,28 +17962,8 @@ non commestibile
 0241020
 0241990
 
-0.2
-0.2
-0.1
-0.1
-0.5
-0.3
-0.3
-0.1
-
 "
-eccetto banane,
-manghi
 
-allegato del regolamento (UE)
-n. 834/2013
-eccetto cipolle
-
-eccetto cetrioli,
-zucchine
-
-0.1
-0.1
 allegato del regolamento (UE)
 n. 834/2013
 "
@@ -17680,54 +18014,6 @@ F
 0.5
 sativa L.
 0252000 foglie di spinaci e simili 0.5
-
-cavoli cappucci
-cavoli a foglia
-cavoli rapa
-lattughe e insalate
-
-"
-
-0.1
-
-eccetto cavoli
-cappucci
-
-eccetto Lactuca
-sativa L.
-
-eccetto bietole da
-foglia e da costa
-
-117
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
 
 "
 
@@ -17785,12 +18071,75 @@ F
 
 F
 
+0280020 funghi commestibili
+selvatici
+
+122
+
+cavoli cappucci
+cavoli a foglia
+cavoli rapa
+lattughe e insalate
+
+0.1
+
+0252030 foglie di bietole da costa 0.5
+e di barbabietole
+0253000 foglie di vite
+
+sedano a gambo
+finocchi
+porri
+funghi, muschi e licheni
+
+eccetto cavoli
+cappucci
+
+eccetto Lactuca
+sativa L.
+
+eccetto bietole da
+foglia e da costa
+
+allegato del regolamento (UE)
+n. 834/2013
+"
+
+0.1
+
+0.5
+
+allegato del regolamento (UE)
+n. 834/2013
+"
+eccetto finocchi,
+porri, sedani a
+gambo
+
+eccetto funghi
+commestibili
+selvatici
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
 "
 
 F
 
-0280020 funghi commestibili
-selvatici
 0290000 alghe e organismi
 procarioti
 
@@ -17824,16 +18173,20 @@ F
 0900000
 1000000
 
-0252030 foglie di bietole da costa 0.5
-e di barbabietole
-0253000 foglie di vite
-
 Lenacil
 
-sedano a gambo
-finocchi
-porri
-funghi, muschi e licheni
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
 
 leguminose secche
 semi e frutti oleaginosi
@@ -17854,48 +18207,85 @@ Linuron
 0100000
 
 "
+"
 
 0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213020 carote
+0213030 sedani-rapa
+0213060 pastinaca
+0213070 prezzemolo a grossa
+radice
+0220000 ortaggi a bulbo
 
-118
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 allegato del regolamento (UE)
 n. 834/2013
 "
+"
+"
+"
+
+0230000 ortaggi a frutto
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0260010 fagioli freschi,
+con baccello
+0260020 fagioli freschi,
+senza baccello
+
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+0.05
+
+altri
+
+0.2
+0.5
+0.2
+0.2
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+0.05
+0.1
+
+altri
 
 0.1
-allegato del regolamento (UE)
-n. 834/2013
-"
-eccetto finocchi,
-porri, sedani a
-gambo
 
-eccetto funghi
-commestibili
-selvatici
-
-0.5
-allegato del regolamento (UE)
-n. 834/2013
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-"
+123
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -17923,35 +18313,8 @@ mg/kg
 
 Osservazioni
 
-0212000 ortaggi a radice e tubero
-tropicali
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213020 carote
-0213030 sedani-rapa
-0213060 pastinaca
-0213070 prezzemolo a grossa
-radice
-0220000 ortaggi a bulbo
-
-"
-"
-"
-"
-"
 "
 
-"
-
-0230000 ortaggi a frutto
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0260010 fagioli freschi,
-con baccello
-0260020 fagioli freschi,
-senza baccello
 0260030 piselli freschi,
 con baccello
 0260040 piselli freschi,
@@ -17971,6 +18334,22 @@ senza baccello
 0600000
 
 "
+
+"
+"
+"
+Lufenuron
+Malation (somma
+di malation e malaoxon, espressa
+in malation)
+Mancozeb
+Mandipropamide
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -17979,10 +18358,7 @@ senza baccello
 "
 "
 
-"
-"
-"
-Lufenuron
+124
 
 F
 
@@ -17998,27 +18374,10 @@ di erbe e cacao
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
-"
-0.05
-
-altri
-
-0.2
-0.5
-0.2
-0.2
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-0.05
-0.1
-
-altri
-
-0.1
 0.1
 0.1
 allegato del regolamento (CE)
@@ -18033,12 +18392,44 @@ n. 149/2008
 "
 allegato del regolamento (CE)
 n. 839/2008
+allegato del regolamento (UE)
+n. 270/2012
 
-119
+v. ditiocarbammati
+allegato del regolamento (UE)
+n. 2015/845
+0210000 ortaggi a radice e tubero 0.01 (*) altri
+0213040 rafano (cren)
+0.3
+0213080 ramolaccio
+0.3
+0220000 ortaggi a bulbo
+0.01 (*) altri
+0220020 cipolle
+0.2
+0220030 scalogni
+0.2
+0220040 cipolline verdi
+allegato del regolamento (UE)
+n. 2015/845
+"
+0230000 ortaggi a frutto
+0240000 cavoli
+0.01 (*) altri
+0241010 broccoli
+2
+0241020 cavolfiori
+0.3
+0242010 cavoli di Bruxelles
+0.2
+0242020 cavoli cappucci
+3
+0100000 frutta
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -18064,141 +18455,111 @@ mg/kg
 
 Osservazioni
 
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-Malation (somma
-di malation e malaoxon, espressa
-in malation)
-Mancozeb
-Mandipropamide
-
-0100000 frutta
-
-"
 "
 "
 "
 "
 "
 
-0210000
-0220000
-0220020
-0220030
-0220040
-0230000
-
-"
-"
-
-0240000
-0250000
+0243000 cavoli a foglia
+0243010 cavoli cinesi
+0243020 cavoli ricci
+0243990 altri «cavoli a foglia»
+0251000 lattughe e altre insalate
 
 "
 "
 "
 "
-
-0260000
-0270000
-0280000
-0290000
-
-"
-"
-"
 "
 
-0300000
-0400000
-0500000
-0600000
+0252000 foglie di spinaci e simili
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori
+commestibili
+
+"
+
+0260000 legumi (freschi)
+
+"
+
+0260040 piselli freschi,
+senza baccello
+0270000 ortaggi a stelo
+0270030 sedano a gambo
+0270040 finocchi
+0270050 carciofi
+0280000 funghi, muschi e licheni
 
 "
 "
 "
 "
-
-0700000
-0800000
-0900000
-1000000
-
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Maneb
-F
-MCPA e MCPB,
-compresi i relativi
-sali, sali i coniugati,
-espressi in MCPA
-MCPB
-F
 
-120
-
-allegato del regolamento (UE)
-n. 270/2012
-
-v. ditiocarbammati
-allegato del regolamento (UE)
-n. 737/2014
-ortaggi a radice e tubero
-"
-0.01 (*) altri
-ortaggi a bulbo
-cipolle
-0.2
-scalogni
-0.2
-7
-cipolline verdi
-ortaggi a frutto
-allegato del regolamento (UE)
-n. 737/2014
-cavoli
-"
-ortaggi a foglia ed erbe
-"
-fresche
-legumi (freschi)
-"
-ortaggi a stelo
-"
-"
-funghi, muschi e licheni
-alghe e organismi
-"
+0290000 alghe e organismi
 procarioti
-"
-leguminose secche
-semi e frutti oleaginosi
-"
-cereali
-"
-tè, caffè, infusioni
-"
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
 di erbe e cacao
-luppolo
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
+
+25
+25
+25
+25
+allegato del regolamento (UE)
+n. 2015/845
 "
 "
-spezie
-piante da zucchero
 "
-prodotti di origine anima"
-le (animali terrestri)
+0.15
+allegato del regolamento (UE)
+n. 2015/845
+0.01 (*) eccetto piselli
+freschi, senza
+baccello
+0.3
+0.01 (*) altri
+20
+0.05
+0.2
+allegato del regolamento (UE)
+n. 2015/845
+"
+"
+"
+"
+"
+"
+"
+"
+"
 v. ditiocarbammati
-tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (UE)
-colonna 6
-n. 491/2014
-v. MCPA
+
+125
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -18209,6 +18570,13 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+F
+MCPA e MCPB,
+compresi i relativi
+sali, sali i coniugati,
+espressi in MCPA
+MCPB
+F
 Mecarbam
 Mecoprop
 
@@ -18230,10 +18598,25 @@ Osservazioni
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+
+allegato del regolamento (UE)
+n. 491/2014
+
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 0110000 agrumi
+
+v. MCPA
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 777/2013
 
 Mepanipirim
 (somma di mepanipirim e il relativo
@@ -18275,7 +18658,6 @@ mepanipirim)
 "
 "
 "
-"
 
 0160000
 0210000
@@ -18283,20 +18665,8 @@ mepanipirim)
 0220010
 0220020
 0220030
-0230000
 
-"
-"
-
-0240000
-0250000
-
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 777/2013
+126
 
 "
 0.5
@@ -18321,28 +18691,19 @@ frutta varia
 "
 ortaggi a radice e tubero
 "
-ortaggi a bulbo
 0.01 (*) altri
+ortaggi a bulbo
 aglio
 0.1
-0.1
 cipolle
-scalogni
 0.1
-ortaggi a frutto
-allegato del regolamento (UE)
-n. 777/2013
-cavoli
-"
-ortaggi a foglia ed erbe
-"
-fresche
-
-121
+0.1
+scalogni
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -18370,14 +18731,18 @@ Osservazioni
 
 "
 
+0230000 ortaggi a frutto
+
+"
+"
+
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
+fresche
 0260000 legumi (freschi)
 
 "
-
-0260010 fagioli freschi, con
-baccello
-0270000 ortaggi a stelo
-
+"
 "
 "
 "
@@ -18397,14 +18762,10 @@ DNOPC e 2,4
 DNOP espressa in
 meptildinocap)
 Mesosulfuronmetile
-Mesotrione (somma di mesotrione e
-MNBA (acido 4metilsolfonil-2-nitro
-benzoico), espressa
-in mesotrione)
-Metabenztiazuron
 
-122
-
+0260010 fagioli freschi, con
+baccello
+0270000 ortaggi a stelo
 0280000 funghi, muschi e licheni
 0290000 alghe e organismi
 procarioti
@@ -18426,7 +18787,14 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
+allegato del regolamento (UE)
+n. 777/2013
+"
+"
 0.01 (*) eccetto fagioli
 freschi, con baccello
 0.2
@@ -18448,30 +18816,14 @@ allegato del regolamento (UE)
 n. 899/2012
 allegato del regolamento (UE)
 n. 441/2012
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
 allegato del regolamento (UE)
 n. 289/2014
-allegato del regolamento (CE)
-n. 149/2008
 
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-allegato del regolamento (UE)
-n. 310/2011
+127
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -18482,6 +18834,11 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+Mesotrione (somma di mesotrione e
+MNBA (acido 4metilsolfonil-2-nitro
+benzoico), espressa
+in mesotrione)
+Metabenztiazuron
 Metacrifos
 Metalaxil (somma
 di tutti gli isomeri)
@@ -18504,7 +18861,29 @@ Osservazioni
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+
+allegato del regolamento (CE)
+n. 149/2008
+
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 0110000 agrumi
+
+allegato del regolamento (UE)
+n. 310/2011
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 36/2014
+"
+"
+"
+"
+"
 
 "
 
@@ -18515,8 +18894,8 @@ uve da tavola e da vino
 fragole
 frutti di piante arbustive 0.5
 (specie di Rubus)
-0.5
 0154000 altra piccola frutta e
+0.5
 bacche
 0160000 frutta varia
 
@@ -18537,14 +18916,6 @@ bacche
 0232000
 
 "
-"
-"
-"
-"
-"
-"
-"
-"
 
 0233000 cucurbitacee con buccia
 non commestibile
@@ -18553,17 +18924,6 @@ non commestibile
 0240000 cavoli
 0251000 lattughe e insalate
 0252000 foglie di spinaci e simili 0.05
-0252010 spinaci
-0.3
-0252020 portulaca
-1
-0253000 foglie di vite
-
-"
-"
-
-0254000 crescione acquatico
-0255000 cicoria Witloof
 
 "
 "
@@ -18572,6 +18932,14 @@ non commestibile
 "
 "
 "
+
+"
+"
+"
+"
+"
+
+128
 
 0120000
 0130000
@@ -18594,16 +18962,6 @@ commestibile
 0.5
 0.2
 
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 36/2014
-"
-"
-"
-"
-"
-
 allegato del regolamento (UE)
 n. 36/2014
 "
@@ -18619,16 +18977,10 @@ n. 36/2014
 "
 altri
 
-allegato del regolamento (UE)
-n. 36/2014
-"
-"
-
-123
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -18638,36 +18990,6 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Metaldeide
-Metamidofos
-Metamitron
-Metazaclor
-Metconazolo
-Metidation
-Metiocarb (somma
-del metiocarb e del
-metiocarb solfossido
-e solfone, espressa
-in metiocarb)
-"
-"
-"
-Metiram
-
-124
 
 3
 
@@ -18684,6 +19006,20 @@ mg/kg
 
 Osservazioni
 
+"
+"
+"
+
+0252010 spinaci
+0252020 portulaca
+0253000 foglie di vite
+
+"
+"
+"
+
+0254000 crescione acquatico
+0255000 cicoria Witloof
 0256000 erbe fresche e fiori
 commestibili
 0260000 legumi (freschi)
@@ -18716,18 +19052,31 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-0234000 mais dolce
-0.1
 
-0700000 luppolo
-0800000 spezie
-derrate alimentari
-vegetali
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Metaldeide
+Metamidofos
+Metamitron
+Metazaclor
+Metconazolo
+Metidation
 
-0.1
-0.1
-0.05
-
+0.3
+1
+allegato del regolamento (UE)
+n. 36/2014
+"
+"
 "
 "
 "
@@ -18753,145 +19102,7 @@ n. 737/2014
 allegato del regolamento (UE)
 n. 310/2011
 
-eccetto luppolo,
-spezie, mais dolce
-v. ditiocarbammati
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-Metobromuron
-(somma di metobromuron e 4bromophenylurea,
-espressa in metobromuron)
-Metolaclor
-Metomil (somma
-di metomil e tiodicarb, calcolata
-come metomil)
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-0211000 patate
-
-0.02
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0110000 agrumi
-
-0120000
-0130000
-0140000
-0151010
-0151020
-0152000
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola
-uve da vino
-fragole
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0211000 patate
-0212000 ortaggi a radice e tubero
-tropicali
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213020 carote
-0213030 sedani-rapa
-0213080 ramolaccio
-0213100 rutabaga
-0220000 ortaggi a bulbo
-0231000 solanacee
-0232000 cucurbitacee con buccia
-commestibile
-0232010 cetrioli
-
-allegato del regolamento (UE)
-n. 1317/2013
-allegato del regolamento (UE)
-n. 459/2010
-"
-"
-"
-0.02
-0.5
-allegato del regolamento (UE)
-n. 459/2010
-"
-"
-"
-"
-"
-0.05
-
-altri
-
-0.02
-0.02
-0.02
-0.02
-0.2
-
-0.2
-
-allegato del regolamento (UE)
-n. 459/2010
-altre
-
-0.02
-
-125
+129
 
 817.021.23
 
@@ -18906,6 +19117,42 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+Metiocarb (somma
+del metiocarb e del
+metiocarb solfossido
+e solfone, espressa
+in metiocarb)
+"
+"
+"
+Metiram
+Metobromuron
+(somma di metobromuron e 4bromophenylurea,
+espressa in metobromuron)
+"
+Metolaclor
+Metomil (somma di
+metomil e tiodicarb,
+calcolata come
+metomil)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+130
+
+3
+
 4
 
 5
@@ -18919,119 +19166,66 @@ mg/kg
 
 Osservazioni
 
-0.02
-
-"
-
-0233000 cucurbitacee con buccia
-non commestibile
 0234000 mais dolce
 
-"
-"
-
-0239000 altri ortaggi a frutto
-0240000 cavoli
-
-"
-"
-
-0251000 lattughe e insalate
-0251020 insalata, Lactuca
-sativa L.
-0251030 indivia
-0252000 foglie di spinaci e simili
-0253000 foglie di vite
-
-"
-
-"
-"
-"
-
-3
-
-"
-"
-"
-
-0254000 crescione acquatico
-0255000 cicoria Witloof
-0256000 erbe fresche e fiori
-commestibili
-
-"
-"
-"
-"
-
-0260000
-0270000
-0270060
-0280000
-
-"
-
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-
-"
-"
-"
-"
-"
-"
-"
-Metoprene
-
-126
-
-0.02
-0.2
 0.1
-0.02
-0.2
 
-allegato del regolamento (UE)
-n. 459/2010
-"
-0.2
-allegato del regolamento (UE)
-n. 459/2010
-
-legumi (freschi)
-0.2
-ortaggi a stelo
-0.2
-porri
-0.02
-funghi, muschi e licheni
-
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
 0700000 luppolo
 0800000 spezie
-0900000 piante da zucchero
+derrate alimentari
+vegetali
+
+0.1
+0.1
+0.05
+
+0211000 patate
+
+0.02
+
+0251010 valerianella
+0.5
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+0110000 agrumi
 
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0151010 uve da tavola
+0151020 uve da vino
+0152000 fragole
+
+eccetto luppolo,
+spezie, mais dolce
+v. ditiocarbammati
+
+allegato del regolamento (UE)
+n. 1317/2013
 allegato del regolamento (UE)
 n. 459/2010
 "
-eccetto cavoli di
-Bruxelles
-altre
-
-eccetto porri
-allegato del regolamento (UE)
-n. 459/2010
+"
 "
 
+0.02
+0.5
+
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
 0.05
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213020 carote
+0.02
+
 allegato del regolamento (UE)
 n. 459/2010
 "
@@ -19039,8 +19233,7 @@ n. 459/2010
 "
 "
 "
-allegato del regolamento (UE)
-n. 899/2012
+altri
 
 817.021.23
 
@@ -19056,6 +19249,142 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+"
+"
+"
+"
+
+0213030 sedani-rapa
+0213080 ramolaccio
+0213100 rutabaga
+0220000 ortaggi a bulbo
+0231000 solanacee
+
+0.02
+0.02
+0.02
+0.2
+
+"
+
+0232000 cucurbitacee con buccia
+commestibile
+0232010 cetrioli
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+
+0.2
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+3
+
+allegato del regolamento (UE)
+n. 459/2010
+altre
+
+0.02
+0.02
+allegato del regolamento (UE)
+n. 459/2010
+"
+
+0239000 altri ortaggi a frutto
+0240000 cavoli
+0.02 (*)
+0251000 lattughe e altre insalate 0.2
+altre
+0251020 insalata, Lactuca sativa L. 0.1
+0251030 indivia
+0.02
+0252000 foglie di spinaci e simili 0.2
+0253000 foglie di vite
+allegato del regolamento (UE)
+n. 459/2010
+"
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0.2
+0256000 erbe fresche e fiori
+allegato del regocommestibili
+lamento (UE)
+n. 459/2010
+0260000 legumi (freschi)
+0.2
+0.2
+eccetto porri
+0270000 ortaggi a stelo
+0270060 porri
+0.02
+0280000 funghi, muschi e licheni
+allegato del regolamento (UE)
+n. 459/2010
+"
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0.05
+0400000 semi e frutti oleaginosi
+allegato del regolamento (UE)
+n. 459/2010
+0500000 cereali
+"
+
+131
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+"
+Metoprene
 Metossicloro
 
 F
@@ -19077,12 +19406,8 @@ Milbemectin (somma di MilbemycinA4 e 8,9ZMilbemycin-A4)
 "
 "
 "
-"
-"
-"
-"
-"
-"
+
+132
 
 3
 
@@ -19099,6 +19424,11 @@ mg/kg
 
 Osservazioni
 
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -19122,6 +19452,9 @@ secondo l’atto UE della
 colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo il decreto della
 colonna 6
 0110000 agrumi
 
@@ -19141,14 +19474,12 @@ fragole
 frutti di piante arbustive
 (specie di Rubus)
 
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0200000 ortaggi
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 899/2012
 allegato del regolamento (CE)
 n. 149/2008
 allegato del regolamento (UE)
@@ -19163,8 +19494,8 @@ allegato del regolamento (UE)
 n. 617/2014
 allegato del regolamento (CE)
 n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
+allegato del regolamento (UE)
+n. 2016/567
 allegato del regolamento (UE)
 n. 1317/2013
 "
@@ -19173,18 +19504,11 @@ n. 1317/2013
 "
 allegato del regolamento (UE)
 n. 1317/2013
-"
-"
-"
-"
-"
-"
-
-127
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -19214,6 +19538,13 @@ Osservazioni
 
 Napropamide
 
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0200000 ortaggi
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
 0600000 tè, caffè, infusioni
 di erbe e cacao
 0700000 luppolo
@@ -19231,8 +19562,8 @@ secondo l’atto UE della
 colonna 6
 0.1
 0700000 luppolo
-0800000 spezie
 0.05
+0800000 spezie
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -19264,35 +19595,18 @@ fresche
 0280000
 0290000
 
-"
-"
-"
-"
-
-0300000
-0400000
-0500000
-0600000
-
-"
-"
-
-0700000
-0800000
-
 legumi (freschi)
 ortaggi a stelo
 funghi, muschi e licheni
 alghe e organismi
 procarioti
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
 
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -19305,8 +19619,12 @@ Monuron
 Naftilacetammide,
 1-
 
-128
-
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -19333,17 +19651,12 @@ n. 149/2008
 "
 "
 "
-"
-"
-"
-"
-"
-"
+
+133
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -19354,10 +19667,33 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+3
+
+"
+"
+"
+"
+
+0300000
+0400000
+0500000
+0600000
+
+"
+"
 "
 Nicosulfuron
 
-3
+0700000
+0800000
+0900000
+
+Nicotina
+
+0100000
+
+"
+"
 
 4
 
@@ -19372,23 +19708,18 @@ mg/kg
 
 Osservazioni
 
-0900000 piante da zucchero
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
+di erbe e cacao
+luppolo
+spezie
+piante da zucchero
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-0100000 frutta
-
-Nicotina
-"
-"
-
-"
-allegato del regolamento (UE)
-n. 617/2014
-allegato del regolamento (UE)
-n. 1004/2013
-"
-"
+frutta
 
 "
 "
@@ -19447,15 +19778,7 @@ frutta a nocciolo
 "
 "
 "
-"
-"
-"
-"
 
-F
-F
-F
-F
 F
 F
 F
@@ -19467,29 +19790,28 @@ F
 0210000
 0220000
 0230000
-0241010
-0241020
-0242000
-0243000
 
 bacche e piccola frutta
 frutta varia
 ortaggi a radice e tubero
 ortaggi a bulbo
 ortaggi a frutto
-broccoli
-0.5
-cavolfiori
-0.5
-cavoli a testa
-0.5
-cavoli a foglia
+
+134
 
 "
-
-F
-
-0244000 cavoli rapa
+"
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 617/2014
+allegato del regolamento (UE)
+n. 1004/2013
+"
+"
 
 0.3
 2
@@ -19516,27 +19838,61 @@ n. 441/2012
 "
 "
 
-allegato del regolamento (UE)
-n. 441/2012
-"
-
-129
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
 2
+
+4
+
+5
+
+6
 
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+"
+"
 "
 
+F
+F
+F
+F
+
+0241010
+0241020
+0242000
+0243000
+
+broccoli
+cavolfiori
+cavoli a testa
+cavoli a foglia
+
+0.5
+0.5
+0.5
+
+"
+"
+
+F
 F
 
 "
@@ -19568,23 +19924,7 @@ F
 F
 F
 
-Orizalin
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
+0244000 cavoli rapa
 0250000 ortaggi a foglia ed erbe
 fresche
 0260000 legumi (freschi)
@@ -19604,65 +19944,34 @@ tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
+Orizalin
 Ossamil
+Ossicarbossina
+
+3
 
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-0110000 agrumi
-0.01
+tutte le derrate alimentari
+secondo il decreto della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
-"
-"
-"
-
-0110010 pompelmi
-0110020 arance
-0120000 frutta con guscio
-
-0.01
-0.01
-
+allegato del regolamento (UE)
+n. 441/2012
 "
 "
 "
 "
-
-0130000
-0130010
-0130020
-0140000
-
-frutta a granelli
-mele
-pere
-frutta a nocciolo
-
-0.01
-0.01
-0.01
-
 "
 "
-
-0151010 uve da tavola
-0151020 uve da vino
-
-130
-
-0.01
-0.01
-
+"
+"
+"
+"
 "
 "
 "
@@ -19673,153 +19982,12 @@ n. 304/2010 (modifica dell’allegato
 IIIB)
 allegato del regolamento (CE)
 n. 839/2008
-(*) eccetto arance,
-pompelmi
-(*)
-(*)
 allegato del regolamento (UE)
 n. 61/2014
-(*) eccetto mele, pere
-(*)
-(*)
 allegato del regolamento (UE)
-n. 61/2014
-(*)
-(*)
+n. 899/2012
 
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-
-0152000 fragole
-
-"
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0211000 patate
-0212000 ortaggi a radice e tubero
-tropicali
-0212020 patate dolci
-0212030 Ignami
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213020 carote
-0213060 pastinaca
-0220000 ortaggi a bulbo
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0231000 solanacee
-0232000 cucurbitacee con buccia
-commestibile
-
-"
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-allegato del regolamento (UE)
-n. 61/2014
-"
-"
-"
-0.01 (*)
-0.01 (*) altri
-0.01 (*)
-0.01 (*)
-0.01 (*) altri
-0.01 (*)
-0.01 (*)
-allegato del regolamento (UE)
-n. 61/2014
-0.01 (*)
-allegato del regolamento (UE)
-n. 61/2014
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-131
+135
 
 817.021.23
 
@@ -19834,25 +20002,12 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
-"
-"
-
-3
-
-0700000
-0800000
-0900000
-1000000
-
-Ossicarbossina
 Ossidemeton-metile
 (somma di ossidemeton-metile e
 demeton-Smetilsolfone
 espressa in ossidemeton-metile)
-F
 Ossido di etilene
+F
 (somma di ossido
 di etilene e di
 2-cloro-etanolo
@@ -19877,8 +20032,11 @@ Oxadiazon
 Oxadixil
 Oxasulfuron
 Oxifluorfen
+Paclobutrazolo
 
-132
+136
+
+3
 
 4
 
@@ -19893,13 +20051,6 @@ mg/kg
 
 Osservazioni
 
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -19914,12 +20065,6 @@ colonna 6
 0700000
 0800000
 
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 899/2012
 allegato del regolamento (UE)
 n. 899/2012
 
@@ -19929,16 +20074,19 @@ ortaggi
 0.1
 leguminose secche
 0.1
-semi oleaginosi
 0.2
+semi oleaginosi
 cereali
 0.02
 tè
 0.2
 luppolo
 0.2
-0.2
 spezie
+0.2
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -19965,6 +20113,8 @@ allegato del regolamento (UE)
 n. 289/2014
 allegato del regolamento (CE)
 n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
 
 817.021.23
 
@@ -19982,7 +20132,7 @@ lubile dell’UE
 
 3
 
-Paclobutrazolo
+Paraquat
 
 4
 
@@ -20000,11 +20150,6 @@ Osservazioni
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-Paraquat
 
 Paration
 
@@ -20086,6 +20231,12 @@ F
 0140000
 0151000
 
+"
+
+F
+
+0152000 fragole
+
 0.05
 
 ortaggi
@@ -20123,8 +20274,6 @@ frutta a granelli
 frutta a nocciolo
 uve da tavola e da vino
 
-allegato del regolamento (CE)
-n. 149/2008
 allegato del regolamento (UE)
 n. 520/2011 (modifica dell’allegato
 II) e allegato del
@@ -20157,8 +20306,9 @@ n. 149/2008
 0.1
 allegato del regolamento (CE)
 n. 149/2008
+"
 
-133
+137
 
 817.021.23
 
@@ -20173,25 +20323,8 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
 "
 
-F
 F
 
 "
@@ -20238,19 +20371,15 @@ F
 F
 F
 
-0700000
-0800000
-0900000
+"
+"
 
-0152000 fragole
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-0.1
-bacche
+F
+F
 
-Penoxsulam
-0100000
+"
+
+F
 
 "
 "
@@ -20258,108 +20387,29 @@ Penoxsulam
 "
 "
 "
-
-ortaggi a radice e tubero
-ortaggi a bulbo
-ortaggi a frutto
-cavoli
-lattughe e insalate
-insalata, Lactuca
-sativa L.
-0251030 indivia
-0251080 prodotti baby leaf (comprese le brassicacee)
-0252000 foglie di spinaci e simili
-
 "
 "
 "
 "
 
-134
-
-0210000
-0220000
-0230000
-0240000
-0251000
-0251020
-
-eccetto ribes a
-grappoli (rosso,
-nero e bianco)
-
-0.5
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-
-ortaggi
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-frutta
-
-Penthiopyrad
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 
 "
 "
 
-15
-15
+F
+F
 
-"
-"
-"
-allegato del regolamento (UE)
-n. 1004/2013
-allegato del regolamento (CE)
-n. 839/2008
-allegato del regolamento (UE)
-n. 491/2014
-"
-"
-"
-"
-altre
-
-0.01 (*)
-50
-30
-
-0252030 foglie di bietole da costa 27
-e di barbabietole
-
-eccetto bietole da
-foglia e da costa
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
+138
 
 3
 
@@ -20376,26 +20426,258 @@ mg/kg
 
 Osservazioni
 
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+0.1
+bacche
+
+ortaggi
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+0100000 frutta
+
 "
+eccetto ribes a
+grappoli (rosso,
+nero e bianco)
+
+0.5
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 2016/486
+"
+"
+
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+"
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0220000 ortaggi a bulbo
+"
+0230000 ortaggi a frutto
+"
+0241000 cavoli a infiorescenza
+"
+0242000 cavoli a testa
+"
+0243000 cavoli a foglia
+"
+"
+0244000 cavoli rapa
+0251000 lattughe e altre insalate 0.05 (*) altre
+0251010 valerianella
+0.6
+0251020 insalata, Lactuca sativa L. 4
+0251040 crescione e altri ger0.6
+mogli e gemme
+0251060 rucola
+0.6
+0251080 prodotti baby leaf (com- 0.6
+prese le brassicacee)
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+
+F
+
+0252000 foglie di spinaci e simili
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
 
 0253000 foglie di vite
-
-"
-"
-"
-
 0254000 crescione acquatico
 0255000 cicoria Witloof
 0256000 erbe fresche e fiori
 commestibili
 0260000 legumi (freschi)
 0270000 ortaggi a stelo
+0270010 asparagi
 0270030 sedano a gambo
 0270040 finocchi
-0270060 porri
-0270070 rabarbaro
 0280000 funghi, muschi e licheni
 
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Penoxsulam
+Penthiopyrad
+"
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+
+allegato del regolamento (CE)
+n. 2016/486
+"
+"
+"
+"
+0.2
+0.05 (*) altri
+0.1
+0.1
+0.1
+allegato del regolamento (CE)
+n. 2016/486
+"
+0.2
+0.1
+allegato del regolamento (CE)
+n. 2016/486
+"
+
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+"
+0800000 spezie
+"
+"
+0900000 piante da zucchero
+1000000 prodotti di origine ani0.05 (*)
+male – animali terrestri
+tutte le derrate alimentari
+allegato del regosecondo l’atto UE della
+lamento (CE)
+colonna 6
+n. 839/2008
+0100000 frutta
+allegato del regolamento (UE)
+n. 491/2014
+"
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+"
+0230000 ortaggi a frutto
+"
+0240000 cavoli
+"
+0251000 lattughe e insalate
+15
+altre
+
+139
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -20413,13 +20695,49 @@ commestibili
 "
 "
 Permetrina
-Petoxamide
-Picloram
-Picolinafen
-Picoxystrobin
 
-F
+140
 
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0251020 insalata, Lactuca
+sativa L.
+0251030 indivia
+0251080 prodotti baby leaf (comprese le brassicacee)
+0252000 foglie di spinaci e simili
+
+15
+0.01 (*)
+50
+30
+
+0252030 foglie di bietole da costa 27
+e di barbabietole
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori
+commestibili
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0270030 sedano a gambo
+0270040 finocchi
+0270060 porri
+0270070 rabarbaro
+0280000 funghi, muschi e licheni
 0290000 alghe e organismi
 procarioti
 0300000 leguminose secche
@@ -20434,24 +20752,16 @@ di erbe e cacao
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
+
+eccetto bietole da
+foglia e da costa
 
 allegato del regolamento (UE)
 n. 491/2014
 "
 "
 "
+
 "
 0.01 (*) altri
 11
@@ -20471,20 +20781,11 @@ n. 491/2014
 "
 allegato del regolamento (CE)
 n. 839/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 737/2014
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 87/2014
-
-135
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -20495,8 +20796,10 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-3
-
+Petoxamide
+Picloram
+Picolinafen
+Picoxystrobin
 Pimetrozine
 Pinoxaden
 Piperonilbutossido
@@ -20522,26 +20825,9 @@ Piperonilbutossido
 "
 "
 
-0110000
-0120000
-0130000
-0140000
-0150000
-0160000
-0200000
-0300000
-0401000
-0402000
-0500000
-0610000
-0620000
-0630000
-0640000
-0650000
-0700000
-0800000
-0900000
-1000000
+F
+
+3
 
 4
 
@@ -20562,50 +20848,106 @@ colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-agrumi
+tutte le derrate alimentari
+secondo il decreto della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0110000 agrumi
 0.5
-frutta con guscio
+0120000 frutta con guscio
 8
-frutta a granelli
+0130000 frutta a granelli
 0.5
-frutta a nocciolo
+0140000 frutta a nocciolo
 0.5
-bacche e piccola frutta
+0150000 bacche e piccola frutta
 0.5
 frutta essiccata
 8
-frutta varia
+0160000 frutta varia
 0.5
-ortaggi
+0200000 ortaggi
 0.5
 ortaggi essiccati
 8
 0.5
-leguminose secche
-semi oleaginosi
+0300000 leguminose secche
+0401000 semi oleaginosi
 8
-frutti oleaginosi
+0402000 frutti oleaginosi
 0.5
-cereali
+0500000 cereali
 20
-tè
+0610000 tè
 3
-chicchi di caffè
+0620000 chicchi di caffè
 0.5
-tè di erbe
+0630000 tè di erbe
 3
-semi di cacao
+0640000 semi di cacao
 0.5
-carruba
+0650000 carruba
 0.5
-luppolo
+0700000 luppolo
 0.5
-spezie
+0800000 spezie
 0.5
-piante da zucchero
+0900000 piante da zucchero
 0.5
-prodotti di origine ani0.5
-male (animali terrestri)
+0.5
+1000000 prodotti di origine animale (animali terrestri)
+
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 737/2014
+allegato del regolamento (UE)
+n. 1126/2014
+allegato del regolamento (UE)
+n. 87/2014
+allegato del regolamento (UE)
+n. 524/2011
+allegato del regolamento (CE)
+n. 839/2008
+
+141
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -20623,43 +20965,6 @@ Piretrine
 
 "
 "
-
-0200000 ortaggi
-0300000 leguminose secche
-
-136
-
-allegato del regolamento (UE)
-n. 524/2011
-allegato del regolamento (CE)
-n. 839/2008
-
-allegato del regolamento (UE)
-n. 703/2014
-
-0.02
-0.02
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
 "
 "
 "
@@ -20667,6 +20972,8 @@ lubile dell’UE
 "
 "
 
+0200000
+0300000
 0400000
 0500000
 0610000
@@ -20686,31 +20993,14 @@ lubile dell’UE
 0900000
 1000000
 
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
+ortaggi
+leguminose secche
 semi e frutti oleaginosi
 cereali
 tè
 chicchi di caffè
 tè di erbe
 semi di cacao
-
-"
-"
-"
-"
-3
 
 Piridate
 
@@ -20739,6 +21029,28 @@ prodotti di origine animale (animali terrestri)
 0244000
 0250000
 
+"
+"
+
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+
+142
+
+allegato del regolamento (UE)
+n. 703/2014
+0.02
+0.02
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
+"
+3
+
 ortaggi a radice e tubero
 ortaggi a bulbo
 ortaggi a frutto
@@ -20749,45 +21061,6 @@ cavoli rapa
 0.1
 ortaggi a foglia ed erbe
 fresche
-
-"
-"
-"
-"
-"
-"
-"
-
-0260000
-0270000
-0280000
-0300000
-0400000
-0500000
-0600000
-
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-1000000
-
-legumi (freschi)
-ortaggi a stelo
-funghi, muschi e licheni
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
 
 allegato del regolamento (CE)
 n. 149/2008
@@ -20808,21 +21081,11 @@ allegato del regolamento (UE)
 n. 251/2013
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-137
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -20835,22 +21098,31 @@ lubile dell’UE
 
 3
 
-4
+"
+"
+"
+"
+"
 
-5
+0280000
+0300000
+0400000
+0500000
+0600000
 
-6
+"
+"
+"
+"
 
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
+0700000
+0800000
+0900000
+1000000
 
 Pirimetanil
 
-0100000 frutta
+0100000
 
 "
 "
@@ -20904,42 +21176,53 @@ Pirimetanil
 
 0251080
 
-"
+4
 
-0252000
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+funghi, muschi e licheni
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
+di erbe e cacao
+luppolo
+spezie
+piante da zucchero
+prodotti di origine animale (animali terrestri)
+frutta
 
 "
 "
 "
 "
-
-0253000
-0254000
-0255000
-0256000
-
 "
 "
 "
-
-0260000
-0270000
-0280000
-
-138
+"
+"
 
 allegato del regolamento (UE)
 n. 87/2014
 ortaggi a radice e tubero
 "
-ortaggi a bulbo
 0.01 (*) altri
+ortaggi a bulbo
 cipolle
 0.2
-0.1
 scalogni
-cipolline verdi
+0.1
 3
+cipolline verdi
 solanacee
 0.01 (*) altre
 pomodori
@@ -20973,33 +21256,16 @@ insalata, Lactuca
 sativa L.
 indivia
 20
-0.01 (*)
-crescione e altri germogli e gemme
+crescione e altri ger0.01 (*)
+mogli e gemme
 prodotti baby leaf (com- 20
 prese le brassicacee)
-foglie di spinaci e simili
-allegato del regolamento (UE)
-n. 87/2014
-"
-foglie di vite
-crescione acquatico
-"
-cicoria Witloof
-"
-erbe fresche e fiori
-"
-commestibili
-legumi (freschi)
-"
-"
-ortaggi a stelo
-funghi, muschi e licheni
-"
+
+143
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -21009,38 +21275,6 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Pirimicarb (somma
-di pirimicarb e
-pirimicarb desmetil,
-espressa in
-pirimicarb)
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 3
 
@@ -21057,18 +21291,88 @@ mg/kg
 
 Osservazioni
 
-0290000 alghe e organismi
+"
+
+0252000 foglie di spinaci e simili
+
+"
+"
+"
+"
+
+0253000
+0254000
+0255000
+0256000
+
+"
+"
+"
+"
+
+0260000
+0270000
+0280000
+0290000
+
+"
+"
+"
+"
+
+0300000
+0400000
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+Pirimicarb (somma
+di pirimicarb e
+pirimicarb desmetil,
+espressa in
+pirimicarb)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0110000
+
+foglie di vite
+crescione acquatico
+cicoria Witloof
+erbe fresche e fiori
+commestibili
+legumi (freschi)
+ortaggi a stelo
+funghi, muschi e licheni
+alghe e organismi
 procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
 di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-0110000 agrumi
+luppolo
+spezie
+piante da zucchero
+prodotti di origine animale (animali terrestri)
+agrumi
 
 0120000
 0130000
@@ -21092,6 +21396,17 @@ pesche
 uve da tavola e da vino
 fragole
 
+144
+
+allegato del regolamento (UE)
+n. 87/2014
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -21113,16 +21428,6 @@ n. 750/2010
 1.3
 1
 
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0211000 patate
-1
-0212000 ortaggi a radice e tubero
-tropicali
-
 "
 eccetto mele, pere
 
@@ -21130,23 +21435,11 @@ altra
 
 allegato del regolamento (UE)
 n. 750/2010
-"
-"
-"
-allegato del regolamento (UE)
-n. 750/2010
-
-1
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0220000 ortaggi a bulbo
-1
-
-139
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -21156,6 +21449,21 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 3
 
@@ -21172,15 +21480,26 @@ mg/kg
 
 Osservazioni
 
-"
-"
-"
-
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0211000 patate
+1
+0212000 ortaggi a radice e tubero
+tropicali
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0220000 ortaggi a bulbo
 0230000 ortaggi a frutto
 0240000 cavoli
 0251000 lattughe e insalate
 
-"
+1
+1
+1
+5
 
 0251020 insalata, Lactuca
 1
@@ -21189,18 +21508,6 @@ sativa L.
 1
 0252000 foglie di spinaci e simili 2
 0254000 crescione acquatico
-
-"
-"
-"
-
-1
-1
-5
-
-"
-"
-
 0255000 cicoria Witloof
 0256000 erbe fresche e fiori
 commestibili
@@ -21210,8 +21517,8 @@ commestibili
 "
 
 0260000 legumi (freschi)
-0270000 ortaggi a stelo
 1
+0270000 ortaggi a stelo
 0280000 funghi, muschi e licheni
 
 "
@@ -21225,48 +21532,26 @@ procarioti
 di erbe e cacao
 0700000 luppolo
 0800000 spezie
-0900000 piante da zucchero
-0100000 frutta
-0110000 agrumi
-0110050 mandarini
-0151020 uve da vino
-0162010 kiwi
-0200000 ortaggi
-0213020 carote
-0231010 pomodori
-0231020 peperoni
-0232010 cetrioli
+
+"
+"
+
+"
+"
+allegato del regolamento (UE)
+n. 750/2010
+
+1
+
+"
+"
 
 "
 "
 "
 "
-"
-"
-"
-Pirimifos-metile
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
-140
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
+"
 
 eccetto indivia,
 insalata, Lactuca
@@ -21286,221 +21571,10 @@ n. 750/2010
 "
 "
 "
-
-0.05
-1
-2
-2
-2
-0.05
-1
-1
-1
-0.1
-
-"
-"
-"
-altra
-eccetto mandarini
-
-altri
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-4
-
-5
-
-6
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 "
 "
 
-F
-F
-F
-F
-F
-F
-F
-
-0233010
-0241010
-0241020
-0242010
-0280010
-0300000
-0401000
-
-F
-
-0500000
-
-F
-F
-F
-F
-
-0610000
-0700000
-0800000
-1010000
-
-"
-
-F
-
-1020000
-
-Piriproxifen
-
-F
-
-meloni
-1
-broccoli
-1
-cavolfiori
-1
-cavoli di Bruxelles
-2
-funghi coltivati
-2
-leguminose secche
-0.05
-0.05
-semi oleaginosi
-olio di germi di frumento 4
-cereali
-5
-prodotti cereali
-0.5
-tè
-0.05
-luppolo
-0.05
-5
-spezie
-0.05
-carni, preparazioni a
-base di carne, frattaglie,
-sangue, grassi animali
-latte, panna, burro e
-0.05
-formaggio
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-frutta
-0.05
-10
-agrumi
-frutta con guscio
-0.1
-0.2
-frutta a granelli
-frutta a nocciolo
-0.2
-avocadi
-5
-manghi
-5
-papaie
-5
-ananas
-5
-ortaggi
-0.05
-aglio
-0.5
-scalogni
-5
-5
-lattughe e insalate
-
-Piroxsulam
-Procimidone
-Procloraz
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0100000
-0110000
-0120000
-0130000
-0140000
-0163010
-0163030
-0163040
-0163080
-0200000
-0220010
-0220030
-0251000
-
-riferito al grasso
-"
-allegato del regolamento (UE)
-n. 737/2014
-allegato del regolamento (CE)
-n. 839/2008
-allegato del regolamento (UE)
-n. 899/2012
-altra
-
-altri
-
-141
+145
 
 817.021.23
 
@@ -21516,6 +21590,212 @@ Liposo- Codice
 lubile dell’UE
 
 "
+Pirimifos-metile
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+Piriproxifen
+
+F
+
+Piroxsulam
+Procimidone
+Procloraz
+"
+
+146
+
+3
+
+0900000
+0100000
+0110000
+0110050
+0151020
+0162010
+0200000
+0213020
+0231010
+0231020
+0232010
+0233010
+0241010
+0241020
+0242010
+0280010
+0300000
+0401000
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+piante da zucchero
+frutta
+0.05
+agrumi
+1
+mandarini
+2
+uve da vino
+2
+kiwi
+2
+ortaggi
+0.05
+carote
+1
+pomodori
+1
+peperoni
+1
+cetrioli
+0.1
+meloni
+1
+broccoli
+1
+cavolfiori
+1
+cavoli di Bruxelles
+2
+funghi coltivati
+2
+leguminose secche
+0.05
+semi oleaginosi
+0.05
+olio di germi di frumento 4
+0500000 cereali
+5
+prodotti cereali
+0.5
+0610000 tè
+0.05
+0700000 luppolo
+0.05
+0800000 spezie
+5
+0.05
+1010000 carni, preparazioni a
+base di carne, frattaglie,
+sangue, grassi animali
+0.05
+1020000 latte, panna, burro e
+formaggio
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0100000 frutta
+0.05
+10
+0110000 agrumi
+
+"
+altra
+eccetto mandarini
+
+altri
+
+riferito al grasso
+"
+allegato del regolamento (UE)
+n. 737/2014
+allegato del regolamento (CE)
+n. 839/2008
+allegato del regolamento (UE)
+n. 899/2012
+altri
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 
 3
@@ -21545,8 +21825,20 @@ Osservazioni
 "
 "
 "
+"
 Proesadione
 
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0163010 avocadi
+0163030 manghi
+0163040 papaie
+0163080 ananas
+0200000 ortaggi
+0220010 aglio
+0220030 scalogni
+0251000 lattughe e altre insalate
 0255000 cicoria Witloof
 0256000 erbe fresche e fiori
 commestibili
@@ -21560,6 +21852,7 @@ commestibili
 0500060 riso
 0500070 segale
 0500090 frumento
+0620000 chicchi di caffè
 0700000 luppolo
 0800000 spezie
 0100000 frutta
@@ -21567,38 +21860,22 @@ commestibili
 "
 "
 "
-"
 
-0200000
-0300000
-0400000
-0500000
+0200000 ortaggi
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
 
-"
-
-0500010 orzo
-
-0.2
-
-"
-"
-"
-
-0500050 avena
-0500070 segale
-0500090 frumento
-
+0.1
 0.2
 0.2
-0.2
-
-142
-
-ortaggi
-leguminose secche
-semi e frutti oleaginosi
-cereali
-
+5
+5
+5
+5
+0.05
+0.5
+5
+5
 5
 5
 2
@@ -21611,10 +21888,11 @@ cereali
 1
 0.5
 0.5
+0.2
 0.1
 0.2
 
-0.05
+altri
 
 altri
 
@@ -21627,18 +21905,12 @@ IIIB)
 "
 "
 "
-altri; proesadione e
-relativi sali espressi come proesadione
-proesadione e
-relativi sali espressi come proesadione
-"
-"
-"
+
+147
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -21664,72 +21936,13 @@ mg/kg
 
 Osservazioni
 
-"
-
-0600000 tè, caffè, infusioni
-di erbe e cacao
-
-"
-"
-"
-Profam
-
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-Profenofos
-
-F
-
-Profoxidim
-Propaclor
-"
-"
-Propamocarb
-(somma di propamocarb e dei
-relativi sali, espressa
-in propamocarb)
+altri; proesadione e
+relativi sali espressi come proesadione
+proesadione e
+relativi sali espressi come proesadione
 "
 "
 "
-"
-"
-"
-"
-
-0200000
-0700000
-0800000
-0100000
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-ortaggi
-0.05
-luppolo
-0.05
-spezie
-0.05
-frutta
-
-0211000 patate
-0212000 ortaggi a radice e tubero
-tropicali
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213080 ramolaccio
-0220010 aglio
-0220020 cipolle
-0220030 scalogni
-
 allegato del regolamento (UE)
 n. 241/2013 (modifica dell’allegato
 II) e allegato del
@@ -21749,194 +21962,80 @@ IIIB)
 allegato del regolamento (CE) n.
 839/2008
 
-allegato del regolamento (UE)
-n. 289/2014
-"
 "
 
-0.01 (*) eccetto ramolaccio
-10
-10
-10
-2
+0500000 cereali
 
-143
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-"
-"
-"
-"
-"
-"
-"
-
-0220040
-0220990
-0231000
-0231010
-0231020
-0231030
-0232000
-
-"
-"
-"
-
-0232010
-0232030
-0233000
-
-"
-"
-
-0233020
-0234000
-
-"
-"
-"
-"
-"
-
-0239000
-0240000
-0243020
-0251000
-0251020
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-cipolline verdi
-altri ortaggi a bulbo
-solanacee
-pomodori
-peperoni
-melanzane
-cucurbitacee con buccia
-commestibile
-cetrioli
-zucchine
-cucurbitacee con buccia
-non commestibile
-zucche
-mais dolce
-
-30
-0.01
-0.01 (*) altre
-10
-10
-10
-5
-eccetto cetrioli,
-zucchine
-10
-10
-5
-eccetto zucche
+0.05
 
 "
 
-altri ortaggi a frutto
-cavoli
-cavoli ricci
-lattughe e insalate
-insalata, Lactuca
-sativa L.
-0251060 rucola
-0251080 prodotti baby leaf (comprese le brassicacee)
-0252000 foglie di spinaci e simili
+0500010 orzo
+
+0.2
 
 "
 "
 "
 "
 
-0253000
-0254000
-0255000
-0256000
+0500050
+0500070
+0500090
+0600000
+
+0.2
+0.2
+0.2
 
 "
 "
+"
+Profam
 
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
+Profenofos
+
+Profoxidim
+Propaclor
 "
 "
-"
-"
-"
+Propamocarb (somma di propamocarb
+e dei relativi sali,
+espressa in propamocarb)
 
-144
+148
 
-10
+F
 
-10
-13
-20
-25
+avena
+segale
+frumento
+tè, caffè, infusioni
+di erbe e cacao
 
-altre
-
-30
-25
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0.01
-porri
-20
-0280000 funghi, muschi e licheni
-
-0290000 alghe e organismi
-procarioti
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0200000 ortaggi
+0.05
+0.05
+0700000 luppolo
+0800000 spezie
+0.05
+0100000 frutta
 
 allegato del regolamento (UE)
 n. 289/2014
-"
-eccetto cavoli ricci
-
-allegato del regolamento (UE)
-n. 289/2014
-"
-"
-"
-"
-"
-altri
-allegato del regolamento (UE)
-n. 289/2014
-"
 
 817.021.23
 
@@ -21952,6 +22051,33 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
 3
 
 4
@@ -21967,33 +22093,157 @@ mg/kg
 
 Osservazioni
 
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213080 ramolaccio
+0220010 aglio
+0220020 cipolle
+0220030 scalogni
+0220040 cipolline verdi
+0220990 altri «ortaggi a bulbo»
+0231000 solanacee
+0231010 pomodori
+0231020 peperoni
+0231030 melanzane
+0232000 cucurbitacee con buccia
+commestibile
+0232010 cetrioli
+0232030 zucchine
+0233000 cucurbitacee con buccia
+non commestibile
+0233020 zucche
+0234000 mais dolce
+
+"
+"
+0.01 (*) eccetto ramolaccio
+10
+10
+10
+2
+30
+0.2
+0.01 (*) altre
+10
+10
+10
+5
+eccetto cetrioli,
+zucchine
+10
+10
+5
+eccetto zucche
+10
+
+"
+"
+
+0239000 altri ortaggi a frutto
+0240000 cavoli
+10
+0243020 cavoli ricci
+13
+0251000 lattughe e altre insalate 20
+0251020 insalata, Lactuca sativa L. 25
+0251060 rucola
+30
+0251080 prodotti baby leaf (com- 25
+prese le brassicacee)
+0252000 foglie di spinaci e simili 40
+0253000 foglie di vite
+
+"
+"
+
+0254000 crescione acquatico
+0255000 cicoria Witloof
+
+allegato del regolamento (UE)
+n. 289/2014
+"
+eccetto cavoli ricci
+altre
+
+allegato del regolamento (UE)
+n. 289/2014
+"
+"
+
+149
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+"
+"
 "
 "
 "
 "
 
-0300000
-0400000
-0500000
-0600000
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+0256000 erbe fresche e fiori
+commestibili
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0270060 porri
+0280000 funghi, muschi e licheni
 
 "
-"
-"
-"
 
-0700000
-0800000
-0900000
-1000000
+0.01
+20
+
+allegato del regolamento (UE)
+n. 289/2014
+"
 
 Propanil
 "
 Propaquizafop
 
-0700000
-0800000
-0100000
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
+0700000 luppolo
+0800000 spezie
+0100000 frutta
 
 "
 "
@@ -22022,60 +22272,28 @@ prese le brassicacee)
 "
 "
 "
-
-0300000
-0400000
-0500000
-0600000
-
 "
 "
 "
 "
 
-0700000
-0800000
-0900000
-1000000
-
-Propargite
+"
+"
 "
 
-F
-F
-
-0130000
-0140000
-
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-luppolo
-spezie
-frutta
+150
 
 foglie di vite
 crescione acquatico
 cicoria Witloof
 erbe fresche e fiori
 commestibili
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
-frutta a granelli
-frutta a nocciolo
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+
+"
+altri
 
 "
 "
@@ -22105,20 +22323,11 @@ n. 839/2008
 "
 "
 "
-"
-"
-"
-"
-"
-
-1.5
-1.5
-
-145
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -22128,6 +22337,8 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+"
 
 3
 
@@ -22144,16 +22355,23 @@ mg/kg
 
 Osservazioni
 
+Propargite
+"
 "
 
 F
+F
+F
 
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+0130000 frutta a granelli
+0140000 frutta a nocciolo
 0150000 bacche e piccola frutta
-
-1.5
-
-eccetto uve da
-tavola e da vino
 
 "
 "
@@ -22174,9 +22392,23 @@ F
 0700000
 0800000
 
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+1.5
+1.5
+1.5
+
 uve da tavola e da vino 3
-0.5
 ortaggi
+0.5
 tè
 5
 luppolo
@@ -22225,59 +22457,24 @@ olive
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 0213030
 0231010
 0231020
 0232010
-0233010
-0233030
-0300000
-0401000
-0500000
-0610000
-0700000
-0810000
-0820000
 
 0.3
 2
 1
 2
-1
-1
-0.05
-0.1
-0.05
-0.1
-25
-0.1
-0.1
-
-146
 
 sedani-rapa
 pomodori
 peperoni
 cetrioli
-meloni
-angurie
-leguminose secche
-semi oleaginosi
-cereali
-tè
-luppolo
-semi spezie
-frutta e bacche spezie
+
+eccetto uve da
+tavola e da vino
 
 allegato del regolamento (UE)
 n. 500/2013 (modifica del allegato II)
@@ -22298,20 +22495,12 @@ espresso in propilenediammina
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
+
+151
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -22322,6 +22511,15 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -22346,20 +22544,30 @@ mg/kg
 
 Osservazioni
 
-0830000
-0840000
-0850010
-0850020
-0850990
-0860000
-0870000
-
 Propizamide
 
 F
 
-corteccia spezie
+meloni
+1
+angurie
+1
+leguminose secche
+0.05
 0.1
+semi oleaginosi
+cereali
+0.05
+tè
+0.1
+luppolo
+25
+semi spezie
+0.1
+frutta e bacche spezie
+0.1
+0.1
+corteccia spezie
 radici o rizomi spezie
 0.1
 chiodi di garofano
@@ -22386,9 +22594,7 @@ colonna 6
 "
 "
 "
-"
 
-F
 F
 F
 F
@@ -22408,7 +22614,25 @@ F
 0253000
 0254000
 0255000
-0256000
+
+152
+
+0233010
+0233030
+0300000
+0401000
+0500000
+0610000
+0700000
+0810000
+0820000
+0830000
+0840000
+0850010
+0850020
+0850990
+0860000
+0870000
 
 ortaggi a radice e tubero
 ortaggi a bulbo
@@ -22420,8 +22644,6 @@ foglie di vite
 crescione acquatico
 cicoria Witloof
 1
-erbe fresche e fiori
-commestibili
 
 "
 "
@@ -22429,28 +22651,9 @@ commestibili
 "
 "
 "
-
-F
-F
-F
-F
-F
-F
-
-0260000
-0270000
-0280000
-0300000
-0400000
-0500000
-
-legumi (freschi)
-ortaggi a stelo
-funghi, muschi e licheni
-leguminose secche
-semi e frutti oleaginosi
-cereali
-
+"
+"
+"
 "
 "
 "
@@ -22474,24 +22677,11 @@ IIIB)
 "
 "
 "
-allegato del regolamento (CE)
-n. 149/2008 (modifica dell’allegato
-II) e allegato del
-regolamento (UE)
-n. 737/2014 (modifica dell’allegato
-IIIB)
-"
-"
-"
-"
-"
-"
-
-147
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -22506,6 +22696,12 @@ lubile dell’UE
 
 F
 
+0256000 erbe fresche e fiori
+commestibili
+
+"
+"
+"
 "
 "
 "
@@ -22515,6 +22711,32 @@ F
 F
 F
 F
+F
+F
+F
+
+0260000
+0270000
+0280000
+0300000
+0400000
+0500000
+0600000
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0700000
+0800000
+0900000
+1000000
 
 Propoxur
 Propoxycarbazone
@@ -22538,35 +22760,132 @@ mg/kg
 
 Osservazioni
 
-0600000 tè, caffè, infusioni
+legumi (freschi)
+ortaggi a stelo
+funghi, muschi e licheni
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
 di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
+luppolo
+spezie
+piante da zucchero
+prodotti di origine animale (animali terrestri)
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+
+Protioconazolo
+
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0100000 frutta
+
+"
+"
+
+0200000 ortaggi
+0300000 leguminose secche
+
+Prosulfocarb
+Prosulfuron
+
+allegato del regolamento (CE)
+n. 149/2008 (modifica dell’allegato
+II) e allegato del
+regolamento (UE)
+n. 737/2014 (modifica dell’allegato
+IIIB)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 703/2014
+
+allegato del regolamento (UE)
+n. 251/2013
+allegato del regolamento (UE)
+n. 777/2013
+allegato del regolamento (UE)
+n. 617/2014
+allegato del regolamento (UE)
+n. 834/2013
+"
+"
+
+153
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+
+0400000 semi e frutti oleaginosi
+
+"
+"
+
+0401050 semi di girasole
+0500000 cereali
+
+"
 
 Pyraclostrobine
 
 F
 
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale – animali terrestri
 0110000 agrumi
 
 "
@@ -22605,11 +22924,42 @@ F
 0151000
 0152000
 
-Prosulfocarb
-Prosulfuron
-Protioconazolo
+"
 
-148
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0153010 more
+0153030 lamponi
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+154
 
 frutta con guscio
 frutta a granelli
@@ -22623,15 +22973,20 @@ altra frutta a nocciolo
 uve da tavola e da vino
 fragole
 
-"
-"
-"
-"
-"
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+
+eccetto semi di
+girasole
+0.2
 allegato del regolamento (UE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 703/2014
+n. 834/2013
+"
+"
+"
+"
+"
 
 0.5
 0.4
@@ -22643,14 +22998,8 @@ n. 703/2014
 0.02
 2
 
-allegato del regolamento (UE)
-n. 251/2013
-allegato del regolamento (UE)
-n. 777/2013
-allegato del regolamento (UE)
-n. 617/2014
-allegato del regolamento (UE)
-n. 834/2013
+2
+
 allegato del regolamento (UE)
 n. 51/2014
 "
@@ -22658,6 +23007,15 @@ eccetto mele, pere
 
 allegato del regolamento (UE)
 n. 51/2014
+altri
+
+3
+3
+3
+allegato del regolamento (UE)
+n. 51/2014
+"
+"
 
 817.021.23
 
@@ -22675,82 +23033,6 @@ lubile dell’UE
 
 3
 
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
 4
 
 5
@@ -22764,20 +23046,10 @@ mg/kg
 
 Osservazioni
 
-2
+"
 
-altri
+F
 
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0153010 more
-0153030 lamponi
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0211000 patate
-0212000 ortaggi a radice e tubero
-tropicali
 0213000 altri ortaggi a radice e
 tubero, escluse le barbabietole da zucchero
 0213010 barbabietole rosse
@@ -22806,16 +23078,97 @@ commestibile
 0233000 cucurbitacee con buccia
 non commestibile
 
-3
-3
-3
-allegato del regolamento (UE)
-n. 51/2014
-"
-"
 0.02
 
 altri
+
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+0234000
+0239000
+0241000
+0242000
+0243000
+0244000
+
+"
+"
+
+F
+F
+
+0251000 lattughe e insalate
+2
+0252000 foglie di spinaci e simili
+
+mais dolce
+altri ortaggi a frutto
+cavoli a infiorescenza
+cavoli a testa
+cavoli a foglia
+cavoli rapa
 
 0.1
 0.5
@@ -22845,8 +23198,17 @@ altre
 0.5
 allegato del regolamento (UE)
 n. 51/2014
+"
+"
+"
+"
+0.4
+allegato del regolamento (UE)
+n. 51/2014
+allegato del regolamento (UE)
+n. 51/2014
 
-149
+155
 
 817.021.23
 
@@ -22873,44 +23235,6 @@ LMR
 mg/kg
 
 Osservazioni
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-0234000
-0239000
-0241000
-0242000
-0243000
-0244000
-
-mais dolce
-altri ortaggi a frutto
-cavoli a infiorescenza
-cavoli a testa
-cavoli a foglia
-cavoli rapa
-
-"
-"
-
-F
-F
-
-0251000 lattughe e insalate
-2
-0252000 foglie di spinaci e simili
 
 "
 "
@@ -22944,6 +23268,20 @@ F
 0270050
 0270060
 0280000
+
+foglie di vite
+crescione acquatico
+cicoria Witloof
+erbe fresche e fiori
+commestibili
+legumi (freschi)
+0.02
+ortaggi a stelo
+carciofi
+0.6
+porri
+0.5
+funghi, muschi e licheni
 
 "
 
@@ -22987,41 +23325,56 @@ di erbe e cacao
 
 "
 "
+"
+"
+"
 
 F
 F
+F
+F
+F
 
-0120000 frutta con guscio
-0130000 frutta a granelli
+0120000
+0130000
+0140000
+0140020
+0152000
 
-150
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0200000 ortaggi
+0300000 leguminose secche
+
+156
 
 3
 
-"
-"
-"
-"
-0.4
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+ciliege
+fragole
 
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-legumi (freschi)
-0.02
-ortaggi a stelo
-carciofi
-0.6
-porri
-0.5
-funghi, muschi e licheni
-
-allegato del regolamento (UE)
-n. 51/2014
-allegato del regolamento (UE)
-n. 51/2014
 "
 "
 "
@@ -23040,8 +23393,20 @@ n. 51/2014
 "
 "
 "
+
+0.5
+2.5
+
 allegato del regolamento (CE)
 n. 839/2008
+"
+"
+eccetto ciliege
+allegato del regolamento (CE)
+n. 839/2008
+"
+"
+"
 "
 "
 
@@ -23067,20 +23432,6 @@ F
 F
 F
 
-0140000 frutta a nocciolo
-0140020 ciliege
-0152000 fragole
-
-"
-
-F
-
-"
-
-F
-
-"
-"
 "
 "
 "
@@ -23090,59 +23441,6 @@ F
 F
 F
 F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0200000 ortaggi
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0.02
-0130000 frutta a granelli
-0140040 prugne
-0.02
-0200000 ortaggi
-0.05
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0.1
-0700000 luppolo
-0800000 spezie
-0.1
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
 
 Pyriofenone
 Quassina
@@ -23153,10 +23451,19 @@ Quinalfos
 F
 
 Quinclorac
-"
 Quinmerac
 Quinoclamine
 Quinoxifen
+
+F
+
+Quintozene (somma di quintozene e
+di pentacloroanilina,
+espressa in
+quintozene)
+Quizalofop
+Resmetrin
+Rimsulfuron
 
 F
 
@@ -23175,17 +23482,51 @@ mg/kg
 
 Osservazioni
 
-0.5
-2.5
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+secondo il decreto della
+colonna 6
+0.02
+0130000 frutta a granelli
+0140040 prugne
+0.02
+0200000 ortaggi
+0.05
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo il decreto della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
-eccetto ciliege
-allegato del regolamento (CE)
-n. 839/2008
-"
-"
-"
-"
-"
 "
 "
 "
@@ -23194,19 +23535,28 @@ n. 839/2008
 "
 "
 allegato del regolamento (UE)
-n. 36/2014
+n. 2016/1
 
 allegato del regolamento (CE)
 n. 149/2008
-
+allegato del regolamento (CE)
+n. 839/2008
 allegato del regolamento (CE)
 n. 149/2008
 allegato del regolamento (UE)
 n. 703/2014
 allegato del regolamento (UE)
 n. 36/2014
+allegato del regolamento (UE)
+n. 899/2012
+allegato del regolamento (UE)
+n. 500/2013
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 617/2014
 
-151
+157
 
 817.021.23
 
@@ -23221,6 +23571,38 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+Saflufenacil (somma di saflufenacil,
+M800H11 e
+M800H35, espressa
+in saflufenacil)
+Siltiofam
+Simazina
+Spinetoram
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+158
+
 3
 
 4
@@ -23239,53 +23621,16 @@ Osservazioni
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0110000 agrumi
 
-allegato del regolamento (UE)
-n. 899/2012
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-allegato del regolamento (UE)
-n. 500/2013
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 617/2014
 allegato del regolamento (UE)
 n. 737/2014
-
-Spinetoram
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0100000 frutta
-
-"
-"
-"
-"
-"
-
-0210000
-0220000
-0230000
-0240000
-0251000
 
 allegato del regolamento (CE)
 n. 149/2008
@@ -23294,71 +23639,51 @@ n. 310/2011
 allegato del regolamento (UE)
 n. 491/2014
 "
+0120000 frutta con guscio
 "
-"
-"
-eccetto insalata,
-Lactuca sativa L.
-
-"
-"
-
-0251020 insalata, Lactuca
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0.05 (*) altra
+0140010 albicocche
+0.2
+0140020 ciliege
 2
-sativa L.
-0252000 foglie di spinaci e simili
-
-"
-"
-"
-"
-
-0253000
-0254000
-0255000
-0256000
-
-Quintozene (somma di quintozene e
-di pentacloroanilina,
-espressa in
-quintozene)
-Quizalofop
-Resmetrin
-
-F
-
-Rimsulfuron
-Saflufenacil (somma di saflufenacil,
-M800H11 e
-M800H35, espressa
-in saflufenacil)
-Siltiofam
-Simazina
-
-"
-
-152
-
-ortaggi a radice e tubero
-ortaggi a bulbo
-ortaggi a frutto
-cavoli
-lattughe e insalate
-0.05
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
-0260000 legumi (freschi)
-
+0140030 pesche
+0.3
+0150000 bacche e piccola frutta
 allegato del regolamento (UE)
 n. 491/2014
+0160000 frutta varia
 "
+0210000 ortaggi a radice e tubero
 "
+0220000 ortaggi a bulbo
 "
+0230000 ortaggi a frutto
 "
+0240000 cavoli
+"
+0251000 lattughe e altre insalate 0.05
+eccetto insalata,
+Lactuca sativa L.
+0251020 insalata, Lactuca sativa L. 2
+0252000 foglie di spinaci e simili
+allegato del regolamento (UE)
+n. 491/2014
+0253000 foglie di vite
+"
+0254000 crescione acquatico
+"
+0255000 cicoria Witloof
+"
+0256000 erbe fresche e fiori
+"
+commestibili
+0260000 legumi (freschi)
+"
+0270000 ortaggi a stelo
+"
+0280000 funghi, muschi e licheni
 "
 
 817.021.23
@@ -23375,8 +23700,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
 "
 "
 "
@@ -23405,8 +23728,6 @@ mg/kg
 
 Osservazioni
 
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
 0290000 alghe e organismi
 procarioti
 0300000 leguminose secche
@@ -23417,11 +23738,9 @@ di erbe e cacao
 0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
+1000000 prodotti di origine animale – animali terrestri
 0110000 agrumi
 
-"
-"
 "
 "
 "
@@ -23478,7 +23797,11 @@ bacche
 0500000 cereali
 0600000 tè, caffè, infusioni
 di erbe e cacao
+0700000 luppolo
+0800000 spezie
 
+"
+"
 "
 "
 "
@@ -23509,8 +23832,10 @@ n. 737/2014
 "
 "
 "
+"
+"
 
-153
+159
 
 817.021.23
 
@@ -23527,9 +23852,9 @@ lubile dell’UE
 
 "
 "
-"
-"
 Spirodiclofen
+
+F
 
 3
 
@@ -23546,17 +23871,17 @@ mg/kg
 
 Osservazioni
 
-0700000
-0800000
-0900000
-1000000
-F
-
-luppolo
-spezie
-piante da zucchero
-prodotti di origine animale (animali terrestri)
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
 0100000 frutta
+ortaggi a radice e tubero
+ortaggi a bulbo
+solanacee
+pomodori
+peperoni
+melanzane
+cucurbitacee con buccia
+commestibile
 
 "
 "
@@ -23616,19 +23941,8 @@ colonna 6
 "
 Spiromesifen
 
-154
+160
 
-ortaggi a radice e tubero
-ortaggi a bulbo
-solanacee
-pomodori
-peperoni
-melanzane
-cucurbitacee con buccia
-commestibile
-
-"
-"
 "
 "
 
@@ -23845,7 +24159,7 @@ eccetto cipolle
 4
 2
 
-155
+161
 
 817.021.23
 
@@ -23936,7 +24250,7 @@ lubile dell’UE
 
 1017040
 
-156
+162
 
 4
 
@@ -24050,9 +24364,9 @@ Streptomicina
 "
 Sulcotrione
 Sulfanilamide
-Sulfosate (Glifosate-trimesio)
+Sulfosate (Glifosato-trimesio)
 Sulfosulfuron
-T, 2,4,5Tebuconazolo
+Sulfoxaflor
 "
 "
 "
@@ -24062,8 +24376,8 @@ T, 2,4,5Tebuconazolo
 "
 "
 "
-
-F
+"
+"
 
 3
 
@@ -24106,8 +24420,8 @@ eccetto avena, orzo
 0.01 (*)
 0130020 pere
 0.01 (*)
-1040000 miele e altri prodotti
 0.01 (*)
+1040000 miele e altri prodotti
 dell’apicoltura
 tutte le derrate alimentari
 allegato del regosecondo l’atto UE della
@@ -24119,20 +24433,103 @@ risultante dall’im1040000 miele e altri prodotti
 piego di asulam
 dell’apicoltura
 v. trimethylsulfonium-catione e
-glifosate
+glifosato
 tutte le derrate alimentari
 allegato del regosecondo l’atto UE della
 lamento (UE)
 colonna 6
 n. 617/2014
+0140010 albicocche
+0.5
+0140020 ciliege
+0.9
+0.5
+0140030 pesche
+0140040 prugne
+0.5
+0151000 uve da tavola e da vino 2
+0211000 patate
+0.01
+0231010 pomodori
+0.3
+0231020 peperoni
+0.07
+0231030 melanzane
+0.3
+0232000 cucurbitacee con buccia 0.07
+commestibile
+0251000 lattughe e altre insalate 0.1
+0252010 spinaci
+0.1
+
+163
+
+817.021.23
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+T, 2,4,5-
+
+F
+
+Tebuconazolo
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
 tutte le derrate alimentari
-allegato del regosecondo l’atto UE della
-lamento (CE)
+secondo l’atto UE della
 colonna 6
-n. 149/2008
+0110040 limette
+1
 0130000 frutta a granelli
 0.5
-altra
 0130010 mele
 0.3
 0130020 pere
@@ -24146,16 +24543,83 @@ altra
 0140040 prugne
 0.6
 0151000 uve da tavola e da vino 1
-succo d’uva
+0151020 succo d’uva
 0.3
-vino
+0151020 vino
 0.3
+0153000 frutti di piante arbustive 0.5
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
 
-157
+"
+"
+"
+"
+
+0160000 frutta varia
+0213020 carote
+0213060 pastinaca
+0213090 scorzonere
+0220010 aglio
+0220020 cipolle
+0220030 scalogni
+0231010 pomodori
+0231020 peperoni
+0231030 melanzane
+0232010 cetrioli
+0232030 zucchine
+0233000 cucurbitacee con buccia
+non commestibile
+0233010 meloni
+0233020 zucche
+0233030 angurie
+0240000 cavoli
+
+"
+"
+
+0243000 cavoli a foglia
+0244000 cavoli rapa
+
+164
+
+0.5
+0.4
+0.4
+0.1
+0.05
+0.05
+0.4
+0.5
+0.4
+0.2
+0.2
+0.05
+0.2
+0.2
+0.2
+0.5
+0.02
+0.02
+
+allegato del regolamento (CE)
+n. 149/2008
+altra
+
+allegato del regolamento (UE)
+n. 61/2014
+"
+
+altre
+
+eccetto cavoli a
+foglia, cavoli rapa
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -24179,54 +24643,9 @@ mg/kg
 
 Osservazioni
 
-0.5
-
-"
-"
-"
-"
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0213020 carote
-0213060 pastinaca
-0213090 scorzonere
-0220010 aglio
-0220020 cipolle
-0220030 scalogni
-0231010 pomodori
-0231020 peperoni
-0231030 melanzane
-0232010 cetrioli
-0232030 zucchine
-0233000 cucurbitacee con buccia
-non commestibile
-0233010 meloni
-0233020 zucche
-0233030 angurie
-0240000 cavoli
-
-"
-"
-"
-"
-
-0243000
-0244000
-0255000
-0260010
-
-"
-
-0260020
-
-"
-
-0260030
-
-"
-
-0260040
+0.05
+2
+2
 
 "
 "
@@ -24235,18 +24654,83 @@ non commestibile
 "
 "
 
-0270010
-0270060
-0300040
-0401010
-0401060
-0500000
+0255000 cicoria Witloof
+0256020 erba cipollina
+0260010 fagioli freschi,
+con baccello
+0260020 fagioli freschi,
+senza baccello
+0260030 piselli freschi,
+con baccello
+0260040 piselli freschi,
+senza baccello
+0270010 asparagi
+0270060 porri
+0300040 lupini
+0401010 semi di lino
+0401060 semi di colza
+0500000 cereali
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 
 0500010 orzo
+2
 0500070 segale
+0.1
+0500090 frumento
+0.1
+0700000 luppolo
+30
+0810010 anice verde
+2
+0810020 grano nero
+2
+0810030 semi di sedano
+1
+0810040 semi di coriandolo
+2
+0810050 semi di cumino
+1
+0810060 semi di aneto
+1
+0810070 semi di finocchio
+2
+0810080 semi di fieno greco
+1
+0810090 noce moscata
+1
+0810990 altri «spezie/semi»
+1
+0820000 frutta e bacche «spezie» 1
+0830000 corteccia «spezie»
+1
+0840000 radici o rizomi «spezie» 1
+0850000 germogli «spezie»
+1
+0860000 stigma del fiore «spezie» 1
+1
+0870000 arillo «spezie»
+0900010 barbabietole da zucchero 0.03
 
 "
 "
@@ -24254,62 +24738,9 @@ non commestibile
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-
-158
 
 3
 
-cavoli a foglia
-cavoli rapa
-cicoria Witloof
-fagioli freschi, con
-baccello
-fagioli freschi, senza
-baccello
-piselli freschi,
-con baccello
-piselli freschi,
-senza baccello
-asparagi
-porri
-lupini
-semi di lino
-semi di colza
-cereali
-
-0.5
-0.4
-0.4
-0.1
-0.05
-0.05
-0.4
-0.5
-0.4
-0.2
-0.2
-0.05
-0.2
-0.2
-0.2
-0.5
-
-altre
-
-eccetto cavoli a
-foglia, cavoli rapa
-
-0.02
-0.02
-0.05
-2
 2
 0.1
 0.1
@@ -24319,16 +24750,15 @@ foglia, cavoli rapa
 0.05
 0.5
 0.05
-2
-0.1
 
 eccetto frumento,
 orzo, segale
 
+165
+
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -24339,24 +24769,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 Tebufenozide
 
 F
@@ -24393,9 +24805,70 @@ F
 
 "
 "
+"
+"
+"
+"
 
 F
 F
+F
+F
+F
+F
+
+0160000 frutta varia
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0.3
+0231010 pomodori
+0233010 meloni
+0.1
+0240000 cavoli
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+
+166
 
 3
 
@@ -24412,61 +24885,6 @@ mg/kg
 
 Osservazioni
 
-0500090
-0700000
-0810010
-0810020
-0810030
-0810040
-0810050
-0810060
-0810070
-0810080
-0810090
-0810990
-0820000
-0830000
-0840000
-0850000
-0860000
-0870000
-
-frumento
-0.1
-luppolo
-30
-anice verde
-2
-grano nero
-2
-semi di sedano
-1
-semi di coriandolo
-2
-semi di cumino
-1
-semi di aneto
-1
-semi di finocchio
-2
-semi di fieno greco
-1
-noce moscata
-1
-altri spezie/semi
-1
-1
-frutta e bacche spezie
-corteccia spezie
-1
-radici o rizomi spezie
-1
-germogli spezie
-1
-stigma del fiore spezie
-1
-arillo spezie
-1
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -24479,22 +24897,15 @@ colonna 6
 001
 0151020 uve da vino
 0152000 fragole
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
 
 0.5
 0.3
 0.2
 1
-
-eccetto mini kiwi
-
-0.2
-
-0153000 frutti di piante arbustive 0.1
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0210000 ortaggi a radice e tubero
 
 allegato del regolamento (UE)
 n. 893/2010
@@ -24502,20 +24913,35 @@ allegato del regolamento (UE)
 n. 34/2013
 "
 eccetto pesche
+eccetto mini kiwi
 
+0.2
 allegato del regolamento (UE)
 n. 34/2013
+0.1
+allegato del regolamento (UE)
+n. 34/2013
+"
+"
+"
 
 allegato del regolamento (UE)
 n. 34/2013
 "
 "
-
-159
+"
+"
+"
+"
+"
+"
+"
+"
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -24532,36 +24958,6 @@ lubile dell’UE
 "
 "
 
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
 F
 F
 F
@@ -24587,24 +24983,9 @@ Teflutrin
 
 F
 
-0220000 ortaggi a bulbo
-0240000 cavoli
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
+1000000 prodotti di origine animale – animali terrestri
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -24641,7 +25022,9 @@ F
 "
 "
 "
+"
 
+F
 F
 F
 F
@@ -24651,10 +25034,51 @@ F
 0220000
 0230000
 0240000
+0250000
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0260000
+0270000
+0280000
+0290000
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0300000
+0400000
+0500000
+0600000
+
+"
+"
+"
+
+F
+F
+F
+
+0700000
+0800000
+0900000
 
 Teflubenzuron
-
-160
 
 frutta con guscio
 frutta a granelli
@@ -24668,19 +25092,22 @@ frutta varia
 ortaggi a bulbo
 ortaggi a frutto
 cavoli
+ortaggi a foglia ed erbe
+fresche
+legumi (freschi)
+ortaggi a stelo
+funghi, muschi e licheni
+alghe e organismi
+procarioti
+leguminose secche
+semi e frutti oleaginosi
+cereali
+tè, caffè, infusioni
+di erbe e cacao
+luppolo
+spezie
+piante da zucchero
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 "
 "
 "
@@ -24700,11 +25127,24 @@ n. 149/2008
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+167
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -24715,39 +25155,7 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
 Tembotrione
-
-F
-F
-F
-
 TEPP
 Tepraloxidim
 
@@ -24766,21 +25174,6 @@ mg/kg
 
 Osservazioni
 
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -24789,18 +25182,6 @@ secondo l’atto UE della
 colonna 6
 0100000 frutta
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 allegato del regolamento (UE)
 n. 251/2013
 allegato del regolamento (CE)
@@ -24830,6 +25211,18 @@ tubero, escluse le barbabietole da zucchero
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+168
 
 0230000 ortaggi a frutto
 0240000 cavoli
@@ -24840,6 +25233,19 @@ ed erbe fresche
 con baccello
 0260020 fagioli freschi,
 senza baccello
+0260030 piselli freschi,
+con baccello
+0260040 piselli freschi,
+senza baccello
+0270000 ortaggi a stelo
+0270030 sedano a gambo
+0270060 porri
+0280000 funghi, muschi e licheni
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
 
 0.1
 0.5
@@ -24855,12 +25261,25 @@ n. 777/2013
 altri
 
 0.5
+0.5
+0.1
+0.1
+0.2
+0.3
 
-161
+altri
+
+allegato del regolamento (UE)
+n. 777/2013
+"
+"
+"
+"
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -24871,12 +25290,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-"
-"
-"
-"
-"
 "
 
 3
@@ -24894,32 +25307,8 @@ mg/kg
 
 Osservazioni
 
-0260030 piselli freschi,
-con baccello
-0260040 piselli freschi,
-senza baccello
-0270000 ortaggi a stelo
-0270030 sedano a gambo
-0270060 porri
-0280000 funghi, muschi e licheni
-
-0.5
-0.1
-0.1
-0.2
-0.3
-
-allegato del regolamento (UE)
-n. 777/2013
-"
-
 Terbutilazina
 
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
 0600000 tè, caffè, infusioni
 di erbe e cacao
 0700000 luppolo
@@ -24956,11 +25345,9 @@ bacche
 0160000 frutta varia
 0211000 patate
 0.1
+0212000 ortaggi a radice e tubero
+tropicali
 
-"
-"
-"
-"
 "
 "
 "
@@ -24970,35 +25357,61 @@ Terbufos
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
-162
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (CE)
+n. 149/2008
 
-altri
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0220000 ortaggi a bulbo
+0234000 mais dolce
+0.1
+0240000 cavoli
+0250000 ortaggi a foglia ed erbe
+fresche
+0260000 legumi (freschi)
+0270000 ortaggi a stelo
+0280000 funghi, muschi e licheni
 
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 149/2008
 allegato del regolamento (CE)
 n. 149/2008
 "
 "
 "
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+
+169
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -25008,6 +25421,8 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+"
 
 3
 
@@ -25025,36 +25440,12 @@ mg/kg
 Osservazioni
 
 "
-
-0212000 ortaggi a radice e tubero
-tropicali
-
-"
-
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0220000 ortaggi a bulbo
-0234000 mais dolce
-0.1
-0240000 cavoli
-
-"
-"
-"
-"
-
-"
 "
 "
 Tetraconazolo
 
 F
 
-0250000 ortaggi a foglia ed erbe
-fresche
-0260000 legumi (freschi)
-0270000 ortaggi a stelo
-0280000 funghi, muschi e licheni
 0290000 alghe e organismi
 procarioti
 0300000 leguminose secche
@@ -25097,93 +25488,6 @@ F
 F
 
 "
-
-F
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola
-uve da vino
-fragole
-
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 34/2013
-"
-"
-"
-
-0.5
-0.5
-allegato del regolamento (UE)
-n. 34/2013
-"
-"
-"
-
-163
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-4
-
-5
-
-6
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
 "
 "
 "
@@ -25195,12 +25499,7 @@ F
 F
 F
 F
-
-0200000
-0300000
-0400000
-0500000
-0600000
+F
 
 "
 "
@@ -25211,32 +25510,110 @@ F
 F
 F
 
-0700000
-0800000
-0900000
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0200000 ortaggi
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
+"
+"
+"
+"
+
+Tiabendazolo
+
+170
+
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola
+uve da vino
+fragole
+
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 34/2013
+"
+"
+"
+0.5
+0.5
+allegato del regolamento (UE)
+n. 34/2013
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 310/2011
+allegato del regolamento (CE)
+n. 149/2008
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
 
 Tiacloprid
 
 F
 
-0110000
-
-ortaggi
-leguminose secche
-semi e frutti oleaginosi
-cereali
-tè, caffè, infusioni
-di erbe e cacao
-luppolo
-spezie
-piante da zucchero
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-agrumi
+0110000 agrumi
 
 "
 "
@@ -25291,19 +25668,54 @@ F
 
 "
 "
+"
+"
+"
+"
+"
+"
 
 F
 F
+F
+F
+F
+F
+F
+F
 
-Tiabendazolo
+0160000
+0210000
+0220000
+0231000
+0231010
+0231020
+0231030
+0232000
 
-164
+"
+
+F
 
 "
 "
 "
 "
 "
+
+F
+F
+F
+F
+F
+
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0241000 cavoli a infiorescenza
+0242000 cavoli a testa
+0243000 cavoli a foglia
 
 0.7
 0.3
@@ -25323,16 +25735,21 @@ Tiabendazolo
 3
 0154000 altra piccola frutta e
 bacche
-0160000 frutta varia
-0210000 ortaggi a radice e tubero
+frutta varia
+ortaggi a radice e tubero
+ortaggi a bulbo
+solanacee
+pomodori
+peperoni
+melanzane
+cucurbitacee con buccia
+commestibile
 
-"
-"
-"
-allegato del regolamento (UE)
-n. 310/2011
-allegato del regolamento (CE)
-n. 149/2008
+0.02
+0.5
+1
+0.5
+
 allegato del regolamento (UE)
 n. 364/2014
 "
@@ -25350,90 +25767,37 @@ allegato del regolamento (UE)
 n. 364/2014
 "
 "
+"
+altre
+
+allegato del regolamento (UE)
+n. 364/2014
+"
+"
+"
+"
+"
+0.5
+
+171
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
 2
-
-4
-
-5
-
-6
 
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
-3
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-0220000
-0231000
-0231010
-0231020
-0231030
-0232000
-
-ortaggi a bulbo
-solanacee
-pomodori
-peperoni
-melanzane
-cucurbitacee con buccia
-commestibile
-
 "
 
 F
 
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-0233000 cucurbitacee con buccia
-non commestibile
-0234000 mais dolce
-0239000 altri ortaggi a frutto
-0241000 cavoli a infiorescenza
-0242000 cavoli a testa
-0243000 cavoli a foglia
 0244000 cavoli rapa
 
 "
@@ -25442,8 +25806,8 @@ non commestibile
 F
 F
 
-2
 0251000 lattughe e insalate
+2
 0252000 foglie di spinaci e simili
 
 "
@@ -25489,7 +25853,19 @@ F
 "
 "
 "
+"
 
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
 F
 F
 F
@@ -25499,6 +25875,40 @@ procarioti
 0300000 leguminose secche
 0400000 semi e frutti oleaginosi
 0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+1000000 prodotti di origine animale (animali terrestri)
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
+Tiametoxam (somma di tiametoxam e
+clotianidin espressa
+in tiametoxam)
+Tiencarbazonemetile
+"
+"
+"
+
+172
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
 
 foglie di vite
 crescione acquatico
@@ -25512,22 +25922,8 @@ finocchi
 porri
 funghi, muschi e licheni
 
-0.02
-0.5
-1
-0.5
+0500030 mais
 
-"
-altre
-
-allegato del regolamento (UE)
-n. 364/2014
-"
-"
-"
-"
-"
-0.5
 allegato del regolamento (UE)
 n. 364/2014
 
@@ -25551,12 +25947,25 @@ n. 364/2014
 "
 "
 "
+"
+"
+"
+"
+"
+allegato del regolamento (UE)
+n. 500/2013
+0.01 (*)
 
-165
+0500070 segale
+0.01 (*)
+0500090 frumento
+0.01 (*)
+0900010 barbabietole da zucchero 0.01
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -25567,25 +25976,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-Tiametoxam (somma di tiametoxam e
-clotianidin espressa
-in tiametoxam)
-Tiencarbazonemetile
-"
 Tifensulfuron metile
 Tiobencarb
 Tiofanato-metile
@@ -25605,26 +25995,6 @@ mg/kg
 
 Osservazioni
 
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0500030 mais
-
-"
-"
-"
-"
-allegato del regolamento (UE)
-n. 500/2013
-0.01 (*)
-
-0900010 barbabietole da zucchero 0.01
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -25647,10 +26017,25 @@ Tolclofos-metile
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 
-166
-
+Tolilfluanide (somma di tolilfluanide
+e dimetilamminosolfotoluidide,
+espressa in
+tolilfluanide)
+Topramezone
 "
+"
+Tralcoxidim
+Triadimenol (som- F
+ma di triadimefon e
+triadimenol)
+"
+F
+"
+F
 
 allegato del regolamento (UE)
 n. 617/2014
@@ -25671,101 +26056,6 @@ del regolamento
 (modifica dell’allegato IIIB)
 allegato del regolamento (CE)
 n. 839/2008
-
-817.021.23
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
-
-3
-
-4
-
-5
-
-6
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-Tolilfluanide (somma di tolilfluanide
-e dimetilamminosolfotoluidide,
-espressa in
-tolilfluanide)
-Topramezone
-"
-"
-Tralcoxidim
-Triadimenol (som- F
-ma di triadimefon e
-triadimenol)
-"
-F
-"
-F
-"
-F
-"
-F
-"
-F
-"
-F
-"
-
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
 allegato del regolamento (UE)
 n. 899/2012
 
@@ -25787,50 +26077,8 @@ n. 459/2010
 0120000 frutta con guscio
 0130000 frutta a granelli
 "
-0140000 frutta a nocciolo
-"
-0151000 uve da tavola e da vino 2
-vino
-0.5
-0152000 fragole
-allegato del regolamento (UE)
-n. 459/2010
-0153000 frutti di piante arbustive
-"
-(specie di Rubus)
-"
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-"
-0210000 ortaggi a radice e tubero
-"
-0220000 ortaggi a bulbo
-"
-0231000 solanacee
-1
-altre
-0231010 pomodori
-0.3
-0231020 peperoni
-0.5
-0231030 melanzane
-0.1
-0232000 cucurbitacee con buccia
-allegato del regocommestibile
-lamento (UE)
-n. 459/2010
-0233000 cucurbitacee con buccia
-"
-non commestibile
-0234000 mais dolce
-"
-0239000 altri ortaggi a frutto
-"
-0240000 cavoli
-"
 
-167
+173
 
 817.021.23
 
@@ -25845,54 +26093,6 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-Triallato
-
-F
-F
-F
-
-Triasulfuron
-Triazoxide
-Tribenuron metile
-Triciclazolo
-"
-Triclopir
-Triclorfon
-Tridemorfo
-
-168
-
-F
-
-3
-
 4
 
 5
@@ -25906,6 +26106,115 @@ mg/kg
 
 Osservazioni
 
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0140000 frutta a nocciolo
+0151000 uve da tavola e da vino
+vino
+0152000 fragole
+
+2
+0.5
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0210000 ortaggi a radice e tubero
+0220000 ortaggi a bulbo
+0231000 solanacee
+0231010 pomodori
+0231020 peperoni
+0231030 melanzane
+0232000 cucurbitacee con buccia
+commestibile
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+174
+
+3
+
+0233000 cucurbitacee con buccia
+non commestibile
+0234000 mais dolce
+0239000 altri ortaggi a frutto
+0240000 cavoli
 0250000 ortaggi a foglia ed erbe
 fresche
 0260000 legumi (freschi)
@@ -25921,57 +26230,42 @@ di erbe e cacao
 0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0500000 cereali
-0.02
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-0.05
-0700000 luppolo
-0800000 spezie
-0.05
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
+
+"
+
+allegato del regolamento (UE)
+n. 459/2010
+"
+"
+
+1
+0.3
+0.5
+0.1
 
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (UE)
-n. 559/2011
-eccetto mais
-allegato del regolamento (CE)
-n. 149/2008
+altre
 
 allegato del regolamento (UE)
-n. 750/2010
-allegato del regolamento (UE)
-n. 899/2012
-allegato del regolamento (UE)
-n. 899/2012
+n. 459/2010
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 817.021.23
 
@@ -25986,6 +26280,40 @@ Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
+
+Triallato
+Triasulfuron
+Triazoxide
+Tribenuron metile
+Triciclazolo
+"
+Triclopir
+Triclorfon
+Tridemorfo
+
+F
+
+Trifloxystrobin
+
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
 
 3
 
@@ -26002,100 +26330,56 @@ mg/kg
 
 Osservazioni
 
-Trifloxystrobin
-
-F
-
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0500000 cereali
+0.02
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+0700000 luppolo
+0.05
+0800000 spezie
+0.05
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
 0110000 agrumi
 
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-0120000
-0130000
-0140000
-0151000
-0152000
-0153000
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola e da vino
-fragole
-frutti di piante arbustive 2
+0120000 frutta con guscio
+0130000 frutta a granelli
+0140000 frutta a nocciolo
+0151000 uve da tavola e da vino
+0152000 fragole
+0153000 frutti di piante arbustive
 (specie di Rubus)
-2
 0154000 altra piccola frutta e
 bacche
-0160000 frutta varia
 
-0211000 patate
-0212000 ortaggi a radice e tubero
-tropicali
-0213000 altri ortaggi a radice e
-tubero, escluse le barbabietole da zucchero
-0213020 carote
-0213030 sedani-rapa
-0213060 pastinaca
-0213070 prezzemolo a grossa
-radice
-0213080 ramolaccio
-0213090 scorzonere
-0213100 rutabaga
-0213110 rape
+allegato del regolamento (CE)
+n. 149/2008
+allegato del regolamento (UE)
+n. 559/2011
+eccetto mais
+allegato del regolamento (CE)
+n. 149/2008
 
-0.02
-
+allegato del regolamento (UE)
+n. 750/2010
+allegato del regolamento (UE)
+n. 899/2012
+allegato del regolamento (UE)
+n. 899/2012
 allegato del regolamento (UE)
 n. 737/2014 (modifica dell’allegato
 II) e allegato del
@@ -26108,26 +26392,10 @@ IIIB)
 "
 "
 
-allegato del regolamento (UE)
-n. 737/2014 (modifica dell’allegato
-II) e allegato del
-regolamento (UE)
-n. 491/2014 (modifica dell’allegato
-IIIB)
-"
-"
-altri
+2
+2
 
-0.1
-0.1
-0.04
-0.08
-0.08
-0.04
-0.04
-0.04
-
-169
+175
 
 817.021.23
 
@@ -26146,6 +26414,54 @@ lubile dell’UE
 
 F
 
+0160000 frutta varia
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+0211000 patate
+0212000 ortaggi a radice e tubero
+tropicali
+0213000 altri ortaggi a radice e
+tubero, escluse le barbabietole da zucchero
+0213020 carote
+0213030 sedani-rapa
+0213060 pastinaca
+0213070 prezzemolo a grossa
+radice
+0213080 ramolaccio
+0213090 scorzonere
+0213100 rutabaga
+0213110 rape
 0220000 ortaggi a bulbo
 
 "
@@ -26160,64 +26476,21 @@ F
 "
 "
 "
-
-F
-F
-F
-
 "
 
 F
-
-"
-
+F
+F
 F
 
+3
 0243000 cavoli a foglia
-0251000 lattughe e insalate
-0251020 insalata, Lactuca
-sativa L.
-0251080 prodotti baby leaf (comprese le brassicacee)
-0252000 foglie di spinaci e simili
+0251000 lattughe e altre insalate 10
+0251020 insalata, Lactuca sativa L. 15
+0251080 prodotti baby leaf (com- 15
+prese le brassicacee)
 
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0253000
-0254000
-0255000
-0256000
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-0260000 legumi (freschi)
-0260010 fagioli freschi,
-con baccello
-0260020 fagioli freschi,
-senza baccello
-0260030 piselli freschi,
-con baccello
-
-170
+176
 
 3
 
@@ -26234,16 +26507,28 @@ mg/kg
 
 Osservazioni
 
-foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe fresche e fiori
-commestibili
+allegato del regolamento (UE)
+n. 737/2014 (modifica dell’allegato
+II) e allegato del
+regolamento (UE)
+n. 491/2014 (modifica dell’allegato
+IIIB)
+"
+"
+0.02
+
+altri
+
+0.1
+0.1
+0.04
+0.08
+0.08
+0.04
+0.04
+0.04
 
 0.5
-3
-10
-15
 
 allegato del regolamento (UE)
 n. 737/2014 (modifica dell’allegato
@@ -26256,7 +26541,114 @@ eccetto cavoli a
 foglia
 altre
 
-15
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+"
+
+F
+
+0252000 foglie di spinaci e simili
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0253000 foglie di vite
+0254000 crescione acquatico
+0255000 cicoria Witloof
+0256000 erbe fresche e fiori
+commestibili
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+0260000 legumi (freschi)
+0260010 fagioli freschi,
+con baccello
+0260020 fagioli freschi,
+senza baccello
+0260030 piselli freschi,
+con baccello
+0270000 ortaggi a stelo
+0270010 asparagi
+0270030 sedano a gambo
+0270050 carciofi
+0270060 porri
+0280000 funghi, muschi e licheni
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+0290000 alghe e organismi
+procarioti
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+
 allegato del regolamento (UE)
 n. 737/2014 (modifica dell’allegato
 II) e allegato del
@@ -26279,89 +26671,43 @@ IIIB)
 altri
 
 0.15
-
-"
-
 0.15
+0.02
+0.05
+1
+0.2
+0.7
 
+altri
+
+allegato del regolamento (UE)
+n. 737/2014 (modifica dell’allegato
+II) e allegato del
+regolamento (UE)
+n. 491/2014 (modifica dell’allegato
+IIIB)
 "
+"
+"
+
+177
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
 2
-
-4
-
-5
-
-6
 
 Sostanza attiva
 
 Liposo- Codice
 lubile dell’UE
 
-3
-
-Derrata alimentare
-
-LMR
-mg/kg
-
-Osservazioni
-
-"
-"
-"
-"
 "
 "
 
-F
-F
-F
-F
-F
-F
-
-0270000
-0270010
-0270030
-0270050
-0270060
-0280000
-
-ortaggi a stelo
-asparagi
-sedano a gambo
-carciofi
-porri
-funghi, muschi e licheni
-
-0.02
-0.05
-1
-0.2
-0.5
-
-altri
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
 F
 F
 
@@ -26387,17 +26733,13 @@ triflumizolo
 
 F
 
-0290000 alghe e organismi
-procarioti
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
 0500000 cereali
 0600000 tè, caffè, infusioni
 di erbe e cacao
 0700000 luppolo
 0800000 spezie
 0900000 piante da zucchero
-1000000 prodotti di origine animale (animali terrestri)
+1000000 prodotti di origine animale – animali terrestri
 0110000 agrumi
 
 F
@@ -26417,58 +26759,6 @@ F
 "
 
 F
-
-0153000 frutti di piante arbustive
-(specie di Rubus)
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola
-uve da vino
-fragole
-
-allegato del regolamento (UE)
-n. 737/2014 (modifica dell’allegato
-II) e allegato del
-regolamento (UE)
-n. 491/2014 (modifica dell’allegato
-IIIB)
-"
-"
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 839/2008
-
-"
-"
-"
-0.1
-3
-allegato del regolamento (CE)
-n. 839/2008
-"
-
-171
-
-817.021.23
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-Sostanza attiva
-
-Liposo- Codice
-lubile dell’UE
 
 "
 
@@ -26498,7 +26788,99 @@ F
 F
 F
 
+0153000 frutti di piante arbustive
+(specie di Rubus)
+0154000 altra piccola frutta e
+bacche
+0160000 frutta varia
+0200000 ortaggi
+0300000 leguminose secche
+0400000 semi e frutti oleaginosi
+0500000 cereali
+0600000 tè, caffè, infusioni
+di erbe e cacao
+0700000 luppolo
+0800000 spezie
+0900000 piante da zucchero
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
 Trifluralin
+
+178
+
+3
+
+4
+
+5
+
+6
+
+Derrata alimentare
+
+LMR
+mg/kg
+
+Osservazioni
+
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola
+uve da vino
+fragole
+
+"
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 839/2008
+
+"
+"
+"
+0.1
+3
+allegato del regolamento (CE)
+n. 839/2008
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+allegato del regolamento (CE)
+n. 839/2008
+allegato del regolamento (CE)
+n. 149/2008
+
+817.021.23
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
+
+1
+
+2
+
+Sostanza attiva
+
+Liposo- Codice
+lubile dell’UE
+
 Triflusulfuron
 Triforine
 Trimethyl-sulfonium, catione
@@ -26523,12 +26905,16 @@ e dei suoi sali,
 espressa in
 trinexapac)
 Trinexapac-etile
+Triticonazolo
 
 F
 F
 F
 
-172
+Tritosulfuron
+Valifenalat
+Vinclozolin
+Warfarin
 
 F
 F
@@ -26549,24 +26935,6 @@ mg/kg
 
 Osservazioni
 
-0154000 altra piccola frutta e
-bacche
-0160000 frutta varia
-0200000 ortaggi
-0300000 leguminose secche
-0400000 semi e frutti oleaginosi
-0500000 cereali
-0600000 tè, caffè, infusioni
-di erbe e cacao
-0700000 luppolo
-0800000 spezie
-0900000 piante da zucchero
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
@@ -26574,6 +26942,19 @@ tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 0100000 frutta
+
+allegato del regolamento (CE)
+n. 839/2008
+allegato del regolamento (UE)
+n. 310/2011
+allegato del regolamento (CE)
+n. 149/2008
+"
+"
+"
+"
+"
+
 0200000
 0300000
 0400000
@@ -26596,40 +26977,54 @@ colonna 6
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-allegato del regolamento (CE)
-n. 839/2008
-allegato del regolamento (CE)
-n. 149/2008
-allegato del regolamento (CE)
-n. 839/2008
-allegato del regolamento (UE)
-n. 310/2011
-allegato del regolamento (CE)
-n. 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
 allegato del regolamento (UE)
 n. 87/2014
 
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+tutte le derrate alimentari
+secondo l’atto UE della
+colonna 6
+
+Ziram
+"
+"
+
+0100000 frutta
+0130020 pere
+
+0.1
+1
+
 v. trinexapac
+allegato del regolamento (UE)
+n. 559/2011
+allegato del regolamento (CE)
+n. 839/2008
+allegato del regolamento (UE)
+n. 750/2010
+allegato del regolamento (UE)
+n. 1138/2013
+allegato del regolamento (UE)
+n. 703/2014
+v. anche ditiocarbammati
+altra
+
+179
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -26640,9 +27035,32 @@ Sostanza attiva
 Liposo- Codice
 lubile dell’UE
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Zolfo
+
+Zoxamide
+
+180
+
 3
 
-Triticonazolo
+0140020
+0140040
+0200000
+0300000
+0401000
+0500000
+0610000
+0700000
+0800000
 
 4
 
@@ -26657,66 +27075,14 @@ mg/kg
 
 Osservazioni
 
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-tutte le derrate alimentari
-secondo l’atto UE della
-colonna 6
-
-Tritosulfuron
-Valifenalat
-Vinclozolin
-Warfarin
-Ziram
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Zolfo
-
-Zoxamide
-
-0100000
-0130020
-0140020
-0140040
-0200000
-0300000
-0401000
-0500000
-0610000
-0700000
-0800000
-
-frutta
-0.1
-pere
-1
 ciliege
 5
 prugne
 2
-0.1
 ortaggi
-leguminose secche
 0.1
+0.1
+leguminose secche
 semi oleaginosi
 0.1
 cereali
@@ -26725,27 +27091,14 @@ tè
 0.2
 luppolo
 0.2
-0.2
 spezie
+0.2
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
 tutte le derrate alimentari
 secondo l’atto UE della
 colonna 6
-
-allegato del regolamento (UE)
-n. 559/2011
-allegato del regolamento (CE)
-n. 839/2008
-allegato del regolamento (UE)
-n. 750/2010
-allegato del regolamento (UE)
-n. 1138/2013
-allegato del regolamento (UE)
-n. 703/2014
-v. anche ditiocarbammati
-altra
 
 altri
 
@@ -26758,11 +27111,10 @@ regolamento (CE)
 n. 149/2008 (modifica dell’allegato
 IIIB)
 
-173
-
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 Allegato 3
 (art. 4 e 8 cpv. 1 lett. b)
@@ -26815,12 +27167,11 @@ Fosfato di ferro (III)
 Solfato ferrico
 Latte scremato (latte magro)
 
-174
+181
 
 817.021.23
 
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -26870,11 +27221,12 @@ Paecilomyces fumosoroseus
 Paecilomyces lilacinus
 Olio di paraffina (CAS 64742-46-7)
 
-175
+182
 
 817.021.23
 
-Derrate alimentari e oggetti d’uso
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 1
 
@@ -26918,12 +27270,11 @@ Zucchero bianco
 Olio di gaultheria
 Xenorhabdus bovienii
 
-176
-
-Livelli massimi per i residui di antiparassitari nei o sui prodotti
-di origine vegetale e animale. O del DFI
+183
 
 817.021.23
+
+Derrate alimentari e oggetti d’uso
 
 Allegato 4
 (art. 8 cpv. 3 lett. a)
@@ -27014,11 +27365,12 @@ Fosfuro di magnesio
 
 Fosfina
 
-177
+184
+
+Livelli massimi per i residui di antiparassitari nei o sui prodotti
+di origine vegetale e animale. O del DFI
 
 817.021.23
-
-Derrate alimentari e oggetti d’uso
 
 1
 
@@ -27061,4 +27413,10 @@ Spezie
 Fluoruro di solforile
 Fosfuro di zinco
 
-178
+185
+
+817.021.23
+
+186
+
+Derrate alimentari e oggetti d’uso
