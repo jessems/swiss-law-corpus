@@ -4,8 +4,8 @@ sr: "817.022.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/182"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Aromen und Lebensmittelzutaten mit Aromaeigenschaften in und auf Lebensmitteln (Aromenverordnung)"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/182/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-182-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/182/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-182-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Aromaeigenschaften in und auf Lebensmitteln
 817.022.41
 
 (Aromenverordnung)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 23 und 36 Absätze 3 und 4 der Lebensmittelund Gebrauchsgegenständeverordnung vom 16. Dezember 20161 (LGV),
@@ -463,7 +463,14 @@ Recht der wichtigsten Handelspartner der Schweiz an.
 
 Lebensmittel und Gebrauchsgegenstände
 
-6. Abschnitt: Schlussbestimmung
+6. Abschnitt: Schlussbestimmungen8
+Art. 11a9
+
+Übergangsbestimmung zur Änderung vom 12. März 2018
+
+Lebensmittel, die der Änderung vom 12. März 2018 nicht genügen, dürfen noch bis
+zum 30. April 2019 nach bisherigem Recht eingeführt und hergestellt und noch bis
+zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 Art. 12
 
 Inkrafttreten
@@ -471,6 +478,14 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
 8
+9
+
+8
+
+Fassung gemäss Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1549).
+Eingefügt durch Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1549).
 
 817.022.41
 
@@ -520,7 +535,7 @@ Verdampfen
 10.
 
 Extraktion, einschliesslich Extraktion mit den Lösungsmitteln nach der
-Verordnung des EDI vom 16. Dezember 20168 über technologische Verfahren und technische Hilfsstoffe in Lebensmitteln.
+Verordnung des EDI vom 16. Dezember 201610 über technologische Verfahren und technische Hilfsstoffe in Lebensmitteln.
 
 11.
 
@@ -578,7 +593,7 @@ Ausdrücken
 
 Einweichen
 
-8
+10
 
 SR 817.022.42
 
@@ -625,7 +640,7 @@ Höchstmengen μg/kg
 
 Aromenverordnung
 
-Anhang 3
+Anhang 311
 (Art. 4 Abs. 2 und 3 Bst. b, 5 Abs. 2 und 6 Abs. 1)
 
 Liste der zulässigen Aromastoffe
@@ -642,9 +657,10 @@ Spalte 7 (Einschränkungen der Verwendung): Die Verwendung von Aromastoffen
 ist gemäss der guten Herstellungspraxis gestattet, sofern nicht in dieser
 Spalte besondere Einschränkungen festgelegt sind. Aromastoffe, deren
 Verwendung eingeschränkt ist, dürfen nur den aufgeführten Lebensmittelkategorien gemäss den besonderen Verwendungsbedingungen zugesetzt
-werden. Für die Einschränkungen gelten die folgenden Lebensmittelkategorien nach Anhang 3 Kapitel A ZuV9:
+werden. Für die Einschränkungen gelten die folgenden Lebensmittelkategorien nach Anhang 3 Kapitel A ZuV12:
 
-9
+11
+12
 
 KategorieNummer
 
@@ -686,21 +702,23 @@ Backwaren
 
 Fleisch
 
-9
-
-Fisch und Fischereiprodukte
-
+Bereinigt gemäss Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1549).
 SR 817.022.31
 
 11
 
 817.022.41
 
-KategorieNummer
-
 Lebensmittel und Gebrauchsgegenstände
 
+KategorieNummer
+
 Lebensmittelkategorie
+
+9
+
+Fisch und Fischereiprodukte
 
 10
 
@@ -1265,6 +1283,9 @@ Decan-1-ol
 67
 68
 
+73
+75
+
 02.027
 02.028
 02.029
@@ -1330,9 +1351,6 @@ der Verwendung der
 70
 71
 *
-73
-75
-
 Mindestens 90 %; sekundäre Komponenten 5–7 % Geraniol und Citronellol
 
 JECFA
@@ -1985,6 +2003,10 @@ Aromenverordnung
 
 FL-Nr.
 
+Chemische Bezeichnung
+
+CAS-Nr.
+
 02.123
 02.124
 02.125
@@ -2000,10 +2022,6 @@ FL-Nr.
 02.137
 02.138
 02.139
-02.140
-02.141
-
-Chemische Bezeichnung
 
 2-Methylbut-3-en-2-ol
 6-Methylhept-5-en-2-ol
@@ -2020,15 +2038,6 @@ Dec-1-en-3-ol
 Dec-2-en-1-ol
 Dec-9-en-1-ol
 Deca-2,4-dien-1-ol
-1,2-Dihydrolinalool
-2-(6,6-Dimethylbicyclo[3.1.1]hept-2-en2-yl)ethan-1-ol
-02.142 3,3-Dimethylbutan-2-ol
-02.144 2,6-Dimethyloct-7-en-2-ol
-02.145 2,6-Dimethylocta-1,5,7-trien-3-ol
-
-21
-
-CAS-Nr.
 
 115-18-4
 1569-60-4
@@ -2045,11 +2054,8 @@ CAS-Nr.
 22104-80-9
 13019-22-2
 18409-21-7
-2270-57-7
-128-50-7
-464-07-3
-18479-58-8
-29414-56-0
+
+21
 
 JECFANr.
 
@@ -2076,20 +2082,28 @@ Summe der Isomere mindestens 95 %
 10193
 1153
 1794
-1189
-986
 
 11750
 
+1189
+
+11748
+
 *
 *
+in Kategorie
+2 höchstens
+1,5 mg/kg;
+in der Kategorie 3
+höchstens
+5 mg/kg;
+in der Kategorie 5
+höchstens
+9 mg/kg;
+in der Kate-
+
 *
 
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -2116,6 +2130,65 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+gorie 7
+höchstens
+15 mg/kg;
+in der Kategorie 8
+höchstens
+5 mg/kg;
+in der Kategorie 12
+höchstens
+3 mg/kg;
+in der Kategorie 14.1
+höchstens
+2 mg/kg;
+in der Kategorie 14.2
+höchstens
+1 mg/kg;
+in der Kategorie 16
+höchstens
+2 mg/kg
+02.140 1,2-Dihydrolinalool
+02.141 2-(6,6-Dimethylbicyclo[3.1.1]hept-2-en2-yl)ethan-1-ol
+02.142 3,3-Dimethylbutan-2-ol
+02.144 2,6-Dimethyloct-7-en-2-ol
+02.145 2,6-Dimethylocta-1,5,7-trien-3-ol
+
+22
+
+2270-57-7
+128-50-7
+464-07-3
+18479-58-8
+29414-56-0
+
+986
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
 02.146 (E)-3,7-Dimethylocta-1,5,7-trien-3-ol
 
 53834-70-1
@@ -2126,19 +2199,6 @@ CAS-Nr.
 02.150
 02.152
 02.153
-02.154
-02.155
-02.156
-
-3,6-Dimethyloctan-3-ol
-Dodecan-2-ol
-(–)-alpha-Elemol
-(E,E)-Geranyllinalool
-Hept-3-en-1-ol
-Hepta-2,4-dien-1-ol
-Heptadecan-1-ol
-1-Hepten-3-ol
-Hex-2(cis)-en-1-ol
 
 151-19-9
 10203-28-8
@@ -2146,44 +2206,15 @@ Hex-2(cis)-en-1-ol
 1113-21-9
 10606-47-0
 33467-79-7
-1454-85-9
-4938-52-7
-928-94-9
 
-02.159
-02.162
-02.164
-02.165
-02.166
-02.167
-02.168
-02.170
-02.171
-02.173
+23
 
-Hex-3-en-1-ol
-Hexa-2,4-dien-1-ol
-4-Hydroxy-3,5-dimethoxybenzylalkohol
-4-Hydroxybenzylalkohol
-2-(4-Hydroxyphenyl)ethan-1-ol
-(1R,2R,5S)-Isodihydrocarveol
-Isophytol
-(R)-(–)-Lavandulol
-p-Menthan-8-ol
-3-(4-Methoxyphenyl)propan-1-ol
-
-544-12-7
-111-28-4
-530-56-3
-623-05-2
-501-94-0
-18675-35-9
-505-32-8
-498-16-8
-498-81-7
-5406-18-8
-
-22
+3,6-Dimethyloctan-3-ol
+Dodecan-2-ol
+(–)-alpha-Elemol
+(E,E)-Geranyllinalool
+Hept-3-en-1-ol
+Hepta-2,4-dien-1-ol
 
 JECFANr.
 
@@ -2206,7 +2237,75 @@ der Verwendung der
 10219
 1784
 
-*
+in der Kate- *
+gorie 1
+höchstens
+35 mg/kg;
+in der Kategorie 2
+höchstens
+25 mg/kg;
+in der Kategorie 3
+höchstens
+30 mg/kg;
+in den Kategorien 4.2
+und 5 höchstens
+50 mg/kg;
+in der Kategorie 6
+höchstens
+25 mg/kg;
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+in der Kategorie 7
+höchstens
+50 mg/kg;
+in den Kategorien 8 und
+9 höchstens
+10 mg/kg;
+in der Kategorie 12
+höchstens
+100 mg/kg;
+in der Kategorie 14.1
+höchstens
+25 mg/kg;
+in der Kategorie 15
+höchstens
+50 mg/kg;
+in der Kategorie 16
+höchstens
+25 mg/kg
+02.154 Heptadecan-1-ol
+02.155 1-Hepten-3-ol
+02.156 Hex-2(cis)-en-1-ol
+
+1454-85-9
+4938-52-7
+928-94-9
 
 1842
 1374
@@ -2214,10 +2313,15 @@ der Verwendung der
 10218
 69
 
+02.159 Hex-3-en-1-ol
+
+544-12-7
+
 315
-1174
 
 750
+
+24
 
 Mindestens 92 %; sekundäre Komponente
 3–4 % Hex-2(trans)-en-1-ol
@@ -2225,24 +2329,85 @@ Mindestens 92 %; sekundäre Komponente
 *
 *
 
-*
+EFSA
+EFSA
+EFSA
+SCF/CoE
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+02.162 Hexa-2,4-dien-1-ol
+
+111-28-4
+
+1174
+
+02.164
+02.165
+02.166
+02.167
+02.168
+02.170
+02.171
+02.173
+
+530-56-3
+623-05-2
+501-94-0
+18675-35-9
+505-32-8
+498-16-8
+498-81-7
+5406-18-8
+
+25
+
+Chemische Bezeichnung
+
+4-Hydroxy-3,5-dimethoxybenzylalkohol
+4-Hydroxybenzylalkohol
+2-(4-Hydroxyphenyl)ethan-1-ol
+(1R,2R,5S)-Isodihydrocarveol
+Isophytol
+(R)-(–)-Lavandulol
+p-Menthan-8-ol
+3-(4-Methoxyphenyl)propan-1-ol
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+in der Kate- *
+gorie 3
+höchstens
+4 mg/kg;
+in den Kategorien 4.2
+und 5 höchstens 2 mg/kg;
+in den Kategorien 12 und
+14.1 höchstens 4 mg/kg;
+in den Kategorien 14.2
+und 15 höchstens 1 mg/kg;
+in der Kategorie 16
+höchstens
+2 mg/kg
 
 955
 10226
 10233
 
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-SCF/CoE
-EFSA
+02.162
+
 EFSA
 EFSA
 EFSA
@@ -2254,7 +2419,7 @@ EFSA
 
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
@@ -2304,48 +2469,21 @@ Nona-2,4-dien-1-ol
 21964-44-3
 62488-56-6
 
-02.189
-02.190
-02.192
-02.193
-02.194
-02.195
-02.196
-02.197
-
-(Z,Z)-Nona-3,6-dien-1-ol
-Nonan-3-ol
-Oct-2-en-1-ol
-Oct-2-en-4-ol
-Octa-1,5-dien-3-ol
-Octa-(3Z,5E)-dien-1-ol
-Octadecan-1-ol
-1,2,3,4,4a,5,6,7-Octahydro-2,5,5trimethylnaphthalen-2-ol
-
-76649-25-7
-624-51-1
-22104-78-5
-4798-61-2
-83861-74-9
-70664-96-9
-112-92-5
-41199-19-3
-
-23
+26
 
 JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
 10258
 10259
 10260
 10266
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
 
 *
 
@@ -2356,162 +2494,26 @@ der Verwendung der
 10277
 
 1183
-1283
 
 10291
 11802
 
-Mindestens 92 %; sekundäre Komponente
-3–4 % 2-Nonen-1-ol
+Mindestens 92 %; sekundäre Komponente in der Kate3–4 % 2-Nonen-1-ol
+gorie 1
+höchstens
+2 mg/kg;
+in den Kategorien 2, 3
+und 4.2
+höchstens
+5 mg/kg;
+in der Kategorie 5
+höchstens
+10 mg/kg;
+in der Kategorie 6
 
 *
 *
 
-10289
-10290
-*
-*
-
-1141
-
-10173
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-02.198
-02.201
-02.202
-02.203
-02.204
-02.205
-02.206
-02.207
-02.209
-02.210
-02.211
-02.213
-02.216
-02.217
-02.219
-02.222
-02.224
-02.226
-
-Chemische Bezeichnung
-
-Octan-1,3-diol
-Pent-4-en-1-ol
-Pentadecan-1-ol
-2-Phenylpropan-2-ol
-Phytol
-Piperonylalkohol
-(–)-Sclareol
-Thujylalkohol
-3,3,5-Trimethylcyclohexan-1-ol
-Undec-2-en-1-ol
-Undeca-1,5-dien-3-ol
-Vanillylalkohol
-12-beta-Santalen-14-ol
-12-alpha-Santalen-14-ol
-2,6-Dimethyl-2-heptanol
-3-Pentenol-1
-3-(1-Menthoxy)propan-1,2-diol
-[S-(cis)]-3,7,11-Trimethyl-1,6,10dodecatrien-3-ol
-02.229 (–)-3,7-Dimethyl-6-octen-1-ol
-
-24
-
-CAS-Nr.
-
-23433-05-8
-821-09-0
-629-76-5
-617-94-7
-150-86-7
-495-76-1
-515-03-7
-21653-20-3
-116-02-9
-37617-03-1
-56722-23-7
-498-00-0
-77-42-9
-115-71-9
-13254-34-7
-39161-19-8
-87061-04-9
-142-50-7
-7540-51-4
-
-JECFANr.
-
-1832
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-11704
-10302
-10306
-10311
-
-1865
-1099
-1384
-886
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-690
-74
-74
-
-*
-*
-
-10298
-1408
-67
-Mindestens 90 % cis-Isomer; sekundäre
-Komponenten 2–6 % doppelt ungesättigte
-und gesättigte C10-Alkohole, 2–4 %
-Citronellylacetat, 2–3 % Citronellal
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -2545,7 +2547,218 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+höchstens
+1 mg/kg;
+in der Kategorie 7
+höchstens
+14,5 mg/kg;
+in der Kategorie 8
+höchstens
+5 mg/kg;
+in der Kategorie 12
+höchstens
+10 mg/kg;
+in der Kategorie 14.1
+höchstens
+2 mg/kg;
+in den Kategorien 14.2
+und 15 höchstens 5 mg/kg;
+in der Kategorie 16
+höchstens
+2,5 mg/kg
+02.189
+02.190
+02.192
+02.193
+
+27
+
+(Z,Z)-Nona-3,6-dien-1-ol
+Nonan-3-ol
+Oct-2-en-1-ol
+Oct-2-en-4-ol
+
+76649-25-7
+624-51-1
+22104-78-5
+4798-61-2
+
+1283
+
+1141
+
+10289
+10290
+*
+*
+
 EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+02.194
+02.195
+02.196
+02.197
+
+Octa-1,5-dien-3-ol
+Octa-(3Z,5E)-dien-1-ol
+Octadecan-1-ol
+1,2,3,4,4a,5,6,7-Octahydro-2,5,5trimethylnaphthalen-2-ol
+Octan-1,3-diol
+Pent-4-en-1-ol
+Pentadecan-1-ol
+2-Phenylpropan-2-ol
+Phytol
+Piperonylalkohol
+(–)-Sclareol
+Thujylalkohol
+3,3,5-Trimethylcyclohexan-1-ol
+Undec-2-en-1-ol
+Undeca-1,5-dien-3-ol
+Vanillylalkohol
+12-beta-Santalen-14-ol
+12-alpha-Santalen-14-ol
+2,6-Dimethyl-2-heptanol
+3-Pentenol-1
+3-(1-Menthoxy)propan-1,2-diol
+
+83861-74-9
+70664-96-9
+112-92-5
+41199-19-3
+
+02.198
+02.201
+02.202
+02.203
+02.204
+02.205
+02.206
+02.207
+02.209
+02.210
+02.211
+02.213
+02.216
+02.217
+02.219
+02.222
+02.224
+
+28
+
+23433-05-8
+821-09-0
+629-76-5
+617-94-7
+150-86-7
+495-76-1
+515-03-7
+21653-20-3
+116-02-9
+37617-03-1
+56722-23-7
+498-00-0
+77-42-9
+115-71-9
+13254-34-7
+39161-19-8
+87061-04-9
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+EFSA
+EFSA
+EFSA
+EFSA
+
+10173
+
+1832
+
+11704
+10302
+10306
+10311
+
+1865
+1099
+1384
+886
+
+*
+690
+74
+74
+10298
+
+1408
+
+*
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+02.226
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+[S-(cis)]-3,7,11-Trimethyl-1,6,10dodecatrien-3-ol
+02.229 (–)-3,7-Dimethyl-6-octen-1-ol
+
+142-50-7
 
 02.230 Terpineol
 
@@ -2582,7 +2795,6 @@ Vanillin 3-(l-menthoxy)propan-1,2diolacetal
 2,4,8-Trimethyl-3,7-nonadien-2-ol
 4,8-Dimethyl-3,7-nonadien-2-ol
 2,4-Dimethyl-4-nonanol
-(1R, 2S, 5S)-3-Menthoxy2-methylpropan-1,2-diol
 
 3054-92-0
 42822-86-6
@@ -2604,16 +2816,13 @@ EFSA
 479547-57-4
 67845-50-5
 74356-31-3
-195863-84-4
 
 1280
 1644
 1645
 1841
 1850
-1411
 
-EFSA
 EFSA
 EFSA
 EFSA
@@ -2625,13 +2834,27 @@ EFSA
 02.251
 02.252
 02.253
-02.254
 
-25
+29
 
+67
+
+7540-51-4
+
+EFSA
+EFSA
+
+Mindestens 90 % cis-Isomer; sekundäre
+Komponenten 2–6 % doppelt ungesättigte
+und gesättigte C10-Alkohole, 2–4 %
+Citronellylacetat, 2–3 % Citronellal
 Summe der Isomere: 91–99 % Relativer
 Beitrag der einzelnen Isomere: 55–75 %
-alpha-, 16–23 % gamma-, 1–10 % cisbeta-, 1–13 % trans-beta-, 0–1 % delta*
+alpha-, 16–23 % gamma-, 1–10 % cisbeta-, 1–13 % trans-beta-, 0–1 % delta-
+
+EFSA
+
+*
 10293
 10182
 Mindestens 92 %; sekundäre Komponente
@@ -2657,9 +2880,10 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+02.254 (1R, 2S, 5S)-3-Menthoxy2-methylpropan-1,2-diol
 02.255 (Z)-4-Hepten-2-ol
 
-66642-85-1
+195863-84-4 1411
 
 03.001
 03.003
@@ -2714,7 +2938,6 @@ Dibenzylether
 03.020
 03.022
 03.023
-03.024
 
 538-86-3
 54852-64-1
@@ -2724,9 +2947,8 @@ Dibenzylether
 14576-08-0
 79930-37-3
 1608-72-6
-31147-36-1
 
-26
+30
 
 Benzylmethylether
 Benzyloctylether
@@ -2736,7 +2958,10 @@ Prenylethylether
 alpha-Terpinylmethylether
 1-Methoxy-1-decen
 1-Ethoxyethylacetat
-Digeranylether
+
+EFSA
+
+66642-85-1
 
 Mindestens 91 %; sekundäre Komponenten (E)-4-Hepten-2-ol (4–5 %), 2Heptanol (bis zu 1 %), trans-3-Hepten-2ol (bis zu 1 %), cis-3-Hepten-2-ol (bis zu
 1 %).
@@ -2746,18 +2971,17 @@ Mindestens 91 %; sekundäre Komponenten (E)-4-Hepten-2-ol (4–5 %), 2Heptanol (
 1232
 1802
 
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
 Mindestens 75 %; sekundäre Komponente
 20–25 % 1,8-Cineol
 Mindestens 93 %; sekundäre Komponente
 2–5 % Benzylalkohol
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
 EFSA
 
-EFSA
 EFSA
 EFSA
 EFSA
@@ -2785,11 +3009,7 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
+03.024
 04.002
 04.003
 04.004
@@ -2805,6 +3025,7 @@ sofern nicht anders angegeben
 04.016
 04.017
 
+Digeranylether
 6-Ethoxyprop-3-enylphenol
 Eugenol
 Isoeugenol
@@ -2826,8 +3047,8 @@ Benzylisoeugenylether
 4-Ethylphenol
 3-Methylphenol
 2-Methylphenol
-4-Methylphenol
 
+31147-36-1
 94-86-0
 97-53-0
 97-54-1
@@ -2842,6 +3063,29 @@ Benzylisoeugenylether
 104-93-8
 151-10-0
 7784-67-0
+
+04.018
+04.019
+04.020
+04.021
+04.022
+04.026
+04.027
+
+31
+
+120-11-6
+95-87-4
+108-68-9
+620-17-7
+123-07-9
+108-39-4
+95-48-7
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
 1264
 1529
@@ -2881,21 +3125,13 @@ EFSA
 EFSA
 EFSA
 EFSA
+EFSA
 JECFA
 EFSA
 EFSA
 EFSA
 EFSA
 EFSA
-
-120-11-6
-95-87-4
-108-68-9
-620-17-7
-123-07-9
-108-39-4
-95-48-7
-106-44-5
 
 1268
 706
@@ -2907,7 +3143,6 @@ EFSA
 550
 617
 618
-619
 
 EFSA
 EFSA
@@ -2916,23 +3151,10 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-
-04.018
-04.019
-04.020
-04.021
-04.022
-04.026
-04.027
-04.028
-
-27
 
 694
 692
 691
-693
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -2948,6 +3170,12 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+04.028
 04.029
 04.031
 04.032
@@ -2969,8 +3197,8 @@ CAS-Nr.
 04.048
 04.049
 04.050
-04.051
 
+4-Methylphenol
 Benzen-1,2-diol
 Carvacrol
 Anisol
@@ -2992,8 +3220,8 @@ Benzen-1,3-diol
 3,4-Dimethylphenol
 2-Methoxy-4-propylphenol
 4-Propylphenol
-4-Allyl-2,6-dimethoxyphenol
 
+106-44-5
 120-80-9
 499-75-2
 100-66-3
@@ -3015,11 +3243,31 @@ Benzen-1,3-diol
 95-65-8
 2785-87-7
 645-56-7
-6627-88-9
 
-28
+693
 
-JECFANr.
+619
+680
+2055
+2056
+2058
+2059
+2201
+2233
+2258
+11840
+11835
+11228
+11811
+11261
+11245
+11234
+11905
+11908
+11250
+11262
+
+32
 
 710
 1241
@@ -3041,39 +3289,13 @@ JECFANr.
 708
 717
 696
-726
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-680
-2055
-2056
-2058
-2059
-2201
-2233
-2258
-11840
-11835
-11228
-11811
-11261
-11245
-11234
-11905
-11908
-11250
-11262
-
-11214
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-SCF/CoE
 EFSA
+SCF/CoE
 EFSA
 EFSA
 EFSA
@@ -3110,6 +3332,7 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+04.051
 04.052
 04.053
 04.054
@@ -3131,8 +3354,8 @@ sofern nicht anders angegeben
 04.072
 04.073
 04.074
-04.075
 
+4-Allyl-2,6-dimethoxyphenol
 4-Ethyl-2,6-dimethoxyphenol
 4-Methyl-2,6-dimethoxyphenol
 Isobutyl-beta-naphthylether
@@ -3154,8 +3377,8 @@ Carvacrylmethylether
 3-Isopropylphenol
 4-Isopropylphenol
 2-Methoxynaphthalen
-1-Methoxynaphthalen
 
+6627-88-9
 14059-92-8
 6638-05-7
 2173-57-1
@@ -3177,8 +3400,8 @@ Carvacrylmethylether
 618-45-1
 99-89-8
 93-04-9
-2216-69-5
 
+726
 723
 722
 1259
@@ -3187,9 +3410,10 @@ Carvacrylmethylether
 711
 1527
 
+11214
 11231
 
-29
+33
 
 1248
 1245
@@ -3247,6 +3471,7 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+04.075
 04.076
 04.077
 04.078
@@ -3268,8 +3493,8 @@ CAS-Nr.
 05.005
 05.006
 05.007
-05.008
 
+1-Methoxynaphthalen
 3-Methoxyphenol
 4-Methoxyphenol
 5-Methyl-2-(tert-butyl)phenol
@@ -3291,8 +3516,8 @@ Butanal
 Pentanal
 3-Methylbutanal
 2-Ethylbutanal
-Hexanal
 
+2216-69-5
 150-19-6
 150-76-5
 88-60-8
@@ -3314,9 +3539,8 @@ Hexanal
 110-62-3
 590-86-3
 97-96-1
-66-25-1
 
-30
+34
 
 JECFANr.
 
@@ -3338,7 +3562,6 @@ sofern nicht anders angegeben
 89
 258
 256
-92
 
 89
 90
@@ -3347,12 +3570,12 @@ sofern nicht anders angegeben
 93
 94
 95
-96
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+EFSA
 EFSA
 EFSA
 EFSA
@@ -3367,7 +3590,6 @@ EFSA
 EFSA
 EFSA
 EFSA
-JECFA
 JECFA
 JECFA
 JECFA
@@ -3391,12 +3613,16 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+05.008 Hexanal
 05.009 Octanal
 
+66-25-1
 124-13-0
 
+92
 98
 
+96
 97
 
 05.010 Decanal
@@ -3461,15 +3687,12 @@ sofern nicht anders angegeben
 
 122-03-2
 7779-07-9
-7786-29-0
 
 868
 273
-270
 
 111
 112
-113
 
 3,7-Dimethyl-7-hydroxyoctanal
 Benzaldehyd
@@ -3484,9 +3707,8 @@ Citronellal
 
 05.022 4-Isopropylbenzaldehyd
 05.023 2,6-Dimethyloctanal
-05.024 2-Methyloctanal
 
-31
+35
 
 Mindestens 92 %; sekundäre Komponente
 4–7 % 2-Methylheptanal
@@ -3509,6 +3731,7 @@ JECFA
 JECFA
 JECFA
 JECFA
+JECFA
 EFSA
 EFSA
 EFSA
@@ -3520,7 +3743,6 @@ EFSA
 EFSA
 
 EFSA
-JECFA
 JECFA
 
 817.022.41
@@ -3536,16 +3758,17 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+05.024 2-Methyloctanal
 05.025 Nonanal
 
+7786-29-0
 124-19-6
 
+270
 101
 
+113
 114
-
-Mindestens 92 %; sekundäre Komponente
-4–8 % 2-Methyloctanal
 
 05.026 o-Tolualdehyd
 05.027 Tolualdehyd
@@ -3556,9 +3779,6 @@ Mindestens 92 %; sekundäre Komponente
 866
 
 115
-
-Mindestens 95 % (Summe der o-, m-,
-p-Isomere)
 
 05.028
 05.029
@@ -3616,27 +3836,23 @@ p-Isomere)
 05.039
 05.040
 05.041
-05.042
 
 93-53-8
 7492-44-6
 122-40-7
 101-86-0
-104-09-6
 
 1467
 684
 685
 686
-1023
 
 126
 127
 128
 129
-130
 
-32
+36
 
 Chemische Bezeichnung
 
@@ -3649,15 +3865,23 @@ Heptanal
 alpha-Butylzimtaldehyd
 alpha-Pentylzimtaldehyd
 alpha-Hexylzimtaldehyd
-p-Tolylacetaldehyd
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
 JECFA
+JECFA
+
+Mindestens 92 %; sekundäre Komponente
+4–8 % 2-Methyloctanal
+
 EFSA
 EFSA
+
+Mindestens 95 % (Summe der o-, m-,
+p-Isomere)
+
 EFSA
 EFSA
 EFSA
@@ -3688,13 +3912,14 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
 
 817.022.41
 
 Aromenverordnung
 
 FL-Nr.
+
+Chemische Bezeichnung
 
 CAS-Nr.
 
@@ -3703,18 +3928,27 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-05.043 2-(p-Tolyl)propionaldehyd
-05.044 p-Isopropylphenylacetaldehyd
-05.045 3-(p-Cumenyl)-2-methylpropionaldehyd
+05.042
+05.043
+05.044
+05.045
 
+p-Tolylacetaldehyd
+2-(p-Tolyl)propionaldehyd
+p-Isopropylphenylacetaldehyd
+3-(p-Cumenyl)-2-methylpropionaldehyd
+
+104-09-6
 99-72-9
 4395-92-0
 103-95-7
 
+1023
 1471
 1024
 1465
 
+130
 131
 132
 133
@@ -3743,7 +3977,6 @@ sofern nicht anders angegeben
 05.055 Salicylaldehyd
 05.056 4-Ethoxybenzaldehyd
 05.057 Hexa-2(trans),4(trans)-dienal
-05.058 Nona-2(trans),6(cis)-dienal
 
 96-17-3
 101-39-3
@@ -3766,27 +3999,131 @@ EFSA
 90-02-8
 10031-82-0
 142-83-6
-557-48-2
 
 1466
-897
-879
-1175
-1186
 
 587
 594
 605
 626
 640
-659
 
 EFSA
 SCF/CoE
 EFSA
 EFSA
 EFSA
+
+37
+
+897
+879
+1175
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
 EFSA
+EFSA
+EFSA
+EFSA
+
+Mindestens 90 %; sekundäre Komponente
+5 % 3-(p-Cumenyl)-2-methylpropionsäure
+
+EFSA
+EFSA
+EFSA
+
+Mindestens 94 %; sekundäre Komponente
+3 % o-Methoxyzimtsäure
+
+in den Kate- *
+gorien 1 und
+3 höchstens
+10 mg/kg;
+in der Kategorie 4.2
+höchstens
+15 mg/kg;
+in der Kate-
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+gorie 5
+höchstens
+20 mg/kg;
+in der Kategorie 6
+höchstens
+0,05 mg/kg;
+in den Kategorien 7 und
+8 höchstens
+15 mg/kg;
+in der Kategorie 9
+höchstens
+20 mg/kg;
+in der Kategorie 11
+höchstens
+50 mg/kg;
+in der Kategorie 12
+höchstens
+4 mg/kg;
+in der Kategorie 14.1
+höchstens
+15 mg/kg;
+in der Kategorie 14.2
+höchstens
+1 mg/kg;
+in der Kate-
+
+38
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+gorie 16
+höchstens
+10 mg/kg
+05.058 Nona-2(trans),6(cis)-dienal
+
+557-48-2
+
+1186
+
+659
 
 05.059 Non-6(cis)-enal
 
@@ -3805,32 +4142,38 @@ EFSA
 663
 
 05.061 Oct-6-enal
+05.062 2-Phenylcrotonaldehyd
+05.064 Trideca-2(trans),4(cis),7(cis)-trienal
 
 63826-25-5
+4411-89-6
+13552-96-0
 
-33
-
-Chemische Bezeichnung
+1474
+1198
 
 664
+670
+685
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
+05.066 4-Ethoxy-3-methoxybenzaldehyd
+05.068 4-Ethylbenzaldehyd
+05.069 2-Methylpentanal
 
-EFSA
-EFSA
-EFSA
+120-25-2
+4748-78-1
+123-15-9
 
-Mindestens 90 %; sekundäre Komponente
-5 % 3-(p-Cumenyl)-2-methylpropionsäure
+865
+260
 
-EFSA
-EFSA
-EFSA
+703
+705
+706
 
-Mindestens 94 %; sekundäre Komponente
-3 % o-Methoxyzimtsäure
+39
+
+*
 
 Mindestens 92 %; sekundäre Komponente
 4–7 % (E,E)-2,6-Nonadienal
@@ -3838,18 +4181,104 @@ Mindestens 90 %; sekundäre Komponente
 6–9 % trans-6-Nonenal
 Mindestens 92 %; sekundäre Komponenten 3–4 % 2-Octensäure und Ethyloctanoat
 
-*
-*
+Mindestens 71 %; sekundäre Komponenten 14 % 4-cis-7-cis-Tridecadienol; 6 %
+3-cis-7-cis-Tridecadienol; 5 % 2-trans-7cis-Tridecadienal; 3 % 2-trans-4-trans-7cis-Tridecatrienal
 
+EFSA
 JECFA
+
+in der Kategorie 2
+höchstens
+1 mg/kg;
+in der Kategorie 8
+höchstens
+2 mg/kg;
+in den Kategorien 9, 12
+und 15
+höchstens
+1 mg/kg
+
+*
+
+EFSA
+
+*
 *
 
 EFSA
 EFSA
+EFSA
+
+EFSA
+EFSA
+JECFA
 
 817.022.41
 
 Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+05.070 2-Heptenal
+05.071 Nona-2,4-dienal
+
+40
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+2463-63-0
+6750-03-4
+
+1360
+1185
+
+730
+732
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+Mindestens 89 %; sekundäre Komponen- in der Kate- *
+ten 5–6 % 2,4-Nonadien-1-ol und 1–2 % gorie 1
+2-Nonen-1-ol
+höchstens
+1,5 mg/kg;
+in der Kategorie 2
+höchstens
+5 mg/kg;
+in den Kategorien 3 und
+4.2 höchstens
+1 mg/kg;
+in der Kategorie 5
+höchstens
+5 mg/kg;
+in der Kategorie 6
+höchstens
+1 mg/kg;
+in den Kategorien 7–9
+höchstens
+5 mg/kg;
+in den Kategorien 10
+und 11
+höchstens
+1 mg/kg;
+in der Kategorie 12
+
+SCF/CoE
+EFSA
+
+817.022.41
+
+Aromenverordnung
 
 FL-Nr.
 
@@ -3862,47 +4291,22 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-05.062 2-Phenylcrotonaldehyd
-05.064 Trideca-2(trans),4(cis),7(cis)-trienal
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
-4411-89-6
-13552-96-0
-
-1474
-1198
-
-670
-685
-
-05.066
-05.068
-05.069
-05.070
-05.071
-
-120-25-2
-4748-78-1
-123-15-9
-2463-63-0
-6750-03-4
-
-865
-260
-1360
-1185
-
-703
-705
-706
-730
-732
-
-4-Ethoxy-3-methoxybenzaldehyd
-4-Ethylbenzaldehyd
-2-Methylpentanal
-2-Heptenal
-Nona-2,4-dienal
-
+höchstens
+10 mg/kg;
+in den Kategorien 14.1
+und 14.2
+höchstens
+1 mg/kg;
+in der Kategorie 15
+höchstens
+5 mg/kg;
+in der Kategorie 16
+höchstens
+1 mg/kg
 05.072 trans-2-Nonenal
 
 18829-56-6
@@ -3947,15 +4351,10 @@ Nona-2,4-dienal
 2010
 2011
 
-34
+41
 
 733
 
-Mindestens 71 %; sekundäre Komponenten 14 % 4-cis-7-cis-Tridecadienol; 6 %
-3-cis-7-cis-Tridecadienol; 5 % 2-trans-7cis-Tridecadienal; 3 % 2-trans-4-trans-7cis-Tridecatrienal
-
-Mindestens 89 %; sekundäre Komponenten 5–6 % 2,4-Nonadien-1-ol und 1–2 %
-2-Nonen-1-ol
 Mindestens 92 %; sekundäre Komponente
 3–4 % 2-Nonensäure
 Mindestens 92 %; sekundäre Komponente
@@ -3963,25 +4362,6 @@ Mindestens 92 %; sekundäre Komponente
 Mindestens 85 %; sekundäre Komponenten 9–10 % 6-Methyl-5-hepten-2-on;
 1–2 % 2,6-Dimethyl-6-heptenal
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-*
-
-EFSA
-EFSA
-
-*
-*
-
-EFSA
-EFSA
-JECFA
-SCF/CoE
-EFSA
-
 *
 
 CoE
@@ -3989,7 +4369,6 @@ CoE
 *
 
 CoE
-JECFA
 
 Mindestens 92 %; sekundäre Komponente
 3–4 % 2-Decensäure
@@ -4007,9 +4386,11 @@ Mindestens 92 %; sekundäre Komponente
 JECFA
 EFSA
 
+JECFA
+
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
@@ -4035,11 +4416,98 @@ sofern nicht anders angegeben
 2363-88-4
 
 645
+3135
 
 2013
+2120
 
+42
+
+Chemische Bezeichnung
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+Mindestens 75 %; sekundäre Komponenten 20–21 % Geranyloxyacetaldehyd;
+1–2 % Citronellol
+Mindestens 89 %; sekundäre Komponenten Mischung aus den (cis, cis)-;
+(cis, trans)- und (trans, cis)-2,4Decadienalen (Summe aller Isomere
+95 %); Aceton und Isopropanol
+
+EFSA
+
+in der Kate- *
+gorie 1
+höchstens
+1,5 mg/kg;
+in der Kategorie 2
+höchstens
+5 mg/kg;
+in der Kategorie 3
+höchstens
+1,5 mg/kg;
+in den Kategorien 4.2
+und 5–7
+höchstens
+5 mg/kg; (mit
+Ausnahme
+von Kategorie 5.3:
+höchstens
+10 mg/kg;)
+in der Kategorie 8
+höchstens
+10 mg/kg;
+in der Kate-
+
+EFSA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+gorie 9
+höchstens
+3 mg/kg;
+in der Kategorie 10
+höchstens
+1 mg/kg;
+in der Kategorie 11
+höchstens
+7,5 mg/kg;
+in der Kategorie 12
+höchstens
+10 mg/kg;
+in den Kategorien 14.1
+und 14.2
+höchstens
+1 mg/kg;
+in der Kategorie 15
+höchstens
+20 mg/kg;
+in der Kategorie 16
+höchstens
+1,5 mg/kg
 05.082 (Z,Z)-3,6-Dodecadienal
 05.084 Hepta-2,4-dienal
+
+43
 
 13553-09-8
 4313-03-5
@@ -4049,6 +4517,91 @@ sofern nicht anders angegeben
 2121
 729
 
+in der KateMindestens 92 %; sekundäre Komponenten 2–4 % (E,Z)-2,4-Heptadienal und gorie 1
+höchstens
+2–4 % 2,4-Heptadiensäure
+
+*
+
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+5 mg/kg;
+in der Kategorie 2
+höchstens
+10 mg/kg;
+in den Kategorien 3 und
+4.2 höchstens
+1 mg/kg;
+in der Kategorie 5
+höchstens
+5 mg/kg;
+in der Kategorie 6
+höchstens
+0,5 mg/kg;
+in der Kategorie 7
+höchstens
+10 mg/kg;
+in den Kategorien 8 und
+9 höchstens
+6 mg/kg;
+in den Kategorien 10 und
+11 höchstens
+1 mg/kg;
+in der Kategorie 12
+höchstens
+
+44
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+2 mg/kg;
+in den Kategorien 14.1
+und 14.2
+höchstens
+1 mg/kg;
+in der Kategorie 15
+höchstens
+3 mg/kg;
+in der Kategorie 16
+höchstens
+1 mg/kg
 05.085 (Z)-Hept-4-enal
 
 6728-31-0
@@ -4072,6 +4625,7 @@ sofern nicht anders angegeben
 05.097
 05.098
 05.099
+05.100
 
 698-27-1
 7775-00-0
@@ -4080,6 +4634,7 @@ sofern nicht anders angegeben
 2439-44-3
 29548-14-9
 21834-92-4
+26643-91-4
 
 898
 680
@@ -4088,6 +4643,7 @@ sofern nicht anders angegeben
 1463
 971
 1472
+1473
 
 2130
 2261
@@ -4096,10 +4652,9 @@ sofern nicht anders angegeben
 135
 10347
 10365
+10366
 
-35
-
-Chemische Bezeichnung
+45
 
 2-Hydroxy-4-methylbenzaldehyd
 3-(4-Isopropylphenyl)propionaldehyd
@@ -4108,50 +4663,28 @@ Chemische Bezeichnung
 3-Methyl-2-phenylbutyraldehyd
 p-Menth-1-en-9-al
 5-Methyl-2-phenylhex-2-enal
+4-Methyl-2-phenylpent-2-enal
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-
-Mindestens 75 %; sekundäre Komponenten 20–21 % Geranyloxyacetaldehyd;
-1–2 % Citronellol
-Mindestens 89 %; sekundäre Komponenten Mischung aus den (cis, cis)-; (cis,
-trans)- und (trans, cis)-2,4-Decadienalen
-(Summe aller Isomere 95 %); Aceton und
-Isopropanol
-
-*
-
-EFSA
-EFSA
-
-Mindestens 92 %; sekundäre Komponenten 2–4 % (E,Z)-2,4-Heptadienal und
-2–4 % 2,4-Heptadiensäure
 Mindestens 93% der Z-Form von Hept4-enal; sekundäre Komponente 2–5 %
 der E-Form von Hept-4-enal
 Mindestens 92 %; sekundäre Komponenten 1,5–2,5 % Propionaldehyd und
 3,5–4,5 % Propionsäure
 
-*
-
-EFSA
-EFSA
 JECFA
-
 *
 
 85–90 % p-Isomer und 5–10 % o-Isomer
 *
 
 *
+*
 
 EFSA
 EFSA
 EFSA
 EFSA
 JECFA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -4161,14 +4694,6 @@ EFSA
 Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
-
-Chemische Bezeichnung
-
-05.100
-05.101
-05.102
-05.103
-05.104
 
 CAS-Nr.
 
@@ -4181,41 +4706,39 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-4-Methyl-2-phenylpent-2-enal
-Penta-2,4-dienal
-Pent-2-enal
-3-Phenylpent-4-enal
-2,6,6-Trimethylcyclohexa-1,3-dien-1carbaldehyd
+05.101 Penta-2,4-dienal
+
+764-40-9
+
+1173
+
+11695
+
+05.102 Pent-2-enal
+05.103 3-Phenylpent-4-enal
+05.104 2,6,6-Trimethylcyclohexa-1,3-dien-1carbaldehyd
 05.105 2-Butylbut-2-enal
 05.106 Myrtenal
 
-26643-91-4
-764-40-9
 764-39-6
 939-21-9
 116-26-7
 
-1473
-1173
 1364
 679
 977
 
-10366
-11695
 10375
 10378
 10383
 
+in den Kate- *
+gorien 1,3
+5–8, 12, 14.1,
+14.2 und 16
+höchstens
+1 mg/kg
 *
-*
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 
 25409-08-9
 564-94-3
@@ -4226,33 +4749,21 @@ EFSA
 10324
 10379
 
-EFSA
-EFSA
-
-05.107
-05.108
-05.109
-05.110
-05.111
-05.112
+05.107 2-Isopropyl-5-methylhex-2-enal
+05.108 Undeca-2,4-dienal
 
 35158-25-9
 13162-46-4
-2463-77-6
-15764-16-6
-56767-18-1
-472-66-2
 
 1215
 1195
-1366
-869
-1182
-978
 
 10361
 10385
-11827
+
+46
+
+Chemische Bezeichnung
 
 *
 In den Kate- *
@@ -4262,46 +4773,25 @@ gorien 1, 2, 3,
 14.1, 14.2, 15
 und 16
 *
-*
-*
+in der Kate- *
+gorie 1
+höchstens
+1 mg/kg;
+in der Kategorie 2
+höchstens
+5 mg/kg;
+in den Kategorien 3, 4.2,
+5 und 6
 
-4634-89-3
-5362-56-1
-
-319
-1208
-
-10337
-10364
-
-2-Isopropyl-5-methylhex-2-enal
-Undeca-2,4-dienal
-2-Undecenal
-2,4-Dimethylbenzaldehyd
-Octa-2(trans),6(trans)-dienal
-2,6,6-Trimethylcyclohex-1-en-1acetaldehyd
-
-05.113 Hex-4-enal
-05.114 4-Methylpent-2-enal
-
-36
-
-10371
-10338
-
-*
-Mindestens 92 %; sekundäre Komponenten 2–3 % beta-Cyclocitral; 0,5–1 %
-beta-Ionon; 2–4 % Methyl-betahomocyclogeranat; 0,6–1 % Ethylbeta-homocyclogeranat
-*
+EFSA
 
 EFSA
 EFSA
 EFSA
 EFSA
 EFSA
-EFSA
 
-JECFA
+EFSA
 EFSA
 
 817.022.41
@@ -4319,32 +4809,103 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+höchstens
+1 mg/kg; (mit
+Ausnahme
+von Kategorie 5.3:
+höchstens
+10 mg/kg;)
+in der Kategorie 7
+höchstens
+5 mg/kg;
+in den Kategorien 8 und
+9 höchstens
+3 mg/kg;
+in Kategorie
+10–12, 14.1
+und 14.2
+höchstens
+1 mg/kg;
+in der Kategorie 15
+höchstens
+3 mg/kg;
+in der Kategorie 16
+höchstens
+1 mg/kg
+05.109 2-Undecenal
+05.110 2,4-Dimethylbenzaldehyd
+05.111 Octa-2(trans),6(trans)-dienal
+
+47
+
+2463-77-6
+15764-16-6
+56767-18-1
+
+1366
+869
+1182
+
+11827
+
+*
+
+10371
+
+*
+
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+05.112 2,6,6-Trimethylcyclohex-1-en-1acetaldehyd
+
+472-66-2
+
+978
+
+10338
+
+05.113
+05.114
 05.115
 05.116
 05.118
 05.119
 
-2-Phenylpent-4-enal
-3,5,5-Trimethylhexanal
-4-Methoxyzimtaldehyd
-(1R) 2,2,3-Trimethylcyclopent-3-en-1-yl
-acetaldehyd
-Dodeca-2,6-dienal
-p-Methylzimtaldehyd
-(1R,2R,5S) 5-Isopropenyl-2methylcyclopentancarboxaldehyd
-3-Methylcrotonaldehyd
-Dodeca-2,4-dienal
-
+4634-89-3
+5362-56-1
 24401-36-3
 5435-64-3
 1963-36-6
 4501-58-0
 
+319
+1208
 1476
 269
 687
 967
 
+10337
+10364
 10377
 10384
 11919
@@ -4369,217 +4930,57 @@ Dodeca-2,4-dienal
 10354
 11758
 
-05.126 2-Methyloct-2-enal
-05.127 Octa-2(trans),4(trans)-dienal
-05.128 Oct-5(cis)-enal
-
-49576-57-0
-30361-28-5
-41547-22-2
-
-1217
-1181
-323
-
-10363
-11805
-
-05.129 2-Methoxybenzaldehyd
-05.134 2-Methyl-3-tolylpropionaldehyd (gemischt o-, m-, p-)
-05.137 Dec-4(cis)-enal
-
-135-02-4
-
-05.139 Dec-9-enal
-
-39770-05-3
-
 05.120
 05.122
 05.123
 05.124
 05.125
 
-37
-
-1286
-
-EFSA
-JECFA
-EFSA
-EFSA
-*
-
-Mindestens 85 %; sekundäre Komponente
-11–12 % 2-trans-4-cis-Isomer
-
-*
-*
-*
-
-Mindestens 85 %; sekundäre Komponente
-10–15 % trans-5-Octenal
-10350
-587
-
-21662-09-9
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-Mindestens 95 % (Summe der Isomere
-p- 80 %; o- 10 %; m- 5 %)
-Mindestens 90 %; sekundäre Komponente
-mindestens 5 % trans-Isomer
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-CoE
-EFSA
-EFSA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-05.140 Deca-2(trans),4(trans)-dienal
-
-25152-84-5
-
-1190
-
-2120
-
-05.141
-05.142
-05.143
-05.144
-
-Deca-2,4,7-trienal
-3,4-Dihydroxybenzaldehyd
-2,5-Dimethyl-2-vinylhex-4-enal
-Dodec-2(trans)-enal
-
-51325-37-2
-139-85-5
-56134-05-5
-20407-84-5
-
-1786
-
-05.147
-05.148
-05.149
-05.150
-05.152
-05.153
-05.154
-
-2-Ethylhexanal
-123-05-7
-Farnesal
-19317-11-4
-Glutaraldehyd
-111-30-8
-Hept-2(trans)-enal
-18829-55-5
-Hexadecanal
-629-80-1
-4-Hydroxy-3,5-dimethoxybenzaldehyd
-134-96-3
-4206-58-0
-(E)-4-Hydroxy-3,5dimethoxyzimtaldehyd
-458-36-6
-4-Hydroxy-3-methoxyzimtaldehyd
-(Isomerenmischung)
-3-(4-Hydroxy-3-methoxyphenyl)propanal 80638-48-8
-Isocyclocitral
-1335-66-6
-3-Methoxybenzaldehyd
-591-31-1
-p-Methoxyphenylacetaldehyd
-5703-26-4
-2-Methyldecanal
-19009-56-4
-
-05.155
-05.156
-05.157
-05.158
-05.159
-05.160
-
-38
+48
 
 Chemische Bezeichnung
 
-Mindestens 89 %; sekundäre Komponenten 3–4 % Mischung aus (cis-cis)-, (cistrans)- und (trans-cis)-2,4-Decadienalen;
-3–4 % Aceton und Isopropanolspur
+Hex-4-enal
+4-Methylpent-2-enal
+2-Phenylpent-4-enal
+3,5,5-Trimethylhexanal
+4-Methoxyzimtaldehyd
+(1R) 2,2,3-Trimethylcyclopent-3-en-1-yl
+acetaldehyd
+Dodeca-2,6-dienal
+p-Methylzimtaldehyd
+(1R,2R,5S) 5-Isopropenyl-2methylcyclopentancarboxaldehyd
+3-Methylcrotonaldehyd
+Dodeca-2,4-dienal
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+EFSA
+
+Mindestens 92 %; sekundäre Komponenten 2–3 % beta-Cyclocitral; 0,5–1 %
+beta-Ionon; 2–4 % Methyl-betahomocyclogeranat; 0,6–1 % Ethylbeta-homocyclogeranat
 *
-
-EFSA
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-
-10328
-Mindestens 93 %; sekundäre Komponente
-2–3 % 2-Dodecensäure
 
 *
 
-10331
-1228
-1360
-1878
+Mindestens 85 %; sekundäre Komponente in der Kate- *
+11–12 % 2-trans-4-cis-Isomer
+gorie 1
+höchstens
+1 mg/kg;
+in der Kategorie 2
+höchstens
+5 mg/kg;
+in den Kategorien 3, 4.2,
 
-730
-10336
-10340
-10341
-
-*
-
+JECFA
 EFSA
 EFSA
+JECFA
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-
-10342
-
-EFSA
-
-10351
-
 EFSA
 EFSA
 EFSA
@@ -4596,62 +4997,68 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-05.164
-05.166
-05.167
-05.169
-05.170
-05.171
+JECFANr.
 
-2-Methylhexanal
-4-Methylpentanal
-12-Methyltetradecanal
-12-Methyltridecanal
-Neral
-Non-2-enal
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
-925-54-2
-1119-16-0
-75853-50-8
-75853-49-5
-106-26-3
-2463-53-8
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
-05.172
-05.173
-05.174
-05.175
-05.179
-05.182
+5 und 6
+höchstens
+1 mg/kg; (mit
+Ausnahme
+der Kategorie
+5.3: höchstens
+10 mg/kg;)
+in den Kategorien 7–9
+höchstens
+3 mg/kg;
+in den Kategorien 10–12,
+14.1 und 14.2
+höchstens
+1 mg/kg;
+in der Kategorie 15
+höchstens
+3 mg/kg;
+in der Kategorie 16
+höchstens
+1 mg/kg
+05.126 2-Methyloct-2-enal
+05.127 Octa-2(trans),4(trans)-dienal
 
-Nona-2(trans),6(trans)-dienal
-Nona-2,4,6-trienal
-Pent-4-enal
-2-Phenylpent-2-enal
-(E)-Tetradec-2-enal
-2,6,6-Trimethylcyclohex-2-en-1carboxaldehyd
-4-(2,6,6-Trimethylcyclohexenyl)-2methylbutanal
-Undec-2(trans)-enal
-2,4-Octadienal
-trans-3,7-Dimethylocta-2,6-dienal
-2-Hexenal
+49
 
-17587-33-6
-57018-53-8
-2100-17-6
-3491-63-2
-51534-36-2
-432-24-6
+49576-57-0
+30361-28-5
 
-05.183
-05.184
-05.186
-05.188
-05.189
+1217
+1181
 
-05.190 trans-2-Octenal
+10363
+11805
 
-39
+*
+in den Kate- *
+gorien 1 und
+3 höchstens
+1 mg/kg;
+in der Kategorie 5
+
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
 
 JECFANr.
 
@@ -4662,23 +5069,437 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+höchstens
+10 mg/kg;
+in der Kategorie 6
+höchstens
+5 mg/kg;
+in den Kategorien 7, 8
+und 12
+höchstens
+2 mg/kg;
+in der Kategorie 14.1
+höchstens
+3 mg/kg;
+in der Kategorie 15
+höchstens
+1 mg/kg;
+in der Kategorie 16
+höchstens
+2 mg/kg
+05.128 Oct-5(cis)-enal
+
+41547-22-2
+
+05.129 2-Methoxybenzaldehyd
+05.134 2-Methyl-3-tolylpropionaldehyd (gemischt o-, m-, p-)
+05.137 Dec-4(cis)-enal
+
+135-02-4
+
+50
+
+21662-09-9
+
+323
+
+Mindestens 85 %; sekundäre Komponente
+10–15 % trans-5-Octenal
+10350
+587
+
+Mindestens 95 % (Summe der Isomere
+p- 80 %; o- 10 %; m- 5 %)
+Mindestens 90 %; sekundäre Komponente
+mindestens 5 % trans-Isomer
+
+JECFA
+EFSA
+CoE
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+05.139 Dec-9-enal
+05.140 Deca-2(trans),4(trans)-dienal
+
+51
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+39770-05-3
+25152-84-5
+
+1286
+1190
+
+2120
+
+in der Kate- *
+gorie 1
+höchstens
+1,5 mg/kg;
+in der Kategorie 2
+höchstens
+5 mg/kg;
+in der Kategorie 3
+höchstens
+1,5 mg/kg;
+in den Kategorien 4.2, 5,
+und 10
+höchstens
+5 mg/kg; (mit
+Ausnahme
+von Kategorie 5.3:
+höchstens
+10 mg/kg;)
+in der Kategorie 8
+höchstens
+10 mg/kg;
+in der Kategorie 9
+höchstens
+3 mg/kg;
+in der Kate-
+
+Mindestens 89 %; sekundäre Komponenten 3–4 % Mischung aus (cis-cis)-, (cistrans)- und (trans-cis)-2,4-Decadienalen;
+3–4 % Aceton und Isopropanolspur
+
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+05.141 Deca-2,4,7-trienal
+
+51325-37-2
+
+05.142 3,4-Dihydroxybenzaldehyd
+
+139-85-5
+
+52
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+gorie 10
+höchstens
+1 mg/kg;
+in der Kategorie 11
+höchstens
+7,5 mg/kg;
+in der Kategorie 12
+höchstens
+10 mg/kg;
+in den Kategorien 14.1
+und 14.2
+höchstens
+1 mg/kg;
+in der Kategorie 15
+höchstens
+20 mg/kg;
+in der Kategorie 16
+höchstens
+1,5 mg/kg
+in den Kategorien 1–3,
+4.2, 5–12,
+14.1, 14.2,
+15 und 16
+höchstens
+1 mg/kg
+
+1786
+
+10328
+
+*
+
+EFSA
+
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+05.143 2,5-Dimethyl-2-vinylhex-4-enal
+05.144 Dodec-2(trans)-enal
+05.147
+05.148
+05.149
+05.150
+05.152
+05.153
+05.154
+05.155
+05.156
+05.157
+05.158
+05.159
+05.160
+05.164
+05.166
+05.167
+05.169
+05.170
+
+53
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+56134-05-5
+20407-84-5
+
+2-Ethylhexanal
+123-05-7
+Farnesal
+19317-11-4
+Glutaraldehyd
+111-30-8
+Hept-2(trans)-enal
+18829-55-5
+Hexadecanal
+629-80-1
+4-Hydroxy-3,5-dimethoxybenzaldehyd
+134-96-3
+(E)-4-Hydroxy-3,54206-58-0
+dimethoxyzimtaldehyd
+4-Hydroxy-3-methoxyzimtaldehyd
+458-36-6
+(Isomerenmischung)
+3-(4-Hydroxy-3-methoxyphenyl)propanal 80638-48-8
+Isocyclocitral
+1335-66-6
+3-Methoxybenzaldehyd
+591-31-1
+p-Methoxyphenylacetaldehyd
+5703-26-4
+2-Methyldecanal
+19009-56-4
+2-Methylhexanal
+925-54-2
+4-Methylpentanal
+1119-16-0
+12-Methyltetradecanal
+75853-50-8
+12-Methyltridecanal
+75853-49-5
+Neral
+106-26-3
+
+Mindestens 93 %; sekundäre Komponente
+2–3 % 2-Dodecensäure
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+10331
+1228
+1360
+1878
+
+730
+10336
+10340
+10341
+
+*
+
+10342
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+10351
+
 10369
 1229
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+05.171 Non-2-enal
+
+2463-53-8
+
 1362
 
 733
 
-Mindestens 92 %; sekundäre Komponente
-3–4 % 2-Nonensäure
+05.172 Nona-2(trans),6(trans)-dienal
+05.173 Nona-2,4,6-trienal
+
+17587-33-6
+57018-53-8
 
 1187
 1785
-1619
+
+54
+
+Chemische Bezeichnung
+
+Mindestens 92 %; sekundäre Komponente
+3–4 % 2-Nonensäure
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
 *
+
+EFSA
+
 *
-*
-*
+in der Kate- *
+gorie 1
+höchstens
+15 mg/kg;
+in der Kategorie 2
+höchstens
+10 mg/kg;
+in den Kategorien 3 und
+4.2 höchstens
+15 mg/kg;
+in der Kategorie 5
+höchstens
+20 mg/kg;
+in der Kategorie 6
+höchstens
+10 mg/kg;
+in der Kategorie 7
+höchstens
+25 mg/kg;
+in der Kategorie 8
+höchstens
+5 mg/kg;
+
+EFSA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+in der Kategorie 9
+höchstens
+5 mg/kg;
+in der Kategorie 12
+höchstens
+25 mg/kg;
+in der Kategorie 14.1
+höchstens
+10 mg/kg;
+in den Kategorien 15 und
+16 höchstens
+15 mg/kg
+05.174
+05.175
+05.179
+05.182
+
+Pent-4-enal
+2-Phenylpent-2-enal
+(E)-Tetradec-2-enal
+2,6,6-Trimethylcyclohex-2-en-1carboxaldehyd
+05.183 4-(2,6,6-Trimethylcyclohexenyl)-2methylbutanal
+05.184 Undec-2(trans)-enal
+05.186 2,4-Octadienal
+
+55
+
+2100-17-6
+3491-63-2
+51534-36-2
+432-24-6
+
+1619
 *
 *
 
@@ -4687,23 +5508,72 @@ Mindestens 92 %; sekundäre Komponente
 73398-85-3
 53448-07-0
 5577-44-6
-141-27-5
-505-57-7
-2548-87-0
 
 EFSA
 EFSA
 EFSA
 EFSA
 EFSA
+
+11805
+
+*
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+in den Kate- 05.18 2,4gorien 1 und 6
+Octadienal
+3 höchstens
+1 mg/kg;
+in der Kate-
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+gorie 5
+höchstens
+10 mg/kg;
+in der Kategorie 6
+höchstens
+5 mg/kg;
+in den Kategorien 7, 8
+und 12
+höchstens
+2 mg/kg;
+in der Kategorie 14.1
+höchstens
+3 mg/kg;
+in der Kategorie 15
+höchstens
+1 mg/kg;
+in der Kategorie 16
+höchstens
+2 mg/kg
+05.188 trans-3,7-Dimethylocta-2,6-dienal
+05.189 2-Hexenal
+
+141-27-5
+505-57-7
+
+05.190 trans-2-Octenal
+
+2548-87-0
+
+56
 
 Mindestens 92 %; sekundäre Komponente
 3–4 % 2-Hexensäure
@@ -4711,11 +5581,7 @@ Mindestens 92 %; sekundäre Komponenten 3–4 % 2-Octensäure und Ethyloctanoat
 
 *
 *
-*
-*
 
-EFSA
-EFSA
 EFSA
 EFSA
 
@@ -4725,7 +5591,7 @@ EFSA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
 
@@ -4745,94 +5611,114 @@ CAS-Nr.
 
 5910-87-2
 
-05.195 trans-2-Tridecenal
+57
 
-7069-41-2
-
-05.196 tr-2, tr-4-Undecadienal
-05.198 2-Methyl-4-(2,6,6-trimethyl-2cyclohexen-1-yl)-3-butenal
-05.203 9-Octadecenal
-05.208 Z-8-Tetradecenal
-05.211 6-Methyloctanal
-05.217 (Z)-5-Decenal
-05.218 16-Octadecenal
-05.219 3-Methylhexanal
-05.220 4Z-Dodecenal
-
-30361-29-6
-58102-02-6
+JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-Mindestens 92 %; sekundäre Komponente
-3–4 % 2-Decensäure
-Mindestens 80 % (Summe der cis- und
-trans-Isomere); sekundäre Komponente
-18–20 % trans-2-Hexenal
-Mindestens 89 %; sekundäre Komponenten mindestens 5 % 2,4-Nonadien-1-ol
-und 2-Nonen-1-ol und andere Isomere
-von 2,4-Nonadienal
-Mindestens 92 %; sekundäre Komponenten 2–5 % 2-Tridecensäure und 3–5 %
-cis-2-Tridecenal
-
 1271
-
-10385
-
-5090-41-5
-1641
-169054-69-7 1640
-30689-75-9
-21662-08-8
-56554-87-1
-19269-28-4
-21944-98-9 1636
-
-05.221 6,6'-Dihydroxy-5,5'-dimethoxy-biphenyl- 2092-49-1
-3,3'-dicarbaldehyd
-05.222 2-Phenyl-4-methyl-2-hexenal
-26643-92-5
-
-40
-
-JECFANr.
+732
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
 *
+Mindestens 92 %; sekundäre Komponente
+3–4 % 2-Decensäure
+Mindestens 80 % (Summe der cis- und
+trans-Isomere); sekundäre Komponente
+18–20 % trans-2-Hexenal
+Mindestens 89 %; sekundäre Komponen- in der Kate- *
+ten mindestens 5 % 2,4-Nonadien-1-ol
+gorie 1
+und 2-Nonen-1-ol und andere Isomere
+höchstens
+von 2,4-Nonadienal
+1,5 mg/kg;
+in der Kategorie 2
+höchstens
+5 mg/kg;
+in den Kategorien 3 und
+4.2 höchstens
+1 mg/kg;
+in der Kategorie 5
+höchstens
+5 mg/kg;
+in der Kategorie 6
+höchstens
+1 mg/kg;
+in den Kategorien 7–9
+höchstens
+5 mg/kg;
+in den Kategorien 10 und
 
 EFSA
 EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+11 höchstens
+1 mg/kg;
+in der Kategorie 12
+höchstens
+10 mg/kg;
+in den Kategorien 14.1
+und 14.2
+höchstens
+1 mg/kg;
+in der Kategorie 15
+höchstens
+5 mg/kg;
+in der Kategorie 16
+höchstens
+1 mg/kg
+05.195 trans-2-Tridecenal
+
+7069-41-2
+
+05.196 tr-2, tr-4-Undecadienal
+
+30361-29-6
+
+58
+
+Mindestens 92 %; sekundäre Komponenten 2–5 % 2-Tridecensäure und 3–5 %
+cis-2-Tridecenal
+10385
 
 *
 
 EFSA
 
-*
-
-EFSA
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-Mindestens 94 % (4Z)-Dodecenal; sekundäre Komponente 3–4 % Dodecanal
-
-1881
-
-EFSA
-*
+in der Kate- *
+gorie 1
+höchstens
+1 mg/kg;
+in der Kategorie 2
+höchstens
+5 mg/kg;
+in den Kategorien 3, 4.2,
 
 EFSA
 
@@ -4848,29 +5734,91 @@ CAS-Nr.
 
 JECFANr.
 
-05.223
-05.224
-05.225
-05.226
-06.001
-06.002
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
-4-Ethyloctanal
-(4E)-Hexenal
-6-Methylheptanal
-E-4-Undecenal
-1,1-Diethoxyethan
-5-Hydroxy-2-phenyl-1,3-dioxan
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
+5 und 6
+höchstens
+1 mg/kg; (mit
+Ausnahme
+von Kategorie 5.3:
+höchstens
+10 mg/kg;)
+in der Kategorie 7
+höchstens
+5 mg/kg;
+in den Kategorien 8 und
+9 höchstens
+3 mg/kg;
+in den Kategorien 10, 11,
+12, 14.1 und
+14.2 höchstens 1 mg/kg;
+in der Kategorie 15
+höchstens
+3 mg/kg;
+in der Kategorie 16
+höchstens
+1 mg/kg
+05.198 2-Methyl-4-(2,6,6-trimethyl-2cyclohexen-1-yl)-3-butenal
+05.203 9-Octadecenal
+
+59
+
+58102-02-6
+5090-41-5
+
+EFSA
+1641
+
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+05.208
+05.211
+05.217
+05.218
+05.219
+05.220
+
+Z-8-Tetradecenal
+6-Methyloctanal
+(Z)-5-Decenal
+16-Octadecenal
+3-Methylhexanal
+4Z-Dodecenal
+
+169054-69-7 1640
+30689-75-9
+21662-08-8
+56554-87-1
+19269-28-4
+21944-98-9 1636
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+26643-92-5
 58475-04-0
 25166-87-4
 63885-09-6
 68820-35-9
 105-57-7
 1708-40-3
-
-1819
-1622
 
 941
 838
@@ -4899,15 +5847,88 @@ E-4-Undecenal
 39
 
 06.006 1,1-Dimethoxy-2-phenylethan
-06.007 Phenylacetaldehydglycerylacetal
 
 101-48-4
-29895-73-6
 
 1003
-1004
 
 40
+
+60
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+Mindestens 94 % (4Z)-Dodecenal; sekundäre Komponente 3–4 % Dodecanal
+
+05.221 6,6'-Dihydroxy-5,5'-dimethoxy-biphenyl3,3'-dicarbaldehyd
+05.222 2-Phenyl-4-methyl-2-hexenal
+05.223 4-Ethyloctanal
+05.224 (4E)-Hexenal
+05.225 6-Methylheptanal
+05.226 E-4-Undecenal
+06.001 1,1-Diethoxyethan
+06.002 5-Hydroxy-2-phenyl-1,3-dioxan
+
+2092-49-1
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+1881
+
+EFSA
+*
+
+1819
+1622
+
+Mindestens 98 % (Summe von
+5-Hydroxy-2-phenyl-1,3-dioxan und
+2-Phenyl-4-hydroxymethyl-1,3-dioxalan)
+Mindestens 98 % (Summe von Isomeren
++ Hemiacetalen + Citral)
+Mindestens 98 % (Summe von Isomeren
++ Hemiacetalen + Citral)
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+06.007 Phenylacetaldehydglycerylacetal
+
+29895-73-6
+
+1004
+
 41
 
 06.008
@@ -4940,54 +5961,109 @@ Tolualdehydglycerylacetal
 45
 46
 
-06.013 alpha-Pentylzimtaldehyddimethylacetal
-06.014 Zimtaldehydethylenglycolacetal
+06.013
+06.014
+06.015
+06.016
+06.017
+06.019
+06.020
+06.021
+06.023
+06.024
+06.025
+06.027
+
+alpha-Pentylzimtaldehyddimethylacetal
+Zimtaldehydethylenglycolacetal
+1,1-Dimethoxyethan
+1-Phenylethoxy-1-propoxyethan
+(Diethoxymethyl)benzol
+1-Benzyloxy-1-(2-methoxyethoxy)ethan
+1,1-Diethoxydecan
+1,1-Diethoxyheptan
+1,1-Diethoxyhexan
+1,1-Diisobutoxy-2-phenylethan
+1,1-Diethoxynona-2,6-dien
+4,5-Dimethyl-2-benzyl-1,3-dioxolan
 
 91-87-2
 5660-60-6
+534-15-6
+7493-57-4
+774-48-1
+7492-39-9
+34764-02-8
+688-82-4
+3658-93-3
+68345-22-2
+67674-36-6
+5468-06-4
 
 681
 648
+940
+1000
+
+1006
+946
+1005
 
 47
 48
+510
+511
+517
+523
+531
+553
+557
+595
+660
+669
 
-41
+10032-05-0
 
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+947
 
-Mindestens 98 % (Summe von
-5-Hydroxy-2-phenyl-1,3-dioxan und
-2-Phenyl-4-hydroxymethyl-1,3-dioxalan)
-Mindestens 98 % (Summe von Isomeren
-+ Hemiacetalen + Citral)
-Mindestens 98 % (Summe von Isomeren
-+ Hemiacetalen + Citral)
-57 % 5-Hydroxymethyl-2-phenyl-1,3dioxolan; 38 % 5-Hydroxy-2-phenyl-1,3dioxan
+2015
 
-40 % 5-Hydroxydioxan;
-60 % 5-Hydroxymethyldioxalan
+06.028 1,1-Dimethoxyheptan
+
+61
+
+840
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+57 % 5-Hydroxymethyl-2-phenyl-1,3dioxolan; 38 % 5-Hydroxy-2-phenyl-1,3dioxan
+
 EFSA
 EFSA
 EFSA
 JECFA
 JECFA
+EFSA
+
+40 % 5-Hydroxydioxan;
+60 % 5-Hydroxymethyldioxalan
+
+*
+Mindestens 93 %; sekundäre Komponente
+2–3 % Butan-2,3-diol
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+SCF/CoE
+SCF/CoE
+SCF/CoE
+EFSA
 EFSA
 EFSA
 EFSA
@@ -5007,67 +6083,12 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-06.015
-06.016
-06.017
-06.019
-06.020
-06.021
-06.023
-06.024
-06.025
-06.027
-
-1,1-Dimethoxyethan
-1-Phenylethoxy-1-propoxyethan
-(Diethoxymethyl)benzol
-1-Benzyloxy-1-(2-methoxyethoxy)ethan
-1,1-Diethoxydecan
-1,1-Diethoxyheptan
-1,1-Diethoxyhexan
-1,1-Diisobutoxy-2-phenylethan
-1,1-Diethoxynona-2,6-dien
-4,5-Dimethyl-2-benzyl-1,3-dioxolan
-
-534-15-6
-7493-57-4
-774-48-1
-7492-39-9
-34764-02-8
-688-82-4
-3658-93-3
-68345-22-2
-67674-36-6
-5468-06-4
-
-940
-1000
-
-1006
-946
-1005
-
-510
-511
-517
-523
-531
-553
-557
-595
-660
-669
-
-06.028 1,1-Dimethoxyheptan
 06.029 Heptanalglycerylacetal (gemischte 1,2und 1,3-Acetale)
 
-10032-05-0
 72854-42-3
 
-947
 912
 
-2015
 2016
 
 06.030
@@ -5078,6 +6099,14 @@ sofern nicht anders angegeben
 06.035
 06.036
 06.037
+06.038
+06.039
+06.040
+06.041
+06.042
+06.043
+06.044
+06.045
 
 90-87-9
 1468
@@ -5089,6 +6118,10 @@ sofern nicht anders angegeben
 10444-50-5
 64577-91-9 1001
 1192738-48-9 949
+5436-21-5
+593
+67715-79-1 927
+67715-82-6 913
 
 2017
 2135
@@ -5098,8 +6131,7 @@ sofern nicht anders angegeben
 2343
 10007
 10011
-
-42
+10029
 
 1,1-Dimethoxy-2-phenylpropan
 1,1-Diethoxyhex-2-en
@@ -5109,66 +6141,6 @@ sofern nicht anders angegeben
 Citralpropylenglycolacetal
 1-Butoxy-1-(2-phenylethoxy)ethan
 1,1-diethoxyhept-4-en (cis und trans)
-
-840
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-Mindestens 93 %; sekundäre Komponente
-2–3 % Butan-2,3-diol
-
-EFSA
-EFSA
-EFSA
-EFSA
-SCF/CoE
-SCF/CoE
-SCF/CoE
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-Mischung aus Acetalen (56–58 % Dioxolan; 37–39 % Dioxan) und 1–2 % Heptanal im Ausgangszustand
-*
-
-EFSA
-EFSA
-EFSA
-SCF/CoE
-SCF/CoE
-SCF/CoE
-EFSA
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-06.038
-06.039
-06.040
-06.041
-06.042
-06.043
-06.044
-06.045
-
 4,4-Dimethoxybutan-2-on
 1,2-Di((1'-ethoxy)-ethoxy)propan
 1,2,3-Tris([1'-ethoxy]-ethoxy)propan
@@ -5177,45 +6149,11 @@ sofern nicht anders angegeben
 1-Isoamyloxy-1-ethoxypropan
 1-Isobutoxy-1-ethoxypropan
 1-Isobutoxy-1-isopentyloxy-2methylpropan
-1-Isobutoxy-1-isopentyloxy-3methylbutan
-1-Isopentyloxy-1-propoxyethan
-1-Isopentyloxy-1-propoxypropan
-1-Butoxy-1-(2-methylbutoxy)ethan
-1-Butoxy-1-ethoxyethan
-1,1-Di-(2-methylbutoxy)ethan
-1,1-Diisobutoxy-2-methylpropan
-1,1-Diisobutoxyethan
-1,1-Diisobutoxypentan
-1,1-Di-isopentyloxyethan
-1,1-Diethoxy-2-methylbutan
-1,1-Diethoxy-2-methylpropan
-1,1-Diethoxy-3-methylbutan
+06.046 1-Isobutoxy-1-isopentyloxy-3methylbutan
+06.047 1-Isopentyloxy-1-propoxyethan
+06.048 1-Isopentyloxy-1-propoxypropan
 
-5436-21-5
-67715-79-1
-67715-82-6
-
-593
-927
-913
-
-10029
-
-06.046
-06.047
-06.048
-06.049
-06.050
-06.051
-06.052
-06.053
-06.054
-06.055
-06.057
-06.058
-06.059
-
-43
+62
 
 85136-40-9
 238757-30-7
@@ -5223,21 +6161,14 @@ sofern nicht anders angegeben
 
 238757-63-6
 238757-65-8
-77249-20-8
-57006-87-8
-13535-43-8
-13262-24-3
-5669-09-0
-13262-27-6
-13002-09-0 1729
-3658-94-4
-1741-41-9
-3842-03-3
-1730
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
+
+Mischung aus Acetalen (56–58 % Dioxolan; 37–39 % Dioxan) und 1–2 % Heptanal im Ausgangszustand
+
+EFSA
 
 11930
 10055
@@ -5246,6 +6177,14 @@ der Verwendung der
 10058
 10061
 
+EFSA
+EFSA
+EFSA
+SCF/CoE
+SCF/CoE
+SCF/CoE
+EFSA
+EFSA
 JECFA
 EFSA
 EFSA
@@ -5264,29 +6203,12 @@ EFSA
 
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 
-10003
-10025
-10023
-10026
-10028
-10013
-10015
-10014
+*
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
 
@@ -5294,6 +6216,16 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+06.049
+06.050
+06.051
+06.052
+06.053
+06.054
+06.055
+06.057
+06.058
+06.059
 06.061
 06.062
 06.063
@@ -5306,17 +6238,17 @@ CAS-Nr.
 06.071
 06.072
 06.073
-06.074
-06.075
-06.076
-06.077
-06.078
-06.079
-06.080
-06.081
-06.082
-06.083
 
+1-Butoxy-1-(2-methylbutoxy)ethan
+1-Butoxy-1-ethoxyethan
+1,1-Di-(2-methylbutoxy)ethan
+1,1-Diisobutoxy-2-methylpropan
+1,1-Diisobutoxyethan
+1,1-Diisobutoxypentan
+1,1-Di-isopentyloxyethan
+1,1-Diethoxy-2-methylbutan
+1,1-Diethoxy-2-methylpropan
+1,1-Diethoxy-3-methylbutan
 1,1-Diethoxybutan
 1,1-Diethoxydodecan
 (Z)-1,1-Diethoxyhex-3-en
@@ -5329,17 +6261,17 @@ Diethoxymethan
 1,1-Dihexyloxyethan
 1,1-Dimethoxyhex-2(trans)-en
 1,1-Dimethoxyhexan
-Dimethoxymethan
-1,1-Dimethoxypentan
-1,1-Dimethoxypropan
-2,4-Dimethyl-1,3-dioxolan
-1,1-Diphenethoxyethan
-1-Ethoxy-1-(2-methylbutoxy)ethan
-1-Ethoxy-1-(2-phenylethoxy)ethan
-(Z)-1-Ethoxy-1-(3-hexenyloxy)ethan
-1-Ethoxy-1-hexyloxyethan
-1-Ethoxy-1-isopentyloxyethan
 
+77249-20-8
+57006-87-8
+13535-43-8
+13262-24-3
+5669-09-0
+13262-27-6
+13002-09-0
+3658-94-4
+1741-41-9
+3842-03-3
 3658-95-5
 53405-98-4
 73545-18-3
@@ -5352,18 +6284,8 @@ Dimethoxymethan
 5405-58-3
 18318-83-7
 1599-47-9
-109-87-5
-26450-58-8
-4744-10-9
-3390-12-3
-122-71-4
-13602-09-0
-2556-10-7
-28069-74-1
-54484-73-0
-13442-90-5
 
-44
+63
 
 JECFANr.
 
@@ -5374,6 +6296,19 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+10003
+
+1729
+
+1730
+
+10025
+10023
+10026
+10028
+10013
+10015
+10014
 10009
 
 10012
@@ -5384,6 +6319,116 @@ der Verwendung der
 1728
 
 *
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+06.074
+06.075
+06.076
+06.077
+06.078
+06.079
+06.080
+06.081
+06.082
+06.083
+06.084
+06.085
+06.086
+06.087
+06.088
+06.089
+06.090
+06.091
+06.092
+06.094
+06.095
+06.096
+
+Dimethoxymethan
+1,1-Dimethoxypentan
+1,1-Dimethoxypropan
+2,4-Dimethyl-1,3-dioxolan
+1,1-Diphenethoxyethan
+1-Ethoxy-1-(2-methylbutoxy)ethan
+1-Ethoxy-1-(2-phenylethoxy)ethan
+(Z)-1-Ethoxy-1-(3-hexenyloxy)ethan
+1-Ethoxy-1-hexyloxyethan
+1-Ethoxy-1-isopentyloxyethan
+1-Ethoxy-1-methoxyethan
+1-Ethoxy-1-pentyloxyethan
+1-Ethoxy-1-propoxyethan
+Ethyl-2,4-dimethyl-1,3-dioxolan-2-acetat
+2-Ethyl-4-methyl-1,3-dioxolan
+2-Hexyl-4,5-dimethyl-1,3-dioxolan
+4-Hydroxymethyl-2-methyl-1,3-dioxolan
+1-Isobutoxy-1-ethoxyethan
+1-Isobutoxy-1-isopentyloxyethan
+4-Methyl-2-pentyl-1,3-dioxolan
+4-Methyl-2-propyl-1,3-dioxolan
+Triethoxymethan
+
+109-87-5
+26450-58-8
+4744-10-9
+3390-12-3
+122-71-4
+13602-09-0
+2556-10-7
+28069-74-1
+54484-73-0
+13442-90-5
+10471-14-4
+13442-89-2
+20680-10-8
+6290-17-1
+4359-46-0
+6454-22-4
+3773-93-1
+6986-51-2
+75048-15-6
+1599-49-1
+4352-99-2
+122-51-0
+
+64
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
 10031
 
 1711
@@ -5395,6 +6440,20 @@ der Verwendung der
 10034
 11948
 10037
+10039
+10046
+10050
+
+1715
+1712
+10054
+10059
+928
+10903
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
 EFSA
 EFSA
@@ -5425,22 +6484,6 @@ Aromenverordnung
 
 FL-Nr.
 
-Chemische Bezeichnung
-
-CAS-Nr.
-
-06.084
-06.085
-06.086
-06.087
-06.088
-06.089
-06.090
-06.091
-06.092
-06.094
-06.095
-06.096
 06.097
 06.098
 06.100
@@ -5451,117 +6494,6 @@ CAS-Nr.
 06.107
 06.109
 06.111
-
-1-Ethoxy-1-methoxyethan
-1-Ethoxy-1-pentyloxyethan
-1-Ethoxy-1-propoxyethan
-Ethyl-2,4-dimethyl-1,3-dioxolan-2-acetat
-2-Ethyl-4-methyl-1,3-dioxolan
-2-Hexyl-4,5-dimethyl-1,3-dioxolan
-4-Hydroxymethyl-2-methyl-1,3-dioxolan
-1-Isobutoxy-1-ethoxyethan
-1-Isobutoxy-1-isopentyloxyethan
-4-Methyl-2-pentyl-1,3-dioxolan
-4-Methyl-2-propyl-1,3-dioxolan
-Triethoxymethan
-1,1,3-Triethoxypropan
-2,2,4-Trimethyl-1,3-dioxolan
-1,1-Dipentyloxyethan
-2-Hexyl-5-hydroxy-1,3-dioxan
-Vanillinpropylenglycolacetal
-3-Methyl-1,1-diisopentyloxybutan
-2-Methyl-1,1-diisopentyloxypropan
-1-(2-Methylbutoxy)-1-isopentyloxyethan
-8,8-Diethoxy-2,6-dimethyloct-2-en
-1-Ethoxy-1-methoxypropan
-
-10471-14-4
-13442-89-2
-20680-10-8
-6290-17-1
-4359-46-0
-6454-22-4
-3773-93-1
-6986-51-2
-75048-15-6
-1599-49-1
-4352-99-2
-122-51-0
-7789-92-6
-1193-11-9
-13002-08-9
-1708-36-7
-68527-74-2
-13285-51-3
-13112-63-5
-13548-84-0
-71662-17-4
-127248-84-4
-
-45
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-10039
-10046
-10050
-1715
-1712
-10054
-10059
-928
-
-929
-
-10903
-10075
-11423
-10032
-2016
-
-1882
-10070
-10071
-10068
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
 06.114
 06.115
 06.120
@@ -5573,6 +6505,29 @@ Chemische Bezeichnung
 06.130
 06.131
 
+Chemische Bezeichnung
+
+CAS-Nr.
+
+1,1,3-Triethoxypropan
+7789-92-6
+2,2,4-Trimethyl-1,3-dioxolan
+1193-11-9
+1,1-Dipentyloxyethan
+13002-08-9
+2-Hexyl-5-hydroxy-1,3-dioxan
+1708-36-7
+Vanillinpropylenglycolacetal
+68527-74-2
+3-Methyl-1,1-diisopentyloxybutan
+13285-51-3
+2-Methyl-1,1-diisopentyloxypropan
+13112-63-5
+1-(2-Methylbutoxy)-1-isopentyloxyethan 13548-84-0
+8,8-Diethoxy-2,6-dimethyloct-2-en
+71662-17-4
+1-Ethoxy-1-methoxypropan
+127248-84-4
 1-Hexyloxy-1-isopentyloxyethan
 233665-90-2
 1-Isopentyloxy-1-pentyloxyethan
@@ -5592,61 +6547,27 @@ DL-Menthon-1,2-glycerolketal
 238757-42-1
 1-Ethoxy-1-(3-methylbutoxy)-3238757-35-2
 methylbutan
-Vanillinbutan-2,3-diolacetal (Stereoiso- 63253-24-7
+06.132 Vanillinbutan-2,3-diolacetal (Stereoiso- 63253-24-7
 merengemisch)
-l-Menthon-1,2-glycerolketal
-563187-91-7
-2-Isobutyl-4-methyl-1,3-dioxolan
-18433-93-7
-6-Isopropyl-3,9-dimethyl-1,4831213-72-0
-dioxyspiro[4.5]decan-2-on
 
-06.132
-06.133
-06.135
-06.136
-
-06.137
-07.001
-07.002
-07.003
-07.004
-
-46
-
-Acetaldehydethylisopropylacetal
-2-Oxopropanal
-Heptan-2-on
-Heptan-3-on
-Acetophenon
-
-CAS-Nr.
-
-25334-93-4
-78-98-8
-110-43-0
-106-35-4
-98-86-2
+65
 
 JECFANr.
+
+929
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
+10075
+11423
+10032
+2016
 
-EFSA
-EFSA
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+1882
+10070
+10071
+10068
 
 446
 10004
@@ -5658,204 +6579,27 @@ EFSA
 10042
 960
 
-EFSA
-
-445
-1732
-1859
-
-JECFA
-EFSA
-EFSA
-
-937
-283
-285
-806
-
-Summe von Isomeren 98 % mit mindestens 60–70 % (3S,5R,6S,9R)-6-Isopropyl3,9-dimethyl-1,4-dioxyspiro[4,5]decan2-on
-105
-136
-137
-138
-
-EFSA
-EFSA
-JECFA
-JECFA
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-07.005
-07.007
-07.008
-07.009
-
-Vanillylaceton
-alpha-Ionon
-beta-Ionon
-Methyl-alpha-Ionon
-
-122-48-5
-127-41-3
-14901-07-6
-7779-30-8
-
-730
-388
-389
-398
-
-139
-141
-142
-143
-
-07.010 Methyl-beta-ionon
-
-127-43-5
-
-399
-
-144
-
-07.011 4-(2,5,6,6-Tetramethyl-2-cyclohexenyl)3-buten-2-on
-07.012 Carvon
-07.013 Methyl-2-naphthylketon
-07.014 Maltol
-07.015 6-Methylhept-5-en-2-on
-07.016 Undecan-2-on
-07.017 4-Methylpentan-2-on
-07.018 Hexan-2,3-dion
-
-79-69-6
-
-403
-
-145
-
-99-49-0
-93-08-3
-118-71-8
-110-93-0
-112-12-9
-108-10-1
-3848-24-6
-
-380
-811
-1480
-1120
-296
-301
-412
-
-146
-147
-148
-149
-150
-151
-152
-
-07.019
-07.020
-07.021
-07.022
-07.023
-07.024
-07.025
-
-111-13-7
-821-55-6
-7493-59-6
-122-00-9
-89-74-7
-122-57-6
-5349-62-2
-
-288
-292
-417
-807
-809
-820
-828
-
-153
-154
-155
-156
-157
-158
-159
-
-47
-
-Octan-2-on
-Nonan-2-on
-Undeca-2,3-dion
-4-Methylacetophenon
-2,4-Dimethylacetophenon
-4-Phenylbut-3-en-2-on
-4-Methyl-1-phenylpentan-2-on
-
-Mindestens 90 %; sekundäre Komponente
-5–6 % Methyl-beta-Ionon
-Mindestens 88 %; sekundäre Komponente
-7–10 % alpha- und beta-Isomethylionon
-
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-*
-*
-*
-
 EFSA
-JECFA/EFSA
-JECFA/EFSA
-JECFA/EFSA
-
-*
-
-JECFA/EFSA
-
-*
-
-JECFA/EFSA
-
-*
-
-Mindestens 93 %; sekundäre Komponenten 2–3 % Hexandione
-
-*
-
-SCF/CoE
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
 JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -5876,154 +6620,139 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-07.026
-07.027
-07.028
-07.029
-07.030
-07.031
-07.032
-07.033
-07.034
-07.035
+06.133 l-Menthon-1,2-glycerolketal
+06.135 2-Isobutyl-4-methyl-1,3-dioxolan
+06.136 6-Isopropyl-3,9-dimethyl-1,4dioxyspiro[4.5]decan-2-on
 
-7774-79-0
-1901-26-4
-119-53-9
-104-20-1
-104-27-8
-55418-52-5
-119-61-9
-11050-62-7
-17373-89-6
-17369-60-7
+563187-91-7 445
+18433-93-7 1732
+831213-72-0 1859
 
-817
-821
-836
-818
-826
+06.137
+07.001
+07.002
+07.003
+07.004
+07.005
+07.007
+07.008
+07.009
 
-160
-161
-162
-163
-164
-165
-166
-167
+25334-93-4
+78-98-8
+110-43-0
+106-35-4
+98-86-2
+122-48-5
+127-41-3
+14901-07-6
+7779-30-8
 
-07.036
-07.038
-07.040
-07.041
+937
+283
+285
+806
+730
+388
+389
+398
 
-4-(p-Tolyl)butan-2-on
-3-Methyl-4-phenylbut-3-en-2-on
-Benzoin
-4-(4-Methoxyphenyl)butan-2-on
-1-(4-Methoxyphenyl)pent-1-en-3-on
-Piperonylaceton
-Benzophenon
-Isojasmon
-2-Hexylidencyclopentan-1-on
-Tetramethylethylcyclohexenon (Isomerengemisch)
-alpha-Isomethylionon
-4-Methoxyacetophenon
-1-Phenylpropan-1-on
-beta-Isomethylionon
+105
+136
+137
+138
+139
+141
+142
+143
 
-127-51-5
-100-06-1
-93-55-0
-79-89-0
+07.010 Methyl-beta-ionon
 
-404
-810
-824
+127-43-5
 
-07.042
-07.044
-07.045
-07.046
-07.047
-07.048
+399
 
-4-Isopropylacetophenon
-Pent-3-en-2-on
-2,2,6-Trimethylcyclohexanon
-Vanillylidenaceton
-Ethylmaltol
-4-Hexen-3-on
+144
 
-645-13-6
-625-33-2
-2408-37-9
-1080-12-2
-4940-11-8
-2497-21-4
+07.011 4-(2,5,6,6-Tetramethyl-2-cyclohexenyl)3-buten-2-on
+07.012 Carvon
+07.013 Methyl-2-naphthylketon
+07.014 Maltol
+07.015 6-Methylhept-5-en-2-on
 
-808
-1124
-1108
-732
-1481
-1125
+79-69-6
 
-48
+403
 
-831
-1115
-1106
-1111
+145
+
+99-49-0
+93-08-3
+118-71-8
+110-93-0
+
+380
+811
+1480
+1120
+
+146
+147
+148
+149
+
+66
+
+Acetaldehydethylisopropylacetal
+2-Oxopropanal
+Heptan-2-on
+Heptan-3-on
+Acetophenon
+Vanillylaceton
+alpha-Ionon
+beta-Ionon
+Methyl-alpha-Ionon
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-*
-
-*
-
-*
-
-168
-169
-570
-599
-650
-651
-666
-686
-691
-692
-718
-
-*
-
-Gemisch, E/Z-Isomere (50–70 % (E) und
-30–50 % (Z))
-*
-*
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-SCF/CoE
-EFSA
-EFSA
-EFSA
-EFSA
 JECFA
 EFSA
 EFSA
+
+Summe von Isomeren 98 % mit mindestens 60–70 % (3S,5R,6S,9R)-6-Isopropyl3,9-dimethyl-1,4-dioxyspiro[4,5]decan2-on
+
+Mindestens 90 %; sekundäre Komponente
+5–6 % Methyl-beta-Ionon
+Mindestens 88 %; sekundäre Komponente
+7–10 % alpha- und beta-Isomethylionon
+
+*
+*
+*
+
 EFSA
 EFSA
+JECFA
+JECFA
 EFSA
 EFSA
+JECFA/EFSA
+JECFA/EFSA
+JECFA/EFSA
+
+*
+
+JECFA/EFSA
+
+*
+
+JECFA/EFSA
+
+*
+
+SCF/CoE
 EFSA
 EFSA
 EFSA
@@ -6043,20 +6772,217 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-07.049 1-(4-Methoxyphenyl)-4-methylpent-1en-3-on
-07.050 Aceton
-07.051 3-Hydroxybutan-2-on
-07.052 Diacetyl
-07.053 Butan-2-on
-07.054 Pentan-2-on
-07.055 4-(p-Hydroxyphenyl)butan-2-on
-07.056 3-Methylcyclopentan-1,2-dion
-07.057 3-Ethylcyclopentan-1,2-dion
+07.016 Undecan-2-on
+07.017 4-Methylpentan-2-on
+07.018 Hexan-2,3-dion
 
+112-12-9
+108-10-1
+3848-24-6
+
+296
+301
+412
+
+150
+151
+152
+
+07.019
+07.020
+07.021
+07.022
+07.023
+07.024
+07.025
+07.026
+07.027
+07.028
+07.029
+07.030
+07.031
+07.032
+07.033
+07.034
+07.035
+
+111-13-7
+821-55-6
+7493-59-6
+122-00-9
+89-74-7
+122-57-6
+5349-62-2
+7774-79-0
+1901-26-4
+119-53-9
+104-20-1
+104-27-8
+55418-52-5
+119-61-9
+11050-62-7
+17373-89-6
+17369-60-7
+
+288
+292
+417
+807
+809
+820
+828
+817
+821
+836
+818
+826
+
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+
+127-51-5
+
+404
+
+Octan-2-on
+Nonan-2-on
+Undeca-2,3-dion
+4-Methylacetophenon
+2,4-Dimethylacetophenon
+4-Phenylbut-3-en-2-on
+4-Methyl-1-phenylpentan-2-on
+4-(p-Tolyl)butan-2-on
+3-Methyl-4-phenylbut-3-en-2-on
+Benzoin
+4-(4-Methoxyphenyl)butan-2-on
+1-(4-Methoxyphenyl)pent-1-en-3-on
+Piperonylaceton
+Benzophenon
+Isojasmon
+2-Hexylidencyclopentan-1-on
+Tetramethylethylcyclohexenon (Isomerengemisch)
+07.036 alpha-Isomethylionon
+
+67
+
+831
+1115
+1106
+1111
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+JECFA
+JECFA
+JECFA
+
+Mindestens 93 %; sekundäre Komponenten 2–3 % Hexandione
+
+*
+
+*
+
+*
+
+*
+
+168
+169
+
+*
+
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+SCF/CoE
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+07.038 4-Methoxyacetophenon
+07.040 1-Phenylpropan-1-on
+07.041 beta-Isomethylionon
+
+100-06-1
+93-55-0
+79-89-0
+
+810
+824
+
+570
+599
+650
+
+07.042
+07.044
+07.045
+07.046
+07.047
+07.048
+07.049
+
+645-13-6
+625-33-2
+2408-37-9
+1080-12-2
+4940-11-8
+2497-21-4
 103-13-9
 
+808
+1124
+1108
+732
+1481
+1125
 829
 
+651
+666
+686
+691
+692
+718
 719
 
 67-64-1
@@ -6086,70 +7012,66 @@ sofern nicht anders angegeben
 758
 759
 
-07.058 Heptan-4-on
-07.059 p-Menthan-3-on
-07.060 Pentan-2,3-dion
-
 123-19-3
 10458-14-7
-600-14-6
 
 287
 
 2034
 
-410
+07.050
+07.051
+07.052
+07.053
+07.054
+07.055
+07.056
+07.057
 
-2039
+Chemische Bezeichnung
 
-07.061
-07.062
-07.063
-07.064
-07.065
-07.067
-07.069
+4-Isopropylacetophenon
+Pent-3-en-2-on
+2,2,6-Trimethylcyclohexanon
+Vanillylidenaceton
+Ethylmaltol
+4-Hexen-3-on
+1-(4-Methoxyphenyl)-4-methylpent-1en-3-on
+Aceton
+3-Hydroxybutan-2-on
+Diacetyl
+Butan-2-on
+Pentan-2-on
+4-(p-Hydroxyphenyl)butan-2-on
+3-Methylcyclopentan-1,2-dion
+3-Ethylcyclopentan-1,2-dion
 
-79-78-7
-106-68-3
-7493-58-5
-96-04-8
-496-77-5
-29606-79-9
-4433-36-7
+07.058 Heptan-4-on
+07.059 p-Menthan-3-on
 
-401
-290
-411
-415
-416
-754
-1121
-
-2040
-2042
-2043
-2044
-2045
-2051
-2053
-
-49
-
-Allyl-alpha-ionon
-Octan-3-on
-4-Methylpentan-2,3-dion
-Heptan-2,3-dion
-5-Hydroxyoctan-4-on
-2R,5S-Isopulegon
-Tetrahydropseudoionon
+68
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+EFSA
+EFSA
+EFSA
+
+Gemisch, E/Z-Isomere (50–70 % (E) und
+30–50 % (Z))
+*
+*
+*
 *
 
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 JECFA
 JECFA
@@ -6164,6 +7086,140 @@ Mindestens 90 %; sekundäre Komponente
 5–10 % 3-Ethylcyclopentan-1,2-dion
 (Enolform)
 *
+
+JECFA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+07.060 Pentan-2,3-dion
+
+600-14-6
+
+410
+
+2039
+
+07.061
+07.062
+07.063
+07.064
+07.065
+07.067
+07.069
+07.070
+07.071
+07.072
+07.075
+07.076
+07.077
+07.078
+07.079
+07.080
+07.081
+07.082
+07.083
+
+79-78-7
+106-68-3
+7493-58-5
+96-04-8
+496-77-5
+29606-79-9
+4433-36-7
+7492-37-7
+5455-24-3
+624-42-0
+13494-06-9
+13494-07-0
+4437-51-8
+491-07-6
+579-07-7
+3008-43-3
+4312-99-6
+4643-27-0
+23726-92-3
+
+401
+290
+411
+415
+416
+754
+1121
+830
+
+2040
+2042
+2043
+2044
+2045
+2051
+2053
+2140
+2141
+2143
+2234
+2235
+2255
+2259
+2275
+2311
+2312
+2313
+2340
+
+69
+
+Chemische Bezeichnung
+
+Allyl-alpha-ionon
+Octan-3-on
+4-Methylpentan-2,3-dion
+Heptan-2,3-dion
+5-Hydroxyoctan-4-on
+2R,5S-Isopulegon
+Tetrahydropseudoionon
+3-Benzylheptan-4-on
+Octan-4,5-dion
+6-Methylheptan-3-on
+3,4-Dimethylcyclopentan-1,2-dion
+3,5-Dimethylcyclopentan-1,2-dion
+Hexan-3,4-dion
+d,l-Isomenthon
+1-Phenylpropan-1,2-dion
+3-Methylcyclohexan-1,2-dion
+Oct-1-en-3-on
+Oct-2-en-4-on
+beta-Damascon
+
+420
+421
+413
+430
+833
+425
+1148
+1129
+384
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+JECFA
+
 Mindestens 93 %; sekundäre Komponente
 2–3 % 2,5-Diethylcyclohexadien-1,4-dion
 (Dimer von 2,3-Pentadion)
@@ -6171,9 +7227,13 @@ Mindestens 93 %; sekundäre Komponente
 
 *
 
-JECFA
-EFSA
-JECFA
+Mindestens 90 %; sekundäre Komponente
+5–8 % alpha- und delta-Damascon
+
+*
+*
+*
+
 JECFA/EFSA
 JECFA
 JECFA
@@ -6181,6 +7241,18 @@ JECFA
 JECFA
 EFSA
 EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+EFSA
+EFSA
+JECFA/EFSA
 
 817.022.41
 
@@ -6196,70 +7268,6 @@ JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
-
-07.070
-07.071
-07.072
-07.075
-07.076
-07.077
-07.078
-07.079
-07.080
-07.081
-07.082
-07.083
-
-3-Benzylheptan-4-on
-Octan-4,5-dion
-6-Methylheptan-3-on
-3,4-Dimethylcyclopentan-1,2-dion
-3,5-Dimethylcyclopentan-1,2-dion
-Hexan-3,4-dion
-d,l-Isomenthon
-1-Phenylpropan-1,2-dion
-3-Methylcyclohexan-1,2-dion
-Oct-1-en-3-on
-Oct-2-en-4-on
-beta-Damascon
-
-7492-37-7
-5455-24-3
-624-42-0
-13494-06-9
-13494-07-0
-4437-51-8
-491-07-6
-579-07-7
-3008-43-3
-4312-99-6
-4643-27-0
-23726-92-3
-
-830
-
-420
-421
-413
-430
-833
-425
-1148
-1129
-384
-
-2140
-2141
-2143
-2234
-2235
-2255
-2259
-2275
-2311
-2312
-2313
-2340
 
 07.084
 07.086
@@ -6290,94 +7298,27 @@ Nootkaton
 11852
 11164
 
-07.090
-07.091
-07.092
-07.093
-
 1-Hydroxybutan-2-on
 gamma-Ionon
 p-Menthan-2-on
 5-Methylhexan-2,3-dion
+3-Methyl-2-(pent-2(cis)-enyl)cyclopent2-en-1-on
+07.095 2-(sec-Butyl)cyclohexanon
 
 5077-67-8
 79-76-5
 499-70-7
 13706-86-0
+488-10-8
 
 1717
 390
 375
 414
-
-50
-
-Mindestens 90 %; sekundäre Komponente
-5–8 % alpha- und delta-Damascon
-
-Mindestens 93 %; sekundäre Komponente
-3–4 % Dihydronootkaton
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-*
-*
-
-EFSA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-EFSA
-EFSA
-JECFA/EFSA
-
-*
-*
-
-EFSA
-EFSA
-EFSA
-JECFA/EFSA
-EFSA
-
-11102
-*
-11128
-11148
-
-EFSA
-JECFA/EFSA
-JECFA
-JECFA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-07.094 3-Methyl-2-(pent-2(cis)-enyl)cyclopent2-en-1-on
-07.095 2-(sec-Butyl)cyclohexanon
-
-488-10-8
-
 1114
 
+11128
+11148
 11786
 
 14765-30-1
@@ -6414,84 +7355,62 @@ sofern nicht anders angegeben
 07.101
 07.102
 07.103
-07.104
-07.105
-07.106
-07.107
-
-5-Methylhex-5-en-2-on
-4-Methylpent-3-en-2-on
-Pent-1-en-3-on
-Tridecan-2-on
-Hept-2-en-4-on
-Hept-3-en-2-on
-5-Methylhex-3-en-2-on
-Oct-3-en-2-on
 
 3240-09-3
 141-79-7
 1629-58-9
 593-08-8
-4643-25-8
-1119-44-4
-5166-53-0
-1669-44-9
 
 1119
 1131
 1147
 298
-1126
-1127
-1132
-1128
 
 11150
 11853
 11179
 11194
-11093
-11094
-11149
-11170
 
-07.108
-07.109
-07.112
-07.113
+07.090
+07.091
+07.092
+07.093
+07.094
 
-beta-Damascenon
-2,6,6-Trimethylcyclohex-2-en-1,4-dion
-3-Methyl-2-cyclopenten-1-on
-Nonan-3-on
+70
 
-23696-85-7
-1125-21-9
-2758-18-1
-925-78-0
+5-Methylhex-5-en-2-on
+4-Methylpent-3-en-2-on
+Pent-1-en-3-on
+Tridecan-2-on
 
-387
-1857
-1105
-294
-
-11197
-11200
-11137
-11160
-
-51
-
-Chemische Bezeichnung
+Mindestens 93 %; sekundäre Komponente
+3–4 % Dihydronootkaton
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
 *
+*
+
+11102
+*
+
+*
 Mindestens 94 %; sekundäre Komponente
 2–2,5 % 2-Isobutyl cyclohexanon
 
+EFSA
+EFSA
+EFSA
+JECFA/EFSA
+EFSA
+EFSA
+JECFA/EFSA
+JECFA
+JECFA
+EFSA
 EFSA
 JECFA
 EFSA
@@ -6507,42 +7426,18 @@ Gemisch, E/Z-Stereoisomere: 60–90 %
 
 *
 
-Mindestens 94 %; sekundäre Komponente
-4–6 % 4-Octen-2-on
-
 EFSA
-
-*
-*
-*
-*
-*
-*
-3
-
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA/EFSA
 EFSA
 EFSA
 JECFA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
 
 Chemische Bezeichnung
-
-07.114 6,10,14-Trimethylpentadeca-5,9,13trien-2-on
-07.115 3,4-Dehydrodihydro-beta-ionon
 
 CAS-Nr.
 
@@ -6551,10 +7446,47 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+07.104
+07.105
+07.106
+07.107
+
+Hept-2-en-4-on
+Hept-3-en-2-on
+5-Methylhex-3-en-2-on
+Oct-3-en-2-on
+
+4643-25-8
+1119-44-4
+5166-53-0
+1669-44-9
+
+1126
+1127
+1132
+1128
+
+11093
+11094
+11149
+11170
+
+23696-85-7
+1125-21-9
+2758-18-1
+925-78-0
 762-29-8
 
+387
+1857
+1105
+294
 1123
 
+11197
+11200
+11137
+11160
 11206
 
 20483-36-7
@@ -6581,6 +7513,18 @@ JECFA
 JECFA
 JECFA
 
+07.108
+07.109
+07.112
+07.113
+07.114
+
+beta-Damascenon
+2,6,6-Trimethylcyclohex-2-en-1,4-dion
+3-Methyl-2-cyclopenten-1-on
+Nonan-3-on
+6,10,14-Trimethylpentadeca-5,9,13trien-2-on
+07.115 3,4-Dehydrodihydro-beta-ionon
 07.117 3-Ethyl-2-hydroxy-4-methylcyclopent2-en-1-on
 07.118 5-Ethyl-2-hydroxy-3-methylcyclopent2-en-1-on
 07.119 2-Hydroxycyclohex-2-en-1-on
@@ -6606,93 +7550,68 @@ JECFA
 11751
 11914
 
-07.123
-07.124
-07.125
-07.126
-07.127
-07.128
+07.123 Geranylaceton
+07.124 2-Hydroxyacetophenon
 
 3796-70-1
 118-93-4
-3142-66-3
-78-59-1
-491-09-8
-7764-50-3
 
 1122
 727
-409
-1112
-757
-377
 
 11088
 11784
-11115
-11918
-11189
-11703
 
-3720-16-9
-57378-68-4
-17283-81-7
+71
 
-1113
-386
-394
-
-Geranylaceton
-2-Hydroxyacetophenon
-3-Hydroxypentan-2-on
-3,5,5-Trimethylcyclohex-2-en-1-on
-p-Mentha-1,4(8)-dien-3-on
-Dihydrocarvon
-
-07.129 3-Methyl-5-propylcyclohex-2-en-1-on
-07.130 delta-Damascon
-07.131 Dihydro-beta-ionon
-
-52
+Mindestens 94 %; sekundäre Komponente
+4–6 % 4-Octen-2-on
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+*
+*
+*
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+
+*
+*
+3
+
+JECFA/EFSA
+EFSA
 EFSA
 JECFA
+EFSA
 
 Mindestens 70 %; sekundäre Komponente
 25–27 % Tetrahydroionon
+
+JECFA
 
 *
 Mindestens 80 %; sekundäre Komponente
 15–17 % 4,6-Dimethyl-2-heptanon
 
-*
-Mindestens 77 %; sekundäre Komponenten 10–15 % Dihydrocarveol;
-5–6 % Carvon; 2–3 % Carveol
-*
-
-11060
-
 EFSA
 JECFA
 EFSA
 EFSA
-JECFA
-EFSA
-EFSA
-JECFA
-EFSA
-JECFA/EFSA
-JECFA
 
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
+
+Chemische Bezeichnung
 
 CAS-Nr.
 
@@ -6701,35 +7620,58 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-07.132 Dihydro-alpha-ionon
-07.134 alpha-Damascon
-07.135 2,4-Dihydroxyacetophenon
+07.125
+07.126
+07.127
+07.128
 
+3-Hydroxypentan-2-on
+3,5,5-Trimethylcyclohex-2-en-1-on
+p-Mentha-1,4(8)-dien-3-on
+Dihydrocarvon
+
+3142-66-3
+78-59-1
+491-09-8
+7764-50-3
+
+409
+1112
+757
+377
+
+11115
+11918
+11189
+11703
+
+07.129
+07.130
+07.131
+07.132
+07.134
+07.135
+
+3-Methyl-5-propylcyclohex-2-en-1-on
+delta-Damascon
+Dihydro-beta-ionon
+Dihydro-alpha-ionon
+alpha-Damascon
+2,4-Dihydroxyacetophenon
+
+3720-16-9
+57378-68-4
+17283-81-7
 31499-72-6
 43052-87-5
 28631-86-9
 
+1113
+386
+394
 393
 385
 729
-
-11059
-11053
-11884
-
-07.136 4,4a,5,6-Tetrahydro-7-methylnapthalen2(3H)-on
-07.137 Pentadecan-2-on
-07.139 5-Methylhept-2-en-4-on
-07.140 3-Methyl-2-pentylcyclopent-2-en-1-on
-07.142 Acetovanillon
-07.146 D-Carvon
-07.147 l-Carvon
-07.148 Cyclohexanon
-07.149 Cyclopentanon
-07.150 Decan-2-on
-07.151 Decan-3-on
-07.152 3,3-Diethoxybutan-2-on
-07.153 (4R,4aS,6R,8aS)-1,10-Dihydronootkaton
 
 34545-88-5
 
@@ -6743,41 +7685,37 @@ sofern nicht anders angegeben
 6485-40-1
 108-94-1
 120-92-3
-693-54-9
-928-80-3
-51933-13-2
-20489-53-6
 
 299
 1133
 1406
 
-07.154 1-(3,5-Dimethoxy-4hydroxyphenyl)propan-1-on
-07.156 2,6-Dimethyloct-6-en-3-on (Mischung
-von E und Z)
+07.136 4,4a,5,6-Tetrahydro-7-methylnapthalen2(3H)-on
+07.137 Pentadecan-2-on
+07.139 5-Methylhept-2-en-4-on
+07.140 3-Methyl-2-pentylcyclopent-2-en-1-on
+07.142 Acetovanillon
+07.146 D-Carvon
+07.147 l-Carvon
+07.148 Cyclohexanon
+07.149 Cyclopentanon
 
-5650-43-1
-
-53
-
-Chemische Bezeichnung
-
-90975-15-8
-
-1118
+72
 
 *
-
-JECFA
-JECFA/EFSA
-EFSA
-
+Mindestens 77 %; sekundäre Komponenten 10–15 % Dihydrocarveol;
+5–6 % Carvon; 2–3 % Carveol
 *
 
-EFSA
+11060
+11059
+11053
+11884
 
+*
 23–25 % 2,3-Isomer; 19–22 % 2,4Isomer; 19–20 % 2,5-Isomer; 20–21 %
 3,4-Isomer und 15–18 % 3,5-Isomer
+*
 
 11808
 *
@@ -6795,33 +7733,30 @@ der Verwendung der
 
 11047
 11050
-11055
-11056
 
-1407
-
-Mindestens 90 %; sekundäre Komponente
-5–6 % Nootkaton
-11106
-
+JECFA
+EFSA
+EFSA
+JECFA
+EFSA
+JECFA/EFSA
+JECFA
+JECFA
+JECFA/EFSA
+EFSA
+EFSA
 JECFA
 EFSA
 EFSA
 EFSA
 JECFA
 JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
 
@@ -6829,38 +7764,71 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-07.157
-07.158
-07.159
-07.160
-07.161
-07.162
-07.164
-07.165
-07.167
-07.168
-07.169
-07.170
-07.171
-07.172
-07.175
+07.150
+07.151
+07.152
+07.153
 
-6,10-Dimethylundecan-2-on
-Dodecan-2-on
-d-Fenchon
-Heptadecan-2-on
-Hex-1-en-3-on
-Hex-5-en-2-on
-4-Hydroxy-3,5-dimethoxyacetophenon
-4-Hydroxy-4-methylpentan-2-on
-4-Hydroxyhexan-3-on
-2-Hydroxypiperiton
-1-Hydroxypropan-2-on
-beta-Iononepoxid
-Isopinocamphon
-4-Isopropylcyclohex-2-en-1-on
-p-Menth-1-en-3-on
+Decan-2-on
+Decan-3-on
+3,3-Diethoxybutan-2-on
+(4R,4aS,6R,8aS)-1,10-Dihydronootkaton
 
+693-54-9
+928-80-3
+51933-13-2
+20489-53-6
+
+07.154 1-(3,5-Dimethoxy-4hydroxyphenyl)propan-1-on
+07.156 2,6-Dimethyloct-6-en-3-on (Mischung
+von E und Z)
+07.157 6,10-Dimethylundecan-2-on
+07.158 Dodecan-2-on
+07.159 d-Fenchon
+07.160 Heptadecan-2-on
+07.161 Hex-1-en-3-on
+07.162 Hex-5-en-2-on
+07.164 4-Hydroxy-3,5-dimethoxyacetophenon
+07.165 4-Hydroxy-4-methylpentan-2-on
+07.167 4-Hydroxyhexan-3-on
+07.168 2-Hydroxypiperiton
+07.169 1-Hydroxypropan-2-on
+07.170 beta-Iononepoxid
+07.171 Isopinocamphon
+07.172 4-Isopropylcyclohex-2-en-1-on
+
+73
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+1118
+
+11055
+11056
+
+1407
+
+5650-43-1
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+EFSA
+EFSA
+EFSA
+EFSA
+
+Mindestens 90 %; sekundäre Komponente
+5–6 % Nootkaton
+11106
+
+EFSA
+
+90975-15-8
 1604-34-8
 6175-49-1
 4695-62-9
@@ -6875,12 +7843,67 @@ p-Menth-1-en-3-on
 23267-57-4
 18358-53-7
 500-02-7
-89-81-6
+
+EFSA
+
+1396
+
+11068
+11069
+551
+11089
+1
+11105
+11108
 
 1571
 1868
 1110
+
+11101
+11202
+11125
+11127
+
+2
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+07.175 p-Menth-1-en-3-on
+
+89-81-6
+
 435
+
+2052
 
 07.176 trans-Menthon
 07.177 7-Methyl-3-octenon-2
@@ -6891,72 +7914,122 @@ p-Menth-1-en-3-on
 429
 1135
 
-07.178 3-Methylbutan-2-on
-07.179 2-Methylcyclohexanon
-07.180 3-Methylcyclohexanon
+2035
+
+07.178
+07.179
+07.180
+07.181
+07.182
+07.184
+07.185
+07.187
+07.188
+07.189
+07.190
+
+3-Methylbutan-2-on
+2-Methylcyclohexanon
+3-Methylcyclohexanon
+6-Methylheptan-2-on
+5-Methylheptan-3-on
+3-Methylnona-2,4-dion
+3-Methylpentan-2-on
+Non-2-en-4-on
+Non-3-en-2-on
+Nonan-4-on
+Octa-1,5-dien-3-on
 
 563-80-4
 583-60-8
 591-24-2
+928-68-7
+541-85-5
+113486-29-6
+565-61-7
+32064-72-5
+14309-57-0
+4485-09-0
+65213-86-7
 
-1102
-1103
+07.193
+07.194
+07.195
+07.196
+07.198
 
-54
+1-Phenylbutan-1-on
+4-Phenylbutan-2-on
+1-Phenylpropan-2-on
+Pin-2-en-4-on
+Pseudo-ionon
 
-JECFANr.
+495-40-9
+2550-26-7
+103-79-7
+80-57-9
+141-10-6
 
-1396
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+74
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-11068
-11069
-551
-11089
-1
-11105
-11108
-11101
-11202
-11125
-11127
-2052
-
-2
-
 Mindestens 94 %; sekundäre Komponenten 2–3 % Menthol und Menthon
-
-2035
 Mindestens 94 %; sekundäre Komponenten 2–4 % 7-Methyl-4-octen-2-on,
 5,6-Dimethyl-3-hepten-2-on und 3Nonen-2-on
-11131
+
+JECFA
 
 *
 
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
+11131
+1102
+1103
+11146
+2032
+
+1136
+
+*
+11157
+11162
+11163
+11161
+
+1848
+
+1870
+
+*
+*
+Mischung von Stereoisomeren: 60–90 %
+E-Form und 10–40 % Z-Form
+
+11182
+11042
+11186
+11191
+
+*
+
 JECFA
 EFSA
 
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA/EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -6969,165 +8042,36 @@ FL-Nr.
 
 Chemische Bezeichnung
 
+07.199 Tetradecan-2-on
+07.200 4-(2,5,6,6-Tetramethyl-1cyclohexenyl)but-3-en-2-on
+07.201 Tridec-12-en-2-on
+07.202 2,6,6-Trimethylcyclohex-2-en-1-on
+07.203 3,3,5-Trimethylcyclohexan-1-on
+07.204 3,3,6-Trimethylhepta-1,5-dien-4-on
+07.205 6,10,14-Trimethylpentadecan-2-on
+07.206 4-(2,3,6-Trimethylphenyl)but-3-en-2-on
+07.210 1-Nonen-3-on
+07.214 alpha-Methylnaphthylketon
+07.215 d-Campher
+
+75
+
 CAS-Nr.
 
-07.181
-07.182
-07.184
-07.185
-07.187
-07.188
-07.189
-07.190
+JECFANr.
 
-6-Methylheptan-2-on
-5-Methylheptan-3-on
-3-Methylnona-2,4-dion
-3-Methylpentan-2-on
-Non-2-en-4-on
-Non-3-en-2-on
-Nonan-4-on
-Octa-1,5-dien-3-on
-
-928-68-7
-541-85-5
-113486-29-6 2032
-565-61-7
-32064-72-5
-14309-57-0 1136
-4485-09-0
-65213-86-7 1848
-
-07.193
-07.194
-07.195
-07.196
-07.198
-07.199
-07.200
-
-1-Phenylbutan-1-on
-4-Phenylbutan-2-on
-1-Phenylpropan-2-on
-Pin-2-en-4-on
-Pseudo-ionon
-Tetradecan-2-on
-4-(2,5,6,6-Tetramethyl-1cyclohexenyl)but-3-en-2-on
-Tridec-12-en-2-on
-2,6,6-Trimethylcyclohex-2-en-1-on
-3,3,5-Trimethylcyclohexan-1-on
-3,3,6-Trimethylhepta-1,5-dien-4-on
-6,10,14-Trimethylpentadecan-2-on
-4-(2,3,6-Trimethylphenyl)but-3-en-2-on
-
-495-40-9
-2550-26-7
-103-79-7
-80-57-9
-141-10-6
 2345-27-9
 79-70-9
-
-07.201
-07.202
-07.203
-07.204
-07.205
-07.206
-
-55
-
 60437-21-0
 20013-73-4
 873-94-9
 546-49-6
 502-69-2
 56681-06-2
-
-JECFANr.
-
-1870
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-11146
-
-*
-
-EFSA
-EFSA
-JECFA/EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-*
-11157
-11162
-11163
-11161
-
-*
-*
-Mischung von Stereoisomeren: 60–90 %
-E-Form und 10–40 % Z-Form
-
-11182
-11042
-11186
-11191
-11192
-
-11205
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-07.210 1-Nonen-3-on
-07.214 alpha-Methylnaphthylketon
-07.215 d-Campher
-
-56
-
-CAS-Nr.
-
 24415-26-7
 941-98-0
 464-49-3
 
-JECFANr.
-
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
@@ -7135,6 +8079,11 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+11192
+*
+
+11205
+*
 *
 1395
 
@@ -7153,6 +8102,38 @@ Kategorien 5,
 15 höchstens
 100 mg/kg; in
 der Kategorie
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
 14,1 höchstens 50 mg/l;
 in der Kategorie 14.2
 höchstens
@@ -7160,19 +8141,6 @@ höchstens
 ausgenommen Schwedenbitter:
 höchstens
 850 mg/l.
-
-EFSA
-EFSA
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
 07.219 trans-3-Methyl-2-(2-pentenyl)-2cyclopenten-1-on
 07.224 trans-1-(2,6,6-Trimethyl-1-cyclohexen1-yl)but-2-en-1-on
 07.225 cis-1-(2,6,6-Trimethyl-2-cyclohexen1-yl)but-2-en-1-on
@@ -7183,29 +8151,8 @@ Chemische Bezeichnung
 07.238 3-Hydroxy-2-octanon
 07.239 [R-(E)]-5-Isopropyl-8-methylnona-6,8dien-2-on
 07.240 2-Methylheptan-3-on
-07.242 3-Hydroxy-4-phenylbutan-2-on
-07.243
-07.244
-07.247
-07.248
-07.249
-07.254
 
-57
-
-4-Hydroxyacetophenon
-(6E)-Methyl-3-hepten-2-on
-(E,E)-3,5-Octadien-2-on
-Octan-2,3-dion
-Undecan-6-on
-2-Methoxy-acetophenon
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+76
 
 6261-18-3
 
@@ -7223,41 +8170,65 @@ Mindestens 92 %; sekundäre Komponente
 35044-63-4
 27113-22-0
 
-1840
-
-13019-20-0
-5355-63-5
-
-1156
-2041
-
-*
-
-EFSA
-
-*
-
-EFSA
-
-*
-
-EFSA
-EFSA
-
+2021
 11171
 
-1138
-1139
-1155
-
 EFSA
 EFSA
 
-2021
+*
+
+EFSA
+
+*
+
+EFSA
+
+*
+
+EFSA
+EFSA
 
 22610-86-2
 37160-77-3
 2278-53-7
+
+1840
+
+EFSA
+EFSA
+EFSA
+
+13019-20-0
+
+1156
+
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+07.242 3-Hydroxy-4-phenylbutan-2-on
+
+5355-63-5
+
+2041
+
+07.243
+07.244
+07.247
+07.248
+07.249
+07.254
+07.255
+07.256
 
 99-93-4
 20859-10-3
@@ -7265,64 +8236,6 @@ EFSA
 585-25-1
 927-49-1
 579-74-8
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-Mindestens 93 %; sekundäre Komponente
-3–5 % 4-Hydroxy-4-phenylbutan-2-on
-*
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-07.255 l-Piperiton
-07.256 (E) & (Z)-4,8-Dimethyl-3,7-nonadien2-on
-07.257 2-(3,7-Dimethyl-2,6octadienyl)cyclopentanon
-07.258 6-Methyl-3-hepten-2-on
-07.259 2-Methyl-acetophenon
-07.260 3-Hydroxy-5-methyl-2-hexanon
-07.261 4-Methyl-3-hepten-5-on
-07.262 9-Decen-2-on
-08.001 Ameisensäure
-08.002 Essigsäure
-08.003 Propionsäure
-08.004 Milchsäure
-08.005 Buttersäure
-08.006 2-Methylpropionsäure
-08.007 Valeriansäure
-08.008 3-Methylbuttersäure
-08.009 Hexansäure
-08.010 Octansäure
-08.011 Decansäure
-08.012 Dodecansäure
-
-58
-
-CAS-Nr.
-
-JECFANr.
-
 4573-50-6
 817-88-9
 
@@ -7332,6 +8245,42 @@ JECFANr.
 68133-79-9
 
 1117
+
+07.257
+07.258
+07.259
+07.260
+07.261
+07.262
+08.001
+08.002
+08.003
+08.004
+08.005
+
+77
+
+Chemische Bezeichnung
+
+4-Hydroxyacetophenon
+(6E)-Methyl-3-hepten-2-on
+(E,E)-3,5-Octadien-2-on
+Octan-2,3-dion
+Undecan-6-on
+2-Methoxy-acetophenon
+l-Piperiton
+(E) & (Z)-4,8-Dimethyl-3,7-nonadien2-on
+2-(3,7-Dimethyl-2,6octadienyl)cyclopentanon
+6-Methyl-3-hepten-2-on
+2-Methyl-acetophenon
+3-Hydroxy-5-methyl-2-hexanon
+4-Methyl-3-hepten-5-on
+9-Decen-2-on
+Ameisensäure
+Essigsäure
+Propionsäure
+Milchsäure
+Buttersäure
 
 2009-74-7
 577-16-2
@@ -7343,23 +8292,29 @@ JECFANr.
 79-09-4
 50-21-5
 107-92-6
-79-31-2
-109-52-4
-503-74-2
-142-62-1
-124-07-2
-334-48-5
-143-07-7
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-Mindestens 94 %; sekundäre Komponente
-3–4 % 4,8-Dimethyl-3,7-nonadien-2-ol
-
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
+
+EFSA
+
+Mindestens 93 %; sekundäre Komponente
+3–5 % 4-Hydroxy-4-phenylbutan-2-on
+
+1138
+1139
+
+*
+*
+
+1155
+
+Mindestens 94 %; sekundäre Komponente
+3–4 % 4,8-Dimethyl-3,7-nonadien-2-ol
 
 *
 
@@ -7373,14 +8328,13 @@ EFSA
 84
 930
 87
-253
-90
-259
-93
-99
-105
-111
 
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 
@@ -7389,16 +8343,6 @@ EFSA
 3
 4
 5
-6
-7
-8
-9
-10
-11
-12
-
-Mindestens 90 %; sekundäre Komponenten 3–6 % Tetradecansäure; 2–5 %
-Decansäure; 1–2 % Hexadecansäure
 
 EFSA
 EFSA
@@ -7409,20 +8353,15 @@ JECFA
 JECFA
 JECFA
 EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
 JECFA
 
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
+
+Chemische Bezeichnung
 
 CAS-Nr.
 
@@ -7430,6 +8369,46 @@ JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
+
+08.006
+08.007
+08.008
+08.009
+08.010
+08.011
+08.012
+
+2-Methylpropionsäure
+Valeriansäure
+3-Methylbuttersäure
+Hexansäure
+Octansäure
+Decansäure
+Dodecansäure
+
+79-31-2
+109-52-4
+503-74-2
+142-62-1
+124-07-2
+334-48-5
+143-07-7
+
+253
+90
+259
+93
+99
+105
+111
+
+6
+7
+8
+9
+10
+11
+12
 
 08.013 Ölsäure
 
@@ -7463,70 +8442,22 @@ sofern nicht anders angegeben
 
 16
 
-08.017
-08.018
-08.019
-08.021
-08.022
-08.023
-08.024
-08.025
-08.026
-08.028
-08.029
+08.017 l-Apfelsäure
+08.018 Weinsäure
 
 6915-15-7
 133-37-9
-127-17-3
-65-85-0
-621-82-9
-123-76-2
-110-15-6
-110-17-8
-124-04-9
-111-14-8
-112-05-0
 
 619
 621
-936
-850
-657
-606
 
 17
 18
-19
-21
-22
-23
-24
-25
-26
-28
-29
 
-59
+78
 
-Chemische Bezeichnung
-
-l-Apfelsäure
-Weinsäure
-Brenztraubensäure
-Benzoesäure
-Zimtsäure
-4-Oxovaleriansäure
-Bernsteinsäure
-Fumarsäure
-Adipinsäure
-Heptansäure
-Nonansäure
-
-618
-623
-96
-102
-
+Mindestens 90 %; sekundäre Komponenten 3–6 % Tetradecansäure; 2–5 %
+Decansäure; 1–2 % Hexadecansäure
 Mindestens 90 %; sekundäre Komponente
 5–7 % Palmitinsäure und andere Fettsäuren
 Mindestens 80 %; sekundäre Komponenten 8–11 % Octadecansäure; 5–7 %
@@ -7542,25 +8473,23 @@ der Verwendung der
 
 JECFA
 JECFA
-
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
 JECFA
 
 JECFA
-JECFA
-JECFA
-EFSA
-EFSA
-EFSA
-JECFA
-CoE
-JECFA
+
 JECFA
 JECFA
 JECFA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
 
@@ -7573,6 +8502,15 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+08.019
+08.021
+08.022
+08.023
+08.024
+08.025
+08.026
+08.028
+08.029
 08.031
 08.032
 08.033
@@ -7580,6 +8518,15 @@ sofern nicht anders angegeben
 08.035
 08.036
 
+Brenztraubensäure
+Benzoesäure
+Zimtsäure
+4-Oxovaleriansäure
+Bernsteinsäure
+Fumarsäure
+Adipinsäure
+Heptansäure
+Nonansäure
 2-Methylvaleriansäure
 3-Phenylpropionsäure
 Prop-1-en-1,2,3-tricarbonsäure
@@ -7587,6 +8534,15 @@ Cyclohexylessigsäure
 2-Methylhexansäure
 Citronellsäure
 
+127-17-3
+65-85-0
+621-82-9
+123-76-2
+110-15-6
+110-17-8
+124-04-9
+111-14-8
+112-05-0
 97-61-0
 501-52-0
 499-12-7
@@ -7594,6 +8550,14 @@ Citronellsäure
 4536-23-6
 502-47-6
 
+936
+850
+657
+606
+618
+623
+96
+102
 261
 646
 627
@@ -7601,6 +8565,15 @@ Citronellsäure
 265
 1221
 
+19
+21
+22
+23
+24
+25
+26
+28
+29
 31
 32
 33
@@ -7612,30 +8585,76 @@ Citronellsäure
 08.038
 08.039
 08.040
-08.041
 
 2-Oxoglutarsäure
 Phenylessigsäure
 Undec-10-ensäure
 4-Hydroxybenzoesäure
-Octadeca-9,12-diensäure
 
 328-50-7
 103-82-2
 112-38-9
 99-96-7
-60-33-3
 
 634
 1007
 331
 957
-332
 
 653
 672
 689
 693
+
+79
+
+Mindestens 90 %; sekundäre Komponenten 5–8 % Citronellal, Citronellyl, Neryl
+und Geranylacetatester und andere natürlich vorkommende Terpene
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+EFSA
+EFSA
+EFSA
+JECFA
+CoE
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+EFSA
+JECFA
+EFSA
+
+JECFA
+EFSA
+JECFA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+08.041 Octadeca-9,12-diensäure
+
+60-33-3
+
+332
+
 694
 
 08.042 Undecansäure
@@ -7658,31 +8677,90 @@ Octadeca-9,12-diensäure
 08.046
 08.047
 08.048
+08.049
+08.050
+08.051
+08.052
+08.053
+08.054
+08.055
+08.056
+08.057
+08.058
+08.059
+08.060
 
 88-09-5
 116-53-0
 1188-02-9
 591-80-0
+122-59-8
+4219-24-3
+759-05-7
+816-66-0
+141-82-2
+13419-69-7
+3142-72-1
+105-43-1
+646-07-1
+37674-63-8
+1575-74-2
+98-89-5
 
 257
 255
 1212
 314
+1026
+317
+631
+633
 
 2001
 2002
 2003
 2004
+2005
+2256
+2262
+2263
+2264
+11777
+11680
+10149
+10150
+10147
+10148
+11911
 
-60
+80
+
+Chemische Bezeichnung
 
 2-Ethylbuttersäure
 2-Methylbuttersäure
 2-Methylheptansäure
 Pent-4-ensäure
+Phenoxyessigsäure
+Hex-3-ensäure
+3-Methyl-2-oxobuttersäure
+4-Methyl-2-oxovaleriansäure
+Malonsäure
+Hex-2(trans)-ensäure
+2-Methyl-2-pentensäure
+3-Methylvaleriansäure
+4-Methylvaleriansäure
+2-Methylpent-3-ensäure
+2-Methylpent-4-ensäure
+Cyclohexancarbonsäure
 
-Mindestens 90 %; sekundäre Komponenten 5–8 % Citronellal, Citronellyl, Neryl
-und Geranylacetatester und andere natürlich vorkommende Terpene
+1361
+1210
+262
+264
+347
+355
+961
 
 44–46 % Linolensäure; 18–20 % Linolsäure; 22–25 % Stearin- und Ölsäure;
 7–8 % Palmitinsäure
@@ -7695,17 +8773,6 @@ der Verwendung der
 (Höchstmengen) Bewertung
 
 JECFA
-EFSA
-JECFA
-EFSA
-JECFA
-EFSA
-
-JECFA
-EFSA
-JECFA
-EFSA
-JECFA
 JECFA
 EFSA
 EFSA
@@ -7713,6 +8780,18 @@ JECFA
 JECFA
 EFSA
 JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
 
 817.022.41
 
@@ -7729,18 +8808,6 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-08.049
-08.050
-08.051
-08.052
-08.053
-08.054
-08.055
-08.056
-08.057
-08.058
-08.059
-08.060
 08.061
 08.062
 08.063
@@ -7751,136 +8818,6 @@ sofern nicht anders angegeben
 08.068
 08.070
 08.071
-
-Phenoxyessigsäure
-Hex-3-ensäure
-3-Methyl-2-oxobuttersäure
-4-Methyl-2-oxovaleriansäure
-Malonsäure
-Hex-2(trans)-ensäure
-2-Methyl-2-pentensäure
-3-Methylvaleriansäure
-4-Methylvaleriansäure
-2-Methylpent-3-ensäure
-2-Methylpent-4-ensäure
-Cyclohexancarbonsäure
-5-Methylhexansäure
-4-Methylnonansäure
-4-Methyloctansäure
-(2E)-Methylcrotonsäure
-Dec-9-ensäure
-2-Oxobuttersäure
-1,2,5,6-Tetrahydrocuminsäure
-Dec-(5- und 6)-ensäure
-3-Methylcrotonsäure
-p-Anissäure
-
-122-59-8
-4219-24-3
-759-05-7
-816-66-0
-141-82-2
-13419-69-7
-3142-72-1
-105-43-1
-646-07-1
-37674-63-8
-1575-74-2
-98-89-5
-628-46-6
-45019-28-1
-54947-74-9
-80-59-1
-14436-32-9
-600-18-0
-71298-42-5
-72881-27-7
-541-47-9
-100-09-4
-
-1026
-317
-631
-633
-
-2005
-2256
-2262
-2263
-2264
-11777
-11680
-10149
-10150
-10147
-10148
-11911
-10142
-11925
-11926
-10168
-10090
-
-61
-
-1361
-1210
-262
-264
-347
-355
-961
-266
-274
-271
-1205
-328
-589
-976
-327
-1204
-883
-
-10138
-10077
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-JECFA
-JECFA
-JECFA
-EFSA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-JECFA
-EFSA
-JECFA
-EFSA
-EFSA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
 08.072
 08.073
 08.074
@@ -7893,10 +8830,17 @@ CAS-Nr.
 08.082
 08.083
 08.085
-08.086
-08.087
-08.088
 
+5-Methylhexansäure
+4-Methylnonansäure
+4-Methyloctansäure
+(2E)-Methylcrotonsäure
+Dec-9-ensäure
+2-Oxobuttersäure
+1,2,5,6-Tetrahydrocuminsäure
+Dec-(5- und 6)-ensäure
+3-Methylcrotonsäure
+p-Anissäure
 But-2-ensäure (cis und trans)
 Dec-2-ensäure
 Dec-3-ensäure
@@ -7909,17 +8853,17 @@ Geransäure
 Glutarsäure
 Hept-2-ensäure
 (E,E)-Hexa-2,4-diensäure
-3-Hydroxy-2-oxopropionsäure
-4-Hydroxy-3,5-dimethoxybenzoesäure
-4-Hydroxy-3,5-dimethoxyzimtsäure
-(Isomerengemisch)
-4-Hydroxy-3-methoxyzimtsäure (Isomerengemisch)
-2-Hydroxy-4-methylvaleriansäure
-3-Methoxybenzoesäure
-3-Methyl-2-oxovaleriansäure
-4-Methyldecansäure
-8-Methyldecansäure
 
+628-46-6
+45019-28-1
+54947-74-9
+80-59-1
+14436-32-9
+600-18-0
+71298-42-5
+72881-27-7
+541-47-9
+100-09-4
 3724-65-0
 3913-85-7
 15469-77-9
@@ -7932,25 +8876,32 @@ Hept-2-ensäure
 110-94-1
 18999-28-5
 110-44-1
-1113-60-6
-530-57-4
-530-59-6
 
-08.089
-08.090
-08.092
-08.093
-08.094
-08.095
+266
+274
+271
+1205
+328
+589
+976
+327
+1204
+883
 
-62
+10142
+11925
+11926
+10168
+10090
 
-JECFANr.
+81
 
 1372
 1287
 908
 
+10138
+10077
 10080
 10087
 10088
@@ -7964,8 +8915,76 @@ JECFANr.
 10102
 
 1176
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+08.086 3-Hydroxy-2-oxopropionsäure
+08.087 4-Hydroxy-3,5-dimethoxybenzoesäure
+08.088 4-Hydroxy-3,5-dimethoxyzimtsäure
+(Isomerengemisch)
+08.089 4-Hydroxy-3-methoxyzimtsäure (Isomerengemisch)
+08.090 2-Hydroxy-4-methylvaleriansäure
+08.092 3-Methoxybenzoesäure
+08.093 3-Methyl-2-oxovaleriansäure
+08.094 4-Methyldecansäure
+08.095 8-Methyldecansäure
+08.096 3-Methylhexansäure
+08.097 4-Methylhexansäure
+08.099 4-Methylpent-2-ensäure
+08.100 4-Methylpent-3-ensäure
+08.101 Non-2-ensäure
+08.102 Non-3-ensäure
+08.103 Nonandisäure
+08.107 (E)-Pent-2-ensäure
+08.108 2-Phenylpropionsäure
+08.109 3-Phenylbrenztraubensäure
+08.112 Salicylsäure
+08.113 Bernsteinsäure, Dinatriumsalz
+
+82
+
+CAS-Nr.
+
+JECFANr.
+
+1113-60-6
+530-57-4
+530-59-6
+
 635
-10111
 
 1135-24-6
 498-36-2
@@ -7973,29 +8992,27 @@ JECFANr.
 39748-49-7
 24323-24-8
 5601-60-5
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+3780-58-3
+1561-11-1
+10321-71-8
+504-85-8
+3760-11-0
+4124-88-3
+123-99-9
+13991-37-2
+492-37-5
+156-06-9
+69-72-7
+150-90-3
 
 882
 632
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+10111
+
 JECFA
 EFSA
 EFSA
@@ -8011,8 +9028,37 @@ EFSA
 JECFA
 EFSA
 EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 
 10146
+
+1818
+
+1804
+1478
+958
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+10153
+10154
+10079
+10163
+10164
+10165
 
 817.022.41
 
@@ -8024,18 +9070,6 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-08.096
-08.097
-08.099
-08.100
-08.101
-08.102
-08.103
-08.107
-08.108
-08.109
-08.112
-08.113
 08.114
 08.115
 08.119
@@ -8046,19 +9080,8 @@ CAS-Nr.
 08.132
 08.133
 08.134
+08.135
 
-3-Methylhexansäure
-4-Methylhexansäure
-4-Methylpent-2-ensäure
-4-Methylpent-3-ensäure
-Non-2-ensäure
-Non-3-ensäure
-Nonandisäure
-(E)-Pent-2-ensäure
-2-Phenylpropionsäure
-3-Phenylbrenztraubensäure
-Salicylsäure
-Bernsteinsäure, Dinatriumsalz
 2-Octensäure
 4-Methylheptansäure
 2-Hexensäure
@@ -8069,60 +9092,85 @@ cis-2-Heptyl-cyclopropancarbonsäure
 3-Hydroxybenzoesäure
 3,4-Dihydroxybenzoesäure
 4-Hydroxy-3-methoxy-Mandelsäure
+4-(2,2,3-Trimethylcyclopentyl)butansäure
+Ethylacetat
+Propylacetat
+Isopropylacetat
+Butylacetat
+Isobutylacetat
+Hexylacetat
+Octylacetat
+Nonylacetat
+Decylacetat
+Dodecylacetat
 
-3780-58-3
-1561-11-1
-10321-71-8
-504-85-8
-3760-11-0
-4124-88-3
-123-99-9
-13991-37-2
-492-37-5
-156-06-9
-69-72-7
-150-90-3
 1871-67-6
+1805
 3302-03-2
 1191-04-4
 13201-46-2
-10352-88-2
+10352-88-2 1373
 158833-38-6
-697290-76-9
+697290-76-9 1907
 99-06-9
 99-50-3
 55-10-7
+957136-80-0
 
-63
+09.001
+09.002
+09.003
+09.004
+09.005
+09.006
+09.007
+09.008
+09.009
+09.010
+
+83
+
+141-78-6
+109-60-4
+108-21-4
+123-86-4
+110-19-0
+142-92-7
+112-14-1
+143-13-5
+112-17-4
+112-66-3
 
 JECFANr.
 
+27
+126
+305
+127
+137
+128
+130
+131
+132
+133
+
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
-
-1818
-
-1804
-
-10153
-10154
-10079
-10163
-10164
-
-1478
-958
-
-10165
-
-1805
 
 10156
 11777
 10168
 
-1373
-1907
+191
+192
+193
+194
+195
+196
+197
+198
+199
+200
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -8139,25 +9187,22 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
 
 817.022.41
 
 Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
-
-Chemische Bezeichnung
 
 CAS-Nr.
 
@@ -8166,53 +9211,12 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-08.135 4-(2,2,3-Trimethylcyclopentyl)butansäure
-09.001 Ethylacetat
-09.002 Propylacetat
-09.003 Isopropylacetat
-09.004 Butylacetat
-09.005 Isobutylacetat
-09.006 Hexylacetat
-09.007 Octylacetat
-09.008 Nonylacetat
-09.009 Decylacetat
-09.010 Dodecylacetat
 09.011 Geranylacetat
 
-141-78-6
-109-60-4
-108-21-4
-123-86-4
-110-19-0
-142-92-7
-112-14-1
-143-13-5
-112-17-4
-112-66-3
 105-87-3
 
-27
-126
-305
-127
-137
-128
-130
-131
-132
-133
 58
 
-191
-192
-193
-194
-195
-196
-197
-198
-199
-200
 201
 
 09.012 Citronellylacetat
@@ -8230,88 +9234,6 @@ sofern nicht anders angegeben
 09.017
 09.018
 09.019
-
-115-95-7
-140-11-4
-80-26-2
-16409-45-3
-76-49-3
-103-54-8
-104-21-2
-
-359
-23
-368
-431
-1387
-650
-873
-
-203
-204
-205
-206
-207
-208
-209
-
-64
-
-Linalylacetat
-Benzylacetat
-alpha-Terpinylacetat
-Menthylacetat
-DL-Bornylacetat
-Cinnamylacetat
-p-Anisylacetat
-
-957136-80-0
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-
-Mindestens 90 %; sekundäre Komponenten 4–6 % Geraniol und 1–2 % Nerol
-Mindestens 92 %; sekundäre Komponente
-4–6 % Citronellol
-
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-SCF/CoE
-JECFA
-EFSA
-EFSA
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
 09.020
 09.021
 09.022
@@ -8324,24 +9246,14 @@ sofern nicht anders angegeben
 09.029
 09.030
 09.031
-09.032
-09.033
 
-Eugenylacetat
-Pentylacetat
-Heptylacetat
-Methylacetat
-Isopentylacetat
-2-Ethylbutylacetat
-alpha-Pentylcinnamylacetat
-Cyclohexylacetat
-2-Cyclohexylethylacetat
-1,1-Dimethyl-3-phenylpropylacetat
-2-Methoxy-4-(prop-1-enyl)phenylacetat
-Phenethylacetat
-3-Phenylpropylacetat
-Rhodinylacetat
-
+115-95-7
+140-11-4
+80-26-2
+16409-45-3
+76-49-3
+103-54-8
+104-21-2
 93-28-7
 628-63-7
 112-06-1
@@ -8354,23 +9266,23 @@ Rhodinylacetat
 103-07-1
 93-29-8
 103-45-7
-122-72-5
-141-11-7
 
+359
+23
+368
+431
+1387
+650
+873
 1531
-129
-125
-43
-140
-677
-1093
-964
-1460
-1262
-989
-638
-60
 
+203
+204
+205
+206
+207
+208
+209
 210
 211
 212
@@ -8383,60 +9295,59 @@ Rhodinylacetat
 219
 220
 221
-222
-223
 
-09.034
-09.035
-09.036
-09.037
-09.038
-09.039
-09.040
-09.041
+84
 
-Santalylacetat
-Vanillylacetat
-p-Tolylacetat
-Ethylacrylat
-Methylbutyrat
-Ethylbutyrat
-Propylbutyrat
-Isopropylbutyrat
+Chemische Bezeichnung
 
-1323-00-8
-881-68-5
-140-39-6
-140-88-5
-623-42-7
-105-54-4
-105-66-8
-638-11-9
+Linalylacetat
+Benzylacetat
+alpha-Terpinylacetat
+Menthylacetat
+DL-Bornylacetat
+Cinnamylacetat
+p-Anisylacetat
+Eugenylacetat
+Pentylacetat
+Heptylacetat
+Methylacetat
+Isopentylacetat
+2-Ethylbutylacetat
+alpha-Pentylcinnamylacetat
+Cyclohexylacetat
+2-Cyclohexylethylacetat
+1,1-Dimethyl-3-phenylpropylacetat
+2-Methoxy-4-(prop-1-enyl)phenylacetat
+Phenethylacetat
 
-985
-890
-699
-1351
-149
-29
-150
-307
+129
+125
+43
+140
+677
+1093
+964
+1460
+1262
+989
 
-224
-225
-226
-245
-263
-264
-266
-267
-
-65
+Mindestens 90 %; sekundäre Komponenten 4–6 % Geraniol und 1–2 % Nerol
+Mindestens 92 %; sekundäre Komponente
+4–6 % Citronellol
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+JECFA
+JECFA
+JECFA
+EFSA
+SCF/CoE
+JECFA
+EFSA
+EFSA
+EFSA
 EFSA
 SCF/CoE
 JECFA
@@ -8449,29 +9360,12 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-JECFA
-
-Mindestens 87 %; sekundäre Komponente
-9–12 % Rhodinol
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
-
-Chemische Bezeichnung
 
 CAS-Nr.
 
@@ -8480,6 +9374,26 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.032 3-Phenylpropylacetat
+09.033 Rhodinylacetat
+
+122-72-5
+141-11-7
+
+638
+60
+
+222
+223
+
+09.034
+09.035
+09.036
+09.037
+09.038
+09.039
+09.040
+09.041
 09.042
 09.043
 09.044
@@ -8488,6 +9402,14 @@ sofern nicht anders angegeben
 09.047
 09.048
 
+Santalylacetat
+Vanillylacetat
+p-Tolylacetat
+Ethylacrylat
+Methylbutyrat
+Ethylbutyrat
+Propylbutyrat
+Isopropylbutyrat
 Butylbutyrat
 Isobutylbutyrat
 Pentylbutyrat
@@ -8496,6 +9418,14 @@ Octylbutyrat
 Decylbutyrat
 Geranylbutyrat
 
+1323-00-8
+881-68-5
+140-39-6
+140-88-5
+623-42-7
+105-54-4
+105-66-8
+638-11-9
 109-21-7
 539-90-2
 540-18-1
@@ -8504,6 +9434,14 @@ Geranylbutyrat
 5454-09-1
 106-29-6
 
+985
+890
+699
+1351
+149
+29
+150
+307
 151
 158
 152
@@ -8512,6 +9450,14 @@ Geranylbutyrat
 156
 66
 
+224
+225
+226
+245
+263
+264
+266
+267
 268
 269
 270
@@ -8528,104 +9474,39 @@ Geranylbutyrat
 
 275
 
-09.050
-09.051
-09.052
-09.053
-09.054
-09.055
-09.057
-09.058
-09.059
-09.060
-09.061
-09.062
-09.063
+09.050 Linalylbutyrat
+09.051 Benzylbutyrat
 
 78-36-4
 103-37-7
-2153-28-8
-103-61-7
-2051-78-7
-106-27-4
-80866-83-7
-6963-56-0
-110-38-3
-123-66-0
-626-77-7
-2311-46-8
-626-82-4
 
 361
 843
-370
-652
-2
-45
-1469
-875
-35
-31
-161
-308
-162
 
 276
 277
-278
-279
-280
-282
-285
-286
-309
-310
-311
-312
-313
 
-66
+85
 
-Linalylbutyrat
-Benzylbutyrat
-Terpinylbutyrat
-Cinnamylbutyrat
-Allylbutyrat
-3-Methylbutylbutyrat
-2-Phenylpropylbutyrat
-p-Anisylbutyrat
-Ethyldecanoat
-Ethylhexanoat
-Propylhexanoat
-Isopropylhexanoat
-Butylhexanoat
+Chemische Bezeichnung
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+EFSA
 JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
+
+Mindestens 87 %; sekundäre Komponente
+9–12 % Rhodinol
+*
 
 Mindestens 92 %; sekundäre Komponenten 3–5 % Geraniol und 1 % Nerol
 Mindestens 90 %; sekundäre Komponente
 6–8 % Citronellol
 
-JECFA
-
-*
-
-JECFA
 EFSA
-JECFA
 EFSA
-JECFA
-JECFA
 EFSA
 EFSA
 JECFA
@@ -8633,10 +9514,19 @@ JECFA
 JECFA
 JECFA
 JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
 
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
@@ -8649,6 +9539,17 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.052
+09.053
+09.054
+09.055
+09.057
+09.058
+09.059
+09.060
+09.061
+09.062
+09.063
 09.064
 09.065
 09.066
@@ -8660,6 +9561,17 @@ sofern nicht anders angegeben
 09.072
 09.073
 
+Terpinylbutyrat
+Cinnamylbutyrat
+Allylbutyrat
+3-Methylbutylbutyrat
+2-Phenylpropylbutyrat
+p-Anisylbutyrat
+Ethyldecanoat
+Ethylhexanoat
+Propylhexanoat
+Isopropylhexanoat
+Butylhexanoat
 Isobutylhexanoat
 Pentylhexanoat
 Hexylhexanoat
@@ -8671,6 +9583,17 @@ Methylhexanoat
 Ethylformiat
 Propylformiat
 
+2153-28-8
+103-61-7
+2051-78-7
+106-27-4
+80866-83-7
+6963-56-0
+110-38-3
+123-66-0
+626-77-7
+2311-46-8
+626-82-4
 105-79-3
 540-07-8
 6378-65-0
@@ -8682,6 +9605,17 @@ Propylformiat
 109-94-4
 110-74-7
 
+370
+652
+2
+45
+1469
+875
+35
+31
+161
+308
+162
 166
 163
 164
@@ -8693,6 +9627,17 @@ Propylformiat
 26
 117
 
+278
+279
+280
+282
+285
+286
+309
+310
+311
+312
+313
 314
 315
 316
@@ -8703,6 +9648,52 @@ Propylformiat
 321
 339
 340
+
+86
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+Mindestens 94 %; sekundäre Komponente
+4–6 % Propylalkohol
+
+JECFA
+EFSA
+JECFA
+JECFA
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+SCF/CoE
+JECFA
+EFSA
+JECFA
+JECFA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
 09.074 Heptylformiat
 
@@ -8752,90 +9743,28 @@ Propylformiat
 
 347
 
-09.081 alpha-Terpinylformiat
-
-2153-26-6
-
-367
-
-348
-
-67
-
-Mindestens 94 %; sekundäre Komponente
-4–6 % Propylalkohol
-Mindestens 94 %; sekundäre Komponente
-1–5 % Heptanal
-Mindestens 85 %; sekundäre Komponenten 8–10 % Geraniol und 2–4 % Nerol
-Mindestens 90 %; sekundäre Komponente
-5–10 % Citronellol
-Mindestens 85 %; sekundäre Komponente
-10–13 % Rhodinol
-Mindestens 90 %; sekundäre Komponente
-6–8 % Linalool
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-SCF/CoE
-JECFA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
+09.081
 09.082
 09.083
 09.084
 09.085
 09.086
 
-DL-Bornylformiat
-Phenethylformiat
-3-Phenylpropylformiat
-Cinnamylformiat
-2-Methyl-1-phenyl-2-propylformiat
-
+2153-26-6
 7492-41-3
 104-62-1
 104-64-3
 104-65-4
 10058-43-2
 
+367
 1389
 988
 637
 649
 1654
 
+348
 349
 350
 351
@@ -8859,15 +9788,81 @@ Cinnamylformiat
 355
 
 09.089 Isoeugenylformiat
-09.090 alpha-Pentylcinnamylformiat
 
 7774-96-1
-7493-79-0
 
 1261
-676
 
 356
+
+87
+
+Chemische Bezeichnung
+
+alpha-Terpinylformiat
+DL-Bornylformiat
+Phenethylformiat
+3-Phenylpropylformiat
+Cinnamylformiat
+2-Methyl-1-phenyl-2-propylformiat
+
+Mindestens 94 %; sekundäre Komponente
+1–5 % Heptanal
+Mindestens 85 %; sekundäre Komponenten 8–10 % Geraniol und 2–4 % Nerol
+Mindestens 90 %; sekundäre Komponente
+5–10 % Citronellol
+Mindestens 85 %; sekundäre Komponente
+10–13 % Rhodinol
+Mindestens 90 %; sekundäre Komponente
+6–8 % Linalool
+
+Mindestens 93 %; sekundäre Komponente
+5–7 % alpha,alpha-Dimethylphenethylalkohol
+Mindestens 90 %; sekundäre Komponente
+8 % Anisylalkohol
+Mindestens 94 %; sekundäre Komponente
+2–3 % Eugenol
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.090 alpha-Pentylcinnamylformiat
+
+7493-79-0
+
+676
+
 357
 
 09.091
@@ -8916,76 +9911,18 @@ Pentylheptanoat
 370
 
 09.099 Ethyldodecanoat
-
-106-33-2
-
-37
-
-375
-
-68
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-Mindestens 93 %; sekundäre Komponente
-5–7 % alpha,alpha-Dimethylphenethylalkohol
-Mindestens 90 %; sekundäre Komponente
-8 % Anisylalkohol
-Mindestens 94 %; sekundäre Komponente
-2–3 % Eugenol
-
-EFSA
-EFSA
-EFSA
-EFSA
-
-Mindestens 85 %; sekundäre Komponente
-10–12 % alpha-Amylcinnamylalkohol
-
-*
-Mindestens 93 %; sekundäre Komponente
-4–7 % n-Amyl 2-methylhexanoat
-
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
 09.100 Butyldodecanoat
 09.101 Methyldodecanoat
 
+106-33-2
 106-18-3
 111-82-0
 
+37
 181
 180
 
+375
 376
 377
 
@@ -9001,6 +9938,84 @@ sofern nicht anders angegeben
 09.104
 09.105
 09.106
+
+6309-51-9
+124-06-1
+110-27-0
+124-10-7
+
+182
+38
+311
+183
+
+379
+385
+386
+387
+
+88
+
+Chemische Bezeichnung
+
+3-Methylbutyldodecanoat
+Ethyltetradecanoat
+Isopropyltetradecanoat
+Methyltetradecanoat
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+Mindestens 85 %; sekundäre Komponente
+10–12 % alpha-Amylcinnamylalkohol
+
+EFSA
+
+*
+Mindestens 93 %; sekundäre Komponente
+4–7 % n-Amyl 2-methylhexanoat
+
+Mindestens 94 %; sekundäre Komponenten 3–6 % Methyltetradecanoat;
+2–5 % Methyldecanoat; 1–2 % Methylhexadecanoat
+Mindestens 90 %; sekundäre Komponenten 3–6 % p-Tolyltetradecanoat;
+2–5 % p-Tolyldecanoat;
+1–2 % p-Tolylhexadecanoat
+
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+
+EFSA
+
+JECFA
+JECFA
+JECFA
+JECFA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
 09.107
 09.108
 09.109
@@ -9012,59 +10027,6 @@ sofern nicht anders angegeben
 09.115
 09.116
 
-6309-51-9
-124-06-1
-110-27-0
-124-10-7
-123-29-5
-1731-84-6
-7493-72-3
-7779-70-6
-106-32-1
-638-25-5
-1117-55-1
-2306-88-9
-7786-48-3
-10024-64-3
-
-182
-38
-311
-183
-34
-179
-6
-48
-33
-174
-175
-177
-178
-365
-
-379
-385
-386
-387
-388
-389
-390
-391
-392
-393
-394
-395
-396
-397
-
-69
-
-Chemische Bezeichnung
-
-3-Methylbutyldodecanoat
-Ethyltetradecanoat
-Isopropyltetradecanoat
-Methyltetradecanoat
 Ethylnonanoat
 Methylnonanoat
 Allylnonanoat
@@ -9076,25 +10038,118 @@ Octyloctanoat
 Nonyloctanoat
 Linalyloctanoat
 
+123-29-5
+1731-84-6
+7493-72-3
+7779-70-6
+106-32-1
+638-25-5
+1117-55-1
+2306-88-9
+7786-48-3
+10024-64-3
+
+34
+179
+6
+48
+33
+174
+175
+177
+178
+365
+
+388
+389
+390
+391
+392
+393
+394
+395
+396
+397
+
+09.117
+09.118
+09.119
+09.120
+09.121
+09.122
+09.123
+09.124
+09.125
+09.126
+09.127
+
+Methyloctanoat
+Heptyloctanoat
+Allyloctanoat
+3-Methylbutyloctanoat
+Ethylpropionat
+Propylpropionat
+Isopropylpropionat
+Butylpropionat
+Isobutylpropionat
+Octylpropionat
+Decylpropionat
+
+111-11-5
+4265-97-8
+4230-97-1
+2035-99-6
+105-37-3
+106-36-5
+637-78-5
+590-01-2
+540-42-1
+142-60-9
+5454-19-3
+
+173
+176
+5
+47
+28
+142
+306
+143
+148
+145
+146
+
+398
+399
+400
+401
+402
+403
+404
+405
+406
+407
+408
+
+89
+
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
-
-JECFA
-JECFA
-
-Mindestens 94 %; sekundäre Komponenten 3–6 % Methyltetradecanoat;
-2–5 % Methyldecanoat; 1–2 % Methylhexadecanoat
-Mindestens 90 %; sekundäre Komponenten 3–6 % p-Tolyltetradecanoat;
-2–5 % p-Tolyldecanoat;
-1–2 % p-Tolylhexadecanoat
-
-EFSA
 
 *
 
 Mindestens 93 %; sekundäre Komponenten 2–3 % Linalool und 2–3 % Octansäure
 
+*
+
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
 JECFA
 JECFA
 JECFA
@@ -9116,8 +10171,6 @@ Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
-Chemische Bezeichnung
-
 CAS-Nr.
 
 JECFANr.
@@ -9125,69 +10178,12 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-09.117
-09.118
-09.119
-09.120
-09.121
-09.122
-09.123
-09.124
-09.125
-09.126
-09.127
-09.128
+09.128 Geranylpropionat
 
-Methyloctanoat
-Heptyloctanoat
-Allyloctanoat
-3-Methylbutyloctanoat
-Ethylpropionat
-Propylpropionat
-Isopropylpropionat
-Butylpropionat
-Isobutylpropionat
-Octylpropionat
-Decylpropionat
-Geranylpropionat
-
-111-11-5
-4265-97-8
-4230-97-1
-2035-99-6
-105-37-3
-106-36-5
-637-78-5
-590-01-2
-540-42-1
-142-60-9
-5454-19-3
 105-90-8
 
-173
-176
-5
-47
-28
-142
-306
-143
-148
-145
-146
 62
 
-398
-399
-400
-401
-402
-403
-404
-405
-406
-407
-408
 409
 
 09.129 Citronellylpropionat
@@ -9212,6 +10208,17 @@ Geranylpropionat
 09.134
 09.135
 09.136
+09.137
+09.138
+09.139
+09.140
+09.141
+09.142
+09.143
+09.144
+09.145
+09.146
+09.147
 
 2756-56-1
 122-63-4
@@ -9219,6 +10226,17 @@ Geranylpropionat
 554-12-1
 624-54-4
 105-68-0
+122-70-3
+122-74-7
+2445-76-3
+6222-35-1
+105-89-5
+80-27-3
+97-45-0
+120-45-6
+7549-33-9
+7493-76-7
+539-82-2
 
 1391
 842
@@ -9231,8 +10249,21 @@ Geranylpropionat
 415
 416
 417
+418
+419
+420
+421
+422
+423
+424
+425
+426
+441
+465
 
-70
+90
+
+Chemische Bezeichnung
 
 DL-Isobornylpropionat
 Benzylpropionat
@@ -9240,14 +10271,34 @@ Cinnamylpropionat
 Methylpropionat
 Pentylpropionat
 3-Methylbutylpropionat
+Phenethylpropionat
+3-Phenylpropylpropionat
+Hexylpropionat
+Cyclohexylpropionat
+Rhodinylpropionat
+Terpinylpropionat
+Carvylpropionat
+1-Phenethylpropionat
+p-Anisylpropionat
+Allylundec-10-enoat
+Ethylvalerat
 
 44
+990
+639
+144
+1097
+64
+369
+383
+802
+874
+9
+30
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
-
-*
 
 Mindestens 92 %; sekundäre Komponenten 3–4 % Geraniol und 1–2 % Nerol
 Mindestens 90 %; sekundäre Komponente
@@ -9258,22 +10309,25 @@ Mindestens 94 %; sekundäre Komponente
 JECFA
 JECFA
 JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
+
+*
+
 EFSA
 EFSA
 EFSA
 JECFA
 SCF/CoE
+JECFA
+EFSA
+EFSA
+JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+JECFA
 JECFA
 
 817.022.41
@@ -9291,80 +10345,25 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-09.137
-09.138
-09.139
-09.140
-09.141
-09.142
-09.143
-09.144
-09.145
-09.146
-09.147
 09.148
 09.149
 09.150
 09.151
 
-Phenethylpropionat
-3-Phenylpropylpropionat
-Hexylpropionat
-Cyclohexylpropionat
-Rhodinylpropionat
-Terpinylpropionat
-Carvylpropionat
-1-Phenethylpropionat
-p-Anisylpropionat
-Allylundec-10-enoat
-Ethylvalerat
 Butylvalerat
 Pentylvalerat
 (E)-Geranylvalerat
 Citronellylvalerat
 
-122-70-3
-122-74-7
-2445-76-3
-6222-35-1
-105-89-5
-80-27-3
-97-45-0
-120-45-6
-7549-33-9
-7493-76-7
-539-82-2
 591-68-4
 2173-56-0
 10402-47-8
 7540-53-6
 
-990
-639
-144
-1097
-64
-369
-383
-802
-874
-9
-30
 160
 1821
 69
 
-418
-419
-420
-421
-422
-423
-424
-425
-426
-441
-465
 466
 467
 468
@@ -9376,6 +10375,7 @@ Citronellylvalerat
 09.156
 09.157
 09.158
+09.159
 
 Benzylvalerat
 DL-Bornylvalerat
@@ -9383,6 +10383,7 @@ Menthylvalerat
 Methyl-2-nonynoat
 Ethyl-2-nonynoat
 Methyl-2-octynoat
+Pentylformiat
 
 10361-39-4
 7549-41-9
@@ -9390,12 +10391,14 @@ Methyl-2-octynoat
 111-80-8
 10031-92-2
 111-12-6
+638-49-3
 
 1392
 1852
 1356
 1352
 1357
+119
 
 470
 471
@@ -9403,59 +10406,6 @@ Methyl-2-octynoat
 479
 480
 481
-
-71
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-Mindestens 85 %; sekundäre Komponente
-10–12 % Rhodinol
-
-EFSA
-EFSA
-JECFA
-EFSA
-JECFA
-JECFA
-JECFA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-SCF/CoE
-EFSA
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-09.159 Pentylformiat
-
-638-49-3
-
-119
-
 497
 
 09.160 Cyclohexylformiat
@@ -9490,78 +10440,31 @@ sofern nicht anders angegeben
 09.166
 09.167
 09.168
-09.169
-09.171
-09.174
-09.176
-09.178
-09.179
-09.180
-09.181
-09.182
-09.185
 
 625-55-8
 5870-93-9
 999-40-6
 103-52-6
-105-91-9
-77-54-3
-613-70-7
-1200-67-5
-93-92-5
-7775-38-4
-112-39-0
-2396-77-2
-624-24-8
-592-20-1
 
 304
 154
 67
 991
-63
 
 503
 504
 505
 506
-509
-527
-552
-565
-573
-574
-581
-583
-588
-607
 
-72
-
-Chemische Bezeichnung
+91
 
 Isopropylformiat
 Heptylbutyrat
 Nerylbutyrat
 Phenethylbutyrat
-Nerylpropionat
-Cedrylacetat
-2-Methoxyphenylacetat
-DL-Isobornylformiat
-1-Phenethylacetat
-1-Phenethylformiat
-Methylhexadecanoat
-Methylhex-2-enoat
-Methylvalerat
-2-Oxopropylacetat
 
-718
-1390
-801
-800
-
-159
+Mindestens 85 %; sekundäre Komponente
+10–12 % Rhodinol
 
 Mindestens 92 %; sekundäre Komponente
 4–8 % n-Amylalkohol
@@ -9576,6 +10479,16 @@ der Verwendung der
 (Höchstmengen) Bewertung
 
 JECFA
+SCF/CoE
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
 EFSA
 JECFA
 JECFA
@@ -9585,6 +10498,137 @@ JECFA
 JECFA
 JECFA
 EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.169
+09.171
+09.174
+09.176
+09.178
+09.179
+09.180
+09.181
+09.182
+09.185
+09.186
+09.188
+09.189
+09.191
+09.192
+09.193
+09.194
+09.197
+09.198
+09.200
+09.201
+09.202
+
+Nerylpropionat
+Cedrylacetat
+2-Methoxyphenylacetat
+DL-Isobornylformiat
+1-Phenethylacetat
+1-Phenethylformiat
+Methylhexadecanoat
+Methylhex-2-enoat
+Methylvalerat
+2-Oxopropylacetat
+sec-Butan-3-onylacetat
+Pentyldecanoat
+1-Phenylpropylbutyrat
+Ethylhex-3-enoat
+Ethyloleat
+Ethylhexadecanoat
+Ethyl (E,E)-hexa-2,4-diensäure
+Hex-3(cis)-enylacetat
+Isopentylvalerat
+1-Methyl-3-phenylpropylacetat
+Phenethylvalerat
+Propylvalerat
+
+105-91-9
+77-54-3
+613-70-7
+1200-67-5
+93-92-5
+7775-38-4
+112-39-0
+2396-77-2
+624-24-8
+592-20-1
+4906-24-5
+5933-87-9
+10031-86-4
+2396-83-0
+111-62-6
+628-97-7
+2396-84-1
+3681-71-8
+2050-09-1
+10415-88-0
+7460-74-4
+141-06-0
+
+63
+
+509
+527
+552
+565
+573
+574
+581
+583
+588
+607
+608
+611
+628
+
+92
+
+718
+1390
+801
+800
+
+159
+406
+823
+335
+345
+39
+1178
+134
+816
+
+633
+634
+635
+644
+648
+671
+673
+679
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
 JECFA
 EFSA
 EFSA
@@ -9594,6 +10638,18 @@ EFSA
 EFSA
 EFSA
 JECFA
+SCF/CoE
+JECFA
+SCF/CoE
+EFSA
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+SCF/CoE
+EFSA
+EFSA
 SCF/CoE
 
 817.022.41
@@ -9611,81 +10667,34 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-09.186
-09.188
-09.189
-09.191
-09.192
-09.193
-09.194
-09.197
-09.198
-09.200
-09.201
-09.202
 09.204
 09.205
 09.208
 09.209
 09.210
 
-sec-Butan-3-onylacetat
-Pentyldecanoat
-1-Phenylpropylbutyrat
-Ethylhex-3-enoat
-Ethyloleat
-Ethylhexadecanoat
-Ethyl (E,E)-hexa-2,4-diensäure
-Hex-3(cis)-enylacetat
-Isopentylvalerat
-1-Methyl-3-phenylpropylacetat
-Phenethylvalerat
-Propylvalerat
 Ethyloctadeca-9,12-dienoat
 Ethyloctadeca-9,12,15-trienoat
 Butyloleat
 Butyloctanoat
 Ethyloctadecanoat
 
-4906-24-5
-5933-87-9
-10031-86-4
-2396-83-0
-111-62-6
-628-97-7
-2396-84-1
-3681-71-8
-2050-09-1
-10415-88-0
-7460-74-4
-141-06-0
 544-35-4
 1191-41-9
 142-77-8
 589-75-3
 111-61-5
 
-406
-
-608
-611
-628
-
 40
 
-633
-634
-635
-644
-648
-671
-673
-679
 711
 712
 741
 742
 745
+
+09.211 Glyceryltributyrat
+09.212 Nerylformiat
 
 60-01-5
 2142-94-1
@@ -9695,64 +10704,6 @@ Ethyloctadecanoat
 
 747
 2060
-
-09.211 Glyceryltributyrat
-09.212 Nerylformiat
-
-73
-
-823
-335
-345
-39
-1178
-134
-816
-
-Mindestens 89 %; sekundäre Komponenten 6–7 % Ethylpalmitat und Ethylester
-anderer Fettsäuren
-Mindestens 90 %; sekundäre Komponenten 4–6 % Geraniol, 1–3 % Nerol und
-Formiatester von Citronellol, Geraniol
-und Rhodinol
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-JECFA
-SCF/CoE
-EFSA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-SCF/CoE
-EFSA
-EFSA
-SCF/CoE
-SCF/CoE
-SCF/CoE
-SCF/CoE
-SCF/CoE
-JECFA
-EFSA
-JECFA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
 
 09.213
 09.214
@@ -9766,39 +10717,6 @@ sofern nicht anders angegeben
 09.228
 09.230
 09.231
-09.232
-09.233
-09.234
-09.235
-09.236
-09.237
-09.238
-09.239
-09.240
-09.244
-
-Nerylacetat
-Undec-10-enylacetat
-Carvylacetat
-Dihydrocarvylacetat
-DL-Isobornylacetat
-1R,2S,5R-Isopulegylacetat
-Piperonylacetat
-1,3-Nonandiolacetat
-1,1-Dimethyl-2-phenethylacetat
-o-Tolylacetat
-Cyclohexylbutyrat
-1-Phenylethylbutyrat
-1,1-Dimethyl-2-phenethylbutyrat
-Allylpropionat
-Methylnon-2-enoat
-Butyldec-2-enoat
-Methylundec-9-enoat
-Ethylundec-10-enoat
-Butylundec-10-enoat
-Methyl-2-undecynoat
-Hex-3(cis)-enylformiat
-Allylhexanoat
 
 141-12-8
 112-19-6
@@ -9812,16 +10730,6 @@ Allylhexanoat
 533-18-6
 1551-44-6
 3460-44-4
-10094-34-5
-2408-20-0
-111-79-5
-7492-45-7
-5760-50-9
-692-86-4
-109-42-2
-10522-18-6
-33467-73-1
-123-68-2
 
 59
 136
@@ -9835,16 +10743,6 @@ Allylhexanoat
 698
 1094
 803
-1656
-1
-1813
-1348
-342
-343
-344
-1358
-123
-3
 
 2061
 2062
@@ -9858,206 +10756,56 @@ Allylhexanoat
 2078
 2082
 2083
-2084
-2094
-2099
-2100
-2101
-10634
-2103
-2111
-2153
-2181
 
-74
+93
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-*
-
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-JECFA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-09.246
-09.247
-09.248
-09.249
-09.250
-09.251
-09.253
-09.254
-09.256
-09.258
-09.260
-09.261
-09.262
-09.263
-09.264
-09.265
-09.266
-09.267
-09.268
-09.269
-09.270
-09.271
-
-Butyloctadecanoat
-Allylcrotonat
-Ethyl-trans-2-butenoat
-1-Methyl-2-phenetylbutyrat
-Isobutylvalerat
-Methyldecanoat
-2-Isopropyl-5-methylphenylacetat
-3-Octylacetat
-Propylnonanoat
-D-Glucosepentaacetat
-Ethyl-(E,Z)-deca-2,4-dienoat
-2-Phenethylhexanoat
-Phenethyloctanoat
-Glyceryltripropionat
-sec-Butan-3-onylbutyrat
-Ethyloct-4-enoat
-Hexyl-2-butenoat
-Methylhex-3-enoat
-Methyloct-4(cis)-enoat
-Fenchylacetat
-Hex-3-enylbutyrat
-Hex-3-enylhexanoat
-
-123-95-5
-20474-93-5
-623-70-1
-68922-11-2
-10588-10-0
-110-42-9
-528-79-0
-4864-61-3
-6513-03-7
-3891-59-6
-3025-30-7
-6290-37-5
-5457-70-5
-139-45-7
-84642-61-5
-34495-71-1
-19089-92-0
-2396-78-3
-21063-71-8
-13851-11-1
-16491-36-4
-31501-11-8
-
-184
-
-2189
-2222
-2244
-2276
-2303
-2304
-2308
-2347
-2351
-
-75
-
-814
-
-313
-
-1192
-995
-996
-921
-407
-338
-1807
-334
-337
-1399
-157
-165
-
-10574
-10882
-10884
-10657
-10525
-10619
-10688
-10801
-10834
-11769
-11859
-11779
+Nerylacetat
+Undec-10-enylacetat
+Carvylacetat
+Dihydrocarvylacetat
+DL-Isobornylacetat
+1R,2S,5R-Isopulegylacetat
+Piperonylacetat
+1,3-Nonandiolacetat
+1,1-Dimethyl-2-phenethylacetat
+o-Tolylacetat
+Cyclohexylbutyrat
+1-Phenylethylbutyrat
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+SCF/CoE
+SCF/CoE
+SCF/CoE
+SCF/CoE
+JECFA
+
+Mindestens 89 %; sekundäre Komponenten 6–7 % Ethylpalmitat und Ethylester
+anderer Fettsäuren
+
+EFSA
+JECFA
+
+Mindestens 90 %; sekundäre Komponenten 4–6 % Geraniol, 1–3 % Nerol und
+Formiatester von Citronellol, Geraniol
+und Rhodinol
+
 *
 
 JECFA
-EFSA
-EFSA
-EFSA
-SCF/CoE
-SCF/CoE
-EFSA
 JECFA
-SCF/CoE
-EFSA
-EFSA
+JECFA
+JECFA
 EFSA
 EFSA
 EFSA
 JECFA
-JECFA
 EFSA
-JECFA
-JECFA
 EFSA
-JECFA
-JECFA
+EFSA
+EFSA
 
 817.022.41
 
@@ -10074,6 +10822,174 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.232
+09.233
+09.234
+09.235
+09.236
+09.237
+09.238
+09.239
+09.240
+09.244
+09.246
+09.247
+09.248
+09.249
+09.250
+09.251
+09.253
+09.254
+09.256
+09.258
+09.260
+09.261
+
+1,1-Dimethyl-2-phenethylbutyrat
+Allylpropionat
+Methylnon-2-enoat
+Butyldec-2-enoat
+Methylundec-9-enoat
+Ethylundec-10-enoat
+Butylundec-10-enoat
+Methyl-2-undecynoat
+Hex-3(cis)-enylformiat
+Allylhexanoat
+Butyloctadecanoat
+Allylcrotonat
+Ethyl-trans-2-butenoat
+1-Methyl-2-phenetylbutyrat
+Isobutylvalerat
+Methyldecanoat
+2-Isopropyl-5-methylphenylacetat
+3-Octylacetat
+Propylnonanoat
+D-Glucosepentaacetat
+Ethyl-(E,Z)-deca-2,4-dienoat
+2-Phenethylhexanoat
+
+10094-34-5
+2408-20-0
+111-79-5
+7492-45-7
+5760-50-9
+692-86-4
+109-42-2
+10522-18-6
+33467-73-1
+123-68-2
+123-95-5
+20474-93-5
+623-70-1
+68922-11-2
+10588-10-0
+110-42-9
+528-79-0
+4864-61-3
+6513-03-7
+3891-59-6
+3025-30-7
+6290-37-5
+
+1656
+1
+1813
+1348
+342
+343
+344
+1358
+123
+3
+184
+
+2084
+2094
+2099
+2100
+2101
+10634
+2103
+2111
+2153
+2181
+2189
+2222
+2244
+2276
+2303
+2304
+2308
+2347
+2351
+
+94
+
+814
+
+313
+
+1192
+995
+
+10574
+10882
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+*
+
+EFSA
+JECFA
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+EFSA
+SCF/CoE
+SCF/CoE
+EFSA
+JECFA
+SCF/CoE
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.262
+09.263
+09.264
+09.265
+09.266
+09.267
+09.268
+09.269
+09.270
+09.271
 09.273
 09.274
 09.275
@@ -10081,6 +10997,16 @@ sofern nicht anders angegeben
 09.277
 09.278
 
+Phenethyloctanoat
+Glyceryltripropionat
+sec-Butan-3-onylbutyrat
+Ethyloct-4-enoat
+Hexyl-2-butenoat
+Methylhex-3-enoat
+Methyloct-4(cis)-enoat
+Fenchylacetat
+Hex-3-enylbutyrat
+Hex-3-enylhexanoat
 Isobutylcrotonat
 Ethylundecanoat
 Hept-3(trans)-enylacetat
@@ -10088,6 +11014,16 @@ Oct-2-enylacetat
 Oct-2(trans)-enylbutyrat
 p-Mentha-1,8-dien-7-ylacetat
 
+5457-70-5
+139-45-7
+84642-61-5
+34495-71-1
+19089-92-0
+2396-78-3
+21063-71-8
+13851-11-1
+16491-36-4
+31501-11-8
 589-66-2
 627-90-7
 1576-77-8
@@ -10095,6 +11031,16 @@ p-Mentha-1,8-dien-7-ylacetat
 84642-60-4
 15111-96-3
 
+996
+921
+407
+338
+1807
+334
+337
+1399
+157
+165
 1206
 36
 135
@@ -10102,6 +11048,16 @@ p-Mentha-1,8-dien-7-ylacetat
 1368
 975
 
+10884
+10657
+10525
+10619
+10688
+10801
+10834
+11769
+11859
+11779
 10706
 10633
 10662
@@ -10117,57 +11073,23 @@ p-Mentha-1,8-dien-7-ylacetat
 
 11927
 
-09.281
-09.282
-09.283
-09.284
-09.285
-09.286
-09.287
-09.288
+09.281 Oct-1-en-3-ylacetat
+09.282 Oct-1-en-3-ylbutyrat
+09.283 (E)-Ethyldec-2-enoat
 
 2442-10-6
 16491-54-6
 7367-88-6
-76649-16-6
-7367-82-0
-624-41-9
-28316-62-3
-3572-06-3
 
 1836
 1837
 1814
-341
-1812
-138
 
 11716
 
-36789-59-0
-69925-33-3
-61444-38-0
+95
 
-969
-339
-336
-
-Oct-1-en-3-ylacetat
-Oct-1-en-3-ylbutyrat
-(E)-Ethyldec-2-enoat
-Ethyldec-4-enoat
-Ethyloct-2(trans)-enoat
-2-Methylbutylacetat
-Propyldeca-2,4-dienoat
-4-(4-Acetoxyphenyl)butan-2-on
-
-09.289 alpha-Campholenacetat
-09.290 Ethylocta-4,7-dienoat
-09.291 Hex-3-enylhex-3-enoat
-
-76
-
-731
+10577
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -10184,51 +11106,91 @@ In den Kategorien 1, 3, 5,
 Mindestens 92 %; sekundäre Komponente
 5–8 % Monoacetat
 
+EFSA
+EFSA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+EFSA
+EFSA
+EFSA
+
 JECFA
 *
 *
 
-10577
-10578
-10617
-10762
-10889
-Mindestens 93 %; sekundäre Komponente
-2–5 % ortho-Isomer
-
-EFSA
-JECFA
-JECFA
 EFSA
 EFSA
 EFSA
-
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-JECFA
-EFSA
-EFSA
-EFSA
-JECFA
-JECFA
 
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
+
+Chemische Bezeichnung
 
 CAS-Nr.
 
 JECFANr.
 
-09.292 Hexyl-2-hexenoat
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
+09.284
+09.285
+09.286
+09.287
+09.288
+
+Ethyldec-4-enoat
+Ethyloct-2(trans)-enoat
+2-Methylbutylacetat
+Propyldeca-2,4-dienoat
+4-(4-Acetoxyphenyl)butan-2-on
+
+76649-16-6
+7367-82-0
+624-41-9
+28316-62-3
+3572-06-3
+
+341
+1812
+138
+
+10578
+10617
+10762
+10889
+
+09.289
+09.290
+09.291
+09.292
+
+alpha-Campholenacetat
+Ethylocta-4,7-dienoat
+Hex-3-enylhex-3-enoat
+Hexyl-2-hexenoat
+
+36789-59-0
+69925-33-3
+61444-38-0
 33855-57-1
 
+969
+339
+336
 1810
 
 09.294 2-Methylbenzylacetat
@@ -10262,46 +11224,33 @@ JECFANr.
 
 09.303 Hept-2-enylisovalerat
 09.304 sec-Heptylisovalerat
-09.305 beta-Ionylacetat
 
 253596-70-2 1799
 238757-71-6
-22030-19-9 1409
 
 10664
 10806
-10702
 
-09.306 2-Methoxycinnamylacetat (Isomerengemisch)
-09.307 2-Methylbutyldodecanoat
-09.312 Allylhexa-2,4-dienoat
-09.313 Benzyl-2-methylbutyrat
-09.314 Benzylcrotonat
-09.315 Benzyldodecanoat
+96
 
-110823-66-0
-
-10752
-
-77
-
-Chemische Bezeichnung
-
-93815-53-3
-7493-75-6
-56423-40-6
-65416-24-2
-140-25-0
-
-8
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+731
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+JECFA
+EFSA
+JECFA
+EFSA
+EFSA
+
+Mindestens 93 %; sekundäre Komponente
+2–5 % ortho-Isomer
+
+EFSA
+JECFA
+JECFA
 EFSA
 
 Mindestens 92 %; sekundäre Komponente
@@ -10309,10 +11258,6 @@ Mindestens 92 %; sekundäre Komponente
 Mindestens 98 % (Summe der o-, m-,
 p-Isomere)
 11800
-
-10766
-2182
-10523
 
 EFSA
 JECFA
@@ -10326,85 +11271,65 @@ gorien 1, 3,
 4.2, 5, 6, 7,
 14.1 und 14.2
 *
-Mindestens 92 %; sekundäre Komponenten 2–5 % Essigsäure und 1–2 % betaIonol
-
-*
 
 EFSA
 EFSA
 EFSA
 
-EFSA
-EFSA
-EFSA
-EFSA
-
-*
-
-EFSA
-JECFA/EFSA
-EFSA
 EFSA
 EFSA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
-
-09.316
-09.317
-09.318
-09.319
-09.321
-09.323
-09.324
-09.325
-09.326
-09.327
-09.328
-09.329
-09.330
-09.331
-09.332
-09.333
-09.334
-09.335
-09.337
-09.339
-
-Chemische Bezeichnung
-
-Benzylhexanoat
-Benzyllactat
-Benzyloctanoat
-DL-Bornylbutyrat
-Butyl-2-methylbut-2(cis)-enoat
-sec-Butylacetat
-Butylbut-(2E)-enoat
-sec-Butylbutyrat
-Butyldeca-(2E,4Z)-dienoat
-Butyldecanoat
-sec-Butylformiat
-Butylhex-2-enoat
-Butylhex-(3E)-enoat
-Butylhexadecanoat
-sec-Butylhexanoat
-sec-Butyllactat
-Butylnonanoat
-Butyloct-2-enoat
-Carvacrylacetat
-Cinnamyl-2-methylcrotonat (Isomerengemisch)
-09.340 Citronellyl-2-methylbut-2-enoat
-09.341 Citronellylhexanoat
-
-78
 
 CAS-Nr.
 
 JECFANr.
 
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.305 beta-Ionylacetat
+
+22030-19-9
+
+1409
+
+10702
+
+09.306 2-Methoxycinnamylacetat (Isomerengemisch)
+09.307 2-Methylbutyldodecanoat
+09.312 Allylhexa-2,4-dienoat
+09.313 Benzyl-2-methylbutyrat
+09.314 Benzylcrotonat
+09.315 Benzyldodecanoat
+09.316 Benzylhexanoat
+09.317 Benzyllactat
+09.318 Benzyloctanoat
+09.319 DL-Bornylbutyrat
+09.321 Butyl-2-methylbut-2(cis)-enoat
+09.323 sec-Butylacetat
+09.324 Butylbut-(2E)-enoat
+09.325 sec-Butylbutyrat
+09.326 Butyldeca-(2E,4Z)-dienoat
+09.327 Butyldecanoat
+09.328 sec-Butylformiat
+09.329 Butylhex-2-enoat
+09.330 Butylhex-(3E)-enoat
+
+110823-66-0
+
+10752
+
+93815-53-3
+7493-75-6
+8
+56423-40-6
+65416-24-2
+140-25-0
 6938-45-0
 2051-96-9
 10276-85-4
@@ -10418,20 +11343,14 @@ JECFANr.
 589-40-2
 13416-74-5
 118869-62-8
-111-06-8
-820-00-8
-18449-60-0
-50623-57-9
-57403-32-4
-6380-28-5
-61792-12-9
-24717-85-9
-10580-25-3
 
-1823
+10766
+2182
+10523
 
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+97
+
+Chemische Bezeichnung
 
 10521
 
@@ -10441,20 +11360,21 @@ sofern nicht anders angegeben
 10530
 10532
 
-10533
-
-10536
+Mindestens 92 %; sekundäre Komponenten 2–5 % Essigsäure und 1–2 % betaIonol
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+*
+
 EFSA
 EFSA
+
+*
+
 EFSA
-EFSA
-EFSA
-EFSA
+JECFA/EFSA
 EFSA
 EFSA
 EFSA
@@ -10474,7 +11394,7 @@ EFSA
 
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
@@ -10482,29 +11402,23 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-09.342
-09.345
-09.346
-09.347
-09.348
-09.349
-09.350
-09.351
-09.352
-09.353
-09.354
-09.355
-09.356
-09.358
-09.360
-09.362
-09.363
-09.364
-09.365
-09.367
-09.368
-09.370
+09.331
+09.332
+09.333
+09.334
+09.335
+09.337
+09.339
 
+Butylhexadecanoat
+sec-Butylhexanoat
+sec-Butyllactat
+Butylnonanoat
+Butyloct-2-enoat
+Carvacrylacetat
+Cinnamyl-2-methylcrotonat (Isomerengemisch)
+Citronellyl-2-methylbut-2-enoat
+Citronellylhexanoat
 Cyclogeranylacetat
 Diisopentylsuccinat
 Dibutylmalat
@@ -10518,16 +11432,35 @@ Diethyloxalat
 Diethylpentandioat
 neo-Dihydrocarvylacetat
 1,1-Dimethylethylpropionat
-3,7-Dimethyloctylacetat
-Ethyl-2-acetoxypropionat
-Ethyl-2-hydroxy-4-methylbenzoat
-Ethyl-2-methoxybenzoat
-Ethyl-2-phenylpropionat
-Ethyl-3-methylcrotonat
-Ethyl-4-hydroxybenzoat
-Ethyl-4-methylpent-3-enoat
-Ethyldec-9-enoat
 
+111-06-8
+820-00-8
+18449-60-0
+50623-57-9
+57403-32-4
+6380-28-5
+61792-12-9
+
+09.340
+09.341
+09.342
+09.345
+09.346
+09.347
+09.348
+09.349
+09.350
+09.351
+09.352
+09.353
+09.354
+09.355
+09.356
+
+98
+
+24717-85-9
+10580-25-3
 69842-11-1
 818-04-2
 6280-99-5
@@ -10541,22 +11474,17 @@ Ethyldec-9-enoat
 818-38-2
 56422-50-5
 20487-40-5
-20780-49-8
-2985-28-6
-60770-00-5
-7335-26-4
-2510-99-8
-638-10-8
-120-47-8
-6849-18-9
-67233-91-4
-
-79
 
 JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
+
+10533
+
+10536
+
+1823
 
 10555
 
@@ -10564,11 +11492,6 @@ sofern nicht anders angegeben
 10549
 
 10859
-10899
-
-10610
-10615
-10579
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -10599,7 +11522,7 @@ EFSA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
 
@@ -10607,11 +11530,15 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
+09.358
+09.360
+09.362
+09.363
+09.364
+09.365
+09.367
+09.368
+09.370
 09.371
 09.372
 09.374
@@ -10625,12 +11552,16 @@ sofern nicht anders angegeben
 09.385
 09.386
 09.387
-09.388
-09.390
-09.391
-09.392
-09.394
 
+3,7-Dimethyloctylacetat
+Ethyl-2-acetoxypropionat
+Ethyl-2-hydroxy-4-methylbenzoat
+Ethyl-2-methoxybenzoat
+Ethyl-2-phenylpropionat
+Ethyl-3-methylcrotonat
+Ethyl-4-hydroxybenzoat
+Ethyl-4-methylpent-3-enoat
+Ethyldec-9-enoat
 Ethyldeca-2,4,7-trienoat
 Ethyldodec-(2E)-enoat
 Ethylhept-(2E)-enoat
@@ -10644,12 +11575,16 @@ Geranyl-2-methylcrotonat
 Hept-2-enylacetat
 sec-Hept-4(cis)-enylacetat
 Heptyl-2-methylbutyrat
-sec-Heptylacetat
-Heptylhexanoat
-sec-Heptylhexanoat
-Heptylisovalerat
-E-Hex-2-enylacetat
 
+20780-49-8
+2985-28-6
+60770-00-5
+7335-26-4
+2510-99-8
+638-10-8
+120-47-8
+6849-18-9
+67233-91-4
 78417-28-4
 28290-90-6
 54340-72-6
@@ -10663,110 +11598,94 @@ E-Hex-2-enylacetat
 16939-73-4
 94088-33-2
 50862-12-9
-5921-82-4
-6976-72-3
-6624-58-4
-56423-43-9
-2497-18-9
 
-1193
+99
 
-10576
-10584
+JECFANr.
 
-1632
-
-10618
-10623
-10622
-
-1820
-1822
-1798
-
-11829
-10661
-
-1355
-
-10668
-10802
-10666
-10805
-10667
-643
-
-53398-80-4
-53398-83-7
-53398-78-0
-
-1378
-1375
-1376
-
-09.395 E -Hex-2-enylpropionat
-09.396 Hex-2-enylbutyrat
-09.397 Hex-2-enylformiat
-
-80
-
-11830
-11858
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-*
+10899
 
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+10610
 
-*
-*
-*
+1193
 
-EFSA
-EFSA
-EFSA
+1632
+
+1820
+1822
+1798
+
+10615
+10579
+10576
+10584
+
+10618
+10623
+10622
+
+11829
+10661
+10668
 
 *
 
-Mindestens 90 %; sekundäre Komponente
-5–6 % (Z)-2-Hexenylacetat
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
+Chemische Bezeichnung
+
 CAS-Nr.
 
-JECFANr.
+09.388
+09.390
+09.391
+09.392
+09.394
 
-09.398 Hex-(2E)-enylhexanoat
+sec-Heptylacetat
+Heptylhexanoat
+sec-Heptylhexanoat
+Heptylisovalerat
+E-Hex-2-enylacetat
 
-53398-86-0
-
-1381
-
+09.395
+09.396
+09.397
+09.398
 09.399
 09.400
 09.401
@@ -10778,42 +11697,42 @@ JECFANr.
 09.407
 09.408
 09.409
-09.410
-09.411
-09.412
-09.413
-09.414
-09.415
-09.416
-09.417
-09.418
 
-68698-59-9
-68133-78-8
-2308-18-1
-141-97-9
-591-60-6
-7779-75-1
-10032-00-5
-5396-89-4
-42078-65-9
-7779-81-9
-7452-79-1
-7493-69-8
-7493-65-4
-547-63-7
-97-62-1
-644-49-5
-617-50-5
-97-87-0
-97-85-8
-2445-72-9
+100
 
-1377
+JECFANr.
 
-81
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
-Chemische Bezeichnung
+5921-82-4
+6976-72-3
+6624-58-4
+56423-43-9
+2497-18-9
+
+1355
+
+10802
+10666
+10805
+10667
+643
+
+E -Hex-2-enylpropionat
+Hex-2-enylbutyrat
+Hex-2-enylformiat
+Hex-(2E)-enylhexanoat
+
+53398-80-4
+53398-83-7
+53398-78-0
+53398-86-0
+
+1378
+1375
+1376
+1381
 
 (2E)-Hexenylisovalerat
 Hex-2-enylphenylacetat
@@ -10826,16 +11745,20 @@ Benzyl-3-oxobutyrat
 2-Phenethyl-3-methylcrotonat
 Isobutyl-2-methylbut-2(cis)-enoat
 Ethyl-2-methylbutyrat
-Allyl-2-ethylbutyrat
-Allylcyclohexanbutyrat
-Methylisobutyrat
-Ethylisobutyrat
-Propylisobutyrat
-Isopropylisobutyrat
-Butylisobutyrat
-Isobutylisobutyrat
-Pentylisobutyrat
 
+68698-59-9
+68133-78-8
+2308-18-1
+141-97-9
+591-60-6
+7779-75-1
+10032-00-5
+5396-89-4
+42078-65-9
+7779-81-9
+7452-79-1
+
+1377
 598
 595
 596
@@ -10845,18 +11768,12 @@ Pentylisobutyrat
 998
 1213
 206
-11
-14
-185
-186
-187
-309
-188
-194
 
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+Mindestens 90 %; sekundäre Komponente
+5–6 % (Z)-2-Hexenylacetat
 
+11830
+11858
 Mindestens 93 %; sekundäre Komponenten 2–3 % Hexansäure und 2–3 %
 2-Hexenol
 
@@ -10869,6 +11786,110 @@ Mindestens 93 %; sekundäre Komponenten 2–3 % Hexansäure und 2–3 %
 246
 247
 265
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+*
+*
+*
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+
+*
+*
+
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+EFSA
+JECFA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.410
+09.411
+09.412
+09.413
+09.414
+09.415
+09.416
+09.417
+09.418
+09.419
+09.420
+09.421
+
+Allyl-2-ethylbutyrat
+Allylcyclohexanbutyrat
+Methylisobutyrat
+Ethylisobutyrat
+Propylisobutyrat
+Isopropylisobutyrat
+Butylisobutyrat
+Isobutylisobutyrat
+Pentylisobutyrat
+Isopentylisobutyrat
+Heptylisobutyrat
+Citronellylisobutyrat
+
+7493-69-8
+7493-65-4
+547-63-7
+97-62-1
+644-49-5
+617-50-5
+97-87-0
+97-85-8
+2445-72-9
+2050-01-3
+2349-13-5
+97-89-2
+
+11
+14
+185
+186
+187
+309
+188
+194
+49
+190
+71
+
 281
 283
 287
@@ -10878,67 +11899,6 @@ Mindestens 93 %; sekundäre Komponenten 2–3 % Hexansäure und 2–3 %
 291
 292
 293
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-EFSA
-
-*
-*
-
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-EFSA
-EFSA
-JECFA
-JECFA/EFSA
-JECFA/EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-
-*
-*
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-09.419 Isopentylisobutyrat
-09.420 Heptylisobutyrat
-09.421 Citronellylisobutyrat
-
-2050-01-3
-2349-13-5
-97-89-2
-
-49
-190
-71
-
 294
 295
 296
@@ -10962,15 +11922,6 @@ sofern nicht anders angegeben
 09.429
 09.430
 09.431
-09.432
-09.433
-09.434
-09.435
-09.436
-09.439
-09.441
-09.442
-09.443
 
 7774-65-4
 103-28-6
@@ -10979,15 +11930,6 @@ sofern nicht anders angegeben
 103-93-5
 5461-08-5
 2345-26-8
-2412-80-8
-97-64-3
-138-22-7
-539-88-8
-2052-15-5
-7554-12-3
-17373-84-1
-617-35-6
-7779-72-8
 
 371
 844
@@ -10996,15 +11938,6 @@ sofern nicht anders angegeben
 701
 895
 72
-216
-931
-932
-607
-608
-620
-615
-938
-939
 
 300
 301
@@ -11013,19 +11946,8 @@ sofern nicht anders angegeben
 304
 305
 306
-322
-371
-372
-373
-374
-382
-384
-430
-431
 
-82
-
-Chemische Bezeichnung
+101
 
 Terpinyl-2-methylpropionat
 Benzylisobutyrat
@@ -11034,24 +11956,27 @@ Phenethylisobutyrat
 p-Tolylisobutyrat
 Piperonylisobutyrat
 Geranylisobutyrat
-Methyl-4-methylvalerat
-Ethyllactat
-Butyllactat
-Ethyl-4-oxovalerat
-Butyl-4-oxovalerat
-Diethylmalat
-Butylethylmalonat
-Ethylpyruvat
-Isopentylpyruvat
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+*
 
 Mindestens 92 %; sekundäre Komponente
 3–5 % Citronellol
 Mindestens 92 %; sekundäre Komponenten 2–5 % Nerol und 1–2 % Geraniol
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
+JECFA/EFSA
+JECFA/EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
 JECFA
 JECFA
 JECFA
@@ -11062,174 +11987,6 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-JECFA
-JECFA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-09.444
-09.445
-09.446
-09.447
-09.448
-09.449
-09.450
-09.451
-09.452
-09.453
-09.454
-09.455
-09.456
-09.457
-09.458
-09.459
-09.460
-09.461
-09.462
-09.463
-09.464
-09.465
-
-Diethylsuccinat
-Dimethylsuccinat
-Diethyltartrat
-Ethylisovalerat
-Propylisovalerat
-Butylisovalerat
-Isopropylisovalerat
-Octylisovalerat
-Nonylisovalerat
-Geranylisovalerat
-Linalylisovalerat
-Menthylisovalerat
-DL-Bornylisovalerat
-DL-Isobornylisovalerat
-Benzylisovalerat
-Cinnamylisovalerat
-Citronellylisovalerat
-Terpinylisovalerat
-Methylisovalerat
-3-Methylbutyl-3-methylbutyrat
-Cyclohexylisovalerat
-Rhodinylisovalerat
-
-123-25-1
-106-65-0
-87-91-2
-108-64-5
-557-00-6
-109-19-3
-32665-23-9
-7786-58-5
-7786-47-2
-109-20-6
-1118-27-0
-16409-46-4
-76-50-6
-7779-73-9
-103-38-8
-140-27-2
-68922-10-1
-1142-85-4
-556-24-1
-659-70-1
-7774-44-9
-7778-96-3
-
-617
-616
-622
-196
-197
-198
-310
-200
-201
-75
-363
-432
-1393
-1394
-845
-654
-
-438
-439
-440
-442
-443
-444
-445
-446
-447
-448
-449
-450
-451
-452
-453
-454
-455
-456
-457
-458
-459
-460
-
-83
-
-372
-195
-50
-1096
-77
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-SCF/CoE
-JECFA
-JECFA
-JECFA
 EFSA
 JECFA
 
@@ -11248,6 +12005,174 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.432
+09.433
+09.434
+09.435
+09.436
+09.439
+09.441
+09.442
+09.443
+09.444
+09.445
+09.446
+09.447
+09.448
+09.449
+09.450
+09.451
+09.452
+09.453
+09.454
+09.455
+09.456
+
+Methyl-4-methylvalerat
+Ethyllactat
+Butyllactat
+Ethyl-4-oxovalerat
+Butyl-4-oxovalerat
+Diethylmalat
+Butylethylmalonat
+Ethylpyruvat
+Isopentylpyruvat
+Diethylsuccinat
+Dimethylsuccinat
+Diethyltartrat
+Ethylisovalerat
+Propylisovalerat
+Butylisovalerat
+Isopropylisovalerat
+Octylisovalerat
+Nonylisovalerat
+Geranylisovalerat
+Linalylisovalerat
+Menthylisovalerat
+DL-Bornylisovalerat
+
+2412-80-8
+97-64-3
+138-22-7
+539-88-8
+2052-15-5
+7554-12-3
+17373-84-1
+617-35-6
+7779-72-8
+123-25-1
+106-65-0
+87-91-2
+108-64-5
+557-00-6
+109-19-3
+32665-23-9
+7786-58-5
+7786-47-2
+109-20-6
+1118-27-0
+16409-46-4
+76-50-6
+
+216
+931
+932
+607
+608
+620
+615
+938
+939
+617
+616
+622
+196
+197
+198
+310
+200
+201
+75
+363
+432
+1393
+
+322
+371
+372
+373
+374
+382
+384
+430
+431
+438
+439
+440
+442
+443
+444
+445
+446
+447
+448
+449
+450
+451
+
+102
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+JECFA
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.457
+09.458
+09.459
+09.460
+09.461
+09.462
+09.463
+09.464
+09.465
 09.466
 09.467
 09.468
@@ -11258,6 +12183,15 @@ sofern nicht anders angegeben
 09.473
 09.474
 
+DL-Isobornylisovalerat
+Benzylisovalerat
+Cinnamylisovalerat
+Citronellylisovalerat
+Terpinylisovalerat
+Methylisovalerat
+3-Methylbutyl-3-methylbutyrat
+Cyclohexylisovalerat
+Rhodinylisovalerat
 Phenethylisovalerat
 3-Phenylpropylisovalerat
 alpha-Pentylcinnamylisovalerat
@@ -11268,6 +12202,15 @@ Isobutylisovalerat
 Octylisobutyrat
 Dibutylsebacat
 
+7779-73-9
+103-38-8
+140-27-2
+68922-10-1
+1142-85-4
+556-24-1
+659-70-1
+7774-44-9
+7778-96-3
 140-26-1
 5452-07-3
 7493-80-3
@@ -11278,6 +12221,14 @@ Dibutylsebacat
 109-15-9
 109-43-3
 
+1394
+845
+654
+372
+195
+50
+1096
+77
 994
 641
 678
@@ -11288,6 +12239,15 @@ Dibutylsebacat
 192
 625
 
+452
+453
+454
+455
+456
+457
+458
+459
+460
 461
 462
 463
@@ -11298,9 +12258,6 @@ Dibutylsebacat
 593
 622
 
-09.475 Diethylsebacat
-09.476 Ethyl-3-phenyl-3-oxopropionat
-
 110-40-7
 94-02-0
 
@@ -11309,6 +12266,58 @@ Dibutylsebacat
 
 623
 627
+
+09.475 Diethylsebacat
+09.476 Ethyl-3-phenyl-3-oxopropionat
+
+103
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+Mindestens 93 %; sekundäre Komponenten 2–4 % Butylester von C14-, C16- und
+C18-Fettsäuren
+Mindestens 88 %; sekundäre Komponente
+7–9 % Ethylbenzoat
+
+EFSA
+EFSA
+EFSA
+SCF/CoE
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+JECFA/EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
 09.478
 09.480
@@ -11330,8 +12339,6 @@ Methyl-2-methylbutyrat
 
 189
 700
-12
-205
 
 646
 681
@@ -11343,57 +12350,108 @@ Methyl-2-methylbutyrat
 09.485
 09.486
 09.487
+09.488
+09.489
+09.490
+09.491
+09.492
+09.493
+09.494
+09.495
+09.496
+09.498
+09.499
+09.501
+09.502
 
 1,1-Dimethyl-3-phenylpropylisobutyrat
 2-Phenylpropylisobutyrat
 1-Phenethylisobutyrat
 2-Phenoxyethylisobutyrat
+Ethylcyclohexanpropionat
+Allylisovalerat
+Diethylmalonat
+Butyl-O-butyryllactat
+Allylcyclohexanhexanoat
+Allyl-2-methylcrotonat
+Benzyl-2-methylcrotonat
+Ethyl-2-methylcrotonat
+Phenethyl-2-methylcrotonat
+Allylcyclohexanpropionat
+Pentylisovalerat
+Ethyl-2-acetyl-3-phenylpropionat
+Ethylbutyryllactat
 
 10031-71-7
 65813-53-8
 7775-39-5
 103-60-6
+10094-36-7
+2835-39-4
+105-53-3
+7492-70-8
+7493-66-5
+7493-71-2
+37526-88-8
+5837-78-5
+55719-85-2
+2705-87-5
+25415-62-7
+620-79-1
+71662-27-6
 
+104
+
+12
+205
 1461
 1470
 804
 1028
+966
+7
+614
+935
+16
+10
+846
+1824
+997
+13
+835
 
 2086
 2087
 2088
 2089
-
-84
+2095
+2098
+2106
+2107
+2180
+2183
+2184
+2185
+2186
+2223
+2224
+2241
+2242
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
 *
-
-Mindestens 93 %; sekundäre Komponenten 2–4 % Butylester von C14-, C16- und
-C18-Fettsäuren
-
-JECFA
-EFSA
-
-Mindestens 88 %; sekundäre Komponente
-7–9 % Ethylbenzoat
-
-*
 Mindestens 92 %; sekundäre Komponente
 5–7 % Methylisovalerat
 
-EFSA
-EFSA
-EFSA
-JECFA/EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
+*
+
+*
+*
+
+*
 
 JECFA
 EFSA
@@ -11401,6 +12459,19 @@ SCF/CoE
 JECFA/EFSA
 JECFA
 EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA/EFSA
+JECFA
+EFSA
+JECFA/EFSA
+JECFA/EFSA
+EFSA
+EFSA
+EFSA
+JECFA/EFSA
 EFSA
 EFSA
 EFSA
@@ -11420,19 +12491,6 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-09.488
-09.489
-09.490
-09.491
-09.492
-09.493
-09.494
-09.495
-09.496
-09.498
-09.499
-09.501
-09.502
 09.505
 09.506
 09.507
@@ -11442,20 +12500,10 @@ sofern nicht anders angegeben
 09.511
 09.512
 09.513
+09.514
+09.515
+09.516
 
-Ethylcyclohexanpropionat
-Allylisovalerat
-Diethylmalonat
-Butyl-O-butyryllactat
-Allylcyclohexanhexanoat
-Allyl-2-methylcrotonat
-Benzyl-2-methylcrotonat
-Ethyl-2-methylcrotonat
-Phenethyl-2-methylcrotonat
-Allylcyclohexanpropionat
-Pentylisovalerat
-Ethyl-2-acetyl-3-phenylpropionat
-Ethylbutyryllactat
 Hex-3-enylisovalerat
 Hex-3-enyl-2-methylbutyrat
 Hexyl-2-methylbutyrat
@@ -11465,20 +12513,10 @@ Ethylaconitat
 Tributylacetylcitrat
 Triethylcitrat
 Isopropyl-2-methylcrotonat
+Ethyl-2,4-dioxohexanoat
+Geranyl-2-ethylbutyrat
+2-Methylbutyl-2-methylbutyrat
 
-10094-36-7
-2835-39-4
-105-53-3
-7492-70-8
-7493-66-5
-7493-71-2
-37526-88-8
-5837-78-5
-55719-85-2
-2705-87-5
-25415-62-7
-620-79-1
-71662-27-6
 10032-11-8
 10094-41-4
 10032-15-2
@@ -11488,41 +12526,10 @@ Isopropyl-2-methylcrotonat
 77-90-7
 77-93-0
 1733-25-1
+13246-52-1
+73019-14-4
+2445-78-5
 
-966
-7
-614
-935
-16
-10
-846
-1824
-997
-13
-
-2095
-2098
-2106
-2107
-2180
-2183
-2184
-2185
-2186
-2223
-2224
-2241
-2242
-2344
-2345
-4132
-11868
-11828
-11845
-
-85
-
-835
 202
 211
 208
@@ -11532,79 +12539,22 @@ Isopropyl-2-methylcrotonat
 630
 629
 312
-
-11762
-10733
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-*
-*
-
-*
-
-EFSA
-JECFA/EFSA
-JECFA
-EFSA
-JECFA/EFSA
-JECFA/EFSA
-EFSA
-EFSA
-EFSA
-JECFA/EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-09.514 Ethyl-2,4-dioxohexanoat
-09.515 Geranyl-2-ethylbutyrat
-09.516 2-Methylbutyl-2-methylbutyrat
-
-13246-52-1
-73019-14-4
-2445-78-5
-
 603
 78
 212
 
-11903
-11667
-10773
+2344
+2345
+4132
+11868
+11828
+11845
 
-09.517
-09.518
-09.519
-09.520
+Methylcitronellat
+4-Methylphenylisovalerat
+Butyl-2-methylbutyrat
+Methyl-3-oxo-2-pentyl-1cyclopentylacetat
+09.521 Methyl-3-oxo-2-pent-2-enyl-1cyclopentylacetat
 
 2270-60-2
 55066-56-3
@@ -11628,70 +12578,31 @@ sofern nicht anders angegeben
 
 5405-41-4
 6624-71-1
-1617-23-8
-65416-14-0
-39255-32-8
-53399-81-8
 
 594
 193
-350
-1482
-214
-351
-191
-199
-51
-204
-600
 
 10596
 10563
-10612
-10739
-10616
-10613
-10663
-10692
-10721
-10772
-10812
 
-Methylcitronellat
-4-Methylphenylisovalerat
-Butyl-2-methylbutyrat
-Methyl-3-oxo-2-pentyl-1cyclopentylacetat
-09.521 Methyl-3-oxo-2-pent-2-enyl-1cyclopentylacetat
-09.522
-09.523
-09.524
-09.525
-09.526
-09.527
-09.528
-09.529
-09.530
-09.531
-09.532
+09.517
+09.518
+09.519
+09.520
 
-86
+09.522 Ethyl-3-hydroxybutyrat
+09.523 Dodecylisobutyrat
 
-Ethyl-3-hydroxybutyrat
-Dodecylisobutyrat
-Ethyl-2-methylpent-3-enoat
-Maltylisobutyrat
-Ethyl-2-methylvalerat
-Ethyl-2-methylpent-4-enoat
-trans-3-Heptenylisobutyrat
-Hexylisovalerat
-Isopentyl-2-methylbutyrat
-2-Methylbutylisovalerat
-Methyl-3-hydroxyhexanoat
+105
 
-10032-13-0
-27625-35-0
-2445-77-4
-21188-58-9
+11762
+10733
+11903
+11667
+10773
+
+Mindestens 90 %; sekundäre Komponente
+5–7 % 2-Methylbutyl-3-methylbutyrat
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -11700,14 +12611,18 @@ der Verwendung der
 JECFA
 JECFA
 JECFA
-
-Mindestens 90 %; sekundäre Komponente
-5–7 % 2-Methylbutyl-3-methylbutyrat
-
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
 JECFA
 EFSA
 JECFA
-EFSA
 EFSA
 
 Isomerengemisch: trans-trans-Isomer:
@@ -11715,23 +12630,14 @@ Isomerengemisch: trans-trans-Isomer:
 cis-cis Isomer: 3–8 %. Summe dreier
 Hauptpeaks: 98–100 %
 
-*
-
-JECFA
-JECFA
-JECFA
 EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
+
 JECFA
 JECFA
 
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
@@ -11744,6 +12650,15 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.524
+09.525
+09.526
+09.527
+09.528
+09.529
+09.530
+09.531
+09.532
 09.533
 09.534
 09.535
@@ -11756,6 +12671,15 @@ sofern nicht anders angegeben
 09.542
 09.543
 
+Ethyl-2-methylpent-3-enoat
+Maltylisobutyrat
+Ethyl-2-methylvalerat
+Ethyl-2-methylpent-4-enoat
+trans-3-Heptenylisobutyrat
+Hexylisovalerat
+Isopentyl-2-methylbutyrat
+2-Methylbutylisovalerat
+Methyl-3-hydroxyhexanoat
 Ethylbrassylat
 Ethylcyclohexancarboxylat
 Ethyl-3-hydroxyhexanoat
@@ -11768,18 +12692,20 @@ Ethyl-3-methylvalerat
 Ethyl-3-oxohexanoat
 Glyceryl-5-hydroxydecanoat
 
-105-95-3
-3289-28-9
-2305-25-1
-4630-82-4
-29811-50-5
-24817-51-4
-94133-92-3
-60523-21-9
-5870-68-8
-3249-68-1
-26446-31-1
+1617-23-8
+65416-14-0
+39255-32-8
+53399-81-8
 
+350
+1482
+214
+351
+191
+199
+51
+204
+600
 626
 963
 601
@@ -11792,12 +12718,85 @@ Glyceryl-5-hydroxydecanoat
 602
 923
 
+10612
+10739
+10616
+10613
+10663
+10692
+10721
+10772
+10812
 10571
 11916
 11764
 11920
 10866
 10883
+
+106
+
+10032-13-0
+27625-35-0
+2445-77-4
+21188-58-9
+105-95-3
+3289-28-9
+2305-25-1
+4630-82-4
+29811-50-5
+24817-51-4
+94133-92-3
+60523-21-9
+5870-68-8
+3249-68-1
+26446-31-1
+
+10648
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+Mischung aus 9–11 % Glycerol; 24–30 %
+delta-Decalacton; 25–34 % Monoglycerid, 13–21 % Diglycerid und 6–11 %
+Triglycerid
+
+JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+EFSA
+JECFA
+EFSA
+JECFA
+EFSA
+JECFA
+JECFA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
 09.544 Glyceryl-5-hydroxydodecanoat
 
@@ -11813,78 +12812,6 @@ Glyceryl-5-hydroxydecanoat
 09.548
 09.549
 09.550
-
-61931-81-5
-58625-95-9
-66576-71-4
-40348-72-9
-2177-77-7
-3682-42-6
-
-934
-352
-210
-590
-213
-591
-
-10681
-
-87
-
-Hex-(3Z)-enyllactat
-Hexyl-2-methylpent-(3 und 4)-enoat
-Isopropyl-2-methylbutyrat
-Methyl-2-hydroxy-4-methylvalerat
-Methyl-2-methylvalerat
-Methyl-2-oxo-3-methylvalerat
-
-10648
-
-Mischung aus 9–11 % Glycerol; 24–30 %
-delta-Decalacton; 25–34 % Monoglycerid, 13–21 % Diglycerid und 6–11 %
-Triglycerid
-Mischung aus 5–8 % Glycerol, 37–47 %
-delta-Dodecalacton, 16–28 % Monoglycerid; 11–19 % Diglycerid und 3–7 %
-Triglycerid
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-JECFA
-EFSA
-JECFA
-EFSA
-JECFA
-EFSA
-JECFA
-EFSA
-JECFA
-JECFA
-EFSA
-
-EFSA
-
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
 09.551
 09.552
 09.553
@@ -11898,31 +12825,13 @@ JECFANr.
 09.561
 09.562
 09.563
-09.564
-09.565
-09.566
-09.567
-09.568
 
-l-Menthyllactat
-3-Oxodecansäureglycerid
-3-Oxododecansäureglycerid
-3-Oxohexadecansäureglycerid
-3-Oxohexansäureglycerid
-3-Oxooctansäureglycerid
-3-Oxotetradecansäureglycerid
-Dimethylmalonat
-Hex-3(cis)-enyl-2-methylcrotonat
-Hex-3(cis)-enylanisat
-Hex-3(cis)-enylanthranilat
-trans-3-Hexenylformiat
-Hex-3(cis)-enylisobutyrat
-Hex-3(cis)-enylpropionat
-(3Z)-Hexenyl-2-oxopropionat
-(3Z)-Hexenyl-(E)-but-2-enoat
-Hex-(3Z)-enyldecanoat
-(3Z)-Hexenyl-(E)-hexenoat
-
+61931-81-5
+58625-95-9
+66576-71-4
+40348-72-9
+2177-77-7
+3682-42-6
 59259-38-0
 91052-69-6
 91052-70-9
@@ -11936,12 +12845,13 @@ Hex-(3Z)-enyldecanoat
 65405-76-7
 56922-80-6
 41519-23-7
-33467-74-2
-68133-76-6
-65405-80-3
-85554-69-4
-53398-87-1
 
+934
+352
+210
+590
+213
+591
 433
 914
 915
@@ -11950,18 +12860,31 @@ Hex-(3Z)-enyldecanoat
 911
 916
 
-09.569 Hex-(3Z)-enyloctanoat
-09.570 (Z)-Hex-3-enylsalicylat
-09.571 (3Z)-Hexenylvalerat
+10681
 
-88
+107
 
-61444-41-5
-65405-77-8
-35852-46-1
+Chemische Bezeichnung
 
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+Hex-(3Z)-enyllactat
+Hexyl-2-methylpent-(3 und 4)-enoat
+Isopropyl-2-methylbutyrat
+Methyl-2-hydroxy-4-methylvalerat
+Methyl-2-methylvalerat
+Methyl-2-oxo-3-methylvalerat
+l-Menthyllactat
+3-Oxodecansäureglycerid
+3-Oxododecansäureglycerid
+3-Oxohexadecansäureglycerid
+3-Oxohexansäureglycerid
+3-Oxooctansäureglycerid
+3-Oxotetradecansäureglycerid
+Dimethylmalonat
+Hex-3(cis)-enyl-2-methylcrotonat
+Hex-3(cis)-enylanisat
+Hex-3(cis)-enylanthranilat
+trans-3-Hexenylformiat
+Hex-3(cis)-enylisobutyrat
 
 10650
 10651
@@ -11977,168 +12900,26 @@ sofern nicht anders angegeben
 10676
 
 1275
-1274
-1846
-1276
 
 11783
-10683
-10684
 
-1279
-
-1278
-
-Mindestens 86 %; sekundäre Komponenten 6–7 % 3-Hexenyl-3-hexenoat und
-4–5 % 1-Hexenyl-2-hexenoat
-10685
-10686
+Mischung aus 5–8 % Glycerol, 37–47 %
+delta-Dodecalacton, 16–28 % Monoglycerid; 11–19 % Diglycerid und 3–7 %
+Triglycerid
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+EFSA
+
+EFSA
 JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-09.572
-09.573
-09.574
-09.575
-09.578
-09.579
-09.580
-09.581
-09.582
-09.583
-09.584
-09.585
-09.586
-09.587
-09.588
-09.589
-09.590
-09.592
-09.593
-09.594
-09.596
-09.598
-
-Hex-(4Z)-enylacetat
-Hexa-2,4-dienylacetat
-Hexadec-1-ylacetat
-(3Z)-Hexenylheptanoat
-Hexyl-(E)-but-2-eonat
-Hexyldodecanoat
-Hexyllactat
-Hexylsalicylat
-Hexyltetradecanoat
-Hexylvalerat
-Isobornylisobutyrat
-Isobutyl-2-methylbutyrat
-Isobutyl-2-methylprop-2-enoat
-Isobutyldecanoat
-Isobutyldodecanoat
-Isobutylhexadecanoat
-Isobutyllactat
-Isobutyloctadecanoat
-Isobutyloctanoat
-Isobutyltetradecanoat
-Isopentyl-(Z)-but-2-enoat
-Isopentyldecanoat
-
-42125-17-7
-1516-17-2
-629-70-9
-61444-39-1
-1617-25-0
-34316-64-8
-20279-51-0
-6259-76-3
-42231-99-2
-1117-59-5
-85586-67-0
-2445-67-2
-97-86-9
-30673-38-2
-37811-72-6
-110-34-9
-585-24-0
-646-13-9
-5461-06-3
-25263-97-2
-10482-55-0
-2306-91-4
-
-89
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-1780
-
-10675
-
-10688
-
-10695
-10696
-1863
-10710
-10707
-10708
-10715
-10709
-10714
-10712
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
 EFSA
 EFSA
 EFSA
@@ -12158,6 +12939,209 @@ Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.564
+09.565
+09.566
+09.567
+09.568
+
+Hex-3(cis)-enylpropionat
+(3Z)-Hexenyl-2-oxopropionat
+(3Z)-Hexenyl-(E)-but-2-enoat
+Hex-(3Z)-enyldecanoat
+(3Z)-Hexenyl-(E)-hexenoat
+
+33467-74-2
+68133-76-6
+65405-80-3
+85554-69-4
+53398-87-1
+
+1274
+1846
+1276
+
+10683
+10684
+
+09.569
+09.570
+09.571
+09.572
+09.573
+
+Hex-(3Z)-enyloctanoat
+(Z)-Hex-3-enylsalicylat
+(3Z)-Hexenylvalerat
+Hex-(4Z)-enylacetat
+Hexa-2,4-dienylacetat
+
+61444-41-5
+65405-77-8
+35852-46-1
+42125-17-7
+1516-17-2
+
+108
+
+1279
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+Mindestens 86 %; sekundäre Komponenten 6–7 % 3-Hexenyl-3-hexenoat und
+4–5 % 1-Hexenyl-2-hexenoat
+
+1278
+
+10685
+10686
+
+1780
+
+10675
+
+EFSA
+EFSA
+EFSA
+EFSA
+in der Kategorie 1
+höchstens
+25 mg/kg;
+in der Kategorie 3
+höchstens
+20 mg/kg;
+in den Kategorien 4.2
+und 5 höchstens
+25 mg/kg;
+in der Kategorie 6
+höchstens
+10 mg/kg;
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+in der Kategorie 7
+höchstens
+25 mg/kg;
+in der Kategorie 12
+höchstens
+10 mg/kg;
+in den Kategorien 14.1
+und 14.2
+höchstens
+20 mg/kg;
+in den Kategorien 15 und
+16 höchstens
+25 mg/kg
+09.574
+09.575
+09.578
+09.579
+09.580
+09.581
+09.582
+09.583
+09.584
+09.585
+09.586
+
+109
+
+Hexadec-1-ylacetat
+(3Z)-Hexenylheptanoat
+Hexyl-(E)-but-2-eonat
+Hexyldodecanoat
+Hexyllactat
+Hexylsalicylat
+Hexyltetradecanoat
+Hexylvalerat
+Isobornylisobutyrat
+Isobutyl-2-methylbutyrat
+Isobutyl-2-methylprop-2-enoat
+
+629-70-9
+61444-39-1
+1617-25-0
+34316-64-8
+20279-51-0
+6259-76-3
+42231-99-2
+1117-59-5
+85586-67-0
+2445-67-2
+97-86-9
+
+10688
+
+10695
+10696
+1863
+10710
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+09.587
+09.588
+09.589
+09.590
+09.592
+09.593
+09.594
+09.596
+09.598
 09.599
 09.600
 09.601
@@ -12171,17 +13155,16 @@ FL-Nr.
 09.611
 09.612
 09.614
-09.615
-09.616
-09.617
-09.618
-09.619
-09.620
-09.621
-09.623
 
-Chemische Bezeichnung
-
+Isobutyldecanoat
+Isobutyldodecanoat
+Isobutylhexadecanoat
+Isobutyllactat
+Isobutyloctadecanoat
+Isobutyloctanoat
+Isobutyltetradecanoat
+Isopentyl-(Z)-but-2-enoat
+Isopentyldecanoat
 Isopentylheptanoat
 Isopentylhexadecanoat
 Isopentyllactat
@@ -12195,20 +13178,16 @@ Isopropylvalerat
 4-Isopropylbenzylacetat
 Lavandulylacetat
 Linalylvalerat
-p-Menth-1-en-9-ylacetat
-mono-Menth-3-ylsuccinat
-p-Menthan-8-ylacetat
-Menthylformiat
-(1R,2S,5R)-Menthylhexanoat
-Menthylphenylacetat
-(1R,2S,5R)-Menthylsalicylat
-Methyl-2,4-dihydroxy-3,6dimethylbenzoat
-09.624 Methyl-2-methylcrotonat
 
-90
-
-CAS-Nr.
-
+30673-38-2
+37811-72-6
+110-34-9
+585-24-0
+646-13-9
+5461-06-3
+25263-97-2
+10482-55-0
+2306-91-4
 109-25-1
 81974-61-0
 19329-89-6
@@ -12222,20 +13201,20 @@ CAS-Nr.
 59230-57-8
 25905-14-0
 10471-96-2
-28839-13-6
-77341-67-4
-58985-18-5
-2230-90-2
-6070-16-2
-1154-92-3
-89-46-3
-4707-47-5
-6622-76-0
+
+110
 
 JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
+
+10707
+10708
+10715
+10709
+10714
+10712
 
 10719
 10723
@@ -12246,13 +13225,7 @@ sofern nicht anders angegeben
 10732
 10731
 
-972
-447
-
 10738
-10748
-
-10751
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -12272,7 +13245,7 @@ EFSA
 EFSA
 EFSA
 EFSA
-JECFA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -12291,18 +13264,29 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-09.625
-09.626
-09.629
-09.631
-09.632
-09.633
-09.634
-09.636
-09.637
-09.638
-09.639
+JECFANr.
 
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.615
+09.616
+09.617
+09.618
+09.619
+09.620
+09.621
+09.623
+
+p-Menth-1-en-9-ylacetat
+mono-Menth-3-ylsuccinat
+p-Menthan-8-ylacetat
+Menthylformiat
+(1R,2S,5R)-Menthylhexanoat
+Menthylphenylacetat
+(1R,2S,5R)-Menthylsalicylat
+Methyl-2,4-dihydroxy-3,6dimethylbenzoat
+Methyl-2-methylcrotonat
 Methyl-2-methylpent-3(E)-enoat
 Methyl-2-oxopropionat
 Methyl-3-acetoxyhexanoat
@@ -12315,6 +13299,38 @@ Methyldec-2-enoat
 Methyldec-(4Z)-enoat
 Methyl-(E,Z)-deca-2,4-dienoat
 
+28839-13-6
+77341-67-4
+58985-18-5
+2230-90-2
+6070-16-2
+1154-92-3
+89-46-3
+4707-47-5
+
+972
+447
+
+10748
+
+09.624
+09.625
+09.626
+09.629
+09.631
+09.632
+09.633
+09.634
+09.636
+09.637
+09.638
+09.639
+
+09.640 Methyldeca-4,8-dienoat
+
+111
+
+6622-76-0
 33603-30-4
 600-22-6
 21188-60-3
@@ -12327,40 +13343,18 @@ Methyl-(E,Z)-deca-2,4-dienoat
 7367-83-1
 4493-42-9
 1191
-
-09.640
-09.641
-09.642
-09.643
-09.644
-09.645
-
-Methyldeca-4,8-dienoat
 1191-03-3
-Methyldodec-(2E)-enoat
-6208-91-9
-Methylformiat
-107-31-3
-Methylgeranat
-1189-09-9
-(S)-Methyllactat
-27871-49-4
-Mischung aus Methyllinoleat und Methyllinolenat
 
-09.647 Methylmethacrylat
-09.648 Methyl-N,N-dimethylanthranilat
-09.649 Methyl-N-acetylanthranilat
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 
-91
-
-80-62-6
-10072-05-6
-2719-08-6
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+10751
 
 10848
 10755
@@ -12371,21 +13365,6 @@ sofern nicht anders angegeben
 Mindestens 93 %; sekundäre Komponente
 2–5 % (E,E)-Methyl-2,4-decadienoat
 10782
-10792
-10795
-10797
-
-346
-1834
-1551
-1550
-
-713,
-714
-
-44–46 % Methyllinolenat; 18–20 %
-Methyllinoleat; 22–25 % Methylstearat
-und Methyloleat; 7–8 % Methylpalmitat
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -12404,14 +13383,6 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-SCF/CoE/
-JECFA
-EFSA
-EFSA
-EFSA
 
 817.022.41
 
@@ -12421,10 +13392,25 @@ FL-Nr.
 
 Chemische Bezeichnung
 
-CAS-Nr.
+09.641
+09.642
+09.643
+09.644
+09.645
 
-JECFANr.
+Methyldodec-(2E)-enoat
+6208-91-9
+Methylformiat
+107-31-3
+Methylgeranat
+1189-09-9
+(S)-Methyllactat
+27871-49-4
+Mischung aus Methyllinoleat und Methyllinolenat
 
+09.647
+09.648
+09.649
 09.650
 09.651
 09.652
@@ -12438,16 +13424,10 @@ JECFANr.
 09.662
 09.663
 09.664
-09.665
-09.666
-09.670
-09.671
-09.672
-09.673
-09.674
-09.676
-09.677
 
+Methylmethacrylat
+Methyl-N,N-dimethylanthranilat
+Methyl-N-acetylanthranilat
 Methyl-N-formylanthranilat
 Methyloctadecanoat
 Methyloleat
@@ -12461,16 +13441,14 @@ Methyloleat
 2-Methylbutylhexanoat
 2-Methylbutylisobutyrat
 2-Methylbutyloctanoat
-2-Methylbutylpropionat
-2-Methylbutyltetradecanoat
-Myrtanylacetat
-(3S,6Z)-Nerolidylacetat
-Non-(3Z)-enylacetat
-Non-(6Z)-enylacetat
-(E,Z)-3,6-Nonadien-1-ol-acetat
-sec-Octylacetat
-Octylhexanoat
 
+112
+
+CAS-Nr.
+
+80-62-6
+10072-05-6
+2719-08-6
 41270-80-8
 112-61-8
 112-62-9
@@ -12484,23 +13462,24 @@ Octylhexanoat
 2601-13-0
 2445-69-4
 67121-39-5
-2438-20-2
-93805-23-3
-29021-36-1
-56001-43-5
-13049-88-2
-76238-22-7
-211323-05-6
-2051-50-5
-4887-30-3
 
-1549
-
-92
+JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+10792
+10795
+10797
+346
+
+713,
+714
+
+1834
+1551
+1550
+1549
 10849
 10836
 1269
@@ -12513,13 +13492,10 @@ sofern nicht anders angegeben
 10768
 10770
 10776
-10778
-10774
-10862
 
-1285
-10799
-10865
+44–46 % Methyllinolenat; 18–20 %
+Methyllinoleat; 22–25 % Methylstearat
+und Methyloleat; 7–8 % Methylpalmitat
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -12529,8 +13505,8 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-EFSA
+SCF/CoE/
+JECFA
 EFSA
 EFSA
 EFSA
@@ -12558,8 +13534,15 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-JECFANr.
-
+09.665
+09.666
+09.670
+09.671
+09.672
+09.673
+09.674
+09.676
+09.677
 09.678
 09.679
 09.680
@@ -12573,16 +13556,16 @@ JECFANr.
 09.688
 09.689
 09.690
-09.691
-09.692
-09.693
-09.694
-09.695
-09.696
-09.698
-09.699
-09.700
 
+2-Methylbutylpropionat
+2-Methylbutyltetradecanoat
+Myrtanylacetat
+(3S,6Z)-Nerolidylacetat
+Non-(3Z)-enylacetat
+Non-(6Z)-enylacetat
+(E,Z)-3,6-Nonadien-1-ol-acetat
+sec-Octylacetat
+Octylhexanoat
 Pent-2-enylhexanoat
 Pentyl-2-methylbutyrat
 Pentyl-2-methylisocrotonat
@@ -12596,16 +13579,16 @@ Phenethyllactat
 Phenylacetat
 Phenylsalicylat
 3-Phenylpropylbutyrat
-Phytylacetat
-Prenylacetat
-Prenylbenzoat
-Prenylformiat
-Prenylisobutyrat
-Prenylsalicylat
-Propyl-2-methylbutyrat
-Propylcrotonat
-Propyldecanoat
 
+2438-20-2
+93805-23-3
+29021-36-1
+56001-43-5
+13049-88-2
+76238-22-7
+211323-05-6
+2051-50-5
+4887-30-3
 74298-89-8
 68039-26-9
 7785-63-9
@@ -12619,19 +13602,10 @@ Propyldecanoat
 122-79-2
 118-55-8
 7402-29-1
-10236-16-5
-1191-16-8
-5205-11-8
-68480-28-4
-76649-23-5
-68555-58-8
-37064-20-3
-10352-87-1
-30673-60-0
 
-1795
+113
 
-93
+JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
@@ -12639,6 +13613,15 @@ sofern nicht anders angegeben
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
+
+10778
+10774
+10862
+
+1285
+10799
+10865
+1795
 
 *
 10875
@@ -12651,15 +13634,6 @@ der Verwendung der
 
 10878
 11814
-
-1833
-1827
-
-11796
-
-1826
-1828
-10891
 
 EFSA
 EFSA
@@ -12699,6 +13673,15 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.691
+09.692
+09.693
+09.694
+09.695
+09.696
+09.698
+09.699
+09.700
 09.701
 09.702
 09.703
@@ -12712,16 +13695,16 @@ sofern nicht anders angegeben
 09.711
 09.712
 09.713
-09.714
-09.715
-09.716
-09.717
-09.718
-09.719
-09.721
-09.722
-09.723
 
+Phytylacetat
+Prenylacetat
+Prenylbenzoat
+Prenylformiat
+Prenylisobutyrat
+Prenylsalicylat
+Propyl-2-methylbutyrat
+Propylcrotonat
+Propyldecanoat
 Allylphenoxyacetat
 Propylphenylacetat
 Octylphenylacetat
@@ -12735,16 +13718,16 @@ Isoeugenylphenylacetat
 Guajakylphenylacetat
 Santalylphenylacetat
 Methyl-4-methoxybenzoat
-Ethyl-4-methoxybenzoat
-Methylanthranilat
-Ethylanthranilat
-Butylanthranilat
-Isobutylanthranilat
-Allylanthranilat
-Linalylanthranilat
-Cyclohexylanthranilat
-Phenethylanthranilat
 
+10236-16-5
+1191-16-8
+5205-11-8
+68480-28-4
+76649-23-5
+68555-58-8
+37064-20-3
+10352-87-1
+30673-60-0
 7493-74-5
 4606-15-9
 122-45-2
@@ -12758,15 +13741,21 @@ Phenethylanthranilat
 4112-89-4
 1323-75-7
 121-98-2
-94-30-4
-134-20-3
-87-25-2
-7756-96-9
-7779-77-3
-7493-63-2
-7149-26-0
-7779-16-0
-133-18-6
+
+1833
+1827
+
+11796
+
+114
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+1826
+1828
+10891
 
 18
 1010
@@ -12781,15 +13770,6 @@ Phenethylanthranilat
 719
 1022
 884
-885
-1534
-1535
-1536
-1537
-20
-1540
-1541
-1543
 
 228
 229
@@ -12804,28 +13784,20 @@ Phenethylanthranilat
 238
 239
 248
-249
-250
-251
-252
-253
-254
-256
-257
-258
-
-94
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
 
 *
 
 *
 
-*
-
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 JECFA/EFSA
 EFSA
 EFSA
@@ -12836,15 +13808,6 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA/EFSA
 EFSA
 EFSA
 EFSA
@@ -12864,6 +13827,15 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.714
+09.715
+09.716
+09.717
+09.718
+09.719
+09.721
+09.722
+09.723
 09.724
 09.725
 09.726
@@ -12877,16 +13849,16 @@ sofern nicht anders angegeben
 09.734
 09.735
 09.736
-09.737
-09.738
-09.739
-09.740
-09.741
-09.742
-09.743
-09.744
-09.745
 
+Ethyl-4-methoxybenzoat
+Methylanthranilat
+Ethylanthranilat
+Butylanthranilat
+Isobutylanthranilat
+Allylanthranilat
+Linalylanthranilat
+Cyclohexylanthranilat
+Phenethylanthranilat
 alpha-Terpinylanthranilat
 Methylbenzoat
 Ethylbenzoat
@@ -12900,16 +13872,16 @@ Butylcinnamat
 Isobutylcinnamat
 Pentylcinnamat (Isomerengemisch)
 Linalylcinnamat
-(S)-Terpinylcinnamat
-Benzylcinnamat
-Cinnamylcinnamat
-Methylcinnamat
-Allylcinnamat
-Isopentylcinnamat
-Phenethylcinnamat
-Cyclohexylcinnamat
-3-Phenylpropylcinnamat
 
+94-30-4
+134-20-3
+87-25-2
+7756-96-9
+7779-77-3
+7493-63-2
+7149-26-0
+7779-16-0
+133-18-6
 14481-52-8
 93-58-3
 93-89-0
@@ -12923,16 +13895,16 @@ Cyclohexylcinnamat
 122-67-8
 3487-99-8
 78-37-5
-10024-56-3
-103-41-3
-122-69-0
-103-26-4
-1866-31-5
-7779-65-9
-103-53-7
-7779-17-1
-122-68-9
 
+885
+1534
+1535
+1536
+1537
+20
+1540
+1541
+1543
 1542
 851
 852
@@ -12945,6 +13917,15 @@ Cyclohexylcinnamat
 663
 664
 
+249
+250
+251
+252
+253
+254
+256
+257
+258
 259
 260
 261
@@ -12958,28 +13939,10 @@ Cyclohexylcinnamat
 327
 328
 329
-330
-331
-332
-333
-334
-335
-336
-337
-338
 
-95
+115
 
 668
-669
-670
-673
-658
-19
-665
-671
-667
-672
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -12992,19 +13955,19 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 JECFA/EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -13025,6 +13988,15 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.737
+09.738
+09.739
+09.740
+09.741
+09.742
+09.743
+09.744
+09.745
 09.746
 09.747
 09.748
@@ -13035,6 +14007,15 @@ sofern nicht anders angegeben
 09.753
 09.755
 
+(S)-Terpinylcinnamat
+Benzylcinnamat
+Cinnamylcinnamat
+Methylcinnamat
+Allylcinnamat
+Isopentylcinnamat
+Phenethylcinnamat
+Cyclohexylcinnamat
+3-Phenylpropylcinnamat
 Methyl-3-phenylpropionat
 Ethyl-3-phenylpropionat
 Ethylsalicylat
@@ -13045,6 +14026,15 @@ Benzylsalicylat
 Phenethylsalicylat
 Isopentylbenzoat
 
+10024-56-3
+103-41-3
+122-69-0
+103-26-4
+1866-31-5
+7779-65-9
+103-53-7
+7779-17-1
+122-68-9
 103-25-3
 2021-28-5
 118-61-6
@@ -13055,6 +14045,15 @@ Isopentylbenzoat
 87-22-9
 94-46-2
 
+669
+670
+673
+658
+19
+665
+671
+667
+672
 643
 644
 900
@@ -13065,6 +14064,15 @@ Isopentylbenzoat
 905
 857
 
+330
+331
+332
+333
+334
+335
+336
+337
+338
 427
 429
 432
@@ -13075,84 +14083,38 @@ Isopentylbenzoat
 437
 562
 
-09.756
-09.757
-09.758
-09.761
-09.762
-09.763
-09.764
-09.765
-09.766
-09.767
-09.768
-09.769
-
-Isobornylphenylacetat
-Isobutylbenzoat
-Methyl-p-tert-butylphenylacetat
-Pentylphenylacetat
-Pentylsalicylat
-Butylsalicylat
-Ethyl-N-ethylanthranilat
-Ethyl-N-methylanthranilat
-Eugenylbenzoat
-Geranylbenzoat
-Hexylbenzoat
-Isobutyl-N-methylanthranilat
+09.756 Isobornylphenylacetat
+09.757 Isobutylbenzoat
+09.758 Methyl-p-tert-butylphenylacetat
 
 94022-06-7
 120-50-3
 3549-23-3
-5137-52-0
-2050-08-0
-2052-14-4
-38446-21-8
-35472-56-1
-531-26-0
-94-48-4
-6789-88-4
-65505-24-0
-
-96
 
 856
 1025
 
-901
-1547
-1546
-1533
-860
-854
-1548
-
 566
 567
 577
-612
-613
-614
-629
-632
-636
-639
-645
-649
 
-65–68 % 3-Methylbutylbenzoat;
-30–35 % 2-Methylbutylbenzoat;
-1–5 % n-Pentylbenzoat
+116
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+*
+
+65–68 % 3-Methylbutylbenzoat;
+30–35 % 2-Methylbutylbenzoat;
+1–5 % n-Pentylbenzoat
+
 EFSA
 EFSA
 EFSA
 EFSA
-EFSA
+JECFA/EFSA
 EFSA
 EFSA
 EFSA
@@ -13180,11 +14142,15 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
+09.761
+09.762
+09.763
+09.764
+09.765
+09.766
+09.767
+09.768
+09.769
 09.770
 09.771
 09.772
@@ -13198,16 +14164,16 @@ sofern nicht anders angegeben
 09.784
 09.785
 09.786
-09.787
-09.788
-09.789
-09.790
-09.791
-09.796
-09.797
-09.798
-09.799
 
+Pentylphenylacetat
+Pentylsalicylat
+Butylsalicylat
+Ethyl-N-ethylanthranilat
+Ethyl-N-methylanthranilat
+Eugenylbenzoat
+Geranylbenzoat
+Hexylbenzoat
+Isobutyl-N-methylanthranilat
 Isopropylbenzoat
 Linalylbenzoat
 Linalylphenylacetat
@@ -13221,16 +14187,16 @@ Methylphenylacetat
 Ethylphenylacetat
 Citronellylphenylacetat
 Isopropylphenylacetat
-Butylphenylacetat
-Isobutylphenylacetat
-3-Methylbutylphenylacetat
-Allylphenylacetat
-(3S)-Rhodinylphenylacetat
-Methyl-2-methoxybenzoat
-Ethyl(p-tolyloxy)acetat
-Ethylvanillat
-Methylvanillat
 
+5137-52-0
+2050-08-0
+2052-14-4
+38446-21-8
+35472-56-1
+531-26-0
+94-48-4
+6789-88-4
+65505-24-0
 939-48-0
 126-64-7
 7143-69-3
@@ -13244,20 +14210,42 @@ Methylvanillat
 101-97-3
 139-70-8
 4861-85-2
-122-43-0
-102-13-6
-102-19-2
-1797-74-6
-10486-14-3
-606-45-1
-67028-40-4
-617-05-0
-3943-74-6
 
+117
+
+JECFANr.
+
+901
+1547
+1546
+1533
+860
+854
+1548
 855
 859
 1019
+853
+760
+1545
+666
+1008
+1009
+1021
+1011
 
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+612
+613
+614
+629
+632
+636
+639
+645
+649
 652
 654
 655
@@ -13271,41 +14259,11 @@ Methylvanillat
 2156
 2157
 2158
-2159
-2160
-2161
-2162
-2163
-2192
-2243
-2302
-2305
-
-97
-
-853
-760
-1545
-666
-1008
-1009
-1021
-1011
-1012
-1013
-1014
-17
-1018
-880
-1027
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-62–64 % n-Amyl; 33–36 % Isoamyl
-*
-
 EFSA
 EFSA
 EFSA
@@ -13322,7 +14280,7 @@ EFSA
 EFSA
 EFSA
 EFSA
-JECFA/EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -13344,6 +14302,15 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+09.787
+09.788
+09.789
+09.790
+09.791
+09.796
+09.797
+09.798
+09.799
 09.801
 09.802
 09.803
@@ -13351,6 +14318,15 @@ sofern nicht anders angegeben
 09.805
 09.806
 
+Butylphenylacetat
+Isobutylphenylacetat
+3-Methylbutylphenylacetat
+Allylphenylacetat
+(3S)-Rhodinylphenylacetat
+Methyl-2-methoxybenzoat
+Ethyl(p-tolyloxy)acetat
+Ethylvanillat
+Methylvanillat
 2-Naphthylanthranilat
 Ethyl-2-ethyl-3-phenylpropionat
 Propylenglycoldibenzoat
@@ -13358,6 +14334,15 @@ Hexylphenylacetat
 Hex-3-enylphenylacetat
 (Z)-Hex-3-enylbenzoat
 
+122-43-0
+102-13-6
+102-19-2
+1797-74-6
+10486-14-3
+606-45-1
+67028-40-4
+617-05-0
+3943-74-6
 63449-68-3
 2983-36-0
 19224-26-1
@@ -13365,13 +14350,23 @@ Hex-3-enylphenylacetat
 42436-07-7
 25152-85-6
 
-1544
-1475
-862
-1015
-1016
-858
+1012
+1013
+1014
+17
+1018
+880
+1027
 
+2159
+2160
+2161
+2162
+2163
+2192
+2243
+2302
+2305
 11862
 10587
 10890
@@ -13386,8 +14381,6 @@ Hex-3-enylphenylacetat
 09.813
 09.814
 09.815
-09.816
-09.818
 
 o-Tolylsalicylat
 Guajylacetat
@@ -13396,14 +14389,6 @@ Glyceryltribenzoat
 Propyldodecanoat
 Propylhexadecanoat
 Propyllactat
-Propyloctanoat
-3,7,11-Trimethyldodeca-2,6,10trienylacetat
-3,5,5-Trimethylhexylacetat
-Undecylacetat
-Isopropenylacetat
-Ethyl-2-acetylbutyrat
-Pentylbenzoat
-Ethylcyclohexylacetat
 
 617-01-6
 134-28-1
@@ -13412,26 +14397,16 @@ Ethylcyclohexylacetat
 3681-78-5
 2239-78-3
 616-09-1
-624-13-5
-29548-30-9
 
+118
+
+1544
+1475
+862
+1015
+1016
+858
 907
-
-09.819
-09.820
-09.822
-09.824
-09.825
-09.829
-
-98
-
-58430-94-7
-1731-81-3
-108-22-5
-607-97-6
-2049-96-9
-5452-75-5
 
 10659
 891
@@ -13439,25 +14414,21 @@ Ethylcyclohexylacetat
 
 10656
 10893
-10892
-
-1831
-
-10906
-1835
-2307
-218
-
-93–97 % cis-Hexenylbenzoat;
-1–2 % trans-3-Hexenylbenzoat
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+62–64 % n-Amyl; 33–36 % Isoamyl
+*
+
+93–97 % cis-Hexenylbenzoat;
+1–2 % trans-3-Hexenylbenzoat
+
 EFSA
 EFSA
 EFSA
+JECFA/EFSA
 EFSA
 EFSA
 EFSA
@@ -13485,55 +14456,41 @@ FL-Nr.
 
 Chemische Bezeichnung
 
+09.816 Propyloctanoat
+09.818 3,7,11-Trimethyldodeca-2,6,10trienylacetat
+09.819 3,5,5-Trimethylhexylacetat
+09.820 Undecylacetat
+09.822 Isopropenylacetat
+09.824 Ethyl-2-acetylbutyrat
+09.825 Pentylbenzoat
+09.829 Ethylcyclohexylacetat
+09.830 Terpineolacetat
+09.831 Ethyl-3,7-dimethyl-2,6-octadienoat
+09.832 Ethyl-3-acetohexanoat
+09.833 Isopropyl-4-oxopentanoat
+09.835 Benzyldecanoat
+09.836 3-Phenylpropylbenzoat
+09.837 3-Phenylpropyl-3-phenylpropionat
+09.838 (3Z)-Hexenylmethylcarbonat
+09.839 Decyl-3-methylbutyrat
+09.840 Propyl-2,4-decadienoat
+09.841 2-Hexenyloctanoat
+09.842 l-Mentholethylenglycolcarbonat
+09.843 Menthol-1 und 2-propylenglycolcarbonat
+09.846 3-Hexenylformiat
+
+119
+
 CAS-Nr.
 
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-09.830
-09.831
-09.832
-09.833
-09.835
-09.836
-09.837
-09.838
-09.839
-09.840
-09.841
-09.842
-09.843
-09.846
-09.848
-09.850
-09.852
-09.854
-09.855
-09.858
-
-Terpineolacetat
-Ethyl-3,7-dimethyl-2,6-octadienoat
-Ethyl-3-acetohexanoat
-Isopropyl-4-oxopentanoat
-Benzyldecanoat
-3-Phenylpropylbenzoat
-3-Phenylpropyl-3-phenylpropionat
-(3Z)-Hexenylmethylcarbonat
-Decyl-3-methylbutyrat
-Propyl-2,4-decadienoat
-2-Hexenyloctanoat
-l-Mentholethylenglycolcarbonat
-Menthol-1 und 2-propylenglycolcarbonat
-3-Hexenylformiat
-(–)-Bornylacetat
-Ethyl-trans-2-hexenoat
-2-Methylbutyl-2-hydroxybenzoat
-cis-3-Hexenyl-2-methylbutanoat
-(3E)-Hexenylhexanoat
-Phenylmethyl-2-methyl-2-butenoat
-
+624-13-5
+29548-30-9
+58430-94-7
+1731-81-3
+108-22-5
+607-97-6
+2049-96-9
+5452-75-5
 8007-35-0
 13058-12-3
 21188-61-4
@@ -13548,29 +14505,31 @@ Phenylmethyl-2-methyl-2-butenoat
 156324-78-6
 30304-82-6
 2315-09-5
-5655-61-8
-27829-72-7
-51115-63-0
-53398-85-9
-56922-82-8
-67674-41-3
 
-368
+JECFANr.
 
-205
-
-09.862 Ethyl-3-acetoxyoctanoat
-09.865 Hexyl (9Z)-octadecenoat
-
-99
-
-85554-66-1
-20290-84-0
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+10892
+
+EFSA
+EFSA
+
+1831
+
+10906
+1835
+
+368
+
+2307
+218
+205
 10566
 
 1194
@@ -13580,26 +14539,12 @@ der Verwendung der
 10889
 
 1272
-1864
-1808
 
 2153
 
 *
 *
 
-631
-
-Mischung von Stereoisomeren: 60–90 %
-E-Form und 19–40 % Z-.Form
-
-*
-
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -13615,6 +14560,9 @@ EFSA
 EFSA
 EFSA
 EFSA
+EFSA
+EFSA
+JECFA
 EFSA
 EFSA
 
@@ -13628,6 +14576,39 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+09.848
+09.850
+09.852
+09.854
+09.855
+09.858
+
+(–)-Bornylacetat
+Ethyl-trans-2-hexenoat
+2-Methylbutyl-2-hydroxybenzoat
+cis-3-Hexenyl-2-methylbutanoat
+(3E)-Hexenylhexanoat
+Phenylmethyl-2-methyl-2-butenoat
+
+5655-61-8
+27829-72-7
+51115-63-0
+53398-85-9
+56922-82-8
+67674-41-3
+
+1864
+1808
+
+631
+
+09.862
+09.865
 09.866
 09.870
 09.871
@@ -13641,6 +14622,8 @@ CAS-Nr.
 09.893
 09.894
 
+Ethyl-3-acetoxyoctanoat
+Hexyl (9Z)-octadecenoat
 Allylvalerat
 Carvyl-3-methylbutyrat
 Citronellyldecanoat
@@ -13653,17 +14636,12 @@ Hex-3-enylhexadecanoat
 Isobornyl-2-methylbutyrat
 2-Isopropyl-5-methylphenylformiat
 2-Methoxy-4-(prop-1-enyl)phenyl-3methylbutyrat
-4-Methoxybenzyl-2-methylpropionat
-3-Methylbut-3-en-1-ylbutyrat
-3-Methylbut-3-en-1-ylhexanoat
-Ethyl-3-hydroxyoctanoat
-4-Pentenylacetat
-cis-4-Decenylacetat
-Ethyl-3-acetoxy-2-methylbutyrat
-Ethyl-5-hexenoat
-(4Z)-Ethylheptenoat
-Hept-2-ylbutyrat
+09.895 4-Methoxybenzyl-2-methylpropionat
 
+120
+
+85554-66-1
+20290-84-0
 6321-45-5
 94386-39-7
 72934-06-6
@@ -13676,51 +14654,19 @@ Hept-2-ylbutyrat
 94200-10-9 1869
 406700-80-9
 61114-23-6
-
-09.895
-09.897
-09.898
-09.916
-09.917
-09.918
-09.919
-09.921
-09.922
-09.923
-
-100
-
 71172-26-4
-54702-13-5
-53655-22-4
-7367-90-0
-1576-85-8
-67452-27-1
-139564-43-5
-54653-25-7
-39924-27-1
-39026-94-3
 
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-*
-
-10603
-1270
-1288
-1718
-1273
-1281
-1144
+Mischung von Stereoisomeren: 60–90 %
+E-Form und 19–40 % Z-.Form
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-EFSA
+*
+
+*
+
 EFSA
 EFSA
 EFSA
@@ -13753,23 +14699,75 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-JECFANr.
-
+09.897
+09.898
+09.916
+09.917
+09.918
+09.919
+09.921
+09.922
+09.923
 09.924
 09.925
 09.926
 09.927
 
+3-Methylbut-3-en-1-ylbutyrat
+3-Methylbut-3-en-1-ylhexanoat
+Ethyl-3-hydroxyoctanoat
+4-Pentenylacetat
+cis-4-Decenylacetat
+Ethyl-3-acetoxy-2-methylbutyrat
+Ethyl-5-hexenoat
+(4Z)-Ethylheptenoat
+Hept-2-ylbutyrat
 3-Heptylacetat (Mischung aus R und S)
 Nonan-3-ylacetat
 Octan-3-ylformiat
 Rhodinylbutyrat
 
+54702-13-5
+53655-22-4
+7367-90-0
+1576-85-8
+67452-27-1
+139564-43-5
+54653-25-7
+39924-27-1
+39026-94-3
 5921-83-5
 60826-15-5
 84434-65-1
 141-15-1
 
+JECFANr.
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+
+10603
+1270
+1288
+1718
+1273
+1281
+1144
 1143
 1145
 68
@@ -13783,55 +14781,16 @@ Rhodinylbutyrat
 999999-91-4 1226
 196109-18-9 1282
 
-09.933
-09.934
-09.935
-09.936
-09.937
-09.938
-09.939
-09.940
-09.942
-09.943
-09.944
+09.933 Ethylvanillinisobutyrat
+09.934 Methyl (5Z)-Octenoat
 
-188417-26-7
-41654-15-3
-406179-71-3
-91418-25-6
-13894-62-7
-19162-00-6
-64187-83-3
-138-23-8
-97890-13-6
-7598-60-9
-4112-92-9
+188417-26-7 953
+41654-15-3 1630
 
-101
-
-Ethylvanillinisobutyrat
-Methyl (5Z)-Octenoat
-Dimenthylglutarat
-4,8-Dimethyl-3,7-nonadien-2-ylacetat
-Methyl (3Z)-hexenoat
-6-Methyl-5-hepten-2-ylacetat
-Ethyl (3Z)-hexenoat
-Rhodinylisobutyrat
-2-Methylbutyl-3-methyl-2-butenoat
-Guajacolpropionat
-Guajacolbutyrat
+121
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-EFSA
-EFSA
-JECFA
 
 Mindestens 85 %; sekundäre Komponente
 10–13 % Rhodinol
@@ -13847,26 +14806,7 @@ EFSA
 Mindestens 93 %; sekundäre Komponenten 2–3 % (E)-5-Octenylpropionat und
 0,5–1 % (Z)-5-Octenol
 
-953
-1630
-1847
-1624
-1838
-1626
-74
-
-592
-
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
 EFSA
 EFSA
 EFSA
@@ -13881,6 +14821,15 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+09.935
+09.936
+09.937
+09.938
+09.939
+09.940
+09.942
+09.943
+09.944
 09.945
 09.946
 09.947
@@ -13894,16 +14843,16 @@ CAS-Nr.
 10.004
 10.005
 10.006
-10.007
-10.008
-10.009
-10.010
-10.011
-10.012
-10.013
-10.014
-10.015
 
+Dimenthylglutarat
+4,8-Dimethyl-3,7-nonadien-2-ylacetat
+Methyl (3Z)-hexenoat
+6-Methyl-5-hepten-2-ylacetat
+Ethyl (3Z)-hexenoat
+Rhodinylisobutyrat
+2-Methylbutyl-3-methyl-2-butenoat
+Guajacolpropionat
+Guajacolbutyrat
 Guajacolisobutyrat
 Dihydrogalangalacetat
 (E,Z)-2,6-Nonadienylacetat
@@ -13917,16 +14866,16 @@ Hexadec-6-eno-1,16-lacton
 Pentadecano-1,15-lacton
 3-Propylidenphthalid
 Butyro-1,4-lacton
-Decano-1,5-lacton
-Dodecano-1,5-lacton
-Dodec-6-eno-1,4-lacton
-Hexano-1,5-lacton
-Undecano-1,5-lacton
-5-Methylfuran-2(3H)-on
-Pentano-1,4-lacton
-Nonano-1,5-lacton
-Octano-1,5-lacton
 
+406179-71-3
+91418-25-6
+13894-62-7
+19162-00-6
+64187-83-3
+138-23-8
+97890-13-6
+7598-60-9
+4112-92-9
 723759-62-4
 129319-15-9
 68555-65-7
@@ -13940,22 +14889,21 @@ Octano-1,5-lacton
 106-02-5
 17369-59-4
 96-48-0
-705-86-2
-713-95-1
-18679-18-0
-823-22-3
-710-04-3
-591-12-8
-108-29-2
-3301-94-8
-698-76-0
 
-102
+122
 
 JECFANr.
 
+1847
+1624
+1838
+1626
+74
+
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
+
+592
 
 1188
 
@@ -13966,15 +14914,6 @@ sofern nicht anders angegeben
 239
 1168
 219
-232
-236
-249
-224
-234
-221
-220
-230
-228
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -13989,16 +14928,16 @@ der Verwendung der
 181
 494
 615
-621
-624
-625
-641
-688
-731
-757
-2194
-2195
 
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 JECFA/EFSA
@@ -14012,15 +14951,6 @@ JECFA
 JECFA
 EFSA
 JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
 
 817.022.41
 
@@ -14028,8 +14958,15 @@ Aromenverordnung
 
 FL-Nr.
 
-Chemische Bezeichnung
-
+10.007
+10.008
+10.009
+10.010
+10.011
+10.012
+10.013
+10.014
+10.015
 10.016
 10.017
 10.018
@@ -14038,11 +14975,29 @@ Chemische Bezeichnung
 10.021
 10.022
 10.023
-10.024
-10.025
-10.026
-10.027
 
+Chemische Bezeichnung
+
+CAS-Nr.
+
+Decano-1,5-lacton
+705-86-2
+Dodecano-1,5-lacton
+713-95-1
+Dodec-6-eno-1,4-lacton
+18679-18-0
+Hexano-1,5-lacton
+823-22-3
+Undecano-1,5-lacton
+710-04-3
+5-Methylfuran-2(3H)-on
+591-12-8
+Pentano-1,4-lacton
+108-29-2
+Nonano-1,5-lacton
+3301-94-8
+Octano-1,5-lacton
+698-76-0
 Tetradecano-1,5-lacton
 2721-22-4
 Decano-1,4-lacton
@@ -14059,13 +15014,112 @@ Octano-1,4-lacton
 104-50-7
 5-Ethyl-3-hydroxy-4-methylfuran698-10-2
 2(5H)-on
-3-Butylidenphthalid
+10.024 3-Butylidenphthalid
 551-08-6
-3-Butylphthalid
+10.025 3-Butylphthalid
 6066-49-5
-3-Heptyldihydro-5-methyl-2(3H)-furanon 40923-64-6
-3,7-Dimethyloctano-1,6-lacton
+10.026 3-Heptyldihydro-5-methyl-2(3H)-furanon 40923-64-6
+
+123
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+232
+236
+249
+224
+234
+221
+220
+230
+228
+238
+231
+227
+235
+225
+223
+226
+222
+
+621
+624
+625
+641
+688
+731
+757
+2194
+2195
+2196
+2230
+2231
+2240
+2253
+2254
+2274
+2300
+
+1170
+1169
+244
+
+10083
+10084
+10953
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA/EFSA
+EFSA
+EFSA
+JECFA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+10.027 3,7-Dimethyloctano-1,6-lacton
+
 499-54-7
+
+237
+
+11833
 
 10.028
 10.029
@@ -14089,112 +15143,9 @@ Octano-1,4-lacton
 1163
 
 68959-28-4
-
-248
-
-Dodecano-1,6-lacton
-Decano-1,6-lacton
-3-Hydroxy-4,5-dimethylfuran-2(5H)-on
-6-Pentyl-2H-pyran-2-on
-Dec-7-eno-1,5-lacton
-5,6-Dihydro-3,6-dimethylbenzofuran2(4H)-on
-10.035 Undec-8-eno-1,5-lacton
-
-103
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-238
-231
-227
-235
-225
-223
-226
-222
-
-2196
-2230
-2231
-2240
-2253
-2254
-2274
-2300
-
-1170
-1169
-244
-237
-
-10083
-10084
-10953
-11833
-
-11834
-10967
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA/EFSA
-EFSA
-EFSA
-JECFA
-JECFA
-
-Mindestens 90 %; sekundäre Komponente
-5–6 % 6-Hydroxy-3,7-dimethyl-2octensäurelacton
-
-*
-
-*
-
-JECFA
-JECFA
-JECFA/EFSA
-EFSA
-JECFA
-EFSA
-JECFA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-10.036 5,6,7,7a-Tetrahydro-3,6dimethylbenzofuran-2(4H)-on
-10.037 5-Hydroxy-2-decensäure-delta-lacton
-10.038 Dec-7-eno-1,4-lacton
-10.039 cis-Dec-7-eno-1,4-lacton
-10.040 Dec-8-eno-1,5-lacton
-10.042 3,4-Dimethyl-5-pentylidenfuran2(5H)-on
-
-CAS-Nr.
-
-JECFANr.
-
 13341-72-5
 
+248
 1162
 
 54814-64-1
@@ -14205,10 +15156,94 @@ JECFANr.
 
 246
 
+10.035
+10.036
+10.037
+10.038
+10.039
+10.040
+10.042
+
+Dodecano-1,6-lacton
+Decano-1,6-lacton
+3-Hydroxy-4,5-dimethylfuran-2(5H)-on
+6-Pentyl-2H-pyran-2-on
+Dec-7-eno-1,5-lacton
+5,6-Dihydro-3,6-dimethylbenzofuran2(4H)-on
+Undec-8-eno-1,5-lacton
+5,6,7,7a-Tetrahydro-3,6dimethylbenzofuran-2(4H)-on
+5-Hydroxy-2-decensäure-delta-lacton
+Dec-7-eno-1,4-lacton
+cis-Dec-7-eno-1,4-lacton
+Dec-8-eno-1,5-lacton
+3,4-Dimethyl-5-pentylidenfuran2(5H)-on
+
 10.043 2,7-Dimethylocta-5(trans),7-dieno1,4-lacton
+
+124
+
+78548-56-8
+
+Mindestens 90 %; sekundäre Komponente
+5–6 % 6-Hydroxy-3,7-dimethyl-2octensäurelacton
+
+11834
+10967
+
+11873
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+JECFA
+
+*
+
+JECFA
+JECFA
+JECFA/EFSA
+EFSA
+JECFA
+EFSA
+
+*
+
+JECFA
+EFSA
+
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+*
+
+EFSA
+
+*
+
+Mindestens 93 %; sekundäre Komponente
+1–2 % 3,4-Dimethyl 5-ketobutansäuregamma-lacton
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
 10.044 Dodec-2-eno-1,5-lacton
 
 16400-72-9
+
+438
 
 10.045
 10.046
@@ -14224,51 +15259,59 @@ JECFANr.
 7370-44-7
 92015-65-1
 
+10.051
+10.052
+10.053
+10.054
+10.055
+10.056
+10.057
+10.058
+10.059
+10.060
+10.061
+
+125
+
+Chemische Bezeichnung
+
 Heptan-1,5-lacton
 Hex-2-eno-1,4-lacton
 Hexadecano-1,16-lacton
 Hexadecano-1,4-lacton
 Hexadecano-1,5-lacton
 Hexahydro-3,6-dimethyl-2(3H)benzofuranon
-10.051 5-Hexyl-5-methyldihydrofuran-2(3H)-on
-10.052 3-Methylnonano-1,4-lacton
-
-104
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-11873
-
-Mindestens 93 %; sekundäre Komponente
-1–2 % 3,4-Dimethyl 5-ketobutansäuregamma-lacton
-
-78548-56-8
+5-Hexyl-5-methyldihydrofuran-2(3H)-on
+3-Methylnonano-1,4-lacton
+3-Methyloctano-1,4-lacton
+Non-2-eno-1,4-lacton
+Pentano-1,5-lacton
+Phthalid
+3a,4,5,7a-Tetrahydro-3,6dimethylbenzofuran-2(3H)-on
+Tridecano-1,5-lacton
+Hexadec-7-en-1,16-lacton
+2-Decen-1,4-lacton
+cis-5-Hexenyldihydro-5-methylfuran2(3H)-on
 
 7011-83-8
 33673-62-0
+39212-23-2
+21963-26-8
+542-28-9
+87-41-2
+57743-63-2
+7370-92-5
+123-69-3
+2518-53-8
+70851-61-5
 
-438
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-*
-
-EFSA
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-*
-
-EFSA
 EFSA
 
 Mindestens 88 % 6-Heptyl-5,6-dihydro2H-pyran-2-on; sekundäre Komponenten
@@ -14280,134 +15323,25 @@ Mindestens 88 % 6-Heptyl-5,6-dihydro2H-pyran-2-on; sekundäre Komponenten
 
 1161
 250
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-10.053
-10.054
-10.055
-10.056
-10.057
-
-3-Methyloctano-1,4-lacton
-Non-2-eno-1,4-lacton
-Pentano-1,5-lacton
-Phthalid
-3a,4,5,7a-Tetrahydro-3,6dimethylbenzofuran-2(3H)-on
-Tridecano-1,5-lacton
-Hexadec-7-en-1,16-lacton
-2-Decen-1,4-lacton
-cis-5-Hexenyldihydro-5-methylfuran2(3H)-on
-Hexadec-9-en-1,16-lacton
-Furan-2(5H)-on
-Pentadecano-1,14-lacton
-3-Methyl-gamma-decalacton
-
-39212-23-2
-21963-26-8
-542-28-9
-87-41-2
-57743-63-2
-
 437
 
 10535
-
-4-Methyl-5-hexen-1,4-olid
-Dimethyl-3,6-benzo-2(3H)-furanon
-5,6-Dimethyltetrahydropyran-2-on
-5,6,7,7-alpha-Tetrahydro-4,4,7-alphatrimethyl-2-(4H)-benzofuranon
-
-1073-11-6
-65817-24-5
-10413-18-0
-15356-74-8
-
-1157
-1167
-
-51352-68-2
-
-1989
-
-10.058
-10.059
-10.060
-10.061
-10.063
-10.066
-10.068
-10.069
-10.070
-10.072
-10.168
-10.169
-
-10.170 5-Pentyl-3H-furan-2-on
-
-105
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
 *
 10907
 *
-
-7370-92-5
-123-69-3
-2518-53-8
-70851-61-5
-
 10902
+*
 
 1159
 
-28645-51-4
-
-1991
-
-*
-
-*
-32539-85-8
-67663-01-8
-
-1158
-
-1164
-
-Mindestens 94 % (Summe der cis- und
-trans-Isomere); sekundäre Komponente
-1–2 % Heptan-1-ol
-
-Mindestens 90 %; sekundäre Komponenten 3–5 % 2,9-Dimethyl-3,8-decandion,
-3–5 % 4-Hydroxy-5,6-oxo-beta-ionon
-Mischung aus 3H- und 5H-Isomeren (2:1)
-
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+EFSA
 JECFA
 EFSA
 EFSA
@@ -14416,18 +15350,6 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-*
-
 EFSA
 
 817.022.41
@@ -14442,9 +15364,39 @@ CAS-Nr.
 
 JECFANr.
 
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+10.063
+10.066
+10.068
+10.069
 
+Hexadec-9-en-1,16-lacton
+Furan-2(5H)-on
+Pentadecano-1,14-lacton
+3-Methyl-gamma-decalacton
+
+28645-51-4
+
+1991
+
+10.070
+10.072
+10.168
+10.169
+
+4-Methyl-5-hexen-1,4-olid
+Dimethyl-3,6-benzo-2(3H)-furanon
+5,6-Dimethyltetrahydropyran-2-on
+5,6,7,7-alpha-Tetrahydro-4,4,7-alphatrimethyl-2-(4H)-benzofuranon
+
+1073-11-6
+65817-24-5
+10413-18-0
+15356-74-8
+
+1157
+1167
+
+10.170
 11.001
 11.002
 11.003
@@ -14456,17 +15408,8 @@ sofern nicht anders angegeben
 11.009
 11.015
 11.016
-11.017
-11.018
-11.020
-11.021
-11.023
-11.025
-11.026
-12.001
-12.002
-12.003
 
+5-Pentyl-3H-furan-2-on
 3-Methylbutylamin
 Isobutylamin
 Butylamin
@@ -14478,17 +15421,8 @@ Phenethylamin
 Trimethylamin
 Ethylamin
 Hexylamin
-N-Isopentylidenisopentylamin
-Isopropylamin
-2-Methylbutylamin
-Pentylamin
-Triethylamin
-Trimethylaminoxid
-Tripropylamin
-3-(Methylthio)propionaldehyd
-Methyl-3-(methylthio)propionat
-Methanthiol
 
+51352-68-2
 107-85-7
 78-81-9
 109-73-9
@@ -14500,17 +15434,8 @@ Methanthiol
 75-50-3
 75-04-7
 111-26-2
-35448-31-8
-75-31-0
-96-15-1
-110-58-7
-121-44-8
-1184-78-7
-102-69-2
-3268-49-3
-13532-18-8
-74-93-1
 
+1989
 1587
 1583
 1582
@@ -14519,6 +15444,34 @@ Methanthiol
 1589
 1590
 
+126
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+32539-85-8
+67663-01-8
+
+1158
+
+Mindestens 94 % (Summe der cis- und
+trans-Isomere); sekundäre Komponente
+1–2 % Heptan-1-ol
+
+1164
+
+1610
+1579
+1588
+
+Mindestens 90 %; sekundäre Komponenten 3–5 % 2,9-Dimethyl-3,8-decandion,
+3–5 % 4-Hydroxy-5,6-oxo-beta-ionon
+Mischung aus 3H- und 5H-Isomeren (2:1)
 512
 513
 524
@@ -14531,35 +15484,16 @@ Methanthiol
 10477
 10478
 
-106
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 
-1610
-1579
-1588
-1606
-1581
-1586
-1585
-1611
-1614
-1612
-466
-472
-508
-
-10480
-10484
-11734
-10496
-10494
-10495
-125
-428
-475
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
+*
 
 *
 
@@ -14575,21 +15509,14 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-JECFA
-JECFA
 
 817.022.41
 
 Aromenverordnung
 
 FL-Nr.
+
+Chemische Bezeichnung
 
 CAS-Nr.
 
@@ -14598,18 +15525,74 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-12.004 Allylthiol
+11.017
+11.018
+11.020
+11.021
+11.023
+11.025
+11.026
+12.001
+12.002
+12.003
+12.004
 
+N-Isopentylidenisopentylamin
+Isopropylamin
+2-Methylbutylamin
+Pentylamin
+Triethylamin
+Trimethylaminoxid
+Tripropylamin
+3-(Methylthio)propionaldehyd
+Methyl-3-(methylthio)propionat
+Methanthiol
+Allylthiol
+
+35448-31-8
+75-31-0
+96-15-1
+110-58-7
+121-44-8
+1184-78-7
+102-69-2
+3268-49-3
+13532-18-8
+74-93-1
 870-23-5
 
+1606
+1581
+1586
+1585
+1611
+1614
+1612
+466
+472
+508
 521
 
+10480
+10484
+11734
+10496
+10494
+10495
+125
+428
+475
 476
 
 12.005
 12.006
 12.007
 12.008
+
+Phenylmethanthiol
+Dimethylsulfid
+Dibutylsulfid
+Diallyldisulfid
 
 100-53-8
 75-18-3
@@ -14634,73 +15617,34 @@ sofern nicht anders angegeben
 
 486
 
-12.010
-12.012
-12.013
-12.014
-12.015
-12.016
-12.017
-12.018
-12.019
-12.020
+12.010 Butan-1-thiol
+12.012 Diethyldisulfid
 
 109-79-5
 110-81-6
-3658-80-8
-629-19-6
-111-47-7
-625-80-9
-75-08-1
-625-60-5
-2179-60-4
-17619-36-2
 
 511
 1699
-582
-566
 
 526
 533
-539
-540
-541
-542
-546
-11665
-585
-586
 
-107
-
-Chemische Bezeichnung
-
-Phenylmethanthiol
-Dimethylsulfid
-Dibutylsulfid
-Diallyldisulfid
-
-Butan-1-thiol
-Diethyldisulfid
-Dimethyltrisulfid
-Dipropyldisulfid
-Dipropylsulfid
-Diisopropylsulfid
-Ethanthiol
-S-Ethylacetothioat
-Methylpropyldisulfid
-Methylpropyltrisulfid
-
-1659
-483
-565
-584
+127
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
 JECFA
 
 Mindestens 75 %; sekundäre Komponenten 20–25 % Allyldisulfid und 5–7 %
@@ -14716,24 +15660,9 @@ JECFA
 JECFA
 *
 
-*
-
-Mindestens 45 %; sekundäre Komponenten 25 % Dipropyltrisulfid, 12 % Dipropyldisulfid, 14 % Dimethyldisulfid und
-3 % Methylpropylsulfid
-
-*
-
 JECFA
 JECFA
 EFSA
-JECFA
-JECFA
-SCF/CoE
-SCF/CoE
-EFSA
-JECFA
-JECFA
-JECFA
 
 817.022.41
 
@@ -14750,6 +15679,50 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+12.013
+12.014
+12.015
+12.016
+12.017
+12.018
+12.019
+12.020
+
+Dimethyltrisulfid
+Dipropyldisulfid
+Dipropylsulfid
+Diisopropylsulfid
+Ethanthiol
+S-Ethylacetothioat
+Methylpropyldisulfid
+Methylpropyltrisulfid
+
+3658-80-8
+629-19-6
+111-47-7
+625-80-9
+75-08-1
+625-60-5
+2179-60-4
+17619-36-2
+
+582
+566
+
+1659
+483
+565
+584
+
+539
+540
+541
+542
+546
+11665
+585
+586
+
 12.021
 12.022
 12.023
@@ -14762,9 +15735,6 @@ sofern nicht anders angegeben
 12.030
 12.031
 12.032
-12.033
-12.034
-12.035
 
 Allylpropyldisulfid
 Butan-2,3-dithiol
@@ -14778,9 +15748,6 @@ Cyclopentanthiol
 3-(Methylthio)propylisothiocyanat
 3-Mercaptopentan-2-on
 S-Methylbutanthioat
-Naphthalin-2-thiol
-Octan-1,8-dithiol
-2-,3- und 10-Mercaptopinan
 
 2179-59-1
 4532-64-3
@@ -14794,8 +15761,6 @@ Octan-1,8-dithiol
 505-79-3
 67633-97-0
 2432-51-1
-91-60-1
-1191-62-4
 
 1700
 539
@@ -14809,9 +15774,6 @@ Octan-1,8-dithiol
 1564
 560
 484
-531
-541
-520
 
 600
 725
@@ -14825,6 +15787,68 @@ Octan-1,8-dithiol
 2326
 2327
 2328
+
+128
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+Mindestens 45 %; sekundäre Komponenten 25 % Dipropyltrisulfid, 12 % Dipropyldisulfid, 14 % Dimethyldisulfid und
+3 % Methylpropylsulfid
+
+*
+
+*
+
+JECFA
+JECFA
+SCF/CoE
+SCF/CoE
+EFSA
+JECFA
+JECFA
+JECFA
+
+EFSA
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+12.033 Naphthalin-2-thiol
+12.034 Octan-1,8-dithiol
+12.035 2-,3- und 10-Mercaptopinan
+
+91-60-1
+1191-62-4
+
+531
+541
+520
+
 2330
 2331
 2332
@@ -14844,94 +15868,33 @@ Octan-1,8-dithiol
 
 11866
 
-12.038 8-Mercapto-p-menthan-3-on
-12.039 2-Mercaptopropionsäure
-12.040 2-Methylthioacetaldehyd
-
-38462-22-5
-79-42-5
-23328-62-3
-
-561
-551
-465
-
-11789
-11790
-11686
-
-108
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-Isomerengemisch (ca. 54 % 10-Isomer,
-ca. 31 % 2-Isomer, ca. 10 % 3-Isomer)
-
-EFSA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-
-Mindestens 90 %; sekundäre Komponenten 3 % Dimethylsulfid und 3–5 %
-Diallylsulfid
-*
-
-JECFA/EFSA
-JECFA
-JECFA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
+12.038
+12.039
+12.040
 12.041
 12.042
 12.043
 12.044
 
-1-(Methylthio)butan-2-on
-2-(Methylthio)phenol
-Diphenyldisulfid
-Prop-1-enylpropyldisulfid
-
+38462-22-5
+79-42-5
+23328-62-3
 13678-58-5
 1073-29-6
 882-33-7
 5905-46-4
 
+561
+551
+465
 496
 503
 578
 570
 
+11789
+11790
+11686
 11543
 11553
 11757
@@ -14950,87 +15913,42 @@ Prop-1-enylpropyldisulfid
 12.048
 12.049
 12.052
-12.053
-12.054
-12.055
-12.056
-12.057
-12.058
-12.059
-12.060
-12.061
-12.062
 
 19788-49-9
 40789-98-8
 1878-18-8
 2084-18-6
 40790-04-3
-13327-56-5
-4500-58-7
-34619-12-0
-16630-52-7
-34047-39-7
-23550-40-5
-2307-10-0
-53053-51-3
-42919-64-2
-505-10-2
 
 552
 558
 515
 517
 502
-476
-529
-559
-467
-497
-500
-485
-474
-468
-461
 
 11469
 11497
 11509
 11510
 11441
-11476
-11666
-11498
-11687
-11688
-11551
-11576
-11526
-11542
-11554
 
-109
+129
+
+Chemische Bezeichnung
+
+8-Mercapto-p-menthan-3-on
+2-Mercaptopropionsäure
+2-Methylthioacetaldehyd
+1-(Methylthio)butan-2-on
+2-(Methylthio)phenol
+Diphenyldisulfid
+Prop-1-enylpropyldisulfid
 
 Ethyl-2-mercaptopropionat
 3-Mercaptobutan-2-on
 2-Methylbutan-1-thiol
 3-Methylbutan-2-thiol
 Di-(3-oxobutyl)sulfid
-Ethyl-3-(methylthio)propionat
-2-(Ethylthio)phenol
-4-Mercaptobutan-2-on
-3-(Methylthio)butanal
-4-(Methylthio)butan-2-on
-4-(Methylthio)-4-methylpentan-2-on
-Propylthioacetat
-Methyl-4-(methylthio)butyrat
-4-(Methylthio)butanal
-3-(Methylthio)propan-1-ol
-
-Mindestens 92 %; sekundäre Komponente
-3 % Dipropyldisulfid
-Mindestens 80 %; sekundäre Komponenten 10–12 % Dimethyltrisulfid und 6–8 %
-Allyltrisulfid
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -15039,19 +15957,33 @@ der Verwendung der
 JECFA
 JECFA
 JECFA
-JECFA
-*
+
+Isomerengemisch (ca. 54 % 10-Isomer,
+ca. 31 % 2-Isomer, ca. 10 % 3-Isomer)
 
 JECFA
 JECFA
+
+Mindestens 90 %; sekundäre Komponenten 3 % Dimethylsulfid und 3–5 %
+Diallylsulfid
+
+Mindestens 92 %; sekundäre Komponente
+3 % Dipropyldisulfid
+Mindestens 80 %; sekundäre Komponenten 10–12 % Dimethyltrisulfid und 6–8 %
+Allyltrisulfid
+
+*
+
+JECFA/EFSA
 JECFA
 JECFA
 JECFA
 JECFA
 JECFA
 JECFA
-JECFA
-JECFA
+
+*
+
 JECFA
 JECFA
 JECFA
@@ -15074,6 +16006,16 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+12.053
+12.054
+12.055
+12.056
+12.057
+12.058
+12.059
+12.060
+12.061
+12.062
 12.063
 12.064
 12.065
@@ -15086,8 +16028,17 @@ sofern nicht anders angegeben
 12.072
 12.073
 12.074
-12.075
 
+Ethyl-3-(methylthio)propionat
+2-(Ethylthio)phenol
+4-Mercaptobutan-2-on
+3-(Methylthio)butanal
+4-(Methylthio)butan-2-on
+4-(Methylthio)-4-methylpentan-2-on
+Propylthioacetat
+Methyl-4-(methylthio)butyrat
+4-(Methylthio)butanal
+3-(Methylthio)propan-1-ol
 3-(Methylthio)hexan-1-ol
 Thiogeraniol
 2,8-Dithianon-4-en-4-carboxaldehyd
@@ -15100,8 +16051,17 @@ Propan-1,2-dithiol
 Butan-1,2-dithiol
 Butan-1,3-dithiol
 Diallylpolysulfide
-Methylprop-1-enyldisulfid
 
+13327-56-5
+4500-58-7
+34619-12-0
+16630-52-7
+34047-39-7
+23550-40-5
+2307-10-0
+53053-51-3
+42919-64-2
+505-10-2
 51755-66-9
 39067-80-6
 59902-01-1
@@ -15114,8 +16074,17 @@ Methylprop-1-enyldisulfid
 16128-68-0
 24330-52-7
 72869-75-1
-5905-47-5
 
+476
+529
+559
+467
+497
+500
+485
+474
+468
+461
 463
 524
 471
@@ -15128,8 +16097,17 @@ Methylprop-1-enyldisulfid
 537
 538
 588
-569
 
+11476
+11666
+11498
+11687
+11688
+11551
+11576
+11526
+11542
+11554
 11548
 11583
 11904
@@ -15142,50 +16120,8 @@ Methylprop-1-enyldisulfid
 11909
 11910
 11912
-11712
 
-12.076
-12.077
-12.078
-12.079
-12.080
-12.081
-12.082
-12.083
-
-Propan-1,3-dithiol
-Benzylmethylsulfid
-4-(Methylthio)butan-1-ol
-2-(Methylthiomethyl)but-2-enal
-Thiophenol
-Dibenzyldisulfid
-2,6-(Dimethyl)thiophenol
-Ethyl-3-mercaptopropionat
-
-109-80-8
-766-92-7
-20582-85-8
-40878-72-6
-108-98-5
-150-60-7
-118-72-9
-5466-06-8
-
-535
-460
-462
-470
-525
-579
-530
-553
-
-11929
-
-110
-
-11549
-11585
+130
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -15194,28 +16130,25 @@ der Verwendung der
 *
 
 *
-Mindestens 90 %; sekundäre Komponenten 3–4 % Dimethyldisulfid und 3–4 %
-Di-1-propenyldisulfid
-
-*
 
 JECFA
 JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
 EFSA
 JECFA
 JECFA
 JECFA
 JECFA
 JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
-EFSA
-JECFA
-EFSA
 JECFA
 JECFA
 JECFA
@@ -15233,6 +16166,25 @@ CAS-Nr.
 
 JECFANr.
 
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+12.075 Methylprop-1-enyldisulfid
+
+5905-47-5
+
+569
+
+11712
+
+12.076
+12.077
+12.078
+12.079
+12.080
+12.081
+12.082
+12.083
 12.084
 12.085
 12.086
@@ -15244,6 +16196,45 @@ JECFANr.
 12.099
 12.101
 
+109-80-8
+766-92-7
+20582-85-8
+40878-72-6
+108-98-5
+150-60-7
+118-72-9
+5466-06-8
+22014-48-8
+71159-90-5
+42075-456
+65887-08-3
+592-88-1
+
+535
+460
+462
+470
+525
+579
+530
+553
+477
+523
+486
+505
+458
+480
+
+11929
+
+Propan-1,3-dithiol
+Benzylmethylsulfid
+4-(Methylthio)butan-1-ol
+2-(Methylthiomethyl)but-2-enal
+Thiophenol
+Dibenzyldisulfid
+2,6-(Dimethyl)thiophenol
+Ethyl-3-mercaptopropionat
 Ethyl-4-(methylthio)butyrat
 p-Menth-1-en-8-thiol
 S-Methyl-2-methylbutanthioat
@@ -15255,25 +16246,79 @@ Allylprop-1-enyldisulfid
 Allylpropylsulfid
 Allylthiopropionat
 
-22014-48-8
-71159-90-5
-42075-456
-65887-08-3
-592-88-1
+12.102 Benzylisothiocyanat
 
-477
-523
-486
-505
-458
-480
+131
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+JECFA
+
+Mindestens 90 %; sekundäre Komponenten 3–4 % Dimethyldisulfid und 3–4 %
+Di-1-propenyldisulfid
+
+11549
+11585
+
+*
+
+*
 
 10152-76-8
 33368-82-0
 27817-67-0
 41820-22-8
 
-12.102
+490
+
+11846
+11475
+11429
+11433
+11434
+11436
+
+622-78-6
+
+1562
+
+11863
+
+Mindestens 83 %; sekundäre Komponente
+15–18 % Diallylsulfid
+
+JECFA
+EFSA
+JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+JECFA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
 12.103
 12.104
 12.106
@@ -15285,8 +16330,18 @@ Allylthiopropionat
 12.117
 12.118
 12.121
+12.122
+12.124
+12.125
+12.126
+12.127
+12.128
+12.129
+12.130
+12.132
+12.134
+12.135
 
-Benzylisothiocyanat
 Butan-1,4-dithiol
 Butan-2-thiol
 S-2-Butyl-3-methylbutanthioat
@@ -15298,8 +16353,18 @@ Diethylsulfid
 Dipentylsulfid
 2,4-Dithiapentan
 Ethyl-2-(methyldithio)propionat
+Ethyl-2-(methylthio)acetat
+Ethylbutylsulfid
+Ethylpropanthioat
+Ethylpropyldisulfid
+Ethylpropylsulfid
+2-Ethylhexan-1-thiol
+3-(Ethylthio)propan-1-ol
+Heptan-1-thiol
+Hexan-1-thiol
+S-Isopropyl-3-methylbut-2-enthioat
+3-Mercapto-2-methylpropionsäure
 
-622-78-6
 1191-08-8
 513-53-1
 2432-91-9
@@ -15311,30 +16376,24 @@ Ethyl-2-(methyldithio)propionat
 872-10-6
 1618-26-4
 23747-43-5
+4455-13-4
+638-46-0
+2432-42-0
+30453-31-7
+4110-50-3
+7341-17-5
+18721-61-4
+1639-09-4
+111-31-9
+34365-79-2
+26473-47-2
 
-111
+132
+
+JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-490
-
-11846
-11475
-11429
-11433
-11434
-11436
-
-1562
-
-11863
 
 1561
 1672
@@ -15350,128 +16409,11 @@ der Verwendung der
 
 533
 581
+475
 
 11471
 
-Mindestens 83 %; sekundäre Komponente
-15–18 % Diallylsulfid
-
-JECFA
-EFSA
-JECFA
-JECFA
-EFSA
-JECFA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-JECFA
-EFSA
-JECFA
-JECFA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-12.122
-12.124
-12.125
-12.126
-12.127
-12.128
-12.129
-12.130
-12.132
-12.134
-12.135
-12.136
-12.137
-12.138
-12.139
-12.143
-12.145
-12.146
-12.148
-12.149
-12.150
-12.151
-
-Ethyl-2-(methylthio)acetat
-Ethylbutylsulfid
-Ethylpropanthioat
-Ethylpropyldisulfid
-Ethylpropylsulfid
-2-Ethylhexan-1-thiol
-3-(Ethylthio)propan-1-ol
-Heptan-1-thiol
-Hexan-1-thiol
-S-Isopropyl-3-methylbut-2-enthioat
-3-Mercapto-2-methylpropionsäure
-3-Mercapto-2-oxopropionsäure
-3-Mercapto-3-methylbutan-1-ol
-3-Mercapto-3-methylbutylformiat
-2-Mercaptoanisol
-1-Mercaptopropan-2-on
-4-Methoxy-2-methylbutan-2-thiol
-Methyl-(methylthio)acetat
-S-Methyl-4-methylpentanthioat
-S-Methylacetothioat
-S-Methylbenzothioat
-Methylbutyldisulfid
-
-4455-13-4
-638-46-0
-2432-42-0
-30453-31-7
-4110-50-3
-7341-17-5
-18721-61-4
-1639-09-4
-111-31-9
-34365-79-2
-26473-47-2
-2464-23-5
-34300-94-2
-50746-10-6
-7217-59-6
-24653-75-6
-94087-83-9
-16630-66-3
-61122-71-2
-1534-08-3
-5925-68-8
-60779-24-0
-
-475
-
-112
-
 1694
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
 
 11478
 11479
@@ -15481,37 +16423,13 @@ der Verwendung der
 518
 1679
 
-544
-549
-1666
-557
-548
-1691
-488
-482
-504
-
 11485
 11487
 
-*
-*
-11880
-*
-11525
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
-11505
-
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-EFSA
-JECFA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -15519,10 +16437,20 @@ EFSA
 EFSA
 JECFA
 EFSA
+JECFA
 EFSA
 JECFA
 JECFA
 JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+EFSA
+EFSA
+JECFA
+EFSA
 EFSA
 
 817.022.41
@@ -15535,9 +16463,45 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-12.152 Methylbutylsulfid
-12.153 Methylethyldisulfid
+12.136
+12.137
+12.138
+12.139
+12.143
+12.145
+12.146
+12.148
+12.149
+12.150
+12.151
+12.152
+12.153
 
+3-Mercapto-2-oxopropionsäure
+3-Mercapto-3-methylbutan-1-ol
+3-Mercapto-3-methylbutylformiat
+2-Mercaptoanisol
+1-Mercaptopropan-2-on
+4-Methoxy-2-methylbutan-2-thiol
+Methyl-(methylthio)acetat
+S-Methyl-4-methylpentanthioat
+S-Methylacetothioat
+S-Methylbenzothioat
+Methylbutyldisulfid
+Methylbutylsulfid
+Methylethyldisulfid
+
+2464-23-5
+34300-94-2
+50746-10-6
+7217-59-6
+24653-75-6
+94087-83-9
+16630-66-3
+61122-71-2
+1534-08-3
+5925-68-8
+60779-24-0
 628-29-5
 20333-39-5
 
@@ -15549,10 +16513,6 @@ CAS-Nr.
 12.161
 12.162
 12.163
-12.165
-12.166
-12.168
-12.169
 
 Methylethylsulfid
 Methylethyltrisulfid
@@ -15562,10 +16522,6 @@ Methyl-3-methyl-2-butenylsulfid
 Methylphenyldisulfid
 Methylphenylsulfid
 Methylprop-1-enylsulfid
-S-Methylpropanthioat
-Methylpropylsulfid
-2-Methyl-2-(methyldithio)propanal
-2-Methyl-4-oxopentan-2-thiol
 
 624-89-5
 31499-71-5
@@ -15575,38 +16531,35 @@ Methylpropylsulfid
 14173-25-2
 100-68-5
 10152-77-9
-5925-75-7
-3877-15-4
-67952-60-7
-19872-52-7
 
-12.170
-12.171
-12.173
-12.175
-12.176
-12.177
-
-3-Methylbut-2-en-1-thiol
-3-Methylbutan-1-thiol
-2-Methylpropan-1-thiol
-Methylsulfinylmethan
-4-(Methylthio)-2-oxobuttersäure
-8-(Methylthio)-p-menthan-3-on
-
-5287-45-6
-541-31-1
-513-44-0
-67-68-5
-583-92-6
-32637-94-8
-
-113
+133
 
 JECFANr.
 
+544
+549
+1666
+557
+548
+1691
+488
+482
+504
+
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+*
+11880
+*
+11525
+
+11505
 
 1693
 
@@ -15626,13 +16579,6 @@ sofern nicht anders angegeben
 11533
 11538
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-EFSA
-
 Mindestens 80 %; sekundäre Komponenten 7–8 % Diethylsulfid und 8–10 %
 Dimethlylsulfid
 *
@@ -15640,25 +16586,19 @@ Dimethlylsulfid
 11515
 11506
 
-1678
-11541
-580
-1293
-522
-513
-512
-507
-501
-
-11500
-11511
-11536
-
-48 % 2-Methyl-4-oxopentan-2-thiol und
-48–50 % 4-Methyl-3-penten-2-on
-
-*
-
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+EFSA
+EFSA
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+EFSA
 JECFA
 JECFA
 JECFA
@@ -15666,16 +16606,6 @@ JECFA
 EFSA
 JECFA
 EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-JECFA
-JECFA
-JECFA
-JECFA
-JECFA
 EFSA
 
 817.022.41
@@ -15688,6 +16618,31 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+JECFANr.
+
+12.165
+12.166
+12.168
+12.169
+
+S-Methylpropanthioat
+Methylpropylsulfid
+2-Methyl-2-(methyldithio)propanal
+2-Methyl-4-oxopentan-2-thiol
+
+5925-75-7
+3877-15-4
+67952-60-7
+19872-52-7
+
+1678
+
+12.170
+12.171
+12.173
+12.175
+12.176
+12.177
 12.178
 12.179
 12.180
@@ -15698,6 +16653,12 @@ CAS-Nr.
 12.188
 12.189
 
+3-Methylbut-2-en-1-thiol
+3-Methylbutan-1-thiol
+2-Methylpropan-1-thiol
+Methylsulfinylmethan
+4-(Methylthio)-2-oxobuttersäure
+8-(Methylthio)-p-menthan-3-on
 3-(Methylthio)buttersäure
 2-(Methylthio)ethan-1-ol
 1-(Methylthio)ethan-1-thiol
@@ -15707,20 +16668,30 @@ CAS-Nr.
 Methylthiomethylbutyrat
 Methylthiomethylhexanoat
 S-(Methylthiomethyl)-2methylpropanthioat
-Pentan-1-thiol
-Pentan-2-thiol
-Phenethylisothiocyanat
-2-Phenylethan-1-thiol
-S-Prenylthioacetat
-S-Prenylthioisobutyrat
-Propan-2-thiol
-2,3,5-Trithiahexan
-1,1-Bis-(ethylthio)-ethan
-8-Acetylthio-p-menthanon-3
-Methylthio-2-(acetyloxy)propionat
-Mercaptoacetaldehyd
-But-1-enylmethylsulfid
+12.191 Pentan-1-thiol
+12.192 Pentan-2-thiol
 
+134
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+11541
+580
+1293
+
+11500
+
+5287-45-6
+541-31-1
+513-44-0
+67-68-5
+583-92-6
+32637-94-8
 16630-65-2
 5271-38-5
 31331-53-0
@@ -15731,69 +16702,46 @@ But-1-enylmethylsulfid
 74758-91-1
 77974-85-7
 
-12.191
-12.192
-12.193
-12.194
-12.195
-12.196
-12.197
-12.198
-12.200
-12.201
-12.203
-12.205
-12.211
+522
+513
+512
+507
+501
 
-114
-
-110-66-7
-2084-19-7
-2257-09-2
-4410-99-5
-33049-93-3
-53626-94-1
-75-33-2
-42474-44-2
-14252-42-7
-94293-57-9
-74586-09-7
-4124-63-4
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+11511
 
 1297
 
 11545
 
-473
-479
+110-66-7
+2084-19-7
 
 1662
 514
-1563
-527
-491
-510
-1299
-506
-492
-457
 
-11495
-11561
+473
+479
 
-11565
+11536
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
+48 % 2-Methyl-4-oxopentan-2-thiol und
+48–50 % 4-Methyl-3-penten-2-on
+
+*
 
 EFSA
 EFSA
+JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+JECFA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -15801,17 +16749,6 @@ EFSA
 JECFA
 JECFA
 EFSA
-EFSA
-JECFA
-EFSA
-JECFA
-JECFA
-EFSA
-JECFA
-EFSA
-EFSA
-JECFA
-JECFA
 EFSA
 JECFA
 
@@ -15827,6 +16764,20 @@ CAS-Nr.
 
 JECFANr.
 
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+12.193
+12.194
+12.195
+12.196
+12.197
+12.198
+12.200
+12.201
+12.203
+12.205
+12.211
 12.212
 12.214
 12.217
@@ -15835,6 +16786,17 @@ JECFANr.
 12.227
 12.234
 
+Phenethylisothiocyanat
+2-Phenylethan-1-thiol
+S-Prenylthioacetat
+S-Prenylthioisobutyrat
+Propan-2-thiol
+2,3,5-Trithiahexan
+1,1-Bis-(ethylthio)-ethan
+8-Acetylthio-p-menthanon-3
+Methylthio-2-(acetyloxy)propionat
+Mercaptoacetaldehyd
+But-1-enylmethylsulfid
 Ethyl-5-(methylthio)valerat
 Isobutyl-3-(methylthio)butyrat
 3-Mercaptohexan-1-ol
@@ -15843,6 +16805,33 @@ S-Prenylthioisopentanoat
 Methylthio-2-(propionyloxy)propionat
 3-Mercaptohexylacetat
 
+2257-09-2
+4410-99-5
+33049-93-3
+53626-94-1
+75-33-2
+42474-44-2
+14252-42-7
+94293-57-9
+74586-09-7
+4124-63-4
+
+1563
+527
+491
+
+11495
+11561
+
+510
+1299
+
+11565
+
+506
+492
+
+457
 233665-98-0 1298
 127931-21-9 1677
 545
@@ -15855,7 +16844,56 @@ Methylthio-2-(propionyloxy)propionat
 
 136954-21-7 555
 
-12.236
+12.236 3-(Methylthio)hexylacetat
+
+51755-85-2
+
+135
+
+481
+
+Mindestens 82 %; sekundäre Komponenten 8 % 3-Mercaptohexanol und
+10 % 3-Acetylmercaptohexylacetat
+Mindestens 90 %; sekundäre Komponente
+5–6 % 3-Mercaptohexanol
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+EFSA
+JECFA
+JECFA
+EFSA
+JECFA
+EFSA
+EFSA
+JECFA
+JECFA
+EFSA
+JECFA
+EFSA
+EFSA
+JECFA
+JECFA
+EFSA
+JECFA
+JECFA
+JECFA
+JECFA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
 12.237
 12.238
 12.239
@@ -15867,23 +16905,9 @@ Methylthio-2-(propionyloxy)propionat
 12.250
 12.251
 12.252
+12.253
+12.254
 
-51755-85-2
-16630-55-0
-227456-27-1
-227456-28-2
-6540-86-9
-258823-39-1
-29414-47-9
-6725-64-0
-14109-72-9
-51755-72-7
-136954-22-8
-31539-84-1
-
-115
-
-3-(Methylthio)hexylacetat
 3-(Methylthio)propylacetat
 3-Mercapto-2-methylpentan-1-ol
 3-Mercapto-2-methylpentanal
@@ -15895,8 +16919,23 @@ Dimercaptomethan
 3-Mercaptohexanal
 3-Mercaptohexyl-hexanoat
 4-Mercapto-4-methyl-2-pentanol
+Amylmethyldisulfid
+Butylethyldisulfid
 
-481
+16630-55-0
+227456-27-1
+227456-28-2
+6540-86-9
+258823-39-1
+29414-47-9
+6725-64-0
+14109-72-9
+51755-72-7
+136954-22-8
+31539-84-1
+72437-68-4
+63986-03-8
+
 478
 1291
 1292
@@ -15907,62 +16946,6 @@ Dimercaptomethan
 495
 556
 1669
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-EFSA
-EFSA
-JECFA
-JECFA
-EFSA
-JECFA
-JECFA
-
-Mindestens 82 %; sekundäre Komponenten 8 % 3-Mercaptohexanol und
-10 % 3-Acetylmercaptohexylacetat
-Mindestens 90 %; sekundäre Komponente
-5–6 % 3-Mercaptohexanol
-
-JECFA
-
-*
-
-*
-
-JECFA
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA
-EFSA
-JECFA
-EFSA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-CAS-Nr.
-
-JECFANr.
-
-12.253 Amylmethyldisulfid
-12.254 Butylethyldisulfid
-
-72437-68-4
-63986-03-8
-
 1697
 1698
 
@@ -15974,19 +16957,71 @@ JECFANr.
 104228-51-5 1295
 29725-66-4 1673
 
-12.264
-12.265
-12.267
-12.273
+12.264 4,2-Thiopentanon
+12.265 (E)-2-Methyl-1-methylthio-2-buten
+12.267 Propyl-2-mercaptopropionat
 
 92585-08-5
 89534-74-7
 19788-50-2
-51755-70-5
+
+136
 
 1670
 1683
 1667
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+*
+Mindestens 90 %; sekundäre Komponenten 2–3 % Diethyldisulfid und 5–6 %
+Dibutyldisulfid
+
+Mindestens 89 %; sekundäre Komponenten 8–9 % Piperiton und 1–2 % alphaTerpineol
+
+*
+
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+12.273 3-(Methylthio)heptanal
+
+51755-70-5
+
 1692
 
 12.274 3,6-Diethyl-1,2,4,5-tetrathian und 3,5Diethyl-1,2,4-trithiolan, Mischung in
@@ -16003,6 +17038,17 @@ Pflanzenöltriglyceriden
 12.278
 12.279
 12.280
+12.282
+12.283
+12.284
+12.285
+12.286
+12.287
+12.288
+12.289
+12.290
+12.291
+12.292
 
 156420-69-8
 400052-49-5
@@ -16010,18 +17056,24 @@ Pflanzenöltriglyceriden
 136954-25-1
 38433-74-8
 5943-34-0
+2432-83-9
+3386-97-8
+53897-60-2
+53475-15-3
+143764-28-7
+207983-28-6
+628-00-2
+6263-65-6
+54051-19-3
+227456-33-9
+796857-79-9
 
 1681
 1671
 
-116
+137
 
 Chemische Bezeichnung
-
-4,2-Thiopentanon
-(E)-2-Methyl-1-methylthio-2-buten
-Propyl-2-mercaptopropionat
-3-(Methylthio)heptanal
 
 Allylthiohexanoat
 (S)-1-Methoxy-3-heptanthiol
@@ -16029,9 +17081,30 @@ Allylthiohexanoat
 3-Acetylmercaptohexylacetat
 3-Methylthiohexanal
 Diisopropyltrisulfid
+(S)-Methyloctanthioat
+3-Butenylisothiocyanat
+bis(1-Mercaptopropyl)sulfid
+3-Methylthio-2-butanon
+4-Methylthio-2-pentanon
+Methyl 3-(methylthio)butanoat
+Heptan-2-thiol
+1-Phenylethylmercaptan
+Methyl-3-mercaptobutanoat
+3-Mercapto-2-methyl-1-butanol
+Hexyl-3-mercaptobutanoat
 
 469
 1300
+1889
+1709
+1688
+1689
+1690
+1664
+1665
+1674
+1289
+1704
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
@@ -16040,22 +17113,6 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-EFSA
-EFSA
-
-Mindestens 90 %; sekundäre Komponenten 2–3 % Diethyldisulfid und 5–6 %
-Dibutyldisulfid
-
-Mindestens 89 %; sekundäre Komponenten 8–9 % Piperiton und 1–2 % alphaTerpineol
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 
 Mindestens 92 %; sekundäre Komponente
@@ -16072,97 +17129,6 @@ EFSA
 EFSA
 JECFA
 EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-12.282
-12.283
-12.284
-12.285
-12.286
-12.287
-12.288
-12.289
-12.290
-12.291
-12.292
-12.293
-
-(S)-Methyloctanthioat
-3-Butenylisothiocyanat
-bis(1-Mercaptopropyl)sulfid
-3-Methylthio-2-butanon
-4-Methylthio-2-pentanon
-Methyl 3-(methylthio)butanoat
-Heptan-2-thiol
-1-Phenylethylmercaptan
-Methyl-3-mercaptobutanoat
-3-Mercapto-2-methyl-1-butanol
-Hexyl-3-mercaptobutanoat
-Ethan-1,1-dithiol
-
-2432-83-9
-3386-97-8
-53897-60-2
-53475-15-3
-143764-28-7
-207983-28-6
-628-00-2
-6263-65-6
-54051-19-3
-227456-33-9
-796857-79-9
-69382-62-3
-
-12.294 Isopentylmethyldisulfid
-12.297 3-Mercaptoheptylacetat
-12.298 Di-(1-propenyl)-sulfid (Mischung)
-12.299 3-(Methylthio)propylhexanoat
-12.300 1,1-Propandithiol
-12.301 Methyl-2-oxo-propyldisulfid
-
-117
-
-JECFANr.
-
-1889
-1709
-1688
-1689
-1690
-1664
-1665
-1674
-1289
-1704
-1660
-
-72437-56-0 1696
-548774-80-7 1708
-65819-74-1,
-37981-37-6,
-37981-36-5
-906079-63-8
-88497-17-0
-122861-78-3
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-1 % Ethan-1,1-dithiol-Lösung, Lösungsmittel 95 % Ethanol
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
 EFSA
 EFSA
 EFSA
@@ -16171,19 +17137,6 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-Mindestens 90 %; sekundäre Komponenten 1-Mercaptopropan-2-on (unter 8 %),
-1,1-Disulfandiyldipropan-2-on (unter
-5 %) und 1,3-Dimethyltrisulfan (unter
-3 %)
-
 EFSA
 EFSA
 EFSA
@@ -16194,9 +17147,31 @@ Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
-Chemische Bezeichnung
-
 CAS-Nr.
+
+JECFANr.
+
+12.293 Ethan-1,1-dithiol
+
+69382-62-3
+
+1660
+
+12.294 Isopentylmethyldisulfid
+12.297 3-Mercaptoheptylacetat
+12.298 Di-(1-propenyl)-sulfid (Mischung)
+12.299 3-(Methylthio)propylhexanoat
+12.300 1,1-Propandithiol
+12.301 Methyl-2-oxo-propyldisulfid
+
+72437-56-0 1696
+548774-80-7 1708
+65819-74-1,
+37981-37-6,
+37981-36-5
+906079-63-8
+88497-17-0
+122861-78-3
 
 12.302
 12.303
@@ -16209,40 +17184,6 @@ CAS-Nr.
 13.004
 13.005
 13.006
-13.007
-13.009
-13.010
-13.011
-13.012
-13.015
-13.016
-13.017
-13.018
-13.019
-13.020
-
-4-Mercapto-3-methyl-2-butanol
-3-Pentanthiol
-Ethyl-2-mercapto-2-methylpropanoat
-2-Mercapto-4-heptanol
-3-(Methylthio)-decanal
-5-Methylfurfural
-Methyl-2-furoat
-Propyl-2-furoat
-Allyl-2-furoat
-Hexyl-2-furoat
-Phenethyl-2-furoat
-2-(3-Phenylpropyl)tetrahydrofuran
-3,4-Dihydrocumarin
-4-Hydroxy-2,5-dimethylfuran-3(2H)-on
-(E)-Ethylfurfuracrylat
-6-Methylcumarin
-bis-(2,5-Dimethyl-3-furyl)disulfid
-bis-(2-Methyl-3-furyl)disulfid
-bis-(2-Methyl-3-furyl)tetrasulfid
-Furfurol
-Furfurylalkohol
-Tetrahydrofurfurylalkohol
 
 33959-27-2
 616-31-9
@@ -16260,28 +17201,22 @@ Tetrahydrofurfurylalkohol
 39251-86-0 749
 7149-32-8
 1517
-3208-40-0
-1441
-119-84-6
-1171
-3658-77-3
-1446
-623-20-1
-92-48-8
-1172
-28588-73-0 1067
-28588-75-2 1066
-28588-76-3 1068
-98-01-1
-450
-98-00-0
-451
-97-99-4
-1443
 
-118
+138
 
-JECFANr.
+Chemische Bezeichnung
+
+4-Mercapto-3-methyl-2-butanol
+3-Pentanthiol
+Ethyl-2-mercapto-2-methylpropanoat
+2-Mercapto-4-heptanol
+3-(Methylthio)-decanal
+5-Methylfurfural
+Methyl-2-furoat
+Propyl-2-furoat
+Allyl-2-furoat
+Hexyl-2-furoat
+Phenethyl-2-furoat
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
@@ -16289,6 +17224,21 @@ sofern nicht anders angegeben
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
+
+1 % Ethan-1,1-dithiol-Lösung, Lösungsmittel 95 % Ethanol
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+Mindestens 90 %; sekundäre Komponenten 1-Mercaptopropan-2-on (unter 8 %),
+1,1-Disulfandiyldipropan-2-on (unter
+5 %) und 1,3-Dimethyltrisulfan (unter
+3 %)
 
 *
 
@@ -16298,33 +17248,9 @@ der Verwendung der
 360
 361
 362
-489
-535
-536
-545
-579
-722
-723
-724
-2014
-2023
-2029
 
 *
 
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -16352,6 +17278,17 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+13.007
+13.009
+13.010
+13.011
+13.012
+13.015
+13.016
+13.017
+13.018
+13.019
+13.020
 13.021
 13.022
 13.023
@@ -16363,9 +17300,18 @@ sofern nicht anders angegeben
 13.031
 13.032
 13.033
-13.034
-13.037
 
+2-(3-Phenylpropyl)tetrahydrofuran
+3,4-Dihydrocumarin
+4-Hydroxy-2,5-dimethylfuran-3(2H)-on
+(E)-Ethylfurfuracrylat
+6-Methylcumarin
+bis-(2,5-Dimethyl-3-furyl)disulfid
+bis-(2-Methyl-3-furyl)disulfid
+bis-(2-Methyl-3-furyl)tetrasulfid
+Furfurol
+Furfurylalkohol
+Tetrahydrofurfurylalkohol
 Isopentyl-4-(2-furan)butyrat
 Ethyl-3(2-furyl)propionat
 Isopentyl-3-(2-furan)propionat
@@ -16377,18 +17323,18 @@ Pentyl-2-furoat
 2-Benzofurancarboxaldehyd
 Furfurylisopropylsulfid
 S-Furfurylacetothioat
-3-(2-Furyl)acrylaldehyd
-2-(2-Methylprop-1-enyl)-4methyltetrahydropyran
-2-Phenyl-3-carbethoxyfuran
-2,4,5-Trimethyl-delta-3-oxazolin
-(S)-2,5-Dimethyl-3-thiofuroylfuran
-2,5-Dimethyl-3-(isopentylthio)furan
-4,5-Dihydro-2-methylfuran-3(2H)-on
-Furfuryliden-2-butanal
-4-(2-Furyl)but-3-en-2-on
-1-(2-Furyl)propan-2-on
-3-(2-Furyl)-2-methylprop-2-enal
 
+3208-40-0
+119-84-6
+3658-77-3
+623-20-1
+92-48-8
+28588-73-0
+28588-75-2
+28588-76-3
+98-01-1
+98-00-0
+97-99-4
 7779-66-0
 10031-90-0
 7779-67-1
@@ -16400,23 +17346,22 @@ Furfuryliden-2-butanal
 4265-16-1
 1883-78-9
 13678-68-7
-623-30-3
-16409-43-1
 
-1516
-1513
-1515
-1514
-748
-1072
-1485
-1484
-751
-1077
-1074
-1497
-1237
+1441
+1171
+1446
 
+489
+535
+536
+545
+579
+722
+723
+724
+2014
+2023
+2029
 2080
 2091
 2092
@@ -16428,7 +17373,33 @@ Furfuryliden-2-butanal
 2247
 2248
 2250
-2269
+
+139
+
+1172
+1067
+1066
+1068
+450
+451
+1443
+1516
+1513
+1515
+1514
+748
+1072
+1485
+1484
+751
+1077
+1074
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
 
 EFSA
 EFSA
@@ -16443,6 +17414,63 @@ EFSA
 EFSA
 EFSA
 EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+13.034 3-(2-Furyl)acrylaldehyd
+13.037 2-(2-Methylprop-1-enyl)-4methyltetrahydropyran
+13.038 2-Phenyl-3-carbethoxyfuran
+13.039 2,4,5-Trimethyl-delta-3-oxazolin
+13.040 (S)-2,5-Dimethyl-3-thiofuroylfuran
+13.041 2,5-Dimethyl-3-(isopentylthio)furan
+13.042 4,5-Dihydro-2-methylfuran-3(2H)-on
+13.043 Furfuryliden-2-butanal
+13.044 4-(2-Furyl)but-3-en-2-on
+13.045 1-(2-Furyl)propan-2-on
+13.046 3-(2-Furyl)-2-methylprop-2-enal
+13.047 Propyl-3-(2-furyl)acrylat
+13.048 Tetrahydrofurfurylbutyrat
+13.049 Tetrahydrofurfurylpropionat
+13.050 Difurfuryldisufid
+13.051 S-Furfurylthioformiat
+13.053 Methylfurfurylsulfid
+13.054 2-Acetylfuran
+13.055 2-Methylfuran-3-thiol
+13.057 Furfurylisovalerat
+13.058 3-(5-Methyl-2-furyl)butanal
+13.059 2-Pentylfuran
+
+140
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+623-30-3
+16409-43-1
+
+1497
+1237
+
+2269
 
 50626-02-3
 22694-96-8
@@ -16453,121 +17481,6 @@ EFSA
 623-15-4
 6975-60-6
 874-66-8
-
-752
-1559
-1071
-1070
-1448
-1501
-1511
-1508
-1498
-
-2309
-2319
-2323
-2324
-2338
-11885
-11838
-11837
-11878
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-13.038
-13.039
-13.040
-13.041
-13.042
-13.043
-13.044
-13.045
-13.046
-
-119
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
-
-*
-*
-*
-*
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-13.047
-13.048
-13.049
-13.050
-13.051
-13.053
-13.054
-13.055
-13.057
-13.058
-13.059
-13.060
-13.062
-13.063
-13.064
-13.065
-13.066
-13.067
-13.068
-13.069
-13.070
-13.071
-
-Propyl-3-(2-furyl)acrylat
-Tetrahydrofurfurylbutyrat
-Tetrahydrofurfurylpropionat
-Difurfuryldisufid
-S-Furfurylthioformiat
-Methylfurfurylsulfid
-2-Acetylfuran
-2-Methylfuran-3-thiol
-Furfurylisovalerat
-3-(5-Methyl-2-furyl)butanal
-2-Pentylfuran
-Tetrahydrofurfurylcinnamat
-Furfurylpropionat
-S-Furfurylpropanthioat
-Methylfurfuryldisulfid
-2-Methyl-5-(methylthio)furan
-3-Acetyl-2,5-dimethylfuran
-Furfuryloctanoat
-Furfurylvalerat
-2-Heptylfuran
-2-Hexanoylfuran
-2,5-Dimethylfuran-3-thiol
-
 623-22-3
 2217-33-6
 637-65-0
@@ -16579,18 +17492,16 @@ Furfurylvalerat
 13678-60-9
 31704-80-0
 3777-69-3
-65505-25-1
-623-19-8
-59020-85-8
-57500-00-2
-13678-59-6
-10599-70-9
-39252-03-4
-36701-01-6
-3777-71-7
-14360-50-0
-55764-23-3
 
+752
+1559
+1071
+1070
+1448
+1501
+1511
+1508
+1498
 1518
 1444
 1445
@@ -16602,18 +17513,22 @@ Furfurylvalerat
 743
 1500
 1491
-1447
-740
-1075
-1078
-1062
-1506
-742
-741
-1492
-1512
-1063
 
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+2309
+2319
+2323
+2324
+2338
+11885
+11838
+11837
+11878
 11842
 11841
 11843
@@ -16621,33 +17536,16 @@ Furfurylvalerat
 11770
 11482
 
-120
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
+*
+*
+*
+*
 
 *
 11678
 10642
 10355
 10966
-11821
-10646
-11484
-11513
-11550
-10921
-10645
-10647
-10952
-11180
-11457
-
-*
-*
-
-*
 
 *
 *
@@ -16683,6 +17581,48 @@ FL-Nr.
 
 Chemische Bezeichnung
 
+13.060
+13.062
+13.063
+13.064
+13.065
+13.066
+13.067
+13.068
+13.069
+13.070
+13.071
+13.072
+
+Tetrahydrofurfurylcinnamat
+Furfurylpropionat
+S-Furfurylpropanthioat
+Methylfurfuryldisulfid
+2-Methyl-5-(methylthio)furan
+3-Acetyl-2,5-dimethylfuran
+Furfuryloctanoat
+Furfurylvalerat
+2-Heptylfuran
+2-Hexanoylfuran
+2,5-Dimethylfuran-3-thiol
+1,5,5,9-Tetramethyl-13-oxatricyclo[8.3.0.0.(4.9)]tridecan
+13.073 Octyl-2-furoat
+13.074 2,3-Dimethylbenzofuran
+13.075 2,6-Dimethyl-3-[(2-methyl-3furyl)thio]heptan-4-on
+13.076
+13.077
+13.078
+13.079
+13.082
+
+141
+
+6-Hydroxydihydrotheaspiran
+3-[(2-Methyl-3-furyl)thio]heptan-4-on
+4-[(2-Methyl-3-furyl)thio]nonan-5-on
+Methyl-2-methyl-3-furyldisulfid
+Propyl-2-methyl-3-furyldisulfid
+
 CAS-Nr.
 
 JECFANr.
@@ -16690,13 +17630,44 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+65505-25-1
+623-19-8
+59020-85-8
+57500-00-2
+13678-59-6
+10599-70-9
+39252-03-4
+36701-01-6
+3777-71-7
+14360-50-0
+55764-23-3
 3738-00-9
 
+1447
+740
+1075
+1078
+1062
+1506
+742
+741
+1492
+1512
+1063
 1240
 
+11821
+10646
+11484
+11513
+11550
+10921
+10645
+10647
+10952
+11180
+11457
 10514
-
-EFSA
 
 39251-88-2
 3782-00-1
@@ -16710,111 +17681,52 @@ EFSA
 11913
 11915
 
-EFSA
-EFSA
-EFSA
-
-6-Hydroxydihydrotheaspiran
 65620-50-0
-3-[(2-Methyl-3-furyl)thio]heptan-4-on
 61295-41-8
-4-[(2-Methyl-3-furyl)thio]nonan-5-on
 61295-50-9
-Methyl-2-methyl-3-furyldisulfid
 65505-17-1
-Propyl-2-methyl-3-furyldisulfid
 61197-09-9
-2-Acetyl-5-methylfuran
-1193-79-9
-2-Ethyl-4-hydroxy-5-methyl-3(2H)27538-09-6
-furanon
-4-Hydroxy-5-methylfuran-3(2H)-on
-19322-27-1
-4,5-Dihydro-2-methyl-3-thioacetoxyfuran 26486-14-6
-6-Acetoxydihydrotheaspiran
-57893-27-3
-3,6-Dihydro-4-methyl-2-(2-methylprop- 1786-08-9
-1-en-1-yl)-2H-pyran
-2,5-Dimethyl-4-methoxyfuran-3(2H)-on 4077-47-8
-7416-35-5
-2,2-Dimethyl-5-(1-methylprop-1enyl)tetrahydrofuran
-4,5-Dimethyl-2-ethyloxazol
-53833-30-0
 
 1648
 1085
 1087
 1064
 1065
-1504
-1449
 
 11917
 11922
 11923
 11924
 
-*
-
-11038
-
-*
-*
-
-11785
-
-*
-
-13.072 1,5,5,9-Tetramethyl-13-oxatricyclo[8.3.0.0.(4.9)]tridecan
-13.073 Octyl-2-furoat
-13.074 2,3-Dimethylbenzofuran
-13.075 2,6-Dimethyl-3-[(2-methyl-3furyl)thio]heptan-4-on
-13.076
-13.077
-13.078
-13.079
-13.082
-13.083
-13.084
-13.085
-13.086
-13.087
-13.088
-13.089
-13.090
-13.091
-
-121
-
-1450
-1089
-1647
-1235
-1451
-1452
-1555
-
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+*
+
+*
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
 Mindestens 94 %; sekundäre Komponente
 mindestens 1 % 2,6-Dimethyl-2[(2-methyl-3-furyl)thio]-4-heptanon
-
 *
 
-*
-10937
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -16831,77 +17743,79 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+13.083 2-Acetyl-5-methylfuran
+1193-79-9
+13.084 2-Ethyl-4-hydroxy-5-methyl-3(2H)27538-09-6
+furanon
+13.085 4-Hydroxy-5-methylfuran-3(2H)-on
+19322-27-1
+13.086 4,5-Dihydro-2-methyl-3-thioacetoxyfuran 26486-14-6
+13.087 6-Acetoxydihydrotheaspiran
+57893-27-3
+13.088 3,6-Dihydro-4-methyl-2-(2-methylprop- 1786-08-9
+1-en-1-yl)-2H-pyran
+13.089 2,5-Dimethyl-4-methoxyfuran-3(2H)-on 4077-47-8
+13.090 2,2-Dimethyl-5-(1-methylprop-17416-35-5
+enyl)tetrahydrofuran
+13.091 4,5-Dimethyl-2-ethyloxazol
+53833-30-0
+13.093 Ethyl-3-(2-furfurylthio)propionat
+94278-27-0
+13.094 2,6,6-Trimethyl-2-vinyltetrahydropyran 7392-19-0
+13.095 2,5-Diethyltetrahydrofuran
+41239-48-9
+13.097 Anhydrolinalooloxid(5)
+13679-86-2
+13.098 Theaspiran
+36431-72-8
+13.099 4-Acetoxy-2,5-dimethylfuran-3(2H)-on
+4166-20-5
+13.101 2-Acetyl-3,5-dimethylfuran
+22940-86-9
+13.102 Butyl-2-furoat
+583-33-5
+13.103 2-Butylfuran
+4466-24-4
+13.105 2-Butyrylfuran
+4208-57-5
+13.106 2-Decylfuran
+83469-85-6
+
+142
+
 JECFANr.
 
-13.093
-13.094
-13.095
-13.097
-13.098
-13.099
-13.101
-13.102
-13.103
-13.105
-13.106
-13.108
-13.112
-13.113
-13.114
-13.115
-13.116
-13.117
-13.118
-13.119
-13.120
-13.122
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
-Ethyl-3-(2-furfurylthio)propionat
-2,6,6-Trimethyl-2-vinyltetrahydropyran
-2,5-Diethyltetrahydrofuran
-Anhydrolinalooloxid(5)
-Theaspiran
-4-Acetoxy-2,5-dimethylfuran-3(2H)-on
-2-Acetyl-3,5-dimethylfuran
-Butyl-2-furoat
-2-Butylfuran
-2-Butyrylfuran
-2-Decylfuran
-4,5-Dihydro-3-mercapto-2-methylfuran
-4,5-Dimethyl-2-propyloxazol
-2,5-Dimethyl-3-(methyldithio)furan
-2,5-Dimethyl-3-(methylthio)furan
-2,4-Dimethyl-3-oxazolin
-2,5-Dimethyl-3-thioacetoxyfuran
-2,5-Dimethyl-4-ethoxyfuran-3(2H)-on
-2,5-Dimethyl-4-ethyloxazol
-2,5-Dimethylfuran-3(2H)-on
-2,5-Dimethyltetrahydrofuran
-Ethyl-2-furoat
+1504
+1449
 
-94278-27-0
-7392-19-0
-41239-48-9
-13679-86-2
-36431-72-8
-4166-20-5
-22940-86-9
-583-33-5
-4466-24-4
-4208-57-5
-83469-85-6
-26486-13-5
-53833-32-2
-61197-06-6
-63359-63-7
-77311-02-5
-55764-22-2
-65330-49-6
-30408-61-8
-14400-67-0
-1003-38-9
-614-99-3
+11038
 
+*
+*
+
+EFSA
+EFSA
+
+1450
+1089
+1647
+1235
+
+11785
+
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+
+1451
+1452
+1555
 1088
 1236
 1453
@@ -16909,56 +17823,34 @@ Ethyl-2-furoat
 1238
 1456
 1505
-
-122
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-10976
-11882
-11944
-10515
+1490
+1507
+1493
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
 *
-*
-*
 
-1490
-1507
-1493
+*
+10937
+
+10976
+11882
+11944
+10515
+
+*
+*
+*
 
 10927
 
-1569
-
-11379
-
 *
 *
 *
 
-1558
-1523
-*
-1554
-11066
-10588
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -16984,6 +17876,17 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+13.108
+13.112
+13.113
+13.114
+13.115
+13.116
+13.117
+13.118
+13.119
+13.120
+13.122
 13.124
 13.125
 13.127
@@ -16995,18 +17898,18 @@ CAS-Nr.
 13.134
 13.135
 13.136
-13.137
-13.138
-13.139
-13.140
-13.141
-13.142
-13.143
-13.144
-13.145
-13.146
-13.148
 
+4,5-Dihydro-3-mercapto-2-methylfuran
+4,5-Dimethyl-2-propyloxazol
+2,5-Dimethyl-3-(methyldithio)furan
+2,5-Dimethyl-3-(methylthio)furan
+2,4-Dimethyl-3-oxazolin
+2,5-Dimethyl-3-thioacetoxyfuran
+2,5-Dimethyl-4-ethoxyfuran-3(2H)-on
+2,5-Dimethyl-4-ethyloxazol
+2,5-Dimethylfuran-3(2H)-on
+2,5-Dimethyltetrahydrofuran
+Ethyl-2-furoat
 Ethylfurfurylsulfid
 2-Ethyl-5-methylfuran
 Furfuryl-2-methylbutyrat
@@ -17018,18 +17921,18 @@ Furfurylisobutyrat
 1-Furfurylpyrrol
 1-(2-Furfurylthio)propanon
 2-Furansäure
-3-(2-Furyl)-2-phenylprop-2-enal
-1-(2-Furyl)butan-3-on
-5-Hydroxymethylfurfuraldehyd
-Linalooloxid (5-Ring)
-Methyl-(2-furfurylthio)acetat
-S-Methyl-2-furanthiocarboxylat
-Methyl-3-(furfurylthio)propionat
-Methyl-5-methylfurfuryldisulfid
-Methyl-5-methylfurfurylsulfid
-Methylfurfuryltrisulfid
-3-Methyl-2(3-methylbut-2-enyl)furan
 
+26486-13-5
+53833-32-2
+61197-06-6
+63359-63-7
+77311-02-5
+55764-22-2
+65330-49-6
+30408-61-8
+14400-67-0
+1003-38-9
+614-99-3
 2024-70-6
 1703-52-2
 13678-61-0
@@ -17041,24 +17944,31 @@ Methylfurfuryltrisulfid
 1438-94-4
 58066-86-7
 88-14-2
-65545-81-5
-699-17-2
-67-47-0
-1365-19-1
-108499-33-8
-13679-61-3
-94278-26-9
-78818-78-7
-13679-60-2
-66169-00-4
-15186-51-3
 
-123
+143
 
 JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
+
+1569
+
+11379
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+1558
+1523
+*
+1554
+11066
+
+*
+
+10588
 
 739
 
@@ -17074,35 +17984,9 @@ sofern nicht anders angegeben
 
 10641
 2317
-
-1454
-
 10098
-11928
-11084
-11112
-11876
-
-1083
-
-11547
-
-1502
-1510
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
 
 *
-
-*
-
-*
-*
-
-11522
-1494
 
 *
 
@@ -17141,14 +18025,66 @@ CAS-Nr.
 
 JECFANr.
 
-13.149 5-Methyl-2-furanmethanthiol
-59303-05-8
-13.150 3-(5-Methyl-2-furyl)prop-2-enal
-5555-90-8
-13.151 2-Methyl-3,5 und 6-(furfurylthio)pyrazin 65530-53-2
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
 
-1499
-1082
+13.137
+13.138
+13.139
+13.140
+13.141
+13.142
+13.143
+13.144
+13.145
+13.146
+13.148
+13.149
+13.150
+13.151
+
+3-(2-Furyl)-2-phenylprop-2-enal
+1-(2-Furyl)butan-3-on
+5-Hydroxymethylfurfuraldehyd
+Linalooloxid (5-Ring)
+Methyl-(2-furfurylthio)acetat
+S-Methyl-2-furanthiocarboxylat
+Methyl-3-(furfurylthio)propionat
+Methyl-5-methylfurfuryldisulfid
+Methyl-5-methylfurfurylsulfid
+Methylfurfuryltrisulfid
+3-Methyl-2(3-methylbut-2-enyl)furan
+5-Methyl-2-furanmethanthiol
+3-(5-Methyl-2-furyl)prop-2-enal
+2-Methyl-3,5 und 6-(furfurylthio)pyrazin
+
+65545-81-5
+699-17-2
+67-47-0
+1365-19-1
+108499-33-8
+13679-61-3
+94278-26-9
+78818-78-7
+13679-60-2
+66169-00-4
+15186-51-3
+59303-05-8
+5555-90-8
+65530-53-2
+
+1502
+1510
+1454
+
+11928
+11084
+11112
+11876
+
+1083
+
+11547
 
 13.152 2-Methyl-3-(methylthio)furan
 13.153 2-Methyl-3-furylthioacetat
@@ -17163,86 +18099,22 @@ JECFANr.
 13.160
 13.161
 13.162
-13.163
-13.165
 
 95-21-6
 57124-87-5
 4430-31-3
 4179-38-8
-3194-17-0
-5552-30-7
 
 1557
 1090
 1166
 
-13.166
-13.167
-13.169
-13.170
-13.175
-13.176
-13.178
-13.185
-
-124
+144
 
 2-Methyl-4,5-benzooxazol
 2-Methyltetrahydrofuran-3-thiol
 Octahydrocumarin
 2-Octylfuran
-2-Pentanoylfuran
-6,7,8,8a-Tetrahydro-2,5,5,8atetramethyl-5H-1-benzopyran
-Tetrahydrofurfurylacetat
-(Tetrahydrofuryl)methylphenylacetat
-Trimethyloxazol
-2S-cis-Tetrahydro-4-methyl-2(2-methyl-1-propenyl)-2H-pyran
-4-Acetyl-2,5-dimethylfuran-3(2H)-on
-Furanylbutyrat
-3-[(2-Furfuryl)dithio]-2-methylfuran
-3-[(2-Furfuryl)dithio]-2-butanon
-
-637-64-9
-5421-00-1
-20662-84-4
-3033-23-6
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-*
-2287
-
-Isomerengemisch: 70 % 2,3-; 29 % 2,6-;
-Spuren 2,5-
-
-*
-10965
-
-1442
-
-2069
-
-1553
-
-11424
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-Mindestens 92 %; sekundäre Komponente
-5–7 % cis- und trans-2-Methyl-3tetrahydrofuranthiolacetat
-
-1509
-1239
-
-114099-96-6 1519
-109537-55-5 1524
-159113-17-4
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -17251,6 +18123,30 @@ der Verwendung der
 *
 *
 
+11522
+1494
+1499
+1082
+
+*
+*
+2287
+
+Isomerengemisch: 70 % 2,3-; 29 % 2,6-;
+Spuren 2,5-
+
+EFSA
+EFSA
+
+Mindestens 92 %; sekundäre Komponente
+5–7 % cis- und trans-2-Methyl-3tetrahydrofuranthiolacetat
+*
+10965
+
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -17262,7 +18158,6 @@ EFSA
 EFSA
 EFSA
 
-*
 *
 
 EFSA
@@ -17278,37 +18173,55 @@ FL-Nr.
 
 Chemische Bezeichnung
 
+13.163 2-Pentanoylfuran
+13.165 6,7,8,8a-Tetrahydro-2,5,5,8atetramethyl-5H-1-benzopyran
+13.166 Tetrahydrofurfurylacetat
+13.167 (Tetrahydrofuryl)methylphenylacetat
+13.169 Trimethyloxazol
+13.170 2S-cis-Tetrahydro-4-methyl-2(2-methyl-1-propenyl)-2H-pyran
+13.175 4-Acetyl-2,5-dimethylfuran-3(2H)-on
+13.176 Furanylbutyrat
+13.178 3-[(2-Furfuryl)dithio]-2-methylfuran
+13.185 3-[(2-Furfuryl)dithio]-2-butanon
+13.189 Linalooloxid(5)-acetat
+13.190 3-((2-Methyl-3-furyl)thio)-2-butanon
+13.193 2,5-Dimethyltetrahydro-3-furanthiol
+13.194 2,5-Dimethyltetrahydro-3-furylthioacetat
+13.195 2-Isobutyl-4,5-dimethyloxazol
+13.196 [(2-Furanylmethyl)thio]-2-pentanon
+13.197 Furfurylpropyldisulfid
+13.198 3,6-Dimethyl-2,3,3a,4,5,7ahexahydrobenzofuran
+13.199 3-[(2-Methyl-3-furyl)thio]-butanal
+13.200 5-Isopropyl-2,6-diethyl-2methyltetrahydro-2H-pyran
+
+145
+
 CAS-Nr.
 
 JECFANr.
 
-13.189
-13.190
-13.193
-13.194
-13.195
-13.196
-13.197
-13.198
+3194-17-0
+5552-30-7
 
-Linalooloxid(5)-acetat
-3-((2-Methyl-3-furyl)thio)-2-butanon
-2,5-Dimethyltetrahydro-3-furanthiol
-2,5-Dimethyltetrahydro-3-furylthioacetat
-2-Isobutyl-4,5-dimethyloxazol
-[(2-Furanylmethyl)thio]-2-pentanon
-Furfurylpropyldisulfid
-3,6-Dimethyl-2,3,3a,4,5,7ahexahydrobenzofuran
-3-[(2-Methyl-3-furyl)thio]-butanal
-5-Isopropyl-2,6-diethyl-2methyltetrahydro-2H-pyran
-Isochinolin
-Piperin
-3-Methylindol
-2,3-Diethylpyrazin
-2-Ethyl-3-methylpyrazin
-Indol
-Piperidin
+1509
+1239
 
+637-64-9
+5421-00-1
+20662-84-4
+3033-23-6
+
+1442
+
+2069
+
+1553
+
+11424
+
+114099-96-6
+109537-55-5
+159113-17-4
 56469-39-7
 61295-44-1
 26486-21-5
@@ -17317,6 +18230,11 @@ Piperidin
 180031-78-1
 252736-36-0
 70786-44-6
+915971-43-6
+1120363-98-5
+
+1519
+1524
 
 1525
 1091
@@ -17324,18 +18242,6 @@ Piperidin
 1556
 1084
 1079
-
-13.199
-13.200
-14.001
-14.003
-14.004
-14.005
-14.006
-14.007
-14.010
-
-125
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
@@ -17345,10 +18251,68 @@ der Verwendung der
 (Höchstmengen) Bewertung
 
 *
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+*
 *
 
-915971-43-6
-1120363-98-5
+*
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+14.001
+14.003
+14.004
+14.005
+14.006
+14.007
+14.010
+14.011
+
+Isochinolin
+Piperin
+3-Methylindol
+2,3-Diethylpyrazin
+2-Ethyl-3-methylpyrazin
+Indol
+Piperidin
+Chininhydrochlorid
+
 119-65-3
 94-62-2
 83-34-1
@@ -17356,17 +18320,7 @@ der Verwendung der
 15707-23-0
 120-72-9
 110-89-4
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+130-89-2
 
 1303
 1600
@@ -17383,38 +18337,20 @@ EFSA
 548
 560
 675
+715
 
-*
-*
+13
 
-EFSA
-JECFA/EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+146
 
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+SR 817.022.12
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-715
+*
+*
 
 In den Kategorien 14.1
 und 14.2
@@ -17425,57 +18361,21 @@ nach dem
 10. Kapitel
 der Verordnung des EDI
 vom 16. Dez.
-201610 über
+201613 über
 Getränke
 höchstens
 250 mg/kg,
 einzeln oder
 in Kombination mit
 FL 14.152
-und/oder
-FL 14.155,
-ausgedrückt
-als Chinin.
-
-14.011 Chininhydrochlorid
-
-130-89-2
-
-14.014 5,7-Dihydro-2-methylthieno(3,4d)pyrimidin
-14.015 5,6,7,8-Tetrahydrochinoxalin
-14.017 2-Ethyl-5-methylpyrazin
-14.018 2,3,5,6-Tetramethylpyrazin
-
-36267-71-7
-
-1566
-
-720
 
 EFSA
-
-34413-35-9
-13360-64-0
-1124-11-4
-
-952
-770
-780
-
-721
-728
-734
-
+JECFA/EFSA
 EFSA
 EFSA
 EFSA
-
-10
-
-126
-
-SR 817.022.12
-
+EFSA
+EFSA
 EFSA
 
 817.022.41
@@ -17493,41 +18393,24 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-14.019
-14.020
-14.021
-14.022
-14.024
-14.025
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
-2,3,5-Trimethylpyrazin
-2,5-Dimethylpyrazin
-2,6-Dimethylpyrazin
-Ethylpyrazin
-2-Ethyl-3,5-dimethylpyrazin
-2,5 oder 6-Methoxy-3-methylpyrazin
-
-774
-766
-767
-762
-776
-788
-
-735
-2210
-2211
-2213
-2245
-2266
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
+und/oder
+FL 14.155,
+ausgedrückt
+als Chinin.
+14.014 5,7-Dihydro-2-methylthieno(3,4d)pyrimidin
+14.015 5,6,7,8-Tetrahydrochinoxalin
+14.017 2-Ethyl-5-methylpyrazin
+14.018 2,3,5,6-Tetramethylpyrazin
+14.019 2,3,5-Trimethylpyrazin
+14.020 2,5-Dimethylpyrazin
+14.021 2,6-Dimethylpyrazin
+14.022 Ethylpyrazin
+14.024 2-Ethyl-3,5-dimethylpyrazin
+14.025 2,5 oder 6-Methoxy-3-methylpyrazin
 14.026
 14.027
 14.028
@@ -17536,7 +18419,8 @@ EFSA
 14.031
 14.032
 14.034
-14.035
+
+147
 
 2-Isopropyl-5-methylpyrazin
 2-Methylpyrazin
@@ -17546,8 +18430,18 @@ EFSA
 2-Pyrazinylethanthiol
 Acetylpyrazin
 Pyrazinylmethylsulfid
-2-Methyl-3,5 oder 6-methylthiopyrazin
 
+36267-71-7
+
+1566
+
+720
+
+EFSA
+
+34413-35-9
+13360-64-0
+1124-11-4
 14667-55-1
 123-32-0
 108-50-9
@@ -17564,7 +18458,36 @@ Pyrazinylmethylsulfid
 35250-53-4
 22047-25-2
 21948-70-9
-67952-65-2
+
+952
+770
+780
+774
+766
+767
+762
+776
+788
+
+721
+728
+734
+735
+2210
+2211
+2213
+2245
+2266
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 
 772
 761
@@ -17574,7 +18497,6 @@ Pyrazinylmethylsulfid
 795
 784
 796
-797
 
 2268
 2270
@@ -17584,7 +18506,6 @@ Pyrazinylmethylsulfid
 2285
 2286
 2288
-2290
 
 EFSA
 EFSA
@@ -17594,7 +18515,47 @@ EFSA
 EFSA
 EFSA
 EFSA
-EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+14.035 2-Methyl-3,5 oder 6-methylthiopyrazin
+
+67952-65-2
+
+797
+
+2290
+
+14.037 6,7-Dihydro-5-methyl-5Hcyclopentapyrazin
+14.038 2-Acetylpyridin
+14.039 3-Acetylpyridin
+14.041 Pyrrol
+14.042 6-Methylchinolin
+14.043 2-Isobutyl-3-methoxypyrazin
+14.044 2-Isobutyl-3-methylpyrazin
+14.045 2-Acetyl-1-ethylpyrrol
+14.046 2-Acetyl-1-methylpyrrol
+14.047 2-Acetylpyrrol
+14.049 2-Acetyl-3-ethylpyrazin
+14.050 2,3-Dimethylpyrazin
+14.053 Mercaptomethylpyrazin
+14.054 Methoxypyrazin
+14.055 2-Acetyl-3,5-dimethylpyrazin
+14.056 2,3-Diethyl-5-methylpyrazin
+14.057 2-Isopropyl-3-methoxypyrazin
+14.058 2-Isobutylpyridin
+14.059 3-Isobutylpyridin
 
 23747-48-0
 
@@ -17607,93 +18568,6 @@ EFSA
 1122-62-9
 350-03-8
 109-97-7
-
-1309
-1316
-1314
-
-2315
-2316
-2318
-
-EFSA
-EFSA
-JECFA/EFSA
-
-14.037 6,7-Dihydro-5-methyl-5Hcyclopentapyrazin
-14.038 2-Acetylpyridin
-14.039 3-Acetylpyridin
-14.041 Pyrrol
-
-127
-
-70–90 % 2-Methylthio-3-methylpyrazin
-und 10–30 % 2-Methylthio-5 oder
-6-methylpyrazin
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-14.042
-14.043
-14.044
-14.045
-14.046
-14.047
-14.049
-14.050
-14.053
-14.054
-14.055
-14.056
-14.057
-14.058
-14.059
-14.060
-14.061
-14.062
-14.064
-14.065
-14.066
-
-6-Methylchinolin
-2-Isobutyl-3-methoxypyrazin
-2-Isobutyl-3-methylpyrazin
-2-Acetyl-1-ethylpyrrol
-2-Acetyl-1-methylpyrrol
-2-Acetylpyrrol
-2-Acetyl-3-ethylpyrazin
-2,3-Dimethylpyrazin
-Mercaptomethylpyrazin
-Methoxypyrazin
-2-Acetyl-3,5-dimethylpyrazin
-2,3-Diethyl-5-methylpyrazin
-2-Isopropyl-3-methoxypyrazin
-2-Isobutylpyridin
-3-Isobutylpyridin
-2-Pentylpyridin
-3-Ethylpyridin
-2-(sec-Butyl)-3-methoxypyrazin
-Pyrrolidin
-2,6-Dimethylpyridin
-5-Ethyl-2-methylpyridin
-
 91-62-3
 24683-00-9
 13925-06-9
@@ -17709,13 +18583,10 @@ Pyrrolidin
 25773-40-4
 6304-24-1
 14159-61-6
-2294-76-0
-536-78-7
-24168-70-5
-123-75-1
-108-48-5
-104-90-5
 
+1309
+1316
+1314
 1302
 792
 773
@@ -17729,10 +18600,40 @@ Pyrrolidin
 786
 777
 
+2315
+2316
+2318
 2339
 11338
 
-*
+1311
+1312
+
+11395
+11396
+
+EFSA
+EFSA
+JECFA/EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+148
+
+Chemische Bezeichnung
 
 11371
 11373
@@ -17744,61 +18645,29 @@ Pyrrolidin
 11294
 11303
 
-*
-*
-*
-
-1311
-1312
-1313
-1315
-791
-1609
-1317
-1318
-
-11395
-11396
-11412
-11386
-11300
-10491
-11381
-11385
-
-128
-
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+70–90 % 2-Methylthio-3-methylpyrazin
+und 10–30 % 2-Methylthio-5 oder
+6-methylpyrazin
+
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
+
+*
+
+*
+*
+*
 
 817.022.41
 
 Aromenverordnung
 
 FL-Nr.
+
+Chemische Bezeichnung
 
 CAS-Nr.
 
@@ -17807,12 +18676,44 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-14.067 2-Ethoxyl-3-methylpyrazin
+14.060
+14.061
+14.062
+14.064
+14.065
+14.066
+14.067
 
+2-Pentylpyridin
+3-Ethylpyridin
+2-(sec-Butyl)-3-methoxypyrazin
+Pyrrolidin
+2,6-Dimethylpyridin
+5-Ethyl-2-methylpyridin
+2-Ethoxyl-3-methylpyrazin
+
+2294-76-0
+536-78-7
+24168-70-5
+123-75-1
+108-48-5
+104-90-5
 32737-14-7
 
+1313
+1315
+791
+1609
+1317
+1318
 793
 
+11412
+11386
+11300
+10491
+11381
+11385
 11921
 
 14.068
@@ -17829,20 +18730,6 @@ Methylnicotinat
 2-(3-Phenylpropyl)pyridin
 2-Ethyl-(3,5 oder 6)-methoxypyrazin
 (85 %) und 2-Methyl-(3,5 oder 6)methoxypyrazin (13 %)
-
-11942
-
-14.080
-14.081
-14.082
-14.083
-14.084
-
-2-Acetyl-1-pyrrolin
-5-Acetyl-2,3-dimethylpyrazin
-2-Acetyl-3-methylpyrazin
-2-Acetyl-5-ethylpyrazin
-2-Acetyl-5-methylpyrazin
 
 1073-26-3
 1319
@@ -17863,26 +18750,23 @@ Methylnicotinat
 2-Me-5-MeO:
 2882-22-6,
 2-Me-6-MeO:
-2882-21-5
-99583-29-6 1604
-54300-10-6
-23787-80-6 950
-43108-58-3
-22047-27-4
 
-129
+11942
 
-Chemische Bezeichnung
+149
 
 11329
-
-11296
-11297
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 
 Mindestens 82 % 2-Ethoxy-3methylpyrazin. Sekundäre Komponente
@@ -17897,12 +18781,6 @@ EFSA
 EFSA
 EFSA
 
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
 817.022.41
 
 Lebensmittel und Gebrauchsgegenstände
@@ -17911,6 +18789,11 @@ FL-Nr.
 
 Chemische Bezeichnung
 
+14.080
+14.081
+14.082
+14.083
+14.084
 14.085
 14.086
 14.087
@@ -17926,6 +18809,30 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+2882-21-5
+99583-29-6
+54300-10-6
+23787-80-6
+43108-58-3
+22047-27-4
+6982-72-5
+34413-34-8
+22047-26-3
+576-15-8
+1122-54-9
+15987-00-5
+5058-19-5
+539-32-2
+18138-05-1
+32736-91-7
+13238-84-1
+38917-63-4
+
+2-Acetyl-1-pyrrolin
+5-Acetyl-2,3-dimethylpyrazin
+2-Acetyl-3-methylpyrazin
+2-Acetyl-5-ethylpyrazin
+2-Acetyl-5-methylpyrazin
 2-Acetyl-5-methylpyrrol
 2-Acetyl-6-ethylpyrazin
 2-Acetyl-6-methylpyrazin
@@ -17944,38 +18851,24 @@ CAS-Nr.
 55031-15-7
 
 14.101 2,5-Dimethyl-3-isopropylpyrazin
-14.102 2,5-Dimethyl-6,7-dihydro-5Hcyclopentapyrazin
 
 40790-20-3
-38917-61-2,
-38917-62-3
 
-14.103 2,3-Dimethylpyridin
-14.104 2,4-Dimethylpyridin
-
-583-61-9
-108-47-4
-
-130
-
-6982-72-5
-34413-34-8
-22047-26-3
-576-15-8
-1122-54-9
-15987-00-5
-5058-19-5
-539-32-2
-18138-05-1
-32736-91-7
-13238-84-1
-38917-63-4
+150
 
 JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+1604
+950
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -17989,6 +18882,8 @@ EFSA
 EFSA
 EFSA
 
+11296
+11297
 11295
 11298
 
@@ -18011,17 +18906,10 @@ EFSA
 775
 
 727
+11318
 
 Ca. 50 % 2-Ethyl-3,5-dimethylpyrazin;
 Ca. 50 % 2-Ethyl-3,6-dimethylpyrazin;
-
-11318
-Mischung aus 2,5-Dimethyl-6,7-dihydro5H-cyclopentapyrazin (60–100 %) und
-3,5-Dimethyl-6,7-dihydro-5Hcyclopentapyrazin (bis zu 40 %).
-
-EFSA
-EFSA
-EFSA
 
 EFSA
 EFSA
@@ -18034,6 +18922,15 @@ FL-Nr.
 
 Chemische Bezeichnung
 
+CAS-Nr.
+
+14.102 2,5-Dimethyl-6,7-dihydro-5Hcyclopentapyrazin
+
+38917-61-2,
+38917-62-3
+
+14.103
+14.104
 14.105
 14.106
 14.108
@@ -18043,8 +18940,8 @@ Chemische Bezeichnung
 14.112
 14.113
 
-CAS-Nr.
-
+2,3-Dimethylpyridin
+2,4-Dimethylpyridin
 3,4-Dimethylpyridin
 3,5-Dimethylpyridin
 2,3-Dimethylchinoxalin
@@ -18055,6 +18952,8 @@ Ethylnicotinat
 5-Ethyl-6,7-dihydro-5Hcyclopentapyrazin
 14.114 2-Ethyl-6-methylpyrazin
 
+583-61-9
+108-47-4
 583-58-4
 591-22-0
 2379-55-7
@@ -18070,11 +18969,6 @@ Ethylnicotinat
 14.118
 14.120
 14.121
-14.122
-14.123
-14.124
-14.125
-14.126
 
 100-71-0
 536-75-4
@@ -18082,13 +18976,8 @@ Ethylnicotinat
 142-08-5
 553-60-6
 93905-03-4
-67952-59-4
-29460-90-0
-644-98-4
-696-30-0
-2847-30-5
 
-131
+151
 
 2-Ethylpyridin
 4-Ethylpyridin
@@ -18096,11 +18985,6 @@ Ethylnicotinat
 2-Hydroxypyridin
 Isopropylnicotinat
 2-Isopropyl-(3,5 oder 6)-methoxypyrazin
-2-Isopropyl-3-methylthiopyrazin
-Isopropylpyrazin
-2-Isopropylpyridin
-4-Isopropylpyridin
-2-Methoxy-3-methylpyrazin
 
 13925-03-6
 
@@ -18109,6 +18993,21 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+Mischung aus 2,5-Dimethyl-6,7-dihydro5H-cyclopentapyrazin (60–100 %) und
+3,5-Dimethyl-6,7-dihydro-5Hcyclopentapyrazin (bis zu 40 %).
+
+11331
+11767
+11387
+
+790
+
+11344
+
+EFSA
+
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -18122,18 +19021,6 @@ EFSA
 
 769
 
-11331
-11767
-11387
-
-790
-764
-
-11344
-11342
-11343
-11400
-
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
@@ -18142,11 +19029,6 @@ der Verwendung der
 60–63 % 2,5-Isomer und 30–35 %
 2,6-Isomer
 
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -18165,6 +19047,11 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+14.122
+14.123
+14.124
+14.125
+14.126
 14.127
 14.128
 14.129
@@ -18183,6 +19070,11 @@ CAS-Nr.
 14.150
 14.152
 
+2-Isopropyl-3-methylthiopyrazin
+Isopropylpyrazin
+2-Isopropylpyridin
+4-Isopropylpyridin
+2-Methoxy-3-methylpyrazin
 2-Methoxy-3-propylpyrazin
 2-Methyl-3-methylthiopyrazin
 2-Methyl-3-propylpyrazin
@@ -18201,6 +19093,11 @@ Pyrazin
 2,4,6-Trimethylpyridin
 Chininsulfat
 
+67952-59-4
+29460-90-0
+644-98-4
+696-30-0
+2847-30-5
 25680-57-3
 2882-20-4
 15986-80-8
@@ -18219,12 +19116,18 @@ Chininsulfat
 108-75-8
 804-63-7
 
-132
+152
 
 JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
+
+764
+
+11342
+11343
+11400
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -18244,14 +19147,12 @@ der Verwendung der
 11363
 
 In den Kategorien 14.1
-und 14.2
-höchstens
-100 mg/kg; in
-Spirituosen
-nach dem
-10. Kapitel
-der Verord-
 
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -18280,7 +19181,7 @@ Chemische Bezeichnung
 
 14.155 Chininmonohydrochloriddihydrat
 
-133
+153
 
 CAS-Nr.
 
@@ -18295,7 +19196,13 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-nung des EDI
+und 14.2
+höchstens
+100 mg/kg; in
+Spirituosen
+nach dem
+10. Kapitel
+der Verordnung des EDI
 vom … über
 Getränke
 höchstens
@@ -18317,12 +19224,6 @@ nach dem
 der Verordnung des EDI
 vom … über
 Getränke
-höchstens
-250 mg/kg,
-einzeln oder
-in Kombination mit
-FL 14.011
-und/oder
 
 EFSA
 
@@ -18345,11 +19246,17 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+höchstens
+250 mg/kg,
+einzeln oder
+in Kombination mit
+FL 14.011
+und/oder
 FL 14.152,
 ausgedrückt
 als Chinin.
-14.161 6,7-Dihydro-2,5-dimethyl-5H38917-61-2
-cyclopentapyrazin
+38917-61-2
+14.161 6,7-Dihydro-2,5-dimethyl-5Hcyclopentapyrazin
 14.164 2-Propylpyridin
 622-39-9
 14.167 1-Pyrrolin
@@ -18365,24 +19272,14 @@ cyclopentapyrazin
 15.005 2,4-Dimethyl-5-vinylthiazol
 65505-18-2
 15.006 2,5-Dihydroxy-2,5-dimethyl-1,4-dithian 55704-78-4
-15.007 Spiro(2,4-dithia-1-methyl-838325-25-6
-oxabicyclo[3.3.0]octan-3,3’-(1’-oxa-2’methyl)-cyclopentan) und Spiro(2,4dithia-6-methyl-7-oxabicyclo[3.3.0]octan3,3’-(1’-oxa-2’- methyl)-cyclopentan)
+38325-25-6
+15.007 Spiro(2,4-dithia-1-methyl-8oxabicyclo[3.3.0]octan-3,3’-(1’-oxa-2’methyl)-cyclopentan) und Spiro(2,4dithia-6-methyl-7-oxabicyclo[3.3.0]octan3,3’-(1’-oxa-2’- methyl)-cyclopentan)
 15.008 2-Thienyldisulfid
 6911-51-9
 15.009 Trithioaceton
 828-26-2
-15.010 2-Acetyl-2-thiazolin
-29926-41-8
-15.011 5-Acetyl-2,4-dimethylthiazol
-38205-60-6
-15.012 4,5-Dihydrothiophen-3(2H)-on
-1003-04-9
-15.013 2-Isobutylthiazol
-18640-74-9
-15.014 5-(2-Hydroxyethyl)-4-methylthiazol
-137-00-8
 
-134
+154
 
 11310
 
@@ -18406,19 +19303,9 @@ EFSA
 
 1053
 543
-1759
-1055
-498
-1034
-1031
 
 2333
 2334
-2335
-2336
-2337
-11618
-11621
 
 *
 *
@@ -18437,11 +19324,6 @@ EFSA
 
 EFSA
 JECFA
-EFSA
-EFSA
-JECFA
-EFSA
-EFSA
 
 817.022.41
 
@@ -18458,6 +19340,11 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
+15.010
+15.011
+15.012
+15.013
+15.014
 15.015
 15.016
 15.017
@@ -18475,12 +19362,12 @@ sofern nicht anders angegeben
 15.032
 15.033
 15.034
-15.035
-15.036
-15.038
-15.039
-15.040
 
+2-Acetyl-2-thiazolin
+5-Acetyl-2,4-dimethylthiazol
+4,5-Dihydrothiophen-3(2H)-on
+2-Isobutylthiazol
+5-(2-Hydroxyethyl)-4-methylthiazol
 4-Methyl-5-(2-acetoxyethyl)thiazol
 Benzothiazol
 4,5-Dimethylthiazol
@@ -18498,12 +19385,12 @@ Benzothiazol
 4,5-Dimethyl-2-isobutyl-3-thiazolin
 2-Ethyl-4-methylthiazol
 2-Methyl-1,3-dithiolan
-4-Methylthiazol
-3-Methyl-1,2,4-trithian
-2-Acetyl-4-methylthiazol
-2-Acetyl-5-methylthiazol
-2-Acetylthiophen
 
+29926-41-8
+38205-60-6
+1003-04-9
+18640-74-9
+137-00-8
 656-53-1
 95-16-9
 3581-91-7
@@ -18521,12 +19408,12 @@ Benzothiazol
 65894-83-9
 15679-12-6
 5616-51-3
-693-95-8
-43040-01-3
-7533-07-5
-59303-17-2
-88-15-3
 
+1759
+1055
+498
+1034
+1031
 1054
 1040
 1035
@@ -18544,9 +19431,12 @@ Benzothiazol
 1045
 1044
 534
-1043
-574
 
+2335
+2336
+2337
+11618
+11621
 11620
 11594
 11606
@@ -18558,7 +19448,7 @@ Benzothiazol
 11601
 11883
 
-135
+155
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
@@ -18570,12 +19460,14 @@ der Verwendung der
 *
 *
 11612
-11627
-11589
-11728
 
 EFSA
 EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -18591,11 +19483,6 @@ EFSA
 EFSA
 EFSA
 JECFA
-EFSA
-JECFA
-EFSA
-EFSA
-EFSA
 
 817.022.41
 
@@ -18603,8 +19490,11 @@ Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
-Chemische Bezeichnung
-
+15.035
+15.036
+15.038
+15.039
+15.040
 15.044
 15.045
 15.047
@@ -18615,8 +19505,13 @@ Chemische Bezeichnung
 15.052
 15.054
 
-CAS-Nr.
+Chemische Bezeichnung
 
+4-Methylthiazol
+3-Methyl-1,2,4-trithian
+2-Acetyl-4-methylthiazol
+2-Acetyl-5-methylthiazol
+2-Acetylthiophen
 2-Butylthiazol
 2-Butylthiophen
 3,5-Diisobutyl-1,2,4-trithiolan
@@ -18629,8 +19524,21 @@ Dihydro-2,4,6-triethyl-1,3,5(4H)dithiazin
 15.055 [2S-(2a,4a,8ab)] 2,4-Dimethyl
 (4H)pyrrolidino[1,2e]-1,3,5-dithiazin
 15.056 3,6-Dimethyl-1,2,4,5-tetrathian
-15.057 4,6-Dimethyl-2-(1-methylethyl)dihydro1,3,5-dithiazin
 
+156
+
+CAS-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+693-95-8
+43040-01-3
+7533-07-5
+59303-17-2
+88-15-3
 37645-61-7
 1455-20-5
 92900-67-9
@@ -18641,32 +19549,17 @@ Dihydro-2,4,6-triethyl-1,3,5(4H)dithiazin
 15729-76-7
 54717-17-8
 
-15.058
-15.060
-15.061
-15.062
+1043
+574
 
-873-64-3
-60755-05-7
-32272-57-4
-541-58-2
-
-136
-
-4,5-Dimethyl-2-ethylthiazol
-2,4-Dimethyl-3-thiazolin
-2,5-Dimethyl-4-ethylthiazol
-2,4-Dimethylthiazol
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
+11627
 
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+11589
+11728
 11597
 
 1686
@@ -18676,38 +19569,27 @@ Gemisch von Diastereoisomeren ((R/R),
 
 *
 
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
 116505-60-3 1763
 
 EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 
 67411-27-2
-104691-40-9
 
-Mindestens 44 % Isopropyl-4,6-dimethyl
-und 27 % 4-Isopropyl-2,6-dimethyl;
-sekundäre Komponenten mindestens
-24 % 2,4,6-Trimethyldihydro-1,3,5dithiazin; 6-Methyl-2,4-diisopropyl1,3,5-dithiazin; 4-Methyl-2,6-diisopropyl1,3,5-dithiazin; 2,4,6-Triisopropyldihydro-1,3,5-dithiazin
-
-*
-
-*
-11605
-
-EFSA
-EFSA
-
-EFSA
-EFSA
-EFSA
 EFSA
 
 817.022.41
@@ -18720,6 +19602,14 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+15.057 4,6-Dimethyl-2-(1-methylethyl)dihydro1,3,5-dithiazin
+
+104691-40-9
+
+15.058
+15.060
+15.061
+15.062
 15.063
 15.066
 15.067
@@ -18729,8 +19619,27 @@ CAS-Nr.
 15.074
 15.076
 15.078
-15.079
 
+873-64-3
+60755-05-7
+32272-57-4
+541-58-2
+4175-66-0
+505-29-3
+32272-48-3
+19961-52-5
+52414-91-2
+15679-09-1
+36880-33-8
+18794-77-9
+53498-32-1
+
+157
+
+4,5-Dimethyl-2-ethylthiazol
+2,4-Dimethyl-3-thiazolin
+2,5-Dimethyl-4-ethylthiazol
+2,4-Dimethylthiazol
 2,5-Dimethylthiazol
 1,4-Dithian
 4-Ethyl-2-methylthiazol
@@ -18740,19 +19649,61 @@ CAS-Nr.
 5-Ethylthiophen-2-carbaldehyd
 2-Hexylthiophen
 2-Isobutyl-4,5-dimethylthiazol
-2-Isobutyldihydro-4,6-dimethyl-1,3,5dithiazin
 
-4175-66-0
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Mindestens 44 % Isopropyl-4,6-dimethyl
+und 27 % 4-Isopropyl-2,6-dimethyl;
+sekundäre Komponenten mindestens
+24 % 2,4,6-Trimethyldihydro-1,3,5dithiazin; 6-Methyl-2,4-diisopropyl1,3,5-dithiazin; 4-Methyl-2,6-diisopropyl1,3,5-dithiazin; 2,4,6-Triisopropyldihydro-1,3,5-dithiazin
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+*
+
+*
+11605
 1758
-505-29-3
 456
-32272-48-3
-19961-52-5
-52414-91-2
-15679-09-1
-36880-33-8
-18794-77-9 1764
-53498-32-1
+
+1764
+
+11616
+11617
+
+EFSA
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+JECFA/EFSA
+EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+15.079 2-Isobutyldihydro-4,6-dimethyl-1,3,5dithiazin
+
 101517-87-7
 
 15.080
@@ -18763,15 +19714,14 @@ CAS-Nr.
 15.085
 15.086
 15.087
-
-2-Isopropyl-4,5-dimethylthiazol
-Lenthionin
-3-Mercaptothiophen
-3-Methyl-1,2,4-trithiolan
-5-Methyl-2-pentylthiazol
-4-Methyl-2-propionylthiazol
-2-Methyl-2-thiazolin
-2-Methyl-3-mercaptothiophen
+15.089
+15.093
+15.096
+15.097
+15.098
+15.103
+15.108
+15.109
 
 53498-30-9
 292-46-6
@@ -18781,42 +19731,58 @@ Lenthionin
 13679-83-9
 2346-00-1
 2527-76-6
+3581-87-1
+880-36-4
+4861-58-9
+13679-75-9
+17626-75-4
+291-22-5
+6258-63-5
+638-17-5
 
-137
+2-Isopropyl-4,5-dimethylthiazol
+Lenthionin
+3-Mercaptothiophen
+3-Methyl-1,2,4-trithiolan
+5-Methyl-2-pentylthiazol
+4-Methyl-2-propionylthiazol
+2-Methyl-2-thiazolin
+2-Methyl-3-mercaptothiophen
+2-Methylthiazol
+2-Octylthiophen
+2-Pentylthiophen
+2-Propionylthiophen
+2-Propylthiazol
+1,2,4,5-Tetrathian
+2-Thiophenmethanthiol
+2,4,6-Trimethyldihydro-1,3,5(4H)dithiazin
+15.110 2,4,6-Trimethyl-1,3,5-trithian
+
+158
+
+2765-04-0
 
 JECFANr.
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-11616
-11617
 Mindestens 64 % 2-Isobutyl-4,6-dimethyl
 und 18 % 4-Isobutyl-2,6-dimethyl;
 sekundäre Komponenten mindestens
 13 % 2,4,6-Trimethyl-1,3,5-dithiazin;
 2,4-Diisobutyl-6-methyl-1,3,5-dithiazin;
 2,6-Dimethyl-4-butyldihydro-1,3,5dithiazin; substituiertes 1,3,5-Thiadiazin
-11619
 
-11622
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
 *
 
 EFSA
-JECFA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-JECFA/EFSA
-EFSA
-EFSA
+
+*
 
 EFSA
 EFSA
@@ -18824,6 +19790,147 @@ EFSA
 EFSA
 EFSA
 EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+11619
+
+11622
+
+11626
+11634
+11635
+
+1049
+
+11649
+
+EFSA
+
+817.022.41
+
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+15.111 1,2,4-Trithiolan
+15.113 5,6-Dihydro-2,4,6-tris(2-methylpropyl)4H-1,3,5-dithiazin
+15.115 2-Isobutyl-4-methylthiazol
+15.116 2-Acetyl-4-ethylthiazol
+15.118 4-Butylthiazol
+15.119 2-Isobutyl-3-thiazolin
+15.126 3-(Methylthio)-methylthiophen
+15.128 2-Propionyl-2-thiazolin
+15.130 5-Ethyl-4-methyl-2-(2-methylpropyl)thiazolin
+15.131 5-Ethyl-4-methyl-2-(2-butyl)-thiazolin
+15.134 2,5-Dihydroxy-1,4-dithian
+
+289-16-7
+74595-94-1
+
+15.135 Ethylthialdin
+
+54717-14-5
+
+16.001 Ammoniumisovalerat
+16.002 Diammoniumsulfid
+16.006 N-Nonanoyl 4-hydroxy-3methoxybenzylamid
+16.007 Hydrogensulfid
+16.009 Ammoniak
+
+7563-33-9
+12135-76-1
+2444-46-4
+
+159
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+1048
+
+*
+
+61323-24-8
+233665-91-3
+53833-33-3
+39800-92-5
+61675-72-7 1765
+29926-42-9 1760
+83418-53-5 1761
+83418-54-6
+40018-26-6
+
+7783-06-4
+7664-41-7
+
+1599
+1658
+
+Mischung von Stereoisomeren: 25–30 %
+(2R,5S und 2R,5R) und 70–75 % (2S,5R
+und 2R,5S)
+Mindestens 90 %; sekundäre Komponenten unter 5 % 3,5-Diethyl-1,2,4-trithiolan,
+unter 2 % Thialdin, unter 3 % sonstige
+Verunreinigungen
+
+EFSA
+EFSA
+
+*
+
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+
+*
+*
+
+EFSA
+EFSA
+
+*
+
+1762
+550
+
+1203
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
+EFSA
+
+464
+482
+590
+
+EFSA
+EFSA
+EFSA
+
+647
+739
+
 EFSA
 EFSA
 
@@ -18837,171 +19944,19 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
-15.089
-15.093
-15.096
-15.097
-15.098
-15.103
-15.108
-15.109
-
-2-Methylthiazol
-2-Octylthiophen
-2-Pentylthiophen
-2-Propionylthiophen
-2-Propylthiazol
-1,2,4,5-Tetrathian
-2-Thiophenmethanthiol
-2,4,6-Trimethyldihydro-1,3,5(4H)dithiazin
-2,4,6-Trimethyl-1,3,5-trithian
-1,2,4-Trithiolan
-5,6-Dihydro-2,4,6-tris(2-methylpropyl)4H-1,3,5-dithiazin
-2-Isobutyl-4-methylthiazol
-2-Acetyl-4-ethylthiazol
-4-Butylthiazol
-2-Isobutyl-3-thiazolin
-3-(Methylthio)-methylthiophen
-2-Propionyl-2-thiazolin
-5-Ethyl-4-methyl-2-(2-methylpropyl)thiazolin
-5-Ethyl-4-methyl-2-(2-butyl)-thiazolin
-
-3581-87-1
-880-36-4
-4861-58-9
-13679-75-9
-17626-75-4
-291-22-5
-6258-63-5
-638-17-5
-
-15.110
-15.111
-15.113
-15.115
-15.116
-15.118
-15.119
-15.126
-15.128
-15.130
-15.131
-
-138
-
-2765-04-0
-289-16-7
-74595-94-1
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-11626
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-*
-
-EFSA
-EFSA
-EFSA
-
-11634
-11635
-
-1049
-
-1048
-
-11649
-
-61323-24-8
-233665-91-3
-53833-33-3
-39800-92-5
-61675-72-7 1765
-29926-42-9 1760
-83418-53-5 1761
-
-*
-
-*
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-83418-54-6
-
-*
-
-EFSA
-
-1762
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-CAS-Nr.
-
-JECFANr.
-
-15.134 2,5-Dihydroxy-1,4-dithian
-
-40018-26-6
-
-550
-
-15.135 Ethylthialdin
-
-54717-14-5
-
-16.001 Ammoniumisovalerat
-16.002 Diammoniumsulfid
-16.006 N-Nonanoyl 4-hydroxy-3methoxybenzylamid
-16.007 Hydrogensulfid
-16.009 Ammoniak
 16.012 Glycyrrhizinsäure
 
-7563-33-9
-12135-76-1
-2444-46-4
-
-1203
-
-7783-06-4
-7664-41-7
 1405-86-3
 
-1658
+16.013 N-Ethyl-2-isopropyl-5methylcyclohexancarboxamid
 
-139
+39711-79-0
 
-Chemische Bezeichnung
+160
 
-1599
+JECFANr.
+
+1601
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
@@ -19010,33 +19965,7 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-Mischung von Stereoisomeren: 25–30 %
-(2R,5S und 2R,5R) und 70–75 % (2S,5R
-und 2R,5S)
-Mindestens 90 %; sekundäre Komponenten unter 5 % 3,5-Diethyl-1,2,4-trithiolan,
-unter 2 % Thialdin, unter 3 % sonstige
-Verunreinigungen
-
-*
-
-EFSA
-EFSA
-
-464
-482
-590
-
-EFSA
-EFSA
-EFSA
-
-647
-739
 2221
-
-EFSA
-EFSA
-EFSA
 
 In den Kategorien 1 und
 3 höchstens
@@ -19051,10 +19980,27 @@ in der Kategorie 7
 höchstens
 200 mg/kg; in
 der Kategorie
+8 höchstens
+25 mg/kg; in
+der Kategorie
+9 höchstens
+20 mg/kg; in
+der Kategorie 14.1
+höchstens
+50 mg/kg; in
+der Kategorie 14.2
+höchstens
+550 mg/kg
+
+2298
+
+EFSA
+
+EFSA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
 
@@ -19067,30 +20013,8 @@ JECFANr.
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-8 höchstens
-25 mg/kg; in
-der Kategorie
-9 höchstens
-20 mg/kg; in
-der Kategorie 14.1
-höchstens
-50 mg/kg; in
-der Kategorie 14.2
-höchstens
-550 mg/kg
-16.013 N-Ethyl-2-isopropyl-5methylcyclohexancarboxamid
 16.015 Ethylmethylphenylglycidat
 16.016 Coffein
-
-39711-79-0
-
-1601
-
-2298
 
 77-83-8
 58-08-2
@@ -19100,17 +20024,35 @@ höchstens
 6002
 11741
 
-16.018 Ethyl-3-phenyl-2,3-epoxypropionat
+16.018
+16.027
+16.030
+16.032
 
 121-39-1
+67-03-8
+67715-80-4
+83-67-0
 
 1576
+1030
+464
 
-140
+Ethyl-3-phenyl-2,3-epoxypropionat
+Thiaminhydrochlorid
+2-Methyl-4-propyl-1,3-oxathian
+Theobromin
 
-11844
+16.039 Kalium-2-(1'-ethoxy)ethoxypropanoat
+16.040 Ethyl-2,3-epoxy-3-methyl-3-ptolylpropionat
 
-EFSA
+161
+
+74367-97-8
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
 In der Kate- *
 gorie 1
@@ -19126,65 +20068,9 @@ in der Kategorie 14.1
 höchstens
 150 mg/kg.
 
-EFSA
-EFSA
-
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-67-03-8
-67715-80-4
-83-67-0
-
-1030
-464
-
+11844
 10493
 11540
-
-16.039 Kalium-2-(1'-ethoxy)ethoxypropanoat
-16.040 Ethyl-2,3-epoxy-3-methyl-3-p74367-97-8
-tolylpropionat
-16.041 Natrium-2-(4-methoxyphenoxy)propionat 13794-15-5
-16.043 beta-Caryophyllenepoxid
-1139-30-6
-16.048 Ammoniumchlorid
-12125-02-9
-
-933
-1578
-
-11707
-
-1029
-1575
-
-10500
-
-16.027 Thiaminhydrochlorid
-16.030 2-Methyl-4-propyl-1,3-oxathian
-16.032 Theobromin
-
-141
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
 In der Kate- *
 gorie 1
 höchstens
@@ -19193,12 +20079,82 @@ der Kategorie
 14.1 höchstens 100
 mg/kg.
 
+933
+1578
+
+11707
+
+EFSA
+EFSA
+
+EFSA
 EFSA
 JECFA
 EFSA
 
 EFSA
 EFSA
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+16.041 Natrium-2-(4-methoxyphenoxy)propionat 13794-15-5
+16.043 beta-Caryophyllenepoxid
+1139-30-6
+16.048 Ammoniumchlorid
+12125-02-9
+
+1029
+1575
+
+10500
+
+16.052
+16.053
+16.055
+16.056
+16.058
+16.059
+16.060
+
+1594
+1595
+1165
+1435
+
+162
+
+Chemische Bezeichnung
+
+1,6-Hexalactam
+2-Isopropyl-N,2,3-trimethylbutanamid
+(R)-(+)-Sclareolid
+Taurin
+Naringin
+Ammoniumhydrogensulfid
+Ammoniumsalz der Glycyrrhizinsäure
+
+CAS-Nr.
+
+105-60-2
+51115-67-4
+564-20-5
+107-35-7
+10236-47-2
+12124-99-1
+53956-04-0
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
 *
 In den Kategorien 1, 8, 9
@@ -19213,14 +20169,33 @@ höchstens
 3 g/kg, ausser
 Kochsalzersatz
 (40 g/kg); in
+der Kategorie
+14.2 höchstens 25 g/l.
 
+10459
+
+10286
+482
+2221
+
+In der Kategorie 1
+höchstens
+
+EFSA
+EFSA
+EFSA
+
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
 
 817.022.41
 
-Lebensmittel und Gebrauchsgegenstände
+Aromenverordnung
 
 FL-Nr.
 
@@ -19237,47 +20212,6 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-der Kategorie
-14.2 höchstens 25 g/l.
-16.052
-16.053
-16.055
-16.056
-16.058
-16.059
-16.060
-
-142
-
-1,6-Hexalactam
-2-Isopropyl-N,2,3-trimethylbutanamid
-(R)-(+)-Sclareolid
-Taurin
-Naringin
-Ammoniumhydrogensulfid
-Ammoniumsalz der Glycyrrhizinsäure
-
-105-60-2
-51115-67-4
-564-20-5
-107-35-7
-10236-47-2
-12124-99-1
-53956-04-0
-
-1594
-1595
-1165
-1435
-
-10459
-
-10286
-482
-2221
-
-In der Kategorie 1
-höchstens
 40 mg/kg; in
 der Kategorie
 3 höchstens
@@ -19292,40 +20226,6 @@ in der Kategorie 6
 höchstens
 45 mg/kg; in
 den Kategorien 7 und 13
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-
-817.022.41
-
-Aromenverordnung
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-16.061 Neohesperidindihydrochalcon
-
-143
-
-CAS-Nr.
-
-20702-77-6
-
-JECFANr.
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
 höchstens
 60 mg/kg; in
 der Kategorie
@@ -19339,6 +20239,47 @@ der Kategorie
 50 mg/kg; in
 den Kategorien 14.1 und
 14.2 höchstens 200
+
+163
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+JECFANr.
+
+20702-77-6
+
+16.062
+16.073
+16.075
+16.080
+16.081
+16.083
+
+59324-17-3
+126-96-5
+122397-96-0 892
+72401-53-7
+126-14-7
+462631-45-4
+
+164
+
+579-93-1
+1565-76-0
+1185-57-5
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
 mg/kg; in der
 Kategorie 15
 höchstens
@@ -19349,120 +20290,103 @@ In den Kategorien 1, 3,
 höchstens 3
 mg/kg; in den
 Kategorien 2,
-5 und 7
-höchstens 4
-mg/kg; in der
-Kategorie 15
+5 und 7 höchstens 4mg/kg;
+in der Kategorie 15
 höchstens 5
 mg/kg.
 
-EFSA
+16.061 Neohesperidindihydrochalcon
 
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-16.062 trans-2-Methyl-4-propyl-1,3-oxathian
-16.071 4,5-Epoxydec-2(trans)-enal
-16.073
-16.075
-16.080
-16.081
-16.083
-16.087
-16.088
-16.089
-16.090
-16.091
-16.092
-16.095
-16.096
-16.097
-16.098
-
-144
-
-CAS-Nr.
-
-JECFANr.
+trans-2-Methyl-4-propyl-1,3-oxathian
+Natriumdiacetat
+Ethylvanillin-beta-D-glucopyranosid
+Gerbsäure
+Sucroseoctaacetat
+5,7-Dihydroxy-2-(4-hydroxy-3methoxyphenyl)-2,3-dihydro-4Hchromen-4-onnatriumsalz
+16.087 Dianthramid B
+16.088 l-Menthylmethylether
+16.089 Eisen-(III)-ammoniumcitrat
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
 
-59324-17-3
-188590-62-7 1570
+1552
+1415
 
-Natriumdiacetat
-126-96-5
-Ethylvanillin-beta-D-glucopyranosid
-122397-96-0
-Gerbsäure
-72401-53-7
-Sucroseoctaacetat
-126-14-7
-5,7-Dihydroxy-2-(4-hydroxy-3462631-45-4
-methoxyphenyl)-2,3-dihydro-4Hchromen-4-onnatriumsalz
-Dianthramid B
-579-93-1
-l-Menthylmethylether
-1565-76-0
-Eisen-(III)-ammoniumcitrat
-1185-57-5
-69444-90-2
-3-(3,4-Dimethoxyphenyl)-N-[2-(3,4dimethoxyphenyl)-ethyl]-acrylamid
-Deca-(2E,4E)-diensäureisobutylamid
-18836-52-7
-(1R,2S,5R)-N,N544714-08-1
-Dimethylmenthylsuccinamid
-N-[(2E)-3,7-Dimethyl-2,6-octadien-1-yl]- 744251-93-2
-cyclopropancarboxamid
-Eisen(II)-lactat
-5905-52-2
-Hesperetin
-520-33-2
-N-(1-Propylbutyl)-1,3-benzodioxol-5745047-51-2
-carboxamid
-
-Mindestens 87 %; sekundäre Komponente
-8–9 % 4,5-Epoxydec-2(cis)-enal
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-*
+746
+11819
 
 EFSA
+
 EFSA
 EFSA
 EFSA
 SCF/CoE
 EFSA
 EFSA
+EFSA
+EFSA
+EFSA
 
-892
-746
-11819
+817.022.41
 
-1552
-1415
+Aromenverordnung
+
+FL-Nr.
+
+Chemische Bezeichnung
+
+CAS-Nr.
+
+69444-90-2
+16.090 3-(3,4-Dimethoxyphenyl)-N-[2-(3,4dimethoxyphenyl)-ethyl]-acrylamid
+16.091 Deca-(2E,4E)-diensäureisobutylamid
+18836-52-7
+16.092 (1R,2S,5R)-N,N544714-08-1
+Dimethylmenthylsuccinamid
+16.095 N-[(2E)-3,7-Dimethyl-2,6-octadien-1-yl]- 744251-93-2
+cyclopropancarboxamid
+16.096 Eisen(II)-lactat
+5905-52-2
+16.097 Hesperetin
+520-33-2
+16.098 N-(1-Propylbutyl)-1,3-benzodioxol-5745047-51-2
+carboxamid
+16.099 N-(2,4-Dimethoxy-benzyl)-N'745047-53-4
+(2-pyridin-2-yl-ethyl)-oxalamid
+16.100 N1-(2-Methoxy-4-methylbenzyl)-N2745047-94-3
+(2-(5-methylpyridin-2-yl)ethyl)oxalamid
+16.101 N1-(2-Methoxy-4-methylbenzyl)-N2745047-97-6
+(2-(pyridin-2-yl)ethyl)oxalamid
+16.102 2,3,4,5,6-Pentahydroxy-N-(2686298-93-1
+hydroxyethyl)-hexanamid
+16.103 2-Hydroxy-N-(2-hydroxyethyl)5422-34-4
+propanamid
+782498-03-7
+16.104 2-[(2Hydroxypropanoyl)amino]ethyldihydrogenphosphat
+
+165
+
+JECFANr.
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
+
 1777
 
 *
+
+EFSA
 
 1598
 1602
 
 *
 
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 
@@ -19476,20 +20400,38 @@ EFSA
 EFSA
 EFSA
 
+1768
+
+EFSA
+
+1769
+
+EFSA
+
+1770
+
+EFSA
+
+1772
+
+EFSA
+
+1774
+
+EFSA
+
+1775
+
+EFSA
+
 817.022.41
 
-Aromenverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 FL-Nr.
 
 Chemische Bezeichnung
 
-16.099 N-(2,4-Dimethoxy-benzyl)-N'(2-pyridin-2-yl-ethyl)-oxalamid
-16.100 N1-(2-Methoxy-4-methylbenzyl)-N2(2-(5-methylpyridin-2-yl)ethyl)oxalamid
-16.101 N1-(2-Methoxy-4-methylbenzyl)-N2(2-(pyridin-2-yl)ethyl)oxalamid
-16.102 2,3,4,5,6-Pentahydroxy-N-(2hydroxyethyl)-hexanamid
-16.103 2-Hydroxy-N-(2-hydroxyethyl)propanamid
-16.104 2-[(2Hydroxypropanoyl)amino]ethyldihydrogenphosphat
 16.105 (2R,3S,4S,5R)-2-[(2,3,4,5,6-Pentahydroxyhexanoyl)amino]ethyldihydrogenphosphat
 16.107 2-Hydroxy-N-[2-(4-hydroxyphenyl)
 ethyl]-propionamid
@@ -19497,8 +20439,15 @@ ethyl]-propionamid
 16.110 Naringindihydrochalcon
 16.111 N-[[(1R,2S,5R)-5-methyl-2-(1methylethyl)cyclohexyl]carbonyl]glycinethylester
 16.112 Trilobatin
+16.113 Rebaudiosid A
 
-145
+16.114 2-Pentyl-4-propyl-1,3-oxathian
+16.115 Cyclopropancarboxylsäure-(2-isopropyl5-methyl-cyclohexyl)-amid
+16.116 4-Amino-5,6-dimethylthieno[2,3d]pyrimidin-2(1H)-on
+16.117 N-p-Benzenacetonitrilmenthancarboxamid
+16.118 N-(2-(Pyridin-2-yl)ethyl)-3-pmenthancarboxamid
+
+166
 
 CAS-Nr.
 
@@ -19510,32 +20459,6 @@ sofern nicht anders angegeben
 Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
-
-745047-53-4 1768
-
-EFSA
-
-745047-94-3 1769
-
-EFSA
-
-745047-97-6 1770
-
-EFSA
-
-686298-93-1 1772
-
-EFSA
-
-5422-34-4
-
-1774
-
-EFSA
-
-782498-03-7 1775
-
-EFSA
 
 791807-20-0 1773
 
@@ -19551,55 +20474,20 @@ EFSA
 
 18916-17-1
 68489-14-5
-4192-90-9
 
 1776
+
+4192-90-9
+58543-16-1
+
+59323-81-8
+958660-02-1 2006
 
 *
 
 EFSA
 EFSA
 EFSA
-
-817.022.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-FL-Nr.
-
-Chemische Bezeichnung
-
-CAS-Nr.
-
-JECFANr.
-
-16.113 Rebaudiosid A
-
-58543-16-1
-
-16.114 2-Pentyl-4-propyl-1,3-oxathian
-16.115 Cyclopropancarboxylsäure-(2-isopropyl5-methyl-cyclohexyl)-amid
-16.116 4-Amino-5,6-dimethylthieno[2,3d]pyrimidin-2(1H)-on
-16.117 N-p-Benzenacetonitrilmenthancarboxamid
-16.118 N-(2-(Pyridin-2-yl)ethyl)-3-pmenthancarboxamid
-16.119 N-(2-Methylcyclohexyl)-2,3,4,5,6pentafluorbenzamid
-16.120 4-Amino-5,6-dimethylthioeno[2,3d]pyrimidin-2(1H)-onhydrochlorid
-16.121 Spilanthol
-
-59323-81-8
-958660-02-1 2006
-
-16.122 4-Methyl-2-propyl-1-3-oxathian
-
-146
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
 EFSA
 
 In den Kategorien 1, 3,
@@ -19627,30 +20515,6 @@ EFSA
 
 EFSA
 
-1003050-32-5
-
-*
-
-EFSA
-
-1033366-59-4
-25394-57-4
-
-1064678-08-5
-
-EFSA
-Isomerengemisch aus (2E,6Z,8E)-N-(2Methylpropyl)-2,6,8-decatrienamid: 74 %
-(2E,6Z,8E)-, 17 % (2E,6E,8E)-, 6 %
-(2E,6E,8Z)-, 1 % (2Z,6Z,8E)-, 0,5 %
-(2E,6E,8E)-, 1 % (2Z,6Z,8Z)-Isomer,
-1,5 % sonstige Isomere
-
-*
-
-EFSA
-
-EFSA
-
 817.022.41
 
 Aromenverordnung
@@ -19659,11 +20523,16 @@ FL-Nr.
 
 Chemische Bezeichnung
 
+16.119 N-(2-Methylcyclohexyl)-2,3,4,5,6pentafluorbenzamid
+16.120 4-Amino-5,6-dimethylthioeno[2,3d]pyrimidin-2(1H)-onhydrochlorid
+16.121 Spilanthol
+
+16.122 4-Methyl-2-propyl-1-3-oxathian
 16.123 (1R,2S,5R)-N-(4-Methoxyphenyl)-5methyl-2-(1methylethyl)cyclohexancarboxamid
 16.125 (2S,5R)-N-[4-(2-Amino-2oxoethyl)phenyl]-5-methyl-2-(propan-2yl)cyclohexancarboxamid
 16.126 3-[(4-Amino-2,2-dioxido-1H-2,1,3benzothiadiazin-5-yl)oxy]-2,2-dimethylN-propylpropanamid
 
-147
+167
 
 CAS-Nr.
 
@@ -19676,12 +20545,34 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+1003050-32-5
+
+*
+
+1033366-59-4
+25394-57-4
+
+EFSA
+Isomerengemisch aus (2E,6Z,8E)-N-(2Methylpropyl)-2,6,8-decatrienamid: 74 %
+(2E,6Z,8E)-, 17 % (2E,6E,8E)-, 6 %
+(2E,6E,8Z)-, 1 % (2Z,6Z,8E)-, 0,5 %
+(2E,6E,8E)-, 1 % (2Z,6Z,8Z)-Isomer,
+1,5 % sonstige Isomere
+
+*
+
+1064678-08-5
 68489-09-8
 
 EFSA
 
+EFSA
+EFSA
+
 1119711-29-3
 1093200-92-0
+
+EFSA
 
 *
 In der Kategorie 1
@@ -19695,19 +20586,6 @@ der Kategorie
 15 mg/kg, in
 der Kategorie
 5.3 höchstens
-30 mg/kg, in
-der Kategorie
-5.4 höchstens
-10 mg/kg, in
-der Kategorie
-6.3 höchstens
-15 mg/kg, in
-der Kategorie
-7 höchstens
-10 mg/kg, in
-der Kategorie
-12 höchstens
-10 mg/kg, in
 
 EFSA
 EFSA
@@ -19731,32 +20609,33 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
+30 mg/kg, in
+der Kategorie
+5.4 höchstens
+10 mg/kg, in
+der Kategorie
+6.3 höchstens
+15 mg/kg, in
+der Kategorie
+7 höchstens
+10 mg/kg, in
+der Kategorie
+12 höchstens
+10 mg/kg, in
 der Kategorie
 14.1 höchstens 5 mg/kg,
-in der Kategorie 16,
-ausgenmmen
+in der Kategorie 16, ausgenmmen
 Produkte der
 Kategorien 1,
-3 und 4
-höchstens
-5 mg/kg,
+3 und 4 höchstens 5mg/kg,
 17.001
 17.002
 17.003
 17.005
 17.006
 17.007
-17.008
-17.010
-17.012
-17.013
-17.014
-17.015
-17.017
-17.018
-17.019
 
-148
+168
 
 beta-Alanin
 L-Alanin
@@ -19764,15 +20643,6 @@ L-Arginin
 Aspartsäure
 L-Cystin
 Glutamin
-L-Histidin
-D,L-Isoleucin
-L-Leucin
-D,L-Lysin
-D,L-Methionin
-D,L-Methylmethioninsulphonylchlorid
-D,L-Phenylalanin
-L-Phenylalanin
-L-Prolin
 
 107-95-9
 56-41-7
@@ -19780,52 +20650,17 @@ L-Prolin
 56-84-8
 56-89-3
 56-85-9
-71-00-1
-443-79-8
-61-90-5
-70-54-2
-59-51-8
-3493-12-7
-150-30-1
-63-91-2
-147-85-3
 
 1418
 1438
 1429
 1430
-1431
-1422
-1423
-1424
-1427
-1432
-1428
-1425
 
 11729
 11890
 10078
 11747
 
-10127
-10482
-11947
-569
-761
-10488
-10488
-10490
-
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
-EFSA
 EFSA
 EFSA
 EFSA
@@ -19843,6 +20678,17 @@ Chemische Bezeichnung
 
 CAS-Nr.
 
+JECFANr.
+
+17.008
+17.010
+17.012
+17.013
+17.014
+17.015
+17.017
+17.018
+17.019
 17.020
 17.021
 17.022
@@ -19856,10 +20702,16 @@ CAS-Nr.
 17.033
 17.034
 17.035
-17.036
-17.037
-17.038
 
+L-Histidin
+D,L-Isoleucin
+L-Leucin
+D,L-Lysin
+D,L-Methionin
+D,L-Methylmethioninsulphonylchlorid
+D,L-Phenylalanin
+L-Phenylalanin
+L-Prolin
 D,L-Serin
 D,L-Threonin
 L-Tyrosin
@@ -19873,10 +20725,16 @@ L-Cysteinhydrochlorid
 L-Cystein
 Glycin
 4-Aminobuttersäure
-S-Allyl-L-cystein
-L-Methionylglycin
-Gamma-Glutamyl-valyl-glycin
 
+71-00-1
+443-79-8
+61-90-5
+70-54-2
+59-51-8
+3493-12-7
+150-30-1
+63-91-2
+147-85-3
 302-84-1
 80-68-2
 60-18-4
@@ -19890,54 +20748,58 @@ Gamma-Glutamyl-valyl-glycin
 52-90-4
 56-40-6
 56-12-2
-21593-77-1
-14486-03-4
-338837-40-6
 
-149
+1431
+1422
+1423
 
-JECFANr.
+169
+
+CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
+sofern nicht anders angegeben
+
+1424
+1427
+1432
+1428
+1425
+
+10127
+10482
+11947
+569
+761
+10488
+10488
+10490
 
 1434
 1426
 1437
 1439
 
+11729
+11947
+
 1419
 1421
 1771
-1710
-
-CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
-sofern nicht anders angegeben
-
-Einschränkungen Stand Bewertet durch
-der Verwendung der
-(Höchstmengen) Bewertung
-
-11729
-11947
 
 11947
 11746
 10464
 11771
 
-*
-2123
+Einschränkungen Stand Bewertet durch
+der Verwendung der
+(Höchstmengen) Bewertung
 
-5-oxo-L-prolyl-L-valyl-glycin (PCAVal-Gly) und L-alpha-Glutamyl-L-valylglycin weniger als 0,7 %, L-gammaGlutamyl-L-valyl-glycin weniger als
-2,0 % Toluen nicht nachweisbar (Nachweigrenze 10 mg /kg)
-
-In Kategorie
-1 höchstens
-50 mg/kg,
-in den Kategorien 2 und
-5 höchstens
-60 mg/kg,
-in Kategorie
-6.3. Frühstücksgetrei-
-
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
+EFSA
 EFSA
 EFSA
 EFSA
@@ -19963,9 +20825,19 @@ FL-Nr.
 
 Chemische Bezeichnung
 
+17.036 S-Allyl-L-cystein
+17.037 L-Methionylglycin
+17.038 Gamma-Glutamyl-valyl-glycin
+
+170
+
 CAS-Nr.
 
 JECFANr.
+
+21593-77-1 1710
+14486-03-4
+338837-40-6
 
 CoE-Nr. Reinheit des genannten Stoffes mindestens 95 %,
 sofern nicht anders angegeben
@@ -19974,26 +20846,39 @@ Einschränkungen Stand Bewertet durch
 der Verwendung der
 (Höchstmengen) Bewertung
 
-dekost
+*
+2123
+
+5-oxo-L-prolyl-L-valyl-glycin (PCAVal-Gly) und L-alpha-Glutamyl-L-valylglycin weniger als 0,7 %, L-gammaGlutamyl-L-valyl-glycin weniger als
+2,0 % Toluen nicht nachweisbar (Nachweigrenze 10 mg /kg)
+
+In Kategorie
+1 höchstens
+50 mg/kg, in
+den Kategorien 2 und 5
+höchstens 60
+mg/kg, in Kategorie 6.3.
+Frühstücksgetreidekost
 höchstens
-160 mg/kg,
-in Kategorie
+160 mg/kg, in
+Kategorie
 7.2. höchstens
-60 mg/kg,
-in Kategorie
-8 höchstens
-45 mg/kg,
+60 mg/kg, in
+Kategorie 8
+höchstens 45
+mg/kg,
 in Kategorie
 12 höchstens
 160 mg/kg,
 in Kategorie
-14.1. höchstens
-15 mg/kg, in
-Kategorie 15
-höchstens
+14.1. höchstens 15mg/kg,
+in Kategorie
+15 höchstens
 160 mg/kg
 
-150
+EFSA
+EFSA
+EFSA
 
 817.022.41
 
@@ -20044,13 +20929,7 @@ Quassin
 Teucrin A
 Thujon (alpha- und beta-)
 
-151
-
-817.022.41
-
 2
-
-Lebensmittel und Gebrauchsgegenstände
 
 Zulässige Höchstmengen von Stoffen, die von Natur aus in
 Aromen und Lebensmittelzutaten mit Aromaeigenschaften
@@ -20063,9 +20942,6 @@ Nummer Bezeichnung des Stoffes
 Zusammengesetzte Lebensmittel, in denen
 die Menge dieses Stoffes eingeschränkt ist
 
-Höchstmenge
-mg/kg
-
 2.1
 
 Beta-Asaron
@@ -20077,7 +20953,7 @@ Alkoholische Getränke
 2.2
 
 1-Allyl-4-methoxybenzol
-Estragol11
+Estragol14
 
 Milcherzeugnisse
 Verarbeitetes Obst und Gemüse, einschliesslich Pilze, Hülsenfrüchte, Nüsse und Samen
@@ -20086,12 +20962,6 @@ Alkoholfreie Getränke
 
 50
 50
-50
-10
-
-2.3
-
-Aloin
 
 Alkoholhaltige Getränke
 Lebensmittel allgemein
@@ -20099,14 +20969,43 @@ Lebensmittel allgemein
 50
 0.1
 
-2.4
+2.3
 
-Blausäure
+14
+
+Aloin
+
+Höchstmenge
+mg/kg
+
+50
+10
+
+Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt
+wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
+
+171
+
+817.022.41
+
+Lebensmittel und Gebrauchsgegenstände
+
+Nummer Bezeichnung des Stoffes
+
+Zusammengesetzte Lebensmittel, in denen
+die Menge dieses Stoffes eingeschränkt ist
+
+2.4
 
 Nougat, Marzipan oder ein entsprechendes
 Ersatzerzeugnis sowie ähnliche Erzeugnisse
 Steinfruchtobstkonserven
 Alkoholische Getränke
+
+Blausäure
+
+Höchstmenge
+mg/kg
 
 50
 5
@@ -20124,12 +21023,12 @@ je Volumenprozent an Alkohol
 
 Menthofuran
 
-Süsswaren mit Minze/Pfefferminze, mit
 500
+Süsswaren mit Minze/Pfefferminze, mit
 Ausnahme von sehr kleinen Süsswaren
 zur Erfrischung des Atems
-Sehr kleine Süsswaren zur Erfri3000
-schung des Atems
+3000
+Sehr kleine Süsswaren zur Erfrischung des Atems
 Kaugummi
 1000
 Alkoholische Getränke mit Minze/ Pfeffer- 200
@@ -20137,7 +21036,7 @@ minze
 
 2.7
 
-4-Allyl-1,2-dimethoxybenzol,Methyleugenol12
+4-Allyl-1,2-dimethoxybenzol,Methyleugenol15
 
 Milcherzeugnisse
 Fleischzubereitungen und Fleischerzeugnisse, einschliesslich Geflügel
@@ -20147,37 +21046,9 @@ Suppen und Saucen
 Verzehrfertige pikante Knabbererzeugnisse
 Alkoholfreie Getränke
 
-11
-
-12
-
-152
-
-20
-15
-10
-60
-20
-1
-
-Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt
-wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
-Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt
-wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
-
-817.022.41
-
-Aromenverordnung
-
-Nummer Bezeichnung des Stoffes
-
-Zusammengesetzte Lebensmittel, in denen
-die Menge dieses Stoffes eingeschränkt ist
-
-Höchstmenge
-mg/kg
-
 2.8
+
+Pulegon
 
 Süsswaren mit Minze/Pfefferminze, mit
 Ausnahme von sehr kleinen Süsswaren
@@ -20190,10 +21061,13 @@ Pfefferminze
 Alkoholische Getränke mit Minze/
 Pfefferminze
 
+20
+15
+10
+60
+20
+1
 250
-
-Pulegon
-
 2000
 350
 20
@@ -20213,14 +21087,28 @@ Alkoholische Getränke
 
 2.10
 
-1-Allyl-3,4-methylendioxibenzol, Safrol13
+1-Allyl-3,4-methylendioxibenzol, Safrol16
 
 Fleischzubereitungen und Fleischerzeugnisse einschliesslich Geflügel und Wild
-Fischzubereitungen und Fischerzeugnisse
-Suppen und Saucen
-Alkoholfreie Getränke
 
 15
+
+15
+
+16
+
+172
+
+Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt
+wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
+Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt
+wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
+
+817.022.41
+
+Aromenverordnung
+
+Nummer Bezeichnung des Stoffes
 
 2.11
 
@@ -20228,10 +21116,8 @@ Alkoholfreie Getränke
 
 2.13
 
-13
-
-14
-15
+17
+18
 
 Teucrin A
 
@@ -20239,9 +21125,26 @@ Thujon (alpha- und beta-)
 
 Cumarin
 
-Spirituosen mit bitterem Geschmack oder bitter14
-Liköre15 mit bitterem Geschmack
+Zusammengesetzte Lebensmittel, in denen
+die Menge dieses Stoffes eingeschränkt ist
+
+Höchstmenge
+mg/kg
+
+Fischzubereitungen und Fischerzeugnisse
+Suppen und Saucen
+Alkoholfreie Getränke
+
+15
+25
+1
+
+Spirituosen mit bitterem Geschmack oder bitter17
+Liköre18 mit bitterem Geschmack
 Andere alkoholische Getränke
+
+5
+
 Alkoholische Getränke, mit Ausnahme
 der aus Artemisia-Arten hergestellten
 aus Artemisia-Arten hergestellte alkoholische Getränke
@@ -20255,10 +21158,6 @@ und/oder saisonale Backwaren, bei denen
 Zimt in der Kennzeichnung angegeben ist
 Dessertspeisen
 
-15
-25
-1
-5
 5
 2
 10
@@ -20269,14 +21168,12 @@ Dessertspeisen
 15
 5
 
-Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt
-wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
 Im Sinne von Artikel 148 der Verordnung des EDI vom 16. Dez. 2016 über Getränke
 (SR 817.022.12).
 Im Sinne von Artikel 149 der Verordnung des EDI vom 16. Dez. 2016 über Getränke
 (SR 817.022.12).
 
-153
+173
 
 817.022.41
 
@@ -20341,7 +21238,7 @@ Teucrium chamaedrys L.
 Johanniskraut
 Edelgamander
 
-154
+174
 
 Aus diesem Ausgangsstoff
 hergestellte Aromen und
@@ -20416,10 +21313,10 @@ nur Vanille-Extrakt und
 für Säuglinge und Kleinkinder
 Vanillin sind zulässig
 
-155
+175
 
 817.022.41
 
-156
+176
 
 Lebensmittel und Gebrauchsgegenstände
