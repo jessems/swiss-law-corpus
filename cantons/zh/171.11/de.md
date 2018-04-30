@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/125368/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/125370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ zugänglich gemacht.
 § 5. 1 Medienschaffende, die sich verpflichten, über die Verhand- Medien
 lungen des Rates wahrheitsgemäss zu berichten, werden durch die Geschäftsleitung akkreditiert. Sie erhalten im Saal oder auf der Tribüne
 geeignete Plätze.8
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 1
 
@@ -136,7 +136,7 @@ Regierungsrates oder Vertreterinnen und Vertreter eines anderen
 antragsberechtigten Organs erhalten das Wort ausserhalb der Reihe,
 sobald sie es verlangen.20
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 3
 
@@ -179,24 +179,26 @@ Detailberatung
 
 § 17. 1 Der Rat berät, ob er auf die Vorlage eintreten will. Er kann
 auf eine Eintretensdebatte verzichten, falls keine Anträge auf Nichteintreten oder Rückweisung gestellt sind.
-2 Eintreten ist obligatorisch bei Volksinitiativen, Einzel- und Behördeninitiativen, beim Budget, beim Konsolidierten Entwicklungsund Finanzplan, bei Geschäftsberichten und Rechnungen sowie bei
-Gesuchen um Fristerstreckung gemäss § 16 Abs. 2 und § 24 Abs. 2
-KRG.20
+2 Eintreten ist obligatorisch, insbesondere25
+a. bei Volksinitiativen, Umsetzungsvorlagen zu Volksinitiativen in
+der Form der allgemeinen Anregung, Einzel- und Behördeninitiativen,
+b. beim Budget, beim Konsolidierten Entwicklungs- und Finanzplan
+und bei Geschäftsberichten und Rechnungen,
+c. bei Gesuchen um Fristerstreckung gemäss § 16 Abs. 2 und § 24
+Abs. 2 KRG.
 3 Wird auf die Vorlage eingetreten, folgt die Detailberatung. Der
 Rat kann beschliessen, eine Vorlage abschnittsweise, nach Sachgebieten oder in ihrer Gesamtheit zu beraten.
 
-Antragsrecht
-
-§ 18. 1 Jedes Ratsmitglied hat das Recht, zu einem in Beratung
-stehenden Gegenstand Anträge zu stellen.
-2 Anträge sind dem Präsidium schriftlich und in der Regel vor der
-Beratung des betreffenden Gegenstands einzureichen. Davon ausgenommen sind Ordnungsanträge.20
 4
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
 171.11
 
+§ 18. 1 Jedes Ratsmitglied hat das Recht, zu einem in Beratung Antragsrecht
+stehenden Gegenstand Anträge zu stellen.
+2 Anträge sind dem Präsidium schriftlich und in der Regel vor der
+Beratung des betreffenden Gegenstands einzureichen. Davon ausgenommen sind Ordnungsanträge.20
 § 19. 1 Ist der Rat auf eine Vorlage eingetreten, kann er sie ganz Rückweisung
 oder teilweise an den Regierungsrat oder an die Kommission zur
 Überprüfung und Änderung zurückweisen.
@@ -226,12 +228,8 @@ falls die gleiche Beratungsart bestimmt wurde.
 Organe können sich in der Debatte immer zu Wort melden.
 6 Die Geschäftsleitung kann mehreren parlamentarischen Geschäften eine gemeinsame Grundsatzdebatte voranstellen, für die eine eigene
 Beratungsart gewählt werden kann.7
-§ 22.20 1 In der Freien Debatte können sich alle Ratsmitglieder zu b. Freie Debatte
-Wort melden. Anträge werden mündlich begründet.
-2 Die Redezeit der Berichterstatterinnen und Berichterstatter beträgt in der Eintretensdebatte 20 Minuten. Das Präsidium entscheidet
-über Ausnahmen.
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 5
 
@@ -239,14 +237,17 @@ Wort melden. Anträge werden mündlich begründet.
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
-3
+b. Freie Debatte
 
-Im Übrigen beträgt die Redezeit höchstens:
-a. 10 Minuten für die erste Stellungnahme von Berichterstatterinnen
+§ 22.20 1 In der Freien Debatte können sich alle Ratsmitglieder zu
+Wort melden. Anträge werden mündlich begründet.
+2 Die Redezeit der Berichterstatterinnen und Berichterstatter beträgt in der Eintretensdebatte 20 Minuten. Das Präsidium entscheidet
+über Ausnahmen.
+3 Im Übrigen beträgt die Redezeit höchstens:
+a.8 10 Minuten für die erste Stellungnahme von Berichterstatterinnen
 und Berichterstattern der Mitberichtskommissionen, von Fraktionssprecherinnen und Fraktionssprechern in der Eintretensdebatte
 bzw. der Grundsatzdebatte, von Erstunterzeichneten von parlamentarischen Vorstössen sowie für die Begründung von Minderheitsanträgen.
-8
-b. 5 Minuten für alle anderen Rednerinnen und Redner, für Berichterstatterinnen und Berichterstatter sowie für Fraktionssprecherinnen und Fraktionssprecher in der Detailberatung.
+b.8 5 Minuten für alle anderen Rednerinnen und Redner, für Berichterstatterinnen und Berichterstatter sowie für Fraktionssprecherinnen und Fraktionssprecher in der Detailberatung.
 4 Wer zum zweiten Mal zum gleichen Punkt spricht, hat eine Redezeit von 5 Minuten. Mehr als zweimal spricht niemand zum gleichen
 Punkt.
 5 Zur Dringlicherklärung beträgt die Redezeit für ein Ratsmitglied
@@ -258,7 +259,6 @@ Redezeit für ein Ratsmitglied einmal 2 Minuten.
 von zwei Dritteln der anwesenden Mitglieder erforderlich.
 8 Der Rat kann auf Antrag des Präsidiums oder eines Ratsmitglieds
 die Rednerliste schliessen. Vor einem solchen Antrag erfolgte Wortmeldungen sind noch zu berücksichtigen.
-8
 
 c. Organisierte
 Debatte
@@ -268,10 +268,6 @@ Erklärungen des Regierungsrates oder Interpellationen kann die Gesamtredezeit b
 2 Das Recht zur Wortmeldung ist beschränkt auf Fraktionssprecherinnen und Fraktionssprecher, weitere von der Fraktion bezeichnete
 Ratsmitglieder, Antragstellerinnen und Antragsteller sowie fraktionslose Ratsmitglieder, denen Redezeit zur Verfügung gestellt wurde.
 Anträge werden mündlich begründet.
-3 Die Gesamtredezeit wird auf Antrag des Präsidiums von der
-Geschäftsleitung festgesetzt und angemessen auf die Berichterstattung
-der Kommissionen und auf die Fraktionen verteilt. Die Redezeit der
-Vertreterinnen und Vertreter des Regierungsrates und anderer antragsberechtigter Organe wird dabei nicht berücksichtigt. Zu einer Interpellation erhält das erstunterzeichnete Ratsmitglied vorweg 10 Minuten Redezeit.
 
 6
 
@@ -279,6 +275,10 @@ Geschäftsreglement des Kantonsrates (GR-KR)
 
 171.11
 
+3 Die Gesamtredezeit wird auf Antrag des Präsidiums von der
+Geschäftsleitung festgesetzt und angemessen auf die Berichterstattung
+der Kommissionen und auf die Fraktionen verteilt. Die Redezeit der
+Vertreterinnen und Vertreter des Regierungsrates und anderer antragsberechtigter Organe wird dabei nicht berücksichtigt. Zu einer Interpellation erhält das erstunterzeichnete Ratsmitglied vorweg 10 Minuten Redezeit.
 4 Die Fraktionen teilen dem Präsidium rechtzeitig mit, wie die
 ihnen zustehende Redezeit unter den Fraktionsmitgliedern aufgeteilt
 wird.
@@ -310,21 +310,24 @@ dienen insbesondere der Abwehr von persönlichen Angriffen und der
 Klärung von Missverständnissen.8
 3 Eine Diskussion findet nicht statt.
 
-2. Abstimmungen
-§ 28. 1 Vor der Abstimmung gibt das Präsidium dem Rat die An- Vorgehen
-träge und das Abstimmungsverfahren bekannt.20
-2 Über Einsprachen gegen dieses Vorgehen entscheidet der Rat.
-§ 29. Über alle in der Beratung gestellten Anträge muss abge- Reihenfolge
-stimmt werden. Untergeordnete Änderungsanträge werden vor Ände- a. Grundsatz
-rungsanträgen und diese vor den Hauptanträgen bereinigt.
-
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 7
 
 171.11
 
 Geschäftsreglement des Kantonsrates (GR-KR)
+
+2. Abstimmungen
+Vorgehen
+
+§ 28. 1 Vor der Abstimmung gibt das Präsidium dem Rat die Anträge und das Abstimmungsverfahren bekannt.20
+2 Über Einsprachen gegen dieses Vorgehen entscheidet der Rat.
+
+Reihenfolge
+a. Grundsatz
+
+§ 29. Über alle in der Beratung gestellten Anträge muss abgestimmt werden. Untergeordnete Änderungsanträge werden vor Änderungsanträgen und diese vor den Hauptanträgen bereinigt.
 
 b. Mehrere
 Hauptanträge
@@ -360,11 +363,14 @@ Stimmabgabe
 Die Namenslisten der Schlussabstimmungen werden veröffentlicht.20
 3 Die Geschäftsleitung kann Richtlinien zur elektronischen Stimmabgabe erlassen.
 
-c. Abstimmung
-mit Auszählung
+8
 
-§ 31 b. 1 Ist die elektronische Stimmabgabe nicht möglich, erfolgt
-die Stimmabgabe, indem sich die Mitglieder des Kantonsrates auf die
+Geschäftsreglement des Kantonsrates (GR-KR)
+
+171.11
+
+§ 31 b. 1 Ist die elektronische Stimmabgabe nicht möglich, erfolgt c. Abstimmung
+die Stimmabgabe, indem sich die Mitglieder des Kantonsrates auf die mit Auszählung
 entsprechende Frage des Präsidiums hin von ihren Sitzen erheben. Die
 Stimmen werden ausgezählt.20
 2 Ist namentliche Abstimmung verlangt worden, beantworten die
@@ -372,18 +378,8 @@ Mitglieder die Abstimmungsfrage mit Ja, Nein oder Stimmenthaltung.
 Die Stimmabgabe hat unmittelbar nach dem Namensaufruf zu erfolgen.
 Im Protokoll wird festgehalten, wie die Mitglieder gestimmt haben und
 welche Mitglieder abwesend waren.
-
-Einfaches Mehr
-
-§ 32. Beschlüsse, für die kein Quorum vorgeschrieben ist, werden
+§ 32. Beschlüsse, für die kein Quorum vorgeschrieben ist, werden Einfaches Mehr
 mit einfachem Mehr gefasst.
-
-8
-
-Geschäftsreglement des Kantonsrates (GR-KR)
-
-171.11
-
 § 33. 1 Das Präsidium enthält sich der Stimme, doch steht ihm bei Stimmabgabe
 Stimmengleichheit der Stichentscheid zu. Es ist berechtigt, diesen zu des Präsidiums
 begründen.
@@ -396,8 +392,9 @@ nach Abschluss der ersten Beratung statt.
 3 Stimmt der Rat in der Redaktionslesung einem aus der Ratsmitte
 gestellten Änderungsantrag zu, der nicht ausschliesslich der redaktionellen Verbesserung einer Bestimmung dient, findet über diese Änderung eine weitere Redaktionslesung statt. In dieser dritten Lesung sind
 materielle Änderungsanträge ausgeschlossen.
-§ 35.20 Die Schlussabstimmung findet nach Abschluss der Detail- Schlussabstimmung
+§ 35.25 1 Die Schlussabstimmung findet nach Abschluss der Detail- Schlussabstimmung
 beratung beziehungsweise nach der letzten Redaktionslesung statt.
+2 Ist Eintreten obligatorisch, findet mit Ausnahme anderer gesetzlicher Bestimmungen keine Schlussabstimmung statt.
 
 3. Wahlen
 § 36.20 1 Bei geheimen Wahlen bleiben die Türen während des gan- Geheime
@@ -406,18 +403,8 @@ zen Verfahrens geschlossen. Bild- und Tonaufnahmen sind nicht zulässig. Wahlen
 lässt die Wahlzettel austeilen.
 3 Jedes Mitglied hat so viele Stimmen, wie Stellen zu besetzen sind.
 4 Das Präsidium wählt mit.
-5 Werden mehr Wahlzettel eingesammelt, als Mitglieder anwesend
-sind, ist der Wahlgang ungültig und wird wiederholt.
-§ 37.20 1 Die Stimmenzählerinnen und Stimmenzähler zählen die b. Ermittlung
-Wahlzettel aus. Mit Zustimmung des Rates kann die Auszählung aus- des Ergebnisses
-serhalb des Ratssaals erfolgen.
-2 Ist der Name einer Kandidatin oder eines Kandidaten nicht einwandfrei zu erkennen, so ist die Stimme ungültig.
-3 Eine Ratssekretärin oder ein Ratssekretär hält das Ergebnis der
-Auszählung schriftlich fest. Das Präsidium eröffnet dem Rat das Ergebnis des Wahlgangs.
-§ 38.20 1 Bei offenen Wahlen fordert das Präsidium den Rat auf, Offene Wahlen
-Kandidierende vorzuschlagen.
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 9
 
@@ -425,6 +412,22 @@ Kandidierende vorzuschlagen.
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
+5 Werden mehr Wahlzettel eingesammelt, als Mitglieder anwesend
+sind, ist der Wahlgang ungültig und wird wiederholt.
+
+b. Ermittlung
+des Ergebnisses
+
+§ 37.20 1 Die Stimmenzählerinnen und Stimmenzähler zählen die
+Wahlzettel aus. Mit Zustimmung des Rates kann die Auszählung ausserhalb des Ratssaals erfolgen.
+2 Ist der Name einer Kandidatin oder eines Kandidaten nicht einwandfrei zu erkennen, so ist die Stimme ungültig.
+3 Eine Ratssekretärin oder ein Ratssekretär hält das Ergebnis der
+Auszählung schriftlich fest. Das Präsidium eröffnet dem Rat das Ergebnis des Wahlgangs.
+
+Offene Wahlen
+
+§ 38.20 1 Bei offenen Wahlen fordert das Präsidium den Rat auf,
+Kandidierende vorzuschlagen.
 2 Werden gleich viele oder weniger Person vorgeschlagen, als Stellen zu besetzen sind, erklärt sie das Präsidium als gewählt.
 3 Werden mehr Personen vorgeschlagen, als Stellen zu besetzen
 sind, wird wie folgt verfahren:
@@ -456,23 +459,19 @@ Zahl der zu besetzenden Stellen geteilt. Die nächsthöhere ganze Zahl
 ist das absolute Mehr.
 3 Beim relativen Mehr ist entscheidend, wer mehr Stimmen erhalten hat.
 
-c. Losentscheid
-
-§ 41.20 Haben mehrere Personen gleich viele Stimmen erhalten
-und liegen keine sofortigen Wahlablehnungen vor, zieht das Präsidium
-das Los.
-
-Stimmenzähler
-
-§ 42.20 Der Kantonsrat wählt die Stimmenzählerinnen und Stimmenzähler auf Antrag der Fraktionen und bestimmt ihren Einsatz. Das
-Ratspräsidium bestimmt ihre Stellvertretung.
-§ 43.21
-
 10
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
 171.11
+
+§ 41.20 Haben mehrere Personen gleich viele Stimmen erhalten c. Losentscheid
+und liegen keine sofortigen Wahlablehnungen vor, zieht das Präsidium
+das Los.
+§ 42.20 Der Kantonsrat wählt die Stimmenzählerinnen und Stim- Stimmenzähler
+menzähler auf Antrag der Fraktionen und bestimmt ihren Einsatz. Das
+Ratspräsidium bestimmt ihre Stellvertretung.
+§ 43.21
 
 4. Parlamentarische Vorstösse
 § 44.20 1 Parlamentarische Vorstösse sind dem Ratssekretariat wäh- Einreichung
@@ -498,18 +497,8 @@ tulats darf im Laufe der Beratungen nicht geändert werden. Hingegen a. Motion,
 ist das erstunterzeichnende Ratsmitglied berechtigt, die Motion in ein Finanzmotion
 und Postulat
 Postulat umzuwandeln.
-§ 49. 1 Eine Interpellation muss von mindestens 20 Ratsmitglie- b. Interpellation
-dern unterzeichnet sein.
-2 Interpellationen, die sich ausdrücklich auf die Einsetzung einer
-parlamentarischen Untersuchungskommission beziehen, werden innert
-vier Sitzungstagen nach Eingang der Antwort des Regierungsrates
-behandelt.
-§ 50. 1 Ein parlamentarischer Vorstoss wird abgeschrieben, wenn Abschreibung
-das erstunterzeichnete Ratsmitglied aus dem Rat ausscheidet, bevor unbehandelter
-Vorstösse
-dieser den Vorstoss behandelt hat.
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 11
 
@@ -517,6 +506,21 @@ dieser den Vorstoss behandelt hat.
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
+b. Interpellation
+
+§ 49. 1 Eine Interpellation muss von mindestens 20 Ratsmitgliedern unterzeichnet sein.
+2 Interpellationen, die sich ausdrücklich auf die Einsetzung einer
+parlamentarischen Untersuchungskommission beziehen, werden innert
+vier Sitzungstagen nach Eingang der Antwort des Regierungsrates
+behandelt.
+
+Abschreibung
+unbehandelter
+Vorstösse
+
+§ 50. 1 Ein parlamentarischer Vorstoss wird abgeschrieben, wenn
+das erstunterzeichnete Ratsmitglied aus dem Rat ausscheidet, bevor
+dieser den Vorstoss behandelt hat.
 2 Ein Mitglied des Rates kann eine Parlamentarische Initiative,
 eine Motion oder ein Postulat in den ersten vier Sitzungen, die auf das
 Ausscheiden der erstunterzeichneten Person folgen, aufnehmen.
@@ -550,18 +554,15 @@ Genehmigung
 
 § 53. Das Ratsprotokoll wird durch die Geschäftsleitung oder
 durch einen von ihr beauftragten Ausschuss genehmigt.
-
-Akteneinsicht
-
-§ 54.20 Die Protokolle des Rates sind öffentlich, ausgenommen
-bei Geschäften, bei denen die Öffentlichkeit von den Verhandlungen
-ausgeschlossen ist.
-
 12
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
 171.11
+
+§ 54.20 Die Protokolle des Rates sind öffentlich, ausgenommen Akteneinsicht
+bei Geschäften, bei denen die Öffentlichkeit von den Verhandlungen
+ausgeschlossen ist.
 
 III. Organe des Rates und ihre Aufgaben
 1. Ratspräsidium20
@@ -590,12 +591,7 @@ des Kantonsrates nicht zuverlässig feststellen, kann die Redaktionskommission d
 3 Nach der Schlussabstimmung kann die Redaktionskommission
 die Staatskanzlei anweisen, formale Fehler zu berichtigen.
 
-2. Kommissionen
-§ 58. 1 Die Aufsichtskommissionen zählen elf Mitglieder, ein- Aufsichtskommissionen
-schliesslich Präsidium.24
-a. Bestand
-
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 13
 
@@ -603,6 +599,11 @@ a. Bestand
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
+2. Kommissionen
+Aufsichtskommissionen
+a. Bestand
+
+§ 58. 1 Die Aufsichtskommissionen zählen elf Mitglieder, einschliesslich Präsidium.24
 2 Es bestehen folgende Aufsichtskommissionen über selbstständige
 Anstalten:
 a. Aufsichtskommission über die wirtschaftlichen Unternehmen
@@ -616,9 +617,9 @@ Aufsicht ausübt über:
 2. Zürcher Hochschule der Künste, Zürcher Hochschule für Angewandte Wissenschaften, Pädagogische Hochschule Zürich,
 3. Universitätsspital Zürich,
 4. Kantonsspital Winterthur.
-
 § 58 a.21
 § 58 b.22
+
 b. Aufgaben
 der Finanzkommission
 
@@ -646,16 +647,15 @@ Richterwahlen
 für das ganze Kantonsgebiet zuständigen Gerichts neu zu besetzen,
 schreibt die Justizkommission diese unter Vorbehalt von Abs. 5 öffentlich aus. Dabei wird auf die Fraktion hingewiesen, welche den Sitz
 beansprucht.
-2 Die Justizkommission prüft die fachliche und persönliche Eignung
-der Kandidierenden für das Richteramt. Kandidierende, die sich zur
-Wiederwahl stellen, werden nicht erneut geprüft.
-
 14
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
 171.11
 
+2 Die Justizkommission prüft die fachliche und persönliche Eignung
+der Kandidierenden für das Richteramt. Kandidierende, die sich zur
+Wiederwahl stellen, werden nicht erneut geprüft.
 3 Bei der Prüfung stützt sich die Justizkommission auf die Bewerbungsunterlagen. Sie führt in der Regel Befragungen mit den Kandidierenden durch und kann Auskünfte bei Behörden und Privaten einholen sowie weitere Abklärungen treffen.
 4 Nach Abschluss der Prüfung teilt sie den Fraktionen und der Interfraktionellen Konferenz mit, welche Kandidierenden sie für das Richteramt als geeignet erachtet. Die andern Kandidierenden informiert
 sie über die Gründe der ablehnenden Beurteilung.
@@ -688,8 +688,7 @@ Sachbereichs,
 d. Beratung der Abrechnung von Verpflichtungskrediten, die vom
 Kantonsrat genehmigt werden müssen,
 e. Koordination mit andern Kommissionen, die gleiche oder ähnliche Fragen bearbeiten, insbesondere mit den Aufsichtskommissionen.
-
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 15
 
@@ -778,7 +777,7 @@ seine Stimme doppelt.
 Kommissionen
 2 In der Geschäftsleitung und in den Kommissionen besteht für
 Schlussabstimmungen Stimmzwang.
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 17
 
@@ -854,7 +853,7 @@ die Einhaltung der Vertraulichkeit nicht gewährleistet ist.
 4 Die Bestimmungen über das Amtsgeheimnis für die Mitarbeitenden der Parlamentsdienste gelten sinngemäss für die Mitarbeitenden
 der Fraktionssekretariate.
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 19
 
@@ -921,6 +920,8 @@ In Kraft seit 6. Mai 2013.
 ABl 2016-09-23). In Kraft seit 1. April 2017.
 24 Fassung gemäss KRB vom 12. September 2016 (OS 72, 98; ABl 2016-01-22,
 ABl 2016-09-23). In Kraft seit 1. April 2017.
-1. 4. 17 - 96
+25 Fassung gemäss KRB vom 26. Juni 2017 (OS 73, 161; ABl 2016-10-14). In Kraft
+seit 1. Mai 2018.
+1. 7. 18 - 101
 
 21
