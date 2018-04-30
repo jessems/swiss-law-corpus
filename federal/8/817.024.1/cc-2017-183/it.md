@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui requisiti igienici per il trattamento delle derrate alimentari (Ordinanza del DFI sui requisiti igienici, ORI)"
 short: "ORI"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sui requisiti igienici per il trattamento delle derrate
 alimentari
 (Ordinanza del DFI sui requisiti igienici, ORI)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoversi 4 e 5 e 95 capoverso 3 dell’ordinanza del 16 dicembre
@@ -1150,13 +1150,14 @@ Fabbricazione di collagene
 1 Per essere trasportate e immagazzinate, le materie prime destinate alla fabbricazio-
 
 ne di collagene devono essere refrigerate o surgelate, a meno che non siano trasformate entro 24 ore dalla loro produzione.
-2 È consentito trasportare e immagazzinare a temperatura ambiente:
 
 17
 
 817.024.1
 
 Derrate alimentari e oggetti d’uso
+
+2 È consentito trasportare e immagazzinare a temperatura ambiente:
 
 a.
 
@@ -1217,17 +1218,16 @@ b.
 
 un locale di spedizione, a meno che l’azienda proceda soltanto alle spedizioni di grassi animali fusi in autocisterne;
 
-c.
-
-se del caso, di apparecchi adeguati per la preparazione di prodotti fabbricati
-a partire da grassi fusi di origine animale con l’aggiunta di altre derrate alimentari o spezie.
-
 O del DFI sui requisiti igienici
+
+c.
 
 Art. 38
 
 817.024.1
 
+se del caso, di apparecchi adeguati per la preparazione di prodotti fabbricati
+a partire da grassi fusi di origine animale con l’aggiunta di altre derrate alimentari o spezie.
 Trattamento delle materie prime
 
 1 Le materie prime utilizzate per la fabbricazione di grassi fusi di origine animale e
@@ -1274,6 +1274,12 @@ essere immersi nuovamente in acqua o aspersi d’acqua.
 
 mare consegnati vivi.
 
+19
+
+817.024.1
+
+Derrate alimentari e oggetti d’uso
+
 Sezione 6: Prodotti della pesca
 Art. 40
 
@@ -1283,13 +1289,6 @@ Padiglioni per le aste e mercati di pesce all’ingrosso
 
 pesca, devono disporre di impianti separati per il deposito di prodotti della pesca
 momentaneamente sequestrati o dichiarati non idonei al consumo umano.
-
-19
-
-817.024.1
-
-Derrate alimentari e oggetti d’uso
-
 2 Durante la vendita o il deposito di prodotti della pesca:
 
 a.
@@ -1341,7 +1340,14 @@ termografo, il cui sensore deve essere situato nella zona del locale dove la tem
 responsabile è tenuto a effettuare un’analisi organolettica dei prodotti della
 pesca. L’analisi deve garantire in particolare che i prodotti della pesca soddisfino i
 criteri di freschezza.
+
+20
+
+O del DFI sui requisiti igienici
+
 Art. 42
+
+817.024.1
 
 Protezione dai parassiti
 
@@ -1349,12 +1355,6 @@ Protezione dai parassiti
 
 la materia prima o il prodotto finito deve essere sottoposto a un trattamento di congelamento per uccidere i parassiti vivi potenzialmente pericolosi per la salute dei
 consumatori:
-20
-
-O del DFI sui requisiti igienici
-
-817.024.1
-
 a.
 
 prodotti della pesca consumati crudi;
@@ -1414,15 +1414,15 @@ il consumo umano.
 
 stati sottoposti a un trattamento di congelamento o che non sono destinati a essere
 sottoposti, prima del consumo, a un trattamento volto a uccidere i parassiti vivi che
-rappresentano un rischio sanitario, il suo responsabile deve essere in grado di provare che i prodotti della pesca in questione provengono da una zona di pesca o piscicoltura conforme alle condizioni specifiche di cui al capoverso 3 lettera c o d. Ciò
-può avvenire mediante i relativi documenti commerciali o altri documenti.
-
-21
+rappresentano un rischio sanitario, il suo responsabile deve essere in grado di provare che i prodotti della pesca in questione provengono da una zona di pesca o pisci21
 
 817.024.1
-Art. 43
 
 Derrate alimentari e oggetti d’uso
+
+coltura conforme alle condizioni specifiche di cui al capoverso 3 lettera c o d. Ciò
+può avvenire mediante i relativi documenti commerciali o altri documenti.
+Art. 43
 
 Trasformazione di crostacei e molluschi
 
@@ -1477,14 +1477,14 @@ Sezione 7: Cosce di rana
 Art. 45
 Immediatamente dopo la produzione, le cosce di rana devono essere accuratamente
 lavate con acqua corrente potabile, refrigerate senza indugio alla temperatura del
-ghiaccio in fusione (non superiore a 2 °C) e conservate, congelate o trasformate a
-tale temperatura.
-
 22
 
 O del DFI sui requisiti igienici
 
 817.024.1
+
+ghiaccio in fusione (non superiore a 2 °C) e conservate, congelate o trasformate a
+tale temperatura.
 
 Sezione 8: Latte e prodotti a base di latte
 Art. 46
@@ -1536,6 +1536,9 @@ ciò è necessario per ragioni tecnologiche e la sicurezza delle derrate aliment
 
 menti tesi a garantire che immediatamente prima del trattamento termico siano
 osservati i seguenti criteri microbiologici:
+
+7
+
 a.
 
 latte crudo: tenore di germi inferiore a 300 000 per ml a 30 °C;
@@ -1549,24 +1552,20 @@ c.
 
 panna: tenore di germi inferiore a 300 000 per ml a 30 °C.
 
+RS 916.351.021.1
+
+23
+
+817.024.1
+
+Derrate alimentari e oggetti d’uso
+
 4 Per la verifica dei valori di cui al capoverso 3 va applicata, quale procedura di
 
 riferimento, la norma «UNI EN ISO 4833-1, 2013, Microbiologia della catena
 alimentare – Metodo orizzontale per la conta dei microrganismi – Parte 1: Conta
 delle colonie a 30 °C con la tecnica dell’inseminazione in profondità»8.
-7
-8
-
-RS 916.351.021.1
-I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
-svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-
-23
-
-817.024.1
 Art. 49
-
-Derrate alimentari e oggetti d’uso
 
 Trattamento
 
@@ -1607,24 +1606,27 @@ basate sui principi HACCP.
 4 Nelle aziende che fabbricano prodotti a base di latte crudo, l’applicazione di ade-
 
 guati procedimenti deve garantire in ogni momento la sicurezza delle derrate alimentari.
-5 La panna è considerata pronta al consumo soltanto se è stata sottoposta a un trat-
 
-tamento termico secondo l’articolo 26 capoverso 2. Sono autorizzati altri tipi di
-trattamento termico purché comportino una conservazione e igienizzazione almeno
-equivalente e un trattamento termico secondo l’articolo 26 capoverso 2 lettera a.
-
+8
 9
 
 24
 
 I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
 svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
+svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 O del DFI sui requisiti igienici
 
-Art. 50
-
 817.024.1
+
+5 La panna è considerata pronta al consumo soltanto se è stata sottoposta a un trat-
+
+tamento termico secondo l’articolo 26 capoverso 2. Sono autorizzati altri tipi di
+trattamento termico purché comportino una conservazione e igienizzazione almeno
+equivalente e un trattamento termico secondo l’articolo 26 capoverso 2 lettera a.
+Art. 50
 
 Trattamento di latte precedentemente sottoposto a trattamento
 termico
@@ -2183,7 +2185,7 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 1
+Allegato 114
 (art. 3 cpv. 2 lett. b, 5 cpv. 1, 24 cpv. 2, 66 cpv. 3 e 4, 67 cpv. 1 e 2, 71 cpv. 1 e 74)
 
 Criteri microbiologici applicabili alle derrate alimentari
@@ -2212,7 +2214,12 @@ Verdura, frutta e prodotti derivati
 Parte 3 Valori di riferimento per la verifica della buona prassi procedurale
 Parte 4 Disposizioni sulla campionatura dei germogli
 
+14
+
 34
+
+Aggiornato dal n. I dellʼO dellʼUSAV del 12 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1339).
 
 817.024.1
 
@@ -2236,7 +2243,7 @@ metaboliti
 Piano di
 campionatura
 
-Limiti14
+Limiti15
 
 n
 
@@ -2251,7 +2258,7 @@ m
 Assente in 25 g
 
 Metodo di analisi
-di riferimento15
+di riferimento16
 
 Fase di applicazione del criterio
 
@@ -2266,15 +2273,15 @@ M
 
 Derrate alimentari pronte al Listeria monocytogenes
 consumo destinate ai lattanti
-e a fini medici speciali16
+e a fini medici speciali17
 
-14
 15
+16
 
 Per i numeri 1.1–1.25, 1.27a e 1.28: m = M
 Si applica la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di normazione
 (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-Un’analisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo:
+Unʼanalisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo:
 – derrate alimentari sottoposte a un trattamento termico o ad altra trasformazione per eliminare la Listeria monocytogenes, se dopo il trattamento non è possibile una ricontaminazione (p. es. prodotti sottoposti a trattamento termico al momento del confezionamento finale);
 – frutta e verdura fresca non tagliata e non trasformata, esclusi i germogli;
 – pane, biscotti e prodotti analoghi;
@@ -2283,7 +2290,7 @@ Un’analisi regolare relativa a questo criterio è priva di utilità in circost
 – molluschi bivalvi vivi;
 – sale commestibile.
 
-16
+17
 
 35
 
@@ -2295,9 +2302,9 @@ Categoria alimentare
 
 1.2
 
-17
 18
 19
+20
 
 36
 
@@ -2320,7 +2327,7 @@ di riferimento
 
 Fase di applicazione del criterio
 
-EN/ISO 11290-218
+EN/ISO 11290-219
 
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
@@ -2335,7 +2342,7 @@ m
 
 0
 
-100 UFC/g17
+100 UFC/g18
 
 M
 
@@ -2343,7 +2350,7 @@ M
 
 0
 
-Assente in 25 g19 EN/ISO 11290-1
+Assente in 25 g20 EN/ISO 11290-1
 
 Prima che le derrate alimentari non
 siano più sotto il controllo diretto
@@ -2353,7 +2360,7 @@ produce
 Il responsabile deve essere in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non supererà il valore limite di
 100 UFC/g durante il periodo di conservabilità.
 1 ml di inoculo viene posto su una piastra di Petri di 140 mm di diametro o su tre piastre di Petri di 90 mm di diametro.
-Questo criterio si applica ai prodotti prima che non siano più sotto il controllo diretto del responsabile dell’azienda che li produce, se questi non è in grado di
+Questo criterio si applica ai prodotti prima che non siano più sotto il controllo diretto del responsabile dellʼazienda che li produce, se questi non è in grado di
 dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non supererà il valore limite di 100 UFC/g durante il periodo di conservabilità.
 
 817.024.1
@@ -2387,7 +2394,7 @@ Derrate alimentari pronte al Listeria monocytogenes
 consumo, diverse da quelle
 destinate ai lattanti e a fini
 medici speciali, che non
-costituiscono terreno favorevole alla crescita di L. monocytogenes20, 21
+costituiscono terreno favorevole alla crescita di L. monocytogenes21, 22
 
 5
 
@@ -2395,7 +2402,7 @@ costituiscono terreno favorevole alla crescita di L. monocytogenes20, 21
 
 100 UFC/g
 
-EN/ISO 11290-222
+EN/ISO 11290-223
 
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
@@ -2439,9 +2446,9 @@ EN/ISO 6579
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
 
-20
+21
 
-Un’analisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo:
+Unʼanalisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo:
 – derrate alimentari sottoposte a un trattamento termico o ad altra trasformazione per eliminare la Listeria monocytogenes, se dopo il trattamento non è possibile una ricontaminazione (p. es. prodotti sottoposti a trattamento termico al momento del confezionamento finale);
 – frutta e verdura fresca non tagliata e non trasformata, esclusi i germogli;
 – pane, biscotti e prodotti analoghi;
@@ -2455,8 +2462,8 @@ considerati appartenenti a questa categoria. Anche altri tipi di prodotti posson
 
 –
 
-21
 22
+23
 
 37
 
@@ -2473,9 +2480,6 @@ metaboliti
 
 Piano di
 campionatura
-
-Limiti
-
 n
 
 c
@@ -2521,6 +2525,8 @@ consumati cotti
 1.10 Gelatina e collagene
 
 38
+
+Limiti
 
 Metodo di analisi
 di riferimento
@@ -2612,7 +2618,7 @@ Salmonella
 ottenuti da latte crudo o da
 latte sottoposto a trattamento
 termico a temperatura più
-bassa della pastorizzazione23
+bassa della pastorizzazione24
 
 5
 
@@ -2641,7 +2647,7 @@ EN/ISO 6579
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
 
-1.13 Gelati24, esclusi i prodotti
+1.13 Gelati25, esclusi i prodotti
 Salmonella
 per i quali il procedimento di
 fabbricazione o la composizione del prodotto escludono
@@ -2674,15 +2680,15 @@ EN/ISO 6579
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
 
-23
 24
+25
 
 39
 
 M
 
 Esclusi i prodotti per i quali il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che sulla base del tempo di
-maturazione e, ove opportuno, dell’aw del prodotto, non vi è rischio di salmonella.
+maturazione e, ove opportuno, dellʼaw del prodotto, non vi è rischio di salmonella.
 Soltanto i gelati contenenti ingredienti a base di latte.
 
 817.024.1
@@ -2758,7 +2764,7 @@ Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
 
 1.18 Semi germogliati pronti al
-consumo25
+consumo26
 
 Salmonella
 
@@ -2803,7 +2809,7 @@ EN/ISO 6579
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
 
-25
+26
 
 40
 
@@ -2849,7 +2855,7 @@ Assente in 25 g
 Metodo europeo di Prodotti immessi sul mercato
 screening del Labo- durante il loro periodo di conserratorio comunitario vabilità
 di riferimento per gli
-stafilococchi coagulasi-positivi26
+stafilococchi coagulasi-positivi27
 
 1.22 Alimenti in polvere per lat- Salmonella
 tanti e alimenti dietetici in
@@ -2900,18 +2906,18 @@ tanti e alimenti dietetici in
 (Enterobacter sakazakii)
 polvere a fini medici speciali
 destinati ai bambini di età
-inferiore ai 6 mesi27
+inferiore ai 6 mesi28
 
-26
 27
+28
 
 41
 
 M
 
 Letteratura: Laboratorio comunitario di riferimento per lo Stafilococco coagulase positivo. Metodo europeo di screening per rilevare le enterotossine stafilococciche nel latte e nei prodotti a base di latte.
-Deve essere eseguita un’analisi parallela per Enterobatteriaceae e Cronobacter spp. (Enterobacter sakazakii), a meno che non sia stata riscontrata una correlazione tra questi microrganismi a livello delle singole aziende. Se in un’unità campionaria di un’azienda sono rilevate Enterobatteriaceae, la partita deve essere
-sottoposta anche all’analisi per Cronobacter spp. (Enterobacter sakazakii). Il responsabile deve dimostrare, con soddisfazione dell’autorità d’esecuzione competente, che c’è una tale relazione tra Enterobatteriaceae e Cronobacter spp. (Enterobacter sakazakii).
+Deve essere eseguita unʼanalisi parallela per Enterobatteriaceae e Cronobacter spp. (Enterobacter sakazakii), a meno che non sia stata riscontrata una correlazione tra questi microrganismi a livello delle singole aziende. Se in unʼunità campionaria di unʼazienda sono rilevate Enterobatteriaceae, la partita deve essere
+sottoposta anche allʼanalisi per Cronobacter spp. (Enterobacter sakazakii). Il responsabile deve dimostrare, con soddisfazione dellʼautorità dʼesecuzione competente, che cʼè una tale relazione tra Enterobatteriaceae e Cronobacter spp. (Enterobacter sakazakii).
 
 817.024.1
 
@@ -2939,10 +2945,10 @@ c
 m
 
 1.25 Molluschi bivalvi vivi ed
-E. coli28
+E. coli29
 echinodermi, tunicati e gasteropodi vivi
 
-529
+530
 
 1
 
@@ -2960,21 +2966,21 @@ vare
 
 1.26 Prodotti della pesca ottenuti Istamina
 da specie ittiche associate
-con un elevato tenore di istidina30
+con un elevato tenore di istidina31
 
-931
+932
 
 2
 
 100
 mg/kg
 
-28
 29
 30
 31
-
 32
+
+33
 
 42
 
@@ -2983,7 +2989,7 @@ M
 200
 mg/kg
 
-HPLC32
+HPLC33
 
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
@@ -2991,8 +2997,8 @@ durante il loro periodo di conservabilità
 E. coli è qui utilizzato come indicatore di contaminazione fecale.
 Ogni unità di campionamento comprende un numero minimo di singoli animali secondo la norma EN ISO 6887-3.
 Soprattutto specie ittiche delle famiglie: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae e Scombraesosidae.
-Singoli campioni possono essere prelevati nel commercio al dettaglio. In questo caso non vale la supposizione, prevista dall’articolo 5 dell’ordinanza del …
-concernente l’esecuzione della legislazione sulle derrate alimentari (RS…), secondo la quale l’intera partita va considerata non sicura, a meno che il risultato sia
+Singoli campioni possono essere prelevati nel commercio al dettaglio. In questo caso non vale la supposizione, prevista dallʼarticolo 5 dellʼordinanza del …
+concernente lʼesecuzione della legislazione sulle derrate alimentari (RS…), secondo la quale lʼintera partita va considerata non sicura, a meno che il risultato sia
 superiore a M.
 Letteratura: 1. Malle P., Valle M., Bouquelet S. Assay of biogenic amines involved in fish decomposition. J. AOAC Internat. 1996, 79, 43–49. 2. Duflos
 G., Dervin C., Malle P., Bouquelet S. Relevance of matrix effect in determination of biogenic amines in plaice (Pleuronectes platessa) and whiting (Merlangus
@@ -3025,9 +3031,9 @@ i prodotti della categoria
 alimentare 1.27a, sottoposti
 a un trattamento di maturazione enzimatica in salamoia
 e ottenuti da specie ittiche
-associate con un elevato tenore di istidina33
+associate con un elevato tenore di istidina34
 
-934
+935
 
 2
 
@@ -3044,15 +3050,15 @@ prodotti della pesca
 
 0
 
-500 mg/kg36
+500 mg/kg37
 
-33
 34
-
 35
 
 36
+
 37
+38
 
 43
 
@@ -3063,19 +3069,19 @@ di riferimento
 
 Fase di applicazione del criterio
 
-HPLC35
+HPLC36
 
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
 
-HPLC37
+HPLC38
 
 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
 
 Soprattutto specie ittiche delle famiglie: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae e Scombraesosidae.
-Singoli campioni possono essere prelevati nel commercio al dettaglio. In questo caso non vale la supposizione, prevista dall’articolo 5 dell’ordinanza del …
-concernente l’esecuzione della legislazione sulle derrate alimentari (RS…), secondo la quale l’intera partita va considerata non sicura, a meno che il risultato sia
+Singoli campioni possono essere prelevati nel commercio al dettaglio. In questo caso non vale la supposizione, prevista dallʼarticolo 5 dellʼordinanza del …
+concernente lʼesecuzione della legislazione sulle derrate alimentari (RS…), secondo la quale lʼintera partita va considerata non sicura, a meno che il risultato sia
 superiore a M.
 Letteratura: 1. Malle P., Valle M., Bouquelet S. Assay of biogenic amines involved in fish decomposition. J. AOAC Internat. 1996, 79, 43–49. 2. Duflos
 G., Dervin C., Malle P., Bouquelet S. Relevance of matrix effect in determination of biogenic amines in plaice (Pleuronectes platessa) and whiting (Merlangus
@@ -3097,7 +3103,7 @@ metaboliti
 Piano di
 campionatura
 
-Limiti38
+Limiti39
 
 n
 
@@ -3105,9 +3111,9 @@ c
 
 m
 
-1.28 Carne fresca di pollame40
+1.28 Carne fresca di pollame41
 
-Salmonella typhimurium41
+Salmonella typhimurium42
 Salmonella enteritidis
 
 5
@@ -3122,7 +3128,7 @@ EN/ISO 6579
 Kaufmann-Le Minor
 (per la sierotipizzazione)
 
-1.29 Germogli42 43 44
+1.29 Germogli43 44 45
 
 E. coli produttori di tossine 5
 Shiga (STEC) O157, O26,
@@ -3135,18 +3141,18 @@ Assente in 25 g
 CEN/ISO TS 13136 Prodotti immessi sul mercato
 durante il loro periodo di conservabilità
 
-38
 39
 40
 41
 42
 43
 44
+45
 
 44
 
 Metodo di analisi
-di riferimento39
+di riferimento40
 
 Fase di applicazione del criterio
 
@@ -3169,7 +3175,7 @@ O del DFI sui requisiti igienici
 
 Interpretazione dei risultati delle analisi concernenti le categorie alimentari
 I valori limite indicati si riferiscono a ogni unità campionaria sottoposta ad analisi.
-I risultati delle prove dimostrano la qualità microbiologica della partita esaminata45.
+I risultati delle prove dimostrano la qualità microbiologica della partita esaminata46.
 L. monocytogenes in derrate alimentari pronte al consumo destinate ai lattanti e a fini medici speciali:
 –
 
@@ -3201,7 +3207,7 @@ insoddisfacente, se uno dei valori è superiore al valore limite.
 
 E. coli in molluschi bivalvi, echinodermi, tunicati e gasteropodi vivi:
 
-45
+46
 
 45
 
@@ -3215,7 +3221,7 @@ valori osservati è superiore a 230 NPP/100 g di polpa e liquido intervalvare, m
 insoddisfacente, se uno dei cinque valori osservati è superiore a 700 NPP/100 g di polpa e liquido intervalvare o se almeno due dei cinque
 valori osservati sono superiori a 230 NPP/100 g di polpa e liquido intervalvare.
 
-I risultati delle analisi possono essere utilizzati anche per dimostrare l’efficacia della procedura basata sui principi HACCP o della corretta igiene del processo.
+I risultati delle analisi possono essere utilizzati anche per dimostrare lʼefficacia della procedura basata sui principi HACCP o della corretta igiene del processo.
 
 Derrate alimentari e oggetti d’uso
 
@@ -3282,31 +3288,32 @@ Categoria alimentare
 
 Microorganismi
 
+Piano di
+campionatura
+n
+
 2.1.1 Carcasse di bovini, ovini, Germi aerobi
+caprini ed equini49
 mesofili
-caprini ed equini48
 
 Enterobacteriaceae
 
-46
 47
 48
+49
 
 47
 
+c
+
+Limiti47
+
 Metodo di analisi Fase di applicazione
+di riferimento48
 del criterio
-di riferimento47
 
 Misure in caso di risultati
 insoddisfacenti
-
-Piano di
-campionatura
-
-Limiti46
-
-n
 
 m
 
@@ -3350,8 +3357,6 @@ Miglioramento delle condizioni
 igieniche durante la macellazione e revisione dei controlli del
 processo
 
-c
-
 Per i numeri 2.1.3–2.1.5: m = M
 Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
 normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
@@ -3373,7 +3378,7 @@ m
 
 M
 
-2.1.2 Carcasse di suini49
+2.1.2 Carcasse di suini50
 
 Germi aerobi
 mesofili
@@ -3434,7 +3439,7 @@ insoddisfacenti
 2.1.3 Carcasse di bovini, ovini, Salmonella
 caprini ed equini
 
-5050
+50
 
 251
 
@@ -3450,9 +3455,9 @@ animali
 
 2.1.4 Carcasse di suini
 
-5052
+50
 
-353
+352
 
 Assente nell’area esami- EN/ISO 6579 Carcasse dopo la
 nata per carcassa
@@ -3464,11 +3469,9 @@ igieniche durante la macellazione e revisione dei controlli del
 processo, dell’origine degli
 animali e delle misure di biosicurezza nelle aziende di origine
 
-49
 50
 51
 52
-53
 
 48
 
@@ -3476,9 +3479,7 @@ Salmonella
 
 I valori limite (m e M) si applicano unicamente ai campioni prelevati con metodo distruttivo. Il log medio giornaliero è determinato prendendo un valore log di
 ciascun risultato delle singole analisi e calcolandone la media.
-I campioni devono essere prelevati in conformità all’ «Istruzione relativa all’applicazione di controlli microbiologici nel quadro dell’autocontrollo dei macelli».
 Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
-I campioni devono essere prelevati in conformità all’ «Istruzione relativa all’applicazione di controlli microbiologici nel quadro dell’autocontrollo dei macelli».
 Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
 
 817.024.1
@@ -3492,35 +3493,9 @@ Microorganismi
 Piano di
 campionatura
 
-2.1.5 Carcasse di polli
-da ingrasso e tacchini
+Categoria alimentare
 
-Salmonella spp.54 5055
-
-2.1.6 Carcasse di polli
-da ingrasso
-
-Campylobacter
-
-2.1.7 Carne macinata
-
-Germi aerobi
-mesofili58
-
-n
-
-54
-55
-56
-57
-
-58
-
-49
-
-5
-
-Limiti
+Microorganismi
 
 Metodo di analisi Fase di applicazione
 di riferimento
@@ -3529,9 +3504,19 @@ del criterio
 Misure in caso di risultati
 insoddisfacenti
 
-c
+Limiti53
 
-m
+Metodo di analisi Fase di applicazione
+di riferimento54
+del criterio
+
+Misure in caso di risultati
+insoddisfacenti
+
+2.1.5 Carcasse di polli
+da ingrasso e tacchini
+
+Salmonella spp.55 50
 
 556
 
@@ -3540,7 +3525,7 @@ campione aggregato di
 pelle del collo
 
 EN/ISO 6579 Carcasse dopo il
-(per la rileva- raffreddamento
+(per la rileva- affreddamento
 zione)
 
 Miglioramento delle condizioni
@@ -3548,11 +3533,17 @@ igieniche durante la macellazione e revisione dei controlli del
 processo, dell’origine degli
 animali e delle misure di biosicurezza nelle aziende di origine
 
-1,5 log
-UFC/g57
+2.1.6 Carcasse di polli
+da ingrasso
 
-2,5 log
-UFC/g
+Campylobacter
+spp.
+
+50
+
+2057
+
+1000 UFC/g
 
 ISO 10272-2
 
@@ -3565,10 +3556,16 @@ germi, revisione dei controlli del
 processo, dell’origine degli
 animali e delle misure di biosicurezza nelle aziende di origine
 
-5 × 105
-UFC/g
+2.1.7 Carne macinata
 
-5 × 106
+Germi aerobi
+mesofili58
+
+5
+
+2
+
+5 × 105
 UFC/g
 
 ISO 4833-1
@@ -3579,17 +3576,38 @@ di fabbricazione
 Miglioramento delle condizioni
 igieniche durante la fabbricazione e della scelta e/o dell’origine delle materie prime
 
-2
+n
+
+53
+54
+55
+56
+57
+58
+
+49
+
+c
+
+Piano di
+campiona
+tura
+
+Limiti
+m
 
 M
 
+5 × 106
+UFC/g
+
+Per i numeri 2.1.3–2.1.5: m = M
+Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
+normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 Qualora venga rilevata Salmonella spp., vengono poi sierotipizzati gli isolati Salmonella typhimurium e Salmonella enteritidis al fine di verificare se soddisfano
-il criterio microbiologico di cui alla parte 1 numero 1.26.
-I campioni devono essere prelevati in conformità all’ «Istruzione relativa all’applicazione di controlli microbiologici nel quadro dell’autocontrollo dei macelli».
+il criterio microbiologico di cui alla parte 1 numero 1.28.
 Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
-In ogni sessione di campionamento devono essere prelevate almeno 15 carcasse (tre da ogni allevamento) dopo il raffreddamento. Da ciascuna carcassa devono
-essere prelevati campioni di pelle di collo e di pelle di petto del peso di circa 10 g ciascuno. In ogni occasione i campioni di pelle di collo e di petto prelevati da
-tre carcasse devono essere aggregati, in modo da formare 5 campioni finali di 30 g.
+A partire dall'1.1.2020: c = 15, a partire dall'1.1.2025: c = 10
 Questo criterio non si applica alla carne macinata prodotta al dettaglio quando la conservabilità del prodotto è inferiore a 24 ore.
 
 817.024.1
@@ -3739,18 +3757,14 @@ soddisfacente, se la presenza di Salmonella si rileva in un numero massimo c/n d
 insoddisfacente, se la presenza di Salmonella si rileva in un numero di campioni superiore a c/n.
 
 Dopo ogni sessione di campionamento, si valutano i risultati degli ultimi 10 campionamenti per ottenere il numero n di campioni.
-Campylobacter nelle carcasse di polli da ingrasso:
+Campylobacter spp nelle carcasse di polli da ingrasso:
 –
 
-soddisfacente, se il log medio giornaliero è pari o inferiore a m;
-
-–
-
-accettabile, se il log medio giornaliero è compreso tra m e M;
+soddisfacente, se un massimo di valori c/n è inferiore a m;
 
 –
 
-insoddisfacente, se il log medio giornaliero è superiore a M.
+insoddisfacente, se più valori c/n sono inferiori a m.
 
 Calcolo del log medio giornaliero:
 i risultati delle singole serie di campioni sono indicati come numero di UFC/g di campioni. Per ognuno di questi valori deve essere calcolato il
@@ -3786,8 +3800,6 @@ O del DFI sui requisiti igienici
 2.2 Latte e prodotti a base di latte
 Categoria alimentare
 
-Microorganismi
-
 Piano di
 campionatura
 
@@ -3822,6 +3834,8 @@ a trattamento termico
 
 53
 
+Microorganismi
+
 5
 
 Metodo di analisi
@@ -3850,8 +3864,8 @@ di E. coli
 Per i numeri 2.2.1, 2.2.8, 2.2.10 e 2.2.11: m = M
 Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
 normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nell’industria alimentare.
-E. coli è qui utilizzato come indicatore del livello d’igiene.
+Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nellʼindustria alimentare.
+E. coli è qui utilizzato come indicatore del livello dʼigiene.
 
 817.024.1
 
@@ -3928,9 +3942,9 @@ deve essere sottoposta alle analisi sulle enterotossine stafilococciche
 
 In genere, per i formaggi a pasta molle e semidura durante la fase del processo «formaggio prima del bagno in salamoia», per i formaggi a pasta dura ed extradura durante la fase «inizio cottura» (estrarre soltanto i grani di formaggio).
 Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta
-un rischio di contaminazione con l’enterotossina stafilococcica.
+un rischio di contaminazione con lʼenterotossina stafilococcica.
 Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta
-un rischio di contaminazione con l’enterotossina stafilococcica.
+un rischio di contaminazione con lʼenterotossina stafilococcica.
 
 817.024.1
 
@@ -4021,9 +4035,9 @@ Fine del processo Controllo dell’efficacia del
 di fabbricazione trattamento termico e prevenzione della ricontaminazione
 
 Questo criterio non si applica se il responsabile è in grado di dimostrare, con soddisfazione della competente autorità di esecuzione, che il prodotto non presenta
-un rischio di contaminazione con l’enterotossina stafilococcica.
-E. coli è qui utilizzato come indicatore del livello d’igiene.
-Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nell’industria alimentare.
+un rischio di contaminazione con lʼenterotossina stafilococcica.
+E. coli è qui utilizzato come indicatore del livello dʼigiene.
+Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nellʼindustria alimentare.
 
 817.024.1
 
@@ -4106,9 +4120,9 @@ Misure in caso di risultati
 insoddisfacenti
 
 Soltanto i gelati contenenti ingredienti a base di latte.
-Deve essere eseguita un’analisi parallela per Enterobatteriaceae e Cronobacter spp. (E. sakazakii), a meno che non sia stata riscontrata una correlazione tra
-questi microrganismi a livello delle singole aziende. Se in un’unità campionaria di un’azienda sono rilevate Enterobatteriaceae, la partita deve essere sottoposta
-anche all’analisi per Cronobacter spp. (E. sakazakii). La persona responsabile deve dimostrare, con soddisfazione dell’autorità esecutiva competente, che tra
+Deve essere eseguita unʼanalisi parallela per Enterobatteriaceae e Cronobacter spp. (E. sakazakii), a meno che non sia stata riscontrata una correlazione tra
+questi microrganismi a livello delle singole aziende. Se in unʼunità campionaria di unʼazienda sono rilevate Enterobatteriaceae, la partita deve essere sottoposta
+anche allʼanalisi per Cronobacter spp. (E. sakazakii). La persona responsabile deve dimostrare, con soddisfazione dellʼautorità esecutiva competente, che tra
 Enterobatteriaceae e Cronobacter spp. (E. sakazakii) esiste una tale relazione.
 
 817.024.1
@@ -4300,16 +4314,16 @@ Derrate alimentari e oggetti d’uso
 2.4 Prodotti della pesca
 Categoria alimentare
 
-Microorganismi
-
 2.4.1 Prodotti a base
 di crostacei e molluschi
 cotti e sgusciati
 
-E. coli
+Microorganismi
 
-Stafilococchi
-coagulasi-positivi
+Piano di
+campionatura
+
+Limiti
 
 Metodo di analisi
 di riferimento76
@@ -4320,11 +4334,6 @@ del criterio
 Misure in caso di risultati
 insoddisfacenti
 
-Piano di
-campionatura
-
-Limiti
-
 n
 
 c
@@ -4333,6 +4342,8 @@ m
 
 M
 
+E. coli
+
 5
 
 2
@@ -4340,6 +4351,9 @@ M
 1 NPP/g
 
 10 NPP/g
+
+Stafilococchi
+coagulasi-positivi
 
 5
 
@@ -4489,37 +4503,44 @@ Prodotti fabbricati, trasformati o preparati da aziende di commercio al dettagli
 3.2 Gruppi di prodotti
 Prodotto
 
-1 Panna montata
-2
-3
-4
-5
+3.2.1
+
+Panna montata
+
+3.2.2
+
+Articoli di pasticceria
+
+3.2.3
+
+Bevande consegnate aperte da distributori
+automatici
+Derrate alimentari pronte al consumo allo stato
+naturale e derrate alimentari crude preparate
+per il consumo
+Derrate alimentari pronte al consumo trattate
+termicamente, fredde o riscaldate
+
+3.2.4
+3.2.5
 
 62
 
 Criteri d’analisi
 
-Germi aerobi, mesofili
-Escherichia coli
-Stafilococchi coagulasi-positivi
-Articoli di pasticceria
-Germi aerobi, mesofili
-Escherichia coli
-Stafilococchi coagulasi-positivi
-Bevande consegnate aperte da distributori automatici Germi aerobi, mesofili
-Bacillus cereus
-Derrate alimentari pronte al consumo allo stato
-Escherichia coli
-naturale e derrate alimentari crude preparate per il
-Stafilococchi coagulasi-positivi
-consumo
-Derrate alimentari pronte al consumo trattate termi- Germi aerobi, mesofili
-Enterobacteriaceae
-camente, fredde o riscaldate
-Stafilococchi coagulasi-positivi
-Bacillus cereus
+Valore di riferimento
+UFC
 
-Valore di riferimento UFC
+Germi aerobi, mesofili
+Escherichia coli
+Stafilococchi coagulasi-positivi
+Germi aerobi, mesofili
+Escherichia coli
+Stafilococchi coagulasi-positivi
+Germi aerobi, mesofili
+Bacillus cereus
+Escherichia coli
+Stafilococchi coagulasi-positivi
 
 10 000 000/g
 10/g
@@ -4531,6 +4552,12 @@ Valore di riferimento UFC
 10 000/g
 100/g
 100/g
+
+Germi aerobi, mesofili
+Enterobacteriaceae
+Stafilococchi coagulasi-positivi
+Bacillus cereus
+
 1 000 000/g
 100/g
 100/g
@@ -4538,9 +4565,9 @@ Valore di riferimento UFC
 
 Osservazioni
 
-Per i prodotti con ingredienti fermentati
-non è possibile applicare il valore relativo
-ai germi aerobi mesofili.
+Per i prodotti con ingredienti fermentati non è
+possibile applicare il valore relativo ai germi
+aerobi mesofili.
 
 Ai prodotti con ingredienti fermentati non
 può essere applicato il valore relativo ai
@@ -4552,39 +4579,48 @@ O del DFI sui requisiti igienici
 
 Prodotto
 
-6 Prodotti pronti al consumo non appartenenti alle
-categorie A4 e A5 (prodotti miscelati)
+3.2.6
+
+Prodotti pronti al consumo non appartenenti
+alle categorie 3.2.4 o 3.2.5 (prodotti miscelati)
+
+3.2.7
+
+Derrate alimentari pronte al consumo, escluse
+quelle fatte maturare con muffe specifiche
+Prodotti a base di carne (salsicce scottate
+e prodotti salmistrati cotti) cotti, interi
+
+3.2.8
+3.2.9
+3.2.10
+
+63
+
+Prodotti a base di carne (salsicce scottate
+e prodotti salmistrati cotti) cotti, tagliati o
+in porzioni
+Prodotti a base di carne (salsicce scottate
+e prodotti salmistrati cotti) cotti, pastorizzati
+nell’imballaggio
 
 Criteri d’analisi
+
+Valore di riferimento
+UFC
+
+Osservazioni
 
 Germi aerobi, mesofili
 Escherichia coli
 Stafilococchi coagulasi-positivi
-7 Derrate alimentari pronte al consumo, escluse quelle muffe specifiche
-fatte maturare con muffe specifiche
-8 Prodotti a base di carne (salsicce scottate e prodotti Germi aerobi, mesofili
-Enterobacteriaceae
-salmistrati cotti) cotti, interi
-Stafilococchi coagulasi-positivi
-9 Prodotti a base di carne (salsicce scottate e prodotti Germi aerobi, mesofili
-Enterobacteriaceae
-salmistrati cotti) cotti, tagliati o in porzioni
-Stafilococchi coagulasi-positivi
-10 Prodotti a base di carne (salsicce scottate e prodotti Germi aerobi, mesofili
-salmistrati cotti) cotti, pastorizzati nell’imballaggio Enterobacteriaceae
-Stafilococchi coagulasi-positivi
-
-63
-
-Valore di riferimento UFC
-
-Osservazioni
+Muffe specifiche
 
 10 000 000/g
 100/g
 100/g
-Non visibile a occhio
-nudo
+Non visibile a
+occhio nudo
 5 000 000/g
 100/g
 100/g
@@ -4598,6 +4634,16 @@ nudo
 Ai prodotti con ingredienti fermentati non
 può essere applicato il valore relativo ai
 germi aerobi mesofili.
+
+Germi aerobi, mesofili
+Enterobacteriaceae
+Stafilococchi coagulasi-positivi
+Germi aerobi, mesofili
+Enterobacteriaceae
+Stafilococchi coagulasi-positivi
+Germi aerobi, mesofili
+Enterobacteriaceae
+Stafilococchi coagulasi-positivi
 
 817.024.1
 
