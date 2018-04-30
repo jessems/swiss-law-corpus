@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.2"
 title: "Gesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.2/versions/2235/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.2/versions/2426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19385"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les guides de montagne et les organisateurs d'autres activités à ri
 
 (LGAR)
 
-du 11.10.2007 (état 01.01.2014)
+du 11.10.2007 (état 01.05.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -183,6 +183,8 @@ ordonne:
 - a) donne des indications incomplètes, inexactes ou fallacieuses pour obtenir une autorisation;
 - b) exerce sans autorisation l'activité de guide de montagne ou de professeur de sports de neige ou propose une activité visée à l'article 2 alinéa 2.
 
+<sup>1<sup>bis</sup></sup> Est également puni d'une amende de 10'000 francs au plus quiconque, intentionnellement, ne respecte plus les exigences d'octroi d'une autorisation d'exercer ou d'exploiter relevant du droit cantonal, lors de l'exercice d'une activité ou de l'exploitation d'une entreprise soumise à la présente loi. \*
+
 <sup>2</sup> Quiconque agit par négligence est puni d'une amende de 5'000 francs au plus.
 
 <sup>3</sup> Les peines sont prononcées par l'autorité cantonale compétente.
@@ -265,6 +267,7 @@ RCV RO/AGS 2008 f 15, 420 | d 15, 429
 | 12.09.2013 | 01.01.2014 | Art. 17 | révisé totalement | BO/Abl. 42/2013, 49/2013 |
 | 12.09.2013 | 01.01.2014 | Titre T1 | introduit | BO/Abl. 42/2013, 49/2013 |
 | 12.09.2013 | 01.01.2014 | Art. T1-1 | introduit | BO/Abl. 42/2013, 49/2013 |
+| 17.11.2017 | 01.05.2018 | Art. 17 al. 1<sup>bis</sup> | introduit | BO/Abl. 49/2017, 16/2018 |
 
 # Tableau des modifications par disposition
 
@@ -288,5 +291,6 @@ RCV RO/AGS 2008 f 15, 420 | d 15, 429
 | Art. 12 | 12.09.2013 | 01.01.2014 | révisé totalement | BO/Abl. 42/2013, 49/2013 |
 | Art. 15 | 12.09.2013 | 01.01.2014 | révisé totalement | BO/Abl. 42/2013, 49/2013 |
 | Art. 17 | 12.09.2013 | 01.01.2014 | révisé totalement | BO/Abl. 42/2013, 49/2013 |
+| Art. 17 al. 1<sup>bis</sup> | 17.11.2017 | 01.05.2018 | introduit | BO/Abl. 49/2017, 16/2018 |
 | Titre T1 | 12.09.2013 | 01.01.2014 | introduit | BO/Abl. 42/2013, 49/2013 |
 | Art. T1-1 | 12.09.2013 | 01.01.2014 | introduit | BO/Abl. 42/2013, 49/2013 |
