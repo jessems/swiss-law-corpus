@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.11"
 title: "Gesetz über Jagd und Wildtierschutz"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/100445/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/100450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19596"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über Jagd und Wildtierschutz (JWG)
-vom 25.03.2002 (Stand 01.06.2011)
+vom 25.03.2002 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 31 und 52 der Kantonsverfassung 1), gestützt auf Artikel 25 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz
@@ -218,49 +218,46 @@ Art. 11
 Regalabgaben sowie Gebühren für Spezialbewilligungen und Abschüsse
 1
 Für die Jagdbewilligungen werden folgende Regalabgaben erhoben:
-a
-b
-c
-d
-e
-f
-g
-h
-i
+a*
+b*
+c*
+d*
+e*
+f*
+g*
+h*
+i*
 k*
 
 Basispatent:
-CHF 250
+CHF 263
 Basispatent in Verbindung mit anderem Patent:
-CHF 100
+CHF 105
 Patent A bei einem freigegebenen Tier:
-CHF 200
+CHF 210
 Patent B bei einem freigegebenen Tier:
-CHF 200
+CHF 210
 Patent A bei zwei freigegebenen Tieren:
-CHF 400
+CHF 420
 Patent B bei zwei freigegebenen Tieren:
-CHF 400
+CHF 420
 Patent C, D oder E:
-CHF 400
+CHF 420
 Patent C, D oder E in Verbindung mit weiteren Patenten ausser dem Basispatent:
-CHF 50
+CHF 53
 Zusatzpatent zu Patent A:
-CHF 200
+CHF 210
 Zusatzpatent zu Patent B:
-CHF 160
+CHF 210
 
 5
 
 922.11
 
-l
-
-Gästekarte:
-CHF 40
-Die Gebühren für Spezialbewilligungen betragen 50 bis 200 Franken.
-
+l * Gästekarte:
+CHF 42
 2
+Die Gebühren für Spezialbewilligungen betragen 50 bis 200 Franken.
 3
 
 Für Wildtiere, die mit einer Spezialbewilligung abgeschossen worden sind,
@@ -670,22 +667,77 @@ Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
 Beschluss
 25.03.2002
 13.04.2011
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.01.2003
 01.06.2011
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 
 Element
 Erlass
 Art. 11 Abs. 1, k
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, b
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, d
+Art. 11 Abs. 1, e
+Art. 11 Abs. 1, f
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 11 Abs. 1, i
+Art. 11 Abs. 1, k
+Art. 11 Abs. 1, l
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 02-68
 11-41
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
 
 922.11
 
@@ -694,20 +746,75 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, b
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, d
+Art. 11 Abs. 1, e
+Art. 11 Abs. 1, f
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 11 Abs. 1, i
 Art. 11 Abs. 1, k
+Art. 11 Abs. 1, k
+Art. 11 Abs. 1, l
 
 Beschluss
 25.03.2002
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
 13.04.2011
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.01.2003
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 01.06.2011
+01.05.2018
+01.05.2018
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 02-68
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
+17-066
 11-41
+17-066
+17-066
