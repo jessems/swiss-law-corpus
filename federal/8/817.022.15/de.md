@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Kontaminanten (Kontaminantenverordnung, VHK)"
 short: "VHK"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.15
 
 (Kontaminantenverordnung, VHK)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absatz 4 Buchstabe e und 95 Absatz 3 der Lebensmittelund Gebrauchsgegenständeverordnung vom 16. Dezember 20161 (LGV),
@@ -233,13 +233,25 @@ Lebensmittel und Gebrauchsgegenstände
 
 Sie dürfen noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten
 abgegeben werden.
+Art. 8a3
+
+Übergangsbestimmung zur Änderung vom 12. März 2018
+
+Lebensmittel, die der Änderung vom 12. März 2018 nicht genügen, dürfen noch bis
+zum 30. April 2019 nach bisherigem Recht eingeführt und hergestellt und noch bis
+zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
+3
+
 4
+
+Eingefügt durch Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1539).
 
 817.022.15
 
@@ -250,13 +262,14 @@ Anhang 1
 
 Höchstgehalte für Nitrat in Lebensmitteln
 Teil A: Erläuterungen
+
 1
 2
 3
 
 Die Höchstgehalte gelten für den essbaren Teil der Lebensmittel, soweit nichts anderes bestimmt ist.
 Wenn keine Angaben über die Art des Anbaus von Salat vorhanden sind, gilt der strengeren Wert für Nitrat.
-Die aufgeführten Lebensmittel beziehen sich auf die in Anhang 1 der Verordnung des EDI vom 16. Dezember 20163 über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft definieren Erzeugnissen.
+Die aufgeführten Lebensmittel beziehen sich auf die in Anhang 1 der Verordnung des EDI vom 16. Dezember 20164 über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft definieren Erzeugnissen.
 
 Teil B: Tabelle
 1
@@ -299,10 +312,12 @@ frisch; ausgenommen Eisbergsalat; Ernte vom 1. April bis 30. September;
 unter Glas/Folie angebaut
 frisch; ausgenommen Eisbergsalat; Ernte vom 1. Oktober bis 31. März;
 im Freiland angebaut
+frisch; ausgenommen Eisbergsalat; Ernte vom 1. April bis 30. September;
+im Freiland angebaut
 
 "
 
-3
+4
 
 5
 
@@ -319,6 +334,12 @@ im Freiland angebaut
 "
 
 4000
+
+"
+
+"
+
+3000
 
 SR 817.021.23
 
@@ -343,22 +364,6 @@ Höchstgehalt
 
 Bemerkungen
 
-frisch; ausgenommen Eisbergsalat; Ernte vom 1. April bis 30. September;
-im Freiland angebaut
-Ernte vom 1. Oktober bis 31. März
-Ernte vom 1. April bis 30. September
-frisch; ausgenommen Spinat, der zur Verarbeitung bestimmt ist und lose direkt
-vom Feld zum Verarbeitungsbetrieb befördert wird
-haltbar gemacht, tiefgefroren oder gefroren
-
-6
-
-"
-
-"
-
-3000
-
 "
 "
 "
@@ -377,10 +382,19 @@ Spinat
 
 2000
 
-Kontaminantenverordnung
+Ernte vom 1. Oktober bis 31. März
+Ernte vom 1. April bis 30. September
+frisch; ausgenommen Spinat, der zur Verarbeitung bestimmt ist und lose direkt
+vom Feld zum Verarbeitungsbetrieb befördert wird
+haltbar gemacht, tiefgefroren oder gefroren
+
+6
 
 817.022.15
-Anhang 2
+
+Kontaminantenverordnung
+
+Anhang 25
 (Art. 2 Abs. 3 Bst. b, 4 Abs. 4, 5 Abs. 1, 2 und 4 sowie 7 Abs. 1)
 
 Höchstgehalte für Mykotoxine in Lebensmitteln
@@ -395,17 +409,19 @@ Teil A: Erläuterungen
 
 8
 
+5
+
 7
 
 Die Höchstgehalte gelten für den essbaren Teil der Lebensmittel, soweit nichts anderes bestimmt ist.
-Die Höchstgehalte für Aflatoxine beziehen sich auf den essbaren Teil der Erdnüsse und Schalenfrüchte. Wenn Erdnüsse und Schalenfrüchte «in der Schale»
+Die Höchstgehalte für Aflatoxine beziehen sich auf den essbaren Teil der Erdnüsse und Hartschalenobst. Wenn Erdnüsse und Hartschalenobst «in der Schale»
 analysiert werden, wird bei der Berechnung des Aflatoxingehalts angenommen, dass die gesamte Kontamination den essbaren Teil betrifft; diese Annahme gilt
 nicht für Paranüsse.
-Wenn Folge- oder Verarbeitungserzeugnisse ausschliesslich oder fast ausschliesslich aus den jeweiligen Schalenfrüchten hergestellt werden, gelten die für die
-Schalenfrüchte festgelegten Aflatoxin-Höchstgehalte auch für die Folge- oder Verarbeitungserzeugnisse. In allen anderen Fällen gilt für die Folge- oder Verarbeitungserzeugnisse Artikel 4 Absätze 1–3.
-Bei Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder beziehen sich die Höchstgehalte auf das genussfertige Erzeugnis (als solches vermarktet
-oder in der vom Hersteller angegebenen Zubereitung).
-Bei Säuglingsanfangsnahrung und Folgenahrung, einschliesslich bei Säuglingsmilchnahrung und Folgemilch, beziehen sich die Höchstgehalte auf die Trockenmasse.
+Wenn Folge- oder Verarbeitungserzeugnisse ausschliesslich oder fast ausschliesslich aus dem jeweiligen Hartschalenobstn hergestellt werden, gelten die für das
+Hartschalenobst festgelegten Aflatoxin-Höchstgehalte auch für die Folge- oder Verarbeitungserzeugnisse. In allen anderen Fällen gilt für die Folge- oder Verarbeitungserzeugnisse Artikel 4 Absätze 1–3.
+Bei Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder beziehen sich die Höchstgehalte auf die Trockenmasse.
+Bei Säuglingsanfangsnahrung und Folgenahrung, einschliesslich bei Säuglingsmilchnahrung und Folgemilch, sowie bei Beikost für Säuglinge und Kleinkinder,
+ausser Getreidebeikost, beziehen sich die Höchstgehalte auf das genussfertige Erzeugnis (als solches vermarktet oder in der vom Hersteller angegebenen Zubereitung).
 Bei diätetischen Lebensmitteln für besondere medizinische Zwecke, die eigens für Säuglinge bestimmt sind, beziehen sich die Höchstgehalte im Falle von Milch
 und Milcherzeugnissen auf genussfertige Erzeugnisse (als solche vermarktet oder in der vom Hersteller angegebenen Zubereitung) und im Falle von anderen Erzeugnissen als Milch und Milcherzeugnisse auf die Trockenmasse.
 Die für unverarbeitetes Getreide festgelegten Höchstgehalte gelten für unverarbeitetes Getreide, das zur ersten Verarbeitungsstufe in Verkehr gebracht wird.
@@ -413,21 +429,23 @@ Die für unverarbeitetes Getreide festgelegten Höchstgehalte gelten für unvera
 und zur Trocknung gelten nicht als «erste Verarbeitungsstufe», sofern das Getreidekorn selbst nicht physikalisch behandelt wird und das ganze Korn nach der
 Reinigung und Sortierung intakt bleibt. Bei integrierten Erzeugungs- und Verarbeitungssystemen gelten die Höchstgehalte für unverarbeitetes Getreide, sofern
 es für die erste Verarbeitungsstufe bestimmt ist.
-Erdnüsse, andere Ölsaaten, Schalenfrüchte, Trockenfrüchte, Reis und Mais, bei denen die festgelegten Höchstgehalte für die Erzeugnisse, die zum unmittelbaren
+Erdnüsse, andere Ölsaaten, Hartschalenobst, Trockenobst, Reis und Mais, bei denen die festgelegten Höchstgehalte für die Erzeugnisse, die zum unmittelbaren
 Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt sind, für Aflatoxine nicht eingehalten werden, dürfen in Verkehr gebracht werden, sofern sie:
 1 nicht für den unmittelbaren menschlichen Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt sind;
-2 den festgelegten Höchstgehalten für Erzeugnisse, die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen
-physikalischen Behandlung unterzogen werden sollen, genügen;
+
+Bereinigt gemäss Ziff. II und III der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1539).
 
 817.022.15
 
 Lebensmittel und Gebrauchsgegenstände
 
-3
+2
 
 9
 
-einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden und nach dieser Behandlung die festgelegten Höchstgehalte für die Erzeugnisse, die zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt sind, nicht überschreiten, wobei diese Behandlung keine
+den festgelegten Höchstgehalten für Erzeugnisse, die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen
+physikalischen Behandlung unterzogen werden sollen, genügen;
+3 einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden und nach dieser Behandlung die festgelegten Höchstgehalte für die Erzeugnisse, die zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt sind, nicht überschreiten, wobei diese Behandlung keine
 sonstigen schädlichen Rückstände verursachen darf;
 4 eine Kennzeichnung aufweisen, die den Verwendungszweck eindeutig angibt, und mit dem folgenden Hinweis versehen sind: «Das Erzeugnis muss vor seinem Verzehr oder vor seiner Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung zur Reduzierung der Aflatoxinkontamination unterzogen werden.» Dieser Hinweis muss auf dem Etikett jeder einzelnen Verpackungseinheit, wie Beutel oder Kiste, und im Originalbegleitdokument enthalten sein. Der Code der Sendung / Herstellungscharge muss dauerhaft auf jeder einzelnen Verpackungseinheit, wie Beutel oder
 Kiste, der Sendung und auf dem Originalbegleitdokument angebracht werden.
@@ -550,7 +568,7 @@ Reis
 
 "
 
-Schalenfrüchte
+Hartschalenobst
 
 5
 
@@ -564,7 +582,7 @@ der vor seinem Verzehr oder seiner Verwendung als Lebensmittelzutat einer Sortie
 die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
 zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt
 einschliesslich Gewürzmischungen, die eine oder mehrere der oben genannten
-Gewürzsorten enthalten; getrocknete Früchte, ganz oder gemahlen, von Paprika und
+Gewürzsorten enthalten; getrocknetes Obst, ganz oder gemahlen, von Paprika und
 Chilipulver aus Capsicum spp., einschliesslich Cayennepfeffer
 der vor seinem Verzehr oder seiner Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden soll
 übrige; die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer
@@ -591,8 +609,8 @@ Höchstgehalt
 
 Bemerkungen
 
-Schalenfrüchte und ihre Verarbeitungserzeugnisse
-Trockenfrüchte
+Hartschalenobst und seine Verarbeitungserzeugnisse
+Trockenobst
 
 2
 
@@ -671,7 +689,7 @@ der vor seinem Verzehr oder seiner Verwendung als Lebensmittelzutat einer Sortie
 die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
 zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt
 einschliesslich Gewürzmischungen, die eine oder mehrere der oben genannten
-Gewürzsorten enthalten; getrocknete Früchte, ganz oder gemahlen, von Paprika und
+Gewürzsorten enthalten; getrocknetes Obst, ganz oder gemahlen, von Paprika und
 Chilipulver aus Capsicum spp., einschliesslich Cayennepfeffer
 
 817.022.15
@@ -703,14 +721,14 @@ Reis
 
 "
 
-Schalenfrüchte
+Hartschalenobst
 
 10
 
 "
 
-Schalenfrüchte und ihre Verarbeitungserzeugnisse
-Trockenfrüchte
+Hartschalenobst und seine Verarbeitungserzeugnisse
+Trockenobst
 
 4
 
@@ -729,8 +747,8 @@ unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt sind
 Aflatoxin M1
 "
 "
-Citrinin
 Deoxynivalenol
+"
 "
 "
 "
@@ -749,10 +767,6 @@ Rohmilch, wärmebehandelte Milch und
 Milch zur weiteren Verarbeitung
 Säuglingsanfangsnahrung und Folgenahrung, 0,025
 auch Säuglingsmilchnahrung und Folgemilch
-2000
-Nahrungsergänzungsmittel auf Basis von
-Reis, der durch den Schimmelpilz Monascus
-purpureus fermentiert wurde
 Brot, einschliesslich Kleingebäck, feine Back- 500
 waren, Kekse, Getreide-Snacks und Frühstückscerealien
 Getreide, unverarbeitet
@@ -760,6 +774,8 @@ Getreide, unverarbeitet
 Getreidebeikost und andere Beikost für Säuglin- 200
 ge und Kleinkinder
 Hafer, unverarbeitet
+1750
+Hartweizen, unverarbeitet
 1750
 
 ausgenommen Hartweizen, Hafer und Mais
@@ -786,19 +802,17 @@ Höchstgehalt
 Bemerkungen
 
 "
-"
 
-Hartweizen, unverarbeitet
 Mais, unverarbeitet
 
-1750
 1750
 
 "
 
 Maismahlerzeugnis als Grobgriess, Feingriess
 oder Pellets
-Mehl und durch Aufblähen oder Rösten hergestelltes Maismahlerzeugnis
+Maismehl und durch Aufblähen oder Rösten
+hergestelltes Maismahlerzeugnis
 Teigwaren
 zum unmittelbaren menschlichen Verzehr
 bestimmtes Getreide, Getreidemehl, als Enderzeugnis für den unmittelbaren menschlichen
@@ -806,6 +820,13 @@ Verzehr vermarktete Kleie und Keime
 Frühstückscerealien und Snacks auf Maisbasis
 
 750
+
+ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen
+bestimmt ist
+mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind
+mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind
+trocken, Wassergehalt ca. 12 %
+ausgenommen Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder
 
 Mais, unverarbeitet
 
@@ -827,6 +848,8 @@ Getreidebeikost und andere Beikost auf Maisba- 200
 sis für Säuglinge und Kleinkinder
 Getreide
 500 000
+Getreidekörner
+200 000
 
 "
 "
@@ -840,21 +863,13 @@ und B2)
 "
 "
 Mutterkorn
+"
 
 12
 
 1250
 750
 750
-
-ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen
-bestimmt ist
-mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind
-mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind
-trocken, Wassergehalt ca. 12 %
-ausgenommen Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder,
-Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets und Mehl und durch
-Aufblähen oder Rösten hergestelltes Maismahlerzeugnis
 
 800
 ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen
@@ -865,6 +880,7 @@ mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschli
 mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind
 
 bei Verarbeitung zu Mehl, Probenahme 1 kg
+bei Abgabe an die Konsumentin oder den Konsumenten, Probenahme 1 kg
 
 817.022.15
 
@@ -887,11 +903,8 @@ Höchstgehalt
 
 Bemerkungen
 
-"
 Ochratoxin A
 
-Getreidekörner
-200 000
 aromatisierter Wein, aromatisierte weinhaltige 2
 Getränke und aromatisierte weinhaltige Cocktails
 aus unverarbeitetem Getreide gewonnene
@@ -932,31 +945,35 @@ Süssholzextrakt
 
 "
 "
+"
 
 Süssholzwurzel
 Trauben
+Traubensaft, rekonstituiertes Traubensaftkonzentrat und Traubennektar
 
 20
 10
+2
 
 "
 "
 
 13
 
-bei Abgabe an die Konsumentin oder den Konsumenten, Probenahme 1 kg
-
 ausgenommen diätetische Lebensmittel für besondere medizinische Zwecke, die
 eigens für Säuglinge bestimmt sind, Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder sowie Weizengluten; einschliesslich verarbeiteter Getreideerzeugnisse und zum unmittelbaren menschlichen Verzehr bestimmter Getreide
 
 ausgenommen löslicher Kaffee; in Bohnen oder gemahlen
-getrocknete Früchte, ganz oder gemahlen, von Paprika und Chilipulver aus Capsicum spp., einschliesslich Cayennepfeffer und Paprika
+getrocknetes Obst, ganz oder gemahlen, von Paprika und Chilipulver aus Capsicum
+spp., einschliesslich Cayennepfeffer und Paprika
 einschliesslich getrockneter Gewürze und Gewürzmischungen und Gewürzmischungen, die Capsicum spp. enthalten
 zur Verwendung in Lebensmitteln, bestimmten Getränken und Zuckerwaren,
 bezogen auf den unverdünnten Extrakt, der nach einem Verfahren hergestellt
 wurde, bei dem aus 3 bis 4 kg Süssholzwurzel 1 kg Extrakt gewonnen wird
 als Zutat für Kräutertees; Glycyrrhiza glabra, Glycyrrhiza inflata und andere Sorten
 getrocknet
+zum unmittelbaren menschlichen Verzehr bestimmter Traubenmost und zum
+unmittelbaren menschlichen Verzehr bestimmtes rekonstituiertes Traubenmostkonzentrat
 
 817.022.15
 
@@ -980,12 +997,6 @@ Höchstgehalt
 Bemerkungen
 
 "
-
-Traubensaft, rekonstituiertes Traubensaftkonzentrat und Traubennektar
-
-2
-
-"
 "
 
 Trockenobst
@@ -1003,8 +1014,6 @@ feste Apfelerzeugnisse, einschliesslich Apfelkompott und Apfelpüree
 8
 10
 
-zum unmittelbaren menschlichen Verzehr bestimmter Traubenmost und zum
-unmittelbaren menschlichen Verzehr bestimmtes rekonstituiertes Traubenmostkonzentrat
 übriges
 ausgenommen Likörwein (Wein mit einem Alkoholgehalt von mindestens 15 Vol.%) und Fruchtwein; einschliesslich Schaumwein
 das nicht unmittelbar an die Konsumentin oder den Konsumenten verkauft wird
@@ -1129,11 +1138,12 @@ mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren mensch
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 3
+Anhang 36
 (Art. 2 Abs. 3 Bst. c, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1)
 
 Höchstgehalte für Metalle und Metalloide
 Teil A: Erläuterungen
+
 1
 2
 3
@@ -1143,7 +1153,8 @@ Teil A: Erläuterungen
 7
 
 Die Höchstgehalte gelten für den essbaren Teil der Lebensmittel, soweit nichts anderes bestimmt ist.
-Bei Säuglingsanfangsnahrung und Folgenahrung, auch Säuglingsmilchnahrung und Folgemilch, beziehen sich die Höchstgehalte auf das genussfertige Erzeugnis (als solches vermarktet oder in der vom Hersteller angegebenen Zubereitung).
+Bei Säuglingsanfangsnahrung und Folgenahrung, auch Säuglingsmilchnahrung und Folgemilch, sowie bei Getreidebeikost und anderer Beikost für Säuglinge
+und Kleinkinder beziehen sich die Höchstgehalte auf das im Handel erhältliche Erzeugnis.
 Die Höchstgehalte gelten für die gut gewaschenen oder gereinigten (Staub, Erde) Erzeugnisse.
 Die Höchstgehalte gelten für geschälte Kartoffeln.
 Die Höchstgehalte bei Konserven in Dosen beziehen sich auf abgetropfte Ware.
@@ -1178,6 +1189,7 @@ Bemerkungen
 0,2
 
 übrige
+bezogen auf Trockenmasse
 
 Arsen (anorganisch) alkoholfreie Getränke
 "
@@ -1194,8 +1206,11 @@ Margarine
 Minarine
 "
 Obstwein, alkoholfrei
+6
 
 16
+
+Bereinigt gemäss Ziff. II und III der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1539).
 
 817.022.15
 
@@ -1385,7 +1400,7 @@ und Geflügel
 3
 0,5
 
-übriges
+übriges, ausgenommen Algen
 übrige; Zubereitung durch Aufgiessen oder Abkochen
 übrige; einschliesslich Fruchtsäfte; vermarktet als Flüssigkeit oder Rückgewinnung nach den Anweisungen des
 Herstellers
@@ -1424,7 +1439,7 @@ Obst
 
 0,1
 
-ausgenommen Cranbeeren, Johannisbeeren, Holunderbeeren und Erdbeerbaumfrüchte
+ausgenommen Hartschalenobst, Cranbeeren, Johannisbeeren, Holunderbeeren und Erdbeerbaumfrüchte
 
 "
 "
@@ -1434,7 +1449,7 @@ Obstwein, alkoholfrei
 Rohmilch, wärmebehandelte Milch und Milch zur weiteren Verarbei- 0,02
 tung
 Säuglingsanfangsnahrung und Folgenahrung
-0,02
+0,05
 "
 0,01
 Schwarzwurzel
@@ -1528,7 +1543,7 @@ Bemerkungen
 "
 
 Gelatine und Kollagen
-Gemüse und Früchte
+Gemüse und Obst
 Algen
 Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder
 Getreidekörner
@@ -1543,7 +1558,7 @@ Mikroalgen
 3,0
 0,04
 0,1
-1,
+1
 0,5
 0,5
 0,5
@@ -1577,7 +1592,7 @@ Muskelfleisch von Fischen
 
 20
 
-übrige
+übrige, ausgenommen Hartschalenobst
 bezogen auf Trockenmasse
 ausgenommen Weizen und Reis
 ohne Eingeweide
@@ -1677,8 +1692,6 @@ flüssig
 
 Wein
 
-0,01
-
 "
 "
 "
@@ -1695,6 +1708,8 @@ Wein
 1,5
 0,2
 1
+
+0,01
 
 ausgenommen Stangensellerie, Knollensellerie, Pastinake,
 Schwarzwurzel und Meerrettich
@@ -1770,6 +1785,7 @@ Krebstiere
 
 zum direkten Verzehr
 
+Muscheln
 Muskelfleisch der folgenden Fischarten:
 Seeteufel (Lophius species)
 Seewolf (Anarhichas lupus)
@@ -1777,10 +1793,11 @@ Bonito (Sarda sarda)
 Aal (Anguilla species)
 Kaiserbarsch, Granatbarsch (Hoplostethus species)
 Grenadierfisch (Coryphaenoides rupestris)
-Heilbutt (Hippoglossus hippoglossus)
 
+0,5
 1
 
+"
 "
 
 22
@@ -1816,10 +1833,10 @@ Bemerkungen
 "
 "
 "
-"
 
 23
 
+Heilbutt (Hippoglossus hippoglossus)
 Kingklip (Genypterus capensis)
 Marlin (Makaira species)
 Scheefschnut (Lepidorhombus species)
@@ -1846,8 +1863,6 @@ Obstwein, alkoholfrei
 0,01
 Speisesalz
 0,1
-Wermut und Bitter, alkoholfrei
-0,01
 
 817.022.15
 
@@ -1870,8 +1885,10 @@ Höchstgehalt
 
 Bemerkungen
 
+"
 Zinn (anorganisch)
 
+Wermut und Bitter, alkoholfrei
 diätetische Lebensmittel für besondere medizinische Zwecke, die
 eigens für Säuglinge bestimmt sind
 Dosengetränke
@@ -1879,20 +1896,8 @@ Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder
 Lebensmittelkonserven
 Säuglingsanfangsnahrung und Folgenahrung
 
+0,01
 50
-
-in Dosen
-
-100
-50
-200
-50
-
-einschliesslich Frucht- und Gemüsesäfte
-in Dosen
-ausgenommen Getränke
-in Dosen; einschliesslich Säuglingsmilchnahrung und
-Folgemilch
 
 "
 "
@@ -1900,6 +1905,18 @@ Folgemilch
 "
 
 24
+
+100
+50
+200
+50
+
+in Dosen
+einschliesslich Frucht- und Gemüsesäfte
+in Dosen
+ausgenommen Getränke
+in Dosen; einschliesslich Säuglingsmilchnahrung und
+Folgemilch
 
 817.022.15
 
@@ -1954,14 +1971,16 @@ zum Trockenmassengehalt des Erzeugnisses angepasst werden.
 
 25
 
+817.022.15
+
 Lebensmittel und Gebrauchsgegenstände
 
-817.022.15
 Anhang 5
 (Art. 2 Abs. 3 Bst. e, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1 )
 
 Höchstgehalte für Dioxine und PCB in Lebensmitteln
 Teil A: Erläuterungen
+
 1
 2
 3
@@ -1969,8 +1988,6 @@ Teil A: Erläuterungen
 5
 
 6
-
-26
 
 Die Höchstgehalte gelten für den essbaren Teil der Lebensmittel, soweit nichts anderes bestimmt ist.
 Sofern der gesamte Fisch zum Verzehr bestimmt ist, gelten die Höchstgehalte für den gesamten Fisch.
@@ -1987,68 +2004,48 @@ Die Höchstgehalte sind für folgende Parameter festgelegt:
 – Summe aus Dioxinen und dl-PCB (WHO-PCDD/F-PCB- TEQ): Summe der PCDD, PCDF und dioxinähnlichen PCB nach Teil B, Tabelle 1
 – Summe der iPCB: Summe aus PCB28, PCB52, PCB101, PCB138, PCB153 und PCB180
 
-817.022.15
-
-Kontaminantenverordnung
-
 Teil B: Tabelle 1
-1
-
-Dioxine (Summe aus polychlorierten Dibenzo-para-dioxinen (PCDD) und polychlorierten Dibenzofuranen (PCDF)), ausgedrückt in Toxizitätsäquivalenten
+1 Dioxine (Summe aus polychlorierten Dibenzo-para-dioxinen (PCDD) und polychlorierten Dibenzofuranen (PCDF)), ausgedrückt in Toxizitätsäquivalenten
 (TEQ) der WHO unter Verwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren), und Summe aus Dioxinen und dioxinähnlichen PCB (Summe aus polychlorierten Dibenzo-para-dioxinen (PCDD), polychlorierten Dibenzofuranen (PCDF) und polychlorierten Biphenylen (PCB)), ausgedrückt in Toxizitätsäquivalenten
 der WHO unter Verwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren). TEF der WHO zur Bewertung des Risikos beim Menschen auf Grundlage der
-Schlussfolgerungen der Experten-Sitzung der Weltgesundheitsorganisation und des Internationalen Programms für Chemikaliensicherheit (IPCS -– International Programme on Chemical Safety) in Genf im Juni 2005 [Martin van den Berg et al., The 2005 World Health Organization Re-evaluation of Human and
-Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological Sciences 93(2), 223–241 (2006)]
+Schlussfolgerungen der Experten-Sitzung der Weltgesundheitsorganisation und des Internationalen Programms für Chemikaliensicherheit (IPCS -– International
+Programme on Chemical Safety) in Genf im Juni 2005 [Martin van den Berg et al., The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological Sciences 93(2), 223–241 (2006)]
 Kongener
-
-TEF-Wert
 
 Dibenzo-p-dioxine («PCDD»)
 2,3,7,8-TCDD
 1,2,3,7,8-PeCDD
+
+26
+
+TEF-Wert
+
+1
+1
+
+Kongener
+
+«Dioxinähnliche» PCB: Non-ortho-PCB + Mono-ortho-PCB
+Non-ortho PCB
+
+TEF-Wert
+
+817.022.15
+
+Kontaminantenverordnung
+
 1,2,3,4,7,8-HxCDD
 1,2,3,6,7,8-HxCDD
 1,2,3,7,8,9-HxCDD
 1,2,3,4,6,7,8-HpCDD
 OCDD
 
-1
-1
 0,1
 0,1
 0,1
 0,01
 0,0003
 
-Dibenzofurane («PCDF»)
-2,3,7,8-TCDF
-1,2,3,7,8-PeCDF
-2,3,4,7,8-PeCDF
-1,2,3,4,7,8-HxCDF
-1,2,3,6,7,8-HxCDF
-1,2,3,7,8,9-HxCDF
-2,3,4,6,7,8-HxCDF
-1,2,3,4,6,7,8-HpCDF
-1,2,3,4,7,8,9-HpCDF
-OCDF
-
-0,1
-0,03
-0,3
-0,1
-0,1
-0,1
-0,1
-0,01
-0,01
-0,0003
-
-Kongener
-
-TEF-Wert
-
-«Dioxinähnliche» PCB: Non-ortho-PCB + Mono-ortho-PCB
-Non-ortho PCB
 PCB 77
 PCB 81
 PCB 126
@@ -2061,30 +2058,43 @@ PCB 169
 
 Mono-ortho PCB
 PCB 105
+0,00003
+Dibenzofurane («PCDF»)
 PCB 114
+0,00003
+2,3,7,8-TCDF
+0,1
 PCB 118
+0,00003
+1,2,3,7,8-PeCDF
+0,03
 PCB 123
+0,00003
+2,3,4,7,8-PeCDF
+0,3
 PCB 156
+0,00003
+1,2,3,4,7,8-HxCDF
+0,1
 PCB 157
+0,00003
+1,2,3,6,7,8-HxCDF
+0,1
 PCB 167
+0,00003
+1,2,3,7,8,9-HxCDF
+0,1
 PCB 189
-
 0,00003
-0,00003
-0,00003
-0,00003
-0,00003
-0,00003
-0,00003
-0,00003
-
+2,3,4,6,7,8-HxCDF
+0,1
+1,2,3,4,6,7,8-HpCDF
+0,01
+1,2,3,4,7,8,9-HpCDF
+0,01
+OCDF
+0,0003
 Abkürzungen: T = tetra; Pe = penta; Hx = hexa; Hp = hepta; O = octa; CDD = Chlordibenzodioxin; CDF = Chlorodibenzofuran; CB = Chlorbiphenyl.
-
-27
-
-817.022.15
-
-Lebensmittel und Gebrauchsgegenstände
 
 Teil C: Tabelle 2
 1
@@ -2109,20 +2119,13 @@ Fleisch und Fleischerzeugnisse von Rindern und
 Schafen
 "
 Fleisch und Fleischerzeugnisse von Schweinen
-"
-Frischwasserfisch, wild gefangen
-"
-"
-"
-"
-"
-"
 
-"
-
-28
+27
 
 3
+
+4
+
 Höchstgehalt
 
 Bemerkungen
@@ -2142,15 +2145,39 @@ ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
 ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
 
 1 pg/g
-3,5 pg/g
 
 ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
-ausgenommen in Frischwasser gefangene diadrome Fischarten und deren
-Erzeugnissen; bezogen auf Frischgewicht
-bezogen auf Fett
-bezogen auf Fett
-bezogen auf Frischgewicht
-bezogen auf Frischgewicht
+
+817.022.15
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Parameter
+
+Lebensmittel
+
+Höchstgehalt
+
+Bemerkungen
+
+"
+
+Frischwasserfisch, wild gefangen
+
+3,5 pg/g
+
+"
+"
+"
+"
 
 gemischte tierische Fette
 1,5 pg/g
@@ -2165,18 +2192,59 @@ ihre Verarbeitungserzeugnisse
 Leber von Schafen und ihre Verarbeitungserzeugnisse
 Muskelfleisch von Fisch und Fischereierzeugnissen 3,5 pg/g
 sowie ihre Verarbeitungserzeugnisse
-Muskelfleisch von Wildaal (Anguilla anguilla)
-sowie dessen Erzeugnisse
 
-4
+ausgenommen in Frischwasser gefangene diadrome Fischarten und deren
+Erzeugnissen; bezogen auf Frischgewicht
+bezogen auf Fett
+bezogen auf Fett
+bezogen auf Frischgewicht
+bezogen auf Frischgewicht
+
+"
+"
+
+"
+"
+"
 
 3,5 pg/g
+Muskelfleisch von Wildaal (Anguilla anguilla)
+sowie dessen Erzeugnisse
+3,5 pg/g
+Muskelfleisch von wild gefangenem Dornhai sowie dessen Erzeugnisse
+Öle von Meerestieren, wie Fischkörperöl, Fischle- 1,75 pg/g
+beröl und Öle anderer mariner Organismen, die zum
+menschlichen Verzehr bestimmt sind
+pflanzliche Öle und Fette
+0,75 pg/g
+Rohmilch und Milcherzeugnisse
+2,5 pg/g
+Fett von Geflügel
+3 pg/g
+
+"
+"
+Summe aus
+Dioxinen und dlPCB (WHOPCDD/F-PCBTEQ)
+"
+Fett von Rindern und Schafen
+
+28
+
+4 pg/g
 
 bezogen auf Frischgewicht
 übrige; bezogen auf Frischgewicht; Krebstiere: Höchstgehalt gilt für das Muskelfleisch der Extremitäten und des Hinterleibes. Krabben und krabbenartige
 Krebstiere (Brachyura und Anomura): Höchstgehalt gilt für das Muskelfleisch
 der Extremitäten.
 bezogen auf Frischgewicht
+bezogen auf Frischgewicht
+bezogen auf Fett
+bezogen auf Fett
+bezogen auf Fett; einschliesslich Butterfett
+bezogen auf Fett
+
+bezogen auf Fett
 
 817.022.15
 
@@ -2201,36 +2269,12 @@ Bemerkungen
 "
 "
 
-Muskelfleisch von wild gefangenem Dornhai so3,5 pg/g
-wie dessen Erzeugnisse
-Öle von Meerestieren, wie Fischkörperöl, Fischle- 1,75 pg/g
-beröl und Öle anderer mariner Organismen, die zum
-menschlichen Verzehr bestimmt sind
-pflanzliche Öle und Fette
-0,75 pg/g
-2,5 pg/g
-Rohmilch und Milcherzeugnisse
-Fett von Geflügel
-3 pg/g
-
-"
-"
-Summe aus
-Dioxinen und dlPCB (WHOPCDD/F-PCBTEQ)
-"
-Fett von Rindern und Schafen
-"
 Fett von Schweinen
-"
 Fischleber und ihre Verarbeitungserzeugnisse
-"
 
-4 pg/g
 1,25 pg/g
 20 pg/g
 
-"
-"
 "
 
 Fleisch und Fleischerzeugnisse von Rindern und
@@ -2239,38 +2283,53 @@ Fleisch und Fleischerzeugnisse von Geflügel
 Fleisch und Fleischerzeugnisse von Schweinen
 Frischwasserfisch, wild gefangen
 
-3 pg/g
-1,25 pg/g
-6,5 pg/g
-
-"
-"
-"
-
-gemischte tierische Fette
-Hühnereier und Eierzeugnisse
-Lebensmittel für Säuglinge und Kleinkinder
-
-2,5 pg/g
-5 pg/g
-0,2 pg/g
-
-29
-
 4 pg/g
 
-bezogen auf Frischgewicht
-bezogen auf Fett
-bezogen auf Fett
-bezogen auf Fett; einschliesslich Butterfett
-bezogen auf Fett
-
-bezogen auf Fett
 bezogen auf Fett
 ausgenommen Öle von Meerestieren, wie Fischkörperöl, Fischleberöl und Öle
 anderer mariner Organismen, die zum menschlichen Verzehr bestimmt sind;
 bezogen auf Frischgewicht
 ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+
+29
+
+3 pg/g
+1,25 pg/g
+6,5 pg/g
+
+gemischte tierische Fette
+2,5 pg/g
+Hühnereier und Eierzeugnisse
+5 pg/g
+0,2 pg/g
+Lebensmittel für Säuglinge und Kleinkinder
+Leber von Rindern, Geflügel und Schweinen und
+0,5 pg/g
+ihre Verarbeitungserzeugnisse
+Leber von Schafen und ihre Verarbeitungserzeug- 2 pg/g
+nisse
+Muskelfleisch von Fisch und Fischereierzeugnissen 6,5 pg/g
+sowie ihre Verarbeitungserzeugnisse
+Muskelfleisch von wild gefangenem Dornhai sowie dessen Erzeugnisse
+Muskelfleisch von Wildaal (Anguilla anguilla)
+sowie dessen Erzeugnisse
+Öle von Meerestieren, wie Fischkörperöl, Fischleberöl und Öle anderer mariner Organismen, die
+zum menschlichen Verzehr bestimmt sind
+
 ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
 ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
 ausgenommen in Frischwasser gefangene diadrome Fischarten und deren
@@ -2278,70 +2337,6 @@ Erzeugnissen; bezogen auf Frischgewicht
 bezogen auf Fett
 bezogen auf Fett
 bezogen auf Frischgewicht
-
-817.022.15
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Parameter
-
-Lebensmittel
-
-Höchstgehalt
-
-Bemerkungen
-
-"
-"
-"
-
-0,5 pg/g
-Leber von Rindern, Geflügel und Schweinen und
-ihre Verarbeitungserzeugnisse
-Leber von Schafen und ihre Verarbeitungserzeug- 2 pg/g
-nisse
-Muskelfleisch von Fisch und Fischereierzeugnissen 6,5 pg/g
-sowie ihre Verarbeitungserzeugnisse
-
-"
-
-Muskelfleisch von wild gefangenem Dornhai sowie dessen Erzeugnisse
-"
-Muskelfleisch von Wildaal (Anguilla anguilla)
-sowie dessen Erzeugnisse
-"
-Öle von Meerestieren, wie Fischkörperöl, Fischleberöl und Öle anderer mariner Organismen, die
-zum menschlichen Verzehr bestimmt sind
-"
-pflanzliche Öle und Fette
-"
-Rohmilch und Milcherzeugnisse
-Summe der iPCB Fett von Geflügel
-"
-Fett von Rindern und Schafen
-"
-Fett von Schweinen
-"
-Fischleber und ihre Verarbeitungserzeugnisse
-"
-"
-"
-
-30
-
-Fleisch und Fleischerzeugnisse von Rindern und
-Schafen
-Fleisch und Fleischerzeugnisse von Geflügel
-Fleisch und Fleischerzeugnisse von Schweinen
-
 bezogen auf Frischgewicht
 bezogen auf Frischgewicht
 
@@ -2360,13 +2355,32 @@ bezogen auf Frischgewicht
 
 bezogen auf Fett
 
+817.022.15
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Parameter
+
+Lebensmittel
+
+Höchstgehalt
+
+Bemerkungen
+
 1,25 pg/g
 5,5 pg/g
 40 ng/g
 40 ng/g
 40 ng/g
 200 ng/g
-40 ng/g
 
 bezogen auf Fett
 bezogen auf Fett; einschliesslich Butterfett
@@ -2378,11 +2392,72 @@ anderer mariner Organismen, die zum menschlichen Verzehr bestimmt sind;
 bezogen auf Frischgewicht
 ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
 
+"
+pflanzliche Öle und Fette
+"
+Rohmilch und Milcherzeugnisse
+Summe der iPCB Fett von Geflügel
+"
+Fett von Rindern und Schafen
+"
+Fett von Schweinen
+"
+Fischleber und ihre Verarbeitungserzeugnisse
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+
+30
+
+Fleisch und Fleischerzeugnisse von Rindern und
+Schafen
+Fleisch und Fleischerzeugnisse von Geflügel
+Fleisch und Fleischerzeugnisse von Schweinen
+Frischwasserfisch, wild gefangen
+
 40 ng/g
 40 ng/g
+40 ng/g
+125 ng/g
+
+gemischte tierische Fette
+40 ng/g
+Hühnereier und Eierzeugnisse
+40 ng/g
+1 ng/g
+Lebensmittel für Säuglinge und Kleinkinder
+Leber von Rindern, Geflügel und Schweinen und
+3 ng/g
+ihre Verarbeitungserzeugnisse
+Leber von Schafen und ihre Verarbeitungserzeug- 3 ng/g
+nisse
+Muskelfleisch von Fisch und Fischereierzeugnissen 75 ng/g
+sowie ihre Verarbeitungserzeugnisse
+Muskelfleisch von wild gefangenem Dornhai sowie 200 ng/g
+dessen Erzeugnisse
 
 ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
 ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett
+ausgenommen in Frischwasser gefangene diadrome Fischarten und deren
+Erzeugnissen; bezogen auf Frischgewicht
+bezogen auf Fett
+bezogen auf Fett
+bezogen auf Frischgewicht
+bezogen auf Frischgewicht
+bezogen auf Frischgewicht
+übrige; bezogen auf Frischgewicht; Krebstiere: Höchstgehalt gilt für das Muskelfleisch der Extremitäten und des Hinterleibes. Krabben und krabbenartige
+Krebstiere (Brachyura und Anomura): Höchstgehalt gilt für das Muskelfleisch
+der Extremitäten.
+bezogen auf Frischgewicht
 
 817.022.15
 
@@ -2404,71 +2479,33 @@ Höchstgehalt
 
 Bemerkungen
 
-"
+Muskelfleisch von Wildaal (Anguilla anguilla)
+sowie dessen Erzeugnisse
+Öle von Meerestieren, wie Fischkörperöl, Fischleberöl und Öle anderer mariner Organismen, die
+zum menschlichen Verzehr bestimmt sind
+pflanzliche Öle und Fette
+Rohmilch und Milcherzeugnisse
 
-Frischwasserfisch, wild gefangen
+300 ng/g
 
-125 ng/g
-
-"
-"
-"
-"
-
-gemischte tierische Fette
-40 ng/g
-40 ng/g
-Hühnereier und Eierzeugnisse
-Lebensmittel für Säuglinge und Kleinkinder
-1 ng/g
-3 ng/g
-Leber von Rindern, Geflügel und Schweinen und
-ihre Verarbeitungserzeugnisse
-Leber von Schafen und ihre Verarbeitungserzeug- 3 ng/g
-nisse
-Muskelfleisch von Fisch und Fischereierzeugnissen 75 ng/g
-sowie ihre Verarbeitungserzeugnisse
-
-ausgenommen in Frischwasser gefangene diadrome Fischarten und deren
-Erzeugnissen; bezogen auf Frischgewicht
-bezogen auf Fett
-bezogen auf Fett
-bezogen auf Frischgewicht
 bezogen auf Frischgewicht
 
-"
-"
+200 ng/g
 
-"
+bezogen auf Fett
+
+40 ng/g
+40 ng/g
+
+bezogen auf Fett
+bezogen auf Fett; einschliesslich Butterfett
+
 "
 "
 "
 "
 
 31
-
-Muskelfleisch von wild gefangenem Dornhai sowie 200 ng/g
-dessen Erzeugnisse
-300 ng/g
-Muskelfleisch von Wildaal (Anguilla anguilla)
-sowie dessen Erzeugnisse
-Öle von Meerestieren, wie Fischkörperöl, Fischle- 200 ng/g
-beröl und Öle anderer mariner Organismen, die
-zum menschlichen Verzehr bestimmt sind
-pflanzliche Öle und Fette
-40 ng/g
-Rohmilch und Milcherzeugnisse
-40 ng/g
-
-bezogen auf Frischgewicht
-übrige; bezogen auf Frischgewicht; Krebstiere: Höchstgehalt gilt für das Muskelfleisch der Extremitäten und des Hinterleibes. Krabben und krabbenartige
-Krebstiere (Brachyura und Anomura): Höchstgehalt gilt für das Muskelfleisch
-der Extremitäten.
-bezogen auf Frischgewicht
-bezogen auf Frischgewicht
-bezogen auf Fett
-bezogen auf Fett
-bezogen auf Fett; einschliesslich Butterfett
 
 817.022.15
 
@@ -2479,6 +2516,7 @@ Anhang 6
 
 Höchstgehalte für polyzyklische aromatische Kohlenwasserstoffe in Lebensmitteln
 Teil A: Erläuterungen
+
 1
 2
 3
@@ -2521,20 +2559,31 @@ Zwecke, die eigens für Säuglinge bestimmt sind
 Fleisch und Fleischerzeugnisse
 "
 "
+"
+"
 
 32
+
+"
+Getreidebeikost und andere Beikost für Säuglinge und
+Kleinkinder
+Gewürze
+Krabben und krabbenartige Krebstiere (Brachyura und
+Anomura)
 
 2
 1
 5
-
-"
 2
-Getreidebeikost und andere Beikost für Säuglinge und 1
-Kleinkinder
+1
+10
+2
 
 wärmebehandelt; für den Verkauf an den Konsumenten oder der Konsumentin
 geräuchert
+
+getrocknet; ausgenommen Kardamom und geräucherter Capsicum spp.
+geräuchert; Höchstgehalt gilt für das Muskelfleisch der Extremitäten
 
 817.022.15
 
@@ -2558,19 +2607,20 @@ Höchstgehalt
 Bemerkungen
 
 "
-"
-"
 
-Gewürze
-10
-Krabben und krabbenartige Krebstiere (Brachyura und 2
-Anomura)
 Krebstiere
+
 2
 
 "
 
 Kakaobohnen und daraus hergestellt Erzeugnisse
+
+5
+
+geräuchert; Höchstgehalt gilt für Muskelfleisch der Extremitäten und des
+Hinterleibes
+ausgenommen Kakaofasern und aus Kakaofasern hergestellte Erzeugnisse, die als Lebensmittelzutat verwendet werden sollen; bezogen auf Fett
 
 "
 "
@@ -2617,14 +2667,6 @@ Verwendung als Lebensmittelzutat bestimmte Öle und
 Fette
 
 33
-
-5
-
-getrocknet; ausgenommen Kardamom und geräucherter Capsicum spp.
-geräuchert; Höchstgehalt gilt für das Muskelfleisch der Extremitäten
-geräuchert; Höchstgehalt gilt für Muskelfleisch der Extremitäten und des
-Hinterleibes
-ausgenommen Kakaofasern und aus Kakaofasern hergestellte Erzeugnisse, die als Lebensmittelzutat verwendet werden sollen; bezogen auf Fett
 
 für den unmittelbaren menschlichen Verzehr oder zur Verwendung als
 Lebensmittelzutat bestimmtes
@@ -2862,7 +2904,7 @@ nicht übersteigen
 
 Kontaminantenverordnung
 
-Anhang 8
+Anhang 87
 (Art. 2 Abs. 3 Bst. h, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1)
 
 Höchstgehalte für pflanzeneigene Toxine
@@ -2885,47 +2927,53 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(g/kg)
 
 Bemerkungen
 
+20 µg/kg
+
+unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, die für den Endverbraucher in Verkehr gebracht werden
+
+50 g/kg
+
+ausgenommen Säuglingsanfangsnahrung und Folgenahrung; der Höchstgehalt bezieht
+sich auf den Gehalt an Erucasäure, bezogen auf den Gesamtgehalt an Fettsäuren in der
+Fettphase von Lebensmitteln
+der Höchstgehalt bezieht sich auf den Gehalt an Erucasäure, bezogen auf den Gesamtgehalt an Fettsäuren in der Fettphase von Lebensmitteln
+der Höchstgehalt bezieht sich auf den Gehalt an Erucasäure, bezogen auf den Gesamtgehalt an Fettsäuren in der Fettphase von Lebensmitteln
+
+Aprikosenkerne
+Blausäure, einschliesslich in Blausäureglycosiden
+gebundene Blausäure
 Erucasäure
-
 Lebensmittel mit zugesetzten pflanzlichen Ölen und Fetten
-
-50
-
 "
 
 pflanzliche Öle und Fette
 
-50
-
 "
 
-Säuglingsanfangsnahrung und Folgenahrung
+Säuglingsanfangsnahrung und Folgenah- 10 g/kg
+rung
 
-10
-
-ausgenommen Säuglingsanfangsnahrung und Folgenahrung; der Höchstgehalt
-bezieht sich auf den Gehalt an Erucasäure, bezogen auf den Gesamtgehalt an
-Fettsäuren in der Fettphase von Lebensmitteln
-der Höchstgehalt bezieht sich auf den Gehalt an Erucasäure, bezogen auf den
-Gesamtgehalt an Fettsäuren in der Fettphase von Lebensmitteln
-der Höchstgehalt bezieht sich auf den Gehalt an Erucasäure, bezogen auf den
-Gesamtgehalt an Fettsäuren in der Fettphase von Lebensmitteln
+7
 
 37
+
+50 g/kg
+
+Bereinigt gemäss Ziff. III der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1539).
 
 817.022.15
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 9
+Anhang 98
 (Art. 2 Abs. 3 Bst. i, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1)
 
 Höchstgehalte für weitere Kontaminanten in Lebensmitteln
 Teil A: Erläuterungen
+
 1
 2
 3
@@ -2956,12 +3004,12 @@ Muscheln
 Amnesie hervorrufende
 Algentoxine (ASP, amnesic
 shellfish poison)
-"
 Azaspirosäuren
+"
 Botulinum-Toxin
 Lebensmittel allgemein
-Dinophysistoxine
 Muscheln
+Dinophysistoxine
 Domoinsäure
 "
 "
@@ -2970,6 +3018,8 @@ Algentoxine (PSP, paralytic
 shellfish poison)
 Okadainsäure
 "
+
+8
 
 38
 
@@ -2985,6 +3035,8 @@ empfindlichste Methode
 siehe Okadainsäure
 Summe
 Okadainsäure, Dinophysistoxine und Pectenotoxine insgesamt, als Okadainsäure-Äquivalente
+
+Bereinigt gemäss Ziff. III der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1539).
 
 817.022.15
 
@@ -3024,9 +3076,9 @@ Kontaminanten aus der Herstellung von alkoholischen Getränken
 Ethylcarbamat
 Spirituosen
 1 mg/l
-Hydrogencyanid
 Brand aus Steinobsttrester
 70 mg/l
+Hydrogencyanid
 "
 Steinobstbrände
 70 mg/l
@@ -3143,7 +3195,7 @@ Wodka
 Zwetschgenbrand
 Bier
 
-30 g/hl
+1000 g/hl
 1000 g/hl
 1350 g/hl
 1350 g/hl
@@ -3215,12 +3267,13 @@ Produkte mit Hanfbestandteilen; bezogen auf Trockenmasse
 Kontaminantenverordnung
 
 817.022.15
-Anhang 10
+Anhang 109
 (Art. 3, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1 )
 
 Höchstgehalte für Radionuklide nach einem nuklearen Unfall oder einem anderen radiologischen Notfall
 Teil A: Erläuterungen
 1
+
 2
 3
 4
@@ -3244,13 +3297,16 @@ Anis-, Sternanis-, Fenchel-, Koriander-, Kreuzkümmel- und Kümmelfrüchte; Wach
 Fetten, nichtflüchtigen Ölen, Wachsen oder ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus ätherischen Ölen;
 destillierte aromatische Wässer und wässrige Lösungen ätherischer Öle
 Fette und Öle sowie deren Fraktionen, von Fischen oder Meeressäugetieren, auch raffiniert, jedoch nicht chemisch modifiziert
-Gemüse, Früchte, Nüsse, Fruchtschalen und andere Pflanzenteile, mit Zucker haltbar gemacht (durchtränkt und abgetropft, glasiert oder kandiert)
+Gemüse, Obst, Hartschalenobst, Fruchtschalen und andere Pflanzenteile, mit Zucker haltbar gemacht (durchtränkt und abgetropft, glasiert oder kandiert)
 Gewürznelken, Mutternelken und Nelkenstiele
 Hefen, lebend oder nicht lebend; andere Einzeller-Mikroorganismen, nicht lebend; zubereitete Backtriebmittel in Pulverform
 Hopfen oder Blütenzapfen, frisch oder getrocknet, auch gemahlen, sonst zerkleinert oder in Form von Pellets; Lupulin
-Ingwer, Safran, Kurkuma, Thymian, Lorbeerblätter, Curry und andere Gewürze
+
+9
 
 41
+
+Bereinigt gemäss Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1539).
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -3258,6 +3314,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 Lebensmittel von geringer Bedeutung
 
+Ingwer, Safran, Kurkuma, Thymian, Lorbeerblätter, Curry und andere Gewürze
 Kakaobohnen und Kakaobohnenbruch, roh oder geröstet
 Kakaomasse, auch entfettet
 Kakaoschalen, Kakaohäutchen und anderer Kakaoabfall
@@ -3272,7 +3329,7 @@ Knollen mit hohem Gehalt an Stärke oder Inulin, Sagobaum
 Muskatnüsse, Muskatblüte, Amomen und Kardamomen
 Natürliche, auch synthetisch hergestellte Provitamine und Vitamine, einschliesslich natürlicher Konzentrate, und ihre hauptsächlich als Vitamine gebrauchten
 Derivate, auch untereinander gemischt, auch in Lösemitteln aller Art
-Pfeffer der Gattung «Piper»; Früchte der Gattungen «Capsicum» oder «Pimenta», getrocknet oder gemahlen oder sonst zerkleinert
+Pfeffer der Gattung «Piper»; Obst der Gattungen «Capsicum» oder «Pimenta», getrocknet oder gemahlen oder sonst zerkleinert
 Pflanzensäfte und Pflanzenauszüge; Pektinstoffe, Pektinate und Pektate; Agar-Agar und andere Schleime und Verdickungsstoffe von Pflanzen, auch modifiziert
 Schalen von Zitrusfrüchten oder von Melonen, einschliesslich Wassermelonen, frisch, gefroren, getrocknet oder zum vorläufigen Haltbarmachen in Salzlake oder in
 Wasser mit einem Zusatz von Schwefeldioxid oder anderen Stoffen eingelegt
@@ -3283,7 +3340,6 @@ Trüffeln, ohne Essig oder Essigsäure zubereitet oder haltbar gemacht
 Vanille
 Wurzeln oder Knollen von Maniok, Maranta und Salep, Topinambur, Süsskartoffeln und ähnliche Wurzeln und Knollen mit hohem Gehalt an Stärke oder Inulin,
 frisch, gekühlt, gefroren oder getrocknet, auch in Stücken oder in Form von Pellets; Mark des Sagobaums
-Zimt und Zimtblüten
 
 42
 
@@ -3292,6 +3348,8 @@ Zimt und Zimtblüten
 Kontaminantenverordnung
 
 Lebensmittel von geringer Bedeutung
+
+Zimt und Zimtblüten
 
 Teil C: Tabelle 2
 1
@@ -3335,7 +3393,6 @@ alpha-Teilchen emittierende, insbesondere Pu-239 und Am-241
 7500
 125
 75
-1000
 
 übrige; alpha-Teilchen emittierende, insbesondere Pu-239 und Am-241
 alpha-Teilchen emittierende, insbesondere Pu-239 und Am-241
@@ -3346,7 +3403,6 @@ insbesondere Sr-90
 insbesondere Sr-90
 "
 "
-insbesondere Cs-134 und Cs-137
 
 Iodisotope
 flüssige Lebensmittel
@@ -3358,8 +3414,8 @@ Lebensmittel von geringer Bedeutung
 Milcherzeugnisse
 "
 Säuglingsanfangs- und Folgenahrung
-Plutoniumisotope und
 flüssige Lebensmittel
+Plutoniumisotope und
 Transplutoniumelemente
 "
 Lebensmittel allgemein
@@ -3369,8 +3425,8 @@ Lebensmittel von geringer Bedeutung
 Milcherzeugnisse
 "
 Säuglingsanfangs- und Folgenahrung
-Strontiumisotope
 flüssige Lebensmittel
+Strontiumisotope
 "
 Lebensmittel allgemein
 "
@@ -3379,10 +3435,6 @@ Lebensmittel von geringer Bedeutung
 Milcherzeugnisse
 "
 Säuglingsanfangs- und Folgenahrung
-Übrige Radionuklide mit flüssige Lebensmittel
-einer Halbwertszeit von
-mehr als 10 Tagen ausser
-C-14, Tritium und K-40
 
 43
 
@@ -3408,10 +3460,9 @@ Höchstgehalt
 
 Bemerkungen
 
-Lebensmittel allgemein
-Lebensmittel von geringer Bedeutung
-Milcherzeugnisse
-Säuglingsanfangs- und Folgenahrung
+1000
+
+insbesondere Cs-134 und Cs-137
 
 1250
 12 500
@@ -3423,9 +3474,17 @@ insbesondere Cs-134 und Cs-137
 "
 "
 
+Übrige Radionuklide mit flüssige Lebensmittel
+einer Halbwertszeit von
+mehr als 10 Tagen ausser
+C-14, Tritium und K-40
 "
+Lebensmittel allgemein
 "
+Lebensmittel von geringer Bedeutung
 "
+Milcherzeugnisse
 "
+Säuglingsanfangs- und Folgenahrung
 
 44

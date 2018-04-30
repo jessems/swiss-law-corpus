@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui tenori massimi di contaminanti (Ordinanza sui contaminanti, OCont)"
 short: "OCont"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui tenori massimi di contaminanti
 817.022.15
 
 (Ordinanza sui contaminanti, OCont)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera e, nonché 95 capoverso 3 dell’ordinanza del
@@ -227,6 +227,19 @@ Disposizione transitoria
 Le derrate alimentari che non soddisfano i requisiti della presente ordinanza possono
 essere fabbricate o importate secondo il diritto anteriore fino al 30 aprile 2018. Esse
 possono essere consegnate ai consumatori fino a esaurimento delle scorte.
+
+3
+
+817.022.15
+Art. 8a3
+
+Derrate alimentari e oggetti d’uso
+
+Disposizione transitoria della modifica del 12 marzo 2018
+
+Le derrate alimentari che non soddisfano i requisiti della modifica del 12 marzo
+2018 possono essere importate e fabbricate secondo il diritto anteriore sino al
+30 aprile 2019 e consegnate ai consumatori fino a esaurimento delle scorte.
 Art. 9
 
 Entrata in vigore
@@ -235,9 +248,14 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 
 3
 
+4
+
+Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1539).
+
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 Allegato 1
 (art. 2 cpv. 3 lett. a, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
@@ -250,7 +268,7 @@ Parte A: spiegazioni
 
 I tenori massimi si applicano alla parte commestibile delle derrate alimentari, salvo disposizioni contrarie.
 In assenza di indicazioni sul tipo di coltivazione dell’insalata, si applica il tenore massimo più severo per il nitrato.
-Le derrate alimentari elencate si riferiscono ai prodotti definiti nell’allegato 1 dell’ordinanza del DFI del 16 dicembre 20163 concernente i livelli massimi per i
+Le derrate alimentari elencate si riferiscono ai prodotti definiti nell’allegato 1 dell’ordinanza del DFI del 16 dicembre 20164 concernente i livelli massimi per i
 residui di antiparassitari nei o sui prodotti di origine vegetale e animale.
 
 Parte B: tabella
@@ -287,12 +305,14 @@ fresche; eccetto lattuga iceberg; raccolte fra il 1° aprile e il 30 settembre; 
 in coltura protetta
 fresche; eccetto lattuga iceberg; raccolte fra il 1° ottobre e il 31 marzo; coltivate in
 campo aperto
+fresche; eccetto lattuga iceberg; raccolte fra il 1° aprile e il 30 settembre; coltivate
+in campo aperto
 
 "
 
-3
-
 4
+
+5
 
 5000
 
@@ -308,11 +328,17 @@ campo aperto
 
 4000
 
+"
+
+"
+
+3000
+
 RS 817.021.23
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -331,10 +357,24 @@ Tenore massimo
 
 Osservazioni
 
-3000
+Nitrato
+"
+"
+"
+"
 
-fresche; eccetto lattuga iceberg; raccolte fra il 1° aprile e il 30 settembre; coltivate
-in campo aperto
+lattuga iceberg
+"
+rucola
+"
+spinaci
+
+2500
+2000
+7000
+6000
+3500
+
 coltivata in coltura protetta
 coltivata in campo aperto
 raccolta fra il 1° ottobre e il 31 marzo
@@ -344,35 +384,19 @@ trasportati in blocco dal campo allo stabilimento di trasformazione
 in conserva, surgelati o congelati
 
 "
-"
-"
-"
-"
-"
-"
 
-5
+6
 
 "
-lattuga iceberg
-"
-rucola
-"
-spinaci
-"
 
-2500
 2000
-7000
-6000
-3500
-2000
-
-Derrate alimentari e oggetti d’uso
 
 817.022.15
-Allegato 2
-(art. 2 cpv. 3 lett. b, 4 cpv. 4, 5 cpv. 1, 2 e 4, nonché 7 cpv. 1)
+
+O sui contaminanti
+
+Allegato 25
+(art. 2 cpv. 3 lett. b, 4 cpv. 4, 5 cpv. 1, 2 e 4 nonché 7 cpv. 1)
 
 Tenori massimi delle micotossine nelle derrate alimentari
 Parte A: spiegazioni
@@ -386,16 +410,19 @@ Parte A: spiegazioni
 
 8
 
-6
+5
+
+7
 
 I tenori massimi si applicano alla parte commestibile delle derrate alimentari, salvo disposizioni contrarie.
 I tenori massimi delle aflatossine si riferiscono alla parte commestibile delle arachidi e della frutta a guscio. Se le arachidi e la frutta a guscio sono analizzati
-interi, nel calcolo del tenore delle aflatossine si suppone che tutta la contaminazione sia nella parte commestibile, tranne nel caso delle noci del Brasile.
+interi, nel calcolo del tenore delle aflatossine si suppone che tutta la contaminazione sia nella parte commestibile, tranne nel caso della frutta a guscio del Brasile.
 Qualora i relativi prodotti derivati o di trasformazione siano derivati o trasformati esclusivamente o quasi esclusivamente a partire dalla frutta a guscio in questione, i tenori massimi delle aflatossine definiti per la corrispondente frutta a guscio si applicano anche ai prodotti derivati o di trasformazione. Negli altri casi,
 ai prodotti derivati o di trasformazione si applica l’articolo 4 capoversi 1–3.
-Per gli alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini piccoli, i tenori massimi si riferiscono ai prodotti pronti al consumo (commercializzati come tali o ricostituiti secondo le istruzioni del fabbricante).
-Per gli alimenti per lattanti e gli alimenti di proseguimento, compresi il latte per lattanti e il latte di proseguimento, i tenori massimi si riferiscono alla materia
-secca.
+Per gli alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini piccoli, i tenori massimi si riferiscono alla materia secca.
+Per gli alimenti per lattanti e gli alimenti di proseguimento, compresi il latte per lattanti e il latte di proseguimento, nonché per gli alimenti destinati ai lattanti e
+ai bambini piccoli, eccetto gli alimenti a base di cereali, i tenori massimi si riferiscono ai prodotti pronti al consumo (commercializzati come tali o ricostituiti
+secondo le istruzioni del fabbricante).
 Per gli alimenti dietetici a fini medici speciali destinati specificamente ai lattanti, i tenori massimi si riferiscono, nel caso del latte e dei prodotti lattiero-caseari,
 ai prodotti pronti al consumo (commercializzati come tali o ricostituiti secondo le istruzioni del produttore), mentre nel caso dei prodotti diversi dal latte e dai
 prodotti lattiero-caseari si riferiscono alla materia secca.
@@ -405,13 +432,15 @@ Le arachidi, gli altri semi oleosi, la frutta a guscio, la frutta secca, il riso
 consumo diretto o all’utilizzazione come ingredienti di derrate alimentari possono essere commercializzati, purché si tratti di derrate alimentari che:
 1 non sono destinate al consumo umano diretto o all’utilizzazione come ingredienti di derrate alimentari;
 
-O sui contaminanti
+Aggiornato dai n. II e III dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539).
+
+Derrate alimentari e oggetti d’uso
 
 2
 
 9
 
-7
+8
 
 817.022.15
 
@@ -436,7 +465,7 @@ produzione di olio vegetale raffinato». Tale indicazione deve comparire sull’
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 Parte B: tabella
 1
@@ -475,7 +504,7 @@ arachidi e altri semi oleosi
 "
 "
 
-8
+9
 
 0,1
 8
@@ -526,7 +555,7 @@ dell’utilizzazione quale ingrediente di derrate alimentari
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -544,6 +573,8 @@ Tenore massimo
 (µg/kg)
 
 Osservazioni
+
+Aflatossina B1
 
 mandorle, pistacchi e semi di albicocca
 
@@ -566,10 +597,9 @@ dell’utilizzazione quale ingrediente di derrate alimentari
 "
 "
 "
-"
 
 "
-nocciole e noci del Brasile
+nocciole e frutta a guscio del Brasile
 "
 
 8
@@ -593,8 +623,10 @@ Aflatossina M1
 "
 "
 
-0,025
+10
+
 alimenti dietetici a fini medici speciali
+0,025
 destinati specificamente ai lattanti
 alimenti per lattanti e alimenti di prosegui- 0,025
 mento, compresi il latte per lattanti e il latte
@@ -603,27 +635,10 @@ latte crudo, latte trattato termicamente e
 0,05
 latte destinato alla fabbricazione di prodotti
 a base di latte
-arachidi e altri semi oleosi
-15
-
-Aflatossine
-(somma di B1, B2,
-G1 e G2)
-"
-arachidi e altri semi oleosi e relativi prodot- 4
-ti di trasformazione
-
-9
-
-eccetto arachidi e altri semi oleosi da sottoporre a pressatura per la produzione di oli
-vegetali raffinati; da sottoporre a cernita o ad altro trattamento fisico prima del
-consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari
-eccetto oli vegetali crudi destinati alla raffinazione e oli vegetali raffinati; destinati al
-consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 1
 
@@ -642,45 +657,25 @@ Tenore massimo
 
 Osservazioni
 
+arachidi e altri semi oleosi
+15
+Aflatossine
+(somma di B1, B2,
+G1 e G2)
+"
+arachidi e altri semi oleosi e relativi prodot- 4
+ti di trasformazione
+"
 cereali e prodotti derivati dai cereali,
+4
 compresi prodotti trasformati a base di
 cereali
+"
 fichi
+10
+"
 frutta a guscio
-
-4
-
-altri
-
 10
-10
-
-secchi
-altra; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
-dell’utilizzazione quali ingredienti di derrate alimentari
-altri; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di
-derrate alimentari
-eccetto fichi secchi da sottoporre a cernita o ad altro trattamento fisico prima del
-consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari
-eccetto fichi secchi e loro prodotti di trasformazione, destinati al consumo umano
-diretto o all’utilizzazione quali ingredienti di derrate alimentari
-da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
-dell’utilizzazione quale ingrediente di derrate alimentari
-da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
-dell’utilizzazione quali ingredienti di derrate alimentari
-destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate
-alimentari
-da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
-dell’utilizzazione quali ingredienti di derrate alimentari
-destinate al consumo umano diretto o all’utilizzazione quali ingredienti di derrate
-alimentari
-comprese miscele di spezie contenenti una o più delle suddette spezie; frutti secchi di
-paprica e peperoncino derivati da Capsicum spp., interi o in polvere, compreso pepe
-di Cayenna
-
-"
-"
-"
 "
 "
 
@@ -710,109 +705,42 @@ mandorle, pistacchi e semi di albicocca
 "
 "
 "
-"
 
-10
+11
 
 "
-nocciole e noci del Brasile
+nocciole e frutta a guscio del Brasile
 "
-paprica e peperoncino in polvere, pepe,
-noce moscata, zenzero, curcuma
 
 10
 15
 10
-10
 
-817.022.15
-
-O sui contaminanti
-
-1
-
-2
-
-3
-
-4
-
-Sostanza
-
-Derrata alimentare
-
-Tenore massimo
-(µg/kg)
-
-Osservazioni
-
-riso
-
-10
-
+eccetto arachidi e altri semi oleosi da sottoporre a pressatura per la produzione di oli
+vegetali raffinati; da sottoporre a cernita o ad altro trattamento fisico prima del
+consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari
+eccetto oli vegetali crudi destinati alla raffinazione e oli vegetali raffinati; destinati al
+consumo umano diretto o all’utilizzazione quali ingredienti di derrate alimentari
+altri
+secchi
+altra; da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
+dell’utilizzazione quali ingredienti di derrate alimentari
+altri; destinati al consumo umano diretto o all’utilizzazione quali ingredienti di
+derrate alimentari
+eccetto fichi secchi da sottoporre a cernita o ad altro trattamento fisico prima del
+consumo umano o dell’utilizzazione quale ingrediente di derrate alimentari
+eccetto fichi secchi e loro prodotti di trasformazione, destinati al consumo umano
+diretto o all’utilizzazione quali ingredienti di derrate alimentari
 da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
 dell’utilizzazione quale ingrediente di derrate alimentari
-
-"
-Citrinina
-
-integratori alimentari a base di riso fermen- 2000
-tato dal fungo Monascus purpureus
-200
-Deossinivalenolo alimenti a base di cereali e altri alimenti
-destinati ai lattanti e ai bambini piccoli
-"
-avena non trasformata
-1750
-"
-cereali destinati al consumo umano diretto, 750
-farina di cereali, crusca e germi come
-prodotto finito commercializzato per il
-consumo umano diretto
-"
-cereali non trasformati
-1250
-"
-farina e prodotti della molitura del mais
-1250
-ottenuti per soffiatura o tostatura
-grano duro non trasformato
-1750
-"
-"
-mais non trasformato
-1750
-"
-pane, compresi piccoli prodotti da forno, 500
-prodotti di pasticceria, biscotteria, merende
-a base di cereali e cereali da colazione
-"
-pasta
-750
-prodotti della molitura del mais sotto forma 750
-"
-di semole, semolini e agglomerati in forma
-di pellet
-cereali e altri alimenti a base di mais
-200
-Fumonisine
-destinati ai lattanti e ai bambini piccoli
-(somma di B1
-e B2)
-
-11
-
-eccetto alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini
-piccoli, prodotti della molitura del mais sotto forma di semole, semolini o agglomerati in forma di pellet e farina, nonché prodotti della molitura del mais ottenuti per
-soffiatura o tostatura
-eccetto grano duro, avena e mais
-con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano
-diretto
-eccetto mais non trasformato destinato alla molitura ad umido
-
-secca, contenuto di acqua circa 12 %
-con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano
-diretto
+da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
+dell’utilizzazione quali ingredienti di derrate alimentari
+destinati al consumo umano diretto o all’utilizzazione quali ingredienti di derrate
+alimentari
+da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
+dell’utilizzazione quali ingredienti di derrate alimentari
+destinate al consumo umano diretto o all’utilizzazione quali ingredienti di derrate
+alimentari
 
 817.022.15
 
@@ -835,6 +763,112 @@ Tenore massimo
 
 Osservazioni
 
+10
+
+comprese miscele di spezie contenenti una o più delle suddette spezie; frutti secchi di
+paprica e peperoncino derivati da Capsicum spp., interi o in polvere, compreso pepe
+di Cayenna
+da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o
+dell’utilizzazione quale ingrediente di derrate alimentari
+
+Aflatossine
+paprica e peperoncino in polvere, pepe,
+(somma di B1, B2,noce moscata, zenzero, curcuma
+G1 e G2)
+"
+riso
+Deossinivalenolo
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+
+12
+
+alimenti a base di cereali e altri alimenti
+destinati ai lattanti e ai bambini piccoli
+avena non trasformata
+cereali destinati al consumo umano
+diretto, farina di cereali, crusca e germi
+come prodotto finito commercializzato
+per il consumo umano diretto
+cereali non trasformati
+farina e prodotti della molitura del mais
+ottenuti per soffiatura o tostatura
+grano duro non trasformato
+mais non trasformato
+pane, compresi piccoli prodotti da forno,
+prodotti di pasticceria, biscotteria, merende a base di cereali e cereali da colazione
+pasta
+prodotti della molitura del mais sotto
+forma di semole, semolini e agglomerati
+in forma di pellet
+
+10
+200
+1750
+750
+
+eccetto alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini
+piccoli
+
+1250
+1250
+
+eccetto grano duro, avena e mais
+con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano
+diretto
+
+1750
+1750
+500
+
+eccetto mais non trasformato destinato alla molitura ad umido
+
+750
+750
+
+secca, contenuto di acqua circa 12 %
+con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano
+diretto
+
+817.022.15
+
+O sui contaminanti
+
+1
+
+2
+
+3
+
+4
+
+Sostanza
+
+Derrata alimentare
+
+Tenore massimo
+(µg/kg)
+
+Osservazioni
+
+Fumonisine
+(somma di B1
+e B2)
+"
+
+cereali e altri alimenti a base di mais
+destinati ai lattanti e ai bambini piccoli
+
+200
+
 cereali da colazione e merende a base di
 mais
 farina e prodotti della molitura del mais
@@ -844,8 +878,9 @@ mais destinato al consumo umano diretto
 800
 
 "
-"
-"
+Fumonisine
+(somma di B1
+e B2)
 "
 "
 
@@ -865,8 +900,8 @@ di pellet
 0,5
 alimenti a base di cereali e altri alimenti
 destinati ai lattanti e ai bambini piccoli
-alimenti dietetici a fini medici speciali
 0,5
+alimenti dietetici a fini medici speciali
 destinati specificamente ai lattanti
 caffè solubile
 10
@@ -880,13 +915,13 @@ estratto di liquirizia
 "
 "
 
-frutta essiccata
+frutta secca
 glutine di frumento
 
 Ocratossina A
 "
 
-12
+13
 
 20
 8
@@ -908,7 +943,7 @@ non venduto direttamente ai consumatori
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -939,7 +974,23 @@ pepe, noce moscata, zenzero, curcuma
 
 15
 
-"
+frutti secchi di paprica e peperoncino derivati da Capsicum spp., interi o in polvere,
+compreso pepe di Cayenna
+comprese spezie essiccate, le miscele di spezie e le miscele di spezie contenenti
+Capsicum spp.
+eccetto alimenti dietetici a fini medici speciali, destinati specificatamente ai lattanti,
+alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli e
+glutine di frumento; compresi prodotti trasformati a base di cereali e cereali destinati
+al consumo umano diretto
+quale ingrediente per infusioni a base di erbe; Glycyrrhiza glabra, Glycyrrhiza inflata
+e altre specie
+mosto d’uva e mosto d’uva concentrato ricostituito destinati al consumo umano
+diretto
+secca
+eccetto vini liquorosi (vini con un tenore alcolico non inferiore al 15 % vol) e vini di
+frutta; compreso vino spumante
+
+Ocratossina A
 
 prodotti derivati da cereali non trasformati 3
 
@@ -958,32 +1009,13 @@ vino
 
 2
 
-frutti secchi di paprica e peperoncino derivati da Capsicum spp., interi o in polvere,
-compreso pepe di Cayenna
-comprese spezie essiccate, le miscele di spezie e le miscele di spezie contenenti
-Capsicum spp.
-eccetto alimenti dietetici a fini medici speciali, destinati specificatamente ai lattanti,
-alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli e
-glutine di frumento; compresi prodotti trasformati a base di cereali e cereali destinati
-al consumo umano diretto
-quale ingrediente per infusioni a base di erbe; Glycyrrhiza glabra, Glycyrrhiza inflata
-e altre specie
-mosto d’uva e mosto d’uva concentrato ricostituito destinati al consumo umano
-diretto
-secca
-eccetto vini liquorosi (vini con un tenore alcolico non inferiore al 15 % vol) e vini di
-frutta; compreso vino spumante
-
 "
 "
 "
 Patulina
 "
-"
-"
-"
 
-13
+14
 
 10
 2
@@ -991,110 +1023,15 @@ Patulina
 vino aromatizzato, bevande aromatizzate a 2
 base di vino e cocktail aromatizzati a base
 di vino
-alimenti destinati ai lattanti e ai bambini
 10
+alimenti destinati ai lattanti e ai bambini
 piccoli
 bevande spiritose, sidro e altre bevande
 50
 fermentate derivate dalle mele o contenenti
 succo di mela
-prodotti contenenti mele allo stato solido, 25
-compresi composta di mele e passato di
-mele
-sidro
-50
-sidro senz’alcool
-50
 
 eccetto alimenti a base di cereali
-
-eccetto succo di mela e prodotti contenenti mele allo stato solido per lattanti e bambini piccoli, e alimenti destinati ai lattanti e ai bambini piccoli diversi dagli alimenti a
-base di cereali; destinati al consumo diretto
-altro
-
-817.022.15
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-3
-
-4
-
-Sostanza
-
-Derrata alimentare
-
-Tenore massimo
-(µg/kg)
-
-Osservazioni
-
-"
-"
-
-Segale cornuta
-"
-Zearalenone
-"
-
-"
-"
-"
-"
-
-14
-
-succhi di frutta, succhi di frutta concentrati 50
-ricostituiti e nettari di frutta
-succo di mela e prodotti contenenti mele 10
-allo stato solido, compresi composta e
-passato di mele, per lattanti e bambini
-piccoli
-cereali
-500 000
-cereali in chicchi
-200 000
-20
-alimenti a base di cereali e altri alimenti
-destinati ai lattanti e ai bambini piccoli
-cereali e farina di cereali
-75
-
-cereali non trasformati
-derrate alimentari trasformate a base di
-mais, destinate ai lattanti e ai bambini
-piccoli
-farina e prodotti della molitura del mais
-ottenuti per soffiatura o tostatura
-mais, merende a base di mais e cereali da
-colazione a base di mais
-
-100
-20
-300
-100
-
-etichettati e venduti come tali
-
-se destinati alla molitura, prelievo di un campione di 1 kg
-se destinati al consumatore, prelievo di un campione di 1 kg
-eccetto alimenti a base di mais
-eccetto mais destinato al consumo umano diretto, merende a base di mais e cereali da
-colazione a base di mais, alimenti a base di cereali (esclusi quelli a base di mais) e
-altri alimenti destinati ai lattanti e ai bambini piccoli, derrate alimentari trasformate a
-base di mais destinate ai lattanti e ai bambini piccoli, prodotti della molitura del mais
-sotto forma di semole, semolini o agglomerati in forma di pellet, nonché farina e
-prodotti della molitura del mais ottenuti per soffiatura o tostatura; destinati al consumo umano diretto; crusca e germi come prodotto finito commercializzato per il
-consumo umano diretto
-diversi dal mais
-
-con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo
-umano diretto
-destinati al consumo umano diretto
 
 817.022.15
 
@@ -1121,9 +1058,102 @@ Osservazioni
 "
 "
 "
+Patulina
+
+Segale cornuta
+"
+Zearalenone
+"
+
+"
+"
 
 15
 
+prodotti contenenti mele allo stato solido, 25
+compresi composta di mele e passato di
+mele
+sidro
+50
+sidro senz’alcool
+50
+succhi di frutta, succhi di frutta concentrati 50
+ricostituiti e nettari di frutta
+succo di mela e prodotti contenenti mele 10
+allo stato solido, compresi composta e
+passato di mele, per lattanti e bambini
+piccoli
+cereali
+500 000
+cereali in chicchi
+200 000
+20
+alimenti a base di cereali e altri alimenti
+destinati ai lattanti e ai bambini piccoli
+cereali e farina di cereali
+75
+
+cereali non trasformati
+derrate alimentari trasformate a base di
+mais, destinate ai lattanti e ai bambini
+piccoli
+
+100
+20
+
+eccetto succo di mela e prodotti contenenti mele allo stato solido per lattanti e bambini piccoli, e alimenti destinati ai lattanti e ai bambini piccoli diversi dagli alimenti a
+base di cereali; destinati al consumo diretto
+altro
+
+etichettati e venduti come tali
+
+se destinati alla molitura, prelievo di un campione di 1 kg
+se destinati al consumatore, prelievo di un campione di 1 kg
+eccetto alimenti a base di mais
+eccetto mais destinato al consumo umano diretto, merende a base di mais e cereali da
+colazione a base di mais, alimenti a base di cereali (esclusi quelli a base di mais) e
+altri alimenti destinati ai lattanti e ai bambini piccoli, derrate alimentari trasformate a
+base di mais destinate ai lattanti e ai bambini piccoli, prodotti della molitura del mais
+sotto forma di semole, semolini o agglomerati in forma di pellet, nonché farina e
+prodotti della molitura del mais ottenuti per soffiatura o tostatura; destinati al consumo umano diretto; crusca e germi come prodotto finito commercializzato per il
+consumo umano diretto
+diversi dal mais
+
+817.022.15
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+3
+
+4
+
+Sostanza
+
+Derrata alimentare
+
+Tenore massimo
+(µg/kg)
+
+Osservazioni
+
+"
+"
+"
+Zearalenone
+"
+"
+
+16
+
+farina e prodotti della molitura del mais
+300
+ottenuti per soffiatura o tostatura
+mais, merende a base di mais e cereali da 100
+colazione a base di mais
 mais non trasformato
 350
 olio di mais
@@ -1135,6 +1165,9 @@ prodotti della molitura del mais sotto forma 200
 di semole, semolini e agglomerati in forma
 di pellet
 
+con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo
+umano diretto
+destinati al consumo umano diretto
 eccetto mais non trasformato destinato alla molitura ad umido
 raffinato
 eccetto merende a base di mais e cereali da colazione a base di mais; compresi piccoli
@@ -1144,9 +1177,9 @@ diretto
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
-Allegato 3
+Allegato 36
 (art. 2 cpv. 3 lett. c, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
 
 Tenori massimi per i metalli e i metalloidi
@@ -1160,8 +1193,8 @@ Parte A: spiegazioni
 7
 
 I tenori massimi si applicano alla parte commestibile delle derrate alimentari, salvo disposizioni contrarie.
-Per gli alimenti per lattanti e gli alimenti di proseguimento, compresi il latte per lattanti e il latte di proseguimento, i tenori massimi si riferiscono ai prodotti
-pronti al consumo (commercializzati come tali o ricostituiti secondo le istruzioni del fabbricante).
+Per gli alimenti per lattanti e gli alimenti di proseguimento, compresi il latte per lattanti e il latte di proseguimento, nonché per gli alimenti a base di cereali e gli
+altri alimenti destinati ai lattanti e ai bambini i tenori massimi si riferiscono ai prodotti nella forma in cui vengono messi in vendita.
 I tenori massimi si applicano ai prodotti ben lavati o puliti (polvere, terra).
 I tenori massimi si applicano alle patate sbucciate.
 Per le conserve in scatola, i tenori massimi si riferiscono alla merce sgocciolata.
@@ -1186,33 +1219,43 @@ Tenore massimo
 
 Osservazioni
 
-Arsenico (inorganico)
+Arsenico
+(inorganico)
 "
 "
-"
+Arsenico
+(inorganico)
 "
 
 alga bruna Sargassum fusiforme (Hizikia fusiformis)
 
 35
 
+riferito alla materia secca
+
 bevande senz’alcool
 biscotti di riso, gallette di riso, cracker di riso e torte di riso
 collagene
-gelatina
 
 0,1
 0,3
 1
-1
-
-16
 
 altre
 
+gelatina
+
+1
+
+6
+
+17
+
+Aggiornato dai n. II e III dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539).
+
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -1268,8 +1311,6 @@ alimenti per lattanti e alimenti di proseguimento a base di proteine o di
 idrolizzati proteici di latte vaccino
 "
 arachidi
-bevande senz’alcool
-carne di equini
 
 0,1
 0,1
@@ -1291,10 +1332,8 @@ carne di equini
 "
 "
 "
-"
-"
 
-17
+18
 
 riferito alla massa secca
 
@@ -1310,16 +1349,12 @@ in polvere
 
 0,005
 0,5
-0,01
-0,2
 
 liquidi
-altre
-eccetto frattaglie
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 1
 
@@ -1338,6 +1373,8 @@ Tenore massimo
 
 Osservazioni
 
+Cadmio
+"
 "
 "
 "
@@ -1349,6 +1386,8 @@ Osservazioni
 "
 "
 
+bevande senz’alcool
+carne di equini
 carni di bovini, ovini, suini e pollame
 cefalopodi
 cereali in chicchi
@@ -1360,6 +1399,8 @@ gelatina e collagene
 granchi e crostacei analoghi (Brachyura e Anomura)
 integratori alimentari
 
+0,01
+0,2
 0,05
 1
 0,1
@@ -1371,26 +1412,26 @@ integratori alimentari
 0,5
 1
 
+altre
+eccetto frattaglie
 eccetto frattaglie
 senza visceri
 eccetto frumento e riso
 muscolo delle appendici e dell’addome
 
 "
+"
+"
+"
+Cadmio
+
+19
 
 integratori alimentari composti esclusivamente o principalmente da alghe 3
 marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi
 essiccati
 microalghe
 0,5
-
-"
-"
-"
-"
-
-18
-
 molluschi bivalvi
 muscolo di pesce
 muscolo di pesce dei seguenti pesci:
@@ -1415,7 +1456,7 @@ altri
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -1450,10 +1491,8 @@ Osservazioni
 "
 "
 Cobalto
-"
-Cromo
 
-19
+20
 
 muscolo di pesce dei seguenti pesci:
 0,1
@@ -1487,25 +1526,21 @@ verdure a gambo, ortaggi a radice e tubero
 vermut e bitter senz’alcool
 vino
 birra
-birra senz’alcool
-collagene
 
 0,03
 0,01
 0,2
-0,2
-10
 
 eccetto semi oleosi per la produzione di oli commestibili
 
-altra
+altra, eccetto frutti a guscio
 
 eccetto sedano, sedano rapa, pastinaca, salsefrica e
 rafano
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 1
 
@@ -1525,13 +1560,19 @@ Tenore massimo
 Osservazioni
 
 "
+Cromo
+"
 Mercurio
 "
 
+birra senz’alcool
+collagene
 gelatina
 bevande senz’alcool
 crostacei
 
+0,2
+10
 10
 0,005
 0,5
@@ -1547,8 +1588,10 @@ granchi e crostacei analoghi (Brachyura e Anomura)
 
 "
 "
+"
 
 integratori alimentari
+molluschi bivalvi
 muscolo di pesce dei seguenti pesci:
 rana pescatrice (Lophius species)
 pesce lupo (Anarhichas lupus)
@@ -1562,12 +1605,12 @@ marlin (Makaira species)
 rombo del genere Lepidorhombus (Lepidorhombus species)
 triglia (Mullus species)
 abadeco (Genypterus blacodes)
-luccio (Esox lucius)
 
 0,1
+0,5
 1
 
-20
+21
 
 altre
 il tenore massimo si applica al muscolo delle appendici e dell’addome
@@ -1575,7 +1618,7 @@ il tenore massimo si applica al muscolo delle appendici
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -1601,9 +1644,8 @@ Osservazioni
 "
 Nichelio
 "
-"
-Piombo
 
+luccio (Esox lucius)
 palamita bianca (Orcynopsis unicolor)
 cappellano (Tricopterus minutes)
 squalo portoghese (Centroscymnus coelolepis)
@@ -1631,18 +1673,14 @@ grasso commestibile
 0,2
 0,2
 margarine
-minarina
-0,2
-aceto di fermentazione
-0,2
 
-21
+22
 
 altri
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 1
 
@@ -1661,6 +1699,12 @@ Tenore massimo
 
 Osservazioni
 
+Nichelio
+Piombo
+"
+
+0,2
+0,2
 0,05
 
 eccetto bevande
@@ -1675,6 +1719,8 @@ commercializzati in polvere
 "
 "
 
+minarina
+aceto di fermentazione
 alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini
 piccoli
 alimenti a fini medici speciali destinati specificamente ai lattanti e ai
@@ -1686,7 +1732,7 @@ bacche di sambuco
 bevande per lattanti e bambini piccoli, etichettate e vendute come tali
 
 0,01
-0,02
+0,05
 0,01
 0,2
 0,03
@@ -1725,9 +1771,6 @@ frutta
 0,5
 0,1
 
-"
-"
-
 frutti del corbezzolo
 gelatina e collagene
 
@@ -1735,9 +1778,11 @@ gelatina e collagene
 5
 
 "
+
+Piombo
 "
 
-22
+23
 
 altre; commercializzate allo stato liquido o da
 ricostituire secondo le istruzioni del produttore,
@@ -1747,12 +1792,12 @@ altre
 eccetto frattaglie
 senza visceri
 muscolo delle appendici e dell’addome
-eccetto bacche di sambuco, frutti del corbezzolo,
-mirtilli giganti americani, ribes a grappolie
+eccetto frutta a guscio, mirtilli giganti americani,
+ribes, sambuco e frutti del corbezzolo
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -1793,7 +1838,6 @@ succhi di frutta, succhi di frutta concentrati ricostituiti e nettari di frutta
 vermut e bitter senz’alcool
 verdura
 verdure a foglia
-verdure a frutto
 
 0,1
 3
@@ -1819,9 +1863,8 @@ verdure a frutto
 "
 "
 "
-"
 
-23
+24
 
 0,2
 0,1
@@ -1840,19 +1883,17 @@ verdure a frutto
 0,2
 0,1
 0,3
-0,05
 
 compreso grasso del latte
 riferito alla sostanza secca; coltivati all’aperto
 
 altri
-altra
+altra, eccetto alghe
 eccetto erbe fresche
-eccetto mais dolce
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 1
 
@@ -1871,18 +1912,16 @@ Tenore massimo
 
 Osservazioni
 
+Piombo
 "
 
+verdure a frutto
 vino
 
+0,05
 0,2
 
-"
-
-"
-
-0,15
-
+eccetto mais dolce
 eccetto vino liquoroso, sidro, sidro di pere e vino di
 frutta; delle raccolte dal 2001 al 2015; compreso
 vino spumante
@@ -1893,13 +1932,18 @@ delle raccolte dal 2001 al 2015
 
 "
 "
+"
 Stagno (inorganico)
 "
 "
 "
 "
 
-24
+25
+
+"
+
+0,15
 
 vino aromatizzato, bevande aromatizzate a base di vino e cocktail aromatiz- 0,2
 zati a base di vino
@@ -1932,7 +1976,7 @@ eccetto bevande
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 Allegato 4
 (art. 2 cpv. 3 lett. d, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
@@ -1981,9 +2025,9 @@ a seconda del contenuto di materia secca del prodotto.
 
 "
 
-25
+26
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 817.022.15
 Allegato 5
@@ -1999,7 +2043,7 @@ Parte A: spiegazioni
 
 6
 
-26
+27
 
 I tenori massimi si applicano alla parte commestibile delle derrate alimentari, salvo disposizioni contrarie.
 Qualora i pesci siano destinati ad essere consumati per intero, il tenore massimo si applica all’intero pesce.
@@ -2018,7 +2062,7 @@ I tenori massimi sono fissati per i seguenti parametri:
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 Parte B: tabella 1
 1
@@ -2102,11 +2146,11 @@ TEF
 
 Abbreviazioni: T = tetra; Pe = penta; Hx = esa; Hp = epta; O = octa; CDD = clorodibenzo-p-diossina; CDF = clorodibenzofurano; CB = clorobinefile
 
-27
+28
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 Parte C: tabella 2
 1
@@ -2115,45 +2159,49 @@ Parte C: tabella 2
 
 3
 
+4
+
 Parametro
 
 Derrata alimentare
 
 Tenore massimo
 
+Osservazioni
+
 carne di bovini e ovini e prodotti a base di carne 2,5 pg/g
 Somma di
 diossine (OMS- di bovini e ovini
 PCDD/F-TEQ)
-1,75 pg/g
 "
 carne di pollame e prodotti a base di carne di
+1,75 pg/g
 pollame
+1 pg/g
 "
 carne suina e prodotti a base di carne suina
-1 pg/g
 "
 derrate alimentari destinate ai lattanti e ai bambi- 0,1 pg/g
 ni piccoli
-0,3 pg/g
 "
 fegato di bovini, pollame e suini e prodotti
+0,3 pg/g
 derivati
 "
 fegato di ovini e prodotti derivati
 1,25 pg/g
-"
 grasso di bovini e ovini
 2,5 pg/g
 "
+"
 grasso di pollame
 1,75 pg/g
+"
 grasso di suini
 1 pg/g
-"
+2,5 pg/g
 "
 latte crudo e prodotti lattiero caseari
-2,5 pg/g
 "
 miscele di grassi animali
 1,5 pg/g
@@ -2165,13 +2213,10 @@ muscolo di pesce d’acqua dolce selvatico
 3,5 pg/g
 "
 
-28
+29
 
 muscolo di pesce, prodotti della pesca e prodotti 3,5 pg/g
 derivati
-
-4
-Osservazioni
 
 eccetto frattaglie; riferito al grasso
 eccetto frattaglie; riferito al grasso
@@ -2189,6 +2234,88 @@ eccetto specie di pesce diadrome catturate in acqua dolce e prodotti derivati;
 riferito al peso fresco
 altri; riferito al peso fresco; crostacei: il tenore massimo si applica al muscolo
 delle appendici e dell’addome. Granchi e crostacei analoghi (Brachyura e Anomura): il tenore massimo si applica al muscolo delle appendici
+
+817.022.15
+
+Derrate alimentari e oggetti d’uso
+
+1
+
+2
+
+3
+
+4
+
+Parametro
+
+Derrata alimentare
+
+Tenore massimo
+
+Osservazioni
+
+muscolo di spinarolo selvatico e prodotti derivati 3,5 pg/g
+Somma di
+diossine (OMSPCDD/F-TEQ)
+1,75 pg/g
+"
+oli di organismi marini quali olio estratto dal
+corpo del pesce, dal suo fegato e oli di altri
+organismi marini destinati al consumo umano
+"
+oli e grassi vegetali
+0,75 pg/g
+2,5 pg/g
+"
+uova di galline e ovoprodotti
+carne di bovini e ovini e prodotti a base di carne 4 pg/g
+Somma di
+di bovini e ovini
+diossine e dlPCB (OMSPCDD/ F-PCBTEQ)
+"
+carne di pollame e prodotti a base di carne di
+3 pg/g
+pollame
+"
+carne suina e prodotti a base di carne suina
+1,25 pg/g
+"
+derrate alimentari destinate ai lattanti e ai bambi- 0,2 pg/g
+ni piccoli
+"
+fegato di bovini, pollame e suini e prodotti
+0,5 pg/g
+derivati
+"
+fegato di ovini e prodotti derivati
+2 pg/g
+"
+fegato di pesce e prodotti derivati
+20 pg/g
+"
+
+30
+
+grasso di bovini e ovini
+
+4 pg/g
+
+riferito al peso fresco
+riferito al grasso
+riferito al grasso
+riferito al grasso
+eccetto frattaglie; riferito al grasso
+
+eccetto frattaglie; riferito al grasso
+eccetto frattaglie; riferito al grasso
+riferito al peso fresco
+riferito al peso fresco
+riferito al peso fresco
+eccetto oli di organismi marini quali olio estratto dal corpo del pesce, dal suo
+fegato e oli di altri organismi marini destinati al consumo umano; riferito al peso
+fresco
+riferito al grasso
 
 817.022.15
 
@@ -2212,104 +2339,26 @@ Osservazioni
 
 "
 "
-
-muscolo di spinarolo selvatico e prodotti derivati 3,5 pg/g
-1,75 pg/g
-oli di organismi marini quali olio estratto dal
-corpo del pesce, dal suo fegato e oli di altri
-organismi marini destinati al consumo umano
-oli e grassi vegetali
-0,75 pg/g
-uova di galline e ovoprodotti
-2,5 pg/g
-carne di bovini e ovini e prodotti a base di carne 4 pg/g
-di bovini e ovini
-
-"
 "
 Somma di
 diossine e dlPCB (OMSPCDD/ F-PCBTEQ)
-3 pg/g
-"
-carne di pollame e prodotti a base di carne di
-pollame
-"
-carne suina e prodotti a base di carne suina
-1,25 pg/g
-"
-derrate alimentari destinate ai lattanti e ai bambi- 0,2 pg/g
-ni piccoli
-"
-fegato di bovini, pollame e suini e prodotti
-0,5 pg/g
-derivati
-"
-fegato di ovini e prodotti derivati
-2 pg/g
-"
-fegato di pesce e prodotti derivati
-20 pg/g
-"
-"
-"
-"
 "
 
-29
-
-grasso di bovini e ovini
 grasso di pollame
 grasso di suini
 latte crudo e prodotti lattiero caseari
 miscele di grassi animali
 
-4 pg/g
 3 pg/g
 1,25 pg/g
 5,5 pg/g
 2,5 pg/g
 
-riferito al peso fresco
-riferito al grasso
-riferito al grasso
-riferito al grasso
-eccetto frattaglie; riferito al grasso
-
-eccetto frattaglie; riferito al grasso
-eccetto frattaglie; riferito al grasso
-riferito al peso fresco
-riferito al peso fresco
-riferito al peso fresco
-eccetto oli di organismi marini quali olio estratto dal corpo del pesce, dal suo
-fegato e oli di altri organismi marini destinati al consumo umano; riferito al peso
-fresco
-riferito al grasso
 riferito al grasso
 riferito al grasso
 riferito al grasso; compreso grasso del burro
 riferito al grasso
 
-817.022.15
-
-Derrate alimentari e oggetti d’uso
-
-1
-
-2
-
-3
-
-4
-
-Parametro
-
-Derrata alimentare
-
-Tenore massimo
-
-Osservazioni
-
-"
 "
 
 muscolo di anguilla selvatica (Anguilla anguilla) 10 pg/g
@@ -2343,11 +2392,6 @@ carne suina e prodotti a base di carne suina
 40 ng/g
 derrate alimentari destinate ai lattanti e ai bambi- 1 ng/g
 ni piccoli
-fegato di bovini, pollame e suini e prodotti
-3 ng/g
-derivati
-fegato di ovini e prodotti derivati
-3 ng/g
 
 "
 "
@@ -2356,10 +2400,8 @@ iPCB
 "
 "
 "
-"
-"
 
-30
+31
 
 riferito al peso fresco
 eccetto specie di pesce diadrome catturate in acqua dolce e prodotti derivati;
@@ -2374,12 +2416,10 @@ eccetto frattaglie; riferito al grasso
 eccetto frattaglie; riferito al grasso
 eccetto frattaglie; riferito al grasso
 riferito al peso fresco
-riferito al peso fresco
-riferito al peso fresco
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -2397,12 +2437,35 @@ Tenore massimo
 
 Osservazioni
 
+Somma degli
+iPCB
+"
 "
 
+fegato di bovini, pollame e suini e prodotti
+derivati
+fegato di ovini e prodotti derivati
 fegato di pesce e prodotti derivati
 
+3 ng/g
+
+riferito al peso fresco
+
+3 ng/g
 200 ng/g
 
+riferito al peso fresco
+eccetto oli di organismi marini quali olio estratto dal corpo del pesce, dal suo
+fegato e oli di altri organismi marini destinati al consumo umano; riferito al peso
+fresco
+riferito al grasso
+riferito al grasso
+riferito al grasso
+riferito al grasso; compreso grasso del burro
+riferito al grasso
+riferito al peso fresco
+
+"
 "
 "
 "
@@ -2416,26 +2479,15 @@ grasso di pollame
 40 ng/g
 grasso di suini
 40 ng/g
-40 ng/g
 latte crudo e prodotti lattiero caseari
-miscele di grassi animali
 40 ng/g
+40 ng/g
+miscele di grassi animali
 muscolo di anguilla selvatica (Anguilla anguilla) 300 ng/g
 e prodotti derivati
 pesce d’acqua dolce selvatico
 125 ng/g
 
-eccetto oli di organismi marini quali olio estratto dal corpo del pesce, dal suo
-fegato e oli di altri organismi marini destinati al consumo umano; riferito al peso
-fresco
-riferito al grasso
-riferito al grasso
-riferito al grasso
-riferito al grasso; compreso grasso del burro
-riferito al grasso
-riferito al peso fresco
-
-"
 "
 
 muscolo di pesce, prodotti della pesca e prodotti 75 ng/g
@@ -2449,15 +2501,15 @@ muscolo di spinarolo selvatico e prodotti derivati 200 ng/g
 oli di organismi marini quali olio estratto dal
 corpo del pesce, dal suo fegato e oli di altri
 organismi marini destinati al consumo umano
-oli e grassi vegetali
 40 ng/g
+oli e grassi vegetali
 uova di galline e ovoprodotti
 40 ng/g
 
 "
 "
 
-31
+32
 
 eccetto specie di pesce diadrome catturate in acqua dolce e prodotti derivati;
 riferito al peso fresco
@@ -2470,7 +2522,7 @@ riferito al grasso
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 Allegato 6
 (art. 2 cpv. 3 lett. f, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
@@ -2519,6 +2571,7 @@ specificamente ai lattanti
 alimenti per lattanti e alimenti di proseguimento
 carne e prodotti a base di carne
 "
+chips di banana
 
 1
 
@@ -2526,12 +2579,14 @@ carne e prodotti a base di carne
 "
 "
 "
+Benzo(a)pirene
 
-32
+33
 
 1
 1
 5
+2
 2
 
 compresi latte per lattanti e latte di proseguimento
@@ -2540,7 +2595,7 @@ affumicati
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -2560,12 +2615,9 @@ Tenore massimo
 Osservazioni
 
 "
-"
 
-chips di banana
 crostacei
 
-2
 2
 
 "
@@ -2579,6 +2631,10 @@ integratori alimentari contenenti prodotti vegetali
 
 10
 3
+
+affumicati; il tenore massimo si applica al muscolo delle appendici e
+dell’addome
+essiccate
 
 "
 "
@@ -2597,10 +2653,10 @@ molluschi bivalvi
 6
 "
 5
-2
 muscolo di pesce e prodotti della pesca
-oli e grassi destinati al consumo umano diretto o
 2
+2
+oli e grassi destinati al consumo umano diretto o
 all’utilizzazione quali ingredienti di derrate alimentari
 olio di cocco
 2
@@ -2620,11 +2676,7 @@ spratti (Sprattus sprattus)
 10
 5
 
-33
-
-affumicati; il tenore massimo si applica al muscolo delle appendici e
-dell’addome
-essiccate
+34
 
 affumicati; il tenore massimo si applica al muscolo delle appendici
 eccetto integratori alimentari contenenti oli vegetali; compresi integratori alimentari contenenti propoli, pappa reale o spirulina; compresi loro
@@ -2643,7 +2695,7 @@ compresi spratti in scatola; affumicati
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 1
 
@@ -2710,7 +2762,7 @@ integratori alimentari contenenti prodotti vegetali
 molluschi bivalvi
 "
 
-34
+35
 
 35
 30
@@ -2731,7 +2783,7 @@ freschi, refrigerati o congelati
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -2750,18 +2802,18 @@ Tenore massimo
 
 Osservazioni
 
-"
-"
-"
-
-muscolo di pesce e prodotti della pesca
+Somma di benmuscolo di pesce e prodotti della pesca
 12
+zo(a)pirene, benzo(a)antracene,
+benzo(b)fluorantene
+e crisene
 10
+"
 oli e grassi destinati al consumo umano diretto o
 all’utilizzazione quali ingredienti di derrate alimentari
+"
 olio di cocco
 20
-
 "
 
 semi di cacao e prodotti derivati
@@ -2777,9 +2829,10 @@ spratti (Sprattus sprattus)
 50
 30
 
-35
+36
 
 eccetto spratti, spratti in scatola, molluschi bivalvi; affumicati
+
 eccetto burro di cacao e olio di cocco
 olio di cocco destinato al consumo diretto nell’alimentazione umana o a
 essere usato come ingrediente di derrate alimentari
@@ -2790,7 +2843,7 @@ compresi spratti in scatola; affumicati
 
 817.022.15
 
-Derrate alimentari e oggetti d’uso
+O sui contaminanti
 
 Allegato 7
 (art. 2 cpv. 3 lett. g, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
@@ -2840,13 +2893,13 @@ deve superare il livello di ciromazina.
 
 "
 
-36
+37
 
 817.022.15
 
-O sui contaminanti
+Derrate alimentari e oggetti d’uso
 
-Allegato 8
+Allegato 87
 (art. 2 cpv. 3 lett. h, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
 
 Tenori massimi di tossine vegetali naturali
@@ -2869,42 +2922,77 @@ Sostanza
 Derrata alimentare
 
 Tenore massimo
-(g/kg)
 
 Osservazioni
 
-Acido erucico
+20 µg/kg
 
-alimenti con aggiunta di oli e grassi
+non trasformati interi, macinati, moliti, frantumati, tritati immessi sul mercato per
+il consumatore finale
+
+50 g/kg
+
+eccetto alimenti per lattanti e alimenti di proseguimento; il tenore massimo si riferisce
+al tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente
+lipidica degli alimenti
+il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale
+di acidi grassi nella componente lipidica degli alimenti
+
+Acido cianiSemi di albicocca
+drico, compreso lʼacido
+cianidrico
+legato in glicosidi cianogenici
+Acido erucico alimenti con aggiunta di oli e grassi
 vegetali
+"
 
-50
+7
 
-alimenti per lattanti e alimenti di proseguimento
+38
+
+alimenti per lattanti e alimenti
+di proseguimento
+
+10 g/kg
+
+Aggiornato dal n. III dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539).
+
+817.022.15
+
+O sui contaminanti
+
+1
+
+2
+
+3
+
+4
+
+Sostanza
+
+Derrata alimentare
+
+Tenore massimo
+
+Osservazioni
+
 oli e grassi vegetali
 
-10
+50 g/kg
 
-eccetto alimenti per lattanti e alimenti di proseguimento; il tenore massimo si riferisce al
-tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente
-lipidica degli alimenti
-il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di
-acidi grassi nella componente lipidica degli alimenti
-il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di
-acidi grassi nella componente lipidica degli alimenti
+il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale
+di acidi grassi nella componente lipidica degli alimenti
 
 "
-"
 
-37
-
-50
+39
 
 817.022.15
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 9
+Allegato 98
 (art. 2 cpv. 3 lett. i, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
 
 Tenori massimi di ulteriori contaminanti nelle derrate alimentari
@@ -2943,14 +3031,13 @@ ASP (amnesic shellfish
 poison)
 Azaspiracidi
 Dinophysitossine
-Pectenotossine
+8
 
-38
+40
 
 20 mg/kg
 160 µg/kg
 
-"
 "
 "
 "
@@ -2961,7 +3048,8 @@ acido okadaico, dinophysitossine e pectenotossine complessivamente, in equivalen
 vedi acido domoico
 in equivalente azaspiracido
 vedi acido okadaico
-vedi acido okadaico
+
+Aggiornato dal n. III dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539).
 
 817.022.15
 
@@ -2985,6 +3073,7 @@ Osservazioni
 
 800 µg/kg
 
+vedi acido okadaico
 somma
 
 nr
@@ -2994,12 +3083,14 @@ vedi PSP
 il metodo più sensibile
 in equivalente yessotossine
 
+Pectenotossine
 PSP (paralytic shellfish
 poison)
 Sassitossina
 Tossina botulinica
 Yessotossine
 
+"
 "
 "
 derrate alimentari in generale
@@ -3022,10 +3113,9 @@ Metanolo
 "
 "
 "
-"
-"
+Metanolo
 
-39
+41
 
 acquavite di frutta a nocciolo
 acquavite di vinaccia di frutta a
@@ -3042,7 +3132,6 @@ acquavite di more
 acquavite di pere
 acquavite di pere williams
 acquavite di pesche
-acquavite di prugne
 
 70 mg/l
 70 mg/l
@@ -3064,14 +3153,12 @@ riferito all’alcool puro; totale come HCN
 1200 g/hl
 1350 g/hl
 1200 g/hl
-1200 g/hl
 
 riferito all’alcool puro
 "
 "
 altra; riferito all’alcool puro
 riferito all’alcool puro
-"
 "
 "
 "
@@ -3111,8 +3198,10 @@ Osservazioni
 "
 "
 "
+"
 Nitrosamine volatili
 
+acquavite di prugne
 acquavite di vinaccia di frutta
 acquavite di ribes rosso
 acquavite di sambuco
@@ -3126,6 +3215,7 @@ london gin
 vodka
 birra
 
+1200 g/hl
 1500 g/hl
 1350 g/hl
 1350 g/hl
@@ -3133,12 +3223,13 @@ birra
 1350 g/hl
 1200 g/hl
 200 g/hl
-30 g/hl
+1000 g/hl
 200 g/hl
 5 g/hl
 10 g/hl
 0,5 µg/kg
 
+"
 "
 "
 "
@@ -3165,15 +3256,11 @@ bevande alcoliche
 bevande senz’alcool
 bevande spiritose
 derrate alimentari vegetali
-olio di semi di canapa
-paste alimentari
 
 200 µg/kg
 200 µg/kg
 5 mg/kg
 1 mg/kg
-20 mg/kg
-2 mg/kg
 
 eccetto bevande spiritose; prodotti con ingredienti di canapa
 prodotti con ingredienti di canapa; riferito alla preparazione pronta al consumo
@@ -3187,12 +3274,8 @@ Delta 9"
 "
 "
 "
-"
-"
 
-40
-
-prodotti con ingredienti di canapa; riferito alla sostanza secca
+42
 
 817.022.15
 
@@ -3214,27 +3297,36 @@ Tenore massimo
 
 Osservazioni
 
+Tetraidrocannabinolo,
+Delta 9"
+"
+"
+
+olio di semi di canapa
+
+20 mg/kg
+
+paste alimentari
 semi di canapa
 tè di erbe e di frutti
 
+2 mg/kg
 10 mg/kg
 200 µg/kg
 
+43
+
+prodotti con ingredienti di canapa; riferito alla sostanza secca
 riferito alla massa secca
 prodotti con ingredienti di canapa; riferito alla preparazione pronta al consumo,
 15 g di parti di pianta per kg d’acqua, aspergere con acqua bollente e mantenere a
 una temperatura di 85 °C per 30 minuti
 
-"
-"
-
-41
-
 817.022.15
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 10
+Allegato 109
 (art. 3, 4 cpv. 4, 5 cpv. 1 e 2, nonché 7 cpv. 1)
 
 Tenori massimi dei radionuclidi a seguito di un incidente nucleare o in qualsiasi altro caso di emergenza
@@ -3247,6 +3339,10 @@ Parte A: spiegazioni
 5
 6
 
+9
+
+44
+
 I tenori massimi si applicano, salvo indicazione contraria nella lista, alla parte commestibile della derrata alimentare ben lavata o pulita (polvere, terra).
 Il livello applicabile ai prodotti concentrati o essiccati è calcolato sulla base del prodotto ricostituito pronto al consumo.
 Le concentrazioni massime valgono per il rispettivo gruppo di radionuclidi. Nel gruppo di nuclidi esse valgono per la somma delle attività misurate.
@@ -3256,6 +3352,12 @@ Le derrate alimentari liquide sono bevande, bevande alcoliche e aceto, anche con
 Le «derrate alimentari secondarie» sono derrate alimentari di relativa importanza dietetica che rappresentano soltanto un contributo marginale nel consumo
 alimentare della popolazione. Ne fanno parte le derrate alimentari elencate nella parte B, tabella 1.
 
+Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539).
+
+O sui contaminanti
+
+817.022.15
+
 Parte B: tabella 1
 Derrate alimentari secondarie
 
@@ -3264,17 +3366,8 @@ Oli essenziali (deterpenati o no) compresi quelli detti «concreti» o «assolut
 nei prodotti analoghi, ottenute per «enfleurage» o macerazione; sottoprodotti terpenici residuali della deterpenazione degli oli essenziali; acque distillate aromatiche
 e soluzioni acquose di oli essenziali
 Grassi ed oli e loro frazioni, di pesci o di mammiferi marini, anche raffinati, ma non modificati chimicamente
-Verdura, frutta, noci, scorze di frutta ed altre parti di piante, cotte negli zuccheri o candite (sgocciolate, diacciate o cristallizzate)
+Verdura, frutta, frutta a guscio, scorze di frutta ed altre parti di piante, cotte negli zuccheri o candite (sgocciolate, diacciate o cristallizzate)
 Garofani (antofilli, chiodi e steli)
-
-42
-
-O sui contaminanti
-
-817.022.15
-
-Derrate alimentari secondarie
-
 Lieviti, vivi o morti; altri microrganismi monocellulari morti; lieviti in polvere, preparati
 Coni di luppolo freschi o secchi, anche tritati, macinati o in forma di pellet; luppolina
 Zenzero, zafferano, curcuma, timo, foglie di alloro, curry e altre spezie
@@ -3292,6 +3385,15 @@ Noci moscate, macis, amomi e cardamomi
 Provitamine e vitamine, naturali o riprodotte per sintesi, compresi i concentrati naturali, e loro derivati utilizzati principalmente come vitamine, miscelati o non
 miscelati fra loro, anche disciolti in qualsiasi soluzione
 Pepe del genere Piper; pimenti del genere Capsicum o del genere Pimenta, essiccati, tritati o polverizzati
+
+45
+
+817.022.15
+
+Derrate alimentari e oggetti d’uso
+
+Derrate alimentari secondarie
+
 Succhi ed estratti vegetali; sostanze pectiche, pectinati e pectati; agar-agar e altre mucillagini e ispessenti derivati da vegetali, anche modificati
 Scorze di agrumi o di meloni, comprese quelle di angurie, fresche, congelate, presentate in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne
 temporaneamente la conservazione, oppure secche
@@ -3300,19 +3402,11 @@ Tartufi, freschi e refrigerati
 Tartufi, secchi, anche tagliati in pezzi o a fette oppure tritati o polverizzati, ma non altrimenti preparati
 Tartufi, preparati o conservati ma non nell’aceto o acido acetico
 Vaniglia
-
-43
-
-817.022.15
-
-Derrate alimentari e oggetti d’uso
-
 Radici di manioca, d’arrow-root o di salep, topinambur, patate dolci e altre simili radici e tuberi ad alto tenore di fecola o di inulina, freschi, refrigerati, congelati o
 essiccati, anche tagliati in pezzi o agglomerati in forma di pellet; midollo della palma a sago
 Cannella e fiori di cinnamomo
 
-Parte C: t
-abella 2
+Parte C: tabella 2
 1
 
 2
@@ -3335,21 +3429,10 @@ Altri radionuclidi con un tempo di
 dimezzamento di oltre 10 giorni,
 eccetto C-14, tritio e K-40
 "
+Altri radionuclidi con un tempo di
+dimezzamento di oltre 10 giorni,
+eccetto C-14, tritio e K-40
 "
-"
-"
-Isotopi di iodio
-"
-"
-"
-"
-Isotopi di plutonio ed elementi del
-gruppo dei transplutonici
-"
-"
-"
-"
-Isotopi di stronzio
 
 alimenti per lattanti e di proseguimento
 
@@ -3359,56 +3442,20 @@ specialmente Cs-134 e Cs-137
 
 derrate alimentari di minor significato
 derrate alimentari in generale
-derrate alimentari liquide
-latte e derivati del latte
-alimenti per lattanti e di proseguimento
-derrate alimentari di minor significato
-derrate alimentari in generale
-derrate alimentari liquide
-latte e derivati del latte
-alimenti per lattanti e di proseguimento
 
 12 500
 1250
-1000
-1000
-150
-20 000
-2000
-500
-500
-1
 
 "
 altre, specialmente Cs-134 e Cs-137
-specialmente Cs-134 e Cs-137
-"
-specialmente I-131
-"
-altre; specialmente I-131
-specialmente I-131
-"
-emittenti particelle alfa, specialmente Pu-239 e Am-241
 
-derrate alimentari di minor significato
-derrate alimentari in generale
 derrate alimentari liquide
-latte e derivati del latte
-alimenti per lattanti e di proseguimento
 
-800
-80
-20
-20
-75
+1000
 
-"
-altre; emittenti particelle alfa, specialmente Pu-239 e Am-241
-emittenti particelle alfa, specialmente Pu-239 e Am-241
-"
-specialmente Sr-90
+specialmente Cs-134 e Cs-137
 
-44
+46
 
 817.022.15
 
@@ -3432,30 +3479,82 @@ Bq/kg
 
 Osservazioni
 
+"
+Isotopi di iodio
+"
+"
+"
+"
+Isotopi di plutonio ed elementi del
+gruppo dei transplutonici
+"
+"
+"
+"
+Isotopi di stronzio
+"
+"
+"
+"
+
+latte e derivati del latte
+alimenti per lattanti e di proseguimento
+derrate alimentari di minor significato
+derrate alimentari in generale
+derrate alimentari liquide
+latte e derivati del latte
+alimenti per lattanti e di proseguimento
+
+1000
+150
+20 000
+2000
+500
+500
+1
+
+"
+specialmente I-131
+"
+altre; specialmente I-131
+specialmente I-131
+"
+emittenti particelle alfa, specialmente Pu-239 e Am-241
+
+derrate alimentari di minor significato
+derrate alimentari in generale
+derrate alimentari liquide
+latte e derivati del latte
+alimenti per lattanti e di proseguimento
 derrate alimentari di minor significato
 derrate alimentari in generale
 derrate alimentari liquide
 latte e derivati del latte
 
+800
+80
+20
+20
+75
 7500
 750
 125
 125
 
 "
+altre; emittenti particelle alfa, specialmente Pu-239 e Am-241
+emittenti particelle alfa, specialmente Pu-239 e Am-241
+"
+specialmente Sr-90
+"
 altre; specialmente Sr-90
 specialmente Sr-90
 "
 
-"
-"
-"
-"
-
-45
+47
 
 817.022.15
 
-46
+48
 
 Derrate alimentari e oggetti d’uso
