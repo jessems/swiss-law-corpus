@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/182057/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/182058/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur le personnel de l'Etat du Valais
 (OcPers)
-du 22.06.2011 (état 01.07.2011)
+du 22.06.2011 (état 01.05.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -677,22 +677,29 @@ Le Conseil d’Etat arrête par voie de directives les dispositions nécessaires
 3
 
 Art. 33
-1
 
 Lieu de travail
 
-Un lieu de travail est attribué à chaque employé.
+Un lieu de travail est attribué à chaque employé. Ce dernier doit figurer
+dans la décision d’engagement. *
+1
 
 Si l’activité l’exige, plusieurs lieux de travail peuvent être attribués à un
 employé. Ces derniers doivent figurer dans la décision d’engagement.
 2
 
-Le lieu de travail peut être modifié conformément à l’article 54 alinéa 3 LcPers, ce par décision complémentaire de l’autorité d’engagement.
+Si les besoins organisationnels du service l’exigent, une adaptation des
+lieux de travail multiples au sein d’un même service relève d’une décision
+de la compétence du chef de service. *
+2bis
+
+En cas de transfert d’un employé, l’article 54 alinéa 3 LcPers s’applique
+pour la modification du lieu de travail. *
 3
 
-Un lieu de travail devient habituel dès que la durée prévisible d’activité en
-ce lieu dépasse le mois.
 4
+
+…*
 
 Art. 34
 
@@ -718,13 +725,13 @@ en matière pénale, s'il est plaignant en raison d'une atteinte subie
 dans l'exercice de ses fonctions ou s'il est prévenu en raison d'un fait
 afférent à l'exercice de ses fonctions.
 
+13
+
+172.200
 L’assistance juridique peut être accordée après la cessation des rapports
 de service.
 3
 
-13
-
-172.200
 Les frais d’assistance sont mis, par décision de l’autorité d’engagement,
 totalement ou partiellement à la charge de l’employé si celui-ci est reconnu
 coupable, pour autant qu’il ait violé intentionnellement ou par négligence
@@ -778,13 +785,13 @@ Données relatives à la santé
 Les médecins-conseils traitent confidentiellement les données personnelles relatives à la santé; ils conservent les dossiers médicaux.
 1
 
+14
+
+172.200
 Ils communiquent au SRH tous les éléments médicaux pertinents pour
 l’appréciation de la capacité de travail de l’employé.
 2
 
-14
-
-172.200
 Art. 38
 
 Fonds de secours en faveur des employés
@@ -997,11 +1004,6 @@ en vigueur au 1er juillet 2011.
 
 Tableau des modifications par date de décision
 Décision
-22.06.2011
-
-Entrée en
-vigueur
-01.07.2011
 
 Elément
 
@@ -1009,12 +1011,42 @@ Modification
 
 Source publication
 
+22.06.2011
+
+Entrée en
+vigueur
+01.07.2011
+
 Acte législatif
+
+BO/Abl. 26/2011
+
+21.02.2018
+21.02.2018
+21.02.2018
+21.02.2018
+
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+
+Art. 33 al. 1
+Art. 33 al. 2bis
+Art. 33 al. 3
+Art. 33 al. 4
 
 première
 version
+modifié
+introduit
+modifié
+abrogé
 
-BO/Abl. 26/2011
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
 
 19
 
@@ -1029,11 +1061,26 @@ Acte législatif
 
 22.06.2011
 
-20
-
 Entrée en
 vigueur
 01.07.2011
+
+Art. 33 al. 1
+Art. 33 al. 2bis
+Art. 33 al. 3
+Art. 33 al. 4
+
+21.02.2018
+21.02.2018
+21.02.2018
+21.02.2018
+
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+
+20
 
 Modification
 
@@ -1041,5 +1088,13 @@ Source publication
 
 première
 version
+modifié
+introduit
+modifié
+abrogé
 
 BO/Abl. 26/2011
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018

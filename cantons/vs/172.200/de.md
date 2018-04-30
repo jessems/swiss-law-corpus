@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/182057/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/182058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Personal des Staates Wallis
 (kVPers)
-vom 22.06.2011 (Stand 01.07.2011)
+vom 22.06.2011 (Stand 01.05.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -664,22 +664,31 @@ Staatskanzlei gewährleistet das Sekretariat der Kommission.
 Der Staatsrat erlässt die notwendigen Bestimmungen mittels Weisungen.
 
 Art. 33
-1
 
 Arbeitsort
 
-Jedem Angestellten wird ein Arbeitsort zugeteilt.
+Jedem Angestellten wird ein Arbeitsort zugeteilt. Letzterer muss auf dem
+Anstellungsentscheid aufgeführt sein. *
+1
 
 Falls es die Tätigkeit verlangt, können einem Angestellten mehrere Arbeitsorte zugeteilt werden. Letztere müssen auf dem Anstellungsentscheid aufgeführt sein.
 2
 
-Der Arbeitsort kann gemäss Artikel 54 Absatz 3 kGPers durch eine zusätzliche Verfügung der Anstellungsbehörde abgeändert werden.
+Falls es die organisatorischen Bedürfnisse der Dienststelle erfordern,
+fällt eine Anpassung mehrerer Arbeitsorte innerhalb der gleichen Dienststelle in die Kompetenz des Dienstchefs. *
+2bis
+
+Im Falle eines Transfers eines Angestellten wird für die Änderung des
+Arbeitsortes der Artikel 54 Absatz 3 des kGPers angewendet. *
 3
 
-Ein Arbeitsort wird offiziell, wenn die voraussichtliche Dauer der Tätigkeit
-an diesem Ort einen Monat übersteigt.
 4
 
+…*
+
+13
+
+172.200
 Art. 34
 
 Schutz der Persönlichkeit
@@ -689,9 +698,6 @@ Angestellten, welche in der Ausübung ihrer Funktion mit mutmasslich ungerechtfe
 wegen geahndet werden, zur Anzeige zu bringen.
 1
 
-13
-
-172.200
 Die Anstellungsbehörde kann einem Angestellten Rechtsbeistand gewähren, sofern der Antrag zu Beginn der Streitsache gestellt wurde:
 2
 
@@ -739,6 +745,9 @@ Kompetenzen aus (z.B. in den Bereichen der Ergonomie, der Gesundheit,
 der Hygiene, der Sicherheit und der Arbeitsmedizin).
 3
 
+14
+
+172.200
 Der Staat Wallis plant für Angestellte, die Nachtarbeit leisten, Sondermassnahmen für die Gesundheit und die Sicherheit.
 4
 
@@ -746,9 +755,6 @@ Der Staatsrat beschliesst auf dem Reglementsweg, mittels Weisungen
 und Verfahren die notwendigen Bestimmungen.
 5
 
-14
-
-172.200
 Art. 36
 
 Sozialberatung
@@ -804,14 +810,14 @@ Der Staatsrat informiert seine Angestellten regelmässig über die Projekte,
 Massnahmen und Entscheide, von denen sie betroffen sind.
 1
 
+15
+
+172.200
 Im Namen des Staatsrats gebrauchen die Staatskanzlei durch die Information Wallis (IVS), die DPM oder eine andere Organisationseinheit die
 geeigneten, sachdienlichen Informationskanäle um zu kommunizieren und
 zu informieren.
 2
 
-15
-
-172.200
 Die Dienstchefs sowie die Vorgesetzten müssen die Informationen weiterleiten und falls notwendig und bei Rückfragen Erklärungen abgeben. Sie
 sind insbesondere auch beauftragt, den Angestellten alle notwendigen und
 nützlichen Informationen im Rahmen der Ausführung ihrer Tätigkeiten zu
@@ -993,37 +999,77 @@ Die vorliegende Verordnung wird im Amtsblatt publiziert und tritt am 1. Juli
 Änderungstabelle - Nach Beschluss
 Beschluss
 22.06.2011
+21.02.2018
+21.02.2018
+21.02.2018
+21.02.2018
 
 20
 
 Inkrafttreten
 01.07.2011
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 
 Element
 Erlass
+Art. 33 Abs. 1
+Art. 33 Abs. 2bis
+Art. 33 Abs. 3
+Art. 33 Abs. 4
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 26/2011
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
 
 172.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 33 Abs. 1
+Art. 33 Abs. 2bis
+Art. 33 Abs. 3
+Art. 33 Abs. 4
 
 Beschluss
 22.06.2011
+21.02.2018
+21.02.2018
+21.02.2018
+21.02.2018
 
 Inkrafttreten
 01.07.2011
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 26/2011
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
+BO/Abl. 11/2018
 
 21
