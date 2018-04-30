@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "818.21.2"
 title: "RÈGLEMENT sur le fonds pour la prévention et la lutte contre les addictions et le fonds de la dîme de l'alcool"
 lang: "fr"
-version: "2009-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/43852224-a67b-43cc-a292-0560ff4416ad/html"
+version: "2018-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/544d0183-0d25-4f59-91bd-27628335fc23/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18754"
 format: "portal-html"
 ---
@@ -131,9 +131,9 @@ arrête
 
 <sup>1</sup> Sous réserve des montants disponibles sur les fonds, les décisions prises en vertu de l'article 2, alinéa 1, lettre a) et 2, lettres a), c), d) sont de la compétence :
 
-- a. du Service de la santé publique jusqu'à CHF 200'000.– ;
-- b. du Chef du département entre CHF 200'000.– et CHF 500'000.– ;
-- c. du Conseil d'Etat au-delà de CHF 500'000.–.
+- a. du Service de la santé publique jusqu'à CHF 100'000.– ;
+- b. du chef du département jusqu'à CHF 250'000.– ;
+- c. du Conseil d'Etat au-delà de CHF 250'000.–.
 
 <sup>2</sup> Après consultation du Groupe d'experts en matière d'addictions et sous réserve des montants disponibles sur le fonds de prévention et de lutte contre les addictions, les décisions prises en vertu de l'article 2, alinéa 2, lettre b) sont de la compétence du Conseil d'Etat.
 
