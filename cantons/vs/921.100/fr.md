@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.100"
 title: "Verordnung über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/94375/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/94376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18725"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordonnance
 sur les forêts et les dangers naturels
-du 30.01.2013 (état 01.01.2013)
+du 30.01.2013 (état 01.05.2018)
 
 Le Conseil d'Etat du Canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -937,33 +937,33 @@ suivantes sont notamment passibles d’une amende:
 1
 
 a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
 
 l'omission des mesures de soin ordonnées par la commune municipale, le département, le service ou le garde forestier;
+b)
 les dommages aux arbres ou aux boisements forestiers;
+c)
 la réalisation illégale de petites constructions ou installations en forêt;
+d)
 la construction illégale de clôtures en forêt;
-la violation des interdictions en matière de police du feu;
+e) * les actions pouvant causer un dégât de feu ou un incendie de forêt,
+notamment les feux allumés en dehors des endroits désignés à cet
+effet;
+f)
 l'abandon de feux non éteints en forêt ou en lisière;
+g)
 l'exploitation accessoire dommageable des forêts sans autorisation au
 sens des dispositions sur les exploitations préjudiciables;
+h)
 la pâture sans autorisation en forêt;
+i)
 la randonnée hivernale, le ski, les randonnées à raquette à neige,
 etc., dans des périmètres forestiers interdits d'accès;
+j)
 les infractions à tout autre ordre que la police des forêts a prononcé
 en application des dispositions légales;
+k)
 le dépôt ou l'extraction de matériaux et le déversement de déchets en
 forêt.
-
 Le garde forestier peut réprimer ces contraventions de droit cantonal selon la procédure relative aux amendes d'ordre.
 2
 
@@ -1183,11 +1183,6 @@ Fr. 200
 
 Tableau des modifications par date de décision
 Décision
-30.01.2013
-
-Entrée en
-vigueur
-01.01.2013
 
 Elément
 
@@ -1195,12 +1190,27 @@ Modification
 
 Source publication
 
+30.01.2013
+
+Entrée en
+vigueur
+01.01.2013
+
 Acte législatif
+
+BO/Abl. 7/2013
+
+11.04.2018
+
+01.05.2018
+
+Art. 45 al. 1, e)
 
 première
 version
+modifié
 
-BO/Abl. 7/2013
+BO/Abl. 16/2018
 
 23
 
@@ -1215,11 +1225,17 @@ Acte législatif
 
 30.01.2013
 
-24
-
 Entrée en
 vigueur
 01.01.2013
+
+Art. 45 al. 1, e)
+
+11.04.2018
+
+01.05.2018
+
+24
 
 Modification
 
@@ -1227,5 +1243,7 @@ Source publication
 
 première
 version
+modifié
 
 BO/Abl. 7/2013
+BO/Abl. 16/2018

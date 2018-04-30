@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.100"
 title: "Verordnung über den Wald und die Naturgefahren"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/94375/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/94376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18725"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Wald und die Naturgefahren
-vom 30.01.2013 (Stand 01.01.2013)
+vom 30.01.2013 (Stand 01.05.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -891,33 +891,31 @@ Zusätzlich zu den im Bundesrecht normierten Übertretungen werden namentlich fo
 
 a)
 
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-
 die Unterlassung der von der Einwohnergemeinde, vom Departement,
 der Dienststelle oder dem Revierförster angeordneten Pflegemassnahmen;
+b)
 die Beschädigung von Waldbäumen oder Waldbestockungen;
+c)
 die unerlaubte Erstellung von Kleinbauten und Kleinanlagen im Wald;
+d)
 die unerlaubten Einzäunungen im Wald;
-die Zuwiderhandlungen gegen Feuerverbote im Wald;
+e) * Handlungen welche Feuerschäden oder einen Waldbrand verursachen können, insbesondere Feuer welche ausserhalb der für diesen
+Zweck bezeichneten Orte liegt;
+f)
 das Verlassen von ungelöschtem Feuer im Wald oder am Waldrand;
+g)
 die Vornahme unbewilligter waldschädlicher Nebennutzungen gemäss
 den Bestimmungen über die nachteiligen Nutzungen;
+h)
 die Beweidung ohne Bewilligung im Wald;
+i)
 Winterwanderungen sowie namentlich das Skifahren und das
 Schneeschuhlaufen in verbotenen Waldzonen;
+j)
 die Nichtbefolgung von anderen Anordnungen, welche die Forstpolizei
 in Anwendung der gesetzlichen Bestimmungen erlassen hat;
+k)
 die unerlaubte Ablagerung oder Entnahme von Material und die Abfallbeseitigung im Wald.
-
 Der Revierförster kann diese kantonalen Übertretungen gemäss dem Ordnungsbussenverfahren ahnden.
 2
 
@@ -937,22 +935,22 @@ Der Revierförster ist ermächtigt, in Ausübung seiner Funktion, Ordnungsbussen
 Das Ordnungsbussenverfahren ist ausgeschlossen, falls:
 
 a)
-b)
 
 18
 
 die Widerhandlung zur Gefährdung oder Verletzung einer Person
 oder zu Sachschaden geführt hat;
-die Widerhandlung nicht von einem ermächtigten Organ festgestellt
-worden ist;
 
 921.100
+b)
 c)
 d)
 e)
 f)
 4
 
+die Widerhandlung nicht von einem ermächtigten Organ festgestellt
+worden ist;
 die Widerhandlung von einer Person begangen wird, die das 15. Altersjahr noch nicht erfüllt hat;
 der fehlbaren Person zusätzlich eine nicht in der Bussenliste aufgeführte Widerhandlung vorgeworfen wird;
 die Summe mehrerer Bussenbeträge 700 Franken übersteigen würde;
@@ -992,6 +990,9 @@ Die Einnahmen aus Bussen gemäss ordentlichem Strafverfahren sowie
 aus Bussen, die durch den Revierförster erteilt worden sind, fallen vollumfänglich dem Forstfonds zu.
 10
 
+19
+
+921.100
 Art. 47
 
 Vorbehalt
@@ -1000,9 +1001,6 @@ Die auf den Wald und forstliche Tätigkeiten anwendbaren Bestimmungen
 der Schweizerischen Straf- und Nebenstrafgesetzgebung bleiben vorbehalten.
 1
 
-19
-
-921.100
 Das Departement und der Waldeigentümer sind berechtigt, Schadenersatzansprüche bei den zuständigen Instanzen geltend zu machen.
 2
 
@@ -1082,13 +1080,6 @@ Unerlaubte Einzäunungen im Wald
 
 Fr. 20/m'
 
-21
-
-921.100
-Widerhandlungen
-
-Betrag
-
 5
 
 Zuwiderhandlungen ge- Fr. 500
@@ -1118,7 +1109,16 @@ Winterwanderungen,
 Skifahren, Schneeschuhlaufen, etc. in
 verbotenen Waldzonen
 
+Fr. 500
+
 Fr. 100
+
+21
+
+921.100
+Widerhandlungen
+
+Betrag
 
 10
 
@@ -1139,25 +1139,28 @@ Fr. 200
 
 22
 
-Fr. 500
-
 921.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 30.01.2013
+11.04.2018
 
 Inkrafttreten
 01.01.2013
+01.05.2018
 
 Element
 Erlass
+Art. 45 Abs. 1, e)
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 7/2013
+BO/Abl. 16/2018
 
 23
 
@@ -1166,17 +1169,22 @@ BO/Abl. 7/2013
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 45 Abs. 1, e)
 
 24
 
 Beschluss
 30.01.2013
+11.04.2018
 
 Inkrafttreten
 01.01.2013
+01.05.2018
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 7/2013
+BO/Abl. 16/2018
