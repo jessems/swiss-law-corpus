@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/94222/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/244521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "pdf"
 ---
@@ -14,12 +14,10 @@ format: "pdf"
 Gesetz
 zum Schutz gegen Feuer und Naturelemente
 (GSFN)
-vom 18.11.1977 (Stand 01.01.2018)
+vom 18.11.1977 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die Notwendigkeit, die Mittel zum Schutze gegen Feuer und
-Naturelemente den heutigen sozialen, technischen und wirtschaftlichen
-Verhältnissen anzupassen;
+eingesehen die Notwendigkeit, die Mittel zum Schutze gegen Feuer und Naturelemente den heutigen sozialen, technischen und wirtschaftlichen Verhältnissen anzupassen;
 auf Antrag des Staatsrates,
 beschliesst:
 
@@ -43,8 +41,7 @@ Art. 2 *
 
 Kommunale Aufgaben und Befugnisse
 
-Die Gemeinden sind für die Anwendung des vorliegenden Gesetzes auf
-ihrem Gebiet verantwortlich.
+Die Gemeinden sind für die Anwendung des vorliegenden Gesetzes auf ihrem Gebiet verantwortlich.
 1
 
 Die Feuerpolizei wird durch den Gemeinderat ausgeübt, welcher damit im
@@ -74,7 +71,8 @@ Das Ausführungsreglement legt die Kompetenzen des Departements und
 der Dienststelle fest.
 2
 
-Der Staat sucht die Zusammenarbeit mit den Feuerversicherungsgesellschaften sowie mit dem Walliser Feuerwehrverband und seinen Regionalverbänden. Die Verbände kommen in den Genuss jährlicher Beiträge, sofern sie sich den im Ausführungsreglement enthaltenen Aufgaben und Bedingungen unterziehen.
+Der Staat sucht die Zusammenarbeit mit den Feuerversicherungsgesellschaften sowie mit dem Walliser Feuerwehrverband und seinen Regionalverbänden. Die Verbände kommen in den Genuss jährlicher Beiträge, sofern
+sie sich den im Ausführungsreglement enthaltenen Aufgaben und Bedingungen unterziehen.
 3
 
 Art. 4 *
@@ -93,7 +91,8 @@ Art. 5 *
 Gemeindereglement und Feuerkommission
 
 Der Gemeinderat arbeitet das einschlägige Gemeindereglement aus, lässt
-es durch die Urversammlung oder den Generalrat beraten und beschliessen und unterbreitet es dem Staatsrat zur Genehmigung.
+es durch die Urversammlung oder den Generalrat beraten und beschliessen
+und unterbreitet es dem Staatsrat zur Genehmigung.
 1
 
 Der Gemeinderat ernennt für die Dauer einer Amtsperiode eine Feuerkommission und einen Sicherheitsbeauftragten. Der Gemeinderat überwacht deren Tätigkeit gemäss den Bestimmungen des Ausführungsreglements.
@@ -126,15 +125,16 @@ den Transport, die Lagerung und die Verwendung von feuergefährlichen, explosive
 Der Staatsrat erlässt auf dem Verordnungsweg die anwendbaren technischen Vorschriften zur Vorbeugung gegen Brände, die regelmässige Information der Bevölkerung und die Zusammenarbeit mit den übrigen zuständigen Instanzen. *
 3
 
-Wenn es die Umstände erfordern, zum Beispiel bei Trockenperioden,
-kann der Staatsrat das Anzünden von Feuern oder Feuerwerkskörpern im
-Freien auf dem gesamten Kantonsgebiet oder Teilen davon verbieten oder
-beschränken. Dieser Entscheid muss im Amtsblatt veröffentlicht und mit einem Schreiben den betroffenen Gemeindebehörden mitgeteilt werden. *
+Wenn es die Umstände erfordern, zum Beispiel während Trockenperioden,
+verbietet oder beschränkt das Departement das Anzünden von Feuern oder
+Feuerwerkskörpern im Freien auf dem gesamten oder auf einem Teil des
+Kantonsgebiets. Dieser Entscheid muss im Amtsblatt veröffentlicht und den
+betroffenen Gemeindebehörden mit einem Schreiben mitgeteilt werden. *
 4
 
-Im Rahmen des Bundesrechts sind die Munizipalgemeinden zuständig
-zum Erlass besonderer Massnahmen betreffend den Unterhalt des
-Eigentums, namentlich in Bezug auf die Beseitigung von dürrem Gras. *
+Im Rahmen des Bundesrechts sind die Munizipalgemeinden zuständig zum
+Erlass besonderer Massnahmen betreffend den Unterhalt des Eigentums,
+namentlich in Bezug auf die Beseitigung von dürrem Gras. *
 5
 
 Art. 7
@@ -159,8 +159,9 @@ Schutzeinrichtungen und Geräte vertraut zu machen und über die Evakuierungsmö
 
 Eine Verordnung des Staatsrates legt fest: *
 
-a) * die Ausrüstung für die erste Hilfeleistung und die Schutzmassnahmen, welche für jede Gebäudeart (Wohn-, Handels-, Industrie- oder
-Gewerbegebäude; gemischte Gebäude) entsprechend ihrer Bedeutung und Zweckbestimmung nötig ist;
+a) * die Ausrüstung für die erste Hilfeleistung und die Schutzmassnahmen,
+welche für jede Gebäudeart (Wohn-, Handels-, Industrie- oder Gewerbegebäude; gemischte Gebäude) entsprechend ihrer Bedeutung und
+Zweckbestimmung nötig ist;
 b) * die Gebäudekontrollen, insbesondere die Häufigkeit und den Zweck
 derselben, das Verfahren zur Wiederinstandsetzung und die Rechtsfolgen fehlender Ausführung und den Unterhalt.
 Art. 8
@@ -181,11 +182,12 @@ Art. 9
 
 Spezialinspektionen
 
-Während den Bauarbeiten, vor Bezug des Baues oder wenn es besondere Umstände erfordern, werden vom kantonalen oder einem regionalen
-Feuerinspektor Gebäudeinspektionen durchgeführt.
+Während den Bauarbeiten, vor Bezug des Baues oder wenn es besondere
+Umstände erfordern, werden vom kantonalen oder einem regionalen Feuerinspektor Gebäudeinspektionen durchgeführt.
 1
 
-Die Ergebnisse der Inspektion sind in einem Rapport festzuhalten, welcher der Gemeinde und dem Eigentümer zuzustellen ist.
+Die Ergebnisse der Inspektion sind in einem Rapport festzuhalten, welcher
+der Gemeinde und dem Eigentümer zuzustellen ist.
 2
 
 Mit dem Einverständnis des KFI kann der Sicherheitsbeauftragte der
@@ -266,11 +268,13 @@ b) Beherbergende und der Öffentlichkeit zugängliche Gebäude
 Wenn die Schutz- und die Brandschutzmassnahmen in Gebäuden, die
 Menschen beherbergen und der Öffentlichkeit zugänglich sind, nicht oder
 nicht mehr eingehalten sind, schreibt die zuständige Feuerpolizeibehörde
-die im Gesetz vorgesehenen Massnahmen vor und setzt eine angemessene Frist, um die Mängel zu beheben.
+die im Gesetz vorgesehenen Massnahmen vor und setzt eine angemessene
+Frist, um die Mängel zu beheben.
 1
 
-Wenn die Mängel in der festgesetzten Frist nicht behoben werden, benachrichtigt die zuständige Feuerpolizeibehörde die Dienststelle. Diese
-kann im Einverständnis mit den verantwortlichen Ortsorganen, ein Benützungs- oder Betriebsverbot des Gebäudes und/oder der Installationen verfügen.
+Wenn die Mängel in der festgesetzten Frist nicht behoben werden, benachrichtigt die zuständige Feuerpolizeibehörde die Dienststelle. Diese kann im
+Einverständnis mit den verantwortlichen Ortsorganen, ein Benützungs- oder
+Betriebsverbot des Gebäudes und/oder der Installationen verfügen.
 2
 
 Art. 13 *
@@ -304,16 +308,17 @@ Schutz der Umwelt;
 b) * die geeigneten Massnahmen zur Verhinderung der Ausbreitung von
 Bränden und Chemieunfällen;
 c) * das Löschen von Bränden;
+d) * den Ordnungsdienst auf den Brandstellen;
 6
 
 540.1
-d) * den Ordnungsdienst auf den Brandstellen;
 e) * den Schutz gegen Wasserschäden und Naturereignisse;
 f)
 die Bewachung der geretteten Gegenstände bis zu deren Unterbringung an einen sicheren Ort;
 g) * die technische Hilfeleistung.
-Zu diesem Dienst gehört auch der Wachdienst bei Sturm und Gewitter
-und der Ordnungsdienst zur Verhinderung von Unfällen anlässlich der örtlichen öffentlichen Veranstaltungen.
+Zu diesem Dienst gehört auch der Wachdienst bei Sturm und Gewitter und
+der Ordnungsdienst zur Verhinderung von Unfällen anlässlich der örtlichen
+öffentlichen Veranstaltungen.
 2
 
 In Ausübung seiner Aufgabe versucht die Feuerwehr die schädlichen Auswirkungen auf die Umwelt zu begrenzen. *
@@ -325,7 +330,8 @@ Notfälle
 
 Feuerwehrleute können auch bei besonderen Ereignissen wie Verkehrsunfälle aller Art, Chemieunfälle, Lawinengefahr und Lawinenkatastrophen,
 Überschwemmungen, Erdbeben, Erdrutschen von der Gemeindebehörde
-oder vom Staatsrat aufgeboten werden, um Leben und Gut der Bevölkerung zu schützen. *
+oder vom Staatsrat aufgeboten werden, um Leben und Gut der Bevölkerung
+zu schützen. *
 1
 
 Art. 17
@@ -346,7 +352,8 @@ Art. 18 *
 
 Interkommunale Zusammenarbeit und Betriebsfeuerwehren
 
-Die Gemeinden können in der Organisation und Durchführung des Feuerwehrwesens zusammenarbeiten, einen gemeinsamen Sicherheitsbeauftragten ernennen und mit Einwilligung des Staatsrates auch eine gemeinsame Feuerwehr organisieren.
+Die Gemeinden können in der Organisation und Durchführung des Feuerwehrwesens zusammenarbeiten, einen gemeinsamen Sicherheitsbeauftragten ernennen und mit Einwilligung des Staatsrates auch eine gemeinsame
+Feuerwehr organisieren.
 1
 
 7
@@ -354,7 +361,8 @@ Die Gemeinden können in der Organisation und Durchführung des Feuerwehrwesens 
 540.1
 Kann eine Gemeinde gesetzlich vorgeschriebene Aufgaben offenkundig
 nicht oder nur mit unverhältnismässigem Aufwand selber erfüllen, insbesondere als Folge ungenügender Bestände oder zum Schutz abgelegener Weiler nahe einer Nachbargemeinde, kann der Staatsrat die Zusammenarbeit,
-gegebenenfalls gemeinsame Mehrzweckgruppen oder eine interkommunale Feuerwehr vorschreiben.
+gegebenenfalls gemeinsame Mehrzweckgruppen oder eine interkommunale
+Feuerwehr vorschreiben.
 2
 
 Betriebe mit besonderen Risiken können auf Beschluss des Staatsrates
@@ -365,7 +373,10 @@ Art. 19 *
 
 Stützpunktfeuerwehr und verstärkte Interventionszellen
 
-Der Staatsrat errichtet im Einverständnis mit den interessierten Gemeinden regionale Stützpunktfeuerwehren (nachfolgend : SPFW), die grundsätzlich gemäss den Richtlinien des Feuerwehr Koordination Schweiz aufgebaut sind.
+Der Staatsrat errichtet im Einverständnis mit den interessierten Gemeinden
+regionale Stützpunktfeuerwehren (nachfolgend : SPFW), die grundsätzlich
+gemäss den Richtlinien des Feuerwehr Koordination Schweiz aufgebaut
+sind.
 1
 
 Der Staatsrat kann zudem zu den im Ausführungsreglement genannten
@@ -377,17 +388,15 @@ Art. 20
 
 Interkommunale Hilfeleistung
 
-Auf Verlangen der Alarmzentrale oder des Einsatzleiters hat die SPFW
-unverzüglich zu intervenieren. *
+Auf Verlangen der Alarmzentrale oder des Einsatzleiters hat die SPFW unverzüglich zu intervenieren. *
 1
 
 Die Schadenplatzgemeinde kann weitere Stützpunkt- oder andere Feuerwehren zur Mithilfe auffordern; diese Mithilfe ist obligatorisch. *
 2
 
-Die Kosten der interkommunalen Hilfeleistung gehen zu Lasten der Schadenplatzgemeinde und berechnen sich nach den Tarifen, die jährlich von
-der Dienststelle zusammen mit dem Walliser Feuerwehrverband festgelegt
-werden. Vorbehalten bleiben anderweitige Verteilungsschlüssel und Tarife
-laut Vereinbarung unter den beteiligten Gemeinden und Betrieben. *
+Die Kosten der interkommunalen Hilfeleistung gehen zu Lasten der Schadenplatzgemeinde und berechnen sich nach den Tarifen, die jährlich von der
+Dienststelle zusammen mit dem Walliser Feuerwehrverband festgelegt werden. Vorbehalten bleiben anderweitige Verteilungsschlüssel und Tarife laut
+Vereinbarung unter den beteiligten Gemeinden und Betrieben. *
 3
 
 4
@@ -405,15 +414,17 @@ Grundsatz
 Frauen und Männer leisten den Feuerwehrdienst in ihrer Wohnsitzgemeinde freiwillig.
 1
 
-Die Gemeinde kann auf dem Reglementsweg festlegen, ob und nach welchen Grundsätzen sie die in der Gemeinde wohnhaften Frauen und Männer feuerwehrdienstpflichtig erklären will.
+Die Gemeinde kann auf dem Reglementsweg festlegen, ob und nach welchen Grundsätzen sie die in der Gemeinde wohnhaften Frauen und Männer
+feuerwehrdienstpflichtig erklären will.
 2
 
 Art. 22 *
 
 Ausgestaltung
 
-Die Gemeinde kann Personen zwischen dem erfüllten 20. und 50. Altersjahr, auf freiwilliger Basis ab dem erfüllten 18. Altersjahr, für Feuerwehrdienstleistungen einsetzen. Zur Harmonisierung mit den Bestimmungen des eidg. Zivilschutzrechtes kann der Staatsrat die obere Altersgrenze
-anpassen.
+Die Gemeinde kann Personen zwischen dem 20. und 50. Altersjahr für
+Feuerwehrdienstleistungen einsetzen. Auf freiwilliger Basis kann ab dem 18.
+und nach dem 50. Altersjahr Feuerwehrdienst geleistet werden. *
 1
 
 Der Feuerwehrdienst ist persönlich zu leisten; eine Stellvertretung ist ausgeschlossen.
@@ -423,8 +434,7 @@ Der Feuerwehrdienst ist persönlich zu leisten; eine Stellvertretung ist ausgesc
 
 Niemand hat Anspruch, in den Feuerwehrdienst eingeteilt zu werden.
 
-Bei der Einteilung berücksichtigt die zuständige Gemeindebehörde den
-Bedarf sowie die beruflichen und persönlichen Verhältnisse und Fähigkeiten.
+Bei der Einteilung berücksichtigt die zuständige Gemeindebehörde den Bedarf sowie die beruflichen und persönlichen Verhältnisse und Fähigkeiten.
 4
 
 Feuerwehrdienstangehörige können zur Weiterausbildung und zur Übernahme von Kaderchargen verpflichtet werden.
@@ -440,23 +450,21 @@ keinen Dienst leisten, zur Bezahlung einer Ersatzabgabe verpflichten.
 1
 
 Die Ersatzabgabe ist nach Massgabe des Einkommens und Vermögens
-der Pflichtigen zu staffeln, darf 100 Franken pro Jahr und Person nicht
-übersteigen und ist in einem vereinfachten Veranlagungsverfahren festzulegen.
+der Pflichtigen zu staffeln, darf 100 Franken pro Jahr und Person nicht übersteigen und ist in einem vereinfachten Veranlagungsverfahren festzulegen.
 2
+
+Von der Ersatzabgabe befreit sind alleinstehende werdende Mütter und die
+alleinstehenden Personen, die ein im eigenen Haushalt lebendes Kind bis
+zum erfüllten 18. Altersjahr oder eine im gemeinsamen Haushalt lebende
+und pflegebedürftige Person betreuen sowie Kranke und Gebrechliche, deren dauernde Untauglichkeit ärztlich festgestellt ist.
+3
+
+Bei Paaren, die im gleichen Haushalt leben, wird nur eine Ersatzabgabe erhoben.
+4
 
 9
 
 540.1
-Von der Ersatzabgabe befreit sind alleinstehende werdende Mütter und
-die alleinstehenden Personen, die ein im eigenen Haushalt lebendes Kind
-bis zum erfüllten 18. Altersjahr oder eine im gemeinsamen Haushalt lebende und pflegebedürftige Person betreuen sowie Kranke und Gebrechliche,
-deren dauernde Untauglichkeit ärztlich festgestellt ist.
-3
-
-Bei Paaren, die im gleichen Haushalt leben, wird nur eine Ersatzabgabe
-erhoben.
-4
-
 Die Gemeinde kann auf dem Reglementswege weitere Personen von der
 Bezahlung der Ersatzabgabe befreien.
 5
@@ -480,8 +488,7 @@ e)
 werdende Mütter und alleinstehende Personen, die mindestens ein im
 eigenen Haushalt lebendes Kind bis zum erfüllten 18. Altersjahr allein
 oder vorwiegend betreuen;
-der eine Partner eines Paares, wenn der andere Feuerwehrdienst
-leistet und sofern sie im gemeinsamen Haushalt leben;
+der eine Partner eines Paares, wenn der andere Feuerwehrdienst leistet und sofern sie im gemeinsamen Haushalt leben;
 die Kranken und Gebrechlichen, deren dauernde Untauglichkeit ärztlich festgestellt ist;
 die im Gemeindereglement aufzuführenden Personen, welche amtliche Funktionen ausüben, die mit der aktiven Feuerwehrdienstleistung
 nicht vereinbar sind;
@@ -503,24 +510,26 @@ Wer an Kursen, Übungen und Rapporten teilnimmt oder bei Einsätzen
 Dienst leistet, hat Anspruch auf Sold und auf eine angemessene Entschädigung für Verdiensteinbusse. Letztere entfällt, wenn der Arbeitgeber gesetzlich verpflichtet ist, den Lohn zu bezahlen.
 1
 
-10
-
-540.1
-Sofern aus dienstlichen Gründen Verpflegung und Unterkunft nicht daheim bezogen werden können, besteht während der Dienstdauer Anspruch
-auf gemeinsame unentgeltliche Kost und Unterkunft oder auf eine entsprechende Entschädigung. Ebenso besteht bei befohlenem Dienst Anspruch
-auf Reiseentschädigung.
+Sofern aus dienstlichen Gründen Verpflegung und Unterkunft nicht daheim
+bezogen werden können, besteht während der Dienstdauer Anspruch auf
+gemeinsame unentgeltliche Kost und Unterkunft oder auf eine entsprechende Entschädigung. Ebenso besteht bei befohlenem Dienst Anspruch auf
+Reiseentschädigung.
 2
 
 Der Gemeinderat setzt den Sold, die Entschädigung für den Verdienstausfall und den Entschädigungsbeitrag für Verpflegung, Unterkunft und Reise
 fest.
 3
 
+10
+
+540.1
 Art. 27 *
 
 Requisitionsrecht
 
-Wenn anlässlich eines Schadenfalles die öffentlichen Mittel nicht mehr
-ausreichen und die privaten nicht auf andere Art zu annehmbaren Bedingungen beschafft werden können, steht der Gemeinde das Requisitionsrecht zu. Notfalls können auch Fahrer und Piloten aufgeboten werden.
+Wenn anlässlich eines Schadenfalles die öffentlichen Mittel nicht mehr ausreichen und die privaten nicht auf andere Art zu annehmbaren Bedingungen
+beschafft werden können, steht der Gemeinde das Requisitionsrecht zu.
+Notfalls können auch Fahrer und Piloten aufgeboten werden.
 1
 
 Das Requisitionsrecht richtet sich nach den einschlägigen Bestimmungen
@@ -553,9 +562,6 @@ den Weisungen des KFI sowie auf Ansuchen des schweizerischen und
 kantonalen Feuerwehrverbandes Kurse, Übungen und Rapporte durchgeführt.
 1
 
-11
-
-540.1
 Gemeinsame Übungen benachbarter Mannschaften und Stützpunktfeuerwehren können durchgeführt werden.
 2
 
@@ -571,6 +577,9 @@ Die Organisation von Grund-, Spezialisten- und Weiterbildungskursen ist
 im Ausführungsreglement geregelt. *
 2
 
+11
+
+540.1
 3
 
 …*
@@ -612,17 +621,12 @@ Für die von der Dienststelle organisierten Kurse trägt die Dienststelle folgen
 2
 
 a)
-
-12
-
-Sold, Verdiensteinbusse, Fahrspesen, Unterkunft und Verpflegung der
-Instruktoren;
-
-540.1
 b)
 c)
 d)
 
+Sold, Verdiensteinbusse, Fahrspesen, Unterkunft und Verpflegung der
+Instruktoren;
 Sold, Unterkunft und Verpflegung der Kursteilnehmer;
 Verbrauchs- und Ausbildungsmaterial;
 Miete der Ausbildungsräume.
@@ -634,6 +638,9 @@ Offiziere und Unteroffiziere bilden in Zusammenarbeit mit der Dienststelle
 ihre Mannschaft aus. *
 4
 
+12
+
+540.1
 Für die Gemeinde- und Betriebskurse trägt die Dienststelle die Kosten für
 Sold, Verdiensteinbusse, Fahrspesen, Unterkunft und Verpflegung der Instruktoren. *
 5
@@ -646,7 +653,8 @@ Art. 34
 
 Beförderungen und Abberufungen
 
-Beförderungen haben aufgrund der Leistungen und der Anzahl Dienstjahre zu erfolgen.
+Beförderungen haben aufgrund der Leistungen und der Anzahl Dienstjahre
+zu erfolgen.
 1
 
 Beförderungen sind zudem abhängig vom erfolgreichen Besuch eines vorgängigen kantonalen Kurses für:
@@ -676,9 +684,6 @@ des Gemeinderates beziehungsweise der Betriebsleitung unter Vorbehalt
 der Bestimmungen des Artikels 45 dieses Gesetzes. *
 7
 
-13
-
-540.1
 7 Ausrüstung, Material und Einrichtungen
 Art. 35
 
@@ -689,18 +694,21 @@ Die Dienststelle erlässt in Zusammenarbeit mit dem Walliser Feuerwehrverband ei
 ausschliesslich der Feuerwehr dient.
 1
 
+13
+
+540.1
 Es können auch Richtlinien für die Beschaffung von Ausrüstung und Material herausgegeben werden, das nur behelfsmässig von der Feuerwehr benützt wird.
 2
 
-Der Staatsrat kann, nach Anhörung der betroffenen Gemeinde, das notwendige Material für Stützpunktfeuerwehren (SPFW) A und B und verstärkte Interventionszellen (IVZ) obligatorisch erklären. Auf Beschluss des
-Staatsrates oder des Departements beschafft die Dienststelle in Zusammenarbeit mit dem Walliser Feuerwehrverband dieses Material, welches
-folgender Kostenregelung unterliegt: *
+Der Staatsrat kann, nach Anhörung der betroffenen Gemeinde, das notwendige Material für Stützpunktfeuerwehren (SPFW) A und B und verstärkte
+Interventionszellen (IVZ) obligatorisch erklären. Auf Beschluss des Staatsrates oder des Departements beschafft die Dienststelle in Zusammenarbeit mit
+dem Walliser Feuerwehrverband dieses Material, welches folgender Kostenregelung unterliegt: *
 3
 
 a) * 80 Prozent der Kosten gehen zu Lasten der Dienststelle;
 b) * 20 Prozent zu Lasten der SPFW-Gemeinde oder der IVZ-Gemeinde;
-Im Rahmen der Restrukturierung der Feuerwehren teilt die Dienststelle
-den Gemeinden Ersteinsatzmittel zu. Die Kosten werden wie folgt aufgeteilt: *
+Im Rahmen der Restrukturierung der Feuerwehren teilt die Dienststelle den
+Gemeinden Ersteinsatzmittel zu. Die Kosten werden wie folgt aufgeteilt: *
 4
 
 a)
@@ -710,8 +718,7 @@ b)
 20 Prozent zu Lasten der Gemeinde.
 
 Art. 35a * Betriebskosten
-Die Dienststelle beteiligt sich an den jährlichen Betriebskosten der im Ausführungsreglement vorgesehenen SPFW A, B und C mittels Überweisung
-eines jährlichen Pauschalbetrages gemäss einer vom Departement erlassenen Weisung.
+Die Dienststelle beteiligt sich an den jährlichen Betriebskosten der im Ausführungsreglement vorgesehenen SPFW A, B und C mittels Überweisung eines jährlichen Pauschalbetrages gemäss einer vom Departement erlassenen Weisung.
 1
 
 Art. 36
@@ -723,14 +730,13 @@ persönlichen Ausrüstung der Mannschaft, des obligatorischen Alarm-,
 Brandverhütungs-, Lösch- und Rettungsmaterials verpflichtet.
 1
 
+Dieselben haben für die Erstellung der zweckmässigen baulichen Anlagen
+für die Lagerung und Bereitstellung des Feuerwehrmaterials besorgt zu sein.
+2
+
 14
 
 540.1
-Dieselben haben für die Erstellung der zweckmässigen baulichen Anlagen
-für die Lagerung und Bereitstellung des Feuerwehrmaterials besorgt zu
-sein.
-2
-
 8 Einsatzkosten, Subventionen und Beiträge
 Art. 37
 
@@ -746,7 +752,9 @@ Bei Fahrzeugbränden, beim Entweichen von brennbaren, umweltschädlichen oder ge
 des Verursachers. *
 2
 
-Sollten die Kosten eines Einsatzes die Finanzen der Gemeinden unzumutbar belasten, vor allem bei Waldbränden oder besonders schweren Unfällen gemäss Artikel 16, kann ein Teil der Kosten auf Beschluss des Staatsrates vom Kanton übernommen werden. *
+Sollten die Kosten eines Einsatzes die Finanzen der Gemeinden unzumutbar belasten, vor allem bei Waldbränden oder besonders schweren Unfällen
+gemäss Artikel 16, kann ein Teil der Kosten auf Beschluss des Staatsrates
+vom Kanton übernommen werden. *
 3
 
 Das Ausführungsreglement enthält Bestimmungen über die Festsetzung
@@ -758,7 +766,8 @@ Art. 38
 Subventionen
 
 Im Rahmen der finanziellen Möglichkeiten der Dienststelle gewährt der
-Staat den Gemeinden Beiträge für Materialanschaffungen und Einrichtungen zur Verhütung und Bekämpfung von Bränden. *
+Staat den Gemeinden Beiträge für Materialanschaffungen und Einrichtungen
+zur Verhütung und Bekämpfung von Bränden. *
 1
 
 2
@@ -769,13 +778,10 @@ Die Wahl des Materials und die geplanten Anlagen müssen vorgängig von
 der Dienststelle genehmigt worden sein. *
 3
 
-Nicht beitragsberechtigt sind eidgenössische Verwaltungen. Dies gilt
-ebenfalls für Betriebe und Industrien mit einer dauernden Gesamtbelegschaft von mehr als 50 Personen.
+Nicht beitragsberechtigt sind eidgenössische Verwaltungen. Dies gilt ebenfalls für Betriebe und Industrien mit einer dauernden Gesamtbelegschaft von
+mehr als 50 Personen.
 4
 
-15
-
-540.1
 5
 
 Der Staatsrat regelt auf dem Verordnungsweg: *
@@ -784,6 +790,9 @@ a) * im Rahmen von 10 bis höchstens 60 Prozent die Subventionsansätze
 zugunsten der Gemeinden, abgestuft nach Gegenstand;
 b) * die anrechenbaren Kosten, die Subventionsrückerstattung bei Zweckentfremdung sowie die Verjährung und das Verfahren.
 c) * …
+15
+
+540.1
 Art. 38a * Vorbehalt des Subventionsgesetzes
 Die Bestimmungen des Subventionsgesetzes vom 13. November 1995
 sind auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und
@@ -802,8 +811,8 @@ Feuerpolizei und der Brandverhütungsmassnahmen durch jährliche Beiträgean ein
 Der Staatsrat legt diese Beiträge nach Anhörung der Versicherungsgesellschaften anhand der von ihnen jährlich erstellten Statistiken fest. *
 2
 
-Die Beiträge sind ausschliesslich zu Feuerwehrzwecken zu verwenden
-und sichern die finanzielle Unabhängigkeit der Dienststelle. *
+Die Beiträge sind ausschliesslich zu Feuerwehrzwecken zu verwenden und
+sichern die finanzielle Unabhängigkeit der Dienststelle. *
 3
 
 9 Versicherungen
@@ -818,9 +827,6 @@ Diese Versicherung wird als Kollektivversicherung beim Schweizerischen
 Feuerwehrverband abgeschlossen.
 2
 
-16
-
-540.1
 Art. 41
 
 Haftpflicht
@@ -829,13 +835,16 @@ Die Gemeinde übernimmt auf ihre Kosten die Haftpflicht der Einsatzleiter,
 der Feuerwehren und der zivilen Hilfskräfte. *
 1
 
+16
+
+540.1
 10 Straf- und Disziplinarmassnahmen *
 Art. 42
 
 Strafen und zuständige Behörden
 
-Zuwiderhandlungen gegen das vorliegende Gesetz bilden Übertretungen,
-die mit einer Busse von höchstens 5'000 Franken bestraft werden. *
+Zuwiderhandlungen gegen das vorliegende Gesetz und die darauf gestützten Ausführungsentscheide bilden Übertretungen, die mit einer Busse von
+höchstens 20'000 Franken bestraft werden. *
 1
 
 Das Departement ist für die Bestrafung dieser Zuwiderhandlungen zuständig. *
@@ -853,7 +862,8 @@ Art. 43 *
 
 Verfahren
 
-Das Departement entscheidet gemäss dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege. Für die Zwangsmassnahmen bleibt die Schweizerische Strafprozessordnung vorbehalten. *
+Das Departement entscheidet gemäss dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege. Für die Zwangsmassnahmen
+bleibt die Schweizerische Strafprozessordnung vorbehalten. *
 1
 
 2
@@ -869,8 +879,7 @@ Art. 45 *
 Disziplinarmassnahmen
 
 Abgesehen von den im Gesetz vorgesehenen Strafverfolgungen können
-die während Übungen und Einsätzen begangenen Verstösse gegen die
-Disziplin mit folgenden Sanktionen belegt werden:
+die während Übungen und Einsätzen begangenen Verstösse gegen die Disziplin mit folgenden Sanktionen belegt werden:
 1
 
 a)
@@ -885,17 +894,20 @@ Soldverweigerung;
 Geldbusse bis zu 80 Franken;
 Ausschluss aus der Feuerwehr.
 
+Die Verhängung einer Disziplinarmassnahme liegt in der Zuständigkeit des
+Kommandanten oder des Detachementschefs. Vorbehalten bleibt die Beschwerde an den Gemeinderat, der letztinstanzlich entscheidet. Besteht ein
+Gemeindeverband, werden die Zuständigkeit und das Beschwerdeverfahren
+durch die Zusammenarbeitsvereinbarung geregelt, welche die Gemeinden
+verbindet. *
+2
+
 17
 
 540.1
-Die Verhängung einer Disziplinarmassnahme liegt in der Zuständigkeit des
-Kommandanten oder des Detachementschefs. Vorbehalten bleibt die Beschwerde an den Gemeinderat, der letztinstanzlich entscheidet. Besteht ein
-Gemeindeverband, werden die Zuständigkeit und das Beschwerdeverfahren durch die Zusammenarbeitsvereinbarung geregelt, welche die Gemeinden verbindet. *
-2
-
-Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist anwendbar. Erstinstanzlich aber kann, sofern sich der Sachverhalt als zureichend abgeklärt erweist, die Disziplinarmassnahme verfügt
-werden ohne vorherige Anhörung des Betroffenen, der dagegen jedoch Einsprache im Sinne der Artikel 34a und folgende des vorgenannten Gesetzes
-einreichen kann.
+Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist anwendbar. Erstinstanzlich aber kann, sofern sich der Sachverhalt
+als zureichend abgeklärt erweist, die Disziplinarmassnahme verfügt werden
+ohne vorherige Anhörung des Betroffenen, der dagegen jedoch Einsprache
+im Sinne der Artikel 34a und folgende des vorgenannten Gesetzes einreichen kann.
 3
 
 Art. 46 *
@@ -921,13 +933,10 @@ a)
 b)
 c)
 
-18
-
 die im vorliegenden Gesetz vorgesehenen Verordnungen;
 ein Ausführungsreglement;
 ein Musterreglement zuhanden der Gemeinden.
 
-540.1
 Art. 49
 
 Ausserkraftsetzung
@@ -939,6 +948,13 @@ sind alle gegenteiligen Bestimmungen aufgehoben, namentlich:
 a)
 b)
 
+18
+
+das Gesetz betreffend die Feuerpolizei und die Organisation der Feuerwehr vom 19. Mai 1911;
+das Dekret betreffend die Zusatzversicherung zugunsten der Feuerwehrleute und die Versicherung ihrer gelegentlichen Hilfspersonen
+vom 20. November 1929;
+
+540.1
 c)
 
 d)
@@ -955,19 +971,16 @@ l)
 m)
 n)
 
-das Gesetz betreffend die Feuerpolizei und die Organisation der Feuerwehr vom 19. Mai 1911;
-das Dekret betreffend die Zusatzversicherung zugunsten der Feuerwehrleute und die Versicherung ihrer gelegentlichen Hilfspersonen
-vom 20. November 1929;
 das Reglement betreffend die Festsetzung der Einzelheiten der Versicherungen zugunsten der Feuerwehrmänner und ihrer gelegentlichen Hilfspersonen vom 31. Dezember 1929;
 das Reglement über die Feuerpolizei und die Herstellung, den Transport und die Verwendung von Explosiv- und Zündstoffen vom 10. Mai
 1938;
-der Beschluss vom 31. Dezember 1940 ergänzend die Bestimmungen des kantonalen Feuerinspektorates betreffend die elektrischen Installationen vom 10. Mai 1938;
-der Beschluss betreffend den Verkauf und die Verwendung von
-Feuerwerk vom 22. Juli 1943;
+der Beschluss vom 31. Dezember 1940 ergänzend die Bestimmungen
+des kantonalen Feuerinspektorates betreffend die elektrischen Installationen vom 10. Mai 1938;
+der Beschluss betreffend den Verkauf und die Verwendung von Feuerwerk vom 22. Juli 1943;
 der Beschluss betreffend das St. Barbara- Schiessen vom 26. November 1943;
 die Verordnung betreffend Bau, Umbau und Verwendung von Installationen für flüssigen Brennstoff vom 31. März 1948;
-der Beschluss über die obligatorische Kontrolle der Motorspritzen
-vom 31. Dezember 1955;
+der Beschluss über die obligatorische Kontrolle der Motorspritzen vom
+31. Dezember 1955;
 das Reglement betreffend die Ernennung und den Sold der Feuerwehrinstruktoren vom 5. Februar 1963;
 der Beschluss betreffend die kantonalen Beiträge im Interesse der
 Brandbekämpfung vom 8. Oktober 1965;
@@ -981,27 +994,29 @@ Art. 50
 Inkrafttreten
 
 Das vorliegenden Gesetz unterliegt der Volksabstimmung.
-19
 
-540.1
 T1 Übergangsbestimmung der Änderung vom 19.05.1999 *
 Art. T1-1 *
 Die beim Inkrafttreten des vorliegenden Gesetzes laufenden Verfahrenwerden nach neuem Recht weiterbehandelt.
 1
 
-Bis zum Erlass der im gegenwärtigen Gesetz vorgesehenen Verordnungen und Reglemente bleiben die vom Staatsrat bisher erlassenen Verordnungen und Reglemente in Kraft, soweit sie den vorgenannten Bestimmungen nicht widersprechen.
+19
+
+540.1
+Bis zum Erlass der im gegenwärtigen Gesetz vorgesehenen Verordnungen
+und Reglemente bleiben die vom Staatsrat bisher erlassenen Verordnungen
+und Reglemente in Kraft, soweit sie den vorgenannten Bestimmungen nicht
+widersprechen.
 2
 
 Die in Anwendung des Dekretes vom 20. Juni 1996 angenommenen
 Gemeindereglemente bleiben anlässlich des Inkrafttretens des neuen
-Rechts gültig. Ausgenommen sind jene Reglemente, die das System der
-besonderen Zwecksteuer einführten
+Rechts gültig. Ausgenommen sind jene Reglemente, die das System der besonderen Zwecksteuer einführten
 3
 
 T2 Übergangsbestimmung der Änderung vom 13.11.2014 *
 Art. T2-1 *
-Die zum Zeitpunkt des Inkrafttretens des vorliegenden Rechtserlasses
-hängigen Verfahren werden nach bisherigem Recht weiterbehandelt.
+Die zum Zeitpunkt des Inkrafttretens des vorliegenden Rechtserlasses hängigen Verfahren werden nach bisherigem Recht weiterbehandelt.
 1
 
 20
@@ -1009,276 +1024,227 @@ hängigen Verfahren werden nach bisherigem Recht weiterbehandelt.
 540.1
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-18.11.1977
-
-Inkrafttreten
-01.07.1979
-
-Element
+Beschluss Inkrafttreten Element
+18.11.1977 01.07.1979
 Erlass
+13.11.1995 01.05.1996
+08.02.1996 01.01.1997
+08.02.1996 01.01.1997
+08.02.1996 01.01.1997
+08.02.1996 01.01.1997
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
 
 Änderung
 Erstfassung
 
-13.11.1995
-
-01.05.1996
-
-Art. 38a
-
-eingefügt
-
-08.02.1996
-
-01.01.1997
-
-Titel 3
-
-aufgehoben
-
-08.02.1996
-
-01.01.1997
-
-Art. 11
-
-aufgehoben
-
-08.02.1996
-
-01.01.1997
-
-Art. 12
-
-aufgehoben
-
-08.02.1996
-
-01.01.1997
-
-Art. 13
-
-aufgehoben
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 6 Abs. 1
-Art. 6 Abs. 2, a)
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 7 Abs. 3, a)
-Art. 7 Abs. 3, b)
-Art. 8 Abs. 3
-Art. 10
-Titel 3
-Art. 11
-Art. 12
-Titel 4
-Art. 14
-Art. 14a
-Art. 15
-Art. 15 Abs. 1
-Art. 15 Abs. 1, a)
-Art. 15 Abs. 1, b)
-Art. 15 Abs. 1, c)
-Art. 15 Abs. 1, d)
-Art. 15 Abs. 1, e)
-Art. 15 Abs. 1, g)
-Art. 15 Abs. 3
-Art. 16 Abs. 1
-Art. 17
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a)
-Art. 17 Abs. 1, b)
-Art. 17 Abs. 1, c)
-Art. 18
-
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-wieder in Kraft
-wieder in Kraft
-wieder in Kraft
-geändert
-totalrevidiert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-
 Quelle Publikation
-RO/AGS 1978 f 103, d
-85, 1979 f 103 | d 103
-RO/AGS 1996 f 54. 485
-| d 55, 492
-RO/AGS 1996 f 82, 535
-| d 84, 543
-RO/AGS 1996 f 82, 535
-| d 84, 543
-RO/AGS 1996 f 82, 535
-| d 84, 543
-RO/AGS 1996 f 82, 535
-| d 84, 543
+RO/AGS 1978 f 103, d 85, 1979
+f 103 | d 103
+Art. 38a
+eingefügt
+RO/AGS 1996 f 54. 485 | d 55,
+492
+Titel 3
+aufgehoben
+RO/AGS 1996 f 82, 535 | d 84,
+543
+Art. 11
+aufgehoben
+RO/AGS 1996 f 82, 535 | d 84,
+543
+Art. 12
+aufgehoben
+RO/AGS 1996 f 82, 535 | d 84,
+543
+Art. 13
+aufgehoben
+RO/AGS 1996 f 82, 535 | d 84,
+543
+Art. 1
+totalrevidiert
 BO/Abl. 27/1999
+Art. 2
+totalrevidiert
 BO/Abl. 27/1999
+Art. 3
+totalrevidiert
 BO/Abl. 27/1999
+Art. 4
+totalrevidiert
 BO/Abl. 27/1999
+Art. 5
+totalrevidiert
 BO/Abl. 27/1999
+Art. 6
+Titel geändert BO/Abl. 27/1999
+Art. 6 Abs. 1
+geändert
 BO/Abl. 27/1999
+Art. 6 Abs. 2, a)
+geändert
 BO/Abl. 27/1999
+Art. 6 Abs. 3
+geändert
 BO/Abl. 27/1999
+Art. 6 Abs. 4
+eingefügt
 BO/Abl. 27/1999
+Art. 7 Abs. 1
+geändert
 BO/Abl. 27/1999
+Art. 7 Abs. 2
+geändert
 BO/Abl. 27/1999
+Art. 7 Abs. 3
+geändert
 BO/Abl. 27/1999
+Art. 7 Abs. 3, a)
+eingefügt
 BO/Abl. 27/1999
+Art. 7 Abs. 3, b)
+eingefügt
 BO/Abl. 27/1999
+Art. 8 Abs. 3
+eingefügt
 BO/Abl. 27/1999
+Art. 10
+totalrevidiert
 BO/Abl. 27/1999
+Titel 3
+wieder in Kraft BO/Abl. 27/1999
+Art. 11
+wieder in Kraft BO/Abl. 27/1999
+Art. 12
+wieder in Kraft BO/Abl. 27/1999
+Titel 4
+geändert
 BO/Abl. 27/1999
+Art. 14
+totalrevidiert
 BO/Abl. 27/1999
+Art. 14a
+eingefügt
 BO/Abl. 27/1999
+Art. 15
+Titel geändert BO/Abl. 27/1999
+Art. 15 Abs. 1
+geändert
 BO/Abl. 27/1999
+Art. 15 Abs. 1, a) geändert
 BO/Abl. 27/1999
+Art. 15 Abs. 1, b) geändert
 BO/Abl. 27/1999
+Art. 15 Abs. 1, c) geändert
 BO/Abl. 27/1999
+Art. 15 Abs. 1, d) geändert
 BO/Abl. 27/1999
+Art. 15 Abs. 1, e) geändert
 BO/Abl. 27/1999
+Art. 15 Abs. 1, g) eingefügt
 BO/Abl. 27/1999
+Art. 15 Abs. 3
+eingefügt
 BO/Abl. 27/1999
+Art. 16 Abs. 1
+geändert
 BO/Abl. 27/1999
+Art. 17
+Titel geändert BO/Abl. 27/1999
+Art. 17 Abs. 1
+geändert
 BO/Abl. 27/1999
+Art. 17 Abs. 1, a) geändert
 BO/Abl. 27/1999
+Art. 17 Abs. 1, b) geändert
 BO/Abl. 27/1999
+Art. 17 Abs. 1, c) geändert
 BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
+Art. 18
+totalrevidiert
 BO/Abl. 27/1999
 
 21
 
 540.1
 Beschluss
-19.05.1999
 19.05.1999
 19.05.1999
 19.05.1999
@@ -1393,7 +1359,6 @@ Inkrafttreten
 01.01.2000
 01.01.2000
 01.01.2000
-01.01.2000
 
 Element
 Art. 19
@@ -1451,7 +1416,6 @@ Art. 38 Abs. 5, a)
 Art. 38 Abs. 5, b)
 Art. 38 Abs. 5, c)
 Art. 39 Abs. 1
-Art. 39 Abs. 2
 
 Änderung
 totalrevidiert
@@ -1509,10 +1473,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
 
 Quelle Publikation
-BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
@@ -1584,7 +1546,32 @@ Beschluss
 19.05.1999
 19.05.1999
 19.05.1999
+19.05.1999
 16.09.2004
+16.09.2004
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+15.02.2013
+12.03.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+10.11.2016
+14.12.2017
+14.12.2017
+14.12.2017
 
 Inkrafttreten
 01.01.2000
@@ -1600,9 +1587,35 @@ Inkrafttreten
 01.01.2000
 01.01.2000
 01.01.2000
+01.01.2000
 01.01.2005
+01.01.2005
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.01.2018
+01.05.2018
+01.05.2018
+01.05.2018
 
 Element
+Art. 39 Abs. 2
 Art. 39 Abs. 3
 Art. 41 Abs. 1
 Titel 10
@@ -1617,185 +1630,70 @@ Art. 48
 Titel T1
 Art. T1-1
 Art. 6 Abs. 4
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-
-16.09.2004
-
-01.01.2005
-
 Art. 6 Abs. 5
-
-eingefügt
-
-15.09.2011
-
-01.01.2012
-
 Art. 38 Abs. 2
-
-aufgehoben
-
-15.09.2011
-
-01.01.2012
-
 Art. 38 Abs. 5, a)
-
-geändert
-
-15.09.2011
-
-01.01.2012
-
 Art. 38 Abs. 5, b)
-
-geändert
-
-15.09.2011
-
-01.01.2012
-
 Art. 38 Abs. 5, c)
-
-aufgehoben
-
-15.02.2013
-
-01.01.2014
-
 Art. 1 Abs. 2
-
-geändert
-
-12.03.2014
-13.11.2014
-
-01.01.2015
-01.05.2015
-
 Art. 39 Abs. 1
 Art. 1 Abs. 2
-
-geändert
-geändert
-
-13.11.2014
-
-01.05.2015
-
 Art. 27 Abs. 2
-
-geändert
-
-13.11.2014
-
-01.05.2015
-
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 42 Abs. 4
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 44
+Art. 45 Abs. 2
+Art. 46
+Titel T2
+Art. T2-1
+Art. 39 Abs. 1
+Art. 6 Abs. 4
+Art. 22 Abs. 1
 Art. 42 Abs. 1
 
+Änderung
 geändert
-
-13.11.2014
-
-01.05.2015
-
-Art. 42 Abs. 2
-
-geändert
-
-13.11.2014
-
-01.05.2015
-
-Art. 42 Abs. 3
-
-geändert
-
-13.11.2014
-
-01.05.2015
-
-Art. 42 Abs. 4
-
-aufgehoben
-
-13.11.2014
-
-01.05.2015
-
-Art. 43 Abs. 1
-
-geändert
-
-13.11.2014
-
-01.05.2015
-
-Art. 43 Abs. 2
-
-aufgehoben
-
-13.11.2014
-
-01.05.2015
-
-Art. 44
-
-aufgehoben
-
-13.11.2014
-
-01.05.2015
-
-Art. 45 Abs. 2
-
-geändert
-
-13.11.2014
-
-01.05.2015
-
-Art. 46
-
-aufgehoben
-
-13.11.2014
-
-01.05.2015
-
-Titel T2
-
 eingefügt
-
-13.11.2014
-
-01.05.2015
-
-Art. T2-1
-
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
 eingefügt
-
-10.11.2016
-
-01.01.2018
-
-Art. 39 Abs. 1
-
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 
 Quelle Publikation
@@ -1812,49 +1710,32 @@ BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
-BO/Abl. 41/2004,
-3/2005
-BO/Abl. 41/2004,
-3/2005
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 9/2013,
-52/2013
+BO/Abl. 27/1999
+BO/Abl. 41/2004, 3/2005
+BO/Abl. 41/2004, 3/2005
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 9/2013, 52/2013
 BO/Abl. 15/2014
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 2/2018, 16/2018
+BO/Abl. 2/2018, 16/2018
+BO/Abl. 2/2018, 16/2018
 
 23
 
@@ -1864,35 +1745,13 @@ BO/Abl. 49/2016,
 Element
 Erlass
 
-Beschluss
-18.11.1977
-
-Inkrafttreten
-01.07.1979
-
-Änderung
+Beschluss Inkrafttreten Änderung
+18.11.1977 01.07.1979
 Erstfassung
 
 Art. 1
 Art. 1 Abs. 2
-
-19.05.1999
-15.02.2013
-
-01.01.2000
-01.01.2014
-
-totalrevidiert
-geändert
-
 Art. 1 Abs. 2
-
-13.11.2014
-
-01.05.2015
-
-geändert
-
 Art. 2
 Art. 3
 Art. 4
@@ -1903,48 +1762,8 @@ Art. 6 Abs. 2, a)
 Art. 6 Abs. 3
 Art. 6 Abs. 4
 Art. 6 Abs. 4
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-16.09.2004
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2005
-
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
+Art. 6 Abs. 4
 Art. 6 Abs. 5
-
-16.09.2004
-
-01.01.2005
-
-eingefügt
-
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 3
@@ -1955,6 +1774,21 @@ Art. 10
 Titel 3
 
 19.05.1999
+15.02.2013
+13.11.2014
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+16.09.2004
+14.12.2017
+16.09.2004
+19.05.1999
 19.05.1999
 19.05.1999
 19.05.1999
@@ -1962,60 +1796,24 @@ Titel 3
 19.05.1999
 19.05.1999
 08.02.1996
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.1997
-
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-aufgehoben
 
 Titel 3
 Art. 11
 
-19.05.1999
-08.02.1996
-
-01.01.2000
-01.01.1997
-
-wieder in Kraft
-aufgehoben
+19.05.1999 01.01.2000
+08.02.1996 01.01.1997
 
 Art. 11
 Art. 12
 
-19.05.1999
-08.02.1996
-
-01.01.2000
-01.01.1997
-
-wieder in Kraft
-aufgehoben
+19.05.1999 01.01.2000
+08.02.1996 01.01.1997
 
 Art. 12
 Art. 13
 
-19.05.1999
-08.02.1996
-
-01.01.2000
-01.01.1997
-
-wieder in Kraft
-aufgehoben
+19.05.1999 01.01.2000
+08.02.1996 01.01.1997
 
 Titel 4
 Art. 14
@@ -2030,6 +1828,9 @@ Art. 15 Abs. 1, e)
 Art. 15 Abs. 1, g)
 Art. 15 Abs. 3
 Art. 16 Abs. 1
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a)
 
 19.05.1999
 19.05.1999
@@ -2044,95 +1845,147 @@ Art. 16 Abs. 1
 19.05.1999
 19.05.1999
 19.05.1999
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
-geändert
-totalrevidiert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
+19.05.1999
+19.05.1999
+19.05.1999
 
 24
 
+01.01.2000
+01.01.2014
+01.05.2015
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2005
+01.05.2018
+01.01.2005
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.1997
+
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+
 Quelle Publikation
-RO/AGS 1978 f 103, d
-85, 1979 f 103 | d 103
+RO/AGS 1978 f 103, d 85, 1979
+f 103 | d 103
+totalrevidiert
 BO/Abl. 27/1999
-BO/Abl. 9/2013,
-52/2013
-BO/Abl. 51/2014,
-16/2015
+geändert
+BO/Abl. 9/2013, 52/2013
+geändert
+BO/Abl. 51/2014, 16/2015
+totalrevidiert
 BO/Abl. 27/1999
+totalrevidiert
 BO/Abl. 27/1999
+totalrevidiert
 BO/Abl. 27/1999
+totalrevidiert
 BO/Abl. 27/1999
+Titel geändert BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+eingefügt
 BO/Abl. 27/1999
+geändert
+BO/Abl. 41/2004, 3/2005
+geändert
+BO/Abl. 2/2018, 16/2018
+eingefügt
+BO/Abl. 41/2004, 3/2005
+geändert
 BO/Abl. 27/1999
-BO/Abl. 41/2004,
-3/2005
-BO/Abl. 41/2004,
-3/2005
+geändert
 BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+eingefügt
 BO/Abl. 27/1999
+eingefügt
 BO/Abl. 27/1999
+eingefügt
 BO/Abl. 27/1999
+totalrevidiert
 BO/Abl. 27/1999
+aufgehoben
+RO/AGS 1996 f 82, 535 | d 84,
+543
+wieder in Kraft BO/Abl. 27/1999
+aufgehoben
+RO/AGS 1996 f 82, 535 | d 84,
+543
+wieder in Kraft BO/Abl. 27/1999
+aufgehoben
+RO/AGS 1996 f 82, 535 | d 84,
+543
+wieder in Kraft BO/Abl. 27/1999
+aufgehoben
+RO/AGS 1996 f 82, 535 | d 84,
+543
+geändert
 BO/Abl. 27/1999
-RO/AGS 1996 f 82, 535
-| d 84, 543
+totalrevidiert
 BO/Abl. 27/1999
-RO/AGS 1996 f 82, 535
-| d 84, 543
+eingefügt
 BO/Abl. 27/1999
-RO/AGS 1996 f 82, 535
-| d 84, 543
+Titel geändert BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
-RO/AGS 1996 f 82, 535
-| d 84, 543
+geändert
 BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+eingefügt
 BO/Abl. 27/1999
+eingefügt
 BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
+Titel geändert BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
+geändert
 BO/Abl. 27/1999
 
 540.1
 Element
-Art. 17
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a)
 Art. 17 Abs. 1, b)
 Art. 17 Abs. 1, c)
 Art. 18
@@ -2144,79 +1997,13 @@ Art. 20 Abs. 4
 Titel 5
 Art. 21
 Art. 22
+Art. 22 Abs. 1
 Art. 23
 Art. 24
 Art. 25
 Art. 26
 Art. 27
 Art. 27 Abs. 2
-
-Beschluss
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-13.11.2014
-
-Inkrafttreten
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.05.2015
-
-Änderung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-
 Art. 30 Abs. 2
 Art. 30 Abs. 3
 Art. 31 Abs. 1
@@ -2252,7 +2039,28 @@ Art. 37 Abs. 1, b)
 Art. 37 Abs. 2
 Art. 37 Abs. 3
 Art. 37 Abs. 4
+Art. 38 Abs. 1
+Art. 38 Abs. 2
 
+Beschluss
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+14.12.2017
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+13.11.2014
 19.05.1999
 19.05.1999
 19.05.1999
@@ -2288,7 +2096,28 @@ Art. 37 Abs. 4
 19.05.1999
 19.05.1999
 19.05.1999
+19.05.1999
+15.09.2011
 
+Inkrafttreten
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.05.2018
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.05.2015
 01.01.2000
 01.01.2000
 01.01.2000
@@ -2324,7 +2153,28 @@ Art. 37 Abs. 4
 01.01.2000
 01.01.2000
 01.01.2000
+01.01.2000
+01.01.2012
 
+Änderung
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
 geändert
 aufgehoben
 geändert
@@ -2360,6 +2210,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 27/1999
@@ -2373,21 +2225,13 @@ BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
+BO/Abl. 2/2018, 16/2018
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
@@ -2418,298 +2262,220 @@ BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 38/2011, 52/2011
 
 25
 
 540.1
 Element
-Art. 38 Abs. 1
-Art. 38 Abs. 2
-
-Beschluss
-19.05.1999
-15.09.2011
-
-Inkrafttreten
-01.01.2000
-01.01.2012
-
-Änderung
-geändert
-aufgehoben
-
 Art. 38 Abs. 3
 Art. 38 Abs. 5
 Art. 38 Abs. 5, a)
 Art. 38 Abs. 5, a)
-
-19.05.1999
-19.05.1999
-19.05.1999
-15.09.2011
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2012
-
-geändert
-geändert
-eingefügt
-geändert
-
 Art. 38 Abs. 5, b)
 Art. 38 Abs. 5, b)
-
-19.05.1999
-15.09.2011
-
-01.01.2000
-01.01.2012
-
-eingefügt
-geändert
-
 Art. 38 Abs. 5, c)
 Art. 38 Abs. 5, c)
-
-19.05.1999
-15.09.2011
-
-01.01.2000
-01.01.2012
-
-eingefügt
-aufgehoben
-
 Art. 38a
 
+Beschluss
+19.05.1999
+19.05.1999
+19.05.1999
+15.09.2011
+19.05.1999
+15.09.2011
+19.05.1999
+15.09.2011
 13.11.1995
 
+Inkrafttreten
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2012
+01.01.2000
+01.01.2012
+01.01.2000
+01.01.2012
 01.05.1996
 
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
 eingefügt
 
 Art. 39 Abs. 1
 Art. 39 Abs. 1
 Art. 39 Abs. 1
-
-19.05.1999
-12.03.2014
-10.11.2016
-
-01.01.2000
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-geändert
-
 Art. 39 Abs. 2
 Art. 39 Abs. 3
 Art. 41 Abs. 1
 Titel 10
 Art. 42 Abs. 1
 Art. 42 Abs. 1
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.05.2015
-
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
+Art. 42 Abs. 1
 Art. 42 Abs. 2
 Art. 42 Abs. 2
-
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.05.2015
-
-geändert
-geändert
-
 Art. 42 Abs. 3
 Art. 42 Abs. 3
-
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.05.2015
-
-geändert
-geändert
-
 Art. 42 Abs. 4
 Art. 42 Abs. 4
-
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.05.2015
-
-geändert
-aufgehoben
-
 Art. 43
 Art. 43 Abs. 1
-
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.05.2015
-
-totalrevidiert
-geändert
-
 Art. 43 Abs. 2
-
-13.11.2014
-
-01.05.2015
-
-aufgehoben
-
 Art. 44
-
-13.11.2014
-
-01.05.2015
-
-aufgehoben
-
 Art. 45
 Art. 45 Abs. 2
-
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.05.2015
-
-totalrevidiert
-geändert
-
 Art. 46
 Art. 46
-
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.05.2015
-
-totalrevidiert
-aufgehoben
-
 Art. 48
 Titel T1
 Art. T1-1
 Titel T2
+Art. T2-1
 
+19.05.1999
+12.03.2014
+10.11.2016
+19.05.1999
+19.05.1999
 19.05.1999
 19.05.1999
 19.05.1999
 13.11.2014
+14.12.2017
+19.05.1999
+13.11.2014
+19.05.1999
+13.11.2014
+19.05.1999
+13.11.2014
+19.05.1999
+13.11.2014
+13.11.2014
+13.11.2014
+19.05.1999
+13.11.2014
+19.05.1999
+13.11.2014
+19.05.1999
+19.05.1999
+19.05.1999
+13.11.2014
+13.11.2014
 
+01.01.2000
+01.01.2015
+01.01.2018
+01.01.2000
+01.01.2000
 01.01.2000
 01.01.2000
 01.01.2000
 01.05.2015
+01.05.2018
+01.01.2000
+01.05.2015
+01.01.2000
+01.05.2015
+01.01.2000
+01.05.2015
+01.01.2000
+01.05.2015
+01.05.2015
+01.05.2015
+01.01.2000
+01.05.2015
+01.01.2000
+01.05.2015
+01.01.2000
+01.01.2000
+01.01.2000
+01.05.2015
+01.05.2015
 
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
 totalrevidiert
 eingefügt
 eingefügt
 eingefügt
-
-Art. T2-1
-
-13.11.2014
-
-01.05.2015
-
 eingefügt
 
 26
 
 Quelle Publikation
 BO/Abl. 27/1999
-BO/Abl. 38/2011,
-52/2011
 BO/Abl. 27/1999
 BO/Abl. 27/1999
+BO/Abl. 38/2011, 52/2011
 BO/Abl. 27/1999
-BO/Abl. 38/2011,
-52/2011
+BO/Abl. 38/2011, 52/2011
 BO/Abl. 27/1999
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 27/1999
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1996 f 54. 485
-| d 55, 492
+BO/Abl. 38/2011, 52/2011
+RO/AGS 1996 f 54. 485 | d 55,
+492
 BO/Abl. 27/1999
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
+BO/Abl. 49/2016, 34/2017
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 2/2018, 16/2018
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
+BO/Abl. 51/2014, 16/2015
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
+BO/Abl. 51/2014, 16/2015
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
+BO/Abl. 51/2014, 16/2015
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
+BO/Abl. 51/2014, 16/2015
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
+BO/Abl. 51/2014, 16/2015
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-
-540.1
-
-27
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015

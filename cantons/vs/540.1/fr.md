@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/94222/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/244521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur la protection contre l'incendie et les
 éléments naturels
 (LPIEN)
-du 18.11.1977 (état 01.01.2018)
+du 18.11.1977 (état 01.05.2018)
 
 Le Grand Conseil du canton du Valais
 vu la nécessité d'adopter les moyens de protection contre l'incendie et les
@@ -29,8 +29,7 @@ Art. 1 *
 Généralités
 
 La présente loi traite de l'ensemble des mesures propres à prévenir et à
-combattre les incendies et autres événements dangereux ainsi que les
-dangers consécutifs au déchaînement des éléments naturels.
+combattre les incendies et autres événements dangereux ainsi que les dangers consécutifs au déchaînement des éléments naturels.
 1
 
 Demeurent réservées les dispositions de la loi sur la protection de la population et la gestion des situations particulières et extraordinaires (LPPex). *
@@ -64,18 +63,17 @@ Art. 3 *
 
 Tâches et compétences des autorités cantonales
 
-Les tâches de l'Etat sont exercées par le Conseil d'Etat, par le département chargé de la police du feu (ci-après: département), et par le service
-en charge du domaine du feu (ci-après: le service).
+Les tâches de l'Etat sont exercées par le Conseil d'Etat, par le département
+chargé de la police du feu (ci-après: département), et par le service en
+charge du domaine du feu (ci-après: le service).
 1
 
-Le règlement d'application fixe les compétences du département et du
-service.
+Le règlement d'application fixe les compétences du département et du service.
 2
 
 L'Etat recherche la collaboration des compagnies d'assurances contre l'incendie et celle de la fédération valaisanne des sapeurs-pompiers et de ses
-associations régionales. La fédération et les associations reçoivent des
-subventions annuelles dans la mesure où elles accomplissent les tâches et
-se soumettent aux conditions prévues dans le règlement d'application.
+associations régionales. La fédération et les associations reçoivent des subventions annuelles dans la mesure où elles accomplissent les tâches et se
+soumettent aux conditions prévues dans le règlement d'application.
 3
 
 Art. 4 *
@@ -98,7 +96,8 @@ Le conseil municipal élabore le règlement communal en la matière, le présent
 1
 
 Le conseil municipal nomme, pour la durée de la période administrative,
-une commission du feu et un chargé de sécurité dont il contrôle les activités conformément aux prescriptions du règlement d'application.
+une commission du feu et un chargé de sécurité dont il contrôle les activités
+conformément aux prescriptions du règlement d'application.
 2
 
 Le commandant du corps de sapeurs-pompiers et le chargé de sécurité
@@ -113,7 +112,7 @@ Art. 6
 
 Principes généraux *
 
-Le service conseille les communes municipales et les particuliers en matière de prévention et de lutte contre le feu; le service encourage l'informa tion systématique de la population. *
+Le service conseille les communes municipales et les particuliers en matière de prévention et de lutte contre le feu; le service encourage l'information systématique de la population. *
 1
 
 Chacun est responsable, dans le cadre de ses activités, des mesures
@@ -130,13 +129,13 @@ moyens d'information systématique de la population et la collaboration avec
 les autres instances compétentes. *
 3
 
-Lorsque les circonstances l'exigent, par exemple en période de sécheresse, le Conseil d'Etat peut, par publication au Bulletin officiel et par lettre
-adressée aux autorités communales concernées, interdire ou limiter l'usage
-de feux ou de feux d'artifice en plein air sur tout ou partie du territoire cantonal. *
+Lorsque les circonstances l'exigent, par exemple en période de sécheresse, le département interdit ou limite, par publication dans le Bulletin officiel et par lettre adressée aux autorités communales concernées, l'usage de
+feux ou de feux d'artifice en plein air sur tout ou partie du territoire cantonal. *
 4
 
-Dans les limites fixées par le droit fédéral, les communes municipales
-sont compétentes pour fixer des mesures spéciales d'entretien des propriétés, notamment en ce qui concerne l'élimination des herbes sèches. *
+Dans les limites fixées par le droit fédéral, les communes municipales sont
+compétentes pour fixer des mesures spéciales d'entretien des propriétés,
+notamment en ce qui concerne l'élimination des herbes sèches. *
 5
 
 Art. 7
@@ -158,11 +157,10 @@ Il leur incombe de former leur personnel ou leurs locataires à la manipulation 
 
 Une ordonnance du Conseil d'Etat arrête: *
 
-a) * l'équipement de première intervention et les mesures de protection
-nécessaires pour chaque type d'immeuble (habitat, exploitation commerciale, industrielle ou artisanale; immeuble mixte) compte tenu de
-son importance et de sa destination propre;
-b) * le contrôle et l'entretien des immeubles, notamment la fréquence et
-les buts des contrôles, la procédure de remise en état et les conséquences d'une inexécution.
+a) * l'équipement de première intervention et les mesures de protection nécessaires pour chaque type d'immeuble (habitat, exploitation commerciale, industrielle ou artisanale; immeuble mixte) compte tenu de son
+importance et de sa destination propre;
+b) * le contrôle et l'entretien des immeubles, notamment la fréquence et les
+buts des contrôles, la procédure de remise en état et les conséquences d'une inexécution.
 Art. 8
 
 Inspection des bâtiments
@@ -196,21 +194,21 @@ inspections.
 
 Art. 10 *
 
-Contrôle, entretien et nettoyage des cheminées et dispositifs
-de chauffage
+Contrôle, entretien et nettoyage des cheminées et dispositifs de
+chauffage
 
 Le propriétaire est responsable de l'entretien des cheminées et des dispositifs de chauffage, entretien effectué à ses frais par des spécialistes habilités.
 1
 
-4
-
-540.1
 Le nettoyage des installations recevant du feu ou des fumées est obligatoire. Il est assuré aux frais du propriétaire par le service de ramonage
 concessionné ou par des professionnels des branches concernées pour les
 brûleurs, selon des modalités précisées par une ordonnance du Conseil
 d'Etat et sous le contrôle du département.
 2
 
+4
+
+540.1
 Une ordonnance du Conseil d'Etat arrête les prescriptions nécessaires
 concernant l'entretien, le nettoyage et le contrôle des installations recevant
 du feu ou des fumées. L'ordonnance règle, en particulier:
@@ -228,8 +226,8 @@ g)
 les différences entre brûleur et canal de fumée;
 l'organisation du service de ramonage;
 la délégation des contrôles des installations de combustion à certains
-corps de métiers spécialisés dont les qualifications sont à agréer par
-le département;
+corps de métiers spécialisés dont les qualifications sont à agréer par le
+département;
 l'octroi et le retrait des concessions;
 les droits et obligations des concessionnaires, de leur personnel ainsi
 que du propriétaire et du locataire de l'objet;
@@ -268,13 +266,13 @@ Art. 12 *
 b) Bâtiments recevant ou hébergeant du public
 
 Lorsque les mesures de protection et de défense incendie ne sont pas ou
-plus respectées dans les constructions et locaux recevant ou hébergeant
-du public, l'autorité compétente en matière de police du feu doit prescrire
-les mesures appropriées et fixe au propriétaire un délai raisonnable pour
-rétablir un état conforme au droit.
+plus respectées dans les constructions et locaux recevant ou hébergeant du
+public, l'autorité compétente en matière de police du feu doit prescrire les
+mesures appropriées et fixe au propriétaire un délai raisonnable pour rétablir
+un état conforme au droit.
 1
 
-Si les défauts ne sont pas supprimés dans le délai fixé, l'autorité compétente en matière de police du feu en informe le service qui peut, d'entente
+Si les défauts ne sont pas supprimés dans le délai fixé, l'autorité compé tente en matière de police du feu en informe le service qui peut, d'entente
 avec les organes locaux responsables, ordonner l'interdiction d'utiliser ou
 d'exploiter le bâtiment et/ou les installations.
 2
@@ -315,8 +313,7 @@ d) * de la police sur les lieux du sinistre;
 6
 
 540.1
-e) * de la protection contre les dégâts causés par l'eau et les éléments
-naturels;
+e) * de la protection contre les dégâts causés par l'eau et les éléments naturels;
 f)
 de la garde des objets sauvés, jusqu'à ce qu'ils soient placés en lieu
 sûr;
@@ -325,8 +322,8 @@ Elle peut aussi effectuer des services de surveillance tels que piquet en
 temps d'orage, de tempête, et d'ordre lors de manifestations locales publiques pour prévenir des risques d'accidents.
 2
 
-Dans l'exercice de sa mission, le service de défense contre l'incendie et
-les éléments naturels veille à limiter les nuisances sur l'environnement. *
+Dans l'exercice de sa mission, le service de défense contre l'incendie et les
+éléments naturels veille à limiter les nuisances sur l'environnement. *
 3
 
 Art. 16
@@ -352,38 +349,36 @@ b) * d'organiser des cours et des exercices pratiques pour sapeurs-pompiers conf
 personnes qualifiées aux cours cantonaux;
 c) * de mettre à la disposition des sapeurs-pompiers les moyens et le matériel nécessaires;
 d)
-d'assurer dans les agglomérations les réserves d'eau et autres produits d'extinction et les installations nécessaires à la lutte contre le
-feu.
-
-7
-
-540.1
+d'assurer dans les agglomérations les réserves d'eau et autres produits d'extinction et les installations nécessaires à la lutte contre le feu.
 Art. 18 *
 
 Collaboration intercommunale et corps de sapeurs-pompiers
 d'établissements
 
-Les communes municipales peuvent collaborer dans l'organisation et la
-direction d'un corps de sapeurs-pompiers, désigner un chargé de sécurité
-intercommunal et, avec l'autorisation du Conseil d'Etat, organiser en commun un corps de sapeurs-pompiers.
+Les communes municipales peuvent collaborer dans l'organisation et la direction d'un corps de sapeurs-pompiers, désigner un chargé de sécurité intercommunal et, avec l'autorisation du Conseil d'Etat, organiser en commun
+un corps de sapeurs-pompiers.
 1
 
+7
+
+540.1
 Si une commune municipale ne peut manifestement pas accomplir ellemême les tâches légales prescrites ou n'y parvient qu'à des frais disproportionnés, en particulier en raison d'effectifs insuffisants ou pour la protection
 de hameaux éloignés et proches d'une commune voisine, le Conseil d'Etat
 peut prescrire une collaboration intercommunale, le cas échéant, des
 groupes de sapeurs-pompiers à tâches multiples ou un corps intercommunal.
 2
 
-Les établissements présentant des risques spéciaux peuvent être appelés, sur décision du Conseil d'Etat, à créer des corps de sapeurs-pompiers
-d'établissements. Le règlement d'application arrête les dispositions minimales nécessaires d'organisation des corps de sapeurs-pompiers d'établissements reconnus.
+Les établissements présentant des risques spéciaux peuvent être appelés,
+sur décision du Conseil d'Etat, à créer des corps de sapeurs-pompiers d'établissements. Le règlement d'application arrête les dispositions minimales nécessaires d'organisation des corps de sapeurs-pompiers d'établissements
+reconnus.
 3
 
 Art. 19 *
 
 Centre de secours incendie et cellules d'intervention renforcées
 
-Le Conseil d'Etat crée, en accord avec les communes municipales intéressées, des centres de secours incendie régionaux (ci-après: CSI) organisés, en principe, conformément aux directives de la coordination suisse
-des sapeurs-pompiers.
+Le Conseil d'Etat crée, en accord avec les communes municipales intéressées, des centres de secours incendie régionaux (ci-après: CSI) organisés,
+en principe, conformément aux directives de la coordination suisse des sapeurs-pompiers.
 1
 
 De plus, le Conseil d'Etat peut, aux conditions mentionnées dans le règlement d'application, créer des cellules d'intervention renforcées et leur attribuer des moyens supplémentaires.
@@ -401,25 +396,27 @@ La commune sinistrée peut demander la collaboration d'autres CSI et
 d'autres corps de sapeurs-pompiers; cette collaboration est obligatoire. *
 2
 
-8
-
-540.1
 Les frais découlant de l'entraide intercommunale sont à la charge de la
-commune sinistrée; ils sont calculés selon les tarifs établis annuellement
-par le service, d'entente avec la fédération valaisanne des sapeurs-pompiers. Demeurent réservés d'autres clés de répartition et d'autres tarifs selon convention entre les communes municipales intéressées et les établissements. *
+commune sinistrée; ils sont calculés selon les tarifs établis annuellement par
+le service, d'entente avec la fédération valaisanne des sapeurs-pompiers.
+Demeurent réservés d'autres clés de répartition et d'autres tarifs selon
+convention entre les communes municipales intéressées et les établissements. *
 3
 
 4
 
+8
+
 …*
 
+540.1
 5 Service du feu *
 Art. 21 *
 
 Principe
 
-Les hommes et les femmes servent dans le corps de sapeurs-pompiers
-de leur commune de domicile à titre volontaire.
+Les hommes et les femmes servent dans le corps de sapeurs-pompiers de
+leur commune de domicile à titre volontaire.
 1
 
 La commune municipale peut, par voie réglementaire, déterminer si et selon quels principes les femmes et les hommes domiciliés dans la commune
@@ -431,9 +428,8 @@ Art. 22 *
 Organisation
 
 La commune municipale peut incorporer dans ce service des personnes
-âgées de 20 à 50 ans et, sur une base volontaire, dès l'âge de 18 ans déjà.
-Le Conseil d'Etat peut adapter la limite d'âge supérieure pour tenir compte
-de la législation fédérale sur la protection civile.
+âgées de 20 à 50 ans. Sur une base volontaire, l'incorporation est possible
+dès l'âge de 18 ans et au-delà de 50 ans. *
 1
 
 Le service du feu doit être accompli personnellement; une suppléance est
@@ -452,9 +448,6 @@ Les membres du service du feu peuvent être tenus de suivre des cours
 d'instruction complémentaire et d'assumer des fonctions de cadres.
 5
 
-9
-
-540.1
 Art. 23 *
 
 Contribution de remplacement
@@ -469,14 +462,17 @@ de la fortune de la personne assujettie. Elle ne doit pas excéder 100 francs
 par année et par personne et sera fixée par une procédure de taxation simplifiée.
 2
 
-Les femmes enceintes seules, les personnes seules qui ont la charge
-d'un enfant vivant en ménage commun, jusqu'à ce que celui-ci ait atteint
-l'âge de 18 ans révolus ou qui ont la charge d'une personne vivant en ménage commun et nécessitant des soins et secours ainsi que les malades et
-les infirmes dont l'incapacité durable est établie par une attestation médicale, sont exemptés de payer la contribution de remplacement.
+9
+
+540.1
+Les femmes enceintes seules, les personnes seules qui ont la charge d'un
+enfant vivant en ménage commun, jusqu'à ce que celui-ci ait atteint l'âge de
+18 ans révolus ou qui ont la charge d'une personne vivant en ménage commun et nécessitant des soins et secours ainsi que les malades et les infirmes dont l'incapacité durable est établie par une attestation médicale, sont
+exemptés de payer la contribution de remplacement.
 3
 
-Pour les couples vivant en ménage commun, il ne sera perçu qu'une
-seule contribution de remplacement.
+Pour les couples vivant en ménage commun, il ne sera perçu qu'une seule
+contribution de remplacement.
 4
 
 La commune municipale peut, par voie réglementaire, exonérer d'autres
@@ -485,6 +481,8 @@ personnes du paiement de la contribution de remplacement.
 
 Art. 24 *
 1
+
+Exemption de service
 
 Sont exemptés du service du feu, en cas de service obligatoire:
 
@@ -496,22 +494,18 @@ d)
 
 e)
 
-10
-
-Exemption de service
-
 les femmes enceintes et les personnes seules qui ont la charge d'un
 enfant vivant en ménage commun, jusqu'à ce que celui-ci ait atteint
 l'âge de 18 ans révolus;
-l'un des membres du couple, lorsque l'autre effectue un service actif
-et pour autant qu'ils vivent tous deux en ménage commun;
-les malades et les infirmes dont l'incapacité durable est établie par
-une attestation médicale;
-les personnes désignées par le règlement communal, qui exercent
-des fonctions officielles incompatibles avec l'accomplissement du service du feu;
+l'un des membres du couple, lorsque l'autre effectue un service actif et
+pour autant qu'ils vivent tous deux en ménage commun;
+les malades et les infirmes dont l'incapacité durable est établie par une
+attestation médicale;
+les personnes désignées par le règlement communal, qui exercent des
+fonctions officielles incompatibles avec l'accomplissement du service
+du feu;
 d'autres personnes désignées facultativement par le règlement communal.
 
-540.1
 Art. 25 *
 
 Affectation de la contribution de remplacement
@@ -523,16 +517,14 @@ Art. 26 *
 
 Solde et indemnités
 
-Quiconque participe à des cours, exercices et rapports ou sert dans le
-service du feu lors d'intervention a le droit à une solde et à une allocation
-appropriée pour perte de gain. Cette dernière n'est pas due si l'employeur
-est légalement tenu de payer le salaire.
+Quiconque participe à des cours, exercices et rapports ou sert dans le service du feu lors d'intervention a le droit à une solde et à une allocation appropriée pour perte de gain. Cette dernière n'est pas due si l'employeur est
+légalement tenu de payer le salaire.
 1
 
-Si des personnes ne peuvent se nourrir ou se loger à domicile pour des
-raisons de service, elles ont droit, pendant la durée du service, à une subsistance commune gratuite et au logement gratuit ou, le cas échéant, à une
-indemnité correspondante. De même, lors de services commandés, les
-personnes ont droit au remboursement des frais de déplacement.
+10
+
+540.1
+Si des personnes ne peuvent se nourrir ou se loger à domicile pour des raisons de service, elles ont droit, pendant la durée du service, à une subsistance commune gratuite et au logement gratuit ou, le cas échéant, à une indemnité correspondante. De même, lors de services commandés, les personnes ont droit au remboursement des frais de déplacement.
 2
 
 Le conseil municipal fixe le montant de la solde, de l'allocation pour perte
@@ -545,9 +537,9 @@ Droit de réquisition
 
 Lors de sinistres, si les moyens d'intervention publics sont insuffisants et
 que les moyens privés ne peuvent être obtenus d'une autre manière à des
-conditions acceptables, les communes municipales peuvent se procurer,
-par voie de réquisition, tous les biens exigés par les circonstances. En cas
-de nécessité, l'engagement de chauffeurs et pilotes sera requis.
+conditions acceptables, les communes municipales peuvent se procurer, par
+voie de réquisition, tous les biens exigés par les circonstances. En cas de
+nécessité, l'engagement de chauffeurs et pilotes sera requis.
 1
 
 Le droit de réquisition est régi conformément aux dispositions correspondantes de la loi sur la protection de la population et la gestion des situations
@@ -558,20 +550,21 @@ Art. 28
 
 Auxiliaires civils
 
-Celui qui découvre un incendie ou les indices d'un incendie est tenu d'alerter immédiatement le poste d'alarme d'incendie ainsi que les personnes
-que menace le sinistre.
+Celui qui découvre un incendie ou les indices d'un incendie est tenu d'alerter immédiatement le poste d'alarme d'incendie ainsi que les personnes que
+menace le sinistre.
 1
 
-Jusqu'au moment de l'arrivée des sapeurs-pompiers les personnes présentes ont l'obligation de coopérer aux actions de secours et à l'extinction
-du feu. En cas de nécessité, le commandant des sapeurs-pompiers requiert le concours de personnes ne faisant pas partie d'un corps organisé.
+Jusqu'au moment de l'arrivée des sapeurs-pompiers les personnes présentes ont l'obligation de coopérer aux actions de secours et à l'extinction du
+feu. En cas de nécessité, le commandant des sapeurs-pompiers requiert le
+concours de personnes ne faisant pas partie d'un corps organisé.
 2
+
+Les auxiliaires civils engagés ont droit aux mêmes prestations que les sapeurs-pompiers.
+3
 
 11
 
 540.1
-Les auxiliaires civils engagés ont droit aux mêmes prestations que les sapeurs-pompiers.
-3
-
 6 Instruction
 Art. 29
 
@@ -595,16 +588,16 @@ Les personnes nouvellement incorporées participent à un cours régional
 d'introduction de trois à cinq jours.
 1
 
-L'organisation des cours de base, de promotion et de perfectionnement
-est fixée par le règlement d'application. *
+L'organisation des cours de base, de promotion et de perfectionnement est
+fixée par le règlement d'application. *
 2
 
 3
 
 …*
 
-Des cours volontaires peuvent être organisés pour les membres des
-corps de sapeurs-pompiers.
+Des cours volontaires peuvent être organisés pour les membres des corps
+de sapeurs-pompiers.
 4
 
 Art. 31
@@ -623,13 +616,8 @@ Des rapports peuvent être organisés chaque année; les présidents de
 commissions du feu ainsi que les commandants y assistent obligatoirement. *
 1
 
-12
-
-540.1
 Art. 33
 1
-
-Compétences *
 
 Le service instruit: *
 
@@ -637,18 +625,19 @@ a) *
 b) *
 c) *
 d) *
-e) *
-f) *
-g) *
+12
+
+Compétences *
 
 les personnes nouvellement incorporées;
 les instructeurs;
 les présidents des commissions du feu et les chargés de sécurité;
 les commandants;
-les officiers;
-les sous-officiers;
-les spécialistes.
 
+540.1
+e) * les officiers;
+f) * les sous-officiers;
+g) * les spécialistes.
 Dans le cadre des cours qu'il organise, le service supporte les frais suivants: *
 2
 
@@ -670,8 +659,8 @@ les autres membres des corps de sapeurs-pompiers. *
 4
 
 Pour les cours communaux et d'établissements, le service supporte la
-solde, les allocations pour perte de gain, les déplacements, le logement et
-la pension des instructeurs. *
+solde, les allocations pour perte de gain, les déplacements, le logement et la
+pension des instructeurs. *
 5
 
 Les communes municipales et les établissements supportent les autres
@@ -690,14 +679,14 @@ L'avancement est, en outre, subordonné à la fréquentation préalable, couronn
 
 a) * de chef de groupe pour être sous-officier;
 b) * d'officier 1 pour être officier;
-13
-
-540.1
 c) * d'officier 2 pour être commandant.
 Les sous-officiers sont nommés par la commission du feu sur proposition
 du commandant et dans les établissements par la direction de l'établissement.
 3
 
+13
+
+540.1
 Les officiers sont nommés par le conseil municipal sur proposition de la
 commission du feu, respectivement par la direction de l'établissement sur
 proposition de l'état-major du corps de sapeurs-pompiers de l'établissement. *
@@ -712,8 +701,7 @@ La révocation d'un sapeur-pompier ou d'un sous-officier est de la compétence d
 6
 
 La révocation d'un officier et d'un commandant est de la compétence du
-conseil municipal, respectivement de la direction de l'établissement, sous
-réserve des dispositions de l'article 45. *
+conseil municipal, respectivement de la direction de l'établissement, sous réserve des dispositions de l'article 45. *
 7
 
 7 Equipement, matériel et installations
@@ -722,8 +710,7 @@ Art. 35
 Equipement et matériel
 a) Canton
 
-Le service, en collaboration avec la fédération valaisanne des sapeurspompiers, édicte des prescriptions uniformes pour les équipements et le
-matériel servant exclusivement aux corps de sapeurs-pompiers.
+Le service, en collaboration avec la fédération valaisanne des sapeurspompiers, édicte des prescriptions uniformes pour les équipements et le matériel servant exclusivement aux corps de sapeurs-pompiers.
 1
 
 Des directives peuvent être données pour les équipements et le matériel
@@ -736,24 +723,24 @@ service, en collaboration avec la Fédération valaisanne des sapeurs-pompiers, 
 
 a) * 80 pour cent à la charge du service;
 b) * 20 pour cent à la charge de la commune CSI ou de la commune CIR.
-
-14
-
-540.1
 Dans le cadre de la restructuration des services du feu, le service attribue
-aux communes municipales des moyens de première intervention. Les
-coûts sont répartis comme il suit: *
+aux communes municipales des moyens de première intervention. Les coûts
+sont répartis comme il suit: *
 4
 
 a)
 b)
 
+14
+
 80 pour cent à la charge du service;
 20 pour cent à la charge de la commune municipale.
 
+540.1
 Art. 35a * Frais de fonctionnement
-Le service participe aux frais de fonctionnement annuels des CSI A, B et
-C, prévus par le règlement d'application, par le versement d'un forfait annuel, selon une directive établie par le département.
+Le service participe aux frais de fonctionnement annuels des CSI A, B et C,
+prévus par le règlement d'application, par le versement d'un forfait annuel,
+selon une directive établie par le département.
 1
 
 Art. 36
@@ -789,34 +776,34 @@ de forêts ou lors de circonstances graves au sens de l'article 16, une partie
 des frais peut être prise en charge par l'Etat. Le Conseil d'Etat en décide. *
 3
 
-15
-
-540.1
 Le règlement d'application arrête les dispositions sur la détermination des
 frais et leur répartition entre plusieurs communes municipales. *
 4
 
+15
+
+540.1
 Art. 38
 
 Subventions
 
 L'Etat accorde, dans les limites des disponibilités financières du service,
-des subventions aux communes municipales pour des achats de matériel
-et des travaux d'installations propres à prévenir les incendies et à lutter
-contre le feu. *
+des subventions aux communes municipales pour des achats de matériel et
+des travaux d'installations propres à prévenir les incendies et à lutter contre
+le feu. *
 1
 
 2
 
 …*
 
-Le choix du matériel et la nature des travaux doivent au préalable avoir
-été approuvés par le service. *
+Le choix du matériel et la nature des travaux doivent au préalable avoir été
+approuvés par le service. *
 3
 
-Il ne sera pas accordé de subventions aux administrations fédérales, ni
-aux établissements et industries importants occupant plus de 50 personnes
-en permanence dans l'ensemble de leurs locaux.
+Il ne sera pas accordé de subventions aux administrations fédérales, ni aux
+établissements et industries importants occupant plus de 50 personnes en
+permanence dans l'ensemble de leurs locaux.
 4
 
 5
@@ -824,13 +811,15 @@ en permanence dans l'ensemble de leurs locaux.
 Le Conseil d'Etat arrête par voie d'ordonnance: *
 
 a) * le taux des subventions en faveur des communes municipales, compris entre 10 et 60 pour cent et échelonné selon l'objet;
-b) * les frais pouvant être facturés, la restitution de subventions détournées de leur affectation, la prescription et la procédure.
+b) * les frais pouvant être facturés, la restitution de subventions détournées
+de leur affectation, la prescription et la procédure.
 c) * …
 Art. 38a * Réserve de la loi sur les subventions
 Les dispositions de la loi cantonale sur les subventions du 13 novembre
 1995 sont applicables directement et dans leur intégralité aux subventions
-prévues par le présent texte légal. Les dispositions de ce dernier demeurent applicables dans la mesure où elles ne sont pas contraires à la loi
-sur les subventions.
+prévues par le présent texte légal. Les dispositions de ce dernier demeurent
+applicables dans la mesure où elles ne sont pas contraires à la loi sur les
+subventions.
 1
 
 Art. 39
@@ -846,13 +835,12 @@ porte intérêt. *
 Le Conseil d'Etat détermine cette taxe sur la base des statistiques annuelles fournies par les compagnies et après les avoir entendues. *
 2
 
+Ces versements sont utilisés exclusivement pour le service du feu et ils assurent l'autonomie financière du service. *
+3
+
 16
 
 540.1
-Ces versements sont utilisés exclusivement pour le service du feu et ils
-assurent l'autonomie financière du service. *
-3
-
 9 Assurances
 Art. 40
 
@@ -862,8 +850,8 @@ La commune assure ses sapeurs-pompiers et les auxiliaires civils contre
 les maladies et les accidents résultant du service du feu.
 1
 
-Cette assurance est conclue collectivement auprès de la Fédération
-suisse des sapeurs-pompiers.
+Cette assurance est conclue collectivement auprès de la Fédération suisse
+des sapeurs-pompiers.
 2
 
 Art. 41
@@ -879,8 +867,8 @@ Art. 42
 
 Peines et autorités compétentes
 
-Les infractions à la présente loi constituent des contraventions passibles
-d'une amende de 5'000 francs au plus. *
+Les infractions à la présente loi et aux décisions d'exécution qui en découlent constituent des contraventions passibles d'une amende de 20'000
+francs au plus. *
 1
 
 2
@@ -899,21 +887,21 @@ Art. 43 *
 
 Procédure
 
-Le département statue selon la loi sur la procédure et la juridiction administratives, le code de procédure pénale suisse étant toutefois réservé pour
-les mesures de contrainte. *
+Le département statue selon la loi sur la procédure et la juridiction administratives, le code de procédure pénale suisse étant toutefois réservé pour les
+mesures de contrainte. *
 1
 
 2
 
 …*
 
-17
-
-540.1
 Art. 44 *
 
 …
 
+17
+
+540.1
 Art. 45 *
 
 Sanctions disciplinaires
@@ -942,8 +930,7 @@ dans la convention de collaboration qui les régit. *
 2
 
 La loi sur la procédure et la juridiction administratives s'applique. En première instance toutefois, si la situation de fait paraît clairement établie, la
-sanction disciplinaire peut être prononcée sans audition préalable du
-contrevenant qui peut former réclamation au sens des articles 34a et suivants LPJA.
+sanction disciplinaire peut être prononcée sans audition préalable du contrevenant qui peut former réclamation au sens des articles 34a et suivants LPJA.
 3
 
 Art. 46 *
@@ -956,9 +943,6 @@ Les dispositions de la loi sur la procédure et la juridiction administratives
 sont applicables du 6 octobre 1976 (LPJA).
 1
 
-18
-
-540.1
 12 Dispositions finales
 Art. 48 *
 
@@ -969,10 +953,14 @@ uniforme de la présente loi et élaborera, notamment:
 1
 
 a)
+18
+
+les ordonnances prévues par la présente loi;
+
+540.1
 b)
 c)
 
-les ordonnances prévues par la présente loi;
 un règlement d'application;
 un règlement type à l'intention des communes municipales.
 
@@ -980,7 +968,8 @@ Art. 49
 
 Abrogations
 
-Dès l'entrée en vigueur de la présente loi et de son règlement d'application, toutes les dispositions contraires à celles-ci sont abrogées, notamment:
+Dès l'entrée en vigueur de la présente loi et de son règlement d'application,
+toutes les dispositions contraires à celles-ci sont abrogées, notamment:
 1
 
 a)
@@ -996,6 +985,9 @@ h)
 i)
 j)
 k)
+l)
+m)
+n)
 
 la loi sur la police du feu et sur l'organisation des corps de sapeurspompiers du 19 mai 1911;
 le décret concernant les assurances complémentaires en faveur des
@@ -1003,31 +995,27 @@ sapeurs-pompiers et l'assurance de leurs aides occasionnels du 20
 novembre 1929;
 le règlement fixant les détails des assurances des sapeurs-pompiers
 et des auxiliaires civils du 31 décembre 1929;
-le règlement sur la police du feu, sur la fabrication, le transport et
-l'emploi des matières explosives et inflammables du 10 mai 1938;
-l'arrêté du 31 décembre 1940 complétant les dispositions du règlement sur la police du feu, relatives aux installations électriques du 10
-mai 1938;
+le règlement sur la police du feu, sur la fabrication, le transport et l'emploi des matières explosives et inflammables du 10 mai 1938;
+l'arrêté du 31 décembre 1940 complétant les dispositions du règlement
+sur la police du feu, relatives aux installations électriques du 10 mai
+1938;
 l'arrêté concernant l'usage et la vente des feux d'artifices du 22 juillet
 1943;
-l'arrêté concernant les tirs à l'occasion de la fête de la Sainte-Barbe
-du 26 novembre 1943;
+l'arrêté concernant les tirs à l'occasion de la fête de la Sainte-Barbe du
+26 novembre 1943;
 l'ordonnance concernant la construction, la transformation et l'utilisation des installations à carburant liquide du 31 mars 1948;
 l'arrêté sur le contrôle obligatoire des pompes à moteur du 31 décembre 1955;
 le règlement concernant la nomination et la solde du personnel d'instruction des sapeurs-pompiers du 5 février 1963;
 l'arrêté concernant la participation de l'Etat aux dépenses occasionnées parla lutte contre le feu du 8 octobre 1965;
-19
-
-540.1
-l)
-m)
-n)
-
-l'arrêté fixant les distances de construction en matière de police du
-feu du 15 mai 1968;
+l'arrêté fixant les distances de construction en matière de police du feu
+du 15 mai 1968;
 l'arrêté sur le service de ramonage du 1er octobre 1969;
 l'arrêté concernant la nomination et la solde du personnel instructeur
 du 1er juillet 1970.
 
+19
+
+540.1
 Art. 50
 1
 
@@ -1049,7 +1037,7 @@ règlements du Conseil d'Etat.
 
 A l'exception des communes municipales ayant opté pour le système de
 l'impôt d'affectation, les règlements communaux adoptés en vertu du décret
-du 20 juin 1996 conservent leur validité lors de l'entrée en vigueur du nou veau droit.
+du 20 juin 1996 conservent leur validité lors de l'entrée en vigueur du nouveau droit.
 3
 
 T2 Disposition transitoire de la modification du 13.11.2014 *
@@ -1063,120 +1051,89 @@ acte législatif se poursuivent selon l'ancien droit.
 540.1
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-18.11.1977
-
-Entrée en
-vigueur
-01.07.1979
-
+Adoption
+Entrée en vigueur Elément
+18.11.1977 01.07.1979
 Acte législatif
 
-13.11.1995
+Modification
+première version
 
-01.05.1996
+13.11.1995 01.05.1996
 
 Art. 38a
 
-première
-version
 introduit
 
-08.02.1996
-
-01.01.1997
+08.02.1996 01.01.1997
 
 Titre 3
 
 abrogé
 
-08.02.1996
-
-01.01.1997
+08.02.1996 01.01.1997
 
 Art. 11
 
 abrogé
 
-08.02.1996
-
-01.01.1997
+08.02.1996 01.01.1997
 
 Art. 12
 
 abrogé
 
-08.02.1996
-
-01.01.1997
+08.02.1996 01.01.1997
 
 Art. 13
 
 abrogé
 
 19.05.1999
-
-01.01.2000
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
 
 Art. 1
-
-19.05.1999
-
-01.01.2000
-
 Art. 2
-
-19.05.1999
-
-01.01.2000
-
 Art. 3
-
-19.05.1999
-
-01.01.2000
-
 Art. 4
-
-19.05.1999
-
-01.01.2000
-
 Art. 5
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
 Art. 6
 Art. 6 al. 1
 Art. 6 al. 2, a)
@@ -1189,50 +1146,11 @@ Art. 7 al. 3, a)
 Art. 7 al. 3, b)
 Art. 8 al. 3
 Art. 10
-
-19.05.1999
-
-01.01.2000
-
 Titre 3
-
-19.05.1999
-
-01.01.2000
-
 Art. 11
-
-19.05.1999
-
-01.01.2000
-
 Art. 12
-
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-
 Titre 4
 Art. 14
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
 Art. 14a
 Art. 15
 Art. 15 al. 1
@@ -1240,17 +1158,22 @@ Art. 15 al. 1, a)
 Art. 15 al. 1, b)
 Art. 15 al. 1, c)
 Art. 15 al. 1, d)
+Art. 15 al. 1, e)
+Art. 15 al. 1, g)
+Art. 15 al. 3
+Art. 16 al. 1
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 1, a)
+Art. 17 al. 1, b)
+Art. 17 al. 1, c)
+Art. 18
 
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
 titre modifié
 modifié
 modifié
@@ -1262,17 +1185,12 @@ modifié
 introduit
 introduit
 introduit
-révisé
-totalement
-remis en
-vigueur
-remis en
-vigueur
-remis en
-vigueur
+révisé totalement
+remis en vigueur
+remis en vigueur
+remis en vigueur
 modifié
-révisé
-totalement
+révisé totalement
 introduit
 titre modifié
 modifié
@@ -1280,19 +1198,80 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+révisé totalement
 
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+
+Source publication
 RO/AGS 1978 f 103, d
 85, 1979 f 103 | d 103
-RO/AGS 1996 f 54. 485
-| d 55, 492
-RO/AGS 1996 f 82, 535
-| d 84, 543
-RO/AGS 1996 f 82, 535
-| d 84, 543
-RO/AGS 1996 f 82, 535
-| d 84, 543
-RO/AGS 1996 f 82, 535
-| d 84, 543
+RO/AGS 1996 f 54. 485 |
+d 55, 492
+RO/AGS 1996 f 82, 535 |
+d 84, 543
+RO/AGS 1996 f 82, 535 |
+d 84, 543
+RO/AGS 1996 f 82, 535 |
+d 84, 543
+RO/AGS 1996 f 82, 535 |
+d 84, 543
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
@@ -1326,171 +1305,136 @@ BO/Abl. 27/1999
 21
 
 540.1
-Décision
+Adoption
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+
+22
+
+Entrée en vigueur
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
 
 Elément
-
-Modification
-
-Source publication
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-Entrée en
-vigueur
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
-Art. 15 al. 1, e)
-Art. 15 al. 1, g)
-Art. 15 al. 3
-Art. 16 al. 1
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 1, a)
-Art. 17 al. 1, b)
-Art. 17 al. 1, c)
-Art. 18
-
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-
-19.05.1999
-
-01.01.2000
-
 Art. 19
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 20 al. 3
 Art. 20 al. 4
 Titre 5
 Art. 21
-
-19.05.1999
-
-01.01.2000
-
 Art. 22
-
-19.05.1999
-
-01.01.2000
-
 Art. 23
-
-19.05.1999
-
-01.01.2000
-
 Art. 24
-
-19.05.1999
-
-01.01.2000
-
 Art. 25
-
-19.05.1999
-
-01.01.2000
-
 Art. 26
-
-19.05.1999
-
-01.01.2000
-
 Art. 27
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
 Art. 30 al. 2
 Art. 30 al. 3
 Art. 31 al. 1
@@ -1514,171 +1458,6 @@ Art. 34 al. 2, b)
 Art. 34 al. 2, c)
 Art. 34 al. 4
 Art. 34 al. 5
-
-modifié
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-révisé
-totalement
-révisé
-totalement
-modifié
-modifié
-modifié
-abrogé
-modifié
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-22
-
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-
-540.1
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-Entrée en
-vigueur
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
 Art. 34 al. 6
 Art. 34 al. 7
 Art. 35 al. 3
@@ -1698,6 +1477,205 @@ Art. 38 al. 5, a)
 Art. 38 al. 5, b)
 Art. 38 al. 5, c)
 Art. 39 al. 1
+
+Modification
+révisé totalement
+modifié
+modifié
+modifié
+abrogé
+modifié
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+
+Source publication
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+
+540.1
+Adoption
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+16.09.2004
+16.09.2004
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+15.02.2013
+12.03.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+13.11.2014
+10.11.2016
+14.12.2017
+14.12.2017
+14.12.2017
+
+Entrée en vigueur
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2005
+01.01.2005
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.01.2018
+01.05.2018
+01.05.2018
+01.05.2018
+
+Elément
 Art. 39 al. 2
 Art. 39 al. 3
 Art. 41 al. 1
@@ -1707,450 +1685,147 @@ Art. 42 al. 2
 Art. 42 al. 3
 Art. 42 al. 4
 Art. 43
-
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-
-19.05.1999
-
-01.01.2000
-
 Art. 45
-
-19.05.1999
-
-01.01.2000
-
 Art. 46
-
-19.05.1999
-
-01.01.2000
-
 Art. 48
-
-19.05.1999
-19.05.1999
-16.09.2004
-
-01.01.2000
-01.01.2000
-01.01.2005
-
 Titre T1
 Art. T1-1
 Art. 6 al. 4
-
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-introduit
-introduit
-modifié
-
-16.09.2004
-
-01.01.2005
-
 Art. 6 al. 5
-
-introduit
-
-15.09.2011
-
-01.01.2012
-
 Art. 38 al. 2
-
-abrogé
-
-15.09.2011
-
-01.01.2012
-
 Art. 38 al. 5, a)
-
-modifié
-
-15.09.2011
-
-01.01.2012
-
 Art. 38 al. 5, b)
-
-modifié
-
-15.09.2011
-
-01.01.2012
-
 Art. 38 al. 5, c)
-
-abrogé
-
-15.02.2013
-
-01.01.2014
-
 Art. 1 al. 2
-
-modifié
-
-12.03.2014
-13.11.2014
-
-01.01.2015
-01.05.2015
-
 Art. 39 al. 1
 Art. 1 al. 2
-
-modifié
-modifié
-
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 41/2004,
-3/2005
-BO/Abl. 41/2004,
-3/2005
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 9/2013,
-52/2013
-BO/Abl. 15/2014
-BO/Abl. 51/2014,
-16/2015
-
-23
-
-540.1
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-13.11.2014
-
-Entrée en
-vigueur
-01.05.2015
-
 Art. 27 al. 2
-
-modifié
-
-13.11.2014
-
-01.05.2015
-
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 42 al. 3
+Art. 42 al. 4
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 44
+Art. 45 al. 2
+Art. 46
+Titre T2
+Art. T2-1
+Art. 39 al. 1
+Art. 6 al. 4
+Art. 22 al. 1
 Art. 42 al. 1
 
+Modification
 modifié
-
-13.11.2014
-
-01.05.2015
-
-Art. 42 al. 2
-
-modifié
-
-13.11.2014
-
-01.05.2015
-
-Art. 42 al. 3
-
-modifié
-
-13.11.2014
-
-01.05.2015
-
-Art. 42 al. 4
-
-abrogé
-
-13.11.2014
-
-01.05.2015
-
-Art. 43 al. 1
-
-modifié
-
-13.11.2014
-
-01.05.2015
-
-Art. 43 al. 2
-
-abrogé
-
-13.11.2014
-
-01.05.2015
-
-Art. 44
-
-abrogé
-
-13.11.2014
-
-01.05.2015
-
-Art. 45 al. 2
-
-modifié
-
-13.11.2014
-
-01.05.2015
-
-Art. 46
-
-abrogé
-
-13.11.2014
-
-01.05.2015
-
-Titre T2
-
 introduit
-
-13.11.2014
-
-01.05.2015
-
-Art. T2-1
-
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
 introduit
-
-10.11.2016
-
-01.01.2018
-
-Art. 39 al. 1
-
+introduit
+modifié
+introduit
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 49/2016,
-34/2017
+Source publication
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 41/2004, 3/2005
+BO/Abl. 41/2004, 3/2005
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 9/2013, 52/2013
+BO/Abl. 15/2014
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 2/2018, 16/2018
+BO/Abl. 2/2018, 16/2018
+BO/Abl. 2/2018, 16/2018
 
-24
+23
 
 540.1
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
 
-18.11.1977
-
-Entrée en
-vigueur
-01.07.1979
-
-Modification
-
-Source publication
-RO/AGS 1978 f 103, d
-85, 1979 f 103 | d 103
-BO/Abl. 27/1999
-
-01.01.2014
-
-première
-version
-révisé
-totalement
-modifié
+Adoption
+Entrée en vigueur Modification
+18.11.1977 01.07.1979
+première version
 
 Art. 1
-
-19.05.1999
-
-01.01.2000
-
 Art. 1 al. 2
-
-15.02.2013
-
 Art. 1 al. 2
-
-13.11.2014
-
-01.05.2015
-
-modifié
-
 Art. 2
-
-19.05.1999
-
-01.01.2000
-
 Art. 3
-
-19.05.1999
-
-01.01.2000
-
 Art. 4
-
-19.05.1999
-
-01.01.2000
-
 Art. 5
-
-19.05.1999
-
-01.01.2000
-
 Art. 6
 Art. 6 al. 1
 Art. 6 al. 2, a)
 Art. 6 al. 3
 Art. 6 al. 4
 Art. 6 al. 4
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-16.09.2004
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2005
-
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-titre modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-
+Art. 6 al. 4
 Art. 6 al. 5
-
-16.09.2004
-
-01.01.2005
-
-introduit
-
 Art. 7 al. 1
 Art. 7 al. 2
 Art. 7 al. 3
@@ -2158,150 +1833,110 @@ Art. 7 al. 3, a)
 Art. 7 al. 3, b)
 Art. 8 al. 3
 Art. 10
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
 Titre 3
 
+19.05.1999
+15.02.2013
+13.11.2014
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+16.09.2004
+14.12.2017
+16.09.2004
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
 08.02.1996
 
+01.01.2000
+01.01.2014
+01.05.2015
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2005
+01.05.2018
+01.01.2005
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
 01.01.1997
 
+révisé totalement
+modifié
+modifié
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
 introduit
 introduit
 introduit
-révisé
-totalement
+révisé totalement
 abrogé
 
 Titre 3
-
-19.05.1999
-
-01.01.2000
-
 Art. 11
 
-08.02.1996
+19.05.1999 01.01.2000
+08.02.1996 01.01.1997
 
-01.01.1997
+remis en vigueur
+abrogé
 
 Art. 11
-
-19.05.1999
-
-01.01.2000
-
 Art. 12
 
-08.02.1996
+19.05.1999 01.01.2000
+08.02.1996 01.01.1997
 
-01.01.1997
+remis en vigueur
+abrogé
 
 Art. 12
-
-19.05.1999
-
-01.01.2000
-
 Art. 13
 
-08.02.1996
+19.05.1999 01.01.2000
+08.02.1996 01.01.1997
 
-01.01.1997
+remis en vigueur
+abrogé
 
 Titre 4
 Art. 14
-
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-
 Art. 14a
-
-19.05.1999
-
-01.01.2000
-
-remis en
-vigueur
-abrogé
-remis en
-vigueur
-abrogé
-remis en
-vigueur
-abrogé
-modifié
-révisé
-totalement
-introduit
-
-BO/Abl. 9/2013,
-52/2013
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 41/2004,
-3/2005
-BO/Abl. 41/2004,
-3/2005
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-RO/AGS 1996 f 82, 535
-| d 84, 543
-BO/Abl. 27/1999
-RO/AGS 1996 f 82, 535
-| d 84, 543
-BO/Abl. 27/1999
-RO/AGS 1996 f 82, 535
-| d 84, 543
-BO/Abl. 27/1999
-RO/AGS 1996 f 82, 535
-| d 84, 543
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-
-25
-
-540.1
-Elément
-
-Décision
-
 Art. 15
 Art. 15 al. 1
 Art. 15 al. 1, a)
@@ -2315,9 +1950,6 @@ Art. 16 al. 1
 Art. 17
 Art. 17 al. 1
 Art. 17 al. 1, a)
-Art. 17 al. 1, b)
-Art. 17 al. 1, c)
-Art. 18
 
 19.05.1999
 19.05.1999
@@ -2336,8 +1968,31 @@ Art. 18
 19.05.1999
 19.05.1999
 
-Entrée en
-vigueur
+modifié
+révisé totalement
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+
+24
+
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
 01.01.2000
 01.01.2000
 01.01.2000
@@ -2348,117 +2003,13 @@ vigueur
 01.01.2000
 01.01.2000
 01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
-Art. 19
-
-19.05.1999
-
-01.01.2000
-
-Art. 20 al. 1
-Art. 20 al. 2
-Art. 20 al. 3
-Art. 20 al. 4
-Titre 5
-Art. 21
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
-Art. 22
-
-19.05.1999
-
-01.01.2000
-
-Art. 23
-
-19.05.1999
-
-01.01.2000
-
-Art. 24
-
-19.05.1999
-
-01.01.2000
-
-Art. 25
-
-19.05.1999
-
-01.01.2000
-
-Art. 26
-
-19.05.1999
-
-01.01.2000
-
-Art. 27
-
-19.05.1999
-
-01.01.2000
-
-Art. 27 al. 2
-
-13.11.2014
-
-Art. 30 al. 2
-Art. 30 al. 3
-Art. 31 al. 1
-Art. 32 al. 1
-Art. 33
-Art. 33 al. 1
-Art. 33 al. 1, a)
-Art. 33 al. 1, b)
-Art. 33 al. 1, c)
-Art. 33 al. 1, d)
-Art. 33 al. 1, e)
-Art. 33 al. 1, f)
-Art. 33 al. 1, g)
-Art. 33 al. 2
-Art. 33 al. 3
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-
-26
-
-Modification
 
 Source publication
+RO/AGS 1978 f 103, d
+85, 1979 f 103 | d 103
+BO/Abl. 27/1999
+BO/Abl. 9/2013, 52/2013
+BO/Abl. 51/2014, 16/2015
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
@@ -2468,6 +2019,9 @@ BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
+BO/Abl. 41/2004, 3/2005
+BO/Abl. 2/2018, 16/2018
+BO/Abl. 41/2004, 3/2005
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
@@ -2475,96 +2029,18 @@ BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
-
-01.05.2015
-
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-révisé
-totalement
-révisé
-totalement
-modifié
-modifié
-modifié
-abrogé
-modifié
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-modifié
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-
+RO/AGS 1996 f 82, 535 |
+d 84, 543
 BO/Abl. 27/1999
+RO/AGS 1996 f 82, 535 |
+d 84, 543
 BO/Abl. 27/1999
+RO/AGS 1996 f 82, 535 |
+d 84, 543
 BO/Abl. 27/1999
+RO/AGS 1996 f 82, 535 |
+d 84, 543
 BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
@@ -2583,61 +2059,39 @@ BO/Abl. 27/1999
 
 540.1
 Elément
-
-Décision
-
-Modification
-
-Source publication
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-15.09.2011
-
-Entrée en
-vigueur
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2012
-
+Art. 17 al. 1, b)
+Art. 17 al. 1, c)
+Art. 18
+Art. 19
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 20 al. 4
+Titre 5
+Art. 21
+Art. 22
+Art. 22 al. 1
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 27 al. 2
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 31 al. 1
+Art. 32 al. 1
+Art. 33
+Art. 33 al. 1
+Art. 33 al. 1, a)
+Art. 33 al. 1, b)
+Art. 33 al. 1, c)
+Art. 33 al. 1, d)
+Art. 33 al. 1, e)
+Art. 33 al. 1, f)
+Art. 33 al. 1, g)
+Art. 33 al. 2
+Art. 33 al. 3
 Art. 33 al. 4
 Art. 33 al. 5
 Art. 33 al. 6
@@ -2661,6 +2115,154 @@ Art. 37 al. 4
 Art. 38 al. 1
 Art. 38 al. 2
 
+Adoption
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+14.12.2017
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+13.11.2014
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+15.09.2011
+
+Entrée en vigueur
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.05.2018
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.05.2015
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2012
+
+Modification
+modifié
+modifié
+révisé totalement
+révisé totalement
+modifié
+modifié
+modifié
+abrogé
+modifié
+révisé totalement
+révisé totalement
+modifié
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+modifié
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2684,327 +2286,269 @@ introduit
 modifié
 abrogé
 
+Source publication
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 2/2018, 16/2018
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 38/2011, 52/2011
+
+25
+
+540.1
+Elément
 Art. 38 al. 3
 Art. 38 al. 5
 Art. 38 al. 5, a)
 Art. 38 al. 5, a)
-
-19.05.1999
-19.05.1999
-19.05.1999
-15.09.2011
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2012
-
-modifié
-modifié
-introduit
-modifié
-
 Art. 38 al. 5, b)
 Art. 38 al. 5, b)
-
-19.05.1999
-15.09.2011
-
-01.01.2000
-01.01.2012
-
-introduit
-modifié
-
 Art. 38 al. 5, c)
 Art. 38 al. 5, c)
-
-19.05.1999
-15.09.2011
-
-01.01.2000
-01.01.2012
-
-introduit
-abrogé
-
 Art. 38a
 
+Adoption
+19.05.1999
+19.05.1999
+19.05.1999
+15.09.2011
+19.05.1999
+15.09.2011
+19.05.1999
+15.09.2011
 13.11.1995
 
+Entrée en vigueur
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2012
+01.01.2000
+01.01.2012
+01.01.2000
+01.01.2012
 01.05.1996
 
+Modification
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+abrogé
 introduit
 
 Art. 39 al. 1
 Art. 39 al. 1
 Art. 39 al. 1
-
-19.05.1999
-12.03.2014
-10.11.2016
-
-01.01.2000
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-modifié
-
 Art. 39 al. 2
 Art. 39 al. 3
 Art. 41 al. 1
 Titre 10
 Art. 42 al. 1
 Art. 42 al. 1
-
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.05.2015
-
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-
+Art. 42 al. 1
 Art. 42 al. 2
 Art. 42 al. 2
-
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.05.2015
-
-modifié
-modifié
-
 Art. 42 al. 3
 Art. 42 al. 3
-
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.05.2015
-
-modifié
-modifié
-
 Art. 42 al. 4
-
-19.05.1999
-
-01.01.2000
-
-modifié
-
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 27/1999
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 27/1999
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1996 f 54. 485
-| d 55, 492
-BO/Abl. 27/1999
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 27/1999
-
-27
-
-540.1
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-13.11.2014
-
-Entrée en
-vigueur
-01.05.2015
-
 Art. 42 al. 4
 Art. 43
-
-abrogé
-
-19.05.1999
-
-01.01.2000
-
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 27/1999
-
 Art. 43 al. 1
-
-13.11.2014
-
-01.05.2015
-
-révisé
-totalement
-modifié
-
 Art. 43 al. 2
-
-13.11.2014
-
-01.05.2015
-
-abrogé
-
 Art. 44
-
-13.11.2014
-
-01.05.2015
-
-abrogé
-
 Art. 45
-
-19.05.1999
-
-01.01.2000
-
 Art. 45 al. 2
-
-13.11.2014
-
-01.05.2015
-
-révisé
-totalement
-modifié
-
 Art. 46
-
-19.05.1999
-
-01.01.2000
-
 Art. 46
-
-13.11.2014
-
-01.05.2015
-
 Art. 48
-
-19.05.1999
-
-01.01.2000
-
 Titre T1
 Art. T1-1
 Titre T2
-
-19.05.1999
-19.05.1999
-13.11.2014
-
-01.01.2000
-01.01.2000
-01.05.2015
-
-révisé
-totalement
-introduit
-introduit
-introduit
-
 Art. T2-1
 
+19.05.1999
+12.03.2014
+10.11.2016
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+19.05.1999
+13.11.2014
+14.12.2017
+19.05.1999
+13.11.2014
+19.05.1999
+13.11.2014
+19.05.1999
+13.11.2014
+19.05.1999
+13.11.2014
+13.11.2014
+13.11.2014
+19.05.1999
+13.11.2014
+19.05.1999
+13.11.2014
+19.05.1999
+19.05.1999
+19.05.1999
+13.11.2014
 13.11.2014
 
+01.01.2000
+01.01.2015
+01.01.2018
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.05.2015
+01.05.2018
+01.01.2000
+01.05.2015
+01.01.2000
+01.05.2015
+01.01.2000
+01.05.2015
+01.01.2000
+01.05.2015
+01.05.2015
+01.05.2015
+01.01.2000
+01.05.2015
+01.01.2000
+01.05.2015
+01.01.2000
+01.01.2000
+01.01.2000
+01.05.2015
 01.05.2015
 
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+révisé totalement
+modifié
+abrogé
+abrogé
+révisé totalement
+modifié
+révisé totalement
+abrogé
+révisé totalement
+introduit
+introduit
+introduit
 introduit
 
-28
+26
 
-révisé
-totalement
-abrogé
-
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
+Source publication
 BO/Abl. 27/1999
 BO/Abl. 27/1999
 BO/Abl. 27/1999
-BO/Abl. 51/2014,
-16/2015
-BO/Abl. 51/2014,
-16/2015
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 27/1999
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 27/1999
+BO/Abl. 38/2011, 52/2011
+RO/AGS 1996 f 54. 485 |
+d 55, 492
+BO/Abl. 27/1999
+BO/Abl. 15/2014
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 2/2018, 16/2018
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 27/1999
+BO/Abl. 51/2014, 16/2015
+BO/Abl. 51/2014, 16/2015
