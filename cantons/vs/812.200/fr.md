@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.200"
 title: "Heilmittelverordnung"
 lang: "fr"
-version: "2009-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/812.200/versions/2077/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/812.200/versions/2421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur les produits thérapeutiques
 
-du 04.03.2009 (état 01.07.2009)
+du 04.03.2009 (état 01.05.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -311,6 +311,22 @@ ordonne:
 
 <sup>2</sup> Les médicaments de liste D ne peuvent être présentés en libre service que si le conseil par une personne compétente est possible et s'ils ne font pas l'objet de restriction de publicité par Swissmedic en raison d'un risque d'accoutumance, de dépendance ou d'usage abusif.
 
+###### Art. 36a \* Utilisation de médicaments soumis à ordonnance dans le cadre professionnel
+
+<sup>1</sup> Toute personne utilisant, dans le cadre de sa profession, des médicaments soumis à ordonnance doit être au bénéfice d'une autorisation délivrée par le département.
+
+<sup>2</sup> Outre les personnes exerçant une profession médicale, les personnes suivantes peuvent obtenir une telle autorisation:
+
+- a) les sages-femmes diplômées;
+- b) les hygiénistes dentaires diplômés;
+- c) les chiropraticiens diplômés;
+- d) les ambulanciers diplômés;
+- e) les personnes titulaires d'un diplôme fédéral en médecine complémentaire.
+
+<sup>3</sup> Le département précise par voie de directives les médicaments que les personnes visées à l’alinéa 2 peuvent utiliser.
+
+<sup>4</sup> Le service de la santé publique exerce la surveillance et peut procéder à des contrôles. Il peut déléguer ces derniers à des institutions appropriées.
+
 # 4 Inspections et contrôles
 
 ###### Art. 37 Inspections périodiques
@@ -376,9 +392,11 @@ RCV BO/Abl. 17/2009
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 04.03.2009 | 01.07.2009 | Acte législatif | première version | BO/Abl. 17/2009 |
+| 21.03.2018 | 01.05.2018 | Art. 36a | introduit | BO/Abl. 13/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 04.03.2009 | 01.07.2009 | première version | BO/Abl. 17/2009 |
+| Art. 36a | 21.03.2018 | 01.05.2018 | introduit | BO/Abl. 13/2018 |

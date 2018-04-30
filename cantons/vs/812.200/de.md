@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.200"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2009-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/812.200/versions/2077/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/812.200/versions/2421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 04.03.2009 (Stand 01.07.2009)
+vom 04.03.2009 (Stand 01.05.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -311,6 +311,22 @@ verordnet:
 
 <sup>2</sup> Die Arzneimittel der Liste D können nur zur Selbstbedienung angeboten werden, wenn die Beratung durch eine Fachperson gewährleistet ist und wenn sie nicht Gegenstand einer Werbebeschränkung durch Swissmedic bilden, weil sie das Risiko von Angewöhnung, Abhängigkeit oder Missbrauch in sich bergen.
 
+###### Art. 36a \* Anwendung von verschreibungspflichtigen Medikamenten im Rahmen der Berufsausübung
+
+<sup>1</sup> Wer im Rahmen der Berufsausübung verschreibungspflichtige Arzneimittel anwenden will, bedarf einer Bewilligung des Departements.
+
+<sup>2</sup> Neben Medizinalpersonen können auch Personen folgender Berufskategorien eine solche Bewilligung erhalten:
+
+- a) diplomierte Hebammen;
+- b) diplomierte Dentalhygienikerinnen und Dentalhygieniker;
+- c) diplomierte Chiropraktorinnen und Chiropraktoren;
+- d) diplomierte Rettungssanitäterinnen und -sanitäter;
+- e) Personen mit einem Diplom einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin.
+
+<sup>3</sup> Das Departement kann die Arzneimittel in einer Richtlinie festlegen, welche durch die in Absatz 2 genannten Personen angewendet werden dürfen.
+
+<sup>4</sup> Die Dienststelle für Gesundheitswesen übt die Aufsicht aus und kann Kontrollen durchführen. Sie kann diese an zu diesem Zweck geeignete Einrichtungen delegieren.
+
 # 4 Inspektionen und Kontrollen
 
 ###### Art. 37 Periodische Inspektionen
@@ -376,9 +392,11 @@ CSW BO/Abl. 17/2009
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 04.03.2009 | 01.07.2009 | Erlass | Erstfassung | BO/Abl. 17/2009 |
+| 21.03.2018 | 01.05.2018 | Art. 36a | eingefügt | BO/Abl. 13/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 04.03.2009 | 01.07.2009 | Erstfassung | BO/Abl. 17/2009 |
+| Art. 36a | 21.03.2018 | 01.05.2018 | eingefügt | BO/Abl. 13/2018 |
