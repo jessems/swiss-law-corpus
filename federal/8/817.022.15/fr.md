@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les teneurs maximales en contaminants (Ordonnance sur les contaminants, OCont)"
 short: "OCont"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les teneurs maximales en contaminants
 817.022.15
 
 (Ordonnance sur les contaminants, OCont)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4, let. e, et 95, al. 3, de l’ordonnance du 16 décembre 2016 sur les
@@ -234,13 +234,25 @@ Disposition transitoire
 Les denrées alimentaires qui ne satisfont pas aux exigences de la présente ordonnance peuvent encore être fabriquées ou importées selon l’ancien droit jusqu’au 30
 avril 2018. Elles peuvent être remises au consommateur jusqu’à épuisement des
 stocks.
+Art. 8a3
+
+Disposition transitoire de la modification du 12 mars 2018
+
+Les denrées alimentaires non conformes à la modification du 12 mars 2018 peuvent
+encore être importées et fabriquées selon l’ancien droit jusqu’au 30 avril 2019 et
+remises au consommateur jusqu’à épuisement des stocks.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2017.
 
+3
+
 4
+
+Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1539).
 
 817.022.15
 
@@ -260,7 +272,7 @@ remarques
 Sauf disposition contraire, les teneurs maximales sont applicables à la partie comestible des denrées alimentaires.
 Si aucune information sur le mode de culture de la salade n’est disponible, il convient d’utiliser la valeur la plus stricte pour les nitrates.
 Les denrées alimentaires mentionnées se réfèrent aux produits définis dans l’annexe 1 de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales
-applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale3.
+applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale4.
 
 Partie B:
 
@@ -322,7 +334,7 @@ cultivée en plein air
 "
 "
 "
-3
+4
 
 5
 
@@ -369,10 +381,11 @@ fabricant
 récolte du 1er octobre au 31 mars
 récolte du 1er avril au 30 septembre
 
+817.022.15
+
 O sur les contaminants
 
-817.022.15
-Annexe 2
+Annexe 25
 (art. 2, al. 3, let. b, 4, al. 4, 5, al. 1, 2 et 4, et 7, al. 1)
 
 Teneurs maximales en mycotoxines dans les denrées alimentaires
@@ -387,6 +400,8 @@ Partie A:
 
 8
 
+5
+
 7
 
 remarques
@@ -394,13 +409,14 @@ remarques
 Sauf disposition contraire, les teneurs maximales s'appliquent à la partie comestible des denrées alimentaires.
 Les teneurs maximales en aflatoxines se réfèrent à la partie comestible des arachides et des fruits à coque. Si les arachides et les fruits à coque sont analysés
 «dans leur coque», le calcul de la teneur en aflatoxines part du principe que l’ensemble de la contamination concerne la partie comestible; cette supposition ne
-s’applique pas aux noix du Brésil.
+s’applique pas aux fruits à coque du Brésil.
 Si les produits dérivés ou transformés sont uniquement ou presque uniquement issus des fruits à coque respectifs, les teneurs maximales en aflatoxines fixées
 pour les fruits à coque s’appliquent également aux produits dérivés ou transformés. Dans tous les autres cas, les produits dérivés ou transformés sont soumis à
 l’art. 4, al. 1 à 3.
-Pour les préparations à base de céréales et les autres aliments pour nourrissons et enfants en bas âge, les teneurs maximales se réfèrent au produit prêt à
-consommer (commercialisé comme tel ou après reconstitution conformément aux instructions du fabricant).
-Pour les préparations pour nourrissons et préparations de suite, y compris les aliments lactés pour nourrissons et le lait de suite, les teneurs maximales se rapportent à la matière sèche.
+Pour les préparations à base de céréales et les autres aliments pour nourrissons et enfants en bas âge, les teneurs maximales se rapportent à la matière sèche.
+Pour les préparations pour nourrissons et préparations de suite, y compris les aliments lactés pour nourrissons et le lait de suite, ainsi que pour les aliments pour
+nourrissons et enfants en bas âge (sauf préparations à base de céréales), les teneurs maximales se réfèrent au produit prêt à consommer (commercialisé comme
+tel ou après reconstitution conformément aux instructions du fabricant).
 Pour les aliments diététiques destinés à des fins médicales spéciales spécifiquement pour les nourrissons, les teneurs maximales se réfèrent aux produits prêts à
 consommer dans le cas du lait et des produits laitiers (commercialisés comme tels ou après reconstitution conformément aux instructions du fabricant) et à la
 matière sèche dans le cas d’autres produits que le lait et les produits laitiers.
@@ -410,10 +426,11 @@ considérées comme une «première transformation» dans la mesure où aucune a
 transformées, dans la mesure où elles sont destinées à la première transformation.
 Les arachides, les autres graines oléagineuses, les fruits à coque, les fruits séchés, le riz et le maïs dont les produits prêts à être consommés ou destinés à une
 utilisation comme ingrédient alimentaire ne respectent pas les teneurs maximales fixées en aflatoxines peuvent être mis sur le marché à condition que ces denrées alimentaires:
-1 ne soient pas destinées à la consommation humaine directe ou à une utilisation comme ingrédient alimentaire;
+Mise à jour selon les ch. II et III de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1539).
 
 Denrées alimentaires et objets usuels
 
+1
 2
 
 9
@@ -422,6 +439,7 @@ Denrées alimentaires et objets usuels
 
 817.022.15
 
+ne soient pas destinées à la consommation humaine directe ou à une utilisation comme ingrédient alimentaire;
 respectent les teneurs maximales fixées pour les produits qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur
 utilisation comme ingrédient alimentaire;
 3 soient soumises à un tri ou à un autre traitement physique et que, après ce traitement, les teneurs maximales fixées pour les produits destinés à la consommation directe ou à une utilisation comme ingrédient alimentaire ne soient pas dépassées et que ce traitement ne produise pas d’autres résidus nocifs;
@@ -570,7 +588,7 @@ maïs
 
 "
 
-noisettes et noix du Brésil
+noisettes et fruits à coque du Brésil
 
 8
 
@@ -713,7 +731,7 @@ maïs
 
 "
 
-noisettes et noix du Brésil
+noisettes et fruits à coque du Brésil
 
 15
 
@@ -776,55 +794,60 @@ qui doit être soumis à un tri ou à un autre traitement physique avant sa cons
 
 "
 
-2000
-compléments alimentaires à base de riz fermenté par la moisissure Monascus purpureus
 Déoxynivalénol avoine, brute
 1750
-"
 blé dur, brut
 1750
+"
 "
 céréales brutes
 1250
 "
-céréales destinées à la consommation humaine 750
-directe, farine de céréales, son et germes en tant
-que produit fini mis sur le marché pour la
-consommation humaine directe
+céréales destinées à la consommation
+750
+humaine directe, farine de céréales, son
+et germes en tant que produit fini mis
+sur le marché pour la consommation
+humaine directe
+1250
 "
-farine et produits de mouture de maïs obtenus 1250
-par soufflage ou grillage
+farine et produits de mouture de maïs
+obtenus par soufflage ou grillage
 "
 maïs brut
 1750
 "
-pain, y compris les petits produits de boulange- 500
-rie, pâtisseries, biscuits, collations aux céréales
-et céréales pour petit déjeuner
+pain, y compris les petits produits de boulan- 500
+gerie, pâtisseries, biscuits, collations aux
+céréales et céréales pour petit déjeuner
+"
 pâtes alimentaires
 750
+200
 "
-préparations à base de céréales et aliments pour 200
+préparations à base de céréales et aliments
+pour bébés destinés aux nourrissons et
+aux enfants en bas âge
+750
 "
-bébés destinés aux nourrissons et aux enfants en
-bas âge
-produits de mouture de maïs, en gruaux, semo- 750
-"
-ule ou granules
+produits de mouture de maïs, en gruaux,
+semoule ou granules
 Ergot
 céréales
 500 000
 "
 graines céréalières
 200 000
-Citrinine
+céréales pour petit déjeuner et collations à base 800
+Fumonisines
+(somme de B1 et de maïs
+B2)
 
 12
 
 sauf blé dur, avoine et maïs
-sauf préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge, produits de mouture de maïs, en gruaux, semoule
-ou granules et de la farine et produits de mouture de maïs obtenus par soufflage
-ou grillage
+sauf préparations à base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge
+
 dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la
 consommation humaine directe
 sauf maïs brut destiné à être transformé par mouture humide
@@ -857,23 +880,29 @@ Teneur maximale
 
 Remarques
 
-céréales pour petit déjeuner et collations à base 800
-Fumonisines
-(somme de B1 et de maïs
-B2)
 "
-farine et produits de mouture de maïs obtenus 2000
-par soufflage ou grillage
 "
-maïs brut
-4000
 "
-maïs destiné à la consommation humaine directe 1000
 
 "
 "
+Ochratoxine A
 "
 "
+"
+"
+"
+"
+"
+"
+
+13
+
+farine et produits de mouture de maïs obtenus 2000
+par soufflage ou grillage
+maïs brut
+4000
+maïs destiné à la consommation humaine directe 1000
 
 200
 préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge
@@ -889,21 +918,14 @@ céréales, brutes
 5
 extrait de réglisse
 80
-
-"
-"
-
-fruits secs
-gluten de blé
-
-"
-"
-Ochratoxine A
-
-13
-
+fruits séchés
 20
+gluten de blé
 8
+jus de raisin, jus de raisin concentré reconstitué 2
+et nectar de raisin
+paprika et poudre de piment
+20
 
 dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la
 consommation humaine directe
@@ -921,6 +943,9 @@ rapporté à l’extrait non dilué, produit selon un procédé permettant d’o
 d’extrait à partir de 3 à 4 kg de bois de réglisse
 autres
 non vendu directement au consommateur
+moût de raisins et moût de raisins concentré reconstitué destinés à la consommation humaine directe
+fruits séchés de paprika et piment dérivés de Capsicum spp., entiers ou en
+poudre, y compris le poivre de Cayenne
 
 817.022.15
 
@@ -942,14 +967,6 @@ Teneur maximale
 (µg/kg)
 
 Remarques
-
-"
-"
-
-jus de raisin, jus de raisin concentré reconstitué 2
-et nectar de raisin
-paprika et poudre de piment
-20
 
 "
 
@@ -990,16 +1007,18 @@ fermentées produites à partir de pommes ou
 contenant du jus de pomme
 jus de fruits, jus de fruits concentrés reconsti- 50
 tués et nectars de fruits
+jus de pomme et produits à base de morceaux de 10
+pomme, y compris la compote et la purée de
+pommes, destinés aux nourrissons et enfants en
+bas âge
 
 Patuline
+"
 "
 "
 
 14
 
-moût de raisins et moût de raisins concentré reconstitué destinés à la consommation humaine directe
-fruits séchés de paprika et piment dérivés de Capsicum spp., entiers ou en
-poudre, y compris le poivre de Cayenne
 y compris les épices et mélanges d’épices séchés ainsi que les mélanges d’épices
 contenant Capsicum spp.
 
@@ -1014,6 +1033,8 @@ sauf vins de liqueur (vins affichant un titre alcoométrique volumique minimal d
 15 % vol.) et vins de fruits; y compris les vins mousseux
 
 sauf préparations à base de céréales
+
+étiquetés et vendus comme tels
 
 817.022.15
 
@@ -1036,7 +1057,26 @@ Teneur maximale
 
 Remarques
 
-"
+produits à base de morceaux de pomme, y
+compris la compote de pommes et la purée de
+pommes
+
+25
+
+vins de fruits
+vins de fruits sans alcool
+céréales brutes
+céréales et farine de céréales
+
+50
+50
+100
+75
+
+sauf jus de pomme et produits à base de morceaux de pomme destinés aux
+nourrissons et enfants en bas âge et aliments autres que les préparations à base de
+céréales destinés aux nourrissons et enfants en bas âge; destinés à la consommation directe
+autres
 
 "
 
@@ -1050,26 +1090,9 @@ Zéaralénone
 "
 "
 "
+"
 
 15
-
-jus de pomme et produits à base de morceaux de 10
-pomme, y compris la compote et la purée de
-pommes, destinés aux nourrissons et enfants en
-bas âge
-25
-produits à base de morceaux de pomme, y
-compris la compote de pommes et la purée de
-pommes
-vins de fruits
-vins de fruits sans alcool
-céréales brutes
-céréales et farine de céréales
-
-50
-50
-100
-75
 
 20
 denrées alimentaires transformées à base de
@@ -1083,13 +1106,9 @@ maïs brut
 350
 maïs, collations et céréales pour petit déjeuner 100
 à base de maïs
+pain, pâtisseries, biscuits, collations aux céréa- 50
+les et céréales pour petit déjeuner
 
-étiquetés et vendus comme tels
-
-sauf jus de pomme et produits à base de morceaux de pomme destinés aux
-nourrissons et enfants en bas âge et aliments autres que les préparations à base de
-céréales destinés aux nourrissons et enfants en bas âge; destinés à la consommation directe
-autres
 sauf maïs
 sauf maïs destiné à la consommation humaine directe, collations et céréales pour
 petit déjeuner à base de maïs, préparations à base de céréales (sauf préparations à
@@ -1105,6 +1124,8 @@ consommation humaine directe
 raffinée
 sauf maïs brut destiné à être transformé par mouture humide
 destinés à la consommation humaine directe
+sauf collations au maïs et céréales pour petit déjeuner à base de maïs; y compris
+les petits produits de boulangerie
 
 817.022.15
 
@@ -1129,20 +1150,15 @@ Remarques
 
 "
 "
-"
 
 16
 
-pain, pâtisseries, biscuits, collations aux céréa- 50
-les et céréales pour petit déjeuner
 préparations à base de céréales et aliments pour 20
 bébés destinés aux nourrissons et aux enfants en
 bas âge
 produits de mouture de maïs, en gruaux, semo- 200
 ule ou granules
 
-sauf collations au maïs et céréales pour petit déjeuner à base de maïs; y compris
-les petits produits de boulangerie
 sauf préparations à base de maïs
 dont la taille des particules est > 500 micromètres, qui ne sont pas destinés à la
 consommation humaine directe
@@ -1151,28 +1167,27 @@ consommation humaine directe
 
 O sur les contaminants
 
-Annexe 3
+Annexe 36
 (art. 2, al. 3, let. c, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
 
 Teneurs maximales en métaux et métalloïdes
 Partie A: remarques
 1
 2
-
-Sauf disposition contraire, les teneurs maximales sont applicables à la partie comestible des denrées alimentaires.
-Pour les préparations pour nourrissons et les préparations de suite, ainsi que pour les aliments lactés pour nourrissons et le lait de suite, les teneurs maximales se
-réfèrent au produit prêt à consommer (commercialisé comme tel ou après reconstitution conformément aux instructions du fabricant).
-Les teneurs maximales s’appliquent aux produits bien lavés ou nettoyés (poussière, terre).
-Les teneurs maximales s’appliquent aux produits pelés dans le cas des pommes de terre.
-Les teneurs maximales s’appliquent à la marchandise égouttée dans le cas de conserves.
-Lorsque le poisson est destiné à être consommé entier, les teneurs maximales s’appliquent au poisson entier.
-Les teneurs maximales pour les céréales s’appliquent aux grains.
-
 3
 4
 5
 6
 7
+
+Sauf disposition contraire, les teneurs maximales sont applicables à la partie comestible des denrées alimentaires.
+Pour les préparations pour nourrissons et les préparations de suite, pour les aliments lactés pour nourrissons et le lait de suite, ainsi que pour les préparations à
+base de céréales et les autres aliments pour nourrissons et enfants en bas âge, les teneurs maximales se réfèrent au produit disponible dans le commerce.
+Les teneurs maximales s’appliquent aux produits bien lavés ou nettoyés (poussière, terre).
+Les teneurs maximales s’appliquent aux produits pelés dans le cas des pommes de terre.
+Les teneurs maximales s’appliquent à la marchandise égouttée dans le cas de conserves.
+Lorsque le poisson est destiné à être consommé entier, les teneurs maximales s’appliquent au poisson entier.
+Les teneurs maximales pour les céréales s’appliquent aux grains.
 
 Partie B: tableau
 1
@@ -1196,29 +1211,26 @@ Arsenic
 (inorganique)
 "
 "
-"
 
 algue brune Sargassum fusiforme (Hizikia fusiformis)
 
 35
 
+rapporté à la matière sèche
+
 boissons sans alcool
 collagène
-galettes de riz soufflé, feuilles de riz, crackers de riz et gâteaux
-à la farine de riz
-gélatine
 
 0,1
 1
-0,3
 
-"
+autres
+
+6
 
 17
 
-1
-
-autres
+Mise à jour selon les ch. II et III de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1539).
 
 817.022.15
 
@@ -1241,6 +1253,9 @@ Teneur maximale
 
 Remarques
 
+galettes de riz soufflé, feuilles de riz, crackers de riz et gâteaux
+à la farine de riz
+gélatine
 graisses et huiles comestibles
 jus de fruits, jus de fruits dilués, nectars de fruits et sirops de fruits
 margarines
@@ -1261,17 +1276,11 @@ chair musculaire des poissons suivants:
 anchois (espèce Engraulis)
 espadon (Xiphias gladius)
 sardine (Sardina pilchardus)
-chair musculaire des poissons suivants:
-bichique (Sicyopterus lagocephalus)
-maquereau (Scomber species)
-thon (Thunnus species Euthynnus species, Katsuwonus pelamis)
 
-0,1
-0,2
-0,1
-0,1
-0,1
+0,3
 
+"
+"
 "
 "
 "
@@ -1290,10 +1299,14 @@ Cadmium
 "
 "
 
-"
-
 18
 
+1
+0,1
+0,2
+0,1
+0,1
+0,1
 0,25
 0,2
 1
@@ -1306,8 +1319,6 @@ Cadmium
 1
 0,05
 0,25
-
-0,1
 
 rapporté à la matière sèche
 autres
@@ -1335,10 +1346,14 @@ Teneur maximale
 
 Remarques
 
-0,2
+0,1
 
 "
 
+chair musculaire des poissons suivants:
+bichique (Sicyopterus lagocephalus)
+maquereau (Scomber species)
+thon (Thunnus species Euthynnus species, Katsuwonus pelamis)
 chair musculaire du poisson suivant:
 auxide (Auxis species)
 champignons
@@ -1349,6 +1364,18 @@ compléments alimentaires
 
 1
 
+"
+
+3
+
+"
+"
+"
+"
+"
+"
+"
+"
 "
 
 compléments alimentaires composés exclusivement ou principalement d’algues marines séchées, de produits issus d’algues marines
@@ -1363,27 +1390,6 @@ graines céréalières
 graines de blé, grains de riz, son de blé, germes de blé
 graines oléagineuses
 
-3
-
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-19
-
-1
-
 0,5
 0,5
 0,2
@@ -1394,13 +1400,23 @@ graines oléagineuses
 0,2
 1,5
 
-jus de fruits, jus de fruits dilués, nectars de fruits et sirops de fruits 0,03
+"
+"
+
+jus de fruits, jus de fruits dilués, nectars de fruits et sirops de fruits
 légumes à tiges, légumes-racines et légumes-tubercules
+
+0,03
 0,1
-légumes-feuilles, fines herbes fraîches, choux, céleri-rave, panais,
+
+"
+
+"
+
+19
+
 0,2
-scorsonère, raifort, champignon de Paris, pleurote en forme d’huître,
-shiitake
+1
 
 sauf champignons de Paris, pleurotes en forme d’huître et
 shiitakes
@@ -1411,7 +1427,7 @@ d’algues marines ou de mollusques bivalves séchés
 chair musculaire des appendices
 chair musculaire des appendices et de l’abdomen
 
-autres
+autres, sauf fruits à coque
 sauf blé et riz
 destinés à la consommation directe
 sauf graines oléagineuses destinées à produire des huiles comestibles
@@ -1439,17 +1455,32 @@ Teneur maximale
 Remarques
 
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Chrome
+"
 
+20
+
+légumes-feuilles, fines herbes fraîches, choux, céleri-rave, panais,
+0,2
+scorsonère, raifort, champignon de Paris, pleurote en forme d’huître,
+shiitake
 micro-algues
-
 0,5
-
-sauf micro-algues destinées à des compléments alimentaires;
-rapporté à la matière sèche
-
-"
-"
-
 mollusques bivalves
 préparations à base de céréales et aliments pour bébés destinés aux
 nourrissons et aux enfants en bas âge
@@ -1470,31 +1501,12 @@ vin de fruits sans alcool
 vinaigre de fermentation et acide acétique comestible
 collagène
 gélatine
-bière
-bière sans alcool
+
+sauf micro-algues destinées à des compléments alimentaires;
+rapporté à la matière sèche
 
 1
 0,04
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Chrome
-"
-Cobalt
-"
-
-20
-
 0,02
 
 en poudre
@@ -1516,8 +1528,6 @@ en poudre
 0,02
 10
 10
-0,2
-0,2
 
 liquides
 
@@ -1545,6 +1555,10 @@ Teneur maximale
 
 Remarques
 
+Cobalt
+bière
+"
+bière sans alcool
 Étain (inor- aliments diététiques en conserves destinés à des fins médicales
 ganique)
 spéciales spécifiquement pour les nourrissons
@@ -1554,13 +1568,15 @@ aliments en conserve
 boissons en boîte
 "
 préparations à base de céréales et autres aliments destinés aux nourrissons et aux enfants en bas âge
-"
 préparations pour nourrissons et préparations de suite
+"
 Mercure
 "
 
 21
 
+0,2
+0,2
 50
 200
 100
@@ -1578,8 +1594,8 @@ autres
 
 boissons sans alcool
 0,005
-chair musculaire des poissons suivants:
 1
+chair musculaire des poissons suivants:
 baudroies ou lottes (Lophius species)
 loup de l’Atlantique (Anarhichas lupus)
 bonite (Sarda sarda)
@@ -1596,9 +1612,6 @@ brochet (Esox lucius)
 palomète (Orcynopsis unicolor)
 capelan de Méditerranée (Tricopterus minutes)
 pailona commun (Centroscymnus coelolepis)
-raies (Raja species)
-grande sébaste (Sebastes marinus, S. mentella, S. Viviparus)
-voilier de l’Indo-Pacifique (Istiophorus platypterus)
 
 817.022.15
 
@@ -1624,6 +1637,9 @@ Remarques
 "
 "
 
+raies (Raja species)
+grande sébaste (Sebastes marinus, S. mentella, S. Viviparus)
+voilier de l’Indo-Pacifique (Istiophorus platypterus)
 sabre argent et sabre noir (Lepidopus caudatus, Aphanopus carbo)
 dorade, pageot (Pagellus species)
 requins (toutes espèces)
@@ -1646,6 +1662,7 @@ crustacés
 
 gélatine et collagène
 jus de fruits, jus de fruits dilués, nectars de fruits et sirops de fruits
+mollusques bivalves
 produits de la pêche et chair musculaire des poissons
 sel comestible
 vermouth et bitter sans alcool
@@ -1654,11 +1671,10 @@ graisses comestibles
 margarines
 minarines
 abats de bovins, de mouton, de porc et de volaille
-aliments destinés à des fins médicales spéciales, prévus spécifiquement pour les nourrissons
-aliments destinés à des fins médicales spéciales, prévus spécifiquement pour les nourrissons
 
 0,15
 0,01
+0,5
 0,5
 0,1
 0,01
@@ -1667,8 +1683,8 @@ aliments destinés à des fins médicales spéciales, prévus spécifiquement po
 0,2
 0,2
 0,5
-0,05
 
+"
 "
 "
 "
@@ -1679,20 +1695,13 @@ Nickel
 "
 "
 Plomb
-"
-"
 
 22
-
-0,01
 
 la teneur maximale s’applique à la chair musculaire des appendices
 la teneur maximale s’applique à la chair musculaire des appendices et de l’abdomen
 
 autres
-
-commercialisés sous forme de poudre
-commercialisés sous forme de liquide
 
 817.022.15
 
@@ -1715,15 +1724,29 @@ Teneur maximale
 
 Remarques
 
-arbouses
-baies de sureau
-boissons destinées aux nourrissons et enfants en bas âge et étiquetées et vendues comme telles
-"
+0,05
+
+commercialisés sous forme de poudre
+
+0,01
+
+commercialisés sous forme de liquide
 
 0,2
 0,2
 1,5
 
+autres; destinées à être préparées par infusion ou décoction
+
+"
+
+aliments destinés à des fins médicales spéciales, prévus spécifiquement pour les nourrissons
+aliments destinés à des fins médicales spéciales, prévus spécifiquement pour les nourrissons
+arbouses
+baies de sureau
+boissons destinées aux nourrissons et enfants en bas âge et étiquetées et vendues comme telles
+"
+
 "
 "
 "
@@ -1734,11 +1757,41 @@ boissons destinées aux nourrissons et enfants en bas âge et étiquetées et ve
 "
 "
 "
+
+boissons sans alcool
+canneberge
+céphalopodes
+céréales
+chair musculaire de poisson
+champignons de Paris, pleurotes en forme d’huître, shiitake
+choux à feuilles
+compléments alimentaires
+crustacés
+fruits
+
+0,2
+0,2
+0,3
+0,2
+0,3
+0,3
+0,3
+3
+0,5
+0,1
+
 "
 "
 "
-"
-"
+
+gélatine, collagène
+graisses et huiles
+groseilles
+
+5
+0,1
+0,2
+
 "
 "
 "
@@ -1749,50 +1802,15 @@ boissons destinées aux nourrissons et enfants en bas âge et étiquetées et ve
 
 0,03
 
-boissons sans alcool
-0,2
-0,2
-canneberge
-céphalopodes
-0,3
-céréales
-0,2
-chair musculaire de poisson
-0,3
-champignons de Paris, pleurotes en forme d’huître, shiitake
-0,3
-choux à feuilles
-0,3
-compléments alimentaires
-3
-crustacés
-0,5
-fruits
-0,1
-gélatine, collagène
-5
-graisses et huiles
-0,1
-groseilles
-0,2
-jus de fruits, jus de fruits concentrés reconstitués et nectars de
-0,05
-fruits fabriqués exclusivement à partir de baies et autres petits fruits
-jus de fruits, jus de fruits concentrés reconstitués et nectars de fruits 0,03
-lait cru, lait traité thermiquement et lait destiné à une transformation 0,02
-ultérieure
-
-autres; destinées à être préparées par infusion ou décoction
 autres; commercialisées en tant que liquides ou destinées à être
 reconstituées en fonction des instructions du fabricant, y compris les jus de fruits
 autres
 sans viscères
 
 chair musculaire des appendices et de l’abdomen
-sauf canneberge, groseilles, baies de sureau et baies d'arbouses
+sauf canneberges, fruits à coque, groseilles, baies de sureau et
+baies d’arbouses
 y compris les matières grasses du lait
-
-autres
 
 817.022.15
 
@@ -1816,11 +1834,6 @@ Teneur maximale
 Remarques
 
 "
-
-légumes
-
-0,1
-
 "
 "
 "
@@ -1829,37 +1842,6 @@ légumes
 "
 "
 "
-
-légumes-feuilles
-légumes-fruits
-légumineuses
-maïs doux
-miel
-mollusques bivalves
-oreilles de Judas (Auricularia auricula-judae)
-préparations à base de céréales et aliments pour bébés destinés aux
-nourrissons et aux enfants en bas âge
-préparations pour nourrissons et préparations de suite
-"
-scorsonère
-sel comestible
-vermouth et bitter sans alcool
-viande de bovins, de mouton, de porc et de volaille
-vin
-
-0,3
-0,05
-0,2
-0,1
-0,1
-1,5
-10
-0,05
-
-sauf choux à feuilles, légumes-fruits, scorsonère, légumesfeuilles et fines herbes fraîches, champignons et algues
-sauf fines herbes fraîches
-sauf maïs doux
-
 "
 "
 "
@@ -1874,23 +1856,53 @@ sauf maïs doux
 
 24
 
-"
-vin de fruits sans alcool
-vinaigre de fermentation
-vins aromatisés, boissons aromatisées à base de vin et cocktails
-aromatisés à base de vin
-
-0,02
-0,01
-0,3
-2
-0,2
+jus de fruits, jus de fruits concentrés reconstitués et nectars de
+0,05
+fruits fabriqués exclusivement à partir de baies et autres petits fruits
+jus de fruits, jus de fruits concentrés reconstitués et nectars de fruits 0,03
+lait cru, lait traité thermiquement et lait destiné à une transformation 0,02
+ultérieure
+légumes
 0,1
+0,3
+légumes-feuilles
+légumes-fruits
+0,05
+légumineuses
 0,2
+maïs doux
+0,1
+miel
+0,1
+mollusques bivalves
+1,5
+10
+oreilles de Judas (Auricularia auricula-judae)
+préparations à base de céréales et aliments pour bébés destinés aux 0,05
+nourrissons et aux enfants en bas âge
+préparations pour nourrissons et préparations de suite
+0,05
+"
+0,01
+scorsonère
+0,3
+sel comestible
+2
+vermouth et bitter sans alcool
+0,2
+viande de bovins, de mouton, de porc et de volaille
+0,1
+vin
+0,2
+"
+
 0,15
-0,2
-0,2
-0,2
+
+autres
+
+autres, sauf algues
+sauf fines herbes fraîches
+sauf maïs doux
 
 rapporté à la matière sèche; culture en plein air
 sauf boissons
@@ -1902,8 +1914,6 @@ sauf vins de liqueur, cidres, poirés et vins de fruits; à partir des
 vendanges 2001 à 2015; y compris les vins mousseux
 sauf vins de liqueur, cidres, poirés et vins de fruits; à partir des
 vendanges 2016 et suivantes; y compris les vins mousseux
-
-à partir des vendanges 2001 à 2015
 
 817.022.15
 
@@ -1926,14 +1936,29 @@ Teneur maximale
 
 Remarques
 
+"
+"
+"
+
+vin de fruits sans alcool
+vinaigre de fermentation
+vins aromatisés, boissons aromatisées à base de vin et cocktails
+aromatisés à base de vin
+
+0,2
+0,2
+0,2
+
+à partir des vendanges 2001 à 2015
+
+"
+
 vins aromatisés, boissons aromatisées à base de vin et cocktails
 aromatisés à base de vin
 
 0,15
 
 à partir des vendanges 2016 et suivantes
-
-"
 
 25
 
@@ -2911,7 +2936,7 @@ qu’insecticide; la teneur en mélamine ne doit pas être supérieure à celle 
 
 O sur les contaminants
 
-Annexe 8
+Annexe 87
 (art. 2, al. 3, let. h, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
 
 Teneurs maximales en toxines endogènes des plantes
@@ -2939,7 +2964,6 @@ Substance
 Denrée alimentaire
 
 Teneur maximale
-(g/kg)
 
 Remarques
 
@@ -2948,20 +2972,20 @@ Acide érucique
 denrées alimentaires additionnées
 d’huiles et de graisses végétales
 
-50
+50 g/kg
 
 "
 
 huiles et graisses végétales
 
-50
+50 g/kg
 
 "
 
 préparations pour nourrissons et
 préparations de suite
 
-10
+10 g/kg
 
 sauf préparations pour nourrissons et préparations de suite; les teneurs maximales se
 réfèrent à la teneur en acide érucique des denrées alimentaires, rapportée à leur teneur
@@ -2971,13 +2995,28 @@ calculée sur leur teneur totale en acides gras dans la phase grasse
 les teneurs maximales se réfèrent à la teneur en acide érucique des denrées alimentaires,
 calculée sur leur teneur totale en acides gras dans la phase grasse
 
+Acide cyanhy- amandes d’abricot
+drique, dont
+l’acide cyanhydrique lié dans
+les glycosides
+cyanogènes
+
+7
+
 39
+
+20 µg/kg
+
+non transformées entières, broyées, moulues, brisées ou concassées qui sont mises sur le
+marché pour la vente au consommateur final
+
+Mise à jour selon le ch. III de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1539).
 
 817.022.15
 
 Denrées alimentaires et objets usuels
 
-Annexe 9
+Annexe 98
 (art. 2, al. 3, let. i, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
 
 Teneurs maximales d’autres contaminants dans les denrées alimentaires
@@ -3019,23 +3058,27 @@ mollusques bivalves
 160 µg/kg
 
 Azaspiracides
-"
 Dinophysistoxines
-"
 Pectenotoxines
-"
-Phycotoxines amnésiantes (ASP, "
+Phycotoxines amnésiantes (ASP,
 amnesic shellfish poison)
-Phycotoxines paralysantes (PSP, "
+Phycotoxines paralysantes (PSP,
 paralytic shellfish poison)
-Saxitoxine
-"
-toutes denrées alimentaires
-Toxines botuliniques
+
+8
 
 40
 
+"
+"
+"
+"
+
 160 µg/kg
+
+"
+
+800 µg/kg
 
 4
 
@@ -3044,15 +3087,9 @@ en équivalent d’azaspiracide
 voir acide okadaïque
 voir acide okadaïque
 voir acide domoïque
-
-800 µg/kg
-
 somme
 
-nd
-
-voir phycotoxines paralysantes
-méthode la plus sensible
+Mise à jour selon le ch. III de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1539).
 
 817.022.15
 
@@ -3070,12 +3107,19 @@ Denrée alimentaire
 
 Teneur maximale Remarques
 
+Saxitoxine
+Toxines botuliniques
 Yessotoxines
 
+"
+toutes denrées alimentaires
 mollusques bivalves
 
+nd
 3500 µg/kg
 
+voir phycotoxines paralysantes
+méthode la plus sensible
 en équivalent de yessotoxine
 
 1 mg/l
@@ -3086,7 +3130,7 @@ n’est pas applicable aux spiritueux produits avant 2003 (date de distillation)
 rapporté à l’alcool pur; total en HCN
 "
 
-30 g/hl
+1000 g/hl
 200 g/hl
 1200 g/hl
 1350 g/hl
@@ -3111,15 +3155,15 @@ rapporté à l’alcool pur
 "
 
 Contaminants dans la production de boissons alcooliques
-boissons spiritueuses
 Carbamate d’éthyle
-Cyanure d’hydrogène
+boissons spiritueuses
 eaux-de-vie de fruits à noyau
+Cyanure d’hydrogène
 "
 eaux-de-vie de marc de fruits à
 noyau
-Méthanol
 boissons spiritueuses
+Méthanol
 "
 brandy ou Weinbrand
 "
@@ -3149,10 +3193,6 @@ eau-de-vie de mûre
 eau-de-vie de pêche
 "
 eau-de-vie de poire
-"
-eau-de-vie de poire Williams
-"
-eau-de-vie de pomme
 
 41
 
@@ -3160,13 +3200,9 @@ eau-de-vie de pomme
 1200 g/hl
 1200 g/hl
 1200 g/hl
-1350 g/hl
-1200 g/hl
 
 4
 
-"
-"
 "
 "
 "
@@ -3195,8 +3231,12 @@ Teneur maximale Remarques
 "
 "
 "
+"
+"
 Nitrosamines volatiles
 
+eau-de-vie de poire Williams
+eau-de-vie de pomme
 eau-de-vie de prune
 eau-de-vie de quetsche
 eau-de-vie de sorbe
@@ -3206,6 +3246,8 @@ london gin
 vodka
 bière
 
+1350 g/hl
+1200 g/hl
 1200 g/hl
 1200 g/hl
 1350 g/hl
@@ -3216,9 +3258,9 @@ bière
 0,5 µg/kg
 
 Autres composants d’origine végétale
+Morphine
 graines de pavot
 30 mg/kg
-Morphine
 Tétrahydrocannabinol, Delta 9- articles de petite boulangerie,
 2 mg/kg
 articles de biscuiterie et de biscotterie
@@ -3233,7 +3275,6 @@ boissons sans alcool
 "
 "
 "
-"
 
 42
 
@@ -3242,17 +3283,17 @@ denrées alimentaires végétales
 graines de chanvre
 huile de graines de chanvre
 pâtes alimentaires
-plantes et fruits à infusion
 
 5 mg/l
 1 mg/kg
 10 mg/kg
 20 mg/kg
 2 mg/kg
-200 µg/kg
 
 4
 
+"
+"
 "
 "
 "
@@ -3270,15 +3311,42 @@ produits avec ingrédients de chanvre; rapporté à l’alcool pur
 autres; produits avec ingrédients de chanvre; rapporté à la matière sèche
 rapporté à la matière sèche
 produits avec ingrédients de chanvre; rapporté à la matière sèche
+
+817.022.15
+
+O sur les contaminants
+
+1
+
+2
+
+3
+
+Substance
+
+Denrée alimentaire
+
+Teneur maximale Remarques
+
+plantes et fruits à infusion
+
+200 µg/kg
+
+"
+
+43
+
+4
+
 produits avec ingrédients de chanvre; rapporté à la préparation telle que
 consommée, 15 g de plantes par kg d’eau, verser de l’eau bouillante et maintenir
 pendant 30 minutes à plus de 85 °C
 
 817.022.15
 
-O sur les contaminants
+Denrées alimentaires et objets usuels
 
-Annexe 10
+Annexe 109
 (art. 3, 4, al. 4, 5, al. 1 et 2, et 7, al. 1)
 
 Teneurs maximales en radionucléides après un accident nucléaire ou dans toute autre situation
@@ -3291,7 +3359,9 @@ Partie A:
 5
 6
 
-43
+9
+
+44
 
 remarques
 
@@ -3305,7 +3375,9 @@ des produits contenant de la lécithine de soja ou des émulsifiants dans des pr
 Les denrées alimentaires liquides sont les boissons, les boissons alcoolisées et le vinaigre, même additionnés de sucre ou d’autres édulcorants.
 Par «denrées alimentaires de moindre importance», on entend les denrées alimentaires de moindre importance alimentaire qui n’interviennent que très faiblement dans le régime alimentaire de la population. Les denrées alimentaires présentées au tableau 1 en font partie.
 
-Denrées alimentaires et objets usuels
+Mise à jour selon le ch. II de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1539).
+
+O sur les contaminants
 
 Partie B:
 
@@ -3320,7 +3392,7 @@ Huiles essent ielles (déterpénées ou non), y compris celles dites «concrète
 essentielles dans les graisses, les huiles fixes, les cires ou matières analogues, obtenues par enfleurage ou macération; sous-produits terpéniques résiduaires de la
 déterpénation des huiles essentielles; eaux distillées aromatiques et solutions aqueuses d’huiles essentielles
 Graisses et huiles et leurs fractions, de poissons ou de mammifères marins, même raffinées, mais non chimiquement modifiées
-Légumes, fruits, noix, écorces de fruits et autres parties de plantes, confits au sucre (imbibés et égouttés, glacés ou cristallisés)
+Légumes, fruits, fruits à coque, écorces de fruits et autres parties de plantes, confits au sucre (imbibés et égouttés, glacés ou cristallisés)
 Girofles (antofles, clous et griffes)
 Levures vivantes ou mortes; autres micro-organismes monocellulaires morts; poudres à lever préparées
 Cônes de houblon, frais ou secs, mêmes broyés, moulus ou sous forme de pellets; lupuline
@@ -3340,11 +3412,11 @@ mélangés ou non entre eux, même en solutions quelconques
 Poivre du genre «Piper»; piments du genre «Capsicum» ou du genre «Pimenta», séchés ou broyés ou pulvérisés
 Sucs et extraits végétaux; matières pectiques, pectinates et pectates; agar-agar et autres mucilages et épaississants dérivés des végétaux, même modifiés
 
-44
+45
 
 817.022.15
 
-O sur les contaminants
+Denrées alimentaires et objets usuels
 
 Denrées alimentaires de moindre importance
 
@@ -3385,8 +3457,8 @@ Remarques
 
 notamment Cs-134 et Cs-137
 
-Autres radionucléides
 denrées alimentaires de moindre importance
+Autres radionucléides
 d’une demi-vie supérieure
 à 10 jours, à l’exception
 du C-14, du tritium et du
@@ -3401,7 +3473,7 @@ produits laitiers
 "
 toutes denrées alimentaires
 
-45
+46
 
 1000
 400
@@ -3415,7 +3487,7 @@ autres; notamment Cs-134 et Cs-137
 
 817.022.15
 
-Denrées alimentaires et objets usuels
+O sur les contaminants
 
 1
 
@@ -3467,26 +3539,26 @@ Isotopes de plutonium et denrées alimentaires de moindre importance
 éléments transplutoniens
 "
 denrées alimentaires liquides
+"
 préparations pour nourrissons et préparations
-"
 de suite
-"
 produits laitiers
+"
 "
 toutes denrées alimentaires
 Isotopes de strontium
 denrées alimentaires de moindre importance
 "
 denrées alimentaires liquides
-produits laitiers
 "
+produits laitiers
 "
 préparations pour nourrissons et préparations
 de suite
 "
 toutes denrées alimentaires
 
-46
+47
 
 20
 1
@@ -3511,3 +3583,9 @@ notamment Sr-90
 750
 
 autres; notamment Sr-90
+
+Denrées alimentaires et objets usuels
+
+48
+
+817.022.15
