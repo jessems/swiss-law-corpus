@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 440.100"
 title: "Reglement für die Gemeindebibliothek Riehen"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20440.100/versions/4246/show_as_json"
+version: "2018-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20440.100/versions/4419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4919"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ RiE 440.100
 
 Reglement für die Gemeindebibliothek Riehen
 
-Vom 16. Februar 1999 (Stand 1. Oktober 2017)
+Vom 16. Februar 1999 (Stand 1. Mai 2018)
 
 Der Gemeinderat Riehen,
 
-gestützt auf § 15 Abs. 4 lit. f des Gemeindegesetzes vom 17. Oktober 1984[^1],
+gestützt auf § 24 Abs. 3 lit. e und § 26 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^1], \*
 
-erlässt nachstehendes Reglement:
+beschliesst:
 
 ###### § 1 Zweck und Auftrag
 
@@ -27,51 +27,44 @@ erlässt nachstehendes Reglement:
 
 <sup>2</sup> Die Gemeindebibliothek ist politisch und konfessionell neutral.
 
-###### § 2 Organisation
+<sup>3</sup> Sie arbeitet mit anderen Bibliotheken zusammen. \*
 
-<sup>1</sup> Die Gemeindebibliothek ist ein Betrieb der Gemeinde Riehen, der im Dorf und im Niederholzquartier mit je einer Geschäftsstelle vertreten ist.
+###### § 2 Bibliotheksbetrieb \*
 
-<sup>2</sup> Die Gemeindebibliothek ist dem Ressort Kultur und Freizeit zugeordnet.
+<sup>1</sup> Die Gemeindebibliothek wird an zwei Standorten geführt. \*
 
-<sup>3</sup> Die Gemeindebibliothek wird von der Bibliothekskommission, die vom Gemeinderat eingesetzt wird und ihm gegenüber verantwortlich ist, beraten.
+<sup>2</sup> Sie untersteht der Leitung der zuständigen Verwaltungsabteilung der Gemeinde Riehen. \*
+
+<sup>3</sup> Sie wird von der Bibliothekskommission beraten und begleitet. \*
 
 ###### § 3 Bibliothekskommission
 
 <sup>1</sup> Der Gemeinderat wählt, auf seine eigene Amtsdauer, eine Bibliothekskommission.
 
-<sup>2</sup> Die Kommission besteht aus einem Präsidenten oder einer Präsidentin und sechs weiteren Mitgliedern. Das Präsidium wird ex officio vom jeweiligen dem Ressort Kultur und Freizeit vorstehenden Mitglied des Gemeinderates ausgeübt.
+<sup>2</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und sechs weiteren Mitgliedern. \*
 
-<sup>3</sup> Die Bibliotheksleiterin oder der Bibliotheksleiter sowie die Geschäftsstellenleiterinnen und Geschäftsstellenleiter wohnen den Sitzungen mit beratender Stimme bei. Eine dieser drei Personen übernimmt jeweils die Protokollführung.
+<sup>3</sup> Das Präsidium wird ex officio vom zuständigen Mitglied des Gemeinderats ausgeübt. Die Bibliotheksleitung hat das Vizepräsidium ex officio. Sie ist stimmberechtigt. \*
 
-<sup>4</sup> Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern, mindestens aber zweimal jährlich. Sie ist bei Anwesenheit von fünf Mitgliedern beschlussfähig.
+<sup>4</sup> Die weiteren Mitglieder sind vorzugsweise Fachpersonen aus den Bereichen Bibliothekswesen und Informationsvermittlung. \*
 
-<sup>5</sup> Nachfolgende Mitglieder der Kommission werden vom Gemeinderat gewählt. Bei Neu- und Ersatzwahlen hat die Kommission ein Vorschlagsrecht. Mindestens ein Kommissionsmitglied muss eine bibliothekarische Fachausbildung besitzen.
+<sup>5</sup> Die Leitungen der Geschäftsstellen wohnen den Sitzungen mit beratender Stimme bei. \*
 
-###### § 4 Aufgaben Bibliothekskommission \*
+<sup>6</sup> Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern, mindestens einmal jährlich. Sie ist bei Anwesenheit von fünf Mitgliedern beschlussfähig. \*
 
-<sup>1</sup> Die Bibliothekskommission hat folgende Aufgaben:
+###### § 4 Aufgaben der Bibliothekskommission \*
 
-– sie berät den Gemeinderat in allen Belangen der Gemeindebibliothek und kann ihm Anträge stellen;
+<sup>1</sup> Die Bibliothekskommission hat folgende Aufgaben: \*
 
-– sie begleitet und berät die Bibliothek in betrieblicher Hinsicht;
+- a) \* Sie berät den Gemeinderat in allen Belangen der Gemeindebibliothek;
+- b) \* sie begleitet und berät die Bibliotheksleitung in fachlicher Hinsicht.
 
-– sie unterbreitet dem Ressort Kultur und Freizeit einen Vorschlag für die Wahl der Bibliotheksleitung;
+###### § 5 \* …
 
-– sie verabschiedet zuhanden des Gemeinderates den jährlichen Budgetentwurf und genehmigt den Jahresbericht und die Jahresrechnung;
-
-– sie genehmigt die Nutzungs- und Gebührenordnung der Gemeindebibliothek Riehen. \*
-
-###### § 5 Personal
-
-<sup>1</sup> Der Bibliotheksleiterin oder dem Bibliotheksleiter obliegt die fachliche und organisatorische Leitung der Gemeindebibliothek.
-
-<sup>2</sup> Zum einwandfreien Funktionieren der Gemeindebibliothek wird für die beiden Geschäftsstellen im Rahmen des Leistungsauftrages und des Budgets die nötige Anzahl Mitarbeiter und Mitarbeiterinnen angestellt.
-
-###### § 6 Betriebliches
+###### § 6 Medienbestand \*
 
 <sup>1</sup> Der Medienbestand bleibt durch regelmässige Erneuerung aktuell.
 
-<sup>2</sup> Systematik, Präsentation und Katalogisierung richten sich nach der aktuellen «Arbeitstechnik für Schul- und Gemeindebibliotheken» der Schweizerischen Arbeitsgemeinschaft der allgemeinen öffentlichen Bibliotheken SAB.
+<sup>2</sup> Systematik, Präsentation und Katalogisierung richten sich nach den aktuell geltenden Standards betreffend Arbeitstechnik für Schul- und Gemeindebibliotheken. \*
 
 ###### § 7 Nutzung \*
 
@@ -83,23 +76,15 @@ erlässt nachstehendes Reglement:
 
 <sup>4</sup> Alle aus dem Benutzungsverhältnis entstandenen Verpflichtungen bleiben auch nach dem Ausschluss bestehen. \*
 
-###### § 8 Finanzen
+###### § 8 Gebühren und Jahresbeiträge \*
 
-<sup>1</sup> Die Einnahmen der Gemeindebibliothek bestehen aus:
+<sup>1</sup> Die Höhe der Gebühren und Jahresbeiträge berücksichtigt die Zielsetzungen gemäss § 1. \*
 
-– den jährlichen Beiträgen der Gemeinde Riehen;
+<sup>2</sup> … \*
 
-– den Gebühren und Jahresbeiträgen;
+<sup>3</sup> … \*
 
-– allfälligen ausserordentlichen Beiträgen von Institutionen und Privatpersonen. \*
-
-<sup>2</sup> Aus den Einnahmen sind die laufenden Betriebskosten zu decken.
-
-<sup>3</sup> Die Höhe der Gebühren und Jahresbeiträge berücksichtigt die Zielsetzungen gemäss § 1 Abs. 1. \*
-
-###### § 9
-
-<sup>1</sup> Die Rechnung der Bibliothek wird durch die Gemeindebibliothek geführt und von der Finanzverwaltung der Gemeinde revidiert.
+###### § 9 \* …
 
 Das Reglement ist zu publizieren; es wird sofort wirksam.[^2]
 
@@ -120,22 +105,68 @@ KB 03.03.1999
 | 19.09.2017 | 01.10.2017 | § 7 Abs. 4 | eingefügt | KB 27.09.2017 |
 | 19.09.2017 | 01.10.2017 | § 8 Abs. 1 | geändert | KB 27.09.2017 |
 | 19.09.2017 | 01.10.2017 | § 8 Abs. 3 | eingefügt | KB 27.09.2017 |
+| 17.04.2018 | 01.05.2018 | Ingress | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 1 Abs. 3 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 2 | Titel geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 2 Abs. 1 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 2 Abs. 2 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 2 Abs. 3 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 3 Abs. 2 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 3 Abs. 3 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 3 Abs. 4 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 3 Abs. 5 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 3 Abs. 6 | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 4 | Titel geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 4 Abs. 1 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 4 Abs. 1, lit. a) | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 4 Abs. 1, lit. b) | eingefügt | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 5 | aufgehoben | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 6 | Titel geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 6 Abs. 2 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 8 | Titel geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 8 Abs. 1 | geändert | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 8 Abs. 2 | aufgehoben | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 8 Abs. 3 | aufgehoben | KB 25.04.2018 |
+| 17.04.2018 | 01.05.2018 | § 9 | aufgehoben | KB 25.04.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.02.1999 | 04.03.1999 | Erstfassung | KB 03.03.1999 |
+| Ingress | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
 | § 1 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 1 Abs. 3 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 2 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
+| § 2 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 2 Abs. 2 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 2 Abs. 3 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 3 Abs. 2 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 3 Abs. 3 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 3 Abs. 4 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 3 Abs. 5 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 3 Abs. 6 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
 | § 4 | 19.09.2017 | 01.10.2017 | Titel geändert | KB 27.09.2017 |
+| § 4 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
 | § 4 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 4 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 4 Abs. 1, lit. a) | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 4 Abs. 1, lit. b) | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
+| § 5 | 17.04.2018 | 01.05.2018 | aufgehoben | KB 25.04.2018 |
+| § 6 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
+| § 6 Abs. 2 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
 | § 7 | 19.09.2017 | 01.10.2017 | Titel geändert | KB 27.09.2017 |
 | § 7 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
 | § 7 Abs. 2 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
 | § 7 Abs. 3 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
 | § 7 Abs. 4 | 19.09.2017 | 01.10.2017 | eingefügt | KB 27.09.2017 |
+| § 8 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
 | § 8 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 8 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| § 8 Abs. 2 | 17.04.2018 | 01.05.2018 | aufgehoben | KB 25.04.2018 |
 | § 8 Abs. 3 | 19.09.2017 | 01.10.2017 | eingefügt | KB 27.09.2017 |
+| § 8 Abs. 3 | 17.04.2018 | 01.05.2018 | aufgehoben | KB 25.04.2018 |
+| § 9 | 17.04.2018 | 01.05.2018 | aufgehoben | KB 25.04.2018 |
 
-[^1]: SG 170.100.
+[^1]: RiE 111.100
 [^2]: Wirksam seit 4. 3. 1999.
