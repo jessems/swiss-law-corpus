@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "257"
 title: "Verordnung über die Prüfung der Notare"
 lang: "de"
-version: "2017-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/257/versions/3080/show_as_json"
+version: "2018-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/257/versions/3259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10495"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfung der Notare
 
-vom 24.11.1973 (Stand 01.07.2017)
+vom 24.11.1973 (Stand 01.05.2018)
 
 Das Obergericht des Kantons Luzern,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>2</sup> Die schriftliche Prüfung ist bestanden, wenn jede Klausurarbeit mindestens mit «genügend» bewertet wird.
 
-<sup>3</sup> Hat der Bewerber die schriftliche Prüfung nicht bestanden, ist diese mit Ausnahme jener Fachbereiche zu wiederholen, in denen die Klausurarbeit mindestens mit «gut» bewertet wurde.
+<sup>3</sup> Hat der Bewerber die schriftliche Prüfung nicht bestanden, so muss diese wiederholt werden. Ist nur eine Klausurarbeit mit «ungenügend» bewertet worden, so beschränkt sich die Wiederholung der Prüfung auf diese Arbeit. In den übrigen Fällen muss die gesamte schriftliche Prüfung wiederholt werden. \*
 
 ###### § 4a \* Mündliche Prüfung
 
@@ -75,6 +75,8 @@ beschliesst:
 <sup>2</sup> Die mündliche Prüfung ist bestanden, wenn sie in jedem Fachbereich mit mindestens «genügend» bewertet wird.
 
 <sup>3</sup> Hat der Bewerber die mündliche Prüfung nicht bestanden, ist sie im Gesamten zu wiederholen.
+
+<sup>4</sup> Die Prüfungskommission kann eine Tonaufnahme anordnen. Sie gibt dies den anwesenden Personen vorgängig bekannt. \*
 
 ###### § 5 Wiederholung der Prüfung
 
@@ -106,6 +108,14 @@ beschliesst:
 
 <sup>1</sup> Die Entschädigung von Präsident, Mitgliedern und Aktuar der Prüfungskommission richtet sich sinngemäss nach dem Beschluss des Kantonsgerichtes über Entschädigungen an die Mitglieder vom Kantonsgericht bestellter Prüfungskommissionen[^4].
 
+###### § 8a \* Übergangsbestimmung der Änderung vom 12. März 2018
+
+<sup>1</sup> Für die Notariatsprüfungen der Herbstsession 2018 gilt das neue Recht.
+
+<sup>2</sup> Hat ein Bewerber den schriftlichen Teil der Notariatsprüfung nach bisherigem Recht nicht bestanden, so gilt für die Wiederholung des schriftlichen Teils unter Vorbehalt von Absatz 3 das neue Recht.
+
+<sup>3</sup> Hat der Bewerber nach bisheriger Prüfungsordnung einen Fachbereich mit der Qualifikation «gut» oder besser bestanden, so muss die entsprechende Klausurarbeit nicht wiederholt werden.
+
 ###### § 9 Inkrafttreten
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
@@ -129,9 +139,12 @@ V XVIII 778
 | § 3 Abs. 1, c., 11. | 03.11.1997 | 01.01.1998 | aufgehoben | G 1997 376 |
 | § 3 Abs. 1, c., 12. | 03.11.1997 | 01.01.1998 | aufgehoben | G 1997 376 |
 | § 4 | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 4 Abs. 3 | 12.03.2018 | 01.05.2018 | geändert | G 2018-018 |
 | § 4a | 03.11.1997 | 01.01.1998 | eingefügt | G 1997 376 |
+| § 4a Abs. 4 | 12.03.2018 | 01.05.2018 | eingefügt | G 2018-018 |
 | § 6 Abs. 2 | 18.05.2005 | 01.07.2005 | geändert | G 2005 120 |
 | § 7 | 31.03.2008 | 01.01.2009 | geändert | G 2008 141 |
+| § 8a | 12.03.2018 | 01.05.2018 | eingefügt | G 2018-018 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -153,6 +166,9 @@ V XVIII 778
 | 31.03.2008 | 01.01.2009 | § 7 | geändert | G 2008 141 |
 | 12.06.2017 | 01.07.2017 | § 2 Abs. 3, b. | geändert | G 2017-068 |
 | 12.06.2017 | 01.07.2017 | § 2 Abs. 4 | geändert | G 2017-068 |
+| 12.03.2018 | 01.05.2018 | § 4 Abs. 3 | geändert | G 2018-018 |
+| 12.03.2018 | 01.05.2018 | § 4a Abs. 4 | eingefügt | G 2018-018 |
+| 12.03.2018 | 01.05.2018 | § 8a | eingefügt | G 2018-018 |
 
 [^1]: SRL Nr. 255
 [^2]: SRL Nr. 255
