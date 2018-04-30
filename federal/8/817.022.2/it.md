@@ -4,8 +4,8 @@ sr: "817.022.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/159"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui nuovi tipi di derrate alimentari"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/159/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-159-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/159/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-159-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sui nuovi tipi di derrate alimentari
 
 817.022.2
 
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 16 lettera a, 17 capoversi 3 e 5, nonché 95 capoverso 3
@@ -269,27 +269,20 @@ Derrata alimentare
 
 Prescrizioni da rispettare
 
-Tutte le derrate alimentari:
 Le prescrizioni di cui alle singole decisioni di esecuzione e
+Tutte le derrate alimentari:
 a. autorizzate in base al rego- alle notifiche devono essere rispettate. La persona menzionata
 3
-lamento (CE) n. 258/97
 nella decisione di esecuzione o nella notifica e alla quale è
+lamento (CE) n. 258/97
 oppure che possono essere rivolta la decisione o la notifica è considerata titolare
-immesse sul mercato a
-dell’autorizzazione. Il prodotto menzionato può essere immesso
-seguito delle notifiche
-sul mercato solo da tale persona o, con il suo consenso, da altre
-persone.
-secondo l’articolo 5 del
-regolamento suddetto,
+immesse sul mercato a se- dell’autorizzazione. Il prodotto menzionato può essere immesso
+guito delle notifiche secon- sul mercato solo da tale persona o, con il suo consenso, da altre
+do l’articolo 5 del regola- persone.
+mento suddetto,
 b. che possono essere immesse
-sul mercato in base al
-regolamento (UE)
-2015/22834.
-Sono escluse le derrate
-alimentari geneticamente
-modificate.
+sul mercato in base al regolamento (UE) 2015/22834.
+Sono escluse le derrate alimentari geneticamente modificate.
 Insetti delle seguenti specie:
 Tenebrio molitor nella fase
 larvale (larve della farina)
@@ -325,10 +318,11 @@ alimentari, GU L 43 del 14.2.1997, pag. 1, nella versione più aggiornata e vali
 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 3.
 RS 817.022.16
 
+817.022.2
+
 Nuovi tipi di derrate alimentari. O del DFI
 
-817.022.2
-Allegato 2
+Allegato 26
 (art. 6 cpv. 1 lett. b)
 
 Nuovi tipi di derrate alimentari tradizionali che possono essere
@@ -339,6 +333,53 @@ requisiti di cui alla seconda colonna.
 Derrata alimentare
 
 Prescrizioni da rispettare
+
+Semi di chia
+(Salvia hispanica)
+
+Destinazione d’uso
+Conformemente alle specificità riportate di seguito, i semi di
+chia possono essere utilizzati interi, battuti oppure tritati come
+ingrediente in tutte le derrate alimentari. Possono essere anche
+consegnati come tali preimballati ai consumatori.
+Caratterizzazione
+Nella caratterizzazione della derrata alimentare che li contiene,
+i semi di chia devono essere denominati «semi di chia (Salvia
+hispanica)». Sulle confezioni di semi di chia consegnati come
+tali ai consumatori è inoltre necessaria una caratterizzazione
+dove sia indicato che la dose quotidiana di semi di chia non
+può superare i 15 g.
+Tenore massimo
+La razione giornaliera di una derrata alimentare non può
+contenere più di 15 g di semi di chia come ingrediente. Non
+possono inoltre essere superati i seguenti tenori massimi di
+semi di chia come ingrediente nelle derrate alimentari:
+– derrate alimentari diverse dalle bevande: 10 %
+– bevande: 3 %
+Specificità per i semi di chia
+La chia (Salvia hispanica) è una pianta erbacea annuale estiva
+appartenente alla famiglia delle Labiatae.
+Dopo la raccolta i semi vengono puliti meccanicamente. Fiori,
+foglie e altre parti della pianta vengono rimossi.
+I semi di chia presentano la seguente composizione:
+Sostanza secca
+91–96 %
+Proteine
+20–22 %
+Grassi
+30–35 %
+Carboidrati
+25–41 %
+Fibre (fibra grezza*)
+18–30 %
+Ceneri
+4– 6 %
+* Per fibra grezza si intende la parte di fibra composta prevalentemente da cellulosa, pentosani e lignina non digeribili.
+
+6
+
+Nuovo testo giusta il n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal
+1° mag. 2018 (RU 2018 1547).
 
 5
 
