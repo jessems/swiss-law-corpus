@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.11"
 title: "Vollzugsverordnung zum Finanzausgleichsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/813.11/versions/2203/show_as_json"
+version: "2018-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/813.11/versions/2397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14189"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Finanzausgleichsgesetz
 
-vom 30.10.2007 (Stand 01.01.2017)
+vom 30.10.2007 (Stand 01.05.2018)
 
 Die Regierung des Kantons St.Gallen
 
@@ -139,7 +139,7 @@ als Verordnung:[^2]
 - b)\* den ihr entstandenen Nettoaufwand für die sozialpädagogische Familienbegleitung nach Art. 17c Abs. 1 Bst. a Ziff. 3 des Finanzausgleichsgesetzes vom 23. September 2007[^8];
 - c)\* den ihr entstandenen Nettoaufwand für die finanzielle Sozialhilfe nach Art. 17e Abs. 1 Bst. a Ziff. 1 des Finanzausgleichsgesetzes vom 23. September 2007[^9];
 - d)\* den ihr entstandenen Nettoaufwand für die arbeitsmarktlichen Projekte nach Art. 17e Abs. 1 Bst. a Ziff. 4 des Finanzausgleichsgesetzes vom 23. September 2007[^10];
-- e)\* den ihr entstandenen Nettoaufwand für Mutterschaftsbeiträge nach Art. 17e Abs. 1 Bst. a Ziff. 2 des Finanzausgleichsgesetzes vom 23. September 2007[^11];
+- e)\* den ihr entstandenen Nettoaufwand für Elternschaftsbeiträge nach Art. 17e Abs. 1 Bst. a Ziff. 2 des Finanzausgleichsgesetzes vom 23. September 2007[^11];
 - f)\* den ihr entstandenen Nettoaufwand für Vorschüsse für Unterhaltsbeiträge nach Art. 17e Abs. 1 Bst. a Ziff. 3 des Finanzausgleichsgesetzes vom 23. September 2007[^12].
 
 ## (3.2.) 2. Sonderlastenausgleich Schule
@@ -358,6 +358,7 @@ nGS 43–39
 | Art. 11b, Abs. 1, c) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
 | Art. 11b, Abs. 1, d) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
 | Art. 11b, Abs. 1, e) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 11b, Abs. 1, e) | geändert | 2018-034 | 03.04.2018 | 01.05.2018 |
 | Art. 11b, Abs. 1, f) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
 | Art. 12 | geändert | 48–76 | 11.02.2013 | 01.01.2013 |
 | Art. 12, Abs. 3 | geändert | 2014-044 | 11.02.2014 | 01.01.2014 |
@@ -479,6 +480,7 @@ nGS 43–39
 | 07.02.2017 | 01.01.2017 | Art. 34 | aufgehoben | 2017-021 |
 | 07.02.2017 | 01.01.2017 | Art. 42, Abs. 1 | geändert | 2017-021 |
 | 07.02.2017 | 01.01.2017 | Art. 50 | eingefügt | 2017-021 |
+| 03.04.2018 | 01.05.2018 | Art. 11b, Abs. 1, e) | geändert | 2018-034 |
 
 [^1]: sGS 813.1.
 [^2]: nGS 43–39. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3640 ff.; in Vollzug ab 1. Januar 2008.
