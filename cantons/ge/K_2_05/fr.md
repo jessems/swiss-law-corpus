@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/177408/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/177409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -69,70 +69,31 @@ Art. 4 Collaboration avec les médecins autorisés à pratiquer à titre privé
 Chapitre II Organisation
 Art. 5 Statut juridique
 1 Les établissements mentionnés à l’article 1 forment un établissement de droit public doté de la personnalité juridique. (41)
-2 Ils sont responsables des actes commis par leurs employés dans l’exercice de leur activité, même s’il s’agit d’un membre du personnel nommé ou employé par l’Etat de Genève. (8)
-La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, s’applique.(11)
-3 Ils sont placés sous la surveillance et le contrôle du Conseil d’Etat, et plus spécialement du département auquel ressortit la santé publique (ci-après : département). Les compétences
-du département de l’instruction publique, de la culture et du sport (34) en matière d’enseignement et de recherche sont réservées.
-4 Les budgets, les comptes rendus, les tarifs d’hospitalisation et ceux des soins et des prestations médico-ambulatoires, la nomination et la révocation des employés principaux, les
-règlements internes et statut du personnel doivent être approuvés par le Conseil d’Etat.(8)
-5 Le Conseil d’Etat dresse la liste des employés principaux.
-Art. 6 (19) Conseil d’administration (41)
-1 Les établissements sont gérés par un seul conseil d’administration dont la composition est établie au titre II de la présente loi. (41)
-2 Le conseil d’administration est nommé pour une durée de 5 ans. Son mandat commence le 1 er mars de l’année qui suit celle du renouvellement du Grand Conseil et du Conseil
-d’Etat.(41)
-3 Les administrateurs désignés par le Grand Conseil et par le Conseil d’Etat doivent être choisis en fonction de leurs compétences ou de leur expérience dans les domaines de la
-politique de la santé et des soins, de la gestion, de la vie hospitalière. Ils représentent, dans la mesure du possible, les diverses tendances de la vie économique, sociale et politique du
-canton.
-4 Ses membres sont rééligibles deux fois. Toute vacance doit être repourvue. Les administrateurs ne peuvent pas se faire remplacer. (41)
-5 Les membres du conseil d’administration sont personnellement responsables envers les établissements des dommages qu’ils causent en manquant, consciemment ou par
-négligence, aux devoirs de leur fonction. (41)
-6 L’administrateur qui n’assiste pas à la moitié des séances du conseil d’administration au cours d’un exercice est réputé démissionnaire de plein droit, sauf motif valable accepté par le
-Conseil d’Etat.
-7 Quel que soit le mode de nomination, le Conseil d’Etat peut en tout temps révoquer un membre du conseil d’administration pour justes motifs. Est notamment considéré comme tel le
-fait que le membre du conseil d’administration s’est rendu coupable d’un acte grave, n’a pas respecté le secret des délibérations, a manqué à ses devoirs ou est devenu incapable de
-bien gérer.
-Art. 7 (19) Attributions
-
-1 Le conseil d’administration est le pouvoir supérieur des établissements. (41)
-2 Sous réserve des compétences du Grand Conseil et du Conseil d’Etat, le conseil d’administration est investi des pouvoirs les plus étendus pour la gestion des établissements. Il a
-notamment les attributions suivantes :(41)
-a) il ordonne, par règlement, son mode de fonctionnement et de représentation ainsi que l’exercice de sa surveillance générale sur les établissements; (41)
+2 Les tarifs relatifs aux prestations de soins, la nomination et la révocation du directeur général, le règlement des services médicaux et le statut du personnel doivent être approuvés
+par le Conseil d’Etat.(42)
+Art. 6 (42) Organes
+Les organes des établissements sont définis par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, et comportent un bureau du conseil d’administration.
+Art. 7 (42) Attributions du conseil d’administration
+En plus des attributions générales confiées par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, le conseil d’administration a les compétences suivantes :
+a) il désigne les membres de son bureau, les membres du comité de direction et le directeur médical;
 b) il désigne ses représentants aux comités de gestion prévus à l’article 21A;
 c) il veille à l’organisation adéquate des départements médicaux et des services d’appui;
-d) il détermine les attributions du comité de direction et des cadres supérieurs;
-e) il approuve la politique des soins des établissements; (41)
-f) il adopte chaque année :
-1° le budget d’exploitation et le budget d’investissement,
-2° les états financiers qui seront approuvés par le Grand Conseil conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand
-Conseil de la République et canton de Genève, du 13 septembre 1985,(38)
-3° le rapport de gestion qui sera approuvé par le Grand Conseil conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand
-Conseil de la République et canton de Genève, du 13 septembre 1985;(38)
-g) il désigne l’organe de révision et se prononce sur son rapport annuel;
-h) il négocie et adopte les conventions avec les caisses-maladie, ainsi que les autres tarifs; (41)
-i) il arrête les programmes de travaux de sa compétence et contrôle l’emploi des sommes prévues pour leur exécution;
-j) il décide des opérations d’acquisition et d’aliénation d’actions, parts sociales, participation ou obligations;
-k) il établit le statut du personnel après concertation avec les organisations représentatives du personnel;
-l) il nomme et révoque les fonctionnaires des établissements; (41)
-m) il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement des établissements; (41)
-n) d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée par l’article 2, ordonne toutes études et tous actes que requièrent la
-bonne administration des établissements et le développement de leur activité.(41)
-Art. 7A (19) Séances
-1 Le conseil d’administration se réunit aussi souvent que l’exige l’intérêt des établissements. (41)
-2 Il est convoqué par le président ou, à défaut, par le vice-président.
-3 Il est aussi convoqué si 4 administrateurs au moins ou le Conseil d’Etat le demandent.
-4 La présence de la majorité des administrateurs est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d’administration peut alors
-délibérer valablement, quel que soit le nombre des administrateurs présents.
-5 Les décisions sont prises à la majorité des membres présents, le président ne prenant pas part au vote. En cas d’égalité, le président départage.
-6 Les délibérations du conseil d’administration sont constatées par des procès-verbaux, avec mention des membres présents.
-Art. 8 (41) Direction générale
-1 La direction générale des établissements exécute les décisions du conseil d’administration. Elle reçoit ses instructions du président du conseil d’administration.
-2 Un règlement interne établit les compétences de la direction générale.
+d) il approuve la politique des soins des établissements;
+e) il établit le statut du personnel après concertation avec les organisations représentatives du personnel, et le règlement des services médicaux;
+f) il nomme et révoque les fonctionnaires des établissements;
+g) d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée, ordonne toutes études et tous actes que requièrent la bonne
+administration des établissements et le développement de son activité;
+h) il négocie et adopte les conventions avec les caisses-maladie, ainsi que les autres tarifs;
+i) il décide des opérations d’acquisition et d’aliénation d’actions, parts sociales, participations ou obligations;
+j) il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement des établissements.
+[Art. 7A, 8] (42)
 Art. 9 (25) Secret de fonction
 1 Le conseil d’administration, le directeur général et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus,
 au secret professionnel institué par l’article 321 du code pénal.(41)
 2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux
 documents et la protection des données personnelles(35), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les
+
 limites nécessaires à l’administration des soins et à leur facturation.
 4 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance
@@ -183,9 +144,10 @@ Ressources
 2 Les ressources des établissements se composent :
 a) du produit de la facturation des frais relatifs aux services dispensés;
 b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
-c) des revenus du patrimoine;
-d) d’une indemnité de fonctionnement et d’une indemnité d’investissement déterminées par les contrats de prestations et octroyées par le Grand Conseil dans le cadre du vote du
-budget annuel.(37)
+c) des sommes versées pour la mise en œuvre de programmes de santé publique par le département chargé de la santé; (42)
+d) des revenus du patrimoine; (42)
+e) d’une indemnité de fonctionnement et d’une indemnité d’investissement déterminées par les contrats de prestations et octroyées par le Grand Conseil dans le cadre du vote du
+budget annuel.(42)
 
 Chapitre V Facturation et contentieux
 Art. 13 Modalités
@@ -209,6 +171,7 @@ Chapitre VIII(30)
 
 Titre II Dispositions spéciales
 Chapitre I(41)
+
 Art. 18(19) But
 Les établissements reçoivent : (41)
 a) les personnes malades;
@@ -220,30 +183,18 @@ f) les personnes en fin de vie en raison de pathologies diverses;
 g) les personnes devant bénéficier de traitements ou de soins à caractère non intensif, pour des hospitalisations intermédiaires ou de longue durée, à caractère médico-social,
 ainsi que pour des soins de réadaptation.(41)
 Art. 19(19) Organisation
-1 Les soins hospitaliers et les soins ambulatoires sont organisés conformément au règlement adopté par le conseil d’administration et approuvé par le Conseil d’Etat.
+1 Les soins hospitaliers et les soins ambulatoires sont organisés conformément au règlement adopté par le conseil d’administration. (42)
 2 Les établissements sont organisés en services médicaux, regroupés en départements, et en services d’appui. Les départements médicaux correspondent, dans la règle, aux
 départements de la section clinique de la faculté de médecine. Ils sont énumérés dans le règlement mentionné à l’alinéa 1.(41)
 Art. 20(14) Composition
-1 Le conseil d’administration prévu à l’article 6 de la présente loi est composé des membres suivants : (41)
-a) le conseiller d’Etat chargé du département; (41)
-b) 1 membre par parti politique représenté au Grand Conseil, désigné par celui-ci;
-c) 6 membres désignés par le Conseil d’Etat;
-d) 2 membres désignés par le Conseil d’Etat, sur proposition :
+Le conseil d’administration prévu à l’article 6 de la présente loi est composé des membres suivants : (41)
+a) 1 membre par parti politique représenté au Grand Conseil, désigné par celui-ci; (42)
+b) 6 membres désignés par le Conseil d’Etat; (42)
+c) 2 membres désignés par le Conseil d’Etat, sur proposition :
 1° du département chargé de la santé du canton de Vaud,
-2° des présidents des Conseils départementaux des départements français limitrophes; (41)
-e) le président de l’Association des médecins du canton de Genève;
-f) (39)
-g) 3 membres élus par le personnel. (19)
-2 Le Conseil d’Etat désigne le président du conseil d’administration; il le choisit pour la durée de 5 ans parmi les membres de ce conseil. Il peut le reconduire deux fois. Un conseiller
-d’Etat ne peut occuper ce poste.(41)
-3 Les administrateurs visés à l’alinéa 1, lettres a, b et c, doivent être de nationalité suisse. (28)
-4 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant droit de vote, conformément à
-l’alinéa 5.(28)
-5 Ils sont élus au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l’exception de la disposition
-concernant le cumul.(28)
-6 Ont le droit de vote pour élire ces 3 administrateurs les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur
-période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction.(28)
-7 Les délégués du personnel et les médecins-chefs de services perdent leur qualité d’administrateur s’ils cessent leur activité dans les services de l’hôpital. (28)
+2° des présidents des Conseils départementaux des départements français limitrophes; (42)
+d) le président de l’Association des médecins du canton de Genève; (42)
+e) 3 membres élus par le personnel. (42)
 Art. 20A(19) Comité de direction
 1 Les établissements sont dirigés par un comité de direction, de 9 membres au maximum, comprenant les membres de la direction générale, de la direction médicale, de la direction des
 soins et le doyen de la faculté de médecine.(41)
@@ -251,7 +202,6 @@ soins et le doyen de la faculté de médecine.(41)
 3 Après consultation du collège des professeurs-chefs de services, le directeur médical est choisi parmi les professeurs ordinaires chefs de services.
 4 Les membres du comité de direction assistent avec voix consultative aux séances du conseil d’administration.
 Art. 21(19) Responsabilité médicale
-
 La responsabilité des questions médicales incombe, sous l’autorité du directeur médical, aux médecins chefs de services.
 Art. 21A(19) Chefs des départements médicaux
 1 Les départements médicaux sont dirigés par des professeurs ordinaires de la faculté de médecine, nommés par le conseil d’administration. Dans la règle, les chefs des départements
@@ -297,6 +247,7 @@ Art. 41(41) Dispositions transitoires du 21 avril 2016
 Gestion des biens des cliniques de Joli-Mont et de Montana, établissement dissout
 
 1 La gestion des biens propres mobiliers et immobiliers des cliniques de Joli‑Mont et de Montana, établissement dissout sans liquidation par reprise des biens par les Hôpitaux
+
 universitaires de Genève, est confiée auxdits Hôpitaux universitaires de Genève, dès le 1er juillet 2016.
 2 Les Hôpitaux universitaires de Genève reprennent les actifs et les passifs, ainsi que les charges et les revenus des cliniques à la valeur pour lesquels ils figurent dans les états
 financiers audités arrêtés à la date de reprise. Ce transfert de patrimoine porte également sur l’ensemble des droits et obligations contractés par les cliniques de Joli-Mont et de
@@ -389,6 +340,9 @@ a. : chap. VIII, 17A-17E
 n.t. : 1, 2A/1, 2A/2, 2A/4, 5/1, 6 (note), 6/1, 6/2, 6/4, 6/5, 7/1, 7/2 phr. 1, 7/2a, 7/2e, 7/2h, 7/2l, 7/2m, 7/2n, 7A/1, 8, 9/1, 9/5, 9/9, 10, 10A, 11/2, 11A/1, 11A/2, 11B/1, 11B/2,
 12/1 phr. 1, 17, 18 phr. 1, 19/2, 20/1 phr. 1, 20/1a, 20/1d, 20/2, 20A/1, 21B;
 a. : 2A/5, 15, chap. I du titre II, chap. V du titre II, 33, 34, 35, 35A
+42. n. : (d. : 12/2c-d >> 12/2d-e) 12/2c;
+n.t. : 5/2, 6, 7, 19/1;
+a. : 5/2, 5/3, 5/5 ( d. : 5/4 >> 5/2), 7A, 8, 20/1a ( d. : 20/1b-g >> 20/1a-e), 20/2, 20/3, 20/4, 20/5, 20/6, 20/7
 
 17.12.1981 01.02.1983
 21.01.1982 13.03.1982
@@ -438,3 +392,5 @@ a. : 2A/5, 15, chap. I du titre II, chap. V du titre II, 33, 34, 35, 35A
 28.08.2014 01.11.2014
 15.11.2014 15.11.2014
 21.04.2016 01.07.2016
+
+22.09.2017 01.05.2018
