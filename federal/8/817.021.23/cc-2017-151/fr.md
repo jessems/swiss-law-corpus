@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d'origine végétale ou animale (OPOVA)"
 short: "OPOVA"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-151-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-151-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les limites maximales applicables aux résidus
 de pesticides présents dans ou sur les produits d’origine
 végétale ou animale
 (OPOVA)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4, let. e, et 95, al. 3, de l’ordonnance du 16 décembre 2016 sur les
@@ -392,6 +392,13 @@ Disposition transitoire
 Les substances actives qui ont été autorisées par l’Office fédéral de l’agriculture
 conformément à l’OPPh14 et pour lesquelles des limites maximales de résidus ont
 été fixées peuvent encore être décelées jusqu’au 30 avril 2019 dans ou sur des denrées alimentaires dans le respect des limites maximales définies selon l’ancien droit.
+Art. 13a15
+
+Disposition transitoire de la modification du 12 mars 2018
+
+Les denrées alimentaires non conformes à la modification du 12 mars 2018 de la
+présente ordonnance peuvent être importées et fabriquées selon l’ancien droit
+jusqu’au 30 avril 2019. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
 Art. 14
 
 Entrée en vigueur
@@ -400,12 +407,15 @@ La présente ordonnance entre en vigueur le 1er mai 2017.
 
 13
 14
+15
 
 6
 
 [RO 1995 2893, 2002 955, 2005 5749, 2008 793 4475 6027, 2009 4741, 2011 1985,
 2012 2147, 2013 4715, 2014 3289, 2015 3219]
 RS 916.161
+Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1281).
 
 817.021.23
 
@@ -422,7 +432,7 @@ maximales de résidus s’appliquent
 Remarque explicative
 
 La liste des produits d’origine végétale ou animale selon l’annexe I, parties A et
-partie B, du règlement (CE) no 396/200515 s’applique. Les produits non répertoriés
+partie B, du règlement (CE) no 396/200516 s’applique. Les produits non répertoriés
 dans cette liste sont mentionnés dans le tableau de la présente annexe.
 
 2
@@ -480,7 +490,7 @@ légumes secs
 fruits secs
 vin
 
-15
+16
 
 Règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005
 concernant les limites maximales applicables aux résidus de pesticides présents dans ou
@@ -494,8 +504,8 @@ dernier lieu par le règlement (UE) 2016/1016.
 
 Denrées alimentaires et objets usuels
 
-Annexe 2
-(art. 3, al. 3, 5 ainsi que 8, al. 1, let. a, et 3, let. c)
+Annexe 217
+(art. 3, al. 3, 5 et 8, al. 1, let. a, et 3, let. c)
 
 Limites maximales autorisées pour les résidus de pesticides
 1
@@ -511,7 +521,7 @@ mention contraire.
 1.2
 
 Si aucune limite maximale de résidus n’est mentionnée à la colonne 5, celle
-fixée par le règlement (CE) no 396/200516 pour cette combinaison substance
+fixée par le règlement (CE) no 396/200518 pour cette combinaison substance
 active – denrée alimentaire s’applique. Les règlements modifiant le règlement (CE) no 396/2005 qui sont déterminants pour la combinaison substance
 active-denrée alimentaire et dans lesquels les modifications des limites
 maximales de résidus applicables pour la substance active ont été introduites, sont indiqués en tant qu’aide dans la colonne 6. Dans ces cas, ce sont
@@ -538,32 +548,16 @@ Tableau
 
 2
 
-Substance active
-
-Lipo- Code UE
-soluble
-
-F
-1,1-Dichloro-2,2bis(4-éthylphényl)
-éthane (éthylane,
-perthane)
-2,4-D (somme de
-2,4-D, de ses sels,
-de ses esters et de ses
-composés conjugués,
-exprimée en 2,4-D)
-
-16
-
-8
-
-3
-
 4
 
 5
 
 6
+
+Substance active
+
+Lipo- Code UE
+soluble
 
 Denrées alimentaires
 
@@ -573,20 +567,28 @@ mg/kg
 
 Remarques
 
+1,1-Dichloro-2,2bis(4-éthylphényl)
+éthane (éthylane,
+perthane)
+
+F
+
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+
+17
+18
+
+8
+
+3
 
 annexe du règlement
 (CE) no 149/2008
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-annexe du règlement
-(UE) no 1317/2013
-
+Mise à jour selon le ch. II de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1281).
 Cf. note relative à l’art. 3, al. 2, let. k.
 
 817.021.23
@@ -603,6 +605,11 @@ Substance active
 Lipo- Code UE
 soluble
 
+2,4-D (somme de
+2,4-D, de ses sels,
+de ses esters et de ses
+composés conjugués,
+exprimée en 2,4-D)
 2,4-DB (somme de
 2,4-DB, ses sels, ses
 esters et ses conjugués, exprimé en
@@ -661,14 +668,6 @@ F
 F
 F
 
-"
-
-F
-
-"
-
-F
-
 3
 
 4
@@ -684,6 +683,13 @@ tolérance
 mg/kg
 
 Remarques
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(UE) no 1317/2013
 
 toutes les denrées
 alimentaires selon le
@@ -725,6 +731,9 @@ non comestible
 fines herbes
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
+0270030 céleri en branches
+0280000 champignons,
+mousses et lichens
 
 0.01
 0.03
@@ -748,20 +757,12 @@ annexe du règlement
 
 0.01
 
-0270030 céleri en branches
-0.05
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-
 (*) sauf céleri en
 branches
+
+0.05
 annexe du règlement
 (UE) no 508/2011
-"
-"
 
 9
 
@@ -782,6 +783,12 @@ soluble
 
 "
 
+F
+
+"
+"
+
+F
 F
 
 "
@@ -815,6 +822,9 @@ Remarques
 
 Acetamiprid
 
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
 0500000 céréales
@@ -845,60 +855,46 @@ décret de la colonne 6
 "
 "
 
-0140000
-0150000
-0160000
-0211000
-0212000
-
-"
-
-0213000
-
-"
-"
-"
-"
-
-0220000
-0220010
-0220020
-0230000
-
-"
-"
-"
-
-0240000 brassicacées
-0251000 laitues et salades
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
+0140000 fruits à noyau
+0150000 baies et petits fruits
+0160000 fruits divers
+0211000 pommes de terre
+0.05
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumes-racines
+et légumes-tubercules
+à l’exception des
+betteraves sucrières
+0220000 légumes-bulbes
+0.01
+0220010 ail
+0.02
+0220020 oignons
+0.05
+0230000 légumes-fruits
 
 Acéquinocyl
 
+"
+
+"
+"
+"
+"
 "
 "
 "
 
 10
 
-fruits à noyau
-baies et petits fruits
-fruits divers
-pommes de terre
-légumes-racines et
-légumes-tubercules
-tropicaux
-autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-légumes-bulbes
-ail
-oignons
-légumes-fruits
+0240000 brassicacées
+0241000 choux (développement de l’inflorescence)
+0242010 choux de Bruxelles
 
+"
+"
 "
 "
 "
@@ -913,6 +909,10 @@ annexe du règlement
 0.06
 0.07
 
+0.01
+0.4
+0.05
+
 annexe du règlement
 (UE) no 87/2014
 sauf noix communes
@@ -921,27 +921,15 @@ annexe du règlement
 "
 "
 "
-
-0.05
 annexe du règlement
 (UE) no 87/2014
 "
-
-0.01
-0.02
-0.05
 
 (*) autres
 
 annexe du règlement
 (UE) no 87/2014
-"
-5
-annexe du règlement
-(UE) no 87/2014
-"
-"
-"
+(*) autres
 
 817.021.23
 
@@ -957,6 +945,13 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -977,7 +972,6 @@ Acétochlore
 Acibenzolar-Sméthyl (somme
 d’acybenzolar-Sméthyl et de acybenzolar (acide), exprimée en acybenzolarS-méthyl)
 "
-"
 
 3
 
@@ -995,6 +989,17 @@ mg/kg
 
 Remarques
 
+0242020 chou pomme
+0.7
+0243000 choux feuilles
+0.6
+0251000 laitues et salades
+5
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
 0256000 fines herbes et fleurs
 comestibles
 0260000 légumineuses potagères (fraîches)
@@ -1006,10 +1011,10 @@ comestibles
 0.6
 0270060 poireaux
 0.1
-0280000 champignons,
-mousses et lichens
+0280000 champignons, mousses
+et lichens
 0290000 algues et organismes
-procaryotes
+procharyotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
@@ -1028,28 +1033,12 @@ décret de la colonne 6
 0110000 agrumes
 
 0120000 fruits à coque
-0130000 fruits à pépins
-pommes
-poires
-coings
-fruits à noyau
 
+annexe du règlement
+(UE) no 87/2014
 "
 "
 "
-"
-
-0130010
-0130020
-0130030
-0140000
-
-"
-
-0150000 baies et petits fruits
-
-0.01
-
 "
 "
 (*) autres
@@ -1071,16 +1060,6 @@ annexe du règlement
 (UE) no 703/2014
 
 "
-sauf pommes, poires,
-coings; acide libre
-inclus
-
-0.1
-0.1
-0.02
-annexe du règlement
-(UE) no 703/2014
-"
 
 11
 
@@ -1097,6 +1076,180 @@ Substance active
 Lipo- Code UE
 soluble
 
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+sauf pommes, poires,
+coings; acide libre
+inclus
+
+"
+
+0130000 fruits à pépins
+
+0.01
+
+"
+"
+"
+"
+
+0130010 pommes
+0130020 poires
+0130030 coings
+0140000 fruits à noyau
+
+0.1
+0.1
+0.02
+
+"
+"
+
+0150000 baies et petits fruits
+0161000 fruits divers à peau
+comestible
+0162000 petits fruits avec
+peau non comestible
+et de petite taille
+0162010 kiwis
+0163000 autres fruits à peau
+non comestible et
+de grande taille
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+0213080 radis
+0220000 légumes-bulbes
+
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+
+annexe du règlement
+(UE) no 703/2014
+"
+"
+0.01
+0.4
+annexe du règlement
+(UE) no 703/2014
+"
+"
+0.01
+
+annexe du règlement
+(UE) no 703/2014
+"
+"
+
+"
+"
+"
+"
+
+0239000 autres légumes-fruits
+0240000 brassicacées
+0251000 laitues et salades
+0.3
+
+"
+
+0251080 jeunes pousses
+(notamment des
+espèces de Brassica)
+
+12
+
+sauf radis; acide libre
+inclus
+
+0.02
+
+0231000 solanacées
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+
+"
+
+(*) sauf kiwis
+
+0.08
+
+0.5
+
+annexe du règlement
+(UE) no 703/2014
+"
+"
+sauf jeunes pousses
+(notamment des
+espèces de Brassica)
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Acibenzolar-Sméthyl (somme
+d’acybenzolar-Sméthyl et de acybenzolar (acide), exprimée en acybenzolarS-méthyl)
+"
+"
+"
 "
 "
 "
@@ -1117,62 +1270,19 @@ mg/kg
 
 Remarques
 
-"
-"
-
-0160000 fruits divers
-0211000 pommes de terre
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0213000 autres légumes0.01
-racines et légumestubercules à l’exception des betteraves
-sucrières
-0213080 radis
-0.02
-0220000 légumes-bulbes
-
-"
-"
-"
-
-0230000 légumes-fruits
-0240000 brassicacées
-0251000 laitues et salades
-
-"
-
-0251080 jeunes pousses
-0.5
-(notamment des
-espèces de Brassica)
 0252000 épinards et feuilles
-0.01
 similaires
-0.5
 0252010 épinards
 0253000 feuilles de vigne
 
-"
+0.01
+0.5
 
+annexe du règlement
+(UE) no 703/2014
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-12
 
 0254000 cresson d’eau
 0255000 endives (chicons)
@@ -1180,10 +1290,10 @@ similaires
 comestibles
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
+0280000 champignons, mousses
+et lichens
 0290000 algues et organismes
-procaryotes
+procharyotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
@@ -1192,15 +1302,179 @@ oléagineux
 et cacao
 0700000 houblon
 0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0110000 agrumes
 
+0120000 fruits à coque
+0130000 fruits à pépins
+0130010 pommes
+0130020 poires
+0130030 coings
+0140000 fruits à noyau
+
+(*) sauf épinards; acide
+libre inclus
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 703/2014
+
+0.01
+
+"
+sauf pommes, poires,
+coings; acide libre
+inclus
+
+0.1
+0.1
+0.02
+annexe du règlement
+(UE) no 703/2014
+
+13
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0150000 baies et petits fruits
+0161000 fruits divers à peau
+comestible
+0162000 petits fruits avec
+peau non comestible
+et de petite taille
+0162010 kiwis
+0163000 autres fruits à peau
+non comestible et
+de grande taille
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+0213080 radis
+0220000 légumes-bulbes
+
+"
+"
+0.01
+0.4
+annexe du règlement
+(UE) no 703/2014
+"
+"
+0.01
+
+annexe du règlement
+(UE) no 703/2014
+"
+"
+
+"
+"
+"
+"
+
+0239000 autres légumes-fruits
+0240000 brassicacées
+0251000 laitues et salades
 0.3
 
 "
+
 "
 "
+
+0251080 jeunes pousses
+(notamment des
+espèces de Brassica)
+0252000 épinards et feuilles
+similaires
+0252010 épinards
+0253000 feuilles de vigne
+
+"
+"
+
+0254000 cresson d’eau
+0255000 endives (chicons)
+
+"
+
+14
+
 sauf radis; acide libre
 inclus
 
+0.02
+
+0231000 solanacées
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+
+"
+
+(*) sauf kiwis
+
+0.08
 annexe du règlement
 (UE) no 703/2014
 "
@@ -1209,21 +1483,15 @@ sauf jeunes pousses
 (notamment des
 espèces de Brassica)
 
+0.5
+0.01
+
 (*) sauf épinards; acide
 libre inclus
+
+0.5
 annexe du règlement
 (UE) no 703/2014
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 "
 "
 
@@ -1242,18 +1510,21 @@ Lipo- Code UE
 soluble
 
 "
-"
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Acide gibbérellique
 Acide naphthylacétique, 1Acide phosphonique
 "
-
-Amidosulfuron
-Aminopyralide
-Amisulbrom
-Amitraze (y compris
-les métabolites contenant la fraction de
-2,4-diméthylaniline
-exprimée en amitraze)
 
 5
 
@@ -1267,6 +1538,17 @@ mg/kg
 
 Remarques
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 annexe du règlement
@@ -1283,10 +1565,25 @@ de l’aldicarbe de son
 sulfoxide et de sa
 sulfone, exprimée
 en aldicarbe)
-Amétoctradin
 
 4
 
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons, mousses
+et lichens
+0290000 algues et organismes
+procharyotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
 0900000 plantes sucrières
 1000000 produits d’origine
 animale – animaux
@@ -1298,7 +1595,7 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
-Acide gibbérellique
+"
 
 Acrinathrine
 "
@@ -1326,307 +1623,11 @@ alimentaires selon le
 décret de la colonne 6
 0900010 betteraves sucrières 0.02
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
 annexe du règlement
 (CE) no 149/2008
 
 annexe du règlement
 (UE) no 899/2012
-
-annexe du règlement
-(UE) no 491/2014
-annexe du règlement
-(UE) no 270/2012
-annexe du règlement
-(UE) no 36/2014
-annexe du règlement
-(UE) no 897/2012
-annexe du règlement
-(CE) no 149/2008
-
-13
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-Amitrole
-Anilazine
-Aramite
-
-F
-
-Asulam
-Atrazine
-
-F
-
-Azadirachtine
-Azimsulfuron
-Azinphos-éthyl
-
-F
-
-Azinphos-méthyl
-
-F
-
-Azocyclotin et
-Cyhexatin (somme
-de l’azocyclotin et
-du cyhexatin calculé
-comme cyhexatin)
-Azoxystrobine
-Barbane
-
-14
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-F
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 899/2012
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 839/2008
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 289/2014
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 839/2008 (modification de l’annexe
-IIIB)
-annexe du règlement
-(UE) no 899/2012
-
-annexe du règlement
-(UE) no 491/2014
-annexe du règlement
-(CE) no 149/2008
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-Beflubutamid
-
-Benfuracarbe
-Bénomyl
-Bentazone (Somme
-de la bentazone,
-de ses sels, de la
-6-hydroxybentazone
-(libre ou conjuguée)
-et de la 8-hydroxybentazone (libre ou
-conjuguée), exprimée
-en bentazone)
-Benthiavalicarbisopropyl (KIF-230
-R-L) ainsi que son
-énantiomère
-(KIF-230 S-D) et ses
-diastéréomères
-(KIF-230 R-L et
-KIF-230 S-D)
-"
-"
-"
-
-"
-"
-"
-"
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Bénalaxyl
-
-Benfluraline
-
-3
-
-F
-
-annexe du règlement
-(UE) no 1317/2013
-annexe du règlement
-(UE) no 520/2011
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-annexe du règlement
-(CE) no 149/2008
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-annexe du règlement
-(UE) no 899/2012
-cf. carbendazime
-annexe du règlement
-(UE) no 270/2012
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-0100000 fruits
-
-annexe du règlement
-(CE) no 149/2008
-
-0211000 pommes de terre
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-0213020 carottes
-0220000 légumes-bulbes
-0220020 oignons
-0220030 échalotes
-
-"
-"
-0.01
-
-0.02
-0.01
-0.02
-0.02
-
-(*) sauf carottes
-
-(*) autres
 
 15
 
@@ -1643,6 +1644,305 @@ Substance active
 Lipo- Code UE
 soluble
 
+Amétoctradin
+
+Aminopyralide
+Amisulbrom
+Amitraze (y compris
+les métabolites contenant la fraction de
+2,4-diméthylaniline
+exprimée en amitraze)
+Amitrole
+Anilazine
+Anthraquinone
+F
+
+Asulam
+Atrazine
+
+Azadirachtine
+Azimsulfuron
+
+16
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+Amidosulfuron
+
+Aramite
+
+3
+
+F
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(UE) no 491/2014
+annexe du règlement
+(UE) no 270/2012
+annexe du règlement
+(UE) no 36/2014
+annexe du règlement
+(UE) no 897/2012
+annexe du règlement
+(CE) no 149/2008
+
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 899/2012
+annexe du règlement
+(CE) no 1146/2014
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 839/2008
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 149/2008 (modification de l’annexe
+IIIB)
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 289/2014
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+4
+
+5
+
+6
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+Azinphos-éthyl
+
+F
+
+Azinphos-méthyl
+
+F
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+Azocyclotin et
+Cyhexatin (somme
+de l’azocyclotin et
+du cyhexatin calculé
+comme cyhexatin)
+Azoxystrobine
+Barbane
+
+F
+
+Beflubutamid
+Bénalaxyl
+
+Benfluraline
+Benfuracarbe
+Bénomyl
+Bentazone (Somme
+de la bentazone,
+de ses sels, de la
+6-hydroxybentazone
+(libre ou conjuguée)
+et de la 8-hydroxybentazone (libre ou
+conjuguée), exprimée
+en bentazone)
+
+3
+
+F
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 839/2008 (modification de l’annexe
+IIIB)
+annexe du règlement
+(UE) no 899/2012
+
+annexe du règlement
+(UE) no 491/2014
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 1317/2013
+annexe du règlement
+(UE) no 520/2011
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 149/2008 (modification de l’annexe
+IIIB)
+annexe du règlement
+(CE) no 1146/2014
+annexe du règlement
+(UE) no 899/2012
+cf. carbendazime
+annexe du règlement
+(UE) no 270/2012
+
+17
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+Benthiavalicarbisopropyl (KIF-230
+R-L) ainsi que son
+énantiomère
+(KIF-230 S-D) et ses
+diastéréomères
+(KIF-230 R-L et
+KIF-230 S-D)
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+18
+
 3
 
 4
@@ -1659,13 +1959,31 @@ mg/kg
 
 Remarques
 
-"
+0100000 fruits
 
+annexe du règlement
+(CE) no 149/2008
+
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+0213020 carottes
+0220000 légumes-bulbes
+0220020 oignons
+0220030 échalotes
 0230000 légumes-fruits
 
 "
 "
-"
+0.01
+
+0.02
+0.01
+0.02
+0.02
 
 0240000 brassicacées
 0251000 laitues et salades
@@ -1690,23 +2008,20 @@ oléagineux
 0500000 céréales
 0600000 thé, café, infusions
 et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-0500010 orge
-0.5
-0500050 avoine
-0.5
-0500070 seigle
-0.04
-0500090 froment (blé)
-0.04
-0130000 fruits à pépins
-0.01
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 
+(*) sauf carottes
+
+(*) autres
+
+annexe du règlement
+(CE) no 149/2008
+"
+annexe du règlement
+(CE) no 149/2008
+"
+"
+annexe du règlement
+(CE) no 149/2008
 "
 "
 "
@@ -1715,10 +2030,21 @@ décret de la colonne 6
 "
 "
 "
-"
-"
-"
-"
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
 "
 "
 "
@@ -1732,6 +2058,49 @@ bifénazate-diazène,
 exprimée en bifénazate)
 Bifenox
 F
+
+3
+
+0700000
+0800000
+0900000
+0500010
+0500050
+0500070
+0500090
+0130000
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+houblon
+épices
+plantes sucrières
+orge
+0.5
+avoine
+0.5
+seigle
+0.04
+froment (blé)
+0.04
+fruits à pépins
+0.01
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
 Bifenthrine
 
 F
@@ -1743,77 +2112,6 @@ décret de la colonne 6
 
 "
 "
-
-F
-F
-
-0120000 fruits à coque
-0130000 fruits à pépins
-
-16
-
-annexe du règlement
-(CE) no 149/2008
-"
-annexe du règlement
-(CE) no 149/2008
-"
-"
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-(*)
-annexe du règlement
-(UE) no 79/2014
-
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 441/2012
-"
-"
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-4
-
-5
-
-6
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
 "
 "
 "
@@ -1823,17 +2121,16 @@ F
 F
 F
 F
+F
+F
 
+0120000
+0130000
 0140000
 0151010
 0151020
 0152000
 
-fruits à noyau
-raisin de table
-raisins de cuve
-fraises
-
 "
 
 F
@@ -1862,44 +2159,6 @@ F
 F
 F
 F
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
 F
 
 "
@@ -1923,25 +2182,28 @@ légumes-tubercules
 comestible
 0233000 cucurbitacées à peau
 non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0241000 choux (développement de
-l’inflorescence)
-0242000 choux pommés
-0243000 choux feuilles
-0244000 choux-raves
-0251000 laitues et salades
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0260010 haricots frais, non
-écossés
 
+fruits à coque
+fruits à pépins
+fruits à noyau
+raisin de table
+raisins de cuve
+fraises
+
+"
+"
+"
+
+(*)
+annexe du règlement
+(UE) no 79/2014
+
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 441/2012
+"
+"
 "
 0.2
 0.2
@@ -1966,27 +2228,8 @@ autres
 annexe du règlement
 (UE) no 441/2012
 0.1
-0.1
-0.1
-annexe du règlement
-(UE) no 441/2012
-1
-0.1
-0.1
-2
-0.1
-0.1
-0.1
-2
-0.1
-0.1
 
-sauf haricots frais,
-non écossés
-
-0.5
-
-17
+19
 
 817.021.23
 
@@ -2000,6 +2243,44 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
 
 "
 "
@@ -2039,25 +2320,8 @@ Biphényle
 "
 "
 "
-"
-Bitertanol
 
-F
-
-Bixafène
-Boscalid
-"
-"
-"
-"
-"
-"
-"
-"
-
-18
-
-F
+20
 
 3
 
@@ -2075,6 +2339,35 @@ mg/kg
 
 Remarques
 
+0234000 maïs doux
+0.1
+0239000 autres légumes-fruits 0.1
+0241000 choux (développement de
+l’inflorescence)
+1
+0242000 choux pommés
+0243000 choux feuilles
+0.1
+0244000 choux-raves
+0.1
+0251000 laitues et salades
+2
+0252000 épinards et feuilles
+0.1
+similaires
+0253000 feuilles de vigne
+0.1
+0254000 cresson d’eau
+0.1
+0255000 endives (chicons)
+2
+0256000 fines herbes et fleurs 0.1
+comestibles
+0260000 légumineuses pota- 0.1
+gères (fraîches)
+0260010 haricots frais, non
+0.5
+écossés
 0270000 légumes à tiges
 0.1
 0280000 champignons,
@@ -2103,6 +2396,88 @@ comestibles
 0.5
 0810090 noix muscade
 1
+
+annexe du règlement
+(UE) no 441/2012
+
+sauf haricots frais,
+non écossés
+
+annexe du règlement
+(UE) no 441/2012
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+Bitertanol
+
+F
+
+Bixafène
+Boscalid
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Bromophos-éthyl
+
+F
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 0870010 macis
 1
 toutes les denrées
@@ -2121,19 +2496,36 @@ légumes-tubercules
 fines herbes
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
+0.5
 0270010 asperges
-
-annexe du règlement
-(UE) no 441/2012
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
+0.05
+0270030 céleri en branches
+30
+0270040 fenouil
+30
+0270050 artichauts
+4
+0270060 poireaux
+5
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
 annexe du règlement
 (UE) no 1138/2013
@@ -2147,149 +2539,7 @@ annexe du règlement
 "
 "
 "
-
-0.5
-0.05
-
 autres
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-"
-"
-"
-"
-"
-
-0270030
-0270040
-0270050
-0270060
-0280000
-
-"
-
-0290000
-
-"
-"
-
-0300000
-0400000
-
-"
-"
-
-0500000
-0600000
-
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-1000000
-
-Bromophos-éthyl
-Bromopropylate
-Bromoxynil et ses
-sels, exprimés en
-bromoxynil
-Bromuconazole
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-céleri en branches
-30
-fenouil
-30
-artichauts
-4
-poireaux
-5
-champignons,
-mousses et lichens
-algues et organismes
-procaryotes
-légumineuses séchées
-graines et fruits
-oléagineux
-céréales
-thé, café, infusions
-et cacao
-houblon
-épices
-plantes sucrières
-produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-fruits
-10
-agrumes
-
-Bromure ionique
-"
-
-0100000
-0110000
-
-"
-"
-"
-"
-
-0120000 fruits à coque
-0152000 fraises
-fruits secs
-0200000 légumes
-
-"
-"
-
-légumes secs
-100
-0300000 légumineuses séchées
 
 annexe du règlement
 (UE) no 441/2012
@@ -2304,26 +2554,8 @@ annexe du règlement
 "
 annexe du règlement
 (CE) no 149/2008
-annexe du règlement
-(UE) no 310/2011
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-autres, frais
-annexe du règlement
-(CE) no 839/2008
-"
 
-20
-50
-annexe du règlement
-(CE) no 839/2008
-sauf bolets séchés
-annexe du règlement
-(CE) no 839/2008
-
-19
+21
 
 817.021.23
 
@@ -2338,7 +2570,7 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
+Bromopropylate
 
 3
 
@@ -2355,6 +2587,41 @@ tolérance
 mg/kg
 
 Remarques
+
+Bromure ionique
+"
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0100000 fruits
+10
+0110000 agrumes
+
+"
+"
+"
+"
+
+0120000 fruits à coque
+0152000 fraises
+fruits secs
+0200000 légumes
+
+"
+"
+
+100
+légumes secs
+0300000 légumineuses séchées
+
+"
 
 "
 "
@@ -2396,19 +2663,97 @@ et cacao
 "
 "
 "
-"
 
 0150000
 0160000
 0200000
 0300000
-0400000
+
+Bromoxynil et ses
+sels, exprimés en
+bromoxynil
+Bromuconazole
 
 "
 "
 
-0500000
-0600000
+22
+
+baies et petits fruits
+fruits divers
+légumes
+légumineuses séchées
+
+annexe du règlement
+(UE) no 310/2011
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+autres, frais
+annexe du règlement
+(CE) no 839/2008
+"
+
+20
+50
+annexe du règlement
+(CE) no 839/2008
+sauf bolets séchés
+annexe du règlement
+(CE) no 839/2008
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+"
+autres; ethyrimol
+inclus, calculé en
+bupirimate
+ethyrimol inclus,
+calculé en bupirimate
+annexe du règlement
+(CE) no 149/2008
+"
+"
+"
+"
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
 
 "
 "
@@ -2417,10 +2762,15 @@ Buprofézine
 
 F
 
-0700000
-0800000
-0900000
-0110000
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+0110000 agrumes
 
 "
 "
@@ -2446,93 +2796,6 @@ F
 "
 
 F
-
-"
-"
-
-20
-
-"
-"
-"
-
-baies et petits fruits
-fruits divers
-légumes
-légumineuses séchées
-graines et fruits
-oléagineux
-céréales
-thé, café, infusions
-et cacao
-houblon
-épices
-plantes sucrières
-agrumes
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisins de table et
-raisins de cuve
-vin
-0152000 fraises
-0153000 fruits de ronces
-(espèces de Rubus)
-
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-"
-autres; ethyrimol
-inclus, calculé en
-bupirimate
-ethyrimol inclus,
-calculé en bupirimate
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 520/2011
-"
-"
-"
-"
-
-0.05
-
-0.05
-
-annexe du règlement
-(UE) no 520/2011
-autres
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
 
 "
 "
@@ -2567,20 +2830,37 @@ F
 F
 F
 
-4
+"
+"
 
-5
+Butylate
+"
 
-6
+fruits à coque
+fruits à pépins
+fruits à noyau
+raisins de table et
+raisins de cuve
+vin
+0152000 fraises
 
-Denrées alimentaires
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 520/2011
+"
+"
+"
+"
+0.05
 
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
+0153000 fruits de ronces
+0.05
+(espèces de Rubus)
 0153010 mûres
 0.1
 0153030 framboises
@@ -2605,14 +2885,65 @@ décret de la colonne 6
 0.05
 0800000 épices
 0.05
-0500000 céréales
-0.1
 
-Butylate
+annexe du règlement
+(UE) no 520/2011
+autres
+
+annexe du règlement
+(UE) no 520/2011
 "
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 87/2014
+
+23
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 Camphéchlore
 
 F
+
+0500000 céréales
+
+0.1
+
+camphène chloré
+contenant 67 à 69 %
+de chlore
 
 "
 "
@@ -2658,28 +2989,58 @@ F
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
-0120000 fruits à coque
-0130000 fruits à pépins
-0140010 abricots
+24
 
-annexe du règlement
-(UE) no 520/2011
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 87/2014
+3
 
-camphène chloré
-contenant 67 à 69 %
-de chlore
+0120000
+0130000
+0140010
+0140020
+0140030
+0140040
+0140990
+
+fruits à coque
+fruits à pépins
+abricots
+cerises
+pêches
+prunes
+autres «fruits à
+noyau»
+0151000 raisins de table et
+raisins de cuve
+0152000 fraises
+
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0231000 solanacées
+0231010 tomates
+0231020 poivrons
+0231030 aubergines
 
 sauf viande de
 volaille; exprimé sur
@@ -2687,9 +3048,10 @@ la matière grasse;
 somme des composés
 des trois indicateurs
 Parlar nos 26, 50 et 62
-(*) exprimé sur la matière grasse; somme
-des composés des
-trois indicateurs
+(*) exprimé sur la
+matière grasse;
+somme des composés
+des trois indicateurs
 Parlar nos 26, 50 et 62
 
 annexe du règlement
@@ -2697,12 +3059,34 @@ annexe du règlement
 "
 "
 4
+5
+4
+7
+1
+0.03
 
-21
+seul ou avec folpet
+annexe du règlement
+(UE) no 251/2013
+"
+"
+"
+"
+
+0.02
+2
+0.1
+2
+
+"
+autres
+seul ou avec folpet
+seul ou avec folpet
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -2731,26 +3115,22 @@ soluble
 "
 "
 "
-"
-"
-"
-"
-"
-"
+Carbaryl
+Carbendazime et
+bénomyl (somme
+du bénomyl et du
+carbendazime
+exprimé en tant
+que carbendazime)
 "
 "
 "
 "
 "
 
-22
+F
 
 3
-
-0140020
-0140030
-0140040
-0140990
 
 4
 
@@ -2766,37 +3146,6 @@ mg/kg
 
 Remarques
 
-cerises
-pêches
-prunes
-autres «fruits à
-noyau»
-0151000 raisins de table et
-raisins de cuve
-0152000 fraises
-
-5
-4
-7
-1
-0.03
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0231000 solanacées
-0.02
-0231010 tomates
-2
-0231020 poivrons
-0.1
-2
-0231030 aubergines
 0232000 cucurbitacées à peau
 comestible
 0233000 cucurbitacées à peau
@@ -2818,102 +3167,10 @@ oléagineux
 0500000 céréales
 0600000 thé, café, infusions
 et cacao
-
-seul ou avec folpet
-annexe du règlement
-(UE) no 251/2013
-"
-"
-"
-"
-"
-autres
-seul ou avec folpet
-seul ou avec folpet
-annexe du règlement
-(UE) no 251/2013
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-"
-"
-"
-Carbaryl
-Carbendazime et
-bénomyl (somme
-du bénomyl et du
-carbendazime
-exprimé en tant
-que carbendazime)
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0700000
-0800000
-0900000
-1000000
-F
-
-houblon
-épices
-plantes sucrières
-produits d’origine
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
 animale – animaux
 terrestres
 toutes les denrées
@@ -2926,34 +3183,28 @@ décret de la colonne 6
 0130010
 0130020
 0130050
-0140010
-0140020
-0140030
-0140040
-0140990
 
 fruits à coque
 fruits à pépins
 pommes
 poires
 nèfles du japon
-abricots
-cerises
-pêches
-prunes
-autres «fruits à
-noyau»
-0151000 raisins de table et
-raisins de cuve
-0152000 fraises
 
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0161000 fruits divers à peau
-comestible
-
+annexe du règlement
+(UE) no 251/2013
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -2965,11 +3216,6 @@ annexe du règlement
 0.2
 0.2
 2
-0.2
-0.5
-0.2
-0.5
-0.1
 
 annexe du règlement
 (UE) no 559/2011
@@ -2981,19 +3227,7 @@ IIIB)
 "
 autres
 
-0.5
-annexe du règlement
-(UE) no 559/2011
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-"
-"
-"
-
-23
+25
 
 817.021.23
 
@@ -3013,6 +3247,25 @@ soluble
 "
 "
 "
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+
+26
 
 3
 
@@ -3030,6 +3283,35 @@ mg/kg
 
 Remarques
 
+0140010
+0140020
+0140030
+0140040
+0140990
+
+abricots
+cerises
+pêches
+prunes
+autres «fruits à
+noyau»
+0151000 raisins de table et
+raisins de cuve
+0152000 fraises
+
+0.2
+0.5
+0.2
+0.5
+0.1
+0.5
+
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0161000 fruits divers à peau
+comestible
 0162000 petits fruits avec peau
 non comestible et
 de petite taille
@@ -3037,26 +3319,88 @@ de petite taille
 0163000 autres fruits à peau
 non comestible et
 de grande taille
-0.5
 0163030 mangues
-0163040 papayes
+0.5
 0.2
+0163040 papayes
 0210000 légumes-racines et
 légumes-tubercules
-
-"
-"
-"
-"
-"
-"
 
 0220000
 0231000
 0231010
 0231030
 0231040
-0232000
+
+légumes-bulbes
+solanacées
+tomates
+aubergines
+okras, camboux
+
+0.1
+0.5
+0.5
+2
+
+annexe du règlement
+(UE) no 559/2011
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 149/2008 (modification de l’annexe
+IIIB)
+"
+"
+"
+"
+sauf mangues,
+papayes
+
+annexe du règlement
+(UE) no 559/2011
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 149/2008 (modification de l’annexe
+IIIB)
+"
+autres
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+"
+
+0232000 cucurbitacées à peau
+comestible
 
 "
 
@@ -3084,27 +3428,42 @@ similaires
 "
 
 "
+"
+"
+"
 
-24
-
-légumes-bulbes
-solanacées
-tomates
-aubergines
-okras, camboux
-cucurbitacées à peau
-comestible
-
-0253000 feuilles de vigne
-
-0.1
-0.5
-0.5
-2
+0253000
+0254000
+0255000
+0256000
 
 "
-sauf mangues,
-papayes
+
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0.01
+0500010 orge
+1.5
+
+"
+"
+"
+"
+"
+"
+
+feuilles de vigne
+cresson d’eau
+endives (chicons)
+1
+fines herbes et fleurs
+comestibles
 
 annexe du règlement
 (UE) no 559/2011
@@ -3113,6 +3472,9 @@ l’annexe II) et annexe
 du règlement (CE)
 no 149/2008 (modification de l’annexe
 IIIB)
+"
+"
+"
 "
 autres
 
@@ -3125,10 +3487,6 @@ no 149/2008 (modification de l’annexe
 IIIB)
 "
 "
-"
-"
-autres
-
 annexe du règlement
 (UE) no 559/2011
 (modification de
@@ -3137,11 +3495,17 @@ du règlement (CE)
 no 149/2008 (modification de l’annexe
 IIIB)
 "
+"
+"
+"
+"
+(*) autres
+
+27
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -3168,55 +3532,30 @@ mg/kg
 
 Remarques
 
-"
-"
-"
-
-0254000 cresson d’eau
-0255000 endives (chicons)
-1
-0256000 fines herbes et fleurs
-comestibles
-
-"
-
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0.01
-0500010 orge
 1.5
-0500050 avoine
-1.5
-0500070 seigle
 0.1
-0500090 froment (blé)
 0.1
-0600000 thé, café, infusions
+
+"
+"
+"
+"
+
+0500050
+0500070
+0500090
+0600000
+
+avoine
+seigle
+froment (blé)
+thé, café, infusions
 et cacao
 
 "
 "
 "
 "
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-"
-Carbetamide
-Carboxine
 
 0700000
 0800000
@@ -3236,20 +3575,46 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
-"
-annexe du règlement
-(UE) no 559/2011
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-"
-"
-"
-"
-"
-(*) autres
+Carbetamide
+Carbofurane (somme
+du carbofurane
+(y compris le carbofurane provenant
+de carbosulfane,
+de benfuracarb
+ou de furathiocarbe)
+et du 3-hydroxycarbofurane, exprimée en carbofurane)
+Carboxine
+Carfentrazone-éthyle
+Cartap
+Carvone, dCarvone, lChlorantraniliprole
+
+F
+
+Chlorbenside
+
+F
+
+28
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0211000 pommes de terre
+5
+0211000 pommes de terre
+3
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
 annexe du règlement
 (UE) no 559/2011
@@ -3265,13 +3630,24 @@ IIIB)
 annexe du règlement
 (CE) no 149/2008
 annexe du règlement
+(UE) no 2015/399
+
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
 (CE) no 149/2008
 
-25
+annexe du règlement
+(CE) no 2017/1016
+annexe du règlement
+(CE) no 149/2008
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -3283,101 +3659,6 @@ Lipo- Code UE
 soluble
 
 3
-
-Carfentrazone-éthyle
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-Chlormequat
-
-0110000
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-pommes de terre
-5
-pommes de terre
-3
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-houblon
-0.02
-épices
-0.02
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-agrumes
-
-"
-"
-"
-"
-
-0120000
-0130000
-0130020
-0140000
-
-fruits à coque
-fruits à pépins
-poires
-fruits à noyau
-
-"
-"
-"
-
-0150000 baies et petits fruits
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0240000 brassicacées
-
-Cartap
-Carvone, dCarvone, lChlorantraniliprole
-
-0211000
-0211000
-F
-
-Chlorbenside
-
-F
 
 Chlorbufam
 
@@ -3398,29 +3679,99 @@ Chlorfenvinphos
 
 F
 
-0700000
-0800000
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+Chlormequat
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0700000 houblon
+0.02
+0800000 épices
+0.02
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110000 agrumes
+
+"
+"
+"
+"
+
+0120000
+0130000
+0130020
+0140000
+
+"
+"
+"
+
+0150000 baies et petits fruits
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0240000 brassicacées
+0250000 légumes-feuilles et
+fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+0.05
+mousses et lichens
+0280010 champignons de
+10
+culture
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
 
 Chloridazon
 
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
 
-26
+fruits à coque
+fruits à pépins
+poires
+fruits à noyau
 
 0.05
 0.2
 
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-
-annexe du règlement
-(UE) no 36/2014
-annexe du règlement
-(CE) no 149/2008
 annexe du règlement
 (CE) no 149/2008
 annexe du règlement
@@ -3444,11 +3795,21 @@ annexe du règlement
 "
 "
 "
+"
+"
+"
+sauf champignons de
+culture
+
+annexe du règlement
+(UE) no 737/2014
+"
+
+29
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -3479,23 +3840,9 @@ Remarques
 
 "
 
-0250000 légumes-feuilles et
-fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-0.05
-mousses et lichens
-0280010 champignons de
-10
-culture
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
 0500000 céréales
-0.05
 
 "
 "
@@ -3519,17 +3866,12 @@ oléagineux
 0900000
 1000000
 
-"
-"
-"
-"
-"
-"
-"
-
 Chlorobenzilate
 
 F
+
+"
+0.05
 
 orge
 2
@@ -3567,6 +3909,8 @@ Chlorothalonil
 "
 "
 
+"
+
 0.05
 0211000 pommes de terre
 0212000 légumes-racines et
@@ -3574,19 +3918,34 @@ légumes-tubercules
 tropicaux
 0213000 autres légumesracines et légumestubercules à l’exception des betteraves
 sucrières
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0.01
+
+"
+"
+
+0270030 céleri en branches
+0270060 poireaux
 
 "
 
 "
 "
 "
-sauf champignons de
-culture
+"
+"
 
-annexe du règlement
-(UE) no 737/2014
-"
-"
+30
+
+10
+10
+
 sauf avoine, blé, orge,
 seigle
 
@@ -3605,11 +3964,18 @@ annexe du règlement
 (UE) no 441/2012
 "
 
-27
+"
+"
+"
+"
+"
+(*) sauf céleri en
+branches, poireaux
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -3621,9 +3987,8 @@ Lipo- Code UE
 soluble
 
 "
-"
-"
-"
+
+4
 
 5
 
@@ -3637,30 +4002,6 @@ mg/kg
 
 Remarques
 
-légumes-bulbes
-légumes-fruits
-brassicacées
-légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-
-"
-"
-"
-"
-
-"
-"
-"
-"
-"
-0.01
-
-0270030 céleri en branches
-10
-0270060 poireaux
-10
 0280000 champignons,
 mousses et lichens
 0290000 algues et organismes
@@ -3694,23 +4035,30 @@ Chlorotoluron
 "
 "
 "
-
-28
-
-4
-
-0220000
-0230000
-0240000
-0250000
-
-"
-
 Chloroxuron
 
 3
 
 F
+
+Chlorphénapyr
+Chlorprophame
+
+F
+
+"
+"
+
+F
+F
+
+annexe du règlement
+(UE) no 441/2012
+"
+"
+"
+"
+"
 
 0200000 légumes
 0300000 légumineuses séchées
@@ -3729,17 +4077,15 @@ terrestres
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0100000 fruits
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
 
-(*) sauf céleri en
-branches, poireaux
-
-annexe du règlement
-(UE) no 441/2012
-"
-"
-"
-"
-"
 "
 "
 "
@@ -3757,11 +4103,20 @@ annexe du règlement
 "
 annexe du règlement
 (CE) no 149/2008
+annexe du règlement
+(UE) no 899/2012
+annexe du règlement
+(UE) no 79/2014
+
+30
+annexe du règlement
+(UE) no 79/2014
+
+31
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -3771,17 +4126,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-Chlorphénapyr
-Chlorprophame
-
-F
-
-"
-"
-
-F
-F
 
 "
 
@@ -3841,7 +4185,26 @@ F
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
 
+F
+F
+
+32
+
+F
+F
+F
+F
+F
+F
 F
 F
 F
@@ -3862,21 +4225,6 @@ mg/kg
 
 Remarques
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0100000 fruits
-
-annexe du règlement
-(UE) no 899/2012
-annexe du règlement
-(UE) no 79/2014
-
-30
-0211000 pommes de terre
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
 0213000 autres légumesracines et légumestubercules à l’exception des betteraves
 sucrières
 0220000 légumes-bulbes
@@ -3907,46 +4255,70 @@ terrestres
 0130000
 0130010
 0130020
+0130030
+0140000
+0140020
+0140030
+0140040
+0151010
+0151020
+0152000
 
 fruits à coque
 fruits à pépins
 pommes
 poires
+coings
+fruits à noyau
+cerises
+pêches
+prunes
+raisin de table
+raisins de cuve
+fraises
+
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 0.5
 0.01
 0.01
+0.2
+0.05
+0.2
+0.01
+0.1
+0.05
+0.5
+0.2
 
-annexe du règlement
-(UE) no 79/2014
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 annexe du règlement
 (CE) no 839/2008
 "
 autes
 
-29
+autres
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -3957,85 +4329,81 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-
-30
-
 3
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
 
 4
 
@@ -4051,41 +4419,22 @@ mg/kg
 
 Remarques
 
-0130030
-0140000
-0140020
-0140030
-0140040
-0151010
-0151020
-0152000
-0153000
+0.05
 
-coings
-fruits à noyau
-cerises
-pêches
-prunes
-raisin de table
-raisins de cuve
-fraises
-fruits de ronces
+autres
+
+0.01
+0.5
+0.05
+
+autres
+
+0153000 fruits de ronces
 (espèces de Rubus)
 0153010 mûres
 0153030 framboises
 0154000 autres petits fruits
 et baies
-
-0.2
-0.05
-0.2
-0.01
-0.1
-0.05
-0.5
-0.2
-0.05
-
 0154030 groseilles (rouges,
 blanches ou noirescassis)
 0154040 groseilles à maquereau
@@ -4111,19 +4460,15 @@ sucrières
 0220030 échalotes
 0231000 solanacées
 0231010 tomates
+0231020 poivrons
+0231030 aubergines
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
 
 0.01
-
-0.01
-0.5
-0.05
-
-autres
-
-autres
-
-autres
-
 0.01
 
 0.05
@@ -4147,17 +4492,25 @@ annexe du règlement
 0.1
 0.5
 0.01
+0.07
+0.07
 
 autres
 
 autres
 
 autres
+
+annexe du règlement
+(CE) no 839/2008
+"
+"
+
+33
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -4168,79 +4521,72 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Chlorpyrifos-méthyl F
+
+Chlorsulfuron
+Chlorthal-dimethyl
+
+34
+
 3
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
 
 4
 
@@ -4256,13 +4602,6 @@ mg/kg
 
 Remarques
 
-0231020 poivrons
-0231030 aubergines
-0232000 cucurbitacées à peau
-comestible
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
 0239000 autres légumes-fruits
 0241000 choux (développement de
 l’inflorescence)
@@ -4272,12 +4611,6 @@ l’inflorescence)
 0243010 choux de Chine
 0244000 choux-raves
 
-0.07
-0.07
-annexe du règlement
-(CE) no 839/2008
-"
-"
 "
 "
 0.05
@@ -4308,6 +4641,16 @@ et cacao
 1000000 produits d’origine
 animale – animaux
 terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
 autres
 autres
@@ -4327,12 +4670,22 @@ annexe du règlement
 "
 "
 "
-
-31
+annexe du règlement
+(CE) no 149/2008
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 839/2008 (modification de l’annexe
+IIIB)
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 899/2012
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -4343,15 +4696,12 @@ Substance active
 Lipo- Code UE
 soluble
 
-3
-
-Chlorpyrifos-méthyl F
-
-Chlorsulfuron
-Chlorthal-dimethyl
 Chlorthiamide
 "
 Chlozolinate
+
+F
+
 Cinidon-éthyl
 (somme de cinidonéthyl et de son
 isomère E)
@@ -4368,16 +4718,14 @@ calculé en séthoxydime)
 "
 "
 "
-"
-"
-"
-"
+
 "
 "
 
-32
-
-F
+"
+"
+"
+"
 
 4
 
@@ -4393,16 +4741,6 @@ mg/kg
 
 Remarques
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 0700000 houblon
 0.05
 0800000 épices
@@ -4414,17 +4752,7 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
-annexe du règlement
-(CE) no 149/2008
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 839/2008 (modification de l’annexe
-IIIB)
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 899/2012
+F
 
 annexe du règlement
 (CE) no 149/2008
@@ -4456,29 +4784,61 @@ graines de lin
 arachides
 5
 graines de tournesol 0.5
-graines de colza
 1
+graines de colza
 (grosse navette)
-10
 0401070 fèves de soja
+10
 0401090 graines de coton
 0.5
 0402000 fruits oléagineux
+
+"
+"
+"
+
+"
+"
+"
+Clodinafop
+
+3
+
 0500000 céréales
 0600000 thé, café, infusions
 et cacao
 0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+0100000 fruits
+0200000 légumes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0.1
 
 annexe du règlement
 (CE) no 839/2008
 "
 "
 "
+"
+"
+annexe du règlement
+(UE) no 777/2013
+"
+"
+"
+clodinafop et ses
+isomères S, exprimés
+en clodinafop
+
+35
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -4489,13 +4849,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-Clodinafop
-"
-"
-"
-"
 "
 "
 "
@@ -4512,8 +4865,13 @@ Clofentezine
 "
 
 "
+"
+"
+"
 
-F
+"
+
+36
 
 3
 
@@ -4531,15 +4889,6 @@ mg/kg
 
 Remarques
 
-0800000 épices
-0900000 plantes sucrières
-0100000 fruits
-0200000 légumes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0.1
 0600000 thé, café, infusions
 et cacao
 0700000 houblon
@@ -4561,17 +4910,15 @@ terrestres
 
 0153000 fruits de ronces
 (espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0154030 groseilles (rouges,
+blanches ou noirescassis)
+0160000 fruits divers
 
-"
-"
-annexe du règlement
-(UE) no 777/2013
-"
-"
-"
-clodinafop et ses
-isomères S, exprimés
-en clodinafop
+0210000 légumes-racines et
+légumes-tubercules
+
 annexe du règlement
 (UE) no 777/2013
 "
@@ -4587,7 +4934,6 @@ no 149/2008 (modification de l’annexe
 IIIB)
 "
 "
-
 0.2
 0.02
 0.3
@@ -4603,12 +4949,24 @@ du règlement (CE)
 no 149/2008 (modification de l’annexe
 IIIB)
 "
+0.3
 
-33
+autres
+
+0.5
+annexe du règlement
+(CE) no 839/2008
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 149/2008 (modification de l’annexe
+IIIB)
+"
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -4619,11 +4977,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-"
-
-"
 "
 "
 "
@@ -4644,20 +4997,6 @@ mg/kg
 
 Remarques
 
-0.3
-
-autres
-
-0154000 autres petits fruits
-et baies
-0154030 groseilles (rouges,
-blanches ou noirescassis)
-0160000 fruits divers
-
-0.5
-
-0210000 légumes-racines et
-légumes-tubercules
 0220000 légumes-bulbes
 0231000 solanacées
 0232000 cucurbitacées à peau 0.02
@@ -4701,11 +5040,14 @@ non comestible
 
 "
 "
+"
+Clomazone
 
 0700000
 0800000
+0900000
 
-34
+Clopyralid
 
 4
 
@@ -4726,15 +5068,14 @@ thé, café, infusions
 et cacao
 houblon
 épices
+plantes sucrières
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
-annexe du règlement
-(CE) no 839/2008
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-"
 "
 "
 sauf concombres
@@ -4759,11 +5100,17 @@ IIIB)
 "
 "
 "
+"
+annexe du règlement
+(UE) no 777/2013
+annexe du règlement
+(UE) no 322/2012
+
+37
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -4774,9 +5121,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-Clomazone
-Clopyralid
 Chlorure de benzalkonium (mélange
 de chlorures d’alkylbenzyldiméthylammonium présentant des chaînes
 alkyles de longueur
@@ -4801,6 +5145,14 @@ Clothianidin
 "
 "
 "
+"
+"
+"
+"
+"
+"
+
+38
 
 3
 
@@ -4818,22 +5170,10 @@ mg/kg
 
 Remarques
 
-0900000 plantes sucrières
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
-"
-annexe du règlement
-(UE) no 777/2013
-annexe du règlement
-(UE) no 322/2012
 annexe du règlement
 (UE) no 1119/2014
 
@@ -4861,6 +5201,15 @@ et fines herbes
 0270000 légumes à tiges
 0280000 champignons,
 mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
 
 annexe du règlement
 (UE) no 500/2013
@@ -4877,12 +5226,17 @@ annexe du règlement
 "
 "
 "
-
-35
+"
+"
+"
+"
+"
+"
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -4896,14 +5250,27 @@ soluble
 "
 "
 "
-"
-"
-"
-"
-"
-"
 Composés du cuivre
 (cuivre)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -4925,85 +5292,33 @@ mg/kg
 
 Remarques
 
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
 0800000 épices
 0900000 plantes sucrières
 1000000 produits d’origine
 animale – animaux
 terrestres
 0110000 agrumes
-0120000
-0130000
-0140000
-0151000
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisins de table et
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0151000 raisins de table et
 raisins de cuve
-fraises
-fruits de ronces
+0152000 fraises
+0153000 fruits de ronces
 (espèces de Rubus)
-autres petits fruits
+0154000 autres petits fruits
 et baies
-fruits divers
-
-"
-"
-
-0152000
-0153000
-
-"
-
-0154000
-
-"
-
-0160000
-
-"
-
+0160000 fruits divers
 0210000 légumes-racines et
 légumes-tubercules
 0220000 légumes-bulbes
 0230000 légumes-fruits
 0240000 brassicacées
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-36
-
 0250000 légumes-feuilles
 et fines herbes
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
-0270010 asperges
-0280000 champignons,
-mousses et lichens
 
-"
-"
-"
-"
-"
-"
 "
 "
 "
@@ -5045,13 +5360,221 @@ annexe du règlement
 "
 
 20
+
+0270010 asperges
 15
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procharyotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
 
 sauf asperges; dosé
 comme cuivre
 dosé comme cuivre
 annexe du règlement
 (CE) no 149/2008
+"
+"
+"
+"
+"
+"
+
+39
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+"
+"
+
+0800000 épices
+0900000 plantes sucrières
+
+"
+"
+
+0900010 betteraves sucrières
+1011010 viande musculaire
+porcine
+1011020 graisse porcine
+1011030 foie de porcins
+1011040 rognons de porcins
+1011050 abats comestibles
+(autres que le foie et
+les rognons) de porcins
+1011990 autres «viandes
+porcines»
+1012010 viande musculaire
+de bovins
+1012020 tissus adipeux
+de bovins
+1012030 foie de bovins
+1012040 rognons de bovins
+1012050 abats comestibles
+de bovins
+1012990 autres viandes
+de bovins
+1013010 viande musculaire
+d’ovins
+1013020 graisse d’ovins
+1013030 foie d’ovins
+1013040 rognons d’ovins
+1013050 abats comestibles
+d’ovins
+1013990 autres «viandes
+d’ovins»
+1014010 viande musculaire
+de caprins
+1014020 graisse de caprins
+1014030 foie de caprins
+1014040 rognons de caprins
+1014050 abats comestibles
+de caprins
+1014990 autres «viandes
+de caprins»
+
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+40
+
+15
+5
+
+"
+sauf betteraves
+sucrières; dosé
+comme cuivre
+dosé comme cuivre
+"
+
+5
+30
+30
+30
+
+"
+"
+"
+"
+
+5
+
+"
+
+5
+
+"
+
+5
+
+"
+
+30
+30
+30
+
+"
+"
+"
+
+5
+
+"
+
+5
+
+"
+
+5
+30
+30
+30
+
+"
+"
+"
+"
+
+5
+
+"
+
+5
+
+"
+
+5
+30
+30
+30
+
+"
+"
+"
+"
+
+5
+
+"
+
+5
 
 817.021.23
 
@@ -5072,11 +5595,142 @@ soluble
 "
 "
 "
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
 Composés
 du mercure
+
+F
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+1015010 viande musculaire
+5
+d’équidés
+1015020 tissus adipeux
+5
+d’équidés
+1015030 foie d’équidés
+30
+30
+1015040 rognons d’équidés
+1015050 abats comestibles
+30
+des animaux des
+espèces chevaline,
+asine ou mulassière
+5
+1015990 autres viandes
+d’équidés
+1016010 viande musculaire
+5
+de volailles
+1016020 tissus adipeux
+5
+de volailles
+1016030 foie de volailles
+30
+1016040 rognons de volaille
+30
+1016050 abats comestibles
+30
+de volailles
+1017010 viande musculaire
+5
+d’autres animaux
+terrestres d’élevage
+5
+1017020 tissus adipeux
+d’autres animaux
+terrestres d’élevage
+1017030 foie d’autres animaux 30
+terrestres d’élevage
+30
+1017040 rognons d’autres
+animaux terrestres
+d’élevage
+30
+1017050 abats comestibles
+d’autres animaux
+d’élevage
+5
+1017990 autres viandes
+d’autres animaux
+terrestres d’élevage
+2
+1020000 lait, crème, beurre
+et fromage
+1030000 oeufs d’oiseaux
+2
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+
+41
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
 Cyanamide, y compris les sels exprimés
 en cyanamide
 Cyanure
@@ -5097,8 +5751,17 @@ Cyazofamid
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
-F
+42
 
 3
 
@@ -5116,20 +5779,6 @@ mg/kg
 
 Remarques
 
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900010 betteraves sucrières 15
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -5137,12 +5786,21 @@ farine de céréales
 6
 0500000 céréales
 0100000 fruits
+
+annexe du règlement
+(CE) no 149/2008
+
+15
+
 0210000 légumes-racines et
 légumes-tubercules
 0220000 légumes-bulbes
 0231000 solanacées
+0.01
 0231010 tomates
+0.6
 0231030 aubergines
+0.6
 0232000 cucurbitacées à peau
 comestible
 0233000 cucurbitacées à peau
@@ -5151,81 +5809,109 @@ non comestible
 0239000 autres légumes-fruits
 0240000 brassicacées
 0250000 légumes-feuilles
+0.01
 et fines herbes
 0251020 salade, Lactuca
+3
 sativa L.
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
 
-"
-"
-"
-"
-"
-"
-"
-dosé comme cuivre
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-
-15
 annexe du règlement
 (UE) no 897/2012
 "
-
-0.01
-0.6
-0.6
-
 "
 (*) autres
 
 annexe du règlement
 (UE) no 897/2012
 "
-
-0.01
-
 "
 "
 "
 sauf salade, Lactuca
 sativa L.
 
-3
 annexe du règlement
 (UE) no 897/2012
 "
-
-37
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
 2
+
+4
+
+5
+
+6
 
 Substance active
 
 Lipo- Code UE
 soluble
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
+3
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 Cyclanilide
 
 F
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(UE) no 1317/2013
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(UE) no 737/2014
 
 Cyclopropène,
 1-MéthylCycloxydime, y
@@ -5242,82 +5928,59 @@ esters méthyl
 Cyflufénamid
 (somme du cyflufénamid (isomère Z)
 et de son isomère E)
-cyfluthrine, y comprisF
-d’autres mélanges de
-constituants isomères
-(somme des isomères)
+Cyfluthrine, y com- F
+pris d’autres mélanges de constituants
+isomères (somme des
+isomères)
 
 "
-
-38
+"
+"
+"
+"
+"
+"
 
 F
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0280000 champignons,
-mousses et lichens
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0110000 agrumes
-
-0120000 fruits à coque
+F
+F
+F
+F
+F
+F
 
 "
 "
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 1317/2013
+
+F
+F
+
 annexe du règlement
 (CE) no 149/2008
 annexe du règlement
 (UE) no 491/2014
 
-annexe du règlement
-(UE) no 737/2014
+0110000 agrumes
+
+0120000
+0130000
+0140010
+0140020
+0140030
+0140040
+0140990
+
+fruits à coque
+fruits à pépins
+abricots
+cerises
+pêches
+prunes
+autres «fruits à
+noyau»
+0151010 raisin de table
+0151020 raisins de cuve
+
 annexe du règlement
 (UE) no 737/2014
 (modification de
@@ -5326,11 +5989,20 @@ du règlement (UE)
 no 491/2014 (modification de l’annexe
 IIIB)
 "
+"
+0.3
+0.2
+0.3
+0.2
+0.02
+0.2
+0.3
+
+43
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -5341,101 +6013,39 @@ Substance active
 Lipo- Code UE
 soluble
 
-3
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
 "
 
 F
 
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0130000
-0140010
-0140020
-0140030
-0140040
-0140990
-
-fruits à pépins
-abricots
-cerises
-pêches
-prunes
-autres «fruits à
-noyau»
-0151010 raisin de table
-0151020 raisins de cuve
 0152000 fraises
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
 
 0153000 fruits de ronces
 (espèces de Rubus)
@@ -5452,21 +6062,60 @@ légumes-tubercules
 0232000 cucurbitacées à peau
 comestible
 
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+44
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 0233000 cucurbitacées à peau
 non comestible
 0234000 maïs doux
 0239000 autres légumes-fruits
 0241000 choux (développement de
 l’inflorescence)
+0242000 choux pommés
+0242020 chou pomme
+0243000 choux feuilles
+0243010 choux de Chine
+0243020 choux verts
 
-"
-0.3
-0.2
-0.3
-0.2
-0.02
-0.2
-0.3
 annexe du règlement
 (UE) no 737/2014
 (modification de
@@ -5498,27 +6147,36 @@ IIIB)
 "
 "
 "
+0.2
+0.3
+0.3
+0.3
+0.3
 
-39
+sauf chou pomme
+autres
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
 2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
 
 4
 
 5
 
 6
-
-Substance active
-
-Lipo- Code UE
-soluble
 
 Denrées alimentaires
 
@@ -5529,40 +6187,10 @@ mg/kg
 Remarques
 
 "
-"
-"
-"
-"
-"
 
 F
-F
-F
-F
-F
-F
 
-0242000
-0242020
-0243000
-0243010
-0243020
-0244000
-
-choux pommés
-chou pomme
-choux feuilles
-choux de Chine
-choux verts
-choux-raves
-
-0.2
-0.3
-0.3
-0.3
-0.3
-
-sauf chou pomme
+0244000 choux-raves
 
 "
 "
@@ -5639,16 +6267,18 @@ F
 
 "
 "
+"
+"
 
+F
+F
 F
 F
 
 0700000
 0800000
-
-40
-
-3
+0900000
+1000000
 
 feuilles de vigne
 cresson d’eau
@@ -5669,12 +6299,14 @@ thé, café, infusions
 et cacao
 houblon
 épices
+plantes sucrières
+produits d’origine
+animale – animaux
+terrestres
 
 1
 0.5
 
-autres
-
 annexe du règlement
 (UE) no 737/2014
 (modification de
@@ -5706,11 +6338,14 @@ IIIB)
 "
 "
 "
+"
+"
+
+45
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -5721,13 +6356,28 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-
-F
-F
-
 Cyhalofop-butyl
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
 Cyhexatin
 Cymoxanil
 Cyperméthrine
@@ -5789,38 +6439,20 @@ F
 "
 "
 "
+"
 
 F
 F
 F
+F
 
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 0100000 fruits
+
+Cyproconazole
+
 0210000 légumes-racines et
 légumes-tubercules
 0220000 légumes-bulbes
@@ -5831,8 +6463,8 @@ légumes-tubercules
 similaires
 0253000 feuilles de vigne
 0254000 cresson d’eau
-2
 0255000 endives (chicons)
+2
 0256000 fines herbes et fleurs
 comestibles
 0260000 légumineuses potagères (fraîches)
@@ -5850,9 +6482,17 @@ et cacao
 0700000 houblon
 0800000 épices
 0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0110000 agrumes
 
 "
-"
+
+0120000 fruits à coque
+
+46
+
 annexe du règlement
 (CE) no 149/2008
 cf. azocyclotin
@@ -5881,12 +6521,15 @@ annexe du règlement
 "
 "
 "
-
-41
+"
+annexe du règlement
+(UE) no 1004/2013
+"
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -5898,10 +6541,6 @@ Lipo- Code UE
 soluble
 
 3
-
-"
-
-F
 
 4
 
@@ -5917,21 +6556,12 @@ mg/kg
 
 Remarques
 
-Cyproconazole
-
-1000000 produits d’origine
-animale – animaux
-terrestres
-0110000 agrumes
-
-"
 "
 "
 "
 "
 "
 
-0120000
 0130000
 0140000
 0151010
@@ -5962,8 +6592,8 @@ similaires
 0256000 fines herbes et fleurs
 comestibles
 0260000 légumineuses potagères (fraîches)
-0.05
 0270000 légumes à tiges
+0.05
 0270010 asperges
 0.1
 0270030 céleri en branches
@@ -5977,6 +6607,11 @@ mousses et lichens
 0290000 algues et organismes
 procaryotes
 0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
 
 "
 "
@@ -6000,20 +6635,16 @@ procaryotes
 "
 "
 "
+"
+"
+"
 
-42
-
-fruits à coque
 fruits à pépins
 fruits à noyau
 raisin de table
 raisins de cuve
 fraises
 
-"
-annexe du règlement
-(UE) no 1004/2013
-"
 "
 "
 0.2
@@ -6041,11 +6672,15 @@ annexe du règlement
 (UE) no 1004/2013
 "
 "
+"
+"
+"
+
+47
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -6060,12 +6695,159 @@ soluble
 "
 "
 "
+F
+
 "
 "
 "
+"
+
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+48
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0700000
+0800000
+0900000
+1000000
+
 Cyprodinil
+
 Cyprosulfamide
 Cyromazine
+
+3
+
+houblon
+épices
+plantes sucrières
+produits d’origine
+animale – animaux
+terrestres
+0110000 agrumes
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0151000 raisins de table et
+raisins de cuve
+0152000 fraises
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0154010 myrtilles
+0154030 groseilles (rouges,
+blanches ou noirescassis)
+0154040 groseilles à maquereau
+0160000 fruits divers
+
+"
+"
+"
+"
+annexe du règlement
+(UE) no 1004/2013
+"
+"
+"
+"
+"
+"
+3
+5
+5
+5
+
+0200000 légumes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0500030 maïs
+0.01
+0100000 fruits
+0210000 légumes-racines et
+légumes-tubercules
+
+autes
+
+annexe du règlement
+(UE) no 1004/2013
 "
 "
 "
@@ -6075,17 +6857,24 @@ Cyromazine
 "
 "
 "
+
+annexe du règlement
+(UE) no 61/2014
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
 
 3
 
@@ -6103,48 +6892,118 @@ mg/kg
 
 Remarques
 
+"
+"
+"
+"
+"
+"
+
+0220000
+0231000
+0231010
+0231020
+0231030
+0232000
+
+"
+"
+"
+
+0232010
+0232030
+0233000
+
+"
+"
+"
+"
+"
+"
+
+0234000
+0239000
+0240000
+0251000
+0251010
+0251020
+
+"
+"
+
+0251060
+0252000
+
+"
+"
+"
+"
+
+0253000
+0254000
+0255000
+0256000
+
+"
+
+0260000
+
+"
+
+0270000
+
+"
+"
+
+0270030 céleri en branches
+1.5
+0280000 champignons,
+0.05
+mousses et lichens
+0280010 champignons de
+10
+culture
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
 0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0500030 maïs
-0.01
-0100000 fruits
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0231000 solanacées
-0231010 tomates
-0231020 poivrons
-0231030 aubergines
-0232000 cucurbitacées à peau
+
+"
+"
+"
+"
+"
+
+légumes-bulbes
+solanacées
+tomates
+poivrons
+aubergines
+cucurbitacées à peau
 comestible
-0232010 concombres
-0232030 courgettes
-0233000 cucurbitacées à peau
+concombres
+courgettes
+cucurbitacées à peau
 non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0240000 brassicacées
-0251000 laitues et salades
-0251010 mâche
-0251020 salade, Lactuca
+maïs doux
+autres légumes-fruits
+brassicacées
+laitues et salades
+mâche
+salade, Lactuca
 sativa L.
-0251060 roquette
-0252000 épinards et feuilles
+roquette
+épinards et feuilles
 similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
+feuilles de vigne
+cresson d’eau
+endives (chicons)
+fines herbes et fleurs
+comestibles
+légumineuses potagères (fraîches)
+légumes à tiges
 
 0.05
 0.6
@@ -6152,19 +7011,6 @@ similaires
 0.6
 2
 
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 1004/2013
-
-annexe du règlement
-(UE) no 61/2014
-"
 "
 autres
 
@@ -6190,8 +7036,23 @@ annexe du règlement
 (UE) no 61/2014
 "
 "
+"
+"
+"
+0.05
 
-43
+sauf céléri en
+branches
+sauf champignons
+de culture
+
+annexe du règlement
+(UE) no 61/2014
+"
+"
+"
+
+49
 
 817.021.23
 
@@ -6206,7 +7067,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
 "
 
 3
@@ -6225,32 +7085,6 @@ mg/kg
 
 Remarques
 
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0.05
-
-"
-"
-"
-"
-
-0270030 céleri en branches
-1.5
-0280000 champignons,
-0.05
-mousses et lichens
-0280010 champignons de
-10
-culture
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
 0600000 thé, café, infusions
 et cacao
 0700000 houblon
@@ -6267,12 +7101,6 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
-"
-"
-"
-"
-"
-"
 "
 "
 "
@@ -6307,33 +7135,48 @@ foie de poisson
 oeufs de poisson
 crustacés
 
-4
-4
-4
-
 "
+"
+"
+
+F
+F
+F
+
+Deltaméthrine
 
 F
 
 échinodermes
+4
+mollusques
+4
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110000 agrumes
+
+"
+"
+"
+
+F
+F
+F
+
+0120000 fruits à coque
+0130000 fruits à pépins
+0130010 pommes
+
+50
 
 4
+4
+4
 
-44
+0.1
+0.2
 
-"
-"
-"
-sauf céléri en
-branches
-sauf champignons
-de culture
-
-annexe du règlement
-(UE) no 61/2014
-"
-"
-"
 "
 "
 "
@@ -6351,6 +7194,18 @@ comestible
 exprimé sur la partie
 comestible
 "
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 524/2011
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 441/2012 (modification de l’annexe
+IIIB)
+"
+sauf pommes
 
 817.021.23
 
@@ -6383,36 +7238,10 @@ mg/kg
 Remarques
 
 "
-"
-
-F
-F
-
-Deltaméthrine
 
 F
 
-mollusques
-4
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0110000 agrumes
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0120000
-0130000
-0130010
-0140000
+0140000 fruits à noyau
 
 "
 "
@@ -6438,7 +7267,9 @@ F
 "
 "
 "
+"
 
+F
 F
 F
 F
@@ -6464,70 +7295,6 @@ légumes-tubercules
 0231040 okras, camboux
 0232010 concombres
 0232030 courgettes
-
-fruits à coque
-fruits à pépins
-pommes
-fruits à noyau
-
-0.1
-0.2
-
-"
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 524/2011
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 441/2012 (modification de l’annexe
-IIIB)
-"
-sauf pommes
-annexe du règlement
-(UE) no 524/2011
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 441/2012 (modification de l’annexe
-IIIB)
-"
-"
-"
-"
-"
-
-0.2
-0.3
-0.2
-0.3
-0.3
-0.2
-0.2
-
-"
-autres
-
-45
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-
-F
-
 0241000 choux (développement de
 l’inflorescence)
 
@@ -6549,41 +7316,106 @@ F
 0243020
 0244000
 
-"
-"
+choux pommés
+choux feuilles
+choux de Chine
+choux verts
+choux-raves
 
-F
-F
-
-"
-"
-
-F
-F
+0.5
+0.5
+0.5
 
 "
-"
 
-F
 F
 
 0251000 laitues et salades
-0251020 salade, Lactuca
-sativa L.
-0251030 chicorée
-0252000 épinards et feuilles
-similaires
-0252010 épinards
-0254000 cresson d’eau
 
-"
-"
-
-F
-F
-
-0255000 endives (chicons)
 0.5
+
+annexe du règlement
+(UE) no 524/2011
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 441/2012 (modification de l’annexe
+IIIB)
+"
+"
+"
+"
+"
+
+0.2
+0.3
+0.2
+0.3
+0.3
+0.2
+0.2
+
+"
+autres
+
+annexe du règlement
+(UE) no 524/2011
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 441/2012 (modification de l’annexe
+IIIB)
+"
+autres
+
+annexe du règlement
+(UE) no 524/2011
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 441/2012 (modification de l’annexe
+IIIB)
+autres
+
+51
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+0.5
+0255000 endives (chicons)
 0256000 fines herbes et fleurs
 comestibles
 
@@ -6593,15 +7425,36 @@ F
 
 "
 "
+"
+"
 
+F
+F
 F
 F
 
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
 0270050 artichauts
+0270060 poireaux
+0280000 champignons,
+mousses et lichens
 
-46
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+52
 
 3
 
@@ -6619,39 +7472,17 @@ mg/kg
 
 Remarques
 
-choux pommés
-choux feuilles
-choux de Chine
-choux verts
-choux-raves
+0251020 salade, Lactuca
+sativa L.
+0251030 chicorée
+0252000 épinards et feuilles
+similaires
+0252010 épinards
+0254000 cresson d’eau
 
-0.5
-0.5
-0.5
-
-0.5
 0.5
 0.5
 0.05
-
-annexe du règlement
-(UE) no 524/2011
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 441/2012 (modification de l’annexe
-IIIB)
-"
-autres
-
-annexe du règlement
-(UE) no 524/2011
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 441/2012 (modification de l’annexe
-IIIB)
-autres
 
 sauf épinards
 
@@ -6666,6 +7497,15 @@ IIIB)
 
 0.05
 0.1
+0.2
+
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+2
 
 annexe du règlement
 (UE) no 524/2011
@@ -6676,6 +7516,17 @@ no 441/2012 (modification de l’annexe
 IIIB)
 "
 autres
+
+annexe du règlement
+(UE) no 524/2011
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 441/2012 (modification de l’annexe
+IIIB)
+"
+"
+"
 
 817.021.23
 
@@ -6692,38 +7543,9 @@ Lipo- Code UE
 soluble
 
 "
-"
-
-F
-F
-
-0270060 poireaux
-0280000 champignons,
-mousses et lichens
-
-"
 
 F
 
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-2
 0600000 thé, café, infusions
 et cacao
 
@@ -6734,6 +7556,21 @@ et cacao
 F
 F
 F
+
+0700000 houblon
+0800000 épices
+1000000 produits d’origine
+animale – animaux
+terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
 Desmédiphame
 Diallate
@@ -6747,8 +7584,6 @@ F
 Dibrométhane, 1,2-
 
 F
-
-Dicamba
 
 3
 
@@ -6766,20 +7601,7 @@ mg/kg
 
 Remarques
 
-0700000 houblon
-0800000 épices
-1000000 produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
+Dichlobenil
 
 toutes les denrées
 alimentaires selon le
@@ -6787,18 +7609,31 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+0110000 agrumes
 
-0.2
-annexe du règlement
-(UE) no 524/2011
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 441/2012 (modification de l’annexe
-IIIB)
 "
 "
 "
+"
+
+0120000
+0130000
+0140000
+0151000
+
+Dicamba
+
+"
+"
+
+fruits à coque
+fruits à pépins
+fruits à noyau
+raisins de table et
+raisins de cuve
+0152000 fraises
+0153000 fruits de ronces
+(espèces de Rubus)
 
 annexe du règlement
 (UE) no 524/2011
@@ -6826,7 +7661,20 @@ annexe du règlement
 annexe du règlement
 (UE) no 737/2014
 
-47
+1.5
+
+annexe du règlement
+(UE) no 899/2012
+"
+"
+"
+dichlorobenzamide
+inclus
+annexe du règlement
+(UE) no 899/2012
+"
+
+53
 
 817.021.23
 
@@ -6857,42 +7705,20 @@ mg/kg
 
 Remarques
 
-Dichlobenil
-
-0110000 agrumes
-
-"
-"
-"
 "
 
-0120000
-0130000
-0140000
-0151000
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisins de table et
-raisins de cuve
-0152000 fraises
-
-"
-"
-
-0153000 fruits de ronces
-(espèces de Rubus)
 0154000 autres petits fruits
 et baies
 
-"
+0.01
 
 "
 
 0154030 groseilles (rouges,
 blanches ou noirescassis)
 0160000 fruits divers
+
+0.5
 
 "
 "
@@ -6911,10 +7737,20 @@ du dichlorprop (y
 compris le dichlorprop-P) et de ses sels,
 esters et conjugués,
 exprimée en dichlorprop)
+Dichlorvos
 
-48
+Diclofop
+"
+
+54
 
 F
+
+annexe du règlement
+(UE) no 899/2012
+"
+"
+"
 
 0200000 légumes
 0300000 légumineuses séchées
@@ -6939,32 +7775,6 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
-1.5
-
-0.01
-
-0.5
-
-annexe du règlement
-(UE) no 899/2012
-"
-"
-"
-dichlorobenzamide
-inclus
-annexe du règlement
-(UE) no 899/2012
-"
-(*) sauf groseilles
-(rouges, blanches ou
-noires-cassis); dichlorobenzamide inclus
-dichlorobenzamide
-inclus
-annexe du règlement
-(UE) no 899/2012
-"
-"
-"
 "
 "
 "
@@ -6977,6 +7787,31 @@ annexe du règlement
 (CE) no 149/2008
 annexe du règlement
 (UE) no 978/2011
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+0700000 houblon
+0800000 épices
+
+(*) sauf groseilles
+(rouges, blanches ou
+noires-cassis);
+dichlorobenzamide
+inclus
+dichlorobenzamide
+inclus
+
+annexe du règlement
+(CE) no 149/2008
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 839/2008 (modification de l’annexe
+IIIB)
+0.05
+0.05
 
 817.021.23
 
@@ -6992,9 +7827,21 @@ Substance active
 Lipo- Code UE
 soluble
 
+Dicloran
+Dicofol
+
+F
+
+F
+Dieldrine (somme
+aldrine/dieldrine,
+calculée en dieldrine)
+"
+F
+
 3
 
-Dichlorvos
+4
 
 5
 
@@ -7008,81 +7855,6 @@ mg/kg
 
 Remarques
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Diclofop
-"
-Dicloran
-Dicofol
-
-4
-
-F
-
-Dieldrine (somme
-F
-aldrine/dieldrine,
-calculée en dieldrine)
-"
-F
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-annexe du règlement
-(CE) no 149/2008
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 839/2008 (modification de l’annexe
-IIIB)
-
-0700000 houblon
-0.05
-0800000 épices
-0.05
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -7095,19 +7867,6 @@ décret de la colonne 6
 
 0.01
 
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 899/2012
-(*)
-(*) sauf cucurbitacées,
-panais
-
-0213060
-0232010
-0232030
-0233000
-
 panais
 0.02
 concombres
@@ -7118,82 +7877,52 @@ cucurbitacées à peau 0.03
 non comestible
 0300000 légumineuses séchées 0.01
 0401000 graines oléagineuses 0.02
-0401100 pépins de courges
-huile de graines
-de courges
-0500000 céréales
-0610000 thé
-0640000 fèves de cacao
-0700000 houblon
-0800000 épices
-1010000 viandes, préparations de viande,
-abats, sang, graisses
-animales
-1020000 lait, crème, beurre
-et fromage
-1030000 oeufs d’oiseaux
 
-(*)
-sauf graines de
-courges
-
-0.15
-0.25
-0.01
-0.02
-0.05
-0.02
-0.1
-0.2
-
-0.15
-
-(*)
-
-exprimé sur la matière grasse
+"
+"
+"
 "
 
-0.02
+F
+F
+F
+F
 
-49
+"
+"
 
-817.021.23
+F
+F
 
-Denrées alimentaires et objets usuels
+"
+"
 
-1.
+F
+F
 
-2
+"
+"
+"
+"
+"
+"
 
-4
-
-5
-
-6
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
+F
+F
+F
+F
+F
+F
 
 "
 
 F
 
-poissons
+"
+"
 
-0.05
-
-exprimé sur la partie
-comestible
+F
+F
 
 "
 "
@@ -7213,116 +7942,81 @@ crustacés
 
 "
 "
-Diétofencarb
 
 F
 F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-50
-
-3
 
 échinodermes
 mollusques
-0100000 fruits
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0220020 oignons
-0220030 échalotes
-0230000 légumes-fruits
 
 0.05
 0.05
 
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 899/2012
+(*)
+(*) sauf cucurbitacées,
+panais
+
+0213060
+0232010
+0232030
+0233000
+
+0401100 pépins de courges
+huile de graines
+de courges
+0500000 céréales
+0610000 thé
+0640000 fèves de cacao
+0700000 houblon
+0800000 épices
+1010000 viandes, préparations de viande,
+abats, sang, graisses
+animales
+1020000 lait, crème, beurre
+et fromage
+1030000 oeufs d’oiseaux
+poissons
+
+(*)
+sauf graines de
+courges
+
+0.15
+0.25
+0.01
+0.02
 0.05
+0.02
 0.1
 0.2
 
-0240000 brassicacées
-0251000 laitues et salades
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0.1
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
+0.15
+0.02
+0.05
+
+(*)
+
+exprimé sur la
+matière grasse
+"
+
+exprimé sur la partie
+comestible
 
 exprimé sur la partie
 comestible
 "
 "
-annexe du règlement
-(CE) no 149/2008
-"
-autres
 
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+55
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -7349,16 +8043,84 @@ mg/kg
 
 Remarques
 
-Difénoconazole
+Diétofencarb
 
 0100000 fruits
 
 "
 
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0220020 oignons
+0220030 échalotes
+0230000 légumes-fruits
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Difénoconazole
+"
+"
+"
 "
 "
 "
 
+56
+
+annexe du règlement
+(CE) no 149/2008
+"
+0.05
+0.1
+0.2
+
+0240000 brassicacées
+0251000 laitues et salades
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0.1
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+0100000 fruits
 0210000 légumes-racines et
 légumes-tubercules
 0220000 légumes-bulbes
@@ -7366,6 +8128,76 @@ légumes-tubercules
 0231010 tomates
 0231020 poivrons
 0231030 aubergines
+
+0.05
+2
+0.7
+0.6
+
+autres
+
+annexe du règlement
+(CE) no 149/2008
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 834/2013
+"
+"
+autres
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+"
+"
+"
+
 0232000 cucurbitacées à peau
 comestible
 0233000 cucurbitacées à peau
@@ -7373,7 +8205,10 @@ non comestible
 0234000 maïs doux
 0239000 autres légumes-fruits
 0240000 brassicacées
+0.5
 
+"
+"
 "
 "
 "
@@ -7382,12 +8217,8 @@ non comestible
 0241010
 0243000
 0251000
-0251020
-
-"
-"
-
-0251060
+0251010
+0251030
 0252000
 
 "
@@ -7401,9 +8232,18 @@ non comestible
 0256000
 
 "
+"
+"
+"
+"
 
+0256010
+0256030
+0256040
+0256080
 0260000
 
+"
 "
 "
 "
@@ -7423,21 +8263,23 @@ non comestible
 0270070
 0270080
 0270090
+0270990
 
 "
+
+0280000
+
 "
-"
-"
-"
-"
+
+0290000
+
 "
 
 brocolis
 choux feuilles
 laitues et salades
-salade, Lactuca
-sativa L.
-roquette
+mâche
+chicorée
 épinards et feuilles
 similaires
 feuilles de vigne
@@ -7445,6 +8287,10 @@ cresson d’eau
 endives (chicons)
 fines herbes et fleurs
 comestibles
+cerfeuil
+feuilles de céleri
+persil
+basilic
 légumineuses potagères (fraîches)
 asperges
 cardons
@@ -7455,29 +8301,22 @@ poireaux
 rhubarbe
 pousses de bambou
 coeurs de palmier
+autres «légumes
+à tiges»
+champignons,
+mousses et lichens
+algues et organismes
+procharyotes
 
-annexe du règlement
-(UE) no 834/2013
-"
-
-0.05
-2
-0.7
-0.6
-
-"
-autres
-
-annexe du règlement
-(UE) no 834/2013
-"
-
-0.5
 1
 2
-1
 3
+7
+0.7
 
+annexe du règlement
+(UE) no 834/2013
+"
 "
 "
 sauf brocolis, choux à
@@ -7485,15 +8324,21 @@ feuilles
 
 autres
 
-2
 annexe du règlement
 (UE) no 834/2013
 "
 "
 1
+3
+
+autres
+
+10
+10
+10
+10
 annexe du règlement
 (UE) no 834/2013
-"
 0.05
 4
 2.5
@@ -7503,8 +8348,12 @@ annexe du règlement
 0.3
 0.05
 0.05
+0.05
+annexe du règlement
+(UE) no 834/2013
+"
 
-51
+57
 
 817.021.23
 
@@ -7519,6 +8368,7 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
 "
 
 3
@@ -7537,17 +8387,10 @@ mg/kg
 
 Remarques
 
-Diflubenzuron
+"
 
 F
 
-0270990 autres «légumes à
-0.05
-tiges»
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
@@ -7560,19 +8403,8 @@ et cacao
 1000000 produits d’origine
 animale – animaux
 terrestres
-0110000 agrumes
-
-"
-"
-"
-
-F
-F
-F
-
-0120000 fruits à coque
-0130000 fruits à pépins
 0140000 fruits à noyau
+1
 
 "
 
@@ -7625,12 +8457,13 @@ F
 "
 "
 "
-"
-"
-"
-"
 
-52
+Diflufenican
+Diméthachlore
+Dimethenamide
+Dimethipin
+
+58
 
 fruits divers
 légumes
@@ -7646,22 +8479,25 @@ plantes sucrières
 produits d’origine
 animale – animaux
 terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
-1
-
-annexe du règlement
-(UE) no 834/2013
 "
 "
 "
 "
 "
 "
-"
-"
-"
-annexe du règlement
-(CE) no 839/2008
 "
 "
 4-chlorphénylurée
@@ -7679,6 +8515,14 @@ annexe du règlement
 "
 "
 "
+annexe du règlement
+(UE) no 897/2012
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 899/2012
 
 817.021.23
 
@@ -7693,15 +8537,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-Diflufenican
-Diméthachlore
-Dimethenamide
-Dimethipin
-Diméthoate
-(somme du
-diméthoate et de
-l’ométhoate)
 
 3
 
@@ -7719,34 +8554,12 @@ mg/kg
 
 Remarques
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
+Diméthoate
+(somme du
+diméthoate et de
+l’ométhoate)
+
 0110000 agrumes
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-cerises
-baies et petits fruits
-
-annexe du règlement
-(UE) no 897/2012
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 899/2012
 
 "
 "
@@ -7784,8 +8597,23 @@ légumes-tubercules
 0.02
 
 "
+"
 
 0220040 oignons de printemps 2
+0230000 légumes-fruits
+
+"
+"
+
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+
+fruits à coque
+fruits à pépins
+fruits à noyau
+cerises
+baies et petits fruits
 
 0.02
 0.2
@@ -7820,8 +8648,17 @@ no 839/2008 (modification de l’annexe
 IIIB)
 sauf oignions de
 printemps
+annexe du règlement
+(CE) no 1097/2009
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 839/2008 (modification de l’annexe
+IIIB)
+"
+"
 
-53
+59
 
 817.021.23
 
@@ -7835,6 +8672,18 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
 
 3
 
@@ -7852,16 +8701,6 @@ mg/kg
 
 Remarques
 
-"
-
-0230000 légumes-fruits
-
-"
-"
-
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
 0280000 champignons,
@@ -7870,23 +8709,12 @@ mousses et lichens
 procaryotes
 0300000 légumineuses séchées
 0401000 graines oléagineuses
-0.05
 0402000 fruits oléagineux
+0.05
 0402010 olives à huile
 2
 0500000 céréales
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
 "
 "
 "
@@ -7912,26 +8740,45 @@ et cacao
 "
 "
 
-54
+0152000
+0153000
+
+"
+"
+"
+
+0153010
+0153030
+0154000
+
+"
+"
+"
+
+0160000
+0211000
+0212000
+
+60
 
 fruits à coque
 fruits à pépins
 fruits à noyau
 raisins de table et
 raisins de cuve
-0152000 fraises
-0153000 fruits de ronces
+fraises
+fruits de ronces
 (espèces de Rubus)
+mûres
+framboises
+autres petits fruits
+et baies
+fruits divers
+pommes de terre
+légumes-racines et
+légumes-tubercules
+tropicaux
 
-annexe du règlement
-(CE) no 1097/2009
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 839/2008 (modification de l’annexe
-IIIB)
-"
-"
 "
 "
 "
@@ -7963,6 +8810,14 @@ annexe du règlement
 (*) sauf framboises,
 mûres
 
+0.2
+0.05
+annexe du règlement
+(UE) no 51/2014
+"
+"
+"
+
 817.021.23
 
 Limites maximales applicables aux résidus de pesticides présents dans ou
@@ -7978,13 +8833,14 @@ Lipo- Code UE
 soluble
 
 "
-"
-"
-"
-"
-"
-"
 
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -8022,15 +8878,6 @@ mg/kg
 
 Remarques
 
-0153010 mûres
-0153030 framboises
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0211000 pommes de terre
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
 0213000 autres légumesracines et légumestubercules à l’exception des betteraves
 sucrières
 0213040 raiforts
@@ -8039,13 +8886,6 @@ sucrières
 0213110 navets
 0220000 légumes-bulbes
 
-0.2
-0.05
-annexe du règlement
-(UE) no 51/2014
-"
-"
-"
 0.01
 
 0.2
@@ -8074,6 +8914,15 @@ similaires
 0253000 feuilles de vigne
 0254000 cresson d’eau
 0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0270030 céleri en branches
+0270050 artichauts
+0270060 poireaux
+0280000 champignons,
+mousses et lichens
 
 (*) autres
 
@@ -8102,8 +8951,19 @@ annexe du règlement
 "
 "
 "
+"
+"
+0.01
+9
+2
+1.5
 
-55
+(*) autres
+
+annexe du règlement
+(UE) no 51/2014
+
+61
 
 817.021.23
 
@@ -8118,13 +8978,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-"
-"
-"
-"
-"
 "
 "
 "
@@ -8151,11 +9004,6 @@ F
 F
 F
 
-Dinotéfurane
-Dinoterb
-
-56
-
 3
 
 4
@@ -8172,19 +9020,6 @@ mg/kg
 
 Remarques
 
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0.01
-0270030 céleri en branches
-9
-0270050 artichauts
-2
-0270060 poireaux
-1.5
-0280000 champignons,
-mousses et lichens
 0290000 algues et organismes
 procaryotes
 0300000 légumineuses séchées
@@ -8208,6 +9043,9 @@ décret de la colonne 6
 0100000 fruits
 0.05
 0151020 raisins de cuve
+
+Diquat
+
 0232010 concombres
 0.05
 0700000 houblon
@@ -8223,13 +9061,31 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0100000 fruits
+0.05
 
 "
 "
-(*) autres
 
-annexe du règlement
-(UE) no 51/2014
+0200000 légumes
+0.05
+0300000 légumineuses séchées 0.2
+
+Dinotéfurane
+Dinoterb
+Dioxathion
+Diphenylamine
+
+62
+
+F
+
 "
 "
 "
@@ -8252,6 +9108,14 @@ annexe du règlement
 (UE) no 491/2014
 annexe du règlement
 (CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 772/2013
+exprimé en cation
+diquat
+"
+"
 
 817.021.23
 
@@ -8269,10 +9133,6 @@ soluble
 
 3
 
-Dioxathion
-
-F
-
 4
 
 5
@@ -8287,24 +9147,8 @@ mg/kg
 
 Remarques
 
-Diquat
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0100000 fruits
-0.05
-
-"
-"
 "
 
-0.05
-0200000 légumes
-0300000 légumineuses séchées 0.2
 0401000 graines oléagineuses 0.1
 
 "
@@ -8328,14 +9172,6 @@ décret de la colonne 6
 
 1
 2
-
-Diphenylamine
-
-0.2
-0.5
-0.5
-0.1
-0.1
 
 "
 "
@@ -8385,6 +9221,8 @@ F
 F
 F
 
+Dithianon
+
 0600000 thé, café, infusions
 et cacao
 0700000 houblon
@@ -8393,17 +9231,38 @@ et cacao
 1000000 produits d’origine
 animale – animaux
 terrestres
+0120000 fruits à coque
+
+"
+"
+"
+"
+"
+"
+
+0130000
+0140010
+0140020
+0140030
+0140040
+0140990
+
+fruits à pépins
+abricots
+cerises
+pêches
+prunes
+autres «fruits à
+noyau»
+
+0.2
+0.5
+0.5
+0.1
+0.1
 
 0.2
 
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 772/2013
-exprimé en cation
-diquat
-"
-"
 autres; exprimé en
 cation diquat
 exprimé en cation
@@ -8433,8 +9292,17 @@ annexe du règlement
 "
 "
 "
+annexe du règlement
+(CE) no 839/2008
 
-57
+0.3
+0.5
+2
+0.5
+1.5
+2
+
+63
 
 817.021.23
 
@@ -8465,73 +9333,15 @@ mg/kg
 
 Remarques
 
-Dithianon
-
-0120000 fruits à coque
-
-"
-"
-"
 "
 "
 "
 
-0130000
-0140010
-0140020
-0140030
-0140040
-0140990
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Dithiocarbamates
-(Diméthyle-,
-Ethylène-bis-,
-Propylène-bis-)
-"
-"
-"
-"
-"
-"
-"
-
-58
-
-fruits à pépins
-abricots
-cerises
-pêches
-prunes
-autres «fruits à
-noyau»
 0151010 raisin de table
 0151020 raisins de cuve
 0152000 fraises
 
-annexe du règlement
-(CE) no 839/2008
-0.3
-0.5
-2
-0.5
-1.5
-2
-0.01
-3
+"
 
 0153000 fruits de ronces
 (espèces de Rubus)
@@ -8551,27 +9361,27 @@ et cacao
 0100000 fruits
 0.05
 
-0110000
-0120110
-0130000
-0140000
-0151000
-
-agrumes
-noix communes
-fruits à pépins
-fruits à noyau
-raisins de table et
-raisins de cuve
-0152000 fraises
-0154030 groseilles (rouges,
-blanches ou noirescassis)
-
-(*)
-annexe du règlement
-(CE) no 839/2008
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+Dithiocarbamates
+(Diméthyle-, Ethylène-bis-, Propylènebis-)
+"
+"
+"
+"
+"
+
+0.01
+3
+
 "
 "
 "
@@ -8584,11 +9394,43 @@ annexe du règlement
 autres; dosé comme
 CS2
 
+10
 5
-0.1
+
+"
+"
+
+5
+
+"
+
 5
 2
-5
+2
+7
+0.05
+
+"
+"
+"
+"
+autres; dosé comme
+CS2
+dosé comme CS2
+"
+
+"
+"
+
+0211000 pommes de terre
+0213010 betteraves rouges
+
+0.3
+0.5
+
+64
+
+"
 
 dosé comme CS2
 "
@@ -8596,11 +9438,44 @@ dosé comme CS2
 "
 "
 
-10
+"
+"
+"
+"
+"
+
+"
+
+annexe du règlement
+(CE) no 839/2008
+"
+
 5
+0.1
+5
+2
+5
+
+0110000 agrumes
+0120110 noix communes
+0130000 fruits à pépins
+0140000 fruits à noyau
+0151000 raisins de table et
+raisins de cuve
+0152000 fraises
+0154030 groseilles (rouges,
+blanches ou noirescassis)
+0154040 groseilles à maquereau
+0161030 olives
+0163020 bananes
+0163030 mangues
+0163040 papayes
+0200000 légumes
 
 "
 "
+
+(*)
 
 817.021.23
 
@@ -8616,6 +9491,12 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+"
+"
+"
+"
 "
 
 3
@@ -8634,27 +9515,123 @@ mg/kg
 
 Remarques
 
-5
-
-"
-
-"
-"
-"
-"
-"
-
-0154040 groseilles à maquereau
-olives
-0163020 bananes
-0163030 mangues
-0163040 papayes
-0200000 légumes
-
-5
+0.2
+0.3
+0.2
+0.2
+0.2
 2
+0.2
+
+"
+"
+"
+"
+"
+"
+"
+
+0.5
+1
+1
+3
+5
+3
+0.5
 2
-7
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+1
+
+"
+
+1
+
+autres; dosé comme
+CS2
+dosé comme CS2
+"
+sauf chou vert; dosé
+comme CS2
+dosé comme CS2
+"
+"
+"
+"
+"
+
+"
+
+0213020 carottes
+0213030 céleris-raves
+0213040 raiforts
+0213060 panais
+0213070 persil à grosse racine
+0213080 radis
+0213090 scorsonères (salsifis
+noirs)
+0220010 ail
+0220020 oignons
+0220030 échalotes
+0231010 tomates
+0231020 poivrons
+0231030 aubergines
+0231040 okras, camboux
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0240000 brassicacées
+
+"
+"
+"
+
+0242010 choux de Bruxelles
+0242020 chou pomme
+0243000 choux feuilles
+
+"
+"
+"
+"
+"
+"
+
+0243020 choux verts
+2
+0251000 laitues et salades
+5
+0252010 épinards
+2
+0254000 cresson d’eau
+0.3
+0.5
+0255000 endives (chicons)
+0256000 fines herbes et fleurs 5
+comestibles
+0260010 haricots frais,
+1
+non écossés
+0260020 haricots frais, écossés 0.1
+0260030 pois frais,
+1
+non écossés
+0260040 pois frais, écossés
+0.1
+0.5
+0270010 asperges
+0270030 céleri en branches
+0.5
+0270040 fenouil
 0.05
 
 "
@@ -8667,27 +9644,6 @@ olives
 "
 "
 
-0211000
-0213010
-0213020
-0213030
-0213040
-0213060
-0213070
-0213080
-0213090
-
-0.3
-0.5
-0.2
-0.3
-0.2
-0.2
-0.2
-2
-0.2
-
-"
 "
 "
 "
@@ -8696,106 +9652,6 @@ olives
 "
 "
 
-0220010
-0220020
-0220030
-0231010
-0231020
-0231030
-0231040
-0232000
-
-0.5
-1
-1
-3
-5
-3
-0.5
-2
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
-
-0233000
-
-1
-
-"
-
-"
-
-0240000
-
-pommes de terre
-betteraves rouges
-carottes
-céleris-raves
-raiforts
-panais
-persil à grosse racine
-radis
-scorsonères (salsifis
-noirs)
-ail
-oignons
-échalotes
-tomates
-poivrons
-aubergines
-okras, camboux
-cucurbitacées à peau
-comestible
-cucurbitacées à peau
-non comestible
-brassicacées
-
-"
-"
-"
-"
-autres; dosé comme
-CS2
-dosé comme CS2
-"
-"
-"
-"
-"
-"
-"
-"
-
-1
-
-"
-"
-"
-"
-"
-
-0241010
-0241020
-0242010
-0242020
-0243000
-
-brocolis
-choux-fleurs
-choux de Bruxelles
-chou pomme
-choux feuilles
-
-1
-1
 2
 3
 0.5
@@ -8804,36 +9660,11 @@ choux feuilles
 "
 "
 "
-
-0243020
-0244000
-0251000
-0252010
-
-choux verts
-choux-raves
-laitues et salades
-épinards
-
-2
-1
-5
-2
-
-autres; dosé comme
-CS2
-dosé comme CS2
-"
-"
-"
-sauf chou vert; dosé
-comme CS2
-dosé comme CS2
 "
 "
 "
 
-59
+65
 
 817.021.23
 
@@ -8848,10 +9679,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-"
-
 3
 
 4
@@ -8871,29 +9698,7 @@ Remarques
 "
 "
 "
-"
-"
-"
 
-0254000 cresson d’eau
-0.3
-0255000 endives (chicons)
-0.5
-0256000 fines herbes et fleurs 5
-comestibles
-0260010 haricots frais, non
-1
-écossés
-0260020 haricots frais, écossés 0.1
-0260030 pois frais,
-1
-non écossés
-0.1
-0260040 pois frais, écossés
-0270010 asperges
-0.5
-0.5
-0270030 céleri en branches
 0270060 poireaux
 3
 0270070 rhubarbe
@@ -8905,10 +9710,12 @@ non écossés
 "
 
 0300010 haricots séchés
-0.1
 0300030 pois séchés
+0401000 graines oléagineuses
+
 0.1
-0401000 graines oléagineuses 0.1
+0.1
+0.1
 
 "
 
@@ -8916,9 +9723,7 @@ non écossés
 (grosse navette)
 0500000 céréales
 
-"
-"
-"
+0.5
 
 "
 "
@@ -8930,126 +9735,11 @@ non écossés
 "
 Diuron
 DNOC
-Dodécadiènol,
-(E,E)-8,10Dodécadiènylacétate,
-E-7,Z-9Dodécénylacétate,
-Z-9-
-
-60
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-autres; dosé comme
-CS2
-dosé comme CS2
-"
-sauf graines de colza;
-dosé comme CS2
-dosé comme CS2
-
-0.5
-0.05
-
-autres; dosé comme
-CS2
-dosé comme CS2
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 777/2013
-
-0500010
-0500050
-0500070
-0500090
-0610000
-0700000
-0800000
-
-orge
-2
-avoine
-2
-seigle
-1
-froment (blé)
-1
-thé
-0.1
-houblon
-25
-épices
-25
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0130010 pommes
-0.05
 
 0151000 raisins de table et
 raisins de cuve
 0151000 raisins de table et
 raisins de cuve
-
-annexe du règlement
-(CE) no 149/2008
-
-0.01
-
-(*)
-
-0.01
-
-(*)
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-Dodine
-
 0110000 agrumes
 
 "
@@ -9068,28 +9758,61 @@ Dodine
 0140040
 0140990
 
+66
+
+0.05
+
+autres; dosé comme
+CS2
+dosé comme CS2
 "
 "
 "
 "
 "
 "
+annexe du règlement
+(UE) no 777/2013
+
+0500010 orge
+2
+0500050 avoine
+2
+0500070 seigle
+1
+0500090 froment (blé)
+1
+0610000 thé
+0.1
+0700000 houblon
+25
+0800000 épices
+25
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0130010 pommes
+0.05
+
+Dodécadiènol,
+(E,E)-8,10Dodécadiènylacétate,
+E-7,Z-9Dodécénylacétate,
+Z-9Dodine
+
+"
+
 "
 "
+autres; dosé comme
+CS2
+dosé comme CS2
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+sauf graines de colza;
+dosé comme CS2
+dosé comme CS2
 
 fruits à coque
 fruits à pépins
@@ -9101,38 +9824,20 @@ autres «fruits à
 noyau»
 0150000 baies et petits fruits
 
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0240000 brassicacées
-0251000 laitues et salades
-0252000 épinards et feuilles
-similaires
-0252010 épinards
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
+annexe du règlement
+(CE) no 149/2008
 
+0.01
+
+(*)
+
+0.01
+
+(*)
 annexe du règlement
 (UE) no 1138/2013
 "
+
 0.9
 0.09
 3
@@ -9141,38 +9846,11 @@ annexe du règlement
 5
 annexe du règlement
 (UE) no 1138/2013
-"
-"
-
-0.05
-
-"
-"
-"
-"
-sauf épinards
-
-8
-annexe du règlement
-(UE) no 1138/2013
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-61
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -9183,6 +9861,27 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -9208,22 +9907,121 @@ mg/kg
 
 Remarques
 
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0240000 brassicacées
+0251000 laitues et salades
+0252000 épinards et feuilles
+similaires
+0252010 épinards
+0253000 feuilles de vigne
+
+"
+"
+
+0.05
+8
+
+annexe du règlement
+(UE) no 1138/2013
+"
+"
+"
+
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
 0800000 épices
 0900000 plantes sucrières
 1000000 produits d’origine
 animale – animaux
 terrestres
 0110000 agrumes
-
-"
-"
-"
-
 0120000 fruits à coque
 0130000 fruits à pépins
 0140000 fruits à noyau
 
+"
+"
+"
+"
+sauf épinards
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
 0.02
+
+annexe du règlement
+(UE) no 293/2013
+"
+"
+autres; emamectine
+benzoate B1a, exprimée en emamectine
+
+67
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+emamectine benzoate
+B1a, exprimée en
+emamectine
+"
+"
 
 "
 
@@ -9284,6 +10082,17 @@ similaires
 comestibles
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
 
 "
 "
@@ -9291,20 +10100,15 @@ comestibles
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
 
-62
-
-annexe du règlement
-(UE) no 293/2013
-"
-"
-autres; emamectine
-benzoate B1a, exprimée en emamectine
-emamectine benzoate
-B1a, exprimée en
-emamectine
-"
-"
+68
 
 0.25
 
@@ -9322,6 +10126,13 @@ emamectine
 "
 annexe du règlement
 (UE) no 293/2013
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -9346,20 +10157,6 @@ soluble
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-F
-Endosulfan
-(somme des isomères alpha et bêta
-et du sulfate d’endosulfan, exprimée
-en endosulfan)
-Endrine
-F
 
 3
 
@@ -9377,17 +10174,6 @@ mg/kg
 
 Remarques
 
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
 0800000 épices
 0900000 plantes sucrières
 1000000 produits d’origine
@@ -9396,6 +10182,13 @@ terrestres
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+
+"
+"
+"
+
+annexe du règlement
+(CE) no 149/2008
 
 Ethephon
 
@@ -9420,6 +10213,7 @@ décret de la colonne 6
 "
 "
 "
+"
 
 0120000
 0130000
@@ -9428,10 +10222,33 @@ décret de la colonne 6
 0140020
 0151010
 0151020
+0152000
 
+"
+
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits et
+baies
+0154010 myrtilles
+0160000 fruits divers
+
+F
+Endosulfan
+(somme des isomères alpha et bêta
+et du sulfate d’endosulfan, exprimée
+en endosulfan)
+Endrine
+F
 Epoxiconazole
 EPTC (Eptam)
 Éthalfluraline
+
+"
+"
+"
+"
+"
 
 F
 
@@ -9442,22 +10259,15 @@ fruits à noyau
 cerises
 raisin de table
 raisins de cuve
+fraises
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+
 annexe du règlement
 (UE) no 310/2011
 
-annexe du règlement
-(CE) no 149/2008
 annexe du règlement
 (UE) no 978/2011
 annexe du règlement
@@ -9478,7 +10288,20 @@ annexe du règlement
 sauf pommes
 sauf cerises
 
-63
+annexe du règlement
+(UE) no 559/2011
+"
+0.05
+
+sauf myrtilles (Vaccinium vaccinium)
+
+5
+annexe du règlement
+(UE) no 559/2011
+"
+"
+
+69
 
 817.021.23
 
@@ -9492,6 +10315,39 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Ethion
+Éthofumesate
+(somme de
+l’éthofumesate et
+2,3-dihydro-3,3diméthyl-2-oxobenzofuran-5-yl
+méthane sulphonate
+exprimée en
+éthofumesate)
+"
+"
+
+70
 
 3
 
@@ -9509,59 +10365,6 @@ mg/kg
 
 Remarques
 
-"
-
-0152000 fraises
-
-"
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits et
-baies
-0154010 myrtilles
-0160000 fruits divers
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-64
-
-annexe du règlement
-(UE) no 559/2011
-"
-0.05
-
-sauf myrtilles (Vaccinium vaccinium)
-
-5
-
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
 0231000 solanacées
 0.05
 0231010 tomates
@@ -9593,30 +10396,43 @@ et cacao
 1000000 produits d’origine
 animale – animaux
 terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0100000 fruits
+
+sauf tomates
+
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+
+"
 
 annexe du règlement
 (UE) no 559/2011
 "
 "
-sauf tomates
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 annexe du règlement
-(UE) no 559/2011
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+(UE) no 310/2011
+annexe du règlement
+(UE) no 524/2011
+
 "
 
 817.021.23
@@ -9632,35 +10448,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-Ethion
-Éthofumesate
-(somme de
-l’éthofumesate et
-2,3-dihydro-3,3diméthyl-2-oxobenzofuran-5-yl
-méthane sulphonate
-exprimée en
-éthofumesate)
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 3
 
@@ -9678,17 +10465,10 @@ mg/kg
 
 Remarques
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0100000 fruits
+"
+"
+"
 
-annexe du règlement
-(UE) no 310/2011
-
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
 0230000 légumes-fruits
 0240000 brassicacées
 0251000 laitues et salades
@@ -9703,6 +10483,32 @@ espèces de Brassica)
 0252030 cardes/Feuilles
 de bettes
 0253000 feuilles de vigne
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Éthoprophos
+Éthoxyquine
+Éthoxysulfuron
+Ethyrimol
+
+F
+
 0254000 cresson d’eau
 0255000 endives (chicons)
 0256000 fines herbes et fleurs
@@ -9717,13 +10523,23 @@ procaryotes
 0400000 graines et fruits
 oléagineux
 0500000 céréales
-
-annexe du règlement
-(UE) no 524/2011
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
 0.05
 
-"
 "
 "
 sauf jeunes pousses
@@ -9746,8 +10562,19 @@ annexe du règlement
 "
 "
 "
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 703/2014
+annexe du règlement
+(UE) no 617/2014
+cf. bupirimate
 
-65
+71
 
 817.021.23
 
@@ -9763,21 +10590,12 @@ Lipo- Code UE
 soluble
 
 "
-"
-"
-"
-Éthoprophos
-Éthoxyquine
-
-F
-
-Éthoxysulfuron
-Ethyrimol
-"
 Etofenprox
 Étoxazole
 
 Etridiazole
+
+F
 
 3
 
@@ -9794,34 +10612,6 @@ tolérance
 mg/kg
 
 Remarques
-
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 703/2014
-annexe du règlement
-(UE) no 617/2014
-cf. bupirimate
-
-F
 
 0130010 pommes
 0.1
@@ -9844,22 +10634,43 @@ décret de la colonne 6
 "
 "
 "
+"
 
 0120000
 0130000
 0140000
 0151010
 0151020
-
-66
+0152000
 
 "
+
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0240000 brassicacées
+
+"
+"
+"
+"
+"
+"
+
+72
 
 fruits à coque
 fruits à pépins
 fruits à noyau
 raisin de table
 raisins de cuve
+fraises
 
 annexe du règlement
 (UE) no 293/2013
@@ -9886,6 +10697,21 @@ l’annexe IIIB)
 
 2
 2
+annexe du règlement
+(CE) no 839/2008
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 1050/2009, rectificatif du 19.12.2009
+(modification de
+l’annexe IIIB)
+"
+"
+"
+"
+"
+"
+"
 
 817.021.23
 
@@ -9900,6 +10726,21 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
 
 3
 
@@ -9917,22 +10758,6 @@ mg/kg
 
 Remarques
 
-"
-
-0152000 fraises
-
-"
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0240000 brassicacées
 0250000 légumes-feuilles
 et fines herbes
 0260000 légumineuses potagères (fraîches)
@@ -9941,41 +10766,6 @@ et fines herbes
 0280000 champignons,
 mousses et lichens
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-
-annexe du règlement
-(CE) no 839/2008
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 1050/2009, rectificatif du 19.12.2009
-(modification de
-l’annexe IIIB)
-"
-"
-"
-"
-"
-"
-"
 "
 "
 0.05
@@ -9990,10 +10780,43 @@ oléagineux
 0.02
 0500010 orge
 0.2
-0.1
 0500070 seigle
-0500090 froment (blé)
 0.1
+0.1
+0500090 froment (blé)
+0600000 thé, café, infusions
+et cacao
+
+"
+"
+"
+Fenamidone
+
+0700000
+0800000
+0900000
+0100000
+
+houblon
+épices
+plantes sucrières
+fruits
+
+"
+
+0151020 vin
+
+"
+
+0211000 pommes de terre
+
+"
+
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+
+0.5
 
 autres
 annexe du règlement
@@ -10009,7 +10832,25 @@ l’annexe IIIB)
 "
 sauf blé, orge, seigle
 
-67
+annexe du règlement
+(CE) no 839/2008
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 1050/2009, rectificatif du 19.12.2009
+(modification de
+l’annexe IIIB)
+"
+"
+"
+annexe du règlement
+(UE) no 2016/567
+5-methyl-5-phényl-3phénylaminoimidazolidin-2,4-dione inclus
+annexe du règlement
+(UE) no 2016/567
+"
+
+73
 
 817.021.23
 
@@ -10023,6 +10864,18 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 3
 
@@ -10040,38 +10893,59 @@ mg/kg
 
 Remarques
 
-"
+0213000 autres légumes-racines
+et légumes-tubercules
+à l’exception des
+betteraves sucrières
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0.02
+0241000 choux (développement de l’inflorescence)
+0241010 brocolis
+5
+0241020 choux-fleurs
+0.2
+0242000 choux pommés
 
+Fenarimol
+
+0243000 choux feuilles
+0244000 choux-raves
+0250000 légumes-feuilles et
+fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procharyotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
 0600000 thé, café, infusions
 et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0110000 agrumes
 
 "
 "
 "
-Fenamidone
-
-0700000
-0800000
-0900000
-0100000
-
+"
+"
 "
 
-houblon
-épices
-plantes sucrières
-fruits
-
-vin
-
-"
-
-0210000 légumes-racines et
-légumes-tubercules
-
-"
-
-0220000 légumes-bulbes
+0120000
+0130000
+0140000
+0140010
+0140020
+0140030
 
 "
 "
@@ -10080,70 +10954,55 @@ légumes-tubercules
 "
 "
 "
+"
+"
+"
+"
+"
 
-0220040
-0231010
-0231020
-0231030
-0231040
-0231990
-0232000
+74
 
-68
+fruits à coque
+fruits à pépins
+fruits à noyau
+abricots
+cerises
+pêches
 
-0.5
+"
 
-0.1
+"
+"
+(*) autres
 
-oignons de printemps 0.5
-tomates
-0.5
-poivrons
+annexe du règlement
+(UE) no 2016/567
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
 0.02
-aubergines
 0.5
-okras, camboux
-0.02
-autres «solanacées» 0.02
-cucurbitacées à peau
-comestible
+1
+0.3
 
 annexe du règlement
-(CE) no 839/2008
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 1050/2009, rectificatif du 19.12.2009
-(modification de
-l’annexe IIIB)
+(UE) no 318/2014
 "
 "
-"
-annexe du règlement
-(UE) no 893/2010
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-5-methyl-5-phényl-3phénylaminoimidazolidin-2,4-dione inclus
-annexe du règlement
-(UE) no 893/2010
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-sauf oignons de
-printemps
-
-annexe du règlement
-(UE) no 893/2010
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
+autres
 
 817.021.23
 
@@ -10159,32 +11018,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-
 3
 
 4
@@ -10201,132 +11034,13 @@ mg/kg
 
 Remarques
 
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0241010 brocolis
-0241020 choux-fleurs
-0241990 autres «choux à
-développement
-d’inflorescence»
-0242010 choux de Bruxelles
-0242020 chou pomme
-0242990 autres «choux
-pommés»
-0243000 choux feuilles
-
-0244000 choux-raves
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0270060 poireaux
-0280000 champignons,
-mousses et lichens
-
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-
-"
-"
-"
-0.2
-0.2
-0.02
-0.02
-0.1
-0.02
-annexe du règlement
-(UE) no 893/2010
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-"
-"
-"
-0.02
-0.2
-
-sauf poireaux
-annexe du règlement
-(UE) no 893/2010
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-"
-"
-"
-"
 "
 "
 "
 
-69
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-Fenarimol
-
-0110000 agrumes
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0140010
-0140020
-0140030
-0151010
-0151020
-0152000
+0151010 raisin de table
+0151020 raisins de cuve
+0152000 fraises
 
 "
 
@@ -10371,6 +11085,7 @@ raisins de cuve
 (espèces de Rubus)
 0154000 autres petits fruits
 et baies
+0160000 fruits divers
 
 0.2
 
@@ -10389,32 +11104,20 @@ et baies
 "
 "
 "
+"
+"
+"
+"
+"
 
-70
+0200000 légumes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
 
-fruits à coque
-fruits à pépins
-fruits à noyau
-abricots
-cerises
-pêches
-raisin de table
-raisins de cuve
-fraises
-
-0.02
-0.5
-1
-0.3
 0.2
 0.3
-
-annexe du règlement
-(UE) no 318/2014
-"
-"
-autres
-
 annexe du règlement
 (UE) no 318/2014
 "
@@ -10438,11 +11141,18 @@ annexe du règlement
 "
 
 0.2
+annexe du règlement
+(UE) no 893/2010
+"
+"
+"
+"
+
+75
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -10452,6 +11162,25 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+"
+"
+"
+"
+Fenbuconazole
+Fenbutatin oxyde
+
+Fenchlorphos
+(somme du fenchlorphos et du fenchlorphos-oxon exprimée
+en fenchlorphos)
+Fenhexamide
+
+"
+"
+"
+"
+
+F
 
 3
 
@@ -10469,19 +11198,6 @@ mg/kg
 
 Remarques
 
-"
-
-0160000 fruits divers
-
-"
-"
-"
-
-0200000 légumes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
 0600000 thé, café, infusions
 et cacao
 0700000 houblon
@@ -10494,35 +11210,6 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
-"
-"
-"
-"
-"
-Fenbuconazole
-Fenbutatin oxyde
-
-Fenchlorphos
-(somme du fenchlorphos et du fenchlorphos-oxon exprimée
-en fenchlorphos)
-Fenhexamide
-
-"
-"
-"
-"
-"
-"
-
-F
-
-annexe du règlement
-(UE) no 893/2010
-"
-"
-"
-"
-"
 "
 "
 "
@@ -10543,11 +11230,25 @@ décret de la colonne 6
 0210000 légumes-racines et
 légumes-tubercules
 0220000 légumes-bulbes
+0220020 oignons
 0230000 légumes-fruits
+
+"
+"
+"
+
 0240000 brassicacées
 0251000 laitues et salades
 0252000 épinards et feuilles
 similaires
+
+"
+
+0253000 feuilles de vigne
+
+76
+
+"
 
 annexe du règlement
 (UE) no 834/2013
@@ -10557,9 +11258,19 @@ du règlement (UE)
 no 508/2011 (modification de l’annexe
 IIIB)
 "
+0.05
+0.8
+
+(*) sauf oignons
+annexe du règlement
+(UE) no 834/2013
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 508/2011 (modification de l’annexe
+IIIB)
 "
-"
-"
+
 50
 annexe du règlement
 (UE) no 834/2013
@@ -10568,188 +11279,6 @@ l’annexe II) et annexe
 du règlement (UE)
 no 508/2011 (modification de l’annexe
 IIIB)
-
-71
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-"
-"
-"
-"
-
-0253000
-0254000
-0255000
-0256000
-
-"
-"
-
-0300000
-0400000
-
-"
-"
-
-0500000
-0600000
-
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-1000000
-
-Fenitrothion
-Fenoxaprop-ethyl
-"
-"
-
-0200000
-0211000
-0401060
-
-"
-"
-Fenoxaprop-P
-
-0500000
-0900010
-
-Fenoxycarb
-Fenpropathrine
-
-0120000
-
-"
-"
-"
-"
-"
-
-0130000
-0140000
-0150000
-0160000
-0210000
-
-"
-"
-"
-
-72
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-feuilles de vigne
-cresson d’eau
-endives (chicons)
-fines herbes et fleurs
-comestibles
-légumineuses séchées
-graines et fruits
-oléagineux
-céréales
-thé, café, infusions
-et cacao
-houblon
-épices
-plantes sucrières
-produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-légumes
-0.01
-pommes de terre
-0.05
-graines de colza
-0.02
-(grosse navette)
-céréales
-0.02
-betteraves sucrières 0.01
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-fruits à coque
-
-fruits à pépins
-fruits à noyau
-baies et petits fruits
-fruits divers
-légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0231000 solanacées
-0232000 cucurbitacées à peau
-comestible
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 899/2012
-(*) sauf pommes de terre
-
-(*)
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 839/2008
-"
-"
-"
-"
-"
-"
-"
 "
 
 817.021.23
@@ -10772,6 +11301,8 @@ soluble
 "
 "
 
+"
+
 3
 
 4
@@ -10788,8 +11319,160 @@ mg/kg
 
 Remarques
 
-0233000 cucurbitacées à peau 0.01
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260010 haricots frais,
+5
+non écossés
+0300000 légumineuses séchées
+
+Fenpropathrine
+"
+
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0200000 légumes
+0.01
+0.05
+0211000 pommes de terre
+0401060 graines de colza
+0.02
+(grosse navette)
+0500000 céréales
+0.02
+0900010 betteraves sucrières 0.01
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110000 agrumes
+0.2
+0120000 fruits à coque
+
+"
+
+0130000 fruits à pépins
+
+"
+"
+"
+"
+"
+"
+Fenitrothion
+Fenoxaprop-ethyl
+"
+"
+"
+"
+Fenoxaprop-P
+Fenoxycarb
+
+"
+"
+"
+
+annexe du règlement
+(UE) no 834/2013
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 508/2011 (modification de l’annexe
+IIIB)
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 899/2012
+(*) sauf pommes de terre
+
+(*)
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+
+annexe du règlement
+(CE) no 839/2008
+"
+
+77
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0140000 fruits à noyau
+0150000 baies et petits fruits
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0231000 solanacées
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
 non comestible
+0233010 melons
 0234000 maïs doux
 
 "
@@ -10799,14 +11482,14 @@ Fenpropidine
 
 0239000 autres légumes-fruits
 0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
+0250000 légumes-feuilles et
+fines herbes
 0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
+0280000 champignons, mousses
+et lichens
 0290000 algues et organismes
-procaryotes
+procharyotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
@@ -10832,22 +11515,6 @@ et cacao
 
 "
 "
-
-vin
-0152000 fraises
-
-"
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0200000 légumes
-0300000 légumineuses séchées
-
-"
-"
 "
 "
 "
@@ -10856,17 +11523,21 @@ et baies
 "
 
 "
-"
-"
-"
 
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisin de table
-raisins de cuve
+78
+
+"
+"
+"
+"
+"
+"
+"
+0.01
 
 (*) sauf melons
+
+1
 annexe du règlement
 (CE) no 839/2008
 "
@@ -10889,26 +11560,26 @@ annexe du règlement
 "
 "
 
+fruits à coque
+fruits à pépins
+fruits à noyau
+raisin de table
+raisins de cuve
+
 0.05
 2
+
+vin
+
+0.5
 
 seulement pour la
 production de vin
 
-0.5
-annexe du règlement
-(UE) no 61/2014
-"
-"
-"
-"
-"
-
-73
-
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -10918,8 +11589,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-"
 
 3
 
@@ -10937,15 +11606,31 @@ mg/kg
 
 Remarques
 
-Fenpropimorphe
+"
 
+0152000 fraises
+
+"
+
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0200000 légumes
+0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
 0500000 céréales
+0.01
 0500010 orge
+0.6
 0500050 avoine
+0.3
 0500070 seigle
+0.2
 0500090 froment (blé)
+0.2
 0600000 thé, café, infusions
 et cacao
 0700000 houblon
@@ -10961,49 +11646,17 @@ terrestres
 "
 "
 "
-
-0120000
-0130000
-0140000
-0150000
-0161000
-
-"
-
-0162000
-
-"
-
-0163000
-
-"
-"
-
-0163020
-0210000
-
 "
 "
 "
 "
-
-0220000
-0230000
-0240000
-0250000
-
-"
-
-0260000
-
 "
 "
 "
-
-0270000
-0270060
-0280000
-
+"
+"
+"
+Fenpropimorphe
 "
 "
 "
@@ -11015,43 +11668,33 @@ terrestres
 "
 "
 
-74
-
-"
-0.01
-0.6
-0.3
-0.2
-0.2
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-baies et petits fruits
-fruits divers à peau
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0150000 baies et petits fruits
+0161000 fruits divers à peau
 comestible
-petits fruits avec peau
-non comestible et de
-petite taille
+0162000 petits fruits avec peau
+non comestible et
+de petite taille
 0.05
-autres fruits à peau
+0163000 autres fruits à peau
 non comestible et
 de grande taille
-bananes
-légumes-racines et
+2
+0163020 bananes
+0210000 légumes-racines et
 légumes-tubercules
-légumes-bulbes
-légumes-fruits
-brassicacées
-légumes-feuilles
-et fines herbes
-légumineuses potagères (fraîches)
-0.05
-légumes à tiges
-poireaux
-champignons,
-mousses et lichens
+0220000 légumes-bulbes
 
+annexe du règlement
+(UE) no 61/2014
+"
+"
+"
+"
+"
+"
 (*) autres
 
 annexe du règlement
@@ -11073,18 +11716,12 @@ sauf bananes
 annexe du règlement
 (CE) no 149/2008
 "
-"
-"
-"
-"
-sauf poireaux
-annexe du règlement
-(CE) no 149/2008
+
+79
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -11095,6 +11732,11 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+"
+"
+"
 "
 "
 
@@ -11114,11 +11756,20 @@ mg/kg
 
 Remarques
 
-"
+0230000 légumes-fruits
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0270060 poireaux
+
 "
 "
 Fenpyrazamine
 
+0280000 champignons,
+mousses et lichens
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
@@ -11127,7 +11778,6 @@ oléagineux
 et cacao
 0700000 houblon
 0800000 épices
-0900000 plantes sucrières
 0110000 agrumes
 
 "
@@ -11148,6 +11798,8 @@ et cacao
 
 "
 "
+"
+"
 
 "
 "
@@ -11159,12 +11811,8 @@ et cacao
 "
 "
 "
-"
-"
-"
-"
-"
-"
+
+80
 
 fruits à coque
 fruits à pépins
@@ -11177,6 +11825,7 @@ noyau»
 0151010 raisin de table
 0151020 raisins de cuve
 0152000 fraises
+
 0153000 fruits de ronces
 (espèces de Rubus)
 0154000 autres petits fruits
@@ -11187,16 +11836,18 @@ légumes-tubercules
 0220000 légumes-bulbes
 0231000 solanacées
 0231010 tomates
-0231020 poivrons
-0231030 aubergines
-0232000 cucurbitacées à peau
-comestible
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
 
 "
+"
+"
+"
+0.05
+
+sauf poireaux
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
 "
 "
 "
@@ -11207,6 +11858,7 @@ annexe du règlement
 (UE) no 500/2013
 "
 "
+
 5
 4
 3
@@ -11223,23 +11875,14 @@ annexe du règlement
 
 0.01
 3
-3
-3
 
 "
 (*) autres
 
-annexe du règlement
-(UE) no 500/2013
-"
-"
-"
-
-75
-
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -11250,6 +11893,7 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
 "
 "
 
@@ -11273,6 +11917,16 @@ Fenpyroximate
 
 F
 
+0231020 poivrons
+3
+0231030 aubergines
+3
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+0239000 autres légumes-fruits
 0240000 brassicacées
 0250000 légumes-feuilles
 et fines herbes
@@ -11328,21 +11982,6 @@ F
 
 "
 "
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
 "
 "
 "
@@ -11355,8 +11994,9 @@ F
 "
 "
 "
-
-76
+"
+"
+"
 
 fruits à coque
 fruits à pépins
@@ -11368,30 +12008,6 @@ pêches
 prunes
 autres «fruits à
 noyau»
-0151010 raisin de table
-0151010- kiwaïs
-001
-0151020 raisins de cuve
-0152000 fraises
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 0.5
 0.2
@@ -11401,26 +12017,36 @@ et baies
 0.3
 0.3
 0.1
-0.2
-0.5
 
+annexe du règlement
+(UE) no 500/2013
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 annexe du règlement
 (UE) no 364/2014
 "
 autres
 
-sauf kiwaïs
-
-0.2
-1
-annexe du règlement
-(UE) no 364/2014
-"
+81
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -11435,9 +12061,7 @@ soluble
 "
 
 F
-F
 
-"
 "
 "
 "
@@ -11445,40 +12069,9 @@ F
 F
 F
 F
-F
 
 "
 
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
 F
 
 "
@@ -11497,13 +12090,57 @@ F
 F
 F
 
+"
+
 F
-Fenthion (et son
-analogue oxygéné,
-leurs sulfoxydes et
-leurs sulfones exprimés en fenthion)
-Fentine acétate
+
+"
+"
+"
+"
+
 F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+82
 
 3
 
@@ -11521,6 +12158,19 @@ mg/kg
 
 Remarques
 
+0151010 raisin de table
+0.2
+0151010- kiwaïs
+0.5
+001
+0151020 raisins de cuve
+0.2
+0152000 fraises
+1
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
 0160000 fruits divers
 0210000 légumes-racines et
 légumes-tubercules
@@ -11556,161 +12206,18 @@ et cacao
 1000000 produits d’origine
 animale – animaux
 terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 
-"
-"
-"
-sauf poivrons
+sauf kiwaïs
+
 annexe du règlement
 (UE) no 364/2014
 "
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+sauf poivrons
 annexe du règlement
-(UE) no 310/2011
-
-annexe du règlement
-(CE) no 149/2008
-
-77
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-4
-
-5
-
-6
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-Fentine hydroxyde
-
-F
-
-Fenvalérate
-
-F
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Fipronil (somme de F
-Fipronil + son
-métabolite sulfone
-(MB46136) exprimée sous forme de
-Fipronil)
-Flazasulfuron
-Flonicamid
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-78
-
-3
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0100000 fruits
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0231000 solanacées
-0232000 cucurbitacées à peau
-comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 491/2014
-annexe du règlement
-(UE) no 750/2010
-
-annexe du règlement
-(UE) no 289/2014
-annexe du règlement
-(UE) no 893/2010
-"
+(UE) no 364/2014
 "
 "
 "
@@ -11743,22 +12250,29 @@ Substance active
 Lipo- Code UE
 soluble
 
-Florasulam
-Fluazifop-P-butyl
-(fluazifop acide
-(libre et combiné))
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+F
+Fenthion (et son
+analogue oxygéné,
+leurs sulfoxydes et
+leurs sulfones exprimés en fenthion)
+Fentine acétate
+F
+Fentine hydroxyde
+
+F
+
+Fenvalérate
+
+F
+
+Fipronil (somme de F
+Fipronil + son
+métabolite sulfone
+(MB46136) exprimée
+sous forme
+de Fipronil)
+Flazasulfuron
+Flonicamid
 "
 "
 "
@@ -11793,80 +12307,85 @@ Remarques
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+
+annexe du règlement
+(UE) no 310/2011
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(CE) no 149/2008
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110000 agrumes
+
+annexe du règlement
+(UE) no 289/2014
+
 0120000 fruits à coque
 0130000 fruits à pépins
 0140000 fruits à noyau
-0152000 fraises
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0211000 pommes de terre
-0213010 betteraves rouges
-0213020 carottes
-0213030 céleris-raves
-0213040 raiforts
-0213090 scorsonères (salsifis
-noirs)
-0220020 oignons
-0220030 échalotes
-0231010 tomates
-0241010 brocolis
-0241020 choux-fleurs
-0242020 chou pomme
-0244000 choux-raves
-0251020 salade, Lactuca
-sativa L.
-0251030 chicorée
-0251080 jeunes pousses
-(notamment des
-espèces de Brassica)
-0252010 épinards
-0252030 cardes/Feuilles
-de bettes
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0270020 cardons
+0140020 cerises
+0140030 pêches
+0140990 autres «fruits à
+noyau»
+0150000 baies et petits fruits
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0231000 solanacées
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
 
 annexe du règlement
-(UE) no 1317/2013
+(CE) no 149/2008
 annexe du règlement
-(CE) no 839/2008
-0.02
-0.02
+(UE) no 491/2014
 annexe du règlement
-(CE) no 839/2008
+(UE) no 1127/2014
+
+0.3
+0.4
+0.4
+0.05
+
+annexe du règlement
+(UE) no 893/2010
 "
 "
-0.1
-0.2
-0.3
-0.3
-0.5
-0.3
-0.1
-0.1
-0.1
-0.2
-0.2
-0.3
-0.2
-0.2
-0.2
-1
-1
-1
+autes
 
-sauf bettes à cardes
-(côtes de bettes)
+(*)
 annexe du règlement
-(CE) no 839/2008
+(UE) no 893/2010
+"
+"
+"
+"
 "
 
-0.2
+0.1
+annexe du règlement
+(UE) no 893/2010
 
-79
+83
 
 817.021.23
 
@@ -11885,6 +12404,34 @@ soluble
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Florasulam
+Fluazifop-P-butyl
+(fluazifop acide
+(libre et combiné))
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+84
 
 3
 
@@ -11902,22 +12449,204 @@ mg/kg
 
 Remarques
 
+0239000 autres légumes-fruits
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0.05
+0260000 légumineuses potagères (fraîches)
+0260040 pois frais, écossés
+0.7
+0270000 légumes à tiges
+0280000 champignons, mousses
+et lichens
+0290000 algues et organismes
+procharyotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0211000 pommes de terre
+0213010 betteraves rouges
+0213020 carottes
+0213030 céleris-raves
+0213040 raiforts
+0213090 scorsonères (salsifis
+noirs)
+0220020 oignons
+
+(*) sauf pois frais,
+écossés
+annexe du règlement
+(UE) no 893/2010
+"
+"
+"
+"
+"
+"
+"
+"
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0152000 fraises
+
+"
+"
+"
+
+annexe du règlement
+(UE) no 1317/2013
+annexe du règlement
+(CE) no 839/2008
+0.02
+0.02
+annexe du règlement
+(CE) no 839/2008
+"
+"
+0.1
+0.2
+0.3
+0.3
+0.5
+0.3
+0.1
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+"
+"
+"
+"
+"
+"
+"
+
+0220030
+0231010
+0241010
+0241020
+0242020
+0244000
+0251020
+
+"
+"
+
+0251030
+0251080
+
+"
+"
+
+0252010
+0252030
+
+"
+
+0256000
+
+"
+
+0260000
+
+"
+"
+"
+"
+"
+
+0270020
 0270040
 0270060
 0401050
 0401060
 
+"
+"
+
+0401070
+0500000
+
+"
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+échalotes
+tomates
+brocolis
+choux-fleurs
+chou pomme
+choux-raves
+salade, Lactuca
+sativa L.
+chicorée
+jeunes pousses
+(notamment des
+espèces de Brassica)
+épinards
+cardes/Feuilles
+de bettes
+fines herbes et fleurs
+comestibles
+légumineuses potagères (fraîches)
+cardons
 fenouil
 poireaux
 graines de tournesol
 graines de colza
 (grosse navette)
-0401070 fèves de soja
-0500000 céréales
+fèves de soja
+céréales
 
-"
-"
-"
+0.1
+0.1
+0.2
+0.2
+0.3
+0.2
+0.2
 
 Fluaziname
 
@@ -11936,17 +12665,74 @@ terrestres
 "
 "
 "
+
+F
+F
+F
+
+0120000 fruits à coque
+0130000 fruits à pépins
+0130010 pommes
+
+"
+"
+"
+"
+
+0.2
+1
+1
+1
+
+sauf bettes à cardes
+(côtes de bettes)
+annexe du règlement
+(CE) no 839/2008
+"
+
+0.2
+0.1
+0.1
+0.2
+1
+5
+annexe du règlement
+(CE) no 839/2008
+"
+"
+"
+0.2
+annexe du règlement
+(CE) no 839/2008
+
+0.2
+0.3
+
+annexe du règlement
+(UE) no 251/2013
+"
+sauf pommes
+
+85
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
 "
 
 F
-F
-F
-F
 
-0120000
-0130000
-0130010
-0140000
+0140000 fruits à noyau
 
 "
 
@@ -11987,22 +12773,16 @@ F
 "
 "
 "
+"
 
 F
 F
 F
+F
 
-"
-"
-"
-"
+Flubendiamide
 
-80
-
-fruits à coque
-fruits à pépins
-pommes
-fruits à noyau
+F
 
 0153000 fruits de ronces
 (espèces de Rubus)
@@ -12019,83 +12799,6 @@ et cacao
 0700000 houblon
 0800000 épices
 0900000 plantes sucrières
-
-0.1
-0.1
-0.2
-1
-5
-annexe du règlement
-(CE) no 839/2008
-"
-"
-"
-0.2
-
-0.2
-0.3
-
-annexe du règlement
-(CE) no 839/2008
-annexe du règlement
-(UE) no 251/2013
-"
-sauf pommes
-annexe du règlement
-(UE) no 251/2013
-0.5
-annexe du règlement
-(UE) no 251/2013
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-"
-
-F
-
-Flubendiamide
-
-F
-
 1000000 produits d’origine
 animale – animaux
 terrestres
@@ -12138,17 +12841,7 @@ F
 
 "
 "
-"
 
-F
-F
-F
-
-"
-"
-"
-
-F
 F
 F
 
@@ -12161,6 +12854,107 @@ et baies
 légumes-tubercules
 0220000 légumes-bulbes
 0230000 légumes-fruits
+
+86
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+fruits à coque
+fruits à pépins
+fruits à noyau
+raisin de table
+raisins de cuve
+fraises
+
+annexe du règlement
+(UE) no 251/2013
+0.5
+annexe du règlement
+(UE) no 251/2013
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 364/2014
+"
+"
+"
+1
+2
+annexe du règlement
+(UE) no 364/2014
+"
+"
+"
+"
+"
+"
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
 0241000 choux (développement de
 l’inflorescence)
 0242000 choux pommés
@@ -12205,34 +12999,46 @@ F
 F
 F
 
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisin de table
-raisins de cuve
-fraises
+"
 
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
+F
 
 "
-annexe du règlement
-(UE) no 364/2014
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
 "
 "
 "
-1
-2
-annexe du règlement
-(UE) no 364/2014
 "
-"
-"
-"
-"
-"
+
+F
+F
+F
+F
+
 "
 0.01
 1.5
@@ -12252,79 +13058,14 @@ sativa L.
 (*) sauf épinards
 
 7.5
-annexe du règlement
-(UE) no 364/2014
-"
-"
-"
 
-81
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-Flucycloxuron
-
-F
-
-Flucythrinate
-
-F
-
-Fludioxonil
-
-F
-
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0.01
 0270030 céleri en branches
 1.5
 0280000 champignons,
@@ -12343,13 +13084,53 @@ et cacao
 1000000 produits d’origine
 animale – animaux
 terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0110000 agrumes
+
+annexe du règlement
+(UE) no 364/2014
+"
+"
+"
+"
+(*) sauf céléri en
+branches
+annexe du règlement
+(UE) no 364/2014
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+87
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+Flucycloxuron
+
+F
+
+Flucythrinate
+
+F
+
+Fludioxonil
+
+F
 
 "
 "
@@ -12361,19 +13142,11 @@ F
 F
 F
 
-0120000
-0130000
-0140000
-0151000
-
 "
 "
 
 F
 F
-
-0152000
-0153000
 
 "
 "
@@ -12383,17 +13156,49 @@ F
 F
 F
 
-0154010
-0154020
-0154030
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+
+F
+F
 
 "
 
 F
 
-0154040
+"
 
-82
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+88
 
 3
 
@@ -12411,39 +13216,59 @@ mg/kg
 
 Remarques
 
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisins de table et
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110000 agrumes
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0151000 raisins de table et
 raisins de cuve
-fraises
-fruits de ronces
+0152000 fraises
+0153000 fruits de ronces
 (espèces de Rubus)
-myrtilles
-airelles canneberges
-groseilles (rouges,
+0154010 myrtilles
+2
+0154020 airelles canneberges 2
+3
+0154030 groseilles (rouges,
 blanches ou noirescassis)
-groseilles à maquereau
-
-"
+0154040 groseilles à maque2
+reau
+0154050 cynorhodons
 0.01
+0154060 mûres (Morus spp.) 0.01
+0154070 azeroles/nèfles
+0.01
+méditerranéennes
+0154080 sureau noir
+0.8
+0154990 autres «autres baies 0.01
+et petits fruits»
+0161000 fruits divers à peau
+comestible
+0162000 petits fruits avec peau
+non comestible et
+de petite taille
+0.01
+0163000 autres fruits à peau
+non comestible et
+de grande taille
+0163010 avocats
+0.4
+0163030 mangues
+2
+0163050 grenades
+3
+0163080 ananas
+7
+0211000 pommes de terre
+1
 
-(*) sauf céléri en
-branches
-annexe du règlement
-(UE) no 364/2014
-"
-"
-"
-"
-"
-"
-"
-"
-"
 annexe du règlement
 (CE) no 149/2008
 annexe du règlement
@@ -12457,10 +13282,15 @@ annexe du règlement
 "
 "
 
-2
-2
-3
-2
+(*)
+(*)
+(*)
+
+(*)
+annexe du règlement
+(UE) no 79/2014
+"
+(*) autres
 
 817.021.23
 
@@ -12479,27 +13309,7 @@ soluble
 3
 
 "
-"
-"
 
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
 F
 
 "
@@ -12546,6 +13356,28 @@ F
 F
 F
 F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
 F
 
 "
@@ -12570,35 +13402,13 @@ mg/kg
 
 Remarques
 
-0154050 cynorhodons
-0154060 mûres (Morus spp.)
-0154070 azeroles/nèfles
-méditerranéennes
-0154080 sureau noir
-0154990 autres «autres baies
-et petits fruits»
-0160000 fruits divers
-
-0.01
-0.01
-0.01
-
-(*)
-(*)
-(*)
-
-0.8
-0.01
-
-(*)
-
-0211000 pommes de terre
-1
 0212000 légumes-racines et
 légumes-tubercules
 tropicaux
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
+0213000 autres légumes-racines
+et légumes-tubercules
+à l’exception des
+betteraves sucrières
 0220000 légumes-bulbes
 0231000 solanacées
 0.01
@@ -12606,8 +13416,8 @@ sucrières
 1
 0231020 poivrons
 1
-0231030 aubergines
 1
+0231030 aubergines
 0232000 cucurbitacées à peau 0.4
 comestible
 0232010 concombres
@@ -12630,9 +13440,21 @@ comestibles
 1
 non écossés
 0260020 haricots frais, écossés 0.2
+0260030 pois frais,
+1
+non écossés
+0.05
+0260040 pois frais, écossés
+0260050 lentilles fraîches
+0.05
+0260990 autres «légumineuses 0.01
+potagères (fraîches)»
+0270000 légumes à tiges
+0280000 champignons, mousses
+et lichens
+0290000 algues et organismes
+procharyotes
 
-annexe du règlement
-(UE) no 79/2014
 annexe du règlement
 (UE) no 79/2014
 "
@@ -12654,7 +13476,13 @@ annexe du règlement
 annexe du règlement
 (UE) no 79/2014
 
-83
+(*)
+annexe du règlement
+(UE) no 79/2014
+"
+"
+
+89
 
 817.021.23
 
@@ -12668,30 +13496,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-
-F
 
 "
 "
@@ -12724,14 +13528,25 @@ de tous les composés
 contenant la fraction
 N-fluorophényl-Nisopropyl exprimée
 en équivalent flufénacet)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Flufenoxuron
-F
 Flufenzine
 "
 Flumioxazine
-Fluometuron
 
-84
+90
+
+F
 
 3
 
@@ -12749,20 +13564,6 @@ mg/kg
 
 Remarques
 
-0260030 pois frais,
-1
-non écossés
-0260040 pois frais, écossés
-0.05
-0260050 lentilles fraîches
-0.05
-0260990 autres «légumineuses 0.01
-potagères (fraîches)»
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
@@ -12780,10 +13581,32 @@ et cacao
 1000000 produits d’origine
 animale – animaux
 terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
+0100000 fruits
+0.05
 
+0200000 légumes
+0.05
+0211000 pommes de terre
+0.1
+0300000 légumineuses séchées 0.05
+0400000 graines et fruits
+0.05
+oléagineux
+0500000 céréales
+0.05
+0500010 orge
+0.1
+0500090 froment (blé)
+0.1
+0600000 thé, café, infusions
+0.05
+et cacao
+0700000 houblon
+0.05
+0800000 épices
+0.05
+0900000 plantes sucrières
+0.05
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -12794,15 +13617,7 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 
-(*)
-annexe du règlement
-(UE) no 79/2014
-"
-"
 "
 "
 (*) sauf blé, maïs
@@ -12813,16 +13628,16 @@ annexe du règlement
 "
 "
 "
-annexe du règlement
-(CE) no 149/2008
+
+sauf pommes de terre
+
+autes
 
 annexe du règlement
 (CE) no 1050/2009
 
 annexe du règlement
 (CE) no 149/2008
-annexe du règlement
-(CE) no 839/2008
 
 817.021.23
 
@@ -12837,6 +13652,8 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+Fluometuron
 
 3
 
@@ -12856,6 +13673,9 @@ Remarques
 
 Fluopicolide
 
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 0110000 agrumes
 
 "
@@ -12906,7 +13726,6 @@ l’inflorescence)
 "
 "
 "
-"
 
 fruits à coque
 fruits à pépins
@@ -12921,6 +13740,8 @@ fraises
 feuilles»
 0244000 choux-raves
 
+annexe du règlement
+(CE) no 839/2008
 annexe du règlement
 (UE) no 737/2014
 "
@@ -12957,7 +13778,6 @@ similaires
 0255000 endives (chicons)
 0256000 fines herbes et fleurs
 comestibles
-0260000 légumineuses potagères (fraîches)
 
 annexe du règlement
 (UE) no 737/2014
@@ -12969,9 +13789,8 @@ annexe du règlement
 "
 "
 "
-"
 
-85
+91
 
 817.021.23
 
@@ -12988,6 +13807,35 @@ soluble
 
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Fluopyram
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+92
 
 3
 
@@ -13005,8 +13853,7 @@ mg/kg
 
 Remarques
 
-Fluopyram
-
+0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
 0280000 champignons,
 mousses et lichens
@@ -13025,70 +13872,27 @@ et cacao
 animale – animaux
 terrestres
 0110000 agrumes
-
-"
-"
-"
-"
-"
-"
-"
-
-0120000
-0130000
-0140010
-0140020
-0140030
-0140040
-0140990
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-86
-
-fruits à coque
-fruits à pépins
-abricots
-cerises
-pêches
-prunes
-autres «fruits à
+0120000 fruits à coque
+0130000 fruits à pépins
+0140010 abricots
+0140020 cerises
+0140030 pêches
+0140040 prunes
+0140990 autres «fruits à
 noyau»
 0150000 baies et petits fruits
 0151000 raisins de table et
 raisins de cuve
 0152000 fraises
 0160000 fruits divers
-
 0210000 légumes-racines et
 légumes-tubercules
 0220000 légumes-bulbes
 0231010 tomates
 0231020 poivrons
 0231030 aubergines
-0231040 okras, camboux
-0231990 autres «solanacées»
 
+"
 "
 "
 "
@@ -13109,13 +13913,11 @@ annexe du règlement
 0.7
 0.4
 0.01
-
-(*)
-
 3
 
-sauf raisins de table
-et raisins de cuve,
+(*)
+sauf raisins de table et
+raisins de cuve,
 fraises
 
 1.5
@@ -13127,10 +13929,6 @@ annexe du règlement
 0.9
 0.8
 0.9
-0.01
-0.1
-
-(*)
 
 817.021.23
 
@@ -13176,7 +13974,6 @@ soluble
 "
 "
 "
-"
 
 3
 
@@ -13194,6 +13991,9 @@ mg/kg
 
 Remarques
 
+0231040 okras, camboux
+0.01
+0231990 autres «solanacées» 0.1
 0232000 cucurbitacées à peau
 comestible
 0233000 cucurbitacées à peau
@@ -13212,11 +14012,12 @@ sativa L.
 similaires
 0253000 feuilles de vigne
 0254000 cresson d’eau
+0.3
 0255000 endives (chicons)
 0256000 fines herbes et fleurs
 comestibles
-0260000 légumineuses pota- 0.1
-gères (fraîches)
+0.1
+0260000 légumineuses potagères (fraîches)
 0260010 haricots frais,
 0.9
 non écossés
@@ -13227,31 +14028,28 @@ non écossés
 0260040 pois frais, écossés
 0270000 légumes à tiges
 0.1
-0.01
 0270010 asperges
+0.01
 0270050 artichauts
 0.5
 0270060 poireaux
 0.7
-0270080 pousses de bambou 0.01
-0270090 coeurs de palmier
+0270080 pousses de bambou
 0.01
-0280000 champignons,
-mousses et lichens
+0.01
+0270090 coeurs de palmier
+0280000 champignons, mousses
+et lichens
 0290000 algues et organismes
-procaryotes
+procharyotes
 0300000 légumineuses séchées
+0.3
 0400000 graines et fruits
 oléagineux
-0500000 céréales
-0.1
-0500060 riz
-0.01
-0500070 seigle
-0.8
-1.5
-0500080 sorgho
+0401020 arachides
+0.03
 
+(*)
 annexe du règlement
 (UE) no 491/2014
 "
@@ -13264,11 +14062,11 @@ annexe du règlement
 (UE) no 491/2014
 "
 "
-"
-"
-autres
+annexe du règlement
+(UE) no 491/2014
+autes
 
-autres
+autes
 (*)
 
 (*)
@@ -13277,11 +14075,9 @@ annexe du règlement
 (UE) no 491/2014
 "
 "
-"
 autres
-(*)
 
-87
+93
 
 817.021.23
 
@@ -13296,6 +14092,14 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -13325,32 +14129,12 @@ F
 "
 "
 "
-"
-"
 
 F
 F
 F
-F
-F
 
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-
-F
-
-88
+94
 
 3
 
@@ -13368,6 +14152,25 @@ mg/kg
 
 Remarques
 
+0401060 graines de colza
+1
+(grosse navette)
+0401070 fèves de soja
+0.2
+0401090 graines de coton
+0.1
+0.1
+0401990 autres «graines
+oléagineuses»
+0500000 céréales
+0.1
+autes
+0500060 riz
+0.01 (*)
+0.8
+0500070 seigle
+0500080 sorgho
+1.5
 0500090 froment (blé)
 0.8
 0600000 thé, café, infusions
@@ -13378,8 +14181,8 @@ et cacao
 "
 0800000 épices
 "
-"
 0900000 plantes sucrières
+"
 1000000 produits d’origine
 "
 animale – animaux
@@ -13388,8 +14191,8 @@ terrestres
 0.005 (*)
 0700000 houblon
 0.02
-0.02
 0800000 épices
+0.02
 toutes les denrées
 annexe du règlement
 alimentaires selon le
@@ -13404,49 +14207,29 @@ alimentaires selon le
 décret de la colonne 6
 toutes les denrées
 annexe du règlement
-alimentaires selon le
 (CE) no 839/2008
+alimentaires selon le
 décret de la colonne 6
 toutes les denrées
 annexe du règlement
-alimentaires selon le
 (CE) no 149/2008
+alimentaires selon le
 décret de la colonne 6
 0110000 agrumes
 annexe du règlement
 (CE) no 149/2008
 0120000 fruits à coque
 "
-0130000 fruits à pépins
 0.2
+0130000 fruits à pépins
 0140000 fruits à noyau
 annexe du règlement
 (CE) no 149/2008
-0150000 baies et petits fruits
 "
+0150000 baies et petits fruits
 0160000 fruits divers
 "
 0200000 légumes
-"
-0300000 légumineuses séchées
-"
-"
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0.05
-sauf blé, orge, seigle
-0.1
-0500010 orge
-0500070 seigle
-0.1
-0500090 froment (blé)
-0.1
-0600000 thé, café, infusions
-annexe du règlement
-(CE) no 149/2008
-et cacao
-0700000 houblon
 "
 
 817.021.23
@@ -13464,8 +14247,28 @@ Lipo- Code UE
 soluble
 
 "
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+"
 Flurochloridone
 
+F
 F
 
 Fluroxypyr (somme
@@ -13491,6 +14294,20 @@ mg/kg
 
 Remarques
 
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0.05
+0500010 orge
+0.1
+0.1
+0500070 seigle
+0500090 froment (blé)
+0.1
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
 0800000 épices
 toutes les denrées
 alimentaires selon le
@@ -13498,14 +14315,6 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
-
-"
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 822/2009,
-rectificatif du
-10.03.2010
 
 Flusilazole
 
@@ -13555,17 +14364,40 @@ F
 "
 "
 "
+
+F
+F
+F
+F
+
+Flurtamone
+
+"
+"
+sauf blé, orge, seigle
+
+annexe du règlement
+(CE) no 149/2008
+"
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 822/2009,
+rectificatif du
+10.03.2010
+annexe du règlement
+(CE) no 839/2008
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 703/2014
 "
 
-F
-F
-F
-F
-F
-
-"
-
-F
+0.1
+annexe du règlement
+(UE) no 703/2014
+0.1
 
 0153000 fruits de ronces
 (espèces de Rubus)
@@ -13575,8 +14407,58 @@ et baies
 0200000 légumes
 0300000 légumineuses séchées
 0401000 graines oléagineuses 0.01
-0401060 graines de colza
+
+annexe du règlement
+(UE) no 703/2014
+"
+"
+"
+"
+"
+(*) sauf graines de colza
+
+95
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+"
+
+F
+
+"
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 0.1
+
+F
+
+0401060 graines de colza
 (grosse navette)
 0402000 fruits oléagineux
 
@@ -13598,11 +14480,23 @@ F
 0500090
 0600000
 
+0.01
+0.2
+0.1
+0.1
+
+"
+"
 "
 
 F
+F
+F
 
-Flurtamone
+"
+Flutolanil
+
+F
 
 céréales
 orge
@@ -13611,69 +14505,10 @@ froment (blé)
 thé, café, infusions
 et cacao
 0700000 houblon
-
-annexe du règlement
-(CE) no 839/2008
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 703/2014
-"
-0.1
-annexe du règlement
-(UE) no 703/2014
-0.1
-
-0.01
-0.2
-0.1
-0.1
-
-annexe du règlement
-(UE) no 703/2014
-"
-"
-"
-"
-"
-(*) sauf graines de colza
-
-annexe du règlement
-(UE) no 703/2014
-(*) autres
-
-annexe du règlement
-(UE) no 703/2014
-"
-
-89
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-"
-
-F
-F
-
 0800000 épices
 0900000 plantes sucrières
 
-"
-Flutolanil
-
-F
+0.01
 
 Flutriafol
 
@@ -13715,15 +14550,6 @@ légumes-tubercules
 comestible
 0233000 cucurbitacées à peau
 non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
 
 "
 "
@@ -13735,31 +14561,8 @@ mousses et lichens
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
 
-90
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
+96
 
 fruits à coque
 fruits à pépins
@@ -13768,8 +14571,13 @@ raisin de table
 raisins de cuve
 fraises
 
-0.01
+annexe du règlement
+(UE) no 703/2014
+(*) autres
 
+annexe du règlement
+(UE) no 703/2014
+"
 "
 (*) sauf betteraves
 sucrières
@@ -13801,13 +14609,6 @@ autres
 annexe du règlement
 (UE) no 737/2014
 "
-"
-"
-"
-"
-"
-"
-"
 
 817.021.23
 
@@ -13823,9 +14624,53 @@ Substance active
 Lipo- Code UE
 soluble
 
+3
+
+"
+"
+"
 "
 
-3
+0234000
+0239000
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+
+0270000
+0280000
+
+"
+
+0290000
+
+"
+"
+
+0300000
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
 
 4
 
@@ -13841,18 +14686,27 @@ mg/kg
 
 Remarques
 
-0290000 algues et organismes
+maïs doux
+autres légumes-fruits
+brassicacées
+légumes-feuilles
+et fines herbes
+légumineuses potagères (fraîches)
+légumes à tiges
+champignons,
+mousses et lichens
+algues et organismes
 procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
+légumineuses séchées
+graines et fruits
 oléagineux
-0500000 céréales
-0600000 thé, café, infusions
+céréales
+thé, café, infusions
 et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
+houblon
+épices
+plantes sucrières
+produits d’origine
 animale – animaux
 terrestres
 
@@ -13863,8 +14717,6 @@ terrestres
 "
 "
 "
-"
-
 "
 "
 "
@@ -13877,22 +14729,6 @@ terrestres
 
 Fluvalinate
 Fluvalinate, tauFluxapyroxad
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0110000 agrumes
-
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0151000
-
 "
 "
 "
@@ -13900,55 +14736,44 @@ décret de la colonne 6
 "
 "
 "
-
 "
 
 F
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisins de table et
-raisins de cuve
-0152000 fraises
 
 les valeurs de taufluvalinate sont
 valables
 annexe du règlement
 (CE) no 149/2008
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110000 agrumes
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0151000 raisins de table et
+raisins de cuve
+0152000 fraises
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+
 annexe du règlement
 (UE) no 491/2014
 "
 "
 "
 0.5
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0211000 pommes de terre
-0.07
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-0220000 légumes-bulbes
-
+4
 annexe du règlement
 (UE) no 491/2014
 "
 "
-"
-annexe du règlement
-(UE) no 491/2014
-"
 
-"
-
-91
+97
 
 817.021.23
 
@@ -13967,6 +14792,35 @@ soluble
 "
 "
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+98
+
 3
 
 4
@@ -13983,25 +14837,148 @@ mg/kg
 
 Remarques
 
-Folpet
+0211000 pommes de terre
+0.07
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumes0.3
+racines et légumestubercules à l’exception des betteraves
+sucrières
+0220000 légumes-bulbes
+0.1
+0220040 oignons de printemps 0.7
+0231000 solanacées
+0.6
+0232000 cucurbitacées à peau 0.2
+comestible
+0233000 cucurbitacées à peau 0.15
+non comestible
+0234000 maïs doux
+0.15
+0239000 autres légumes-fruits 0.01
+0241000 choux (développement 0.07
+de l’inflorescence)
+0241010 brocolis
+2
+0242000 choux pommés
+0.07
+0242010 choux de Bruxelles
+0.3
+0242020 chou pomme
+0.4
+0243000 choux feuilles
+0.07
+0244000 choux-raves
+0.07
+0251000 laitues et salades
+4
+0251030 chicorée
+0.03
+0252000 épinards et feuilles
+0.03
+similaires
+0253000 feuilles de vigne
+0.03
+0.03
+0254000 cresson d’eau
+0255000 endives (chicons)
+0.03
+0256000 fines herbes et fleurs 4
+comestibles
+0260000 légumineuses pota0.01
+gères (fraîches)
+0260010 haricots frais,
+2
+non écossés
+0260020 haricots frais, écossés 0.09
+2
+0260030 pois frais,
+non écossés
+0260040 pois frais, écossés
+0.3
 
-0230000 légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
+annexe du règlement
+(UE) no 491/2014
+
+sauf oignons de
+printemps
+
+(*)
+sauf brocolis
+
+autres
+
+sauf chicorée
+
+(*) autres
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
+0.01
+0270060 poireaux
+0.7
+0280000 champignons, mousses
+et lichens
 0290000 algues et organismes
-procaryotes
+procharyotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
 0500000 céréales
 0600000 thé, café, infusions
+0.01
 et cacao
+0633000 racines «plantes
+0.3
+à infusion»
 0700000 houblon
+
+Folpet
+
 0800000 épices
 0900000 plantes sucrières
 1000000 produits d’origine
@@ -14026,19 +15003,9 @@ terrestres
 0152000
 
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
-92
+0153000 fruits de ronces
+(espèces de Rubus)
 
 fruits à coque
 fruits à pépins
@@ -14048,28 +15015,27 @@ raisin de table
 raisins de cuve
 fraises
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
 3
 1
 2
 3
 5
 
+(*) sauf poireaux
+annexe du règlement
+(UE) no 491/2014
+"
+"
+"
+"
+(*) sauf racines «plantes
+à infusion»
+
+annexe du règlement
+(UE) no 491/2014
+"
+"
+"
 annexe du règlement
 (UE) no 251/2013
 (modification de
@@ -14089,11 +15055,13 @@ l’annexe II) et annexe
 du règlement (CE)
 no 149/2008 (modification de l’annexe
 IIIB)
+"
+
+99
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -14125,8 +15093,6 @@ Remarques
 "
 "
 
-0153000 fruits de ronces
-(espèces de Rubus)
 0154000 autres petits fruits
 et baies
 0160000 fruits divers
@@ -14174,24 +15140,26 @@ et fines herbes
 "
 "
 "
-"
 
 "
 "
 "
 "
 "
+
+100
 
 solanacées
 0.02
 tomates
 2
-aubergines
 2
+aubergines
 cucurbitacées à peau
 comestible
 
-"
+1
+
 "
 "
 "
@@ -14224,13 +15192,10 @@ IIIB)
 sauf céleri en
 branches
 
-1
-
-93
-
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -14323,14 +15288,10 @@ de) formétanate)
 "
 "
 "
-"
 
 0220000
 0231000
 0231010
-0231030
-
-94
 
 fruits à coque
 fruits à pépins
@@ -14348,7 +15309,6 @@ légumes-tubercules
 légumes-bulbes
 solanacées
 tomates
-aubergines
 
 annexe du règlement
 (UE) no 251/2013
@@ -14385,15 +15345,15 @@ annexe du règlement
 
 0.01
 0.07
-0.07
 
 "
 (*) autres
 
+101
+
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -14423,6 +15383,7 @@ soluble
 "
 "
 "
+"
 Formothion
 Fosétyl-Al (somme
 du fosétyl, de l’acide
@@ -14433,7 +15394,8 @@ en fosétyl)
 "
 "
 "
-"
+
+102
 
 3
 
@@ -14451,13 +15413,25 @@ mg/kg
 
 Remarques
 
-0232000 cucurbitacées à peau 0.01
+0231030 aubergines
+0232000 cucurbitacées à peau
 comestible
 0232020 Cornichons
-0.2
-0233000 cucurbitacées à peau 0.3
+0233000 cucurbitacées à peau
 non comestible
 0234000 maïs doux
+
+0.07
+0.01
+0.2
+0.3
+
+annexe du règlement
+(UE) no 61/2014
+"
+"
+"
+
 0239000 autres légumes-fruits
 0240000 brassicacées
 0250000 légumes-feuilles
@@ -14489,15 +15463,9 @@ décret de la colonne 6
 0130000 fruits à pépins
 0140000 fruits à noyau
 0150000 baies et petits fruits
-0160000 fruits divers
 
 (*) sauf cornichons
 
-annexe du règlement
-(UE) no 61/2014
-"
-"
-"
 "
 "
 "
@@ -14513,20 +15481,18 @@ annexe du règlement
 annexe du règlement
 (CE) no 149/2008
 annexe du règlement
-(UE) no 737/2014
+(UE) no 2016/1003
 
 "
 120
 annexe du règlement
-(UE) no 737/2014
+(UE) no 2016/1003
 "
-"
-
-95
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -14541,6 +15507,21 @@ soluble
 "
 "
 "
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -14548,25 +15529,6 @@ soluble
 "
 Fosthiazate
 Fuberidazole
-Furathiocarb
-Glufosinate (somme
-du glufosinate, de ses
-sels, MPP et NAG,
-exprimée en équivalents du glufosinate)
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-96
 
 3
 
@@ -14584,7 +15546,27 @@ mg/kg
 
 Remarques
 
-0200000 légumes
+0160000 fruits divers
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+0213030 céleris-raves
+0213040 raiforts
+0213080 radis
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons, mousses
+et lichens
+0290000 algues et organismes
+procharyotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
@@ -14603,6 +15585,100 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+
+"
+"
+"
+2
+
+(*) autres
+
+8
+4
+25
+annexe du règlement
+(UE) no 2016/1003
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+
+103
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+Furathiocarb
+Glufosinate (somme
+du glufosinate, de ses
+sels, MPP et NAG,
+exprimée en équivalents du glufosinate)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+
+104
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -14624,19 +15700,31 @@ pêches
 prunes
 baies et petits fruits
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
+0161000 fruits divers à peau
+comestible
+0162000 petits fruits avec
+peau non comestible
+et de petite taille
+0162010 kiwis
+0163000 autres fruits à peau
+non comestible et
+de grande taille
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0241000 choux (développement de
+l’inflorescence)
+0242000 choux pommés
+0243010 choux de Chine
+0243020 choux verts
+0243990 autres «choux à
+feuilles»
+
 annexe du règlement
 (UE) no 899/2012
 annexe du règlement
@@ -14647,20 +15735,6 @@ annexe du règlement
 0.1
 0.5
 
-0161000 fruits divers à peau
-comestible
-0.1
-0162000 petits fruits avec
-peau non comestible
-et de petite taille
-0162010 kiwis
-0.5
-0163000 autres fruits à peau
-non comestible et
-de grande taille
-0.1
-0211000 pommes de terre
-
 "
 "
 autres
@@ -14668,10 +15742,25 @@ autres
 annexe du règlement
 (UE) no 491/2014
 "
+0.1
+
 sauf kiwis
 
+0.5
 annexe du règlement
 (UE) no 491/2014
+0.1
+annexe du règlement
+(UE) no 491/2014
+"
+
+"
+"
+"
+"
+0.3
+0.1
+0.5
 
 817.021.23
 
@@ -14686,34 +15775,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 3
 
@@ -14731,24 +15792,14 @@ mg/kg
 
 Remarques
 
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0241000 choux (développement de
-l’inflorescence)
-0242000 choux pommés
-0243010 choux de Chine
-0.3
-0243020 choux verts
-0.1
-0243990 autres «choux à
-0.5
-feuilles»
+"
+
 0244000 choux-raves
+
+"
+"
+"
+
 0251000 laitues et salades
 0.1
 0251010 mâche
@@ -14770,56 +15821,20 @@ gères (fraîches)
 non écossés
 0260020 haricots frais, écossés 1.5
 0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées 3
-0300010 haricots séchés
-0.1
-
-annexe du règlement
-(UE) no 491/2014
-"
 
 "
 "
 "
 "
-
-annexe du règlement
-(UE) no 491/2014
-autres
-
-annexe du règlement
-(UE) no 491/2014
 "
 "
 "
 "
-autres
-
-annexe du règlement
-(UE) no 491/2014
 "
 "
-sauf haricots séchés
-
-97
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
+"
+"
+"
 "
 "
 "
@@ -14831,50 +15846,14 @@ Glyphosate
 Guazatine
 "
 "
-Halauxifène-méthyl F
-(somme du halauxifène-méthyl et de
-halauxifène, exprimée en halauxifèneméthyl)
-Haloxyfop (somme F
-de haloxyfop,
-haloxyfop-R, ester
-méthylique de
-haloxyfop-R et éléments combinés de
-haloxyfop-R, exprimés en haloxyfop-R)
-"
-"
-"
 
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-98
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées 3
+0300010 haricots séchés
+0.1
 0400000 graines et fruits
 oléagineux
 0500000 céréales
@@ -14895,8 +15874,24 @@ décret de la colonne 6
 0.1
 0800000 épices
 0.1
-0500000 céréales
 
+annexe du règlement
+(UE) no 491/2014
+autres
+
+annexe du règlement
+(UE) no 491/2014
+"
+"
+"
+"
+autres
+
+annexe du règlement
+(UE) no 491/2014
+"
+"
+sauf haricots séchés
 annexe du règlement
 (UE) no 491/2014
 "
@@ -14907,6 +15902,88 @@ annexe du règlement
 "
 annexe du règlement
 (UE) no 293/2013
+
+105
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+Halauxifène-méthyl F
+(somme du halauxifène-méthyl et de
+halauxifène, exprimée en halauxifèneméthyl)
+Haloxyfop (somme F
+de haloxyfop,
+haloxyfop-R, ester
+méthylique de
+haloxyfop-R et éléments combinés de
+haloxyfop-R, exprimés en haloxyfop-R)
+"
+"
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+
+106
+
+F
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0500000 céréales
 
 annexe du règlement
 (UE) no 2016/67
@@ -14923,22 +16000,55 @@ tropicaux
 0213000 autres légumes0.1
 racines et légumestubercules à l’exception des betteraves
 sucrières
-0.1
 0220000 légumes-bulbes
-0.2
+0.1
 0220020 oignons
+0.2
 0220040 oignons de printemps 0.2
 0231000 solanacées
 0.05
 0231010 tomates
 0.1
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+0239000 autres légumes-fruits
+0240000 brassicacées
+0.1
+0251000 laitues et salades
+0.05
 
 "
 "
+
+0251020 salade, Lactuca
+0.1
+sativa L.
+0.3
+0251080 jeunes pousses
+(notamment des
+espèces de Brassica)
+0252000 épinards et feuilles
+similaires
 
 autres
 
 sauf tomates
+annexe du règlement
+(CE) no 149/2008
+"
+"
+"
+sauf salade, Lactuca
+sativa L., jeunes
+pousses (notamment
+des espèces de
+Brassica)
+
+annexe du règlement
+(CE) no 149/2008
 
 817.021.23
 
@@ -14955,71 +16065,16 @@ Lipo- Code UE
 soluble
 
 "
-
-F
-
-"
-
-F
-
 "
 "
 "
-"
-
-F
-F
-F
-
-"
-"
-"
-
-F
-
-"
-"
-"
-"
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-HCH (isomère
-gamma-HCH,
-Lindane)
-
-F
-F
-F
-F
 
 3
+
+0253000
+0254000
+0255000
+0256000
 
 4
 
@@ -15035,125 +16090,32 @@ mg/kg
 
 Remarques
 
-0232000 cucurbitacées à peau
-comestible
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0240000 brassicacées
-0.1
-0251000 laitues et salades
-0.05
+F
 
-0251020 salade, Lactuca
-0.1
-sativa L.
-0.3
-0251080 jeunes pousses
-(notamment des
-espèces de Brassica)
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
+feuilles de vigne
+cresson d’eau
+endives (chicons)
+fines herbes et fleurs
 comestibles
-0260000 légumineuses potagères (fraîches)
+légumineuses potagères (fraîches)
+légumes à tiges
 0.1
-0270000 légumes à tiges
-0280000 champignons,
+champignons,
 mousses et lichens
-0290000 algues et organismes
+algues et organismes
 procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
+légumineuses séchées
+graines et fruits
 oléagineux
-0500000 céréales
-0600000 thé, café, infusions
+céréales
+thé, café, infusions
 et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
+houblon
+épices
+plantes sucrières
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
-
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-sauf salade, Lactuca
-sativa L., jeunes
-pousses (notamment
-des espèces de
-Brassica)
-
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-
-99
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-HCH (somme de
-tous les isomères
-sans gamma-HCH)
-HCH (somme de
-tous les isomères)
-"
-"
-"
-
-F
-
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -15180,18 +16142,6 @@ HCH, beta-
 
 F
 
-Heptachlore/Heptachlore époxyde
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-
 échinodermes
 0.1
 mollusques
@@ -15204,1500 +16154,6 @@ alimentaires selon le
 décret de la colonne 6
 0100000 fruits
 0.01
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-100
-
-0.5
-0.5
-0.1
-
-annexe du règlement
-(CE) no 149/2008
-exprimé sur la partie
-comestible
-
-exprimé sur la partie
-comestible
-"
-"
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-
-(*) calculé en heptachlore
-0200000 légumes
-0.01 (*) "
-0500000 céréales
-0.01 (*) "
-produits céréaliers
-0.002 (*) "
-0610000 thé
-0.02
-"
-0640000 fèves de cacao
-0.02
-"
-0700000 houblon
-0.02
-"
-0800000 épices
-0.1
-"
-exprimé sur la ma1010000 viandes, préparations 0.2
-tière grasse; calculé
-de viande, abats, sang,
-graisses animales
-en heptachlore
-0.1
-"
-1020000 lait, crème, beurre
-et fromage
-1030000 oeufs d’oiseaux
-0.02
-calculé en heptachlore
-poissons
-0.05
-exprimé sur la partie
-comestible; calculé
-en heptachlore
-foie de poisson
-0.2
-calculé en heptachlore
-oeufs de poisson
-0.2
-"
-crustacés
-0.05
-exprimé sur la partie
-comestible; calculé
-en heptachlore
-échinodermes
-0.05
-"
-mollusques
-0.05
-"
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-Hexachlorobenzène
-
-poissons
-
-0.1
-
-exprimé sur la partie
-comestible
-
-"
-"
-"
-
-foie de poisson
-oeufs de poisson
-crustacés
-
-0.5
-0.5
-0.1
-
-"
-"
-"
-
-Imazalil
-
-échinodermes
-0.1
-mollusques
-0.1
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0110000 agrumes
-
-"
-"
-"
-"
-"
-"
-"
-
-0120000
-0130010
-0130020
-0130030
-0130040
-0130050
-0130990
-
-Hexaconazole
-Hexythiazox
-Hydrazide maléique
-Hymexazol
-
-3
-
-"
-
-fruits à coque
-pommes
-poires
-coings
-nèfles
-nèfles du japon
-autres «fruits
-à pépins»
-0140000 fruits à noyau
-
-"
-"
-"
-"
-
-0150000
-0160000
-0211000
-0212000
-
-baies et petits fruits
-fruits divers
-pommes de terre
-légumes-racines et
-légumes-tubercules
-tropicaux
-
-exprimé sur la partie
-comestible
-"
-"
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 899/2012
-annexe du règlement
-(UE) no 592/2012
-annexe du règlement
-(UE) no 777/2013
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 750/2010
-"
-
-0.7
-0.7
-2
-2
-5
-2
-annexe du règlement
-(UE) no 750/2010
-"
-"
-5
-annexe du règlement
-(UE) no 750/2010
-
-101
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Imazamox (Somme
-de l’imazamox et
-de ses sels, exprimée
-en imazamox)
-Imazaquine
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Imidaclopride
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0110000 agrumes
-
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0151010
-
-Imazosulfuron
-
-102
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisin de table
-
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 289/2014
-annexe du règlement
-(UE) no 491/2014
-"
-"
-"
-0.8
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-"
-"
-
-0151020 raisins de cuve
-0152000 fraises
-
-"
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0240000 brassicacées
-0251000 laitues et salades
-2
-0251020 salade, Lactuca
-2
-sativa L.
-0251030 chicorée
-1
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0.05
-0270000 légumes à tiges
-0270020 cardons
-0.5
-0270030 céleri en branches
-1.2
-0270050 artichauts
-0.5
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-1
-annexe du règlement
-(UE) no 491/2014
-"
-"
-"
-"
-"
-"
-"
-autres
-
-annexe du règlement
-(UE) no 491/2014
-"
-"
-"
-"
-"
-autres
-
-annexe du règlement
-(UE) no 491/2014
-"
-"
-"
-"
-"
-"
-"
-
-103
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-"
-Indoxacarb (somme F
-des isomères S et R)
-"
-F
-"
-F
-"
-F
-"
-F
-"
-F
-"
-
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-
-F
-F
-
-104
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-0110000 agrumes
-0120000
-0130000
-0130010
-0130020
-0140000
-
-fruits à coque
-fruits à pépins
-pommes
-poires
-fruits à noyau
-
-0151000 raisins de table et
-raisins de cuve
-0152000 fraises
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0241000 choux (développement de
-l’inflorescence)
-0242010 choux de Bruxelles
-0242020 chou pomme
-0242990 autres «choux
-pommés»
-0243000 choux feuilles
-0243010 choux de Chine
-0244000 choux-raves
-0251000 laitues et salades
-0251010 mâche
-0251020 salade, Lactuca
-sativa L.
-0251060 roquette
-0251080 jeunes pousses
-(notamment des
-espèces de Brassica)
-
-"
-"
-
-0.3
-0.5
-0.5
-
-annexe du règlement
-(UE) no 737/2014
-"
-sauf poires, pommes
-
-annexe du règlement
-(UE) no 737/2014
-2
-annexe du règlement
-(UE) no 737/2014
-"
-"
-"
-"
-"
-"
-"
-0.1
-3
-0.02
-0.4
-2
-
-1
-15
-3
-2
-2
-
-sauf choux de Chine
-annexe du règlement
-(UE) no 737/2014
-autres
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-Iodosulfuron-méthyl
-(somme de iodosulfuron-méthyl et de ses
-sels, exprimée en
-iodosulfuron-méthyl)
-Ioxynil (somme de F
-ioxynil, de ses sels
-et de ses esters,
-exprimés en ioxynil)
-"
-F
-"
-
-F
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0.02
-0270000 légumes à tiges
-0270020 cardons
-3
-0270030 céleri en branches
-2
-0270040 fenouil
-2
-0270050 artichauts
-0.2
-0270070 rhubarbe
-3
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-annexe du règlement
-(UE) no 737/2014
-"
-"
-"
-"
-"
-autres
-
-annexe du règlement
-(UE) no 737/2014
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 289/2014
-
-0100000 fruits
-
-annexe du règlement
-(UE) no 777/2013
-
-0210000 légumes-racines et
-légumes-tubercules
-0220010 ail
-
-"
-0.2
-
-105
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-Iprodione
-"
-"
-"
-
-"
-"
-"
-
-106
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0220020
-0220030
-0220040
-0220990
-
-oignons
-0.2
-échalotes
-0.2
-oignons de printemps 3
-autres «légumes0.01
-bulbes»
-0230000 légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0.01
-0270000 légumes à tiges
-0270060 poireaux
-0.5
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-0100000 fruits
-0211000 pommes de terre
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-0213020 carottes
-0213030 céleris-raves
-0213040 raiforts
-
-0.02
-
-0.5
-0.3
-0.5
-
-(*)
-annexe du règlement
-(UE) no 777/2013
-"
-"
-"
-(*) sauf poireaux
-annexe du règlement
-(UE) no 777/2013
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-"
-"
-autres
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-"
-"
-"
-"
-
-0213060
-0213070
-0213080
-0220000
-
-panais
-0.5
-persil à grosse racine 0.5
-radis
-0.3
-légumes-bulbes
-
-"
-"
-"
-"
-
-0230000
-0241010
-0241020
-0242000
-
-légumes-fruits
-brocolis
-choux-fleurs
-choux pommés
-
-"
-"
-"
-"
-
-0242010
-0243010
-0244000
-0250000
-
-"
-
-0260000
-
-"
-"
-
-0270000
-0290000
-
-"
-"
-
-0300000
-0400000
-
-"
-"
-
-0500000
-0600000
-
-"
-"
-"
-Iprovalicarbe
-
-0700000
-0800000
-0900000
-
-choux de Bruxelles 0.5
-choux de Chine
-5
-choux-raves
-0.1
-légumes-feuilles
-et fines herbes
-légumineuses potagères (fraîches)
-légumes à tiges
-algues et organismes
-procaryotes
-légumineuses séchées
-graines et fruits
-oléagineux
-céréales
-thé, café, infusions
-et cacao
-houblon
-épices
-plantes sucrières
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-fruits
-
-Isoprothiolane
-
-0.1
-0.1
-5
-
-Isoproturon
-
-0100000
-
-"
-"
-"
-
-0200000 légumes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0.05
-
-"
-
-annexe du règlement
-(CE) no 149/2008
-"
-
-sauf choux de
-Bruxelles
-
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 777/2013
-annexe du règlement
-(UE) no 737/2014
-annexe du règlement
-(UE) no 87/2014
-"
-"
-"
-
-107
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-"
-"
-"
-"
-Isopyrazam
-Isoxabène
-Isoxaflutole (somme
-de l’isoxaflutole et
-de son métabolite
-dicétonitrile, exprimée en isoxaflutole)
-Kresoxim-methyl
-F
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale –- animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-annexe du règlement
-(UE) no 87/2014
-"
-"
-"
-"
-
-0110000 agrumes
-
-annexe du règlement
-(UE) no 251/2013
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 364/2014 (modification de l’annexe
-IIIB)
-"
-"
-"
-"
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0120000
-0130000
-0140000
-0151000
-
-"
-"
-
-F
-F
-
-0152000
-0153000
-
-"
-
-F
-
-0154000
-
-"
-
-F
-
-0160000
-
-"
-
-F
-
-0210000 légumes-racines et
-légumes-tubercules
-
-108
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisins de table et
-raisins de cuve
-fraises
-fruits de ronces
-(espèces de Rubus)
-autres petits fruits
-et baies
-fruits divers
-
-annexe du règlement
-(UE) no 364/2014
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 703/2014
-
-"
-"
-1
-annexe du règlement
-(UE) no 251/2013
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 364/2014 (modification de l’annexe
-IIIB)
-"
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0234000
-0239000
-0240000
-0250000
 
 "
 
@@ -16741,6 +16197,16 @@ F
 "
 "
 "
+HCH (isomère
+gamma-HCH,
+Lindane)
+HCH (somme de
+tous les isomères
+sans gamma-HCH)
+HCH (somme de
+tous les isomères)
+"
+"
 "
 
 F
@@ -16751,26 +16217,409 @@ F
 0700000
 0800000
 0900000
-1000000
 
-F
+Heptachlore/Hepta- F
+chlore époxyde
 
-0700000
-0800000
-0110000
+0.5
+0.5
+0.1
 
-F
-F
-F
-
-0120000 fruits à coque
-0130000 fruits à pépins
-0140010 abricots
-
-Lactofen
 "
-LambdaCyhalothrine
 "
+"
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+exprimé sur la partie
+comestible
+
+exprimé sur la partie
+comestible
+"
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+(*) calculé en heptachlore
+
+107
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+F
+"
+F
+Hexachlorobenzène
+"
+"
+"
+"
+"
+"
+Hexaconazole
+Hexythiazox
+
+108
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0200000 légumes
+0.01 (*) "
+0500000 céréales
+0.01 (*) "
+produits céréaliers
+0.002 (*) "
+0610000 thé
+0.02
+"
+0640000 fèves de cacao
+0.02
+"
+0700000 houblon
+0.02
+"
+0800000 épices
+0.1
+"
+1010000 viandes, préparations 0.2
+exprimé sur la
+de viande, abats, sang,
+matière grasse;
+graisses animales
+calculé en heptachlore
+0.1
+"
+1020000 lait, crème, beurre
+et fromage
+1030000 oeufs d’oiseaux
+0.02
+calculé en heptachlore
+poissons
+0.05
+exprimé sur la partie
+comestible; calculé
+en heptachlore
+foie de poisson
+0.2
+calculé en heptachlore
+oeufs de poisson
+0.2
+"
+crustacés
+0.05
+exprimé sur la partie
+comestible; calculé
+en heptachlore
+échinodermes
+0.05
+"
+mollusques
+0.05
+"
+poissons
+0.1
+exprimé sur la partie
+comestible
+foie de poisson
+0.5
+0.5
+oeufs de poisson
+crustacés
+0.1
+exprimé sur la partie
+comestible
+échinodermes
+0.1
+"
+mollusques
+0.1
+"
+toutes les denrées
+annexe du règlement
+alimentaires selon le
+(CE) no 149/2008
+décret de la colonne 6
+toutes les denrées
+annexe du règlement
+alimentaires selon le
+(UE) no 899/2012
+décret de la colonne 6
+toutes les denrées
+annexe du règlement
+alimentaires selon le
+(UE) no 592/2012
+décret de la colonne 6
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+Hydrazide maléique
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+Imazalil
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110000 agrumes
+
+"
+"
+"
+"
+"
+"
+"
+
+0120000
+0130010
+0130020
+0130030
+0130040
+0130050
+0130990
+
+Hymexazol
+
+"
+
+fruits à coque
+pommes
+poires
+coings
+nèfles
+nèfles du japon
+autres «fruits
+à pépins»
+0140000 fruits à noyau
+
+"
+"
+"
+"
+
+0150000
+0160000
+0211000
+0212000
+
+"
+
+0213000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+
+0270000
+0280000
+
+"
+
+0290000
+
+"
+"
+
+0300000
+0400000
+
+annexe du règlement
+(UE) no 777/2013
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 750/2010
+"
+0.7
+0.7
+2
+2
+5
+2
+
+baies et petits fruits
+fruits divers
+pommes de terre
+5
+légumes-racines et
+légumes-tubercules
+tropicaux
+autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+légumes-bulbes
+légumes-fruits
+brassicacées
+légumes-feuilles
+et fines herbes
+légumineuses potagères (fraîches)
+légumes à tiges
+champignons,
+mousses et lichens
+algues et organismes
+procaryotes
+légumineuses séchées
+graines et fruits
+oléagineux
+
+annexe du règlement
+(UE) no 750/2010
+"
+"
+annexe du règlement
+(UE) no 750/2010
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+109
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
 "
 "
 
@@ -16790,20 +16639,242 @@ mg/kg
 
 Remarques
 
-0220000 légumes-bulbes
-0231000 solanacées
-0232000 cucurbitacées à peau 0.5
-comestible
-0233000 cucurbitacées à peau
-non comestible
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
-maïs doux
-autres légumes-fruits
-brassicacées
-légumes-feuilles et
-fines herbes
+"
+"
+
+annexe du règlement
+(CE) no 149/2008
+
+Imidaclopride
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110000 agrumes
+
+"
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151010
+0151020
+0152000
+
+"
+
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0240000 brassicacées
+0251000 laitues et salades
+0251020 salade, Lactuca
+sativa L.
+0251030 chicorée
+0252000 épinards et feuilles
+similaires
+
+"
+"
+"
+"
+Imazamox (Somme
+de l’imazamox et
+de ses sels, exprimée
+en imazamox)
+Imazaquine
+Imazosulfuron
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+110
+
+fruits à coque
+fruits à pépins
+fruits à noyau
+raisin de table
+raisins de cuve
+fraises
+
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+
+annexe du règlement
+(UE) no 289/2014
+annexe du règlement
+(UE) no 491/2014
+"
+"
+"
+0.8
+1
+annexe du règlement
+(UE) no 491/2014
+"
+"
+"
+"
+
+2
+2
+
+"
+"
+"
+autres
+
+1
+annexe du règlement
+(UE) no 491/2014
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+"
+"
+"
+"
+
+0253000
+0254000
+0255000
+0256000
+
+"
+
+0260000
+
+"
+"
+"
+"
+"
+
+0270000
+0270020
+0270030
+0270050
+0280000
+
+"
+
+0290000
+
+"
+"
+
+0300000
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+Indoxacarb (somme
+des isomères S et R)
+"
+"
+"
+"
+"
+
+F
+
+0110000
+
+feuilles de vigne
+cresson d’eau
+endives (chicons)
+fines herbes et fleurs
+comestibles
 légumineuses potagères (fraîches)
 légumes à tiges
+0.05
+cardons
+0.5
+céleri en branches
+1.2
+artichauts
+0.5
 champignons,
 mousses et lichens
 algues et organismes
@@ -16820,12 +16891,918 @@ plantes sucrières
 produits d’origine
 animale – animaux
 terrestres
-houblon
-0.02
-épices
-0.02
 agrumes
 
+F
+F
+F
+F
+F
+
+0120000
+0130000
+0130010
+0130020
+0140000
+
+fruits à coque
+fruits à pépins
+pommes
+poires
+fruits à noyau
+
+"
+
+F
+
+"
+
+F
+
+0151000 raisins de table et
+raisins de cuve
+0152000 fraises
+
+"
+
+F
+
+0153000 fruits de ronces
+(espèces de Rubus)
+
+0.3
+0.5
+0.5
+
+"
+"
+"
+"
+"
+autres
+
+annexe du règlement
+(UE) no 491/2014
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 737/2014
+"
+sauf poires, pommes
+
+annexe du règlement
+(UE) no 737/2014
+2
+annexe du règlement
+(UE) no 737/2014
+"
+
+111
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
+112
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0241000 choux (développement de
+l’inflorescence)
+0242010 choux de Bruxelles
+0242020 chou pomme
+0242990 autres «choux
+pommés»
+0243000 choux feuilles
+0243010 choux de Chine
+0244000 choux-raves
+0251000 laitues et salades
+0251010 mâche
+0251020 salade, Lactuca
+sativa L.
+0251060 roquette
+0251080 jeunes pousses
+(notamment des
+espèces de Brassica)
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0270020 cardons
+0270030 céleri en branches
+0270040 fenouil
+0270050 artichauts
+0270070 rhubarbe
+0280000 champignons,
+mousses et lichens
+
+"
+"
+"
+"
+"
+"
+0.1
+3
+0.02
+0.4
+2
+
+1
+15
+3
+
+sauf choux de Chine
+annexe du règlement
+(UE) no 737/2014
+autres
+
+2
+2
+annexe du règlement
+(UE) no 737/2014
+"
+"
+"
+"
+"
+0.02
+3
+2
+2
+0.2
+3
+
+autres
+
+annexe du règlement
+(UE) no 737/2014
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Iodosulfuron-méthyl
+(somme de iodosulfuron-méthyl et de ses
+sels, exprimée en
+iodosulfuron-méthyl)
+Ioxynil (somme de F
+ioxynil, de ses sels
+et de ses esters,
+exprimés en ioxynil)
+"
+F
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 289/2014
+
+0100000 fruits
+
+annexe du règlement
+(UE) no 777/2013
+
+0210000 légumes-racines et
+légumes-tubercules
+0220010 ail
+0.2
+0220020 oignons
+0.2
+0220030 échalotes
+0.2
+0220040 oignons de printemps 3
+0.01
+0220990 autres «légumesbulbes»
+0230000 légumes-fruits
+
+"
+
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0.01
+0270000 légumes à tiges
+0270060 poireaux
+0.5
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+
+(*)
+annexe du règlement
+(UE) no 777/2013
+"
+"
+"
+(*) sauf poireaux
+annexe du règlement
+(UE) no 777/2013
+"
+
+113
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Iprodione
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0100000 fruits
+
+"
+"
+"
+"
+"
+"
+"
+
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+0213020 carottes
+0213030 céleris-raves
+0213040 raiforts
+0213060 panais
+0213070 persil à grosse racine
+0213080 radis
+0220000 légumes-bulbes
+
+"
+"
+"
+"
+
+0230000
+0241010
+0241020
+0242000
+
+"
+"
+"
+"
+
+0242010
+0243010
+0244000
+0250000
+
+"
+"
+"
+
+"
+"
+
+114
+
+légumes-fruits
+brocolis
+choux-fleurs
+choux pommés
+
+choux de Bruxelles
+choux de Chine
+choux-raves
+légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+"
+"
+0.02
+
+autres
+
+0.5
+0.3
+0.5
+0.5
+0.5
+0.3
+annexe du règlement
+(CE) no 149/2008
+"
+0.1
+0.1
+5
+
+sauf choux de
+Bruxelles
+
+0.5
+5
+0.1
+annexe du règlement
+(CE) no 149/2008
+"
+"
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+Iprovalicarbe
+Isoprothiolane
+Isoproturon
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Isopyrazam
+Isoxabène
+Isoxaflutole (somme
+de l’isoxaflutole et
+de son métabolite
+dicétonitrile, exprimée en isoxaflutole)
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0100000 fruits
+0200000 légumes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0.05
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale –- animaux
+terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 777/2013
+annexe du règlement
+(UE) no 737/2014
+annexe du règlement
+(UE) no 87/2014
+"
+"
+"
+
+annexe du règlement
+(UE) no 87/2014
+"
+"
+"
+"
+annexe du règlement
+(UE) no 364/2014
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 703/2014
+
+115
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+Kresoxim-methyl
+
+F
+
+0110000 agrumes
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0120000
+0130000
+0140000
+0151000
+
+"
+"
+
+F
+F
+
+0152000
+0153000
+
+"
+
+F
+
+0154000
+
+"
+
+F
+
+0160000
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0231000 solanacées
+0232000 cucurbitacées à peau 0.5
+comestible
+0233000 cucurbitacées à peau
+non comestible
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+116
+
+3
+
+0234000
+0239000
+0240000
+0250000
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+fruits à coque
+fruits à pépins
+fruits à noyau
+raisins de table et
+raisins de cuve
+fraises
+fruits de ronces
+(espèces de Rubus)
+autres petits fruits
+et baies
+fruits divers
+
+maïs doux
+autres légumes-fruits
+brassicacées
+légumes-feuilles et
+fines herbes
+0260000 légumineuses potagères (fraîches)
+
+annexe du règlement
+(UE) no 251/2013
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 364/2014 (modification de l’annexe
+IIIB)
+"
+"
+"
+"
+"
+"
+1
+annexe du règlement
+(UE) no 251/2013
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 364/2014 (modification de l’annexe
+IIIB)
+"
 "
 "
 
@@ -16841,45 +17818,60 @@ IIIB)
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-annexe du règlement
-(UE) no 834/2013
-"
-"
-
-0.2
-
-109
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
 2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
 
 4
 
 5
 
 6
-
-Substance active
-
-Lipo- Code UE
-soluble
 
 Denrées alimentaires
 
@@ -16889,25 +17881,57 @@ mg/kg
 
 Remarques
 
+Lactofen
+"
+LambdaCyhalothrine
+"
+"
+"
 "
 "
 "
 "
 
 F
+
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0700000 houblon
+0.02
+0800000 épices
+0.02
+0110000 agrumes
+
+F
+F
+F
+F
 F
 F
 F
 
+0120000
+0130000
+0140010
 0140020
 0140030
 0140040
 0140990
-
-0.3
-0.2
-0.2
-0.1
 
 "
 "
@@ -16942,78 +17966,9 @@ F
 
 0162000
 
-"
-
-F
-
-0163000
-
-"
-"
-"
-
-F
-F
-F
-
-0163020
-0163030
-0210000
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-0220000
-0220020
-0231010
-0231020
-0231030
-0231040
-0231990
-0232000
-
-"
-"
-"
-
-F
-F
-F
-
-0232010
-0232030
-0233000
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0234000
-0239000
-0241010
-0241020
-
+fruits à coque
+fruits à pépins
+abricots
 cerises
 pêches
 prunes
@@ -17031,35 +17986,29 @@ comestible
 petits fruits avec
 peau non comestible
 et de petite taille
-autres fruits à peau
-non comestible et
-de grande taille
-bananes
-mangues
-légumes-racines et
-légumes-tubercules
-légumes-bulbes
-oignons
-tomates
-poivrons
-aubergines
-okras, camboux
-autres «solanacées»
-cucurbitacées à peau
-comestible
-concombres
-courgettes
-cucurbitacées à peau
-non comestible
-maïs doux
-autres légumes-fruits
-brocolis
-choux-fleurs
 
-110
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
-3
+annexe du règlement
+(UE) no 834/2013
+"
+"
 
+0.2
+0.3
+0.2
+0.2
+0.1
 0.2
 0.2
 0.5
@@ -17068,6 +18017,165 @@ annexe du règlement
 "
 "
 "
+
+117
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+0163000 autres fruits à peau
+non comestible et
+de grande taille
+0163020 bananes
+0163030 mangues
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0220020 oignons
+0231010 tomates
+0231020 poivrons
+0231030 aubergines
+0231040 okras, camboux
+0231990 autres «solanacées»
+0232000 cucurbitacées à peau
+comestible
+0232010 concombres
+0232030 courgettes
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+0239000 autres légumes-fruits
+0241010 brocolis
+0241020 choux-fleurs
+0241990 autres «choux à
+développement
+d’inflorescence»
+0242000 choux pommés
+0242020 chou pomme
+0243000 choux feuilles
+0244000 choux-raves
+0251000 laitues et salades
+0251020 salade, Lactuca
+sativa L.
+0252000 épinards et feuilles
+similaires
+0252030 cardes/Feuilles de
+bettes
+0253000 feuilles de vigne
+
+"
+"
+
+F
+F
+
+0254000 cresson d’eau
+0255000 endives (chicons)
+
+118
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 0.02
 
 sauf banane, mangues
@@ -17099,6 +18207,27 @@ annexe du règlement
 "
 0.1
 0.1
+0.5
+0.1
+0.2
+1
+0.1
+1
+0.5
+
+sauf chou pomme
+
+0.5
+
+sauf feuilles de bettes
+
+sauf Lactuca sativa L.
+
+0.5
+annexe du règlement
+(UE) no 834/2013
+"
+0.1
 
 817.021.23
 
@@ -17116,38 +18245,6 @@ soluble
 
 3
 
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
 "
 
 F
@@ -17160,25 +18257,6 @@ F
 
 F
 
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-0254000 cresson d’eau
-0.1
-0255000 endives (chicons)
 0256000 fines herbes et fleurs
 comestibles
 0260000 légumineuses potagères (fraîches)
@@ -17233,7 +18311,9 @@ F
 "
 "
 "
+"
 
+F
 F
 F
 F
@@ -17241,39 +18321,23 @@ F
 0700000
 0800000
 0900000
+1000000
 
-0241990 autres «choux à
-développement
-d’inflorescence»
-0242000 choux pommés
-0242020 chou pomme
-0243000 choux feuilles
-0244000 choux-raves
-0251000 laitues et salades
-0251020 salade, Lactuca
-sativa L.
-0252000 épinards et feuilles
-similaires
-0252030 cardes/Feuilles de
-bettes
-0253000 feuilles de vigne
+Lénacile
 
-0.5
-0.1
-0.2
-1
-0.1
-1
-0.5
-0.5
+4
 
-sauf chou pomme
+5
 
-sauf Lactuca sativa L.
+6
 
-sauf feuilles de bettes
+Denrées alimentaires
 
-0.5
+Valeur de
+tolérance
+mg/kg
+
+Remarques
 
 céleri en branches
 0.3
@@ -17298,10 +18362,38 @@ et cacao
 houblon
 épices
 plantes sucrières
+produits d’origine
+animale – animaux
+terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+fruits
 
-annexe du règlement
-(UE) no 834/2013
+Linuron
+
+0100000
+
 "
+"
+
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumes0.05
+racines et légumestubercules à l’exception des betteraves
+sucrières
+0213020 carottes
+0.2
+0213030 céleris-raves
+0.5
+
+"
+
+"
+"
+
 annexe du règlement
 (UE) no 834/2013
 "
@@ -17321,8 +18413,16 @@ annexe du règlement
 "
 "
 "
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 149/2008
+"
+"
+autres
 
-111
+119
 
 817.021.23
 
@@ -17336,37 +18436,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-"
-
-F
-
-Lénacile
-Linuron
-"
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-112
 
 3
 
@@ -17384,24 +18453,19 @@ mg/kg
 
 Remarques
 
-1000000 produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0100000 fruits
-0211000 pommes de terre
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-0213020 carottes
-0213030 céleris-raves
+"
+"
+"
+
 0213060 panais
-0213070 persil à grosse racine
+0.2
+0213070 persil à grosse racine 0.2
 0220000 légumes-bulbes
+
+"
+"
+"
+
 0230000 légumes-fruits
 0240000 brassicacées
 0250000 légumes-feuilles
@@ -17415,47 +18479,98 @@ et fines herbes
 non écossés
 0260040 pois frais, écossés
 0270000 légumes à tiges
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Lufénurone
+Malathion (somme
+du malathion et du
+malaoxon, exprimée
+en malathion)
+Mancozèbe
+Mandipropamid
+"
+"
+"
+
+120
+
+F
+
+0.05
+
+autres
+
+0.1
+0.1
+0.1
+0.1
+annexe du règlement
+(CE) no 149/2008
+"
+
 0280000 champignons,
 mousses et lichens
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
 0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
+"
+"
+"
+"
+"
+"
 "
 annexe du règlement
-(CE) no 149/2008
+(CE) no 839/2008
 annexe du règlement
-(CE) no 149/2008
-"
-"
-0.05
+(UE) no 270/2012
 
-autres
+0100000 fruits
+0210000 légumes-racines et
+légumes-tubercules
+0213040 raiforts
+0213080 radis
 
-0.2
-0.5
-0.2
-0.2
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-0.05
-
-autres
-
-0.1
-0.1
-0.1
-0.1
 annexe du règlement
 (CE) no 149/2008
 "
 "
 "
-"
+
+0.01
+0.3
+0.3
+
+cf. dithiocarbamates
+annexe du règlement
+(UE) no 2015/845
+(*) autes
 
 817.021.23
 
@@ -17471,39 +18586,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-"
-"
-Lufénurone
-Malathion (somme
-du malathion et du
-malaoxon, exprimée
-en malathion)
-Mancozèbe
-Mandipropamid
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-
 3
 
 4
@@ -17520,79 +18602,126 @@ mg/kg
 
 Remarques
 
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
+"
+"
+"
+"
 
-0100000 fruits
-0210000 légumes-racines et
-légumes-tubercules
-0.01
 0220000 légumes-bulbes
+0.01
 0220020 oignons
 0.2
 0220030 échalotes
 0.2
-0220040 oignons de printemps 7
+0220040 oignons de printemps
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
 0230000 légumes-fruits
 0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
+0241010 brocolis
+0241020 choux-fleurs
+0242010 choux de Bruxelles
+0242020 chou pomme
+0243000 choux feuilles
+0243010 choux de Chine
+0243020 choux verts
+0243990 autres «choux à
+feuilles»
+0251000 laitues et salades
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0.01
+2
+0.3
+0.2
+3
+25
+25
+25
+25
+
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0.15
+0256000 fines herbes et fleurs
+comestibles
+0.01
 0260000 légumineuses potagères (fraîches)
+0260040 pois frais, écossés
+0.3
 0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
+0.01
+0270030 céleri en branches
+20
+0270040 fenouil
+0.05
+0270050 artichauts
+0.2
+0280000 champignons, mousses
+et lichens
 0290000 algues et organismes
-procaryotes
+procharyotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
 0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
 
-"
-"
-"
-"
-annexe du règlement
-(CE) no 839/2008
-annexe du règlement
-(UE) no 270/2012
-cf. dithiocarbamates
-annexe du règlement
-(UE) no 737/2014
-"
-(*) autres
+(*) autes
 
 annexe du règlement
-(UE) no 737/2014
+(UE) no 2015/845
+"
+(*) autes
+
+annexe du règlement
+(UE) no 2015/845
 "
 "
 "
-"
-"
-"
-"
-"
-"
+annexe du règlement
+(UE) no 2015/845
+(*) sauf pois frais,
+écossés
+(*) autes
+
+annexe du règlement
+(UE) no 2015/845
 "
 "
 "
 "
 
-113
+121
 
 817.021.23
 
@@ -17607,6 +18736,10 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+"
+"
 "
 Manèbe
 MCPA et MCPB
@@ -17637,10 +18770,19 @@ mg/kg
 
 Remarques
 
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
 1000000 produits d’origine
 animale – animaux
 terrestres
 
+"
+"
+"
+"
 "
 cf. dithiocarbamates
 annexe du règlement
@@ -17698,12 +18840,6 @@ exprimée en mépanipyrim)
 0154000 autres petits fruits
 et baies
 0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0220010 ail
-0220020 oignons
-0220030 échalotes
 
 0.01
 
@@ -17711,13 +18847,8 @@ légumes-tubercules
 "
 "
 "
-"
-"
-"
-"
-"
 
-114
+122
 
 "
 0.5
@@ -17733,13 +18864,6 @@ annexe du règlement
 annexe du règlement
 (UE) no 777/2013
 "
-"
-0.01
-0.1
-0.1
-0.1
-
-(*) autres
 
 817.021.23
 
@@ -17755,37 +18879,14 @@ Substance active
 Lipo- Code UE
 soluble
 
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-"
-
-0230000 légumes-fruits
-
 "
 "
-
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0260010 haricots frais,
-non écossés
-0270000 légumes à tiges
-
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -17806,7 +18907,45 @@ Meptyldinocap
 DNOPC et 2,4
 DNOP, exprimée
 en meptyldinocap)
-Mésosulfuronméthyl
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0220010 ail
+0220020 oignons
+0220030 échalotes
+0230000 légumes-fruits
+
+0.01
+0.1
+0.1
+0.1
+
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0260010 haricots frais,
+non écossés
+0270000 légumes à tiges
+
+0.01
 
 0280000 champignons,
 mousses et lichens
@@ -17833,16 +18972,14 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
+
+"
+(*) autres
 
 annexe du règlement
 (UE) no 777/2013
 "
 "
-0.01
-
 (*) sauf haricots frais,
 non écossés
 
@@ -17866,10 +19003,7 @@ annexe du règlement
 annexe du règlement
 (UE) no 441/2012
 
-annexe du règlement
-(UE) no 289/2014
-
-115
+123
 
 817.021.23
 
@@ -17886,6 +19020,8 @@ soluble
 
 3
 
+Mésosulfuronméthyl
+
 4
 
 5
@@ -17899,6 +19035,13 @@ tolérance
 mg/kg
 
 Remarques
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
 Mésotrione (somme
 de mésotrione et
@@ -17932,10 +19075,6 @@ de tous les isomères)
 
 "
 
-"
-"
-"
-
 0210000 légumes-racines et
 légumes-tubercules
 0220000 légumes-bulbes
@@ -17955,13 +19094,6 @@ non comestible
 similaires
 0252010 épinards
 0252020 pourpiers
-0253000 feuilles de vigne
-
-"
-"
-
-0254000 cresson d’eau
-0255000 endives (chicons)
 
 "
 "
@@ -17975,13 +19107,13 @@ similaires
 "
 "
 "
+"
+"
 
-116
+124
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
+annexe du règlement
+(UE) no 289/2014
 annexe du règlement
 (CE) no 149/2008
 
@@ -18024,19 +19156,14 @@ annexe du règlement
 "
 
 0.05
+0.3
+1
 
 "
 "
 "
 "
 autres
-
-0.3
-1
-annexe du règlement
-(UE) no 36/2014
-"
-"
 
 817.021.23
 
@@ -18051,29 +19178,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Métaldéhyde
-Métamitrone
-Métazachlore
-Metconazole
-Methabenzthiazuron
-Méthacrifos
-Methamidophos
-Methidathion
-
-F
 
 3
 
@@ -18091,6 +19195,16 @@ mg/kg
 
 Remarques
 
+"
+
+0253000 feuilles de vigne
+
+"
+"
+"
+
+0254000 cresson d’eau
+0255000 endives (chicons)
 0256000 fines herbes et fleurs
 comestibles
 0260000 légumineuses potagères (fraîches)
@@ -18130,10 +19244,32 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Métaldéhyde
+Métamitrone
+Métazachlore
+Metconazole
+Methabenzthiazuron
+Méthacrifos
+Methamidophos
+
+F
+
+annexe du règlement
+(UE) no 36/2014
+"
+"
 "
 "
 "
@@ -18160,10 +19296,8 @@ annexe du règlement
 (CE) no 149/2008
 annexe du règlement
 (UE) no 899/2012
-annexe du règlement
-(UE) no 310/2011
 
-117
+125
 
 817.021.23
 
@@ -18178,6 +19312,7 @@ Substance active
 Lipo- Code UE
 soluble
 
+Methidathion
 Méthiocarbe (somme
 du méthiocarbe, de
 son sulfoxide et de
@@ -18209,10 +19344,8 @@ en méthomyl)
 "
 "
 "
-"
-"
 
-118
+126
 
 3
 
@@ -18230,8 +19363,10 @@ mg/kg
 
 Remarques
 
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 0234000 maïs doux
-
 0.1
 
 0700000 houblon
@@ -18240,24 +19375,12 @@ denrées alimentaires
 végétales
 0110000 agrumes
 
-0.1
-0.1
-0.05
-
-0120000
-0130000
-0140000
-0151010
-0151020
-0152000
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisin de table
-raisins de cuve
-fraises
-
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0151010 raisin de table
+0151020 raisins de cuve
+0152000 fraises
 0153000 fruits de ronces
 (espèces de Rubus)
 0154000 autres petits fruits
@@ -18275,6 +19398,13 @@ sucrières
 0213100 rutabagas
 0220000 légumes-bulbes
 0231000 solanacées
+
+0.1
+0.1
+0.05
+
+annexe du règlement
+(UE) no 310/2011
 
 sauf épices, houblon,
 maïs doux
@@ -18295,22 +19425,15 @@ annexe du règlement
 "
 0.05
 
-autres
+autes
 
 0.02
 0.02
 0.02
 0.02
 0.2
-
-0232000 cucurbitacées à peau 0.2
-comestible
-0232010 concombres
-0.02
-
 annexe du règlement
 (UE) no 459/2010
-autres
 
 817.021.23
 
@@ -18327,47 +19450,13 @@ Lipo- Code UE
 soluble
 
 "
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-"
-
-0233000 cucurbitacées à peau 0.02
-non comestible
-0234000 maïs doux
-
 "
 "
-
-0239000 autres légumes-fruits
-0240000 brassicacées
-0.02
-
 "
 "
-
-0251000 laitues et salades
-0251020 salade, Lactuca
-sativa L.
-0251030 chicorée
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-
+"
+"
+"
 "
 "
 "
@@ -18387,18 +19476,53 @@ similaires
 "
 "
 Méthoprène
-Méthoxychlore
 
-F
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
 
 0.2
-0.1
 
+autres
+
+0232000 cucurbitacées à peau
+comestible
+0232010 concombres
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+0239000 autres légumes-fruits
+0240000 brassicacées
+0251000 laitues et salades
+0251020 salade, Lactuca
+sativa L.
+0251030 chicorée
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+
+0.02
+0.02
 annexe du règlement
 (UE) no 459/2010
 "
-sauf choux de
-Bruxelles
+0.02
+0.2
+0.1
+
+(*)
 autres
 
 0.02
@@ -18409,16 +19533,16 @@ autres
 0.2
 0256000 fines herbes et fleurs
 comestibles
-0260000 légumineuses pota- 0.2
+0260000 légumineuses pota0.2
 gères (fraîches)
 0.2
 0270000 légumes à tiges
 0270060 poireaux
 0.02
-0280000 champignons,
-mousses et lichens
+0280000 champignons, mousses
+et lichens
 0290000 algues et organismes
-procaryotes
+procharyotes
 0300000 légumineuses séchées 0.05
 0400000 graines et fruits
 oléagineux
@@ -18428,9 +19552,6 @@ et cacao
 0700000 houblon
 0800000 épices
 0900000 plantes sucrières
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -18455,10 +19576,8 @@ annexe du règlement
 "
 annexe du règlement
 (UE) no 899/2012
-annexe du règlement
-(CE) no 149/2008
 
-119
+127
 
 817.021.23
 
@@ -18487,6 +19606,10 @@ mg/kg
 
 Remarques
 
+Méthoxychlore
+
+F
+
 Methoxyfenozide
 
 F
@@ -18494,25 +19617,40 @@ F
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
 Métirame zinc
 Metobromuron
-(somme de metobromuron et 4bromophenylurea,
-exprimée en metobromuron)
+(somme de metobromuron et 4-bromophenylurea, exprimée
+en metobromuron)
+"
 Métolachlore
 Metosulam
 Metrafenone
 Métribuzine
 Metsulfuron-méthyl
 Mévinphos
+Milbémectine
+(somme de Milbemycin-A4 et 8,9ZMilbemycin-A4)
+"
+"
+"
+"
 
 3
 
+annexe du règlement
+(UE) no 491/2014
 cf. dithiocarbamates
+
 0211000 pommes de terre
 
 0.02
 
+0251010 mâche
+0.5
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -18533,13 +19671,6 @@ alimentaires selon le
 décret de la colonne 6
 0110000 agrumes
 
-Milbémectine
-(somme de Milbemycin-A4 et 8,9ZMilbemycin-A4)
-"
-"
-"
-"
-
 0120000
 0130000
 0140000
@@ -18557,18 +19688,14 @@ Milbémectine
 
 "
 "
-"
-"
 
 0160000
 0200000
-0300000
-0400000
 
-120
+128
 
 annexe du règlement
-(UE) no 491/2014
+(CE) no 149/2008
 
 fruits à coque
 fruits à pépins
@@ -18576,16 +19703,12 @@ fruits à noyau
 raisins de table et
 raisins de cuve
 fraises
-0.05
 fruits de ronces
 (espèces de Rubus)
 autres petits fruits
 et baies
 fruits divers
 légumes
-légumineuses séchées
-graines et fruits
-oléagineux
 
 annexe du règlement
 (UE) no 1317/2013
@@ -18606,10 +19729,9 @@ annexe du règlement
 "
 "
 
+0.05
 annexe du règlement
 (UE) no 1317/2013
-"
-"
 "
 "
 "
@@ -18649,6 +19771,9 @@ Remarques
 
 Napropamide
 
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
 0500000 céréales
 0600000 thé, café, infusions
 et cacao
@@ -18704,15 +19829,11 @@ décret de la colonne 6
 0290000
 
 "
-"
 
 0300000
-0400000
 
 "
-
-0500000
-
+"
 "
 "
 "
@@ -18739,10 +19860,9 @@ mousses et lichens
 algues et organismes
 procaryotes
 légumineuses séchées
-graines et fruits
-oléagineux
-céréales
 
+"
+"
 "
 "
 "
@@ -18757,7 +19877,7 @@ annexe du règlement
 (CE) no 149/2008
 
 annexe du règlement
-(CE) no 149/2008
+(UE) no 2016/567
 annexe du règlement
 (CE) no 149/2008
 annexe du règlement
@@ -18766,15 +19886,13 @@ annexe du règlement
 "
 annexe du règlement
 (CE) no 149/2008
-"
-"
 "
 "
 "
 "
 "
 
-121
+129
 
 817.021.23
 
@@ -18807,6 +19925,9 @@ mg/kg
 
 Remarques
 
+0400000 graines et fruits
+oléagineux
+0500000 céréales
 0600000 thé, café, infusions
 et cacao
 0700000 houblon
@@ -18817,6 +19938,8 @@ alimentaires selon le
 décret de la colonne 6
 0100000 fruits
 
+"
+"
 "
 "
 "
@@ -18880,11 +20003,7 @@ F
 "
 "
 "
-"
-"
 
-F
-F
 F
 F
 F
@@ -18896,8 +20015,6 @@ légumes-tubercules
 0220000 légumes-bulbes
 0230000 légumes-fruits
 0241010 brocolis
-0241020 choux-fleurs
-0242000 choux pommés
 
 "
 "
@@ -18905,7 +20022,7 @@ légumes-tubercules
 "
 "
 
-122
+130
 
 fruits à coque
 fruits à pépins
@@ -18913,6 +20030,8 @@ pommes
 poires
 fruits à noyau
 
+"
+"
 "
 "
 "
@@ -18949,8 +20068,6 @@ annexe du règlement
 "
 "
 0.5
-0.5
-0.5
 
 817.021.23
 
@@ -18967,9 +20084,15 @@ Lipo- Code UE
 soluble
 
 "
+"
+"
 
 F
+F
+F
 
+0241020 choux-fleurs
+0242000 choux pommés
 0243000 choux feuilles
 
 "
@@ -19036,6 +20159,9 @@ alimentaires selon le
 décret de la colonne 6
 
 Oryzalin
+Oxadiargyl
+Oxadiazon
+Oxadixyl
 
 3
 
@@ -19053,6 +20179,21 @@ mg/kg
 
 Remarques
 
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+0.5
+0.5
 annexe du règlement
 (UE) no 441/2012
 "
@@ -19065,37 +20206,6 @@ annexe du règlement
 "
 "
 "
-
-Oxamyl
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0110000 agrumes
-0.01
-
-"
-"
-
-0110010 pamplemousses
-0110020 oranges
-
-Oxadiargyl
-Oxadiazon
-Oxadixyl
-
-0.01
-0.01
-
 "
 "
 "
@@ -19114,11 +20224,8 @@ annexe du règlement
 (CE) no 149/2008
 annexe du règlement
 (UE) no 592/2012
-(*) sauf oranges, pampelmousses
-(*)
-(*)
 
-123
+131
 
 817.021.23
 
@@ -19133,188 +20240,11 @@ Substance active
 Lipo- Code UE
 soluble
 
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-"
-
-0120000 fruits à coque
-
-"
-"
-"
-"
-
-0130000
-0130010
-0130020
-0140000
-
-fruits à pépins
-pommes
-poires
-fruits à noyau
-
-0.01
-0.01
-0.01
-
-"
-"
-"
-
-0151010 raisin de table
-0151020 raisins de cuve
-0152000 fraises
-
-0.01
-0.01
-
-"
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0211000 pommes de terre
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0212020 patates douces
-0212030 Ignames
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-0213020 carottes
-0213060 panais
-0220000 légumes-bulbes
-
-"
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-124
-
-annexe du règlement
-(UE) no 61/2014
-(*) sauf poires, pommes
-(*)
-(*)
-annexe du règlement
-(UE) no 61/2014
-(*)
-(*)
-annexe du règlement
-(UE) no 61/2014
-"
-"
-
-0.01
-0.01
-
-"
-(*)
-(*) autres
-
-0.01
-0.01
-0.01
-
-(*)
-(*)
-(*) autres
-
-0.01
-0.01
-
-(*)
-(*)
-
-0231000 solanacées
-0.01
-0232000 cucurbitacées à peau
-comestible
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-
-annexe du règlement
-(UE) no 61/2014
-(*)
-annexe du règlement
-(UE) no 61/2014
-"
-"
-"
-"
-"
-"
-"
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+Oxamyl
 Oxasulfuron
 Oxycarboxine
-Oxyde d’éthylène
 F
+Oxyde d’éthylène
 (somme d’oxyde
 d’éthylène et de
 2-chloro-éthanol
@@ -19342,45 +20272,6 @@ Oxyfluorfène
 
 3
 
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0100000 fruits
-0.1
-
 0200000
 0300000
 0401000
@@ -19388,6 +20279,16 @@ décret de la colonne 6
 0610000
 0700000
 0800000
+
+132
+
+6
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
 
 légumes
 0.1
@@ -19408,17 +20309,59 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
+Paraquat
+
+F
+F
+F
+F
+
+5
+
+Denrées alimentaires
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0100000 fruits
+0.1
+
+Paclobutrazol
+
+Parathion
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
+
+4
+
+0100000
+0200000
+0300000
+0401000
+
+fruits
+0.05
+0.05
+légumes
+légumineuses séchées 0.05
+graines oléagineuses 0.05
+
+annexe du règlement
+(UE) no 61/2014
 annexe du règlement
 (UE) no 289/2014
 annexe du règlement
@@ -19429,16 +20372,34 @@ annexe du règlement
 
 annexe du règlement
 (CE) no 149/2008
-
-125
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 520/2011
+(modification de
+l’annexe II) et annexe
+du règlement (CE)
+no 149/2008 (modification de l’annexe
+IIIB)
+paraoxon inclus
+"
+"
+"
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
 2
+
+4
+
+5
+
+6
 
 Substance active
 
@@ -19446,14 +20407,6 @@ Lipo- Code UE
 soluble
 
 3
-
-Paclobutrazol
-
-4
-
-5
-
-6
 
 Denrées alimentaires
 
@@ -19463,19 +20416,6 @@ mg/kg
 
 Remarques
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Paraquat
-
-Parathion
-"
-"
-"
 "
 "
 "
@@ -19487,15 +20427,7 @@ F
 F
 F
 F
-F
-F
-F
-F
 
-0100000
-0200000
-0300000
-0401000
 0500000
 0610000
 0700000
@@ -19532,40 +20464,6 @@ F
 
 0870000
 
-0110000 agrumes
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-0120000
-0130000
-0140000
-0151000
-
-"
-"
-
-F
-F
-
-126
-
-annexe du règlement
-(CE) no 149/2008
-
-fruits
-0.05
-légumes
-0.05
-légumineuses séchées 0.05
-graines oléagineuses 0.05
 céréales
 0.05
 thé
@@ -19592,6 +20490,55 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
+0110000 agrumes
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0120000
+0130000
+0140000
+0151000
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+
+F
+F
+
 fruits à coque
 fruits à pépins
 fruits à noyau
@@ -19600,18 +20547,19 @@ raisins de cuve
 0152000 fraises
 0153000 fruits de ronces
 (espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0154030 groseilles (rouges,
+blanches ou noirescassis)
+0160000 fruits divers
+0200000 légumes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
 
-annexe du règlement
-(UE) no 520/2011
-(modification de
-l’annexe II) et annexe
-du règlement (CE)
-no 149/2008 (modification de l’annexe
-IIIB)
-paraoxon inclus
-"
-"
-"
 "
 "
 "
@@ -19634,6 +20582,207 @@ annexe du règlement
 (CE) no 149/2008
 "
 "
+0.1
+
+sauf groseilles
+(rouges, blanches ou
+noires-cassis)
+
+0.5
+annexe du règlement
+(CE) no 149/2008
+"
+"
+"
+"
+"
+
+133
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+Pencycuron
+
+F
+F
+F
+F
+
+Pendiméthaline
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+134
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0100000 fruits
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0241000 choux (développement
+de l’inflorescence)
+0242000 choux pommés
+0243000 choux feuilles
+0244000 choux-raves
+0251000 laitues et salades
+0.05
+0251010 mâche
+0.6
+0251020 salade, Lactuca
+4
+sativa L.
+0251040 cressons et autres
+0.6
+pousses
+0251060 roquette
+0.6
+0.6
+0251080 jeunes pousses
+(notamment des
+espèces de Brassica)
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses pota0.2
+gères (fraîches)
+0270000 légumes à tiges
+0.05
+
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 2016/486
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+(*) autres
+
+annexe du règlement
+(CE) no 2016/486
+"
+"
+"
+"
+
+(*) autres
 
 817.021.23
 
@@ -19650,23 +20799,17 @@ Lipo- Code UE
 soluble
 
 "
-
-F
-
-"
-
-F
-
-"
-
-F
-
 "
 "
 "
 
 F
 F
+F
+F
+
+"
+
 F
 
 "
@@ -19676,21 +20819,27 @@ F
 F
 
 "
+
+F
+
+"
+
+F
+
 "
 "
-Pencycuron
+"
+"
 
 F
 F
 F
-F
-
-Pendiméthaline
-
 F
 
 Penoxsulame
 Penthiopyrade
+"
+"
 "
 "
 "
@@ -19717,28 +20866,18 @@ mg/kg
 
 Remarques
 
-0154000 autres petits fruits
-et baies
-
+0270010 asperges
 0.1
-
-sauf groseilles
-(rouges, blanches ou
-noires-cassis)
-
-0154030 groseilles (rouges,
-blanches ou noirescassis)
-0160000 fruits divers
-
-0.5
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-
-0200000 légumes
-0300000 légumineuses séchées
+0270030 céleri en branches
+0.1
+0270040 fenouil
+0.1
+0280000 champignons, mousses
+et lichens
+0290000 algues et organismes
+procharyotes
+0300000 légumineuses séchées 0.2
+0.1
 0400000 graines et fruits
 oléagineux
 0500000 céréales
@@ -19747,12 +20886,10 @@ et cacao
 0700000 houblon
 0800000 épices
 0900000 plantes sucrières
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
+0.05
+1000000 produits d’origine
+animale – animaux
+terrestres
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -19771,16 +20908,21 @@ sativa L.
 espèces de Brassica)
 0252000 épinards et feuilles
 similaires
+0252030 cardes/Feuilles de
+bettes
+0253000 feuilles de vigne
 
-"
-"
-"
-"
-"
 annexe du règlement
-(CE) no 149/2008
+(CE) no 2016/486
+"
+
 annexe du règlement
-(UE) no 1004/2013
+(CE) no 2016/486
+"
+"
+"
+"
+(*)
 annexe du règlement
 (CE) no 839/2008
 annexe du règlement
@@ -19801,7 +20943,11 @@ autres
 
 sauf feuilles de bettes
 
-127
+27
+annexe du règlement
+(UE) no 491/2014
+
+135
 
 817.021.23
 
@@ -19815,8 +20961,6 @@ Substance active
 
 Lipo- Code UE
 soluble
-
-"
 
 "
 "
@@ -19840,8 +20984,14 @@ soluble
 Perméthrine
 Pethoxamide
 Phenmédiphame
+Phénothrine
+Phenthoate
 
-128
+136
+
+F
+
+3
 
 4
 
@@ -19856,20 +21006,6 @@ tolérance
 mg/kg
 
 Remarques
-
-0252030 cardes/Feuilles de
-bettes
-0253000 feuilles de vigne
-
-"
-
-Phénothrine
-
-3
-
-F
-
-27
 
 0254000 cresson d’eau
 0255000 endives (chicons)
@@ -19914,9 +21050,10 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
-annexe du règlement
-(UE) no 491/2014
 "
 "
 "
@@ -19942,6 +21079,8 @@ annexe du règlement
 (CE) no 149/2008
 annexe du règlement
 (CE) no 149/2008
+annexe du règlement
+(CE) no 839/2008
 
 817.021.23
 
@@ -19959,8 +21098,6 @@ soluble
 
 3
 
-Phenthoate
-
 4
 
 5
@@ -19974,13 +21111,6 @@ tolérance
 mg/kg
 
 Remarques
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 
 Phorate (somme
 du phorate, de son
@@ -20009,22 +21139,12 @@ Phosalone
 
 "
 "
-
-0500000
-0600000
-
 "
 "
 "
 "
-
-0700000
-0800000
-0900000
-1000000
-
-Phosmet (phosmet
-et oxone de phosmet,
+Phosmet (phosmet et
+oxone de phosmet,
 exprimés en phosmet)
 "
 "
@@ -20035,23 +21155,14 @@ exprimés en phosmet)
 "
 "
 "
-
-0110000
-
+"
+"
 "
 
-0120000
-0130000
-0130010
-0130020
-0140000
-0140020
-0140030
-0140040
-0151000
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 
-annexe du règlement
-(CE) no 839/2008
 annexe du règlement
 (UE) no 899/2012
 
@@ -20073,28 +21184,32 @@ légumes
 légumineuses séchées
 graines et fruits
 oléagineux
-céréales
-thé, café, infusions
+0500000 céréales
+0600000 thé, café, infusions
 et cacao
-houblon
-épices
-plantes sucrières
-produits d’origine
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
 animale – animaux
 terrestres
-agrumes
+0110000 agrumes
 
-fruits à coque
-fruits à pépins
-pommes
-poires
-fruits à noyau
-cerises
-pêches
-prunes
-raisins de table et
+0120000 fruits à coque
+0130000 fruits à pépins
+0130010 pommes
+0130020 poires
+0140000 fruits à noyau
+0140020 cerises
+0140030 pêches
+0140040 prunes
+0151000 raisins de table et
 raisins de cuve
 0152000 fraises
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
 
 "
 "
@@ -20106,8 +21221,8 @@ annexe du règlement
 (UE) no 737/2014
 
 0.5
-0.5
-0.5
+0.4
+0.4
 0.05
 1
 0.5
@@ -20116,13 +21231,17 @@ annexe du règlement
 "
 sauf poires, pommes
 
-autres
+autes
 
 annexe du règlement
 (UE) no 737/2014
 "
+"
+2
 
-129
+autes
+
+137
 
 817.021.23
 
@@ -20156,15 +21275,13 @@ soluble
 "
 "
 "
-"
-"
 Phosphamidon
 Phosphine et
 phosphures
 
 "
 
-130
+138
 
 3
 
@@ -20182,13 +21299,8 @@ mg/kg
 
 Remarques
 
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-2
-et baies
 0154010 myrtilles
-4
+10
 0154020 airelles canneberges 4
 0154040 groseilles à maque- 0.05
 reau
@@ -20203,9 +21315,9 @@ comestible
 3
 0161060 kaki
 0.05
-0162000 petits fruits avec
-peau non comestible
-et de petite taille
+0162000 petits fruits avec peau
+non comestible et
+de petite taille
 0163000 autres fruits à peau
 non comestible et
 de grande taille
@@ -20231,9 +21343,6 @@ décret de la colonne 6
 fruits secs
 
 0.01
-
-"
-autres
 
 autres
 
@@ -20330,16 +21439,12 @@ oléagineux
 
 0401060 graines de colza
 (grosse navette)
-0500000 céréales
 
 0.1
 
-"
-
-0.1
-
-sauf pommes de terre;
-somme de phosphure
+sauf pommes de
+terre; somme de
+phosphure
 d’aluminium, phosphure de calcium,
 phosphure de magnésium et phosphure de
 zinc, exprimée en
@@ -20374,9 +21479,8 @@ phosphure de magnésium et phosphure de
 zinc, exprimée en
 phosphine
 "
-"
 
-131
+139
 
 817.021.23
 
@@ -20391,6 +21495,7 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
 "
 "
 
@@ -20410,6 +21515,7 @@ mg/kg
 
 Remarques
 
+0500000 céréales
 produits céréaliers
 0600000 thé, café, infusions
 et cacao
@@ -20425,9 +21531,11 @@ terrestres
 "
 "
 
+0.1
 0.01
 0.05
 
+"
 (*) "
 "
 
@@ -20467,7 +21575,7 @@ Pipéronyl butoxyde
 "
 "
 
-132
+140
 
 0110000
 0120000
@@ -20483,7 +21591,6 @@ Pipéronyl butoxyde
 0610000
 0620000
 0630000
-0640000
 
 toutes les denrées
 alimentaires selon le
@@ -20504,10 +21611,10 @@ agrumes
 0.5
 fruits à coque
 8
+0.5
 fruits à pépins
-0.5
-0.5
 fruits à noyau
+0.5
 baies et petits fruits 0.5
 fruits secs
 8
@@ -20515,12 +21622,12 @@ fruits divers
 0.5
 légumes
 0.5
-légumes secs
 8
+légumes secs
 légumineuses séchées 0.5
 graines oléagineuses 8
-fruits oléagineux
 0.5
+fruits oléagineux
 céréales
 20
 thé
@@ -20529,8 +21636,6 @@ grains de café
 0.5
 plantes à infusion
 3
-fèves de cacao
-0.5
 
 cf. acide phosphonique
 annexe du règlement
@@ -20538,7 +21643,7 @@ annexe du règlement
 annexe du règlement
 (UE) no 737/2014
 annexe du règlement
-(CE) no 149/2008
+(UE) no 1126/2014
 annexe du règlement
 (UE) no 87/2014
 annexe du règlement
@@ -20574,6 +21679,7 @@ mg/kg
 
 Remarques
 
+0640000
 0650000
 0700000
 0800000
@@ -20603,8 +21709,8 @@ pirimicarbe)
 "
 "
 "
-"
 
+fèves de cacao
 caroube
 houblon
 épices
@@ -20635,6 +21741,7 @@ pêches
 raisins de table et
 raisins de cuve
 0152000 fraises
+
 0153000 fruits de ronces
 (espèces de Rubus)
 0154000 autres petits fruits
@@ -20649,8 +21756,8 @@ sucrières
 0220000 légumes-bulbes
 0230000 légumes-fruits
 0240000 brassicacées
-0251000 laitues et salades
 
+0.5
 0.5
 0.5
 0.5
@@ -20686,12 +21793,8 @@ annexe du règlement
 1
 1
 1
-5
 
-sauf chicorée, salade,
-Lactuca sativa L.
-
-133
+141
 
 817.021.23
 
@@ -20706,7 +21809,42 @@ Substance active
 Lipo- Code UE
 soluble
 
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+sauf chicorée, salade,
+Lactuca sativa L.
+
 "
+
+0251000 laitues et salades
+
+5
+
+"
+
+0251020 salade, Lactuca
+sativa L.
+0251030 chicorée
+0252000 épinards et feuilles
+similaires
+0254000 cresson d’eau
+
+1
+
 "
 "
 "
@@ -20737,34 +21875,9 @@ Prochloraz
 "
 "
 "
-"
 
-134
+142
 
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0251020 salade, Lactuca
-sativa L.
-0251030 chicorée
-0252000 épinards et feuilles
-similaires
-0254000 cresson d’eau
-
-1
 1
 2
 
@@ -20794,16 +21907,16 @@ et cacao
 10
 0120000 fruits à coque
 0.1
-0.2
 0130000 fruits à pépins
-0140000 fruits à noyau
 0.2
+0.2
+0140000 fruits à noyau
 0163010 avocats
 5
 0163030 mangues
 5
-0163040 papayes
 5
+0163040 papayes
 0163080 ananas
 5
 0200000 légumes
@@ -20816,8 +21929,6 @@ et cacao
 5
 0255000 endives (chicons)
 5
-0256000 fines herbes et fleurs 5
-comestibles
 
 annexe du règlement
 (UE) no 750/2010
@@ -20835,9 +21946,9 @@ annexe du règlement
 "
 "
 "
-autres
+autes
 
-autres
+autes
 
 817.021.23
 
@@ -20865,13 +21976,14 @@ soluble
 "
 "
 "
+"
+"
 Procymidone
 Profenofos
 
 Profoxydim
 Prohexadione
 
-"
 "
 "
 "
@@ -20894,9 +22006,11 @@ mg/kg
 
 Remarques
 
-0280010 champignons de
+0256000 fines herbes et fleurs 5
+comestibles
+0280010 champignons
 2
-culture
+de culture
 0401010 graines de lin
 0.5
 0401050 graines de tournesol 0.5
@@ -20913,8 +22027,10 @@ culture
 1
 0500070 seigle
 0.5
-0.5
 0500090 froment (blé)
+0.5
+0.2
+0620000 grains de café
 0700000 houblon
 0.1
 0800000 épices
@@ -20935,10 +22051,8 @@ décret de la colonne 6
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
-0500000 céréales
-0.05
 
-autres
+autes
 
 annexe du règlement
 (UE) no 899/2012
@@ -20961,11 +22075,8 @@ IIIB)
 "
 "
 "
-autres; prohexadione
-et ses sels exprimés
-en prohexadione
 
-135
+143
 
 817.021.23
 
@@ -20996,6 +22107,9 @@ mg/kg
 
 Remarques
 
+autres; prohexadione
+et ses sels exprimés
+en prohexadione
 prohexadione et ses
 sels exprimés en
 prohexadione
@@ -21015,6 +22129,12 @@ IIIB)
 
 "
 
+0500000 céréales
+
+0.05
+
+"
+
 0500010 orge
 
 0.2
@@ -21029,12 +22149,6 @@ IIIB)
 0500090
 0600000
 
-avoine
-seigle
-froment (blé)
-thé, café, infusions
-et cacao
-
 0.2
 0.2
 0.2
@@ -21046,27 +22160,18 @@ Propachlore
 "
 "
 Propamocarbe
-(somme du propamocarbe et de ses
-sels, exprimée en
-propamocarbe)
+(somme du propamocarbe et de ses sels,
+exprimée en propamocarbe)
 "
 "
 
-0700000
-0800000
-0900000
-0200000
-0700000
-0800000
-0100000
-
-houblon
-épices
-plantes sucrières
-légumes
-houblon
-épices
-fruits
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+0200000 légumes
+0700000 houblon
+0800000 épices
+0100000 fruits
 
 "
 
@@ -21077,11 +22182,14 @@ fruits
 "
 "
 "
-"
-"
-"
 
-136
+144
+
+avoine
+seigle
+froment (blé)
+thé, café, infusions
+et cacao
 
 0.05
 0.05
@@ -21103,16 +22211,10 @@ sucrières
 0220030 échalotes
 2
 0220040 oignons de printemps 30
-0220990 autres «légumes0.01
+0220990 autres «légumes0.2
 bulbes»
 0231000 solanacées
 0.01
-0231010 tomates
-10
-0231020 poivrons
-10
-10
-0231030 aubergines
 
 annexe du règlement
 (UE) no 289/2014
@@ -21138,6 +22240,34 @@ Lipo- Code UE
 soluble
 
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 3
 
@@ -21155,14 +22285,9 @@ mg/kg
 
 Remarques
 
-5
-
-sauf concombres,
-courgettes
-
-"
-"
-
+0231010 tomates
+0231020 poivrons
+0231030 aubergines
 0232000 cucurbitacées à peau
 comestible
 0232010 concombres
@@ -21171,131 +22296,67 @@ comestible
 non comestible
 0233020 courges
 0234000 maïs doux
+0239000 autres légumes-fruits
+0240000 brassicacées
+0243020 choux verts
+0251000 laitues et salades
+0251020 salade, Lactuca
+sativa L.
+0251060 roquette
+0251080 jeunes pousses
+(notamment des
+espèces de Brassica)
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
 
-"
-"
-"
-"
-"
-
-0239000
-0240000
-0243020
-0251000
-0251020
-
-"
-"
-
-0251060
-0251080
-
-"
-
-0252000
-
-"
-"
-"
-"
-
-0253000
-0254000
-0255000
-0256000
-
-"
-
-0260000
-
-"
-"
-"
-
-0270000
-0270060
-0280000
-
-"
-
-0290000
-
-"
-"
-
-0300000
-0400000
-
-"
-"
-
-0500000
-0600000
-
-"
-"
-
-0700000
-0800000
-
-"
-"
-"
-
+10
 10
 10
 5
+10
+10
+5
+
+sauf concombres,
+courgettes
 
 sauf courges
 
 10
 
-autres légumes-fruits
-brassicacées
 10
-choux verts
 13
-laitues et salades
 20
-salade, Lactuca
 25
-sativa L.
-roquette
+
+annexe du règlement
+(UE) no 289/2014
+"
+sauf chou vert
+autres
+
 30
-jeunes pousses
 25
-(notamment des
-espèces de Brassica)
-épinards et feuilles
-similaires
-feuilles de vigne
-cresson d’eau
-endives (chicons)
-fines herbes et fleurs
+40
+
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
 comestibles
-légumineuses potagères (fraîches)
-légumes à tiges
+0260000 légumineuses potagères (fraîches)
 0.01
-poireaux
+0270000 légumes à tiges
+0270060 poireaux
 20
-champignons,
-mousses et lichens
-algues et organismes
-procaryotes
-légumineuses séchées
-graines et fruits
+0280000 champignons, mousses
+et lichens
+0290000 algues et organismes
+procharyotes
+0300000 légumineuses séchées
+0400000 graines et fruits
 oléagineux
-céréales
-thé, café, infusions
-et cacao
-houblon
-épices
-
-annexe du règlement
-(UE) no 289/2014
-"
-sauf choux verts
-autres
+0500000 céréales
 
 annexe du règlement
 (UE) no 289/2014
@@ -21303,19 +22364,15 @@ annexe du règlement
 "
 "
 "
-"
-autres
+autes
 annexe du règlement
 (UE) no 289/2014
 "
 "
 "
 "
-"
-"
-"
 
-137
+145
 
 817.021.23
 
@@ -21330,7 +22387,6 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
 "
 
 3
@@ -21353,6 +22409,10 @@ Propanil
 "
 Propaquizafop
 
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
 0900000 plantes sucrières
 1000000 produits d’origine
 animale – animaux
@@ -21369,8 +22429,8 @@ terrestres
 
 "
 
-0251080 jeunes pousses
 0.2
+0251080 jeunes pousses
 (notamment des
 espèces de Brassica)
 0252000 épinards et feuilles
@@ -21394,9 +22454,14 @@ animale – animaux
 terrestres
 0130000 fruits à pépins
 1.5
-1.5
 0140000 fruits à noyau
+1.5
 0150000 baies et petits fruits 1.5
+
+"
+"
+"
+"
 
 "
 "
@@ -21423,25 +22488,14 @@ F
 
 F
 
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-138
+146
 
 0151000 raisins de table et
 raisins de cuve
-0200000 légumes
-0610000 thé
-0700000 houblon
-0800000 épices
 
+"
+"
+"
 "
 "
 0.1
@@ -21450,10 +22504,6 @@ raisins de cuve
 0.1
 
 3
-0.5
-5
-100
-0.02
 
 annexe du règlement
 (CE) no 839/2008
@@ -21489,20 +22539,18 @@ sur les produits d’origine végétale ou animale. O du DFI
 
 2
 
+4
+
+5
+
+6
+
 Substance active
 
 Lipo- Code UE
 soluble
 
 3
-
-Prophame
-
-4
-
-5
-
-6
 
 Denrées alimentaires
 
@@ -21512,17 +22560,38 @@ mg/kg
 
 Remarques
 
+"
+"
+"
+"
+Prophame
+
+F
+F
+F
+F
+
+légumes
+0.5
+thé
+5
+houblon
+100
+épices
+0.02
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+
+0200000
+0610000
+0700000
+0800000
 
 Propiconazole
-
-annexe du règlement
-(CE) no 839/2008
 
 Propinèbe
 "
@@ -21551,9 +22620,6 @@ Propinèbe
 raisins de cuve
 olives
 0200000 légumes
-
-0.3
-0.05
 
 "
 
@@ -21589,9 +22655,8 @@ olives
 0810000
 0820000
 
-"
-"
-"
+0.3
+0.05
 
 céleris-raves
 0.3
@@ -21618,13 +22683,9 @@ graines «épices»
 0.1
 fruits et baies
 «épices»
-0830000 écorces «épices»
-0.1
-0840000 racines ou rhizomes 0.1
-«épices»
-0850010 clous de girofle
-0.1
 
+annexe du règlement
+(CE) no 839/2008
 annexe du règlement
 (UE) no 500/2013
 (modification de
@@ -21655,11 +22716,8 @@ exprimé en propylènediamine
 "
 "
 "
-"
-"
-"
 
-139
+147
 
 817.021.23
 
@@ -21674,6 +22732,9 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+"
 "
 "
 "
@@ -21706,18 +22767,12 @@ F
 "
 "
 "
-"
 
 F
 F
 F
-F
 
-"
-
-F
-
-140
+148
 
 3
 
@@ -21735,16 +22790,22 @@ mg/kg
 
 Remarques
 
+0830000 écorces «épices»
+0.1
+0840000 racines ou rhizomes 0.1
+«épices»
+0850010 clous de girofle
+0.1
 0850020 câpres
 25
 0.1
 0850990 autres
 «épices/boutons»
+0.1
 0860000 stigmates de fleurs
-0.1
 «épices»
-0.1
 0870000 arille «épices»
+0.1
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -21754,20 +22815,8 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
-
-"
-"
 
 0100000 fruits
-
-annexe du règlement
-(CE) no 149/2008
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 737/2014 (modification de l’annexe
-IIIB)
-"
 
 0210000 légumes-racines et
 légumes-tubercules
@@ -21780,12 +22829,12 @@ similaires
 0253000 feuilles de vigne
 0254000 cresson d’eau
 0255000 endives (chicons)
-1
-0256000 fines herbes et fleurs
-comestibles
 
-0260000 légumineuses potagères (fraîches)
-
+"
+"
+"
+"
+"
 "
 "
 annexe du règlement
@@ -21795,13 +22844,6 @@ annexe du règlement
 annexe du règlement
 (UE) no 703/2014
 
-"
-"
-"
-"
-"
-"
-"
 annexe du règlement
 (CE) no 149/2008
 (modification de
@@ -21810,6 +22852,14 @@ du règlement (UE)
 no 737/2014 (modification de l’annexe
 IIIB)
 "
+"
+"
+"
+"
+"
+"
+"
+1
 
 817.021.23
 
@@ -21825,7 +22875,16 @@ Substance active
 Lipo- Code UE
 soluble
 
-3
+"
+
+F
+
+0256000 fines herbes et fleurs
+comestibles
+
+"
+
+F
 
 "
 "
@@ -21855,24 +22914,7 @@ F
 F
 F
 
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-Pyraclostrobine
-
-F
-
+0260000 légumineuses potagères (fraîches)
 0270000 légumes à tiges
 0280000 champignons,
 mousses et lichens
@@ -21897,9 +22939,124 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
+0100000 fruits
+
+Proquinazid
+Prosulfocarb
+Prosulfuron
+Prothioconazole
+"
+"
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0200000 légumes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0401050 graines de tournesol 0.2
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+
+annexe du règlement
+(CE) no 149/2008
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 737/2014 (modification de l’annexe
+IIIB)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 251/2013
+annexe du règlement
+(UE) no 777/2013
+annexe du règlement
+(UE) no 617/2014
+annexe du règlement
+(UE) no 834/2013
+"
+"
+sauf graines de
+tournesol
+annexe du règlement
+(UE) no 834/2013
+"
+
+149
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+Pyraclostrobine
+
+F
+
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -21939,11 +23096,45 @@ F
 
 F
 
-Proquinazid
-Prosulfocarb
-Prosulfuron
-Prothioconazole
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
 Pymetrozine
+
+150
 
 fruits à coque
 fruits à pépins
@@ -21957,25 +23148,20 @@ autres «fruits à
 noyau»
 0151000 raisins de table et
 raisins de cuve
+0152000 fraises
+
+0153000 fruits de ronces
+(espèces de Rubus)
+0153010 mûres
+0153030 framboises
+0154000 autres petits fruits et
+baies
+0160000 fruits divers
 
 "
 "
 "
 "
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 251/2013
-annexe du règlement
-(UE) no 777/2013
-annexe du règlement
-(UE) no 617/2014
-annexe du règlement
-(UE) no 834/2013
 annexe du règlement
 (UE) no 524/2011
 
@@ -21995,7 +23181,253 @@ sauf poires, pommes
 
 2
 
-141
+2
+
+annexe du règlement
+(UE) no 51/2014
+autres
+
+3
+3
+3
+
+0211000 pommes de terre
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumes0.02
+racines et légumestubercules à l’exception des betteraves
+sucrières
+0213010 betteraves rouges
+0.1
+0213020 carottes
+0.5
+
+annexe du règlement
+(UE) no 51/2014
+"
+"
+autres
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+4
+
+5
+
+6
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
+0213030
+0213040
+0213050
+0213060
+0213070
+0213080
+0213090
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+0220010
+0220020
+0220030
+0220040
+0220990
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+0231000
+0231010
+0231020
+0231030
+0232000
+
+"
+"
+"
+
+F
+F
+F
+
+0232010
+0232030
+0233000
+
+"
+"
+"
+
+F
+F
+F
+
+0234000
+0239000
+0241000
+
+"
+"
+"
+
+F
+F
+F
+
+0242000
+0243000
+0244000
+
+céleris-raves
+0.3
+raiforts
+0.3
+0.06
+topinambours
+panais
+0.3
+persil à grosse racine 0.1
+radis
+0.5
+scorsonères (salsifis 0.1
+noirs)
+ail
+0.3
+oignons
+0.6
+échalotes
+0.3
+oignons de printemps 1.5
+autres «légumes0.02
+bulbes»
+solanacées
+0.02
+tomates
+0.3
+poivrons
+0.5
+0.3
+aubergines
+cucurbitacées à peau 0.5
+comestible
+concombres
+0.4
+courgettes
+0.5
+cucurbitacées à peau
+non comestible
+maïs doux
+autres légumes-fruits
+choux (développement de
+l’inflorescence)
+choux pommés
+choux feuilles
+0.4
+choux-raves
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0251000 laitues et salades
+2
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+
+autres
+
+autres
+
+annexe du règlement
+(UE) no 51/2014
+"
+"
+"
+"
+annexe du règlement
+(UE) no 51/2014
+annexe du règlement
+(UE) no 51/2014
+"
+"
+"
+"
+
+151
 
 817.021.23
 
@@ -22014,47 +23446,6 @@ soluble
 
 F
 
-0152000 fraises
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0153010 mûres
-0153030 framboises
-0154000 autres petits fruits et
-baies
-0160000 fruits divers
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
 "
 "
 "
@@ -22064,33 +23455,14 @@ F
 F
 F
 F
-F
-F
-F
-F
+
+"
+
 F
 
 "
 "
-"
-"
-"
 
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
 F
 F
 
@@ -22100,7 +23472,26 @@ F
 F
 F
 
-142
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+Pyraflufen-éthyle
+(Somme du pyraflufen-éthyle et du
+pyraflufen, exprimée
+en pyraflufen-éthyle)
+Pyrasulfutole
+"
+Pyrèthres
+"
+"
+"
 
 3
 
@@ -22118,202 +23509,9 @@ mg/kg
 
 Remarques
 
-2
-
-annexe du règlement
-(UE) no 51/2014
-autres
-
-3
-3
-3
-
-0211000 pommes de terre
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0213000 autres légumes0.02
-racines et légumestubercules à l’exception des betteraves
-sucrières
-0.1
-0213010 betteraves rouges
-0213020 carottes
-0.5
-0213030 céleris-raves
-0.3
-0213040 raiforts
-0.3
-0213050 topinambours
-0.06
-0213060 panais
-0.3
-0213070 persil à grosse racine 0.1
-0213080 radis
-0.5
-0213090 scorsonères (salsifis 0.1
-noirs)
-0220010 ail
-0.3
-0220020 oignons
-0.6
-0220030 échalotes
-0.3
-0220040 oignons de printemps 1.5
-0220990 autres «légumes0.02
-bulbes»
-0231000 solanacées
-0.02
-0231010 tomates
-0.3
-0231020 poivrons
-0.5
-0.3
-0231030 aubergines
-0232000 cucurbitacées à peau 0.5
-comestible
-0232010 concombres
-0.4
-0232030 courgettes
-0.5
-
-annexe du règlement
-(UE) no 51/2014
-"
-"
-autres
-
-autres
-
-autres
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0241000 choux (développement de
-l’inflorescence)
-0242000 choux pommés
-0243000 choux feuilles
-0.4
-0244000 choux-raves
-0251000 laitues et salades
-2
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
 0260000 légumineuses potagères (fraîches)
-0.02
 0270000 légumes à tiges
+0.02
 0270050 artichauts
 0.6
 0270060 poireaux
@@ -22334,22 +23532,13 @@ et cacao
 1000000 produits d’origine
 animale – animaux
 terrestres
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0700000 houblon
+0800000 épices
+0100000 fruits
 
-annexe du règlement
-(UE) no 51/2014
-"
-"
-"
-"
-annexe du règlement
-(UE) no 51/2014
-annexe du règlement
-(UE) no 51/2014
-"
-"
-"
-"
-"
 autres
 
 annexe du règlement
@@ -22363,58 +23552,6 @@ annexe du règlement
 "
 "
 "
-
-143
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Pyraflufen-éthyle
-(Somme du pyraflufen-éthyle et du
-pyraflufen, exprimée
-en pyraflufen-éthyle)
-Pyrasulfutole
-"
-Pyrèthres
-
-0700000 houblon
-0800000 épices
-0100000 fruits
-
-"
-"
-"
-
 annexe du règlement
 (UE) no 703/2014
 
@@ -22441,24 +23578,68 @@ oléagineux
 "
 "
 "
+
+0650000 caroube
+0700000 houblon
+0800000 épices
+
+152
+
+"
+
+annexe du règlement
+(CE) no 149/2008
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 149/2008
+"
 "
 "
 
-0650000
-0700000
-0800000
-0900000
-1000000
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
 
 Pyridabene
 
 F
 
-caroube
-houblon
-épices
-plantes sucrières
-produits d’origine
+0900000 plantes sucrières
+1000000 produits d’origine
 animale – animaux
 terrestres
 0110000 agrumes
@@ -22499,6 +23680,22 @@ F
 F
 F
 
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
 0153000 fruits de ronces
 (espèces de Rubus)
 0154000 autres petits fruits
@@ -22508,8 +23705,25 @@ et baies
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0100000 fruits
 
-144
+Pyridate
+"
+"
+"
+"
+"
+"
+"
 
 fruits à coque
 fruits à pépins
@@ -22517,24 +23731,22 @@ fruits à noyau
 cerises
 fraises
 
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0241000 choux (développement de
+l’inflorescence)
+0242000 choux pommés
+0243000 choux feuilles
+0244000 choux-raves
+
+"
+"
+
 0.5
 2.5
 
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-"
-"
 annexe du règlement
 (CE) no 839/2008
 "
@@ -22548,146 +23760,24 @@ annexe du règlement
 "
 "
 "
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
 "
 "
-
-F
-F
-
+"
+"
+"
+"
+annexe du règlement
+(UE) no 251/2013
+"
+"
 "
 "
 "
 "
 
-F
-F
-F
-F
-
-Pyridate
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Pyriméthanil
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-0100000 fruits
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0241000 choux (développement de
-l’inflorescence)
-0242000 choux pommés
-0243000 choux feuilles
-0244000 choux-raves
 0.1
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-0100000 fruits
 
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 251/2013
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 251/2013
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(UE) no 87/2014
-
-145
+153
 
 817.021.23
 
@@ -22714,7 +23804,7 @@ soluble
 "
 "
 "
-"
+Pyriméthanil
 "
 "
 "
@@ -22734,7 +23824,7 @@ soluble
 "
 "
 
-146
+154
 
 3
 
@@ -22752,10 +23842,29 @@ mg/kg
 
 Remarques
 
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0100000 fruits
 0210000 légumes-racines et
 légumes-tubercules
-0220000 légumes-bulbes
 0.01
+0220000 légumes-bulbes
 0220020 oignons
 0.2
 0220030 échalotes
@@ -22785,30 +23894,22 @@ non comestible
 0251020 salade, Lactuca
 20
 sativa L.
-0251030 chicorée
-20
-0251040 cressons et autres
-0.01
-pousses
-0251080 jeunes pousses
-20
-(notamment des
-espèces de Brassica)
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
 
+annexe du règlement
+(UE) no 251/2013
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 87/2014
 "
 (*) autres
 
@@ -22823,20 +23924,6 @@ annexe du règlement
 "
 autres
 (*)
-
-(*)
-
-annexe du règlement
-(UE) no 87/2014
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 817.021.23
 
@@ -22859,6 +23946,19 @@ soluble
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Pyrimiphos-méthyl
 "
 "
@@ -22869,11 +23969,6 @@ Pyrimiphos-méthyl
 "
 "
 "
-"
-"
-"
-"
-"
 
 F
 F
@@ -22884,35 +23979,6 @@ F
 F
 F
 F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-
 F
 
 3
@@ -22931,6 +23997,29 @@ mg/kg
 
 Remarques
 
+0251030 chicorée
+20
+0.01
+0251040 cressons et autres
+pousses
+20
+0251080 jeunes pousses
+(notamment des
+espèces de Brassica)
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
 0500000 céréales
@@ -22962,35 +24051,20 @@ terrestres
 1
 0232010 concombres
 0.1
-0233010 melons
-1
-0241010 brocolis
-1
-0241020 choux-fleurs
-1
-0242010 choux de Bruxelles 2
-0280010 champignons de
-2
-culture
-0300000 légumineuses séchées 0.05
-0401000 graines oléagineuses 0.05
-huile de germe de blé 4
-0500000 céréales
-5
-produits céréaliers
-0.5
-0610000 thé
-0.05
-0700000 houblon
-0.05
-0800000 épices
-5
-1010000 viandes, préparations 0.05
-de viande, abats, sang,
-graisses animales
-1020000 lait, crème, beurre et 0.05
-fromage
 
+(*)
+
+annexe du règlement
+(UE) no 87/2014
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -23003,11 +24077,7 @@ sauf mandarines
 
 autres
 
-exprimé sur la
-matière grasse
-"
-
-147
+155
 
 817.021.23
 
@@ -23017,12 +24087,134 @@ Denrées alimentaires et objets usuels
 
 2
 
+4
+
+5
+
+6
+
 Substance active
 
 Lipo- Code UE
 soluble
 
 3
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+0233010
+0241010
+0241020
+0242010
+0280010
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+0300000
+0401000
+
+"
+
+F
+
+melons
+1
+brocolis
+1
+choux-fleurs
+1
+choux de Bruxelles 2
+champignons de
+2
+culture
+légumineuses séchées 0.05
+graines oléagineuses 0.05
+huile de germe de blé 4
+céréales
+5
+produits céréaliers
+0.5
+thé
+0.05
+houblon
+0.05
+épices
+5
+viandes, préparations 0.05
+de viande, abats, sang,
+graisses animales
+lait, crème, beurre et 0.05
+fromage
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+fruits à pépins
+0.02
+prunes
+0.02
+légumes
+0.05
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+0500000
+0610000
+0700000
+0800000
+1010000
+1020000
 
 Pyriofenone
 Pyriproxyphène
@@ -23034,23 +24226,106 @@ Quassine
 "
 "
 Quinalphos
+Quinclorac
+Quinmerac
+Quinoclamine
+
+156
 
 0130000
 0140040
 0200000
 F
 
-Quinclorac
+exprimé sur la
+matière grasse
 "
-Quinmerac
+annexe du règlement
+(UE) no 2016/1
+annexe du règlement
+(UE) no 737/2014
+annexe du règlement
+(CE) no 839/2008
 
-0700000
-0800000
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 839/2008
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(UE) no 703/2014
 
-Quinoclamine
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+4
+
+5
+
+6
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
 Quinoxyfen
 
 F
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(UE) no 36/2014
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(UE) no 500/2013
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(CE) no 149/2008
 
 Quintozène (somme F
 du quintozène et
@@ -23065,96 +24340,46 @@ M800H11 et du
 M800H35, exprimée
 en saflufénacil)
 Silthiofam
-
-148
+Simazine
+Soufre
 
 F
 
-4
+3
 
-5
+Spinetoram
 
-6
+0110000 agrumes
 
-Denrées alimentaires
+"
+"
+"
+"
+"
+"
+"
 
-Valeur de
-tolérance
-mg/kg
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0140010 abricots
+0140020 cerises
+0140030 pêches
+0150000 baies et petits fruits
 
-Remarques
+"
+"
 
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0.02
-fruits à pépins
-prunes
-0.02
-0.05
-légumes
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-houblon
-0.1
-épices
-0.1
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
 
-annexe du règlement
-(UE) no 36/2014
-annexe du règlement
-(UE) no 737/2014
-annexe du règlement
-(CE) no 839/2008
+"
 
-annexe du règlement
-(CE) no 149/2008
-
-annexe du règlement
-(CE) no 149/2008
-annexe du règlement
-(UE) no 703/2014
-annexe du règlement
-(UE) no 36/2014
 annexe du règlement
 (UE) no 899/2012
 
-annexe du règlement
-(UE) no 500/2013
 annexe du règlement
 (CE) no 149/2008
 annexe du règlement
@@ -23163,86 +24388,13 @@ annexe du règlement
 (UE) no 737/2014
 
 annexe du règlement
-(CE) no 149/2008
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-Simazine
-Soufre
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Spinetoram
-
-0100000 fruits
-
-"
-
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0230000 légumes-fruits
-0240000 brassicacées
-0251000 laitues et salades
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-annexe du règlement
 (UE) no 310/2011
+
+0.05
+0.2
+2
+0.3
+
 annexe du règlement
 (CE) no 149/2008,
 rectificatif du
@@ -23250,64 +24402,16 @@ rectificatif du
 annexe du règlement
 (UE) no 491/2014
 "
-
-0.05
-
-0251020 salade, Lactuca
-2
-sativa L.
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-
 "
-"
-"
-sauf salade, Lactuca
-sativa L.
+(*) autres
 
 annexe du règlement
 (UE) no 491/2014
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
-149
+157
 
 817.021.23
 
@@ -23322,11 +24426,32 @@ Substance active
 Lipo- Code UE
 soluble
 
-3
-
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Spinosad
 
 F
+
+3
 
 4
 
@@ -23342,6 +24467,38 @@ mg/kg
 
 Remarques
 
+0230000 légumes-fruits
+0240000 brassicacées
+0251000 laitues et salades
+0.05
+0251020 salade, Lactuca
+2
+sativa L.
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons, mousses
+et lichens
+0290000 algues et organismes
+procharyotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
 0110000 agrumes
 
 "
@@ -23366,36 +24523,89 @@ Remarques
 0140030 pêches
 0151000 raisins de table et
 raisins de cuve
-0152000 fraises
 
 1.5
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Spirodiclofen
-"
-"
-"
-"
-"
-"
+158
 
-150
+"
+"
+sauf Lactuca sativa L.
 
-F
+annexe du règlement
+(UE) no 491/2014
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(UE) no 737/2014
+"
+"
+autres; somme de la
+spinosyne A et de la
+spinosyne D
+somme de la spinosyne A et de la
+spinosyne D
+"
+annexe du règlement
+(UE) no 737/2014
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
 
 0.5
+
+somme de la spinosyne A et de la
+spinosyne D
+annexe du règlement
+(UE) no 737/2014
+"
+
+"
+
+0152000 fraises
+
+"
 
 0153000 fruits de ronces
 (espèces de Rubus)
@@ -23416,6 +24626,36 @@ et cacao
 animale – animaux
 terrestres
 0100000 fruits
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Spirodiclofen
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+
 0210000 légumes-racines et
 légumes-tubercules
 0220000 légumes-bulbes
@@ -23423,24 +24663,18 @@ légumes-tubercules
 0231010 tomates
 0231020 poivrons
 0231030 aubergines
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+0239000 autres légumes-fruits
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
 
-annexe du règlement
-(UE) no 737/2014
-"
-"
-autres; somme de la
-spinosyne A et de la
-spinosyne D
-somme de la spinosyne A et de la
-spinosyne D
-"
-annexe du règlement
-(UE) no 737/2014
-somme de la spinosyne A et de la
-spinosyne D
-annexe du règlement
-(UE) no 737/2014
-"
 "
 "
 "
@@ -23463,10 +24697,21 @@ annexe du règlement
 "
 autres
 
+annexe du règlement
+(UE) no 34/2013
+"
+"
+"
+"
+"
+"
+"
+
+159
+
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -23486,14 +24731,6 @@ soluble
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
 Spiromesifen
 Spirotetramat
 (somme de spirotetramat et
@@ -23503,12 +24740,8 @@ exprimée en spirotetramat)
 "
 "
 "
-"
-"
 
 3
-
-4
 
 5
 
@@ -23522,17 +24755,6 @@ mg/kg
 
 Remarques
 
-0232000 cucurbitacées à peau
-comestible
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
 0280000 champignons,
 mousses et lichens
 0290000 algues et organismes
@@ -23558,24 +24780,62 @@ décret de la colonne 6
 0140000
 0151000
 
+"
+"
+
+0152000
+0154030
+
+"
+
+0154040
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0162010
+0162020
+0163030
+0163040
+0211000
+0213020
+0220000
+0220020
+0231010
+0231020
+
+160
+
+4
+
 fruits à coque
 fruits à pépins
 fruits à noyau
 raisins de table et
 raisins de cuve
-0152000 fraises
-0154030 groseilles (rouges,
+fraises
+groseilles (rouges,
 blanches ou noirescassis)
+groseilles à maquereau
+kiwis
+litchis
+mangues
+papayes
+pommes de terre
+carottes
+légumes-bulbes
+oignons
+tomates
+poivrons
 
-annexe du règlement
-(UE) no 34/2013
-"
-"
-"
-"
-"
-"
-"
 "
 "
 "
@@ -23594,12 +24854,24 @@ annexe du règlement
 2
 0.5
 0.5
+0.5
+0.02
+15
+0.3
+0.4
+0.8
+0.07
+0.2
+0.4
+1
+1
 
-151
+sauf oignons
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -23633,18 +24905,12 @@ soluble
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
-152
+"
+"
+"
+"
+"
 
 3
 
@@ -23662,36 +24928,14 @@ mg/kg
 
 Remarques
 
-0154040 groseilles à maque- 0.5
-reau
-0162010 kiwis
-0.02
-0162020 litchis
-15
-0163030 mangues
-0.3
-0.4
-0163040 papayes
-0211000 pommes de terre
-0.8
-0213020 carottes
-0.07
-0220000 légumes-bulbes
-0.2
-0220020 oignons
-0.4
-0231010 tomates
-1
-0231020 poivrons
-1
 0231030 aubergines
 1
 0232000 cucurbitacées à peau 0.2
 comestible
 0233000 cucurbitacées à peau 0.2
 non comestible
-0241000 choux (développe1
-ment de
+1
+0241000 choux (développement de
 l’inflorescence)
 0242010 choux de Bruxelles 0.3
 0242020 chou pomme
@@ -23729,72 +24973,13 @@ porcine
 1
 1011040 rognons de porcins
 1
-
-sauf oignons
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
 1
 1011050 abats comestibles
 (autres que le foie
 et les rognons) de
 porcins
-0.05
 1012010 viande musculaire
+0.05
 de bovins
 1012030 foie de bovins
 1
@@ -23807,55 +24992,8 @@ les rognons) de bovins
 1013010 viande musculaire
 0.05
 d’ovins
-1013030 foie d’ovins
-1
-1013040 rognons d’ovins
-1
-1013050 abats comestibles
-1
-d’ovins
-1014010 viande musculaire
-0.05
-de caprins
-1014030 foie de caprins
-1
-1
-1014040 rognons de caprins
-1014050 abats comestibles
-1
-de caprins
-0.05
-1015000 viandes d’équidés
-1015030 foie d’équidés
-1
-1015040 rognons d’équidés
-1
-1
-1015050 abats comestibles
-(autres que le foie et
-les rognons) d’équidés
-1016000 viandes de volailles 0.01 (*)
-0.05
-1017000 viandes d’autres
-animaux terrestres
-d’élevage
-1017030 foie d’autres animaux 1
-terrestres d’élevage
-1
-1017040 rognons d’autres
-animaux terrestres
-d’élevage
-1
-1017050 abats comestibles
-(autres que le foie et
-les rognons) d’autres
-animaux terrestres
-d’élevage
-0.005 (*)
-1020000 lait, crème, beurre
-et fromage
 
-153
+161
 
 817.021.23
 
@@ -23871,7 +25009,35 @@ Lipo- Code UE
 soluble
 
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
 Spiroxamine
+"
+"
+"
+"
+"
+Streptomycine
+"
+"
+
+162
 
 3
 
@@ -23889,6 +25055,53 @@ mg/kg
 
 Remarques
 
+1013030 foie d’ovins
+1
+1013040 rognons d’ovins
+1
+1013050 abats comestibles
+1
+d’ovins
+0.05
+1014010 viande musculaire
+de caprins
+1014030 foie de caprins
+1
+1014040 rognons de caprins
+1
+1
+1014050 abats comestibles
+de caprins
+1015000 viandes d’équidés
+0.05
+1
+1015030 foie d’équidés
+1015040 rognons d’équidés
+1
+1
+1015050 abats comestibles
+(autres que le foie et
+les rognons) d’équidés
+1016000 viandes de volailles 0.01
+0.05
+1017000 viandes d’autres
+animaux terrestres
+d’élevage
+1017030 foie d’autres animaux 1
+terrestres d’élevage
+1
+1017040 rognons d’autres
+animaux terrestres
+d’élevage
+1017050 abats comestibles
+1
+(autres que le foie et
+les rognons) d’autres
+animaux terrestres
+d’élevage
+1020000 lait, crème, beurre
+0.005
+et fromage
 1030000 oeufs d’oiseaux
 0.01
 0151000 raisins de table et
@@ -23906,103 +25119,14 @@ raisins de cuve
 0.1
 0130010 pommes
 0.01
+0.01
 0130020 poires
-0.01
-0.01
-1040000 miels et autres produits de l’apiculture
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0.05
-1040000 miels et autres produits de l’apiculture
+1040000 miels et autres pro0.01
+duits de l’apiculture
 
-"
-"
-"
-"
-"
-Streptomycine
-"
-"
-Sulcotrione
-Sulfanilamide
-Sulfosate (Glyphosate-trimesium)
-Sulfosulfuron
-T, 2,4,5-
+(*)
 
-F
-
-Tébuconazole
-"
-"
-"
-"
-"
-"
-"
-
-0130000
-0130010
-0130020
-0140010
-0140020
-0140030
-0140040
-0151000
-
-"
-"
-"
-
-0153000
-
-"
-"
-"
-
-0213020
-0213060
-0213090
-
-154
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-0.5
-fruits à pépins
-pommes
-0.3
-poires
-0.3
-abricots
-0.3
-cerises
-0.5
-pêches
-0.3
-prunes
-0.6
-raisins de table et
-1
-raisins de cuve
-jus de raisins
-0.3
-vin
-0.3
-fruits de ronces
-0.5
-(espèces de Rubus)
-carottes
-0.5
-panais
-0.4
-scorsonères (salsifis 0.4
-noirs)
-
+(*)
 (*)
 
 sauf avoine, orge
@@ -24010,17 +25134,6 @@ sauf avoine, orge
 (*)
 (*)
 (*)
-annexe du règlement
-(CE) no 149/2008
-résultant de
-l’utilisation d’asulam
-cf. triméthylsulfonium-cation et
-glyphosate
-annexe du règlement
-(UE) no 617/2014
-annexe du règlement
-(CE) no 149/2008
-autres
 
 817.021.23
 
@@ -24036,89 +25149,9 @@ Substance active
 Lipo- Code UE
 soluble
 
+Sulcotrione
+
 3
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0220010
-0220020
-0220030
-0231010
-0231020
-0231030
-0232010
-0232030
-0233000
-
-"
-"
-"
-"
-
-0233010
-0233020
-0233030
-0240000
-
-"
-"
-"
-"
-
-0243000
-0244000
-0255000
-0260010
-
-"
-"
-
-0260020
-0260030
-
-"
-"
-"
-"
-"
-"
-
-0260040
-0270010
-0270060
-0300040
-0401010
-0401060
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0500000
-0500010
-0500070
-0500090
-0700000
-0810010
-0810020
-0810030
-0810040
-0810050
 
 4
 
@@ -24134,89 +25167,113 @@ mg/kg
 
 Remarques
 
-ail
-oignons
-échalotes
-tomates
-poivrons
-aubergines
-concombres
-courgettes
-cucurbitacées à peau
-non comestible
-melons
-courges
-pastèques
-brassicacées
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+1040000 miels et autres pro0.05
+duits de l’apiculture
 
-0.1
-0.05
-0.05
-0.4
-0.5
-0.4
-0.2
-0.2
-0.05
-0.2
-0.2
-0.2
-0.5
+Sulfanilamide
+Sulfosate (Glyphosate-trimesium)
+Sulfosulfuron
 
-choux feuilles
-0.02
-choux-raves
-0.02
-endives (chicons)
-0.05
-haricots frais,
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0140010 abricots
+0.5
+0140020 cerises
+0.9
+0140030 pêches
+0.5
+0.5
+0140040 prunes
+0151000 raisins de table et
 2
-non écossés
-haricots frais, écossés 2
-pois frais,
-0.1
-non écossés
-pois frais, écossés
-0.1
-asperges
-0.05
-poireaux
+raisins de cuve
+0211000 pommes de terre
+0.01
+0231010 tomates
 0.3
-0.2
-lupins
-graines de lin
-0.05
-graines de colza
+0231020 poivrons
+0.07
+0.3
+0231030 aubergines
+0232000 cucurbitacées à peau 0.07
+comestible
+0251000 laitues et salades
+0.1
+0252010 épinards
+0.1
+
+Sulfoxaflor
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+T, 2,4,5Tébuconazole
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0110040 limettes
+1
+0130000 fruits à pépins
 0.5
-(grosse navette)
-céréales
-0.05
-orge
-2
-0.1
-seigle
-froment (blé)
-0.1
-houblon
-30
-anis vert
-2
-carvi noir
-2
-graines de céleri
+0130010 pommes
+0.3
+0.3
+0130020 poires
+0140010 abricots
+0.3
+0140020 cerises
+0.5
+0140030 pêches
+0.3
+0140040 prunes
+0.6
+0151000 raisins de table et
 1
-graines de coriandre 2
-graines de cumin
-1
+raisins de cuve
+0151020 jus de raisins
+0.3
+0151020 vin
+0.3
 
-autres
+annexe du règlement
+(CE) no 149/2008
+résultant de
+l’utilisation d’asulam
+cf. triméthylsulfonium-cation et
+glyphosate
+annexe du règlement
+(UE) no 617/2014
 
-sauf choux à feuilles,
-choux-raves
+annexe du règlement
+(CE) no 149/2008
 
-sauf blé, orge, seigle
+autes
 
-155
+163
 
 817.021.23
 
@@ -24231,35 +25288,46 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+164
+
 3
 
-"
-"
-"
-"
-"
-
-0810060
-0810070
-0810080
-0810090
-0810990
-
-"
-
-0820000
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
+4
 
 5
 
@@ -24273,36 +25341,121 @@ mg/kg
 
 Remarques
 
-graines d’aneth
-1
-graines de fenouil
+0153000 fruits de ronces
+0.5
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0213020 carottes
+0.5
+0213060 panais
+0.4
+0213090 scorsonères (salsifis 0.4
+noirs)
+0220010 ail
+0.1
+0220020 oignons
+0.05
+0220030 échalotes
+0.05
+0231010 tomates
+0.4
+0231020 poivrons
+0.5
+0.4
+0231030 aubergines
+0232010 concombres
+0.2
+0232030 courgettes
+0.2
+0233000 cucurbitacées à peau 0.05
+non comestible
+0233010 melons
+0.2
+0233020 courges
+0.2
+0233030 pastèques
+0.2
+0240000 brassicacées
+0.5
+0243000 choux feuilles
+0.02
+0244000 choux-raves
+0.02
+0255000 endives (chicons)
+0.05
+0256020 ciboulette
 2
-1
-fenugrec
-noix muscade
-1
-autres
-1
-«épices/graines»
-fruits et baies
-1
-«épices»
-1
-écorces «épices»
-racines ou rhizomes 1
-«épices»
-boutons «épices»
-1
-stigmates de fleurs
-1
-«épices»
-1
-arille «épices»
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-fruits à coque
+0260010 haricots frais, non
+2
+écossés
+0260020 haricots frais, écossés 2
+0260030 pois frais,
+0.1
+non écossés
+0.1
+0260040 pois frais, écossés
+0270010 asperges
+0.05
+0.3
+0270060 poireaux
+0300040 lupins
+0.2
+0401010 graines de lin
+0.05
+0.5
+0401060 graines de colza
+(grosse navette)
+0500000 céréales
+0.05
+2
+0500010 orge
 
+annexe du règlement
+(UE) no 61/2014
+"
+
+autres
+
+sauf choux à feuilles,
+choux-raves
+
+sauf blé, orge, seigle
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 Tebufenozide
 
@@ -24312,8 +25465,6 @@ Tébufenpyrad
 
 F
 
-0120000
-
 "
 "
 "
@@ -24323,6 +25474,8 @@ F
 F
 F
 F
+F
+F
 
 "
 "
@@ -24330,6 +25483,73 @@ F
 F
 F
 
+"
+
+F
+
+"
+
+F
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0500070 seigle
+0.1
+0500090 froment (blé)
+0.1
+0700000 houblon
+30
+0810010 anis vert
+2
+0810020 carvi noir
+2
+1
+0810030 graines de céleri
+0810040 graines de coriandre 2
+0810050 graines de cumin
+1
+1
+0810060 graines d’aneth
+0810070 graines de fenouil
+2
+0810080 fenugrec
+1
+0810090 noix muscade
+1
+0810990 autres «épices/
+1
+graines»
+0820000 fruits et baies «épices» 1
+0830000 écorces «épices»
+1
+0840000 racines ou rhizomes 1
+«épices»
+0850000 boutons «épices»
+1
+1
+0860000 stigmates de fleurs
+«épices»
+0870000 arille «épices»
+1
+0900010 betteraves sucrières 0.03
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+0120000 fruits à coque
 0130000 fruits à pépins
 0140000 fruits à noyau
 0140030 pêches
@@ -24338,56 +25558,10 @@ F
 001
 0151020 raisins de cuve
 0152000 fraises
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-156
-
-0870000
-
-4
-
 0153000 fruits de ronces
 (espèces de Rubus)
 0154000 autres petits fruits
 et baies
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
 
 0.5
 0.3
@@ -24408,18 +25582,12 @@ annexe du règlement
 0.1
 annexe du règlement
 (UE) no 34/2013
-"
-"
-"
-"
-"
-"
-"
+
+165
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -24433,7 +25601,33 @@ soluble
 3
 
 "
+"
 
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+
+F
 F
 
 "
@@ -24480,14 +25674,26 @@ mg/kg
 
 Remarques
 
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0231010 tomates
+0233010 melons
+0240000 brassicacées
+
 Tefluthrine
 
 F
 
-0280000 champignons,
-mousses et lichens
+0250000 légumes-feuilles et
+fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons, mousses
+et lichens
 0290000 algues et organismes
-procaryotes
+procharyotes
 0300000 légumineuses séchées
 0400000 graines et fruits
 oléagineux
@@ -24526,46 +25732,9 @@ F
 0152000
 0153000
 
-"
-
-F
-
-0154000
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-0160000
-0220000
-0230000
-0240000
-0250000
-
-"
-
-F
-
-0260000
-
-"
-"
-
-F
-F
-
-0270000
-0280000
-
 Teflubenzuron
+
+166
 
 fruits à coque
 fruits à pépins
@@ -24573,19 +25742,17 @@ fruits à noyau
 fraises
 fruits de ronces
 (espèces de Rubus)
-autres petits fruits
-et baies
-fruits divers
-légumes-bulbes
-légumes-fruits
-brassicacées
-légumes-feuilles
-et fines herbes
-légumineuses potagères (fraîches)
-légumes à tiges
-champignons,
-mousses et lichens
 
+"
+"
+"
+0.3
+0.1
+annexe du règlement
+(UE) no 34/2013
+"
+"
+"
 "
 "
 "
@@ -24607,21 +25774,11 @@ annexe du règlement
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-157
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -24631,6 +25788,32 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+"
+
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
 
 "
 
@@ -24659,24 +25842,6 @@ F
 
 TEPP
 Tepraloxydim
-"
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-158
 
 3
 
@@ -24694,6 +25859,18 @@ mg/kg
 
 Remarques
 
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0220000 légumes-bulbes
+0230000 légumes-fruits
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
 0290000 algues et organismes
 procaryotes
 0300000 légumineuses séchées
@@ -24712,37 +25889,36 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 0100000 fruits
-0211000 pommes de terre
+
+"
+
 0.5
+0211000 pommes de terre
 0212000 légumes-racines et
 légumes-tubercules
 tropicaux
-0.5
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+0213000 autres légumes0.5
+racines et légumestubercules à l’exception des betteraves
 sucrières
 0220000 légumes-bulbes
-0230000 légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses pota- 0.1
-gères (fraîches)
-0260010 haricots frais, non
-0.5
-écossés
-0260020 haricots frais, écossés 0.5
-0260030 pois frais,
-0.5
-non écossés
-0.1
-0260040 pois frais, écossés
-0270000 légumes à tiges
-0.1
-0270030 céleri en branches
-0.2
-0270060 poireaux
-0.3
 
+"
+
+0230000 légumes-fruits
+
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -24763,16 +25939,12 @@ annexe du règlement
 annexe du règlement
 (UE) no 777/2013
 "
-"
-"
-autres
 
-autres
+167
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -24783,6 +25955,7 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
 "
 
 3
@@ -24803,6 +25976,26 @@ Remarques
 
 Terbuthylazine
 
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses pota- 0.1
+gères (fraîches)
+0260010 haricots frais, non
+0.5
+écossés
+0260020 haricots frais, écossés 0.5
+0260030 pois frais,
+0.5
+non écossés
+0260040 pois frais, écossés
+0.1
+0.1
+0270000 légumes à tiges
+0270030 céleri en branches
+0.2
+0270060 poireaux
+0.3
 0280000 champignons,
 mousses et lichens
 0290000 algues et organismes
@@ -24849,18 +26042,30 @@ raisins de cuve
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Terbufos
 
 "
 "
-"
-"
-"
-"
-"
+
+168
+
+0153000 fruits de ronces
+(espèces de Rubus)
 
 "
 "
+autres
+
+autres
 
 annexe du règlement
 (UE) no 777/2013
@@ -24880,38 +26085,14 @@ annexe du règlement
 annexe du règlement
 (CE) no 149/2008
 
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0211000 pommes de terre
-0.1
-0212000 légumes-racines et
-légumes-tubercules
-tropicaux
-0213000 autres légumesracines et légumestubercules à l’exception des betteraves
-sucrières
-0220000 légumes-bulbes
-0234000 maïs doux
-0.1
-
 annexe du règlement
 (CE) no 149/2008
 "
-"
-"
-annexe du règlement
-(CE) no 149/2008
-"
-
-"
-
-159
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -24921,6 +26102,8 @@ Substance active
 
 Lipo- Code UE
 soluble
+
+"
 
 3
 
@@ -24938,10 +26121,29 @@ mg/kg
 
 Remarques
 
-"
-
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0211000 pommes de terre
+0.1
+0212000 légumes-racines et
+légumes-tubercules
+tropicaux
+0213000 autres légumesracines et légumestubercules à l’exception des betteraves
+sucrières
+0220000 légumes-bulbes
+0234000 maïs doux
+0.1
 0240000 brassicacées
 
+"
+"
+"
+"
+
+"
+"
+"
 "
 
 "
@@ -24992,50 +26194,6 @@ F
 0152000
 
 "
-
-F
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0200000 légumes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-
 "
 "
 "
@@ -25043,9 +26201,6 @@ et cacao
 "
 "
 "
-"
-
-160
 
 fruits à coque
 fruits à pépins
@@ -25054,6 +26209,13 @@ raisin de table
 raisins de cuve
 fraises
 
+"
+"
+annexe du règlement
+(CE) no 149/2008
+"
+
+"
 annexe du règlement
 (CE) no 149/2008
 "
@@ -25073,25 +26235,17 @@ annexe du règlement
 "
 "
 "
+
 0.5
 0.5
 annexe du règlement
 (UE) no 34/2013
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+
+169
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -25105,8 +26259,36 @@ soluble
 3
 
 "
+
+F
+
+"
+
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
 Tétradifon
 
+F
+F
 F
 
 4
@@ -25127,6 +26309,20 @@ Thiacloprid
 
 F
 
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0200000 légumes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
 0900000 plantes sucrières
 toutes les denrées
 alimentaires selon le
@@ -25180,35 +26376,9 @@ F
 F
 F
 
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
 Thiabendazole
+
+170
 
 F
 
@@ -25225,27 +26395,23 @@ pépins»
 001
 0151020 raisins de cuve
 0152000 fraises
-
 0153000 fruits de ronces
 (espèces de Rubus)
 0153010 mûres
 0153030 framboises
 0154000 autres petits fruits
 et baies
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0231000 solanacées
-0231010 tomates
-0231020 poivrons
-0231030 aubergines
-0232000 cucurbitacées à peau
-comestible
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 annexe du règlement
 (UE) no 310/2011
@@ -25281,6 +26447,139 @@ autres
 3
 annexe du règlement
 (UE) no 364/2014
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+3
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0231000 solanacées
+0231010 tomates
+0231020 poivrons
+0231030 aubergines
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+0239000 autres légumes-fruits
+0241000 choux (développement de
+l’inflorescence)
+0242000 choux pommés
+0243000 choux feuilles
+0244000 choux-raves
+
 "
 "
 
@@ -25296,8 +26595,55 @@ annexe du règlement
 (UE) no 364/2014
 "
 "
+"
+"
+"
+0.5
 
-161
+0251000 laitues et salades
+2
+0252000 épinards et feuilles
+similaires
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0256000 fines herbes et fleurs
+comestibles
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0.02
+0270030 céleri en branches
+0.5
+0270040 fenouil
+0.5
+0270060 poireaux
+0.1
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+
+annexe du règlement
+(UE) no 364/2014
+annexe du règlement
+(UE) no 364/2014
+"
+"
+"
+"
+"
+autres
+
+annexe du règlement
+(UE) no 364/2014
+"
+"
+"
+
+171
 
 817.021.23
 
@@ -25321,62 +26667,6 @@ F
 "
 "
 "
-
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
 "
 
 F
@@ -25387,8 +26677,14 @@ F
 Thiamethoxam
 (somme du thiametoxam et de la clothianidine, exprimée
 en thiametoxam)
-
-162
+Thiencarbazoneméthyle
+"
+"
+"
+Thifensulfuron
+méthyle
+Thiobencarb
+Thiophanate-methyl
 
 3
 
@@ -25406,38 +26702,6 @@ mg/kg
 
 Remarques
 
-0239000 autres légumes-fruits
-0241000 choux (développement de
-l’inflorescence)
-0242000 choux pommés
-0243000 choux feuilles
-0.5
-0244000 choux-raves
-0251000 laitues et salades
-2
-0252000 épinards et feuilles
-similaires
-0253000 feuilles de vigne
-0254000 cresson d’eau
-0255000 endives (chicons)
-0256000 fines herbes et fleurs
-comestibles
-0260000 légumineuses potagères (fraîches)
-0.02
-0270000 légumes à tiges
-0270030 céleri en branches
-0.5
-0270040 fenouil
-0.5
-0270060 poireaux
-0.1
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
 0500000 céréales
 0600000 thé, café, infusions
 et cacao
@@ -25450,28 +26714,8 @@ terrestres
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
+0500030 maïs
 
-"
-"
-"
-annexe du règlement
-(UE) no 364/2014
-annexe du règlement
-(UE) no 364/2014
-"
-"
-"
-"
-"
-autres
-
-annexe du règlement
-(UE) no 364/2014
-"
-"
-"
-"
-"
 "
 "
 "
@@ -25479,47 +26723,14 @@ annexe du règlement
 annexe du règlement
 (UE) no 500/2013
 
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-Thiencarbazoneméthyle
-"
-Thifensulfuron
-méthyle
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-0500030 maïs
-
 0.01
 
 (*)
 
+0500070 seigle
+0.01
+0.01
+0500090 froment (blé)
 0900010 betteraves sucrières 0.01
 toutes les denrées
 alimentaires selon le
@@ -25531,8 +26742,26 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
-Thiobencarb
-Thiophanate-methyl
+(*)
+(*)
+
+Thirame
+"
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+Tolclofos-méthyl
+
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+172
+
+"
+"
 
 annexe du règlement
 (UE) no 617/2014
@@ -25556,257 +26785,6 @@ IIIB)
 annexe du règlement
 (CE) no 839/2008
 
-Thirame
-"
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Tolclofos-méthyl
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Tolylfluanide
-(somme du tolylfluanide et du diméthylaminosulfotoluidide,
-exprimée en tolylfluanide)
-Topramezone
-"
-"
-Tralkoxydim
-Triadiméfone
-
-0500030 maïs
-0.01
-0700000 houblon
-0.02
-0800000 épices
-0.02
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-F
-
-annexe du règlement
-(UE) no 899/2012
-
-(*)
-
-annexe du règlement
-(CE) no 839/2008
-cf. triadimenol
-
-163
-
-817.021.23
-
-Denrées alimentaires et objets usuels
-
-1.
-
-2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-Triadimenol
-(somme du
-triadiméfone et
-triadimenol)
-"
-"
-"
-"
-
-F
-
-0110000 agrumes
-
-annexe du règlement
-(UE) no 459/2010
-
-F
-F
-F
-F
-
-0120000
-0130000
-0140000
-0151000
-
-"
-"
-"
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-164
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisins de table et
-raisins de cuve
-vin
-0152000 fraises
-
-2
-0.5
-
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-0160000 fruits divers
-0210000 légumes-racines et
-légumes-tubercules
-0220000 légumes-bulbes
-0231000 solanacées
-1
-0231010 tomates
-0.3
-0231020 poivrons
-0.5
-0.1
-0231030 aubergines
-0232000 cucurbitacées à peau
-comestible
-0233000 cucurbitacées à peau
-non comestible
-0234000 maïs doux
-0239000 autres légumes-fruits
-0240000 brassicacées
-0250000 légumes-feuilles
-et fines herbes
-0260000 légumineuses potagères (fraîches)
-0270000 légumes à tiges
-0280000 champignons,
-mousses et lichens
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-
-annexe du règlement
-(UE) no 459/2010
-"
-"
-"
-"
-"
-autres
-
-annexe du règlement
-(UE) no 459/2010
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
 817.021.23
 
 Limites maximales applicables aux résidus de pesticides présents dans ou
@@ -25821,20 +26799,15 @@ Substance active
 Lipo- Code UE
 soluble
 
+Tolylfluanide
+(somme du tolylfluanide et du diméthylaminosulfotoluidide,
+exprimée en tolylfluanide)
+Topramezone
+"
+"
+Tralkoxydim
+
 3
-
-"
-
-F
-
-"
-"
-"
-Triallate
-
-F
-F
-F
 
 4
 
@@ -25850,16 +26823,250 @@ mg/kg
 
 Remarques
 
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+annexe du règlement
+(UE) no 899/2012
+
+0500030 maïs
+0.01
+0700000 houblon
+0.02
+0800000 épices
+0.02
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+Triadiméfone
+Triadimenol
+(somme du
+triadiméfone et
+triadimenol)
+"
+"
+"
+"
+
+F
+F
+
+0110000 agrumes
+
+F
+F
+F
+F
+
+0120000
+0130000
+0140000
+0151000
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+fruits à coque
+fruits à pépins
+fruits à noyau
+raisins de table et
+raisins de cuve
+vin
+0152000 fraises
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
+0160000 fruits divers
+0210000 légumes-racines et
+légumes-tubercules
+0220000 légumes-bulbes
+0231000 solanacées
+0231010 tomates
+0231020 poivrons
+0231030 aubergines
+0232000 cucurbitacées à peau
+comestible
+0233000 cucurbitacées à peau
+non comestible
+0234000 maïs doux
+0239000 autres légumes-fruits
+
+(*)
+
+annexe du règlement
+(CE) no 839/2008
+cf. triadimenol
+annexe du règlement
+(UE) no 459/2010
+"
+"
+"
+
+2
+0.5
+annexe du règlement
+(UE) no 459/2010
+"
+"
+"
+"
+
+1
+0.3
+0.5
+0.1
+
+"
+autres
+
+annexe du règlement
+(UE) no 459/2010
+"
+"
+"
+
+173
+
+817.021.23
+
+Denrées alimentaires et objets usuels
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+Triallate
+
+F
+F
+F
+
+Triasulfuron
+Triazoxide
+Tribénuron-méthyle
+Trichlorfon
+Triclopyr
 Tricyclazole
 "
 Tridémorphe
 
-F
-
-Trifloxystrobine
+174
 
 F
 
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0240000 brassicacées
+0250000 légumes-feuilles
+et fines herbes
+0260000 légumineuses potagères (fraîches)
+0270000 légumes à tiges
+0280000 champignons,
+mousses et lichens
+0290000 algues et organismes
+procaryotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
 0600000 thé, café, infusions
 et cacao
 0700000 houblon
@@ -25889,50 +27096,16 @@ décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
-0110000 agrumes
 
 "
 "
 "
 "
-
-F
-F
-F
-F
-
-0120000
-0130000
-0140000
-0151000
-
 "
 "
-
-F
-F
-
 "
-
-F
-
-Triasulfuron
-Triazoxide
-Tribénuron-méthyle
-Trichlorfon
-Triclopyr
-
-fruits à coque
-fruits à pépins
-fruits à noyau
-raisins de table et
-raisins de cuve
-0152000 fraises
-0153000 fruits de ronces
-(espèces de Rubus)
-0154000 autres petits fruits
-et baies
-
+"
+"
 "
 "
 "
@@ -25951,27 +27124,11 @@ annexe du règlement
 
 annexe du règlement
 (UE) no 899/2012
-annexe du règlement
-(UE) no 737/2014
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 491/2014 (modification de l’annexe
-IIIB)
-"
-"
-"
-"
-"
-
-2
-2
-
-165
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -25982,10 +27139,62 @@ Substance active
 Lipo- Code UE
 soluble
 
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+Trifloxystrobine
+
+F
+
+0110000 agrumes
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
 "
 
 F
 
+"
+
+F
+
+0120000 fruits à coque
+0130000 fruits à pépins
+0140000 fruits à noyau
+0151000 raisins de table et
+raisins de cuve
+0152000 fraises
+0153000 fruits de ronces
+(espèces de Rubus)
+0154000 autres petits fruits
+et baies
 0160000 fruits divers
 
 "
@@ -26014,9 +27223,7 @@ F
 
 "
 "
-"
 
-F
 F
 F
 
@@ -26035,47 +27242,6 @@ sucrières
 noirs)
 0213100 rutabagas
 0213110 navets
-0220000 légumes-bulbes
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-0230000
-0240000
-0243000
-0251000
-0251020
-
-"
-
-F
-
-166
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
 
 annexe du règlement
 (UE) no 737/2014
@@ -26086,202 +27252,34 @@ no 491/2014 (modification de l’annexe
 IIIB)
 "
 "
-0.02
-
-autres
-
-0.1
-0.1
-0.04
-0.08
-0.08
-0.04
-0.04
-0.04
-
-légumes-fruits
-brassicacées
-0.5
-choux feuilles
-3
-laitues et salades
-10
-salade, Lactuca sativa 15
-L.
-0251080 jeunes pousses
-15
-(notamment des
-espèces de Brassica)
-
-annexe du règlement
-(UE) no 737/2014
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 491/2014 (modification de l’annexe
-IIIB)
 "
-sauf choux à feuilles
-autres
-
-817.021.23
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
-
-1.
-
+"
+"
 2
-
-Substance active
-
-Lipo- Code UE
-soluble
-
-"
-
-F
-
-0252000 épinards et feuilles
-similaires
-
+2
+annexe du règlement
+(UE) no 737/2014
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 491/2014 (modification de l’annexe
+IIIB)
 "
 "
-"
-"
-
-F
-F
-F
-F
-
-0253000
-0254000
-0255000
-0256000
-
-"
-
-F
-
-0260000 légumineuses pota- 0.02
-gères (fraîches)
-0260010 haricots frais,
-1
-non écossés
-0260020 haricots frais, écossés 0.15
-0260030 pois frais,
-0.15
-non écossés
 0.02
-0270000 légumes à tiges
-0270010 asperges
-0.05
-0270030 céleri en branches
-1
-0270050 artichauts
-0.2
-0270060 poireaux
-0.5
-0280000 champignons,
-mousses et lichens
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
+autes
 
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-3
-
-4
-
-5
-
-6
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-mg/kg
-
-Remarques
-
-feuilles de vigne
-cresson d’eau
-endives (chicons)
 0.1
-fines herbes et fleurs
-comestibles
+0.1
+0.04
+0.08
+0.08
+0.04
+0.04
+0.04
 
-0290000 algues et organismes
-procaryotes
-0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-
-annexe du règlement
-(UE) no 737/2014
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 491/2014 (modification de l’annexe
-IIIB)
-"
-"
-annexe du règlement
-(UE) no 737/2014
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 491/2014 (modification de l’annexe
-IIIB)
-autres
-
-"
-"
-autres
-
-annexe du règlement
-(UE) no 737/2014
-(modification de
-l’annexe II) et annexe
-du règlement (UE)
-no 491/2014 (modification de l’annexe
-IIIB)
-"
-"
-"
-"
-
-167
+175
 
 817.021.23
 
@@ -26300,6 +27298,9 @@ soluble
 
 F
 
+0220000 légumes-bulbes
+
+"
 "
 "
 "
@@ -26309,6 +27310,208 @@ F
 F
 F
 F
+F
+
+"
+
+F
+
+"
+
+F
+
+0230000 légumes-fruits
+0240000 brassicacées
+0243000 choux feuilles
+0251000 laitues et salades
+0251020 salade, Lactuca
+sativa L.
+0251080 jeunes pousses
+(notamment des
+espèces de Brassica)
+0252000 épinards et feuilles
+similaires
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0253000 feuilles de vigne
+0254000 cresson d’eau
+0255000 endives (chicons)
+0.1
+0256000 fines herbes et fleurs
+comestibles
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0260000 légumineuses pota0.02
+gères (fraîches)
+0260010 haricots frais, non
+1
+écossés
+0260020 haricots frais, écossés 0.15
+0260030 pois frais,
+0.15
+non écossés
+0270000 légumes à tiges
+0.02
+0.05
+0270010 asperges
+0270030 céleri en branches
+1
+0270050 artichauts
+0.2
+
+176
+
+3
+
+4
+
+5
+
+6
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+mg/kg
+
+Remarques
+
+0.5
+3
+10
+15
+
+annexe du règlement
+(UE) no 737/2014
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 491/2014 (modification de l’annexe
+IIIB)
+"
+sauf choux à feuilles
+autres
+
+15
+annexe du règlement
+(UE) no 737/2014
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 491/2014 (modification de l’annexe
+IIIB)
+"
+"
+annexe du règlement
+(UE) no 737/2014
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 491/2014 (modification de l’annexe
+IIIB)
+autes
+
+autes
+
+817.021.23
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
+
+1.
+
+2
+
+Substance active
+
+Lipo- Code UE
+soluble
+
+"
+"
+
+F
+F
+
+0270060 poireaux
+0.7
+0280000 champignons, mousses
+et lichens
+
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+0290000 algues et organismes
+procharyotes
+0300000 légumineuses séchées
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+1000000 produits d’origine
+animale – animaux
+terrestres
+0110000 agrumes
 
 Triflumizole et
 F
@@ -26337,33 +27540,19 @@ F
 "
 "
 "
-"
 
 F
 F
 F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-Triflumuron
-
-F
-F
-F
-
-Trifluraline
-
-168
 
 3
+
+0120000
+0130000
+0140000
+0151010
+0151020
+0152000
 
 4
 
@@ -26379,23 +27568,6 @@ mg/kg
 
 Remarques
 
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-1000000 produits d’origine
-animale – animaux
-terrestres
-0110000 agrumes
-
-0120000
-0130000
-0140000
-0151010
-0151020
-0152000
-
 fruits à coque
 fruits à pépins
 fruits à noyau
@@ -26410,21 +27582,18 @@ et baies
 0160000 fruits divers
 0200000 légumes
 0300000 légumineuses séchées
-0400000 graines et fruits
-oléagineux
-0500000 céréales
-0600000 thé, café, infusions
-et cacao
-0700000 houblon
-0800000 épices
-0900000 plantes sucrières
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
 
+annexe du règlement
+(UE) no 737/2014
+(modification de
+l’annexe II) et annexe
+du règlement (UE)
+no 491/2014 (modification de l’annexe
+IIIB)
+"
+"
+"
+"
 "
 "
 "
@@ -26445,21 +27614,12 @@ annexe du règlement
 "
 "
 "
-"
-"
-"
-"
-"
-"
-annexe du règlement
-(CE) no 839/2008
-annexe du règlement
-(CE) no 149/2008
+
+177
 
 817.021.23
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+Denrées alimentaires et objets usuels
 
 1.
 
@@ -26470,6 +27630,26 @@ Substance active
 Lipo- Code UE
 soluble
 
+"
+
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+Triflumuron
+
+F
+F
+F
+
+Trifluraline
 Triflusulfuron
 Triforine
 Triméthylsulfonium, F
@@ -26497,6 +27677,9 @@ du trinexapac (acide)
 et de ses sels, exprimée en trinexapac)
 Trinexapac-éthyl
 Triticonazole
+Tritosulfuron
+
+178
 
 3
 
@@ -26514,6 +27697,20 @@ mg/kg
 
 Remarques
 
+0400000 graines et fruits
+oléagineux
+0500000 céréales
+0600000 thé, café, infusions
+et cacao
+0700000 houblon
+0800000 épices
+0900000 plantes sucrières
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
 toutes les denrées
 alimentaires selon le
 décret de la colonne 6
@@ -26521,17 +27718,6 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 0100000 fruits
-
-annexe du règlement
-(CE) no 839/2008
-annexe du règlement
-(UE) no 310/2011
-annexe du règlement
-(CE) no 149/2008
-"
-"
-"
-
 0200000 légumes
 0300000 légumineuses séchées
 0400000 graines et fruits
@@ -26546,6 +27732,32 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+"
+"
+"
+"
+"
+"
+annexe du règlement
+(CE) no 839/2008
+annexe du règlement
+(CE) no 149/2008
+annexe du règlement
+(CE) no 839/2008
+annexe du règlement
+(UE) no 310/2011
+annexe du règlement
+(CE) no 149/2008
+"
+"
+"
 "
 "
 "
@@ -26556,66 +27768,13 @@ annexe du règlement
 cf. trinéxapac
 annexe du règlement
 (UE) no 559/2011
-
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-toutes les denrées
-alimentaires selon le
-décret de la colonne 6
-
-Tritosulfuron
-Valifénalate
-Vinclozoline
-Warfarine
-
 annexe du règlement
 (CE) no 839/2008
-annexe du règlement
-(UE) no 750/2010
-annexe du règlement
-(UE) no 1138/2013
-annexe du règlement
-(UE) no 703/2014
-
-Zirame
-"
-"
-"
-"
-
-0100000
-0130020
-0140020
-0140040
-
-fruits
-poires
-cerises
-prunes
-
-0.1
-1
-5
-2
-
-cf. aussi dithiocarbamates
-autres
-
-169
 
 817.021.23
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1.
 
@@ -26626,26 +27785,9 @@ Substance active
 Lipo- Code UE
 soluble
 
-"
-"
-"
-"
-"
-"
-"
-Zoxamide
-
-170
-
 3
 
-0200000
-0300000
-0401000
-0500000
-0610000
-0700000
-0800000
+Valifénalate
 
 4
 
@@ -26661,6 +27803,52 @@ mg/kg
 
 Remarques
 
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+toutes les denrées
+alimentaires selon le
+décret de la colonne 6
+
+Vinclozoline
+Warfarine
+Zirame
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Zoxamide
+
+0100000
+0130020
+0140020
+0140040
+0200000
+0300000
+0401000
+0500000
+0610000
+0700000
+0800000
+
+fruits
+0.1
+poires
+1
+cerises
+5
+prunes
+2
 légumes
 0.1
 légumineuses séchées 0.1
@@ -26677,6 +27865,15 @@ toutes les denrées
 alimentaires selon le
 décret de la colonne 6
 
+annexe du règlement
+(UE) no 750/2010
+annexe du règlement
+(UE) no 1138/2013
+annexe du règlement
+(UE) no 703/2014
+cf. aussi dithiocarbamates
+autres
+
 autres
 
 annexe du règlement
@@ -26687,10 +27884,11 @@ du règlement (CE)
 no 149/2008 (modification de l’annexe
 IIIB)
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+179
 
 817.021.23
+
+Denrées alimentaires et objets usuels
 
 Annexe 3
 (art. 4 et 8, al. 1, let. b)
@@ -26743,12 +27941,12 @@ Sulfate de fer(II)
 Phosphate de fer(III)
 Sulfate de fer(III)
 Lait écrémé (lait maigre)
+Acide acétique
 
-171
+180
 
-817.021.23
-
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 1
 
@@ -26758,7 +27956,8 @@ Substance active
 
 Remarques
 
-Acide acétique
+817.021.23
+
 Éthylène
 Essence d’eucalyptus
 Oleum foeniculi (huile de fenouil)
@@ -26800,10 +27999,11 @@ Huile de paraffine (CAS 64742-46-7)
 Huile de paraffine (CAS 72623-86-0)
 Huile de paraffine (CAS 8042-47-5)
 
-172
+181
 
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+817.021.23
+
+Denrées alimentaires et objets usuels
 
 1
 
@@ -26812,8 +28012,6 @@ sur les produits d’origine végétale ou animale. O du DFI
 Substance active
 
 Remarques
-
-817.021.23
 
 Huile de paraffine (CAS 97862-82-3)
 Poivre
@@ -26847,11 +28045,12 @@ Sucre blanc
 Huile de gaulthérie
 Xenorhabdus bovienii
 
-173
+182
+
+Limites maximales applicables aux résidus de pesticides présents dans ou
+sur les produits d’origine végétale ou animale. O du DFI
 
 817.021.23
-
-Denrées alimentaires et objets usuels
 
 Annexe 4
 (art. 8, al. 3, let. a)
@@ -26910,7 +28109,6 @@ légumes
 légumineuses séchées
 graines oléagineuses et fruits oléagineux
 céréales
-thé, café, infusions et cacao
 
 0100000
 0200000
@@ -26938,7 +28136,6 @@ thé, café, infusions et cacao
 0300000
 0400000
 0500000
-0600000
 
 Phosphure de calcium
 
@@ -26946,12 +28143,11 @@ Phosphure de magnésium
 
 Phosphine
 
-174
-
-Limites maximales applicables aux résidus de pesticides présents dans ou
-sur les produits d’origine végétale ou animale. O du DFI
+183
 
 817.021.23
+
+Denrées alimentaires et objets usuels
 
 1
 
@@ -26965,6 +28161,7 @@ Produit inscrit à l’annexe 1
 
 Code UE
 
+thé, café, infusions et cacao
 épices
 fruits
 céréales
@@ -26976,6 +28173,7 @@ céréales
 thé, café, infusions et cacao
 épices
 
+0600000
 0800000
 0100000
 0500000
@@ -26990,10 +28188,4 @@ thé, café, infusions et cacao
 Fluorure de sulfuryle
 Phosphure de zinc
 
-175
-
-817.021.23
-
-176
-
-Denrées alimentaires et objets usuels
+184
