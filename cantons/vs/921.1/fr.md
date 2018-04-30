@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2283/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2428/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les forêts et les dangers naturels
 
 (LcFDN)
 
-du 14.09.2011 (état 01.01.2018)
+du 14.09.2011 (état 01.05.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -286,9 +286,9 @@ ordonne:
 
 <sup>2</sup> On ne peut allumer de feu en forêt ou à proximité qu'aux endroits désignés à cet effet par les communes municipales ou à d’autres emplacements manifestement sans danger. Chaque feu doit être surveillé et éteint avant d'être abandonné.
 
-<sup>3</sup> En cas de danger élevé d’incendie, le département peut interdire tout feu en forêt ou à proximité. Le Conseil d’Etat peut fixer d’autres mesures préventives.
+<sup>3</sup> Sont réservées les compétences du département chargé de la police du feu, selon la loi sur la protection contre l'incendie et les éléments naturels (LPIEN) en matière d'interdiction ou de limitation de l'usage de feux ou de feux d'artifice en plein air. \*
 
-<sup>4</sup> Le service élabore un concept de lutte contre les incendies de forêt et détermine les zones à risques prioritaires.
+<sup>4</sup> Le service élabore et adapte en cas de nécessité, en collaboration avec le service en charge du domaine du feu, un concept de lutte contre les incendies de forêt et détermine les zones à risques prioritaires. \*
 
 <sup>5</sup> Les communes municipales prennent, en collaboration avec les services concernés, les mesures de prévention et de protection visant à réduire le risque d'incendies de forêt.
 
@@ -599,6 +599,8 @@ RCV BO/Abl. 38/2011, 52/2011
 | 15.12.2016 | 01.01.2018 | Art. 43 al. 1 | modifié | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 43 al. 2 | modifié | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 43 al. 3 | introduit | BO/Abl. 1/2017, 31/2017 |
+| 14.12.2017 | 01.05.2018 | Art. 29 al. 3 | modifié | BO/Abl. 2/2018, 16/2018 |
+| 14.12.2017 | 01.05.2018 | Art. 29 al. 4 | modifié | BO/Abl. 2/2018, 16/2018 |
 
 # Tableau des modifications par disposition
 
@@ -606,6 +608,8 @@ RCV BO/Abl. 38/2011, 52/2011
 |---|---|---|---|---|
 | Acte législatif | 14.09.2011 | 01.01.2012 | première version | BO/Abl. 38/2011, 52/2011 |
 | Art. 27 al. 1<sup>bis</sup> | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
+| Art. 29 al. 3 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
+| Art. 29 al. 4 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
 | Art. 30 al. 3 | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
 | Art. 32 al. 4 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 43 al. 1 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |

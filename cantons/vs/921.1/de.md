@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2283/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2428/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wald und die Naturgefahren
 
 (kGWNg)
 
-vom 14.09.2011 (Stand 01.01.2018)
+vom 14.09.2011 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -286,9 +286,9 @@ verordnet:
 
 <sup>2</sup> Feuer im Wald und in Waldesnähe dürfen nur an den hierfür von den Einwohnergemeinden bezeichneten oder an offensichtlich gefahrlosen Stellen entfacht werden. Jedes Feuer ist zu beaufsichtigen und vor dem Verlassen zu löschen.
 
-<sup>3</sup> Bei erhöhter Brandgefahr kann das Departement jegliches Feuer im Wald und in Waldesnähe verbieten. Der Staatsrat kann andere vorbeugende Massnahmen festlegen.
+<sup>3</sup> Vorbehalten bleiben die Zuständigkeiten des mit dem Feuerwesen beauftragten Departements, gemäss dem Gesetz zum Schutz gegen Feuer und Naturelemente (GSFN) bezüglich des Verbots oder der Beschränkung des Gebrauchs von Feuer oder Feuerwerkskörpern im Freien. \*
 
-<sup>4</sup> Die Dienststelle erarbeitet ein Waldbrandbekämpfungskonzept und bestimmt die vorrangigen Risikozonen.
+<sup>4</sup> Die Dienststelle, in Zusammenarbeit mit der mit dem Feuerwesen beauftragten Dienststelle, erarbeitet ein Waldbrandbekämpfungskonzept, passt dieses im Bedarfsfall an und bestimmt die vorrangigen Risikozonen. \*
 
 <sup>5</sup> Die Einwohnergemeinden ergreifen in Zusammenarbeit mit den involvierten Dienststellen die Präventions- und Schutzmassnahmen zur Reduzierung des Waldbrandrisikos.
 
@@ -599,6 +599,8 @@ CSW BO/Abl. 38/2011, 52/2011
 | 15.12.2016 | 01.01.2018 | Art. 43 Abs. 1 | geändert | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 43 Abs. 2 | geändert | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 43 Abs. 3 | eingefügt | BO/Abl. 1/2017, 31/2017 |
+| 14.12.2017 | 01.05.2018 | Art. 29 Abs. 3 | geändert | BO/Abl. 2/2018, 16/2018 |
+| 14.12.2017 | 01.05.2018 | Art. 29 Abs. 4 | geändert | BO/Abl. 2/2018, 16/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -606,6 +608,8 @@ CSW BO/Abl. 38/2011, 52/2011
 |---|---|---|---|---|
 | Erlass | 14.09.2011 | 01.01.2012 | Erstfassung | BO/Abl. 38/2011, 52/2011 |
 | Art. 27 Abs. 1<sup>bis</sup> | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
+| Art. 29 Abs. 3 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
+| Art. 29 Abs. 4 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
 | Art. 30 Abs. 3 | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 32 Abs. 4 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 43 Abs. 1 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
