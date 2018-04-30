@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'hygiène dans les activités liées aux denrées alimentaires (Ordonnance du DFI sur l'hygiène, OHyg)"
 short: "OHyg"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ alimentaires
 817.024.1
 
 (Ordonnance du DFI sur l’hygiène, OHyg)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4 et 5, et 95, al. 3, de l’ordonnance du 16 décembre 2016 sur les
@@ -2285,7 +2285,7 @@ La présente ordonnance entre en vigueur le 1er mai 2017.
 
 Denrées alimentaires et objets usuels
 
-Annexe 1
+Annexe 114
 (art. 3, al. 2, let. b, 5, al. 1, 24, al. 2, 66, al. 3 et 4, 67, al. 1 et 2, 71, al. 1, et 74)
 
 Critères microbiologiques applicables aux denrées alimentaires
@@ -2314,7 +2314,12 @@ Légumes, fruits et produits à base de légumes et de fruits
 Partie 3 Valeurs indicatives pour le contrôle des bonnes pratiques.
 Partie 4 Dispositions relatives au prélèvement d’échantillons de germes
 
+14
+
 34
+
+Mise à jour selon le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1339).
 
 817.024.1
 
@@ -2342,7 +2347,7 @@ métabolites
 
 Plan d’échantillonnage
 
-Limites14
+Limites15
 
 n
 
@@ -2358,7 +2363,7 @@ Non décelable
 dans 25 g
 
 Méthode d’analyse
-de référence15
+de référence16
 
 Stade d’application du critère
 
@@ -2374,10 +2379,10 @@ M
 Denrées alimentaires prêtes Listeria monocytogenes
 à la consommation destinées
 aux nourrissons ou à des fins
-médicales spéciales16
+médicales spéciales17
 
-14
 15
+16
 
 Pour les numéros 1.1–1.25, 1.27a et 1.28: m = M
 La version la plus récente de la norme doit être utilisée. Les normes mentionnées peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
@@ -2391,7 +2396,7 @@ recontamination n’est pas possible après la transformation (par ex. les produ
 – mollusques bivalves vivants;
 – sel de qualité alimentaire.
 
-16
+17
 
 35
 
@@ -2403,9 +2408,9 @@ Catégorie de denrées alimentaires
 
 1.2
 
-17
 18
 19
+20
 
 36
 
@@ -2437,9 +2442,9 @@ m
 
 0
 
-100 UFC/g17
+100 UFC/g18
 
-EN/ISO 11290-218
+EN/ISO 11290-219
 
 Produits mis sur le marché pendant
 leur durée de conservation
@@ -2449,7 +2454,7 @@ leur durée de conservation
 0
 
 Non décelable
-dans 25 g19
+dans 25 g20
 
 EN/ISO 11290-1
 
@@ -2496,7 +2501,7 @@ m
 Denrées alimentaires prêtes Listeria monocytogenes
 à la consommation ne permettant pas le développement
 de L. monocytogenes autres
-que celles destinées aux nourrissons ou à des fins médicales spéciales20 21
+que celles destinées aux nourrissons ou à des fins médicales spéciales21 22
 
 5
 
@@ -2504,7 +2509,7 @@ que celles destinées aux nourrissons ou à des fins médicales spéciales20 21
 
 100 UFC/g
 
-EN/ISO 11290-222
+EN/ISO 11290-223
 
 Produits mis sur le marché pendant
 leur durée de conservation
@@ -2547,7 +2552,7 @@ EN/ISO 6579
 Produits mis sur le marché pendant
 leur durée de conservation
 
-20
+21
 
 En temps normal, des essais périodiques fondés sur ce critère ne sont pas utiles pour les denrées alimentaires prêtes à la consommation suivantes:
 – denrées alimentaires ayant fait l’objet d’un traitement thermique ou d’une autre transformation efficace pour éliminer Listeria monocytogenes, lorsque la
@@ -2562,9 +2567,9 @@ Les produits pour lesquels pH ≤ 4,4 ou aw ≤ 0,92, les produits pour lesquels
 appartiennent automatiquement à cette catégorie. D’autres catégories de denrées alimentaires peuvent aussi appartenir à cette catégorie, sous réserve d’une justification scientifique.
 1 ml d’inoculum est déposé sur une boîte de Petri d’un diamètre de 140 mm ou sur trois boîtes de Petri d’un diamètre de 90 mm.
 
-21
-
 22
+
+23
 
 37
 
@@ -2719,7 +2724,7 @@ Salmonella
 fabriqués à partir de lait cru
 ou de lait soumis à un traitement par la chaleur à une
 température inférieure à celle
-de la pasteurisation23
+de la pasteurisation24
 
 5
 
@@ -2748,7 +2753,7 @@ EN/ISO 6579
 Produits mis sur le marché pendant
 leur durée de conservation
 
-1.13 Glaces de consommation24, Salmonella
+1.13 Glaces de consommation25, Salmonella
 exceptées les produits dont le
 procédé de fabrication ou la
 composition permettent
@@ -2785,8 +2790,8 @@ EN/ISO 6579
 Produits mis sur le marché pendant
 leur durée de conservation
 
-23
 24
+25
 
 39
 
@@ -2871,7 +2876,7 @@ Produits mis sur le marché pendant
 leur durée de conservation
 
 1.18 Graines germées prêtes à la
-consommation25
+consommation26
 
 Salmonella
 
@@ -2918,7 +2923,7 @@ EN/ISO 6579
 Produits mis sur le marché pendant
 leur durée de conservation
 
-25
+26
 
 40
 
@@ -2969,7 +2974,7 @@ de référence du
 leur durée de conservation
 laboratoire communautaire de référence
 pour les staphylocoques à coagulase
-positive26
+positive27
 
 1.22 Préparations déshydratées
 Salmonella
@@ -3006,7 +3011,7 @@ EN/ISO 6579
 Produits mis sur le marché pendant
 leur durée de conservation
 
-26
+27
 
 41
 
@@ -3049,7 +3054,7 @@ pour nourrissons et denrées (Enterobacter sakazakii)
 alimentaires diététiques déshydratées destinées à des fins
 médicales spéciales pour
 nourrissons de moins de six
-mois27
+mois28
 
 30
 
@@ -3058,11 +3063,11 @@ mois27
 Non décelable
 dans 10 g
 
-1.25 Mollusques bivalves vivants E. coli28
+1.25 Mollusques bivalves vivants E. coli29
 et échinodermes, tuniciers et
 gastéropodes marins vivants
 
-529
+530
 
 1
 
@@ -3081,10 +3086,10 @@ liquide liquide
 interval- intervalvaire
 vaire
 
-27
-
 28
+
 29
+30
 
 42
 
@@ -3126,9 +3131,9 @@ M
 1.26 Produits de la pêche apparte- Histamine
 nant aux espèces de poissons
 présentant une teneur élevée
-en histidine30
+en histidine31
 
-931
+932
 
 2
 
@@ -3138,7 +3143,7 @@ mg/kg
 200
 mg/kg
 
-HPLC32
+HPLC33
 
 Produits mis sur le marché pendant
 leur durée de conservation
@@ -3149,9 +3154,9 @@ denrées alimentaires 1.27a,
 qui ont subi un traitement de
 maturation enzymatique dans
 la saumure et qui sont issus
-d’espèces de poissons présentant une teneur élevée en histidine33
+d’espèces de poissons présentant une teneur élevée en histidine34
 
-934
+935
 
 2
 
@@ -3161,20 +3166,20 @@ mg/kg
 400
 mg/kg
 
-HPLC35
+HPLC36
 
 Produits mis sur le marché pendant
 leur durée de conservation
 
-30
 31
-
 32
 
 33
-34
 
+34
 35
+
+36
 
 43
 
@@ -3229,13 +3234,13 @@ de la pêche
 
 0
 
-500 mg/kg36
+500 mg/kg37
 
-HPLC37
+HPLC38
 
-1.28 Viande fraîche de volaille38
+1.28 Viande fraîche de volaille39
 
-Salmonella typhimurium39
+Salmonella typhimurium40
 Salmonella enteritidis
 
 5
@@ -3252,7 +3257,7 @@ classification de
 Kaufmann-White
 (pour le sérotypage)
 
-1.29 Germes40 41 42
+1.29 Germes41 42 43
 
 E. coli producteurs de shiga- 5
 toxines (STEC) O157, O26,
@@ -3267,14 +3272,14 @@ dans 25 g
 CEN/ISO TS 13136 Produits mis sur le marché pendant
 leur durée de conservation
 
-36
 37
-
 38
+
 39
 40
 41
 42
+43
 
 44
 
@@ -3297,7 +3302,7 @@ O du DFI sur l’hygiène
 
 Interprétation des résultats des analyses réalisées sur les catégories de denrées
 Les limites indiquées s’appliquent à chaque unité d’échantillon analysée.
-Les résultats des analyses révèlent la qualité microbiologique du lot contrôlé43.
+Les résultats des analyses révèlent la qualité microbiologique du lot contrôlé44.
 L. monocytogenes dans les denrées alimentaires prêtes à la consommation destinées aux nourrissons et à des fins médicales spéciales:
 –
 
@@ -3329,7 +3334,7 @@ qualité insatisfaisante lorsque l’une des valeurs est > à la limite.
 
 E. coli dans les mollusques bivalves, les échinodermes, les tuniciers et les gastéropodes vivants:
 
-43
+44
 
 45
 
@@ -3416,11 +3421,11 @@ Catégorie de denrées alimentaires
 
 2.1.1 Carcasses de bovins,
 d’ovins, de caprins et
-d’équidés46
+d’équidés47
 
-44
 45
 46
+47
 
 47
 
@@ -3428,7 +3433,7 @@ Microorganismes
 
 Plan d’échantillonnage
 
-Limites44
+Limites45
 
 n
 
@@ -3436,8 +3441,7 @@ m
 
 M
 
-Nombre de
-colonies aérobies
+Nombre de colonies aérobies
 mésophiles
 
 3,5 log
@@ -3455,12 +3459,12 @@ quotidien
 c
 
 Méthode d’ana- Stade d’application
-lyse de référence45 du critère
+lyse de référence46 du critère
 
 Mesures en cas de résultats
 insatisfaisants
 
-2,0 log
+5,0 log
 UFC/cm2
 log moyen
 quotidien
@@ -3493,7 +3497,7 @@ contrôles de procédé
 Pour les numéros 2.1.3 à 2.1.5: m = M
 La version la plus récente de la norme doit être utilisée. Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
 Ces limites (m et M) ne s’appliquent qu’aux échantillons prélevés par la méthode destructive. La valeur log moyenne quotidienne est calculée en prenant tout
-d’abord une valeur un log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
+d’abord une valeur log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
 
 817.024.1
 
@@ -3509,10 +3513,9 @@ m
 
 M
 
-2.1.2 Carcasses de porcins47
+2.1.2 Carcasses de porcins48
 
-Nombre de
-colonies aérobies
+Nombre de colonies aérobies
 mésophiles
 
 4,0 log
@@ -3541,7 +3544,7 @@ du critère
 Mesures en cas de résultats
 insatisfaisants
 
-2,0 log
+5,0 log
 UFC/cm2
 log moyen
 quotidien
@@ -3577,7 +3580,7 @@ d’équidés
 
 Salmonella
 
-5048
+50
 
 249
 
@@ -3598,9 +3601,9 @@ l’origine des animaux
 
 Salmonella
 
-5050
+50
 
-351
+350
 
 Non décelable dans la
 partie examinée de la
@@ -3615,20 +3618,16 @@ de l’abattage et réexamen des
 contrôles de procédé, de l’origine des animaux et des mesures
 de biosécurité dans les exploitations d’origine
 
-47
 48
 49
 50
-51
 
 48
 
 Ces limites (m et M) ne s’appliquent qu’aux échantillons prélevés par la méthode destructive. La valeur log moyenne quotidienne est calculée en prenant tout
-d’abord une valeur un log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
-Les échantillons sont à prélever selon les «Instructions relatives à l’exécution des analyses microbiologiques dans le cadre de l’autocontrôle des abattoirs».
+d’abord une valeur log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
 Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en
 matière de réduction de la prévalence des salmonelles.
-Les échantillons sont à prélever selon les «Instructions relatives à l’exécution des analyses microbiologiques dans le cadre de l’autocontrôle des abattoirs».
 Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en
 matière de réduction de la prévalence des salmonelles.
 
@@ -3642,31 +3641,6 @@ Microorganismes
 
 Plan d’échantillonnage
 n
-
-2.1.5 Carcasses de volailles:
-Salmonella spp.52 5053
-poulets de chair et dindes
-
-2.1.6 Carcasses de volailles:
-poulets de chair
-
-Campylobacter
-
-2.1.7 Viande hachée
-
-Nombre de colonies aérobies
-mésophiles56
-
-52
-53
-54
-55
-
-56
-
-49
-
-5
 
 Limites
 
@@ -3682,41 +3656,67 @@ c
 
 m
 
-554
+2.1.5 Carcasses de volailles:
+Salmonella spp.51 50
+poulets de chair et dindes
 
-Non décelable dans 25 g EN/ISO 6579 Carcasses après le Améliorations de l’hygiène
-d’un échantillon groupé (pour la détec- ressuage
-de l’abattage et réexamen des
+552
+
+Non décelable dans 25 g EN/ISO 6579 Carcasses après
+d’un échantillon groupé (pour
+le ressuage
 de peau du cou
-tion)
+la détection)
+
+Améliorations de l’hygiène
+de l’abattage et réexamen des
 contrôles de procédé, de l’origine des animaux et des mesures
 de biosécurité dans les exploitations d’origine
 
-2
+2.1.6 Carcasses de volailles:
+poulets de chair
 
-M
+Campylobacter spp. 50
 
-1,5 log
-UFC/g55
+2053
 
-2,5 log
-UFC/g
+1000 UFC/g
 
-ISO 10272-2
-
-Carcasses après le Améliorations de l’hygiène
-ressuage
+Améliorations de l’hygiène
 de l’abattage, mesures visant à
 réduire la quantité de germes,
 et réexamen des contrôles de
 procédé, de l’origine des animaux et des mesures de biosécurité dans les exploitations
 d’origine
 
+2.1.7 Viande hachée
+
+Nombre de colonies aérobies
+mésophiles54
+
+2
+
 5 × 105
 UFC/g
 
+51
+52
+53
+54
+
+49
+
+5
+
+M
+
 5 × 106
 UFC/g
+
+ISO 10272-2
+
+Carcasses après
+le ressuage
 
 ISO 4833-1
 
@@ -3727,12 +3727,10 @@ la sélection et/ou de l’origine
 des matières premières
 
 En présence de Salmonella spp. le sérotypage des isolats est affiné pour détecter la présence de Salmonella typhimurium et/ou Salmonella enteritidis afin de
-vérifier le respect du critère microbiologique selon la partie 1, numéro 1.26.
-Les échantillons sont à prélever selon les «Instructions relatives à l’exécution des analyses microbiologiques dans le cadre de l’autocontrôle des abattoirs».
+vérifier le respect du critère microbiologique selon la partie 1, ch. 1.28.
 Nombre d’échantillons dans lesquels la présence de salmonelles est détectée. La valeur c doit être réexaminée afin de prendre en compte les progrès réalisés en
 matière de réduction de la prévalence des salmonelles.
-L’échantillonnage est pratiqué sur au moins 15 carcasses (trois volailles par troupeau) après le ressuage. Un morceau de peau d’environ 10 g est prélevé sur le
-cou et la poitrine de chaque carcasse. À chaque fois, les échantillons de peau du cou et de la poitrine de trois carcasses sont regroupés en cinq échantillons finaux de 30 g.
+À partir du 1.1.2020, c = 15; à partir du 1.1.2025, c = 10
 Ce critère ne s’applique pas aux viandes hachées produites dans les établissements de commerce de détail lorsque la durée de conservation est inférieure à 24
 heures.
 
@@ -3798,7 +3796,7 @@ production et améliorations de
 la sélection et/ou de l’origine
 des matières premières
 
-E. coli58
+E. coli56
 
 2
 
@@ -3822,7 +3820,7 @@ production et améliorations de
 la sélection et/ou de l’origine
 des matières premières
 
-E. coli57
+E. coli55
 
 2.1.8 Viande séparée mécaniquement
 
@@ -3830,15 +3828,15 @@ Plan d’échantillonnage
 
 5
 
-E. coli59
+E. coli57
 
 Interprétation des résultats des analyses réalisées sur les viandes et produits à base de viande
 Les limites indiquées s’appliquent à chaque unité d’échantillon analysée, à l’exception des carcasses pour lesquelles elles s’appliquent à des
 échantillons groupés.
 Les résultats des analyses révèlent la qualité microbiologique du procédé contrôlé.
+55
+56
 57
-58
-59
 
 50
 
@@ -3876,15 +3874,11 @@ Après chaque échantillonnage, il est procédé à une analyse des résultats d
 Campylobacter dans des carcasses de poulet de chair:
 –
 
-qualité satisfaisante lorsque la valeur log moyenne quotidienne est ≤ m,
+qualité satisfaisante lorsqu’un maximum de valeurs c/n est > m,
 
 –
 
-qualité acceptable lorsque la valeur log moyenne quotidienne se situe entre m et M,
-
-–
-
-qualité insatisfaisante lorsque la valeur log moyenne quotidienne est > M.
+qualité insatisfaisante lorsque davantage de valeurs c/n sont > m.
 
 Calcul la valeur log moyenne quotidienne:
 Les résultats des différents échantillons groupés sont exprimés en nombre UFC/g d’échantillon. Le logarithme décimal (log) de chacun des résultats doit être calculé. Il s’agit ensuite d’établir la moyenne arithmétique des 5 logarithmes des 5 échantillons groupés. Il en résulte une valeur log
@@ -3917,7 +3911,7 @@ Catégorie de denrées alimentaires
 
 Plan d’échantillonnage
 
-Limites60
+Limites58
 
 n
 
@@ -3927,7 +3921,7 @@ m
 
 2.2.1 Lait pasteurisé et autres Enterobacteriaceae 5
 produits laitiers liquides
-pasteurisés62
+pasteurisés60
 
 0
 
@@ -3937,21 +3931,21 @@ pasteurisés62
 ou de lactosérum ayant
 subi un traitement thermique
 
+58
+59
 60
 61
-62
-63
 
 52
 
 Microorganismes
 
-E. coli63
+E. coli61
 
 5
 
 Méthode d’analyse Stade d’application
-de référence61
+de référence59
 du critère
 
 Mesures en cas de résultats
@@ -4025,12 +4019,12 @@ coagulase positive
 2.2.4 Fromages à base de lait Staphylocoques à
 ayant subi un traitement coagulase positive
 thermique à une température inférieure à celle de
-la pasteurisation65, et
+la pasteurisation63, et
 fromages affinés à base
 de lait ou de lactosérum
 pasteurisés ou ayant subi
 un traitement thermique
-à une température supérieure à celle de la pasteurisation66
+à une température supérieure à celle de la pasteurisation64
 
 5
 
@@ -4038,9 +4032,9 @@ un traitement thermique
 
 100 UFC/g
 
+62
+63
 64
-65
-66
 
 53
 
@@ -4053,7 +4047,7 @@ EN/ISO 6888-2 Pendant le procédé de fabrication, au moment
 ou 2
 le nombre de
 staphylocoques
-le plus élevé.64
+le plus élevé.62
 
 Mesures en cas de résultats
 insatisfaisants
@@ -4107,7 +4101,7 @@ frais) à base de lait ou de
 lactosérum pasteurisés ou
 ayant subi un traitement
 thermique à une température supérieure à celle de
-la pasteurisation67
+la pasteurisation65
 
 5
 
@@ -4128,7 +4122,7 @@ détectées, le lot doit faire l’objet
 d’une recherche des entérotoxines staphylococciques.
 
 2.2.6 Beurre et crème au lait
-E. coli68
+E. coli66
 cru ou lait ayant subi un
 traitement thermique à
 une température inférieure à celle de la pasteurisation
@@ -4182,11 +4176,11 @@ valeurs > 105 UFC/g sont
 détectées, le lot doit faire l’objet
 d’une recherche des entérotoxines staphylococciques.
 
-2.2.7 Lait en poudre et lactosérum en poudre69
+2.2.7 Lait en poudre et lactosérum en poudre67
 
+65
+66
 67
-68
-69
 
 54
 
@@ -4211,7 +4205,7 @@ Plan d’échantillonnage
 
 Limites
 
-2.2.8 Glaces comestibles70 et
+2.2.8 Glaces comestibles68 et
 desserts lactés congelés
 
 n
@@ -4247,10 +4241,10 @@ destinées à des fins médicales spéciales pour
 nourrissons de moins de
 six mois
 
-70
-71
+68
+69
 
-72
+70
 
 55
 
@@ -4283,7 +4277,7 @@ Fin du procédé
 de fabrication
 
 Améliorations de l’hygiène de
-production destinées à minimiser la contamination.71
+production destinées à minimiser la contamination.69
 
 0
 
@@ -4301,7 +4295,7 @@ production destinées à minimiser la contamination.
 
 50 UFC/g
 
-EN/ISO 793272 Fin du procédé
+EN/ISO 793270 Fin du procédé
 de fabrication
 
 Améliorations de l’hygiène de
@@ -4400,7 +4394,7 @@ ou ml
 ou ml
 
 Méthode d’analyse Stade d’application
-de référence73
+de référence71
 du critère
 
 Mesures en cas de résultats
@@ -4419,7 +4413,7 @@ Les limites indiquées s’appliquent à chaque unité d’échantillon analysé
 Les résultats des analyses révèlent la qualité microbiologique du procédé contrôlé.
 Enterobacteriaceae dans les ovoproduits:
 
-73
+71
 
 57
 
@@ -4460,7 +4454,7 @@ Plan d’échantillonnage
 Limites
 
 Méthode d’analyse
-de référence74
+de référence72
 
 Stade d’application
 du critère
@@ -4521,7 +4515,7 @@ qualité insatisfaisante lorsqu’une ou plusieurs valeurs observées sont > M o
 
 Staphylocoques à coagulase positive dans les produits décortiqués et décoquillés de crustacés ou de mollusques cuits:
 
-74
+72
 
 58
 
@@ -4555,7 +4549,7 @@ Plan d’échantillonnage
 Limites
 
 Méthode d’analyse Stade d’application
-de référence75
+de référence73
 du critère
 
 Mesures en cas de résultats
@@ -4610,7 +4604,7 @@ Les limites indiquées s’appliquent à chaque unité d’échantillon analysé
 Les résultats des analyses révèlent la qualité microbiologique du procédé contrôlé.
 E. coli dans les fruits et légumes prédécoupés prêts à la consommation et dans les jus de fruits et de légumes non pasteurisés (prêts à la consommation):
 
-75
+73
 
 59
 
@@ -4654,17 +4648,11 @@ Valeur indicative UFC
 Germes aérobies mésophiles
 Escherichia coli
 Staphylocoques à coagulase positive
-2 Pâtisseries
 Germes aérobies mésophiles
 Escherichia coli
 Staphylocoques à coagulase positive
-3 Boissons prêtes à la consommation vendues en
 Germes aérobies mésophiles
 Bacillus cereus
-vrac, provenant d’un distributeur automatique
-4 Denrées alimentaires prêtes à la consommation à Escherichia coli
-l’état naturel et denrées alimentaires crues, prépa- Staphylocoques à coagulase positive
-rées pour la consommation
 
 10 000 000/g
 10/g
@@ -4674,18 +4662,51 @@ rées pour la consommation
 100/g
 1 000 000/g
 10 000/g
+100/g
+100/g
 
-5 Denrées alimentaires traitées par la chaleur, prêtes Germes aérobies mésophiles
-à la consommation, froides ou chaudes
+3.2.1
+
+Crème fouettée
+
+3.2.2
+
+Pâtisseries
+
+3.2.3
+
+Boissons prêtes à la consommation vendues
+en vrac, provenant d’un distributeur
+automatique
+
+3.2.4
+
+Denrées alimentaires prêtes à la consomma- Escherichia coli
+tion à l’état naturel et denrées alimentaires
+Staphylocoques à coagulase positive
+crues, préparées pour la consommation
+
+3.2.5
+
+Denrées alimentaires traitées par la chaleur,
+prêtes à la consommation, froides ou
+chaudes
+
+3.2.6
+
+Produits prêts à la consommation,
+autres que ceux des points 3.2.4 ou 3.2.5
+(produits mélangés)
+
+60
+
+Germes aérobies mésophiles
 Enterobacteriaceae
 Staphylocoques à coagulase positive
 Bacillus cereus
-6 Produits prêts à la consommation, à l’exception
 Germes aérobies mésophiles
 Escherichia coli
-des produits des catégories A4 et A5 (produits
 Staphylocoques à coagulase positive
-mélangés)
 
 1 000 000/g
 100/g
@@ -4695,24 +4716,10 @@ mélangés)
 100/g
 100/g
 
-1 Crème fouettée
-
-7 Denrées alimentaires prêtes à la consommation,
-excepté les produits affinés par moisissures
-
-60
-
-Moisissures
-
 Remarques
 
 La valeur pour les germes aérobies mésophiles n’est pas applicable aux produits
 contenant des ingrédients fermentés.
-
-100/g
-100/g
-
-Invisibles à l’œil nu
 
 La valeur pour les germes aérobies mésophiles n’est pas applicable aux produits
 contenant des ingrédients fermentés.
@@ -4727,15 +4734,23 @@ Produit
 
 Critères d’examen
 
-8 Produits à base de viande (charcuterie échaudée
-et produits de salaison cuits) cuits, entiers
-9 Produits à base de viande (charcuterie échaudée
-et produits de salaison cuits) cuits, découpés, en
-portions
+Valeur indicative UFC
 
-Germes aérobies mésophiles
-Enterobacteriaceae
-Staphylocoques à coagulase positive
+3.2.7
+
+Denrées alimentaires prêtes à la consommation, excepté les produits affinés par
+moisissures
+
+Moisissures
+
+Invisibles à l’œil nu
+
+3.2.8
+
+Produits à base de viande (charcuterie
+échaudée et produits de salaison cuits)
+cuits, entiers
+
 Germes aérobies mésophiles
 Enterobacteriaceae
 Staphylocoques à coagulase positive
@@ -4743,16 +4758,27 @@ Staphylocoques à coagulase positive
 5 000 000/g
 100/g
 100/g
+
+3.2.9
+
+Produits à base de viande (charcuterie
+échaudée et produits de salaison cuits)
+cuits, découpés, en portions
+
+Germes aérobies mésophiles
+Enterobacteriaceae
+Staphylocoques à coagulase positive
+
 10 000 000/g
 100/g
 100/g
 
-10 Produits à base de viande (charcuterie échaudée
-et produits de salaison cuits) cuits, pasteurisés
-dans l’emballage
+3.2.10
 
+Produits à base de viande (charcuterie
 Germes aérobies mésophiles
-Enterobacteriaceae
+échaudée et produits de salaison cuits) cuits, Enterobacteriaceae
+pasteurisés dans l’emballage
 Staphylocoques à coagulase positive
 
 1 000 000/g
@@ -4760,8 +4786,6 @@ Staphylocoques à coagulase positive
 100/g
 
 61
-
-Valeur indicative UFC
 
 Remarques
 
@@ -4896,7 +4920,7 @@ d’enregistrement pour contrôler à intervalles réguliers la température de 
 
 1.2
 
-Tous les instruments de mesure utilisés pour contrôler la température doivent être conformes aux normes EN 12830, EN 13485 et EN 1348676.
+Tous les instruments de mesure utilisés pour contrôler la température doivent être conformes aux normes EN 12830, EN 13485 et EN 1348674.
 
 1.3
 
@@ -4928,7 +4952,7 @@ frigorifiques de moins de 25 m3, l’autorité d’exécution compétente peut
 autoriser que la température de l’air soit mesurée également au moyen d’un
 thermomètre aisément visible.
 
-76
+74
 
 64
 

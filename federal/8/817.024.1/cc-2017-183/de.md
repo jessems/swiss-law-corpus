@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Hygiene beim Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV)"
 short: "HyV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über die Hygiene beim Umgang mit Lebensmitteln
 (Hygieneverordnung EDI, HyV)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absätze 4 und 5 und 95 Absatz 3 der Lebensmittel- und
@@ -2186,7 +2186,7 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 1
+Anhang 114
 (Art. 3 Abs. 2 Bst. b, 5 Abs. 1, 24 Abs. 2, 66 Abs. 3 und 4 , 67 Abs. 1 und 2,
 71 Abs. 1 sowie 74)
 
@@ -2216,9 +2216,14 @@ Gemüse, Obst und daraus hergestellte Erzeugnisse
 Teil 3 Richtwerte für die Überprüfung der guten Verfahrenspraxis
 Teil 4
 
+14
+
 34
 
 Bestimmungen über die Probenahme von Sprossen
+
+Bereinigt gemäss Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1339).
 
 817.024.1
 
@@ -2240,7 +2245,7 @@ Metaboliten
 
 Probenahmeplan
 
-Grenzwert14
+Grenzwert15
 
 n
 
@@ -2255,7 +2260,7 @@ m
 In 25 g nicht
 nachweisbar
 
-Analytische Referenzmethode15
+Analytische Referenzmethode16
 
 Stufe, für die das Kriterium gilt
 
@@ -2270,10 +2275,10 @@ M
 
 Genussfertige Lebensmittel, Listeria monocytogenes
 die für Säuglinge oder für besondere medizinische Zwecke
-bestimmt sind16
+bestimmt sind17
 
-14
 15
+16
 
 Bei Nummern 1.1–1.25, 1.27a und 1.28: m = M
 Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
@@ -2287,7 +2292,7 @@ wenn eine erneute Kontamination nach der Verarbeitung nicht möglich ist (z. B. 
 – bei lebenden Muscheln;
 – bei Speisesalz.
 
-16
+17
 
 35
 
@@ -2299,9 +2304,9 @@ Lebensmittelkategorie
 
 1.2
 
-17
 18
 19
+20
 
 36
 
@@ -2332,11 +2337,11 @@ m
 
 0
 
-100 KBE/g17
+100 KBE/g18
 
 M
 
-EN/ISO 11290-218
+EN/ISO 11290-219
 
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
@@ -2346,7 +2351,7 @@ während der Haltbarkeitsdauer
 0
 
 In 25 g nicht
-nachweisbar19
+nachweisbar20
 
 EN/ISO 11290-1
 
@@ -2388,7 +2393,7 @@ Andere als für Säuglinge
 Listeria monocytogenes
 oder für besondere medizinische Zwecke bestimmte, genussfertige Lebensmittel, die
 die Vermehrung von
-L. monocytogenes nicht begünstigen können20 21
+L. monocytogenes nicht begünstigen können21 22
 
 5
 
@@ -2396,7 +2401,7 @@ L. monocytogenes nicht begünstigen können20 21
 
 100 KBE/g
 
-EN/ISO 11290-222
+EN/ISO 11290-223
 
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
@@ -2436,7 +2441,7 @@ EN/ISO 6579
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
 
-20
+21
 
 Eine regelmässige Untersuchung anhand des Kriteriums ist unter normalen Umständen bei folgenden genussfertigen Lebensmitteln nicht sinnvoll:
 – bei Lebensmitteln, die einer Wärmebehandlung oder einer anderen Verarbeitung unterzogen wurden, durch die Listeria monocytogenes abgetötet werden,
@@ -2451,9 +2456,9 @@ Erzeugnisse mit einem pH-Wert von ≤ 4,4 oder aw-Wert von ≤ 0,92, Erzeugnisse
 Haltbarkeitsdauer von weniger als 5 Tagen werden automatisch dieser Kategorie zugeordnet. Andere Lebensmittelkategorien können vorbehaltlich einer wissenschaftlichen Begründung ebenfalls zu dieser Kategorie zählen.
 1 ml Inoculum wird auf eine Petrischale (140 mm Durchmesser) oder auf 3 Petrischalen (je 90 mm Durchmesser) aufgebracht.
 
-21
-
 22
+
+23
 
 37
 
@@ -2605,7 +2610,7 @@ m
 Rohmilch oder aus Milch,
 die einer Wärmebehandlung
 unterhalb der Pasteurisierungstemperatur unterzogen
-wurden23
+wurden24
 
 5
 
@@ -2635,7 +2640,7 @@ EN/ISO 6579
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
 
-1.13 Speiseeis24, ausser Erzeug- Salmonella
+1.13 Speiseeis25, ausser Erzeug- Salmonella
 nissen, bei denen das Salmonellenrisiko durch das
 Herstellungsverfahren oder
 die Zusammensetzung des Erzeugnisses ausgeschlossen ist
@@ -2669,8 +2674,8 @@ EN/ISO 6579
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
 
-23
 24
+25
 
 39
 
@@ -2752,7 +2757,7 @@ EN/ISO 6579
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
 
-1.18 Genussfertige Keimlinge25
+1.18 Genussfertige Keimlinge26
 
 Salmonella
 
@@ -2799,7 +2804,7 @@ EN/ISO 6579
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
 
-25
+26
 
 40
 
@@ -2844,7 +2849,7 @@ ning-Verfahren des während der Haltbarkeitsdauer
 Gemeinschaftlichen
 Referenzlaboratoriums für
 koagulasepositive
-Staphylokokken26
+Staphylokokken27
 
 1.22 Getrocknete SäuglingsanSalmonella
 fangsnahrung und getrocknete diätetische Lebensmittel
@@ -2877,7 +2882,7 @@ EN/ISO 6579
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
 
-26
+27
 
 41
 
@@ -2920,7 +2925,7 @@ fangsnahrung und getrock- (Enterobacter sakazakii)
 nete diätetische Lebensmittel
 für besondere medizinische
 Zwecke, die für Säuglinge unter 6 Monaten bestimmt
-sind27
+sind28
 
 30
 
@@ -2929,11 +2934,11 @@ sind27
 In 10 g nicht
 nachweisbar
 
-1.25 Lebende Muscheln, Stachel- E. coli28
+1.25 Lebende Muscheln, Stachel- E. coli29
 häuter, Manteltiere und
 Schnecken
 
-529
+530
 
 1
 
@@ -2950,10 +2955,10 @@ und
 Schalen- Schalenflüssig- flüssigkeit
 keit
 
-27
-
 28
+
 29
+30
 
 42
 
@@ -2991,9 +2996,9 @@ M
 
 Histamin
 1.26 Fischereierzeugnisse von
-Fischarten, bei denen ein hoher Gehalt an Histidin auftritt30
+Fischarten, bei denen ein hoher Gehalt an Histidin auftritt31
 
-931
+932
 
 2
 
@@ -3003,7 +3008,7 @@ mg/kg
 200
 mg/kg
 
-HPLC32
+HPLC33
 
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
@@ -3013,9 +3018,9 @@ Erzeugnissen der Lebensmittelkategorie 1.27a, die einem
 enzymatischen Reifungsprozess in Salzlösung unterzogen
 und aus Fischarten hergestellt
 werden, bei denen ein hoher
-Gehalt an Histidin auftritt33
+Gehalt an Histidin auftritt34
 
-934
+935
 
 2
 
@@ -3025,18 +3030,18 @@ mg/kg
 400
 mg/kg
 
-HPLC35
+HPLC36
 
 In Verkehr gebrachte Erzeugnisse
 während der Haltbarkeitsdauer
 
-30
 31
 32
-
 33
+
 34
 35
+36
 
 43
 
@@ -3085,11 +3090,11 @@ Fischereierzeugnissen hergestellte Fischsauce
 
 0
 
-500 mg/kg36
+500 mg/kg37
 
-HPLC37
+HPLC38
 
-1.28 Frisches Geflügelfleisch38
+1.28 Frisches Geflügelfleisch39
 
 5
 
@@ -3118,9 +3123,9 @@ während der Haltbarkeitsdauer
 
 1.29
 
-Sprossen40 41 42
+Sprossen41 42 43
 
-Salmonella typhimurium39
+Salmonella typhimurium40
 Salmonella enteritidis
 
 M
@@ -3128,14 +3133,14 @@ M
 Interpretation der Untersuchungsergebnisse zu den Lebensmittelkategorien
 Die angegebenen Grenzwerte beziehen sich auf jede einzelne untersuchte Probeneinheit.
 
-36
 37
-
 38
+
 39
 40
 41
 42
+43
 
 44
 
@@ -3153,7 +3158,7 @@ Hygieneverordnung EDI
 
 817.024.1
 
-Die Testergebnisse belegen die mikrobiologische Qualität der untersuchten Partie43.
+Die Testergebnisse belegen die mikrobiologische Qualität der untersuchten Partie44.
 L. monocytogenes in genussfertigen Lebensmitteln für Säuglinge und für besondere medizinische Zwecke:
 –
 
@@ -3202,7 +3207,7 @@ befriedigend, wenn alle gemessenen Werte auf Nichtvorhandensein des Bakteriums h
 unbefriedigend, wenn das Bakterium in einer Probeneinheit nachgewiesen wird.
 
 Staphylokokken-Enterotoxine in Milcherzeugnissen:
-43
+44
 
 45
 
@@ -3262,7 +3267,7 @@ Mikroorganismen
 
 Probenahmeplan
 
-Grenzwert44
+Grenzwert45
 
 n
 
@@ -3271,7 +3276,7 @@ m
 c
 
 Analytische Refe- Stufe, für die das
-renzmethode45
+renzmethode46
 Kriterium gilt
 
 Massnahmen im Fall unbefriedigender
@@ -3282,7 +3287,7 @@ M
 Aerobe mesophile
 2.1.1 Schlachttierkörper von
 Rindern, Schafen, Ziegen Keime
-46
+47
 u. Pferden
 
 3,5 log
@@ -3327,12 +3332,12 @@ ten, aber vor dem Prozesskontrolle
 Kühlen
 
 2.1.2 Schlachttierkörper von
-Schweinen47
+Schweinen48
 
-44
 45
 46
 47
+48
 
 47
 
@@ -3356,22 +3361,16 @@ c
 
 Enterobacteriaceae
 
-2.1.3 Schlachttierkörper von
-Salmonella
-Rindern, Schafen, Ziegen
-und Pferden
-
-48
-49
-
-48
-
-Grenzwert44
+Grenzwert45
 m
 
 Analytische Refe- Stufe, für die das
-renzmethode45
+renzmethode46
 Kriterium gilt
+
+Massnahmen im Fall unbefriedigender
+Ergebnisse
+
 M
 
 2,0 log
@@ -3381,27 +3380,47 @@ KBE/cm2 KBE/cm2
 tagesdurch- tagesdurchschnittlicher schnittlicher
 Logwert
 Logwert
-5048
-
-249
-
-Massnahmen im Fall unbefriedigender
-Ergebnisse
 
 Schlachttierkörper Verbesserungen in der Schlachtnach dem Zurich- hygiene und Überprüfung der
 ten, aber vor dem Prozesskontrolle
 Kühlen
 
-In dem je Schlachttier- EN/ISO 6579 Schlachttierkörper Verbesserungen in der
-körper beprobten Bereich
-nach dem Zurich- Schlachthygiene, Überprüfung
-nicht nachweisbar
-ten, aber vor dem der Prozesskontrolle und der
-Kühlen
-Herkunft der Tiere
+2.1.3 Schlachttierkörper von
+Salmonella
+Rindern, Schafen, Ziegen
+und Pferden
 
-Die Proben sind nach der «Anleitung – Durchführung von mikrobiologischen Untersuchungen im Rahmen der Selbstkontrolle von Schlachtbetrieben» zu
-entnehmen.
+50
+
+249
+
+In dem je Schlachttier- EN/ISO 6579 Schlachttierkörper Verbesserungen in der Schlachtkörper beprobten Bereich
+nach dem Zurich- hygiene, Überprüfung der
+nicht nachweisbar
+ten, aber vor dem Prozesskontrolle und der HerKühlen
+kunft der Tiere
+
+2.1.4 Schlachttierkörper
+von Schweinen
+
+50
+
+350
+
+In dem je Schlachttier- EN/ISO 6579 Schlachttierkörper Verbesserungen in der Schlachtkörper beprobten Bereich
+nach dem Zurich- hygiene, Überprüfung der Pronicht nachweisbar
+ten, aber vor dem zesskontrolle und der Herkunft
+Kühlen
+der Tiere sowie der Massnahmen im Bereich der Biosicherheit in den Herkunftsbetrieben
+
+49
+50
+
+48
+
+Salmonella
+
+Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
 Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
 
 817.024.1
@@ -3413,31 +3432,14 @@ Lebensmittelkategorie
 Mikroorganismen
 
 Probenahmeplan
-n
-
 c
 
 m
 
-2.1.4 Schlachttierkörper von
-Schweinen
-
-Salmonella
-
-5050
-
-351
-
-In dem je Schlachttier- EN/ISO 6579 Schlachttierkörper Verbesserungen in der Schlachtkörper beprobten Bereich
-nach dem Zurich- hygiene, Überprüfung der Pronicht nachweisbar
-ten, aber vor dem zesskontrolle und der Herkunft
-Kühlen
-der Tiere sowie der Massnahmen im Bereich der Biosicherheit in den Herkunftsbetrieben
-
 2.1.5 Geflügelschlachttierkörper von Masthühnern
 und Truthühnern
 
-Salmonella spp.52 5053
+Salmonella spp.53 50
 
 554
 
@@ -3445,18 +3447,61 @@ In 25 g einer gepoolten
 Probe von der Halshaut
 nicht nachweisbar
 
-50
+EN/ISO 6579 Schlachttierkörper Verbesserungen in der Schlacht(für den Nach- nach dem Kühlen hygiene, Überprüfung der
+weis)
+Prozesskontrolle und der Herkunft der Tiere sowie der
+Massnahmen im Bereich der
+Biosicherheit in den Herkunftsbetrieben
+
+2.1.6 Geflügelschlachttierkörper von Masthühnern
+
+Campylobacter
+spp.
+
+2055
+
+1000 KBE/g
+
+ISO 10272-2
+
+Schlachttierkörper Verbesserungen in der Schlachtnach dem Kühlen hygiene, Massnahmen zur
+Keimreduktion, Überprüfung
+der Prozesskontrolle und der
+Herkunft der Tiere sowie der
+Massnahmen im Bereich der
+Biosicherheit in den Herkunftsbetrieben
+
+2.1.7 Hackfleisch
+
+Aerobe mesophile 5
+Keime56
+
+2
+
+5 × 105
+KBE/g
+
+ISO 4833-1
+
+Ende des Herstellungsprozesses
+
+n
+
 51
 52
 53
 54
+55
+56
 
 49
 
-Grenzwert44
+50
+
+Grenzwert51
 
 Analytische Refe- Stufe, für die das
-renzmethode45
+renzmethode52
 Kriterium gilt
 
 Massnahmen im Fall unbefriedigender
@@ -3464,22 +3509,20 @@ Ergebnisse
 
 M
 
-EN/ISO 6579 Schlachttierkörper Verbesserungen in der
-(für den Nach- nach dem Kühlen Schlachthygiene, Überprüfung
-weis)
-der Prozesskontrolle und der
-Herkunft der Tiere sowie der
-Massnahmen im Bereich der
-Biosicherheit in den Herkunftsbetrieben
+5 × 106
+KBE/g
 
-Die Proben sind nach der «Anleitung – Durchführung von mikrobiologischen Untersuchungen im Rahmen der Selbstkontrolle von Schlachtbetrieben» zu
-entnehmen.
-Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
+Verbesserungen in der Herstellungshygiene und bei
+der Auswahl und/oder der
+Herkunft der Rohstoffe
+
+Bei Nummern 2.1.3–2.1.5: m = M
+Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 Wird Salmonella spp. nachgewiesen, werden die Isolate für den Nachweis von Salmonella typhimurium oder Salmonella enteritidis weiter serotypisiert, damit
-die Einhaltung des mikrobiologischen Kriteriums nach Teil 1 Nummer 1.26 verifiziert werden kann.
-Die Proben sind nach der «Anleitung – Durchführung von mikrobiologischen Untersuchungen im Rahmen der Selbstkontrolle von Schlachtbetrieben» zu
-entnehmen.
+die Einhaltung des mikrobiologischen Kriteriums nach Teil 1 Nummer 1.28 verifiziert werden kann.
 Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
+Ab dem 1.1.2020: c = 15, ab dem 1.1.2025: c = 10
+Dieses Kriterium gilt nicht für auf Einzelhandelsebene erzeugtes Hackfleisch, sofern die Haltbarkeitsdauer des Erzeugnisses weniger als 24 Stunden beträgt.
 
 817.024.1
 
@@ -3489,75 +3532,24 @@ Lebensmittelkategorie
 
 Mikroorganismen
 
-Probenahmeplan
+2.1.9 Fleischzubereitungen
 
-2.1.6 Geflügelschlachttierkörper von Masthühnern
-
-Campylobacter
-
-2.1.7 Hackfleisch
-
-Aerobe mesophile 5
-Keime56
-
-E. coli57
-
-n
-
-2.1.8 Separatorenfleisch
-
-55
-
-56
-57
-
-50
-
-c
-
-Grenzwert44
+Grenzwert51
 
 Analytische Refe- Stufe, für die das
-renzmethode45
+renzmethode52
 Kriterium gilt
 
 Massnahmen im Fall unbefriedigender
 Ergebnisse
 
+n
+
+c
+
 m
 
 M
-
-1,5 log
-KBE/g55
-
-2,5 log
-KBE/g
-
-ISO 10272-2
-
-Schlachttierkörper Verbesserungen in der
-nach dem Kühlen Schlachthygiene, Massnahmen
-zur Keimreduktion, Überprüfung der Prozesskontrolle und
-der Herkunft der Tiere sowie
-der Massnahmen im Bereich der
-Biosicherheit in den Herkunftsbetrieben
-
-2
-
-5 × 105
-KBE/g
-
-5 × 106
-KBE/g
-
-ISO 4833-1
-
-Ende des Herstellungsprozesses
-
-Verbesserungen in der Herstellungshygiene und bei
-der Auswahl und/oder der
-Herkunft der Rohstoffe
 
 5
 
@@ -3585,54 +3577,15 @@ KBE/g
 5 × 106
 KBE/g
 
+ISO 4833-1
+
 Ende des Herstellungsprozesses
 
 Verbesserungen in der Herstellungshygiene und bei der
 Auswahl und/oder der Herkunft
 der Rohstoffe
 
-ISO 4833-1
-
-Bei jeder Probenahme sind mindestens 15 Geflügelkarkassen (jeweils drei aus einer Herde) nach der Kühlung zu beproben. Von jedem Schlachttierkörper ist
-ca. 10 g Halshaut und 10 g Brusthaut zu entnehmen. Die Hautproben von Hals und Brust von jeweils drei Geflügelkarkassen sind zu poolen, die dann 5 × 30 g
-endgültige Proben bilden.
-Dieses Kriterium gilt nicht für auf Einzelhandelsebene erzeugtes Hackfleisch, sofern die Haltbarkeitsdauer des Erzeugnisses weniger als 24 Stunden beträgt.
-E. coli wird hier als Indikator für fäkale Kontamination verwendet.
-
-817.024.1
-
-Hygieneverordnung EDI
-
-Lebensmittelkategorie
-
-Mikroorganismen
-
 E. coli58
-
-2.1.9 Fleischzubereitungen
-
-E. coli59
-
-Probenahmeplan
-
-Grenzwert44
-
-Analytische Refe- Stufe, für die das
-renzmethode45
-Kriterium gilt
-
-Massnahmen im Fall unbefriedigender
-Ergebnisse
-
-n
-
-c
-
-m
-
-M
-
-5
 
 2
 
@@ -3656,10 +3609,34 @@ Verbesserungen in der Herstellungshygiene und bei der
 Auswahl und/oder der Herkunft
 der Rohstoffe
 
+E. coli57
+
+2.1.8 Separatorenfleisch
+
+Probenahmeplan
+
+E. coli59
+
+5
+
 Interpretation der Untersuchungsergebnisse zu Fleisch und Fleischerzeugnissen
 Die angegebenen Grenzwerte beziehen sich auf jede einzelne untersuchte Probeneinheit, ausser auf die Untersuchung von Schlachtkörpern, bei
 denen sie sich auf die Sammelproben beziehen.
 Die Testergebnisse weisen auf die mikrobiologischen Bedingungen des entsprechenden Herstellungsprozesses hin.
+57
+58
+59
+
+50
+
+E. coli wird hier als Indikator für fäkale Kontamination verwendet.
+E. coli wird hier als Indikator für fäkale Kontamination verwendet.
+E. coli wird hier als Indikator für fäkale Kontamination verwendet.
+
+Hygieneverordnung EDI
+
+817.024.1
+
 Enterobacteriaceae und aerobe mesophile Keimzahl bei Schlachtkörpern von Rindern, Schafen, Ziegen, Pferden und Schweinen:
 –
 
@@ -3675,20 +3652,10 @@ unbefriedigend, sofern der tagesdurchschnittliche Log-Wert > M ist.
 
 Salmonella in Schlachtkörpern:
 –
-58
-59
-
-51
 
 befriedigend, sofern Salmonella in höchstens c/n Proben nachgewiesen wird;
-E. coli wird hier als Indikator für fäkale Kontamination verwendet.
-E. coli wird hier als Indikator für fäkale Kontamination verwendet.
-
-Lebensmittel und Gebrauchsgegenstände
 
 –
-
-817.024.1
 
 unbefriedigend, sofern Salmonella in mehr als c/n Proben nachgewiesen wird.
 
@@ -3696,22 +3663,18 @@ Nach jeder Probenerhebung werden die Ergebnisse der 10 letzten Probenerhebungen 
 Campylobacter in Schlachttierkörpern von Masthühnern:
 –
 
-befriedigend, wenn der tagesdurchschnittliche Log-Wert ≤ m;
+befriedigend, wenn höchstens c/n Werten > m sind,
 
 –
 
-akzeptabel, wenn der tagesdurchschnittliche Log-Wert zwischen m und M liegt;
-
-–
-
-unbefriedigend, wenn der tagesdurchschnittliche Log-Wert > M ist.
+unbefriedigend, wenn mehr als c/n Werten > m sind.
 
 Berechnung des tagesdurchschnittlichen Log-Wertes:
 Die Ergebnisse der einzelnen Poolproben werden als Anzahl KBE/g Probenmaterial angegeben. Von jedem dieser Werte muss der dekadische
 Logarithmus (Log) berechnet werden. Von den 5 Log-Werten der 5 Poolproben wird das arithmetische Mittel errechnet. Dies ergibt den tagesdurchschnittlichen Log-Wert.
 E.coli und aerobe mesophile Keimzahl in Hackfleisch, Fleischzubereitungen und Separatorenfleisch:
 
-52
+51
 
 –
 
@@ -3727,14 +3690,10 @@ unbefriedigend, sofern ein gemessener Wert oder mehrere gemessene Werte > M sind
 
 817.024.1
 
-Hygieneverordnung EDI
+Lebensmittel und Gebrauchsgegenstände
 
 2.2 Milch und Milcherzeugnisse
 Lebensmittelkategorie
-
-Stufe, für die das
-Analytische
-Referenzmethode61 Kriterium gilt
 
 Probenahmeplan
 
@@ -3789,9 +3748,13 @@ Staphylokokken
 63
 64
 
-53
+52
 
 Mikroorganismen
+
+Analytische
+Stufe, für die das
+Referenzmethode61 Kriterium gilt
 
 Massnahmen im Fall unbefriedigender
 Ergebnisse
@@ -3801,9 +3764,9 @@ M
 Ende des Herstel- Kontrolle der Wirksamkeit der
 lungsprozesses
 Hitzebehandlung und Vermeidung einer erneuten Kontamination sowie Kontrolle der Rohstoffqualität
-Zu einem ZeitVerbesserungen in der Herpunkt während der stellungshygiene und bei der
-Herstellung, zu
+Verbesserungen in der HerZu einem Zeitpunkt während der stellungshygiene und bei der
 Auswahl der Rohstoffe
+Herstellung, zu
 dem der höchste
 E. coli-Gehalt
 erwartet wird
@@ -3823,7 +3786,7 @@ In der Regel ist dies für Weichkäse und Halbhartkäse beim Prozessschritt «K�
 
 817.024.1
 
-Lebensmittel und Gebrauchsgegenstände
+Hygieneverordnung EDI
 
 Lebensmittelkategorie
 
@@ -3860,15 +3823,6 @@ oder einer Hitzebehandlung über der Pasteurisierungstemperatur unterzogen wurde
 1000 KBE/g EN/ISO 6888-1
 oder 2
 
-Koagulasepositive 5
-Staphylokokken
-
-2
-
-10 KBE/g
-
-100 KBE/g
-
 2.2.5 Nicht gereifter Weichkäse (Frischkäse) aus
 Milch oder Molke, die
 pasteurisiert oder einer
@@ -3876,11 +3830,20 @@ Hitzebehandlung über
 der Pasteurisierungstemperatur unterzogen
 wurden67
 
+2
+
+10 KBE/g
+
+100 KBE/g
+
 65
 66
 67
 
-54
+53
+
+Koagulasepositive 5
+Staphylokokken
 
 Massnahmen im Fall unbefriedigender
 Ergebnisse
@@ -3902,7 +3865,7 @@ Belastung mit Staphylokokken-Enterotoxinen besteht.
 
 817.024.1
 
-Hygieneverordnung EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Lebensmittelkategorie
 
@@ -3982,7 +3945,7 @@ ISO 21528-2
 69
 70
 
-55
+54
 
 ISO 16649-1
 oder 2
@@ -4006,7 +3969,7 @@ Nur Speiseeis, das Milchbestandteile enthält.
 
 817.024.1
 
-Lebensmittel und Gebrauchsgegenstände
+Hygieneverordnung EDI
 
 Lebensmittelkategorie
 
@@ -4047,6 +4010,8 @@ der Kontamination71
 
 2.2.10 Getrocknete Folgenahrung
 
+Enterobacteriaceae 5
+
 0
 
 In 10 g nicht nachweisbar
@@ -4057,6 +4022,8 @@ Ende des Herstel- Verbesserungen in der Herstellungsprozesses
 lungshygiene zur Minimierung
 der Kontamination
 
+5
+
 1
 
 50 KBE/g
@@ -4065,8 +4032,6 @@ EN/ISO 793272 Ende des Herstel- Verbesserungen der Herstellungsprozesses
 lungshygiene. Verhinderung der
 Rekontamination. Auswahl der
 Rohstoffe.
-
-Enterobacteriaceae 5
 
 2.2.11 Getrocknete Säuglings- Präsumptiver
 anfangsnahrung und ge- Bacillus cereus
@@ -4079,9 +4044,7 @@ die für Säuglinge unter
 
 72
 
-56
-
-5
+55
 
 M
 
@@ -4091,7 +4054,7 @@ Eine Paralleluntersuchung auf Enterobacteriaceae und Cronobacter spp. (E. sakaza
 Partie auch auf Cronobacter spp. (E. sakazakii) zu untersuchen. Die verantwortliche Person muss zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen, ob zwischen Enterobacteriaceae und Cronobacter spp. (E. sakazakii) eine derartige Korrelation besteht.
 1 ml Inoculum wird auf eine Petrischale (140 mm Durchmesser) oder auf 3 Petrischalen (je 90 mm Durchmesser) aufgebracht.
 
-Hygieneverordnung EDI
+Lebensmittel und Gebrauchsgegenstände
 
 817.024.1
 
@@ -4124,7 +4087,7 @@ unbefriedigend, sofern ein gemessener Wert oder mehrere gemessene Werte > M sind
 Präsumptiver Bacillus cereus in getrockneter Säuglingsanfangsnahrung und getrockneten diätetischen Lebensmitteln für besondere medizinische
 Zwecke, die für Säuglinge unter 6 Monaten bestimmt sind:
 
-57
+56
 
 –
 
@@ -4140,7 +4103,7 @@ unbefriedigend, sofern ein gemessener Wert oder mehrere gemessene Werte > M sind
 
 817.024.1
 
-Lebensmittel und Gebrauchsgegenstände
+Hygieneverordnung EDI
 
 2.3 Eiprodukte
 Lebensmittelkategorie
@@ -4149,13 +4112,13 @@ Lebensmittelkategorie
 
 Mikroorganismen
 
+Stufe, für die das
+Analytische
+Referenzmethode73 Kriterium gilt
+
 Probenahmeplan
 
 Grenzwert
-
-Analytische
-Stufe, für die das
-Referenzmethode73 Kriterium gilt
 
 n
 
@@ -4189,7 +4152,7 @@ Enterobacteriaceae in Eiprodukten:
 
 73
 
-58
+57
 
 –
 
@@ -4207,7 +4170,7 @@ Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen könn
 
 817.024.1
 
-Hygieneverordnung EDI
+Lebensmittel und Gebrauchsgegenstände
 
 2.4 Fischereierzeugnisse
 Lebensmittelkategorie
@@ -4278,7 +4241,7 @@ Koagulasepositive Staphylokokken in gekochten Krebs- und Weichtieren ohne Panzer
 
 74
 
-59
+58
 
 –
 
@@ -4288,14 +4251,15 @@ befriedigend, sofern alle gemessenen Werte ≤ m sind;
 
 akzeptabel, sofern die Höchstzahl der c/n-Werte zwischen m und M liegt und die übrigen gemessenen Werte ≤ m sind;
 
-–
-
-unbefriedigend, sofern ein gemessener Wert oder mehrere gemessene Werte > M sind oder mehr als c/n-Werte zwischen m und M liegen.
 Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 817.024.1
 
-Lebensmittel und Gebrauchsgegenstände
+Hygieneverordnung EDI
+
+–
+
+unbefriedigend, sofern ein gemessener Wert oder mehrere gemessene Werte > M sind oder mehr als c/n-Werte zwischen m und M liegen.
 
 2.5 Gemüse, Obst und daraus hergestellte Erzeugnisse
 Lebensmittelkategorie
@@ -4305,6 +4269,13 @@ Mikroorganismen
 Probenahmeplan
 
 Grenzwert
+
+Analytische Referenzmethode75
+
+Stufe, für die das
+Kriterium gilt
+
+Massnahmen im Fall unbefriedigender Ergebnisse
 
 n
 
@@ -4319,6 +4290,15 @@ fertiges Obst und Gemüse
 
 2
 
+100 KBE/g 1000 KBE/g ISO 16649-1
+oder 2
+
+Während der
+Herstellung
+
+Verbesserungen in der Herstellungshygiene und bei der
+Auswahl der Rohstoffe
+
 2.5.2 Nicht pasteurisierte,
 genussfertige Obst- und
 Gemüsesäfte
@@ -4327,32 +4307,16 @@ Gemüsesäfte
 
 2
 
+100 KBE/g 1000 KBE/g ISO 16649-1
+oder 2
+
+Während der
+Herstellung
+
+Verbesserungen in der Herstellungshygiene und bei der
+Auswahl der Rohstoffe
+
 E. coli
-
-Analytische Referenzmethode75
-
-Stufe, für die das
-Kriterium gilt
-
-Massnahmen im Fall unbefriedigender Ergebnisse
-
-100 KBE/g 1000 KBE/g ISO 16649-1
-oder 2
-
-Während der
-Herstellung
-
-Verbesserungen in der Herstellungshygiene und bei der
-Auswahl der Rohstoffe
-
-100 KBE/g 1000 KBE/g ISO 16649-1
-oder 2
-
-Während der
-Herstellung
-
-Verbesserungen in der Herstellungshygiene und bei der
-Auswahl der Rohstoffe
 
 M
 
@@ -4363,7 +4327,7 @@ E.coli in vorzerkleinertem, genussfertigem Obst und Gemüse und in nicht pasteur
 
 75
 
-60
+59
 
 –
 
@@ -4381,7 +4345,7 @@ Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen könn
 
 817.024.1
 
-Hygieneverordnung EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Teil 3. Richtwerte für die Überprüfung der guten Verfahrenspraxis in Einzelhandelsbetrieben
 3.1 Geltungsbereich
@@ -4390,21 +4354,21 @@ Von Einzelhandelsbetrieben hergestellte, verarbeitete oder zubereitete Produkte 
 3.2 Produktegruppen
 Produkt
 
+3.2.1
+3.2.2
+3.2.3
+3.2.4
+3.2.5
+
+3.2.6
+3.2.7
+3.2.8
+
+60
+
 Untersuchungskriterien
 
 Richtwert KBE
-
-1 Schlagrahm
-2
-3
-4
-5
-
-6
-7
-8
-
-61
 
 Aerobe, mesophile Keime
 10 000 000/g
@@ -4420,44 +4384,47 @@ Escherichia coli
 Koagulasepositive Staphylokokken
 100/g
 1 000 000/g
-Genussfertige, offen ausgegebene Getränke aus Auto- Aerobe, mesophile Keime
+Genussfertige, offen ausgegebene Getränke
+Aerobe, mesophile Keime
 Bacillus cereus
 10 000/g
-maten
-Naturbelassen genussfertige und rohe, in den genuss- Escherichia coli
+aus Automaten
+Naturbelassen genussfertige und rohe, in den
 100/g
-fertigen Zustand gebrachte Lebensmittel
+Escherichia coli
+genussfertigen Zustand gebrachte Lebensmittel Koagulasepositive Staphylokokken
 100/g
-Koagulasepositive Staphylokokken
 1 000 000/g
-Hitzebehandelte, kalt oder aufgewärmt genussfertige Aerobe, mesophile Keime
+Hitzebehandelte, kalt oder aufgewärmt genussfer- Aerobe, mesophile Keime
 100/g
 Enterobacteriaceae
-Lebensmittel
+tige Lebensmittel
 100/g
 Koagulasepositive Staphylokokken
 Bacillus cereus
 1000/g
-10 000 000/g
-Genussfertige Produkte, die sich nicht A4 oder A5
 Aerobe, mesophile Keime
+10 000 000/g
+Genussfertige Produkte, die sich nicht Zif100/g
+fer 3.2.4 oder 3.2.5 zuordnen lassen (Mischpro- Escherichia coli
 100/g
-Escherichia coli
-zuordnen lassen (Mischprodukte)
-100/g
+dukte)
 Koagulasepositive Staphylokokken
-Genussfertige Lebensmittel, ausser schimmelgereifte Schimmelpilze
+Genussfertige Lebensmittel, ausser schimmelSchimmelpilze
 Von blossem Auge
+gereifte
 nicht erkennbar
 5 000 000/g
-Fleischerzeugnisse (Brühwurst- und Kochpökelwaren) Aerobe, mesophile Keime
+Fleischerzeugnisse (Brühwurst- und Kochpökel- Aerobe, mesophile Keime
 Enterobacteriaceae
 100/g
-gekocht, ganz
+waren) gekocht, ganz
 Koagulasepositive Staphylokokken
 100/g
 
 Bemerkungen
+
+Schlagrahm
 
 Auf Produkte mit fermentierten Zutaten kann
 der Wert für aerobe, mesophile Keime nicht
@@ -4472,37 +4439,39 @@ angewendet werden.
 
 817.024.1
 
-Lebensmittel und Gebrauchsgegenstände
+Hygieneverordnung EDI
 
 Produkt
 
+3.2.9
+3.2.10
+
+61
+
 Untersuchungskriterien
-
-9 Fleischerzeugnisse (Brühwurst- und Kochpökelwaren) Aerobe, mesophile Keime
-Enterobacteriaceae
-gekocht, geschnitten oder portioniert
-Koagulasepositive Staphylokokken
-10 Fleischerzeugnisse (Brühwurst- und Kochpökelwaren) Aerobe, mesophile Keime
-Enterobacteriaceae
-gekocht, in der Packung pasteurisiert
-Koagulasepositive Staphylokokken
-
-62
 
 Richtwert KBE
 
 10 000 000/g
+Fleischerzeugnisse (Brühwurst- und Kochpökel- Aerobe, mesophile Keime
+Enterobacteriaceae
 100/g
+waren) gekocht, geschnitten oder portioniert
+Koagulasepositive Staphylokokken
 100/g
 1 000 000/g
+Fleischerzeugnisse (Brühwurst- und Kochpökel- Aerobe, mesophile Keime
+Enterobacteriaceae
 100/g
+waren) gekocht, in der Packung pasteurisiert
+Koagulasepositive Staphylokokken
 100/g
 
 Bemerkungen
 
-Hygieneverordnung EDI
-
 817.024.1
+
+Lebensmittel und Gebrauchsgegenstände
 
 Teil 4. Besondere Bestimmungen für die Probenahme und die
 Untersuchung von Sprossen
@@ -4570,11 +4539,11 @@ Keimvorgangs.
 Die Sprossenproben sind nach den Vorgaben nach Anhang 1 Teil 1 Ziffern
 1.18 und 1.27 zu analysieren.
 
-63
+62
+
+Hygieneverordnung EDI
 
 817.024.1
-
-Lebensmittel und Gebrauchsgegenstände
 
 4.3.3
 
@@ -4612,11 +4581,11 @@ b. historische Daten belegen, dass alle Partien der verschiedenen in dem
 Betrieb erzeugten Arten von Sprossen während der letzten 6 Monate die
 im Anhang 1 Teil 1 Ziffern 1.18 und 1.27 aufgeführten Lebensmittelsicherheitskriterien erfüllen.
 
-64
+63
 
 817.024.1
 
-Hygieneverordnung EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 2
 (Art. 25 Abs. 7)
@@ -4666,14 +4635,13 @@ durch ein leicht sichtbares Thermometer gemessen werden kann.
 
 76
 
+64
+
 Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
-65
+Hygieneverordnung EDI
 
 817.024.1
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 3
 (Art. 66 Abs. 2)
 
@@ -4717,4 +4685,10 @@ betreffenden Erzeugnis während der Haltbarkeitsdauer unter vernünftigerweise v
 
 Bei den genannten Untersuchungen ist die dem Erzeugnis, den entsprechenden Mikroorganismen sowie den Verarbeitungs- und Lagerbedingungen jeweils inhärente Variabilität zu berücksichtigen.
 
+65
+
+817.024.1
+
 66
+
+Lebensmittel und Gebrauchsgegenstände
