@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 11"
 title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/177773/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/177774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31640"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ Tableau historique
 du 15 mai 1998
 (Entrée en vigueur : 11 juillet 1998)
 
-Le GRAND CONSEIL de la République et canton de Genève
-vu la loi sur les fondations de droit public, du 15 novembre 1958;
+Le GRAND CONSEIL de la République et canton de Genève,
+vu la loi sur l’organisation des institutions de droit public, du 22 septembre 2017; (7)
 vu l’article 1 de la loi sur l’office de l’enfance et de la jeunesse (5), du 28 juin 1958,
 décrète ce qui suit :
 
@@ -66,6 +66,7 @@ Chapitre II Fondation genevoise pour l’animation socioculturelle
 Art. 7 Création, dénomination, autonomie
 1 Sous la dénomination de « Fondation genevoise pour l’animation socioculturelle », il est créé une fondation de droit public dotée de la personnalité juridique.
 2 Autonome dans les limites de la loi, elle est placée sous l’autorité du Conseil d’Etat.
+3 Les articles 10 à 12, 14 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables. (7)
 Art. 7A (4) Approbation des statuts
 Les nouveaux statuts de la Fondation genevoise pour l'animation socioculturelle, adoptés par le conseil de fondation en date du 18 octobre 2010 et abrogeant les statuts du 15 mai
 1998, sont approuvés.
@@ -99,7 +100,7 @@ représentant de la Ville de Genève, qui, ensemble, forment la majorité du con
 3 Sont également représentés au conseil de fondation :
 a) les centres, par des membres des associations de centres, agréés par leur comité et désignés par leur fédération;
 b) le personnel des centres, de la fédération et le personnel propre de la Fondation régi par la convention collective de travail, par des représentants élus.
-4 Les membres du conseil sont nommés par le Conseil d’Etat pour 4 ans renouvelables. Leur mandat est limité à 12 ans.
+4 Les membres du conseil de fondation sont nommés par le Conseil d’Etat. (7)
 5 Le conseil est l'organe stratégique de la Fondation. Ses compétences sont fixées dans les statuts de la Fondation. (2)
 Art. 12 Composition du bureau et rôle
 1 Le bureau est constitué de 5 membres, dont 4 sont choisis au sein du conseil de fondation, soit :
@@ -109,9 +110,7 @@ c) 1 membre représentant les associations de centres;
 d) 1 membre représentant le personnel;
 e) le secrétaire général ou la secrétaire générale de la Fondation.
 2 Le bureau est l'organe opérationnel de la Fondation. Ses compétences sont fixées par les statuts de la Fondation. (2)
-Art. 13 Révocation
-Le Conseil d’Etat peut, en tout temps, révoquer un membre du conseil de fondation pour de justes motifs. Est notamment considéré comme tel le fait que, pendant la durée de ses
-fonctions, le membre du conseil s’est rendu coupable d’un acte grave, a manqué à ses devoirs ou est dans l’incapacité d’assumer sa fonction.
+Art. 13(7)
 Art. 14 Convention collective de travail pour le personnel
 1 Le conseil de fondation négocie et signe la convention collective de travail réglant les rapports entre la Fondation et son personnel.
 2 La convention collective de travail et le contrat individuel de droit privé s'appliquent au personnel travaillant dans les centres, ou mandaté pour des actions sociales « hors murs », au
@@ -145,12 +144,14 @@ Entrée en vigueur
 23.09.2011
 03.06.2013
 23.01.2015
+22.09.2017
 
 10.02.2009
 18.05.2010
 22.11.2011
 03.06.2013
 21.03.2015
+01.05.2018
 
 Modifications :
 1. n. : 2A, 5/2, ( d. : 6/2-5 >> 6/3-6) 6/2, 8/2;
@@ -160,3 +161,4 @@ n.t. : 1, 4, 6/4, 14/2
 4. n. : 7A
 5. n.t. : rectification selon 7C/1, B 2 05 (3°cons.)
 6. a. : 1°cons.
+7. n. : 7/3; n.t. : 1°cons., 11/4; a. : 13
