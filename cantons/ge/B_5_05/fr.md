@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/174240/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/174241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ b) aux fonctionnaires de police, sous réserve des dispositions particulières d
 c) au personnel pénitentiaire des établissements pénitentiaires, sous réserve des dispositions particulières de la loi sur l’organisation des établissements et le statut du personnel
 pénitentiaires, du 3 novembre 2016;(28)
 d) aux membres du personnel du pouvoir judiciaire;
-e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières applicables au personnel médical énoncées dans les règlements des services
-médicaux adoptés par les établissements publics médicaux;
+e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières figurant dans la loi sur les établissements publics médicaux, du 19 septembre
+1980;(29)
 f) au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général;
 g) au personnel de l'Institution de maintien, d'aide et de soins à domicile. (22)
 2 Les fonctions qui relèvent des lois :
@@ -378,6 +378,8 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 16.10.2015
 28. n.t. : 1/1c
 03.11.2016
+29. n.t. : 1/1e
+22.09.2017
 
 01.01.2000
 16.08.2001
@@ -411,3 +413,4 @@ Modifications :
 01.01.2016
 19.12.2015
 01.03.2017
+01.05.2018
