@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Ordinanza del DFI del 16 dicembre 2016 sugli integratori alimentari (OIAl)"
 short: "OIAl"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli integratori alimentari
 817.022.14
 
 (OIAl)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera a, 12 capoverso 3, 14 capoverso 1,
@@ -204,20 +204,6 @@ additivi fissati nell’allegato del regolamento (UE) n. 231/20128 .
 purezza, valgono i criteri di purezza riconosciuti generalmente e raccomandati dagli
 organismi internazionali quali FAO/OMS e le farmacopee internazionali.
 
-Art. 6
-
-Adeguamento degli allegati
-
-1 L’USAV adegua regolarmente gli allegati allo stato attuale della scienza e della
-
-tecnica nonché al diritto dei più importanti partner commerciali della Svizzera.
-2 Può stabilire altresì disposizioni transitorie.
-
-Art. 7
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° maggio 2017.
 7
 8
 
@@ -229,10 +215,42 @@ specifiche degli additivi alimentari elencati negli allegati II e III del regola
 3
 
 817.022.14
+Art. 6
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 1
+Adeguamento degli allegati
+
+1 L’USAV adegua regolarmente gli allegati allo stato attuale della scienza e della
+
+tecnica nonché al diritto dei più importanti partner commerciali della Svizzera.
+2 Può stabilire altresì disposizioni transitorie.
+
+Art. 6a9
+
+Disposizione transitoria della modifica del 12 marzo 2018
+
+Le derrate alimentari che non soddisfano i requisiti della modifica del 12 marzo
+2018 possono essere importate e fabbricate secondo il diritto anteriore fino al 30
+aprile 2019 e consegnate ai consumatori fino a esaurimento delle scorte
+Art. 7
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° maggio 2017.
+
+9
+
+4
+
+Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1335).
+
+817.022.14
+
+Integratori alimentari. O del DFI
+
+Allegato 110
 (art. 2 cpv. 3 lett. a e b nonché 5, 3 cpv. 4 lett. b e 7 lett. e)
 
 Vitamine, sali minerali e altre sostanze nelle quantità massime ammesse per gli adulti
@@ -241,10 +259,6 @@ Vitamine e sali minerali
 
 1 Vitamine
 Acido folico/folato
-
-Quantità massime ammesse per adulti per dose giornaliera
-raccomandata
-
 Acido pantotenico
 Beta-carotene (provitamina A)
 Biotina
@@ -259,65 +273,50 @@ Vitamina D
 Vitamina E
 Vitamina K
 
-600 g
-800 g
+10
+
+5
+
+Quantità massime ammesse per adulti per dose giornaliera
+raccomandata
+
+600 µg
+800 µg
 18 mg
 9,6 mg
-450 g
+450 µg
 48 mg
 4,2 mg
 3,3 mg
-1600 g
+1600 µg
 4,2 mg
-9 g
+9 µg
 300 mg
-20 g
+20 µg
 36 mg
-225 μg
+225 µg
+
+Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso
+
+Per le donne che desiderano una gravidanza e per le donne in gravidanza
+fino alla 12a settimana
+
+I pazienti che assumono anticoagulanti devono consultare il loro medico
+prima di assumere preparati a base di vitamina K.
+
+Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1335).
+
+817.022.14
+
+Derrate alimentari e oggetti d’uso
+
+Vitamine e sali minerali
 
 2 Sali minerali
 Calcio
 Cloruro
 Cromo
-
-1000 mg
-800 mg
-40 g
-
-4
-
-Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso
-
-Per le donne in gravidanza fino alla 12a settimana
-
-I pazienti che assumono anticoagulanti devono consultare il loro medico
-prima di assumere preparati a base di vitamina K.
-
-817.022.14
-
-Integratori alimentari. O del DFI
-
-Vitamine e sali minerali
-
-Quantità massime ammesse per adulti per dose giornaliera
-raccomandata
-
 Ferro
-
-14 mg
-30 mg
-700 mg
-150 g
-200 g
-2000 mg
-375 mg
-2 mg
-50 g
-1 mg
-60 g
-200 mg
-15 mg
-
 Fosforo
 Iodio
 Potassio
@@ -328,6 +327,27 @@ Rame
 Selenio
 Silicio
 Zinco
+
+Quantità massime ammesse per adulti per dose giornaliera
+raccomandata
+
+1000 mg
+800 mg
+40 µg
+14 mg
+30 mg
+700 mg
+150 µg
+200 µg
+2000 mg
+375 mg
+2 mg
+50 µg
+1 mg
+60 µg
+200 mg; sotto forma di silicio organico
+(monometilsilanetriolo): 10.40 mg
+15 mg
 
 Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso
 
@@ -342,6 +362,28 @@ L-arginina
 L-citrullina
 L-fenilalanina + L-tirosina (come somma)
 L-glutammina
+
+6
+
+Quantità massime ammesse per adulti per dose
+giornaliera raccomandata
+
+2500 mg
+1000 mg
+1500 mg
+10 g
+
+Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso
+
+817.022.14
+
+Integratori alimentari. O del DFI
+
+Altre sostanze
+
+Quantità massime ammesse per adulti per dose
+giornaliera raccomandata
+
 Glicina
 L-istidina
 L-isoleucina
@@ -351,16 +393,8 @@ L-metionina + L-cisteina (come somma)
 L-ornitina
 L-treonina
 L-triptofano
+L-valina
 
-5
-
-Quantità massime ammesse per adulti per dose
-giornaliera raccomandata
-
-2500 mg
-1000 mg
-1500 mg
-10 g
 5g
 600 mg
 1200 mg
@@ -370,20 +404,6 @@ giornaliera raccomandata
 2000 mg
 900 mg
 240 mg
-
-Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso
-
-817.022.14
-
-Derrate alimentari e oggetti d’uso
-
-Altre sostanze
-
-Quantità massime ammesse per adulti per dose
-giornaliera raccomandata
-
-L-valina
-
 1600 mg
 
 Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso
@@ -407,68 +427,70 @@ Acido linoleico coniugato (CLA)
 
 Acido linolenico (n-6)
 Astaxantina
+Beta-alanina
 
 10 g
 4 mg
-
-Beta-alanina
-
 3,2 g
 
 Betaina
-1500 mg
 Caffeina
-3 mg/kg di peso corporeo
-15 mg
 Carotenoide licopina
 Carotenoide luteina
-10 mg
-Carotenoide zeaxantina
-2 mg
-Catechina, epigallocatechinagallato (EGCG)
-90 mg (calcolato come
-EGCG)
-Coenzima NADH
-10 mg
-Coenzima Q 10
-50 mg
-Colina
-550 mg
-Colture batteriche vive
-nessun provvedimento
 
-6
+7
+
+1500 mg
+200 mg o 3 mg/kg di peso corporeo
+15 mg
+10 mg
 
 Per le donne in gravidanza e allattamento
 Non adatto alle donne in gravidanza e allattamento.
 Per le donne in gravidanza e allattamento
 Non adatto ai diabetici, ai giovani, alle donne in gravidanza e allattamento.
-
 Non assumere per più di 8–10 settimane.
 
 – Consegna solo sotto forma di compresse formulate con metodi
 adeguati (additivi) come compresse «slow-release».
 – L’assunzione va ripartita in almeno 2 dosi al giorno, preferibilmente durante il pasto.
 
-Non assumere a stomaco vuoto, durante una dieta ipocalorica rigorosa
-né in concomitanza con altri prodotti a base di tè verde.
-
 817.022.14
 
-Integratori alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Altre sostanze
 
 Quantità massime ammesse per adulti per dose
 giornaliera raccomandata
 
+Carotenoide zeaxantina
+Catechina, epigallocatechinagallato (EGCG)
+
+2 mg
+90 mg (calcolato come
+EGCG)
+20 mg
+50 mg
+550 mg
+nessun provvedimento
+3g
+
+Coenzima NADH
+Coenzima Q 10
+Colina
+Colture batteriche vive
 Concentrato di pomodoro solubile in acqua
 (WSTC I)
 Concentrato di pomodoro solubile in acqua
 (WSTC II)
 Condroitina solfato
 
+Non assumere a stomaco vuoto, durante una dieta ipocalorica rigorosa
+né in concomitanza con altri prodotti a base di tè verde.
+
 150 mg
+500 mg
 
 Creatina
 Esperidina
@@ -498,13 +520,9 @@ Taurina
 
 1000 mg
 
-7
+8
 
 Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso
-
-3g
-
-500 mg
 
 Non adatto alle donne in gravidanza e allattamento, ai bambini, ai
 giovani e alle persone che assumono medicamenti anticoagulanti.
@@ -518,10 +536,10 @@ verdura fresche.
 
 817.022.14
 
-Derrate alimentari e oggetti d’uso
+Integratori alimentari. O del DFI
 
-Allegato 2
-(art. 2 cpv. 6 e 5 cpv. 1 e 2)
+Allegato 211
+(art. 2 cpv. 6 nonché 5 cpv. 1 e 2)
 
 Composti ammessi di vitamine, sali minerali e altre sostanze
 1. Vitamine
@@ -576,14 +594,20 @@ Piridossale -5’-fosfato
 Vitamina B12
 
 Cianocobalamina
+11
+
+Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1335).
+
+9
+
+817.022.14
+
+Derrate alimentari e oggetti d’uso
+
 Idrossocobalamina
 5’-deossiadenosilcobalamina
 Metilcobalamina
-8
-
-Integratori alimentari. O del DFI
-
-817.022.14
 
 Vitamina C
 
@@ -607,13 +631,13 @@ DL-alfa-tocoferolo
 D-alfa-tocoferilacetato
 DL-alfa-tocoferilacetato
 D-alfa-tocoferil succinato
-Tocoferoli misti9
-Tocotrienolo tocoferolo10
+Tocoferoli misti12
+Tocotrienolo tocoferolo13
 
 Vitamina K
 
 Fillochinone o fitomenadione
-Menachinone11
+Menachinone14
 
 2. Sali minerali
 Calcio
@@ -623,33 +647,33 @@ L-ascorbato di calcio
 Bisglicinato di calcio
 Carbonato di calcio
 Cloruro di calcio
+12
+13
+
+14
+
+10
+
+-tocoferolo <20 %, -tocoferolo < 10 %, -tocoferolo 50–70 %, e -tocoferolo 10–30 %
+Livelli tipici dei singoli tocoferoli e tocotrienoli sono:
+– 115 mg/g -tocoferolo (minimo 101 mg/g);
+– 5 mg/g -tocoferolo (minimo < 1 mg/g);
+– 45 mg/g -tocoferolo (minimo 25 mg/g);
+– 12 mg/g -tocoferolo (minimo 3 mg/g);
+– 67 mg/g -tocotrienolo (minimo 30 mg/g);
+– < 1 mg/g -tocotrienolo (minimo < 1 mg/g);
+– 82 mg/g -tocotrienolo (minimo 45 mg/g);
+– 5 mg/g -tocotrienolo (minimo 1 mg/g).
+Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
+
+Integratori alimentari. O del DFI
+
+817.022.14
+
 Citrato-malato di calcio
 Sali di calcio dell’acido citrico
 Gluconato di calcio
 Glicerofosfato di calcio
-9
-10
-
-11
-
-α-tocoferolo <20 %, β-tocoferolo < 10 %, γ-tocoferolo 50–70 %, e δ-tocoferolo 10–30 %
-Livelli tipici dei singoli tocoferoli e tocotrienoli sono:
-– 115 mg/g α-tocoferolo (minimo 101 mg/g);
-– 5 mg/g β-tocoferolo (minimo < 1 mg/g);
-– 45 mg/g γ-tocoferolo (minimo 25 mg/g);
-– 12 mg/g δ-tocoferolo (minimo 3 mg/g);
-– 67 mg/g α-tocotrienolo (minimo 30 mg/g);
-– < 1 mg/g β-tocotrienolo (minimo < 1 mg/g);
-– 82 mg/g γ-tocotrienolo (minimo 45 mg/g);
-– 5 mg/g δ-tocotrienolo (minimo 1 mg/g).
-Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
-
-9
-
-817.022.14
-
-Derrate alimentari e oggetti d’uso
-
 Lattato di calcio
 Piruvato di calcio
 Sali di calcio dell’acido ortofosforico
@@ -661,7 +685,8 @@ Ossido di calcio
 Calcio L-pidolato
 L-treonato di calcio
 Solfato di calcio
-Alghe rosse calcaree o maerl12
+Oligosaccaridi di fosforil e calcio
+Alghe rosse calcaree o maerl15
 
 Calcio – Magnesio – Miscele
 
@@ -671,7 +696,7 @@ Polvere di corallo fossile o scleratinia
 Cromo
 
 Cloruro di cromo (III)
-Lievito arricchito di cromo13
+Lievito arricchito di cromo16
 Cromo (III) lattato triidrato
 Nitrato di cromo
 Picolinato di cromo
@@ -691,15 +716,8 @@ Difosfato ferrico o pirofosfato ferrico
 Saccarato ferrico
 Ferro elementare (carbonile + elettrolitico + riduzione con idrogeno)
 Bisglicinato ferroso
-L-pidolato ferroso
-Fosfato ferroso (II)
-Fosfato di ammonio ferroso
-Sodio ferrico EDTA
-Ferro (II) taurato
-12
-13
-
-10
+15
+16
 
 Le alghe calcificate delle specie Lithothamnium corallioides e Phymatolithon calcareum
 o miscele di tali prodotti.
@@ -707,9 +725,14 @@ In presenza di cloruro di cromo (III) come fonte di cromo nelle colture di lievi
 forma in polvere commercializzata. I livelli di cromo (VI) non superano lo 0,2 per cento
 del tenore complessivo di cromo.
 
-Integratori alimentari. O del DFI
+11
 
 817.022.14
+L-pidolato ferroso
+Fosfato ferroso (II)
+Fosfato di ammonio ferroso
+Sodio ferrico EDTA
+Ferro (II) taurato
 
 Iodio
 
@@ -759,6 +782,14 @@ Molibdeno (VI)
 
 Molibdato di ammonio
 Molibdato di potassio
+12
+
+Derrate alimentari e oggetti d’uso
+
+Integratori alimentari. O del DFI
+
+817.022.14
+
 Molibdato di sodio
 
 Potassio
@@ -766,12 +797,6 @@ Potassio
 Solfato di potassio
 Bicarbonato di potassio
 Carbonato di potassio
-11
-
-817.022.14
-
-Derrate alimentari e oggetti d’uso
-
 Cloruro di potassio
 Citrato di potassio
 Gluconato di potassio
@@ -796,7 +821,7 @@ Ossido rameico (II)
 Selenio
 
 L-selenometionina
-Lievito arricchito di selenio14
+Lievito arricchito di selenio17
 Acido selenioso
 Selenato di sodio
 Idrogenoselenito di sodio
@@ -807,31 +832,34 @@ Silicio
 Acido ortosilicico stabilizzato con colina
 Biossido di silicio
 Acido silicico (sotto forma di gel)
+Silicio organico (monometilsilanetriolo)
 
 Zinco
 
 Acetato di zinco
 L-ascorbato di zinco
 L-aspartato di zinco
+17
+
+Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte
+di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di
+selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore
+di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del
+tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano
+normalmente l’1 % del tenore complessivo di selenio estratto.
+
+13
+
+817.022.14
+
+Derrate alimentari e oggetti d’uso
+
 Bisglicinato di zinco
 Cloruro di zinco
 Citrato di zinco
 Gluconato di zinco
 Lattato di zinco
 Zinco L-lisinato
-14
-
-12
-
-Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte
-di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina
-(tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di
-altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano normalmente l’1 % del tenore complessivo di selenio estratto.
-
-Integratori alimentari. O del DFI
-
-817.022.14
-
 Zinco malato
 Zinco mono-L-metionina solfato
 Ossido di zinco
@@ -868,24 +896,19 @@ Acido linoleico coniugato (CLA)
 Acido linoleico coniugato (ALC) d’olio di cartamo
 
 Acido linoleico estratto da oli commestibili
-Astaxantina
-
-Oleoresina ricca di astaxantina estratta dal Haematococcus Pluvialis
-
 Beta-alanina
 
-Beta-alanina, n. CAS. 107-95-9, grado di purezza 98-101%; metalli pesanti 10 ppm;
+Beta-alanina, n. CAS. 107-95-9, grado di purezza 98–101%; metalli pesanti 10 ppm;
 Pb ≤ 3 ppm; As ≤ 1 ppm; Hg ≤0.1 ppm; Cd ≤ 1ppm
+14
+
+Integratori alimentari. O del DFI
+
+817.022.14
 
 Betaina
 
 Cloridrato di betaina
-
-13
-
-817.022.14
-
-Derrate alimentari e oggetti d’uso
 
 Caffeina
 Caffeina
@@ -945,15 +968,15 @@ L-carnitina
 L-cloridrato di carnitina
 L-carnitina-L-tartrato
 
-14
-
-Integratori alimentari. O del DFI
+15
 
 817.022.14
 
+Derrate alimentari e oggetti d’uso
+
 Lattasi
 
-Lattasi FCC15
+Lattasi FCC18
 
 Licopina
 
@@ -977,15 +1000,15 @@ Zeaxantina
 
 Zeaxantina da tagete
 
-15
+18
+
+16
 
 FCC = Food Chemicals Codex
 
-15
-
 817.022.14
 
-Derrate alimentari e oggetti d’uso
+Integratori alimentari. O del DFI
 
 Allegato 3
 (art. 2 cpv. 7)
@@ -1022,4 +1045,10 @@ a. Species: ibridazione DNA-DNA oppure analisi della sequenza
 dell’rRNA 16S;
 b. Ceppi: metodi di biologia molecolare internazionalmente accettati come le procedure di fingerprint PFGE o RAPD.
 
-16
+17
+
+817.022.14
+
+18
+
+Derrate alimentari e oggetti d’uso
