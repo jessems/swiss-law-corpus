@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/78787/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/78789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 115.1
 Gesetz über die wirkungsorientierte
 Verwaltungsführung (WoV-G)
-Vom 3. September 2003 (Stand 1. Oktober 2017)
+Vom 3. September 2003 (Stand 1. Mai 2018)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 73, 74, 78 und 81 Absatz 1 der Kantonsverfassung 1)
@@ -304,10 +304,10 @@ d)
 die Investitionsrechnung;
 e)
 die Globalbudgets;
-f)
-eine summarische Planbilanz;
-g)
-die Geldflussrechnung;
+f)*
+…
+g)*
+…
 h)
 die Staatsbeiträge;
 i)
@@ -634,7 +634,10 @@ Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Z
 § 43
 Spezialfinanzierungen
 1
-Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie sind zeitlich zu befristen und periodisch auf ihre Notwendigkeit zu überprüfen.
+Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie sind periodisch auf ihre Notwendigkeit zu überprüfen.*
+1bis
+Spezialfinanzierungen sind nur zulässig, wenn übergeordnetes Recht sie
+vorschreibt oder sie nicht im Eigenkapital geführt werden müssen.*
 2
 Sämtliche durch die Verwaltung der Spezialfinanzierung verursachten
 Kosten werden der Spezialfinanzierung belastet.
@@ -654,8 +657,7 @@ Eigenkapitals der Spezialfinanzierungen gemäss Buchstabe b) verzichten.
 5
 Spezialfinanzierungen können Bestandteil von Globalbudgets sein.
 6
-Der Kantonsrat bewilligt Bruttoentnahmen aus der Spezialfinanzierung
-und erteilt dafür in der Regel einen Leistungsauftrag.
+…*
 § 44
 Legate und unselbständige Stiftungen
 1
@@ -688,15 +690,15 @@ f)*
 zeigt Einzelheiten über Kapitalanlagen in einem Anlagespiegel auf;
 g)*
 enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind.
+
+12
+
+115.1
 § 46
 Bewertung des Fremdkapitals und des Finanzvermögens*
 1
 Das Fremdkapital und das Finanzvermögen werden zum Nominalwert bewertet.*
-12
-
-115.1
 2
-
 Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird zu Verkehrswerten zum Zeitpunkt des Zugangs bilanziert. Folgebewertungen erfolgen
 zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische
 Neubewertung der Finanzanlagen jährlich, der übrigen Anlagen periodisch
@@ -737,13 +739,13 @@ die Indikatoren und Standards.
 Begriff der Ausgabe
 1
 Als Ausgabe gilt die dauernde Bindung staatlicher Mittel des Finanzvermögens für die Erfüllung öffentlicher Aufgaben.
-2
-Eine Ausgabe führt in der Erfolgsrechnung zum Verzehr von Mitteln, in
-der Investitionsrechnung zur Vermehrung des Verwaltungsvermögens.
-
 13
 
 115.1
+2
+
+Eine Ausgabe führt in der Erfolgsrechnung zum Verzehr von Mitteln, in
+der Investitionsrechnung zur Vermehrung des Verwaltungsvermögens.
 § 52
 Voraussetzung für Ausgabenbewilligung
 1
@@ -1376,6 +1378,9 @@ Element
 11.05.2016
 11.05.2016
 09.05.2017
+20.12.2017
+20.12.2017
+20.12.2017
 
 01.01.2012
 01.01.2012
@@ -1393,6 +1398,9 @@ Element
 01.01.2017
 01.01.2017
 01.10.2017
+01.05.2018
+01.05.2018
+01.05.2018
 
 § 47 Abs. 1
 § 47 Abs. 2
@@ -1410,6 +1418,9 @@ Element
 § 25 Abs. 2, d)
 § 25 Abs. 2, e)
 § 62 Abs. 2bis
+§ 23 Abs. 2, f)
+§ 23 Abs. 2, g)
+§ 43 Abs. 1
 
 24
 
@@ -1460,6 +1471,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+geändert
 
 GS Fundstelle
 GS 2011, 10
@@ -1504,6 +1518,32 @@ GS 2014, 47
 GS 2016, 17
 GS 2016, 17
 GS 2017, 19
+GS 2017, 61
+GS 2017, 61
+GS 2017, 61
+
+115.1
+Beschluss
+20.12.2017
+20.12.2017
+
+Inkrafttreten
+01.05.2018
+01.05.2018
+
+Element
+§ 43 Abs. 1bis
+§ 43 Abs. 6
+
+Änderung
+eingefügt
+aufgehoben
+
+GS Fundstelle
+GS 2017, 61
+GS 2017, 61
+
+25
 
 115.1
 * Änderungstabelle - Nach Artikel
@@ -1517,6 +1557,8 @@ Element
 § 18 Abs. 2
 § 19 Abs. 1
 § 20 Abs. 1
+§ 23 Abs. 2, f)
+§ 23 Abs. 2, g)
 § 23bis
 § 23bis Abs. 3
 § 25 Abs. 2, d)
@@ -1529,6 +1571,9 @@ Element
 § 37 Abs. 1, d)
 § 37 Abs. 1, e)
 § 42bis
+§ 43 Abs. 1
+§ 43 Abs. 1bis
+§ 43 Abs. 6
 § 45 Abs. 1
 § 45 Abs. 1, a)
 § 45 Abs. 1, b)
@@ -1549,6 +1594,8 @@ Beschluss
 12.12.2012
 22.03.2011
 12.12.2012
+20.12.2017
+20.12.2017
 29.08.2007
 28.09.2014
 11.05.2016
@@ -1561,6 +1608,9 @@ Beschluss
 22.03.2011
 22.03.2011
 22.03.2011
+20.12.2017
+20.12.2017
+20.12.2017
 22.03.2011
 22.03.2011
 22.03.2011
@@ -1581,6 +1631,8 @@ Inkrafttreten
 07.05.2013
 01.01.2012
 07.05.2013
+01.05.2018
+01.05.2018
 01.01.2008
 01.01.2015
 01.01.2017
@@ -1593,6 +1645,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.05.2018
+01.05.2018
+01.05.2018
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1628,8 +1683,6 @@ Inkrafttreten
 § 59 Abs. 1, b)
 § 59 Abs. 1, c)
 § 59 Abs. 4, d)
-§ 59 Abs. 5
-§ 62 Abs. 2bis
 
 22.03.2011
 22.03.2011
@@ -1638,8 +1691,6 @@ Inkrafttreten
 22.03.2011
 22.03.2011
 22.03.2011
-22.03.2011
-09.05.2017
 
 01.01.2012
 01.01.2012
@@ -1648,8 +1699,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.10.2017
+
+26
 
 Änderung
 geändert
@@ -1661,6 +1712,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -1673,6 +1726,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1696,8 +1752,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-eingefügt
 
 GS Fundstelle
 GS 2011, 10
@@ -1709,6 +1763,8 @@ GS 2012, 83
 GS 2012, 83
 GS 2011, 10
 GS 2012, 83
+GS 2017, 61
+GS 2017, 61
 GS 2014, 47
 GS 2016, 17
 GS 2016, 17
@@ -1719,6 +1775,9 @@ GS 2011, 10
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
+GS 2017, 61
+GS 2017, 61
+GS 2017, 61
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
@@ -1740,7 +1799,26 @@ GS 2011, 10
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
+
+115.1
+Element
+§ 59 Abs. 5
+§ 62 Abs. 2bis
+
+Beschluss
+22.03.2011
+09.05.2017
+
+Inkrafttreten
+01.01.2012
+01.10.2017
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
 GS 2011, 10
 GS 2017, 19
 
-25
+27
