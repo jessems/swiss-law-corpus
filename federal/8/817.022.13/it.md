@@ -5,32 +5,32 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente i limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale (ORDOA)"
 short: "ORDOA"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-154-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-154-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.13
 Ordinanza del DFI
-concernente i residui delle sostanze farmacologicamente
-attive e degli additivi per alimenti per animali nelle derrate
-alimentari di origine animale
-(ORDOA)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+concernente i limiti massimi per i residui di sostanze
+farmacologicamente attive e di additivi per alimenti per
+animali nelle derrate alimentari di origine animale
+(ORDOA)1
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera e nonché 95 capoverso 3 dell’ordinanza
-del 16 dicembre 20161 sulle derrate alimentari e gli oggetti d’uso,
+del 16 dicembre 20162 sulle derrate alimentari e gli oggetti d’uso,
 ordina:
 
 Art. 1
 
 Oggetto e campo di applicazione
 
-1 La presente ordinanza fissa i limiti massimi per i residui delle sostanze farmacolo-
+1 La presente ordinanza fissa limiti massimi per i residui di sostanze farmacologica-
 
-gicamente attive e degli additivi per alimenti per animali presenti nelle derrate
-alimentari di origine animale.
+mente attive e di additivi per alimenti per animali presenti nelle derrate alimentari di
+origine animale.3
 2 La presente ordinanza non si applica:
 
 a.
@@ -40,7 +40,7 @@ l’accertamento dello stato immunologico;
 
 b.
 
-ai contaminanti di cui all’ordinanza del DFI del 16 dicembre 20162 sui contaminanti;
+ai contaminanti di cui all’ordinanza del DFI del 16 dicembre 20164 sui contaminanti;
 
 c.
 
@@ -59,14 +59,16 @@ farmacologicamente attiva e dei suoi prodotti derivati aventi un’importanza
 tossicologica che può essere presente in una derrata alimentare di origine
 animale;
 
-b.
-
-residui delle sostanze farmacologicamente attive: tutte le sostanze farmacologicamente attive, siano esse componenti attivi, eccipienti o prodotti della
-
 RU 2017 1049
 1
-RS 817.02
+Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1245).
 2
+RS 817.02
+3
+Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1245).
+4
 RS 817.022.15
 
 1
@@ -75,7 +77,11 @@ RS 817.022.15
 
 Derrate alimentari e oggetti d’uso
 
+b.
+
+residui delle sostanze farmacologicamente attive: tutte le sostanze farmacologicamente attive, siano esse componenti attivi, eccipienti o prodotti della
 degradazione, nonché i loro metaboliti che rimangono nelle derrate alimentari di origine animale;
+
 c.
 
 sostanze vietate: le sostanze farmacologicamente attive che non possono
@@ -99,7 +105,7 @@ alimentari di origine animale nonché la classificazione di tali sostanze sono d
 2 I limiti massimi per i residui derivanti dall’utilizzo di additivi per alimenti per
 
 animali di cui all’articolo 3 capoverso 2 lettera h e all’articolo 25 capoverso 1 lettere
-b ed e dell’ordinanza del 26 ottobre 20113 sugli alimenti per animali che si trovano
+b ed e dell’ordinanza del 26 ottobre 20115 sugli alimenti per animali che si trovano
 nelle derrate alimentari di origine animale (OsAIA) sono disciplinati nell’elenco 2
 dell’allegato.
 3 I limiti massimi per i residui di additivi per alimenti per animali provenienti da
@@ -121,7 +127,7 @@ quantità innocue per la salute e tecnicamente inevitabili.
 
 se contengono residui di sostanze che:
 
-3
+5
 
 2
 
@@ -136,11 +142,11 @@ sono vietate; oppure
 c.
 
 non sono autorizzate.
-
 RS 916.307
 
-Residui delle sostanze farmacologicamente attive e degli additivi
-per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive
+e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -183,7 +189,7 @@ Art. 7
 Disposizioni transitorie
 
 I residui delle sostanze attive che finora erano elencate nelle liste a e b dell’allegato
-2 dell’ordinanza del 18 agosto 20044 sui medicamenti veterinari e che non sono
+2 dell’ordinanza del 18 agosto 20046 sui medicamenti veterinari e che non sono
 contenute nell’elenco 1, dal 1° gennaio 2021 non potranno più essere presenti nelle
 derrate alimentari di origine animale.
 Art. 8
@@ -192,7 +198,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-4
+6
 
 RS 812.212.27
 
@@ -202,13 +208,12 @@ RS 812.212.27
 
 Derrate alimentari e oggetti d’uso
 
-Allegato
+Allegato7
 (art. 3 cpv. 1–5 e 4 cpv. 2 lett. a)
 
 1
 
-Elenco dei limiti massimi autorizzati per i residui di sostanze farmacologicamente attive nelle derrate alimentari
-di origine animale e classificazione di tali sostanze
+Elenco dei limiti massimi per i residui
 
 Sostanza farmacologicamente
 attiva
@@ -248,9 +253,13 @@ Bovini
 NON
 PERTINENTE
 
-5
+7
+8
 
 4
+
+Limite massimo Tessuto campione
+di residuo
 
 Altre norme
 
@@ -259,7 +268,7 @@ Classificazione terapeutica
 NON
 PERTINENTE
 
-LMR5 non richiesto.
+LMR8 non richiesto.
 
 NESSUNA
 
@@ -310,12 +319,11 @@ LMR non richiesto.
 
 NESSUNA
 
+Aggiornato dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1529).
 LMR = limite massimo di residuo
 
-Limite massimo Tessuto campione
-di residuo
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -615,7 +623,8 @@ umano.
 
 6
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -885,7 +894,8 @@ Apparato muscoloutilizzare in animali che producono scheletrico/ farmaci
 latte destinato al consumo umano destinati al trattamento
 delle osteopatie iniezione
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -1172,7 +1182,8 @@ consumo umano.
 LMR non richiesto.
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -1386,7 +1397,8 @@ steroidei
 
 Specie animale
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -1590,7 +1602,8 @@ tintura madre e alle sue diluizioni.
 LMR non richiesto.
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -1761,7 +1774,8 @@ Albendazolo ossido
 
 16
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -1872,20 +1886,8 @@ albendazolo e
 albendazolo 2amino solfone,
 indicata come
 albendazolo
-Somma di ossido
-di albendazolo,
-solfone di
-albendazolo e
-albendazolo 2amino solfone,
-indicata come
-albendazolo
-Somma di ossido
-di albendazolo,
-solfone di
-albendazolo e
-albendazolo 2amino solfone,
-indicata come
-albendazolo
+NON
+PERTINENTE
 
 Ovini
 
@@ -1899,18 +1901,39 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Ovini
+NON
+PERTINENTE
 
-1000 µg/kg
+LMR non richiesto
 
-Fegato
+Agenti attivi sull’apparato
+riproduttivo
 
-NESSUNA
+Alarelin
+Albendazolo ossido
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
+Albendazolo ossido
 
+18
+
+Somma di ossido
+di albendazolo,
+solfone di
+albendazolo e
+albendazolo 2amino solfone,
+indicata come
+albendazolo
+Somma di ossido
+di albendazolo,
+solfone di
+albendazolo e
+albendazolo 2amino solfone,
+indicata come
+albendazolo
+
+Tutte le specie
+da produzione
+alimentare
 Ovini
 
 500 µg/kg
@@ -1922,42 +1945,6 @@ NESSUNA
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
-
-Ampicillina
-
-Albendazolo ossido
-
-18
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Albendazolo ossido
-
-Somma di ossido
-di albendazolo,
-solfone di
-albendazolo e
-albendazolo 2amino solfone,
-indicata come
-albendazolo
-NON
-PERTINENTE
 
 Ovini
 
@@ -1971,31 +1958,22 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-NON
-PERTINENTE
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
-LMR non richiesto.
-Usato come eccipiente.
+Sostanza farmacologicamente
+attiva
 
-NESSUNA
+Residuo marcatore
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-Usato come eccipiente.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
+Specie animale
 
 Alchildimetilbetaine
 di cocco
+
+NON
+PERTINENTE
+
 Alcool benzilico
 
 NON
@@ -2022,11 +2000,12 @@ isomeri)
 Cipermetrina
 (somma degli
 isomeri)
-
-ALFA cipermetrina
-ALFA cipermetrina
-
-19
+Cipermetrina
+(somma degli
+isomeri)
+Cipermetrina
+(somma degli
+isomeri)
 
 Tutte le specie da
 produzione
@@ -2042,6 +2021,46 @@ produzione
 alimentare
 Bovini
 20 µg/kg
+Bovini
+
+ALFA cipermetrina
+ALFA cipermetrina
+ALFA cipermetrina
+ALFA cipermetrina
+
+19
+
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Usato come eccipiente.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Usato come eccipiente.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 NON
 PERTINENTE
@@ -2054,8 +2073,6 @@ NESSUNA
 Muscolo
 
 NESSUNA
-
-Bovini
 
 200 µg/kg
 
@@ -2071,6 +2088,31 @@ Fegato
 
 NESSUNA
 
+Bovini
+
+20 µg/kg
+
+Rene
+
+NESSUNA
+
+Bovini
+
+20 µg/kg
+
+Latte
+
+Per il latte devono essere
+osservate le ulteriori disposizioni
+della direttiva 98/82/CE della
+Commissione.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
@@ -2107,27 +2149,6 @@ isomeri)
 Cipermetrina
 (somma degli
 isomeri)
-
-Bovini
-
-20 µg/kg
-
-Rene
-
-NESSUNA
-
-Bovini
-
-20 µg/kg
-
-Latte
-
-Cipermetrina
-(somma degli
-isomeri)
-Cipermetrina
-(somma degli
-isomeri)
 Cipermetrina
 (somma degli
 isomeri)
@@ -2144,18 +2165,7 @@ Ovini
 
 Muscolo
 
-Per il latte devono essere
-osservate le ulteriori disposizioni
-della direttiva 98/82/CE della
-Commissione.
 NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
 
 Ovini
 
@@ -2187,23 +2197,6 @@ Ovini
 
 Latte
 
-Per il latte devono essere
-osservate le ulteriori disposizioni
-della direttiva 98/82/CE della
-Commissione.
-LMR non richiesto. Da utilizzare
-esclusivamente in vacche
-partorienti.
-LMR non richiesto.
-
-ALFA cipermetrina
-
-ALFA cipermetrina
-ALFA cipermetrina
-ALFA cipermetrina
-ALFA cipermetrina
-ALFA cipermetrina
-
 Alfacalcidolo
 
 NON
@@ -2218,33 +2211,81 @@ Alfaprostolo
 
 NON
 PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
 
 Bovini
 
 NON
 PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+Per il latte devono essere
+osservate le ulteriori disposizioni
+della direttiva 98/82/CE della
+Commissione.
+LMR non richiesto. Da utilizzare
+esclusivamente in vacche
+partorienti.
+LMR non richiesto.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+
+ALFA cipermetrina
+ALFA cipermetrina
+ALFA cipermetrina
+ALFA cipermetrina
+
+Alfaprostolo
+Alfaprostolo
+Alfaprostolo
 
 20
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
+Conigli
+Equidi
+Suini
+
 NESSUNA
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -2253,36 +2294,22 @@ Residuo marcatore
 
 Specie animale
 
-Alfaprostolo
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Conigli
-
-Alfaprostolo
-Alfaprostolo
 Allantoina
 
-Equidi
-Suini
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
+NON
+PERTINENTE
 
 Allium cepa
 
 NON
 PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 
 Aloe vera gel e l’intero
 estratto della foglia di
@@ -2296,6 +2323,16 @@ Alofuginone
 NON
 PERTINENTE
 
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+
 Alofuginone
 
 Bovini
@@ -2304,7 +2341,8 @@ Alofuginone
 
 Alofuginone
 
-Bovini
+Alofuginone
+Alofuginone
 
 21
 
@@ -2314,13 +2352,6 @@ PERTINENTE
 Limite massimo Tessuto campione
 di residuo
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
 817.022.13
 
 Altre norme
@@ -2329,24 +2360,6 @@ Classificazione terapeutica
 
 NON
 PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
 
 LMR non richiesto.
 Esclusivamente ad uso topico.
@@ -2369,8 +2382,6 @@ Esclusivamente ad uso topico.
 
 NON
 PERTINENTE
-NON
-PERTINENTE
 
 LMR non richiesto.
 
@@ -2380,10 +2391,34 @@ NESSUNA
 
 Muscolo
 
+Bovini
+
 25 µg/kg
 
 Grasso
 
+Alofuginone
+
+Bovini
+
+30 µg/kg
+
+Fegato
+
+Alofuginone
+
+Bovini
+
+30 µg/kg
+
+Rene
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
 Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
@@ -2391,6 +2426,12 @@ Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
 
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
 Agenti
 antiparassitari/Agenti attivi
 contro i protozoi
@@ -2416,26 +2457,6 @@ Altre norme
 
 Classificazione terapeutica
 
-Alofuginone
-
-Alofuginone
-
-Bovini
-
-30 µg/kg
-
-Fegato
-
-Alofuginone
-
-Alofuginone
-
-Bovini
-
-30 µg/kg
-
-Rene
-
 Altrenogest
 
 Altrenogest
@@ -2446,12 +2467,6 @@ Equidi
 
 Grasso
 
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
 Agenti attivi sull’apparato
 riproduttivo
 
@@ -2495,12 +2510,19 @@ Suini
 
 Fegato
 
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
+Amitraz
+
+Somma di amitraz Api
+e dei metaboliti che
+contengono la
+frazione 2,4-DMA,
+indicata come
+amitraz
+
+200 µg/kg
+
+Miele
+
 Esclusivamente ad uso zootecnico
 e in conformità delle disposizioni
 della direttiva 96/22/CE.
@@ -2520,6 +2542,7 @@ disposizioni della direttiva
 Esclusivamente ad uso zootecnico
 e in conformità delle disposizioni
 della direttiva 96/22/CE.
+NESSUNA
 
 22
 
@@ -2533,8 +2556,12 @@ riproduttivo
 
 Agenti attivi sull’apparato
 riproduttivo
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -2543,12 +2570,6 @@ Residuo marcatore
 
 Amitraz
 
-Somma di amitraz Api
-e dei metaboliti che
-contengono la
-frazione 2,4-DMA,
-indicata come
-amitraz
 Somma di amitraz Bovini
 e dei metaboliti che
 contengono la
@@ -2573,8 +2594,6 @@ contengono la
 frazione 2,4-DMA,
 indicata come
 amitraz
-
-Amitraz
 
 Amitraz
 
@@ -2594,16 +2613,6 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
-
-200 µg/kg
-
-Miele
-
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
 
 200 µg/kg
 
@@ -2738,7 +2747,8 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -2771,14 +2781,6 @@ contengono la
 frazione 2,4-DMA,
 indicata come
 amitraz
-Somma di amitraz Suini
-e dei metaboliti che
-contengono la
-frazione 2,4-DMA,
-indicata come
-amitraz
-
-Amitraz
 
 Amitraz
 
@@ -2839,17 +2841,6 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
 
-400 µg/kg
-
-Grasso
-
-L’LMR si riferisce a «pelle e
-grasso».
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-
 817.022.13
 
 Derrate alimentari e oggetti d’uso
@@ -2879,6 +2870,12 @@ contengono la
 frazione 2,4-DMA,
 indicata come
 amitraz
+Somma di amitraz Suini
+e dei metaboliti che
+contengono la
+frazione 2,4-DMA,
+indicata come
+amitraz
 Amossicillina
 Tutte le specie da
 produzione
@@ -2888,13 +2885,11 @@ Amitraz
 
 Amitraz
 
-Amossicillina
+Amitraz
 
 Amossicillina
 
 26
-
-Amossicillina
 
 Specie animale
 
@@ -2904,6 +2899,17 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+400 µg/kg
+
+Grasso
+
+L’LMR si riferisce a «pelle e
+grasso».
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
 
 400 µg/kg
 
@@ -2947,22 +2953,9 @@ antinfettivi/Antibiotici
 proporzioni naturali». Da non
 utilizzare in animali che producono
 uova destinate al consumo umano.
-L’LMR non si applica al pesce.
-Agenti
-Per suini e pollame l’LMR si
-antinfettivi/Antibiotici
-riferisce a «pelle e grasso in
-proporzioni naturali». Da non
-utilizzare in animali che producono
-uova destinate al consumo umano.
 
-Tutte le specie da 50 µg/kg
-produzione
-alimentare
-
-Grasso
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -2970,6 +2963,16 @@ attiva
 Residuo marcatore
 
 Specie animale
+
+Amossicillina
+
+Amossicillina
+
+Tutte le specie da 50 µg/kg
+produzione
+alimentare
+
+Grasso
 
 Amossicillina
 
@@ -2999,14 +3002,83 @@ Latte
 
 Ampicillina
 
-Ampicillina
+Somma di ossido
+di albendazolo,
+solfone di
+albendazolo e
+albendazolo 2amino solfone,
+indicata come
+albendazolo
 
 Tutte le specie da 4 µg/kg
 produzione
 alimentare
+Ovini
+1000 µg/kg
+
+27
+
+Limite massimo Tessuto campione
+di residuo
+
+Fegato
+
+Altre norme
+
+817.022.13
+
+Classificazione terapeutica
+
+Agenti
+L’LMR non si applica al pesce.
+antinfettivi/Antibiotici
+Per suini e pollame l’LMR si
+riferisce a «pelle e grasso in
+proporzioni naturali». Da non
+utilizzare in animali che producono
+uova destinate al consumo umano.
+L’LMR non si applica al pesce.
+Agenti
+Da non utilizzare in animali che
+antinfettivi/Antibiotici
+producono uova destinate al
+consumo umano.
+Agenti
+L’LMR non si applica al pesce.
+antinfettivi/Antibiotici
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+Da non utilizzare in animali che
+Agenti
+producono uova destinate al
+antinfettivi/Antibiotici
+consumo umano.
+NESSUNA
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Ampicillina
+
+Ampicillina
+
 Tutte le specie da 50 µg/kg
 produzione
 alimentare
+
+Muscolo
 
 Ampicillina
 
@@ -3038,36 +3110,45 @@ alimentare
 
 Rene
 
-27
+Ampicillina
+
+Ampicillina
+
+Latte
+
+Amprolio
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+Tutte le specie da 4 µg/kg
+produzione
+alimentare
+Pollame
+
+Angelicae radix
+aetheroleum
+
+28
+
+Tutte le specie da
+produzione
+alimentare
 
 Limite massimo Tessuto campione
 di residuo
 
-Muscolo
+NON
+PERTINENTE
+NON
+PERTINENTE
 
 Altre norme
 
-817.022.13
-
 Classificazione terapeutica
 
-L’LMR non si applica al pesce.
-Agenti
-antinfettivi/Antibiotici
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-Agenti
-L’LMR non si applica al pesce.
-antinfettivi/Antibiotici
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-Da non utilizzare in animali che
-Agenti
-producono uova destinate al
-antinfettivi/Antibiotici
-consumo umano.
 Per il pesce l’LMR del muscolo
 Agenti
 si riferisce a «muscolo e pelle in
@@ -3095,10 +3176,18 @@ Da non utilizzare in animali che
 antinfettivi/Antibiotici
 producono uova destinate al
 consumo umano.
+Da non utilizzare in animali che
+Agenti
+producono uova destinate al
+antinfettivi/Antibiotici
+consumo umano.
+LMR non richiesto. Esclusivamente NESSUNA
+ad uso orale.
+LMR non richiesto.
+NESSUNA
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -3106,47 +3195,6 @@ attiva
 Residuo marcatore
 
 Specie animale
-
-Ampicillina
-
-Ampicillina
-
-Amprolio
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Tutte le specie da 4 µg/kg
-produzione
-alimentare
-Pollame
-
-Angelicae radix
-aetheroleum
-
-Limite massimo Tessuto campione
-di residuo
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-Latte
-NON
-PERTINENTE
-NON
-PERTINENTE
 
 Anisi aetheroleum
 
@@ -3160,6 +3208,16 @@ Apocynum cannabinum
 
 NON
 PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 
 Apramicina
 
@@ -3181,24 +3239,42 @@ Bovini
 
 Grasso
 
-28
+Apramicina
+
+Apramicina
+
+Bovini
+
+10000 µg/kg Fegato
+
+Apramicina
+
+Apramicina
+
+Bovini
+
+20000 µg/kg Rene
+
+Apramicina
 
 NON
 PERTINENTE
 
+Conigli
+
+29
+
+NON
+PERTINENTE
+
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
 Altre norme
 
 Classificazione terapeutica
-
-Da non utilizzare in animali che
-Agenti
-producono uova destinate al
-antinfettivi/Antibiotici
-consumo umano.
-LMR non richiesto. Esclusivamente NESSUNA
-ad uso orale.
-LMR non richiesto.
-NESSUNA
 
 NON
 PERTINENTE
@@ -3225,6 +3301,16 @@ secondo la farmacopea omeopatica,
 a concentrazioni nei prodotti non
 superiori all’uno per cento.
 Esclusivamente ad uso orale.
+Da non utilizzare in animali che
+Agenti
+producono latte destinato al
+antinfettivi/Antibiotici
+consumo umano.
+Agenti
+Da non utilizzare in animali che
+producono latte destinato al
+antinfettivi/Antibiotici
+consumo umano.
 Agenti
 Da non utilizzare in animali che
 producono latte destinato al
@@ -3235,10 +3321,17 @@ Da non utilizzare in animali che
 producono latte destinato al
 antinfettivi/Antibiotici
 consumo umano.
+LMR non richiesto.
+Agenti
+Esclusivamente ad uso orale.
+antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+NON
+PERTINENTE
 
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -3247,35 +3340,15 @@ Residuo marcatore
 
 Specie animale
 
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Apramicina
-
-Apramicina
-
-Bovini
-
-10000 µg/kg Fegato
-
-Apramicina
-
-Apramicina
-
-Bovini
-
-20000 µg/kg Rene
-
 Apramicina
 
 NON
 PERTINENTE
+
+Ovini
+
 NON
 PERTINENTE
-
-Conigli
 
 Apramicina
 
@@ -3301,20 +3374,49 @@ PERTINENTE
 NON
 PERTINENTE
 
-Da non utilizzare in animali che
-Agenti
-producono latte destinato al
-antinfettivi/Antibiotici
-consumo umano.
-Da non utilizzare in animali che
-Agenti
-producono latte destinato al
-antinfettivi/Antibiotici
-consumo umano.
-LMR non richiesto.
-Agenti
-Esclusivamente ad uso orale.
-antinfettivi/Antibiotici
+Aqua levici
+
+Arginina
+
+NON
+PERTINENTE
+
+Arnica montana
+(arnicae flos e arnicae
+planta tota)
+Arnicae radix
+
+NON
+PERTINENTE
+
+30
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+Limite massimo Tessuto campione
+di residuo
+
+NON
+PERTINENTE
+
+Altre norme
+
+Classificazione terapeutica
+
 LMR non richiesto.
 Agenti
 Esclusivamente ad uso orale. Da
@@ -3341,39 +3443,27 @@ secondo la farmacopea omeopatica.
 LMR non richiesto.
 NESSUNA
 
-Apramicina
+NON
+PERTINENTE
 
-Aqua levici
+LMR non richiesto.
+Esclusivamente ad uso topico.
 
-Arginina
-
-29
+NESSUNA
 
 NON
 PERTINENTE
 
-Ovini
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni nei prodotti non
+superiori a una parte su dieci.
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-Classificazione terapeutica
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -3381,21 +3471,6 @@ attiva
 Residuo marcatore
 
 Specie animale
-
-Arnica montana
-(arnicae flos e arnicae
-planta tota)
-Arnicae radix
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 
 Artemisia abrotanum
 
@@ -3432,49 +3507,46 @@ Aspartato di zinco
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-30
+Assenzio estratto
 
 NON
 PERTINENTE
+
+Atropa belladonna
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+31
 
 Limite massimo Tessuto campione
 di residuo
 
 Altre norme
 
+817.022.13
+
 Classificazione terapeutica
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni nei prodotti non
-superiori a una parte su dieci.
 LMR non richiesto. Da usare
 NESSUNA
 esclusivamente nei medicinali
@@ -3506,128 +3578,6 @@ LMR non richiesto.
 
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Assenzio estratto
-
-NON
-PERTINENTE
-
-Atropa belladonna
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-Atropina
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-Avilamicina
-
-Acido dicloro iso
-everninico
-Acido dicloro iso
-everninico
-Acido dicloro iso
-everninico
-Acido dicloro iso
-everninico
-Acido dicloro iso
-everninico
-
-Tutte le specie da
-produzione
-alimentare
-Conigli
-50 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Conigli
-
-100 µg/kg
-
-Grasso
-
-NESSUNA
-
-Conigli
-
-300 µg/kg
-
-Fegato
-
-NESSUNA
-
-Conigli
-
-200 µg/kg
-
-Rene
-
-NESSUNA
-
-Pollame
-
-50 µg/kg
-
-Muscolo
-
-Pollame
-
-100 µg/kg
-
-Grasso
-
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-L’LMR si riferisce a «pelle e
-grasso in proporzioni naturali».
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-
-Avilamicina
-Avilamicina
-Avilamicina
-Avilamicina
-Avilamicina
-
-31
-
-Acido dicloro iso
-everninico
-
-Limite massimo Tessuto campione
-di residuo
-
-817.022.13
-
-Altre norme
-
-Classificazione terapeutica
-
 NON
 PERTINENTE
 
@@ -3645,24 +3595,181 @@ veterinari omeopatici preparati
 secondo la farmacopea omeopatica,
 a concentrazioni nei prodotti non
 superiori all’uno per cento.
-LMR non richiesto.
-NESSUNA
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
 
 817.022.13
 
 Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Atropina
+
+NON
+PERTINENTE
+
+Avilamicina
+
+Acido dicloro iso
+everninico
+Acido dicloro iso
+everninico
+Acido dicloro iso
+everninico
+Acido dicloro iso
+everninico
+Acido dicloro iso
+everninico
+
+Tutte le specie da
+produzione
+alimentare
+Conigli
+50 µg/kg
+Conigli
+
+Avilamicina
+Avilamicina
+Avilamicina
+Avilamicina
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Muscolo
+
+NESSUNA
+
+100 µg/kg
+
+Grasso
+
+NESSUNA
+
+Conigli
+
+300 µg/kg
+
+Fegato
+
+NESSUNA
+
+Conigli
+
+200 µg/kg
+
+Rene
+
+NESSUNA
+
+Pollame
+
+50 µg/kg
+
+Muscolo
+
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+L’LMR si riferisce a «pelle e
+grasso in proporzioni naturali».
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+
+Avilamicina
+
+Acido dicloro iso
+everninico
+
+Pollame
+
+100 µg/kg
+
+Grasso
+
+Avilamicina
+
+Acido dicloro iso
+everninico
+
+Pollame
+
+300 µg/kg
+
+Fegato
+
+Avilamicina
+
+Acido dicloro iso
+everninico
+
+Pollame
+
+200 µg/kg
+
+Rene
+
+Avilamicina
+
+Acido dicloro iso
+everninico
+
+Suini
+
+50 µg/kg
+
+Muscolo
+
+32
+
+Agenti
+antinfettivi/Antibiotici
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
 
 Sostanza farmacologicamente
 attiva
@@ -3682,53 +3789,12 @@ Avilamicina
 
 Acido dicloro iso
 everninico
-
-Pollame
-
-300 µg/kg
-
-Fegato
-
-Agenti
-antinfettivi/Antibiotici
-
-Avilamicina
-
-Acido dicloro iso
-everninico
-
-Pollame
-
-200 µg/kg
-
-Rene
-
-Avilamicina
-
-Acido dicloro iso
-everninico
-Acido dicloro iso
-everninico
 Acido dicloro iso
 everninico
 Acido dicloro iso
 everninico
 NON
 PERTINENTE
-
-Suini
-
-50 µg/kg
-
-Muscolo
-
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-NESSUNA
 
 Suini
 
@@ -3758,6 +3824,15 @@ Salmonidi
 
 NON
 PERTINENTE
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+NESSUNA
+
 NON
 PERTINENTE
 
@@ -3777,8 +3852,20 @@ Agenti attivi sul sistema
 grasso».
 nervoso/Agenti attivi sul
 sistema nervoso centrale
+L’LMR si riferisce a «pelle e
+Agenti attivi sul sistema
+grasso».
+nervoso/Agenti attivi sul
+sistema nervoso centrale
+NESSUNA
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso centrale
+NESSUNA
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso centrale
 
-Avilamicina
 Avilamicina
 Avilamicina
 Azagly-nafarelina
@@ -3791,6 +3878,15 @@ Pesci
 
 Azaperone
 
+Somma di
+azaperone e
+azaperolo
+Somma di
+azaperone e
+azaperolo
+Somma di
+azaperone e
+azaperolo
 Somma di
 azaperone e
 azaperolo
@@ -3810,25 +3906,34 @@ Suini
 
 Grasso
 
+Suini
+
+100 µg/kg
+
+Pelle
+
+Suini
+
+100 µg/kg
+
+Fegato
+
+Suini
+
+100 µg/kg
+
+Rene
+
+Azaperone
+Azaperone
+Azaperone
 Azaperone
 
-32
-
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+33
 
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -3844,44 +3949,8 @@ Altre norme
 
 Classificazione terapeutica
 
-Azaperone
-
-Suini
-
-100 µg/kg
-
-Pelle
-
-L’LMR si riferisce a «pelle e
-grasso».
-
-Suini
-
-100 µg/kg
-
-Fegato
-
-NESSUNA
-
-Suini
-
-100 µg/kg
-
-Rene
-
-NESSUNA
-
 Bachiloprim
 
-Somma di
-azaperone e
-azaperolo
-Somma di
-azaperone e
-azaperolo
-Somma di
-azaperone e
-azaperolo
 Bachiloprim
 
 Bovini
@@ -3976,47 +4045,6 @@ Rene
 
 NESSUNA
 
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso centrale
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso centrale
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso centrale
-Agenti antinfettivi/Chemioterapici
-Agenti antinfettivi/Chemioterapici
-Agenti antinfettivi/Chemioterapici
-Agenti antinfettivi/Chemioterapici
-Agenti antinfettivi/Chemioterapici
-Agenti antinfettivi/Chemioterapici
-Agenti antinfettivi/Chemioterapici
-Agenti antinfettivi/Chemioterapici
-
-Azaperone
-Azaperone
-
-33
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Bacitracina
 
 Somma di
@@ -4034,14 +4062,55 @@ Latte
 
 NESSUNA
 
+Agenti antinfettivi/Chemioterapici
+Agenti antinfettivi/Chemioterapici
+Agenti antinfettivi/Chemioterapici
+Agenti antinfettivi/Chemioterapici
+Agenti antinfettivi/Chemioterapici
+Agenti antinfettivi/Chemioterapici
+Agenti antinfettivi/Chemioterapici
+Agenti antinfettivi/Chemioterapici
 Agenti
 antinfettivi/Antibiotici
 
 NON
 PERTINENTE
 
+L’LMR non richiesto per tutti i
+tessuti eccetto il latte.
+Esclusivamente per uso
+intramammario nelle vacche in
+lattazione.
+
+Bacitracina
+
+34
+
+Bovini
+
 Agenti
 antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Bacitracina
 
 Somma di
 bacitracina A,
@@ -4068,12 +4137,10 @@ Conigli
 
 Muscolo
 
-L’LMR non richiesto per tutti i
-tessuti eccetto il latte.
-Esclusivamente per uso
-intramammario nelle vacche in
-lattazione.
 NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
 
 Conigli
 
@@ -4115,9 +4182,20 @@ LMR non richiesto. Esclusivamente ad uso topico.
 
 NESSUNA
 
-Bacitracina
+NON
+PERTINENTE
+NON
+PERTINENTE
 
-Bacitracina
+LMR non richiesto. Da utilizzare NESSUNA
+esclusivamente per inalazione.
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
 
 Bacitracina
 
@@ -4126,19 +4204,28 @@ Bacitracina
 Bacitracina
 
 Balsamum peruvianum
+Beclometasone
+dipropionato
+Bellis perennis
 
-34
+35
 
-Bovini
+NON
+PERTINENTE
+NON
+PERTINENTE
 
 Tutte le specie da
 produzione
 alimentare
+Equidi
+Tutte le specie da
+produzione
+alimentare
 
-Agenti
-antinfettivi/Antibiotici
+817.022.13
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -4146,17 +4233,6 @@ attiva
 Residuo marcatore
 
 Specie animale
-
-Beclometasone
-dipropionato
-Bellis perennis
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Equidi
 
 Benzalconio cloruro
 
@@ -4200,35 +4276,45 @@ alimentare
 
 Fegato
 
-35
+Benzilpenicillina
 
-Limite massimo Tessuto campione
-di residuo
+Benzilpenicillina
 
+Tutte le specie da 50 µg/kg
+produzione
+alimentare
+
+Rene
+
+Benzilpenicillina
+
+Benzilpenicillina
+
+Tutte le specie da 4 µg/kg
+produzione
+alimentare
 Tutte le specie da
 produzione
 alimentare
 
-NON
+Latte
+
+Benzil-p-idrossibenzoato NON
 PERTINENTE
+di sodio
+
+36
+
+Limite massimo Tessuto campione
+di residuo
+
 NON
 PERTINENTE
 
 Altre norme
 
-817.022.13
-
 Classificazione terapeutica
 
-LMR non richiesto. Da utilizzare NESSUNA
-esclusivamente per inalazione.
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
 LMR non richiesto.
 NESSUNA
 Esclusivamente usato come
@@ -4255,10 +4341,22 @@ Da non utilizzare in animali che
 antinfettivi/Antibiotici
 producono uova destinate al
 consumo umano.
+L’LMR non si applica al pesce.
+Agenti
+Da non utilizzare in animali che
+antinfettivi/Antibiotici
+producono uova destinate al
+consumo umano.
+Da non utilizzare in animali che
+Agenti
+producono uova destinate al
+antinfettivi/Antibiotici
+consumo umano.
+LMR non richiesto.
+NESSUNA
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -4267,39 +4365,6 @@ Residuo marcatore
 
 Specie animale
 
-Benzilpenicillina
-
-Benzilpenicillina
-
-Tutte le specie da 50 µg/kg
-produzione
-alimentare
-
-Rene
-
-Benzilpenicillina
-
-Benzilpenicillina
-
-Tutte le specie da 4 µg/kg
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Salmonidi
-
-Latte
-
-Benzil-p-idrossibenzoato NON
-PERTINENTE
-di sodio
 Benzoato benzilico
 
 NON
@@ -4317,6 +4382,14 @@ PERTINENTE
 NON
 PERTINENTE
 
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Salmonidi
+
 Benzocaina
 Betaina
 
@@ -4328,7 +4401,23 @@ Betaina glucuronato
 NON
 PERTINENTE
 
-36
+Betametasone
+Betametasone
+Betametasone
+Betametasone
+Betametasone
+Betametasone
+Betametasone
+
+Betametasone
+Betametasone
+Betametasone
+Betametasone
+Betametasone
+Betametasone
+Betametasone
+
+37
 
 Tutte le specie da
 produzione
@@ -4339,27 +4428,30 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
+Bovini
+Bovini
+Bovini
+Bovini
+Suini
+Suini
+Suini
 
 Limite massimo Tessuto campione
 di residuo
 
+0.75 µg/kg
+2 µg/kg
+0.75 µg/kg
+0.3 µg/kg
+0.75 µg/kg
+2 µg/kg
+0.75 µg/kg
+
+817.022.13
+
 Altre norme
 
 Classificazione terapeutica
-
-L’LMR non si applica al pesce.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-LMR non richiesto.
-
-Agenti
-antinfettivi/Antibiotici
-
-NESSUNA
 
 NON
 PERTINENTE
@@ -4403,13 +4495,33 @@ LMR non richiesto.
 
 NESSUNA
 
-NON
-PERTINENTE
+Muscolo
+Fegato
+Rene
+Latte
+Muscolo
+Fegato
+Rene
 
-Agenti
-antinfettivi/Antibiotici
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -4418,22 +4530,8 @@ Residuo marcatore
 
 Specie animale
 
-Betametasone
-Betametasone
-Betametasone
-Betametasone
-Betametasone
-Betametasone
-Betametasone
 Biotina
 
-Betametasone
-Betametasone
-Betametasone
-Betametasone
-Betametasone
-Betametasone
-Betametasone
 NON
 PERTINENTE
 
@@ -4458,25 +4556,13 @@ Borogluconato di calcio
 NON
 PERTINENTE
 
-Bromessina
+Bromelina
 
 NON
 PERTINENTE
+NON
+PERTINENTE
 
-Bovini
-0.75 µg/kg
-Bovini
-2 µg/kg
-Bovini
-0.75 µg/kg
-Bovini
-0.3 µg/kg
-Suini
-0.75 µg/kg
-Suini
-2 µg/kg
-Suini
-0.75 µg/kg
 Tutte le specie da
 produzione
 alimentare
@@ -4492,45 +4578,24 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
-Bovini
+Suini
 
-37
+Bromessina
+
+Bovini
 
 Limite massimo Tessuto campione
 di residuo
-
-817.022.13
 
 Altre norme
 
 Classificazione terapeutica
 
-Muscolo
-Fegato
-Rene
-Latte
-Muscolo
-Fegato
-Rene
 NON
 PERTINENTE
 
-NESSUNA
-NESSUNA
-NESSUNA
-NESSUNA
-NESSUNA
-NESSUNA
-NESSUNA
 LMR non richiesto.
 
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
 NESSUNA
 
 NON
@@ -4564,22 +4629,12 @@ NESSUNA
 
 NON
 PERTINENTE
+NON
+PERTINENTE
 
-LMR non richiesto. Da non
-NESSUNA
-utilizzare in animali che producono
-latte destinato al consumo umano.
+LMR non richiesto
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
+Agenti antidiarroici
 
 Bromessina
 
@@ -4593,18 +4648,40 @@ PERTINENTE
 
 Bromessina
 
+NON
+PERTINENTE
+
 Suini
+
+NON
+PERTINENTE
+
+38
+
+LMR non richiesto. Da non
+NESSUNA
+utilizzare in animali che producono
+latte destinato al consumo umano.
+LMR non richiesto. Da non
+NESSUNA
+utilizzare in animali che producono
+uova destinate al consumo umano.
+LMR non richiesto.
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Bromuro,
 sale di potassio
 
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-NON
-PERTINENTE
 NON
 PERTINENTE
 
@@ -4622,6 +4699,14 @@ NON
 PERTINENTE
 NON
 PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutti i mammiferi
+da produzione
+alimentare
+Pesce
 
 Brotizolam
 Buserelina
@@ -4641,15 +4726,19 @@ Butil-4-idrossibenzoato
 NON
 PERTINENTE
 
-38
+Butilscopolamina
+Bromuro
 
-Tutte le specie da
-produzione
-alimentare
-Tutti i mammiferi
-da produzione
-alimentare
-Pesce
+NON
+PERTINENTE
+
+Butorfanolo tartrato
+
+NON
+PERTINENTE
+
+39
+
 Bovini
 Tutte le specie da
 produzione
@@ -4663,20 +4752,23 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
+Tutte le specie da
+produzione
+alimentare
+Equidi
 
 Limite massimo Tessuto campione
 di residuo
+
+817.022.13
 
 Altre norme
 
 Classificazione terapeutica
 
-LMR non richiesto. Da non
-NESSUNA
-utilizzare in animali che producono
-uova destinate al consumo umano.
-LMR non richiesto.
-NESSUNA
+NON
+PERTINENTE
+
 LMR non richiesto.
 
 NESSUNA
@@ -4728,9 +4820,25 @@ LMR non richiesto.
 
 NESSUNA
 
+NON
+PERTINENTE
+
+LMR non richiesto.
+
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+NON
+PERTINENTE
+
+LMR non richiesto.
+NESSUNA
+Esclusivamente per via endovenosa.
+
+NESSUNA
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -4739,28 +4847,12 @@ Residuo marcatore
 
 Specie animale
 
-Butilscopolamina
-Bromuro
+Limite massimo Tessuto campione
+di residuo
 
-NON
-PERTINENTE
+Altre norme
 
-Butorfanolo tartrato
-
-NON
-PERTINENTE
-Cabergolina
-Cabergolina
-Cabergolina
-Cabergolina
-Cabergolina
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Equidi
+Classificazione terapeutica
 
 Cabergolina
 Cabergolina
@@ -4768,44 +4860,14 @@ Cabergolina
 Cabergolina
 Cabergolina
 Caffeina
-Calcio pantotenato
 
+Cabergolina
+Cabergolina
+Cabergolina
+Cabergolina
+Cabergolina
 NON
 PERTINENTE
-
-Calendula officinalis
-
-NON
-PERTINENTE
-
-Calendulae flos
-
-NON
-PERTINENTE
-
-39
-
-Bovini
-Bovini
-Bovini
-Bovini
-Bovini
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-Tutte le specie da
-produzione
-alimentare
-
-Limite massimo Tessuto campione
-di residuo
 
 0.15 µg/kg
 0.10 µg/kg
@@ -4813,21 +4875,6 @@ di residuo
 0.50 µg/kg
 0.10 µg/kg
 
-817.022.13
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
 Muscolo
 Grasso
 Fegato
@@ -4836,26 +4883,56 @@ Latte
 NON
 PERTINENTE
 
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
 LMR non richiesto.
-NESSUNA
-Esclusivamente per via endovenosa.
-NESSUNA
+
+Inibitore della prolattina
+Inibitore della prolattina
+Inibitore della prolattina
+Inibitore della prolattina
 Inibitore della prolattina
 NESSUNA
-Inibitore della prolattina
-NESSUNA
-Inibitore della prolattina
-NESSUNA
-Inibitore della prolattina
-NESSUNA
-Inibitore della prolattina
-LMR non richiesto.
-NESSUNA
+
+Calcio pantotenato
+
+NON
+PERTINENTE
 
 NON
 PERTINENTE
 
 LMR non richiesto.
+
+NESSUNA
+
+Calendula officinalis
+
+NON
+PERTINENTE
+
+Bovini
+Bovini
+Bovini
+Bovini
+Bovini
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+
+Calendulae flos
 
 NON
 PERTINENTE
@@ -4871,14 +4948,35 @@ LMR non richiesto.
 NESSUNA
 Esclusivamente ad uso topico.
 
+Camphora
+
 NON
 PERTINENTE
 
+40
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto. Da usare
 NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni nei prodotti non
+superiori all’uno per cento.
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -4887,22 +4985,7 @@ Residuo marcatore
 
 Specie animale
 
-Camphora
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-
-NON
-PERTINENTE
-
 Canfora
-
-NON
-PERTINENTE
 
 NON
 PERTINENTE
@@ -4933,6 +5016,15 @@ Canamicina
 
 Canamicina A
 
+Canamicina
+
+Canamicina A
+
+Capsici fructus acer
+
+NON
+PERTINENTE
+
 Tutte le specie da 100 µg/kg
 produzione
 alimentare tranne i
@@ -4945,28 +5037,35 @@ Tutte le specie da 2500 µg/kg
 produzione
 alimentare tranne i
 pesci
+Tutte le specie da 150 µg/kg
+produzione
+alimentare tranne i
+pesci
+Tutte le specie da
+produzione
+alimentare
 
-40
+41
 
 Limite massimo Tessuto campione
 di residuo
 
-Muscolo
+817.022.13
 
 Altre norme
 
 Classificazione terapeutica
 
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni nei prodotti non
-superiori all’uno per cento.
+NON
+PERTINENTE
+
 LMR non richiesto.
-NESSUNA
 Esclusivamente per uso esterno.
+
+NESSUNA
+
+Muscolo
+
 Per suini e pollame l’LMR si
 Agenti
 riferisce a «pelle e grasso in
@@ -4974,8 +5073,8 @@ antinfettivi/Antibiotici
 proporzioni naturali». Da non
 utilizzare in animali che producono
 uova destinate al consumo umano.
-Da non utilizzare in animali che
 Agenti
+Da non utilizzare in animali che
 producono uova destinate al
 antinfettivi/Antibiotici
 consumo umano.
@@ -4998,42 +5097,6 @@ consumo umano.
 Agenti
 antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Altre norme
-
-Classificazione terapeutica
-
-Canamicina
-
-Canamicina A
-
-Capsici fructus acer
-
-NON
-PERTINENTE
-
-Carazololo
-
-Carazololo
-
-Tutte le specie da 150 µg/kg
-produzione
-alimentare tranne i
-pesci
-Tutte le specie da
-produzione
-alimentare
-Bovini
-5 µg/kg
-
 Latte
 
 Da non utilizzare in animali che
@@ -5050,15 +5113,51 @@ LMR non richiesto.
 
 NESSUNA
 
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Carazololo
+
+Carazololo
+
+Bovini
+
+5 µg/kg
+
 Muscolo
 
 NESSUNA
+
+Carazololo
+
+Carazololo
+
+Bovini
 
 5 µg/kg
 
 Grasso
 
 NESSUNA
+
+Carazololo
+
+Carazololo
 
 Bovini
 
@@ -5067,6 +5166,8 @@ Bovini
 Fegato
 
 NESSUNA
+
+Carazololo
 
 Carazololo
 
@@ -5115,65 +5216,6 @@ Grasso
 L’LMR si riferisce a «pelle e
 grasso».
 
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
-
-Carazololo
-
-Carazololo
-
-Bovini
-
-Carazololo
-
-Carazololo
-
-Carazololo
-
-41
-
-Limite massimo Tessuto campione
-di residuo
-
-817.022.13
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Carazololo
 
 Carazololo
@@ -5198,6 +5240,55 @@ Suini
 Fegato
 
 NESSUNA
+
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
+
+42
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 Carazololo
 
@@ -5265,13 +5356,13 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
 Agenti attivi sul sistema
 nervoso/Agenti attivi sul
 sistema nervoso autonomo
@@ -5279,48 +5370,6 @@ NESSUNA
 
 Carbonato di manganese NON
 PERTINENTE
-
-42
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
 Carbonato di rame
 
 NON
@@ -5331,6 +5380,64 @@ Cardamono estratto
 NON
 PERTINENTE
 
+43
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+Tubo digerente e
+metabolismo/integratori
+minerali
+NESSUNA
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
 Cardiospermum
 halicacabum
 
@@ -5340,12 +5447,9 @@ PERTINENTE
 Tutte le specie da
 produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
+
+NON
+PERTINENTE
 
 Carlinae radix
 
@@ -5379,6 +5483,11 @@ carprofene e
 glucoronide di
 carprofene
 coniugato
+Somma di
+carprofene e
+glucoronide di
+carprofene
+coniugato
 
 Tutte le specie da
 produzione
@@ -5400,7 +5509,22 @@ steroidei
 
 Bovini
 
+1000 µg/kg
+
 Grasso
+
+NESSUNA
+
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+
+Bovini
+
+1000 µg/kg
+
+Fegato
 
 NESSUNA
 
@@ -5411,36 +5535,16 @@ steroidei
 
 Carprofene
 
-43
+Carprofene
+
+44
 
 Limite massimo Tessuto campione
 di residuo
 
-817.022.13
-
-1000 µg/kg
-
 Altre norme
 
 Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-Tubo digerente e
-metabolismo/integratori
-minerali
-NESSUNA
-
-NON
-PERTINENTE
 
 LMR non richiesto. Da usare
 NESSUNA
@@ -5453,9 +5557,10 @@ LMR non richiesto.
 NESSUNA
 Esclusivamente ad uso topico.
 
-817.022.13
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
-Derrate alimentari e oggetti d’uso
+817.022.13
 
 Sostanza farmacologicamente
 attiva
@@ -5478,26 +5583,8 @@ carprofene e
 glucoronide di
 carprofene
 coniugato
-Somma di
-carprofene e
-glucoronide di
-carprofene
-coniugato
 NON
 PERTINENTE
-
-Bovini
-
-1000 µg/kg
-
-Fegato
-
-NESSUNA
-
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
 
 Bovini
 
@@ -5532,6 +5619,11 @@ carprofene e
 glucoronide di
 carprofene
 coniugato
+Somma di
+carprofene e
+glucoronide di
+carprofene
+coniugato
 
 Equidi
 
@@ -5576,48 +5668,6 @@ antinfiammatori/Agenti
 antinfiammatori non
 steroidei
 
-Carprofene
-
-Carprofene
-
-Carprofene
-
-Carprofene
-
-Carprofene
-
-44
-
-Bovini
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Carprofene
-
-Somma di
-carprofene e
-glucoronide di
-carprofene
-coniugato
-NON
-PERTINENTE
-
 Equidi
 
 1000 µg/kg
@@ -5631,6 +5681,36 @@ antinfiammatori/Agenti
 antinfiammatori non
 steroidei
 
+Carprofene
+
+Carprofene
+
+Carprofene
+
+Carprofene
+
+Carprofene
+
+45
+
+Bovini
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Carvi aetheroleum
+
+NON
+PERTINENTE
+
 Tutte le specie da
 produzione
 alimentare
@@ -5639,6 +5719,16 @@ produzione
 alimentare
 Bovini
 125 µg/kg
+
+Caryophylli aetheroleum NON
+PERTINENTE
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 NON
 PERTINENTE
@@ -5679,10 +5769,6 @@ antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-Carvi aetheroleum
-
-Caryophylli aetheroleum NON
-PERTINENTE
 Cefacetrile
 
 Cefacetrile
@@ -5767,11 +5853,10 @@ Esclusivamente per uso
 intramammario e trattamento
 oftalmologico.
 
-45
+46
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -5825,13 +5910,15 @@ Cefazolina
 
 Caprini
 
-46
+47
 
 Limite massimo Tessuto campione
 di residuo
 
 NON
 PERTINENTE
+
+817.022.13
 
 Altre norme
 
@@ -5911,7 +5998,9 @@ antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -6019,7 +6108,7 @@ Muscolo
 
 NESSUNA
 
-47
+48
 
 Limite massimo Tessuto campione
 di residuo
@@ -6032,8 +6121,6 @@ PERTINENTE
 Latte
 NON
 PERTINENTE
-
-817.022.13
 
 Altre norme
 
@@ -6069,9 +6156,10 @@ antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-817.022.13
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
-Derrate alimentari e oggetti d’uso
+817.022.13
 
 Sostanza farmacologicamente
 attiva
@@ -6214,7 +6302,7 @@ antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-48
+49
 
 NON
 PERTINENTE
@@ -6222,7 +6310,9 @@ PERTINENTE
 Agenti
 antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -6272,12 +6362,10 @@ Ceftiofur
 
 Ceftiofur
 
-49
+50
 
 Limite massimo Tessuto campione
 di residuo
-
-817.022.13
 
 Altre norme
 
@@ -6325,9 +6413,8 @@ NESSUNA
 Agenti
 antinfettivi/Antibiotici
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -6389,7 +6476,7 @@ Chrysanthemi
 cinerariifolii flos
 Cialotrina
 
-50
+51
 
 Limite massimo Tessuto campione
 di residuo
@@ -6399,12 +6486,14 @@ produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
+produzione
 alimentare
 Cialotrina (somma Bovini
 500 µg/kg
 degli isomeri)
+
+817.022.13
 
 Altre norme
 
@@ -6469,7 +6558,9 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -6612,15 +6703,12 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
 
-51
+52
 
 Specie animale
 
-817.022.13
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -6734,7 +6822,7 @@ Tutte le specie da
 produzione
 alimentare
 
-52
+53
 
 NON
 PERTINENTE
@@ -6744,12 +6832,7 @@ PERTINENTE
 
 Specie animale
 
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
+817.022.13
 
 NESSUNA
 
@@ -6767,7 +6850,16 @@ LMR non richiesto.
 
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -6775,6 +6867,10 @@ attiva
 Residuo marcatore
 
 Specie animale
+
+Altre norme
+
+Classificazione terapeutica
 
 Cinnamomi ceylanici
 cortex, estratti
@@ -6789,6 +6885,13 @@ Tutte le specie da
 produzione
 alimentare
 
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
 Cipermetrina
 (somma degli
 isomeri)
@@ -6800,24 +6903,6 @@ Salmonidi
 
 50 µg/kg
 
-Tutti i ruminanti
-
-Cipermetrina
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
 NESSUNA
 
 20 µg/kg
@@ -6826,6 +6911,8 @@ Muscolo e pelle
 in proporzioni
 naturali
 Muscolo
+
+Tutti i ruminanti
 
 Cipermetrina
 
@@ -6875,9 +6962,12 @@ Tutti i ruminanti
 
 Latte
 
-53
+Cipermetrina
 
-817.022.13
+54
+
+Limite massimo Tessuto campione
+di residuo
 
 Agenti
 antiparassitari/Agenti attivi
@@ -6907,15 +6997,16 @@ direttiva 98/82/CE della
 contro gli ectoparassiti
 Commissione.
 Per il latte devono essere osservate Agenti
-le ulteriori disposizioni della
 antiparassitari/Agenti attivi
-direttiva 98/82/CE della
+le ulteriori disposizioni della
 contro gli ectoparassiti
+direttiva 98/82/CE della
 Commissione.
 
-817.022.13
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
-Derrate alimentari e oggetti d’uso
+817.022.13
 
 Sostanza farmacologicamente
 attiva
@@ -7065,12 +7156,14 @@ Citrato di magnesio
 NON
 PERTINENTE
 
-54
+55
 
 NON
 PERTINENTE
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -7163,9 +7256,6 @@ sistema nervoso autonomo
 Agenti attivi sul sistema
 nervoso/Agenti attivi sul
 sistema nervoso autonomo
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso autonomo
 
 Bovini
 
@@ -7221,25 +7311,12 @@ Muscolo
 
 NESSUNA
 
-Clenbuterolo cloridrato
+56
 
-Clenbuterolo
-
-Equidi
-
-0.5 µg/kg
-
-Fegato
-
-NESSUNA
-
-55
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -7254,6 +7331,18 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Clenbuterolo cloridrato
+
+Clenbuterolo
+
+Equidi
+
+0.5 µg/kg
+
+Fegato
+
+NESSUNA
 
 Clenbuterolo cloridrato
 
@@ -7295,6 +7384,9 @@ PERTINENTE
 
 LMR non richiesto.
 
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso autonomo
 Agenti attivi sul sistema
 nervoso/Agenti attivi sul
 sistema nervoso autonomo
@@ -7373,23 +7465,9 @@ Latte
 
 Per esclusivo uso zootecnico.
 
-Clorocresolo
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
 Clorito di sodio
 
-56
+57
 
 Agenti attivi sull’apparato
 riproduttivo
@@ -7397,9 +7475,10 @@ Agenti attivi sull’apparato
 riproduttivo
 Agenti attivi sull’apparato
 riproduttivo
-NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -7407,6 +7486,11 @@ attiva
 Residuo marcatore
 
 Specie animale
+
+Clorocresolo
+
+NON
+PERTINENTE
 
 Cloroesidina
 
@@ -7418,6 +7502,9 @@ Cloroformio
 NON
 PERTINENTE
 
+Tutte le specie da
+produzione
+alimentare
 Tutte le specie da
 produzione
 alimentare
@@ -7469,30 +7556,24 @@ Clortetraciciclina
 
 Somma della sua Tutte le specie da 100 µg/kg
 molecola originaria produzione
-alimentare
 e del 4-epimero
-Somma della sua Tutte le specie da 300 µg/kg
-molecola originaria produzione
 alimentare
-e del 4-epimero
-Somma della sua Tutte le specie da 600 µg/kg
-molecola originaria produzione
-alimentare
-e del 4-epimero
 
-Clortetraciciclina
-Clortetraciciclina
-
-57
+58
 
 Limite massimo Tessuto campione
 di residuo
 
-817.022.13
-
 Altre norme
 
 Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 NON
 PERTINENTE
@@ -7527,25 +7608,14 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 Per il pesce l’LMR del muscolo si Agenti
+antinfettivi/Antibiotici
 riferisce a «muscolo e pelle in
-antinfettivi/Antibiotici
 proporzioni naturali».
-L’LMR non si applica al pesce.
-Agenti
-antinfettivi/Antibiotici
 
 Muscolo
-Fegato
-Rene
 
-L’LMR non si applica al pesce.
-
-Agenti
-antinfettivi/Antibiotici
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -7554,62 +7624,62 @@ Residuo marcatore
 
 Clortetraciciclina
 
-Somma della sua Tutte le specie da 100 µg/kg
+Somma della sua Tutte le specie da
+molecola originaria produzione
+e del 4-epimero
+alimentare
+Somma della sua Tutte le specie da
 molecola originaria produzione
 alimentare
 e del 4-epimero
-Somma della sua Tutte le specie da 200 µg/kg
+Somma della sua Tutte le specie da
+molecola originaria produzione
+alimentare
+e del 4-epimero
+Somma della sua Tutte le specie da
 molecola originaria produzione
 alimentare
 e del 4-epimero
 NON
 Tutte le specie da
-produzione
 PERTINENTE
+produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
+produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
+produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
+produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
-alimentare
-NON
-Tutte le specie da
 produzione
-PERTINENTE
-alimentare
-NON
-Tutte le specie da
-produzione
-PERTINENTE
 alimentare
 
+Clortetraciciclina
+Clortetraciciclina
 Clortetraciciclina
 Cloruro di ammonio
 Cloruro di calcio
 Cloruro di magnesio
 Cloruro di manganese
 Cloruro di rame
-Cloruro di sodio
-Cloruro di zinco
 
-58
+59
 
 Specie animale
+
+817.022.13
 
 Limite massimo Tessuto campione
 di residuo
@@ -7618,12 +7688,34 @@ Altre norme
 
 Classificazione terapeutica
 
+300 µg/kg
+
+Fegato
+
+L’LMR non si applica al pesce.
+
+Agenti
+antinfettivi/Antibiotici
+
+600 µg/kg
+
+Rene
+
+L’LMR non si applica al pesce.
+
+Agenti
+antinfettivi/Antibiotici
+
+100 µg/kg
+
 Latte
 
 NESSUNA
 
 Agenti
 antinfettivi/Antibiotici
+
+200 µg/kg
 
 Uova
 
@@ -7668,23 +7760,9 @@ LMR non richiesto.
 
 NESSUNA
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -7693,40 +7771,56 @@ Residuo marcatore
 
 Specie animale
 
-Limite massimo Tessuto campione
-di residuo
-
 Altre norme
 
 Classificazione terapeutica
 
-Closantel
+Cloruro di sodio
+
+NON
+PERTINENTE
+
+Cloruro di zinco
+
+NON
+PERTINENTE
 
 Closantel
 
+Closantel
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 Bovini
-
 1000 µg/kg
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 Muscolo
 
 NESSUNA
-
-Closantel
-
-Closantel
-
-Bovini
 
 3000 µg/kg
 
 Grasso
 
 NESSUNA
-
-Closantel
-
-Closantel
 
 Bovini
 
@@ -7735,8 +7829,6 @@ Bovini
 Fegato
 
 NESSUNA
-
-Closantel
 
 Closantel
 
@@ -7784,6 +7876,64 @@ Grasso
 
 NESSUNA
 
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Closantel
+
+Closantel
+
+Bovini
+
+Closantel
+
+Closantel
+
+Closantel
+
+60
+
+Limite massimo Tessuto campione
+di residuo
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
 Closantel
 
 Closantel
@@ -7808,54 +7958,6 @@ Rene
 
 NESSUNA
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-59
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Closantel
 
 Closantel
@@ -7878,6 +7980,12 @@ alimentare
 
 Muscolo
 
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
@@ -7914,24 +8022,6 @@ alimentare
 
 Rene
 
-Clossacillina
-
-Clossacillina
-
-Latte
-
-Colina
-
-NON
-PERTINENTE
-
-Tutte le specie da 30 µg/kg
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
 Per il pesce l’LMR del muscolo
 si riferisce a «muscolo e pelle in
 proporzioni naturali». Da non
@@ -7945,32 +8035,24 @@ riferisce a «pelle e grasso in
 proporzioni naturali». Da non
 utilizzare in animali che producono
 uova destinate al consumo umano.
-Agenti
-L’LMR non si applica al pesce.
-antinfettivi/Antibiotici
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
 L’LMR non si applica al pesce.
 Agenti
 Da non utilizzare in animali che
 antinfettivi/Antibiotici
 producono uova destinate al
 consumo umano.
-Da non utilizzare in animali che
+L’LMR non si applica al pesce.
 Agenti
-producono uova destinate al
+Da non utilizzare in animali che
 antinfettivi/Antibiotici
+producono uova destinate al
 consumo umano.
-LMR non richiesto.
-NESSUNA
 
-60
+61
 
-NON
-PERTINENTE
+817.022.13
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -7979,83 +8061,96 @@ Residuo marcatore
 
 Specie animale
 
-Colistina
+Clossacillina
 
-Colistina
+Clossacillina
 
-Muscolo
-
-Colistina
-
-Colistina
-
-Tutte le specie da 150 µg/kg
-produzione
-alimentare
-Tutte le specie da 150 µg/kg
-produzione
-alimentare
-
-Colistina
-
-Colistina
-
-150 µg/kg
-
-Colistina
-
-Colistina
-
-Colistina
-
-Colistina
-
-Colistina
-
-Colistina
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-Composti organici dello NON
-PERTINENTE
-iodio - Iodoformio
-Condurango cortex,
-estratti standardizzati e
-relativi preparati
-
-61
+Colina
 
 NON
 PERTINENTE
 
+Colistina
+
+Colistina
+
+Colistina
+
+Colistina
+
+Tutte le specie da 30 µg/kg
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da 150 µg/kg
+produzione
+alimentare
+Tutte le specie da 150 µg/kg
+produzione
+alimentare
+
+Colistina
+
+Colistina
+
+Colistina
+
+Colistina
+
+Colistina
+
+Colistina
+
+Colistina
+
+Colistina
+
+Composti organici dello NON
+PERTINENTE
+iodio - Iodoformio
+
+62
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
 Limite massimo Tessuto campione
 di residuo
 
-817.022.13
+Latte
+NON
+PERTINENTE
+Muscolo
 
 Altre norme
 
 Classificazione terapeutica
 
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+LMR non richiesto.
+
 Agenti
 antinfettivi/Antibiotici
+NESSUNA
+
+150 µg/kg
 
 Fegato
 
@@ -8102,23 +8197,17 @@ LMR non richiesto.
 
 NESSUNA
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
 Grasso
 
 Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -8127,6 +8216,9 @@ Residuo marcatore
 
 Specie animale
 
+Condurango cortex,
+estratti standardizzati e
+relativi preparati
 Convallaria majalis
 
 NON
@@ -8135,9 +8227,9 @@ PERTINENTE
 Tutte le specie da
 produzione
 alimentare
-
-NON
-PERTINENTE
+Tutte le specie da
+produzione
+alimentare
 
 Coriandri aetheroleum
 
@@ -8185,33 +8277,29 @@ alimentare
 Api
 100 µg/kg
 
-Miele
-
-NESSUNA
-
-Cupressi aetheroleum
+63
 
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
 
 NON
 PERTINENTE
 
 LMR non richiesto.
-Esclusivamente ad uso topico.
 
-62
+NESSUNA
 
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
+NON
+PERTINENTE
 
 LMR non richiesto. Da usare
 NESSUNA
@@ -8228,8 +8316,6 @@ PERTINENTE
 
 LMR non richiesto.
 
-NESSUNA
-
 NON
 PERTINENTE
 
@@ -8242,213 +8328,16 @@ a concentrazioni corrispondenti alla
 tintura madre e alle sue diluizioni.
 LMR non richiesto.
 NESSUNA
+
+Miele
+
+NESSUNA
+
+NESSUNA
+
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Danoflossacina
-
-Danoflossacina
-
-Bovini
-
-200 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Bovini
-
-100 µg/kg
-
-Grasso
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Bovini
-
-400 µg/kg
-
-Fegato
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Bovini
-
-400 µg/kg
-
-Rene
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Bovini
-
-30 µg/kg
-
-Latte
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Caprini
-
-200 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Caprini
-
-100 µg/kg
-
-Grasso
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Caprini
-
-400 µg/kg
-
-Fegato
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Caprini
-
-400 µg/kg
-
-Rene
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Caprini
-
-30 µg/kg
-
-Latte
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Ovini
-
-200 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Ovini
-
-100 µg/kg
-
-Grasso
-
-NESSUNA
-
-Danoflossacina
-
-Danoflossacina
-
-Ovini
-
-400 µg/kg
-
-Fegato
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-
-63
 
 817.022.13
 
@@ -8461,12 +8350,227 @@ Residuo marcatore
 
 Specie animale
 
+Altre norme
+
+Classificazione terapeutica
+
+Cupressi aetheroleum
+
+NON
+PERTINENTE
+
+Danoflossacina
+
+Danoflossacina
+
+Tutte le specie da
+produzione
+alimentare
+Bovini
+200 µg/kg
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso topico.
+
+NESSUNA
+
+Muscolo
+
+NESSUNA
+
+100 µg/kg
+
+Grasso
+
+NESSUNA
+
+Bovini
+
+400 µg/kg
+
+Fegato
+
+NESSUNA
+
+Danoflossacina
+
+Bovini
+
+400 µg/kg
+
+Rene
+
+NESSUNA
+
+Danoflossacina
+
+Danoflossacina
+
+Bovini
+
+30 µg/kg
+
+Latte
+
+NESSUNA
+
+Danoflossacina
+
+Danoflossacina
+
+Caprini
+
+200 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Danoflossacina
+
+Danoflossacina
+
+Caprini
+
+100 µg/kg
+
+Grasso
+
+NESSUNA
+
+Danoflossacina
+
+Danoflossacina
+
+Caprini
+
+400 µg/kg
+
+Fegato
+
+NESSUNA
+
+Danoflossacina
+
+Danoflossacina
+
+Caprini
+
+400 µg/kg
+
+Rene
+
+NESSUNA
+
+Danoflossacina
+
+Danoflossacina
+
+Caprini
+
+30 µg/kg
+
+Latte
+
+NESSUNA
+
+Danoflossacina
+
+Danoflossacina
+
+Ovini
+
+200 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+
+Danoflossacina
+
+Danoflossacina
+
+Bovini
+
+Danoflossacina
+
+Danoflossacina
+
+Danoflossacina
+
+64
+
+Limite massimo Tessuto campione
+di residuo
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
 Limite massimo Tessuto campione
 di residuo
 
 Altre norme
 
 Classificazione terapeutica
+
+Danoflossacina
+
+Danoflossacina
+
+Ovini
+
+100 µg/kg
+
+Grasso
+
+NESSUNA
+
+Danoflossacina
+
+Danoflossacina
+
+Ovini
+
+400 µg/kg
+
+Fegato
+
+NESSUNA
 
 Danoflossacina
 
@@ -8536,22 +8640,14 @@ Danoflossacina
 
 Danoflossacina
 
+Tutte le altre
+specie da
+produzione
+alimentare
+
 100 µg/kg
 
 Muscolo
-
-Danoflossacina
-
-Danoflossacina
-
-Tutte le altre
-specie da
-produzione
-alimentare
-Tutte le altre
-specie da
-produzione
-alimentare
 
 Da non utilizzare in animali che
 producono uova destinate al
@@ -8577,17 +8673,12 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
 
-50 µg/kg
-
-Grasso
-
-64
-
-L’LMR non si applica al pesce.
-Per i suini l’LMR del grasso si
-riferisce a «pelle e grasso in
-proporzioni naturali».
+65
 
 Agenti
 antinfettivi/Antibiotici
@@ -8598,12 +8689,10 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
 
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -8623,14 +8712,26 @@ Danoflossacina
 
 Danoflossacina
 
+50 µg/kg
+
+Grasso
+
+Danoflossacina
+
 200 µg/kg
 
 Fegato
 
 L’LMR non si applica al pesce.
+Per i suini l’LMR del grasso si
+riferisce a «pelle e grasso in
+proporzioni naturali».
+L’LMR non si applica al pesce.
 
 Agenti
 antinfettivi/Antibiotici
+
+Danoflossacina
 
 Danoflossacina
 
@@ -8650,6 +8751,10 @@ Decochinato
 NON
 PERTINENTE
 
+Tutte le altre
+specie da
+produzione
+alimentare
 Tutte le altre
 specie da
 produzione
@@ -8680,6 +8785,18 @@ Pesce
 
 10 µg/kg
 
+LMR non richiesto.
+Esclusivamente ad uso orale. Da
+non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+LMR non richiesto.
+Esclusivamente ad uso orale. Da
+non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+NESSUNA
+
 Deltametrina
 
 Deltametrina
@@ -8688,40 +8805,20 @@ Tutti i ruminanti
 
 10 µg/kg
 
+66
+
+NON
+PERTINENTE
+
 Muscolo e pelle
 in proporzioni
 naturali
 Muscolo
 
-LMR non richiesto.
-Esclusivamente ad uso orale. Da
-non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-LMR non richiesto.
-Esclusivamente ad uso orale. Da
-non utilizzare in animali che
-producono latte destinato al
-consumo umano.
 NESSUNA
 
-Deltametrina
-
-Deltametrina
-
-Tutti i ruminanti
-
-50 µg/kg
-
-Grasso
-
-65
-
-NON
-PERTINENTE
-
-NESSUNA
-NESSUNA
+Agenti
+antinfettivi/Antibiotici
 
 NESSUNA
 
@@ -8731,13 +8828,11 @@ contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
-
-Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -8752,6 +8847,18 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Deltametrina
+
+Deltametrina
+
+Tutti i ruminanti
+
+50 µg/kg
+
+Grasso
+
+NESSUNA
 
 Deltametrina
 
@@ -8826,6 +8933,9 @@ contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
 NESSUNA
 
 Derquantel
@@ -8858,21 +8968,6 @@ Ovini
 
 Rene
 
-Desametasone
-Desametasone
-
-Desametasone
-Desametasone
-
-Bovini
-Bovini
-
-0.75 µg/kg
-2 µg/kg
-
-Muscolo
-Fegato
-
 Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
@@ -8885,8 +8980,6 @@ consumo umano.
 Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
-NESSUNA
-NESSUNA
 
 Agenti
 antiparassitari/Agenti attivi
@@ -8900,18 +8993,16 @@ contro gli endoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
 
 Denaverina cloridrato
 
-66
+67
 
 Bovini
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -8927,6 +9018,8 @@ Altre norme
 
 Classificazione terapeutica
 
+Desametasone
+Desametasone
 Desametasone
 Desametasone
 Desametasone
@@ -8953,6 +9046,8 @@ Desametasone
 Desametasone
 Desametasone
 Desametasone
+Desametasone
+Desametasone
 NON
 PERTINENTE
 NON
@@ -8962,6 +9057,8 @@ PERTINENTE
 NON
 PERTINENTE
 
+Bovini
+Bovini
 Bovini
 Bovini
 Caprini
@@ -8977,6 +9074,8 @@ Suini
 Equidi
 
 0.75 µg/kg
+2 µg/kg
+0.75 µg/kg
 0.3 µg/kg
 0.75 µg/kg
 2 µg/kg
@@ -8989,27 +9088,8 @@ Equidi
 2 µg/kg
 0.75 µg/kg
 
-Rene
-Latte
-Muscolo
-Fegato
-Rene
-Latte
-Muscolo
-Fegato
-Rene
-Muscolo
-Fegato
-Rene
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
+NESSUNA
+NESSUNA
 NESSUNA
 NESSUNA
 NESSUNA
@@ -9024,6 +9104,8 @@ NESSUNA
 NESSUNA
 LMR non richiesto.
 
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
 Corticoidi/Glucocorticoidi
 Corticoidi/Glucocorticoidi
 Corticoidi/Glucocorticoidi
@@ -9042,13 +9124,6 @@ LMR non richiesto.
 Unicamente ad uso terapeutico.
 LMR non richiesto.
 Unicamente ad uso terapeutico.
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
 LMR non richiesto.
 
 NESSUNA
@@ -9057,24 +9132,193 @@ Detomidina
 Detomidina
 Despantenolo
 
-D-fenilalanina 6 -ormone NON
-PERTINENTE
-rilasciante l’ormone
-luteinizzante
-
-67
+68
 
 Bovini
 Equidi
 Tutte le specie da
 produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
+
+Muscolo
+Fegato
+Rene
+Latte
+Muscolo
+Fegato
+Rene
+Latte
+Muscolo
+Fegato
+Rene
+Muscolo
+Fegato
+Rene
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
 
 NESSUNA
 NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
+
+D-fenilalanina 6 -ormone NON
+rilasciante l’ormone
+PERTINENTE
+luteinizzante
+Diazinone
+Diazinone
+
+Tutte le specie da
+produzione
+alimentare
+Bovini
+20 µg/kg
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Muscolo
+
+NESSUNA
+
+Diazinone
+
+Diazinone
+
+Bovini
+
+700 µg/kg
+
+Grasso
+
+NESSUNA
+
+Diazinone
+
+Diazinone
+
+Bovini
+
+20 µg/kg
+
+Fegato
+
+NESSUNA
+
+Diazinone
+
+Diazinone
+
+Bovini
+
+20 µg/kg
+
+Rene
+
+NESSUNA
+
+Diazinone
+
+Diazinone
+
+Bovini
+
+20 µg/kg
+
+Latte
+
+NESSUNA
+
+Diazinone
+
+Diazinone
+
+Caprini
+
+20 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Diazinone
+
+Diazinone
+
+Caprini
+
+700 µg/kg
+
+Grasso
+
+NESSUNA
+
+Diazinone
+
+Diazinone
+
+Caprini
+
+20 µg/kg
+
+Fegato
+
+NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+
+69
 
 817.022.13
 
@@ -9098,102 +9342,6 @@ Diazinone
 
 Diazinone
 
-Bovini
-
-20 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Diazinone
-
-Diazinone
-
-Bovini
-
-700 µg/kg
-
-Grasso
-
-NESSUNA
-
-Diazinone
-
-Diazinone
-
-Bovini
-
-20 µg/kg
-
-Fegato
-
-NESSUNA
-
-Diazinone
-
-Diazinone
-
-Bovini
-
-20 µg/kg
-
-Rene
-
-NESSUNA
-
-Diazinone
-
-Diazinone
-
-Bovini
-
-20 µg/kg
-
-Latte
-
-NESSUNA
-
-Diazinone
-
-Diazinone
-
-Caprini
-
-20 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Diazinone
-
-Diazinone
-
-Caprini
-
-700 µg/kg
-
-Grasso
-
-NESSUNA
-
-Diazinone
-
-Diazinone
-
-Caprini
-
-20 µg/kg
-
-Fegato
-
-NESSUNA
-
-Diazinone
-
-Diazinone
-
 Caprini
 
 20 µg/kg
@@ -9201,54 +9349,6 @@ Caprini
 Rene
 
 NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-
-68
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 Diazinone
 
@@ -9347,18 +9447,6 @@ Grasso
 L’LMR si riferisce a «pelle e
 grasso in proporzioni naturali».
 
-Diazinone
-
-Diazinone
-
-Suini
-
-20 µg/kg
-
-Fegato
-
-NESSUNA
-
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
@@ -9387,11 +9475,12 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
 
-69
+70
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
-
-Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -9406,6 +9495,18 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Diazinone
+
+Diazinone
+
+Suini
+
+20 µg/kg
+
+Fegato
+
+NESSUNA
 
 Diazinone
 
@@ -9475,8 +9576,8 @@ Ovini
 Somma di
 diciclanile e 2, 4, 6triamminopirimidin
 -5-carbonitrile
-Ovini
 Somma di
+Ovini
 diciclanile e 2, 4, 6triamminopirimidin
 -5-carbonitrile
 Somma di
@@ -9486,6 +9587,9 @@ diciclanile e 2, 4, 6triamminopirimidin
 Diclazuril
 Conigli
 
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
@@ -9503,47 +9607,32 @@ Diclazuril
 
 Diclazuril
 
-Conigli
-
 300 µg/kg
 
 Grasso
 
 NESSUNA
 
-Diclazuril
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
 
-Diclazuril
+Diciclanile
+
+Diciclanile
+
+Diciclanile
+
+71
 
 Conigli
 
-2500 µg/kg
-
-Fegato
-
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-
-Diciclanile
-
-Diciclanile
-
-Diciclanile
-
-70
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -9558,6 +9647,18 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Diclazuril
+
+Diclazuril
+
+Conigli
+
+2500 µg/kg
+
+Fegato
+
+NESSUNA
 
 Diclazuril
 
@@ -9613,17 +9714,13 @@ Rene
 
 Diclazuril
 
+NON
+PERTINENTE
+NON
+PERTINENTE
+Diclofenac
+
 Suini
-
-Diclofenac
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-Diclofenac
-
-Bovini
 
 5 µg/kg
 
@@ -9662,24 +9759,17 @@ contro i protozoi
 Agenti
 antiparassitari/Agenti attivi
 contro i protozoi
-
-Diclofenac
-
-Diclofenac
-
-Bovini
-
-1 µg/kg
-
-Grasso
-
-NESSUNA
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
 
 Diclazuril
+Diclofenac
 
-71
+72
 
 Tutti i ruminanti
+Bovini
 
 Agenti
 antiparassitari/Agenti attivi
@@ -9693,14 +9783,11 @@ Agenti
 antinfiammatori/Agenti
 antinfiammatori non
 steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
-
-Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -9715,6 +9802,18 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Diclofenac
+
+Diclofenac
+
+Bovini
+
+1 µg/kg
+
+Grasso
+
+NESSUNA
 
 Diclofenac
 
@@ -9790,18 +9889,6 @@ Pelle
 L’LMR si riferisce a «pelle e
 grasso in proporzioni naturali».
 
-Diclofenac
-
-Diclofenac
-
-Suini
-
-5 µg/kg
-
-Fegato
-
-NESSUNA
-
 Agenti
 antinfiammatori/Agenti
 antinfiammatori non
@@ -9831,11 +9918,11 @@ antinfiammatori/Agenti
 antinfiammatori non
 steroidei
 
-72
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+73
 
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -9850,6 +9937,18 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Diclofenac
+
+Diclofenac
+
+Suini
+
+5 µg/kg
+
+Fegato
+
+NESSUNA
 
 Diclofenac
 
@@ -9903,6 +10002,10 @@ Agenti
 antinfiammatori/Agenti
 antinfiammatori non
 steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
 NESSUNA
 
 Muscolo
@@ -9927,16 +10030,6 @@ alimentare
 
 Fegato
 
-Diclossacillina
-
-Diclossacillina
-
-Tutte le specie da 300 µg/kg
-produzione
-alimentare
-
-Rene
-
 Agenti
 Per il pesce l’LMR del muscolo
 antinfettivi/Antibiotici
@@ -9958,18 +10051,11 @@ Da non utilizzare in animali che
 antinfettivi/Antibiotici
 producono uova destinate al
 consumo umano.
-Agenti
-L’LMR non si applica al pesce.
-antinfettivi/Antibiotici
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
 
-73
+74
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -9981,6 +10067,18 @@ Specie animale
 Diclossacillina
 
 Diclossacillina
+
+Tutte le specie da 300 µg/kg
+produzione
+alimentare
+
+Rene
+
+Diclossacillina
+
+Diclossacillina
+
+Latte
 
 Dietil ftalato
 
@@ -10048,229 +10146,60 @@ Caprini
 
 Muscolo
 
-Diflossacina
-
-Diflossacina
-
-Caprini
-
-100 µg/kg
-
-Grasso
-
-74
+75
 
 Limite massimo Tessuto campione
 di residuo
 
-Altre norme
-
-Classificazione terapeutica
-
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-LMR non richiesto.
-
-Agenti
-antinfettivi/Antibiotici
-NESSUNA
-
 NON
 PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Latte
-NON
-PERTINENTE
-
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
 
 817.022.13
 
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
 Altre norme
 
 Classificazione terapeutica
 
-Diflossacina
-
-Diflossacina
-
-Caprini
-
-1400 µg/kg
-
-Fegato
-
-Agenti
-antinfettivi/Antibiotici
-
-Diflossacina
-
-Diflossacina
-
-Caprini
-
-800 µg/kg
-
-Rene
-
-Diflossacina
-
-Diflossacina
-
-Ovini
-
-400 µg/kg
-
-Muscolo
-
-Diflossacina
-
-Diflossacina
-
-Ovini
-
-100 µg/kg
-
-Grasso
-
-Diflossacina
-
-Diflossacina
-
-Ovini
-
-1400 µg/kg
-
-Fegato
-
-Diflossacina
-
-Diflossacina
-
-Ovini
-
-800 µg/kg
-
-Rene
-
-Diflossacina
-
-Diflossacina
-
-Pollame
-
-300 µg/kg
-
-Muscolo
-
-Diflossacina
-
-Diflossacina
-
-Pollame
-
-400 µg/kg
-
-Grasso
-
-Diflossacina
-
-Diflossacina
-
-Pollame
-
-400 µg/kg
-
-Pelle
-
+L’LMR non si applica al pesce.
 Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
+producono uova destinate al
 consumo umano.
 Da non utilizzare in animali che
 producono uova destinate al
 consumo umano.
-L’LMR si riferisce a «pelle e
-grasso». Da non utilizzare in
-animali che producono uova
-destinate al consumo umano.
-L’LMR si riferisce a «pelle e
-grasso». Da non utilizzare in
-animali che producono uova
-destinate al consumo umano.
-
-75
+LMR non richiesto.
 
 Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Muscolo
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
 Agenti
 antinfettivi/Antibiotici
 Agenti
@@ -10304,14 +10233,184 @@ Diflossacina
 
 Diflossacina
 
+Caprini
+
+100 µg/kg
+
+Grasso
+
+Agenti
+antinfettivi/Antibiotici
+
+Diflossacina
+
+Diflossacina
+
+Caprini
+
+1400 µg/kg
+
+Fegato
+
+Diflossacina
+
+Diflossacina
+
+Caprini
+
+800 µg/kg
+
+Rene
+
+Diflossacina
+
+Diflossacina
+
+Ovini
+
+400 µg/kg
+
+Muscolo
+
+Diflossacina
+
+Diflossacina
+
+Ovini
+
+100 µg/kg
+
+Grasso
+
+Diflossacina
+
+Diflossacina
+
+Ovini
+
+1400 µg/kg
+
+Fegato
+
+Diflossacina
+
+Diflossacina
+
+Ovini
+
+800 µg/kg
+
+Rene
+
+Diflossacina
+
+Diflossacina
+
+Pollame
+
+300 µg/kg
+
+Muscolo
+
+Diflossacina
+
+Diflossacina
+
+Pollame
+
+400 µg/kg
+
+Grasso
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+L’LMR si riferisce a «pelle e
+grasso». Da non utilizzare in
+animali che producono uova
+destinate al consumo umano.
+
+76
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Diflossacina
+
+Diflossacina
+
+Pollame
+
+400 µg/kg
+
+Pelle
+
+Agenti
+antinfettivi/Antibiotici
+
+Diflossacina
+
+Diflossacina
+
 Pollame
 
 1900 µg/kg
 
 Fegato
-
-Agenti
-antinfettivi/Antibiotici
 
 Diflossacina
 
@@ -10333,6 +10432,10 @@ Suini
 
 Muscolo
 
+L’LMR si riferisce a «pelle e
+grasso». Da non utilizzare in
+animali che producono uova
+destinate al consumo umano.
 Da non utilizzare in animali che
 producono uova destinate al
 consumo umano.
@@ -10418,7 +10521,7 @@ Grasso
 
 NESSUNA
 
-76
+77
 
 Agenti
 antinfettivi/Antibiotici
@@ -10436,10 +10539,12 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Agenti
+antinfettivi/Antibiotici
 
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -10570,19 +10675,10 @@ Diidrostreptomicina Suini
 
 Grasso
 
-Diidrostreptomicina
-
-Diidrostreptomicina Suini
-
-500 µg/kg
-
-Fegato
-
 L’LMR si riferisce a «pelle e
 grasso in proporzioni naturali».
-NESSUNA
 
-77
+78
 
 Agenti
 antiparassitari/Agenti attivi
@@ -10600,17 +10696,16 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
+
+Diidrostreptomicina
 
 Limite massimo Tessuto campione
 di residuo
@@ -10618,6 +10713,14 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Diidrostreptomicina Suini
+
+500 µg/kg
+
+Fegato
+
+NESSUNA
 
 Diidrostreptomicina
 
@@ -10628,6 +10731,8 @@ Diidrostreptomicina Suini
 Rene
 
 NESSUNA
+
+Diidrostreptomicina
 
 Diidrostreptomicina Tutti i ruminanti 500 µg/kg
 
@@ -10689,9 +10794,9 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
 NESSUNA
-
-Diidrostreptomicina
 
 Dimetil ftalato
 
@@ -10729,22 +10834,12 @@ LMR non richiesto.
 
 NESSUNA
 
-Dinoprost
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-78
+79
 
 Specie animale
 
+817.022.13
+
 Tutte le specie da
 produzione
 alimentare
@@ -10756,12 +10851,11 @@ produzione
 alimentare
 Tutte le specie da
 produzione
-alimentare
-Tutti i mammiferi
-da produzione
 alimentare
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -10769,6 +10863,11 @@ attiva
 Residuo marcatore
 
 Specie animale
+
+Dinoprost
+
+NON
+PERTINENTE
 
 Dinoprost trometamina
 
@@ -10802,6 +10901,9 @@ alimentare
 Tutti i mammiferi
 da produzione
 alimentare
+Tutti i mammiferi
+da produzione
+alimentare
 Tutte le specie da
 produzione
 alimentare
@@ -10817,30 +10919,28 @@ alimentare
 Tutti i mammiferi 40 µg/kg
 da produzione
 alimentare
-Tutti i mammiferi 150 µg/kg
-da produzione
-alimentare
 
 DL-aspartato di potassio NON
 PERTINENTE
 Doramectina
 
-Doramectina
+80
 
 Doramectina
-
-Doramectina
-
-79
 
 Limite massimo Tessuto campione
 di residuo
 
-817.022.13
-
 Altre norme
 
 Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 NON
 PERTINENTE
@@ -10890,27 +10990,13 @@ Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
 
-Grasso
-
-Per i suini l’LMR del grasso si
-riferisce a «pelle e grasso in
-proporzioni naturali». Da non
-utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli endo- ed
 ectoparassiti
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -10923,37 +11009,25 @@ Doramectina
 
 Doramectina
 
+Tutti i mammiferi 150 µg/kg
+da produzione
+alimentare
+
+Grasso
+
+Doramectina
+
+Doramectina
+
 Tutti i mammiferi 100 µg/kg
 da produzione
 alimentare
 
-Doramectina
-
-Doramectina
-
-Dossapram
-
-NON
-PERTINENTE
-
-Dossiciclina
-
-Dossiciclina
-
-80
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Fegato
 
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
+Doramectina
+
+Doramectina
 
 Tutti i mammiferi 60 µg/kg
 da produzione
@@ -10965,35 +11039,34 @@ Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
 
-Tutti i mammiferi
-da produzione
-alimentare
-100 µg/kg
-Tutte le specie
-da produzione
-alimentare
+Dossapram
+
+NON
+PERTINENTE
 
 NON
 PERTINENTE
 
 LMR non richiesto.
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-NESSUNA
+Dossiciclina
+
+Dossiciclina
+
+Tutti i mammiferi
+da produzione
+alimentare
+Tutte le specie
+100 µg/kg
+da produzione
+alimentare
 
 Muscolo
 
-Agenti
 Per il pesce l’LMR del muscolo
-antinfettivi/Antibiotici
+Agenti
 si riferisce a «muscolo e pelle in
+antinfettivi/Antibiotici
 proporzioni naturali». Gli LMR
 per grasso, fegato e rene non si
 applicano al pesce. Per suini e
@@ -11004,7 +11077,44 @@ utilizzare in animali che producono
 latte o uova destinati al consumo
 umano.
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+81
+
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
+
+Per i suini l’LMR del grasso si
+riferisce a «pelle e grasso in
+proporzioni naturali». Da non
+utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+NESSUNA
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -11033,14 +11143,12 @@ alimentare
 
 Fegato
 
-81
+82
 
 Limite massimo Tessuto campione
 di residuo
 
 Altre norme
-
-817.022.13
 
 Classificazione terapeutica
 
@@ -11071,9 +11179,8 @@ utilizzare in animali che producono
 latte o uova destinati al consumo
 umano.
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -11116,12 +11223,14 @@ alimentare
 NON
 PERTINENTE
 
-82
+83
 
 Limite massimo Tessuto campione
 di residuo
 
 Altre norme
+
+817.022.13
 
 Classificazione terapeutica
 
@@ -11156,7 +11265,9 @@ LMR non richiesto.
 NESSUNA
 Esclusivamente ad uso topico.
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -11200,9 +11311,6 @@ ciproflossacina
 Somma di
 enroflossacina e
 ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
 
 Bovini
 
@@ -11213,16 +11321,13 @@ Enroflossacina
 Enroflossacina
 Enroflossacina
 Enroflossacina
-Enroflossacina
 
-83
+84
 
 Altre norme
 
 Muscolo e pelle in NESSUNA
 proporzioni naturali
-
-Classificazione terapeutica
 
 Agenti
 antiparassitari/Agenti attivi
@@ -11295,6 +11400,69 @@ NESSUNA
 Agenti
 antinfettivi/Antibiotici
 
+Equidi
+
+LMR non richiesto.
+Esclusivamente ad uso topico.
+LMR non richiesto.
+Esclusivamente ad uso topico.
+NESSUNA
+
+Classificazione terapeutica
+
+NESSUNA
+Agenti
+antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Enroflossacina
+
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+
 Caprini
 
 100 µg/kg
@@ -11306,19 +11474,104 @@ NESSUNA
 Agenti
 antinfettivi/Antibiotici
 
-Equidi
+Caprini
 
-LMR non richiesto.
-Esclusivamente ad uso topico.
-LMR non richiesto.
-Esclusivamente ad uso topico.
-NESSUNA
+300 µg/kg
 
-817.022.13
+Fegato
 
 NESSUNA
+
 Agenti
 antinfettivi/Antibiotici
+
+Caprini
+
+200 µg/kg
+
+Rene
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Caprini
+
+100 µg/kg
+
+Latte
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Conigli
+
+100 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Conigli
+
+100 µg/kg
+
+Grasso
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Conigli
+
+200 µg/kg
+
+Fegato
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Conigli
+
+300 µg/kg
+
+Rene
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Ovini
+
+100 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Enroflossacina
+Enroflossacina
+Enroflossacina
+Enroflossacina
+Enroflossacina
+Enroflossacina
+Enroflossacina
+Enroflossacina
+
+85
 
 817.022.13
 
@@ -11358,103 +11611,6 @@ ciproflossacina
 Somma di
 enroflossacina e
 ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
-
-Caprini
-
-300 µg/kg
-
-Fegato
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Caprini
-
-200 µg/kg
-
-Rene
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Caprini
-
-100 µg/kg
-
-Latte
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Conigli
-
-100 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Conigli
-
-100 µg/kg
-
-Grasso
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Conigli
-
-200 µg/kg
-
-Fegato
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Conigli
-
-300 µg/kg
-
-Rene
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Ovini
-
-100 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
 
 Ovini
 
@@ -11466,53 +11622,6 @@ NESSUNA
 
 Agenti
 antinfettivi/Antibiotici
-
-Enroflossacina
-Enroflossacina
-Enroflossacina
-Enroflossacina
-Enroflossacina
-Enroflossacina
-Enroflossacina
-Enroflossacina
-
-84
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Enroflossacina
-
-Somma di
-enroflossacina e
-ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
 
 Ovini
 
@@ -11576,11 +11685,8 @@ destinate al consumo umano.
 Da non utilizzare in animali che
 producono uova destinate al
 consumo umano.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-NESSUNA
 
+Enroflossacina
 Enroflossacina
 Enroflossacina
 Enroflossacina
@@ -11603,12 +11709,6 @@ Enroflossacina
 Somma di
 enroflossacina e
 ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
-Somma di
-enroflossacina e
-ciproflossacina
 
 Pollame
 
@@ -11616,22 +11716,7 @@ Pollame
 
 Fegato
 
-Pollame
-
-300 µg/kg
-
-Rene
-
-Suini
-
-100 µg/kg
-
-Muscolo
-
-Enroflossacina
-Enroflossacina
-
-85
+86
 
 Agenti
 antinfettivi/Antibiotici
@@ -11639,14 +11724,11 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
-
-Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -11676,6 +11758,32 @@ ciproflossacina
 Somma di
 enroflossacina e
 ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+Somma di
+enroflossacina e
+ciproflossacina
+
+Pollame
+
+300 µg/kg
+
+Rene
+
+Agenti
+antinfettivi/Antibiotici
+
+Suini
+
+100 µg/kg
+
+Muscolo
+
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+NESSUNA
 
 Suini
 
@@ -11723,13 +11831,6 @@ Tutte le altre
 specie da
 produzione
 alimentare
-Tutte le altre
-specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 
 100 µg/kg
 
@@ -11760,7 +11861,52 @@ L’LMR non si applica al pesce.
 Agenti
 antinfettivi/Antibiotici
 
-200 µg/kg
+Enroflossacina
+Enroflossacina
+Enroflossacina
+Enroflossacina
+Enroflossacina
+
+Enroflossacina
+
+Somma di
+enroflossacina e
+ciproflossacina
+
+Enroflossacina
+
+Somma di
+enroflossacina e
+ciproflossacina
+
+87
+
+Agenti
+antinfettivi/Antibiotici
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Enroflossacina
+
+Somma di
+enroflossacina e
+ciproflossacina
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 Rene
 
@@ -11776,58 +11922,6 @@ LMR non richiesto.
 
 NESSUNA
 
-Enroflossacina
-Enroflossacina
-Enroflossacina
-
-Enroflossacina
-
-Somma di
-enroflossacina e
-ciproflossacina
-
-Enroflossacina
-
-Somma di
-enroflossacina e
-ciproflossacina
-
-Enroflossacina
-
-Somma di
-enroflossacina e
-ciproflossacina
-
-Eparina e suoi sali
-
-NON
-PERTINENTE
-
-86
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Epinefrina
-
-NON
-PERTINENTE
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-817.022.13
-
-Altre norme
-
-Classificazione terapeutica
-
 NON
 PERTINENTE
 
@@ -11835,16 +11929,45 @@ LMR non richiesto.
 
 NESSUNA
 
-Eprinomectina
-
-Tutte le specie da
-produzione
-alimentare
-Eprinomectina B1a Tutti i ruminanti 300 µg/kg
-
 Rene
 
 NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+
+Eprinomectina
+
+200 µg/kg
+Tutte le altre
+specie da
+produzione
+alimentare
+NON
+Tutte le specie da
+PERTINENTE
+produzione
+alimentare
+NON
+Tutte le specie da
+PERTINENTE
+produzione
+alimentare
+Eprinomectina B1a Tutti i ruminanti 300 µg/kg
 
 Eprinomectina
 
@@ -11876,79 +11999,32 @@ Fegato
 
 NESSUNA
 
-Eprinomectina
+Eparina e suoi sali
+Epinefrina
 
-Eprinomectina B1a Tutti i ruminanti
+88
 
-20 µg/kg
-
-Latte
-
-NESSUNA
-
-Eptaminolo
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-NESSUNA
-
-Eptanoato di rame
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-87
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
 
-Specie animale
+Eprinomectina
+
+Eprinomectina B1a Tutti i ruminanti
+
+Eptaminolo
+
+NON
+PERTINENTE
+
+Eptanoato di rame
+
+NON
+PERTINENTE
 
 Ergometrina maleato
 
@@ -11963,6 +12039,39 @@ Eritromicina
 
 Eritromicina A
 
+Eritromicina
+
+Eritromicina A
+
+Eritromicina
+
+Eritromicina A
+
+89
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+20 µg/kg
+
+Latte
+
+NESSUNA
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 Tutti i mammiferi
 da produzione
 alimentare
@@ -11973,67 +12082,43 @@ Tutte le specie da 200 µg/kg
 produzione
 alimentare
 
-Eritromicina
+NON
+PERTINENTE
 
-Eritromicina A
+LMR non richiesto.
 
-Eritromicina
-
-Eritromicina A
-
-Eritromicina
-
-Eritromicina A
-
-Eritromicina
-
-Eritromicina A
-
-Esaflumuron
-
-Esaflumuron
-
-Esetidina
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+NESSUNA
 
 NON
 PERTINENTE
 
-88
+LMR non richiesto.
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Pesce
-Equidi
-
-Limite massimo Tessuto campione
-di residuo
+NESSUNA
 
 NON
 PERTINENTE
-Muscolo
-Grasso
 
-Altre norme
+Tutte le specie da 200 µg/kg
+produzione
+alimentare
+Tutte le specie da 200 µg/kg
+produzione
+alimentare
 
-Classificazione terapeutica
+Fegato
 
 LMR non richiesto.
 NESSUNA
 Esclusivamente per uso in animali
 partorienti .
 Per il pesce l’LMR del muscolo si Agenti
-riferisce a «muscolo e pelle in
 antinfettivi/Antibiotici
+riferisce a «muscolo e pelle in
 proporzioni naturali».
 L’LMR non si applica al pesce. Per Agenti
 suini e pollame l’LMR si riferisce a antinfettivi/Antibiotici
@@ -12043,11 +12128,8 @@ L’LMR non si applica al pesce.
 Agenti
 antinfettivi/Antibiotici
 
-200 µg/kg
-
-Fegato
-
-200 µg/kg
+Muscolo
+Grasso
 
 Rene
 
@@ -12056,54 +12138,49 @@ L’LMR non si applica al pesce.
 Agenti
 antinfettivi/Antibiotici
 
-40 µg/kg
+817.022.13
 
-Latte
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-150 µg/kg
-
-Uova
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-500 µg/kg
-
-Muscolo e pelle in NESSUNA
-proporzioni naturali
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
 
-Esperidina
+Specie animale
+
+Eritromicina
+
+Eritromicina A
+
+Eritromicina
+
+Eritromicina A
+
+Esaflumuron
+
+Esaflumuron
+
+Tutte le specie da 40 µg/kg
+produzione
+alimentare
+Tutte le specie da 150 µg/kg
+produzione
+alimentare
+Pesce
+500 µg/kg
+
+Esetidina
 
 NON
 PERTINENTE
+NON
+Esperidina
+PERTINENTE
 Esperidina metil calcone NON
 PERTINENTE
-NON
 17β-estradiolo
+NON
 PERTINENTE
 
 Estratto purificato
@@ -12115,34 +12192,12 @@ approssimativamente il
 sali di potassio)
 Etamifillina camsilato
 
-NON
-PERTINENTE
-
-Etamsilato
+90
 
 NON
 PERTINENTE
 
-Etanolo
-
-NON
-PERTINENTE
-
-Etere monoetilico di
-dietilenglicole
-
-NON
-PERTINENTE
-
-Etil lattato
-
-NON
-PERTINENTE
-
-89
-
-Specie animale
-
+Equidi
 Equidi
 Equidi
 Tutti i mammiferi
@@ -12153,36 +12208,41 @@ Api
 Tutte le specie da
 produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 
 Limite massimo Tessuto campione
 di residuo
-
-817.022.13
 
 Altre norme
 
 Classificazione terapeutica
 
-LMR non richiesto.
+Latte
 
 NESSUNA
 
-LMR non richiesto.
+Agenti
+antinfettivi/Antibiotici
+
+Uova
 
 NESSUNA
 
+Agenti
+antinfettivi/Antibiotici
+
+Muscolo e pelle in NESSUNA
+proporzioni naturali
+LMR non richiesto.
+Esclusivamente ad uso topico.
+LMR non richiesto.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+NESSUNA
+
+NON
+PERTINENTE
 NON
 PERTINENTE
 NON
@@ -12207,6 +12267,95 @@ PERTINENTE
 LMR non richiesto.
 
 NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Etamsilato
+
+NON
+PERTINENTE
+
+Etanolo
+
+NON
+PERTINENTE
+
+Etere monoetilico di
+dietilenglicole
+
+NON
+PERTINENTE
+
+Etil lattato
+
+NON
+PERTINENTE
+
+Etiloleato
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Bovini
+
+Etiprostone trometamina NON
+PERTINENTE
+Etiprostone trometamina NON
+PERTINENTE
+NON
+Eucaliptolo
+PERTINENTE
+Eucalypti aetheroleum
+
+91
+
+NON
+PERTINENTE
+
+Suini
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
 
 NON
 PERTINENTE
@@ -12237,6 +12386,39 @@ LMR non richiesto.
 
 NESSUNA
 
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
 817.022.13
 
 Derrate alimentari e oggetti d’uso
@@ -12248,7 +12430,7 @@ Residuo marcatore
 
 Specie animale
 
-Etiloleato
+Eucalyptus globulus
 
 NON
 PERTINENTE
@@ -12256,21 +12438,6 @@ PERTINENTE
 Tutte le specie da
 produzione
 alimentare
-Bovini
-
-Etiprostone trometamina NON
-PERTINENTE
-Etiprostone trometamina NON
-PERTINENTE
-NON
-Eucaliptolo
-PERTINENTE
-Eucalypti aetheroleum
-
-NON
-PERTINENTE
-
-Eucalyptus globulus
 
 NON
 PERTINENTE
@@ -12280,92 +12447,12 @@ Euphrasia officinalis
 NON
 PERTINENTE
 
-90
-
-Suini
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 Tutte le specie da
 produzione
 alimentare
 
-Tutte le specie da
-produzione
-alimentare
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 NON
 PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
-
-NON
-PERTINENTE
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
 
 Fattore bovino di
 stimolazione delle
@@ -12378,54 +12465,23 @@ PERTINENTE
 
 Bovini
 
-Febantel
-
-Febantel
-
-Febantel
-
-Febantel
-
-91
-
-Somma dei residui Equidi
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Equidi
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Equidi
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Equidi
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Suini
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
 NON
 PERTINENTE
 
-817.022.13
-
-Classificazione terapeutica
-
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
 Biologico/Immunomodulat
 ore
 
@@ -12449,6 +12505,85 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
+Febantel
+
+92
+
+Somma dei residui Equidi
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Equidi
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Febantel
+
+Somma dei residui Equidi
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Equidi
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Suini
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Suini
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Suini
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+
+Febantel
+
+Febantel
+
+Febantel
+
+Febantel
+
+93
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
 500 µg/kg
 
 Fegato
@@ -12478,62 +12613,6 @@ NESSUNA
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Febantel
-
-Somma dei residui Suini
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Suini
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Suini
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Tutti i ruminanti
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Tutti i ruminanti
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-
-Febantel
-
-Febantel
-
-Febantel
-
-Febantel
-
-92
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 50 µg/kg
 
@@ -12554,6 +12633,62 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Febantel
+
+Somma dei residui Suini
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Tutti i ruminanti
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Tutti i ruminanti
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Tutti i ruminanti
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+Somma dei residui Tutti i ruminanti
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
+
+Febantel
+
+Febantel
+
+Febantel
+
+Febantel
+
+94
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
 50 µg/kg
 
 Rene
@@ -12584,7 +12719,28 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+500 µg/kg
+
+Fegato
+
+NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+50 µg/kg
+
+Rene
+
+NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -12593,16 +12749,6 @@ Residuo marcatore
 
 Febantel
 
-Somma dei residui Tutti i ruminanti 500 µg/kg
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
-Somma dei residui Tutti i ruminanti 50 µg/kg
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
 Somma dei residui Tutti i ruminanti 10 µg/kg
 estraibili che
 possono essere
@@ -12611,6 +12757,20 @@ di ossifendazolo
 Somma dei residui Tutte le specie da 50 µg/kg
 produzione
 estraibili che
+possono essere
+alimentare tranne i
+ossidati in solfone pesci
+di ossifendazolo
+Somma dei residui Tutte le specie da 50 µg/kg
+produzione
+estraibili che
+possono essere
+alimentare tranne i
+ossidati in solfone pesci
+di ossifendazolo
+Somma dei residui Tutte le specie da 500 µg/kg
+produzione
+estraibili che
 alimentare tranne i
 possono essere
 ossidati in solfone pesci
@@ -12622,17 +12782,6 @@ alimentare tranne i
 possono essere
 ossidati in solfone pesci
 di ossifendazolo
-Somma dei residui Tutte le specie da 500 µg/kg
-produzione
-estraibili che
-possono essere
-alimentare tranne i
-ossidati in solfone pesci
-di ossifendazolo
-
-Febantel
-
-Febantel
 
 Fenbendazolo
 
@@ -12640,7 +12789,9 @@ Fenbendazolo
 
 Fenbendazolo
 
-93
+Fenbendazolo
+
+95
 
 Specie animale
 
@@ -12652,22 +12803,6 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
-
-Fegato
-
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Rene
-
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
 
 Latte
 
@@ -12698,6 +12833,16 @@ antiparassitari/Agenti attivi
 contro gli endoparassiti
 
 Fegato
+
+Per i suini l’LMR del grasso si
+riferisce a pelle e grasso in
+proporzioni naturali
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Rene
 
 Per i suini l’LMR del grasso si
 riferisce a pelle e grasso in
@@ -12716,72 +12861,68 @@ attiva
 
 Residuo marcatore
 
+Fenbendazolo
+
+Somma dei residui Tutte le specie da 10 µg/kg
+produzione
+estraibili che
+possono essere
+alimentare tranne i
+ossidati in solfone pesci
+di ossifendazolo
+Somma dei residui Tutte le specie da 1300 µg/kg
+estraibili che
+produzione
+possono essere
+alimentare tranne i
+ossidati in solfone pesci
+di ossifendazolo
+NON
+Tutte le specie da
+PERTINENTE
+produzione
+alimentare
+NON
+Tutte le specie da
+PERTINENTE
+produzione
+alimentare
+Pollame
+25 µg/kg
+Fenossimetilpenicillina
+Pollame
+25 µg/kg
+Fenossimetilpenicillina
+FenossiPollame
+25 µg/kg
+metilpenicillina
+Pollame
+25 µg/kg
+Fenossimetilpenicillina
+Pollame
+25 µg/kg
+Fenossimetilpenicillina
+
+Fenbendazolo
+
+Fenilalanina
+Fenolo
+Fenossimetil-penicillina
+Fenossi-metilpenicillina
+Fenossi-metilpenicillina
+Fenossi-metilpenicillina
+Fenossi-metilpenicillina
+
+96
+
 Specie animale
 
 Limite massimo Tessuto campione
 di residuo
 
-Somma dei residui Tutte le specie da 50 µg/kg
-produzione
-estraibili che
-possono essere
-alimentare tranne i
-ossidati in solfone pesci
-di ossifendazolo
-Fenbendazolo
-Somma dei residui Tutte le specie da 10 µg/kg
-estraibili che
-produzione
-possono essere
-alimentare tranne i
-ossidati in solfone pesci
-di ossifendazolo
-Fenbendazolo
-Somma dei residui Tutte le specie da 1300 µg/kg
-produzione
-estraibili che
-alimentare tranne i
-possono essere
-ossidati in solfone pesci
-di ossifendazolo
-NON
-Tutte le specie da
-Fenilalanina
-produzione
-PERTINENTE
-alimentare
-NON
-Tutte le specie da
-Fenolo
-produzione
-PERTINENTE
-alimentare
-Pollame
-25 µg/kg
-Fenossimetil-penicillina Fenossimetilpenicillina
-Pollame
-25 µg/kg
-Fenossi-metilpenicillina Fenossimetilpenicillina
-Pollame
-25 µg/kg
-Fenossi-metilpenicillina Fenossimetilpenicillina
-Fenbendazolo
-
-94
-
 Altre norme
 
 Classificazione terapeutica
-
-Rene
-
-Per i suini l’LMR del grasso si
-riferisce a pelle e grasso in
-proporzioni naturali
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
 
 Latte
 
@@ -12823,11 +12964,22 @@ NESSUNA
 
 Grasso
 
-L’LMR si riferisce a «pelle e
-grasso».
-L’LMR si riferisce a «pelle e
-grasso».
+Fegato
 
+L’LMR si riferisce a «pelle e
+grasso».
+L’LMR si riferisce a «pelle e
+grasso».
+NESSUNA
+
+Rene
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 Agenti
@@ -12837,7 +12989,8 @@ antinfettivi/Antibiotici
 
 Pelle
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -12848,18 +13001,14 @@ Specie animale
 
 Fenossi-metilpenicillina FenossiPollame
 metilpenicillina
-Pollame
-Fenossi-metilpenicillina Fenossimetilpenicillina
-Pollame
-Fenossi-metilpenicillina Fenossimetilpenicillina
 Suini
 Fenossi-metilpenicillina Fenossimetilpenicillina
 Suini
 Fenossi-metilpenicillina Fenossimetilpenicillina
 Suini
 Fenossi-metilpenicillina Fenossimetilpenicillina
-Equidi
 Fenpipramide cloridrato NON
+Equidi
 PERTINENTE
 Bovini
 Fenvalerato
@@ -12881,8 +13030,13 @@ Fenvalerato
 Fenvalerato
 (somma di isomeri
 RR, SS, RS e SR)
+Bovini
+Fenvalerato
+Fenvalerato
+(somma di isomeri
+RR, SS, RS e SR)
 
-95
+97
 
 817.022.13
 
@@ -12892,18 +13046,6 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
-
-25 µg/kg
-
-Fegato
-
-NESSUNA
-
-25 µg/kg
-
-Rene
-
-NESSUNA
 
 25 µg/kg
 
@@ -12935,10 +13077,6 @@ NON
 PERTINENTE
 Muscolo
 
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 Agenti
@@ -12961,6 +13099,10 @@ Fegato
 
 Rene
 
+40 µg/kg
+
+Latte
+
 LMR non richiesto.
 Esclusivamente per via endovenosa.
 NESSUNA
@@ -12979,6 +13121,10 @@ NESSUNA
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
+NESSUNA
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
 
 817.022.13
 
@@ -12989,47 +13135,26 @@ attiva
 
 Residuo marcatore
 
-Fenvalerato
-
-Firocoxib
-
-Bovini
-40 µg/kg
-Fenvalerato
-(somma di isomeri
-RR, SS, RS e SR)
-NON
-Tutte le specie da
-produzione
-PERTINENTE
-alimentare
-NON
-Bovini
-PERTINENTE
-Firocoxib
-Equidi
-10 µg/kg
-
-Firocoxib
-
-Firocoxib
-
-Equidi
-
-Firocoxib
-
-Firocoxib
-
-Firocoxib
-
-Fitomenadione
+Specie animale
 
 Ferro destrano
+
+NON
+PERTINENTE
+
 Fertirelina acetato
+Firocoxib
 
-96
+NON
+PERTINENTE
+Firocoxib
 
-Specie animale
+Tutte le specie da
+produzione
+alimentare
+Bovini
+
+Firocoxib
 
 Limite massimo Tessuto campione
 di residuo
@@ -13038,35 +13163,58 @@ Altre norme
 
 Classificazione terapeutica
 
-Latte
-
-NESSUNA
-
 NON
 PERTINENTE
 
 LMR non richiesto.
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
 NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+NESSUNA
+
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+NESSUNA
+
+Equidi
+
+10 µg/kg
 
 NON
 PERTINENTE
 Muscolo
 
-LMR non richiesto.
+Firocoxib
 
-NESSUNA
-
-NESSUNA
+Equidi
 
 15 µg/kg
 
 Grasso
 
 NESSUNA
+
+Firocoxib
+
+Firocoxib
 
 Equidi
 
@@ -13078,6 +13226,8 @@ NESSUNA
 
 Firocoxib
 
+Firocoxib
+
 Equidi
 
 10 µg/kg
@@ -13085,6 +13235,8 @@ Equidi
 Rene
 
 NESSUNA
+
+Fitomenadione
 
 NON
 PERTINENTE
@@ -13098,284 +13250,10 @@ PERTINENTE
 
 LMR non richiesto.
 
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Florfenicolo
-
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-
-Bovini
-
-200 µg/kg
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Bovini
-
-3000 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Bovini
-
-300 µg/kg
-
-Rene
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Caprini
-
-200 µg/kg
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Caprini
-
-3000 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Caprini
-
-300 µg/kg
-
-Rene
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Florfenicolo
-
-Florfenicolo
-
-Florfenicolo
-
-Florfenicolo
-
-Florfenicolo
-
-97
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Florfenicolo
-
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
-
-Ovini
-
-200 µg/kg
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Ovini
-
-3000 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Ovini
-
-300 µg/kg
-
-Rene
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Pesce
-
-1000 µg/kg
-
-Muscolo e pelle in NESSUNA
-proporzioni naturali
-
-Agenti
-antinfettivi/Antibiotici
-
-Pollame
-
-100 µg/kg
-
-Muscolo
-
-Agenti
-antinfettivi/Antibiotici
-
-Florfenicolo
-
-Florfenicolo
-
-Florfenicolo
-
-Florfenicolo
-
 98
 
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -13420,90 +13298,71 @@ florfenicolo e dei
 suoi metaboliti
 misurati come
 florfenicoloamina
-Somma di
-florfenicolo e dei
-suoi metaboliti
-misurati come
-florfenicoloamina
 
-Pollame
+Bovini
 
 200 µg/kg
 
-Grasso
+Muscolo
 
-L’LMR si riferisce a «pelle e
-grasso». Da non utilizzare in
-animali che producono uova
-destinate al consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
 
 Agenti
 antinfettivi/Antibiotici
 
-Pollame
+Bovini
 
-200 µg/kg
-
-Pelle
-
-L’LMR si riferisce a «pelle e
-grasso». Da non utilizzare in
-animali che producono uova
-destinate al consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Pollame
-
-2500 µg/kg
+3000 µg/kg
 
 Fegato
 
 Da non utilizzare in animali che
-producono uova destinate al
+producono latte destinato al
 consumo umano.
 
 Agenti
 antinfettivi/Antibiotici
 
-Pollame
+Bovini
 
-750 µg/kg
+300 µg/kg
 
 Rene
 
 Da non utilizzare in animali che
-producono uova destinate al
+producono latte destinato al
 consumo umano.
 
 Agenti
 antinfettivi/Antibiotici
 
-Suini
+Caprini
 
-300 µg/kg
+200 µg/kg
 
 Muscolo
 
-NESSUNA
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
 
 Agenti
 antinfettivi/Antibiotici
 
-Suini
+Caprini
 
-500 µg/kg
+3000 µg/kg
 
-Grasso
+Fegato
 
-L’LMR si riferisce a «pelle e
-grasso».
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
 
 Agenti
 antinfettivi/Antibiotici
-
-Florfenicolo
 
 Florfenicolo
 
@@ -13561,6 +13420,271 @@ suoi metaboliti
 misurati come
 florfenicoloamina
 
+Caprini
+
+300 µg/kg
+
+Rene
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Ovini
+
+200 µg/kg
+
+Muscolo
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Ovini
+
+3000 µg/kg
+
+Fegato
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Ovini
+
+300 µg/kg
+
+Rene
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Pesce
+
+1000 µg/kg
+
+Muscolo e pelle in NESSUNA
+proporzioni naturali
+
+Florfenicolo
+
+Florfenicolo
+
+Florfenicolo
+
+Florfenicolo
+
+100
+
+Agenti
+antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Florfenicolo
+
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+
+Pollame
+
+100 µg/kg
+
+Muscolo
+
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Pollame
+
+200 µg/kg
+
+Grasso
+
+L’LMR si riferisce a «pelle e
+grasso». Da non utilizzare in
+animali che producono uova
+destinate al consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Pollame
+
+200 µg/kg
+
+Pelle
+
+L’LMR si riferisce a «pelle e
+grasso». Da non utilizzare in
+animali che producono uova
+destinate al consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Pollame
+
+2500 µg/kg
+
+Fegato
+
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Pollame
+
+750 µg/kg
+
+Rene
+
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Florfenicolo
+
+Florfenicolo
+
+Florfenicolo
+
+Florfenicolo
+
+101
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Florfenicolo
+
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+
+Suini
+
+300 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Suini
+
+500 µg/kg
+
+Grasso
+
+L’LMR si riferisce a «pelle e
+grasso».
+
+Agenti
+antinfettivi/Antibiotici
+
 Suini
 
 500 µg/kg
@@ -13595,34 +13719,6 @@ NESSUNA
 Agenti
 antinfettivi/Antibiotici
 
-Tutte le altre
-specie da
-produzione
-alimentare
-
-100 µg/kg
-
-Muscolo
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Tutte le altre
-specie da
-produzione
-alimentare
-
-200 µg/kg
-
-Grasso
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
 Florfenicolo
 
 Florfenicolo
@@ -13631,9 +13727,10 @@ Florfenicolo
 
 Florfenicolo
 
-100
+102
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -13663,8 +13760,46 @@ florfenicolo e dei
 suoi metaboliti
 misurati come
 florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
+Somma di
+florfenicolo e dei
+suoi metaboliti
+misurati come
+florfenicoloamina
 NON
 PERTINENTE
+
+Tutte le altre
+specie da
+produzione
+alimentare
+
+100 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Tutte le altre
+specie da
+produzione
+alimentare
+
+200 µg/kg
+
+Grasso
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
 
 Tutte le altre
 specie da
@@ -13702,13 +13837,8 @@ LMR non richiesto.
 NESSUNA
 
 Muscolo
+Grasso
 
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
 Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
@@ -13722,12 +13852,10 @@ contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
+
+Florfenicolo
+
+Florfenicolo
 
 Florfenicolo
 
@@ -13747,9 +13875,29 @@ Fluazurone
 
 Bovini
 
+Floroglucinolo
+
+103
+
 7000 µg/kg
 
-Grasso
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 Fluazurone
 
@@ -13771,19 +13919,6 @@ Bovini
 
 Rene
 
-Floroglucinolo
-
-101
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
 Flubendazolo
 
 Somma di
@@ -13804,36 +13939,25 @@ flubendazolo e (2
 ammino-1Hbenzimidazolo-5-il)
 (4fluorofenil)
 metanone
-Somma di
-Pollame
-flubendazolo e (2
-ammino-1Hbenzimidazolo-5-il)
-(4fluorofenil)
-metanone
-
-Flubendazolo
-
-Flubendazolo
-
-Flubendazolo
-
-102
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 50 µg/kg
 
 Muscolo
 
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
 NESSUNA
 
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
@@ -13860,17 +13984,14 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-400 µg/kg
+Flubendazolo
 
-Fegato
+Flubendazolo
 
-NESSUNA
+104
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -13885,26 +14006,26 @@ flubendazolo e (2
 ammino-1Hbenzimidazolo-5-il)
 (4fluorofenil)
 metanone
-Flubendazolo
-Pollame
-
-Flubendazolo
-Flubendazolo
-
-Flubendazolo
-
-Flubendazolo
-
-103
-
-Specie animale
-
 Somma di
-Suini
+Pollame
 flubendazolo e (2
 ammino-1Hbenzimidazolo-5-il)
 (4fluorofenil)
 metanone
+Flubendazolo
+Pollame
+
+Flubendazolo
+
+Flubendazolo
+Flubendazolo
+
+Flubendazolo
+
+105
+
+Specie animale
+
 Somma di
 Suini
 flubendazolo e (2
@@ -13926,6 +14047,16 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+400 µg/kg
+
+Fegato
+
+NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
 
 300 µg/kg
 
@@ -13967,6 +14098,46 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Flubendazolo
+
+Flugestone acetato
+
+Somma di
+Suini
+flubendazolo e (2
+ammino-1Hbenzimidazolo-5-il)
+(4fluorofenil)
+metanone
+Somma di
+Suini
+flubendazolo e (2
+ammino-1Hbenzimidazolo-5-il)
+(4fluorofenil)
+metanone
+Somma di
+Suini
+flubendazolo e (2
+ammino-1Hbenzimidazolo-5-il)
+(4fluorofenil)
+metanone
+Flugestone acetato Caprini
+
 50 µg/kg
 
 Pelle
@@ -13977,24 +14148,6 @@ grasso».
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Flubendazolo
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 400 µg/kg
 
@@ -14016,27 +14169,9 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Flugestone acetato
-
-Somma di
-Suini
-flubendazolo e (2
-ammino-1Hbenzimidazolo-5-il)
-(4fluorofenil)
-metanone
-Somma di
-Suini
-flubendazolo e (2
-ammino-1Hbenzimidazolo-5-il)
-(4fluorofenil)
-metanone
-Flugestone acetato Caprini
-
 0.5 µg/kg
 
 Muscolo
-
-Flugestone acetato
 
 Flugestone acetato Caprini
 
@@ -14068,59 +14203,40 @@ Flugestone acetato Caprini
 
 Latte
 
+Uso intravaginale esclusivamente
+per scopi zootecnici.
+Uso intravaginale esclusivamente
+per scopi zootecnici.
+Uso intravaginale esclusivamente
+per scopi zootecnici.
+Uso intravaginale esclusivamente
+per scopi zootecnici.
+Uso intravaginale esclusivamente
+per scopi zootecnici.
+
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
+
 Flugestone acetato
-
-Flugestone acetato Ovini
-
-0.5 µg/kg
-
-Muscolo
-
-Flugestone acetato
-
-Flugestone acetato Ovini
-
-0.5 µg/kg
-
-Grasso
-
-Uso intravaginale esclusivamente
-per scopi zootecnici.
-Uso intravaginale esclusivamente
-per scopi zootecnici.
-Uso intravaginale esclusivamente
-per scopi zootecnici.
-Uso intravaginale esclusivamente
-per scopi zootecnici.
-Uso intravaginale esclusivamente
-per scopi zootecnici.
-Uso intravaginale esclusivamente
-per scopi zootecnici.
-Uso intravaginale esclusivamente
-per scopi zootecnici.
-
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
 
 Flubendazolo
 
-104
+Flubendazolo
+
+106
 
 Specie animale
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -14140,6 +14256,22 @@ Flugestone acetato Ovini
 
 0.5 µg/kg
 
+Muscolo
+
+Flugestone acetato
+
+Flugestone acetato Ovini
+
+0.5 µg/kg
+
+Grasso
+
+Flugestone acetato
+
+Flugestone acetato Ovini
+
+0.5 µg/kg
+
 Fegato
 
 Flugestone acetato
@@ -14174,6 +14306,10 @@ Uso intravaginale esclusivamente
 per scopi zootecnici.
 Uso intravaginale esclusivamente
 per scopi zootecnici.
+Uso intravaginale esclusivamente
+per scopi zootecnici.
+Uso intravaginale esclusivamente
+per scopi zootecnici.
 NESSUNA
 
 Flumechina
@@ -14260,30 +14396,10 @@ Fegato
 
 NESSUNA
 
-Flumechina
-
-Flumechina
-
-Caprini
-
-1500 µg/kg
-
-Rene
-
-NESSUNA
-
-Flumechina
-
-Flumechina
-
-Caprini
-
-50 µg/kg
-
-Latte
-
-NESSUNA
-
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
 Agenti attivi sull’apparato
 riproduttivo
 Agenti attivi sull’apparato
@@ -14306,12 +14422,8 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
 
-105
+107
 
 Specie animale
 
@@ -14334,6 +14446,30 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Flumechina
+
+Flumechina
+
+Caprini
+
+1500 µg/kg
+
+Rene
+
+NESSUNA
+
+Flumechina
+
+Flumechina
+
+Caprini
+
+50 µg/kg
+
+Latte
+
+NESSUNA
 
 Flumechina
 
@@ -14427,14 +14563,6 @@ Pollame
 
 250 µg/kg
 
-Flumechina
-
-Flumechina
-
-Pollame
-
-800 µg/kg
-
 Muscolo e pelle in NESSUNA
 proporzioni naturali
 Muscolo
@@ -14451,10 +14579,6 @@ L’LMR si riferisce a «pelle e
 grasso». Da non utilizzare in
 animali che producono uova
 destinate al consumo umano.
-Fegato
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
 
 Agenti
 antinfettivi/Antibiotici
@@ -14470,17 +14594,20 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-
-106
-
-Agenti
-antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+108
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -14497,6 +14624,19 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Flumechina
+
+Flumechina
+
+Pollame
+
+800 µg/kg
+
+Fegato
+
+Agenti
+antinfettivi/Antibiotici
 
 Flumechina
 
@@ -14521,6 +14661,9 @@ Suini
 
 Muscolo
 
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
 Da non utilizzare in animali che
 producono uova destinate al
 consumo umano.
@@ -14581,6 +14724,19 @@ Flumechina
 
 Flumechina
 
+Tutte le altre
+specie da
+produzione
+alimentare
+Tutte le altre
+specie da
+produzione
+alimentare
+Tutte le altre
+specie da
+produzione
+alimentare
+
 500 µg/kg
 
 Fegato
@@ -14590,37 +14746,7 @@ NESSUNA
 Agenti
 antinfettivi/Antibiotici
 
-Flumechina
-
-Flumechina
-
-Tutte le altre
-specie da
-produzione
-alimentare
-Tutte le altre
-specie da
-produzione
-alimentare
-Tutte le altre
-specie da
-produzione
-alimentare
-Tutte le altre
-specie da
-produzione
-alimentare
-
-1000 µg/kg
-
-Rene
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-107
+109
 
 Agenti
 antinfettivi/Antibiotici
@@ -14648,34 +14774,54 @@ Residuo marcatore
 
 Specie animale
 
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Flumechina
+
+Flumechina
+
+1000 µg/kg
+
+Rene
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
 Flumetrina
 
 NON
 PERTINENTE
 
+Tutte le altre
+specie da
+produzione
+alimentare
 Api
-
-Flumetrina
-
-Flumetrina (somma Bovini
-di isomeri trans-Z)
-
-Flumetrina
-
-Altre norme
-
-Classificazione terapeutica
 
 NON
 PERTINENTE
 
 LMR non richiesto.
 
+Flumetrina
+
+Flumetrina (somma Bovini
+di isomeri trans-Z)
+
 10 µg/kg
 
 Muscolo
 
 NESSUNA
+
+Flumetrina
 
 Flumetrina (somma Bovini
 di isomeri trans-Z)
@@ -14737,18 +14883,6 @@ di isomeri trans-Z)
 
 Grasso
 
-Flumetrina
-
-Flumetrina (somma Ovini
-di isomeri trans-Z)
-
-20 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
 Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
@@ -14780,16 +14914,11 @@ contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
 
-108
+110
 
-Limite massimo Tessuto campione
-di residuo
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -14808,6 +14937,15 @@ Classificazione terapeutica
 Flumetrina (somma Ovini
 di isomeri trans-Z)
 
+20 µg/kg
+
+Fegato
+
+Flumetrina
+
+Flumetrina (somma Ovini
+di isomeri trans-Z)
+
 10 µg/kg
 
 Rene
@@ -14822,6 +14960,9 @@ Bovini
 
 Muscolo
 
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
 Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
@@ -14873,16 +15014,9 @@ Latte
 
 NESSUNA
 
-Flunissina
-
-Flunissina
-
-10 µg/kg
-
-Muscolo
-
-NESSUNA
-
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
@@ -14906,18 +15040,12 @@ Agenti
 antinfiammatori/Agenti
 antinfiammatori non
 steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
 
-109
+111
 
 Specie animale
 
 817.022.13
-
-Equidi
 
 817.022.13
 
@@ -14936,6 +15064,18 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Flunissina
+
+Flunissina
+
+Equidi
+
+10 µg/kg
+
+Muscolo
+
+NESSUNA
 
 Flunissina
 
@@ -15011,18 +15151,6 @@ Pelle
 L’LMR si riferisce a «pelle e
 grasso».
 
-Flunissina
-
-Flunissina
-
-Suini
-
-200 µg/kg
-
-Fegato
-
-NESSUNA
-
 Agenti
 antinfiammatori/Agenti
 antinfiammatori non
@@ -15052,9 +15180,10 @@ antinfiammatori/Agenti
 antinfiammatori non
 steroidei
 
-110
+112
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -15078,21 +15207,136 @@ Flunissina
 
 Suini
 
+200 µg/kg
+
+Fegato
+
+NESSUNA
+
+Flunissina
+
+Flunissina
+
+Suini
+
 30 µg/kg
 
 Rene
 
 NESSUNA
 
+Fluralaner
+
+Fluralaner
+
+Pollame
+
+65 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Fluralaner
+
+Fluralaner
+
+Pollame
+
+650 µg/kg
+
+Grasso
+
+L’LMR si riferisce a «pelle e
+grasso in proporzioni naturali».
+
+Fluralaner
+
+Fluralaner
+
+Pollame
+
+650 µg/kg
+
+Pelle
+
+L’LMR si riferisce a «pelle e
+grasso in proporzioni naturali».
+
+Fluralaner
+
+Fluralaner
+
+Pollame
+
+650 µg/kg
+
+Fegato
+
+NESSUNA
+
+Fluralaner
+
+Fluralaner
+
+Pollame
+
+420 µg/kg
+
+Rene
+
+NESSUNA
+
+Fluralaner
+
+Fluralaner
+
+Pollame
+
+1300 µg/kg
+
+Uova
+
+NESSUNA
+
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti antiparassitari/Agenti attivi contro gli
+ectoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+ectoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+ectoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+ectoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+ectoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+ectoparassiti
+
+113
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
 Foeniculi aetheroleum
 
 NON
 PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
 
 Formaldeide
 
@@ -15122,10 +15366,42 @@ produzione
 alimentare tranne i
 pesci
 
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
+Formaldeidesulfossilato diNON
+PERTINENTE
+sodio
+Fosfato di alluminio
+
+NON
+PERTINENTE
+
+Fosfato di calcio
+
+NON
+PERTINENTE
+
+Fosfato di magnesio
+
+NON
+PERTINENTE
+
+Foxim
+
+Foxim
+
+114
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
 NESSUNA
 
 NON
@@ -15176,33 +15452,8 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Formaldeidesulfossilato diNON
-PERTINENTE
-sodio
-Fosfato di alluminio
-
-NON
-PERTINENTE
-
-Fosfato di calcio
-
-NON
-PERTINENTE
-
-Fosfato di magnesio
-
-NON
-PERTINENTE
-
-Foxim
-
-Foxim
-
-111
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -15269,10 +15520,12 @@ alimentare
 NON
 PERTINENTE
 
-112
+115
 
 Limite massimo Tessuto campione
 di residuo
+
+817.022.13
 
 Altre norme
 
@@ -15322,7 +15575,9 @@ contro gli endoparassiti
 
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -15351,11 +15606,17 @@ alimentare
 Bovini
 
 Furosemide
+Guaiacolo
 
 Limite massimo Tessuto campione
 di residuo
 
 Equidi
+Tutte le specie da
+produzione
+alimentare
+Tutti i ruminanti 50 µg/kg
+tranne i bovini
 
 Altre norme
 
@@ -15384,28 +15645,97 @@ Esclusivamente per via endovenosa.
 LMR non richiesto.
 NESSUNA
 
+Muscolo
+
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+
+Gamitromicina
+
+Gamitromicina
+
+Gamitromicina
+
+Gamitromicina
+
+Tutti i ruminanti
+tranne i bovini
+
+50 µg/kg
+
 Grasso
 
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-NESSUNA
+Gamitromicina
+
+Gamitromicina
+
+Tutti i ruminanti
+tranne i bovini
+
+300 µg/kg
+
+Fegato
 
 Gamitromicina
 
 Gamitromicina
 
-Tutte le specie da
-produzione
-alimentare
+Tutti i ruminanti
+tranne i bovini
+
+200 µg/kg
+
+Rene
+
+Gamitromicina
+
+Gamitromicina
+
 Bovini
+
 20 µg/kg
+
+Grasso
+
+116
+
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 Gamitromicina
 
@@ -15416,6 +15746,8 @@ Bovini
 200 µg/kg
 
 Fegato
+
+Agenti antinfettivi/Antibiotici
 
 Gamitromicina
 
@@ -15437,6 +15769,14 @@ Suini
 
 Muscolo
 
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+NESSUNA
+
 Gamitromicina
 
 Gamitromicina
@@ -15455,8 +15795,20 @@ Suini
 
 100 µg/kg
 
+Pelle
+
+Gamitromicina
+
+Gamitromicina
+
+Suini
+
+100 µg/kg
+
 Fegato
 
+L’LMR si riferisce a «pelle e
+grasso in proporzioni naturali».
 L’LMR si riferisce a «pelle e
 grasso in proporzioni naturali».
 NESSUNA
@@ -15473,24 +15825,50 @@ Rene
 
 NESSUNA
 
-Guaiacolo
+Gentamicina
 
-113
+Somma di
+gentamicina C1,
+gentamicina C1a,
+gentamicina C2 e
+gentamicina C2a
+Somma di
+gentamicina C1,
+gentamicina C1a,
+gentamicina C2 e
+gentamicina C2a
 
-817.022.13
+Pesci
 
+50 µg/kg
+
+Muscolo
+
+Per i pesci l’LMR del muscolo si
+riferisce a muscolo e pelle in
+proporzioni naturali.
+
+Fegato
+
+NESSUNA
+
+Gentamicina
+
+117
+
+Tutti i mammiferi 200 µg/kg
+da produzione
+alimentare
+
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
+Agenti antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
+
 Agenti
 antinfettivi/Antibiotici
 
@@ -15504,13 +15882,6 @@ attiva
 Residuo marcatore
 
 Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 Gentamicina
 
@@ -15534,39 +15905,35 @@ gentamicina C1,
 gentamicina C1a,
 gentamicina C2 e
 gentamicina C2a
-Somma di
-gentamicina C1,
-gentamicina C1a,
-gentamicina C2 e
-gentamicina C2a
-
-Pesci
-
-50 µg/kg
-
-Muscolo
-
-Per i pesci l’LMR del muscolo si
-riferisce a muscolo e pelle in
-proporzioni naturali.
-
-Agenti
-antinfettivi/Antibiotici
-
-Tutti i mammiferi 200 µg/kg
-da produzione
-alimentare
-
-Fegato
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
+NON
+PERTINENTE
 
 Tutti i mammiferi 750 µg/kg
 da produzione
 alimentare
+
+Gentamicina
+
+Gentamicina
+
+Gentamicina
+
+Gentianae radix, estratti
+standardizzati e relativi
+preparati
+Ginkgo biloba
+
+118
+
+NON
+PERTINENTE
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 Rene
 
@@ -15597,53 +15964,9 @@ NESSUNA
 Agenti
 antinfettivi/Antibiotici
 
-Gentamicina
-
-Gentamicina
-
-Gentamicina
-
-Gentamicina
-
-114
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Gentamicina
-
-Somma di
-gentamicina C1,
-gentamicina C1a,
-gentamicina C2 e
-gentamicina C2a
-NON
-PERTINENTE
-
 Tutti i mammiferi 50 µg/kg
 da produzione
 alimentare e i pesci
-
-Gentianae radix, estratti
-standardizzati e relativi
-preparati
-Ginkgo biloba
-
-NON
-PERTINENTE
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 Grasso
 
@@ -15678,15 +16001,16 @@ veterinari omeopatici preparati
 secondo la farmacopea omeopatica,
 a concentrazioni nei prodotti non
 superiori all’uno per mille.
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
-LMR non richiesto.
-NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Ginseng
 
@@ -15717,22 +16041,102 @@ magnesio
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-115
+Glicerofosfato di
+manganese
 
 NON
 PERTINENTE
 
+Glicerofosfato di
+potassio
+
+NON
+PERTINENTE
+
+Glicerofostato di sodio
+
+NON
+PERTINENTE
+
+Glicerol formale
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+119
+
+NON
+PERTINENTE
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
 817.022.13
+
+Classificazione terapeutica
+
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
+LMR non richiesto.
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso orale.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 NON
 PERTINENTE
@@ -15758,28 +16162,6 @@ attiva
 Residuo marcatore
 
 Specie animale
-
-Glicerofosfato di
-manganese
-
-NON
-PERTINENTE
-
-Glicerofosfato di
-potassio
-
-NON
-PERTINENTE
-
-Glicerofostato di sodio
-
-NON
-PERTINENTE
-
-Glicerol formale
-
-NON
-PERTINENTE
 
 Glicina
 
@@ -15811,109 +16193,7 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 Equidi
-
-116
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso orale.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
 
 Glucoeptonato di ferro
 
@@ -15935,6 +16215,13 @@ Gluconato di magnesio
 NON
 PERTINENTE
 
+120
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
 Tutte le specie da
 produzione
 alimentare
@@ -15950,18 +16237,83 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
 
 Gluconato di manganese NON
 PERTINENTE
@@ -15986,7 +16338,57 @@ di calcio
 NON
 PERTINENTE
 
-117
+Gluconolattato di calcio
+
+NON
+PERTINENTE
+
+Glucuronato di 2amminoetanolo
+
+NON
+PERTINENTE
+
+Glucuronato di potassio
+
+NON
+PERTINENTE
+
+Glutammato di calcio
+
+NON
+PERTINENTE
+
+121
+
+Specie animale
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 
 Limite massimo Tessuto campione
 di residuo
@@ -15996,34 +16398,6 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
 
 NON
 PERTINENTE
@@ -16061,6 +16435,34 @@ LMR non richiesto.
 
 NESSUNA
 
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
 817.022.13
 
 Derrate alimentari e oggetti d’uso
@@ -16069,53 +16471,6 @@ Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
-
-Specie animale
-
-Gluconolattato di calcio
-
-NON
-PERTINENTE
-
-Glucuronato di 2amminoetanolo
-
-NON
-PERTINENTE
-
-Glucuronato di potassio
-
-NON
-PERTINENTE
-
-Glutammato di calcio
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 
 Glutammato di magnesio NON
 PERTINENTE
@@ -16133,80 +16488,6 @@ Gomma adragante
 
 NON
 PERTINENTE
-
-118
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
 
 Gonadotropina sierica
 di cavalla gravida
@@ -16226,59 +16507,37 @@ naturale e analoghi
 sintetici)
 Gonadotropina urinaria
 menopausale umana
-Guanosina e derivati 5'monofosfati, 5'-bifosfati
-e 5'-trifosfati
-Hamamelis virginiana
 
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Bovini
-
-Harpagophytum
-procumbens
+122
 
 NON
 PERTINENTE
 
-119
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-Tutte le specie da
-produzione
-alimentare
+Specie animale
 
 Limite massimo Tessuto campione
 di residuo
-
-817.022.13
 
 Altre norme
 
 Classificazione terapeutica
 
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
 NON
 PERTINENTE
 
@@ -16302,6 +16561,21 @@ NESSUNA
 
 NON
 PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
 NON
 PERTINENTE
 
@@ -16309,6 +16583,9 @@ LMR non richiesto.
 
 NESSUNA
 
+NON
+PERTINENTE
+
 LMR non richiesto.
 
 NESSUNA
@@ -16316,27 +16593,21 @@ NESSUNA
 NON
 PERTINENTE
 
-LMR non richiesto. Da usare
+LMR non richiesto.
+
 NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni nei prodotti non
-superiori a una parte su dieci.
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
+
+Bovini
 
 NON
 PERTINENTE
 
-817.022.13
+LMR non richiesto.
 
-Derrate alimentari e oggetti d’uso
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -16344,6 +16615,50 @@ attiva
 Residuo marcatore
 
 Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+NESSUNA
+
+Guanosina e derivati 5'- NON
+monofosfati, 5'-bifosfati PERTINENTE
+e 5'-trifosfati
+Hamamelis virginiana
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NON
+PERTINENTE
+
+Harpagophytum
+procumbens
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
 
 Harunga
 madagascariensis
@@ -16371,20 +16686,6 @@ Hyperici oleum
 NON
 PERTINENTE
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-Hypericum perforatum
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
 Tutte le specie da
 produzione
 alimentare
@@ -16392,6 +16693,20 @@ Tutte le specie da
 produzione
 alimentare
 
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni nei prodotti non
+superiori a una parte su dieci.
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
 LMR non richiesto. Da usare
 NESSUNA
 esclusivamente nei medicinali
@@ -16406,24 +16721,34 @@ Esclusivamente ad uso topico.
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
+LMR non richiesto.
+Esclusivamente ad uso topico.
+
+123
+
+817.022.13
+
+NESSUNA
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Hypericum perforatum
 
 NON
 PERTINENTE
 
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
-LMR non richiesto. Sono esclusi i NESSUNA
-composti aromatici e quelli insaturi.
-
-Bovini
+Tutte le specie da
+produzione
+alimentare
 
 NON
 PERTINENTE
@@ -16439,37 +16764,55 @@ composti aliciclici
 NON
 Idroclorotiazide
 PERTINENTE
-
-120
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-LMR non richiesto.
-
-Classificazione terapeutica
-
-NESSUNA
-
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
 Idrocortisone
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
 
 NON
 PERTINENTE
 
+Bovini
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+Esclusivamente ad uso topico.
+
+NESSUNA
+
+Latte
+
+Esclusivamente per uso
+intramammario
+
+Corticoidi/Glucocorticoidi
+
+NON
+PERTINENTE
+
+L’LMR non richiesto per tutti i
+tessuti eccetto il latte.
+Esclusivamente per uso
+intramammario
+
+Corticoidi/Glucocorticoidi
+
 Idrocortisone aceponato
 
 Idrocortisone aceponato
+
+124
 
 Limite massimo Tessuto campione
 di residuo
@@ -16487,6 +16830,30 @@ NON
 Tutti i Ruminanti,
 PERTINENTE
 Equidi
+
+Altre norme
+
+Classificazione terapeutica
+
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
+LMR non richiesto. Sono esclusi i NESSUNA
+composti aromatici e quelli insaturi.
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Idrossiacetato di
 alluminio
@@ -16514,9 +16881,15 @@ Idrossi-etil-salicilato
 NON
 PERTINENTE
 
-121
+15-idrossistearato di
+polietilenglicole
 
-Specie animale
+NON
+PERTINENTE
+
+Imidocarb
+
+Imidocarb
 
 Tutte le specie da
 produzione
@@ -16534,103 +16907,70 @@ Tutte le specie da
 produzione
 alimentare tranne i
 pesci
-
-817.022.13
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-NESSUNA
-
-Latte
-
-Esclusivamente per uso
-intramammario
-
-Corticoidi/Glucocorticoidi
-
-NON
-PERTINENTE
-
-L’LMR non richiesto per tutti i
-tessuti eccetto il latte.
-Esclusivamente per uso
-intramammario
-LMR non richiesto.
-
-Corticoidi/Glucocorticoidi
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Altre norme
-
-Classificazione terapeutica
-
-15-idrossistearato di
-polietilenglicole
-
-NON
-PERTINENTE
-
-Imidocarb
-
-Imidocarb
-
 Tutte le specie da
 produzione
 alimentare
 Bovini
 300 µg/kg
+
+Imidocarb
+
+Imidocarb
+
+Bovini
+
+Imidocarb
+
+Imidocarb
+
+Bovini
+
+125
+
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso topico.
+
+NESSUNA
 
 NON
 PERTINENTE
@@ -16650,13 +16990,41 @@ Grasso
 
 NESSUNA
 
-Bovini
-
 2000 µg/kg
 
 Fegato
 
 NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Imidocarb
 
 Imidocarb
 
@@ -16710,76 +17078,6 @@ Ovini
 
 Fegato
 
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-Agenti
-antiparassitari/Agenti attivi
-contro i protozoi
-
-Imidocarb
-
-Imidocarb
-
-Bovini
-
-Imidocarb
-
-Imidocarb
-
-Imidocarb
-
-122
-
-Limite massimo Tessuto campione
-di residuo
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Imidocarb
 
 Imidocarb
@@ -16788,6 +17086,17 @@ Ovini
 
 1500 µg/kg
 
+Rene
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
 Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
@@ -16796,10 +17105,22 @@ LMR non richiesto.
 Agenti
 antiparassitari/Agenti attivi
 contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
+Agenti
+antiparassitari/Agenti attivi
+contro i protozoi
 NESSUNA
-
-NON
-PERTINENTE
 
 LMR non richiesto.
 
@@ -16811,10 +17132,33 @@ e 5'-trifosfati
 NON
 Inositolo
 PERTINENTE
+
+126
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
 NON
-Iodio e suoi composti
 PERTINENTE
-inorganici inclusi: Ioduro di sodio e
+NON
+PERTINENTE
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Iodio e suoi composti
+NON
+inorganici inclusi: PERTINENTE
+Ioduro di sodio e
 potassio- Iodato di sodio e
 potassio - Iodofori incluso
 il polivinilpirrolidone iodio
@@ -16836,39 +17180,32 @@ Isobutano
 NON
 PERTINENTE
 
-123
+Isoeugenolo
 
-Rene
+Isoeugenolo
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
+Isoflurano
 
 NON
 PERTINENTE
-
 NON
 PERTINENTE
 
-LMR non richiesto.
+Isoleucina
 
-NESSUNA
+127
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
+
 Tutte le specie da
 produzione
 alimentare
@@ -16880,6 +17217,21 @@ LMR non richiesto.
 
 NESSUNA
 
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Pesce
+6000 µg/kg
+
 NON
 PERTINENTE
 
@@ -16897,6 +17249,39 @@ NESSUNA
 NON
 PERTINENTE
 
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Muscolo e pelle
+in proporzioni
+naturali
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+NESSUNA
+
+Agenti attivi sul sistema
+nervoso/Agenti attivi sul
+sistema nervoso centrale
+NESSUNA
+
+Equidi
+Tutte le specie da
+produzione
+alimentare
+
+LMR non richiesto. Usato
+esclusivamente come anestetico.
 LMR non richiesto.
 
 NESSUNA
@@ -16912,76 +17297,6 @@ Residuo marcatore
 
 Specie animale
 
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Isoeugenolo
-
-Isoeugenolo
-
-Pesce
-
-6000 µg/kg
-
-NESSUNA
-
-Isoflurano
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Equidi
-
-Muscolo e pelle
-in proporzioni
-naturali
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Agenti attivi sul sistema
-nervoso/Agenti attivi sul
-sistema nervoso centrale
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-NESSUNA
-Esclusivamente per uso terapeutico
-ai sensi della direttiva 96/22/CEE
-del Consiglio.
-LMR non richiesto.
-NESSUNA
-Esclusivamente per uso terapeutico
-ai sensi della direttiva 96/22/CEE
-del Consiglio.
-LMR non richiesto.
-NESSUNA
-
-Isoleucina
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Bovini
-
 Isopropanolo
 
 NON
@@ -16991,6 +17306,11 @@ Isossisuprina
 
 NON
 PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Bovini
 
 Isossisuprina
 
@@ -17021,35 +17341,6 @@ Tutti i mammiferi 30 µg/kg
 da produzione
 alimentare
 
-124
-
-Muscolo
-
-LMR non richiesto. Usato
-esclusivamente come anestetico.
-LMR non richiesto.
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-NESSUNA
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
 Ivermectina
 
 22, 23-Diidroavermectina B1a
@@ -17070,6 +17361,73 @@ alimentare
 
 Fegato
 
+128
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+NESSUNA
+Esclusivamente per uso terapeutico
+ai sensi della direttiva 96/22/CEE
+del Consiglio.
+LMR non richiesto.
+NESSUNA
+Esclusivamente per uso terapeutico
+ai sensi della direttiva 96/22/CEE
+del Consiglio.
+LMR non richiesto.
+NESSUNA
+
+Muscolo
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Per i suini l’LMR del grasso si
+Agenti
+riferisce a «pelle e grasso in
+antiparassitari/Agenti attivi
+proporzioni naturali». Da non
+contro gli endo- ed
+utilizzare in animali che producono ectoparassiti
+latte destinato al consumo umano.
+Agenti
+Da non utilizzare in animali che
+producono latte destinato al
+antiparassitari/Agenti attivi
+consumo umano.
+contro gli endo- ed
+ectoparassiti
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
 Ivermectina
 
 22, 23-Diidroavermectina B1a
@@ -17078,12 +17436,7 @@ Tutti i mammiferi 30 µg/kg
 da produzione
 alimentare
 
-Rene
-
 Jecoris oleum
-
-NON
-PERTINENTE
 
 NON
 PERTINENTE
@@ -17106,6 +17459,8 @@ NON
 PERTINENTE
 NON
 PERTINENTE
+NON
+PERTINENTE
 
 Tutte le specie da
 produzione
@@ -17120,52 +17475,50 @@ Bovini
 
 Ketoprofene
 Ketoprofene
+Lachnanthes tinctoria
 
-125
+Lanolina
+
+129
+
+NON
+PERTINENTE
 
 Equidi
 Suini
+Tutte le specie da
+produzione
+alimentare
+
+Tutte le specie da
+produzione
+alimentare
 
 Limite massimo Tessuto campione
 di residuo
 
-Altre norme
-
 817.022.13
+
+Altre norme
 
 Classificazione terapeutica
 
-Per i suini l’LMR del grasso si
-Agenti
-antiparassitari/Agenti attivi
-riferisce a «pelle e grasso in
-proporzioni naturali». Da non
-contro gli endo- ed
-utilizzare in animali che producono ectoparassiti
-latte destinato al consumo umano.
-Agenti
+Rene
+
 Da non utilizzare in animali che
 producono latte destinato al
-antiparassitari/Agenti attivi
 consumo umano.
-contro gli endo- ed
-ectoparassiti
-Agenti
-Da non utilizzare in animali che
-producono latte destinato al
-antiparassitari/Agenti attivi
-consumo umano.
-contro gli endo- ed
-ectoparassiti
+
+NON
+PERTINENTE
+
 LMR non richiesto.
-NESSUNA
 Esclusivamente ad uso topico.
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
 NESSUNA
 
 NON
@@ -17177,6 +17530,15 @@ NESSUNA
 
 NON
 PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+NON
+PERTINENTE
 NON
 PERTINENTE
 NON
@@ -17192,6 +17554,19 @@ NESSUNA
 
 LMR non richiesto.
 
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni nei prodotti non
+superiori all’uno per mille.
+LMR non richiesto.
 NESSUNA
 
 817.022.13
@@ -17205,35 +17580,25 @@ Residuo marcatore
 
 Specie animale
 
-Lachnanthes tinctoria
+Limite massimo Tessuto campione
+di residuo
 
-NON
-PERTINENTE
+Altre norme
 
-Tutte le specie da
-produzione
-alimentare
-
-NON
-PERTINENTE
-
-Lanolina
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
+Classificazione terapeutica
 
 Lasalocid
 
 Lasalocid A
 
-Tutte le specie da
-produzione
-alimentare
 Bovini
+
 10 µg/kg
+
+Muscolo
+
+Agenti
+antinfettivi/Antibiotici
 
 Lasalocid
 
@@ -17275,6 +17640,20 @@ Pollame
 
 Muscolo
 
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+NESSUNA
+
 Lasalocid
 
 Lasalocid A
@@ -17295,77 +17674,6 @@ Pollame
 
 Pelle
 
-126
-
-Limite massimo Tessuto campione
-di residuo
-
-Muscolo
-
-Altre norme
-
-Classificazione terapeutica
-
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni nei prodotti non
-superiori all’uno per mille.
-LMR non richiesto.
-NESSUNA
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-NESSUNA
-L’LMR si riferisce a «pelle e
-grasso».
-L’LMR si riferisce a «pelle e
-grasso».
-
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Lasalocid
 
 Lasalocid A
@@ -17376,6 +17684,10 @@ Pollame
 
 Fegato
 
+L’LMR si riferisce a «pelle e
+grasso».
+L’LMR si riferisce a «pelle e
+grasso».
 NESSUNA
 
 Lasalocid
@@ -17407,35 +17719,57 @@ Lauri folii aetheroleum
 NON
 PERTINENTE
 
+Tutte le specie da
+produzione
+alimentare
+
 NON
 PERTINENTE
 
 LMR non richiesto.
+
+130
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Lauri fructus
 
 NON
 PERTINENTE
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
 Lauril solfato
 d’ammonio
 
 NON
 PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
 
 Lauril solfato di sodio
 
@@ -17454,17 +17788,65 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
+Bovini
+
+Lavandulae aetheroleum NON
+PERTINENTE
+Lecirelina
+Lecirelina
+Lecirelina
+Lectina estratta dal
+fagiolo comune
+(Phaseolus vulgaris)
+Lespedeza capitata
+Leucina
+
+131
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+Conigli
+Equidi
+Suini
 Tutte le specie da
 produzione
 alimentare
-Bovini
+Tutte le specie da
+produzione
+alimentare
 
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
 NESSUNA
 
 NON
@@ -17488,6 +17870,8 @@ NON
 PERTINENTE
 NON
 PERTINENTE
+NON
+PERTINENTE
 
 LMR non richiesto.
 
@@ -17500,62 +17884,6 @@ NESSUNA
 LMR non richiesto.
 
 NESSUNA
-
-Lavandulae aetheroleum NON
-PERTINENTE
-Lecirelina
-Lecirelina
-Lecirelina
-
-127
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Conigli
-Equidi
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Lectina estratta dal
-fagiolo comune
-(Phaseolus vulgaris)
-Lespedeza capitata
-
-NON
-PERTINENTE
-
-Suini
-
-NON
-PERTINENTE
-
-Leucina
-
-NON
-PERTINENTE
-
-Levamisolo
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
 
 LMR non richiesto.
 Esclusivamente ad uso orale.
@@ -17576,278 +17904,6 @@ LMR non richiesto.
 
 NESSUNA
 
-Levamisolo
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Bovini
-10 µg/kg
-
-Muscolo
-
-Levamisolo
-
-Levamisolo
-
-Bovini
-
-10 µg/kg
-
-Grasso
-
-Levamisolo
-
-Levamisolo
-
-Bovini
-
-100 µg/kg
-
-Fegato
-
-Levamisolo
-
-Levamisolo
-
-Bovini
-
-10 µg/kg
-
-Rene
-
-Levamisolo
-
-Levamisolo
-
-Ovini
-
-10 µg/kg
-
-Muscolo
-
-Levamisolo
-
-Levamisolo
-
-Ovini
-
-10 µg/kg
-
-Grasso
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-128
-
-Limite massimo Tessuto campione
-di residuo
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Levamisolo
-
-Levamisolo
-
-Ovini
-
-100 µg/kg
-
-Fegato
-
-Levamisolo
-
-Levamisolo
-
-Ovini
-
-10 µg/kg
-
-Rene
-
-Levamisolo
-
-Levamisolo
-
-Pollame
-
-10 µg/kg
-
-Muscolo
-
-Levamisolo
-
-Levamisolo
-
-Pollame
-
-10 µg/kg
-
-Grasso
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Levamisolo
-
-Levamisolo
-
-Pollame
-
-100 µg/kg
-
-Fegato
-
-Levamisolo
-
-Levamisolo
-
-Pollame
-
-10 µg/kg
-
-Rene
-
-Levamisolo
-
-Levamisolo
-
-Suini
-
-10 µg/kg
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-L’LMR si riferisce a «pelle e
-grasso in proporzioni naturali».
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-NESSUNA
-
-Levamisolo
-
-Levamisolo
-
-Suini
-
-10 µg/kg
-
-Grasso
-
-L’LMR si riferisce a «pelle e
-grasso in proporzioni naturali».
-
-Levamisolo
-
-Levamisolo
-
-Suini
-
-100 µg/kg
-
-Fegato
-
-NESSUNA
-
-129
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
 817.022.13
 
 Derrate alimentari e oggetti d’uso
@@ -17865,6 +17921,255 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Levamisolo
+
+Levamisolo
+
+Bovini
+
+10 µg/kg
+
+Muscolo
+
+Levamisolo
+
+Levamisolo
+
+Bovini
+
+10 µg/kg
+
+Grasso
+
+Levamisolo
+
+Levamisolo
+
+Bovini
+
+100 µg/kg
+
+Fegato
+
+Levamisolo
+
+Levamisolo
+
+Bovini
+
+10 µg/kg
+
+Rene
+
+Levamisolo
+
+Levamisolo
+
+Ovini
+
+10 µg/kg
+
+Muscolo
+
+Levamisolo
+
+Levamisolo
+
+Ovini
+
+10 µg/kg
+
+Grasso
+
+Levamisolo
+
+Levamisolo
+
+Ovini
+
+100 µg/kg
+
+Fegato
+
+Levamisolo
+
+Levamisolo
+
+Ovini
+
+10 µg/kg
+
+Rene
+
+Levamisolo
+
+Levamisolo
+
+Pollame
+
+10 µg/kg
+
+Muscolo
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+132
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Levamisolo
+
+Levamisolo
+
+Pollame
+
+10 µg/kg
+
+Grasso
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Levamisolo
+
+Levamisolo
+
+Pollame
+
+100 µg/kg
+
+Fegato
+
+Levamisolo
+
+Levamisolo
+
+Pollame
+
+10 µg/kg
+
+Rene
+
+Levamisolo
+
+Levamisolo
+
+Suini
+
+10 µg/kg
+
+Muscolo
+
+L’LMR si riferisce a «pelle e
+grasso in proporzioni naturali».
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+NESSUNA
+
+Levamisolo
+
+Levamisolo
+
+Suini
+
+10 µg/kg
+
+Grasso
+
+L’LMR si riferisce a «pelle e
+grasso in proporzioni naturali».
+
+Levamisolo
+
+Levamisolo
+
+Suini
+
+100 µg/kg
+
+Fegato
+
+NESSUNA
 
 Levamisolo
 
@@ -17892,107 +18197,42 @@ PERTINENTE
 NON
 PERTINENTE
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-NESSUNA
-
 LMR non richiesto.
 Esclusivamente per via endovenosa.
 LMR non richiesto.
 NESSUNA
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-NESSUNA
-Esclusivamente per anestesia locoregionale.
-Agenti
-Per il pesce l’LMR del muscolo
-antinfettivi/Antibiotici
-si riferisce a «muscolo e pelle in
-proporzioni naturali».
-Agenti
-L’LMR non si applica al pesce.
-antinfettivi/Antibiotici
-Per suini e pollame l’LMR si
-riferisce a «pelle e grasso in
-proporzioni naturali».
-L’LMR non si applica al pesce.
-Agenti
-antinfettivi/Antibiotici
-
 Levotiroxina
-Lidocaina
 
-NON
-PERTINENTE
-
-Lincomicina
-
-Lincomicina
-
-Lincomicina
-
-Lincomicina
-
-Lincomicina
-
-Lincomicina
-
-Lincomicina
-
-Lincomicina
-
-Lincomicina
-
-Lincomicina
-
-130
+133
 
 Tutti i mammiferi
 da produzione
 alimentare
-Equidi
-Tutte le specie da 100 µg/kg
-produzione
-alimentare
-Tutte le specie da 50 µg/kg
-produzione
-alimentare
-
-Muscolo
-
-Tutte le specie da 500 µg/kg
-produzione
-alimentare
-Tutte le specie da 1500 µg/kg
-produzione
-alimentare
-Tutte le specie da 150 µg/kg
-produzione
-alimentare
-
-Fegato
-
-Grasso
-
-Rene
-
-L’LMR non si applica al pesce.
 
 Agenti
-antinfettivi/Antibiotici
-
-Latte
-
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
 NESSUNA
 
-Agenti
-antinfettivi/Antibiotici
+817.022.13
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -18000,6 +18240,45 @@ attiva
 Residuo marcatore
 
 Specie animale
+
+Lidocaina
+
+NON
+PERTINENTE
+
+Equidi
+
+NON
+PERTINENTE
+
+Lincomicina
+
+Lincomicina
+
+Muscolo
+
+Lincomicina
+
+Lincomicina
+
+Tutte le specie da 100 µg/kg
+produzione
+alimentare
+Tutte le specie da 50 µg/kg
+produzione
+alimentare
+
+Lincomicina
+
+Lincomicina
+
+Lincomicina
+
+Lincomicina
+
+Lincomicina
+
+Lincomicina
 
 Lincomicina
 
@@ -18015,12 +18294,15 @@ Lisina
 NON
 PERTINENTE
 
-Lobaria pulmonaria
+134
 
-NON
-PERTINENTE
-
-Tutte le specie da 50 µg/kg
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
 produzione
 alimentare
 Tutte le specie da
@@ -18032,49 +18314,57 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
-
-Lobelina
-
-NON
-PERTINENTE
-
-Lufenuron
-
-Lufenuron
-(isomeri RS)
-
-Luprostiolo
-
-NON
-PERTINENTE
-
-Magnesio
-
-NON
-PERTINENTE
-
-131
 
 Limite massimo Tessuto campione
 di residuo
 
-Tutte le specie da
-produzione
-alimentare
-Pesci
-1350 µg/kg
-Tutti i mammiferi
-da produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-817.022.13
+Grasso
 
 Altre norme
 
 Classificazione terapeutica
+
+LMR non richiesto.
+NESSUNA
+Esclusivamente per anestesia locoregionale.
+Agenti
+Per il pesce l’LMR del muscolo
+si riferisce a «muscolo e pelle in
+antinfettivi/Antibiotici
+proporzioni naturali».
+L’LMR non si applica al pesce.
+Agenti
+Per suini e pollame l’LMR si
+antinfettivi/Antibiotici
+riferisce a «pelle e grasso in
+proporzioni naturali».
+L’LMR non si applica al pesce.
+Agenti
+antinfettivi/Antibiotici
+
+500 µg/kg
+
+Fegato
+
+1500 µg/kg
+
+Rene
+
+L’LMR non si applica al pesce.
+
+Agenti
+antinfettivi/Antibiotici
+
+150 µg/kg
+
+Latte
+
+NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+50 µg/kg
 
 Uova
 
@@ -18097,8 +18387,98 @@ LMR non richiesto.
 
 NESSUNA
 
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Lobaria pulmonaria
+
 NON
 PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+
+Lobelina
+
+NON
+PERTINENTE
+
+NON
+PERTINENTE
+
+Lufenuron
+
+Lufenuron
+(isomeri RS)
+
+Tutte le specie da
+produzione
+alimentare
+Pesci
+1350 µg/kg
+
+Luprostiolo
+
+NON
+PERTINENTE
+
+Magnesio
+
+NON
+PERTINENTE
+
+Majoranae herba
+
+NON
+PERTINENTE
+
+Malato di calcio
+
+NON
+PERTINENTE
+
+Mannitolo
+
+NON
+PERTINENTE
+
+135
+
+Tutti i mammiferi
+da produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+817.022.13
+
+Classificazione terapeutica
 
 LMR non richiesto. Da usare
 NESSUNA
@@ -18109,9 +18489,6 @@ a concentrazioni corrispondenti alla
 tintura madre e alle sue diluizioni.
 LMR non richiesto.
 NESSUNA
-
-NON
-PERTINENTE
 
 Muscolo e pelle in NESSUNA
 proporzioni naturali
@@ -18132,6 +18509,27 @@ LMR non richiesto.
 
 NESSUNA
 
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
 817.022.13
 
 Derrate alimentari e oggetti d’uso
@@ -18143,36 +18541,22 @@ Residuo marcatore
 
 Specie animale
 
-Majoranae herba
+Limite massimo Tessuto campione
+di residuo
 
-NON
-PERTINENTE
-
-Malato di calcio
-
-NON
-PERTINENTE
-
-Mannitolo
-
-NON
-PERTINENTE
+Altre norme
 
 Marboflossacina
 
 Marboflossacina
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 Bovini
+
 150 µg/kg
+
+Muscolo
+
+NESSUNA
 
 Marboflossacina
 
@@ -18254,39 +18638,32 @@ Suini
 
 Rene
 
-132
+Matricaria recutita e
+relativi preparati
 
-Limite massimo Tessuto campione
-di residuo
+NON
+PERTINENTE
 
-Altre norme
+Matricariae flos
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+136
+
+NON
+PERTINENTE
+NON
+PERTINENTE
 
 Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Muscolo
-
-NESSUNA
 
 Agenti
 antinfettivi/Antibiotici
@@ -18314,110 +18691,14 @@ antinfettivi/Antibiotici
 NESSUNA
 Agenti
 antinfettivi/Antibiotici
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Matricaria recutita e
-relativi preparati
-
-NON
-PERTINENTE
-
-Matricariae flos
-
-NON
-PERTINENTE
-
-Mebendazolo
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Caprini
-60 µg/kg
-
-Somma di
-mebendazolo,
-metil(5-(1-idrossi,
-1-fenil)metil-1Hbenzimidazol-2-il)
-carbammato e (2ammino-1Hbenzimidazol-5-il)
-fenilmetanone,
-espressi come
-mebendazolo
-equivalenti
-Caprini
-Somma di
-mebendazolo,
-metil(5-(1-idrossi,
-1-fenil)metil-1Hbenzimidazol-2-il)
-carbammato e (2ammino-1Hbenzimidazol-5-il)
-fenilmetanone,
-espressi come
-mebendazolo
-equivalenti
-
-Mebendazolo
-
-133
-
-Limite massimo Tessuto campione
-di residuo
-
-60 µg/kg
-
-817.022.13
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
+LMR non richiesto.
+NESSUNA
 LMR non richiesto.
 
 NESSUNA
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Grasso
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -18426,8 +18707,8 @@ Residuo marcatore
 
 Mebendazolo
 
-Somma di
 Caprini
+Somma di
 mebendazolo,
 metil(5-(1-idrossi,
 1-fenil)metil-1Hbenzimidazol-2-il)
@@ -18436,212 +18717,7 @@ fenilmetanone,
 espressi come
 mebendazolo
 equivalenti
-Somma di
 Caprini
-mebendazolo,
-metil(5-(1-idrossi,
-1-fenil)metil-1Hbenzimidazol-2-il)
-carbammato e (2ammino-1Hbenzimidazol-5-il)
-fenilmetanone,
-espressi come
-mebendazolo
-equivalenti
-
-Mebendazolo
-
-134
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-400 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-60 µg/kg
-
-Rene
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Mebendazolo
-
-Equidi
-Somma di
-mebendazolo,
-metil(5-(1-idrossi,
-1-fenil)metil-1Hbenzimidazol-2-il)
-carbammato e (2ammino-1Hbenzimidazol-5-il)
-fenilmetanone,
-espressi come
-mebendazolo
-equivalenti
-Equidi
-Somma di
-mebendazolo,
-metil(5-(1-idrossi,
-1-fenil)metil-1Hbenzimidazol-2-il)
-carbammato e (2ammino-1Hbenzimidazol-5-il)
-fenilmetanone,
-espressi come
-mebendazolo
-equivalenti
-
-Mebendazolo
-
-135
-
-Specie animale
-
-817.022.13
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-60 µg/kg
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-60 µg/kg
-
-Grasso
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Mebendazolo
-
-Somma di
-Equidi
-mebendazolo,
-metil(5-(1-idrossi,
-1-fenil)metil-1Hbenzimidazol-2-il)
-carbammato e (2ammino-1Hbenzimidazol-5-il)
-fenilmetanone,
-espressi come
-mebendazolo
-equivalenti
-Somma di
-Equidi
-mebendazolo,
-metil(5-(1-idrossi,
-1-fenil)metil-1Hbenzimidazol-2-il)
-carbammato e (2ammino-1Hbenzimidazol-5-il)
-fenilmetanone,
-espressi come
-mebendazolo
-equivalenti
-
-Mebendazolo
-
-136
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-400 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-60 µg/kg
-
-Rene
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Mebendazolo
-
-Ovini
-Somma di
-mebendazolo,
-metil(5-(1-idrossi,
-1-fenil)metil-1Hbenzimidazol-2-il)
-carbammato e (2ammino-1Hbenzimidazol-5-il)
-fenilmetanone,
-espressi come
-mebendazolo
-equivalenti
-Ovini
 Somma di
 mebendazolo,
 metil(5-(1-idrossi,
@@ -18655,6 +18731,284 @@ equivalenti
 Mebendazolo
 
 137
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+60 µg/kg
+
+Muscolo
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+60 µg/kg
+
+Grasso
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Mebendazolo
+
+Somma di
+Caprini
+mebendazolo,
+metil(5-(1-idrossi,
+1-fenil)metil-1Hbenzimidazol-2-il)
+carbammato e (2ammino-1Hbenzimidazol-5-il)
+fenilmetanone,
+espressi come
+mebendazolo
+equivalenti
+Somma di
+Caprini
+mebendazolo,
+metil(5-(1-idrossi,
+1-fenil)metil-1Hbenzimidazol-2-il)
+carbammato e (2ammino-1Hbenzimidazol-5-il)
+fenilmetanone,
+espressi come
+mebendazolo
+equivalenti
+
+Mebendazolo
+
+138
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+400 µg/kg
+
+Fegato
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+60 µg/kg
+
+Rene
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Mebendazolo
+
+Equidi
+Somma di
+mebendazolo,
+metil(5-(1-idrossi,
+1-fenil)metil-1Hbenzimidazol-2-il)
+carbammato e (2ammino-1Hbenzimidazol-5-il)
+fenilmetanone,
+espressi come
+mebendazolo
+equivalenti
+Equidi
+Somma di
+mebendazolo,
+metil(5-(1-idrossi,
+1-fenil)metil-1Hbenzimidazol-2-il)
+carbammato e (2ammino-1Hbenzimidazol-5-il)
+fenilmetanone,
+espressi come
+mebendazolo
+equivalenti
+
+Mebendazolo
+
+139
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+60 µg/kg
+
+Muscolo
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+60 µg/kg
+
+Grasso
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Mebendazolo
+
+Somma di
+Equidi
+mebendazolo,
+metil(5-(1-idrossi,
+1-fenil)metil-1Hbenzimidazol-2-il)
+carbammato e (2ammino-1Hbenzimidazol-5-il)
+fenilmetanone,
+espressi come
+mebendazolo
+equivalenti
+Somma di
+Equidi
+mebendazolo,
+metil(5-(1-idrossi,
+1-fenil)metil-1Hbenzimidazol-2-il)
+carbammato e (2ammino-1Hbenzimidazol-5-il)
+fenilmetanone,
+espressi come
+mebendazolo
+equivalenti
+
+Mebendazolo
+
+140
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+400 µg/kg
+
+Fegato
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+60 µg/kg
+
+Rene
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Mebendazolo
+
+Ovini
+Somma di
+mebendazolo,
+metil(5-(1-idrossi,
+1-fenil)metil-1Hbenzimidazol-2-il)
+carbammato e (2ammino-1Hbenzimidazol-5-il)
+fenilmetanone,
+espressi come
+mebendazolo
+equivalenti
+Ovini
+Somma di
+mebendazolo,
+metil(5-(1-idrossi,
+1-fenil)metil-1Hbenzimidazol-2-il)
+carbammato e (2ammino-1Hbenzimidazol-5-il)
+fenilmetanone,
+espressi come
+mebendazolo
+equivalenti
+
+Mebendazolo
+
+141
 
 Specie animale
 
@@ -18732,7 +19086,7 @@ Mecillinam
 Medicago sativa
 extractum
 
-138
+142
 
 NON
 PERTINENTE
@@ -18790,7 +19144,8 @@ PERTINENTE
 
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -18877,10 +19232,6 @@ Agenti
 antinfiammatori/Agenti
 antinfiammatori non
 steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
 
 Melissae folium
 
@@ -18924,21 +19275,9 @@ Rene
 
 NESSUNA
 
-Meloxicam
-
-Meloxicam
-
-Bovini
-
-15 µg/kg
-
-Latte
-
-NESSUNA
-
 Melissae aetheroleum
 
-139
+143
 
 817.022.13
 
@@ -18966,6 +19305,18 @@ Meloxicam
 
 Meloxicam
 
+Bovini
+
+15 µg/kg
+
+Latte
+
+NESSUNA
+
+Meloxicam
+
+Meloxicam
+
 Caprini
 
 20 µg/kg
@@ -19034,18 +19385,6 @@ Fegato
 
 NESSUNA
 
-Meloxicam
-
-Meloxicam
-
-Conigli
-
-65 µg/kg
-
-Rene
-
-NESSUNA
-
 Agenti
 antinfiammatori/Agenti
 antinfiammatori non
@@ -19075,9 +19414,10 @@ antinfiammatori/Agenti
 antinfiammatori non
 steroidei
 
-140
+144
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -19099,6 +19439,18 @@ Meloxicam
 
 Meloxicam
 
+Conigli
+
+65 µg/kg
+
+Rene
+
+NESSUNA
+
+Meloxicam
+
+Meloxicam
+
 Equidi
 
 20 µg/kg
@@ -19166,76 +19518,55 @@ Suini
 Rene
 
 NESSUNA
+
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+
+145
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Menadione
 
 NON
 PERTINENTE
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
 Menbutone
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Bovini
-
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-141
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Menbutone
-
-Caprini
 
 Menthae arvensis
 aetheroleum
@@ -19250,6 +19581,13 @@ NON
 PERTINENTE
 NON
 PERTINENTE
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Bovini
 
 Menthae piperitae
 aetheroleum
@@ -19270,18 +19608,11 @@ PERTINENTE
 Menbutone
 Menbutone
 Menbutone
+Menbutone
 
-Mercaptamina cloridrato NON
-PERTINENTE
-Metamizolo
+146
 
-142
-
-4-Metilamminoantipirina
-
-Limite massimo Tessuto campione
-di residuo
-
+Caprini
 Equidi
 Ovini
 Suini
@@ -19295,11 +19626,9 @@ Tutte le specie da
 produzione
 alimentare
 Equidi
-Tutti i mammiferi
-da produzione
-alimentare
-Bovini
-100 µg/kg
+
+Limite massimo Tessuto campione
+di residuo
 
 Altre norme
 
@@ -19307,6 +19636,11 @@ Classificazione terapeutica
 
 NON
 PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
 NON
 PERTINENTE
 NON
@@ -19315,6 +19649,14 @@ NON
 PERTINENTE
 NON
 PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 LMR non richiesto.
 
@@ -19356,28 +19698,17 @@ PERTINENTE
 LMR non richiesto. Esclusivamente NESSUNA
 per uso intra-articolare ed epidurale
 come anestetico locale.
-LMR non richiesto.
-NESSUNA
 
-NON
-PERTINENTE
-Muscolo
-
-NESSUNA
-
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
+
+Mercaptamina cloridrato NON
+PERTINENTE
 
 Specie animale
 
@@ -19387,6 +19718,52 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Tutti i mammiferi
+da produzione
+alimentare
+Bovini
+100 µg/kg
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Muscolo
+
+NESSUNA
+
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+
+Metamizolo
+
+4-Metilamminoantipirina
 
 Metamizolo
 
@@ -19448,6 +19825,28 @@ Muscolo
 
 NESSUNA
 
+147
+
+817.022.13
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
 Metamizolo
 
 4-Metilamminoantipirina
@@ -19471,55 +19870,6 @@ Equidi
 Fegato
 
 NESSUNA
-
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-
-143
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 Metamizolo
 
@@ -19582,25 +19932,91 @@ Rene
 
 NESSUNA
 
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+Agenti
+antinfiammatori/Agenti
+antinfiammatori non
+steroidei
+
+148
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
 Metilbenzoato
 
 NON
 PERTINENTE
 
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metionato di rame
+
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
+Metilprednisolone
 NON
 PERTINENTE
 
-LMR non richiesto.
+Metionina
 
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
+NON
+PERTINENTE
 
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
+Migliolo
+
+NON
+PERTINENTE
+
+Millefolii herba
+
+NON
+PERTINENTE
 
 Tutte le specie da
 produzione
@@ -19609,54 +20025,115 @@ Bovini
 Bovini
 Bovini
 Bovini
+Bovini
+Equidi
+Equidi
+Equidi
+Equidi
+Equidi
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
+149
+
+Limite massimo Tessuto campione
+di residuo
+
+10 µg/kg
+10 µg/kg
+10 µg/kg
+10 µg/kg
+2 µg/kg
+10 µg/kg
+10 µg/kg
+10 µg/kg
+10 µg/kg
+2 µg/kg
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
 NESSUNA
 
 Muscolo
 Grasso
 Fegato
 Rene
+Latte
+Muscolo
+Grasso
+Fegato
+Rene
+Latte
+NON
+PERTINENTE
 
 NESSUNA
 NESSUNA
 NESSUNA
 NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
+NESSUNA
+LMR non richiesto.
 
 Corticoidi/Glucocorticoidi
 Corticoidi/Glucocorticoidi
 Corticoidi/Glucocorticoidi
 Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+Corticoidi/Glucocorticoidi
+NESSUNA
 
-144
+NON
+PERTINENTE
 
-10 µg/kg
-10 µg/kg
-10 µg/kg
-10 µg/kg
+LMR non richiesto.
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -19672,113 +20149,10 @@ Altre norme
 
 Classificazione terapeutica
 
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metionato di rame
-
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-Metilprednisolone
-NON
-PERTINENTE
-
-2 µg/kg
-10 µg/kg
-10 µg/kg
-10 µg/kg
-10 µg/kg
-2 µg/kg
-
-Latte
-Muscolo
-Grasso
-Fegato
-Rene
-Latte
-NON
-PERTINENTE
-
-NESSUNA
-NESSUNA
-NESSUNA
-NESSUNA
-NESSUNA
-NESSUNA
-LMR non richiesto.
-
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-Corticoidi/Glucocorticoidi
-NESSUNA
-
-Metionina
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Migliolo
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Millefolii herba
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
 Monensina
 
 Monensina A
 
-Bovini
-Equidi
-Equidi
-Equidi
-Equidi
-Equidi
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 Bovini
 
 2 µg/kg
@@ -19823,35 +20197,6 @@ Rene
 
 NESSUNA
 
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-
-145
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Monensina
 
 Monensina A
@@ -19866,121 +20211,102 @@ NESSUNA
 
 Monepantel
 
-Monepantel-sulfone Caprini
+Monepantelsulfone
 
-700 µg/kg
+Bovini
+
+300 µg/kg
 
 Muscolo
 
-NESSUNA
-
 Monepantel
 
-Monepantel-sulfone Caprini
+Monepantelsulfone
+
+Bovini
 
 7000 µg/kg
 
 Grasso
 
-NESSUNA
-
 Monepantel
 
-Monepantel-sulfone Caprini
+Monepantelsulfone
 
-5000 µg/kg
-
-Fegato
-
-NESSUNA
-
-Monepantel
-
-Monepantel-sulfone Caprini
+Bovini
 
 2000 µg/kg
 
+Fegato
+
+Monepantel
+
+Monepantelsulfone
+
+Bovini
+
+1000 µg/kg
+
 Rene
 
-NESSUNA
-
 Monepantel
 
-Monepantel-sulfone Caprini
+Monepantelsulfone
 
-170 µg/kg
-
-Latte
-
-NESSUNA
-
-Monepantel
-
-Monepantel-sulfone Ovini
+Caprini
 
 700 µg/kg
 
 Muscolo
 
-NESSUNA
-
-Monepantel
-
-Monepantel-sulfone Ovini
-
-7000 µg/kg
-
-Grasso
-
-NESSUNA
-
-Monepantel
-
-Monepantel-sulfone Ovini
-
-5000 µg/kg
-
-Fegato
-
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
+Da non utilizzare in animali
+che producono latte destinato
+al consumo umano.
 NESSUNA
 
 Agenti
 antinfettivi/Antibiotici
 Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
+antinfettivi/Antibiotici
 Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
+antinfettivi/Antibiotici
 Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
+antinfettivi/Antibiotici
 Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
+antinfettivi/Antibiotici
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
 
-146
+150
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
 
-Monepantel
+Specie animale
 
 Limite massimo Tessuto campione
 di residuo
@@ -19989,7 +20315,35 @@ Altre norme
 
 Classificazione terapeutica
 
-Monepantel-sulfone Ovini
+Monepantel
+
+Monepantelsulfone
+
+Caprini
+
+7000 µg/kg
+
+Grasso
+
+NESSUNA
+
+Monepantel
+
+Monepantelsulfone
+
+Caprini
+
+5000 µg/kg
+
+Fegato
+
+NESSUNA
+
+Monepantel
+
+Monepantelsulfone
+
+Caprini
 
 2000 µg/kg
 
@@ -19999,7 +20353,9 @@ NESSUNA
 
 Monepantel
 
-Monepantel-sulfone Ovini
+Monepantelsulfone
+
+Caprini
 
 170 µg/kg
 
@@ -20007,71 +20363,115 @@ Latte
 
 NESSUNA
 
+Monepantel
+
+Monepantelsulfone
+
+Ovini
+
+700 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Monepantel
+
+Monepantelsulfone
+
+Ovini
+
+7000 µg/kg
+
+Grasso
+
+NESSUNA
+
+Monepantel
+
+Monepantelsulfone
+
+Ovini
+
+5000 µg/kg
+
+Fegato
+
+NESSUNA
+
+Monepantel
+
+Monepantelsulfone
+
+Ovini
+
+2000 µg/kg
+
+Rene
+
+NESSUNA
+
+Monepantel
+
+Monepantelsulfone
+
+Ovini
+
+170 µg/kg
+
+Latte
+
+NESSUNA
+
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+Agenti antiparassitari/Agenti attivi contro gli
+endoparassiti
+
+151
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
 Monostearato di
 alluminio
 
 NON
 PERTINENTE
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-NESSUNA
-
 Monotioglicerolo
 
 NON
 PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
 
 Montanide
 
 NON
 PERTINENTE
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
 Morantel
-
-Somma di residui
-che possono essere
-idrolizzati in Nmetil-1,3propandiamina ed
-espressi come
-morantel
-equivalenti
-
-Muscolo
-
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-147
-
-Specie animale
-
-817.022.13
 
 Tutte le specie da
 produzione
@@ -20084,9 +20484,71 @@ produzione
 alimentare
 Tutti i ruminanti 100 µg/kg
 
-817.022.13
+Somma di residui
+che possono essere
+idrolizzati in Nmetil-1,3propandiamina ed
+espressi come
+morantel
+equivalenti
+Somma di residui Tutti i ruminanti
+che possono essere
+idrolizzati in Nmetil-1,3propandiamina ed
+espressi come
+morantel
+equivalenti
 
-Derrate alimentari e oggetti d’uso
+Morantel
+
+152
+
+Limite massimo Tessuto campione
+di residuo
+
+100 µg/kg
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Muscolo
+
+NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Grasso
+
+NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -20113,14 +20575,20 @@ idrolizzati in Nmetil-1,3propandiamina ed
 espressi come
 morantel
 equivalenti
+Mossidectina
+Bovini
 
 Morantel
 
 Morantel
 
-148
+Mossidectina
+
+153
 
 Specie animale
+
+817.022.13
 
 Limite massimo Tessuto campione
 di residuo
@@ -20128,16 +20596,6 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
-
-100 µg/kg
-
-Grasso
-
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
 
 800 µg/kg
 
@@ -20159,33 +20617,6 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Morantel
-
-Mossidectina
-
-Somma di residui Tutti i ruminanti
-che possono essere
-idrolizzati in Nmetil-1,3propandiamina ed
-espressi come
-morantel
-equivalenti
-Mossidectina
-Bovini
-
 50 µg/kg
 
 Latte
@@ -20202,6 +20633,33 @@ Muscolo
 
 NESSUNA
 
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Mossidectina
+
+Mossidectina
+
 Bovini
 
 500 µg/kg
@@ -20209,6 +20667,8 @@ Bovini
 Grasso
 
 NESSUNA
+
+Mossidectina
 
 Mossidectina
 
@@ -20244,57 +20704,6 @@ Latte
 
 NESSUNA
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-
-Mossidectina
-
-Mossidectina
-
-Mossidectina
-
-149
-
-Specie animale
-
-817.022.13
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Mossidectina
 
 Mossidectina
@@ -20330,6 +20739,56 @@ Equidi
 Fegato
 
 NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+
+154
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 Mossidectina
 
@@ -20378,55 +20837,6 @@ Ovini
 Fegato
 
 NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endo- ed
-ectoparassiti
-
-150
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 Mossidectina
 
@@ -20457,21 +20867,32 @@ Myristicae aetheroleum
 NON
 PERTINENTE
 
+Tutte le specie
+da produzione
+alimentare
+
 NON
 PERTINENTE
 
 LMR non richiesto.
 Solo per animali appena nati.
 
-Nafcillina
-
-Nafcillina
-
-Tutte le specie
-da produzione
-alimentare
-Tutti i ruminanti
-
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endo- ed
+ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli endo- ed
@@ -20481,6 +20902,32 @@ antiparassitari/Agenti attivi
 contro gli endo- ed
 ectoparassiti
 NESSUNA
+
+155
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Nafcillina
+
+Nafcillina
+
+Tutti i ruminanti
 
 300 µg/kg
 
@@ -20553,48 +21000,37 @@ LMR non richiesto.
 Esclusivamente ad uso topico.
 LMR non richiesto.
 
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Usato come eccipiente.
+
+NESSUNA
+
+Muscolo
+
+Per il pesce il MRL si riferisce a
+«muscolo e pelle in proporzioni
+naturali».
+
+Agenti
+antinfettivi/Antibiotici
+
 Natamicina
 n-butano
-
-151
-
-Equidi
-Tutte le specie da
-produzione
-alimentare
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-NESSUNA
-NESSUNA
-NESSUNA
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
 n-butanolo
 
 NON
@@ -20605,20 +21041,49 @@ framicetina)
 
 Neomicina B
 
-Neomicina (comprese
-framicetina)
+156
 
-Neomicina B
-
+Equidi
+Tutte le specie da
+produzione
+alimentare
 Tutte le specie da
 produzione
 alimentare
 Tutte le specie da 500 µg/kg
 produzione
 alimentare
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+NESSUNA
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Neomicina (comprese
+framicetina)
+
+Neomicina B
+
 Tutte le specie da 500 µg/kg
 produzione
 alimentare
+
+Grasso
 
 Neomicina (comprese
 framicetina)
@@ -20677,22 +21142,6 @@ Neostigmina
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
 NON
 PERTINENTE
 
@@ -20700,32 +21149,56 @@ LMR non richiesto.
 
 NESSUNA
 
-152
+Netobimina
+
+Somma di ossido
+di albendazolo,
+solfone di
+albendazolo e
+albendazolo 2amino solfone,
+indicata come
+albendazolo
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Bovini
+
+Muscolo
+
+Esclusivamente ad uso orale.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+157
 
 Limite massimo Tessuto campione
 di residuo
 
+100 µg/kg
+
 Altre norme
+
+817.022.13
 
 Classificazione terapeutica
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-Usato come eccipiente.
-
-NESSUNA
-
-Muscolo
-
-Per il pesce il MRL si riferisce a
 Agenti
-«muscolo e pelle in proporzioni
-antinfettivi/Antibiotici
-naturali».
 I LMR per grasso, fegato e rene
-Agenti
 non si applicano al pesce. Per suini antinfettivi/Antibiotici
 e pollame il LMR del grasso si
 riferisce a «pelle e grasso in
@@ -20735,92 +21208,6 @@ Agenti
 non si applicano al pesce.
 antinfettivi/Antibiotici
 
-Grasso
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Netobimina
-
-Somma di ossido
-di albendazolo,
-solfone di
-albendazolo e
-albendazolo 2amino solfone,
-indicata come
-albendazolo
-Somma di ossido
-di albendazolo,
-solfone di
-albendazolo e
-albendazolo 2amino solfone,
-indicata come
-albendazolo
-Somma di ossido
-di albendazolo,
-solfone di
-albendazolo e
-albendazolo 2amino solfone,
-indicata come
-albendazolo
-
-Bovini
-
-100 µg/kg
-
-Muscolo
-
-Esclusivamente ad uso orale.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Bovini
-
-100 µg/kg
-
-Grasso
-
-Esclusivamente ad uso orale.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Bovini
-
-1000 µg/kg
-
-Fegato
-
-Esclusivamente ad uso orale.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Netobimina
-
-Netobimina
-
-153
-
 817.022.13
 
 Derrate alimentari e oggetti d’uso
@@ -20865,6 +21252,30 @@ albendazolo
 
 Bovini
 
+100 µg/kg
+
+Grasso
+
+Esclusivamente ad uso orale.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Bovini
+
+1000 µg/kg
+
+Fegato
+
+Esclusivamente ad uso orale.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Bovini
+
 500 µg/kg
 
 Rene
@@ -20875,37 +21286,14 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Bovini
-
-100 µg/kg
-
-Latte
-
-Esclusivamente ad uso orale.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Ovini
-
-100 µg/kg
-
-Muscolo
-
-Esclusivamente ad uso orale.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
 Netobimina
 
 Netobimina
 
-154
+158
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -20947,6 +21335,30 @@ albendazolo 2amino solfone,
 indicata come
 albendazolo
 
+Bovini
+
+100 µg/kg
+
+Latte
+
+Esclusivamente ad uso orale.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Ovini
+
+100 µg/kg
+
+Muscolo
+
+Esclusivamente ad uso orale.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
 Ovini
 
 100 µg/kg
@@ -20959,35 +21371,11 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Ovini
-
-1000 µg/kg
-
-Fegato
-
-Esclusivamente ad uso orale.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Ovini
-
-500 µg/kg
-
-Rene
-
-Esclusivamente ad uso orale.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
 Netobimina
 
 Netobimina
 
-155
+159
 
 817.022.13
 
@@ -21016,14 +21404,48 @@ albendazolo e
 albendazolo 2amino solfone,
 indicata come
 albendazolo
+Somma di ossido
+di albendazolo,
+solfone di
+albendazolo e
+albendazolo 2amino solfone,
+indicata come
+albendazolo
+Somma di ossido
+di albendazolo,
+solfone di
+albendazolo e
+albendazolo 2amino solfone,
+indicata come
+albendazolo
 NON
 PERTINENTE
 NON
 PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
+
+Ovini
+
+1000 µg/kg
+
+Fegato
+
+Esclusivamente ad uso orale.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+Ovini
+
+500 µg/kg
+
+Rene
+
+Esclusivamente ad uso orale.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
 
 Ovini
 
@@ -21041,41 +21463,79 @@ NON
 PERTINENTE
 NON
 PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
 
 LMR non richiesto.
 Esclusivamente ad uso topico.
 LMR non richiesto.
 Esclusivamente ad uso topico.
-LMR non richiesto.
-Esclusivamente ad uso topico.
-LMR non richiesto.
 
 NESSUNA
 
-LMR non richiesto.
-Esclusivamente ad uso topico.
-NESSUNA
+Netobimina
 
-NESSUNA
+Netobimina
 
 Nicobossile
 Nicotinato di metile
-Nicotinato di metile
-Nitrato di potassio
-Nitrito di sodio
+
+160
 
 Equidi
 Bovini
+
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Nicotinato di metile
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
 Equidi
+
+Nitrato di potassio
+Nitrito di sodio
+
+Limite massimo Tessuto campione
+di residuo
+
 Tutte le specie da
 produzione
 alimentare
 Bovini
 
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso topico.
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+Esclusivamente ad uso topico.
+NESSUNA
+
+NESSUNA
+
 Nitroxinil
 
 NON
@@ -21113,40 +21573,6 @@ Bovini
 Fegato
 
 NESSUNA
-
-156
-
-NESSUNA
-NESSUNA
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
 
 Nitroxinil
 
@@ -21195,6 +21621,52 @@ Ovini
 Grasso
 
 NESSUNA
+
+161
+
+817.022.13
+
+NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 Nitroxinil
 
@@ -21260,61 +21732,6 @@ Bovini
 
 Grasso
 
-LMR non richiesto.
-Esclusivamente ad uso topico.
-Esclusivamente per scopi
-terapeutici e zootecnici.
-Esclusivamente per scopi
-terapeutici e zootecnici.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-NESSUNA
-
-157
-
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Norgestomet
 
 Norgestomet
@@ -21359,16 +21776,15 @@ Novobiocina
 
 NON
 PERTINENTE
-NON
-APPLICABILE
 
 Bovini
 
-NON
-PERTINENTE
-NON
-APPLICABILE
-
+LMR non richiesto.
+Esclusivamente ad uso topico.
+Esclusivamente per scopi
+terapeutici e zootecnici.
+Esclusivamente per scopi
+terapeutici e zootecnici.
 Esclusivamente per scopi
 terapeutici e zootecnici.
 Esclusivamente per scopi
@@ -21379,45 +21795,53 @@ Esclusivamente per uso
 intramammario.
 L’LMR non richiesto per tutti i
 tessuti eccetto il latte.
-LMR non richiesto.
-Esclusivamente per uso cutaneo.
 
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
-Agenti attivi sull’apparato
-riproduttivo
 Agenti
-antinfettivi/Antibiotici
+antiparassitari/Agenti attivi
+contro gli endoparassiti
 Agenti
-antinfettivi/Antibiotici
-Agenti antinfettivi/
-Antisettici
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+NESSUNA
 
-NON
-APPLICABILE
-
-LMR non richiesto.
-Esclusivamente per uso cutaneo.
-
-Agenti antinfettivi/
-Antisettici
+162
 
 NON
 PERTINENTE
 
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
-LMR non richiesto.
-NESSUNA
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
+Agenti attivi sull’apparato
+riproduttivo
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Octenidina dicloridrato
+
+NON
+APPLICABILE
+
 Octenidina dicloridrato
 
 NON
@@ -21428,38 +21852,23 @@ Okoubaka aubrevillei
 NON
 PERTINENTE
 
+Tutti i mammiferi
+da produzione
+alimentare
+Tutti i mammiferi
+da produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
 Oleato di zinco
 
 NON
 PERTINENTE
 
-158
-
-Tutti i mammiferi
-da produzione
-alimentare
-Tutti i mammiferi
-da produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-Tutte le specie da
-produzione
-alimentare
-
 NON
 PERTINENTE
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
 
 Oleiloleato
 
@@ -21486,45 +21895,17 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
+Tutte le specie da
+produzione
+alimentare
 Equidi
 
-Orgoteina
+163
 
 NON
 PERTINENTE
 NON
 PERTINENTE
-NON
-PERTINENTE
-
-Ormone follicolo
-stimolante (FSH
-naturale ottenibile da
-tutte le specie e FSH
-sintetico)
-Ormone luteinizzante
-(LH naturale da tutte
-le specie e analoghi
-sintetici)
-Ormone rilasciante la
-gonadotropina
-
-NON
-PERTINENTE
-
-Ornitina
-
-NON
-PERTINENTE
-
-159
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 
 Limite massimo Tessuto campione
 di residuo
@@ -21534,6 +21915,37 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+NON
+APPLICABILE
+
+LMR non richiesto.
+Esclusivamente per uso cutaneo.
+
+Agenti antinfettivi/
+Antisettici
+
+NON
+APPLICABILE
+
+LMR non richiesto.
+Esclusivamente per uso cutaneo.
+
+Agenti antinfettivi/
+Antisettici
+
+NON
+PERTINENTE
+
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
+LMR non richiesto.
+NESSUNA
 
 NON
 PERTINENTE
@@ -21561,59 +21973,9 @@ NESSUNA
 
 NON
 PERTINENTE
-NON
-PERTINENTE
 
 LMR non richiesto.
 Esclusivamente ad uso orale.
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NESSUNA
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
 
 NESSUNA
 
@@ -21628,6 +21990,43 @@ Residuo marcatore
 
 Specie animale
 
+Orgoteina
+
+NON
+PERTINENTE
+
+Ormone follicolo
+stimolante (FSH
+naturale ottenibile da
+tutte le specie e FSH
+sintetico)
+Ormone luteinizzante
+(LH naturale da tutte
+le specie e analoghi
+sintetici)
+Ormone rilasciante la
+gonadotropina
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+Ornitina
+
+NON
+PERTINENTE
+
 Orotato di magnesio
 
 NON
@@ -21637,12 +22036,93 @@ Ossacillina
 
 Ossacillina
 
+164
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 Tutte le specie da
 produzione
 alimentare
 Tutte le specie da 300 µg/kg
 produzione
 alimentare
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Muscolo
+
+Per il pesce l’LMR del muscolo
+Agenti
+si riferisce a «muscolo e pelle in
+antinfettivi/Antibiotici
+proporzioni naturali». Da non
+utilizzare in animali che producono
+uova destinate al consumo umano.
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Ossacillina
 
@@ -21690,49 +22170,57 @@ alimentare
 Suini
 100 µg/kg
 
-160
+Muscolo
+
+Ossibendazolo
+
+Ossibendazolo
+
+Suini
+
+500 µg/kg
+
+Grasso
+
+Ossibendazolo
+
+Ossibendazolo
+
+Suini
+
+500 µg/kg
+
+Pelle
+
+165
 
 Limite massimo Tessuto campione
 di residuo
 
 Altre norme
 
+817.022.13
+
 Classificazione terapeutica
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Muscolo
-
-Per il pesce l’LMR del muscolo
 Agenti
-si riferisce a «muscolo e pelle in
-antinfettivi/Antibiotici
-proporzioni naturali». Da non
-utilizzare in animali che producono
-uova destinate al consumo umano.
 L’LMR non si applica al pesce.
-Agenti
-Per suini e pollame l’LMR si
 antinfettivi/Antibiotici
+Per suini e pollame l’LMR si
 riferisce a «pelle e grasso in
 proporzioni naturali». Da non
 utilizzare in animali che producono
 uova destinate al consumo umano.
-Agenti
 L’LMR non si applica al pesce.
-antinfettivi/Antibiotici
+Agenti
 Da non utilizzare in animali che
+antinfettivi/Antibiotici
 producono uova destinate al
 consumo umano.
-L’LMR non si applica al pesce.
 Agenti
-Da non utilizzare in animali che
+L’LMR non si applica al pesce.
 antinfettivi/Antibiotici
+Da non utilizzare in animali che
 producono uova destinate al
 consumo umano.
 Da non utilizzare in animali che
@@ -21744,12 +22232,20 @@ NESSUNA
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
-
-Muscolo
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+L’LMR si riferisce a «pelle e
+Agenti
+grasso».
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+L’LMR si riferisce a «pelle e
+Agenti
+grasso».
+antiparassitari/Agenti attivi
+contro gli endoparassiti
 
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -21764,32 +22260,6 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
-
-Ossibendazolo
-
-Ossibendazolo
-
-Suini
-
-500 µg/kg
-
-Grasso
-
-L’LMR si riferisce a «pelle e
-grasso».
-
-Ossibendazolo
-
-Ossibendazolo
-
-Suini
-
-500 µg/kg
-
-Pelle
-
-L’LMR si riferisce a «pelle e
-grasso».
 
 Ossibendazolo
 
@@ -21875,59 +22345,82 @@ Latte
 
 NESSUNA
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
+Ossido di calcio
 
-161
+NON
+PERTINENTE
 
-817.022.13
+NON
+PERTINENTE
 
-Derrate alimentari e oggetti d’uso
+LMR non richiesto.
+
+Ossido di cobalto
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+166
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
 
-Ossido di calcio
+Ossido di magnesio
 
 NON
 PERTINENTE
 
-Ossido di cobalto
-Ossido di magnesio
 Ossido di manganese
 Ossido di rame
 Ossido di zinco
 Ossido rameoso
 Ossifendazolo
 
-162
+Ossifendazolo
+
+167
 
 Specie animale
 
@@ -21939,34 +22432,30 @@ produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
+produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
+produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
+produzione
 alimentare
 NON
 Tutte le specie da
-produzione
 PERTINENTE
-alimentare
-NON
-Tutte le specie da
 produzione
-PERTINENTE
 alimentare
-NON
-Tutte le specie da
-produzione
-PERTINENTE
-alimentare
+50 µg/kg
+Somma dei residui Equidi
+estraibili che
+possono essere
+ossidati in solfone
+di ossifendazolo
 Somma dei residui Equidi
 50 µg/kg
 estraibili che
@@ -21974,23 +22463,11 @@ possono essere
 ossidati in solfone
 di ossifendazolo
 
+817.022.13
+
 Altre norme
 
 Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
 
 NON
 PERTINENTE
@@ -22036,7 +22513,17 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Grasso
+
+NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -22055,11 +22542,6 @@ estraibili che
 possono essere
 ossidati in solfone
 di ossifendazolo
-Somma dei residui Equidi
-estraibili che
-possono essere
-ossidati in solfone
-di ossifendazolo
 Somma dei residui Suini
 estraibili che
 possono essere
@@ -22084,13 +22566,9 @@ Ossifendazolo
 
 Ossifendazolo
 
-Ossifendazolo
-
-163
+168
 
 Specie animale
-
-817.022.13
 
 Limite massimo Tessuto campione
 di residuo
@@ -22098,16 +22576,6 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
-
-50 µg/kg
-
-Grasso
-
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
 
 500 µg/kg
 
@@ -22160,9 +22628,8 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -22205,9 +22672,11 @@ Ossifendazolo
 
 Ossifendazolo
 
-164
+169
 
 Specie animale
+
+817.022.13
 
 Limite massimo Tessuto campione
 di residuo
@@ -22266,7 +22735,9 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -22282,12 +22753,12 @@ ossidati in solfone
 di ossifendazolo
 Somma della sua Tutte le specie da 100 µg/kg
 molecola originaria produzione
-alimentare
 e del 4-epimero
+alimentare
 Somma della sua Tutte le specie da 300 µg/kg
 molecola originaria produzione
-alimentare
 e del 4-epimero
+alimentare
 Somma della sua Tutte le specie da 600 µg/kg
 molecola originaria produzione
 alimentare
@@ -22310,11 +22781,6 @@ Tutti i mammiferi
 PERTINENTE
 da produzione
 alimentare
-NON
-Tutte le specie da
-produzione
-PERTINENTE
-alimentare
 
 Ossitetraciclina
 Ossitetraciclina
@@ -22323,16 +22789,13 @@ Ossitetraciclina
 Ossitetraciclina
 Ossitocina
 Pancreatina
-Papaina
 
-165
+170
 
 Specie animale
 
 Limite massimo Tessuto campione
 di residuo
-
-817.022.13
 
 Altre norme
 
@@ -22394,19 +22857,11 @@ Esclusivamente ad uso topico.
 
 NESSUNA
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
 Agenti
 antinfettivi/Antibiotici
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -22415,19 +22870,27 @@ Residuo marcatore
 
 Specie animale
 
+Papaina
+
+NON
+PERTINENTE
+
 Papaverina
 
+Paromomicina
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+Paromomicina
+
+Tutte le specie da
+produzione
+alimentare
 Bovini
-
-Paromomicina
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-Paromomicina
 
 Paromomicina
 
@@ -22451,26 +22914,22 @@ Rene
 
 Peforelina
 
-Suini
-
-Penetamato
-
 NON
 PERTINENTE
 Benzilpenicillina
+
+Suini
 
 NON
 PERTINENTE
 Muscolo
 
-Penetamato
-
-Benzilpenicillina
-
 Paracetamolo
 Parconazolo
 
-166
+Penetamato
+
+171
 
 Limite massimo Tessuto campione
 di residuo
@@ -22484,9 +22943,19 @@ alimentare
 Tutti i mammiferi 50 µg/kg
 da produzione
 alimentare
-Tutti i mammiferi 50 µg/kg
-da produzione
-alimentare
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 NON
 PERTINENTE
@@ -22495,12 +22964,6 @@ PERTINENTE
 NON
 PERTINENTE
 Muscolo
-
-Grasso
-
-Altre norme
-
-Classificazione terapeutica
 
 LMR non richiesto.
 Solo vitelli appena nati.
@@ -22525,10 +22988,10 @@ Da non utilizzare in animali che
 antinfettivi/Antibiotici
 producono latte o uova destinati al
 consumo umano.
-L’LMR non si applica al pesce.
 Agenti
-Da non utilizzare in animali che
+L’LMR non si applica al pesce.
 antinfettivi/Antibiotici
+Da non utilizzare in animali che
 producono latte o uova destinati al
 consumo umano.
 LMR non richiesto.
@@ -22538,14 +23001,9 @@ NESSUNA
 Agenti
 antinfettivi/Antibiotici
 
-Per i suini l’LMR del grasso si
-riferisce a «pelle e grasso in
-proporzioni naturali».
+817.022.13
 
-Agenti
-antinfettivi/Antibiotici
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -22556,25 +23014,21 @@ Penetamato
 
 Benzilpenicillina
 
+Penetamato
+Penetamato
+Penetamato
+Pepsina
+Permetrina
+
 Specie animale
 
 Limite massimo Tessuto campione
 di residuo
 
-817.022.13
-
-Altre norme
-
-Classificazione terapeutica
-
-Fegato
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
 Tutti i mammiferi 50 µg/kg
+da produzione
+alimentare
+Benzilpenicillina Tutti i mammiferi 50 µg/kg
 da produzione
 alimentare
 Benzilpenicillina Tutti i mammiferi 50 µg/kg
@@ -22585,12 +23039,26 @@ da produzione
 alimentare
 NON
 Tutte le specie da
-PERTINENTE
 produzione
+PERTINENTE
 alimentare
-50 µg/kg
 Permetrina (somma Bovini
+50 µg/kg
 degli isomeri)
+
+Altre norme
+
+Classificazione terapeutica
+
+Agenti
+antinfettivi/Antibiotici
+
+Fegato
+
+Per i suini l’LMR del grasso si
+riferisce a «pelle e grasso in
+proporzioni naturali».
+NESSUNA
 
 Rene
 
@@ -22616,6 +23084,21 @@ NESSUNA
 Muscolo
 
 NESSUNA
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+
+Grasso
 
 Permetrina
 
@@ -22650,53 +23133,23 @@ Rene
 
 NESSUNA
 
-Permetrina
-
-Permetrina (somma Bovini
-degli isomeri)
-
-50 µg/kg
-
-Latte
-
-Per il latte devono essere
-osservate le ulteriori disposizioni
-della direttiva 98/82/CE della
-Commissione.
+172
 
 Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
+antinfettivi/Antibiotici
 
-Penetamato
-Penetamato
-Pepsina
-Permetrina
-
-167
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
 
-Specie animale
+Permetrina
+
+Permetrina (somma Bovini
+degli isomeri)
 
 Perossido d'idrogeno
 
@@ -22707,13 +23160,6 @@ Phytolacca americana
 
 NON
 PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 
 Piceae turiones recentes
 extractum
@@ -22733,6 +23179,61 @@ NON
 PERTINENTE
 
 Piperazina
+Piperazina
+
+173
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+50 µg/kg
+
+Per il latte devono essere
+osservate le ulteriori disposizioni
+della direttiva 98/82/CE della
+Commissione.
+LMR non richiesto.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+
+Latte
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso orale.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 Piperazina
 
@@ -22748,40 +23249,6 @@ alimentare
 Pollo
 2000 µg/kg
 
-Piperazina
-
-Piperazina
-
-Suini
-
-Piperazina
-
-Piperazina
-
-Suini
-
-168
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
 LMR non richiesto. Da usare
 NESSUNA
 esclusivamente nei medicinali
@@ -22793,41 +23260,18 @@ LMR non richiesto.
 NESSUNA
 Esclusivamente ad uso orale.
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso orale.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
 Uova
 
 NESSUNA
 
-400 µg/kg
+Piperazina
+
+Suini
 
 Muscolo
 
 NESSUNA
 
-800 µg/kg
-
-Grasso
-
-L’LMR si riferisce a «pelle e
-grasso».
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
@@ -22835,9 +23279,16 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+NON
+PERTINENTE
+
+400 µg/kg
+
+NESSUNA
 
 817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -22852,6 +23303,19 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Piperazina
+
+Piperazina
+
+Suini
+
+800 µg/kg
+
+Grasso
+
+L’LMR si riferisce a «pelle e
+grasso».
 
 Piperazina
 
@@ -22945,69 +23409,43 @@ contro gli endoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
-NESSUNA
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-NESSUNA
-
-Muscolo
-
-NESSUNA
-
-Grasso
-
-NESSUNA
-
 Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+NESSUNA
 
 Piperonilbutossido
 Piperonilbutossido
 Piperonilbutossido
 Piperonilbutossido
 Pirantel embonato
+Piretro estratto
+
+174
 
 Bovini
 Caprini
 Equidi
 Ovini
 Equidi
-
-Pirlimicina
-
-Pirlimicina
-
 Tutte le specie da
 produzione
 alimentare
-Bovini
-100 µg/kg
 
-Pirlimicina
-
-Pirlimicina
-
-Bovini
-
-Piretro estratto
-
-169
-
-100 µg/kg
+LMR non richiesto.
+Esclusivamente ad uso topico.
 
 NESSUNA
 NESSUNA
 NESSUNA
 NESSUNA
 NESSUNA
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
-
-Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -23022,6 +23460,30 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Pirlimicina
+
+Pirlimicina
+
+Bovini
+
+100 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Pirlimicina
+
+Pirlimicina
+
+Bovini
+
+100 µg/kg
+
+Grasso
+
+NESSUNA
 
 Pirlimicina
 
@@ -23113,36 +23575,6 @@ monooleato e trioleato
 NON
 PERTINENTE
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Polisorbato 80
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Polossalene
-
-NON
-PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 Tutte le specie da
 produzione
 alimentare
@@ -23165,6 +23597,10 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
 NESSUNA
 
 NON
@@ -23174,9 +23610,11 @@ LMR non richiesto.
 
 NESSUNA
 
-170
+175
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -23184,6 +23622,16 @@ attiva
 Residuo marcatore
 
 Specie animale
+
+Polisorbato 80
+
+NON
+PERTINENTE
+
+Polossalene
+
+NON
+PERTINENTE
 
 Polossamero
 
@@ -23193,14 +23641,18 @@ PERTINENTE
 Tutte le specie da
 produzione
 alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 Equidi
-
-Praziquantel
 
 NON
 PERTINENTE
-Praziquantel
 NON
+Praziquantel
 PERTINENTE
 Prednisolone
 Prednisolone
@@ -23221,24 +23673,11 @@ Prednisolone
 Prednisolone
 Prednisolone
 Pretcamide (crotetamide NON
+PERTINENTE
 e cropropamide)
-PERTINENTE
-Procaina
+Praziquantel
 
-NON
-PERTINENTE
-
-Prodotti di ossidazione
-del Terebinthinae oleum
-Prodotti di ossidazione
-del Terebinthinae oleum
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-171
+176
 
 Limite massimo Tessuto campione
 di residuo
@@ -23254,28 +23693,35 @@ Bovini
 10 µg/kg
 Bovini
 6 µg/kg
+Equidi
 4 µg/kg
-Equidi
-Equidi
 8 µg/kg
 Equidi
-6 µg/kg
-15 µg/kg
 Equidi
+6 µg/kg
+Equidi
+15 µg/kg
 Tutti i mammiferi
 da produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
-Bovini
-Caprini
-
-817.022.13
 
 Altre norme
 
 Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 NON
 PERTINENTE
@@ -23330,29 +23776,8 @@ Corticoidi/Glucocorticoidi
 Corticoidi/Glucocorticoidi
 NESSUNA
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -23361,6 +23786,15 @@ Residuo marcatore
 
 Specie animale
 
+Procaina
+
+NON
+PERTINENTE
+
+Prodotti di ossidazione
+del Terebinthinae oleum
+Prodotti di ossidazione
+del Terebinthinae oleum
 Prodotti di ossidazione
 del Terebinthinae oleum
 Prodotti di ossidazione
@@ -23373,8 +23807,15 @@ NON
 PERTINENTE
 NON
 PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
 
-Ovini
+Tutte le specie da
+produzione
+alimentare
+Bovini
 
 Progesterone
 
@@ -23406,10 +23847,93 @@ Ovini
 NON
 PERTINENTE
 
-Prolina
+177
+
+Caprini
+Ovini
+Suini
+Bovini
+
+Limite massimo Tessuto campione
+di residuo
+
+817.022.13
+
+Altre norme
+
+Classificazione terapeutica
 
 NON
 PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto. Solo per
+somministrazione intravaginale a
+scopo terapeutico o zootecnico a
+norma della direttiva 96/22/CE.
+LMR non richiesto. Solo per
+somministrazione intravaginale a
+scopo terapeutico o zootecnico a
+norma della direttiva 96/22/CE.
+LMR non richiesto. Solo per
+somministrazione intravaginale a
+scopo terapeutico o zootecnico a
+norma della direttiva 96/22/CE.
+LMR non richiesto. Solo per
+somministrazione intravaginale a
+scopo terapeutico o zootecnico a
+norma della direttiva 96/22/CE.
+
+NESSUNA
+
+NESSUNA
+
+NESSUNA
+
+NESSUNA
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Prolina
 
 NON
 PERTINENTE
@@ -23418,84 +23942,6 @@ Propano
 
 NON
 PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-172
-
-Suini
-Bovini
-
-Limite massimo Tessuto campione
-di residuo
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-Altre norme
-
-Classificazione terapeutica
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto. Solo per
-somministrazione intravaginale a
-scopo terapeutico o zootecnico a
-norma della direttiva 96/22/CE.
-LMR non richiesto. Solo per
-somministrazione intravaginale a
-scopo terapeutico o zootecnico a
-norma della direttiva 96/22/CE.
-LMR non richiesto. Solo per
-somministrazione intravaginale a
-scopo terapeutico o zootecnico a
-norma della direttiva 96/22/CE.
-LMR non richiesto. Solo per
-somministrazione intravaginale a
-scopo terapeutico o zootecnico a
-norma della direttiva 96/22/CE.
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-NESSUNA
-
-NESSUNA
-
-NESSUNA
-
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
 
 Propionato di calcio
 
@@ -23512,6 +23958,12 @@ Prunus laucerasus
 NON
 PERTINENTE
 
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 Tutte le specie da
 produzione
 alimentare
@@ -23547,39 +23999,35 @@ Quillaia saponaria
 NON
 PERTINENTE
 
-Rafossanide
-
-Rafossanide
-
 Tutte le specie da
 produzione
 alimentare
 Tutte le specie da
 produzione
 alimentare
-Bovini
-30 µg/kg
 
-Rafossanide
-
-Rafossanide
-
-Bovini
-
-Grasso
-
-173
+178
 
 Limite massimo Tessuto campione
 di residuo
 
-30 µg/kg
-
-817.022.13
-
 Altre norme
 
 Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 NON
 PERTINENTE
@@ -23620,23 +24068,10 @@ LMR non richiesto.
 
 NESSUNA
 
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-NESSUNA
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
-
-Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -23651,6 +24086,31 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+Rafossanide
+
+Rafossanide
+
+Bovini
+
+30 µg/kg
+
+Muscolo
+
+Rafossanide
+
+Rafossanide
+
+Bovini
+
+30 µg/kg
+
+Grasso
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+NESSUNA
 
 Rafossanide
 
@@ -23737,6 +24197,54 @@ Rene
 
 NESSUNA
 
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+
+179
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
 Rafossanide
 
 Rafossanide
@@ -23754,9 +24262,25 @@ R-Cloprostenolo
 
 NON
 PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
 
 Bovini
 
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
 NON
 PERTINENTE
 
@@ -23765,93 +24289,7 @@ LMR non richiesto.
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
 NESSUNA
-
-174
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-R-Cloprostenolo
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-Caprini
-
-R-Cloprostenolo
-R-Cloprostenolo
-Rhei radix, estratti
-standardizzati e relativi
-preparati
-Ribonucleato di
-manganese
-
-NON
-PERTINENTE
-
-Limite massimo Tessuto campione
-di residuo
-
-Equidi
-Suini
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Bovini
-60 µg/kg
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
 
 LMR non richiesto.
 
@@ -23891,8 +24329,18 @@ NESSUNA
 
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
+
+R-Cloprostenolo
+R-Cloprostenolo
+R-Cloprostenolo
+Rhei radix, estratti
+standardizzati e relativi
+preparati
+Ribonucleato di
+manganese
+
+NON
+PERTINENTE
 
 Ricini oleum
 
@@ -23902,6 +24350,33 @@ PERTINENTE
 Rifassimina
 
 Rifassimina
+
+180
+
+Caprini
+Equidi
+Suini
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Bovini
+60 µg/kg
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Rifassimina
 
@@ -23925,52 +24400,15 @@ Romifidina
 
 NON
 PERTINENTE
+NON
+PERTINENTE
 
 Tutti i mammiferi
 da produzione
 alimentare
 Equidi
 
-L’LMR non richiesto per tutti i
-tessuti eccetto il latte.
-Esclusivamente per uso
-intramammario se non è previsto
-l’uso della mammella come
-alimento destinato al consumo
-umano, e per uso intrauterino.
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Unicamente ad uso terapeutico.
-
-175
-
-817.022.13
-
-Agenti
-antinfettivi/Antibiotici
-NESSUNA
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
 Rosmarini aetheroleum
-
-NON
-PERTINENTE
-
 Rosmarini folium
 
 NON
@@ -23986,6 +24424,8 @@ Ruta graveolens
 NON
 PERTINENTE
 
+181
+
 Tutte le specie da
 produzione
 alimentare
@@ -23998,70 +24438,36 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
-
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-
-Acido salicilico
-
-Bovini
-
-200 µg/kg
-
-Muscolo
-
-Acido salicilico
-
-Bovini
-
-500 µg/kg
-
-Grasso
-
-Acido salicilico
-
-Bovini
-
-1500 µg/kg
-
-Fegato
-
-Acido salicilico
-
-Bovini
-
-1500 µg/kg
-
-Rene
-
-Acido salicilico
-
-Bovini
-
-9 µg/kg
-
-Latte
-
-176
 
 Limite massimo Tessuto campione
 di residuo
+
+817.022.13
 
 Altre norme
 
 Classificazione terapeutica
 
+L’LMR non richiesto per tutti i
+tessuti eccetto il latte.
+Esclusivamente per uso
+intramammario se non è previsto
+l’uso della mammella come
+alimento destinato al consumo
+umano, e per uso intrauterino.
+LMR non richiesto.
+Esclusivamente ad uso topico.
+
+Agenti
+antinfettivi/Antibiotici
+
+NON
+PERTINENTE
 NON
 PERTINENTE
 
+LMR non richiesto.
+Unicamente ad uso terapeutico.
 LMR non richiesto.
 
 NESSUNA
@@ -24093,231 +24499,11 @@ a concentrazioni nei prodotti non
 superiori all’uno per mille. Da non
 utilizzare in animali che producono
 latte destinato al consum
-L’LMR provvisoria scade il
-Agenti antinfiammatori
-31 dicembre 2016.
-antidiarroici e intestinali
-L’LMR provvisoria scade il
-Agenti antinfiammatori
-31 dicembre 2016.
-antidiarroici e intestinali
-L’LMR provvisoria scade il
-Agenti antinfiammatori
-31 dicembre 2016.
-antidiarroici e intestinali
-L’LMR provvisoria scade il
-Agenti antinfiammatori
-31 dicembre 2016.
-antidiarroici e intestinali
-L’LMR provvisoria scade l
-Agenti antinfiammatori
-31 dicembre 2016.
-antidiarroici e intestinali
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Agenti
+antinfettivi/Antibiotici
 
-817.022.13
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
-
-Acido salicilico
-
-Caprini
-
-200 µg/kg
-
-Muscolo
-
-Acido salicilico
-
-Caprini
-
-500 µg/kg
-
-Grasso
-
-Acido salicilico
-
-Caprini
-
-1500 µg/kg
-
-Fegato
-
-Acido salicilico
-
-Caprini
-
-1500 µg/kg
-
-Rene
-
-Acido salicilico
-
-Caprini
-
-9 µg/kg
-
-Latte
-
-Acido salicilico
-
-Conigli
-
-200 µg/kg
-
-Muscolo
-
-Acido salicilico
-
-Conigli
-
-500 µg/kg
-
-Grasso
-
-Acido salicilico
-
-Conigli
-
-1500 µg/kg
-
-Fegato
-
-Acido salicilico
-
-Conigli
-
-1500 µg/kg
-
-Rene
-
-Acido salicilico
-
-Equidi
-
-200 µg/kg
-
-Muscolo
-
-Acido salicilico
-
-Equidi
-
-500 µg/kg
-
-Grasso
-
-Acido salicilico
-
-Equidi
-
-1500 µg/kg
-
-Fegato
-
-Acido salicilico
-
-Equidi
-
-1500 µg/kg
-
-Rene
-
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-L’LMR provvisoria scade il
-31 dicembre 2016.
-
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-Agenti antinfiammatori
-antidiarroici e intestinali
-
-177
+NESSUNA
 
 817.022.13
 
@@ -24330,6 +24516,52 @@ Residuo marcatore
 
 Specie animale
 
+Salicilato basico
+di alluminio
+
+NON
+PERTINENTE
+
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+
+Acido salicilico
+
+Tutte le specie
+da produzione
+alimentare tranne
+i bovini, i caprini,
+gli equidi,
+i conigli e i pesci
+Bovini
+200 µg/kg
+
+Acido salicilico
+
+Bovini
+
+Acido salicilico
+
+182
+
 Limite massimo Tessuto campione
 di residuo
 
@@ -24337,10 +24569,241 @@ Altre norme
 
 Classificazione terapeutica
 
-Salicilato basico di
-alluminio
-Salicilato basico di
-alluminio
+NON
+PERTINENTE
+
+LMR non richiesto
+Esclusivamente ad uso topico
+
+NESSUNA
+
+Muscolo
+
+NESSUNA
+
+500 µg/kg
+
+Grasso
+
+NESSUNA
+
+Bovini
+
+1500 µg/kg
+
+Fegato
+
+NESSUNA
+
+Acido salicilico
+
+Bovini
+
+1500 µg/kg
+
+Rene
+
+NESSUNA
+
+Acido salicilico
+
+Bovini
+
+9 µg/kg
+
+Latte
+
+NESSUNA
+
+Acido salicilico
+
+Caprini
+
+200 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Acido salicilico
+
+Caprini
+
+500 µg/kg
+
+Grasso
+
+NESSUNA
+
+Acido salicilico
+
+Caprini
+
+1500 µg/kg
+
+Fegato
+
+NESSUNA
+
+Acido salicilico
+
+Caprini
+
+1500 µg/kg
+
+Rene
+
+NESSUNA
+
+Acido salicilico
+
+Caprini
+
+9 µg/kg
+
+Latte
+
+NESSUNA
+
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato basico
+di alluminio
+Salicilato di metile
+
+Acido salicilico
+
+Conigli
+
+200 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Acido salicilico
+
+Conigli
+
+500 µg/kg
+
+Grasso
+
+NESSUNA
+
+Acido salicilico
+
+Conigli
+
+1500 µg/kg
+
+Fegato
+
+NESSUNA
+
+Acido salicilico
+
+Conigli
+
+1500 µg/kg
+
+Rene
+
+NESSUNA
+
+Acido salicilico
+
+Equidi
+
+200 µg/kg
+
+Muscolo
+
+NESSUNA
+
+Acido salicilico
+
+Equidi
+
+500 µg/kg
+
+Grasso
+
+NESSUNA
+
+Acido salicilico
+
+Equidi
+
+1500 µg/kg
+
+Fegato
+
+NESSUNA
+
+Acido salicilico
+
+Equidi
+
+1500 µg/kg
+
+Rene
+
+NESSUNA
 
 Acido salicilico
 
@@ -24348,53 +24811,70 @@ Equidi
 
 9 µg/kg
 
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-Agenti antinfiammatori
-antidiarroici e intestinali
-NESSUNA
-
-Salicilato di metile
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
+Latte
 
 NESSUNA
 
-Salicilato di sodio
-
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare eccetto:
-bovini, caprini,
-equidi, conigli e
-pesci
 Tutte le specie da
 produzione
 alimentare tranne i
 pesci
 Bovini
 
-L’LMR provvisoria scade il
-31 dicembre 2016.
+NON
+PERTINENTE
+
 LMR non richiesto.
 Esclusivamente ad uso topico.
 
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+Agenti antinfiammatori
+antidiarroici e intestinali
+NESSUNA
+
 NON
 PERTINENTE
+
+LMR non richiesto. Esclusivamente NESSUNA
+ad uso orale. Da non utilizzare in
+animali che producono latte
+destinato al consumo umano.
+
+Salicilato di sodio
+
+183
+
+NON
+PERTINENTE
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
 
 Salicilato di sodio
 
@@ -24424,18 +24904,88 @@ Tacchino
 
 Grasso
 
-LMR non richiesto. Esclusivamente NESSUNA
-ad uso orale. Da non utilizzare in
-animali che producono latte
-destinato al consumo umano.
+Salicilato di sodio
+
+Acido salicilico
+
+Tacchino
+
+200 µg/kg
+
+Fegato
+
+Salicilato di sodio
+
+Acido salicilico
+
+Tacchino
+
+150 µg/kg
+
+Rene
+
+Salicilato di sodio
+
+NON
+PERTINENTE
+
+Salviae folium
+
+NON
+PERTINENTE
+
+Sambuci flos
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare tranne i
+pesci
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+184
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
 LMR non richiesto.
-NESSUNA
 Esclusivamente ad uso orale.
-Agenti
 Da non utilizzare in animali che
 producono uova destinate al
-antinfiammatori/Agenti
 consumo umano.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+Agenti
+antinfiammatori/Agenti
 antinfiammatori non
 steroidei
 L’LMR si riferisce a «pelle e grasso Agenti
@@ -24443,12 +24993,26 @@ in proporzioni naturali». Da non
 antinfiammatori/Agenti
 utilizzare in animali che producono antinfiammatori non
 uova destinate al consumo umano. steroidei
+Agenti
+Da non utilizzare in animali che
+producono uova destinate al
+antinfiammatori/Agenti
+consumo umano.
+antinfiammatori non
+steroidei
+Agenti
+Da non utilizzare in animali che
+producono uova destinate al
+antinfiammatori/Agenti
+consumo umano.
+antinfiammatori non
+steroidei
+LMR non richiesto.
+NESSUNA
+Esclusivamente ad uso topico.
 
-178
-
-Latte
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -24466,95 +25030,13 @@ Altre norme
 
 Classificazione terapeutica
 
-Salicilato di sodio
-
-Acido salicilico
-
-Tacchino
-
-200 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-
-Salicilato di sodio
-
-Acido salicilico
-
-Tacchino
-
-150 µg/kg
-
-Rene
-
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-
-Salicilato di sodio
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-Salviae folium
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Sambuci flos
-
-NON
-PERTINENTE
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
 Saraflossacina
 
 Saraflossacina
 
-Tutte le specie da
-produzione
-alimentare tranne i
-pesci
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
 Pollo
-10 µg/kg
 
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-Agenti
-antinfiammatori/Agenti
-antinfiammatori non
-steroidei
-NESSUNA
+10 µg/kg
 
 Grasso
 
@@ -24581,43 +25063,6 @@ Pollo
 
 Fegato
 
-L’LMR si riferisce a «pelle e
-grasso». Da non utilizzare in
-animali che producono uova
-destinate al consumo umano.
-L’LMR si riferisce a «pelle e
-grasso». Da non utilizzare in
-animali che producono uova
-destinate al consumo umano.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-
-179
-
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
 Saraflossacina
 
 Saraflossacina
@@ -24625,11 +25070,6 @@ Saraflossacina
 Salmonidi
 
 30 µg/kg
-
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
 
 Seleniato di bario
 
@@ -24641,72 +25081,14 @@ Seleniato di potassio
 NON
 PERTINENTE
 
-LMR non richiesto.
-Da non somministrare per
-iniezione
-LMR non richiesto.
-
-Tubo digerente e
-metabolismo/integratori
-minerali
-NESSUNA
-
 Seleniato di sodio
 
 NON
 PERTINENTE
 
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-Selenicereus
-grandiflorus
-
-NON
-PERTINENTE
-
 Tutte le specie da
 produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-NON
-PERTINENTE
-
-Selenito di sodio
-
-NON
-PERTINENTE
-
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni nei prodotti non
-superiori all’uno per cento.
-LMR non richiesto.
-NESSUNA
-
-Serenoa repens
-
-NON
-PERTINENTE
-
-180
-
 Tutte le specie da
 produzione
 alimentare
@@ -24719,23 +25101,51 @@ in proporzioni
 naturali
 NON
 PERTINENTE
-NON
-PERTINENTE
 
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-LMR non richiesto. Da usare
+L’LMR si riferisce a «pelle e
+grasso». Da non utilizzare in
+animali che producono uova
+destinate al consumo umano.
+L’LMR si riferisce a «pelle e
+grasso». Da non utilizzare in
+animali che producono uova
+destinate al consumo umano.
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
 NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+185
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+
+LMR non richiesto.
+Da non somministrare per
+iniezione
+LMR non richiesto.
+
+Tubo digerente e
+metabolismo/integratori
+minerali
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -24744,7 +25154,43 @@ Residuo marcatore
 
 Specie animale
 
+Selenicereus
+grandiflorus
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+
+Selenito di sodio
+
+NON
+PERTINENTE
+
+NON
+PERTINENTE
+
+Serenoa repens
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
 Serina
+
+NON
+PERTINENTE
 
 NON
 PERTINENTE
@@ -24765,6 +25211,81 @@ Silicato di calcio
 NON
 PERTINENTE
 
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+
+186
+
+Limite massimo Tessuto campione
+di residuo
+
+NON
+PERTINENTE
+
+Altre norme
+
+Classificazione terapeutica
+
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni nei prodotti non
+superiori all’uno per cento.
+LMR non richiesto.
+NESSUNA
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
+LMR non richiesto.
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
 Silybum marianum
 
 NON
@@ -24773,18 +25294,9 @@ PERTINENTE
 Tutte le specie da
 produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
+
+NON
+PERTINENTE
 
 Sinapis nigrae semen
 
@@ -24810,95 +25322,9 @@ Sisapronil
 
 Bovini
 
-Grasso
-
-181
-
-Limite massimo Tessuto campione
-di residuo
-
 2000 µg/kg
 
-817.022.13
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto. Da usare
-NESSUNA
-esclusivamente nei medicinali
-veterinari omeopatici preparati
-secondo la farmacopea omeopatica,
-a concentrazioni corrispondenti alla
-tintura madre e alle sue diluizioni.
-LMR non richiesto.
-NESSUNA
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
+Grasso
 
 Sisapronil
 
@@ -24939,6 +25365,84 @@ Caprini
 2000 µg/kg
 
 Grasso
+
+187
+
+Limite massimo Tessuto campione
+di residuo
+
+Muscolo
+
+Altre norme
+
+817.022.13
+
+Classificazione terapeutica
+
+LMR non richiesto. Da usare
+NESSUNA
+esclusivamente nei medicinali
+veterinari omeopatici preparati
+secondo la farmacopea omeopatica,
+a concentrazioni corrispondenti alla
+tintura madre e alle sue diluizioni.
+LMR non richiesto.
+NESSUNA
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
 
 Sisapronil
 
@@ -24985,18 +25489,6 @@ consumo umano.
 Da non utilizzare in animali che
 producono latte destinato al
 consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
 LMR non richiesto.
 Esclusivamente ad uso topico.
 LMR non richiesto.
@@ -25005,18 +25497,6 @@ LMR non richiesto.
 Esclusivamente ad uso topico.
 LMR non richiesto.
 
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
 Agenti
 antiparassitari/Agenti attivi
 contro gli ectoparassiti
@@ -25025,10 +25505,70 @@ antiparassitari/Agenti attivi
 contro gli ectoparassiti
 NESSUNA
 
-182
+Solfato di calcio
+
+NON
+PERTINENTE
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Solfato di cobalto
+
+NON
+PERTINENTE
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Solfato di ferro
+
+NON
+PERTINENTE
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Solfato di magnesio
+
+NON
+PERTINENTE
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+188
 
 Caprini
 Ovini
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 Tutte le specie da
 produzione
 alimentare
@@ -25046,7 +25586,8 @@ NESSUNA
 NESSUNA
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -25054,26 +25595,6 @@ attiva
 Residuo marcatore
 
 Specie animale
-
-Solfato di calcio
-
-NON
-PERTINENTE
-
-Solfato di cobalto
-
-NON
-PERTINENTE
-
-Solfato di ferro
-
-NON
-PERTINENTE
-
-Solfato di magnesio
-
-NON
-PERTINENTE
 
 Solfato di manganese
 
@@ -25095,110 +25616,6 @@ Solfato di zinco
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-
-183
-
-Limite massimo Tessuto campione
-di residuo
-
-817.022.13
-
-Altre norme
-
-Classificazione terapeutica
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso orale.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
 Solidago virgaurea
 
 NON
@@ -25207,9 +25624,18 @@ PERTINENTE
 Tutte le specie da
 produzione
 alimentare
-
-NON
-PERTINENTE
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
 
 Somatosalm
 
@@ -25228,33 +25654,10 @@ PERTINENTE
 Sorbitan sesquioleato
 Sorbitan trioleato
 
-NON
-PERTINENTE
-
-Sostanze usate in
-farmaci veterinari
-omeopatici
+189
 
 NON
 PERTINENTE
-
-Sottocarbonato di
-bismuto
-
-NON
-PERTINENTE
-
-Sottogallato di bismuto
-
-NON
-PERTINENTE
-
-Sottonitrato di bismuto
-
-NON
-PERTINENTE
-
-184
 
 Tutte le specie da
 produzione
@@ -25262,23 +25665,47 @@ alimentare
 Tutte le specie da
 produzione
 alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Bovini
 
 Limite massimo Tessuto campione
 di residuo
 
+817.022.13
+
 Altre norme
 
 Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso orale.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
 
 LMR non richiesto. Da usare
 NESSUNA
@@ -25289,9 +25716,6 @@ a concentrazioni corrispondenti alla
 tintura madre e alle sue diluizioni.
 LMR non richiesto.
 NESSUNA
-LMR non richiesto.
-
-NESSUNA
 
 NON
 PERTINENTE
@@ -25300,11 +25724,69 @@ LMR non richiesto.
 
 NESSUNA
 
+LMR non richiesto.
+
+NESSUNA
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Sostanze usate in
+farmaci veterinari
+omeopatici
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+
+NON
+PERTINENTE
+
+Sottocarbonato di
+bismuto
+
 NON
 PERTINENTE
 
 NON
 PERTINENTE
+
+Sottogallato di bismuto
+
+NON
+PERTINENTE
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso orale.
+
+NESSUNA
+
+Sottonitrato di bismuto
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Bovini
 
 LMR non richiesto. Ogni sostanza NESSUNA
 utilizzata in medicinali veterinari
@@ -25318,34 +25800,12 @@ Esclusivamente ad uso orale.
 NON
 PERTINENTE
 
-LMR non richiesto.
-Esclusivamente ad uso orale.
-
 NESSUNA
+
+Sottonitrato di bismuto
 
 NON
 PERTINENTE
-
-LMR non richiesto.
-Esclusivamente per uso
-intramammario.
-
-NESSUNA
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Specie animale
-
-Altre norme
-
-Classificazione terapeutica
-
-Sottonitrato di bismuto
 
 NON
 PERTINENTE
@@ -25355,6 +25815,14 @@ bismuto
 
 NON
 PERTINENTE
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso orale.
+
+NESSUNA
 
 Spectinomicina
 
@@ -25369,31 +25837,31 @@ alimentare
 Ovini
 300 µg/kg
 
-NON
-PERTINENTE
-
+LMR non richiesto.
+Esclusivamente per uso
+intramammario.
 LMR non richiesto.
 Esclusivamente ad uso orale.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso orale.
-
-NESSUNA
 
 Muscolo
 
 NESSUNA
+
+Spectinomicina
+
+Spectinomicina
+
+Ovini
 
 500 µg/kg
 
 Grasso
 
 NESSUNA
+
+Spectinomicina
+
+Spectinomicina
 
 Ovini
 
@@ -25402,6 +25870,45 @@ Ovini
 Fegato
 
 NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+Agenti
+antinfettivi/Antibiotici
+
+190
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+NESSUNA
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+817.022.13
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Spectinomicina
 
 Spectinomicina
 
@@ -25444,24 +25951,6 @@ Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-
-Spectinomicina
-
-Spectinomicina
-
-Ovini
-
-Spectinomicina
-
-Spectinomicina
-
-Spectinomicina
 
 Spectinomicina
 
@@ -25476,6 +25965,43 @@ alimentare
 
 Grasso
 
+Spectinomicina
+
+Spectinomicina
+
+1000 µg/kg
+
+Fegato
+
+Spectinomicina
+
+Spectinomicina
+
+5000 µg/kg
+
+Rene
+
+Spectinomicina
+
+Spectinomicina
+
+Tutte le altre
+specie da
+produzione
+alimentare
+Tutte le altre
+specie da
+produzione
+alimentare
+Tutte le altre
+specie da
+produzione
+alimentare
+
+200 µg/kg
+
+Latte
+
 Per il pesce l’LMR del muscolo
 si riferisce a «muscolo e pelle in
 proporzioni naturali». Da non
@@ -25489,13 +26015,23 @@ riferisce a «pelle e grasso in
 proporzioni naturali». Da non
 utilizzare in animali che producono
 uova destinate al consumo umano.
+L’LMR non si applica al pesce.
+Agenti
+Da non utilizzare in animali che
+antinfettivi/Antibiotici
+producono uova destinate al
+consumo umano.
+L’LMR non si applica al pesce.
+Agenti
+Da non utilizzare in animali che
+antinfettivi/Antibiotici
+producono uova destinate al
+consumo umano.
+NESSUNA
+Agenti
+antinfettivi/Antibiotici
 
-185
-
-Limite massimo Tessuto campione
-di residuo
-
-817.022.13
+191
 
 817.022.13
 
@@ -25515,43 +26051,6 @@ Altre norme
 
 Classificazione terapeutica
 
-Spectinomicina
-
-Spectinomicina
-
-1000 µg/kg
-
-Fegato
-
-Spectinomicina
-
-5000 µg/kg
-
-Rene
-
-Spectinomicina
-
-Spectinomicina
-
-200 µg/kg
-
-Latte
-
-L’LMR non si applica al pesce.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-L’LMR non si applica al pesce.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
-NESSUNA
-
-Agenti
-antinfettivi/Antibiotici
-
-Spectinomicina
-
 Spiramicina
 
 Somma di
@@ -25569,19 +26068,13 @@ neospiramicina
 Somma di
 spiramicina e
 neospiramicina
+Somma di
+spiramicina e
+neospiramicina
+Somma di
+spiramicina e
+neospiramicina
 
-Tutte le altre
-specie da
-produzione
-alimentare
-Tutte le altre
-specie da
-produzione
-alimentare
-Tutte le altre
-specie da
-produzione
-alimentare
 Bovini
 
 200 µg/kg
@@ -25637,19 +26130,61 @@ NESSUNA
 Agenti
 antinfettivi/Antibiotici
 
+Pollo
+
+200 µg/kg
+
+Muscolo
+
+Agenti
+antinfettivi/Antibiotici
+
+Pollo
+
+300 µg/kg
+
+Grasso
+
+Pollo
+
+300 µg/kg
+
+Pelle
+
+Da non utilizzare in animali che
+producono uova destinate al
+consumo umano.
+L’LMR si riferisce a «pelle e
+grasso». Da non utilizzare in
+animali che producono uova
+destinate al consumo umano.
+L’LMR si riferisce a «pelle e
+grasso». Da non utilizzare in
+animali che producono uova
+destinate al consumo umano.
+
+Spiramicina
+Spiramicina
 Spiramicina
 Spiramicina
 Spiramicina
 Spiramicina
 
-186
+Spiramicina
+
+192
+
+Somma di
+spiramicina e
+neospiramicina
 
 Agenti
 antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -25669,54 +26204,11 @@ Classificazione terapeutica
 
 Spiramicina
 
-Somma di
-spiramicina e
-neospiramicina
-Somma di
-spiramicina e
-neospiramicina
-
-Pollo
-
-200 µg/kg
-
-Muscolo
-
-Agenti
-antinfettivi/Antibiotici
-
-Pollo
-
-300 µg/kg
-
-Grasso
-
-Spiramicina
-
-Somma di
-spiramicina e
-neospiramicina
-
-Pollo
-
-300 µg/kg
-
-Pelle
-
-Spiramicina
-
 Pollo
 
 400 µg/kg
 
 Fegato
-
-Spiramicina
-
-Somma di
-spiramicina e
-neospiramicina
-Spiramicina 1
 
 Suini
 
@@ -25727,18 +26219,17 @@ Muscolo
 Da non utilizzare in animali che
 producono uova destinate al
 consumo umano.
-L’LMR si riferisce a «pelle e
-grasso». Da non utilizzare in
-animali che producono uova
-destinate al consumo umano.
-L’LMR si riferisce a «pelle e
-grasso». Da non utilizzare in
-animali che producono uova
-destinate al consumo umano.
-Da non utilizzare in animali che
-producono uova destinate al
-consumo umano.
 NESSUNA
+
+Agenti
+antinfettivi/Antibiotici
+
+Spiramicina
+
+Somma di
+spiramicina e
+neospiramicina
+Spiramicina 1
 
 Spiramicina
 
@@ -25790,15 +26281,17 @@ Stearato di magnesio
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Stearato di sodio
+
+NON
+PERTINENTE
 
 NON
 PERTINENTE
@@ -25807,19 +26300,52 @@ LMR non richiesto.
 
 NESSUNA
 
-Spiramicina
-
-187
+Stearato di zinco
 
 NON
 PERTINENTE
 
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+Streptomicina
+
+Streptomicina
+
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Conigli
+500 µg/kg
+
+Muscolo
+
+NESSUNA
+
 Agenti
 antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
+
+193
+
+NON
+PERTINENTE
+
 Agenti
 antinfettivi/Antibiotici
 Agenti
@@ -25839,149 +26365,137 @@ Residuo marcatore
 
 Specie animale
 
-Stearato di sodio
-
-NON
-PERTINENTE
-
-Stearato di zinco
-
-NON
-PERTINENTE
-
-Streptomicina
-
-Streptomicina
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Conigli
-500 µg/kg
-
-Streptomicina
-
-Streptomicina
-
-Conigli
-
-500 µg/kg
-
-Grasso
-
-Streptomicina
-
-Streptomicina
-
-Conigli
-
-500 µg/kg
-
-Fegato
-
-Streptomicina
-
-Streptomicina
-
-Conigli
-
-1000 µg/kg
-
-Rene
-
-Streptomicina
-
-Streptomicina
-
-Suini
-
-500 µg/kg
-
-Muscolo
-
-Streptomicina
-
-Streptomicina
-
-Suini
-
-500 µg/kg
-
-Grasso
-
-Streptomicina
-
-Streptomicina
-
-Suini
-
-500 µg/kg
-
-Fegato
-
-Streptomicina
-
-Streptomicina
-
-Suini
-
-1000 µg/kg
-
-Rene
-
-Streptomicina
-
-Streptomicina
-
-Tutti i ruminanti
-
-500 µg/kg
-
-Muscolo
-
-Streptomicina
-
-Streptomicina
-
-Tutti i ruminanti
-
-500 µg/kg
-
-Grasso
-
-188
-
 Limite massimo Tessuto campione
 di residuo
 
 Altre norme
 
-Classificazione terapeutica
+Streptomicina
 
-NON
-PERTINENTE
+Streptomicina
 
-LMR non richiesto.
+Conigli
 
-NESSUNA
+500 µg/kg
 
-NON
-PERTINENTE
-
-LMR non richiesto.
+Grasso
 
 NESSUNA
+
+Streptomicina
+
+Streptomicina
+
+Conigli
+
+500 µg/kg
+
+Fegato
+
+Streptomicina
+
+Streptomicina
+
+Conigli
+
+1000 µg/kg
+
+Rene
+
+Streptomicina
+
+Streptomicina
+
+Suini
+
+500 µg/kg
 
 Muscolo
 
-NESSUNA
+Streptomicina
 
-Agenti
-antinfettivi/Antibiotici
-NESSUNA
+Streptomicina
+
+Suini
+
+500 µg/kg
+
+Grasso
+
+Streptomicina
+
+Streptomicina
+
+Suini
+
+500 µg/kg
+
+Fegato
+
+Streptomicina
+
+Streptomicina
+
+Suini
+
+1000 µg/kg
+
+Rene
+
+Streptomicina
+
+Streptomicina
+
+Tutti i ruminanti
+
+500 µg/kg
+
+Muscolo
+
+Streptomicina
+
+Streptomicina
+
+Tutti i ruminanti
+
+500 µg/kg
+
+Grasso
+
+Streptomicina
+
+Streptomicina
+
+Tutti i ruminanti
+
+500 µg/kg
+
+Fegato
+
+Streptomicina
+
+Streptomicina
+
+Tutti i ruminanti
+
+1000 µg/kg
+
+Rene
+
+Streptomicina
+
+Streptomicina
+
+Tutti i ruminanti
+
+200 µg/kg
+
+Latte
+
+194
+
+Classificazione terapeutica
+
 Agenti
 antinfettivi/Antibiotici
 NESSUNA
@@ -26008,10 +26522,18 @@ antinfettivi/Antibiotici
 NESSUNA
 Agenti
 antinfettivi/Antibiotici
+NESSUNA
+Agenti
+antinfettivi/Antibiotici
+NESSUNA
+Agenti
+antinfettivi/Antibiotici
+NESSUNA
+Agenti
+antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-817.022.13
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -26019,49 +26541,6 @@ attiva
 Residuo marcatore
 
 Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-Streptomicina
-
-Streptomicina
-
-Tutti i ruminanti
-
-500 µg/kg
-
-Fegato
-
-NESSUNA
-
-Streptomicina
-
-Streptomicina
-
-Tutti i ruminanti
-
-1000 µg/kg
-
-Rene
-
-NESSUNA
-
-Streptomicina
-
-Streptomicina
-
-Tutti i ruminanti
-
-200 µg/kg
-
-Latte
-
-NESSUNA
 
 Stricnina
 
@@ -26072,14 +26551,6 @@ Bovini
 
 NON
 PERTINENTE
-
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-Agenti
-antinfettivi/Antibiotici
-NESSUNA
 
 Strychni semen
 
@@ -26116,14 +26587,38 @@ Sulfoguaiacolo
 NON
 PERTINENTE
 
-Tutte le specie da
-produzione
-alimentare
-
 NON
 PERTINENTE
 
+Sulfonamidi
+(Tutte le sostanze
+appartenenti al gruppo
+delle sulfonamidi)
+
+Farmaco
+progenitore
+
+Tutte le specie da
+produzione
+alimentare
+Bovini
+100 µg/kg
+
+195
+
+Limite massimo Tessuto campione
+di residuo
+
+Latte
+
+Altre norme
+
+817.022.13
+
+Classificazione terapeutica
+
 LMR non richiesto.
+NESSUNA
 Esclusivamente per uso orale a
 dosi non superiori a 0,1 mg/kg peso
 corporeo.
@@ -26147,8 +26642,9 @@ dosi non superiori all’equivalente di
 corporeo.
 LMR non richiesto.
 NESSUNA
-
-189
+Il livello complessivo dei residui Agenti antinfettivi/di tutte le sostanze appartenenti al Chemioterapici
+gruppo delle sulfonamidi non deve
+essere superiore a 100 µg/kg.
 
 817.022.13
 
@@ -26178,19 +26674,6 @@ Sulfonamidi
 (Tutte le sostanze
 appartenenti al gruppo
 delle sulfonamidi)
-Sulfonamidi
-(Tutte le sostanze
-appartenenti al gruppo
-delle sulfonamidi)
-
-Farmaco
-progenitore
-
-Bovini
-
-100 µg/kg
-
-Latte
 
 Farmaco
 progenitore
@@ -26236,9 +26719,6 @@ gruppo delle sulfonamidi non deve
 essere superiore a 100 µg/kg.
 Il livello complessivo dei residui Agenti antinfettivi/di tutte le sostanze appartenenti al Chemioterapici
 gruppo delle sulfonamidi non deve
-essere superiore a 100 µg/kg.
-Il livello complessivo dei residui Agenti antinfettivi/di tutte le sostanze appartenenti al Chemioterapici
-gruppo delle sulfonamidi non deve
 essere superiore a 100 µg/kg. Per il
 pesce l’LMR del muscolo si
 riferisce a «muscolo e pelle in
@@ -26258,11 +26738,12 @@ Sulfonamidi
 appartenenti al gruppo
 delle sulfonamidi)
 
-190
+196
 
 Classificazione terapeutica
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -26324,26 +26805,17 @@ Tannino
 NON
 PERTINENTE
 
-NON
-PERTINENTE
-
-Tau fluvalinato
-
-NON
-PERTINENTE
-
 Tutte le specie da
 produzione
 alimentare
-Api
-
-191
-
-Limite massimo Tessuto campione
-di residuo
 
 NON
 PERTINENTE
+
+197
+
+Limite massimo Tessuto campione
+di residuo
 
 NON
 PERTINENTE
@@ -26379,9 +26851,6 @@ a concentrazioni corrispondenti alla
 tintura madre e alle sue diluizioni.
 LMR non richiesto.
 NESSUNA
-LMR non richiesto.
-
-NESSUNA
 
 817.022.13
 
@@ -26394,113 +26863,24 @@ Residuo marcatore
 
 Specie animale
 
-Limite massimo Tessuto campione
-di residuo
+Tau fluvalinato
 
-Altre norme
-
-Classificazione terapeutica
-
+NON
+PERTINENTE
 Teflubenzurone
 
+Api
+
 Teflubenzurone
-
-Salmonidi
-
-500 µg/kg
-
-NESSUNA
-
 Teobromina
 
 NON
 PERTINENTE
 
-LMR non richiesto.
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli ectoparassiti
-NESSUNA
-
 Teofillina
 
 NON
 PERTINENTE
-
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Tutte le specie da
-produzione
-alimentare
-Bovini
-
-Muscolo e pelle
-in proporzioni
-naturali
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-NESSUNA
-
-NON
-PERTINENTE
-
-LMR non richiesto.
-Esclusivamente ad uso topico.
-
-NESSUNA
-
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-NON
-PERTINENTE
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto.
-
-NESSUNA
-
-LMR non richiesto. Usato
-esclusivamente come anestetico.
-
-NESSUNA
 
 NON
 Terebinthinae
@@ -26520,58 +26900,122 @@ NON
 PERTINENTE
 NON
 PERTINENTE
-NON
-PERTINENTE
 
 Terpina idrato
 Terpina idrato
 Terpina idrato
-Tetracaina
 
-192
+198
 
-Caprini
-Ovini
-Suini
+Salmonidi
 Tutte le specie da
 produzione
 alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Tutte le specie da
+produzione
+alimentare
+Bovini
+Caprini
+Ovini
+Suini
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limite massimo Tessuto campione
+di residuo
+
+500 µg/kg
+
+Altre norme
+
+Classificazione terapeutica
+
+LMR non richiesto.
+
+NESSUNA
+
+NESSUNA
+LMR non richiesto.
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli ectoparassiti
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso topico.
+
+NESSUNA
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+Esclusivamente ad uso topico.
+
+NESSUNA
+
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+LMR non richiesto.
+
+NESSUNA
+
+NON
+PERTINENTE
+Muscolo e pelle
+in proporzioni
+naturali
+NON
+PERTINENTE
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
 
-Tetraciclina
+Tetracaina
 
-Somma della sua Tutte le specie da
-molecola originaria produzione
-e del 4-epimero
-alimentare
-Somma della sua Tutte le specie da
-molecola originaria produzione
-alimentare
-e del 4-epimero
-Somma della sua Tutte le specie da
-molecola originaria produzione
-alimentare
-e del 4-epimero
-Somma della sua Tutte le specie da
-molecola originaria produzione
-alimentare
-e del 4-epimero
-Somma della sua Tutte le specie da
-molecola originaria produzione
-alimentare
-e del 4-epimero
 NON
-Tutte le specie da
 PERTINENTE
-produzione
-alimentare
 
+Tetraciclina
 Tetraciclina
 Tetraciclina
 Tetraciclina
@@ -26580,24 +27024,62 @@ Thuja occidentalis
 
 Thymi aetheroleum
 
-NON
-PERTINENTE
-
-Tiabendazolo
-
-Somma di
-tiabendazolo e 5idrossitiabendazolo
-
-193
+199
 
 Specie animale
 
-817.022.13
+Tutte le specie da
+produzione
+alimentare
+Somma della sua Tutte le specie da
+molecola originaria produzione
+alimentare
+e del 4-epimero
+Somma della sua Tutte le specie da
+molecola originaria produzione
+alimentare
+e del 4-epimero
+Somma della sua Tutte le specie da
+molecola originaria produzione
+alimentare
+e del 4-epimero
+Somma della sua Tutte le specie da
+molecola originaria produzione
+alimentare
+e del 4-epimero
+Somma della sua Tutte le specie da
+molecola originaria produzione
+alimentare
+e del 4-epimero
+NON
+Tutte le specie da
+PERTINENTE
+produzione
+alimentare
+
+NON
+PERTINENTE
+
+Tutte le specie da
+produzione
+alimentare
 
 Limite massimo Tessuto campione
 di residuo
 
+817.022.13
+
 Altre norme
+
+Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto. Usato
+esclusivamente come anestetico.
+
+NESSUNA
 
 100 µg/kg
 
@@ -26608,8 +27090,8 @@ Muscolo
 Fegato
 
 Per il pesce l’LMR del muscolo si Agenti
-antinfettivi/Antibiotici
 riferisce a «muscolo e pelle in
+antinfettivi/Antibiotici
 proporzioni naturali».
 L’LMR non si applica al pesce.
 Agenti
@@ -26655,23 +27137,8 @@ superiori all’uno per cento.
 LMR non richiesto.
 NESSUNA
 
-Tutte le specie da
-produzione
-alimentare
-Bovini
-100 µg/kg
-
 NON
 PERTINENTE
-Muscolo
-
-NESSUNA
-
-Classificazione terapeutica
-
-Agenti
-antiparassitari/Agenti attivi
-contro gli endoparassiti
 
 817.022.13
 
@@ -26697,7 +27164,7 @@ Somma di
 Bovini
 tiabendazolo e 5idrossitiabendazolo
 Somma di
-Caprini
+Bovini
 tiabendazolo e 5idrossitiabendazolo
 Somma di
 Caprini
@@ -26721,7 +27188,7 @@ Tiabendazolo
 Tiabendazolo
 Tiabendazolo
 
-194
+200
 
 Specie animale
 
@@ -26734,6 +27201,12 @@ Classificazione terapeutica
 
 100 µg/kg
 
+Muscolo
+
+NESSUNA
+
+100 µg/kg
+
 Grasso
 
 NESSUNA
@@ -26780,12 +27253,6 @@ Rene
 
 NESSUNA
 
-100 µg/kg
-
-Latte
-
-NESSUNA
-
 Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
@@ -26814,24 +27281,81 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
 
 Residuo marcatore
 
-Specie animale
+Tiabendazolo
 
+Somma di
+Caprini
+100 µg/kg
+tiabendazolo e 5idrossitiabendazolo
 Tiamfenicolo
-
-Tiamfenicolo
-
 Tutte le specie da 50 µg/kg
 produzione
 alimentare
 
+Tiamfenicolo
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+Latte
+
+NESSUNA
+
 Muscolo
+
+Agenti
+antiparassitari/Agenti attivi
+contro gli endoparassiti
+Agenti
+antinfettivi/Antibiotici
+
+Per il pesce l’LMR del muscolo
+si riferisce a «muscolo e pelle in
+proporzioni naturali». Da non
+utilizzare in animali che producono
+uova destinate al consumo umano.
+L’LMR non si applica al pesce.
+Agenti
+Per suini e pollame l’LMR si
+antinfettivi/Antibiotici
+riferisce a «pelle e grasso in
+proporzioni naturali». Da non
+utilizzare in animali che producono
+uova destinate al consumo umano.
+L’LMR non si applica al pesce.
+Agenti
+Da non utilizzare in animali che
+antinfettivi/Antibiotici
+producono uova destinate al
+consumo umano.
+L’LMR non si applica al pesce.
+Agenti
+Da non utilizzare in animali che
+antinfettivi/Antibiotici
+producono uova destinate al
+consumo umano.
+Da non utilizzare in animali che
+Agenti
+producono uova destinate al
+antinfettivi/Antibiotici
+consumo umano.
+LMR non richiesto.
+NESSUNA
+Esclusivamente per via endovenosa.
 
 Tiamfenicolo
 
@@ -26881,55 +27405,12 @@ Tutti i mammiferi
 da produzione
 alimentare
 
-195
-
-Limite massimo Tessuto campione
-di residuo
-
-NON
-PERTINENTE
-
-Altre norme
+201
 
 817.022.13
 
-Classificazione terapeutica
-
-Per il pesce l’LMR del muscolo
-Agenti
-antinfettivi/Antibiotici
-si riferisce a «muscolo e pelle in
-proporzioni naturali». Da non
-utilizzare in animali che producono
-uova destinate al consumo umano.
-L’LMR non si applica al pesce.
-Agenti
-Per suini e pollame l’LMR si
-antinfettivi/Antibiotici
-riferisce a «pelle e grasso in
-proporzioni naturali». Da non
-utilizzare in animali che producono
-uova destinate al consumo umano.
-L’LMR non si applica al pesce.
-Agenti
-Da non utilizzare in animali che
-antinfettivi/Antibiotici
-producono uova destinate al
-consumo umano.
-L’LMR non si applica al pesce.
-Agenti
-Da non utilizzare in animali che
-antinfettivi/Antibiotici
-producono uova destinate al
-consumo umano.
-Da non utilizzare in animali che
-Agenti
-producono uova destinate al
-antinfettivi/Antibiotici
-consumo umano.
-LMR non richiesto.
-NESSUNA
-Esclusivamente per via endovenosa.
+NON
+PERTINENTE
 
 817.022.13
 
@@ -27019,9 +27500,10 @@ Tiamulina
 
 Tiamulina
 
-196
+202
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -27110,7 +27592,7 @@ Tiamulina
 
 Tiamulina
 
-197
+203
 
 Somma dei
 metaboliti che
@@ -27233,12 +27715,13 @@ Tiamulina
 Tiaprost
 Tiaprost
 
-198
+204
 
 Bovini
 Equidi
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -27341,7 +27824,7 @@ Rene
 
 Tiaprost
 
-199
+205
 
 Limite massimo Tessuto campione
 di residuo
@@ -27543,7 +28026,7 @@ Da non utilizzare in animali che
 producono uova destinate al
 consumo umano.
 
-200
+206
 
 NESSUNA
 
@@ -27556,7 +28039,8 @@ antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -27690,7 +28174,7 @@ riferisce a «muscolo e pelle in
 antinfettivi/Antibiotici
 proporzioni naturali».
 
-201
+207
 
 Agenti
 antinfettivi/Antibiotici
@@ -27765,7 +28249,7 @@ Tilvalosina
 Tilvalosina
 Tilvalosina
 
-202
+208
 
 Limite massimo Tessuto campione
 di residuo
@@ -27859,7 +28343,8 @@ antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
@@ -27994,7 +28479,7 @@ Timolo
 NON
 PERTINENTE
 
-203
+209
 
 NON
 PERTINENTE
@@ -28078,7 +28563,7 @@ Tiosolfato di sodio
 Tirosina
 Toldimfos
 
-204
+210
 
 Altre norme
 
@@ -28138,7 +28623,8 @@ Agenti
 antiparassitari/Agenti attivi
 contro i protozoi
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -28192,11 +28678,6 @@ PERTINENTE
 NON
 Pesce
 PERTINENTE
-NON
-Tutte le specie da
-produzione
-PERTINENTE
-alimentare
 
 Fegato
 
@@ -28247,8 +28728,6 @@ Esclusivamente ad uso topico.
 LMR non richiesto.
 NESSUNA
 Esclusivamente ad uso topico.
-LMR non richiesto.
-NESSUNA
 
 Toltrazuril
 
@@ -28257,9 +28736,8 @@ Toltrazuril
 Tosilcloramide sodica
 Tosilcloramide sodica
 Tosilcloramide sodica
-Treonina
 
-205
+211
 
 Specie animale
 
@@ -28268,8 +28746,6 @@ Specie animale
 Grasso
 
 Rene
-NON
-PERTINENTE
 NON
 PERTINENTE
 NON
@@ -28288,10 +28764,21 @@ attiva
 
 Residuo marcatore
 
-Tricaina mesilato
+Specie animale
+
+Treonina
 
 NON
+PERTINENTE
+
+Tricaina mesilato
+
+Tutte le specie da
+produzione
+alimentare
 Pesce
+
+NON
 PERTINENTE
 Somma dei residui Tutti i ruminanti
 estraibili che
@@ -28326,9 +28813,7 @@ Triclabendazolo
 
 Triclabendazolo
 
-206
-
-Specie animale
+212
 
 Limite massimo Tessuto campione
 di residuo
@@ -28336,6 +28821,13 @@ di residuo
 Altre norme
 
 Classificazione terapeutica
+
+NON
+PERTINENTE
+
+LMR non richiesto.
+
+NESSUNA
 
 LMR non richiesto.
 Esclusivamente ad uso topico.
@@ -28383,7 +28875,8 @@ Agenti
 antiparassitari/Agenti attivi
 contro gli endoparassiti
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -28460,7 +28953,7 @@ Muscolo
 Triclormetiazide
 Trimetilfloro-glucinolo
 
-207
+213
 
 Specie animale
 
@@ -28618,7 +29111,7 @@ Agenti antinfettivi/producono uova destinate al
 Chemioterapici
 consumo umano.
 
-208
+214
 
 Rene
 
@@ -28648,7 +29141,8 @@ LMR non richiesto.
 
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -28665,7 +29159,7 @@ Trisilicato di magnesio
 Tristearato di alluminio
 Tulatromicina
 
-209
+215
 
 Specie animale
 
@@ -28760,7 +29254,7 @@ si]-1-ossa-6azaciclopentadecan15-one, espresso in
 equivalenti di
 tulatromicina
 
-210
+216
 
 Specie animale
 
@@ -28782,7 +29276,8 @@ antinfettivi/Antibiotici
 
 Grasso
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -28797,311 +29292,6 @@ Tulatromicina
 si]-1-ossa-6azaciclopentadecan15-one, espresso in
 equivalenti di
 tulatromicina
-(2R,3S,4R,5R,8R,1 Bovini
-0R,11R,12S,13S,14R
-)-2-ethyl-3,4,10,13tetra-idrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-
-Tulatromicina
-
-211
-
-Specie animale
-
-817.022.13
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-4500 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-3000 µg/kg
-
-Rene
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Tulatromicina
-
-(2R,3S,4R,5R,8R,1 Caprini
-0R,11R,12S,13S,14R
-)-2-ethyl-3,4,10,13tetra-idrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-
-212
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-450 µg/kg
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Muscolo
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Tulatromicina
-
-(2R,3S,4R,5R,8R,1 Caprini
-0R,11R,12S,13S,14R
-)-2-ethyl-3,4,10,13tetra-idrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-(2R,3S,4R,5R,8R, Caprini
-10R,11R,12S,13S,1
-4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-
-Tulatromicina
-
-213
-
-Specie animale
-
-817.022.13
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-250 µg/kg
-
-Grasso
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-5400 µg/kg
-
-Fegato
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Tulatromicina
-
-(2R,3S,4R,5R,8R, Caprini
-10R,11R,12S,13S,1
-4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-
-214
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-1800 µg/kg
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Rene
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Tulatromicina
-
-(2R,3S,4R,5R,8R, Ovini
-10R,11R,12S,13S,1
-4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-(2R,3S,4R,5R,8R, Ovini
-10R,11R,12S,13S,1
-4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-
-Tulatromicina
-
-215
-
-Specie animale
-
-817.022.13
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-450 µg/kg
-
-Muscolo
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-250 µg/kg
-
-Grasso
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-817.022.13
-
-Derrate alimentari e oggetti d’uso
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Tulatromicina
-
-(2R,3S,4R,5R,8R, Ovini
-10R,11R,12S,13S,1
-4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-
-216
-
-Specie animale
-
-Limite massimo Tessuto campione
-di residuo
-
-Altre norme
-
-Classificazione terapeutica
-
-5400 µg/kg
-
-Da non utilizzare in animali che
-producono latte destinato al
-consumo umano.
-
-Agenti
-antinfettivi/Antibiotici
-
-Fegato
-
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
-Sostanza farmacologicamente
-attiva
-
-Residuo marcatore
-
-Tulatromicina
-
-(2R,3S,4R,5R,8R, Ovini
-10R,11R,12S,13S,1
-4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-(2R,3S,4R,5R,8R, Suini
-10R,11R,12S,13S,1
-4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
-
-Tulatromicina
 
 217
 
@@ -29116,9 +29306,7 @@ Altre norme
 
 Classificazione terapeutica
 
-1800 µg/kg
-
-Rene
+4500 µg/kg
 
 Da non utilizzare in animali che
 producono latte destinato al
@@ -29127,14 +29315,410 @@ consumo umano.
 Agenti
 antinfettivi/Antibiotici
 
-800 µg/kg
+Fegato
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R,1 Bovini
+0R,11R,12S,13S,14R
+)-2-ethyl-3,4,10,13tetra-idrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+218
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+3000 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Rene
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R,1 Caprini
+0R,11R,12S,13S,14R
+)-2-ethyl-3,4,10,13tetra-idrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+219
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+450 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
 
 Muscolo
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R,1 Caprini
+0R,11R,12S,13S,14R
+)-2-ethyl-3,4,10,13tetra-idrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+220
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+250 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Grasso
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R, Caprini
+10R,11R,12S,13S,1
+4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+221
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+5400 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Fegato
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R, Caprini
+10R,11R,12S,13S,1
+4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+222
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+1800 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Rene
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R, Ovini
+10R,11R,12S,13S,1
+4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+223
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+450 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Muscolo
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R, Ovini
+10R,11R,12S,13S,1
+4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+224
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+250 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Grasso
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R, Ovini
+10R,11R,12S,13S,1
+4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+225
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+5400 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Fegato
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R, Ovini
+10R,11R,12S,13S,1
+4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+226
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+1800 µg/kg
+
+Da non utilizzare in animali che
+producono latte destinato al
+consumo umano.
+
+Agenti
+antinfettivi/Antibiotici
+
+Rene
+
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R, Suini
+10R,11R,12S,13S,1
+4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+227
+
+Specie animale
+
+817.022.13
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+800 µg/kg
 
 NESSUNA
 
 Agenti
 antinfettivi/Antibiotici
+
+Muscolo
 
 817.022.13
 
@@ -29154,7 +29738,7 @@ si]-1-ossa-6azaciclopentadecan15-one, espresso in
 equivalenti di
 tulatromicina
 
-218
+228
 
 Specie animale
 
@@ -29173,7 +29757,8 @@ Grasso
 
 Classificazione terapeutica
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -29188,16 +29773,8 @@ Tulatromicina
 si]-1-ossa-6azaciclopentadecan15-one, espresso in
 equivalenti di
 tulatromicina
-(2R,3S,4R,5R,8R, Suini
-10R,11R,12S,13S,1
-4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
-si]-1-ossa-6azaciclopentadecan15-one, espresso in
-equivalenti di
-tulatromicina
 
-Tulatromicina
-
-219
+229
 
 Specie animale
 
@@ -29208,28 +29785,56 @@ di residuo
 
 Altre norme
 
-Classificazione terapeutica
-
 300 µg/kg
-
-Pelle
 
 L’LMR si riferisce a pelle e grasso Agenti
 in proporzioni naturali.
 antinfettivi/Antibiotici
 
-4000 µg/kg
+Pelle
 
-Fegato
+Classificazione terapeutica
+
+817.022.13
+
+Derrate alimentari e oggetti d’uso
+
+Sostanza farmacologicamente
+attiva
+
+Residuo marcatore
+
+Tulatromicina
+
+(2R,3S,4R,5R,8R, Suini
+10R,11R,12S,13S,1
+4R)-2-ethyl3,4,10,13-tetraidrossi3,5,8,10,12,14esametil-11-[[3,4,6tridesossi-3(dimetilamino)-ßDxiloepossiranosil]os
+si]-1-ossa-6azaciclopentadecan15-one, espresso in
+equivalenti di
+tulatromicina
+
+230
+
+Specie animale
+
+Limite massimo Tessuto campione
+di residuo
+
+Altre norme
+
+Classificazione terapeutica
+
+4000 µg/kg
 
 NESSUNA
 
 Agenti
 antinfettivi/Antibiotici
 
-817.022.13
+Fegato
 
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -29261,7 +29866,7 @@ Turnera diffusa
 
 Urea
 
-220
+231
 
 Specie animale
 
@@ -29271,6 +29876,8 @@ alimentare
 
 Limite massimo Tessuto campione
 di residuo
+
+817.022.13
 
 Altre norme
 
@@ -29296,7 +29903,9 @@ tintura madre e alle sue diluizioni.
 LMR non richiesto.
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -29364,7 +29973,7 @@ Suini
 Suini
 Equidi
 
-221
+232
 
 NON
 PERTINENTE
@@ -29381,8 +29990,6 @@ di residuo
 50 µg/kg
 
 Altre norme
-
-817.022.13
 
 Classificazione terapeutica
 
@@ -29438,9 +30045,10 @@ antinfiammatori/Agenti
 antinfiammatori non
 steroidei
 
-817.022.13
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
-Derrate alimentari e oggetti d’uso
+817.022.13
 
 Sostanza farmacologicamente
 attiva
@@ -29567,7 +30175,7 @@ Pollame
 
 Rene
 
-222
+233
 
 LMR non richiesto.
 Solo per animali appena nati.
@@ -29594,7 +30202,9 @@ antinfettivi/Antibiotici
 Agenti
 antinfettivi/Antibiotici
 
-Residui delle sostanze farmacologicamente attive e degli additivi per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
+
+Derrate alimentari e oggetti d’uso
 
 Sostanza farmacologicamente
 attiva
@@ -29671,14 +30281,12 @@ Tutte le specie da
 produzione
 alimentare
 
-223
+234
 
 Limite massimo Tessuto campione
 di residuo
 
 Altre norme
-
-817.022.13
 
 Classificazione terapeutica
 
@@ -29727,9 +30335,8 @@ LMR non richiesto.
 
 NESSUNA
 
-817.022.13
-
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 Sostanza farmacologicamente
 attiva
@@ -29784,7 +30391,7 @@ Bovini
 Xilazina cloridrato
 Zolfo
 
-224
+235
 
 Equidi
 Tutte le specie da
@@ -29793,6 +30400,8 @@ alimentare
 
 Limite massimo Tessuto campione
 di residuo
+
+817.022.13
 
 Altre norme
 
@@ -29845,12 +30454,11 @@ LMR non richiesto.
 
 NESSUNA
 
-Residui delle sostanze farmacologicamente attive e degli additivi
-per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+817.022.13
 
 2
 
-817.022.13
+Derrate alimentari e oggetti d’uso
 
 Elenco dei limiti massimi per i residui di additivi per alimenti
 per animali nelle derrate alimentari di origine animale
@@ -29859,19 +30467,20 @@ per animali nelle derrate alimentari di origine animale
 Campo di applicazione
 2.1.1
 
-C = coccidiostatici di cui all’articolo 25 capoverso 1 lettera e OsAIA6.
-Autorizzazione secondo l’articolo 22 capoverso 77 OsAIA.
+C = coccidiostatici di cui all’articolo 25 capoverso 1 lettera e OsAIA9.
+Autorizzazione secondo l’articolo 22 capoverso 710 OsAIA.
 
 2.1.2
 
 O = additivi organolettici di cui all’articolo 25 capoverso 1 lettera b OsAIA.
 Autorizzazione secondo l’articolo 20 OsAIA in combinato disposto con
-l’elenco dell’allegato 2 dell’ordinanza del 26 ottobre 20118 sul libro dei prodotti destinati all’alimentazione animale (OLAIA).
+l’elenco dell’allegato 2 dell’ordinanza del 26 ottobre 201111 sul libro dei
+prodotti destinati all’alimentazione animale (OLAIA).
 
 2.1.3
 
 Z = additivi zootecnici di cui all’articolo 25 capoverso 1 lettera d OsAIA.
-Autorizzazione secondo l’articolo 22 capoverso 79 OsAIA.
+Autorizzazione secondo l’articolo 22 capoverso 712 OsAIA.
 
 2.2 Elenco
 1
@@ -29944,10 +30553,12 @@ polli da ingrasso
 "
 "
 
-6
-7
-8
 9
+10
+11
+12
+
+236
 
 Limite
 massimo di
@@ -29974,17 +30585,17 @@ RS 916.307.1
 Pubblicato come all. 2.4d nel sito www.agroscope.admin.ch > Temi > Animali da reddito
 > Alimenti per animali> Controllo degli alimenti per animali > Basi legali
 
-225
+Limiti massimi per i residui di sostanze farmacologicamente attive
+e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 817.022.13
 
 1
 
-Derrate alimentari e oggetti d’uso
+3
 
 2
-
-3
 
 3
 
@@ -30051,6 +30662,8 @@ sodico
 
 polli da ingrasso
 
+fegato
+
 Narasina
 Nicarbazina
 
@@ -30078,13 +30691,11 @@ Robenidina
 "
 "
 "
-"
 
 "
 "
 "
 C
-"
 "
 "
 "
@@ -30108,7 +30719,6 @@ polli da ingrasso
 tacchini
 "
 "
-"
 
 reni
 tessuto muscolare
@@ -30123,11 +30733,6 @@ tessuto cutaneo/adiposo
 fegato
 reni
 tessuto muscolare
-tessuto cutaneo/adiposo
-
-226
-
-fegato
 
 "
 reni
@@ -30176,14 +30781,14 @@ dinitrocarbanilide
 400
 200
 200
-400
+
+237
 
 817.022.13
 
-Residui delle sostanze farmacologicamente attive e degli additivi
-per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
-
 1
+
+Derrate alimentari e oggetti d’uso
 
 2
 
@@ -30197,21 +30802,43 @@ applicazione
 
 Derrata alimentare
 
+"
+"
 Salinomicina C
 sodica
+"
+"
+"
+"
+"
+"
 
-tutti i tessuti umidi
+tessuto cutaneo/adiposo
+fegato
+
+400
+150
+
+reni
+tessuto muscolare
+tessuto cutaneo/adiposo
+
+40
+15
+150
 
 3
 
+"
 polli da ingrasso
+"
+"
+"
 
 Limite
 massimo di
 residuo in
 µg/kg
-
-5
 
 Elenco dei limiti massimi per i residui di additivi per alimenti
 per animali (coccidiostatici e istomonostatici) nelle derrate
@@ -30252,18 +30879,13 @@ pollame e dai bovini
 Narasina
 "
 "
-"
-Salinomicina
-sodica
+
+238
 
 specie animali diverse dai
 polli da ingrasso
 "
 "
-"
-specie animali diverse dai
-polli da ingrasso e dai
-conigli da ingrasso
 
 3
 Derrata alimentare
@@ -30288,23 +30910,17 @@ uova
 
 latte
 fegato
-altre derrate alimentari di
-origine animale
-uova
 
 1
 50
-5
 
 2
 
-3
-
-227
-
 817.022.13
 
-Derrate alimentari e oggetti d’uso
+Limiti massimi per i residui di sostanze farmacologicamente attive
+e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 1
 
@@ -30315,10 +30931,17 @@ Sostanza attiva
 Specie animale
 
 "
+Salinomicina
+sodica
+"
 "
 
 3
 
+"
+specie animali diverse dai
+polli da ingrasso e dai
+conigli da ingrasso
 "
 "
 
@@ -30345,12 +30968,6 @@ Alofuginone
 "
 "
 "
-"
-Nicarbazina
-residuo:
-4,4' dinitrocarbanilide (DNC)
-
-228
 
 specie animali diverse dai
 polli da ingrasso
@@ -30373,6 +30990,12 @@ Derrata alimentare
 Limite massimo
 di residuo in
 µg/kg
+
+altre derrate alimentari di
+origine animale
+uova
+
+5
 
 fegato
 altre derrate alimentari di
@@ -30417,11 +31040,8 @@ fegato
 reni
 "
 latte
-"
-altre derrate alimentari di
-origine animale
-specie animali diverse dai uova
-polli da ingrasso
+
+3
 
 8
 
@@ -30442,13 +31062,12 @@ polli da ingrasso
 30
 30
 1
-3
-300
+
+239
 
 817.022.13
 
-Residui delle sostanze farmacologicamente attive e degli additivi
-per alimenti per animali nelle derrate alimentari di origine animale. O del DFI
+Derrate alimentari e oggetti d’uso
 
 1
 
@@ -30459,15 +31078,29 @@ Sostanza attiva
 Specie animale
 
 "
-"
-"
-"
+
+3
+Derrata alimentare
 
 "
-"
-"
-"
 
+altre derrate alimentari di
+origine animale
+uova
+
+specie animali diverse dai
+Nicarbazina
+polli da ingrasso
+residuo:
+4,4' dinitrocarbanilide (DNC)
+"
+"
+"
+"
+"
+"
+"
+"
 Diclazuril
 
 "
@@ -30475,8 +31108,6 @@ Diclazuril
 "
 
 4
-
-3
 
 specie animali diverse dai
 polli da ingrasso, dai
@@ -30488,11 +31119,12 @@ dai ruminanti e dai suini
 "
 "
 
-Derrata alimentare
-
 Limite massimo
 di residuo in
 µg/kg
+
+3
+300
 
 latte
 fegato
@@ -30543,15 +31175,17 @@ Metronidazolo
 Nitrofurani (incl. furazolidone)
 Ronidazolo
 
+240
+
 "
 
-229
-
-817.022.13
+Limiti massimi per i residui di sostanze farmacologicamente attive
+e di additivi per alimenti per animali nelle derrate alimentari di origine animale.
+O del DFI
 
 5
 
-Derrate alimentari e oggetti d’uso
+817.022.13
 
 Elenco dei valori di riferimento per interventi
 
@@ -30593,4 +31227,10 @@ Metaboliti di nitrofurani:
 Somma di verde malachite e
 di verde leucomalachite
 
-230
+241
+
+817.022.13
+
+242
+
+Derrate alimentari e oggetti d’uso

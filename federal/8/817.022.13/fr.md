@@ -5,32 +5,33 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de substances pharmacologiquement actives et d'additifs pour l'alimentation animale dans les denrées alimentaires d'origine animale (ORésDAlan)"
 short: "ORésDAlan"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-154-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-154-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.13
 Ordonnance du DFI
-sur les résidus de substances pharmacologiquement actives
-et d’additifs pour l’alimentation animale dans les denrées
-alimentaires d’origine animale
-(ORésDAlan)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+sur les limites maximales applicables aux résidus de
+substances pharmacologiquement actives et d’additifs pour
+l’alimentation animale dans les denrées alimentaires
+d’origine animale
+(ORésDAlan)1
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4, let. e, et 95, al. 3, de l’ordonnance du 16 décembre 2016 sur les
-denrées alimentaires et les objets usuels1,
+denrées alimentaires et les objets usuels2,
 arrête:
 
 Art. 1
 
 Objet et champ d’application
 
-1 La présente ordonnance fixe la limite maximale applicable aux résidus de subs-
+1 La présente ordonnance fixe les limites maximales applicables aux résidus de
 
-tances pharmacologiquement actives et d’additifs pour l’alimentation animale dans
-les denrées alimentaires d’origine animale.
+substances pharmacologiquement actives et d’additifs pour l’alimentation animale
+dans les denrées alimentaires d’origine animale.3
 2 La présente ordonnance ne s’applique pas:
 
 a.
@@ -41,7 +42,7 @@ du statut immunitaire;
 b.
 
 aux contaminants au sens de l’ordonnance du DFI du 16 décembre 2016 sur
-les contaminants2;
+les contaminants4;
 
 c.
 
@@ -58,16 +59,16 @@ limite maximale de résidus: la concentration maximale d’un résidu d’une
 substance pharmacologiquement active ou de ceux de ses produits de dégradation qui ont une importance toxicologique, autorisée dans une denrée
 alimentaire d’origine animale;
 
-b.
-
-résidus de substances pharmacologiquement actives: toutes les substances
-pharmacologiquement actives, qu’il s’agisse de substances actives, d’excipients ou de produits de dégradation et leurs métabolites restant dans les
-aliments produits à partir d’animaux;
-
 RO 2017 1049
 1
-RS 817.02
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1245).
 2
+RS 817.02
+3
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1245).
+4
 RS 817.022.15
 
 1
@@ -75,6 +76,12 @@ RS 817.022.15
 817.022.13
 
 Denrées alimentaires et objets usuels
+
+b.
+
+résidus de substances pharmacologiquement actives: toutes les substances
+pharmacologiquement actives, qu’il s’agisse de substances actives, d’excipients ou de produits de dégradation et leurs métabolites restant dans les
+aliments produits à partir d’animaux;
 
 c.
 
@@ -101,7 +108,7 @@ sont fixées dans la liste 1 de l’annexe.
 2 Les limites maximales de résidus d’additifs pour l’alimentation animale visés à
 
 l’art. 3, al. 2, let. h, et à l’art. 25, al. 1, let. b et e, de l’ordonnance du 26 octobre
-2011 sur les aliments pour animaux (OSALA)3 admis dans les denrées alimentaires
+2011 sur les aliments pour animaux (OSALA)5 admis dans les denrées alimentaires
 d’origine animale sont fixées dans la liste 2 de l’annexe.
 3 Les limites maximales de résidus d’additifs utilisés dans l’alimentation animale,
 
@@ -124,6 +131,11 @@ danger pour la santé.
 2 Il est interdit de mettre sur le marché des denrées alimentaires d’origine animale
 
 qui contiennent des résidus de substances qui:
+
+5
+
+2
+
 a.
 
 dépassent la limite maximale fixée dans la présente ordonnance;
@@ -136,29 +148,28 @@ c.
 
 ne sont pas autorisées.
 
+RS 916.307
+
+Limites maximales applicables aux résidus de substances
+pharmacologiquement actives et additifs pour l’alimentation animale
+dans les denrées alimentaires d’origine animale. O du DFI
+
+817.022.13
+
 3 Une denrée alimentaire peut être mise sur le marché en dérogation à l’al. 2, let. b
 
 et c, aux conditions suivantes:
 a.
 
-3
-
-2
-
 une valeur de référence pour prendre des mesures a été fixée pour une de ces
 substances;
-RS 916.307
-
-Résidus de substances pharmacologiquement actives et d’additifs pour
-l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
 
 b.
-Art. 5
-
-817.022.13
 
 la limite maximale de résidus est inférieure à cette valeur de référence.
+
+Art. 5
+
 Actualisation de l’annexe
 
 1 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)
@@ -182,7 +193,7 @@ Art. 7
 Disposition transitoire
 
 Les résidus de substances actives qui figuraient jusqu’à présent dans les listes a et b
-de l’annexe 2 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires4 et
+de l’annexe 2 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires6 et
 qui ne sont pas mentionnées dans la liste 1 ne seront plus admis à partir du
 1er janvier 2021 dans les denrées alimentaires d’origine animale.
 Art. 8
@@ -191,7 +202,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2017.
 
-4
+6
 
 RS 812.212.27
 
@@ -201,13 +212,12 @@ RS 812.212.27
 
 Denrées alimentaires et objets usuels
 
-Annexe
+Annexe7
 (art. 3, al. 1 à 5, et 4, al. 2, let. a)
 
 1
 
-Liste des limites maximales de résidus de substances pharmacologiquement actives dans des denrées alimentaires
-d’origine animale et classification de ces substances
+Listes des limites maximales de résidus
 
 Substance
 pharmacologiquement active
@@ -255,13 +265,11 @@ sodium
 NON
 APPLICABLE
 
-5
-6
+7
+8
+9
 
 4
-
-LMR = limite maximale de résidus
-p. c. = poids corporel
 
 Caprins
 Équidés
@@ -287,7 +295,7 @@ Classification thérapeutique
 NON
 APPLICABLE
 
-Aucune LMR5 requise.
+Aucune LMR8 requise.
 
 NÉANT
 
@@ -319,7 +327,7 @@ Aucune LMR requise.
 NÉANT
 
 Aucune LMR requise.
-Jusqu’à 40 mg/kg p.c.6 par voie
+Jusqu’à 40 mg/kg p.c.9 par voie
 parentéral seulement.
 Aucune LMR requise.
 
@@ -335,10 +343,16 @@ APPLICABLE
 NON
 APPLICABLE
 
+Mise à jour selon le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1529).
+LMR = limite maximale de résidus
+p. c. = poids corporel
+
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -449,8 +463,6 @@ Limite maximale Tissu cible
 admise de résidus
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -637,10 +649,10 @@ Classification thérapeutique
 
 Corticoïdes/glucocorticoïdes
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -953,8 +965,10 @@ Acide chlorhydrique
 
 8
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -1058,8 +1072,6 @@ d’aliments
 9
 
 Espèce animale
-
-817.022.13
 
 Classification thérapeutique
 
@@ -1231,8 +1243,10 @@ animaux produisant du lait ou des
 œufs destinés à la consommation
 humaine.
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -1303,8 +1317,6 @@ d’aliments
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -1462,8 +1474,10 @@ NÉANT
 Anti-inflammatoires/antiinflammatoires non
 stéroïdiens
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -1507,8 +1521,6 @@ Espèce animale
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -1675,18 +1687,32 @@ mère et aux dilutions de celle-ci.
 Aucune LMR requise.
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
 
 Résidu marqueur
 
+Espèce animale
+
+Alaréline
+
+NON
+APPLICABLE
+
 Albendazole
 
-Somme de sulTous les rumifoxyde
+Toutes les espèces
+productrices
+d’aliments
+Tous les rumi100 µg/kg
 nants
+
+Somme de sulfoxyde
 d’albendazole, de
 sulfone
 d’albendazole et de
@@ -1713,10 +1739,6 @@ Albendazole
 
 15
 
-Espèce animale
-
-817.022.13
-
 Limite maximale Tissu cible
 admise de résidus
 
@@ -1724,12 +1746,17 @@ Autres dispositions
 
 Classification thérapeutique
 
-100 µg/kg
+NON
+APPLICABLE
+
+Aucune LMR requise
 
 Muscle
 
 NÉANT
 
+Médicaments agissant
+sur le système de reproduction
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
@@ -1875,8 +1902,10 @@ parturientes.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -1944,8 +1973,6 @@ d’aliments
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -2124,8 +2151,10 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -2215,8 +2244,6 @@ Porcins
 Peau
 
 19
-
-817.022.13
 
 Classification thérapeutique
 
@@ -2369,8 +2396,10 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -2426,8 +2455,6 @@ Amitraze
 21
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -2593,8 +2620,10 @@ graisse».
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -2644,8 +2673,6 @@ Espèce animale
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -2777,8 +2804,10 @@ proportions naturelles». Ne pas
 utiliser chez les animaux produisant
 des œufs destinés à la consommation humaine.
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -2861,8 +2890,6 @@ NON
 APPLICABLE
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -3029,8 +3056,10 @@ APPLICABLE
 NON
 APPLICABLE
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -3100,8 +3129,6 @@ NON
 APPLICABLE
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -3278,8 +3305,10 @@ NÉANT
 
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -3403,8 +3432,6 @@ Volailles
 Reins
 
 29
-
-817.022.13
 
 Classification thérapeutique
 
@@ -3590,8 +3617,10 @@ agissant sur le système
 nerveux central
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -3657,8 +3686,6 @@ Balsamum peruvianum
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -3871,8 +3898,10 @@ Aucune LMR requise.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -3990,8 +4019,6 @@ d’aliments
 Foie
 
 33
-
-817.022.13
 
 817.022.13
 
@@ -4164,8 +4191,10 @@ admise de résidus
 Agents antiinfectieux/antibiotiques
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -4246,8 +4275,6 @@ APPLICABLE
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -4333,17 +4360,7 @@ Résidu marqueur
 
 Espèce animale
 
-Bromhexine
-
-NON
-APPLICABLE
-
-Bovins
-
-NON
-APPLICABLE
-
-Bromhexine
+Bromélaïne
 
 NON
 APPLICABLE
@@ -4357,11 +4374,16 @@ APPLICABLE
 NON
 APPLICABLE
 
+Porcins
+
+Bromhexine
+
+Bromhexine
 Bromhexine
 
 Bromure de butylscopola- NON
-mine
 APPLICABLE
+mine
 Bromure, sel de potassium NON
 APPLICABLE
 Bromure, sel de sodium
@@ -4384,6 +4406,8 @@ Buséréline
 NON
 APPLICABLE
 
+Bovins
+
 Volailles
 
 Toutes les espèces
@@ -4405,9 +4429,22 @@ d’aliments
 Limite maximale Tissu cible
 admise de résidus
 
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+
 Autres dispositions
 
 Classification thérapeutique
+
+Aucune LMR requise.
+
+Agents antidiarrhéiques
 
 Aucune LMR requise. Ne pas
 NÉANT
@@ -4463,8 +4500,10 @@ NÉANT
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -4612,8 +4651,6 @@ admise de résidus
 
 817.022.13
 
-817.022.13
-
 Denrées alimentaires et objets usuels
 
 Substance
@@ -4742,10 +4779,10 @@ système nerveux/agents
 agissant sur le système
 nerveux autonome
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -5027,8 +5064,10 @@ NÉANT
 
 40
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -5097,8 +5136,6 @@ NON
 APPLICABLE
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -5283,10 +5320,10 @@ Agents antiinfectieux/antibiotiques
 NON
 APPLICABLE
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -5562,8 +5599,10 @@ Agents antiinfectieux/antibiotiques
 
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -5699,8 +5738,6 @@ APPLICABLE
 
 Autres dispositions
 
-817.022.13
-
 Classification thérapeutique
 
 Pas de LMR requises pour toutes Agents antiles denrées à l’exception du lait. À infectieux/antibiotiques
@@ -5825,8 +5862,10 @@ Ceftiofur
 
 46
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -5839,8 +5878,6 @@ Limite maximale Tissu cible
 admise de résidus
 
 Ceftiofur
-
-817.022.13
 
 Autres dispositions
 
@@ -6099,10 +6136,10 @@ système de reproduction
 Uniquement à usage zootechnique. Agents agissant sur le
 système de reproduction
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -6355,8 +6392,10 @@ APPLICABLE
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -6443,8 +6482,6 @@ aetheroleum
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -6681,8 +6718,10 @@ Aucune LMR requise.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -6711,8 +6750,6 @@ Clorsulon
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -6918,8 +6955,10 @@ agissant sur les endoparasites
 
 54
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -6986,8 +7025,6 @@ Reins
 55
 
 Lait
-
-817.022.13
 
 Classification thérapeutique
 
@@ -7158,8 +7195,10 @@ Aucune LMR requise.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -7226,8 +7265,6 @@ APPLICABLE
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -7423,8 +7460,10 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -7519,8 +7558,6 @@ Muscle et peau
 dans des proportions naturelles
 
 59
-
-817.022.13
 
 Classification thérapeutique
 
@@ -7679,10 +7716,10 @@ Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -8017,8 +8054,10 @@ poissons.
 
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -8087,8 +8126,6 @@ Poissons
 10 µg/kg
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -8260,8 +8297,10 @@ agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -8396,8 +8435,6 @@ Détomidine
 65
 
 Équidés
-
-817.022.13
 
 Classification thérapeutique
 
@@ -8599,10 +8636,10 @@ agissant sur les ectoparasites
 
 66
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -8840,10 +8877,10 @@ agissant sur les ectoparasites
 
 68
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -9122,10 +9159,10 @@ agissant sur les protozoaires
 Agents antiparasitaires/médicaments
 agissant sur les protozoaires
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -9384,8 +9421,10 @@ poissons. Ne pas utiliser chez les infectieux/antibiotiques
 animaux produisant des œufs
 destinés à la consommation humaine.
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -9439,8 +9478,6 @@ nile et 2, 4, 6triaminopyrimidine-5carbonitrile
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -9660,10 +9697,10 @@ Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -9976,8 +10013,10 @@ Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -10091,8 +10130,6 @@ Dihydro-streptomycine
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -10286,8 +10323,10 @@ Aucune LMR requise.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -10357,8 +10396,6 @@ APPLICABLE
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -10496,8 +10533,10 @@ utiliser chez les animaux produisant
 du lait ou des œufs destinés à la
 consommation humaine.
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -10552,8 +10591,6 @@ Limite maximale Tissu cible
 admise de résidus
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -10753,10 +10790,10 @@ NÉANT
 NÉANT
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -11065,8 +11102,10 @@ Enrofloxacine
 
 84
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -11163,8 +11202,6 @@ Enrofloxacine
 Éprinomectine
 
 85
-
-817.022.13
 
 Toutes les espèces
 productrices
@@ -11308,8 +11345,10 @@ poissons.
 
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -11395,8 +11434,6 @@ Porcins
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -11585,8 +11622,10 @@ Aucune LMR requise.
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -11652,8 +11691,6 @@ d’oxfendazole
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -11830,8 +11867,10 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -11899,8 +11938,6 @@ Espèce animale
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -12092,8 +12129,10 @@ agissant sur les ectoparasites
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -12209,8 +12248,6 @@ Florfénicol
 
 Espèce animale
 
-817.022.13
-
 Agents antiinfectieux/antibiotiques
 
 817.022.13
@@ -12324,8 +12361,10 @@ consommation humaine.
 
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -12366,8 +12405,6 @@ Florfénicol
 95
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -12534,8 +12571,10 @@ consommation humaine.
 
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -12576,8 +12615,6 @@ Florfénicol
 Espèce animale
 
 Bovins
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -12758,8 +12795,10 @@ Flubendazole
 
 98
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -12800,8 +12839,6 @@ Flubendazole
 99
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -13057,10 +13094,10 @@ Agents antiinfectieux/antibiotiques
 
 100
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -13356,8 +13393,10 @@ les ectoparasites
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -13486,8 +13525,6 @@ agissant sur les ectoparasites
 103
 
 Espèce animale
-
-817.022.13
 
 817.022.13
 
@@ -13637,10 +13674,10 @@ stéroïdiens
 
 Espèce animale
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -13653,8 +13690,6 @@ Limite maximale Tissu cible
 admise de résidus
 
 Autres dispositions
-
-Classification thérapeutique
 
 Flunixine
 
@@ -13678,8 +13713,6 @@ Porcins
 
 Muscle
 
-NÉANT
-
 Flunixine
 
 Flunixine
@@ -13689,9 +13722,6 @@ Porcins
 10 µg/kg
 
 Graisse
-
-La LMR concerne «peau et
-graisse».
 
 Flunixine
 
@@ -13703,9 +13733,6 @@ Porcins
 
 Peau
 
-La LMR concerne «peau et
-graisse».
-
 Flunixine
 
 Flunixine
@@ -13715,8 +13742,6 @@ Porcins
 200 µg/kg
 
 Foie
-
-NÉANT
 
 Flunixine
 
@@ -13728,68 +13753,56 @@ Porcins
 
 Reins
 
-NÉANT
+Fluralaner
 
-Foeniculi aetheroleum
+Fluralaner
 
-NON
-APPLICABLE
+Volailles
 
-NON
-APPLICABLE
+65 µg/kg
 
-Aucune LMR requise.
+Muscles
 
-Formaldéhyde
+Fluralaner
 
-NON
-APPLICABLE
+Fluralaner
 
-NON
-APPLICABLE
+Volailles
 
-Aucune LMR requise.
+650 µg/kg
 
-NÉANT
-
-Formaldéhydesulfoxylate
-de sodium
-
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
+Graisse
 
 105
+
+Classification thérapeutique
+
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+NÉANT
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+La LMR concerne «peau et
+Anti-inflammatoires/antigraisse».
+inflammatoires non
+stéroïdiens
+La LMR concerne «peau et
+Anti-inflammatoires/antigraisse».
+inflammatoires non
+stéroïdiens
+NÉANT
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+NÉANT
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+NÉANT
+Agents antiparasitaires/médicaments
+agissant sur les ectoparasites
+La LMR concerne «peau et
+Agents antiparasigraisse dans des proportions natu- taires/médicaments
+relles».
+agissant sur les ectoparasites
 
 817.022.13
 
@@ -13802,6 +13815,67 @@ Résidu marqueur
 
 Espèce animale
 
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Fluralaner
+
+Fluralaner
+
+Volailles
+
+650 µg/kg
+
+Peau
+
+Fluralaner
+
+Fluralaner
+
+Volailles
+
+650 µg/kg
+
+Foie
+
+Fluralaner
+
+Fluralaner
+
+Volailles
+
+420 µg/kg
+
+Reins
+
+Fluralaner
+
+Fluralaner
+
+Volailles
+
+1300 µg/kg
+
+Œufs
+
+Foeniculi aetheroleum
+
+NON
+APPLICABLE
+
+Formaldéhyde
+
+NON
+APPLICABLE
+
+Formaldéhydesulfoxylate
+de sodium
+
+NON
+APPLICABLE
+
 Frangulae cortex, extraits
 standardisés et préparations dérivées
 Fumarate ferrique
@@ -13809,33 +13883,45 @@ Fumarate ferrique
 NON
 APPLICABLE
 
-Furosémide
-
-Gamithromycine
-
-NON
-APPLICABLE
-NON
-APPLICABLE
-Gamithromycine
-
 Toutes les espèces
 productrices
 d’aliments
 Toutes les espèces
 productrices
 d’aliments
-Bovins
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
 
-Gamithromycine
+La LMR concerne «peau et
+Agents antiparasigraisse dans des proportions natu- taires/médicaments
+relles».
+agissant sur les ectoparasites
+NÉANT
+Agents antiparasitaires/médicaments
+agissant sur les ectoparasites
+NÉANT
+Agents antiparasitaires/médicaments
+agissant sur les ectoparasites
+NÉANT
+Agents antiparasitaires/médicaments
+agissant sur les ectoparasites
+Aucune LMR requise.
+NÉANT
+
+106
 
 NON
 APPLICABLE
 
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
+NON
+APPLICABLE
 
 Classification thérapeutique
 
@@ -13853,32 +13939,136 @@ Aucune LMR requise.
 
 NÉANT
 
+NON
+APPLICABLE
+
 Aucune LMR requise.
-Uniquement à usage intraveineux.
-Aucune LMR requise.
-Uniquement à usage intraveineux.
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-NÉANT
 
 NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Furosémide
 
 Bovins
 
-20 µg/kg
+Gamithromycine
 
 NON
 APPLICABLE
 NON
 APPLICABLE
+Gamithromycine
+
+Gamithromycine
+
+Gamithromycine
+
+Gamithromycine
+
+Gamithromycine
+
+Gamithromycine
+
+Gamithromycine
+
+Gamithromycine
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+Aucune LMR requise.
+Uniquement à usage intraveineux.
+Aucune LMR requise.
+Uniquement à usage intraveineux.
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+NÉANT
+
+50 µg/kg
+
+50 µg/kg
+
 Graisse
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents anti-infectieux/antibiotiques
+
+300 µg/kg
+
+Foie
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents anti-infectieux/antibiotiques
+
+200 µg/kg
+
+Reins
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents anti-infectieux/antibiotiques
+
+Gamithromycine
+
+Tous les ruminants à
+l’exception
+des bovins
+Tous les ruminants à
+l’exception
+des bovins
+Tous les ruminants à
+l’exception
+des bovins
+Tous les ruminants à
+l’exception
+des bovins
+Bovins
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+Muscles
+
+20 µg/kg
+
+Graisse
+
+Agents anti-infectieux/antibiotiques
+
+Gamithromycine
 
 Gamithromycine
 
@@ -13898,6 +14088,46 @@ Bovins
 
 Reins
 
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Furosémide
+
+107
+
+Équidés
+
+NÉANT
+Agents anti-infectieux/antibiotiques
+
+Agents anti-infectieux/antibiotiques
+Agents anti-infectieux/antibiotiques
+
+817.022.13
+
+Denrées alimentaires et objets usuels
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
 Gamithromycine
 
 Gamithromycine
@@ -13906,7 +14136,9 @@ Porcins
 
 100 µg/kg
 
-Muscle
+Muscles
+
+NÉANT
 
 Gamithromycine
 
@@ -13926,12 +14158,28 @@ Porcins
 
 100 µg/kg
 
+Peau
+
+Gamithromycine
+
+Gamithromycine
+
+Porcins
+
+100 µg/kg
+
 Foie
 
 La LMR concerne «peau et
 graisse dans des proportions
 naturelles».
+La LMR concerne «peau et
+graisse dans des proportions
+naturelles».
 NÉANT
+
+Agents anti-infectieux/antibiotiques
+Agents anti-infectieux/antibiotiques
 
 Gamithromycine
 
@@ -13942,31 +14190,6 @@ Porcins
 300 µg/kg
 
 Reins
-
-NÉANT
-
-Furosémide
-
-106
-
-Équidés
-
-NÉANT
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
 
 Gentamicine
 
@@ -13986,6 +14209,48 @@ micine C1a, genta- productrices
 micine C2 et
 d’aliments
 gentamicine C2a
+
+Muscle
+
+Gentamicine
+
+Gentamicine
+
+108
+
+Agents anti-infectieux/antibiotiques
+
+Agents anti-infectieux/antibiotiques
+NÉANT
+Agents anti-infectieux/antibiotiques
+Pour les poissons, la LMR muscle Agents anticoncerne muscle et peau dans des infectieux/antibiotiques
+proportions naturelles.
+
+Muscle
+
+NÉANT
+
+Agents antiinfectieux/antibiotiques
+
+Graisse
+
+Pour les porcins, la graisse concerne peau et graisse dans des
+proportions naturelles.
+
+Agents antiinfectieux/antibiotiques
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Gentamicine
+
 Somme de genta- Toutes les espèces 200 µg/kg
 micine C1, genta- de mammifères
 micine C1a, genta- productrices
@@ -14004,18 +14269,26 @@ micine C1a, genta- productrices
 micine C2 et
 d’aliments
 gentamicine C2a
+NON
+Toutes les espèces
+productrices
+APPLICABLE
+d’aliments
+NON
+Toutes les espèces
+productrices
+APPLICABLE
+d’aliments
 
 Gentamicine
 
 Gentamicine
 
-Gentamicine
+Gentianae radix, extraits
+standardisés et préparations dérivées
+Ginkgo biloba
 
-Gentamicine
-
-Gentamicine
-
-107
+109
 
 Espèce animale
 
@@ -14024,27 +14297,7 @@ admise de résidus
 
 Autres dispositions
 
-817.022.13
-
 Classification thérapeutique
-
-Muscle
-
-Pour les poissons, la LMR muscle Agents anticoncerne muscle et peau dans des infectieux/antibiotiques
-proportions naturelles.
-
-Muscle
-
-NÉANT
-
-Agents antiinfectieux/antibiotiques
-
-Graisse
-
-Pour les porcins, la graisse concerne peau et graisse dans des
-proportions naturelles.
-
-Agents antiinfectieux/antibiotiques
 
 Foie
 
@@ -14064,6 +14317,22 @@ NÉANT
 
 Agents antiinfectieux/antibiotiques
 
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise. UniqueNÉANT
+ment pour usage dans les médicaments vétérinaires homéopathiques
+préparés selon les pharmacopées
+homéopathiques à des concentrations dans le produit ne dépassant
+pas une partie pour mille.
+
 817.022.13
 
 Denrées alimentaires et objets usuels
@@ -14074,20 +14343,6 @@ pharmacologiquement active
 Résidu marqueur
 
 Espèce animale
-
-Gentianae radix, extraits
-standardisés et préparations dérivées
-Ginkgo biloba
-
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
 
 Ginseng
 
@@ -14121,9 +14376,18 @@ d’aliments
 Toutes les espèces
 productrices
 d’aliments
-
-NON
-APPLICABLE
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
 
 NON
 APPLICABLE
@@ -14138,7 +14402,27 @@ Gluconate de calcium
 NON
 APPLICABLE
 
-108
+Gluconate de cobalt
+
+NON
+APPLICABLE
+
+Gluconate de cuivre
+
+NON
+APPLICABLE
+
+Gluconate de magnésium
+
+NON
+APPLICABLE
+
+Gluconate de manganèse
+
+NON
+APPLICABLE
+
+110
 
 Limite maximale Tissu cible
 admise de résidus
@@ -14147,21 +14431,6 @@ Autres dispositions
 
 Classification thérapeutique
 
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise. UniqueNÉANT
-ment pour usage dans les médicaments vétérinaires homéopathiques
-préparés selon les pharmacopées
-homéopathiques à des concentrations dans le produit ne dépassant
-pas une partie pour mille.
 Aucune LMR requise. UniqueNÉANT
 ment pour usage dans les médicaments vétérinaires homéopathiques
 préparés selon les pharmacopées
@@ -14191,8 +14460,39 @@ Aucune LMR requise.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+Uniquement à usage oral.
+
+NÉANT
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -14200,26 +14500,6 @@ pharmacologiquement active
 Résidu marqueur
 
 Espèce animale
-
-Gluconate de cobalt
-
-NON
-APPLICABLE
-
-Gluconate de cuivre
-
-NON
-APPLICABLE
-
-Gluconate de magnésium
-
-NON
-APPLICABLE
-
-Gluconate de manganèse
-
-NON
-APPLICABLE
 
 Gluconate de nickel
 
@@ -14267,15 +14547,30 @@ APPLICABLE
 Glucuronate d’amino-2
 éthanol
 
-109
+NON
+APPLICABLE
+
+Glucuronate de bétaïne
 
 NON
 APPLICABLE
 
+Glucuronate de potassium NON
+APPLICABLE
+Glutamate de calcium
+
+NON
+APPLICABLE
+
+Glutamate de magnésium
+
+NON
+APPLICABLE
+
+111
+
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -14306,7 +14601,6 @@ NON
 APPLICABLE
 
 Aucune LMR requise.
-Uniquement à usage oral.
 
 NÉANT
 
@@ -14355,54 +14649,6 @@ pharmacologiquement active
 Résidu marqueur
 
 Espèce animale
-
-Glucuronate de bétaïne
-
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-
-Glucuronate de potassium NON
-APPLICABLE
-Glutamate de calcium
-
-NON
-APPLICABLE
-
-Glutamate de magnésium
-
-NON
-APPLICABLE
 
 Glutamine
 
@@ -14437,7 +14683,59 @@ manganèse
 NON
 APPLICABLE
 
-110
+Glycérophosphate de
+potassium
+
+NON
+APPLICABLE
+
+Glycérophosphate de
+sodium
+
+NON
+APPLICABLE
+
+Glycine
+
+NON
+APPLICABLE
+
+Glycosaminoglycanes
+polysulfatés
+
+NON
+APPLICABLE
+
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Équidés
+
+112
 
 Limite maximale Tissu cible
 admise de résidus
@@ -14445,34 +14743,6 @@ admise de résidus
 Autres dispositions
 
 Classification thérapeutique
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
 
 NON
 APPLICABLE
@@ -14517,8 +14787,38 @@ Uniquement à usage oral.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -14527,25 +14827,6 @@ Résidu marqueur
 
 Espèce animale
 
-Glycérophosphate de
-potassium
-
-NON
-APPLICABLE
-
-Glycérophosphate de
-sodium
-
-NON
-APPLICABLE
-
-Glycine
-
-NON
-APPLICABLE
-
-Glycosaminoglycanes
-polysulfatés
 Gonadostimuline chorionique (HGC naturelle et
 les produits de synthèse
 analogues)
@@ -14553,6 +14834,11 @@ Gonadotrophine chorionique humaine
 
 NON
 APPLICABLE
+
+Toutes les espèces
+productrices
+d’aliments
+
 NON
 APPLICABLE
 
@@ -14562,13 +14848,7 @@ d’aliments
 Toutes les espèces
 productrices
 d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Équidés
-
-NON
-APPLICABLE
+Bovins
 
 NON
 Gonadotrophine extraite
@@ -14579,26 +14859,8 @@ ménopausale
 Guanosine et ses 5’-mono-, NON
 5’-di- et 5’-triphosphates APPLICABLE
 
-111
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Bovins
-Toutes les espèces
-productrices
-d’aliments
-
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -14638,32 +14900,58 @@ Aucune LMR requise.
 
 NÉANT
 
-NON
-APPLICABLE
+Muscle
 
-Aucune LMR requise.
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
 
-NÉANT
+Agents antiparasitaires/médicaments
+agissant sur les protozoaires
+Agents antiparasitaires/médicaments
+agissant sur les protozoaires
+Agents antiparasitaires/médicaments
+agissant sur les protozoaires
 
-NON
-APPLICABLE
+Halofuginone
 
-Aucune LMR requise.
+Halofuginone
 
-NÉANT
+Toutes les espèces
+productrices
+d’aliments
+Bovins
+10 µg/kg
 
-NON
-APPLICABLE
-NON
-APPLICABLE
+Halofuginone
 
-Aucune LMR requise.
+Halofuginone
 
-NÉANT
+Bovins
 
-Aucune LMR requise.
+25 µg/kg
 
-NÉANT
+Graisse
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Halofuginone
+
+Halofuginone
+
+Bovins
+
+30 µg/kg
+
+Foie
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+113
 
 817.022.13
 
@@ -14687,43 +14975,11 @@ Halofuginone
 
 Bovins
 
-10 µg/kg
-
-Muscle
+30 µg/kg
 
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
-
-Halofuginone
-
-Halofuginone
-
-Bovins
-
-25 µg/kg
-
-Graisse
-
-Halofuginone
-
-Halofuginone
-
-Bovins
-
-30 µg/kg
-
-Foie
-
-Halofuginone
-
-Halofuginone
-
-Bovins
-
-30 µg/kg
-
-Reins
 
 Hamamelis virginiana
 
@@ -14750,51 +15006,6 @@ d’aliments
 NON
 APPLICABLE
 
-112
-
-Classification thérapeutique
-
-Agents antiparasitaires/médicaments
-agissant sur les protozoaires
-Ne pas utiliser chez les animaux
-Agents antiparasiproduisant du lait destiné à la
-taires/médicaments
-consommation humaine.
-agissant sur les protozoaires
-Ne pas utiliser chez les animaux
-Agents antiparasiproduisant du lait destiné à la
-taires/médicaments
-consommation humaine.
-agissant sur les protozoaires
-Agents antiparasiNe pas utiliser chez les animaux
-produisant du lait destiné à la
-taires/médicaments
-consommation humaine.
-agissant sur les protozoaires
-Aucune LMR requise. Pour usage NÉANT
-topique uniquement dans les
-médicaments vétérinaires homéopathiques préparés selon les pharmacopées homéopathiques à des
-concentrations dans le produit ne
-dépassant pas une partie pour dix.
-Aucune LMR requise. UniqueNÉANT
-ment pour usage dans les médicaments vétérinaires homéopathiques
-préparés selon les pharmacopées
-homéopathiques à des concentrations correspondant à la teinture
-mère et aux dilutions de celle-ci.
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
 Harunga madagascariensis NON
 APPLICABLE
 
@@ -14818,6 +15029,57 @@ Heptaminol
 NON
 APPLICABLE
 
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+
+114
+
+Reins
+
+NON
+APPLICABLE
+
+Classification thérapeutique
+
+Agents antiparasitaires/médicaments
+agissant sur les protozoaires
+Aucune LMR requise. Pour usage NÉANT
+topique uniquement dans les
+médicaments vétérinaires homéopathiques préparés selon les pharmacopées homéopathiques à des
+concentrations dans le produit ne
+dépassant pas une partie pour dix.
+Aucune LMR requise. UniqueNÉANT
+ment pour usage dans les médicaments vétérinaires homéopathiques
+préparés selon les pharmacopées
+homéopathiques à des concentrations correspondant à la teinture
+mère et aux dilutions de celle-ci.
+Aucune LMR requise. UniqueNÉANT
+ment pour usage dans les médicaments vétérinaires homéopathiques
+préparés selon les pharmacopées
+homéopathiques à des concentrations dans le produit ne dépassant
+pas une partie pour mille.
+Aucune LMR requise.
+NÉANT
+Aucune LMR requise.
+
+NÉANT
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
 Heptonate de cuivre
 
 NON
@@ -14834,12 +15096,6 @@ Hexaflumuron
 Toutes les espèces
 productrices
 d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
 Équidés
 
 Hespéridine méthylchalcone
@@ -14848,44 +15104,48 @@ Hexaflumuron
 Hexétidine
 Hippocastani semen
 
-113
-
 NON
 APPLICABLE
 NON
 APPLICABLE
 
-Équidés
-Poissons
+Histidine
+
+NON
+APPLICABLE
+
+Hormone libérant la
+gonadotrophine
+
+NON
+APPLICABLE
+
+Hormone libérant
+l’hormone Dphénylalanine (6) lutéinisante
+
+NON
+APPLICABLE
+
+115
+
+Limite maximale Tissu cible
+admise de résidus
 
 Équidés
 Toutes les espèces
 productrices
 d’aliments
-
-500 µg/kg
-
-Autres dispositions
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
 
 Classification thérapeutique
-
-Aucune LMR requise. UniqueNÉANT
-ment pour usage dans les médicaments vétérinaires homéopathiques
-préparés selon les pharmacopées
-homéopathiques à des concentrations dans le produit ne dépassant
-pas une partie pour mille.
-Aucune LMR requise.
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
 
 Aucune LMR requise.
 
@@ -14905,20 +15165,50 @@ NÉANT
 
 NON
 APPLICABLE
-NON
-APPLICABLE
 
-817.022.13
+Équidés
+Poissons
 
-Aucune LMR requise.
-Pour usage topique uniquement.
-Aucune LMR requise.
-Pour usage topique uniquement.
+Autres dispositions
+
+500 µg/kg
 
 NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 NÉANT
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Aucune LMR requise.
+Pour usage topique uniquement.
+Aucune LMR requise.
+Pour usage topique uniquement.
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
 NÉANT
 
 817.022.13
@@ -14930,33 +15220,6 @@ pharmacologiquement active
 
 Résidu marqueur
 
-Espèce animale
-
-Histidine
-
-NON
-APPLICABLE
-
-Hormone libérant la
-gonadotrophine
-
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-
-NON
-Hormone libérant
-APPLICABLE
-l’hormone Dphénylalanine (6) lutéinisante
 Hormone lutéinisante
 NON
 (LH naturelle de toutes les APPLICABLE
@@ -14973,39 +15236,38 @@ minérale de C10 à C60,
 de faible à haute viscosité
 incluant les cires microcristallines, composés aliphatiques, aliphatiques ramifiés
 et alicycliques
-NON
 Hydro-chlorothiazide
+NON
 APPLICABLE
+NON
 Hydrocortisone
+APPLICABLE
+Hydroxyacétate
+d’aluminium
+
 NON
 APPLICABLE
 
-114
+Hydroxyde d’aluminium
+
+NON
+APPLICABLE
+
+Hydroxyde de calcium
+
+NON
+APPLICABLE
+
+116
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
 
 Autres dispositions
 
 Classification thérapeutique
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
 
 Toutes les espèces
 productrices
@@ -15056,48 +15318,87 @@ Pour usage topique uniquement.
 
 NÉANT
 
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
 Toutes les espèces
 productrices
 d’aliments
 
-Limite maximale Tissu cible
-admise de résidus
+817.022.13
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
 
 Résidu marqueur
 
+Hydroxyde de magnésium NON
+APPLICABLE
+Hydroxyéthyl-salicylate
+
+NON
+APPLICABLE
+
+Hydroxystéarate de polyé- NON
+thylèneglycol 15
+APPLICABLE
+Hyperici oleum
+
+NON
+APPLICABLE
+
+Hypericum perforatum
+
+NON
+APPLICABLE
+
+Hypophosphite de calcium NON
+APPLICABLE
+Hypophosphite de magné- NON
+APPLICABLE
+sium
+
+117
+
 Espèce animale
 
-Hydroxyacétate
-d’aluminium
+Limite maximale Tissu cible
+admise de résidus
 
-NON
-APPLICABLE
+Autres dispositions
 
-Hydroxyde d’aluminium
+Classification thérapeutique
 
-NON
-APPLICABLE
-
-Hydroxyde de calcium
-
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
 Toutes les espèces
 productrices
 d’aliments
@@ -15112,53 +15413,9 @@ d’aliments
 Toutes les espèces
 productrices
 d’aliments
-
-Hydroxyde de magnésium NON
-APPLICABLE
-Hydroxyéthyl-salicylate
-
-NON
-APPLICABLE
-
-Hydroxystéarate de polyé- NON
-thylèneglycol 15
-APPLICABLE
-Hyperici oleum
-
-115
-
-NON
-APPLICABLE
-
-Limite maximale Tissu cible
-admise de résidus
-
-817.022.13
-
-Autres dispositions
-
-Classification thérapeutique
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
+Toutes les espèces
+productrices
+d’aliments
 
 NON
 APPLICABLE
@@ -15191,39 +15448,18 @@ Pour usage topique uniquement.
 
 NÉANT
 
-817.022.13
-
-Denrées alimentaires et objets usuels
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Hypericum perforatum
-
 NON
 APPLICABLE
 
 Toutes les espèces
 productrices
 d’aliments
+Toutes les espèces
+productrices
+d’aliments
 
 NON
 APPLICABLE
-
-NON
-APPLICABLE
-
-Hypophosphite de calcium NON
-APPLICABLE
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
 
 Aucune LMR requise. Uniquement NÉANT
 pour usage dans les médicaments
@@ -15234,16 +15470,38 @@ mère et aux dilutions de celle-ci.
 Aucune LMR requise.
 NÉANT
 
-Imidocarbe
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+817.022.13
+
+Denrées alimentaires et objets usuels
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Hypophosphite de sodium NON
+APPLICABLE
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
 
 Imidocarbe
 
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
+Imidocarbe
+
 Toutes les espèces
 productrices
 d’aliments
@@ -15273,60 +15531,6 @@ Bovins
 Foie
 
 NÉANT
-
-Hypophosphite de magné- NON
-APPLICABLE
-sium
-Hypophosphite de sodium NON
-APPLICABLE
-
-116
-
-Classification thérapeutique
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-Muscle
-
-NÉANT
-
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-817.022.13
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
 
 Imidocarbe
 
@@ -15379,6 +15583,53 @@ Graisse
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
+
+118
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+Muscle
+
+NÉANT
+
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
 
 Imidocarbe
 
@@ -15414,41 +15665,10 @@ Inosine et ses 5’-mono-,
 NON
 APPLICABLE
 
-Toutes les espèces
-productrices
-d’aliments
-
 NON
 APPLICABLE
 
 Aucune LMR requise.
-
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-Agents antiparasitaires/médica-ments
-agissant sur les protozoaires
-NÉANT
-
-117
-
-817.022.13
-
-Denrées alimentaires et objets usuels
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
 
 Inositol
 
@@ -15461,6 +15681,29 @@ d’aliments
 Toutes les espèces
 productrices
 d’aliments
+Toutes les espèces
+productrices
+d’aliments
+
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+Agents antiparasitaires/médica-ments
+agissant sur les protozoaires
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
 
 Toutes les espèces
 productrices
@@ -15468,75 +15711,27 @@ d’aliments
 Poissons
 6000 µg/kg
 
-Iode et composés iodés
 NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+Iode et composés iodés
 inorganiques comprenant: – APPLICABLE
 Iodure de sodium et potassium – Iodate de sodium et
 potassium – Iodophores
 comprenant polyvinylpyrrolidone-iode
-NON
 Isobutane
+NON
 APPLICABLE
 Isoeugénol
 
+119
+
 Isoeugénol
-
-Isoflurane
-
-NON
-APPLICABLE
-NON
-APPLICABLE
-
-Isoleucine
-Isopropanol
-
-NON
-APPLICABLE
-
-Isoxsuprine
-
-NON
-APPLICABLE
-
-118
-
-Équidés
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Bovins
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
 
 Muscle et peau dansNÉANT
 des proportions
@@ -15546,7 +15741,43 @@ Médicaments agissant
 sur le système nerveux/médicaments
 agissant sur le système
 nerveux central
-NÉANT
+
+817.022.13
+
+Denrées alimentaires et objets usuels
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Isoflurane
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Équidés
+
+Isoleucine
+
+Limite maximale Tissu cible
+admise de résidus
+
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Bovins
+
+Autres dispositions
+
+Classification thérapeutique
 
 NON
 APPLICABLE
@@ -15557,10 +15788,14 @@ Aucune LMR requise. À utiliser
 comme anesthésique uniquement.
 Aucune LMR requise.
 
+NÉANT
+
 NON
 APPLICABLE
 
 Aucune LMR requise.
+
+NÉANT
 
 NON
 APPLICABLE
@@ -15569,19 +15804,37 @@ Aucune LMR requise. Seulement NÉANT
 pour les indications thérapeutiques
 autorisées par la directive 96/22/CE
 du Conseil.
+Aucune LMR requise. Seulement NÉANT
+pour les indications thérapeutiques
+autorisées par la directive 96/22/CE
+du Conseil.
+Ne pas utiliser chez les animaux
+Agents antiparasiproduisant du lait destiné à la
+taires/médicaments
+consommation humaine.
+agissant sur les endo- et
+les ectoparasites
+Pour les porcins, la LMR graisse Agents antiparasiconcerne «peau et graisse dans des taires/médicaments
+proportions naturelles». Ne pas
+agissant sur les endo- et
+utiliser chez les animaux produi- les ectoparasites
+sant du lait destiné à la consommation humaine.
+Ne pas utiliser chez les animaux
+Agents antiparasiproduisant du lait destiné à la
+taires/médicaments
+consommation humaine.
+agissant sur les endo- et
+les ectoparasites
 
-NÉANT
-NÉANT
+Isopropanol
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+NON
+APPLICABLE
 
-Substance
-pharmacologiquement active
+Isoxsuprine
 
-Résidu marqueur
-
-Espèce animale
+NON
+APPLICABLE
 
 Isoxsuprine
 
@@ -15614,7 +15867,29 @@ Ivermectine
 
 22, 23-Dihydroavermectine B1a
 
+Toutes les espè- 100 µg/kg
+cesde mammifères productrices
+d’aliments
+
 Foie
+
+120
+
+Graisse
+
+NÉANT
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
 
 Ivermectine
 
@@ -15630,9 +15905,10 @@ Juniperi fructus
 NON
 APPLICABLE
 
-Toutes les espè- 100 µg/kg
-cesde mammifères productrices
-d’aliments
+Kanamycine
+
+Kanamycine A
+
 Toutes les espè- 30 µg/kg
 cesde mammifères productrices
 d’aliments
@@ -15642,60 +15918,88 @@ d’aliments
 Toutes les espèces
 productrices
 d’aliments
+Toutes les espè- 100 µg/kg
+cesproductrices
+d’aliments à
+l’exception des
+poissons
 
-119
+Kanamycine
+
+Kanamycine A
+
+Graisse
+
+Kanamycine
+
+Kanamycine A
+
+Toutes les espè- 100 µg/kg
+cesproductrices
+d’aliments à
+l’exception des
+poissons
+Toutes les espè- 600 µg/kg
+ces productrices
+d’aliments à
+l’exception des
+poissons
+
+121
 
 Limite maximale Tissu cible
 admise de résidus
 
-Graisse
-
-Reins
-
-NON
-APPLICABLE
-NON
-APPLICABLE
-
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
-Aucune LMR requise. Seulement NÉANT
-pour les indications thérapeutiques
-autorisées par la directive 96/22/CE
-du Conseil.
+Reins
+
 Ne pas utiliser chez les animaux
-Agents antiparasiproduisant du lait destiné à la
-taires/médicaments
-consommation humaine.
-agissant sur les endo- et
-les ectoparasites
-Pour les porcins, la LMR graisse Agents antiparasiconcerne «peau et graisse dans des taires/médicaments
-proportions naturelles». Ne pas
-agissant sur les endo- et
-utiliser chez les animaux produi- les ectoparasites
-sant du lait destiné à la consommation humaine.
-Ne pas utiliser chez les animaux
-Agents antiparasiproduisant du lait destiné à la
-taires/médicaments
-consommation humaine.
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasiNe pas utiliser chez les animaux
 produisant du lait destiné à la
-taires/médicaments
 consommation humaine.
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+Pour usage topique uniquement.
+
+Agents antiparasitaires/médicaments
 agissant sur les endo- et
 les ectoparasites
-Aucune LMR requise.
 NÉANT
-Pour usage topique uniquement.
+
+NON
+APPLICABLE
+
 Aucune LMR requise.
 
 NÉANT
+
+Muscle
+
+Pour les porcins et les volailles, la
+LMR graisse concerne «peau et
+graisse dans des proportions naturelles». Ne pas utiliser chez les
+animaux produisant des œufs
+destinés à la consommation humaine.
+Ne pas utiliser chez les animaux
+produisant des œufs destinés à la
+consommation humaine.
+
+Agents antiinfectieux/antibiotiques
+
+Foie
+
+Ne pas utiliser chez les animaux
+produisant des œufs destinés à la
+consommation humaine.
+
+Agents antiinfectieux/antibiotiques
+
+Agents antiinfectieux/antibiotiques
 
 817.022.13
 
@@ -15712,28 +16016,6 @@ Kanamycine
 
 Kanamycine A
 
-Toutes les espè- 100 µg/kg
-cesproductrices
-d’aliments à
-l’exception des
-poissons
-
-Muscle
-
-Kanamycine
-
-Kanamycine A
-
-Graisse
-
-Kanamycine
-
-Kanamycine A
-
-Kanamycine
-
-Kanamycine A
-
 Kanamycine
 
 Kanamycine A
@@ -15743,16 +16025,17 @@ Kétamine
 NON
 APPLICABLE
 
-Toutes les espè- 100 µg/kg
-cesproductrices
-d’aliments à
-l’exception des
-poissons
-Toutes les espè- 600 µg/kg
-ces productrices
-d’aliments à
-l’exception des
-poissons
+Kétoprofène
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+
 Toutes les espè- 2500 µg/kg
 ces productrices
 d’aliments à
@@ -15766,8 +16049,28 @@ poissons
 Toutes les espèces
 productrices
 d’aliments
+Bovins
 
-120
+Kétoprofène
+Kétoprofène
+Lachnanthes tinctoria
+
+Lactate d’éthyl
+
+122
+
+NON
+APPLICABLE
+
+Équidés
+Porcins
+Toutes les espèces
+productrices
+d’aliments
+
+Toutes les espèces
+productrices
+d’aliments
 
 Limite maximale Tissu cible
 admise de résidus
@@ -15775,27 +16078,6 @@ admise de résidus
 Autres dispositions
 
 Classification thérapeutique
-
-Pour les porcins et les volailles, la
-LMR graisse concerne «peau et
-graisse dans des proportions naturelles». Ne pas utiliser chez les
-animaux produisant des œufs
-destinés à la consommation humaine.
-Ne pas utiliser chez les animaux
-produisant des œufs destinés à la
-consommation humaine.
-
-Agents antiinfectieux/antibiotiques
-
-Agents antiinfectieux/antibiotiques
-
-Foie
-
-Ne pas utiliser chez les animaux
-produisant des œufs destinés à la
-consommation humaine.
-
-Agents antiinfectieux/antibiotiques
 
 Reins
 
@@ -15820,8 +16102,43 @@ Aucune LMR requise.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+Aucune LMR requise.
+
+NÉANT
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise. Uniquement NÉANT
+pour usage dans les médicaments
+vétérinaires homéopathiques
+préparés selon les pharmacopées
+homéopathiques à des concentrations dans le produit ne dépassant
+pas une partie pour mille.
+Aucune LMR requise.
+NÉANT
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -15830,28 +16147,6 @@ Résidu marqueur
 
 Espèce animale
 
-Kétoprofène
-
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-
-Bovins
-
-Kétoprofène
-Kétoprofène
-Lachnanthes tinctoria
-
-Lactate d’éthyl
-
-NON
-APPLICABLE
-
 Lanoline
 
 NON
@@ -15859,32 +16154,8 @@ APPLICABLE
 
 Lasalocide
 
-Limite maximale Tissu cible
-admise de résidus
-
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-
-Équidés
-Porcins
-Toutes les espèces
-productrices
-d’aliments
-
-NON
-APPLICABLE
-
 Lasalocide A
 
-Toutes les espèces
-productrices
-d’aliments
 Toutes les espèces
 productrices
 d’aliments
@@ -15911,76 +16182,6 @@ Bovins
 
 Foie
 
-121
-
-817.022.13
-
-Autres dispositions
-
-Classification thérapeutique
-
-Aucune LMR requise.
-
-NÉANT
-
-Aucune LMR requise.
-
-NÉANT
-
-Aucune LMR requise.
-
-NÉANT
-
-Aucune LMR requise. Uniquement NÉANT
-pour usage dans les médicaments
-vétérinaires homéopathiques
-préparés selon les pharmacopées
-homéopathiques à des concentrations dans le produit ne dépassant
-pas une partie pour mille.
-Aucune LMR requise.
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-Muscle
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-
-817.022.13
-
-Denrées alimentaires et objets usuels
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
-
 Lasalocide
 
 Lasalocide A
@@ -15991,8 +16192,6 @@ Bovins
 
 Reins
 
-Agents antiinfectieux/antibiotiques
-
 Lasalocide
 
 Lasalocide A
@@ -16002,11 +16201,6 @@ Volailles
 60 µg/kg
 
 Muscle
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-NÉANT
 
 Lasalocide
 
@@ -16058,6 +16252,64 @@ Volailles
 
 œufs
 
+123
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+Muscle
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+NÉANT
+
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+
+Agents antiinfectieux/antibiotiques
+La LMR concerne «peau et graisse Agents antidans des proportions naturelles». infectieux/antibiotiques
+La LMR concerne «peau et graisse Agents antidans des proportions naturelles». infectieux/antibiotiques
+NÉANT
+Agents antiinfectieux/antibiotiques
+NÉANT
+Agents antiinfectieux/antibiotiques
+NÉANT
+Agents antiinfectieux/antibiotiques
+
+817.022.13
+
+Denrées alimentaires et objets usuels
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
 Lauri folii aetheroleum
 
 NON
@@ -16068,43 +16320,33 @@ Lauri fructus
 NON
 APPLICABLE
 
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
 Laurylsulfate
 d’ammonium
 
 NON
 APPLICABLE
 
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
 Laurylsulfate de sodium
 
 NON
 APPLICABLE
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
 
 Lavandulae aetheroleum
 
 NON
 APPLICABLE
 
+Léciréline
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+
 Toutes les espèces
 productrices
 d’aliments
@@ -16120,6 +16362,66 @@ d’aliments
 Toutes les espèces
 productrices
 d’aliments
+Bovins
+
+Léciréline
+Léciréline
+Lectine extraite des haricots rouges (Phaseolus
+vulgaris)
+Lespedeza capitata
+Leucine
+
+124
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Équidés
+Lapins
+Porcins
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
 
 NON
 APPLICABLE
@@ -16128,66 +16430,6 @@ Aucune LMR requise.
 Pour usage topique uniquement.
 
 NÉANT
-
-122
-
-NON
-APPLICABLE
-
-Agents antiinfectieux/antibiotiques
-La LMR concerne «peau et graisse Agents antidans des proportions naturelles». infectieux/antibiotiques
-La LMR concerne «peau et graisse Agents antidans des proportions naturelles». infectieux/antibiotiques
-NÉANT
-Agents antiinfectieux/antibiotiques
-NÉANT
-Agents antiinfectieux/antibiotiques
-NÉANT
-Agents antiinfectieux/antibiotiques
-Aucune LMR requise.
-NÉANT
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Léciréline
-
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-
-Bovins
-
-NON
-APPLICABLE
-
-Léciréline
-Léciréline
-Lectine extraite des haricots rouges (Phaseolus
-vulgaris)
-Lespedeza capitata
-
-Limite maximale Tissu cible
-admise de résidus
-
-Équidés
-Lapins
-Porcins
-
-Autres dispositions
-
-Classification thérapeutique
 
 NON
 APPLICABLE
@@ -16229,36 +16471,38 @@ Aucune LMR requise.
 
 NÉANT
 
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+Lévamisole
+
+Lévamisole
+
+Bovins
+
+10 µg/kg
+
 Muscle
 
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
-
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-
-Leucine
-
-NON
-APPLICABLE
-
-Lévamisole
-
-Lévamisole
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Bovins
-10 µg/kg
 
 Lévamisole
 
@@ -16288,9 +16532,78 @@ Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
 
-123
+Lévamisole
 
-817.022.13
+Lévamisole
+
+Bovins
+
+10 µg/kg
+
+Reins
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Lévamisole
+
+Lévamisole
+
+Ovins
+
+10 µg/kg
+
+Muscle
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Lévamisole
+
+Lévamisole
+
+Ovins
+
+10 µg/kg
+
+Graisse
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Lévamisole
+
+Lévamisole
+
+Ovins
+
+100 µg/kg
+
+Foie
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+
+125
 
 817.022.13
 
@@ -16308,214 +16621,87 @@ admise de résidus
 
 Autres dispositions
 
-Classification thérapeutique
-
 Lévamisole
 
 Lévamisole
 
-Bovins
+Ovins
 
 10 µg/kg
 
 Reins
 
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
 Lévamisole
 
 Lévamisole
 
-Ovins
+Porcins
 
 10 µg/kg
 
 Muscle
 
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
 Lévamisole
 
 Lévamisole
 
-Ovins
+Porcins
 
 10 µg/kg
 
 Graisse
 
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
 Lévamisole
 
 Lévamisole
 
-Ovins
+Porcins
 
 100 µg/kg
 
 Foie
 
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
 Lévamisole
 
 Lévamisole
 
-Ovins
+Porcins
 
 10 µg/kg
 
 Reins
 
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
 Lévamisole
 
 Lévamisole
 
-Porcins
+Volailles
 
 10 µg/kg
 
 Muscle
 
-NÉANT
-
 Lévamisole
 
 Lévamisole
 
-Porcins
+Volailles
 
 10 µg/kg
 
 Graisse
 
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+NÉANT
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
 La LMR concerne «peau et
-graisse dans des proportions
+Agents antiparasigraisse dans des proportions
+taires/médicaments
 naturelles».
-
-Agents antiparasitaires/médicaments
 agissant sur les endoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-
-124
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Lévamisole
-
-Lévamisole
-
-Porcins
-
-100 µg/kg
-
-Foie
-
 NÉANT
-
-Lévamisole
-
-Lévamisole
-
-Porcins
-
-10 µg/kg
-
-Reins
-
-Lévamisole
-
-Lévamisole
-
-Volailles
-
-10 µg/kg
-
-Muscle
-
-Lévamisole
-
-Lévamisole
-
-Volailles
-
-10 µg/kg
-
-Graisse
-
-Lévamisole
-
-Lévamisole
-
-Volailles
-
-100 µg/kg
-
-Foie
-
-Lévamisole
-
-Lévamisole
-
-Volailles
-
-10 µg/kg
-
-Reins
-
-Lévométhadone
-
-NON
-APPLICABLE
-
-Équidés
-
-125
-
-NON
-APPLICABLE
-
-817.022.13
-
-Classification thérapeutique
-
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 NÉANT
@@ -16529,17 +16715,143 @@ La LMR concerne «peau et graisse Agents antiparasidans des proportions naturell
 Ne pas utiliser chez les animaux
 agissant sur les endopaproduisant des œufs destinés à la rasites
 consommation humaine.
+
+126
+
 Ne pas utiliser chez les animaux
-Agents antiparasiproduisant des œufs destinés à la taires/médicaments
+produisant du lait destiné à la
 consommation humaine.
-agissant sur les endoparasites
-Agents antiparasiNe pas utiliser chez les animaux
-produisant des œufs destinés à la taires/médicaments
+
+Classification thérapeutique
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+Lévamisole
+
+Lévamisole
+
+Volailles
+
+100 µg/kg
+
+Foie
+
+Ne pas utiliser chez les animaux
+produisant des œufs destinés à la
 consommation humaine.
+
+Lévamisole
+
+Lévamisole
+
+Volailles
+
+10 µg/kg
+
+Reins
+
+Ne pas utiliser chez les animaux
+produisant des œufs destinés à la
+consommation humaine.
+
+Lévométhadone
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Équidés
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Agents antiparasitaires/médicaments
 agissant sur les endoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+NÉANT
+
+Aucune LMR requise.
+Uniquement à usage intraveineux.
 Aucune LMR requise.
 NÉANT
-Uniquement à usage intraveineux.
+
+NON
+APPLICABLE
+
+Aucune LMR requise. Pour anes- NÉANT
+thésie locale et régionale uniquement.
+Pour les poissons, la LMR muscle Agents anticoncerne «muscle et peau dans des infectieux/antibiotiques
+proportions naturelles».
+La LMR ne s’applique pas aux
+Agents antipoissons. Pour les porcins et les
+infectieux/antibiotiques
+volailles, la LMR graisse concerne
+«peau et graisse dans des proportions naturelles».
+La LMR ne s’applique pas aux
+Agents antipoissons.
+infectieux/antibiotiques
+
+Lévothyroxine
+
+Lidocaïne
+
+NON
+APPLICABLE
+
+Lincomycine
+
+Lincomycine
+
+Lincomycine
+
+Lincomycine
+
+Lincomycine
+
+Lincomycine
+
+127
+
+Toutes les espèces
+de mammifères
+productrices
+d’aliments
+Équidés
+Toutes les espè- 100 µg/kg
+ces productrices
+d’aliments
+Toutes les espè- 50 µg/kg
+ces productrices
+d’aliments
+Toutes les espè- 500 µg/kg
+ces productrices
+d’aliments
+
+Muscle
+Graisse
+
+Foie
 
 817.022.13
 
@@ -16551,43 +16863,6 @@ pharmacologiquement active
 Résidu marqueur
 
 Espèce animale
-
-Lévothyroxine
-
-NON
-APPLICABLE
-
-Lidocaïne
-
-NON
-APPLICABLE
-
-Toutes les espèces
-de mammifères
-productrices
-d’aliments
-Équidés
-
-Lincomycine
-
-Lincomycine
-
-Muscle
-
-Lincomycine
-
-Lincomycine
-
-Toutes les espè- 100 µg/kg
-ces productrices
-d’aliments
-Toutes les espè- 50 µg/kg
-ces productrices
-d’aliments
-
-Lincomycine
-
-Lincomycine
 
 Lincomycine
 
@@ -16606,14 +16881,11 @@ Lini oleum
 NON
 APPLICABLE
 
-126
+Lobaria pulmonaria
 
-Limite maximale Tissu cible
-admise de résidus
+NON
+APPLICABLE
 
-Toutes les espè- 500 µg/kg
-ces productrices
-d’aliments
 Toutes les espè- 1500 µg/kg
 ces productrices
 d’aliments
@@ -16626,84 +16898,9 @@ d’aliments
 Toutes les espèces
 productrices
 d’aliments
-
-Autres dispositions
-
-Classification thérapeutique
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise. Pour anes- NÉANT
-thésie locale et régionale uniquement.
-Pour les poissons, la LMR muscle Agents anticoncerne «muscle et peau dans des infectieux/antibiotiques
-proportions naturelles».
-Agents antiLa LMR ne s’applique pas aux
-poissons. Pour les porcins et les
-infectieux/antibiotiques
-volailles, la LMR graisse concerne
-«peau et graisse dans des proportions naturelles».
-Agents antiLa LMR ne s’applique pas aux
-poissons.
-infectieux/antibiotiques
-
-Graisse
-
-Foie
-Reins
-
-La LMR ne s’applique pas aux
-poissons.
-
-Agents antiinfectieux/antibiotiques
-
-Lait
-
-NÉANT
-
-Agents antiinfectieux/antibiotiques
-
-Œufs
-
-NÉANT
-
-Agents antiinfectieux/antibiotiques
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Lobaria pulmonaria
-
-NON
-APPLICABLE
-
 Toutes les espèces
 productrices
 d’aliments
-
-NON
-APPLICABLE
 
 Lobéline
 
@@ -16733,75 +16930,53 @@ Luprostiol
 NON
 APPLICABLE
 
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-Lysine
-
-NON
-APPLICABLE
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-Magnésium
-
-NON
-APPLICABLE
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-Majoranae herba
-
-NON
-APPLICABLE
-
 Toutes les espèces
 de mammifères
 productrices
 d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-NÉANT
 
 NON
 APPLICABLE
 
 Aucune LMR requise.
 
-NÉANT
-
-127
+128
 
 Limite maximale Tissu cible
 admise de résidus
 
 Autres dispositions
 
-817.022.13
-
 Classification thérapeutique
+
+Reins
+
+La LMR ne s’applique pas aux
+poissons.
+
+Agents antiinfectieux/antibiotiques
+
+Lait
+
+NÉANT
+
+Agents antiinfectieux/antibiotiques
+
+Œufs
+
+NÉANT
+
+Agents antiinfectieux/antibiotiques
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
 
 Aucune LMR requise. Uniquement NÉANT
 pour usage dans les médicaments
@@ -16811,10 +16986,14 @@ homéopathiques à des concentrations correspondant à la teinture
 mère et aux dilutions de celle-ci.
 Aucune LMR requise.
 NÉANT
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+NÉANT
 
 817.022.13
 
-Denrées alimentaires et objets usuels
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -16823,9 +17002,20 @@ Résidu marqueur
 
 Espèce animale
 
-Autres dispositions
+Lysine
 
-Classification thérapeutique
+NON
+APPLICABLE
+
+Magnésium
+
+NON
+APPLICABLE
+
+Majoranae herba
+
+NON
+APPLICABLE
 
 Maléate de calcium
 
@@ -16850,6 +17040,15 @@ Toutes les espèces
 productrices
 d’aliments
 Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
 de mammifères
 productrices
 d’aliments
@@ -16858,6 +17057,50 @@ productrices
 d’aliments
 Bovins
 150 µg/kg
+
+Marbofloxacine
+
+Marbofloxacine
+
+Bovins
+
+Marbofloxacine
+
+Marbofloxacine
+
+Marbofloxacine
+
+Marbofloxacine
+
+129
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
 
 NON
 APPLICABLE
@@ -16900,8 +17143,6 @@ Foie
 
 NÉANT
 
-Marbofloxacine
-
 Bovins
 
 150 µg/kg
@@ -16909,6 +17150,29 @@ Bovins
 Reins
 
 NÉANT
+
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+
+817.022.13
+
+Denrées alimentaires et objets usuels
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
 
 Marbofloxacine
 
@@ -16962,22 +17226,6 @@ NÉANT
 Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-
-Marbofloxacine
-
-Marbofloxacine
-
-Bovins
-
-Marbofloxacine
-
-Marbofloxacine
-
-Marbofloxacine
 
 Marbofloxacine
 
@@ -16991,76 +17239,19 @@ Reins
 
 NÉANT
 
-128
-
-Limite maximale Tissu cible
-admise de résidus
-
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
 Matricaria recutita et
 préparations dérivées
 
 NON
 APPLICABLE
 
-Matricariae flos
-Mébendazole
-
-Mébendazole
-
-129
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Toutes les espèces
-productrices
-d’aliments
-NON
-Toutes les espèces
-productrices
-APPLICABLE
-d’aliments
-Somme de mében- Caprins
-60 µg/kg
-dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
-carbamate et (2amino-1Hbenzimidazol-5-yl)
-phénylméthanone,
-exprimés comme
-équivalents de
-mébendazole
-Somme de mében- Caprins
-60 µg/kg
-dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
-carbamate et (2amino-1Hbenzimidazol-5-yl)
-phénylméthanone,
-exprimés comme
-équivalents de
-mébendazole
-
-817.022.13
-
-Autres dispositions
-
-Classification thérapeutique
-
 NON
 APPLICABLE
 
 Aucune LMR requise.
 
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
 NÉANT
 
 NON
@@ -17079,78 +17270,32 @@ consommation humaine.
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Graisse
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-
-817.022.13
-
-Denrées alimentaires et objets usuels
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Mébendazole
-
-Somme de mében- Caprins
-dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
-carbamate et (2amino-1Hbenzimidazol-5-yl)
-phénylméthanone,
-exprimés comme
-équivalents de
-mébendazole
-Somme de mében- Caprins
-dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
-carbamate et (2amino-1Hbenzimidazol-5-yl)
-phénylméthanone,
-exprimés comme
-équivalents de
-mébendazole
-
+Matricariae flos
 Mébendazole
 
 130
 
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
-
-400 µg/kg
-
-Foie
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-
+Toutes les espèces
+productrices
+d’aliments
+NON
+Toutes les espèces
+APPLICABLE
+productrices
+d’aliments
+Somme de mében- Caprins
 60 µg/kg
+dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
+carbamate et (2amino-1Hbenzimidazol-5-yl)
+phénylméthanone,
+exprimés comme
+équivalents de
+mébendazole
 
-Reins
+817.022.13
 
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -17159,14 +17304,14 @@ Résidu marqueur
 
 Mébendazole
 
-Somme de mében- Équidés
+Somme de mében- Caprins
 dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
 carbamate et (2amino-1Hbenzimidazol-5-yl)
 phénylméthanone,
 exprimés comme
 équivalents de
 mébendazole
-Somme de mében- Équidés
+Somme de mében- Caprins
 dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
 carbamate et (2amino-1Hbenzimidazol-5-yl)
 phénylméthanone,
@@ -17180,8 +17325,6 @@ Mébendazole
 
 Espèce animale
 
-817.022.13
-
 Limite maximale Tissu cible
 admise de résidus
 
@@ -17191,7 +17334,7 @@ Classification thérapeutique
 
 60 µg/kg
 
-Muscle
+Graisse
 
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
@@ -17200,9 +17343,9 @@ consommation humaine.
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-60 µg/kg
+400 µg/kg
 
-Graisse
+Foie
 
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
@@ -17222,7 +17365,7 @@ Résidu marqueur
 
 Mébendazole
 
-Somme de mében- Équidés
+Somme de mében- Caprins
 dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
 carbamate et (2amino-1Hbenzimidazol-5-yl)
 phénylméthanone,
@@ -17250,17 +17393,6 @@ Autres dispositions
 
 Classification thérapeutique
 
-400 µg/kg
-
-Foie
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-
 60 µg/kg
 
 Reins
@@ -17272,8 +17404,21 @@ consommation humaine.
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+60 µg/kg
+
+Muscle
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -17282,14 +17427,14 @@ Résidu marqueur
 
 Mébendazole
 
-Somme de mében- Ovins
+Somme de mében- Équidés
 dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
 carbamate et (2amino-1Hbenzimidazol-5-yl)
 phénylméthanone,
 exprimés comme
 équivalents de
 mébendazole
-Somme de mében- Ovins
+Somme de mében- Équidés
 dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
 carbamate et (2amino-1Hbenzimidazol-5-yl)
 phénylméthanone,
@@ -17303,8 +17448,6 @@ Mébendazole
 
 Espèce animale
 
-817.022.13
-
 Limite maximale Tissu cible
 admise de résidus
 
@@ -17314,7 +17457,7 @@ Classification thérapeutique
 
 60 µg/kg
 
-Muscle
+Graisse
 
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
@@ -17323,9 +17466,9 @@ consommation humaine.
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-60 µg/kg
+400 µg/kg
 
-Graisse
+Foie
 
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
@@ -17341,24 +17484,138 @@ Denrées alimentaires et objets usuels
 Substance
 pharmacologiquement active
 
-Mébendazole
-
 Résidu marqueur
 
-Espèce animale
+Mébendazole
 
-Limite maximale Tissu cible
-admise de résidus
-
-Somme de mében- Ovins
-400 µg/kg
+Somme de mében- Équidés
 dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
 carbamate et (2amino-1Hbenzimidazol-5-yl)
 phénylméthanone,
 exprimés comme
 équivalents de
 mébendazole
+Somme de mében- Ovins
+dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
+carbamate et (2amino-1Hbenzimidazol-5-yl)
+phénylméthanone,
+exprimés comme
+équivalents de
+mébendazole
+
 Mébendazole
+
+134
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+60 µg/kg
+
+Reins
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+
+60 µg/kg
+
+Muscle
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Mébendazole
+
+Somme de mében- Ovins
+dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
+carbamate et (2amino-1Hbenzimidazol-5-yl)
+phénylméthanone,
+exprimés comme
+équivalents de
+mébendazole
+Somme de mében- Ovins
+dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
+carbamate et (2amino-1Hbenzimidazol-5-yl)
+phénylméthanone,
+exprimés comme
+équivalents de
+mébendazole
+
+Mébendazole
+
+135
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+60 µg/kg
+
+Graisse
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+
+400 µg/kg
+
+Foie
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+
+817.022.13
+
+Denrées alimentaires et objets usuels
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Mébendazole
+
+Limite maximale Tissu cible
+admise de résidus
+
 Somme de mében- Ovins
 60 µg/kg
 dazole, méthyl (5(1-hydroxy, 1phényl) méthyl-1Hbenzimidazol-2-yl)
@@ -17367,9 +17624,9 @@ phénylméthanone,
 exprimés comme
 équivalents de
 mébendazole
+Mécillinam
 NON
 Bovins
-Mécillinam
 APPLICABLE
 Toutes les espèces
 Medicago sativa extractum NON
@@ -17381,21 +17638,34 @@ Ovins
 Médroxy-progestérone
 APPLICABLE
 acétate
+Mélatonine
+Mélatonine
+Melissae aetheroleum
+Melissae folium
 
-134
+136
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Caprins
+Ovins
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
 
 Autres dispositions
 
 Classification thérapeutique
-
-Foie
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
 
 Reins
 
@@ -17425,11 +17695,36 @@ Aucune LMR requise. À usage
 NÉANT
 intravaginal, uniquement à des fins
 zootechniques.
+Aucune LMR requise.
+NÉANT
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+Aucune LMR requise.
+
+NÉANT
+
+Aucune LMR requise.
+
+NÉANT
+
+Aucune LMR requise.
+
+NÉANT
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -17438,88 +17733,24 @@ Résidu marqueur
 
 Espèce animale
 
-Mélatonine
-
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-
-Caprins
-
-Mélatonine
-
 Limite maximale Tissu cible
 admise de résidus
-
-Ovins
 
 Autres dispositions
 
 Classification thérapeutique
 
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
+Méloxicam
 
-Aucune LMR requise.
+Méloxicam
 
-NÉANT
+Bovins
 
-Aucune LMR requise.
-
-NÉANT
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
+20 µg/kg
 
 Muscle
 
 NÉANT
-
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-
-Melissae folium
-
-NON
-APPLICABLE
-
-Méloxicam
-
-Méloxicam
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Bovins
-20 µg/kg
 
 Méloxicam
 
@@ -17581,11 +17812,62 @@ Foie
 
 NÉANT
 
-Melissae aetheroleum
+Méloxicam
 
-135
+Méloxicam
 
-817.022.13
+Caprins
+
+65 µg/kg
+
+Reins
+
+NÉANT
+
+Méloxicam
+
+Méloxicam
+
+Caprins
+
+15 µg/kg
+
+Lait
+
+NÉANT
+
+Méloxicam
+
+Méloxicam
+
+Équidés
+
+20 µg/kg
+
+Muscle
+
+NÉANT
+
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+
+137
 
 817.022.13
 
@@ -17609,42 +17891,6 @@ Méloxicam
 
 Méloxicam
 
-Caprins
-
-65 µg/kg
-
-Reins
-
-NÉANT
-
-Méloxicam
-
-Méloxicam
-
-Caprins
-
-15 µg/kg
-
-Lait
-
-NÉANT
-
-Méloxicam
-
-Méloxicam
-
-Équidés
-
-20 µg/kg
-
-Muscle
-
-NÉANT
-
-Méloxicam
-
-Méloxicam
-
 Équidés
 
 65 µg/kg
@@ -17724,48 +17970,6 @@ Porcins
 Foie
 
 NÉANT
-
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-
-136
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-817.022.13
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
 
 Méloxicam
 
@@ -17793,14 +17997,30 @@ Menbutone
 
 NON
 APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
+
+Toutes les espèces
+productrices
+d’aliments
+Bovins
+
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+NÉANT
+
 NON
 APPLICABLE
 
@@ -17808,21 +18028,23 @@ Aucune LMR requise.
 
 NÉANT
 
-Aucune LMR requise.
+138
 
-NÉANT
+817.022.13
 
-Aucune LMR requise.
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
-NÉANT
+Substance
+pharmacologiquement active
 
-Aucune LMR requise.
+Résidu marqueur
 
-NÉANT
+Espèce animale
 
-Aucune LMR requise.
+Menbutone
 
-NÉANT
+Caprins
 
 Menthae arvensis
 aetheroleum
@@ -17837,21 +18059,6 @@ NON
 APPLICABLE
 NON
 APPLICABLE
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
-Bovins
-
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-NÉANT
-
-Aucune LMR requise.
-
-NÉANT
 
 Menthae piperitae
 aetheroleum
@@ -17859,33 +18066,32 @@ aetheroleum
 NON
 APPLICABLE
 
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
 Menthol
 
 NON
 APPLICABLE
 
+Mépivacaïne
+
 NON
 APPLICABLE
 
-Aucune LMR requise.
+Mercaptamine chlorhydrate
 
-NÉANT
+NON
+APPLICABLE
+
+Mésilate de tricaïne
+
+NON
+APPLICABLE
 
 Menbutone
 Menbutone
 Menbutone
-Menbutone
 
-137
+139
 
-Caprins
 Équidés
 Ovins
 Porcins
@@ -17898,6 +18104,86 @@ d’aliments
 Toutes les espèces
 productrices
 d’aliments
+Équidés
+
+Toutes les espèces
+de mammifères
+productrices
+d’aliments
+Poissons
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+Aucune LMR requise.
+
+NÉANT
+
+Aucune LMR requise.
+
+NÉANT
+
+Aucune LMR requise.
+
+NÉANT
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise. Exclusivement par voie intra-articulaire et
+péridurale comme anesthésique
+local.
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+NÉANT
+
+Aucune LMR requise. Pour
+NÉANT
+balnéation dans l’eau uniquement.
 
 817.022.13
 
@@ -17910,48 +18196,24 @@ Résidu marqueur
 
 Espèce animale
 
-Mépivacaïne
+Limite maximale Tissu cible
+admise de résidus
 
-NON
-APPLICABLE
+Autres dispositions
 
-Équidés
-
-NON
-APPLICABLE
-
-Mercaptamine chlorhydrate
-
-NON
-APPLICABLE
-
-NON
-APPLICABLE
-
-Mésilate de tricaïne
-
-NON
-APPLICABLE
-4-Méthylaminoantipyrine
-
-Toutes les espèces
-de mammifères
-productrices
-d’aliments
-Poissons
+Classification thérapeutique
 
 Métamizolum
 
-Limite maximale Tissu cible
-admise de résidus
+4-Méthylaminoantipyrine
 
 Bovins
 
 100 µg/kg
 
-NON
-APPLICABLE
 Muscle
+
+NÉANT
 
 Métamizolum
 
@@ -17963,6 +18225,8 @@ Bovins
 
 Graisse
 
+NÉANT
+
 Métamizolum
 
 4-Méthylaminoantipyrine
@@ -17972,6 +18236,8 @@ Bovins
 100 µg/kg
 
 Foie
+
+NÉANT
 
 Métamizolum
 
@@ -17983,6 +18249,8 @@ Bovins
 
 Reins
 
+NÉANT
+
 Métamizolum
 
 4-Méthylaminoantipyrine
@@ -17992,6 +18260,8 @@ Bovins
 50 µg/kg
 
 Lait
+
+NÉANT
 
 Métamizolum
 
@@ -18003,61 +18273,7 @@ Métamizolum
 
 Muscle
 
-138
-
-Autres dispositions
-
-Classification thérapeutique
-
-Aucune LMR requise. Exclusivement par voie intra-articulaire et
-péridurale comme anesthésique
-local.
-Aucune LMR requise.
-
 NÉANT
-
-NÉANT
-
-Aucune LMR requise. Pour
-NÉANT
-balnéation dans l’eau uniquement.
-NÉANT
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-NÉANT
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-NÉANT
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-NÉANT
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-NÉANT
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-NÉANT
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-817.022.13
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
 
 Métamizolum
 
@@ -18106,6 +18322,48 @@ Porcins
 Muscle
 
 NÉANT
+
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+
+140
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
 
 Métamizolum
 
@@ -18159,28 +18417,17 @@ Méthionine
 NON
 APPLICABLE
 
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
+NON
+APPLICABLE
 
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
-Anti-inflammatoires/antiinflammatoires non
-stéroïdiens
+Aucune LMR requise.
+
 NÉANT
+
+Méthylbenzoate
+
+NON
+APPLICABLE
 
 NON
 APPLICABLE
@@ -18189,7 +18436,82 @@ Aucune LMR requise.
 
 NÉANT
 
-139
+Méthylprednisolone
+
+Méthylprednisolone
+Méthylprednisolone
+Méthylprednisolone
+Méthylprednisolone
+Méthylprednisolone
+
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Bovins
+10 µg/kg
+
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
+NÉANT
+
+Muscle
+
+NÉANT
+
+Bovins
+
+10 µg/kg
+
+Graisse
+
+NÉANT
+
+Bovins
+
+10 µg/kg
+
+Foie
+
+NÉANT
+
+Bovins
+
+10 µg/kg
+
+Reins
+
+NÉANT
+
+Bovins
+
+2 µg/kg
+
+Lait
+
+NÉANT
+
+Corticoïdes/glucoorticoïdes
+Corticoïdes/glucocorticoïdes
+Corticoïdes/glucocorticoïdes
+Corticoïdes/glucocorticoïdes
+Corticoïdes/glucocorticoïdes
+
+Méthylprednisolone
+Méthylprednisolone
+Méthylprednisolone
+Méthylprednisolone
+
+141
 
 817.022.13
 
@@ -18202,184 +18524,93 @@ Résidu marqueur
 
 Espèce animale
 
-Méthylbenzoate
+Limite maximale Tissu cible
+admise de résidus
 
+Autres dispositions
+
+Classification thérapeutique
+
+Méthylprednisolone
+
+Méthylprednisolone
+Méthylprednisolone
+Méthylprednisolone
+Méthylprednisolone
+Méthylprednisolone
 NON
 APPLICABLE
 
-Méthylprednisolone
+Equidés
 
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
-Bovins
 10 µg/kg
-Bovins
+
+Foie
+
+NÉANT
+
+Equidés
+
+10 µg/kg
+
+Reins
+
+NÉANT
+
+Equidés
+
+2 µg/kg
+
+Lait
+
+NÉANT
+
+Équidés
+
+10 µg/kg
+
+Muscle
+
+NÉANT
+
+Équidés
+
+10 µg/kg
+
+Graisse
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+Corticoïdes/glucocorticoïdes
+Corticoïdes/glucocorticoïdes
+Corticoïdes/glucocorticoïdes
+Corticoïdes/glucocorticoïdes
+Corticoïdes/glucocorticoïdes
+NÉANT
+
+Muscle
+
+NÉANT
 
 Méthylprednisolone
 Méthylprednisolone
 Méthylprednisolone
 Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Méthylprednisolone
-Millefolii herba
+
 Monensin
-
-140
 
 Monensin A
 
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-Muscle
-
-NÉANT
-
-10 µg/kg
-
-Graisse
-
-NÉANT
-
-Bovins
-
-10 µg/kg
-
-Foie
-
-NÉANT
-
-Bovins
-
-10 µg/kg
-
-Reins
-
-NÉANT
-
-Bovins
-
-2 µg/kg
-
-Lait
-
-NÉANT
-
-Equidés
-
-10 µg/kg
-
-Foie
-
-NÉANT
-
-Equidés
-
-10 µg/kg
-
-Reins
-
-NÉANT
-
-Equidés
-
-2 µg/kg
-
-Lait
-
-NÉANT
-
-Équidés
-
-10 µg/kg
-
-Muscle
-
-NÉANT
-
-Équidés
-
-10 µg/kg
-
-Graisse
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-Corticoïdes/glucoorticoïdes
-Corticoïdes/glucocorticoïdes
-Corticoïdes/glucocorticoïdes
-Corticoïdes/glucocorticoïdes
-Corticoïdes/glucocorticoïdes
-Corticoïdes/glucocorticoïdes
-Corticoïdes/glucocorticoïdes
-Corticoïdes/glucocorticoïdes
-Corticoïdes/glucocorticoïdes
-Corticoïdes/glucocorticoïdes
-NÉANT
-
-Muscle
-
-NÉANT
-
 Toutes les espèces
 productrices
 d’aliments
 Bovins
 2 µg/kg
-
-Agents antiinfectieux/antibiotiques
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-817.022.13
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
 
 Monensin
 
@@ -18433,11 +18664,98 @@ Monépantel
 
 Monépantelsulfone
 
+Bovins
+
+300 µg/kg
+
+Muscles
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Millefolii herba
+
+142
+
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+Monépantel
+
+Monépantelsulfone
+
+Bovins
+
+7000 µg/kg
+
+Graisse
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Monépantel
+
+Monépantelsulfone
+
+Bovins
+
+2000 µg/kg
+
+Foie
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Monépantel
+
+Monépantelsulfone
+
+Bovins
+
+1000 µg/kg
+
+Reins
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Monépantel
+
+Monépantelsulfone
+
 Caprins
 
 700 µg/kg
 
-Muscle
+Muscles
 
 NÉANT
 
@@ -18477,22 +18795,10 @@ Reins
 
 NÉANT
 
-Monépantel
-
-Monépantelsulfone
-
-Caprins
-
-170 µg/kg
-
-Lait
-
-NÉANT
-
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 Agents antiparasitaires/médicaments
@@ -18504,7 +18810,7 @@ agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-141
+143
 
 817.022.13
 
@@ -18528,11 +18834,23 @@ Monépantel
 
 Monépantelsulfone
 
+Caprins
+
+170 µg/kg
+
+Lait
+
+NÉANT
+
+Monépantel
+
+Monépantelsulfone
+
 Ovins
 
 700 µg/kg
 
-Muscle
+Muscles
 
 NÉANT
 
@@ -18593,33 +18911,20 @@ d’aluminium
 NON
 APPLICABLE
 
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+
 NON
 APPLICABLE
 
 Aucune LMR requise.
 
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-Monothioglycérol
-
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 Agents antiparasitaires/médicaments
@@ -18639,13 +18944,15 @@ Aucune LMR requise.
 
 NÉANT
 
-142
+144
 
 NON
 APPLICABLE
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -18653,6 +18960,11 @@ pharmacologiquement active
 Résidu marqueur
 
 Espèce animale
+
+Monothioglycérol
+
+NON
+APPLICABLE
 
 Montanide
 
@@ -18670,10 +18982,10 @@ exprimée en équivalents morantel
 Somme des résidus pouvant être
 hydrolysés en Nméthyl-1,3propanediamine,
 exprimée en équivalents morantel
-Somme des résidus pouvant être
-hydrolysés en Nméthyl-1,3propanediamine,
-exprimée en équivalents morantel
 
+Toutes les espèces
+productrices
+d’aliments
 Toutes les espèces
 productrices
 d’aliments
@@ -18682,22 +18994,27 @@ nants
 
 Tous les ruminants
 
-Morantel
+Tous les ruminants
 
 Morantel
 
 Morantel
 
-143
+145
 
 Limite maximale Tissu cible
 admise de résidus
 
-817.022.13
-
 Autres dispositions
 
 Classification thérapeutique
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
 
 NON
 APPLICABLE
@@ -18722,22 +19039,9 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Tous les ruminants
-
 800 µg/kg
 
 Foie
-
-NÉANT
-
-Agents antiparasitaires/médicaments
-agissant sur les endoparasites
-
-Tous les ruminants
-
-200 µg/kg
-
-Reins
 
 NÉANT
 
@@ -18753,6 +19057,8 @@ pharmacologiquement active
 
 Résidu marqueur
 
+Espèce animale
+
 Limite maximale Tissu cible
 admise de résidus
 
@@ -18762,14 +19068,18 @@ Classification thérapeutique
 
 Morantel
 
-Moxidectine
+Tous les ruminants
 
-Somme des rési- Tous les rumidus pouvant être
-nants
-hydrolysés en Nméthyl-1,3propanediamine,
-exprimée en équivalents morantel
-Moxidectine
-Bovins
+200 µg/kg
+
+Reins
+
+NÉANT
+
+Agents antiparasitaires/médicaments
+agissant sur les endoparasites
+
+Tous les ruminants
 
 50 µg/kg
 
@@ -18780,11 +19090,27 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
+Moxidectine
+
+Somme des résidus pouvant être
+hydrolysés en Nméthyl-1,3propanediamine,
+exprimée en équivalents morantel
+Somme des résidus pouvant être
+hydrolysés en Nméthyl-1,3propanediamine,
+exprimée en équivalents morantel
+Moxidectine
+
+Bovins
+
 50 µg/kg
 
 Muscle
 
 NÉANT
+
+Moxidectine
+
+Moxidectine
 
 Bovins
 
@@ -18793,6 +19119,8 @@ Bovins
 Graisse
 
 NÉANT
+
+Moxidectine
 
 Moxidectine
 
@@ -18815,6 +19143,42 @@ Bovins
 Reins
 
 NÉANT
+
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+
+Morantel
+
+146
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
 
 Moxidectine
 
@@ -18840,54 +19204,6 @@ Muscle
 
 NÉANT
 
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-
-Moxidectine
-
-Moxidectine
-
-Moxidectine
-
-144
-
-Espèce animale
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-817.022.13
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
-
 Moxidectine
 
 Moxidectine
@@ -18948,6 +19264,48 @@ Graisse
 
 NÉANT
 
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+
+147
+
+817.022.13
+
+Denrées alimentaires et objets usuels
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
 Moxidectine
 
 Moxidectine
@@ -18971,48 +19329,6 @@ Ovins
 Reins
 
 NÉANT
-
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-Agents antiparasitaires/médicaments
-agissant sur les endo- et
-les ectoparasites
-
-145
-
-817.022.13
-
-Denrées alimentaires et objets usuels
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
 
 Moxidectine
 
@@ -19073,10 +19389,6 @@ Natamycine
 
 NON
 APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
 
 Toutes les espèces
 productrices
@@ -19099,6 +19411,12 @@ Bovins
 Agents antiparasitaires/médicaments
 agissant sur les endo- et
 les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
+Agents antiparasitaires/médicaments
+agissant sur les endo- et
+les ectoparasites
 NÉANT
 
 Pour usage intramammaire
@@ -19113,38 +19431,8 @@ Pour usage intramammaire
 uniquement.
 Aucune LMR requise.
 Pour usage topique uniquement.
-Aucune LMR requise.
-Pour usage topique uniquement.
-Aucune LMR requise.
 
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-NÉANT
-
-Aucune LMR requise.
-Pour usage en tant qu’excipient.
-
-NÉANT
-
-Natamycine
-n-Butane
-n-Butanol
-
-146
-
-NON
-APPLICABLE
-
-Équidés
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
+148
 
 Graisse
 Foie
@@ -19152,18 +19440,18 @@ Reins
 Lait
 NON
 APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
 
-NÉANT
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -19172,72 +19460,102 @@ Résidu marqueur
 
 Espèce animale
 
-Néomycine (framycetine
-inclus)
+Natamycine
 
-Neomycin B
+NON
+APPLICABLE
+NON
+APPLICABLE
 
-Néomycine (framycetine
-inclus)
+Équidés
 
-Neomycin B
-
-Toutes les espè- 500 µg/kg
-ces productrices
-d’aliments
-Toutes les espè- 500 µg/kg
-ces productrices
-d’aliments
-
-Néomycine (framycetine
-inclus)
-
-Neomycin B
-
-Néomycine (framycetine
-inclus)
-
-Neomycin B
-
-Néomycine (framycetine
-inclus)
-
-Neomycin B
-
-Néomycine (framycetine
-inclus)
-
-Neomycin B
-
-Néostigmine
+n-Butane
+n-Butanol
 
 NON
 APPLICABLE
 
-147
+Néomycine (framycetine
+inclus)
 
-Toutes les espèces productrices
-d’aliments
-Toutes les espèces productrices
-d’aliments
-Toutes les espèces productrices
-d’aliments
-Toutes les espèces productrices
-d’aliments
-Toutes les espèces productrices
-d’aliments
+Neomycin B
+
+Néomycine (framycetine
+inclus)
+
+Neomycin B
+
+Néomycine (framycetine
+inclus)
+
+Neomycin B
+
+Néomycine (framycetine
+inclus)
+
+Neomycin B
+
+Néomycine (framycetine
+inclus)
+
+Neomycin B
+
+Néomycine (framycetine
+inclus)
+
+Neomycin B
+
+149
 
 Limite maximale Tissu cible
 admise de résidus
 
-Muscle
-Graisse
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espè- 500 µg/kg
+ces productrices
+d’aliments
+Toutes les espè- 500 µg/kg
+ces productrices
+d’aliments
+
+Toutes les espèces productrices
+d’aliments
+Toutes les espèces productrices
+d’aliments
+Toutes les espèces productrices
+d’aliments
+Toutes les espèces productrices
+d’aliments
 
 Autres dispositions
 
-817.022.13
-
 Classification thérapeutique
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Aucune LMR requise.
+Pour usage topique uniquement.
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+Pour usage en tant qu’excipient.
+
+NÉANT
+
+Muscle
 
 Agents antiPour les poissons, cette LMR
 concerne "muscle et peau dans des infectieux/antibiotiques
@@ -19255,6 +19573,8 @@ les reins ne s’appliquent pas aux
 poissons.
 NÉANT
 Agents antiinfectieux/antibiotiques
+
+Graisse
 
 5500 µg/kg
 
@@ -19274,14 +19594,9 @@ Lait
 
 NÉANT
 
-Agents antiinfectieux/antibiotiques
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
 NÉANT
+
+Agents antiinfectieux/antibiotiques
 
 817.022.13
 
@@ -19292,46 +19607,55 @@ pharmacologiquement active
 
 Résidu marqueur
 
-Nétobimine
-
-Somme d’oxyde
-Bovins
-d’albendazole, de
-sulfone
-d’albendazole et de
-sulfone d’amino-2
-albendazole, exprimée en albendazole
-Somme d’oxyde
-Bovins
-d’albendazole, de
-sulfone
-d’albendazole et de
-sulfone d’amino-2
-albendazole, exprimée en albendazole
-Somme d’oxyde
-Bovins
-d’albendazole, de
-sulfone
-d’albendazole et de
-sulfone d’amino-2
-albendazole, exprimée en albendazole
-Somme d’oxyde
-Bovins
-d’albendazole, de
-sulfone
-d’albendazole et de
-sulfone d’amino-2
-albendazole, exprimée en albendazole
-
-Nétobimine
-
-Nétobimine
-
-Nétobimine
-
-148
-
 Espèce animale
+
+Néostigmine
+
+NON
+APPLICABLE
+
+Nétobimine
+
+Toutes les espèces productrices
+d’aliments
+Bovins
+100 µg/kg
+
+Somme d’oxyde
+d’albendazole, de
+sulfone
+d’albendazole et de
+sulfone d’amino-2
+albendazole, exprimée en albendazole
+Somme d’oxyde
+Bovins
+d’albendazole, de
+sulfone
+d’albendazole et de
+sulfone d’amino-2
+albendazole, exprimée en albendazole
+Somme d’oxyde
+Bovins
+d’albendazole, de
+sulfone
+d’albendazole et de
+sulfone d’amino-2
+albendazole, exprimée en albendazole
+Somme d’oxyde
+Bovins
+d’albendazole, de
+sulfone
+d’albendazole et de
+sulfone d’amino-2
+albendazole, exprimée en albendazole
+
+Nétobimine
+
+Nétobimine
+
+Nétobimine
+
+150
 
 Limite maximale Tissu cible
 admise de résidus
@@ -19340,7 +19664,12 @@ Autres dispositions
 
 Classification thérapeutique
 
-100 µg/kg
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
 
 Muscle
 
@@ -19376,8 +19705,10 @@ Uniquement à usage oral.
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -19421,11 +19752,9 @@ Nétobimine
 
 Nétobimine
 
-149
+151
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -19527,7 +19856,7 @@ Nitrate de potassium
 Nitrite de sodium
 Nitroxinil
 
-150
+152
 
 Espèce animale
 
@@ -19588,10 +19917,10 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -19706,7 +20035,7 @@ agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-151
+153
 
 817.022.13
 
@@ -19853,13 +20182,15 @@ infectieux/antibiotiques
 Pas de LMR requises pour toutes Agents antiles denrées à l’exception du lait.
 infectieux/antibiotiques
 
-152
+154
 
 NON
 APPLICABLE
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -19919,7 +20250,7 @@ Orotate de magnésium
 NON
 APPLICABLE
 
-153
+155
 
 Toutes les espèces
 productrices
@@ -19935,8 +20266,6 @@ Limite maximale Tissu cible
 admise de résidus
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -20053,7 +20382,7 @@ d’aliments
 Équidés
 50 µg/kg
 
-154
+156
 
 Limite maximale Tissu cible
 admise de résidus
@@ -20091,8 +20420,10 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -20142,11 +20473,9 @@ Oxfendazole
 
 Oxfendazole
 
-155
+157
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -20263,7 +20592,7 @@ Oxfendazole
 
 Oxfendazole
 
-156
+158
 
 Espèce animale
 
@@ -20328,10 +20657,10 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -20448,7 +20777,7 @@ agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-157
+159
 
 817.022.13
 
@@ -20544,13 +20873,15 @@ NÉANT
 
 Oxyde d’albendazole
 
-158
+160
 
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -20594,11 +20925,9 @@ Oxyde d’albendazole
 
 Oxyde d’albendazole
 
-159
+161
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -20700,7 +21029,7 @@ Oxyde d’albendazole
 
 Oxyde de calcium
 
-160
+162
 
 Espèce animale
 
@@ -20746,8 +21075,10 @@ Aucune LMR requise.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -20768,7 +21099,7 @@ Oxytétracycline
 
 Oxytétracycline
 
-161
+163
 
 Espèce animale
 
@@ -20813,8 +21144,6 @@ Toutes les espè- 300 µg/kg
 substance mère et ces productrices
 de ses épimères en d’aliments
 4
-
-817.022.13
 
 Autres dispositions
 
@@ -20943,7 +21272,7 @@ Papaïne
 Papavérine
 Paracétamol
 
-162
+164
 
 Espèce animale
 
@@ -21015,8 +21344,10 @@ Uniquement à usage oral.
 NÉANT
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -21073,7 +21404,7 @@ Pénéthamate
 
 Benzylpénicilline
 
-163
+165
 
 Limite maximale Tissu cible
 admise de résidus
@@ -21094,8 +21425,6 @@ APPLICABLE
 Muscle
 
 Graisse
-
-817.022.13
 
 Autres dispositions
 
@@ -21194,7 +21523,7 @@ Perméthrine
 Perméthrine
 (somme des isomères)
 
-164
+166
 
 Limite maximale Tissu cible
 admise de résidus
@@ -21263,10 +21592,10 @@ agissant sur les ectoparasites
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -21311,7 +21640,7 @@ Phénoxyméthylpénicilline
 Phénoxyméthylpénicilline
 Phénoxyméthylpénicilline
 
-165
+167
 
 Toutes les espèces
 productrices
@@ -21482,7 +21811,7 @@ poissons
 
 Graisse
 
-166
+168
 
 Limite maximale Tissu cible
 admise de résidus
@@ -21541,8 +21870,10 @@ rasites
 animaux produisant du lait destiné à
 la consommation humaine.
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -21607,7 +21938,7 @@ Toutes les espèces
 productrices
 d’aliments
 
-167
+169
 
 Limite maximale Tissu cible
 admise de résidus
@@ -21616,8 +21947,6 @@ NON
 APPLICABLE
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -21715,7 +22044,7 @@ Pipérazine
 
 Porcins
 
-168
+170
 
 Limite maximale Tissu cible
 admise de résidus
@@ -21773,10 +22102,10 @@ agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -21916,7 +22245,7 @@ Pipéronylbutoxyde
 Pipéronylbutoxyde
 Pipéronylbutoxyde
 
-169
+171
 
 Caprins
 Équidés
@@ -22103,14 +22432,14 @@ APPLICABLE
 
 Praziquantel
 
-170
+172
 
 Ovins
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -22289,7 +22618,7 @@ Aucune LMR requise.
 
 NÉANT
 
-171
+173
 
 817.022.13
 
@@ -22363,7 +22692,7 @@ d’aliments
 NON
 APPLICABLE
 
-172
+174
 
 Ovins
 Porcins
@@ -22420,8 +22749,10 @@ la directive 96/22/CE.
 Aucune LMR requise.
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -22499,12 +22830,10 @@ Toutes les espèces
 productrices
 d’aliments
 
-173
+175
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -22680,12 +23009,12 @@ agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-174
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+176
 
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -22815,7 +23144,7 @@ Ribonucléate de
 manganèse
 Ricini oleum
 
-175
+177
 
 NON
 APPLICABLE
@@ -22922,7 +23251,7 @@ Ruta graveolens
 NON
 APPLICABLE
 
-176
+178
 
 Toutes les espèces
 productrices
@@ -22974,10 +23303,10 @@ homéopathiques à des concentrations dans le produit ne dépassant
 pas une partie pour mille. Ne pas
 utiliser chez les animaux produis
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -22986,9 +23315,6 @@ Résidu marqueur
 
 Espèce animale
 
-Limite maximale Tissu cible
-admise de résidus
-
 Autres dispositions
 
 Classification thérapeutique
@@ -22996,35 +23322,43 @@ Classification thérapeutique
 Salicylate basique
 d’aluminium
 
-Acide salicylique
-
-Bovins
-
-200 µg/kg
-
-Muscles
-
-La LMR provisoire expire le
-31 décembre 2016.
+NON
+APPLICABLE
 
 Salicylate basique
 d’aluminium
 
 Acide salicylique
 
+Toutes les espèces
+productrices
+d’aliments, à
+l’exception des
+bovins, des
+caprins, des
+équidés, des
+lapins et du
+poisson
 Bovins
+200 µg/kg
+
+NON
+APPLICABLE
+
+Aucune LMR requise
+Uniquement à usage topique
+
+NÉANT
+
+Muscles
+
+NÉANT
 
 500 µg/kg
 
 Graisse
 
-La LMR provisoire expire le
-31 décembre 2016.
-
-Salicylate basique
-d’aluminium
-
-Acide salicylique
+NÉANT
 
 Bovins
 
@@ -23032,11 +23366,7 @@ Bovins
 
 Foie
 
-La LMR provisoire expire le
-31 décembre 2016.
-
-Salicylate basique
-d’aluminium
+NÉANT
 
 Acide salicylique
 
@@ -23046,8 +23376,7 @@ Bovins
 
 Reins
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23060,8 +23389,7 @@ Bovins
 
 Lait
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23072,82 +23400,48 @@ Caprins
 
 200 µg/kg
 
-Muscle
+Muscles
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
+
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
 
 Salicylate basique
 d’aluminium
 
 Acide salicylique
 
-Caprins
-
-500 µg/kg
-
-Graisse
-
-La LMR provisoire expire le
-31 décembre 2016.
+Bovins
 
 Salicylate basique
 d’aluminium
 
 Acide salicylique
 
-Caprins
-
-1500 µg/kg
-
-Foie
-
-La LMR provisoire expire le
-31 décembre 2016.
-
 Salicylate basique
 d’aluminium
 
-Acide salicylique
+179
 
-Caprins
-
-1500 µg/kg
-
-Reins
-
-La LMR provisoire expire le
-31 décembre 2016.
-
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-
-177
+Limite maximale Tissu cible
+admise de résidus
 
 817.022.13
 
@@ -23174,26 +23468,63 @@ Acide salicylique
 
 Caprins
 
-9 µg/kg
+500 µg/kg
 
-Lait
+Graisse
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
 
 Acide salicylique
 
-Equidés
+Caprins
+
+1500 µg/kg
+
+Foie
+
+NÉANT
+
+Salicylate basique
+d’aluminium
+
+Acide salicylique
+
+Caprins
+
+1500 µg/kg
+
+Reins
+
+NÉANT
+
+Salicylate basique
+d’aluminium
+
+Acide salicylique
+
+Caprins
 
 9 µg/kg
 
 Lait
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
+
+Salicylate basique
+d’aluminium
+
+Acide salicylique
+
+Équidés
+
+9 µg/kg
+
+Lait
+
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23206,8 +23537,7 @@ Acide salicylique
 
 Muscles
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23220,8 +23550,7 @@ Acide salicylique
 
 Graisse
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23234,8 +23563,7 @@ Acide salicylique
 
 Foie
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23248,8 +23576,7 @@ Acide salicylique
 
 Reins
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23260,10 +23587,61 @@ Lapins
 
 200 µg/kg
 
-Muscle
+Muscles
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
+
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+
+180
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
 
 Salicylate basique
 d’aluminium
@@ -23276,8 +23654,7 @@ Lapins
 
 Graisse
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23290,8 +23667,7 @@ Lapins
 
 Foie
 
-La LMR provisoire expire le
-31 décembre 2016.
+NÉANT
 
 Salicylate basique
 d’aluminium
@@ -23304,62 +23680,18 @@ Lapins
 
 Reins
 
-La LMR provisoire expire le
-31 décembre 2016.
-
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-Agents antidiarrhéiques
-et anti-inflammatoires
-intestinaux
-
-178
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Espèce animale
-
-Salicylate basique
-d’aluminium
-
-NON
-APPLICABLE
+NÉANT
 
 Salicylate de méthyle
 
 NON
 APPLICABLE
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+Pour usage topique uniquement.
 
 Salicylate de sodium
 
@@ -23368,17 +23700,24 @@ APPLICABLE
 
 Toutes les espèces
 productrices
-d’aliments, à
-l’exception des
-bovins, caprins,
-équidés, lapins et
-poissons
-Toutes les espèces
-productrices
 d’aliments à
 l’exception des
 poissons
 Bovins
+
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+Agents antidiarrhéiques
+et anti-inflammatoires
+intestinaux
+NÉANT
+
+NON
+APPLICABLE
 
 Salicylate de sodium
 
@@ -23400,46 +23739,6 @@ Dindes
 
 Graisse
 
-Salicylate de sodium
-
-Acide salicylique
-
-Dindes
-
-200 µg/kg
-
-Foie
-
-179
-
-Limite maximale Tissu cible
-admise de résidus
-
-817.022.13
-
-Autres dispositions
-
-Classification thérapeutique
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-Pour usage topique uniquement.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-Pour usage topique uniquement.
-
-NÉANT
-
-NON
-APPLICABLE
-
 Aucune LMR requise. UniqueNÉANT
 ment à usage oral. Ne pas utiliser
 chez les animaux produisant du
@@ -23450,14 +23749,12 @@ Anti-inflammatoires/antiproduisant des œufs destinés à la inflammatoires non
 consommation humaine.
 stéroïdiens
 La LMR concerne «peau et graisse Anti-inflammatoires/antidans des proportions naturelles». inflammatoires non
-Ne pas utiliser chez les animaux
 stéroïdiens
+Ne pas utiliser chez les animaux
 produisant des œufs destinés à la
 consommation humaine.
-Ne pas utiliser chez les animaux
-Anti-inflammatoires/antiproduisant des œufs destinés à la inflammatoires non
-consommation humaine.
-stéroïdiens
+
+181
 
 817.022.13
 
@@ -23483,7 +23780,19 @@ Acide salicylique
 
 Dindes
 
+200 µg/kg
+
+Foie
+
+Salicylate de sodium
+
+Acide salicylique
+
+Dindes
+
 150 µg/kg
+
+Reins
 
 Salicylate de sodium
 
@@ -23497,11 +23806,16 @@ Porcins
 Ne pas utiliser chez les animaux
 produisant des œufs destinés à la
 consommation humaine.
+Ne pas utiliser chez les animaux
+produisant des œufs destinés à la
+consommation humaine.
 Aucune LMR requise.
 Uniquement à usage oral.
 Aucune LMR requise.
 Pour usage topique uniquement.
 
+Anti-inflammatoires/antiinflammatoires non
+stéroïdiens
 Anti-inflammatoires/antiinflammatoires non
 stéroïdiens
 NÉANT
@@ -23533,12 +23847,10 @@ La LMR concerne «peau et
 graisse». Ne pas utiliser chez les
 animaux produisant des œufs
 destinés à la consommation humaine.
-La LMR concerne «peau et
-graisse». Ne pas utiliser chez les
-animaux produisant des œufs
-destinés à la consommation humaine.
 
 Agents antiinfectieux/antibiotiques
+
+Salicylate de sodium
 
 Salviae folium
 
@@ -23559,6 +23871,8 @@ Sarafloxacine
 
 Sarafloxacine
 
+182
+
 Toutes les espèces
 productrices
 d’aliments à
@@ -23576,34 +23890,17 @@ d’aliments
 Poulets
 10 µg/kg
 
-Sarafloxacine
-
-Sarafloxacine
-
-Poulets
-
-Salicylate de sodium
-
-180
-
-10 µg/kg
-
-Reins
 NON
 APPLICABLE
 NON
 APPLICABLE
-
-Peau
 
 NÉANT
 
-Agents antiinfectieux/antibiotiques
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -23625,11 +23922,21 @@ Sarafloxacine
 
 Poulets
 
+10 µg/kg
+
+Peau
+
+Agents antiinfectieux/antibiotiques
+
+Sarafloxacine
+
+Sarafloxacine
+
+Poulets
+
 100 µg/kg
 
 Foie
-
-Agents antiinfectieux/antibiotiques
 
 Sarafloxacine
 
@@ -23653,34 +23960,24 @@ dans des proportions naturelles
 NON
 APPLICABLE
 
+La LMR concerne «peau et
+graisse». Ne pas utiliser chez les
+animaux produisant des œufs
+destinés à la consommation humaine.
 Ne pas utiliser chez les animaux
 produisant des œufs destinés à la
 consommation humaine.
 NÉANT
-Aucune LMR requise.
-Pas d’administration par injection
 
 Sélénate de potassium
 
 NON
 APPLICABLE
 
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
 Sélénate de sodium
 
 NON
 APPLICABLE
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
 
 Selenicereus grandiflorus
 
@@ -23697,6 +23994,19 @@ Toutes les espèces
 productrices
 d’aliments
 
+183
+
+Aucune LMR requise.
+Pas d’administration par injection
+
+Agents antiinfectieux/antibiotiques
+Agents antiinfectieux/antibiotiques
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
 Voies digestives et
 métabolisme/suppléments
 minéraux
@@ -23705,14 +24015,9 @@ NÉANT
 NON
 APPLICABLE
 
-Sélénite de sodium
+Aucune LMR requise.
 
-NON
-APPLICABLE
-
-Toutes les espèces
-productrices
-d’aliments
+NÉANT
 
 NON
 APPLICABLE
@@ -23722,12 +24027,6 @@ ment pour usage dans les médicaments vétérinaires homéopathiques
 préparés selon les pharmacopées
 homéopathiques à des concentrations dans le produit ne dépassant
 pas une partie pour cent.
-Aucune LMR requise.
-NÉANT
-
-181
-
-Agents antiinfectieux/antibiotiques
 
 817.022.13
 
@@ -23740,6 +24039,11 @@ Résidu marqueur
 
 Espèce animale
 
+Sélénite de sodium
+
+NON
+APPLICABLE
+
 Serenoa repens
 
 NON
@@ -23748,9 +24052,9 @@ APPLICABLE
 Toutes les espèces
 productrices
 d’aliments
-
-NON
-APPLICABLE
+Toutes les espèces
+productrices
+d’aliments
 
 Sérine
 
@@ -23781,13 +24085,6 @@ Toutes les espèces
 productrices
 d’aliments
 
-Toutes les espèces
-productrices
-d’aliments
-
-NON
-APPLICABLE
-
 Silicate d’aluminium et de NON
 APPLICABLE
 magnésium
@@ -23801,12 +24098,7 @@ Silybum marianum
 NON
 APPLICABLE
 
-Sinapis nigrae semen
-
-NON
-APPLICABLE
-
-182
+184
 
 Limite maximale Tissu cible
 admise de résidus
@@ -23815,28 +24107,6 @@ Autres dispositions
 
 Classification thérapeutique
 
-Aucune LMR requise. UniqueNÉANT
-ment pour usage dans les médicaments vétérinaires homéopathiques
-préparés selon les pharmacopées
-homéopathiques à des concentrations correspondant à la teinture
-mère et aux dilutions de celle-ci.
-Aucune LMR requise.
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-
-NÉANT
-
 NON
 APPLICABLE
 
@@ -23855,10 +24125,40 @@ mère et aux dilutions de celle-ci.
 Aucune LMR requise.
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
+
+NON
+APPLICABLE
+
+Aucune LMR requise. UniqueNÉANT
+ment pour usage dans les médicaments vétérinaires homéopathiques
+préparés selon les pharmacopées
+homéopathiques à des concentrations correspondant à la teinture
+mère et aux dilutions de celle-ci.
 
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -23867,32 +24167,37 @@ Résidu marqueur
 
 Espèce animale
 
-Limite maximale Tissu cible
-admise de résidus
-
 Autres dispositions
 
 Classification thérapeutique
 
-Sisapronil
+Sinapis nigrae semen
+
+NON
+APPLICABLE
 
 Sisapronil
 
+Sisapronil
+
+Toutes les espèces
+productrices
+d’aliments
 Bovins
-
 100 µg/kg
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+
+NÉANT
 
 Muscle
 
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
-
-Sisapronil
-
-Sisapronil
-
-Bovins
 
 2000 µg/kg
 
@@ -23901,10 +24206,6 @@ Graisse
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
-
-Sisapronil
-
-Sisapronil
 
 Bovins
 
@@ -23915,8 +24216,6 @@ Foie
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
-
-Sisapronil
 
 Sisapronil
 
@@ -23958,36 +24257,35 @@ Ne pas utiliser chez les animaux
 produisant du lait destiné à la
 consommation humaine.
 
+Agents antiparasitaires/Médicaments
+agissant sur les ectoparasites
+Agents antiparasitaires/Médicaments
+agissant sur les ectoparasites
+Agents antiparasitaires/Médicaments
+agissant sur les ectoparasites
+Agents antiparasitaires/Médicaments
+agissant sur les ectoparasites
+Agents antiparasitaires/Médicaments
+agissant sur les ectoparasites
+Agents antiparasitaires/Médicaments
+agissant sur les ectoparasites
+
 Sisapronil
 
 Sisapronil
 
-Caprins
+Bovins
 
-200 µg/kg
+Sisapronil
 
-Foie
+Sisapronil
 
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
+Sisapronil
 
-Agents antiparasitaires/Médicaments
-agissant sur les ectoparasites
-Agents antiparasitaires/Médicaments
-agissant sur les ectoparasites
-Agents antiparasitaires/Médicaments
-agissant sur les ectoparasites
-Agents antiparasitaires/Médicaments
-agissant sur les ectoparasites
-Agents antiparasitaires/Médicaments
-agissant sur les ectoparasites
-Agents antiparasitaires/Médicaments
-agissant sur les ectoparasites
-Agents antiparasitaires/Médicaments
-agissant sur les ectoparasites
+185
 
-183
+Limite maximale Tissu cible
+admise de résidus
 
 817.022.13
 
@@ -24011,7 +24309,23 @@ Sisapronil
 
 Caprins
 
+200 µg/kg
+
+Foie
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Sisapronil
+
+Sisapronil
+
+Caprins
+
 100 µg/kg
+
+Reins
 
 Sodium de tosylchloramide
 Sodium de tosylchloramide
@@ -24036,7 +24350,52 @@ APPLICABLE
 NON
 APPLICABLE
 
+Sorbitan sesquioleate
+Soufre
+
+186
+
+NON
+APPLICABLE
+
+Équidés
+Poissons
+Toutes les espèces
+productrices
+d’aliments
+
+Saumon
+Toutes les espèces
+productrices
+d’aliments
+Toutes les espèces
+productrices
+d’aliments
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+NON
+APPLICABLE
+NON
+APPLICABLE
+NON
+APPLICABLE
+
+Classification thérapeutique
+
 Agents antiparasitaires/Médicaments
+agissant sur les ectoparasites
+Ne pas utiliser chez les animaux
+Agents antiparasiproduisant du lait destiné à la
+taires/Médicaments
+consommation humaine.
 agissant sur les ectoparasites
 Aucune LMR requise. Pour usage NÉANT
 topique uniquement.
@@ -24051,91 +24410,18 @@ homéopathiques à des concentrations correspondant à la teinture
 mère et aux dilutions de celle-ci.
 Aucune LMR requise.
 NÉANT
+Aucune LMR requise.
 
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-NON
-APPLICABLE
-
-Équidés
-Poissons
-Toutes les espèces
-productrices
-d’aliments
-
-Saumon
-
-Soufre
-
-NON
-APPLICABLE
-
-Spectinomycine
-
-Spectinomycine
-
-Toutes les espèces
-productrices
-d’aliments
-Toutes les espèces
-productrices
-d’aliments
-Ovins
-300 µg/kg
-
-Spectinomycine
-
-Spectinomycine
-
-Ovins
-
-Sorbitan sesquioleate
-
-184
-
-Reins
-
-500 µg/kg
-
-NON
-APPLICABLE
-NON
-APPLICABLE
-
-Classification thérapeutique
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
+NÉANT
 
 Aucune LMR requise.
 
 NÉANT
 
-NON
-APPLICABLE
+817.022.13
 
-Aucune LMR requise.
-
-NÉANT
-
-Muscle
-
-NÉANT
-
-Graisse
-
-NÉANT
-
-Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -24155,11 +24441,31 @@ Spectinomycine
 
 Ovins
 
+300 µg/kg
+
+Muscle
+
+NÉANT
+
+Spectinomycine
+
+Spectinomycine
+
+Ovins
+
+500 µg/kg
+
+Graisse
+
+Spectinomycine
+
+Spectinomycine
+
+Ovins
+
 2000 µg/kg
 
 Foie
-
-NÉANT
 
 Spectinomycine
 
@@ -24208,21 +24514,14 @@ espèces productrices d’aliments
 
 Foie
 
-Spectinomycine
-
-Spectinomycine
-
-Toutes les autres 5000 µg/kg
-espèces productrices d’aliments
-
-Reins
-
-185
-
-817.022.13
+187
 
 Classification thérapeutique
 
+Agents antiinfectieux/antibiotiques
+NÉANT
+Agents antiinfectieux/antibiotiques
+NÉANT
 Agents antiinfectieux/antibiotiques
 NÉANT
 Agents antiinfectieux/antibiotiques
@@ -24233,8 +24532,8 @@ infectieux/antibiotiques
 des proportions naturelles». Ne pas
 utiliser chez les animaux produisant
 des œufs destinés à la consommation humaine.
-Agents antiLa LMR ne s’applique pas aux
-poissons. Pour les porcins et les
+La LMR ne s’applique pas aux
+Agents antipoissons. Pour les porcins et les
 infectieux/antibiotiques
 volailles, la LMR graisse concerne
 «peau et graisse dans des proportions naturelles». Ne pas utiliser
@@ -24243,10 +24542,6 @@ chez les animaux produisant des
 humaine.
 Agents antiLa LMR ne s’applique pas aux
 poissons. Ne pas utiliser chez les infectieux/antibiotiques
-animaux produisant des œufs
-destinés à la consommation humaine.
-La LMR ne s’applique pas aux
-Agents antipoissons. Ne pas utiliser chez les infectieux/antibiotiques
 animaux produisant des œufs
 destinés à la consommation humaine.
 
@@ -24261,9 +24556,14 @@ Résidu marqueur
 
 Espèce animale
 
-Autres dispositions
+Spectinomycine
 
-Classification thérapeutique
+Spectinomycine
+
+Toutes les autres 5000 µg/kg
+espèces productrices d’aliments
+
+Reins
 
 Spectinomycine
 
@@ -24287,11 +24587,32 @@ espèces productrices d’aliments
 Bovins
 200 µg/kg
 
-Lait
+Spiramycine
+Spiramycine
 
-NÉANT
+Spiramycine
+Spiramycine
+Spiramycine
+Spiramycine
+
+188
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
 
 Agents antiinfectieux/antibiotiques
+
+Lait
+
+La LMR ne s’applique pas aux
+poissons. Ne pas utiliser chez les
+animaux produisant des œufs
+destinés à la consommation humaine.
+NÉANT
 
 Muscle
 
@@ -24355,8 +24676,6 @@ Foie
 
 NÉANT
 
-Spiramycine
-
 Spiramycine 1
 
 Porcins
@@ -24367,41 +24686,16 @@ Reins
 
 NÉANT
 
-Spiramycine
-
-Somme de spiramycine et néospiramycine
-
-Poulets
-
-200 µg/kg
-
-Muscle
-
-Ne pas utiliser chez les animaux
-produisant des œufs destinés à la
-consommation humaine.
-
-Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
 
-Spiramycine
-
-Spiramycine
-Spiramycine
-Spiramycine
-Spiramycine
-
-186
-
-Limite maximale Tissu cible
-admise de résidus
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+Agents antiinfectieux/antibiotiques
 
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -24420,6 +24714,15 @@ Classification thérapeutique
 Spiramycine
 
 Somme de spiramycine et néospiramycine
+Somme de spiramycine et néospiramycine
+
+Poulets
+
+200 µg/kg
+
+Muscle
+
+Agents antiinfectieux/antibiotiques
 
 Poulets
 
@@ -24427,7 +24730,23 @@ Poulets
 
 Graisse
 
-Agents antiinfectieux/antibiotiques
+Ne pas utiliser chez les animaux
+produisant des œufs destinés à la
+consommation humaine.
+La LMR concerne «peau et
+graisse». Ne pas utiliser chez les
+animaux produisant des œufs
+destinés à la consommation humaine.
+La LMR concerne «peau et
+graisse». Ne pas utiliser chez les
+animaux produisant des œufs
+destinés à la consommation humaine.
+Ne pas utiliser chez les animaux
+produisant des œufs destinés à la
+consommation humaine.
+Aucune LMR requise.
+
+Spiramycine
 
 Spiramycine
 
@@ -24451,19 +24770,6 @@ Poulets
 
 Foie
 
-La LMR concerne «peau et
-graisse». Ne pas utiliser chez les
-animaux produisant des œufs
-destinés à la consommation humaine.
-La LMR concerne «peau et
-graisse». Ne pas utiliser chez les
-animaux produisant des œufs
-destinés à la consommation humaine.
-Ne pas utiliser chez les animaux
-produisant des œufs destinés à la
-consommation humaine.
-Aucune LMR requise.
-
 Stéarate de calcium
 Stéarate de magnésium
 
@@ -24480,15 +24786,8 @@ Stéarate de zinc
 NON
 APPLICABLE
 
-NON
-Stéarates de polyéthylèneglycol avec des unités APPLICABLE
-8-40 d’oxyéthylène
+189
 
-187
-
-Toutes les espèces
-productrices
-d’aliments
 Toutes les espèces
 productrices
 d’aliments
@@ -24504,6 +24803,8 @@ d’aliments
 
 NON
 APPLICABLE
+
+Agents antiinfectieux/antibiotiques
 
 Agents antiinfectieux/antibiotiques
 
@@ -24528,14 +24829,6 @@ NON
 APPLICABLE
 
 Aucune LMR requise.
-
-NÉANT
-
-NON
-APPLICABLE
-
-Aucune LMR requise.
-Pour usage en tant qu’excipient.
 
 NÉANT
 
@@ -24557,13 +24850,25 @@ Autres dispositions
 
 Classification thérapeutique
 
+Stéarates de polyéthyNON
+lèneglycol avec des unités APPLICABLE
+8-40 d’oxyéthylène
+Streptomycine
 Streptomycine
 
-Streptomycine
-
+Toutes les espèces
+productrices
+d’aliments
 Lapins
-
 500 µg/kg
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
+Pour usage en tant qu’excipient.
+
+NÉANT
 
 Muscle
 
@@ -24695,29 +25000,18 @@ Streptomycine
 
 Streptomycine
 
+Tous les ruminants
+Tous les ruminants
+Tous les ruminants
+Tous les ruminants
+
 1000 µg/kg
 
 Reins
 
 NÉANT
 
-Streptomycine
-
-Streptomycine
-
-Tous les ruminants
-Tous les ruminants
-Tous les ruminants
-Tous les ruminants
-Tous les ruminants
-
-200 µg/kg
-
-Lait
-
-NÉANT
-
-188
+190
 
 Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
@@ -24725,10 +25019,11 @@ Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
 Agents antiinfectieux/antibiotiques
-Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -24737,15 +25032,36 @@ Résidu marqueur
 
 Espèce animale
 
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+Streptomycine
+
+Streptomycine
+
+200 µg/kg
+
+Lait
+
+NÉANT
+
 Strychni semen
 
 NON
 APPLICABLE
 
+Tous les ruminants
 Bovins
 
 NON
 APPLICABLE
+
+Agents antiinfectieux/antibiotiques
+NÉANT
 
 Strychni semen
 
@@ -24810,20 +25126,7 @@ Toutes les espèces
 productrices
 d’aliments
 
-189
-
-Limite maximale Tissu cible
-admise de résidus
-
-NON
-APPLICABLE
-
-Autres dispositions
-
-Classification thérapeutique
-
 Aucune LMR requise. Jusqu’à
-NÉANT
 l’équivalent de 0,1 mg/kg p.c. de
 strychnine par voie orale uniquement.
 Aucune LMR requise. Jusqu’à
@@ -24844,9 +25147,13 @@ n’excède pas une partie pour dix
 mille.
 Aucune LMR requise.
 NÉANT
-Aucune LMR requise.
 
-817.022.13
+191
+
+NON
+APPLICABLE
+
+Aucune LMR requise.
 
 NÉANT
 
@@ -24943,7 +25250,7 @@ d’aliments
 Bovins
 100 µg/kg
 
-190
+192
 
 Limite maximale Tissu cible
 admise de résidus
@@ -25025,10 +25332,10 @@ substances ne doit pas dépasser
 
 Agents antiinfectieux/agents chimiothérapiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -25134,7 +25441,7 @@ chez les animaux produisant des
 œufs destinés à la consommation
 humaine.
 
-191
+193
 
 Agents antiinfectieux/agents chimiothérapiques
 
@@ -25210,7 +25517,7 @@ Tartrate de kétansérine
 Tau fluvalinate
 Teflubenzuron
 
-192
+194
 
 Limite maximale Tissu cible
 admise de résidus
@@ -25265,8 +25572,10 @@ NÉANT
 Agents antiparasitaires/médicaments
 agissant sur les ectoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -25304,7 +25613,7 @@ Tétracycline
 
 Tétracycline
 
-193
+195
 
 Espèce animale
 
@@ -25340,8 +25649,6 @@ Toutes les espèces 600 µg/kg
 substance mère et productrices
 de ses épimères en d’aliments
 4
-
-817.022.13
 
 Autres dispositions
 
@@ -25468,7 +25775,7 @@ Thiabendazole
 
 Thiabendazole
 
-194
+196
 
 Espèce animale
 
@@ -25530,8 +25837,10 @@ agissant sur les endoparasites
 Agents antiparasitaires/médicaments
 agissant sur les endoparasites
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -25575,14 +25884,12 @@ Thiabendazole
 
 Thiamphénicol
 
-195
+197
 
 Espèce animale
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -25703,7 +26010,7 @@ Toutes les espèces
 productrices
 d’aliments
 
-196
+198
 
 Limite maximale Tissu cible
 admise de résidus
@@ -25743,8 +26050,10 @@ Aucune LMR requise. Uniquement NÉANT
 comme conservateur dans des
 vaccins multidoses à une concentration maximale de 0,02 %.
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -25845,14 +26154,12 @@ pas une partie pour cent.
 Aucune LMR requise.
 NÉANT
 
-197
+199
 
 Limite maximale Tissu cible
 admise de résidus
 
 Autres dispositions
-
-817.022.13
 
 Classification thérapeutique
 
@@ -25910,7 +26217,7 @@ Tiamuline
 
 Tiamuline
 
-198
+200
 
 Espèce animale
 
@@ -25971,8 +26278,10 @@ NÉANT
 
 Agents antiinfectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -26010,11 +26319,9 @@ Tiamuline
 
 Tiamuline
 
-199
+201
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -26225,7 +26532,7 @@ Tiaprost
 Tiaprost
 Tiaprost
 
-200
+202
 
 Équidés
 Ovins
@@ -26237,10 +26544,10 @@ Agents anti- infectieux/antibiotiques
 Agents anti- infectieux/antibiotiques
 Agents anti- infectieux/antibiotiques
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -26359,7 +26666,7 @@ espèces productrices d’aliments
 
 Foie
 
-201
+203
 
 Muscle
 Graisse
@@ -26465,7 +26772,7 @@ Toutes les espèces
 productrices
 d’aliments
 
-202
+204
 
 Limite maximale Tissu cible
 admise de résidus
@@ -26515,8 +26822,10 @@ vaccins multidoses à une concentration maximale de 0,02 %.
 NON
 APPLICABLE
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -26532,8 +26841,6 @@ Espèce animale
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -26614,7 +26921,7 @@ Toltrazuril
 
 Toltrazuril
 
-203
+205
 
 200 µg/kg
 
@@ -26746,16 +27053,16 @@ agissant sur les endoparasites
 
 Triclabendazole
 
-204
+206
 
 Espèce animale
 
 100 µg/kg
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
 817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -26872,7 +27179,7 @@ Triclabendazole
 
 Triclabendazole
 
-205
+207
 
 817.022.13
 
@@ -26938,7 +27245,7 @@ Toutes les espèces
 productrices
 d’aliments
 
-206
+208
 
 Limite maximale Tissu cible
 admise de résidus
@@ -26975,8 +27282,10 @@ thérapiques
 Aucune LMR requise.
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27042,12 +27351,10 @@ Toutes les espèces
 productrices
 d’aliments
 
-207
+209
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -27117,7 +27424,7 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-208
+210
 
 Espèce animale
 
@@ -27138,8 +27445,10 @@ Agents antiinfectieux/antibiotiques
 
 Muscle
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27153,11 +27462,9 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15oneexprimé en
 équivalents tulathromycine
 
-209
+211
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -27192,7 +27499,7 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-210
+212
 
 Espèce animale
 
@@ -27213,8 +27520,10 @@ Agents antiinfectieux/antibiotiques
 
 Foie
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27228,11 +27537,9 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-211
+213
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -27267,7 +27574,7 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-212
+214
 
 Espèce animale
 
@@ -27288,8 +27595,10 @@ Agents antiinfectieux/antibiotiques
 
 Muscle
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27303,11 +27612,9 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-213
+215
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -27342,7 +27649,7 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-214
+216
 
 Espèce animale
 
@@ -27363,8 +27670,10 @@ Agents antiinfectieux/antibiotiques
 
 Foie
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27378,11 +27687,9 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-215
+217
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -27400,81 +27707,6 @@ consommation humaine.
 Agents antiinfectieux/antibiotiques
 
 Reins
-
-817.022.13
-
-Denrées alimentaires et objets usuels
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Tulathromycine
-
-(2R,3S,4R,5R,8R, Ovins
-10R,11R,12S,13S,1
-4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
-exprimé en équivalents tulathromycine
-
-216
-
-Espèce animale
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
-
-450 µg/kg
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
-Agents antiinfectieux/antibiotiques
-
-Muscle
-
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
-
-Substance
-pharmacologiquement active
-
-Résidu marqueur
-
-Tulathromycine
-
-(2R,3S,4R,5R,8R, Ovins
-10R,11R,12S,13S,1
-4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
-exprimé en équivalents tulathromycine
-
-217
-
-Espèce animale
-
-817.022.13
-
-Limite maximale Tissu cible
-admise de résidus
-
-Autres dispositions
-
-Classification thérapeutique
-
-250 µg/kg
-
-Ne pas utiliser chez les animaux
-produisant du lait destiné à la
-consommation humaine.
-
-Agents antiinfectieux/antibiotiques
-
-Graisse
 
 817.022.13
 
@@ -27503,7 +27735,7 @@ Autres dispositions
 
 Classification thérapeutique
 
-5400 µg/kg
+450 µg/kg
 
 Ne pas utiliser chez les animaux
 produisant du lait destiné à la
@@ -27511,10 +27743,12 @@ consommation humaine.
 
 Agents antiinfectieux/antibiotiques
 
-Foie
+Muscle
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27532,7 +27766,80 @@ exprimé en équivalents tulathromycine
 
 Espèce animale
 
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+250 µg/kg
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents antiinfectieux/antibiotiques
+
+Graisse
+
 817.022.13
+
+Denrées alimentaires et objets usuels
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Tulathromycine
+
+(2R,3S,4R,5R,8R, Ovins
+10R,11R,12S,13S,1
+4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
+exprimé en équivalents tulathromycine
+
+220
+
+Espèce animale
+
+Limite maximale Tissu cible
+admise de résidus
+
+Autres dispositions
+
+Classification thérapeutique
+
+5400 µg/kg
+
+Ne pas utiliser chez les animaux
+produisant du lait destiné à la
+consommation humaine.
+
+Agents antiinfectieux/antibiotiques
+
+Foie
+
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
+
+Substance
+pharmacologiquement active
+
+Résidu marqueur
+
+Tulathromycine
+
+(2R,3S,4R,5R,8R, Ovins
+10R,11R,12S,13S,1
+4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
+exprimé en équivalents tulathromycine
+
+221
+
+Espèce animale
 
 Limite maximale Tissu cible
 admise de résidus
@@ -27567,7 +27874,7 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-220
+222
 
 Espèce animale
 
@@ -27586,8 +27893,10 @@ Agents antiinfectieux/antibiotiques
 
 Muscle
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27601,11 +27910,9 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-221
+223
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -27636,7 +27943,7 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-222
+224
 
 Espèce animale
 
@@ -27653,8 +27960,10 @@ Peau
 
 Classification thérapeutique
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27668,11 +27977,9 @@ Tulathromycine
 4R)-2-éthyl3,4,10,13-tetrahydroxy3,5,8,10,12,14hexaméthyl-11[[3,4,6-trideoxy-3(diméthy-lamino)ß-D-xylo-hexopyranosyl] oxy]-1oxa-6azacyclopentdecan-15-one
 exprimé en équivalents tulathromycine
 
-223
+225
 
 Espèce animale
-
-817.022.13
 
 Limite maximale Tissu cible
 admise de résidus
@@ -27730,7 +28037,7 @@ Tylosine
 
 Tylosine A
 
-224
+226
 
 Espèce animale
 
@@ -27766,8 +28073,10 @@ volailles, la LMR graisse concerne
 
 Graisse
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -27816,7 +28125,7 @@ Tylvalosine
 Tylvalosine
 Tylvalosine
 
-225
+227
 
 Tylosine A
 
@@ -27824,8 +28133,6 @@ Espèce animale
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -27931,7 +28238,7 @@ Uridine et ses 5’-mono-, - NON
 5’-di- et 5’-triphosphates APPLICABLE
 Urticae herba
 
-226
+228
 
 NON
 APPLICABLE
@@ -28030,8 +28337,10 @@ Aucune LMR requise.
 
 NÉANT
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -28093,7 +28402,7 @@ Védaprofène
 Vétrabutine chlorhydrate
 Vincamine
 
-227
+229
 
 Autres dispositions
 
@@ -28180,8 +28489,6 @@ Bovins
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Aucune LMR requise. À n’utiliser NÉANT
 que sur l’animal nouveau-né.
@@ -28299,14 +28606,16 @@ mère et aux dilutions de celle-ci.
 Aucune LMR requise.
 NÉANT
 
-228
+230
 
 Espèce animale
 
 Classification thérapeutique
 
-Résidus de substances pharmacologiquement actives et d’additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances pharmacologiquement actives et
+additifs pour l’alimentation animale dans les denrées alimentaires d’origine animale. O du DFI
 
 Substance
 pharmacologiquement active
@@ -28380,12 +28689,10 @@ Toutes les espèces
 productrices
 d’aliments
 
-229
+231
 
 Limite maximale Tissu cible
 admise de résidus
-
-817.022.13
 
 Autres dispositions
 
@@ -28461,20 +28768,20 @@ d’origine animale
 Champ d’application
 2.1.1
 
-C = coccidiostatiques au sens de l’art. 25, al. 1, let. e, OSALA7. Additifs
-autorisés selon l’art. 22, al. 78, OSALA.
+C = coccidiostatiques au sens de l’art. 25, al. 1, let. e, OSALA10. Additifs
+autorisés selon l’art. 22, al. 711, OSALA.
 
 2.1.2
 
 S = additifs sensoriels au sens de l’art. 25, al. 1, let. b, OSALA. Additifs
 autorisés selon l’art. 20 OSALA en relation avec la liste de l’annexe 2 de
-l’ordonnance du 26 octobre 2011 sur le Livre des aliments pour animaux9.
+l’ordonnance du 26 octobre 2011 sur le Livre des aliments pour animaux12.
 
 2.1.3
 
 Z = additifs zootechniques au sens de l’art. 25, al. 1, let. d, de l’ordonnance
 sur les aliments pour animaux OSALA. Additifs autorisés selon l’art. 22,
-al. 710, OSALA.
+al. 713, OSALA.
 
 2.2 Liste
 1
@@ -28510,13 +28817,13 @@ Canthaxanthine Z
 Canthaxanthine Z
 Décoquinate
 
-7
-8
-
-9
 10
+11
 
-230
+12
+13
+
+232
 
 3
 Denrées alimentaires
@@ -28571,9 +28878,9 @@ Publié comme annexe 2.4d sur la page Internet www.agroscope.admin.ch > Thèmes 
 Animaux de rente > Nutrition animale > Contrôle des aliments pour animaux > Bases
 légales
 
-Résidus de substances pharmacologiquement actives et d’additifs pour
-l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+Limites maximales applicables aux résidus de substances
+pharmacologiquement actives et additifs pour l’alimentation animale
+dans les denrées alimentaires d’origine animale. O du DFI
 
 817.022.13
 
@@ -28679,6 +28986,20 @@ Foie
 
 "
 "
+Nicarbazine
+Robénidine
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
 "
 C
 "
@@ -28718,20 +29039,6 @@ Peau/graisse
 Foie
 Reins
 Muscle
-
-"
-"
-Nicarbazine
-Robénidine
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 Limite
 maximale de
@@ -28773,7 +29080,7 @@ Dinitrocarbanilide
 200
 200
 
-231
+233
 
 817.022.13
 
@@ -28795,8 +29102,10 @@ Espèce animale
 Denrées alimentaires
 
 "
-Salinomycine
-sodium
+Salinomycinesodium
+"
+"
+"
 
 "
 C
@@ -28805,18 +29114,35 @@ C
 Poulets de chair
 
 Peau/graisse
-Dans tous les tissus humides
+Foie
+
+400
+150
+
+Reins
+Muscles
+Peau/graisse
+
+40
+15
+150
 
 3
 
+"
+"
+"
+
 3
+
+"
+"
+"
+
 Limite
 maximale de
 résidus en
 µg/kg
-
-400
-5
 
 Liste des limites maximales de résidus d’additifs dans
 l’alimentation animale (coccidiostatiques, histomonostatiques)
@@ -28858,14 +29184,12 @@ que la volaille et les bovins
 Narasine
 "
 "
-"
 
-232
+234
 
 Autres espèces animales
 que les poulets
 d’engraissement
-"
 "
 "
 
@@ -28892,20 +29216,17 @@ d’origine animale
 
 Lait
 Foie
-Autres denrées alimentaires
-d’origine animale
 
 1
 50
-5
 
 2
 
 817.022.13
 
-Résidus de substances pharmacologiquement actives et d’additifs pour
-l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+Limites maximales applicables aux résidus de substances
+pharmacologiquement actives et additifs pour l’alimentation animale
+dans les denrées alimentaires d’origine animale. O du DFI
 
 1
 
@@ -28915,75 +29236,9 @@ Principe actif
 
 Espèce animale
 
+"
 Salinomycine
 sodium
-
-Œufs
-Autres espèces animales
-que les poulets
-d’engraissement et les lapins
-d’engraissement
-"
-Foie
-"
-Autres denrées alimentaires
-d’origine animale
-Autres espèces animales
-Foie
-que les poulets
-d’engraissement, les dindes,
-les bovins (y compris les
-vaches laitières)
-"
-Autres denrées alimentaires
-d’origine animale
-Denrées alimentaires
-Autres espèces animales
-d’origine animale
-que les poulets
-d’engraissement
-Œufs
-Autres espèces animales
-que les poulets
-d’engraissement, les dindes
-"
-Autres denrées alimentaires
-d’origine animale
-Autres espèces animales
-Œufs
-que les poulets
-d’engraissement, les dindes,
-les lapins d’engraissement
-et les lapins d’élevage
-"
-Foie
-"
-Reins
-"
-Peau
-"
-Graisse
-"
-Autres denrées alimentaires
-d’origine animale
-Autres espèces animales
-Denrées alimentaires
-que les poulets
-d’origine animale
-d’engraissement, les bovins
-et les ovins, à l’exception
-du bétail laitier
-Autres espèces animales
-Œufs
-que les poulets
-d’engraissement, les dindes
-et les bovins (à l’exception
-des vaches laitières)
-"
-Foie
-"
-Reins
-
 "
 "
 Monensin sodique
@@ -29003,16 +29258,82 @@ Décoquinat
 
 Halofuginone
 
-"
+3
+
 "
 
-3
 Denrées alimentaires
+
+Autres denrées alimentaires
+d’origine animale
+Œufs
+
+Autres espèces animales
+que les poulets
+d’engraissement et les lapins
+d’engraissement
+"
+Foie
+"
+Autres denrées alimentaires
+d’origine animale
+Foie
+Autres espèces animales
+que les poulets
+d’engraissement, les dindes,
+les bovins (y compris les
+vaches laitières)
+"
+Autres denrées alimentaires
+d’origine animale
+Denrées alimentaires
+Autres espèces animales
+d’origine animale
+que les poulets
+d’engraissement
+Œufs
+Autres espèces animales
+que les poulets
+d’engraissement, les dindes
+"
+Autres denrées alimentaires
+d’origine animale
+Œufs
+Autres espèces animales
+que les poulets
+d’engraissement, les dindes,
+les lapins d’engraissement
+et les lapins d’élevage
+"
+Foie
+"
+Reins
+"
+Peau
+"
+Graisse
+"
+Autres denrées alimentaires
+d’origine animale
+Denrées alimentaires
+Autres espèces animales
+d’origine animale
+que les poulets
+d’engraissement, les bovins
+et les ovins, à l’exception
+du bétail laitier
+Autres espèces animales
+Œufs
+que les poulets
+d’engraissement, les dindes
+et les bovins (à l’exception
+des vaches laitières)
 
 Limite maximale
 de résidus en
 µg/kg
 
+5
 3
 
 5
@@ -29034,10 +29355,7 @@ de résidus en
 
 6
 
-30
-30
-
-233
+235
 
 817.022.13
 
@@ -29053,17 +29371,25 @@ Espèce animale
 
 "
 "
+"
+"
 
 3
 Denrées alimentaires
 
 "
 "
+"
+"
 
+Foie
+30
+Reins
+30
 Lait
 1
-3
 Autres denrées alimentaires
+3
 d’origine animale
 Œufs
 300
@@ -29150,17 +29476,17 @@ fixée
 "
 "
 
-234
+236
 
 "
 
-Résidus de substances pharmacologiquement actives et d’additifs pour
-l’alimentation animale dans les denrées alimentaires d’origine animale.
-O du DFI
+817.022.13
+
+Limites maximales applicables aux résidus de substances
+pharmacologiquement actives et additifs pour l’alimentation animale
+dans les denrées alimentaires d’origine animale. O du DFI
 
 5
-
-817.022.13
 
 Liste des valeurs de référence
 
@@ -29204,10 +29530,10 @@ vert leucomalachite
 1 μg/kg pour les différents
 métabolites du nitrofurane
 
-235
+237
 
 817.022.13
 
-236
+238
 
 Denrées alimentaires et objets usuels
