@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/52502/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/52506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 542a
 Studien- und Prüfungsordnung
 für die Bachelor- und Masterstufe der Kulturund Sozialwissenschaftlichen Fakultät
 der Universität Luzern
-vom 29. Juni 2016 (Stand 1. August 2017)
+vom 29. Juni 2016 (Stand 1. Mai 2018)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -491,7 +491,7 @@ Studierenden steht ein Einsichtsrecht in die Prüfungsakten zu.
 
 § 33
 
-Prüfungssprache
+Prüfungssprache, Verlängerung der Prüfungsdauer *
 Wird vor der Prüfung nichts anderes bekannt gegeben, ist die Prüfungssprache
 Deutsch.
 1
@@ -500,6 +500,11 @@ Deutsch.
 
 Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen.
 Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
+3
+
+Auf Antrag kann der Prüfungsausschuss beim Vorliegen triftiger Gründe, insbesondere
+wegen einer anderen Maturitätssprache als Deutsch, die Dauer von Vorlesungsprüfungen
+und schriftlichen Abschlussprüfungen verlängern. Die Einzelheiten regelt ein Merkblatt. *
 
 § 34
 
@@ -532,6 +537,10 @@ endgültige Ausschluss aus der betreffenden Studienrichtung bzw. dem betreffende
 
 Weitere Gründe für einen Studienausschluss sind in den §§ 38 und 42 geregelt.
 
+10
+
+Nr. 542a
+
 § 36
 
 Unkorrektheiten bei Prüfungen
@@ -544,14 +553,9 @@ c.
 mit anderen Personen Informationen auszutauschen,
 d.
 die Ruhe im Raum zu stören.
-1
-
-10
 2
-
-Nr. 542a
-
 Unkorrektheiten haben das Nichtbestehen der Prüfung zur Folge.
+1
 
 § 37
 
@@ -593,6 +597,10 @@ c.
 Organisation und Überprüfung der Orientierungsgespräche regeln die einzelnen
 Seminare bzw. Studiengangleitungen.
 
+Nr. 542a
+
+11
+
 7 Bachelor- und Masterprüfungsverfahren
 § 40
 
@@ -600,10 +608,6 @@ Bachelorverfahren
 Funktion: Das Bachelorverfahren bildet den Abschluss des Bachelorstudiums. Es gibt
 Auskunft darüber, ob alle für den Bachelorabschluss notwendigen inhaltlichen Kenntnisse, methodischen Fähigkeiten sowie generischen Kompetenzen erworben worden sind.
 1
-
-Nr. 542a
-
-11
 
 2
 
@@ -647,6 +651,10 @@ die schriftliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist.
 Das Nichtbestehen des Abschlussverfahrens hat zur Folge, dass die Kandidatin oder
 der Kandidat in der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig abgewiesen wird.
 
+12
+
+Nr. 542a
+
 § 43
 
 Prüferinnen und Prüfer
@@ -658,11 +666,6 @@ durch Dozentinnen und Dozenten der Fakultät mit Habilitation oder äquivalentem
 
 Andere Dozentinnen und Dozenten, die mindestens promoviert sind, können auf begründeten Antrag generell durch die Fakultätsversammlung oder im Einzelfall durch den
 Prüfungsausschuss zur Abnahme von Masterprüfungen ermächtigt werden.
-
-12
-
-Nr. 542a
-
 3
 
 Die Prüferinnen und Prüfer setzen die Prüfungsnoten fest. Bei mündlichen Prüfungen
@@ -708,53 +711,54 @@ Bachelorabschluss:
 a.
 Bei den Fächerstudiengängen und integrierten Studiengängen Kulturwissenschaften, Gesellschafts- und Kommunikationswissenschaften sowie Philosophy, Politics and Economics errechnet sich die Gesamtnote wie folgt:
 1.
-sechs benotete Seminararbeiten, jeweils einfach gewichtet: 6⁄20
-2.
-Bachelorarbeit, zehnfach gewichtet: 10⁄20
-3.
-mündliche Bachelorprüfung, zweifach gewichtet: 2⁄20
-4. * schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet:
-2⁄20
-b.
-Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss
-die Zusammensetzung der Gesamtnote fest.
+sechs benotete Seminararbeiten, jeweils einfach gewichtet: 6/20
 1
 
 Nr. 542a
-2
+2.
+3.
+4. *
 
 13
 
+Bachelorarbeit, zehnfach gewichtet: 10/20
+mündliche Bachelorprüfung, zweifach gewichtet: 2/20
+schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet:
+2/20
+b.
+Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss
+die Zusammensetzung der Gesamtnote fest.
+2
 Masterabschluss:
 a.
 Bei den Fächerstudiengängen errechnet sich die Gesamtnote wie folgt:
 1.
-zwei benotete Masterseminararbeiten im Major, jeweils zweifach gewichtet: 4⁄21
+zwei benotete Masterseminararbeiten im Major, jeweils zweifach gewichtet: 4/21
 2.
-eine benotete Masterseminararbeit im Minor, einfach gewichtet: 1⁄21
+eine benotete Masterseminararbeit im Minor, einfach gewichtet: 1/21
 3.
-Masterarbeit, zehnfach gewichtet: 10⁄21
+Masterarbeit, zehnfach gewichtet: 10/21
 4.
-mündliche Masterprüfung im Major, vierfach gewichtet: 4⁄21
+mündliche Masterprüfung im Major, vierfach gewichtet: 4/21
 5.
-schriftliche Masterprüfung im Minor, zweifach gewichtet: 2⁄21
+schriftliche Masterprüfung im Minor, zweifach gewichtet: 2/21
 b. * Beim integrierten Studiengang Gesellschafts- und Kommunikationswissenschaften errechnet sich die Gesamtnote wie folgt:
 1.
-zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4⁄20
+zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
 2.
-eine benotete Forschungsarbeit, zweifach gewichtet: 2⁄20
+eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
 3.
-Masterarbeit, zehnfach gewichtet: 10⁄20
+Masterarbeit, zehnfach gewichtet: 10/20
 4.
-mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+mündliche Masterprüfung, vierfach gewichtet: 4/20
 bbis. * Beim integrierten Studiengang Weltgesellschaft und Weltpolitik errechnet sich die
 Gesamtnote wie folgt, je nach Schwerpunktfächern und den Angaben auf dem Anmeldeformular zum Masterabschlussverfahren:
 1.
 Beide Schwerpunktfächer sind Fächer der KSF:
 1.1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
-1.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2⁄20
-1.3. Masterarbeit, zehnfach gewichtet: 10⁄20
-1.4. mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+1.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
+1.3. Masterarbeit, zehnfach gewichtet: 10/20
+1.4. mündliche Masterprüfung, vierfach gewichtet: 4/20
 2.
 Masterarbeit im Schwerpunktfach Rechtswissenschaft:
 2.1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
@@ -770,30 +774,29 @@ Masterprüfung im Schwerpunktfach Rechtswissenschaft:
 3.4. an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
 c.
 Beim integrierten Studiengang Kulturwissenschaften errechnet sich die Gesamtnote wie folgt:
-1. * drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6⁄20
-2.
-Masterarbeit, zehnfach gewichtet: 10⁄20
-3.
-mündliche Masterprüfung, vierfach gewichtet: 4⁄20
-d.
-Beim fachspezifischen Studiengang Soziologie errechnet sich die Gesamtnote wie
-folgt:
-1.
-eine benotete Masterseminararbeit aus dem Modul Methoden oder Theorien, zweifach gewichtet: 2⁄20
+1. * drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6/20
 
 14
 
 Nr. 542a
-2. *
 
-zwei benotete Forschungsarbeiten aus dem Modul Forschungspraxis, jeweils einfach gewichtet: 2⁄20
+2.
+Masterarbeit, zehnfach gewichtet: 10/20
+3.
+mündliche Masterprüfung, vierfach gewichtet: 4/20
+d.
+Beim fachspezifischen Studiengang Soziologie errechnet sich die Gesamtnote wie
+folgt:
+1.
+eine benotete Masterseminararbeit aus dem Modul Methoden oder Theorien, zweifach gewichtet: 2/20
+2. * zwei benotete Forschungsarbeiten aus dem Modul Forschungspraxis, jeweils einfach gewichtet: 2/20
 3.
 eine benotete Masterseminararbeit aus dem sozialwissenschaftlichen
-Schwerpunktmodul, zweifach gewichtet: 2⁄20
+Schwerpunktmodul, zweifach gewichtet: 2/20
 4.
-Masterarbeit, zehnfach gewichtet: 10⁄20
+Masterarbeit, zehnfach gewichtet: 10/20
 5.
-mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+mündliche Masterprüfung, vierfach gewichtet: 4/20
 dbis. * Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich
 die Gesamtnote wie folgt:
 1.
@@ -837,16 +840,18 @@ Studierende anderer Fakultäten und Universitäten erhalten beim erfolgreichen A
 
 Das Abschlusszeugnis enthält die Bezeichnung des Faches und die Gesamtnote und
 wird von der Dekanin oder dem Dekan unterzeichnet.
+
+Nr. 542a
+
+15
+
 3
 
 Mit dem Abschlusszeugnis erhält die Absolventin oder der Absolvent einen Zeugniszusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studiengang sowie
 zu den in den Prüfungen, den Seminarveranstaltungen und den schriftlichen Arbeiten erzielten Einzelbewertungen.
 
-Nr. 542a
-
 § 49
 
-15
 Prädikate
 
 1
@@ -895,11 +900,6 @@ Vor dem 1. Oktober 2006 begonnene Studien werden unter den Bestimmungen der Stud
 weitergeführt und beendet.
 1
 
-2
-
-Vor dem 1. August 2011 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom
-29. April 2009 weitergeführt und beendet.
-
 4
 5
 6
@@ -914,6 +914,10 @@ G 2011 113 (SRL Nr. 542a)
 
 Nr. 542a
 
+2
+
+Vor dem 1. August 2011 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom
+29. April 2009 weitergeführt und beendet.
 3
 
 Vor dem 1. August 2016 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom
@@ -945,6 +949,8 @@ Erlass
 § 30 Abs. 1, c.
 § 30 Abs. 1, d.
 § 30 Abs. 2
+§ 33
+§ 33 Abs. 3
 § 34 Abs. 2
 § 40 Abs. 2
 § 41 Abs. 2
@@ -971,6 +977,8 @@ Beschlussdatum
 28.06.2017
 28.06.2017
 28.06.2017
+25.04.2018
+25.04.2018
 28.06.2017
 28.06.2017
 28.06.2017
@@ -997,6 +1005,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.05.2018
+01.05.2018
 01.08.2017
 01.08.2017
 01.08.2017
@@ -1023,6 +1033,8 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1049,6 +1061,8 @@ G 2017-077
 G 2017-077
 G 2017-077
 G 2017-077
+G 2018-031
+G 2018-031
 G 2017-077
 G 2017-077
 G 2017-077
@@ -1097,6 +1111,8 @@ Beschlussdatum
 28.06.2017
 28.06.2017
 28.06.2017
+25.04.2018
+25.04.2018
 
 Inkrafttreten
 01.08.2016
@@ -1123,6 +1139,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.05.2018
+01.05.2018
 
 Element
 Erlass
@@ -1149,6 +1167,8 @@ Erlass
 § 49 Abs. 1, e.
 § 53 Abs. 4
 § 53 Abs. 5
+§ 33
+§ 33 Abs. 3
 
 Änderung
 Erstfassung
@@ -1174,6 +1194,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
 eingefügt
 
 Fundstelle G
@@ -1201,3 +1223,5 @@ G 2017-077
 G 2017-077
 G 2017-077
 G 2017-077
+G 2018-031
+G 2018-031
