@@ -3,571 +3,394 @@ jurisdiction: "VD"
 number: "810.81.1"
 title: "RÈGLEMENT sur les urgences préhospitalières et le transport des patients"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/116856/fr"
+version: "2018-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/810.81.1?id=6cbec531-60c9-44ab-86fd-7cbfbff22104"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21286"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 26.01.2011, entrée en vigueur le 01.01.2011 - Etat au 01.01.2011 (en vigueur)
-
 RÈGLEMENT
+
 sur les urgences préhospitalières et le transport des patients
-(RUPH)
 
-810.81.1
+(RUPH )
 
-du 26 janvier 2011
+du 9 mai 2018
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 29 mai 1985 sur la santé publique (LSP) A, en particulier les articles 13e et suivants, 129, 183 et 191b
+vu la loi du 29 mai 1985 sur la santé publique (LSP), en particulier les articles 13e et suivants, 72a, 129, 180, alinéa 3, 183 et 191b
+
 vu le préavis du Département de la santé et de l'action sociale
+
 arrête
 
-Chapitre I
-
-Dispositions générales
-
-Art. 1
-But
-1
-Le présent règlement fixe les modalités d'organisation, d'exploitation, de financement et de surveillance des services
-assurant la prise en charge des urgences préhospitalières et le transport des patients.
-Art. 2
-Champ d'application
-1
-Le présent règlement s'applique aux interventions primaires et secondaires, urgentes ou programmées.
-2
-Il s'applique à l'ensemble des services assurant les urgences préhospitalières et le transport de patients, soit :
-a. au dispositif cantonal, défini au chapitre IV ;
-b. aux entreprises d'ambulances ;
-c. aux hélicoptères au sens des articles 9 et 10.
-3
-Il ne s'applique pas :
-a. aux entreprises ou organisations dont l'objectif principal est la mise en place de dispositifs sanitaires lors de
-manifestations publiques ou privées, sous réserve de l'article 12, alinéa 5 du présent règlement ;
-b. aux transports non urgents de personnes à mobilité réduite effectués par des entreprises autres que celles
-mentionnées à l'alinéa 2.
-
-Chapitre II
-
-Définitions
-
-Art. 3
-Types d'interventions
-1
-Les interventions sont de deux types :
-a. intervention primaire : prise en charge préhospitalière d'un patient sur le lieu même de l'événement avec, cas
-échéant, son transport vers un lieu approprié de soins.
-b. intervention secondaire : transfert d'un patient d'un établissement de soins à un autre.
-Art. 4
-Interventions primaires
-1
-On distingue trois niveaux de priorité pour les interventions primaires, déterminés lors de l'appel :
-a. P1 : départ immédiat, avec signaux prioritaires, pour des cas d'urgences avec probabilité d'atteinte des fonctions
-vitales.
-b. P2 : départ immédiat, pour des cas d'urgences sans probabilité d'une atteinte des fonctions vitales.
-c. P3 : départ autorisant un délai ou programmé.
-2
-Les demandes d'interventions primaires doivent être traitées conformément à l'article 6 ci-après.
-Art. 5
-Interventions secondaires
-1
-On distingue trois niveaux de gravité pour les interventions secondaires :
-a. S1 : transfert, médicalisé ou non, d'un patient avec atteinte des fonctions vitales (avec ou sans signaux prioritaires).
-b. S2 : transfert d'un patient, sans atteinte des fonctions vitales et dont le départ ne pourrait pas être différé.
-c. S3 : transfert programmé d'un patient, sans atteinte des fonctions vitales.
-2
-Les demandes d'interventions secondaires peuvent être formulées directement aux entreprises privées autorisées par le
-Service de la santé publique (ci-après : SSP). Les délais d'intervention sont fixés d'entente entre le demandeur et le
-prestataire.
-
-810.81.1
-
-R. urgences préhospitalières
-
-Art. 6
-Centrale de régulation et d'engagement 144
-1
-Dans tous les cas, l'ensemble des services autorisés à exploiter informent la centrale d'alarme urgences
-santé 144 (ci-après : Centrale 144) de leur disponibilité en communiquant la composition du ou des équipages disponibles.
-2
-Toute intervention primaire demandée, soit par appel direct, soit par un autre canal, est traitée par la Centrale 144 qui
-détermine le niveau de priorité et engage les moyens appropriés. L'article 9, alinéa 2 est réservé.
-3
-Les modalités d'engagement et de régulation sont fixées par le SSP, sur préavis de la Commission pour les mesures
-sanitaires d'urgence préhospitalières (ci-après : CMSU).
-Art. 7
-Catégorie d'ambulances
-1
-Les ambulances sont classées en catégories, définies par le SSP sur préavis de la CMSU en fonction du type d'intervention
-et du niveau de priorité ou de gravité définis aux articles 3, 4 et 5 du présent règlement.
-Art. 8
-Service mobile d'urgence et de réanimation (SMUR)
-1
-Un service mobile d'urgence et de réanimation (ci-après : SMUR) est un moyen de renforcement médical intégré au
-dispositif cantonal au sens des articles 31 et suivants du présent règlement.
-2
-L'activité des SMUR ainsi que le descriptif de leurs véhicules prioritaires sont fixés par le SSP sur préavis de la CMSU.
-3
-Seule la Centrale 144 est habilitée à engager un SMUR ou à annuler sa mission.
-Art. 9
-Hélicoptères médicalisés
-1
-Les hélicoptères médicalisés sont des moyens d'interventions primaires et secondaires.
-2
-Seule la Centrale 144 est habilitée à engager un hélicoptère médicalisé pour une intervention primaire. Des dérogations à
-ce principe peuvent faire l'objet d'une convention passée entre un service d'hélicoptère et le SSP.
-3
-Le SSP, sur préavis de la CMSU, établit des directives précisant les conditions d'octroi des dérogations.
-Art. 10
-Autres hélicoptères
-1
-D'autres hélicoptères, non affectés en permanence aux transports de patients mais pouvant être dotés en personnel et
-matériel les rendant aptes à assurer la mission d'un hélicoptère médicalisé, peuvent servir aux transports de patients.
-2
-Lorsque ces hélicoptères sont affectés aux transports de patients, ils doivent être conformes aux exigences du présent
-règlement.
-
-Chapitre III
-SECTION I
-
-Conditions d'exploitation
-DISPOSITIONS GÉNÉRALES
-
-Art. 11
-Types d'autorisation d'exploiter
-1
-Les autorisations d'exploiter sont de deux types :
-a. autorisation d'exploiter un service effectuant des interventions primaires et secondaires, de tous niveaux (P1, P2, P3,
-S1, S2, S3) ;
-b. autorisation d'exploiter un service se limitant aux interventions secondaires de niveau S3.
-Art. 12
-Critères d'autorisation d'exploiter
-1
-L'exploitation d'un service d'ambulances ou d'hélicoptères assurant la prise en charge des urgences préhospitalières et le
-transport des patients est soumise à l'autorisation du département en charge de la santé et de l'action sociale (ci-après : le
-département). Pour bénéficier de cette autorisation, le requérant doit remplir les conditions fixées par le présent règlement.
-2
-L'autorisation d'exploiter délivrée par le département est personnelle, intransmissible, de durée limitée et renouvelable.
-Elle n'est valable que pour l'entreprise ou organisation désignée dans son état au moment de l'octroi. Toute modification
-ayant une incidence sur l'autorisation nécessite une nouvelle autorisation et doit être annoncée dans un délai de 15 jours au
-SSP.
-3
-Lorsque le requérant n'entend pas diriger lui-même le service d'ambulances ou d'hélicoptères, il désigne un responsable
-d'exploitation. Il en va de même lorsque le requérant est une personne morale.
-4
-Le département peut refuser l'autorisation d'exploiter aux personnes qui n'offrent pas les garanties nécessaires pour la
-tenue d'un service assurant les urgences préhospitalières et le transport des patients.
-5
-Les entreprises ou organisations mettant en place des dispositifs sanitaires lors de manifestations publiques ou privées,
-susceptibles de remplacer ou d'assurer une activité d'un service soumis au présent règlement, doivent requérir une
-autorisation provisoire de la part du SSP. Les conditions d'octroi sont fixées par le SSP sur préavis de la CMSU.
-Art. 13
-Conditions
-1
-Pour bénéficier d'une autorisation d'exploitation au sens de l'article 11 du présent règlement, les services d'ambulances ou
-d'hélicoptères doivent :
-a. être dirigés par un responsable d'exploitation ;
-b. être placés sous la responsabilité d'un médecin-conseil ;
-
-Ambulances, centrale d'appels d'urgence
-
-810.81.1
-
-c. disposer du personnel qualifié en nombre suffisant pour assurer leur mission et la sécurité des patients ;
-d. disposer de l'équipement et des locaux qui répondent aux exigences d'hygiène, de qualité et de sécurité fixées par le
-SSP sur préavis de la CMSU ;
-e. respecter les règles d'organisation fixées dans le présent règlement.
-Art. 14
-Responsable d'exploitation
-1
-Le responsable de l'exploitation doit remplir les exigences posées à l'article 148 LSP Aet répondre au cahier des charges
-émis par le SSP.
-2
-Il doit également disposer d'une formation professionnelle reconnue par le SSP, compatible avec l'activité et l'importance
-du service.
-3
-Le responsable d'exploitation qui répond aux conditions susmentionnées reçoit une autorisation de diriger un service
-d'ambulances ou d'hélicoptères délivrée par le département, sur préavis de la CMSU.
-4
-Le responsable d'exploitation, en collaboration avec le médecin-conseil, veille au strict respect des directives du SSP et de
-la CMSU.
-Art. 15
-Médecin-conseil
-1
-Tout service bénéficiant d'une autorisation d'exploiter au sens de l'article 11 du présent règlement doit disposer d'un
-médecin-conseil répondant au cahier des charges émis par le SSP.
-2
-Le SSP approuve la désignation du médecin-conseil qui doit faire l'objet d'un préavis de la CMSU.
-3
-Le médecin-conseil, en collaboration avec le responsable d'exploitation, veille au strict respect des directives du SSP et de
-la CMSU.
-
-SECTION II
-
-EQUIPAGES
-
-Art. 16
-Equipage d'ambulance
-1
-Chaque ambulance est desservie au minimum par deux personnes au bénéfice de formations reconnues par le SSP.
-2
-Le SSP fixe, sur préavis de la CMSU, les exigences minimales et les conditions que l'équipage doit remplir, notamment
-en matière de formation, par catégorie d'ambulance.
-Art. 17
-Equipage du SMUR
-1
-Chaque véhicule SMUR est desservi par un équipage comprenant un médecin formé aux urgences préhospitalières et un
-équipier.
-2
-Le SSP fixe, sur préavis de la CMSU, les exigences minimales de formation.
-Art. 18
-Equipage d'hélicoptère
-1
-Chaque hélicoptère est desservi par un équipage minimum de trois personnes, dont un médecin.
-2
-Le SSP fixe, sur préavis de la CMSU, les exigences minimales et les conditions que l'équipage doit remplir, notamment
-en matière de formation.
-Art. 19
-Dérogation en matière d'équipages
-1
-Des dérogations, nominatives et limitées dans le temps, peuvent exceptionnellement être accordées par le SSP sur préavis
-de la CMSU pour le personnel des moyens intégrés dans le dispositif cantonal décrit au chapitre IV.
-Art. 20
-Actes médicaux délégués
-1
-Le SSP, sur préavis de la CMSU, établit une liste des actes médicaux pouvant faire l'objet d'une délégation, qui ne peut
-être accordée qu'aux ambulanciers ayant la formation jugée nécessaire par le SSP.
-2
-Cette délégation est de la compétence et de la responsabilité du médecin-conseil du service assurant la prise en charge des
-urgences préhospitalières.
-3
-L'article 129 LSP Arelatif à l'utilisation des médicaments et à l'exercice des soins de base préhospitaliers et des techniques
-de sauvetage est réservé.
-Art. 21
-Sécurité de l'équipage et du personnel
-1
-La sécurité de l'équipage et du personnel reste en toute circonstance la priorité. La CMSU et les responsables
-d'exploitation veillent à l'existence de procédures en la matière et à leur application.
-
-SECTION III
-
-INFRASTRUCTURES
-
-Art. 22
-Locaux et équipements
-1
-Chaque service doit disposer de locaux distincts permettant l'accueil du personnel, l'entretien et l'intervention immédiate
-des véhicules.
-Art. 23
-Ambulances
-1
-L'aménagement et l'équipement minimum permanents des ambulances, fixés par le SSP, doivent correspondre aux types
-d'interventions pour lesquelles les services auxquels elles appartiennent sont autorisés.
-
-810.81.1
-
-R. urgences préhospitalières
-
-2
-
-Les véhicules doivent être en parfait état de fonctionnement.
-La désinfection des véhicules et des équipements fait l'objet de directives de la CMSU.
-4
-Les ambulances ne peuvent être affectées à d'autres tâches que celles découlant de leur mission sanitaire.
-3
-
-Art. 24
-Immatriculation
-1
-Pour pouvoir être immatriculés, les véhicules doivent obtenir l'autorisation préalable du SSP.
-2
-Les véhicules de remplacement engagés sur une durée inférieure à un mois peuvent être immatriculés sans l'autorisation
-précitée.
-Art. 25
-Hygiène
-1
-Les locaux, les équipements et les véhicules doivent satisfaire aux conditions d'hygiène fixées par le SSP sur préavis de la
-CMSU.
-Art. 26
-Publicité
-1
-Seule la mention "urgences santé 144" figure en grands caractères sur les véhicules du dispositif cantonal. L'identification
-du service intervenant, sans autre numéro de téléphone, est admise.
-2
-Les autres véhicules appartenant à un service soumis au présent règlement et autorisés à effectuer des interventions
-primaires doivent faire figurer la mention "urgences santé 144" et peuvent ajouter leur raison sociale et leur numéro de
-téléphone.
-3
-Les véhicules appartenant à un service soumis au présent règlement et dont l'autorisation d'exploiter se limite aux seules
-interventions S3 peuvent faire figurer leur raison sociale et leur numéro de téléphone, sans la mention "urgences santé 144".
-4
-Toute autre publicité est interdite.
-Art. 27
-Communications radio
-1
-Les moyens d'intervention disposent des fréquences radio admises par l'Office fédéral des communications (OFCOM).
-Art. 28
-Catastrophe
-1
-En cas d'accident majeur ou de catastrophe, tous les moyens d'intervention sanitaires peuvent être requis par la
-Centrale 144.
-
-SECTION IV
-
-ORGANISATION
-
-Art. 29
-Transmission des informations
-1
-Une fiche d'intervention est établie par les services pour chaque intervention, selon les modalités fixées par le SSP sur
-préavis de la CMSU. Ce document est transmis systématiquement au SSP pour enregistrement, analyse et contrôle.
-2
-Les services communiquent sans délai au SSP toute mutation de personnel (arrivée - départ) ainsi que toute autre
-information nécessaire requise.
-3
-Le SSP publie annuellement des statistiques d'activités.
-Art. 30
-Formation permanente
-1
-Le personnel des services, y compris celui de la Centrale 144, est soumis à l'obligation de formation permanente, selon les
-conditions fixées par le SSP sur préavis de la CMSU
-
-Chapitre IV
-
-Dispositif cantonal
-
-Art. 31
-But
-1
-Le dispositif cantonal en matière d'urgences préhospitalières (ci-après : le dispositif cantonal) a pour but d'assurer la
-sécurité, la qualité et la rapidité de la prise en charge des urgences préhospitalières.
-Art. 32
-Compétence et critères
-1
-Le SSP fixe, sur préavis de la CMSU, les moyens et les services intégrés au dispositif cantonal, en tenant compte des
-besoins de la population, des standards d'accessibilité et de qualité de référence, ainsi que des ressources à disposition.
-Art. 33
-Intégration
-1
-Pour être intégré au dispositif cantonal, un service doit répondre aux critères fixés à l'article 32.
-Art. 34
-Moyens
-1
-Le dispositif cantonal comprend :
-a. la Centrale 144 ;
-b. les ambulances et les SMUR nécessaires pour assurer les secours sur l'ensemble du territoire cantonal ;
-c. un hélicoptère médicalisé.
-2
-Là où, pour des raisons géographiques ou topographiques, les délais d'intervention fixés par le SSP ne peuvent être
-respectés, des moyens complémentaires peuvent être désignés par le SSP sur préavis de la CMSU.
-
-Ambulances, centrale d'appels d'urgence
-
-3
-
-810.81.1
-
-Dans les régions périphériques, le SSP peut mettre en place des collaborations intercantonales.
-
-Art. 35
-Modalités de fonctionnement
-1
-Les exigences et les modalités de fonctionnement du dispositif cantonal sont fixées par le SSP sur préavis de la CMSU.
-Elles s'appliquent à tous les moyens appartenant à ce dispositif.
-Art. 36
-Principe de financement
-1
-L'Etat participe au financement des moyens et services intégrés au dispositif cantonal.
-2
-Cette participation est définie sur la base des moyens nécessaires à la réalisation de la mission confiée, des synergies de
-fonctionnement possibles, ainsi que des autres sources de financement (assureurs, patients).
-Art. 37
-Détermination des subventions
-1
-La participation de l'Etat est assurée sous la forme de subventions accordées par le SSP qui peut, à cette fin, édicter des
-directives particulières.
-Art. 38
-Utilisation des subventions
-1
-Les services ou organismes au bénéfice d'une subvention de l'Etat sont responsables de leur gestion et de l'utilisation des
-moyens qui leur sont accordés.
-2
-Ils s'engagent à respecter les normes de référence en matière de politique salariale.
-3
-Les dispositions de la loi du 22 février 2005 sur les subventions (LSub) A, notamment celles relatives à leur révocation
-(art. 29 et suivants LSub), sont applicables.
-Art. 39
-Données statistiques et comptables
-1
-Les services ou organismes au bénéfice de subventions doivent fournir toutes les informations statistiques et comptables
-demandées par le SSP. L'article 27 LSub Aest réservé.
-
-Chapitre V
-
-Inspections, mesures provisionnelles, retrait et sanctions
-
-Art. 40
-Inspections
-1
-Le SSP peut effectuer en tout temps les contrôles nécessaires pour vérifier :
-a. si les dispositions du présent règlement sont observées ;
-b. si, d'une manière générale, l'ensemble des conditions d'organisation, de prise en charge et d'exploitation sont
-satisfaisantes.
-2
-Pour procéder à ces inspections, le SSP a accès à tous les locaux, véhicules et installations des services soumis au présent
-règlement. Ces contrôles ne dégagent pas le détenteur de l'autorisation d'exploiter et/ou de diriger de sa responsabilité. Le
-cas échéant, le SSP peut déléguer cette tâche à des experts désignés par lui-même.
-Art. 41
-Mesures provisionnelles
-1
-En cas d'urgence, le chef du département peut, préalablement à toute mesure d'instruction, décider d'une mesure
-provisionnelle au sens de l'article 191a LSP A.
-2
-Sa décision doit être motivée et communiquée par écrit aux personnes concernées ainsi qu'à la CMSU.
-3
-Une procédure ordinaire est introduite sans délai.
-4
-Au surplus, les dispositions de la loi sur la procédure administrative Bsont applicables.
-Art. 42
-Suspension et retrait des autorisations d'exploiter et de diriger
-1
-L'autorisation d'exploiter ou de diriger peut être retirée ou suspendue, pour une durée déterminée ou indéterminée, ou
-encore assortie de conditions si une ou plusieurs des conditions d'octroi ne sont plus remplies.
-2
-Lorsque le département envisage de prononcer une telle mesure, la partie concernée est informée de l'ouverture de la
-procédure.
-3
-Le département décide après avoir pris l'avis de la CMSU et accordé à l'intéressé un délai pour consulter le dossier et se
-déterminer.
-Art. 43
-Retrait de la qualité de médecin-conseil
-1
-Le département, sur préavis de la CMSU, peut retirer au médecin sa qualité de médecin-conseil, en cas de violation de
-l'article 15 du présent règlement. La procédure prévue à l'article 42 ci-dessus s'applique.
-Art. 44
-Sanctions
-1
-L'inobservation des dispositions du présent règlement peut faire l'objet de sanctions administratives indiquées à
-l'article 191 LSP A.
-2
-La procédure prévue à l'article 42 ci-dessus s'applique.
-3
-Le SSP peut par ailleurs exiger la restitution de tout ou partie des subventions en cas d'infraction au présent règlement ou
-aux directives édictées conformément à l'article 37.
-
-810.81.1
-4
-
-R. urgences préhospitalières
-
-Les articles 184 et ss LSP sont réservés.
-
-Chapitre VI
-
-Dispositions transitoires et finales
-
-Art. 45
-Autorisation d'exploiter et de diriger
-1
-Les autorisations délivrées avant l'entrée en vigueur du présent règlement restent valables pour les services autorisés à
-effectuer des interventions au sens de l'article 11, lettre a.
-2
-Les services dont l'autorisation d'exploiter est limitée disposent d'un délai au 1er janvier 2015 pour s'adapter aux
-exigences de l'article 11 du nouveau règlement.
-Art. 46
-Abrogation
-1
-Le règlement du 26 avril 2006 sur les urgences préhospitalières et le transport des patients est abrogé.
-Art. 47
-Exécution et entrée en vigueur
-1
-Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
-janvier 2011.
-
-Tableau des modifications ( RUPH )
-
-810.81.1
-
-en vigueur
-Etat au 01.01.2011
-
-Règlement sur les urgences préhospitalières et le transport des
-patients (RUPH)
-du 26.01.2011
-
-(RA/FAO 04.02.2011)
-
-ev le 01.01.2011
-
-(RA/FAO 04.02.2011)
-
-Tableau des commentaires (RUPH)
-
-810.81.1
-lien vers acte en vigueur
-
-Règlement sur les urgences préhospitalières et le transport des
-patients (RUPH)
-du 26.01.2011
-
-Préambule
-Comm. A :
-
-Art. 14
-
-lien vers article
-
-Comm. A :
-
-Art. 20
-
-Art. 44
-
-Loi du 22.02.2005 sur les subventions (RSV 610.15)
-
-lien vers article
-
-Comm. A :
-
-Art. 41
-
-Loi du 29.05.1985 sur la santé publique (RSV 800.01)
-
-lien vers article
-
-Comm. A :
-
-Art. 39
-
-Loi du 29.05.1985 sur la santé publique (RSV 800.01)
-
-lien vers article
-
-Comm. A :
-
-Art. 38
-
-Loi du 29.05.1985 sur la santé publique (RSV 800.01)
-
-Loi du 22.02.2005 sur les subventions (RSV 610.15)
-
-lien vers article
-
-Comm. A :
-
-Loi du 29.05.1985 sur la santé publique (RSV 800.01)
-
-Comm. B :
-
-Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-lien vers article
-
-Comm. A :
-
-Loi du 29.05.1985 sur la santé publique (RSV 800.01)
-
-en vigueur
+# Chapitre I Dispositions générales
+
+###### Art. 1 But
+
+<sup>1</sup> Le présent règlement fixe les modalités d'organisation, d'exploitation, de financement et de surveillance des services assurant la prise en charge des urgences préhospitalières et le transport des patients.
+
+###### Art. 2 Champ d'application
+
+<sup>1</sup> Le présent règlement s'applique aux interventions primaires et secondaires, urgentes ou programmées.
+
+<sup>2</sup> Il s'applique à l'ensemble des services assurant les urgences préhospitalières et le transport des patients, soit :
+
+- a. au dispositif cantonal, défini au chapitre IV ;
+- b. aux services d'ambulances ;
+- c. aux hélicoptères au sens des articles 9 et 10.
+
+# Chapitre II Définitions
+
+###### Art. 3 Types d'interventions
+
+<sup>1</sup> Les interventions sont de deux types :
+
+- a. intervention primaire : prise en charge préhospitalière d'un patient sur le lieu même de l'événement avec, cas échéant, son transport vers un lieu approprié de soins ;
+- b. intervention secondaire : transfert d'un patient d'un établissement de soins à un autre.
+
+###### Art. 4 Interventions primaires
+
+<sup>1</sup> On distingue trois niveaux de priorité pour les interventions primaires déterminés lors de l'appel :
+
+- a. P1 : départ immédiat, avec signaux prioritaires, pour des cas d'urgences avec probabilité d'atteinte des fonctions vitales ;
+- b. P2 : départ immédiat, pour des cas d'urgences sans probabilité d'une atteinte des fonctions vitales ;
+- c. P3 : départ autorisant un délai ou programmé.
+
+<sup>2</sup> Les demandes d'interventions primaires doivent être traitées conformément à l'article 6.
+
+###### Art. 5 Interventions secondaires
+
+<sup>1</sup> On distingue trois niveaux de gravité pour les interventions secondaires :
+
+- a. S1 : transfert, médicalisé ou non, d'un patient avec atteinte des fonctions vitales (avec ou sans signaux prioritaires) ;
+- b. S2 : transfert d'un patient, sans atteinte des fonctions vitales et dont le départ ne pourrait pas être différé ;
+- c. S3 : transfert programmé d'un patient, sans atteinte des fonctions vitales.
+
+<sup>2</sup> Le service en charge de la santé publique (ci-après : SSP) peut définir des sous-catégories pour chacun des niveaux de gravité. Cas échéant, il établit des directives d'application.
+
+<sup>3</sup> Les demandes d'interventions secondaires peuvent être formulées directement aux entreprises autorisées par le SSP. Les délais d'intervention sont fixés d'entente entre le demandeur et le prestataire. L'article 15, alinéa 2 est réservé.
+
+###### Art. 6 Centrale d'appels sanitaires urgents
+
+<sup>1</sup> La Centrale d'appels sanitaires urgents (ci-après : CASU) se dote d'un système de management de la qualité reconnu par le SSP et attesté périodiquement par un organisme de certification accrédité.
+
+<sup>2</sup> Les services autorisés à exploiter au sens de l'article 2, alinéa 2 et régulés par la CASU l'informent à l'avance des moyens et des types d'interventions pour lesquels ils sont disponibles.
+
+<sup>3</sup> Toute intervention primaire demandée, soit par appel direct, soit par un autre canal, est traitée par la CASU qui détermine le niveau de priorité et engage les moyens appropriés. L'article 9, alinéa 2 est réservé.
+
+<sup>4</sup> Les modalités d'engagement et de régulation sont fixées par le SSP.
+
+###### Art. 7 Catégories d'ambulances
+
+<sup>1</sup> Les ambulances sont classées en catégories, définies par le SSP en fonction du type d'intervention et du niveau de priorité ou de gravité définis aux articles 3, 4 et 5.
+
+###### Art. 8 Service mobile d'urgence et de réanimation
+
+<sup>1</sup> Un service mobile d'urgence et de réanimation (ci-après : SMUR) est un moyen de renforcement médical intégré au dispositif cantonal au sens du chapitre IV.
+
+<sup>2</sup> L'activité des SMUR ainsi que le descriptif de leurs véhicules prioritaires sont fixés par le SSP.
+
+<sup>3</sup> Seule la CASU est habilitée à engager un SMUR ou à annuler sa mission.
+
+###### Art. 9 Hélicoptères médicalisés
+
+<sup>1</sup> Les hélicoptères médicalisés sont des moyens d'interventions primaires et secondaires.
+
+<sup>2</sup> Seule la CASU est habilitée à engager un hélicoptère médicalisé pour une intervention primaire. Des dérogations à ce principe peuvent faire l'objet d'une convention passée entre un service d'hélicoptères et le SSP.
+
+<sup>3</sup> Le SSP établit des directives précisant les conditions d'octroi des dérogations.
+
+###### Art. 10 Autres hélicoptères
+
+<sup>1</sup> D'autres hélicoptères, non affectés en permanence aux transports des patients mais pouvant être dotés en personnel et matériel les rendant aptes à assurer la mission d'un hélicoptère médicalisé, peuvent servir aux transports des patients.
+
+<sup>2</sup> Lorsque ces hélicoptères sont affectés aux transports des patients, ils doivent être conformes aux exigences du présent règlement et respecter les modalités d'engagement définies à l'article 9.
+
+###### Art. 11 Renforcement médical urgent
+
+<sup>1</sup> Le renforcement médical urgent (ci-après : REMU) est assuré par des médecins désignés par le SSP. Il est intégré au dispositif cantonal au sens du chapitre IV.
+
+<sup>2</sup> L'activité du REMU est fixée par le SSP.
+
+<sup>3</sup> Seule la CASU est habilitée à engager un REMU ou à annuler sa mission.
+
+###### Art. 12 Premiers répondants
+
+<sup>1</sup> Les premiers répondants (ci-après : PR) sont des intervenants sanitaires, professionnels ou non. Leur engagement peut être effectué lorsque le délai de réponse d'une ambulance tel que recommandé par l'Interassociation de sauvetage ne peut être garanti ou lorsque leur intervention est susceptible de sauver des vies.
+
+<sup>2</sup> Les PR sont intégrés au dispositif cantonal au sens du chapitre IV du présent règlement.
+
+<sup>3</sup> L'activité et le niveau de formation des PR sont fixés par le SSP.
+
+<sup>4</sup> Seule la CASU est habilitée à engager un PR ou à annuler sa mission.
+
+# Chapitre III Conditions d'exploitation
+
+## Section I Dispositions générales
+
+###### Art. 13 Types d'autorisation d'exploiter
+
+<sup>1</sup> Les autorisations d'exploiter sont de quatre types :
+
+- a. autorisation d'exploiter un service effectuant des interventions P1/P2 ;
+- b. autorisation d'exploiter un service effectuant des interventions P3 ;
+- c. autorisation d'exploiter un service effectuant des interventions S1/S2 ;
+- d. autorisation d'exploiter un service effectuant des interventions S3.
+
+<sup>2</sup> Ces autorisations peuvent être cumulées.
+
+<sup>3</sup> Les services d'ambulances au bénéfice d'une autorisation d'exploiter de type P3 ou S3 peuvent être autorisées à effectuer le transport de personnes à mobilité réduite si elles disposent d'un véhicule spécifique. Le SSP peut fixer des conditions notamment en matière de formation du conducteur ainsi qu'en matière de matériel.
+
+###### Art. 14 Critères d'autorisation d'exploiter
+
+<sup>1</sup> L'exploitation d'un service d'ambulances ou d'hélicoptères assurant la prise en charge des urgences préhospitalières et le transport des patients est soumise à l'autorisation du département en charge de la santé (ci-après : le département). Pour bénéficier de cette autorisation, le requérant doit remplir les conditions fixées par le présent règlement.
+
+<sup>2</sup> L'autorisation d'exploiter délivrée par le département est personnelle, intransmissible, de durée limitée et renouvelable. Elle n'est valable que pour l'entreprise ou organisation désignée dans son état au moment de l'octroi. Toute modification ayant une incidence sur l'autorisation nécessite une nouvelle autorisation et doit être annoncée dans un délai de 15 jours au SSP.
+
+<sup>3</sup> Lorsque le requérant n'entend pas diriger lui-même le service d'ambulances ou d'hélicoptères, il désigne un responsable de l'exploitation. Il en va de même lorsque le requérant est une personne morale.
+
+<sup>4</sup> Le département peut refuser l'autorisation d'exploiter aux personnes qui n'offrent pas les garanties nécessaires pour la tenue d'un service assurant les urgences préhospitalières et le transport des patients.
+
+<sup>5</sup> Les services d'ambulances intégrés dans un dispositif médico-sanitaire de manifestation au sens de l'article 180, alinéa 3 LSP ne bénéficiant pas d'une autorisation P1/P2 au sens du présent règlement doivent requérir de la part du SSP une autorisation limitée à la durée de la manifestation. Les conditions d'octroi sont fixées par le SSP.
+
+###### Art. 15 Conditions
+
+<sup>1</sup> Pour bénéficier d'une autorisation d'exploiter au sens de l'article 13, alinéa 1, lettres a à d, les services d'ambulances ou d'hélicoptères doivent :
+
+- a. être dirigés par le responsable de l'exploitation ;
+- b. être placés sous la responsabilité médicale d'un médecin-conseil ;
+- c. disposer de personnel qualifié en nombre suffisant pour assurer leur mission et la sécurité des patients ;
+- d. disposer de l'équipement et des locaux qui répondent aux exigences d'hygiène, de qualité et de sécurité fixées par le SSP ;
+- e. pour les services d'ambulances autorisés à effectuer des interventions P1/P2, se doter d'un sytème de management de la qualité reconnu par le SSP et attesté périodiquement par un organisme de certification accrédité ;
+- f. respecter les règles d'organisation fixées dans le présent règlement.
+
+<sup>2</sup> Toute ambulance autorisée à effectuer des interventions P1/P2 s'engage, lorsqu'elle souhaite effectuer de telles interventions, à se mettre à disposition exclusive de la CASU durant une ou plusieurs périodes ininterrompues de 6 heures minimum. Sauf ordre contraire de la CASU, l'ambulance rejoint sans délai sa base de stationnement après chaque intervention.
+
+<sup>3</sup> Le SSP peut préciser les conditions d'application de cet article.
+
+###### Art. 16 Responsable de l'exploitation
+
+<sup>1</sup> Le responsable de l'exploitation doit remplir les exigences posées à l'article 148 LSP et répondre aux conditions de la directive émise par le SSP en la matière.
+
+<sup>2</sup> Il doit également disposer d'une formation professionnelle reconnue par le SSP, compatible avec l'activité et l'importance du service.
+
+<sup>3</sup> Le responsable de l'exploitation qui répond aux conditions susmentionnées reçoit une autorisation de diriger un service d'ambulances ou d'hélicoptères délivrée par le département.
+
+<sup>4</sup> Le responsable de l'exploitation, en collaboration avec le médecin-conseil, veille au strict respect du présent règlement et des directives du SSP.
+
+###### Art. 17 Médecin-conseil
+
+<sup>1</sup> Tout service bénéficiant d'une autorisation d'exploiter au sens de l'article 13 ainsi que les SMUR doivent disposer d'un médecin-conseil répondant aux conditions de la directive émise par le SSP en la matière.
+
+<sup>2</sup> Le SSP ratifie la désignation du médecin-conseil.
+
+<sup>3</sup> Le médecin-conseil, en collaboration avec le responsable de l'exploitation, veille au strict respect du présent règlement et des directives du SSP.
+
+## Section II Equipages
+
+###### Art. 18 Equipage d'ambulance
+
+<sup>1</sup> Le SSP fixe les exigences minimales et les conditions que l'équipage doit remplir, notamment en matière de formation, par type d'intervention et niveau de priorité.
+
+###### Art. 19 Equipage du SMUR
+
+<sup>1</sup> Le SSP fixe les exigences minimales et les conditions que l'équipage doit remplir, notamment en matière de formation.
+
+###### Art. 20 Equipage d'hélicoptère
+
+<sup>1</sup> Le SSP fixe les exigences minimales et les conditions que l'équipage doit remplir, notamment en matière de formation.
+
+###### Art. 21 Dérogations en matière d'équipages
+
+<sup>1</sup> Des dérogations, nominatives et limitées dans le temps, peuvent exceptionnellement être accordées par le SSP au personnel des moyens intégrés dans le dispositif cantonal au sens du chapitre IV.
+
+###### Art. 22 Actes médicaux délégués
+
+<sup>1</sup> Des algorithmes d'intervention standardisés sont établis par le SSP, seul habilité à les modifier. Ces algorithmes précisent notamment les actes médicaux pouvant faire l'objet d'une délégation par le médecin-conseil du service d'ambulances.
+
+<sup>2</sup> En dehors de ces algorithmes, tout médecin autorisé à pratiquer dans le canton de Vaud peut, ponctuellement et dans une situation justifiée et en lien avec l'intervention, déléguer des actes aux ambulanciers avec lesquels il collabore. Le médecin s'assure que les ambulanciers concernés sont compétents pour effectuer les actes délégués.
+
+<sup>3</sup> Les délégations mentionnées aux alinéas précédents se font sous la responsabilité des médecins délégant les actes.
+
+<sup>4</sup> L'article 129 LSP relatif à l'utilisation des médicaments et aux techniques de sauvetage et aux soins préhospitaliers est réservé.
+
+###### Art. 23 Sécurité de l'équipage et du personnel
+
+<sup>1</sup> La sécurité de l'équipage et du personnel reste en toute circonstance la priorité. Elle relève de la compétence du titulaire de l'autorisation d'exploiter qui veille à l'application et au respect des procédures établies en la matière.
+
+<sup>2</sup> Le SSP peut établir des directives d'application.
+
+## Section III Infrastructures
+
+###### Art. 24 Locaux et équipements
+
+<sup>1</sup> Chaque service doit disposer de locaux distincts permettant l'accueil du personnel, l'entretien et l'intervention immédiate des véhicules.
+
+###### Art. 25 Ambulances
+
+<sup>1</sup> L'aménagement et l'équipement minimum permanents des ambulances, fixés par le SSP, doivent correspondre aux types d'interventions pour lesquelles les services auxquels elles appartiennent sont autorisés.
+
+<sup>2</sup> Les véhicules doivent être en parfait état de fonctionnement.
+
+<sup>3</sup> Les ambulances ne peuvent être affectées à d'autres tâches que celles découlant de leur mission sanitaire.
+
+###### Art. 26 Immatriculation
+
+<sup>1</sup> Pour pouvoir être immatriculés, les véhicules doivent obtenir l'autorisation préalable du SSP.
+
+<sup>2</sup> Les véhicules de remplacement engagés pour une durée inférieure à trois mois peuvent être immatriculés sans l'autorisation précitée.
+
+###### Art. 27 Hygiène
+
+<sup>1</sup> Les locaux, les équipements, les véhicules et les tenues du personnel doivent satisfaire aux conditions d'hygiène correspondant aux standards des établissements sanitaires.
+
+###### Art. 28 Marquage
+
+<sup>1</sup> Seuls les véhicules des services intégrés dans le dispositif cantonal au sens du chapitre IV et équipés en permanence de signaux avertisseurs spéciaux sont autorisés à afficher, sur le véhicule, le logo officiel du dispositif cantonal des urgences préhospitalières.
+
+<sup>2</sup> Le SSP émet des directives d'application.
+
+<sup>3</sup> Pour le surplus, les dispositions en matière de publicité prévues à l'article 82 LSP s'appliquent.
+
+###### Art. 29 Moyens de communications
+
+<sup>1</sup> Les moyens d'intervention disposent de systèmes de communications admis par le SSP.
+
+###### Art. 30 Catastrophe
+
+<sup>1</sup> En cas d'accident majeur ou de catastrophe, tous les moyens d'intervention sanitaires au sens de l'article 2, alinéa 2 peuvent être requis par la CASU.
+
+## Section IV Organisation
+
+###### Art. 31 Transmission des informations
+
+<sup>1</sup> Les services au sens de l'article 2, alinéa 2 communiquent sans délai au SSP toute information pouvant entraîner une modification de l'autorisation d'exploiter.
+
+###### Art. 32 Rapport d'intervention
+
+<sup>1</sup> Un rapport d'intervention est établi par les services puis transmis au SSP pour chaque patient ou intervention selon les modalités fixées par le SSP.
+
+<sup>2</sup> Le patient a le droit de se faire remettre gratuitement une copie du document. L'article 24, alinéa 3 LSP s'applique par analogie.
+
+<sup>3</sup> Le rapport d'intervention doit être conservé au moins pendant dix ans. L'article 87, alinéa 5 LSP s'applique par analogie.
+
+###### Art. 33 Formation continue
+
+<sup>1</sup> Tous les intervenants, y compris les régulateurs sanitaires de la CASU, sont soumis à l'obligation de suivre une formation continue, selon les conditions fixées par le SSP.
+
+# Chapitre IV Dispositif cantonal
+
+###### Art. 34 But
+
+<sup>1</sup> Le dispositif cantonal en matière d'urgences préhospitalières (ci-après : le dispositif cantonal) a pour but d'assurer la sécurité, la qualité et la rapidité de la prise en charge des urgences préhospitalières.
+
+###### Art. 35 Intégration au dispositif cantonal
+
+<sup>1</sup> Le département fixe les moyens et les services intégrés au dispositif cantonal en tenant compte des besoins de la population, des standards d'accessibilité et de qualité de référence, ainsi que des ressources à disposition.
+
+###### Art. 36 Moyens
+
+<sup>1</sup> Le dispositif cantonal comprend :
+
+- a. la CASU ;
+- b. les ambulances et les SMUR nécessaires pour assurer les secours sur l'ensemble du territoire cantonal ;
+- c. un hélicoptère médicalisé.
+
+<sup>2</sup> Là où, pour des raisons géographiques ou topographiques, les délais d'intervention fixés par le SSP ne peuvent être respectés, des moyens complémentaires peuvent être désignés par le SSP, soit :
+
+- a. un REMU ;
+- b. un réseau de PR.
+
+<sup>3</sup> Dans les régions périphériques, le SSP peut mettre en place des collaborations intercantonales.
+
+###### Art. 37 Modalités de fonctionnement
+
+<sup>1</sup> Les exigences et les modalités de fonctionnement du dispositif cantonal sont fixées par le SSP. Elles s'appliquent à tous les moyens appartenant à ce dispositif.
+
+###### Art. 38 Principe de financement
+
+<sup>1</sup> L'Etat participe au financement des moyens et services intégrés au dispositif cantonal.
+
+<sup>2</sup> Cette participation est définie sur la base des moyens nécessaires à la réalisation de la mission confiée, des synergies de fonctionnement possibles, ainsi que des autres sources de financement (assureurs, patients).
+
+###### Art. 39 Détermination des subventions
+
+<sup>1</sup> La participation de l'Etat est assurée sous la forme de subventions accordées par le SSP qui peut, à cette fin, édicter des directives particulières.
+
+###### Art. 40 Utilisation des subventions
+
+<sup>1</sup> Les services ou organismes au bénéfice d'une subvention de l'Etat sont responsables de leur gestion et de l'utilisation des moyens qui leur sont accordés.
+
+<sup>2</sup> Ils s'engagent à respecter les normes de référence en matière de politique salariale.
+
+<sup>3</sup> Les dispositions de la loi du 22 février 2005 sur les subventions (LSubv), notamment celles relatives à leur révocation (article 29 et suivants), sont applicables.
+
+###### Art. 41 Données statistiques et comptables
+
+<sup>1</sup> Les services ou organismes au bénéfice de subventions doivent fournir toutes les informations statistiques et comptables demandées par le SSP. L'article 27 LSubv est réservé.
+
+# Chapitre V Inspections, mesures provisionnelles, retrait et sanctions
+
+###### Art. 42 Inspections
+
+<sup>1</sup> Le SSP peut effectuer en tout temps les contrôles nécessaires pour vérifier :
+
+- a. si les dispositions du présent règlement sont observées ;
+- b. si, d'une manière générale, l'ensemble des conditions d'organisation, de prise en charge et d'exploitation sont satisfaisantes.
+
+<sup>2</sup> Pour procéder à ces inspections, le SSP a accès à tous les locaux, véhicules, installations et documents des services soumis au présent règlement. Ces contrôles ne dégagent pas le détenteur de l'autorisation d'exploiter et/ou de diriger de sa responsabilité. Le cas échéant, le SSP peut déléguer cette tâche à des inspecteurs désignés par lui-même.
+
+###### Art. 43 Mesures provisionnelles ou préprovisionnelles
+
+<sup>1</sup> En cas d'urgence, le chef du département peut, préalablement à toute mesure d'instruction, décider d'une mesure provisionnelle ou préprovisionnelle.
+
+###### Art. 44 Suspension et retrait des autorisations d'exploiter et de diriger
+
+<sup>1</sup> L'autorisation d'exploiter ou de diriger peut être retirée ou suspendue, pour une durée déterminée ou indéterminée, ou encore assortie de conditions si une ou plusieurs des conditions d'octroi ne sont plus remplies.
+
+<sup>2</sup> Lorsque le département envisage de prononcer une telle mesure, la partie concernée est informée de l'ouverture de la procédure.
+
+<sup>3</sup> Le département décide après avoir accordé à l'intéressé un délai pour consulter le dossier et se déterminer.
+
+###### Art. 45 Retrait de la qualité de médecin-conseil
+
+<sup>1</sup> Le département peut retirer au médecin sa qualité de médecin-conseil au sens de l'article 17, alinéa 1, en cas de violation de l'article 17, alinéa 3. La procédure prévue à l'article 44 s'applique.
+
+###### Art. 46 Sanctions
+
+<sup>1</sup> L'inobservation des dispositions du présent règlement peut faire l'objet de sanctions administratives indiquées à l'article 191 LSP.
+
+<sup>2</sup> La procédure prévue à l'article 44 s'applique.
+
+<sup>3</sup> Le département peut par ailleurs exiger la restitution de tout ou partie des subventions en cas d'infraction au présent règlement ou aux directives édictées conformément à l'article 39.
+
+<sup>4</sup> Les articles 184 et suivants LSP sont réservés.
+
+# Chapitre VI Transports médicalement nécessaires pour les personnes à mobilité réduite
+
+###### Art. 47 Reconnaissance
+
+<sup>1</sup> En matière de transports médicalement nécessaires pour les personnes à mobilité réduite, le département reconnaît comme entreprise de transport les services professionnels suivants :
+
+- a. les services de transport spécialisés pour les personnes à mobilité réduite, au bénéfice d'une convention avec le service en charge des assurances sociales ou reconnus par celui-ci, conformément à la loi d'aide aux personnes recourant à l'action médico-sociale ;
+- b. les services de taxis au bénéfice d'une autorisation communale ou intercommunale, si une telle autorisation est nécessaire en vertu du droit communal ou intercommunal.
+
+<sup>2</sup> Le transport doit être effectué par un moyen qui correspond aux exigences médicales du cas.
+
+# Chapitre VII Dispositions transitoires et finales
+
+###### Art. 48 Autorisation d'exploiter et de diriger
+
+<sup>1</sup> Les services autorisés à effectuer des interventions P1/P2 avant l'entrée en vigueur du présent règlement ont un délai de 2 ans à compter de l'entrée en vigueur du présent règlement pour satisfaire aux conditions de l'article 15, alinéa 1, lettre e.
+
+<sup>2</sup> Les autorisations délivrées avant l'entrée en vigueur du présent règlement restent valables pour la durée fixée sur l'autorisation, sous réserve de l'alinéa 1.
+
+###### Art. 49 Abrogation
+
+<sup>1</sup> Le règlement du 26 janvier 2011 sur les urgences préhospitalières et le transport des patients est abrogé.
+
+###### Art. 50 Entrée en vigueur
+
+<sup>1</sup> Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2018.
