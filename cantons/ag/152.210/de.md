@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/4299/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/4301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Geschäftsführung des Grossen Rates
 (Geschäftsordnung, GO)
-Vom 4. Juni 1991 (Stand 1. März 2015)
+Vom 4. Juni 1991 (Stand 1. Mai 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 86 Abs. 2 der Kantonsverfassung, § 8 des Gesetzes über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung (Geschäftsverkehrsgesetz [GVG]) vom 19. Juni
@@ -90,14 +90,14 @@ er unterzeichnet, zusammen mit dem Protokollführer, die vom Rat ausgehenden Erl
 usw.);
 g)
 er führt die Aufsicht über das Protokoll und über die Aktenaufbewahrung;
-
-2
-
-152.210
 h) * …
 i)
 er weist den Medienvertretern die Arbeitsplätze zu und sorgt dafür, dass sie
 mit den Sitzungsunterlagen bedient werden;
+
+2
+
+152.210
 k) * er kann Bild- und Tonaufnahmen fallweise untersagen und orientiert darüber
 den Grossen Rat;
 l)
@@ -125,7 +125,6 @@ eine zusätzliche Stimme. *
 
 § 6
 Zuständigkeiten
-1
 Das Büro hat insbesondere folgende Aufgaben und Befugnisse:
 a)
 Es setzt den Verteilschlüssel fest, nach dem während der Amtsperiode die
@@ -136,13 +135,19 @@ c)
 es beschliesst über die ausnahmsweise Erweiterung von nichtständigen Kommissionen durch höchstens zwei aus einer in der Kommission nicht vertretenen Fraktion stammende oder fraktionslose Mitglieder;
 d)
 es weist die Geschäfte den Kommissionen zu;
-e) * es plant und budgetiert im Rahmen der Vorgaben aus dem parlamentarischen
-Aufgabenbereich die im Anhang 1 der Geschäftsordnung festgelegte Produktegruppe;
+e) * es plant und budgetiert den parlamentarischen Aufgabenbereich gemäss Anhang 1 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und
+Finanzen (DAF) vom 5. Juni 2012 1);
 f)
 es wählt den Ratssekretär und erlässt sein Pflichtenheft;
 g)
 es legt den Sitzungskalender im Einvernehmen mit dem Regierungsrat fest;
 h) * …
+1
+
+1)
+
+SAR 612.310
+
 3
 
 152.210
@@ -174,8 +179,8 @@ es legt die Sitzungsdaten auf Grund der Geschäftsplanung für das ganze Jahr
 zum Voraus fest;
 es weist Geschäfte im Bereich der Aussenbeziehungen der zuständigen Fachkommission zu. Diese übermittelt eine allfällige Stellungnahme dem Büro zuhanden des Regierungsrates;
 es wählt die Mitglieder des Grossen Rates, die in interparlamentarische Geschäftsprüfungskommissionen gemäss interkantonalen Vereinbarungen Einsitz nehmen;
-es bereitet die durch den Grossen Rat vorzunehmenden Wahlen vor;
-es entscheidet über die Form der Einsichtnahme in die Kommissionsprotokolle.
+es bereitet die durch den Grossen Rat vorzunehmenden Wahlen vor und erlässt die für die Vorbereitung und Durchführung notwendigen Richtlinien;
+es entscheidet über die Form der Einsichtnahme in die Kommissionsprotokolle und erlässt die dafür notwendigen Richtlinien.
 
 § 7*
 Abstimmungen
@@ -188,20 +193,16 @@ In Ausnahmefällen kann der Ratspräsident zur Feststellung von Abstimmungsergeb
 4
 Das Büro regelt die Einzelheiten in einem Reglement.
 
+4
+
+152.210
 2.3. Kommissionen
 2.3.1. Allgemeines
 § 8
 Bestellung der Kommissionen
 Das Ergebnis der Kommissionswahlen ist auf eine der nächsten Ratssitzungen zu
 traktandieren. Die Namen der Gewählten sind den Ratsmitgliedern mit der Sitzungseinladung bekannt zu geben.
-
-1
-
-4
-
-152.210
 2
-
 Am Verhandlungstag weist der Ratspräsident den Rat auf die Möglichkeit hin, die
 Wahl der Mitglieder und des Präsidenten einzelner Kommissionen durch besonderen
 Beschluss an sich zu ziehen.
@@ -210,6 +211,8 @@ Macht der Rat von der Möglichkeit gemäss Absatz 2 Gebrauch, wird das Geschäft
 unmittelbar anschliessend oder an einer der nächsten Sitzungen behandelt.
 4
 Hält eine Fraktion an einer vom Büro abgelehnten Kandidatur fest, sind die Wahlvorschläge des Büros und der Fraktion dem Rat zum Entscheid zu unterbreiten.
+1
+
 § 9*
 
 …
@@ -220,6 +223,7 @@ Aufgabe der Kommissionen
 Die Kommissionen unterbreiten dem Grossen Rat die von ihnen behandelten Geschäfte mit Bericht und Antrag.
 § 11
 Delegierte Entscheidungsbefugnisse
+1
 Kommissionsbeschlüsse auf Grund delegierter Entscheidungsbefugnisse sind dem
 Ratspräsidenten bekannt zu geben, sobald sie gefasst sind.
 2
@@ -228,8 +232,6 @@ gibt in der Einladung bekannt, dass das Kommissionsprotokoll und die Akten beim
 Parlamentsdienst zur Einsichtnahme aufliegen. *
 3
 Das weitere Verfahren richtet sich sinngemäss nach § 8 Absatz 2 und 3.
-1
-
 § 12
 Beratungen
 Die Kommissionen ordnen den Gang ihrer Beratungen selbstständig. Der Präsident
@@ -243,23 +245,22 @@ Die Kommissionen sind verhandlungsfähig, wenn die Mehrheit der Mitglieder
 anwesend ist.
 1
 
+5
+
+152.210
 § 13
 Protokoll
-1
 …*
 2
 Die Kommissionen bestimmen die Ausführlichkeit des Protokolls selbst.
 2bis
 Berichte und weitere Unterlagen, die den Kommissionen vorliegen, bilden Bestandteil des Protokolls. *
-
-5
-
-152.210
 3
-
 Das Protokoll wird den Kommissions- und den Büromitgliedern, dem Ratssekretär
 sowie dem Regierungsrat und gegebenenfalls dem Obergericht zugestellt. Die übrigen Ratsmitglieder können in das Protokoll Einsicht nehmen. Das Amtsgeheimnis
 bleibt vorbehalten.
+1
+
 § 14
 Abstimmungsverfahren
 1
@@ -289,6 +290,10 @@ Die Kommissionen haben zu diesen Anregungen und Anträgen Stellung zu nehmen.
 3
 Sie können einen Antragsteller zur Beratung seines Antrages einladen.
 
+6
+
+152.210
+
 2.3.2. Ständige Kommissionen
 § 17 * Bestellung und Arten
 Der Grosse Rat hat folgende ständige Kommissionen:
@@ -302,12 +307,6 @@ Kommission für Gesundheit und Sozialwesen;
 Kommission für Justiz;
 5.
 Kommission für öffentliche Sicherheit;
-
-1
-
-6
-
-152.210
 6.
 Kommission für Umwelt, Bau, Verkehr, Energie und Raumordnung;
 7.
@@ -326,6 +325,8 @@ Kommission sind in Anhang 1 des Dekrets über die wirkungsorientierte Steuerung
 von Aufgaben und Finanzen (DAF) vom 5. Juni 2012 1) festgelegt. *
 4
 Die Aufgaben der Geschäftsprüfungskommission werden durch das Büro bestimmt. *
+1
+
 § 18 * Grundsätze der Zuständigkeit, Mitberichte *
 1
 Die Kommissionen sind in ihren Aufgabenbereichen zuständig für die Beurteilung
@@ -340,9 +341,16 @@ Die Mitberichte der übrigen betroffenen Kommissionen werden in den Bericht der
 federführenden Kommission an den Grossen Rat aufgenommen. *
 4
 Der Präsident der federführenden Kommission regelt die Einzelheiten der Koordination.
+
+1)
+
+SAR 612.310
+
+7
+
+152.210
 § 19
 Verfahren bei den Steuerungsinstrumenten
-1
 Für die Prüfung von Aufgaben- und Finanzplan, Budget, Zusatzfinanzierung und
 Zielanpassung sowie Jahresbericht ist die Kommission für Aufgabenplanung und
 Finanzen zuständig. *
@@ -353,16 +361,7 @@ Die Ergebnisse dieser Prüfung werden in den Bericht der Kommission für Aufgabe
 Die Sprecher der Fachkommissionen können bei der Behandlung im Grossen Rat
 im Rahmen der Eintretensdebatte und der Detailberatung nach dem Sprecher der
 Kommission für Aufgabenplanung und Finanzen Ausführungen zu ihren Teilbereichen machen. *
-
-1)
-
-SAR 612.310
-
-7
-
-152.210
 4
-
 Die Kommission für Aufgabenplanung und Finanzen kann den Fachkommissionen
 weitere Querschnittsvorlagen zur Stellungnahme unterbreiten. § 18 Abs. 3 und 4
 gelten sinngemäss. *
@@ -374,6 +373,8 @@ Die Kommission für Aufgabenplanung und Finanzen (KAPF) ist zuständig für die
 Ermächtigung des Regierungsrates zur vorzeitigen Freigabe von notwendigen
 Budgetmitteln und Verpflichtungskrediten. Dabei nimmt die KAPF Rücksprache
 mit der zuständigen Fachkommission. *
+1
+
 § 20 * Kommission für Justiz *
 1
 Die Kommission für Justiz hat zusätzlich die folgenden Zuständigkeiten:
@@ -388,28 +389,29 @@ sowie der Zahl der nebenamtlichen Richterinnen und Richter für das Obergericht 
 3quater. * Zustimmung zum Einsatz von Oberrichterinnen und Oberrichtern als
 Ersatzrichterinnen und Ersatzrichter am Obergericht sowie Festlegung des
 Umfangs des Einsatzes;
-4.
-Prüfung der fachlichen und persönlichen Eignung von Richterinnen und Richtern, die vom Grossen Rat zu wählen sind.
+4. * Prüfung der fachlichen und persönlichen Eignung von Kandidierenden für die
+durch den Grossen Rat gemäss GOG vorzunehmenden Wahlen zuhanden des
+Büros des Grossen Rates.
 2
 …*
 3
 Die Akten der zur Behandlung gelangenden Begnadigungsgesuche liegen beim
 Parlamentsdienst zur Einsicht auf. *
+8
+
+152.210
 § 20a * Einbürgerungskommission
-1
 Die Einbürgerungskommission beziehungsweise der Grosse Rat kann in Ergänzung zu den von der Gemeinde und vom zuständigen Departement getroffenen Erhebungen und unter Orientierung des zuständigen Departements sowie der Gemeinde eigene Sachverhaltsabklärungen treffen.
 2
 Die Einbürgerungskommission beziehungsweise der Grosse Rat kann das zuständige Departement mit weiteren Erhebungen beauftragen.
 3
 Die Einbürgerungskommission beziehungsweise der Grosse Rat kann mittels Beschluss und unter Orientierung des zuständigen Departements sowie der Gemeinde
 die Vornahme eigener Erhebungen ausnahmsweise an einzelne Mitglieder übertragen.
-8
-
-152.210
 4
-
 Die Akten der zur Behandlung gelangenden Einbürgerungsgesuche liegen beim
 Parlamentsdienst zur Einsicht auf.
+1
+
 § 21 *
 
 …
@@ -454,6 +456,9 @@ Parlamentsdienst zur Einsicht auf.
 
 …
 
+9
+
+152.210
 2.3.3. Nichtständige Kommissionen
 § 32
 Aufgabe
@@ -468,9 +473,6 @@ fest und nimmt die Wahl des Präsidenten und der Kommissionsmitglieder vor.
 2
 Soweit das Gesetz keine speziellen Vorschriften enthält, gelten für die Zusammensetzung und das Verfahren die allgemeinen Bestimmungen über die Kommissionen.
 
-9
-
-152.210
 2.4. Fraktionen
 § 34
 Konstituierung
@@ -496,8 +498,12 @@ und Wahlen sowie die Beschlüsse fest.
 Es wird vom Präsidenten und vom Protokollführer unterzeichnet.
 1
 
+10
+
+152.210
 § 36
 Ratsprotokoll
+1
 Das Ratsprotokoll wird vom Präsidenten und vom Protokollführer unterzeichnet.
 Es enthält wörtlich insbesondere als Bestandteile: *
 a) * den Inhalt der Verhandlungen, insbesondere die Wortmeldungen, die Anträge,
@@ -512,18 +518,11 @@ Das Ratsprotokoll ist jedem Redner zu allfälligen formellen Verbesserungen, die
 den Inhalt der Rede nicht ändern dürfen, vorzulegen.
 3
 Das Ratsprotokoll wird veröffentlicht. *
-1
-
 § 37
+Kanzlei
 1
 …*
-10
-
-Kanzlei
-
-152.210
 2
-
 Die Ratsmitglieder können bei der Staatskanzlei die Vernehmlassungen des Regierungsrates an Bundesbehörden samt den Unterlagen des Bundes beziehen.
 3
 Die Akten erledigter Geschäfte sind im Staatsarchiv aufzubewahren.
@@ -531,7 +530,6 @@ Die Akten erledigter Geschäfte sind im Staatsarchiv aufzubewahren.
 1
 Das Büro des Grossen Rates bezeichnet den Staatsweibel des Grossen Rates.
 § 39 * Aufgaben Parlamentsdienst
-1
 Zu den Aufgaben des Parlamentsdienstes zu Gunsten des Grossen Rates gehören
 insbesondere:
 a)
@@ -558,7 +556,11 @@ Beratung in Rechtsfragen;
 l)
 Dokumentationsdienst zu Gunsten der Ratsmitglieder und der Kommissionen;
 m) Information der Öffentlichkeit.
+1
 
+11
+
+152.210
 2.6. Arbeitsplätze der Ratsmitglieder
 § 40
 Bereitstellung
@@ -569,9 +571,6 @@ sind.
 2
 Das Büro ist für die Zuteilung und Ausrüstung der Arbeitsplätze zuständig.
 
-11
-
-152.210
 3. Allgemeine Verfahrensordnung
 3.1. Allgemeine Bestimmungen
 § 41
@@ -600,23 +599,23 @@ Eingang neuer Geschäfte
 1
 Die Ratsmitglieder werden über die neu eingegangenen Vorlagen und Vorstösse
 laufend in Kenntnis gesetzt. *
+
+12
+
+152.210
 § 43a * Verordnungen zum Bundesrecht
-1
 Der Regierungsrat teilt dem Grossen Rat den Gegenstand der erlassenen Verordnungen zum Vollzug von Bundesrecht im Sinne von § 91 Abs. 2bis lit. a und b der
 Kantonsverfassung umgehend mit. Gleichzeitig stellt er den zuständigen Fachkommissionen den Wortlaut dieser Verordnungen zu. Zudem sind sie im Jahresbericht
 aufzulisten.
+1
 
 3.2. Beratung
 § 44
 Behandlung der Geschäfte
 1
 Die Behandlung der Geschäfte erfolgt nach der in der Sitzungseinladung festgelegten Reihenfolge, sofern der Rat nicht anders beschliesst.
-12
-
-152.210
 § 45
 Redner
-1
 Der Präsident erteilt das Wort zunächst den Kommissionsberichterstattern, dann
 den Fraktionssprechern und hierauf den Einzelvotanten in der Reihenfolge der Anmeldungen. Den Vertretern des Regierungsrates und der Justizleitung sowie dem
 Kommissionsberichterstatter ist das Wort dann zu erteilen, wenn sie es verlangen. *
@@ -630,8 +629,9 @@ Vertreter des Regierungsrates und der Justizleitung sowie der Kommissionsbericht
 4
 Das Wort kann jederzeit verlangt werden, um die Beachtung des Geschäftsverkehrsgesetzes und der Geschäftsordnung zu fordern, Ordnungsanträge zu stellen
 oder eine persönliche Erklärung abzugeben.
-§ 46 * Redezeit
 1
+
+§ 46 * Redezeit
 Die Redezeit beträgt beim ersten Votum höchstens zehn Minuten, nachher in der
 gleichen Angelegenheit fünf Minuten.
 2
@@ -641,11 +641,17 @@ Redezeiten gewähren. *
 3
 Der Rat kann für einzelne Debatten die Redezeit der Ratsmitglieder generell auf
 fünf Minuten beschränken.
+1
+
 § 47
 Organisierte Debatte
 1
 Für die Behandlung eines Geschäftes kann der Rat auf Antrag des Büros die Gesamtredezeit beschränken.
+13
+
+152.210
 2
+
 Das Büro verteilt die festgelegte Gesamtredezeit angemessen auf die Kommissionsberichterstatter, die Vertreter des Regierungsrates und der Justizleitung sowie die
 Fraktionen und die Ratsmitglieder, die keiner Fraktion angehören. Die Fraktionen
 teilen dem Präsidenten rechtzeitig mit, wie die ihnen zustehende Redezeit auf ihre
@@ -661,20 +667,15 @@ Beratungen in der Kommission Bericht zu erstatten; er verzichtet auf die blosse
 Wiedergabe der Ausführungen in der regierungsrätlichen Botschaft.
 3
 Anträge auf Nichteintreten oder Rückweisung sind unmittelbar nach den Ausführungen des Kommissionsberichterstatters zu stellen und zu begründen.
-13
-
-152.210
 4
-
 Ist das Eintreten auf die Vorlage nicht bestritten, findet keine Eintretensdebatte
 statt, sofern der Rat nicht anders beschliesst. Der Präsident stellt in diesem Falle fest,
 dass der Rat stillschweigend mit der Behandlung einverstanden ist.
 § 49
 Nichteintreten
+1
 Im Nichteintretensbeschluss sind auch die parlamentarischen Vorstösse, die damit
 abgeschrieben werden sollen, genau zu bezeichnen.
-1
-
 § 50
 Ordnungsantrag
 1
@@ -691,6 +692,10 @@ Persönliche Erklärungen dürfen nur der Abwehr von Angriffen auf die Person un
 der Klärung von Missverständnissen dienen.
 3
 Eine Diskussion ist nicht zulässig.
+
+14
+
+152.210
 § 52
 Schluss der Beratung
 1
@@ -706,12 +711,9 @@ sich lediglich auf diesen Antrag zu beschränken.
 Die Vorlagen sind allen Ratsmitgliedern mit den dazugehörenden Unterlagen in
 der Regel 7 Tage vor der Kommissionsberatung zuzustellen.
 2
-Abänderungsanträge der Kommissionen und der Komissionsminderheiten sollen in
-der Regel 17 Tage vor der Plenumsberatung im Besitz der Ratsmitglieder sein. *
-
-14
-
-152.210
+Abänderungsanträge der Kommissionen und der Kommissionsminderheiten sollen
+in der Regel 17 Tage vor der Plenumsberatung im Besitz der Ratsmitglieder
+sein. 1) *
 § 54
 Anträge
 1
@@ -730,8 +732,16 @@ gestattet. Der Rat entscheidet ohne weitere Diskussion.
 Wird Rückkommen beschlossen, erfolgt eine nochmalige Beratung des betreffenden Gegenstandes.
 § 56
 Dekrete
-1
 Über Dekrete findet eine Lesung statt. Der Rat kann eine zweite Lesung beschliessen.
+1
+
+1)
+
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+
+15
+
+152.210
 § 56a * Behördenreferendum
 1
 Unmittelbar nach der Schlussabstimmung über Gesetze und Beschlüsse kann jedes
@@ -751,9 +761,6 @@ Einhaltung der Ausstandspflicht.
 Im Streitfall entscheidet der Grosse Rat oder die Kommission endgültig. Dabei hat
 sich das betreffende Mitglied in den Ausstand zu begeben.
 
-15
-
-152.210
 3.5. Öffentlichkeit und Medien
 § 58
 Öffentlichkeit
@@ -779,6 +786,9 @@ gleichen Zeit wie die Ratsmitglieder.
 3
 Sie haben ihre Bedürfnisse beim Ratspräsidenten schriftlich anzumelden.
 
+16
+
+152.210
 4. Verhandlungsgegenstände
 4.1. Wahlen
 § 60
@@ -798,12 +808,8 @@ Wahlgang als nichtig erklärt und ist zu wiederholen.
 
 § 61
 Kandidatenliste
-Werden für die gleiche Wahl mehrere Kandidaten vorgeschlagen, sind die Nominationen den Ratsmitgliedern auf einem separaten Blatt bekannt zu geben.
 1
-
-16
-
-152.210
+Werden für die gleiche Wahl mehrere Kandidaten vorgeschlagen, sind die Nominationen den Ratsmitgliedern auf einem separaten Blatt bekannt zu geben.
 § 62
 Mehrere Wahlen
 1
@@ -822,12 +828,15 @@ Der Präsident gibt den Ratsmitgliedern das vom Präsidium bestellte Wahlbüro
 bekannt. *
 § 64
 Stimmengleichheit
+1
 Bei Stimmengleichheit wird die Wahl für die stimmengleichen Kandidaten wiederholt. Sind die Stimmenzahlen auch in der Wiederholung gleich, entscheidet das
 Los.
 2
 Der Ratspräsident nimmt an den Wahlen teil. Er zieht nötigenfalls das Los.
-1
 
+17
+
+152.210
 § 65
 Eröffnung
 1
@@ -851,10 +860,6 @@ vor den Hauptanträgen zur Abstimmung zu bringen.
 2
 Hauptanträge sind u.a. die von Kommission und Regierungsrat bzw. Justizleitung
 gestellten Anträge. *
-
-17
-
-152.210
 § 68
 Teilbare Anträge
 1
@@ -863,11 +868,12 @@ von einem Ratsmitglied verlangt wird.
 2
 Bei zusammengesetzten Anträgen soll über die einzelnen Teile abgestimmt werden, soweit sich der Rat nicht mit einer Pauschalabstimmung einverstanden erklärt.
 § 69 * Stimmabgabe
-1
 Jedes Ratsmitglied kann nur für einen der Hauptanträge stimmen.
 2
 Wer einen Unterabänderungsantrag annimmt, ist dadurch nicht gehalten, auch dem
 Abänderungsantrag zuzustimmen. Ebenso wenig setzt die Annahme eines Abänderungsantrags die Zustimmung zum Hauptantrag voraus.
+1
+
 § 70 * Veröffentlichung der Abstimmungsdaten
 1
 Die elektronische Abstimmungsanlage zählt und speichert die abgegebenen Stimmen bei jeder Abstimmung. Das Stimmenverhalten der Ratsmitglieder und das Resultat werden auf Anzeigetafeln angezeigt.
@@ -877,6 +883,9 @@ Der Ratspräsident gibt das Ergebnis bekannt.
 Die Abstimmungsergebnisse werden in Form von Namenslisten veröffentlicht. *
 a) * …
 b) * …
+18
+
+152.210
 c) * …
 d) * …
 e) * …
@@ -896,16 +905,11 @@ begründen.
 Einreichung
 Parlamentarische Vorstösse sind schriftlich einzureichen und zu begründen. Sie
 sind den Ratsmitgliedern umgehend zur Kenntnis zu bringen. Als Einreichungsdatum gilt die Bekanntgabe im Grossen Rat.
-
-1
-
-18
-
-152.210
 2
-
 Wird ein Vorstoss nicht von einer Einzelperson eingereicht, ist ein Sprecher zu
 bezeichnen. *
+1
+
 § 73
 Fristverlängerung
 1
@@ -925,6 +929,9 @@ Vorstösse von Fraktionen
 1
 Existiert eine Fraktion nicht mehr, sind von ihr eingereichte Vorstösse erledigt.
 
+19
+
+152.210
 4.3.2. Anträge auf Direktbeschluss
 § 76
 Verfahren
@@ -946,9 +953,6 @@ Verweigerung der Entgegennahme
 1
 Der Ratspräsident verweigert die Entgegennahme einer parlamentarischen Initiative, wenn sich diese auf einen Gegenstand bezieht, für den dem Grossen Rat bereits
 eine Vorlage des Regierungsrates zugestellt wurde.
-19
-
-152.210
 § 78
 Kommission
 1
@@ -963,10 +967,13 @@ Sie kann dem Grossen Rat auch während der Beratungen die Ablehnung der parlamen
 Kommission gemäss den vorstehenden Verfahrensbestimmungen.
 § 79
 Behandlung durch den Grossen Rat
+1
 Der Grosse Rat berät den Entwurf und die Anträge der Kommission im gleichen
 Verfahren wie einen vom Regierungsrat vorgelegten Entwurf.
-1
 
+20
+
+152.210
 4.3.4. Motionen und Postulate *
 § 80
 Behandlung
@@ -989,13 +996,10 @@ Rates mit Zustimmung des Motionärs eine Motion als Postulat überweisen.
 § 82a * …
 § 83
 Aufrechterhaltung, Abschreibung
+1
 Der Regierungsrat hat im Jahresbericht begründete Anträge zu stellen über die
 Aufrechterhaltung oder Abschreibung von überwiesenen Motionen und Postulaten. *
-1
 
-20
-
-152.210
 4.3.5. Interpellationen
 § 84
 Beantwortung
@@ -1010,9 +1014,14 @@ ist die Interpellation erledigt.
 3
 Wird auf die Traktandierung nicht verzichtet oder erfolgt die Beantwortung mündlich, so erklärt der Interpellant vor dem Grossen Rat, ob er von der Antwort befriedigt, teilweise befriedigt oder nicht befriedigt ist. Er kann dazu eine Erklärung von
 höchstens drei Minuten abgeben.
-4
-Eine Diskussion findet nur auf Beschluss des Rates statt.
 1
+
+21
+
+152.210
+4
+
+Eine Diskussion findet nur auf Beschluss des Rates statt.
 
 4.4. Petitionen
 § 85 * Entgegennahme
@@ -1038,11 +1047,7 @@ Sitzungsgeld
 1
 Die Mitglieder des Grossen Rates beziehen für die Teilnahme an den Sitzungen
 des Rates, des Büros sowie der Kommissionen ein Sitzungsgeld von Fr. 150.–. *
-21
-
-152.210
 2
-
 Dauern eine oder mehrere Sitzungen am gleichen Tag zusammen mehr als drei
 Stunden, werden zwei, bei mehr als sechs Stunden drei Sitzungsgelder ausgerichtet.
 § 1 Abs. 2 des Gesetzes über die Entschädigung der Mitglieder des Grossen Rates
@@ -1052,6 +1057,14 @@ vom 16. Dezember 1986 1) bleibt vorbehalten. *
 Die Reiseentschädigung für die Hin- und Rückreise an Sitzungstagen wird nach
 Strassenkilometern vom Wohnort nach dem Sitzungsort berechnet und beträgt
 Fr. –.70 je Kilometer.
+
+1)
+
+22
+
+AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
+
+152.210
 § 89 * Spesenentschädigung
 1
 Bei ganztägigen Sitzungen wird eine Verpflegungsentschädigung von Fr. 30.–
@@ -1081,13 +1094,6 @@ eingetragen haben.
 Ist der Rat nicht mehr verhandlungsfähig, ist die Präsenz durch Namensaufruf
 festzustellen. Die unentschuldigt Abwesenden haben keinen Anspruch auf Sitzungsgeld und Reiseentschädigung.
 
-1)
-
-22
-
-AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
-
-152.210
 6. Schluss- und Übergangsbestimmungen *
 § 92 * Abänderung der Geschäftsordnung
 Änderungen der Geschäftsordnung und von Anhang 1 DAF können mit einem
@@ -1100,11 +1106,17 @@ Das Büro oder eine Kommission erstattet dem Rat Bericht und stellt Antrag.
 1
 
 § 92a * …
+
+23
+
+152.210
+
 § 93
 Inkrafttreten
-1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. August
 1991 in Kraft.
+
+1
 
 Aarau, den 4. Juni 1991
 
@@ -1113,7 +1125,7 @@ OLDANI
 Staatsschreiber
 i.V. MEIER
 
-23
+24
 
 152.210
 
@@ -1182,8 +1194,6 @@ Beschluss
 11.01.2005
 11.01.2005
 
-24
-
 Inkrafttreten
 28.04.1997
 28.04.1997
@@ -1440,6 +1450,8 @@ AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
 
+25
+
 152.210
 Beschluss
 11.01.2005
@@ -1509,6 +1521,8 @@ Beschluss
 26.08.2014
 26.08.2014
 26.08.2014
+
+26
 
 Inkrafttreten
 01.08.2005
@@ -1786,8 +1800,6 @@ AGS 2015/1-4
 AGS 2015/1-4
 AGS 2015/1-4
 
-25
-
 152.210
 Beschluss
 26.08.2014
@@ -1811,8 +1823,10 @@ Beschluss
 26.08.2014
 26.08.2014
 26.08.2014
-
-26
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
 
 Inkrafttreten
 01.03.2015
@@ -1836,6 +1850,10 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 
 Element
 § 6 Abs. 1, lit. s)
@@ -1859,6 +1877,10 @@ Titel 4.3.4.
 § 83 Abs. 1
 § 92 Abs. 1
 § 92 Abs. 3
+§ 6 Abs. 1, lit. e)
+§ 6 Abs. 1, lit. t)
+§ 6 Abs. 1, lit. u)
+§ 20 Abs. 1, lit. 4.
 
 Änderung
 eingefügt
@@ -1882,6 +1904,10 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2015/1-4
@@ -1905,6 +1931,12 @@ AGS 2015/1-4
 AGS 2015/1-4
 AGS 2015/1-4
 AGS 2015/1-4
+AGS 2018/3-3
+AGS 2018/3-3
+AGS 2018/3-3
+AGS 2018/3-3
+
+27
 
 152.210
 
@@ -1924,6 +1956,7 @@ Ingress
 § 4 Abs. 1, lit. o)
 § 5 Abs. 4
 § 6 Abs. 1, lit. e)
+§ 6 Abs. 1, lit. e)
 § 6 Abs. 1, lit. h)
 § 6 Abs. 1, lit. i)
 § 6 Abs. 1, lit. o)
@@ -1933,6 +1966,8 @@ Ingress
 § 6 Abs. 1, lit. r)
 § 6 Abs. 1, lit. s)
 § 6 Abs. 1, lit. t)
+§ 6 Abs. 1, lit. t)
+§ 6 Abs. 1, lit. u)
 § 6 Abs. 1, lit. u)
 §7
 §9
@@ -1965,13 +2000,12 @@ Ingress
 § 20 Abs. 1, lit. 3bis.
 § 20 Abs. 1, lit. 3ter.
 § 20 Abs. 1, lit. 3quater.
+§ 20 Abs. 1, lit. 4.
 § 20 Abs. 2
 § 20 Abs. 3
 § 20a
-§ 21
-§ 22
-§ 23
-§ 24
+
+28
 
 Beschluss
 11.01.2005
@@ -1988,6 +2022,7 @@ Beschluss
 26.08.2014
 26.08.2014
 11.01.2005
+12.12.2017
 26.08.2014
 18.03.1997
 18.03.1997
@@ -1997,7 +2032,9 @@ Beschluss
 26.08.2014
 26.08.2014
 26.08.2014
+12.12.2017
 26.08.2014
+12.12.2017
 11.01.2005
 11.01.2005
 26.08.2014
@@ -2029,13 +2066,10 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+12.12.2017
 12.03.2013
 12.03.2013
 12.03.2013
-11.01.2005
-11.01.2005
-11.01.2005
-11.01.2005
 
 Inkrafttreten
 01.05.2005
@@ -2052,6 +2086,7 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.08.2005
+01.05.2018
 01.03.2015
 28.04.1997
 28.04.1997
@@ -2061,7 +2096,9 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+01.05.2018
 01.03.2015
+01.05.2018
 01.05.2005
 01.05.2005
 01.03.2015
@@ -2093,13 +2130,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.05.2018
 01.01.2014
 01.01.2014
 01.01.2014
-01.05.2005
-01.05.2005
-01.05.2005
-01.05.2005
 
 Änderung
 geändert
@@ -2116,6 +2150,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -2125,7 +2160,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
 totalrevidiert
 totalrevidiert
 aufgehoben
@@ -2157,13 +2194,10 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
 aufgehoben
 geändert
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 AGS Fundstelle
 AGS 2005 S. 82
@@ -2180,6 +2214,7 @@ AGS 2015/1-4
 AGS 2015/1-4
 AGS 2015/1-4
 AGS 2005 S. 82
+AGS 2018/3-3
 AGS 2015/1-4
 AGS 1997 S. 83
 AGS 1997 S. 83
@@ -2189,7 +2224,9 @@ AGS 2005 S. 82
 AGS 2015/1-4
 AGS 2015/1-4
 AGS 2015/1-4
+AGS 2018/3-3
 AGS 2015/1-4
+AGS 2018/3-3
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2015/1-4
@@ -2221,18 +2258,17 @@ AGS 2012/6-5
 AGS 2012/6-5
 AGS 2012/6-5
 AGS 2012/6-5
+AGS 2018/3-3
 AGS 2013/7-5
 AGS 2013/7-5
 AGS 2013/7-5
-AGS 2005 S. 82
-AGS 2005 S. 82
-AGS 2005 S. 82
-AGS 2005 S. 82
-
-27
 
 152.210
 Element
+§ 21
+§ 22
+§ 23
+§ 24
 § 25
 § 26
 § 27
@@ -2296,14 +2332,12 @@ Titel 2.5.
 § 76 Abs. 1
 § 76 Abs. 2
 Titel 4.3.4.
-Titel 4.3.4.
-§ 80 Abs. 1
-§ 80 Abs. 1
-§ 80 Abs. 2
-
-28
 
 Beschluss
+11.01.2005
+11.01.2005
+11.01.2005
+11.01.2005
 11.01.2005
 11.01.2005
 11.01.2005
@@ -2367,12 +2401,12 @@ Beschluss
 18.03.1997
 18.03.1997
 11.01.2005
-26.08.2014
-11.01.2005
-26.08.2014
-18.03.1997
 
 Inkrafttreten
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
 01.05.2005
 01.05.2005
 01.05.2005
@@ -2436,12 +2470,12 @@ Inkrafttreten
 28.04.1997
 28.04.1997
 01.05.2005
-01.03.2015
-01.08.2005
-01.03.2015
-28.04.1997
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2505,12 +2539,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 AGS Fundstelle
+AGS 2005 S. 82
+AGS 2005 S. 82
+AGS 2005 S. 82
+AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
@@ -2574,13 +2608,15 @@ AGS 2015/1-4
 AGS 1997 S. 83
 AGS 1997 S. 83
 AGS 2005 S. 82
-AGS 2015/1-4
-AGS 2005 S. 82
-AGS 2015/1-4
-AGS 1997 S. 83
+
+29
 
 152.210
 Element
+Titel 4.3.4.
+§ 80 Abs. 1
+§ 80 Abs. 1
+§ 80 Abs. 2
 § 81
 § 82
 § 82a
@@ -2603,7 +2639,13 @@ Anhang 1
 Anhang 2
 Anhang 2
 
+30
+
 Beschluss
+26.08.2014
+11.01.2005
+26.08.2014
+18.03.1997
 18.03.1997
 18.03.1997
 11.11.2008
@@ -2627,6 +2669,10 @@ Beschluss
 05.06.2012
 
 Inkrafttreten
+01.03.2015
+01.08.2005
+01.03.2015
+28.04.1997
 28.04.1997
 28.04.1997
 01.01.2009
@@ -2650,6 +2696,10 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 totalrevidiert
 eingefügt
@@ -2673,6 +2723,10 @@ Inhalt geändert
 aufgehoben
 
 AGS Fundstelle
+AGS 2015/1-4
+AGS 2005 S. 82
+AGS 2015/1-4
+AGS 1997 S. 83
 AGS 1997 S. 83
 AGS 1997 S. 83
 AGS 2008 S. 508
@@ -2694,5 +2748,3 @@ AGS 2007 S. 226
 AGS 2013/1-12
 AGS 2010/5-14
 AGS 2013/1-12
-
-29
