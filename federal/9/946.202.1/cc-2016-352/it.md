@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinanza del 3 giugno 2016 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sul controllo dei beni utilizzabili a fini civili e militari,
 dei beni militari speciali e dei beni strategici
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 3 giugno 2016 (Stato 1° maggio 2017)
+del 3 giugno 2016 (Stato 1° maggio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge del 13 dicembre 19961 sul controllo dei beni a duplice impiego
@@ -664,16 +664,14 @@ La presente ordinanza entra in vigore il 1° luglio 2016.
 O sul controllo dei beni a duplice impiego
 
 946.202.1
-Allegati 1–313
+Allegati 1 e 213
 (art. 2 cpv. 2 e 3 cpv. 1 e 2)
 
 13
 
-Il testo degli all. non è pubblicato nella RU (RU 2017 2629). Possono essere ordinati
-presso la SECO, Controlli all’esportazione/Prodotti industriali, Holzikofenweg 36, 3003
-Berna, oppure consultati al sito www.seco.admin.ch > Politica esterna e cooperazione
-economica > Controlli all’esportazione e sanzioni > Prodotti industriali (dual-use) e beni
-militari speciali (Licensing).
+Il testo degli all. non è pubblicato nella RU (RU 2017 2629 e 2018 1253). Possono essere
+ordinati presso la Segreteria di Stato dell’economia, settore Controlli all’esportazione/Prodotti industriali, Holzikofenweg 36, 3003 Berna, oppure consultati sul sito
+www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali (dual-use) e beni militari speciali (Licensing).
 
 11
 
@@ -681,38 +679,27 @@ militari speciali (Licensing).
 
 Commercio con l’estero
 
+Allegato 314
+(art. 2 cpv. 2 e 3 cpv. 1 e 2)
+
+14
+
+12
+
+Il testo dell’all. non è pubblicato nella RU (RU 2017 2629). Può essere ordinato presso la
+Segreteria di Stato dell’economia, settore Controlli all’esportazione/Prodotti industriali,
+Holzikofenweg 36, 3003 Berna, oppure consultati sul sito www.seco.admin.ch > Politica
+esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti
+industriali (dual-use) e beni militari speciali (Licensing).
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
 Allegato 4
 (art. 3 cpv. 1)
 
 Beni strategici
 Il presente allegato non contiene ancora alcuna iscrizione.
-
-12
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
-Allegato 5
-(art. 3 cpv. 1)
-
-Beni soggetti a controlli nazionali delle esportazioni
-
-14
-15
-
-1.
-
-Armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di
-munizioni conformemente alla LArm che non sono soggetti alla legislazione
-sul materiale bellico e neppure all’allegato 3 della presente ordinanza. Fanno
-eccezione, nel commercio non professionale, coltelli e pugnali conformemente all’articolo 7 dell’ordinanza del 2 luglio 200814 sulle armi.
-
-2.
-
-Esplosivi e polvere esplosiva conformemente alla legge federale del 25 marzo 197715 sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e agli allegati 2 e 3 della presente ordinanza.
-
-RS 514.541
-RS 941.41
 
 13
 
@@ -720,6 +707,33 @@ RS 941.41
 
 Commercio con l’estero
 
+Allegato 5
+(art. 3 cpv. 1)
+
+Beni soggetti a controlli nazionali delle esportazioni
+
+15
+16
+
+14
+
+1.
+
+Armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di
+munizioni conformemente alla LArm che non sono soggetti alla legislazione
+sul materiale bellico e neppure all’allegato 3 della presente ordinanza. Fanno
+eccezione, nel commercio non professionale, coltelli e pugnali conformemente all’articolo 7 dell’ordinanza del 2 luglio 200815 sulle armi.
+
+2.
+
+Esplosivi e polvere esplosiva conformemente alla legge federale del 25 marzo 197716 sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e agli allegati 2 e 3 della presente ordinanza.
+
+RS 514.541
+RS 941.41
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
 Allegato 6
 (art. 4 lett. c)
 
@@ -759,11 +773,12 @@ Slovenia
 Spagna
 Svezia
 Ungheria
-14
-
-O sul controllo dei beni a duplice impiego
+15
 
 946.202.1
+
+Commercio con l’estero
+
 Allegato 7
 (art. 12 cpv. 1)
 
@@ -798,20 +813,25 @@ Turchia
 Ucraina
 Ungheria
 
-15
+16
+
+O sul controllo dei beni a duplice impiego
 
 946.202.1
-
-Commercio con l’estero
-
 Allegato 8
 (art. 30)
 
 Modifica di altri atti normativi
-...16
+...17
 
-16
-
-16
+17
 
 Le mod. possono essere consultate alla RU 2016 2195.
+
+17
+
+946.202.1
+
+18
+
+Commercio con l’estero
