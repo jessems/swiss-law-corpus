@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Verordnung des EDI vom 15. August 2012 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS)"
 short: "VSS"
 lang: "de"
-version: "2017-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20170530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20170530-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.023.11
 
 (Spielzeugverordnung, VSS)
-vom 15. August 2012 (Stand am 30. Mai 2017)
+vom 15. August 2012 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 47 Absatz 5, 66 Absatz 4, 92 und 95 Absatz 3 der
@@ -783,6 +783,14 @@ Art. 25c23
 Spielzeug, das der Änderung vom 16. Dezember 2016 dieser Verordnung nicht
 entspricht, darf noch bis zum 30. April 2018 nach bisherigem Recht eingeführt,
 hergestellt und gekennzeichnet werden. Es darf noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+Art. 25d24
+
+Übergangsbestimmungen zur Änderung vom 12. März 2018
+
+Spielzeug, das der Änderung vom 12. März 2018 nicht genügt, darf noch bis zum
+30. April 2019 nach bisherigem Recht eingeführt und hergestellt werden. Es darf
+noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten
+abgegeben werden.
 Art. 26
 
 Inkrafttreten
@@ -791,6 +799,7 @@ Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
 22
 23
+24
 
 12
 
@@ -798,12 +807,14 @@ Eingefügt durch Ziff. I der V des BLV vom 14. Sept. 2015, in Kraft seit 1. Okt.
 (AS 2015 3459).
 Eingefügt durch Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
 (AS 2017 1525).
+Eingefügt durch Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1575).
 
 817.023.11
 
 Spielzeugverordnung
 
-Anhang 124
+Anhang 125
 (Art. 1 Abs. 2 und 3 Bst. a)
 
 Listen von Gegenständen, auf die diese Verordnung
@@ -874,7 +885,7 @@ Feuerwerkskörper einschliesslich Amorces (Zündplättchen), die nicht speziell 
 Produkte und Spiele mit spitz zulaufenden Wurfgeschossen, wie Pfeilspiele,
 bei denen Pfeile mit Metallspitzen verwendet werden;
 
-24
+25
 
 Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 16. Dez. 2016, in Kraft seit
 1. Mai 2017 (AS 2017 1525).
@@ -957,7 +968,7 @@ Schleudern und Steinschleudern.
 
 Spielzeugverordnung
 
-Anhang 225
+Anhang 226
 (Art. 3 Abs. 1 Bst. b)
 
 Besondere Sicherheitsanforderungen an Spielzeug
@@ -1003,19 +1014,19 @@ e. Die Verpackung, in der Spielzeug in den Einzelhandel gelangt, ist so zu
 gestalten und herzustellen, dass das Risiko der Strangulation oder des
 Erstickens durch eine Blockierung der Atemwege ausserhalb des
 Mund- und Nasenraums ausgeschlossen ist.
+f. Spielzeug, das in Lebensmitteln enthalten ist oder zusammen mit Lebensmitteln angeboten wird, muss gesondert verpackt sein. Diese Ver-
 
-25
+26
 
 Bereinigt gemäss Ziff. II Abs. 1 der V des BAG vom 25. Nov. 2013 (AS 2013 5297),
 Ziff. II 3 der V des EDI vom 5. Juni 2015 (AS 2015 1981), Ziff. II Abs. 1 der V des BLV
 vom 14. Sept. 2015 (AS 2015 3459), Ziff. I und II Abs. 1 der V des EDI vom
-16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 1525) und der Berichtigung vom
-30. Mai 2017 (AS 2017 3261).
+16. Dez. 2016 (AS 2017 1525), der Berichtigung vom 30. Mai 2017 (AS 2017 3261) und
+Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1575).
 
 15
 
 817.023.11
-f.
 
 g.
 
@@ -1023,7 +1034,7 @@ h.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Spielzeug, das in Lebensmitteln enthalten ist oder zusammen mit Lebensmitteln angeboten wird, muss gesondert verpackt sein. Diese Verpackung muss so gross sein, dass sie nicht verschluckt oder eingeatmet
+packung muss so gross sein, dass sie nicht verschluckt oder eingeatmet
 werden kann.
 Spielzeugverpackungen gemäss den Buchstaben e und f, die kugelförmig, eiförmig oder ellipsenförmig sind, sowie abnehmbare Teile solcher Verpackungen oder von zylinderförmigen Spielzeugverpackungen
 mit abgerundeten Enden müssen so gross sein, dass sie weder verschluckt noch eingeatmet werden können und sich weder in Mund oder
@@ -1068,18 +1079,16 @@ für Dritte unter Berücksichtigung der Art des Spielzeugs ausgeschlossen ist.
 Spielzeug ist so herzustellen, dass:
 a. die höchste und die niedrigste Temperatur, die an allen zugänglichen
 Aussenseiten entstehen können, bei Berührung keine Verletzung verursacht; und
+b. Flüssigkeiten und Gase in dem Spielzeug keine so hohen Temperaturen
+oder Drücke erreichen, dass sie beim Entweichen – soweit dieses Entweichen für das ordnungsgemässe Funktionieren des Spielzeugs uner-
 
 16
 
 Spielzeugverordnung
 
-b.
-
 817.023.11
 
-Flüssigkeiten und Gase in dem Spielzeug keine so hohen Temperaturen
-oder Drücke erreichen, dass sie beim Entweichen – soweit dieses Entweichen für das ordnungsgemässe Funktionieren des Spielzeugs unerlässlich ist – Verbrennungen, Verbrühungen oder sonstige Körperschäden verursachen.
-
+lässlich ist – Verbrennungen, Verbrühungen oder sonstige Körperschäden verursachen.
 10.
 
 Spielzeug, das dafür konzipiert ist, ein Geräusch abzugeben, ist so zu gestalten und herzustellen, dass die Höchstwerte, die seine Impuls- und Dauergeräusche erreichen können, dem Gehör von Kindern nicht schaden.
@@ -1115,12 +1124,17 @@ verlangsamen.
 
 2.
 
-Spielzeug, das aufgrund von für seinen Gebrauch notwendigen Eigenschaften Stoffe oder Zubereitungen enthält, welche die Kriterien für die Einstufung nach Anlage B Ziffer 1 der Richtlinie 2009/48/EG26 erfüllen, darf keine
+Spielzeug, das aufgrund von für seinen Gebrauch notwendigen Eigenschaften Stoffe oder Zubereitungen enthält, welche die Kriterien für die Einstufung nach Anlage B Ziffer 1 der Richtlinie 2009/48/EG27 erfüllen, darf keine
 Stoffe oder Zubereitungen enthalten, die bei Verlust flüchtiger nicht entzündbarer Bestandteile entzündbar werden können. Solche für den Gebrauch
 notwendigen Stoffe oder Zubereitungen können insbesondere in Materialien
-und Ausrüstung für chemische Experimente, im Modellbau, in Modellier-
+und Ausrüstung für chemische Experimente, im Modellbau, in Modelliermassen für Plastik oder Keramik, in Email sowie in fotografischen und ähnlichen Arbeiten sein.
 
-26
+3.
+
+Spielzeug, ausser Amorces (Zündplättchen), darf bei bestimmungsgemässem
+oder vorhersehbarem Gebrauch und unter Berücksichtigung des üblichen
+
+27
 
 Siehe Fussnote zu Art. 13 Abs. 1 Bst. a.
 
@@ -1130,13 +1144,7 @@ Siehe Fussnote zu Art. 13 Abs. 1 Bst. a.
 
 Lebensmittel und Gebrauchsgegenstände
 
-massen für Plastik oder Keramik, in Email sowie in fotografischen und ähnlichen Arbeiten sein.
-3.
-
-Spielzeug, ausser Amorces (Zündplättchen), darf bei bestimmungsgemässem
-oder vorhersehbarem Gebrauch und unter Berücksichtigung des üblichen
 Verhaltens von Kindern weder explosiv sein noch explosive Teile oder Stoffe enthalten.
-
 4.
 
 Spielzeug darf keine Stoffe oder Zubereitungen enthalten, die:
@@ -1158,7 +1166,7 @@ Spielzeug darf kein Risiko einer Beeinträchtigung der menschlichen Gesundheit d
 
 Spielzeug, bei dem es sich selbst um Stoffe oder Zubereitungen handelt,
 muss in Bezug auf die Einstufung, Verpackung und Kennzeichnung bestimmter Stoffe und Zubereitungen der Chemikalienverordnung vom 5. Juni
-201527 (ChemV) entsprechen, soweit diese anwendbar ist.
+201528 (ChemV) entsprechen, soweit diese anwendbar ist.
 
 3.
 
@@ -1168,44 +1176,52 @@ der Verordnung (EG) Nr. 1272/2008 als karzinogen, mutagen oder reproduktionstoxi
 4.
 
 Von Ziffer 3 darf abgewichen werden im Rahmen der Bestimmungen in
-Anhang II Ziffern III.4 und III.5 der Richtlinie 2009/48/EG28.
+Anhang II Ziffern III.4 und III.5 der Richtlinie 2009/48/EG29.
 
 5.
 
 Die Ziffern 3 und 4 gelten nicht für Spielzeug und Spielzeugteile mit Nickel
 in rostfreiem Stahl sowie für Spielzeugteile mit Nickel, die elektrischen
 Strom leiten sollen. Für Spielzeug mit vernickelten Teilen, die während längerer Zeit unmittelbar mit der Haut in Berührung kommen, gilt Artikel 2
-Absätze 1 und 2 der Verordnung vom 23. November 200529 über Gegenstände für den Humankontakt.
-
-27
-28
-29
-
-18
-
-SR 813.11
-Siehe Fussnote zu Art. 13 Abs. 1 Bst. a.
-SR 817.023.41
-
-817.023.11
-
-Spielzeugverordnung
+Absätze 1 und 2 der Verordnung vom 23. November 200530 über Gegenstände für den Humankontakt.
 
 6.
 
-Die Ziffern 3 und 4 gelten nicht für Materialien, die durch die Bestimmungen der Verordnung (EG) Nr. 1935/200430 abgedeckt werden und die deren
+Die Ziffern 3 und 4 gelten nicht für Materialien, die durch die Bestimmungen der Verordnung (EG) Nr. 1935/200431 abgedeckt werden und die deren
 Anforderungen entsprechen.
 
 7.
 
 Abweichend von den Ziffern 3 und 4 gelten für Nitrosamine und nitrosierbare Stoffe in Spielzeug für Kinder unter 36 Monaten oder in Spielzeug, das
 in den Mund genommen werden soll, folgende Grenzwerte in der Migrationsprüfung:
-a. für Nitrosamine: 0,05 mg/kg
-b. für nitrosierbare Stoffe: 1 mg/kg
+
+28
+29
+30
+31
+
+18
+
+SR 813.11
+Siehe Fussnote zu Art. 13 Abs. 1 Bst. a.
+SR 817.023.41
+Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom
+27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG
+und 89/109/EWG; Fassung gemäss ABl. L 338 vom 13.11.2004, S. 4.
+
+817.023.11
+
+Spielzeugverordnung
+
+a.
+b.
+
+für Nitrosamine: 0,05 mg/kg
+für nitrosierbare Stoffe: 1 mg/kg
 
 8.
 
-Kosmetikspielzeug wie Spiel-Kosmetik für Puppen muss auch den Vorschriften der Verordnung des EDI vom 16. Dezember 201631 über kosmetische Mittel (VKos) entsprechen.
+Kosmetikspielzeug wie Spiel-Kosmetik für Puppen muss auch den Vorschriften der Verordnung des EDI vom 16. Dezember 201632 über kosmetische Mittel (VKos) entsprechen.
 
 9.
 
@@ -1216,7 +1232,7 @@ Einhaltung der «Guten Herstellungspraxis» technisch unvermeidbar ist
 und 100 mg/kg nicht überschritten werden:
 Nummer Allergene Duftstoffe
 
-CAS32-Nummer
+CAS33-Nummer
 
 (1)
 (2)
@@ -1255,10 +1271,18 @@ CAS32-Nummer
 68916-52-9
 
 (18)
-30
-
-31
+(19)
+(20)
+(21)
+(22)
+(23)
+(24)
+(25)
+(26)
+(27)
+(28)
 32
+33
 
 Alantwurzelöl (Inula helenium)
 Allylisothiocyanat
@@ -1278,12 +1302,29 @@ Diphenylamin
 Ethylarcylat
 Ficus carica (Feigenblätter), frisch und in Zubereitungen
 trans-2-Heptenal
+trans-2-hexenaldiethylacetal
+trans-2-hexenaldiethylacetal
+Hydroabietylalkohol
+4-Ethoxyphenol
+6-Isopropyl-2-decahydronaphthalinol
+7-Methoxycoumarin
+4-Methoxyphenol
+4-(p-Methoxyphenyl)-3-buten-2-on
+1-(p-Methoxyphenyl)-1-penten-3-on
+Methyl-trans-2-buenoat
 
 18829-55-5
+67746-30-9
+18318-83-7
+13393-93-6
+622-62-8
+34131-99-2
+531-59-9
+150-76-5
+943-88-4
+104-27-8
+623-43-8
 
-Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom
-27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG
-und 89/109/EWG; Fassung gemäss ABl. L 338 vom 13.11.2004, S. 4.
 SR 817.023.31
 Chemical Abstract Service (CAS)
 
@@ -1295,18 +1336,8 @@ Lebensmittel und Gebrauchsgegenstände
 
 Nummer Allergene Duftstoffe
 
-CAS32-Nummer
+CAS33-Nummer
 
-(19)
-(20)
-(21)
-(22)
-(23)
-(24)
-(25)
-(26)
-(27)
-(28)
 (29)
 (30)
 (31)
@@ -1315,16 +1346,6 @@ CAS32-Nummer
 (34)
 (35)
 
-67746-30-9
-18318-83-7
-13393-93-6
-622-62-8
-34131-99-2
-531-59-9
-150-76-5
-943-88-4
-104-27-8
-623-43-8
 92-48-8
 2445-83-2
 13706-86-0
@@ -1358,16 +1379,6 @@ b.
 
 20
 
-trans-2-hexenaldiethylacetal
-trans-2-hexenaldiethylacetal
-Hydroabietylalkohol
-4-Ethoxyphenol
-6-Isopropyl-2-decahydronaphthalinol
-7-Methoxycoumarin
-4-Methoxyphenol
-4-(p-Methoxyphenyl)-3-buten-2-on
-1-(p-Methoxyphenyl)-1-penten-3-on
-Methyl-trans-2-buenoat
 6-Methylcumarin
 7-Methylcumarin
 5-Methyl-2,3-hexandion
@@ -1419,13 +1430,7 @@ Baummoosextrakt
 90028-67-4
 
 Die folgenden allergenen Duftstoffe müssen auf dem Spielzeug, einer
-daran befestigten Etikette oder auf einem Begleitzettel angegeben wer-
-
-817.023.11
-
-Spielzeugverordnung
-
-den, wenn sie in Konzentrationen von mehr als 100 mg pro Kilogramm
+daran befestigten Etikette oder auf einem Begleitzettel angegeben werden, wenn sie in Konzentrationen von mehr als 100 mg pro Kilogramm
 Spielzeug oder Spielzeugteilen zugesetzt werden:
 Nummer Allergene Duftstoffe
 
@@ -1438,10 +1443,6 @@ CAS-Nummer
 (5)
 (6)
 (7)
-(8)
-(9)
-(10)
-(11)
 
 105-13-5
 120-51-4
@@ -1450,10 +1451,6 @@ CAS-Nummer
 4602-84-0
 101-86-0
 80-54-6
-5989-27-5
-78-70-6
-111-12-6
-127-51-5
 
 Anisylalkohol
 Benzylbenzoat
@@ -1462,6 +1459,25 @@ Citronellol
 Farnesol
 Hexylzimtaldehyd
 Lilial
+
+817.023.11
+
+Spielzeugverordnung
+
+Nummer Allergene Duftstoffe
+
+CAS-Nummer
+
+(8)
+(9)
+(10)
+(11)
+
+5989-27-5
+78-70-6
+111-12-6
+127-51-5
+
 d-Limonen
 Linalool
 Methylheptincarbonat
@@ -1476,7 +1492,7 @@ verwendet werden, sofern:
 1. diese Duftstoffe klar auf der Verpackung gekennzeichnet sind und
 die Verpackung mit dem in Anhang 3 Teil B Ziffer 10 genannten
 Warnhinweis versehen ist,
-2. die Produkte, die das Kind gemäss der Gebrauchsanweisung herstellen kann, den Anforderungen der VKos33 entsprechen, und
+2. die Produkte, die das Kind gemäss der Gebrauchsanweisung herstellen kann, den Anforderungen der VKos34 entsprechen, und
 3. diese Duftstoffe den Bestimmungen über Aromen in Lebensmitteln entsprechen.
 b. Brettspiele für den Geruchsinn, Kosmetikkoffer und Spiele für den Geschmacksinn dürfen von Kindern unter 36 Monaten nicht verwendet
 werden. Dieses Spielzeug muss mit einem Warnhinweis nach Anhang 3
@@ -1489,61 +1505,24 @@ a. Abweichend von den Ziffern 3 und 4 dürfen die folgenden Grenzwerte
 in der Migrationsprüfung von Spielzeug und Spielzeugbestandteilen
 nicht überschritten werden:
 
-33
+34
 
 Element oder Verbindung
 
 mg/kg
-mg/kg
-in trockenen, brüchi- in flüssigen oder
-gen, staubförmigen haftenden Spieloder geschmeidigen zeugmaterialien
+in trockenen, brüchigen, staubförmigen
+oder geschmeidigen
 Spielzeugmaterialien
+
+mg/kg
+in flüssigen oder
+haftenden Spielzeugmaterialien
 
 mg/kg
 in abgeschabten
 Spielzeugmaterialien
 
 Aluminium
-
-5625
-
-70000
-
-1406
-
-SR 817.023.31
-
-21
-
-817.023.11
-
-b.
-
-12.
-
-34
-35
-36
-37
-38
-39
-
-22
-
-Lebensmittel und Gebrauchsgegenstände
-
-Element oder Verbindung
-
-mg/kg
-mg/kg
-in trockenen, brüchi- in flüssigen oder
-gen, staubförmigen haftenden Spieloder geschmeidigen zeugmaterialien
-Spielzeugmaterialien
-
-mg/kg
-in abgeschabten
-Spielzeugmaterialien
-
 Antimon
 Arsen
 Barium
@@ -1553,16 +1532,8 @@ Chrom(3+)
 Chrom(6+)
 Cobalt
 Kupfer
-Blei
-Mangan
-Quecksilber
-Nickel
-Selen
-Strontium
-Zinn
-Organozinnverbindungen
-Zink
 
+5625
 45
 3,8
 1500
@@ -1572,15 +1543,8 @@ Zink
 0,02
 10,5
 622,5
-13,5
-1200
-7,5
-75
-37,5
-4500
-15000
-0,9
 
+1406
 11,3
 0,9
 375
@@ -1590,15 +1554,8 @@ Zink
 0,005
 2,6
 156
-3,4
-300
-1,9
-18,8
-9,4
-1125
-3750
-0,2
 
+70000
 560
 47
 18750
@@ -1608,7 +1565,63 @@ Zink
 0,2
 130
 7700
-160
+
+SR 817.023.31
+
+21
+
+817.023.11
+
+b.
+
+Lebensmittel und Gebrauchsgegenstände
+
+Element oder Verbindung
+
+mg/kg
+in trockenen, brüchigen, staubförmigen
+oder geschmeidigen
+Spielzeugmaterialien
+
+mg/kg
+in flüssigen oder
+haftenden Spielzeugmaterialien
+
+mg/kg
+in abgeschabten
+Spielzeugmaterialien
+
+Blei
+Mangan
+Quecksilber
+Nickel
+Selen
+Strontium
+Zinn
+Organozinn-Verbindungen
+Zink
+
+2,0
+1200
+7,5
+75
+37,5
+4500
+15000
+0,9
+3750
+
+0,5
+300
+1,9
+18,8
+9,4
+1125
+3750
+0,2
+938
+
+23
 15000
 94
 930
@@ -1616,32 +1629,17 @@ Zink
 56000
 180000
 12
-
-3750
-
-938
-
 46000
 
 Diese Grenzwerte gelten nicht für Spielzeug und Bestandteile von
 Spielzeug, die bei bestimmungsgemässem oder vorhersehbarem Gebrauch und unter Berücksichtigung des üblichen Verhaltens von Kindern durch ihre Zugänglichkeit, ihre Funktion, ihr Volumen oder ihre
 Masse jegliche Gefahr durch Saugen, Lecken, Verschlucken oder längeren Hautkontakt eindeutig ausschliessen.
 
-Abweichend von den Ziffern 1–3 darf Spielzeug nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgender Phthalsäureester enthalten: Di-(2ethylhexyl)phthalat (DEHP34), Dibutylphthalat (DBP35) und Benzylbutylphthalat (BBP36). Spielzeug, das von Kindern in den Mund genommen werden
+12.
+
+Abweichend von den Ziffern 1–3 darf Spielzeug nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgender Phthalsäureester enthalten: Di-(2ethylhexyl)phthalat (DEHP35), Dibutylphthalat (DBP36) und Benzylbutylphthalat (BBP37). Spielzeug, das von Kindern in den Mund genommen werden
 kann, darf nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgender
-Phthalsäureester enthalten: Di-isononylphthalat (DINP37), Di-isodecylphthalat (DIDP38) und Di-n-octylphthalat (DNOP39).
-
-CAS-Nr. 117-81-7; European Inventory of Existing Commercial Chemical Substances
-(EINECS)-Nr. 204-211-0
-CAS-Nr. 84-74-2; EINECS-Nr. 201-557-4
-CAS-Nr. 85-68-7; EINECS-Nr. 201-622-7
-CAS-Nrn. 28553-12-0 und 68515-48-0; EINECS-Nrn. 249-079-5 und 271-090-9
-CAS-Nrn. 26761-40-0 und 68515-49-1; EINECS-Nrn. 247-977-1 und 271-091-4
-CAS-Nr. 117-84-0; EINECS-Nr. 204.214-7
-
-817.023.11
-
-Spielzeugverordnung
+Phthalsäureester enthalten: Di-isononylphthalat (DINP38), Di-isodecylphthalat (DIDP39) und Di-n-octylphthalat (DNOP40).
 
 13.
 
@@ -1654,12 +1652,35 @@ Spielzeug, einschliesslich Aktivitätsspielzeug, darf nicht in Verkehr gebracht
 werden, wenn einer seiner Bestandteile aus Kunststoff oder Gummi besteht,
 der bei normaler oder vernünftigerweise vorhersehbarer Verwendung unmittelbar und länger oder wiederholt für kurze Zeit mit der menschlichen Haut
 oder der Mundhöhle in Berührung kommt und mehr als 0,5 mg/kg eines der
-in Anhang 2.9 Ziffer 2 Absatz 1 Buchstabe d der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200540 aufgeführten polyzyklischen
+in Anhang 2.9 Ziffer 2 Absatz 1 Buchstabe d der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200541 aufgeführten polyzyklischen
 aromatischen Kohlenwasserstoffe (PAK) enthält.
+
+35
+36
+37
+38
+39
+40
+41
+
+22
+
+CAS-Nr. 117-81-7; European Inventory of Existing Commercial Chemical Substances
+(EINECS)-Nr. 204-211-0
+CAS-Nr. 84-74-2; EINECS-Nr. 201-557-4
+CAS-Nr. 85-68-7; EINECS-Nr. 201-622-7
+CAS-Nrn. 28553-12-0 und 68515-48-0; EINECS-Nrn. 249-079-5 und 271-090-9
+CAS-Nrn. 26761-40-0 und 68515-49-1; EINECS-Nrn. 247-977-1 und 271-091-4
+CAS-Nr. 117-84-0; EINECS-Nr. 204.214-7
+SR 814.81
+
+817.023.11
+
+Spielzeugverordnung
 
 15.
 
-Für chemische Stoffe, die in Spielzeug verwendet werden, das zur Verwendung durch Kinder unter 36 Monaten bestimmt ist, bzw. in anderem Spielzeug, das dazu bestimmt ist, in den Mund genommen zu werden, gelten folgende spezifischen Grenzwerte:
+Für chemische Stoffe, die in Spielzeug verwendet werden, das zur Verwendung durch Kinder unter 36 Monaten bestimmt ist, oder in anderem Spielzeug, das dazu bestimmt ist, in den Mund genommen zu werden, gelten folgende spezifischen Grenzwerte:
 Stoff
 
 CAS-Nummer
@@ -1667,8 +1688,8 @@ CAS-Nummer
 Grenzwert
 
 TCEP
-TCEP
-TCEP
+TCPP
+TDCP
 Bisphenol A
 
 115-96-8
@@ -1687,14 +1708,12 @@ Formamid
 5 mg/kg (Grenzwert für den Gehalt)
 5 mg/kg (Grenzwert für den Gehalt)
 5 mg/kg (Grenzwert für den Gehalt)
-0,1 mg/l (Migrationsgrenzwert)
-entsprechend den Verfahren nach den Normen
-EN 71-10:2005 und EN 71-11:200541
-20 μg/m3 (Emissionsgrenzwert) nach höchstens
-28 Tagen ab Beginn der Emissionsprüfungen
-bei Spielzeugmaterialien aus Schaumstoff, die
-mehr als 200 mg/kg (Schwellenwert, der sich
-auf den Gehalt bezieht) enthalten.
+0,04 mg/l (Migrationsgrenzwert) entsprechend
+den Verfahren nach EN 71-10:2005 und
+EN 71-11:200542
+20 µg/m3 (Emissionsgrenzwert) nach höchstens 28 Tagen ab Beginn der Emissionsprüfungen bei Spielzeugmaterialien aus Schaumstoff,
+die mehr als 200 mg/kg (Schwellenwert, der
+sich auf den Gehalt bezieht) enthalten.
 5 mg/kg (Gehaltsgrenzwert) in wässrigem
 Spielzeugmaterial, entsprechend den Verfahren
 nach EN 71-10:2005 und EN 71-11:2005
@@ -1709,23 +1728,19 @@ und 2-Methyl-2Hisothiazol-3-on [EGNr. 220-239-6] (3:1)
 5-Chlor-2methylisothiazolin3(2H)-on
 2-Methylisothiazolin- 2682-20-4
 3(2H)-on
+Phenol
 
-40
-41
+108-95-2
 
 0,75 mg/kg (Gehaltsgrenzwert) in wässrigem
 Spielzeugmaterial
 0,25 mg/kg (Gehaltsgrenzwert) in wässrigem
 Spielzeugmaterial
-
-SR 814.81
-Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-
-23
-
-817.023.11
-
-Lebensmittel und Gebrauchsgegenstände
+5 mg/l (Migrationsgrenzwert) in polymeren
+Materialien entsprechend den Verfahren nach
+EN 71-10:2005 und EN 71-11:2005
+10 mg/kg (Gehaltsgrenzwert) als Konservierungsmittel entsprechend den Verfahren nach
+EN 71-10:2005 und EN 71-11:2005
 
 4.
 
@@ -1738,7 +1753,22 @@ a. Bei elektrischem Spielzeug darf die Nennspannung höchstens 24 Volt
 Gleichspannung oder die entsprechende Wechselspannung betragen.
 An keinem zugänglichen Teil dürfen 24 Volt Gleichspannung oder die
 entsprechende Wechselspannung überschritten werden.
-b. Die innere Spannung darf 24 Volt Gleichspannung oder die entsprechende Wechselspannung nur dann überschreiten, wenn sichergestellt
+
+42
+
+Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen
+werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29,
+8400 Winterthur; www.snv.ch.
+
+23
+
+817.023.11
+
+Lebensmittel und Gebrauchsgegenstände
+
+b.
+
+Die innere Spannung darf 24 Volt Gleichspannung oder die entsprechende Wechselspannung nur dann überschreiten, wenn sichergestellt
 ist, dass die Kombination von Spannung und Stromstärke auch bei defektem Spielzeug kein Risiko bildet oder keinen schädlichen Stromschlag erzeugen kann.
 
 2.
@@ -1789,12 +1819,6 @@ ausgehen.
 Der Transformator für elektrisches Spielzeug darf keinen Bestandteil des
 Spielzeugs bilden.
 
-24
-
-Spielzeugverordnung
-
-817.023.11
-
 5.
 
 Hygiene
@@ -1813,6 +1837,12 @@ der beschädigt werden könnte, wenn er eingeweicht wird. Das Spielzeug
 muss die Sicherheitsanforderungen auch nach der gemäss den Anweisungen
 der Herstellerin durchgeführten Reinigung erfüllen.
 
+24
+
+Spielzeugverordnung
+
+817.023.11
+
 6.
 
 Radioaktivität
@@ -1825,9 +1855,9 @@ solchen Anteilen enthalten, welche die Gesundheit eines Kindes beeinträchtigen 
 2.
 
 Im Übrigen gelten die Bestimmungen der Strahlenschutzverordnung vom
-22. Juni 199442.
+22. Juni 199443.
 
-42
+43
 
 SR 814.501
 
@@ -1837,12 +1867,12 @@ SR 814.501
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 343
+Anhang 344
 (Art. 5 Abs. 1, 2 und 6)
 
 Warnhinweise
 Vorbemerkung:
-Alle Warnhinweise beginnen mit dem Wort «Achtung»44.
+Alle Warnhinweise beginnen mit dem Wort «Achtung»45.
 
 Teil A
 Allgemeine Warnhinweise
@@ -1871,14 +1901,19 @@ Spielzeug, das nicht zur Verwendung von
 Kindern unter 36 Monaten bestimmt ist
 1.1
 
-43
-44
-
-26
-
 Spielzeug, das für Kinder unter 36 Monaten gefährlich sein könnte, muss mit
 einem Warnhinweis versehen sein, beispielsweise: «Achtung. Nicht für Kinder unter 36 Monaten geeignet.» oder «Achtung. Nicht für Kinder unter drei
 Jahren geeignet.» oder in Form der folgenden Abbildung:
+
+1.2
+
+Dieser Warnhinweis muss ergänzt werden durch einen kurzen Hinweis auf
+die besonderen Gefahren, die diese Vorsichtsmassregel erforderlich machen.
+
+44
+45
+
+26
 
 Bereinigt gemäss Ziff. I und II Abs. 1 der V des EDI vom 16. Dez. 2016, in Kraft seit
 1. Mai 2017 (AS 2017 1525).
@@ -1888,12 +1923,7 @@ Spielzeugverordnung
 
 817.023.11
 
-1.2
-
-Dieser Warnhinweis muss ergänzt werden durch einen kurzen Hinweis auf
-die besonderen Gefahren, die diese Vorsichtsmassregel erforderlich machen.
 Der ergänzende Hinweis kann auch aus der Gebrauchsanweisung hervorgehen.
-
 1.3
 
 Diese Ziffer gilt nicht für Spielzeug, das aufgrund seiner Funktion, seiner
@@ -1943,15 +1973,14 @@ Funktionelles Spielzeug muss mit folgendem Warnhinweis versehen sein:
 
 Die Gebrauchsanweisung für funktionelles Spielzeug muss eine Beschreibung der Vorsichtsmassnahmen enthalten, die bei der Verwendung zu beachten sind. Sie muss auf die Gefahren hinweisen, denen sich Benutzerinnen
 und Benutzer bei Nichtbeachtung dieser Massnahmen aussetzen. Diese Gefahren sind näher zu bezeichnen. Es handelt sich in der Regel um Gefahren,
+die von dem Gerät oder Produkt ausgehen können, dessen verkleinertes Modell oder Nachbildung das Spielzeug darstellt. Ferner ist darauf hinzuweisen,
+dass das Spielzeug ausser Reichweite von Kindern unter einem bestimmten
+Alter aufbewahrt werden muss. Dieses Alter ist von der Herstellerin festzulegen.
 27
 
 817.023.11
 
 Lebensmittel und Gebrauchsgegenstände
-
-die von dem Gerät oder Produkt ausgehen können, dessen verkleinertes Modell oder Nachbildung das Spielzeug darstellt. Ferner ist darauf hinzuweisen,
-dass das Spielzeug ausser Reichweite von Kindern unter einem bestimmten
-Alter aufbewahrt werden muss. Dieses Alter ist von der Herstellerin festzulegen.
 
 4.
 
@@ -1965,7 +1994,7 @@ mit chemischen Stoffen und Zubereitungen und für eine altersgemässe Verwendung
 4.2
 
 Die Verpackung von chemischem Spielzeug muss mit folgendem Warnhinweis versehen sein:
-«Achtung. Nicht geeignet für Kinder unter … Jahren45. Benutzung unter
+«Achtung. Nicht geeignet für Kinder unter … Jahren46. Benutzung unter
 Aufsicht von Erwachsenen.»
 
 4.3
@@ -1979,7 +2008,7 @@ Kindern unter einem bestimmten Alter aufbewahrt werden muss. Dieses Alter ist vo
 
 4.4
 
-Die Bestimmungen in der ChemV46 über die Einstufung, Verpackung und
+Die Bestimmungen in der ChemV47 über die Einstufung, Verpackung und
 Kennzeichnung von Stoffen und Zubereitungen bleiben vorbehalten.
 
 4.5
@@ -1997,11 +2026,19 @@ Trottinette (Roller) und Spielzeugfahrräder für Kinder
 Werden Schlittschuhe, Rollschuhe, Inline-Skates, Skate-Boards, Trottinette
 (Roller) und Spielzeugfahrräder für Kinder als Spielzeug verkauft, so sind
 sie mit folgendem Warnhinweis zu versehen:
+«Achtung. Mit Schutzausrüstung zu benutzen. Nicht im Strassenverkehr zu
+verwenden.»
 
-45
+5.2
+
 46
+47
 
 28
+
+In der Gebrauchsanweisung ist darauf hinzuweisen, dass das Spielzeug mit
+Vorsicht zu verwenden ist, da es grosse Geschicklichkeit erfordert, um Unfälle der Benutzerin oder des Benutzers oder Dritter durch Sturz oder Zusammenstoss zu vermeiden. Es sind Angaben zur geeigneten Schutzausrüstung (Schutzhelme, Handschuhe, Knieschützer, Ellbogenschützer usw.) zu
+machen.
 
 Das Alter ist von der Herstellerin festzulegen.
 SR 813.11
@@ -2009,14 +2046,6 @@ SR 813.11
 Spielzeugverordnung
 
 817.023.11
-
-«Achtung. Mit Schutzausrüstung zu benutzen. Nicht im Strassenverkehr zu
-verwenden.»
-5.2
-
-In der Gebrauchsanweisung ist darauf hinzuweisen, dass das Spielzeug mit
-Vorsicht zu verwenden ist, da es grosse Geschicklichkeit erfordert, um Unfälle der Benutzerin oder des Benutzers oder Dritter durch Sturz oder Zusammenstoss zu vermeiden. Es sind Angaben zur geeigneten Schutzausrüstung (Schutzhelme, Handschuhe, Knieschützer, Ellbogenschützer usw.) zu
-machen.
 
 6.
 
@@ -2060,12 +2089,6 @@ zu werden, muss mit folgendem Hinweis versehen sein:
 «Achtung. Um mögliche Verletzungen durch Verheddern zu verhindern, ist
 dieses Spielzeug zu entfernen, wenn das Kind beginnt zu versuchen, auf allen Vieren zu krabbeln.»
 
-29
-
-817.023.11
-
-Lebensmittel und Gebrauchsgegenstände
-
 9.2
 
 Der Hinweis muss sowohl auf der Verpackung als auch dauerhaft am Spielzeug angebracht sein.
@@ -2090,8 +2113,13 @@ dabei zu helfen, Produkte wie Parfüme, Seifen, Cremes, Shampoos, Badeschaum, Li
 
 Ein Spiel für Geschmacksinn ist ein Spielzeug, dessen Zweck darin besteht,
 dass Kinder unter Verwendung von Lebensmittelzutaten wie Süssstoffen,
-Flüssigkeiten, Pulver und Aromen Süssigkeiten oder andere Gerichte herstellen können.
+29
 
+817.023.11
+
+Lebensmittel und Gebrauchsgegenstände
+
+Flüssigkeiten, Pulver und Aromen Süssigkeiten oder andere Gerichte herstellen können.
 10.4
 
 Die Verpackung von Duftstoffen in Brettspielen für den Geruchsinn, in Kosmetikkoffern und Spielen für den Geschmacksinn, welche die in Anhang 2
@@ -2104,10 +2132,10 @@ Ziffer 3.9 Buchstabe a Nummern 41–55 und Buchstabe b aufgeführten Duftstoffe 
 
 Spielzeugverordnung
 
-Anhang 447
+Anhang 448
 (Art. 8)
 
-Technische Normen für die Sicherheit von Spielzeug48
+Technische Normen für die Sicherheit von Spielzeug49
 Nummer
 
 Titel
@@ -2135,8 +2163,8 @@ mit Änderung A11:2012
 und Berichtigung AC:2013
 mit Änderung A12:2015
 
-47
 48
+49
 
 Sicherheit von Spielzeug – Teil 3: Migration bestimmter
 Elemente
@@ -2218,7 +2246,7 @@ Anhang 6
 
 Konformitätserklärung
 Die Konformitätserklärung muss mindestens die in den anwendbaren Modulen nach
-Anhang II des Beschlusses Nr. 768/2008/EG49 angegebenen Elemente sowie die
+Anhang II des Beschlusses Nr. 768/2008/EG50 angegebenen Elemente sowie die
 folgenden Elemente enthalten:
 1.
 
@@ -2259,7 +2287,7 @@ Unterzeichnet für und im Namen von:
 (Ort und Datum der Ausstellung)
 (Name, Funktion) (Unterschrift).
 
-49
+50
 
 Siehe Fussnote zu Art. 11 Abs. 1 Bst. a.
 
