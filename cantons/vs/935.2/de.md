@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.2"
 title: "Gesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten"
 lang: "de"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.2/versions/2235/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.2/versions/2426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19385"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten \*
 
 (GBR)
 
-vom 11.10.2007 (Stand 01.01.2014)
+vom 11.10.2007 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -183,6 +183,8 @@ verordnet:
 - a) unvollständige, ungenaue und irreführende Angaben macht, um eine Bewilligung zu erhalten;
 - b) ohne Bewilligung eine Tätigkeit als Bergführer oder Schneesportlehrer ausübt oder eine Aktivität nach Artikel 2 Absatz 2 anbietet.
 
+<sup>1<sup>bis</sup></sup> Ebenso wird mit einer Busse bis zu 10'000 Franken bestraft, wer vorsätzlich die Anforderungen an die Erteilung einer Berufsausübungs- oder Betriebsbewilligung gemäss kantonalem Recht nicht mehr erfüllt. \*
+
 <sup>2</sup> Wer fahrlässig handelt, wird mit einer Busse bis zu 5'000 Franken bestraft.
 
 <sup>3</sup> Die Strafen werden durch die zuständige kantonale Behörde ausgesprochen.
@@ -265,6 +267,7 @@ CSW RO/AGS 2008 f 15, 420 | d 15, 429
 | 12.09.2013 | 01.01.2014 | Art. 17 | totalrevidiert | BO/Abl. 42/2013, 49/2013 |
 | 12.09.2013 | 01.01.2014 | Titel T1 | eingefügt | BO/Abl. 42/2013, 49/2013 |
 | 12.09.2013 | 01.01.2014 | Art. T1-1 | eingefügt | BO/Abl. 42/2013, 49/2013 |
+| 17.11.2017 | 01.05.2018 | Art. 17 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 49/2017, 16/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -288,5 +291,6 @@ CSW RO/AGS 2008 f 15, 420 | d 15, 429
 | Art. 12 | 12.09.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 42/2013, 49/2013 |
 | Art. 15 | 12.09.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 42/2013, 49/2013 |
 | Art. 17 | 12.09.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 42/2013, 49/2013 |
+| Art. 17 Abs. 1<sup>bis</sup> | 17.11.2017 | 01.05.2018 | eingefügt | BO/Abl. 49/2017, 16/2018 |
 | Titel T1 | 12.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 42/2013, 49/2013 |
 | Art. T1-1 | 12.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 42/2013, 49/2013 |
