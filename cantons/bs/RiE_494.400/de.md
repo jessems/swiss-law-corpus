@@ -1,23 +1,25 @@
 ---
 jurisdiction: "BS"
 number: "RiE 494.400"
-title: "Reglement betreffend Ausrichtung eines jährlichen Kulturpreises"
+title: "Reglement betreffend Ausrichtung eines Kulturpreises"
 lang: "de"
-version: "1995-01-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20494.400/versions/3067/show_as_json"
+version: "2018-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20494.400/versions/4414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4800"
 format: "lexwork"
 ---
 
 RiE 494.400
 
-Reglement betreffend Ausrichtung eines jährlichen Kulturpreises
+Reglement betreffend Ausrichtung eines Kulturpreises
 
-Vom 3. Januar 1995 (Stand 15. Januar 1995)
+Vom 10. April 2018 (Stand 1. Mai 2018)
 
-Der Gemeinderat Riehen
+Der Gemeinderat Riehen,
 
-erlässt, gestützt auf § 15 des Gemeindegesetzes vom 17. Oktober 1984[^1], nachstehendes Reglement:
+gestützt auf § 26 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^1],
+
+beschliesst:
 
 ###### § 1 Zweck
 
@@ -27,69 +29,64 @@ erlässt, gestützt auf § 15 des Gemeindegesetzes vom 17. Oktober 1984[^1], nac
 
 <sup>1</sup> Für die Ausrichtung des Kulturpreises ist eine Jury, bestehend aus sieben Mitgliedern, zuständig. Sie wird vom Gemeinderat gewählt.
 
-###### § 3
+###### § 3 Amtsdauer
 
-<sup>1</sup> Die Amtsdauer der Jury entspricht derjenigen des Gemeinderates.
+<sup>1</sup> Die Amtsdauer der Jury entspricht derjenigen des Gemeinderats.
 
-###### § 4
+###### § 4 Organisation
 
-<sup>1</sup> Die Jury wählt aus ihren Mitgliedern den Präsidenten und den Vizepräsidenten für eine Amtsdauer von zwei Jahren. Sie sind gleich angeschliessend für das gleiche Amt nicht wieder wählbar.
+<sup>1</sup> Die Jury wählt aus ihren Mitgliedern das Präsidium und Vizepräsidium für eine Amtsdauer von zwei Jahren.
 
-###### § 5 Preisempfänger
+<sup>2</sup> Die Organisation der Vergabe des Kulturpreises erfolgt durch die zuständige Verwaltungsabteilung.
+
+###### § 5. Anerkennungs- oder Förderpreis
 
 <sup>1</sup> Der Kulturpreis wird als Anerkennung für bedeutende kulturelle Leistungen oder als Förderpreis an fähige junge Kulturschaffende vergeben.
 
-###### § 6
+###### § 6 Bezug zu Riehen
 
-<sup>1</sup> Der Preisempfänger muss in Riehen seinen festen Wohnsitz haben oder zur Gemeinde in einer besonderen Beziehung stehen.
+<sup>1</sup> Die Preisempfängerin oder der Preisempfänger muss in Riehen einen festen Wohnsitz haben oder zur Gemeinde in einer besonderen Beziehung stehen.
 
-###### § 7 Art und Teilbarkeit des Preises
+###### § 7 Ausrichtung des Kulturpreises
 
-<sup>1</sup> Der Kulturpreis wird in der Regel jährlich ausgerichtet. Zu diesem Zweck wird jährlich ein Betrag von Fr. 15'000.– in einen dafür bestimmten Fonds einbezahlt.
+<sup>1</sup> Der Kulturpreis wird in der Regel jährlich ausgerichtet.
 
-###### § 8
+###### § 8 Preissumme
 
-<sup>1</sup> Der Jury steht für die Ausrichtung des Preises das gesamte Fondsvermögen zur Verfügung. Im Einzelfall dürfen nicht mehr als Fr. 15'000.– ausgerichtet werden, doch können mehrere Auszeichnungen verliehen werden.
+<sup>1</sup> Für die Ausrichtung des Kulturpreises steht jährlich eine Preissumme von CHF 15'000.- zur Verfügung.
 
-###### § 9
+<sup>2</sup> Im Einzelfall dürfen in der Regel nicht mehr als CHF 15'000.- ausgerichtet werden. Es können auch mehrere Auszeichnungen verliehen werden.
 
-<sup>1</sup> Die Jury kann auf die Vergabe eines Kulturpreises verzichten. Die nicht ausbezahlte Preissumme verbleibt im Fonds.
+###### § 9 Verzicht auf die Vergabe
 
-###### § 10
+<sup>1</sup> Die Jury kann auf die Vergabe eines Kulturpreises verzichten.
 
-<sup>1</sup> Wird der Preis als Förderpreis vergeben, so steht es der Jury frei, die Art der Verwendung des Preises zu bestimmen.
+<sup>2</sup> Die nicht ausbezahlte Preissumme steht während eines laufenden Leistungsauftrags für die zusätzliche Vergabe im Folgejahr zur Verfügung.
 
-###### § 11
+###### § 10 Vorschlag
 
-<sup>1</sup> Die Jury hat über ihre Tätigkeit und insbesondere über die Verleihung des Preises dem Gemeinderat Bericht zu erstatten.
+<sup>1</sup> Die Jury unterbreitet dem Gemeinderat jährlich einen Vorschlag für die Vergabe des Kulturpreises zur Genehmigung.
 
-###### § 12 Verwaltung des Fonds
+###### § 11 Entscheid
 
-<sup>1</sup> Das Fondsvermögen wird von der Abteilung Finanzen verwaltet, die mit der Gemeinderechnung darüber Rechenschaft ablegt.
+<sup>1</sup> Der Entscheid betreffend Kulturpreis wird in der Regel spätestens im März für das vorangegangene Kalenderjahr getroffen.
 
-###### § 13 Zeitpunkt der Wahl des Preisempfängers
+*Schlussbestimmung*
 
-<sup>1</sup> Die Wahl des Preisempfängers erfolgt jeweils spätestens im März für das vorangegangene Kalenderjahr.
+Das Reglement wird publiziert. Es tritt am 1. Mai 2018 in Kraft. Auf den gleichen Zeitpunkt wird das Reglement betreffend Ausrichtung eines jährlichen Kulturpreises vom 3. Januar 1995 aufgehoben.
 
-###### § 14 Form der Preisübergabe
-
-<sup>1</sup> Über die Form der Preisübergabe entscheidet
-
-der Gemeinderat auf Antrag der Jury. Das Reglement ersetzt das Reglement betreffend Ausrichtung eines jährlichen Kulturpreises vom 15. Mai 1990 und ist zu publizieren; es wird sofort wirksam.[^2]
-
-KB 14.01.1995
+KB 21.04.2018
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 03.01.1995 | 15.01.1995 | Erlass | Erstfassung | KB 14.01.1995 |
+| 10.04.2018 | 01.05.2018 | Erlass | Erstfassung | KB 21.04.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 03.01.1995 | 15.01.1995 | Erstfassung | KB 14.01.1995 |
+| Erlass | 10.04.2018 | 01.05.2018 | Erstfassung | KB 21.04.2018 |
 
-[^1]: SG 170.100.
-[^2]: Wirksam seit 15. 1. 1995.
+[^1]: RiE 111.100
