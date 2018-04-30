@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter sowie strategischer Güter
 946.202.1
 
 (Güterkontrollverordnung, GKV)
-vom 3. Juni 2016 (Stand am 1. Mai 2017)
+vom 3. Juni 2016 (Stand am 1. Mai 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Güterkontrollgesetz vom 13. Dezember 19961 (GKG),
@@ -664,13 +664,15 @@ Beilage 2 Ziff. 4, 2014 2507 4553, 2016 493]
 Güterkontrollverordnung
 
 946.202.1
-Anhänge 1–313
+Anhänge 1 und 213
 (Art. 2 Abs. 2 und 3 Abs. 1 und 2)
 
 13
 
-Der Text der Anhänge 1–3 wird nicht in der AS publiziert (AS 2017 2629). Er kann unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten eingesehen werden.
+Der Text der Anhänge 1 und 2 wird nicht in der AS publiziert (AS 2018 1253). Er kann
+beim Staatssekretariat für Wirtschaft, Ressort Exportkontrollen/Industrieprodukte, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft &
+Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte
+(Dual-Use) und besondere militärische Güter (Licensing) eingesehen werden.
 
 11
 
@@ -678,40 +680,24 @@ www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportko
 
 Aussenhandel
 
+Anhang 314
+(Art. 3 Abs. 1)
+
+14
+
+12
+
+Der Text der Anhänge 1–3 wird nicht in der AS publiziert (AS 2017 2629). Er kann beim
+Staatssekretariat für Wirtschaft, Ressort Exportkontrollen/Industrieprodukte, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte (Dual-Use) und besondere militärische Güter (Licensing) eingesehen werden.
+
+Güterkontrollverordnung
+
+946.202.1
 Anhang 4
 (Art. 3 Abs. 1)
 
 Strategische Güter
 Dieser Anhang enthält noch keine Einträge.
-
-12
-
-Güterkontrollverordnung
-
-946.202.1
-Anhang 5
-(Art. 3 Abs. 1)
-
-Güter, die nationalen Ausfuhrkontrollen unterliegen
-
-14
-15
-
-1.
-
-Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und
-Munitionsbestandteile nach dem WG, die nicht der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst werden. Ausgenommen
-sind im nichtgewerbsmässigen Verkehr Messer und Dolche nach Artikel 7
-der Waffenverordnung vom 2. Juli 200814.
-
-2.
-
-Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März
-197715, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
-den Anhängen 2 und 3 erfasst werden.
-
-SR 514.541
-SR 941.41
 
 13
 
@@ -719,6 +705,35 @@ SR 941.41
 
 Aussenhandel
 
+Anhang 5
+(Art. 3 Abs. 1)
+
+Güter, die nationalen Ausfuhrkontrollen unterliegen
+
+15
+16
+
+14
+
+1.
+
+Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und
+Munitionsbestandteile nach dem WG, die nicht der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst werden. Ausgenommen
+sind im nichtgewerbsmässigen Verkehr Messer und Dolche nach Artikel 7
+der Waffenverordnung vom 2. Juli 200815.
+
+2.
+
+Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März
+197716, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
+den Anhängen 2 und 3 erfasst werden.
+
+SR 514.541
+SR 941.41
+
+Güterkontrollverordnung
+
+946.202.1
 Anhang 6
 (Art. 4 Bst. c)
 
@@ -758,11 +773,12 @@ Ungarn
 Vatikanstadt
 Vereinigtes Königreich
 Zypern
-14
-
-Güterkontrollverordnung
+15
 
 946.202.1
+
+Aussenhandel
+
 Anhang 7
 (Art. 12 Abs. 1)
 
@@ -797,21 +813,26 @@ Ungarn
 Vereinigtes Königreich
 Vereinigte Staaten von Amerika
 
-15
+16
+
+Güterkontrollverordnung
 
 946.202.1
-
-Aussenhandel
-
 Anhang 8
 (Art. 30)
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…16
+…17
 
-16
-
-16
+17
 
 Die Änderungen können unter AS 2016 2195 konsultiert werden.
+
+17
+
+946.202.1
+
+18
+
+Aussenhandel
