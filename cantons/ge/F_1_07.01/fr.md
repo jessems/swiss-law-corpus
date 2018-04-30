@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/179613/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/179614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -90,7 +90,7 @@ j) loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, e
 k) règlement sur la protection contre le bruit et les vibrations, du 12 février 2003; (13)
 l) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'application; (13)
 m) loi sur l'énergie, du 18 septembre 1986; (13)
-n) règlement sur la police rurale, du 20 décembre 1955; (13)
+n) règlement d’application de la loi sur la police rurale, du 25 avril 2018; (14)
 o) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (13)
 p) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990; (13)
 q) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires. (13)
@@ -103,12 +103,12 @@ c) à la loi fédérale sur les armes, les accessoires d'armes et les munitions,
 d) aux articles 115 à 120 de la loi fédérale sur les étrangers, du 16 décembre 2005, qui parviennent à leur connaissance dans l'exercice de leurs autres compétences matérielles.
 2 Les agents de la police municipale sont habilités à infliger les amendes d'ordre instaurées par la loi fédérale sur les amendes d'ordre, du 24 juin 1970 (art. 4, al. 1) et par la loi
 fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951.
-3 En matière de délits, la compétence des agents de la police municipale est subordonnée à l'agrément préalable du département, qui s'assure, commune par commune, que le
-corps de police municipale concerné dispose de l'effectif formé et de l'équipement nécessaires.
-4 Lorsqu'ils sont saisis d'une plainte ou d'une dénonciation portant sur une infraction qu'ils n'ont pas la compétence de traiter, les agents de la police municipale la transmettent à
-la police.
-5 Lorsqu'une personne qu'ils auditionnent souhaite déposer une plainte portant sur des faits en étroite connexité avec les faits qu'ils traitent, les agents de la police municipale,
-s'ils ne sont pas compétents pour traiter l'infraction faisant l'objet de la plainte, enregistrent cette dernière et la transmettent à la police.
+3 En matière de délits, la compétence des agents de la police municipale est subordonnée à l'agrément préalable du département, qui s'assure, commune par commune, que le corps
+de police municipale concerné dispose de l'effectif formé et de l'équipement nécessaires.
+4 Lorsqu'ils sont saisis d'une plainte ou d'une dénonciation portant sur une infraction qu'ils n'ont pas la compétence de traiter, les agents de la police municipale la transmettent à la
+police.
+5 Lorsqu'une personne qu'ils auditionnent souhaite déposer une plainte portant sur des faits en étroite connexité avec les faits qu'ils traitent, les agents de la police municipale, s'ils ne
+sont pas compétents pour traiter l'infraction faisant l'objet de la plainte, enregistrent cette dernière et la transmettent à la police.
 Art. 10 Enlèvement de véhicules
 Les agents de la police municipale peuvent procéder aux enlèvements de véhicules en application des procédures du corps de police.
 Art. 11 Circulation
@@ -123,9 +123,8 @@ Lorsqu'ils ont dû recourir à la contrainte, les agents de la police municipale
 (12) de la police.
 
 Art. 13(5) Mesures de contrainte
-Les agents de la police municipale ne peuvent ordonner ou exécuter une mesure de contrainte au sens de l'article 10 de la loi sur les agents de la police municipale, les
-contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, que s'ils sont au bénéfice d'une formation adéquate reconnue par le
-département.
+Les agents de la police municipale ne peuvent ordonner ou exécuter une mesure de contrainte au sens de l'article 10 de la loi sur les agents de la police municipale, les contrôleurs
+municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, que s'ils sont au bénéfice d'une formation adéquate reconnue par le département.
 
 Chapitre VI Commission consultative de sécurité municipale
 Art. 14 Composition
@@ -133,15 +132,15 @@ Art. 14 Composition
 communes genevoises et 2 par la Ville de Genève.(1)
 2 L'un des représentants proposés par l'Association des communes genevoises est un agent de la police municipale.
 Art. 15 Organisation
-1 La commission organise son fonctionnement. Lorsque le chef du département siège dans la commission, il en assure la présidence. En pareil cas, la vice-présidence est
-assurée par un représentant des communes. (5)
+1 La commission organise son fonctionnement. Lorsque le chef du département siège dans la commission, il en assure la présidence. En pareil cas, la vice-présidence est assurée par
+un représentant des communes.(5)
 2 Les séances de la commission ne sont pas publiques.
-3 Lorsque le chef du département exerce la présidence de la commission, l’Association des communes genevoises délègue au département la charge du secrétariat; dans les
-autres cas, celui-ci est assuré par l’Association des communes genevoises.(7)
+3 Lorsque le chef du département exerce la présidence de la commission, l’Association des communes genevoises délègue au département la charge du secrétariat; dans les autres
+cas, celui-ci est assuré par l’Association des communes genevoises.(7)
 Art. 16 Rôle
-A la demande du département ou d'une commune, ou de sa propre initiative, la commission émet un avis ou formule des propositions sur l'application de dispositions de la loi
-sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et du présent règlement. A cet
-effet, elle peut procéder aux consultations et auditions utiles.
+A la demande du département ou d'une commune, ou de sa propre initiative, la commission émet un avis ou formule des propositions sur l'application de dispositions de la loi sur les
+agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et du présent règlement. A cet effet, elle peut
+procéder aux consultations et auditions utiles.
 
 Chapitre VII Amendes
 Art. 17 Attribution, répartition
@@ -186,6 +185,7 @@ Entrée en vigueur
 19.10.2016
 15.04.2017
 20.12.2017
+25.04.2018
 
 01.06.2010
 30.08.2011
@@ -200,6 +200,7 @@ Entrée en vigueur
 26.10.2016
 15.04.2017
 01.01.2018
+01.05.2018
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -215,3 +216,4 @@ Modifications :
 11. n.t. : 4
 12. n.t. : rectification selon 7C/1, B 2 05 (12)
 13. n.t. : 8/a, 8/b; a. : 8/c (d. : 8/d-s >> 8/c-q)
+14. n.t. : 8/n
