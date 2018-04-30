@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH)"
 short: "VLpH"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-181-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-181-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Pilze und Speisesalz
 817.022.17
 
 (VLpH)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 14 Absatz 1 sowie 36 Absätze 3 und 4 der Lebensmittel- und
@@ -301,7 +301,7 @@ Lösungsmitteln, chemischen oder biochemischen Hilfsmitteln oder durch Wiederver
 gilt nicht als natives Olivenöl.
 2 Für Olivenöl und Oliventresteröl gelten die Anforderungen nach Artikel 6 Absatz 3
 
-und nach Anhang 2 dieser Verordnung. Es gelten die Probenahme- und Analysemethoden nach den Anhängen Ia und II–XXa der Verordnung (EWG) Nr. 2568/913.
+und nach Anhang 2 dieser Verordnung.3
 3 Für Olivenöl gelten überdies die folgenden Anforderungen:
 
 a.
@@ -355,12 +355,15 @@ Oliventresteröl und für Mischungen mit diesen Ölen
 1 Als Sachbezeichnung für Olivenöl und Oliventresteröl müssen die in den Arti-
 
 keln 9 und 10 Absatz 4 aufgeführten Bezeichnungen verwendet werden.
+2 Wird
+
+bei Mischungen von Pflanzenölen mit Olivenöl, nativem Olivenöl oder
+nativem Olivenöl extra durch Text, Bild oder grafische Darstellung auf den Oli-
+
 3
 
-Verordnung (EWG) Nr. 2568/91 der Kommission vom 11. Juli 1991 über die Merkmale
-von Olivenölen und Oliventresterölen sowie die Verfahren zu ihrer Bestimmung, ABl. L
-248 vom 5.9.1991, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) Nr.
-2016/1227, ABl. L 202 vom 28.07.2016, S. 7.
+Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1247).
 
 5
 
@@ -368,11 +371,7 @@ von Olivenölen und Oliventresterölen sowie die Verfahren zu ihrer Bestimmung, 
 
 Lebensmittel und Gebrauchsgegenstände
 
-2 Wird
-
-bei Mischungen von Pflanzenölen mit Olivenöl, nativem Olivenöl oder
-nativem Olivenöl extra durch Text, Bild oder grafische Darstellung auf den Olivenölgehalt hingewiesen, so muss die Sachbezeichnung «Mischung von Pflanzenölen (oder genaue Bezeichnung der betreffenden Pflanzenöle) mit Olivenöl» lauten.
-
+venölgehalt hingewiesen, so muss die Sachbezeichnung «Mischung von Pflanzenölen (oder genaue Bezeichnung der betreffenden Pflanzenöle) mit Olivenöl» lauten.
 3 Wird einer Mischung Oliventresteröl beigegeben, so muss die Bezeichnung «Oli-
 
 ventresteröl» verwendet werden.
@@ -429,8 +428,9 @@ bei nativem Olivenöl extra und nativem Olivenöl hingewiesen werden. Die Begrif
 nach Anhang XII Ziffer 3.3 der Verordnung (EWG) Nr. 2568/914 dürfen nur zur
 Kennzeichnung verwendet werden, wenn sie auf den Ergebnissen einer in Anhang XII der Verordnung (EWG) Nr. 2568/91 vorgesehenen organoleptischen
 Prüfung basieren.
+6 Die Angabe des Säuregehalts oder des Säurehöchstgehalts bei Olivenöl, nativem
 
-4
+Olivenöl, nativem Olivenöl extra und Oliventresteröl ist nur zulässig, wenn zusätzlich die Werte der Peroxidzahl, des Wachsgehalts und der Absorption im Ultravio4
 
 6
 
@@ -440,9 +440,7 @@ Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
 
-6 Die Angabe des Säuregehalts oder des Säurehöchstgehalts bei Olivenöl, nativem
-
-Olivenöl, nativem Olivenöl extra und Oliventresteröl ist nur zulässig, wenn zusätzlich die Werte der Peroxidzahl, des Wachsgehalts und der Absorption im Ultraviolettbereich, die nach der Verordnung (EWG) Nr. 2568/91 bestimmt wurden, in
+lettbereich, die nach der Verordnung (EWG) Nr. 2568/91 bestimmt wurden, in
 gleicher Schriftgrösse und im gleichen Sichtfeld angeführt werden.
 7 Bei Mischungen nach Artikel 11 Absatz 2 darf durch Bilder oder grafische Darstel-
 
@@ -496,18 +494,20 @@ c.
 in Minarine, Halbfettmargarine oder Halbmischfett: mindestens 390 und
 höchstens 410 g/kg;
 
-7
-
-817.022.17
 d.
-
-Lebensmittel und Gebrauchsgegenstände
 
 in Streichfetten oder Mischstreichfetten, ausser den Produkten nach den
 Buchstaben a–c:
 1. mehr als 100 und weniger als 390 g/kg,
 2. mehr als 410 und weniger als 600 g/kg, oder
-3. mehr als 620 und weniger als 800 g/kg.
+7
+
+817.022.17
+3.
+
+Lebensmittel und Gebrauchsgegenstände
+
+mehr als 620 und weniger als 800 g/kg.
 
 2 Der Säuregrad des Fettes darf höchstens 5 ml NaOH (1 mol/l) je 100 g Fett betra-
 
@@ -554,6 +554,13 @@ hingewiesen werden, wenn dieses weder gehärtet noch umgeestert ist.
 sind als «gesalzen» zu bezeichnen. Der Salzgehalt ist im Verzeichnis der Zutaten in
 Prozenten anzugeben.
 
+4. Kapitel: Speiseeis
+Art. 17
+
+Definition
+
+Speiseeis ist eine gefrorene oder halbgefrorene Zubereitung, die dazu bestimmt ist,
+in gefrorenem Zustand verzehrt zu werden.
 5
 
 8
@@ -562,16 +569,9 @@ SR 817.022.16
 
 Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
-817.022.17
-
-4. Kapitel: Speiseeis
-Art. 17
-
-Definition
-
-Speiseeis ist eine gefrorene oder halbgefrorene Zubereitung, die dazu bestimmt ist,
-in gefrorenem Zustand verzehrt zu werden.
 Art. 18
+
+817.022.17
 
 Anforderungen
 
@@ -623,12 +623,6 @@ Obst und Obstarten
 1 Obst oder Früchte sind unverarbeitete Pflanzenerzeugnisse, die der menschlichen
 
 Ernährung dienen.
-9
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Es werden folgende Obstarten unterschieden:
 
 a.
@@ -638,6 +632,12 @@ Kernobst, wie Äpfel, Birnen und Quitten;
 b.
 
 Steinobst, wie Aprikosen, Kirschen, Pfirsiche, Pflaumen, Zwetschgen, Mirabellen und Reineclauden;
+
+9
+
+817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 c.
 
@@ -684,6 +684,12 @@ derselben Fruchtart gewonnen sein.
 4 Als wässriger Auszug einer Frucht gilt der gesamte in Wasser lösliche Teil der
 
 Frucht, ausser den technisch unvermeidbaren Verlusten.
+Art. 23
+
+Sachbezeichnung von Äpfeln und Birnen
+
+Auf Gebinden und Packungen von Äpfeln und Birnen muss die Sorte angegeben
+werden.
 
 6
 
@@ -693,15 +699,9 @@ SR 817.022.12
 
 Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
-Art. 23
+Art. 24
 
 817.022.17
-
-Sachbezeichnung von Äpfeln und Birnen
-
-Auf Gebinden und Packungen von Äpfeln und Birnen muss die Sorte angegeben
-werden.
-Art. 24
 
 Gemüse
 
@@ -774,17 +774,17 @@ Sachbezeichnung von Kartoffeln und Algen
 
 handelsübliche Bezeichnung oder ist sie nicht eindeutig, so muss die lateinische
 Bezeichnung des Algenstammes angegeben werden.
-11
-
-817.022.17
 Art. 26
-
-Lebensmittel und Gebrauchsgegenstände
 
 Obst- und Gemüsekonserven
 
 Obst- und Gemüsekonserven sind Konserven aus Obst oder Gemüse, deren Haltbarkeit und Lagerfähigkeit durch geeignete Verfahren verlängert wurden.
+11
+
+817.022.17
 Art. 27
+
+Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen an Obst- und Gemüsekonserven
 
@@ -841,21 +841,19 @@ Definitionen
 mittel geeignet sind. Unter Umständen ist eine vorgängige Behandlung erforderlich.
 2 Verarbeitete Speisepilze sind Lebensmittel aus frischen oder haltbar gemachten
 
-Speisepilzen, die zu Granulat, Pulver, Pasten, Garniermassen, Extrakten oder Kon-
-
-12
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-zentraten verarbeitet worden sind und als solche oder in küchenfertigen Lebensmitteln an Konsumentinnen und Konsumenten abgegeben werden.
+Speisepilzen, die zu Granulat, Pulver, Pasten, Garniermassen, Extrakten oder Konzentraten verarbeitet worden sind und als solche oder in küchenfertigen Lebensmitteln an Konsumentinnen und Konsumenten abgegeben werden.
 Art. 31
 
 Zulässige Speisepilze
 
 Als Speisepilze sind nur die in Anhang 4 aufgeführten Pilze zulässig.
+12
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
 Art. 32
+
+817.022.17
 
 Pilzkonserven
 
@@ -913,12 +911,6 @@ Speisepilzerzeugnisse
 Anteil an Pilzteilen von getrockneten Speisepilzen, der ein Sieb von
 5 (0,25) mm Maschenweite passiert (Pilzbruch), darf 6 Massenprozent nicht überschreiten.
 
-13
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
 3 Der Wassergehalt getrockneter Speisepilzen darf folgende Werte nicht überschrei-
 
 ten:
@@ -943,6 +935,12 @@ getrocknete Shiitake-Pilze:
 4 Für Speisepilzkonserven, die an Konsumentinnen und Konsumenten abgegeben
 
 werden, gelten folgende Anforderungen:
+13
+
+817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
+
 a.
 
 In Nasskonserven müssen annähernd gleich viele Pilzhüte wie Pilzfüsse enthalten sein.
@@ -1005,12 +1003,6 @@ Art vorhanden sein.
 vorverpackten Speisepilzen, die als ganze Hüte allein abgegeben werden,
 lautet die Sachbezeichnung «X-Hüte» (X = Pilzart).
 
-14
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
 4 Die Sachbezeichnung von Pilzextrakten und Pilzkonzentraten lautet: «X-Extrakt»
 
 oder «X-Konzentrat» (X = Pilzart).
@@ -1019,6 +1011,16 @@ Art. 37
 Übrige Kennzeichnung
 
 1 Zusätzlich zu den Angaben nach Artikel 3 LIV7 sind anzugeben:
+
+7
+
+14
+
+SR 817.022.16
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
+817.022.17
 
 a.
 
@@ -1073,17 +1075,6 @@ Fruchtsorten und Wasser.
 2 Konfitüre extra ist die auf die geeignete gelierte Konsistenz gebrachte Mischung
 
 von Zuckerarten oder Fruchtsüsse, nicht konzentrierter Pulpe aus einer oder mehreren Fruchtsorten und Wasser.
-
-7
-
-SR 817.022.16
-
-15
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
 3 Gelée und Gelée extra sind hinreichend gelierte Mischungen von Zuckerarten oder
 
 Fruchtsüsse und Saft oder wässrigen Auszügen aus einer oder mehreren Fruchtsorten oder Blüten (Blumen), die sich zu Lebensmittelzwecken eignen.
@@ -1095,6 +1086,12 @@ Anforderungen an Konfitüre, Konfitüre extra, Gelée und Gelée extra
 
 Fruchtmark und für Gelée mindestens 350 g Saft oder wässrige Auszüge verwendet
 werden.
+15
+
+817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Abweichend von Absatz 1 gelten für:
 
 a.
@@ -1155,14 +1152,7 @@ durch Süssungsmittel ersetzt wurden.
 9 Bei Mischungen wird der in den Absätzen 1–4 vorgeschriebene Mindestanteil der
 
 einzelnen Fruchtsorten proportional zu den verwendeten Prozentanteilen angepasst.
-
-16
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
 Art. 41
-
-817.022.17
 
 Marmelade und Gelée-Marmelade
 
@@ -1174,7 +1164,14 @@ Erzeugnisse aus Zitrusfrüchten: Pulpe, Fruchtmark, Saft, wässriger Auszug, Sch
 
 Ausnahme allfälliger kleiner Anteile an feingeschnittener Schale entfernt worden
 sind.
+
+16
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
 Art. 42
+
+817.022.17
 
 Anforderungen an Marmelade und Gelée-Marmelade
 
@@ -1222,25 +1219,19 @@ Folgende Zutaten können zugesetzt werden:
 a.
 
 bei Lebensmitteln nach den Artikeln 39, 41 und 43:
+1. Speiseöl und -fett zur Verhütung von Schaumbildung,
+2. Honig als Ersatz für den gesamten Anteil oder einen Teil der Zuckerarten oder der Fruchtsüsse,
+3. Spirituosen, Wein und Likörwein, Hartschalenobst, Erdnüsse, Kräuter,
+Gewürze,
+4. Pektin,
+5. Vanille und Vanilleauszüge;
+
 17
 
 817.022.17
 
 Lebensmittel und Gebrauchsgegenstände
 
-1.
-2.
-
-Speiseöl und -fett zur Verhütung von Schaumbildung,
-Honig als Ersatz für den gesamten Anteil oder einen Teil der Zuckerarten oder der Fruchtsüsse,
-Spirituosen, Wein und Likörwein, Hartschalenobst, Erdnüsse, Kräuter,
-Gewürze,
-Pektin,
-Vanille und Vanilleauszüge;
-
-3.
-4.
-5.
 b.
 
 bei Konfitüre extra, Konfitüre, Gelée extra und Gelée: Schalen von Zitrusfrüchten;
@@ -1302,19 +1293,18 @@ auch anderen Trocknungsverfahren als der Gefriertrocknung unterzogen werden.
 3 Zitrusschalen dürfen in Salzlake haltbar gemacht werden.
 4 Ingwer darf getrocknet oder in Sirup haltbar gemacht werden.
 
-18
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
 Art. 49
-
-817.022.17
 
 Kennzeichnung
 
 1 Zusätzlich zu den Angaben nach Artikel 3 LIV8 sind bei den Erzeugnissen nach
 
 den Artikeln 39, 41 und 43 anzugeben:
+
+8
+
+18
+
 a.
 
 ein Hinweis wie «hergestellt aus … g Früchten je 100 g Fertigprodukt» im
@@ -1324,8 +1314,15 @@ für die Zubereitung der wässrigen Auszüge verwendeten Wassers;
 b.
 
 die Angabe «Gesamtzuckergehalt: … g je 100 g» im selben Sichtfeld wie
-die Sachbezeichnung, sofern diese Angabe nicht bereits in einer Nährwertkennzeichnung vorhanden ist; die angegebene Zahl stellt den bei 20 °C ermittelten Refraktometerwert des Fertigproduktes dar; bei der refraktometrischen Bestimmung ist eine Abweichung von ±3 Massenprozent zulässig.
+die Sachbezeichnung, sofern diese Angabe nicht bereits in einer Nährwertkennzeichnung vorhanden ist; die angegebene Zahl stellt den bei 20 °C er-
 
+SR 817.022.16
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
+817.022.17
+
+mittelten Refraktometerwert des Fertigproduktes dar; bei der refraktometrischen Bestimmung ist eine Abweichung von ±3 Massenprozent zulässig.
 2 Die Angabe nach Absatz 1 ist nicht erforderlich für Erzeugnisse, die durch die
 
 Herstellerin oder den Hersteller direkt an die Konsumentinnen und Konsumenten
@@ -1358,27 +1355,16 @@ Lebensmittel zulässig.
 2 Den Schokoladen nach Anhang 6 Ziffern 6–9, 11 und 12 dürfen neben Kakaobutter
 
 die pflanzlichen Fette nach Anhang 7 zugesetzt werden. Der Zusatz darf höchstens
-5 Massenprozent nach Abzug des Anteils der weiteren Zutaten nach Absatz 3 betra-
-
-8
-9
-
-SR 817.022.16
-SR 817.022.2
-
-19
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-gen. Der vorgeschriebene Mindestgehalt für Kakaobutter und für die Gesamtkakaotrockenmasse darf dabei nicht herabgesetzt werden.
+5 Massenprozent nach Abzug des Anteils der weiteren Zutaten nach Absatz 3 betragen. Der vorgeschriebene Mindestgehalt für Kakaobutter und für die Gesamtkakaotrockenmasse darf dabei nicht herabgesetzt werden.
 3 Die
 
 Zugabe von weiteren Lebensmitteln zu den Schokoladen nach Anhang 6
 Ziffern 6–9, 11 und 12 ist gestattet. Der Anteil dieser zugesetzten Lebensmittel darf
 gesamthaft nicht mehr als 40 Massenprozent des Gesamtgewichtes betragen. Nicht
 gestattet ist die Zugabe von:
+
+9
+
 a.
 
 tierischen Fetten und Ölen, die nicht ausschliesslich aus Milch gewonnen
@@ -1388,6 +1374,14 @@ b.
 
 Getreidemehl und Stärke, ausgenommen für die Produkte nach Anhang 6
 Ziffern 11 und 12.
+
+SR 817.022.2
+
+19
+
+817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 4 Den in Anhang 6 Ziffer 5–9, 11 und 12 beschriebenen Erzeugnissen dürfen nur
 
@@ -1431,8 +1425,6 @@ Konsumenten abgegeben werden, wenn sie die für das betreffende Erzeugnis festge
 2 Ein Hinweis in der Sachbezeichnung auf Zutaten nach Artikel 51 Absatz 3 ist
 untersagt bei der Zugabe von:
 
-20
-
 a.
 
 Milch und Milcherzeugnissen zu Erzeugnissen auf der Basis von Schokolade;
@@ -1441,11 +1433,7 @@ b.
 
 Kaffee und Spirituosen, wenn die Menge der Zutat weniger als 1 Massenprozent des fertigen Erzeugnisses ausmacht;
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
 c.
-
-817.022.17
 
 anderen Zutaten, die in praktisch nicht erkennbarer Weise mitverarbeitet
 wurden, wenn die Menge der Zutat weniger als 5 Massenprozent des Fertigerzeugnisses ausmacht.
@@ -1458,7 +1446,13 @@ Erzeugnisse verwendet werden, wenn diese nicht mit den umschriebenen Erzeugnisse
 Verkehr gebracht werden, können die Sachbezeichnungen ersetzt werden durch die
 Bezeichnungen «Schokolademischung», «Pralinémischung», «Mischung von gefüllter Schokolade», «Mischung gefüllter Pralinés» oder eine ähnliche Bezeichnung. In
 diesem Fall kann das Etikett eine einzige Zutatenliste für alle Erzeugnisse der Mischung enthalten.
+20
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
 Art. 54
+
+817.022.17
 
 Übrige Kennzeichnung
 
@@ -1502,16 +1496,6 @@ betreffenden Erzeugnisse angebrachten Schild aufzuführen.
 butter auch andere pflanzliche Fette enthalten, müssen auf dem Etikett zusätzlich
 den Hinweis «enthält neben Kakaobutter auch andere pflanzliche Fette» tragen.
 Dieser Hinweis muss:
-10
-
-SR 817.022.16
-
-21
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
 a.
 
 im selben Blickfeld wie die Liste der Zutaten stehen;
@@ -1534,7 +1518,17 @@ Art. 55
 Konditorei- und Zuckerwaren
 
 Konditorei- und Zuckerwaren sind süss schmeckende Lebensmittel, die zum wesentlichen Teil Zuckerarten enthalten.
+
+10
+
+SR 817.022.16
+
+21
+
+817.022.17
 Art. 56
+
+Lebensmittel und Gebrauchsgegenstände
 
 Kaugummi
 
@@ -1570,12 +1564,6 @@ Milchbonbon und Rahmbonbon
 Milch- und Rahmbonbons sind Bonbons, die die Anforderungen nach Anhang 8
 Ziffern 3 und 4 erfüllen.
 
-22
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
 7. Kapitel:
 Getreide, Hülsenfrüchte, Müllereiprodukte und Teigwaren
 1. Abschnitt:
@@ -1586,6 +1574,9 @@ Art. 60
 Getreide und stärkehaltige Körnerfrüchte
 
 Es werden unterschieden:
+
+22
+
 a.
 
 Getreide oder Cerealien: Schliessfrüchte (Karyopsen) von Gräsern (Graminae), wie Weich- und Hartweizen, Dinkel, Roggen, Mais, Reis, Gerste,
@@ -1596,7 +1587,11 @@ b.
 stärkehaltige Körnerfrüchte, Pseudocerealien oder Pseudogetreide, wie
 Buchweizen, Amarant und Quinoa.
 
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
 Art. 61
+
+817.022.17
 
 Hülsenfrüchte
 
@@ -1651,11 +1646,6 @@ i.
 
 Kleie: Müllereiprodukt, das die äusseren nahrungsfaserhaltigen Schichten
 des Korns und Teile der darunterliegenden Aleuronschicht umfasst;
-23
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 j.
 
@@ -1685,7 +1675,12 @@ c.
 
 Ruchmehl: Mehl, das noch einen Teil der äusseren Schalenschichten enthält;
 
+23
+
+817.022.17
 d.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Vollkornmehl: aus dem ganzen Getreidekorn gewonnenes Mehl, mit oder
 ohne äusserste Schalenteile; die Gesamtausbeute muss mindestens 98 Massenprozent des gesamten Getreidekorns betragen.
@@ -1728,10 +1723,6 @@ gen.
 2 Normalmehl muss, bezogen auf die Trockensubstanz, folgende Mineralstoffgehalte
 
 oder Aschegehalte aufweisen:
-24
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
 a.
 
 Weissmehl
@@ -1750,8 +1741,6 @@ Ruchmehl
 
 0,91–1,69 Massenprozent
 
-817.022.17
-
 3 Zur
 
 Verbesserung der Backfähigkeit können dem Normalmehl bis insgesamt
@@ -1761,7 +1750,14 @@ zugegeben werden.
 4 Acerolapulver darf als Trägerstoffe Zutaten wie Stärke oder Maltodextrin bis zu
 
 70 Massenprozent enthalten.
+
+24
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
 Art. 68
+
+817.022.17
 
 Behandlungsverfahren von Müllereiprodukten
 
@@ -1804,12 +1800,6 @@ Anforderungen
 1 Der Wassergehalt von Trockenteigwaren jeder Art darf 13 Massenprozent nicht
 
 überschreiten.
-25
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Die
 
 titrierbare Säure von Trockenteigwaren darf nicht mehr als 10 ml NaOH
@@ -1831,6 +1821,12 @@ hergestellt sein.
 
 Hafer, Dinkel oder Soja, hergestellt, so ist dies in der Sachbezeichnung entsprechend
 anzugeben.
+25
+
+817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Die Zugabe von Gemüse oder andern Zutaten muss in der Sachbezeichnung ange-
 
 geben werden. Ausgenommen sind:
@@ -1864,8 +1860,6 @@ Art. 73
 Lebensmittel aus Müllereiprodukten und weiteren Zutaten, wie Getreide, Hülsenfrüchten, Stärke, Zuckerarten, Fetten, Eiern oder Eierbestandteilen.
 2 Sie werden in folgende Untergruppen eingeteilt:
 
-26
-
 a.
 
 Brot;
@@ -1873,10 +1867,6 @@ Brot;
 b.
 
 Feinbackwaren oder feine Backwaren und Dauerbackwaren.
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
 
 2. Abschnitt: Brot
 Art. 74
@@ -1890,13 +1880,18 @@ Backhefe oder Sauerteig hergestellt worden ist.
 
 werden. Das Normalmehl kann ganz oder teilweise durch Spezialmehl ersetzt werden.
 Art. 75
+1 Als
 
 Sachbezeichnung
 
-1 Als
-
 «Weiss-», «Halbweiss-», «Ruch-» oder «Vollkornbrot» darf nur Brot aus
 Normalmehl bezeichnet werden.
+
+26
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
+817.022.17
 
 2 Brot
 
@@ -1932,12 +1927,6 @@ Art. 76
 Wird Brot aus Normalmehl hergestellt, dem Zutaten nach Artikel 67 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich der Trägerstoffe der natürlichen
 Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
 
-27
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
 3. Abschnitt: Fein- und Dauerbackwaren
 Art. 77
 
@@ -1961,6 +1950,11 @@ a.
 
 Milch: Das Erzeugnis muss mindestens 100 g Milch oder die entsprechende
 Menge Vollmilchpulver pro Kilogramm Gebäckanteil enthalten.
+27
+
+817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
@@ -1989,12 +1983,6 @@ Art. 79
 Werden Fein- oder Dauerbackwaren aus Normalmehl hergestellt, dem Zutaten nach
 Artikel 67 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich der Trägerstoffe der natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
 
-28
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
 9. Kapitel: Zuckerarten und Erzeugnisse aus Zuckerarten
 1. Abschnitt: Zuckerarten
 Art. 80
@@ -2018,6 +2006,9 @@ Bezeichnung «Stärkezucker» verwendet werden.
 4 Enthält Glukosesirup oder getrockneter Glukosesirup bezogen auf die Trocken-
 
 masse mehr als 5 Massenprozent Fruktose, so ist er als:
+
+28
+
 a.
 
 Glukose-Fruktosesirup oder getrockneter Glukose-Fruktosesirup zu bezeichnen, wenn der Glukoseanteil den grösseren Anteil ausmacht;
@@ -2026,7 +2017,11 @@ b.
 
 Fruktose-Glukosesirup oder getrockneter Fruktose-Glukosesirup zu bezeichnen, wenn der Fruktoseanteil den grösseren Anteil ausmacht.
 
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
 Art. 82
+
+817.022.17
 
 Übrige Kennzeichnung
 
@@ -2056,12 +2051,6 @@ oder mehrerer Fruchtarten in ihrem originären Verhältnis. Diese Stoffe werden 
 dem jeweiligen Fruchtsaft nach Entzug der Fruchtsäuren, der Farbstoffe, der Mineralstoffe, der Aromastoffe und anderer Fruchtinhaltsstoffe gewonnen. Fruchtsüsse
 muss die Anforderungen nach Anhang 10 Ziffer 1 erfüllen. Artikel 85 Absatz 5
 bleibt vorbehalten.
-29
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
 3 Ahornsirup ist ein aus Zuckerahorn (Acer saccharum) oder aus anderen geeigneten
 
 Ahornarten gewonnener und eingedickter Blutungssaft.
@@ -2091,6 +2080,13 @@ Warnhinweis «Sorbit kann in Mengen ab 10 g pro Tag abführend wirken, das entsp
 
 «Voll-», «Vollwert-» und andere Bezeichnungen des gleichen Typs nicht verwendet
 werden.
+
+29
+
+817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
+
 5 Wird für bestimmte Weiterverarbeitungszwecke die Fruchtsüsse handelsüblich mit
 
 einer Trockenmasse verwendet, die geringer ist als der Wert nach Anhang 10 Ziffer 1, so ist der Gehalt an der Trockenmasse zu deklarieren.
@@ -2114,14 +2110,7 @@ Karamelisierter Zucker oder Caramelzucker
 
 Karamelisierter Zucker oder Caramelzucker ist das Erzeugnis, das ausschliesslich
 durch kontrolliertes Erhitzen von Saccharose, allenfalls mit Zusatz anderer Zuckerarten, gewonnen wird. Das Zusetzen von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen ist nicht erlaubt.
-
-30
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
 Art. 89
-
-817.022.17
 
 Zuckerarten in tablettierter Form
 
@@ -2148,7 +2137,14 @@ Ernährung geeignet ist.
 
 zen wie Gewürzen oder Aromen. Es darf zusätzlich aroma- und geschmacksbeeinflussende Zutaten wie Hefe, Hefeextrakt, Malz, Zuckerarten oder stärkehaltige
 Mehle enthalten.
+
+30
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
 Art. 92
+
+817.022.17
 
 Anforderungen
 
@@ -2173,20 +2169,15 @@ solches bezeichnet, so muss in der Nähe der Sachbezeichnung der Gehalt an Natri
 
 werden.
 
-31
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
 2. Abschnitt: Küchenkräuter, Gewürze und Gewürzzubereitungen
 Art. 94
 
 Küchenkräuter und Gewürze
 
-1 Küchenkräuter sind frische, aromaintenisve Pflanzen und Pflanzenteile, wie Blü-
+1 Küchenkräuter sind frische oder getrocknete aromaintensive Pflanzen und Pflan-
 
-ten, Blätter, oder junge Triebe, die Lebensmitteln zum Zwecke der Geschmacksbeeinflussung zugegeben werden.
+zenteile, wie Blüten, Blätter, oder junge Triebe, die Lebensmitteln zum Zwecke der
+Geschmacksbeeinflussung zugegeben werden.11
 2 Gewürze sind getrocknete, kräftig riechende oder schmeckende Pflanzenteile, wie
 
 Wurzeln, Wurzelstöcke, Zwiebeln, Rinden, Blätter, Kräuter, Blüten, Früchte, Samen
@@ -2205,7 +2196,18 @@ der Destillation, aus Gewürzen gewonnen werden.
 
 guten Herstellungspraxis zulässig, soweit die Lebensmittelgesetzgebung nichts
 anderes bestimmt.
+
+11
+
+Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1247).
+
+31
+
+817.022.17
 Art. 96
+
+Lebensmittel und Gebrauchsgegenstände
 
 Gewürzzubereitungen
 
@@ -2234,13 +2236,6 @@ Kennzeichnung von Gewürzzubereitungen
 
 kann die Sachbezeichnung «Kräuterzubereitung» oder «Küchenkräuterzubereitung»
 lauten.
-
-32
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
 2 Mischungen von Vanillezucker und Vanillinzucker oder Vanillin sind als «Vanil-
 
 linzucker» zu bezeichnen.
@@ -2268,16 +2263,24 @@ Art. 101
 Kennzeichnung
 
 Bei Würze sind Angaben und Abbildungen, die auf Fleisch hinweisen, verboten.
+
+32
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
 Art. 102
+
+817.022.17
 
 Streuwürze
 
 1 Streuwürze ist ein festes, mischfähiges, auf Basis von Speisesalz hergestelltes
 
 Erzeugnis.
-2 Zur Erzielung einer besseren Rieselfähigkeit können Streuwürze weitere Zutaten,
+2 Ihr können weitere Zutaten, wie Hefe, Gemüse, Pilze und Gewürze, sowie zur
 
-wie Hefe, Gemüse, Pilze und Gewürze, sowie Zutaten, wie Stärke oder Fett, zugegeben werden.
+Erzielung einer besseren Rieselfähigkeit Zutaten wie Stärke oder Fett, zugegeben
+werden.12
 Art. 103
 
 Würzmischung
@@ -2302,11 +2305,6 @@ Weinessig: Gärungsessig, der ausschliesslich aus Wein hergestellt wird;
 b.
 
 Obstessig: Gärungsessig, der ausschliesslich aus Obstwein oder aus vergorenem Obstsaftkonzentrat hergestellt wird;
-33
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 c.
 
@@ -2328,6 +2326,8 @@ Gärung und Essigsäuregärung hergestellt wird.
 
 3 Gärungsessigmischungen sind:
 
+12
+
 a.
 
 Essigwein: Erzeugnis, das ausschliesslich aus Wein durch teilweise Essigsäuregärung oder durch Mischung von Weinessig und Wein hergestellt wird;
@@ -2345,7 +2345,15 @@ d.
 
 Gärungsessig mit aromatisierenden Zutaten wie Honig, Gewürzen oder deren Extrakten;
 
+Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1247).
+
+33
+
+817.022.17
 e.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Gärungsessig, dem ein oder mehrere Frucht- oder Beerensäfte zugegeben
 werden.
@@ -2358,8 +2366,6 @@ Art. 105
 Anforderungen an Gärungsessig
 
 1 Für Gärungsessig gelten folgende Anforderungen:
-
-34
 
 a.
 
@@ -2388,17 +2394,18 @@ f.
 
 Das Mischen von Gärungsessig mit Essigsäure ist verboten.
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
 2 Für die einzelnen Gärungsessigarten, ihre Rohstoffe und ihre Zutaten gelten zu-
 
 sätzlich folgende Anforderungen:
+
+13
+
+34
+
 a.
 
 Wein und Obstwein zur Essigherstellung müssen, ausgenommen der Essigstichigkeit und der Trübung, den Anforderungen von Titel 6 Kapitel 3
-und 7 der Verordnung des EDI vom 16. Dezember 201611 über Getränke genügen.
+und 7 der Verordnung des EDI vom 16. Dezember 201613 über Getränke genügen.
 
 b.
 
@@ -2421,6 +2428,12 @@ e.
 
 Das Aufspriten der Rohstoffe zur Herstellung von Gärungsessigarten ist verboten.
 
+SR 817.022.12
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
+817.022.17
+
 3 Für Gärungsessigmischungen gelten folgende Anforderungen:
 
 a.
@@ -2440,8 +2453,6 @@ Die Absätze 1 und 2 gelten sinngemäss.
 
 4 Für «Aceto Balsamico» gelten folgende Anforderungen:
 
-11
-
 a.
 
 Er muss einen Säuregehalt von mindestens 6 Gramm pro 100 ml aufweisen.
@@ -2455,21 +2466,14 @@ c.
 Er muss einen Gehalt an zuckerfreiem Extrakt von mindestens 30 g pro Liter
 aufweisen.
 
-SR 817.022.12
-
-35
-
-817.022.17
 Art. 106
-
-Lebensmittel und Gebrauchsgegenstände
 
 Kennzeichnung von Gärungsessig
 
 1 Alkoholessig und Mischungen von Gärungsessigarten können auch als «Tafel-
 
 essig» oder als «Speiseessig» bezeichnet werden.
-2 Zusätzlich zu den Angaben nach Artikel 3 LIV12 sind anzugeben:
+2 Zusätzlich zu den Angaben nach Artikel 3 LIV14 sind anzugeben:
 
 a.
 
@@ -2495,7 +2499,16 @@ Anforderungen an Essigsäure zu Speisezwecken
 prozent aufweisen.
 2 Aromatisierende Zusätze sind gestattet.
 
+14
+
+SR 817.022.16
+
+35
+
+817.022.17
 Art. 109
+
+Lebensmittel und Gebrauchsgegenstände
 
 Sachbezeichnung von Essigsäure zu Speisezwecken
 
@@ -2518,16 +2531,6 @@ Art. 111
 Anforderungen
 
 Senf muss die Anforderungen nach Anhang 11 erfüllen.
-
-12
-
-36
-
-SR 817.022.16
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
 
 6. Abschnitt: Mayonnaisen und Sojasauce
 Art. 112
@@ -2572,6 +2575,12 @@ Anforderungen an Sojasauce
 
 Sojasauce muss die Anforderungen nach Anhang 11 erfüllen.
 
+36
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
+817.022.17
+
 7. Abschnitt: Hefe und Nährhefe
 Art. 116
 
@@ -2591,12 +2600,7 @@ rehydratisiert werden muss.
 trockener Form dem Mehl direkt zugemischt werden kann.
 5 Flüssighefe ist Backhefe mit einem hohen Wassergehalt.
 
-37
-
-817.022.17
 Art. 117
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen an Hefe
 
@@ -2631,6 +2635,12 @@ Kennzeichnung von Nährhefe
 Auf den Packungen und Etiketten sind die Hefeart und die Behandlungsart anzugeben. Gibt es keine übliche Bezeichnung für die Hefeart oder ist sie nicht eindeutig,
 so muss die lateinische Bezeichnung angegeben werden.
 
+37
+
+817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
+
 8. Abschnitt:
 Tofu, Tempeh und andere Produkte aus Pflanzenproteinen
 Art. 120
@@ -2650,18 +2660,11 @@ Andere Produkte aus Pflanzenproteinen
 
 Andere Produkte aus Pflanzenproteinen sind Erzeugnisse, die aus Getreideproteinen
 oder Proteinen aus Hülsenfrüchten und aus weiteren rein pflanzlichen Zutaten hergestellt werden und die nicht Produkte nach Artikel 120 sind.
-
-38
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
 Art. 122
-
-817.022.17
 
 Sachbezeichnung von anderen Produkten aus Pflanzenproteinen
 
-Die Sachbezeichnung richtet sich nach Artikel 6 LIV13.
+Die Sachbezeichnung richtet sich nach Artikel 6 LIV15.
 
 11. Kapitel: Nachführen der Anhänge
 Art. 123
@@ -2676,33 +2679,48 @@ Art. 124
 Aufhebung anderer Erlasse
 
 Die folgenden Erlasse werden aufgehoben:
+
+15
+16
+17
+
+38
+
 1.
 
-die Verordnung des EDI vom 23. November 200514 über Zuckerarten, süsse
+die Verordnung des EDI vom 23. November 200516 über Zuckerarten, süsse
 Lebensmittel und Kakaoerzeugnisse;
 
 2.
 
-die Verordnung des EDI vom 23. November 200515 über Suppen, Gewürze
+die Verordnung des EDI vom 23. November 200517 über Suppen, Gewürze
 und Essig;
+
+SR 817.022.16
+[AS 2005 5909, 2006 4913, 2009 1977 2565, 2010 885]
+[AS 2005 5941, 2006 4917, 2009 1995]
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+
+817.022.17
 
 3.
 
-die Verordnung des EDI vom 23. November 200516 über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse;
+die Verordnung des EDI vom 23. November 200518 über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse;
 
 4.
 
-die Verordnung des EDI vom 23. November 200517 über Speisepilze und
+die Verordnung des EDI vom 23. November 200519 über Speisepilze und
 Hefe;
 
 5.
 
-die Verordnung des EDI vom 23. November 200518 über Obst, Gemüse,
+die Verordnung des EDI vom 23. November 200520 über Obst, Gemüse,
 Konfitüre und konfitüreähnliche Produkte;
 
 6.
 
-die Verordnung des EDI vom 23. November 200519 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse.
+die Verordnung des EDI vom 23. November 200521 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse.
 
 Art. 125
 
@@ -2710,17 +2728,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-13
-14
-15
-16
-17
 18
 19
+20
+21
 
-SR 817.022.16
-[AS 2005 5909, 2006 4913, 2009 1977 2565, 2010 885]
-[AS 2005 5941, 2006 4917, 2009 1995]
 [AS 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
 [AS 2005 6017, 2008 995]
 [AS 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
@@ -2732,7 +2744,7 @@ SR 817.022.16
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 1
+Anhang 122
 (Art. 3)
 
 Liste der Pflanzen, Pflanzenteile und daraus hergestellter Zubereitungen, deren Verwendung in Lebensmitteln
@@ -2761,15 +2773,12 @@ Arum spp.
 Asarum europaeum L.
 Aspidosperma quebrachoblanco SCHLECHT.
 Atropa belladonna L.
+Azadirachta indica A.Juss.
 Banisteriopsis caapi (SPRUCE ex GRISEB.)
 MORTON
 Brugmansia spp.
 Bryonia spp.
 Buxus sempervirens L.
-Cassia senna L.
-Catharanthus roseus (L.) G. DON
-Caulophyllum thalictroides (L.) MICHX.
-Cephaelis ipecacuanha (BROT.) A. RICH.
 
 Eisenhut, blauer
 Kalmus
@@ -2789,6 +2798,7 @@ Aronstab-Arten
 Haselwurz
 Quebrachobaum
 Tollkirsche
+Niembaum
 Banisteriopsis caapi
 
 Alle Pflanzenteile
@@ -2809,25 +2819,22 @@ Alle Pflanzenteile
 Alle Pflanzenteile
 Rinde, Holz
 Alle Pflanzenteile
+Blätter, Samen
 Rinde, Holz
 
 Engelstrompete-Arten
 Zaunrübe
 Buchsbaum, immergrüner
-Senna
-Madagaskar-Immergrün
-Hahnenfuss, blau
-Brechwurzel
 
 Alle Pflanzenteile
 Alle Pflanzenteile
 Alle Pflanzenteile
-Blatt, Frucht
-Alle Pflanzenteile
-Alle Pflanzenteile
-Wurzel
+
+22
 
 40
+
+Bereinigt gemäss Ziff. II der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
 
 Bemerkungen
 
@@ -2845,6 +2852,10 @@ Deutsche Bezeichnung
 
 Pflanzenteile
 
+Cassia senna L.
+Catharanthus roseus (L.) G. DON
+Caulophyllum thalictroides (L.) MICHX.
+Cephaelis ipecacuanha (BROT.) A. RICH.
 Chelidonium majus L.
 Cheiranthus cheiri L.
 Chenopodium ambrosioides L. var. Anthelminticum A. GRAY
@@ -2875,15 +2886,19 @@ Erysimum cheiri (L.) CRANTH
 Euphorbia spp.
 Galanthus spp
 Galega officinalis L
-Gelsemium sempervirens (L.) JAUME ST:-HIL.
-Genista tinctoria L.
-Gloriosa superba L. und Gloriosa rothschildiana
-O’BRIEN. und Gloriosa simplex L.
 
+Senna
+Madagaskar-Immergrün
+Hahnenfuss, blau
+Brechwurzel
 Schöllkraut
 Goldlack
 Epazote
 
+Blatt, Frucht
+Alle Pflanzenteile
+Alle Pflanzenteile
+Wurzel
 Kraut
 Alle Pflanzenteile
 Alle Pflanzenteile
@@ -2937,17 +2952,11 @@ Goldlack
 Euphorbia-Arten
 Schneeglöckchen
 Geissraute
-Gelsemium
-Färberginster
-Hakenlilie
 
 Alle Pflanzenteile
 Alle Pflanzenteile
 Alle Pflanzenteile
 Alle Pflanzenteile
-Alle Pflanzenteile
-Wurzelstock
-Blüte
 Alle Pflanzenteile
 
 41
@@ -2964,6 +2973,10 @@ Deutsche Bezeichnung
 
 Pflanzenteile
 
+Gelsemium sempervirens (L.) JAUME ST:-HIL.
+Genista tinctoria L.
+Gloriosa superba L. und Gloriosa rothschildiana
+O’BRIEN. und Gloriosa simplex L.
 Gratiola officinalis L.
 Griffonia simplicifolia Baill.
 Gymnema silvestre (WILLD.) R. BR.
@@ -2994,10 +3007,14 @@ Pausinystalia yohimbe (K.SCHUM.) PIERRE ex
 BEILLE
 Peganum harmala L.
 Petasites spp.
-Physostigma venenosum BALFOUR
-Phytolacca americana L.
-Pilocarpus jaborandi HOLMES
-Piper methysticum G. FORST.
+
+Gelsemium
+Färberginster
+Hakenlilie
+
+Wurzelstock
+Blüte
+Alle Pflanzenteile
 
 Gottesgnadenkraut
 Griffonia
@@ -3057,17 +3074,9 @@ Alle Pflanzenteile
 
 Steppenraute
 Pestwurz-Arten
-Calabarbohne
-Kermesbeere, amerikanische
-Jaborandi
-Kava-Kava
 
 Alle Pflanzenteile
 Alle Pflanzenteile
-Samen
-Frucht
-Blatt
-Wurzelstock
 
 42
 
@@ -3087,9 +3096,17 @@ Deutsche Bezeichnung
 
 Pflanzenteile
 
+Physostigma venenosum BALFOUR
+Phytolacca americana L.
+Pilocarpus jaborandi HOLMES
+Piper methysticum G. FORST.
 Podophyllum peltatum L.
 Polygonatum multiflorum (L.) ALL.
 
+Calabarbohne
+Kermesbeere, amerikanische
+Jaborandi
+Kava-Kava
 Maiapfel
 Weisswurz, vielblütiger, Salomonssiegel
 Psychotria viridis
@@ -3102,6 +3119,10 @@ Faulbaum
 Cascararinde
 Rhabarber
 
+Samen
+Frucht
+Blatt
+Wurzelstock
 Wurzel, Harz
 Alle Pflanzenteile
 Alle Pflanzenteile
@@ -3138,10 +3159,6 @@ Brechnuss
 Iboga
 Schmerwurz
 Rainfarn
-Eibe
-Edelgamander
-Schellenbaum
-Thuja-Arten
 
 Alle Pflanzenteile
 Alle Pflanzenteile
@@ -3155,10 +3172,6 @@ Samen
 Wurzel
 Alle Pflanzenteile
 Blüte, Kraut
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
 
 Psychotria viridis RUIZ et PAV.
 Pteridium aquilinum (L.) KUHN
@@ -3187,16 +3200,10 @@ Strychnos nux vomica L.
 Tabernanthe iboga BAILL.
 Tamus communis L.
 Tanacetum vulgare L.
-Taxus spp.
-Teucrium chamaedrys L.
-Thevetia peruviana (PERS.) K. SCHUM.
-Thuja spp.
 
 43
 
 Bemerkungen
-
-Ausgenommen Samenmantel
 
 817.022.17
 
@@ -3208,6 +3215,12 @@ Deutsche Bezeichnung
 
 Pflanzenteile
 
+Bemerkungen
+
+Taxus spp.
+Teucrium chamaedrys L.
+Thevetia peruviana (PERS.) K. SCHUM.
+Thuja spp.
 Urginea maritima (L) BAKER
 Veratrum album L.
 Viburnum lantana L.
@@ -3219,6 +3232,10 @@ Roem-Schu
 Wisteria spp.
 Xysmalobium undulatum (L.) R. BR.
 
+Eibe
+Edelgamander
+Schellenbaum
+Thuja-Arten
 Meerzwiebel
 Germer, weisser
 Schneeball, wolliger
@@ -3227,6 +3244,10 @@ Immergrün, kleines
 Mistel
 Voacanga
 
+Alle Pflanzenteile
+Alle Pflanzenteile
+Alle Pflanzenteile
+Alle Pflanzenteile
 Zwiebel
 Wurzelstock
 Alle Pflanzenteile
@@ -3234,6 +3255,8 @@ Alle Pflanzenteile
 Kraut
 Frucht, Kraut
 Alle Pflanzenteile
+
+Ausgenommen Samenmantel
 
 Blauregen-Arten
 Uzara
@@ -3243,790 +3266,32 @@ Wurzel
 
 44
 
-Bemerkungen
-
 Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
 
-Anhang 2
+Anhang 223
 (Art. 9 Bst. d und 10 Abs. 2)
 
-Anforderungen an Olivenöle
-Teil A
-1. Vorbemerkungen zu den Tabellen
-1.1
+Anforderungen an Olivenöle und Oliventresteröle
+Für Olivenöl und Oliventresteröl gelten die Anforderungen nach Anhang I der
+Verordnung (EWG) Nr. 2568/9124. Es gelten die Probenahme- und Analysemethoden nach den Anhängen Ia und II–XX derselben Verordnung.
 
-Die Analyseergebnisse müssen bis auf die gleiche Anzahl Dezimalstellen
-wie die für jedes Merkmal vorgesehenen Werte angegeben werden. Weist
-die nächstfolgende Dezimalstelle mehr als vier Stellen auf, so ist die angegebene letzte Stelle hinter dem Komma aufzurunden.
+23
+24
 
-1.2
-
-Auch wenn nur ein einziges Merkmal nicht mit der vorgesehenen Höchstkonzentration übereinstimmt, muss das Öl einer anderen Kategorie zugeordnet oder als nicht seinen Reinheitskriterien entsprechend erklärt werden.
-
-1.3
-
-Die mit einem Sternchen (*) gekennzeichneten Ölqualitätsmerkmale bedeuten:
-a. im Falle von Lampantöl, dass die betreffenden Grenzwerte nicht alle
-gleichzeitig erfüllt werden müssen;
-b. im Falle nativer Olivenöle, dass die Nichterfüllung der Höchstkonzentration auch nur eines einzigen Merkmals eine Umstufung innerhalb der
-Kategorie der nativen Olivenöle zur Folge hat.
-
-1.4
-
-Die mit zwei Sternchen (**) gekennzeichneten Ölqualitätsmerkmale bedeuten im Fall der betreffenden Oliventresteröle, dass die jeweiligen Höchstkonzentrationen nicht alle gleichzeitig eingehalten werden müssen.
+Fassung gemäss Ziff. II der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1247).
+Verordnung (EWG) Nr. 2568/91 der Kommission vom 11. Juli 1991 über die Merkmale
+von Olivenölen und Oliventresterölen sowie die Verfahren zu ihrer Bestimmung,
+ABl. L 248 vom 5.9.1991, S. 1; zuletzt geändert durch Delegierte Verordnung (EU)
+Nr. 2016/2095, ABl. L 326 vom 1.12.2016, S. 1.
 
 45
 
 817.022.17
 
 Lebensmittel und Gebrauchsgegenstände
-
-2. Tabelle 1
-Säuregehalt
-(%) (*)
-
-Peroxidzahl meq
-O2/kg (*)
-
-Wachse
-mg/kg
-(**)
-
-2 Glycerinmonopalmitat
-(%)
-
-Stigmastadien
-mg/kg [1]
-
-ECN42-Differenz
-zwischen HPLCMesswert und
-theoretischer
-Berechnung
-
-K232
-(*)
-
-1. Natives Olivenöl FAEEs ≤ 40 mg/kg
-extra
-(Erntejahr 2013–2014) [2]
-FAEEs ≤ 35 mg/kg
-(Erntejahr 2014–2016)
-FAEEs ≤ 30 mg/kg
-(Erntejahre nach 2016)
-
-≤ 0,8
-
-≤ 20
-
-C42 + C44
-+ C46
-≤ 150
-
-≤ 0,9 wenn
-Gesamtgehalt an
-Palmitinsäure
-≤ 14 %
-
-≤ 0,05
-
-≤ |0,2|
-
-≤ 2,50 ≤ 0,22 ≤ 0,01
-
-Md = 0
-
-Mf > 0
-
-2. Natives Olivenöl –
-
-≤ 2,0
-
-≤ 0,05
-
-≤ |0,2|
-
-≤ 2,60 ≤ 0,25 ≤ 0,01
-
-Md ≤ 3,5
-
-Mf > 0
-
-≤ 0,50
-
-≤ |0,3|
-
-–
-
-Md > 3,5 [4]
-
-–
-
-Kategorie
-
-Fettsäureethylester
-(FAEE) (*)
-
-K268
-oder
-K270
-(*)
-
-Delta-K Sensorische
-(*)
-Prüfung
-Fehlermedian
-(Md) (*)
-
-Sensorische
-Prüfung
-Fruchtigkeitsmedian
-(Mf) (*)
-
-≤ 1,0 wenn
-Gesamtgehalt an
-Palmitinsäure
-> 14 %
-≤ 20
-
-C42 + C44
-+ C46
-≤ 150
-
-≤ 0,9 wenn
-Gesamtgehalt an
-Palmitinsäure
-≤ 14 %
-≤ 1,0 wenn
-Gesamtgehalt an
-Palmitinsäure
-> 14 %
-
-3. Lampantöl
-
-–
-
-> 2,0
-
-—
-
-C40 + C42
-+ C44 +
-C46 ≤ 300
-[3]
-
-≤ 0,9 wenn
-Gesamtgehalt an
-Palmitinsäure
-≤ 14 %
-≤ 1,1 wenn
-Gesamtgehalt an
-Palmitinsäure
-> 14 %
-
-46
-
-–
-
-–
-
-817.022.17
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Kategorie
-
-Fettsäureethylester
-(FAEE) (*)
-
-Säuregehalt
-(%) (*)
-
-Peroxidzahl meq
-O2/kg (*)
-
-Wachse
-mg/kg
-(**)
-
-2 Glycerinmonopalmitat
-(%)
-
-4. Raffiniertes
-Olivenöl
-
-–
-
-≤ 0,3
-
-≤5
-
-C40 + C42 ≤ 0,9 wenn
-+ C44 +
-Gesamtgehalt an
-C46 ≤ 350 Palmitinsäure
-≤ 14 %
-
-Stigmastadien
-mg/kg [1]
-
-ECN42-Differenz
-zwischen HPLCMesswert und
-theoretischer
-Berechnung
-
-K232
-(*)
-
-K268
-oder
-K270
-(*)
-
-Delta-K Sensorische
-(*)
-Prüfung
-Fehlermedian
-(Md) (*)
-
-Sensorische
-Prüfung
-Fruchtigkeitsmedian
-(Mf) (*)
-
-–
-
-≤ |0,3|
-
-–
-
-≤ 1,10 ≤ 0,16
-
-–
-
-–
-
-–
-
-≤ |0,3|
-
-–
-
-≤ 0,90 ≤ 0,15
-
-–
-
-–
-
-–
-
-–
-
-≤ 1,1 wenn
-Gesamtgehalt an
-Palmitinsäure
-> 14 %
-5. Olivenöl – beste- –
-hend aus raffinierten und nativen
-Olivenölen
-
-≤ 1,0
-
-≤ 15
-
-C40 + C42 ≤ 0,9 wenn
-Gesamtgehalt an
-+ C44 +
-C46 ≤ 350 Palmitinsäure
-≤ 14 %
-≤ 1,0 wenn
-Gesamtgehalt an
-Palmitinsäure
-> 14 %
-
-6. Rohes Oliventresteröl
-
-–
-
-–
-
-–
-
-C40 + C42 ≤ 1,4
-+ C44 +
-C46 > 350
-[6]
-
-–
-
-≤ |0,6|
-
-–
-
-–
-
-7. Raffiniertes
-Oliventresteröl
-
-–
-
-≤ 0,3
-
-≤5
-
-C40 + C42 ≤ 1,4
-+ C44 +
-C46 > 350
-
-–
-
-≤ |0,5|
-
-–
-
-≤ 2,00 ≤ 0,20
-
-–
-
-–
-
-8. Oliventresteröl
-
-–
-
-≤ 1,0
-
-≤ 15
-
-C40 + C42 ≤ 1,2
-+ C44 +
-C46 > 350
-
-–
-
-≤ |0,5|
-
-–
-
-≤ 1,70 ≤ 0,18
-
-–
-
-–
-
-47
-
-–
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-3. Tabelle 2
-Kategorie
-
-Zusammensetzung der Fettsäuren [6]
-Myristinsäure
-(%)
-
-Summe
-transisomere
-Ölsäure
-(%)
-
-Summe
-transisomere
-Linol- und
-Linolensäure (%)
-
-Zusammensetzung der Sterine
-Cholesterin (%)
-
-Brassicasterin
-(%)
-
-CampStigmasesterin [7] terin (%)
-(%)
-
-App. βDelta-7Sitosterin Stigma(%) [8]
-stenol [7]
-(%)
-
-Sterine
-insges.
-(mg/kg)
-
-Erythrodiol und
-Uvaol
-(%) (**)
-
-Linolen- ArachEicosen- Behensäure
-ninsäure säure
-säure
-(%)
-(%)
-(%)
-(%)
-
-Lignocerinsäure
-(%)
-
-1. Natives
-≤ 0,03
-Olivenöl extra
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,05
-
-≤ 0,05
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-2. Natives
-Olivenöl
-
-≤ 0,03
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,05
-
-≤ 0,05
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-3. Lampantöl
-
-≤ 0,03
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,10
-
-≤ 0,10
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-–
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5 [9]
-
-4. Raffiniertes ≤ 0,03
-Olivenöl
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,30
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-5. Olivenöl – ≤ 0,03
-bestehend aus
-raffinierten
-und nativen
-Olivenölen
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,30
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-6. Rohes
-Oliventresteröl
-
-≤ 0,03
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,10
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-–
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 2500
-
-> 4,5 [10]
-
-7. Raffiniertes ≤ 0,03
-Oliventresteröl
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,40
-
-≤ 0,35
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1800
-
-> 4,5
-
-8. Oliventresteröl
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,40
-
-≤ 0,35
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1600
-
-> 4,5
-
-48
-
-≤ 0,03
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-4. Fussnoten zu den Tabellen
-[1]
-
-Summe der mittels Kapillarsäule (nicht) abtrennbaren Isomere.
-
-[2]
-
-Diese Höchstkonzentration gilt für ab dem 1. März 2014 erzeugte Olivenöle.
-
-[3]
-
-Öl mit einem Wachsgehalt zwischen 300 mg/kg und 350 mg/kg wird als Lampantöl eingestuft, wenn der Gesamtgehalt an aliphatischen
-Alkoholen höchstens 350 mg/kg oder der Gehalt an Erytrodiol und Uvaol höchstens 3,5 % beträgt.
-
-[4]
-
-Oder wenn der Fehlermedian höchstens 3,5 beträgt oder der Fruchtigkeitsmedian gleich 0 ist.
-
-[5]
-
-Öl mit einem Wachsgehalt zwischen 300 mg/kg und 350 mg/kg wird als rohes Oliventresteröl eingestuft, wenn der Gesamtgehalt an
-aliphatischen Alkoholen über 350 mg/kg und der Gehalt an Erytrodiol und Uvaol über 3,5 % beträgt.
-
-[6]
-
-Gehalt an anderen Fettsäuren (%): Palmitinsäure: 7,50–20,00; Palmitoleinäure: 0,30–3,50; Heptadecansäure: ≤ 0,30; Heptadecensäure:
-≤ 0,30; Stearinsäure: 0,50–5,00; Ölsäure: 55,00–83,00; Linolsäure: 2,50–21,00.
-
-[7]
-
-Siehe Teil B dieses Anhangs.
-
-[8]
-
-App. β-Sitosterin: Delta-5,23-Stigmastadienol + Clerosterin + Beta-Sitosterin + Sitostanol + Delta-5-Avenasterin + Delta-5,24-Stigmastadienol.
-
-[9]
-
-Öl mit einem Wachsgehalt zwischen 300 mg/kg und 350 mg/kg wird als Lampantöl eingestuft, wenn der Gesamtgehalt an aliphatischen
-Alkoholen höchstens 350 mg/kg oder der Gehalt an Erytrodiol und Uvaol höchstens 3,5 % beträgt.
-
-[10]
-
-Öl mit einem Wachsgehalt zwischen 300 mg/kg und 350 mg/kg wird als rohes Oliventresteröl eingestuft, wenn der Gesamtgehalt an
-aliphatischen Alkoholen über 350 mg/kg oder der Gehalt an Erytrodiol und Uvaol über 3,5 % beträgt.
-
-49
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-Teil B
-Schematisierter Entscheidungsablauf
-1.
-
-Entscheidungsablauf Campesterin für native Olivenöle und native Olivenöle
-extra:
-
-Die übrigen Parameter müssen die in dieser Verordnung festgelegten Grenzwerte einhalten.
-2.
-
-Entscheidungsablauf Delta-7-Stigmastenol für:
-Native Olivenöle extra und native Olivenöle
-
-Die übrigen Parameter müssen die in dieser Verordnung festgelegten Grenzwerte einhalten.
-3.
-
-50
-
-Entscheidungsablauf für Oliventresteröle (roh und raffiniert):
-
-817.022.17
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 Anhang 3
 (Art. 19 Abs. 1)
@@ -4078,6 +3343,9 @@ min. 33 Massenprozent
 3. Milcheis
 Milcheis, Milchglace oder Ice Milk ist Speiseeis, das nach den Vorschriften für
 Rahmeis hergestellt ist und folgende Anforderungen erfüllt:
+
+46
+
 a.
 
 Milchfettgehalt
@@ -4096,11 +3364,9 @@ Gesamttrockenmasse
 
 min. 30 Massenprozent
 
-51
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 4. Sorbet
 Sorbet ist Speiseeis, das folgende Anforderungen erfüllt:
@@ -4159,11 +3425,11 @@ min. 30 Massenprozent
 Softeis oder Soft Ice ist halbgefrorenes Speiseeis, das zum unmittelbaren Genuss
 bestimmt ist.
 
-52
+47
 
 817.022.17
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 4
 (Art. 31 und 34 Abs. 7)
@@ -4208,8 +3474,6 @@ F.H. Møller) Singer
 
 Synonyme Pilznamen lateinisch
 
-Pilzname deutsch
-
 Champignons, Egerlinge
 Schafchampignon,
 Weisser Anis-Champignon, Gemeiner AnisChampignon
@@ -4246,8 +3510,14 @@ Albatrellus ovinus
 Scutiger ovinus
 (Schaeff.) Murrill
 
+48
+
+Pilzname deutsch
+
 Ackerlinge, Erdschüpplinge
 Südlicher Ackerling
+Porlinge
+Schafporling
 
 Bemerkungen
 
@@ -4258,18 +3528,13 @@ B
 
 A
 
-Porlinge
-Schafporling
-
-53
-
-817.022.17
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 Pilzname lateinisch
 
-Lebensmittel und Gebrauchsgegenstände
-
 Synonyme Pilznamen lateinisch
+
+817.022.17
 
 Pilzname deutsch
 
@@ -4314,8 +3579,6 @@ Cantharellus cibarius Fr.
 Cantharellus cinereus
 Pers.
 
-54
-
 Ohrlappenpilz
 Judasohr
 Vielhaariges Judasohr
@@ -4339,6 +3602,11 @@ Schaeff.
 Boletus edulis Bull.
 
 Bemerkungen
+
+D
+
+A
+A
 
 Röhrlinge
 Schwarzhütiger Steinpilz, Bronzeröhrling
@@ -4368,21 +3636,18 @@ Goldstieliger Leistling
 Eierschwamm, Pfifferling
 Grauer Leistling
 
-D
+49
 
-A
-A
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+817.022.17
 
 Pilzname lateinisch
 
 Cantharellus tubaeformis
 (Bull.) Fr.
 
-Synonyme Pilznamen lateinisch
+Lebensmittel und Gebrauchsgegenstände
 
-817.022.17
+Synonyme Pilznamen lateinisch
 
 Pilzname deutsch
 
@@ -4474,25 +3739,25 @@ Gomphus
 Gomphus clavatus
 (Pers.: Fr.) Gray
 
-Kupferroter Gelbfuss
+50
 
-B
+Kupferroter Gelbfuss
 
 Schweinsohr
 
-55
+B
 
-817.022.17
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 Pilzname lateinisch
-
-Lebensmittel und Gebrauchsgegenstände
 
 Synonyme Pilznamen lateinisch
 
 Grifola
 Grifola frondosa (Dicks.)
 Gray
+
+817.022.17
 
 Pilzname deutsch
 
@@ -4540,8 +3805,6 @@ Lactarius semisanguifluus
 R. Heim & Leclair
 Lactarius volemus (Fr.) Fr.
 
-56
-
 A
 
 B
@@ -4563,6 +3826,8 @@ Cooke
 
 Stockschwämmchen
 
+B
+
 Bläulinge, Lacktrichterlinge
 Violetter Lacktrichterling, Amethystfarbiger
 Lacktrichterling
@@ -4579,9 +3844,9 @@ Weinroter KiefernReizker
 Spangrüner KiefernReizker
 Brätling
 
-B
+51
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+817.022.17
 
 Pilzname lateinisch
 
@@ -4611,6 +3876,8 @@ Cooke
 Lepista saeva (Fr.)
 P.D. Orton
 
+Lebensmittel und Gebrauchsgegenstände
+
 Synonyme Pilznamen lateinisch
 
 Calvatia gigantea
@@ -4623,7 +3890,7 @@ Lyophyllum fumosum
 Lyophyllum ulmarium
 (Bull.) Kühner
 
-Pilzname deutsch
+52
 
 Bemerkungen
 
@@ -4658,7 +3925,7 @@ Lyophyllum
 Lyophyllum decastes (Fr.)
 Singer
 
-817.022.17
+Pilzname deutsch
 
 A
 
@@ -4687,9 +3954,7 @@ Ulmen-Rasling, Buchenpilz, Shimeji-Pilz
 
 A
 
-57
-
-817.022.17
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 Pilzname lateinisch
 
@@ -4699,9 +3964,9 @@ Macrolepiota procera
 Macrolepiota rhacodes
 (Vittad.) Singer
 
-Lebensmittel und Gebrauchsgegenstände
-
 Synonyme Pilznamen lateinisch
+
+Pilzname deutsch
 
 Bemerkungen
 
@@ -4721,7 +3986,7 @@ Morchella esculenta
 Morchella semilibera
 DC.: Fr.
 
-Pilzname deutsch
+817.022.17
 
 Schwindlinge
 Nelken-Schwindling,
@@ -4781,7 +4046,7 @@ Russula integra L. Fr.
 Russula mustelina Fr.
 Russula vesca Fr.
 
-58
+B
 
 Zigeuner, Reifpilz
 Täublinge
@@ -4790,18 +4055,18 @@ Brauner LederTäubling
 Wiesel-Täubling
 Fleischroter SpeiseTäubling
 
-B
+53
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+817.022.17
 
 Pilzname lateinisch
+
+Lebensmittel und Gebrauchsgegenstände
 
 Synonyme Pilznamen lateinisch
 
 Russula virescens
 (Schaeff.) Fr.
-
-817.022.17
 
 Pilzname deutsch
 
@@ -4890,6 +4155,8 @@ Tricholoma matsutake
 Tricholoma portentosum
 (Fr.) Quél.
 
+54
+
 Boudiers Wüstentrüffel
 
 Tricholoma caligatum
@@ -4902,16 +4169,12 @@ Kytövuori
 Schwarzfaseriger
 Ritterling
 
-59
-
-817.022.17
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 Pilzname lateinisch
 
 Tuber
 Tuber aestivum Vittad.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Synonyme Pilznamen lateinisch
 
@@ -4942,7 +4205,7 @@ Xerocomus chrysenteron
 Xerocomus subtomentosus
 (L.) Fr.
 
-60
+Pilzname deutsch
 
 Bemerkungen
 
@@ -4967,7 +4230,7 @@ Volvariella
 Volvariella esculenta
 (Massee) Singer
 
-Pilzname deutsch
+817.022.17
 
 Verpel
 Böhmische Verpel,
@@ -4977,16 +4240,19 @@ Volvariella volvacea
 
 Scheidlinge
 Reisstroh-Scheidling
+
+B
+
 Filzröhrlinge
 Maronen-Röhrling
 Rotfuss-Röhrling
 Ziegenlippe
 
-B
+55
 
 817.022.17
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 5
 (Art. 35)
@@ -5108,18 +4374,18 @@ b)
 c)
 d)
 
-d)
+56
 
 Verunreinigungen pflanzlicher Herkunft
 inkl. anhaftender Kompost
 Gattung Boletus (Steinpilze)
 Differenz zu 15 Prozent Gesamtfehler
 
-61
+d)
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anhang 6
 (Art. 50, 51 Abs. 1–4, 52 Abs. 1, 53 Abs. 1 ,3 und 4, 54 Abs. 1 Bst. a und 2 Bst. a–c
@@ -5163,8 +4429,6 @@ Erzeugnis aus zu Pulver verarbeiteten, gereinigten, geschälten und gerösteten 
 a.
 b.
 
-62
-
 Gehalt an Kakaobutter (bezogen auf die Trockenmasse)
 
 min. 20 Massenprozent
@@ -5173,9 +4437,11 @@ Wassergehalt
 
 max. 9 Massenprozent
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+57
 
 817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 5.2 Fettarmes Kakaopulver (mageres Kakaopulver, fettarmer oder
 magerer Kakao, stark entöltes Kakaopulver, stark entölter Kakao)
@@ -5208,6 +4474,9 @@ stark entölt ist.
 6. Erzeugnisse auf der Basis von Schokolade
 6.1 Schokolade, einschliesslich Haushaltsschokolade
 Erzeugnis aus Kakaokernen, Kakaomasse, Kakaopulver oder fettarmem Kakaopulver und Zuckerarten mit oder ohne Zugabe von Kakaobutter mit folgenden Merkmalen (vorbehältlich Ziffern 6.2–6.4; Berechnung nach Art. 52):
+
+58
+
 a.
 
 Gesamtkakaotrockenmasse
@@ -5226,11 +4495,9 @@ entölte oder fettfreie Kakaotrockenmasse
 
 mindestens 14 Massenprozent
 
-63
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 6.2 Schokoladestreusel, Schokoladeflocken
 Wird die Bezeichnung Schokolade mit dem Ausdruck «-streusel» oder «-flocken»
@@ -5297,9 +4564,6 @@ mindestens 20 Massenprozent und
 höchstens 40 Massenprozent (bezogen auf das Endprodukt)
 
 6.4.2 Folgende Zusätze sind zulässig:
-
-64
-
 a.
 
 Milch und/oder aus verdampfter Milch stammende Milchtrockenmasse in
@@ -5311,9 +4575,11 @@ Mandeln, Haselnüsse und andere Nüsse, ganz oder in Stücken, wenn das
 Gewicht dieser Zusätze, einschliesslich der gemahlenen Haselnüsse, 60 %
 des Gesamtgewichts des Erzeugnisses nicht übersteigt.
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+59
 
 817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 7. Erzeugnisse auf der Basis von Milchschokolade
 7.1 Milchschokolade
@@ -5379,13 +4645,13 @@ Wird die Bezeichnung Milchschokolade mit dem Ausdruck «-kuvertüre» oder
 Gesamtfettgehalt
 (aus Kakaobutter und Milchfett)
 
+60
+
 mindestens 31 Massenprozent
 
-65
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 7.4 Gianduja-Haselnussmilchschokolade
 7.4.1 Wird die Bezeichnung Milchschokolade mit dem Ausdruck «Gianduja»Haselnuss- oder mit einer von «Gianduja» abgeleiteten Bezeichnung ergänzt, so
@@ -5431,13 +4697,13 @@ Wird in der Bezeichnung «Milchschokolade» das Wort «Milch-» durch das Wort
 «Magermilch» ersetzt, so muss das Erzeugnis aus Milchschokolade folgende Merkmale aufweisen (Berechnung nach Art. 52):
 Milchfett
 
-66
-
 höchstens 1 Massenprozent
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+61
 
 817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 8. Haushaltsmilchschokolade
 Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Milch oder Milcherzeugnissen,
@@ -5506,11 +4772,11 @@ mindestens 25 Massenprozent
 10.2 Backwaren, feine Backwaren oder Feinbackwaren oder Speiseeis, die eine
 Aussenschicht aufweisen, fallen nicht unter diese Bestimmung.
 
-67
+62
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 11. Chocolate a la taza
 Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Mehl oder Weizen-, Reis- oder
@@ -5591,9 +4857,6 @@ mindestens 25 Massenprozent (Berechnung nach Art. 52).
 14. Dunkle Schokoladeüberzugsmasse, dunkle Kuvertüre oder
 dunkle Couverture
 Erzeugnis aus Schokolade mit folgenden Merkmalen:
-
-68
-
 a.
 
 Kakaobutter
@@ -5606,9 +4869,11 @@ entölte Kakaotrockenmasse
 
 mindestens 16 Massenprozent
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+63
 
 817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 15. Weisse Schokoladeüberzugsmasse, weisse Kuvertüre oder
 weisse Couverture
@@ -5652,11 +4917,11 @@ Wasserglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Wasser.
 19. Fettglasuren
 Fettglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Pflanzenoder Milchfett.
 
-69
+64
 
 817.022.17
 
-Lebensmittel und Gebrauchsgegenstände
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 Anhang 7
 (Art. 51 Abs. 2)
@@ -5668,7 +4933,7 @@ Die pflanzlichen Fette sind einzeln oder als Mischungen Kakaobutteräquivalente 
 
 1.1
 
-Es sind nicht-laurinsäurehaltige pflanzliche Fette, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt20
+Es sind nicht-laurinsäurehaltige pflanzliche Fette, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt25
 sind.
 
 1.2
@@ -5687,9 +4952,7 @@ verwendet werden:
 
 3.
 
-20
-
-70
+25
 
 übliche Bezeichnung der pflanzlichen Fette
 
@@ -5726,9 +4989,11 @@ In Schokolade, die für die Herstellung von Eiscreme und ähnlichen gefrorenen E
 
 P (Palmitinsäure); O (Oelsäure), St (Stearinsäure)
 
+65
+
 817.022.17
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 8
 (Art. 57 Abs. 3 und 59)
@@ -5776,15 +5041,15 @@ min. 2,5 Massenprozent
 4. Rahmbonbon
 Gehalt an Milchfett
 
+66
+
 min. 4
 
 Massenprozent
 
-71
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anhang 9
 (Art. 80, 81 Abs. 1, 82 Abs. 1 und 2)
@@ -5838,9 +5103,6 @@ der Trocknung. Charakteristisch sind die mit einem Melassefilm überzogenen Sacc
 
 4. Flüssigzucker
 Wässrige Lösung von Saccharose mit folgenden Merkmalen:
-
-72
-
 a.
 
 Trockenmasse
@@ -5863,9 +5125,11 @@ Leitfähigkeitsasche
 max. 0,1 Massenprozent
 (bezogen auf die Trockenmasse)
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+67
 
 817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 5. Invertflüssigzucker
 Wässrige Lösung von teilweise durch Hydrolyse invertierter Saccharose, in der der
@@ -5924,6 +5188,9 @@ max. 0,4 Massenprozent
 7. Glukosesirup
 Gereinigte und konzentrierte Lösung von zur Ernährung geeigneten, aus Stärke oder
 Inulin gewonnenen Sacchariden mit folgenden Merkmalen:
+
+68
+
 a.
 
 Trockenmasse
@@ -5950,11 +5217,10 @@ Gehalt an Fruktose
 
 max. 5 Massenprozent
 (bezogen auf die Trockenmasse)
-73
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 8. getrockneter Glukosesirup
 Teilweise getrockneter Glukosesirup mit folgenden Merkmalen:
@@ -6012,9 +5278,6 @@ Massenprozent
 
 10. Glukose, Traubenzucker oder Dextrose, kristallwasserfrei
 Gereinigte und kristallisierte D-Glukose ohne Kristallwasser mit folgenden Merkmalen:
-
-74
-
 a.
 
 Gehalt an Glukose
@@ -6037,9 +5300,11 @@ max. 0,25 Massenprozent
 
 Massenprozent
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+69
 
 817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 11. Fruchtzucker, Fruktose oder Laevulose
 Gereinigte und kristallisierte D-Fruktose mit folgenden Merkmalen:
@@ -6084,11 +5349,11 @@ min. 99 Massenprozent
 13. Malzzucker oder Maltose
 Malzzucker oder Maltose ist die Zuckerart, die durch enzymatische Spaltung stärkehaltiger Rohstoffe gewonnen wird.
 
-75
+70
+
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anhang 10
 (Art. 83 Abs. 2, 85 Abs. 5, 86 und 90)
@@ -6112,13 +5377,13 @@ Massenprozent
 2. Zuckerarten in tablettierter Form
 Gehalt an Kakaobutter, Stärke und zulässigen Zusatzstoffen
 
-76
-
 max. 5 Massenprozent
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+71
 
 817.022.17
+
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 11
 (Art. 92, 97, 100, 111 und 115)
@@ -6168,6 +5433,9 @@ Gehalt an Vanillin
 min. 2 Massenprozent
 
 6. Würze
+
+72
+
 a.
 
 Dichte
@@ -6192,11 +5460,9 @@ Speisesalzgehalt
 
 höchstens 50 Massenprozent (bezogen auf die Trockenmasse)
 
-77
+Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
 
 817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
 
 7. Senf
 Gehalt an Reis- und Stärkemehl
@@ -6204,9 +5470,6 @@ Gehalt an Reis- und Stärkemehl
 höchstens 10 Massenprozent (bezogen auf die Trockensubstanz)
 
 8. Sojasauce
-
-78
-
 a.
 
 Aminosäure-Stickstoff
@@ -6225,9 +5488,11 @@ Trockensubstanz
 
 mindestens 25 Massenprozent
 
+73
+
 817.022.17
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 12
 (Art. 120 Abs. 2)
@@ -6236,6 +5501,8 @@ Für die Tofuherstellung zulässige Koagulierungsmittel
 Bei der Herstellung von Tofu dürfen zur Koagulierung folgende Mittel verwendet
 werden:
 1.
+
+74
 
 Nigari, Magnesiumchlorid und Magnesiumsulfat
 
@@ -6258,11 +5525,3 @@ Genusssäuren
 6.
 
 Kulturen von gesundheitlich unbedenklichen Milchsäurebakterien
-
-79
-
-817.022.17
-
-80
-
-Lebensmittel und Gebrauchsgegenstände

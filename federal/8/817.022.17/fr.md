@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d'origine végétale, les champignons et le sel comestible (ODAlOV)"
 short: "ODAlOV"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-181-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-181-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les champignons et le sel comestible
 817.022.17
 
 (ODAlOV)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 14, al. 1, 36, al. 3 et 4, de l’ordonnance du 16 décembre 2016 sur les
@@ -323,8 +323,7 @@ tout mélange avec des huiles d’autre nature ne peuvent être qualifiés d’h
 vierges.
 2 Les exigences énoncées à l’art. 6, al. 3, et à l’annexe 2 s’appliquent à l’huile
 
-d’olive et à l’huile de grignons d’olive. Les méthodes d’échantillonnage et d’analyse
-selon les annexes I bis et II à XXa du règlement (CEE) no 2568/913 s’appliquent.
+d’olive et à l’huile de grignons d’olive.3
 3 Les exigences ci-après s’appliquent en outre à l’huile d’olive:
 
 a.
@@ -373,8 +372,8 @@ d.
 
 l’huile de grignons d’olive.
 
-Règlement (CEE) no 2568/91 de la Commission du 11 juil. 1991 relatif aux caractéristiques des huiles d’olive et des huiles de grignons d’olive ainsi qu’aux méthodes
-d’analyse y afférentes, JO L 248 du 5.9.1991, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2016/1227, JO L 202 du 28.7.2016, p. 7.
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1247).
 
 5
 
@@ -2303,20 +2302,26 @@ Fines herbes et épices
 
 1 Les fines herbes sont des plantes et parties de plantes, telles que fleurs, feuilles et
 
-jeunes pousses, fraîches, riches en arôme, qui sont ajoutées aux denrées alimentaires
-pour leur conférer une certaine sapidité.
-2 Les épices sont des parties de végétaux, telles que racines, rhizomes, oignons,
+jeunes pousses, fraîches ou séchées, riches en arôme, qui sont ajoutées aux denrées
+alimentaires pour leur conférer une certaine sapidité.11
 
-écorces, feuilles, herbes aromatiques, fleurs, fruits, graines ou des parties de ceux-ci,
-séchées, possédant une saveur et une odeur fortes, qui sont ajoutées aux denrées
-alimentaires pour leur conférer une certaine sapidité.
+11
+
 32
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018
+(RO 2018 1247).
 
 Denrées alimentaires d’origine végétale, champignons et sel comestible.
 O du DFI
 
 817.022.17
 
+2 Les épices sont des parties de végétaux, telles que racines, rhizomes, oignons,
+
+écorces, feuilles, herbes aromatiques, fleurs, fruits, graines ou des parties de ceux-ci,
+séchées, possédant une saveur et une odeur fortes, qui sont ajoutées aux denrées
+alimentaires pour leur conférer une certaine sapidité.
 3 Les mélanges d’épices sont des mélanges constitués exclusivement d’épices.
 
 Art. 95
@@ -2367,6 +2372,12 @@ aromatiques» ou «préparation aux fines herbes».
 
 désignés comme «sucre vanilliné».
 
+33
+
+817.022.17
+
+Denrées alimentaires et objets usuels
+
 Section 3
 
 Condiment
@@ -2378,12 +2389,6 @@ Définition
 1 Le condiment est un produit liquide, pâteux ou solide dérivé de substances albumi-
 
 noïdes, destiné à conférer aux aliments une certaine sapidité.
-33
-
-817.022.17
-
-Denrées alimentaires et objets usuels
-
 2 L’adjonction d’ingrédients tels qu’extraits de viande, levure, champignons, épices,
 
 légumes ou sucres pour lui conférer une saveur particulière est admise.
@@ -2405,9 +2410,9 @@ Condiment en poudre
 1 Le condiment en poudre est un produit solide, miscible aux aliments, à base de sel
 
 comestible.
-2 L’adjonction d’ingrédients, tels que levure, légumes, champignons, épices, amidon
+2 L’adjonction d’ingrédients, tels que levure, légumes, champignons et épices, de
 
-ou matières grasses destinés à faciliter le saupoudrage, est admise.
+même que d’ingrédients destinés à faciliter le saupoudrage, tels qu’amidon ou matières grasses, est admise.12
 Art. 103
 
 Mélange de condiments
@@ -2428,6 +2433,8 @@ Vinaigre de fermentation
 liquides alcooliques.
 2 Sont réputés vinaigres de fermentation:
 
+12
+
 34
 
 a.
@@ -2439,6 +2446,14 @@ b.
 
 le vinaigre de cidre: vinaigre de fermentation obtenu exclusivement à partir
 de cidre ou de concentré fermenté de jus de fruits;
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018
+(RO 2018 1247).
+
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
+
+817.022.17
 
 c.
 
@@ -2456,11 +2471,6 @@ f.
 
 les autres sortes de vinaigre de fermentation telles que vinaigre de malt, de
 bière ou de miel: vinaigres de fermentation obtenus par la fermentation alcoolique et acétique de denrées alimentaires contenant des hydrates de carbone.
-
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
-
-817.022.17
 
 3 Sont réputés mélanges de vinaigres de fermentation:
 
@@ -2526,28 +2536,23 @@ le mélange de vinaigre de fermentation avec de l’acide acétique est interdit
 2 Les différents vinaigres de fermentation, leurs matières premières et leurs ingré-
 
 dients doivent satisfaire de surcroît aux exigences suivantes:
+35
 
-11
+817.022.17
+
+Denrées alimentaires et objets usuels
 
 a.
 
 le vin et le cidre destinés à la fabrication de vinaigre doivent satisfaire aux
 exigences du titre 6, chap. 3 et 7, de l’ordonnance du DFI du 16 décembre
-2016 sur les boissons11, à l’exception de la piqûre acétique et de la turbidité;
+2016 sur les boissons13, à l’exception de la piqûre acétique et de la turbidité;
 
 b.
 
 le vinaigre de vin doit contenir au moins 14 % masse d’extrait sans sucre,
 rapporté à l’acidité totale calculée en acide acétique; la teneur en cendres,
 calculée de la même manière, doit être de 1,4 % masse au moins.
-
-RS 817.022.12
-
-35
-
-817.022.17
-
-Denrées alimentaires et objets usuels
 
 c.
 
@@ -2608,9 +2613,23 @@ Art. 106
 1 Le vinaigre d’alcool et les mélanges de vinaigres de fermentation peuvent être
 
 aussi dénommés «vinaigre de table» ou «vinaigre comestible».
-2 Les indications requises à l’art. 3 OIDAl12 doivent être complétées par les informa-
+2 Les indications requises à l’art. 3 OIDAl14 doivent être complétées par les informa-
 
 tions suivantes:
+
+13
+14
+
+36
+
+RS 817.022.12
+RS 817.022.16
+
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
+
+817.022.17
+
 a.
 
 la teneur en acide, calculée en acide acétique, exprimée en pour-cent masse
@@ -2626,18 +2645,7 @@ Acide acétique comestible
 
 L’acide acétique comestible est de l’acide acétique obtenu par un procédé chimique
 et dilué dans de l’eau potable.
-12
-
-36
-
-RS 817.022.16
-
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
-
 Art. 108
-
-817.022.17
 
 Exigences s’appliquant à l’acide acétique comestible
 
@@ -2687,7 +2695,13 @@ fermentation.
 2 La mayonnaise et la mayonnaise à salade peuvent être additionnées de sel comes-
 
 tible, d’épices, de moutarde et d’autres ingrédients, tels que sucres ou jus de citron.
+
+37
+
+817.022.17
 Art. 113
+
+Denrées alimentaires et objets usuels
 
 Exigences s’appliquant à la mayonnaise et à la mayonnaise à salade
 
@@ -2700,12 +2714,7 @@ b.
 
 au moins 50 % masse dans la mayonnaise à salade.
 
-37
-
-817.022.17
 Art. 114
-
-Denrées alimentaires et objets usuels
 
 Sauce au soja
 
@@ -2718,7 +2727,7 @@ soja et de farine de soja dégraissée.
 conférer une certaine sapidité.
 Art. 115
 
-Exigences s’appliquant au vinaigre de fermentation
+Exigences s’appliquant à la sauce au soja15
 
 La sauce au soja doit satisfaire aux exigences de l’annexe 11.
 
@@ -2757,6 +2766,18 @@ fabrication. La teneur en eau ne peut dépasser 75 % masse.
 
 sistance pâteuse ou friable, de couleur jaune grisâtre, avec une odeur légèrement
 acidulée rappelant celle des produits de la fermentation.
+15
+
+38
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018
+(RO 2018 1247).
+
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
+
+817.022.17
+
 3 La matière sèche de la levure de boulangerie sèche doit être d’au moins 90 %
 
 masse, celle de la levure de boulangerie sèche instantanée d’au moins 93 % masse.
@@ -2767,15 +2788,7 @@ masse.
 
 contenir plus de 25 % masse d’eau, ni plus de 15 % masse de sel comestible. Sa
 teneur en azote aminé doit être de 3 % masse au moins.
-
-38
-
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
-
 Art. 118
-
-817.022.17
 
 Levures alimentaires
 
@@ -2815,15 +2828,9 @@ Art. 122
 Dénomination spécifique d’autres produits à base
 de protéines végétales
 
-La dénomination spécifique est fixée à l’art. 6 OIDAl13.
+La dénomination spécifique est fixée à l’art. 6 OIDAl16.
 
-Chapitre 11 Actualisation des annexes
-Art. 123
-1 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires adapte les
-
-annexes à l’évolution des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.
-
-13
+16
 
 RS 817.022.16
 
@@ -2833,6 +2840,11 @@ RS 817.022.16
 
 Denrées alimentaires et objets usuels
 
+Chapitre 11 Actualisation des annexes
+Art. 123
+1 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires adapte les
+
+annexes à l’évolution des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.
 2 Il peut édicter des dispositions transitoires.
 
 Chapitre 12 Dispositions finales
@@ -2843,30 +2855,30 @@ Abrogation d’autres actes
 Sont abrogées:
 1.
 
-l’ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao14;
+l’ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao17;
 
 2.
 
 l’ordonnance du DFI du 23 novembre 2005 sur les potages, les épices et le
-vinaigre15;
+vinaigre18;
 
 3.
 
-l’ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés16;
+l’ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés19;
 
 4.
 
 l’ordonnance du DFI du 23 novembre 2005 sur les champignons comestibles
-et la levure17;
+et la levure20;
 
 5.
 
 l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes, les
-confitures et produits similaires18;
+confitures et produits similaires21;
 
 6.
 
-l’ordonnance du DFI du 23 novembre 2005 sur les céréales, les légumineuses, les protéines végétales et leurs dérivés19.
+l’ordonnance du DFI du 23 novembre 2005 sur les céréales, les légumineuses, les protéines végétales et leurs dérivés22.
 
 Art. 125
 
@@ -2874,12 +2886,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2017.
 
-14
-15
-16
 17
 18
 19
+20
+21
+22
 
 40
 
@@ -2894,7 +2906,7 @@ La présente ordonnance entre en vigueur le 1er mai 2017.
 
 Denrées alimentaires d’origine végétale, champignons et sel comestible. O du DFI
 
-Annexe 1
+Annexe 123
 (art. 3)
 
 Liste des plantes, parties de plantes et préparations à base de plantes dont l’utilisation n’est pas admise
@@ -2941,13 +2953,10 @@ Arum spp.
 Asarum europaeum L.
 Aspidosperma quebrachoblanco SCHLECHT.
 Atropa belladonna L.
+Azadirachta indica A. Juss.
 Banisteriopsis caapi (SPRUCE ex GRISEB.)
 MORTON
 Brugmansia spp.
-Bryonia spp.
-Buxus sempervirens L.
-Cassia senna L.
-Catharanthus roseus (L.) G. DON
 
 Espèces du genre Anemone
 Ancolie commune
@@ -2961,6 +2970,7 @@ Espèces du genre Arum
 Asaret d’Europe
 Quebracho blanc
 Belladone
+Margousier
 Banisteriopsis caapi
 
 Toutes les parties de la plante
@@ -2975,21 +2985,18 @@ Toutes les parties de la plante
 Toutes les parties de la plante
 Ecorce, bois
 Toutes les parties de la plante
+Feuilles, graines
 Ecorce, bois
 
 Espèces du genre Brugmansia
-Bryonia
-Buis commun
-Séné
-Pervenche de Madagascar
 
 Toutes les parties de la plante
-Toutes les parties de la plante
-Toutes les parties de la plante
-Feuille, fruit
-Toutes les parties de la plante
+
+23
 
 41
+
+Mise à jour selon le ch. II de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1247).
 
 Remarques
 
@@ -3007,6 +3014,10 @@ Nom français
 
 Parties de plantes
 
+Bryonia spp.
+Buxus sempervirens L.
+Cassia senna L.
+Catharanthus roseus (L.) G. DON
 Caulophyllum thalictroides (L.) MICHX.
 Cephaelis ipecacuanha (BROT.) A. RICH.
 Chelidonium majus L.
@@ -3036,16 +3047,21 @@ Echinopsis peruviana (BRITTON et ROSE)
 H.FRIEDRICH et G.D.ROWLEY
 Ephedra spp.
 Erysimum cheiri (L.) CRANTH
-Euphorbia spp.
-Galanthus spp
-Galega officinalis L
 
+Bryonia
+Buis commun
+Séné
+Pervenche de Madagascar
 Cohosh bleu
 Ipécacuanha
 Grande chélidoine, grande éclaire
 Giroflée des murailles
 Épazote
 
+Toutes les parties de la plante
+Toutes les parties de la plante
+Feuille, fruit
+Toutes les parties de la plante
 Toutes les parties de la plante
 Racine
 Herbe
@@ -3098,13 +3114,7 @@ Toutes les parties de la plante
 
 Éphédrales
 Giroflée des murailles
-Espèces du genre Euphorbia
-Perce-neige
-Galéga officinal
 
-Toutes les parties de la plante
-Toutes les parties de la plante
-Toutes les parties de la plante
 Toutes les parties de la plante
 Toutes les parties de la plante
 
@@ -3120,6 +3130,12 @@ Nom scientifique, botanique
 
 Nom français
 
+Euphorbia spp.
+Espèces du genre Euphorbia
+Perce-neige
+Galanthus spp
+Galéga officinal
+Galega officinalis L
 Gelsemium sempervirens (L.) JAUME ST:-HIL. Gelsémie toujours verte, jasmin de
 Caroline
 Genista tinctoria L.
@@ -3175,10 +3191,6 @@ Pois mascate
 Mucuna pruriens (L.) DC.
 Narcissus spp.
 Narcisses
-Nerium oleander L.
-Laurier-rose
-Pavot somnifère, pavot à opium
-Papaver somniferum L.
 
 43
 
@@ -3186,6 +3198,9 @@ Parties de plantes
 
 Remarques
 
+Toutes les parties de la plante
+Toutes les parties de la plante
+Toutes les parties de la plante
 Rhizome
 Fleur
 Toutes les parties de la plante
@@ -3213,13 +3228,9 @@ Racine
 Feuille
 Toutes les parties de la plante
 Toutes les parties de la plante
-Toutes les parties de la plante
-Toutes les parties de la plante
 
 Seulement comme arôme dans les
 boissons alcooliques
-
-A l’exception de la graine
 
 817.022.17
 
@@ -3231,6 +3242,10 @@ Nom français
 
 Parties de plantes
 
+Remarques
+
+Nerium oleander L.
+Papaver somniferum L.
 Pausinystalia yohimbe (K.SCHUM.) PIERRE
 ex BEILLE
 Peganum harmala L.
@@ -3241,9 +3256,15 @@ Pilocarpus jaborandi HOLMES
 Piper methysticum G. FORST.
 Podophyllum peltatum L.
 
+Laurier-rose
+Pavot somnifère, pavot à opium
 Yohimbe
 
 Toutes les parties de la plante
+Toutes les parties de la plante
+Toutes les parties de la plante
+
+A l’exception de la graine
 
 Harmal, rue de Syrie
 Espèces du genre Petasites
@@ -3253,24 +3274,24 @@ Jaborandi officinal
 Kava-kava
 Podophylle pelté, podophylle
 d’Amérique, pomme de mai
-Polygonatum multiflorum (L.) ALL.
 Sceau de Salomon multiflore
+Polygonatum multiflorum (L.) ALL.
 Psychotria viridis RUIZ et PAV.
 Chacrona, chacruna
-Fougère-aigle, grande fougère
 Pteridium aquilinum (L.) KUHN
-Pulsatilla pratensis (L.) MILL.
+Fougère-aigle, grande fougère
 Pulsatille des prés
+Pulsatilla pratensis (L.) MILL.
 Pulsatilla vulgaris MILL.
 Anémone pulsatille, coquerelle
-Rauwolfia, peau de cobra, arbre aux
 Rauvolfia serpentina (L.) BENTH. Ex KURZ
+Rauwolfia, peau de cobra, arbre aux
 serpents, sarpagandha de l’Inde
 Rhamnus catharticus L.
 Nerprun purgatif, nerprun cathartique,
 nerprun officinal
-Rhamnus frangula L.
 Bourdaine, bourgène
+Rhamnus frangula L.
 Rhamnus purshiana DC.
 Cascara
 Rheum officinale BAILLON und Rheum palma- Rhubarbe
@@ -3284,17 +3305,13 @@ Rubia tinctorum L.
 Garance des teinturiers
 Sassafras
 Sassafras spp.
-Schoenocaulon officinale (SCHLECHTEND.
 Cévadille
+Schoenocaulon officinale (SCHLECHTEND.
 Et CHAM.) A. GRAY
-Espèces du genre Scopolia
 Scopolia spp.
-Senecio spp.
+Espèces du genre Scopolia
 Séneçons véritables
-Sida cordifolia L.
-Mauve des sables, bala, herbe sida
-Solanum dulcamara L.
-Douce-amère, morelle douce-amère
+Senecio spp.
 
 44
 
@@ -3322,10 +3339,6 @@ Toutes les parties de la plante
 Graine
 Toutes les parties de la plante
 Toutes les parties de la plante
-Toutes les parties de la plante
-Tige
-
-Remarques
 
 817.022.17
 
@@ -3337,6 +3350,8 @@ Nom français
 
 Parties de plantes
 
+Sida cordifolia L.
+Solanum dulcamara L.
 Solanum nigrum L. emend. MILL.
 Spartium junceum L.
 Strophantus spp.
@@ -3345,6 +3360,8 @@ Strychnos nux vomica L.
 Tabernanthe iboga BAILL.
 Tamus communis L.
 
+Mauve des sables, bala, herbe sida
+Douce-amère, morelle douce-amère
 Morelle noire, tue-chien, raisin de loup
 Spartier à tiges de jonc, spartier
 Espèces du genre Strophantus
@@ -3368,19 +3385,19 @@ Gui
 Voacanga
 
 Toutes les parties de la plante
+Tige
+Toutes les parties de la plante
 Toutes les parties de la plante
 Toutes les parties de la plante
 Graine
 Graine
 Racine
 Toutes les parties de la plante
-Fleur, herbe
+
 Toutes les parties de la plante
+Herbe
+Fruit, herbe
 Toutes les parties de la plante
-Toutes les parties de la plante
-Toutes les parties de la plante
-Oignon
-Rhizome
 
 Glycines
 Uzara
@@ -3406,10 +3423,13 @@ Xysmalobium undulatum (L.) R. BR.
 
 45
 
+Fleur, herbe
 Toutes les parties de la plante
 Toutes les parties de la plante
-Herbe
-Fruit, herbe
+Toutes les parties de la plante
+Toutes les parties de la plante
+Oignon
+Rhizome
 Toutes les parties de la plante
 
 Remarques
@@ -3420,786 +3440,31 @@ A l’exception de l’arille
 
 Denrées alimentaires et objets usuels
 
-Annexe 2
+Annexe 224
 (art. 9, let. d, et 10, al. 2)
 
-Exigences s’appliquant aux huiles d’olive
-Partie A
-1. Notes préliminaires relatives aux tableaux
-1.1
+Exigences s’appliquant aux huiles d’olive et aux huiles
+de grignons d’olive
+Les huiles d’olive et les huiles de grignons d’olive sont soumises aux exigences de
+l’annexe I du règlement (CEE) no 2568/9125. Les méthodes d’échantillonnage et
+d’analyse qui s’appliquent sont celles des annexes Ibis et II à XX de ce même règlement.
 
-Les résultats des analyses doivent être exprimés en indiquant le même
-nombre de décimales que ceux prévus pour chaque caractéristique. Si le
-nombre de décimales dépasse quatre, le dernier chiffre indiqué après la virgule doit être arrondi.
-
-1.2
-
-Il suffit qu’une seule caractéristique ne soit pas conforme aux concentrations
-maximales indiquées pour que l’huile soit changée de catégorie ou déclarée
-non conforme quant à sa pureté.
-
-1.3
-
-Les caractéristiques indiquées avec astérisque (*), se référant à la qualité de
-l’huile, impliquent que:
-a. pour l’huile d’olive lampante, les concentrations maximales y relatives
-peuvent ne pas être simultanément respectées;
-b. pour les huiles d’olive vierges, le non-respect d’au moins une de ces
-concentrations comporte un changement de catégorie, tout en restant
-classées dans une des catégories des huiles d’olive vierges.
-
-1.4
-
-Les caractéristiques indiquées avec deux astérisques (**), se référant à la
-qualité de l’huile, impliquent que, pour toutes les huiles de grignons d’olive,
-les concentrations maximales y relatives peuvent ne pas être simultanément
-respectées.
+24
+25
 
 46
 
-817.022.17
-
-Denrées alimentaires d’origine végétale, champignons et sel comestible. O du DFI
-
-2. Tableau 1
-Cires
-Indice
-de pero- mg/kg
-xyde meq (**)
-O2/kg (*)
-
-2-glycéril
-monopalmitate
-(%)
-
-EEAG ≤ 40 mg/kg
-≤ 0,8
-(campagne 2013–2014) [2]
-EEAG ≤ 35 mg/kg
-(campagne 2014–2016)
-EEAG ≤ 30 mg/kg
-(campagne asprès 2016)
-
-≤ 20
-
-≤ 0,9 si % acide ≤ 0,05
-palmitique total
-≤ 14 %
-
-–
-
-≤ 20
-
-Catégorie
-
-Esters éthyliques d’acides
-gras (EEAG) (*)
-
-1. Huile d’olive
-vierge extra
-
-2. Huile d’olive
-vierge
-
-Teneur
-en
-acide
-(%) (*)
-
-≤ 2,0
-
-C42 + C44
-+ C46
-≤ 150
-
-Stigmastadiène Différence ECN42
-mg/kg [1]
-HPLC – et ECN42
-Calcul théorique
-
-K232
-(*)
-
-K268
-ou
-K270
-(*)
-
-Delta-K Évaluation
-(*)
-organoleptique
-Médiane du
-défaut (Md)
-(*)
-
-Évaluation
-organoleptique
-Médiane du
-fruité (Mf) (*)
-
-≤ |0,2|
-
-≤ 2,50 ≤ 0,22 ≤ 0,01
-
-Md = 0
-
-Mf > 0
-
-≤ |0,2|
-
-≤ 2,60 ≤ 0,25 ≤ 0,01
-
-Md ≤ 3,5
-
-Mf > 0
-
-Md > 3,5 [4]
-
-–
-
-–
-
-–
-
-≤ 1,0 si % acide
-palmitique total
-> 14 %
-C42 + C44
-+ C46
-≤ 150
-
-≤ 0,9 si % acide ≤ 0,05
-palmitique total
-≤ 14 %
-≤ 1,0 si % acide
-palmitique total
-> 14 %
-
-3. Huile d’olive
-lampante
-
-–
-
-> 2,0
-
-–
-
-C40 + C42 ≤ 0,9 si % acide ≤ 0,50
-palmitique total
-+ C44 +
-C46 ≤ 300 ≤ 14 %
-[3]
-≤ 1,1 si % acide
-palmitique total
-> 14 %
-
-≤ |0,3|
-
-–
-
-–
-
-4. Huile d’olive
-raffinée
-
-–
-
-≤ 0,3
-
-≤5
-
-C40 + C42 ≤ 0,9 si % acide –
-+ C44 +
-palmitique total
-C46 ≤ 350 ≤ 14 %
-
-≤ |0,3|
-
-–
-
-≤ 1,10 ≤ 0,16
-
-≤ 1,1 si % acide
-palmitique total
-> 14 %
-
-47
-
-–
-
-817.022.17
-
-Denrées alimentaires et objets usuels
-
-Catégorie
-
-Esters éthyliques d’acides
-gras (EEAG) (*)
-
-Teneur
-en
-acide
-(%) (*)
-
-Cires
-Indice
-de pero- mg/kg
-xyde meq (**)
-O2/kg (*)
-
-5. Huile d’olive
-composée d’huile
-d’olive raffinée et
-d’huile d’olive
-
-–
-
-≤ 1,0
-
-≤ 15
-
-6. Huile de
-grignons d’olive
-brute
-
-–
-
-–
-
-–
-
-C40 + C42 ≤ 1,4
-+ C44 +
-C46 > 350
-[6]
-
-7. Huile de
-grignons d’olive
-raffinée
-
-–
-
-≤ 0,3
-
-≤5
-
-8. Huile de
-grignons d’olive
-
-–
-
-≤ 1,0
-
-≤ 15
-
-48
-
-2-glycéril
-monopalmitate
-(%)
-
-Stigmastadiène Différence ECN42
-mg/kg [1]
-HPLC – et ECN42
-Calcul théorique
-
-K232
-(*)
-
-K268
-ou
-K270
-(*)
-
-≤ |0,3|
-
-–
-
-≤ 0,90 ≤ 0,15
-
-–
-
-–
-
-–
-
-≤ |0,6|
-
-–
-
-–
-
-–
-
-–
-
-C40 + C42 ≤ 1,4
-+ C44 +
-C46 > 350
-
-–
-
-≤ |0,5|
-
-–
-
-≤ 2,00 ≤ 0,20
-
-–
-
-–
-
-C40 + C42 ≤ 1,2
-+ C44 +
-C46 > 350
-
-–
-
-≤ |0,5|
-
-–
-
-≤ 1,70 ≤ 0,18
-
-–
-
-–
-
-C40 + C42 ≤ 0,9 si % acide –
-palmitique total
-+ C44 +
-C46 ≤ 350 ≤ 14 %
-
-Delta-K Évaluation
-(*)
-organoleptique
-Médiane du
-défaut (Md)
-(*)
-
-Évaluation
-organoleptique
-Médiane du
-fruité (Mf) (*)
-
-≤ 1,0 si % acide
-palmitique total
-> 14 %
-–
-
-817.022.17
-
-Denrées alimentaires d’origine végétale, champignons et sel comestible. O du DFI
-
-3. Tableau 2
-Catégorie
-
-Composition des acides gras 6
-
-Sommes
-des
-Lignocé- isomères
-transorique
-léiques
-(%)
-(%)
-
-Sommes des Composition des stérols
-isomères
-translinoCholesBrassiCampesléiques +
-térol (%) castérol
-térol [7]
-translinolé(%)
-(%)
-niques (%)
-
-Stigmastérol (%)
-
-β-sitosDelta-7térol App. stigma
-(%) [8]
-stadiénol
-[7] (%)
-
-Stérols Érythrototaux
-diol et
-(mg/kg) uvaol (%)
-(**)
-
-Myristique
-(%)
-
-Linolénique
-(%)
-
-Arachidique
-(%)
-
-Eicosenoïque
-(%)
-
-Béhénique
-(%)
-
-1. Huile d’olive ≤ 0,03
-vierge extra
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,05
-
-≤ 0,05
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-2. Huile d’olive ≤ 0,03
-vierge
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,05
-
-≤ 0,05
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-3. Huile d’olive ≤ 0,03
-lampante
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,10
-
-≤ 0,10
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-–
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5 [9]
-
-4. Huile d’olive ≤ 0,03
-raffinée
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,30
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-5. Huile d’olive ≤ 0,03
-composée
-d’huile d’olive
-raffinée et
-d’huile d’olive
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,30
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-6. Huile de
-grignons
-d’olive brute
-
-≤ 0,03
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,10
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-–
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 2500
-
-> 4,5 [10]
-
-7. Huile de
-grignons
-d’olive raffinée
-
-≤ 0,03
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,40
-
-≤ 0,35
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1800
-
-> 4,5
-
-8. Huile de
-grignons
-d’olive
-
-≤ 0,03
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,40
-
-≤ 0,35
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1600
-
-> 4,5
-
-49
-
-Denrées alimentaires et objets usuels
-
-817.022.17
-
-4. Notes de bas de page relatives aux tableaux
-[1]
-
-Somme des isomères qui pourraient (ou ne pourraient pas) être séparés par colonne capillaire.
-
-[2]
-
-Cette concentration maximale est applicable aux huiles d’olive produites à partir du 1er mars 2014.
-
-[3]
-
-Les huiles avec une teneur en cires comprise entre 300 mg/kg et 350 mg/kg sont considérées comme huile d’olive lampante si les alcools
-aliphatiques totaux sont inférieurs ou égaux à 350 mg/kg ou si le pourcentage en érytrodiol et uvaol est inférieur ou égal à 3,5.
-
-[4]
-
-Ou lorsque la médiane des défauts est inférieure ou égale à 2,5 ou la médiane du fruité est égale à 0.
-
-[5]
-
-Les huiles avec une teneur en cires comprise entre 300 mg/kg et 350 mg/kg sont considérées comme huile de grignons d’olive brute si les
-alcools aliphatiques totaux sont supérieurs à 350 mg/kg et si le pourcentage en érytrodiol et uvaol est supérieur à 3,5.
-
-[6]
-
-Teneur en autres acides gras (%): palmitique: 7,50–20,00; palmitoléique: 0,30–3,50; heptadécanoïque: ≤ 0,30; heptadécénoïque: ≤ 0,30;
-stéarique: 0,50–5,00; oléique: 55,00–83,00; linoléique: 2,50–21,00.
-
-[7]
-
-Voir partie B de la présente annexe
-
-[8]
-
-β-sitostérol App.: Delta-5-23-Stigmastadiénol + Clérostérol + Bêta-Sitostérol + Sitostanol + Delta-5-Avénastérol + Delta-5-24-Stigmastadiénol.
-
-[9]
-
-Les huiles avec une teneur en cires comprise entre 300 mg/kg et 350 mg/kg sont considérées comme huile d’olive lampante si les alcools
-aliphatiques totaux sont inférieurs ou égaux à 350 mg/kg ou si le pourcentage en érytrodiol et uvaol est inférieur ou égal à 3,5.
-
-[10]
-
-Les huiles avec une teneur en cires comprise entre 300 mg/kg et 350 mg/kg sont considérées comme huile de grignons d’olive brute si les
-alcools aliphatiques totaux sont supérieurs à 350 mg/kg et si le pourcentage en érytrodiol et uvaol est supérieur à 3,5.
-
-50
+Nouvelle teneur selon le ch. II de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018
+(RO 2018 1247).
+Règlement (CEE) no 2568/91 de la Commission du 11 juillet 1991 relatif aux
+caractéristiques des huiles d’olive et des huiles de grignons d’olive ainsi qu’aux méthodes
+d’analyse y afférentes, JO L 248 du 5.9.1991, p. 1; modifié en dernier lieu par le
+règlement délégué (UE) no 2016/2095, JO L 326 du 1.12.2016, p. 1.
 
 Denrées alimentaires d’origine végétale, champignons et sel comestible.
 O du DFI
 
 817.022.17
-
-Partie B
-Schéma décisionnel
-1.
-
-Schéma décisionnel relatif au campestérol pour l’huile d’olive vierge et
-l’huile d’olive vierge extra:
-
-Les autres paramètres sont conformes aux limites fixées dans la présente
-ordonnance.
-2.
-
-Schéma décisionnel relatif au delta-7-stigmasténol pour les huiles d’olive
-vierges et vierges extra:
-
-Les autres paramètres sont conformes aux limites fixées dans la présente
-ordonnance.
-3.
-
-Schéma décisionnel pour les huiles de grignons d’olive (brutes et raffinées):
-
-51
-
-817.022.17
-
-Denrées alimentaires et objets usuels
 
 Annexe 3
 (art. 19, al. 1)
@@ -4251,9 +3516,6 @@ min. 33 % masse
 3. Glace au lait
 La glace au lait, ou ice milk, est une glace comestible qui est fabriquée selon les
 prescriptions applicables à la crème glacée et qui satisfait aux exigences suivantes:
-
-52
-
 a.
 
 Teneur en matière grasse du lait
@@ -4272,10 +3534,11 @@ Matière sèche totale
 
 min. 30 % masse
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+47
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 4. Sorbet
 Le sorbet est une glace comestible qui satisfait aux exigences suivantes:
@@ -4333,11 +3596,12 @@ min. 30 % masse
 La glace semi-gelée, ou soft ice, est une glace comestible semi-gelée destinée à la
 consommation immédiate.
 
-53
+48
 
 817.022.17
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 Annexe 4
 (art. 31 et 34, al. 7)
@@ -4394,22 +3658,6 @@ Agaricus urinascens
 (Jul. Schäff. &
 F.H. Møller) Singer
 
-Agaricus macrosporus
-(Moell et Schaeff.)
-Pilat
-Agaricus albertii Bon
-Agrocybe aegerita
-(Brig.) Sing.
-
-Albatrellus
-Albatrellus ovinus
-(Schaeff.) Kotl.& Pouzar
-
-Scutiger ovinus
-(Schaeff.) Murrill
-
-54
-
 –
 Agaric champêtre
 Agaric sanguinolent
@@ -4423,9 +3671,24 @@ B
 
 Agaric des forêts
 
+Agaricus macrosporus
+(Moell et Schaeff.)
+Pilat
+Agaricus albertii Bon
+
 Agrocybe
 Agrocybe cylindracea
 (DC) Gillet
+
+Agrocybe aegerita
+(Brig.) Sing.
+
+Albatrellus
+Albatrellus ovinus
+(Schaeff.) Kotl.& Pouzar
+
+Scutiger ovinus
+(Schaeff.) Murrill
 
 Amanita
 Amanita caesarea (Scop.)
@@ -4451,14 +3714,15 @@ Amanite des Césars
 
 C
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+49
+
+817.022.17
 
 Nom latin
 
-Synonyme nom latin
+Denrées alimentaires et objets usuels
 
-817.022.17
+Synonyme nom latin
 
 Nom français
 
@@ -4521,15 +3785,10 @@ Chroogomphus
 Chroogomphus helveticus
 (Singer) M. M. Moser
 
+50
+
 Auriculaire
 Oreille de Judas
-
-Remarques
-
-D
-
-A
-A
 
 Bolet
 Tête de nègre,
@@ -4565,15 +3824,21 @@ Chanterelle en tube
 Gomphide
 Gomphide helvétique
 
-55
+Remarques
 
-817.022.17
+D
+
+A
+A
+
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 Nom latin
 
-Denrées alimentaires et objets usuels
-
 Synonyme nom latin
+
+817.022.17
 
 Nom français
 
@@ -4652,8 +3917,6 @@ Hericium
 Hericium erinaceus (Bull.)
 Pers.
 
-56
-
 Remarques
 
 Meunier
@@ -4680,14 +3943,15 @@ A
 
 B
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+51
+
+817.022.17
 
 Nom latin
 
-Synonyme nom latin
+Denrées alimentaires et objets usuels
 
-817.022.17
+Synonyme nom latin
 
 Nom français
 
@@ -4724,12 +3988,6 @@ Pholiota mutabilis
 
 Laccaria amethystina
 Cooke
-
-Pholiote changeante
-
-Remarques
-
-B
 
 Laccaire
 Laccaire améthyste
@@ -4781,18 +4039,23 @@ Leccinum aurantiacum
 Leccinum rufum
 (Schaeff.) Kreisel
 
+52
+
+Pholiote changeante
+
 Vesse de loup
 Vesse de loup géante
 Bolet
 Bolet orangé
 
-57
+Remarques
 
-817.022.17
+B
+
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 Nom latin
-
-Denrées alimentaires et objets usuels
 
 Synonyme nom latin
 
@@ -4818,15 +4081,6 @@ Cooke
 Lepista saeva (Fr.)
 P.D. Orton
 
-Bolet des charmes
-Bolet des peupliers
-Bolet rude
-Bolet roux, Bolet
-roussissant
-–
-Lentinus edodes
-(Berk.) Singer
-
 Lyophyllum fumosum
 (Pers.) P.D. Orton
 Lyophyllum ulmarium
@@ -4840,7 +4094,16 @@ Marasmius
 Marasmius oreades
 (Bolton) Fr.
 
-58
+Remarques
+
+Bolet des charmes
+Bolet des peupliers
+Bolet rude
+Bolet roux, Bolet
+roussissant
+–
+Lentinus edodes
+(Berk.) Singer
 
 Shiitake
 
@@ -4863,7 +4126,7 @@ Lyophyllum
 Lyophyllum decastes (Fr.)
 Singer
 
-Remarques
+817.022.17
 
 A
 
@@ -4889,19 +4152,20 @@ Hypsizygus tessulatus
 
 Pleurote d’orme
 
+A
+
 Lépiote
 Lépiote élevée,
 Coulemelle
-Macrolepiota rachodes
 Lépiote déguenillée
+Macrolepiota rachodes
 Chlorophyllum rhacodes (Vittad.) Vellinga
 Marasme
 Marasme des oréades
 
-A
+53
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+817.022.17
 
 Nom latin
 
@@ -4913,12 +4177,12 @@ Morchella esculenta
 Morchella semilibera
 DC.: Fr.
 
+Denrées alimentaires et objets usuels
+
 Synonyme nom latin
 
 Morchella elata Fr.
 (et varietates)
-
-817.022.17
 
 Nom français
 
@@ -4968,11 +4232,6 @@ Russula virescens
 Sarcodon
 Sarcodon imbricatus
 (L.: Fr.) P. Karst.
-Sparassis
-Sparassis brevipes
-Krombh.
-Sparassis crispa (Wulfen)
-Fr.
 
 Remarques
 
@@ -4995,6 +4254,13 @@ Russule verdoyante
 
 Sarcodon imbriqué,
 Ecailleux, Epervier
+
+Sparassis
+Sparassis brevipes
+Krombh.
+Sparassis crispa (Wulfen)
+Fr.
+
 Sparassis
 Sparassis laminé
 
@@ -5004,24 +4270,21 @@ Sparassis crépu
 
 A
 
-59
-
-817.022.17
-
-Nom latin
-
-Denrées alimentaires et objets usuels
-
-Synonyme nom latin
-
-Nom français
-
 Stropharia
 Stropharia rugosoannulata Farl. ex Murrill.
 
 Strophaire
 Strophaire à anneau
 rugueux
+
+A
+
+54
+
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
+
+Nom latin
 
 Suillus
 Suillus bovinus (Pers.)
@@ -5034,15 +4297,29 @@ Suillus grevillei (Klotsch)
 Singer
 Suillus luteus (L.) Roussel
 
+Synonyme nom latin
+
+817.022.17
+
+Nom français
+
 Bolet
 Bolet des bouviers
-
+Bolet à base rosée,
+Bolet à mycélium rosé
+Bolet granulé
 Suillus flavus (With.)
 Singer
 
 Bolet élégant
 Bolet jaune, Nonnette
 voilée, bolet beurré
+
+Terfezia
+Terfezia arenaria (Moris)
+Trappe
+Terfezia boudieri Chatin.
+
 Terfèze
 Terfèze du Lion
 
@@ -5051,6 +4328,10 @@ Tremella fuciformis Berk.
 
 Trémelle
 Trémelle en fuseau
+
+Tricholoma
+Tricholoma matsutake
+(S. Ito & S. Imai) Singer
 
 Terfèze de Boudier
 
@@ -5067,14 +4348,18 @@ Tuber
 Tuber aestivum Vittad.
 Tuber borchii Vittad.
 
-60
+Tuber melanosporum
+Vittad.
 
 Tricholome
 Tricholome Matsutake, Tricholome
 chaussé, Champignon
 des pins japonais
-Tricholome prétentieux
 
+B
+B
+
+Tricholome prétentieux
 Tuber uncinatum
 Chatin
 Tuber albidum Pico
@@ -5083,21 +4368,6 @@ Tuber brumale Vittad.
 Tuber indicum Cooke &
 Massee
 Tuber magnatum Pico
-
-A
-
-Bolet à base rosée,
-Bolet à mycélium rosé
-Bolet granulé
-
-Terfezia
-Terfezia arenaria (Moris)
-Trappe
-Terfezia boudieri Chatin.
-
-Tricholoma
-Tricholoma matsutake
-(S. Ito & S. Imai) Singer
 
 Remarques
 
@@ -5117,26 +4387,33 @@ Truffe blanche du
 Piémont, Truffe
 d’Albe, Truffe des
 Seigneurs
+Truffe noire, Truffe
+noire du Périgord,
+Truffe du Périgord
 
-B
-B
+55
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+817.022.17
 
 Nom latin
+
+Denrées alimentaires et objets usuels
 
 Synonyme nom latin
 
 Nom français
 
-Tuber melanosporum
+Tuber mesentericum
 Vittad.
+
+Truffe mésentérique
 
 Verpa
 Verpa bohemica
 (O.F. Müll.) Sw.
-
+Volvariella
+Volvariella esculenta
+(Massee) Singer
 Xerocomus
 Xerocomus badius (Fr.)
 Kühner
@@ -5145,21 +4422,9 @@ Xerocomus chrysenteron
 Xerocomus subtomentosus
 (L.) Fr.
 
+56
+
 Remarques
-
-Truffe noire, Truffe
-noire du Périgord,
-Truffe du Périgord
-Truffe mésentérique
-
-Tuber mesentericum
-Vittad.
-
-Volvariella
-Volvariella esculenta
-(Massee) Singer
-
-817.022.17
 
 –
 Verpe de Bohême
@@ -5169,19 +4434,17 @@ Volvariella volvacea
 
 Volvaire
 Volvaire comestible
-
-B
-
 Bolet
 Bolet bai
 Bolet à chair jaune
 Bolet subtomenteux
 
-61
+B
+
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 Annexe 5
 (art. 35)
@@ -5307,19 +4570,18 @@ b)
 c)
 d)
 
-62
+d)
 
 impuretés de provenance végétale
 y compris le compost adhérent
 espèces du genre Boletus
 jusqu’à concurrence de 15 % de la totalité des défauts
 
-d)
-
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+57
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 Annexe 6
 (art. 50, 51, al. 1 à 4, 52, al. 1, 53, al. 1, 3 et 4, 54, al. 1, let. a, 2, let. a à c, et 4)
@@ -5341,20 +4603,18 @@ mécanique et de laquelle aucune matière grasse naturelle n’a été retirée.
 Le beurre de cacao est la matière grasse obtenue à partir de fèves de cacao ou de
 parties de fèves de cacao aux caractéristiques suivantes:
 a.
+b.
+c.
 
 Teneur en acides gras libres
 (exprimée en acide oléique)
 
 max. 1,75 % masse
 
-b.
-
 Teneur en insaponifiables
 (déterminée à l’éther de pétrole)
 
 max. 0,5 % masse
-
-c.
 
 Teneur en insaponifiables dans le cas du beurre
 de cacao de pression (déterminée à l’éther de
@@ -5365,23 +4625,23 @@ max. 0,35 % masse
 5.1. Cacao en poudre, cacao
 Produit obtenu par la transformation en poudre de fèves de cacao nettoyées, décortiquées et torréfiées, aux caractéristiques suivantes:
 a.
+b.
+
+58
 
 Teneur en beurre de cacao
 (rapporté à la matière sèche)
 
 min. 20 % masse
 
-b.
-
 Teneur en eau
 
 max. 9 % masse
 
-63
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 5.2. Cacao pauvre en graisse en poudre (cacao maigre en poudre,
 cacao pauvre en graisse ou maigre, cacao fortement dégraissé en
@@ -5416,9 +4676,6 @@ en matière grasse, maigre ou fortement dégraissé.
 Produit obtenu à partir de cacao en grains, de cacao en pâte, de cacao en poudre, de
 cacao maigre en poudre et de sucres, additionné ou non de beurre de cacao, aux
 caractéristiques suivantes (sous réserve des ch. 6.2 à 6.4; calcul selon l’art. 52):
-
-64
-
 a.
 
 Matière sèche totale de cacao
@@ -5438,10 +4695,11 @@ de cacao
 
 min. 14 % masse
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+59
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 6.2 Chocolat granulé (chocolat vermicelle), chocolat en flocons,
 chocolat vermicelle
@@ -5510,6 +4768,9 @@ max. 40 % masse
 (rapporté au produit fini)
 
 6.4.2 Les adjonctions suivantes sont autorisées:
+
+60
+
 a.
 
 du lait ou de la matière sèche lactique provenant de l’évaporation du lait; le
@@ -5521,11 +4782,10 @@ des amandes, des noisettes et d’autres fruits à coque, entiers ou en morceaux
 dans une proportion telle que le poids de ces ingrédients, y compris celui des
 noisettes finement broyées, ne dépasse pas 60 % masse du poids du produit.
 
-65
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 7. Produits à base de chocolat au lait
 7.1 Chocolat au lait
@@ -5597,14 +4857,13 @@ le produit doit présenter les caractéristiques suivantes:
 Matière grasse totale (beurre de cacao
 et matière grasse lactique)
 
-66
-
 min. 31 % masse
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+61
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 7.4 Chocolat au lait et aux noisettes gianduja
 7.4.1 Si la dénomination «chocolat au lait» est complétée par la mention «et aux
@@ -5653,13 +4912,14 @@ Si, dans la dénomination «chocolat au lait», l’expression «au lait» est r
 «au lait maigre», le produit à base de chocolat au lait dot présenter les caractéristiques suivantes (calcul selon l’art. 52):
 Matière grasse lactique
 
+62
+
 max. 1 % masse
 
-67
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 8. Chocolat de ménage au lait
 Produit obtenu à partir de produits à base de cacao, de sucres et de lait ou de produits à base de lait, aux caractéristiques suivantes (calcul selon l’art. 52):
@@ -5735,12 +4995,11 @@ min. 25 % masse
 comestibles dont la partie extérieure est conforme à l’al. 1 ne sont pas soumis à cette
 disposition.
 
-68
-
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+63
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 11. Chocolate a la taza
 Produit obtenu à partir de produits à base de cacao, de sucres et de farine ou
@@ -5821,6 +5080,9 @@ d’un mélange de chocolats au sens des ch. 6, 7, 8, 9, 14 et 15 et d’autres 
 
 14. Chocolat foncé de couverture
 Produit à base de chocolat aux caractéristiques suivantes:
+
+64
+
 a.
 
 Beurre de cacao
@@ -5831,11 +5093,10 @@ Matière sèche dégraissée de cacao min. 16 % masse
 
 min. 31 % masse
 
-69
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 15. Chocolat blanc de couverture
 Produit à base de chocolat blanc aux caractéristiques suivantes:
@@ -5881,12 +5142,11 @@ d’eau.
 Les masses à glacer grasses sont des mélanges de cacao ou de chocolat, de sucre et
 de graisse végétale ou de matière grasse lactique.
 
-70
+65
 
 817.022.17
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+Denrées alimentaires et objets usuels
 
 Annexe 7
 (art. 51, al. 2)
@@ -5901,7 +5161,7 @@ de beurre de cacao et doivent répondre aux critères suivants:
 1.1
 
 Ce sont des matières grasses végétales non lauriques riches en triglycérides
-symétriques mono-insaturés du type POP, POSt et StOSt20.
+symétriques mono-insaturés du type POP, POSt et StOSt26.
 
 1.2
 
@@ -5920,7 +5180,9 @@ utilisées:
 
 3.
 
-20
+26
+
+66
 
 Nom commun de la matière grasse végétale
 
@@ -5958,11 +5220,10 @@ pour la fabrication de glaces et de produits glacés similaires.
 
 P (acide palmitique), O (acide oléique), St (acide stéarique)
 
-71
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 Annexe 8
 (art. 57, al. 3, et 59)
@@ -5975,13 +5236,13 @@ Teneur en sucres
 
 max. 68
 
+% masse
+
 b.
 
 Teneur en eau
 
 max. 12,5 % masse
-
-% masse
 
 2. Persipan
 a.
@@ -5993,14 +5254,13 @@ max. 74
 % masse
 
 b.
+c.
 
 Teneur en eau
 
 max. 8
 
 % masse
-
-c.
 
 Amidon
 
@@ -6014,16 +5274,15 @@ min. 2,5 % masse
 4. Bonbons à la crème
 Teneur en matière grasse lactique
 
-72
-
 min. 4
 
 % masse
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+67
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 Annexe 9
 (art. 80, 81, al. 1, et 82, al. 1 et 2)
@@ -6078,19 +5337,22 @@ Les cristaux de saccharose recouverts d’une pellicule de mélasse en sont cara
 
 4. Sucre liquide
 Solution aqueuse de saccharose qui répond aux caractéristiques suivantes:
+
+68
+
 a.
 
 Matière sèche
+
+min. 62
+
+% masse
 
 b.
 
 Teneur en sucre inverti (quotient du max. 3 % masse
 fructose par le glucose: 1,0 ± 0,2)
 (rapporté à la matière sèche)
-
-min. 62
-
-% masse
 
 c.
 
@@ -6099,11 +5361,10 @@ Cendres conductimétriques
 max. 0,1 % masse
 (rapporté à la matière sèche)
 
-73
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 5. Sucre liquide inverti
 Solution aqueuse de saccharose partiellement inverti par hydrolyse, dans laquelle la
@@ -6167,9 +5428,6 @@ sèche)
 7. Sirop de glucose
 Solution purifiée et concentrée de saccharides nutritifs obtenus à partir d’amidon/de
 fécule ou d’inuline et qui répond aux caractéristiques suivantes:
-
-74
-
 a.
 
 Matière sèche
@@ -6198,10 +5456,11 @@ Teneur en fructose
 max. 5 % masse
 (rapporté à la matière sèche)
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+69
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 8. Sirop de glucose déshydraté
 Sirop de glucose partiellement déshydraté et qui répond aux caractéristiques suivantes:
@@ -6263,6 +5522,9 @@ sèche)
 10. Glucose, sucre de raisin ou dextrose, anhydre
 D-glucose purifié et cristallisé ne contenant pas d’eau de cristallisation qui répond
 aux caractéristiques suivantes:
+
+70
+
 a.
 
 Teneur en glucose
@@ -6287,11 +5549,10 @@ sèche)
 
 % masse
 
-75
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 11. Sucre de fruits, fructose ou lévulose
 D-fructose purifié et cristallisé qui répond aux caractéristiques suivantes:
@@ -6338,12 +5599,11 @@ encore être un mélange de ces deux formes.
 Le sucre de malt, ou maltose est le sucre obtenu par séparation enzymatique de
 matières premières contenant de l’amidon.
 
-76
-
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+71
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 Annexe 10
 (art. 83, al. 2, 85, al. 5, 86 et 90)
@@ -6356,25 +5616,26 @@ Matière sèche
 
 min. 70
 
-% masse
-
 b.
 
 Cendres
 
 max. 0,18 % masse
 
+% masse
+
 2. Sucres en morceaux
 Teneur en beurre de cacao, en amidon et
 en additifs autorisés
 
+72
+
 max. 5 % masse
 
-77
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
-
-Denrées alimentaires et objets usuels
 
 Annexe 11
 (art. 92, 97, 100, 111 et 115)
@@ -6429,9 +5690,6 @@ Teneur en vanilline
 min. 2 % masse
 
 6. Condiment
-
-78
-
 a.
 
 Densité
@@ -6459,10 +5717,11 @@ Teneur en sel comestible
 max. 50 % masse
 (rapporté à la matière sèche)
 
-Denrées alimentaires d’origine végétale, champignons et sel comestible.
-O du DFI
+73
 
 817.022.17
+
+Denrées alimentaires et objets usuels
 
 7. Moutarde
 Teneur en farine de riz et en amidon
@@ -6471,6 +5730,9 @@ max. 10 % masse
 (rapporté à la matière sèche)
 
 8. Sauce au soja
+
+74
+
 a.
 
 Azote aminé
@@ -6489,10 +5751,44 @@ Matière sèche
 
 min. 25 % masse
 
-79
+Denrées alimentaires d’origine végétale, champignons et sel comestible.
+O du DFI
 
 817.022.17
 
-80
+Annexe 12
+(art. 120, al. 2)
+
+Agents coagulants admis pour la fabrication de tofu
+Sont admis pour la fabrication du tofu les agents coagulants suivants:
+1.
+
+nigari, chlorure de magnésium et sulfate de magnésium
+
+2.
+
+sulfate de calcium, chlorure de calcium
+
+3.
+
+chlorure de magnésium
+
+4.
+
+glucono-delta-lactone
+
+5.
+
+acides alimentaires
+
+6.
+
+cultures de ferments lactiques inoffensifs
+
+75
+
+817.022.17
+
+76
 
 Denrées alimentaires et objets usuels

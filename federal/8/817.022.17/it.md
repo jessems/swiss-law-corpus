@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari di origine vegetale, i funghi e il sale commestibile (ODOV)"
 short: "ODOV"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-181-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-181-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i funghi e il sale commestibile
 817.022.17
 
 (ODOV)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 14 capoverso 1 e 36 capoversi 3 e 4 dell’ordinanza del 16 dicembre
@@ -116,29 +116,33 @@ Art. 3
 
 Piante che non possono essere utilizzate come derrate alimentari
 
-1 Le piante, le parti di piante o i prodotti preparati a base di esse secondo l’allegato 1
+1 Le piante, le parti di piante o i preparati da esse ottenuti secondo l’allegato 1 non
 
-non possono essere utilizzate come derrate alimentari e non possono essere aggiunte
-alle derrate alimentari.
+possono essere utilizzate come derrate alimentari e non possono essere aggiunte alle
+derrate alimentari.2
 2 L’utilizzo di aromi di piante, parti di piante o preparati di cui al capoverso 1 è
 
-disciplinato dall’ordinanza del DFI del 16 dicembre 20162 sugli aromi.
+disciplinato dall’ordinanza del DFI del 16 dicembre 20163 sugli aromi.
 
 Capitolo 2: Semi oleosi
 Art. 4
 Per semi oleosi s’intendono semi vegetali sotto forma di piccoli granulati come i
 semi di colza, girasole, lino, papavero o sesamo, utilizzati prevalentemente nella
-produzione di oli vegetali oppure, macinati o interi, quali ingredienti di altre derrate
-alimentari.
 2
+3
 
 2
 
+Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1247).
 RS 817.022.41
 
 Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
+
+produzione di oli vegetali oppure, macinati o interi, quali ingredienti di altre derrate
+alimentari.
 
 Capitolo 3: Oli e grassi vegetali e prodotti derivati
 Sezione 1: Olio e grasso commestibili
@@ -199,19 +203,18 @@ d.
 
 «raffinato cautamente», se l’olio è stato raffinato in condizioni miti.
 
+3
+
+817.022.17
 Art. 7
+
+Derrate alimentari e oggetti d’uso
 
 Denominazione specifica
 
 1 Per le miscele di oli commestibili che non contengono olio d’oliva oppure olio di
 
 sansa d’oliva, come pure per le miscele di grassi commestibili, vale quanto segue:
-3
-
-817.022.17
-
-Derrate alimentari e oggetti d’uso
-
 a.
 
 le miscele di olio commestibile devono essere designate come «olio commestibile», le miscele di grassi commestibili come «grasso da cucina» oppure
@@ -275,12 +278,12 @@ d.
 
 olio di sansa d’oliva greggio: olio da sansa d’olive conforme alle caratteristiche dell’allegato 2 previste per questa categoria e ottenuto mediante trattamento con solventi o processi fisici o che, fatti salvi determinati requisiti di
 cui all’allegato 2, corrisponde all’olio d’oliva lampante; non è considerato
-olio di sansa d’oliva greggio l’olio ottenuto mediante processi di riesterificazione o qualsiasi miscela con oli di altra natura;
 
 Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
 
+olio di sansa d’oliva greggio l’olio ottenuto mediante processi di riesterificazione o qualsiasi miscela con oli di altra natura;
 e.
 
 olio di sansa d’oliva raffinato: olio ottenuto dalla raffinazione di olio di sansa d’oliva greggio;
@@ -300,9 +303,7 @@ Per la pulizia e la separazione sono ammessi il lavaggio, la decantazione, la ce
 solvente o con coadiuvanti ad azione chimica o biochimica o con processi di riesterificazione e qualsiasi miscela con oli di altra natura.
 2 Per l’olio d’oliva e l’olio di sansa d’oliva valgono i requisiti previsti dall’articolo 6
 
-capoverso 3 e dall’allegato 2 della presente ordinanza. Si applicano i metodi di
-campionamento e di analisi secondo le disposizioni degli allegati Ia e II–XXa del
-regolamento (CEE) n. 2568/913.
+capoverso 3 e dall’allegato 2 della presente ordinanza.4
 3 Per l’olio d’oliva valgono inoltre i requisiti seguenti:
 
 a.
@@ -332,7 +333,7 @@ olio d’oliva lampante.
 
 5 Possono essere consegnati ai consumatori solamente:
 
-3
+4
 
 a.
 
@@ -350,9 +351,8 @@ d.
 
 olio di sansa d’oliva.
 
-Regolamento (CEE) n. 2568/91 della Commissione dell’11 luglio 1991 relativo alle
-caratteristiche degli oli d’oliva e degli oli di sansa d’oliva nonché ai metodi ad essi attinenti, GU L 248 del 5.9.1991, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) n. 2016/1227, GU L 202 del 28.07.2016, pag. 7.
+Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1247).
 
 5
 
@@ -435,7 +435,7 @@ Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 possono figurare unicamente per gli oli d’oliva extra vergini e per gli oli d’oliva
 vergini. I termini di cui all’allegato XII punto 3.3 del regolamento (CEE)
-n. 2568/914 possono essere utilizzati per la caratterizzazione unicamente se sono
+n. 2568/915 possono essere utilizzati per la caratterizzazione unicamente se sono
 fondati sui risultati di una valutazione organolettica prevista all’allegato XII del
 regolamento (CEE) n. 2568/91.
 6 Per l’olio d’oliva, l’olio d’oliva vergine, l’olio d’oliva extra vergine e l’olio di
@@ -476,7 +476,7 @@ prodotti a base di latte possono essere acidificati con batteri acidolattici.
 nel prodotto finito pari al massimo al 3 per cento del tenore di grasso totale. I prodotti il cui tenore di grasso di latte nel prodotto finale è compreso tra il 10 e l’80 per
 cento del tenore di grasso totale vengono denominati «grasso misto».
 
-4
+5
 
 Vedi nota a piè di pagina relativa all’art. 10 cpv. 2.
 
@@ -556,7 +556,7 @@ Ulteriore caratterizzazione
 
 1 Oltre alle indicazioni secondo l’articolo 3 dell’ordinanza del DFI del 16 dicembre
 
-20165 concernente le informazioni sulle derrate alimentari (OID) deve figurare il
+20166 concernente le informazioni sulle derrate alimentari (OID) deve figurare il
 tenore di grasso in per cento.
 2 L’aggiunta di un determinato grasso o olio come l’olio di girasole può essere
 
@@ -608,7 +608,7 @@ mento termico, dalle quali, con l’aggiunta di acqua potabile, latte pastorizza
 panna pastorizzata, con o senza aggiunte come aromi, frutta, succhi di frutta, noci o
 cioccolato, si ottengono gelati commestibili allo stato congelato o semicongelato.
 
-5
+6
 
 RS 817.022.16
 
@@ -695,7 +695,7 @@ simile.
 l’eliminazione fisica di una determinata percentuale dell’acqua naturale. Alla purea
 di frutta concentrata possono essere restituiti aromi. Gli aromi da restituire ai succhi
 devono essere ottenuti esclusivamente da frutti della stessa specie mediante processi
-fisici adeguati secondo l’allegato 3 dell’ordinanza del DFI del 16 dicembre 20166
+fisici adeguati secondo l’allegato 3 dell’ordinanza del DFI del 16 dicembre 20167
 sulle bevande.
 4 Per estratti acquosi di un frutto s’intende l’intera parte del frutto solubile in acqua,
 
@@ -762,7 +762,7 @@ piante.
 
 sua varietà, sviluppata normalmente, matura per il raccolto e ben sgocciolata, se è
 stata lavata.
-6
+7
 
 RS 817.022.12
 
@@ -1023,7 +1023,7 @@ Art. 37
 
 Ulteriore caratterizzazione
 
-1 Oltre alle indicazioni di cui all’articolo 3 OID7 devono figurare:
+1 Oltre alle indicazioni di cui all’articolo 3 OID8 devono figurare:
 
 a.
 
@@ -1048,7 +1048,7 @@ quota di tartufi è di almeno 1 per cento in massa, riferita al prodotto finito.
 all’1 per cento in massa non devono essere designate con denominazioni speciali che
 ricordino i tartufi.
 
-7
+8
 
 RS 817.022.16
 
@@ -1315,7 +1315,7 @@ Caratterizzazione
 1 Per
 
 i prodotti di cui agli articoli 39, 41 e 43, oltre alle indicazioni secondo
-l’articolo 3 OID8 devono figurare:
+l’articolo 3 OID9 devono figurare:
 a.
 
 l’indicazione «fabbricato con … g di frutti per 100 g di prodotto finito» nello
@@ -1339,7 +1339,7 @@ Per i prodotti fabbricati con tre o più tipi di frutti, la dichiarazione dei fr
 può essere sostituita dalla menzione «più frutti», da un’indicazione simile o
 dall’indicazione del numero di tipi di frutti utilizzati.
 
-8
+9
 
 RS 817.022.16
 
@@ -1364,7 +1364,7 @@ Requisiti
 1 I prodotti di cui all’articolo 50 devono soddisfare i requisiti di cui all’allegato 6.
 
 Oltre alle sorte di zuccheri di cui all’allegato 9, sono ammessi anche i monosaccaridi
-e i disaccaridi secondo l’ordinanza del DFI del 16 dicembre 20169 sui nuovi tipi di
+e i disaccaridi secondo l’ordinanza del DFI del 16 dicembre 201610 sui nuovi tipi di
 derrate alimentari.
 2 Ai cioccolati di cui all’allegato 6 numeri 6–9, 11 e 12 possono essere aggiunti,
 oltre al burro di cacao, i grassi vegetali di cui all’allegato 7. L’aggiunta può raggiungere al massimo il 5 per cento in massa, da cui vanno dedotti gli altri ingredienti di
@@ -1410,7 +1410,7 @@ gli emulsionanti aggiunti.
 
 to il peso degli ingredienti di cui all’articolo 51 capoverso 3 e il peso del ripieno.
 
-9
+10
 
 20
 
@@ -1461,7 +1461,7 @@ Art. 54
 
 Ulteriore caratterizzazione
 
-1 Oltre alle indicazioni secondo l’articolo 3 OID10 devono figurare:
+1 Oltre alle indicazioni secondo l’articolo 3 OID11 devono figurare:
 
 a.
 
@@ -1476,7 +1476,7 @@ per il cacao in polvere povero di grasso o magro, zuccherato povero di grasso o 
 
 a.
 
-10
+11
 
 i cioccolati di cui all’allegato 6 numeri 6–8 e 14 sono considerati prodotti in
 Svizzera soltanto se tutte le fasi di fabbricazione, a partire dalle fave di cacao o dalla massa di cacao, si svolgono in Svizzera;
@@ -2211,7 +2211,8 @@ Erbe aromatiche e spezie
 
 1 Le erbe aromatiche sono piante o parti (come fiori, foglie o germogli) di piante
 
-fresche dall’aroma intenso, che si aggiungono alle derrate alimentari per influenzarne il sapore.
+fresche o essiccate dall’aroma intenso, che si aggiungono alle derrate alimentari per
+influenzarne il sapore.12
 2 Le spezie sono parti di piante (come radici, rizomi, bulbi, cortecce, foglie, erbe,
 
 fiori, frutti, semi o loro parti), essiccate, di odore o di sapore pronunciato, che si
@@ -2225,8 +2226,12 @@ Estratti di spezie
 1 Gli estratti di spezie sono estratti ottenuti dalle spezie mediante procedimenti fisici,
 
 inclusa la distillazione.
+12
 
 32
+
+Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1247).
 
 Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
@@ -2305,10 +2310,10 @@ Condimento in polvere
 1 Il condimento in polvere è un prodotto solido e miscelabile a base di sale comme-
 
 stibile.
-2 Per migliorarne la scorrevolezza, al condimento in polvere si possono aggiungere
+2 Al condimento in polvere si possono aggiungere altri ingredienti quali lievito,
 
-altri ingredienti quali lievito, verdura, funghi o spezie nonché ingredienti come
-amido o grasso.
+verdura, funghi o spezie nonché, per migliorarne la scorrevolezza, ingredienti come
+amido o grasso.13
 Art. 103
 
 Mescolanza di condimenti
@@ -2325,6 +2330,10 @@ Aceto di fermentazione
 
 fermentazione acetica.
 2 Sono specie di aceto di fermentazione:
+
+13
+
+34
 
 a.
 
@@ -2353,20 +2362,21 @@ f.
 altre specie di aceto di fermentazione come aceto di malto, di birra o di miele: aceti di fermentazione ottenuti per fermentazione alcolica e acetica di
 derrate alimentari contenenti carboidrati.
 
+Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1247).
+
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+
+817.022.17
+
 3 Sono mescolanze di aceti di fermentazione:
 
 a.
 
-34
-
 l’aceto vinoso, ottenuto esclusivamente per parziale fermentazione acetica di
 vino oppure per miscelazione di aceto di vino e di vino;
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
-
 b.
-
-817.022.17
 
 l’aceto di limone, ottenuto mediante sostituzione parziale di aceto di fermentazione con succo di limone;
 
@@ -2423,13 +2433,13 @@ f.
 
 soddisfare i requisiti seguenti:
 
-11
+14
 
 a.
 
 il vino e il sidro destinati alla fabbricazione di aceto devono soddisfare i
 requisiti del titolo sesto capitoli 3 e 7 dell’ordinanza del DFI del 16 dicembre
-201611 sulle bevande, fatta eccezione per l’acetosità e la torbidezza.
+201614 sulle bevande, fatta eccezione per l’acetosità e la torbidezza.
 
 b.
 
@@ -2445,17 +2455,19 @@ l’aceto vinoso deve avere un’acidità totale, calcolata come acido acetico, 
 
 d.
 
-l’aceto di latticello o di siero di latte devono contenere, come acido, principalmente acido acetico e acido lattico. La quantità di acido acetico deve essere predominante. Il tenore residuo di lattosio non dev’essere superiore a
-5 g/l;
+l’aceto di latticello o di siero di latte devono contenere, come acido, principalmente acido acetico e acido lattico. La quantità di acido acetico deve es-
 
 RS 817.022.12
 
 35
 
 817.022.17
-e.
 
 Derrate alimentari e oggetti d’uso
+
+sere predominante. Il tenore residuo di lattosio non dev’essere superiore a
+5 g/l;
+e.
 
 è vietata l’aggiunta di alcool alle materie prime per la fabbricazione delle
 specie di aceti di fermentazione.
@@ -2503,7 +2515,7 @@ Caratterizzazione dell’aceto di fermentazione
 1 L’aceto di alcool e le mescolanze di specie di aceti di fermentazione possono
 
 essere designate anche come «aceto da tavola» o «aceto commestibile».
-2 Oltre alle indicazioni di cui all’articolo 3 OID12 devono figurare:
+2 Oltre alle indicazioni di cui all’articolo 3 OID15 devono figurare:
 
 a.
 
@@ -2520,15 +2532,8 @@ Acido acetico commestibile
 
 L’acido acetico commestibile è un acido acetico prodotto mediante procedimenti
 chimici e diluito con acqua potabile.
-Art. 108
 
-Requisiti per l’acido acetico commestibile
-
-1 L’acido acetico commestibile può avere un tenore di acido del 14 per cento in
-
-massa al massimo.
-
-12
+15
 
 36
 
@@ -2536,8 +2541,15 @@ RS 817.022.16
 
 Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
+Art. 108
+
 817.022.17
 
+Requisiti per l’acido acetico commestibile
+
+1 L’acido acetico commestibile può avere un tenore di acido del 14 per cento in
+
+massa al massimo.
 2 Sono permesse aggiunte aromatizzanti.
 
 Art. 109
@@ -2597,16 +2609,16 @@ Salsa di soia
 
 enzimatica e in parte idrolisi acida soprattutto di fagioli di soia e di farina di soia
 sgrassata.
-2 Per influenzarne il gusto, la salsa può essere addizionata con sale commestibile o
-
-sorte di zuccheri.
-
 37
 
 817.022.17
-Art. 115
 
 Derrate alimentari e oggetti d’uso
+
+2 Per influenzarne il gusto, la salsa può essere addizionata con sale commestibile o
+
+sorte di zuccheri.
+Art. 115
 
 Requisiti per la salsa di soia
 
@@ -2659,15 +2671,14 @@ Lievito alimentare
 
 Il lievito alimentare è prodotto con i tipi di lievito Saccharomyces cerevisiae e
 Candida utilis, adatti all’alimentazione umana. Questo prodotto è consegnato al
-consumatore con o senza preparazione (ad es. deamarizzazione, inattivazione, distruzione della parete cellulare).
-
 38
 
 Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
-Art. 119
-
 817.022.17
+
+consumatore con o senza preparazione (ad es. deamarizzazione, inattivazione, distruzione della parete cellulare).
+Art. 119
 
 Caratterizzazione del lievito alimentare
 
@@ -2699,7 +2710,7 @@ Art. 122
 Denominazione specifica degli altri prodotti a base
 di proteine vegetali
 
-La denominazione specifica si basa sull’articolo 6 OID13.
+La denominazione specifica si basa sull’articolo 6 OID16.
 
 Capitolo 11: Adeguamento degli allegati
 Art. 123
@@ -2709,7 +2720,7 @@ allo stato attuale della scienza e della tecnica nonché al diritto dei più imp
 partner commerciali della Svizzera.
 2 Può stabilire altresì disposizioni transitorie.
 
-13
+16
 
 RS 817.022.16
 
@@ -2727,29 +2738,29 @@ Abrogazione di altri atti normativi
 Sono abrogate:
 1.
 
-l’ordinanza del DFI del 23 novembre 200514 sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao;
+l’ordinanza del DFI del 23 novembre 200517 sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao;
 
 2.
 
-l’ordinanza del DFI del 23 novembre 200515 sulle minestre, le spezie e
+l’ordinanza del DFI del 23 novembre 200518 sulle minestre, le spezie e
 l’aceto;
 
 3.
 
-l’ordinanza del DFI del 23 novembre 200516 concernente l’olio e il grasso
+l’ordinanza del DFI del 23 novembre 200519 concernente l’olio e il grasso
 commestibili nonché i prodotti da essi ottenuti;
 
 4.
 
-l’ordinanza del DFI del 23 novembre 200517 concernente i funghi commestibili e il lievito;
+l’ordinanza del DFI del 23 novembre 200520 concernente i funghi commestibili e il lievito;
 
 5.
 
-l’ordinanza del DFI del 23 novembre 200518 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture;
+l’ordinanza del DFI del 23 novembre 200521 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture;
 
 6.
 
-l’ordinanza del DFI del 23 novembre 200519 concernente i cereali, le leguminose, le proteine vegetali e i loro derivati.
+l’ordinanza del DFI del 23 novembre 200522 concernente i cereali, le leguminose, le proteine vegetali e i loro derivati.
 
 Art. 125
 
@@ -2757,12 +2768,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-14
-15
-16
 17
 18
 19
+20
+21
+22
 
 40
 
@@ -2777,7 +2788,7 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 
 Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
-Allegato 1
+Allegato 123
 (art. 3)
 
 Elenco delle piante, delle parti di piante e dei prodotti preparati a base di essi che non sono ammessi
@@ -2813,6 +2824,7 @@ Aro
 Baccaro comune
 Quebracho comune
 Belladonna
+Neem
 Banisteriopsis caapi
 
 Tutte le parti
@@ -2834,19 +2846,12 @@ Tutte le parti
 Tutte le parti
 Corteccia, Legno
 Tutte le parti
+Foglie, semi
 Corteccia, Legno
 
 Brugmansia
 Brionia
-Bosso comune, Bossolo
-Senna
-Pervinche del Madagascar
-Caulofillo
 
-Tutte le parti
-Tutte le parti
-Tutte le parti
-Foglia, Frutto
 Tutte le parti
 Tutte le parti
 
@@ -2863,16 +2868,16 @@ Arum spp.
 Asarum europaeum L.
 Aspidosperma quebrachoblanco SCHLECHT.
 Atropa belladonna L.
+Azadirachta indica A.Juss.
 Banisteriopsis caapi (SPRUCE ex GRISEB.)
 MORTON
 Brugmansia spp.
 Bryonia spp.
-Buxus sempervirens L.
-Cassia senna L.
-Catharanthus roseus (L.) G. DON
-Caulophyllum thalictroides (L.) MICHX.
+23
 
 41
+
+Aggiornato dal n. II dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
 
 Osservazioni:
 
@@ -2886,6 +2891,10 @@ Denominazione italiana
 
 Parti di piante
 
+Buxus sempervirens L.
+Cassia senna L.
+Catharanthus roseus (L.) G. DON
+Caulophyllum thalictroides (L.) MICHX.
 Cephaelis ipecacuanha (BROT.) A. RICH.
 Chelidonium majus L.
 Cheiranthus cheiri L.
@@ -2912,16 +2921,20 @@ Dryopteris filix-mas (L.) SCHOTT
 Ecballium elaterium (L.) A. RICH
 Echinopsis peruviana (BRITTON et ROSE)
 H.FRIEDRICH et G.D.ROWLEY
-Ephedra spp.
-Erysimum cheiri (L.) CRANTH
-Euphorbia spp.
-Galanthus spp
 
+Bosso comune, Bossolo
+Senna
+Pervinche del Madagascar
+Caulofillo
 Ipecacuana
 Celidonia, Erba da porri
 Violacciocca
 Chenopodio
 
+Tutte le parti
+Foglia, Frutto
+Tutte le parti
+Tutte le parti
 Radice
 Erba
 Tutte le parti
@@ -2971,16 +2984,6 @@ Tutte le parti
 Tutte le parti
 Tutte le parti
 
-Uva marina, Efedra
-Violacciocca gialla
-Euforbia
-Bucaneve
-
-Tutte le parti
-Tutte le parti
-Tutte le parti
-Tutte le parti
-
 42
 
 Osservazioni:
@@ -2993,6 +2996,10 @@ Denominazione scientifica, botanica
 
 Denominazione italiana
 
+Ephedra spp.
+Erysimum cheiri (L.) CRANTH
+Euphorbia spp.
+Galanthus spp
 Galega officinalis L
 Gelsemium sempervirens (L.) JAUME ST:-HIL.
 Genista tinctoria L.
@@ -3023,11 +3030,15 @@ Mitragyna speciosa Korth.
 Mucuna pruriens (L.) DC.
 Narcissus spp.
 Nerium oleander L.
-Papaver somniferum L.
-Pausinystalia yohimbe (K.SCHUM.) PIERRE ex
-BEILLE
-Peganum harmala L.
 
+Uva marina, Efedra
+Tutte le parti
+Violacciocca gialla
+Tutte le parti
+Euforbia
+Tutte le parti
+Bucaneve
+Tutte le parti
 Galega
 Tutte le parti
 Gelsemio
@@ -3086,24 +3097,14 @@ Trombone, Narciso
 Tutte le parti
 Oleandro
 Tutte le parti
-Papavero domestico
-Tutte le parti
-Yohimbe, Johimbe
-Tutte le parti
 
 43
 
-Harmala, Ruta siriana, Pegano
-
 Parti di piante
-
-Tutte le parti
 
 Osservazioni:
 
 Solo come aroma in bevande alcoliche
-
-Esclusi i semi
 
 817.022.17
 
@@ -3113,36 +3114,43 @@ Denominazione scientifica, botanica
 
 Denominazione italiana
 
+Papaver somniferum L.
+Papavero domestico
+Pausinystalia yohimbe (K.SCHUM.) PIERRE ex
+Yohimbe, Johimbe
+BEILLE
+Harmala, Ruta siriana, Pegano
+Peganum harmala L.
 Petasites spp.
 Farfaraccio
 Physostigma venenosum BALFOUR
 Fava del Calabar
 Cremesina uva turca
 Phytolacca americana L.
-Iaborandi
 Pilocarpus jaborandi HOLMES
+Iaborandi
 Piper methysticum G. FORST.
 Kava-kava
-Podophyllum peltatum L.
 Podophyllum peltatum
-Sigillo di Salomone maggiore
+Podophyllum peltatum L.
 Polygonatum multiflorum (L.) ALL.
+Sigillo di Salomone maggiore
 Psychotria viridis RUIZ et PAV.
 Psychotria viridis
-Pteridium aquilinum (L.) KUHN
 Felce aquilina
-Pulsatilla pratensis
+Pteridium aquilinum (L.) KUHN
 Pulsatilla pratensis (L.) MILL.
+Pulsatilla pratensis
 Pulsatilla vulgaris MILL.
 Pulsatilla comune
-Rauvolfia serpentina (L.) BENTH. Ex KURZ
 Segno serpentino
+Rauvolfia serpentina (L.) BENTH. Ex KURZ
 Rhamnus catharticus L.
 Spinocervino
 Rhamnus frangula L.
 Alno nero, Frangula
-Rhamnus purshiana DC.
 Cascara Sagrada
+Rhamnus purshiana DC.
 Rheum officinale BAILLON e Rheum palmatum L. Rabarbaro
 Rhus toxicodendron L.
 Sommacco velenoso, Edera velenosa
@@ -3157,27 +3165,27 @@ Schoenocaulon officinale (SCHLECHTEND. Et
 CHAM.) A. GRAY
 Scopolia spp.
 Scopolia
-Senecio spp.
 Senecione
+Senecio spp.
 Sida cordifolia L.
 Sida cordifolia
 Solanum dulcamara L.
 Morella rampicante
-Solanum nigrum L. emend. MILL.
 Morella comune
-Ginestra comune
-Spartium junceum L.
-Strophantus spp.
-Strophantus
-Strychnos ignatii BERG.
-Fagiolo di sant’Ignazio
-Noce vomica
-Strychnos nux vomica L.
+Solanum nigrum L. emend. MILL.
 
 44
 
 Parti di piante
 
+Osservazioni:
+
+Tutte le parti
+Tutte le parti
+
+Esclusi i semi
+
+Tutte le parti
 Tutte le parti
 Semi
 Frutto
@@ -3204,12 +3212,6 @@ Tutte le parti
 Tutte le parti
 Stelo
 Tutte le parti
-Tutte le parti
-Tutte le parti
-Semi
-Semi
-
-Osservazioni:
 
 817.022.17
 
@@ -3221,6 +3223,10 @@ Denominazione italiana
 
 Parti di piante
 
+Spartium junceum L.
+Strophantus spp.
+Strychnos ignatii BERG.
+Strychnos nux vomica L.
 Tabernanthe iboga BAILL.
 Tamus communis L.
 Tanacetum vulgare L.
@@ -3239,6 +3245,10 @@ Roem-Schu
 Wisteria spp.
 Xysmalobium undulatum (L.) R. BR.
 
+Ginestra comune
+Strophantus
+Fagiolo di sant’Ignazio
+Noce vomica
 Iboga
 Tamaro
 Erba amara selvatica
@@ -3254,6 +3264,10 @@ Pervinca minore
 Vischio comune
 Voacanga
 
+Tutte le parti
+Tutte le parti
+Semi
+Semi
 Radice
 Tutte le parti
 Fiore, Erba
@@ -3283,770 +3297,30 @@ Escluso l’arillo
 
 817.022.17
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
-Allegato 2
+Allegato 224
 (art. 9 lett. d e 10 cpv. 2)
 
-Requisiti per gli oli d’oliva
-Sezione A
-1. Osservazioni preliminari relative alle tabelle
-1.1
+Requisiti per gli oli d’oliva e gli oli di sansa di oliva
+Per l’olio d’oliva e l’olio di sansa d’oliva valgono i requisiti previsti dall’allegato 1
+del regolamento (CEE) n. 2568/9125. Si applicano i metodi di campionamento e di
+analisi secondo le disposizioni degli allegati Ia e II–XX dello stesso regolamento.
 
-I risultati delle analisi devono essere espressi con un numero di decimali
-uguale a quello previsto per ogni caratteristica. L’ultima cifra espressa dietro
-la virgola deve essere arrotondata per eccesso se il successivo decimale ha
-più di quattro cifre.
-
-1.2
-
-È sufficiente che una sola caratteristica non sia conforme alle concentrazioni
-massime indicate perché l’olio venga cambiato di categoria o dichiarato non
-conforme riguardo la sua purezza.
-
-1.3
-
-Le caratteristiche contrassegnate con un asterisco (*) e riguardanti le qualità
-dell’olio implicano che:
-a. per l’olio di oliva lampante, i corrispondenti valori limite possono non
-essere rispettati simultaneamente;
-b. per gli oli di oliva vergini, l’inosservanza di almeno uno di questi valori
-limite comporta il cambiamento di categoria, pur rimanendo classificati
-in una delle categorie degli oli di oliva vergini.
-
-1.4
-
-Le caratteristiche contrassegnate con due asterischi (**) e riguardanti la qualità dell’olio implicano che per tutti gli oli di sansa di oliva le corrispondenti
-concentrazioni massime possono non essere rispettate simultaneamente.
+24
+25
 
 46
 
-817.022.17
+Nuovo testo giusta il n. II dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1247).
+Regolamento (CEE) n. 2568/91 della Commissione, dell’11 luglio 1991, relativo alle
+caratteristiche degli oli d’oliva e degli oli di sansa d’oliva nonché ai metodi ad essi attinenti, GU L 248 del 5.9.1991, pag. 1; modificato da ultimo dal regolamento delegato
+(UE) n. 2016/2095, GU L 326 dell’1.12.2016, pag. 1.
 
 Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
-2. Tabella 1
-Categoria
-
-Etil esteri degli acidi grassi Acidità Numero
-(EEAG) (*)
-(%) (*) di perossidi meq
-O2/kg
-
-Cere
-mg/kg
-(**)
-
-2 gliceril
-monopalmitato
-(%)
-
-Stigmastadiene Differenza:
-mg/kg [1]
-ECN42(HPLC) e
-ECN42 (calcolo
-teorico)
-
-K232
-(*)
-
-1 .Olio di oliva
-extra vergine
-
-EEAG ≤ 40 mg/kg
-(raccolto 2013–2014) [2]
-EEAG s ≤ 35 mg/kg
-(raccolto 2014–2016)
-EEAG s ≤ 30 mg/kg
-(raccolti dopo il 2016)
-
-≤ 0,8
-
-C42 + C44
-+ C46
-≤ 150
-
-≤ 0,9 se % acido
-palmitico totale
-> 14 %
-
-≤ 0,05
-
-≤ |0,2|
-
-≤ 2,50 ≤ 0,22 ≤ 0,01
-
-Md = 0
-
-Mf > 0
-
-–
-
-≤ 2,0
-
-≤ 0,05
-
-≤ |0,2|
-
-≤ 2,60 ≤ 0,25 ≤ 0,01
-
-Md ≤ 3,5
-
-Mf > 0
-
-Md > 3,5 [4]
-
-–
-
-–
-
-–
-
-2. Olio di oliva
-vergine
-
-≤ 20
-
-K268 o
-K270
-(*)
-
-Delta-K Valutazione
-(*)
-organolettica
-Mediana del
-difetto (Md)
-(*)
-
-Valutazione
-organolettica
-Mediana del
-fruttato (Mf)
-(*)
-
-≤ 1,0 se % acido
-palmitico totale
-> 14 %
-≤ 20
-
-C42 + C44
-+ C46
-≤ 150
-
-≤ 0,9 se % acido
-palmitico totale
-> 14 %
-≤ 1,0 se % acido
-palmitico totale
-> 14 %
-
-3. Olio di oliva
-lampante
-
-–
-
-> 2,0
-
-–
-
-C40 + C42 ≤ 0,9 se % acido
-palmitico totale
-+ C44 +
-C46 ≤ 300 > 14 %
-[3]
-≤ 1,1 se % acido
-palmitico totale
-> 14 %
-
-≤ 0,50
-
-≤ |0,3|
-
-–
-
-–
-
-4. Olio di oliva
-raffinato
-
-–
-
-≤ 0,3
-
-≤5
-
-C40 + C42 ≤ 0,9 se % acido
-palmitico totale
-+ C44 +
-C46 ≤ 350 > 14 %
-
-–
-
-≤ |0,3|
-
-–
-
-≤ 1,10 ≤ 0,16
-
-≤ 1,1 se % acido
-palmitico totale
-> 14 %
-
-47
-
-–
-
 817.022.17
-
-Derrate alimentari e oggetti d’uso
-
-Categoria
-
-Etil esteri degli acidi grassi Acidità Numero
-(EEAG) (*)
-(%) (*) di perossidi meq
-O2/kg
-
-Cere
-mg/kg
-(**)
-
-5. Olio di oliva
-composto di oli di
-oliva raffinati e di
-oli di oliva vergini
-
-–
-
-C40 + C42 ≤ 0,9 se % acido
-palmitico totale
-+ C44 +
-C46 ≤ 350 > 14 %
-
-6. Olio di sansa di
-oliva greggio
-
-–
-
-–
-
-–
-
-7. Olio di sansa di
-oliva raffinato
-
-–
-
-≤ 0,3
-
-8. Olio di sansa di
-oliva
-
-–
-
-≤ 1,0
-
-48
-
-≤ 1,0
-
-Stigmastadiene Differenza:
-mg/kg [1]
-ECN42(HPLC) e
-ECN42 (calcolo
-teorico)
-
-K232
-(*)
-
-K268 o
-K270
-(*)
-
-–
-
-≤ |0,3|
-
-–
-
-≤ 0,90 ≤ 0,15
-
-–
-
-–
-
-C40 + C42 ≤ 1,4
-+ C44 +
-C46 > 350
-[6]
-
-–
-
-≤ |0,6|
-
-–
-
-–
-
-–
-
-–
-
-≤5
-
-C40 + C42 ≤ 1,4
-+ C44 +
-C46 > 350
-
-–
-
-≤ |0,5|
-
-–
-
-≤ 2,00 ≤ 0,20
-
-–
-
-–
-
-≤ 15
-
-C40 + C42 ≤ 1,2
-+ C44 +
-C46 > 350
-
-–
-
-≤ |0,5|
-
-–
-
-≤ 1,70 ≤ 0,18
-
-–
-
-–
-
-≤ 15
-
-2 gliceril
-monopalmitato
-(%)
-
-Delta-K Valutazione
-(*)
-organolettica
-Mediana del
-difetto (Md)
-(*)
-
-Valutazione
-organolettica
-Mediana del
-fruttato (Mf)
-(*)
-
-≤ 1,0 se % acido
-palmitico totale
-> 14 %
-–
-
-817.022.17
-
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
-
-3. Tabella 2
-Categoria
-
-Composizione degli acidi grassi [6]
-Miristico Linole- Arachico Eicose(%)
-nico (%) (%)
-noico
-(%)
-
-Beenico
-(%)
-
-Somma
-degli
-Lignoce- isomeri
-rico (%) transoleici (%)
-
-Somma
-Composizione degli steroli
-degli isomeri trans- Coleste- Brassica- CampeStigmalinoleici + rolo (%) sterolo
-sterolo [7] sterolo
-translinole(%)
-(%)
-(%)
-nici (%)
-
-Betasitosterolo
-(%) [8]
-
-Steroli
-totali
-Delta-7- (mg/kg)
-stigmasterolo [7]
-(%)
-
-Eritrodiolo e
-uvaolo
-(%) (**)
-
-1. Olio di oliva ≤ 0,03
-extra vergine
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,05
-
-≤ 0,05
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-2. Olio di oliva ≤ 0,03
-vergine
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,05
-
-≤ 0,05
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-3. Olio di oliva ≤ 0,03
-lampante
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,10
-
-≤ 0,10
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-–
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5 [9]
-
-4. Olio d’oliva
-raffinato
-
-≤ 0,03
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,30
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-5. Olio di oliva ≤ 0,03
-composto di
-oli di oliva raffinati e di oli di
-oliva vergini
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,30
-
-≤ 0,5
-
-≤ 0,1
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1000
-
-≤ 4,5
-
-6. Olio di sansa ≤ 0,03
-di oliva
-greggio
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,20
-
-≤ 0,10
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-–
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 2500
-
-> 4,5 [10]
-
-7. Olio di sansa ≤ 0,03
-di oliva
-raffinato
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,40
-
-≤ 0,35
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1800
-
-> 4,5
-
-8. Olio di sansa ≤ 0,03
-di oliva
-
-≤ 1,00
-
-≤ 0,60
-
-≤ 0,40
-
-≤ 0,30
-
-≤ 0,20
-
-≤ 0,40
-
-≤ 0,35
-
-≤ 0,5
-
-≤ 0,2
-
-≤ 4,0
-
-< Camp.
-
-≥ 93,0
-
-≤ 0,5
-
-≥ 1600
-
-> 4,5
-
-49
-
-Derrate alimentari e oggetti d’uso
-
-817.022.17
-
-4. Note a piè di pagina relative alle tabelle
-[1]
-
-Somma degli isomeri che potrebbero (o non potrebbero) essere separati mediante colonna capillare.
-
-[2]
-
-Questa concentrazione massima vale per gli oli d’oliva prodotti dopo il 1° marzo 2014.
-
-[3]
-
-Gli oli con un tenore di cera compreso tra 300 mg/kg e 350 mg/kg sono considerati olio di oliva lampante se gli alcoli alifatici totali sono
-pari o inferiori a 350 mg/kg o se la percentuale di eritrodiolo e uvaolo è pari o inferiore a 3,5 per cento.
-
-[4]
-
-O quando la mediana del difetto è inferiore o uguale a 3,5 o la mediana del fruttato è uguale a 0.
-
-[5]
-
-Gli oli con un tenore di cera compreso tra 300 mg/kg e 350 mg/kg sono considerati olio di sansa di oliva greggio se gli alcoli alifatici totali
-sono superiori a 350 mg/kg e se la percentuale di eritrodiolo e uvaolo è superiore a 3,5.
-
-[6]
-
-Tenore di altri acidi grassi (%): palmitico: 7,50–20,00; palmitoleico: 0,30–3,50; eptadecanoico: ≤ 0,30; eptadecenoico: ≤ 0,30; stearico:
-0,50–5,00; oleico: 55,00–83,00; linoleico: 2,50–21,00.
-
-[7]
-
-Vedi parte B di questo allegato.
-
-[8]
-
-Betasitosterolo: delta-5,23-stigmastadienolo + clerosterolo + beta-sitosterolo+sitostanolo + delta-5-avenasterolo + delta-5,24-stigmastadienolo.
-
-[9]
-
-Gli oli con un tenore di cera compreso tra 300 mg/kg e 350 mg/kg sono considerati olio di oliva lampante se gli alcoli alifatici totali sono
-pari o inferiori a 350 mg/kg o se la percentuale di eritrodiolo e uvaolo è pari o inferiore a 3,5 per cento.
-
-[10]
-
-Gli oli con un tenore di cera compreso tra 300 mg/kg e 350 mg/kg sono considerati olio di sansa di oliva greggio se gli alcoli alifatici totali
-sono superiori a 350 mg/kg e se la percentuale di eritrodiolo e uvaolo è superiore a 3,5.
-
-50
-
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
-
-817.022.17
-
-Parte B
-Schema decisionale
-1.
-
-Processo decisionale per il campesterolo nell’olio di oliva vergine e nell’olio
-di oliva extra vergine:
-
-Gli altri parametri devono rispettare i limiti fissati dalla presente ordinanza.
-2.
-
-Schema decisionale per il delta-7-stigmastenolo:
-olio di oliva extra vergine e olio di oliva vergine
-
-Gli altri parametri devono rispettare i limiti fissati dal presente regolamento.
-3.
-
-Schema decisionale per oli di sansa di oliva (greggi e raffinati):
-
-51
-
-817.022.17
-
-Derrate alimentari e oggetti d’uso
-
 Allegato 3
 (art. 19 cpv. 1)
 
@@ -4103,9 +3377,6 @@ min. 33 per cento in massa
 
 3. Gelato al latte
 Il gelato al latte, o ice milk, è un gelato commestibile preparato secondo le prescrizioni per il gelato alla panna, che soddisfa i seguenti requisiti:
-
-52
-
 a.
 
 Tenore di grasso di latte
@@ -4124,9 +3395,11 @@ Sostanza secca totale
 
 min. 30 per cento in massa
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+47
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 4. Sorbetto
 Il sorbetto è un gelato commestibile che soddisfa i seguenti requisiti:
@@ -4185,11 +3458,11 @@ min. 30 per cento in massa
 Il gelato semifreddo, o soft ice, è un gelato commestibile semicongelato destinato al
 consumo immediato.
 
-53
+48
+
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
 
 Allegato 4
 (art. 31 e 34 cpv. 7)
@@ -4233,6 +3506,8 @@ Agaricus urinascens
 F.H. Møller) Singer
 
 Sinonimi del nome latino
+
+Nome italiano
 
 Champignon, Agarico
 Prataiolo
@@ -4278,27 +3553,26 @@ Albatrellus ovinus
 Scutiger ovinus
 (Schaeff.) Murrill
 
-54
-
-Nome italiano
-
 Prataiolo
 
 VUOTO IN ITALIANO,
 VUOTO IN ITALIANO
 Pioppino, Piopparello.
-Poliporo
-Poliporo ovino
 
 A
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+Poliporo
+Poliporo ovino
+
+49
+
+817.022.17
 
 Nome latino
 
-Sinonimi del nome latino
+Derrate alimentari e oggetti d’uso
 
-817.022.17
+Sinonimi del nome latino
 
 Nome italiano
 
@@ -4369,12 +3643,10 @@ Cantharellus aurora
 Cantharellus cibarius Fr.
 Cantharellus cinereus
 Pers.
-Cantharellus tubaeformis
-(Bull.) Fr.
+
+50
 
 C
-
-A
 
 Porcino
 Porcino nero,
@@ -4407,21 +3679,25 @@ giallo
 Gallinaccio
 VUOTO IN
 ITALIANO
-Cantarello a tromba
 
-55
+A
 
-817.022.17
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 Nome latino
 
-Derrate alimentari e oggetti d’uso
+Cantharellus tubaeformis
+(Bull.) Fr.
 
 Sinonimi del nome latino
+
+817.022.17
 
 Nome italiano
 
 Osservazioni
+
+Cantarello a tromba
 
 Chroogomphus
 Chroogomphus helveticus
@@ -4506,22 +3782,22 @@ Gomphus
 Gomphus clavatus
 (Pers.: Fr.) Gray
 
-56
-
 VUOTO IN
 ITALIANO
 
-Cantarello violetto
-
 B
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+Cantarello violetto
+
+51
+
+817.022.17
 
 Nome latino
 
-Sinonimi del nome latino
+Derrate alimentari e oggetti d’uso
 
-817.022.17
+Sinonimi del nome latino
 
 Nome italiano
 
@@ -4586,7 +3862,8 @@ Lactarius sanguifluus
 (Paulet) Fr.
 Lactarius semisanguifluus
 R. Heim & Leclair
-Lactarius volemus (Fr.) Fr.
+
+52
 
 Pholiota mutabilis
 (Schaeff.) P. Kumm.
@@ -4595,8 +3872,6 @@ Laccaria amethystina
 Cooke
 
 Famigliola gialla
-
-B
 
 Laccaria
 Agarico color ametista
@@ -4617,14 +3892,16 @@ ITALIANO
 Fungo del sangue
 VUOTO IN
 ITALIANO
-Peveraccio giallo
 
-57
+B
 
-817.022.17
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 Nome latino
 
+Sinonimi del nome latino
+
+Lactarius volemus (Fr.) Fr.
 Langermannia
 Langermannia gigantea
 (Batsch) Rostk
@@ -4651,23 +3928,20 @@ Cooke
 Lepista saeva (Fr.)
 P.D. Orton Orton
 
-Derrate alimentari e oggetti d’uso
-
-Sinonimi del nome latino
-
-Calvatia gigantea
-(Batsch) Lloyd
-Leccinum rufum
-(Schaeff.). Kreisel
-
 Lyophyllum fumosum
 (Pers.) Orton
 Lyophyllum ulmarium
 (Bull.) Kühner
 
-58
+Nome italiano
 
 Osservazioni
+
+Peveraccio giallo
+Calvatia gigantea
+(Batsch) Lloyd
+Leccinum rufum
+(Schaeff.). Kreisel
 
 Vescia gigante, Vescia
 di lupo gigante
@@ -4704,7 +3978,7 @@ Lyophyllum
 Lyophyllum decastes (Fr.)
 Singer
 
-Nome italiano
+817.022.17
 
 A
 
@@ -4733,7 +4007,9 @@ ITALIANO
 
 A
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+53
+
+817.022.17
 
 Nome latino
 
@@ -4743,31 +4019,9 @@ Macrolepiota procera
 Macrolepiota rhacodes
 (Vittad.) Singer
 
+Derrate alimentari e oggetti d’uso
+
 Sinonimi del nome latino
-
-Nome italiano
-
-Osservazioni
-
-VUOTO IN ITALIANO
-Mazza di tamburo,
-Parasole
-Agarico racode
-Macrolepiota rachodes
-Chlorophyllum rhacodes (Vittad.) Vellinga
-
-Marasmius
-Marasmius oreades
-(Bolton) Fr.
-Morchella
-Morchella conica
-Krombh..
-Morchella esculenta
-(L.: Fr.) Pers. (et varietates)
-Morchella semilibera
-DC.: Fr.
-
-817.022.17
 
 VUOTO IN ITALIANO
 Gambasecca
@@ -4831,25 +4085,47 @@ Russola mustelina
 Russola edule
 Colombina verde
 
+54
+
+Osservazioni
+
+VUOTO IN ITALIANO
+Mazza di tamburo,
+Parasole
+Agarico racode
+Macrolepiota rachodes
+Chlorophyllum rhacodes (Vittad.) Vellinga
+
+Marasmius
+Marasmius oreades
+(Bolton) Fr.
+Morchella
+Morchella conica
+Krombh..
+Morchella esculenta
+(L.: Fr.) Pers. (et varietates)
+Morchella semilibera
+DC.: Fr.
+
+Nome italiano
+
 B
 
 B
 B
 A
 
-59
-
-817.022.17
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 Nome latino
-
-Derrate alimentari e oggetti d’uso
 
 Sinonimi del nome latino
 
 Sarcodon
 Sarcodon imbricatus
 (L.: Fr.) P. Karst.
+
+817.022.17
 
 Nome italiano
 
@@ -4906,12 +4182,6 @@ Tremella fuciformis Berk.
 VUOTO IN ITALIANO
 VUOTO IN
 ITALIANO
-
-Tricholoma portentosum
-(Fr.) Quél.
-
-60
-
 Tricholoma caligatum
 (Viv.) Ricken;
 Tricholoma nauseosum
@@ -4920,7 +4190,22 @@ Tricholoma dulciolens
 Kytövuori
 
 A
+
 A
+
+Tricoloma
+Matsutake
+
+B
+
+B
+
+Tricoloma portentoso
+
+Tricholoma portentosum
+(Fr.) Quél.
+Tuber
+Tuber aestivum Vittad.
 
 A
 
@@ -4939,26 +4224,23 @@ Tricholoma matsutake
 
 Osservazioni
 
-Tricoloma
-Matsutake
+Tuber uncinatum
+Chatin
 
-Tricoloma portentoso
+Tartufo
+Tartufo nero d’estate,
+Tartufo uncinato,
+Scorzone invernale
 
-B
+55
 
-B
-
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+817.022.17
 
 Nome latino
 
-Tuber
-Tuber aestivum Vittad.
+Derrate alimentari e oggetti d’uso
 
 Sinonimi del nome latino
-
-Tuber uncinatum
-Chatin
 
 Tuber borchii Vittad.
 
@@ -4990,16 +4272,12 @@ Xerocomus chrysenteron
 Xerocomus subtomentosus
 (L.) Fr.
 
-817.022.17
+56
 
 Nome italiano
 
 Osservazioni
 
-Tartufo
-Tartufo nero d’estate,
-Tartufo uncinato,
-Scorzone invernale
 Bianchetto, Marzuolo,
 Marzaiuolo
 Tartufo invernale
@@ -5022,20 +4300,16 @@ Volvariella volvacea
 VUOTO IN ITALIANO
 VUOTO IN
 ITALIANO
-
-B
-
 VUOTO IN ITALIANO
 Boleto baio
 Boleto a carne dorata
 Boleto subtomentoso
 
-61
+B
+
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
-
 Allegato 5
 (art. 35)
 
@@ -5120,7 +4394,7 @@ Funghi commestibili essiccati
 2
 2
 
-d)
+0,5
 
 Granulati e polveri di funghi
 
@@ -5159,18 +4433,18 @@ b)
 c)
 d)
 
-62
+d)
 
 impurità di provenienza vegetale
 compreso il composto aderente
 genere Boletus (porcini)
 differenza fino al 15 per cento dei difetti totali
 
-0,5
-
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+57
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 Allegato 6
 (art. 50, 51 cpv. 1–4, 52 cpv. 1, 53 cpv. 1, 3 e 4, 54 cpv. 1 lett. a,
@@ -5216,6 +4490,7 @@ Prodotto ottenuto trasformando in polvere le fave di cacao lavate, sbucciate e t
 rispondente alle caratteristiche seguenti:
 a.
 b.
+58
 
 Tenore di burro di cacao
 (riferito alla sostanza secca)
@@ -5226,11 +4501,9 @@ Tenore di acqua
 
 max. 9 per cento in massa
 
-63
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
 
 5.2 Cacao in polvere povero di grasso (cacao in polvere magro,
 cacao povero di grasso o magro, cacao in polvere fortemente sgrassato,
@@ -5267,9 +4540,6 @@ Prodotto ottenuto con semi di cacao, massa di cacao, cacao in polvere o cacao in
 polvere povero di grasso e sorte di zuccheri, con o senza aggiunta di burro di cacao,
 rispondente alle caratteristiche seguenti (fatti salvi i numeri 6.2–6.4; calcolo secondo
 l’art. 52):
-
-64
-
 a.
 
 Sostanza secca di cacao totale
@@ -5285,12 +4555,14 @@ almeno 18 per cento in massa
 c.
 
 sostanza secca di cacao sgrassata
-o senza grassi
 almeno 14 per cento in massa
+o senza grassi
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+59
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 6.2 Granelli di cioccolato, fiocchi di cioccolato
 Se la denominazione cioccolato viene completata con l’indicazione «granelli» o
@@ -5310,8 +4582,8 @@ almeno 12 per cento in massa
 c.
 
 Sostanza secca di cacao sgrassata
-almeno 14 per cento in massa
 (senza grassi)
+almeno 14 per cento in massa
 
 6.3 Cioccolato di copertura
 Se la denominazione cioccolato viene completata con l’indicazione «di copertura», il
@@ -5331,8 +4603,8 @@ almeno 31 per cento in massa
 c.
 
 Sostanza secca di cacao sgrassata
-almeno 2,5 per cento in massa
 (senza grassi)
+almeno 2,5 per cento in massa
 
 6.4 Cioccolato alle nocciole gianduia
 6.4.1 Se la denominazione cioccolato viene completata con l’indicazione «alle
@@ -5360,6 +4632,9 @@ al massimo 40 per cento
 (riferito al prodotto finito)
 
 6.4.2 È permessa l’aggiunta di:
+
+60
+
 a.
 
 latte o sostanza secca di latte ottenuta per evaporazione, in proporzione tale
@@ -5371,11 +4646,9 @@ b.
 mandorle, nocciole e altre noci, intere o in pezzi, se il peso di tali ingredienti, compreso quello delle nocciole macinate, non supera il 60 per cento del
 peso totale del prodotto.
 
-65
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
 
 7. Prodotti a base di cioccolato al latte
 7.1 Cioccolato al latte
@@ -5447,13 +4720,13 @@ copertura», il prodotto deve rispondere alle caratteristiche seguenti:
 Tenore di grasso totale
 (burro di cacao e grasso del latte)
 
-66
-
 almeno 31 per cento in massa
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+61
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 7.4 Cioccolato al latte e alle nocciole gianduia
 7.4.1 Se la denominazione «cioccolato al latte» viene completata con l’indicazione
@@ -5502,13 +4775,13 @@ Se nella denominazione «cioccolato al latte» la parola «latte» viene sostitu
 caratteristiche seguenti (calcolo secondo l’art. 52):
 Grasso di latte
 
+62
+
 al massimo 1 per cento in massa
 
-67
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
 
 8. Cioccolato al latte per uso domestico
 Prodotto ottenuto con burro di cacao, sorte di zuccheri, latte o prodotti di latte, con
@@ -5582,11 +4855,11 @@ almeno 25 per cento in massa
 10.2. I prodotti di panetteria, i prodotti di panetteria di piccolo formato e il gelato
 commestibile che presentano una parte esterna non sottostanno alla presente disposizione.
 
-68
-
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+63
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 11. Chocolate a la taza
 Prodotto del cacao, da sorte di zuccheri e da farina oppure da amido di grano, di riso
@@ -5665,6 +4938,9 @@ altre derrate alimentari; la parte dei cioccolati utilizzati deve presentare alm
 
 14. Cioccolato di copertura scuro
 Prodotto di cioccolato che risponde alle caratteristiche seguenti:
+
+64
+
 a.
 
 Burro di cacao
@@ -5675,11 +4951,9 @@ Sostanza secca di cacao sgrassata almeno 16 per cento in massa
 
 almeno 31 per cento in massa
 
-69
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
 
 15. Cioccolato di copertura bianco
 Prodotto di cioccolato bianco che risponde alle caratteristiche seguenti:
@@ -5725,11 +4999,12 @@ acqua.
 Le paste per glassare grasse sono miscele di cacao o cioccolato, zucchero e grasso
 vegetale o di latte.
 
-70
-
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+65
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
+
 Allegato 7
 (art. 51 cpv. 2)
 
@@ -5741,7 +5016,7 @@ cacao e rispondono ai seguenti criteri:
 
 1.1
 
-sono grassi vegetali non contenenti acido laurico, ricchi di trigliceridi monoinsaturi simmetrici di tipo POP, POSt e StOSt20;
+sono grassi vegetali non contenenti acido laurico, ricchi di trigliceridi monoinsaturi simmetrici di tipo POP, POSt e StOSt26;
 
 1.2
 
@@ -5759,7 +5034,9 @@ grassi vegetali, ricavati dalle seguenti piante:
 
 3.
 
-20
+26
+
+66
 
 Nome comune dei grassi vegetali
 
@@ -5797,11 +5074,9 @@ utilizzato per la preparazione di gelati o di prodotti congelati analoghi.
 
 P (acido palmitico); O (acido oleico) St (acido stearico)
 
-71
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
 
 Allegato 8
 (art. 57 cpv. 3 e 59)
@@ -5853,15 +5128,15 @@ min. 2,5 per cento in massa
 4. Caramelle alla panna
 Tenore di grasso di latte
 
-72
-
 min. 4
 
 per cento in massa
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+67
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 Allegato 9
 (art. 80, 81 cpv. 1, 82 cpv. 1 e 2)
@@ -5917,6 +5192,9 @@ melassa.
 
 4. Zucchero liquido
 Soluzione acquosa di saccarosio con le caratteristiche seguenti:
+
+68
+
 a.
 
 Sostanza secca
@@ -5939,11 +5217,9 @@ Ceneri conduttimetriche
 max. 0,1 per cento in massa
 (riferito alla sostanza secca)
 
-73
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
 
 5. Zucchero invertito liquido
 Soluzione acquosa di saccarosio parzialmente invertito mediante idrolisi nella quale
@@ -6008,9 +5284,6 @@ max. 0,4 per cento in massa
 7. Sciroppo di glucosio
 Soluzione acquosa purificata e concentrata di saccaridi ottenuti da amido e/o da
 inulina, che sono idonei all’alimentazione e presentano le seguenti caratteristiche:
-
-74
-
 a.
 
 Sostanza secca
@@ -6039,9 +5312,11 @@ Tenore di fruttosio
 max. 5 per cento in massa
 (riferito alla sostanza secca)
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+69
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 8. Sciroppo di glucosio essiccato
 Sciroppo di glucosio parzialmente essiccato con le seguenti caratteristiche:
@@ -6122,6 +5397,9 @@ per cento in massa
 
 11. Zucchero di frutta, fruttosio o levulosio
 D-fruttosio purificato, cristallizzato e con le seguenti caratteristiche:
+
+70
+
 a.
 
 Tenore di fruttosio
@@ -6142,17 +5420,15 @@ c.
 Ceneri solfatate
 
 max. 0,1 per cento in massa
-(riferito alla sostanza secca)
 
-75
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
 
+(riferito alla sostanza secca)
 d.
 
 Tenore di glucosio
-
-Derrate alimentari e oggetti d’uso
 
 max. 0,5 per cento in massa
 
@@ -6170,11 +5446,11 @@ due forme.
 13. Zucchero di malto o maltosio
 Lo zucchero di malto, o maltosio, è la sorta di zucchero che viene ottenuta da materie prime amidacee mediante scissione enzimatica.
 
-76
-
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+71
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 Allegato 10
 (art. 83 cpv. 2, 85 cpv. 5, 86 e 90)
@@ -6198,13 +5474,13 @@ per cento in massa
 2. Sorte di zuccheri in tavolette
 Tenore di burro di cacao, amido e additivi autorizzati
 
+72
+
 max. 5 per cento in massa
 
-77
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 817.022.17
-
-Derrate alimentari e oggetti d’uso
 
 Allegato 11
 (art. 92, 97, 100, 111 e 115)
@@ -6258,9 +5534,6 @@ Tenore di vanillina
 min. 2 per cento in massa
 
 6. Condimento
-
-78
-
 a.
 
 Densità
@@ -6288,9 +5561,11 @@ Tenore di sale commestibile
 al massimo 50 per cento in massa
 (riferito alla sostanza secca)
 
-Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
+73
 
 817.022.17
+
+Derrate alimentari e oggetti d’uso
 
 7. Senape
 Tenore di amido e di farina di riso
@@ -6299,6 +5574,9 @@ al massimo 10 per cento in massa
 (riferito alla sostanza secca)
 
 8. Salsa di soia
+
+74
+
 a.
 
 Tenore di azoto di aminoacidi
@@ -6317,20 +5595,15 @@ Sostanza secca
 
 almeno 25 per cento in massa
 
-79
-
 817.022.17
 
-Derrate alimentari e oggetti d’uso
+Derrate alimentari di origine vegetale, funghi e sale commestibile. O del DFI
 
 Allegato 12
 (art. 120 cpv. 2)
 
 Sostanze coagulanti ammesse per la produzione di tofu
 Possono essere usati come sostanze coagulanti per la produzione di tofu:
-
-80
-
 1.
 
 nigari, cloruro di magnesio e solfato di magnesio
@@ -6354,3 +5627,11 @@ acidi alimentari
 6.
 
 colture di batteri acidolattici ineccepibili dal punto di vista della salute
+
+75
+
+817.022.17
+
+76
+
+Derrate alimentari e oggetti d’uso
