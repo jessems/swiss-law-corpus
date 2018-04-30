@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen (TBDV)"
 short: "TBDV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-153-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-153-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zugänglichen Bädern und Duschanlagen
 817.022.11
 
 (TBDV)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absatz 4, 14 Absatz 1, 22, 24, 26 Absatz 3, 27 Absatz 4,
@@ -349,7 +349,7 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
 Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. V des EDI
 
-Anhang 1
+Anhang 17
 (Art. 3 Abs. 2)
 
 Mikrobiologische Anforderungen an Trinkwasser
@@ -357,30 +357,108 @@ Ziffer
 
 Produkt
 
+Parameter
+
+Höchstwerte
+KBE8
+
+Analytische Referenzmethode Bemerkungen
+
 1
 1.1
 
 Trinkwasser
 an der Fassung, unbehandelt
 
-1.2
+Aerobe, mesophile Keime
+
+100/ml
+
+EN/ISO 6222
 
 nach der Behandlung
 
+Escherichia coli
+Enterokokken
+Aerobe, mesophile Keime
+
+nn9/100 ml
+nn/100 ml
+20/ml
+
+EN/ISO 9308-1
+EN/ISO 7899-2
+EN/ISO 6222
+
+Escherichia coli
+Enterokokken
+Aerobe, mesophile Keime
+
+nn/100 ml
+nn/100 ml
+300/ml
+
+EN/ISO 9308-1
+EN/ISO 7899-2
+EN/ISO 6222
+
+Escherichia coli
+Enterokokken
+
+nn/100 ml
+nn/100 ml
+
+EN/ISO 9308-1
+EN/ISO 7899-2
+
+1.2
+
 1.3
 
-im Verteilnetz, behandelt oder unbehandelt
+7
+8
+9
+
+7
+
+im Verteilnetz, behandelt oder
+unbehandelt
+
+Fassung gemäss Ziff. I Abs. 2 der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1325).
+KBE: kolonienbildende Einheiten
+nn: nicht nachweisbar
+
+Bebrütungstemperatur: 30 °C
+Bebrütungszeit: 72 Stunden
+
+Bebrütungstemperatur: 30 °C
+Bebrütungszeit: 72 Stunden
+gilt unmittelbar nach der Aufbereitung oder Behandlung des
+Wassers
+
+Bebrütungstemperatur: 30 °C
+Bebrütungszeit: 72 Stunden
+
+Lebensmittel und Gebrauchsgegenstände
+
+817.022.11
+
+Ziffer
+
+Produkt
 
 2
 
 Trinkwasser (behandelt oder unbehandelt), abgefüllt in Behältnisse oder ab Wasserspendern (Gallonen oder im Verteilnetz)
-nn/100 ml
-EN/ISO 9308-1
 Escherichia coli
 nn/100 ml
+EN/ISO 9308-1
 Enterokokken
+nn/100 ml
+EN/ISO 7899-2
 Pseudomonas aeruginosa
 nn/100 ml
+EN/ISO 16266
 
 3
 
@@ -389,73 +467,27 @@ Escherichia coli
 Enterokokken
 Pseudomonas aeruginosa
 
-7
 8
-
-7
-
-KBE: kolonienbildende Einheiten
-nn: nicht nachweisbar
 
 Parameter
 
 Höchstwerte
-KBE7
+KBE8
 
-Analytische Referenzmethode Bemerkungen
-
-Aerobe, mesophile Keime
-Escherichia coli
-Enterokokken
-Aerobe, mesophile Keime
-Escherichia coli
-Enterokokken
-
-100/ml
-nn8/100 ml
 nn/100 ml
-20/ml
 nn/100 ml
 nn/100 ml
 
-EN/ISO 6222
-EN/ISO 9308-1
-EN/ISO 7899-2
-EN/ISO 6222
-EN/ISO 9308-1
-EN/ISO 7899-2
-
-Aerobe, mesophile Keime
-Escherichia coli
-Enterokokken
-
-300/ml
-nn/100 ml
-nn/100 ml
-
-EN/ISO 6222
-EN/ISO 9308-1
-EN/ISO 7899-2
-
-nn/100 ml
-nn/100 ml
-nn/100 ml
+Analytische Referenzmethode Bemerkungen
 
 EN/ISO 9308-1
 EN/ISO 7899-2
 EN/ISO 16266
 
-Bebrütungstemperatur: 30 °C
-Bebrütungstemperatur: 30 °C
-gilt unmittelbar nach der Aufbereitung oder Behandlung des
-Wassers
-Bebrütungstemperatur: 30 °C
+Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. V des EDI
 
 817.022.11
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 2
+Anhang 210
 (Art. 3 Abs. 2)
 
 Chemische Anforderungen an Trinkwasser
@@ -469,7 +501,7 @@ Bemerkungen
 
 Acrylamid
 
-0,10
+0,1
 
 µg/l
 
@@ -491,9 +523,8 @@ Polymers bei Wasserkontakt.
 3
 0,2
 0,1
+0,05
 0,2
-250
-0,1
 
 mg/l
 mg/l
@@ -511,7 +542,6 @@ mg/l
 mg/l
 mg/l
 mg/l
-µg/l
 
 Aluminium
 Ammonium
@@ -527,12 +557,11 @@ BTEX
 Cadmium
 Chlorat
 Chlor (freies)
+Chlordioxid
 Chlorit
-Chlorid
-Chlormethyloxiran
-(Epichlorhydrin)
+10
 
-8
+9
 
 Für Trinkwasser vom reduzierten Typus; berechnet als NH4+.
 Für Trinkwasser vom oxidierten Typus; berechnet als NH4+.
@@ -542,13 +571,14 @@ Proben ab Hausinstallationen sind nach einem Vorlauf von 500 ml zu entnehmen.
 Aus Trinkwasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
 Summe von Benzen, Methylbenzen, Ethylbenzen und Dimethylbenzen.
 Aus Trinkwasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
-Aus Trinkwasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
-Auf aggressive Wässer ist der Höchstwert nicht anwendbar.
-Der Parameterwert bezieht sich auf den Restmonomergehalt im Wasser, berechnet
-gemäss den Spezifikationen für den maximalen Migrationswert des betreffenden
-Polymers bei Wasserkontakt.
 
-Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. V des EDI
+Aus Trinkwasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
+
+Bereinigt gemäss Ziff. I Abs. 1 der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1325 1755).
+
+Lebensmittel und Gebrauchsgegenstände
+
+817.022.11
 
 Parameter
 
@@ -561,6 +591,16 @@ Bemerkungen
 Der Parameterwert bezieht sich auf den Restmonomergehalt im Wasser, berechnet
 gemäss den Spezifikationen für den maximalen Migrationswert des betreffenden
 Polymers bei Wasserkontakt.
+Der Parameterwert bezieht sich auf den Restmonomergehalt im Wasser, berechnet
+gemäss den Spezifikationen für den maximalen Migrationswert des betreffenden
+Polymers bei Wasserkontakt.
+
+Chlormethyloxiran
+(Epichlorhydrin)
+
+0,1
+
+µg/l
 
 Chlorethen
 (Vinylchlorid)
@@ -598,16 +638,16 @@ mg/l
 µg/l
 
 Fluorid
+Halogenkohlenwasserstoffe, flüchtige: Summe aller halogenierten Substanzen mit einem Grundgerüst von 1–3 C-Atomen und keinen weiteren funktionellen Gruppen
+Kohlenwasserstoffe, polycyclische, aromatische
+
 1,5
 10
-Halogenkohlenwasserstoffe, flüchtige: Summe aller
-halogenierten Substanzen mit einem Grundgerüst
-von 1 bis 3 C-Atomen und keinen weiteren funktionellen Gruppen
-Kohlenwasserstoffe, polycyclische, aromatische
-0,1
 
 mg/l
 µg/l
+
+0,1
 
 µg/l
 
@@ -620,27 +660,16 @@ Kohlenwasserstoff-Index C10–C40
 Kupfer
 Quecksilber
 Mangan
-Natrium
-Nickel
-Nitrilotriessigsäure (NTA)
 
 1
 1
 50
-200
-20
-0,2
 
 mg/l
 µg/l
 µg/l
-mg/l
-µg/l
-mg/l
 
-9
-
-817.022.11
+10
 
 Gesamtes Cyanid, alle Formen, berechnet als Cyanid.
 Siehe auch «Halogenkohlenwasserstoffe, flüchtige».
@@ -648,6 +677,7 @@ Siehe auch «Halogenkohlenwasserstoffe, flüchtige».
 Total
 Summe von 2-Methoxy-2-methylpropan und 2-Ethoxy-2-methylpropan. Gilt im
 Verteilnetz (ausgenommen Hausinstallationen).
+Aus Umweltkontamination stammend.
 
 Summe von Benzo[b]fluoranthen, Benzo[k]fluoranthen, Benzo[ghi]perylen,
 Indeno[1,2,3-cd]pyren.
@@ -655,28 +685,30 @@ Bestimmung mit einer Methode analog zur Methode ISO 9377-2, jedoch mit
 tieferer Bestimmungsgrenze.
 Proben ab Hausinstallationen sind nach einem Vorlauf von 500 ml zu entnehmen.
 
-Proben ab Hausinstallationen sind nach einem Vorlauf von 500 ml zu entnehmen.
-
-817.022.11
+Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. V des EDI
 
 Parameter
-
-Lebensmittel und Gebrauchsgegenstände
 
 Höchstwerte
 
 Einheiten
 
+Natrium
+200
+Nickel
+20
+Nitrilotriessigsäure (NTA)
+0,2
 Nitrat
 40
-Nitrit
-0,5
 Nitrit
 0,1
 Organische chemische Verbindung mit unbekann0,1
 ter Toxizität, aber bekannter chemischer Struktur,
 mit strukturelle Hinweise auf ein genotoxisches Potenzial
 
+mg/l
+µg/l
 mg/l
 mg/l
 mg/l
@@ -708,15 +740,18 @@ Pestizide
 µg/l
 µg/l
 
-9
+11
 
-10
+11
 
 SR 817.021.23
 
+817.022.11
+
 Bemerkungen
 
-Nach der Behandlung.
+Proben ab Hausinstallationen sind nach einem Vorlauf von 500 ml zu entnehmen.
+
 Gilt für alle organischen Verbindungen, für die keine ausreichende Datenbasis zur
 Toxizität vorliegt und die der Kategorie «Substanzen mit genotoxischem Potenzial» zugeordnet werden. Ausgenommen sind aflatoxinähnliche Verbindungen,
 Azoxy-Verbindungen und N-Nitroso-Verbindungen.
@@ -727,13 +762,17 @@ Toxizität vorliegt und die einer der folgenden vier Kategorie zugeordnet werden
 Ausgenommen: nicht-essentielle Metalle und metallhaltige Verbindungen, Dioxine
 und dioxinähnliche Verbindungen, Steroide und Proteine.
 
+µ
 Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a der Verordnung des
-EDI vom 16. Dezember 20169 über Höchstgehalte an Pestizidrückständen in oder
-auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPptH) definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten.
+EDI vom 16. Dezember 201611 über die Höchstgehalte für Pestizidrückstände in
+oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) definierten
+Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten.
 Der Höchstwert gilt für jedes einzelne Pestizid. Für Aldrin, Dieldrin, Heptachlor
-und Heptachlorepoxid gilt ein Höchstwert von 0,030 μg/l.
+und Heptachlorepoxid gilt ein Höchstwert von 0,030 µg/l.
 
-Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. V des EDI
+Lebensmittel und Gebrauchsgegenstände
+
+817.022.11
 
 Parameter
 
@@ -743,10 +782,10 @@ Einheiten
 
 Bemerkungen
 
-Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a VPptH definierten
+Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a VPRH definierten
 Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten.
-Der Begriff «Summe der Pestizide» bezeichnet die Gesamtheit aller im Rahmen
-des Kontrollverfahrens ermittelten und quantifizierten Pestizide.
+Der Begriff «Pestizide (Total)» bezeichnet die Gesamtheit aller im Rahmen des
+Kontrollverfahrens ermittelten und quantifizierten Pestizide.
 Nur in warmem Trinkwasser; berechnet als Phosphor.
 
 Pestizide (Total)
@@ -773,23 +812,20 @@ mg/l
 mg/l
 mg/l
 
-Stoffe gemäss Anhang 2 der Bedarfsgegenständeverordnung des EDI vom 16. Dezember 201610
+Stoffe gemäss Anhang 2 der Bedarfsgegenständeverordnung des EDI vom 16. Dezember 201612
 
 LMS/20
 
 mg/l
 
-Sulfat
 Tetra- und Trichlorethylen
 Tetrachlormethan
 Trihalomethane (Total) THM
 
-250
 10
 2
 50
 
-mg/l
 µg/l
 µg/l
 µg/l
@@ -803,15 +839,13 @@ Zink
 µg/l
 mg/l
 
-10
+12
 
-11
+12
 
 SR 817.023.21
 
-817.022.11
-
-Zugesetzt; berechnet als Silizium.
+Berechnet als Silizium.
 Zugesetzt, während höchstens 3 Monaten zur Schutzschichtbildung; berechnet als
 Silizium.
 Die Migrationsgrenzwerte (SMLs) dieser Stoffe dürfen die Werte in Anhang 2
@@ -821,113 +855,81 @@ von 0.5 mg/l ausgedrückt als gesamter organischer Kohlenstoff (s. Anhang 3,
 Gesamter organischer Kohlenstoff). Dieser Wert (0.5 mg/l) kommt auch bei
 Stoffen zur Anwendung, für die in Anhang 2 der Bedarfsgegenständeverordnung
 keine spezifischen Migrationsgrenzwerte vorgesehen sind.
-Auf aggressive Wässer ist der Höchstwert nicht anwendbar.
 Total Konzentrationen der spezifizierten Parameter.
-Summe von Chloroform, Bromoform, Dibromchlormethan und Bromdichlormethan. Eine Untersuchung des Trinkwassers im Verteilnetz ist nicht erforderlich,
-wenn die THM-Konzentration nach abgeschlossener Aufbereitung maximal 10
-μg/l beträgt.
+Total von Chloroform, Bromoform, Dibromchlormethan und Bromdichlormethan.
+Eine Untersuchung des Trinkwassers im Verteilnetz ist nicht erforderlich, wenn
+die THM-Konzentration nach abgeschlossener Aufbereitung maximal 10 µg/l
+beträgt.
+
+Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. V des EDI
 
 817.022.11
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 3
+Anhang 313
 (Art. 3 Abs. 2)
 
 Weitere Anforderungen an Trinkwasser
 Parameter
 
+1 Spezifische Anforderungen
+Gesamter organischer Kohlenstoff
+(TOC, Total Organic Carbon)
+Trübung
+
 Richtwerte
 
 Einheiten
 
 Anmerkungen
 
-1
+≤1
 
 mg/l
 
-800
-5,0
-6,8–8,2
-
-µS cm-1 bei 25 °C
-mg/l O2
-pH-Einheiten
-
-Keine ungewöhnlichen Veränderungen. Die Erhöhung der Konzentration des
-ins Haus eintretenden Wassers darf höchstens 0,5 mg C/l entsprechen.
-Auf aggressive Wässer ist der Richtwert nicht anwendbar.
-
-Trübung
-
-organoleptisch
-nicht nachweisbar
-1,0
+≤1
 
 NTU
 
+Keine ungewöhnlichen Veränderungen. Die Erhöhung der Konzentration
+des ins Haus eintretenden Wassers darf höchstens 0,5 mg C/l entsprechen.
+Im Verteilnetz
+
 2 Radioaktivität
+
+Die Überwachung von Radon, Tritium oder der Gesamtdosis (RD) ist nicht
+notwendig, wenn mittels eines anderen repräsentativen Überwachungsprogramms oder anderer verlässlicher Untersuchungen gezeigt werden kann,
+dass die Werte von Radon, Tritium oder die RD nicht überschritten werden.
+
 Radon
 Tritium
 
-100
-100
+≤ 100
+≤ 100
 
 Bq/l
 Bq/l
 
-1 Spezifische Anforderungen
-Gesamter organischer Kohlenstoff
-(TOC, Total Organic Carbon)
-Leitfähigkeit
-Oxidierbarkeit
-pH
+Richtwert Gesamtdosis (RD)
 
-Sulfid
+≤ 0,1
 
-12
+mSv/Jahr
 
-Auf aggressive Wässer ist der Richtwert nicht anwendbar.
-Bei in Flaschen oder Behältnisse abgefülltem Wasser, das von Natur aus reich
-an Kohlendioxid ist bzw. dem Kohlendioxid zugefügt wurde, kann die Untergrenze auf 4,5 pH-Einheiten gesenkt werden.
+13
 
-Im Verteilnetz
+13
 
 Erhöhte Tritiumwerte können auf das Vorhandensein anderer künstlicher
 Radionuklide hindeuten. Liegt die Tritiumkonzentration über dem für sie
 festgelegten Parameterwert, so ist eine Analyse im Hinblick auf das Vorhandensein anderer künstlicher Radionuklide erforderlich.
+Effektive Folgedosis (für die Aufnahme während eines Jahres) durch alle im
+Trinkwasser nachgewiesenen künstlichen und natürlichen Radionuklide unter
+Ausschluss von Tritium, Kalium-40, Radon und kurzlebigen Zerfallsprodukten von Radon.
 
-Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. V des EDI
-
-817.022.11
-
-Parameter
-
-Richtwerte
-
-Einheiten
-
-Anmerkungen
-
-Richtwert Gesamtdosis (RD)
-
-0,10
-
-mSv/Jahr
-
-Unter Ausschluss von Tritium, Kalium-40, Radon und Abbauprodukten von
-Radon.
-Die Überwachung von Trinkwasser im Hinblick auf die RD ist erforderlich,
-wenn eine Quelle künstlicher oder erhöhter natürlicher Radioaktivität vorhanden ist und anhand anderer repräsentativer Überwachungsprogramme oder
-anderer Untersuchungen nicht nachgewiesen werden kann, dass die RD unter
-dem festgelegten Parameterwert (Radon und Tritium) liegt.
-
-13
-
-817.022.11
+Fassung gemäss Ziff. I Abs. 2 der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1325).
 
 Lebensmittel und Gebrauchsgegenstände
+
+817.022.11
 
 Anhang 4
 (Art. 4 Abs. 4)
@@ -969,9 +971,9 @@ Entfernung von Anionen oder
 Teilenthärtung, EntcarbonisieKationen
 rung, Nitratentfernung
 Hemmung von Kalkablagerungen Verhinderung der Kalkschalenbildung
-Schutz vor Verkeimung von
-Zisternen und andere BehältnisWasser, das als Notwassersen
-reserve gelagert wird
+Zisternen und andere BehältnisSchutz vor Verkeimung von
+sen
+Wasser, das als Notwasserreserve gelagert wird
 Oxidation organischer oder anor- Enteisenung und Entmanganung
 ganischer gelöster Inhaltsstoffe
 mittels Oxidations- und Desinfektionsmitteln
@@ -1074,13 +1076,7 @@ Verwendung einer Opferkathode.
 Die entstehende Natronlauge löst
 die Kathode langsam auf.
 
-15
-
-817.022.11
-
 4
-
-Lebensmittel und Gebrauchsgegenstände
 
 Liste der Stoffe zur Aufbereitung von Trinkwasser
 
@@ -1098,7 +1094,6 @@ Aluminiumeisensulfat
 Aluminiumhydroxidchlorid
 Aluminiumhydroxidchloridsulfatsilikat
 Aluminiumoxid
-Aluminiumoxid, aktiviert, granuliert
 
 Adsorption, Chlor-Entfernung,
 Ozon-Entfernung, Filtration
@@ -1109,6 +1104,37 @@ Flockung, Ausfällung
 Flockung, Fällung
 
 7440-44-0
+
+Fluorid-Entfernung
+
+1344-28-1
+
+7446-70-0
+
+1327-41-9
+
+15
+
+Lebensmittel und Gebrauchsgegenstände
+
+817.022.11
+
+Stoff
+
+Verwendungszweck
+
+CAS-Nr.
+
+Aluminiumoxid, aktiviert, granuliert
+
+Adsorption, Ionenaustausch, Entfernung
+von Partikeln
+Fluorid oder Arsen
+Adsorption, Ionenaustausch, Entfernung
+von Fluorid
+Filtration, Entfernung von Partikeln
+
+1344-28-1
 
 Aluminiumsilikat, aktivierte,
 granuliert
@@ -1135,67 +1161,78 @@ Eisen-III-chloridsulfat
 Eisen-III-sulfat
 Eisen-II-sulfat
 Eisenmum, gelagertes aktiviertes Aluminiumoxid
+Essigsäure
+Ethanol
+Granat
+Helium
+Kaliumpermanganat
+Kaliumperoxomonosulfat (Kaliummonopersulfat)
+Kalk manganbeschichtet
+Kieselgur
+Kohlendioxyd
 
 16
 
-Fluorid-Entfernung
-Adsorption, Ionenaustausch, Entfernung
-von Partikeln
-Fluorid oder Arsen
-Adsorption, Ionenaustausch, Entfernung
-von Fluorid
-Filtration, Entfernung von Partikeln
-
-7446-70-0
-
-1327-41-9
-
-1344-28-1
-1344-28-1
 1335-30-4
 1335-30-4
 
 Entfernung von Partikeln
 Flockung, Fällung
+10043-01-3
 Filtration, Entfernung von Partikeln
+68525-80-4
 Entfernung von Partikeln, Entfernung
 von Chlor und Ozon
 Entfernung von Partikeln
+1302-78-9
 Entfernung von Partikeln
 Filtration, Entfernung von Partikeln
+1332-09-8
+471-34-1
 Härtekorrektur, pH-Korrektur, Entfernung von Partikeln, Enteisenung
 und Entmanganung
 Härtekorrektur
+10043-52-4
 Härtekorrektur, pH-Korrektur
+1305-62-0
 Härtekorrektur
+1305-78-8
 Härtekorrektur
+7778-18-9
 Filtration
+83897-84-1
 Härtekorrektur, pH-Korrektur, Entfernung von Partikeln, Enteisenung
 und Entmanganung
 Adsorption, Arsen-Entfernung
-Flockung
-Flockung
-Flockung
-Flockung
-Adsorption, Filtration, Entfernung
-von Arsen
-
-10043-01-3
-68525-80-4
-
-1302-78-9
-1332-09-8
-471-34-1
-10043-52-4
-1305-62-0
-1305-78-8
-7778-18-9
-83897-84-1
 20344-49-4
+Flockung
 7705-08-0
 12410-14-9
+Flockung
+Flockung
 10028-22-5
+Flockung
 7720-78-7
+Adsorption, Filtration, Entfernung
+von Arsen
+Nitratentfernung
+64-19-7
+Nitratentfernung
+64-17-5
+Filtration, Entfernung von Partikeln, Schnellentcarbonisierung
+7440-59-7
+Leckagesuche im Rohrleitungssystem
+Oxidation, Entmanganung
+7722-64-7
+Oxidation, Herstellung von Chlordioxid
+70693-62-8
+Entmanganung
+Filtration
+Härtekorrektur, pH-Korrektur
+
+–
+61790-53-2
+124-38-9
 
 Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. 817.022.11
 V des EDI
@@ -1204,28 +1241,8 @@ Stoff
 
 Verwendungszweck
 
-Essigsäure
-Ethanol
-Granat
+CAS-Nr.
 
-Nitratentfernung
-64-19-7
-Nitratentfernung
-64-17-5
-Filtration, Entfernung von Partikeln, Schnellentcarbonisierung
-Leckagesuche im Rohrleitungssystem
-7440-59-7
-Oxidation, Entmanganung
-7722-64-7
-Oxidation, Herstellung von Chlordioxid
-70693-62-8
-
-Helium
-Kaliumpermanganat
-Kaliumperoxomonosulfat (Kaliummonopersulfat)
-Kalk manganbeschichtet
-Kieselgur
-Kohlendioxyd
 Kohlenstoffdioxid
 Kohleprodukte, thermisch behandelt
 Magnesiumcarbonat
@@ -1243,6 +1260,13 @@ Modifiziertes tertiär-Aminacryl-Copolymer
 Natriumaluminat
 Natriumcarbonat
 Natriumchlorid
+
+Härtekorrektur, pH-Korrektur
+Filtration
+
+124-38-9
+–
+
 Natriumchlorit
 Natriumdisulfit
 Natriumhydrogencarbonat
@@ -1253,20 +1277,13 @@ Natriumpermanganat
 Natriumperoxodisulfat
 Natriumsilikat
 Natriumsulfit
-
-Entmanganung
-Filtration
-Härtekorrektur, pH-Korrektur
-Härtekorrektur, pH-Korrektur
-Filtration
-
-CAS-Nr.
-
-–
-61790-53-2
-124-38-9
-124-38-9
-–
+Natriumthiosulfat
+Perlit
+Phosphonsäure
+Polyacrylamid
+Polyaluminiumchlorid-hydroxid
+Polyaluminiumhydroxidchloridsilikat
+Polyaluminiumhydroxidchloridsulfat
 
 Härtekorrektur, pH-Korrektur
 546-93-0
@@ -1298,6 +1315,12 @@ Oxidation
 Oxidation, Herstellung von Chlordioxid
 Hemmung von Korrosion
 Reduktion
+Reduktion
+Filtration
+Verhinderung der Verblockung
+von Membranen
+Flockung
+Flockung, Fällung
 
 11138-49-1
 497-19-8
@@ -1308,35 +1331,13 @@ Reduktion
 7681-38-1
 7631-90-5
 1310-73-2
+
+Flockung
+
 10101-50-5
 7775-27-1
 1344-09-8
 7757-83-7
-
-17
-
-817.022.11
-
-Lebensmittel und Gebrauchsgegenstände
-
-Stoff
-
-Verwendungszweck
-
-CAS-Nr.
-
-Natriumthiosulfat
-Perlit
-Phosphonsäure
-
-Reduktion
-Filtration
-Verhinderung der Verblockung
-von Membranen
-Flockung
-Flockung, Fällung
-Flockung
-
 7772-98-7
 130885-09-5
 6419-19-8,
@@ -1350,17 +1351,25 @@ Flockung, Fällung
 
 39290-78-3
 
-Flockung, Fällung
+17
 
-131148-05-5
+Lebensmittel und Gebrauchsgegenstände
 
-Polyacrylamid
-Polyaluminiumchlorid-hydroxid
-Polyaluminiumhydroxidchloridsilikat
-Polyaluminiumhydroxidchloridsulfat
+817.022.11
+
+Stoff
+
+Verwendungszweck
+
+CAS-Nr.
+
 Polyaluminiumhydroxidsilikatsulfat
 Polyamid (PA)
 Polycarbonsäuren
+
+Flockung, Fällung
+
+131148-05-5
 
 Filtration
 Verhinderung der Verblockung
@@ -1368,30 +1377,30 @@ Verhinderung der Verblockung
 von Membranen
 Polyethersulfon (PES)
 Filtration
-Filtration
 Polypiperazine
+Filtration
 Polysulfonamid
 Filtration
-Polyvinylidenfluorid (PVDF)
 Filtration
+Polyvinylidenfluorid (PVDF)
 Quarzsand (Siliziumoxid)
 Filtration, Entfernung von Partikeln, Sedi- 14808-60-7
 mentation, Enteisenung und Entmanganung,
 Schnellentcarbonisierung
-pH-Korrektur, Regeneration von Ionenaus- 7647-01-0
 Salzsäure
+pH-Korrektur, Regeneration von Ionenaus- 7647-01-0
 tauschern
+7782-44-7
 Sauerstoff
 Oxidation, Sauerstoffanreicherung
-7782-44-7
+Sauerstoff (oder Luft)
 Oxidation
 7782-44-7
-Sauerstoff (oder Luft)
 Schwefeldioxid
 Reduktion
 7446-09-5
-Schwefelsäure
 pH-Korrektur, Regeneration von Ionenaus- 7664-93-9
+Schwefelsäure
 tauschern
 135620-93-8
 Styren-Divinylbenzen-Copolymer Entfernung von Nickel
@@ -1402,24 +1411,17 @@ Entfernung von Partikeln
 Thermisch behandelte Kohleprodukte
 Thiosulfat (Natrium)
 Reduktion
-Wasserstoff
 Nitratentfernung
 1333-74-0
+Wasserstoff
 Wasserstoffperoxid
 Oxidation
 7722-84-1
 
-18
-
-Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. 817.022.11
-V des EDI
-
 5
-
-Liste der Stoffe zur Desinfektion von Trinkwasser
-
 Stoff
 
+Liste der Stoffe zur Desinfektion von Trinkwasser
 Verwendungszweck
 
 Calciumhypochlorit
@@ -1438,7 +1440,7 @@ Ozon, vor Ort erzeugt
 Desinfektion, Oxidation
 im elektrischen Feld
 
-6
+18
 
 CAS-Nr.
 
@@ -1450,120 +1452,126 @@ CAS-Nr.
 7681-52-9
 10028-15-6
 
+Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. 817.022.11
+V des EDI
+
+6
+
 Liste der besonderen Stoffe zum Schutz von Trinkwasseranlagen
 
 Stoff
 
-Aluminium
-
 Verwendungszweck
 
-Anodischer und kathodischer Korrosionsschutz
+CAS-Nr.
+
+Aluminium
+
+Anodischer und kathodischer Korrosions7429-90-5
+schutz
 Aluminiumhydroxid
 Korrosionsschutz
-Korrosionsschutz (nur Warmwasser)
+21645-51-2
 Calciumdihydrogenphosphat
+Korrosionsschutz (nur Warmwasser)
+7758-23-8
 Dikaliummonohydrogenphosphat Korrosionsschutz (nur Warmwasser)
+7758-11-4
+7758-16-9
 Dikaliummonohydrogenphosphat Korrosionsschutz (nur Warmwasser)
 Dinatriumdihydrogendiphosphat Korrosionsschutz (nur Warmwasser)
 Dinatriummonohydrogenphosphat Korrosionsschutz (nur Warmwasser)
+7558-79-4
+Korrosionsschutz (nur Warmwasser)
+7778-77-0
 Kaliumdihydrogenphosphat
-Korrosionsschutz (nur Warmwasser)
-Korrosionsschutz (nur Warmwasser)
 Kaliumdiphosphat
+Korrosionsschutz (nur Warmwasser)
+7320-34-5
 Kaliumhydrogenphosphat
 Korrosionsschutz (nur Warmwasser)
+7758-11-4
+Korrosionsschutz (nur Warmwasser)
+7778-53-2
 Kaliumphosphat
-Korrosionsschutz (nur Warmwasser)
-Korrosionsschutz (nur Warmwasser)
 Kaliumtripolyphosphat
+Korrosionsschutz (nur Warmwasser)
+13845-36-8
 Magnesium
 Kathodischer Korrosionsschutz
-Monocalciumphosphat
+7439-95-4
 Korrosionsschutz (nur Warmwasser)
+7758-23-8
+Monocalciumphosphat
 Monokaliumdihydrogenphosphat Korrosionsschutz (nur Warmwasser)
+7778-77-0
 (Kaliumorthophosphat)
+7558-80-7
 Mononatriumdihydrogenphosphat Korrosionsschutz (nur Warmwasser)
 (Natriumorthophosphat)
 Natriumcalciumpolyphosphat
 Kalkschutz (nur Warmwasser)
+65997-17-3
 Natriumdihydrogendiphosphat
 Korrosionsschutz (nur Warmwasser)
+7758-16-9
 Natriumdihydrogenphosphat
 Korrosionsschutz (nur Warmwasser)
+7558-80-7
 Natriumdiphosphat
 Korrosionsschutz (nur Warmwasser)
+7722-88-5
 Natriumhexametaphosphat
 Kalkschutz (nur Warmwasser)
+68915-31-1
 Natriumhydrogenphosphat
 Korrosionsschutz (nur Warmwasser)
-
-CAS-Nr.
-
-7429-90-5
-21645-51-2
-7758-23-8
-7758-11-4
-7758-16-9
 7558-79-4
-7778-77-0
-7320-34-5
-7758-11-4
-7778-53-2
-13845-36-8
-7439-95-4
-7758-23-8
-7778-77-0
-7558-80-7
-65997-17-3
-7758-16-9
-7558-80-7
-7722-88-5
-68915-31-1
-7558-79-4
-
-19
-
-817.022.11
-
-Lebensmittel und Gebrauchsgegenstände
-
-Stoff
-
-Verwendungszweck
-
 Natriummetaphosphat
-Natriummetasilikat
-Natriumphosphat
-Natriumpolyphosphat
-Natriumtripolyphosphat
-Natriumtrisilikat
-Phosphorsäure
-Silber und Silber-Opferanoden
-(kolloidal)
-
 Kalkschutz (nur Warmwasser)
 10361-03-2
+Natriummetasilikat
 Korrosionsschutz
 6834-92-0
+Natriumphosphat
 Korrosionsschutz (nur Warmwasser)
 7601-54-9
+Natriumpolyphosphat
 Korrosionsschutz (nur Warmwasser)
 68915-31-1
+Natriumtripolyphosphat
 Kalkschutz (nur Warmwasser)
 13573-18-7
+Natriumtrisilikat
 Korrosionsschutz
 1344-09-8
+Phosphorsäure
 Korrosionsschutz (nur Warmwasser)
 7664-38-2
 Notwasservorsorge, Verhütung von mikrobi- 7440-22-4
+Silber und Silber-Opferanoden
 ologischen Verunreinigungen, Keimschutz
+(kolloidal)
 für einzelne Apparate, ohne ganzes Leitungssystem
+Silber, Silberchlorid
 Konservierung des gespeicherten Wassers
 7440-22-4
 in Wasserversorgungsanlagen, nur
 bei nicht-systematischem Gebrauch
 im Ausnahmefall
+
+19
+
+Lebensmittel und Gebrauchsgegenstände
+
+817.022.11
+
+Stoff
+
+Verwendungszweck
+
+Silbercarbonat
+
 Notwasservorsorge, Verhütung von mikrobi- 534-16-7
 ologischen Verunreinigungen, Keimschutz
 für einzelne Apparate, ohne ganzes Leitungssystem
@@ -1582,10 +1590,6 @@ Korrosionsschutz (nur Warmwasser)
 Korrosionsschutz (nur Warmwasser)
 7601-54-9
 
-Silber, Silberchlorid
-
-Silbercarbonat
-
 Silbernitrat
 
 Silbersulfat
@@ -1602,7 +1606,7 @@ CAS-Nr.
 Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen. 817.022.11
 V des EDI
 
-Anhang 5
+Anhang 514
 (Art. 9)
 
 Mikrobiologische Anforderungen an Wasser in öffentlich
@@ -1619,19 +1623,25 @@ Referenzmethode
 
 1
 
-Wasser in Bädern
-
 Aerobe, mesophile Keime
+
+1000 KBE/ml
+
 Escherichia coli (E. coli)
 Pseudomonas aeruginosa
 
-1000 KBE/ml
 nn/100 ml
 nn/100 ml
 
 EN/ISO 6222
+Bebrütungstemperatur:
+30°C
+Bebrütungszeit:
+72 Stunden
 EN/ISO 9308-1
 EN/ISO 16266
+
+Wasser in Bädern
 
 2
 
@@ -1647,10 +1657,12 @@ Pseudomonas aeruginosa
 
 3
 
-Wasser in Sprudelbädern Legionella spp.
-oder über 23 °C warmen
-Becken mit einem der
-Aerosolbildung förderlichen Wasserkreislauf
+Wasser in Sprudelbädern oder über 23 °C
+warmen Becken mit
+einem der Aerosolbildung förderlichen
+Wasserkreislauf
+
+Legionella spp.
 
 100 KBE/l
 
@@ -1658,8 +1670,9 @@ EN/ISO 11731
 
 4
 
-Dampfbad: WasserLegionella spp.
-herstellung mit Aerosolbildung
+Dampfbad: Wasserherstellung mit Aerosolbildung
+
+Legionella spp.
 
 100 KBE/l
 
@@ -1673,11 +1686,16 @@ Wasser in Duschanlagen Legionella spp.
 
 EN/ISO 11731
 
+14
+
+Fassung gemäss Ziff. I Abs. 2 der V des BLV vom 12. März 2018, in Kraft seit 1. Mai
+2018 (AS 2018 1325).
+
 21
 
-817.022.11
-
 Lebensmittel und Gebrauchsgegenstände
+
+817.022.11
 
 Anhang 6
 (Art. 11)
@@ -1795,20 +1813,8 @@ Desinfektion auf Chlorbasis
 Alle Bäder
 Freibäder
 
-Chlor, gebunden
-Trihalomethane
-(THM in Chloroformäquivalent)
-Trihalomethane
-(THM in Chloroformäquivalent)
-
 0,2 mg/l
-50 μg/l
-
-Brom, gebunden
-Bromid
-
-0,5 mg/l
-50 mg/l
+50 µg/l
 
 2
 
@@ -1823,14 +1829,24 @@ Alle Bäder
 
 Untersuchungskriterien
 
+Chlor, gebunden
+Trihalomethane
+(THM in Chloroformäquivalent)
+Trihalomethane
+(THM in Chloroformäquivalent)
+Brom, gebunden
+Bromid
+
 Wasser in Becken mit biologischerAufbereitung
 Phosphor insgesamt
 
 Höchstwerte
 
-20 μg/l
+20 µg/l
 
-10 μg/l
+0,5 mg/l
+50 mg/l
+10 µg/l
 
 23
 
