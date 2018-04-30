@@ -5,31 +5,33 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft (VRLtH)"
 short: "VRLtH"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-154-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-154-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.13
 Verordnung des EDI
-über Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln
-tierischer Herkunft
+über die Höchstgehalte für Rückstände von
+pharmakologisch wirksamen Stoffen und von
+Futtermittelzusatzstoffen in Lebensmitteln tierischer
+Herkunft1
 (VRLtH)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 10 Absatz 4 Buchstabe e und 95 Absatz 3 der Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 16. Dezember 20161,
+Gebrauchsgegenständeverordnung vom 16. Dezember 20162,
 verordnet:
 
 Art. 1
 
 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung legt Höchstgehalte für Rückstände pharmakologisch wirksamer
+1 Diese Verordnung legt die Höchstgehalte für Rückstände von pharmakologisch
 
-Stoffe und für Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft fest.
+wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer
+Herkunft fest.3
 2 Diese Verordnung gilt nicht für:
 
 a.
@@ -40,7 +42,7 @@ Immunstatus;
 
 b.
 
-Kontaminanten nach der Kontaminantenverordnung des EDI vom 16. Dezember 20162;
+Kontaminanten nach der Kontaminantenverordnung des EDI vom 16. Dezember 20164;
 
 c.
 
@@ -55,15 +57,16 @@ a.
 
 Rückstandshöchstgehalt: die Konzentration des Rückstands eines pharmakologisch wirksamen Stoffes und seiner toxikologisch bedeutsamen Folgeprodukte, die in einem Lebensmittel tierischer Herkunft vorhanden sein darf.
 
-b.
-
-Rückstände pharmakologisch wirksamer Stoffe: alle pharmakologisch wirksamen Stoffe, bei denen es sich um wirksame Bestandteile, Arzneiträger oder Abbauprodukte sowie um ihre in Lebensmitteln tierischen Ursprungs
-verbleibenden Stoffwechselprodukte handelt.
-
 AS 2017 1049
 1
-SR 817.02
+Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1245).
 2
+SR 817.02
+3
+Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1245).
+4
 SR 817.022.15
 
 1
@@ -71,6 +74,11 @@ SR 817.022.15
 817.022.13
 
 Lebensmittel und Gebrauchsgegenstände
+
+b.
+
+Rückstände pharmakologisch wirksamer Stoffe: alle pharmakologisch wirksamen Stoffe, bei denen es sich um wirksame Bestandteile, Arzneiträger oder Abbauprodukte sowie um ihre in Lebensmitteln tierischen Ursprungs
+verbleibenden Stoffwechselprodukte handelt.
 
 c.
 
@@ -96,7 +104,7 @@ Liste 1 des Anhangs.
 2 Die Höchstgehalte von Rückständen aus der Verwendung von Futtermittelzusatz-
 
 stoffen nach Artikel 3 Absatz 2 Buchstabe h und Artikel 25 Absatz 1 Buchstaben b
-und e der Futtermittel-Verordnung vom 26. Oktober 20113 (FMV) in Lebensmitteln
+und e der Futtermittel-Verordnung vom 26. Oktober 20115 (FMV) in Lebensmitteln
 tierischer Herkunft richten sich nach Liste 2 des Anhangs.
 3 Die Höchstgehalte von aus Verschleppung stammenden Rückständen an Futtermit-
 
@@ -131,9 +139,16 @@ nicht zugelassen sind.
 
 gebracht werden, wenn:
 
-3
+5
 
 2
+
+SR 916.307
+
+Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und
+von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft. V des EDI
+
+817.022.13
 
 a.
 
@@ -144,14 +159,7 @@ b.
 
 der Rückstandshöchstgehalt unter diesem Referenzwert liegt.
 
-SR 916.307
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
 Art. 5
-
-817.022.13
 
 Nachführen des Anhangs
 
@@ -177,7 +185,7 @@ Art. 7
 Übergangsbestimmung
 
 Rückstände von Wirkstoffen, die bisher in den Listen a und b von Anhang 2 der
-Tierarzneimittelverordnung vom 18. August 20044 aufgeführt waren und in Liste 1
+Tierarzneimittelverordnung vom 18. August 20046 aufgeführt waren und in Liste 1
 nun nicht enthalten sind, dürfen ab 1. Januar 2021 nicht mehr in Lebensmitteln
 tierischer Herkunft vorhanden sein.
 Art. 8
@@ -186,7 +194,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-4
+6
 
 SR 812.212.27
 
@@ -196,13 +204,12 @@ SR 812.212.27
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang
+Anhang7
 (Art. 3 Abs. 1–5 und 4 Abs. 2 Bst. a)
 
 1
 
-Liste der zulässigen Höchstgehalte für Rückstände pharmakologisch wirksamer Stoffe in Lebensmitteln
-tierischer Herkunft sowie der Einstufung dieser Stoffe
+Listen der Rückstandshöchstgehalte
 
 Pharmakologisch wirksamer Stoff
 
@@ -244,13 +251,11 @@ ZUTREFFEND
 NICHT
 ZUTREFFEND
 
-5
-6
+7
+8
+9
 
 4
-
-MRL = Maximum Residue Limit
-KGW = Körpergewicht
 
 Rückstandshöchstgehalt
 
@@ -263,7 +268,7 @@ Therapeutische Einstufung
 NICHT
 ZUTREFFEND
 
-Keine MRL5 erforderlich.
+Keine MRL8 erforderlich.
 
 KEIN EINTRAG
 
@@ -293,9 +298,14 @@ ZUTREFFEND
 
 Keine MRL erforderlich.
 In parenteralen Dosen bis zu
-40 mg/kg KGW6.
+40 mg/kg KGW9.
 
 KEIN EINTRAG
+
+Bereinigt gemäss gemäss Ziff. II der V des EDI vom 28. März 2018 (AS 2018 1245) und Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1529).
+MRL = Maximum Residue Limit
+KGW = Körpergewicht
 
 817.022.13
 
@@ -642,6 +652,11 @@ Alanin
 NICHT
 ZUTREFFEND
 
+Alarelin
+
+NICHT
+ZUTREFFEND
+
 Albendazol
 
 Summe von Albendazolsulfoxid,
@@ -653,11 +668,6 @@ und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 Summe von Albendazolsulfoxid,
 Albendazolsulfon
 und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-Summe von Albendazolsulfoxid,
-Albendazolsulfon
-und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-
-Albendazol
 
 Albendazol
 
@@ -675,6 +685,8 @@ Therapeutische Einstufung
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 Alle Wieder100 µg/kg
 käuer
 
@@ -684,6 +696,15 @@ ZUTREFFEND
 Keine MRL erforderlich.
 
 KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+Mittel, die auf den
+Fortpflanzungsapparat
+wirken
 
 Muskel
 
@@ -706,16 +727,6 @@ Alle Wiederkäuer
 1000 µg/kg
 
 Leber
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Alle Wiederkäuer
-
-500 µg/kg
-
-Nieren
 
 KEIN EINTRAG
 
@@ -745,7 +756,7 @@ Albendazol
 Summe von Albendazolsulfoxid,
 Albendazolsulfon
 und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-Summe von Albendazoloxid,
+Summe von Albendazolsulfoxid,
 Albendazolsulfon
 und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 Summe von Albendazoloxid,
@@ -754,6 +765,16 @@ und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 Summe von Albendazoloxid,
 Albendazolsulfon
 und Albendazol-2aminosulfon, ausgedrückt als Albendazol
+
+Alle Wiederkäuer
+
+500 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 Alle Wiederkäuer
 
@@ -785,17 +806,7 @@ KEIN EINTRAG
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
-Rinder
-
-1000 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Albendazoloxid
+Albendazol
 
 Albendazoloxid
 
@@ -838,6 +849,16 @@ und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 
 Rinder
 
+1000 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+Rinder
+
 500 µg/kg
 
 Nieren
@@ -861,16 +882,6 @@ Schafe
 100 µg/kg
 
 Muskel
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Schafe
-
-100 µg/kg
-
-Fett
 
 KEIN EINTRAG
 
@@ -914,8 +925,21 @@ und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 Summe von Albendazoloxid,
 Albendazolsulfon
 und Albendazol-2aminosulfon, ausgedrückt als Albendazol
+Summe von Albendazoloxid,
+Albendazolsulfon
+und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 NICHT
 ZUTREFFEND
+
+Schafe
+
+100 µg/kg
+
+Fett
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 Schafe
 
@@ -947,55 +971,24 @@ KEIN EINTRAG
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
-Rinder
-
-NICHT
-ZUTREFFEND
-
-KEIN EINTRAG
-
-Equiden
-
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
 NICHT
 ZUTREFFEND
 
 Keine MRL erforderlich.
 Nur für Kühe um den Abkalbezeitpunkt herum.
-Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
+Albendazoloxid
 
 Albendazoloxid
 
 Albendazoloxid
 
 Alfacalcidol
-Alfaprostol
-Alfaprostol
-Alfaprostol
 
 11
 
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-
-Kaninchen
 Rinder
 
 817.022.13
@@ -1014,9 +1007,18 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
 
-Schweine
+Equiden
 
+Alfaprostol
+Alfaprostol
+Alfaprostol
 Allantoin
 
 Allium cepa
@@ -1031,6 +1033,9 @@ Aloe vera
 NICHT
 ZUTREFFEND
 
+Kaninchen
+Rinder
+Schweine
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
@@ -1046,6 +1051,24 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
 
 Keine MRL erforderlich.
 
@@ -1074,14 +1097,6 @@ Alpha-Cypermethrin
 Cypermethrin
 Rinder
 (Summe der Isomere)
-Rinder
-Alpha-Cypermethrin
-Cypermethrin
-(Summe der Isomere)
-Rinder
-Alpha-Cypermethrin
-Cypermethrin
-(Summe der Isomere)
 
 12
 
@@ -1089,6 +1104,8 @@ Rückstandshöchstgehalt
 
 NICHT
 ZUTREFFEND
+
+20 µg/kg
 
 Keine MRL erforderlich. Nur zur KEIN EINTRAG
 Verwendung in homöopathischen
@@ -1106,26 +1123,10 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-20 µg/kg
-
 Muskel
 
 KEIN EINTRAG
 
-200 µg/kg
-
-Fett
-
-KEIN EINTRAG
-
-20 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
 817.022.13
@@ -1145,7 +1146,44 @@ Zielgewebe
 
 Sonstige Vorschriften
 
+Therapeutische Einstufung
+
 Alpha-Cypermethrin
+
+Cypermethrin
+(Summe der Isomere)
+Cypermethrin
+(Summe der Isomere)
+Cypermethrin
+(Summe der Isomere)
+Cypermethrin
+(Summe der Isomere)
+Cypermethrin
+(Summe der Isomere)
+Cypermethrin
+(Summe der Isomere)
+Cypermethrin
+(Summe der Isomere)
+Cypermethrin
+(Summe der Isomere)
+Cypermethrin
+(Summe der Isomere)
+
+Rinder
+
+200 µg/kg
+
+Fett
+
+KEIN EINTRAG
+
+Rinder
+
+20 µg/kg
+
+Leber
+
+KEIN EINTRAG
 
 Rinder
 
@@ -1167,17 +1205,25 @@ Schafe
 
 Muskel
 
+Für Milch sind weitere Bestimmungen der Richtlinie 98/82/EG
+der Kommission einzuhalten.
+KEIN EINTRAG
+
 Schafe
 
 200 µg/kg
 
 Fett
 
+KEIN EINTRAG
+
 Schafe
 
 20 µg/kg
 
 Leber
+
+KEIN EINTRAG
 
 Schafe
 
@@ -1185,46 +1231,29 @@ Schafe
 
 Nieren
 
+KEIN EINTRAG
+
 Schafe
 
 20 µg/kg
 
 Milch
 
-Altrenogest
+Für Milch sind weitere Bestimmungen der Richtlinie 98/82/EG
+der Kommission einzuhalten.
 
-Cypermethrin
-(Summe der Isomere)
-Cypermethrin
-(Summe der Isomere)
-Cypermethrin
-(Summe der Isomere)
-Cypermethrin
-(Summe der Isomere)
-Cypermethrin
-(Summe der Isomere)
-Cypermethrin
-(Summe der Isomere)
-Cypermethrin
-(Summe der Isomere)
-Altrenogest
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
-Equiden
-
-4 µg/kg
-
-Fett
-
-Altrenogest
-
-Altrenogest
-
-Equiden
-
-4 µg/kg
-
-Leber
-
+Alpha-Cypermethrin
+Alpha-Cypermethrin
 Alpha-Cypermethrin
 Alpha-Cypermethrin
 Alpha-Cypermethrin
@@ -1233,30 +1262,6 @@ Alpha-Cypermethrin
 Alpha-Cypermethrin
 
 13
-
-Therapeutische Einstufung
-
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-Für Milch sind weitere BestimMittel gegen Parasimungen der Richtlinie 98/82/EG ten/Mittel gegen Ektoder Kommission einzuhalten.
-parasiten
-KEIN EINTRAG
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-KEIN EINTRAG
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-KEIN EINTRAG
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-KEIN EINTRAG
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-Für Milch sind weitere BestimMittel gegen Parasimungen der Richtlinie 98/82/EG ten/Mittel gegen Ektoder Kommission einzuhalten.
-parasiten
-Nur für tierzüchterische Anwen- Mittel, die auf den
-dungen und in Übereinstimmung Fortpflanzungsapparat
-mit den Bestimmungen der Richt- wirken
-linie 96/22/EG.
-Nur für tierzüchterische Anwen- Mittel, die auf den
-dungen und in Übereinstimmung Fortpflanzungsapparat
-mit den Bestimmungen der Richt- wirken
-linie 96/22/EG.
 
 817.022.13
 
@@ -1273,6 +1278,26 @@ Rückstandshöchstgehalt
 Zielgewebe
 
 Sonstige Vorschriften
+
+Altrenogest
+
+Altrenogest
+
+Equiden
+
+4 µg/kg
+
+Fett
+
+Altrenogest
+
+Altrenogest
+
+Equiden
+
+4 µg/kg
+
+Leber
 
 Altrenogest
 
@@ -1314,20 +1339,19 @@ Aluminiumhydroxid
 NICHT
 ZUTREFFEND
 
-Aluminiumhydroxidacetat
-
-NICHT
-ZUTREFFEND
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
+Nur für tierzüchterische Anwen- Mittel, die auf den
+dungen und in Übereinstimmung Fortpflanzungsapparat
+mit den Bestimmungen der Richt- wirken
+linie 96/22/EG.
+Nur für tierzüchterische Anwen- Mittel, die auf den
+dungen und in Übereinstimmung Fortpflanzungsapparat
+mit den Bestimmungen der Richt- wirken
+linie 96/22/EG.
 Der MRL betrifft «Haut und Fett». Mittel, die auf den
 Nur für tierzüchterische Anwen- Fortpflanzungsapparat
 dungen und in Übereinstimmung wirken
@@ -1343,34 +1367,16 @@ linie 96/22/EG.
 Keine MRL erforderlich.
 KEIN EINTRAG
 
-Aluminium monostearat NICHT
-ZUTREFFEND
-
 14
 
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
 
 Therapeutische Einstufung
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
 
 KEIN EINTRAG
 
@@ -1385,19 +1391,12 @@ Markerrückstand
 
 Tierart
 
-Aluminiumphosphat
+Aluminiumhydroxidacetat
 
 NICHT
 ZUTREFFEND
 
-Aluminiumsalicylat
-basisch
-
-NICHT
-ZUTREFFEND
-
-Aluminiumsalicylat
-basisch
+Rückstandshöchstgehalt
 
 Zielgewebe
 
@@ -1416,12 +1415,55 @@ NICHT
 ZUTREFFEND
 
 Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
 Nur zur topischen Anwendung.
 
 KEIN EINTRAG
 
+Muskel
+
+KEIN EINTRAG
+
+Antidiarrhoika und
+intestinale Antiphlogistika
+Antidiarrhoika und
+intestinale Antiphlogistika
+Antidiarrhoika und
+intestinale Antiphlogistika
+
+Aluminiumphosphat
+
+NICHT
+ZUTREFFEND
+
+Aluminiumsalicylat
+basisch
+
+NICHT
+ZUTREFFEND
+
+Aluminiumsalicylat
+basisch
+
 Salicylsäure
 
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
@@ -1431,11 +1473,6 @@ Ziegen, Equiden, Kaninchen
 und Fisch
 Equiden
 200 µg/kg
-
-Muskel
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
 
 Aluminiumsalicylat
 basisch
@@ -1448,8 +1485,7 @@ Equiden
 
 Fett
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
 
 Aluminiumsalicylat
 basisch
@@ -1462,67 +1498,12 @@ Equiden
 
 Leber
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
 
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Equiden
-
-1500 µg/kg
-
-Nieren
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Equiden
-
-9 µg/kg
-
-Milch
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Kaninchen
-
-200 µg/kg
-
-Muskel
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Antidiarrhoika und
-intestinale Antiphlogistika
-Antidiarrhoika und
-intestinale Antiphlogistika
-Antidiarrhoika und
-intestinale Antiphlogistika
-Antidiarrhoika und
-intestinale Antiphlogistika
-Antidiarrhoika und
-intestinale Antiphlogistika
-Antidiarrhoika und
-intestinale Antiphlogistika
+Aluminium monostearat NICHT
+ZUTREFFEND
 
 15
-
-Rückstandshöchstgehalt
 
 817.022.13
 
@@ -1547,140 +1528,130 @@ basisch
 
 Salicylsäure
 
-Kaninchen
-
-500 µg/kg
-
-Fett
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Kaninchen
-
-1500 µg/kg
-
-Leber
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Kaninchen
+Equiden
 
 1500 µg/kg
 
 Nieren
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
 
 Aluminiumsalicylat
 basisch
 
 Salicylsäure
 
-Rinder
-
-200 µg/kg
-
-Muskel
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Rinder
-
-500 µg/kg
-
-Fett
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Rinder
-
-1500 µg/kg
-
-Leber
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Rinder
-
-1500 µg/kg
-
-Nieren
-
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
-
-Aluminiumsalicylat
-basisch
-
-Salicylsäure
-
-Rinder
+Equiden
 
 9 µg/kg
 
 Milch
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
 
 Aluminiumsalicylat
 basisch
 
 Salicylsäure
 
-Ziegen
+Kaninchen
 
 200 µg/kg
 
 Muskel
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
 
 Aluminiumsalicylat
 basisch
 
 Salicylsäure
 
-Ziegen
+Kaninchen
 
 500 µg/kg
 
 Fett
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
+Kaninchen
+
+1500 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
+Kaninchen
+
+1500 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
+Rinder
+
+200 µg/kg
+
+Muskel
+
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
+Rinder
+
+500 µg/kg
+
+Fett
+
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
+Rinder
+
+1500 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
+Rinder
+
+1500 µg/kg
+
+Nieren
+
+KEIN EINTRAG
 
 Antidiarrhoika und
 intestinale Antiphlogistika
@@ -1729,14 +1700,52 @@ basisch
 
 Salicylsäure
 
+Rinder
+
+9 µg/kg
+
+Milch
+
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
+Ziegen
+
+200 µg/kg
+
+Muskel
+
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
+Ziegen
+
+500 µg/kg
+
+Fett
+
+KEIN EINTRAG
+
+Aluminiumsalicylat
+basisch
+
+Salicylsäure
+
 Ziegen
 
 1500 µg/kg
 
 Leber
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
 
 Aluminiumsalicylat
 basisch
@@ -1749,8 +1758,7 @@ Ziegen
 
 Nieren
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
 
 Aluminiumsalicylat
 basisch
@@ -1763,8 +1771,7 @@ Ziegen
 
 Milch
 
-Der vorläufige MRL gilt bis zum
-31. Dezember 2016.
+KEIN EINTRAG
 
 Aluminiumtristearat
 
@@ -1776,6 +1783,22 @@ ZUTREFFEND
 
 Keine MRL erforderlich.
 
+Ameisensäure
+
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+Antidiarrhoika und
+intestinale Antiphlogistika
+Antidiarrhoika und
+intestinale Antiphlogistika
+Antidiarrhoika und
+intestinale Antiphlogistika
 Antidiarrhoika und
 intestinale Antiphlogistika
 Antidiarrhoika und
@@ -1791,29 +1814,7 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-Honig
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-
-Ameisensäure
-
-Amitraz
-
 17
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-NICHT
-Alle zur LeZUTREFFEND
-bensmittelerzeugung
-genutzten Arten
-Summe von Amitraz Bienen
-200 µg/kg
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
 
 817.022.13
 
@@ -1822,6 +1823,33 @@ Lebensmittel und Gebrauchsgegenstände
 Pharmakologisch wirksamer Stoff
 
 Markerrückstand
+
+Amitraz
+
+Summe von Amitraz Bienen
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+Summe von Amitraz Rinder
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+Summe von Amitraz Rinder
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+Summe von Amitraz Rinder
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+
+Amitraz
+
+Amitraz
+
+Amitraz
+
+18
 
 Tierart
 
@@ -1833,24 +1861,13 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
-Amitraz
+200 µg/kg
 
-Summe von Amitraz Rinder
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
-Summe von Amitraz Rinder
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
-Summe von Amitraz Rinder
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
-Summe von Amitraz Rinder
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
+Honig
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
 200 µg/kg
 
@@ -1876,22 +1893,6 @@ KEIN EINTRAG
 
 Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
-10 µg/kg
-
-Milch
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-
-Amitraz
-
-Amitraz
-
-Amitraz
-
-18
-
 817.022.13
 
 Rückstände pharmakologisch wirksamer Stoffe und
@@ -1913,7 +1914,7 @@ Therapeutische Einstufung
 
 Amitraz
 
-Summe von Amitraz Schafe
+Summe von Amitraz Rinder
 und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
 ausgedrückt als
 Amitraz
@@ -1929,6 +1930,14 @@ Summe von Amitraz Schafe
 und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
 ausgedrückt als
 Amitraz
+
+10 µg/kg
+
+Milch
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
 400 µg/kg
 
@@ -1954,14 +1963,6 @@ KEIN EINTRAG
 
 Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
-10 µg/kg
-
-Milch
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-
 Amitraz
 
 Amitraz
@@ -1980,7 +1981,7 @@ Markerrückstand
 
 Amitraz
 
-Summe von Amitraz Schweine
+Summe von Amitraz Schafe
 und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
 ausgedrückt als
 Amitraz
@@ -2015,6 +2016,14 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
+10 µg/kg
+
+Milch
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+
 400 µg/kg
 
 Fett
@@ -2035,14 +2044,6 @@ KEIN EINTRAG
 
 Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
-200 µg/kg
-
-Nieren
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-
 817.022.13
 
 Rückstände pharmakologisch wirksamer Stoffe und
@@ -2051,6 +2052,33 @@ Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
 Pharmakologisch wirksamer Stoff
 
 Markerrückstand
+
+Amitraz
+
+Summe von Amitraz Schweine
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+Summe von Amitraz Ziegen
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+Summe von Amitraz Ziegen
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+Summe von Amitraz Ziegen
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+
+Amitraz
+
+Amitraz
+
+Amitraz
+
+21
 
 Tierart
 
@@ -2062,24 +2090,13 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
-Amitraz
+200 µg/kg
 
-Summe von Amitraz Ziegen
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
-Summe von Amitraz Ziegen
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
-Summe von Amitraz Ziegen
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
-Summe von Amitraz Ziegen
-und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
-ausgedrückt als
-Amitraz
+Nieren
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
 200 µg/kg
 
@@ -2105,82 +2122,63 @@ KEIN EINTRAG
 
 Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
-10 µg/kg
-
-Milch
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Ektoparasiten
-
-Amitraz
-
-Amitraz
-
-Amitraz
-
-21
-
 817.022.13
 
 Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
+Amitraz
+
 Markerrückstand
 
 Tierart
 
-Ammonium- und Natriumsalze von Bituminosulfonaten
+Rückstandshöchstgehalt
 
-NICHT
-ZUTREFFEND
-
-Ammoniumchlorid
-
-NICHT
-ZUTREFFEND
-
-Ammoniumeisen-citrat
-
-NICHT
-ZUTREFFEND
-
-Alle zur Lebensmittelerzeugung
+Summe von Amitraz Ziegen
+10 µg/kg
+und allen Metaboliten, die die 2,4DimethylanilinGruppe enthalten,
+ausgedrückt als
+Amitraz
+Ammonium- und Natri- NICHT
+Alle zur Leumsalze von Bitumino- ZUTREFFEND
+bensmittelsulfonaten
+erzeugung
 genutzten
 Säugetierarten
-Alle zur Lebensmittelerzeugung
+NICHT
+Alle zur LeAmmoniumchlorid
+ZUTREFFEND
+bensmittelerzeugung
 genutzten Arten
-Alle zur Lebensmittelerzeugung
+Ammoniumeisen-citrat NICHT
+Alle zur LeZUTREFFEND
+bensmittelerzeugung
 genutzten Arten
-Alle zur Lebensmittelerzeugung
+Alle zur LeAmmoniumlauryl-sulfat NICHT
+ZUTREFFEND
+bensmittelerzeugung
 genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Le50 µg/kg
+NICHT
+Alle zur LeAmmoniumsulfat
+ZUTREFFEND
 bensmittelerzeugung
 genutzten Arten
 
-Ammoniumlauryl-sulfat NICHT
-ZUTREFFEND
-Ammoniumsulfat
-
-NICHT
-ZUTREFFEND
-
-Amoxicillin
-
-Amoxicillin
-
 22
-
-Rückstandshöchstgehalt
 
 Zielgewebe
 
 Sonstige Vorschriften
 
 Therapeutische Einstufung
+
+Milch
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
 NICHT
 ZUTREFFEND
@@ -2218,13 +2216,6 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-Muskel
-
-Für Fisch betrifft der Muskel-MRL Mittel gegen Infektio«'Muskel und Haut in natürlichen nen/Antibiotika
-Verhältnissen». Nicht zur Anwendung bei Tieren, deren Eier für den
-menschlichen Verzehr bestimmt
-sind.
-
 817.022.13
 
 Rückstände pharmakologisch wirksamer Stoffe und
@@ -2242,24 +2233,6 @@ Amoxicillin
 
 Amoxicillin
 
-Amoxicillin
-
-Amoxicillin
-
-Amoxicillin
-
-Amoxicillin
-
-Amoxicillin
-
-Ampicillin
-
-Ampicillin
-
-23
-
-Rückstandshöchstgehalt
-
 Zielgewebe
 
 Sonstige Vorschriften
@@ -2268,7 +2241,33 @@ Alle zur Le50 µg/kg
 bensmittelerzeugung
 genutzten Arten
 
+Muskel
+
+Amoxicillin
+
+Alle zur Le50 µg/kg
+bensmittelerzeugung
+genutzten Arten
+
 Fett
+
+Amoxicillin
+
+Amoxicillin
+
+Leber
+
+Amoxicillin
+
+Amoxicillin
+
+Amoxicillin
+
+Amoxicillin
+
+Ampicillin
+
+Ampicillin
 
 50 µg/kg
 Alle zur Lebensmittelerzeugung
@@ -2283,8 +2282,10 @@ Alle zur Le50 µg/kg
 bensmittelerzeugung
 genutzten Arten
 
-Leber
-
+Für Fisch betrifft der Muskel-MRL Mittel gegen Infektio«'Muskel und Haut in natürlichen nen/Antibiotika
+Verhältnissen». Nicht zur Anwendung bei Tieren, deren Eier für den
+menschlichen Verzehr bestimmt
+sind.
 Der MRL gilt nicht für Fisch. Für Mittel gegen InfektioSchweine und Geflügel betrifft der nen/Antibiotika
 Fett-MRL «Haut und Fett in
 natürlichen Verhältnissen». Nicht
@@ -2302,6 +2303,10 @@ Verzehr bestimmt sind.
 Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Eier für den menschlichen
 nen/Antibiotika
 Verzehr bestimmt sind.
+
+23
+
+Rückstandshöchstgehalt
 
 Nieren
 
@@ -3805,12 +3810,25 @@ Borsäure und Borate
 NICHT
 ZUTREFFEND
 
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Bromelin
+
+NICHT
+ZUTREFFEND
+
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+Schweine
 
 Kortikoide/Glukokortikoide
 Kortikoide/Glukokortikoide
@@ -3826,7 +3844,7 @@ ZUTREFFEND
 
 Keine MRL erforderlich.
 
-KEIN EINTRAG
+Antidiarrhoika
 
 35
 
@@ -7546,8 +7564,8 @@ Muskel
 Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Eier für den menschlichen
 nen/Antibiotika
 Verzehr bestimmt sind.
-Für Geflügel betrifft der Fett-MRL Mittel gegen Infektionen/Antibiotika
-«Haut und Fett in natürlichen
+Für Geflügel betrifft der Fett-MRL Mittel gegen Infektio«Haut und Fett in natürlichen
+nen/Antibiotika
 Verhältnissen».
 Nicht zur Anwendung bei Tieren,
 deren Eier für den menschlichen
@@ -13228,26 +13246,45 @@ Schweine
 
 Nieren
 
-Foeniculi aetheroleum
+Fluralaner
 
-NICHT
-ZUTREFFEND
+Fluralaner
 
-Follikelstimu-lierendes
-Hormon (natürliches
-FSH aller Arten sowie
-synthetische Analoga)
-Folsäure
+Geflügel
 
-NICHT
-ZUTREFFEND
+65 µg/kg
 
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
+Muskel
+
+Fluralaner
+
+Fluralaner
+
+Geflügel
+
+650 µg/kg
+
+Fett
+
+Fluralaner
+
+Fluralaner
+
+Geflügel
+
+650 µg/kg
+
+Haut
+
+Fluralaner
+
+Fluralaner
+
+Geflügel
+
+650 µg/kg
+
+Leber
 
 Der MRL betrifft «Haut und Fett». Entzündungshemmende
 Mittel/nichtsteroidale
@@ -13267,32 +13304,18 @@ Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
 Mittel
-Keine MRL erforderlich.
 KEIN EINTRAG
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Der MRL betrifft «Haut und Fett Mittel gegen Parasiin natürlichen Verhältnissen».
+ten/Mittel gegen Ektoparasiten
+Der MRL betrifft «Haut und Fett Mittel gegen Parasiin natürlichen Verhältnissen».
+ten/Mittel gegen Ektoparasiten
+KEIN EINTRAG
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 
 109
 
-NICHT
-ZUTREFFEND
-
-NICHT
-ZUTREFFEND
-
 Therapeutische Einstufung
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
 
 817.022.13
 
@@ -13304,32 +13327,7 @@ Markerrückstand
 
 Tierart
 
-Formaldehyd
-
-NICHT
-ZUTREFFEND
-
-Frangulae cortex, standardisierte Extrakte und
-Zubereitungen daraus
-
-NICHT
-ZUTREFFEND
-
-Furosemid
-
-Gamithromycin
-
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-Gamithromycin
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Equiden
+Rückstandshöchstgehalt
 
 Zielgewebe
 
@@ -13337,6 +13335,49 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
+Fluralaner
+
+Fluralaner
+
+Geflügel
+
+420 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Fluralaner
+
+Fluralaner
+
+Geflügel
+
+1300 µg/kg
+
+Eier
+
+KEIN EINTRAG
+
+Foeniculi aetheroleum
+
+NICHT
+ZUTREFFEND
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+Follikelstimu-lierendes
+Hormon (natürliches
+FSH aller Arten sowie
+synthetische Analoga)
+Folsäure
+
+NICHT
+ZUTREFFEND
+
 NICHT
 ZUTREFFEND
 
@@ -13351,67 +13392,58 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-20 µg/kg
+Formaldehyd
+
+NICHT
+ZUTREFFEND
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Frangulae cortex, standardisierte Extrakte und
+Zubereitungen daraus
+
+NICHT
+ZUTREFFEND
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Furosemid
 
 NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
-Fett
 
-Rinder
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Equiden
 
-200 µg/kg
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Ektoparasiten
+KEIN EINTRAG
 
-Leber
-
-Gamithromycin
-
-Rinder
-
-100 µg/kg
-
-Nieren
-
-Gamithromycin
-
-Gamithromycin
-
-Schweine
-
-100 µg/kg
-
-Muskel
-
-Gamithromycin
-
-Gamithromycin
-
-Schweine
-
-100 µg/kg
-
-Fett
-
-Gamithromycin
-
-Gamithromycin
-
-Schweine
-
-100 µg/kg
-
-Leber
-
-Gamithromycin
-
-Gamithromycin
-
-Schweine
-
-300 µg/kg
-
-Nieren
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
 
 Keine MRL erforderlich.
 KEIN EINTRAG
@@ -13419,34 +13451,13 @@ Nur zur intravenösen Anwendung.
 Keine MRL erforderlich.
 KEIN EINTRAG
 Nur zur intravenösen Anwendung.
-Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
-Verzehr bestimmt ist.
-KEIN EINTRAG
-Mittel gegen Infektionen/Antibiotika
-Der MRL betrifft «Haut und Fett Mittel gegen Infektioin natürlichen Verhältnissen».
-nen/Antibiotika
-KEIN EINTRAG
-Mittel gegen Infektionen/Antibiotika
-KEIN EINTRAG
-Mittel gegen Infektionen/Antibiotika
-
-Rinder
-
-Gamithromycin
-
-Gamithromycin
-
-Gamithromycin
 
 Furosemid
 
 110
 
-Rückstandshöchstgehalt
+NICHT
+ZUTREFFEND
 
 Rinder
 
@@ -13459,44 +13470,177 @@ Pharmakologisch wirksamer Stoff
 
 Markerrückstand
 
-Gentamicin
+Tierart
 
-Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
-C2 und Gentamicin genutzten
-C2a
-Säugetierarten
-Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
-C2 und Gentamicin genutzten
-C2a
-Säugetierarten
-Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
-C2 und Gentamicin genutzten
-C2a
-Säugetierarten
-Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
-C2 und Gentamicin genutzten
-C2a
-Säugetierarten
-Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
-C2 und Gentamicin genutzten
-C2a
-Säugetierarten
-Summe von Genta- Fisch
-micin C1, Gentamicin C1a, Gentamicin
-C2 und Gentamicin
-C2a
+Rückstandshöchstgehalt
 
-Gentamicin
+Zielgewebe
 
-Gentamicin
+Sonstige Vorschriften
 
-Gentamicin
+Therapeutische Einstufung
 
-Gentamicin
+Gamithromycin
 
-Gentamicin
+Gamithromycin
+
+50 µg/kg
+
+Muskel
+
+Gamithromycin
+
+50 µg/kg
+
+Fett
+
+Gamithromycin
+
+Gamithromycin
+
+300 µg/kg
+
+Leber
+
+Gamithromycin
+
+Gamithromycin
+
+200 µg/kg
+
+Nieren
+
+Gamithromycin
+
+Gamithromycin
+
+20 µg/kg
+
+Fett
+
+Gamithromycin
+
+Gamithromycin
+
+Rinder
+
+200 µg/kg
+
+Leber
+
+Gamithromycin
+
+Gamithromycin
+
+Rinder
+
+100 µg/kg
+
+Nieren
+
+Gamithromycin
+
+Gamithromycin
+
+Schweine
+
+100 µg/kg
+
+Muskel
+
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+KEIN EINTRAG
+
+Mittel gegen Infektionen/Antibiotika
+
+Gamithromycin
+
+Alle Wiederkäuer ausser
+Rinder
+Alle Wiederkäuer ausser
+Rinder
+Alle Wiederkäuer ausser
+Rinder
+Alle Wiederkäuer ausser
+Rinder
+Rinder
+
+Gamithromycin
+
+Gamithromycin
+
+Schweine
+
+100 µg/kg
+
+Fett
+
+Gamithromycin
+
+Gamithromycin
+
+Schweine
+
+100 µg/kg
+
+Haut
+
+Gamithromycin
+
+Gamithromycin
+
+Schweine
+
+100 µg/kg
+
+Leber
 
 111
+
+Der MRL betrifft «Haut und Fett
+in natürlichen Verhältnissen».
+Der MRL betrifft «Haut und Fett
+in natürlichen Verhältnissen».
+KEIN EINTRAG
+
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+
+817.022.13
+
+Lebensmittel und Gebrauchsgegenstände
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
 
 Tierart
 
@@ -13508,12 +13652,48 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
+Gamithromycin
+
+Gamithromycin
+
+Schweine
+
+300 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Gentamicin
+
+Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
+C2 und Gentamicin genutzten
+C2a
+Säugetierarten
+Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
+C2 und Gentamicin genutzten
+C2a
+Säugetierarten
+Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
+C2 und Gentamicin genutzten
+C2a
+Säugetierarten
+Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
+C2 und Gentamicin genutzten
+C2a
+Säugetierarten
+Summe von Genta- Alle zur Lemicin C1, Gentami- bensmittelcin C1a, Gentamicin erzeugung
+C2 und Gentamicin genutzten
+C2a
+Säugetierarten
+
 50 µg/kg
 
 Muskel
 
 KEIN EINTRAG
 
+Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
 
 50 µg/kg
@@ -13550,7 +13730,70 @@ KEIN EINTRAG
 
 Mittel gegen Infektionen/Antibiotika
 
+Gentamicin
+
+Gentamicin
+
+Gentamicin
+
+Gentamicin
+
+112
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Gentamicin
+
+Rückstandshöchstgehalt
+
+Summe von Genta- Fisch
 50 µg/kg
+micin C1, Gentamicin C1a, Gentamicin
+C2 und Gentamicin
+C2a
+Gentianae radix, standar- NICHT
+Alle zur Ledisierte Extrakte und
+ZUTREFFEND
+bensmittelZubereitungen daraus
+erzeugung
+genutzten Arten
+NICHT
+Bienen
+Gereinigter halbfester
+ZUTREFFEND
+Extrakt aus Humulus
+lupulus L. mit ca. 48 %
+Betasäuren (als Kaliumsalze)
+Ginkgo biloba
+NICHT
+Alle zur LeZUTREFFEND
+bensmittelerzeugung
+genutzten Arten
+
+Ginseng
+
+113
+
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
 
 Muskel
 
@@ -13559,24 +13802,6 @@ Muskel und Haut in natürlichen
 Verhältnissen.
 
 Mittel gegen Infektionen/Antibiotika
-
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Bienen
 
 NICHT
 ZUTREFFEND
@@ -13591,30 +13816,6 @@ Keine MRL erforderlich.
 
 Mittel gegen Parasiten /
 Mittel gegen Ektoparasiten
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-
-NICHT
-ZUTREFFEND
-
-NICHT
-ZUTREFFEND
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-
-NICHT
-ZUTREFFEND
-
-Ginseng, standardisierte NICHT
-Extrakte und ZubereiZUTREFFEND
-tungen daraus
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 
 NICHT
 ZUTREFFEND
@@ -13633,53 +13834,25 @@ Einklang mit homöopathischen
 Arzneibüchern zubereitet wurden,
 in Konzentrationen, die der Urtinktur und Verdünnungen davon
 entsprechen.
-Keine MRL erforderlich.
-KEIN EINTRAG
-
-Gentianae radix, standar- NICHT
-disierte Extrakte und
-ZUTREFFEND
-Zubereitungen daraus
-NICHT
-Gereinigter halbfester
-ZUTREFFEND
-Extrakt aus Humulus
-lupulus L. mit ca. 48 %
-Betasäuren (als Kaliumsalze)
-Ginkgo biloba
-NICHT
-ZUTREFFEND
-
-Ginseng
-
-Glutamin
-
-112
 
 NICHT
 ZUTREFFEND
-
-Tierart
-
-Rückstandshöchstgehalt
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
 
 817.022.13
 
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
 Markerrückstand
 
-Tierart
+Ginseng, standardisierte NICHT
+Extrakte und ZubereiZUTREFFEND
+tungen daraus
+Glutamin
+
+NICHT
+ZUTREFFEND
 
 Glutaminsäure
 
@@ -13701,35 +13874,28 @@ Glycin
 NICHT
 ZUTREFFEND
 
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-
 Gonadotropin-releasing- NICHT
 ZUTREFFEND
 Hormon
-Guajakol
 
-NICHT
-ZUTREFFEND
+114
 
-Guanosin und seine 5'Mono-, 5'-Di und 5'Triphosphate
+Tierart
 
-NICHT
-ZUTREFFEND
-
-113
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 
 Rückstandshöchstgehalt
 
@@ -13790,7 +13956,8 @@ KEIN EINTRAG
 
 817.022.13
 
-Lebensmittel und Gebrauchsgegenstände
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
 
 Pharmakologisch wirksamer Stoff
 
@@ -13798,7 +13965,17 @@ Markerrückstand
 
 Tierart
 
-Rückstandshöchstgehalt
+Guajakol
+
+NICHT
+ZUTREFFEND
+
+Guanosin und seine 5'Mono-, 5'-Di und 5'Triphosphate
+
+NICHT
+ZUTREFFEND
+
+Halofuginon
 
 Zielgewebe
 
@@ -13806,12 +13983,27 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
-Halofuginon
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
 
 Halofuginon
 
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 Rinder
-
 10 µg/kg
 
 Muskel
@@ -13854,33 +14046,6 @@ ZUTREFFEND
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
-NICHT
-ZUTREFFEND
-
-Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
-KEIN EINTRAG
-
-Harnstoff
-
-NICHT
-ZUTREFFEND
-
-NICHT
-ZUTREFFEND
-
-Harpagophytum procumbens
-
-NICHT
-ZUTREFFEND
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-
 Nicht zur Anwendung bei Tieren,
 deren Milch für den menschlichen
 Verzehr bestimmt ist.
@@ -13899,25 +14064,23 @@ Einklang mit homöopathischen
 Arzneibüchern zubereitet wurden,
 in Konzentrationen von höchstens
 einem Zehntel.
-Keine MRL erforderlich.
 
-114
+Mittel gegen Parasiten/Mittel gegen Protozoen
+Mittel gegen Parasiten/Mittel gegen Protozoen
+Mittel gegen Parasiten/Mittel gegen Protozoen
+Mittel gegen Parasiten/Mittel gegen Protozoen
+KEIN EINTRAG
+
+115
+
+Rückstandshöchstgehalt
 
 NICHT
 ZUTREFFEND
 
-KEIN EINTRAG
-
-Keine MRL erforderlich. Nur zur KEIN EINTRAG
-Verwendung in homöopathischen
-Tierarzneimitteln, die im Einklang
-mit homöopathischen Arzneibüchern zubereitet wurden, in Konzentrationen, die der Urtinktur und
-Verdünnungen davon entsprechen.
-
 817.022.13
 
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
@@ -13925,19 +14088,36 @@ Markerrückstand
 
 Tierart
 
-Rückstandshöchstgehalt
+Harnstoff
+
+NICHT
+ZUTREFFEND
+
+Harpagophytum procumbens
+
+NICHT
+ZUTREFFEND
 
 Zielgewebe
 
 Sonstige Vorschriften
 
-Keine MRL erforderlich. Nur zur KEIN EINTRAG
-Verwendung in homöopathischen
-Tierarzneimitteln, die im Einklang
-mit homöopathischen Arzneibüchern zubereitet wurden, in Konzentrationen von höchstens einem
-Tausendstel.
+Therapeutische Einstufung
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+NICHT
+ZUTREFFEND
+
 Keine MRL erforderlich.
+
 KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
 
 Harunga madagascarien- NICHT
 sis
@@ -13961,6 +14141,19 @@ Equiden
 NICHT
 ZUTREFFEND
 
+Keine MRL erforderlich. Nur zur KEIN EINTRAG
+Verwendung in homöopathischen
+Tierarzneimitteln, die im Einklang
+mit homöopathischen Arzneibüchern zubereitet wurden, in Konzentrationen, die der Urtinktur und
+Verdünnungen davon entsprechen.
+Keine MRL erforderlich. Nur zur KEIN EINTRAG
+Verwendung in homöopathischen
+Tierarzneimitteln, die im Einklang
+mit homöopathischen Arzneibüchern zubereitet wurden, in Konzentrationen von höchstens einem
+Tausendstel.
+Keine MRL erforderlich.
+KEIN EINTRAG
+
 Heptaminol
 
 NICHT
@@ -13972,29 +14165,14 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
-Hexaflumuron
 
 Hesperidinmethylchalcon
-Hexaflumuron
-Hexetidin
-Hippocastani semen
 
-115
-
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
+116
 
 Equiden
-Fisch
-Equiden
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 
-500 µg/kg
-
-Therapeutische Einstufung
+Rückstandshöchstgehalt
 
 NICHT
 ZUTREFFEND
@@ -14007,6 +14185,53 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+Hexaflumuron
+
+Hexaflumuron
+
+Fisch
+
+500 µg/kg
+
+KEIN EINTRAG
+
+Hexetidin
+
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Equiden
+
 Muskel und Haut in
 natürlichen Verhältnissen
 NICHT
@@ -14014,35 +14239,10 @@ ZUTREFFEND
 NICHT
 ZUTREFFEND
 
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-KEIN EINTRAG
-
 Mittel gegen Parasiten/Mittel gegen Ektoparasiten
 KEIN EINTRAG
 
-Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-
-KEIN EINTRAG
-
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
+Hippocastani semen
 
 Histidin
 
@@ -14054,43 +14254,22 @@ Humanes Choriongonadotropin
 NICHT
 ZUTREFFEND
 
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Rinder
-
 Humanes Choriongona- NICHT
 ZUTREFFEND
 dotropin (natürliches
 HCG und synthetische
 Analoga)
-NICHT
-Humanes Menopausengonado-tropin (HMG) ZUTREFFEND
-NICHT
+Humanes MenopauNICHT
+sengonado-tropin (HMG) ZUTREFFEND
 Huminsäuren und ihre
-ZUTREFFEND
+NICHT
 Natriumsalze
-Hyaluronsäure
-
-NICHT
 ZUTREFFEND
 
-Hydriertes PolyoxylRizinusöl mit 40-60
-Oxyethylen-Einheiten
+117
 
-NICHT
-ZUTREFFEND
-
-Hydrochlorothiazid
-
-NICHT
-ZUTREFFEND
-
-116
-
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
@@ -14098,14 +14277,15 @@ genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Rinder
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 
-Rückstandshöchstgehalt
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
 
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
+KEIN EINTRAG
 
 NICHT
 ZUTREFFEND
@@ -14142,6 +14322,63 @@ Nur zur oralen Anwendung.
 
 KEIN EINTRAG
 
+817.022.13
+
+Lebensmittel und Gebrauchsgegenstände
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Hyaluronsäure
+
+NICHT
+ZUTREFFEND
+
+Hydriertes PolyoxylRizinusöl mit 40-60
+Oxyethylen-Einheiten
+
+NICHT
+ZUTREFFEND
+
+Hydrochlorothiazid
+
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Rinder
+
+Hydrocortison
+
+Hydrocortison-aceponat Summe aus Hydrocortison und seinen
+Estern nach alkalischer Hydrolyse,
+ausgedrückt als
+Hydrocortison
+Hydrocortison-aceponat NICHT
+ZUTREFFEND
+Hydroxyethyl-salicylat
+
+118
+
+NICHT
+ZUTREFFEND
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
 NICHT
 ZUTREFFEND
 
@@ -14159,65 +14396,12 @@ KEIN EINTRAG
 
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
 
 Keine MRL erforderlich.
 
 KEIN EINTRAG
-
-817.022.13
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Hydrocortison
-
-NICHT
-ZUTREFFEND
-
-Hydrocortison-aceponat Summe aus Hydrocortison und seinen
-Estern nach alkalischer Hydrolyse,
-ausgedrückt als
-Hydrocortison
-Hydrocortison-aceponat NICHT
-ZUTREFFEND
-Hydroxyethyl-salicylat
-
-NICHT
-ZUTREFFEND
-
-Hyperici oleum
-
-NICHT
-ZUTREFFEND
-
-Hypericum perforatum
-
-NICHT
-ZUTREFFEND
-
-117
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle Wieder10 µg/kg
-käuer, Equiden
-
-NICHT
-ZUTREFFEND
 
 Keine MRL erforderlich.
 Nur zur topischen Anwendung.
@@ -14240,10 +14424,6 @@ Kortikoide/Glucocorticoide
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 ausser Fisch
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 
 NICHT
 ZUTREFFEND
@@ -14253,6 +14433,109 @@ keine MRL erforderlich. Nur zur
 intramammären Anwendung
 Keine MRL erforderlich.
 Nur zur topischen Anwendung.
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle Wieder10 µg/kg
+käuer, Equiden
+
+KEIN EINTRAG
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Hyperici oleum
+
+NICHT
+ZUTREFFEND
+
+Hypericum perforatum
+
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+Imidocarb
+
+Imidocarb
+
+Rinder
+
+300 µg/kg
+
+Muskel
+
+Imidocarb
+
+Imidocarb
+
+Rinder
+
+50 µg/kg
+
+Fett
+
+Imidocarb
+
+Imidocarb
+
+Rinder
+
+2000 µg/kg
+
+Leber
+
+Imidocarb
+
+Imidocarb
+
+Rinder
+
+1500 µg/kg
+
+Nieren
+
+Imidocarb
+
+Imidocarb
+
+Rinder
+
+50 µg/kg
+
+Milch
+
+Imidocarb
+
+Imidocarb
+
+Schafe
+
+300 µg/kg
+
+Muskel
+
+119
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
 
 NICHT
 ZUTREFFEND
@@ -14272,8 +14555,18 @@ Einklang mit homöopathischen
 Arzneibüchern zubereitet wurden,
 in Konzentrationen, die der Urtinktur und Verdünnungen davon
 entsprechen.
-
 KEIN EINTRAG
+Mittel gegen Parasiten/Mittel gegen Protozoen
+KEIN EINTRAG
+Mittel gegen Parasiten/Mittel gegen Protozoen
+KEIN EINTRAG
+Mittel gegen Parasiten/Mittel gegen Protozoen
+KEIN EINTRAG
+Mittel gegen Parasiten/Mittel gegen Protozoen
+KEIN EINTRAG
+Mittel gegen Parasiten/Mittel gegen Protozoen
+Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen ProtoVerzehr bestimmt ist.
+zoen
 
 817.022.13
 
@@ -14297,76 +14590,6 @@ Imidocarb
 
 Imidocarb
 
-Rinder
-
-300 µg/kg
-
-Muskel
-
-KEIN EINTRAG
-
-Imidocarb
-
-Imidocarb
-
-Rinder
-
-50 µg/kg
-
-Fett
-
-KEIN EINTRAG
-
-Imidocarb
-
-Imidocarb
-
-Rinder
-
-2000 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Imidocarb
-
-Imidocarb
-
-Rinder
-
-1500 µg/kg
-
-Nieren
-
-KEIN EINTRAG
-
-Imidocarb
-
-Imidocarb
-
-Rinder
-
-50 µg/kg
-
-Milch
-
-KEIN EINTRAG
-
-Imidocarb
-
-Imidocarb
-
-Schafe
-
-300 µg/kg
-
-Muskel
-
-Imidocarb
-
-Imidocarb
-
 Schafe
 
 50 µg/kg
@@ -14393,30 +14616,78 @@ Schafe
 
 Nieren
 
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
+Inosin und seine 5'Mono-, 5'-Di- und 5'Triphosphate
+
+NICHT
+ZUTREFFEND
+
+NICHT
+ZUTREFFEND
 
 Mittel gegen Parasiten/Mittel gegen Protozoen
 Mittel gegen Parasiten/Mittel gegen Protozoen
 Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
-Mittel gegen Parasiten/Mittel gegen Protozoen
+KEIN EINTRAG
 
-118
+Inositol
+
+NICHT
+ZUTREFFEND
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Iod und anorganische
+Iodverbindungen einschliesslich Natriumund Kalium-Iodide
+Natrium- und KaliumIodate Iodophore einschliesslich Polyvinylpyrrolidon-Iod
+Isobutan
+
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Keine MRL erforderlich.
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+120
+
+NICHT
+ZUTREFFEND
 
 817.022.13
 
@@ -14429,37 +14700,7 @@ Markerrückstand
 
 Tierart
 
-Inosin und seine 5'Mono-, 5'-Di- und 5'Triphosphate
-
-NICHT
-ZUTREFFEND
-
-Inositol
-
-NICHT
-ZUTREFFEND
-
-Iod und anorganische
-Iodverbindungen einschliesslich Natriumund Kalium-Iodide
-Natrium- und KaliumIodate Iodophore einschliesslich Polyvinylpyrrolidon-Iod
-Isobutan
-
-NICHT
-ZUTREFFEND
-
-Isoeugenol
-
-Isoeugenol
-
-Isofluran
-
-NICHT
-ZUTREFFEND
-
-119
-
-NICHT
-ZUTREFFEND
+Rückstandshöchstgehalt
 
 Zielgewebe
 
@@ -14467,57 +14708,25 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
+Isoeugenol
 
-NICHT
-ZUTREFFEND
+Isoeugenol
 
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 Fisch
+
 6000 µg/kg
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Equiden
-
-Rückstandshöchstgehalt
 
 Muskel und Haut in KEIN EINTRAG
 natürlichen Verhältnissen
+
+Isofluran
+
+NICHT
+ZUTREFFEND
 NICHT
 ZUTREFFEND
 
-Keine MRL erforderlich. Nur zur
-Verwendung als Anästhetikum.
+Equiden
 
 Mittel die auf das
 Nervensystem wirken/Mittel die auf das
@@ -14525,20 +14734,13 @@ Zentralnervensystem
 wirken
 KEIN EINTRAG
 
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
 Isoleucin
 
-NICHT
-ZUTREFFEND
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Equiden
 
 Isopropanol
 
@@ -14552,61 +14754,41 @@ ZUTREFFEND
 
 Isoxsuprin
 
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Equiden
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
 NICHT
 ZUTREFFEND
 
 Rinder
 
+Ivermectin
+
+22,23-Dihydroavermectin B1a
+
+Alle zur Lebensmittelerzeugung
+genutzten
+Säugetierarten
+
+121
+
+NICHT
+ZUTREFFEND
 NICHT
 ZUTREFFEND
 
-Ivermectin
+Keine MRL erforderlich. Nur zur
+Verwendung als Anästhetikum.
+Keine MRL erforderlich.
 
-22,23-Dihydroavermectin B1a
+KEIN EINTRAG
 
-30 µg/kg
+NICHT
+ZUTREFFEND
 
-Muskel
+Keine MRL erforderlich.
 
-Ivermectin
+KEIN EINTRAG
 
-22,23-Dihydroavermectin B1a
-
-Alle zur Lebensmittelerzeugung
-genutzten
-Säugetierarten
-Alle zur Lebensmittelerzeugung
-genutzten
-Säugetierarten
+NICHT
+ZUTREFFEND
 
 Keine MRL erforderlich. Nur für KEIN EINTRAG
 therapeutische Zwecke gemäss der
@@ -14617,9 +14799,29 @@ Richtlinie 96/22/EG des Rates.
 Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndoVerzehr bestimmt ist.
 und Ektoparasiten
 
-100 µg/kg
+NICHT
+ZUTREFFEND
+30 µg/kg
 
-Fett
+Muskel
+
+817.022.13
+
+Lebensmittel und Gebrauchsgegenstände
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
 
 Ivermectin
 
@@ -14631,34 +14833,13 @@ Säugetierarten
 
 100 µg/kg
 
-Leber
-
-120
-
-Rückstandshöchstgehalt
-
-Für Schweine betrifft der FettMRL «Haut und Fett in natürlichen Verhältnissen».
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
+Fett
 
 Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 
-Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
+Ivermectin
 
-817.022.13
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
+22,23-Dihydroavermectin B1a
 
 Ivermectin
 
@@ -14679,11 +14860,10 @@ Kalium-DL-Aspartat
 NICHT
 ZUTREFFEND
 
-Kaliumglucuronat
-
-NICHT
-ZUTREFFEND
-
+Alle zur Le100 µg/kg
+bensmittelerzeugung
+genutzten
+Säugetierarten
 30 µg/kg
 Alle zur Lebensmittelerzeugung
 genutzten
@@ -14694,29 +14874,20 @@ Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 
-Kaliumglycero-phosphat NICHT
-ZUTREFFEND
-Kaliumnitrat
+Für Schweine betrifft der FettMRL «Haut und Fett in natürlichen Verhältnissen».
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
 
-121
+122
 
-NICHT
-ZUTREFFEND
+Leber
 
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
+Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 
 Nieren
 
@@ -14745,36 +14916,28 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
 817.022.13
 
-Lebensmittel und Gebrauchsgegenstände
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
 
 Pharmakologisch wirksamer Stoff
 
 Markerrückstand
 
 Tierart
+
+Kaliumglucuronat
+
+NICHT
+ZUTREFFEND
+
+Kaliumglycero-phosphat NICHT
+ZUTREFFEND
+Kaliumnitrat
+
+NICHT
+ZUTREFFEND
 
 Kaliumselenat
 
@@ -14789,19 +14952,7 @@ Kanamycin
 
 Kanamycin A
 
-Kanamycin
-
-Kanamycin A
-
-Kanamycin
-
-Kanamycin A
-
-Kanamycin
-
-Kanamycin A
-
-122
+123
 
 Rückstandshöchstgehalt
 
@@ -14811,6 +14962,12 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Le100 µg/kg
@@ -14825,29 +14982,38 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
 Muskel
 
 Alle zur Le100 µg/kg
 bensmittelerzeugung
 genutzten Arten
 ausser Fisch
-Alle zur Le600 µg/kg
-bensmittelerzeugung
-genutzten Arten
-ausser Fisch
-Alle zur Le2500 µg/kg
-bensmittelerzeugung
-genutzten Arten
-ausser Fisch
-Alle zur Le150 µg/kg
-bensmittelerzeugung
-genutzten Arten
-ausser Fisch
 
 Fett
 
-Für Schweine und Geflügel betrifft Mittel gegen Infektionen/Antibiotika
-der Fett-MRL «Haut und Fett in
+Für Schweine und Geflügel betrifft Mittel gegen Infektioder Fett-MRL «Haut und Fett in
+nen/Antibiotika
 natürlichen Verhältnissen».
 Nicht zur Anwendung bei Tieren,
 deren Eier für den menschlichen
@@ -14856,40 +15022,27 @@ Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Eier für den menschl
 nen/Antibiotika
 Verzehr bestimmt sind.
 
-Leber
-
-Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
-
-Mittel gegen Infektionen/Antibiotika
-
-Nieren
-
-Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
-
-Mittel gegen Infektionen/Antibiotika
-
-Milch
-
-Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
-
-Mittel gegen Infektionen/Antibiotika
-
 817.022.13
 
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
 Markerrückstand
 
 Tierart
+
+Kanamycin
+
+Kanamycin A
+
+Kanamycin
+
+Kanamycin A
+
+Kanamycin
+
+Kanamycin A
 
 Kardamom-Extrakt
 
@@ -14911,9 +15064,19 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
-NICHT
-ZUTREFFEND
 
+Alle zur Le600 µg/kg
+bensmittelerzeugung
+genutzten Arten
+ausser Fisch
+Alle zur Le2500 µg/kg
+bensmittelerzeugung
+genutzten Arten
+ausser Fisch
+Alle zur Le150 µg/kg
+bensmittelerzeugung
+genutzten Arten
+ausser Fisch
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
@@ -14923,7 +15086,99 @@ Equiden
 Ketoprofen
 Ketoprofen
 Ketoprofen
+
+124
+
+Equiden
+Rinder
+Schweine
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+Leber
+
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
+
+Mittel gegen Infektionen/Antibiotika
+
+Nieren
+
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
+
+Mittel gegen Infektionen/Antibiotika
+
+Milch
+
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
+
+Mittel gegen Infektionen/Antibiotika
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
 Kobaltcarbonat
+
+NICHT
+ZUTREFFEND
 
 Kobaltdichlorid
 
@@ -14935,17 +15190,42 @@ Kobaltgluconat
 NICHT
 ZUTREFFEND
 
-123
+Kolbaltoxid
 
-Equiden
-Rinder
-Schweine
+NICHT
+ZUTREFFEND
+
+Kobaltsulfat
+
+NICHT
+ZUTREFFEND
+
+Kobalttrioxid
+
+NICHT
+ZUTREFFEND
+
+Kupfer(II)-oxid
+
+NICHT
+ZUTREFFEND
+
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+125
 
 Rückstandshöchstgehalt
 
@@ -14971,12 +15251,11 @@ KEIN EINTRAG
 
 NICHT
 ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
 NICHT
 ZUTREFFEND
 
@@ -14984,17 +15263,8 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
+NICHT
+ZUTREFFEND
 
 Keine MRL erforderlich.
 
@@ -15024,26 +15294,6 @@ Markerrückstand
 
 Tierart
 
-Kolbaltoxid
-
-NICHT
-ZUTREFFEND
-
-Kobaltsulfat
-
-NICHT
-ZUTREFFEND
-
-Kobalttrioxid
-
-NICHT
-ZUTREFFEND
-
-Kupfer(II)-oxid
-
-NICHT
-ZUTREFFEND
-
 Kupfercarbonat
 
 NICHT
@@ -15059,6 +15309,26 @@ Kupfergluconat
 NICHT
 ZUTREFFEND
 
+Kupferheptonat
+
+NICHT
+ZUTREFFEND
+
+Kupfermethionat
+
+NICHT
+ZUTREFFEND
+
+Kupferoxid
+
+NICHT
+ZUTREFFEND
+
+Kupfersulfat
+
+NICHT
+ZUTREFFEND
+
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
@@ -15074,7 +15344,7 @@ genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
-124
+126
 
 Rückstandshöchstgehalt
 
@@ -15083,34 +15353,6 @@ Zielgewebe
 Sonstige Vorschriften
 
 Therapeutische Einstufung
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
 
 NICHT
 ZUTREFFEND
@@ -15134,6 +15376,34 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
 817.022.13
 
 Rückstände pharmakologisch wirksamer Stoffe und
@@ -15144,26 +15414,6 @@ Pharmakologisch wirksamer Stoff
 Markerrückstand
 
 Tierart
-
-Kupferheptonat
-
-NICHT
-ZUTREFFEND
-
-Kupfermethionat
-
-NICHT
-ZUTREFFEND
-
-Kupferoxid
-
-NICHT
-ZUTREFFEND
-
-Kupfersulfat
-
-NICHT
-ZUTREFFEND
 
 Lachnanthes tinctoria
 
@@ -15177,67 +15427,25 @@ ZUTREFFEND
 
 Lasalocid
 
-Lasalocid A
-
-125
-
-Rückstandshöchstgehalt
-
 Zielgewebe
 
 Sonstige Vorschriften
 
-Therapeutische Einstufung
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
 NICHT
 ZUTREFFEND
 
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
 NICHT
 ZUTREFFEND
 
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
+Lasalocid A
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Geflügel
 60 µg/kg
-
-NICHT
-ZUTREFFEND
 
 Keine MRL erforderlich.
 KEIN EINTRAG
@@ -15250,26 +15458,6 @@ Keine MRL erforderlich.
 KEIN EINTRAG
 
 Muskel
-
-KEIN EINTRAG
-
-Mittel gegen Infektionen/Antibiotika
-
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
 
 Lasalocid
 
@@ -15301,12 +15489,6 @@ Geflügel
 
 Leber
 
-Der MRL betrifft «Haut und Fett
-in natürlichen Verhältnissen».
-Der MRL betrifft «Haut und Fett
-in natürlichen Verhältnissen».
-KEIN EINTRAG
-
 Lasalocid
 
 Lasalocid A
@@ -15347,6 +15529,48 @@ Rinder
 
 Fett
 
+127
+
+Rückstandshöchstgehalt
+
+KEIN EINTRAG
+
+Therapeutische Einstufung
+
+Mittel gegen Infektionen/Antibiotika
+Der MRL betrifft «Haut und Fett Mittel gegen Infektioin natürlichen Verhältnissen».
+nen/Antibiotika
+Der MRL betrifft «Haut und Fett Mittel gegen Infektioin natürlichen Verhältnissen».
+nen/Antibiotika
+KEIN EINTRAG
+Mittel gegen Infektionen/Antibiotika
+KEIN EINTRAG
+Mittel gegen Infektionen/Antibiotika
+KEIN EINTRAG
+Mittel gegen Infektionen/Antibiotika
+Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
+Verzehr bestimmt ist.
+
+817.022.13
+
+Lebensmittel und Gebrauchsgegenstände
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
 Lasalocid
 
 Lasalocid A
@@ -15356,6 +15580,8 @@ Rinder
 100 µg/kg
 
 Leber
+
+Mittel gegen Infektionen/Antibiotika
 
 Lasalocid
 
@@ -15372,6 +15598,11 @@ Lauri folii aetheroleum
 NICHT
 ZUTREFFEND
 
+NICHT
+ZUTREFFEND
+
+KEIN EINTRAG
+
 Lauri fructus
 
 NICHT
@@ -15381,88 +15612,25 @@ Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
-
-126
-
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-
-Therapeutische Einstufung
-
-Mittel gegen Infektionen/Antibiotika
-Mittel gegen Infektionen/Antibiotika
-Mittel gegen Infektionen/Antibiotika
-KEIN EINTRAG
-Mittel gegen Infektionen/Antibiotika
-KEIN EINTRAG
-Mittel gegen Infektionen/Antibiotika
-Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Milch für den menschlichen nen/Antibiotika
-Verzehr bestimmt ist.
-Keine MRL erforderlich.
-KEIN EINTRAG
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-817.022.13
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Lavandulae aetheroleum NICHT
-ZUTREFFEND
-LebensmittelNICHT
-Zusatzstoffe (Stoffe mit ZUTREFFEND
-einer gültigen ENummer, die als Zusatzstoffe in Lebensmitteln
-zugelassen sind)
-NICHT
-ZUTREFFEND
-Lecirelin
-NICHT
-ZUTREFFEND
-NICHT
-Lecirelin
-ZUTREFFEND
-Lectin aus Gartenbohnen NICHT
-ZUTREFFEND
-Phaseolus vulgaris
-Lespedeza capitata
-NICHT
-ZUTREFFEND
-Lecirelin
-
-Leucin
-
-127
-
-NICHT
-ZUTREFFEND
-
-Tierart
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Keine MRL erforderlich.
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
 
 NICHT
 ZUTREFFEND
@@ -15481,15 +15649,9 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
 
-Keine MRL erforderlich.
 KEIN EINTRAG
+Keine MRL erforderlich.
 Nur Stoffe, die als Zusatzstoffe in
 Lebensmitteln zugelassen sind, mit
 Ausnahme der in Anhang III Teil
@@ -15499,22 +15661,69 @@ Rates aufgelisteten Konservierungsmittel.
 Keine MRL erforderlich.
 KEIN EINTRAG
 
-Kaninchen
-Rinder
-Schweine
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
+Lavandulae aetheroleum NICHT
+ZUTREFFEND
+NICHT
+LebensmittelZusatzstoffe (Stoffe mit ZUTREFFEND
+einer gültigen ENummer, die als Zusatzstoffe in Lebensmitteln
+zugelassen sind)
+Lecirelin
+Lecirelin
 
-Rückstandshöchstgehalt
+128
 
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Kaninchen
 
 Keine MRL erforderlich.
 
+Mittel gegen Infektionen/Antibiotika
+
 KEIN EINTRAG
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Lecirelin
+
+NICHT
+ZUTREFFEND
+Lectin aus Gartenbohnen NICHT
+Phaseolus vulgaris
+ZUTREFFEND
+Lespedeza capitata
+NICHT
+ZUTREFFEND
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Rinder
+Schweine
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
 
 Keine MRL erforderlich.
 
@@ -15527,9 +15736,97 @@ Keine MRL erforderlich.
 KEIN EINTRAG
 KEIN EINTRAG
 
+NICHT
+ZUTREFFEND
+
 Keine MRL erforderlich.
 
 KEIN EINTRAG
+
+Muskel
+
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
+Der MRL betrifft «Haut und Fett
+in natürlichen Verhältnissen».
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+Leucin
+
+NICHT
+ZUTREFFEND
+
+Levamisol
+
+Levamisol
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Geflügel
+10 µg/kg
+
+Levamisol
+
+Levamisol
+
+Geflügel
+
+10 µg/kg
+
+Fett
+
+Levamisol
+
+Levamisol
+
+Geflügel
+
+100 µg/kg
+
+Leber
+
+Levamisol
+
+Levamisol
+
+Geflügel
+
+10 µg/kg
+
+Nieren
+
+Levamisol
+
+Levamisol
+
+Rinder
+
+10 µg/kg
+
+Muskel
+
+129
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 817.022.13
 
@@ -15553,59 +15850,6 @@ Levamisol
 
 Levamisol
 
-Geflügel
-
-10 µg/kg
-
-Muskel
-
-Levamisol
-
-Levamisol
-
-Geflügel
-
-10 µg/kg
-
-Fett
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Levamisol
-
-Levamisol
-
-Geflügel
-
-100 µg/kg
-
-Leber
-
-Levamisol
-
-Levamisol
-
-Geflügel
-
-10 µg/kg
-
-Nieren
-
-Levamisol
-
-Levamisol
-
-Rinder
-
-10 µg/kg
-
-Muskel
-
-Levamisol
-
-Levamisol
-
 Rinder
 
 10 µg/kg
@@ -15642,37 +15886,93 @@ Schafe
 
 Muskel
 
+Levamisol
+
+Levamisol
+
+Schafe
+
+10 µg/kg
+
+Fett
+
+Levamisol
+
+Levamisol
+
+Schafe
+
+100 µg/kg
+
+Leber
+
+Levamisol
+
+Levamisol
+
+Schafe
+
+10 µg/kg
+
+Nieren
+
+Levamisol
+
+Levamisol
+
+Schweine
+
+10 µg/kg
+
+Muskel
+
 Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+KEIN EINTRAG
+
+Levamisol
+
+Levamisol
+
+Schweine
+
+10 µg/kg
+
+Fett
+
 Der MRL betrifft «Haut und Fett
 in natürlichen Verhältnissen».
-Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
-Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
-Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
 
-128
+Levamisol
+
+Levamisol
+
+Schweine
+
+100 µg/kg
+
+Leber
+
+KEIN EINTRAG
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
@@ -15681,6 +15981,11 @@ Mittel gegen Parasiten/Mittel gegen Endoparasiten
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+130
 
 817.022.13
 
@@ -15700,82 +16005,6 @@ Zielgewebe
 Sonstige Vorschriften
 
 Therapeutische Einstufung
-
-Levamisol
-
-Levamisol
-
-Schafe
-
-10 µg/kg
-
-Fett
-
-Levamisol
-
-Levamisol
-
-Schafe
-
-100 µg/kg
-
-Leber
-
-Levamisol
-
-Levamisol
-
-Schafe
-
-10 µg/kg
-
-Nieren
-
-Levamisol
-
-Levamisol
-
-Schweine
-
-10 µg/kg
-
-Muskel
-
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-Nicht zur Anwendung bei Tieren,
-deren Milch für den menschlichen
-Verzehr bestimmt ist.
-KEIN EINTRAG
-
-Levamisol
-
-Levamisol
-
-Schweine
-
-10 µg/kg
-
-Fett
-
-Der MRL betrifft «Haut und Fett
-in natürlichen Verhältnissen».
-
-Levamisol
-
-Levamisol
-
-Schweine
-
-100 µg/kg
-
-Leber
-
-KEIN EINTRAG
 
 Levamisol
 
@@ -15804,93 +16033,12 @@ NICHT
 ZUTREFFEND
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
 KEIN EINTRAG
 
 Keine MRL erforderlich.
 Nur zur intravenösen Anwendung.
 Keine MRL erforderlich.
 KEIN EINTRAG
-
-Levothyroxin
-
-129
-
-Alle zur Lebensmittelerzeugung
-genutzten
-Säugetierarten
-
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Lidocain
-
-Equiden
-
-Lincomycin
-
-NICHT
-ZUTREFFEND
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-Lincomycin
-
-130
-
-Rückstandshöchstgehalt
-
-100 µg/kg
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-50 µg/kg
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-500 µg/kg
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-1500 µg/kg
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-150 µg/kg
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-50 µg/kg
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-
-Zielgewebe
-
-Sonstige Vorschriften
 
 NICHT
 ZUTREFFEND
@@ -15910,9 +16058,47 @@ natürlichen Verhältnissen».
 Der MRL gilt nicht für Fisch.
 Mittel gegen Infektionen/Antibiotika
 
-Leber
+Levothyroxin
 
-Therapeutische Einstufung
+Lidocain
+Lincomycin
+
+NICHT
+ZUTREFFEND
+Lincomycin
+
+Lincomycin
+
+Lincomycin
+
+Lincomycin
+
+Lincomycin
+
+Lincomycin
+
+Lincomycin
+
+131
+
+Alle zur Lebensmittelerzeugung
+genutzten
+Säugetierarten
+Equiden
+100 µg/kg
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+50 µg/kg
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+500 µg/kg
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+1500 µg/kg
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+Leber
 
 Nieren
 
@@ -15920,26 +16106,31 @@ Der MRL gilt nicht für Fisch.
 
 Mittel gegen Infektionen/Antibiotika
 
-Milch
-
-KEIN EINTRAG
-
-Mittel gegen Infektionen/Antibiotika
-
-Eier
-
-KEIN EINTRAG
-
-Mittel gegen Infektionen/Antibiotika
-
 817.022.13
 
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
 Markerrückstand
+
+Tierart
+
+Lincomycin
+
+Lincomycin
+
+Lincomycin
+
+Lincomycin
+
+150 µg/kg
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+50 µg/kg
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Rinder
 
 Lineare Alkylbenzolsul- NICHT
 fon-säuren mit Alkylket- ZUTREFFEND
@@ -15958,19 +16149,8 @@ weniger als 2,5 %
 Lini oleum
 NICHT
 ZUTREFFEND
-Lobaria pulmonaria
 
-NICHT
-ZUTREFFEND
-
-Lobelin
-
-NICHT
-ZUTREFFEND
-
-131
-
-Tierart
+132
 
 Rückstandshöchstgehalt
 
@@ -15980,7 +16160,17 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
-Rinder
+Milch
+
+KEIN EINTRAG
+
+Mittel gegen Infektionen/Antibiotika
+
+Eier
+
+KEIN EINTRAG
+
+Mittel gegen Infektionen/Antibiotika
 
 NICHT
 ZUTREFFEND
@@ -16002,8 +16192,6 @@ KEIN EINTRAG
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 
 NICHT
 ZUTREFFEND
@@ -16012,11 +16200,63 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Lobaria pulmonaria
+
+NICHT
+ZUTREFFEND
+
+Lobelin
+
+NICHT
+ZUTREFFEND
+
+Lufenuron
+
+Lufenuron (RSIsomere)
+
+Luprostiol
+
+NICHT
+ZUTREFFEND
+
+Luteinisierungshormon NICHT
+(natürliches LH aller
+ZUTREFFEND
+Arten sowie synthetische
+Analoga)
+NICHT
+L-Weinsäure und ihre
+mono- und dibasischen ZUTREFFEND
+Natrium-Kalium- und
+Calciumsalze
+
+133
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
 NICHT
 ZUTREFFEND
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+Fisch
+1350 µg/kg
 
 NICHT
 ZUTREFFEND
@@ -16031,38 +16271,6 @@ entsprechen.
 Keine MRL erforderlich.
 KEIN EINTRAG
 
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Lufenuron
-
-Lufenuron (RSIsomere)
-
-Fisch
-
-1350 µg/kg
-
-Muskel und Haut in KEIN EINTRAG
-natürlichen Verhältnissen
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Luprostiol
-
-NICHT
-ZUTREFFEND
-
 Alle zur Lebensmittelerzeugung
 genutzten
 Säugetierarten
@@ -16070,12 +16278,15 @@ Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
+
+Rückstandshöchstgehalt
+
+Therapeutische Einstufung
+
+Muskel und Haut in KEIN EINTRAG
+natürlichen Verhältnissen
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 NICHT
 ZUTREFFEND
@@ -16099,40 +16310,21 @@ Zur Verwendung als Hilfsstoff.
 
 KEIN EINTRAG
 
-NICHT
-ZUTREFFEND
+817.022.13
 
-Keine MRL erforderlich.
+Lebensmittel und Gebrauchsgegenstände
 
-KEIN EINTRAG
+Pharmakologisch wirksamer Stoff
 
-NICHT
-ZUTREFFEND
+Markerrückstand
 
-Keine MRL erforderlich.
+Tierart
 
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Luteinisierungshormon NICHT
-ZUTREFFEND
-(natürliches LH aller
-Arten sowie synthetische
-Analoga)
-L-Weinsäure und ihre
-NICHT
-mono- und dibasischen ZUTREFFEND
-Natrium-Kalium- und
-Calciumsalze
-NICHT
 Lysin
+
+NICHT
 ZUTREFFEND
+
 Magnesium
 
 NICHT
@@ -16143,24 +16335,24 @@ Magnesiumacetat
 NICHT
 ZUTREFFEND
 
-132
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-817.022.13
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 
 Magnesium-Aluminium- NICHT
-Silikat
 ZUTREFFEND
+Silikat
 Magnesiumaspartat
 
 NICHT
@@ -16175,157 +16367,6 @@ Magnesiumchlorid
 
 NICHT
 ZUTREFFEND
-
-Magnesiumcitrat
-
-NICHT
-ZUTREFFEND
-
-Magnesiumgluconat
-
-NICHT
-ZUTREFFEND
-
-Magnesiumglutamat
-
-NICHT
-ZUTREFFEND
-
-133
-
-Tierart
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Magnesiumglycerophosphat
-
-NICHT
-ZUTREFFEND
-
-Magnesiumhydroxid
-
-NICHT
-ZUTREFFEND
-
-Magnesiumhypophosphit
-
-NICHT
-ZUTREFFEND
-
-Magnesiumorotat
-
-NICHT
-ZUTREFFEND
-
-Magnesiumoxid
-
-NICHT
-ZUTREFFEND
-
-Magnesiumphosphat
-
-NICHT
-ZUTREFFEND
-
-Magnesiumstearat
-
-NICHT
-ZUTREFFEND
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 
 134
 
@@ -16397,37 +16438,37 @@ Markerrückstand
 
 Tierart
 
-Magnesiumsulfat
+Magnesiumcitrat
 
 NICHT
 ZUTREFFEND
 
-Magnesiumtrisilicat
+Magnesiumgluconat
 
 NICHT
 ZUTREFFEND
 
-Majoranae herba
+Magnesiumglutamat
 
 NICHT
 ZUTREFFEND
 
-Mangan(III)-oxid
+Magnesiumglycerophosphat
 
 NICHT
 ZUTREFFEND
 
-Mangancarbonat
+Magnesiumhydroxid
 
 NICHT
 ZUTREFFEND
 
-Manganchlorid
+Magnesiumhypophosphit
 
 NICHT
 ZUTREFFEND
 
-Mangangluconat
+Magnesiumorotat
 
 NICHT
 ZUTREFFEND
@@ -16482,6 +16523,229 @@ NICHT
 ZUTREFFEND
 
 Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+817.022.13
+
+Lebensmittel und Gebrauchsgegenstände
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Magnesiumoxid
+
+NICHT
+ZUTREFFEND
+
+Magnesiumphosphat
+
+NICHT
+ZUTREFFEND
+
+Magnesiumstearat
+
+NICHT
+ZUTREFFEND
+
+Magnesiumsulfat
+
+NICHT
+ZUTREFFEND
+
+Magnesiumtrisilicat
+
+NICHT
+ZUTREFFEND
+
+Majoranae herba
+
+NICHT
+ZUTREFFEND
+
+Mangan(III)-oxid
+
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+136
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+Nur zur oralen Anwendung.
+
+KEIN EINTRAG
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Mangancarbonat
+
+NICHT
+ZUTREFFEND
+
+Manganchlorid
+
+NICHT
+ZUTREFFEND
+
+Mangangluconat
+
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+Manganglycero-phosphat NICHT
+ZUTREFFEND
+Manganoxid
+
+NICHT
+ZUTREFFEND
+
+Manganpidolat
+
+NICHT
+ZUTREFFEND
+
+Manganribonucleat
+
+NICHT
+ZUTREFFEND
+
+137
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
 Nur zur oralen Anwendung.
 
 KEIN EINTRAG
@@ -16490,6 +16754,23 @@ NICHT
 ZUTREFFEND
 
 Keine MRL erforderlich.
+Nur zur oralen Anwendung.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+Nur zur oralen Anwendung.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+Nur zur oralen Anwendung.
 
 KEIN EINTRAG
 
@@ -16517,12 +16798,19 @@ Pharmakologisch wirksamer Stoff
 
 Markerrückstand
 
-Manganglycero-phosphat NICHT
-ZUTREFFEND
-
 Tierart
 
-Rückstandshöchstgehalt
+Mangansulfat
+
+NICHT
+ZUTREFFEND
+
+Mannitol
+
+NICHT
+ZUTREFFEND
+
+Marbofloxacin
 
 Zielgewebe
 
@@ -16542,92 +16830,21 @@ NICHT
 ZUTREFFEND
 
 Keine MRL erforderlich.
-Nur zur oralen Anwendung.
 
 KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Nur zur oralen Anwendung.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Nur zur oralen Anwendung.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Nur zur oralen Anwendung.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Muskel
-
-KEIN EINTRAG
-
-Mittel gegen Infektionen/Antibiotika
-Mittel gegen Infektionen/Antibiotika
-Mittel gegen Infektionen/Antibiotika
-
-Manganoxid
-
-NICHT
-ZUTREFFEND
-
-Manganpidolat
-
-NICHT
-ZUTREFFEND
-
-Manganribonucleat
-
-NICHT
-ZUTREFFEND
-
-Mangansulfat
-
-NICHT
-ZUTREFFEND
-
-Mannitol
-
-NICHT
-ZUTREFFEND
 
 Marbofloxacin
 
-Marbofloxacin
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Rinder
 150 µg/kg
+
+Muskel
+
+KEIN EINTRAG
 
 Marbofloxacin
 
@@ -16652,27 +16869,6 @@ Rinder
 Leber
 
 KEIN EINTRAG
-
-136
-
-817.022.13
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
 
 Marbofloxacin
 
@@ -16752,21 +16948,17 @@ Zubereitungen daraus
 NICHT
 ZUTREFFEND
 
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
 NICHT
 ZUTREFFEND
 
 Keine MRL erforderlich.
 
-Matricariae flos
-
-NICHT
-ZUTREFFEND
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
@@ -16774,64 +16966,10 @@ Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
 KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-137
-
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Mebendazol
-
-Summe von MeEquiden
-bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
-phenylmethanon,
-ausgedrückt als
-Mebendazoläquivalente
-Summe von MeEquiden
-bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
-phenylmethanon,
-ausgedrückt als
-Mebendazoläquivalente
-
-Mebendazol
 
 138
 
-Tierart
-
 Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-60 µg/kg
-
-Muskel
-
-Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
-arasiten
-
-60 µg/kg
-
-Fett
-
-Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
-arasiten
 
 817.022.13
 
@@ -16842,9 +16980,20 @@ Pharmakologisch wirksamer Stoff
 
 Markerrückstand
 
+Tierart
+
+Matricariae flos
+
+NICHT
+ZUTREFFEND
+
 Mebendazol
 
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 Equiden
+60 µg/kg
+
 Summe von Mebendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
 phenylmethanon,
 ausgedrückt als
@@ -16859,6 +17008,58 @@ Mebendazol
 
 139
 
+Rückstandshöchstgehalt
+
+60 µg/kg
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Muskel
+
+Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
+arasiten
+
+Fett
+
+Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
+arasiten
+
+817.022.13
+
+Lebensmittel und Gebrauchsgegenstände
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Mebendazol
+
+Summe von MeEquiden
+bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
+phenylmethanon,
+ausgedrückt als
+Mebendazoläquivalente
+Summe von MeEquiden
+bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
+phenylmethanon,
+ausgedrückt als
+Mebendazoläquivalente
+
+Mebendazol
+
+140
+
 Tierart
 
 Rückstandshöchstgehalt
@@ -16882,55 +17083,6 @@ Nieren
 
 Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
 arasiten
-
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Mebendazol
-
-Summe von MeSchafe
-bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
-phenylmethanon,
-ausgedrückt als
-Mebendazoläquivalente
-Summe von MeSchafe
-bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
-phenylmethanon,
-ausgedrückt als
-Mebendazoläquivalente
-
-60 µg/kg
-
-Muskel
-
-Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
-arasiten
-
-60 µg/kg
-
-Fett
-
-Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
-arasiten
-
-Mebendazol
-
-140
-
-Therapeutische Einstufung
 
 817.022.13
 
@@ -16962,16 +17114,16 @@ phenylmethanon,
 ausgedrückt als
 Mebendazoläquivalente
 
-400 µg/kg
+60 µg/kg
 
-Leber
+Muskel
 
 Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
 arasiten
 
 60 µg/kg
 
-Nieren
+Fett
 
 Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
 arasiten
@@ -17000,13 +17152,63 @@ Sonstige Vorschriften
 
 Mebendazol
 
-Summe von MeZiegen
+Summe von MeSchafe
 bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
 phenylmethanon,
 ausgedrückt als
 Mebendazoläquivalente
-Summe von MeZiegen
+Summe von MeSchafe
 bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
+phenylmethanon,
+ausgedrückt als
+Mebendazoläquivalente
+
+400 µg/kg
+
+Leber
+
+Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
+arasiten
+
+60 µg/kg
+
+Nieren
+
+Nicht zur Anwendung bei Tieren, Mittel gegen Parasideren Milch für den menschlichen ten/Mittel gegen EndopVerzehr bestimmt ist.
+arasiten
+
+Mebendazol
+
+142
+
+Therapeutische Einstufung
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Mebendazol
+
+Ziegen
+Summe von Mebendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
+phenylmethanon,
+ausgedrückt als
+Mebendazoläquivalente
+Ziegen
+Summe von Mebendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
 phenylmethanon,
 ausgedrückt als
 Mebendazoläquivalente
@@ -17027,14 +17229,13 @@ arasiten
 
 Mebendazol
 
-142
+143
 
 Therapeutische Einstufung
 
 817.022.13
 
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
@@ -17042,15 +17243,15 @@ Markerrückstand
 
 Mebendazol
 
-Ziegen
+Summe von MeZiegen
 400 µg/kg
-Summe von Mebendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
+bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
 phenylmethanon,
 ausgedrückt als
 Mebendazoläquivalente
-Ziegen
+Summe von MeZiegen
 60 µg/kg
-Summe von Mebendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
+bendazol, Methyl (5(1-hydroxy, 1phenyl)methyl-1Hbenzimidazol-2yl)carbamat und (2amino-1Hbenzimidazol-5-yl)
 phenylmethanon,
 ausgedrückt als
 Mebendazoläquivalente
@@ -17067,7 +17268,7 @@ Mebendazol
 Mecillinam
 Medicago sativa extractum
 
-143
+144
 
 Tierart
 
@@ -17094,16 +17295,17 @@ ZUTREFFEND
 NICHT
 ZUTREFFEND
 
-Keine MRL erforderlich.
 KEIN EINTRAG
+Keine MRL erforderlich.
 Nur zur intrauterinen Anwendung.
-KEIN EINTRAG
 Keine MRL erforderlich.
+KEIN EINTRAG
 Nur zur topischen Anwendung.
 
 817.022.13
 
-Lebensmittel und Gebrauchsgegenstände
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
 
 Pharmakologisch wirksamer Stoff
 
@@ -17204,21 +17406,9 @@ Nieren
 
 KEIN EINTRAG
 
-Meloxicam
-
-Meloxicam
-
-Kaninchen
-
-20 µg/kg
-
-Muskel
-
-KEIN EINTRAG
-
 Melissae aetheroleum
 
-144
+145
 
 Therapeutische Einstufung
 
@@ -17245,144 +17435,6 @@ Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
 Mittel
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-
-817.022.13
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-Meloxicam
-
-Meloxicam
-
-Kaninchen
-
-65 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Meloxicam
-
-Meloxicam
-
-Kaninchen
-
-65 µg/kg
-
-Nieren
-
-KEIN EINTRAG
-
-Meloxicam
-
-Meloxicam
-
-Rinder
-
-20 µg/kg
-
-Muskel
-
-KEIN EINTRAG
-
-Meloxicam
-
-Meloxicam
-
-Rinder
-
-65 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Meloxicam
-
-Meloxicam
-
-Rinder
-
-65 µg/kg
-
-Nieren
-
-KEIN EINTRAG
-
-Meloxicam
-
-Meloxicam
-
-Rinder
-
-15 µg/kg
-
-Milch
-
-KEIN EINTRAG
-
-Meloxicam
-
-Meloxicam
-
-Schweine
-
-20 µg/kg
-
-Muskel
-
-KEIN EINTRAG
-
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-
-145
 
 817.022.13
 
@@ -17406,6 +17458,152 @@ Meloxicam
 
 Meloxicam
 
+Kaninchen
+
+20 µg/kg
+
+Muskel
+
+KEIN EINTRAG
+
+Meloxicam
+
+Meloxicam
+
+Kaninchen
+
+65 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Meloxicam
+
+Meloxicam
+
+Kaninchen
+
+65 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Meloxicam
+
+Meloxicam
+
+Rinder
+
+20 µg/kg
+
+Muskel
+
+KEIN EINTRAG
+
+Meloxicam
+
+Meloxicam
+
+Rinder
+
+65 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Meloxicam
+
+Meloxicam
+
+Rinder
+
+65 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Meloxicam
+
+Meloxicam
+
+Rinder
+
+15 µg/kg
+
+Milch
+
+KEIN EINTRAG
+
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
+
+146
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+Meloxicam
+
+Meloxicam
+
+Schweine
+
+20 µg/kg
+
+Muskel
+
+KEIN EINTRAG
+
+Meloxicam
+
+Meloxicam
+
 Schweine
 
 65 µg/kg
@@ -17474,25 +17672,6 @@ Milch
 
 KEIN EINTRAG
 
-Menadion
-
-NICHT
-ZUTREFFEND
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-Menbuton
-
-NICHT
-ZUTREFFEND
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Equiden
-
 Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
@@ -17517,21 +17696,16 @@ Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
 Mittel
-KEIN EINTRAG
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
 
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-146
+147
 
 817.022.13
 
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
@@ -17539,9 +17713,12 @@ Markerrückstand
 
 Tierart
 
-Menbuton
+Menadion
 
-Rinder
+NICHT
+ZUTREFFEND
+
+Menbuton
 
 Menthae arvensis
 aetheroleum
@@ -17556,6 +17733,12 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Equiden
 
 Menthae piperitae
 aetheroleum
@@ -17573,17 +17756,14 @@ Mepivacain
 NICHT
 ZUTREFFEND
 
-Mercaptaminhydrochlorid
-
-NICHT
-ZUTREFFEND
-
+Menbuton
 Menbuton
 Menbuton
 Menbuton
 
-147
+148
 
+Rinder
 Schafe
 Schweine
 Ziegen
@@ -17595,10 +17775,6 @@ Alle zur Lebensmittelerzeugung
 genutzten Arten
 Equiden
 
-Alle zur Lebensmittelerzeugung
-genutzten
-Säugetierarten
-
 Rückstandshöchstgehalt
 
 Zielgewebe
@@ -17609,6 +17785,13 @@ Therapeutische Einstufung
 
 NICHT
 ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
 NICHT
 ZUTREFFEND
 NICHT
@@ -17617,6 +17800,12 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
 
 Keine MRL erforderlich.
 
@@ -17655,28 +17844,38 @@ KEIN EINTRAG
 NICHT
 ZUTREFFEND
 
-KEIN EINTRAG
 Keine MRL erforderlich.
+KEIN EINTRAG
 Nur zur intraartikulären und
 epiduralen Anwendung als lokales
 Anästhetikum.
-Keine MRL erforderlich.
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
 
 817.022.13
 
-Lebensmittel und Gebrauchsgegenstände
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
 
 Pharmakologisch wirksamer Stoff
 
 Markerrückstand
 
+Tierart
+
+Mercaptaminhydrochlorid
+
+NICHT
+ZUTREFFEND
+
 Metamizol
 
-Rückstandshöchstgehalt
+4Methylaminoantipyrin
+
+Alle zur Lebensmittelerzeugung
+genutzten
+Säugetierarten
+Equiden
+
+Metamizol
 
 Zielgewebe
 
@@ -17684,16 +17883,18 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
-4Equiden
-Methylaminoantipyrin
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
 
 100 µg/kg
 
 Muskel
 
 KEIN EINTRAG
-
-Metamizol
 
 4Equiden
 Methylaminoantipyrin
@@ -17748,21 +17949,6 @@ Fett
 
 KEIN EINTRAG
 
-Metamizol
-
-4Rinder
-Methylaminoantipyrin
-
-100 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
 Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
@@ -17788,14 +17974,13 @@ Mittel/nichtsteroidale
 entzündungshemmende
 Mittel
 
-148
+149
 
-Tierart
+Rückstandshöchstgehalt
 
 817.022.13
 
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
@@ -17810,6 +17995,17 @@ Zielgewebe
 Sonstige Vorschriften
 
 Therapeutische Einstufung
+
+Metamizol
+
+4Rinder
+Methylaminoantipyrin
+
+100 µg/kg
+
+Leber
+
+KEIN EINTRAG
 
 Metamizol
 
@@ -17878,16 +18074,6 @@ Nieren
 
 KEIN EINTRAG
 
-Methionin
-
-NICHT
-ZUTREFFEND
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
 Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
@@ -17912,22 +18098,28 @@ Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
 Mittel
-KEIN EINTRAG
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
 
-149
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
+150
 
 817.022.13
 
-Lebensmittel und Gebrauchsgegenstände
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
 
 Pharmakologisch wirksamer Stoff
 
 Markerrückstand
 
 Tierart
+
+Methionin
+
+NICHT
+ZUTREFFEND
 
 Methylbenzoat
 
@@ -17946,6 +18138,8 @@ Methylprednisolon
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 Equiden
 
 Zielgewebe
@@ -17961,6 +18155,13 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
 Keine MRL erforderlich.
 Nur zur topischen Anwendung.
 Keine MRL erforderlich.
@@ -18060,36 +18261,12 @@ Rinder
 10 µg/kg
 
 Leber
-
-KEIN EINTRAG
-
-Methylprednisolon
-
-Methylprednisolon
-
-Rinder
-
-10 µg/kg
-
-Nieren
-
-KEIN EINTRAG
-
-Methylprednisolon
-
-Methylprednisolon
-
-Rinder
-
-2 µg/kg
-
-Milch
 
 KEIN EINTRAG
 
 Methylnicotinat
 
-150
+151
 
 Rückstandshöchstgehalt
 
@@ -18104,13 +18281,10 @@ Kortikoide/Glukokortikoide
 Kortikoide/Glukokortikoide
 Kortikoide/Glukokortikoide
 Kortikoide/Glukokortikoide
-Kortikoide/Glukokortikoide
-Kortikoide/Glukokortikoide
 
 817.022.13
 
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Pharmakologisch wirksamer Stoff
 
@@ -18118,15 +18292,60 @@ Markerrückstand
 
 Tierart
 
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+Methylprednisolon
+
+Methylprednisolon
+
+Rinder
+
+10 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Methylprednisolon
+
+Methylprednisolon
+
+Rinder
+
+2 µg/kg
+
+Milch
+
+KEIN EINTRAG
+
 Methylsalicylat
 
 NICHT
 ZUTREFFEND
 
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
+
 Milchsäure
 
 NICHT
 ZUTREFFEND
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
 
 Millefolii herba
 
@@ -18143,37 +18362,8 @@ genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
-NICHT
-Mineralische Kohlenwasserstoffe von niedri- ZUTREFFEND
-ger bis hoher Viskosität,
-einschließlich mikrokristalliner Wachse von
-ungefähr C10 bis C60:
-aliphatische, verzweigte
-aliphatische und alizyklische Verbindungen
-Monensin
-Monensin A
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
+Kortikoide/Glukokortikoide
+Kortikoide/Glukokortikoide
 KEIN EINTRAG
 
 NICHT
@@ -18189,6 +18379,21 @@ ZUTREFFEND
 Keine MRL erforderlich. Ausge- KEIN EINTRAG
 nommen aromatische und ungesättigte Verbindungen.
 
+NICHT
+Mineralische Kohlenwasserstoffe von niedri- ZUTREFFEND
+ger bis hoher Viskosität,
+einschließlich mikrokristalliner Wachse von
+ungefähr C10 bis C60:
+aliphatische, verzweigte
+aliphatische und alizyklische Verbindungen
+Monensin
+Monensin A
+Monensin
+
+152
+
+Monensin A
+
 Rinder
 
 2 µg/kg
@@ -18197,10 +18402,6 @@ Muskel
 
 KEIN EINTRAG
 
-Monensin
-
-Monensin A
-
 Rinder
 
 10 µg/kg
@@ -18208,6 +18409,28 @@ Rinder
 Fett
 
 KEIN EINTRAG
+
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
 
 Monensin
 
@@ -18233,31 +18456,6 @@ Nieren
 
 KEIN EINTRAG
 
-151
-
-Mittel gegen Infektionen/Antibiotika
-Mittel gegen Infektionen/Antibiotika
-Mittel gegen Infektionen/Antibiotika
-Mittel gegen Infektionen/Antibiotika
-
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
 Monensin
 
 Monensin A
@@ -18274,12 +18472,64 @@ Monepantel
 
 Monepantelsulfon
 
+Rinder
+
+300 µg/kg
+
+Muskel
+
+Monepantel
+
+Monepantelsulfon
+
+Rinder
+
+7000 µg/kg
+
+Fett
+
+Monepantel
+
+Monepantelsulfon
+
+Rinder
+
+2000 µg/kg
+
+Leber
+
+Monepantel
+
+Monepantelsulfon
+
+Rinder
+
+1000 µg/kg
+
+Nieren
+
+Monepantel
+
+Monepantelsulfon
+
 Schafe
 
 700 µg/kg
 
 Muskel
 
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
+Nicht zur Anwendung bei Tieren,
+deren Milch für den menschlichen
+Verzehr bestimmt ist.
 KEIN EINTRAG
 
 Monepantel
@@ -18305,6 +18555,37 @@ Schafe
 Leber
 
 KEIN EINTRAG
+
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Infektionen/Antibiotika
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+153
+
+817.022.13
+
+Lebensmittel und Gebrauchsgegenstände
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
 
 Monepantel
 
@@ -18377,38 +18658,6 @@ Ziegen
 Nieren
 
 KEIN EINTRAG
-
-Mittel gegen Infektionen/Antibiotika
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-152
-
-817.022.13
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
 
 Monepantel
 
@@ -18437,6 +18686,20 @@ Montanid
 NICHT
 ZUTREFFEND
 
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+KEIN EINTRAG
+
 NICHT
 ZUTREFFEND
 
@@ -18444,25 +18707,42 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
+154
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
 Morantel
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle Wieder100 µg/kg
-käuer
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-KEIN EINTRAG
 
 Summe der Rückstände, die zu Nmethyl-1,3- propandiamin hydrolysiert
 und als MorantelÄquivalente ausgedrückt werden
 können
-Summe der RückAlle Wiederstände, die zu Nkäuer
-methyl-1,3- propandiamin hydrolysiert
+Summe der Rückstände, die zu Nmethyl-1,3- propandiamin hydrolysiert
 und als MorantelÄquivalente ausgedrückt werden
 können
+Summe der Rückstände, die zu Nmethyl-1,3- propandiamin hydrolysiert
+und als MorantelÄquivalente ausgedrückt werden
+können
+
+Alle Wiederkäuer
+
+100 µg/kg
 
 Muskel
 
@@ -18470,7 +18750,21 @@ KEIN EINTRAG
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
+Alle Wiederkäuer
+
+100 µg/kg
+
 Fett
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+Alle Wiederkäuer
+
+800 µg/kg
+
+Leber
 
 KEIN EINTRAG
 
@@ -18478,9 +18772,9 @@ Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 Morantel
 
-153
+Morantel
 
-100 µg/kg
+155
 
 817.022.13
 
@@ -18501,16 +18795,6 @@ Sonstige Vorschriften
 Therapeutische Einstufung
 
 Morantel
-
-Alle Wiederkäuer
-
-800 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 Alle Wiederkäuer
 
@@ -18540,9 +18824,6 @@ können
 Summe der Rückstände, die zu Nmethyl-1,3- propandiamin hydrolysiert
 und als MorantelÄquivalente ausgedrückt werden
 können
-Summe der Rückstände, die zu Nmethyl-1,3- propandiamin hydrolysiert
-und als MorantelÄquivalente ausgedrückt werden
-können
 Moxidectin
 
 Equiden
@@ -18565,14 +18846,51 @@ Fett
 
 KEIN EINTRAG
 
+Moxidectin
+
+Moxidectin
+
+Equiden
+
+100 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Moxidectin
+
+Moxidectin
+
+Equiden
+
+50 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Moxidectin
+
+Moxidectin
+
+Rinder
+
+50 µg/kg
+
+Muskel
+
+KEIN EINTRAG
+
+Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
+Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 
 Morantel
 
-Morantel
-
-154
+156
 
 817.022.13
 
@@ -18597,42 +18915,6 @@ Moxidectin
 
 Moxidectin
 
-Equiden
-
-100 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Moxidectin
-
-Moxidectin
-
-Equiden
-
-50 µg/kg
-
-Nieren
-
-KEIN EINTRAG
-
-Moxidectin
-
-Moxidectin
-
-Rinder
-
-50 µg/kg
-
-Muskel
-
-KEIN EINTRAG
-
-Moxidectin
-
-Moxidectin
-
 Rinder
 
 500 µg/kg
@@ -18701,6 +18983,42 @@ Fett
 
 KEIN EINTRAG
 
+Moxidectin
+
+Moxidectin
+
+Schafe
+
+100 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Moxidectin
+
+Moxidectin
+
+Schafe
+
+50 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Moxidectin
+
+Moxidectin
+
+Schafe
+
+40 µg/kg
+
+Milch
+
+KEIN EINTRAG
+
 Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
@@ -18711,7 +19029,7 @@ Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
 
-155
+157
 
 817.022.13
 
@@ -18723,77 +19041,19 @@ Markerrückstand
 
 Tierart
 
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-Moxidectin
-
-Moxidectin
-
-Schafe
-
-100 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Moxidectin
-
-Moxidectin
-
-Schafe
-
-50 µg/kg
-
-Nieren
-
-KEIN EINTRAG
-
-Moxidectin
-
-Moxidectin
-
-Schafe
-
-40 µg/kg
-
-Milch
-
-KEIN EINTRAG
-
 Myglyol
 
 NICHT
 ZUTREFFEND
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
 
 Myristicae aetheroleum
 
 NICHT
 ZUTREFFEND
 
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-KEIN EINTRAG
-Nur zur Anwendung bei neugeborenen Tieren.
-
 Nafcillin
 
 Nafcillin
-
-Muskel
 
 Nafcillin
 
@@ -18813,6 +19073,14 @@ Nafcillin
 
 Natamycin
 
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
 NICHT
 ZUTREFFEND
 
@@ -18832,10 +19100,41 @@ Alle Wieder30 µg/kg
 käuer
 Equiden
 
-Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
-Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
-Mittel gegen Parasiten/Mittel gegen Endound Ektoparasiten
+Natamycin
+Natrium-2-methyl-2phenoxypropanoat
+Natrium-2-methyl-2phenoxypropanoat
+Natrium-2-methyl-2phenoxypropanoat
+
+158
+
+Rinder
+Equiden
+Rinder
+Schweine
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
 KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+KEIN EINTRAG
+Nur zur Anwendung bei neugeborenen Tieren.
+
+Muskel
 
 Nur zur intramammären Anwendung.
 Nur zur intramammären Anwendung.
@@ -18844,13 +19143,32 @@ Nur zur intramammären Anwendung.
 Nur zur intramammären Anwendung.
 Keine MRL erforderlich.
 Nur zur topischen Anwendung.
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
+Keine MRL erforderlich.
 
-156
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
 
 Fett
 Leber
 Nieren
 Milch
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
 NICHT
 ZUTREFFEND
 
@@ -18859,6 +19177,7 @@ Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
 Mittel gegen Infektionen/Antibiotika
+KEIN EINTRAG
 KEIN EINTRAG
 
 817.022.13
@@ -18872,28 +19191,15 @@ Markerrückstand
 
 Tierart
 
-Natamycin
-
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-
-Rinder
-
-Natrium-2-methyl-2phenoxypropanoat
-Natrium-2-methyl-2phenoxypropanoat
-Natrium-2-methyl-2phenoxypropanoat
 Natrium-2-methyl-2phenoxypropanoat
 Natriumacetyl-salicylat
+
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Ziegen
 
 Natriumboroformiat
 
@@ -18911,13 +19217,21 @@ Natriumchlorit
 
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
 
-157
+Natriumcromoglycat
 
-Equiden
-Rinder
-Schweine
-Ziegen
+Natriumdichloroisocyanurat
+Natriumdichloroisocyanurat
+
+159
+
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 ausser Fisch
@@ -18928,6 +19242,10 @@ genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Rinder
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Rinder
+Schafe
 
 Rückstandshöchstgehalt
 
@@ -18941,29 +19259,6 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-KEIN EINTRAG
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
 
 Keine MRL erforderlich.
 
@@ -19000,10 +19295,28 @@ KEIN EINTRAG
 
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
 
 Keine MRL erforderlich.
 Nur zur topischen Anwendung.
+Keine MRL erforderlich.
 
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
+
+KEIN EINTRAG
+
+KEIN EINTRAG
 KEIN EINTRAG
 
 817.022.13
@@ -19016,13 +19329,6 @@ Markerrückstand
 
 Tierart
 
-Natriumcromoglycat
-
-NICHT
-ZUTREFFEND
-
-Natriumdichloroisocyanurat
-Natriumdichloroisocyanurat
 Natriumdichloroisocyanurat
 Natriumdioctylsulfosuccinat
 
@@ -19030,14 +19336,8 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
 
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Rinder
+Ziegen
 
 Natriumformaldehydsul- NICHT
 foxylat
@@ -19057,10 +19357,17 @@ Natriumlaurylsulfat
 NICHT
 ZUTREFFEND
 
-158
+Natriumnitrit
 
-Schafe
-Ziegen
+NICHT
+ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Natriumpropionat
+
+160
+
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
@@ -19069,6 +19376,9 @@ Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Rinder
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
@@ -19082,6 +19392,18 @@ Therapeutische Einstufung
 
 NICHT
 ZUTREFFEND
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
 
 Keine MRL erforderlich.
 
@@ -19089,8 +19411,25 @@ KEIN EINTRAG
 
 NICHT
 ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
 NICHT
 ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
 NICHT
 ZUTREFFEND
 NICHT
@@ -19099,42 +19438,6 @@ ZUTREFFEND
 Keine MRL erforderlich.
 Nur zur topischen Anwendung.
 Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
 
 KEIN EINTRAG
 KEIN EINTRAG
@@ -19149,17 +19452,6 @@ Pharmakologisch wirksamer Stoff
 Markerrückstand
 
 Tierart
-
-Natriumnitrit
-
-NICHT
-ZUTREFFEND
-NICHT
-ZUTREFFEND
-
-Rinder
-
-Natriumpropionat
 
 Natriumpyrosulfit
 
@@ -19178,18 +19470,12 @@ ZUTREFFEND
 
 Natriumsalicylat
 
-NICHT
-ZUTREFFEND
-Salicylsäure
+Zielgewebe
 
-Natriumsalicylat
+Sonstige Vorschriften
 
-159
+Therapeutische Einstufung
 
-Rückstandshöchstgehalt
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
@@ -19197,46 +19483,41 @@ genutzten Arten
 ausser Fisch
 Rinder
 
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+KEIN EINTRAG
+
 Schweine
+
+Natriumsalicylat
+
+NICHT
+ZUTREFFEND
+Salicylsäure
+
 Truten
 
 400 µg/kg
 
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
 NICHT
 ZUTREFFEND
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
+Muskel
 
 Keine MRL erforderlich.
 Nur zur oralen Anwendung.
@@ -19249,13 +19530,48 @@ Nicht zur Anwendung bei Tieren,
 deren Eier für den menschlichen
 Verzehr bestimmt sind.
 
-KEIN EINTRAG
+Natriumsalicylat
 
-NICHT
-ZUTREFFEND
-Muskel
+Salicylsäure
+
+Truten
+
+2500 µg/kg
+
+Fett
+
+Natriumsalicylat
+
+Salicylsäure
+
+Truten
+
+200 µg/kg
+
+Leber
+
+161
+
+Rückstandshöchstgehalt
+
+Der MRL betrifft «Haut und Fett
+in natürlichen Verhältnissen».
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
+Nicht zur Anwendung bei Tieren,
+deren Eier für den menschlichen
+Verzehr bestimmt sind.
 
 KEIN EINTRAG
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
+Entzündungshemmende
+Mittel/nichtsteroidale
+entzündungshemmende
+Mittel
 Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
@@ -19278,40 +19594,6 @@ Zielgewebe
 Sonstige Vorschriften
 
 Therapeutische Einstufung
-
-Natriumsalicylat
-
-Salicylsäure
-
-Truten
-
-2500 µg/kg
-
-Fett
-
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
-
-Natriumsalicylat
-
-Salicylsäure
-
-Truten
-
-200 µg/kg
-
-Leber
-
-Der MRL betrifft «Haut und Fett
-in natürlichen Verhältnissen».
-Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
-Nicht zur Anwendung bei Tieren,
-deren Eier für den menschlichen
-Verzehr bestimmt sind.
 
 Natriumsalicylat
 
@@ -19366,6 +19648,34 @@ Natriumthiosulfat
 NICHT
 ZUTREFFEND
 
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+n-Butan
+
+NICHT
+ZUTREFFEND
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+n-Butanol
+
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
@@ -19375,10 +19685,6 @@ genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
-Entzündungshemmende
-Mittel/nichtsteroidale
-entzündungshemmende
-Mittel
 Entzündungshemmende
 Mittel/nichtsteroidale
 entzündungshemmende
@@ -19389,10 +19695,11 @@ NICHT
 ZUTREFFEND
 
 Keine MRL erforderlich.
+Zur Verwendung als Hilfsstoff.
 
 KEIN EINTRAG
 
-160
+162
 
 817.022.13
 
@@ -19405,37 +19712,36 @@ Markerrückstand
 
 Tierart
 
-n-Butan
+Neomycin (einschliesslich Framycetin)
+
+Neomycin B
+
+Neomycin (einschliesslich Framycetin)
+
+Neomycin B
+
+Neomycin (einschliesslich Framycetin)
+
+Neomycin B
+
+Neomycin (einschliesslich Framycetin)
+
+Neomycin B
+
+Neomycin (einschliesslich Framycetin)
+
+Neomycin B
+
+Neomycin (einschliesslich Framycetin)
+
+Neomycin B
+
+Neostigmin
 
 NICHT
 ZUTREFFEND
 
-n-Butanol
-
-NICHT
-ZUTREFFEND
-
-Neomycin (einschliesslich Framycetin)
-
-Neomycin B
-
-Neomycin (einschliesslich Framycetin)
-
-Neomycin B
-
-Neomycin (einschliesslich Framycetin)
-
-Neomycin B
-
-Neomycin (einschliesslich Framycetin)
-
-Neomycin B
-
-Neomycin (einschliesslich Framycetin)
-
-Neomycin B
-
-161
+163
 
 Rückstandshöchstgehalt
 
@@ -19445,31 +19751,12 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
 500 µg/kg
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Le500 µg/kg
 bensmittelerzeugung
 genutzten Arten
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Zur Verwendung als Hilfsstoff.
-
-KEIN EINTRAG
 
 Muskel
 
@@ -19487,6 +19774,11 @@ genutzten Arten
 1500 µg/kg
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+500 µg/kg
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 
 Leber
 
@@ -19495,8 +19787,8 @@ der Fett-MRL «Haut und Fett in
 natürlichen Verhältnissen». Die
 MRL für Fett, Leber und Nieren
 gelten nicht für Fisch.
-Mittel gegen InfektioDer MRL für Fett, Leber und
-Nieren gelten nicht für Fisch.
+Der MRL für Fett, Leber und
+Mittel gegen InfektioNieren gelten nicht für Fisch.
 nen/Antibiotika
 
 Nieren
@@ -19512,61 +19804,6 @@ KEIN EINTRAG
 
 Mittel gegen Infektionen/Antibiotika
 
-817.022.13
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Neomycin (einschliesslich Framycetin)
-
-Neomycin B
-
-Neostigmin
-
-NICHT
-ZUTREFFEND
-
-Netobimin
-
-Summe von Albendazoloxid,
-Albendazolsulfon
-und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-Summe von AlRinder
-bendazoloxid,
-Albendazolsulfon
-und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-Summe von AlRinder
-bendazoloxid,
-Albendazolsulfon
-und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-
-Netobimin
-
-Netobimin
-
-162
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-500 µg/kg
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Rinder
-100 µg/kg
-
 Eier
 
 KEIN EINTRAG
@@ -19580,110 +19817,6 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-Muskel
-
-Nur zur oralen Anwendung.
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-100 µg/kg
-
-Fett
-
-Nur zur oralen Anwendung.
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-1000 µg/kg
-
-Leber
-
-Nur zur oralen Anwendung.
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-817.022.13
-
-Rückstände pharmakologisch wirksamer Stoffe und
-Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
-
-Pharmakologisch wirksamer Stoff
-
-Markerrückstand
-
-Tierart
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-Netobimin
-
-Summe von Albendazoloxid,
-Albendazolsulfon
-und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-Summe von Albendazoloxid,
-Albendazolsulfon
-und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-Summe von Albendazoloxid,
-Albendazolsulfon
-und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-Summe von Albendazoloxid,
-Albendazolsulfon
-und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-
-Rinder
-
-500 µg/kg
-
-Nieren
-
-Nur zur oralen Anwendung.
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Rinder
-
-100 µg/kg
-
-Milch
-
-Nur zur oralen Anwendung.
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Schafe
-
-100 µg/kg
-
-Muskel
-
-Nur zur oralen Anwendung.
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Schafe
-
-100 µg/kg
-
-Fett
-
-Nur zur oralen Anwendung.
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-Netobimin
-
-Netobimin
-
-Netobimin
-
-163
-
 817.022.13
 
 Lebensmittel und Gebrauchsgegenstände
@@ -19713,10 +19846,31 @@ und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 Summe von Albendazoloxid,
 Albendazolsulfon
 und Albendazol-2aminosulfon, ausgedrückt als Albendazol
-NICHT
-ZUTREFFEND
+Summe von Albendazoloxid,
+Albendazolsulfon
+und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 
-Schafe
+Rinder
+
+100 µg/kg
+
+Muskel
+
+Nur zur oralen Anwendung.
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+Rinder
+
+100 µg/kg
+
+Fett
+
+Nur zur oralen Anwendung.
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+Rinder
 
 1000 µg/kg
 
@@ -19726,7 +19880,7 @@ Nur zur oralen Anwendung.
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
-Schafe
+Rinder
 
 500 µg/kg
 
@@ -19736,61 +19890,13 @@ Nur zur oralen Anwendung.
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
-Schafe
-
-100 µg/kg
-
-Milch
-
-Nur zur oralen Anwendung.
-
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-Nur zur topischen Anwendung.
-
-KEIN EINTRAG
-
 Netobimin
 
 Netobimin
 
-Nickelgluconat
-
-Nickelsulfat
-
-NICHT
-ZUTREFFEND
-
-Nicoboxil
-
-NICHT
-ZUTREFFEND
+Netobimin
 
 164
-
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Alle zur Lebensmittelerzeugung
-genutzten Arten
-Equiden
 
 817.022.13
 
@@ -19811,123 +19917,66 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
-Nitroxinil
+Netobimin
 
-Nitroxinil
-
-Rinder
-
-400 µg/kg
-
-Muskel
-
-KEIN EINTRAG
-
-Nitroxinil
-
-Nitroxinil
-
-Rinder
-
-200 µg/kg
-
-Fett
-
-KEIN EINTRAG
-
-Nitroxinil
-
-Nitroxinil
+Summe von Albendazoloxid,
+Albendazolsulfon
+und Albendazol-2aminosulfon, ausgedrückt als Albendazol
+Summe von Albendazoloxid,
+Albendazolsulfon
+und Albendazol-2aminosulfon, ausgedrückt als Albendazol
+Summe von Albendazoloxid,
+Albendazolsulfon
+und Albendazol-2aminosulfon, ausgedrückt als Albendazol
+Summe von Albendazoloxid,
+Albendazolsulfon
+und Albendazol-2aminosulfon, ausgedrückt als Albendazol
 
 Rinder
 
-20 µg/kg
-
-Leber
-
-KEIN EINTRAG
-
-Nitroxinil
-
-Nitroxinil
-
-Rinder
-
-400 µg/kg
-
-Nieren
-
-KEIN EINTRAG
-
-Nitroxinil
-
-Nitroxinil
-
-Rinder
-
-20 µg/kg
+100 µg/kg
 
 Milch
 
-KEIN EINTRAG
+Nur zur oralen Anwendung.
 
-Nitroxinil
-
-Nitroxinil
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 Schafe
 
-400 µg/kg
+100 µg/kg
 
 Muskel
 
-KEIN EINTRAG
+Nur zur oralen Anwendung.
 
-Nitroxinil
-
-Nitroxinil
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 Schafe
 
-200 µg/kg
+100 µg/kg
 
 Fett
 
-KEIN EINTRAG
+Nur zur oralen Anwendung.
 
-Nitroxinil
-
-Nitroxinil
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
 Schafe
 
-20 µg/kg
+1000 µg/kg
 
 Leber
 
-KEIN EINTRAG
-
-Nitroxinil
-
-Nitroxinil
-
-Schafe
-
-400 µg/kg
-
-Nieren
-
-KEIN EINTRAG
+Nur zur oralen Anwendung.
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
-Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+Netobimin
+
+Netobimin
+
+Netobimin
 
 165
 
@@ -19949,6 +19998,206 @@ Sonstige Vorschriften
 
 Therapeutische Einstufung
 
+Netobimin
+
+Summe von Albendazoloxid,
+Albendazolsulfon
+und Albendazol-2aminosulfon, ausgedrückt als Albendazol
+Summe von Albendazoloxid,
+Albendazolsulfon
+und Albendazol-2aminosulfon, ausgedrückt als Albendazol
+NICHT
+ZUTREFFEND
+
+Schafe
+
+500 µg/kg
+
+Nieren
+
+Nur zur oralen Anwendung.
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+Schafe
+
+100 µg/kg
+
+Milch
+
+Nur zur oralen Anwendung.
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
+KEIN EINTRAG
+
+Keine MRL erforderlich.
+Nur zur topischen Anwendung.
+KEIN EINTRAG
+
+KEIN EINTRAG
+
+KEIN EINTRAG
+
+Netobimin
+
+Nickelgluconat
+
+Nickelsulfat
+
+NICHT
+ZUTREFFEND
+
+Nicoboxil
+Nitroxinil
+
+NICHT
+ZUTREFFEND
+Nitroxinil
+
+Nitroxinil
+
+Nitroxinil
+
+166
+
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
+Equiden
+Rinder
+
+400 µg/kg
+
+NICHT
+ZUTREFFEND
+Muskel
+
+Rinder
+
+200 µg/kg
+
+Fett
+
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+
+817.022.13
+
+Rückstände pharmakologisch wirksamer Stoffe und
+Futtermittelzusatzstoffe in Lebensmitteln tierischer Herkunft. V des EDI
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
+
+Therapeutische Einstufung
+
+Nitroxinil
+
+Nitroxinil
+
+Rinder
+
+20 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Nitroxinil
+
+Nitroxinil
+
+Rinder
+
+400 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
+Nitroxinil
+
+Nitroxinil
+
+Rinder
+
+20 µg/kg
+
+Milch
+
+KEIN EINTRAG
+
+Nitroxinil
+
+Nitroxinil
+
+Schafe
+
+400 µg/kg
+
+Muskel
+
+KEIN EINTRAG
+
+Nitroxinil
+
+Nitroxinil
+
+Schafe
+
+200 µg/kg
+
+Fett
+
+KEIN EINTRAG
+
+Nitroxinil
+
+Nitroxinil
+
+Schafe
+
+20 µg/kg
+
+Leber
+
+KEIN EINTRAG
+
+Nitroxinil
+
+Nitroxinil
+
+Schafe
+
+400 µg/kg
+
+Nieren
+
+KEIN EINTRAG
+
 Nitroxinil
 
 Nitroxinil
@@ -19963,16 +20212,11 @@ KEIN EINTRAG
 
 Nonivamid
 
-Equiden
-
-Norgestomet
-
 NICHT
 ZUTREFFEND
 Norgestomet
 
-Rinder
-
+Equiden
 0.2 µg/kg
 
 NICHT
@@ -19984,7 +20228,40 @@ Nur zur topischen Anwendung.
 Nur für therapeutische und tierzüchterische Zwecke.
 
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
+Mittel gegen Parasiten/Mittel gegen Endoparasiten
 KEIN EINTRAG
+
+Norgestomet
+
+167
+
+Rinder
+
+Mittel, die auf den
+Fortpflanzungsapparat
+wirken
+
+817.022.13
+
+Lebensmittel und Gebrauchsgegenstände
+
+Pharmakologisch wirksamer Stoff
+
+Markerrückstand
+
+Tierart
+
+Rückstandshöchstgehalt
+
+Zielgewebe
+
+Sonstige Vorschriften
 
 Norgestomet
 
@@ -19995,6 +20272,8 @@ Rinder
 0.2 µg/kg
 
 Fett
+
+Nur für therapeutische und tierzüchterische Zwecke.
 
 Norgestomet
 
@@ -20047,8 +20326,16 @@ Rinder
 
 Octenidindihydrochlorid
 
-166
+Oestradiol-17β
 
+168
+
+NICHT
+ZUTREFFEND
+
+Alle zur Lebensmittelerzeugung
+genutzten
+Säugetierarten
 Alle zur Lebensmittelerzeugung
 genutzten
 Säugetierarten
@@ -20057,6 +20344,11 @@ NICHT
 ZUTREFFEND
 NICHT
 ZUTREFFEND
+
+NICHT
+ZUTREFFEND
+
+Therapeutische Einstufung
 
 Mittel, die auf den
 Fortpflanzungsapparat
@@ -20073,17 +20365,16 @@ Nur für therapeutische und tierMittel, die auf den
 züchterische Zwecke.
 Fortpflanzungsapparat
 wirken
-Nur für therapeutische und tierMittel, die auf den
-züchterische Zwecke.
-Fortpflanzungsapparat
-wirken
-Nur zur intramammären Anwen- Mittel gegen Infektiodung.
-nen/Antibiotika
+Nur zur intramammären Anwen- Mittel gegen Infektionen/Antibiotika
+dung.
 Für alle Gewebe ausser Milch
 Mittel gegen Infektiokeine MRL erforderlich.
 nen/Antibiotika
-Mittel gegen InfektioKeine MRL erforderlich.
-Nur zur Anwendung auf der Haut. nen/Antiseptika
+Keine MRL erforderlich.
+Mittel gegen InfektioNur zur Anwendung auf der Haut. nen/Antiseptika
+
+Keine MRL erforderlich. Nur für Mittel gegen Infektiotherapeutische und tierzüchterische nen/Antibiotika
+Zwecke.
 
 817.022.13
 
@@ -20095,11 +20386,6 @@ Pharmakologisch wirksamer Stoff
 Markerrückstand
 
 Tierart
-
-Oestradiol-17β
-
-NICHT
-ZUTREFFEND
 
 Okoubaka aubrevillei
 
@@ -20129,23 +20415,19 @@ Ornithin
 NICHT
 ZUTREFFEND
 
-167
+Orotsäure
+
+NICHT
+ZUTREFFEND
+
+169
 
 Zielgewebe
 
 Sonstige Vorschriften
 
 Alle zur Lebensmittelerzeugung
-genutzten
-Säugetierarten
-Alle zur Lebensmittelerzeugung
 genutzten Arten
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich. Nur für Mittel gegen Infektiotherapeutische und tierzüchterische nen/Antibiotika
-Zwecke.
 
 NICHT
 ZUTREFFEND
@@ -20172,10 +20454,14 @@ Alle zur Lebensmittelerzeugung
 genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
+Alle zur Lebensmittelerzeugung
+genutzten Arten
 
 Rückstandshöchstgehalt
 
 Therapeutische Einstufung
+
+KEIN EINTRAG
 
 NICHT
 ZUTREFFEND
@@ -20202,6 +20488,11 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
+NICHT
+ZUTREFFEND
+
+Keine MRL erforderlich.
+
 KEIN EINTRAG
 
 817.022.13
@@ -20214,22 +20505,21 @@ Markerrückstand
 
 Tierart
 
-Orotsäure
-
-NICHT
-ZUTREFFEND
+Oxacillin
 
 Oxacillin
 
 Oxacillin
 
-Alle zur Lebensmittelerzeugung
-genutzten Arten
+Zielgewebe
+
+Sonstige Vorschriften
+
 Alle zur Le300 µg/kg
 bensmittelerzeugung
 genutzten Arten
 
-Oxacillin
+Muskel
 
 Oxacillin
 
@@ -20269,25 +20559,6 @@ Alle zur Lebensmittelerzeugung
 genutzten Arten
 Bienen
 
-168
-
-Rückstandshöchstgehalt
-
-Zielgewebe
-
-Sonstige Vorschriften
-
-Therapeutische Einstufung
-
-NICHT
-ZUTREFFEND
-
-Keine MRL erforderlich.
-
-KEIN EINTRAG
-
-Muskel
-
 Für Fisch betrifft der Muskel-MRL Mittel gegen Infektio«Muskel und Haut in natürlichen nen/Antibiotika
 Verhältnissen». Nicht zur Anwendung bei Tieren, deren Eier für den
 menschlichen Verzehr bestimmt
@@ -20302,13 +20573,17 @@ Der MRL gilt nicht für Fisch.
 Mittel gegen InfektioNicht zur Anwendung bei Tieren, nen/Antibiotika
 deren Eier für den menschlichen
 Verzehr bestimmt sind.
-Mittel gegen InfektioDer MRL gilt nicht für Fisch.
-Nicht zur Anwendung bei Tieren, nen/Antibiotika
+Der MRL gilt nicht für Fisch.
+Mittel gegen InfektioNicht zur Anwendung bei Tieren, nen/Antibiotika
 deren Eier für den menschlichen
 Verzehr bestimmt sind.
 Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Eier für den menschlichen
 nen/Antibiotika
 Verzehr bestimmt sind.
+
+170
+
+Rückstandshöchstgehalt
 
 Nieren
 
@@ -20318,6 +20593,8 @@ NICHT
 ZUTREFFEND
 
 Keine MRL erforderlich.
+
+Therapeutische Einstufung
 
 Mittel gegen Infektionen
 
@@ -20431,7 +20708,7 @@ Oxfendazol
 
 Oxfendazol
 
-169
+171
 
 817.022.13
 
@@ -20543,7 +20820,7 @@ Oxfendazol
 
 Oxfendazol
 
-170
+172
 
 817.022.13
 
@@ -20651,7 +20928,7 @@ ZUTREFFEND
 
 Rinder
 
-171
+173
 
 Schafe
 Schweine
@@ -20785,7 +21062,7 @@ Mittel gegen Parasiten/Mittel gegen Endoparasiten
 KEIN EINTRAG
 Mittel gegen Parasiten/Mittel gegen Endoparasiten
 
-172
+174
 
 Rückstandshöchstgehalt
 
@@ -20883,7 +21160,7 @@ genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
-173
+175
 
 Therapeutische Einstufung
 
@@ -20973,7 +21250,7 @@ Paromomycin
 Paracetamol
 Parconazol
 
-174
+176
 
 Rückstandshöchstgehalt
 
@@ -21079,7 +21356,7 @@ Penethamat
 
 Benzylpenicillin
 
-175
+177
 
 NICHT
 ZUTREFFEND
@@ -21275,7 +21552,7 @@ Nieren
 
 KEIN EINTRAG
 
-176
+178
 
 817.022.13
 
@@ -21337,7 +21614,7 @@ Phenoxymethylpenicillin
 Phenoxymethylpenicillin
 Phenoxymethylpenicillin
 
-177
+179
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
@@ -21443,7 +21720,7 @@ Phoxim
 
 Phoxim
 
-178
+180
 
 Rückstandshöchstgehalt
 
@@ -21609,7 +21886,7 @@ einem Tausendstel.
 Keine MRL erforderlich.
 KEIN EINTRAG
 
-179
+181
 
 Rückstandshöchstgehalt
 
@@ -21732,7 +22009,7 @@ ZUTREFFEND
 Pirlimycin
 Pirlimycin
 
-180
+182
 
 Hühner
 Equiden
@@ -21914,7 +22191,7 @@ Nur zur topischen Anwendung.
 
 KEIN EINTRAG
 
-181
+183
 
 817.022.13
 
@@ -21986,7 +22263,7 @@ Prednisolon
 
 Praziquantel
 
-182
+184
 
 Rückstandshöchstgehalt
 
@@ -22223,7 +22500,7 @@ ZUTREFFEND
 
 Procain
 
-183
+185
 
 NICHT
 ZUTREFFEND
@@ -22328,7 +22605,7 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-184
+186
 
 Rückstandshöchstgehalt
 
@@ -22382,7 +22659,7 @@ Quercus cortex
 NICHT
 ZUTREFFEND
 
-185
+187
 
 Tierart
 
@@ -22571,7 +22848,7 @@ Schafe
 
 Leber
 
-186
+188
 
 Rückstandshöchstgehalt
 
@@ -22659,7 +22936,7 @@ Rifaximin
 
 Rifaximin
 
-187
+189
 
 Equiden
 Rinder
@@ -22770,7 +23047,7 @@ Ruta graveolens
 NICHT
 ZUTREFFEND
 
-188
+190
 
 Zielgewebe
 
@@ -22952,7 +23229,7 @@ Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Eier für den menschl
 nen/Antibiotika
 Verzehr bestimmt sind.
 
-189
+191
 
 Rückstandshöchstgehalt
 
@@ -23029,7 +23306,7 @@ genutzten Arten
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
-190
+192
 
 NICHT
 ZUTREFFEND
@@ -23159,7 +23436,7 @@ Ziegen
 
 Fett
 
-191
+193
 
 Rückstandshöchstgehalt
 
@@ -23277,7 +23554,7 @@ Spectinomycin
 
 Spectinomycin
 
-192
+194
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
@@ -23437,7 +23714,7 @@ Milch
 
 KEIN EINTRAG
 
-193
+195
 
 Rückstandshöchstgehalt
 
@@ -23573,7 +23850,7 @@ Spiramycin
 Spiramycin
 Spiramycin
 
-194
+196
 
 817.022.13
 
@@ -23742,7 +24019,7 @@ Mittel gegen Infektionen/Antibiotika
 KEIN EINTRAG
 Mittel gegen Infektionen/Antibiotika
 
-195
+197
 
 817.022.13
 
@@ -23895,7 +24172,7 @@ oralen Anwendung in Dosen bis zu
 Keine MRL erforderlich.
 KEIN EINTRAG
 
-196
+198
 
 817.022.13
 
@@ -23975,7 +24252,7 @@ genutzten Arten
 
 Nieren
 
-197
+199
 
 Therapeutische Einstufung
 
@@ -24056,7 +24333,7 @@ Tau-Fluvalinat
 NICHT
 ZUTREFFEND
 
-198
+200
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
@@ -24199,7 +24476,7 @@ Tetracain
 
 Tetracyclin
 
-199
+201
 
 Summe von Muttersubstanz und
 ihrem 4-Epimer
@@ -24285,7 +24562,7 @@ genutzten Arten
 Rinder
 100 µg/kg
 
-200
+202
 
 Rückstandshöchstgehalt
 
@@ -24450,7 +24727,7 @@ Thiabendazol
 
 Thiabendazol
 
-201
+203
 
 817.022.13
 
@@ -24541,8 +24818,8 @@ natürlichen Verhältnissen». Nicht
 zur Anwendung bei Tieren, deren
 Eier für den menschlichen Verzehr
 bestimmt sind.
-Mittel gegen InfektioDer MRL gilt nicht für Fisch.
-Nicht zur Anwendung bei Tieren, nen/Antibiotika
+Der MRL gilt nicht für Fisch.
+Mittel gegen InfektioNicht zur Anwendung bei Tieren, nen/Antibiotika
 deren Eier für den menschlichen
 Verzehr bestimmt sind.
 Der MRL gilt nicht für Fisch.
@@ -24552,7 +24829,7 @@ Verzehr bestimmt sind.
 
 Thiabendazol
 
-202
+204
 
 Nieren
 
@@ -24607,7 +24884,7 @@ Threonin
 NICHT
 ZUTREFFEND
 
-203
+205
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
@@ -24706,7 +24983,7 @@ können
 
 Tiamulin
 
-204
+206
 
 Rückstandshöchstgehalt
 
@@ -24786,7 +25063,7 @@ Tiamulin
 
 Tiamulin
 
-205
+207
 
 Tierart
 
@@ -24945,7 +25222,7 @@ Tiamulin
 
 Tiamulin
 
-206
+208
 
 817.022.13
 
@@ -25084,7 +25361,7 @@ Tiaprost
 Tiaprost
 Tiaprost
 
-207
+209
 
 Equiden
 Rinder
@@ -25206,7 +25483,7 @@ Alle anderen zur 50 µg/kg
 Lebensmittelerzeugung
 genutzten Arten
 
-208
+210
 
 NICHT
 ZUTREFFEND
@@ -25364,7 +25641,7 @@ Nicht zur Anwendung bei Tieren, Mittel gegen Infektioderen Eier für den menschl
 nen/Antibiotika
 Verzehr bestimmt sind.
 
-209
+211
 
 Rückstandshöchstgehalt
 
@@ -25456,7 +25733,7 @@ Milch
 
 KEIN EINTRAG
 
-210
+212
 
 Rückstandshöchstgehalt
 
@@ -25587,7 +25864,7 @@ Säugetierarten
 
 Leber
 
-211
+213
 
 Therapeutische Einstufung
 
@@ -25734,7 +26011,7 @@ Keine MRL erforderlich.
 KEIN EINTRAG
 Nur zur topischen Anwendung.
 
-212
+214
 
 Fisch
 Rinder
@@ -25783,7 +26060,7 @@ Triclabendazol
 
 Triclabendazol
 
-213
+215
 
 Alle zur Lebensmittelerzeugung
 genutzten
@@ -25946,7 +26223,7 @@ Verzehr bestimmt sind.
 
 Triclabendazol
 
-214
+216
 
 817.022.13
 
@@ -26091,7 +26368,7 @@ Keine MRL erforderlich.
 
 KEIN EINTRAG
 
-215
+217
 
 Rückstandshöchstgehalt
 
@@ -26116,7 +26393,7 @@ Tulathromycin
 
 Tulathromycin
 
-216
+218
 
 Tierart
 
@@ -26202,7 +26479,7 @@ Verzehr bestimmt ist.
 
 Tulathromycin
 
-217
+219
 
 Therapeutische Einstufung
 
@@ -26249,7 +26526,7 @@ Verzehr bestimmt ist.
 
 Tulathromycin
 
-218
+220
 
 Therapeutische Einstufung
 
@@ -26297,7 +26574,7 @@ Verzehr bestimmt ist.
 
 Tulathromycin
 
-219
+221
 
 Therapeutische Einstufung
 
@@ -26322,7 +26599,7 @@ als TulathromycinÄquivalente
 
 Tulathromycin
 
-220
+222
 
 Tierart
 
@@ -26373,7 +26650,7 @@ als TulathromycinÄquivalente
 
 Tulathromycin
 
-221
+223
 
 Tierart
 
@@ -26423,7 +26700,7 @@ als TulathromycinÄquivalente
 
 Tulathromycin
 
-222
+224
 
 Tierart
 
@@ -26494,7 +26771,7 @@ Verzehr bestimmt ist.
 
 Tulathromycin
 
-223
+225
 
 Therapeutische Einstufung
 
@@ -26557,7 +26834,7 @@ Tylosin
 
 Tylosin A
 
-224
+226
 
 Tierart
 
@@ -26622,7 +26899,7 @@ Tylvalosin
 Tylvalosin
 Tylvalosin
 
-225
+227
 
 Tierart
 
@@ -26736,7 +27013,7 @@ Urginea maritima
 
 Uridin und seine 5'Mono-, 5'-Di- und 5'Triphosphate
 
-226
+228
 
 Tierart
 
@@ -26945,7 +27222,7 @@ Mittel/nichtsteroidale
 entzündungshemmende
 Mittel
 
-227
+229
 
 Rückstandshöchstgehalt
 
@@ -27060,7 +27337,7 @@ Geflügel
 
 Nieren
 
-228
+230
 
 Rinder
 
@@ -27167,7 +27444,7 @@ Verdünnungen davon entsprechen.
 Keine MRL erforderlich.
 KEIN EINTRAG
 
-229
+231
 
 Rückstandshöchstgehalt
 
@@ -27260,7 +27537,7 @@ Alle zur Lebensmittelerzeugung
 genutzten Arten
 Equiden
 
-230
+232
 
 Rückstandshöchstgehalt
 
@@ -27379,7 +27656,7 @@ Zinkstearat
 NICHT
 ZUTREFFEND
 
-231
+233
 
 Alle zur Lebensmittelerzeugung
 genutzten Arten
@@ -27477,7 +27754,7 @@ ZUTREFFEND
 Alle zur Lebensmittelerzeugung
 genutzten Arten
 
-232
+234
 
 Rückstandshöchstgehalt
 
@@ -27508,17 +27785,18 @@ Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft
 Anwendungszweck:
 2.1.1
 
-K = Kokzidiostatika nach Artikel 25 Absatz 1 Buchstabe e der FMV7. Zulassung nach Artikel 22 Absatz 78 FMV.
+K = Kokzidiostatika nach Artikel 25 Absatz 1 Buchstabe e der FMV10.
+Zulassung nach Artikel 22 Absatz 711 FMV.
 
 2.1.2
 
 F = Sensorische Futtermittelzusatzstoffe nach Artikel 25 Absatz 1 Buchstabe b FMV. Zulassung nach Artikel 20 FMV in Verbindung mit der Liste im
-Anhang 2 der Futtermittelbuch-Verordnung vom 26. Oktober 20119.
+Anhang 2 der Futtermittelbuch-Verordnung vom 26. Oktober 201112.
 
 2.1.3
 
 Z = Zootechnische Zusatzstoffe nach Artikel 25 Absatz 1 Buchstabe d der
-Futtermittel-Verordnung FMV. Zulassung nach Artikel 22 Absatz 710 FMV.
+Futtermittel-Verordnung FMV. Zulassung nach Artikel 22 Absatz 713 FMV.
 
 2.2 Liste
 1
@@ -27563,13 +27841,14 @@ Decoquinat
 "
 Diclazuril
 "
-
-7
-8
-9
+"
 10
+11
+12
+13
 
 K
+"
 "
 
 3
@@ -27596,16 +27875,18 @@ Haut/Fett; Übergang vom
 Futter in Haut/Fett
 Masthühner
 Leber
-"
 Niere
+"
 "
 Muskel
 "
 Haut/Fett
 Masthühner, Masttruten, Leber
 Perlhühner
+"
 Niere
 "
+Muskel
 
 Rückstandshöchstgehalt
 µg/kg
@@ -27624,6 +27905,7 @@ Rückstandshöchstgehalt
 1 000
 1 500
 1 000
+500
 
 SR 916.307
 Veröffentlichung als Anhang 2.5 auf der Internetseite www.agroscope.admin.ch > Themen > Nutztiere > >Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
@@ -27631,7 +27913,7 @@ SR 916.307.1
 Veröffentlichung als Anhang 2.4d auf der Internetseite www.agroscope.admin.ch >
 Themen > Nutztiere > Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
 
-233
+235
 
 817.022.13
 
@@ -27656,10 +27938,8 @@ Lebensmittel
 "
 "
 "
-"
 Lasalocid
 
-"
 "
 "
 "
@@ -27668,14 +27948,12 @@ Lasalocid
 K
 
 "
-"
 Kaninchen
 "
 "
 "
 Geflügel
 
-Muskel
 Haut/Fett
 Leber
 Niere
@@ -27771,7 +28049,7 @@ Leber
 Niere
 Muskel
 Haut/Fett
-in allen feuchten Geweben
+Leber
 
 "
 "
@@ -27788,14 +28066,29 @@ Robenidin
 "
 "
 SalinomycinNatrium
+"
+"
+"
 
-234
+236
+
+"
+"
+"
 
 3
+
+"
+"
+"
+
+Niere
+Muskel
+Haut/Fett
+
 Rückstandshöchstgehalt
 µg/kg
 
-500
 500
 2 500
 1 000
@@ -27827,7 +28120,10 @@ Dinitrocarbanilid
 200
 200
 400
-5
+150
+40
+15
+150
 
 817.022.13
 
@@ -27927,9 +28223,9 @@ Masthühner, Puten Rinder,
 einschliesslich Milchkühe
 "
 sonstige Lebensmittel tierischer Herkunft
-Lebensmittel tieriandere Tierarten als
+andere Tierarten als
+Lebensmittel tieriMasthühner
 scher Herkunft
-Masthühner
 
 Rückstandshöchstgehalt
 µg/kg
@@ -27943,7 +28239,7 @@ Rückstandshöchstgehalt
 2
 2
 
-235
+237
 
 817.022.13
 
@@ -28030,7 +28326,7 @@ Diclazuril
 "
 "
 
-236
+238
 
 3
 
@@ -28172,10 +28468,10 @@ Nitrofuranmetaboliten
 
 2 μg/kg
 
-237
+239
 
 817.022.13
 
-238
+240
 
 Lebensmittel und Gebrauchsgegenstände
