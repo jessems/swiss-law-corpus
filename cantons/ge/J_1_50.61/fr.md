@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.61"
 title: "Convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture du canton de Genève"
 lang: "fr"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/179180/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/190609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31775"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ J 1 50.61
 
 Tableau historique
 du 21 février 2007
-(Entrée en vigueur : 1 er janvier 2015)
+(Entrée en vigueur : 1er janvier 2015)
 
 Préambule
 Les employeurs et les travailleurs soumis à la présente convention s’engagent à respecter la paix absolue du travail durant la validité du présent contrat.
@@ -32,11 +32,23 @@ Les apprentis sont soumis à ladite convention, à l’exception des articles 4,
 3. Les clauses figurant ci-après s’appliquent aussi aux rapports de travail entre les employeurs ayant leur siège à l’étranger ou hors du canton de Genève, et leurs travailleurs, pour
 autant qu’ils remplissent les conditions posées par le chiffre 1 et accomplissent des travaux qui tombent sous le champ d’application du chiffre 2.
 
-Chapitre 1Conditions de travail
+Chapitre 1
+
+Conditions de travail
+
 Art. 1 – Durée du travail
-–Janvier et février : 37 heures ½ par semaine
-–Mars à septembre : 45 heures par semaine
-–Octobre à décembre : 40 heures par semaine
+–
+
+Janvier et février : 37 heures ½ par semaine
+
+–
+
+Mars à septembre : 45 heures par semaine
+
+–
+
+Octobre à décembre : 40 heures par semaine
+
 Dans cet horaire est compris le rattrapage des vendredis après l’Ascension et le Jeûne genevois (a), ainsi que le 6 e jour d’absence en fin d’année.
 L’horaire de travail annuel est de 2 210 heures (52 semaines à 42 heures ½). Il est établi chaque année par la commission paritaire professionnelle (cf. article 33).
 Le contrat de travail doit préciser la durée hebdomadaire du temps de travail.
@@ -72,147 +84,398 @@ Art. 5 – Pause
 Il est accordé 15 minutes de pause payée au milieu de la matinée pour manger sans quitter les emplacements de travail. Durant l’horaire d’été, l’entreprise organisera un service de
 boissons une fois le matin et une fois l’après-midi.
 
-Chapitre 2Rapports de travail
+Chapitre 2
+
+Rapports de travail
+
 Art. 6 – Engagement et congé
 Le temps d’essai est de deux mois. Celui-ci peut être porté à trois mois, par accord écrit.
 Les délais de congé sont les suivants :
-– pendant le temps d’essai : de sept jours
-– après le temps d’essai :
-– pendant la 1 re année : d’un mois pour la fin d’un mois;
-– dès la 2 e année : de deux mois pour la fin d’un mois;
-–dès la 10 e année de travail et l’âge de 40 ans révolus : de trois mois pour la fin d’un mois.
-Les congés devront être signifiés par écrit.
+–
 
-En cas de licenciement économique exclusivement, l’employeur accorde trois heures payées par semaine pour la recherche d’un nouvel emploi, cependant avec la réserve que
-l’ouvrier lui présente un justificatif prouvant ses démarches.
+pendant le temps d’essai : de sept jours
+
+–
+
+après le temps d’essai :
+–
+
+pendant la 1 re année : d’un mois pour la fin d’un mois;
+
+–
+
+dès la 2e année : de deux mois pour la fin d’un mois;
+
+–
+
+dès la 10 e année de travail et l’âge de 40 ans révolus : de trois mois pour la fin d’un mois.
+
+Les congés devront être signifiés par écrit.
+En cas de licenciement économique exclusivement, l’employeur accorde trois heures payées par semaine pour la recherche d’un nouvel emploi, cependant avec la réserve que l’ouvrier lui présente un
+justificatif prouvant ses démarches.
 6.1 – Résiliation immédiate
-Pourront être congédiés sur-le-champ les travailleurs coupables de manquements aux règlements du chantier, aux ordres et instructions donnés, aux règles de la convenance ou qui
-se présentent sur le chantier en état d’ivresse.
+Pourront être congédiés sur-le-champ les travailleurs coupables de manquements aux règlements du chantier, aux ordres et instructions donnés, aux règles de la convenance ou qui se présentent sur le
+chantier en état d’ivresse.
 Tous autres justes motifs de résiliation au sens de l’article 337 CO sont réservés.
 Art. 7 – Incapacité de travail
 La résiliation d’un contrat individuel de travail est exclue aussi longtemps que le travailleur a droit à des indemnités journalières de l’assurance-accidents obligatoire ou de l’assurancemaladie.
-Lorsqu’une entreprise n’a pas la possibilité d’occuper des travailleurs partiellement aptes à travailler, l’employeur et le travailleur s’efforcent, si nécessaire avec l’appui de la
-commission professionnelle paritaire, de lui trouver un autre emploi. Si tel est le cas et si le cas de maladie en cours ou de l’accident est couvert par l’assurance, la protection contre
-le licenciement prévue à l’alinéa ci-dessus devient caduque.
+Lorsqu’une entreprise n’a pas la possibilité d’occuper des travailleurs partiellement aptes à travailler, l’employeur et le travailleur s’efforcent, si nécessaire avec l’appui de la commission
+professionnelle paritaire, de lui trouver un autre emploi. Si tel est le cas et si le cas de maladie en cours ou de l’accident est couvert par l’assurance, la protection contre le licenciement prévue à l’alinéa
+ci-dessus devient caduque.
 
-Chapitre 3Salaires et indemnités
-Art. 8 (1) – Salaires
-1. Les salaires réels sont augmentés de 0,5%, à l’exception de ceux des apprentis.
-2.Les salaires minimaux sont fixés comme suit :
-Salaires horaires
+Chapitre 3 Salaires et indemnités
+Art. 8 (2) – Salaires
+1.
+
+Les salaires réels, à l’exception de ceux des apprentis, sont augmentés de 0,5% en 2018, de 0,5% en 2019 et de 0,5% en 2020.
+
+2.
+
+Les salaires minimaux sont fixés comme suit :
+
+2018
+
+Horaires
+Mensuels
+(pour 42 h 30 hebdomadaires)
 (salaires de base sans 13 e
 et sans suppléments vacances et jours fériés)
 
-Salaires mensuels
-(pour 42 h 30 hebdomadaires)
+a)
+
+Chef d’équipe :
 
 1 re année de pratique
 
-28,78 F
+29,45 fr.
 
-5 300 F
+5 425 fr.
 
 2 e année de pratique
 
-29,20 F
+29,90 fr.
 
-5 378 F
+5 505 fr.
 
 3 e année de pratique
 
-29,77 F
+30,50 fr.
 
-5 488 F
+5 615 fr.
 
-a)Chef d’équipe :
+b)
 
-b)Jardinier avec CFC ou diplôme équivalent :
-1 re année de pratique après l’apprentissage
+Jardinier avec CFC ou diplôme équivalent :
 
-25,21 F
-
-4 640 F
-
-2 e année de pratique après l’apprentissage
-
-26,67 F
-
-4 913 F
-
-3 e année de pratique après l’apprentissage
-
-27,70 F
-
-5 104 F
-
-4 e année de pratique après l’apprentissage
-
-27,95 F
-
-5 146 F
-
-c)Aide-jardinier :
 1 re année de pratique
+après l’apprentissage
 
-24,09 F
+25,90 fr.
 
-4 438 F
-
-Dès le 4 e mois
-
-24,35 F
-
-4 480 F
+4 765 fr.
 
 2 e année de pratique
+après l’apprentissage
 
-24,69 F
+27,35 fr.
 
-4 545 F
+5 040 fr.
 
 3 e année de pratique
+après l’apprentissage
 
-24,95 F
+28,40 fr.
 
-4 596 F
+5 230 fr.
 
 4 e année de pratique
+après l’apprentissage
 
-25,72 F
+28,65 fr.
 
-4 731 F
+5 270 fr.
 
-d)Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
+c)
+
+Aide-jardinier :
+
+1 re année de pratique 24,75 fr. 4 560 fr.
+Dès le 4 e mois
+
+25,00 fr. 4 600 fr.
+
+2 e année de pratique 25,35 fr. 4 670 fr.
+3 e année de pratique 25,65 fr. 4 720 fr.
+4 e année de pratique 26,40 fr. 4 855 fr.
+
+d)
+
+Nouvelles catégories professionnelles pour autant qu’il s’agisse
+de l’activité prépondérante :
+
 Chauffeur poids lourd
 
-29,97 F
+30,65 fr.
 
-5 518 F
+5 645 fr.
 
 Machiniste avec permis petites machines
 
-29,24 F
+29,95 fr.
 
-5 384 F
+5 510 fr.
 
 Paysagiste avec CFC de maçon
 
-31,11 F
+31,80 fr.
 
-5 725 F
+5 855 fr.
 
-e)Apprentis :
+e)
+
+Apprentis CFC
+
 1 re année
 
-1 273 F
+1 375 fr.
 
 2 e année
 
-1 601 F
+1 700 fr.
 
 3 e année
 
-1 949 F
+2 050 fr.
+
+2019
+
+Horaires
+
+Mensuels
+
+(pour 42 h 30 hebdomadaires)
+(salaires de base sans 13 e
+et sans suppléments vacances et jours fériés)
+a)
+
+Chef d’équipe :
+
+1 re année de pratique
+
+29,60 fr.
+
+5 455 fr.
+
+2 e année de pratique
+
+30,05 fr.
+
+5 535 fr.
+
+3 e année de pratique
+
+30,65 fr.
+
+5 645 fr.
+
+b)
+
+Jardinier avec CFC ou diplôme équivalent :
+
+1 re année de pratique
+après l’apprentissage
+
+26,00 fr.
+
+4 790 fr.
+
+2 e année de pratique
+après l’apprentissage
+
+27,50 fr.
+
+5 065 fr.
+
+3 e année de pratique
+après l’apprentissage
+
+28,55 fr.
+
+5 255 fr.
+
+4 e année de pratique
+après l’apprentissage
+
+28,80 fr.
+
+5 300 fr.
+
+c)
+
+Aide-jardinier :
+
+1 re année de pratique 24,90 fr. 4 585 fr.
+Dès le 4 e mois
+
+25,15 fr. 4 625 fr.
+
+2 e année de pratique 25,50 fr. 4 690 fr.
+3 e année de pratique 25,75 fr. 4 745 fr.
+4 e année de pratique 26,50 fr. 4 880 fr.
+
+d)
+
+Nouvelles catégories professionnelles pour autant qu’il s’agisse
+de l’activité prépondérante :
+
+Chauffeur poids lourd
+
+30,80 fr.
+
+5 675 fr.
+
+Machiniste avec permis petites machines
+
+30,10 fr.
+
+5 540 fr.
+
+Paysagiste avec CFC de maçon
+
+31,95 fr.
+
+5 885 fr.
+
+e)
+
+Apprentis CFC
+
+1 re année
+
+1 375 fr.
+
+2 e année
+
+1 700 fr.
+
+3 e année
+
+2 050 fr.
+
+2020
+
+Horaires
+
+Mensuels
+
+(pour 42 h 30 hebdomadaires)
+(salaires de base sans 13 e
+et sans suppléments vacances et jours fériés)
+a)
+
+Chef d’équipe :
+
+1 re année de pratique
+
+29,75 fr.
+
+5 480 fr.
+
+2 e année de pratique
+
+30,20 fr.
+
+5 560 fr.
+
+3 e année de pratique
+
+30,80 fr.
+
+5 670 fr.
+
+b)
+
+Jardinier avec CFC ou diplôme équivalent :
+
+1 re année de pratique
+après l’apprentissage
+
+26,15 fr.
+
+4 810 fr.
+
+2 e année de pratique
+après l’apprentissage
+
+27,65 fr.
+
+5 090 fr.
+
+3 e année de pratique
+après l’apprentissage
+
+28,70 fr.
+
+5 280 fr.
+
+4 e année de pratique
+après l’apprentissage
+
+28,90 fr.
+
+5 325 fr.
+
+c)
+
+Aide-jardinier :
+
+1 re année de pratique 25,00 fr. 4 605 fr.
+Dès le 4 e mois
+
+25,25 fr. 4 650 fr.
+
+2 e année de pratique 25,60 fr. 4 715 fr.
+3 e année de pratique 25,90 fr. 4 770 fr.
+4 e année de pratique 26,65 fr. 4 905 fr.
+
+d)
+
+Nouvelles catégories professionnelles pour autant qu’il s’agisse
+de l’activité prépondérante :
+
+Chauffeur poids lourd
+
+30,95 fr.
+
+5 705 fr.
+
+Machiniste avec permis petites machines
+
+30,25 fr.
+
+5 565 fr.
+
+Paysagiste avec CFC de maçon
+
+32,10 fr.
+
+5 915 fr.
+
+e)
+
+Apprentis CFC
+
+1 re année
+
+1 375 fr.
+
+2 e année
+
+1 700 fr.
+
+3 e année
+
+2 050 fr.
 
 Art. 9 – Paie
 L’entreprise, qui décompte les salaires mensuellement, doit sur demande verser aux travailleurs un acompte au milieu du mois, s’élevant au maximum à 80% du salaire, pour les
@@ -230,29 +493,28 @@ cours de l’année.
 Lorsque les rapports de travail n’ont pas duré pendant toute une année civile, les travailleurs reçoivent le jour de leur départ, le 8,33% du salaire brut réalisé pendant la période
 concernée.
 11.1 – Calcul
-
 Les prestations versées par la caisse de compensation pour les vacances et absences justifiées ne sont pas comprises dans le calcul du salaire brut au sens de l’article 11.
 Art. 12 – Travaux spéciaux
 1. Un supplément de salaire horaire est versé pour les travaux suivants :
-– Indemnité pour les travaux exécutés dans l’eau avec des bottes : 3,75 F
-– Travaux d’élagage (hauteur plus de six mètres) : 3,50 F
-– Travaux avec marteau-piqueur : 5,00 F.
+– Indemnité pour les travaux exécutés dans l’eau avec des bottes : 3,75 francs
+– Travaux d’élagage (hauteur plus de six mètres) : 3,50 francs
+– Travaux avec marteau-piqueur : 5,00 francs.
 2. Pour la pose d’émulsion à chaud ou à froid, l’employeur fournit l’équipement adéquat.
 Art. 13 – Indemnités de repas, transport et subsistance
 1. Dans la zone urbaine, (zones 11-12 des TPG, selon le plan ci-joint), l’employé mangeant sur le chantier ou à l’établissement, ou dans les environs immédiats, reçoit une indemnité
-de repas de 15 F par jour.
-2. Au-delà de cette zone, le travailleur reçoit une indemnité globale de déplacement et de repas de 21 F (10,50 F par demi-journée).
-Lorsque le transport est effectué par l’entreprise, sur les heures de travail, seule l’indemnité de repas est accordée (15 F).
-Lorsque l’employé utilise les transports mis à disposition par l’entreprise en dehors des heures de travail, la prime de déplacement est amputée de 6 F. L’indemnité de repas de
-15 F reste acquise.
+de repas de 15 francs par jour.
+2. Au-delà de cette zone, le travailleur reçoit une indemnité globale de déplacement et de repas de 21 francs (10,50 francs par demi-journée).
+Lorsque le transport est effectué par l’entreprise, sur les heures de travail, seule l’indemnité de repas est accordée (15 francs).
+Lorsque l’employé utilise les transports mis à disposition par l’entreprise en dehors des heures de travail, la prime de déplacement est amputée de 6 francs. L’indemnité de repas
+de 15 francs reste acquise.
 3. Lorsque le travailleur est obligé de loger au lieu de travail, l’employeur lui rembourse tous les frais imposés par l’exécution du travail et les dépenses nécessaires pour son
 entretien (article 327a CO). Il a droit à un billet d’aller et retour tous les 15 jours, aux frais de l’employeur. Au-delà de 100 kms, le travailleur ne pourra rentrer que tous les mois.
 Exceptionnellement, pour ces travaux éloignés, les heures normales de travail passées en voyage seront payées au tarif ordinaire.
 4. Pour les entreprises de campagne, la zone prévue pour la zone urbaine est remplacée par une zone comprise dans un rayon de 4 kms à partir du siège de l’entreprise.
 5. Est considérée comme entreprise de campagne celle dont le siège est situé en dehors de la zone de 4 kms de l’Ile Rousseau.
 6. Tous les déplacements hors du canton non prévus ci-dessus sont réglés de gré à gré, en tenant compte du temps que le travailleur doit mettre pour se rendre sur le chantier.
-7. Les indemnités kilométriques pour les travailleurs, qui utilisent leur propre véhicule à la demande de l’employeur, sont fixées au minimum à 0,60 F le km pour les automobiles,
-0,30 F le km pour les motos et 0,20 F le km pour les vélomoteurs.
+7. Les indemnités kilométriques pour les travailleurs, qui utilisent leur propre véhicule à la demande de l’employeur, sont fixées au minimum à 0,60 franc le km pour les automobiles,
+0,30 franc le km pour les motos et 0,20 franc le km pour les vélomoteurs.
 Art. 14 – Absences
 Les travailleurs ont droit à une indemnité pour perte de salaire en cas d’absences justifiées pour les motifs suivants :
 a) mariage du travailleur, naissance d’un enfant : 2 jours
@@ -263,7 +525,10 @@ La perte de salaire résultant d’absences justifiées est compensée à 100% p
 14.1 – Avis de retour
 En cas d’absence prolongée, le travailleur devra avertir son employeur 24 heures avant la reprise du travail.
 
-Chapitre 4Prestations sociales
+Chapitre 4
+
+Prestations sociales
+
 Art. 15 – Vacances
 15.1 – Droit aux vacances
 L’employeur accorde aux travailleurs 5 semaines de vacances annuelles payées sur une période s’étendant du 1 er juillet au 30 juin de chaque année.
@@ -285,6 +550,7 @@ Les vacances se règlent sur la base de 42 heures ½ de travail par semaine de 5
 15.3 – Fermeture annuelle
 Les entreprises qui procèdent à une fermeture annuelle pour cause de vacances doivent en informer le personnel avant le 28 février de chaque année, en indiquant exactement la ou
 les dates de fermeture choisies.
+
 Art. 16 – Jours fériés
 Les jours fériés payés sont les suivants :
 1 er janvier, 2 janvier, Vendredi-Saint, Lundi de Pâques, Ascension, Lundi de Pentecôte, 1 er Août, Jeûne genevois (a), Noël, 31 décembre.
@@ -308,10 +574,12 @@ Art. 18 – Allocations familiales
 Les travailleurs assujettis à la loi genevoise sur les allocations familiales ont droit aux prestations fixées par la loi et les statuts ou règlements de la caisse de compensation.
 Le versement des allocations est assuré par la caisse de compensation concernée à laquelle est obligatoirement affilié l’employeur.
 
-Chapitre 5Assurances
+Chapitre 5
+
+Assurances
+
 Art. 19 – Assurance-maladie
 19.1 – Perte de salaire
-
 Les employeurs sont tenus d’assurer les travailleurs contre les risques de perte de gain due à la maladie, pour le versement d’une indemnité journalière correspondant au 80% du
 salaire pendant une durée d’au moins 730 jours pendant une période de 900 jours, par le biais d’un contrat géré paritairement.
 19.2 – Indemnité journalière
@@ -320,11 +588,7 @@ L’indemnité journalière est garantie dès le 2 e jour de l’incapacité de 
 La prime est fixée en pourcentage du salaire brut. Elle est supportée à raison des deux tiers par l’employeur et le tiers restant est retenu aux travailleurs.
 19.4 – Droit au salaire
 Sous réserve des cas de travailleurs non assurables , moyennant le versement de la prime, l’employeur est libéré de toute obligation, conformément à l’article 324a CO.
-19.5 – Frais médicaux et pharmaceutiques
-Les employeurs veilleront à ce que tous les travailleurs soient assurés pour une couverture des frais médicaux et pharmaceutiques selon les normes fixées par la loi fédérale (LAMal).
-Les entreprises soumises à la présente convention versent aux travailleurs une participation de 100 F par mois au minimum sur la prime de l’assurance des frais médicaux et
-pharmaceutiques
-Cette participation de 100 F par mois doit figurer sur le bulletin de salaire .
+19.5(2)
 Art. 20 – Assurance-accidents
 Tous les travailleurs soumis au contrat collectif sont assurés par leur employeur contre les suites d’accidents professionnels et non professionnels.
 20.1 – Indemnité journalière
@@ -347,7 +611,10 @@ Tout chantier important sera muni d’une pharmacie contenant le matériel néce
 Art. 24 – Formation professionnelle
 Les parties contractantes s’engagent à mettre en application un projet de formation professionnelle.
 
-Chapitre 6Dispositions d’application
+Chapitre 6
+
+Dispositions d’application
+
 Art. 25 – Caisse de compensation
 Pour assurer une égale répartition des prestations mises à la charge des employeurs à teneur des articles 14, 15, 16, 17, 18 de la présente convention, chaque association patronale
 dispose d’une caisse de compensation professionnelle.
@@ -358,8 +625,15 @@ Outre les membres des associations professionnelles, qui sont d’office affili�
 En cas de refus d’une inscription ou d’une radiation par une caisse de compensation, celle-ci en informe la Commission paritaire des entrepreneurs de parcs et jardins, pépiniéristes
 et arboriculteurs ainsi que les autres caisses de compensation.
 Les caisses de compensation sont solidairement tenues de refuser une demande d’inscription présentée par un employeur s’il a été écarté par l’une d’entre elles pour :
-– non-paiement des cotisations sociales
-– agissements contraires aux règles de l’éthique de la profession (infraction grave envers les dispositions de la convention collective).
+
+–
+
+non-paiement des cotisations sociales
+
+–
+
+agissements contraires aux règles de l’éthique de la profession (infraction grave envers les dispositions de la convention collective).
+
 Toute contestation relative aux droits et obligations des entreprises astreintes à contribuer à la caisse de compensation est tranchée sur la base du règlement de cette institution.
 Lorsqu’une entreprise ne remplissant pas régulièrement ses obligations envers la caisse de compensation a fait l’objet d’une mise en demeure de la part de la commission paritaire
 professionnelle et que cette mise en demeure est restée sans effet, la commission paritaire professionnelle peut constater une violation de la présente convention et prendre en
@@ -382,14 +656,16 @@ Les caisses de compensation professionnelles garantissent la répartition trimes
 après déduction d’une participation aux frais d’administration.
 La commission paritaire décide seule de l’utilisation des fonds et en assume la gestion, conformément au règlement d’application.
 
-Chapitre 7Obligations des employeurs et des travailleurs
+Chapitre 7
+
+Obligations des employeurs et des travailleurs
+
 Art. 27 – Travail au noir
 27.1 – Principe
 Les employeurs et les travailleurss’engagent, sur la base de la convention collective de travail, à renoncer à faire exécuter ou à exécuter un quelconque travail pour un tiers, rémunéré
 ou non, en dehors des heures de travail ou pendant les vacances, ainsi que tout travail non déclaré aux assurances sociales.
 27.2 – Résiliation du contrat
 Toute infraction à l’article 28.1, constitue un juste motif de résiliation immédiate du contrat de travail au sens de l’article 337 CO.
-
 27.3 – Peines conventionnelles
 En cas de violation de l’interdiction de travail au noir, les employeurs ou les travailleurs fautifs seront convoqués devant la commission paritaire. Les sanctions sont prévues selon
 l’article 33.
@@ -418,7 +694,10 @@ Art. 32 – Conditions minimales
 Les conditions de salaire et de travail des employés, qui sont supérieures aux minima fixés par la présente convention collective de travail, lors de son entrée en vigueur, restent
 acquises.
 
-Chapitre 8Dispositions générales
+Chapitre 8
+
+Dispositions générales
+
 Art. 33 – Commission paritaire professionnelle
 Une commission paritaire professionnelleest instituée pour veiller au respect des présentes dispositions par les entreprises ou les travailleurs assujettis. Elle arrête notamment la
 répartition annuelle du chèque horaire fixé à l’article premier.
@@ -429,11 +708,12 @@ commission paritaire professionnelle.
 La présidence et le secrétariat de la commission paritaire professionnelle sont assumés respectivement par l’association patronale et les syndicats des travailleurs signataires de la
 présente convention.
 Toute infraction aux présentes dispositions ainsi qu’aux dispositions prises par la commission paritaire professionnelle , est passible, selon l’importance, d’une amende pouvant aller
-jusqu’à 5 000 F par cas.
+jusqu’à 5 000 francs par cas.
 La commission paritaire professionnelle peut aussi décider de demander à la caisse de compensation concernée, de compenser les amendes infligées par la suppression
 momentanée de certaines prestations sociales dues en vertu de la présente convention.
 Les décisions de la commission paritaire professionnelle sont susceptibles de recours dans les 30 jours à la Chambre des relations collectives de travail du canton de Genève,
 constituée en tribunal arbitral.
+
 Le produit des amendes est attribué au Fonds paritaire géré par la commission paritaire professionnelle.
 Art. 34 – Différends collectifs
 Les différends intervenant entre les parties au sujet de l’application ou de l’interprétation de la présente convention doivent être soumis à la commission paritaire. Cette requête doit
@@ -468,10 +748,13 @@ vigueur
 01.01.2015
 
 18.03.2015
+14.03.2018
 
 01.05.2015
+01.05.2018
 
 a. ad 1, 16 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification :
+Modifications :
 1. n.t. : 8
+2. n.t. : 8; a. : 19/5
