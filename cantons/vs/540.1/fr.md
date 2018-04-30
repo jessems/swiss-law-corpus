@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.1/versions/2119/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.1/versions/2427/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la protection contre l'incendie et les éléments naturels
 
 (LPIEN)
 
-du 18.11.1977 (état 01.01.2018)
+du 18.11.1977 (état 01.05.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -79,7 +79,7 @@ ordonne:
 
 <sup>3</sup> Le Conseil d'Etat arrête, par voie d'ordonnance, les prescriptions techniques applicables pour la prévention contre les incendies ainsi que les moyens d'information systématique de la population et la collaboration avec les autres instances compétentes. \*
 
-<sup>4</sup> Lorsque les circonstances l'exigent, par exemple en période de sécheresse, le Conseil d'Etat peut, par publication au Bulletin officiel et par lettre adressée aux autorités communales concernées, interdire ou limiter l'usage de feux ou de feux d'artifice en plein air sur tout ou partie du territoire cantonal. \*
+<sup>4</sup> Lorsque les circonstances l'exigent, par exemple en période de sécheresse, le département interdit ou limite, par publication dans le Bulletin officiel et par lettre adressée aux autorités communales concernées, l'usage de feux ou de feux d'artifice en plein air sur tout ou partie du territoire cantonal. \*
 
 <sup>5</sup> Dans les limites fixées par le droit fédéral, les communes municipales sont compétentes pour fixer des mesures spéciales d'entretien des propriétés, notamment en ce qui concerne l'élimination des herbes sèches. \*
 
@@ -221,7 +221,7 @@ ordonne:
 
 ###### Art. 22 \* Organisation
 
-<sup>1</sup> La commune municipale peut incorporer dans ce service des personnes âgées de 20 à 50 ans et, sur une base volontaire, dès l'âge de 18 ans déjà. Le Conseil d'Etat peut adapter la limite d'âge supérieure pour tenir compte de la législation fédérale sur la protection civile.
+<sup>1</sup> La commune municipale peut incorporer dans ce service des personnes âgées de 20 à 50 ans. Sur une base volontaire, l'incorporation est possible dès l'âge de 18 ans et au-delà de 50 ans. \*
 
 <sup>2</sup> Le service du feu doit être accompli personnellement; une suppléance est exclue.
 
@@ -439,7 +439,7 @@ ordonne:
 
 ###### Art. 42 Peines et autorités compétentes
 
-<sup>1</sup> Les infractions à la présente loi constituent des contraventions passibles d'une amende de 5'000 francs au plus. \*
+<sup>1</sup> Les infractions à la présente loi et aux décisions d'exécution qui en découlent constituent des contraventions passibles d'une amende de 20'000 francs au plus. \*
 
 <sup>2</sup> Le département est compétent pour la répression de ces infractions. \*
 
@@ -668,6 +668,9 @@ RCV RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | 13.11.2014 | 01.05.2015 | Titre T2 | introduit | BO/Abl. 51/2014, 16/2015 |
 | 13.11.2014 | 01.05.2015 | Art. T2-1 | introduit | BO/Abl. 51/2014, 16/2015 |
 | 10.11.2016 | 01.01.2018 | Art. 39 al. 1 | modifié | BO/Abl. 49/2016, 34/2017 |
+| 14.12.2017 | 01.05.2018 | Art. 6 al. 4 | modifié | BO/Abl. 2/2018, 16/2018 |
+| 14.12.2017 | 01.05.2018 | Art. 22 al. 1 | modifié | BO/Abl. 2/2018, 16/2018 |
+| 14.12.2017 | 01.05.2018 | Art. 42 al. 1 | modifié | BO/Abl. 2/2018, 16/2018 |
 
 # Tableau des modifications par disposition
 
@@ -687,6 +690,7 @@ RCV RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | Art. 6 al. 3 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
 | Art. 6 al. 4 | 19.05.1999 | 01.01.2000 | introduit | BO/Abl. 27/1999 |
 | Art. 6 al. 4 | 16.09.2004 | 01.01.2005 | modifié | BO/Abl. 41/2004, 3/2005 |
+| Art. 6 al. 4 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
 | Art. 6 al. 5 | 16.09.2004 | 01.01.2005 | introduit | BO/Abl. 41/2004, 3/2005 |
 | Art. 7 al. 1 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
 | Art. 7 al. 2 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
@@ -729,6 +733,7 @@ RCV RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | Titre 5 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
 | Art. 21 | 19.05.1999 | 01.01.2000 | révisé totalement | BO/Abl. 27/1999 |
 | Art. 22 | 19.05.1999 | 01.01.2000 | révisé totalement | BO/Abl. 27/1999 |
+| Art. 22 al. 1 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
 | Art. 23 | 19.05.1999 | 01.01.2000 | révisé totalement | BO/Abl. 27/1999 |
 | Art. 24 | 19.05.1999 | 01.01.2000 | révisé totalement | BO/Abl. 27/1999 |
 | Art. 25 | 19.05.1999 | 01.01.2000 | révisé totalement | BO/Abl. 27/1999 |
@@ -790,6 +795,7 @@ RCV RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | Titre 10 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
 | Art. 42 al. 1 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
 | Art. 42 al. 1 | 13.11.2014 | 01.05.2015 | modifié | BO/Abl. 51/2014, 16/2015 |
+| Art. 42 al. 1 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
 | Art. 42 al. 2 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |
 | Art. 42 al. 2 | 13.11.2014 | 01.05.2015 | modifié | BO/Abl. 51/2014, 16/2015 |
 | Art. 42 al. 3 | 19.05.1999 | 01.01.2000 | modifié | BO/Abl. 27/1999 |

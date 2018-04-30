@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.1/versions/2119/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.1/versions/2427/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zum Schutz gegen Feuer und Naturelemente
 
 (GSFN)
 
-vom 18.11.1977 (Stand 01.01.2018)
+vom 18.11.1977 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -79,7 +79,7 @@ beschliesst:
 
 <sup>3</sup> Der Staatsrat erlässt auf dem Verordnungsweg die anwendbaren technischen Vorschriften zur Vorbeugung gegen Brände, die regelmässige Information der Bevölkerung und die Zusammenarbeit mit den übrigen zuständigen Instanzen. \*
 
-<sup>4</sup> Wenn es die Umstände erfordern, zum Beispiel bei Trockenperioden, kann der Staatsrat das Anzünden von Feuern oder Feuerwerkskörpern im Freien auf dem gesamten Kantonsgebiet oder Teilen davon verbieten oder beschränken. Dieser Entscheid muss im Amtsblatt veröffentlicht und mit einem Schreiben den betroffenen Gemeindebehörden mitgeteilt werden. \*
+<sup>4</sup> Wenn es die Umstände erfordern, zum Beispiel während Trockenperioden, verbietet oder beschränkt das Departement das Anzünden von Feuern oder Feuerwerkskörpern im Freien auf dem gesamten oder auf einem Teil des Kantonsgebiets. Dieser Entscheid muss im Amtsblatt veröffentlicht und den betroffenen Gemeindebehörden mit einem Schreiben mitgeteilt werden. \*
 
 <sup>5</sup> Im Rahmen des Bundesrechts sind die Munizipalgemeinden zuständig zum Erlass besonderer Massnahmen betreffend den Unterhalt des Eigentums, namentlich in Bezug auf die Beseitigung von dürrem Gras. \*
 
@@ -221,7 +221,7 @@ beschliesst:
 
 ###### Art. 22 \* Ausgestaltung
 
-<sup>1</sup> Die Gemeinde kann Personen zwischen dem erfüllten 20. und 50. Altersjahr, auf freiwilliger Basis ab dem erfüllten 18. Altersjahr, für Feuerwehrdienstleistungen einsetzen. Zur Harmonisierung mit den Bestimmungen des eidg. Zivilschutzrechtes kann der Staatsrat die obere Altersgrenze anpassen.
+<sup>1</sup> Die Gemeinde kann Personen zwischen dem 20. und 50. Altersjahr für Feuerwehrdienstleistungen einsetzen. Auf freiwilliger Basis kann ab dem 18. und nach dem 50. Altersjahr Feuerwehrdienst geleistet werden. \*
 
 <sup>2</sup> Der Feuerwehrdienst ist persönlich zu leisten; eine Stellvertretung ist ausgeschlossen.
 
@@ -439,7 +439,7 @@ beschliesst:
 
 ###### Art. 42 Strafen und zuständige Behörden
 
-<sup>1</sup> Zuwiderhandlungen gegen das vorliegende Gesetz bilden Übertretungen, die mit einer Busse von höchstens 5'000 Franken bestraft werden. \*
+<sup>1</sup> Zuwiderhandlungen gegen das vorliegende Gesetz und die darauf gestützten Ausführungsentscheide bilden Übertretungen, die mit einer Busse von höchstens 20'000 Franken bestraft werden. \*
 
 <sup>2</sup> Das Departement ist für die Bestrafung dieser Zuwiderhandlungen zuständig. \*
 
@@ -668,6 +668,9 @@ CSW RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | 13.11.2014 | 01.05.2015 | Titel T2 | eingefügt | BO/Abl. 51/2014, 16/2015 |
 | 13.11.2014 | 01.05.2015 | Art. T2-1 | eingefügt | BO/Abl. 51/2014, 16/2015 |
 | 10.11.2016 | 01.01.2018 | Art. 39 Abs. 1 | geändert | BO/Abl. 49/2016, 34/2017 |
+| 14.12.2017 | 01.05.2018 | Art. 6 Abs. 4 | geändert | BO/Abl. 2/2018, 16/2018 |
+| 14.12.2017 | 01.05.2018 | Art. 22 Abs. 1 | geändert | BO/Abl. 2/2018, 16/2018 |
+| 14.12.2017 | 01.05.2018 | Art. 42 Abs. 1 | geändert | BO/Abl. 2/2018, 16/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -687,6 +690,7 @@ CSW RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | Art. 6 Abs. 3 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
 | Art. 6 Abs. 4 | 19.05.1999 | 01.01.2000 | eingefügt | BO/Abl. 27/1999 |
 | Art. 6 Abs. 4 | 16.09.2004 | 01.01.2005 | geändert | BO/Abl. 41/2004, 3/2005 |
+| Art. 6 Abs. 4 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
 | Art. 6 Abs. 5 | 16.09.2004 | 01.01.2005 | eingefügt | BO/Abl. 41/2004, 3/2005 |
 | Art. 7 Abs. 1 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
 | Art. 7 Abs. 2 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
@@ -729,6 +733,7 @@ CSW RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | Titel 5 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
 | Art. 21 | 19.05.1999 | 01.01.2000 | totalrevidiert | BO/Abl. 27/1999 |
 | Art. 22 | 19.05.1999 | 01.01.2000 | totalrevidiert | BO/Abl. 27/1999 |
+| Art. 22 Abs. 1 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
 | Art. 23 | 19.05.1999 | 01.01.2000 | totalrevidiert | BO/Abl. 27/1999 |
 | Art. 24 | 19.05.1999 | 01.01.2000 | totalrevidiert | BO/Abl. 27/1999 |
 | Art. 25 | 19.05.1999 | 01.01.2000 | totalrevidiert | BO/Abl. 27/1999 |
@@ -790,6 +795,7 @@ CSW RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | Titel 10 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
 | Art. 42 Abs. 1 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
 | Art. 42 Abs. 1 | 13.11.2014 | 01.05.2015 | geändert | BO/Abl. 51/2014, 16/2015 |
+| Art. 42 Abs. 1 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
 | Art. 42 Abs. 2 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
 | Art. 42 Abs. 2 | 13.11.2014 | 01.05.2015 | geändert | BO/Abl. 51/2014, 16/2015 |
 | Art. 42 Abs. 3 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
