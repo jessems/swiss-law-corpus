@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.621"
 title: "Reglement über die Lektionspläne für die Volksschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/80906/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/80910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16382"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 413.621
 Reglement über die Lektionspläne für
 die Volksschule
-Vom 9. Mai 2011 (Stand 1. August 2012)
+Vom 9. Mai 2011 (Stand 1. Mai 2018)
 
 Das Volksschulamt
 gestützt auf die §§ 10 und 80 des Volksschulgesetzes vom 14. September
@@ -39,10 +39,9 @@ Auskunft über die Unterrichtszeiten von Lehrpersonen, Schüler und Schülerinne
 Die Verteilung der Fächer auf die einzelnen Lektionen sind wie folgt aufzuzeigen, diese gelten als Richtgrösse und Orientierungshilfe für die Schülerinnen und Schüler sowie der Eltern:
 a)*
 Kindergarten: Allgemeiner Unterricht.
-b)*
-Primarstufe: Allgemeiner Unterricht, Turnen, Werken und Religion.
+b)* Primarschule: Allgemeiner Unterricht, Turnen, Werken und Religion.
 c)*
-Sekundarstufe I: Fächer gemäss Fächerkanon des jeweiligen Schultyps.
+Sekundarschule: Fächer gemäss Fächerkanon des jeweiligen Schultyps.
 3
 Die Lektionspläne sind ausgewogen zu gestalten. Die Fächer sowie die
 freien Nachmittage sind pädagogisch sinnvoll auf die Schultage zu verteilen.
@@ -63,6 +62,7 @@ GS 2011, 17
 413.621
 § 3
 Lektionspläne im Speziellen
+1
 Für die Gestaltung der Lektionspläne sind folgende Vorschriften zu beachten:
 a)
 Grundsätzlich sind Lektionspläne für ein ganzes Schuljahr zu erstellen.
@@ -77,14 +77,13 @@ Abstimmung auf die Fahrpläne des öffentlichen Verkehrs um bis zu
 d)
 Den Schülern und Schülerinnen ist mindestens ein schulfreier Nachmittag zu gewähren.
 e)
-Eine Lektion dauert 45 Minuten (§ 352 GAV1)). An Schulhalbtagen
-mit zwei Lektionen müssen gesamthaft Pausen von mindestens 5
-Minuten, bei drei Lektionen von mindestens 20 Minuten, bei vier
-Lektionen von mindestens 25 und bei fünf Lektionen von mindestens 30 Minuten eingehalten werden.
+Eine Lektion dauert 45 Minuten (§ 352 GAV 1)). An Schulhalbtagen
+mit zwei Lektionen müssen gesamthaft Pausen von mindestens 5 Minuten, bei drei Lektionen von mindestens 20 Minuten, bei vier Lektionen von mindestens 25 und bei fünf Lektionen von mindestens 30
+Minuten eingehalten werden.
 f)*
-Das Blockzeitenmodell mit vier Lektionen kann um eine halbe Lektion oder um 27 Minuten oder ab der 5. Klasse der Primarschule um
-eine ganze Lektion erweitert werden. Die Kommunale Aufsichtsbehörde entscheidet über die Erweiterung und legt fest, ab welcher
-Klasse dies gilt. Die Erweiterung betrifft alle Schultage der Woche.
+Das Blockzeitenmodell mit vier Lektionen kann erweitert werden.
+Die Erweiterung betrifft alle Schultage der Woche. Pro Schulträger
+sind höchstens zwei Modelle möglich. Die kommunale Aufsichtsbehörde entscheidet über die Erweiterung.
 g)*
 Kindergarten: Muss die Kindergartenlehrperson die Kinder jeden
 Tag während der Pausen beaufsichtigen, gilt diese begleitete Pause
@@ -100,8 +99,6 @@ ordentlichen Schulzeit einzuräumen. Eine allfällige zweite Lektion wird
 nach Möglichkeit auf eine Randstunde gelegt, sofern diese nicht von der
 Schule beansprucht wird. In Absprache mit den Landeskirchen kann der
 Schulleiter bzw. die Schulleiterin andere Organisationsformen festlegen.
-1
-
 § 4
 Aufstellung und Genehmigung der Lektionspläne
 1
@@ -114,6 +111,7 @@ Fachlehrpersonen, Religionslehrpersonen, Lehrpersonen für Sprache und
 Kultur eines ausländischen Staates sind vor der Festsetzung der von ihnen
 zu erteilenden Lektionen und vor der Erstellung des Gesamtlektionsplans
 anzuhören.
+
 1)
 
 2
@@ -123,15 +121,11 @@ BGS 126.3.
 413.621
 4
 
-Mit der Unterzeichnung des Gesamtlektionenplans bestätigt der Schulleiter bzw. die Schulleiterin die Richtigkeit der Lektionspläne bezüglich Unterrichtszeiten, Pflichtpensum und Verteilung der Lektionen. Er bzw. sie
-stellt den Gesamtlektionsplan bis spätestens 31. August der kantonalen
-Aufsichtsbehörde zu.*
+Mit der Unterzeichnung des Gesamtlektionenplans bestätigt der Schulleiter bzw. die Schulleiterin die Richtigkeit der Lektionspläne bezüglich Unterrichtszeiten, Pflichtpensum und Verteilung der Lektionen.*
 § 5
 Einhaltung der Lektionspläne
-Für die Einhaltung der Lektionspläne ist der Schulleiter bzw. die Schulleiterin zuständig.
-
 1
-
+Für die Einhaltung der Lektionspläne ist der Schulleiter bzw. die Schulleiterin zuständig.
 § 6*
 
 …
@@ -152,6 +146,10 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+08.12.2017
+08.12.2017
+08.12.2017
+08.12.2017
 
 4
 
@@ -164,6 +162,10 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 
 Element
 § 2 Abs. 2, a)
@@ -174,6 +176,10 @@ Element
 § 4 Abs. 1
 § 4 Abs. 4
 §6
+§ 2 Abs. 2, b)
+§ 2 Abs. 2, c)
+§ 3 Abs. 1, f)
+§ 4 Abs. 4
 
 Änderung
 geändert
@@ -184,6 +190,10 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2012, 47
@@ -194,45 +204,65 @@ GS 2012, 47
 GS 2012, 47
 GS 2012, 47
 GS 2012, 47
+GS 2017, 55
+GS 2017, 55
+GS 2017, 55
+GS 2017, 55
 
 413.621
 * Änderungstabelle - Nach Artikel
 Element
 § 2 Abs. 2, a)
 § 2 Abs. 2, b)
+§ 2 Abs. 2, b)
 § 2 Abs. 2, c)
+§ 2 Abs. 2, c)
+§ 3 Abs. 1, f)
 § 3 Abs. 1, f)
 § 3 Abs. 1, g)
 § 4 Abs. 1
+§ 4 Abs. 4
 § 4 Abs. 4
 §6
 
 Beschluss
 27.06.2012
 27.06.2012
+08.12.2017
+27.06.2012
+08.12.2017
+27.06.2012
+08.12.2017
 27.06.2012
 27.06.2012
 27.06.2012
-27.06.2012
-27.06.2012
+08.12.2017
 27.06.2012
 
 Inkrafttreten
 01.08.2012
 01.08.2012
+01.05.2018
+01.08.2012
+01.05.2018
+01.08.2012
+01.05.2018
 01.08.2012
 01.08.2012
 01.08.2012
-01.08.2012
-01.08.2012
+01.05.2018
 01.08.2012
 
 Änderung
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -240,11 +270,15 @@ aufgehoben
 GS Fundstelle
 GS 2012, 47
 GS 2012, 47
+GS 2017, 55
+GS 2012, 47
+GS 2017, 55
+GS 2012, 47
+GS 2017, 55
 GS 2012, 47
 GS 2012, 47
 GS 2012, 47
-GS 2012, 47
-GS 2012, 47
+GS 2017, 55
 GS 2012, 47
 
 5
