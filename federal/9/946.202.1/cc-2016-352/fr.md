@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordonnance du 3 juin 2016 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrôle des biens utilisables à des fins
 civiles et militaires, des biens militaires spécifiques et
 des biens stratégiques
 (Ordonnance sur le contrôle des biens, OCB)
-du 3 juin 2016 (Etat le 1er mai 2017)
+du 3 juin 2016 (Etat le 1er mai 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 1996 sur le contrôle des biens (LCB)1,
@@ -701,15 +701,15 @@ ch. II 22, 2011 3981, 2012 1703 annexe 6 ch. II 1 1773 6781 app. 2 ch. 4, 2014 2
 O sur le contrôle de biens
 
 946.202.1
-Annexes 1 à 313
+Annexes 1 et 213
 (art. 2, al. 2, et 3, al. 1 et 2)
 
 13
 
-Les annexes 1 à 3 ne sont pas publiées au RO (RO 2017 2629).
-Téléchargement: www.seco.admin.ch > Economie extérieure et Coopération économique
-> Contrôles à l’exportation et sanctions > Produit industriels et biens militaires
-spécifiques > Bases légales et listes des biens.
+Ces annexes ne sont pas publiées au RO (RO 2017 2629, 2018 1253).
+Téléchargement: www.seco.admin.ch > Economie extérieure et Coopération
+économique > Contrôles à l’exportation et sanctions > Produit industriels et biens
+militaires spécifiques > Bases légales et listes des biens.
 
 11
 
@@ -717,39 +717,26 @@ spécifiques > Bases légales et listes des biens.
 
 Commerce extérieur
 
+Annexe 314
+(art. 3, al. 1)
+
+14
+
+12
+
+Cette annexe n’est pas publiée au RO (RO 2017 2629).
+Téléchargement: www.seco.admin.ch > Economie extérieure et Coopération
+économique > Contrôles à l’exportation et sanctions > Produit industriels et biens
+militaires spécifiques > Bases légales et listes des biens.
+
+O sur le contrôle de biens
+
+946.202.1
 Annexe 4
 (art. 3, al. 1)
 
 Biens stratégiques
 La présente annexe ne comporte encore aucune entrée.
-
-12
-
-O sur le contrôle de biens
-
-946.202.1
-Annexe 5
-(art. 3, al. 1)
-
-Biens soumis au régime national de contrôle à l’exportation
-
-14
-15
-
-1.
-
-Les armes, les éléments essentiels d’armes, les accessoires d’armes, les munitions et les éléments de munitions au sens de la LArm qui ne sont pas
-soumis à la législation sur le matériel de guerre ni visés à l’annexe 3. Sont
-exemptés du trafic à titre non professionnel les couteaux et les poignards
-selon l’art. 7 de l’ordonnance du 2 juillet 2008 sur les armes14.
-
-2.
-
-Les matières explosives et la poudre de guerre au sens de la loi du 25 mars
-1977 sur les explosifs15 qui ne sont pas soumises à la législation sur le matériel de guerre ni visées aux annexes 2 et 3.
-
-RS 514.541
-RS 941.41
 
 13
 
@@ -757,6 +744,34 @@ RS 941.41
 
 Commerce extérieur
 
+Annexe 5
+(art. 3, al. 1)
+
+Biens soumis au régime national de contrôle à l’exportation
+
+15
+16
+
+14
+
+1.
+
+Les armes, les éléments essentiels d’armes, les accessoires d’armes, les munitions et les éléments de munitions au sens de la LArm qui ne sont pas
+soumis à la législation sur le matériel de guerre ni visés à l’annexe 3. Sont
+exemptés du trafic à titre non professionnel les couteaux et les poignards
+selon l’art. 7 de l’ordonnance du 2 juillet 2008 sur les armes15.
+
+2.
+
+Les matières explosives et la poudre de guerre au sens de la loi du 25 mars
+1977 sur les explosifs16 qui ne sont pas soumises à la législation sur le matériel de guerre ni visées aux annexes 2 et 3.
+
+RS 514.541
+RS 941.41
+
+O sur le contrôle de biens
+
+946.202.1
 Annexe 6
 (art. 4, let. c)
 
@@ -796,11 +811,12 @@ Slovénie
 Suède
 République tchèque
 Cité du Vatican
-14
-
-O sur le contrôle de biens
+15
 
 946.202.1
+
+Commerce extérieur
+
 Annexe 7
 (art. 12, al. 1)
 
@@ -835,21 +851,26 @@ République tchèque
 Turquie
 Ukraine
 
-15
+16
+
+O sur le contrôle de biens
 
 946.202.1
-
-Commerce extérieur
-
 Annexe 8
 (art. 30)
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit:
-…16
+…17
 
-16
-
-16
+17
 
 Les mod. peuvent être consultées au RO 2016 2195.
+
+17
+
+946.202.1
+
+18
+
+Commerce extérieur

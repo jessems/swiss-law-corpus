@@ -4,8 +4,8 @@ sr: "946.202.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 lang: "en"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20170501-en-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20180501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20180501-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on the Export, Import and Transit of Dual Use Goods,
 Specific Military Goods and Strategic Goods
 (Goods Control Ordinance, GCO)
-of 3 June 2016 (Status as of 1 May 2017)
+of 3 June 2016 (Status as of 1 May 2018)
 
 The Swiss Federal Council,
 based on the Goods Control Act of 13 December 19961 (GCA),
@@ -36,6 +36,7 @@ Subject matter and scope of application
 1 This Ordinance regulates the control of the export, import, transit and brokerage
 
 of:
+
 a.
 
 nuclear goods, goods usable for civilian and military purposes (dual-use
@@ -100,6 +101,7 @@ Licence requirements
 accordance with Annex 3, strategic goods in accordance with Annex 4 or goods
 subject to national export controls in accordance with Annex 5 requires an export
 licence from the State Secretariat for Economic Affairs (SECO).
+
 2 Any person who wishes to export nuclear goods in accordance with Annex 2 Part 1
 
 with the export control numbers (ECN) 0C001 or 0C002 requires a licence from the
@@ -107,6 +109,7 @@ Swiss Federal Office of Energy (SFOE). The foregoing also applies to goods with
 ECN 0D001 or 0E001 where they are software or technology for goods with ECN
 0C001 or 0C002. In these cases, the SFOE takes the place of SECO in relation to the
 application of the other provisions of this Ordinance.
+
 3 Any person who wishes to export goods that comprise parts and components of a
 
 good in accordance with Annex 2 or 3 requires a licence from SECO if the parts and
@@ -198,6 +201,7 @@ cases.
 2 Where the licence is for a legal entity, the applicant must provide SECO with proof
 
 of reliable internal controls on compliance with the export control regulations.
+
 3 For the export of firearms, their parts and components and accessories as well as
 
 ammunition and ammunition parts and components an import certificate from the
@@ -215,16 +219,18 @@ a.
 
 are intended for the development, manufacture, use, passing on or deployment of NBC weapons;
 
+3
+
+946.202.1
+
+Foreign Trade
+
 b.
 
 contribute to the conventional armament in a State to an extent that leads to
 increased regional tension or instability or an escalation in an armed conflict;
-3
 
-946.202.1
 c.
-
-Foreign Trade
 
 will not remain in the possession of the declared end recipient.
 
@@ -293,17 +299,19 @@ Additional requirements for granting a general export licence
 
 Swiss or Liechtenstein commercial register. Universities and public institutions are
 exempt from this requirement.
+
 2 The natural person or the officers of the legal entity making the application must
 
 not have received a legally binding conviction in the two years prior to filing of the
 application for offences against:
-a.
 
 4
 
-the GCA;
-
 Goods Control Ordinance
+
+a.
+
+the GCA;
 
 b.
 
@@ -409,9 +417,11 @@ Details require for the export
 1 Any person who exports goods under a licence must indicate the licence number
 
 on the customs declaration.
+
 2 In the case of a general export licence, the commercial documents that relate to the
 
 export must be marked: «These goods are subject to international export controls».
+
 3 Any person who exports goods covered by Customs Tariff chapters9 28–29, 30
 
 (only tariff numbers 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (only tariff
@@ -425,15 +435,18 @@ Proof and retention of documents
 1 If requested by SECO, the exporter must be able to prove at any time by means of
 
 the relevant documents that no export licence is required
+
 2 In the case of exports under a general export licence, SECO may request infor-
 
 mation about the end use of the goods at any time.
+
 3 In the case of the export of firearms, their parts and components and accessories,
 
 the import certificate from the destination state or proof that no import certificate
 was required must be submitted to SECO on request.
 4 All essential documents relating to the export must be retained for ten years after
-customs clearance and must be submitted to the responsible authorities on request
+
+customs clearance and must be submitted to the responsible authorities on request.
 
 9
 
@@ -458,7 +471,6 @@ Requirements and documents for import licences and import
 certificates
 
 1 Import licences and import certificates are only issued to natural persons or legal
-
 entities that are domiciled or have their registered office or permanent establishment
 on Swiss customs territory or in a Swiss customs-free zone.
 2 SECO may request the following documents in particular:
@@ -509,10 +521,11 @@ Special import conditions
 1 Any person who wishes to import goods in accordance with Annex 2 Part 1 must
 
 provide the SFOE with written confirmation that they are aware that the goods are
-subject to international obligations. 10
+subject to international obligations.10
 2 The SFOE may request proof of import in due form or of end use from the import-
 
 er and end recipient.
+
 3 It may verify the end use of the goods in on-site inspections.
 
 10
@@ -540,6 +553,7 @@ destination state is produced.
 3 Proof that the goods have been supplied legally must be provided on the entry of
 
 the goods into Swiss customs territory.
+
 4 Paragraphs 2 and 3 do not apply to:
 
 a.
@@ -569,6 +583,7 @@ Brokerage
 
 Art. 25
 1 Any person who wishes to broker goods that they know or have reason to believe
+
 are intended for the development, manufacture, use, passing on or deployment of
 NBC weapons must request SECO for a licence.
 2 SECO shall refuse to allow the brokerage if there is reason to believe that the
@@ -605,10 +620,10 @@ Responsibilities in the licensing procedure
 
 shall approve applications for individual licences provided there is no
 evidence of any grounds for refusal in terms of Article 6 GCA.
-
 2 It shall refuse applications for licences if there are grounds for refusal in terms of
 
 Article 6 GCA.
+
 3 In the remaining cases, it decides in agreement with the responsible offices of the
 
 Federal Department of Foreign Affairs, the Federal Department of Defence, Civil
@@ -623,6 +638,7 @@ Technical advice
 1 SECO may consult other federal authorities, trade associations, specialist organisa-
 
 tions and specialist individuals to obtain technical advice.
+
 2 Employees of the associations and specialist organisations and the specialist indi-
 
 viduals are obliged to maintain official secrecy as defined in Article 320 of the
@@ -643,11 +659,6 @@ Art. 30
 Repeal of legislation
 
 The Goods Control Ordinance of 25 June 199712 is repealed.
-Art. 31
-
-Amendment of legislation
-
-The amendment of legislation is regulated in Annex 8.
 
 11
 12
@@ -655,15 +666,20 @@ The amendment of legislation is regulated in Annex 8.
 SR 311.0
 [AS 1997 1704, 1999 2471, 2000 187 Art. 21 No 11, 2002 349 No II, 2005 601 Annex 7
 No 4 3537, 2007 1469 Annex 4 No 63, 2008 5525 Annex 4 No II 3, 2009 6937 Annex 4
-No II 22, 2011 3981, 2012 1703 Annex 6 No II 1 1773 6781 Attachment 2 No 4,
-2014 2507 4553, 2016 493]
+No II 22, 2011 3981, 2012 1703 Annex 6 No II 1 1773 6781 Attachment 2 No 4, 2014
+2507 4553, 2016 493]
 
 9
 
 946.202.1
-Art. 32
+Art. 31
 
 Foreign Trade
+
+Amendment of legislation
+
+The amendment of legislation is regulated in Annex 8.
+Art. 32
 
 Commencement
 
@@ -674,14 +690,16 @@ This Ordinance comes into force on 1 July 2016.
 Goods Control Ordinance
 
 946.202.1
-Annexes 1–313
+Annexes 1 and 213
 (Art. 2 para. 2 and 3 para. 1 and 2)
 
 13
 
-Annexes 1–3 are not published in the AS (AS 2017 2629). They may be consulted under
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter >
-Rechtliche Grundlagen und Güterlisten.
+Annexes 1 and 2 are not published in the AS (AS 2018 1253). They may be ordered from
+the State Secretariat for Economic Affairs, Export Controls Division/Industrial products,
+Holzikofenweg 36, 3003 Bern or consulted under www.seco.admin.ch >
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Industrieprodukte (Dual-Use) und besondere militärische Güter (Licensing).
 
 11
 
@@ -689,39 +707,26 @@ Rechtliche Grundlagen und Güterlisten.
 
 Foreign Trade
 
+Annex 314
+(Art. 3 para. 1)
+
+14
+
+12
+
+Annex 3 is not published in the AS (AS 2017 2629). They may be ordered from the State
+Secretariat for Economic Affairs, Export Controls Division/Industrial products, Holzikofenweg 36, 3003 Bern or consulted under www.seco.admin.ch > Aussenwirtschaft &
+Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte
+(Dual-Use) und besondere militärische Güter (Licensing).
+
+Goods Control Ordinance
+
+946.202.1
 Annex 4
 (Art. 3 para. 1)
 
 Strategic Goods
 This Annex does not contain any entries yet.
-
-12
-
-Goods Control Ordinance
-
-946.202.1
-Annex 5
-(Art. 3 para. 1)
-
-Goods subject to national export controls
-
-14
-15
-
-1.
-
-Weapons, essential weapons parts and components, weapons accessories,
-ammunition or ammunition parts and components in terms of the WA that
-are not subject to the legislation on war material and are not included in Annex 3. Exempted from the foregoing are knives and daggers in terms of Article 7 of the Weapons Ordinance of 2 July 200814 that are in non-commercial
-circulation
-
-2.
-
-Explosives and propellant powder under the Explosives Act of 25 March
-197715 that are not subject to the legislation on war material and are not included in Annexes 2 and 3.
-
-SR 514.541
-SR 941.41
 
 13
 
@@ -729,6 +734,34 @@ SR 941.41
 
 Foreign Trade
 
+Annex 5
+(Art. 3 para. 1)
+
+Goods subject to national export controls
+
+15
+16
+
+14
+
+1.
+
+Weapons, essential weapons parts and components, weapons accessories,
+ammunition or ammunition parts and components in terms of the WA that
+are not subject to the legislation on war material and are not included in Annex 3. Exempted from the foregoing are knives and daggers in terms of Article 7 of the Weapons Ordinance of 2 July 200815 that are in non-commercial
+circulation.
+
+2.
+
+Explosives and propellant powder under the Explosives Act of 25 March
+197716 that are not subject to the legislation on war material and are not included in Annexes 2 and 3.
+
+SR 514.541
+SR 941.41
+
+Goods Control Ordinance
+
+946.202.1
 Annex 6
 (Art. 4 let. c)
 
@@ -768,11 +801,11 @@ Slovenia
 Spain
 Vatican City
 United Kingdom
-14
+15
 
 946.202.1
 
-Goods Control Ordinance
+Foreign Trade
 
 Annex 7
 (Art. 12 para. 1)
@@ -808,21 +841,26 @@ Ukraine
 United Kingdom
 United States of America
 
-15
+16
+
+Goods Control Ordinance
 
 946.202.1
-
-Foreign Trade
-
 Annex 8
 (Art. 30)
 
 Amendment of other legislation
 The legislation below is amended as follows:
-…16
+…17
 
-16
-
-16
+17
 
 The amendments may be consulted under AS 2016 2195.
+
+17
+
+946.202.1
+
+18
+
+Foreign Trade
