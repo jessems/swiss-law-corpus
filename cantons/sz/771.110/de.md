@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "771.110"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83765/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/83770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16962"
 format: "pdf-layout"
 ---
@@ -191,7 +191,7 @@ Für die Berufsfischerei werden folgende Gebühren pro Jahr erhoben:
 
 <sup>3</sup> Bei der Ausübung der Fischerei dürfen weder Menschen noch Sachwerte geschädigt oder gefährdet werden. Auf die Umwelt ist Rücksicht zu nehmen.
 
-###### § 20 Schutzbestimmungen und Gerätschaften
+###### § 20[^6] Schutzbestimmungen und Gerätschaften
 
 Der Regierungsrat erlässt Schutzbestimmungen und bezeichnet die zulässigen Gerätschaften. Er regelt namentlich:
 
@@ -201,7 +201,8 @@ Der Regierungsrat erlässt Schutzbestimmungen und bezeichnet die zulässigen Ger
 - d) die Schonzeiten;
 - e) die maximale Fangzahl pro Tag für Edelfische;
 - f) die Anordnung von Fischereiverboten für bestimmte Gewässer, Zeiten oder Fischarten;
-- g) die Einschränkung von sportlichen Betätigungen, wenn dies zum Schutz der Fische, Krebse und Fischnährtiere sowie deren Lebensräume erforderlich ist.
+- g) die Einschränkung von sportlichen Betätigungen, wenn dies zum Schutz der Fische, Krebse und Fischnährtiere sowie deren Lebensräume erforderlich ist;
+- h) die Führung der Fangstatistik.
 
 # V. Förderung der Fischerei
 
@@ -222,7 +223,7 @@ Der Kanton sorgt dafür, dass die Lebensräume von Fischen, Krebsen und Fischnä
 
 ###### § 23 c) Technische Eingriffe in Gewässer
 
-Technische Eingriffe in Gewässer (Art. 8 ff. BGF) erfordern eine Stellungnahme der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz.[^6]
+Technische Eingriffe in Gewässer (Art. 8 ff. BGF) erfordern eine Stellungnahme der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz.[^7]
 
 ###### § 24 2. Bewirtschaftung – a) Grundsatz
 
@@ -289,7 +290,7 @@ Das zuständige Amt sorgt für die Information und Beratung der Behörden sowie 
 
 ###### § 31 1. Verwaltungsverfahren
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz.[^7]
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz.[^8]
 
 <sup>2</sup> Abweichende Bestimmungen dieses Gesetzes und des Bundesrechts bleiben vorbehalten.
 
@@ -310,7 +311,7 @@ Das zuständige Amt sorgt für die Information und Beratung der Behörden sowie 
 
 # VIII. Straf-, Übergangs- und Schlussbestimmungen
 
-###### § 33 1. Strafbestimmungen – a) Strafbare Widerhandlungen
+###### § 33[^9] 1. Strafbestimmungen – a) Strafbare Widerhandlungen
 
 <sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
@@ -325,6 +326,8 @@ Das zuständige Amt sorgt für die Information und Beratung der Behörden sowie 
 - i) die Begehung eines Privatgrundstückes entlang der Wasserlinie zur Ausübung der Fischerei verhindert.
 - j) die Kontrolle durch die Fischereiaufsichtsorgane behindert;
 - k) zum Schutz der Fische, Krebse und Fischnährtiere sowie deren Lebensräume angeordnete Einschränkungen von sportlichen Aktivitäten missachtet.
+- l) bei der Fischereiausübung das Fischereipatent oder die Gästekarte nicht mitführt;
+- m) die maximalen Tagesfangzahlen missachtet.
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
@@ -340,23 +343,25 @@ Personen, die zwischen dem 1. Januar 2004 und dem 31. Dezember 2008 mindestens e
 
 ###### § 36 3. Aufhebung bisherigen Rechts
 
-Die Kantonale Fischereiverordnung vom 9. September 1976[^8] wird aufgehoben.
+Die Kantonale Fischereiverordnung vom 9. September 1976[^10] wird aufgehoben.
 
-###### § 37[^9] 4. Referendum, Publikation, Inkrafttreten
+###### § 37[^11] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^10]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-62 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80as) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-62 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80as), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Mai 2016 (JWG, GS 24-72c).
 [^2]: SR 923.0.
 [^3]: SRSZ 771.100.
 [^4]: Fassung vom 25. September 2013.
 [^5]: Abs. 1 in der Fassung vom 25. September 2013.
-[^6]: SRSZ 400.100.
-[^7]: SRSZ 234.110.
-[^8]: GS 16-789.
-[^9]: Abs. 1 und 2 in der Fassung vom 25. September 2013, Überschrift in der Fassung vom 17. Dezember 2013.
-[^10]: 1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^6]: Bst. g in der Fassung vom und Bst. h neu eingefügt am 25. Mai 2016.
+[^7]: SRSZ 400.100.
+[^8]: SRSZ 234.110.
+[^9]: Abs. 1 Bst. l und m neu eingefügt am 25. Mai 2016.
+[^10]: GS 16-789.
+[^11]: Abs. 1 und 2 in der Fassung vom 25. September 2013, Überschrift in der Fassung vom 17. Dezember 2013.
+[^12]: 1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Mai 2016 am 1. Mai 2018 (Abl 2018 689) in Kraft getreten.
