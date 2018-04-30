@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111"
 title: "Ordonnance sur l'action sociale"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/46800/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/46801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8795"
 format: "pdf"
 ---
@@ -530,10 +530,13 @@ réserve de dispositions légales contraires, la part incombant à
 l'aide sociale est payée directement par le Service de l'action sociale.
 f) Voies de droit
 
-Art. 45 Les décisions du Service de l'action sociale en matière de
-placement sont sujettes à opposition et à recours auprès du Département
-de la Santé et des Affaires sociales.
+Art. 4510) 1 Les décisions du Service de l'action sociale en matière de
+placement sont sujettes à opposition puis à recours devant la Cour
+administrative.
+2
 
+Pour le surplus, la procédure est régie par la Code de procédure
+administrative11).
 Funérailles
 décentes
 
@@ -574,6 +577,10 @@ célérité.
 
 L’autorité communale examine la requête avec diligence et
 
+10
+
+850.111
+
 2 Elle vérifie en particulier les indications relatives à l'identité du requérant
 
 et de ses proches, à sa situation personnelle, familiale et financière. Elle
@@ -581,10 +588,6 @@ fait part de son avis et de ses observations quant aux motifs de la
 requête, aux mesures envisagées ou envisageables, et quant aux
 modalités de l'octroi des prestations.
 3 Au besoin, le Département édicte des directives à ce propos.
-
-10
-
-850.111
 
 Communication
 de la décision à
@@ -623,6 +626,11 @@ Aide provisoire
 
 Art. 52 1 Durant l'instruction de la requête, l'autorité d'aide sociale peut
 octroyer une aide provisoire au requérant.
+
+11
+
+850.111
+
 2 L'aide provisoire n'est accordée que si la requête ne paraît pas d'emblée
 
 dénuée de chances de succès et dans la mesure nécessaire à la
@@ -637,11 +645,6 @@ sur l'aide matérielle octroyée au bénéficiaire.
 2 L'aide d'urgence et l'aide provisoire perçues indûment sont sujettes à
 
 remboursement.
-
-11
-
-850.111
-
 Modification
 
 Art. 54 1 Dans les cas de modifications simples des postes du budget du
@@ -680,6 +683,10 @@ mandat de probation.
 
 L'agent de probation soumet le dossier pour décision au Service de
 l'action sociale. Il verse ensuite les prestations d'aide sociale.
+
+12
+
+850.111
 3 Les articles 52 et 53 de la présente ordonnance sont applicables par
 
 analogie.
@@ -687,11 +694,6 @@ analogie.
 
 de l'asile et des migrants l'identité des personnes bénéficiaires pour
 lesquelles leur intervention peut être requise.
-
-12
-
-850.111
-
 SECTION 6 : Remboursement
 Avances lors
 de mesures
@@ -732,6 +734,10 @@ Art. 60 Pour l'étude de problèmes particuliers, la commission cantonale
 de l'action sociale peut faire appel à des experts. Elle veille toutefois
 préalablement à disposer des fonds nécessaires à cet effet.
 
+13
+
+850.111
+
 Service de
 l'action sociale
 
@@ -745,11 +751,6 @@ canton de domicile.
 
 Il représente la République et Canton du Jura à la commission
 intercantonale de coordination et à la conférence des offices de liaison.
-
-13
-
-850.111
-
 SECTION 9 : Dispositions transitoire et finales
 Disposition
 transitoire
@@ -775,6 +776,10 @@ des personnes dans le besoin;
 2. l'ordonnance du 22 février 1983 concernant le placement d'enfants et
 d'adultes dans des institutions sises hors du Canton.
 
+14
+
+850.111
+
 Entrée en
 vigueur
 
@@ -787,42 +792,28 @@ La présidente : Anita Rion
 Le chancelier : Sigismond Jacquod
 
 1)
-2)
-3)
 
 RS 851.1
 RSJU 850.1
-Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2005, en vigueur
+3) Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2005, en vigueur
 depuis le 1er février 2006
-
-14
-
-850.111
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-9)
-
-Introduit par le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis le 1er
+4) Introduit par le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis le 1 er
 février 2006
-Nouvelle teneur selon le ch. Xll de l'ordonnance du 6 mars 2007 modifiant les actes
+5) Nouvelle teneur selon le ch. Xll de l'ordonnance du 6 mars 2007 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
-Nouvelle teneur selon l'article 33 de l'ordonnance du 11 décembre 2012 concernant la
+6) Nouvelle teneur selon l'article 33 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013 (RSJU
 213.11)
-Nouvelle teneur selon le ch. l de l'ordonnance du 28 janvier 2014, en vigueur depuis
+7) Nouvelle teneur selon le ch. l de l'ordonnance du 28 janvier 2014, en vigueur depuis
 le 1er mars 2014
-Nouvelle teneur selon le ch. l de l'ordonnance du 8 novembre 2016, en vigueur depuis
+8) Nouvelle teneur selon le ch. l de l'ordonnance du 8 novembre 2016, en vigueur depuis
 le 1er janvier 2017
-Nouvelle teneur selon le ch. l de l'ordonnance du 20 décembre 2016, en vigueur
+9) Nouvelle teneur selon le ch. l de l'ordonnance du 20 décembre 2016, en vigueur
 depuis le 1er mars 2017
+10) Nouvelle teneur selon le ch. l de l'ordonnance du 27 mars 2018, en vigueur depuis le
+1er mai 2018
+11) RSJU 175.1
+2)
 
 15
 
