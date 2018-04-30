@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/173958/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/173959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31290"
 format: "pdf"
 ---
@@ -77,7 +77,7 @@ e) indemnités journalières de l’assurance-militaire;
 f) allocations de maternité versées par le canton ou le pays de domicile.
 
 Chapitre III Allocation d'adoption
-Art. 7 (8) Conditions de l'allocation d'adoption
+Art. 7 (9) Conditions de l'allocation d'adoption
 1 En cas de placement d’un enfant en vue de son adoption, les prestations sont accordées aux futurs parents adoptifs si, à la date du placement :
 a) l’enfant a moins de 8 ans révolus;
 b) l’enfant n’est pas celui du conjoint, du partenaire enregistré ou de la personne avec laquelle il mène de fait une vie de couple au sens de l’article 264c, alinéa 1, du code civil
@@ -88,7 +88,7 @@ d) le parent qui demande l’allocation cesse effectivement le travail pendant l
 versées à la même personne. Les parents adoptifschoisissent lequel d’entre eux en est le bénéficiaire.
 Art. 8 Durée du droit et montant maximal
 1 Lorsqu’un enfant est placé en vue de son adoption, le futur parent adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa
-3, de la présente loi.(8)
+3, de la présente loi.(9)
 2 Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de travail ou le contrat individuel de travail.
 Art. 9 Primauté des indemnités fédérales et d'autres indemnités sur les allocations d'adoption
 1 L’allocation d’adoption n’est versée, pendant la durée prévue par la présente loi, que dans la mesure où, ajoutée aux prestations énumérées ci-dessous, elle ne dépasse pas le
@@ -131,6 +131,8 @@ b) 1 membre par parti politique représenté au Grand Conseil et élu par celui-
 c) 4 membres représentant paritairement les employés et les employeurs, désignés par le Conseil d’Etat sur proposition des partenaires sociaux.
 4 Les avoirs du fonds ne doivent pas, en règle générale, être inférieurs au tiers des dépenses annuelles de celui-ci.
 5 Le fonds est exonéré des impôts cantonaux et communaux.
+6 Les articles 10, 11, 14 à l'exception de l'alinéa 4, 15 à 17, 19 à 24, 25 à l’exception de l’alinéa 3, 27 à 29 et 51 à l’exception de l’alinéa 1, de la loi sur l’organisation des institutions de
+droit public, du 22 septembre 2017, s’appliquent.(8)
 
 Chapitre VI Organisation, exercice du droit, compensation et sanctions
 Art. 14 Organes
@@ -178,6 +180,7 @@ Art. 23 Assistance juridique gratuite
 1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant les caisses de compensation.
 2 Les modalités d'octroi de cette assistance sont définies par le règlement.
 3 En cas de recours au sens de l’article 20 de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure
+
 administrative, du 12 septembre 1985. (5)
 
 Chapitre VIII Dispositions finales et transitoires
@@ -244,6 +247,7 @@ Entrée en vigueur
 26.09.2010
 13.03.2014
 15.05.2014
+22.09.2017
 26.01.2018
 
 28.02.2006
@@ -253,6 +257,7 @@ Entrée en vigueur
 01.01.2011
 01.06.2014
 15.05.2014
+01.05.2018
 01.04.2018
 
 Modifications :
@@ -263,4 +268,5 @@ Modifications :
 5. n.t. : 20, 23/3
 6. a. : 13/6
 7. n.t. : rectification selon 7C/1, B 2 05 (17/2)
-8. n.t. : 7, 8/1
+8. n. : 13/6
+9. n.t. : 7, 8/1
