@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/103288/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/103294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 842.111.1
 
 Kantonale Krankenversicherungsverordnung (KKVV)
-vom 25.10.2000 (Stand 01.01.2018)
+vom 25.10.2000 (Stand 01.05.2018)
 
 Der Regierungsrat des Kantons Bern
 gestützt auf das Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-, Unfall- und die Militärversicherung (EG
@@ -772,11 +772,14 @@ Die Prämienverbilligung wird dem Krankenversicherer ausgerichtet.
 
 Bei Personen, die Sozialhilfeleistungen beziehen, wird sie an die zuständige
 Stelle der Gemeinde überwiesen. Bei Personen, die Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen, wird sie an die zuständige Dienststelle der Jugendanwaltschaft überwiesen. Die zuständige Stelle der Gemeinde und die zuständige Dienststelle der Jugendanwaltschaft richten die Prämienverbilligung direkt dem Krankenversicherer aus.
+Art. 17b * Rückerstattung der Prämienverbilligung
+1
+Die von den betroffenen Personen ungerechtfertigt bezogenen Prämienverbilligungen sind vom Krankenversicherer dem ASV zurückzuerstatten.
 Art. 18 *
 
 …
 
-Art. 18a * Rückerstattung der Prämienverbilligung
+Art. 18a * Wirtschaftliche Härte *
 1
 Massgebend für die Beurteilung, ob die Rückerstattung von ungerechtfertigt
 bezogenen Prämienverbilligungen für die betroffene Person wirtschaftlich eine
@@ -787,23 +790,22 @@ Verhältnisse zum Zeitpunkt des Erlasses der Rückforderungsverfügung.
 Eine wirtschaftliche Härte liegt vor, wenn die betroffene Person zum Zeitpunkt
 des Erlasses der Rückforderungsverfügung Prämienverbilligungen erhält oder
 Leistungen der Sozialhilfe oder Ergänzungsleistungen zur AHV oder IV bezieht.
-3
-
-Eine wirtschaftliche Härte kann insbesondere vorliegen, wenn zum Zeitpunkt
-des Erlasses der Rückforderungsverfügung die betroffene Person
-a
-b
-
-einen Anspruch auf Prämienverbilligungen hätte, wenn sie einen Antrag
-auf Prämienverbilligung gestellt hätte oder
-einen Anspruch auf Prämienverbilligungen hätte, sie aber darauf verzichtet hat.
 
 842.111.1
 
 14
 
-4
+3
 
+Eine wirtschaftliche Härte kann insbesondere vorliegen, wenn zum Zeitpunkt
+des Erlasses der Rückforderungsverfügung die betroffene Person
+a
+
+einen Anspruch auf Prämienverbilligungen hätte, wenn sie einen Antrag
+auf Prämienverbilligung gestellt hätte oder
+b
+einen Anspruch auf Prämienverbilligungen hätte, sie aber darauf verzichtet hat.
+4
 Hat die betroffene Person zum Zeitpunkt des Erlasses der Rückforderungsverfügung keinen Anspruch auf Prämienverbilligung, ist auf den Teil der Rückforderung zu verzichten, der dazu führen würde, dass sie in die Kategorie der
 Anspruchsberechtigten fallen würde.
 
@@ -819,7 +821,8 @@ die Leistungen der Sozialhilfe beziehen, zur Verfügung. *
 2
 
 Sie haben dem ASV innerhalb einer Woche, seitdem sie davon Kenntnis erhalten haben, jede wesentliche Änderung in den für die Prämienverbilligung
-massgebenden Verhältnissen und Daten von Personen, die Leistungen der Sozialhilfe beziehen, zu melden. *
+massgebenden Verhältnissen und Daten von Personen, die Leistungen der
+Sozialhilfe beziehen, zu melden. *
 3
 
 Der Datenaustausch zwischen den zuständigen Stellen der Gemeinden und
@@ -833,15 +836,15 @@ Die zuständigen Stellen der Gemeinden haben die Abrechnung auf ihre Vollständi
 der vom ASV gesetzten Frist zu melden. Gleichzeitig haben sie dem ASV zu
 bestätigen, dass die Gewährung der Prämienverbilligung an die betreffenden
 Personen rechtmässig erfolgt ist. *
-Art. 19b * 3. Weisungen
-1
-Das ASV kann den zuständigen Stellen der Gemeinden bezüglich der Durchführung der Versicherungspflicht und der Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung Weisungen erteilen. Diese können insbesondere Bestimmungen über das Meldeverfahren nach Artikel 19 und über
-die Aufgaben nach Artikel 19a Absatz 2 enthalten. *
 
 15
 
 842.111.1
 
+Art. 19b * 3. Weisungen
+1
+Das ASV kann den zuständigen Stellen der Gemeinden bezüglich der Durchführung der Versicherungspflicht und der Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung Weisungen erteilen. Diese können insbesondere Bestimmungen über das Meldeverfahren nach Artikel 19 und über
+die Aufgaben nach Artikel 19a Absatz 2 enthalten. *
 Art. 20
 Kantonale Steuerverwaltung
 1
@@ -872,6 +875,11 @@ Krankenversicherer
 1
 Das ASV kann zur Durchführung der Versicherungspflicht und der Verbilligung
 von Prämien in der obligatorischen Krankenpflegeversicherung mit den Krankenversicherern Zusammenarbeitsverträge abschliessen. *
+
+842.111.1
+
+16
+
 2
 
 Die Krankenversicherer stellen dem ASV für den Vollzug der Versicherungspflicht kostenlos die folgenden Daten aller ihrer im Kanton versicherten Mitglieder zur Verfügung: Name, Vorname, Adresse, Versichertennummer, Datum des
@@ -882,16 +890,10 @@ Sie sind verpflichtet, dem ASV im Rahmen des Datenaustauschs nach Artikel
 65 Absatz 2 KVG folgende Daten mitzuteilen: *
 a
 b
+c
 
 die Daten nach Artikel 105g KVV,
 die monatliche Tarifprämie,
-
-842.111.1
-
-16
-
-c
-
 die Information, ob das Versicherungsverhältnis eine Unfalldeckung beinhaltet,
 d
 den Beginn des Versicherungsverhältnisses und
@@ -922,6 +924,15 @@ Wurde einem Krankenversicherer aufgrund eines Verlustscheins oder eines
 gleichwertigen Rechtstitels eine unbezahlte Forderung nach Artikel 64a Absatz
 4 KVG vergütet und meldet der Krankenversicherer zu einem späteren Zeitpunkt für die gleiche Forderung einen weiteren Verlustschein oder einen weiteren gleichwertigen Rechtstitel, so erhält er höchstens eine Vergütung für die
 neu entstandenen Betreibungskosten und Verzugszinsen.
+
+1)
+
+SR 281.1
+
+17
+
+842.111.1
+
 Art. 22c * 4. Revisionsstelle
 1
 Die Revisionsstelle nach Artikel 64a Absatz 3 KVG ist in der Regel die externe
@@ -933,14 +944,6 @@ Schutz der Persönlichkeit
 1
 Zum Schutz der Persönlichkeitsrechte der Betroffenen unterhält das ASV ein
 Datenschutzmanagementsystem. *
-1)
-
-SR 281.1
-
-17
-
-842.111.1
-
 2
 
 Eine unabhängige Kontrollstelle prüft periodisch die Umsetzung dieses Systems und erstattet der JGK über die erfolgten Kontrollen Bericht.
@@ -970,6 +973,14 @@ werden. *
 4
 
 Veränderungen, die sich aus dem Systemwechsel von der zweijährigen Vergangenheitsbemessung zur einjährigen Gegenwartsbemessung ergeben, insbesondere ausserordentliche Aufwände und Erträge, werden nicht berücksichtigt.
+1)
+
+BSG 842.114
+
+842.111.1
+
+18
+
 Art. 26
 Änderung eines Erlasses
 1
@@ -981,16 +992,7 @@ Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2001 in
 Kraft.
 2
 
-1)
-2)
-
 Der Artikel 6 tritt erst am 1. Januar 2002 in Kraft.
-BSG 842.114
-BSG 154.21
-
-842.111.1
-
-18
 
 T1 Übergangsbestimmungen der Änderung vom 14.09.2011 *
 Art. T1-1 *
@@ -1008,6 +1010,10 @@ wenn die Versicherten zur Zeit der Entstehung der Schuld im Kanton Bern
 wohnhaft waren. *
 
 Bern, 25. Oktober 2000
+
+2)
+
+BSG 154.21
 
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
@@ -1419,12 +1425,12 @@ geändert
 aufgehoben
 geändert
 geändert
-Titel geändert
-geändert
-geändert
-geändert
 geändert
 Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 Titel geändert
 
@@ -3326,6 +3332,8 @@ Inkrafttreten
 16.08.2017
 16.08.2017
 16.08.2017
+21.03.2018
+21.03.2018
 
 01.01.2018
 01.01.2018
@@ -3335,6 +3343,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.05.2018
+01.05.2018
 
 Element
 Art. 10g Abs. 1,
@@ -3357,6 +3367,8 @@ Art. 12 Abs. 6
 Art. 17a
 Art. 21 Abs. 1
 Art. 24
+Art. 17b
+Art. 18a
 
 Änderung
 geändert
@@ -3376,6 +3388,8 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+eingefügt
+Titel geändert
 
 17-039
 17-039
@@ -3385,6 +3399,8 @@ aufgehoben
 17-039
 17-039
 17-039
+18-032
+18-032
 
 842.111.1
 
@@ -4627,8 +4643,8 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -4721,8 +4737,8 @@ Inkrafttreten
 01.07.2016
 
 Änderung
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 umbenannt
@@ -5345,10 +5361,12 @@ Art. 17 Abs. 1, a
 Art. 17 Abs. 1, b
 Art. 17 Abs. 1, c
 Art. 17a
+Art. 17b
 Art. 18
 Art. 18
 Art. 18
 Art. 18
+Art. 18a
 Art. 18a
 Art. 19
 Art. 19
@@ -5366,8 +5384,6 @@ Art. 19a Abs. 2
 Art. 19b
 Art. 19b
 Art. 19b Abs. 1
-Art. 20 Abs. 1
-Art. 20 Abs. 2
 
 842.111.1
 Beschluss
@@ -5393,11 +5409,13 @@ Beschluss
 16.09.2015
 26.10.2011
 16.08.2017
+21.03.2018
 30.08.2006
 17.10.2007
 14.09.2011
 30.10.2013
 14.09.2011
+21.03.2018
 17.10.2007
 24.06.2009
 24.06.2009
@@ -5413,8 +5431,6 @@ Beschluss
 26.10.2011
 24.06.2009
 14.09.2011
-26.10.2011
-26.10.2011
 26.10.2011
 
 Inkrafttreten
@@ -5440,11 +5456,13 @@ Inkrafttreten
 01.01.2016
 01.01.2012
 01.01.2018
+01.05.2018
 01.01.2007
 01.01.2008
 01.01.2012
 01.01.2014
 01.01.2012
+01.05.2018
 01.01.2008
 01.01.2010
 01.01.2010
@@ -5459,8 +5477,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2010
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 
@@ -5487,11 +5503,13 @@ geändert
 aufgehoben
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
 aufgehoben
 eingefügt
+Titel geändert
 geändert
 Titel geändert
 geändert
@@ -5506,8 +5524,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 
@@ -5534,11 +5550,13 @@ BAG-Fundstelle
 15-70
 11-129
 17-039
+18-032
 06-92
 07-106
 11-106
 13-96
 11-106
+18-032
 07-106
 09-72
 09-72
@@ -5555,11 +5573,11 @@ BAG-Fundstelle
 09-72
 11-106
 11-129
-11-129
-11-129
 
 842.111.1
 Element
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 Art. 21 Abs. 1
 Art. 21 Abs. 1
 Art. 21 Abs. 2
@@ -5597,6 +5615,8 @@ Art. T1-1 Abs. 3
 52
 Beschluss
 26.10.2011
+26.10.2011
+26.10.2011
 16.08.2017
 26.10.2011
 12.09.2012
@@ -5631,6 +5651,8 @@ Beschluss
 26.10.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2018
 01.01.2012
@@ -5669,6 +5691,8 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -5701,6 +5725,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+11-129
+11-129
 11-129
 17-039
 11-129
