@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 30.01"
 title: "Règlement d'application de la loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/174394/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/174395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31326"
 format: "pdf"
 ---
@@ -118,9 +118,9 @@ L'exploitant qui ne veut ou ne peut plus respecter les conditions et charges imp
 prendre toute nouvelle mesure.
 Art. 21 Décompte et paiement
 La direction générale effectue annuellement le décompte et le versement des contributions.
-Art. 22 Réglementation supplétive
-Les dispositions du règlement d'application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs, du 30 mars 2011, sont applicables à titre
-supplétif.
+Art. 22(2) Réglementation supplétive
+Les dispositions du règlement d'exécution de la loi d'application des ordonnances fédérales sur les contributions versées aux exploitants agricoles, du 25 avril 2018, sont applicables à
+titre supplétif.
 
 Chapitre V Dispositions finales et transitoires
 Art. 23 Clause abrogatoire
@@ -144,8 +144,11 @@ du paysage en agriculture
 01.01.2015
 
 25.11.2015
+25.04.2018
 
 17.05.2016
+01.05.2018
 
 Modifications :
 1. n.t. : 1/1; a. : 1/2
+2. n.t. : 22
