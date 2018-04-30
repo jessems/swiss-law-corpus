@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180101-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Fischerei
 923.01
 
 (VBGF)
-vom 24. November 1993 (Stand am 1. Januar 2018)
+vom 24. November 1993 (Stand am 1. Mai 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und 21 Absatz 1
@@ -625,20 +625,23 @@ die Organisation der Auswertung.
 cherheit und Veterinärwesen Richtlinien über Markierungsmethoden, die nicht der
 Bewilligungspflicht nach Artikel 18 des Tierschutzgesetzes vom 16. Dezember
 200541 unterstehen.42
-3 Elektrofanggeräte,
+3 Elektrofischfanggeräte dürfen nur mit Gleichstrom betrieben werden, wobei die
 
-die für die Erhebungen eingesetzt werden, dürfen nur mit
-Gleich- oder Impulsstrom betrieben werden.
+Restwelligkeit höchstens 10 Prozent des arithmetischen Mittelwertes der Spannung
+betragen darf.43
 
 40
 41
 42
+43
 
 Fassung gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008,
 in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 SR 455
 Fassung gemäss Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2018
+(AS 2017 2613).
 
 9
 
@@ -646,7 +649,7 @@ Fassung gemäss Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Fischerei
 
-Art. 1243
+Art. 1244
 
 Finanzhilfen
 
@@ -700,7 +703,7 @@ soweit ein Verursacher die Kosten zu tragen hat.
 Informationen betreffend die Art des Projekts, die beabsichtigte Wirkung, die veranschlagten Gesamtkosten, die Kostenverteilung und den Ausführungszeitpunkt eingereicht werden. Bei Gesuchen von Dritten ist überdies eine Stellungnahme der kantonalen Fischereifachstelle beizulegen.
 5 Das Bundesamt gewährt die Finanzhilfen.
 
-4. Abschnitt:44 Internationale Gewässer
+4. Abschnitt:45 Internationale Gewässer
 Art. 13
 
 Vertretung der Schweiz in internationalen Organen
@@ -709,13 +712,13 @@ Vertretung der Schweiz in internationalen Organen
 
 Fischerei in den schweizerischen Grenzgewässern nach Artikel 25 des Gesetzes
 (Fischereiabkommen) vorsehen, wie folgt vertreten:
-a. Genfersee45:
+a. Genfersee46:
 in der Beratenden Kommission durch eine vom Bund und je eine von den
 Kantonen Waadt, Wallis und Genf ernannte Person;
-43
-
 44
+
 45
+46
 
 10
 
@@ -740,18 +743,18 @@ f.
 
 923.01
 
-Doubs46:
+Doubs47:
 in der Gemischten Kommission durch eine vom Bund und je eine von den
 Kantonen Neuenburg und Jura ernannte Person;
-Bodensee-Obersee47:
+Bodensee-Obersee48:
 in der Internationalen Bevollmächtigtenkonferenz durch eine vom Bund und
 je eine von den Kantonen St. Gallen und Thurgau ernannte Person;
-Untersee und Seerhein48:
+Untersee und Seerhein49:
 1. durch eine vom Bund ernannte Person,
 2. in der Fischereikommission durch eine vom Kanton Thurgau ernannte,
 für die kantonale Fischereiaufsicht zuständige Person sowie durch die
 weiteren Personen nach § 33 des Vertrages;
-Hochrhein49:
+Hochrhein50:
 1. durch eine vom Bund ernannte Person,
 2. in der Fischereikommission für den Hochrhein durch eine vom Bund
 und je eine von den Kantonen Zürich, Basel-Stadt, Basel-Land, Aargau,
@@ -759,23 +762,23 @@ Schaffhausen und Thurgau ernannte Person,
 3. im Bewirtschaftungsausschuss über die Fischerei in den Stauhaltungen
 bei Rheinau durch je eine von den Kantonen Zürich und Schaffhausen
 ernannte Person;
-Langensee, Luganersee und Tresa50:
+Langensee, Luganersee und Tresa51:
 1. in der Schweizerisch-italienischen Fischereikommission durch eine vom
 Bund ernannte Person und zwei vom Kanton Tessin ernannte Personen,
 2. in der Unterkommission durch die Personen, welche die den Bund vertretende Person ernennt.
 
 2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion51 (Departement) ernennt die den Bund vertretende Person und teilt die Ernen46
-
-47
+tion52 (Departement) ernennt die den Bund vertretende Person und teilt die Ernen47
 
 48
-49
 
+49
 50
 
 51
+
+52
 
 Abk. vom 29. Juli 1991 zwischen dem Schweizerischen Bundesrat und der Regierung der
 Französischen Republik über die Ausübung der Fischerei und den Schutz des aquatischen
@@ -840,9 +843,9 @@ Art. 15
 Anwendung von Bundesrecht
 
 Das Gesetz und diese Verordnung sind anwendbar, soweit sie den Fischereiabkommen und ihren Ausführungsbestimmungen nicht widersprechen.
-Art. 1652
+Art. 1653
 
-52
+53
 
 12
 
@@ -863,10 +866,10 @@ rungsbestimmungen sowie gegen Vorschriften des Departements und der Kantone
 nach Artikel 14 Absätze 3–5 werden nach den Artikeln 16–19 des Gesetzes geahndet.
 2 Die Strafverfolgung ist Sache der Kantone.
 
-4a. Abschnitt:53 Vollzug
+4a. Abschnitt:54 Vollzug
 Art. 17a
 
-Vollzug durch Kantone und Bund54
+Vollzug durch Kantone und Bund55
 
 1 Die Kantone vollziehen diese Verordnung und die Fischereiabkommen, soweit
 
@@ -887,8 +890,8 @@ sungen, welche die Fischerei betreffen, so hören sie das Bundesamt an.
 5 Das Departement beaufsichtigt den Vollzug der Fischereiabkommen.
 6 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
 
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200855 als Fachstelle des Bundes bezeichnet ist.56
-Art. 17b57
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200856 als Fachstelle des Bundes bezeichnet ist.57
+Art. 17b58
 
 Information
 
@@ -897,12 +900,12 @@ Information
 Zustand der Fischgewässer sowie die Bewirtschaftung und die Gefährdung der
 Fisch- und Krebsbestände, soweit dies im gesamtschweizerischen Interesse liegt. Die
 Kantone stellen ihm die notwendigen Angaben zur Verfügung.
-53
-
 54
+
 55
 56
 57
+58
 
 Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
 (AS 2000 703).
@@ -925,8 +928,8 @@ Fischerei
 in ihrem Kanton; dabei informieren sie über die Massnahmen zugunsten der Fische
 und Krebse sowie deren Wirksamkeit.
 
-5. Abschnitt:58 Schlussbestimmungen
-Art. 1859
+5. Abschnitt:59 Schlussbestimmungen
+Art. 1860
 
 Aufhebung und Änderung bisherigen Rechts
 
@@ -934,30 +937,29 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 8. Dezember 197560 zum Bundesgesetz über die Fischerei;
+die Verordnung vom 8. Dezember 197561 zum Bundesgesetz über die Fischerei;
 
 b.
 
-die Verordnung vom 27. September 197661 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
+die Verordnung vom 27. September 197662 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
 
 c.
 
-die Verordnung des EDI vom 11. November 197662 über die Weiterbildung
+die Verordnung des EDI vom 11. November 197663 über die Weiterbildung
 von Berufsfischern;
 
 d.
 
-die Verordnung des EDI vom 7. November 197763 über die Elektrofischerei.
+die Verordnung des EDI vom 7. November 197764 über die Elektrofischerei.
 
-2 …64
+2 …65
 
-Art. 1965
+Art. 1966
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-58
 59
 60
 61
@@ -965,6 +967,7 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 63
 64
 65
+66
 
 14
 
@@ -982,7 +985,7 @@ Ursprünglich Art. 14.
 
 Bundesgesetz über die Fischerei. V
 
-Anhang 166
+Anhang 167
 (Art. 2a, 5, 5b, 6–8)
 
 Einheimische Arten von Fischen und Krebsen
@@ -1030,7 +1033,7 @@ Elritze
 Bitterling
 Triotto
 Pigo
-66
+67
 
 Name wissenschaftlich
 
@@ -1407,7 +1410,7 @@ Berner Konvention.
 
 Fischerei
 
-Anhang 267
+Anhang 268
 (Art. 7 und 8)
 
 Fische, für welche die Bewilligungspflicht für das Einsetzen
@@ -1435,7 +1438,7 @@ Silberkarausche,
 Giebel
 Goldorfe
 
-67
+68
 
 18
 
@@ -1481,7 +1484,7 @@ Fassung gemäss Ziff. II der V vom 22. März 2017, in Kraft seit 1. Mai 2017
 
 Bundesgesetz über die Fischerei. V
 
-Anhang 368
+Anhang 369
 (Art. 7, 8 und 9a)
 
 Arten, Rassen und Varietäten von Fischen und Krebsen,
@@ -1525,7 +1528,7 @@ Proterorhinus semilunaris
 Reptantia ohne Astacus astacus, Austropotamobius pallipes und Austropotamobius
 torrentium
 
-68
+69
 
 Fassung gemäss Ziff. II der V vom 22. März 2017, in Kraft seit 1. Mai 2017
 (AS 2017 2613).
@@ -1536,7 +1539,7 @@ Fassung gemäss Ziff. II der V vom 22. März 2017, in Kraft seit 1. Mai 2017
 
 Fischerei
 
-Anhang 469
+Anhang 470
 
 Planung der Massnahmen bei
 bestehenden Wasserkraftwerken
@@ -1562,7 +1565,7 @@ notwendig sind.
 
 ein. Sie enthält:
 
-69
+70
 
 20
 
