@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2017-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20170502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20170502-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Gebrauchsgegenständeverordnung
 817.02
 
 (LGV)
-vom 16. Dezember 2016 (Stand am 2. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 20. Juni 20141 (LMG),
@@ -228,9 +228,8 @@ verleihen oder diese zu verändern, und
 b. aus den folgenden Kategorien hergestellt worden sind oder bestehen:
 Aromastoffe, Aromaextrakte, thermisch gewonnene Reaktionsaromen,
 Raucharomen, Aromavorstufen, sonstige Aromen oder deren Mischungen;
-26. Kontaminanten: jeder Stoff, der einem Lebensmittel nicht absichtlich hinzugefügt wird, jedoch als Rückstand der Gewinnung (einschliesslich der
-Behandlungsmethoden in Ackerbau, Tierhaltung und Veterinärmedizin),
-Herstellung, Verarbeitung, Zubereitung, Behandlung, Aufmachung, Verpackung, Beförderung oder Lagerung des betreffenden Lebensmittels oder infolge einer Verunreinigung durch die Umwelt im Lebensmittel vorhanden
+26. Kontaminanten: jeder Stoff, der einem Lebensmittel nicht absichtlich hinzugefügt wird, jedoch als Rückstand der Gewinnung (einschliesslich der Behandlungsmethoden in Ackerbau, Tierhaltung und Veterinärmedizin), Herstellung, Verarbeitung, Zubereitung, Behandlung, Aufmachung, Verpackung, Beförderung oder Lagerung des betreffenden Lebensmittels oder
+infolge einer Verunreinigung durch die Umwelt im Lebensmittel vorhanden
 ist; nicht als Kontaminanten gelten Überreste von Insekten, Tierhaare und
 anderer Fremdbesatz;
 27. Zoonosen: sämtliche Infektionskrankheiten, die auf natürlichem Weg direkt
@@ -351,16 +350,14 @@ h.
 Artikel 3 der Richtlinie 2009/48/EG19.
 
 Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom
-28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des
-Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit
+28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit
 und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. L 31 vom 1.2.2002,
 S. 1; zuletzt geändert durch Verordnung (EG) Nr. 652/2014, ABl. L 189 vom 27.6.2014,
 S. 1.
 Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates vom
 29. April 2004 über Lebensmittelhygiene, ABl. L 139 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
 Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom
-29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen
-Ursprungs, ABl. L 139 vom 30.4.2004, S. 55; zuletzt geändert durch Verordnung (EU)
+29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55; zuletzt geändert durch Verordnung (EU)
 2016/355, ABl. L 67 vom 12.3.2016, S. 22.
 Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates vom
 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von
@@ -1072,8 +1069,7 @@ Gewährleistung der Lebensmittelsicherheit bezweckt wird.
 16
 
 www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan
-106-1983; zuletzt geändert 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert
-2003.
+106-1983; zuletzt geändert 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
 www.codexalimentarius.org; Code of Practice for Radiation Processing of Food
 (CAC/RCP 19-1979).
 
@@ -1124,6 +1120,7 @@ daraus gewonnen wurden (GVO-Erzeugnisse) und die zur Abgabe an Konsumentinnen un
 
 26
 27
+
 28
 29
 
@@ -1142,7 +1139,11 @@ die Bestimmungen und Voraussetzungen nach den folgenden Gesetzen erfüllen:
 6. Tierseuchengesetz vom 1. Juli 196629;
 
 SR 455
-SR 818.101
+[AS 1974 1071, 1985 1992 Ziff. I 2, 1991 362 Ziff. II 405, 1997 1155 Anhang Ziff. 5,
+2000 1891 Ziff. III 2, 2001 2790 Anhang Ziff. 6, 2003 4803 Anhang Ziff. 7, 2004 4763
+Anhang Ziff. II 3, 2005 2293, 2006 2197 Anhang Ziff. 95 4137, 2008 3437 Ziff. II 34,
+2012 7281. AS 2015 1435 Art. 85 Ziff. 1]. Siehe heute: das Epidemiengesetz vom
+28. Sept. 2012 (SR 818.101).
 SR 910.1
 SR 916.40
 
@@ -2175,7 +2176,7 @@ Pflicht zur Selbstkontrolle
 
 verantwortliche Person sorgt auf allen Herstellungs-, Verarbeitungs- und
 Vertriebsstufen dafür, dass die Anforderungen des Lebensmittelrechts, die in ihrem
-Tätigkeitsbereich gelten, erfüllt werden).
+Tätigkeitsbereich gelten, erfüllt werden.
 
 2 Sie überprüft die Einhaltung dieser Anforderungen oder lässt sie überprüfen und
 
@@ -2879,10 +2880,10 @@ das Bezeichnen einer verantwortlichen Person mit Geschäftsadresse in der
 Schweiz, wenn die verantwortliche Person bisher eine Geschäftsadresse oder
 Wohnsitz im Ausland hatte (Art. 73 Absatz 1);
 
-e.
-
-die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel (Art. 90 und 91).
-
+e.45 …
+1bis Eine Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung gilt für
+die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel
+(Art. 90 und 91).46
 2 Eine Übergangsfrist von vier Jahren ab Inkrafttreten dieser Verordnung gilt für die
 
 Zusammensetzung, Kennzeichnung und Werbung von Lebensmitteln und Gebrauchsgegenständen, soweit nicht die Übergangsfrist nach Absatz 1 Buchstabe a
@@ -2890,6 +2891,13 @@ gilt. Nach bisherigem Recht zusammengesetzte und gekennzeichnete Lebensmittel
 oder Gebrauchsgegenstände dürfen nach Ablauf der Übergangsfrist noch bis zur
 Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 3 Das EDI kann für einzelne Bereiche abweichende Übergangsfristen vorsehen:
+
+44
+
+45
+46
+
+42
 
 a.
 
@@ -2899,26 +2907,26 @@ b.
 
 wenn der Grundsatz der Verhältnismässigkeit dies gebietet.
 
+[AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff.
+8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3, 2012
+4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11
+Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5]
+Aufgehoben durch Ziff. I der V vom 28. März 2018, mit Wirkung seit 1. Mai 2018
+(AS 2018 1243).
+Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1243).
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
+
 4 Nach bisherigem Recht erteilte Bewilligungen bleiben gültig, es sei denn, solche
 
 Bewilligungen seien nach neuem Recht nicht mehr erforderlich.
 5 Bewilligungen, die nach bisherigem Recht unbefristet erteilt worden sind, müssen
 
 bis zum 30. April 2021 erneuert werden. Sie erlöschen, wenn bis zu diesem Zeitpunkt kein Antrag auf Erneuerung gestellt wird.
-44
-
-42
-
-[AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff.
-8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3, 2012
-4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11
-Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5]
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
 Art. 96
-
-817.02
 
 Inkrafttreten
 
@@ -2935,9 +2943,9 @@ Anhang
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…45
+…47
 
-45
+47
 
 44
 

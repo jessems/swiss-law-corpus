@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2017-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20170502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20170502-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.02
 
 (ODAlOUs)
-du 16 décembre 2016 (Etat le 2 mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires (LDAl)1,
@@ -1231,16 +1231,10 @@ s’avère que toute violation des principes énoncés aux art. 6 à 9 LGG peut
 3 L’OSAV effectue l’évaluation. Il détermine dans une ordonnance le matériel qui
 
 remplit les exigences visées à l’al. 1, let. c.
-Art. 33
-
-Devoir de documentation
-
-1 Lorsque des denrées alimentaires sont des OGM, contiennent de tels organismes
-
-ou en sont issues:
 
 26
 27
+
 28
 29
 30
@@ -1248,15 +1242,26 @@ ou en sont issues:
 18
 
 RS 455
-RS 818.101
+[RO 1974 1071, 1985 1992, 1991 362 ch. II 405, 1997 1155 annexe ch. 5, 2000 1891
+ch. III 2, 2001 2790 annexe ch. 6, 2003 4803 annexe ch. 7, 2004 4763 annexe ch. II 3,
+2005 2293, 2006 2197 4137, 2008 3437 ch. II 34, 2012 7281. RO 2015 1435
+art. 85 ch. 1]. Voir actuellement la LF du 28 sept. 2012 sur la lutte contre les maladies
+transmissibles de l’homme (RS 818.101).
 RS 910.1
 RS 916.40
 RS 814.911
 
 Denrées alimentaires et objets usuels. O
 
+Art. 33
+
 817.02
 
+Devoir de documentation
+
+1 Lorsque des denrées alimentaires sont des OGM, contiennent de tels organismes
+
+ou en sont issues:
 a.
 
 la personne qui les remet est tenue d’informer l’acquéreur de cet état de fait
@@ -1323,6 +1328,11 @@ la dénomination spécifique;
 b.
 
 la composition (ingrédients);
+19
+
+817.02
+
+Denrées alimentaires et objets usuels
 
 c.
 
@@ -1335,11 +1345,6 @@ la durée de conservation;
 e.
 
 le pays de production de la denrée alimentaire;
-19
-
-817.02
-
-Denrées alimentaires et objets usuels
 
 f.
 
@@ -1423,16 +1428,17 @@ modifiés.
 
 2 En cas de renonciation complète à l’usage du génie génétique lors de la fabrication,
 une mention l’indiquant est admise.
-3 Le DFI règle les modalités d’étiquetage.
-4 Il peut prévoir des dérogations aux obligations d’étiquetage visées aux al. 1 et 2.
 
 20
 
 Denrées alimentaires et objets usuels. O
 
-Art. 38
-
 817.02
+
+3 Le DFI règle les modalités d’étiquetage.
+4 Il peut prévoir des dérogations aux obligations d’étiquetage visées aux al. 1 et 2.
+
+Art. 38
 
 Allégations nutritionnelles et de santé
 
@@ -1498,21 +1504,22 @@ les informations prévues dans l’ordonnance du 26 novembre 2003 sur la déclar
 
 3 Le DFI règle:
 
-a.
-
 31
-
-les modalités selon lesquelles les indications visées aux al. 1 et 2 doivent
-être fournies;
 
 RS 916.51
 
 21
 
 817.02
-b.
 
 Denrées alimentaires et objets usuels
+
+a.
+
+les modalités selon lesquelles les indications visées aux al. 1 et 2 doivent
+être fournies;
+
+b.
 
 à quelles conditions on peut se passer de fournir des indications écrites;
 l’al. 2 demeure réservé.
@@ -1570,14 +1577,16 @@ Publicité
 1 Toute publicité pour des boissons alcooliques s’adressant spécialement aux jeunes
 
 de moins de 18 ans est interdite. La publicité pour les boissons alcooliques est interdite notamment:
-a.
-
 22
+
+Denrées alimentaires et objets usuels. O
+
+817.02
+
+a.
 
 dans les lieux et lors des manifestations fréquentés principalement par les
 jeunes;
-
-Denrées alimentaires et objets usuels. O
 
 b.
 
@@ -1590,8 +1599,6 @@ sur les objets utilisés principalement par les jeunes;
 d.
 
 sur les objets distribués à titre gratuit aux jeunes.
-
-817.02
 
 2 Les boissons alcooliques et leur présentation ne doivent porter aucune mention ni
 
@@ -2984,16 +2991,14 @@ d.
 
 à la désignation d’une personne responsable ayant une adresse professionnelle en Suisse si la personne responsable avait auparavant une adresse professionnelle ou son domicile à l’étranger (art. 73, al. 1);
 
-e.
+e.45 …
+1bis Un délai transitoire de trois ans à compter de l’entrée en vigueur de la présente
+ordonnance s’applique aux dispositions relatives à l’importation de denrées alimentaires soumises à des contrôles renforcés (art. 90 et 91).46
 
-aux dispositions applicables à l’importation de denrées alimentaires soumises à des contrôles renforcés (art. 90 et 91).
-
-2 Un délai transitoire de quatre ans à compter de l’entrée en vigueur de la présente
-
-ordonnance s’applique à la composition, à l’étiquetage et à la publicité des denrées
-alimentaires et des objets usuels, à condition que le délai transitoire prévu à l’al. 1,
-let. a, ne s’applique pas; les denrées alimentaires et les objets usuels composés et
 44
+
+45
+46
 
 42
 
@@ -3001,11 +3006,19 @@ let. a, ne s’applique pas; les denrées alimentaires et les objets usuels comp
 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713
 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3,
 2015 5201, annexe ch. II 2 2016 277 annexe ch. 5].
+Abrogée par le ch. I de l’O du 28 mars 2018, avec effet au 1er mai 2018 (RO 2018 1243).
+Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018
+(RO 2018 1243).
 
 Denrées alimentaires et objets usuels. O
 
 817.02
 
+2 Un délai transitoire de quatre ans à compter de l’entrée en vigueur de la présente
+
+ordonnance s’applique à la composition, à l’étiquetage et à la publicité des denrées
+alimentaires et des objets usuels, à condition que le délai transitoire prévu à l’al. 1,
+let. a, ne s’applique pas; les denrées alimentaires et les objets usuels composés et
 étiquetés en vertu du droit en vigueur peuvent encore être remis aux consommateurs,
 après l’échéance du délai transitoire, jusqu’à épuisement des stocks.
 3 Dans certains domaines, le DFI peut prévoir d’autres délais transitoires:
@@ -3042,9 +3055,9 @@ Annexe
 
 Modification d’autres actes
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…45
+…47
 
-45
+47
 
 44
 
