@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/174049/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/174051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ a) le Conseil d’Etat;
 b) la chancellerie d’Etat;
 c) les départements;
 d) les services de l’administration cantonale;
-e) les corporations et établissements de droit public;
+e) les institutions, corporations et établissements de droit public; (28)
 f) les autorités communales, les services et les institutions qui en dépendent;
 g) les personnes, institutions et organismes investis du pouvoir de décision par le droit fédéral ou cantonal.
 Art. 6 (5) Juridictions administratives
@@ -81,7 +81,8 @@ Art. 9 Représentation et assistance
 1 Les parties, à moins qu’elles ne doivent agir personnellement ou que l’urgence ne le permette pas, peuvent se faire représenter par un conjoint, un partenaire enregistré, un
 ascendant ou un descendant majeur, respectivement par un avocat ou par un autre mandataire professionnellement qualifié pour la cause dont il s’agit.(14)
 2 Sur demande, le représentant doit justifier ses pouvoirs par une procuration écrite.
-3 Les collectivités et autres personnes de droit public peuvent en outre se faire représenter par les membres de leurs autorités ou organes ainsi que par les membres de leur personnel.
+3 Les collectivités, institutions et autres personnes de droit public peuvent en outre se faire représenter par les membres de leurs autorités ou organes ainsi que par les membres de leur
+personnel. (28)
 4 Les parties peuvent également se faire assister dans toutes les phases de la procédure par 3 personnes au plus.
 Art. 10 Assistance juridique
 1 Les avocats sont tenus, lorsqu’ils en sont requis, de représenter dans une procédure contentieuse portée devant une juridiction administrative une partie dont les revenus ou la
@@ -107,8 +108,8 @@ Art. 11 Compétence
 Art. 12 Pouvoir de décision
 1 En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant
 qu’organes au nom et pour le compte du département auquel ils sont rattachés.
-2 Il en va de même pour les décisions émanant des services de la chancellerie et ceux des établissements et corporations publics. Dans les cas des communes, les décisions prises
-par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.
+2 Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les
+décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.(28)
 3 L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d’une possibilité de
 recours à une juridiction administrative.
 Art. 12A(7) Coordination
@@ -255,17 +256,17 @@ Art. 28 Témoignage
 1 Lorsque les faits ne peuvent être éclaircis autrement, les autorités suivantes peuvent au besoin procéder à l’audition de témoins :
 a) le Conseil d’Etat, les chefs de départements et le chancelier;
 b) les autorités administratives qui sont chargées d’instruire des procédures disciplinaires;
-c) les juridictions administratives.
 
+c) les juridictions administratives.
 2 L’autorité cite les témoins par écrit. (6)
 3 La citation mentionne le droit du témoin à être indemnisé et les conséquences du défaut.
 Art. 29 Défaut des témoins
-1 Le témoin cité qui, sans justifier de son absence, ne paraît pas à l’audience à laquelle il a été convoqué, peut être condamné à une amende n’excédant pas 1 000 F.
-2 Si cité à nouveau il est encore défaillant, il est condamné à une amende n’excédant pas 3 000 F, ainsi qu’en procédure contentieuse aux frais et dépens causés par ses absences et,
-le cas échéant, à des dommages-intérêts envers les parties.
+1 Le témoin cité qui, sans justifier de son absence, ne paraît pas à l’audience à laquelle il a été convoqué, peut être condamné à une amende n’excédant pas 1 000 francs.
+2 Si cité à nouveau il est encore défaillant, il est condamné à une amende n’excédant pas 3 000 francs, ainsi qu’en procédure contentieuse aux frais et dépens causés par ses absences
+et, le cas échéant, à des dommages-intérêts envers les parties.
 3 L’autorité dont émane la citation peut en outre ordonner que le témoin soit amené par la force publique.
-4 Si le témoin comparant refuse sans juste motif de déposer, il est condamné à une amende n’excédant pas 3 000 F, ainsi qu’en procédure contentieuse aux frais et dépens et, le cas
-échéant, à des dommages-intérêts envers les parties.
+4 Si le témoin comparant refuse sans juste motif de déposer, il est condamné à une amende n’excédant pas 3 000 francs, ainsi qu’en procédure contentieuse aux frais et dépens et, le
+cas échéant, à des dommages-intérêts envers les parties.
 Art. 30 Opposition du témoin condamné
 1 Le témoin condamné peut former opposition à l’audience où il est entendu.
 2 Si l’enquête est terminée, il peut encore le faire auprès de l’autorité qui a prononcé l’amende dans les 30 jours dès la notification de la décision de condamnation.
@@ -321,7 +322,7 @@ Art. 39 Récusation
 2 Les causes de récusation prévues à l’article 15, alinéa 2, s’appliquent.
 Art. 40 Sanctions
 1 L’expert qui fait preuve de négligence dans l’exécution de sa mission, qui tarde sans justes motifs à l’accomplir, peut être relevé de son mandat et être condamné à une amende de
-10 000 F au plus sans préjudice des dommages-intérêts éventuels dus aux parties.
+10 000 francs au plus sans préjudice des dommages-intérêts éventuels dus aux parties.
 2 Il peut en outre être privé de tout ou partie des honoraires auxquels il pourrait prétendre.
 
 Chapitre IV Droit d’être entendu
@@ -339,8 +340,8 @@ tiers ou d’autres autorités lorsque ceux-ci sont destinés à établir des fa
 5 Lorsqu’un intérêt public ou privé prépondérant l’exige, les témoins peuvent être entendus en l’absence des parties et l’accès aux procès-verbaux d’auditions peut leur être refusé.
 Lorsque la nature de l’affaire l’exige, la comparution des personnes et l’examen auquel procède l’autorité ainsi que l’expertise peuvent être conduits en l’absence des parties.
 6 Toutefois, dans les circonstances évoquées à l’alinéa 5, le contenu essentiel de l’administration des preuves doit être porté à la connaissance des parties pour qu’elles puissent
-s’exprimer et proposer les contre-preuves avant que la décision ne soit prise. Dans le cas contraire, l’article 45, alinéas 3 et 4, s’applique.
 
+s’exprimer et proposer les contre-preuves avant que la décision ne soit prise. Dans le cas contraire, l’article 45, alinéas 3 et 4, s’applique.
 Art. 43 Exceptions
 L’autorité n’est pas tenue d’entendre les parties avant de prendre :
 a) une décision par laquelle elle fait entièrement droit à leurs conclusions concordantes;
@@ -419,8 +420,8 @@ requérir les agents de la force publique.
 Art. 55 Exécution des décisions de nature pécuniaire
 1 Les décisions portant l’obligation à payer une somme d’argent ou à fournir des sûretés sont exécutées par la voie de la poursuite pour dettes et la faillite. Elles sont assimilées aux
 jugements exécutoires au sens de l’article 80 de la loi citée à l’article 54, alinéa 3, dès qu’elles sont passées en force conformément à l’article 53 de la présente loi.
-2 Les dispositions du concordat intercantonal sur l’entraide judiciaire pour l’exécution des prétentions de droit public, du 21 janvier 1977, sont réservées.
 
+2 Les dispositions du concordat intercantonal sur l’entraide judiciaire pour l’exécution des prétentions de droit public, du 21 janvier 1977, sont réservées.
 Art. 56 Autres moyens
 1 Pour l’exécution des autres décisions, l’autorité peut recourir :
 a) à l’exécution aux frais de l’obligé par l’autorité ou par un tiers mandaté; ces frais sont fixés par une décision spéciale;
@@ -502,8 +503,8 @@ un délai supplémentaire convenable. (26)
 
 Chapitre IA(22) Conciliation
 Art. 65A(22) En général
-1 Les juridictions administratives peuvent en tout temps procéder à une tentative de conciliation.
 
+1 Les juridictions administratives peuvent en tout temps procéder à une tentative de conciliation.
 2 Elles peuvent déléguer un de leurs magistrats à cet effet.
 Art. 65B(22) Conciliation en matière d’égalité
 1 Dans les procédures en matière d’égalité au sens de la loi fédérale en matière d’égalité entre femmes et hommes, du 24 mars 1995, il est procédé, dès réception du recours, à une
@@ -581,8 +582,8 @@ Les juridictions administratives délibèrent en secret. Les juges opinent à le
 nommé un rapporteur, celui-ci opine le premier.
 
 Chapitre III Suspension et reprise de la procédure
-Art. 78 Motif de la suspension
 
+Art. 78 Motif de la suspension
 L’instruction du recours est suspendue par :
 a) la requête simultanée de toutes les parties;
 b) le décès d’une partie;
@@ -639,7 +640,7 @@ décision. Les dispositions des articles 50 à 52 sont pour le surplus applicabl
 Art. 88 Emploi abusif des procédures
 1 La juridiction administrative peut prononcer une amende à l’égard de celui dont le recours, l’action, la demande en interprétation ou en révision est jugée téméraire ou constitutive d’un
 emploi abusif des procédures prévues par la loi.
-2 L’amende n’excède pas 5 000 F.
+2 L’amende n’excède pas 5 000 francs.
 3 Le droit des parties d’obtenir la réparation du dommage causé par l’emploi abusif des procédures aux fins d’obtenir l’effet suspensif est réservé.
 Art. 89 Retrait
 1 Le retrait du recours met fin à la procédure.
@@ -661,9 +662,9 @@ en indiquant qu'en cas d'inobservation la demande ou le recours est écarté.
 4 La chambre des assurances sociales de la Cour de justice (19) remet un double de la demande ou du recours à la partie défenderesse ou intimée et lui fixe un délai pour sa réponse.
 Art. 89C(9) Suspension des délais
 Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent pas :
+
 a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
-
 c) du 18 décembre au 2 janvier inclusivement. (15)
 Art. 89D(9) Huis clos
 La chambre des assurances sociales de la Cour de justice (19) peut ordonner le huis clos dans tous les cas où elle l'estime opportun.
@@ -790,8 +791,10 @@ vigueur
 14.06.2014
 
 25.11.2016
+22.09.2017
 
 01.01.2018
+01.05.2018
 
 Modifications :
 1. a. : 62 (ATF non publié)
@@ -833,3 +836,4 @@ a. : 21A, 63, 89H/5
 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 62/1d, 65/4, ( d. : 66/2 >> 66/3) 66/2;
 n.t. : 60/1b, 62/3, 65/3
 27. n.t. : 65B/4
+28. n.t. : 5/e, 9/3, 12/2
