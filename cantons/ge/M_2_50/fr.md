@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50"
 title: "Loi sur la viticulture"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/178324/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/178325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31692"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ Art. 16 Protection
 2 Les affectations existantes peuvent cependant être maintenues.
 3 Outre les attributions que lui confère la présente loi, le Conseil d’Etat exerce la haute surveillance sur la zone viticole protégée.
 Art. 17 Mise à ban du vignoble
-1 Le Conseil d’Etat décrète, chaque année, par voie d’arrêté, avant les vendanges, la mise à ban des vignes.
+1 Le département décrète, chaque année, par voie d’arrêté, avant les vendanges, la mise à ban des vignes. (9)
 2 La durée de la mise à ban est fixée en accord avec l’Interprofession.
 Art. 18 Nuisances, parasites et maladies de la vigne
 1 Le département prend toutes dispositions pour assurer la protection de la zone viticole contre les nuisances et toutes formes de pollutions.
@@ -215,6 +215,7 @@ Entrée en vigueur
 15.10.2015
 19.12.2015
 18.03.2016
+31.08.2017
 
 27.01.2007
 11.11.2008
@@ -223,6 +224,7 @@ Entrée en vigueur
 19.12.2015
 19.12.2015
 17.05.2016
+01.05.2018
 
 Modifications :
 1. n. : 3/e;
@@ -235,3 +237,4 @@ a. : 5
 6. n.t. : 6/2
 7. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 8. n.t. : 3/d
+9. n.t. : 17/1
