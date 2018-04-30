@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/97783/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/97784/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur les forêts et les dangers naturels
 (LcFDN)
-du 14.09.2011 (état 01.01.2018)
+du 14.09.2011 (état 01.05.2018)
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur les forêts du 4 octobre 1991;
@@ -548,11 +548,14 @@ On ne peut allumer de feu en forêt ou à proximité qu'aux endroits désignés 
 avant d'être abandonné.
 2
 
-En cas de danger élevé d’incendie, le département peut interdire tout feu
-en forêt ou à proximité. Le Conseil d’Etat peut fixer d’autres mesures préventives.
+Sont réservées les compétences du département chargé de la police du
+feu, selon la loi sur la protection contre l'incendie et les éléments naturels
+(LPIEN) en matière d'interdiction ou de limitation de l'usage de feux ou de
+feux d'artifice en plein air. *
 3
 
-Le service élabore un concept de lutte contre les incendies de forêt et détermine les zones à risques prioritaires.
+Le service élabore et adapte en cas de nécessité, en collaboration avec le
+service en charge du domaine du feu, un concept de lutte contre les incendies de forêt et détermine les zones à risques prioritaires. *
 4
 
 Les communes municipales prennent, en collaboration avec les services
@@ -584,13 +587,13 @@ Dommages dus au gibier
 Le service précise, dans le cadre de la planification forestière, les fondements d’une gestion durable des forêts et du gibier.
 1
 
+10
+
+921.1
 Les propriétaires de forêts intègrent, dans la gestion de leurs forêts et en
 fonction de leurs moyens financiers, des mesures visant à améliorer l’espace vital du gibier.
 2
 
-10
-
-921.1
 Les autorités compétentes en matière de chasse prennent, en collaboration avec les services concernés, les mesures propres à maintenir à un niveau acceptable les dégâts dûs au gibier, de manière à ce que les buts définis à l’article 1 de la présente loi ne soient pas compromis.
 3
 
@@ -642,14 +645,13 @@ concernant la forêt valaisanne. Il élabore et tient à jour le plan forestier 
 4
 
 Les propriétaires de forêts peuvent élaborer un plan de gestion.
+11
 
+921.1
 Le service veille à la participation et à l’information des autorités et de la
 population.
 5
 
-11
-
-921.1
 Art. 34
 
 Coupes de bois
@@ -700,6 +702,9 @@ Le service élabore un concept pour la détermination des sites potentiels
 de réserves forestières.
 2
 
+12
+
+921.1
 Le canton conclut les conventions nécessaires avec les propriétaires forestiers qui ont droit à un dédommagement approprié pour l’accomplissement des prestations découlant de cette convention.
 3
 
@@ -708,9 +713,6 @@ requête du service, en tant que servitude personnelle à charge du fonds du
 propriétaire forestier et en faveur du canton.
 4
 
-12
-
-921.1
 Art. 37
 
 Reboisement
@@ -754,6 +756,9 @@ circulation de véhicules à moteur doivent être entretenues par le propriétai
 d’application.
 1
 
+13
+
+921.1
 L’entretien des boisements situés dans le lit d’un cours d’eau est réglé par
 la législation sur l’aménagement des cours d’eau.
 2
@@ -762,9 +767,6 @@ la législation sur l’aménagement des cours d’eau.
 
 Demeurent réservées les dispositions de l’article 38.
 
-13
-
-921.1
 5 Protection contre les dangers naturels
 Art. 40
 
@@ -809,15 +811,15 @@ Le service veille à une organisation adéquate des chargés d'observation
 ainsi qu’à leur formation.
 2
 
+14
+
+921.1
 Afin de disposer des bases de décision nécessaires à l’alerte, à l’identification du danger ainsi qu’au suivi d’événements naturels, le service met en
 place, gère et entretient, en collaboration avec les communes municipales
 et en complément au réseau national de mesures, un réseau cantonal de
 mesures.
 3
 
-14
-
-921.1
 Art. 43
 
 Mesures de protection
@@ -868,14 +870,13 @@ Les subventions du canton incluent les éventuelles participations financières 
 3
 
 L'ordonnance précise les critères d’octroi des subventions.
+15
 
+921.1
 Les subventions peuvent être allouées sous forme de forfait ou en
 pourcent des coûts reconnus.
 4
 
-15
-
-921.1
 Art. 45
 
 Formation professionnelle, recherche, gestion forestière et filière bois
@@ -923,6 +924,9 @@ par la non-observation des cartes de dangers ou des mises en garde des
 autorités.
 2
 
+16
+
+921.1
 Art. 48
 
 Subventionnement des forêts protectrices
@@ -932,9 +936,6 @@ protectrices et de leurs infrastructures, par l’octroi de subventions allant
 jusqu’à 90 pour cent des coûts reconnus.
 1
 
-16
-
-921.1
 Les communes municipales, sur le territoire desquelles se situe la forêt,
 doivent apporter une contribution allant jusqu’à dix pour cent des coûts reconnus.
 2
@@ -979,6 +980,9 @@ En cas de changement d'affectation, les subventions doivent être restituées, t
 Le service peut requérir l’inscription de l'obligation d’entretien ou de restitution des subventions au registre foncier.
 4
 
+17
+
+921.1
 Art. 52
 
 Crédits d'investissements
@@ -988,9 +992,6 @@ et les entreprises forestières avec des crédits d’investissement sous forme
 de prêts sans intérêt.
 1
 
-17
-
-921.1
 Art. 53
 
 Cas d'urgence et situations de catastrophe
@@ -1033,6 +1034,9 @@ qui sont tenus, de même que les gardes-chasse, les gardes-pêche, la police can
 de dénoncer les violations de la présente loi et de ses dispositions d’application.
 1
 
+18
+
+921.1
 Dans l’exercice de leurs tâches, les personnes en charge de la police des
 forêts peuvent exiger des contrevenants qu’ils présentent leurs papiers
 d’identité.
@@ -1046,9 +1050,6 @@ Le service ou le garde forestier ordonnent l’arrêt d’une coupe de bois non
 autorisée ainsi que d’autres travaux et activités violant la présente loi.
 4
 
-18
-
-921.1
 Pour l’exécution des décisions, il peut être fait appel à l’aide de la police
 cantonale.
 5
@@ -1092,6 +1093,9 @@ La prétention à un rétablissement se prescrit dans tous les cas après 30
 ans.
 2
 
+19
+
+921.1
 Art. 59
 
 Hypothèque légale
@@ -1104,9 +1108,6 @@ créance qu'elle garantit. La créance ainsi que les intérêts, frais de réali
 autres hypothèques légales de droit public et priment tout autre gage immobilier.
 2
 
-19
-
-921.1
 L’hypothèque légale est inscrite au registre foncier sur la seule réquisition
 de l'autorité compétente.
 3
@@ -1144,6 +1145,9 @@ En particulier, elles enquêtent, de leur propre initiative, sur des infractions
 ainsi que sur mandat des autorités.
 2
 
+20
+
+921.1
 Art. 61
 
 Procédure
@@ -1152,9 +1156,6 @@ La loi sur la procédure et la juridiction administratives (LPJA) est applicable
 fédérales ou par celles des procédures décisives. *
 1
 
-20
-
-921.1
 8 Dispositions finales
 Art. 62
 
@@ -1276,6 +1277,22 @@ Art. 43 al. 3
 
 introduit
 
+14.12.2017
+
+01.05.2018
+
+Art. 29 al. 3
+
+modifié
+
+14.12.2017
+
+01.05.2018
+
+Art. 29 al. 4
+
+modifié
+
 BO/Abl. 38/2011,
 52/2011
 BO/Abl. 36/2013,
@@ -1296,6 +1313,10 @@ BO/Abl. 1/2017,
 31/2017
 BO/Abl. 1/2017,
 31/2017
+BO/Abl. 2/2018,
+16/2018
+BO/Abl. 2/2018,
+16/2018
 
 16.05.2013
 
@@ -1336,6 +1357,10 @@ BO/Abl. 38/2011,
 52/2011
 BO/Abl. 36/2013,
 52/2013
+BO/Abl. 2/2018,
+16/2018
+BO/Abl. 2/2018,
+16/2018
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
@@ -1360,6 +1385,22 @@ BO/Abl. 36/2013,
 première
 version
 introduit
+
+Art. 29 al. 3
+
+14.12.2017
+
+01.05.2018
+
+modifié
+
+Art. 29 al. 4
+
+14.12.2017
+
+01.05.2018
+
+modifié
 
 Art. 30 al. 3
 

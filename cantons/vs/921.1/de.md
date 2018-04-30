@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/97783/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/97784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über den Wald und die Naturgefahren
 (kGWNg)
-vom 14.09.2011 (Stand 01.01.2018)
+vom 14.09.2011 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über den Wald vom 4. Oktober 1991;
@@ -553,12 +553,13 @@ Feuer im Wald und in Waldesnähe dürfen nur an den hierfür von den
 Einwohnergemeinden bezeichneten oder an offensichtlich gefahrlosen Stellen entfacht werden. Jedes Feuer ist zu beaufsichtigen und vor dem Verlassen zu löschen.
 2
 
-Bei erhöhter Brandgefahr kann das Departement jegliches Feuer im Wald
-und in Waldesnähe verbieten. Der Staatsrat kann andere vorbeugende
-Massnahmen festlegen.
+Vorbehalten bleiben die Zuständigkeiten des mit dem Feuerwesen beauftragten Departements, gemäss dem Gesetz zum Schutz gegen Feuer und
+Naturelemente (GSFN) bezüglich des Verbots oder der Beschränkung des
+Gebrauchs von Feuer oder Feuerwerkskörpern im Freien. *
 3
 
-Die Dienststelle erarbeitet ein Waldbrandbekämpfungskonzept und bestimmt die vorrangigen Risikozonen.
+Die Dienststelle, in Zusammenarbeit mit der mit dem Feuerwesen beauftragten Dienststelle, erarbeitet ein Waldbrandbekämpfungskonzept, passt
+dieses im Bedarfsfall an und bestimmt die vorrangigen Risikozonen. *
 4
 
 Die Einwohnergemeinden ergreifen in Zusammenarbeit mit den involvierten Dienststellen die Präventions- und Schutzmassnahmen zur Reduzierung des Waldbrandrisikos.
@@ -1266,6 +1267,22 @@ Art. 43 Abs. 3
 
 eingefügt
 
+14.12.2017
+
+01.05.2018
+
+Art. 29 Abs. 3
+
+geändert
+
+14.12.2017
+
+01.05.2018
+
+Art. 29 Abs. 4
+
+geändert
+
 22
 
 Quelle Publikation
@@ -1289,6 +1306,10 @@ BO/Abl. 1/2017,
 31/2017
 BO/Abl. 1/2017,
 31/2017
+BO/Abl. 2/2018,
+16/2018
+BO/Abl. 2/2018,
+16/2018
 
 921.1
 
@@ -1312,6 +1333,22 @@ Art. 27 Abs. 1bis
 01.01.2014
 
 eingefügt
+
+Art. 29 Abs. 3
+
+14.12.2017
+
+01.05.2018
+
+geändert
+
+Art. 29 Abs. 4
+
+14.12.2017
+
+01.05.2018
+
+geändert
 
 Art. 30 Abs. 3
 
@@ -1382,6 +1419,10 @@ BO/Abl. 38/2011,
 52/2011
 BO/Abl. 36/2013,
 52/2013
+BO/Abl. 2/2018,
+16/2018
+BO/Abl. 2/2018,
+16/2018
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
