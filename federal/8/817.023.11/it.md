@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordinanza del DFI del 15 agosto 2012 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG)"
 short: "OSG"
 lang: "it"
-version: "2017-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20170530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20170530-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la sicurezza dei giocattoli
 817.023.11
 
 (Ordinanza sui giocattoli, OSG)
-del 15 agosto 2012 (Stato 30 maggio 2017)
+del 15 agosto 2012 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 47 capoverso 5, 66 capoverso 4, 92 e 95 capoverso 3 dell’ordinanza
@@ -777,11 +777,7 @@ I giocattoli che non corrispondono alla modifica del 16 dicembre 2016 della pres
 ordinanza possono essere importati, fabbricati e caratterizzati secondo il diritto
 anteriore fino al 30 aprile 2018. Possono essere consegnati ai consumatori fino a
 esaurimento delle scorte.
-Art. 26
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° ottobre 2012.
 20
 21
 22
@@ -799,10 +795,33 @@ Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 20
 11
 
 817.023.11
+Art. 25d24
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 124
+Disposizioni transitorie della modifica del 12 marzo 2018
+
+I giocattoli che non corrispondono alla modifica del 12 marzo 2018 della presente
+ordinanza possono essere importati e fabbricati secondo il diritto anteriore fino al
+30 aprile 2019. Possono essere consegnati ai consumatori fino a esaurimento delle
+scorte.
+Art. 26
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° ottobre 2012.
+
+24
+
+12
+
+Introdotto dal n. I dell’O dell’UFSP del 12 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1575).
+
+O sui giocattoli
+
+817.023.11
+Allegato 125
 (art. 1 cpv. 2 e 3 lett. a)
 
 Elenchi di oggetti a cui non è applicabile la presente ordinanza
@@ -872,16 +891,16 @@ metalliche;
 
 prodotti educativi funzionali, quali forni, ferri da stiro o altri prodotti funzionali elettrici alimentati con tensione nominale superiore a 24 volt venduti
 
-24
-
-12
+25
 
 Aggiornato dal n. II cpv. 1 dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017
 (RU 2017 1525).
 
-O sui giocattoli
+13
 
 817.023.11
+
+Derrate alimentari e oggetti d’uso
 
 esclusivamente per essere utilizzati a fini didattici sotto la sorveglianza di
 una persona adulta;
@@ -946,13 +965,13 @@ macchine a vapore giocattolo;
 
 fionde e catapulte.
 
-13
+14
 
 817.023.11
 
-Derrate alimentari e oggetti d’uso
+O sui giocattoli
 
-Allegato 225
+Allegato 226
 (art. 3 cpv. 1 lett. b)
 
 Requisiti particolari di sicurezza relativi ai giocattoli
@@ -1001,22 +1020,21 @@ f. I giocattoli contenuti in prodotti alimentari o offerti assieme ad essi
 devono essere imballati separatamente. L’imballaggio deve essere di
 dimensioni tali da impedirne l’ingestione o l’inalazione.
 
-25
+26
 
 Aggiornato dal n. II cpv. 1 dell’O dell’UFSP del 25 nov. 2013 (RU 2013 5297), dal n. II 3
 dell’O del DFI del 5 giu. 2015 (RU 2015 1981), dal n. II cpv. 1 dell’O dell’UFSP del 14
-set. 2015 (RU 2015 3459), dai n. I e II cpv. 1 dell’O del DFI del 16 dic. 2016, in vigore
-dal 1° mag. 2017 (RU 2017 1525). Correzione del 30 mag. 2017 (RU 2017 3261).
+set. 2015 (RU 2015 3459), dai n. I e II cpv. 1 dell’O del DFI del 16 dic. 2016 (RU 2017
+1525), dalla correzione del 30 mag. 2017 (RU 2017 3261) e dal n. II dell’O dell’O
+dell’UFSP del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1575).
 
-14
-
-O sui giocattoli
-
-g.
-
-h.
+15
 
 817.023.11
+
+Derrate alimentari e oggetti d’uso
+
+g.
 
 Gli imballaggi dei giocattoli di cui alle lettere e ed f aventi forma sferica, ovoidale o ellissoidale e ogni parte staccabile di tali imballaggi o
 di imballaggi cilindrici con estremità arrotondate devono essere di
@@ -1026,6 +1044,8 @@ incastrati nella bocca o nella faringe o all’ingresso delle vie respiratorie
 inferiori.
 Sono vietati i giocattoli che sono solidamente attaccati alla derrata alimentare al momento del consumo, tanto da richiedere la consumazione
 della derrata alimentare affinché si possa accedere al giocattolo. Le parti di giocattoli che, in altro modo, sono direttamente attaccate a una derrata alimentare devono adempiere i requisiti di cui alle lettere c e d.
+
+h.
 
 5.
 
@@ -1072,13 +1092,14 @@ essi emesso non danneggi l’udito dei bambini.
 Giochi di attività
 a. I giochi di attività devono essere costruiti in modo da ridurre, per
 quanto possibile, i seguenti rischi:
-15
 
-817.023.11
+16
+
+O sui giocattoli
 
 b.
 
-Derrate alimentari e oggetti d’uso
+817.023.11
 
 1. parti del corpo schiacciate o intrappolate,
 2. indumenti intrappolati,
@@ -1106,7 +1127,7 @@ progettati in modo da ritardare meccanicamente il processo di combustione.
 
 2.
 
-I giocattoli che, per ragioni indispensabili al loro funzionamento, contengono sostanze o preparati rispondenti ai criteri di classificazione di cui al numero 1 dell’appendice B della direttiva 2009/48/CE26 non possono contenere
+I giocattoli che, per ragioni indispensabili al loro funzionamento, contengono sostanze o preparati rispondenti ai criteri di classificazione di cui al numero 1 dell’appendice B della direttiva 2009/48/CE27 non possono contenere
 sostanze o preparati che possono divenire infiammabili in seguito alla perdita di componenti volatili non infiammabili. Tali sostanze o preparati indispensabili al loro funzionamento possono essere contenute in particolare in
 materiali e attrezzature per esperimenti chimici, modellistica, modellamento
 di plastilina o argilla, smaltatura, fotografia o per altre attività analoghe.
@@ -1126,15 +1147,15 @@ b. possano esplodere se miscelate con sostanze ossidanti; oppure
 c. contengano componenti volatili infiammabili a contatto con l’aria e tali
 da formare preparati di aria infiammabili o esplosive.
 
-26
-
-16
+27
 
 Cfr. nota all’art. 13 cpv. 1 lett. a.
 
-O sui giocattoli
+17
 
 817.023.11
+
+Derrate alimentari e oggetti d’uso
 
 3.
 
@@ -1148,7 +1169,7 @@ umana a causa dell’esposizione alle sostanze o ai preparati chimici di cui son
 2.
 
 I giocattoli che sono essi stessi sostanze o preparati devono inoltre essere
-conformi alle disposizioni dell’ordinanza del 5 giugno 201527 sui prodotti
+conformi alle disposizioni dell’ordinanza del 5 giugno 201528 sui prodotti
 chimici (OPChim) relative alla classificazione, all’imballaggio e all’etichettatura, sempre che siano applicabili.
 
 3.
@@ -1160,7 +1181,7 @@ del regolamento (CE) n. 1272/2008 di cui all’allegato 2 numero 1 OPChim non po
 4.
 
 Si può derogare al numero 3 nel quadro delle disposizioni dell’allegato II
-numeri III.4 e III.5 della direttiva 2009/48/CE28.
+numeri III.4 e III.5 della direttiva 2009/48/CE29.
 
 5.
 
@@ -1168,12 +1189,12 @@ I numeri 3 e 4 non si applicano ai giocattoli e alle loro parti contenenti niche
 nell’acciaio inossidabile nonché alle parti con nichel destinate a condurre la
 corrente elettrica. Ai giocattoli con parti nichelate che vengono direttamente
 a contatto con la pelle per periodi prolungati si applicano i capoversi 1 e 2
-dell’articolo 2 dell’ordinanza del 23 novembre 200529 sugli oggetti che vengono a contatto con il corpo umano.
+dell’articolo 2 dell’ordinanza del 23 novembre 200530 sugli oggetti che vengono a contatto con il corpo umano.
 
 6.
 
 I numeri 3 e 4 non si applicano ai materiali che rientrano nel campo di
-applicazione delle disposizioni del regolamento (CE) n. 1935/200430 e sono
+applicazione delle disposizioni del regolamento (CE) n. 1935/200431 e sono
 conformi ai requisiti corrispondenti.
 
 7.
@@ -1187,7 +1208,7 @@ b. sostanze nitrosabili: 1 mg/kg
 8.
 
 I giocattoli cosmetici, come i cosmetici per le bambole, devono rispettare
-anche le prescrizioni dell’ordinanza del DFI del 16 dicembre 201631 sui cosmetici (OCos).
+anche le prescrizioni dell’ordinanza del DFI del 16 dicembre 201632 sui cosmetici (OCos).
 
 9.
 
@@ -1195,10 +1216,10 @@ Fragranze allergizzanti
 a. I giocattoli non devono contenere le seguenti fragranze allergizzanti. La
 presenza di tracce di queste fragranze è consentita purché tecnicamente
 
-27
 28
 29
 30
+31
 
 RS 813.11
 Cfr. nota all’art. 13 cpv. 1 lett. a.
@@ -1209,19 +1230,19 @@ che abroga le direttive 80/590/CEE e 89/109/CEE. Versione GU L 338 del 13.11.200
 pag. 4.
 RS 817.032.31
 
-31
+32
 
-17
+18
 
 817.023.11
 
-Derrate alimentari e oggetti d’uso
+O sui giocattoli
 
 inevitabile in base alle norme di «buona fabbricazione» e non superi i
 100 mg/kg:
 Numero Fragranze allergizzanti
 
-Numero CAS32
+Numero CAS33
 
 (1)
 (2)
@@ -1297,9 +1318,7 @@ Numero CAS32
 
 (36)
 (37)
-32
-
-18
+33
 
 Olio di radice di enula (Inula helenium)
 Allil isotiocianato
@@ -1339,18 +1358,20 @@ Balsamo del Perù grezzo (essudato di Myroxylon pereirae Royle Klotzsch)
 2-pentilidencicloesanone
 3,5,10-trimetil-3,5,9-undecatrien-2-one
 
-Chemical Abstract Service (CAS)
-
 25677-40-1
 1117-41-5
 
+Chemical Abstract Service (CAS)
+
+19
+
 817.023.11
 
-O sui giocattoli
+Derrate alimentari e oggetti d’uso
 
 Numero Fragranze allergizzanti
 
-Numero CAS32
+Numero CAS33
 
 (38)
 (39)
@@ -1376,6 +1397,8 @@ Numero CAS32
 (55)
 
 b.
+
+20
 
 Essenza di verbena (Lippia citriodora Kunth)
 Muschio di ambretta (4-tert-butil-3-metossi-2,6dinitrotoluene)
@@ -1456,11 +1479,9 @@ Linaiolo
 Metileptin carbonato
 3-metil-4-(2,6,6-trimetil-2-cicloesen-1-il)-3-buten-2-one
 
-19
-
 817.023.11
 
-Derrate alimentari e oggetti d’uso
+O sui giocattoli
 
 10.
 
@@ -1471,7 +1492,7 @@ tavolo, nei kit cosmetici e nei giochi gustativi, a condizione che:
 1. tali fragranze siano chiaramente indicate sull’imballaggio e l’imballaggio sia munito dell’avvertenza di cui all’allegato 3 parte B
 numero 10;
 2. i prodotti che il bambino può realizzare in base alle istruzioni per
-l’uso siano conformi ai requisiti dell’OCos33; e
+l’uso siano conformi ai requisiti dell’OCos34; e
 3. tali fragranze siano conformi alle disposizioni concernenti gli aromi nei prodotti alimentari.
 b. I giochi olfattivi da tavolo, i kit cosmetici e i giochi gustativi non
 devono essere usati da bambini di età inferiore ai 36 mesi. Questi giocattoli devono essere muniti dell’avvertenza di cui all’allegato 3 parte B
@@ -1480,22 +1501,23 @@ numero 1.
 11.
 
 Valori limite per la prova di migrazione:
-a. In deroga ai numeri 3 e 4 non possono essere superati i seguenti valori
+a. in deroga ai numeri 3 e 4 non possono essere superati i seguenti valori
 limite nella prova di migrazione dei giocattoli e dei loro componenti:
 
-33
-
-20
+34
 
 Elemento o composto
 
-mg/kg di materiale per mg/kg di materiale per mg/kg di materiale
-giocattoli secco,
-giocattoli liquido o
-rimovibile dal
-fragile, in polvere o colloso
+mg/kg di materiale
+per giocattoli secco,
+fragile, in polvere
+o flessibile
+
+mg/kg di materiale
+mg/kg di materiale
+per giocattoli liquido rimovibile dal
+o colloso
 giocattolo mediante
-flessibile
 raschiatura
 
 Alluminio
@@ -1528,7 +1550,7 @@ Zinco
 0,02
 10,5
 622,5
-13,5
+2,0
 1200
 7,5
 75
@@ -1537,8 +1559,6 @@ Zinco
 15000
 0,9
 3750
-
-RS 817.023.31
 
 1406
 11,3
@@ -1550,7 +1570,7 @@ RS 817.023.31
 0,005
 2,6
 156
-3,4
+0,5
 300
 1,9
 18,8
@@ -1570,7 +1590,7 @@ RS 817.023.31
 0,2
 130
 7700
-160
+23
 15000
 94
 930
@@ -1580,9 +1600,13 @@ RS 817.023.31
 12
 46000
 
+RS 817.023.31
+
+21
+
 817.023.11
 
-O sui giocattoli
+Derrate alimentari e oggetti d’uso
 
 b.
 
@@ -1595,9 +1619,9 @@ o prevedibile in considerazione del comportamento abituale dei bambini.
 
 In deroga ai numeri 1−3, i giocattoli non devono contenere più dello 0,1 per
 cento in massa (valore limite addizionato) dei seguenti esteri dell’acido
-ftalico: ftalato di bis(2-etilesile) (DEHP34), ftalato di dibutile (DBP35) e ftalato di butilbenzile (BBP36). I giocattoli che possono essere messi in bocca
+ftalico: ftalato di bis(2-etilesile) (DEHP35), ftalato di dibutile (DBP36) e ftalato di butilbenzile (BBP37). I giocattoli che possono essere messi in bocca
 dai bambini non devono contenere più dello 0,1 per cento in massa (valore
-limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di diisononile (DINP37), ftalato di diisodecile (DIDP38) e ftalato di diottile (DNOP39).
+limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di diisononile (DINP38), ftalato di diisodecile (DIDP39) e ftalato di diottile (DNOP40).
 
 13.
 
@@ -1610,7 +1634,7 @@ I giocattoli, inclusi i giochi di attività, non possono essere immessi in comme
 condizioni d’uso normali o ragionevolmente prevedibili – entra in contatto
 diretto e prolungato oppure ripetuto e a breve termine con la pelle umana o
 con la cavità orale contiene oltre 0,5 mg/kg di uno degli idrocarburi policiclici aromatici (IPA) elencati nell’allegato 2.9 numero 2 capoverso 1 lettera
-d dell’ordinanza del 18 maggio 200540 sulla riduzione dei rischi inerenti ai
+d dell’ordinanza del 18 maggio 200541 sulla riduzione dei rischi inerenti ai
 prodotti chimici.
 
 15.
@@ -1619,7 +1643,6 @@ Per le sostanze chimiche utilizzate nei giocattoli destinati a bambini di età
 inferiore ai 36 mesi o in altri giocattoli destinati a essere messi in bocca si
 applicano i seguenti specifici valori limite:
 
-34
 35
 36
 37
@@ -1627,6 +1650,9 @@ applicano i seguenti specifici valori limite:
 39
 40
 41
+42
+
+22
 
 Sostanza
 
@@ -1635,8 +1661,8 @@ Numero CAS
 Valore limite
 
 TCEP
-TCEP
-TCEP
+TCPP
+TDCP
 Bisfenolo A
 
 115-96-8
@@ -1647,9 +1673,9 @@ Bisfenolo A
 5 mg/kg (valore limite per il contenuto)
 5 mg/kg (valore limite per il contenuto)
 5 mg/kg (valore limite per il contenuto)
-0,1 mg/l (valore limite di migrazione)
+0,04 mg/l (valore limite di migrazione)
 secondo le procedure conformi alle norme
-EN 71-10:2005 e EN 71-11:200541
+EN 71-10:2005 e EN 71-11:200542
 
 N. CAS 117-81-7; n. EINECS (European Inventory of Existing Commercial Chemical
 Substances) 204-211-0
@@ -1659,14 +1685,13 @@ N. CAS 28553-12-0 e 68515-48-0; n. EINECS 249-079-5 e 271-090-9
 N. CAS 26761-40-0 e 68515-49-1; n. EINECS 247-977-1 e 271-091-4
 N. CAS 117-84-0; n. EINECS 204-214-7
 RS 814.81
-I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
-svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-
-21
+I testi delle norme menzionate possono essere consultati gratuitamente e ottenuti
+a pagamento presso lʼAssociazione svizzera di normazione (SNV), Bürglistrasse 29,
+8400 Winterthur; www.snv.ch.
 
 817.023.11
 
-Derrate alimentari e oggetti d’uso
+O sui giocattoli
 
 Sostanza
 
@@ -1682,10 +1707,21 @@ Formammide
 
 2634-33-5
 
-20 μg/m3 (valore limite di emissione) dopo un
-massimo di 28 giorni dall’inizio della prova di
-emissione dei materiali per giocattoli in schiuma contenenti oltre 200 mg/kg (valore soglia
-riferita al contenuto).
+Massa di reazione di:
+5-cloro-2-metil-4isotiazolin-3-one
+(n. CE 247-500-7) e
+2-metil-2H-isotiazol3- one (n. CE 220239-6) (3:1)
+5-cloro-2metilisotiazolin3(2H)-one
+2-metilisotiazolin3(2H)-one
+Fenolo
+
+55965-84-9
+
+20 μg/m3 (valore limite di emissione) dopo
+un massimo di 28 giorni dall’inizio della prova
+di emissione dei materiali per giocattoli in
+schiuma contenenti oltre 200 mg/kg (valore
+soglia riferita al contenuto).
 5 mg/kg (tenore limite) in materiali a base
 acquosa per giocattoli, conformemente ai
 metodi di cui alle norme EN 71-10:2005 e
@@ -1693,19 +1729,23 @@ EN 71-11:2005
 1 mg/kg (tenore limite) in materiali a base
 acquosa
 
-Massa di reazione di: 55965-84-9
-5-cloro-2-metil-4isotiazolin-3-one
-(n. CE 247-500-7) e 2metil-2H-isotiazol-3one (n. CE 220-239-6)
-(3:1)
 26172-55-4
-5-cloro-2metilisotiazolin3(2H)-one
-2-metilisotiazolin2682-20-4
-3(2H)-one
 
 0,75 mg/kg (tenore limite) in materiali a base
 acquosa
+
+2682-20-4
+
 0,25 mg/kg (tenore limite) in materiali a base
 acquosa
+5 mg/l (limite di migrazione) nei materiali
+polimerici conformemente ai metodi indicati
+nelle norme EN 71-10:2005 ed EN 71-11:2005.
+10 mg/kg (tenore limite) come conservante
+conformemente ai metodi indicati nelle norme
+EN 71-10:2005 ed EN 71-11:2005
+
+108-95-2
 
 4.
 
@@ -1732,6 +1772,11 @@ protetti per prevenire il rischio di shock elettrici.
 I giocattoli elettrici devono essere progettati e costruiti in modo da garantire
 che le temperature massime raggiunte da tutte le superfici direttamente
 accessibili non siano tali da provocare ustioni.
+23
+
+817.023.11
+
+Derrate alimentari e oggetti d’uso
 
 4.
 
@@ -1741,12 +1786,6 @@ i pericoli elettrici derivanti dalle sorgenti elettriche.
 5.
 
 I giocattoli elettrici devono garantire un’adeguata protezione contro i pericoli di incendio.
-
-22
-
-O sui giocattoli
-
-817.023.11
 
 6.
 
@@ -1803,19 +1842,18 @@ proporzioni che possono nuocere alla salute del bambino.
 
 2.
 
-Per il resto sono applicabili le disposizioni dell’ordinanza del 22 giugno 199442 sulla radioprotezione.
+Per il resto sono applicabili le disposizioni dell’ordinanza del 22 giugno 199443 sulla radioprotezione.
 
-42
+43
+
+24
 
 RS 814.501
 
-23
+O sui giocattoli
 
 817.023.11
-
-Derrate alimentari e oggetti d’uso
-
-Allegato 343
+Allegato 344
 (art. 5 cpv. 1, 2 e 6)
 
 Avvertenze
@@ -1848,9 +1886,7 @@ di giocattoli
 Giocattoli non destinati a bambini di età inferiore a 36 mesi
 1.1
 
-43
-
-24
+44
 
 I giocattoli potenzialmente pericolosi per i bambini di età inferiore a 36 mesi
 devono recare un’avvertenza quale: «Avvertenza. Non adatto a bambini di
@@ -1860,9 +1896,11 @@ inferiore a tre anni.» oppure il seguente pittogramma:
 Aggiornato dai n. I e II cpv. 1 dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017
 (RU 2017 1525).
 
-O sui giocattoli
+25
 
 817.023.11
+
+Derrate alimentari e oggetti d’uso
 
 1.2
 
@@ -1919,17 +1957,18 @@ I giocattoli funzionali devono recare la seguente avvertenza:
 
 3.3
 
+26
+
 Le istruzioni per l’uso dei giocattoli funzionali devono contenere una descrizione delle misure precauzionali da adottare durante l’uso. Esse devono segnalare i pericoli a cui si espone l’utilizzatore in caso di mancato rispetto di
 tali misure. Questi pericoli devono essere descritti nel dettaglio. In genere si
 tratta di pericoli propri dell’apparecchio o del prodotto di cui il giocattolo
 costituisce un modello in scala o un’imitazione. Va altresì indicato che il
 giocattolo deve essere tenuto fuori dalla portata dei bambini al di sotto di
 una certa età. Tale età è stabilita dal fabbricante.
-25
+
+O sui giocattoli
 
 817.023.11
-
-Derrate alimentari e oggetti d’uso
 
 4.
 
@@ -1944,7 +1983,7 @@ specifico gruppo di età sotto la sorveglianza di un adulto.
 4.2
 
 L’imballaggio dei giocattoli chimici deve recare la seguente avvertenza:
-«Avvertenza. Non adatto a bambini di età inferiore a … anni44. Da usare
+«Avvertenza. Non adatto a bambini di età inferiore a … anni45. Da usare
 sotto la sorveglianza di un adulto.»
 
 4.3
@@ -1959,7 +1998,7 @@ di una certa età. Tale età è stabilita dal fabbricante.
 
 4.4
 
-Sono fatte salve le disposizioni dell’OPChim45 concernenti la classificazione, l’imballaggio e la caratterizzazione delle sostanze e dei preparati.
+Sono fatte salve le disposizioni dell’OPChim46 concernenti la classificazione, l’imballaggio e la caratterizzazione delle sostanze e dei preparati.
 
 4.5
 
@@ -1980,10 +2019,8 @@ usare nel traffico.»
 
 5.2
 
-44
 45
-
-26
+46
 
 Le istruzioni per l’uso devono inoltre ricordare che il giocattolo va usato con
 prudenza in quanto è richiesta particolare abilità per evitare cadute e collisioni con conseguenti lesioni dell’utilizzatore o di terzi. Vanno fornite indicazioni sui dispositivi di protezione raccomandati (caschi, guanti, ginocchiere, gomitiere, ecc.).
@@ -1991,9 +2028,11 @@ prudenza in quanto è richiesta particolare abilità per evitare cadute e collis
 L’età è stabilita dal fabbricante.
 RS 813.11
 
-O sui giocattoli
+27
 
 817.023.11
+
+Derrate alimentari e oggetti d’uso
 
 6.
 
@@ -2058,11 +2097,11 @@ Un kit cosmetico è un giocattolo il cui scopo è quello di aiutare il bambino a
 imparare a creare prodotti come profumi, saponi, creme, shampoo, bagnoschiuma, lucidalabbra, rossetti, altri trucchi, dentifrici e prodotti per la cura
 dei capelli.
 
-27
+28
+
+O sui giocattoli
 
 817.023.11
-
-Derrate alimentari e oggetti d’uso
 
 10.3
 
@@ -2076,16 +2115,16 @@ L’imballaggio per le fragranze nei giochi olfattivi da tavolo, nei kit cosmeti
 numero 3.9 lettera a numeri 41−55 e lettera b deve recare la seguente avvertenza:
 «Avvertenza. Contiene fragranze potenzialmente allergizzanti.»
 
-28
+29
 
 817.023.11
 
-O sui giocattoli
+Derrate alimentari e oggetti d’uso
 
-Allegato 446
+Allegato 447
 (art. 8)
 
-Norme tecniche per la sicurezza dei giocattoli47
+Norme tecniche per la sicurezza dei giocattoli48
 Numero
 
 Titolo
@@ -2113,8 +2152,10 @@ con emendamento A11:2012
 e corrigendum AC:2013 con
 emendamento A12:2015
 
-46
 47
+48
+
+30
 
 Sicurezza dei giocattoli – Parte 3: Migrazione di alcuni elementi
 Sicurezza dei giocattoli – Parte 4: Set sperimentali per chimica e
@@ -2137,20 +2178,15 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 16 dic. 2016, in vigore 
 I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
 svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
-29
-
 817.023.11
 
-Derrate alimentari e oggetti d’uso
+O sui giocattoli
 
 Allegato 5
 (art. 10 cpv. 2)
 
 Documentazione tecnica
 La documentazione tecnica deve comprendere in particolare quanto segue:
-
-30
-
 1.
 
 una descrizione dettagliata della progettazione e della fabbricazione, compreso un elenco dei componenti e dei materiali utilizzati nel giocattolo,
@@ -2191,15 +2227,18 @@ tipo descritto nel certificato di esame del tipo, nonché una copia dei document
 di esame del tipo e abbia seguito la procedura di dichiarazione di conformità
 del tipo di cui all’articolo 11 capoverso 1 lettera b.
 
-O sui giocattoli
+31
 
 817.023.11
+
+Derrate alimentari e oggetti d’uso
+
 Allegato 6
 (art. 14 cpv. 3)
 
 Dichiarazione di conformità
 La dichiarazione di conformità deve contenere almeno gli elementi indicati nei
-moduli applicabili di cui all’allegato II della decisione n. 768/2008/CE48 nonché i
+moduli applicabili di cui all’allegato II della decisione n. 768/2008/CE49 nonché i
 seguenti elementi:
 1.
 
@@ -2241,14 +2280,8 @@ Firmato per conto e a nome di:
 (luogo e data di emissione)
 (nome e cognome, funzione) (firma)
 
-48
-
-Cfr. nota all’art. 11 cpv. 1 lett. a.
-
-31
-
-817.023.11
+49
 
 32
 
-Derrate alimentari e oggetti d’uso
+Cfr. nota all’art. 11 cpv. 1 lett. a.
