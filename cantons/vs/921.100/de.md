@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.100"
 title: "Verordnung über den Wald und die Naturgefahren"
 lang: "de"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.100/versions/2212/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.100/versions/2429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18725"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Wald und die Naturgefahren
 
-vom 30.01.2013 (Stand 01.01.2013)
+vom 30.01.2013 (Stand 01.05.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -427,7 +427,7 @@ verordnet:
 - b) die Beschädigung von Waldbäumen oder Waldbestockungen;
 - c) die unerlaubte Erstellung von Kleinbauten und Kleinanlagen im Wald;
 - d) die unerlaubten Einzäunungen im Wald;
-- e) die Zuwiderhandlungen gegen Feuerverbote im Wald;
+- e) \* Handlungen welche Feuerschäden oder einen Waldbrand verursachen können, insbesondere Feuer welche ausserhalb der für diesen Zweck bezeichneten Orte liegt;
 - f) das Verlassen von ungelöschtem Feuer im Wald oder am Waldrand;
 - g) die Vornahme unbewilligter waldschädlicher Nebennutzungen gemäss den Bestimmungen über die nachteiligen Nutzungen;
 - h) die Beweidung ohne Bewilligung im Wald;
@@ -517,9 +517,11 @@ CSW BO/Abl. 7/2013
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 30.01.2013 | 01.01.2013 | Erlass | Erstfassung | BO/Abl. 7/2013 |
+| 11.04.2018 | 01.05.2018 | Art. 45 Abs. 1, e) | geändert | BO/Abl. 16/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 30.01.2013 | 01.01.2013 | Erstfassung | BO/Abl. 7/2013 |
+| Art. 45 Abs. 1, e) | 11.04.2018 | 01.05.2018 | geändert | BO/Abl. 16/2018 |

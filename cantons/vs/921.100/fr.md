@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.100"
 title: "Verordnung über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.100/versions/2212/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.100/versions/2429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18725"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur les forêts et les dangers naturels
 
-du 30.01.2013 (état 01.01.2013)
+du 30.01.2013 (état 01.05.2018)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -427,7 +427,7 @@ ordonne:
 - b) les dommages aux arbres ou aux boisements forestiers;
 - c) la réalisation illégale de petites constructions ou installations en forêt;
 - d) la construction illégale de clôtures en forêt;
-- e) la violation des interdictions en matière de police du feu;
+- e) \* les actions pouvant causer un dégât de feu ou un incendie de forêt, notamment les feux allumés en dehors des endroits désignés à cet effet;
 - f) l'abandon de feux non éteints en forêt ou en lisière;
 - g) l'exploitation accessoire dommageable des forêts sans autorisation au sens des dispositions sur les exploitations préjudiciables;
 - h) la pâture sans autorisation en forêt;
@@ -517,9 +517,11 @@ RCV BO/Abl. 7/2013
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 30.01.2013 | 01.01.2013 | Acte législatif | première version | BO/Abl. 7/2013 |
+| 11.04.2018 | 01.05.2018 | Art. 45 al. 1, e) | modifié | BO/Abl. 16/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 30.01.2013 | 01.01.2013 | première version | BO/Abl. 7/2013 |
+| Art. 45 al. 1, e) | 11.04.2018 | 01.05.2018 | modifié | BO/Abl. 16/2018 |
