@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "RiE 451.200"
-title: "Reglement für das Spielzeugmuseum, Dorf- und Rebbaumuseum der Gemeinde Riehen"
+title: "Reglement für die Museen im Wettsteinhaus der Gemeinde Riehen"
 lang: "de"
-version: "1995-10-15"
-source: "https://www.lexfind.ch/tolv/21388/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/240927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4881"
 format: "pdf"
 ---
@@ -13,102 +13,572 @@ Museen: Reglement
 
 RiE 451.200
 
-Reglement für das Spielzeugmuseum, Dorf- und
-Rebbaumuseum der Gemeinde Riehen
-Vom 26. September 1995 (Stand 15. Oktober 1995)
+Reglement für die Museen im Wettsteinhaus der Gemeinde Riehen *
+Vom 26. September 1995 (Stand 1. Mai 2018)
 Der Gemeinderat Riehen,
-gestützt auf § 15 Abs. 4 lit. f des Gemeindegesetzes vom 17. Oktober
-1984 1),
-erlässt nachstehendes Reglement:
-
+gestützt auf § 24 Abs. 3 lit. e und § 26 der Gemeindeordnung der Einwohnergemeinde Riehen vom
+27. Februar 2002 1), *
+beschliesst:
 § 1
 
 Zweck und Aufgabe
 
-Das Spielzeugmuseum, Dorf- und Rebbaumuseum der Gemeinde
-Riehen besteht aus drei Abteilungen, die die Interessen des lokalen
-wie auch eines regionalen und internationalen Publikums ansprechen.
-Es bezweckt mit seiner Ausstellung, Kinder, Erwachsene und wissenschaftlich interessierte Besucherinnen und Besucher zu informieren.
-Verschiedene Aktivitäten wie Sonderausstellungen im Bereich aller
-drei Abteilungen, Führungen und museumspädagogische Aktionen
-sorgen neben den Dauerausstellungen für ein lebendiges Museum, das
-immer wieder neue Aspekte bietet.
+Die Museen im Wettsteinhaus der Gemeinde Riehen haben die Aufgabe, kulturelle Werte im Bereich
+der Welt des Spiels und der Gemeinde Riehen zu sammeln, zu bewahren, auszustellen und zu vermit teln. *
+2
+Sie richten sich an Kinder und Erwachsene, an die lokale und regionale Bevölkerung, an ein wissenschaftlich interessiertes Publikum sowie an Gäste aus dem Ausland. *
+3
+Die Museen führen Ausstellungen zur Welt des Spiels und zur Geschichte Riehens durch. Dazu stel len sie insbesondere Objekte der eigenen Sammlungsbestände aus, führen verschiedene Aktivitäten
+wie Sonderausstellungen, Führungen und museumspädagogische Aktionen durch und arbeiten mit
+anderen Museen und Institutionen zusammen. *
 1
 
 § 2
 
-Organisation
+Museumsbetrieb *
 
-Das Spielzeugmuseum, Dorf- und Rebbaumuseum ist ein Betrieb
-der Gemeinde Riehen, der mit dem Schweizerischen Museum für
-Volkskunde Basel zusammenarbeitet. Es ist Bestandteil des Ressorts
-Kultur und Freizeit. Das Museum wird von der Museumskommission,
-die vom Gemeinderat eingesetzt wird und ihm gegenüber verantwortlich ist, beaufsichtigt.
+Die Museen im Wettsteinhaus unterstehen der Leitung der zuständigen Verwaltungsabteilung der
+Gemeinde Riehen. *
+2
+Sie werden von der Museumskommission beraten und begleitet. *
+3
+Die Leitung der zuständigen Verwaltungsabteilung erlässt die Tarife für die Eintrittspreise und Füh rungen in den Museen. *
 1
 
 § 3
+1
 
 Museumsleitung
 
-Das Museum untersteht dem Abteilungsleiter bzw. der Abteilungsleiterin Kultur und Freizeit der Gemeindeverwaltung. Die Betriebsleitung obliegt dem Konservator bzw. der Konservatorin gemäss dem
-Pflichtenheft.
-1
+…*
 
 § 4
+1
 
 Museumskommission
 
 Der Gemeinderat wählt, auf seine eigene Amtsdauer, eine Museumskommission.
+
+§ 5
+
+Zusammensetzung *
+
+Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und sieben weiteren Mitgliedern. *
+2
+Das Präsidium wird ex officio vom zuständigen Mitglied des Gemeinderats ausgeübt. Die Museumsleitung hat das Vizepräsidium ex officio. Sie ist stimmberechtigt. *
+3
+Ein Mitglied wird vom Museum der Kulturen delegiert. *
+1
+
+§ 6
+
+Organisation und Beschlussfähigkeit *
+
+Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern,
+mindestens aber einmal jährlich. *
+2
+Sie ist bei Anwesenheit von fünf Mitgliedern beschlussfähig. *
 1
 
 1)
 
-SG 170.100.
+RiE 111.100
 
 1
-
-RiE 451.200
-
-Riehen: Einwohnergemeinde
-
-§ 5
-Die Kommission besteht aus dem Präsidenten bzw. der Präsidentin
-und acht weiteren Mitgliedern. Das Präsidium wird ex officio vom jeweiligen dem Ressort «Kultur und Freizeit» vorstehenden Mitglied
-des Gemeinderates ausgeübt. Die unter § 3 erwähnte Museumsleitung
-gehört der Kommission von Amtes wegen an. Der Konservator bzw.
-die Konservatorin führt das Protokoll der Museumskommission. Der
-Kommission gehört im weiteren eine von der Kommission des Völkerkundemuseums delegierte Vertretung an.
-1
-
-2
 
 Museen: Reglement
 
 RiE 451.200
 
-§ 6
-Die Kommission tritt auf Einladung des Präsidenten bzw. der Präsidentin so oft zusammen, als es die Geschäfte erfordern, mindestens
-aber einmal jährlich. Sie ist bei Anwesenheit von fünf Mitgliedern beschlussfähig.
-1
-
 § 7
-Die Museumskommission hat folgende Aufgaben:
-– Sie berät den Gemeinderat in allen Belangen des Museums;
-– sie hat die Aufsicht über den Betrieb des Museums;
-– sie genehmigt den Budgetentwurf zuhanden des Gemeinderates und
-den Jahresbericht;
-– sie unterstützt den Museumsbetrieb beratend;
-– sie stellt dem Gemeinderat Antrag für Ankäufe im Betrag von über
-Fr. 5'000.– innerhalb des bewilligten Budgets sowie für Verkäufe;
-– sie unterbreitet Vorschläge für Sonderausstellungen und kann bei
-Organisation und Aufbau der Ausstellungen mithelfen.
 1
 
-Das Reglement ist zu publizieren; es ersetzt jenes vom 10. August 1993
-und wird sofort wirksam. 2)
+Die Museumskommission hat folgende Aufgaben: *
+a) *
+Sie berät den Gemeinderat in allen Belangen des Museums;
+b) *
+sie berät und begleitet die Museumsleitung;
+c) *
+sie nimmt das Jahresprogramm zur Kenntnis.
+
+Das Reglement ist zu publizieren; es ersetzt jenes vom 10. August 1993 und wird sofort wirksam. 2)
 
 2)
 
 Wirksam seit 15. 10. 1995.
 
+2
+
+RiE 451.200
+
+Museen: Reglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+26.09.1995
+
+15.10.1995
+
+Erlass
+
+Erstfassung
+
+KB 14.10.1995
+
+17.04.2018
+
+01.05.2018
+
+Erlasstitel
+
+geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+Ingress
+
+geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 1 Abs. 1
+
+geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 1 Abs. 2
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 1 Abs. 3
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§2
+
+Titel geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 2 Abs. 1
+
+geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 2 Abs. 2
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 2 Abs. 3
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 3 Abs. 1
+
+aufgehoben
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§5
+
+Titel geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 5 Abs. 1
+
+geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 5 Abs. 2
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 5 Abs. 3
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§6
+
+Titel geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 6 Abs. 1
+
+geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 6 Abs. 2
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 7 Abs. 1
+
+geändert
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 7 Abs. 1, lit. a)
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 7 Abs. 1, lit. b)
+
+eingefügt
+
+KB 25.04.2018
+
+17.04.2018
+
+01.05.2018
+
+§ 7 Abs. 1, lit. c)
+
+eingefügt
+
+KB 25.04.2018
+
 3
+
+RiE 451.200
+
+Museen: Reglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+26.09.1995
+
+15.10.1995
+
+Erstfassung
+
+KB 14.10.1995
+
+Erlasstitel
+
+17.04.2018
+
+01.05.2018
+
+geändert
+
+KB 25.04.2018
+
+Ingress
+
+17.04.2018
+
+01.05.2018
+
+geändert
+
+KB 25.04.2018
+
+§ 1 Abs. 1
+
+17.04.2018
+
+01.05.2018
+
+geändert
+
+KB 25.04.2018
+
+§ 1 Abs. 2
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§ 1 Abs. 3
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§2
+
+17.04.2018
+
+01.05.2018
+
+Titel geändert
+
+KB 25.04.2018
+
+§ 2 Abs. 1
+
+17.04.2018
+
+01.05.2018
+
+geändert
+
+KB 25.04.2018
+
+§ 2 Abs. 2
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§ 2 Abs. 3
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§ 3 Abs. 1
+
+17.04.2018
+
+01.05.2018
+
+aufgehoben
+
+KB 25.04.2018
+
+§5
+
+17.04.2018
+
+01.05.2018
+
+Titel geändert
+
+KB 25.04.2018
+
+§ 5 Abs. 1
+
+17.04.2018
+
+01.05.2018
+
+geändert
+
+KB 25.04.2018
+
+§ 5 Abs. 2
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§ 5 Abs. 3
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§6
+
+17.04.2018
+
+01.05.2018
+
+Titel geändert
+
+KB 25.04.2018
+
+§ 6 Abs. 1
+
+17.04.2018
+
+01.05.2018
+
+geändert
+
+KB 25.04.2018
+
+§ 6 Abs. 2
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§ 7 Abs. 1
+
+17.04.2018
+
+01.05.2018
+
+geändert
+
+KB 25.04.2018
+
+§ 7 Abs. 1, lit. a)
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§ 7 Abs. 1, lit. b)
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+§ 7 Abs. 1, lit. c)
+
+17.04.2018
+
+01.05.2018
+
+eingefügt
+
+KB 25.04.2018
+
+4
