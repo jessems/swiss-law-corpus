@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/9962/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/9969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,8 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2018)
+Vom 13. Dezember 2005 (Stand 1. Mai 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
 Gemeindesteuern (Steuergesetz),
@@ -55,6 +56,15 @@ Ettingen
 Frenkendorf
 Füllinsdorf
 Gelterkinden
+Giebenach
+Grellingen
+Häfelfingen
+Hemmiken
+Hersberg
+Hölstein
+Itingen
+Känerkinden
+Kilchberg
 
 Korrekturfaktor
 1.024
@@ -86,6 +96,15 @@ Korrekturfaktor
 0.920
 0.955
 0.885
+0.910
+0.758
+0.733
+0.714
+0.863
+0.812
+0.923
+0.787
+0.634
 
 Gemeinde
 Lauwil
@@ -117,6 +136,15 @@ Rünenberg
 Schönenbuch
 Seltisberg
 Sissach
+Tecknau
+Tenniken
+Therwil
+Thürnen
+Titterten
+Wahlen
+Waldenburg
+Wenslingen
+Wintersingen
 
 Korrekturfaktor
 0.697
@@ -148,6 +176,15 @@ Korrekturfaktor
 0.981
 0.932
 0.988
+0.787
+0.835
+1.098
+0.825
+0.748
+0.786
+0.775
+0.726
+0.708
 
 1) GS 25.427, SGS 331
 
@@ -159,15 +196,6 @@ GS 35.0784
 
 2
 Gemeinde
-Giebenach
-Grellingen
-Häfelfingen
-Hemmiken
-Hersberg
-Hölstein
-Itingen
-Känerkinden
-Kilchberg
 Lampenberg
 Langenbruck
 Läufelfingen
@@ -175,15 +203,6 @@ Laufen
 Lausen
 
 Korrekturfaktor
-0.910
-0.758
-0.733
-0.714
-0.863
-0.812
-0.923
-0.787
-0.634
 0.777
 0.743
 0.746
@@ -191,15 +210,6 @@ Korrekturfaktor
 0.967
 
 Gemeinde
-Tecknau
-Tenniken
-Therwil
-Thürnen
-Titterten
-Wahlen
-Waldenburg
-Wenslingen
-Wintersingen
 Wittinsburg
 Zeglingen
 Ziefen
@@ -207,15 +217,6 @@ Zunzgen
 Zwingen
 
 Korrekturfaktor
-0.787
-0.835
-1.098
-0.825
-0.748
-0.786
-0.775
-0.726
-0.708
 0.750
 0.640
 0.745
@@ -232,10 +233,8 @@ zeitlichen Unternutzung Rechnung getragen.
 3
 Eine Liegenschaft gilt nur dann als erheblich untergenutzt, wenn ein oder
 mehrere Zimmer während des ganzen Jahres weder als Schlaf-, Wohn-,
-Arbeits-, Bastel- noch als Gästezimmer oder auf andere Weise genutzt werden.
-Eine erhebliche Unternutzung kann dann entstehen, wenn eine alleinstehende,
-steuerpflichtige Person über mehr als 4 Zimmer oder ein Ehepaar bzw. 2 in
-eingetragener Partnerschaft lebende Personen ohne im gleichen Haushalt
+Arbeits-, Bastel- noch als Gästezimmer oder auf andere Weise genutzt werden. Eine erhebliche Unternutzung kann dann entstehen, wenn eine alleinstehende, steuerpflichtige Person über mehr als 4 Zimmer oder ein Ehepaar bzw.
+2 in eingetragener Partnerschaft lebende Personen ohne im gleichen Haushalt
 lebende Kinder über mehr als 5 Zimmer verfügen. Für halbe Räume gibt es
 keinen Abzug. Der Unternutzungsabzug kann nur denjenigen Steuerpflichtigen
 gewährt werden, die ungewollt über eine zu grosse Liegenschaft verfügen. *
@@ -259,6 +258,10 @@ a.
 Die Kosten der Fahrt zwischen Wohn- und Arbeitsstätte:
 1.
 Bei Benützung eines öffentlichen Verkehrsmittels (Bahn, Tram, Autobus usw.): die tatsächlichen Kosten.
+2. * Bei Benützung eines Fahrrades, eines Motorfahrrades oder eines
+Motorrades mit gelbem Kontrollschild bis zu CHF 700 pro Jahr. Der
+Nachweis höherer Kosten bleibt vorbehalten.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -266,17 +269,12 @@ GS 35.0784
 331.11
 
 3
-2. *
+3. *
 
 b. *
 
 c.
 
-Bei Benützung eines Fahrrades, eines Motorfahrrades oder eines
-Motorrades mit gelbem Kontrollschild bis zu CHF 700 pro Jahr. Der
-Nachweis höherer Kosten bleibt vorbehalten.
-*
-3.
 Bei Benützung eines Motorrades oder eines Privatautos: die Auslagen, die bei Benützung eines öffentlichen Verkehrsmittels entstehen
 würden. Steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen nicht zugemutet werden (z.B. bei Gebrechlichkeit, bei mehr als 1,5 km Entfernung von der nächsten Haltestelle, bei einem täglichen Zeitaufwand von mehr als 21/2 Stunden), so ist pro Fahrkilometer ein Abzug bis zu CHF 0.40 für Motorräder mit weissem Kontrollschild und bis zu CHF 0.70 für Autos zulässig. Der Nachweis höherer Kosten bleibt vorbehalten. Für die
 Hin- und Rückfahrt über Mittag können aber höchstens die Kosten
@@ -302,6 +300,10 @@ Arbeitgebers), so wird für diese Mahlzeit nur der halbe Abzug (CHF
 7.50) gewährt, somit gesamthaft CHF 22.50 und CHF 4'800 pro
 Jahr. Kein Abzug ist mangels Mehrkosten zulässig, wenn die Hauptmahlzeiten den Steuerpflichtigen auf weniger als CHF 10 zu stehen
 kommen.
+2.
+Für die Mehrkosten der auswärtigen Unterkunft: ortsübliche Auslagen für ein Zimmer.
+3.
+Für die Kosten der wöchentlichen Heimkehr: die notwendigen Fahrkosten, in der Regel die Kosten des öffentlichen Verkehrsmittels.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -310,19 +312,20 @@ GS 35.0784
 331.11
 
 4
-2.
-
 d. *
 
 e.
+
 f.
+
 g.
 
 h.
 
-Für die Mehrkosten der auswärtigen Unterkunft: ortsübliche Auslagen für ein Zimmer.
-3.
-Für die Kosten der wöchentlichen Heimkehr: die notwendigen Fahrkosten, in der Regel die Kosten des öffentlichen Verkehrsmittels.
+i.
+
+k.
+
 Die Mehrkosten bei Schicht- oder Nachtarbeit: Für jeden ausgewiesenen
 Tag mit durchgehender, mindestens 8-stündiger Schicht- oder Nachtarbeit für die Mehrkosten gegenüber der normalen Verpflegung zu Hause
 CHF 15, bei ganzjähriger Schicht- oder Nachtarbeit CHF 3'200 pro Jahr.
@@ -339,7 +342,19 @@ und die ein Zimmer ihrer Privatwohnung mit einem entsprechend ausgeschiedenen Ar
 können die Kosten des privaten Arbeitszimmers in Abzug bringen. Der
 Abzug bemisst sich nach der Formel: Eigenmietwert beziehungsweise
 Mietzins / Anzahl Zimmer + 1
-Weiterbildungskosten und Kosten für Fachliteratur, soweit sie zur Erhaltung oder Sicherung der erreichten Stellung und für den Aufstieg im angestammten Beruf im normalen Rahmen notwendig sind.
+Weiterbildungskosten und Kosten für Fachliteratur, soweit sie zur Erhal tung oder Sicherung der erreichten Stellung und für den Aufstieg im
+angestammten Beruf im normalen Rahmen notwendig sind.
+Die für die Umschulung auf einen anderen Beruf notwendigen Kosten:
+der Abzug von Umschulungskosten setzt grundsätzlich entweder eine abgeschlossene Erstausbildung in einem öffentlich anerkannten Beruf
+(Lehrabschluss, abgeschlossenes Studium) oder eine Anlehre und eine
+mindestens 3-jährige Tätigkeit im angelernten Beruf voraus. Diese Voraussetzung ist nicht erforderlich bei Umschulungskosten auf eine andere
+berufliche Tätigkeit, die der Steuerpflichtige zufolge wirtschaftlich bedingter Umstrukturierungen des Arbeitgebers oder wegen gesundheitlicher
+Beeinträchtigung auf sich nehmen muss. Zu den abziehbaren Umschulungskosten gehören nur Kosten, die im Hinblick auf eine spätere haupt berufliche Erwerbstätigkeit aufgewendet werden. Umschulungskosten
+können abgezogen werden, soweit sie nicht von Dritten (Arbeitgeber,
+Arbeitslosenversicherung, Invalidenversicherung) getragen werden oder
+durch Stipendien gedeckt sind.
+Auslagen für Behelfsmittel zur Behebung körperlicher Schäden, wie Prothesen, Hörapparate und dergleichen, mit Ausnahme der Brillen, soweit
+sie für die Berufsausübung erforderlich sind.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -349,25 +364,12 @@ GS 35.0784
 
 331.11
 
-i.
-
-Die für die Umschulung auf einen anderen Beruf notwendigen Kosten: der
-Abzug von Umschulungskosten setzt grundsätzlich entweder eine abgeschlossene Erstausbildung in einem öffentlich anerkannten Beruf
-(Lehrabschluss, abgeschlossenes Studium) oder eine Anlehre und eine
-mindestens 3-jährige Tätigkeit im angelernten Beruf voraus. Diese Voraussetzung ist nicht erforderlich bei Umschulungskosten auf eine andere
-berufliche Tätigkeit, die der Steuerpflichtige zufolge wirtschaftlich bedingter Umstrukturierungen des Arbeitgebers oder wegen gesundheitlicher
-Beeinträchtigung auf sich nehmen muss. Zu den abziehbaren Umschulungskosten gehören nur Kosten, die im Hinblick auf eine spätere hauptberufliche Erwerbstätigkeit aufgewendet werden. Umschulungskosten
-können abgezogen werden, soweit sie nicht von Dritten (Arbeitgeber,
-Arbeitslosenversicherung, Invalidenversicherung) getragen werden oder
-durch Stipendien gedeckt sind.
-k.
-Auslagen für Behelfsmittel zur Behebung körperlicher Schäden, wie Prothesen, Hörapparate und dergleichen, mit Ausnahme der Brillen, soweit
-sie für die Berufsausübung erforderlich sind.
 l.
+
 Die vom Steuerpflichtigen an seinen Berufsverband einbezahlten statutarischen Mitgliederbeiträge.
 2
 Die in Absatz 1 erwähnten Abzüge sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres oder im
-Nebenberuf ausgeübt wird. Kein Abzug ist zulässig für Kosten, die der Arbeitgeber übernommen hat.
+Nebenberuf ausgeübt wird. Kein Abzug ist zulässig für Kosten, die der Arbeit geber übernommen hat.
 3
 Für die mit einer Nebenerwerbstätigkeit verbundenen Berufskosten wird ein
 Pauschalabzug von 20% der Nettoeinkünfte aus dieser Tätigkeit, mindestens
@@ -376,23 +378,16 @@ sich die Einkünfte auf weniger als CHF 800 pro Jahr, so kann nur dieser niedrig
 gilt auch nicht für Einkommen aus der Tätigkeit im Verwaltungsrat einer Kapitalgesellschaft oder Genossenschaft, da die damit verbundenen Auslagen in
 der Regel gesondert vergütet werden. *
 4
-Ist ein Steuerpflichtiger sowohl selbständig als auch unselbständig erwerbstätig, so kann er den Betrag von CHF 500 (Pauschalabzug für weitere Berufsauslagen) nur abziehen, sofern der unselbständige Erwerb höher ist als der selbständige.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-6
-
-331.11
-
+Ist ein Steuerpflichtiger sowohl selbständig als auch unselbständig erwerbstätig, so kann er den Betrag von CHF 500 (Pauschalabzug für weitere
+Berufsauslagen) nur abziehen, sofern der unselbständige Erwerb höher ist als
+der selbständige.
 § 4
 
 Steuerfreie Rücklagen für Forschung, Betriebsumstellungen
 und Betriebs-umstrukturierungen (§§ 31bis und 55 StG)
 1
 Selbständigerwerbende sowie Kapitalgesellschaften und Genossenschaften
-können steuerfreie Rücklagen für Zwecke der wissenschaftlichen oder technischen Forschung sowie für die mutmasslichen Kosten wirtschaftlich erforderlicher Betriebsumstellungen und Betriebsumstrukturierungen bilden.
+können steuerfreie Rücklagen für Zwecke der wissenschaftlichen oder techni schen Forschung sowie für die mutmasslichen Kosten wirtschaftlich erforderlicher Betriebsumstellungen und Betriebsumstrukturierungen bilden.
 2
 Die Bildung von steuerfreien Rücklagen setzt eine ordnungsgemäss geführte
 Buchhaltung voraus. Die Rücklagen für Forschung und die Rücklagen für
@@ -406,11 +401,18 @@ nicht übersteigen. *
 4
 Die Höhe der steuerfreien Rücklagen für Betriebsumstellungen und Betriebsumstrukturierungen richtet sich nach den vorgesehenen notwendigen Massnahmen sowie nach der Ertragslage. Rücklagen für ein bestimmtes Vorhaben
 dürfen während höchstens 5 Jahren gebildet werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+6
 5
+
 Die steuerfrei gebildeten Rücklagen für Forschung sind aufzulösen und zu
 versteuern, wenn sie nicht mehr begründet sind, diejenigen für Betriebsumstellung und Betriebsumstrukturierung, wenn die vorgesehenen Massnahmen innert 7 Jahren nicht durchgeführt werden. Desgleichen sind steuerfrei gebildete
-Rücklagen zu versteuern, wenn sie aus irgendeinem anderen Grunde aufgelöst
-werden oder wenn die Unternehmung liquidiert oder ausser Kanton verlegt
+Rücklagen zu versteuern, wenn sie aus irgendeinem anderen Grunde aufgelöst werden oder wenn die Unternehmung liquidiert oder ausser Kanton verlegt
 wird.
 6
 In begründeten Fällen können höhere oder zeitlich länger dauernde als die in
@@ -423,14 +425,6 @@ Für die privilegierte Besteuerung des Liquidations- resp. Grundstückgewinnes
 gemäss den §§ 36bis und 80bis des Steuergesetzes kommen die Bestimmungen
 der Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver
 Aufgabe der selbstständigen Erwerbstätigkeit zur Anwendung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-331.11
-
-7
 § 6
 
 Anteil des Einkommens aus landwirtschaftlicher Nutzung
@@ -448,7 +442,8 @@ Als längere Wirtschaftsperiode im Sinne von § 11 Absatz 2 des Dekrets gelten d
 § 8
 Ertragswert von Gebäuden, Kapitalisierungssätze (§ 43 StG)
 1
-Der Ertragswert von Gebäuden, die weder landwirtschaftlichen oder forstwirtschaftlichen noch gewerblichen oder industriellen Zwecken dienen, ist nach folgenden Kapitalisierungssätzen zu bestimmen:
+Der Ertragswert von Gebäuden, die weder landwirtschaftlichen oder forstwirtschaftlichen noch gewerblichen oder industriellen Zwecken dienen, ist nach
+folgenden Kapitalisierungssätzen zu bestimmen:
 Zustand, Ausbau
 sehr gut
 mittelmässig
@@ -476,6 +471,14 @@ Die Ertragswertlimiten der landwirtschaftlichen und forstwirtschaftlichen Gebäu
 a.
 Altersgruppe 1 (bis 40 Jahre)
 110–135%;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+7
+
+331.11
+
 b.
 Altersgruppe 2 (40–80 Jahre)
 95–120%;
@@ -491,20 +494,12 @@ Zusätzliche Beilagen zur Steuererklärung (§ 103 Absatz 2 StG)
 Der Steuererklärung haben ferner beizufügen und wahrheitsgetreu zu beantworten:
 a.
 Steuerpflichtige, die ausserhalb ihres Wohnsitzkantons Grundstücke
-besitzen oder Inhaber bzw. Teilhaber auswärtiger Geschäftsbetriebe (Einzelunternehmungen, Kollektiv- oder Kommanditgesellschaften) sind, das
-amtliche Ausscheidungsformular oder eine vergleichbare Aufstellung;
+besitzen oder Inhaber bzw. Teilhaber auswärtiger Geschäftsbetriebe
+(Einzelunternehmungen, Kollektiv- oder Kommanditgesellschaften) sind,
+das amtliche Ausscheidungsformular oder eine vergleichbare Aufstellung;
 b.
 Steuerpflichtige, die an einer Personengemeinschaft oder Vermögensmasse ohne juristische Persönlichkeit im Sinne von § 7 des Steuergesetzes beteiligt sind, das amtliche Formular oder eine vergleichbare Aufstellung;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-8
-
-331.11
-
 c.
-
 Selbständigerwerbende mit kaufmännischer Buchhaltung den amtlichen
 Fragebogen (Formular 15);
 d.
@@ -513,8 +508,11 @@ Fragebogen (Formular 15a);
 e.
 Kollektiv- und Kommanditgesellschaften den amtlichen Fragebogen (Formular 10) mit Einlageblatt;
 f.
-Kapitalgesellschaften und Genossenschaften die notwendigen Einlageblätter, insbesondere das Einlageblatt 1004 bezüglich Angaben über Leistungen an beteiligte Personen sowie das Einlageblatt 1005 bezüglich Details der transitorischen Passiven und der verbuchten Steuern sowie der
-Buchgewinne aus Grundstückverkauf, ferner die Aktiengesellschaften bezüglich Forderungen und Schulden gegenüber den Aktionären;
+Kapitalgesellschaften und Genossenschaften die notwendigen Einlageblätter, insbesondere das Einlageblatt 1004 bezüglich Angaben über
+Leistungen an beteiligte Personen sowie das Einlageblatt 1005 bezüglich
+Details der transitorischen Passiven und der verbuchten Steuern sowie
+der Buchgewinne aus Grundstückverkauf, ferner die Aktiengesellschaften
+bezüglich Forderungen und Schulden gegenüber den Aktionären;
 g.
 Kapitalgesellschaften und Genossenschaften die Bescheinigungen über
 Bezüge von Verwaltungsräten und Organen der Geschäftsführung (Formular 12 und 12a);
@@ -524,17 +522,26 @@ betreffend verdecktes Eigenkapital;
 i.
 Gesellschaften mit beschränkter Haftung die notwendigen Einlageblätter;
 k.
-Landwirte den amtlichen Fragebogen (Formular 18 K 1) betreffend Angaben über den Landwirtschaftsbetrieb, Einschätzung der Viehhabe und Berechnung des Einkommens aus der Landwirtschaft.
+Landwirte den amtlichen Fragebogen (Formular 18 K 1) betreffend Angaben über den Landwirtschaftsbetrieb, Einschätzung der Viehhabe und
+Berechnung des Einkommens aus der Landwirtschaft.
 2
 Eigentümer oder Nutzniesser von Liegenschaften, die den Abzug der effektiven Kosten im Sinne von § 29 Absatz 2 des Steuergesetzes geltend machen,
 haben der Steuererklärung eine detaillierte Zusammenstellung über die Unterhaltskosten von Gebäuden beizulegen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+8
+
+331.11
+
 § 11
 Gebühren (§§ 102 Abs. 2; 106 Abs. 1 und 139a Abs. 1 StG) *
 1
 Für jede Fristverlängerung, die dem Steuerpflichtigen auf Gesuch hin für die
-Einreichung der Steuerklärung gewährt wird, wird eine Gebühr von CHF 40 erhoben.
+Einreichung der Steuerklärung gewährt wird, wird eine Gebühr von CHF 40 erhoben. Die selbstveranlagenden Gemeinden werden an den Gebühren angemessen beteiligt. Das Nähere regelt die Finanz- und Kirchendirektion. *
 2
-Für jede Mahnung, die dem Steuerpflichtigen wegen Überschreitung der Einreichungs- oder Zahlungsfrist zugestellt werden muss, wird eine Gebühr von
+Für jede Mahnung, die dem Steuerpflichtigen wegen Überschreitung der Ein reichungs- oder Zahlungsfrist zugestellt werden muss, wird eine Gebühr von
 CHF 50 erhoben.
 3
 Für jede Erstreckung der Zahlungsfrist oder Bewilligung einer Ratenzahlung
@@ -547,16 +554,9 @@ Mitwirkung der Gemeinden bei der Steuerveranlagung
 Die Veranlagung der unselbständig erwerbenden Steuerpflichtigen durch die
 Gemeinden gemäss § 107 Absatz 3 des Steuergesetzes umfasst die in § 23
 des Dekretes aufgeführten Aufgaben.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-9
-
-331.11
-
-Von der kantonalen Steuerverwaltung werden unselbständig erwerbende oder
-nicht erwerbstätige Steuerpflichtige veranlagt,
+2
+Von der kantonalen Steuerverwaltung werden unselbständig erwerbende
+oder nicht erwerbstätige Steuerpflichtige veranlagt,
 a.
 die Obligationen mit überwiegender Einmalverzinsung besitzen oder deren Vermögenswerte in anderen neuartigen Finanzierungsinstrumenten
 verbrieft sind;
@@ -580,15 +580,24 @@ Die Nichterwerbstätigen sind als Unselbständigerwerbende und die Unselbständi
 und mehr als Selbständigerwerbende einzuschätzen.
 4
 Die gesamthaft zu besteuernden Personengemeinschaften und Vermögensmassen ohne juristische Persönlichkeit sind gemäss § 7 Absatz 3 des Steuergesetzes von der kantonalen Steuerverwaltung zu veranlagen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+9
+
+331.11
+
 5
+
 Das Personal der Schiffahrt, welches gemäss Doppelbesteuerungsabkommen im Kanton der Steuerpflicht unterliegt, ist im Zusammenhang mit der
-Schiffahrtsunternehmung durch die kantonale Steuerverwaltung zu veranlagen.
-Die Veranlagung von Mitgliedern des diplomatischen Corps sowie von im Ausland wohnhaften Personen, die im Dienste eines Bundesbetriebes sind, erfolgt
-in Verbindung mit den eidgenössischen Instanzen durch die kantonale Steuerverwaltung.
+Schiffahrtsunternehmung durch die kantonale Steuerverwaltung zu veranlagen. Die Veranlagung von Mitgliedern des diplomatischen Corps sowie von im
+Ausland wohnhaften Personen, die im Dienste eines Bundesbetriebes sind, erfolgt in Verbindung mit den eidgenössischen Instanzen durch die kantonale
+Steuerverwaltung.
 6
 Gesuche um Verlängerung der Frist für die Abgabe der Steuererklärung sind
-von derjenigen Behörde zu bearbeiten, welche die Veranlagung vornimmt. Fristerstreckungen über den 31. Dezember hinaus sollen nur in Ausnahmefällen
-bei Vorliegen triftiger Gründe gewährt werden.
+von derjenigen Behörde zu bearbeiten, welche die Veranlagung vornimmt.
+Fristerstreckungen über den 31. Dezember hinaus sollen nur in Ausnahmefällen bei Vorliegen triftiger Gründe gewährt werden.
 7
 Gemeinden, die die Veranlagung der Unselbständigerwerbenden vornehmen
 bzw. der kantonalen Steuerverwaltung wieder überlassen wollen, haben dies 6
@@ -597,16 +606,6 @@ mitzuteilen.
 8
 Die Steuererklärungen und Wertschriftenverzeichnisse werden dort archiviert,
 wo die Veranlagung vorgenommen wird.
-2
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-10
-
-331.11
-
 § 13
 Selbstveranlagende Gemeinden (§ 107 Absatz 3 StG)
 1
@@ -629,10 +628,19 @@ c.
 Aus- und Weiterbildung des Veranlagungspersonals.
 d.
 Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+10
+
 § 14 *
 Vergütung für Veranlagung (§ 107a StG)
 1
-Die Vergütung gemäss § 107a des Steuergesetzes 1) für die Einschätzung der
+Die Vergütung gemäss § 107a des Steuergesetzes1) für die Einschätzung der
 Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 30 pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen der Steuerperioden 2017 und 2018. *
 § 15
 
@@ -642,24 +650,13 @@ Katasterschätzung, Zonenkategorien, Ertragswertlimiten
 Die aufgrund des statistischen Zahlenmaterials der Jahre 1946 bis 1965 ermittelten Ertragswertlimiten für landwirtschaftlich genutzten Grund und Boden
 werden in folgende Zonenkategorien eingeteilt:
 a.
-Zone 1 (Markzone); umfassend die Gemeinden Allschwil, Aesch, Arisdorf,
-Arlesheim, Augst, Biel-Benken, Binningen, Birsfelden, Böckten, Bottmingen, Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Itingen, Lausen,
-Liestal, Münchenstein, Muttenz, Oberwil, Pfeffingen, Pratteln, Reinach,
-Schönenbuch, Sissach und Therwil;
-
-1) GS 25.427, SGS 331
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-331.11
-
-11
+Zone 1 (Markzone); umfassend die Gemeinden Allschwil, Aesch, Arisdorf, Arlesheim, Augst, Biel-Benken, Binningen, Birsfelden, Böckten,
+Bottmingen, Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Itingen,
+Lausen, Liestal, Münchenstein, Muttenz, Oberwil, Pfeffingen, Pratteln,
+Reinach, Schönenbuch, Sissach und Therwil;
 b.
-
-Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten, Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen, Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach,
-Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, Waldenburg, Wintersingen, Ziefen und Zunzgen;
+Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten, Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen, Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach, Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, Waldenburg,
+Wintersingen, Ziefen und Zunzgen;
 c.
 Zone 3 (Landzone); umfassend die Gemeinden Anwil, Arboldswil, Bennwil, Bretzwil, Eptingen, Häfelfingen, Hemmiken, Känerkinden, Kilchberg,
 Lampenberg, Langenbruck, Lauwil, Liedertswil, Lupsingen, Oltingen,
@@ -695,7 +692,8 @@ Weiden
 § 16
 Katasterschätzung, Wertschriften (§ 121 Absatz 4 StG)
 1
-Verkehrswert und Ertragswert von Grund und Boden sind wie folgt zu gewichten:
+Verkehrswert und Ertragswert von Grund und Boden sind wie folgt zu
+gewichten:
 a.
 6/7 Verkehrswert und 1/7 Ertragswert: Sehr gut verwertbares, vollständig
 erschlossenes Land an bevorzugter Lage, sehr hohe Nutzungsintensität
@@ -703,34 +701,42 @@ bei Vorhandensein gewerblicher oder industrieller Bauten.
 b.
 5/7 Verkehrswert und 2/7 Ertragswert: Gut verwertbares, vollständig
 erschlossenes Land an guter Lage, hohe Nutzungsintensität bei Vorhandensein gewerblicher oder industrieller Bauten.
-c.
-4/7 Verkehrswert und 3/7 Ertragswert: Teilweise erschlossenes Land an
-guter Lage, durchschnittliche Ertragsintensität bei Vorhandensein
-gewerblicher oder industrieller Bauten.
-d.
-3/7 Verkehrswert und 4/7 Ertragswert: Unerschlossenes Land im Baugebiet, schlechte Ertragsintensität bei Vorhandensein gewerblicher oder industrieller Bauten (Fabrikation sperriger Güter, grosse Deponieflächen
-und dergleichen).
-e.
-2/7 Verkehrswert und 5/7 Ertragswert: Unerschlossenes Land ausserhalb
-des engeren Baugebietes, aber innerhalb des generellen Kanalisationsprojektes, gewerblichen oder industriellen Zwecken dienendes Land mit
-sehr schlechter Ertragsintensität wie z. B. Reserveland.
-f.
-1/7 Verkehrswert und 6/7 Ertragswert: Unerschlossenes Land ausserhalb
-des generellen Kanalisationsprojektes, mit Bauverbot belegtes Land,
-Sonderfälle gewerblich oder industriell genutzten Landes mit extrem niedriger Ertragsintensität.
+
+1) GS 25.427, SGS 331
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
 
+11
+
 331.11
 
-12
+c.
+
+4/7 Verkehrswert und 3/7 Ertragswert: Teilweise erschlossenes Land an
+guter Lage, durchschnittliche Ertragsintensität bei Vorhandensein
+gewerblicher oder industrieller Bauten.
+3/7 Verkehrswert und 4/7 Ertragswert: Unerschlossenes Land im Baugebiet, schlechte Ertragsintensität bei Vorhandensein gewerblicher oder industrieller Bauten (Fabrikation sperriger Güter, grosse Deponieflächen
+und dergleichen).
+2/7 Verkehrswert und 5/7 Ertragswert: Unerschlossenes Land ausserhalb
+des engeren Baugebietes, aber innerhalb des generellen Kanalisationsprojektes, gewerblichen oder industriellen Zwecken dienendes Land mit
+sehr schlechter Ertragsintensität wie z. B. Reserveland.
+1/7 Verkehrswert und 6/7 Ertragswert: Unerschlossenes Land ausserhalb
+des generellen Kanalisationsprojektes, mit Bauverbot belegtes Land,
+Sonderfälle gewerblich oder industriell genutzten Landes mit extrem niedriger Ertragsintensität.
+
+d.
+
+e.
+
+f.
+
 § 17
 
 Katasterschätzung; Limiten der gewerblich oder industriell genutzten Gebäude (§ 121 Absatz 4 StG)
 1
-Bei der Festsetzung des Mittelwertes der gewerblich oder industriell genutzten Gebäude ist von einem Grundansatz von 225% des Brandlagers auszugehen. Sodann ist folgenden Faktoren, soweit sie für den Betrieb, welchem das
+Bei der Festsetzung des Mittelwertes der gewerblich oder industriell genutz ten Gebäude ist von einem Grundansatz von 225% des Brandlagers auszugehen. Sodann ist folgenden Faktoren, soweit sie für den Betrieb, welchem das
 Schätzungsobjekt dient, von Bedeutung sind, durch entsprechende Zuschläge
 oder Abzüge von höchstens je 15% Rechnung zu tragen:
 a.
@@ -760,11 +766,6 @@ Bst. Gebäudearten
 a.
 
 b.
-c.
-d.
-e.
-f.
-g.
 
 Altersklasse 1 (bis 20
 Jahre)
@@ -772,16 +773,8 @@ Weekendhäuser, Einfamilienhäuser, Mehrfa- 270–345%
 milienhäuser bis 5 Wohnungen, freistehende
 Privatgaragen, Eigentumswohnungen
 Wohnblöcke mit mindestens 6 Wohnungen 315–450%
-Hochhäuser
-375–450%
-Bankgebäude
-285–345%
-Wirtschaften
-240–300%
-Nebengebäude
-240–300%
-Transformatorenhäuschen und Kraftstatio- 225%
-nen, öffentlichen Zwecken dienende Gebäude
+
+* Änderungstabellen am Schluss des Erlasses
 
 Altersklasse 2 (20–50 Altersklasse 3 (über 50
 Jahre)
@@ -790,23 +783,55 @@ Jahre)
 180–255%
 
 270–405%
+
+–
+
+GS 35.0784
+
+331.11
+
+12
+Bst. Gebäudearten
+c.
+d.
+e.
+f.
+g.
+
+Hochhäuser
+Bankgebäude
+Wirtschaften
+Nebengebäude
+Transformatorenhäuschen und Kraftstationen, öffentlichen Zwecken dienende Gebäude
+
+Altersklasse 1 (bis 20
+Jahre)
+375–450%
+285–345%
+240–300%
+240–300%
+225%
+
+Altersklasse 2 (20–50
+Jahre)
 360–420%
 240–300%
 195–270%
 195–270%
 225%
 
-–
+Altersklasse 3 (über 50
+Jahre)
 330–375%
 225–285%
 150–225%
 150–225%
 225%
 
-Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen
-Gemeinden die Höchstsätze.
 2
 
+Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen
+Gemeinden die Höchstsätze.
 § 19 *
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
 1
@@ -816,6 +841,26 @@ Der Verzugszins für das Kalenderjahr 2018 beträgt 6,0%. *
 3
 Die Berechnung der Zinsen gemäss den Absätzen 1 und 2 wird auf der Basis
 eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
+§ 20 *
+
+Aufteilung von Steuerzahlungen bei Trennung, Scheidung und
+Auflösung der eingetragenen Partnerschaft (§§ 137 und 141 Absatz 4 StG)
+1
+Bei einer Trennung oder Scheidung oder Auflösung der eingetragenen Partnerschaft kann jeder Ehegatte bzw. jeder eingetragene Partner oder jede eingetragene Partnerin verlangen, dass Teilzahlungen, die für das Trennungs-,
+Scheidungs- oder Auflösungsjahr oder für noch nicht vollständig beglichene
+Steuerforderungen vergangener, gemeinsam veranlagter Steuerjahre geleistet
+wurden, auf die Ehegatten bzw. auf die eingetragenen Partner oder eingetra genen Partnerinnen aufgeteilt werden. Können sich die Ehegatten bzw. die
+eingetragenen Partner oder eingetragenen Partnerinnen nicht über eine Auftei lung einigen, so wird die Aufteilung von Amtes wegen je zur Hälfte vorgenommen.
+§ 21
+Vergütung für Bezug (§ 138 Absatz 2 StG)
+1
+Die Vergütung gemäss § 138 Absatz 2 des Steuergesetzes für den Bezug
+der Gemeindesteuer durch die kantonale Steuerverwaltung beträgt CHF 20 pro
+veranlagtem Steuerpflichtigen und Steuerjahr.
+§ 22
+Weisungen (§ 197 StG)
+1
+Die Finanzdirektion bzw. mit deren Einverständnis die kantonale Steuerverwaltung erlässt die näheren mit dem Vollzug und der Anwendung des Steuergesetzes erforderlichen materiellen und organisatorischen Weisungen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -825,27 +870,6 @@ GS 35.0784
 
 331.11
 
-§ 20 *
-
-Aufteilung von Steuerzahlungen bei Trennung, Scheidung und
-Auflösung der eingetragenen Partnerschaft (§§ 137 und
-141 Absatz 4 StG)
-1
-Bei einer Trennung oder Scheidung oder Auflösung der eingetragenen Partnerschaft kann jeder Ehegatte bzw. jeder eingetragene Partner oder jede eingetragene Partnerin verlangen, dass Teilzahlungen, die für das Trennungs-,
-Scheidungs- oder Auflösungsjahr oder für noch nicht vollständig beglichene
-Steuerforderungen vergangener, gemeinsam veranlagter Steuerjahre geleistet
-wurden, auf die Ehegatten bzw. auf die eingetragenen Partner oder eingetragenen Partnerinnen aufgeteilt werden. Können sich die Ehegatten bzw. die eingetragenen Partner oder eingetragenen Partnerinnen nicht über eine Aufteilung
-einigen, so wird die Aufteilung von Amtes wegen je zur Hälfte vorgenommen.
-§ 21
-Vergütung für Bezug (§ 138 Absatz 2 StG)
-1
-Die Vergütung gemäss § 138 Absatz 2 des Steuergesetzes für den Bezug der
-Gemeindesteuer durch die kantonale Steuerverwaltung beträgt CHF 20 pro
-veranlagtem Steuerpflichtigen und Steuerjahr.
-§ 22
-Weisungen (§ 197 StG)
-1
-Die Finanzdirektion bzw. mit deren Einverständnis die kantonale Steuerverwaltung erlässt die näheren mit dem Vollzug und der Anwendung des Steuergesetzes erforderlichen materiellen und organisatorischen Weisungen.
 § 23
 Aufhebung bisherigen Rechts
 1
@@ -1176,6 +1200,16 @@ geändert
 
 GS 2017.070
 
+17.04.2018
+
+01.05.2018
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2018.028
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1324,6 +1358,16 @@ GS 37.344
 Titel geändert
 
 GS 37.718
+
+§ 11 Abs. 1
+
+17.04.2018
+
+01.05.2018
+
+geändert
+
+GS 2018.028
 
 § 11 Abs. 3
 
