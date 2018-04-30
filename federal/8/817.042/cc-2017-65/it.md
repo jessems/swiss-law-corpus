@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/65"
 title: "Ordinanza del 16 dicembre 2016 sull'esecuzione della legislazione sulle derrate alimentari (OELDerr)"
 short: "OELDerr"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/65/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-65-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/65/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-65-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’esecuzione della legislazione sulle derrate alimentari
 (OELDerr)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 20141 sulle derrate alimentari (LDerr),
@@ -559,8 +559,8 @@ Elenchi delle aziende notificate e autorizzate
 
 1 Le autorità cantonali di esecuzione tengono elenchi delle aziende notificate secon-
 
-do l’articolo 20 ODerr18 e delle aziende autorizzate secondo gli articoli 21 e 62
-ODerr.
+do gli articoli 20 e 62 ODerr18 e delle aziende autorizzate secondo l’articolo 21
+ODerr.19
 2 Il
 
 numero assegnato a un’azienda autorizzata può essere completato mediante
@@ -570,7 +570,7 @@ codici che designano il tipo dei prodotti di origine animale.
 
 voci che designano unità aziendali o gruppi di unità aziendali che vendono o fabbricano prodotti di origine animale.
 4 L’autorità cantonale di esecuzione inserisce il numero di autorizzazione nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito
-dell’esecuzione di cui all’ordinanza del 6 giugno 201419 concernente i sistemi
+dell’esecuzione di cui all’ordinanza del 6 giugno 201420 concernente i sistemi
 d’informazione per il servizio veterinario pubblico.
 
 Art. 13
@@ -585,23 +585,28 @@ interessata, le autorità cantonali di esecuzione rilasciano l’autorizzazione.
 
 zione possono rilasciare l’autorizzazione a condizione che le lacune siano colmate
 entro sei mesi. Se ciò non avviene entro il termine stabilito, l’autorizzazione decade.
+
+18
+19
+20
+
+8
+
+RS 817.02
+I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
+sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2017.
+RS 916.408
+
+817.042
+
+Esecuzione della legislazione sulle derrate alimentari. O
+
 Art. 14
 
 Assegnazione del numero di autorizzazione
 
 Le autorità cantonali di esecuzione assegnano alle aziende con l’autorizzazione un
 numero di autorizzazione. L’assegnazione del numero avviene secondo le disposizioni dell’USAV.
-18
-19
-
-8
-
-RS 817.02
-RS 916.408
-
-817.042
-
-Esecuzione della legislazione sulle derrate alimentari. O
 
 Sezione 4:
 
@@ -620,7 +625,7 @@ che ha rilasciato, revocato o rifiutato, compresi i rapporti delle prove e la do
 un certificato di esame del tipo.
 3 Se constatano che un giocattolo non soddisfa i requisiti generali di sicurezza se-
 
-condo l’articolo 66 capoversi 1–3 ODerr20 e i requisiti particolari di sicurezza fissati
+condo l’articolo 66 capoversi 1–3 ODerr21 e i requisiti particolari di sicurezza fissati
 dal DFI in virtù dell’articolo 66 capoverso 4 lettera b ODerr, le autorità cantonali di
 esecuzione possono ordinare all’organismo di valutazione della conformità di revocare il certificato di esame del tipo del giocattolo in questione.
 Art. 16
@@ -637,7 +642,7 @@ Obbligo di notifica nei confronti dell’USAV
 In caso di contestazione le autorità cantonali di esecuzione trasmettono all’USAV le
 seguenti informazioni:
 
-20
+21
 
 a.
 
@@ -660,15 +665,6 @@ e.
 le argomentazioni del fabbricante,
 dell’importatore o del distributore;
 
-f.
-
-la non conformità e, eventualmente, le lacune delle norme tecniche applicabili;
-
-g.
-
-eventualmente, il sospetto o la certezza che la non conformità non è limitata
-al territorio svizzero.
-
 del
 
 rappresentante
@@ -682,6 +678,15 @@ RS 817.02
 817.042
 
 Derrate alimentari e oggetti d’uso
+
+f.
+
+la non conformità e, eventualmente, le lacune delle norme tecniche applicabili;
+
+g.
+
+eventualmente, il sospetto o la certezza che la non conformità non è limitata
+al territorio svizzero.
 
 Capitolo 3: Controlli al momento dell’importazione, del transito
 e dell’esportazione
@@ -736,7 +741,6 @@ Art. 21
 Informazione
 
 Su richiesta l’AFD comunica all’USAV i dati necessari per l’esecuzione della presente ordinanza in relazione con le imposizioni doganali.
-
 10
 
 Esecuzione della legislazione sulle derrate alimentari. O
@@ -842,7 +846,7 @@ Mancanza di documenti di accompagnamento
 
 1 L’AFD esamina al momento dell’imposizione doganale i documenti di accompa-
 
-gnamento necessari secondo l’articolo 86 capoverso 2 ODerr21.
+gnamento necessari secondo l’articolo 86 capoverso 2 ODerr22.
 2 Le
 
 spedizioni che al momento dell’importazione sono prive dei documenti di
@@ -864,7 +868,7 @@ stamente nocive per la salute.
 
 momento del transito.
 
-21
+22
 
 12
 
@@ -937,9 +941,9 @@ Controlli approfonditi
 provenienti da determinati Paesi di origine e di provenienza nonché per le derrate
 alimentari trasformate e composte che contengono tali derrate alimentari, controlli
 approfonditi secondo le disposizioni e le condizioni degli allegati 1 e 3.
-2 Se alle derrate alimentari è allegato unʼattestazione secondo l’articolo 86 capoverso 2 ODerr22, l’USAV può discostarsi dalle frequenze di controllo previste.
+2 Se alle derrate alimentari è allegato unʼattestazione secondo l’articolo 86 capoverso 2 ODerr23, l’USAV può discostarsi dalle frequenze di controllo previste.
 
-22
+23
 
 RS 817.02
 
@@ -1070,22 +1074,23 @@ Art. 39
 
 analisi ufficiali devono essere valutati, accreditati e gestiti secondo la norma europea
 EN ISO/IEC 17025 «Requisiti generali per la competenza dei laboratori di prova e
-di taratura»23.
-2 L’accreditamento e la valutazione dei laboratori di prova si basano sull’ordinanza
+di taratura»24.
 
-del 17 giugno 199624 sull’accreditamento e sulla designazione.
-23
 24
 
-La norma menzionata può essere consultata e ottenuta presso lʼAssociazione svizzera di
-normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-RS 946.512
+La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 
 15
 
 817.042
 
 Derrate alimentari e oggetti d’uso
+
+2 L’accreditamento e la valutazione dei laboratori di prova si basano sull’ordinanza
+
+del 17 giugno 199625 sull’accreditamento e sulla designazione.
 
 Capitolo 2: Campionatura
 Art. 40
@@ -1151,18 +1156,22 @@ non contiene la quantità necessaria all’analisi, si possono prelevare più un
 tura. Se ciò non è possibile a causa della natura della merce, si prelevano campioni
 parziali in punti diversi. Il mescolamento e il prelievo di campioni parziali possono
 non aver luogo se non sono utili per l’analisi.
+
+25
+
+16
+
+RS 946.512
+
+Esecuzione della legislazione sulle derrate alimentari. O
+
 Art. 43
+
+817.042
 
 Piani di campionatura
 
 Per i lotti possono essere prelevati diversi campioni secondo un piano di campionatura, in particolare se:
-
-16
-
-Esecuzione della legislazione sulle derrate alimentari. O
-
-817.042
-
 a.
 
 vi è il sospetto che il lotto non soddisfi in tutto o in parte i requisiti della legislazione sulle derrate alimentari e gli oggetti d’uso;
@@ -1231,6 +1240,11 @@ luogo, data e ora della campionatura;
 d.
 
 caratterizzazione del campione;
+17
+
+817.042
+
+Derrate alimentari e oggetti d’uso
 
 e.
 
@@ -1239,12 +1253,6 @@ tipo di chiusura del campione (confezione originale, sigillo, piombo);
 f.
 
 quantità reale o stimata della merce al momento della campionatura;
-
-17
-
-817.042
-
-Derrate alimentari e oggetti d’uso
 
 g.
 
@@ -1314,17 +1322,18 @@ Ricevuta
 
 una ricevuta per i campioni prelevati che designa i campioni e il loro valore. Quale
 ricevuta vale anche una copia del rapporto sulla campionatura.
-2 Nell’ambito della campionatura in serie durante la fornitura di latte nel posto di
 
-raccolta una copia del rapporto collettivo è affissa in un punto ben visibile; tale
-affissione vale come ricevuta.
 18
 
 Esecuzione della legislazione sulle derrate alimentari. O
 
-Art. 51
-
 817.042
+
+2 Nell’ambito della campionatura in serie durante la fornitura di latte nel posto di
+
+raccolta una copia del rapporto collettivo è affissa in un punto ben visibile; tale
+affissione vale come ricevuta.
+Art. 51
 
 Invio al laboratorio
 
@@ -1527,11 +1536,11 @@ Derrate alimentari e oggetti d’uso
 3 Le persone incaricate dei controlli ufficiali devono essere indipendenti dalle azien-
 
 de che ispezionano o controllano. A esse si applicano i motivi di ricusazione di cui
-all’articolo 10 capoverso 1 della legge del 20 dicembre 196825 sulla procedura
+all’articolo 10 capoverso 1 della legge del 20 dicembre 196826 sulla procedura
 amministrativa.
 4 Le aziende di sezionamento che necessitano di un’autorizzazione di cui all’articolo
-21 ODerr26 devono essere controllate da persone che possiedono un attestato di
-capacità di veterinario ufficiale secondo l’ordinanza del 16 novembre 201127 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico.
+21 ODerr27 devono essere controllate da persone che possiedono un attestato di
+capacità di veterinario ufficiale secondo l’ordinanza del 16 novembre 201128 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico.
 5 L’USAV e la Direzione generale delle dogane organizzano congiuntamente corsi
 
 di formazione per le persone incaricate del controllo alla frontiera. Provvedono
@@ -1567,9 +1576,9 @@ Principi
 per essere nominati o assunti come chimico cantonale.
 2 Chi intende ottenere il DChDerr deve:
 
-25
 26
 27
+28
 
 22
 
@@ -1603,11 +1612,11 @@ oppure
 
 b.
 
-un diploma secondo la legge del 23 giugno 200628 sulle professioni mediche.
+un diploma secondo la legge del 23 giugno 200629 sulle professioni mediche.
 
 2 Il diploma di cui al capoverso 1 lettera a deve essere stato rilasciato da una scuola
 
-universitaria ai sensi dell’articolo 2 capoverso 2 della legge federale del 30 settembre 201129 sulla promozione e sul coordinamento del settore universitario svizzero o
+universitaria ai sensi dell’articolo 2 capoverso 2 della legge federale del 30 settembre 201130 sulla promozione e sul coordinamento del settore universitario svizzero o
 da una scuola universitaria straniera riconosciuta o accreditata dallo Stato.
 3 In casi eccezionali la comprova della formazione preliminare teorica può essere
 
@@ -1654,8 +1663,8 @@ diritto amministrativo.
 una scuola universitaria, da una formazione comune di Confederazione e Cantoni o
 da un’altra istituzione nelle seguenti materie:
 
-28
 29
+30
 
 a.
 
@@ -1783,7 +1792,7 @@ Art. 68
 Indennità
 
 L’indennità per i membri della CE–DChDerr è disciplinata dagli articoli 8l–8t
-dell’ordinanza del 25 novembre 199830 sull’organizzazione del Governo e
+dell’ordinanza del 25 novembre 199831 sull’organizzazione del Governo e
 dell’Amministrazione (OLOGA).
 Art. 69
 
@@ -1845,7 +1854,7 @@ Formazione teorica
 
 da una scuola universitaria o da una formazione comune di Confederazione e Cantoni nelle seguenti materie:
 
-30
+31
 
 RS 172.010.1
 
@@ -2042,12 +2051,30 @@ Valutazione delle prestazioni
 
 1 Le prestazioni sono valutate secondo la seguente scala delle note:
 
-6 = molto bene
-5 = bene
-4 = sufficiente
-3 = insufficiente
-2 = male
-1 = molto male
+6
+
+= molto bene
+
+5
+
+= bene
+
+4
+
+= sufficiente
+
+3
+
+= insufficiente
+
+2
+
+= male
+
+1
+
+= molto male
+
 2 Sono ammessi i mezzi punti.
 
 27
@@ -2143,7 +2170,7 @@ Art. 82
 Indennità
 
 L’indennità per i membri della CE–DIDerr è disciplinata dagli articoli 8l-8t
-OLOGA31.
+OLOGA32.
 Art. 83
 
 Segretariato
@@ -2197,7 +2224,7 @@ Formazione
 
 svolge sotto la direzione del chimico cantonale competente.
 
-31
+32
 
 RS 172.010.1
 
@@ -2412,7 +2439,7 @@ Art. 95
 Indennità
 
 L’indennità per i membri della CE–DCoDerr è disciplinata secondo gli articoli 8l–8t
-OLOGA32.
+OLOGA33.
 Art. 96
 
 Segretariato
@@ -2432,7 +2459,7 @@ compiti loro spettanti in virtù della legislazione sulle derrate alimentari e g
 d’uso.
 2 Le autorità cantonali di esecuzione trattano i dati personali:
 
-32
+33
 
 32
 
@@ -2526,7 +2553,7 @@ constatano o hanno motivo di supporre che un prodotto non è conforme alle esige
 della legislazione sulle derrate alimentari e gli oggetti d’uso.
 3 Allo scopo di coordinare l’esecuzione del diritto alimentare, le autorità cantonali di
 
-esecuzione comunicano all’Ufficio federale dellʼagricoltura i casi di inganno riguardanti i prodotti di cui agli articoli 14–16b della legge del 29 aprile 199833
+esecuzione comunicano all’Ufficio federale dellʼagricoltura i casi di inganno riguardanti i prodotti di cui agli articoli 14–16b della legge del 29 aprile 199834
 sull’agricoltura (LAgr) nonché riguardanti le denominazioni dei prodotti agricoli
 protette in virtù di un trattato internazionale concluso con la Svizzera.
 4 L’USAV disciplina i requisiti esatti per i dati e per gli aspetti tecnici della trasmissione dei dati.
@@ -2558,8 +2585,8 @@ ultime e della delega di compiti secondo l’articolo 55 LDerr, le autorità fed
 autorità cantonali di esecuzione e i terzi scambiano, allo scopo di coordinare
 l’esecuzione del diritto alimentare, dati personali:
 
-33
 34
+35
 
 34
 
@@ -2575,7 +2602,7 @@ se constatano o hanno motivo di supporre che un’azienda non rispetta le esigen
 c.
 
 se constatano che una denominazione secondo gli articoli 14–16a e 63
-LAgr34 o una denominazione relativa a prodotti agricoli protetta in virtù di
+LAgr35 o una denominazione relativa a prodotti agricoli protetta in virtù di
 un trattato internazionale concluso con la Svizzera non sono conformi alle
 esigenze delle rispettive ordinanze o del rispettivo trattato internazionale.
 
@@ -2597,7 +2624,7 @@ personali dopo la loro raccolta almeno per 5 anni.
 
 mento dei compiti legali. In ogni caso sono distrutti o resi anonimi al massimo 30
 anni dopo la loro raccolta.
-3 Sono fatte salve la legge del 26 giugno 199835 sull’archiviazione e le legislazioni
+3 Sono fatte salve la legge del 26 giugno 199836 sull’archiviazione e le legislazioni
 
 cantonali sull’archiviazione.
 
@@ -2645,7 +2672,7 @@ Conservazione
 
 I dati resi anonimi trattati allo scopo di un’analisi dei rischi possono essere conservati per una durata illimitata.
 
-35
+36
 
 RS 152.1
 
@@ -2672,7 +2699,7 @@ ultimi hanno dato adito a contestazioni.
 Comuni non devono pagare emolumenti se chiedono prestazioni per se stesse.
 4 Sempre che la presente ordinanza non contenga un disciplinamento speciale, si
 
-applicano le disposizioni dell’ordinanza generale dell’8 settembre 200436 sugli
+applicano le disposizioni dell’ordinanza generale dell’8 settembre 200437 sugli
 emolumenti.
 Art. 109
 
@@ -2707,17 +2734,17 @@ Esborsi
 
 Sono considerati esborsi i costi supplementari per i singoli controlli o le singole
 prestazioni; oltre ai costi secondo l’articolo 6 capoverso 2 dell’ordinanza generale
-dellʼ8 settembre 200437sugli emolumenti, si tratta segnatamente:
+dellʼ8 settembre 200438sugli emolumenti, si tratta segnatamente:
 
-36
 37
 38
+39
 
 36
 
 a.
 
-degli onorari secondo gli articoli 8l–8t OLOGA38;
+degli onorari secondo gli articoli 8l–8t OLOGA39;
 
 b.
 
@@ -2761,7 +2788,7 @@ calcolare un emolumento, occorre tenere conto del tempo necessario,
 dellʼapparecchiatura e del materiale utilizzati.
 
 3 In caso di contestazioni di lieve entità si rinuncia alla riscossione dell’emolumento.
-4 I Cantoni riscuotono emolumenti per il controllo ufficiale delle aziende di sezionamento che necessitano di un’autorizzazione secondo l’articolo 21 ODerr39. Questi
+4 I Cantoni riscuotono emolumenti per il controllo ufficiale delle aziende di sezionamento che necessitano di un’autorizzazione secondo l’articolo 21 ODerr40. Questi
 emolumenti sono calcolati secondo il principio di cui al capoverso 2.
 5 Per prestazioni e controlli particolari che sono eseguiti su richiesta e che richiedo-
 
@@ -2785,7 +2812,7 @@ Art. 115
 al diritto dei più importanti partner commerciali della Svizzera.
 2 Può inoltre stabilire le disposizioni transitorie.
 
-39
+40
 
 RS 817.02
 
@@ -2803,33 +2830,36 @@ Abrogazione di altri atti normativi
 Sono abrogate:
 1.
 
-l’ordinanza del 9 novembre 201140 concernente la formazione e l’esame delle persone preposte all’esecuzione della legislazione sulle derrate alimentari;
+l’ordinanza del 9 novembre 201141 concernente la formazione e l’esame delle persone preposte all’esecuzione della legislazione sulle derrate alimentari;
 
 2.
 
-l’ordinanza del DFI del 23 novembre 200541 concernente l’esecuzione della
+l’ordinanza del DFI del 23 novembre 200542 concernente l’esecuzione della
 legislazione sulle derrate alimentari.
 
-Art. 117
+Art. 11743
 
 Disposizioni transitorie
 
-Per l’attuazione degli articoli 32–38 si applica un termine transitorio di un anno a
-decorrere dall’entrata in vigore della presente ordinanza.
+Per lʼattuazione degli articoli 32–38 si applica un termine transitorio di tre anni a
+decorrere dallʼentrata in vigore della presente ordinanza
 Art. 118
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-40
 41
+42
+43
 
 38
 
 [RU 2011 5273, 2015 4249]
 [RU 2005 6555, 2006 5151, 2008 1181, 2010 4783, 2011 5657, 2012 4855, 2014 1691
 all. 3 n. II 5]
+Nuovo testo giusta giusta il n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1251).
 
 817.042
 
@@ -2930,14 +2960,14 @@ e altre varietà, Capsicum 0710.80
 spp.) (freschi, refrigerati ex 0709.60
 ex 0710.80
 o congelati)
-Arachidi (con o senza
 1202.41
-guscio)
+Arachidi (con o senza
 1202.42
+guscio)
+2008.11
 Burro di arachidi
 2008.11
 Arachidi (preparate
-2008.11
 o conservate in altro
 modo)
 
@@ -3586,7 +3616,7 @@ seguenti possibilità:
 2.1
 
 direttive dell’USAV o protocollo riconosciuto a livello internazionale (p. es.
-ISO 5725, 1994 «Accuratezza (veridicità e precisione) dei metodi e dei risultati delle misurazioni – Parte 1: Principi generali e definizioni»42 o protocollo internazionale armonizzato IUPAC43)
+ISO 5725, 1994 «Accuratezza (veridicità e precisione) dei metodi e dei risultati delle misurazioni – Parte 1: Principi generali e definizioni»44 o protocollo internazionale armonizzato IUPAC45)
 
 2.2
 
@@ -3598,14 +3628,15 @@ constatare il rispetto di questi criteri
 I risultati delle verifiche dell’adeguatezza e della riproducibilità devono
 essere pubblicati o messi liberamente a disposizione
 
-42
+44
 
-La norma menzionata può essere consultata e ottenuta presso lʼAssociazione svizzera di
-normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 IUPAC = International Union of Pure and Applied Chemistry (Unione internazionale di
 chimica pura e applicata), www.iuparc.org. Questo documento esiste soltanto in inglese.
 
-43
+45
 
 46
 
@@ -3635,7 +3666,7 @@ Laboratorio per il controllo delle biotossine marine
 4.
 
 Laboratorio per il controllo delle contaminazioni virali e batteriologiche dei
-bivalvi e delle contaminazioni virali delle altre derrate alimentari
+bivalvi e delle contaminazioni virali delle altre derrate alimentari46
 
 5.
 
@@ -3670,13 +3701,25 @@ con elevato contenuto di acqua e acido
 18. Laboratorio per gli elementi chimici
 19. Laboratorio per le micotossine
 20. Laboratorio per gli idrocarburi policiclici aromatici
-21. Laboratorio per le diossine e i bifenili policlorurati
+46
+
+Dal 1° gennaio 2019: Laboratorio di riferimento per i virus di origine alimentare
 
 47
 
 817.042
 
 Derrate alimentari e oggetti d’uso
+
+Ambito
+
+21. Laboratorio per le diossine e i bifenili policlorurati
+
+48
+
+817.042
+
+Esecuzione della legislazione sulle derrate alimentari. O
 
 Allegato 6
 (art. 66 cpv. 3, 74 cpv. 3, 75 cpv. 4, 80 cpv. 3, 87 cpv. 4, 89 cpv. 4, 93 cpv. 4,
@@ -3709,20 +3752,19 @@ Emolumenti per autorizzazioni
 Franchi
 
 2.1
+2.2
+
+3
 
 Autorizzazioni secondo gli articoli 17, 29, 31, 35, 38 e 50
-ODerr44
+ODerr47
 
 200–50 000
-
-2.2
 
 Autorizzazioni secondo le disposizioni del DFI
 sui nuovi tipi di derrate alimentari
 
 200–50 000
-
-3
 
 Emolumenti per esami
 Franchi
@@ -3753,18 +3795,19 @@ Rilascio del diploma
 3.3.1
 3.3.2
 
-44
-
-48
-
-RS 817.02
+47
 
 100
 50
 
-Esecuzione della legislazione sulle derrate alimentari. O
+RS 817.02
+
+49
 
 817.042
+
+Derrate alimentari e oggetti d’uso
+
 Allegato 7
 (art. 99 cpv. 1)
 
@@ -3837,10 +3880,4 @@ Date e rapporti di ispezione
 
 Tipo di contestazione e relativa base legale
 
-49
-
-817.042
-
 50
-
-Derrate alimentari e oggetti d’uso
