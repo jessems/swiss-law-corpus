@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "257"
 title: "Verordnung über die Prüfung der Notare"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/55717/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/184693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10495"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 257
 Verordnung
 über die Prüfung der Notare
-vom 24. November 1973 (Stand 1. Juli 2017)
+vom 24. November 1973 (Stand 1. Mai 2018)
 
 Das Obergericht des Kantons Luzern,
 in Vollziehung von § 6 Abs. 4 des Gesetzes über die öffentlichen Beurkundungen vom
@@ -23,8 +23,8 @@ beschliesst:
 
 Kommission
 
-Die Prüfung wird von der in § 6 Abs. 3 des Beurkundungsgesetzes 2 vorgesehenen
-Kommission abgenommen, die vom Kantonsgericht 3 gewählt wird.
+Die Prüfung wird von der in § 6 Abs. 3 des Beurkundungsgesetzes2 vorgesehenen
+Kommission abgenommen, die vom Kantonsgericht3 gewählt wird.
 1
 
 2
@@ -110,7 +110,9 @@ Die schriftliche Prüfung umfasst drei Klausurarbeiten von je vier Stunden. Die 
 Die schriftliche Prüfung ist bestanden, wenn jede Klausurarbeit mindestens mit «genügend» bewertet wird.
 3
 
-Hat der Bewerber die schriftliche Prüfung nicht bestanden, ist diese mit Ausnahme jener Fachbereiche zu wiederholen, in denen die Klausurarbeit mindestens mit «gut» bewertet wurde.
+Hat der Bewerber die schriftliche Prüfung nicht bestanden, so muss diese wiederholt
+werden. Ist nur eine Klausurarbeit mit «ungenügend» bewertet worden, so beschränkt
+sich die Wiederholung der Prüfung auf diese Arbeit. In den übrigen Fällen muss die gesamte schriftliche Prüfung wiederholt werden. *
 
 § 4a *
 
@@ -130,6 +132,9 @@ Nr. 257
 3
 
 Hat der Bewerber die mündliche Prüfung nicht bestanden, ist sie im Gesamten zu wiederholen.
+4
+
+Die Prüfungskommission kann eine Tonaufnahme anordnen. Sie gibt dies den anwesenden Personen vorgängig bekannt. *
 
 § 5
 
@@ -187,18 +192,38 @@ richtet sich sinngemäss nach dem Beschluss des Kantonsgerichtes über Entschäd
 an die Mitglieder vom Kantonsgericht bestellter Prüfungskommissionen 4.
 1
 
-§ 9
-1
-
 4
 
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
 SRL Nr. 123
 
 4
 
 Nr. 257
+
+§ 8a *
+1
+
+Übergangsbestimmung der Änderung vom 12. März 2018
+Für die Notariatsprüfungen der Herbstsession 2018 gilt das neue Recht.
+
+2
+
+Hat ein Bewerber den schriftlichen Teil der Notariatsprüfung nach bisherigem Recht
+nicht bestanden, so gilt für die Wiederholung des schriftlichen Teils unter Vorbehalt von
+Absatz 3 das neue Recht.
+3
+
+Hat der Bewerber nach bisheriger Prüfungsordnung einen Fachbereich mit der Qualifikation «gut» oder besser bestanden, so muss die entsprechende Klausurarbeit nicht wiederholt werden.
+
+§ 9
+1
+
+Inkrafttreten
+Die Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
+
+Nr. 257
+
+5
 
 Änderungstabelle - nach Paragraf
 Element
@@ -215,9 +240,12 @@ Erlass
 § 3 Abs. 1, c., 11.
 § 3 Abs. 1, c., 12.
 §4
+§ 4 Abs. 3
 § 4a
+§ 4a Abs. 4
 § 6 Abs. 2
 §7
+§ 8a
 
 Beschlussdatum
 24.11.1973
@@ -233,9 +261,12 @@ Beschlussdatum
 03.11.1997
 03.11.1997
 03.11.1997
+12.03.2018
 03.11.1997
+12.03.2018
 18.05.2005
 31.03.2008
+12.03.2018
 
 Inkrafttreten
 01.01.1974
@@ -251,9 +282,12 @@ Inkrafttreten
 01.01.1998
 01.01.1998
 01.01.1998
+01.05.2018
 01.01.1998
+01.05.2018
 01.07.2005
 01.01.2009
+01.05.2018
 
 Änderung
 Erstfassung
@@ -269,9 +303,12 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 V XVIII 778
@@ -287,13 +324,16 @@ G 1997 376
 G 1997 376
 G 1997 376
 G 1997 376
+G 2018-018
 G 1997 376
+G 2018-018
 G 2005 120
 G 2008 141
+G 2018-018
+
+6
 
 Nr. 257
-
-5
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -313,6 +353,9 @@ Beschlussdatum
 31.03.2008
 12.06.2017
 12.06.2017
+12.03.2018
+12.03.2018
+12.03.2018
 
 Inkrafttreten
 01.01.1974
@@ -331,6 +374,9 @@ Inkrafttreten
 01.01.2009
 01.07.2017
 01.07.2017
+01.05.2018
+01.05.2018
+01.05.2018
 
 Element
 Erlass
@@ -349,6 +395,9 @@ Erlass
 §7
 § 2 Abs. 3, b.
 § 2 Abs. 4
+§ 4 Abs. 3
+§ 4a Abs. 4
+§ 8a
 
 Änderung
 Erstfassung
@@ -367,6 +416,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 V XVIII 778
@@ -385,3 +437,6 @@ G 2005 120
 G 2008 141
 G 2017-068
 G 2017-068
+G 2018-018
+G 2018-018
+G 2018-018
