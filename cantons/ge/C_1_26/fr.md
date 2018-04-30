@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/171399/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/171400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
@@ -149,7 +149,7 @@ général et des autres membres du conseil de direction ainsi que les conditions
 de direction sont soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du
 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers,
 du 21 décembre 1973.
-2 Le Conseil d’Etat fixe le traitement des membres du conseil de direction par voie d’arrêté.
+2 Le Conseil d’Etat fixe le traitement des membres du conseil de direction par voie réglementaire. (2)
 Art. 19 Statut des enseignantes et enseignants, des collaboratrices et collaborateurs de l’enseignement et de la recherche et statut du personnel administratif et technique
 1 Les enseignantes et enseignants ainsi que les collaboratrices et collaborateurs de l’enseignement et de la recherche sont soumis aux dispositions de la loi sur l’instruction publique,
 du 17 septembre 2015, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
@@ -206,6 +206,13 @@ c) le conseil représentatif.
 a) la direction;
 b) le conseil académique;
 c) la commission mixte.
+4 Les articles 16, alinéa 1, 17, alinéas 1 et 2, 19, 20, 22, alinéa 1, 24, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux
+membres du conseil de direction, les articles 16, alinéa 3, et 23 étant applicables uniquement à la directrice générale ou au directeur général.(2)
+5 Les articles 15 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables au conseil d’orientation stratégique et au
+comité d’éthique et de déontologie. (2)
+6 Les articles 20, 22, 24, 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux conseils académiques; les articles 15 à 17,
+19, 21 et 23 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux représentantes et aux représentants externes des conseils
+académiques.(2)
 
 Section 2 Conseil de direction
 Art. 24 Composition et mode de désignation
@@ -264,6 +271,7 @@ b) le contrat de prestations de la HES-SO Genève négocié avec le Conseil d’
 c) les propositions concernant la convention d’objectifs de la HES-SO;
 d) la politique de recherche et de développement et les prestations de services;
 e) les collaborations institutionnelles.
+
 2 Le conseil d’orientation stratégique se prononce sur des questions relevant de l’orientation de la politique des Hautes écoles spécialisées dont il est saisi par le Conseil d’Etat.
 
 Section 4 Conseil représentatif
@@ -271,7 +279,6 @@ Art. 29 Composition
 1 Le conseil représentatif est composé des élus suivants :
 a) 1 représentante ou 1 représentant des enseignantes et enseignants de chaque école;
 b) 2 représentantes ou représentants des collaboratrices et collaborateurs de l’enseignement et de la recherche;
-
 c) 2 représentantes ou représentants du personnel administratif et technique;
 d) 4 représentantes ou représentants des étudiantes et étudiants.
 2 Les membres du conseil de direction participent aux séances avec voix consultative.
@@ -355,6 +362,7 @@ décembre 2005.
 3 Le Conseil d’Etat approuve, sur proposition de la HES-SO Genève :
 a) le règlement interne sur le personnel;
 b) le règlement interne sur les finances;
+
 c) le règlement d’organisation de la HES-SO Genève.
 4 Le Conseil d’Etat ratifie la création et la suppression des écoles.
 5 Le Conseil d’Etat fixe dans un règlement le statut des membres du conseil de direction.
@@ -362,7 +370,6 @@ c) le règlement d’organisation de la HES-SO Genève.
 Chapitre VII Dispositions finales et transitoires
 Art. 37 Propriété intellectuelle
 Les droits sur les biens immatériels acquis sous l’ancien droit sont garantis à la personne physique ou morale qui les avait acquis. Les droits sur les biens immatériels non encore
-
 acquis mais qui faisaient l’objet d’un contrat spécifique sont garantis selon les clauses de ce contrat.
 Art. 38 Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève »
 1 La Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève » (ci-après : HEM-CSMG), fondation de droit public créée par la loi cantonale sur les
@@ -376,6 +383,10 @@ du site.
 ce qui concerne sa participation dans les organes de la HES-SO Genève.
 6 La Fondation HEM-CSMG conclut avec le Conseil d’Etat une convention portant sur l’intégration progressive en son sein de la Haute école d’art et de design.
 7 Le Conseil de fondation de la HEM-CSMG exerce les compétences du conseil académique.
+8 L’article 12 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, est applicable à la fondation HEM-CSMG. (2)
+9 Les articles 20, 22, 24, 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables au conseil de fondation de la HEM-CSMG. Les
+articles 15 à 17, 19, 21 et 23 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux représentantes et aux représentants externes du
+conseil de fondation de la HEM-CSMG.(2)
 Art. 39 Régime transitoire
 1 Le conseil de direction, la directrice générale ou le directeur général et la direction des écoles exercent les compétences prévues par la présente loi dès l’entrée en vigueur de celleci.
 2 Les autres organes institués par la présente loi sont mis en place au plus tard 12 mois après l’entrée en vigueur de celle-ci, conformément au règlement d’organisation approuvé par
@@ -418,8 +429,11 @@ Entrée en vigueur
 01.04.2014
 
 17.09.2015
+22.09.2017
 
 01.01.2016
+01.05.2018
 
 Modifications :
 1. n.t. : 19/1, 19/3
+2. n. : 23/4, 23/5, 23/6, 38/8, 38/9; n.t. : 18/2
