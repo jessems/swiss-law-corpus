@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.100"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2013-10-27"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.100/versions/2736/show_as_json"
+version: "2018-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.100/versions/4431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3601"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-Vom 6. Dezember 2011 (Stand 27. Oktober 2013)
+Vom 6. Dezember 2011 (Stand 1. Mai 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -118,7 +118,7 @@ beschliesst:
 
 <sup>1</sup> Zur Abgabe von verschreibungspflichtigen Arzneimitteln sind Fachpersonen im Gesundheitswesen (Fachpersonen) nach Art. 24 Abs. 1 und 2 HMG berechtigt. Das Selbstdispensationsverbot ist zu beachten.
 
-<sup>2</sup> Im Rahmen ihrer Berufsausübung ist es folgenden Fachpersonen gestattet, verschreibungspflichtige Arzneimittel anzuwenden:
+<sup>2</sup> Im Rahmen ihrer Berufsausübung ist es neben Medizinalpersonen folgenden Fachpersonen gestattet, verschreibungspflichtige Arzneimittel anzuwenden: \*
 
 - a) Geburtshelferinnen und Geburtshelfern;
 - b) Dentalhygienikerinnen und Dentalhygienikern;
@@ -126,9 +126,32 @@ beschliesst:
 - d) Rettungssanitäterinnen und Rettungssanitätern;
 - e) Fachpersonen im Gebiet der nicht ärztlichen alternativ- und komplementärmedizinischen Berufe und Tätigkeiten mit einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin (Art. 27a Abs. 2 Bst. e der Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM) vom 17. Oktober 2001).
 
-<sup>3</sup> Die Bewilligung zur selbstständigen Berufsausübung nach § 30 GesG oder die Betriebsbewilligung nach § 36 GesG beinhaltet die Bewilligung zur Anwendung von verschreibungspflichtigen Arzneimitteln durch die in Abs. 2 genannten Fachpersonen.
+<sup>3</sup> Die Bewilligung zur Berufsausübung nach § 30 GesG oder die Betriebsbewilligung nach § 36 GesG beinhaltet die Bewilligung zur Anwendung von verschreibungspflichtigen Arzneimitteln durch die in Abs. 2 genannten Fachpersonen. \*
 
 <sup>4</sup> Die Kantonsapothekerin oder der Kantonsapotheker bestimmt die Arzneimittel, welche die in Abs. 2 genannten Fachpersonen anwenden dürfen.
+
+###### § 12a \* Impfungen durch Apothekerinnen und Apotheker
+
+<sup>1</sup> Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen, die das 18. Altersjahr vollendet haben, vornehmen:
+
+- a) Impfung gegen Grippe;
+- b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
+- c) Impfungen gegen Hepatitis A, Hepatitis B sowie Hepatitis A + B.
+
+<sup>2</sup> Apothekerinnen und Apotheker, die Impfungen durchführen:
+
+- a) verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme und erfüllen die damit verbundenen Fortbildungspflichten;
+- b) melden sich vorgängig mit dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker.
+
+<sup>3</sup> Die Apotheke, in der Impfungen durchgeführt werden, verfügt über:
+
+- a) geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht einsehbaren Bereich mit der Möglichkeit, die zu impfende Person in liegender Position zu lagern;
+- b) eine Notfallausrüstung;
+- c) ein angemessenes Qualitätssicherungssystem.
+
+<sup>4</sup> Das spezifische Risiko der Impftätigkeit ist durch eine Haftpflichtversicherung abgedeckt.
+
+<sup>5</sup> Die Kantonsapothekerin oder der Kantonsapotheker kann ergänzende Weisungen erlassen.
 
 ###### § 13 Nicht verschreibungspflichtige Arzneimittel
 
@@ -210,7 +233,7 @@ beschliesst:
 
 ###### § 21 Apotheken und Drogerien
 
-<sup>1</sup> Die Bewilligung zur selbstständigen Berufsausübung als Apothekerin oder Apotheker oder die Bewilligung zur selbstständigen Berufsausübung für Berufe und Tätigkeiten im Gebiet der Drogerie oder die Betriebsbewilligung einer Apotheke oder Drogerie, umfasst die Detailhandelsbewilligung.
+<sup>1</sup> Die Bewilligung zur Berufsausübung als Apothekerin oder Apotheker oder die Bewilligung zur Berufsausübung für Berufe und Tätigkeiten im Gebiet der Drogerie oder die Betriebsbewilligung einer Apotheke oder Drogerie, umfasst die Detailhandelsbewilligung. \*
 
 <sup>2</sup> Apotheken in Spitälern oder Pflegeheimen erhalten die Detailhandelsbewilligung separat.
 
@@ -240,7 +263,7 @@ beschliesst:
 
 ###### § 26 Pflichten der fachlichen Leitung
 
-<sup>1</sup> Die Inhaberin oder der Inhaber der Bewilligung zur selbstständigen Berufsausübung als Apothekerin oder Apotheker oder mindestens ein Mitglied der fachlichen Leitung der Apotheke übt die Aufsicht über das unselbstständig tätige Personal aus.
+<sup>1</sup> Die Inhaberin oder der Inhaber der Bewilligung zur Berufsausübung als Apothekerin beziehungsweise Apotheker oder mindestens ein Mitglied der fachlichen Leitung der Apotheke übt die Aufsicht über das Personal aus. \*
 
 <sup>2</sup> Sie oder er ist verantwortlich, dass
 
@@ -253,7 +276,7 @@ beschliesst:
 
 <sup>1</sup> Nach dieser Verordnung erteilte Bewilligungen erlöschen oder werden entzogen, wenn:
 
-- a) die Bewilligung zur selbstständigen Berufsausübung erlischt oder entzogen wird;
+- a) \* die Bewilligung zur Berufsausübung erlischt oder entzogen wird;
 - b) die Betriebsbewilligung erlischt oder entzogen wird;
 - c) die Bewilligungsinhaberin oder der Bewilligungsinhaber stirbt;
 - d) die Bewilligungsinhaberin oder der Bewilligungsinhaber oder der Betrieb die Geschäftstätigkeit im Kanton Basel-Stadt aufgibt; oder
@@ -283,12 +306,24 @@ KB 10.12.2011
 |---|---|---|---|---|
 | 06.12.2011 | 01.01.2012 | Erlass | Erstfassung | KB 10.12.2011 |
 | 22.10.2013 | 27.10.2013 | § 28 | aufgehoben | - |
+| 24.04.2018 | 01.05.2018 | § 12 Abs. 2 | geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 12 Abs. 3 | geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 12a | eingefügt | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 21 Abs. 1 | geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 26 Abs. 1 | geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 27 Abs. 1, lit. a) | geändert | KB 28.04.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | KB 10.12.2011 |
+| § 12 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 12 Abs. 3 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 12a | 24.04.2018 | 01.05.2018 | eingefügt | KB 28.04.2018 |
+| § 21 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 26 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 27 Abs. 1, lit. a) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 28 | 22.10.2013 | 27.10.2013 | aufgehoben | - |
 
 [^1]: SG 300.100.
