@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.621"
 title: "Reglement über die Lektionspläne für die Volksschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.621/versions/4005/show_as_json"
+version: "2018-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.621/versions/4675/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16382"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Lektionspläne für die Volksschule
 
-Vom 09.05.2011 (Stand 01.08.2012)
+Vom 09.05.2011 (Stand 01.05.2018)
 
 Das Volksschulamt
 
@@ -36,8 +36,8 @@ beschliesst:
 <sup>2</sup> Die Verteilung der Fächer auf die einzelnen Lektionen sind wie folgt aufzuzeigen, diese gelten als Richtgrösse und Orientierungshilfe für die Schülerinnen und Schüler sowie der Eltern:
 
 - a)\* Kindergarten: Allgemeiner Unterricht.
-- b)\* Primarstufe: Allgemeiner Unterricht, Turnen, Werken und Religion.
-- c)\* Sekundarstufe I: Fächer gemäss Fächerkanon des jeweiligen Schultyps.
+- b)\* Primarschule: Allgemeiner Unterricht, Turnen, Werken und Religion.
+- c)\* Sekundarschule: Fächer gemäss Fächerkanon des jeweiligen Schultyps.
 
 <sup>3</sup> Die Lektionspläne sind ausgewogen zu gestalten. Die Fächer sowie die freien Nachmittage sind pädagogisch sinnvoll auf die Schultage zu verteilen.
 
@@ -54,7 +54,7 @@ beschliesst:
 - c) Ausnahmsweise kann von den in Buchstabe b) genannten Zeiten zur Abstimmung auf die Fahrpläne des öffentlichen Verkehrs um bis zu 20 Minuten abgewichen werden. Die vorge-schriebene Unterrichtszeit muss insgesamt aber erteilt werden.
 - d) Den Schülern und Schülerinnen ist mindestens ein schulfreier Nachmittag zu gewähren.
 - e) Eine Lektion dauert 45 Minuten (§ 352 GAV[^2]). An Schulhalbtagen mit zwei Lektionen müssen gesamthaft Pausen von mindestens 5 Minuten, bei drei Lektionen von mindestens 20 Minuten, bei vier Lektionen von mindestens 25 und bei fünf Lektionen von mindestens 30 Minuten eingehalten werden.
-- f)\* Das Blockzeitenmodell mit vier Lektionen kann um eine halbe Lektion oder um 27 Minuten oder ab der 5. Klasse der Primarschule um eine ganze Lektion erweitert werden. Die Kommunale Aufsichtsbehörde entscheidet über die Erweiterung und legt fest, ab welcher Klasse dies gilt. Die Erweiterung betrifft alle Schultage der Woche.
+- f)\* Das Blockzeitenmodell mit vier Lektionen kann erweitert werden. Die Erweiterung betrifft alle Schultage der Woche. Pro Schulträger sind höchstens zwei Modelle möglich. Die kommunale Aufsichtsbehörde entscheidet über die Erweiterung.
 - g)\* Kindergarten: Muss die Kindergartenlehrperson die Kinder jeden Tag während der Pausen beaufsichtigen, gilt diese begleitete Pause für die Lehrperson als Unterrichtszeit. Verbringen die Kindergartenkinder die Vormittagspausen mit Schülern und Schülerinnen anderer Schulstufen, kann die Pausenzeit für Kinder und Lehrpersonen ausserhalb des Unterrichtspensums festgelegt werden. Die Kommunale Aufssichtsbehörde entscheidet über die lokale Situation und Umsetzung.
 
 <sup>2</sup> Die tägliche Unterrichtsdauer legt der Schulleiter bzw. die Schulleiterin fest.
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>3</sup> Fachlehrpersonen, Religionslehrpersonen, Lehrpersonen für Sprache und Kultur eines ausländischen Staates sind vor der Festsetzung der von ihnen zu erteilenden Lektionen und vor der Erstellung des Gesamtlektionsplans anzuhören.
 
-<sup>4</sup> Mit der Unterzeichnung des Gesamtlektionenplans bestätigt der Schulleiter bzw. die Schulleiterin die Richtigkeit der Lektionspläne bezüglich Unterrichtszeiten, Pflichtpensum und Verteilung der Lektionen. Er bzw. sie stellt den Gesamtlektionsplan bis spätestens 31. August der kantonalen Aufsichtsbehörde zu.\*
+<sup>4</sup> Mit der Unterzeichnung des Gesamtlektionenplans bestätigt der Schulleiter bzw. die Schulleiterin die Richtigkeit der Lektionspläne bezüglich Unterrichtszeiten, Pflichtpensum und Verteilung der Lektionen.\*
 
 ###### § 5 Einhaltung der Lektionspläne
 
@@ -96,6 +96,10 @@ GS 2011, 17
 | 27.06.2012 | 01.08.2012 | § 4 Abs. 1 | geändert | GS 2012, 47 |
 | 27.06.2012 | 01.08.2012 | § 4 Abs. 4 | geändert | GS 2012, 47 |
 | 27.06.2012 | 01.08.2012 | § 6 | aufgehoben | GS 2012, 47 |
+| 08.12.2017 | 01.05.2018 | § 2 Abs. 2, b) | geändert | GS 2017, 55 |
+| 08.12.2017 | 01.05.2018 | § 2 Abs. 2, c) | geändert | GS 2017, 55 |
+| 08.12.2017 | 01.05.2018 | § 3 Abs. 1, f) | geändert | GS 2017, 55 |
+| 08.12.2017 | 01.05.2018 | § 4 Abs. 4 | geändert | GS 2017, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -104,11 +108,15 @@ GS 2011, 17
 | Erlass | 09.05.2011 | 01.08.2011 | Erstfassung | GS 2011, 17 |
 | § 2 Abs. 2, a) | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 47 |
 | § 2 Abs. 2, b) | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 47 |
+| § 2 Abs. 2, b) | 08.12.2017 | 01.05.2018 | geändert | GS 2017, 55 |
 | § 2 Abs. 2, c) | 27.06.2012 | 01.08.2012 | eingefügt | GS 2012, 47 |
+| § 2 Abs. 2, c) | 08.12.2017 | 01.05.2018 | geändert | GS 2017, 55 |
 | § 3 Abs. 1, f) | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 47 |
+| § 3 Abs. 1, f) | 08.12.2017 | 01.05.2018 | geändert | GS 2017, 55 |
 | § 3 Abs. 1, g) | 27.06.2012 | 01.08.2012 | eingefügt | GS 2012, 47 |
 | § 4 Abs. 1 | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 47 |
 | § 4 Abs. 4 | 27.06.2012 | 01.08.2012 | geändert | GS 2012, 47 |
+| § 4 Abs. 4 | 08.12.2017 | 01.05.2018 | geändert | GS 2017, 55 |
 | § 6 | 27.06.2012 | 01.08.2012 | aufgehoben | GS 2012, 47 |
 
 [^1]: BGS 413.111.
