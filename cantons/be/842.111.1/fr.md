@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/103288/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/103294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l'assurance-maladie (OCAMal)
-du 25.10.2000 (état au 01.01.2018)
+du 25.10.2000 (état au 01.05.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu la loi du 6 juin 2000 portant introduction des lois fédérales sur l'assurancemaladie, sur l'assurance-accidents et sur l'assurance militaire (LiLAMAM) 1) ,
@@ -824,14 +824,18 @@ Il est versé au service communal compétent en faveur des bénéficiaires de
 prestations sociales et à l'agence régionale du Ministère public des mineurs
 compétente en faveur des bénéficiaires d’aides matérielles dans le cadre de la
 juridiction pénale des mineurs, qui le transfèrent à l'assureur-maladie.
+Art. 17b *
+
+Restitution des montants perçus au titre de la réduction des
+primes
+1
+L'assureur est tenu de restituer à l’OAS les montants que toute personne
+concernée a indûment perçus au titre de la réduction des primes.
 Art. 18 *
 
 …
 
-Art. 18a *
-
-Restitution des montants perçus au titre de la réduction des
-primes
+Art. 18a * Cas de rigueur économique *
 1
 Il convient de tenir compte de la situation économique prévalant au moment
 de la décision en restitution pour déterminer si une restitution de montants indûment perçus au titre de la réduction des primes donne lieu pour la personne
@@ -1491,12 +1495,12 @@ modifié
 abrogé
 modifié
 modifié
-titre modifié
-modifié
-modifié
-modifié
 modifié
 titre modifié
+modifié
+modifié
+titre modifié
+modifié
 
 07-106
 07-106
@@ -3590,6 +3594,8 @@ Décision
 16.08.2017
 16.08.2017
 16.08.2017
+21.03.2018
+21.03.2018
 
 38
 Entrée en vigueur
@@ -3597,6 +3603,8 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.05.2018
+01.05.2018
 
 Elément
 
@@ -3608,16 +3616,22 @@ Art. 12 al. 6
 Art. 17a
 Art. 21 al. 1
 Art. 24
+Art. 17b
+Art. 18a
 
 introduit
 introduit
 modifié
 abrogé
+introduit
+titre modifié
 
 17-039
 17-039
 17-039
 17-039
+18-032
+18-032
 
 39
 
@@ -4945,8 +4959,8 @@ modifié
 modifié
 modifié
 introduit
-modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -5053,8 +5067,8 @@ abrogé
 introduit
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 renommé
@@ -5706,13 +5720,13 @@ Art. 17 al. 1, a
 Art. 17 al. 1, b
 Art. 17 al. 1, c
 Art. 17a
+Art. 17b
 Art. 18
 Art. 18
 Art. 18
 Art. 18
 Art. 18a
-Art. 19
-Art. 19
+Art. 18a
 
 17.10.2007
 14.09.2011
@@ -5751,13 +5765,13 @@ Art. 19
 16.09.2015
 26.10.2011
 16.08.2017
+21.03.2018
 30.08.2006
 17.10.2007
 14.09.2011
 30.10.2013
 14.09.2011
-17.10.2007
-24.06.2009
+21.03.2018
 
 Entrée en vigueur
 01.01.2008
@@ -5797,13 +5811,13 @@ Entrée en vigueur
 01.01.2016
 01.01.2012
 01.01.2018
+01.05.2018
 01.01.2007
 01.01.2008
 01.01.2012
 01.01.2014
 01.01.2012
-01.01.2008
-01.01.2010
+01.05.2018
 
 Modification
 
@@ -5846,12 +5860,12 @@ modifié
 abrogé
 modifié
 introduit
+introduit
 modifié
 modifié
 modifié
 abrogé
 introduit
-modifié
 titre modifié
 
 07-106
@@ -5891,13 +5905,13 @@ titre modifié
 15-70
 11-129
 17-039
+18-032
 06-92
 07-106
 11-106
 13-96
 11-106
-07-106
-09-72
+18-032
 
 842.111.1
 
@@ -5907,6 +5921,8 @@ Elément
 
 Décision
 
+Art. 19
+Art. 19
 Art. 19 al. 1
 Art. 19 al. 1
 Art. 19 al. 2
@@ -5949,9 +5965,9 @@ Art. 24 al. 1, b
 Art. 24 al. 1, c
 Art. 24 al. 1, d
 Art. 24 al. 1, e
-Art. 24 al. 2
-Art. 24 al. 3
 
+17.10.2007
+24.06.2009
 24.06.2009
 26.10.2011
 24.06.2009
@@ -5988,8 +6004,6 @@ Art. 24 al. 3
 30.08.2006
 16.09.2015
 16.08.2017
-16.09.2015
-16.09.2015
 16.09.2015
 16.09.2015
 16.09.2015
@@ -5998,6 +6012,8 @@ Art. 24 al. 3
 16.09.2015
 
 Entrée en vigueur
+01.01.2008
+01.01.2010
 01.01.2010
 01.01.2012
 01.01.2010
@@ -6034,8 +6050,6 @@ Entrée en vigueur
 01.01.2007
 01.01.2016
 01.01.2018
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -6048,6 +6062,8 @@ Modification
 Référence ROB
 
 modifié
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -6086,12 +6102,12 @@ abrogé
 modifié
 modifié
 modifié
-introduit
-introduit
 introduit
 introduit
 introduit
 
+07-106
+09-72
 09-72
 11-129
 09-72
@@ -6128,8 +6144,6 @@ introduit
 06-92
 15-70
 17-039
-15-70
-15-70
 15-70
 15-70
 15-70
@@ -6145,12 +6159,16 @@ Elément
 
 Décision
 
+Art. 24 al. 2
+Art. 24 al. 3
 Art. 25 al. 3
 Titre T1
 Art. T1-1
 Art. T1-1 al. 2
 Art. T1-1 al. 3
 
+16.09.2015
+16.09.2015
 24.10.2001
 14.09.2011
 14.09.2011
@@ -6158,6 +6176,8 @@ Art. T1-1 al. 3
 26.10.2011
 
 Entrée en vigueur
+01.01.2016
+01.01.2016
 01.01.2002
 01.01.2012
 01.01.2012
@@ -6171,9 +6191,13 @@ Référence ROB
 introduit
 introduit
 introduit
+introduit
+introduit
 modifié
 modifié
 
+15-70
+15-70
 01-82
 11-106
 11-106
