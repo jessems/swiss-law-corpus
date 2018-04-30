@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/171.11-096.html"
+version: "2018-05-01"
+source: "https://zh.odat.ch/cc/171.11-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -144,7 +144,11 @@ Spricht ein Ratsmitglied trotz des Wortentzugs weiter oder verletzt es wiederhol
 
 <sup>1</sup> Der Rat berät, ob er auf die Vorlage eintreten will. Er kann auf eine Eintretensdebatte verzichten, falls keine Anträge auf Nichteintreten oder Rückweisung gestellt sind.
 
-<sup>2</sup> Eintreten ist obligatorisch bei Volksinitiativen, Einzel- und Behördeninitiativen, beim Budget, beim Konsolidierten Entwicklungs- und Finanzplan, bei Geschäftsberichten und Rechnungen sowie bei Gesuchen um Fristerstreckung gemäss § 16 Abs. 2 und § 24 Abs. 2 KRG.[^1]
+<sup>2</sup> Eintreten ist obligatorisch, insbesondere[^7]
+
+- a. bei Volksinitiativen, Umsetzungsvorlagen zu Volksinitiativen in der Form der allgemeinen Anregung, Einzel- und Behördeninitiativen,
+- b. beim Budget, beim Konsolidierten Entwicklungs- und Finanzplan und bei Geschäftsberichten und Rechnungen,
+- c. bei Gesuchen um Fristerstreckung gemäss § 16 Abs. 2 und § 24 Abs. 2 KRG.
 
 <sup>3</sup> Wird auf die Vorlage eingetreten, folgt die Detailberatung. Der Rat kann beschliessen, eine Vorlage abschnittsweise, nach Sachgebieten oder in ihrer Gesamtheit zu beraten.
 
@@ -181,7 +185,7 @@ Der Rat kann bis zum Ende der Beratung eines Geschäfts auf seine Beschlüsse zu
 
 <sup>5</sup> Berichterstatterinnen und Berichterstatter, Mitglieder des Regierungsrates und Vertreterinnen und Vertreter anderer antragstellender Organe können sich in der Debatte immer zu Wort melden.
 
-<sup>6</sup> Die Geschäftsleitung kann mehreren parlamentarischen Geschäften eine gemeinsame Grundsatzdebatte voranstellen, für die eine eigene Beratungsart gewählt werden kann.[^7]
+<sup>6</sup> Die Geschäftsleitung kann mehreren parlamentarischen Geschäften eine gemeinsame Grundsatzdebatte voranstellen, für die eine eigene Beratungsart gewählt werden kann.[^8]
 
 ###### § 22[^1] b. Freie Debatte
 
@@ -260,7 +264,7 @@ Das Präsidium schliesst die Beratung, wenn das Wort nicht mehr verlangt wird od
 
 <sup>2</sup> Vereinigt keiner der Anträge die Mehrheit der stimmenden Mitglieder auf sich, wird entschieden, welcher der beiden Anträge, die am wenigsten Stimmen auf sich vereinigt haben, ausscheidet. In der Folge wird das Verfahren fortgesetzt, bis einer der Anträge eine Mehrheit erlangt.
 
-###### § 31[^8] Stimmabgabe – a. Im Allgemeinen
+###### § 31[^9] Stimmabgabe – a. Im Allgemeinen
 
 <sup>1</sup> Die Stimmabgabe erfolgt mit der elektronischen Abstimmungsanlage. In besonderen Fällen kann das Abstimmungsergebnis durch Auszählen ermittelt werden.
 
@@ -272,7 +276,7 @@ Das Präsidium schliesst die Beratung, wenn das Wort nicht mehr verlangt wird od
 
 <sup>5</sup> Das Präsidium gibt das Abstimmungsergebnis bekannt.
 
-###### § 31a[^9] b. Elektronische Stimmabgabe
+###### § 31a[^10] b. Elektronische Stimmabgabe
 
 <sup>1</sup> Das Abstimmungsverhalten und das Abstimmungsergebnis werden auf Bildschirmen angezeigt.
 
@@ -294,7 +298,7 @@ Beschlüsse, für die kein Quorum vorgeschrieben ist, werden mit einfachem Mehr 
 
 <sup>1</sup> Das Präsidium enthält sich der Stimme, doch steht ihm bei Stimmengleichheit der Stichentscheid zu. Es ist berechtigt, diesen zu begründen.
 
-<sup>2</sup> Bei Beschlüssen, für die ein Quorum vorgeschrieben ist, stimmt das Präsidium mit.[^10]
+<sup>2</sup> Bei Beschlüssen, für die ein Quorum vorgeschrieben ist, stimmt das Präsidium mit.9
 
 ###### § 34[^1] Redaktionslesung
 
@@ -304,9 +308,11 @@ Beschlüsse, für die kein Quorum vorgeschrieben ist, werden mit einfachem Mehr 
 
 <sup>3</sup> Stimmt der Rat in der Redaktionslesung einem aus der Ratsmitte gestellten Änderungsantrag zu, der nicht ausschliesslich der redaktionellen Verbesserung einer Bestimmung dient, findet über diese Änderung eine weitere Redaktionslesung statt. In dieser dritten Lesung sind materielle Änderungsanträge ausgeschlossen.
 
-###### § 35[^1] Schlussabstimmung
+###### § 35[^7] Schlussabstimmung
 
-Die Schlussabstimmung findet nach Abschluss der Detailberatung beziehungsweise nach der letzten Redaktionslesung statt.
+<sup>1</sup> Die Schlussabstimmung findet nach Abschluss der Detailberatung beziehungsweise nach der letzten Redaktionslesung statt.
+
+<sup>2</sup> Ist Eintreten obligatorisch, findet mit Ausnahme anderer gesetzlicher Bestimmungen keine Schlussabstimmung statt.
 
 ## 3. Wahlen
 
@@ -497,21 +503,25 @@ Das Präsidium oder eines der Vizepräsidien unterzeichnet mit einer Ratssekret�
 
 ###### § 59[^1] b. Aufgaben der Finanzkommission
 
-Die Finanzkommission hat, ergänzend zu § 49 a KRG, folgende Aufgaben:
+Die Finanzkommission hat, ergänzend zu
+
+§ 49 a KRG, folgende Aufgaben:
 
 - a. Konsolidierter Entwicklungs- und Finanzplan: Stellungnahmen zur Finanzentwicklung und zu den direktionsübergreifenden Funktionsbereichen,
 - b. Beratung der Massnahmenpläne Haushaltsgleichgewicht,
 - c. Kenntnisnahme der Semesterberichterstattung der Finanzkontrolle,
 - d. Überprüfung des Beteiligungscontrollings.
 
-###### § 59a[^4] c. Aufgaben der Justizkommission im Allgemeinen
+###### § 59a[^4] c. Aufgaben der Justizkommission im Allgemeinen – d. Aufgaben der Justizkommission bei Richterwahlen
 
-Die Justizkommission hat, ergänzend zu § 49 c KRG, folgende Aufgaben:
+Die Justizkommission hat, ergänzend zu
+
+§ 49 c KRG, folgende Aufgaben:
 
 - a. Vorberatung der Vorlagen der Gerichte,
 - b. Beratung der Geschäfte gemäss § 61 Abs. 1 lit. b–d im Bereich der Gerichte.
 
-###### § 59b[^15][^14] d. Aufgaben der Justizkommission bei Richterwahlen
+-
 
 <sup>1</sup> Ist die Stelle eines Mitglieds oder Ersatzmitglieds eines für das ganze Kantonsgebiet zuständigen Gerichts neu zu besetzen, schreibt die Justizkommission diese unter Vorbehalt von Abs. 5 öffentlich aus. Dabei wird auf die Fraktion hingewiesen, welche den Sitz beansprucht.
 
@@ -537,7 +547,7 @@ Die Justizkommission hat, ergänzend zu § 49 c KRG, folgende Aufgaben:
 
 <sup>2</sup> Die Sachkommissionen zählen je 15 Mitglieder, einschliesslich Präsidium.
 
-###### § 61[^16] b. Aufgaben
+###### § 61[^15] b. Aufgaben
 
 Die Sachkommissionen haben folgende Aufgaben:
 
@@ -547,7 +557,7 @@ Die Sachkommissionen haben folgende Aufgaben:
 - d. Beratung der Abrechnung von Verpflichtungskrediten, die vom Kantonsrat genehmigt werden müssen,
 - e. Koordination mit andern Kommissionen, die gleiche oder ähnliche Fragen bearbeiten, insbesondere mit den Aufsichtskommissionen.
 
-###### § 61a[^17] Vorberatung des Budgets
+###### § 61a[^16] Vorberatung des Budgets
 
 <sup>1</sup> Die Finanzkommission beschliesst spätestens drei Wochen nach Überweisung des Budgets durch den Regierungsrat über die Entwicklung der einzelnen Leistungsgruppen im Rahmen der gesetzlichen Grundlagen.
 
@@ -557,7 +567,7 @@ Die Sachkommissionen haben folgende Aufgaben:
 
 <sup>4</sup> Folgt die Finanzkommission nicht dem Antrag der Sachkommission, wird der Antrag der Finanzkommission mit dem Antrag der Sachkommission ergänzt.
 
-###### § 62[^16] Zuweisung der Geschäfte
+###### § 62[^15] Zuweisung der Geschäfte
 
 <sup>1</sup> Der Rat weist die zu behandelnden Vorlagen und Geschäfte den Kommissionen auf Antrag der Geschäftsleitung zur Vorberatung zu.
 
@@ -611,7 +621,7 @@ Die Sachkommissionen haben folgende Aufgaben:
 
 <sup>1</sup> Die Kommissionsmitglieder sind zur Teilnahme an den Kommissionssitzungen verpflichtet.
 
-<sup>2</sup> Für einzelne Sitzungen können die Fraktionen für Kommissionsmitglieder eine Stellvertretung bestimmen. Das zuständige Kommissionspräsidium ist über die Stellvertretung frühzeitig zu benachrichtigen.[^18]
+<sup>2</sup> Für einzelne Sitzungen können die Fraktionen für Kommissionsmitglieder eine Stellvertretung bestimmen. Das zuständige Kommissionspräsidium ist über die Stellvertretung frühzeitig zu benachrichtigen.[^17]
 
 <sup>3</sup> In der Geschäftsleitung und in den Aufsichtskommissionen findet keine Stellvertretung statt. Bei längerdauernder Verhinderung eines Kommissionsmitglieds kann die Geschäftsleitung auf Antrag der Fraktion eine Stellvertretung genehmigen.
 
@@ -665,7 +675,7 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 
 ###### § 75[^1] Interfraktionelle Konferenz
 
-<sup>1</sup> Vor der Besetzung von Richterstellen ermittelt sie jene Fraktion, die aufgrund ihrer Stärke im Kantonsrat rechnerischen Anspruch auf den Sitz erheben kann. Sie teilt dies der Justizkommission mit.[^15]
+<sup>1</sup> Vor der Besetzung von Richterstellen ermittelt sie jene Fraktion, die aufgrund ihrer Stärke im Kantonsrat rechnerischen Anspruch auf den Sitz erheben kann. Sie teilt dies der Justizkommission mit.[^18]
 
 <sup>2</sup> Die Grundsätze, die für die Ausrichtung von Sitzungsgeldern an die Mitglieder der Kommissionen gelten[^19], sind sinngemäss auf die Teilnahme an der Interfraktionellen Konferenz anwendbar.
 
@@ -695,21 +705,22 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 [^4]: Eingefügt durch KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In Kraft seit 6. Mai 2013.
 [^5]: Fassung gemäss KRB vom 17. Dezember 2001 (OS 57, 229). In Kraft seit 4. Juni 2002 (OS 57, 232).
 [^6]: LS 682.
-[^7]: Eingefügt durch KRB vom 17. Dezember 2001 (OS 57, 229). In Kraft seit 4. Juni 2002 (OS 57, 232).
-[^8]: Fassung gemäss KRB vom 26. November 2007 (OS 62, 517). In Kraft seit 26. November 2007.
-[^9]: Eingefügt durch KRB vom 26. November 2007 (OS 62, 517). In Kraft seit 26. November 2007.
-[^10]: Eingefügt durch KRB vom 3. Juni 2002 (OS 57, 232). In Kraft seit 4. Juni 2002.
+[^7]: Fassung gemäss KRB vom 26. Juni 2017 (OS 73, 161; ABl 2016-10-14). In Kraft seit 1. Mai 2018.
+[^8]: Eingefügt durch KRB vom 17. Dezember 2001 (OS 57, 229). In Kraft seit 4. Juni 2002 (OS 57, 232).
+[^9]: Fassung gemäss KRB vom 26. November 2007 (OS 62, 517). In Kraft seit 26. November 2007.
+[^10]: Eingefügt durch KRB vom 26. November 2007 (OS 62, 517). In Kraft seit 26. November 2007.
 [^11]: Aufgehoben durch KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In Kraft seit 6. Mai 2013.
 [^12]: Fassung gemäss KRB vom 12. September 2016 (OS 72, 98; ABl 2016-01-22, ABl 2016-09-23). In Kraft seit 1. April 2017.
 [^13]: Aufgehoben durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
 [^14]: Nummerierung gemäss KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In Kraft seit 6. Mai 2013.
-[^15]: Eingefügt durch KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
-[^16]: Fassung gemäss KRB vom 16. April 2007 (OS 62, 117). In Kraft seit 20. Mai 2007.
-[^17]: Eingefügt durch KRB vom 12. September 2016 (OS 72, 98; ABl 2016-01-22, ABl 2016-09-23). In Kraft seit 1. April 2017.
-[^18]: Fassung gemäss KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^15]: Fassung gemäss KRB vom 16. April 2007 (OS 62, 117). In Kraft seit 20. Mai 2007.
+[^16]: Eingefügt durch KRB vom 12. September 2016 (OS 72, 98; ABl 2016-01-22, ABl 2016-09-23). In Kraft seit 1. April 2017.
+[^17]: Fassung gemäss KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^18]: Eingefügt durch KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
 [^19]: Siehe LS 171.13.
 [^20]: In Kraft seit 31. Mai 1999 (OS 55, 179).
 [^21]: LS 161.
-[^22]: Eingefügt durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^23]: Formale Anpassung der Marginalien gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
-[^24]: Fassung gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^22]: Eingefügt durch KRB vom 3. Juni 2002 (OS 57, 232). In Kraft seit 4. Juni 2002.
+[^23]: Eingefügt durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^24]: Formale Anpassung der Marginalien gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^25]: Fassung gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
