@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.111"
 title: "Vollzugsverordnung zum Kantonalen Waldgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84754/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/185747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17184"
 format: "pdf-layout"
 ---
@@ -62,7 +62,7 @@ Der Staatswald ist in einer unternehmerischen Einheit zusammengefasst und wird n
 - d) die Grundlagenbeschaffung gemäss § 15 KWaG;
 - e) die Information gemäss Art. 34 WaG i. V. m. § 15 KWaG;
 - f) die Ausbildung der Waldarbeiter gemäss § 19 Abs. 2 Ziffer 6 KWaG und die Beratung der Waldeigentümer (Art. 30 WaG i. V. m. § 21 KWaG);
-- g) die Bewilligung von Veranstaltungen im Wald (Art. 14 Abs. 2 lit. b WaG);
+- g) die Bewilligung von Veranstaltungen im Wald (Art. 14 Abs. 2 Bst. b WaG);
 - h) Stellungnahmen im Bewilligungsverfahren für nichtforstliche Kleinbauten und -anlagen im Wald (Art. 14 Abs. 2 WaV);
 - i) die Ausarbeitung von Gefahrenkatastern und Gefahrenkarten zum Schutz vor Naturereignissen (Art. 19 WaG);
 - j) die Aufsicht über die Pflege und Nutzung der Wälder;
@@ -85,7 +85,7 @@ Soweit keine öffentlichen Interessen entgegenstehen, sind Zutrittsbeschränkung
 
 ###### § 7 Bewilligungspflicht für Veranstaltungen
 
-Bewilligungspflichtige Veranstaltungen im Sinne von Art. 14 Abs. 2 lit. b WaG sind:
+Bewilligungspflichtige Veranstaltungen im Sinne von Art. 14 Abs. 2 Bst. b WaG sind:
 
 - a) Veranstaltungen mit mehr als 300 Teilnehmenden;
 - b) Veranstaltungen zwischen 24.00 bis 06.00 Uhr mit mehr als 100 Beteiligten;
@@ -102,7 +102,7 @@ Bewilligungspflichtige Veranstaltungen im Sinne von Art. 14 Abs. 2 lit. b WaG si
 - b) zu land- und alpwirtschaftlichen Zwecken;
 - c) zum Unterhalt von Gewässern und öffentlichen Werken sowie zur Pflege von Naturschutzgebieten;
 - d) von gehbehinderten Personen (mit Behindertenausweis);
-- e) zur Bergung von erlegtem Wild sowie zur Ausübung der Jagd im Rahmen der jährlichen Jagdvorschriften (Zufahrt zu definierten Jagdausgangspunkten);
+- e) zur Nachsuche durch Nachsucheführer des Nachsuchepikettdienstes, zur Bergung von erlegtem Wild sowie zur Ausübung der Jagd im Rahmen der jährlichen Jagdvorschriften (Zufahrt zu definierten Jagdausgangspunkten);
 - f) von Besuchern der Anwohner, die dauernd oder vorübergehend im Erschliessungsgebiet wohnen;
 - g) von Personen, die auf Grundstücken im Erschliessungsgebiet Arbeiten zu verrichten haben sowie zur Beförderung solcher Personen durch Dritte;
 - h) für kollektive Personentransporte zum Besuch von traditionellen, kulturellen oder religiösen Anlässen;
@@ -202,7 +202,8 @@ Der Regierungsrat ist zuständig für die Zusicherung von Beiträgen und Investi
 Die folgenden Erlasse werden aufgehoben:
 
 - a) die Vollzugsverordnung zur Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^14]
-- b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen Waldbesitzer vom 18. Juni 1947.[^15]
+
+### b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen Waldbesitzer vom 18. Juni 1947.[^15]
 
 ###### § 20 Publikation und Inkrafttreten
 
@@ -210,7 +211,7 @@ Die folgenden Erlasse werden aufgehoben:
 
 <sup>2</sup> Sie tritt auf den 1. Januar 2002 in Kraft.[^16]
 
-[^1]: GS 20-181 mit Änderungen vom 14. Dezember 2004 (GS 20-605), vom 17. Juni 2008 (GS 22-20 und 22-22n). 18. Juni 2008 (VVzPBG, GS 22-19c), vom 23. April 2013 (GS 23-72) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 20-181 mit Änderungen vom 14. Dezember 2004 (GS 20-605), vom 17. Juni 2008 (GS 22-20 und 22-22n), 18. Juni 2008 (VVzPBG, GS 22-19c), vom 23. April 2013 (GS 23-72), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 13. März 2018 (JWV, GS 25-21c).
 [^2]: SRSZ 313.110.
 [^3]: Fassung vom 17. Dezember 2013.
 [^4]: SRSZ 313.110.
@@ -220,9 +221,9 @@ Die folgenden Erlasse werden aufgehoben:
 [^8]: SR 921.
 [^9]: SR 921.01.
 [^10]: SRSZ 400.100.
-[^11]: Abs. 1, 2 Bst. a-e in der Fassung vom 17. Juni 2008; Abs. 2 Bst. f-i neu eingefügt am, Abs. 3 in der Fassung vom und Abs. 4 aufgehoben am 23. April 2013.
+[^11]: Abs. 1, 2 Bst. a-e in der Fassung vom 17. Juni 2008; Abs. 2 Bst. f-i neu eingefügt am, Abs. 3 in der Fassung vom und Abs. 4 aufgehoben am 23. April 2013; Abs. 2 Bst. e in der Fassung vom 13. März 2018.
 [^12]: Abs. 2 in der Fassung vom 17. Juni 2008.
 [^13]: Fassung vom 17. Juni 2008.
 [^14]: GS 18-433.
 [^15]: GS 12-647.
-[^16]: Abl 2002 7; Änderungen vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 2158), vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1324 und 1339), vom 23. April 2013 am 1. Mai 2013 (Abl 2013 1027) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^16]: Abl 2002 7; Änderungen vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 2158), vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1324 und 1339), vom 23. April 2013 am 1. Mai 2013 (Abl 2013 1027), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 13. März 2018 am 1. Mai 2018 (Abl 2018 705) in Kraft getreten.
