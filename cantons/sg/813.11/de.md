@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.11"
 title: "Vollzugsverordnung zum Finanzausgleichsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/71719/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/185362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14189"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Vollzugsverordnung
 zum Finanzausgleichsgesetz
-vom 30. Oktober 2007 (Stand 1. Januar 2017)
+vom 30. Oktober 2007 (Stand 1. Mai 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -54,18 +54,6 @@ Stelle des Kantons die erforderlichen Auskünfte und stellen ihr auf Verlangen d
 erforderlichen Unterlagen zur Verfügung.
 1
 
-1
-2
-3
-
-sGS 813.1.
-nGS 43–39. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3640 ff.; in Vollzug
-ab 1. Januar 2008.
-sGS 813.1.
-
-nGS 43–39
-
-813.11
 Art. 4*
 
 Ausrichtung von Beiträgen
@@ -74,6 +62,18 @@ Beiträge aus dem Ressourcenausgleich und dem allgemeinen Sonderlastenausgleich 
 Teilzahlungen ausgerichtet.*
 1
 
+1
+2
+3
+
+sGS 813.1.
+nGS 43–39. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3640 ff.; in
+Vollzug ab 1. Januar 2008.
+sGS 813.1.
+
+nGS 43–39
+
+813.11
 Beiträge aus dem partiellen Steuerfussausgleich sowie dem Übergangsausgleich
 werden den Gemeinden während des Ausgleichsjahres in höchstens drei Teilzahlungen ausgerichtet.*
 2
@@ -85,8 +85,9 @@ Art. 5*
 
 Bemessungsjahr und -zeitpunkt
 
-Bemessungsjahre für die Berechnung des Zweijahresmittels nach Art. 7 Abs. 2 des
-Finanzausgleichsgesetzes vom 23. September 20074 sind das vorletzte und das vorvorletzte Jahr vor dem Ausgleichsjahr.
+Bemessungsjahre für die Berechnung des Zweijahresmittels nach Art. 7 Abs. 2
+des Finanzausgleichsgesetzes vom 23. September 20074 sind das vorletzte und das
+vorvorletzte Jahr vor dem Ausgleichsjahr.
 1
 
 Für die Berechnung der technischen Steuerkraft nach Art. 7 Abs. 1 Bst. a und b
@@ -113,6 +114,9 @@ Der standardisierte Ertrag der Grundsteuer entspricht:
 a)* für Grundstücke von natürlichen und juristischen Personen dem Steuerertrag
 nach Abzug der endgültigen Steuerverluste und -erlasse, dividiert durch den
 Steuersatz der Gemeinde und multipliziert mit dem gewogenen durchschnittlichen Steuersatz aller Gemeinden;
+b)* für Grundstücke juristischer Personen, die von der Steuerpflicht befreit sind
+und deren Grundstücke unmittelbar öffentlichen oder gemeinnützigen
+Zwecken dienen, dem Steuerertrag nach Abzug der endgültigen Steuerverluste und -erlasse.
 2
 
 4
@@ -126,10 +130,6 @@ sGS 813.1.
 sGS 813.1.
 
 813.11
-b)* für Grundstücke juristischer Personen, die von der Steuerpflicht befreit sind
-und deren Grundstücke unmittelbar öffentlichen oder gemeinnützigen
-Zwecken dienen, dem Steuerertrag nach Abzug der endgültigen Steuerverluste
-und -erlasse.
 Der standardisierte Ertrag der Handänderungssteuer entspricht dem Steuerertrag
 nach Abzug der endgültigen Steuerverluste und -erlasse.*
 3
@@ -264,7 +264,7 @@ Art. 17e Abs. 1 Bst. a Ziff. 1 des Finanzausgleichsgesetzes vom 23. September
 d)* den ihr entstandenen Nettoaufwand für die arbeitsmarktlichen Projekte nach
 Art. 17e Abs. 1 Bst. a Ziff. 4 des Finanzausgleichsgesetzes vom 23. September
 200710;
-e)* den ihr entstandenen Nettoaufwand für Mutterschaftsbeiträge nach Art. 17e
+e)* den ihr entstandenen Nettoaufwand für Elternschaftsbeiträge nach Art. 17e
 Abs. 1 Bst. a Ziff. 2 des Finanzausgleichsgesetzes vom 23. September 200711;
 f)* den ihr entstandenen Nettoaufwand für Vorschüsse für Unterhaltsbeiträge
 nach Art. 17e Abs. 1 Bst. a Ziff. 3 des Finanzausgleichsgesetzes vom 23. September 200712.
@@ -284,6 +284,10 @@ Massgebliche Einwohnerzahl ist die Zahl gemäss Statistik der Bevölkerung und
 der Haushalte (Statpop) des Bundesamtes für Statistik am Ende des Bemessungsjahres.
 2
 
+Massgebliche Zahl der Schülerinnen und Schüler in der Volksschule ist die Zahl
+am Ende des Bemessungsjahres.*
+3
+
 7
 8
 9
@@ -301,10 +305,6 @@ sGS 813.1.
 5
 
 813.11
-Massgebliche Zahl der Schülerinnen und Schüler in der Volksschule ist die Zahl
-am Ende des Bemessungsjahres.*
-3
-
 Massgebliche Zahl der Schülerinnen und Schüler in der Sonderschule ist die Zahl
 am Ende des Bemessungsjahres.*
 4
@@ -544,7 +544,8 @@ Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind zulässig, sowei
 sie die Zinsvergünstigungen nicht übersteigen, die der Bund nach dem Bundesgesetz über die Investitionshilfe für Berggebiete vom 21. März 199713 gewährt hat.
 1
 
-Der Bestand der Reserve ist auf die fünffache Jahreszinsvergünstigung des Bundes begrenzt.
+Der Bestand der Reserve ist auf die fünffache Jahreszinsvergünstigung des
+Bundes begrenzt.
 2
 
 Die Reserve ist für Aufwendungen der politischen Gemeinde und der Schulgemeinden ausserhalb des Übergangsausgleichs zu verwenden. Sie wird durch die
@@ -562,9 +563,8 @@ Er entspricht dem Saldo aus Kosten und Erlösen einer Dienststelle oder einer
 Produktegruppe. Er ist mit einem Leistungsauftrag verknüpft.
 2
 
-3
-
 Das zuständige Departement regelt das Verfahren bei Globalkreditabweichungen.
+3
 
 13
 
@@ -603,7 +603,8 @@ j) Nachweis der zumutbaren Anstrengungen
 
 Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht, hat
 auf Verlangen der zuständigen Stelle des Kantons in einem Bericht darzulegen,
-welche zumutbaren eigenen Anstrengungen sie unternimmt, um die künftige Steuerbelastung zu senken.
+welche zumutbaren eigenen Anstrengungen sie unternimmt, um die künftige
+Steuerbelastung zu senken.
 1
 
 Art. 45*
@@ -622,8 +623,8 @@ Art. 48
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 198516 wird
-aufgehoben.
+Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 198516
+wird aufgehoben.
 1
 
 Art. 49
@@ -649,7 +650,7 @@ Art. 50*
 Übergangsbestimmung des V. Nachtrags vom 7. Februar 2017
 
 Solange den Gemeinden nach Art. 64a des Finanzausgleichsgesetzes vom 23. September 200717 der partielle Steuerfussausgleich zur Verfügung steht, richtet sich
-der Vollzug nach Art. 22 bis 24 sowie 26 bis 30 der Vollzugsverordnung zum Finanzausgleichsgesetz vom 30. Oktober 200718 in der Fassung vor Vollzugsbeginn
+der Vollzug nach Art. 22 bis 24 sowie 26 bis 30 der Vollzugsverordnung zum Finanzausgleichsgesetz vom 30. Oktober 2007 18 in der Fassung vor Vollzugsbeginn
 dieses Nachtrags.
 1
 
@@ -699,6 +700,7 @@ Art. 11b, Abs. 1, b)
 Art. 11b, Abs. 1, c)
 Art. 11b, Abs. 1, d)
 Art. 11b, Abs. 1, e)
+Art. 11b, Abs. 1, e)
 Art. 11b, Abs. 1, f)
 Art. 12
 Art. 12, Abs. 3
@@ -736,6 +738,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -816,6 +819,7 @@ Vollzugsbeginn
 2017-021
 2017-021
 2017-021
+2018-034
 2017-021
 48–76
 2014-044
@@ -840,6 +844,7 @@ Vollzugsbeginn
 07.02.2017
 07.02.2017
 07.02.2017
+03.04.2018
 07.02.2017
 11.02.2013
 11.02.2014
@@ -864,6 +869,7 @@ Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
+01.05.2018
 01.01.2017
 01.01.2013
 01.01.2014
@@ -1289,13 +1295,10 @@ nGS-Fundstelle
 2017-021
 
 813.11
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 07.02.2017
 01.01.2017
-
-Bestimmung
 Art. 8
-
 07.02.2017
 07.02.2017
 07.02.2017
@@ -1369,6 +1372,7 @@ Art. 15
 07.02.2017
 07.02.2017
 07.02.2017
+03.04.2018
 
 01.01.2017
 01.01.2017
@@ -1386,6 +1390,7 @@ Art. 15
 01.01.2017
 01.01.2017
 01.01.2017
+01.05.2018
 
 Art. 21
 Art. 22
@@ -1403,6 +1408,7 @@ Art. 33
 Art. 34
 Art. 42, Abs. 1
 Art. 50
+Art. 11b, Abs. 1, e)
 
 Änderungstyp
 Artikeltitel geändert
@@ -1440,6 +1446,7 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
 
 nGS-Fundstelle
 2017-021
@@ -1477,5 +1484,6 @@ nGS-Fundstelle
 2017-021
 2017-021
 2017-021
+2018-034
 
 15
