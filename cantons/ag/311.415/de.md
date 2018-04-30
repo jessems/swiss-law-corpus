@@ -1,0 +1,91 @@
+---
+jurisdiction: "AG"
+number: "311.415"
+title: "Verordnung über die Ausnahmen der Zulassungseinschränkung zur ärztlichen Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
+lang: "de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/6656/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1820"
+format: "pdf"
+---
+
+311.415
+
+Verordnung
+über die Ausnahmen der Zulassungseinschränkung zur
+ärztlichen Tätigkeit zulasten der obligatorischen
+Krankenpflegeversicherung (Zulassungsverordnung, ZV)
+Vom 21. März 2018 (Stand 1. Mai 2018)
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf Art. 55a Abs. 4 des Bundesgesetzes über die Krankenversicherung
+(KVG) vom 18. März 1994 1) und Art. 4, 5 und 6 Abs. 2 der Verordnung über die
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der
+obligatorischen Krankenpflegeversicherung (VEZL) vom 3. Juli 2013 2),
+beschliesst:
+§ 1
+Ausnahmen im Einzelfall
+1
+In begründeten Einzelfällen kann das Departement Gesundheit und Soziales (DGS)
+zur Gewährleistung der medizinischen Grundversorgung Fachärztinnen und Fachärzten Allgemeine Innere Medizin, Kinder- und Jugendmedizin sowie Praktischen
+Ärztinnen und Ärzten eine Ausnahmezulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung erteilen. Die Erteilung der gesundheitspolizeilichen Bewilligung bleibt vorbehalten.
+
+1)
+2)
+
+SR 832.10
+SR 832.103
+
+* Änderungstabellen am Schluss des Erlasses
+AGS 2018/3-5
+
+1
+
+311.415
+2
+
+Folgende Voraussetzungen müssen dazu kumulativ erfüllt sein:
+a)
+Das Vorliegen eines ausgewiesenen lokalen oder regionalen Bedarfs nach
+einer Leistungserbringerin oder einem Leistungserbringer der ärztlichen
+Grundversorgung,
+b)
+Gesuchstellende, die nicht deutscher Muttersprache sind, müssen den Nachweis über Kenntnisse der deutschen Sprache Sprachniveau mindestens C1
+gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen
+(GER) erbringen. Dieser Nachweis ist in der Regel in Form eines offiziellen
+Sprachdiploms zu erbringen,
+c)
+Gesuchstellende dürfen im Zeitpunkt der Tätigkeitsaufnahme nicht älter als
+60 Jahre alt sein.
+3
+Die Zulassung ist auf die Gemeinde der Erteilung beschränkt.
+4
+Zuständig für den Vollzug ist die Abteilung Gesundheit des DGS.
+5
+Die Abteilung Gesundheit des DGS holt vom Aargauischen Ärzteverband eine
+Stellungnahme zur Versorgungslage gemäss Abs. 2 lit. a ein.
+§ 2
+Meldung an die Versicherer
+1
+Die Abteilung Gesundheit des DGS meldet dem Zahlstellenregister der Krankenversicherer alle gemäss § 1 bewilligten und abgelehnten Zulassungen.
+§ 3
+Verfall der Zulassungen
+1
+Die Zulassung verfällt, wenn ihre Inhaberin oder ihr Inhaber nicht innert 12 Monaten nach der Erteilung von ihr Gebrauch macht.
+2
+Diese Frist ist nicht erstreckbar.
+§ 4
+Inkrafttreten
+Diese Verordnung tritt am 1. Mai 2018 in Kraft und gilt längstens bis zum 30. Juni
+2019.
+1
+
+Aarau, 21. März 2018
+
+Regierungsrat Aargau
+Landammann
+HÜRZELER
+Staatsschreiberin
+TRIVIGNO
+
+2
