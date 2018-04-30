@@ -4,8 +4,8 @@ sr: "817.022.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/159"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les nouvelles sortes de denrées alimentaires"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/159/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-159-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/159/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-159-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les nouvelles sortes de denrées alimentaires
 
 817.022.2
 
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 16, let. a, 17, al. 3 et 5, et 95, al. 3, de l’ordonnance du 16 décembre 2016
@@ -337,7 +337,7 @@ RS 817.022.16
 Nouvelles sortes de denrées alimentaires. O du DFI
 
 817.022.2
-Annexe 2
+Annexe 26
 (art. 6, al. 1, let. b)
 
 Nouvelles sortes de denrées alimentaires traditionnelles pouvant
@@ -349,10 +349,62 @@ Denrée alimentaire
 
 Prescriptions applicables
 
+Graines de chia
+(Salvia hispanica)
+
+Usage prévu
+Conformément à la spécification ci-après, les graines de chia
+peuvent être utilisées entières, broyées ou moulues comme
+ingrédient dans toutes les denrées alimentaires. Si elles sont
+préemballées, elles peuvent également être remises au consommateur en tant que telles.
+Étiquetage
+Les graines de chia sont dénommées «graines de chia (Salvia
+hispanica)» sur l’étiquette des denrées alimentaires qui en
+contiennent. Par ailleurs, les graines de chia remises au consommateur en tant que telles doivent être munies d’une étiquette indiquant qu’il ne faut pas dépasser une consommation
+journalière de 15 g.
+Teneur maximale
+La portion journalière d’une denrée alimentaire ne doit pas
+contenir plus de 15 g de graines de chia comme ingrédient.
+De plus, il ne faut pas dépasser les teneurs maximales ci-après
+en graines de chia comme ingrédient dans les denrées alimentaires:
+– denrées alimentaires à l’exception des boissons: 10 %
+– boissons: 3 %
+Spécification pour les graines de chia
+La chia (Salvia hispanica) est une plante herbacée annuelle
+d’été appartenant à la famille des labiacées.
+Après leur récolte, les graines sont nettoyées mécaniquement.
+Les fleurs, feuilles et autres parties de la plante sont enlevées.
+La composition des graines de chia est la suivante:
+Matières sèches
+91 à 96 %
+Protéines
+20 à 22 %
+Matières grasses
+30 à 35 %
+Glucides
+25 à 41 %
+Fibres (cellulose brute*)
+18 à 30 %
+Cendres
+4à 6%
+* La cellulose brute correspond à la partie de la cellulose qui
+
+6
+
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1547).
+
 5
 
 817.022.2
 
-6
+Denrée alimentaire
 
 Denrées alimentaires et objets usuels
+
+Prescriptions applicables
+
+est principalement constituée de cellulose, de pentosanes et
+de lignine non digestibles.
+
+6

@@ -4,8 +4,8 @@ sr: "817.022.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/159"
 title: "Verordnung des EDI vom 16. Dezember 2016 über neuartige Lebensmittel"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/159/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-159-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/159/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-159-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.2
 
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 16 Buchstabe a, 17 Absätze 3 und 5 sowie 95 Absatz 3 der
@@ -180,19 +180,16 @@ publiziert.
 3 Das BLV informiert die kantonalen Vollzugsorgane unverzüglich über den Erlass
 
 einer Allgemeinverfügung und über den Eintritt von deren Rechtskraft.
-
-2
-
-Neuartige Lebensmittel. V des EDI
-
 Art. 6
-
-817.022.2
 
 Neuartige und neuartige traditionelle Lebensmittel,
 die ohne Bewilligung verkehrsfähig sind
 
 1 Ohne Bewilligung verkehrsfähig sind:
+
+2
+
+Neuartige Lebensmittel. V des EDI
 
 a.
 
@@ -201,6 +198,8 @@ neuartige Lebensmittel nach Anhang 1;
 b.
 
 neuartige traditionelle Lebensmittel nach Anhang 2.
+
+817.022.2
 
 2 Das BLV:
 
@@ -333,7 +332,7 @@ SR 817.022.16
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 2
+Anhang 26
 (Art. 6 Abs. 1 Bst. b)
 
 Ohne Bewilligung in der Schweiz verkehrsfähige
@@ -342,6 +341,75 @@ Die in der Liste aufgeführten neuartigen traditionellen Lebensmittel bedürfen 
 Bewilligung für das Inverkehrbringen in der Schweiz, sofern sie die Voraussetzungen erfüllen, die in der zweiten Spalte aufgeführt sind.
 Lebensmittel
 
+Einzuhaltende Vorschriften
+
+Chiasamen (Salvia hispanica) Verwendungszweck
+Chiasamen gemäss der untenstehenden Spezifikation dürfen
+ganz, gestampft oder gemahlen als Zutat in allen Lebensmitteln
+verwendet werden. Zudem dürfen Chiasamen auch vorverpackt
+als solche an die Konsumentinnen und Konsumenten abgegeben werden.
+Kennzeichnung
+Chiasamen sind in der Kennzeichnung des Lebensmittels, das
+sie enthält, als «Chiasamen (Salvia hispanica)» zu bezeichnen.
+Zusätzlich ist auf Chiasamen, die als solche an die Konsumentinnen und Konsumenten abgegeben werden, eine Kennzeichnung erforderlich, welche die Angabe enthält, dass eine tägliche Aufnahme von 15 g Chiasamen nicht überschritten
+werden darf.
+Höchstgehalt
+Die Tagesportion eines Lebensmittels darf nicht mehr als 15 g
+Chiasamen als Zutat enthalten. Zusätzlich dürfen folgende
+Höchstgehalte an Chiasamen als Zutat in Lebensmitteln nicht
+überschritten werden:
+– Lebensmittel ausser Getränke: 10 %
+– Getränke: 3 %
+Spezifikation für Chiasamen
+Chia (Salvia hispanica) ist eine einjährige krautige Sommerpflanze aus der Familie der Labiatae.
+Die Samen werden nach der Ernte mechanisch gereinigt.
+Blüten, Blätter und andere Pflanzenteile werden entfernt.
+Chiasamen weisen folgende Zusammensetzung auf:
+Trockensubstanz
+91–96 %
+Eiweiss
+
 6
 
+6
+
+20–22 %
+
+Fett
+
+30–35 %
+
+Kohlenhydrate
+
+25–41 %
+
+Ballaststoffe (Rohfasern*)
+
+18–30 %
+
+Fassung gemäss Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1547).
+
+817.022.2
+
+Neuartige Lebensmittel. V des EDI
+
+Lebensmittel
+
 Einzuhaltende Vorschriften
+
+Asche
+
+4– 6 %
+
+* Als Rohfaser wird der Anteil der Ballaststoffe bezeichnet,
+der vor allem aus unverdaulicher Zellulose, Pentosanen und
+Lignin besteht.
+
+7
+
+817.022.2
+
+8
+
+Lebensmittel und Gebrauchsgegenstände
