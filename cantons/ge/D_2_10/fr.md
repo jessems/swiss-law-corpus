@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 2 10"
 title: "Loi sur la caisse publique de prêts sur gages"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178358/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/178359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31697"
 format: "pdf"
 ---
@@ -69,14 +69,9 @@ d'administration.
 
 Chapitre III Administration
 Art. 10 Conseil d'administration
-1 La gestion de la caisse est confiée à un conseil d'administration composé de 7 à 11 membres, désignés comme suit :
+La gestion de la caisse est confiée à un conseil d'administration composé de 7 à 11 membres, désignés comme suit :
 a) 1 membre par parti représenté au Grand Conseil et élu par lui;
 b) 2 membres nommés par le Conseil d’Etat.
-2 Les administrateurs sont élus pour quatre ans et immédiatement rééligibles.
-3 En cas de vacances en cours d’exercice, les nouveaux administrateurs ne sont désignés que pour la durée du mandat restant à accomplir par leur prédécesseur.
-4 Ils peuvent être rétribués; les modalités de la rétribution sont fixées par le conseil d'administration.
-5 Les décisions du conseil d'administration ne sont valables que si la majorité des membres est présente. En cas d’égalité de vote, la voix du président est prépondérante.
-6 Le fait de ne pas assister aux séances du conseil d'administration pendant une année entraîne la démission d’office.
 Art. 11 Conseil d'administration : compétences
 1 Le conseil d’administration a les pouvoirs les plus étendus pour gérer les affaires de la caisse.
 2 Il est en particulier appelé à :
@@ -88,36 +83,24 @@ b) accepter les ducroires en garantie supplémentaire et les fixer;
 c) accepter ou répudier les dons et legs faits à la caisse;
 d) fixer les divers taux d’intérêt des prêts, sous réserve de l’approbation du Conseil d’Etat;
 e) nommer et révoquer le personnel, fixer son traitement;
-f) rédiger les règlements intérieurs.
-Art. 12 Bureau
-1 A chaque début de législature, le conseil d'administration désigne son bureau.
-2 Le règlement interne précise les charges des membres du conseil d’administration.
-Art. 13 Administrateurs : responsabilité et incompatibilité
-
-1 Les administrateurs sont personnellement responsables envers l’Etat de Genève et la caisse des dommages qu’ils leur causent en violant ou négligeant les devoirs que leur imposent
-leurs fonctions respectives.
-2 Ils peuvent, pour de justes motifs, être révoqués par le Conseil d’Etat.
-3 Après leur entrée en fonction, aucun des administrateurs ne peut être débiteur de la caisse.
-4 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement ni indirectement fournisseurs de la caisse. Ils ne peuvent acquérir un
-objet mis en vente.
+f) adopter un ou plusieurs règlements internes en application de l’article 18. (5)
+Art. 12(5)
+Art. 13(5) Administrateurs : incompatibilité
+Après son entrée en fonction, aucun des administrateurs ne peut être débiteur de la caisse. Ils ne peuvent acquérir un objet mis en vente.
 Art. 14 Signatures
 1 La caisse est représentée et engagée vis-à-vis des tiers par deux administrateurs signant collectivement.
 2 Le conseil d'administration peut déléguer le pouvoir d’engager la caisse, dans les limites prévues au règlement interne, à un ou plusieurs employés en leur conférant la signature
 individuelle ou collective.
-Art. 15 Comptes
-1 L’année commerciale débute le 1 er janvier et se termine le 31 décembre.
-2 Au cours du premier trimestre de chaque année, le conseil d’administration présente au Conseil d’Etat les comptes de l’exercice écoulé et les publie après leur approbation.
-3 De son côté, le Conseil d’Etat doit, chaque fois qu’il le juge nécessaire, exercer un contrôle et demander un exposé de la situation de la caisse.
-4 En règle générale, les bénéfices de l'exercice écoulé sont versés au fonds de réserve. Ce dernier sert à couvrir les déficits éventuels.
-5 En cas d'insuffisance, le conseil d'administration demande au Conseil d'Etat de prendre les mesures nécessaires.
+Art. 15(5)
+
 Art. 16 Administrateur-délégué
 1 Le contrôle général de l’administration est exercé par un administrateur-délégué nommé par le conseil d’administration.
 2 Un cautionnement peut être exigé de l’administrateur-délégué. Le conseil d'administration en fixe, le cas échéant, les modalités.
 Art. 17 Vérifications
 Le conseil d'administration doit faire procéder périodiquement à la vérification des écritures et des opérations de la caisse.
-Art. 18 Règlement
-Un règlement interne, établi par le conseil d'administration et approuvé par le Conseil d’Etat, fixe toutes les dispositions relatives à l’administration de la caisse et aux conditions
-particulières de ses opérations.
+Art. 18(5) Règlement
+Un ou plusieurs règlements internes, adoptés par le conseil d’administration et approuvés par le Conseil d’Etat, fixent toutes les dispositions relatives au fonctionnement de la caisse et
+aux conditions particulières de ses opérations.
 Art. 19 Dissolution et liquidation
 Si le Grand Conseil, après décision de dissolution, décrète la liquidation de la caisse, le solde créditeur éventuel est mis à la disposition du Conseil d’Etat pour être réparti entre les
 établissements cantonaux de bienfaisance.
@@ -152,14 +135,18 @@ Entrée en vigueur
 28.11.2010
 11.10.2012
 04.10.2013
+22.09.2017
 
 27.01.2007
 01.01.2011
 01.01.2013
 01.01.2014
+01.05.2018
 
 Modifications :
 1. n.t. : 20
 2. n.t. : 7/1
 3. n.t. : 7/1
 4. n.t. : 2/a
+5. n.t. : 11/2f, 13, 18;
+a. : 10/2, 10/3, 10/4, 10/5, 10/6, 12, 15
