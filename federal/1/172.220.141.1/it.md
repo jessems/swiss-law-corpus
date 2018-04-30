@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/190"
 title: "Regolamento di previdenza del 15 giugno 2007 per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione (RPIC)"
 short: "RPIC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20170101-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/190/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-190-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Cassa di previdenza della Confederazione
 172.220.141.1
 
 (RPIC)
-del 15 giugno 2007 (Stato 1° gennaio 2017)
+del 15 giugno 2007 (Stato 1° maggio 2018)
 
 L’organo paritetico della Cassa di previdenza della Confederazione (OPC),
 visto l’articolo 32c capoverso 3 della legge del 24 marzo 20001
@@ -184,9 +184,9 @@ il decesso della persona assicurata o del beneficiario della rendita.
 
 3 Gli assicurati e i beneficiari di rendite aventi diritto a prestazioni di invalidità di
 
-PUBLICA devono inoltre comunicare spontaneamente per scritto e senza indugio i
-proventi computabili ai sensi dell’articolo 77 capoversi 3 e 47, le loro modifiche,
-nonché i cambiamenti del grado di invalidità e dell’entità della rendita.8
+PUBLICA devono inoltre comunicare spontaneamente per scritto e senza indugio le
+prestazioni e i proventi computabili ai sensi dell’articolo 77 capoverso 1, le loro
+modifiche, nonché i cambiamenti del grado di invalidità e dell’entità della rendita.7
 4 I diritti nei confronti di altre assicurazioni o di altri responsabili devono essere
 comunicati spontaneamente per scritto e senza indugio a PUBLICA.
 
@@ -200,13 +200,11 @@ comunicazione
 beneficiari di rendite e i loro superstiti devono compensare a PUBLICA i costi del
 maggior dispendio che risulta a PUBLICA da indicazioni omesse, inesatte o tardive.
 I dettagli sono stabiliti nel regolamento dei costi.
-7
-8
 
-Introdotto quale rettifica ai sensi dell’art. 10 cpv. 1 della L sulle pubblicazioni ufficiali
-del 18 giu. 2004 (RU 2004 4929) dopo l’approvazione da parte del CF.
-Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF
-il 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
+7
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF
+il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
 
 3
 
@@ -289,10 +287,10 @@ essere sminuita da una nuova riserva relativa allo stato di salute.
 
 salute della persona da assicurare. Se l’informazione consente di presumere un
 rischio assicurativo più elevato, PUBLICA ordina entro tre mesi dalla ricezione
-dell’informazione un esame dello stato di salute presso il servizio medico9.10
+dell’informazione un esame dello stato di salute presso il servizio medico8.9
 4 Se è effettuato un esame dello stato di salute, PUBLICA procede a una copertura
 
-provvisoria dal momento della costituzione o della modifica del rapporto di assicurazione fino a quello della ricezione del rapporto del servizio medico.11 In base al
+provvisoria dal momento della costituzione o della modifica del rapporto di assicurazione fino a quello della ricezione del rapporto del servizio medico.10 In base al
 rapporto, PUBLICA decide con effetto retroattivo per quanto riguarda la copertura
 definitiva con o senza riserva. PUBLICA informa la persona assicurata in merito alla
 riserva.
@@ -319,18 +317,18 @@ Violazione dell’obbligo di denuncia
 1 Se nel questionario di cui all’articolo 15 capoverso 3 la persona assicurata comuni-
 
 ca in maniera inesatta o sottace rischi di salute che conosceva o doveva conoscere
-9
+8
 
+9
 10
-11
 
 Nuova espr. giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279). Di detta mod. é tenuto conto in
 tutto il presente testo.
 Nuovo testo del per. giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il
 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 
 5
 
@@ -354,9 +352,9 @@ Art. 17
 Persone non ammesse nell’assicurazione
 
 Non sono ammesse nell’assicurazione di PUBLICA le persone impiegate:
-a.12 per le quali è stato costituito un contratto di lavoro a tempo determinato di
+a.11 per le quali è stato costituito un contratto di lavoro a tempo determinato di
 tre mesi al massimo; è fatto salvo l’articolo 1k OPP2;
-cbis.13 che continuano ad essere affiliate provvisoriamente all’istituto di previdenza tenuto a versare loro prestazioni d’invalidità ai sensi dell’articolo 26a
+cbis.12 che continuano ad essere affiliate provvisoriamente all’istituto di previdenza tenuto a versare loro prestazioni d’invalidità ai sensi dell’articolo 26a
 LPP;
 b.
 
@@ -389,11 +387,11 @@ a.
 con la cessazione del rapporto di lavoro, sempreché a quel momento non sia
 maturato un diritto a prestazioni di vecchiaia o di invalidità;
 
-b. 14 al compimento del 65° anno di età, fatto salvo l’articolo 18b;
+b. 13 al compimento del 65° anno di età, fatto salvo l’articolo 18b;
 
+11
 12
 13
-14
 
 6
 
@@ -401,22 +399,22 @@ Nuovo testo giusta la Dec. dell’OPC del 2 e del 15 set. 2009, nonché del 20 o
 approvata dal CF l’11 nov. 2009, in vigore dal 1° gen. 2010 (FF 2009 7381).
 Introdotta dal n. I dalla Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013,
 in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R di previdenza
 
 172.220.141.1
 
-c.15 …
+c.14 …
 2 Per quanto concerne i rischi di decesso e di invalidità l’interessato rimane assicu-
 
 rato presso PUBLICA per la durata di un mese dalla cessazione del rapporto di
 lavoro. Le prestazioni corrispondono a quelle che erano assicurate al momento della
 cessazione del rapporto di lavoro. Se entro questo periodo viene costituito un nuovo
 rapporto di previdenza, la competenza spetta al nuovo istituto di previdenza.
-Art. 18a16
+Art. 18a15
 
 Mantenimento della protezione previdenziale in caso di congedo non
 pagato
@@ -424,14 +422,14 @@ pagato
 Su richiesta della persona assicurata, durante un congedo non pagato o un congedo
 parzialmente pagato, la copertura assicurativa esistente è mantenuta interamente o
 parzialmente conformemente alle disposizioni del diritto del lavoro.
-Art. 18b17
+Art. 18b16
 
 Mantenimento della previdenza per la vecchiaia dopo il compimento
 del 65° anno di età
 
 Se dopo il compimento del 65° anno di età il rapporto di lavoro prosegue, su richiesta della persona assicurata la previdenza per la vecchiaia è mantenuta fino alla fine
 del rapporto di lavoro, ma al massimo fino al compimento del 70° anno di età.
-Art. 18c18
+Art. 18c17
 
 Mantenimento della previdenza in caso di riduzione dello stipendio
 annuo determinante
@@ -453,10 +451,10 @@ Stipendio annuo determinante
 1 Il datore di lavoro stabilisce lo stipendio annuo determinante per l’assicurazione e
 
 lo comunica a PUBLICA.
+14
 15
 16
 17
-18
 
 Abrogata dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, con
 effetto dal 1° gen. 2011 (FF 2010 8025).
@@ -479,7 +477,7 @@ datore di lavoro secondo principi uniformi per ogni categoria di assicurati e
 nell’osservanza delle disposizioni della LPP e delle sue disposizioni di esecuzione.
 3 Lo stipendio annuo determinante non può superare il reddito soggetto ai contributi
 
-AVS della persona assicurata. Sono fatti salvi gli articoli 18a e 18c.19
+AVS della persona assicurata. Sono fatti salvi gli articoli 18a e 18c.18
 4 Il datore di lavoro può stabilire anticipatamente lo stipendio annuo determinante
 
 sulla base degli ultimi stipendi annui conosciuti. In questo caso devono essere prese
@@ -506,21 +504,21 @@ dell’importo di coordinamento.
 
 determinante, ma al massimo all’importo limite inferiore di cui all’articolo 8 capoverso 1 LPP.
 3 Nel caso delle persone assicurate parzialmente invalide per il calcolo del guadagno
-assicurato si applica per analogia l’articolo 21.20
+assicurato si applica per analogia l’articolo 21.19
 4 Il guadagno assicurato valido immediatamente prima della riduzione funge da base
 
-per il calcolo del guadagno assicurato massimo mantenuto.21
-Art. 2122
+per il calcolo del guadagno assicurato massimo mantenuto.20
+Art. 2121
 
 Occupazione a tempo parziale
 
 Nel caso delle persone assicurate occupate a tempo parziale lo stipendio annuo
 determinante corrisponde allo stipendio che sarebbe realizzato in caso di occupazione al 100 per cento. Il guadagno assicurato corrisponde allo stipendio annuo
 
+18
 19
 20
 21
-22
 
 8
 
@@ -572,7 +570,7 @@ piano standard, per gli impiegati fino alla classe di stipendio 23 compresa:
 
 b.
 
-23
+22
 
 Graduazione delle età
 (classe di contributo)
@@ -609,7 +607,7 @@ vecchiaia
 23,70
 31,25
 
-piano per i quadri, per gli impiegati a partire dalla classe di stipendio 24:23
+piano per i quadri, per gli impiegati a partire dalla classe di stipendio 24:22
 Graduazione delle età
 (classe di contributo)
 
@@ -673,7 +671,7 @@ vecchiaia
 26,60
 34,10
 
-c.24 ...
+c.23 ...
 3 L’età per determinare i contributi di risparmio e quindi gli accrediti di vecchiaia
 
 corrisponde alla differenza tra l’anno civile corrente e l’anno di nascita della persona
@@ -681,7 +679,7 @@ assicurata.
 4 Il cambiamento della classe di contributo ai sensi del capoverso 1 è effettuato il
 
 1° gennaio dell’anno in cui viene raggiunta la classe di età corrispondente.
-5 …25
+5 …24
 
 Art. 25
 
@@ -692,25 +690,25 @@ Contributo volontario di risparmio
 complemento ai contributi di risparmio di cui all’articolo 24.
 2 Nel caso di un’assicurazione nel piano standard o nel piano per i quadri è possibile
 
-optare tra un contributo volontario di risparmio del 2 o del 4 per cento.26
-3 ...27
+optare tra un contributo volontario di risparmio del 2 o del 4 per cento.25
+3 ...26
 4 Il guadagno assicurato della persona assicurata costituisce la base per determinare
-il contributo volontario di risparmio.28
+il contributo volontario di risparmio.27
 5 Il datore di lavoro comunica a PUBLICA senza indugio il versamento di un contri-
 
-buto volontario di risparmio, la modifica della sua entità o la rinuncia completa.29
+buto volontario di risparmio, la modifica della sua entità o la rinuncia completa.28
 6 La mutazione ha di volta in volta effetto dal primo giorno del mese successivo alla
 
 comunicazione. Un’ulteriore mutazione ha effetto al più presto sei mesi dopo la
-mutazione precedente.30
+mutazione precedente.29
 
+23
 24
 25
 26
 27
 28
 29
-30
 
 10
 
@@ -722,8 +720,8 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 25 nov. 2015, approvata dal
 il 3 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 1789).
 Abrogato dal n. I della Dec. dell’OPC del 25 nov. 2015, approvata dal CF il 3 giu. 2016,
 con effetto dal 1° gen. 2017 (RU 2016 1789).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
@@ -734,9 +732,9 @@ della Confederazione. R di previdenza
 
 172.220.141.1
 
-7 I contributi volontari di risparmio sono accreditati all’avere di risparmio speciale31
+7 I contributi volontari di risparmio sono accreditati all’avere di risparmio speciale30
 
-(art. 36a).32
+(art. 36a).31
 Art. 26
 
 Premio di rischio
@@ -774,7 +772,7 @@ Art. 28
 
 Obbligo di pagare i contributi e i premi in caso di entrata o uscita nel
 corso del mese, di congedo non pagato, di riduzione dello stipendio
-annuo determinante e di decesso33
+annuo determinante e di decesso32
 
 1È
 
@@ -789,22 +787,22 @@ prima del 15 del mese. Se l’uscita della persona assicurata avviene il 15 del 
 dopo, è dovuto l’intero contributo mensile.
 3 La normativa ai sensi dei capoversi 1 e 2 si applica per analogia al congedo non
 
-pagato (art. 29) e al mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante (art. 29a).34
-31
+pagato (art. 29) e al mantenimento della previdenza in caso di riduzione dello stipendio annuo determinante (art. 29a).33
+30
 
+31
 32
 33
-34
 
 Nuova espr. giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783). Di detta mod. é tenuto conto in
 tutto il presente testo.
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 
 11
 
@@ -825,8 +823,8 @@ congedo parzialmente pagato l’assicurazione rimane immutata almeno per due mes
 
 congedo anche per i soli rischi di decesso e di invalidità. In questo caso l’avere di
 vecchiaia e un avere di risparmio speciale sono rimunerati sino alla fine del congedo
-(art. 36b).35
-Art. 29a36
+(art. 36b).34
+Art. 29a35
 
 Contributi di risparmio e premio di rischio per il mantenimento della
 previdenza in caso di riduzione dello stipendio annuo determinante
@@ -847,7 +845,7 @@ Prestazioni di uscita apportate
 Le prestazioni di uscita di altri istituti di previdenza e gli averi di istituti di libero
 passaggio devono essere trasferiti in caso di ammissione a PUBLICA. Essi sono
 integralmente accreditati all’avere di vecchiaia della persona assicurata.
-Art. 3137
+Art. 3136
 Art. 32
 
 Riscatto
@@ -862,9 +860,9 @@ moltiplicato per dodici, calcolato al massimo sugli ultimi dodici mesi.
 
 dall’ammissione nell’assicurazione, l’entità del primo riscatto. Trascorso questo
 termine l’importo minimo del riscatto ammonta a 2000 franchi. Se la somma residua
+34
 35
 36
-37
 
 12
 
@@ -881,11 +879,11 @@ della Confederazione. R di previdenza
 172.220.141.1
 
 possibile di riscatto è inferiore a 2000 franchi l’intero importo deve essere pagato in
-un solo versamento.38
+un solo versamento.37
 2bis I riscatti sono accreditati all’avere di vecchiaia (art. 36) fino al rispettivo importo
 massimo. I riscatti superiori a tale importo sono invece accreditati a un avere di
 vecchiaia proveniente da contributi volontari di risparmio (art. 36a) fino al rispettivo
-importo massimo. Ogni importo eccedente viene rimborsato.39
+importo massimo. Ogni importo eccedente viene rimborsato.38
 3 I beneficiari di prestazioni di vecchiaia che non hanno ancora compiuto il 65° anno
 
 di età e assumono un’attività presso un datore di lavoro della Cassa di previdenza
@@ -900,8 +898,8 @@ zioni, i riscatti possono essere effettuati soltanto dopo il rimborso di tali pr
 anticipati. Se l’importo anticipato non può essere rimborsato fino al compimento del
 62° anno di età (art. 93 cpv. 2 lett. a), i riscatti possono essere effettuati nella misura
 in cui, unitamente ai prelievi anticipati, non superino le prestazioni massime ai sensi
-del presente regolamento.40
-Art. 32a41
+del presente regolamento.39
+Art. 32a40
 
 Aumento della rendita di vecchiaia in caso di pensionamento prima
 del compimento del 65° anno di età
@@ -921,19 +919,19 @@ mento diretto unico.
 
 pagato per finanziare l’aumento della rendita di vecchiaia è rimborsato.
 
+37
 38
 39
-40
 
-41
+40
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
 Introdotto dal n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013,
 in vigore dal 1° gen. 2013 (RU 2013 979).
 Per. introdotto dalla Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009
-(FF 2009 2287). Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF
-il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
+(FF 2009 2287). Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il
+24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
 in vigore dal 1° gen. 2011 (FF 2010 8025).
 
@@ -949,12 +947,12 @@ Comunicazione dei riscatti alle autorità fiscali
 1 Nel caso dei prelievi anticipati effettuati nel corso dei tre anni successivi al riscat-
 
 to, PUBLICA comunica alle autorità fiscali, simultaneamente ai prelievi anticipati,
-anche i riscatti operati nel corso dei tre anni precedenti.42
+anche i riscatti operati nel corso dei tre anni precedenti.41
 2 Se la persona assicurata esce da PUBLICA nel corso dei tre anni successivi al
 
 riscatto e sussiste il diritto al pagamento in contanti della prestazione di uscita ai
 sensi dell’articolo 83, PUBLICA comunica alle autorità fiscali, simultaneamente al
-pagamento in contanti, anche i riscatti operati nel corso dei tre anni precedenti.43
+pagamento in contanti, anche i riscatti operati nel corso dei tre anni precedenti.42
 
 Capitolo 5: Misure di risanamento
 Art. 34
@@ -964,7 +962,7 @@ Misure in caso di copertura insufficiente
 1 Se dalla verifica attuariale risulta una copertura insufficiente ai sensi della LPP,
 
 l’organo paritetico attua misure di risanamento nell’osservanza delle disposizioni
-legali.44
+legali.43
 2 L’organo paritetico può prelevare dai datori di lavoro, dalla persona assicurata e,
 
 entro i limiti dell’articolo 65d capoverso 3 lettera b LPP, dai beneficiari di rendite un
@@ -1001,18 +999,18 @@ alle modalità di pagamento.
 resse minimo sugli averi di vecchiaia LPP può essere ridotto al massimo dello
 0,5 per cento per la durata della copertura insufficiente, ma al massimo per cinque
 anni.
+41
 42
 43
-44
 
 14
 
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R di previdenza
@@ -1055,24 +1053,24 @@ Avere di vecchiaia
 1 Per ogni persona assicurata è costituito un avere individuale di vecchiaia.
 2 L’avere di vecchiaia è composto:
 
-a.45 dagli accrediti di vecchiaia ai sensi dell’articolo 24 e dell’allegato 6a cifra I;
+a.44 dagli accrediti di vecchiaia ai sensi dell’articolo 24 e dell’allegato 6a cifra I;
 b.
 
 dalle prestazioni di uscita apportate ai sensi dell’articolo 30;
 
-c.46
+c.45
 
 dagli importi che sono stati accreditati ai sensi dell’articolo 100 capoverso 1
 in seguito a divorzio;
 
-d.47 dai riscatti accreditati ai sensi dell’articolo 32 capoverso 2bis;
-dbis.48 dai riacquisti dopo un divorzio ai sensi dell’articolo 100 capoverso 2 terzo
+d.46 dai riscatti accreditati ai sensi dell’articolo 32 capoverso 2bis;
+dbis.47 dai riacquisti dopo un divorzio ai sensi dell’articolo 100 capoverso 2 terzo
 periodo;
 
+44
 45
 46
 47
-48
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
@@ -1089,7 +1087,7 @@ Introdotta dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
 
 Consiglio federale e Amministrazione federale
 
-e.49 dai rimborsi dei prelievi anticipati per la proprietà d’abitazioni o dai versamenti provenienti dal ricavo della realizzazione di pegni su averi di previdenza;
+e.48 dai rimborsi dei prelievi anticipati per la proprietà d’abitazioni o dai versamenti provenienti dal ricavo della realizzazione di pegni su averi di previdenza;
 f.
 
 da eventuali accrediti complementari;
@@ -1104,33 +1102,34 @@ dagli interessi ai sensi dell’allegato 1.
 
 3 Sono dedotti dall’avere di vecchiaia:
 
-a.50 i prelievi anticipati nel quadro della promozione della proprietà d’abitazioni
+a.49 i prelievi anticipati nel quadro della promozione della proprietà d’abitazioni
 o provenienti dal ricavo della realizzazione di pegni su averi di previdenza,
 nella misura in cui questi non possano essere dedotti da un avere di risparmio speciale (art. 97 cpv. 1);
-b.51 la quota di prestazione di uscita trasferita a favore del coniuge avente diritto
+b.50 la quota di prestazione di uscita trasferita a favore del coniuge avente diritto
 in seguito a divorzio, sempreché questa non possa essere dedotta da un avere
 di risparmio speciale (art. 100 cpv. 2 primo periodo);
-c.52 la quota dell’avere di vecchiaia convertita in una prestazione di vecchiaia a
+c.51 la quota dell’avere di vecchiaia convertita in una prestazione di vecchiaia a
 seguito di pensionamento parziale (art. 38).
-4–8 …53
+4–8 …52
 
-Art. 36a54
+Art. 36a53
 
 Avere di risparmio speciale
 
 1 Per ogni persona assicurata che versa contributi volontari di risparmio ai sensi
 
 dell’articolo 25 o il cui datore di lavoro versa un contributo supplementare di risparmio secondo l’allegato 6a cifra I, è costituito un avere individuale di risparmio
-speciale.55
+speciale.54
 2 L’avere di risparmio speciale è composto:
 
 a.
 
 dai contributi volontari di risparmio ai sensi dell’articolo 25;
 
-abis.56 dai contributi supplementari di risparmio del datore di lavoro secondo
+abis.55 dai contributi supplementari di risparmio del datore di lavoro secondo
 l’allegato 6a cifra I;
 
+48
 49
 50
 51
@@ -1138,12 +1137,11 @@ l’allegato 6a cifra I;
 53
 54
 55
-56
 
 16
 
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
@@ -1164,12 +1162,12 @@ della Confederazione. R di previdenza
 
 172.220.141.1
 
-ater.57 dall’accredito unico ai sensi dell’articolo 9 OPPCPers;
+ater.56 dall’accredito unico ai sensi dell’articolo 9 OPPCPers;
 b.
 
 dai riscatti accreditati ai sensi dell’articolo 32 capoverso 2bis;
 
-bbis.58 dai riacquisti dopo un divorzio, ai sensi dell’articolo 100 capoverso 2 terzo
+bbis.57 dai riacquisti dopo un divorzio, ai sensi dell’articolo 100 capoverso 2 terzo
 periodo, sempreché non siano accreditati all’avere di vecchiaia;
 c.
 
@@ -1187,15 +1185,15 @@ i prelievi anticipati nel quadro della promozione della proprietà d’abitazion
 e provenienti dal ricavo della realizzazione di pegni su averi di previdenza
 (art. 97 cpv. 1);
 
-b.59 la quota di prestazione di uscita trasferita a favore del coniuge avente diritto
+b.58 la quota di prestazione di uscita trasferita a favore del coniuge avente diritto
 in seguito a divorzio (art. 100 cpv. 2 primo periodo);
 c.
 
 la quota dell’avere di risparmio speciale convertita in una prestazione di
 vecchiaia a seguito di pensionamento parziale (art. 38 cpv. 3);
 
-d.60 la quota dell’avere di risparmio speciale riscossa come liquidazione in capitale in seguito a invalidità parziale (art. 55 cpv. 1 lett. b).
-Art. 36b61
+d.59 la quota dell’avere di risparmio speciale riscossa come liquidazione in capitale in seguito a invalidità parziale (art. 55 cpv. 1 lett. b).
+Art. 36b60
 
 Rimunerazione
 
@@ -1213,11 +1211,11 @@ evento di previdenza o di uscita, l’avere di vecchiaia rilevato alla fine dell
 precedente è rimunerato pro rata temporis con il tasso di interesse di cui all’allegato 1 numero 2.
 4 L’organo paritetico stabilisce alla fine di ogni anno i tassi di interesse per:
 
+56
 57
 58
 59
 60
-61
 
 Introdotta dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF
 il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
@@ -1267,10 +1265,10 @@ ancora compiuto il 70° anno di età, la persona assicurata può esigere al post
 rendita di vecchiaia il trasferimento della prestazione di uscita all’istituto di previdenza del nuovo datore di lavoro. Se non ha ancora compiuto il 65° anno di età ed è
 annunciato all’assicurazione contro la disoccupazione, può esigere al posto della
 rendita di vecchiaia il trasferimento della prestazione di uscita a un istituto di libero
-passaggio (art. 84).62
+passaggio (art. 84).61
 4 La persona assicurata deve chiedere per scritto a PUBLICA il trasferimento della
 
-prestazione di uscita al più tardi 30 giorni prima della fine del rapporto di lavoro63.
+prestazione di uscita al più tardi 30 giorni prima della fine del rapporto di lavoro62.
 Se la domanda è effettuata meno di 30 giorni prima della fine del rapporto di lavoro
 o dopo tale fine, i relativi costi amministrativi possono essere fatturati alla persona
 assicurata sempreché il regolamento dei costi lo preveda.
@@ -1281,23 +1279,23 @@ Pensionamento parziale
 1 Se il suo stipendio viene ridotto, in una volta sola o in più volte, dopo il compi-
 
 mento del 60° anno di età, per ogni riduzione la persona assicurata ha diritto a una
-rendita di vecchiaia corrispondente alla riduzione del guadagno assicurato.64
-2 …65
+rendita di vecchiaia corrispondente alla riduzione del guadagno assicurato.63
+2 …64
 3 In caso di pensionamento parziale, l’avere di vecchiaia (art. 36) e un avere di
 
 risparmio speciale (art. 36a) sono convertiti proporzionalmente in una prestazione
 parziale di vecchiaia secondo l’articolo 39. Le quote residue dell’avere di vecchiaia
-e di un avere di risparmio speciale continuano a essere gestite. Il guadagno assicura62
+e di un avere di risparmio speciale continuano a essere gestite. Il guadagno assicura61
+62
 63
 64
-65
 
 18
 
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 Abrogato dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
@@ -1309,12 +1307,12 @@ della Confederazione. R di previdenza
 172.220.141.1
 
 to residuo è calcolato conformemente alle disposizioni sull’occupazione a tempo
-parziale (art. 21).66
+parziale (art. 21).65
 4 L’articolo 37 capoversi 3 e 4 si applica per analogia se alla fine del rapporto di
 
 lavoro la persona assicurata ha diritto a una rendita parziale di vecchiaia e non ha
 ancora compiuto il 70° anno di età. È fatto salvo il mantenimento della previdenza di
-cui all’articolo 18c.67
+cui all’articolo 18c.66
 Art. 39
 
 Rendita di vecchiaia
@@ -1322,7 +1320,7 @@ Rendita di vecchiaia
 1 Fatto salvo l’articolo 40, la prestazione di vecchiaia è versata come rendita.
 2 L’importo della rendita annuale di vecchiaia è stabilito in funzione dell’avere di
 
-vecchiaia esistente al momento del pensionamento ai sensi dell’articolo 36, aumentato di un avere di risparmio speciale (art. 36a) e moltiplicato per il tasso di conversione determinante per l’età di pensionamento secondo l’allegato 3; in caso di divorzio è fatto salvo l’articolo 100 capoversi 4 e 5.68
+vecchiaia esistente al momento del pensionamento ai sensi dell’articolo 36, aumentato di un avere di risparmio speciale (art. 36a) e moltiplicato per il tasso di conversione determinante per l’età di pensionamento secondo l’allegato 3; in caso di divorzio è fatto salvo l’articolo 100 capoversi 4 e 5.67
 3 Il tasso di conversione è stabilito con precisione mensile.
 
 Art. 40
@@ -1335,26 +1333,26 @@ liquidazione unica in capitale, fino al 50 per cento della somma dell’avere di
 (art. 36a) disponibile a quel momento per la corrispondente prestazione di vecchiaia.
 Se la persona assicurata comunica il prelievo di capitale meno di tre mesi prima del
 pensionamento, le vengono fatturati i costi amministrativi conformemente al regolamento delle spese; la liquidazione in capitale è versata ad avvenuto pagamento dei
-costi amministrativi.69
+costi amministrativi.68
 2 Se al momento del pensionamento l’assicurato desidera prelevare, sotto forma di
 
 liquidazione unica in capitale, più del 50 per cento di cui al capoverso 1, la comunicazione relativa a tale liquidazione in capitale deve pervenire per scritto a PUBLICA
 al più tardi un anno prima del pensionamento. L’importo massimo possibile della
-liquidazione in capitale è pari al 100 per cento dell’avere esistente secondo il capoverso 1 al momento del pensionamento.70
+liquidazione in capitale è pari al 100 per cento dell’avere esistente secondo il capoverso 1 al momento del pensionamento.69
 3 Se il datore di lavoro risolve il rapporto di lavoro senza colpa dell’assicurato, che
 
 può percepire una liquidazione in capitale, quest’ultimo può comunicare il prelievo
 
+65
 66
 67
 68
 69
-70
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
@@ -1369,7 +1367,7 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal
 Consiglio federale e Amministrazione federale
 
 di capitale o l’unica modifica fino al pensionamento. Per il pagamento dei costi
-amministrativi si applica per analogia il capoverso 1.71
+amministrativi si applica per analogia il capoverso 1.70
 4 Nel caso degli assicurati coniugati il prelievo di una liquidazione unica in capitale
 
 presuppone il consenso scritto del coniuge, con firma autenticata. Invece di fare
@@ -1379,12 +1377,12 @@ dichiarazione di consenso, presentando un documento ufficiale di identità.
 
 zioni assicurate sono ridotte in misura corrispondente alla liquidazione in capitale
 ottenuta.
-5bis Le quote dell’avere di vecchiaia che il datore di lavoro ha finanziato all’assicurato al momento del pensionamento sono esclusi dal prelievo di capitale conformemente alle disposizioni del diritto del lavoro.72
+5bis Le quote dell’avere di vecchiaia che il datore di lavoro ha finanziato all’assicurato al momento del pensionamento sono esclusi dal prelievo di capitale conformemente alle disposizioni del diritto del lavoro.71
 6 Se sono stati effettuati riscatti (art. 32), nel corso dei tre anni successivi le presta-
 
 zioni che ne risultano non possono essere ritirate dalla previdenza sotto forma di
 capitale. Sono esclusi da questa limitazione i riacquisti in caso di divorzio secondo
-l’articolo 22d LFLP.73
+l’articolo 22d LFLP.72
 Art. 41
 
 Diritto alla rendita per figli del beneficiario di una rendita di
@@ -1398,7 +1396,7 @@ avrebbe diritto a una rendita per orfani nel caso del loro decesso.
 nita spontaneamente ogni anno la prova della formazione. In assenza di questa prova
 il versamento della rendita per figli del beneficiario di una rendita di vecchiaia è
 sospeso.
-Art. 4274
+Art. 4273
 
 Entità della rendita per figli del beneficiario di una rendita
 di vecchiaia
@@ -1407,10 +1405,10 @@ La rendita per figli del beneficiario di una rendita di vecchiaia ammonta a un s
 della rendita di vecchiaia corrente; in caso di divorzio è fatto salvo l’articolo 100
 capoverso 6 primo periodo.
 
+70
 71
 72
 73
-74
 
 20
 
@@ -1435,7 +1433,7 @@ Principio
 
 1 Il diritto alle prestazioni per superstiti sussiste se la persona defunta:
 
-a.75 era assicurata presso PUBLICA quando si verificò il decesso o allorché
+a.74 era assicurata presso PUBLICA quando si verificò il decesso o allorché
 insorse l’incapacità al lavoro la cui causa ha portato alla morte (art. 18 lett. a
 LPP);
 b.
@@ -1457,12 +1455,12 @@ verificò il decesso (art. 18 lett. d LPP).
 
 2 Un avere di risparmio speciale (art. 36a) è in ogni caso versato come liquidazione
 
-unica in capitale secondo l’ordine seguente:76
+unica in capitale secondo l’ordine seguente:75
 a.
 
 al coniuge superstite nonché ai figli che hanno diritto alla rendita per orfani;
 
-b.77 alle persone fisiche che erano assistite in misura considerevole dalla persona
+b.76 alle persone fisiche che erano assistite in misura considerevole dalla persona
 defunta o alla persona che ha ininterrottamente convissuto con lui ai sensi
 dell’articolo 45 capoverso 3 negli ultimi cinque anni prima del decesso o che
 deve provvedere al mantenimento di uno o più figli comuni;
@@ -1480,26 +1478,26 @@ ai fratelli e sorelle;
 
 f.
 
-agli eredi legittimi, esclusi gli enti pubblici.78
+agli eredi legittimi, esclusi gli enti pubblici.77
 
 3 La liquidazione unica in capitale spetta in parti uguali a più aventi diritto dello
 
-stesso gruppo di beneficiari.79
+stesso gruppo di beneficiari.78
 
+74
 75
 76
 77
 78
-79
 
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 Nuovo testo giusta la Dec. dell’OPC del 2 e 15 set. 2009, nonché del 20 ott. 2009,
 approvate dal CF l’11 nov. 2009, in vigore dal 1° gen. 2010 (FF 2009 7381).
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
 Introdotto dalla Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
 in vigore dal 1° feb. 2009 (FF 2009 2287).
 
@@ -1519,7 +1517,7 @@ a.
 
 deve provvedere al mantenimento di almeno un figlio;
 
-b.80
+b.79
 
 ha compiuto il 40° anno di età ed era coniugato da almeno due anni con la
 persona defunta; oppure
@@ -1538,11 +1536,11 @@ all’entità del capitale garantito in caso di decesso di cui all’articolo 50
 b.
 
 in caso di decesso della persona beneficiaria della rendita, a una liquidazione
-unica pari a tre rendite annue per coniugi secondo la LPP.81
+unica pari a tre rendite annue per coniugi secondo la LPP.80
 
 2bis Se, in un caso di cui al capoverso 2, nasce un diritto alla rendita per coniugi dopo
 che il coniuge superstite ha ricevuto la liquidazione, quest’ultima è computata nella
-rendita per coniugi.82
+rendita per coniugi.81
 3 Il diritto alla rendita per coniugi nasce con il decesso della persona assicurata o del
 
 beneficiario di rendita, ma al più presto il giorno successivo a quello in cui cessa il
@@ -1553,7 +1551,7 @@ alla rendita di vecchiaia o di invalidità.
 
 almeno dieci anni e se gli è stata assegnata una rendita in seguito a divorzio ai sensi
 dell’articolo 124e capoverso 1 oppure 126 capoverso 1 CC. Il diritto sussiste fintanto
-che sarebbe dovuta la rendita.83
+che sarebbe dovuta la rendita.82
 Art. 45
 
 Diritto alla rendita per conviventi
@@ -1563,25 +1561,25 @@ Diritto alla rendita per conviventi
 superstite ha diritto a una corrispondente rendita se non percepisce nessuna rendita
 per coniugi o nessuna rendita corrente per conviventi da un istituto del secondo
 pilastro in virtù di un altro caso di previdenza e se:
-a.84 ha compiuto il 40° anno di età e ha ininterrottamente convissuto con la persona defunta almeno negli ultimi cinque anni prima del decesso; oppure
+a.83 ha compiuto il 40° anno di età e ha ininterrottamente convissuto con la persona defunta almeno negli ultimi cinque anni prima del decesso; oppure
+79
 80
 81
 82
 83
-84
 
 22
 
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 Introdotto dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R di previdenza
@@ -1693,13 +1691,13 @@ del due per cento per ogni anno intero o iniziato rispetto al quale il superstit
 diritto è più giovane della persona defunta di oltre 15 anni.
 3 La rendita per coniugi secondo l’articolo 44 capoverso 5 corrisponde al massimo
 
-all’importo della rendita per coniugi ai sensi della LPP. …85
+all’importo della rendita per coniugi ai sensi della LPP. …84
 4 La rendita è ridotta nella misura in cui, sommata alle prestazioni per superstiti
 
 dell’AVS, supera l’importo delle pretese derivanti dalla sentenza di divorzio. Le
 rendite per superstiti dell’AVS sono conteggiate soltanto nella misura in cui queste
-superano un proprio diritto a una rendita di invalidità dell’AI o una rendita di vecchiaia dell’AVS.86
-Art. 46a87
+superano un proprio diritto a una rendita di invalidità dell’AI o una rendita di vecchiaia dell’AVS.85
+Art. 46a86
 
 Prelievo di capitale al posto di una rendita per coniugi o conviventi
 
@@ -1711,9 +1709,9 @@ secondo l’articolo 46 capoverso 1 lettera b, sempreché la persona defunta ben
 2 Se desidera percepire la rendita per coniugi o conviventi interamente o parzialmente sotto forma di liquidazione unica in capitale, l’avente diritto deve trasmettere
 a PUBLICA una corrispondente dichiarazione scritta e firmata di proprio pugno.
 
+84
 85
 86
-87
 
 24
 
@@ -1731,7 +1729,7 @@ della Confederazione. R di previdenza
 
 Questa dichiarazione deve pervenire a PUBLICA al più tardi entro tre mesi dal
 decesso della persona assicurata o del beneficiario di rendita. Eventuali pagamenti
-della rendita sono dedotti dalla liquidazione in capitale.88
+della rendita sono dedotti dalla liquidazione in capitale.87
 3 La liquidazione in capitale corrisponde al valore in contanti della rendita percepita
 
 come liquidazione in capitale.
@@ -1742,8 +1740,9 @@ liquidazione in capitale ottenuta.
 
 la liquidazione in capitale è ridotta del due per cento per ogni anno intero o iniziato a
 partire dall’età dell’avente diritto al momento del decesso della persona assicurata o
-del beneficiario di una rendita di invalidità fino a raggiungere 45 anni. La liquidazione in capitale corrisponde però almeno al capitale garantito in caso di decesso di
-cui all’articolo 50.
+del beneficiario di una rendita di invalidità fino a raggiungere 45 anni. L’intera
+liquidazione in capitale corrisponde però almeno al capitale garantito in caso di
+decesso di cui all’articolo 50.88
 Art. 46b89
 
 Capitale supplementare garantito in caso di decesso
@@ -1775,12 +1774,14 @@ versamento della rendita per orfani è sospeso.
 
 al cui sostentamento la persona assicurata o il beneficiario della rendita doveva
 provvedere.
-
+87
 88
 89
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF
+il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
 in vigore dal 1° gen. 2011 (FF 2010 8025).
 
@@ -1853,12 +1854,12 @@ dello stesso gruppo di beneficiari.
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
 19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
-Nuovo testo giusta giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF
-il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+Nuovo testo giusta giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R di previdenza
@@ -1916,10 +1917,10 @@ all’invalidità è insorta prima del pensionamento.
 95
 96
 
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Abrogato dal n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013,
 con effetto dal 1° gen. 2013 (RU 2013 979).
 
@@ -2054,8 +2055,8 @@ fine del diritto alla rendita di invalidità; in caso di divorzio è fatto salvo
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-101 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+101 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 102 Introdotto dalla Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009 (FF
 2009 2287). Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal
 CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
@@ -2195,12 +2196,12 @@ primo periodo.
 
 105
 
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 106 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-107 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+107 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 108 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 
@@ -2271,14 +2272,14 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal 
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
 Introdotto dal n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013,
 in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R di previdenza
@@ -2418,8 +2419,8 @@ divorzio è fatto salvo l’articolo 100 capoverso 6 primo periodo.117
 di invalidità professionale.
 115
 
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
 116 Introdotto dal n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il 15 mar. 2013,
 in vigore dal 1° gen. 2013 (RU 2013 979).
 117 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
@@ -2607,8 +2608,8 @@ disciplina i dettagli in un regolamento per i casi di rigore.
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-120 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+120 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 
 37
 
@@ -2653,118 +2654,48 @@ dell’AI.
 
 zioni. La Commissione della Cassa disciplina i dettagli in un regolamento per i casi
 di rigore.
-Art. 77
+Art. 77121
 
 Sovraindennizzo
 
-1 Le prestazioni per superstiti e di invalidità di PUBLICA sono ridotte, se unita-
+1 Per il calcolo del sovraindennizzo si applicano gli articoli 34a LPP, 24, 24a e 25
 
-mente agli altri proventi computabili di medesimo genere e destinazione, superano il
-100 per cento del salario di cui l’assicurato è presumibilmente privato.121
-2 Se l’assicurazione contro gli infortuni o l’assicurazione militare versa una rendita
+OPP 2. In deroga all’articolo 34a capoverso 1 LPP, le prestazioni per superstiti, di
+invalidità e di invalidità professionale di PUBLICA unitamente alle altre prestazioni
+di medesimo genere e destinazione nonché a ulteriori proventi computabili non
+possono superare il 100 per cento del guadagno presumibilmente perso.
+2 Se dopo il compimento del 65° anno di età viene versata una rendita di vecchiaia in
+luogo di una rendita di invalidità o di invalidità professionale, essa è trattata come
+una rendita di invalidità o di invalidità professionale.
+3 Nei proventi computabili di cui al capoverso 1 rientra anche la parte dell’avere di
 
-di invalidità oltre l’età del pensionamento, la rendita di vecchiaia di PUBLICA
-pagabile a contare da tale data è trattata come una rendita di invalidità. Se una tale
-rendita è divisa in seguito a divorzio, la parte di rendita assegnata al coniuge avente
-diritto continua a essere conteggiata nel calcolo di un’eventuale riduzione delle
-prestazioni di PUBLICA.122
-
-121
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
-122 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
-2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
+risparmio speciale riscossa come liquidazione unica in capitale ai sensi dell’articolo 43 capoverso 2 oppure ai sensi dell’articolo 55 capoverso 1 lettera b o capover121
 
 38
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF
+il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
 
 Impiegati e beneficiari di rendite della Cassa di previdenza
 della Confederazione. R di previdenza
 
 172.220.141.1
 
-3 Si considerano proventi computabili ai sensi del capoverso 1:
+so 2 che corrisponde ai contributi supplementari di risparmio del datore di lavoro
+secondo l’articolo 36a capoverso 2 lettera abis e all’accredito unico secondo l’articolo 36a capoverso 2 lettera ater.
+4 Si tiene conto globalmente delle prestazioni per superstiti di PUBLICA e degli altri
 
-a.
+proventi dei superstiti computabili a titolo complementare ai sensi del capoverso 3 e
+dell’articolo 24 OPP 2. Le liquidazioni uniche in capitale sono convertite in rendite
+equivalenti dal profilo attuariale. La riduzione è effettuata in maniera proporzionale
+sulle singole rendite.
+5 La quota di prestazioni non pagate a motivo del sovraindennizzo è devoluta alla
 
-le prestazioni dell’AVS e dell’AI;
+Cassa di previdenza della Confederazione.
+6 Nei casi di rigore PUBLICA può rinunciare in tutto o in parte alla riduzione delle
 
-b.
-
-le prestazioni dell’assicurazione militare;
-
-c.
-
-le prestazioni dell’assicurazione contro gli infortuni;
-
-d.
-
-le prestazioni delle assicurazioni sociali svizzere ed estere;
-
-e.
-
-le prestazioni della previdenza professionale;
-
-f.
-
-le prestazioni di assicurazioni private ai cui costi il datore di lavoro ha contribuito almeno per metà;
-
-g.123 ulteriori redditi da attività lucrativa o sostitutivi conseguiti o ragionevolmente ancora conseguibili del beneficiario di prestazioni di invalidità, ad
-eccezione del reddito supplementare conseguito durante la partecipazione ai
-provvedimenti di reintegrazione ai sensi dell’articolo 8a LAI.
-3bis Nei proventi computabili di cui al capoverso 1 rientra anche la parte dell’avere di
-risparmio speciale riscossa come liquidazione unica in capitale ai sensi dell’articolo 43 capoverso 2 oppure ai sensi dell’articolo 55 capoverso 1 lettera b o
-capoverso 2 che corrisponde ai contributi supplementari di risparmio del datore di
-lavoro secondo l’articolo 36a capoverso 2 lettera abis e all’accredito unico secondo
-l’articolo 36a capoverso 2 lettera ater.124
-4 Dopo il raggiungimento dell’età di pensionamento AVS sono considerati proventi
-
-computabili anche le prestazioni di vecchiaia provenienti da assicurazioni sociali e
-da istituti di previdenza svizzeri ed esteri. PUBLICA riduce le sue prestazioni nella
-misura in cui, aggiunte ad altri proventi computabili, superano il 100 per cento
-dell’importo che nel calcolo del sovraindennizzo eseguito immediatamente prima
-del raggiungimento dell’età AVS era considerato come guadagno presumibilmente
-perso. All’adeguamento al rincaro di tale importo registrato tra il raggiungimento
-dell’età AVS e il momento in cui era stato effettuato il calcolo si applica per analogia l’ordinanza del 16 settembre 1987125 sull’adeguamento delle rendite superstiti e
-invalidità all’evoluzione dei prezzi.126
-5 Le prestazioni di assicurazioni private i cui premi sono stati pagati personalmente
-
-dalla persona assicurata, gli assegni per grandi invalidi, le indennità, gli importi per
-riparazione morale e le altre prestazioni analoghe non sono presi in considerazione
-come proventi computabili.
-6 Si tiene conto globalmente delle prestazioni per superstiti di PUBLICA e degli altri
-
-proventi dei superstiti computabili a titolo complementare ai sensi dei capoversi 3,
-123
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-124 Introdotto dal n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il 14 giu. 2013
-(RU 2013 1783). Nuovo testo giusta il n. I della Dec. dell’OPC del 21 ott. 2014, approvata dal CF il 5 dic. 2014, in vigore dal 1° gen. 2015 (RU 2014 4569).
-125 RS 831.426.3
-126 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il
-19 ott. 2011, in vigore dal 1° lug. 2012 (RU 2012 2069).
-
-39
-
-172.220.141.1
-
-Consiglio federale e Amministrazione federale
-
-3bis o 4. Le eventuali liquidazioni uniche in capitale sono convertite in rendite equivalenti dal profilo attuariale. La riduzione è effettuata in maniera proporzionale sulle
-singole rendite.127
-7 La quota di prestazioni assicurate non pagate a motivo del sovraindennizzo è
-
-devoluta alla Cassa di previdenza della Confederazione.
-8 Se l’assicurazione militare, l’assicurazione contro gli infortuni o l’AVS/AI rifiuta o
-
-riduce le prestazioni a motivo del comportamento di grave negligenza o intenzionale
-della persona assicurata, per la fissazione delle prestazioni di PUBLICA si prendono
-in considerazione le prestazioni non ridotte ai sensi della LAM, della LAINF o della
-LAVS/LAI.
-9 Nei casi di rigore si può rinunciare in tutto o in parte alla riduzione delle presta-
-
-zioni di PUBLICA. La Commissione della Cassa disciplina i dettagli in un regolamento per i casi di rigore.
+prestazioni. La Commissione della Cassa disciplina i dettagli in un regolamento per i
+casi di rigore.
 Art. 78
 
 Diritti nei confronti di terzi responsabili
@@ -2795,22 +2726,18 @@ Non è dato diritto a una prestazione di uscita se il rapporto di lavoro di una 
 assicurata cessa prima del 1° gennaio successivo al compimento del 21° anno di età,
 salvo se la persona assicurata ha apportato una prestazione di uscita a PUBLICA. In
 questo caso la persona assicurata ha diritto alla prestazione di uscita apportata,
-compreso l’interesse (all. 1 n. 5).128
-127
+compreso l’interesse (all. 1 n. 5).122
+122
 
-Nuovo testo giusta il n. I della Dec. dell’OPC del 21 mag. 2013, approvata dal CF il
-14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1783).
-128 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 
-40
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
-
-Art. 81
+39
 
 172.220.141.1
+Art. 81
+
+Consiglio federale e Amministrazione federale
 
 Diritto in caso di cessazione completa del rapporto di lavoro prima
 del compimento del 60° anno di età
@@ -2845,7 +2772,7 @@ sce la prestazione di uscita alla fondazione dell’istituto collettore, al più
 un termine di sei mesi e al più tardi dopo due anni.
 5 La rimunerazione della prestazione di uscita è retta dall’articolo 2 capoversi 3 e 4
 
-LFLP (all. 1 n. 6).129
+LFLP (all. 1 n. 6).123
 6 Se la persona assicurata riduce il suo grado di occupazione senza che subentri un
 
 evento di previdenza, la totalità dell’avere di vecchiaia risparmiato fino a quel momento rimane presso PUBLICA. Entro il termine di tre mesi dalla riduzione del
@@ -2855,27 +2782,28 @@ trasferimento di questa quota si applicano per analogia i capoversi 1 e 3. È fa
 salvo il mantenimento della previdenza di cui all’articolo 18c per gli assicurati che
 hanno compiuto il 58° anno di età ma che non hanno ancora compiuto il 60° anno di
 età. Nel caso di riduzioni del grado di occupazione dopo il compimento del 60° anno
-di età si applica l’articolo 84°a.130
-
-129
-
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-130 Quarto e quinto per. introdotti dalla Dec. dell’OPC dell’8 set. 2010, approvata dal
-CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-41
-
-172.220.141.1
+di età si applica l’articolo 84°a.124
 Art. 83
-
-Consiglio federale e Amministrazione federale
 
 Pagamento in contanti
 
 1 La persona assicurata può esigere il pagamento in contanti della prestazione di
 
 uscita se:
+123
+
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+124 Quarto e quinto per. introdotti dalla Dec. dell’OPC dell’8 set. 2010, approvata dal
+CF il 24 nov. 2010, in vigore dal 1° gen. 2011 (FF 2010 8025).
+
+40
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
+
+172.220.141.1
+
 a.
 
 lascia definitivamente la Svizzera e non si stabilisce nel Principato del
@@ -2926,52 +2854,54 @@ migliorare la propria protezione previdenziale.
 Art. 84
 
 Diritto in caso di cessazione intera o parziale del rapporto di lavoro
-dopo il compimento del 60° anno di età131
+dopo il compimento del 60° anno di età125
 
 1 Se per motivi diversi dal decesso e dall’invalidità il rapporto di lavoro di una
 
 persona assicurata cessa interamente o parzialmente dopo il compimento del 60°
 anno di età (art. 37 cpv. 3 e art. 38 cpv. 4), la persona assicurata può optare tra:
-a.
-131
 
-42
+125
+
+a.
 
 il trasferimento della prestazione di uscita all’istituto di previdenza del
 nuovo datore di lavoro;
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
 
 b.
 
-172.220.141.1
-
 il prelievo delle prestazioni di vecchiaia; oppure
 
-c.132 il trasferimento della prestazione di uscita a un istituto di libero passaggio, se
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+
+41
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
+c.126 il trasferimento della prestazione di uscita a un istituto di libero passaggio, se
 è annunciato all’assicurazione contro la disoccupazione.
 2 Gli assicurati che hanno compiuto il 65° anno di età possono chiedere il trasferi-
 
 mento della prestazione di uscita di cui al capoverso 1 lettera a solo se sono ammessi
 nell’assicurazione secondo il regolamento dell’istituto di previdenza del nuovo
-datore di lavoro e la loro previdenza è protratta secondo l’articolo 33b LPP.133
-Art. 84a134
+datore di lavoro e la loro previdenza è protratta secondo l’articolo 33b LPP.127
+Art. 84a128
 
 Diritto in caso di riduzione dello stipendio annuo determinante dopo
 il compimento del 60° anno di età
 
 Se per motivi diversi dall’invalidità il suo stipendio annuo determinante si riduce
 dopo il compimento del 60° anno di età, la persona assicurata può optare, oltre alle
-possibilità di cui all’articolo 84, tra:135
+possibilità di cui all’articolo 84, tra:129
 a.
 
 il mantenimento presso PUBLICA dell’avere di vecchiaia risparmiato fino a
 quel momento;
 
-b.136 il mantenimento della previdenza secondo le condizioni dell’articolo 18c.
+b.130 il mantenimento della previdenza secondo le condizioni dell’articolo 18c.
 Art. 85
 
 Calcolo
@@ -2986,11 +2916,13 @@ uscita secondo l’articolo 17 LFLP.
 realizzazione di pegni su averi di previdenza e dei pagamenti in seguito a divorzio,
 l’importo minimo di cui all’articolo 17 LFLP si compone almeno della somma:
 
-132
-133
-134
-135
-136
+126
+127
+128
+129
+130
+
+42
 
 a.
 
@@ -3000,11 +2932,12 @@ assicurata, entrambi con interesse, secondo l’articolo 36b capoversi 3 e 4 let
 b.
 
 dei contributi versati durante il periodo di contribuzione dalla persona assicurata, senza interesse e aumentati del quattro per cento per anno di età a
+contare dal 20° anno di età, ma al massimo del 100 per cento; l’ avere di risparmio speciale di cui all’articolo 36a non è preso in considerazione;
 
 Introdotta dalla Dec. dell’OPC del 2 e 15 set. 2009, nonché del 20 ott. 2009, approvate
 dal CF l’11 nov. 2009, in vigore dal 1° gen. 2010 (FF 2009 7381).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
 in vigore dal 1° gen. 2011 (FF 2010 8025).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
@@ -3012,39 +2945,37 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 
-43
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
+
+c.
 
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
-
-contare dal 20° anno di età, ma al massimo del 100 per cento; l’ avere di risparmio speciale di cui all’articolo 36a non è preso in considerazione;
-c.
-
 gli eventuali riscatti effettuati dal datore di lavoro ai sensi dell’articolo 87,
-con interesse, secondo l’articolo 36b capoversi 3 e 4 lettera b (all. 1 n. 2).137
+con interesse, secondo l’articolo 36b capoversi 3 e 4 lettera b (all. 1 n. 2).131
 
 3 Il tasso di interesse per la rimunerazione secondo il capoverso 2 si basa sulla
 
 LFLP. Durante un periodo di copertura insufficiente esso può essere ridotto al tasso
-con cui viene rimunerato l’avere di vecchiaia.138
+con cui viene rimunerato l’avere di vecchiaia.132
 4 Non sono computati (art. 17 cpv. 2 lett. f LFLP) i contributi eventualmente prele-
 
-vati per colmare la copertura insufficiente (art. 34). …139
+vati per colmare la copertura insufficiente (art. 34). …133
 5 Se in caso di congedo non pagato di cui all’articolo 18a o di mantenimento della
 previdenza di cui all’articolo 18c la persona assicurata ha pagato i contributi di
 risparmio e il premio di rischio del datore di lavoro, tali contributi e tale premio non
 sono considerati contributi del lavoratore per il calcolo della prestazione di uscita
-secondo l’articolo 17 LFLP.140
+secondo l’articolo 17 LFLP.134
 6 La prestazione di uscita calcolata secondo il capoverso 1 è aumentata di un avere
 
-di risparmio speciale (art. 36a).141
+di risparmio speciale (art. 36a).135
 Art. 86
 
 Rettifica delle prestazioni di uscita
 
 Se PUBLICA ha fornito una prestazione di uscita troppo bassa, l’interesse sugli
-arretrati è retto dall’articolo 7 LFLP (all. 1 n. 7).142
+arretrati è retto dall’articolo 7 LFLP (all. 1 n. 7).136
 Art. 87
 
 Partecipazione del datore di lavoro al riscatto
@@ -3058,38 +2989,36 @@ della partecipazione del datore di lavoro nella misura di un decimo dell’impor
 assunto dal datore di lavoro. La parte non utilizzata è devoluta a un conto di riserve
 di contributi del datore di lavoro.
 
-137
-138
-139
+131
+132
+133
 
-140
-141
+134
+135
 
-142
-
-44
+136
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Introdotto dalla Dec. dell’OPC del 2 e 15 set. 2009, approvate dal CF l’11 nov. 2009
 (FF 2009 7381). Abrogato dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il
 24 nov. 2010, con effetto dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010
 (FF 2010 8025). Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012,
 approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
-
-Art. 88
+43
 
 172.220.141.1
+Art. 88
+
+Consiglio federale e Amministrazione federale
 
 Informazioni in caso di libero passaggio
 
@@ -3108,20 +3037,20 @@ c.
 
 l’entità dell’avere di vecchiaia secondo l’articolo 15 LPP;
 
-d.143 …
-e.144 informazioni concernenti i prelievi anticipati per la promozione della proprietà d’abitazioni secondo gli articoli 91–98;
+d.137 …
+e.138 informazioni concernenti i prelievi anticipati per la promozione della proprietà d’abitazioni secondo gli articoli 91–98;
 f.
 
 informazioni concernenti la costituzione in pegno del diritto alle prestazioni
 di previdenza ai sensi degli articoli 91 e 94;
 
-g.145 se del caso l’entità dell’avere di vecchiaia al compimento del 50° anno di
+g.139 se del caso l’entità dell’avere di vecchiaia al compimento del 50° anno di
 età;
 h.
 
 se del caso l’entità dell’avere di vecchiaia in caso di matrimonio o al 1° gennaio 1995;
 
-i.146 informazioni concernenti i contributi che sono stati trasferiti in seguito a
+i.140 informazioni concernenti i contributi che sono stati trasferiti in seguito a
 divorzio secondo l’articolo 100 capoverso 2.
 Art. 89
 
@@ -3139,13 +3068,15 @@ Restituzione della prestazione di uscita a PUBLICA
 avere trasferito la prestazione di uscita a un nuovo istituto di previdenza o a un
 istituto di libero passaggio, tale prestazione di uscita le deve essere restituita con
 interesse (all. 1 n. 8) nella misura in cui è necessaria al pagamento delle prestazioni
-ai superstiti o delle prestazioni di invalidità.147
+ai superstiti o delle prestazioni di invalidità.141
 
-143
-144
-145
-146
-147
+137
+138
+139
+140
+141
+
+44
 
 Abrogata dalla Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, con
 effetto dal 1° feb. 2009 (FF 2009 2287).
@@ -3155,14 +3086,13 @@ Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal 
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 
-45
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 172.220.141.1
-
-Consiglio federale e Amministrazione federale
 
 2 Se la prestazione di uscita è stata pagata a un invalido o ai suoi superstiti, l’entità
 
@@ -3182,7 +3112,7 @@ prestazione di uscita.
 2 PUBLICA può prelevare emolumenti amministrativi sui prelievi anticipati e la
 
 costituzione in pegno per il finanziamento della proprietà d’abitazioni. Essi sono
-stabiliti nel regolamento dei costi e comunicati preliminarmente alla persona assicurata su sua richiesta.148
+stabiliti nel regolamento dei costi e comunicati preliminarmente alla persona assicurata su sua richiesta.142
 Art. 92
 
 Prelievo anticipato
@@ -3196,7 +3126,7 @@ minimo non si applica all’acquisto di quote di partecipazione a cooperative di
 costruzione e di partecipazioni analoghe.
 3 Il prelievo anticipato può essere fatto valere ogni cinque anni fino al compimento
 
-del 62° anno di età.149 Se prima dell’ammissione a PUBLICA la persona assicurata
+del 62° anno di età.143 Se prima dell’ammissione a PUBLICA la persona assicurata
 ha effettuato un prelievo anticipato presso un altro istituto di previdenza, gli anni
 trascorsi da quel momento devono essere presi in considerazione.
 4 La persona assicurata può effettuare fino al 50° anno di età un prelievo anticipato
@@ -3207,26 +3137,24 @@ pari all’entità della prestazione di uscita.
 prelievo anticipato pari al maggiore di entrambi gli importi seguenti:
 a.
 
-148
-
 l’importo della prestazione di uscita attestata al compimento del 50° anno di
 età, aumentato dei rimborsi effettuati dal compimento del 50° anno di età e
 diminuito dell’importo dei prelievi anticipati o delle realizzazioni di pegni
 destinati alla proprietà d’abitazioni dal compimento del 50° anno di età;
 
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-149 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+142
 
-46
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+143 Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
-
-b.
+45
 
 172.220.141.1
+b.
+
+Consiglio federale e Amministrazione federale
 
 la metà della differenza tra la prestazione di uscita al momento del prelievo
 anticipato e la prestazione di libero passaggio già destinata a quel momento
@@ -3263,7 +3191,7 @@ previdenza.
 
 2 L’importo prelevato anticipatamente può essere rimborsato fino:
 
-a.150 al compimento del 62° anno di età;
+a.144 al compimento del 62° anno di età;
 b.
 
 al verificarsi di un altro caso di previdenza; oppure
@@ -3275,9 +3203,9 @@ al pagamento in contanti della prestazione di uscita.
 3 Se la persona assicurata rimborsa il prelievo anticipato, l’importo corrispondente è
 
 accreditato con valuta esatta all’avere di vecchiaia secondo l’articolo 36 capoverso 2
-lettera e. L’importo minimo del rimborso è di 20 000 franchi. Se il saldo del prelievo
+lettera e. L’importo minimo del rimborso è di 10 000 franchi. Se il saldo del prelievo
 anticipato non ancora restituito è inferiore all’importo minimo, il rimborso deve
-essere effettuato in una rata unica.
+essere effettuato in una rata unica.145
 Art. 94
 
 Costituzione in pegno
@@ -3290,7 +3218,7 @@ essere prelevato anticipatamente.
 
 ta la somma costituita in pegno, per:
 
-150
+144
 
 a.
 
@@ -3300,15 +3228,19 @@ b.
 
 il pagamento della prestazione di previdenza;
 
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+145 Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF
+il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
 
-47
+46
 
-172.220.141.1
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
+
 c.
 
-Consiglio federale e Amministrazione federale
+172.220.141.1
 
 il trasferimento, in seguito a divorzio, di una parte della prestazione di uscita
 all’istituto di previdenza del coniuge dell’a persona assicurata.
@@ -3355,28 +3287,26 @@ volmente preteso entro sei mesi, PUBLICA stabilisce un ordine di priorità che d
 essere reso noto all’autorità di vigilanza.
 Art. 97
 
-Effetti sul diritto previdenziale151
+Effetti sul diritto previdenziale146
 
 1 In caso di pagamento di un prelievo anticipato o di realizzazione di un pegno, un
 
 avere di risparmio speciale e, se necessario, l’avere di vecchiaia sono diminuiti
 dell’importo corrispondente. L’avere di vecchiaia ai sensi della LPP è ridotto nella
-stessa proporzione dell’avere di vecchiaia ai sensi del presente regolamento. Le
-prestazioni assicurate sono ridotte in maniera corrispondente.152
-
-151
+stessa proporzione come la somma dell’avere di vecchiaia e di un avere di risparmio
+speciale. Le prestazioni assicurate sono ridotte in maniera corrispondente.147
+146
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-152 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+147 Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF
+il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
 
-48
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
+47
 
 172.220.141.1
+
+Consiglio federale e Amministrazione federale
 
 2 Per evitare diminuzioni della protezione previdenziale consecutive a una riduzione
 
@@ -3388,7 +3318,7 @@ un’assicurazione privata.
 realizzazione di un pegno, l’importo corrispondente è accreditato con valuta esatta in
 maniera corrispondente alla riduzione di cui al capoverso 1. L’avere di vecchiaia ai
 sensi della LPP viene incrementato nella stessa proporzione della riduzione di cui al
-capoverso 1.153
+capoverso 1.148
 Art. 98
 
 Rimborso di imposte pagate
@@ -3398,14 +3328,14 @@ prelievo anticipato o del ricavo della realizzazione del pegno a un istituto del
 previdenza professionale. Il rimborso non può essere dedotto dal reddito imponibile.
 
 Capitolo 11: Divorzio
-Art. 99154
+Art. 99149
 
 Conguaglio della previdenza
 
 Le pertinenti disposizioni del CC, del CPC, della LPP, della LFLP e le relative
 disposizioni di esecuzione si applicano al conguaglio della previdenza in caso di
 divorzio.
-Art. 100155
+Art. 100150
 
 Effetti sul diritto previdenziale
 
@@ -3416,26 +3346,28 @@ secondo il presente regolamento proporzionalmente alla quota prelevata dalla pre
 2 In seguito a divorzio, la quota di prestazione di uscita trasferita a carico di una
 
 persona assicurata è dedotta da un eventuale avere di risparmio speciale e, se necessario, dall’avere di vecchiaia. L’avere di vecchiaia ai sensi della LPP è ridotto nella
-medesima proporzione come l’avere di vecchiaia ai sensi del presente regolamento.
-La persona assicurata può effettuare un riacquisto nella misura della prestazione di
-uscita trasferita; in caso di riacquisto l’avere di vecchiaia secondo la LPP viene
-aumentato nella medesima proporzione della riduzione effettuata. È applicabile
-l’articolo 32 capoverso 4.
-153
+medesima proporzione come la somma dell’avere di vecchiaia e di un avere di
+risparmio speciale. La persona assicurata può effettuare un riacquisto nella misura
+della prestazione di uscita trasferita; in caso di riacquisto l’avere di vecchiaia secon-
+
+148
 
 Introdotto dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-154 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
+149 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-155 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
+150 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 
-49
+48
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
-
+do la LPP viene aumentato nella medesima proporzione della riduzione effettuata. È
+applicabile l’articolo 32 capoverso 4.151
 3 Se in seguito a divorzio una quota di prestazione di uscita di una persona assicurata
 
 e invalida è trasferita a favore del coniuge avente diritto, tale trasferimento comporta
@@ -3472,17 +3404,21 @@ presso la quale la persona assicurata era impiegata.
 
 nale federale (art. 86 cpv. 1 lett. d LTF).
 
-50
+151
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
+Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF
+il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
+
+49
 
 172.220.141.1
 
+Consiglio federale e Amministrazione federale
+
 Capitolo 13: Disposizioni finali
 Sezione 1: Disposizioni transitorie
-Art. 102156
-Art. 103157
+Art. 102152
+Art. 103153
 
 Prestazioni assicurative secondo il diritto previgente
 
@@ -3526,19 +3462,7 @@ rendita, oppure
 3. in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra
 assicurazione sociale.
 
-156
-
-Abrogato dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
-10 mag. 2017, con effetto dal 1° gen. 2017 (RU 2017 3279).
-157 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-
-51
-
-172.220.141.1
-Art. 104158
-
-Consiglio federale e Amministrazione federale
+Art. 104154
 
 Supplemento fisso, rendita transitoria e rendita AI di sostituzione
 secondo il diritto previgente
@@ -3546,6 +3470,22 @@ secondo il diritto previgente
 1 Il diritto al supplemento fisso e alla rendita transitoria fondato sul diritto previgente
 
 si estingue:
+152
+
+Abrogato dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
+10 mag. 2017, con effetto dal 1° gen. 2017 (RU 2017 3279).
+153 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
+154 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il
+14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
+
+50
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
+
+172.220.141.1
+
 a.
 
 quando il beneficiario della rendita decede, ma al più tardi quando raggiunge
@@ -3581,7 +3521,7 @@ in maniera corrispondente alla riduzione del grado di invalidità professionale.
 
 quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età
 ordinaria AVS.
-Art. 105159
+Art. 105155
 
 Trasferimento di rendite di invalidità
 
@@ -3593,29 +3533,27 @@ professionale di PUBLICA insorte prima dell’entrata in vigore del presente reg
 sente regolamento sono trasferite a rendite di invalidità di pari importo.
 3 Il presente regolamento si applica alle esigenze (art. 62 e 51) e all’entità (art. 62
 
-e 56) del diritto alla rendita nel caso delle rendite di invalidità e di invalidità pro158
-
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il
-14 gen. 2009, in vigore dal 1° feb. 2009 (FF 2009 2287).
-159 Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-
-52
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
-
-172.220.141.1
-
-fessionale ai sensi dei capoversi 1 e 2. Esso si applica parimenti all’inizio (art. 62
+e 56) del diritto alla rendita nel caso delle rendite di invalidità e di invalidità professionale ai sensi dei capoversi 1 e 2. Esso si applica parimenti all’inizio (art. 62
 e 52) e al calcolo (art. 63 e 57) del diritto alle prestazioni in seguito ad aumento
 del grado di invalidità o di invalidità professionale, sempreché tale aumento abbia
 effetto dopo l’entrata in vigore del presente regolamento.
+
+155
+
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
+in vigore dal 1° feb. 2009 (FF 2009 2287).
+
+51
+
+172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
 4 L’articolo 62 capoverso 6 si applica alla fine del diritto nel caso delle rendite di
 
 invalidità professionale ai sensi del capoverso 1; è fatto salvo il caso della persona
 avente diritto a una rendita di vecchiaia AVS. L’articolo 52a capoverso 1 lettere a e
-b si applica alla fine del diritto nel caso delle rendite di invalidità ai sensi del capoverso 2.160
+b si applica alla fine del diritto nel caso delle rendite di invalidità ai sensi del capoverso 2.156
 5 Se il diritto a una rendita di invalidità o di invalidità professionale ai sensi dei
 
 capoversi 1 e 2 è ridotto in seguito a una decisione dell’AI o del servizio medico con
@@ -3625,9 +3563,9 @@ delle rendite di invalidità insorta prima del 1° giugno 2003 rimane immutata s
 effetto a contare dall’entrata in vigore del presente regolamento, è assegnata per la
 prima volta una rendita AI o viene modificato per la prima volta il diritto a una
 rendita AI.
-Art. 106161
+Art. 106157
 
-Reinserimento di beneficiari di rendite di invalidità trasferite162
+Reinserimento di beneficiari di rendite di invalidità trasferite158
 
 Se il beneficiario di una rendita di invalidità il cui diritto è nato prima del
 1° giugno 2003 oppure di una rendita di invalidità professionale di PUBLICA o di
@@ -3635,45 +3573,49 @@ una rendita di invalidità di PUBLICA (art. 105 cpv. 1 o 2) il cui diritto è na
 del 1° luglio 2008 è reinserito con effetto a partire dall’entrata in vigore del presente
 regolamento, una prestazione di uscita secondo l’articolo 46 OCPC 1 o l’articolo 27
 capoverso 3 OCPC 2 viene calcolata per il giorno precedente l’entrata in vigore del
-presente regolamento.163 Per il calcolo della prestazione di uscita (art. 54 cpv. 4)
+presente regolamento.159 Per il calcolo della prestazione di uscita (art. 54 cpv. 4)
 questo importo è preso in considerazione nell’avere di vecchiaia accumulato dall’entrata in vigore del presente regolamento secondo l’articolo 54 capoverso 2.
 Art. 107
 
-Riassunzione di beneficiari di rendite di vecchiaia trasferite164
+Riassunzione di beneficiari di rendite di vecchiaia trasferite160
 
 1 Se è riassunto presso un datore di lavoro affiliato alla Cassa di previdenza della
 
 Confederazione e adempie le condizioni dell’assicurazione presso PUBLICA, il
 beneficiario di una rendita di vecchiaia secondo il diritto in vigore fino al 30 giugno
-
-160
-161
-162
-163
-164
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009,
-in vigore dal 1° feb. 2009 (FF 2009 2287).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-
-53
-
-172.220.141.1
-
-Consiglio federale e Amministrazione federale
-
 2008 è nuovamente assicurato presso PUBLICA. In questo caso il suo diritto alla
-rendita cessa in misura pari al guadagno assicurato.165
+rendita cessa in misura pari al guadagno assicurato.161
 2 Il capitale di copertura ancora disponibile al momento della riassunzione è accredi-
 
 tato come prestazione di entrata conformemente ai principi attuariali.
+
+156
+157
+158
+159
+160
+161
+
+52
+
+Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
+Nuovo testo giusta la Dec. dell’OPC del 5 nov. 2008, approvata dal CF il 14 gen. 2009, in
+vigore dal 1° feb. 2009 (FF 2009 2287).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010, in
+vigore dal 1° gen. 2011 (FF 2010 8025).
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
+
+172.220.141.1
+
 3 I capoversi 1 e 2 si applicano anche alle persone il cui diritto a una rendita di
 
 vecchiaia è insorto dopo l’entrata in vigore del presente regolamento e alle quali si
@@ -3706,8 +3648,8 @@ una riduzione attuariale del diritto alla garanzia.
 
 cui al capoverso 4 e di restituzione o di riacquisto integrali prima del pensionamento, il diritto iniziale alla garanzia è ripristinato. Nel caso contrario è effettuata
 una riduzione attuariale del diritto originale alla garanzia in misura pari alla mancata
-restituzione o al mancato riacquisto.166
-Art. 108a167
+restituzione o al mancato riacquisto.162
+Art. 108a163
 
 Disposizioni transitorie relative alla modifica dell’8 settembre 2010
 
@@ -3715,27 +3657,24 @@ Disposizioni transitorie relative alla modifica dell’8 settembre 2010
 
 mantenuto la protezione previdenziale secondo il diritto previgente, dopo l’entrata in
 vigore della presente modifica si applicano le disposizioni concernenti il mantenimento della previdenza di cui all’articolo 18c (art. 29a e art. 85 cpv. 5).
+2 La rimunerazione applicabile al calcolo della prestazione di uscita (art. 36b cpv. 4
+lett. b) nel 2011 è retta dal tasso di interesse stabilito alla fine del 2010.164
 
-165
+162
 
-Nuovo testo giusta la Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
-in vigore dal 1° gen. 2011 (FF 2010 8025).
-166 Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
+Nuovo testo giusta il n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il 10 mag.
 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-167 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
+163 Introdotto dalla Dec. dell’OPC dell’8 set. 2010, approvata dal CF il 24 nov. 2010,
 in vigore dal 1° gen. 2011 (FF 2010 8025).
+164 Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
+15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
 
-54
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
+53
 
 172.220.141.1
+Art. 108b165
 
-2 La rimunerazione applicabile al calcolo della prestazione di uscita (art. 36b cpv. 4
-lett. b) nel 2011 è retta dal tasso di interesse stabilito alla fine del 2010.168
-
-Art. 108b169
+Consiglio federale e Amministrazione federale
 
 Disposizioni transitorie relative alla modifica del 21 giugno 2011
 
@@ -3748,7 +3687,7 @@ vecchiaia insorte tra il 1° luglio 2008 e l’entrata in vigore della modifica 
 fica del 21 giugno 2011 è retta dall’articolo 103 capoverso 4 lettera b, se la persona
 che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2008 e l’entrata in
 vigore della presente modifica decede prima del raggiungimento dell’età AVS.
-Art. 108c170
+Art. 108c166
 
 Disposizioni transitorie della modifica del 15 ottobre 2013
 
@@ -3761,7 +3700,7 @@ vecchiaia insorte tra il 1° luglio 2012 e l’entrata in vigore della modifica 
 fica del 15 ottobre 2013 è retta dall’articolo 103 capoverso 4 lettera b, se la persona
 che beneficia di una rendita di vecchiaia insorta tra il 1° luglio 2012 e l’entrata in
 vigore della presente modifica decede prima del raggiungimento dell’età AVS.
-Art. 108d171
+Art. 108d167
 
 Disposizione transitoria della modifica del 25 novembre 2015
 
@@ -3774,24 +3713,7 @@ per i quadri 1).
 trasferite nel piano per i quadri 2 e che entro il 31 dicembre 2016 compiono il 60°
 anno di età sono soggette alle disposizioni del piano per i quadri 2 ancora fino al 31
 dicembre 2017 conformemente al diritto previgente.
-
-168
-
-Nuovo testo giusta il n. I della Dec. dell’OPC del 26 giu. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 979).
-169 Introdotto dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011,
-in vigore dal 1° lug. 2012 (RU 2012 2069).
-170 Introdotto dal n. I della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il 20 ago. 2014,
-in vigore dal 1° gen. 2015 (RU 2014 2947).
-171 Introdotto dal n. I della Dec. dell’OPC del 25 nov. 2015, approvata dal CF il 3 giu. 2016,
-in vigore dal 1° gen. 2017 (RU 2016 1789).
-
-55
-
-172.220.141.1
-Art. 108e172
-
-Consiglio federale e Amministrazione federale
+Art. 108e168
 
 Disposizioni transitorie della modifica del 6 settembre 2016
 
@@ -3799,6 +3721,25 @@ Disposizioni transitorie della modifica del 6 settembre 2016
 
 fica del 6 settembre 2016 una rendita o una liquidazione in capitale invece di una
 rendita vitalizia in seguito a divorzio hanno diritto a una rendita per superstiti secondo il diritto previgente.
+
+165
+
+Introdotto dal n. I della Dec. dell’OPC del 21 giu. 2011, approvata dal CF il 19 ott. 2011,
+in vigore dal 1° lug. 2012 (RU 2012 2069).
+166 Introdotto dal n. I della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il 20 ago. 2014,
+in vigore dal 1° gen. 2015 (RU 2014 2947).
+167 Introdotto dal n. I della Dec. dell’OPC del 25 nov. 2015, approvata dal CF il 3 giu. 2016,
+in vigore dal 1° gen. 2017 (RU 2016 1789).
+168 Introdotto dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
+10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
+
+54
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
+
+172.220.141.1
+
 2 In seguito a divorzio, la quota della prestazione di uscita o la parte di rendita con-
 
 vertita in una rendita vitalizia o in capitale trasferita a favore di una persona assicurata dopo l’entrata in vigore della presente modifica non influenza il diritto alla
@@ -3810,7 +3751,9 @@ riduzione attuariale del diritto alla garanzia ai sensi dell’articolo 108.
 4 Per le rendite insorte prima del 1° luglio 2008 e trasferite per lo stesso importo ai
 
 sensi dell’articolo 103 capoverso 1, alla riduzione della prestazione di uscita e delle
-prestazioni in seguito a divorzio si applica l’articolo 100 capoversi 3–5.
+prestazioni in seguito a divorzio si applica l’articolo 100 capoversi 3–5. La riduzione
+di tali rendite si calcola in funzione delle basi tecniche vigenti al momento del
+passaggio in giudicato della sentenza di divorzio.169
 
 Sezione 2: Entrata in vigore
 Art. 109
@@ -3822,19 +3765,18 @@ affiliazione.
 tratto di affiliazione. La loro validità è subordinata al consenso della parte contraente
 al contratto di affiliazione e dell’organo paritetico.
 
-172
+169
 
-56
+Nuovo testo giusta il n. I della Dec. dell’OPC del 15 feb. 2018, approvata dal CF
+il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 2431).
 
-Introdotto dal n. I della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
-10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R di previdenza
+55
 
 172.220.141.1
 
-Allegati173
+Consiglio federale e Amministrazione federale
+
+Allegati170
 Allegato 1
 
 Interessi
@@ -3883,25 +3825,26 @@ Allegato 7
 
 Elenco delle abbreviazioni
 
-173
+170
+
+56
 
 Nuovo testo giusta il n. I della Dec. dell’OPC del 21 giu. 2011 (RU 2012 2069).
 Aggiornata dal n. I della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 
-57
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
-
-Allegato 1174
+Allegato 1171
 (art. 8)
 
 Interessi
 Stato
 1° gennaio
-2017175
+2017172
 
 1. Art. 36b
 
@@ -3966,19 +3909,19 @@ Interesse in caso di restituzione di prestazioni di uscita
 Dal 1° gennaio 2017 l’interesse minimo LPP ammonta a: 1,00 %.
 Remunerazione dell’avere di vecchiaia nell’anno precedente: 1,25 %.
 
-174
+171
 
 Nuovo testo giusta il n. II cpv. 1 della Dec. dell’OPC del 6 set. 2016, approvata dal CF il
 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
-175 Gli interessi attuali sono disponibili sul sito di PUBLICA.
+172 Gli interessi attuali sono disponibili sul sito di PUBLICA.
 
-58
+57
 
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza della Confederazione. R
+Consiglio federale e Amministrazione federale
 
-Allegato 2176
+Allegato 2173
 (art. 32 cpv. 1)
 
 Riscatto
@@ -4026,9 +3969,9 @@ Età
 37
 38
 39
-40
-41
-176
+173
+
+58
 
 AV max.
 (in % GA)
@@ -4051,8 +3994,6 @@ AV max.
 172,04%
 186,65%
 202,90%
-219,15%
-237,54%
 
 22
 23
@@ -4072,8 +4013,6 @@ AV max.
 37
 38
 39
-40
-41
 
 ARS max.
 (in % GA)
@@ -4096,8 +4035,6 @@ ARS max.
 25,89%
 27,65%
 29,65%
-31,65%
-33,96%
 
 22
 23
@@ -4117,8 +4054,6 @@ ARS max.
 37
 38
 39
-40
-41
 
 ARS max.
 (in % GA)
@@ -4141,8 +4076,6 @@ ARS max.
 51,79%
 55,29%
 59,29%
-63,29%
-67,91%
 
 22
 23
@@ -4162,8 +4095,6 @@ ARS max.
 37
 38
 39
-40
-41
 
 AV max.
 (in % GA)
@@ -4186,8 +4117,6 @@ AV max.
 163,63%
 175,51%
 187,44%
-199,22%
-212,77%
 
 22
 23
@@ -4207,8 +4136,6 @@ AV max.
 37
 38
 39
-40
-41
 
 ARS max.
 (in % GA)
@@ -4231,8 +4158,6 @@ ARS max.
 24,58%
 25,93%
 27,29%
-28,64%
-30,25%
 
 22
 23
@@ -4252,8 +4177,6 @@ ARS max.
 37
 38
 39
-40
-41
 
 ARS max.
 (in % GA)
@@ -4276,16 +4199,12 @@ ARS max.
 49,17%
 51,86%
 54,58%
-57,28%
-60,50%
 
 Nuovo testo giusta il n. II della Dec. dell’OPC del 25 nov. 2015, approvata dal CF il 3 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 1789).
 
-59
-
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza della Confederazione. R di previdenza
 
 Standard (+0 %)
 
@@ -4314,6 +4233,8 @@ Età
 
 Età
 
+40
+41
 42
 43
 44
@@ -4340,6 +4261,8 @@ Età
 65
 66
 
+219,15%
+237,54%
 256,10%
 277,40%
 299,12%
@@ -4366,6 +4289,8 @@ Età
 1131,33%
 1184,87%
 
+40
+41
 42
 43
 44
@@ -4395,6 +4320,8 @@ Età
 ARS max.
 (in % GA)
 
+31,65%
+33,96%
 36,29%
 39,00%
 41,77%
@@ -4421,6 +4348,8 @@ ARS max.
 114,33%
 118,59%
 
+40
+41
 42
 43
 44
@@ -4450,6 +4379,8 @@ ARS max.
 ARS max.
 (in % GA)
 
+63,29%
+67,91%
 72,57%
 78,00%
 83,54%
@@ -4476,6 +4407,11 @@ ARS max.
 228,66%
 237,17%
 
+AV max.
+(in % GA)
+
+40 199,22%
+41 212,77%
 42 226,36%
 43 240,02%
 44 251,41%
@@ -4502,13 +4438,8 @@ ARS max.
 65 1052,59%
 66 1107,43%
 
-Il riscatto è possibile fino al compimento del 65° anno di età.
-
-60
-
-AV max.
-(in % GA)
-
+40
+41
 42
 43
 44
@@ -4538,6 +4469,8 @@ AV max.
 ARS max.
 (in % GA)
 
+28,64%
+30,25%
 31,87%
 33,51%
 34,83%
@@ -4564,6 +4497,8 @@ ARS max.
 93,84%
 97,69%
 
+40
+41
 42
 43
 44
@@ -4593,6 +4528,8 @@ ARS max.
 ARS max.
 (in % GA)
 
+57,28%
+60,50%
 63,75%
 67,02%
 69,66%
@@ -4619,10 +4556,13 @@ ARS max.
 187,68%
 195,38%
 
+Il riscatto è possibile fino al compimento del 65° anno di età.
+
+59
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
 Esempio:
 Età
@@ -4701,8 +4641,6 @@ Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
 Riscatto massimo all’età di 50 anni, standard (+ 4%):
 
-Fr. 59 570.00
-
 Fr. 477 450.00
 Fr. 119 130.00
 (Fr. 100 000.00 × 119,13%)
@@ -4713,15 +4651,18 @@ Fr. 246 580.00
 ARS max. supplementare piano standard (+4 %) rispetto all’importo
 massimo dell’AV piano standard (senza contributi volontari di risparmio)
 
+60
+
+Fr. 59 570.00
+
 Fr. 119 130.00
 
-61
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
-
-Allegato 3177
+Allegato 3174
 (art. 39 cpv. 2 e 57 cpv. 1)
 
 Tassi di conversione
@@ -4763,19 +4704,18 @@ donne*
 
 * Art. 41a cpv. 2 LPers
 
-177
-
-62
+174
 
 Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 
+61
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
-Allegato 4178
+Allegato 4175
 (art. 60 cpv. 4 lett. a e b)
 
 Rendita transitoria
@@ -4855,9 +4795,6 @@ dell’ottenimento
 della rendita
 
 Mese
-
-178
-
 60
 61
 62
@@ -4919,16 +4856,18 @@ Mese
 4.45
 0.00
 
+Tabella 2: età AVS 64
+175
+
+62
+
 Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 
-63
-
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
-
-Tabella 2: età AVS 64
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 Età all’inizio
 dell’ottenimento
@@ -5061,9 +5000,6 @@ costi complessivi.
 Calcolo:
 Importo secondo le tabelle 1 o 2 × quota del lavoratore × (RT al mese/1000)
 = riduzione a vita della rendita mensile di vecchiaia.
-
-64
-
 a.
 
 età AVS 65:
@@ -5074,13 +5010,14 @@ b.
 età AVS 64:
 197.35 × 0.5 × 2.32 = fr. 228.95
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+II. Riscatto della riduzione della rendita mensile di vecchiaia in caso di
+riduzione a vita immediata (art. 60 cpv. 4 lett. b)
+63
 
 172.220.141.1
 
-II. Riscatto della riduzione della rendita mensile di vecchiaia in caso di
-riduzione a vita immediata (art. 60 cpv. 4 lett. b)
+Consiglio federale e Amministrazione federale
+
 Valori in contanti per il riscatto della riduzione della rendita
 Età
 
@@ -5117,6 +5054,9 @@ tale riduzione con un conferimento unico.
 Calcolo:
 (Fattore secondo il numero II × riduzione mensile [secondo l’esempio 1] × 12)
 = quota del lavoratore = conferimento unico
+
+64
+
 a.
 
 età AVS 65:
@@ -5127,13 +5067,12 @@ b.
 età AVS 64:
 19.099 × 228.95 × 12 = fr. 52 472.60
 
-65
-
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
-Allegato 5179
+Allegato 5176
 (art. 60 cpv. 4 lett. c e 5)
 
 Rendita transitoria
@@ -5214,9 +5153,7 @@ della rendita
 
 Mese
 
-179
-
-66
+176
 
 60
 61
@@ -5282,10 +5219,11 @@ Mese
 Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 
+65
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
 Tabella 2: età AVS 64
 
@@ -5420,6 +5358,9 @@ costi.
 tfmCalcolo:
 Importo secondo le tabelle 1 o 2 × quota del lavoratore × (RT al mese/1000)
 = riduzione a vita della rendita mensile di vecchiaia.
+
+66
+
 a.
 
 età AVS 65:
@@ -5430,11 +5371,10 @@ b.
 età AVS 64:
 246.95 × 0.5 × 2.32 = fr. 286.45
 
-67
-
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 II. Riduzione della rendita per superstiti (art. 60 cpv. 5)
 Tasso di riduzione della riduzione a vita a contare dal
@@ -5493,17 +5433,16 @@ fr. 318.80.
 
 4.
 
-68
-
 La rendita di vecchiaia ridotta ammonta quindi a fr. 5681.20 (fr. 6000 –
 fr. 318.80), la rendita per superstiti a fr. 3787.45 (⅔ della rendita di vecchiaia ridotta).
 
+67
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
-Allegato 6180
+Allegato 6177
 (art. 103 cpv. 2, 108b cpv. 1 e 108c cpv. 1)
 
 Rendita transitoria
@@ -5584,7 +5523,9 @@ della rendita
 
 Mese
 
-180
+177
+
+68
 
 60
 61
@@ -5650,11 +5591,10 @@ Mese
 Nuovo testo giusta il n. II della Dec. dell’OPC del 15 ott. 2013, approvata dal CF il
 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2947).
 
-69
-
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 Tabella 2: età AVS 64
 
@@ -5785,9 +5725,6 @@ richiesta a contare dal 60° anno di età.
 Calcolo:
 Fattore secondo le tabelle 1 o 2 × (RT al mese/1000) = riduzione a vita della rendita
 mensile di vecchiaia.
-
-70
-
 a.
 
 Età AVS 65:
@@ -5798,10 +5735,11 @@ b.
 Età AVS 64:
 149.30 × 2.21 = fr. 329.95
 
+69
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
 II. Riduzione a vita della rendita mensile di vecchiaia insorta tra il
 1° luglio 2008 e il 30 giugno 2012 a partire dal raggiungimento dell’età
@@ -5875,18 +5813,6 @@ Mese
 39.10
 0.00
 
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-65
-
 6
 
 7
@@ -5941,6 +5867,18 @@ Mese
 5.60
 0.00
 
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+65
+
 Tabella 2: età AVS 64
 
 Età all’inizio
@@ -5948,6 +5886,9 @@ dell’ottenimento
 della rendita
 
 Mese
+
+70
+
 60
 61
 62
@@ -6002,11 +5943,10 @@ Mese
 38.15
 0.00
 
-71
-
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 Età all’inizio
 dell’ottenimento
@@ -6078,9 +6018,6 @@ La rendita transitoria ammonta a fr. 26 520.– all’anno (fr. 2210.– al mese
 Calcolo:
 Importo secondo le tabelle 1 o 2 × quota del datore di lavoro × (RT al mese/1000)
 = riduzione a vita della rendita mensile di vecchiaia.
-
-72
-
 a.
 
 età AVS 65:
@@ -6091,10 +6028,11 @@ b.
 età AVS 64:
 280.30 × 0.5 × 2.21 = fr. 309.75
 
+71
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
 III. Riduzione a vita della rendita mensile di vecchiaia insorta tra il
 1° luglio 2012 e il 31 dicembre 2014 a partire dal raggiungimento
@@ -6168,18 +6106,6 @@ Mese
 36.30
 0.00
 
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-65
-
 6
 
 7
@@ -6234,6 +6160,18 @@ Mese
 5.20
 0.00
 
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+65
+
 Tabella 2: età AVS 64
 
 Età all’inizio
@@ -6241,6 +6179,9 @@ dell’ottenimento
 della rendita
 
 Mese
+
+72
+
 60
 61
 62
@@ -6295,11 +6236,10 @@ Mese
 37.40
 0.00
 
-73
-
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 Età all’inizio
 dell’ottenimento
@@ -6373,9 +6313,6 @@ costi.
 Calcolo:
 Importo secondo le tabelle 1 o 2 × quota del lavoratore × (RT al mese/1000)
 = riduzione a vita della rendita mensile di vecchiaia.
-
-74
-
 a.
 
 età AVS 65:
@@ -6386,12 +6323,13 @@ b.
 età AVS 64:
 271.95 × 0.5 × 2.32 = fr. 315.45
 
+73
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
-Allegato 6a181
+Allegato 6a178
 (art. 3a, 36 cpv. 2 lett. a, 36a cpv. 1 e 2 lett. abis)
 
 Piani previdenziali
@@ -6416,7 +6354,9 @@ I. Contributi di risparmio
 di risparmio:
 a.
 
-181
+178
+
+74
 
 piano standard, per gli impiegati fino alla classe di stipendio 23 compresa:
 Graduazione
@@ -6472,12 +6412,12 @@ il 14 giu. 2013 (RU 2013 1783). Nuovo testo giusta il n. iI della Dec. dell’OP
 del 25 nov. 2015, approvata dal CF il 3 giu. 2016, in vigore dal 1° gen. 2017
 (RU 2016 1789).
 
-75
-
 172.220.141.1
-b.
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
+
+b.
 
 piano per i quadri, per gli impiegati a partire dalla classe di stipendio 24:
 Graduazione
@@ -6639,16 +6579,14 @@ datore di lavoro
 
 3 Ai piani previdenziali degli impiegati del DFAE soggetti all’obbligo del trasferimento e del personale della DSC soggetto a rotazione si applicano i seguenti contributi di risparmio:
 
-76
+75
 
 172.220.141.1
-
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
-
 a.
 
 b.
+
+Consiglio federale e Amministrazione federale
 
 piano standard, per gli impiegati fino alla classe di stipendio 23 compresa:
 Graduazione
@@ -6781,13 +6719,15 @@ Variante 2
 1,0
 1,0
 
+76
+
 1,0
 2,0
-77
 
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 III. Riscatto
 1 Nel corso della durata assicurativa di uno dei piani di previdenza dei militari di
@@ -7246,12 +7186,11 @@ GA) + 4%
 453,89
 472,83
 
-78
+77
 
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
 Esempio:
 Età
@@ -7340,16 +7279,17 @@ risparmio del 2% rispetto al riscatto massimo nel piano standard
 
 Fr. 223 120.00
 
-79
-
-172.220.141.1
-
-Consiglio federale e Amministrazione federale
-
 2 Durante l’assicurazione in uno dei piani di previdenza dei membri del Corpo delle
 
 guardie di confine un riscatto è possibile entro i limiti stabiliti della LPP fino al
 compimento del 60° anno di età secondo la seguente tabella:
+78
+
+172.220.141.1
+
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
+
 Standard
 
 Quadri
@@ -7578,8 +7518,6 @@ GA) + 4%
 348,47
 362,14
 
-80
-
 ,
 
 Età
@@ -7626,14 +7564,10 @@ GA) + 4%
 35 158,52
 36 175,39
 37 193,31
-38
-213,04
-39
-232,48
-40
-253,17
-41
-273,25
+38 213,04
+39 232,48
+40 253,17
+41 273,25
 42 294,84
 43 316,90
 44 339,39
@@ -7780,10 +7714,11 @@ GA) + 4%
 
 ,
 
+79
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
 Esempio:
 Età
@@ -7858,8 +7793,6 @@ Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
 Riscatto massimo all’età di 50 anni, standard ARS (+2%):
 
-Fr. 92 890.00
-
 Fr. 521 730.00
 Fr. 159 230.00
 (Fr. 100 000.00 × 159,23%)
@@ -7871,13 +7804,16 @@ Riscatto massimo nel piano standard, se vengono versati contributi
 supplementari di risparmio del datore di lavoro e contributi volontari di
 risparmio del 2%, rispetto al riscatto massimo nel piano standard
 
-Fr. 159 230.00
+80
 
-81
+Fr. 92 890.00
+
+Fr. 159 230.00
 
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 3 Durante l’assicurazione in uno dei piani di previdenza degli impiegati del DFAE
 
@@ -7911,42 +7847,24 @@ GA)
 89,60
 31
 99,26
-32
-108,85
-33
-118,42
-34
-127,97
-35
-137,54
-36
-150,62
-37
-163,67
-38
-176,70
-39
-189,74
-40
-201,44
-41
-213,22
-42
-225,11
-43
-240,41
-44
-261,39
-45
-272,92
-46
-292,07
-47
-311,27
-48
-337,00
-49
-367,34
+32 108,85
+33 118,42
+34 127,97
+35 137,54
+36 150,62
+37 163,67
+38 176,70
+39 189,74
+40 201,44
+41 213,22
+42 225,11
+43 240,41
+44 261,39
+45 272,92
+46 292,07
+47 311,27
+48 337,00
+49 367,34
 50 398,27
 51 429,82
 52 461,99
@@ -7964,8 +7882,6 @@ GA)
 64 974,78
 65 1025,24
 66 1076,69
-
-82
 
 Quadri
 ARS max.
@@ -8324,10 +8240,11 @@ CSDL
 254,02
 261,03
 
+81
+
 172.220.141.1
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+Consiglio federale e Amministrazione federale
 
 Esempio:
 Età
@@ -8402,8 +8319,6 @@ Avere di vecchiaia accumulato all’età di 50 anni:
 Differenza:
 Riscatto massimo all’età di 50 anni, standard ARS (var. 1):
 
-Fr. 82 230.00
-
 Fr. 398 270.00
 Fr. 106 410.00
 (Fr. 100 000.00 × 106,41%)
@@ -8415,15 +8330,18 @@ Riscatto massimo nel piano standard, se vengono versati contributi
 supplementari di risparmio del datore di lavoro e contributi volontari di
 risparmio (var. 1), rispetto al riscatto massimo nel piano standard
 
+82
+
+Fr. 82 230.00
+
 Fr. 106 410.00
 
-83
+Impiegati e beneficiari di rendite della Cassa di previdenza
+della Confederazione. R di previdenza
 
 172.220.141.1
 
-Consiglio federale e Amministrazione federale
-
-Allegato 7182
+Allegato 7179
 (art. 5)
 
 Elenco delle abbreviazioni
@@ -8511,23 +8429,22 @@ LPers
 Legge del 24 marzo 2000 sul personale federale,
 RS 172.220.1
 
-LPGA
-
-Legge federale del 6 ottobre 2000 sulla parte generale del
-diritto delle assicurazioni sociali, RS 830.1
-
-182
-
-84
+179
 
 Nuovo testo giusta il n. II della Dec. dell’OPC del 21 giu. 2011, approvata dal CF
 il 19 ott. 2011 (RU 2012 2069). Aggiornato dai n. II cpv. 2 delle Dec. dell’OPC
 del 21 mag. 2013, approvata dal CF il 14 giu. 2013 (RU 2013 1783) e del 6 set. 2016, approvata dal CF il 10 mag. 2017, in vigore dal 1° gen. 2017 (RU 2017 3279).
 
-Impiegati e beneficiari di rendite della Cassa di previdenza
-della Confederazione. R
+83
 
 172.220.141.1
+
+Consiglio federale e Amministrazione federale
+
+LPGA
+
+Legge federale del 6 ottobre 2000 sulla parte generale del
+diritto delle assicurazioni sociali, RS 830.1
 
 LPP
 
@@ -8606,10 +8523,4 @@ Var.
 
 Variante
 
-85
-
-172.220.141.1
-
-86
-
-Consiglio federale e Amministrazione federale
+84
