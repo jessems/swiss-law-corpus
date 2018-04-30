@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "442.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Kulturförderung und die Kulturpflege"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/442.11/versions/1353/show_as_json"
+version: "2018-05-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/442.11/versions/2145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17618"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Kulturförderung und die Kulturpflege
 
-vom 06.08.2002 (Stand 01.01.2017)
+(KulturV)
+
+vom 06.08.2002 (Stand 01.05.2018)
 
 # 1. Organisation
 
@@ -33,7 +35,7 @@ vom 06.08.2002 (Stand 01.01.2017)
 
 <sup>1</sup> Die Kulturkommission besteht aus höchstens neun Mitgliedern. Sie konstituiert sich selbst. Die Leiterin oder der Leiter des Kulturamtes nimmt mit beratender Stimme an den Sitzungen teil. Das Kulturamt führt das Sekretariat. \*
 
-<sup>2</sup> Sie berät das Departement und den Regierungsrat in allen wichtigen Fragen der Kulturförderung und der Kulturpflege und nimmt Stellung zu Beiträgen aus dem Lotteriefonds von mehr als Fr. 200 000.–, soweit der Beitrag ihren Sachbereich betrifft. Sie beobachtet den Kulturbetrieb im Kanton und erstattet dem Departement jährlich Bericht. \*
+<sup>2</sup> Sie berät das Departement und den Regierungsrat in allen wichtigen Fragen der Kulturförderung und der Kulturpflege und nimmt Stellung zu Beiträgen aus dem Lotteriefonds von mehr als Fr. 200'000, soweit der Beitrag ihren Sachbereich betrifft. Sie beobachtet den Kulturbetrieb im Kanton und erstattet dem Departement jährlich Bericht. \*
 
 <sup>3</sup> Sie gibt sich eine Geschäftsordnung, die vom Regierungsrat zu genehmigen ist.
 
@@ -43,7 +45,9 @@ vom 06.08.2002 (Stand 01.01.2017)
 
 <sup>1</sup> Die Kulturstiftung des Kantons Thurgau ergänzt im Sinne von § 4 des Gesetzes[^2] die staatliche Kulturförderung im Bereich des zeitgenössischen Kulturschaffens. Sie unterstützt dabei insbesondere Projekte, die sich um neue Formen und Inhalte bemühen, welche die Kenntnis und das Verständnis bezüglich der Gegenwartskultur erweitern und Kulturschaffende aus verschiedenen Bereichen zu einer gemeinsamen Arbeit zusammenführen.
 
-<sup>2</sup> Der Regierungsrat erlässt die Stiftungsurkunde, wählt den Stiftungsrat und bewilligt die der Kulturstiftung jährlich zur Verfügung stehenden Mittel.
+<sup>2</sup> Der Regierungsrat erlässt die Stiftungsurkunde und wählt den Stiftungsrat. \*
+
+<sup>2<sup>bis</sup></sup> Die Finanzierung der Kulturstiftung erfolgt mit Mitteln aus dem Lotteriefonds. Sie wird jeweils auf vier Jahre festgesetzt. \*
 
 <sup>3</sup> Die Kulturstiftung hat dem Regierungsrat über ihre Tätigkeit jährlich Bericht zu erstatten.
 
@@ -97,6 +101,8 @@ ABl. 32/2002
 | § 3 | 20.12.2005 | 24.12.2005 | geändert | 51/2005 |
 | § 3 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
 | § 3 Abs. 2 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 4 Abs. 2 | 03.04.2018 | 01.05.2018 | geändert | 14/2018 |
+| § 4 Abs. 2<sup>bis</sup> | 03.04.2018 | 01.05.2018 | eingefügt | 14/2018 |
 | § 5 | 20.12.2005 | 24.12.2005 | geändert | 51/2005 |
 | § 5 Abs. 2 | 29.09.2015 | 01.01.2017 | geändert | 40/2015 |
 | § 6 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
@@ -104,7 +110,7 @@ ABl. 32/2002
 | § 6a Abs. 1 | 29.09.2015 | 01.01.2017 | geändert | 40/2015 |
 | § 6b | 29.09.2015 | 01.01.2017 | eingefügt | 40/2015 |
 
-[^1]: 442.1
-[^2]: 442.1
-[^3]: 935.523
+[^1]: RB 442.1
+[^2]: RB 442.1
+[^3]: RB 935.523
 [^4]: Änderung bisherigen Rechtes, ABl. 2005, Seite 2775 f.
