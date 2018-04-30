@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/65691/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/65693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Aufgaben und Gliederung der
 Departemente
-vom 4. Juni 2002 (Stand 1. Januar 2017)
+vom 4. Juni 2002 (Stand 1. Mai 2018)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
 vom 2. Dezember 20011),
@@ -137,8 +137,7 @@ allgemeine Verwaltungsgebühren, Salzregal,
 d. * Steuerverwaltung:
 1.
 Steuern,
-2.
-Grundstückschätzung,
+2. * nichtlandwirtschaftliche Grundstückschätzung,
 3. * …
 e. * Gesundheitsamt:
 1. * Gesundheitsvorsorge (eingeschlossen Krankheitsbekämpfung,
@@ -306,7 +305,9 @@ Statistik,
 9. * Grundbuch und Vermessung,
 10. * GIS-Koordination, Landinformationssystem,
 11. * Öffentlicher Verkehr mit: Planung und Umsetzung der Leistungen des öffentlichen Verkehrs (Infrastruktur, Rollmaterial und
-Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen, Angebotsbestellungen und -vereinbarungen, Fahrplanwesen, Tarifverbund;
+Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen,
+Angebotsbestellungen und -vereinbarungen, Fahrplanwesen,
+Tarifverbund;
 6
 
 133.111
@@ -353,14 +354,12 @@ Allgemeine und ökologische Direktzahlungen mit: Agrardatenerhebung,
 133.111
 7.
 
-8.
-9.
-
 Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Abfallbewirtschaftung, Sonderabfälle, wassergefährdende Flüssigkeiten, qualitativer und
 quantitativer Gewässerschutz, Bodenschutz, umweltgefährdende Stoffe, Organismen,
+8.
 Fischerei,
-Gewässernutzung, Wärmenutzung aus Wasser und Boden.
-
+9. * Gewässernutzung, Wärmenutzung aus Wasser und Boden;
+10. * landwirtschaftliche Grundstückschätzung.
 2
 
 Dem Volkswirtschaftsdepartement ist zugewiesen:
@@ -408,7 +407,6 @@ berufliche Grundausbildung, Berufsmaturität,
 berufsorientierte und allgemeine Weiterbildung,
 4.
 Berufs- und Weiterbildungsberatung;
-
 8
 
 133.111
@@ -569,15 +567,16 @@ Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 86, Ziff. 1),
 des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft
 seit 1. Januar 2013 (OGS 2012, 48),
 - Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft
-seit 1. Februar 2013 (OGS 2012, 69 und 2013, 2)
+seit 1. Februar 2013 (OGS 2012, 69 und 2013, 2),
 - Ausführungsbestimmungen zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 21. Mai 2013, in Kraft
 12
 
 133.111
 seit 1. Januar 2014 (OGS 2013, 28),
 - Nachtrag vom 25. Oktober 2016, in Kraft seit 1. November 2016 (OGS
-2016, 56)
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+2016, 56),
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
+- Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7)
 
 13
 
@@ -1560,6 +1559,30 @@ OGS 2016, 56
 
 01.01.2017
 
+geändert
+
+OGS 2016, 64
+
+10.04.2018
+
+01.05.2018
+
+geändert
+
+OGS 2018, 7
+
+10.04.2018
+
+01.05.2018
+
+geändert
+
+OGS 2018, 7
+
+10.04.2018
+
+01.05.2018
+
 Art. 3 Abs. 1,
 b., 8.
 Art. 2 Abs. 1,
@@ -1584,10 +1607,16 @@ Art. 3 Abs. 1, c.,
 3.
 Art. 3 Abs. 1, f.,
 8.
+Art. 2 Abs. 1,
+d., 2.
+Art. 4 Abs. 1,
+d., 9.
+Art. 4 Abs. 1,
+d., 10.
 
-geändert
+eingefügt
 
-OGS 2016, 64
+OGS 2018, 7
 
 18
 
@@ -1626,6 +1655,8 @@ Art. 2 Abs. 1, c.,
 9.
 Art. 2 Abs. 1, d.
 Art. 2 Abs. 1,
+d., 2.
+Art. 2 Abs. 1,
 d., 3.
 Art. 2 Abs. 1,
 d., 3.
@@ -1640,8 +1671,6 @@ Art. 2 Abs. 2
 Art. 2 Abs. 2
 Art. 3
 Art. 3 Abs. 1
-Art. 3 Abs. 1,
-a., 1.
 
 04.06.2002
 10.06.2008
@@ -1724,15 +1753,23 @@ geändert
 OGS 2012, 8
 
 21.09.2004
-10.06.2008
+10.04.2018
 
 01.01.2005
-01.07.2008
+01.05.2018
 
 geändert
 geändert
 
 OGS 2004, 57
+OGS 2018, 7
+
+10.06.2008
+
+01.07.2008
+
+geändert
+
 OGS 2008, 49
 
 13.03.2012
@@ -1775,10 +1812,8 @@ OGS 2012, 24
 10.06.2008
 10.06.2008
 10.06.2008
-10.06.2008
 
 01.01.2006
-01.07.2008
 01.07.2008
 01.07.2008
 01.07.2008
@@ -1787,10 +1822,8 @@ geändert
 geändert
 Titel geändert
 geändert
-geändert
 
 OGS 2005, 70
-OGS 2008, 49
 OGS 2008, 49
 OGS 2008, 49
 OGS 2008, 49
@@ -1809,6 +1842,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 3 Abs. 1,
+a., 1.
 Art. 3 Abs. 1,
 a., 1.
 Art. 3 Abs. 1, b.
@@ -1848,8 +1883,14 @@ Art. 3 Abs. 1, c.,
 Art. 3 Abs. 1, d.
 Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
-Art. 3 Abs. 1, f.,
-1.
+
+10.06.2008
+
+01.07.2008
+
+geändert
+
+OGS 2008, 49
 
 11.08.2009
 
@@ -1998,22 +2039,18 @@ OGS 2016, 56
 16.06.2003
 21.09.2004
 10.06.2008
-26.06.2012
 
 01.06.2003
 01.01.2005
 01.07.2008
-01.01.2013
 
 aufgehoben
 geändert
 aufgehoben
-geändert
 
 OGS 2003, 23
 OGs 2004, 57
 OGS 2008, 49
-OGS 2012, 48
 
 20
 
@@ -2029,6 +2066,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 3 Abs. 1, f.,
+1.
 Art. 3 Abs. 1, f.,
 2.
 Art. 3 Abs. 1, f.,
@@ -2069,8 +2108,14 @@ Art. 4 Abs. 1,
 b., 8.
 Art. 4 Abs. 1,
 b., 9.
-Art. 4 Abs. 1,
-b., 10.
+
+26.06.2012
+
+01.01.2013
+
+geändert
+
+OGS 2012, 48
 
 21.09.2004
 
@@ -2232,14 +2277,6 @@ eingefügt
 
 OGS 2005, 70
 
-18.10.2005
-
-01.01.2006
-
-eingefügt
-
-OGS 2005, 70
-
 21
 
 133.111
@@ -2254,6 +2291,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 4 Abs. 1,
+b., 10.
 Art. 4 Abs. 1,
 b., 11.
 Art. 4 Abs. 1, c.,
@@ -2276,6 +2315,10 @@ Art. 4 Abs. 1,
 d., 3.
 Art. 4 Abs. 1,
 d., 4.
+Art. 4 Abs. 1,
+d., 9.
+Art. 4 Abs. 1,
+d., 10.
 Art. 4 Abs. 2, b.
 Art. 4 Abs. 2, b.
 Art. 5 Abs. 1, b.
@@ -2289,13 +2332,14 @@ Art. 6 Abs. 1, a.
 Art. 6 Abs. 1, a.
 Art. 6 Abs. 1,
 a., 1.
-Art. 6 Abs. 1,
-a., 2.
-Art. 6 Abs. 1,
-b., 5.
-Art. 6 Abs. 1,
-b., 7.
-Art. 6 Abs. 1, c.
+
+18.10.2005
+
+01.01.2006
+
+eingefügt
+
+OGS 2005, 70
 
 14.12.2010
 
@@ -2385,6 +2429,22 @@ aufgehoben
 
 OGS 2008, 49
 
+10.04.2018
+
+01.05.2018
+
+geändert
+
+OGS 2018, 7
+
+10.04.2018
+
+01.05.2018
+
+eingefügt
+
+OGS 2018, 7
+
 18.10.2005
 10.06.2008
 09.02.2010
@@ -2437,38 +2497,6 @@ OGS 2005, 70
 OGS 2008, 49
 OGS 2010, 96
 
-20.10.2009
-
-01.12.2009
-
-aufgehoben
-
-OGS 2009, 48
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
-OGS 2010, 96
-
-14.12.2010
-
-01.01.2011
-
-aufgehoben
-
-OGS 2010, 96
-
-20.10.2009
-
-01.12.2009
-
-geändert
-
-OGS 2009, 48
-
 22
 
 133.111
@@ -2483,6 +2511,13 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 6 Abs. 1,
+a., 2.
+Art. 6 Abs. 1,
+b., 5.
+Art. 6 Abs. 1,
+b., 7.
+Art. 6 Abs. 1, c.
 Art. 6 Abs. 1, c.,
 12.
 Art. 6 Abs. 1, c.,
@@ -2513,6 +2548,34 @@ d., 7.
 
 aufgehoben
 
+OGS 2009, 48
+
+14.12.2010
+
+01.01.2011
+
+geändert
+
+OGS 2010, 96
+
+14.12.2010
+
+01.01.2011
+
+aufgehoben
+
+OGS 2010, 96
+
+20.10.2009
+20.10.2009
+
+01.12.2009
+01.12.2009
+
+geändert
+aufgehoben
+
+OGS 2009, 48
 OGS 2009, 48
 
 20.10.2009
