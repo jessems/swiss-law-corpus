@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.41.5"
 title: "RÈGLEMENT sur le Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée"
 lang: "fr"
-version: "2014-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/562fffa3-6cb6-464a-9c2b-3c139e111091/html"
+version: "2018-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/850.41.5?id=a0bfc2de-4f17-4295-851e-0a48eae12e89"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22225"
 format: "portal-html"
 ---
@@ -23,7 +23,7 @@ vu la loi du 17 novembre 1924 relative à la mise en vigueur dans le canton de l
 
 vu la loi du 4 mai 2004 sur la protection des mineurs (LProMin)[^2]
 
-vu les préavis du Département de la santé et de l'action sociale et du Département de la formation, de la jeunesse et de la culture
+vu les préavis du Département de la santé et de l'action sociale et du Département de la formation, de la jeunesse et de la culture[^3]
 
 arrête
 
@@ -47,13 +47,13 @@ arrête
 
 <sup>1</sup> Les sommes prélevées sur la partie du Fonds dédiée à la protection de la jeunesse et à l'enfance malheureuse et abandonnée sont versées à des institutions d'utilité publique pour enfants et adolescents ou servent à soutenir des activités de prévention en faveur de la jeunesse, notamment dans les domaines de l'information, de la formation et de la recherche.
 
-###### Art. 4 Autorités compétentes[^3]
+###### Art. 4 Autorités compétentes[^4]
 
 <sup>1</sup> Les décisions prises en vertu de l'article 3 sont de la compétence :
 
-- a. du chef du service en charge de la protection de la jeunesse jusqu'à CHF 200'000.- ;
-- b. du chef du département en charge de la protection des mineurs jusqu'à CHF 500'000.- ;
-- c. du Conseil d'Etat au-delà de CHF 500'000.-.
+- a. du chef du service en charge de la protection de la jeunesse[^3] jusqu'à CHF 100'000.- ;
+- b. du chef du département en charge de la protection des mineurs[^3] jusqu'à CHF 250'000.- ;
+- c. du Conseil d'Etat au-delà de CHF 250'000.-.
 
 # Section III Allocations aux orphelins ayant fait l'objet d'un placement par l'Etat
 
@@ -61,12 +61,12 @@ arrête
 
 <sup>1</sup> Pour marquer, par un geste symbolique, la reconnaissance par le Conseil d'Etat de la précarité et de la grave souffrance liées au placement de certains orphelins par l'Etat jusqu'à la fin des années 1970, un montant de CHF 250'000.- issu de la liquidation de la Fondation Dr Ernest-Alfred Correvon est exclusivement destiné au versement d'allocations aux orphelins ayant subi un placement.
 
-###### Art. 6 Décision du Conseil d'Etat et demande[^4]
+###### Art. 6 Décision du Conseil d'Etat et demande[^5]
 
 <sup>1</sup> Le Conseil d'Etat alloue un montant, sur la base du préavis d'une commission instituée à cet effet, au requérant qui :
 
 - a. faisait partie des orphelins qui ont fait l'objet de placements par l'Etat avant 1980, et
-- b. est en principe, au moment de la demande, dépendant du revenu d'insertion au sens de la loi sur l'action sociale vaudoise du 2 décembre 2003[^5] ou de prestations complémentaires AVS/AI au sens de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires AVS/AI[^6] .
+- b. est en principe, au moment de la demande, dépendant du revenu d'insertion au sens de la loi sur l'action sociale vaudoise du 2 décembre 2003[^6] ou de prestations complémentaires AVS/AI au sens de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires AVS/AI[^7] .
 
 <sup>2</sup> Il décide si ce montant sera versé en une fois ou réparti en plusieurs versements successifs.
 
@@ -78,7 +78,7 @@ arrête
 
 <sup>2</sup> La Chancellerie d'Etat transmet le dossier complet à la Commission de préavis.
 
-###### Art. 8 …[^7]
+###### Art. 8 …[^8]
 
 ###### Art. 9 Exécution des décisions
 
@@ -88,7 +88,7 @@ arrête
 
 ###### Art. 10
 
-<sup>1</sup> Le Fonds est administré par le service en charge de la protection de la jeunesse ; il est géré par le département en charge des finances.
+<sup>1</sup> Le Fonds est administré par le service en charge de la protection de la jeunesse[^3] ; il est géré par le département en charge des finances[^3].
 
 <sup>2</sup> Le service en charge de la protection de la jeunesse adresse chaque année, à l'échéance du bouclement des comptes, un rapport au Conseil d'Etat le renseignant sur l'utilisation du Fonds. Une copie de ce rapport est adressée au Service d'analyse et de gestion financières.
 
@@ -110,9 +110,9 @@ arrête
 
 [^1]: Loi du 17.11.1924 relative à la mise en vigueur, dans le canton, de la loi fédérale du 08.06.1923 sur les loteries et paris professionnels (BLV 935.53)
 [^2]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^3]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^4]: Historique: Modif. 1 du 09.04.2014 (Modification Al. 3; entrée en vigueur au 01.05.2014)
-[^5]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^6]: Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
-[^7]: Historique: Modif. 1 du 09.04.2014 (Abrogation Art. 8; entrée en vigueur au 01.05.2014)
-[^8]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^5]: Historique: Modif. 1 du 09.04.2014 (Modification Al. 3; entrée en vigueur au 01.05.2014)
+[^6]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^7]: Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[^8]: Historique: Modif. 1 du 09.04.2014 (Abrogation Art. 8; entrée en vigueur au 01.05.2014)
