@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.617"
 title: "Reglement der Justizleitung über Akteneinsicht und Archivierung"
 lang: "de"
-version: "2017-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.617/versions/2418/show_as_json"
+version: "2018-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.617/versions/2587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1795"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Justizleitung über Akteneinsicht und Archivierung
 
-Vom 28.04.2017 (Stand 01.07.2017)
+Vom 28.04.2017 (Stand 01.05.2018)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -287,7 +287,9 @@ beschliesst:
 - c) Akten der Anwaltskommission in Verfahren, in denen ein dauerndes Berufsausübungsverbot ausgesprochen wurde,
 - d) Akten im Kindesschutzrecht und in Verfahren betreffend fürsorgerische Unterbringung nach Abschluss der Massnahme.
 
-<sup>6</sup> Protokollbände und Akten von Verfahren, in denen eine Freiheitsstrafe wegen unverjährbarer Verbrechen gemäss Art. 101 StGB ausgesprochen wurde, dürfen nicht vernichtet werden.
+<sup>6</sup> Protokollbände und Akten von Verfahren, in denen eine Freiheitsstrafe wegen unverjährbarer Verbrechen gemäss Art. 101 StGB ausgesprochen wurde, dürfen nicht vernichtet werden. Protokollbände werden nach 25 Jahren an das Staatsarchiv zur sicheren und immerwährenden Aufbewahrung abgegeben. \*
+
+<sup>7</sup> Hinterlegte Patientenverfügungen und Vorsorgeaufträge, die noch nicht vollzogen sind, werden 120 Jahre nach Geburt der verfügenden beziehungsweise auftraggebenden Person ausgeschieden. Sie können früher ausgeschieden werden, wenn dem Gericht der Tod der betroffenen Person bekannt wird. \*
 
 ###### § 34 Ablieferung an das Staatsarchiv
 
@@ -330,12 +332,16 @@ Urs Hodel
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 28.04.2017 | 01.07.2017 | Erlass | Erstfassung | 2017/5-19 |
+| 12.03.2018 | 01.05.2018 | § 33 Abs. 6 | geändert | 2018/3-04 |
+| 12.03.2018 | 01.05.2018 | § 33 Abs. 7 | eingefügt | 2018/3-04 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.04.2017 | 01.07.2017 | Erstfassung | 2017/5-19 |
+| § 33 Abs. 6 | 12.03.2018 | 01.05.2018 | geändert | 2018/3-04 |
+| § 33 Abs. 7 | 12.03.2018 | 01.05.2018 | eingefügt | 2018/3-04 |
 
 [^1]: SAR 155.200
 [^2]: SAR 150.700
