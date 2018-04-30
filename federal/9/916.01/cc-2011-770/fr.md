@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20180401-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er avril 2018)
+du 26 octobre 2011 (Etat le 1er mai 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7957,26 +7957,26 @@ douane par tarifaire
 0.70
 3.70
 0.00
-1.00 *
-1.00 *
-1.10 *
-2.30
+1.00
+1.00
+1.10
+2.05 *
 42.00
 0.00
-10.00 *
-18.00
-18.00
+8.00 *
+15.00 *
+15.00 *
 0.20
-18.00
+15.00 *
 3.00
-0.30 *
+0.30
 57.00
+15.00 *
+21.00
+17.00
+20.00
+20.00
 18.00
-21.00 *
-17.00 *
-20.00 *
-20.00 *
-18.00 *
 18.00
 
 0508.0091
@@ -8044,23 +8044,23 @@ douane par tarifaire
 40.00
 55.00
 51.50
-18.00
+15.00 *
 0.00
 43.00
-1.00 *
+0.80 *
 0.00
 0.00
-18.00
+15.00 *
 0.00
 0.10
-18.00
-18.00
-10.00 *
-23.55 *
 15.00 *
-18.00 *
+15.00 *
+10.00
+22.85 *
+15.00
+18.00
 17.00
-17.00 *
+17.00
 20.00
 
 0511.9110
@@ -8109,7 +8109,7 @@ douane par tarifaire
 [1]
 
 0.00
-10.00 *
+8.00 *
 8.00
 9.00
 0.90
@@ -8124,28 +8124,28 @@ douane par tarifaire
 0.00
 0.00
 0.00
-18.00
-18.00
-18.00
-5.00
-10.00
-18.00
-2.50 *
-18.00
-18.00
-18.00
+15.00 *
+15.00 *
+15.00 *
+4.50 *
+9.00 *
+15.00 *
+2.00 *
+15.00 *
+15.00 *
+15.00 *
 3.00
 0.00
-18.00
-10.00 *
-18.00
-0.30 *
-16.00 *
+15.00 *
+10.00
+15.00 *
+0.30
+14.00 *
 1.70
-17.00 *
+15.00 *
 20.00
-17.00 *
-18.00 *
+17.00
+18.00
 
 0511.9911
 0712.9070
@@ -8193,7 +8193,7 @@ douane par
 [1]
 
 3.70
-10.00 *
+8.00 *
 8.00
 0.90
 9.00
@@ -8208,31 +8208,31 @@ douane par
 0.00
 0.00
 3.70
-10.00 *
-10.00 *
-11.00 *
-0.30
-1.50
+10.00
+10.00
+11.00
+0.25 *
+1.35 *
 0.00
-18.00
+15.00 *
 0.00
 0.00
 7.00
 0.10
-18.00
-10.00 *
-0.30 *
-1.80
-17.00 *
-29.00
-21.00 *
-25.00 *
+15.00 *
+10.00
+0.30
+1.50 *
+17.00
+26.00 *
+21.00
+24.00 *
 0.00
-17.00 *
-19.00
+17.00
+18.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 mars 2018, en vigueur depuis le
-1er avr. 2018 (RO 2018 1347).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 avr. 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1581).
 
 916.01
 
@@ -8302,9 +8302,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-23.30
+22.95 *
 9.00
-23.30
+22.95 *
 2.70
 11.00
 1.70
@@ -8418,9 +8418,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-18.00 *
-26.95 *
 18.00
+25.55 *
+17.00 *
 0.00
 0.00
 1.70
@@ -8433,10 +8433,10 @@ douane par tarifaire
 6.70
 0.10
 50.05
-5.00 *
+5.00
 0.10
 60.00
-5.00 *
+5.00
 0.10
 60.00
 0.00
@@ -8461,7 +8461,7 @@ douane par tarifaire
 0.65
 2.70
 9.70
-1.00
+2.00 *
 0.00
 0.00
 0.00
@@ -8535,8 +8535,8 @@ douane par tarifaire
 [1]
 
 20.00
-18.00 *
-16.00 *
+18.00
+16.00
 8.70
 19.70
 1.70
@@ -8577,7 +8577,7 @@ douane par tarifaire
 13.70
 5.70
 0.00
-2.00
+3.00 *
 0.00
 0.00
 0.00
@@ -8666,10 +8666,10 @@ douane par
 0.00
 0.10
 52.90
-5.00 *
+5.00
 0.10
 52.90
-5.00 *
+5.00
 0.10
 58.30
 1.70
@@ -8693,7 +8693,7 @@ douane par
 1.35
 0.00
 0.00
-1.00
+2.00 *
 0.00
 0.00
 0.00
@@ -8749,13 +8749,13 @@ douane par tarifaire
 0.00
 0.00
 0.00
-1.00
+0.00 *
 0.00
 0.00
 15.00
 0.00
 0.00
-0.00 *
+0.00
 11.70
 8.70
 0.00
@@ -8797,16 +8797,16 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00 *
+0.00
 8.70
 15.00
 0.00
-6.00 *
+6.00
 0.00
-0.00 *
 0.00
-5.00 *
-161.30 *
+0.00
+5.00
+161.25 *
 11.70
 0.00
 
@@ -8848,12 +8848,12 @@ douane par tarifaire
 0.00
 14.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 2.70
 0.00
-6.55 *
+5.80 *
 17.70
 
 1513.2991
@@ -8898,8 +8898,8 @@ douane par
 0.00
 0.00
 0.00
-6.55 *
-6.55 *
+5.80 *
+5.80 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
