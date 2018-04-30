@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.617"
 title: "Reglement der Justizleitung über Akteneinsicht und Archivierung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/6612/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/6613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1795"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Reglement
 der Justizleitung über Akteneinsicht und Archivierung
-Vom 28. April 2017 (Stand 1. Juli 2017)
+Vom 28. April 2017 (Stand 1. Mai 2018)
 
 Die Justizleitung des Kantons Aargau,
 gestützt auf § 29 Abs. 2 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember
@@ -79,12 +79,11 @@ vorbehalten.
 
 § 4
 Einsicht in Entscheide und Urteile
+1
 Die Einsicht in Entscheide und Urteile abgeschlossener Verfahren wird auf Gesuch
 hin gewährt, soweit dem Einsichtsrecht keine überwiegenden privaten oder öffentlichen Interessen entgegenstehen.
 2
 Die Herausgabe von Entscheiden und Urteilen erfolgt in der Regel in anonymisierter Form.
-1
-
 § 5
 Schutzfrist
 Für die übrigen Akten gelten die Schutzfristen gemäss § 46 Abs. 1 und 2 IDAG
@@ -150,7 +149,6 @@ Amtsräumen herausgegeben werden.
 Kosten
 Für Dienstleistungen im Zusammenhang mit dem Akteneinsichtsrecht kann eine
 Gebühr gemäss den geltenden Bestimmungen erhoben werden.
-
 1
 
 3
@@ -241,10 +239,8 @@ c)
 schiedsgerichtliche Prozessakten.
 § 19
 Spezialverwaltungsgericht
-Im Archiv des Spezialverwaltungsgerichts werden seine Akten aufbewahrt.
-
 1
-
+Im Archiv des Spezialverwaltungsgerichts werden seine Akten aufbewahrt.
 § 20
 Schlichtungsstelle für Gleichstellungsfragen
 Die Schlichtungsstelle für Gleichstellungsfragen bewahrt die Akten der Schlichtungsverfahren im Gerichtsarchiv des Spezialverwaltungsgerichts auf. Das Spezialverwaltungsgericht ist für die spätere Vernichtung zuständig.
@@ -478,9 +474,15 @@ Akten im Kindesschutzrecht und in Verfahren betreffend fürsorgerische Unterbrin
 6
 Protokollbände und Akten von Verfahren, in denen eine Freiheitsstrafe wegen
 unverjährbarer Verbrechen gemäss Art. 101 StGB ausgesprochen wurde, dürfen
-nicht vernichtet werden.
+nicht vernichtet werden. Protokollbände werden nach 25 Jahren an das Staatsarchiv
+zur sicheren und immerwährenden Aufbewahrung abgegeben. *
+7
+Hinterlegte Patientenverfügungen und Vorsorgeaufträge, die noch nicht vollzogen
+sind, werden 120 Jahre nach Geburt der verfügenden beziehungsweise auftraggebenden Person ausgeschieden. Sie können früher ausgeschieden werden, wenn dem
+Gericht der Tod der betroffenen Person bekannt wird. *
 § 34
 Ablieferung an das Staatsarchiv
+1
 Nach Ablauf der Aufbewahrungsfrist sind die Akten dem Staatsarchiv zur weiteren
 Aufbewahrung anzubieten. Das Staatsarchiv legt in Absprache mit der anbietepflichtigen Stelle fest, welche Akten ihm abzuliefern sind.
 2
@@ -491,10 +493,14 @@ Die vom Staatsarchiv nicht übernommenen Akten sind zu vernichten.
 4
 Die sachliche Zuständigkeit über den Entscheid von Akteneinsichtsgesuchen liegt
 nach Abgabe der Akten an das Staatsarchiv vollumfänglich beim Staatsarchiv.
-1
+
+10
+
+155.617
 
 § 35
 Verfahren
+1
 Über Anträge auf Archivbereinigung der Schlichtungsbehörde für Miete und
 Pacht sowie der Friedensrichterinnen und Friedensrichter entscheidet die geschäftsführende Bezirksgerichtspräsidentin beziehungsweise der geschäftsführende Bezirksgerichtspräsident. Sie beziehungsweise er teilt die Ausscheidung von Akten
 dem Staatsarchiv mit.
@@ -504,11 +510,6 @@ dem Staatsarchiv mit.
 Über alle übrigen Anträge auf Archivbereinigung entscheidet die Generalsekretärin
 beziehungsweise der Generalsekretär. Die Generalsekretärin beziehungsweise der
 Generalsekretär teilt die Ausscheidung von Akten dem Staatsarchiv mit.
-1
-
-10
-
-155.617
 
 4. Inkrafttreten
 § 36
@@ -524,3 +525,53 @@ Generalsekretär Justiz
 URS HODEL
 
 11
+
+155.617
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+12.03.2018
+12.03.2018
+
+12
+
+Inkrafttreten
+01.05.2018
+01.05.2018
+
+Element
+§ 33 Abs. 6
+§ 33 Abs. 7
+
+Änderung
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2018/3-4
+AGS 2018/3-4
+
+155.617
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 33 Abs. 6
+§ 33 Abs. 7
+
+Beschluss
+12.03.2018
+12.03.2018
+
+Inkrafttreten
+01.05.2018
+01.05.2018
+
+Änderung
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2018/3-4
+AGS 2018/3-4
+
+13
