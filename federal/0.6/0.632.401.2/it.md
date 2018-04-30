@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20170301-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 1° marzo 2017)
+(Stato 1° maggio 2018)
 
 Art. 1
 
@@ -633,7 +633,6 @@ ex .10
 .91
 .99
 ex.99
-
 2203
 2205
 2207
@@ -676,10 +675,9 @@ frutta o di ortaggi o legumi della voce 2009:
 di altri dolcificanti o aromatizzate
 – Birra senz’alcool
 – Altri:
-– – Diversi dai succhi di frutta o di ortaggi o legumi delle voci 2002 e 2009 e
-loro miscele, gassati o diluiti con acqua o con estratti acquosi di tè, erbe, caffè
-o matè e diversi da quelli contenenti componenti del latte delle voci 0401 e
-0402
+– – Diversi dai succhi di frutta o di ortaggi o legumi delle voci 2002 e 2009 e loro
+miscele, gassati o diluiti con acqua o con estratti acquosi di tè, erbe, caffè o
+matè e diversi da quelli contenenti componenti del latte delle voci 0401 e 0402
 Birra di malto
 Vermut ed altri vini di uve fresche preparati con piante o con sostanze aromatiche
 Alcole etilico non denaturato con titolo alcolometrico volumico uguale o superiore
@@ -705,9 +703,6 @@ Tabella III8
 Prezzi interni di riferimento dell’UE e della Svizzera
 Materia prima agricola
 
-Art. 4 par. 1
-Applicato in
-Svizzera
 Prezzo interno
 di riferimento
 svizzero
@@ -730,18 +725,23 @@ Grasso vegetale
 
 10
 
+Art. 4 par. 1
+applicato
+in Svizzera
+
 Art. 3 par. 3
-Applicato
+applicato
 nell’UE
 
-Differenza prezzo Differenza prezzo
-Prezzo interno
+Prezzo interno Differenza prezzo di
 di riferimento
-di riferimento
-di riferimento svizzero/prezzo di svizzero/prezzo di
+riferimento
 dell’UE
-riferimento UE
-riferimento UE
+Svizzera/UE
+
+Differenza prezzo
+di riferimento
+Svizzera/UE
 
 CHF per
 100 kg netti
@@ -755,47 +755,47 @@ CHF per
 € per
 100 kg netti
 
-52.10
+50,55
 –
-42.75
-–
-–
-90.40
-585.00
-396.20
-1010.90
+41,05
 –
 –
-43.25
-–
-
-18.37
-–
-16.35
+92,49
+585,28
+394,17
+1010,24
 –
 –
-40.20
-261.37
-195.08
-368.10
-–
-–
-17.66
+40,93
 –
 
-33.75
-1.20
-26.40
+20,58
+–
+20,28
 –
 –
-50.20
-323.65
-201.10
-642.80
+42,89
+358,72
+195,36
+642,03
 –
-38.00
-25.60
-170.00
+–
+22,50
+–
+
+29,95
+1,20
+20,75
+–
+–
+49,60
+226,55
+198,80
+368,20
+–
+38,00
+18,45
+170,00
 
 0.00
 0.00
@@ -811,8 +811,8 @@ CHF per
 0.00
 0.00
 
-Nuovo testo giusta l’art. 1 lett. b della Dec. n. 1/2017 del Comitato misto UE–Svizzera
-dell’8 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 2149).
+Nuovo testo giusta l’art. 1 lett. a della Dec. n. 1/2018 del Comitato misto UE–Svizzera del
+20 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 1857).
 
 0.632.401.2
 
@@ -829,33 +829,35 @@ netta. Le composizioni standard sono indicate nell’appendice.
 
 b)
 
-Importi di base di materie prime agricole presi in considerazione ai fini del
+Importi di base per le materie prime agricole presi in considerazione ai fini del
 calcolo delle componenti agricole:
 Materia prima agricola
 
 Importo di base applicato in
-Svizzera (art. 3 par. 2)
+Svizzera
+(art. 3 par. 2)
 
 Importo di base applicato
-nell’UE (art. 4 par. 2)
+nell’UE
+(art. 4 par. 2)
 
 CHF per 100 kg netti
 
 € per 100 kg netti
 
-27.20
-1.00
-20.95
+24,40
+1,00
+16,90
 –
 –
-40.90
-262.65
-163.90
-523.90
+40,40
+184,65
+162,00
+300,10
 –
-30.95
-19.90
-138.55
+30,95
+13,35
+138,55
 
 0.00
 0.00
@@ -914,7 +916,8 @@ Osservazioni
 Diverse dal «chutney» di mango liquido
 
 Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
-2006 (RU 2006 1163) e dall’art. 1 lett. c della Dec. n. 1/2017 del Comitato misto UE–Svizzera dell’8 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 2149).
+2006 (RU 2006 1163), dall’art. 1 lett. c della Dec. n. 1/2017 del Comitato misto UE–Svizzera dell’8 feb. 2017 (RU 2017 2149) e dall’art. 1 lett. b della Dec. n. 1/2018 del
+Comitato misto UE–Svizzera del 20 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018 1857).
 RS 632.10, All.
 
 11
@@ -1124,8 +1127,8 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 0405.2010
 
-Con un tenore, in peso,
-di materie grasse uguale o
+Con un tenore, in peso, di
+materie grasse uguale o
 superiore al 39 % ma
 inferiore al 75 %
 
@@ -1138,8 +1141,8 @@ inferiore al 75 %
 ex
 0405.2090
 
-Con un tenore, in peso,
-di materie grasse uguale o
+Con un tenore, in peso, di
+materie grasse uguale o
 superiore al 39 % ma
 inferiore al75 %
 
@@ -1152,8 +1155,8 @@ inferiore al75 %
 ex
 1517.1010
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1164,8 +1167,8 @@ inferiore al 15 %
 ex
 1517.1061
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1176,8 +1179,8 @@ inferiore al 15 %
 ex
 1517.1069
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1223,8 +1226,8 @@ Kg di materia prima per 100 kg netti di prodotto finito
 
 1517.1071
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1235,8 +1238,8 @@ inferiore al 15 %
 ex
 1517.1079
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1271,8 +1274,8 @@ inferiore al 15 %
 ex
 1517.1091
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1319,8 +1322,8 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1517.1099
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1331,8 +1334,8 @@ inferiore al 15 %
 ex
 1517.9010
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1343,8 +1346,8 @@ inferiore al 15 %
 ex
 1517.9061
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1355,8 +1358,8 @@ inferiore al 15 %
 ex
 1517.9069
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1586,9 +1589,9 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1806.2094
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 15 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 15 %
 
 55
 
@@ -1597,8 +1600,8 @@ superiore al 15 %
 ex
 1806.2094
 
-Avente tenore, in peso,
-di materie grasse uguale o
+Avente tenore, in peso, di
+materie grasse uguale o
 inferiore al 15 %
 
 55
@@ -1608,9 +1611,9 @@ inferiore al 15 %
 ex
 1806.2095
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 15 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 15 %
 
 6
 
@@ -1623,10 +1626,10 @@ superiore al 15 %
 ex
 1806.2095
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 2 % e uguale
-o inferiore al 15 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 2 % e uguale o
+inferiore al 15 %
 
 6
 
@@ -1648,9 +1651,9 @@ ex
 
 18
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 20 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 20 %
 
 45
 
@@ -1693,10 +1696,9 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1806.2097
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 2 % e uguale
-o inferiore al 20 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 2 % e uguale o inferiore al 20 %
 
 45
 
@@ -1759,9 +1761,9 @@ o inferiore al 20 %
 ex
 1806.9011
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 15 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 15 %
 
 6
 
@@ -1774,10 +1776,10 @@ superiore al 15 %
 ex
 1806.9011
 
-Avente tenore, in peso,
-di materie grasse
-superiore all’8 % e
-uguale o inferiore al 15 %
+Avente tenore, in peso, di
+materie grasse superiore
+all’8 % e uguale o
+inferiore al 15 %
 
 6
 
@@ -1836,9 +1838,9 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1806.9011
 
-Avente tenore, in peso,
-di materie grasse superiore al 2 % e uguale o
-inferiore all’8 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 2 % e uguale o inferiore all’8 %
 
 1806.9019
 
@@ -1849,9 +1851,9 @@ inferiore all’8 %
 ex
 1806.9021
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 15 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 15 %
 
 45
 
@@ -1860,10 +1862,10 @@ superiore al 15 %
 ex
 1806.9021
 
-Avente tenore, in peso,
-di materie grasse
-superiore all’8 % e
-uguale o inferiore al 15 %
+Avente tenore, in peso, di
+materie grasse superiore
+all’8 % e uguale o
+inferiore al 15 %
 
 45
 
@@ -1872,10 +1874,10 @@ uguale o inferiore al 15 %
 ex
 1806.9021
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 2 % e uguale
-o inferiore all’8 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 2 % e uguale o
+inferiore all’8 %
 
 45
 
@@ -1891,8 +1893,8 @@ ex
 
 20
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore al 3 % e uguale
 o inferiore al 6 %
@@ -1949,8 +1951,8 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1901.1012
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore al 6 % e uguale
 o inferiore al 12 %
@@ -1968,8 +1970,8 @@ o inferiore al 12 %
 ex
 1901.1013
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore all’ 1 % e
 uguale o inferiore all’
@@ -1988,8 +1990,8 @@ uguale o inferiore all’
 ex
 1901.1013
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore all’1,5 % e
 uguale o inferiore al 3 %
@@ -2110,8 +2112,8 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1901.2083
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 all’1 % e uguale o
 inferiore al 3 %
 
@@ -2130,8 +2132,8 @@ inferiore al 3 %
 ex
 1901.2083
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 3% e uguale o inferiore
 al 6%
 
@@ -2150,8 +2152,8 @@ al 6%
 ex
 1901.2083
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore al 6 % e uguale
 o inferiore al 12 %
@@ -2178,8 +2180,8 @@ ex
 
 22
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore all’1 % e
 uguale o inferiore al 3 %
@@ -2237,8 +2239,8 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1901.2093
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 3 % e uguale o inferiore al 6 %
 
 55
@@ -2252,8 +2254,8 @@ al 3 % e uguale o inferiore al 6 %
 ex
 1901.2093
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 6 % e uguale o inferiore al 12 %
 
 55
@@ -2566,8 +2568,7 @@ Non contenenti frumento
 tenero, segala, orzo,
 granturco né patate;
 diversi da quelli destinati
-all’alimentazione
-animale
+all’alimentazione animale
 
 ex
 1902.1100
@@ -2678,11 +2679,10 @@ Altri
 30
 
 1902.4090
+1904.1010
 
 130
 60
-
-1904.1010
 
 20
 
@@ -2691,15 +2691,13 @@ Altri
 15
 
 1904.1090
+1904.2000
 
 5
 
 13
 
 110
-
-1904.2000
-
 35
 
 5
@@ -2741,8 +2739,8 @@ Altri
 ex
 1905.2010
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 all’1 % e uguale o
 inferiore al 3 %
 
@@ -2755,8 +2753,8 @@ inferiore al 3 %
 ex
 1905.2010
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 3 % e uguale o
 inferiore al 9 %
 
@@ -2808,8 +2806,8 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1905.2010
 
-Aventi tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Aventi tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 9 %
 
 35
@@ -2835,8 +2833,8 @@ al 9 %
 ex
 1905.3110
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 all’1 % e uguale o
 inferiore al 3 %
 
@@ -2851,8 +2849,8 @@ inferiore al 3 %
 ex
 1905.3110
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore al 3 % e uguale
 o inferiore al 6 %
@@ -2868,8 +2866,8 @@ o inferiore al 6 %
 ex
 1905.3110
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore al 6 % e uguale
 o inferiore al 15 %
@@ -2885,8 +2883,8 @@ o inferiore al 15 %
 ex
 1905.3110
 
-Avente tenore, in peso,
-di materie grasse
+Avente tenore, in peso, di
+materie grasse
 provenienti dal latte
 superiore al 15 %
 
@@ -2935,8 +2933,9 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 1905.3190
 
-Aventi tenore, in peso,
-di materie grasse superiore all’1 % e uguale o
+Aventi tenore, in peso, di
+materie grasse superiore
+all’1 % e uguale o
 inferiore al 3 %
 
 50
@@ -2948,9 +2947,9 @@ inferiore al 3 %
 ex
 1905.3190
 
-Aventi tenore, in peso,
-di materie grasse superiore al 3 % e uguale o
-inferiore al 6 %
+Aventi tenore, in peso, di
+materie grasse superiore
+al 3 % e uguale o inferiore al 6 %
 
 50
 
@@ -2961,9 +2960,9 @@ inferiore al 6 %
 ex
 1905.3190
 
-Aventi tenore, in peso,
-di materie grasse superiore al 6 % e uguale o
-inferiore al 15 %
+Aventi tenore, in peso, di
+materie grasse superiore
+al 6 % e uguale o inferiore al 15 %
 
 50
 
@@ -2974,9 +2973,9 @@ inferiore al 15 %
 ex
 1905.3190
 
-Aventi tenore, in peso,
-di materie grasse
-superiore al 15 %
+Aventi tenore, in peso, di
+materie grasse superiore
+al 15 %
 
 50
 
@@ -3278,8 +3277,8 @@ ex
 2
 25
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte uguale o
+Avente tenore, in peso, di
+materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
 proteine del latte uguale o
 superiore al 2,5 %, di
@@ -3329,8 +3328,8 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 2101.1290
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte uguale o
+Avente tenore, in peso, di
+materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
 proteine del latte uguale o
 superiore al 2,5 %, di
@@ -3344,8 +3343,8 @@ uguale o superiore al 5 %
 ex
 2101.2010
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte uguale o
+Avente tenore, in peso, di
+materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
 proteine del latte uguale o
 superiore al 2,5 %, di
@@ -3359,8 +3358,8 @@ uguale o superiore al 5 %
 ex
 2101.2090
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte uguale o
+Avente tenore, in peso, di
+materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
 proteine del latte uguale o
 superiore al 2,5 %, di

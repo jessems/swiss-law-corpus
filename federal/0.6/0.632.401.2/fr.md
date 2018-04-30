@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20170301-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 1er mars 2017)
+(Etat le 1er mai 2018)
 
 Art. 1
 
@@ -729,8 +729,7 @@ Tarifs douaniers
 Tableau III8
 
 Prix de référence intérieurs UE et suisses
-Matière première
-agricole
+Matière première agricole
 
 Blé tendre
 Blé dur
@@ -738,30 +737,32 @@ Seigle
 Orge
 Maïs
 Farine de blé tendre
-Lait entier en
-poudre
-Lait écrémé en
-poudre
+Lait entier en poudre
+Lait écrémé en poudre
 Beurre
 Sucre blanc
 Œufs
-Pommes de terre
-fraîches
+Pommes de terre fraîches
 Graisse végétale
 
 8
 
 12
 
-Art. 4 par. 1
-Art. 3 par. 3
-Appliqué du côté Appliqué du côté
-suisse
-UE
-Prix de référence
+Art. 4, par. 1
+Appliqué
+du côté suisse
+
+Art. 3, par. 3
+Appliqué
+du côté UE
+
+Prix de
+référence
 intérieur suisse
 
-Prix de référence
+Prix de
+référence
 intérieur UE
 
 Différence prix
@@ -784,29 +785,47 @@ CHF par
 € par
 100 kg net
 
-52.10
+50,55
 –
-42.75
+41,05
 –
 –
-90.40
-585.00
+92,49
+585,28
+394,17
+1010,24
+–
+–
+40,93
+–
 
-18.37
+20,58
 –
-16.35
+20,28
 –
 –
-40.20
-261.37
+42,89
+358,72
+195,36
+642,03
+–
+–
+22,50
+–
 
-33.75
-1.20
-26.40
+29,95
+1,20
+20,75
 –
 –
-50.20
-323.65
+49,60
+226,55
+198,80
+368,20
+–
+38,00
+18,45
+170,00
 
 0.00
 0.00
@@ -815,45 +834,15 @@ CHF par
 –
 0.00
 0.00
-
-396.20
-
-195.08
-
-201.10
-
 0.00
-
-1010.90
-–
-–
-43.25
-
-368.10
-–
-–
-17.66
-
-642.80
-–
-38.00
-25.60
-
 0.00
 –
 0.00
 0.00
-
-–
-
-–
-
-170.00
-
 0.00
 
-Nouvelle teneur selo l’art. 1 let. b de la D du Comité mixte Suisse-UE no 1/2017 du
-8 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 2149).
+Nouvelle teneur selon l’art. 1 let. a de la D du Comité mixte Suisse-UE no 1/2018 du
+20 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1857).
 
 0.632.401.2
 
@@ -874,28 +863,30 @@ calcul des éléments agricoles:
 Matière première agricole
 
 Montant de base appliqué
-du côté suisse (Art. 3, par. 2)
+du côté suisse
+(art. 3, par. 2)
 
-Montant de base appliqué
-du côté UE (Art. 4, par. 2)
+Montant de base appliqué du
+côté UE
+(art. 4, par. 2)
 
 CHF par 100 kg net
 
 € par 100 kg net
 
-27.20
-1.00
-20.95
+24,40
+1,00
+16,90
 –
 –
-40.90
-262.65
-163.90
-523.90
+40,40
+184,65
+162,00
+300,10
 –
-30.95
-19.90
-138.55
+30,95
+13,35
+138,55
 
 0.00
 0.00
@@ -944,8 +935,6 @@ ex 2103.9000
 2106.9040
 2106.9099
 ex 2202.9090
-2208.9010
-2208.9099
 
 9
 
@@ -958,27 +947,39 @@ Autres que chutney de mangue liquide
 Contenant des composants laitiers des no 0401 et
 0402
 
-Mis à jour selon l’art. 1 de la D n° 2/2006 du 31 janv. 2006 du Comité mixte Suisse-UE
-(RO 2006 1163) et l’art 1 let. c de la D du Comité mixte Suisse-UE no 1/2017 du
-8 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 2149).
-RS 632.10 annexe
+Mis à jour par l’art. 1 de la D n° 2/2006 du 31 janv. 2006 du Comité mixte Suisse-UE
+(RO 2006 1163), l’art 1 let. c de la D du Comité mixte Suisse-UE no 1/2017 du
+8 fév. 2017 (RO 2017 2149) et par l’art. 1 let. b de la D du Comité mixte Suisse-UE
+no 1/2018 du 20 avr. 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1857).
+RS 632.10, annexe
 
 13
 
 0.632.401.2
-d)
-
-e)
-
-14
 
 Tarifs douaniers
+
+N° du tarif douanier suisse
+
+Observations
+
+2208.9010
+2208.9099
+
+d)
 
 A compter de l’application du présent Protocole, les droits de douane pour
 les produits énumérés dans le tableau ci-dessous sont réduits à zéro en trois
 étapes annuelles égales.
 N° du tarif douanier
 suisse
+
+2208.9021
+2208.9022
+
+e)
+
+14
 
 Droit appliqué à compter Droit appliqué après une
 de l’entrée en vigueur
@@ -993,9 +994,6 @@ CHF pour 100 kg brut
 CHF pour 100 kg brut
 
 CHF pour 100 kg brut
-
-2208.9021
-2208.9022
 
 27.30
 46.70
